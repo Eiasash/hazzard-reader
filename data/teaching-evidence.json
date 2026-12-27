@@ -23627,18 +23627,6 @@
       "firstSix": "Hypertensive heart disease is usually associated",
       "sha256": "67f97f98ae02014861bd50851ef7f3de10844dcba516ba7524e9799b520f9df4"
     },
-    "question/mcq-0c53b0f7cf2a143c6536201f/option/2@5a6b556c6d64e854001b3eb121b5a12f98ade10db129f1801ef43a257ae6ff5e": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "Red flags for the potential presence",
-      "sha256": "121074c86805d4bfdc14524ad2770b6e9b0871ece8602b9be207bd12bf8b6c88"
-    },
-    "question/mcq-0c53b0f7cf2a143c6536201f/option/2@bfda728ca5a20bddd6a121c574250c73403e6431045dcf9ee99f49863c6ef6f8": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 89",
-      "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
-      "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
-    },
     "question/mcq-0c53b0f7cf2a143c6536201f/option/3@83436a17ff0c3cf630f233f11cadd96a5cbf9ce00af35ac769a6864a217bcc82": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
       "locator": "PDF p. 20",
@@ -34630,18 +34618,6 @@
       "locator": "p. 1009",
       "firstSix": "Someone can be surrounded by family",
       "sha256": "66db0333ad255e2cdb0ab18de731e90011ac70f1b9dbf012f282c855853bc2e2"
-    },
-    "question/mcq-16df878cdfb1631a3395a00d/opening@5f9c50f2549a766bc57087209f1bb5591b1a99b13fed26c814756099073ed1a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1118",
-      "firstSix": "Most echocardiographic and autopsy studies have",
-      "sha256": "d276d16564ca94f4ae2dc26c6678aed62b1983b6e3e37eeffe4a2ce747f104d3"
-    },
-    "question/mcq-16df878cdfb1631a3395a00d/opening@7503b8d0fc5cd6683d0300235d61fc1ea56688dcd47aae05047853c24289ce47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1121",
-      "firstSix": "Prolongation of PR QRS QT left",
-      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
     },
     "question/mcq-16df878cdfb1631a3395a00d/option/0@907fd156577f6d766a4c18ecd2e972bb1f8164d6d781b09ed660956e2fb431c7": {
       "source": "Hazzard 8e",
@@ -94970,12 +94946,6 @@
       "firstSix": "It is often associated with AV",
       "sha256": "70b695afb19e6e3da349753564ad691ccbccfcb4d9f24c25ade9f4c1e75335b1"
     },
-    "question/mcq-4e2417775585d9f2c69c5ea2/option/1@8a1dc8a3c62e9c474baf934cf6fb7ee36cca851ae359fe0c3f44d886e63484e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1119",
-      "firstSix": "It is often associated with AV",
-      "sha256": "70b695afb19e6e3da349753564ad691ccbccfcb4d9f24c25ade9f4c1e75335b1"
-    },
     "question/mcq-4e2417775585d9f2c69c5ea2/option/2@2bf4a60fa6e3c64ff3285d34e54db4c24817150ac30c81e660519e4033b27233": {
       "source": "Hazzard 8e",
       "locator": "p. 1119",
@@ -120758,12 +120728,6 @@
       "firstSix": "Clinically this may manifest as impaired",
       "sha256": "c6094f8dede7c007cca150fe17a1eeb5b5bb4fc661c79ce05e4c77e7bed6c8b0"
     },
-    "question/mcq-64d4ad4ec18962c15d27efb3/trap@15be2a2ea155711a436493ea438897a689b7a2bf39d10833b33d6a6c4253a618": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1123",
-      "firstSix": "The age-related changes in diastolic LV",
-      "sha256": "6778c30ab60cd40d1e7c19d33819a7612cdf4d67ee146c9621196e1c84aa706c"
-    },
     "question/mcq-64db346929919698e69ae1c1/opening@9a348f3562396b1e2953b1d730893f61f028d907a735f98bca86a9da828100ca": {
       "source": "Hazzard 8e",
       "locator": "p. 823",
@@ -121741,12 +121705,6 @@
       "locator": "p. 1131",
       "firstSix": "The net result of these changes",
       "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
-    },
-    "question/mcq-658204486ccbe771d799fa34/trap@414a8d601ec4a83c44640cf1b2092814299eb1b5ec8e5048a2e524871f4b00ec": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
     "question/mcq-658be1839003f4c09b57fb15/opening@42be0ab129812086992d8163017eaaea64175b0a383fc001b39c8104d61fa619": {
       "source": "Hazzard 8e",
@@ -274047,12 +274005,6 @@
       "firstSix": "With aging and arterial stiffening PWV",
       "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
     },
-    "question/mcq-f121837cfb50e262575eef98/trap@9cb6301db68701d424feb55cc805c1b35e4e524f36a21846172641ee3b30f0d6": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
     "question/mcq-f125685f5421d96340db5a8a/opening@cac92a0f86b7e5d1ac7ea1f4d0850093f9248ec8825870eb8b59d705d17b8dbf": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 7",
@@ -278207,18 +278159,6 @@
       "firstSix": "A lower exercise stroke volume in",
       "sha256": "d3aa8b1ca49c947052675d2fc3ca1c6bedcce002a019bdacb53aad1ea9494185"
     },
-    "question/mcq-f53924935295af3a343850d6/option/3@b00f640e895a66aa3f44f348c199d6f424a185bddab84d283dac2d56bd90e5b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1126",
-      "firstSix": "The following equations are pertinent to",
-      "sha256": "3df2043c153452ccffb41dd955b4c45e80675c64517c1c13a721550d679a7a3a"
-    },
-    "question/mcq-f53924935295af3a343850d6/option/3@bc4810054625203919ec1ee3173fd2e5edc2216636566b2670d8a5a7c484d828": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1126",
-      "firstSix": "The following equations are pertinent to",
-      "sha256": "3df2043c153452ccffb41dd955b4c45e80675c64517c1c13a721550d679a7a3a"
-    },
     "question/mcq-f53924935295af3a343850d6/trap@a356b580d9f4f147663ec36a09c5f2ad961a94650c9e9e456f8c2d074ba3db9a": {
       "source": "Hazzard 8e",
       "locator": "p. 1126",
@@ -280006,24 +279946,6 @@
       "locator": "p. 1149",
       "sha256": "9f125208f5678a1766dd5f0891eb49ce44c16a1d0ee02816945ad59b7e0dd19c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-f6a934085589d01c76d9730c/option/3@0d381970853c3deaf3f6f6357a5cbc9a9858df3d87676360738b001e8658fdc2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1131",
-      "firstSix": "The net result of these changes",
-      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
-    },
-    "question/mcq-f6a934085589d01c76d9730c/option/3@373659da873ac5d4016b09a275fdd6f5825a9eb98c6e045f4c480f5a5331082b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1131",
-      "firstSix": "The net result of these changes",
-      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
-    },
-    "question/mcq-f6a934085589d01c76d9730c/trap@10b47ca94986b69e27bbd90dc52f2af15ee1a6483031a71edf9b69c1794d7e37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1131",
-      "firstSix": "The net result of these changes",
-      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
     },
     "question/mcq-f6b1235fad552c0a632e1a78/key-note@23e89817193bcecd3463f5d3157373d5ecfd1e16e9f130ffcb60c45f12f87c7b": {
       "source": "Harrison 22e",
@@ -371103,30 +371025,6 @@
       "firstSix": "If oxygen saturation measurement is not",
       "sha256": "a16d64d60705df42cdc4ee28c563c9e078711ab2a7e7d0e23fd3f35604947169"
     },
-    "study/73s/diagram/41181275c3de0bac96e3@41181275c3de0bac96e38652652bd82a9dc2dd38d930ddf403b52ab8a0930e72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1123",
-      "firstSix": "Certain patterns such as the pseudonormalized",
-      "sha256": "bf7fb773e898343c2f0d591bba7667d9a419c1abb880fdd8f122ecc803114589"
-    },
-    "study/73s/diagram/68622301c5c3002f31df@68622301c5c3002f31df0b90e0ea10a5927e6accc5b043dea1e2996c757da14b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1123",
-      "firstSix": "Certain patterns such as the pseudonormalized",
-      "sha256": "bf7fb773e898343c2f0d591bba7667d9a419c1abb880fdd8f122ecc803114589"
-    },
-    "study/73s/diagram/9ca360a72426407a9b94@63419a2c256251d8c20b46161dbf2da60914fd6dbe18611685526a261ee2ba5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1127",
-      "firstSix": "In fact a flat response in",
-      "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412"
-    },
-    "study/73s/diagram/9ca360a72426407a9b94@6a26d0c7cf40a21211e9e12e767ab4df1ec1df51330afde6e06431d67893b225": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1121",
-      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
-      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
-    },
     "study/73s/row/102098b45c165acbd5c5@136e9c2d88763e05e97ded913c8c0b3ef7bc71e635ed4b11151704a431dd6e63": {
       "source": "Hazzard 8e",
       "locator": "p. 1120",
@@ -371229,72 +371127,12 @@
       "firstSix": "However frankly increased LA volume before",
       "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
     },
-    "study/73s/row/828025e71be8e84537f4@1befe600c7c3ba54969d63a9ae923a94d5d4baafb59fe923f9ca084d956eed39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1131",
-      "firstSix": "However it is reasonable to propose",
-      "sha256": "5b5331d34e12cc3a328b8867b96bb1c1d069d69e1d15df2d2d266b811840bb7a"
-    },
-    "study/73s/row/828025e71be8e84537f4@3fff1426632da8df7a3289ed4a48e8caeac5aab00fa705ae071216f0360ab258": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1117",
-      "firstSix": "More modest cellular losses occur at",
-      "sha256": "081e255dc378ef24aec1990423f5b2dae02abadb7f1ad6c208560665c25c39fb"
-    },
-    "study/73s/row/828025e71be8e84537f4@9a1e4c399c953a1c02e26978f21649d250b301563be5abffe4a9fb6fe373282c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Conduction system fibrosis and loss of",
-      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
-    },
-    "study/73s/row/828025e71be8e84537f4@c4bc8a3201ff1541bc16994770ad8d920b5c2ae4dcc087d2771e0ba41ad1b663": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1117",
-      "firstSix": "Increased age-related fibrosis has been found",
-      "sha256": "2e13afc9b4926919e2cc5e29192db5f70aa692c1c5121ae46425ef9b6210850d"
-    },
-    "study/73s/row/838e0097c0656026eccc@23665083aa0cc94b1239ca4c7d3b910ff141f2dff01651c020ad3c100c973ca9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1121",
-      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
-      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
-    },
     "study/73s/row/97cb689aa009eb7a74e9@fc3176d680285a54135282bc00f256ad47c5ef40c5780f96c34844375922c636": {
       "source": "Hazzard 8e",
       "locator": "p. 1123",
       "firstSix": "Wall motion abnormalities should not be",
       "sha256": "b2631d79e4333d5ee42b3f0e70565776f0f2795dfc5ac900acf84bff2748998c",
       "continues": true
-    },
-    "study/73s/row/a43cb586c3eb631c0e8a@a43cb586c3eb631c0e8aeaba183a04f15fc2233cead5c27c8990d5b0096b97fe": {
-      "firstSix": "In human cohort studies cross-sectional comparison",
-      "locator": "p. 1124",
-      "sha256": "784c83e57fe435e3b773b65cd1c5d38a6f730f6d6072fd143537207f840d1f73",
-      "source": "Hazzard 8e"
-    },
-    "study/73s/row/adc681e6938d8d39ecfa@86c358dcbcf805296cbbb41f1186a3d44892e006525c18383acb288a2c3a1263": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1122",
-      "firstSix": "In highly screened older adults to",
-      "sha256": "a5c727b54fe2a1426a5b55182fc1e37fab63da03606a063d843c31711e190902"
-    },
-    "study/73s/row/adc681e6938d8d39ecfa@b7fd0976183272b0ec856c82731e8baf0f041005a1b684102177e1063dec3f05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1122",
-      "firstSix": "At exercise testing isolated ventricular ectopic",
-      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
-    },
-    "study/73s/row/aee2b14b00e17ce9ed78@b034185a4a83c967931c3085e0a2792062b9fdd3b1110e580171fa75c53ee893": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1131",
-      "firstSix": "The net result of these changes",
-      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
-    },
-    "study/73s/row/aee2b14b00e17ce9ed78@e1b8bb15c85c0c37d8c67dcbee22ef78160a047d2c57b42a650dbad0bdc63c8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1121",
-      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
-      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
     },
     "study/73s/row/c40abda63d38beb8a79a@81df4f0c4f08678e862b6989df487857c183591aa799e9f479f174218f70b256": {
       "source": "Hazzard 8e",
@@ -371488,12 +371326,6 @@
       "firstSix": "The mitral annulus develops microscopic calcium",
       "sha256": "84c5580177aadbf06046c6f0634c9e8caaa9c052801e103035eea5c8ca187e66"
     },
-    "study/73s/sentence/4f25d30ed6222d1fac5c@4f25d30ed6222d1fac5cfc8a1dd10cf6359a59f85ee24637328b2166093b6b7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1171",
-      "firstSix": "Clinical and autopsy series have shown",
-      "sha256": "b8c365b6c55294df91defda898e48e359784cf838b9e3014ad6cfc82fdc0602a"
-    },
     "study/73s/sentence/50be0556fb99e7ffbbe3@50be0556fb99e7ffbbe3027a2f12f27f75a9711e3ce288c1214243ba7c1926c8": {
       "source": "Hazzard 8e",
       "locator": "p. 1117",
@@ -371523,12 +371355,6 @@
       "locator": "p. 1118",
       "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49",
       "source": "Hazzard 8e"
-    },
-    "study/73s/sentence/5bf99463685680185391@5bf994636856801853917b5a00e63653d59fa1cad1056642633eeb74d334ac72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1124",
-      "firstSix": "Correlation between age and resting measures",
-      "sha256": "ad5f4667d79ca126db5840447bf520a8fa3e13abbcf945b13043c874d7bcd205"
     },
     "study/73s/sentence/5d1238447f3bde4f3024@5d1238447f3bde4f30242eeee8bcfdbae13a9a0c93ac9d6123b9766b4a7dfd05": {
       "source": "Hazzard 8e",
@@ -371763,12 +371589,6 @@
       "locator": "PDF p. 23",
       "firstSix": "התפתחות שלValvular Regurgitation ב",
       "sha256": "1cb26cb7d15950a3b4cc835706bf141a87b55962e1bd6e35a2da2d95313cc74c"
-    },
-    "study/73s/sentence/f30e1b760a8ab66f8182@f30e1b760a8ab66f8182c8c8b42c894082703d5c45f66730f443b98cfea6c852": {
-      "firstSix": "Aortic valve sclerosis conversely is accompanied",
-      "locator": "p. 2038",
-      "sha256": "0e53fca9b631349ea44713b5814e2fb890a882a022064bc0c2eca51960cb24ee",
-      "source": "Harrison 22e"
     },
     "study/73s/sentence/f354ba8b5770a64f1976@f354ba8b5770a64f1976361243c3fabc40070f7ff7e7ffbbeea11a8bf0320736": {
       "source": "Hazzard 8e",
@@ -590238,6 +590058,1752 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/73s/sentence/167c25274cad6d85ba60@167c25274cad6d85ba602b015006ff2bd70581da7b0eb207c1ee63b36bca9b74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While paradoxical embolism is usually considered",
+      "sha256": "db2b1b05e3b04929c3d9f930725a0e481a66159c026fea9ed624c318d6925a13"
+    },
+    "study/73s/sentence/ad2425fcb06dfeca4326@ad2425fcb06dfeca4326edef1f0f3fa7f30167c1046b7e1d63de4247a4e94569": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Therefore LA volume may not be",
+      "sha256": "e7eb2c21e0cddbf2ee9407ebfeeb343c42648777d39752a9f9e410646db20585",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "However this is likely confounded by",
+          "sha256": "c85873336bbd32326e3bf4ef1d773aec62eed6c2c261cd3cd6f33fcd395369e8"
+        }
+      ]
+    },
+    "study/73s/sentence/ac68a95638ecc7ee2333@ac68a95638ecc7ee23336be3ee9d05bdbcb012e5050a454597edd104bcd27fee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "However age-related LA dilation likely has",
+      "sha256": "e2d7bd63b292270933e9dd54e6a7ae8f41efff769b7f2534772fda48c87913e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "Further in population-based cohorts LA size",
+          "sha256": "365915948743a2a14c38159061e09b9305ebf9706bcfdedf86815b0dd9264652"
+        }
+      ]
+    },
+    "study/73s/sentence/2d79d8a952c7fb1e1f7d@2d79d8a952c7fb1e1f7db8ee3be0d7597245fd95965d4e4a6fba49f72086f495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1872",
+          "firstSix": "Left anterior fascicular block QRS axis",
+          "sha256": "1052e17001c3a6800440dc381a3ef119feecda27c804adb2481bae21dc7b42db"
+        }
+      ]
+    },
+    "study/73s/sentence/46a91a6a229bb728fe4e@46a91a6a229bb728fe4e72eaebd7b9968453fb0b7357a7eb12abec33764679c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In human cohort studies cross-sectional comparison",
+      "sha256": "784c83e57fe435e3b773b65cd1c5d38a6f730f6d6072fd143537207f840d1f73"
+    },
+    "study/73s/sentence/f3da374027c7f29c9cac@f3da374027c7f29c9cac05bc318696a50deadc8da927ddca7990deeefc4d727d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "There is an age-associated increase in",
+      "sha256": "ce9f84205714c33103eb4c55d3b763569300beed5bd03a3c93215095983adfca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1116",
+          "firstSix": "blood pressure may instead be due",
+          "sha256": "5f3d19959637ee062526d877d9c064d94eabfdc73f3116afff44f47a35bd6b17"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1115",
+          "firstSix": "However recent studies comparing age blood",
+          "sha256": "8d20016a31bfa2d12c1bb7e5c969459c1bbe7039abbfa1b617f59c10cd2912fb"
+        }
+      ]
+    },
+    "study/73s/sentence/8b15b57e4bbbe0352b0e@8b15b57e4bbbe0352b0e984ed3272813f7240c628ff16966aa1ca3874ae629ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Age-related declines in cardiovascular and exercise",
+      "sha256": "d207f42db15a3c944dee72390cad4aaf1b8efd5c558df34ab292f420060c5f1f",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "I C Holter monitoring should be",
+          "sha256": "bbfd2d042f38554a3330d3e6a2595d2ef058b615f15eab818f94335ed2f17143"
+        }
+      ]
+    },
+    "study/73s/sentence/28a64f352575e34837ba@28a64f352575e34837babaf14067961ef02ef427f6100425a068513e5bf4f5a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "The net result of these changes",
+          "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "Changes in Cardiac Structure Left ventricular",
+          "sha256": "7796be2ce196b3450d84739b449e1f3898dfd35def9289a4c2215ca576d31029"
+        }
+      ]
+    },
+    "study/73s/sentence/0dc68251e6cafdecd056@0dc68251e6cafdecd056c499bd3479fe3162be6bb81a23023c24efa085ec223b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In the CHS the prevalence of",
+      "sha256": "b839b7119a6dffb47f357b522a5b65926decf389188ab58123e396c7f3b6a8fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1127",
+          "firstSix": "However the development of wall motion",
+          "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+        }
+      ]
+    },
+    "study/73s/row/c9c654b900be0b5b5717@c9c654b900be0b5b571777fd06601e77407eb3ff47c89e6258f37ee51f0066bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "However the development of wall motion",
+      "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+    },
+    "study/73s/sentence/ca0d2090d1fa84a0908c@ca0d2090d1fa84a0908c0f3778efa421a27612b86947f0c971969783c2c6a942": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "This disease may exaggerate the age-related",
+      "sha256": "48d01b9622159349ce6d0fb110774ce978c7b389e0182cb99be62a4d29ef8dc5"
+    },
+    "study/73s/sentence/b57ca1e874631d4996e9@b57ca1e874631d4996e9860a40ccefefb798c4c2004684c3dd2d50dc084bf859": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This has been called sigmoid ventricular",
+      "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f"
+    },
+    "study/73s/sentence/743f0b07cfc043840ada@743f0b07cfc043840ada92d105693a9b68768aaf3455ba92b2f043dc4d61fe80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1125",
+      "firstSix": "Similarly acute hypertension is poorly tolerated",
+      "sha256": "07ae5a80b0f1dd219c59859a9d5601d7cab29a581ada0d90f3d4ab5b61c25776"
+    },
+    "study/73s/sentence/c8de4ce209f87e18bea7@c8de4ce209f87e18bea7b27da5abf38a2f7ec8135ad0c53c41cc0e15014a886d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "If on echocardiography a thin hypermobile",
+      "sha256": "3b429ae36e208a781f4f1837e9a0c248580b644cb6969d643bed7578cec82d3f"
+    },
+    "study/73s/sentence/19e5ec09cbf0d6c65a8f@19e5ec09cbf0d6c65a8f2160fd0eb307d57e86c8db011bbdf9037f7eaaf1d051": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "An inva sively measured pulmonary capillary",
+      "sha256": "fac1497e89fc5257883bcbebeeca643b756e0b434c8f48e0ab716c05e29d8438",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1125",
+          "firstSix": "The syndrome of HFpEF the most",
+          "sha256": "a6df53126da490a074a8e9be0edb16efa04a1be06e41959726f245ea3a2238ff"
+        }
+      ]
+    },
+    "study/73s/row/02fcf37e042a442321e7@ccc09046e19181d227980eabfe67b1e792b33f66506f4a0d76dd07fe18cc0bd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "More modest cellular losses occur at",
+      "sha256": "081e255dc378ef24aec1990423f5b2dae02abadb7f1ad6c208560665c25c39fb"
+    },
+    "study/73s/sentence/16b08581e0530904eb5d@16b08581e0530904eb5d4dcb490045dcaaf331f574815bb58b44e8b9347070c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "A patent foramen ovale is seen",
+      "sha256": "c7b5b2140972a7e62418e1ae7beee59b352030f235bd78926b2b7dcdcd57a397",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1120",
+          "firstSix": "The lower prevalence of patent foramen",
+          "sha256": "ca5394b069dd06959284baae454070764a6e75d90a24196bddf6131d1c164243"
+        }
+      ]
+    },
+    "study/73s/sentence/9c1a6a61c8e8afc96faa@9c1a6a61c8e8afc96faaa711d336f806188a8913c4f60b314861630785bd5205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "These age-related changes could contribute to",
+      "sha256": "13fa89fabfaa2349f7fc14c5fa072209298aae74104ff8524d7fbd08bbf9e97f"
+    },
+    "study/73s/sentence/06554c5bd6c685f5f115@06554c5bd6c685f5f11521a26a0fda5daf7024992587e818e451fc2740298dc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1125",
+      "firstSix": "For example the mortality and probability",
+      "sha256": "a3f7d1b07f48f6293584ffa6613d13d68fc9e03dce67d1e7b1d19782af5c34e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1125",
+          "firstSix": "While clearly the pathogenesis of atherosclerosis",
+          "sha256": "3be84ef690a3c384d4491c70904d64db968527fbaa4355e47fec4b6557b84902"
+        }
+      ]
+    },
+    "study/73s/sentence/b6a594b8777caad3663f@b6a594b8777caad3663f5a212d16e9a69a7512982e727163f426292cf5a2c454": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Age is the strongest risk factor",
+      "sha256": "ca35dfe8485a290161d478e0a3b8c301dfb8e43d1a5799963637fe27474d4acf"
+    },
+    "study/73s/sentence/5d433fd25d697d400249@5d433fd25d697d400249c94f86dd024c99421628cfd69a0c7f174c0b73888f41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1115",
+      "firstSix": "Importantly aging itself does not result",
+      "sha256": "6cdca1948900c61148a6b8da7f8026c2ed9c4dbce5f1eaf906e3b27b8daeb446"
+    },
+    "study/73s/sentence/c3a1ecb52af7239a8910@c3a1ecb52af7239a891098848f88518bcf57c0a2628567b2e7ff4193e72d8427": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Senile cardiac amyloid deposition is seen",
+      "sha256": "e6c125656aff820a67fe6f0dad2e2b83f94abd2c84d46dde4ff33753ba1af1c2"
+    },
+    "study/73s/row/79b5b2a1a2b464873455@0730640be6e3bdc5383263e7e302031a082857a2f5fb3ec6f03756758e0e02d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "study/73s/sentence/a5ac2de8084d9f5d2793@a5ac2de8084d9f5d2793054d670fa02640f7ad918b65bee3021df14a1f7282af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "In those subjects most affected this",
+      "sha256": "3ded070797ba97bd1e58bd9dffe45998ac35ea16c77248f4c434911638cd0513"
+    },
+    "study/73s/row/99e04480e74484e4cd21@ef7601bf11968c0951d501eddefe192b5c6a288f6f67c32dc47dc54aa56d8060": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "For patients not taking medications that",
+      "sha256": "87cec12018bd1917bd1e7b5d33689fb09ee59399c1684f0cc17de34d61cea2f1"
+    },
+    "study/73s/sentence/72895b7b3bbbe144ec96@72895b7b3bbbe144ec96943be3e1fc1f94e8f2a3fba41c3dab91d6a3f07e40af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1126",
+      "firstSix": "Most investigators who have measured A-VO2",
+      "sha256": "b97579fb949fbad3e9a0162ab7ee993fdc5a18e29bd4cb850e22eaba3bca8158"
+    },
+    "study/73s/sentence/c9e0b85a2719ac727221@c9e0b85a2719ac72722126d858bca5caeb43681b627c6d4a174a38abc207c5bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Heart rate and rhythm There is",
+      "sha256": "af0d318a4fe1313f2c8cade7d4e93735f251717a58bafc6f25d93fdffa8b797c"
+    },
+    "study/73s/sentence/93c57075b6be98997251@93c57075b6be98997251f34d9b27089a161e0f05f665ff45319e9b45e8d20685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While atherosclerosis is a disease process",
+      "sha256": "51d98bb555c08d1d69daff54e0286a2a467a6992db05a5884402240cfb988161",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1127",
+          "firstSix": "However the development of wall motion",
+          "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+        }
+      ]
+    },
+    "study/73s/sentence/190fd8b677fe3424c4d3@190fd8b677fe3424c4d354ce115d95147c4cd95eab6a51077b3f07feebddee26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "As would be expected the increase",
+      "sha256": "599f990bc8d5f4f592fb5048916015a4dc075af77470a80cbd28d818d8ad040b"
+    },
+    "study/73s/row/b1a37fe71293ddc0ebe3@b1a37fe71293ddc0ebe3940c9bb131d4a62c4286bd2721a245c0f13f28654735": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "A frequent finding at autopsy and",
+      "sha256": "001ca31e6cfac9fb2f40c3c909b32fe6d6da5eda0ff9773c4ec0bc4526caeb21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1119",
+          "firstSix": "This has been called sigmoid ventricular",
+          "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1119",
+          "firstSix": "The septal thickening may reflect hypertension",
+          "sha256": "f6dae30decda4f8914cdd42e184c3cfed8a6d88dba7948e9ba2f92410823c647"
+        }
+      ]
+    },
+    "study/73s/row/5e2ba81d482eb9843070@5e2ba81d482eb98430702181e7d2743e49eb096bb523827c4fbb262a2e882025": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "With aging circulating catecholamine levels increase",
+      "sha256": "2424c0546d741af790412ee7bae4307a05765d38f59eff8123c55467a9855cfe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "This explains the reduced β-adrenergic responsivity",
+          "sha256": "fdf5f1f456d04c6495b944a6cf62fb582a94c8aabe746fe8ae0ee2f1c3422c1e"
+        }
+      ]
+    },
+    "question/mcq-658204486ccbe771d799fa34/trap@4df86c43b046567b7c24b9236b251235433221b944ca5fb311a0d55575d24bc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The degree of valvular regurgitation caused",
+      "sha256": "3bd0167e6b57d7c28cf79d64c9f218a3348098974e4dbcf72c7882e3e2ca044f"
+    },
+    "question/mcq-f6a934085589d01c76d9730c/trap@4014892165e36285f8492af47a89dd7309c8195783babeff3468f9d67289e570": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The degree of valvular regurgitation caused",
+      "sha256": "3bd0167e6b57d7c28cf79d64c9f218a3348098974e4dbcf72c7882e3e2ca044f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1149",
+          "firstSix": "Epidemiology Aortic stenosis is present in",
+          "sha256": "9f125208f5678a1766dd5f0891eb49ce44c16a1d0ee02816945ad59b7e0dd19c"
+        }
+      ]
+    },
+    "question/mcq-f121837cfb50e262575eef98/trap@8803ef7eb8f405b5c34f8799f76533bf985a49840892914f3c69d08f423c14fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Changes in Cardiac Structure Left ventricular",
+      "sha256": "7796be2ce196b3450d84739b449e1f3898dfd35def9289a4c2215ca576d31029",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "Taken together there are modest effects",
+          "sha256": "112edb71b7db9e0e228e4e3d62fe33b1db902977f1a1ecb5fd19c8af070d5ec1"
+        }
+      ]
+    },
+    "question/mcq-f6a934085589d01c76d9730c/option/3@6c84209461beb3ba546348a920ebc64d9e459c78206f655fff244c20841b43d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "question/mcq-64d4ad4ec18962c15d27efb3/trap@f641bfdad28963e63635a721f874c865bb7d9857c8bd7777db43558741f8ac2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "However as things worsen LA pressures",
+      "sha256": "35c0e531fa92e737b6d7c6afc1300b51fd2ee183d6cf9e5818a8e881385c3f0a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1123",
+          "firstSix": "Mitral annulus tissue Doppler has significantly",
+          "sha256": "7f244cf3aa1678385e84a7e861c5407214c6a2a140493e5e2778a3329e64282e"
+        }
+      ]
+    },
+    "study/73s/sentence/47c82f2e5147701cd191@47c82f2e5147701cd191127b1c8b9be8793810fd5df2bef5d6a24ce800c0ab10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Age-related declines in the electrical conduction",
+      "sha256": "be5c41d136ca0e0285067883239c0f87d98b02efddbb3f0bd06add1734191f87"
+    },
+    "study/73s/sentence/9808df845978ebd03478@9808df845978ebd03478b5131fd4e64568a6538e66008a0cf707958cd58795fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "By the age of 80 90",
+      "sha256": "d40c05f38e45f1b22f56df271a2cf42d0bf167a4141e90b04b8abc0ed94c6d15"
+    },
+    "study/73s/sentence/7013fc94e515eddfcef3@7013fc94e515eddfcef3e15115342a1f627851e7ca858bba2c7c4f8737f01463": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between near-universal age-related thickening",
+      "sha256": "a163be8f0ae8f98137a4fd813601db35df707227450050328eb48fc34af310fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1119",
+          "firstSix": "Age-related degenerative calcification of an otherwise",
+          "sha256": "b223924790251ea5c227190cd1c0076cd85e7f025afb23ab05e696d083c436e6"
+        }
+      ]
+    },
+    "study/73s/sentence/ca096b793b1f43024af8@ca096b793b1f43024af8f372b31a55940ef342e9befc708bf5c850e6132a9b03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "study/73s/sentence/acd40c1fb79af5766f51@acd40c1fb79af5766f51facee97437a0a8571b88a16f695533a9c9904018069a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While atherosclerosis is a disease process",
+      "sha256": "51d98bb555c08d1d69daff54e0286a2a467a6992db05a5884402240cfb988161"
+    },
+    "study/73s/row/296e15f22eadf52ec155@3641139d70351d576fa25b06dc8ec820bdf04ebf5e4295f363e4c7ed9c1cf829": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Aging reduces the capacity of SR",
+      "sha256": "9ed1f751369d9c4c7366b253313c5214f5c82aa409f505ca0ef3dc6811ceadc9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "All these impede cardiac relaxation perhaps",
+          "sha256": "43c0b34548d4af337426ae9e8eb711a2a5eff3f693e10334a0b203ed8e91c28b"
+        }
+      ]
+    },
+    "study/73s/sentence/40975e435c29ad42a29d@40975e435c29ad42a29d44b3125b32294d3c4af8f3196cd075df09e66b836960": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "While this may decrease the passive",
+      "sha256": "32e955b48cbb4f56cedb26315184c140805f4efa67fc099197feea8e0d9410e7"
+    },
+    "study/73s/row/d0d548b5ff45800817a6@333fcdbc2a0ed3abc43b258a5b0f9fed498745a6eaeb005eb756770a05958343": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Quantitatively collagen content approximately doubles in",
+      "sha256": "0bddb6af7c3ea3370e1f71fc9a0198dd3f1ad52bff9251c880136625f7852863",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "The collagenous weave is thicker and",
+          "sha256": "681c2159323f73462b0a3039ec25868374c3390fd5c90dfa95af278ee8e47d77"
+        }
+      ]
+    },
+    "question/mcq-f53924935295af3a343850d6/option/3@103949def102111bc664621fc2e4c3529e570ff3ee141451f7cd355209f1cefd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1126",
+      "firstSix": "The following equations are pertinent to",
+      "sha256": "3df2043c153452ccffb41dd955b4c45e80675c64517c1c13a721550d679a7a3a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1121",
+          "firstSix": "For healthy adults the equation 208",
+          "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd"
+        }
+      ]
+    },
+    "study/73s/row/03d7f4916d8b4ac9710f@be2e0a6c902a36354f91f3acdbb7cd807096c1751440168116fb4a01681bd826": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
+    },
+    "study/73s/sentence/38a0a20ac9454172cd87@38a0a20ac9454172cd875bcddd4b68e021d921d01fda686011ac56c961c1ad27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "In some early human aging studies",
+      "sha256": "1dd63e522f2d8e96a60b0ddcaa4759c14d480229508c71d5060e5da703f407f8"
+    },
+    "study/73s/sentence/019035cbe237fd5e3c18@019035cbe237fd5e3c18674c706a8c7ea3b248e3df90d059b2dc341328eece1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "It has been proposed that a",
+      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
+    },
+    "study/73s/sentence/ae8b5143a8413b0f1006@ae8b5143a8413b0f100643115d29eabf5fd24fced8b854f3a941773a9c39db30": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בן83 בשנה האחרונה סובל מקוצר נשימה",
+      "sha256": "63072d50ee6ca3cdd7362962d47db146e0148c37ffce3a8b95c8b39e910da45c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "In some cases amyloid deposition occurs",
+          "sha256": "af95a424abcb617b2f89dcddeb0c369e9bd08602a8e9fc96e72a7bda2652927a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "The collagenous weave is thicker and",
+          "sha256": "681c2159323f73462b0a3039ec25868374c3390fd5c90dfa95af278ee8e47d77"
+        }
+      ]
+    },
+    "study/73s/sentence/749953ac84e098a325ef@749953ac84e098a325eff9aadfe3ebf01a5f0904d907047af9c528822a471a5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The degree of valvular regurgitation caused",
+      "sha256": "3bd0167e6b57d7c28cf79d64c9f218a3348098974e4dbcf72c7882e3e2ca044f"
+    },
+    "study/73s/sentence/747967ca1e72fcad5cb1@747967ca1e72fcad5cb108b89c298b3606542b211a25e6975084e21ecd56f4fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Diffuse foci of fibrosis are seen",
+      "sha256": "3546008825cde94c14fe83ff485ac87c585f17877bd29694e5483c4ec58472c9"
+    },
+    "study/73s/sentence/f0f5c69d20c8ae9020ed@f0f5c69d20c8ae9020ed149c1c213be09f549bc5b7d3f1e8f84c24780f07833c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "While atherosclerosis is a disease process",
+      "sha256": "51d98bb555c08d1d69daff54e0286a2a467a6992db05a5884402240cfb988161"
+    },
+    "study/73s/sentence/8ae4d11ae54f4b0860e8@8ae4d11ae54f4b0860e895ee90c866896bca2e55c5a48efde7c9a7f0564bd0bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Most echocardiographic and autopsy studies have",
+      "sha256": "d276d16564ca94f4ae2dc26c6678aed62b1983b6e3e37eeffe4a2ce747f104d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1121",
+          "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+          "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
+        }
+      ]
+    },
+    "study/73s/sentence/8772bc4cb696a457a08d@8772bc4cb696a457a08d084006097ba2789ee5b1a6f11624d3477cef35cb03b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
+    },
+    "study/73s/sentence/64508baf92c18c8adf11@64508baf92c18c8adf11af9b4bd0edd1ca0cecb036bc0c8cbfb383e003b72628": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Therefore the increases in ectopy of",
+      "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+    },
+    "study/73s/sentence/708d86bcc8d992942dcc@708d86bcc8d992942dccf8c879e426835466a497258fdb6c4fa4834b8a24a74c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "With aging adipose deposits particularly in",
+      "sha256": "c287d90257549d9f994b1acc46347bfb489f75eb47153b77f76863dba8bdda18",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "the right ventricular RV epicardium and",
+          "sha256": "d5368bba070bd2ecc73e8cbb6e4678b7e83e9617131c5f8397d90fafee031ad4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "This is most pronounced in women",
+          "sha256": "7383d490614fcb04545afdb405ae9588cf137735c459c8e34bcefec2345f82ed"
+        }
+      ]
+    },
+    "study/73s/sentence/f02e7f459038c872666f@f02e7f459038c872666fb2bbb80ca599d5f6650e2f1f4fa497ad5df940484d4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "An exaggerated form of the age-related",
+      "sha256": "d2fa227e2d80959ef3ded999e7feaa17b289ac86b16878398829199f9be52506",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1120",
+          "firstSix": "It can mimic an intracardiac tumor",
+          "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+        }
+      ]
+    },
+    "study/73s/row/05ca3da397505f57dca3@05ca3da397505f57dca3f48ff76e0287d1add2e029e77fafe6d9ddbac1e5152e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Accordingly it is preferable to use",
+      "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1123",
+          "firstSix": "Age-related alterations in LV diastolic function",
+          "sha256": "cd3e3ba20a15e9c8bcb94b953b472317dc9dfbaeaac1dfeb6b2dacfc0a61aefd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1123",
+          "firstSix": "Certain patterns such as the pseudonormalized",
+          "sha256": "bf7fb773e898343c2f0d591bba7667d9a419c1abb880fdd8f122ecc803114589"
+        }
+      ]
+    },
+    "study/73s/sentence/8bc7101f4022502e8536@8bc7101f4022502e8536d362cb8872a60caa6a99aa633c0cb926391c00015fd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "Aging is an important determinant of",
+      "sha256": "43ac7c3b4b393ee8143ec36d282f41569697cc53993e7034d9841b6fddf9587f"
+    },
+    "question/mcq-0c53b0f7cf2a143c6536201f/option/2@ca0a3c0b7de5aa057141cd8777192be34e8cd8d12ed9d8fc63db15af9e0b66e2": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "Diuretics remain central for congestion management",
+      "sha256": "a205798a92ef0139fc91e323e17ae8bf0e4f9003347f9807e0bc2e550d0a6169"
+    },
+    "study/73s/sentence/5bb9bc557798fcf7ae46@5bb9bc557798fcf7ae4651ec60ac1d28904dfd915148ea45b30d533227d0b100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "However physiologic studies with invasive and",
+      "sha256": "701261265d20a2de6adfafb7add1cd0adef3353c7aa983885863d3a1a2cfd3fe"
+    },
+    "study/73s/sentence/2cd97061cd9ce57d8838@2cd97061cd9ce57d88389d67083e3d3a2b6b3bc80c26a935c75f2a0edcf80278": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The mitral annulus develops microscopic calcium",
+      "sha256": "84c5580177aadbf06046c6f0634c9e8caaa9c052801e103035eea5c8ca187e66"
+    },
+    "study/73s/sentence/58aad7a5662afb9ba597@58aad7a5662afb9ba5971c0a1bbbf6815fa1883cb5758a6f56c315c747bdd2cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The decrease in rapid cardiac relaxation",
+      "sha256": "5b4c321a8f5709211332097ad4fef2babbc573d47d1a33ee397db5aef60065fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1123",
+          "firstSix": "The age-related changes in diastolic LV",
+          "sha256": "6778c30ab60cd40d1e7c19d33819a7612cdf4d67ee146c9621196e1c84aa706c"
+        }
+      ]
+    },
+    "question/mcq-4e2417775585d9f2c69c5ea2/option/1@aba4728fe315075c0559f272c1b3966cf56f33ab38a532136feb962b0c42d2b8": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "ATP testing was positive in most",
+      "sha256": "0ec0046223aa6f188ddc004dee6aad7e52ee21acfbf8ee2a28d96f4d134ed16c",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "IIb C EPS-guided therapy In patients",
+          "sha256": "573f4325f3f55fa23433c0050d83c2a5185a8fc037154c6031d10caa1aac5452"
+        }
+      ]
+    },
+    "study/73s/sentence/b2e238a9f749eae16828@b2e238a9f749eae16828572a96cce42fbbd538492ac55a620f5893e8e625a98e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "In highly screened older adults to",
+      "sha256": "a5c727b54fe2a1426a5b55182fc1e37fab63da03606a063d843c31711e190902",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1122",
+          "firstSix": "Because there is no association with",
+          "sha256": "0dcd23be3969deddde84818b16aa999501bcedee7da4d9208e1dfaf7094aca7e"
+        }
+      ]
+    },
+    "study/73s/sentence/edd0828f989b4b12c4e0@edd0828f989b4b12c4e0f096f9e4713a491beabce2dd4d4060f8bbeb13e710df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The idiopathic dilatation of the aortic",
+      "sha256": "1317f9df1b04913dbc8f1f1e8c0e9916be4c51ca2d9f2f6027bbd581fecca3cc"
+    },
+    "study/73s/sentence/c0ff39219b023948e9af@c0ff39219b023948e9af37f4aa43115dc49200b0d32a4f709ccb2c5634a68b79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "In some cases amyloid deposition occurs",
+      "sha256": "af95a424abcb617b2f89dcddeb0c369e9bd08602a8e9fc96e72a7bda2652927a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1171",
+          "firstSix": "Clinical and autopsy series have shown",
+          "sha256": "b8c365b6c55294df91defda898e48e359784cf838b9e3014ad6cfc82fdc0602a"
+        }
+      ]
+    },
+    "study/73s/sentence/fe7792eb11e3adf60a9d@fe7792eb11e3adf60a9d6342438a887486c3d6021bbcf0b0b96df104ce3d789d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "A stiffer arterial wall allows pressure",
+      "sha256": "0ec0e3452bac18a5b36352ad0e616ddb7e4fa86c6e143eaea41653fabc1d5d86"
+    },
+    "study/73s/sentence/5c020a986361dcc9e892@5c020a986361dcc9e892cdf287819cd051c57126dcf79b7eaad61c95338833d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Accordingly it is preferable to use",
+      "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8"
+    },
+    "study/73s/row/296e15f22eadf52ec155@cf84f3a16a53ef17bb5dc326e6e0ad73ca7f580b2a7c6cab259215f7fdff846d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "In the young heart 90 of",
+      "sha256": "801df70d753e5cae46eae8052ae07c77c628ba23a43b921784caac984264a014"
+    },
+    "study/73s/sentence/cc9ad4e2a5d192cbbde9@cc9ad4e2a5d192cbbde98c19b1e4b4b6c0bb2d465045248a7db6a13129916f46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "The reflected wave arrives back to",
+      "sha256": "96e3a59358ed894d00de0aa5d790c631599ecff7ffa186f67b9cd3603728c05b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "after the aortic valve closure supporting",
+          "sha256": "825e0bc2caf03582fdb360fe5e622844dc76303618d46ce244069b3ffb58d370"
+        }
+      ]
+    },
+    "study/73s/sentence/e41e1f7bdfabecf1e76e@e41e1f7bdfabecf1e76e898b3180e230e7a901d29b05ffd5f8b2d9ffe9a794f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore recent exercise training studies in",
+      "sha256": "41d4ab6f79fd5070d60f2593fc6c45dca2a67579a7df2dd0fb93d2e0f4bde981"
+    },
+    "study/73s/row/02fcf37e042a442321e7@fec8f656ad8172f3a1367d3bb96d77c5ec1ecfc3498b452dacc0fc83d5fee455": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Increased age-related fibrosis has been found",
+      "sha256": "2e13afc9b4926919e2cc5e29192db5f70aa692c1c5121ae46425ef9b6210850d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1116",
+          "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+          "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+        }
+      ]
+    },
+    "study/73s/sentence/4d20e56c63e210d743a2@4d20e56c63e210d743a2b5730433f49bfede382025bea7a502fe4e4ecc1f068d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "It has been proposed that a",
+      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
+    },
+    "study/73s/sentence/944dfaa145dfa3f7ce3b@944dfaa145dfa3f7ce3bc1c3d7f65ea0425285310aca704a2c815959635b28a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "It has been proposed that a",
+      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
+    },
+    "study/73s/sentence/700aab07eade2a8ab568@700aab07eade2a8ab568fa8dce9351c62adb725bbec44c50bcfed5edc6d65ee0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "It has been proposed that a",
+      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
+    },
+    "study/73s/sentence/e10d32c86ae4451125b8@e10d32c86ae4451125b8b6f7e5d629a421b7a5f3e580722b51289717a168aa90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1119",
+          "firstSix": "In the CHS aortic sclerosis was",
+          "sha256": "56e834c6ec68188c21c75a6062c1951f0e2aae9ed1ed2ef11009d90208ec9542"
+        }
+      ]
+    },
+    "question/mcq-658204486ccbe771d799fa34/trap@7e3063408e2b2bd8fb9cd44ad5b73a7ac3b4da5d7f0fa953fd403fbb574f0383": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The degree of valvular regurgitation caused",
+      "sha256": "3bd0167e6b57d7c28cf79d64c9f218a3348098974e4dbcf72c7882e3e2ca044f"
+    },
+    "question/mcq-f6a934085589d01c76d9730c/trap@157741557539587e4afae4ff3390d550303e0fe45a0a3ac8df089a096fe55cbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This is associated microscopically with collagen",
+      "sha256": "1736e311415d0b2ef1cb1e1ec50069eef7e5a36f4ba8d63ac683df58cabad131"
+    },
+    "question/mcq-f121837cfb50e262575eef98/trap@15f9678514a680a0cf2a380518dc7eb2ca0f5e2f42a6db8c0595616670689e47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Overall Appearance A characteristic geometric configuration",
+      "sha256": "8c306eca02414c3b103b2808979dcd865667eaad18c165bf996e2ba2ed73cb05"
+    },
+    "question/mcq-64d4ad4ec18962c15d27efb3/trap@141461987f5a288bf7efa58d7440fcbe7f5388b15a1ed02d020d9a18d480934c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "The age-related changes in diastolic LV",
+      "sha256": "6778c30ab60cd40d1e7c19d33819a7612cdf4d67ee146c9621196e1c84aa706c"
+    },
+    "study/73s/row/d0d548b5ff45800817a6@6332ed2293feda9b642f3a700d1d21ff797dc09246ec82187fefd50d90a419fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Diffuse foci of fibrosis are seen",
+      "sha256": "3546008825cde94c14fe83ff485ac87c585f17877bd29694e5483c4ec58472c9"
+    },
+    "study/73s/sentence/5260e6a1cc00b1567b2f@283353c24f72996b2e4ef2a86ebb7f200c70c4019562a1d09cc52f93552cc41a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "Their results confirmed the findings of",
+      "sha256": "a0fbc8d801a947d501c2320a95a67a78d890c13e95f64facebc7b650beea0968",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1129",
+          "firstSix": "Furthermore they found that the primary",
+          "sha256": "f85a39f510f8b2ab311ce6490faa48235aca0b9c0e6f37f3ec427512cb564e1f"
+        }
+      ]
+    },
+    "study/73s/sentence/af91d8e4bc3c8ad304d4@af91d8e4bc3c8ad304d4f764e88572f80f2852504e3288792e0acdeac7dd6468": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1115",
+      "firstSix": "PRINCIPLES OF AGING BIOLOGY PERTINENT TO",
+      "sha256": "d7f596776169dcdfe37fd275fcd4ca73faf0a9c4a0252c9606940a412d2a8ea7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1115",
+          "firstSix": "Importantly aging itself does not result",
+          "sha256": "6cdca1948900c61148a6b8da7f8026c2ed9c4dbce5f1eaf906e3b27b8daeb446"
+        }
+      ]
+    },
+    "study/73s/sentence/09d14b6cb37e2d889d6a@09d14b6cb37e2d889d6aa92a71169f1680c2c5ed7d9d8def96fda7c1a0a7d646": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "study/73s/sentence/0370628f3bd997949eb4@0370628f3bd997949eb4aa2b7c07644a2c7df09d57f9ca0c7a201cf975cf3929": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "study/73s/row/287568a784cc80b460e3@287568a784cc80b460e3ea9f2a8eb73550ba7d6056773f7168dfbba217cb777f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Most echocardiographic and autopsy studies have",
+      "sha256": "d276d16564ca94f4ae2dc26c6678aed62b1983b6e3e37eeffe4a2ce747f104d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "However frankly increased LA volume before",
+          "sha256": "4669d4018ef296acdde1a62f3665411aed7d2c01a892fe3603d89df4dd566d49"
+        }
+      ]
+    },
+    "study/73s/row/e2d032d02af83dba947d@e2d032d02af83dba947d1db3cc30d049ce2ddafc9e2d63a638cd0ff42755e877": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Taken together there are modest effects",
+      "sha256": "112edb71b7db9e0e228e4e3d62fe33b1db902977f1a1ecb5fd19c8af070d5ec1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1121",
+          "firstSix": "Overall Appearance A characteristic geometric configuration",
+          "sha256": "8c306eca02414c3b103b2808979dcd865667eaad18c165bf996e2ba2ed73cb05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1150",
+          "firstSix": "Patients with aortic valve stenosis develop",
+          "sha256": "b56111ae397889406b920789f9c682b2a491dd208292045bdf12f0a2ab96d8e7"
+        }
+      ]
+    },
+    "study/73s/sentence/7a2445b5166dda46deb5@7a2445b5166dda46deb593aee3b2160a254c8689935e49b8b80acb37d4bfaaec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "It is often associated with AV",
+      "sha256": "70b695afb19e6e3da349753564ad691ccbccfcb4d9f24c25ade9f4c1e75335b1"
+    },
+    "study/73s/sentence/ca9b9d13fa7012aa7ac6@ca9b9d13fa7012aa7ac6b7576a047430d21b0ab600978e007a912ff7d7c758fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "If on echocardiography a thin hypermobile",
+      "sha256": "3b429ae36e208a781f4f1837e9a0c248580b644cb6969d643bed7578cec82d3f"
+    },
+    "study/73s/sentence/443654c7d16bfd7281b3@443654c7d16bfd7281b362a477e8df6e88222df47fb5b1ad057d9786b555f09f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1116",
+          "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+          "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "The net result of these changes",
+          "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+        }
+      ]
+    },
+    "study/73s/sentence/e00c256dfa56e2207139@e00c256dfa56e22071393d41ec3c7d37241310f0c5ef68c87a46926891e589f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1171",
+      "firstSix": "Clinical and autopsy series have shown",
+      "sha256": "b8c365b6c55294df91defda898e48e359784cf838b9e3014ad6cfc82fdc0602a"
+    },
+    "study/73s/sentence/16b2bab7ec02f68d6e4e@16b2bab7ec02f68d6e4e37908cd8985e6036f6ac5c4361282008d8c3bc576ea1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1171",
+      "firstSix": "Clinical and autopsy series have shown",
+      "sha256": "b8c365b6c55294df91defda898e48e359784cf838b9e3014ad6cfc82fdc0602a"
+    },
+    "study/73s/sentence/048fa1147eb716a478a2@048fa1147eb716a478a285d5e575d20d350b875775fafa546cad05bd9b58ec62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "SSA is far less common than",
+      "sha256": "26b84f7c3867e76e379310ad1910aa483c091dfb454d5006bfde76511671b886"
+    },
+    "study/73s/row/442ee8a349013be5f31a@68f5e395c6eae40ca73a04751fe451436427091f324a598e2f315d695a783a7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "The total number of cardiomyocytes may",
+      "sha256": "2b6884fdf215e911404ed9cb94c5e87965a8f9f94242553e52a9636bdd43e366"
+    },
+    "study/73s/sentence/74ebfb5d18727561ed31@74ebfb5d18727561ed31fcf66b7c410cf3dddf4d7d512e8202eb5ce9f9315794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "Age-related degenerative calcification of an otherwise",
+      "sha256": "b223924790251ea5c227190cd1c0076cd85e7f025afb23ab05e696d083c436e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "The net result of these changes",
+          "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+        }
+      ]
+    },
+    "study/73s/sentence/8919e7a0f287a670baa7@8919e7a0f287a670baa73b957d7f7fe673d91e4c68803594e59a84e920bb04f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "It has been proposed that a",
+      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
+    },
+    "study/73s/sentence/7bfe7c87801b3fb14ad3@7bfe7c87801b3fb14ad381ecb970e34641f9fe2d16878b177aed6645162173e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Also it does not appear to",
+      "sha256": "c5e36d873fa98af1314c98958570960a6c70faddc7c63fa64bccb35c90b1ede1"
+    },
+    "study/73s/row/d0d548b5ff45800817a6@29eb81063509817c7e09cc9cbbe48fb3917169b02d87c0b0d9f43e1382816cec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "However these findings have not been",
+      "sha256": "9097fc7422fc398dac51e81adf73671de091425d31ee84adfd2aca5baffe98d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "In a subset of 314 healthy",
+          "sha256": "2b547ea26f811dda6f11ff22a8460c78a67d5d8844a07c9d193147ac1b58637c"
+        }
+      ]
+    },
+    "study/73s/sentence/5fabd0ceed4df5aa7fe2@5fabd0ceed4df5aa7fe2bc6e426f8c464d2bdfcf91aea00ea141aebd2b5dcfd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "Aortic strips isolated from older animals",
+      "sha256": "09ba594136b75dd6cd8c53d8e375459617cf69a21003168f15bdb606c6c3a721",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1130",
+          "firstSix": "As the response to direct-acting agents",
+          "sha256": "2e2abf5b2c0b6d0928567ceae724ad42354964ebb47d287dc75adbaaf9d27734"
+        }
+      ]
+    },
+    "study/73s/sentence/0332bd515ed6d86ba310@0332bd515ed6d86ba3105e68f72abf94a0569b9063dc8300bbf0e5ec9fc9f3c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "There is a decline in skeletal",
+      "sha256": "813dd3b14b543d79391c337f523fc9e461d4fd85e24efaa1e2a683eb336aa2c0"
+    },
+    "study/73s/sentence/79db45cb03b90350cf35@79db45cb03b90350cf35af9310a1bb09d425df04012817f0306338a8704c4d9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
+    },
+    "study/73s/sentence/4a3d3baa70c3165209bd@4a3d3baa70c3165209bd761deb9cd22803f3631a2776d88a560f5e2b8fa1bf3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1126",
+      "firstSix": "PCWP mm Hg 2 2.6 3",
+      "sha256": "cba16c77ed38eb373f645c474cc2ef3335bc10a52ce02080ecc86305cc5bd327",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1126",
+          "firstSix": "TABLE 73-3 MEASURES OF CARDIAC PERFORMANCE",
+          "sha256": "9703f5db04faa06d354287ee0527cc343b15788d3fc129c5c64424a5ddb2f561"
+        }
+      ]
+    },
+    "study/73s/sentence/a9d37f22c8503b2aeef2@a9d37f22c8503b2aeef20f94d744cff4794ccbc703630fa06beb80d0b997ba02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
+    },
+    "study/73s/sentence/0ca9751a85d226cd1f4c@0ca9751a85d226cd1f4c4d400e8d3a5e4544fc35452635d4760cc24dd9a29024": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "These observations at autopsy correlate with",
+      "sha256": "eaf7088db4084908f8871606c877698ee3a954455330ff415d4a56b6d0805a71"
+    },
+    "study/73s/sentence/a3544be4ba6d57dfeeb4@a3544be4ba6d57dfeeb49ed374009bea97dc2431a23f7ca9cc4c60389fb10525": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "However a significant inverse association between",
+      "sha256": "d986692dfea3fdfe21dd9e91eb976f4bef6d7b9e81824355048e0266c7c3fe8b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1124",
+          "firstSix": "The resting peripheral oxygen extraction has",
+          "sha256": "570de02b8c5c666866b3d53facb8c3bc8ae5db21802c8745410ba2ded6ec4eb0"
+        }
+      ]
+    },
+    "study/73s/sentence/59eece7e6cd9b26fff30@59eece7e6cd9b26fff30e7c722ba39d85d9066c503eb127e2499e5842313d709": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Increased pericardial fat has been associated",
+      "sha256": "93e581671049b1dd68d28e7a954d7959870aa9b959aceedddb188b462a1168ae"
+    },
+    "study/73s/sentence/63d770b9dc588d964ba4@63d770b9dc588d964ba47c70b924efe590c527cbca5f253d4df132257dd6a8ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Furthermore intentional weight loss interventions have",
+      "sha256": "a22abaafd60eac60cc3d89324c41629ad25500030d63d2081077fa1e81aec500"
+    },
+    "study/73s/sentence/41295326de652147397e@41295326de652147397e85abe494cf4df9cda3b0eae5859ca40dcfce58a62a6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "When evaluating older patients for coronary",
+      "sha256": "af548db43d6a42f1b92f143199e3ac72c65d7a79598dd7d604f85a009bc1e7de"
+    },
+    "study/73s/sentence/3be60cc7f52fd1971967@3be60cc7f52fd197196721914ad9e8e935f4acf1509904360471fc0533023065": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 75",
+      "firstSix": "Diuretics remain central for congestion management",
+      "sha256": "a205798a92ef0139fc91e323e17ae8bf0e4f9003347f9807e0bc2e550d0a6169"
+    },
+    "study/73s/row/b5853128118bdc42aff3@b5853128118bdc42aff38755f5f5ebde9e52acea6259c8a177bd7c05775e96da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "However the magnitude of cellular hypertrophy",
+      "sha256": "8d791c72b3ed37560ca5bb6146b83fd4e61db35ae9e2ba595258195e4eedb83d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1124",
+          "firstSix": "RV ejection fraction is relatively preserved",
+          "sha256": "6848c61861725b5594650a5da0d8deb1c928c2899d73d8370d40cf062e8968ad"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1124",
+          "firstSix": "No significant differences in RV size",
+          "sha256": "e57956fff0674bea0f69928208ea295fa4a8d18fb42067182781a6592bda94b0"
+        }
+      ]
+    },
+    "study/73s/row/72257b7a9ccd7b79201f@72257b7a9ccd7b79201f0cb9517258dbc7e4f273880439ece785d75695b7a9dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Atrial septum The atrial septum thickens",
+      "sha256": "cf46259d3079a8dc7210773de419f9aa5e5fb34d4e3fb8a6785566e632cb6d53",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1120",
+          "firstSix": "The atrial septum becomes less mobile",
+          "sha256": "06a9ae7d3594c711ec7f4b0abd7337913a5a8f398def9462fcb2c51ec56ea9e4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1120",
+          "firstSix": "If on echocardiography a thin hypermobile",
+          "sha256": "3b429ae36e208a781f4f1837e9a0c248580b644cb6969d643bed7578cec82d3f"
+        }
+      ]
+    },
+    "study/73s/row/bec5b8f302772af1d229@bec5b8f302772af1d229ae8d25a543e136e5386e359922acce5e93fbb7ae414a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1122",
+          "firstSix": "Therefore the increases in ectopy of",
+          "sha256": "03e697e5b2d5bfc1df5f2403c62dcbee62d383c5f61e5ca5fc5917e862f42fd9"
+        }
+      ]
+    },
+    "study/73s/row/19c0316a9442f48ced87@19c0316a9442f48ced878e9269774bb51a938f0c83266a3d5b81172f5adc11cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The number of pacemaker cells is",
+      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1116",
+          "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+          "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+        }
+      ]
+    },
+    "study/73s/sentence/d4b9cf606d207739d6b1@d4b9cf606d207739d6b1315b3a44f14eebf76aacadfe91c6d3814f0c05925b72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Because of this injection of venous-agitated",
+      "sha256": "5f0f51755c9e960b86119ed4d34b12397d1bd9b97c9b2e459b5861e825f2a3f2"
+    },
+    "question/mcq-f53924935295af3a343850d6/option/3@3aaaabd1ce93c7e174485bf0377340ed2597be77b86bf9838b82b20be3095d6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1178",
+      "firstSix": "For patients not taking medications that",
+      "sha256": "87cec12018bd1917bd1e7b5d33689fb09ee59399c1684f0cc17de34d61cea2f1"
+    },
+    "study/73s/sentence/6eed5f417da7ad033a37@6eed5f417da7ad033a3700a38f2ac4383c26b59bb0ba2ead9edc2fdffc843498": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The sensitivity of the older sinoatrial",
+      "sha256": "a507e16ec5500a9ed8b22f65667241e5d3f5f1934c22f7f7c74ef7e000aeff23"
+    },
+    "study/73s/sentence/00d60b1ca8385d2b35e2@00d60b1ca8385d2b35e287312bfd60a550feaa41e29702b0e8bf67a4952fb77e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Therefore reasonable screening for these two",
+      "sha256": "3f792861b7759e94414ee105291d1fedc0ab5ff0de3517fc0b81bb0eaecf4c2b"
+    },
+    "study/73s/row/79b5b2a1a2b464873455@e1b8bb15c85c0c37d8c67dcbee22ef78160a047d2c57b42a650dbad0bdc63c8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 73-2 AGE-RELATED CHANGES IN CARDIOVASCULAR",
+      "sha256": "a941d85a2986e2a543357d6ffdf376185bd905d21011f1b6887cf3c6cc11e969"
+    },
+    "study/73s/sentence/0896ce1e656d6960666a@0896ce1e656d6960666a03a90ae42ef5c61ad7710e714a1785575f16530adad8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1125",
+      "firstSix": "Age-related changes in vessels and the",
+      "sha256": "18693d88b56851bbad189f8353e1ddaf8f22b38fe63d889da235a7a20064a44f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "The age-related increases in arterial stiffening",
+          "sha256": "68e9d2e1b75f49c3b4ade50ace319f21c80f7c56cc4b35a9adf473afc45adb3f"
+        }
+      ]
+    },
+    "study/73s/sentence/9e8f0ece68da74bcbc17@9e8f0ece68da74bcbc17655ff84381a498b9fc40129756622b245eb9bdb486c4": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/73s/sentence/f14a763576b879ab89f8@f14a763576b879ab89f8cd36b8d4364f7947b72c0c39be4445aa40472f7f43ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "Clinical Implications of the Age-related Changes",
+      "sha256": "1d506ccfa10ee25dc009862f0ff8a6a253f8de3e78f8bff620be950bbec5e434",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1130",
+          "firstSix": "Because the aorta is fixed proximally",
+          "sha256": "754826ded0c7e930b8b8fa6a72c26c07f7cf756fd9d77a43c50e560835fda0cf"
+        }
+      ]
+    },
+    "study/73s/sentence/47c0462eb793c85679db@47c0462eb793c85679dba229f402a3f57e3afbfcd4c67c618721f68391dab809": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+    },
+    "study/73s/sentence/ec09b3b403954fed33ce@ec09b3b403954fed33ce2f8f0e6f6e5784dac42462827063ff511a82686a40d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Augmentation index a more direct measure",
+      "sha256": "4c866a53069ed1224b13b8675de0411bf35050c39273af548a832942f7e1ce26"
+    },
+    "study/73s/sentence/c8d4ed1d3ff066a0bc33@c8d4ed1d3ff066a0bc334ef52560ccc00ef1bc6e826d0b689c20d6ded78919e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Coronary arteries With aging the coronary",
+      "sha256": "5e556f35059f37ac0097680ed9a336bcea007f936d43a8c8d7c5b53c56559961"
+    },
+    "study/73s/sentence/71214d3c6d2af2a4c0f9@71214d3c6d2af2a4c0f92ec6d987af9c35397ade46bac31d63a48e672451de8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "study/73s/sentence/d09a502414c6954b81f4@d09a502414c6954b81f471188725a14a771da7946527e7dae429ec0a8ae0d78f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "These changes plus mild regional calcification",
+      "sha256": "cd42d6f878147527eb2040a86ca9e384a1dff0ba3054d73382ea7cc831a9dd12"
+    },
+    "study/73s/row/47391feed68bf97b4259@47391feed68bf97b425945858737c1135e6ec11cd65f01eddda393207f7a7243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1127",
+      "firstSix": "In fact a flat response in",
+      "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1127",
+          "firstSix": "However the development of wall motion",
+          "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+        }
+      ]
+    },
+    "study/73s/sentence/9f059c946bb3deb042fb@9f059c946bb3deb042fb75a4cd7ce4c2896418898fa8ba329504488b85b07c90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Some findings associated with age and",
+      "sha256": "e97b6ea21616ed2c005447b2c9c5a84d997d5dbfd516696131994820ad23f8d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "Others such as aortic sclerosis ventricular",
+          "sha256": "8658b0b9c1e26f9cf835a9c0d272bd0b1a12739b4279f32b1b51733199d1c412"
+        }
+      ]
+    },
+    "question/mcq-16df878cdfb1631a3395a00d/opening@7ab52f274b5af8b0bd9dcf4f2e4503dc5e08c9ed1105a0ab94cca5fd27207e2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Most echocardiographic and autopsy studies have",
+      "sha256": "d276d16564ca94f4ae2dc26c6678aed62b1983b6e3e37eeffe4a2ce747f104d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1121",
+          "firstSix": "Prolongation of PR QRS QT left",
+          "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+        }
+      ]
+    },
+    "study/73s/sentence/920c960b654a06107454@920c960b654a0610745461e0537302b3b7d93f467497e0eee7d6a2f1c4b34771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "There is also decreased response to",
+      "sha256": "c95568a7b32d2023cb28349e6344243e1fc35a78e701e859a512fa26a30e82c3"
+    },
+    "study/73s/sentence/d6e258d16c8a5e716887@d6e258d16c8a5e71688747f57007a85c0bd9b81419637369c50d5d0cfa411297": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "Intrinsic heart rate decreases by 5",
+      "sha256": "3df3a95f0c0969eea6bac1c41172af1ea660e36051f68ac9a07646bde1fdf30b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1122",
+          "firstSix": "Perhaps as a direct reflection of",
+          "sha256": "732c91e097b8e1ca7ca6831b336df2c661bc660f7fc568ba699cbf31424189a2"
+        }
+      ]
+    },
+    "study/73s/row/99e04480e74484e4cd21@fb4f03bddf274ceeb9aa6d1b01a8ddb64a14c67e74dcd1de992df22a0440b5ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "For healthy adults the equation 208",
+      "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd"
+    },
+    "study/73s/sentence/d267b866102ebaa92fe7@d267b866102ebaa92fe7fbfd16f673e09bd977151596be3ce805c9b67f582258": {
+      "source": "Harrison 22e",
+      "locator": "p. 2038",
+      "firstSix": "Aortic valve sclerosis conversely is accompanied",
+      "sha256": "0e53fca9b631349ea44713b5814e2fb890a882a022064bc0c2eca51960cb24ee"
+    },
+    "study/73s/row/442ee8a349013be5f31a@26b73562de30d95aae1a1475e0d5585ce616bb8905beecc957938be04486ce76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Interestingly the largest cells are also",
+      "sha256": "c2fa52d93897a012bba360ce2ecaa4f32fd54b84ca5bd10342707bab1b4415b8"
+    },
+    "study/73s/sentence/5bf99524fbb9327572c6@5bf99524fbb9327572c64722c964f359e09d632d068e41e7f957ceba0f4a77b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "With aging and arterial stiffening PWV",
+      "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+    },
+    "study/73s/sentence/858f3515923ec97971a2@858f3515923ec97971a278f2105067fc2f76e806802ad021293b09304eb45ef1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "As the response to direct-acting agents",
+      "sha256": "2e2abf5b2c0b6d0928567ceae724ad42354964ebb47d287dc75adbaaf9d27734"
+    },
+    "study/73s/sentence/4f87a6bc2669f5881476@4f87a6bc2669f58814769cf2f9827a2d3e5531c14c0be596a7030dd57835c675": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1126",
+      "firstSix": "The primary mechanism of the age-related",
+      "sha256": "520b14ab835f7812766d82797c3877e64988f27231b261bc00f44bef5f2ff07c"
+    },
+    "study/73s/sentence/64d027b63ed61d445cf5@64d027b63ed61d445cf52da2e138c4abb53066b94741925703fb490da2c15a84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Taken together there are modest effects",
+      "sha256": "112edb71b7db9e0e228e4e3d62fe33b1db902977f1a1ecb5fd19c8af070d5ec1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1120",
+          "firstSix": "Atrial septum The atrial septum thickens",
+          "sha256": "cf46259d3079a8dc7210773de419f9aa5e5fb34d4e3fb8a6785566e632cb6d53"
+        }
+      ]
+    },
+    "study/73s/sentence/f7ae98668d29e8161c80@f7ae98668d29e8161c80952269f59d169e4049bb7992867cf18fa91cb1154ace": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Annular dilatation likely contributes to the",
+      "sha256": "b970a642f0c3eb6690002f3b33b73bd220823c90ff1d12a278030a109230282f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1119",
+          "firstSix": "The circumferences of all four cardiac",
+          "sha256": "c459d6f10c2d4be5b716c00c274e933f208bd1db7adfc474a50e156a6eb5bfae"
+        }
+      ]
+    },
+    "study/73s/sentence/5382dd91eaf366d0a70b@6b74c131ee7976eff2c3b817717b8a9dd235a3ccc3ba674e1cc4a1921244f073": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1125",
+      "firstSix": "The magnitude of the decline is",
+      "sha256": "65692bb1c7dde10697b22da37c042aa6351b479ca5ea44b15b361a77e2c68419",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1125",
+          "firstSix": "A subsequent report from the BLSA",
+          "sha256": "0881361a0f18876e85c4e612a35429be52d944c2ff76d73644a90980c22dc767"
+        }
+      ]
+    },
+    "study/73s/sentence/c25d9e0399a9879bc121@c25d9e0399a9879bc121383c7690d450222f5cb95d0fbbc6a45e1493d9fdfd5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The sensitivity of the older sinoatrial",
+      "sha256": "a507e16ec5500a9ed8b22f65667241e5d3f5f1934c22f7f7c74ef7e000aeff23"
+    },
+    "study/73s/sentence/c880e53cd4d67db27767@c880e53cd4d67db2776786d534c3f4ade6b7236bd2f1472a9173c5af370e242b": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "ירידה בpulse pressure ג",
+      "sha256": "c0b8f5877bd27ef3542abda9297d4da7e6933fc1530521e9ac4d793572f05f24",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "ירידה בPulse Pressure 63",
+          "sha256": "6d5cd2d05521f7580e149511bd6066c86e6ec9e4ae5b5a058db71920cc05fd99"
+        }
+      ]
+    },
+    "study/73s/sentence/6703054ebc3d03812f6f@6703054ebc3d03812f6fb9b5136d401dfda945b81c7a9b9fef0a52115069909f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "AGING CHANGES IN THE HEART Substantial",
+      "sha256": "1d009925af6a9846991104a0986c11c868c7891386c693202a36303e14174927"
+    },
+    "study/73s/sentence/6b9968aaf1c432c0d8d7@6b9968aaf1c432c0d8d79dfe02ebbadf9f9629c0a6b677b77a87fa6605b9255e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "This pseudonormalization of LV filling is",
+      "sha256": "0660b317ba596e0326f10342bba2f732f4315459d174b6cccf058bf2cdcc85ba"
+    },
+    "question/mcq-f53924935295af3a343850d6/option/3@b8dc90e377dd42278fe6f8d16d88ee82c69f5ff3cddcc6fdab3a865426233405": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1126",
+      "firstSix": "The following equations are pertinent to",
+      "sha256": "3df2043c153452ccffb41dd955b4c45e80675c64517c1c13a721550d679a7a3a"
+    },
+    "study/73s/sentence/c37e956ef33a1886ecdd@c37e956ef33a1886ecdda3d68217da2dde4402ce1a9af8d82c9664b5bd736cfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The stiffer large arteries in older",
+      "sha256": "26fb62236f3c6220df0d547e939708aa118eb9e159473cd2246c0a7b77089301"
+    },
+    "study/73s/sentence/ff976ef0d5dde7069257@ff976ef0d5dde7069257cbee81a579998484ea8fc23be7aef1f7e8f0c6db5282": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The net result of these changes",
+      "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "With aging and arterial stiffening PWV",
+          "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+        }
+      ]
+    },
+    "study/73s/sentence/1bc8f91d32613084b8c1@1bc8f91d32613084b8c1bdbb0efa7c6f91b3d02b8f0641e5ba00faadd9489223": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Aging reduces the capacity of SR",
+      "sha256": "9ed1f751369d9c4c7366b253313c5214f5c82aa409f505ca0ef3dc6811ceadc9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "More modest cellular losses occur at",
+          "sha256": "081e255dc378ef24aec1990423f5b2dae02abadb7f1ad6c208560665c25c39fb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1116",
+          "firstSix": "Those remaining cardiac myocytes are increased",
+          "sha256": "9d67f4787697a246bbbb4bb9fea0f5a07a86500bc7b75a83f821b2db48138441"
+        }
+      ]
+    },
+    "study/73s/sentence/1f335bc9f7331d89a7f1@1f335bc9f7331d89a7f1c2d5a739f0529157b2d52d2e47687b3cbf507a1c301c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "It is often associated with AV",
+      "sha256": "70b695afb19e6e3da349753564ad691ccbccfcb4d9f24c25ade9f4c1e75335b1"
+    },
+    "study/73s/sentence/30114cb4ff83190927a0@30114cb4ff83190927a03f235b88c602906923de2594e90e2f82e5239a969ced": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "However most echocardiographic studies of healthy",
+      "sha256": "d6684a852c259c27bb52353d2da44b2bad707aa9b8877ba37093ecc0040fb2e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1118",
+          "firstSix": "Taken together there are modest effects",
+          "sha256": "112edb71b7db9e0e228e4e3d62fe33b1db902977f1a1ecb5fd19c8af070d5ec1"
+        }
+      ]
+    },
+    "study/73s/sentence/c05adf31edbc8ad62b94@c05adf31edbc8ad62b94824353cb366f1bbb9a49cb2d99332348fbcf399a3db4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The aorta and proximal large arteries",
+      "sha256": "b25f965f7c8aeb04438e6b056c93aa4aab7477fb462fef533c1c1307550f32d4"
+    },
+    "study/73s/sentence/d83d5346f56cd9d67ca3@d83d5346f56cd9d67ca36841be53f4cbc6a52e70ea8493f166842a084e657fb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1126",
+      "firstSix": "Specifically the reduction in peak exercise",
+      "sha256": "2a63ccc8dca872ff133f2f4fcd0911156ac7e8427f093a2b2ab26067e584497e"
+    },
+    "study/73s/sentence/c2b9c2c263ef67ba40f3@c2b9c2c263ef67ba40f3cb05dbe2da804495d058a9752a24791cdbaa809309ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "Aortic strips isolated from older animals",
+      "sha256": "09ba594136b75dd6cd8c53d8e375459617cf69a21003168f15bdb606c6c3a721",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1130",
+          "firstSix": "As the response to direct-acting agents",
+          "sha256": "2e2abf5b2c0b6d0928567ceae724ad42354964ebb47d287dc75adbaaf9d27734"
+        }
+      ]
+    },
+    "question/mcq-0c53b0f7cf2a143c6536201f/option/2@939ca56879eb55b63c2478b4df213fe47cb548fe11808fb508a4a534baec0fd0": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "Transthyretin amyloidosis includes the wild-type 90",
+      "sha256": "bf681ad362b588bf5572d9b22849b2fd8a8c51048cc617189da263db8e58fd8e"
+    },
+    "study/73s/sentence/341788275036ef822ee4@341788275036ef822ee458f355edcc9ecda9c2b5fc00077da5d14526993620cc": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "Transthyretin amyloidosis includes the wild-type 90",
+      "sha256": "bf681ad362b588bf5572d9b22849b2fd8a8c51048cc617189da263db8e58fd8e"
+    },
+    "study/73s/sentence/0bd460cc64db408eaa4b@0bd460cc64db408eaa4be6a3673d6d30628def12cec59b5acafde9b5b144d9f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "This explains in part the relatively",
+      "sha256": "81b8196ac286fe10c1bf46d78e6b25b8202a9cba7435121586e385a96acaf82b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1130",
+          "firstSix": "As FMD is essentially NO-dependent and",
+          "sha256": "8ca17b9e8ba39ac336c05656388c23f2fd1ad534cc0173c07a26503168aadf39"
+        }
+      ]
+    },
+    "study/73s/row/442ee8a349013be5f31a@55b82c51a26d18ddc0b9cf3dbec9ca43e3d3c7b2d97502ef4d847cc06859d816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Those remaining cardiac myocytes are increased",
+      "sha256": "9d67f4787697a246bbbb4bb9fea0f5a07a86500bc7b75a83f821b2db48138441"
+    },
+    "study/73s/sentence/06009c5a8d7cc44a6e89@06009c5a8d7cc44a6e893ec2629c8a312fff369de5b86bf0fc16e2a65d3f7642": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Mitral annulus tissue Doppler has significantly",
+      "sha256": "7f244cf3aa1678385e84a7e861c5407214c6a2a140493e5e2778a3329e64282e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1123",
+          "firstSix": "As would be expected based on",
+          "sha256": "aa2d836b1795e2bac483caa356cbd3fd2614ee1888163cd5ddaaa7f21403c7dc"
+        }
+      ]
+    },
+    "study/73s/sentence/1c7b910192dd8b8f6d26@1c7b910192dd8b8f6d26bd34eda4ac5d31d57337cdd47a57d044adfa860a319d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "Supporting the decline in maximal heart",
+      "sha256": "a002b523313c131b3251dbcc019411d582cff90955093a5501660f8f9ffd96ab"
+    },
+    "study/73s/sentence/d8226578bb45575e90cc@d8226578bb45575e90cccf1625b9436b55547982b52906a2d0d54e6ee10a9456": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "Their results confirmed the findings of",
+      "sha256": "a0fbc8d801a947d501c2320a95a67a78d890c13e95f64facebc7b650beea0968"
+    },
+    "study/73s/sentence/0befdc139c5aa756ae38@0befdc139c5aa756ae38084037ff287c7f5fa8e025d2aea4e362873207bb7ac9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The collagenous weave is thicker and",
+      "sha256": "681c2159323f73462b0a3039ec25868374c3390fd5c90dfa95af278ee8e47d77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1117",
+          "firstSix": "Its physiologic and clinical significance are",
+          "sha256": "a7fb39d95aa4cc5b8d431303b02b7d9ba24f0a40556b7f18aa68b11520df80fe"
+        }
+      ]
+    },
+    "study/73s/sentence/308ca7981033cc53899a@308ca7981033cc53899a5008c87626f3c236d65c306708c7c689b72e32f0d0e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "It is present in up to",
+      "sha256": "a42737af804c17693b8b4249487743692d9bcb8403317386a6b4afb18292de04"
+    },
+    "study/73s/row/694dcfeab599b1d24ea9@694dcfeab599b1d24ea94ff18f146ec2e65259654b69f64d71fb02fa2ee9a908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The degree of valvular regurgitation caused",
+      "sha256": "3bd0167e6b57d7c28cf79d64c9f218a3348098974e4dbcf72c7882e3e2ca044f"
+    },
+    "study/73s/row/259bf7ec09b2aba5ebc6@259bf7ec09b2aba5ebc6c35b7f1d0d06d677e63f4aec4b6dfe959ad50c900c1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "Systolic function In healthy humans no",
+      "sha256": "ad12568c2c385152dd8b9007e6b3350b24e98f11bd0ce1c95dcc3e4921511536",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1127",
+          "firstSix": "However the development of wall motion",
+          "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+        }
+      ]
+    },
+    "study/73s/sentence/db4c07fbfa3ce74bacfe@db4c07fbfa3ce74bacfea7d4f7764f0fd5f9efb5342e3a57b5950a68e3a4c3ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1121",
+      "firstSix": "For healthy adults the equation 208",
+      "sha256": "b03c6ef4033fb889c24ca53d1f713a4170d0a9dba0b92e7127ef46f906aad2cd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1121",
+          "firstSix": "However as will be discussed in",
+          "sha256": "304ea1bdc35b9b716be90eabd60ba5f5ee5a889a228930af866aab51dcb18be9"
+        }
+      ]
+    },
+    "study/73s/sentence/a01cd70fe7ba13add549@a01cd70fe7ba13add549fa1c5c514d33d84d66afe84205c89cd54a30658f978a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Training for a marathon with thrice-weekly",
+      "sha256": "ef45abf7b1740690b63466b70ef15c79bf6a0ef4ec855e49f7c6e5d3c96b83ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "This suggests that the aging changes",
+          "sha256": "1f4973e4df27258a14415f276812cd1833ed0ac77fd511cd2c5ba17bae9d6c43"
+        }
+      ]
+    },
+    "study/73s/sentence/933e64c56f82fe8f5314@933e64c56f82fe8f531478369fd71a7808ed77a46e30e4f9f7dc8fa5934b56cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1129",
+      "firstSix": "Elastin becomes fragmented in the internal",
+      "sha256": "43d2861ff56344d9e9bc0a409fea32055989fabaab1e2361d9f57a86c1209f6b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1129",
+          "firstSix": "Collagen content increases and becomes increasingly",
+          "sha256": "d116bf3e385073651afde548b38a4c2333e293fd421e93cf08605fcf3a2a35cc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1129",
+          "firstSix": "Calcification of the media is also",
+          "sha256": "b6e58c2a7e263d78de716436968be1317340f8e48ae281ece1a9945c3d3a1caf"
+        }
+      ]
+    },
+    "study/73s/sentence/ca2ebccfb9af3291d592@ca2ebccfb9af3291d5922b74c4256c81b2a98cad49bd6543396e989deca51528": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "The age-related increases in arterial stiffening",
+      "sha256": "68e9d2e1b75f49c3b4ade50ace319f21c80f7c56cc4b35a9adf473afc45adb3f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "Crosssectional studies show that markers of",
+          "sha256": "470dca815a6eaa8897cf32c3ae0983201a09dbab53ac72b393ebad1426a23ed7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "Increased PWV was associated with sarcopenia",
+          "sha256": "7253a77e4aac17bbf4a39fe7458f6691580caad7ccbf493abc8832443d3c74cb"
+        }
+      ]
+    },
+    "study/73s/sentence/aaa75188f17c058f1fc7@aaa75188f17c058f1fc7c44a71102d706eebdeec1c27fc0c0c40e69f55c1aed0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1125",
+      "firstSix": "The responsiveness is decreased to some",
+      "sha256": "4332333af6705043cfda88c0ebe00a3a31ab98242bb58d91b0c286ec8c4ed69e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1125",
+          "firstSix": "These agents may require higher doses",
+          "sha256": "9a31562ca1082a60e28923d9913bc35d9403097f14980fafd683784abb4d751e"
+        }
+      ]
+    },
+    "study/73s/sentence/ecc2adabb7ff863cf9d2@ecc2adabb7ff863cf9d23c947f6a0337aef69a7dc0af0d5ab930dc9fc3907fc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1123",
+      "firstSix": "However as things worsen LA pressures",
+      "sha256": "35c0e531fa92e737b6d7c6afc1300b51fd2ee183d6cf9e5818a8e881385c3f0a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1123",
+          "firstSix": "This pseudonormalization of LV filling is",
+          "sha256": "0660b317ba596e0326f10342bba2f732f4315459d174b6cccf058bf2cdcc85ba"
+        }
+      ]
+    },
+    "study/73s/sentence/b31bbc85b5f9344c7016@b31bbc85b5f9344c7016e78099f55de6e6ccc2f35fcb5c342e6e9de15888ebb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "Thus the age-related arterial stiffening results",
+      "sha256": "81abddcc1a0524547135f10bb571a0feee33890d5f777aaeeb2e728a0421d42b"
+    },
+    "study/73s/sentence/d4afd156b117af22eae5@d4afd156b117af22eae52418613fd350273074868fbfa4d876696451449f7c42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1131",
+      "firstSix": "With aging and arterial stiffening PWV",
+      "sha256": "b185f23047ee0e091d187840d648681077ea88e787ab84d08d250dccce799760"
+    },
+    "study/73s/sentence/bab2cb97c5cf8b701793@bab2cb97c5cf8b7017935d6d1b5d14f5853f326a2479697796fd4867e73576cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Coronary arteries With aging the coronary",
+      "sha256": "5e556f35059f37ac0097680ed9a336bcea007f936d43a8c8d7c5b53c56559961",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1116",
+          "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+          "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+        }
+      ]
+    },
+    "question/mcq-f6a934085589d01c76d9730c/option/3@77672dd70d103f972ba6a1168eb9570ac7389a3aa9ac8fd3c5f2b13c8d3b1d97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1130",
+      "firstSix": "Clinical Implications of the Age-related Changes",
+      "sha256": "1d506ccfa10ee25dc009862f0ff8a6a253f8de3e78f8bff620be950bbec5e434",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1131",
+          "firstSix": "The net result of these changes",
+          "sha256": "cd4a67920ee21a25d5ed3c0bb7bd3d6de7d49d4ad43b0d24ddda8dd20c4e1949"
+        }
+      ]
+    },
+    "question/mcq-16df878cdfb1631a3395a00d/opening@8f06f4511120aa037deaad9a2b8ae3e9e1172fb8ab322799d03ca4f57e7dc90d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1118",
+      "firstSix": "Most echocardiographic and autopsy studies have",
+      "sha256": "d276d16564ca94f4ae2dc26c6678aed62b1983b6e3e37eeffe4a2ce747f104d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1121",
+          "firstSix": "Prolongation of PR QRS QT left",
+          "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef"
+        }
+      ]
+    },
+    "study/73s/sentence/f23b7feb02f8ac56dd44@f23b7feb02f8ac56dd44366f60b4cf6012da80de81ec53dfcfd7873b56c73f31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In the CHS the prevalence of",
+      "sha256": "b839b7119a6dffb47f357b522a5b65926decf389188ab58123e396c7f3b6a8fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1127",
+          "firstSix": "However the development of wall motion",
+          "sha256": "6414962c29add14c7119684a44e23d88ee3724bcdd8523f535f7e6aee9cf393b"
+        }
+      ]
+    },
+    "study/73s/sentence/e05f4504ee51b286099a@e05f4504ee51b286099ac33fc1f11760f96f5989fc45c9ed8dbdee10986552ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At doses that increased heart rate",
+      "sha256": "bd53cf1b24df2fa09c68e30500737a7e455fa6043221e6e6078cc67f9bd5798a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1122",
+          "firstSix": "Administration of sympathomimetic agents to healthy",
+          "sha256": "04d79ffc61fa123499bdf9d0d93946ad31a8fdb5b544da8c0022c72ec10150b5"
+        }
+      ]
     }
   },
   "corrections": {
@@ -594278,8 +595844,8 @@
       "change": "ccf60866a8672636c9225721e6754c977239b9958e2b1e2248631676cef3809c"
     },
     "question/mcq-0c53b0f7cf2a143c6536201f": {
-      "issue": "lost-facts-2612/mcq-0c53b0f7cf2a143c6536201f",
-      "change": "c5046aaf383030e2a9d62ef962cc66bd89fc3ecdf5a6246d28e0599d6762bdb0"
+      "issue": "t13-2712/s73/mcq-0c53b0f7cf2a143c6536201f",
+      "change": "cad0c15334f55d1167ed6cd6f106d0b6c4ef5010526709c5e3919004c8d8c6eb"
     },
     "question/mcq-0c5cda2a5fce0756ed45bda4": {
       "issue": "explanation-contrast",
@@ -595390,8 +596956,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-16df878cdfb1631a3395a00d": {
-      "issue": "explanation-contrast",
-      "change": "b2397755fac61c08b37c19faa2b161f880bbc378a5f2329371e682cb16c4d5cd"
+      "issue": "t13-2712/s73/mcq-16df878cdfb1631a3395a00d",
+      "change": "d7bb469fcc8bb3b09782fdc11507ffbbfd37e96aa8b2e872c0ad56da10e39c07"
     },
     "question/mcq-16e126b6ab3b5634c6c662d4": {
       "change": "1aa5fb1c456e9da3ac41f4b04a7be0b1e82456540d3c2910707c9186e29098de",
@@ -601426,8 +602992,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-4e2417775585d9f2c69c5ea2": {
-      "change": "7de15f266293f87f269b2665bcf69e4aa59924a3ba75070812fd9318c01b1df4",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s73/mcq-4e2417775585d9f2c69c5ea2",
+      "change": "7cdd239beeb1d3cbb3965bceeb03c359ef436ce99992132b9c745969fafc9ff7"
     },
     "question/mcq-4e247703738a586b8ed8ec4a": {
       "change": "56ebd72b5b7357b2ffa3e4fc05ff5fc40388721df008c1b8fb2b653c7e2915ea",
@@ -603970,8 +605536,8 @@
       "change": "a6a90d701173924f6f488aa6d7b0215bfaf1380f97f8d29f5f0caed2e743a539"
     },
     "question/mcq-64d4ad4ec18962c15d27efb3": {
-      "issue": "laneC-C1/coordinator-rewrite",
-      "change": "8154d4ee7644e9886b9d4573c66fdff94021fdb4f88241033437d34344281ba0"
+      "issue": "t13-2712/s73/mcq-64d4ad4ec18962c15d27efb3",
+      "change": "0de149d35de2c5f0c36d70d0cc954975073bc843c4f00b21585c9d8867603502"
     },
     "question/mcq-64db346929919698e69ae1c1": {
       "issue": "explanation-contrast",
@@ -604054,8 +605620,8 @@
       "change": "62d98f3bcde73896bf8be76c401a957af4b7568a504cb5cf2be7f5a56c8de8af"
     },
     "question/mcq-658204486ccbe771d799fa34": {
-      "issue": "C40",
-      "change": "b3d64e274141527b8de1fabee0d1492dbdd1f20486dae8e300894f5280ca9f34"
+      "issue": "t13-2712/s73/mcq-658204486ccbe771d799fa34",
+      "change": "ae75097843dae7120e094601e233f869a2600f902add8954cc42bc74b7eef15f"
     },
     "question/mcq-658be1839003f4c09b57fb15": {
       "change": "ae5255a0f23aa1a0b9380be1d648bc889205e56a6bd500090210229a1e2066d5",
@@ -618926,8 +620492,8 @@
       "change": "a4ce6971364da0adbd6cd226066e1307553550ac9f4cd8e5ef36a5992b8b649e"
     },
     "question/mcq-f121837cfb50e262575eef98": {
-      "issue": "C40",
-      "change": "dfa44f717b15c98ffdad4bf126e4cc413c7edefbad04aff89c44c144dbd21ca1"
+      "issue": "t13-2712/s73/mcq-f121837cfb50e262575eef98",
+      "change": "a38bf6cd6211162e645711242a3f5304f6e4f936690a6f881469e5c22c308ce9"
     },
     "question/mcq-f125685f5421d96340db5a8a": {
       "issue": "law-2612/slaw3/mcq-f125685f5421d96340db5a8a",
@@ -619510,8 +621076,8 @@
       "change": "dd341cedcf0f1d087cc2622422389e1b4e31e0d21c39e014dba8a7f30a04bb85"
     },
     "question/mcq-f6a934085589d01c76d9730c": {
-      "issue": "official-explanation",
-      "change": "29edee1afca1e363684069af2ae6aa92d094ac801b6cb8502774bed70d5e55d8"
+      "issue": "t13-2712/s73/mcq-f6a934085589d01c76d9730c",
+      "change": "320280251f6e5dab52e20c87b23a23eaaf283187d1f0117b80bd33279c291a2b"
     },
     "question/mcq-f6af8f01445c5964e0d63c90": {
       "issue": "parked-unchecked-16.12.2026",
@@ -626762,8 +628328,8 @@
       "change": "51c47962c3abe5f22a81942e020987c7b856d39105a33dffbb47183000062f1e"
     },
     "study/73s": {
-      "issue": "lost-facts-2612/73s",
-      "change": "3c6b786e5e4c6a1803c278bc31bfe120cb9030c9bc1d53d1d645c2f8ab6c554f"
+      "issue": "t13-2712/s73/73s",
+      "change": "0c909d8e3820eed7449ef520de25e41b9d784303d4536d1c6d28b233f2b05113"
     },
     "study/74s": {
       "issue": "lost-facts-2612/74s",
@@ -627176,6 +628742,10 @@
     "question/mcq-e684643f357998a41ecbf2b4": {
       "issue": "law-2612/slaw3/mcq-e684643f357998a41ecbf2b4",
       "change": "3479932a8ffddc11595213ce510f2bb3129b91b45a5787bc098d2658283bdeb0"
+    },
+    "question/mcq-f53924935295af3a343850d6": {
+      "issue": "t13-2712/s73/mcq-f53924935295af3a343850d6",
+      "change": "f22eaed4d6b0017845a33462acb34a244d3b49e099aef974e70114a1eca672dd"
     }
   }
 }
