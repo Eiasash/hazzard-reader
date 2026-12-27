@@ -758,6 +758,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     for(const row of fold.querySelectorAll('p')){labelPageOwners(row);HazzardChapterLabel.references(row,sitting);linkRow(row);}
     section.append(fold);
+    HazzardChapterContent.cleanSourceGaps(fold);
   }
 
   // The next study step stays visible even when the supporting citations are folded.
@@ -811,7 +812,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     line.classList.add('mcq-ref-bar');
     line.querySelector('[data-reader-metadata="ref-links"]')?.remove();
     if(refPara&&row)row.hidden=true;
-    const same=href=>{const url=new URL(href,location.href);url.searchParams.delete('evidenceCue');url.searchParams.delete('evidenceKey');return url.href;};
+    const same=href=>{const url=new URL(href,location.href);HazzardEvidence.clearEvidence(url);return url.href;};
     const proofLinks=[targets.readHref,targets.refLinkHref,...(targets.extraReadLinks||[]).map(link=>link.href)].filter(Boolean);
     for(const link of content.querySelectorAll('a[href]')){
       const proof=proofLinks.find(href=>same(href)===same(link.href));

@@ -402,7 +402,7 @@ function teachingMatch(record,id,medicine=false){
   if(!root)return null;
   const needle=cue.split(' ');
   const tokens=/[\p{L}\p{Nd}]+/gu;
-  for(const block of root.querySelectorAll('p,li,td,th,h2,h3,h4,figcaption,figure>.reading-table-title,.memory-aid-cue,.hook-heading strong,dt,dd')){
+  for(const block of root.querySelectorAll('p,li,td,th,.cell-line,h2,h3,h4,figcaption,figure>.reading-table-title,.memory-aid-cue,.hook-heading strong,dt,dd')){
     if(HazzardRevisionFocus.hides(block)||block.closest('.study-test,.exam-links,.exam-count,.chapter-exam-membership,.chapter-sources,.reading-source-former,.study-question-row,.read-inline-question,.memory-aid-source')||
         block.querySelector('p,li,td,th')&&!(review&&block.matches('li')))continue;
     const map=blockTextMap(block,block.matches("figure>.reading-table-title"));
@@ -459,29 +459,57 @@ function teachingMatch(record,id,medicine=false){
 async function landEvidence(node,url){
   const cue=url.searchParams.get('evidenceCue')||'',key=url.searchParams.get('evidenceKey')||'';
   if(!cue&&!key)return false;
-  const words=new Set((key.toLowerCase().match(/[\p{L}\p{N}]{4,}/gu)||[]));
-  const page=url.hash.match(/^#(?:exam-)?p(\d+)(?:$|-)/)?.[1];
-  const pageNode=page?host.copy.querySelector('#p'+page)||node:node;
-  const markers=[...host.copy.querySelectorAll('[id]')].filter(e=>/^p\d+$/.test(e.id));
-  const end=page?markers.find(el=>pageNode.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING):null;
-  const blocks=[...host.copy.querySelectorAll('p,li,td,th')].filter(el=>
-    !HazzardRevisionFocus.hides(el)&&
-    !el.closest('[data-reader-metadata],.reading-table-title,.chapter-sources,.reading-source-former,.study-test,.study-question-row,.chapter-exam-membership,.exam-links,.exam-count')&&
-    !el.querySelector('p,li,td,th')&&
-    (!page||pageNode.contains(el)||el.contains(pageNode)||pageNode.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING)&&
-    (!end||el.compareDocumentPosition(end)&Node.DOCUMENT_POSITION_FOLLOWING));
-  const normalize=text=>text.replace(/\s+/g,' ').trim().toLowerCase();
+  const first=url.searchParams.get('evidencePages')?.match(/^(\d+)-(\d+)$/)||
+    url.hash.match(/^#(?:exam-)?p(\d+)(?:$|-)/);
+  if(!first)return false;
+  const page=host.copy.querySelector('a.pg#p'+first[1]);
+  if(!page)return false;
+  const table=url.searchParams.get('evidenceTable');
+  const frame=/^\d+-\d+[a-z]?$/.test(table||'')&&host.copy.querySelector('.reading-table-frame[data-printed-object="table '+table+'"]');
+  // Some intervening page marks belong to a table placed after its first
+  // mention. A lower numbered page cannot end this citation.
+  const follows=(start,end)=>start.compareDocumentPosition(end)&Node.DOCUMENT_POSITION_FOLLOWING;
+  const end=[...host.copy.querySelectorAll('a.pg[data-page]')].find(el=>
+    Number(el.dataset.page)>Number(first[2]||first[1])&&follows(page,el));
+  const {extractCompanionTokens:tokens,scoreCompanionCandidate:compare}=HazzardChapterContent;
+  const [choice,lead]=key.split('**');
+  const query=tokens(key,true),answer=tokens(choice,true),point=tokens(lead||choice,true);
+  const needle=cue.replace(/\s+/g,' ').trim().toLowerCase();
+  const marked=host.copy.querySelector('#'+CSS.escape(url.hash.slice(1)))?.closest('p,li,tr');
   let best=null;
-  for(const block of blocks){
-    const map=blockTextMap(block),text=map.text;
+  for(const block of (frame||host.copy).querySelectorAll('tr,p,li')){
+    if(!frame&&(!follows(page,block)&&!block.contains(page)||end&&!follows(block,end)))continue;
+    if(block.closest('[data-reader-metadata],.reading-table-title,.chapter-sources,.reading-source-former,.study-test,.read-inline-question,.study-question-row,.chapter-exam-membership,.exam-links,.exam-count')||
+        !block.matches('tr')&&(block.closest('tr')||block.querySelector('p,li,td,th')))continue;
+    const row=block.matches('tr'),map=row?null:blockTextMap(block);
+    const text=row?[...block.cells].map(cell=>cell.textContent).join(' '):map.text;
     if(!text.trim())continue;
-    const at=cue?text.toLowerCase().indexOf(normalize(cue)):-1;
-    const score=[...new Set(text.toLowerCase().match(/[\p{L}\p{N}]{4,}/gu)||[])].filter(word=>words.has(word)).length;
-    if(at>=0){await landOnMatch(mappedRange(map,at,normalize(cue).length)||block,block);return true;}
-    if(!best||score>best.score)best={block,score};
+    const at=needle?text.toLowerCase().indexOf(needle):-1;
+    if(at>=0&&!/^(?:table|figure)\s+\d+[-–]\d+[a-z]?$/i.test(needle)){
+      if(row)await landOnPassage(block);
+      else await landOnMatch(mappedRange(map,at,needle.length)||block,block);
+      return true;
+    }
+    // A row keeps its patient and its comparison together. In running prose
+    // use the reader's sentence offsets, even across inline terms and marks.
+    const units=row?[{text}]:HazzardHighlighter.sentences(text);
+    for(const unit of units){
+      const words=tokens(unit.text);
+      const focus=compare(unit.text,words,answer,[]);
+      const overlap=compare(unit.text,words,query,[]);
+      const main=compare(unit.text,words,point,[]);
+      const hits=[...words.words].filter(w=>query.words.has(w));
+      const score=(overlap+focus+main+(block===marked?6:0))/(1+words.words.size/50);
+      // A number, a common word or a single stem cannot justify a highlight.
+      if(!(frame&&hits.length)&&!(marked===block&&hits.length>=2)&&
+          !(hits.length>=2&&main>0&&(focus>=4||overlap>=10)))continue;
+      if(!best||score>best.score)best={block,score,range:!row&&mappedRange(map,unit.start,unit.text.trimEnd().length)};
+    }
   }
-  if(best?.score){await landOnPassage(best.block);return true;}
-  return false;
+  if(best?.range)await landOnMatch(best.range,best.block);
+  else if(best)await landOnPassage(best.block);
+  else await landOnMatch(frame||marked||node);
+  return true;
 }
 async function landOnPassage(node){
   if(HazzardRevisionFocus.hides(node))HazzardRevisionFocus.sync(!!node.closest('[data-reading-quick-only]'));

@@ -277,6 +277,12 @@ function layOutReadableBlocks(root,{book=false}={}){
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
       for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
     }
+    if(!book&&block.dir==='rtl'&&block.matches('p')&&text.length>240){
+      for(const {node,start} of pieces){
+        if(!start||edges.has(start)||!node.parentElement.closest('strong')||!/[.;:]\s+$/u.test(text.slice(0,start))||!safe(start))continue;
+        edges.add(start);cuts.set(start,'paragraph');
+      }
+    }
     // Label transitions remain part of their original passage and mark.
     if(!book&&block.closest('.study-current-practice,.reader-guidance')&&!block.querySelector('p,li,.reader-guidance')){
       for(const part of text.matchAll(/(?:^|[.!?;]\s+)(?:Exam|Now|In Israel|לבחינה|כיום|בישראל):/giu)){
@@ -1134,6 +1140,13 @@ function cleanSourceGaps(root){
     if(!isProseNode(source))continue;
     const block=source.closest(selector);
     if(block&&(block===root||root.contains(block)))blocks.add(block);
+  }
+  // A citation in bold or a link may have its brackets in neighbouring
+  // text nodes. Preserve their offsets exactly as for a moved source.
+  for(const item of root.querySelectorAll('strong,b,.answer-sources a[href]')){
+    if(!/^(?:(?:see )?(?:fig(?:ure)?|table)s?\.?\s+\d|(?:p{1,2}\.\s*)?\d)/i.test(item.textContent.trim()))continue;
+    const block=item.closest(selector);
+    if(block&&(root===block||root.contains(block))&&/[(\[]\s+|\s+[,.:;)\]]/.test(block.textContent))blocks.add(block);
   }
   for(const block of blocks)cleanBlock(block,selector);
 }

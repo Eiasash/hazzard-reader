@@ -1008,6 +1008,39 @@ window.HazzardEvidence = (() => {
       return response.json();
     }).then(index=>targetIndex=index).catch(()=>{loadingTargets=null;return {};});
   }
+  // A numbered table can move to its first mention, and a named exam
+  // anchor has no page number in its hash. Keep both limits of the printed
+  // citation with the link. Never extend the search to the whole chapter.
+  function evidenceLink(href,targets,proof,answer){
+    if(!href)return href;
+    const url=new URL(href,location.href);
+    if(url.hash==='#study-target'&&url.searchParams.has('focus'))return href;
+    const anchor=url.hash.slice(1),chapter=url.searchParams.get('chapter');
+    const match=proof?.locations.find(loc=>loc.anchor===anchor&&loc.chapter===chapter);
+    const page=Number(match?.page||anchor.match(/^(?:exam-)?p(\d+)(?:$|-)/)?.[1]||
+        (anchor===targets.readAnchor&&targets.readChapter===chapter?targets.readPage:0));
+    if(!page||!/^\d+$/.test(chapter))return href;
+    const first=match||proof?.locations.find(loc=>loc.page===page);
+    const tables=targets.parsed?.objects.filter(o=>o.chapter===chapter&&o.kind==='table')||[];
+    // An image reference can now be an ordinary typed table in this chapter.
+    const singleTable=tables.length===1&&targets.parsed.ranges.length===1;
+    if(!first&&!singleTable)return href;
+    const span=targets.parsed?.ranges.find(r=>r.start<=page&&page<=r.end);
+    let start=page,end=page;
+    const inside=n=>span&&n>=span.start&&n<=span.end&&proof?.locations.some(loc=>loc.chapter===chapter&&loc.page===n);
+    while(inside(start-1))start--;
+    while(inside(end+1))end++;
+    if(singleTable)url.searchParams.set('evidenceTable',chapter+'-'+tables[0].num);
+    url.searchParams.set('evidencePages',start+'-'+end);
+    if(first?.cue)url.searchParams.set('evidenceCue',first.cue.slice(0,350));
+    const key=[answer,proof?.query].filter(Boolean).join(' ').slice(0,1400);
+    if(key)url.searchParams.set('evidenceKey',key);
+    return url.pathname+url.search+url.hash;
+  }
+  function clearEvidence(url){
+    for(const name of ['evidenceKey','evidenceCue','evidencePages','evidenceTable'])url.searchParams.delete(name);
+    return url;
+  }
   function teachingLink(id,anchor,original=''){
     const record=targetIndex?.[id]?.[anchor];
     if(!record)return record===null?'':original;
@@ -1016,7 +1049,7 @@ window.HazzardEvidence = (() => {
     url.searchParams.set('chapter',chapter);
     url.searchParams.set('examBack','1');
     url.searchParams.set(study?'studyQ':'citationQ',id);
-    url.searchParams.delete('evidenceKey');url.searchParams.delete('evidenceCue');
+    clearEvidence(url);
     if(mode.startsWith('ima-harrison-'))url.searchParams.set('lawCard',mode);
     else{
       url.searchParams.delete('lawCard');
@@ -1080,5 +1113,5 @@ window.HazzardEvidence = (() => {
     const passage=direct||target.extraReadLinks?.find(link=>link.page&&link.kind==='support')?.href||'';
     return {studyHref,readingHref:studyHref||passage};
   }
-  return {teachingTargets,teachingLink,pointCitations,readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,questionReading,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,decorate,addPassages,backControl,studyIds,isRebuilt};
+  return {teachingTargets,teachingLink,evidenceLink,clearEvidence,pointCitations,readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,questionReading,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,decorate,addPassages,backControl,studyIds,isRebuilt};
 })();

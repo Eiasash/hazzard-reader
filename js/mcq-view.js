@@ -444,17 +444,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const resolved=HazzardEvidence.resolveReferenceTarget(q,ref,bookChapters,practice);
       const reading=HazzardEvidence.questionReading(q,resolved,evidence.studyPassages,harrisonSummaries,ref);
       const proof=HazzardEvidence.companionPassages(q,ref,resolved,bookChapters);
-      const key=[q.o?.[q.c],proof?.query].filter(Boolean).join(' ').slice(0,1400);
-      const withEvidence=href=>{
-        if(!href)return href;
-        const url=new URL(href,location.href);
-        if(url.hash==='#study-target'&&url.searchParams.has('focus'))return href;
-        const page=Number(url.hash.match(/^#(?:exam-)?p(\d+)(?:$|-)/)?.[1]||url.searchParams.get('studyP'));
-        const cue=proof?.locations.find(loc=>loc.page===page)?.cue;
-        if(cue)url.searchParams.set('evidenceCue',cue.slice(0,350));
-        if(key)url.searchParams.set('evidenceKey',key);
-        return url.pathname+url.search+url.hash;
-      };
+      const withEvidence=href=>HazzardEvidence.evidenceLink(href,resolved,proof,q.o?.[q.c]);
       return {...resolved,...reading,readHref:withEvidence(resolved.readHref),refLinkHref:withEvidence(resolved.refLinkHref),
         extraReadLinks:resolved.extraReadLinks.map(link=>({...link,href:withEvidence(link.href)})),
         studyHref:withEvidence(reading.studyHref),sourceChapter:q.chapter,supportOnly:!!practice?.support};
