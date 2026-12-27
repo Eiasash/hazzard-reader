@@ -251,7 +251,7 @@ Frail patients may develop postprandial hypotension with confusion or syncope. M
 
 During **bed rest**, muscle mass declines up to **5% per week**, and strength may fall nearly 40% by 6 weeks. Early mobilization, exercise, nutritional supplements and stopping offending drugs limit the loss.
 
-**Anticholinergics** easily cause confusion, dry mouth, constipation and urinary retention, above all with a weak bladder muscle.
+**Anticholinergics** easily cause confusion, dry mouth, constipation and urinary retention, above all with a weak bladder muscle. One reason: with age the muscarinic receptors can no longer be upregulated when an anticholinergic drug blocks them.
 
 In old age, antidopaminergic drugs more often cause **parkinsonian rigidity**, poverty of movement, and tardive dyskinesia, whereas acute dystonia is relatively rare. Early Parkinson disease may add risk.
 

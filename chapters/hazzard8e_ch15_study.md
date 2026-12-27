@@ -246,6 +246,7 @@ Give every older patient simple, harmless measures against delirium and falls.
 
 - **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
 - A head injury and more than one vomit, a seizure, a focal sign, or a GCS below 15 after 2 hours: head CT within 1 hour.
+- **Also within 1 hour:** a GCS of 12 or less on arrival, a suspected open or depressed skull fracture, or any sign of a basal skull fracture: hemotympanum, bruising around both eyes, CSF from the ear or nose, or bruising behind the ear (Battle sign).
 - A head injury from age 65 with any loss of consciousness or memory: head CT within 8 hours.
 - **Numb or weak hands** can mean cord injury, even when the CT is normal: add an **MRI of the neck** now<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
 

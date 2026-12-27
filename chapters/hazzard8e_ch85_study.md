@@ -28,7 +28,7 @@
 
 **Few symptoms do not mean mild disease.** He feels acid and pain less, while the damage tends to be worse.
 
-**Why the damage is worse:** his esophagus moves less, its lower sphincter is weak and short, he has less saliva, his stomach empties slowly, and a hernia or a bent back lets the acid up. The acid itself is not raised.
+**Why the damage is worse:** his esophagus moves less, its lower sphincter is weak and short, he has less saliva, his stomach empties slowly, and a hernia or a bent back lets the acid up. The acid itself is not raised. These changes of the aging esophagus are called **presbyesophagus**.
 
 **Endoscopy first.** The book wants it early, as the first test in every old patient with suspected reflux. A PPI trial misleads: sensitivity 78%, specificity 54%. In chest pain that is not from the heart it is 80% and 74%.
 
@@ -199,8 +199,11 @@ Without a PPI 42% of these patients bleed again within 7 years.
 - An ulcer forms most often where the stomach joins the intestine.
 - Bloating and diarrhea after meals with fat in the stool: bacteria grow in the blind loop. They also use up vitamin B12<span class="study-source-link"> (Hazzard p. 419)</span>.
 - Pain and bloating 20 to 60 minutes after a meal, better after he vomits bile: the loop is partly blocked.
+- **Dumping:** cramps, diarrhea and tachycardia 15 to 30 minutes after a meal. The late form comes after 90 minutes to 3 hours, with sweating and light-headedness from hypoglycemia.
+- **Deficiency** of iron, vitamin B12 and folate. Vitamin D and calcium are absorbed poorly too, so he gets both for good.
+- **Cancer** of the gastric stump is more common from 15 years after the operation.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1324">Hazzard pp. 1324–1327</a>, <a href="?chapter=85#p1330">p. 1330</a>; Harrison 22e, pp. 317, 2533.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1324">Hazzard pp. 1324–1327</a>, <a href="?chapter=85#p1330">p. 1330</a>; Harrison 22e, pp. 317, 2533.; Harrison 22e, p. 2534</p>
 
 ## H. pylori: find it, treat it, prove that it is gone
 
@@ -276,6 +279,8 @@ In intensive care a PPI prevents stress ulcers in patients at high risk: on a ve
 
 **Or he only faints.** In old age the first sign may be a faint, a fall in pressure when he stands, chest pain, a stroke or TIA, or delirium.
 
+**How often:** admissions for acute upper gastrointestinal bleeding rise 30-fold from the third to the ninth decade of life, and 70% of the episodes come after age 60.
+
 **In this order**
 
 - **Fluids and blood first.** Hold the anticoagulant. No endoscopy until his circulation is stable.
@@ -303,6 +308,8 @@ The book gives blood above 8 g/dL too, when he is short of volume or has severe 
 | **2b: a clot** | 22% / 7% | Case by case, after washing |
 | **2c: a flat spot** | 10% / 3% | No |
 | **3: a clean base** | 5% / 2% | No |
+
+**The most severe bleeding** can come from a large posterior duodenal ulcer, which erodes the gastroduodenal artery, or from an ulcer on the lesser curve of the stomach, over branches of the left gastric artery.
 
 **Can he go home?** The **Glasgow-Blatchford** score needs no endoscopy: urea, hemoglobin, pressure, pulse, black stool, a faint, liver disease and heart failure. It runs from 0 to 23.
 
