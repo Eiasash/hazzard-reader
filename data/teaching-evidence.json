@@ -603352,12 +603352,6 @@
       "firstSix": "The use of nonselective β-blockers seems",
       "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
     },
-    "study/85s/row/babf7004ac6ae9dc9660@c6f0350f2a518b6f85c92a99c8fe9edd158874fe657a88b85b69326e3b05f956": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "Active bleeding reduces specificity but not",
-      "sha256": "7a9b7bfcfffcd88b104902bca8193f944ca1f0843eeb7e69305d999c3267fcf0"
-    },
     "study/85s/sentence/3781ac98c89d457d5116@3781ac98c89d457d51168e5f30452bda80935c2352a07e2577ed8d6096b1545b": {
       "source": "Harrison 22e",
       "locator": "p. 2521",
@@ -604372,12 +604366,6 @@
       "firstSix": "Older patients report fewer typical symptoms",
       "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87"
     },
-    "study/85s/row/a16c6714a667ab6f3671@a16c6714a667ab6f3671382d66d465c0b538233f4d85664615fee14b9a063367": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "Sensitivity reduced by acute peptic bleeding",
-      "sha256": "10efe19fedc7594bfda8ff18f4182094db19a9e8160d48f3d3b09982d3969c9d"
-    },
     "study/85s/sentence/ece27df8aea6d20251b6@ece27df8aea6d20251b632c6f0c59c9d4560215de48cc5c826a3aa83700c5380": {
       "source": "Hazzard 8e",
       "locator": "p. 1333",
@@ -605232,20 +605220,6 @@
       "firstSix": "The injurious gastroduodenal effects of NSAIDs",
       "sha256": "2fb2442256fafaf2455d837f4c5252a5eb1641ca5493e746f568e040791e0447"
     },
-    "study/85s/row/babf7004ac6ae9dc9660@3957cf2a081659403e3777fdfce7446b9806cc5609a4bf976b6969ac7e57b68b": {
-      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Since PPIs can result in false-negative",
-      "sha256": "ce052588bacc832be52318c567116b2e967c5baaf0d0e2a77818a9fdfb51866c",
-      "also": [
-        {
-          "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "Patients should also avoid bismuth and",
-          "sha256": "61449466224413b252abf3703f99b0261e421aa6bec130b0d8204635b774d062"
-        }
-      ]
-    },
     "study/85s/sentence/9a7ddbfcf9c17d2197dd@9a7ddbfcf9c17d2197dda2aa5d652c6b01e32d463b9bf0d2851c8ac2e5cc2f49": {
       "source": "Hazzard 8e",
       "locator": "p. 1324",
@@ -605623,12 +605597,6 @@
       "locator": "p. 1327",
       "firstSix": "However the biopsy site needs to",
       "sha256": "19fa85cb9528a340736d312b1776fc799896e733fda971737149f2bcf7f2535a"
-    },
-    "study/85s/row/22314ae1c0d1c94957f1@22314ae1c0d1c94957f13572a816e546026dd61d3b8090fabe7fa7f4b5af13c3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "False-negative related to PPIs bismuth antibiotics",
-      "sha256": "76f189bce567840da5a7633fca08de0ec3b7d1ab4f446b43b668079a91f54827"
     },
     "study/85s/sentence/e90fd6959686e849dbfb@e90fd6959686e849dbfbd626abc50418d608d0c27ebfb6470178307693d4b5f6": {
       "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
@@ -608503,26 +608471,6 @@
           "locator": "PDF p. 2",
           "firstSix": "גילאי שנתיים עד74 שנים מנת חיסון",
           "sha256": "0d97bcd4e67853e028381643b8d2faa69892d836c136d9c1f7f7794424a46d3d"
-        }
-      ]
-    },
-    "study/108s/row/ad256e5d5bee6273cb79@ad256e5d5bee6273cb799e6074da38edce48b9c5687e0c4e9586d5e999f3efa3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "A wide variety of symptoms including",
-      "sha256": "b3a3266407891b29d5875762f8bf75f5f0fbb65b9b3aa4617d0fcfc55d3c115d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1738",
-          "firstSix": "Other notable clinical features include lymphopenia",
-          "sha256": "18776bc502f988caeb9fff92f2000be439f04aa7bb6846f4767afa75660afc82"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1738",
-          "firstSix": "There is evidence that older adults",
-          "sha256": "b143ae6c716e55a7e00f7853209c27c3944c1563f923eaec1b289a855663d511"
         }
       ]
     },
@@ -611526,12 +611474,6 @@
         }
       ]
     },
-    "study/74s/row/4bc0f486eb53be47b0e2@a135a591efbba02ef9ebc11a7204c5ecd81ed9ffb2558da671f35054bf6c4ea2": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Renal impairment see sections 4.4 and",
-      "sha256": "c8108e800d14cf61dbc7ab4193428b5b95c4225b743de896f10d25d3acbcff21"
-    },
     "study/74s/row/089075bf8f969d1334a1@7c860762a4eb7515b5e684001d6d37f932e0c4fb465eb82e9465a2baab839e8a": {
       "source": "guidelines/ESC-2023-ACS-guideline.pdf",
       "locator": "PDF p. 32",
@@ -611903,26 +611845,6 @@
           "locator": "PDF p. 39",
           "firstSix": "and an MD of 75 100",
           "sha256": "9ac85770c4554486e683682fed8cd20207c5bbe9338751b5e8d92737dae1c752"
-        }
-      ]
-    },
-    "study/74s/row/4bc0f486eb53be47b0e2@ab7b9e33c9d8ff2764d8a88bc62f6aff489e18f706a9929fa4ae6e1cba151c3a": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "Enoxaparin Initial treatment for treatment of",
-      "sha256": "01cd8bc2303c79db235078b8d74b3ccf0ddab55c52121fd8774f487e08eb1349",
-      "also": [
-        {
-          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-          "locator": "PDF p. 32",
-          "firstSix": "In patients whose CrCl is below",
-          "sha256": "a112ea53784b42f455795fcd5c5cbb5a3012a90d1d9ab239e11f8cf725dfe2b7"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2110",
-          "firstSix": "or 1 mg/kg subcutaneous every 12",
-          "sha256": "db3aa5e6aa7c45efd44cb2583119cb352e5b70c8964c64cf52a512434d0b4b7b"
         }
       ]
     },
@@ -622373,6 +622295,1102 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/108s/row/b034643e61193a504c34@a2f4cfcec1164356d4bb21f22eb1da83e5cfe07eef42f2d4e6c4a56e145620e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
+      "sha256": "5cd764f948b09839d5fb5467cdb5326489ad41b4d3302bebea7ce07051c28d09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "The neuraminidase inhibitors zanamivir and oseltamivir",
+          "sha256": "6519604b3e3a9f4a429a64e661bc341ddae93227630de4f2dc45ab72fd5effa5"
+        }
+      ]
+    },
+    "study/108s/row/b034643e61193a504c34@cf5e726338adfe7c8397496aad712d487c3e0d81132d17ff248fe39d6921b91e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
+      "sha256": "5cd764f948b09839d5fb5467cdb5326489ad41b4d3302bebea7ce07051c28d09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "The neuraminidase inhibitors zanamivir and oseltamivir",
+          "sha256": "6519604b3e3a9f4a429a64e661bc341ddae93227630de4f2dc45ab72fd5effa5"
+        }
+      ]
+    },
+    "study/108s/row/d7805897f8eb43bba8ff@d7805897f8eb43bba8ff2538a8bb2c496d7d344c72de9b6bc6f48749cec5c223": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Most recent data estimates symptom onset",
+      "sha256": "439bc283a8ab51496b507b0203fa5136e95279f1c4f09f53d70c4499fa8ae704",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "A wide variety of symptoms including",
+          "sha256": "b3a3266407891b29d5875762f8bf75f5f0fbb65b9b3aa4617d0fcfc55d3c115d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Other notable clinical features include lymphopenia",
+          "sha256": "18776bc502f988caeb9fff92f2000be439f04aa7bb6846f4767afa75660afc82"
+        }
+      ]
+    },
+    "study/108s/sentence/1e04515a34bf0e8d3d5b@1e04515a34bf0e8d3d5b6fc0b9577b7463ad739effbd0e13165959fcf5fed32c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1681",
+      "firstSix": "In a smaller percentage of cases",
+      "sha256": "b6cde36f928603bb7aecf8886ed8580c47896db711b72a25a289d87e415d852a"
+    },
+    "study/108s/sentence/204b3044282f3d54b769@204b3044282f3d54b76933c896cb6147962f2797fc2a4d739b46939931b77174": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In the past two decades however",
+      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+    },
+    "study/108s/sentence/2da778d4fa3a7fa37045@2da778d4fa3a7fa37045c1d57ae0ec3275ddb1d19a66eaa926ba98134805e78c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In the past two decades however",
+      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Intermediate hosts palm civets for SARS-CoV",
+          "sha256": "8cd2a36980b08ad703b48dac09fcda4073a8cc828d6bfee129158da592cef106"
+        }
+      ]
+    },
+    "study/108s/sentence/4032536e3483ede94e72@4032536e3483ede94e727b831d3adc546704e961c3704f7eca56c1cee99796e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1681",
+      "firstSix": "In a smaller percentage of cases",
+      "sha256": "b6cde36f928603bb7aecf8886ed8580c47896db711b72a25a289d87e415d852a"
+    },
+    "study/108s/sentence/62448ad5c69cb0bed802@62448ad5c69cb0bed802f0701171addb3808a43c69341841053148da1590a480": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Bats and pangolins have been linked",
+      "sha256": "cf240e83f90f0a9a039f69f0c071ca6ccb894cdb171cee4a059005caf61c55a4"
+    },
+    "study/108s/sentence/6704c2cc7229019882a0@6704c2cc7229019882a0005fb8db6f91a0c3411aba78f74d8f2cb6f66dfc19f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In the past two decades however",
+      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+    },
+    "study/108s/sentence/7c04421c33c3f9826d63@7c04421c33c3f9826d635fe157a47f023466761a8c456719418a8076cd51ffff": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "החיסון נגד שפעת במינון גבוה רשום",
+      "sha256": "01393184628c8fa703771fead4b110b81428d2ee1e56fb8a0c0aaf94dc08d7f1"
+    },
+    "study/108s/sentence/8759591afc271794e2d5@8759591afc271794e2d5cbe641343b35d9b82686434bd9d78bb61f7063b8c294": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission through asymptomatic or presymptomatic cases",
+      "sha256": "8abdb1bb5c61df298065b04016ef0570fc548c66c375fda8e268e32518dd72f0"
+    },
+    "study/108s/sentence/9a25738d6a64707c478c@9a25738d6a64707c478c381d56a387957cf4367a32dcb149f29cbc4b0bf212b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In the past two decades however",
+      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Intermediate hosts palm civets for SARS-CoV",
+          "sha256": "8cd2a36980b08ad703b48dac09fcda4073a8cc828d6bfee129158da592cef106"
+        }
+      ]
+    },
+    "study/15s/row/c63f2c1ada58bf1cb0b6@4c5a3b86558d8ce4083619b92b115f1616bc37a3bb389ff002994b1657bea444": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 138",
+      "firstSix": "בבחינת שיעור ה אשפוז של בני65",
+      "sha256": "6c3caea7a902b8ec993d6cca294f4daf3df13370e646549df7e10c95f991cbf4"
+    },
+    "study/15s/row/c63f2c1ada58bf1cb0b6@c78c6716624f252867d3a81a597f9ae8ec3ea918576782692325e5f8a903a905": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 138",
+      "firstSix": "בבחינת שיעור ה אשפוז של בני65",
+      "sha256": "6c3caea7a902b8ec993d6cca294f4daf3df13370e646549df7e10c95f991cbf4"
+    },
+    "study/15s/sentence/00419e4228de3039f896@00419e4228de3039f8965ed34523a356e2be67f5f961da57111eba2db2d4b4b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "7 Difficulty remembering appointments",
+      "sha256": "204860cdad192ae6dfdf0871c1bfdc7994ed79da79c13c8023347955a2693224"
+    },
+    "study/15s/sentence/08f6c84ffe3667e986c9@08f6c84ffe3667e986c96571a259717694679deb9f7b9bb30aef3f4a1f5eba73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "The cAD8 has the advantage Caregiver",
+      "sha256": "cb45c6b66942e1907da389cccd67474147ed5d5ffe3842738e156a2a77198bc2"
+    },
+    "study/15s/sentence/12ba0df72d2050c30770@12ba0df72d2050c30770eb9c209ea4741130b18159cee5366bc6961a132fa168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/14fbd2632b168ada4833@14fbd2632b168ada483366bd2574a7569d6fd156e67307b429abb1ad9537d1f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "3 Moderate sedation movement or eye",
+      "sha256": "b453cc0603eb6f7c833b3df75036104e908ab6ea1569930de792ace5e8389e7f"
+    },
+    "study/15s/sentence/19b6a7cca99dfefbbc45@19b6a7cca99dfefbbc45b148b08fdabb3e9cd191f43b3642e3127753d760462c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "4 Deep sedation no response to",
+      "sha256": "37c3acb4b262f1305ae9443636d339e02c7ae1d55ffead6995a2e3e2fdc0f679"
+    },
+    "study/15s/sentence/1d0b4b3de35e6d9ae006@1d0b4b3de35e6d9ae0063264b8bc63455bc557e5b2abe5221ddcaf14bf6df3f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "8 Consistent problems with thinking and/or",
+      "sha256": "8054a6d4b851ebdc47b931f0f0566b5acbd2b64b273b4f7c994c1b532d0ab326"
+    },
+    "study/15s/sentence/27808d230d2ce217e715@27808d230d2ce217e71513ac3c21a8935c9091c8eb2f1d5cd7ddb9c275009504": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/33f3bb520e4b897f48aa@33f3bb520e4b897f48aaf3da810ede36fc688a953a3381aa4f2565886937e167": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.9",
+      "firstSix": "For people 16 and over who",
+      "sha256": "566bd39ae697a47502680d6f12137c0209d4b34417385c1d33013b7d4871ca41"
+    },
+    "study/15s/sentence/3b7b7fb54999f7a99051@3b7b7fb54999f7a99051227e2efe9b1e033a4ec436838c5e0a37738140909b51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/3fffdb5db5f3f84174a4@3fffdb5db5f3f84174a4a80026fdd7e5b8f922b683987bee19959fb0e3082708": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/43df2e8c5d5a7b37aa7c@43df2e8c5d5a7b37aa7c890e42a9dbca3a66193f4d35aa97b5a59cf958aaffbd": {
+      "source": "guidelines/CDC-STEADI-30-Second-Chair-Stand.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Patient Date Time AM PM Chair",
+      "sha256": "9a591110f3a3d6b253b5086fdf4b9f7b7109d2191157c78976b128535fad4d64"
+    },
+    "study/15s/sentence/44e7ee59dcce507e68d7@44e7ee59dcce507e68d7c552cb2d539dd7592143d5ab65999f98eb30f3037af7": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.8",
+      "firstSix": "For people 16 and over who",
+      "sha256": "8a536246f54c79287cf75537975edf8f4608d0f5dbade7b9e26226f539c4d385"
+    },
+    "study/15s/sentence/4654f8dd60c0de301a9c@4654f8dd60c0de301a9c0515ddf0976d901462dac8e33f2ce5378c8886f00934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Are there fish in the sea",
+      "sha256": "8649d03fa5c944a9005eb936c744066103369979b9722bc9ace46c9f548ca40b"
+    },
+    "study/15s/sentence/4e275651cd022dbb61fc@4e275651cd022dbb61fc6bf0aad99fd6bbb1771934fe858240991b583eaf0d36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "5 Forgets correct month or year",
+      "sha256": "251eb0996752729f5705f76c2c301685e0c2641b4299a2f8ac983c17db580312"
+    },
+    "study/15s/sentence/5c277959997422676756@5c277959997422676756e5eb82a73a705b797b411e078d5c4b7d1d3ac4505ca7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Although up to 10 of older",
+      "sha256": "a1abdb9b7951d4a4ebcd6c08b89c994a19990bba5ba1ff6838cf2ad8840dc9e8"
+    },
+    "study/15s/sentence/5c2e63db97f378a62b5f@5c2e63db97f378a62b5fa575df4d10fa5c5c36f78eb372c8fe1e5355591e87be": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "It incorporates questions pertaining to pre-morbid",
+      "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
+    },
+    "study/15s/sentence/60e90c708ce3f31aa4bf@60e90c708ce3f31aa4bf8db20e3a97dcfff1c4f98da500e87457d4c21ffb658d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "2 Reduced interest in hobbies/activities",
+      "sha256": "efbb9d9d94ecff2cdb9f5ea298a4715a94e38ce589d931c4672e5901fab595f2"
+    },
+    "study/15s/sentence/8a7f4f55853586c39978@8a7f4f55853586c3997802cbd93187b21bceb64a7bd20299b426a46eb667a01f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "1 Problems with judgment example falls",
+      "sha256": "6c91e5f09334d208d0a6a3584d8300413352675037ce3a0ea269f9e49e42dd46"
+    },
+    "study/15s/sentence/92216f1e30fd44a8a34b@92216f1e30fd44a8a34b33a15e8f7d252a97ec8dc50678b54880f7c5480d4835": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "It incorporates questions pertaining to pre-morbid",
+      "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
+    },
+    "study/15s/sentence/97fc5670c89b3b63c1d2@97fc5670c89b3b63c1d2918cad6cf4dbb25a47a6e07c09d505f26c5e5697130f": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "It incorporates questions pertaining to pre-morbid",
+      "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
+    },
+    "study/15s/sentence/9beaf9100df5290e6769@9beaf9100df5290e67691dc172b306bbb554e2978c60984a4643c7db4b9a4e7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "The cAD8 has the advantage Caregiver",
+      "sha256": "cb45c6b66942e1907da389cccd67474147ed5d5ffe3842738e156a2a77198bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "Remember a Yes response indicates that",
+          "sha256": "d6ee1d4bb670bf38eb1dd527637ba7bda4f50530fb93c1e8520fcd5aa602720e"
+        }
+      ]
+    },
+    "study/15s/sentence/a50905aeb6cc4c0dd585@a50905aeb6cc4c0dd585e949009acedf0a442a2c4a35eb38e7a2a188de1570b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Hold up 2 fingers demonstrate with",
+      "sha256": "062fb79d1dc8ab950f6a756586021cea8612020809ca52fa71df4a279de7a161"
+    },
+    "study/15s/sentence/a884651d5f3a1a025d7e@a884651d5f3a1a025d7e27f879d59e1f40bef0a8637ceb9e2d38624c9ef7930e": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Five risk screening tools were identified",
+      "sha256": "014c2e78871f003a3a59d3d222070f7243a4ac54563fa2eb9a0c9f624a99f0e6",
+      "also": [
+        {
+          "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+          "locator": "section: Frailty in Emergency Department Patients",
+          "firstSix": "Five risk screening tools were identified",
+          "sha256": "014c2e78871f003a3a59d3d222070f7243a4ac54563fa2eb9a0c9f624a99f0e6"
+        }
+      ]
+    },
+    "study/15s/sentence/b75c1f6ff6d316ab0461@b75c1f6ff6d316ab04616a85bd53613fc2cf2da27ae1711a58663eaf56830166": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "6 Difficulty handling complicated financial affairs",
+      "sha256": "c9342a4c86dd87075935ac92e525f86ee345d027fa364cf710e043b8d19a3d36"
+    },
+    "study/15s/sentence/d04af563ae44b521caae@d04af563ae44b521caae11b9da7e63e21426fb87a9616e3a13511a76e64accdd": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "It incorporates questions pertaining to pre-morbid",
+      "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
+    },
+    "study/15s/sentence/d133128fbcafb81ff7c6@d133128fbcafb81ff7c638880f30090e565f83036089b7af644d6146cbed10b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/d52f9eee2934da74171f@d52f9eee2934da74171fffd2404739009abb87ec4cf50945305b8f14f7b3780a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Now do the same thing with",
+      "sha256": "079f1c37d5b07f490b5ca16b93cf8f4d908a4e887352dd3a07a2f3b5d0986431"
+    },
+    "study/15s/sentence/d5ea6ed6b3d4b94e76b3@d5ea6ed6b3d4b94e76b3631c396f5f6936b71f7688ea74261d4f10bfeaa84149": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "It incorporates questions pertaining to pre-morbid",
+      "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
+    },
+    "study/15s/sentence/d646297513bffe70c937@d646297513bffe70c93711c8f7a9c99be8e50888699e35bb8fe9c6898b6b7ac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "4 Trouble learning how to use",
+      "sha256": "9d5cc8b97f3dbbaf325be02ac3c188cf2d8a2cfb3a69207be5be62b2987889af"
+    },
+    "study/15s/sentence/dda3b188908c8aa95579@dda3b188908c8aa9557929cad6ee9d8c34db5e5d6b5982a66327a348fd58bdfb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "3 Repeats questions stories or statements",
+      "sha256": "d45b9a6ade9eaf1136e501a8f2c03abf9c2b952600630b4a9b4a7d03ecccbe4f"
+    },
+    "study/15s/sentence/de0f179ae0fdfb884d79@de0f179ae0fdfb884d796b86e30fe6c970255b5eb0c329826c1ac879f30ee875": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Can you use a hammer to",
+      "sha256": "c27318182b0a3b1fd3d98442f8eee12df14a107f3ff5e574354d2d950ab60520"
+    },
+    "study/15s/sentence/ded6f103477556fb2349@ded6f103477556fb2349acd9ec996e875cef29d5c28a9f5cca0b6e05482c849d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/e077a02170e4ea8680cd@e077a02170e4ea8680cd21b3e4eb68db5d2d567b86e2d0c758056ffbb3498c09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/15s/sentence/e7011c86216bb302ee92@e7011c86216bb302ee924784235d4aa8641d808275fe621fa1b1a9ba4364b985": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/e8191babade9a39c8c11@e8191babade9a39c8c11db474e90284dd134810a10111652b808706934cbac95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Will a stone sink in water",
+      "sha256": "264ac13c47c119bf5473499eb4e60b5a6681ea58da0d91e11f8bc88d8ae6379f"
+    },
+    "study/15s/sentence/edef655caf4712200bca@edef655caf4712200bca965b2b8c64aa1f2e58b4334230b6aeaf8fdef2506091": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "It incorporates questions pertaining to pre-morbid",
+      "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
+    },
+    "study/15s/sentence/fb484af2e59afdde4f8f@fb484af2e59afdde4f8f82d2c4b0d9462081e0af31f1790e644c9298099f4377": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "1 Restless anxious but movements not",
+      "sha256": "7157c478f2e9fb29c0ead0dce726f1036db19729ff429f31ffcb15df7fc1b7c3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "2 Agitated frequent nonpurposeful movement fights",
+          "sha256": "80a98b516a260931c48db1893e11a655f9e8939a3217e5364e461791ec30d132"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "Richmond Agitation Sedation Scale RASS 3",
+          "sha256": "eb3e4af0e2a54d381594d0e6bcfd3e189913374341d74c54caa7f1169130f64a"
+        }
+      ]
+    },
+    "study/15s/sentence/fc0ce5f6148e02a4574f@fc0ce5f6148e02a4574fcd87e2116ae5821746e6583c52881c08b7d1857499e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/fcdbee26d50346dedaea@fcdbee26d50346dedaea4b06ee73dd1e0fd7ff00b75569b698cc89721b142a0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Each affirmative response is 1 point",
+      "sha256": "300a4e2aa6c3b16f9553de6e470735ec38ff7552ef4e731d10d446ed01e02b85"
+    },
+    "study/15s/sentence/ff30f3bd5b10186b7e19@ff30f3bd5b10186b7e1983cce9dd82ea2f2a86a17f446229f1dfa32e5fb277be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Does 2 pounds weigh more than",
+      "sha256": "d4548a44ef125bec53e38d4e2ec90ec5c261fb136fb6665e8297418e1772229f"
+    },
+    "study/39s/sentence/08692a86a7c489d05674@08692a86a7c489d05674980bfc7eb0cdd27adf0ddf3f761c08935c79e72645f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "There is often a decline of",
+      "sha256": "a18a80a6253e0f0a70cf5ea162c6adc9a54ce550b496c3ebc24dd4cd11174e8a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 576",
+          "firstSix": "Any of these individual or combined",
+          "sha256": "101d17a522084de4491bec9ea18088ce3160c1ae2dcd174b98d37852a30fcfcc"
+        }
+      ]
+    },
+    "study/39s/sentence/08c87e58bc9c3ffbe16f@08c87e58bc9c3ffbe16febbf284399368ff5d68850d5d050fd9c8cbbb9f56381": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Common chronic conditions such as congestive",
+      "sha256": "e76339b1e3532b7d73d1fce0fb091175b35a86dd61a4da0969245f92ff9f04d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 585",
+          "firstSix": "Moreover air conditioning may not be",
+          "sha256": "9103b2e2a7b0e3b89fd67fc3fae3030181a83cbae433999e025cd8986b0a15e6"
+        }
+      ]
+    },
+    "study/39s/sentence/0f9f2be1af644c1698cb@0f9f2be1af644c1698cbd27d5b88eaea4ebff35457037d3cbb1a079f75636ee1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "In contrast local causes of edema",
+      "sha256": "b478c66312d0750fbc0418edd903cdc52042746da0f09129fabd246af48a06d5"
+    },
+    "study/39s/sentence/27418a8d659fe4e97277@27418a8d659fe4e972779526baedca1df8e757858da80310defba6afeaaebed0": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "The lesions of ODS classically affect",
+      "sha256": "c1487227cde602d4a65ada543411f5a77da0860a57ddff222fd5798afc5e3e69"
+    },
+    "study/39s/sentence/38318fcbd9e3c28971b6@38318fcbd9e3c28971b61d482bc129f588f9579a2b2c92fe3a224c9fcd16811a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypernatremia Epidemiology Hypernatremia occurs far less",
+      "sha256": "86971ff34d7988289b9a46d78966feaa35f9a1f926e14dd3636ac00fc9474b5a"
+    },
+    "study/39s/sentence/40c40b9c34a65f583735@40c40b9c34a65f5837353627d3a8b45988741a2cbe38f7f40a8e8ea16dfad45e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "The most common cause of hyponatremia",
+      "sha256": "8c64826b4d43c05499709598b9323f888714a30b23dcd23af97e3e26593fab4d"
+    },
+    "study/39s/sentence/4138b246759040e109b4@4138b246759040e109b4156216254c68287e1fb0f9568a110f4654dead3a38ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "For example one report from the",
+      "sha256": "4914626f70bc37573d104385a5068f56d2ce96a88aa3df6f64ce225f8a6a97d4"
+    },
+    "study/39s/sentence/48da24cce19826207e05@48da24cce19826207e05b5e687800dec52ad60a91e1c5b38ed058766ee7f3212": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "As with hyponatremia the gradual onset",
+      "sha256": "dea0817b6722842d804283eade7a9179b8a18c9092ccb3ccf8046f4fe1848690"
+    },
+    "study/39s/sentence/4c7bc4d765a836352ec2@4c7bc4d765a836352ec236b8ce97379452181fc2338c307c80f6cf93a4e9ef35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Systemic causes of edema including congestive",
+      "sha256": "db1ed8ceeec5c23e3549427342e1ac02ea826321a5650f1267e6bdf52c1b07ea",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 589",
+          "firstSix": "It is important to determine if",
+          "sha256": "f56811e363962ba56dd36c884e825da4544e66f6e1a021c0fe82732191570803"
+        }
+      ]
+    },
+    "study/39s/sentence/64c4cbc757459bb81208@64c4cbc757459bb81208328a4c9f023ee4ecd40e0d02b132d914209c55f7e6d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "The lesions of ODS classically affect",
+      "sha256": "c1487227cde602d4a65ada543411f5a77da0860a57ddff222fd5798afc5e3e69"
+    },
+    "study/39s/sentence/709263f332eb59a751a0@709263f332eb59a751a0d70026b9ed56bcf831f55590b3fb893727c337bf9771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
+      "sha256": "42ab9a81f2ab8be7669a343035b4bfdb25c3e619b54de2e86e614f43c4da6d6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 583",
+          "firstSix": "Abnormal J Osborne waves are relatively",
+          "sha256": "b8115771908c82770a13879138b790209e0e2a0e3f4dccac91e896fc214a6019"
+        }
+      ]
+    },
+    "study/39s/sentence/831cb78ace7abf52371b@831cb78ace7abf52371b4e6307e771cc25597a38664fc95c1b0011fa46f0d16d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "It can provide safe core warming",
+      "sha256": "5aef280d87365b516b99c5ee0c5f44bf4b59193fb3d074ec3edf63eadeb2e960"
+    },
+    "study/39s/sentence/83fb18a8edcdf138f0e2@83fb18a8edcdf138f0e2755e69eb7c700def8b2647b7968738852857a6bed172": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "Hyponatremia Epidemiology Hyponatremia is the most",
+      "sha256": "6d5c99f27ede3524799055419772cf955c0d89f4bd28e6ef284eb3dbb44c1843"
+    },
+    "study/39s/sentence/8fef89991019fdc77110@8fef89991019fdc7711076e01f179e227b3777e071e352f736125e790042d408": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "It affects approximately 10 of ambulatory",
+      "sha256": "72f5c2a2e2666ae132cc896b5d50b01773934bd5ccc95dce2ff5de6a331b797d"
+    },
+    "study/39s/sentence/aa19afbddd5fd39e9462@aa19afbddd5fd39e946209ae431a4879f41bffb37edba7db2ef06788d6389f70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "For example one report from the",
+      "sha256": "4914626f70bc37573d104385a5068f56d2ce96a88aa3df6f64ce225f8a6a97d4"
+    },
+    "study/39s/sentence/ac6c2035c5a96d6cbf10@ac6c2035c5a96d6cbf1029e798016603b56c241fc62626c31eb8e186fdc94d62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
+      "sha256": "7b1931939ae4771e952882c3889c646404808ecb12ac309361fa4c28c5aa9f37"
+    },
+    "study/39s/sentence/ac95afeb15f849e8b2bb@ac95afeb15f849e8b2bbb9815d6f0afd8a54b62ecb15093cedae51ffed4bc665": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
+      "sha256": "7b1931939ae4771e952882c3889c646404808ecb12ac309361fa4c28c5aa9f37"
+    },
+    "study/39s/sentence/ad22170e2c38ccea675f@ad22170e2c38ccea675f981185bb0963a18c6af556bd44027997b03cec6ddd72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Sodium Excess Peripheral and pulmonary edema",
+      "sha256": "ec3afefd47d971451f0c68ae991636f44ed523ffda51238a539458137feffecd"
+    },
+    "study/39s/sentence/ae3c5df5513c2ec1a559@ae3c5df5513c2ec1a5594e9e75fe2d69d2ed5d3f56ae25fa5e5cd4d2229ed692": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "The FeNa is the fraction of",
+      "sha256": "5630c8698930215f17c969bb2c2aec1fc2349b879d833ac8a0719368ff105e4b"
+    },
+    "study/39s/sentence/b0ec604357ae607a42d9@b0ec604357ae607a42d99bdc5757c43913fc9ba3f3ed60b5ca6c14726e5df80e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "For example a prevalence of between",
+      "sha256": "e4851c1e466737d4f22dd797cf89cff43d0028bcce6e040d5de9b80444ef43be"
+    },
+    "study/39s/sentence/b4de98b31fc18027293c@b4de98b31fc18027293c84cf8443f1511d1fd14169fbbd6c148ae3a4d63aad7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "Such increases in heterogeneity are seen",
+      "sha256": "bba500d2ef44b31f1077076be7c765e9f07e5ee0ffbe08af090a2c7827970333"
+    },
+    "study/39s/sentence/d30c02e5206010663dfb@d30c02e5206010663dfba3f0f721ffde3d84d7c0e42500e3c41844732ad86437": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Moreover a number of individual case",
+      "sha256": "71aaf2017a327ca0902bca6093a1ac0efad82cd343d65250d9af3cc2afc631c9"
+    },
+    "study/39s/sentence/d86f65eaa4700ee905c3@d86f65eaa4700ee905c31b4c71dd6ef5995246bc39fbfc28f95955d834ef9274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "Individuals who have survived early cardiovascular",
+      "sha256": "d06ca74aa7a87492b1c0239a60acf04a417ff9895a9e0a58719fb35ebdaffd71"
+    },
+    "study/39s/sentence/e323fd51bf91a56e7d98@e323fd51bf91a56e7d982ae6d676b5b2c537b9f9bac7729f056972c254a204e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "However in spite of its frequency",
+      "sha256": "fcbd1a67a5c80925475306f00ad178356cff6789af77e155bbffeeaa33e5d2b8"
+    },
+    "study/39s/sentence/f75ed2c0dd57e881864d@f75ed2c0dd57e881864de35b13a31c12895d0bdf4add6ba8a0e5b4271e2c298c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-4 ELECTROCARDIOGRAM CHANGES IN HYPOTHERMIA",
+      "sha256": "42ab9a81f2ab8be7669a343035b4bfdb25c3e619b54de2e86e614f43c4da6d6c"
+    },
+    "study/39s/sentence/f922170b4476883093c2@f922170b4476883093c2f812706f9722f574c1203b9b41da338b1d123d874bb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "A variety of techniques are available",
+      "sha256": "c547b7c7a661a5e41e977e8ee48318baa26bb3d4f436b29a329e73eae9981b3d"
+    },
+    "study/39s/sentence/fa7a09d119f03d70a279@fa7a09d119f03d70a2794c748d6c0ce827c5e82bc5f78c1c61d92491fa3c1469": {
+      "source": "Hazzard 8e",
+      "locator": "p. 576",
+      "firstSix": "These impair the ability of the",
+      "sha256": "af1d34db2d7d36f6855bb08074864f632bf0c30515632801e807230ffcf57acd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 582",
+          "firstSix": "Moreover demonstrated deficits in terms of",
+          "sha256": "1ae9d55cfaf709e39b43efcffed38027500af1b22e0a130af27cfa09267ea19a"
+        }
+      ]
+    },
+    "study/74s/row/01421d02dcf12758b2a8@a135a591efbba02ef9ebc11a7204c5ecd81ed9ffb2558da671f35054bf6c4ea2": {
+      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Renal impairment see sections 4.4 and",
+      "sha256": "c8108e800d14cf61dbc7ab4193428b5b95c4225b743de896f10d25d3acbcff21"
+    },
+    "study/74s/row/01421d02dcf12758b2a8@ab7b9e33c9d8ff2764d8a88bc62f6aff489e18f706a9929fa4ae6e1cba151c3a": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Enoxaparin Initial treatment for treatment of",
+      "sha256": "01cd8bc2303c79db235078b8d74b3ccf0ddab55c52121fd8774f487e08eb1349",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "In patients whose CrCl is below",
+          "sha256": "a112ea53784b42f455795fcd5c5cbb5a3012a90d1d9ab239e11f8cf725dfe2b7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2110",
+          "firstSix": "or 1 mg/kg subcutaneous every 12",
+          "sha256": "db3aa5e6aa7c45efd44cb2583119cb352e5b70c8964c64cf52a512434d0b4b7b"
+        }
+      ]
+    },
+    "study/74s/row/01421d02dcf12758b2a8@f85d152f1f09ba71c35d22c4645bba213c32cc5d6538884c15d639e6c559e82f": {
+      "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "If the last Lovenox subcutaneous administration",
+      "sha256": "958864fe541b4352d461478f795de4d707147e5756bb2f76370816afe2fdb583"
+    },
+    "study/74s/row/4bd3f031e76384c550e6@4bd3f031e76384c550e69520d83223d79a12287b907c467dae745165da342d4b": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Niacin should generally be avoided due",
+      "sha256": "c854e84e3b19d74ba75b9411a6eff395613940bf0edd93e7e76c7841f4b25c43"
+    },
+    "study/74s/row/aa20e6f9c32b459235c1@aa20e6f9c32b459235c1f9b997a4ecf64d35a71875295d42524a60d7b547b2e8": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Niacin should generally be avoided due",
+      "sha256": "c854e84e3b19d74ba75b9411a6eff395613940bf0edd93e7e76c7841f4b25c43"
+    },
+    "study/74s/row/df330a6c24139a622d8e@df330a6c24139a622d8e3fe9e2533e13487acb87861ef721e3dad92f0b9a643d": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Niacin should generally be avoided due",
+      "sha256": "c854e84e3b19d74ba75b9411a6eff395613940bf0edd93e7e76c7841f4b25c43"
+    },
+    "study/74s/sentence/0f4feb259356f8f2d1cc@0f4feb259356f8f2d1cc74c3be78db2fe6bfa6fe8ef09d841dd559558b0c871e": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "This is within the range of",
+      "sha256": "e92317fbd6e510b7f39720e7be72e1f43971e8d2c18410a45b2dc12964caa8b7"
+    },
+    "study/74s/sentence/16b78579d42559c98e1b@16b78579d42559c98e1bd1a1182b25661a6cb1cb02d0014daa152ec5d317af07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "Atherogenic lipid particles include apolipoprotein B",
+      "sha256": "faa908a3a59f3f6dc6b014665191029d622eed1bdabede6b03b6e1d647fb8358"
+    },
+    "study/74s/sentence/32f141176891bdbb5929@32f141176891bdbb5929d5038a57c57a327bf96636731704d63f0830875f2dfe": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "This is within the range of",
+      "sha256": "e92317fbd6e510b7f39720e7be72e1f43971e8d2c18410a45b2dc12964caa8b7"
+    },
+    "study/74s/sentence/4b825d26fe48972f4a5c@4b825d26fe48972f4a5cd04d00b0aaf588f3fa8dbf3b2f31ad8a8eb72d14b6d2": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Moreover while the SCORE algorithm assessed",
+      "sha256": "3f15b511bbbf9eb1329b3e3fc54aa489cf0feee5f10f908a12cb3fb57104c17c"
+    },
+    "study/74s/sentence/4c4e8f5c8e9301a618ce@4c4e8f5c8e9301a618ce0143e8bb457e0d0cb22dde1bf3b1db08899d06026d4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "bSensitivity of treadmill test 68 specificity",
+      "sha256": "58c08736a3391aa1e11ff3dabf6345d6aca1f2cd5e862bf11d1907f0ad210e47"
+    },
+    "study/74s/sentence/5b8984c7934bead39792@5b8984c7934bead397920e3d3d24e6bb812a89eb3bb102f07c3bf80b44d012df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "versus traditional on-pump CABG has been",
+      "sha256": "a693fd1520b059cd8f1253084f8f8d0ea61ff7f9759e9322c7a839b0351ac408"
+    },
+    "study/74s/sentence/5d413adc6c91f90d7757@5d413adc6c91f90d77574313333416fc1ee7388ecac764c2c6e95b70cac39617": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Niacin should generally be avoided due",
+      "sha256": "c854e84e3b19d74ba75b9411a6eff395613940bf0edd93e7e76c7841f4b25c43"
+    },
+    "study/74s/sentence/68232bb11e5ea677e5fa@68232bb11e5ea677e5fa8f67d7d3d402b016937d23eac6a0d6476d1c823bf168": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "In cases of failed fibrinolysis or",
+      "sha256": "332644ab5b6ef5f7516ce582b15a0e72363ee3e515c7cd878fb3807b7591191d"
+    },
+    "study/74s/sentence/69461f8432d542bb09a5@69461f8432d542bb09a5b95b7b52ebcaf5ac633cb2cb26f72e46e46269359601": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In the PROMISE trial functional testing",
+      "sha256": "b1267948dce7a478c81ef2db41961b8d7b1263409a8cb5eb22c5cc0287ff1ba3"
+    },
+    "study/74s/sentence/6cf5b9e714f3a439ca81@6cf5b9e714f3a439ca8104f665b2cd858db98b8e677021efcb480f239d3377ec": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1 2 3 Chest pain characteristics",
+      "sha256": "cce78f23c8e73e53a950fa6662351dc2d26c988085a982191fda69f38adc8f21"
+    },
+    "study/74s/sentence/8e8b426fbbca724197fb@8e8b426fbbca724197fb940e0ed1599ccfe37cb8d7563c56356ab8ecae8da513": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "ApoB is the primary lipoprotein for",
+      "sha256": "6b11fd0dacba5f03c170fb82da0c97dd3f648b1b831cb15642f0784c1dd23319"
+    },
+    "study/74s/sentence/94fbc6718934bca9ba80@94fbc6718934bca9ba80d6e998500e6cdbf925fbe767ab3cef3f8c5f6bfd21bb": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "In cases of failed fibrinolysis or",
+      "sha256": "332644ab5b6ef5f7516ce582b15a0e72363ee3e515c7cd878fb3807b7591191d"
+    },
+    "study/74s/sentence/97b486786e146fe7626d@97b486786e146fe7626db6111f6811a81169cc4b13cc16de3f658b347ac0d7ca": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "ASCVD risk increases in a continuous",
+      "sha256": "25ff98af662cfb3d9b31e69373b5d5f78077473df9d12a6af288b2c915d5d770"
+    },
+    "study/74s/sentence/9b282a5bfbaeb476d0d6@9b282a5bfbaeb476d0d60ef52009ce3db6bbf101b4acce31f9524c117bc550dc": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "ASCVD risk increases in a continuous",
+      "sha256": "25ff98af662cfb3d9b31e69373b5d5f78077473df9d12a6af288b2c915d5d770"
+    },
+    "study/74s/sentence/9fc9ff38cae317632683@9fc9ff38cae317632683889a5cfdf5564e778d5925bc8dc3b83e71e7edf3084a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "In-hospital mortality following an MI also",
+      "sha256": "bdc8661f08fb5730d9d60c614189d7b6dc7d5608623b374cbf60ca3fa01ab488"
+    },
+    "study/74s/sentence/af81174e3ac4494bb7e8@af81174e3ac4494bb7e87b96d549dcd6c6dfa7e29063ba22de43141f771e1796": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "These include chylomicrons very low-density lipoproteins",
+      "sha256": "535880107171fb236467ff6bf5558f6f07816610ff770617ce2cbe39b8f8abfb"
+    },
+    "study/74s/sentence/baf924b20c31c83e2770@baf924b20c31c83e27706bad43ac42d8a407b257963ad91cb25cd2b7b86bf6a2": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Data derived from Winther et al.139",
+      "sha256": "46a4a75f851f73f62c292e63ec526c282eff51b7c8184e0d7daae9e682446a04"
+    },
+    "study/74s/sentence/bd9291e73cbeab202087@bd9291e73cbeab202087d6ec2f5be7b73ab95dc59eef1c070518f65ec9dea787": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1 2 3 Chest pain characteristics",
+      "sha256": "cce78f23c8e73e53a950fa6662351dc2d26c988085a982191fda69f38adc8f21"
+    },
+    "study/74s/sentence/d12186f660e1a25a1c86@d12186f660e1a25a1c866f66d1b402944c4b7aca0418f5b3fb74a793e7f9efdf": {
+      "source": "guidelines/ESC-2023-diabetes-CVD-guideline.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "To ad dress these limitations the",
+      "sha256": "ffe9698e142de4770dad33f411ba6fad5da61b78ac32c72c21ceb9143808ffba",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Moreover while the SCORE algorithm assessed",
+          "sha256": "3f15b511bbbf9eb1329b3e3fc54aa489cf0feee5f10f908a12cb3fb57104c17c"
+        }
+      ]
+    },
+    "study/74s/sentence/da322101c1534833563c@da322101c1534833563c4d3c8dfbed8c0d5b58e3cadb44e8af981a5e1944af98": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1 2 3 Chest pain characteristics",
+      "sha256": "cce78f23c8e73e53a950fa6662351dc2d26c988085a982191fda69f38adc8f21",
+      "also": [
+        {
+          "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "Data derived from Winther et al.139",
+          "sha256": "46a4a75f851f73f62c292e63ec526c282eff51b7c8184e0d7daae9e682446a04"
+        }
+      ]
+    },
+    "study/74s/sentence/f0eb8198d87b8c01b97d@f0eb8198d87b8c01b97d27f35163efd40748e5c35d0a9ef54c92baa9c7cbf613": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "In the Cooperative Cardiovascular Project renal",
+      "sha256": "7c887f13cb6e7f6e37b01a3003dd7fb747f80b444c79f50e082942fec5714c6e"
+    },
+    "study/74s/sentence/f3706f3d734ecc8baa61@f3706f3d734ecc8baa613fa4484bf3a432e015f6d73697f283f152611195ba7b": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1 2 3 Chest pain characteristics",
+      "sha256": "cce78f23c8e73e53a950fa6662351dc2d26c988085a982191fda69f38adc8f21"
+    },
+    "study/85s/row/0f431bc41865e4307d49@0f431bc41865e4307d49b158a082c81ded4f6ca948b1a2e2d2cee6f3b324aefa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/85s/row/6967b4ab78de1de03bfe@6967b4ab78de1de03bfea4b1f8ddcd69246856cc53caaf785e6743c7a2504766": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/85s/row/8f49337b278e619173da@8f49337b278e619173dab70b507f54b92c586f82790c96de0780642c6e1b682c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/85s/row/99863b0bb555c63f8b14@99863b0bb555c63f8b1473a5e782445a71e48862f498187e150b8ff9d279ca44": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/85s/row/9e4b8686bf6d690b906f@a076a4bf4300b1f69d4a36b40d90d67e8abfc23ce1f7110374b5d455d05aded6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "High sensitivity/specificity 94 97",
+      "sha256": "cc831c554ee61173f2788ad54c0b6994b75f867a2523f26d90d5f0ff8fdcab64",
+      "also": [
+        {
+          "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Since PPIs can result in false-negative",
+          "sha256": "ce052588bacc832be52318c567116b2e967c5baaf0d0e2a77818a9fdfb51866c"
+        },
+        {
+          "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Patients should also avoid bismuth and",
+          "sha256": "61449466224413b252abf3703f99b0261e421aa6bec130b0d8204635b774d062"
+        }
+      ]
+    },
+    "study/85s/row/9e4b8686bf6d690b906f@c6f0350f2a518b6f85c92a99c8fe9edd158874fe657a88b85b69326e3b05f956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Active bleeding reduces specificity but not",
+      "sha256": "7a9b7bfcfffcd88b104902bca8193f944ca1f0843eeb7e69305d999c3267fcf0"
+    },
+    "study/85s/row/9ebfb02e9b59686ac666@9ebfb02e9b59686ac666c2137e99d44176a7ea19a190fdd42be38b686fc6761c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/85s/row/a4e89114dabf3949206c@9a581639e3d7679f2f8e45542b39de37a6385b522a3b1976af008af3db21d427": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "High sensitivity/specificity 95 98",
+      "sha256": "91dd5732bc205e057b177f44ca96218d0a535c1210481afccf1cce40d12e7235",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1328",
+          "firstSix": "High sensitivity/specificity 90 95",
+          "sha256": "fd6efcf583bb1c70826febd073d4e127a18ade0e730d8f661eff0dba8723a31d"
+        }
+      ]
+    },
+    "study/85s/row/a4e89114dabf3949206c@e36303346a8d10a19451f3cbf6d0c08a31839a6c80412e19c1ea3d2e50958ddd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "High sensitivity/specificity 95 98",
+      "sha256": "91dd5732bc205e057b177f44ca96218d0a535c1210481afccf1cce40d12e7235",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1328",
+          "firstSix": "High sensitivity/specificity 90 95",
+          "sha256": "fd6efcf583bb1c70826febd073d4e127a18ade0e730d8f661eff0dba8723a31d"
+        }
+      ]
+    },
+    "study/85s/row/d2f55289d27ed99d696d@d2f55289d27ed99d696d38a0f6c656149dac2fe2cdccf858fac7f4e6d6e5f6a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "High sensitivity/specificity 91 92",
+      "sha256": "e117b259bc359d65b2f4df40a326d427e5557a341863af8ebacc6c1b280e3eed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1328",
+          "firstSix": "False-negative related to PPIs bismuth antibiotics",
+          "sha256": "76f189bce567840da5a7633fca08de0ec3b7d1ab4f446b43b668079a91f54827"
+        }
+      ]
+    },
+    "study/85s/row/ede878bee5cda1e745b4@ede878bee5cda1e745b4f30e7cca857cf6436dc35b822d07f9bfdfb25a62fedc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Antibiotic sensitivity testing antibiogram",
+      "sha256": "60f03dd1cf936a2d7c79b73bb56f6d9f63176972b8e7f26d667635de0c8156ed"
+    },
+    "study/85s/sentence/0d809a53ff1cd68838ad@0d809a53ff1cd68838adbfcf421d508184266b8366e2df4b3aca25c4443fe3f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2512",
+      "firstSix": "Primary therapy often starts with a",
+      "sha256": "e09beed1a72b31e6e4600a160fc3d07d74d4dd568e8ddfd5087ffe1f6331ff0f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2512",
+          "firstSix": "Swallowed topical glucocorticoids e.g fluticasone propionate",
+          "sha256": "8641616a2f8e5bb44bfe3392da8714be1c70d954628ac92bc0316a764eb62c02"
+        }
+      ]
+    },
+    "study/85s/sentence/192ff04643148bdc6e4c@192ff04643148bdc6e4c87eb7557ee634c4067fc24e32b8f74dd73e0f799af61": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "TABLE 51-1 Glasgow-Blatchford Score RISK FACTORS",
+      "sha256": "8f66494d836767ea941ab7ab8248e2be74ddde403cd2408b04a78c612f99be2f"
+    },
+    "study/85s/sentence/1f5c637ffb0434e2e007@1f5c637ffb0434e2e007281a0302eb41ea1b53b4984b50f2022e668c6c46671a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2510",
+      "firstSix": "The rate of cancer development is",
+      "sha256": "592b0c1c713c7ff8bb0f16a4a01f07cd5986a595c00bbe2289935bbee387d9f9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 642",
+          "firstSix": "Risk of progression of Barretts esophagus",
+          "sha256": "0b16756eaf1d791823c4117c993abeca0ca8de7a84acb432fba1ae4412fbf3ca"
+        }
+      ]
+    },
+    "study/85s/sentence/2741423de810ae8fde60@2741423de810ae8fde609779298f569a44f7f65511a7bbcf5e47a2780bf3569f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2512",
+      "firstSix": "The first U.S Food and Drug",
+      "sha256": "0e51f12061b8b054bf4e381eb7edc9d03c1ca526b8526d66c9700775079ca7f2"
+    },
+    "study/85s/sentence/2a2921f8e34bfb326fea@2a2921f8e34bfb326fea558280a4b1e67961bf27433d40ab1fdd9fb24093a932": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "TABLE 51-1 Glasgow-Blatchford Score RISK FACTORS",
+      "sha256": "8f66494d836767ea941ab7ab8248e2be74ddde403cd2408b04a78c612f99be2f"
+    },
+    "study/85s/sentence/562bf83aa3baa0c65158@562bf83aa3baa0c651589ec373021d0f1a3dd5002eef63f8ab88229eb6325d88": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "TABLE 51-1 Glasgow-Blatchford Score RISK FACTORS",
+      "sha256": "8f66494d836767ea941ab7ab8248e2be74ddde403cd2408b04a78c612f99be2f"
+    },
+    "study/85s/sentence/56f501c126827f891f28@56f501c126827f891f28569676b3853a940c0361dd298d7dce8e9f7ebfb540dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "TABLE 51-1 Glasgow-Blatchford Score RISK FACTORS",
+      "sha256": "8f66494d836767ea941ab7ab8248e2be74ddde403cd2408b04a78c612f99be2f"
+    },
+    "study/85s/sentence/576b18fead0b352f401e@576b18fead0b352f401e5a9a2ec836ffe46586294d9e3d054578f3d9476891b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "NSAID/aspirin-associated peptic ulcer disease In older",
+      "sha256": "7cd3f0f05e9002ed53d5c51984ba38afed7136164a43c1e88d53009102de9d0c"
+    },
+    "study/85s/sentence/59aa1a537652b21924ce@59aa1a537652b21924ce6643235dafc7de1f10d84ee934bde85c996276432bf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Primary resistance to amoxicillin remains uncommon",
+      "sha256": "0d271c6c4c342877360dfaf77facfb7b4d12eb57bbab508de76f8645990ca5a0"
+    },
+    "study/85s/sentence/6dc5958fc57a9070bbca@6dc5958fc57a9070bbca23222fc146c439b2cd3e8a49abeb096b9a98b12589e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "classification with a scoring system of",
+      "sha256": "6405f8074cb66be635cd3495bc92475db94a04f318c6f7cf4c797ffbe080476b"
+    },
+    "study/85s/sentence/6f7131a8189fb4403413@6f7131a8189fb44034132f49fcaf39adcbc1c2e2b72aeaa48174576761dc9a9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "A randomized trial showed that immediate",
+      "sha256": "9744e4e9074e77b4dc9940253b3f86fd5ffc111dc9615fd9b10bfc6fc07ed3ab"
+    },
+    "study/85s/sentence/716e1daaa8285b5ee69c@716e1daaa8285b5ee69c0e28e956a8484e7a6fb32455b83e719e7d408198c3d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/85s/sentence/72cc08a776487a6d19e1@72cc08a776487a6d19e1db05da0b1ccc12194d6869092acde7ba88a752a6204a": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Patients with bleeding ulcers unrelated to",
+      "sha256": "7f5036eceb781570eca4fa303640c0b19343fce3f5c66543b8e327b9942d920b"
+    },
+    "study/85s/sentence/768e866e757b45b305cc@768e866e757b45b305cca89c79c48e9213db7fcb0a4ecbec2e8594aebbd9ef84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "TABLE 85-9 CLINICAL PROGNOSTIC SCORES IN",
+      "sha256": "d27f8af21f17dcabf70617e42c0865311539251d484f04a2a033e18127539f68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1335",
+          "firstSix": "ADL activities of daily living CHF",
+          "sha256": "b4fb2aec3948baf70140c9e73dc51592f8c7387162d0ae791b712ac88f29fa25"
+        }
+      ]
+    },
+    "study/85s/sentence/7691171df96a4f3cd880@7691171df96a4f3cd8808794e414bf295082e1c427238c975b855425efa875bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1315",
+      "firstSix": "The prevalence of GERD is estimated",
+      "sha256": "1aebe0a167ad2a46a5f86a35e7cc81a2de964a9f1cbc563e9ae971a5009e915e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1316",
+          "firstSix": "Consistently GERD was the sixth most",
+          "sha256": "c57fca9af9851db2193bd7183567a957640d46ba612291dc691a3910f2d67b7f"
+        }
+      ]
+    },
+    "study/85s/sentence/874c3aee84264ee063e4@874c3aee84264ee063e469f7502d82fdb380c6ea8116de213681950d58cbdf37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Primary resistance to amoxicillin remains uncommon",
+      "sha256": "0d271c6c4c342877360dfaf77facfb7b4d12eb57bbab508de76f8645990ca5a0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1328",
+          "firstSix": "Metronidazole resistance ranges between 20 and",
+          "sha256": "865b749ae6c148f8da29ff65fd0f65f0d30ed2419b0abdc92e272d8364066951"
+        }
+      ]
+    },
+    "study/85s/sentence/8b6255eccf992af1ff3e@8b6255eccf992af1ff3e9e03375badda12dfb76d7b82f3897016355ef5f521c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
+      "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
+    },
+    "study/85s/sentence/9d36e754cfd233e749df@9d36e754cfd233e749df0ce0707e401e8981d3ca358503c1e1631b4a5a9afb06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Esophagitis 3 12",
+      "sha256": "325e1733367308cbd263861029a7882fed1edfe399c5cbbebe92444d17bec8da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Mallory-Weiss tear 4 8",
+          "sha256": "d59537132bffe5c0e0a2bc6fb173b398c7d77d8d8dd47420ce8e17ba0ad7c4e4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Neoplasm 2 8",
+          "sha256": "a0b54f7b42835f8130e8864a8070201f0ed7cf81b04d72dc40bbe1ac63023760"
+        }
+      ]
+    },
+    "study/85s/sentence/b23766482fb5c8e52c50@b23766482fb5c8e52c50901208740e324900912923d241ad421d337d45cefc9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "The risk of NSAID-related peptic ulcers",
+      "sha256": "fd622f66c94ccf2726a09f3eba53389a7e9af03b0dbdde9e9d8de6b7eed9609d"
+    },
+    "study/85s/sentence/ba58e2190431dc15f47b@ba58e2190431dc15f47baa6a32d9dc3c212a75b7a89d93f9a5cf3f6eb6a48ada": {
+      "source": "Harrison 22e",
+      "locator": "p. 2510",
+      "firstSix": "Barretts metapla sia recognized endoscopically by",
+      "sha256": "53ab326454eba726de602dbc8d420c19bbb485adbc8c487cf87568daeed33208"
+    },
+    "study/85s/sentence/be6babd1646ca10cb804@be6babd1646ca10cb804f5a06687aaa19a3943afcafe5e18657480a1aa485a6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "None 3 19 Data from Holster",
+      "sha256": "d181f6e35de02f5b1329b6724aa952fd044dfa4a32e8386221fa6c9746f8f295"
+    },
+    "study/85s/sentence/c84343b50be50eaa7ad0@c84343b50be50eaa7ad0b9b1b59598ac0fe122c19e6bf8b9002848203fd4276c": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "TABLE 51-1 Glasgow-Blatchford Score RISK FACTORS",
+      "sha256": "8f66494d836767ea941ab7ab8248e2be74ddde403cd2408b04a78c612f99be2f"
+    },
+    "study/85s/sentence/eacc13702a9afe5be77a@eacc13702a9afe5be77aa740dcbb3f379bcafb0af5431739293114ef0d7caf29": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Melena 1 S Pre-Endoscopic Medications PPI",
+      "sha256": "13aba45c2f3df2af433725064c9c736255f803fb42cb4165c14cf4d06eb789f6"
     },
     "study/104s/sentence/240bf6679260c434f49c@240bf6679260c434f49cd063ce73b992ebd719177685529a35d2bbef0c3d9e33": {
       "source": "Hazzard 8e",
@@ -674351,8 +675369,8 @@
       "change": "908721de4acf9ae9e80d85569233345378e53dd8776beb618f40b87ccad11f40"
     },
     "study/108s": {
-      "issue": "t16-2712/s108/108s",
-      "change": "8ef82fc5f1e31ca0b83ff0e254ed5e16cc32449248fb3145c1519f9759e34d31"
+      "issue": "back2-2712/e/108s",
+      "change": "913cbb44de42926b3f5f83fa382095d10f0d6720d252c6235c47888f46ff3d32"
     },
     "study/10s": {
       "issue": "revision-2612/r11/10s",
@@ -674635,8 +675653,8 @@
       "change": "296b313b3fe01207daa4d43c5c78bed109159e8aa2f2a2bc129203fc14249528"
     },
     "study/74s": {
-      "issue": "t15-2712/s74/74s",
-      "change": "30cd25fcb0db2e78818c10cbc8a370a4f4ac89053adb7a26b242257747f0ee3b"
+      "issue": "back2-2712/e/74s",
+      "change": "26c9717062d637f39d2654ee39053b91c7f6db563c920762865ddbd37fa819dc"
     },
     "study/75s": {
       "issue": "t4-2612/s75/75s",
@@ -674683,8 +675701,8 @@
       "change": "22bb59192978341cc54f9d783042eb544c83a448f4491421b46a27ec310c8422"
     },
     "study/85s": {
-      "issue": "t15-2712/s85/85s",
-      "change": "e2b2ab66447d758cdd773c99a018652be63785c2a57ef1520217b1bafb35fab7"
+      "issue": "back2-2712/e/85s",
+      "change": "e7bca718724d6e426cb3d66cbb6e78f699b553135683592af48d135d80b1aaef"
     },
     "study/86s": {
       "issue": "revision-2612/r9/86s",
