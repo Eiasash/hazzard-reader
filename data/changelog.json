@@ -2,6 +2,27 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1088",
+      "date": "2026-12-27",
+      "changes": [
+        "Osteoarthritis has a new Summary, half as long: is it osteoarthritis, which treatment for which joint, and one table from the patient to the drug.",
+        "Respiratory System has a new Summary: what age changes in the lung, which test for whom, and pulmonary fibrosis from the first suspicion to the two drugs with their doses, liver tests and side effects.",
+        "Homeostasis: adrenal failure in shock gets hydrocortisone at once and not after the morning test, and after beer or poor food a low sodium can rise too fast, so check it often.",
+        "Clotting and bleeding: when TTP is likely, plasma exchange and a steroid start before the test comes back. When platelets fall on heparin, stop it first and test afterwards.",
+        "Cancer in old age: fever with few neutrophils, whom to admit and who may stay at home. Metoclopramide stops before haloperidol starts.",
+        "Emergency Department: after a fall first the head on an anticoagulant and weak or numb hands, then the bedside tests.",
+        "Coronary Heart Disease has a new Summary that begins with the patient: chest pressure and which test, the high troponin, the drugs he goes home with, and who needs aspirin and a statin.",
+        "Influenza, COVID-19 and RSV have a new Summary: which virus it is, what each one gets, who needs the preventive oseltamivir and until when, and the three vaccines in Israel.",
+        "Hypertension: in Israel, from age 80, do not advise weight loss or less salt. The page and its questions name whose limit each number is.",
+        "Palliative Care has a new Summary: when it begins, food and fluids in advanced dementia by the studies and by Israeli law, pneumonia in a dying patient, breathlessness, and the opioid with weak kidneys.",
+        "Upper Gastrointestinal Disorders has a new Summary that follows the patient: his symptoms, his drugs, how long a PPI and who can stop it, who needs one beside which drug, and the bleeding patient in one order.",
+        "Mental Status and Neurologic Examination has a new Summary: is it age or disease, and where. Aphasia in three questions, the drowsy patient, the crooked face, the pupils and the gait each have one short table.",
+        "Nutrition: after weeks without food thiamine comes before the first feed, and refeeding syndrome has two definitions, each with its owner.",
+        "Myositis and vasculitis: weakness on cancer immunotherapy means look at the heart today, and a patient on long prednisone needs a stress dose when he is ill.",
+        "Cancers of the stomach, bowel, liver and pancreas: a blocked bowel is opened before chemotherapy, and what cannot wait during treatment has its first step (fever with low neutrophils, late diarrhea, jaundice with fever)."
+      ]
+    },
+    {
       "version": "v1087",
       "date": "2026-12-27",
       "changes": [

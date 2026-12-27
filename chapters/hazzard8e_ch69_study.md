@@ -51,7 +51,9 @@ Three mechanisms are often the cause. Neurologic disorders cause breathlessness 
 
 **Now:** in palliative care, give oxygen for breathlessness if saturation is 90% or less on room air, not routinely above. Judge it by relief, not saturation alone<span class="study-source-link"> (Li et al., 2026)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=81#p1256">Ch. 81 pp. 1256–1257</a>, <a href="?chapter=81#p1264">1264</a>; Abernethy et al., Lancet, 2010; American Thoracic Society home oxygen guideline, 2020; Li et al., medication guideline for end-of-life palliative care, 2026</p>
+**In a COPD flare** aim for a saturation of 88% to 92%. More oxygen can raise his carbon dioxide a little, but give him what he needs to correct a low saturation<span class="study-source-link"> (Harrison 22e, p. 2259)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=81#p1256">Ch. 81 pp. 1256–1257</a>, <a href="?chapter=81#p1264">1264</a>; Harrison 22e, p. 2259; Abernethy et al., Lancet, 2010; American Thoracic Society home oxygen guideline, 2020; Li et al., medication guideline for end-of-life palliative care, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490">Asked 2x · 2024, 2022</a></p>
 
 ## The mask: who gains, who must not have it
@@ -125,13 +127,13 @@ In advanced illness some studies show benefit, others do not. In COPD with sever
 
 No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea.
 
-Watch his breathing, and look for drowsiness, confusion or delirium, and constipation. Some patients will not accept a duller mind for easier breathing.
+**Take extra care when his carbon dioxide is very high,** in untreated respiratory failure, or beside another sedative<span class="study-source-link"> (Li et al., 2026)</span>. Watch his breathing, and look for drowsiness, confusion or delirium, and constipation. Some patients will not accept a duller mind for easier breathing.
 
 ### Morphine in weak kidneys
 
 The active metabolites of morphine, morphine-3-glucuronide and morphine-6-glucuronide, build up in renal failure. Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus.
 
-**Exam:** morphine as the treatment of choice for pain was a wrong choice in a woman with cardiorenal syndrome. <a href="?chapter=68s&amp;focus=full">Choosing an opioid</a>.
+**Exam:** morphine as the treatment of choice for pain was a wrong choice in a woman with cardiorenal syndrome. Hydromorphone suits poor kidney function better<span class="study-source-link"> (Ham's 8e, ch. 32)</span>. <a href="?chapter=68s&amp;focus=full">Choosing an opioid</a>.
 
 ### Anxiety near death
 
@@ -139,7 +141,7 @@ When anxiety still drives the breathlessness near death despite an opioid, a low
 
 It may ease anxiety, but it does not reliably relieve breathlessness itself<span class="study-source-link"> (GOLD, 2027)</span>, and it can cause dependence. With an opioid it raises the risk of **respiratory failure**, so watch closely. The Beers Criteria say to avoid this pair, but they do not cover end-of-life care<span class="study-source-link"> (AGS, 2023)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=28#p386">Ch. 28 p. 386</a>, <a href="?chapter=81#p1263">Ch. 81 pp. 1263–1264</a>; Harrison 22e, p. 83; Ekström et al., JAMA, 2022; GOLD, 2027; Li et al., medication guideline for end-of-life palliative care, 2026; AGS Beers Criteria, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=28#p386">Ch. 28 p. 386</a>, <a href="?chapter=81#p1263">Ch. 81 pp. 1263–1264</a>; Harrison 22e, p. 83; Ham's 8e, ch. 32; Ekström et al., JAMA, 2022; GOLD, 2027; Li et al., medication guideline for end-of-life palliative care, 2026; AGS Beers Criteria, 2023</p>
 
 ## Comfort care only: ask about constipation every day
 
@@ -185,6 +187,8 @@ The history and examination decide the tests. Possible causes are:
 
 - Anemia or electrolyte abnormalities
 - Infection, occult hepatitis or HIV
+- Hypothyroidism, dehydration or a side effect of a drug<span class="study-source-link"> (Harrison 22e, p. 83)</span>
+- On a checkpoint inhibitor for cancer, the thyroid or the adrenal: test TSH, free T4 and morning cortisol<span class="study-source-link"> (SITC, 2021)</span>
 - Occult malignancy or polymyalgia rheumatica
 - Less often, hypogonadism
 
@@ -193,6 +197,8 @@ Mortality over 10 years was one and a half times to almost twice as high in pati
 **Fatigue is a symptom, whereas fatigability links tiredness to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice. The Brief Fatigue Inventory scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
 
 ### What helps and what does not
+
+**First treat what can be reversed,** such as anemia or an infection. Stop a drug that makes him tired if he can do without it<span class="study-source-link"> (Harrison 22e, p. 84)</span>.
 
 **Several measures without drugs, used together, work best.** Counseling and functional training have shown some promise, and better sleep may reduce fatigue.
 
@@ -203,7 +209,7 @@ During cancer treatment recommend exercise, cognitive behavioral therapy, mindfu
 | Treatment | Does it help | In whom |
 |---|---|---|
 | Vitamin D3 | It has shown some promise. | Only in vitamin D deficiency |
-| Corticosteroid | A low dose may be considered, typically for no longer than 2 weeks<span class="study-source-link"> (Li et al., 2026)</span>. | Moderate to severe fatigue in cancer, without a contraindication |
+| Corticosteroid | A low dose may be considered, typically for no longer than 2 weeks<span class="study-source-link"> (Li et al., 2026)</span>. | Moderate to severe fatigue in cancer near the end of life, without a contraindication |
 | Methylphenidate or modafinil | In single trials, methylphenidate helped in prostate cancer, not advanced cancer. | Advanced illness |
 | Donepezil | No benefit in a trial | Fatigue from an opioid in cancer |
 | Thyroid hormone | No benefit shown | Subclinical hypothyroidism |
@@ -216,7 +222,7 @@ During cancer treatment recommend exercise, cognitive behavioral therapy, mindfu
 
 When he is also depressed, an antidepressant may help. **Avoid strongly anticholinergic antidepressants**, such as amitriptyline, nortriptyline and paroxetine<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1073</a>; ASCO–SIO cancer fatigue guideline, 2024; Li et al., medication guideline for end-of-life palliative care, 2026; AGS Beers Criteria, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1073</a>; Harrison 22e, pp. 83–84; ASCO–SIO cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Li et al., medication guideline for end-of-life palliative care, 2026; AGS Beers Criteria, 2023</p>
 
 ## Several illnesses: what to weigh, and what he wants
 

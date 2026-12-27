@@ -1453,7 +1453,7 @@
           {
             "title": "",
             "items": [
-              "Years of symmetric hand tremor with head tremor and a normal exam otherwise: essential tremor. Give a beta-blocker. Asked in 2021.",
+              "Years of symmetric hand tremor with head tremor and a normal exam otherwise: essential tremor. Give a beta-blocker, or primidone with asthma or a slow pulse. Asked in 2021.",
               "Orbitofrontal damage disinhibits, dorsolateral damage distracts, and medial frontal damage causes apathy.",
               "Trap: the book's table gives intention tremor as 10 to 15 Hz. Now it is below 5 Hz."
             ]
@@ -1587,7 +1587,7 @@
             "items": [
               "A lesion of the trigeminal nerve disturbs the corneal reflex. Asked in 2024.",
               "An isolated sixth-nerve palsy may signal raised intracranial pressure.",
-              "Opioids constrict the pupils, except meperidine, which dilates them."
+              "Opioids constrict the pupils. The book lists meperidine as the exception, but its label says that it constricts them too."
             ]
           }
         ],
@@ -1603,7 +1603,7 @@
       },
       {
         "title": "Cranial nerves VII–XII",
-        "mnemonic": "Forehead spared means a central lesion. The tongue licks its wound: it points to the side of the lesion.",
+        "mnemonic": "Forehead spared means a central lesion. The tongue licks its wound: it points to its weak side.",
         "page": "143–146",
         "groups": [
           {
@@ -1715,7 +1715,7 @@
           {
             "title": "",
             "items": [
-              "Dementia impairs cognition in a clear sensorium. Delirium alters consciousness and often worsens at night.",
+              "Dementia impairs cognition in a clear sensorium. Delirium starts suddenly, alters consciousness and often worsens at night.",
               "Frontotemporal dementia brings early disinhibition, apathy and dietary changes. Lewy bodies mix fluctuations, formed visual hallucinations and parkinsonism.",
               "Delirium usually comes from drugs (anticholinergics, benzodiazepines, opioids), infection, head injury or metabolic illness."
             ]
@@ -2663,7 +2663,7 @@
             "items": [
               "Delirium in the emergency department goes with depression after discharge from hospital. Asked in 2023.",
               "Dementia, immobility, sensory loss, male sex and psychoactive drugs make a patient vulnerable.",
-              "If distress or danger persists despite de-escalation, consider haloperidol at the lowest dose, usually for 1 week or less (NICE, not the book)."
+              "If distress or danger persists despite de-escalation, consider haloperidol at the lowest dose, usually for 1 week or less (NICE, not the book). Not in Parkinson disease or Lewy body dementia, and only after an ECG."
             ]
           }
         ],
@@ -2685,7 +2685,7 @@
           {
             "title": "",
             "items": [
-              "Without the history of how the change started, CAM cannot be completed and delirium cannot be diagnosed. Asked in 2024.",
+              "Without the history of how the change started, CAM cannot be completed and delirium cannot be diagnosed. Until you know, manage it as delirium. Asked in 2024.",
               "A positive Delirium Triage Screen is not a diagnosis. Go on to the brief Confusion Assessment Method."
             ]
           }
@@ -2741,7 +2741,7 @@
       },
       {
         "title": "ED elder abuse screening",
-        "mnemonic": "Abuse without a bruise: suspect neglect, admit and report.",
+        "mnemonic": "Abuse without a bruise: suspect neglect, report, keep him safe tonight.",
         "page": "213–214",
         "groups": [
           {
@@ -5661,8 +5661,8 @@
           {
             "title": "",
             "items": [
-              "With a low-normal BMI, ask about recent weight loss and check the albumin. Asked in 2024.",
-              "A single body mass index hides recent loss, so ask the usual weight.",
+              "At a low BMI, ask about recent weight loss. The exam also credited albumin. Asked in 2024.",
+              "Now: albumin does not diagnose malnutrition. From age 70 a BMI below 22 is low.",
               "Inpatients who ate under half their needs had sevenfold mortality. Measure the intake daily."
             ]
           }
@@ -5798,7 +5798,7 @@
             "title": "",
             "items": [
               "With the first tube feeds, phosphate shifts into the cells. Potassium falls and glucose rises too. Asked in 2020. Again in 2023.",
-              "Start low and advance gradually. Check weight, glucose and electrolytes daily until stable, and give thiamine.",
+              "At risk, give thiamine before the first feed. Start low and advance gradually. Check weight, glucose and electrolytes daily until stable.",
               "Insulin drives phosphate, potassium, and magnesium into cells during early feeding, while sodium and water retention can bring on heart failure."
             ]
           }
@@ -5850,7 +5850,7 @@
           {
             "title": "",
             "items": [
-              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay, but nasal tube feeds do not improve survival.",
+              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay. Keep a nasal tube for those who still eat poorly.",
               "In chronic obstructive pulmonary disease, 20% to 70% are malnourished. Oral support improves strength and lung function."
             ]
           }
@@ -7610,7 +7610,7 @@
           {
             "title": "",
             "items": [
-              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first, also above 32 °C if he is unstable or very old.",
+              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first, also above 32 °C if he is unstable, very old, confused, or cold from an illness.",
               "Handle gently and avoid central lines, because cold hearts fibrillate easily.",
               "Trap: no chest compressions or pacemaker while the patient still has a heartbeat and breathes."
             ]
@@ -7628,7 +7628,7 @@
           {
             "title": "",
             "items": [
-              "Cool rapidly with cold water, ice packs or evaporation, and watch for overshoot. Prefer cool intravenous fluids to drinking, because of aspiration.",
+              "Cool rapidly with cold water, ice packs or evaporation, and watch for overshoot. Prefer cool intravenous fluids to drinking, because of aspiration, and give only small amounts.",
               "Aging delays sweating and blunts skin vasodilatation. Anticholinergics, diuretics and neuroleptics add to the risk."
             ]
           }
@@ -7680,7 +7680,7 @@
             "title": "",
             "items": [
               "Confusion on escitalopram with a very dilute urine means too much water, not inappropriate antidiuretic hormone. Asked in 2021.",
-              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless the urine is dilute or diuretics confound.",
+              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless the urine is dilute, there is edema, or diuretics confound.",
               "SSRIs, small-cell lung cancer and head trauma cause inappropriate ADH without volume loss. Primary adrenal insufficiency causes hypovolemia that answers to saline."
             ]
           }
@@ -7703,7 +7703,7 @@
           {
             "title": "",
             "items": [
-              "For seizures or coma, treat immediately whatever the cause and cap the rise at no more than 8 millimoles per liter in the first 24 hours.",
+              "For seizures or coma give 150 mL of 3% saline over 20 minutes at once, whatever the cause. Cap the rise at no more than 8 millimoles per liter in the first 24 hours.",
               "Check serum sodium frequently because restoring volume shuts off antidiuretic hormone, triggering rapid water diuresis and dangerous overcorrection."
             ]
           }
@@ -7745,7 +7745,7 @@
             "title": "",
             "items": [
               "With age renin rises less on standing and aldosterone tends to be lower, so the kidney saves sodium too slowly during a loss.",
-              "Low pressure that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium."
+              "Low pressure that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium. In shock give hydrocortisone 100 mg before any test."
             ]
           }
         ],
@@ -14213,13 +14213,13 @@
       },
       {
         "title": "Advanced dementia comfort care",
-        "mnemonic": "Hands feed, tubes harm; comfort first in pneumonia.",
+        "mnemonic": "Hands feed, tubes do not help. In pneumonia an antibiotic gives time, not comfort.",
         "page": "1048",
         "groups": [
           {
             "title": "",
             "items": [
-              "Tube feeding raises the risk of pressure ulcers. Offer assisted oral feeding. Asked in 2025.",
+              "Tube feeding goes with more pressure ulcers. Offer assisted oral feeding. Asked in 2025.",
               "Antibiotics for aspiration pneumonia go with longer survival, not more comfort. Asked in 2025.",
               "Opioids, fans and acetaminophen can increase comfort. Proxies who understand the terminal prognosis mean fewer burdensome interventions."
             ]
@@ -14713,7 +14713,7 @@
             "title": "",
             "items": [
               "Ask about onset, daily pattern, sleep and medications, and screen systematically for depression.",
-              "Look for electrolyte disturbances, anemia, infection, occult malignancy and polymyalgia rheumatica.",
+              "Look for electrolyte disturbances, anemia, infection, hypothyroidism, occult malignancy and polymyalgia rheumatica.",
               "Trap: new fatigue may signal myocardial infarction or heart failure."
             ]
           }
@@ -15679,7 +15679,7 @@
       },
       {
         "title": "Beta-blockers, renin-angiotensin drugs, and cardiac rehab",
-        "mnemonic": "Beta for the first year, ACE for the long haul.",
+        "mnemonic": "Beta: ask again after a year, a weak heart keeps it. ACE for the long haul.",
         "page": "1140–1141, 1143",
         "groups": [
           {
@@ -15709,6 +15709,7 @@
           {
             "title": "",
             "items": [
+              "A man of 86 with high blood pressure who smokes needs no statin. After an infarction, with leg artery disease, or with diabetes up to 75 the patient does. Asked in 2022.",
               "Ezetimibe gave its largest absolute gain at 75 or older, and alirocumab's benefit grew with age.",
               "Trap: muscle aches on statins are mostly nocebo. In one trial, 90% of statin symptoms occurred on placebo."
             ]
@@ -16732,7 +16733,7 @@
             "title": "",
             "items": [
               "The threshold dropped from 140 to 130 mmHg without age adjustment, though the European guidelines keep 140/90.",
-              "Trap: normal and elevated need both numbers under the cut-off. Stages 1 and 2 need either number above it, so the higher category wins."
+              "Trap: normal and elevated need both numbers under the cut-off. Stages 1 and 2 need either number at the cut-off or above it, so the higher category wins."
             ]
           }
         ],
@@ -16882,7 +16883,8 @@
             "items": [
               "At 68 with pressures around 135/85: weight loss, exercise and a low-salt diet, without drugs. Asked in 2023.",
               "Weight loss, aerobic exercise, and lower sodium or alcohol each roughly equal one drug (few trials were solely in older adults).",
-              "In the TONE trial, losing 4 kg or 40 mmol/day sodium cut drug restart 30%."
+              "In the TONE trial, losing 4 kg or 40 mmol/day sodium cut drug restart 30%.",
+              "In Israel, from age 80: no weight loss unless he is in excellent condition or morbidly obese, and no salt cut unless the intake is extreme."
             ]
           }
         ],
@@ -17198,6 +17200,7 @@
             "items": [
               "Nintedanib slows the loss of lung function. Asked in 2021. Again in 2026.",
               "Diarrhea and nausea are its common side effects. Asked in 2025.",
+              "Palliative care joins early, beside the drug. Asked in 2022.",
               "Trap: long-term steroids are not the treatment. They increase morbidity and mortality."
             ]
           }
@@ -18584,7 +18587,7 @@
             "items": [
               "Long-term use raises the risk of hip fracture and of C. difficile infection. Asked in 2021.",
               "Avoid omeprazole or esomeprazole with clopidogrel. Ketoconazole and atazanavir absorption halves.",
-              "Trap: the kidney is on the list too, since proton pump inhibitors are among the most common culprits in acute interstitial nephritis."
+              "Trap: the kidney is on the list too, since proton pump inhibitors are among the most common culprits in acute interstitial nephritis. Worse COPD is not on it. Asked in 2022."
             ]
           }
         ],
@@ -18656,14 +18659,14 @@
       },
       {
         "title": "NSAID ulcer prophylaxis",
-        "mnemonic": "Shield the stomach from the first NSAID dose. A steroid or an anticoagulant alone needs no shield.",
+        "mnemonic": "Shield the stomach from the first NSAID dose. A steroid or an anticoagulant alone needs no shield, unless he has bled.",
         "page": "1329–1331",
         "groups": [
           {
             "title": "",
             "items": [
               "Identify the risk, lower the dose, use a coxib, protect the stomach, eradicate H. pylori and educate.",
-              "Give a PPI from the first NSAID or antiplatelet dose. A steroid or anticoagulant alone needs none.",
+              "Give a PPI from the first NSAID or antiplatelet dose. A steroid or anticoagulant alone needs none, unless he has bled before.",
               "Misoprostol works but causes diarrhea."
             ]
           }
@@ -19249,7 +19252,7 @@
             "title": "",
             "items": [
               "No biomarker measures physiologic age well enough, so the clinical assessment stays the gold standard.",
-              "Brief screens pick who needs the full assessment. The CARG and CRASH scores predict chemotherapy toxicity instead.",
+              "Brief screens show who is likely to benefit from the full assessment. Before systemic therapy every older patient gets it. The CARG and CRASH scores predict chemotherapy toxicity instead.",
               "Handing over the results is not enough. Toxicity fell when the deficits were acted on."
             ]
           }
@@ -19291,7 +19294,7 @@
             "items": [
               "In a worn-out patient with lung cancer who eats little, mirtazapine is reasonable if there is depression. Asked in 2025.",
               "Depression with normal sleep and appetite in a patient with cancer: start an SSRI first. Asked in 2024.",
-              "Nausea not helped by ondansetron or metoclopramide: haloperidol. Asked in 2024."
+              "Nausea not helped by ondansetron or metoclopramide: stop the metoclopramide and give haloperidol. Asked in 2024."
             ]
           }
         ],
@@ -20087,7 +20090,7 @@
             "items": [
               "Men after local radiation for prostate cancer have a higher risk of colorectal cancer. Asked in 2026.",
               "Older patients have more tumors on the right side of the colon, and more obstruction and perforation. Asked in 2025.",
-              "Regular aspirin appears to lower the risk, with a relative risk of 0.56 to 0.68."
+              "Regular aspirin appears to lower the risk, with a relative risk of 0.56 to 0.68. That is no reason to start it: trials conflict, and it has side effects."
             ]
           }
         ],
@@ -20187,7 +20190,7 @@
           {
             "title": "",
             "items": [
-              "Remove the primary tumor only for present or impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
+              "Remove the primary tumor only for present or impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease. For a left-sided block without hope of cure, consider a stent.",
               "Fluorouracil, capecitabine and irinotecan match the survival of younger patients. Older adults get more severe neutropenia, stomatitis or diarrhea."
             ]
           }
@@ -20220,7 +20223,7 @@
           {
             "title": "",
             "items": [
-              "Confirm pancreatic cancer with tissue at any age, to avoid misdiagnosis.",
+              "At any age: no verdict of incurable pancreatic cancer and no chemotherapy without tissue.",
               "Resection is the only potential cure."
             ]
           }
@@ -20912,7 +20915,7 @@
           {
             "title": "",
             "items": [
-              "An IgG protein under 30 g/L points to MGUS, not myeloma. Asked in 2023.",
+              "MGUS needs all three: IgG protein under 30 g/L, under 10% plasma cells and no CRAB damage. Asked in 2023.",
               "Anemia, high calcium and no spike on electrophoresis: test serum free light chains. Asked in 2025.",
               "A myeloma-defining biomarker can take the place of CRAB damage."
             ]
@@ -21010,7 +21013,8 @@
             "items": [
               "A platelet crash on day 5 of trimethoprim-sulfamethoxazole (TMP-SMX) is immune recall, not marrow suppression. Asked in 2026.",
               "Before anything else, exclude clumping in the tube (about 0.1% of samples): look at the smear and redraw in citrate.",
-              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1."
+              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1.",
+              "Low platelets with hemolysis and a normal PT: think of thrombotic thrombocytopenic purpura. Take ADAMTS13, then start plasma exchange without waiting for the result."
             ]
           }
         ],
@@ -21033,8 +21037,8 @@
             "title": "",
             "items": [
               "With falling platelets on heparin, a new deep vein thrombosis supports the diagnosis. Asked in 2022.",
-              "Score with the 4Ts and confirm with a serotonin release assay. Stop all heparin, give no routine platelets and delay warfarin.",
-              "Then use argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant."
+              "A 4Ts score of 4 or more: stop all heparin at once and start another anticoagulant if the bleeding risk allows. Only then test; the serotonin release assay is the most specific.",
+              "Instead of heparin: argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant. No routine platelets, and no warfarin until the platelets recover."
             ]
           }
         ],
@@ -21127,7 +21131,7 @@
             "title": "",
             "items": [
               "Active cancer plus recent surgery tops the Padua score. Asked in 2021.",
-              "For warfarin, vitamin K takes about 24 hours and four-factor concentrate works at once. Idarucizumab reverses dabigatran.",
+              "Serious bleeding on warfarin: four-factor concentrate at once, together with vitamin K, which takes about 24 hours. Idarucizumab reverses dabigatran.",
               "For rivaroxaban or apixaban, four-factor concentrate is now used, because andexanet raised thrombosis."
             ]
           }
@@ -22093,7 +22097,7 @@
             "items": [
               "Amiodarone can raise the risk of statin myopathy. So can macrolides, cyclosporine, fibrates and grapefruit. Asked in 2020.",
               "Steroid myopathy or myositis relapse? Normal CK and an EMG without inflammatory changes favor the steroid: taper it and exercise.",
-              "Acute alcoholic rhabdomyolysis mimics severe polymyositis. With conservative care, CK may drop over days to a week."
+              "Acute alcoholic rhabdomyolysis mimics severe polymyositis. Give fluids into the vein early and no early steroids; CK may drop over days to a week."
             ]
           }
         ],
@@ -24254,7 +24258,7 @@
             "items": [
               "In a study with a mean age of 81, 40% presented with falls, weakness or delirium.",
               "In hospital, frailty predicted the outcome better than age or comorbidity alone.",
-              "Long-term care held 2% of cases but over a quarter of deaths. Isolation raised mortality about as much as smoking."
+              "Long-term care held 2% of cases but over a quarter of deaths. Before the pandemic, isolation went with a higher risk of death, about as much as smoking."
             ]
           }
         ],
