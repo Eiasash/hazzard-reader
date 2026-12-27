@@ -10,6 +10,8 @@ Start with the distribution and timing of the deficit. Localize the lesion, dist
 
 First ask which side is weak or numb. A stroke in one hemisphere shows on the opposite side of the body. Disease of the basilar artery itself usually damages **both sides**. A **crossed** picture, the face on one side and the limbs on the other, means the brainstem.
 
+The middle cerebral artery is hit most often. A stroke in the anterior cerebral artery is rare, less than 3% of all strokes.
+
 **Easily confused: stroke by artery**
 
 | The patient has | Artery | What gives it away |
@@ -62,6 +64,8 @@ When both eyelids droop, the eyes cannot look up and consciousness is reduced, t
 ### Speech: which aphasia
 
 First make sure that the patient hears you. <span data-study-phrase="speech">At the bedside, elicit a spontaneous sentence, give a simple command, and test phrase repetition.</span>
+
+Language lies in the left hemisphere in 99% of right-handed people and in 70% of left-handed people.
 
 **Aphasia by fluency, comprehension and repetition**
 
@@ -133,6 +137,8 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 **Anterior inferior cerebellar artery (AICA):** Look for deafness and facial weakness on the side of the lesion, with vertigo.
 
+**Superior cerebellar artery:** ataxia on the side of the lesion, and loss of pain and temperature on the whole opposite side, the face included.
+
 <p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; <a href="?chapter=9#p137">Ch. 9 pp. 137–140</a>, <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 175, 203, 3429–3433; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24, and Ch. 5 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64">Asked 10x · 2025, 2024, 2023, 2022, 2021</a></p>
 
@@ -152,6 +158,12 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 Consider thrombolysis when the deficit disables him, the drug can start within **4.5 hours**, and CT shows no hemorrhage and no large infarct, unless the table below bars it.
 
+In the first large trial 12% more patients had a good outcome with the drug. But 6% had a symptomatic bleeding in the brain, and more than half of these died. The earlier it is given, the better the result.
+
+**The NIHSS** (National Institutes of Health Stroke Scale) measures how severe the stroke is. It has 11 items, and the points run from 0 to 42: higher is worse. It asks about consciousness, eyes and face, neglect, language, the strength of arms and legs, and sensation.
+
+It takes 6 to 7 minutes. It rates a stroke at the back of the brain too low.
+
 A low or improving score changes nothing as long as what remains disables him. If nothing disables him, do not give it: alteplase was no better than aspirin.
 
 Before the drug you need only a fingerstick glucose, and the INR if he takes warfarin<span class="study-source-link"> (Ham's 8e, p. 619)</span>.
@@ -159,6 +171,8 @@ Before the drug you need only a fingerstick glucose, and the INR if he takes war
 The dose of alteplase is **0.9 mg/kg** intravenously, up to **90 mg**<span class="study-source-link"> (ESO, 2023)</span>. The first 10% is an immediate bolus, and the rest runs over 1 hour.
 
 Within 4.5 hours, tenecteplase is preferred when a large artery is occluded<span class="study-source-link"> (ESO, 2023)</span>.
+
+Do not give tenecteplase at 0.40 mg/kg in stroke<span class="study-source-link"> (ESO, 2023)</span>.
 
 > Current practice (not the book): Exam: alteplase; tenecteplase is an alternative while more evidence is awaited. Now: within 4.5 hours either drug, tenecteplase as a single 0.25 mg/kg bolus (maximum 25 mg). <span class="study-source-link">— AHA/ASA, 2026; ESO, 2023</span>
 
@@ -185,6 +199,8 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 
 #### Later than 4.5 hours, or on waking
 
+Around the dead core lies the **penumbra**: tissue that can still be saved if the blood returns quickly.
+
 If thrombectomy is not possible, consider thrombolysis when imaging selects him.
 
 - **MRI:** the infarct shows on diffusion imaging (DWI) but not yet on FLAIR. The drug must start within 4.5 hours of noticing the symptoms.
@@ -199,7 +215,9 @@ The occlusion is in the intracranial internal carotid artery or the first part o
 - **He qualifies for both:** give both, without waiting to see whether the drug works<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 - **Thrombolysis is barred:** thrombectomy alone is an alternative<span class="study-source-link"> (Harrison 22e, p. 3441)</span>.
 
-At 90 days **46%** were independent after thrombectomy, against **26.5%** with medical care.
+At 90 days **46%** were independent after thrombectomy, against **26.5%** with medical care. Of every 2.6 patients treated within 8 hours, one has less disability.
+
+In the late window, with tissue that can still be saved, 49% against 13% were independent (6 to 24 hours). In a second trial it was 41% against 15% (6 to 16 hours).
 
 > Current practice (not the book): Exam: beyond 6 hours, thrombectomy needs salvageable tissue on perfusion imaging. Now: up to 24 hours, choose by CT with CTA (or MRI with MRA); add perfusion imaging only if immediately available. <span class="study-source-link">— Gonzalez et al., 2026</span>
 
@@ -243,7 +261,7 @@ Suspect a hemorrhage when he develops severe headache, a sudden rise in blood pr
 
 **Cerebellar infarct larger than 2 to 3 cm.** If he deteriorates, the posterior fossa may be decompressed.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p964">964–970</a>, <a href="?chapter=62#p974">p. 974</a>; Harrison 22e, pp. 3440–3441, Table 438-1; Ham's 8e, pp. 618–621; ESO tenecteplase guideline (Alamowitch et al., <em>Eur Stroke J</em> 2023, PMC10069183); AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); late-window imaging correspondence (Gonzalez et al., <em>Stroke</em> 2026, PMC13491549); ESO/ESMINT 2024 basilar guideline (Strbian et al., <em>Eur Stroke J</em> 2024, PMC11569583)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p964">964–970</a>, <a href="?chapter=62#p974">p. 974</a>; Harrison 22e, pp. 3440–3441, Table 438-1; Ham's 8e, pp. 618–621; ESO tenecteplase guideline (Alamowitch et al., <em>Eur Stroke J</em> 2023, PMC10069183); AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); late-window imaging correspondence (Gonzalez et al., <em>Stroke</em> 2026, PMC13491549); ESO/ESMINT 2024 basilar guideline (Strbian et al., <em>Eur Stroke J</em> 2024, PMC11569583); Ham's 8e, p. 619</p>
 
 ## A deficit that has passed: TIA
 
@@ -280,6 +298,8 @@ In the original score the points start at the cutoff itself: age 60 or older, bl
 
 Determine ischemic mechanism: large-artery, lacunar, cardioembolic, cryptogenic or other. Etiology guides treatment and prevention.
 
+Large-artery disease, lacunes and cryptogenic strokes make up 25% each, emboli from the heart 20% and the uncommon causes 5%.
+
 **Which mechanism fits the picture**
 
 | You find | The mechanism |
@@ -301,6 +321,8 @@ An ulcerated carotid plaque can send emboli at 50% to 70% stenosis, but less oft
 The plaque usually begins at the origin of the **internal carotid**. The origin of the common carotid is less often the cause.
 
 **Low flow** from a carotid stenosis is less common and may cause a border-zone (watershed) infarct.
+
+In up to 30% of people the posterior cerebral artery comes straight from the internal carotid ("fetal" PCA). Low flow in the carotid can then harm its area too.
 
 ### Lacunes
 
@@ -326,6 +348,8 @@ Lacunes lie in the lenticular nuclei, especially the putamen (65%), the pons (39
 
 A wedge-shaped infarct that reaches the cortex looks embolic. Search for a source in the heart, the aorta or the rhythm, even without cardiac symptoms.
 
+**Atrial fibrillation** raises the risk of a stroke three- to fivefold. In the oldest old it causes up to 40% of ischemic strokes.
+
 **A source in the heart: anticoagulate or not**
 
 | The source found | Anticoagulate? |
@@ -336,7 +360,9 @@ A wedge-shaped infarct that reaches the cortex looks embolic. Search for a sourc
 
 **Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
 
-A **patent foramen ovale** may be an innocent bystander. It matters more in a younger patient with few or no risk factors for stroke.
+The other possible sources in the book's table are mitral annular calcification, dilated cardiomyopathy, spontaneous echo contrast in the left atrium, atrial septal aneurysm and valvular strands.
+
+A **patent foramen ovale** may be an innocent bystander. About 15% to 35% of people have one. It matters more in a younger patient with few or no risk factors for stroke.
 
 A venous clot can cross it (paradoxical embolism), but a clot can also form **in the opening itself**. Screen for deep vein thrombosis, which would call for a period of anticoagulation.
 
@@ -367,6 +393,8 @@ Look for hidden atrial fibrillation for **at least 6 months**, ideally with an i
 | Headache, seizures, an infarct or a hemorrhage | **Cerebral venous sinus thrombosis** | Plain CT is often normal without a hemorrhage. CT or MR venography shows the blocked sinus. |
 | An older patient without the usual risk factors for stroke | **Cancer** | It promotes clotting. |
 
+Small strokes or dementia with large white matter changes can also come from **Binswanger disease**, after long hypertension. **CADASIL** looks alike on the scan: it is inherited, by a mutation in Notch3.
+
 In most older patients an extensive hypercoagulable panel is usually not warranted.
 
 Palpitations may come from atrial fibrillation. Persistent fever with a prosthetic valve or a known valve lesion strongly suggests endocarditis.
@@ -395,6 +423,8 @@ Give both for **21 days**, then continue with one<span class="study-source-link"
 ### Atrial fibrillation
 
 After a stroke or TIA from atrial fibrillation, **anticoagulate for life** unless there is a contraindication<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
+
+Warfarin lowers the risk of another embolus by close to 70%, compared with aspirin.
 
 In nonvalvular atrial fibrillation, for an older patient with adequate kidney function, a direct oral anticoagulant (DOAC) is preferred to warfarin<span class="study-source-link"> (Ham's 8e, p. 622)</span>. Adjust its dose to his weight and kidney function. With warfarin, the INR goal is **2 to 3**.
 
@@ -454,6 +484,16 @@ After a large-artery or lacunar stroke with LDL above 100 mg/dL, atorvastatin **
 
 In a frail patient with a life expectancy of less than 5 years the benefit is uncertain, so decide together with him<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
 
+**What the patient himself can do: the targets**
+
+| What | Target |
+|---|---|
+| **Smoking** | None, or stopped more than 12 months ago |
+| **Weight** | BMI below 25 kg/m² |
+| **Exercise** | At least 150 minutes a week moderate, or 75 minutes vigorous |
+| **Food** | Fruit and vegetables every day, whole grains, fish at least twice a week, few sugary drinks.<br>Sodium 1500 mg/day. |
+| **Tests** | Blood pressure below 120/80 mm Hg, total cholesterol below 200 mg/dL, fasting glucose below 100 mg/dL |
+
 ### Cerebral venous sinus thrombosis
 
 The usual treatment is **early heparin**, unfractionated or low-molecular-weight, often even when there is already bleeding in the brain.
@@ -465,9 +505,13 @@ When he is neurologically stable, change to an oral anticoagulant such as warfar
 
 ## Bleeding into the brain
 
+About 15% of all strokes are hemorrhages.
+
 Recurrent spontaneous lobar hemorrhage in older adults suggests **cerebral amyloid angiopathy (CAA)**. Lobar hemorrhage comes back far more often than deep hemorrhage: 10% to 14% a year against 2% to 4%.
 
 One study suggests that CAA causes about 70% of primary lobar hemorrhages after age 55.
+
+The **Boston criteria 2.0** diagnose CAA from the MRI. They count signs of bleeding (lobar hemorrhage, microbleeds, superficial siderosis) and signs in the white matter (many bright spots, or severe perivascular spaces).
 
 **The cause of the hemorrhage**
 
@@ -519,9 +563,11 @@ Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologi
 
 > Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, and a large trial found no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL with a moderate to severe deficit, GCS 5 to 14, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours of onset. <span class="study-source-link">— AHA/ASA, 2026</span>
 
+The Glasgow Coma Scale (GCS) runs from 3 to 15, and high is good. At 8 or less, with herniation, hydrocephalus or much blood in the ventricles, the pressure in the skull should be measured and treated.
+
 The book also considers surgery for a deep hemorrhage when a growing mass effect lowers consciousness.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p975">Hazzard pp. 975–977</a>; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p975">Hazzard pp. 975–977</a>; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1; Harrison 22e, p. 2291</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e6b1e9f6cadbead54a532673">Asked 1x · 2021</a></p>
 
 ## Subarachnoid hemorrhage
@@ -537,6 +583,8 @@ The most common cause of a subarachnoid hemorrhage (SAH) without trauma is a rup
 Do the lumbar puncture at least 12 hours after onset, and look for bilirubin (xanthochromia) in the cerebrospinal fluid (CSF)<span class="study-source-link"> (NICE, 2022)</span>.
 
 Up to a third of patients have warning signs before the rupture, most commonly **pinpoint pain behind the eye**, with or without a third nerve palsy. It is an emergency, and points to an aneurysm at the posterior communicating artery.
+
+In 15% to 20% there is more than one aneurysm. They are more common in autosomal dominant polycystic kidney disease.
 
 **What can follow, and when**
 
@@ -612,6 +660,8 @@ Specialized **stroke units** reduce mortality, dependency, institutionalization,
 
 The severity of the stroke at the start predicts the outcome.
 
+The **FIM** scores 18 daily tasks, each from 1, total help, to 7, no help. The total runs from 18 to 126, and high is good: [its items](?chapter=55s&focus=full).
+
 **What the Functional Independence Measure (FIM) predicts**
 
 | FIM in the first 5 to 7 days | The stroke | What to expect |
@@ -666,7 +716,7 @@ Most patients do not respond well to treatment. In one trial pregabalin improved
 
 **Fatigue** affects 30% to 74% of patients. Antidepressants may not help it.
 
-**Depression** affects 23% to 40% of patients. Escitalopram, citalopram and nortriptyline may help, but nortriptyline has many side effects.
+**Depression** affects 23% to 40% of patients. Escitalopram, citalopram and nortriptyline may help, but nortriptyline has many side effects. Methylphenidate may help sooner, within 2 to 10 days, but only one small trial compared it with placebo.
 
 A positive screen needs a clinical assessment.
 
@@ -674,7 +724,7 @@ A positive screen needs a clinical assessment.
 
 Outpatient or community rehabilitation, when needed, should be available within 48 hours of discharge from an acute hospital, or 72 hours after inpatient rehabilitation.
 
-Extra therapy given with the caregiver's help improves function. Strong social support predicts 65% higher Barthel scores in severe stroke.
+Extra therapy given with the caregiver's help improves function. Strong social support predicts 65% higher Barthel scores in severe stroke. The Barthel Index scores 10 daily tasks, from 0 to 100, and high is good.
 
 **Ask about the caregiver's mood.** In studies of self-selected caregivers 39% to 52% were depressed.
 
