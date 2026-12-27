@@ -45,7 +45,7 @@ Warning signs are amaurosis fugax, postural visual changes, and diplopia. Sight 
 | The patient | The dose |
 |---|---|
 | No visual symptom | Prednisone **1 mg/kg (40 to 60 mg)** a day by mouth, as a single morning dose. |
-| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too. |
+| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>Then prednisone 40 to 60 mg a day by mouth. |
 
 Prednisone 10 to 20 mg a day is a dose for polymyalgia<span class="study-source-link"> (Harrison 22e, p. 2903)</span> and too little here.
 
@@ -53,7 +53,7 @@ Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis* prophy
 
 ### Tocilizumab and aspirin
 
-**Begin with the glucocorticoid. Tocilizumab may be added.** In new disease, add it early when the risk of steroid harm (such as osteoporosis or glucose intolerance), of relapse or of long treatment is high. The dose is 162 mg under the skin every week or every other week<span class="study-source-link"> (Harrison 22e, p. 2903)</span>.
+**Begin with the glucocorticoid. Tocilizumab may be added.** In new disease, add it early when the risk of steroid harm (such as osteoporosis or glucose intolerance), of relapse or of long treatment is high. The dose is 162 mg under the skin every week or every other week<span class="study-source-link"> (Harrison 22e, p. 2903)</span>. After diverticulitis be careful with it, because the bowel may perforate<span class="study-source-link"> (EULAR, 2025)</span>.
 
 > Current practice (not the book): Exam: low-dose aspirin lowers cranial ischemic events. Now: no routine aspirin. The ACR conditionally adds it for critical or flow-limiting narrowing of a vertebral or carotid artery. Harrison still considers 81 mg a day if nothing forbids it. <span class="study-source-link">— EULAR, 2025; ACR, 2021; Harrison 22e, p. 2903</span>
 
@@ -89,7 +89,7 @@ Obtain at least a 1 cm specimen, preferably more than 2 cm, cut every 3 to 5 mm 
 2. Have the first specimen examined again, cut every 3 to 5 mm.
 3. If doubt remains, the other side may be biopsied, especially with mainly systemic symptoms and very high suspicion. It infrequently confirms the diagnosis.
 
-**Exam:** Repeating a negative biopsy is advised.
+**Exam:** Repeating a negative biopsy is advised. On the ward, do it only when doubt remains.
 
 **Which scan answers which question**
 
@@ -126,7 +126,7 @@ Classification criteria should not be used for diagnosis<span class="study-sourc
 
 ## Arteritis later: taper, relapse, aorta
 
-Keep the first dose for **4 to 8 weeks**, until the symptoms are gone and the ESR and CRP are normal. Then taper, by one suggested schedule:
+Keep prednisone 40 to 60 mg a day for **4 to 8 weeks**, until the symptoms are gone and the ESR and CRP are normal. Then taper, by one suggested schedule:
 
 - **Above 40 mg/day:** reduce by 10 mg every 2 to 4 weeks to 40 mg.
 - **40 to 20 mg/day:** reduce by 5 mg every 2 to 4 weeks to 20 mg.
@@ -138,11 +138,13 @@ Keep the first dose for **4 to 8 weeks**, until the symptoms are gone and the ES
 
 Up to two-thirds relapse, more often with polymyalgia than with ischemia. **Raise the dose**, then try to wean again.
 
-With ischemia or new large-vessel damage, treat as new disease. Otherwise go up to at least the last dose that worked<span class="study-source-link"> (EULAR, 2025)</span>.
+With ischemia or new large-vessel damage, treat as new disease: with jaw claudication 40 to 60 mg a day, with a visual symptom the intravenous pulses. Otherwise go up to at least the last dose that worked<span class="study-source-link"> (EULAR, 2025)</span>.
 
-Returning jaw claudication suggests relapse despite a normal ESR. Intravenous pulses are for visual symptoms.
+Returning jaw claudication suggests relapse despite a normal ESR.
 
-Add tocilizumab. Upadacitinib 15 mg once daily is another option, also in new disease<span class="study-source-link"> (EULAR, 2025)</span>. Methotrexate may offer a modest steroid-sparing benefit, though steroid side effects are not reduced. Infliximab is not steroid-sparing.
+Add tocilizumab. Upadacitinib 15 mg once daily is another option, also in new disease. Prefer tocilizumab after a cardiovascular disease or a cancer, or when a clot is likely<span class="study-source-link"> (EULAR, 2025)</span>.
+
+Methotrexate may offer a modest steroid-sparing benefit, though steroid side effects are not reduced. Infliximab is not steroid-sparing.
 
 Read the ESR together with the symptoms. A persistent rise without symptoms can reflect silent aortitis or occult infection. Under tocilizumab, ESR and CRP turn normal and no longer show a flare or infection<span class="study-source-link"> (Harrison 22e, p. 2902)</span>.
 
@@ -226,17 +228,21 @@ A course may take at least 12 to 18 months. The aim today is to stop within 1 ye
 
 Three-quarters stop glucocorticoids by 2 years. Between 10% and 30% need longer treatment or a chronic dose of up to 5 mg a day.
 
+**After months of prednisone the adrenals may be asleep,** in polymyalgia and in arteritis. In a fever or an infection he needs a stress dose. With vomiting, diarrhea or low blood pressure suspect an **adrenal crisis**: hydrocortisone 100 mg into the vein or muscle at once, and fluids<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
+
+**Aching or fatigue late in the taper** can come from the adrenals and not from a flare<span class="study-source-link"> (EULAR, 2025)</span>. Check a morning cortisol.
+
 Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients.
 
 ### The flare
 
 About 25% flare during the taper. Raise the prednisone, not necessarily to the first dose but at least to the last one that worked<span class="study-source-link"> (EULAR, 2025)</span>, then taper again.
 
-> Current practice (not the book): Exam: consider methotrexate early when the risk of relapse or of steroid side effects is high; tocilizumab only case by case, as second line. Now: in selected patients with relapsing or refractory disease, consider an interleukin-6 receptor inhibitor, preferably sarilumab, otherwise tocilizumab; methotrexate may be used instead. <span class="study-source-link">— EULAR, 2025</span>
+> Current practice (not the book): Exam: consider methotrexate early when the risk of relapse or of steroid side effects is high, if kidneys, liver and lungs allow it; tocilizumab only case by case, as second line. Now: in selected patients with relapsing or refractory disease, consider an interleukin-6 receptor inhibitor, preferably sarilumab, otherwise tocilizumab; methotrexate may be used instead. <span class="study-source-link">— EULAR, 2025</span>
 
 Look for signs of GCA at every visit. If present, give the arteritis dose the same day and refer for temporal artery biopsy, even on steroids.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1601">Hazzard pp. 1601–1602</a>, <a href="?chapter=100#p1605">1605</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1601">Hazzard pp. 1601–1602</a>, <a href="?chapter=100#p1605">1605</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ESE and Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency, 2024</p>
 
 ## Which drug hurts the muscle
 
@@ -256,7 +262,11 @@ Symptoms start after a median of 6 months, but can start as late as 4 years. Onc
 
 **Discontinue the statin** if CK exceeds 10 times the upper limit of normal.
 
-> Current practice (not the book): Exam: lower the dose, give the statin on fewer days, change to a statin outside the CYP3A4 pathway or to a drug that is not a statin, or add coenzyme Q10. Now: coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
+**With dark urine, severe weakness or a rising creatinine** treat it as rhabdomyolysis: fluids into the vein early<span class="study-source-link"> (Harrison 22e, p. 2384)</span>. Check potassium and creatinine at once.
+
+**With pain and a normal CK, or a CK below 10 times normal,** there is no agreed rule. First look for another cause, such as hypothyroidism or an interacting drug.
+
+> Current practice (not the book): Exam: lower the dose, give the statin on fewer days, change to a statin outside the CYP3A4 pathway or to a drug that is not a statin, or add coenzyme Q10. Now: in known cardiovascular disease keep the statin dose he can bear and add ezetimibe, bempedoic acid or a PCSK9 antibody; coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
 
 What raises the risk of statin myopathy:
 
@@ -273,7 +283,7 @@ All lipid-lowering agents except bile acid sequestrants (resins) and plant stero
 
 Persistent weakness or hyperCKemia after stopping a statin may indicate another myopathy, or an immune-mediated necrotizing myopathy that the statin set off. It has appeared after 31 months to 7 years of statin treatment.
 
-Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that statins block. Statin-exposed patients respond to immunosuppression, though treatment may need to be aggressive and prolonged.
+Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that statins block. Statin-exposed patients respond to immunosuppression, though treatment may need to be aggressive and prolonged. **The statin stays off.** After rhabdomyolysis it may have to stay off too; try again only with caution<span class="study-source-link"> (ACC/AHA, 2026)</span>.
 
 ### Steroids, alcohol, colchicine, hydroxychloroquine
 
@@ -282,22 +292,25 @@ Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that 
 | The drug | What gives it away | What to do |
 | :--- | :--- | :--- |
 | **Steroids** | Weak hips, sometimes shoulders too, with a **normal CK**.<br>EMG is myopathic, without inflammatory changes.<br>The breathing muscles can be weak even when the limbs stay strong. | Treat with steroid tapering and reconditioning exercises. |
-| **Alcohol, acute** | Muscle pain, profound weakness and rhabdomyolysis during a binge, with a **very high CK**.<br>EMG looks inflammatory and the biopsy shows necrosis with inflammation.<br>At the onset it may mimic severe polymyositis. | No early corticosteroids.<br>CK may fall rapidly over days to a week with conservative care. |
+| **Alcohol, acute** | Muscle pain, profound weakness and rhabdomyolysis during a binge, with a **very high CK**.<br>EMG looks inflammatory and the biopsy shows necrosis with inflammation.<br>At the onset it may mimic severe polymyositis. | **Fluids into the vein early,** to protect the kidneys<span class="study-source-link"> (Harrison 22e, p. 2384)</span>.<br>No early corticosteroids.<br>CK may fall rapidly over days to a week with conservative care. |
 | **Alcohol, chronic** | Muscle wasting, more in the legs than the arms, with a **normal CK**.<br>It is more common than the acute form. | When he stops drinking, a CK raised by alcohol without symptoms returns to normal. |
 | **Colchicine** | Proximal weakness with a **raised CK**.<br>Tingling feet, because colchicine harms the nerves too<span class="study-source-link"> (Harrison 22e, p. 3609)</span>.<br>Renal insufficiency is a major risk factor even at low daily prophylactic gout doses. | **Stop colchicine** when this happens<span class="study-source-link"> (label)</span>.<br>Always adjust the colchicine dose for renal function. |
 | **Hydroxychloroquine** | Proximal and axial weakness, dysphagia, **heart failure and a long QT**.<br>It starts after 6 months to 21 years of use, is rare, and is often found late.<br>Biopsy shows rimmed vacuoles, marked acid phosphatase reactivity and curvilinear bodies. | Stop it.<br>The strength may return only in part. |
 
 Steroid myopathy is more likely with larger doses, longer use, more frequent dosing and fluorinated steroids: dexamethasone, triamcinolone and betamethasone<span class="study-source-link"> (Harrison 22e, p. 3648)</span>.
 
+**Colchicine can kill:** with weak kidneys or a weak liver never give it together with clarithromycin or cyclosporine. With a statin, ask about muscle pain and weakness<span class="study-source-link"> (label)</span>.
+
 ### Immune checkpoint inhibitors
 
 In a multicenter cancer registry, myositis was the most common neuromuscular side effect of drugs such as pembrolizumab. In **32%** of the myositis cases there was myocarditis.
 
 - **Stop the checkpoint inhibitor.** Most patients also need glucocorticoids or intravenous immunoglobulin (IVIG)<span class="study-source-link"> (Harrison 22e, p. 2917)</span>.
-- **Look for myocarditis** with troponin and ECG in every patient<span class="study-source-link"> (SITC, 2021)</span>. If you suspect it, order a cardiac MRI even with a normal ejection fraction.
+- **Look for myocarditis** with troponin and ECG in every patient<span class="study-source-link"> (SITC, 2021)</span>. If you suspect it, admit him, call a cardiologist and order a cardiac MRI, even with a normal ejection fraction. Once it is likely, start methylprednisolone 1000 mg a day into the vein as soon as possible.
 - **Look for myasthenia gravis:** ptosis, double vision, trouble swallowing or slurred speech. Check acetylcholine receptor antibodies, which can be negative<span class="study-source-link"> (Harrison 22e, p. 3633)</span>.
+- **Measure his breathing the same day,** and again: vital capacity and breathing pressures. When it is severe, admit him; he may need intensive care, and a steroid with immunoglobulin or plasma exchange<span class="study-source-link"> (SITC, 2021)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1593">Hazzard p. 1593</a>, <a href="?chapter=100#p1597">1597–1599</a>; Harrison 22e, pp. 2917, 3609–3610, 3627, 3633, 3648; ACC/AHA dyslipidemia guideline, 2026; CPIC statin pharmacogenetics guideline, 2022; SITC immune checkpoint inhibitor adverse events guideline, 2021; Colcrys (colchicine) label (FDA), 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1593">Hazzard p. 1593</a>, <a href="?chapter=100#p1597">1597–1599</a>; Harrison 22e, pp. 2015, 2380, 2382, 2384, 2917, 3609–3610, 3627, 3633, 3648; ACC/AHA dyslipidemia guideline, 2026; CPIC statin pharmacogenetics guideline, 2022; SITC immune checkpoint inhibitor adverse events guideline, 2021; Colcrys (colchicine) label (FDA), 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-775eea0fe2be25460871ab1d">Asked 1x · 2020</a></p>
 
 ## Rash and weak muscles: dermatomyositis and its antibodies
@@ -345,7 +358,7 @@ Among the antisynthetase antibodies, anti-Jo-1 goes with more intense muscle dis
 
 **Interstitial lung disease (ILD)** occurs in 20% to 80% of patients with DM. Evaluate cardiopulmonary symptoms with pulmonary function tests (including maximal inspiratory and expiratory pressures) and high-resolution chest computed tomography (CT).
 
-Breathlessness lying flat, poor sleep and a **weak cough** suggest weak breathing muscles: measure the maximal inspiratory and expiratory pressures.
+Breathlessness lying flat, poor sleep and a **weak cough** suggest weak breathing muscles: measure the maximal inspiratory and expiratory pressures. When they are low, check the carbon dioxide in the arterial blood. From 45 mmHg he underventilates and may need a mask ventilator<span class="study-source-link"> (Harrison 22e, pp. 2274–2275)</span>.
 
 Any inflammatory myopathy can involve the heart, with arrhythmia, heart failure, myocarditis, pericarditis, angina or fibrosis. Cardiac MRI can find early involvement even when the echocardiogram shows normal left ventricular function.
 
@@ -353,13 +366,13 @@ Any inflammatory myopathy can involve the heart, with arrhythmia, heart failure,
 
 About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
 
-An intensive search for a hidden cancer is not cost-effective for every patient and carries its own risks.
+**Search harder at high risk:** anti-TIF1-gamma antibodies, or necrotizing myopathy with anti-HMGCR or without an antibody. For the others an intensive search for a hidden cancer is not cost-effective and carries its own risks.
 
 ### Treatment
 
 Start **high-dose systemic glucocorticoids** (oral or intravenous based on acuity and organ involvement) with a slow taper. Add a steroid-sparing drug early:
 
-- **Methotrexate** (not preferred in ILD) or **azathioprine** (in patients with normal thiopurine methyltransferase [TPMT] activity).
+- **Methotrexate** (not preferred in ILD, and toxic with weak kidneys or a weak liver) or **azathioprine** (in patients with normal thiopurine methyltransferase [TPMT] activity).
 - **Mycophenolate mofetil**, the second-line choice in ILD<span class="study-source-link"> (Harrison 22e, p. 2916)</span>, or calcineurin inhibitors (cyclosporine or tacrolimus).
 - **Intravenous immunoglobulin (IVIG)** for DM and necrotizing myopathy. Watch for thromboembolism, which occurred in the trial in DM<span class="study-source-link"> (N Engl J Med, 2022)</span>.
 
@@ -369,7 +382,7 @@ Supervised physical therapy is safe and recommended in all inflammatory myopathi
 
 Older patients with DM or polymyositis do worse. In one series of 79 patients, 48% of those aged 65 and older died, against 7% of the younger. Cancer and bacterial pneumonia caused most of the deaths in the older patients, so examine swallowing and the lungs early.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis)</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274–2275, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b278a02fd7eb7f2e75f74912">Asked 1x · 2023</a></p>
 
 ## EMG, imaging and biopsy: which muscle, and what age does
@@ -489,7 +502,7 @@ In arteritis the interleukin-17 pathway is associated with the general symptoms 
 | Steroid dose in giant cell arteritis | Without visual symptoms: prednisone 1 mg/kg (40 to 60 mg) a day. Start at once, before the biopsy.<br>Active visual symptoms: methylprednisolone 15 mg/kg (1000 mg) a day, intravenously. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2026, 2025</span> |
 | Temporal artery biopsy | At least 1 cm, better over 2 cm, ideally within 1 week of starting steroids.<br>Up to one-third of first biopsies are negative.<br>Now ultrasound comes first. | <span class="study-source-link">p. 1604, p. 1605</span> · <span class="exam-chip">2026, 2025</span> |
 | Vision loss in giant cell arteritis | 10% to 15%.<br>Sight lost for more than a few hours very rarely returns. | <span class="study-source-link"><a href="?chapter=100#p1604">p. 1604</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Tocilizumab and length of treatment | Add it early after a relapse, or when the risk of steroid harm, relapse or long treatment is high.<br>Exam: steroids last 2 years on average. Now: off within 12 to 18 months. Toxicity occurs in 20% to 50%. | <span class="study-source-link">p. 1605, p. 1606</span> · <span class="exam-chip">2025</span> |
+| Tocilizumab and length of treatment | Add it early after a relapse, or when the risk of steroid harm, relapse or long treatment is high.<br>Exam: steroids last 2 years on average. Now: off within 12 to 18 months. Steroids harm 20% to 50% of the patients. | <span class="study-source-link">p. 1605, p. 1606</span> · <span class="exam-chip">2025</span> |
 | First prednisone dose in polymyalgia | Exam: 12.5 to 25 mg a day. Now: 15 to 25 mg. Harrison gives 10 to 20 mg for isolated disease.<br>Nearly complete response at 4 weeks.<br>Exam: a course may take at least 12 to 18 months. Now: aim to stop within 1 year. | <span class="study-source-link">p. 1601, p. 1602, Harrison 22e, p. 2903</span> |
 | Aspirin in giant cell arteritis | Exam: low-dose aspirin lowers cranial ischemic events.<br>Now: not routine. Give it for another reason, such as coronary or vertebral artery disease. | <span class="study-source-link"><a href="?chapter=100#p1606">p. 1606</a>, EULAR, 2025</span> |
 | Shoulders or hips in polymyalgia | Shoulder pain (75% to 90%) is more common than hip pain (50% to 70%). | <span class="study-source-link"><a href="?chapter=100#p1601">p. 1601</a></span> · <span class="exam-chip">2023, 2020</span> |

@@ -96,7 +96,9 @@ Azacitidine also improves quality of life and delays AML. Decitabine reduces tra
 
 ### Low counts during treatment
 
-In a hospitalized, hemodynamically stable patient, consider red cell transfusion below **7 g/dL**<span class="study-source-link"> (AABB, 2023)</span>. On chemotherapy without bleeding, give platelets below **10,000/µL**<span class="study-source-link"> (AABB, in a 2026 review)</span>.
+In a hospitalized, hemodynamically stable patient with a blood disease, consider red cell transfusion below **7 g/dL**, or below **8 g/dL** with known heart or vessel disease. A patient with MDS who lives on transfusions may need a higher limit for his symptoms<span class="study-source-link"> (AABB, 2023)</span>.
+
+On chemotherapy without bleeding, give platelets below **10,000/µL**<span class="study-source-link"> (AABB, in a 2026 review)</span>.
 
 On lenalidomide 10 mg, with at least 100,000 platelets/µL at the start, stop it if they fall below **50,000/µL** in the first 4 weeks. Restart at 5 mg once they are back at 50,000/µL<span class="study-source-link"> (lenalidomide label)</span>.
 
@@ -131,9 +133,9 @@ Consider supportive care alone for the minority who were already frail, have lim
 |---|---|---|
 | Fit, minimal comorbidity | With favorable or intermediate risk: anthracycline plus cytarabine.<br>Add midostaurin if *FLT3* is mutated. | In remission: reduced-intensity allogeneic stem cell transplantation, or oral azacitidine if he is not a candidate. |
 | Secondary AML (aged 60–75 years) | Liposomal cytarabine–daunorubicin (CPX-351) | It improved survival in AML after MDS or cancer treatment. |
-| Unfit or aged ≥75 years | Azacitidine, decitabine, or low-dose cytarabine plus venetoclax. | Adding venetoclax gives more remissions and longer survival, but also more low counts and infections. |
+| Unfit for strong treatment | Azacitidine, decitabine, or low-dose cytarabine plus venetoclax. | Adding venetoclax gives more remissions and longer survival, but also more low counts and infections. |
 
-At age 60 to 74, unfit means heart failure, a creatinine clearance of 30 to 45 mL/min, lung disease or another limiting illness.
+The trial of venetoclax counted as unfit everybody from age 75. At 60 to 74 it took patients with heart failure, a creatinine clearance of 30 to 45 mL/min, lung disease or another limiting illness.
 
 On **geriatric assessment before treatment**, poor cognition or physical performance predicts shorter survival with intensive therapy. With less intensive therapy, dependence in daily activities or more comorbidity does.
 
@@ -307,7 +309,7 @@ Selected fit adults, generally under age 75, may have an autologous stem cell tr
 | Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis) |
 | Carfilzomib | For relapsed or refractory disease, as is pomalidomide | Cardiotoxicity, dyspnea and cytopenias |
 
-Existing neuropathy may limit bortezomib. When numb hands stop him cooking or telephoning, lower the dose. When he can no longer feed or dress himself, or also has pain, stop it until this settles, then restart lower<span class="study-source-link"> (Velcade label)</span>.
+Existing neuropathy may limit bortezomib. **Lower the dose** when the tingling hurts, or when numb hands stop him cooking or telephoning. **Stop it** when he has both, or can no longer feed or dress himself. When this settles, restart lower, once a week<span class="study-source-link"> (Velcade label)</span>.
 
 Late diarrhea on lenalidomide may reflect bile acid malabsorption and respond to a bile acid sequestrant<span class="study-source-link"> (Harrison 22e, p. 757)</span>.
 
@@ -329,7 +331,9 @@ Congo red staining of a fat-pad aspirate may prove it. If it is negative and the
 
 Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma. NT-proBNP, troponin T and FLCs give the stage.
 
-Treatment aims at the plasma cell clone. Newly diagnosed patients who cannot have a stem cell transplant receive daratumumab with cyclophosphamide, bortezomib, and dexamethasone<span class="study-source-link"> (Harrison 22e, p. 898, 2025; EMA, 2026)</span>.
+Treatment aims at the plasma cell clone. Newly diagnosed patients who cannot have a stem cell transplant generally receive daratumumab with cyclophosphamide, bortezomib, and dexamethasone<span class="study-source-link"> (Harrison 22e, p. 898, 2025; EMA, 2026)</span>.
+
+When nerve damage rules out bortezomib, melphalan with dexamethasone or a drug like lenalidomide can take its place. Patients with severe heart failure were left out of most trials<span class="study-source-link"> (Harrison 22e, p. 898)</span>.
 
 A **solitary plasmacytoma**, most often in the axial skeleton or upper aerodigestive tract, has no CRAB damage. Radiation of about 40 Gy aims at cure.
 

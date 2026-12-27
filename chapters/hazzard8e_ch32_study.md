@@ -46,6 +46,8 @@ Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troc
 
 For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
 
+**Oral candidiasis with pain behind the breastbone on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>.
+
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 261–266 (management notes); Infectious Diseases Society of America candidiasis guideline, 2016</p>
 
 ## Tooth loss and dental caries
@@ -229,7 +231,7 @@ no: Take a biopsy to rule out squamous cell carcinoma of the mouth. If you suspe
 
 <span id="ch32s-bullous-pemphigoid" data-practice-ids="mcq-2035d983cbbeddc401646b0e" data-reader-metadata="exam"></span>**Bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
 
-<span id="ch32s-pemphigoid-mucosa" data-practice-ids="mcq-b53c26359f2994f24955cccd" data-reader-metadata="exam"></span>In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
+<span id="ch32s-pemphigoid-mucosa" data-practice-ids="mcq-b53c26359f2994f24955cccd" data-reader-metadata="exam"></span>In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. The eyes are rarely involved, with dry eyes or fine scars under the lids<span class="study-source-link"> (Kate et al., 2021)</span>. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
 
 Reserve immunomodulators for confirmed immunologic disease rather than unexplained solitary ulcers or denture trauma. Always monitor treated patients for secondary oral candidiasis.
 
