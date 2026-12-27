@@ -10,11 +10,13 @@ In breathlessness his own report is the measure, measures without drugs stand be
 
 **The patient's self-report is the measure.** Dyspnea does not always correlate with hypoxia, hypercarbia, or tachypnea.
 
-Breathlessness is common in dementia too (46%).
+Breathlessness is common in dementia too (46%). Among older people at home 17% to 62% have it, depending on how it is asked.
 
 Anxiety, money worries and questions about meaning often add to it. Breathlessness itself goes with a lower quality of life and poorer function.
 
 Three mechanisms are often the cause. Neurologic disorders cause breathlessness through respiratory muscle weakness.
+
+Breathlessness also comes without a known heart or lung disease: in a hospice survey 24% of such patients had it.
 
 **Physiologic mechanisms and clinical causes of breathlessness**
 
@@ -36,6 +38,8 @@ Three mechanisms are often the cause. Neurologic disorders cause breathlessness 
 ## Oxygen, or only moving air
 
 **In a study of patients without hypoxia, air through a nasal cannula eased breathlessness as well as oxygen.**
+
+Fewer than half of the breathless patients with advanced cancer have low oxygen.
 
 **Who gains from oxygen**
 
@@ -64,7 +68,7 @@ Those with high carbon dioxide gained the most relief. With the mask, 11% stoppe
 
 **Advanced COPD does not rule out the mask.** In selected patients, BiPAP can improve quality of life and prolong life. In stable COPD with high carbon dioxide, any gain in survival is very slight.
 
-CPAP is for obstructive sleep apnea, when he has it.
+CPAP is for obstructive sleep apnea, when he has it. It gives one constant pressure that holds the airway open. BiPAP pushes harder when he breathes in, to bring the carbon dioxide down.
 
 In palliative care, the mask may be used when carbon dioxide is high, if he can protect his airway and tolerate it.
 
@@ -79,7 +83,7 @@ In advanced COPD he gets instead, where appropriate:
 - Bronchodilators and inhaled corticosteroids
 - Systemic corticosteroids during exacerbations
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard pp. 1074–1075</a>, <a href="?chapter=81#p1257">Ch. 81 pp. 1257</a>, <a href="?chapter=81#p1262">1262</a>, <a href="?chapter=81#p1264">1264</a>; Nava et al., Lancet Oncol, 2013; Li et al., medication guideline for end-of-life palliative care, 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p649">Ch. 44 p. 649</a>; <a href="?chapter=69#p1074">Hazzard pp. 1074–1075</a>, <a href="?chapter=81#p1257">Ch. 81 pp. 1257</a>, <a href="?chapter=81#p1262">1262</a>, <a href="?chapter=81#p1264">1264</a>; Nava et al., Lancet Oncol, 2013; Li et al., medication guideline for end-of-life palliative care, 2026; Harrison 22e, p. 2276; Hazzard p. 649</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-07d5f0df11465a7265260599">Asked 2x · 2024, 2021</a></p>
 
 ## Fan, breathing and pacing: from the first day
@@ -196,6 +200,8 @@ Mortality over 10 years was one and a half times to almost twice as high in pati
 
 **Fatigue is a symptom, whereas fatigability links tiredness to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice. The Brief Fatigue Inventory scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
 
+The Brief Fatigue Inventory has nine questions.
+
 ### What helps and what does not
 
 **First treat what can be reversed,** such as anemia or an infection. Stop a drug that makes him tired if he can do without it<span class="study-source-link"> (Harrison 22e, p. 84)</span>.
@@ -215,6 +221,7 @@ During cancer treatment recommend exercise, cognitive behavioral therapy, mindfu
 | Thyroid hormone | No benefit shown | Subclinical hypothyroidism |
 | Testosterone | No benefit shown | Men |
 | Protein supplement | No benefit shown | Older adults |
+| L-carnitine | Not recommended (ASCO–SIO, 2024) | Fatigue from cancer |
 
 **Psychostimulants should not be used in known cardiovascular disease or arrhythmias.** Some patients had to stop methylphenidate because of raised blood pressure and tachycardia.
 
@@ -227,6 +234,8 @@ When he is also depressed, an antidepressant may help. **Avoid strongly antichol
 ## Several illnesses: what to weigh, and what he wants
 
 Nonsteroidal anti-inflammatory drugs (NSAIDs) often worsen heart failure or hypertension. Opioids may deepen confusion in cognitive impairment.
+
+An NSAID such as ibuprofen may weaken the protection that low-dose aspirin gives the heart and the brain.
 
 One drug's side effect frequently triggers a second prescription (<a href="?chapter=22s&amp;focus=full">prescribing cascade</a>).
 
@@ -243,15 +252,20 @@ Evidence in patients with several diseases is thin, so more than one choice may 
 
 Explain the benefits, harms and what is unknown. Some want the doctor to decide, but most want their opinion to guide it. Start drugs cautiously, watch for benefit and harm, and check regularly that the plan still fits his wishes.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard pp. 1074–1075</a>; AGS Beers Criteria, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p788">Ch. 52 p. 788</a>; <a href="?chapter=69#p1074">Hazzard pp. 1074–1075</a>; AGS Beers Criteria, 2023; Hazzard p. 788</p>
 
 ## How common, and in which disease
 
-In a national survey, 28% of older adults had three or more of six symptoms, pain among them. In another survey, fatigue was the commonest nonpain symptom (48%).
+In a national survey, 28% of older adults had three or more of six symptoms, pain among them. In another survey, fatigue was the commonest nonpain symptom (48%). After it came weakness (39%), depression (37%), constipation and anxiety (36% each), breathlessness (35%) and poor appetite (17%).
 
-The share of patients with a symptom that restricts them rose from 27% about 5 months before death to 57% in the last month.
+The share of patients with a symptom that restricts them rose from 27% about 5 months before death to 57% in the last month. In the first half of the last year it was about 20%.
 
 The Edmonton Symptom Assessment Scale rates 9 symptoms from 0 to 10.
+
+Two other tools:
+
+- **Memorial Symptom Assessment Scale:** 32 symptoms. For each it asks whether he has it, how severe it is and how much it troubles him.
+- **Brief Symptom Inventory:** 10 symptoms, developed in 1000 older people at home.
 
 **Top three symptoms by serious chronic condition**
 
