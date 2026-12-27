@@ -12,6 +12,8 @@ window.HazzardCreateNotebook=reader=>{
     empty=$('#notebookEmpty'),notice=$('#notebookLoadNotice'),undo=$('#notebookUndo');
   const orderControl=$('#notebookOrder');
   let order='recent';
+  // A Hebrew line or title that begins with Latin letters still reads from the right.
+  const sideOf=text=>(text.match(/[\u05d0-\u05ea]/gu)||[]).length>(text.match(/[A-Za-z]/g)||[]).length?'rtl':'auto';
   const modeLabels={highlights:'Highlights',notes:'Notes',places:'Saved places',tables:'Tables'};
   const compact=s=>String(s||'').replace(/\s+/gu,' ').trim();
   const clean=s=>compact(s).replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+([.,;:])/gu,'$1');
@@ -112,6 +114,7 @@ window.HazzardCreateNotebook=reader=>{
   function sectionTitle(root,index,start){
     const node=index.nodes[start]?.parentElement;
     if(!node)return '';
+    if(node.closest('.memory-hook'))return 'Memory hooks';
     const table=node.closest('table');
     const caption=table?.querySelector('caption')||table?.closest('details')?.querySelector(':scope>summary');
     if(caption)return compact(caption.textContent);
@@ -562,10 +565,11 @@ window.HazzardCreateNotebook=reader=>{
       link.dataset.originalPlace=r.kind==='answer'?'answer':r.nearby?'section':'chapter';
       if(order==='chapter')link.append(el('small','nb-source',r.kind==='answer'?r.heading:typeOf(r)));
     }else link.classList.add('nb-quote');
-    const line=el('span','nb-line');line.dir='auto';
+    const line=el('span','nb-line');
     if(highlight){
       const short=!/\s/u.test(m.text.trim());
-      if(m.number)line.append(el('bdi','nb-number',m.number+'. '));
+      // A plain span: in a Hebrew line the number stands at the right, its point and space after it.
+      if(m.number)line.append(el('span','nb-number',m.number+'. '));
       if(peers?.length){
         line.classList.add('nb-fragment');
         const c=r.context,text=c.left+c.quote+c.right;
@@ -584,7 +588,7 @@ window.HazzardCreateNotebook=reader=>{
     }else{
       line.append(el('span','nb-quote-text',clean(r.title)));
     }
-    link.append(line);
+    line.dir=sideOf(line.textContent);link.append(line);
     if(m.note){
       const note=el('small','nb-typed-note',m.note);note.dir='auto';link.append(note);
     }
@@ -593,7 +597,7 @@ window.HazzardCreateNotebook=reader=>{
   }
   function groupHeading(label,n){
     const summary=el('summary','nb-section-name');
-    const name=el('span','nb-heading',label);name.dir='auto';
+    const name=el('span','nb-heading',label);name.dir=sideOf(label);
     summary.append(name,el('small','nb-counts',String(n)));
     return summary;
   }
