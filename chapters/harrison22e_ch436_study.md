@@ -131,6 +131,8 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 | **Established & early refractory SE (30 min–48 h)** | **GCSE / subtle SE:** IV **midazolam** (0.2 mg/kg → 0.2–0.6 mg/kg/h) and/or IV **propofol** (2 mg/kg → 2–10 mg/kg/h) → escalate to **pentobarbital** (5 mg/kg → 1–5 mg/kg/h) or thiopental (1 mg/kg → 1–5 mg/kg/h).<br>**Focal-complex / myoclonic / absence SE:** try further IV/PO antiseizure drug (VPA, LEV, LCM, TPM, PGB) before anesthetic coma (p. 3426) |
 | **Late refractory SE (>48 h)** | Other anesthetics (**isoflurane, desflurane, ketamine**), other drugs (lidocaine, verapamil, magnesium, ketogenic diet, immunomodulation), or surgery/VNS/RNS/ECT/hypothermia (p. 3426) |
 
+**Fosphenytoin** is counted in phenytoin equivalents, and one dose is at most 1500 mg.
+
 <p data-content-block="how-to-read"><strong>How to read the stages of status epilepticus and their treatment</strong></p>
 
 * **What it is for:** stages generalized convulsive status epilepticus (SE) in adults by duration and ties each stage to the next drug step.

@@ -147,6 +147,7 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 - **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
 - **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
 - **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
+- **He took one and now needs a nitrate to save his life:** wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
 
 > Current practice (not the book): Exam: take sildenafil and vardenafil on an empty stomach; now: with or without food, though a high-fat meal delays the effect. <span class="study-source-link">— Viagra label, 2023; EAU, 2026</span>
