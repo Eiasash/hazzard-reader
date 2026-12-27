@@ -70,9 +70,6 @@
     ["77s", "row", "Regular and narrow (SVT), stable", "Vagal maneuver, then adenosine,", null, null],
     ["74s", "line", "", "Pharmacologic stress cautions: Dobutamine can", null, null]
   ],
-  "aducanumab": [
-    ["59s", "line", "", "aducanumab, in the last", "discontinued in 2024.", null]
-  ],
   "afatinib": [
     ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
   ],
@@ -233,7 +230,7 @@
   ],
   "atropine": [
     ["H286s", "line", "", "If the slow rate", "1 mg IV.", null],
-    ["67s", "line", "", "A drug only when", null, null],
+    ["67s", "line", "", "A drug only when", null, "Rattling breath at the end of life"],
     ["H286s", "line", "", "Stable sinus bradycardia: observe.", null, "Stable sinus bradycardia after an infarction"]
   ],
   "avanafil": [
@@ -362,8 +359,7 @@
     ["66s", "hook", "", "Buspirone is no rescue drug.", null, null]
   ],
   "cabazitaxel": [
-    ["90s", "row", "Docetaxel for a fit man, then cabazitaxel", "Too heavy for a", null, "@"],
-    ["90s", "line", "", "They ease pain but", null, null]
+    ["90s", "row", "Docetaxel for a fit man, then cabazitaxel", "Too heavy for a", null, "@"]
   ],
   "cabergoline": [
     ["61s", "line", "", "Ergot agonists such as", "lungs and retroperitoneum.", null]
@@ -372,7 +368,7 @@
     ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", "benefit after sorafenib.", null]
   ],
   "cadexomer-iodine": [
-    ["46s", "line", "", "It re-forms, so repeat", null, null]
+    ["46s", "line", "", "It re-forms, so repeat", null, "Biofilm"]
   ],
   "calcitonin": [
     ["H57s", "key", "Calcitonin / denosumab dosing (hypercalcemia)", "Calcitonin 4–8 IU/kg. Give it", "the first 48 h.", "Calcitonin for hypercalcemia"]
@@ -551,10 +547,10 @@
     ["61s", "row", "Drugs", "Recent use of antipsychotics,", null, "Drug-induced parkinsonism"]
   ],
   "ciprofloxacin": [
-    ["81s", "key", "Theophylline", "Target 8 to 12", null, null],
     ["106s", "key", "Ciprofloxacin for complicated infection", "500 mg twice a", null, null],
     ["106s", "row", "Ciprofloxacin", "Bladder, second-line for resistance", null, "@"],
-    ["106s", "line", "", "Creatinine clearance below 30", "usually less ciprofloxacin.", null]
+    ["106s", "line", "", "Creatinine clearance below 30", "usually less ciprofloxacin.", null],
+    ["81s", "key", "Theophylline", "Target 8 to 12", null, null]
   ],
   "cisatracurium": [
     ["28s", "key", "Muscle relaxants", "Before extubation the train-of-four", null, null]
@@ -581,7 +577,7 @@
     ["H382s", "row", "Myalgias / myopathy", "Glucocorticoids, statins, clofibrate", "", null]
   ],
   "clomipramine": [
-    ["97s", "line", "", "Others: tricyclics (especially clomipramine),", null, null]
+    ["97s", "line", "", "Others: tricyclics (especially clomipramine),", null, "Drugs that raise prolactin"]
   ],
   "clonazepam": [
     ["11s", "key", "Benzodiazepine on a long drug list", "The exam put clonazepam", null, null],
@@ -703,8 +699,7 @@
     ["38s", "line", "", "Desmopressin for nocturnal polyuria is", null, null]
   ],
   "desvenlafaxine": [
-    ["65s", "row", "Low sodium or falls", "SSRIs and SNRIs with", null, "Low sodium or falls: SSRIs and SNRIs"],
-    ["65s", "row", "Low sodium or falls", "Can worsen both: check", null, null]
+    ["65s", "row", "Low sodium or falls", "Can worsen both: check", null, "SSRIs and SNRIs: low sodium or falls"]
   ],
   "dexamethasone": [
     ["97s", "key", "Sick days on long-term steroids", "Exam: more during a", null, null],
@@ -723,7 +718,7 @@
     ["82s", "key", "Treating acute hyperkalemia", "Then insulin 10 units", "of 50% dextrose.", null]
   ],
   "diazepam": [
-    ["45s", "row", "Acute Ménière attack drug choice", "Prefers single-dose diazepam 2–7.5", null, "Acute Ménière attack"],
+    ["45s", "row", "Acute Ménière attack drug choice", "Prefers single-dose diazepam 2–7.5", null, "Ham’s: acute Ménière attack"],
     ["45s", "line", "", "Antihistamines (meclizine), anticholinergics (scopolamine)", "acute episode only.", null]
   ],
   "diclofenac": [
@@ -747,12 +742,11 @@
     ["83s", "key", "Uremic itch on hemodialysis", "Low-dose gabapentin. Watch for sedation", null, null]
   ],
   "dipyridamole": [
-    ["62s", "row", "Single antiplatelet options", "Lists aspirin 50–100 mg/day,", null, "After a stroke"],
+    ["62s", "row", "Single antiplatelet options", "Lists aspirin 50–100 mg/day,", null, "Ham’s: after a stroke"],
     ["74s", "line", "", "Pharmacologic stress cautions: Dobutamine can", null, null]
   ],
   "disopyramide": [
-    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"],
-    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Avoid class Ic in", null, "@"]
+    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"]
   ],
   "disulfiram": [
     ["23s", "key", "Disulfiram", "Generally avoid in older adults,", null, null],
@@ -778,7 +772,7 @@
   ],
   "domperidone": [
     ["61s", "line", "", "Nausea from levodopa: give", null, null],
-    ["97s", "line", "", "Prokinetics: metoclopramide, domperidone.", null, null]
+    ["97s", "line", "", "Prokinetics: metoclopramide, domperidone.", null, "Drugs that raise prolactin"]
   ],
   "donanemab": [
     ["57s", "hook", "", "Lecanemab and donanemab need confirmed", null, null],
@@ -939,7 +933,7 @@
     ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca2+", "for rare marrow suppression", null]
   ],
   "etodolac": [
-    ["22s", "line", "", "Exam: an NSAID (etodolac),", null, null]
+    ["22s", "line", "", "Exam: an NSAID (etodolac),", null, "A prescribing cascade"]
   ],
   "etomidate": [
     ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
@@ -979,7 +973,7 @@
     ["68s", "key", "Transdermal fentanyl", "25 mcg/h patch every 72", null, null]
   ],
   "ferric-carboxymaltose": [
-    ["H102s", "row", "IV: Ferric carboxymaltose", "750–1000 mg over 15", null, "@"],
+    ["H102s", "row", "IV: Ferric carboxymaltose", "750–1000 mg over 15", null, "Dose into a vein"],
     ["H102s", "line", "", "FGF23-mediated hypophosphatemia (most common with", "osteomalacia and bone fractures.", null]
   ],
   "ferrous-sulfate": [
@@ -1283,7 +1277,7 @@
     ["100s", "line", "", "Intravenous immunoglobulin (IVIG) for DM", null, "Dermatomyositis and immune-mediated necrotizing myopathy"]
   ],
   "iothalamate": [
-    ["82s", "row", "Iothalamate clearance", "The gold standard", null, "@"]
+    ["82s", "row", "Iothalamate clearance", "The gold standard", null, "Measuring kidney function"]
   ],
   "ipilimumab": [
     ["93s", "line", "", "Ipilimumab blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4).", "", null]
@@ -1299,7 +1293,7 @@
     ["92s", "line", "", "Late diarrhea on irinotecan,", null, null]
   ],
   "iron-sucrose": [
-    ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "200–300 mg / 125", null, "@"],
+    ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "200–300 mg / 125", null, "Iron sucrose / iron gluconate: dose"],
     ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "Older stable IV preparations requiring multiple smaller doses", null, null]
   ],
   "isoflurane": [
@@ -1668,7 +1662,7 @@
     ["60s", "hook", "", "With clonazepam, venlafaxine, mirtazapine and", null, null]
   ],
   "misoprostol": [
-    ["85s", "line", "", "Misoprostol 200 µg four", "but brings diarrhea.", null],
+    ["85s", "line", "", "Misoprostol 200 µg four", "but brings diarrhea.", "Protecting the stomach from an NSAID"],
     ["85s", "hook", "", "Misoprostol works but causes diarrhea.", null, "NSAID ulcer prophylaxis"]
   ],
   "mitomycin": [
@@ -1694,8 +1688,8 @@
     ["105s", "line", "", "Azithromycin, linezolid, and moxifloxacin need no renal adjustment.", "", null]
   ],
   "mycophenolate-mofetil": [
-    ["83s", "line", "", "Anti-CD20 antibodies, calcineurin inhibitors", "may be added.", null],
-    ["H459s", "row", "Long-term steroid-sparing (months–1.5 yr)", "Mycophenolate mofetil (1–1.5 g", null, "@"]
+    ["83s", "line", "", "Anti-CD20 antibodies, calcineurin inhibitors", "may be added.", "Nephrotic syndrome"],
+    ["H459s", "row", "Long-term steroid-sparing (months–1.5 yr)", "Mycophenolate mofetil (1–1.5 g", null, "Myasthenia gravis, long term"]
   ],
   "nabumetone": [
     ["52s", "line", "", "The book calls sulindac", "forbidden as well.", null]
@@ -1746,7 +1740,7 @@
   ],
   "nintedanib": [
     ["80s", "hook", "", "Nintedanib slows the loss of", null, "Idiopathic pulmonary fibrosis"],
-    ["80s", "line", "", "Nintedanib, 150 mg twice", null, null],
+    ["80s", "line", "", "Nintedanib, 150 mg twice a day", "", null],
     ["80s", "line", "", "Diarrhea in 62% of", null, null]
   ],
   "nirmatrelvir": [
@@ -1942,7 +1936,7 @@
   ],
   "phenobarbital": [
     ["63s", "line", "", "Choose a drug with", "or valproic acid", "First seizure in old age"],
-    ["81s", "line", "", "Falls with smoking, carbamazepine,", null, null]
+    ["81s", "line", "", "Falls with smoking, carbamazepine,", null, "Theophylline level"]
   ],
   "phentolamine": [
     ["37s", "hook", "", "Implants come last, with infection", null, "Erectile dysfunction"]
@@ -1973,7 +1967,7 @@
     ["H136s", "line", "", "May 2024 Q134 accepted both", "and piperacillin–tazobactam with amikacin.", "Vertebral osteomyelitis"]
   ],
   "pirfenidone": [
-    ["80s", "line", "", "Pirfenidone, 801 mg three", null, null],
+    ["80s", "line", "", "Pirfenidone, 801 mg three", "over 2 weeks", null],
     ["80s", "line", "", "Rash in the sun:", null, "With pirfenidone"]
   ],
   "plecanatide": [
@@ -2106,11 +2100,10 @@
   ],
   "quinidine": [
     ["H247s", "row", "QT-prolonging drugs", "Class 1A (quinidine, procainamide)", "", null],
-    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"],
-    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Avoid class Ic in", null, "@"]
+    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"]
   ],
   "quinine": [
-    ["96s", "line", "", "Quinine, vancomycin, piperacillin and", "the other drugs.", null]
+    ["96s", "line", "", "Quinine, vancomycin, piperacillin and", "the other drugs.", "Low platelets from a drug"]
   ],
   "rabeprazole": [
     ["85s", "row", "Rabeprazole", "20 mg", null, "Standard dose"],
@@ -2147,8 +2140,8 @@
     ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", "benefit after sorafenib.", null]
   ],
   "remdesivir": [
-    ["108s", "row", "High-risk symptomatic outpatient (alternative)", "200 mg day 1,", null, "@"],
-    ["108s", "row", "In hospital, on low-flow oxygen", "Remdesivir 200 mg on", null, "@"],
+    ["108s", "row", "High-risk symptomatic outpatient (alternative)", "200 mg day 1,", null, "At home, at high risk"],
+    ["108s", "row", "In hospital, on low-flow oxygen", "Remdesivir 200 mg on", null, "In hospital, on low-flow oxygen"],
     ["108s", "hook", "", "Now: early outpatient nirmatrelvir–ritonavir or", null, null]
   ],
   "remifentanil": [
@@ -2171,8 +2164,8 @@
     ["108s", "line", "", "Support him, and treat", null, null]
   ],
   "rifabutin": [
-    ["105s", "line", "", "With a protease inhibitor,", null, null],
-    ["85s", "line", "", "It failed: send him", "and a PPI.", null]
+    ["105s", "line", "", "With a protease inhibitor,", null, "With HIV"],
+    ["85s", "line", "", "It failed: send him", "and a PPI.", "H. pylori: the first treatment failed"]
   ],
   "rifampin": [
     ["105s", "key", "Treating active tuberculosis", "Four drugs for 2 months,", null, null]
@@ -2505,7 +2498,7 @@
     ["74s", "hook", "", "Angioplasty in a very old", null, null]
   ],
   "ticarcillin": [
-    ["H58s", "line", "", "IV carbenicillin and ticarcillin", null, null]
+    ["H58s", "line", "", "IV carbenicillin and ticarcillin", null, "Metabolic alkalosis"]
   ],
   "ticlopidine": [
     ["H120s", "line", "", "Ticlopidine (possibly clopidogrel) causes antibody-mediated", "(improves with withdrawal/dose reduction).", "Drug-induced microangiopathic hemolytic anemia"]
