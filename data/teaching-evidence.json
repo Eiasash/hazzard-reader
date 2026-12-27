@@ -24143,18 +24143,6 @@
       "firstSix": "I A In CCS patients with",
       "sha256": "57196ba11598fee8791f3dedb7bcb0beefdd2f8da04e4a9ce17c6260537d32a1"
     },
-    "question/mcq-0cd20cd280f46d0acf25449c/option/0@93af96bdb40e46776550b7afc612bded5cd08c386340ac21686cf9c7998a1203": {
-      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.1 In patients with at least",
-      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6"
-    },
-    "question/mcq-0cd20cd280f46d0acf25449c/option/0@d59660bc6906270f56a04bf4add879dc193bd66b0a3f4f88a036d45fa3f9f0e9": {
-      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.1 In patients with at least",
-      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6"
-    },
     "question/mcq-0cd20cd280f46d0acf25449c/option/1@19b910d8e6086cfa1d17f1339891e6f6dd0af60d600d6ad9561af90734951aba": {
       "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
       "locator": "section: dosage_and_administration",
@@ -24196,12 +24184,6 @@
       "locator": "p. 1202",
       "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
       "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "question/mcq-0cd20cd280f46d0acf25449c/trap@3601c7ebe3ec0fb12c09ea93eb53e300ee883d653002f24a93b99f2b921ada4d": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "בחינת שלב א בגריאטריה2020 62",
-      "sha256": "6a9bc7ba42dd02ca0398dc1a1bd6ee29c22b208ab734d163e31f845e14508efa"
     },
     "question/mcq-0cd4f4f46a752c02ded1a842/option/0@67a93f48616b06a101bc19cb28d0fecf58b3c658ae7a5e0e8e8e6df5793cc9e0": {
       "firstSix": "Conversely based on meta-analysis of observational",
@@ -27933,36 +27915,6 @@
       "locator": "PDF p. 7",
       "sha256": "f5544a54dacb0d94f8c0aedb127331971c967f1624b16d7771ba0e2a657a6c1b",
       "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/1@a30254a3159942b282fde0357d1fbd34226a5eae4e87fd842e33ba0eaef6fddc": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Rivaroxaban for long-term treatment of nonvalvular",
-      "sha256": "f5544a54dacb0d94f8c0aedb127331971c967f1624b16d7771ba0e2a657a6c1b"
-    },
-    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/1@b6fe288a7122a10f165923be365de10a3641d0fe82025a35383eef93726e77f7": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Moderate Strong Rivaroxaban may be reasonable",
-      "sha256": "587eca4a4df3d3d560cff20c7e2bc1dbff76925e34b51a6a2b214d3ef4e92ce0"
-    },
-    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/2@63eaad5249258b15c740aca4a985f79ee113b92d093e0052e2baa10fa818d6ff": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 21",
-      "firstSix": "Moderate Strong Enoxaparin 30 Increased risk",
-      "sha256": "84b954bc19a7fa0cc92f7e7aa8deebcce3ffe39af3bde33bcc299118a401fb56"
-    },
-    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/2@e45786ce3032a6991e5b40f6e41872ae92644c4a597eb5fd5c53392031c64bf8": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
-      "sha256": "0a4282c2199a738abf8eb03aecea282b965d63c1a096f41d41d345742833109f"
-    },
-    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/3@3e7dff4141cd287e5dc088dd2685629fd366fe79f59787ab796adf9864a95fa7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "In severe bleeding additional measures include",
-      "sha256": "772c0db1007cbc836aac9ad020b623095b10519f3d2f7bfd43af371ba497705e"
     },
     "question/mcq-102e4ab82b9fd8d644e4dbbb/trap@86b53228dd6eb364d58021fae33ceed550cb337366928bc5eae6e150a96e4e8c": {
       "source": "articles/1_AGS-Beers-2023.pdf",
@@ -44924,18 +44876,6 @@
       "firstSix": "For patients with AF and HFrEF",
       "sha256": "679bf053f305b2044607c9a4881b8e9e21d4c9fc1ec699642b51a152ea38aca0"
     },
-    "question/mcq-20ad1e3d0b5659914646203e/option/0@1f8d51e43c32e7d7ebc6e1000d98900c70c3b87e02efd155d4251719aa533789": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Management of AF in Patients With HF",
-      "firstSix": "In patients with suspected AF-induced cardiomyopathy",
-      "sha256": "aa326c56f004f379f7b838eb4ea7e68229cb66516c1e3459bc6d7bb9265a6b94"
-    },
-    "question/mcq-20ad1e3d0b5659914646203e/option/0@6f72f8c20dbd2ca433edd0952800189467ef796000d7373bba1c3355031b84fa": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Management of AF in Patients With HF",
-      "firstSix": "In patients with AF and HF",
-      "sha256": "06b609e97a2d60116945877fe73c23bf7c28ad5cfc33bc94b7510ac205e63452"
-    },
     "question/mcq-20ad1e3d0b5659914646203e/option/1@64971fda6ced51c549103ce5eb1eebed7c1c3f89452016220ae0decf2e0a1260": {
       "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
       "locator": "section: Specific Drug Therapy for Long-Term Maintenance of Sinus Rhythm",
@@ -58778,30 +58718,6 @@
       "firstSix": "Flecainide or propafenone for ongoing management",
       "sha256": "3c049fe03559db5c0af0ac4a9465bb1f361fce3b430391ef6527f04d35771d52"
     },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@555166fe085d89c00a636d6f96800e8d7e1cb01734308f53858d7327847bac70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@d86c5f350f0ca8c4042e5fb75cadb9a01caa1669d729202db6d43aec48bf7840": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Pill in pocket β-blocker diltiazem or",
-      "sha256": "cfdc15b56bc3f44280c67f26df6b87e88327210cf466959a1a99b084b37bb291"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@9d5d81636f078fca391c0a750a08e62394f73e9e26055557b1af89e7a439b5f5": {
-      "source": "Harrison 22e",
-      "locator": "p. 1940",
-      "firstSix": "If the impulse from the sinus",
-      "sha256": "a546feec99aa202705829a7d8ad862357dbbca795577823df9daa9d9a89a9d45"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@e370bfe7bc87620fa321da303d244f314139bc141eafe070782a75fa084bfb56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
-    },
     "question/mcq-2d1b37ed0fdee896b49b2b2a/option/3@5a106ac94469ba300e039f5793dff17f362193ab642bd6e648f4aceea390fe01": {
       "source": "Hazzard 8e",
       "locator": "p. 1206",
@@ -68502,12 +68418,6 @@
       "firstSix": "In patients with AF where symptoms",
       "sha256": "958ce314ae48fa0fb7979c43aa071820f3bd380ddc881ba2ede4ad1d34eb009e"
     },
-    "question/mcq-36061d9d2de2511f5802afe2/option/0@8da8cf1ee5682e1656ea04b75e40f80f5a73521b5c3ab67f1fd43e7c3fddbf3b": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Broad Considerations for Rate Control",
-      "firstSix": "In patients with AF without HF",
-      "sha256": "908c23482acf95f0c5db62904339cf92c9de25aa52fda0388c79fb59db422355"
-    },
     "question/mcq-36061d9d2de2511f5802afe2/option/1@6c16c186a623fd916ce494ce038278ba24e6fb59f5874999cc922f4b48e48478": {
       "source": "Hazzard 8e",
       "locator": "p. 1201",
@@ -68531,12 +68441,6 @@
       "locator": "section: Prevention of Thromboembolism in the Setting of Cardioversion",
       "firstSix": "In patients with AF duration of",
       "sha256": "e42ed401da0b4cc2210bffd08fc5e1599b20316fdd6da1dd7cb624312932e371"
-    },
-    "question/mcq-36061d9d2de2511f5802afe2/option/3@143a8b7a5bf26cf9dfb6992fd57ff9ce8f4b7f3e1c10e4afda4d903b29701d04": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: AF Catheter Ablation",
-      "firstSix": "In patients with symptomatic AF in",
-      "sha256": "23f4023ed4aa78a34c6577805394d5c8eed0fbadc89d3fdbce287dd820ef333d"
     },
     "question/mcq-36061d9d2de2511f5802afe2/trap@443e2db96df1e6f9ccdddd164b7b65b77b5669b6c742e684f5a5351e79d5e1a5": {
       "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
@@ -81648,12 +81552,6 @@
       "firstSix": "More than 80 of permanent PPMs",
       "sha256": "5fd89589541875b64c3ab9555e1d07401531a593269b947ff111cd7d98e25d37"
     },
-    "question/mcq-4277323ee97079cb5f835f03/option/2@0f2013b479aac05864a9d7cd10e9d16a2131bf20e7114de86e7734cbbb7c04c3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
-      "sha256": "6c03b73a4f67f347c3b9b3dca57fc24ce1b14039e4276ab764745ce91eebd692"
-    },
     "question/mcq-4277323ee97079cb5f835f03/option/3@478e6864b3029ef49ca6aef8272d5cf15b84a7b1146115ae5abf89e2483ecee2": {
       "source": "Hazzard 8e",
       "locator": "p. 1195",
@@ -84341,12 +84239,6 @@
       "locator": "p. 1204",
       "firstSix": "Dabigatran 150 mg twice daily reduced",
       "sha256": "7cab59e4b235ed0ade5a3be564aa7b4724427058c442ada0bf789f15d7c7b336"
-    },
-    "question/mcq-446853f7fb95a67ef209c02f/option/1@4be0b1d357c30d34933c31df17cc9230aed16ee070ffc8c623be54f5897e4b89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
-      "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3"
     },
     "question/mcq-446853f7fb95a67ef209c02f/option/2@7f9ec00a56818781f67b55f0c7693013a7eec64b427f644803880953028396f1": {
       "source": "Harrison 22e",
@@ -109749,12 +109641,6 @@
       "locator": "section: Specific Drug Therapy for Long-Term Maintenance of Sinus Rhythm",
       "firstSix": "In patients with previous MI and/or",
       "sha256": "3bce98280f80802d1e581bd407e3f71be377d1d74c91a4d9eaffb7d9d86ce6f4"
-    },
-    "question/mcq-5b2ba402fe98c73372ba1cd2/option/2@708cc97a507c87eaeb697e180b8c3d692230f96ecde8a878e80b40cf5aa5756e": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Antiarrhythmic Drugs for Maintenance of Sinus Rhythm",
-      "firstSix": "Sotalol is best avoided in patients",
-      "sha256": "63bfe02b2a26da30e5ad57274e9c32b7f9ffbcd93d1a344ad2e3799295c91d3a"
     },
     "question/mcq-5b2ba402fe98c73372ba1cd2/option/3@1310629703beb18b0c7793985bb8c94adf74d98f385f43718810017a97260031": {
       "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
@@ -156531,12 +156417,6 @@
       "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
       "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
     },
-    "question/mcq-85190c8c8b3e355b84d145cd/option/0@ff54647de1a10775b63ea97731da82599570924acea9ddabb0d32a528953e92a": {
-      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "The recommended dose of ELIQUIS is",
-      "sha256": "6ad123ced7b5481f934483d8634f428a7b010316af591b041fc64a6732c04cf9"
-    },
     "question/mcq-85190c8c8b3e355b84d145cd/option/1@1d0593ffeb6b5f8cfe27643c40e2d881e6fdd74989020c97010e9b7aead1b46f": {
       "source": "guidelines/ESC-2023-ACS-guideline.pdf",
       "locator": "PDF p. 42",
@@ -156572,12 +156452,6 @@
       "locator": "p. 1202",
       "firstSix": "Anticoagulant therapy reduces stroke risk and",
       "sha256": "fccb3e680170a16f8e2eee19027deb6ca89fcd7cbf836dfbbe981a412b91b897"
-    },
-    "question/mcq-85190c8c8b3e355b84d145cd/trap@65fd7f241117c7ff2142f3c9eb112e920254ca8ac2264a8e5196f3e0aa06b0ba": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
     "question/mcq-851f55361fb5e14b5ab96c89/opening@269e15e0d0ec7955cc16762a41933402074ae2f9513770e03e757da20793d61e": {
       "source": "Hazzard 8e",
@@ -196829,23 +196703,11 @@
       "firstSix": "Ibutilide or procainamide IV for pre-excited",
       "sha256": "7374ab87b65bd1030563c6ca7269304e71c374317ed93241ece6e72a90d40789"
     },
-    "question/mcq-a9e3bdc94d9872a12003666c/option/0@3db81e29941f7bd0b5a35416b09077f8831a2e27346e55fdeb58bac09d573425": {
-      "source": "Harrison 22e",
-      "locator": "p. 1941",
-      "firstSix": "Slowing AV nodal conduction without slowing",
-      "sha256": "115f1e39ea954f60a7d25e4ed605012f1670195df8172a28cc920b64c1636cea"
-    },
     "question/mcq-a9e3bdc94d9872a12003666c/option/1@c64dad7723219782aa44ee130d270946416832794159c1b062baf262132be5bb": {
       "source": "Harrison 22e",
       "locator": "p. 1941",
       "firstSix": "Administration of AV nodal-blocking agents including",
       "sha256": "6d7a1208006f71df2eb3d4ded9835a0494debe6aecc61900fbab92a35a03e582"
-    },
-    "question/mcq-a9e3bdc94d9872a12003666c/option/2@bcd141c2345b6fd1b749d6242cc822521629c582a85a80ef4061f77678284b18": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
     },
     "question/mcq-a9e3bdc94d9872a12003666c/option/3@4e1ae9a2775a6cb7200a53e5f4f74c8664f8f1fe9c1cf3b9e8a7dd0323fd25f0": {
       "source": "Harrison 22e",
@@ -234832,35 +234694,11 @@
       "firstSix": "Class I sodium channel blocking agents",
       "sha256": "e4790adb7ea81f5621d7050363f7dc9cb1eab71860bd937c30341a8e0a5f873e"
     },
-    "question/mcq-cdc9bd78706bb7538460a9ec/option/1@02a52445ed7843dea7c126339a2c7643f1559e58fb9cff942e100d3a28809c99": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1173",
-      "firstSix": "Class Ia eg quinidine procainamide and",
-      "sha256": "3165a2cffce3659978cdffedbfc198ae43fca32986b556e7a3a553af4174f039"
-    },
-    "question/mcq-cdc9bd78706bb7538460a9ec/option/1@8369b8f6a78f3ab5f2ed807660f2958cc0251d609f156470043bfd321b013fbf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1173",
-      "firstSix": "Class Ia eg quinidine procainamide and",
-      "sha256": "3165a2cffce3659978cdffedbfc198ae43fca32986b556e7a3a553af4174f039"
-    },
     "question/mcq-cdc9bd78706bb7538460a9ec/option/2@4066418177106669766e754ee79c46d738cd600a476f429cb51f6f7e3a43e17f": {
       "source": "Harrison 22e",
       "locator": "p. 1952",
       "firstSix": "It can be administered to patients",
       "sha256": "24a6571ec002b70f56af864a8e6a7c3976d7968eb4e71ec5edffd68c10b77709"
-    },
-    "question/mcq-cdc9bd78706bb7538460a9ec/option/3@18f30e9c331ba36feb259c7ab272b5f15c5dabd7e2958c9897384a9154fd011e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1952",
-      "firstSix": "Dronedarone increases mortality in patients with",
-      "sha256": "0ffbaf668767147416c953e348feabc5cccae4ebc719a93b36e176c939253973"
-    },
-    "question/mcq-cdc9bd78706bb7538460a9ec/option/3@39b5a761d55a1ee07c1f325c3ae46c6f3c26885074c3e77243f6b445603a9497": {
-      "source": "Harrison 22e",
-      "locator": "p. 1952",
-      "firstSix": "Dronedarone increases mortality in patients with",
-      "sha256": "0ffbaf668767147416c953e348feabc5cccae4ebc719a93b36e176c939253973"
     },
     "question/mcq-cdc9bd78706bb7538460a9ec/trap@2dcf0db87ec463eaa16ae63e6af73460e8b45ed5983a47d9120da3d9c282a43e": {
       "source": "Harrison 22e",
@@ -271359,29 +271197,11 @@
       "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798",
       "source": "Hazzard 8e"
     },
-    "question/mcq-eea29e0984ea5088b834d159/option/2@2ed6afc45d29a707e927d403c38179fbb15ea7e04453d635375738f846d6e43c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Prevention of Sudden Cardiac Death Indications",
-      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
-    },
-    "question/mcq-eea29e0984ea5088b834d159/option/2@8767d2bb68e739d172234200652fc77854a8ce981cdd8ad86f962a914aca7118": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Indications for implantation of an ICD",
-      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
-    },
     "question/mcq-eea29e0984ea5088b834d159/option/3@b5bcccefbae2d66029984ad64645414a2868af125fbf850ca46442bf7c402dee": {
       "firstSix": "Prevention of Sudden Cardiac Death Indications",
       "locator": "p. 1206",
       "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-eea29e0984ea5088b834d159/trap@dea46060226c642e9988894d853bc2523f22bb538ef7eeb1c7d76b6a36eb64c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Indications for implantation of an ICD",
-      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
     },
     "question/mcq-eebcff8ec2efad1443c4bb06/opening@30bfa71c338a83d703764dd0d847e6f79ccf3c1ad51e551302db4901d877f4b6": {
       "source": "Hazzard 8e",
@@ -275042,18 +274862,6 @@
       "locator": "p. 1201",
       "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
       "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
-    },
-    "question/mcq-f2071d46927ab12d9f43632b/option/0@6b3d16bef25eb824974e21b2e495f702bc942b181ea96ff91be979a34ccd2d35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1201",
-      "firstSix": "Although less effective digoxin can also",
-      "sha256": "5adb5d19961305643619a4bb3bc949ed22de9c25bd60d453e64627f3aa9a6514"
-    },
-    "question/mcq-f2071d46927ab12d9f43632b/option/0@72ac125ad676efd945677d6e063dc27c1791912186822924706682f9d6d840d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1201",
-      "firstSix": "Although less effective digoxin can also",
-      "sha256": "5adb5d19961305643619a4bb3bc949ed22de9c25bd60d453e64627f3aa9a6514"
     },
     "question/mcq-f2071d46927ab12d9f43632b/option/1@6f5a1433fa0dd76eba1d0c542bbdb7c43987373093bce4860eee2be05aa73f7a": {
       "source": "Hazzard 8e",
@@ -284610,12 +284418,6 @@
       "locator": "p. 1202",
       "firstSix": "DOACs are recommended as first-line therapy",
       "sha256": "cc213d7e281a82ac73dfbdfad1b63dd28459fa541595582cb824fc2f23c04412"
-    },
-    "question/mcq-fb34425c12df7c5402abe4fa/option/1@47e4d7722c326dc557d0a7234c274c1dd3a1f3b2ecedf2a00e36e820676de53e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Anticoagulation with warfarin to target INR",
-      "sha256": "81e195667ca666a844fed32f3cf90c2b5dd810d393dd86050c83ee907f01a50b"
     },
     "question/mcq-fb34425c12df7c5402abe4fa/option/2@766d70c1faef359ccaff51d773630a6452b126f4499c3b916fedf208aedae495": {
       "source": "Hazzard 8e",
@@ -476447,32 +476249,6 @@
       "firstSix": "Synchronized cardioversion for acute SVT with",
       "sha256": "d89882434fb402d3ad5764ddedde5610dca3d54151d4b03d5835efc3c8d7f0af"
     },
-    "study/77s/row/56637f645163bed32db0@63ee5fe39d732fd82126b7df422baac60ce70611db8fdd47e9a9602cb2d4b432": {
-      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2 DOSAGE AND ADMINISTRATION Treatment of",
-      "sha256": "e427586be54cf1d0f1aa13be0228e137453ac9c1f6cc61aff3abf97193534101"
-    },
-    "study/77s/row/56637f645163bed32db0@965752eb7a114983e5cf4c2c05255914a70f1eebe24a0c907d5ddb9c378d9dbb": {
-      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
-      "locator": "section: indications_and_usage",
-      "firstSix": "1 INDICATIONS AND USAGE SAVAYSA is",
-      "sha256": "34fd403eeb42d3cd137c4b4249b7b2f842fb6023515e90f0b026475286e85287"
-    },
-    "study/77s/row/56637f645163bed32db0@b0f8703396deaa1ee6c1c49f866234be8692a466db42d20714383b9edb3f22b9": {
-      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Do not use SAVAYSA in patients",
-      "sha256": "3f9fbbb98549dbde58cb302e7a930d52ef0c88dd28425448ca52dd9ef44798a4",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 952",
-          "firstSix": "DOSING For prevention of stroke in",
-          "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566"
-        }
-      ]
-    },
     "study/77s/row/674e3caeace10ef24bbf@674e3caeace10ef24bbf19e4b1082df7eb4ab372b19488511b93cac47a2d77a5": {
       "source": "Hazzard 8e",
       "locator": "p. 1202",
@@ -476737,20 +476513,6 @@
       "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
       "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3"
     },
-    "study/77s/row/f1e84524381844a1b21f@f1e84524381844a1b21fb64f3e68a0985546f29f930dadd063a7ab95edf3573c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Oral β-blocker or diltiazem/verapamil for ongoing",
-      "sha256": "272c52fb665f82ca99bfedc1aa9154f949a2bacc7a083e24bb19f65a4008eeff",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1206",
-          "firstSix": "Success rates for catheter ablation of",
-          "sha256": "c3d7dd3e6a74980e33012727fed5f9237f52aae35a83d4e86e50491681dcbfb2"
-        }
-      ]
-    },
     "study/77s/row/ffacfa253b6fda707f6e@31ddd55383d724a483a2e9dcba9d7c7673f672426f23ca580472d71a87e0ed37": {
       "source": "Hazzard 8e",
       "locator": "p. 1197",
@@ -476928,20 +476690,6 @@
           "locator": "p. 1202",
           "firstSix": "Although stroke and bleeding risk coexist",
           "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
-        }
-      ]
-    },
-    "study/77s/sentence/2e494030e7cae18e798c@2e494030e7cae18e798c35180ad85cace72b34e87b419a3fd53f5003cb9b3b9f": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The recommendation for rivaroxaban has changed",
-      "sha256": "3431569e32f663594079475789add8110a5a9b1d1bd6747f7e6409c9a1df9ba6",
-      "also": [
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 12",
-          "firstSix": "עדיפות לטיפול ב Apixaban במקוםRivaroxaban בגלל",
-          "sha256": "a06c5de421d5908877b300fa11f7ef71e252444a6eea0b3c8637611a23635ebe"
         }
       ]
     },
@@ -590238,6 +589986,526 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/77s/row/9d4a22637ced4e2c8fc4@0304d519bb7722bc53a46dec12f07974c716cd86f74ea7af1381a86a596e64f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
+      "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1951",
+          "firstSix": "If any of the following creatinine",
+          "sha256": "70354f6423980802a66d47685d16d3a95c4ee6c2b2aa2be573c3a137a6f3023f"
+        }
+      ]
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@dcb1bd99231b2e6d86302116c670eb2bd6ef7b89b79dc05c67e6f7103a305572": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Oral β-blocker or diltiazem/verapamil for ongoing",
+      "sha256": "272c52fb665f82ca99bfedc1aa9154f949a2bacc7a083e24bb19f65a4008eeff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+          "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+        }
+      ]
+    },
+    "question/mcq-36061d9d2de2511f5802afe2/option/0@71bea0387446ff10905222d434241135ececdd31343ab4e9c06a8ac06e8b5750": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Broad Considerations for Rate Control",
+      "firstSix": "In patients with AF without HF",
+      "sha256": "908c23482acf95f0c5db62904339cf92c9de25aa52fda0388c79fb59db422355"
+    },
+    "study/77s/sentence/abde0ff05565ea94fc38@abde0ff05565ea94fc38be528fcbdcef96b4b5723d0495edaea5c6e04642db9c": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Periprocedural Management",
+      "firstSix": "In patients with AF on warfarin",
+      "sha256": "f225861206255dd88a869f8fb56c1cac7da2cc294069899989b920e5ff082457"
+    },
+    "question/mcq-4277323ee97079cb5f835f03/option/2@6c4c6943f1138b38949f33163cd2968213a172fa4ea14336280fc070bbf72ea2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In patients with acquired Mobitz type",
+      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1193",
+          "firstSix": "More than 80 of permanent PPMs",
+          "sha256": "5fd89589541875b64c3ab9555e1d07401531a593269b947ff111cd7d98e25d37"
+        }
+      ]
+    },
+    "study/77s/sentence/8ffd9c3f3c3b253cca4a@8ffd9c3f3c3b253cca4aec4209e09832558af81f253b78fd78d9c82f4681c64c": {
+      "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "In patients with AF who develop",
+      "sha256": "20930d64ba29133fd695b728ad5a59c4b49bd8b5ef73dcd18ee2d05d8973cf11"
+    },
+    "question/mcq-fb34425c12df7c5402abe4fa/option/1@021a406d657811bb5973bd4b6a89b2d2401c3d60a4f7a4d34787507568420600": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Anticoagulation with warfarin to target INR",
+      "sha256": "81e195667ca666a844fed32f3cf90c2b5dd810d393dd86050c83ee907f01a50b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1203",
+          "firstSix": "After warfarin aspirin and clopidogrel are",
+          "sha256": "19ce5605b64ee3a2811de1f6fc16f694ab108cd325cc93991bfe2086adf837f5"
+        }
+      ]
+    },
+    "question/mcq-20ad1e3d0b5659914646203e/option/1@bf8b09f5a6a1975c545ae077718670b3be8883693e8feba7994dc02ad7d35fc6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1949",
+      "firstSix": "Although there is a lack of",
+      "sha256": "610386dea8f768e5e23a94039d543817f00af7c0fb4b1ded5aa49656c6f46405"
+    },
+    "question/mcq-eea29e0984ea5088b834d159/option/2@a3750756b7848b7154835c266bcefbc385c0c425e1648c5e16658e7d54f24138": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
+    },
+    "question/mcq-0cd20cd280f46d0acf25449c/option/0@2e346bcac0121c2d10163dfa9214e499dc0ad88ab1c7e1ea4c9325c7065fb5b7": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of ELIQUIS is",
+      "sha256": "6ad123ced7b5481f934483d8634f428a7b010316af591b041fc64a6732c04cf9",
+      "also": [
+        {
+          "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "2 מיקרומול/ל ומעלה איור133 מ ג/דצ",
+          "sha256": "a3e5cdde7697d64a52c69b36321dfb9ffd9ac9bd4f1cd3a29204fa0b35d9ac94"
+        }
+      ]
+    },
+    "question/mcq-85190c8c8b3e355b84d145cd/option/0@2e346bcac0121c2d10163dfa9214e499dc0ad88ab1c7e1ea4c9325c7065fb5b7": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of ELIQUIS is",
+      "sha256": "6ad123ced7b5481f934483d8634f428a7b010316af591b041fc64a6732c04cf9",
+      "also": [
+        {
+          "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "2 מיקרומול/ל ומעלה איור133 מ ג/דצ",
+          "sha256": "a3e5cdde7697d64a52c69b36321dfb9ffd9ac9bd4f1cd3a29204fa0b35d9ac94"
+        }
+      ]
+    },
+    "study/77s/sentence/24c2bfb244b5ab286573@24c2bfb244b5ab286573e05eb0c475ec9d8802ba360efd0dad5053b357be2a47": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Rivaroxaban for long-term treatment of nonvalvular",
+      "sha256": "f5544a54dacb0d94f8c0aedb127331971c967f1624b16d7771ba0e2a657a6c1b"
+    },
+    "question/mcq-eea29e0984ea5088b834d159/trap@2aecdc3b2f6c068009043fb3eeb05d4eef2927c058e383527afb81a6d9a6a629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Indications for implantation of an ICD",
+      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
+    },
+    "question/mcq-0cd20cd280f46d0acf25449c/trap@400a763cca9eb340482f812631ce5bae36c15950f754996e236be30761beddf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1202",
+          "firstSix": "Although stroke and bleeding risk coexist",
+          "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
+        }
+      ]
+    },
+    "question/mcq-85190c8c8b3e355b84d145cd/trap@400a763cca9eb340482f812631ce5bae36c15950f754996e236be30761beddf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1202",
+          "firstSix": "Although stroke and bleeding risk coexist",
+          "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
+        }
+      ]
+    },
+    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/3@64dfedf9b2a1869a9db3a999ffbabc2d3704232029b0cede7098e5f8b2c8ef4c": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Drug s b Rationale Recommendation Quality",
+      "sha256": "530fd79b978e4959c0228a3648704925781e68199446c2ba24b2a02835a18efc",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "Moderate Strong Cardiovascular and antithrombotics Amiloride",
+          "sha256": "066d30015deabd5752f4ac0b5258b7fdbbc4f953db1909b441adc657b996f2d3"
+        }
+      ]
+    },
+    "question/mcq-a9e3bdc94d9872a12003666c/option/2@e27cd793d10c9a98593608970798f35f25b43b0efe23d7ef6ede5e8732997613": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Digoxin for ongoing management of SVT",
+      "sha256": "d7a4992659d0465fe3618d9536a0b68d1d34308bcfeb1dce23f81aa7bfabac32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+          "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+        }
+      ]
+    },
+    "question/mcq-20ad1e3d0b5659914646203e/option/0@59d5932322548ccf56f33cd8bc774b1e1f0ddf1e9806bc7e080adbe35ed42a15": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Management of AF in Patients With HF",
+      "firstSix": "In patients with AF and HF",
+      "sha256": "06b609e97a2d60116945877fe73c23bf7c28ad5cfc33bc94b7510ac205e63452"
+    },
+    "question/mcq-20ad1e3d0b5659914646203e/option/0@ae162fc36c8b722a020e3c96b4e759b11e90c59f08100481b341d29f5cb7445c": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Management of AF in Patients With HF",
+      "firstSix": "In patients with AF and HF",
+      "sha256": "06b609e97a2d60116945877fe73c23bf7c28ad5cfc33bc94b7510ac205e63452"
+    },
+    "question/mcq-f2071d46927ab12d9f43632b/option/0@efc0cc8b94b5d7004ba5f346c3a401b811dbc01fb47e2d0963978e0cd3bfa788": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Although less effective digoxin can also",
+      "sha256": "5adb5d19961305643619a4bb3bc949ed22de9c25bd60d453e64627f3aa9a6514"
+    },
+    "question/mcq-a9e3bdc94d9872a12003666c/option/0@ac8af7dca62a63a7369ec3cdd4955fe67afe6934a7a3ed8545465f150d61d071": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "β-Blockers and CCBs are considered the",
+      "sha256": "2207a6dd9e32825746126bfd55778878d7b543803609887a3eb1537868cf4e08"
+    },
+    "question/mcq-cdc9bd78706bb7538460a9ec/option/3@8d0d87356931aa63f9e4ce0d95ce3593dd7a8db82721ef925d78773a3e29afad": {
+      "source": "Harrison 22e",
+      "locator": "p. 1952",
+      "firstSix": "Dronedarone increases mortality in patients with",
+      "sha256": "0ffbaf668767147416c953e348feabc5cccae4ebc719a93b36e176c939253973"
+    },
+    "question/mcq-446853f7fb95a67ef209c02f/option/1@cc61f94dc6935a032c94f4a216e2011e8d079f76c3ed3e741038eb34cc218451": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
+      "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1951",
+          "firstSix": "If any of the following creatinine",
+          "sha256": "70354f6423980802a66d47685d16d3a95c4ee6c2b2aa2be573c3a137a6f3023f"
+        }
+      ]
+    },
+    "study/77s/row/9d4a22637ced4e2c8fc4@63ee5fe39d732fd82126b7df422baac60ce70611db8fdd47e9a9602cb2d4b432": {
+      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2 DOSAGE AND ADMINISTRATION Treatment of",
+      "sha256": "e427586be54cf1d0f1aa13be0228e137453ac9c1f6cc61aff3abf97193534101"
+    },
+    "question/mcq-20ad1e3d0b5659914646203e/option/1@4675d04e404076e5a95f10904d7e72a0825c80b0719c29de80c7680dee3ea050": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Prevention of Thromboembolism in the Setting of Cardioversion",
+      "firstSix": "In patients with AF duration of",
+      "sha256": "e42ed401da0b4cc2210bffd08fc5e1599b20316fdd6da1dd7cb624312932e371"
+    },
+    "question/mcq-85190c8c8b3e355b84d145cd/option/0@449f41ff03c4c26847fc2291e2c97ff2f17c80860d6e455e1b152c058422dc6a": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of ELIQUIS is",
+      "sha256": "6ad123ced7b5481f934483d8634f428a7b010316af591b041fc64a6732c04cf9"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@1e0e3fcfcdc873ac0ac5db7a945b3053ea71fd55dae8622e61efe7e2360290a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+    },
+    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/1@7ee94b38c0a40013c8c03db26da98608c8766156954db7236516fb9defa789c5": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Rivaroxaban for long-term treatment of nonvalvular",
+      "sha256": "f5544a54dacb0d94f8c0aedb127331971c967f1624b16d7771ba0e2a657a6c1b"
+    },
+    "question/mcq-446853f7fb95a67ef209c02f/option/1@096541cac1788a5987e2e0e42bb5ad909333d124c84329aa0551061903e68d37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1205",
+      "firstSix": "Concomitant use cyclosporine dronedarone erythromycin or",
+      "sha256": "882649051df98d0573ce6ffff8857f1bb5a6888bbcc67e044c8dc32b03802bf4"
+    },
+    "question/mcq-36061d9d2de2511f5802afe2/option/0@b1648734c798bfd98cfe2e854380db4f95336e2bba28e13f3688628cd31538ec": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Broad Considerations for Rate Control",
+      "firstSix": "In patients with AF without HF",
+      "sha256": "908c23482acf95f0c5db62904339cf92c9de25aa52fda0388c79fb59db422355"
+    },
+    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/3@7f5a30f0b7d2734690670731ee8fe3ab6093d7fe0a19ce150f76efd1f7de0ddf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In severe bleeding additional measures include",
+      "sha256": "772c0db1007cbc836aac9ad020b623095b10519f3d2f7bfd43af371ba497705e"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@58a31a6ae6a88c91522b4114c86ef3fe3918f28c2e6d565a4fef95b3130b2e63": {
+      "source": "Harrison 22e",
+      "locator": "p. 1941",
+      "firstSix": "Slowing AV nodal conduction without slowing",
+      "sha256": "115f1e39ea954f60a7d25e4ed605012f1670195df8172a28cc920b64c1636cea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1941",
+          "firstSix": "Administration of AV nodal-blocking agents including",
+          "sha256": "6d7a1208006f71df2eb3d4ded9835a0494debe6aecc61900fbab92a35a03e582"
+        }
+      ]
+    },
+    "study/77s/sentence/d73e778506849a537380@d73e778506849a537380043e9f8fd28b204f03de4e8ae1f7e264db34cfe216c5": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Goals of Therapy With Rhythm Control",
+      "firstSix": "In patients with AF where symptoms",
+      "sha256": "958ce314ae48fa0fb7979c43aa071820f3bd380ddc881ba2ede4ad1d34eb009e"
+    },
+    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/2@3bb009f3930f556ede7af4901a60312c5927d4f4f3da007c38fb1502e8e0802c": {
+      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
+      "sha256": "0a4282c2199a738abf8eb03aecea282b965d63c1a096f41d41d345742833109f"
+    },
+    "question/mcq-36061d9d2de2511f5802afe2/option/3@6276a83539b2391b4257372d6fdb449ea6e41350f6c7ae959842d5fc59198e55": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Goals of Therapy With Rhythm Control",
+      "firstSix": "In patients with AF where symptoms",
+      "sha256": "958ce314ae48fa0fb7979c43aa071820f3bd380ddc881ba2ede4ad1d34eb009e"
+    },
+    "question/mcq-85190c8c8b3e355b84d145cd/option/0@16818b6cb0cbd60416e6fde4d65fc4dc0f6dd96e328eacbe4e9283293b2aec98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "To reduce the bleeding risk modifiable",
+      "sha256": "9cb5f7683c3690d38a357882436e3e06fc5d531373af20ca546ba31f796f7241"
+    },
+    "question/mcq-5b2ba402fe98c73372ba1cd2/option/2@797e3ce91c138442d25917dd6f4fcbdacced14dd9ee61a3b23d04d676c9c6042": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Class III AAD can be used",
+      "sha256": "ff98fc812ef52bd5381a1cd37715f77b89e2893dd8e52f2ed0e9b4892bbc7d18",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Amiodarone and dofetilide can be used",
+          "sha256": "72e457c2b3478a246e8e485de248c42c251404eb87c8cdad1e6659e8c8788262"
+        }
+      ]
+    },
+    "question/mcq-cdc9bd78706bb7538460a9ec/option/3@cd7df4bf0a7e5cc4a13d7ea6af361cfcbd12d12205a408edbcbf49f468ceb869": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "dronedarone dofetilide 3",
+      "sha256": "8515f181fb919d81665116b7b080493cb9c4b397b8c6a74f86db69b77327364c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Dronedarone and class Ic AAD are",
+          "sha256": "e01d1cc4a502009962c5ee065ef6ba9c8bd45579ec4e6f21c319e4c4b57fb857"
+        }
+      ]
+    },
+    "question/mcq-0cd20cd280f46d0acf25449c/trap@79c80124106edea7f9aec8acbc0cb8a7c26e358c61effde6d2dddec845c6f1b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Although stroke and bleeding risk coexist",
+      "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
+    },
+    "question/mcq-85190c8c8b3e355b84d145cd/trap@79c80124106edea7f9aec8acbc0cb8a7c26e358c61effde6d2dddec845c6f1b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Although stroke and bleeding risk coexist",
+      "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
+    },
+    "question/mcq-eea29e0984ea5088b834d159/trap@754db32e9bc37beab5c36ec5fce0e088378d29283dd502da2e9586a886ab9f88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Indications for implantation of an ICD",
+      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
+    },
+    "study/77s/row/9d4a22637ced4e2c8fc4@965752eb7a114983e5cf4c2c05255914a70f1eebe24a0c907d5ddb9c378d9dbb": {
+      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1 INDICATIONS AND USAGE SAVAYSA is",
+      "sha256": "34fd403eeb42d3cd137c4b4249b7b2f842fb6023515e90f0b026475286e85287"
+    },
+    "question/mcq-cdc9bd78706bb7538460a9ec/option/1@1eaedef4372488d955c31670dad76190ca63cf44be7eafc82e20dbfb9aadf0df": {
+      "source": "Harrison 22e",
+      "locator": "p. 1952",
+      "firstSix": "Class I sodium channel blocking agents",
+      "sha256": "e4790adb7ea81f5621d7050363f7dc9cb1eab71860bd937c30341a8e0a5f873e"
+    },
+    "study/77s/sentence/179e5b7cea8bf8d69166@179e5b7cea8bf8d69166a840b9ce8442e1b6ad930cfaf49a554593bd373ddac6": {
+      "source": "guidelines/MoH-IL-Pradaxa-dabigatran-physician-leaflet-2022-01-Rishum01_2_303937322.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Concomitant treatment with the following strong",
+      "sha256": "1ad47cde32994da41c2c092a47f44aff41fa8a4210207a4a8f965339dae6524c"
+    },
+    "study/77s/sentence/ac0d9c2678452f784a8a@ac0d9c2678452f784a8a3002a927955e310da44f07c5294c33308dde42ff582a": {
+      "source": "guidelines/MoH-IL-Pradaxa-dabigatran-physician-leaflet-2022-01-Rishum01_2_303937322.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Renal function should also be assessed",
+      "sha256": "653c8752d9c049fed002355c29b0aeb07919b26ee3f135a23f56e6d3123488e4"
+    },
+    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/1@24749c1b790e208e36e76745002a6e704896fd46da03644442ba23f88cb93771": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Moderate Strong Rivaroxaban may be reasonable",
+      "sha256": "587eca4a4df3d3d560cff20c7e2bc1dbff76925e34b51a6a2b214d3ef4e92ce0"
+    },
+    "question/mcq-cdc9bd78706bb7538460a9ec/option/1@ffb549ef1a7877521901aa1cf30a0c0487baba47d6545d637877164bf950e8f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Class Ia eg quinidine procainamide and",
+      "sha256": "3165a2cffce3659978cdffedbfc198ae43fca32986b556e7a3a553af4174f039"
+    },
+    "question/mcq-36061d9d2de2511f5802afe2/option/3@5aefcd86b7656503dfa9bd26622dace17daf7204484d68bf3de5356f2546c635": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: AF Catheter Ablation",
+      "firstSix": "In patients with symptomatic AF in",
+      "sha256": "23f4023ed4aa78a34c6577805394d5c8eed0fbadc89d3fdbce287dd820ef333d"
+    },
+    "study/77s/row/d5e89bc482fcfe608313@ad396a4dda2a58708376ff0f01e0a683e542d998efd33bb8e836bc3eaaf34987": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Success rates for catheter ablation of",
+      "sha256": "c3d7dd3e6a74980e33012727fed5f9237f52aae35a83d4e86e50491681dcbfb2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "Oral β-blocker or diltiazem/verapamil for ongoing",
+          "sha256": "272c52fb665f82ca99bfedc1aa9154f949a2bacc7a083e24bb19f65a4008eeff"
+        }
+      ]
+    },
+    "question/mcq-20ad1e3d0b5659914646203e/option/0@a05cde035ddaf71dfff44648774156c163657412a8d05b9fb8d05e68411d67b5": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Management of AF in Patients With HF",
+      "firstSix": "In patients who present with a",
+      "sha256": "a7b37c09a8725ea882fc8e09753f99d62c75df85b740925999c823efe45714df"
+    },
+    "question/mcq-5b2ba402fe98c73372ba1cd2/option/2@157fe5ed2441be3b6f2e02ca375cadd352b8f5f5db52646908dfece3cd292dfb": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antiarrhythmic Drugs for Maintenance of Sinus Rhythm",
+      "firstSix": "Sotalol is best avoided in patients",
+      "sha256": "63bfe02b2a26da30e5ad57274e9c32b7f9ffbcd93d1a344ad2e3799295c91d3a"
+    },
+    "study/77s/sentence/0ab224ffb6748a553506@0ab224ffb6748a5535065b45ff57bccb557be2776eda0cec528c566bc29e36ed": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Periprocedural Management",
+      "firstSix": "In patients with AF on warfarin",
+      "sha256": "f225861206255dd88a869f8fb56c1cac7da2cc294069899989b920e5ff082457"
+    },
+    "question/mcq-eea29e0984ea5088b834d159/option/2@b83ac3c99168f2eb5760e622b6ed4ecaaeae29b60cd777600cde80a3e82dcd41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Indications for implantation of an ICD",
+      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@59f7f648201f3c038a5ab07d726db302c72886bf954c3b498ac17fd5c5584f6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1940",
+      "firstSix": "If the impulse from the sinus",
+      "sha256": "a546feec99aa202705829a7d8ad862357dbbca795577823df9daa9d9a89a9d45",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+          "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+        }
+      ]
+    },
+    "question/mcq-eea29e0984ea5088b834d159/option/2@6793bd4f3e27b1f589d401e38ef68ccdaef92075cc1922ac7d9b367d4db399fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Indications for implantation of an ICD",
+      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
+    },
+    "question/mcq-102e4ab82b9fd8d644e4dbbb/option/2@3ebae8cab6630a0b074205f13d54ed009e583783012cf751656e58bd3ca811c7": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Moderate Strong Enoxaparin 30 Increased risk",
+      "sha256": "84b954bc19a7fa0cc92f7e7aa8deebcce3ffe39af3bde33bcc299118a401fb56"
+    },
+    "question/mcq-0cd20cd280f46d0acf25449c/option/0@431cd8a56905b8cde5c25866fb74c2f320a11a495641462b0d46189d07a813a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "To reduce the bleeding risk modifiable",
+      "sha256": "9cb5f7683c3690d38a357882436e3e06fc5d531373af20ca546ba31f796f7241"
+    },
+    "question/mcq-fb34425c12df7c5402abe4fa/option/1@b1845ca5d900d69e555c5541e7725ccfcf2385d6cf32bf671834aa1cfc27f55a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "After warfarin aspirin and clopidogrel are",
+      "sha256": "19ce5605b64ee3a2811de1f6fc16f694ab108cd325cc93991bfe2086adf837f5"
+    },
+    "question/mcq-f2071d46927ab12d9f43632b/option/0@c27615742242108b14d89d5c51e72eecb8752d193aadc3e0d195c1ab12a1122e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Although less effective digoxin can also",
+      "sha256": "5adb5d19961305643619a4bb3bc949ed22de9c25bd60d453e64627f3aa9a6514"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@74ea6dcbc7dd551f8b31e7fdcf2e3f05ec2e3774fb6eb7bcbf74476998b696fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Pill in pocket β-blocker diltiazem or",
+      "sha256": "cfdc15b56bc3f44280c67f26df6b87e88327210cf466959a1a99b084b37bb291"
+    },
+    "question/mcq-f2071d46927ab12d9f43632b/option/3@49dc792cb6ae5a22b74697490d1295542c6b001208c8cc45b788a662cf319224": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+      "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+    },
+    "study/77s/row/d5e89bc482fcfe608313@df5a3b7c15800ed3af1f75ab7eb0095a220d393711e30d32cb737d3b40511f22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "Flecainide or propafenone for ongoing management",
+          "sha256": "3c049fe03559db5c0af0ac4a9465bb1f361fce3b430391ef6527f04d35771d52"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "EPS with option of ablation for",
+          "sha256": "933c6c934b53c06bfcd3b9ff48c5495f629479c99363359c7eb7b46624a58652"
+        }
+      ]
+    },
+    "question/mcq-a9e3bdc94d9872a12003666c/option/0@673316c7ab043b7f635b5c4a91a7e26f207c28e11a4c44e7843eedf5b6c640b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1941",
+      "firstSix": "Slowing AV nodal conduction without slowing",
+      "sha256": "115f1e39ea954f60a7d25e4ed605012f1670195df8172a28cc920b64c1636cea"
     }
   },
   "corrections": {
@@ -594342,8 +594610,8 @@
       "change": "c729f54f515bfa39451ac0cff89e0a803e6b7f7a0ea2afa9bb697a3e6450dee3"
     },
     "question/mcq-0cd20cd280f46d0acf25449c": {
-      "issue": "lost-facts-2612/mcq-0cd20cd280f46d0acf25449c",
-      "change": "f02348d29b9f4ee3996f71f751539f46cf8a094850ec8587b3fbaf7b7369c9fb"
+      "issue": "t12-2712/s77/mcq-0cd20cd280f46d0acf25449c",
+      "change": "82695d6d3dc08865623eec7f0b742aaf444d2bf33f9cf5829ea214e98c55b313"
     },
     "question/mcq-0cd4f4f46a752c02ded1a842": {
       "issue": "explanation-contrast",
@@ -594682,8 +594950,8 @@
       "change": "433998f9e414771a64174c90190458e902d10b498b96830c27068272106d1d06"
     },
     "question/mcq-102e4ab82b9fd8d644e4dbbb": {
-      "issue": "official-explanation",
-      "change": "521cddc349782d1f17c410fad5c48b097e9e661b0414b1dc1e70910165897e13"
+      "issue": "t12-2712/s77/mcq-102e4ab82b9fd8d644e4dbbb",
+      "change": "161e45f2d45c9931eb207c98de8b18e7d70084288ffe4dc26f37efd39375d5f0"
     },
     "question/mcq-10347b1b1c1b6a19575c4a15": {
       "issue": "lost-facts-2612/mcq-10347b1b1c1b6a19575c4a15",
@@ -596458,8 +596726,8 @@
       "change": "c0219e0246fb4bda2e013cafa7b113580de420f897763946d05c33a6936eb6a0"
     },
     "question/mcq-20ad1e3d0b5659914646203e": {
-      "change": "6dbf73e1b7fa70da7fd94c80f925254694857617880f192ca1145e78b528d988",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s77/mcq-20ad1e3d0b5659914646203e",
+      "change": "94a8fc1ea82e7045566dc0b39ab7a41f767dbe8d6d57ab310c52a6462231359c"
     },
     "question/mcq-20b72cb4178057846b5ba029": {
       "issue": "lost-facts-2612/mcq-20b72cb4178057846b5ba029",
@@ -597854,8 +598122,8 @@
       "change": "bc9b24111eb1077dd9ae381f47758f86983efc4ade0428fb1053be533deef4e0"
     },
     "question/mcq-2d1b37ed0fdee896b49b2b2a": {
-      "issue": "lost-facts-2612/mcq-2d1b37ed0fdee896b49b2b2a",
-      "change": "3b681eabef7dad22032530e2f16a7ea6a07e2c405fc49e446966553b7d8ddfa2"
+      "issue": "t12-2712/s77/mcq-2d1b37ed0fdee896b49b2b2a",
+      "change": "5e5483fcffa4c35c922a6a0de19f78279c949b4c1e7f942476cd4b10fa2e2de0"
     },
     "question/mcq-2d1f257e976c4c4c7b6fc86c": {
       "issue": "Audit2-C-2d1f257e",
@@ -598822,8 +599090,8 @@
       "change": "0a9a1781774f773601d5f92f03462f486352b476213fd075885eca1ea86b58fc"
     },
     "question/mcq-36061d9d2de2511f5802afe2": {
-      "issue": "explanation-contrast",
-      "change": "d4decc5fd376683813d129fc6f38a395324e4f1bc243f733a9148f901ca25763"
+      "issue": "t12-2712/s77/mcq-36061d9d2de2511f5802afe2",
+      "change": "afff409edb842511516ad0cf6f67a256e0cac9f03ed89fa7d072f521571dbf3d"
     },
     "question/mcq-3609539bffbfd93e408ee3af": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-3609539bffbfd93e408ee3af",
@@ -600134,8 +600402,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-4277323ee97079cb5f835f03": {
-      "change": "cdc3dd648bd117b48ff3440a7add4d11e7ec3c63c9870a9421f01a95dd67d876",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s77/mcq-4277323ee97079cb5f835f03",
+      "change": "b622dbf19a5a724efabab6d9c28f6becd97f44dca9a3556e8c1a0749c009f1b6"
     },
     "question/mcq-4277d49611f597ee222b3159": {
       "issue": "law-2612/slaw3/mcq-4277d49611f597ee222b3159",
@@ -600386,8 +600654,8 @@
       "change": "0b401a68d35bd129816938ab152141e0ac9d4187b52b88f8dfa0158c06359b56"
     },
     "question/mcq-446853f7fb95a67ef209c02f": {
-      "issue": "lost-facts-2612/mcq-446853f7fb95a67ef209c02f",
-      "change": "8e5a3c6e9d052dab7946b7feae44fc32b90271c1559f2650798166aabce4fbb2"
+      "issue": "t12-2712/s77/mcq-446853f7fb95a67ef209c02f",
+      "change": "e4c4de10808572b90494525837a846814ffc95539ceb720056789d2f4b39e34f"
     },
     "question/mcq-446d37fc47de606f887a5588": {
       "issue": "past-2612/st61/mcq-446d37fc47de606f887a5588",
@@ -602930,8 +603198,8 @@
       "change": "be3823ce2ecf455bb47d17417f7e0388220b7b33614425b2b86593ee08e7b3dc"
     },
     "question/mcq-5b2ba402fe98c73372ba1cd2": {
-      "change": "c7744663a9531df3894df4b061be02091bd3808621c913fdb8f37f2808aa8eec",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s77/mcq-5b2ba402fe98c73372ba1cd2",
+      "change": "8efd45796c6c5958c1f8c7206c41d4e382af5cb6a6c6933f33c1ece81a9be188"
     },
     "question/mcq-5b321318cff0af6d45fb810f": {
       "change": "f357426dc3c153667f79f4d9fe7f74d5c69ef1e2142a2e043f51c74907c577e5",
@@ -607386,8 +607654,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-85190c8c8b3e355b84d145cd": {
-      "issue": "lost-facts-2612/mcq-85190c8c8b3e355b84d145cd",
-      "change": "c06eb147beece6f23d884920ede21eed756063f5eac8c0ec0b9b3dd4fe829b77"
+      "issue": "t12-2712/s77/mcq-85190c8c8b3e355b84d145cd",
+      "change": "7791e22af1702b6670311e20389eb90e12c3300b68a0c4df00a661fb8efae58d"
     },
     "question/mcq-851f55361fb5e14b5ab96c89": {
       "issue": "explanation-contrast",
@@ -611370,8 +611638,8 @@
       "change": "a937385868409bbe4bb666ae815c81dd0aad7a3b47ff64ba59be0e70d04697f8"
     },
     "question/mcq-a9e3bdc94d9872a12003666c": {
-      "change": "09aa5941f1c30808cda718238fa14d5fcd4a2c382a0ff3cad31d11fa14c1e9fa",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s77/mcq-a9e3bdc94d9872a12003666c",
+      "change": "58d66008799ea0034dedd37baa88d3e81f5ea2c65e2625d51568bd3724b66ab7"
     },
     "question/mcq-a9f4a5960e8cc4a690a6a1a5": {
       "issue": "givefix/mcq-a9f4a5960e8cc4a690a6a1a5",
@@ -615058,8 +615326,8 @@
       "change": "27b4771c28e358c4e247ef32aad79fd07499a3da0339ad061a0af2fa1be1d0ab"
     },
     "question/mcq-cdc9bd78706bb7538460a9ec": {
-      "issue": "explanation-contrast",
-      "change": "ddfc4b335768f0385d45370ccd9b85e2db8ec1d260361d176f87239fb7b3d849"
+      "issue": "t12-2712/s77/mcq-cdc9bd78706bb7538460a9ec",
+      "change": "a5bc4a640b60dc02bff1bb1d7a00a4585ff5acef64a9d95dc8bbe4eebcc38057"
     },
     "question/mcq-ce02f1933ac5a32f38083672": {
       "issue": "law-2612/st58/mcq-ce02f1933ac5a32f38083672",
@@ -618642,8 +618910,8 @@
       "change": "335cf7fe389998b7972be254b08e45cf4df1099cea51c8742d2132fb5e8dcf9d"
     },
     "question/mcq-eea29e0984ea5088b834d159": {
-      "issue": "lost-facts-2612/mcq-eea29e0984ea5088b834d159",
-      "change": "4b80fbbeb24975550a19ea588a29742c2ff3253f795244a6e3b77bdda4beb3fd"
+      "issue": "t12-2712/s77/mcq-eea29e0984ea5088b834d159",
+      "change": "84f5bda259c0b0b16917db4d8fbd4a53f1d1e9bac12886d2e82533a2e847bbab"
     },
     "question/mcq-eebcff8ec2efad1443c4bb06": {
       "issue": "t6-2712/s44/mcq-eebcff8ec2efad1443c4bb06",
@@ -619030,8 +619298,8 @@
       "change": "f23b8ada8165bc3b59daf28f027b115ded53dc27978c74391e446c1214a89742"
     },
     "question/mcq-f2071d46927ab12d9f43632b": {
-      "issue": "explanation-contrast",
-      "change": "acd057c379e0f624e090f5776cfd6440cbf136d873bc80131c3d0ee75db044d1"
+      "issue": "t12-2712/s77/mcq-f2071d46927ab12d9f43632b",
+      "change": "e885ccb8674d251c0ed4c5f9e941de3268de5063ef511f8573b15314eccf300f"
     },
     "question/mcq-f2213c9b9652ded6e7101a8f": {
       "issue": "past-2612/st59/mcq-f2213c9b9652ded6e7101a8f",
@@ -619942,8 +620210,8 @@
       "change": "cd7f3a0e0ad0420b7a665f9a131e062c218f52542ca4c71ba4479983415f0240"
     },
     "question/mcq-fb34425c12df7c5402abe4fa": {
-      "issue": "lost-facts-2612/mcq-fb34425c12df7c5402abe4fa",
-      "change": "35f0e679fed2e051dfa957c2c080a8ab0b4d868f7fa538297e777eef1c883dae"
+      "issue": "t12-2712/s77/mcq-fb34425c12df7c5402abe4fa",
+      "change": "bfef5d5c65cf04ee2dff39fe5ef7ca8458e79676aba0a5ecb8378a572b55a272"
     },
     "question/mcq-fb370040175d351ae9851763": {
       "issue": "parked-unchecked-16.12.2026",
@@ -626778,8 +627046,8 @@
       "change": "7d210baac5b7c805b0fa82693baffada9fba6f2a696547dbdf2cd461dc352c3c"
     },
     "study/77s": {
-      "issue": "summary-2612/77s",
-      "change": "742b3497cfefd0948ba114f003735df64163a7a2dde91aa5c6920bd8dc87a296"
+      "issue": "t12-2712/s77/77s",
+      "change": "ec11624595ac62003202bf279b255d5e8c934e89a92d96c6b080b9d7ad4d6cf7"
     },
     "study/78s": {
       "issue": "lost-facts-2612/78s",
