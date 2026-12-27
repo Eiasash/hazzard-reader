@@ -558,7 +558,7 @@
       if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
-    const kept=new Set(['answer','mark','note','flag','exam result']);
+    const kept=new Set(['answer','mark','note','flag','exam result','backup result']);
     let soon=0;
     const step=(event,...fields)=>{
       if(!includeStudyDetails)return;
@@ -1559,7 +1559,7 @@
   addEventListener('unhandledrejection',e=>H.error('unhandled rejection',e.reason));
   // Preparing an export needs the storage and cache readers only when Settings opens it.
   window.HazzardDebug={
-    begin,expectScroll,recent,usage:usage.report,adoptUsage:usage.adopt,clearUsage:usage.clear,offer:usage.offered,
+    begin,expectScroll,recent,step:usage.track.step,usage:usage.report,adoptUsage:usage.adopt,clearUsage:usage.clear,offer:usage.offered,
     get includeStudyDetails(){return includeStudyDetails;},
     failure(type,row){
       const at=row?.frames?.[0]||row;

@@ -2281,6 +2281,8 @@ let backupNoticeTimer;
 function notebookStatus(message){
   const node=$('#backupStatus'),notice=$('#backupNotice');
   node.textContent=message;node.hidden=false;
+  // The study log keeps how a save, a restore or a step back ended, not only the tap.
+  if(!message.endsWith('…'))window.HazzardDebug?.step?.('backup result',message.split(/(?<=[.!?])\s/)[0].slice(0,90));
   clearTimeout(backupNoticeTimer);hideBackupNotice();
   const rect=node.getBoundingClientRect(),x=rect.left+rect.width/2,y=rect.top+rect.height/2;
   if(!node.contains(document.elementFromPoint(x,y))){
