@@ -1630,7 +1630,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Cardiac causes account for an estimated 25% to 30% of perioperative deaths. Coronary disease and heart failure are common in older surgical patients.**\n\n**A. כ- 50% מהסיבוכים לאחר הניתוח מופיעים בשבוע הראשון.** About half of adverse events occur within three weeks of surgery. The proposed interval is too short.\n**B. כ- 25%-30% מהתמותה הפרי-ניתוחית היא משנית לגורמים לבבים.** The percentage refers to deaths around surgery. It is not the proportion of patients who develop cardiac complications.\n**C. הימנעות ממאמץ גופני בשבועיים שלפני הניתוח יכולה להפחית סיבוכים ניתוחיים.** Encourage exercise as tolerated before surgery. Routine inactivity does not prepare the patient for recovery.\n**D. התפתחות מצב בלבולי לאחר הניתוח לא משפיעה על משך האשפוז ותקופת ההחלמה.** Postoperative delirium can interfere with daily care and prolong the hospital stay.\n\nTrap: Avoid confusing temporary limits on strenuous activity with enforced bed rest. Prolonged immobility can itself worsen function.\n\nReference · Hazzard 8e, ch. 27, pp. 374–376, 379.",
+    "explanation": "**Cardiac causes account for an estimated 25% to 30% of perioperative deaths. Coronary disease and heart failure are common in older surgical patients.**\n\n**A. כ- 50% מהסיבוכים לאחר הניתוח מופיעים בשבוע הראשון.** About half of adverse events occur within three weeks of surgery. The proposed interval is too short.\n**B. כ- 25%-30% מהתמותה הפרי-ניתוחית היא משנית לגורמים לבבים.** The percentage refers to deaths around surgery. It is not the proportion of patients who develop cardiac complications.\n**C. הימנעות ממאמץ גופני בשבועיים שלפני הניתוח יכולה להפחית סיבוכים ניתוחיים.** Encourage exercise as tolerated before surgery. Routine inactivity does not prepare the patient for recovery.\n**D. התפתחות מצב בלבולי לאחר הניתוח לא משפיעה על משך האשפוז ותקופת ההחלמה.** Postoperative delirium can interfere with daily care and prolong the hospital stay.\n\nTrap: It is tempting to choose the first week, because half of the complications is the right share. But that half comes within three weeks of surgery.\n\nReference · Hazzard 8e, ch. 27, pp. 374–376, 379.",
     "ref": "Hazzard 7e · p. 451-453",
     "images": [],
     "topic": 38,
@@ -1698,7 +1698,7 @@
         ]
       },
       {
-        "text": "\nTrap: Avoid confusing temporary limits on strenuous activity with enforced bed rest. Prolonged immobility can itself worsen function.\n\nReference · Hazzard 8e, ch. 27, pp. 374–376, 379."
+        "text": "\nTrap: It is tempting to choose the first week, because half of the complications is the right share. But that half comes within three weeks of surgery.\n\nReference · Hazzard 8e, ch. 27, pp. 374–376, 379."
       }
     ]
   },
@@ -174750,7 +174750,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**After a drug-eluting stent for an infarction, ideally wait at least 12 months before elective surgery requiring interruption of clopidogrel.**\n\n**A. Within two weeks.** Two weeks is the wait after a balloon angioplasty without a stent. From 3 months, time-sensitive surgery may be considered if delaying it poses greater risk than cardiac complications.\n**B. In about one month.** The 6-month interval applies to chronic coronary disease, whereas he had an infarction.\n**C. In about three months.** That puts the operation about eight months after his infarction, still too soon for this elective procedure.\n**D. In about seven months.** He is five months past stenting and can safely defer shoulder surgery for the remaining seven.\n\nTrap: Operating within two weeks still requires interrupting clopidogrel, with a risk of stent thrombosis.\n\nReference · Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49.",
+    "explanation": "**After a drug-eluting stent for an infarction, ideally wait at least 12 months before elective surgery requiring interruption of clopidogrel.**\n\n**A. Within two weeks.** In two weeks he would not have waited even half of the 12 months that a stent placed for an infarction needs. Fourteen days is the wait after a balloon without a stent. From 3 months an operation may be considered if waiting is the greater danger, but his shoulder can wait.\n**B. In about one month.** The 6-month interval applies to chronic coronary disease, whereas he had an infarction.\n**C. In about three months.** That puts the operation about eight months after his infarction, still too soon for this elective procedure.\n**D. In about seven months.** He is five months past stenting and can safely defer shoulder surgery for the remaining seven.\n\nTrap: It is tempting to wait one more month, because 6 months after a stent is the rule most doctors remember. That rule is for stable disease, and his stent was placed for an infarction.\n\nReference · Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49.",
     "ref": "Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49",
     "images": [],
     "topic": 38,
@@ -174773,7 +174773,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Within two weeks.** Two weeks is the wait after a balloon angioplasty without a stent. From 3 months, time-sensitive surgery may be considered if delaying it poses greater risk than cardiac complications."
+          "body": ". Within two weeks.** In two weeks he would not have waited even half of the 12 months that a stent placed for an infarction needs. Fourteen days is the wait after a balloon without a stent. From 3 months an operation may be considered if waiting is the greater danger, but his shoulder can wait."
         }
       ],
       [
@@ -174823,7 +174823,7 @@
         ]
       },
       {
-        "text": "\nTrap: Operating within two weeks still requires interrupting clopidogrel, with a risk of stent thrombosis.\n\nReference · Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49."
+        "text": "\nTrap: It is tempting to wait one more month, because 6 months after a stent is the rule most doctors remember. That rule is for stable disease, and his stent was placed for an infarction.\n\nReference · Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49."
       }
     ],
     "content_changed": true
@@ -188858,7 +188858,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Two years after stenting, holding clopidogrel for 5 to 7 days reduces surgical bleeding risk. Continuing a single antiplatelet drug can also be reasonable if the bleeding risk is acceptable.**\n\n**A. יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** Elective surgery waits 6 months after an elective stent and 12 months after an acute coronary syndrome, and he is past both. Allow five days between the last clopidogrel dose and elective surgery if interruption is chosen. Continue aspirin if already prescribed unless bleeding could be catastrophic.\n**B. יש להפסיק טיפול ב- CLOPIDOGREL שבוע לפני הניתוח ולתת טיפול חלופי ב- ENOXAPARIN (קלקסן).** Enoxaparin bridging applies to selected patients taking warfarin and does not replace the antiplatelet effect of clopidogrel.\n**C. אין צורך להפסיק את הטיפול. מדובר בניתוח שניתן לבצע תחת נוגדי טסיות.** In noncardiac surgery, bleeding requiring another intervention was not significantly more frequent with antiplatelet treatment.\n**D. יש להפסיק CLOPIDOGREL רק אם הניתוח מבוצע בהרדמה ספינלית.** Coordinate this decision with the surgical and cardiac teams. Bleeding during a major operation matters under general anesthesia too.\n\nTrap: If clopidogrel is interrupted, agree on early postoperative resumption because a plan that ends with the last preoperative dose is incomplete.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Two years after stent placement, the decision depends on bleeding and thrombotic risk. If interruption is needed, clopidogrel is generally stopped five days before surgery. Continuation requires an acceptable bleeding risk.\n\nReference · Hazzard 8e, pp. 380, 388. Harrison 22e, pp. 944, 3907–3908. Columbo et al., Ann Surg 2018.",
+    "explanation": "**Two years after stenting, holding clopidogrel for 5 to 7 days reduces surgical bleeding risk. Continuing a single antiplatelet drug can also be reasonable if the bleeding risk is acceptable.**\n\n**A. יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** He is past the wait of 12 months after an acute coronary syndrome. Platelets recover 5 to 7 days after the last dose. Aspirin, if he takes it, goes on unless a bleed would be catastrophic, and clopidogrel starts again soon.\n**B. יש להפסיק טיפול ב- CLOPIDOGREL שבוע לפני הניתוח ולתת טיפול חלופי ב- ENOXAPARIN (קלקסן).** Enoxaparin bridging applies to selected patients taking warfarin and does not replace the antiplatelet effect of clopidogrel.\n**C. אין צורך להפסיק את הטיפול. מדובר בניתוח שניתן לבצע תחת נוגדי טסיות.** Clopidogrel alone may go on when the surgeon accepts the bleeding risk, but then the anesthesia cannot be spinal. In noncardiac surgery such drugs did not significantly raise bleeding that needs another intervention, though more patients may need a transfusion.\n**D. יש להפסיק CLOPIDOGREL רק אם הניתוח מבוצע בהרדמה ספינלית.** Before a spinal needle clopidogrel does have to stop, 5 to 7 days ahead. But a knee replacement under general anesthesia bleeds as well, so the needle is not the only reason to stop.\n\nTrap: It is tempting to cover the gap with enoxaparin, as in a patient on warfarin. But enoxaparin does not replace clopidogrel's effect on the platelets, so it does not protect his stent.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Two years after the stent both plans can be defended: stop clopidogrel 5 to 7 days before surgery, or go on with it when the bleeding risk is acceptable.\n\nReference · Hazzard 8e, p. 380. Harrison 22e, pp. 944, 3907–3908. Columbo et al., Ann Surg 2018. American Heart Association and American College of Cardiology perioperative guideline 2026, PDF p. 50. American Society of Regional Anesthesia and Pain Medicine antithrombotic guideline, fifth edition, 2026, PDF p. 16.",
     "ref": "GRS — Preoperative Care",
     "images": [],
     "topic": 38,
@@ -188876,7 +188876,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** Elective surgery waits 6 months after an elective stent and 12 months after an acute coronary syndrome, and he is past both. Allow five days between the last clopidogrel dose and elective surgery if interruption is chosen. Continue aspirin if already prescribed unless bleeding could be catastrophic."
+          "body": ". יש להפסיק טיפול ב CLOPIDOGREL 5-7 ימים לפני הניתוח למניעת דמם.** He is past the wait of 12 months after an acute coronary syndrome. Platelets recover 5 to 7 days after the last dose. Aspirin, if he takes it, goes on unless a bleed would be catastrophic, and clopidogrel starts again soon."
         }
       ],
       [
@@ -188890,14 +188890,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אין צורך להפסיק את הטיפול. מדובר בניתוח שניתן לבצע תחת נוגדי טסיות.** In noncardiac surgery, bleeding requiring another intervention was not significantly more frequent with antiplatelet treatment."
+          "body": ". אין צורך להפסיק את הטיפול. מדובר בניתוח שניתן לבצע תחת נוגדי טסיות.** Clopidogrel alone may go on when the surgeon accepts the bleeding risk, but then the anesthesia cannot be spinal. In noncardiac surgery such drugs did not significantly raise bleeding that needs another intervention, though more patients may need a transfusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". יש להפסיק CLOPIDOGREL רק אם הניתוח מבוצע בהרדמה ספינלית.** Coordinate this decision with the surgical and cardiac teams. Bleeding during a major operation matters under general anesthesia too."
+          "body": ". יש להפסיק CLOPIDOGREL רק אם הניתוח מבוצע בהרדמה ספינלית.** Before a spinal needle clopidogrel does have to stop, 5 to 7 days ahead. But a knee replacement under general anesthesia bleeds as well, so the needle is not the only reason to stop."
         }
       ]
     ],
@@ -188926,7 +188926,7 @@
         ]
       },
       {
-        "text": "\nTrap: If clopidogrel is interrupted, agree on early postoperative resumption because a plan that ends with the last preoperative dose is incomplete.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Two years after stent placement, the decision depends on bleeding and thrombotic risk. If interruption is needed, clopidogrel is generally stopped five days before surgery. Continuation requires an acceptable bleeding risk.\n\nReference · Hazzard 8e, pp. 380, 388. Harrison 22e, pp. 944, 3907–3908. Columbo et al., Ann Surg 2018."
+        "text": "\nTrap: It is tempting to cover the gap with enoxaparin, as in a patient on warfarin. But enoxaparin does not replace clopidogrel's effect on the platelets, so it does not protect his stent.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Two years after the stent both plans can be defended: stop clopidogrel 5 to 7 days before surgery, or go on with it when the bleeding risk is acceptable.\n\nReference · Hazzard 8e, p. 380. Harrison 22e, pp. 944, 3907–3908. Columbo et al., Ann Surg 2018. American Heart Association and American College of Cardiology perioperative guideline 2026, PDF p. 50. American Society of Regional Anesthesia and Pain Medicine antithrombotic guideline, fifth edition, 2026, PDF p. 16."
       }
     ]
   },
@@ -235833,7 +235833,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**A hiatal hernia can promote reflux. That makes regurgitation and aspiration more likely around surgery.**\n\n**A. כאב לאחר ניתוח.** Pain needs treatment, but the digestive risk for aspiration here is reflux associated with a hiatal hernia.\n**B. אטלקטזיס לאחר ניתוח.** Atelectasis is itself a pulmonary complication of surgery. It does not explain regurgitation of gastric contents.\n**C. ניתוח אורטופדי.** Pulmonary complications are particularly common after abdominal or thoracic surgery. Orthopedic surgery alone does not identify the specific reflux risk.\n**D. המצאות בקע סרעפתי.** A sliding hiatal hernia can promote reflux. Regurgitated gastric contents can then enter the airway.\n\nTrap: The risk starts before surgery, so look for an existing condition that makes reflux more likely, even if there is no postoperative pain.\n\nReference · Hazzard 8e, ch. 27, pp. 375–376, 379–380; Hazzard 8e, p. 1055; Harrison 22e, p. 2505.",
+    "explanation": "**A hiatal hernia can promote reflux. That makes regurgitation and aspiration more likely around surgery.**\n\n**A. כאב לאחר ניתוח.** Badly controlled pain limits walking and prolongs the stay. It does not bring stomach contents up into the throat, as reflux from a hiatal hernia does.\n**B. אטלקטזיס לאחר ניתוח.** Atelectasis is itself a pulmonary complication of surgery. It does not explain regurgitation of gastric contents.\n**C. ניתוח אורטופדי.** Lung complications come above all after operations on the abdomen or the chest. An orthopedic operation does not by itself bring stomach contents up. It would count if delirium followed it, because delirium makes aspiration more likely.\n**D. המצאות בקע סרעפתי.** A sliding hernia promotes reflux, and stomach contents can then enter the airway. With age the lower sphincter is also looser and the stomach empties more slowly, which adds to the risk.\n\nTrap: It is tempting to look for something that happens after the operation, such as pain or atelectasis. Of these choices only the hiatal hernia promotes reflux, and it was there before.\n\nReference · Hazzard 8e, ch. 27, pp. 374–376; Hazzard 8e, p. 1055; Harrison 22e, p. 2505.",
     "ref": "Hazzard 8e · p. 375-377",
     "images": [],
     "topic": 38,
@@ -235851,7 +235851,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". כאב לאחר ניתוח.** Pain needs treatment, but the digestive risk for aspiration here is reflux associated with a hiatal hernia."
+          "body": ". כאב לאחר ניתוח.** Badly controlled pain limits walking and prolongs the stay. It does not bring stomach contents up into the throat, as reflux from a hiatal hernia does."
         }
       ],
       [
@@ -235865,14 +235865,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ניתוח אורטופדי.** Pulmonary complications are particularly common after abdominal or thoracic surgery. Orthopedic surgery alone does not identify the specific reflux risk."
+          "body": ". ניתוח אורטופדי.** Lung complications come above all after operations on the abdomen or the chest. An orthopedic operation does not by itself bring stomach contents up. It would count if delirium followed it, because delirium makes aspiration more likely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". המצאות בקע סרעפתי.** A sliding hiatal hernia can promote reflux. Regurgitated gastric contents can then enter the airway."
+          "body": ". המצאות בקע סרעפתי.** A sliding hernia promotes reflux, and stomach contents can then enter the airway. With age the lower sphincter is also looser and the stomach empties more slowly, which adds to the risk."
         }
       ]
     ],
@@ -235901,7 +235901,7 @@
         ]
       },
       {
-        "text": "\nTrap: The risk starts before surgery, so look for an existing condition that makes reflux more likely, even if there is no postoperative pain.\n\nReference · Hazzard 8e, ch. 27, pp. 375–376, 379–380; Hazzard 8e, p. 1055; Harrison 22e, p. 2505."
+        "text": "\nTrap: It is tempting to look for something that happens after the operation, such as pain or atelectasis. Of these choices only the hiatal hernia promotes reflux, and it was there before.\n\nReference · Hazzard 8e, ch. 27, pp. 374–376; Hazzard 8e, p. 1055; Harrison 22e, p. 2505."
       }
     ]
   },
@@ -256219,7 +256219,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Sustained severe hypotension during surgery makes ischemic acute tubular necrosis the leading explanation.**\n\n**A. Contrast-associated acute kidney injury.** Creatinine typically rises within 24 to 48 hours, peaks in 3 to 5 days and recovers within a week.\n**B. Acute tubular necrosis from hypotension.** A systolic pressure of 70 for 40 minutes can severely compromise renal perfusion.\n**C. Antibiotic nephrotoxicity.** A prolonged nephrotoxic course would be more convincing than the single antibiotic dose described.\n**D. Preoperative volume depletion.** Dehydration can predispose to tubular injury, but the documented insult occurred during surgery.\n\nTrap: Before blaming contrast, check baseline kidney function because pre-existing kidney disease increases the risk.\n\nReference · Hazzard 8e, ch. 27, p. 376. Harrison 22e, Ch. 321, p. 2377.",
+    "explanation": "**Sustained severe hypotension during surgery makes ischemic acute tubular necrosis the leading explanation.**\n\n**A. Contrast-associated acute kidney injury.** Contrast injury is very rare when the kidneys work normally, and nothing in his story points to kidney disease. The rise usually begins only 24 to 48 hours after the contrast. It would fit a patient with chronic kidney disease, above all from diabetes.\n**B. Acute tubular necrosis from hypotension.** A systolic pressure of 70 for 40 minutes can severely compromise renal perfusion.\n**C. Antibiotic nephrotoxicity.** A prolonged nephrotoxic course would be more convincing than the single antibiotic dose described.\n**D. Preoperative volume depletion.** Dehydration can predispose to tubular injury, but the documented insult occurred during surgery.\n\nTrap: It is tempting to blame the contrast, because it is the known kidney poison in the story. But he spent 40 minutes at a systolic pressure of 70, and low pressure leads to tubular necrosis, the most common kidney damage after surgery.\n\nReference · Hazzard 8e, ch. 27, p. 376. Harrison 22e, Ch. 321, p. 2377.",
     "ref": "Hazzard 8e, ch. 27, p. 376. Harrison 22e, Ch. 321, p. 2377",
     "images": [],
     "topic": 38,
@@ -256244,7 +256244,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Contrast-associated acute kidney injury.** Creatinine typically rises within 24 to 48 hours, peaks in 3 to 5 days and recovers within a week."
+          "body": ". Contrast-associated acute kidney injury.** Contrast injury is very rare when the kidneys work normally, and nothing in his story points to kidney disease. The rise usually begins only 24 to 48 hours after the contrast. It would fit a patient with chronic kidney disease, above all from diabetes."
         }
       ],
       [
@@ -256294,7 +256294,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before blaming contrast, check baseline kidney function because pre-existing kidney disease increases the risk.\n\nReference · Hazzard 8e, ch. 27, p. 376. Harrison 22e, Ch. 321, p. 2377."
+        "text": "\nTrap: It is tempting to blame the contrast, because it is the known kidney poison in the story. But he spent 40 minutes at a systolic pressure of 70, and low pressure leads to tubular necrosis, the most common kidney damage after surgery.\n\nReference · Hazzard 8e, ch. 27, p. 376. Harrison 22e, Ch. 321, p. 2377."
       }
     ]
   },

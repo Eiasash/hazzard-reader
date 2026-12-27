@@ -23033,53 +23033,11 @@
       "firstSix": "To reduce the risk of bleeding",
       "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
     },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/0@26074979dd113f7ce0017626dd9a1904204a1336480b18d3b56595f0be6acbc9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3907",
-      "firstSix": "It is recommended that if possible",
-      "sha256": "16ad398686e47a7b06291d88d9f1e35f069b8b8e04879a6ea432e70e4d51490e"
-    },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/0@7948cba0d916dec1c56ac31b0d81a9c36272c0d072dddb2296694356427765aa": {
-      "source": "Harrison 22e",
-      "locator": "p. 3908",
-      "firstSix": "Elective noncardiac surgery should be delayed",
-      "sha256": "219e414c19fc91bfbbad0351a3232c223fb3c238d2b10652c684a3c440323af4"
-    },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/0@8924feb25d2eeb6206c942364784508ba53a0867f5a2ad086d5fd76e8dd7aa32": {
-      "source": "Harrison 22e",
-      "locator": "p. 3908",
-      "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
-      "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
-    },
     "question/mcq-0bc3f87851eec6c1dbe14f6a/option/1@ff06b691502bc9004015b01f4b24fb85e111bcc5a8309992252f732493b56944": {
       "source": "Hazzard 8e",
       "locator": "p. 380",
       "firstSix": "If this is not possible then",
       "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
-    },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/2@6d72a257c68fcd809be72b0c86b9e1b17aa76cc4f8a2ea718739c020adc11370": {
-      "source": "guidelines/PubMed-28463896-Columbo-2018-AnnSurg-antiplatelet-bleeding-noncardiac-surgery-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The RR of bleeding requiring reintervention",
-      "sha256": "52d9fe3d8720c9987824e5a8f62cba78c5c22d0d792e464cdca795d17ef5ffd1"
-    },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/3@3c73f0fa37aa23216f14d4499afcbbc5d680b88890e3943073540f4dc90e53e5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3908",
-      "firstSix": "Decisions sur rounding antiplatelet management in",
-      "sha256": "9d7d74cfeae851c7d9164cbe07187ce45cc7ecb428e1c111d027ba1a6630b19b"
-    },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/3@50aa14f1b5374b7058a08d3a5e9503c8012b12c7e7ab3b03f4f61be0fbf7f88a": {
-      "source": "Harrison 22e",
-      "locator": "p. 944",
-      "firstSix": "To reduce the risk of bleeding",
-      "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
-    },
-    "question/mcq-0bc3f87851eec6c1dbe14f6a/trap@56961bba719af1db29e7f0f77a020110abdb303f7748bed338f9a3f5a4a2f0de": {
-      "source": "Harrison 22e",
-      "locator": "p. 3908",
-      "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
-      "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
     },
     "question/mcq-0bd942603a4753f851e6aede/opening@1d8cf02b3ede9174747d6423113da4be01f706b1177ed9348c961e1a3ba62734": {
       "source": "Hazzard 8e",
@@ -50498,18 +50456,6 @@
       "firstSix": "In patients with DES-PCI placed for",
       "sha256": "f47ac35d307fc34524201bae3d11a34e6178d07dd3dd3b796636ee67c33c0771"
     },
-    "question/mcq-257caaf8b07a067d1ffb5495/option/0@4a945d05495b5629dada8e89acc9ec321ac111a8afc692dc61619fbefd6ad549": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 49",
-      "firstSix": "In patients with recent coronary artery",
-      "sha256": "879d8d1d461007db1d2f63ea2a1636f8e5e5211de5b87f43e9228279b5f68207"
-    },
-    "question/mcq-257caaf8b07a067d1ffb5495/option/0@d0628da7120373ae7df7cc59ba81b225eb6c03e8d40afd88c4226b19eb259c78": {
-      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
-      "locator": "PDF p. 74",
-      "firstSix": "In patients with DES-PCI who require",
-      "sha256": "84693a9d243fc1c496cdbb234c3bed20ab4e7c796c29fe56b1582988e0ef4882"
-    },
     "question/mcq-257caaf8b07a067d1ffb5495/option/1@658e52ff1174ffec7ee75eb37b046f1a46bf66dccc6ae8f57396911fb7abd479": {
       "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
       "locator": "PDF p. 73",
@@ -50527,12 +50473,6 @@
       "locator": "PDF p. 73",
       "firstSix": "In patients with DES-PCI placed for",
       "sha256": "f47ac35d307fc34524201bae3d11a34e6178d07dd3dd3b796636ee67c33c0771"
-    },
-    "question/mcq-257caaf8b07a067d1ffb5495/trap@73662b2327dab701e2f0aa29280528dec410bd396a74615f45c9ef5884058ed6": {
-      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
-      "locator": "PDF p. 74",
-      "firstSix": "In patients with a recent 30",
-      "sha256": "c360b9e3454968c929b59a41d76fd4fe239657badf0ce8afdf075ad0b03029f8"
     },
     "question/mcq-2588538c8d24af7c28da4eb2/opening@474c18d6bd1c716f46cc68ac30008a77877804e1deb7674abf845c695a43dbd1": {
       "source": "guidelines/PMC9639433-CDC-2022-opioid-prescribing-guideline-MMWR-fulltext.xml",
@@ -147489,12 +147429,6 @@
       "firstSix": "Older adults are more susceptible to",
       "sha256": "d1178b19dd8be56417537c971d4f4680a1d2a1d1a4d4f65e104b888468862749"
     },
-    "question/mcq-7bc64cabbc6021884c23286e/option/0@7ceef16dab1f867fe4906f413792bcf4405f030a4bf94e3edd5d521943fd4b97": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "The most com mon clinical course",
-      "sha256": "b082699c74b80ebf321387265d20a8a8b5a7b87fb027302bfce2c265e6ab092b"
-    },
     "question/mcq-7bc64cabbc6021884c23286e/option/1@5997373208b146e2edcdb10e8da92817008313ea211345691d0cfb2ee0a3bdec": {
       "source": "Hazzard 8e",
       "locator": "p. 376",
@@ -147512,12 +147446,6 @@
       "locator": "p. 376",
       "firstSix": "Older adults are more susceptible to",
       "sha256": "d1178b19dd8be56417537c971d4f4680a1d2a1d1a4d4f65e104b888468862749"
-    },
-    "question/mcq-7bc64cabbc6021884c23286e/trap@b0291db7a9a7c57cb04522ae3e9f951f7acafeb2969aead6ba613c2309871749": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "The occurrence of CI-AK1 is negligible",
-      "sha256": "bb875352390c5aa5062ea2117ac34783cab7f6efe5d068253063b1679262d7ef"
     },
     "question/mcq-7bd5c333fb742a1192c41f33/opening@6750906181bc342e74ac3f0b3eed6674ae30b3583f4f459d604f31077051e658": {
       "source": "Hazzard 8e",
@@ -227873,18 +227801,6 @@
       "firstSix": "Delirium often compromises postoperative care and",
       "sha256": "084ad9febadb7b4c964d7dd2b7f8d458ad959cdcdd3fccef5aa8c8c8905ab8c4"
     },
-    "question/mcq-c69b8e39936a3e480b518b24/trap@0f5b03dd34be674d36194a4eb36cc36bb5f730b6acfb0c63aaa3e861999a4b53": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Changes noted with prolonged immobility include",
-      "sha256": "dd0fa1ded028b6071c9b046aa3e4b63f1ec7df25ede8b4c4716883878ab446e7"
-    },
-    "question/mcq-c69b8e39936a3e480b518b24/trap@36ecae9492d09f79801dbb76be899fc8483ae18a94f1512f65d7f1ddde16e1d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Changes noted with prolonged immobility include",
-      "sha256": "dd0fa1ded028b6071c9b046aa3e4b63f1ec7df25ede8b4c4716883878ab446e7"
-    },
     "question/mcq-c69df75f45927d1cec24bcda/opening@7755d561cacc4e4cd2709243bfb98999c6d971037385e82e720e927ada4285ac": {
       "source": "Harrison 22e",
       "locator": "p. 450",
@@ -273339,12 +273255,6 @@
       "firstSix": "The main significance of sliding hernias",
       "sha256": "a8c2078a282b4e6a64a66a892a9eec1926a1050fe9461395f3f0a5adaec1ea74"
     },
-    "question/mcq-f065ded45c3214b7bc02b061/option/0@5a5823a7d3b0c3005cd9c6ab04e9513ae169aebc7f53876eacf702a97f7d33b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 376",
-      "firstSix": "Advancing age is also associated with",
-      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
-    },
     "question/mcq-f065ded45c3214b7bc02b061/option/1@a344792450fcd5bccf50b5df15b094b787f1cf8f145fa42158792bc9504b33d1": {
       "source": "Hazzard 8e",
       "locator": "p. 376",
@@ -273356,36 +273266,6 @@
       "locator": "p. 375",
       "firstSix": "An estimated 14 of older patients",
       "sha256": "f5a17aa07a8dd997dc330bcf863db118bb4394d065f50ffab0cbe1532685ee6b"
-    },
-    "question/mcq-f065ded45c3214b7bc02b061/option/2@1c62ba14d3db47c8cff8cbc874f4b86c33ad69a915f2225b6f9194771a8ce232": {
-      "source": "Hazzard 8e",
-      "locator": "p. 376",
-      "firstSix": "Advancing age is also associated with",
-      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
-    },
-    "question/mcq-f065ded45c3214b7bc02b061/option/2@6694e320bde55622155f199151ab1d188e96efdb5669c991463db97a8ee41da5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 375",
-      "firstSix": "An estimated 14 of older patients",
-      "sha256": "f5a17aa07a8dd997dc330bcf863db118bb4394d065f50ffab0cbe1532685ee6b"
-    },
-    "question/mcq-f065ded45c3214b7bc02b061/option/3@13fc9acfa0eca98fdcd235d6396aecf34f889be5e516ab6a650b42d4e2c1a96e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 376",
-      "firstSix": "Advancing age is also associated with",
-      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
-    },
-    "question/mcq-f065ded45c3214b7bc02b061/option/3@8ca4b673cdcbd9243ec8202822dba983a84a3895235a47c4a975d177c3397133": {
-      "source": "Harrison 22e",
-      "locator": "p. 2505",
-      "firstSix": "The main significance of sliding hernias",
-      "sha256": "a8c2078a282b4e6a64a66a892a9eec1926a1050fe9461395f3f0a5adaec1ea74"
-    },
-    "question/mcq-f065ded45c3214b7bc02b061/trap@852ac59577868e5265d62ef5b1b33d4d89b494a54df36c34b864403ddb2e3f99": {
-      "source": "Hazzard 8e",
-      "locator": "p. 376",
-      "firstSix": "Advancing age is also associated with",
-      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
     },
     "question/mcq-f0667686cfb0ca76d89a2b4b/option/1@313b72e77fbc78e9e82d07782f4ac5f12c60587de22a8dc9078a3874cdd5801e": {
       "source": "Hazzard 8e",
@@ -311973,24 +311853,6 @@
       "firstSix": "Ideally they should not be recommended",
       "sha256": "85db8b571cc9b1b448a015d2d3824285c1eea6e1d908b53bf59e7f0f720ea76d"
     },
-    "study/27s/row/280a3ff84f97b43949fa@30761c2735329d5976ac39167c44553dd847f43368b4630a34d96e429f017e67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "If this is not possible then",
-      "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
-    },
-    "study/27s/row/280a3ff84f97b43949fa@7b4897331f1e9c89f2c5fd7b161ab88881300039f9772fa09810d26fa9f920f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
-    },
-    "study/27s/row/280a3ff84f97b43949fa@c83b2fd94254c06d0018ca21542e82e9c969f30ba424aa007538c106677814a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
-    },
     "study/27s/row/2b65d27f2579169af9a2@2b65d27f2579169af9a2ec3a7b148895b0ad6c7fd1652b0cb70c130474c6de0a": {
       "source": "Hazzard 8e",
       "locator": "p. 375",
@@ -312149,24 +312011,6 @@
         }
       ]
     },
-    "study/27s/row/7086b7285285ae1cb7d5@4b814262fe9b51b0a0566d2bdea30109de48aff2924dbba06d9a6f3d75af3599": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Catheter use should be short with",
-      "sha256": "046cdaac257d3ca069ea58ebe7f7c64b0fc6e02630cc8bbbaf8bd70aff7e5393"
-    },
-    "study/27s/row/7086b7285285ae1cb7d5@4c931f1229d6d6047e693f2035a91673f58bde78af8467dbdcb788a7e27000ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "The use of a urinary catheter",
-      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f"
-    },
-    "study/27s/row/7086b7285285ae1cb7d5@f1a6da1a32c68be02fe52d9609894053be7295de7f0add8b4ef15ea88272869c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "If there is a concern for",
-      "sha256": "3b0e2a5074f16cda37d90e388c20acaec30025cf721adf2b7286fa2321a38fe1"
-    },
     "study/27s/row/7146c06087e173ffe41a@7146c06087e173ffe41a0cbcd67133a001acc8bb359eb15de41fdccc98251b18": {
       "source": "Hazzard 8e",
       "locator": "p. 376",
@@ -312204,12 +312048,6 @@
       "locator": "p. 376",
       "firstSix": "Impaired glucose regulation and risk for",
       "sha256": "ba4b047dcb89955a0584cdf26721c73debe31dc58f85b396b0aaa46d392cae2a"
-    },
-    "study/27s/row/7e0c0163f75ba1d7f463@50411cf01c925b0801a3bb163734721bd9f36e0297bf1b725c28e9dae625e934": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "For patients on chronic warfarin with",
-      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714"
     },
     "study/27s/row/84f94f26c021f0dc3af4@c7731dd280eed3112e410ec8cb4b33c52e30c10a6c58784684a337cca51b0988": {
       "source": "Hazzard 8e",
@@ -312266,18 +312104,6 @@
       "locator": "p. 380",
       "firstSix": "If the INR is excessive a",
       "sha256": "460c32226dd17282f5ba3930b02301fc5fb7d85dbe0452e0de80c16acec21b45"
-    },
-    "study/27s/row/8bf417524e82216c51f1@d2954ca39424bc466c88d8eb2ff6abc50974b0a1576f1a94d344914d842eb9e2": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 49",
-      "firstSix": "In patients with DES-PCI who require",
-      "sha256": "78c63894fdae743fde46bd3c9c47054dad73a1a464e17115d9c1592fd305279d"
-    },
-    "study/27s/row/8bf417524e82216c51f1@ed1c4ac0a386c0b99a3e1fc259b6099845dfa73cc472e1d7bb996a269a013ca6": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 49",
-      "firstSix": "In patients with DES-PCI placed for",
-      "sha256": "5b6f6829266fd67532212fe81de7e1000fd28696bd5856506cc817f7bd5c4762"
     },
     "study/27s/row/8cb2c8a45ff1ba9d0660@8cb2c8a45ff1ba9d0660c2202a91a5d0bef0d21ec3d10914067c75f4a2908056": {
       "source": "Hazzard 8e",
@@ -312348,12 +312174,6 @@
       "locator": "PDF p. 25",
       "firstSix": "In patients with ACS being considered",
       "sha256": "62f099de1b3aba7d10806ac7072f69390e566ac889d381591a7bd5b84ccf45b7"
-    },
-    "study/27s/row/a25e1e1812d55860f144@a25e1e1812d55860f144e095da998893aaca042851820b8c869dc46eb7bf7b84": {
-      "source": "Hazzard 8e",
-      "locator": "p. 378",
-      "firstSix": "Dentures made available",
-      "sha256": "1ba647f011ae6cb823efeaa3e465c41fb8910823b8ab0cba9d0b21eaf4347176"
     },
     "study/27s/row/a5101b6fd771928386a0@a5101b6fd771928386a0ed570161d8585347eef4b5d2696b2802735daa72059e": {
       "source": "Hazzard 8e",
@@ -312633,18 +312453,6 @@
         }
       ]
     },
-    "study/27s/row/f7731189b591234dbcd6@acc620aa47795b6c078a85926bdccaeb56d592356073b890ebbcee6012e360ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "These medications can be discontinued 1",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
-    },
-    "study/27s/row/f7731189b591234dbcd6@b841380e7aea2431be9b0b1dba9891a7a41daa038a9b2edf04261bb2a4515dcf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "These medications can be discontinued 1",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
-    },
     "study/27s/row/faea8faadc4c513939e9@faea8faadc4c513939e973ba3c0e8886683ce6690dc671bd4553ecd11327a2e1": {
       "source": "Hazzard 8e",
       "locator": "p. 375",
@@ -312682,12 +312490,6 @@
       "locator": "p. 2974",
       "firstSix": "In most patients the condition improves",
       "sha256": "bd2cce3ecbb480300deec5a176d460c6d6fe76ab7fb18b643113398c3e68d4d3"
-    },
-    "study/27s/sentence/06d9f6937a4339472a68@06d9f6937a4339472a682e4681272805b91d88ec9caac0ad0fa7b59fb75f79b3": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "Patients at high risk for thrombosis",
-      "sha256": "e3e8bdc6327ee77db19b090d268eebf832cb4b8b989e6896ac8c280f2a17b2e5"
     },
     "study/27s/sentence/07671f63a1546f0a26db@07671f63a1546f0a26db28bef813865b54b06d7e8ebdc2e6da49c487bf723d82": {
       "source": "Hazzard 8e",
@@ -313617,12 +313419,6 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/27s/sentence/bd1b6b98c875b79dc5eb@bd1b6b98c875b79dc5eb767cd7bb4fd4a3eb3c41cdbb7520f01aabdf6c1828f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
-    },
     "study/27s/sentence/beb92b5a96a28a4a1edd@beb92b5a96a28a4a1edd16b2993696dba725d9ce4bd547fcb5448d13c6921728": {
       "source": "Harrison 22e",
       "locator": "p. 3905",
@@ -313750,12 +313546,6 @@
           "sha256": "e9a624404d8238728ada5f0c1e80e706a738dd3be3a321bcc6b221e882cfa4c8"
         }
       ]
-    },
-    "study/27s/sentence/d2bfea3ee882ad283789@d2bfea3ee882ad2837895c0d94834ac75682fd555c2872b8f50ceb25b63bd4ab": {
-      "source": "guidelines/PubMed-35964704-Douketis-2022-CHEST-perioperative-antithrombotic-guideline-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "A multidisciplinary panel generated 44 guideline",
-      "sha256": "371af6a1c3ff88d1ba566809e7a43a68913379fdc8cd3c1baa40448be3e9f786"
     },
     "study/27s/sentence/d6cbcdd603e64af79c7d@d6cbcdd603e64af79c7d70322124d1d0311d2c579ce19a9165181baf6bc4b502": {
       "source": "Hazzard 8e",
@@ -313936,26 +313726,6 @@
       "locator": "p. 376",
       "firstSix": "Advancing age is also associated with",
       "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
-    },
-    "study/27s/sentence/f2cb1989793f6f9cc1af@f2cb1989793f6f9cc1afdfbf561bff67609a1f57bea19f3f441cd031f1b93e11": {
-      "source": "Harrison 22e",
-      "locator": "p. 3905",
-      "firstSix": "The RCRI relies on the presence",
-      "sha256": "f1e1d50062930ee857cca89ab3c70ba69449308da3817ae19c8135c48bdf61ed"
-    },
-    "study/27s/sentence/f4468e397569692d715d@f4468e397569692d715de9f127fde4a1df2eeadb6487d638ca61d3849ab491df": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "Patients at high risk for thrombosis",
-      "sha256": "e3e8bdc6327ee77db19b090d268eebf832cb4b8b989e6896ac8c280f2a17b2e5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 380",
-          "firstSix": "If this is not possible then",
-          "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
-        }
-      ]
     },
     "study/27s/sentence/f454c93b57bb6259f4c3@f454c93b57bb6259f4c3718cc755e82c71a5890c4ca997399a2a5677c4867a62": {
       "source": "subspecialty/2026_paper.pdf",
@@ -590238,6 +590008,580 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/27s/sentence/12d790f2638a57010a98@12d790f2638a57010a9815a5298e2e87321f3eebd47d775b5db55c1b1796f283": {
+      "source": "guidelines/ADA-2027-S16-hospital.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "A 16.4b Insulin and/or other glucoselowering",
+      "sha256": "10878b769a086ce2cf53a1fe768893bd13c99950c121ad75cfea10896b5f491a",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S16-hospital.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "A 16.10 For most individuals sole",
+          "sha256": "690f17e8c72586a0b9a9c6b353622517a2f677ebcb6fb2b14d4c897af69e6016"
+        }
+      ]
+    },
+    "study/27s/row/f79ccda46ddf98522a78@f79ccda46ddf98522a7892c963f11c3884578cd5ae8ca21ebcf856cc54282639": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with DES-PCI placed for",
+      "sha256": "5b6f6829266fd67532212fe81de7e1000fd28696bd5856506cc817f7bd5c4762"
+    },
+    "study/27s/sentence/00dacfaeea04d269d479@00dacfaeea04d269d4797180522476b8183073ad282ace71a0f47d829c6ad16d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If this is not possible then",
+      "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
+    },
+    "study/27s/sentence/15183067001adc269206@15183067001adc269206a8c946f5d0dbd4aef1d6c848ea632f4d372856a59034": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "However patients with mechanical mitral or",
+      "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 54",
+          "firstSix": "Major risk factors for stroke include",
+          "sha256": "856795b3018e80ae0ef13ebd7cf491ec09b3a296f86b8ae5eda0e767a7d31325"
+        }
+      ]
+    },
+    "study/27s/sentence/79ac9d3fef12664221cd@79ac9d3fef12664221cd43ba4117758e374ab811de281a936666a6736b3186e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "Patients with mechanical aortic valves without",
+      "sha256": "735d7d4636c17652dd1f9f6a79d1f64ed70dab9c671f329de3787858c90dd59b"
+    },
+    "study/27s/sentence/7b93f5d741fbc3ce0b6c@7b93f5d741fbc3ce0b6cad774ddf304fc0bf35630892b1bb300caca0c6c582f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "However patients with mechanical mitral or",
+      "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/3@cfdd970d71c1c1958b7eea55f1786b0ba4c28da825f4d6f09106d66b14f67f69": {
+      "source": "Harrison 22e",
+      "locator": "p. 2505",
+      "firstSix": "The main significance of sliding hernias",
+      "sha256": "a8c2078a282b4e6a64a66a892a9eec1926a1050fe9461395f3f0a5adaec1ea74",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 376",
+          "firstSix": "Advancing age is also associated with",
+          "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
+        }
+      ]
+    },
+    "study/27s/sentence/9a48c6c6fed44c140333@9a48c6c6fed44c1403335decdb47b3c891ef62df8c53f39bfafb74edf5a18d90": {
+      "source": "guidelines/PMC10805424-Ratner-2024-alcohol-withdrawal-liver-disease-fulltext.xml",
+      "locator": "section: Treatment setting",
+      "firstSix": "Patients who are significantly symptomatic or",
+      "sha256": "272d11ac4364c2c6e3ac396b4c01f4b52b9cbf896970d03d5aee6f7b51e96a64"
+    },
+    "study/27s/sentence/1304fe1bb8e445164a45@1304fe1bb8e445164a452be110f4219be006050b68bee11a76abe67e01285a5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3907",
+      "firstSix": "TABLE 492-2 Clinical Markers Included in",
+      "sha256": "1bb8ac03e5b47513d2a0fa7419ad4ebf6e0626fa7c0f2b756e829d0075f7ea24"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/2@91e87560313465770d3f31ae02aa8036f219d35a17024f015af49b9dbc6753fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Advancing age is also associated with",
+      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/0@69c99f4922506f7efee649521f9c2cf08dd5ae826ddfa4c9f74108bbccb7ac2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3908",
+      "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
+      "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
+    },
+    "study/27s/sentence/a31fdf4f44caad447554@a31fdf4f44caad447554908a51d8093b8f254b80aabe2d9d18c9f000a4e9e806": {
+      "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "In patients with AF on warfarin",
+      "sha256": "89fc89ce5b099e092e2456a3db036b70bdec8be6d853a36d50140db53da54055",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 54",
+          "firstSix": "TABLE 14 Thromboembolic Risk for Common",
+          "sha256": "d1b059cfe5216cf8537ef2f14bbbc606a846e853cfa44b2563c674eb1be1a0c1"
+        }
+      ]
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/0@a1bd976049a201b6da279d620c8b4e25826163bf293561f759f7e7fd76419d2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "Poorly controlled acute postoperative pain is",
+      "sha256": "a8e695427aa807ee2572c68daefcafc6a7fe1f427f3c5b262156f37c10556d82"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/3@694e710a9ebc98cee2219e0c708874a49c91ea470a85768f3aa8be74b90af890": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "MANAGEMENT OF NEURAXIAL BLOCK OR DEEP",
+      "sha256": "1ba3e681ade604e603e551de08695e29a144938cfea83cbbe9fef2d4016bce4b"
+    },
+    "study/27s/row/4ab3212fbbedf46e418d@b841380e7aea2431be9b0b1dba9891a7a41daa038a9b2edf04261bb2a4515dcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "These medications can be discontinued 1",
+      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
+    },
+    "study/27s/sentence/924a19edae08df299657@924a19edae08df299657f61c0fe7b712bee2431ba98f015ecab81bff82d4111b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/27s/sentence/a9ccab18c8390ddf0da7@a9ccab18c8390ddf0da7fbae1fe3168cedc9c6779c56d11f98d13d648775a7c0": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "In patients with CVD and high",
+      "sha256": "680840b7e56349c6a5c7b2028b817dbab78b0b72c929e5390ce340c228bf1348",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1162",
+          "firstSix": "However patients with mechanical mitral or",
+          "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d"
+        }
+      ]
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/3@dfe08d9afc29cf359d8cec8d18a5c9d1b53738769b70efcfc62eeb8b27d66a8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 944",
+      "firstSix": "To reduce the risk of bleeding",
+      "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/trap@44948cbf97cfb1b30746c65ef0577a29964d18edbdc8308421fb0d304eadfe78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If this is not possible then",
+      "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3908",
+          "firstSix": "If P2Y inhibitor therapy clopidogrel prasugrel",
+          "sha256": "81915a907d679544c16c915a0812bdcce049c53374d1c74830ecb35ddc30a43d"
+        }
+      ]
+    },
+    "question/mcq-7bc64cabbc6021884c23286e/trap@a07f43cfdeeae4e30025d1e47331cee225f5b92e01faf74fecbc3f38e70517b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Older adults are more susceptible to",
+      "sha256": "d1178b19dd8be56417537c971d4f4680a1d2a1d1a4d4f65e104b888468862749"
+    },
+    "question/mcq-c69b8e39936a3e480b518b24/trap@9e765b254f3adf6962096dcb892e9fa8a8c2f95adbe022f72f3a4e128a00625d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The greatest period of risk for",
+      "sha256": "837cdbcf1ec0b18c0852a8318610bb7a30b1fad7968964998f4a7783315fb494"
+    },
+    "study/27s/row/be87ff174e10e231dfad@4b814262fe9b51b0a0566d2bdea30109de48aff2924dbba06d9a6f3d75af3599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Catheter use should be short with",
+      "sha256": "046cdaac257d3ca069ea58ebe7f7c64b0fc6e02630cc8bbbaf8bd70aff7e5393"
+    },
+    "study/27s/sentence/97ea45e668c66f5748cb@97ea45e668c66f5748cb383b0a27c043ad0da405607c3619cf3d1a32dc7ca91b": {
+      "source": "guidelines/ADA-2027-S16-hospital.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "An outpatient follow-up visit with a",
+      "sha256": "1047cad929ff0ac2db6a01ae04f1a249f9946b6f33ecff123b48dda16ea561ba"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/2@927e42b9896a7c56c29ddbff8dacee35be0db81dd2cedb04aac7e0357e6c5b9a": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "In patients with CAD but without",
+      "sha256": "c43f5233d87830d28b15257795564f1ce99a2dfd288868bde9ee47e2e0d668fc",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "MANAGEMENT OF NEURAXIAL BLOCK OR DEEP",
+          "sha256": "1ba3e681ade604e603e551de08695e29a144938cfea83cbbe9fef2d4016bce4b"
+        }
+      ]
+    },
+    "study/27s/row/b58bcd23a228ca9fa5d8@7b4897331f1e9c89f2c5fd7b161ab88881300039f9772fa09810d26fa9f920f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "question/mcq-7bc64cabbc6021884c23286e/option/0@558ca956ab5dce4ae12013fb43595cb227f8f63796e71a2945090a05bdf75dad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "The occurrence of CI-AK1 is negligible",
+      "sha256": "bb875352390c5aa5062ea2117ac34783cab7f6efe5d068253063b1679262d7ef"
+    },
+    "study/27s/row/52f5818a5093554d71a8@f622faaef80c742d69473f3aa3a8e33d7c1fce6e0d2e5f52166948bd1d1dd3d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 378",
+      "firstSix": "Dentures made available",
+      "sha256": "1ba647f011ae6cb823efeaa3e465c41fb8910823b8ab0cba9d0b21eaf4347176"
+    },
+    "question/mcq-257caaf8b07a067d1ffb5495/option/0@595111f0da4a02d22d3b94324b263fa6c482682d14e2ec2a056a9858c8e33356": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with recent coronary artery",
+      "sha256": "879d8d1d461007db1d2f63ea2a1636f8e5e5211de5b87f43e9228279b5f68207"
+    },
+    "question/mcq-257caaf8b07a067d1ffb5495/option/0@ff0bda3e297576377c89521bc7392e16d7a73dd207a027e037dff5b6d0094b66": {
+      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In patients with DES-PCI who require",
+      "sha256": "84693a9d243fc1c496cdbb234c3bed20ab4e7c796c29fe56b1582988e0ef4882"
+    },
+    "study/27s/sentence/efaecd701425c278381e@efaecd701425c278381e9c7ba55b8e15475f683035293303886c7de0eae90ab1": {
+      "source": "guidelines/NICE-CG100-alcohol-use-physical-complications-recommendations.html",
+      "locator": "section: 1.1.1.1",
+      "firstSix": "For people in acute alcohol withdrawal",
+      "sha256": "a7f3eaa9e383b772c78232092ad028bbaa0b0741e09328de8cadf4fcbcd1955a",
+      "also": [
+        {
+          "source": "guidelines/PMC10805424-Ratner-2024-alcohol-withdrawal-liver-disease-fulltext.xml",
+          "locator": "section: Treatment setting",
+          "firstSix": "Patients who are significantly symptomatic or",
+          "sha256": "272d11ac4364c2c6e3ac396b4c01f4b52b9cbf896970d03d5aee6f7b51e96a64"
+        }
+      ]
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/0@d14d474b17d06b88b9dd772c1979467212d2faeb92aed008cf3780fb94d6c956": {
+      "source": "Harrison 22e",
+      "locator": "p. 3907",
+      "firstSix": "It is recommended that if possible",
+      "sha256": "16ad398686e47a7b06291d88d9f1e35f069b8b8e04879a6ea432e70e4d51490e"
+    },
+    "study/27s/row/b58bcd23a228ca9fa5d8@b628ff107b022148c103e466769476c14a7da212eb984d545b3f23d6f4100db6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "However patients with mechanical mitral or",
+      "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "If this is not possible then",
+          "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
+        }
+      ]
+    },
+    "study/27s/row/52f5818a5093554d71a8@fdd2332aec67b48b2235565f40dafb088a5831ad5b48ec0d9cf8fc3d489b89f0": {
+      "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Recommendation 10 If energy and substrate",
+      "sha256": "810e2645a93b209b694db550839447e954ee51b8ee9f4e33ba5423d9aace83f4"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/2@9611b5248632159824a12c63b751d439f72836b8c727caf5b73c4067ef017bd2": {
+      "source": "guidelines/PubMed-28463896-Columbo-2018-AnnSurg-antiplatelet-bleeding-noncardiac-surgery-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The RR of bleeding requiring reintervention",
+      "sha256": "52d9fe3d8720c9987824e5a8f62cba78c5c22d0d792e464cdca795d17ef5ffd1",
+      "also": [
+        {
+          "source": "guidelines/PubMed-28463896-Columbo-2018-AnnSurg-antiplatelet-bleeding-noncardiac-surgery-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "In a meta-analysis of 30 000",
+          "sha256": "779365354d1bb5ee04235a453e8d9c58452a515b80c0fae13d4647928e4484cb"
+        }
+      ]
+    },
+    "study/27s/row/be87ff174e10e231dfad@90526679b16e7d1d5b7c41bd25cdc812cd51c973bc5601793daa387b01f43521": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If there is a concern for",
+      "sha256": "3b0e2a5074f16cda37d90e388c20acaec30025cf721adf2b7286fa2321a38fe1"
+    },
+    "question/mcq-257caaf8b07a067d1ffb5495/option/0@9b5baa79a0320d574f445e86f87ac2b471bc1b504aafaca33f41d10b34d366fc": {
+      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "In patients with DES-PCI placed for",
+      "sha256": "f47ac35d307fc34524201bae3d11a34e6178d07dd3dd3b796636ee67c33c0771"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/0@e5b899892721baf55ce1033b54aa4954518dbb32511a0717809783edb29aacb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Advancing age is also associated with",
+      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
+    },
+    "question/mcq-7bc64cabbc6021884c23286e/trap@2eea4824776a5115811ab5f58d6c118bf55f59f882050d1b9a2e2ffed007ff15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Certain medications and use of contrast",
+      "sha256": "e7e64347f9b453eb34aa13b86a5f9d4dcef2a54ecd2f26c4d5b3bd46167bcbf6"
+    },
+    "question/mcq-c69b8e39936a3e480b518b24/trap@faeb798f8718d804f9dd5d646da65ab4d584334190cfa7d90985fb4e8ce57527": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "The greatest period of risk for",
+      "sha256": "837cdbcf1ec0b18c0852a8318610bb7a30b1fad7968964998f4a7783315fb494"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/trap@3ad1c28adec013440b4c71e616ed439d3bf0c66de97673468d33768533bac056": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If this is not possible then",
+      "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/trap@d19831b837f340209e5e2b478d6e36f95b51dcce794cd209333c133a45464ad1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "An estimated 14 of older patients",
+      "sha256": "f5a17aa07a8dd997dc330bcf863db118bb4394d065f50ffab0cbe1532685ee6b"
+    },
+    "question/mcq-257caaf8b07a067d1ffb5495/trap@a13fd6def24ac0d6671e08e48d45a57711e0f7baf1d144b82437002f650872aa": {
+      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "In patients with DES-PCI placed for",
+      "sha256": "36055fc6127e606f35ae6f3e82694105f9b7c4c934cba0516d108b77f92baede"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/2@f74ebd7a5a3a913355f0265cc39b538084e2191027a60ad1a4408cb1294b22c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Nevertheless delirium is the most common",
+      "sha256": "29e8141cfb2b512daada5082b672bb82e56813f478d5aa0e2e4cd3721a211a7c"
+    },
+    "question/mcq-7bc64cabbc6021884c23286e/option/0@ecf8801fc8c91d111537ba32dc8e19cac7bf7f33f24866e31e737b5969eb1afb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "The occurrence of CI-AK1 is negligible",
+      "sha256": "bb875352390c5aa5062ea2117ac34783cab7f6efe5d068253063b1679262d7ef"
+    },
+    "study/27s/sentence/907fec37521a0e32f16e@907fec37521a0e32f16e15af6d7f5949624d7519af90211dd632a0717808a317": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/27s/row/be87ff174e10e231dfad@e8b12726b41db73bf6f99f5bf00a61018ec26f34ed5deafb810f92bc4f237e33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "The use of a urinary catheter",
+      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/2@bb8e3fd8f0811a12d6aa696bc6d4783b366b1ec1b342bcfd45e0cba799f81708": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "An estimated 14 of older patients",
+      "sha256": "f5a17aa07a8dd997dc330bcf863db118bb4394d065f50ffab0cbe1532685ee6b"
+    },
+    "study/27s/sentence/1a1bb707dbce8b72d4cc@1a1bb707dbce8b72d4cc254c6e54b5f05aa10f75dc8a76ac26cca886ea4d3bb4": {
+      "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "In patients with AF on warfarin",
+      "sha256": "89fc89ce5b099e092e2456a3db036b70bdec8be6d853a36d50140db53da54055"
+    },
+    "study/27s/row/4ab3212fbbedf46e418d@10ec68a420b410c70f04c2725b6f953ba969cca372932a5044f14e8eec25ea51": {
+      "source": "guidelines/PubMed-31380891-Douketis-2019-JAMAIM-PAUSE-DOAC-perioperative-abstract.txt",
+      "locator": "section: INTERVENTIONS",
+      "firstSix": "The DOAC regimens were omitted for",
+      "sha256": "c2e75ced7dfb610030aff856520da9b13b80f8b5ca540f188ebb53285b9a3af9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "These medications can be discontinued 1",
+          "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
+        }
+      ]
+    },
+    "study/27s/row/b58bcd23a228ca9fa5d8@46dd9bf3f94ffda83f53d8b2cf982fe82c7a66f6793bfdcc171483fe4a852942": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "High-dose LMWH may be resumed 24",
+      "sha256": "8e325f271982c92def75a8d6507e8ee57d8e6d228fa2665c760fd2ebd28e7d7f"
+    },
+    "study/27s/sentence/702b3e70d209d762fdb2@702b3e70d209d762fdb2872d2552f5f4c968ecf855bd050503dfe1360f546a6d": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "High-dose LMWH may be resumed 24",
+      "sha256": "8e325f271982c92def75a8d6507e8ee57d8e6d228fa2665c760fd2ebd28e7d7f"
+    },
+    "study/27s/row/df2c0777760b91eafd3d@5f88f4d364c4e18e06f9d555780bc7907872212d861d7b74665bb675a16eb45f": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "For procedures associated with a moderate",
+      "sha256": "eb02582b60cbf77f034269692e0f07d8bececc64c095c100378bf7bde4042d48"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/trap@32be58580b6a538ff593e7d13b4beefcedbaa566d4a68ef6e71c6afee28fad83": {
+      "source": "Harrison 22e",
+      "locator": "p. 2505",
+      "firstSix": "The main significance of sliding hernias",
+      "sha256": "a8c2078a282b4e6a64a66a892a9eec1926a1050fe9461395f3f0a5adaec1ea74",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 376",
+          "firstSix": "Advancing age is also associated with",
+          "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
+        }
+      ]
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/option/0@b2020f67ac151e0e8a3e7cbdae8eec13ab3ad770af3276031a1ad91df9ff4ad3": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 50",
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 944",
+          "firstSix": "To reduce the risk of bleeding",
+          "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
+        }
+      ]
+    },
+    "study/27s/row/b58bcd23a228ca9fa5d8@c83b2fd94254c06d0018ca21542e82e9c969f30ba424aa007538c106677814a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/27s/row/4ab3212fbbedf46e418d@acc620aa47795b6c078a85926bdccaeb56d592356073b890ebbcee6012e360ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "These medications can be discontinued 1",
+      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
+    },
+    "study/27s/row/df2c0777760b91eafd3d@50411cf01c925b0801a3bb163734721bd9f36e0297bf1b725c28e9dae625e934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "For patients on chronic warfarin with",
+      "sha256": "f51854cf4fc4f5981a0c83c1f392359ea001c7e98a470245c1d01fddcc7ec714"
+    },
+    "question/mcq-257caaf8b07a067d1ffb5495/trap@443ca1f9b54827d578267618eaaa4beb69da68cf239a8f9f6948b7d880034d3a": {
+      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "In patients with DES-PCI placed for",
+      "sha256": "36055fc6127e606f35ae6f3e82694105f9b7c4c934cba0516d108b77f92baede",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
+          "locator": "PDF p. 73",
+          "firstSix": "In patients with DES-PCI placed for",
+          "sha256": "f47ac35d307fc34524201bae3d11a34e6178d07dd3dd3b796636ee67c33c0771"
+        }
+      ]
+    },
+    "study/27s/sentence/1cf6242a64f868c083b5@1cf6242a64f868c083b5278f2d5096604a62cc3138509ba2b8b4e9c1812f70e7": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "In patients with DES-PCI who require",
+      "sha256": "78c63894fdae743fde46bd3c9c47054dad73a1a464e17115d9c1592fd305279d"
+    },
+    "question/mcq-7bc64cabbc6021884c23286e/option/0@ad180a3e70536880321d35d615dae1d58fb06e98828eb4150101090129f83f28": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "The most com mon clinical course",
+      "sha256": "b082699c74b80ebf321387265d20a8a8b5a7b87fb027302bfce2c265e6ab092b"
+    },
+    "question/mcq-0bc3f87851eec6c1dbe14f6a/key-note@dfea83d9c2f4adf8560a4ebe1d597895ef5fd8c8ed5304c2a2812e2cabf6a1e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 944",
+      "firstSix": "To reduce the risk of bleeding",
+      "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 50",
+          "firstSix": "In patients with CAD but without",
+          "sha256": "c43f5233d87830d28b15257795564f1ce99a2dfd288868bde9ee47e2e0d668fc"
+        }
+      ]
+    },
+    "study/27s/sentence/2f932199fdbf0e323a31@2f932199fdbf0e323a319134d5dbdd18819acd8da435d85c9653ee956b5b52d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "However patients with mechanical mitral or",
+      "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 380",
+          "firstSix": "If this is not possible then",
+          "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
+        },
+        {
+          "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+          "locator": "PDF p. 50",
+          "firstSix": "In patients with AF on warfarin",
+          "sha256": "89fc89ce5b099e092e2456a3db036b70bdec8be6d853a36d50140db53da54055"
+        }
+      ]
+    },
+    "study/27s/sentence/2483f283fae75421068d@2483f283fae75421068da0a1d325be05cbfc1c986db0b4bd31d4a1b6f25f9172": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "The use of a urinary catheter",
+      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f",
+      "also": [
+        {
+          "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+          "locator": "section: Table 2.",
+          "firstSix": "For prolonged postoperative duration without appropriate",
+          "sha256": "f731c93d36650525df029408e5c0a81ce546dfb76beb54793812021c0cdc692c"
+        }
+      ]
+    },
+    "study/27s/sentence/8bad3b7ab85e37400f04@8bad3b7ab85e37400f04f1f270f33f2b916df25820d2770b936a84bd03459b65": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "If eGFRcr is expected to be",
+      "sha256": "9ecc909e604011a5acca2aca4b4b47e39d500d6c856a9acf021aff1bdc83eaee"
+    },
+    "study/27s/sentence/feed79718b2708b18a63@feed79718b2708b18a63c109b8cdb52a69a1c0c07c5515e399f2b79884a14ccc": {
+      "source": "guidelines/ADA-2027-S16-hospital.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "A 16.8b Basal insulin or a",
+      "sha256": "e2f9249ba2cf73ac9954151b51335d76a3df4a3554a698dce2927eaa00706e54"
+    },
+    "study/27s/sentence/a852f284b0bb9de43bd4@a852f284b0bb9de43bd4d83591ea15bd0828593d65c7ccd838760df198130426": {
+      "source": "guidelines/ADA-2027-S16-hospital.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "A 16.9 An insulin plan with",
+      "sha256": "da5e9607c4bba476e82e049fd1627cf14ce5b636b6af38a8ebf84df118fbde4b"
+    },
+    "question/mcq-f065ded45c3214b7bc02b061/option/3@b9a6347b4daefba5daacd226c1b2f9d701d5d5246c1e3581f924c5bfae3bc323": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Advancing age is also associated with",
+      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
+    },
+    "study/27s/sentence/b98c359fbeb47966f2b6@b98c359fbeb47966f2b64631f2cfbb5df7785a72c1d3344ac67cbb57545def9e": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "To improve comfort for end of",
+      "sha256": "de090c4a16c7db6c69d7f12aded12d4f191fa772e0e51a1a718c3fe59e00f93b"
+    },
+    "study/27s/sentence/fc5e77cf6a51e4876222@fc5e77cf6a51e48762228aafb31b2168df9d8646996b8c7977c37b55b0845415": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Need for accurate measurements of urinary",
+      "sha256": "de4700bfcdb5172ffc131c8714085d3ac5f994a1a333aead366ad2cfc4321bbb"
+    },
+    "study/27s/sentence/2cadb781d382a3433c7e@2cadb781d382a3433c7e0490e7e971cfee05e59d7cebdb1b5620530f0c2c3e6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "The use of a urinary catheter",
+      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f"
+    },
+    "study/27s/sentence/35b88a2726edee0bb481@35b88a2726edee0bb4818c0584b0d5b3c1d21d04f626ec0e3585201033a69ffe": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Patient requires prolonged immobilization e.g potentially",
+      "sha256": "a8947ec25064b843d16e5a57988c8986c146bd91fd42cdd28ca15db34e77ccad"
+    },
+    "study/27s/sentence/6f265ff8543c1cbc555e@6f265ff8543c1cbc555e8aa7ce78c5f6a5370f48025e9093d0b2e8d5d73c51b5": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "To assist in healing of open",
+      "sha256": "690fa81b3b975f7d8d50894877218a9ef0a755dd62fcac34794e82dc111be49e"
     }
   },
   "corrections": {
@@ -594226,8 +594570,8 @@
       "change": "04d40f2bb1f1e74cf075e89fb18d8168233a47c8df7769ea8830a7daefabe1b0"
     },
     "question/mcq-0bc3f87851eec6c1dbe14f6a": {
-      "issue": "lost-facts-2612/mcq-0bc3f87851eec6c1dbe14f6a",
-      "change": "60e015fc33bc4eed629643713557861e3147d455610519ecfb038506bbb72d6b"
+      "issue": "t15-2712/s27/mcq-0bc3f87851eec6c1dbe14f6a",
+      "change": "b7c00dd4b6ffec569e0e3f4263f27481b580972c4ad4d2523f9aa51b86a8ca43"
     },
     "question/mcq-0bc4d0d7bc07e2c40b08b7ec": {
       "issue": "retired-twin/mcq-0bc4d0d7bc07e2c40b08b7ec",
@@ -597010,8 +597354,8 @@
       "change": "9ecae67d4823228586537b9a38b4e1d4fcaf026e801f84158a14360664e66854"
     },
     "question/mcq-257caaf8b07a067d1ffb5495": {
-      "issue": "lost-facts-2612/mcq-257caaf8b07a067d1ffb5495",
-      "change": "05ae91759ff75aeab03ea04baac4de8535549e2054d059a6464bdf51eed55274"
+      "issue": "t15-2712/s27/mcq-257caaf8b07a067d1ffb5495",
+      "change": "a14b1a130910b50bf0c3588e91bbd85c4293f4cd68e541e6aba892e07449726f"
     },
     "question/mcq-2588538c8d24af7c28da4eb2": {
       "issue": "explanation-contrast",
@@ -606474,8 +606818,8 @@
       "change": "b9b09923a563e39c2939b568fcb0758c19d5ee773046e1faaf64328f1f770de8"
     },
     "question/mcq-7bc64cabbc6021884c23286e": {
-      "change": "403b6bb89a6494d44d398e71f2f5fddbde370fbac9dea57545b0658019d3c0c6",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s27/mcq-7bc64cabbc6021884c23286e",
+      "change": "853e11724cb2ce2932da433ad338138dcc9a58fb26554704d649a3406ab83382"
     },
     "question/mcq-7bd5c333fb742a1192c41f33": {
       "issue": "law-2612/slaw2/mcq-7bd5c333fb742a1192c41f33",
@@ -614346,8 +614690,8 @@
       "change": "157f5e43c67efbbd1b25e62ec2a99d74cbb8cf80f0cd993db69a0f1393d04805"
     },
     "question/mcq-c69b8e39936a3e480b518b24": {
-      "issue": "explanation-contrast",
-      "change": "23d23b2e41b3d8aa267ad70d6c608f74ea5d6606dcf1a5212346895bef5a6373"
+      "issue": "t15-2712/s27/mcq-c69b8e39936a3e480b518b24",
+      "change": "b519a1f183297e8ebf02760fda839eaab6488fb9ad598c78708b577da2b6b4a4"
     },
     "question/mcq-c69df75f45927d1cec24bcda": {
       "issue": "explanation-contrast",
@@ -618850,8 +619194,8 @@
       "change": "ae320fd448282765f8c9b792dc0ec4ca70c7c71b9bfd833304a175c035c234b0"
     },
     "question/mcq-f065ded45c3214b7bc02b061": {
-      "issue": "official-explanation",
-      "change": "25a3f6e342720378ef06af2053108d4666bfc2b41456c49417b92863557673fa"
+      "issue": "t15-2712/s27/mcq-f065ded45c3214b7bc02b061",
+      "change": "40bd834c729305cbae2b0d07f077c0b028c14147c121e3f48ff45dc4c4407d93"
     },
     "question/mcq-f0667686cfb0ca76d89a2b4b": {
       "issue": "past-2612/st61/mcq-f0667686cfb0ca76d89a2b4b",
@@ -626558,8 +626902,8 @@
       "change": "8a02acf294810ff0761da17dea240b7aaffd843a3708ac41e21d7473aa85e672"
     },
     "study/27s": {
-      "issue": "summary-2612/27s",
-      "change": "27c9547b55fbc4c71f1a9c18b97dbc6e078a6b2fc13f9580494ff7c21a1817cd"
+      "issue": "t15-2712/s27/27s",
+      "change": "7398dfc424474619fe06d426ad3715841838d4095c7b3b2e5796bbbf99c0ad20"
     },
     "study/28s": {
       "issue": "lost-facts-2612/28s",
