@@ -18953,12 +18953,6 @@
       "firstSix": "Patients can also have cough fine",
       "sha256": "60d4395bf64e09281e1000282e570232fb8b035ff1579bdc50f3e58be87b11ec"
     },
-    "question/mcq-088114b51963440457aedbe4/option/3@a14ac433468dfb47991f5d9ea54ee5a99cbfd86b6b303168d6fd809478f119f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1230",
-      "firstSix": "The greater the airways obstruction the",
-      "sha256": "9062a408bbb3f1e9639037ee369a331386d32be57ca99e59b0e25ec6bb52644d"
-    },
     "question/mcq-088114b51963440457aedbe4/trap@6819320d7f54b653bcdc38975edea4ed728b2714c8fb409c783bb8fc28226d5e": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
@@ -30247,12 +30241,6 @@
       "locator": "p. 1231",
       "firstSix": "The cumulative result of this is",
       "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
-    },
-    "question/mcq-122d9fc74517c768b3d882c2/trap@85a3762997a41ce8e0162439cc5f7e967fc0d7a6b418b161dca7a19fd0b1395a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1237",
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
     },
     "question/mcq-122f5f899caa657cab8d50b4/opening@31c0772164a4e3d7f580d96568ffd0acf9e44c986ef605dbe003534143c63f1d": {
       "source": "Hazzard 8e",
@@ -104112,48 +104100,6 @@
       "firstSix": "The final result of all of",
       "sha256": "02431438fb1b18ee5831eb61a8df7efb8a13423f60e4844863026d905b4f56c3"
     },
-    "question/mcq-5687d58f50abb0a5affaee3d/option/0@0444987a89a8b59619606709932ee728bbd1226fd06a803680f2f025e19e18ef": {
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "locator": "p. 1237",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5687d58f50abb0a5affaee3d/option/1@3dbf20db00fbee568bb948d4f2d3e773045847d92f5e271a5471b52856c2a8fb": {
-      "firstSix": "Mild arterial hypoxemia is often present",
-      "locator": "p. 2206",
-      "sha256": "07e9ad0a117551d4e872cbd77c2afd5a371aacf51beee4b9182214844153cc46",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-5687d58f50abb0a5affaee3d/option/1@42d9617ead6fd397260e4d8e72606f037fc6e930d58dcd04bdcd0b0bab6864f4": {
-      "firstSix": "Blood flow which is greatest at",
-      "locator": "p. 1231",
-      "sha256": "e64de3d793262a4b4a413d0250b5a005478a8949484c379b674885807fc16fd6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5687d58f50abb0a5affaee3d/option/2@36b842fbe62a3e848636befbafd1ee927a742575a780bf61feef59635dd371f2": {
-      "firstSix": "In addition diaphragmatic weakness progresses with",
-      "locator": "p. 1231",
-      "sha256": "5c686e7abfd39fc823e05155c8c9044eac9889b3745fbb08b50a6b5051c23af8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5687d58f50abb0a5affaee3d/option/2@bdc08b8de16819233cdebe819a8ad5c3781e19335234a6cb501c55fe86c28cee": {
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "locator": "p. 1237",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5687d58f50abb0a5affaee3d/option/3@cc7906851f0651dd39bf2f78d74463534bc5c7e0b8ca2a62b4c5673b8e8d8593": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1237",
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
-    },
-    "question/mcq-5687d58f50abb0a5affaee3d/trap@0e0157588afb7d6f59d62de8aac71514138cc439adffedac3ed4217cabd0134a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1237",
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
-    },
     "question/mcq-5694c38fb949496efb4aa5f4/opening@5d2c3975c32746526dc4eba60975b70a28d9c714ac0decfd6c2126286ed1da2b": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 10",
@@ -107057,12 +107003,6 @@
       "locator": "PDF p. 43",
       "firstSix": "32 Spirometric criteria to define airflow",
       "sha256": "2cc8134194634ab65c799cd95d143edcd4488a8e28006c16c3a60abf193b667c"
-    },
-    "question/mcq-591659c57c2515347659619c/option/2@a2cccd544e50b9722dec4a4903c7ef00d88c0bcac84fddd1cb6347066097b20e": {
-      "source": "guidelines/PMC11625406-2024-pulmonary-function-interpretation-fulltext.xml",
-      "locator": "section: Step 2: identifying ventilatory impairments",
-      "firstSix": "Conversely if VA is normal cell",
-      "sha256": "1744060017697d07e9e9b432476bfd29dc3059b2733ab307bb39126fc5862589"
     },
     "question/mcq-591659c57c2515347659619c/option/3@a15e3b105bead51e4d62c5c123c49af5acb543c36f22d07bb1e6e926aa1d9704": {
       "source": "guidelines/PMC11625406-2024-pulmonary-function-interpretation-fulltext.xml",
@@ -135902,12 +135842,6 @@
       "locator": "p. 1238",
       "firstSix": "Air trapping RV",
       "sha256": "7b2eec4d8f11f4fc8013d1201ddee1f6cafb1dd11acb620dac2e3966d2551676"
-    },
-    "question/mcq-72e3ae0b41e7da23ee8ad9df/trap@0e0157588afb7d6f59d62de8aac71514138cc439adffedac3ed4217cabd0134a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1237",
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
     },
     "question/mcq-72e468cf141dda15964157c9/key-note@a21c4cb75645195a1b6efb069bc40ee5450d5a956a7889a3252031a4ff350b80": {
       "source": "Hazzard 8e",
@@ -207968,18 +207902,6 @@
       "firstSix": "The cumulative result of this is",
       "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
     },
-    "question/mcq-b51ad3fe1826ffb8741047b1/trap@03c496d03c5d3c05d8e526d7c22536a00bcd2ad93fda67245d8f2773411077d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1231",
-      "firstSix": "The cumulative result of this is",
-      "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
-    },
-    "question/mcq-b51ad3fe1826ffb8741047b1/trap@3eab50dfe0f0669fdd800023ab63681f51e2b64c301b566e88ad233111957026": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1230",
-      "firstSix": "As the lungs age the cilia",
-      "sha256": "cb3f8184ff9cce2a60d7fa4a07f08e94a5639c493ff38aef663090454a77a153"
-    },
     "question/mcq-b53c26359f2994f24955cccd/opening@69e12458b99b2089bba7c887829ef90ca6773cdd503eb7ae08a1fa115464aaac": {
       "firstSix": "The oral mucosa was the most",
       "locator": "section: RESULTS",
@@ -235216,12 +235138,6 @@
       "firstSix": "In other words aging lungs develop",
       "sha256": "5ca99355089dfe9b7d51c0122e65347fea8f593d337f3039b619df9c24d5bcdd"
     },
-    "question/mcq-cf86d74fbe8d78a3c1edc512/option/1@46a8dab4d7bbf3a201ab55c2bd252986c009d50e9f4718e686f21c554b076403": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1232",
-      "firstSix": "Maintaining an ideal body weight is",
-      "sha256": "dba15c31ab2975811c0c64c4caef0fe654fe824be70862e9d2327efe694b8143"
-    },
     "question/mcq-cf86d74fbe8d78a3c1edc512/option/1@54f61317f38fdb14390f80fd7cb6b9284b7e1606d9ccdfd582935209aaf1e255": {
       "source": "Hazzard 8e",
       "locator": "p. 1232",
@@ -254831,12 +254747,6 @@
       "locator": "p. 1231",
       "firstSix": "The cumulative result of this is",
       "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
-    },
-    "question/mcq-e2505429368dfde81cea15ac/trap@85a3762997a41ce8e0162439cc5f7e967fc0d7a6b418b161dca7a19fd0b1395a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1237",
-      "firstSix": "Collectively these respiratory impairments lead to",
-      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
     },
     "question/mcq-e27f1d3fde55d7ed2c09f060/opening@992d690fc89eb708398a5881754dc09824dea8f7e3f79d99ff0756548ac01247": {
       "source": "Hazzard 8e",
@@ -380795,24 +380705,6 @@
       "firstSix": "While the clinician should never assume",
       "sha256": "d0863ec5c286e40a27d17c4810621cf6fb2e01f5ba76fe5e4503d8adf42a1dd8"
     },
-    "study/80s/row/01ba802e9e2148995154@12e3df5b48cb81541948a012d56e225c9fa9bbe69d2c0c54348a56cf6362d8c6": {
-      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "במקרים אלה יש לתת מנת חיסון",
-      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
-    },
-    "study/80s/row/01ba802e9e2148995154@92d80aeef7b89e42022f5b467d418f1b2b6cd889a58907917e42d3e9c60e40f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1232",
-      "firstSix": "Older patients should receive vaccinations specifically",
-      "sha256": "9fac2fef11ef4fe41eded51dc375046ba9c1a4de6e9f277654a686e1a88d6d64"
-    },
-    "study/80s/row/01ba802e9e2148995154@f00d7b4421157bace70f21391642972ae081d6bacf1b69230963a31f9978b5b4": {
-      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
-      "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
-    },
     "study/80s/row/2a6fa3755c3e52895dfe@14d143928f8ef9b4b19265eeb132834ed7cd4b4f99b05f7a3a4239b40c6f9b20": {
       "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
       "locator": "section: Lung function",
@@ -380824,24 +380716,6 @@
       "locator": "p. 1238",
       "firstSix": "PaO declines from an average of",
       "sha256": "3592ff24d9f87c534690d2ccda2b83c553b5b999b00dc30d67f8ca819c5fe005"
-    },
-    "study/80s/row/498194fe7139acdde5e3@954e730909aec8bc97d9b4f24aa2e6819b973a24dc38d1d2d5ac5513a2c2e4d3": {
-      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
-      "locator": "section: Lung function",
-      "firstSix": "Lung function can be divided into",
-      "sha256": "8568bc2c6ca253e1103d25d4d23dcc6773f2104e604e718e76a545e73bfe2f5d"
-    },
-    "study/80s/row/498194fe7139acdde5e3@a30587134792062df1736fc7b532dabfe6cde1fa33f805c953b3b6abeb4696d8": {
-      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
-      "locator": "section: Lung function",
-      "firstSix": "Functional residual capacity and residual volume",
-      "sha256": "2a5108d84c80b863859400321e124bf19ee1a64d53ac7b72e3274c7e175ea0a6"
-    },
-    "study/80s/row/498194fe7139acdde5e3@cc7fe9d2edbf107eb8552f5c38ad2dda20abce7a145f9cce92af6dbda8340a9c": {
-      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
-      "locator": "section: Lung function",
-      "firstSix": "Total lung capacity TLC corrected for",
-      "sha256": "cb8b903938543facce9895045b4a4154e34edabf3ec793f293582fbc56e8a51f"
     },
     "study/80s/row/68c300cff8cb48df8d6b@0c71e5bc5ff7683b136b3d7e2961da57e12e3dadf75fc73104dc22f36cb0e89f": {
       "firstSix": "The estimated rate of decline in",
@@ -380860,18 +380734,6 @@
       "locator": "PDF p. 1",
       "sha256": "274119e2c8c01e63389594456fa19980c5d043f6799ad70784282fa1fccfebe7",
       "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
-    },
-    "study/80s/row/79a76a068967c149d261@79a76a068967c149d261dee2e2a463e49e08fdab131ba1cfaccf7fb6fe14136b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1232",
-      "firstSix": "Image on right is lower lung",
-      "sha256": "dd040c72e006dd69c4f4dd54d14195c1ecd48d881c186cd74ec74321b4e225a3"
-    },
-    "study/80s/row/7bdf3bda9f8d18bd074c@7bdf3bda9f8d18bd074c9f12357eabefb4d49801583d99f1081a3c3cb0e2c667": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
-      "sha256": "95c3899090860c9d0ffbe16d3abc874478537610594c1e9c61917349537c4e46"
     },
     "study/80s/row/7c7ebeb15fd4266bbbf9@41b8022aa8b10f5721f55b84b67c5bc966e85c0d20e7e34015b099e7858f9351": {
       "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
@@ -380909,18 +380771,6 @@
       "firstSix": "פונה בשל קשיי נשימה שהתחילו בצורה",
       "sha256": "d35222e029f22ff097f595260d1add16687b2cc67cb9efb70807bc0384573df1"
     },
-    "study/80s/sentence/002dcab79df55dbf5d62@002dcab79df55dbf5d629c232ccf8b59ba232161c476c003bf74613601d07b0c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2205",
-      "firstSix": "In this situation preserved inward recoil",
-      "sha256": "a8d230a979e20621108348b80e06fcaf02604c5c2d6facd895395875dcb05c21"
-    },
-    "study/80s/sentence/01ce5f17be8e518bf611@01ce5f17be8e518bf6113e665c2b9f0365622ece4e0aaf03664a84b2f87c8976": {
-      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.3 Dosage Modifications due to Adverse",
-      "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5"
-    },
     "study/80s/sentence/052739b5bdcbbfcf0c07@052739b5bdcbbfcf0c075bb12a15f37ac4986fb7f0de409b6fb8f2fbb7c17454": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
@@ -380945,35 +380795,11 @@
       "firstSix": "For many patients this decline never",
       "sha256": "53fb62103aa92d737d2aa5abfed7e93885ea11d22e9e5e9bb98cb36f36b633b7"
     },
-    "study/80s/sentence/126ad2a1a3db9c32b8dd@126ad2a1a3db9c32b8dd14b46efdbbec1b776d8368d893bc730828dae923a142": {
-      "source": "Harrison 22e",
-      "locator": "p. 2205",
-      "firstSix": "Destruction of the pulmonary capillaries by",
-      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
-    },
-    "study/80s/sentence/15580cdec0eefb1d3929@15580cdec0eefb1d39296f6a557142e76a4655ce413708cb2d43699f08aed70b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1231",
-      "firstSix": "Additionally reduced elasticity of the lung",
-      "sha256": "5b2f36cb058bba2e3f3be75f0a5cae0bd9706e51179c5a020f0f3d7d24282439"
-    },
     "study/80s/sentence/1b027911ebb2857bd3b8@1b027911ebb2857bd3b837ddc96845f06cbf99cb2109e436286a07b9a21063e5": {
       "source": "Hazzard 8e",
       "locator": "p. 1230",
       "firstSix": "cell proliferation coupled with decreased apoptosis",
       "sha256": "ef7a238674b88178daa7ac78d20403155d96fc656d90bd207129df475ae8c9a8"
-    },
-    "study/80s/sentence/1e85f710743be18e802f@1e85f710743be18e802fffb2a8100f6b152088386a74d765a3f9b6de8a199f24": {
-      "source": "Harrison 22e",
-      "locator": "p. 2265",
-      "firstSix": "Acute exacerbations are most common and",
-      "sha256": "db121fede359b8cd05bf406143fdae414861ac9fb3ebb454aafd7a22d06d9bef"
-    },
-    "study/80s/sentence/1fb800c1cc364519a291@1fb800c1cc364519a29118ffc9e6f2461ffe92f17bff104fe4d419ac530d3133": {
-      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Wear sunscreen and protective clothing daily",
-      "sha256": "f86fc06a8aede0c3435eec36385d226ddeb2d834ab86b0800a91ef50c0bf03b0"
     },
     "study/80s/sentence/2149f470e8b683e3929b@2149f470e8b683e3929b980f658a1bdba29a2597bc60e67d12e66288660fc531": {
       "source": "Hazzard 8e",
@@ -380987,24 +380813,6 @@
       "firstSix": "Collectively these respiratory impairments lead to",
       "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
     },
-    "study/80s/sentence/2cae29cbe6d8b9c11814@2cae29cbe6d8b9c11814e4368bf0269d036dc32d005129ac23bd6a22270b14cf": {
-      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
-      "locator": "section: Part II: Diagnosis and Treatment of PPF in Fibrotic ILD, Other than IPF",
-      "firstSix": "The committee defined physiological evidence of",
-      "sha256": "4fd95d9bc6c21ff1ba50a25922eaa49c606f49f990003ef05d0d8a1c610aab71"
-    },
-    "study/80s/sentence/2ccb6134496404d3347f@2ccb6134496404d3347fd3edfadc00391dea2cc4981b076a478f2b486b83ed05": {
-      "source": "Harrison 22e",
-      "locator": "p. 2264",
-      "firstSix": "HRCT Image Findings Prominent and common",
-      "sha256": "be351ac635a003b2f61e8c31be4df18e2189281d5bf61822a31ce0df98eb8bea"
-    },
-    "study/80s/sentence/2d9710fe59764ec3b555@2d9710fe59764ec3b55500be5a6d3536812d7e7d9963e109c021b00c6ecd8743": {
-      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "2 PPF PPF was defined as",
-      "sha256": "5e8330287c92b135a7c3ce6dca18dba68cd57d71cd0c63c9ffc7930ff3edc47e"
-    },
     "study/80s/sentence/2e0e4c5aa1046ee087b5@2e0e4c5aa1046ee087b5e1ca43b10372933a6433a668a21d45a33a8f7ffb3a3e": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
@@ -381016,12 +380824,6 @@
       "locator": "p. 2207",
       "firstSix": "Pressure fluctuations at the mouth and",
       "sha256": "d6b27796d11517028234b21acb5e9ecde3ef0c37b73fb552e93af55fca3c4ac0"
-    },
-    "study/80s/sentence/3483d818af011e7e8608@3483d818af011e7e860814367c53304ce3b9710122173567ca27dfb77c3923ca": {
-      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
-      "locator": "section: Nintedanib",
-      "firstSix": "We suggest nintedanib for the treatment",
-      "sha256": "c32704cf042b2ee2df4f3336167d0813a295b21d8939441934689694ee8b968a"
     },
     "study/80s/sentence/34f9083a5280371020ee@34f9083a5280371020ee55e3d3903f75fd085904c009e47b3fc64aa31cfae68c": {
       "source": "Hazzard 8e",
@@ -381041,12 +380843,6 @@
       "sha256": "9145e4a05c2f14bf8a60eb2b8dcaea204d944f6ee13c7820052dcb1c5a0c434d",
       "source": "guidelines/MoH-2026-pulmonary-rehabilitation-rights-page-Hebrew.html"
     },
-    "study/80s/sentence/37f187c86465da47324c@37f187c86465da47324c645df74f3d7f2eb7fa8d4d3c99bc226bfee959bcd6f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "The US Advisory Council on Immunization",
-      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
-    },
     "study/80s/sentence/3984c7a2b23e1746ae3d@3984c7a2b23e1746ae3dad90de34ec3b7f491181b1dde52a77eec31c2f4362bf": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
@@ -381064,18 +380860,6 @@
       "locator": "p. 1238",
       "firstSix": "PaO2 e dead space ventilation c",
       "sha256": "726da662e095b08d6f207b96aa77198895f6d16fe1242b5029190aeb27e16c58"
-    },
-    "study/80s/sentence/4c9a191fc29aa457700f@4c9a191fc29aa457700f4b46b07f7104ad53cc4947bf664995c0c213557a9168": {
-      "source": "Harrison 22e",
-      "locator": "p. 2265",
-      "firstSix": "Mycophenolate has recently been shown to",
-      "sha256": "10221b98a75144c30f996424ad25b7c03e2f5076e53322a79e47115d9e7d0fcf"
-    },
-    "study/80s/sentence/4d5f9060eef7e8c3f7b3@4d5f9060eef7e8c3f7b341d3a07c7b0c9d09809a269ccf5e1db47d3e8fd1e988": {
-      "source": "Harrison 22e",
-      "locator": "p. 2207",
-      "firstSix": "While the FEV FVC ratio is",
-      "sha256": "8aa0cfa99853b4fb0adb2ce83b24c530129e42f8abfc36096b1a7e6cd2d78cc6"
     },
     "study/80s/sentence/4e9e64a3cade11d44494@4e9e64a3cade11d444947f98791afa953b2e2ccfc700efc4360203b0785b7115": {
       "source": "subspecialty/2023_paper.pdf",
@@ -381095,23 +380879,11 @@
       "firstSix": "NINTEDANIB OFEV",
       "sha256": "dcac49d80a687ae973fc3a211596e6c49a59955bccdc632e617ae1fa2c135e74"
     },
-    "study/80s/sentence/5772d762847ed4ea01d5@5772d762847ed4ea01d53abea8c2a744ce02ef285b713845f40561378bda527f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2207",
-      "firstSix": "Thus DLeo decreases in diseases that",
-      "sha256": "72996e9bdea119f9710a25f505bf673a51af0b98ed2f8eaec276adbb780dacce"
-    },
     "study/80s/sentence/59f8726ab5af24ad8bf3@59f8726ab5af24ad8bf3bd0c721a312443b7147f35ab49016523199af293ab39": {
       "source": "Hazzard 8e",
       "locator": "p. 1232",
       "firstSix": "This failure of the adaptive immune",
       "sha256": "f4b2163119233196d37c14f66d24549a49c03ae02f655fa76f1fbe112b370141"
-    },
-    "study/80s/sentence/5ac34525f2ea5aff95c3@5ac34525f2ea5aff95c327d555ce765f82a4503cde63e1961a66ba408141f810": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1230",
-      "firstSix": "Accumulated injuries lead to an accelerated",
-      "sha256": "3d5f330ffb9828588c0170a8c69601833eaf498dff615f414b67093b7d9dbb5e"
     },
     "study/80s/sentence/5f70dae8f34f3b92f36c@5f70dae8f34f3b92f36cd50ac0c9d0e5a99edb424a48e949ef2b7e93abb97c2d": {
       "source": "Hazzard 8e",
@@ -381167,23 +380939,11 @@
       "firstSix": "The net result is that with",
       "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
     },
-    "study/80s/sentence/845d406bfa2ac5e50de8@845d406bfa2ac5e50de8b8d51c959b7997661afcd9a169c54ba63992f522534e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2206",
-      "firstSix": "2206 Restriction due to Restriction due",
-      "sha256": "b1b815bd77b697592647f2d5bdee8d607f527358ee25abca399eeacee9de3ceb"
-    },
     "study/80s/sentence/89f54e9ffcd4c4aea856@89f54e9ffcd4c4aea85691147879fbfc5fa77b06ce7fa00c3571a77f6a506fa9": {
       "source": "Hazzard 8e",
       "locator": "p. 1230",
       "firstSix": "Spirometry Spirometry measures the ability to",
       "sha256": "4328bbccbf03e49f542b09be2d2fa31b14b2c64a884f41c5541f02d296c6654d"
-    },
-    "study/80s/sentence/8bb0f7e467ffd1d24e25@8bb0f7e467ffd1d24e254d76d2ebf00a40db053ad10e2312574cd162083dbabe": {
-      "source": "Harrison 22e",
-      "locator": "p. 2265",
-      "firstSix": "Treatment Corticosteroids can result in substantial",
-      "sha256": "e24012efb639dda061f60c61c8d4bfe92d970ba24a5eb8d32ac9f12f91310eb3"
     },
     "study/80s/sentence/934b2085f7828cea1c0e@934b2085f7828cea1c0e7b3fb9c763a6bb637df05eba22c3cd6bfff5fcda597c": {
       "source": "Hazzard 8e",
@@ -381208,12 +380968,6 @@
       "locator": "section: זכאות לשיקום ריאות",
       "sha256": "f070928da1752c7852ffd66fadd6662eb0712636a7065e9ec9baf53585cf7750",
       "source": "guidelines/MoH-2026-pulmonary-rehabilitation-rights-page-Hebrew.html"
-    },
-    "study/80s/sentence/9c31f0cfa2db0c89e186@9c31f0cfa2db0c89e186a20bd6b418b3b0dccd7537fd08718d6f207476a83108": {
-      "source": "Harrison 22e",
-      "locator": "p. 2262",
-      "firstSix": "Chest CT High-resolution CT HRCT chest",
-      "sha256": "6e8233c3b5a195c7f213d60b351f9c83be26bd2bd6a74fa3e04aa23ab7d11c34"
     },
     "study/80s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
@@ -381275,29 +381029,11 @@
       "firstSix": "Older patients should receive vaccinations specifically",
       "sha256": "9fac2fef11ef4fe41eded51dc375046ba9c1a4de6e9f277654a686e1a88d6d64"
     },
-    "study/80s/sentence/bd6773562dd2a08e6941@bd6773562dd2a08e694183f628688373eadb066064e9686052742bb9965f5ecf": {
-      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "במקרים אלה יש לתת מנת חיסון",
-      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
-    },
-    "study/80s/sentence/c2e0d4f1c974d0cfe9f4@c2e0d4f1c974d0cfe9f4f3a11ed18edcb268866921b0ff3dca1830a8b4a83768": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1230",
-      "firstSix": "The greater the airways obstruction the",
-      "sha256": "9062a408bbb3f1e9639037ee369a331386d32be57ca99e59b0e25ec6bb52644d"
-    },
     "study/80s/sentence/c5f20a5ea5f1b342c38f@c5f20a5ea5f1b342c38f123cf940f53c2c2fd6848e1cdcc68cbb5f1577cb9be6": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
       "firstSix": "Carbon monoxide CO is a toxic",
       "sha256": "f0d8cc7a72a67173b672a0291993b6e9b9d970bae1edbb345fb692a9b8e1d2ed"
-    },
-    "study/80s/sentence/ca42239815b5a5f59b3a@ca42239815b5a5f59b3a04da1010c6cfdddaf719d18ba0218f3b8fdca2b01fc2": {
-      "source": "Harrison 22e",
-      "locator": "p. 2264",
-      "firstSix": "Treatment Patients with smoking-related ILD should",
-      "sha256": "002ac7a5ed80495dbb57aed4fb2eac24869e173f6a953ce5fe5e7391bbd2de0b"
     },
     "study/80s/sentence/cc427358f3b2b30f8a0c@cc427358f3b2b30f8a0cd577f4864c6cc324d7333ed24211bbeff4ddd5bb45bc": {
       "source": "Harrison 22e",
@@ -381335,12 +381071,6 @@
       "firstSix": "While many different studies can be",
       "sha256": "ce15ce633b420f74ee5ecb7953408da27b889c0e6b926efe822351303f51ed30"
     },
-    "study/80s/sentence/d5d7c940537eb591bcf9@d5d7c940537eb591bcf9e5da3d4ea679023be06c862251c5f02fecf342d00220": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1231",
-      "firstSix": "Blood flow which is greatest at",
-      "sha256": "e64de3d793262a4b4a413d0250b5a005478a8949484c379b674885807fc16fd6"
-    },
     "study/80s/sentence/d9111a56d5aef4f7d1cf@d9111a56d5aef4f7d1cf3cda0bc5a72fc2ef6cfee1c38f18fff7fc7c82cad7d6": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
@@ -381365,47 +381095,17 @@
       "firstSix": "This evolution to respiratory failure occurs",
       "sha256": "b84ef1f418a2d867572cc8f2bf428c88a07428d536a1d83c721d8c0940f86235"
     },
-    "study/80s/sentence/dd4234a5e75bd0d1db0e@dd4234a5e75bd0d1db0edbff0d2e343c67adc5182f87220a6cf939d2afc652ae": {
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Treat patients at first signs with",
-      "sha256": "e894772345d34abf455733fe2453028805628624758240e582967721d0902f7b"
-    },
     "study/80s/sentence/dfcee4a5ccf5903b1b94@dfcee4a5ccf5903b1b94f4175304e2472cb88c9e14d112d0efb76bf00f5a59cf": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
       "firstSix": "Additionally the antifibrotics have significant gastrointestinal",
       "sha256": "7bf4c3fc1f2451b182b2918f758d98f5902a9150bf104eac47b428945b2dcbc4"
     },
-    "study/80s/sentence/e05bf29717953298a738@e05bf29717953298a73859a14ff71c0b4fef842e1afa0eb0cb239551d76985d8": {
-      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
-      "locator": "section: Part I: Update on Diagnosis and Treatment of IPF",
-      "firstSix": "Finally the conditional recommendation is about",
-      "sha256": "05f6f43864c76de75b4d02bb8956d2de9effd7c4de1d8a3d4253cd719cb75837"
-    },
     "study/80s/sentence/e1ac199118f465f68e52@e1ac199118f465f68e527a0bb6606c8a0c10d1f7fbf1625ca7394f1149740a04": {
       "source": "Hazzard 8e",
       "locator": "p. 1230",
       "firstSix": "Initially the SASP may be immunosuppressive",
       "sha256": "9871c6c7b4206cc4330cf984234cbdc8496250dd0deea6163d0ab855190fc4b9"
-    },
-    "study/80s/sentence/e395afc9c7a029b854ce@e395afc9c7a029b854cef92356683f4bfad4486f12efc61d1fc2ffd9119df898": {
-      "source": "Harrison 22e",
-      "locator": "p. 2207",
-      "firstSix": "Like lung volumes an individual's maximal",
-      "sha256": "71fd01936945ff745aa2c058194d47cbabc3929d5cb6605e292f949809d2817a"
-    },
-    "study/80s/sentence/e49fdc2473c510f4e11a@e49fdc2473c510f4e11acb07626da064cd7f76013162564af2af77fbb6de546b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2263",
-      "firstSix": "C Cryptogenic organizing pneumonia Chest CT",
-      "sha256": "216e639c40e8043df5d0ee0b0349a66e111d75800cd14e2a00ca7c19724fab1a"
-    },
-    "study/80s/sentence/f00e20e2779d52041dff@f00e20e2779d52041dff50a0a04d0624a7f096e3656b1a8a8252a47f6f75d3c5": {
-      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "In patients with idiopathic pulmonary fibrosis",
-      "sha256": "47a38efa8261017cb0a6df78dc3a347bcd7309e8b53f51af8c92ee582139f7c1"
     },
     "study/80s/sentence/f22f47d23ebf74aa81bc@f22f47d23ebf74aa81bc95df23e91eecaff1f4f0617e10d86522d69b47e4f561": {
       "source": "Hazzard 8e",
@@ -381418,12 +381118,6 @@
       "locator": "p. 1230",
       "firstSix": "Initially the SASP may be immunosuppressive",
       "sha256": "9871c6c7b4206cc4330cf984234cbdc8496250dd0deea6163d0ab855190fc4b9"
-    },
-    "study/80s/sentence/f34fde2c1277b08c53e1@f34fde2c1277b08c53e1c68ab5943156761f4f55d08b6ba11b69a6479ef69948": {
-      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
-      "locator": "section: Question 4: Should long-term oxygen be prescribed for adults with ILD who have severe chronic resting room air hypoxemia?",
-      "firstSix": "ATS recommendationFor adults with ILD who",
-      "sha256": "e7dbbeb92e7ce0152b4a9573879363b17a5b00fa1cd19efb9b2a7c95b2b03067"
     },
     "study/80s/sentence/f655c89afb18d9008bf9@f655c89afb18d9008bf9204e7a23a1a79f050c35418e52df9e251c644a3a549d": {
       "source": "Hazzard 8e",
@@ -587253,6 +586947,2116 @@
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     },
+    "study/80s/sentence/d9839e99536d852bf7bb@d9839e99536d852bf7bb17366298c9209fd99df8945c0623f5bcae84659e0474": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.3 Dosage Modifications due to Adverse",
+      "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5"
+    },
+    "study/80s/sentence/3f7c0ff9fa6a9d296b9e@3f7c0ff9fa6a9d296b9ee90b8e72b6aab03a2ec90c10b5fa754c6984e8768e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Maintaining a healthy weight and minimizing",
+      "sha256": "cacd6586e60fbd4934b733a574795482288ce0c78e72673bf260a9b207ed9280",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 414",
+          "firstSix": "The exercise intervention should include a",
+          "sha256": "4c39757562795c08f0d6681c8e328fc54e07253d230810b3f3350643e346216a"
+        }
+      ]
+    },
+    "study/80s/sentence/edb01fa348fa27fcb402@edb01fa348fa27fcb402ad8e672b240e1fed66fefb056b9b6563d278224e09fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "The greater the airways obstruction the",
+      "sha256": "9062a408bbb3f1e9639037ee369a331386d32be57ca99e59b0e25ec6bb52644d"
+    },
+    "study/80s/sentence/dc42762cb28f903d49e6@dc42762cb28f903d49e68ffb1cb888913fe40e93e499808bd100051e51455be1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "A restrictive deficit is typified by",
+      "sha256": "14e28ed2c5b85b4f6b41db593e7e8d320d8f1b7372b66939c68517c8639662ea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2207",
+          "firstSix": "While the FEV FVC ratio is",
+          "sha256": "8aa0cfa99853b4fb0adb2ce83b24c530129e42f8abfc36096b1a7e6cd2d78cc6"
+        }
+      ]
+    },
+    "question/mcq-591659c57c2515347659619c/option/2@e1ae160a679014c69061f1081856b00ebaf3a79c168824f2e844583931c258b8": {
+      "source": "guidelines/PMC11625406-2024-pulmonary-function-interpretation-fulltext.xml",
+      "locator": "section: Step 2: identifying ventilatory impairments",
+      "firstSix": "Conversely if VA is normal cell",
+      "sha256": "1744060017697d07e9e9b432476bfd29dc3059b2733ab307bb39126fc5862589"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/3@e3268b64173135af79c1ab68f387a42e3f716d992acd9d9689055d944a29c165": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Ventilatory Restriction due to Increased Elastic",
+      "sha256": "bb5922c6d4be54ce1017e48201ccf66113d68d9efc7ddfc260005f1ee3f6f064"
+    },
+    "study/80s/row/2aca0518b95cce246837@83f9b4eafd302e2806b5de0c9874280d84371d66cf59a3b7899ac567b87c16bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Thus when exposed to new infections",
+      "sha256": "959068486acb115c5622f31417ccad872e6a130e182a7c92f00df1c250adc4e0"
+    },
+    "study/80s/sentence/6dafe82144ba539c1382@6dafe82144ba539c13820caa8195b31ad1ad3d8279d92b3dee37238bd79cb12c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "With a few exceptions CXRs alone",
+      "sha256": "c02173a4bcde0a0584773ed8fea9b6074dd2f9502671173d9c7f4efe06585e39"
+    },
+    "study/80s/sentence/5ca7c73a670c809c3618@5ca7c73a670c809c36183bb1f4bc86571c37be920843c03d8f2664957eaa7200": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Assessment of the presence or absence",
+      "sha256": "e32456334f8b2dfa1c6fed05e97a1e1bf9dc4a8acd1abf4b68847277bbdeda96"
+    },
+    "study/80s/row/84abdf59deec78101c8e@952dd9fea9297f31dccd2a11a27b303ccb08058c90ff5b011cd6ca097f23efb2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2264",
+      "firstSix": "HRCT Image Findings Prominent and common",
+      "sha256": "be351ac635a003b2f61e8c31be4df18e2189281d5bf61822a31ce0df98eb8bea"
+    },
+    "study/80s/row/5f9241acfce6b22cee11@79e7b010e09a32a58eab2b9d9f5f7ff705a5373897688340cb667ea081c88ba9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Additionally conditions like osteoporosis can lead",
+      "sha256": "627792830755d38eb06fa835a6cecd62f1e996b9fc7dd5c17e03457edc2cf237"
+    },
+    "study/80s/row/5d890402fca2841f8014@fea988688c7e04777e650e0f9ac3662693892bbfc8978420fb595279d9a7fae3": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Radiological Features of UIP",
+      "firstSix": "HP-UIP should be considered when fibrosis",
+      "sha256": "7a3153b26fe9d026746e359e9101e0c58ae586e794090b86b0ef61555f7dab6d"
+    },
+    "study/80s/row/d4bfccd04a94d6c09276@d4bfccd04a94d6c092769b9cbc7ced463e9029953a828adea98a560fd7719c3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "This includes maintaining the health of",
+      "sha256": "6c989a50dff29128a6ef1a492a6e4cd4bd342fde0b3213abae92fb61e2668523"
+    },
+    "study/80s/row/4e55fbed1d4ae952d151@50dd458da4a83bcd822d9ec2ba8b3952ed9c25448e1602b238eb9026e17c49ec": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5"
+    },
+    "study/80s/sentence/ae1bed867a2c374d0d30@ae1bed867a2c374d0d30bc25fc78a61b20e357f114bc8d772fb1774f0b725964": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "Prevalence increases with age and is",
+      "sha256": "8c58313533c7078c5229c7e2b20239fd7a12713077c3da0728e71c577fd10a8c"
+    },
+    "study/80s/sentence/74e03579a0238623b6f0@74e03579a0238623b6f0378754fb500528c3f55aa2d329c6d5c9c142cf2d285a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "IPF is a variably progressive disease",
+      "sha256": "14a6c680da626b9132a318e4cc1c90c344c393fdf4b0be79e0438a83880af4a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Even with therapies IPF is a",
+          "sha256": "59d3a299538996c4d6e8eb8fb0d42a85cb97cfdb9eabf7a1123a6e0f8d998ad7"
+        }
+      ]
+    },
+    "study/80s/row/1125497024066426fd6f@1125497024066426fd6fba4c6ba73322a91f5b696eca30116b085d3e26c064b0": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Evidence-based Recommendations for Treatment of IPF",
+      "firstSix": "Remarks Antacid medication and other interventions",
+      "sha256": "81db576a9d686d3d27909f80da951c5047468d2872f380486478dbc265dcdb3a",
+      "also": [
+        {
+          "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+          "locator": "section: Evidence-based Recommendations for Treatment of IPF",
+          "firstSix": "Guideline committee conclusionsIn the absence of",
+          "sha256": "8122275b89341edd78a22ef3f793ad34a79c25286a30121a259a4dfedf72a83b"
+        }
+      ]
+    },
+    "study/80s/sentence/0924fa359ea13bb7af2d@0924fa359ea13bb7af2d245e87c18253121400885e3c7bdde3c240a03f5a788a": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "For treatment interruption of less than",
+      "sha256": "574ab675f9974678f7cb593512c55daf2b43f86cf545eff5c89a5e60b6e3b5e7"
+    },
+    "study/80s/sentence/cc0bf744604e291e443f@cc0bf744604e291e443f6ac51ccc85d14211b55e75c2ab363fedb75a17239bfa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "The presence of extensive ground-glass opacities",
+      "sha256": "6bd3c7e785971f717781233084a373f3b7cf651fa86be2c292b323e090ed8f4a"
+    },
+    "study/80s/row/83d6046c336dcb152b0c@64b5d4cd0800a13a04679917eccfda1750a87d43e7a27c5d013974fc982cc274": {
+      "source": "Harrison 22e",
+      "locator": "p. 2284",
+      "firstSix": "Relative Contraindications Age in and of",
+      "sha256": "8d4822bd1645eb09f25a9353aa512a898ca48cd628502940fbeeea0ce8290bf5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2284",
+          "firstSix": "However older patients with significant medical",
+          "sha256": "a0acf5c2e3ee01c07427b970e7766ed030c92fe3287236393b7bc111a54bf711"
+        }
+      ]
+    },
+    "study/80s/row/489b5fe9d9ec98ecf852@489b5fe9d9ec98ecf8523f0f21b47df56a99c46a793337d6a88a43f8f330ba8d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2261",
+      "firstSix": "ILD of known cause Systemic disease",
+      "sha256": "1a107b9f43af478077b42667420160a8b4874b8d4c8354debc7516478f525a6b"
+    },
+    "study/80s/row/d2826b009a31e459dad7@d2826b009a31e459dad73b1c06b8b224deb393e59c4c39ed4a4107c246ac6934": {
+      "source": "guidelines/PubMed-33289822-EME-TIPAC-2020-JAMA-co-trimoxazole-IPF-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Among patients with moderate or severe",
+      "sha256": "3b7b0f6ac9ef486fa7ae830ac73829c33ebf481ff69e0e10f1d91ea424198e5d"
+    },
+    "study/80s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/80s/sentence/9c5f7b2d14bbb8edddad@9c5f7b2d14bbb8edddadc3c53c81445f67d1865cc35b2d89dda3f18cc5a1e25b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Initially the SASP may be immunosuppressive",
+      "sha256": "9871c6c7b4206cc4330cf984234cbdc8496250dd0deea6163d0ab855190fc4b9"
+    },
+    "study/80s/sentence/2d70bb6427c524ddf67a@2d70bb6427c524ddf67ad32628272c7629dba31e227cf12cdb77054a630d5e75": {
+      "source": "guidelines/PMC6794117-ATS-ERS-2019-spirometry-technical-standard-fulltext.xml",
+      "locator": "section: Bronchodilator Responsiveness Testing",
+      "firstSix": "Table 8.Bronchodilator Withholding TimesBronchodilator MedicationWithholding TimeSABA",
+      "sha256": "21c526914b276b0939fb791f5d4013fe5c2ea82fc4ebc7a7f9c5cc21a0faf10d"
+    },
+    "study/80s/sentence/c0b9351fa577c5417b78@c0b9351fa577c5417b78fe61094ad283ec2f135fed6ab611e80967984b07f59e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2261",
+      "firstSix": "Occupational and environmental exposure histories are",
+      "sha256": "d015adf3cea0483f15f12870a338ad58d52c26bff066f67d1319034e465d6534"
+    },
+    "study/80s/sentence/66dd9e3694cf95486f93@66dd9e3694cf95486f931db4f7a2aa60228f5d93470be67aca0fcf6715f86a76": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "For AST or ALT greater than",
+      "sha256": "43ca342bac6cffa105638456b91dc829e9833f7986a7d40454eaf97b29abfb69"
+    },
+    "study/80s/row/5d890402fca2841f8014@e57b9a9f373c3f7470fe6978c65ae6e8af499ddff70e56897f79dd96a3c8e6e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2261",
+      "firstSix": "Occupational and environmental exposure histories are",
+      "sha256": "d015adf3cea0483f15f12870a338ad58d52c26bff066f67d1319034e465d6534",
+      "also": [
+        {
+          "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml",
+          "locator": "section: 1) History taking and basic evaluation",
+          "firstSix": "A thorough occupational history should be",
+          "sha256": "acd66d80f4c683d96787f4b6255b75e58151fb7e4f4f23dac26e2d5dd482c441"
+        }
+      ]
+    },
+    "study/80s/sentence/ca3fc285362eec8a62fe@ca3fc285362eec8a62febb8febea96488ea4aab6199e20f641f361eb8cbe3bde": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Monitor patients on full anticoagulation therapy",
+      "sha256": "9670d64e1f8f8714ef450152aac7cbb7cd51e7d6ad91cfe28cf2a2fa1af4e318"
+    },
+    "study/80s/sentence/8069418a870aca3a668c@8069418a870aca3a668cb36d5bf50914b9b0055119a483dd0f0bd7a617eb1a07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Accumulated injuries lead to an accelerated",
+      "sha256": "3d5f330ffb9828588c0170a8c69601833eaf498dff615f414b67093b7d9dbb5e"
+    },
+    "question/mcq-e2505429368dfde81cea15ac/trap@08d7cd4c55184adff5c42d41bfb17b2e5273d3357b618d9386c556f5e5b5046d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "The total amount of air exhaled",
+      "sha256": "8ea9b3a745e8b79ceea62caf8b4bb7c2838fadad2b8c91aa2a7b3c13b9939cb6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Loss of elasticity of the lung",
+          "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+        }
+      ]
+    },
+    "question/mcq-088114b51963440457aedbe4/option/3@5af707520fb3a99a19a9a6e5d94e9804df0b5690c7c0beb095c7b5bad5ef5c8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "A restrictive deficit is typified by",
+      "sha256": "14e28ed2c5b85b4f6b41db593e7e8d320d8f1b7372b66939c68517c8639662ea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2207",
+          "firstSix": "While the FEV FVC ratio is",
+          "sha256": "8aa0cfa99853b4fb0adb2ce83b24c530129e42f8abfc36096b1a7e6cd2d78cc6"
+        }
+      ]
+    },
+    "question/mcq-72e3ae0b41e7da23ee8ad9df/trap@3ecc8361fb2144429e2300fc491b68a13f6fe8d4108edd4b3b9d36e0c36b4c8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1237",
+          "firstSix": "Collectively these respiratory impairments lead to",
+          "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
+        }
+      ]
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/trap@da633f8a61501a927cb4459f9db5a0bd6763c70aa6f9d3541fc2576829bc31b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+    },
+    "question/mcq-122d9fc74517c768b3d882c2/trap@65b233015660b417a93aa67e2763d02e7e9a1225cf9d0ec0440350fabdcd8372": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The inward pole of the lung",
+      "sha256": "386e14867bd6f3e434fb71f5e340a38b1cef88d7814a969b63b47f8a170ad58d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The net result is that with",
+          "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+        }
+      ]
+    },
+    "study/80s/sentence/686356076bcd1645a18b@686356076bcd1645a18b2851b41dccb95b8e372b8ec232434fb0c2ffcdba2923": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "COVID-19 The COVID-19 pandemic highlights how",
+      "sha256": "b0f30cc324b4db1d1f3252d8eda21ad8ca20c5582f7829ee711e8de1a331058e"
+    },
+    "study/80s/sentence/b3bc6c83f3afdece174d@b3bc6c83f3afdece174defcfe295ec0e251697476c8892e739b96b5c4d0d98c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "IPF does have a classical presentation",
+      "sha256": "4346de589427b49df184737308de2b7ae1240719a0cb76a725dba272aa76d8bb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2262",
+          "firstSix": "HRCT Image Findings Chest CT findings",
+          "sha256": "5ae7976a6be5265819d4d0069b6c490d94c2633d1d4a48d0b0001a9af9c85a69"
+        }
+      ]
+    },
+    "study/80s/row/63089c2a8f9574c28916@86b0f9cf8ddd1105de5cbb32977b1958f39b76cb04d24f1704bf05cea2a0397f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "PA pressure DLCO PaO2 normal PaCO2",
+      "sha256": "ffbe47823bf4e4baedaa0c9bb26a4cb460b134572cb22a4c5d5d12a5133d90a1"
+    },
+    "study/80s/row/b22887ba65ad8643a1f6@b22887ba65ad8643a1f68eccfc1976ec52f9eefd9794d83b8fb013eb15765fc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "As the lungs age the cilia",
+      "sha256": "cb3f8184ff9cce2a60d7fa4a07f08e94a5639c493ff38aef663090454a77a153"
+    },
+    "study/80s/sentence/121aef8a329df0e06ce3@121aef8a329df0e06ce30c82a0fd83da303a8c945d7442d6b7e38c2699104bc4": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Moderate CYP1A2 Inhibitors e.g ciprofloxacin With",
+      "sha256": "bf8006730a7d5da14d890a7669b61a81854aafec438bc488b7875062bc095dba"
+    },
+    "question/mcq-cf86d74fbe8d78a3c1edc512/option/1@2808133840eba9d71e5467ca8e22f66ab01ff0ef63a19c9320864242b051c9c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "The exercise intervention should include a",
+      "sha256": "4c39757562795c08f0d6681c8e328fc54e07253d230810b3f3350643e346216a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1232",
+          "firstSix": "Maintaining a healthy weight and minimizing",
+          "sha256": "cacd6586e60fbd4934b733a574795482288ce0c78e72673bf260a9b207ed9280"
+        }
+      ]
+    },
+    "study/80s/sentence/3bcd16fdfaae1b3dac19@3bcd16fdfaae1b3dac192b6a9e04f8d72e75c63e061f5db9bb199755f46f42ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 2207",
+      "firstSix": "Like lung volumes an individual's maximal",
+      "sha256": "71fd01936945ff745aa2c058194d47cbabc3929d5cb6605e292f949809d2817a"
+    },
+    "study/80s/row/075e73a765f852e0766a@de32777324fdd0bf9ee9077ec75eef673701ffa5ebc651211226ed272f4cdfb9": {
+      "source": "guidelines/NICE-CG163-idiopathic-pulmonary-fibrosis-recommendations.html",
+      "locator": "section: 1.5.9",
+      "firstSix": "If the person has a cough",
+      "sha256": "b0bf0db4f892ea8e99867201cd947b4ed90dfcc3322f64f2cacfe9ead49c1d1e"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/1@e5443c2a1adacafb2dd022dfac3d025ca86c471b0c22de75d53cf2335f3feb88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "With aging and the progressive accumulation",
+      "sha256": "be0b12f0e3b1b6784c186efd3226d1de91279d874eefb67630dd59607794761e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The cumulative result of this is",
+          "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
+        }
+      ]
+    },
+    "study/80s/sentence/d591d0d20b541724fbc3@d591d0d20b541724fbc3d69e58708035d29da2668cc31af28ddc969ffc0eb894": {
+      "source": "guidelines/PMC11625406-2024-pulmonary-function-interpretation-fulltext.xml",
+      "locator": "section: Step 2: identifying ventilatory impairments",
+      "firstSix": "Conversely if VA is normal cell",
+      "sha256": "1744060017697d07e9e9b432476bfd29dc3059b2733ab307bb39126fc5862589",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2207",
+          "firstSix": "Thus DLeo decreases in diseases that",
+          "sha256": "72996e9bdea119f9710a25f505bf673a51af0b98ed2f8eaec276adbb780dacce"
+        }
+      ]
+    },
+    "study/80s/sentence/f69fdf8037fab3201def@f69fdf8037fab3201defbf5bda53dccc3cd98c0d9395e51a7e67bdb6d38eef0e": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "DLco is wellstandardized with valid predicted",
+      "sha256": "514088584df83f8101caccab1dba67e2c3829c6fb9252aecb29e6f701441c19f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2207",
+          "firstSix": "Thus DLeo decreases in diseases that",
+          "sha256": "72996e9bdea119f9710a25f505bf673a51af0b98ed2f8eaec276adbb780dacce"
+        }
+      ]
+    },
+    "study/80s/row/434e8140f9ffeba28d35@4273848f809268d5f1fd662cab1f1c0636aaedbb07da29feebde3c078197c089": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "With aging and the progressive accumulation",
+      "sha256": "be0b12f0e3b1b6784c186efd3226d1de91279d874eefb67630dd59607794761e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The cumulative result of this is",
+          "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
+        }
+      ]
+    },
+    "study/80s/sentence/a3f0fb2357bbf463c0f1@a3f0fb2357bbf463c0f1dd3f47e6f7af34522d6ab3f9fe7c66d1d3928d4293cd": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "In IPF studies Study 1 Study",
+      "sha256": "792cf72b52aff433c423acf17732806c5098cc05c10ccf8d576b48486ac17175"
+    },
+    "study/80s/sentence/c74203e0342b6cf39bc7@c74203e0342b6cf39bc793f8ca0266d5eedd6c326b6b3deae8e40cd014a8c889": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In any older patient who presents",
+      "sha256": "196ca0ced2c6b55d2399eff8a13e72635eca93fe75746438e0e5af312e8e4b11"
+    },
+    "study/80s/row/afb85a48182a0687cebe@a6575b19d368dcf6f2ec8d7002ef5897a165d3c23b314cb6450c05de3a926dcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "As cells age the extracellular matrix",
+      "sha256": "84a3f3acf1c911ee2ba98f8369fe5b4985dd0f6fe3179509479f0dede1a3e3ed"
+    },
+    "study/80s/row/f23df9ec691b99bb9752@f23df9ec691b99bb9752a53c5fcf7ba19137aa76e9b6d91367bc8f2fa1aeaa8a": {
+      "source": "guidelines/PMC7615200-ATS-ERS-2022-CPFE-statement-fulltext.xml",
+      "locator": "section: Lung function",
+      "firstSix": "Thus in CPFE FEV1/FVC can actually",
+      "sha256": "786fe033736c161d245ce1e9f981739388e9d8eef8be21c62b149a82076003eb"
+    },
+    "study/80s/sentence/508229b479ce3263ba74@508229b479ce3263ba745417856dad664bac7d7c8b2ee8c6435e884f45cd199c": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "TLC Total Lung Capacity יורד עם",
+      "sha256": "c5b408819c325d95ac085351c3e9aed6040c19451882bcb2086390a1785ce1d4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The net result is that with",
+          "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Thus the FEV1 to FVC ratio",
+          "sha256": "8c0f52c25792545b4a85cf83950a4d5e40dca388c7ab6e43fd233a502a832d45"
+        }
+      ]
+    },
+    "study/80s/sentence/2585c6219aae2aca4698@2585c6219aae2aca469855cebbe6f90aa666981d0b753daa820fc33f3a3502ec": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "פונה בשל קשיי נשימה שהתחילו בצורה",
+      "sha256": "d35222e029f22ff097f595260d1add16687b2cc67cb9efb70807bc0384573df1",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "בן70 ברקע בריא ללא עישון בעבר",
+          "sha256": "a86f74d94f53b3090fe723cb8d1b0c2b2fd7958ff2ec0a59b891c129a60390ed"
+        }
+      ]
+    },
+    "study/80s/sentence/4e73ea4391f030f0a4cd@4e73ea4391f030f0a4cde7e517a4c6e14edd3b77b314095c8ee4acc3e6777ef9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Additionally the antifibrotics have significant gastrointestinal",
+      "sha256": "7bf4c3fc1f2451b182b2918f758d98f5902a9150bf104eac47b428945b2dcbc4"
+    },
+    "study/80s/sentence/58c679dff6dc43788374@58c679dff6dc43788374ab3774fd7ae3a3c7d271d2ad25864221efa1293eb9c0": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "ירידה ברמת האלסטין ב",
+      "sha256": "abe1ab7045f44fcdb22e91c8920ce32cfd25b26044e000d3143da8f13b7906da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "As cells age the extracellular matrix",
+          "sha256": "84a3f3acf1c911ee2ba98f8369fe5b4985dd0f6fe3179509479f0dede1a3e3ed"
+        }
+      ]
+    },
+    "study/80s/sentence/f8335a2b59d9e71b329d@f8335a2b59d9e71b329d28a4657cb00391a0da18d2e44962753deba22188ec03": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "יש לשלב טיפול פליאטיבי משלב מוקדם",
+      "sha256": "60c5157abeed6af0a81b2ffbf34d6e368d0a4c6005da4d2ac5a06fc7e9f83a3b",
+      "also": [
+        {
+          "source": "guidelines/NICE-QS79-idiopathic-pulmonary-fibrosis-quality-standard.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "People with idiopathic pulmonary fibrosis at",
+          "sha256": "199723f697960a0db8b163b4bfd71b5afea3e249f543e3249c7df4c912455373"
+        }
+      ]
+    },
+    "study/80s/row/ee020894c7caf7cdce8c@92d80aeef7b89e42022f5b467d418f1b2b6cd889a58907917e42d3e9c60e40f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Older patients should receive vaccinations specifically",
+      "sha256": "9fac2fef11ef4fe41eded51dc375046ba9c1a4de6e9f277654a686e1a88d6d64"
+    },
+    "study/80s/sentence/763f3984c247d20a0370@763f3984c247d20a0370b10a0f751b09962f3d901328df75b3c4580be4832593": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "A restrictive deficit is typified by",
+      "sha256": "14e28ed2c5b85b4f6b41db593e7e8d320d8f1b7372b66939c68517c8639662ea"
+    },
+    "study/80s/row/f73aaa980ad72d5366b9@f73aaa980ad72d5366b96620f9fd1bc3553afd2101fc89b839bfd1154a8e24d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In the airways accumulated damage leads",
+      "sha256": "830a33d81ea4908b9a97107920efacbd3cef22f8e0e3b4fdbd5af1dfb03b4b0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "In addition diaphragmatic weakness progresses with",
+          "sha256": "5c686e7abfd39fc823e05155c8c9044eac9889b3745fbb08b50a6b5051c23af8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The final result of all of",
+          "sha256": "02431438fb1b18ee5831eb61a8df7efb8a13423f60e4844863026d905b4f56c3"
+        }
+      ]
+    },
+    "study/80s/row/f1fb87ff805117cd171c@f1fb87ff805117cd171c54619c26c51efb0b770a9042dcec294446a7a0a0815a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "However the reductions in FVC are",
+      "sha256": "12331017151379867d0548193c50c6d69db00369fa0525e2ab68aa227cd4d9ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Thus the FEV1 to FVC ratio",
+          "sha256": "8c0f52c25792545b4a85cf83950a4d5e40dca388c7ab6e43fd233a502a832d45"
+        }
+      ]
+    },
+    "study/80s/row/ff93c6aa748f66333cd1@ff93c6aa748f66333cd1d81cb528170aff121e50f9710e4e55293ab53d85bca1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The inward pole of the lung",
+      "sha256": "386e14867bd6f3e434fb71f5e340a38b1cef88d7814a969b63b47f8a170ad58d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1237",
+          "firstSix": "Collectively these respiratory impairments lead to",
+          "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
+        }
+      ]
+    },
+    "study/80s/sentence/137cb8e3db050a3dcd2d@137cb8e3db050a3dcd2dd72a7028f44216007826986e36ddc22223b8e75f99b3": {
+      "source": "guidelines/NICE-CG163-idiopathic-pulmonary-fibrosis-recommendations.html",
+      "locator": "section: 1.4.1",
+      "firstSix": "Measure the initial rate of decline",
+      "sha256": "675f60b7700e3528c0cd4a569ca2d9620c96e2627561f73bcce4fe14bab99f14"
+    },
+    "study/80s/row/e90e1134e838fa1f5b15@e90e1134e838fa1f5b15acf65631f9e22a0ff923e61f3958f603cf83b23a9673": {
+      "source": "Harrison 22e",
+      "locator": "p. 2207",
+      "firstSix": "FVC in normal subjects decreases approximately",
+      "sha256": "62717b346ebe6597ef89d84e24aa07f3c63e0dfab0314dad35a702dd7ec82fc8"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/2@9f01b63370f01b5e10d3d0f6972e67369892146b0c2eb768e54e2e96b03208e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In addition diaphragmatic weakness progresses with",
+      "sha256": "5c686e7abfd39fc823e05155c8c9044eac9889b3745fbb08b50a6b5051c23af8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Loss of elasticity of the lung",
+          "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+        }
+      ]
+    },
+    "study/80s/row/d6cbaacb8c9011bf91dd@d6cbaacb8c9011bf91dd194f46ee31c40b3900d11d39278312c881c6a6a9e1f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Reduced diaphragmatic strength also reduces the",
+      "sha256": "8e17d2733ca168cf456d6a4bc2afc67db52b26083d2fd4c5ac3a74ff07a978ed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Loss of elasticity of the lung",
+          "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "However the reductions in FVC are",
+          "sha256": "12331017151379867d0548193c50c6d69db00369fa0525e2ab68aa227cd4d9ef"
+        }
+      ]
+    },
+    "study/80s/row/e77fc98dfae7be42893c@e01d5f4a47c1d2b64782d2e7f12b0ad0e85201d3f565417bac2293a68a392340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "However the reductions in FVC are",
+      "sha256": "12331017151379867d0548193c50c6d69db00369fa0525e2ab68aa227cd4d9ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Thus the FEV1 to FVC ratio",
+          "sha256": "8c0f52c25792545b4a85cf83950a4d5e40dca388c7ab6e43fd233a502a832d45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The cumulative result of this is",
+          "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
+        }
+      ]
+    },
+    "study/80s/row/c1c20966a6dc091e0492@c1c20966a6dc091e0492223357188e0cfe9619a2bca5cbae5feadbc596d8a1c7": {
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml",
+      "locator": "section: Diagnostic modalities",
+      "firstSix": "Bronchoalveolar lavage and lung biopsy are",
+      "sha256": "da01a3e4c326c6504debb154821b0b1bb7e684193e79ce7067ff1da3e9c28a86"
+    },
+    "study/80s/sentence/7865527a549cc63efa49@7865527a549cc63efa49d521fd3ec6fb5f60a7af663f125a9e892fe7ba90f828": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "The older patient's adaptive immune system",
+      "sha256": "671e327b957f9c2fce4ad9630da0be381eb2858bfbf13030b7867a1dc0c912cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1232",
+          "firstSix": "This failure of the adaptive immune",
+          "sha256": "f4b2163119233196d37c14f66d24549a49c03ae02f655fa76f1fbe112b370141"
+        }
+      ]
+    },
+    "study/80s/sentence/a733128f525bedf8906d@a733128f525bedf8906d6a4e0288d408f88941a5dff5df5171d6cc9cebc19bd0": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "ירידה בתאיMemory T ג",
+      "sha256": "d5e902e3a59ebbf2ac3b1ad93c954e0294380eda8749500b2120333a4833c088",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "Over time the body acquires more",
+          "sha256": "4c92f6a3493325b4bb3e567cf457255ba4c43ae45b8d6b28fb6c2a412dcc7517"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "As the lungs age the cilia",
+          "sha256": "cb3f8184ff9cce2a60d7fa4a07f08e94a5639c493ff38aef663090454a77a153"
+        }
+      ]
+    },
+    "study/80s/sentence/16f1cbfe85565c17661d@16f1cbfe85565c17661dc147442200a40029fbbbfbaa09c35be38eb2415cb3a9": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Definition of PPF",
+      "firstSix": "Absolute decline in FVC 5 predicted",
+      "sha256": "25c24ce381af36e2bb4c9613fdc9f5bb59884a137b453d7e5518a04ab3d4b0f9",
+      "also": [
+        {
+          "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+          "locator": "section: Definition of PPF",
+          "firstSix": "Absolute decline in DlCO corrected for",
+          "sha256": "7c7ff838af938f23672b1e6d53427a2ed9520421f2ce2bc512ea92af00f60d01"
+        }
+      ]
+    },
+    "study/80s/sentence/b99f95493ed954dccd1a@b99f95493ed954dccd1ade3dcf00a1597dd2194df2df2d0008c6b4f707d5abd2": {
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+      "locator": "section: Definition of ILA",
+      "firstSix": "We define ILAs as nondependent bilateral",
+      "sha256": "aa6c5f863586c1ce2070f520bdf001232db929769f0ce09030865535ef78db47",
+      "also": [
+        {
+          "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+          "locator": "section: Definition of ILA",
+          "firstSix": "Nondependent refers to parts of the",
+          "sha256": "93be0ce3aec8b2b542a6de498366fb7ac4e67a61390daf7cd1dff1ed74f62fa5"
+        }
+      ]
+    },
+    "study/80s/sentence/8c1c7b1253a82f9468e8@8c1c7b1253a82f9468e840ed6e4cdcc66469d7f23ac2f75a915eb131008addfe": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Treat patients at first signs with",
+      "sha256": "e894772345d34abf455733fe2453028805628624758240e582967721d0902f7b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "Gastrointestinal disorders Diarrhea 62 18 Nausea",
+          "sha256": "03023c1e1f7e1fcf2b4338baa220468a1b54de80670b24506e1f254c502a7767"
+        }
+      ]
+    },
+    "study/80s/row/a7a74a6deb5480ac07e4@715a52b14c83aae78b8abb25a5f20667a230b1ef42116428eeb0003d5196fd4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2263",
+      "firstSix": "Physical therapy and supplemental oxygen when",
+      "sha256": "6f01ed230462829d808e7ba3d77d00efbae35030787e1743dd2eeba09070ab2e"
+    },
+    "study/80s/sentence/536f596e4d6680a4ae06@536f596e4d6680a4ae06845d221ae32d885e87ec054efba5cf4bf67a73564cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Thus the decision to initiate or",
+      "sha256": "664d7a7d8d9c27e016f43e59b4b80b4981daa96e7a0fd8a19447501c9e29262d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "As such these medications may not",
+          "sha256": "212836cca9046871119d0e4c9bdd5c9b45a58cdbb36ce47339b41f88755fd094"
+        }
+      ]
+    },
+    "study/80s/row/5f1d998a9dfcb663a9ad@145bdb6e69c5c9513e44aefa17938af99be85d87a9a1329ec508c0dcbfa3b0a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1233",
+      "firstSix": "With aging the recovery process can",
+      "sha256": "ce56dae41ee62fea8a45a20f778fbeb2ef2dc25f7fba1be43314041398ebb06f"
+    },
+    "study/80s/sentence/b2f3084605e9f3daaf7d@b2f3084605e9f3daaf7d135d1dd04f170c0e34c8679dceaaab90a302054d81ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Patients with IPF most commonly present",
+      "sha256": "23a4d6f0e30725d9f52a59fe41306ddcc1ab84ae817457b423eaa05038b8d769",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2260",
+          "firstSix": "2260 Clinical symptoms Gradual onset of",
+          "sha256": "8c98f8fb07841c1c550310ac8a46982188d08aa192ce01969924e0bb076cb253"
+        }
+      ]
+    },
+    "study/80s/sentence/1a7482e5c1d5efb69e31@1a7482e5c1d5efb69e31592f786f17fc84c5bf4f75f16b49a573d27431a9668d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "Chest CT High-resolution CT HRCT chest",
+      "sha256": "6e8233c3b5a195c7f213d60b351f9c83be26bd2bd6a74fa3e04aa23ab7d11c34",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "PFT usually reveals reduced TLC and",
+          "sha256": "9a00fcbaf24b0c83ad61a4dac17dd90f628ed7c76970612299c324d7e599cbea"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Patients can also have cough fine",
+          "sha256": "60d4395bf64e09281e1000282e570232fb8b035ff1579bdc50f3e58be87b11ec"
+        }
+      ]
+    },
+    "question/mcq-591659c57c2515347659619c/option/2@baecb4ab474a3e5ae38486049fff3b8061fe33b54982b60df641792429504af0": {
+      "source": "guidelines/PMC11625406-2024-pulmonary-function-interpretation-fulltext.xml",
+      "locator": "section: Step 2: identifying ventilatory impairments",
+      "firstSix": "Conversely if VA is normal cell",
+      "sha256": "1744060017697d07e9e9b432476bfd29dc3059b2733ab307bb39126fc5862589",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2262",
+          "firstSix": "A restrictive deficit is typified by",
+          "sha256": "14e28ed2c5b85b4f6b41db593e7e8d320d8f1b7372b66939c68517c8639662ea"
+        }
+      ]
+    },
+    "study/80s/sentence/5e63057c879961dad64f@5e63057c879961dad64fdec20a4f9bf86fa44a609fea87812d5993b1432115d9": {
+      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
+      "locator": "section: Lung function",
+      "firstSix": "The estimated rate of decline in",
+      "sha256": "f40a9cc4a693ea5f21a8bdf7fa312767213e6d6bb6fe0cc40222add2dd8595a4"
+    },
+    "study/80s/sentence/3e66a70a5b7f52609fdb@3e66a70a5b7f52609fdbf8c091c6fabd3864f94a67839948d609a07ec8da7c22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The most common form of ILD",
+      "sha256": "40be0061c33db4c8c155d0f9df82a7423e33b50ff12faec39168530c276b698a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The exact etiology of IPF is",
+          "sha256": "759dac80ce2334cb1131829128b2a8c5e3e21fa84f0fbba22a7ce55f8db5c735"
+        }
+      ]
+    },
+    "study/80s/sentence/b6a772e012d396d75575@b6a772e012d396d75575a2687b7604223eae50911f518afaf9b183161f6f46c6": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Treat diarrhea at first signs with",
+      "sha256": "72c4f3f07a8f62b031b1b525d69474ecd01e81a108099944e5f5280272b98d28",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "OFEV treatment may be resumed at",
+          "sha256": "b67494e4d1e1bf43b0a55edd54eda3eceee2d2d0739655fc202863e30fd40203"
+        }
+      ]
+    },
+    "study/80s/sentence/5a5dda981e84765e7ea5@5a5dda981e84765e7ea5689e98412bf1dddad164291323995d59d262b98f3b6a": {
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+      "locator": "section: Follow-up Assessment",
+      "firstSix": "11.We suggest that patients with ILAs",
+      "sha256": "c4eeaac9499a0391e8b70f7c26a7747c50ee4591eec58526d03c095ed01e3f68"
+    },
+    "study/80s/sentence/cec9c4fdf4f3b57bf118@cec9c4fdf4f3b57bf1182d330962d6432e9e2ac05bcd8f99a8093112420ea3ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Patients can also have cough fine",
+      "sha256": "60d4395bf64e09281e1000282e570232fb8b035ff1579bdc50f3e58be87b11ec"
+    },
+    "study/80s/sentence/6f83d7878914231a82d8@6f83d7878914231a82d8ce009dc1637ea8fdc210e9e310f0c66870a59971cd86": {
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml",
+      "locator": "section: Acute Exacerbation",
+      "firstSix": "Supportive measures such as oxygen therapy",
+      "sha256": "faa6076108a5166b3f4178d85f6f912e6cc77225dd74fecad6879a24f846461d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "In addition patients with IPF can",
+          "sha256": "2a783cee601112c6ff075c5cbe04c7b32994db287db7a424507a4159320333e5"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2265",
+          "firstSix": "Acute exacerbations are characterized by an",
+          "sha256": "3cccf049108eb00848c99253d1fa77d3c86d58e3b6beef126a47253cd59528bc"
+        }
+      ]
+    },
+    "study/80s/row/5d890402fca2841f8014@9be92d891ef782d880335b16d00e54283851c9f367f89c7ca267068cabfcf629": {
+      "source": "Harrison 22e",
+      "locator": "p. 2230",
+      "firstSix": "However in more severe nonfibrotic and",
+      "sha256": "693ad885d247cfa1c05f888df2eb2019efa8f89eaf84046d5a0a755bd9a5c357"
+    },
+    "study/80s/sentence/0efc6e21523e49faeb92@0efc6e21523e49faeb92192f8422e1f02131577e077f11d45a6da80f144f87a2": {
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+      "locator": "section: Screening",
+      "firstSix": "Vote Approved by 36 of 37",
+      "sha256": "cfd1ab175a7b3a2aca624ca7610ba44c77b4da5fe31a7fe0aa6d622414805942",
+      "also": [
+        {
+          "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+          "locator": "section: Screening",
+          "firstSix": "Remarks FPF is defined by at",
+          "sha256": "28703fb14a9f84aea20fa45e5fbaae6bde2bca63328ac19ed5eef76ae87e8550"
+        }
+      ]
+    },
+    "study/80s/sentence/2a9dc8f677cd62192726@2a9dc8f677cd62192726be730242e6d98c68578e1d61273b46c0af4f0a044e62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The net result is that with",
+      "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+    },
+    "study/80s/row/429c825fae5f51056816@1c2cce8ff308b77dcf0744b8928d76a55831c69b5786c82ec4126bc691db9935": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In addition patients with IPF can",
+      "sha256": "2a783cee601112c6ff075c5cbe04c7b32994db287db7a424507a4159320333e5"
+    },
+    "study/80s/sentence/bf39d958269f2ccd5be7@bf39d958269f2ccd5be707182896baad5df53bcdcb1b5af093f2ee9326f3a84c": {
+      "source": "guidelines/PMC6794117-ATS-ERS-2019-spirometry-technical-standard-fulltext.xml",
+      "locator": "section: Bronchodilator Responsiveness Testing",
+      "firstSix": "Inhaled corticosteroids and leukotriene modifiers need",
+      "sha256": "3801f1dfa6583569ac40a565bd5a41d267afc3d5cafb618092dda92fbcb2a6bb"
+    },
+    "study/80s/row/41243478d028ac75ec07@f6c5f99ab3bcd50403ac7379056345587b222d506a01308990f5e670b327f5a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The antifibrotic medications slow the progression",
+      "sha256": "40c82becc0957bce65a1229c39fffe291614064adc9d04cb5888887d7a35cbd6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "As such these medications may not",
+          "sha256": "212836cca9046871119d0e4c9bdd5c9b45a58cdbb36ce47339b41f88755fd094"
+        }
+      ]
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/0@2bb09cdb6031fe31ffdd4d0ded6162fddb7ccc040b4e3972164c5397d6c4a191": {
+      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
+      "locator": "section: Lung function",
+      "firstSix": "The estimated rate of decline in",
+      "sha256": "f40a9cc4a693ea5f21a8bdf7fa312767213e6d6bb6fe0cc40222add2dd8595a4"
+    },
+    "study/80s/sentence/0357dda6c2a1a3a272dc@0357dda6c2a1a3a272dc28ea8da340b0d860675d6797c28a21e8fd8fedba2517": {
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+      "locator": "section: Definition of ILD",
+      "firstSix": "Definition of ILDDefinition of interstitial lung",
+      "sha256": "9c762586e618bfd24b8d2217926936a37e89a471d3771ff8189fd8b1ec1349bd",
+      "also": [
+        {
+          "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+          "locator": "section: Definition of ILD",
+          "firstSix": "The key imaging criterion used to",
+          "sha256": "77ea4f2b889aacadc2832e3d777baf10b6e2878219e6db9f1743d421f1594293"
+        },
+        {
+          "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+          "locator": "section: Definition of ILD",
+          "firstSix": "Though unusual it is possible to",
+          "sha256": "91a3a0f460f19d1b2c9b3f4a84a7d8f2127ac021589c3c23d4b0f084886dc4d2"
+        }
+      ]
+    },
+    "study/80s/sentence/1f37792afef0b9eb1e40@1f37792afef0b9eb1e40041616750638c9ed3f2d14982180a305b14fb0191853": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Maintaining a healthy weight and minimizing",
+      "sha256": "cacd6586e60fbd4934b733a574795482288ce0c78e72673bf260a9b207ed9280"
+    },
+    "study/80s/row/a7a74a6deb5480ac07e4@80be50e97bb2872660b55a061eda97506790fc934cf60a67ad54d966f1590867": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Question 4: Should long-term oxygen be prescribed for adults with ILD who have severe chronic resting room air hypoxemia?",
+      "firstSix": "No significant difference in mortality between",
+      "sha256": "defa1e463c610d6c83de02170ceb6f6b271bd2c99655b9d88bd1b004ba38163f"
+    },
+    "question/mcq-e2505429368dfde81cea15ac/trap@a91bb7954d8380b4d4f635b42b2e214e4a0a9fb2dab4d7a1c61b59e483fe4fee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+    },
+    "question/mcq-72e3ae0b41e7da23ee8ad9df/trap@30b6ca0a9e78d20f58640de88b7f27454106f5317febe90e4451ed5b7e279279": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The final result of all of",
+      "sha256": "02431438fb1b18ee5831eb61a8df7efb8a13423f60e4844863026d905b4f56c3"
+    },
+    "question/mcq-122d9fc74517c768b3d882c2/trap@98722115aacd07cb767a67de5432c8c9cca89596c9fc3def06f9933524f8bbb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "At the same time however the",
+      "sha256": "f16e3705d5f6bb6c761b42bab9c8ccbd8a459958493f837c87924f4d9e337a4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "These processes reduce TLC with age",
+          "sha256": "06e9f938dbd73689da7ae1efdfdbcf161271740dd1ab6836313936c30965cc3f"
+        }
+      ]
+    },
+    "question/mcq-b51ad3fe1826ffb8741047b1/trap@f3c0a60d43baa6d3d13471ae7548d7fe0e04d04c586105b782c0eb54abe42f1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "In addition the pool of naïve",
+      "sha256": "a1c9573b6e874bda858aa91bb127193e3988ccfdd4b343e9fc52bc835a818e83"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/trap@d932bd7efe6ea83004451b58cdb9c3f1224e87ed225f842f6907e52fc1f2c999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+    },
+    "study/80s/sentence/1dc81ebb4a443e8fad5a@1dc81ebb4a443e8fad5ae1694b2ed0e4e031189380ad58718c4f38d10a39f76e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The most common form of ILD",
+      "sha256": "40be0061c33db4c8c155d0f9df82a7423e33b50ff12faec39168530c276b698a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The exact etiology of IPF is",
+          "sha256": "759dac80ce2334cb1131829128b2a8c5e3e21fa84f0fbba22a7ce55f8db5c735"
+        }
+      ]
+    },
+    "study/80s/row/41243478d028ac75ec07@5b3279d87cd2be10069f6beb91202c12d42f8d954dc229ece5b933778edcd161": {
+      "source": "Harrison 22e",
+      "locator": "p. 2263",
+      "firstSix": "have suggested that antifibrotic therapy may",
+      "sha256": "6319a6679659fc5c808e1ea6a6ba8020b5965728e8a56f9ca26ee524123f2f11"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/1@880036093f284a9faf8eeab394257b75c95a40f60ab78fefad00bd43f317b5ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "Mild arterial hypoxemia is often present",
+      "sha256": "07e9ad0a117551d4e872cbd77c2afd5a371aacf51beee4b9182214844153cc46"
+    },
+    "study/80s/row/a9b32ee8f161e30db292@a9b32ee8f161e30db292f37b215e6bf10bccc1c44b6b5556774b7704cda3590a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "For example enlarged hilar lymph nodes",
+      "sha256": "1920718d2349a988b7134cd16aa6e1c78e30c0b2a9fbf46c970ae678bb4ba988"
+    },
+    "study/80s/row/ccbd4afe2687493b06d8@ccbd4afe2687493b06d841a8a03068d183a6acac34667724a8e37866c5698032": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Maintaining a healthy weight and minimizing",
+      "sha256": "cacd6586e60fbd4934b733a574795482288ce0c78e72673bf260a9b207ed9280"
+    },
+    "study/80s/sentence/978e2b4c845c508acfdc@978e2b4c845c508acfdccfb00d9f6b7c1780276a1d50dc1c7a76418b32669d73": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Conduct liver function tests ALT AST",
+      "sha256": "bf772436b5cb903ebe43ce4efa84970c2659293c440871ee10a13bea9dc81e17"
+    },
+    "study/80s/sentence/4f4ce068e2969350e3e5@4f4ce068e2969350e3e59811505a067b1f64f940a36bb76547dd69e63a89f9df": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Conduct liver function tests aspartate aminotransferase",
+      "sha256": "f4b25d4c951345195869a416d2e9b806121f6856ceead4ad2f2e013f72ea1637"
+    },
+    "study/80s/sentence/ae9eb1a330f29bfd2229@ae9eb1a330f29bfd2229642e75d4d5fc4ac1c3ccd044fe7e26289bf82abde69f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2263",
+      "firstSix": "In contrast treatment with immunosuppression which",
+      "sha256": "9b6855fccb6daf5afd2454d7e0a3b9edc2e94f7a62bb544a35c1378225e1f08c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Primarily a fibrotic disease IPF treatment",
+          "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e"
+        }
+      ]
+    },
+    "study/80s/row/8d28160bb860adffc10d@679dcc396381cfeb33b12fea25eb83e6c227b96eebf8e46d854696198b5833b0": {
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml",
+      "locator": "section: 2) Pulmonary hypertension",
+      "firstSix": "Patients with IPF should be evaluated",
+      "sha256": "6fae3ae9eab6845b72978966e77d8d99c82ce6560c4e3d1873516e650be1518e"
+    },
+    "study/80s/row/0bbfcbe246422908c9b6@0bbfcbe246422908c9b6cf3bcbf38397674e2191fbdbd5779293be6adeaa51cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "In this situation preserved inward recoil",
+      "sha256": "a8d230a979e20621108348b80e06fcaf02604c5c2d6facd895395875dcb05c21",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2205",
+          "firstSix": "Because respiratory muscle strength and lung",
+          "sha256": "6c02fc8da081e0e5a19dc44f3c7487cddc3a43ff3d9726821f40865b1c9efeb0"
+        }
+      ]
+    },
+    "study/80s/row/dd63b7fb6203c91527cd@dd63b7fb6203c91527cd0bb580b5e50a9b9f052eb14bdd4b34e56170908ccdf3": {
+      "source": "guidelines/PMC11625406-2024-pulmonary-function-interpretation-fulltext.xml",
+      "locator": "section: Mixed ventilatory impairment",
+      "firstSix": "4 The decrease in FVC is",
+      "sha256": "89ec7f8e29a2a0bb6276a1135ff7e2f61a902ed00c10fbfa3d235be2bf94352d"
+    },
+    "study/80s/row/b9966fa130c800ef3b03@b9966fa130c800ef3b03fc0b07a3bd49e2fefe76a3f21401b4921f3e1c9c47ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Ventilatory Restriction due to Increased Elastic",
+      "sha256": "bb5922c6d4be54ce1017e48201ccf66113d68d9efc7ddfc260005f1ee3f6f064",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2205",
+          "firstSix": "Destruction of the pulmonary capillaries by",
+          "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2262",
+          "firstSix": "A restrictive deficit is typified by",
+          "sha256": "14e28ed2c5b85b4f6b41db593e7e8d320d8f1b7372b66939c68517c8639662ea"
+        }
+      ]
+    },
+    "study/80s/row/1704534fc05f40014390@1704534fc05f4001439031a14905955802f32f8d2cfd0f62408ad4b725debaa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "At the same time however the",
+      "sha256": "f16e3705d5f6bb6c761b42bab9c8ccbd8a459958493f837c87924f4d9e337a4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "These processes reduce TLC with age",
+          "sha256": "06e9f938dbd73689da7ae1efdfdbcf161271740dd1ab6836313936c30965cc3f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2205",
+          "firstSix": "Destruction of the pulmonary capillaries by",
+          "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+        }
+      ]
+    },
+    "study/80s/row/bf9ab3592a263e721cad@bf9ab3592a263e721cad33f4e45ec4149b909676e6074332fdfe7ae14648a8fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "2206 Restriction due to Restriction due",
+      "sha256": "b1b815bd77b697592647f2d5bdee8d607f527358ee25abca399eeacee9de3ceb"
+    },
+    "study/80s/row/04fa13abf4d16272b0a0@04fa13abf4d16272b0a0c5d3e8ef142d940c45882b438b70fe02371e42334ba2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "2206 Restriction due to Restriction due",
+      "sha256": "b1b815bd77b697592647f2d5bdee8d607f527358ee25abca399eeacee9de3ceb"
+    },
+    "study/80s/sentence/06e1e4d09ba9d63f9aee@06e1e4d09ba9d63f9aee8bab0b3b71944ba225733b98f23f377c1242541b142f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "PFT usually reveals reduced TLC and",
+      "sha256": "9a00fcbaf24b0c83ad61a4dac17dd90f628ed7c76970612299c324d7e599cbea"
+    },
+    "study/80s/row/83d6046c336dcb152b0c@2bd860765212878c0f935361af1a5140b8f5b2d365f229751a57fdc6455599f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "As such for suitable patients diagnosed",
+      "sha256": "a64f8138bf5e2a8edd962d77b7ba6a30bf4b8dea5a903a124508dcaa63cba380"
+    },
+    "study/80s/row/e77fc98dfae7be42893c@a30587134792062df1736fc7b532dabfe6cde1fa33f805c953b3b6abeb4696d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1237",
+      "firstSix": "Collectively these respiratory impairments lead to",
+      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
+    },
+    "study/80s/sentence/1a9958b64096fe7c9ae4@1a9958b64096fe7c9ae460262aefa3efd68615c81c6b222efe6cbef4e24c89fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1229",
+      "firstSix": "For many patients this decline never",
+      "sha256": "53fb62103aa92d737d2aa5abfed7e93885ea11d22e9e5e9bb98cb36f36b633b7"
+    },
+    "study/80s/sentence/322a805b773fa03b4878@322a805b773fa03b4878c4271058cf9528cf08810ca3d6756e64f43d3c459bbd": {
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+      "locator": "section: Baseline Assessment",
+      "firstSix": "Vote Approved by 39 of 39",
+      "sha256": "d6604897092b1d1b9a6615d5f8f6b196bf8d458a767a23a1a71c4600979d4069",
+      "also": [
+        {
+          "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+          "locator": "section: Baseline Assessment",
+          "firstSix": "Remarks PFT is defined as the",
+          "sha256": "258a3952ac3ac84456f3b4310cc2d8d9191de7377be2489645854dd6caaa4b78"
+        }
+      ]
+    },
+    "study/80s/sentence/f91ef027db94f9d40611@f91ef027db94f9d40611d8fc81947b7fd5ca995ba1601984d886ab6f3ea24d25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Lung Volumes At the end of",
+      "sha256": "33590f839e7a01f32e143d95da7ec05b7cad1799f251b28c17347b7397051f63",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "However the PFT lab can use",
+          "sha256": "5fbb44459a9022c1d72f86d2784851a6b83c61f20b4e10e5fb3212e128085eca"
+        }
+      ]
+    },
+    "study/80s/row/c535a3f1f512ba20bd39@c535a3f1f512ba20bd39ca759f890215188755914fe432bb6c3cb4dfaa3aed7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Over time the body acquires more",
+      "sha256": "4c92f6a3493325b4bb3e567cf457255ba4c43ae45b8d6b28fb6c2a412dcc7517"
+    },
+    "study/80s/row/8d28160bb860adffc10d@b206ba0e1d5a35fa7a5d8483b4e0733c63b4de7420c29116235c2ed3abfe5eb8": {
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml",
+      "locator": "section: 2) Pulmonary hypertension",
+      "firstSix": "Patients with IPF should be evaluated",
+      "sha256": "6fae3ae9eab6845b72978966e77d8d99c82ce6560c4e3d1873516e650be1518e"
+    },
+    "study/80s/sentence/f6fb991ca14696296e30@f6fb991ca14696296e3068961407fdbbe03bdb36b2bc086cabbdcfe7262e4fe9": {
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml",
+      "locator": "section: Management of SARD-ILD",
+      "firstSix": "1C SoA 95 In SSc-ILD we",
+      "sha256": "e06234bc9dc91eb57d8936b5f74fade5954572216a500fa1520b3a0f1a8674ba"
+    },
+    "study/80s/row/434e8140f9ffeba28d35@4fa832e196ba779aa2b2769660c92f7d2374509d9e9d45bde777164c9448234c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "This results in greater amounts of",
+      "sha256": "15ff2287141485e907f8fd180d31f471beb0bbb85010c47edc29dbbcd281aa2d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Blood flow which is greatest at",
+          "sha256": "e64de3d793262a4b4a413d0250b5a005478a8949484c379b674885807fc16fd6"
+        }
+      ]
+    },
+    "study/80s/row/429c825fae5f51056816@0332d8b22cf746d28b3aa6c0a09ecb4359efd3dc94fe9447951670f195f2490f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2265",
+      "firstSix": "Acute exacerbations are characterized by an",
+      "sha256": "3cccf049108eb00848c99253d1fa77d3c86d58e3b6beef126a47253cd59528bc"
+    },
+    "study/80s/row/2aca0518b95cce246837@2d787c9ad8df3e9e9cfac0a50b55b2386b7f883045b5bb2c84327da3f0046d89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "In addition the pool of naïve",
+      "sha256": "a1c9573b6e874bda858aa91bb127193e3988ccfdd4b343e9fc52bc835a818e83"
+    },
+    "study/80s/sentence/8418a29b61fef6e013bf@8418a29b61fef6e013bf42aa135ac65a28494ba4f6397348768d9432d656ba75": {
+      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "In patients with idiopathic pulmonary fibrosis",
+      "sha256": "47a38efa8261017cb0a6df78dc3a347bcd7309e8b53f51af8c92ee582139f7c1"
+    },
+    "study/80s/sentence/e7323173080392a96e05@e7323173080392a96e054a555a2d44756d5af05c5d0d62c2588d46f35647cb23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The antifibrotic medications slow the progression",
+      "sha256": "40c82becc0957bce65a1229c39fffe291614064adc9d04cb5888887d7a35cbd6"
+    },
+    "study/80s/row/41243478d028ac75ec07@3dd574af5d1515ccedf9a4960339ac98c6ded67246cc2dde51cc849aa8cc4749": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The antifibrotic medications slow the progression",
+      "sha256": "40c82becc0957bce65a1229c39fffe291614064adc9d04cb5888887d7a35cbd6"
+    },
+    "study/80s/sentence/c736816f07a4e5578066@c736816f07a4e5578066bf3952dff05308bffdc7fee97d2cf6428c8a6564ead4": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "b4c4bb68364980d56d7ac6448610ea49833170f317094b9af3f10d7ee485b600"
+    },
+    "study/80s/row/9c32e346e15a3b930c7d@7974c2f7cd2407ce952e9d39e13f73a48c5e16c3151b955b44b90c9838dfdcbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Exposures like these trigger a proinflammatory",
+      "sha256": "10820d832d90af2b94c5a42608165c4c80b1d6a2fedeaff0634cb69b79340fc5"
+    },
+    "study/80s/row/ee020894c7caf7cdce8c@12e3df5b48cb81541948a012d56e225c9fa9bbe69d2c0c54348a56cf6362d8c6": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "במקרים אלה יש לתת מנת חיסון",
+      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+    },
+    "question/mcq-b51ad3fe1826ffb8741047b1/trap@f9571b0ca919f8d1644bfa87f8a473b8b70d5c3960944e8636281a768d60902d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Over time the body acquires more",
+      "sha256": "4c92f6a3493325b4bb3e567cf457255ba4c43ae45b8d6b28fb6c2a412dcc7517",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "In addition the pool of naïve",
+          "sha256": "a1c9573b6e874bda858aa91bb127193e3988ccfdd4b343e9fc52bc835a818e83"
+        }
+      ]
+    },
+    "study/80s/sentence/25decc76251a72e66c99@25decc76251a72e66c99753b7a445e6f7638ef68482f55430ab5154c623ecbef": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Nintedanib",
+      "firstSix": "We suggest nintedanib for the treatment",
+      "sha256": "c32704cf042b2ee2df4f3336167d0813a295b21d8939441934689694ee8b968a"
+    },
+    "study/80s/row/63089c2a8f9574c28916@65fe9f490eb082a737ef6b91b69f6ac3259a3899250e51b6b9d53b95c120ba7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "ePaO2 declines from an average of",
+      "sha256": "a4353c3ea51b1370a9a1ec53b29fea78c4d88955b68dcfc7d1d7a7862ebf08b5"
+    },
+    "study/80s/row/a7a74a6deb5480ac07e4@6e4f0fd24013841521a4698cfd3aca35a1097ecc6f4b38bf1b0d68a90340e66f": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1229",
+          "firstSix": "Best practices for pulmonary care of",
+          "sha256": "630bada0534767a5337751c5ae0cae15575f16d08fa875ad45c416f9101d8a30"
+        }
+      ]
+    },
+    "study/80s/sentence/81277f02630f82121f2d@81277f02630f82121f2d0cbe3cc8c9a53e60b2b0f3ee0277b52c4aadbf5df3c2": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
+      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52",
+      "also": [
+        {
+          "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+          "locator": "section: Question 5: Should ambulatory oxygen be prescribed to adults with ILD who have severe exertional room air hypoxemia?",
+          "firstSix": "Implementation considerationsWe defined exertional hypoxemia as",
+          "sha256": "9fa0a767addcafba6e41d0c86548569404a99f435d4e78498fd19fceefd8a54d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "LTOT worn more than 16 hours",
+          "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010"
+        }
+      ]
+    },
+    "study/80s/sentence/7213033332bdc5a846d1@7213033332bdc5a846d1ce9513c3183c042a93231d746433f330e845bf384ab0": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "יש לשלב טיפול פליאטיבי משלב מוקדם",
+      "sha256": "60c5157abeed6af0a81b2ffbf34d6e368d0a4c6005da4d2ac5a06fc7e9f83a3b",
+      "also": [
+        {
+          "source": "guidelines/NICE-QS79-idiopathic-pulmonary-fibrosis-quality-standard.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "People with idiopathic pulmonary fibrosis at",
+          "sha256": "199723f697960a0db8b163b4bfd71b5afea3e249f543e3249c7df4c912455373"
+        }
+      ]
+    },
+    "study/80s/row/800d53f2fb789dd01fdf@800d53f2fb789dd01fdfd1e6b8d119895cbe78bc69face8c12ff6237d7b3fe83": {
+      "source": "guidelines/NICE-QS79-idiopathic-pulmonary-fibrosis-quality-standard.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "People with idiopathic pulmonary fibrosis at",
+      "sha256": "199723f697960a0db8b163b4bfd71b5afea3e249f543e3249c7df4c912455373"
+    },
+    "study/80s/row/f1e7a584ff0cb8f84d4d@0e12d03b8ffb4ccc41abd7d7216176adb25958ef25b658a9094b6a023b90dd70": {
+      "source": "Harrison 22e",
+      "locator": "p. 2263",
+      "firstSix": "C Cryptogenic organizing pneumonia Chest CT",
+      "sha256": "216e639c40e8043df5d0ee0b0349a66e111d75800cd14e2a00ca7c19724fab1a"
+    },
+    "study/80s/sentence/56d0d4288c80fab63642@56d0d4288c80fab636422313f4e8ccb28b051de6b41fdde54232b1e8c975e1ed": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended daily",
+      "sha256": "3e50d35b365a1f8f1e0218d6347d44e2a7c494b395a5a4561b359621326dd8fa",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.3 Dosage Modifications due to Adverse",
+          "sha256": "8290efb0875baaca284a1e29a0cd0f1bdd9a7e9f754e6052017d6451d76487d5"
+        }
+      ]
+    },
+    "study/80s/row/b3deebc3b37aa9d706ee@b3deebc3b37aa9d706ee5ac3f60613a370be223f0102f13d69f2fd32d62e22cd": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5"
+    },
+    "study/80s/row/ee020894c7caf7cdce8c@f00d7b4421157bace70f21391642972ae081d6bacf1b69230963a31f9978b5b4": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+      "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
+    },
+    "study/80s/row/f1e7a584ff0cb8f84d4d@ec2044de22bd7dcdd7b2ac3408c56d62706c8a7c33ab46c85d2059a85866cd34": {
+      "source": "Harrison 22e",
+      "locator": "p. 2265",
+      "firstSix": "Treatment Corticosteroids can result in substantial",
+      "sha256": "e24012efb639dda061f60c61c8d4bfe92d970ba24a5eb8d32ac9f12f91310eb3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2264",
+          "firstSix": "C Cryptogenic organizing pneumonia COP Histopathologic",
+          "sha256": "47fc9bcf2e00a6f7b04871bfdbdc5494868b0f8f129909dcccbabdedd3ab82e4"
+        }
+      ]
+    },
+    "study/80s/sentence/6029dcfc5ceb7130380e@6029dcfc5ceb7130380e2f5a33d7b977c18bb7a4369d23139775d75fe206cd12": {
+      "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml",
+      "locator": "section: Acute Exacerbation",
+      "firstSix": "International guidelines recommend high-dose corticosteroid therapy",
+      "sha256": "a3477c184200dd4b8ee6a15c2d3f51400a8382a08da6f2633e70f4d8958a6697",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2265",
+          "firstSix": "Drug therapy in the context of",
+          "sha256": "7534c7ff3f14f21475e00d7ef0a586c4b3052e5292161574b6a23cb1b94ddc90"
+        }
+      ]
+    },
+    "study/80s/sentence/ba083c1d9253e085e4c6@ba083c1d9253e085e4c62d229cacad13072dc2efe295c212bd37b6d9ff785c63": {
+      "source": "guidelines/PubMed-22607134-PANTHER-IPF-2012-NEJM-prednisone-azathioprine-NAC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "When approximately 50 of data had",
+      "sha256": "ae377eee1c6b8bbc4504d33f20d28c46fee55e0d490f90444e4f7004a163b1d2"
+    },
+    "study/80s/row/29cb0c4643763ee661c6@29cb0c4643763ee661c6ce5a6273a466a7c3f0684237bd935b23dbfdc4ed9a17": {
+      "source": "Harrison 22e",
+      "locator": "p. 2263",
+      "firstSix": "In contrast treatment with immunosuppression which",
+      "sha256": "9b6855fccb6daf5afd2454d7e0a3b9edc2e94f7a62bb544a35c1378225e1f08c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Primarily a fibrotic disease IPF treatment",
+          "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e"
+        }
+      ]
+    },
+    "study/80s/sentence/cc6279e2d35122d55e1a@cc6279e2d35122d55e1a0737979292b736095cd93f15e44210919a5df474768d": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ניתן לחסן בני59 18 החולים במחלות",
+      "sha256": "96837d438723609909b8e754f272f288aa5dc65c7977a924a5a0f5f7ccf8492f",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "ניתן לחסן בני60 שנה ומעלה במנה",
+          "sha256": "18174b8d153a2b796bbcaf43147f139b03220b5c13f95a1663a88f2f7813e691"
+        }
+      ]
+    },
+    "study/80s/row/f6cf0402fe2917e22de2@f6cf0402fe2917e22de25ff47b167656c0e78f4600e068913ab90fcfb3105576": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1238",
+          "firstSix": "chest wall rigidity kyphosis elastic recoil",
+          "sha256": "358801572afaa5b8b3d0641607d98b9fc54a1708d7f4cc92f90f46b1e361f1ab"
+        }
+      ]
+    },
+    "study/80s/sentence/9ee7b2648405d3ef2667@9ee7b2648405d3ef26674d6efb6ee686d5ba2e58867259b7c313430e741ec95e": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Wear sunscreen and protective clothing daily",
+      "sha256": "f86fc06a8aede0c3435eec36385d226ddeb2d834ab86b0800a91ef50c0bf03b0"
+    },
+    "study/80s/row/4e55fbed1d4ae952d151@3a73da0dfd201ee77acc7838ce38225d4b27ebf79dd85939625815506d5dd534": {
+      "source": "guidelines/PMC12264694-ATS-2025-interstitial-lung-abnormalities-fulltext.xml",
+      "locator": "section: Approach to Evaluation and Management of ILAs",
+      "firstSix": "CTD assessment includes symptom assessment e.g",
+      "sha256": "8b5c2603e8231738283515f6e511d2427f685db9d72c65f4462bf3f255ba6bca",
+      "also": [
+        {
+          "source": "guidelines/PMC13646841-Korean-2026-IPF-guideline-fulltext.xml",
+          "locator": "section: 1) History taking and basic evaluation",
+          "firstSix": "Because connective tissue diseases may be",
+          "sha256": "ffb6ef1d3540436ef84ba73f793c12dff1a500753c98328d0c022ede23eddc40"
+        }
+      ]
+    },
+    "study/80s/sentence/2bc185d35f2b274b80b2@2bc185d35f2b274b80b2fe49618936b83513e3d2f414f6c35bbf352f24d4e370": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In patients with suspected or confirmed",
+      "sha256": "5c0e6ef0fe55f2009d63b055b7b2fe5dcd694c7848cf7963d9c348c5ff9e7174"
+    },
+    "study/80s/row/5f1d998a9dfcb663a9ad@f80d6125b70928955227c5f0243940c73422a40829463b1a8c908b0d3ade2f94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1233",
+      "firstSix": "Referral to these services should be",
+      "sha256": "96026361a957abc04eb42a11c98cbb2118489ead2798c0af8714ae7722500a7e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1233",
+          "firstSix": "With aging the recovery process can",
+          "sha256": "ce56dae41ee62fea8a45a20f778fbeb2ef2dc25f7fba1be43314041398ebb06f"
+        }
+      ]
+    },
+    "study/80s/sentence/1dfaad76e9db62982698@1dfaad76e9db6298269803a9247c15e540e36337a078ec95d40938e14d0cfb89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1237",
+      "firstSix": "Collectively these respiratory impairments lead to",
+      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/3@a6654a7bc7485472f5baefd664f8b26973844241be8de91f5693ef5342dbfb89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+    },
+    "study/80s/sentence/51b81c3e60cc7c2b4725@51b81c3e60cc7c2b4725d75196b7f2465b02eeb0c0e49fffc040ec8bff726601": {
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml",
+      "locator": "section: Management of SARD-ILD",
+      "firstSix": "1D SoA 96 Nintedanib and/or nerandomilast",
+      "sha256": "56176962e0e27e1c1b628741999ce1db7d301d3de9de15cf54c0cd6e98c284f3",
+      "also": [
+        {
+          "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml",
+          "locator": "section: Management of SARD-ILD",
+          "firstSix": "1B SoA 98 In RA-ILD where",
+          "sha256": "3272910ed6c1b4fa3377f18557e71d952b2cce15d691bcc943499ef2ef8d024b"
+        }
+      ]
+    },
+    "question/mcq-088114b51963440457aedbe4/option/3@abac4b065fa436a00a195fd39a46111abbab3a9752ee1ad08a4d3662988c95da": {
+      "source": "Harrison 22e",
+      "locator": "p. 2207",
+      "firstSix": "While the FEV FVC ratio is",
+      "sha256": "8aa0cfa99853b4fb0adb2ce83b24c530129e42f8abfc36096b1a7e6cd2d78cc6"
+    },
+    "study/80s/sentence/f5bb7ba0add9dedaf334@f5bb7ba0add9dedaf334545f6c21dc102366e4d4ac540c0431b96dd1c1edff44": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "פונה בשל קשיי נשימה שהתחילו בצורה",
+      "sha256": "d35222e029f22ff097f595260d1add16687b2cc67cb9efb70807bc0384573df1",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "אקו לב בגדר הנורמה צילום חזה",
+          "sha256": "2b9b2ce3ff1fb0635f1c1b256e5dce1f88f8e6356df7f0722c728d35be914107"
+        }
+      ]
+    },
+    "study/80s/sentence/56b5b8934f8fcab8fe4f@56b5b8934f8fcab8fe4f34f9f21f2aecd7fb774f57d7e0f684ea2ae1a756e4f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "cell proliferation coupled with decreased apoptosis",
+      "sha256": "ef7a238674b88178daa7ac78d20403155d96fc656d90bd207129df475ae8c9a8"
+    },
+    "study/80s/sentence/db50f44fc1ae71cd3621@db50f44fc1ae71cd362165f55ea388d8600ad3f73b890252571cf200c576b5c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In patients with respiratory symptoms chest",
+      "sha256": "14eb0a7f0f3d0415f897f0a81b2341039995d0560ca36b1898c743b8651a99bb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1232",
+          "firstSix": "distress syndrome and require mechanical life",
+          "sha256": "15ec9255bf91e543ec002efe627dbd28389ce71f99b89cbc68ecbe161b6376c8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1232",
+          "firstSix": "This evolution to respiratory failure occurs",
+          "sha256": "b84ef1f418a2d867572cc8f2bf428c88a07428d536a1d83c721d8c0940f86235"
+        }
+      ]
+    },
+    "study/80s/sentence/22a4268a0e36d654032f@22a4268a0e36d654032f54c192549e647fbf56af19288f4ae183bc2a4a8a0b58": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "E DIFFERENTIAL DIAGNOSIS This chapter focuses",
+      "sha256": "60fb5894dff8ca133de33ca6103645d73444ef13b9db8602a27b3940b131d75a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 271",
+          "firstSix": "LABORATORY STUDIES Initial laboratory testing should",
+          "sha256": "f1986e894de34e44b5e477a13f7b8377c54613fa20e623cfafb4bd796cc3403e"
+        }
+      ]
+    },
+    "study/80s/sentence/878480def3e156ba3975@878480def3e156ba3975049a9c9b3ccef78bdf55de9a80c70a7c492c087479fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Accumulated injuries lead to an accelerated",
+      "sha256": "3d5f330ffb9828588c0170a8c69601833eaf498dff615f414b67093b7d9dbb5e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1232",
+          "firstSix": "Exposures like these trigger a proinflammatory",
+          "sha256": "10820d832d90af2b94c5a42608165c4c80b1d6a2fedeaff0634cb69b79340fc5"
+        }
+      ]
+    },
+    "study/80s/row/afb85a48182a0687cebe@44735ef49f6dab2492d6855a9a0231ff6cc756e0b0cc5fc0af744e283a4525ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "This results in lung tissue that",
+      "sha256": "805200a14548a131f4d62db2358d9c24a8523660773d7c0d00c8520e57058f52"
+    },
+    "study/80s/sentence/e261a6dbf0935b4b7818@e261a6dbf0935b4b781894ff5cae8d403beb98302764ffc0cc80353ace292283": {
+      "source": "Harrison 22e",
+      "locator": "p. 270",
+      "firstSix": "Acute intermittent episodes of dyspnea are",
+      "sha256": "d25f024b21b634ab33b9de62374b6e88c83c5b110deabbf80dcbc77839c7a990"
+    },
+    "study/80s/sentence/532e8dc213ae2a509e9c@532e8dc213ae2a509e9cae78a9d45d8326e1f2a71d10fb1cd7050b8f80132c43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "By taking the ratio of FEV1",
+      "sha256": "908dbe3e47df1d4c9894926750b87b273bf46f0f3bf70b9609e4a3794ef9a80b"
+    },
+    "study/80s/row/e77fc98dfae7be42893c@cc7fe9d2edbf107eb8552f5c38ad2dda20abce7a145f9cce92af6dbda8340a9c": {
+      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml",
+      "locator": "section: Lung function",
+      "firstSix": "Total lung capacity TLC corrected for",
+      "sha256": "cb8b903938543facce9895045b4a4154e34edabf3ec793f293582fbc56e8a51f"
+    },
+    "study/80s/row/84abdf59deec78101c8e@86cc9108a9a5d09a2774940c6bcdf0272c4160581db2de9450d6fd2bd52e4290": {
+      "source": "Harrison 22e",
+      "locator": "p. 2264",
+      "firstSix": "Treatment Patients with smoking-related ILD should",
+      "sha256": "002ac7a5ed80495dbb57aed4fb2eac24869e173f6a953ce5fe5e7391bbd2de0b"
+    },
+    "study/80s/sentence/d74e5de8337030b1b49c@d74e5de8337030b1b49cd8b0af74b7f7d4b5adb800a66d8bf0953c92c4c8b3d3": {
+      "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "If a patient exhibits 5 ULN",
+      "sha256": "e00778214a6453871ae56cb1314d5ad5fa767e7da47f89b24ad27d7d5a36b844",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "If a patient exhibits 3 but",
+          "sha256": "b97f6cb058a7d50a6651d481249b72303bdfd928914390a79dc3886dc5c63cd9"
+        }
+      ]
+    },
+    "study/80s/sentence/6f23292633f6778b619b@6f23292633f6778b619b0f287f2b4c731fd195a1cc8cd6c05d3e47e9c72135f5": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Discontinue OFEV in patients with AST",
+      "sha256": "2f434b46eea45e7b3db4181270ac125ffa843d700efcbd8ac91363409669f7a7"
+    },
+    "study/80s/sentence/7eec9b6f2139f5454ec6@7eec9b6f2139f5454ec61f1ddd49dae446ea4f3d1546e5f19336226c24648887": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "If a patient does not tolerate",
+      "sha256": "49d2b6a7474f91ef756192037f921e0256a3e5fca1918bfde1e1c1afe012da50",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "If severe diarrhea persists despite symptomatic",
+          "sha256": "23af2ffc110ebe24b47e0c09e2b556d7fe9b63c81041f3e5e1f833cd8ac00d62"
+        }
+      ]
+    },
+    "study/80s/sentence/5b0c7760689c9f60d1fe@5b0c7760689c9f60d1fea0b7e41b1bbb483904e9ca63a6fbcd730fb3f0ebf1b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 270",
+      "firstSix": "Acute intermittent episodes of dyspnea are",
+      "sha256": "d25f024b21b634ab33b9de62374b6e88c83c5b110deabbf80dcbc77839c7a990"
+    },
+    "study/80s/sentence/b4cb22be284827762b9a@b4cb22be284827762b9a70b3c6864cc79c0b1929725a939e6015aaeb92785c6f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2265",
+      "firstSix": "Mycophenolate has recently been shown to",
+      "sha256": "10221b98a75144c30f996424ad25b7c03e2f5076e53322a79e47115d9e7d0fcf"
+    },
+    "study/80s/row/cb2a6c1a9da47d819c4d@cb2a6c1a9da47d819c4d87d104c5624774c2a482e22b4fa4d54743abb5adbea4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "At the same time however the",
+      "sha256": "f16e3705d5f6bb6c761b42bab9c8ccbd8a459958493f837c87924f4d9e337a4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The inward pole of the lung",
+          "sha256": "386e14867bd6f3e434fb71f5e340a38b1cef88d7814a969b63b47f8a170ad58d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The net result is that with",
+          "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+        }
+      ]
+    },
+    "study/80s/row/5d890402fca2841f8014@e9c85aa33f01eca0be91f2dba1ea3eb39e0bd44319554e7c1c3d50bbcdfd8037": {
+      "source": "Harrison 22e",
+      "locator": "p. 2230",
+      "firstSix": "TREATMENT Hypersensitivity Pneumonitis The mainstay of",
+      "sha256": "a33265b685cba166c578389e8e2f40aead8dbbdb6e1b40cc312a4b9ac1612b62"
+    },
+    "study/80s/sentence/6be70eedb588cce03c56@6be70eedb588cce03c56475b9c6fa90721e093c2ba04e3edf05892f5c9e7d50b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The antifibrotic medications slow the progression",
+      "sha256": "40c82becc0957bce65a1229c39fffe291614064adc9d04cb5888887d7a35cbd6"
+    },
+    "study/80s/sentence/a16396cfcdab118d029b@a16396cfcdab118d029ba5d6b55f2158c3871ed9b6486bdc714af402f1841cc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "To protect against loss of vital",
+      "sha256": "2d5139f0553f4df398e497a059c00ca6092ed23de678384457504b97a7c4fc77"
+    },
+    "study/80s/sentence/c824f42eacbc15c67236@c824f42eacbc15c67236eab620e028c06e0342033d8320112f6cbbafd77a76ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "However the reductions in FVC are",
+      "sha256": "12331017151379867d0548193c50c6d69db00369fa0525e2ab68aa227cd4d9ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Thus the FEV1 to FVC ratio",
+          "sha256": "8c0f52c25792545b4a85cf83950a4d5e40dca388c7ab6e43fd233a502a832d45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The cumulative result of this is",
+          "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
+        }
+      ]
+    },
+    "study/80s/sentence/01f221cd6cae30267fe6@01f221cd6cae30267fe6267cbf6e51f735d6663e89e0e31646a4bad3f73d2e73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1237",
+      "firstSix": "Collectively these respiratory impairments lead to",
+      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The net result is that with",
+          "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+        }
+      ]
+    },
+    "study/80s/sentence/43ff42b28d3fb9781d19@43ff42b28d3fb9781d1910e75c1e7cc46e372b2f80ec1717dbd2490a83427136": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Patients with IPF most commonly present",
+      "sha256": "23a4d6f0e30725d9f52a59fe41306ddcc1ab84ae817457b423eaa05038b8d769"
+    },
+    "study/80s/sentence/895aee2c76c49d1ec3b7@895aee2c76c49d1ec3b77f48b77b6679a0f3f80249ba686974231c138478979f": {
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml",
+      "locator": "section: Management of SARD-ILD",
+      "firstSix": "Treatments targeting lung fibrosis nerandomilast nintedanib",
+      "sha256": "d084bf688d87b09e40b84735a58bfd22e98fefef3847eaa516a7d4d1d95d8c5f"
+    },
+    "study/80s/sentence/d71a8a39dc4ca9188157@d71a8a39dc4ca9188157ac5457f89d7942a9daf71582ac998954463b3de99818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The antifibrotic medications slow the progression",
+      "sha256": "40c82becc0957bce65a1229c39fffe291614064adc9d04cb5888887d7a35cbd6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "Even with therapies IPF is a",
+          "sha256": "59d3a299538996c4d6e8eb8fb0d42a85cb97cfdb9eabf7a1123a6e0f8d998ad7"
+        }
+      ]
+    },
+    "study/80s/sentence/52afdac7864f7c9c0210@52afdac7864f7c9c0210c9ec882c895bd270d58e35a392a6dffa488698b29cc0": {
+      "source": "guidelines/PubMed-24836310-INPULSIS-2014-NEJM-nintedanib-IPF-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In INPULSIS-1 there was no significant",
+      "sha256": "bfce51b398b6fc9d35fe8a3090ed0a4806e22f747f466ec8969e1af780e4cdac"
+    },
+    "study/80s/sentence/dd5c2023fda002d0a7af@dd5c2023fda002d0a7af1d3bfc6c22e28f1f2404894dabd15df31e5eaa7f2aad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "First GOLD defines a reduced FEV1/FVC",
+      "sha256": "3c69a562ecf4708a2d9b98fcb9ff3ae44e120b1a5ad837bc32c51a560449a54f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1243",
+          "firstSix": "In particular an FEV1/FVC less than",
+          "sha256": "0d5e05f01a8f639d6f526dedb587de632e89b64cdd0c4fe03af691748a979664"
+        }
+      ]
+    },
+    "study/80s/sentence/99756d3901363ab41aa7@99756d3901363ab41aa75099e68837fe2f57b277a5f9f2da2db4316c3178545d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Primarily a fibrotic disease IPF treatment",
+      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e"
+    },
+    "study/80s/sentence/ccbb259c76abc4b8e754@ccbb259c76abc4b8e7543e72dff1cd7deb282b9f050eca5af06f32de007e99d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The exact etiology of IPF is",
+      "sha256": "759dac80ce2334cb1131829128b2a8c5e3e21fa84f0fbba22a7ce55f8db5c735",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "פונה בשל קשיי נשימה שהתחילו בצורה",
+          "sha256": "d35222e029f22ff097f595260d1add16687b2cc67cb9efb70807bc0384573df1"
+        }
+      ]
+    },
+    "study/80s/sentence/89a7b248b0d9efdd6b4d@89a7b248b0d9efdd6b4d5ac958ae8080fe133a1c0f06c23c36f7dc8681b5eb24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "IPF does have a classical presentation",
+      "sha256": "4346de589427b49df184737308de2b7ae1240719a0cb76a725dba272aa76d8bb"
+    },
+    "study/80s/sentence/c46c038ff38776048895@c46c038ff38776048895370cd22c47a28d9359fb6ca22b5d6e17d8487a0fc7d6": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Question 4: Should long-term oxygen be prescribed for adults with ILD who have severe chronic resting room air hypoxemia?",
+      "firstSix": "Implementation considerationsFor patients with ILD we",
+      "sha256": "f8ddf3a1eba0916304cbd0976ee5be602c9874f21f21d30e973a8b717e71fd2b"
+    },
+    "study/80s/sentence/caecc3bb1dd574db10ab@caecc3bb1dd574db10ab427470ea01881f568dee42037efdee4ea5a2d566ac93": {
+      "source": "Harrison 22e",
+      "locator": "p. 2260",
+      "firstSix": "In light of this challenge most",
+      "sha256": "d81fc2342d2bea48da912f10b979b494cff7fde8a8e5a46615e39496bb979aed"
+    },
+    "study/80s/sentence/c2723805a3ceb95a0b1c@c2723805a3ceb95a0b1c74f4fa5b06ce33ca038d3aba767149347d6421f53d91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The net result is that with",
+      "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+    },
+    "study/80s/sentence/536d5db8f622177caed3@536d5db8f622177caed3d5010cc340924d3af4b6c828b03b522ed75e97d10932": {
+      "source": "guidelines/NICE-CG163-idiopathic-pulmonary-fibrosis-recommendations.html",
+      "locator": "section: 1.4.3",
+      "firstSix": "Do not use the 6 minute",
+      "sha256": "91fe4c368e78678b6283aa9892f8aef94fef34627d8d5e6533c30c0ff994ad96"
+    },
+    "study/80s/sentence/c3c2ef08720f37f8f237@c3c2ef08720f37f8f2371e37f8fdc789352237a08db83949019f7381fa3c0d9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In patients with suspected or confirmed",
+      "sha256": "5c0e6ef0fe55f2009d63b055b7b2fe5dcd694c7848cf7963d9c348c5ff9e7174"
+    },
+    "study/80s/sentence/c614c862e1021055df6f@c614c862e1021055df6fd7a97cb1cd5bfe534d909ca082a6341516941b0158b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "However after cells have undergone enough",
+      "sha256": "70ad28aaf67d94e5fa6b92d38a9dca47b476cd3d44027ea65002b3757348d3e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "Genetic predispositions for short telomeres known",
+          "sha256": "703149b60648cbd604414ae5d411dec74a5af5d864ab1aee31bdcec453057b9d"
+        }
+      ]
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/0@6e52e6bc16f12d276c2d91f80323153ea47a8383cb4e0f1e6b73b1dccaf9a1cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In the airways accumulated damage leads",
+      "sha256": "830a33d81ea4908b9a97107920efacbd3cef22f8e0e3b4fdbd5af1dfb03b4b0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "In addition diaphragmatic weakness progresses with",
+          "sha256": "5c686e7abfd39fc823e05155c8c9044eac9889b3745fbb08b50a6b5051c23af8"
+        }
+      ]
+    },
+    "study/80s/sentence/5cbf4653832db159a271@5cbf4653832db159a271f317d807edce25a6aa61f128a18ea55eafadcd7d59ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1229",
+      "firstSix": "INTRODUCTION Respiratory function is the interplay",
+      "sha256": "34b73444ef256afedc2b5c35694d2e1338c0cfb956c87d2192468937615b17a5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1229",
+          "firstSix": "In addition the respiratory system interacts",
+          "sha256": "0736df00fa8d57bc4e51a9e379fe0110fec1530499a4969f89987419a425f9be"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 271",
+          "firstSix": "LABORATORY STUDIES Initial laboratory testing should",
+          "sha256": "f1986e894de34e44b5e477a13f7b8377c54613fa20e623cfafb4bd796cc3403e"
+        }
+      ]
+    },
+    "study/80s/sentence/d8e9ba6a4adef8ae1afb@d8e9ba6a4adef8ae1afb44d7de0a5d95689a01af4b4ca5bb2bd75a48b23061dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Primarily a fibrotic disease IPF treatment",
+      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1231",
+          "firstSix": "The antifibrotic medications slow the progression",
+          "sha256": "40c82becc0957bce65a1229c39fffe291614064adc9d04cb5888887d7a35cbd6"
+        }
+      ]
+    },
+    "study/80s/sentence/c3966700547755c85b5d@c3966700547755c85b5d8fed4a33fce5bfad0698e4a18f498b54076f43332662": {
+      "source": "Harrison 22e",
+      "locator": "p. 2207",
+      "firstSix": "While the FEV FVC ratio is",
+      "sha256": "8aa0cfa99853b4fb0adb2ce83b24c530129e42f8abfc36096b1a7e6cd2d78cc6"
+    },
+    "study/80s/row/075e73a765f852e0766a@ba304357e6d27d13590e708017640daba5ccf5716d40a33a75d79ef81739ef2f": {
+      "source": "guidelines/NICE-CG163-idiopathic-pulmonary-fibrosis-recommendations.html",
+      "locator": "section: 1.5.9",
+      "firstSix": "If the person has a cough",
+      "sha256": "b0bf0db4f892ea8e99867201cd947b4ed90dfcc3322f64f2cacfe9ead49c1d1e"
+    },
+    "study/80s/row/5f9241acfce6b22cee11@7bcf1d4346a93bc20197d3ef13d65509d045a48ea6fdb632a7d11e12fdecc784": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1233",
+      "firstSix": "Treatment of osteoporosis and prevention of",
+      "sha256": "a3ae0cd7af78373e9f60ddc5b0340a0e27dc308e536f32d2c35a220b704669b0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1232",
+          "firstSix": "Additionally conditions like osteoporosis can lead",
+          "sha256": "627792830755d38eb06fa835a6cecd62f1e996b9fc7dd5c17e03457edc2cf237"
+        }
+      ]
+    },
+    "study/80s/sentence/c2babd72491bf78fd21a@c2babd72491bf78fd21a2c5e06c2e3bd6df0567536f771f6d465f614fb3b432a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The net result is that with",
+      "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+    },
+    "study/80s/sentence/31f6bc94fdd187f4dab9@31f6bc94fdd187f4dab9d54f7f66b9304091b35445e802bf97d3687f4b74edbb": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "במקרים אלה יש לתת מנת חיסון",
+      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
+        },
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "אנשים החיים עםHIV 7.3.3 בני18 שנים",
+          "sha256": "c60c4ffd678d18a555fe6f48bf1fce94a61c674105da9cdc3631843a4944f749"
+        }
+      ]
+    },
+    "study/80s/row/fa11aabe192da2634c38@fa11aabe192da2634c3819e9609b633c49fcb3b58d9081fc4adefa663f86c08b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "Older patients should receive vaccinations specifically",
+      "sha256": "9fac2fef11ef4fe41eded51dc375046ba9c1a4de6e9f277654a686e1a88d6d64",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "The US Advisory Council on Immunization",
+          "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
+        }
+      ]
+    },
+    "study/80s/sentence/3d0e8daf0ad32746b811@3d0e8daf0ad32746b811be7cbb401fd539dd50013bf1349f082e922b8014b581": {
+      "source": "guidelines/PMC6794117-ATS-ERS-2019-spirometry-technical-standard-fulltext.xml",
+      "locator": "section: Relative Contraindications",
+      "firstSix": "Table 2.Relative Contraindications for SpirometryDue to",
+      "sha256": "2861af5b113df57bb2ef139cb1d267096b901f67f1e30ecb0df93be235bea9e2"
+    },
+    "study/80s/sentence/8e6d392c43e6a882ef4d@8e6d392c43e6a882ef4d93de0e03005c1f93b7e702a0c1fba199ca7d85b9d5ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Cellular senescence increases with aging and",
+      "sha256": "97341fb21ab1de9a1b0ffdccf75b8b6b0334e87c5d4b7f3c89241f13150a0f5e"
+    },
+    "study/80s/sentence/d28d3a75178ecacc93db@d28d3a75178ecacc93dbc876124384945d5bebe6e469a3d8ab8128d004b2a191": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Primarily a fibrotic disease IPF treatment",
+      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e"
+    },
+    "study/80s/sentence/5da265b1db0ca2340d76@5da265b1db0ca2340d7636a33402cea0635531a34f71711e2ee121dd95de177d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1232",
+      "firstSix": "That said patients and clinicians can",
+      "sha256": "08201c9f26e2cecfdf1169ae1df1ae5a432a4443e9218018afa85b6299685f71"
+    },
+    "question/mcq-5687d58f50abb0a5affaee3d/option/2@0f2553102e39bd2f9064367f165dd9ff4a1624f2264ec483e8a83deff9f279a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+    },
+    "study/80s/sentence/278aa8e0475c46744807@278aa8e0475c4674480728e52f3f52933a54cc73928ccc81034643eedcb32e8c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Figure 296-6 lists abnormalities in pulmonary",
+      "sha256": "4956ef779be668d823d68fb801b5dbded21042e535f263f673b33210e8e9c9e9"
+    },
+    "study/80s/sentence/19b89a840bc2bb8a9cc0@19b89a840bc2bb8a9cc07e8eccaa4b3fbfc7de20eb40fb22aae25d31124b3a8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Thus the decision to initiate or",
+      "sha256": "664d7a7d8d9c27e016f43e59b4b80b4981daa96e7a0fd8a19447501c9e29262d"
+    },
+    "study/80s/sentence/86eff2f377b7d7a1860b@86eff2f377b7d7a1860bdebe98b6993e6bf40df43472cd54f3a293afbe6a023d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In addition patients with IPF can",
+      "sha256": "2a783cee601112c6ff075c5cbe04c7b32994db287db7a424507a4159320333e5"
+    },
+    "study/80s/sentence/697ea45bedbbec6ac77c@697ea45bedbbec6ac77c2474c414f412aa646e809d7dc72921c280d10a42a711": {
+      "source": "guidelines/PMC13773556-BSR-2026-SARD-ILD-guideline-fulltext.xml",
+      "locator": "section: How frequently should people with known SARD-ILD be monitored for disease progression?",
+      "firstSix": "1B SoA 96 In SSc-ILD chest",
+      "sha256": "17d374ad910abbec68755e91fd34d7b116e8f7ab0d9f806d12ed4f2ad197d7d4"
+    },
+    "study/80s/sentence/a705571856995dc0b754@a705571856995dc0b75454a2762306959558cfc4a98237574089551cbcaefc75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Initially the SASP may be immunosuppressive",
+      "sha256": "9871c6c7b4206cc4330cf984234cbdc8496250dd0deea6163d0ab855190fc4b9"
+    },
+    "study/80s/row/ee020894c7caf7cdce8c@f6bdc58de0b6a22d54d35422298389d1c2cf36245a43548aa2911bf9c02388b5": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מומלץ לחסן גם את מי שחוסן",
+      "sha256": "de2977996d56b066c7a7990b8b506b18c6c8342a5789efe1525c170a7bc7da3b",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "במקרים אלה יש לתת מנת חיסון",
+          "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+        }
+      ]
+    },
+    "study/80s/sentence/f6bdc58de0b6a22d54d3@f6bdc58de0b6a22d54d35422298389d1c2cf36245a43548aa2911bf9c02388b5": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מומלץ לחסן גם את מי שחוסן",
+      "sha256": "de2977996d56b066c7a7990b8b506b18c6c8342a5789efe1525c170a7bc7da3b",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "במקרים אלה יש לתת מנת חיסון",
+          "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+        }
+      ]
+    },
+    "study/80s/sentence/08892a814088a123968e@08892a814088a123968eee73b06a52dbe0221dc9defc0c66f96af92ec34aecb7": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Liquid Oxygen In patients with chronic",
+      "sha256": "ef4b0ea2426b6c5efb8d5e135f3285b6adde8d04f4f19f81374036e1dfd0e125"
+    },
+    "study/80s/row/9c32e346e15a3b930c7d@7f7bfb7bc6874c897d3ee51b0d255ff1d94ee5217a1e6ac50b607b88526c043f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2254",
+      "firstSix": "The rate of decline in pulmonary",
+      "sha256": "e17cea06db8409d7c8a18ec301434c3bbb5a76dc57227dbadd6675ffbf5b8ba9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "Smoking cessation attenuates the rate of",
+          "sha256": "ede01c54b1c5013c295a4d4b4c7942cb5f8a73ddad4b50d5a2cc91848bf370d4"
+        }
+      ]
+    },
+    "study/80s/sentence/9948270b476704dd2cc5@9948270b476704dd2cc535f0d71632ab8b56dcd72a3ad8c3fad84e5ed00e0f6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Time Lung function Threshold for symptoms",
+      "sha256": "c89b8c28074f37e614693b8e1b0736ed6a3bd2e7f607d1bd9c140c7dafe38132",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2253",
+          "firstSix": "Although accelerated rates of lung function",
+          "sha256": "b4348ffb3fa9a1cd4a776c53a346fdc0d6cd45c65d99c78cf1d803977b2a07dc"
+        }
+      ]
+    },
+    "study/80s/sentence/834ca5b1fda4226c571e@834ca5b1fda4226c571e37916bf288b16d48014ae982bc8bd164c34b6ed609b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Loss of elasticity of the lung",
+      "sha256": "be11e51f9cdd6c5b7bdfe2502ec5c88ac7b72c61af60b6335358845938022723"
+    },
+    "study/80s/sentence/a4d8587c60598479e4ed@a4d8587c60598479e4eda1791f78428b1f856cbaf87dbbb7f79eaf0efb81ba7d": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Definition of PPF",
+      "firstSix": "In a patient with ILD of",
+      "sha256": "43a5c6257e690dceaae426d02917bd0344e3edec490b26133359fd57ac94b72c"
+    },
+    "study/80s/sentence/ccdd4992695adddd6a6f@ccdd4992695adddd6a6f50d4894b253c814e07d7b1eec2332cd30dc3a35d6c0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Patients can also have cough fine",
+      "sha256": "60d4395bf64e09281e1000282e570232fb8b035ff1579bdc50f3e58be87b11ec"
+    },
+    "study/80s/row/4e55fbed1d4ae952d151@d22b8f02ada200d20cd0c18d68638c92c701b287eb10b2c260942f3572e6a9f0": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Probable UIP pattern in the diagnostic approach to IPF",
+      "firstSix": "High-Resolution Computed Tomography Patterns in Idiopathic",
+      "sha256": "77839ac1150d9c2674b4f7ececedd550459a1339a862cb9bb32c7be8ffb764e5"
+    },
+    "study/80s/row/5d890402fca2841f8014@a348f4084291090f1f1d6ec44b61e2678b7d8ee5d422755f35e32b244606e9db": {
+      "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
+      "locator": "section: Radiological Features of UIP",
+      "firstSix": "HP-UIP should be considered when fibrosis",
+      "sha256": "7a3153b26fe9d026746e359e9101e0c58ae586e794090b86b0ef61555f7dab6d"
+    },
     "study/52s/row/3d7dd1491ed4ae3e7397@40212ed8069e7d37e100ce8f33b81f764d59f19b43b24e990deda0196b059c01": {
       "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
       "locator": "section: 1.3.5",
@@ -600356,8 +602160,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-088114b51963440457aedbe4": {
-      "change": "f55aad40d29f8a85806e961de9af23f1eedc740da973c1ebd704d3d8bafd6ee5",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s80/mcq-088114b51963440457aedbe4",
+      "change": "4cd60880d2651ef69dce977d0dcd57b34b8859afc7cb4245df03784729f70e3c"
     },
     "question/mcq-0884007ae8356510bd19935b": {
       "issue": "parked-unchecked-16.12.2026",
@@ -601456,8 +603260,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-122d9fc74517c768b3d882c2": {
-      "issue": "C40",
-      "change": "3d21a427c1c160c8aba318b2cdc972240aa806b9205deb2e168c98beafcd195a"
+      "issue": "t14-2712/s80/mcq-122d9fc74517c768b3d882c2",
+      "change": "fc5d9deb0d386b18501dc4f3d3df5302fb8bc9b2a09c8333f5255a0440300766"
     },
     "question/mcq-122f5f899caa657cab8d50b4": {
       "change": "56230e044a01269a4a1b9d4d1212bfd55dddc1e4240c0ea385ba322e12165b80",
@@ -608956,8 +610760,8 @@
       "change": "621d9bc3dd25ee20c9acd3e0ba3f3236f2d372fa36aace5a3ed6ececf7ae2219"
     },
     "question/mcq-5687d58f50abb0a5affaee3d": {
-      "issue": "C40",
-      "change": "fe4166b81fa37bd6398031264f7c6ef1a31977c83eaa4a0b388050c8bc2a408c"
+      "issue": "t14-2712/s80/mcq-5687d58f50abb0a5affaee3d",
+      "change": "b3722f002d67c6107bb6cfc3d4634c7c84cc478b86093d158e21f8824b7c1dc3"
     },
     "question/mcq-568a570a893c8db62fea050b": {
       "issue": "parked-unchecked-16.12.2026",
@@ -609240,8 +611044,8 @@
       "change": "22dfbeef8e027d1f43fe53461007cc29542c21df3ca14143f4e1c1ac1a6e791c"
     },
     "question/mcq-591659c57c2515347659619c": {
-      "issue": "explanation-contrast",
-      "change": "c6a2dc9571d3654668f874aff65b9b79bfe5312df1da47865ece4ff6059131a6"
+      "issue": "t14-2712/s80/mcq-591659c57c2515347659619c",
+      "change": "5143bbb0ac50b1a8a70786752ee39ae3f690bf6ec694e8bb6a10d13fdd8e6245"
     },
     "question/mcq-592065279118ed6571a88b01": {
       "issue": "parked-unchecked-16.12.2026",
@@ -612012,8 +613816,8 @@
       "change": "d425447e6e251a85e74d99be15b1b2829116dfa33fb7634f621ed751b64c235b"
     },
     "question/mcq-72e3ae0b41e7da23ee8ad9df": {
-      "issue": "C40",
-      "change": "db7984214134e333aaabeeb2afa1910f350b85955df20af9974ad9867e77105e"
+      "issue": "t14-2712/s80/mcq-72e3ae0b41e7da23ee8ad9df",
+      "change": "4fdf8ed24eba0f5d98a1632cdf489ffc4237b3d24219e23426726be6cfdfceef"
     },
     "question/mcq-72e468cf141dda15964157c9": {
       "issue": "explanation-contrast",
@@ -619016,8 +620820,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-b51ad3fe1826ffb8741047b1": {
-      "issue": "explanation-contrast",
-      "change": "e9325e18fb27695c2954d5aa8aeb2683df9a676eaa6c782a7a4ddd8f566c7c78"
+      "issue": "t14-2712/s80/mcq-b51ad3fe1826ffb8741047b1",
+      "change": "128035dc24a1be5a4e30d7da7d8024749cf3ec37a16e00360ee2cbc2b27cec28"
     },
     "question/mcq-b533cab709d5b240b183328b": {
       "issue": "approved-surplus-mcq-b533cab709d5b240b183328b",
@@ -621752,8 +623556,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-cf86d74fbe8d78a3c1edc512": {
-      "change": "cc580ac462da013b365eac7f30c8c23bc683e832ee852f6e0003e85952693412",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s80/mcq-cf86d74fbe8d78a3c1edc512",
+      "change": "bd68b5fe0b3aec94a7ba61e18491cc8fc94d1bf5574229520ae427cd6ab273ad"
     },
     "question/mcq-cf88b29ac2f42d1d3fa3c9b4": {
       "change": "dd02687016bee39f64fec03b6cbc1aa7eff1fa3e652003c8a131ed180562e10e",
@@ -623692,8 +625496,8 @@
       "change": "b6f903886a9cf44380108f782627a35c4b99e0606ef5b8f3072517aa2d3c310a"
     },
     "question/mcq-e2505429368dfde81cea15ac": {
-      "issue": "C40",
-      "change": "b24e7d3e59a7b36ac2f129c08a2caa65dd634975f6e6a7015eaad2c4257741d1"
+      "issue": "t14-2712/s80/mcq-e2505429368dfde81cea15ac",
+      "change": "24a277287e48100fd49335fe7159af85323d06a3256e370f62e1c17a64ffc484"
     },
     "question/mcq-e25e4aabace92dfb737c4053": {
       "issue": "parked-unchecked-16.12.2026",
@@ -633312,8 +635116,8 @@
       "change": "5c854d38af46286d019e2606cc14fa7baea0098ff7099e8a8f07a202a3e4eb7b"
     },
     "study/80s": {
-      "issue": "C58",
-      "change": "0c3384b3ba8110358b7783ed20e0d0638f86eb3baf7b969c4cbb02bd34153ef0"
+      "issue": "t14-2712/s80/80s",
+      "change": "3b0cab452618d9bc7451dc130db3783d5c00a92f35389cf3f55556e3d7cbe985"
     },
     "study/81s": {
       "issue": "t3-2612/s81/81s",
