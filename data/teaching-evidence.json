@@ -84750,12 +84750,6 @@
       "firstSix": "Relative contraindications to EBRT include active",
       "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
     },
-    "question/mcq-44ec5232c3b70be5ec3546a8/opening@84b23193ef6da0e01af57415b4923b866f1e8cd9d5ec7a607d079f2be2fde4da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "Relative contraindications to EBRT include active",
-      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
-    },
     "question/mcq-44ec5232c3b70be5ec3546a8/option/0@0c2042cbf56415bc097e4432ecf6d483146665a1ad9187b15c3830b5cd0f339c": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
@@ -84779,18 +84773,6 @@
       "locator": "p. 1414",
       "firstSix": "Relative contraindications to EBRT include active",
       "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
-    },
-    "question/mcq-44ec5232c3b70be5ec3546a8/option/2@848fb4aec60e6ce92522d9c91158b63ceada11c894747b9378df81fa7784f1dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "They emit shortrange radiation within the",
-      "sha256": "a0dc7735e662e66c30b526475adf60046bce41e4e38336d1002d16cddd4f03d7"
-    },
-    "question/mcq-44ec5232c3b70be5ec3546a8/option/2@8cf0e8c13c640b6a41b6a47ef58f217aee56e4fcbb4d76ddb278d9397fd85353": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "They emit shortrange radiation within the",
-      "sha256": "a0dc7735e662e66c30b526475adf60046bce41e4e38336d1002d16cddd4f03d7"
     },
     "question/mcq-44ec5232c3b70be5ec3546a8/option/3@2489abd80f7712b45e8cae9dba11b130afa09533724e3b1ef88248b9f83231e6": {
       "source": "Hazzard 8e",
@@ -207044,18 +207026,6 @@
       "firstSix": "For extraglandular disease azathioprine may be",
       "sha256": "ff8ea909578c211a1844987f9c5179e7986bb8cf53987e2061bbf7095f8ebbeb"
     },
-    "question/mcq-b4599465efe05cd85a5bf94c/key-note@b5f534d168b6387b949ff9361eab6bc604e3589d4611b3f9ff1b5dca948f7c27": {
-      "firstSix": "Denosumab can be administered as a",
-      "locator": "p. 1418",
-      "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b4599465efe05cd85a5bf94c/key-note@ff0f44d8cd8a7f1f44603262e493d43d2da09f645a9b0e333fa3c5b4db488e62": {
-      "firstSix": "Renal impairment Patients with severe renal",
-      "locator": "PDF p. 4",
-      "sha256": "70c2be5a15a906148c409f6ad54533f5452b359f990967eb1a5d646b5b4f83f6",
-      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf"
-    },
     "question/mcq-b4599465efe05cd85a5bf94c/opening@cc72b6bd81049185edfde5ad23184156320f749721f132090f1584f8f2d01a0f": {
       "source": "Hazzard 8e",
       "locator": "p. 1417",
@@ -207085,18 +207055,6 @@
       "locator": "p. 1418",
       "firstSix": "Zoledronic acid is commonly used in",
       "sha256": "b7e1033e31b31be11015d93374b548a936a106f0ab2d376770c82cc490f68331"
-    },
-    "question/mcq-b4599465efe05cd85a5bf94c/option/2@6725719374a69a13280c8e85fb763dfb0d8d8e0a088e772704c2b5619d3a0594": {
-      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Renal impairment No dose adjustment is",
-      "sha256": "29e9e35c37b4e96b2d28c3c9c8ddacb10a96170dc55b3a703c6ac9370f563fe1"
-    },
-    "question/mcq-b4599465efe05cd85a5bf94c/option/2@b1762faffabb9013b8db0c67f32f7e8bfaaef2fca5fc9fe14b865a371d0fa1a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Denosumab was shown to be noninferior",
-      "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
     },
     "question/mcq-b4599465efe05cd85a5bf94c/option/3@0166e6aeccf02bec007a60367e8e8d17e30feb1f9f420d5d4709765d341301ba": {
       "source": "Hazzard 8e",
@@ -254543,30 +254501,6 @@
       "locator": "p. 1418",
       "firstSix": "Although various bisphosphonates have been tested",
       "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2"
-    },
-    "question/mcq-e1679665a965ea90eade835b/option/3@032f785cae056391ccb8c03b45fbc75691682bcd30b429810146bb46805a75fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Intravenous zoledronic acid is generally well",
-      "sha256": "8003cc173b7644ba69a255a8a617666ab683007dd8f592274b12936bb4774789"
-    },
-    "question/mcq-e1679665a965ea90eade835b/option/3@52d3428d401882eabb450efe7397de2f8fed33d2983bd58a25a7f78f1652a32c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Intravenous zoledronic acid is generally well",
-      "sha256": "8003cc173b7644ba69a255a8a617666ab683007dd8f592274b12936bb4774789"
-    },
-    "question/mcq-e1679665a965ea90eade835b/trap@c8c2c49cf3f2d7a3c740fec50d43bf584d8f19ceb43b3428852d6ee336a7f40e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Denosumab is a monoclonal antibody directed",
-      "sha256": "d249f5ea8c10416c33e310aa87ef2d6bc0f9612e41ce884690d94bd8e532d97a"
-    },
-    "question/mcq-e1679665a965ea90eade835b/trap@d431db1d1c7d3bf23972655f224b6c2297c6688f12279327c86922f5c5f5423d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Denosumab is a monoclonal antibody directed",
-      "sha256": "d249f5ea8c10416c33e310aa87ef2d6bc0f9612e41ce884690d94bd8e532d97a"
     },
     "question/mcq-e1691852021214f7e2fdb282/opening@ae4a1ca3ec8b373cc43ae82cd07b14d870cc862cc68cd0ad5ebb16870bfeaec3": {
       "source": "Hazzard 8e",
@@ -399214,48 +399148,6 @@
       "firstSix": "In patients with underlying cognitive impairment",
       "sha256": "1b446585aa9196dafd79d485785f29a85bc84e5fc580f606770da0154e56656c"
     },
-    "study/90s/diagram/6b4738faef648e7d6f71@0398e6720c105f6a35405ee5587dff200633d4b039813040039527396c4f84f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "Local Therapy Surgery Radiation or Brachytherapy",
-      "sha256": "7edb3bdc8e9ffdadfd4a24852a55e1fe8304b1301cfa1b265d1847f40fba08de"
-    },
-    "study/90s/diagram/6b4738faef648e7d6f71@096179a400636d7fac94f9b36a90520d7547ef78ec7f99fc7d149dbec9d62c49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "In patients with high-risk disease watchful",
-      "sha256": "62c0527ff6b4f9e1ca2b3453e464cb0a47d196efb07da48e96fd3ea4f7431847"
-    },
-    "study/90s/diagram/6b4738faef648e7d6f71@19840437ad310a1977e1b9377d93b6eb45126576d26f0909f8c4c137e3d1b341": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "Local Therapy Surgery Radiation or Brachytherapy",
-      "sha256": "7edb3bdc8e9ffdadfd4a24852a55e1fe8304b1301cfa1b265d1847f40fba08de"
-    },
-    "study/90s/diagram/6b4738faef648e7d6f71@a63fde322efd67a970bef051cefc6b7668192243ade42d833b0c41ff94174989": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "In addition intermediaterisk patients benefit from",
-      "sha256": "15d4ae0e7085ac0af049cdc3c78c3627554f2c8afdac1394f66a20504a9b94b5"
-    },
-    "study/90s/diagram/77f48f9cb8a19b1ea193@77f48f9cb8a19b1ea19337338b75c4dcadda3b6d7a7db0a59af3322b169759c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Prostate brachytherapy as monotherapy is indicated",
-      "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb"
-    },
-    "study/90s/diagram/786dff28736094abfbbe@9721c9f9281ec9e95c5672c2dfb3dd4128a117f390b4d8aa086e6ebef769d2d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "Patients should be made nonweightbearing and",
-      "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
-    },
-    "study/90s/diagram/786dff28736094abfbbe@c6ef69bb478e8113d020fd162d8aa2a87f8ecac0608d9bf2e1eba1134bd545f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "ADVANCED DISEASE A positive bone scan",
-      "sha256": "9def9e5d0a13d3da68ced860db973ff0b73db4a8a18626b531d754eeb8a0f86d"
-    },
     "study/90s/row/079acd86c71e26cbc1b8@2279470cc2560c14c47a53247e0e662bd59fc2baf586a0e9bb84a922cf18bb00": {
       "source": "Hazzard 8e",
       "locator": "p. 1415",
@@ -399267,42 +399159,6 @@
       "locator": "p. 1415",
       "firstSix": "Recurrence after EBRT has been redefined",
       "sha256": "fda4c091d6154987ad464bd7676cf181c70e5bc3e9b2397c73a58739046eb942"
-    },
-    "study/90s/row/10987fd6e40d0dab5512@4756b0eaaaae5ed7dcc972e5b0b204d6ede0170969c9b90ceeee91740e9b63a4": {
-      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Zoledronic acid injection treatment is not",
-      "sha256": "561c74c9bfdca4ab885520a9b56d3cc124e6ecae1bb425d1e5d258b2d25bbf81"
-    },
-    "study/90s/row/10987fd6e40d0dab5512@528561ec1d6ab90517f8ba378eab71df8bcb2c2d25c491e588c790b8f67a950d": {
-      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 1 Reduced Doses for Patients",
-      "sha256": "69537f11d731a9ada7dc779dd76f878f19a0ce6f059af018eb3894782b043992"
-    },
-    "study/90s/row/10987fd6e40d0dab5512@8f1d702fd34e05d2dc626c89cb78236742c7e720ae5ff7f223eaa464cbfc5f2b": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "An increased risk of hypocalcemia has",
-      "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb"
-    },
-    "study/90s/row/10987fd6e40d0dab5512@95cc93c1372b3cec3e274827f65e51b6b8fb3b077ee05b7406a7def0e4810652": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "The presence of underlying chronic kidney",
-      "sha256": "7d7ea60462512204edc2353d253c7afec1918352276ca8f986e5e73adfc1b473"
-    },
-    "study/90s/row/10987fd6e40d0dab5512@aa94ef03d3eb7e34b31e806b1660d212a6e6b2c651910c8957ae715ef4b82989": {
-      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 1 Reduced Doses for Patients",
-      "sha256": "69537f11d731a9ada7dc779dd76f878f19a0ce6f059af018eb3894782b043992"
-    },
-    "study/90s/row/10987fd6e40d0dab5512@f4644b1d7b8caeb937f58d902b807234717bc428dd1c7d5828bea758a25d2e70": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "5.2 Hypocalcemia Xgeva can cause severe",
-      "sha256": "4d8c2c08e063b72f4e80fb114e950427a875962e2d8cb6405f6d2f6af3cc4cb5"
     },
     "study/90s/row/16f3e227c3bd980ae082@62d55771da1ca793e036f21a590d03f183260468eadeab09b52241af17f80ece": {
       "source": "Hazzard 8e",
@@ -399327,30 +399183,6 @@
       "locator": "PDF p. 16",
       "firstSix": "Life stage group Calcium IOM/BHOF mg/day",
       "sha256": "bd4d3bcba49256927b9cfc8a7c0d4822cd463921bdc184245e3b52bd1466fc1d"
-    },
-    "study/90s/row/1f84d08a297136a04653@143f608798c0f877ce9432651d9d9b8858efaa3d7de19fd3c4ac8c5ddaeaa5fa": {
-      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "Osteonecrosis of the jaw occurred infrequently",
-      "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
-    },
-    "study/90s/row/1f84d08a297136a04653@e0c0f0d4154e0eb031790d31ef531aa252542b305fd1ba0cddc8f0dc2fd61e0d": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Avoid invasive dental procedures during treatment",
-      "sha256": "7cd1991a86a7ecb67c2d8a4ce7ac90aec3eb7c8d38a6d40fc6f5bffb493f252f"
-    },
-    "study/90s/row/1f84d08a297136a04653@ec4424b6ef2fc8d236f9255b38dff949bcb5f866c3349bcb057dbd439e65457c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "In addition bisphosphonate use is rarely",
-      "sha256": "9e491180d6a491eebab57d1555d3d282d56dccb946c09c0b2a02eae87923392f"
-    },
-    "study/90s/row/1f84d08a297136a04653@fe36b200c8e1df502168ba1e1ae3072d342ff4b1bc6d0af6ff3493cdc5f5e004": {
-      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "Osteonecrosis of the jaw occurred infrequently",
-      "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
     },
     "study/90s/row/3e78904d12deb585a67b@1d73d8ffdda7422259b2286fbb8d972db1fe0958d05df90d8d3f421a1d7b007f": {
       "source": "Hazzard 8e",
@@ -399388,66 +399220,6 @@
       "firstSix": "Denosumab was shown to be noninferior",
       "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
     },
-    "study/90s/row/5b08b4468fd31b7be4a0@46551746b588877d70fbc6d50220e0aabe30582b6ec7058e9229d6ae65731336": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "In one trial radium-223 improved median",
-      "sha256": "b9e190487d7e8dfff0a45cdbd0cf6c282d7f9251af17e7f655ed4f64152a4d4d"
-    },
-    "study/90s/row/5b08b4468fd31b7be4a0@563217bade45c6a48818bd0261a96a4549139de218068968fc66d7b0db901db3": {
-      "firstSix": "Due to safety concerns following ARPI",
-      "locator": "section: 6.7.7.d. Radium-223 after docetaxel for mCRPC",
-      "sha256": "bd30388211f9de0d54faadb478597ef4562fbc0a8d6352c3126d4107fb45a805",
-      "source": "guidelines/EAU-2026-prostate-cancer-ch6-treatment-web.html"
-    },
-    "study/90s/row/5b08b4468fd31b7be4a0@6536dfebdc692e0a03d1fdced07ecb323386279c46ce120385e3ec079ebf008e": {
-      "firstSix": "However in a more recent trial",
-      "locator": "p. 1418",
-      "sha256": "589286cfc452f4c2c5a9bddf96829f02e054dabe8cb29dae55d146c5cccd64d4",
-      "source": "Hazzard 8e"
-    },
-    "study/90s/row/5b08b4468fd31b7be4a0@c51a914d573c4dff9dac2c6fe864282495c0ca01f99c9a55d0f8154d8013defd": {
-      "firstSix": "1 INDICATIONS AND USAGE Xofigo is",
-      "locator": "section: indications_and_usage",
-      "sha256": "008ec862122cc1ec62a727271e665a285c44a20e1a1a7efa24625becd5723f2e",
-      "source": "guidelines/FDA-label-Xofigo-radium-223-Bayer-2026-openFDA.json"
-    },
-    "study/90s/row/5b08b4468fd31b7be4a0@d7cef35b08c08231c8bb46c9628992ed05d80fdbc8566e0d9f2e0f0a21aec52d": {
-      "firstSix": "Radium-223 Radium-223 dichloride is an α-particle",
-      "locator": "p. 1418",
-      "sha256": "29f7a59ee48827f719b42ba65bb1f9f3f18e5849ed4ccea1bc4e7368738acc09",
-      "source": "Hazzard 8e"
-    },
-    "study/90s/row/5b08b4468fd31b7be4a0@e03f9b669008b1669f040c46e6da08b0c4d9e62ef8cbe8c7c3dc4c782d161a43": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "In one trial radium-223 improved median",
-      "sha256": "b9e190487d7e8dfff0a45cdbd0cf6c282d7f9251af17e7f655ed4f64152a4d4d"
-    },
-    "study/90s/row/5b809bf5bcbc03ca0c3a@5fca2eda657b07f2b3670713f47e0e306dd7562a94dad458ab6a7c5264109030": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Others may find the 8 to",
-      "sha256": "87fd15a495e1daa91060820061b20ad5f2ab0b40c0cf78b2569d45450efdda90"
-    },
-    "study/90s/row/5b809bf5bcbc03ca0c3a@904621fe7147f3050d27eea7a37da67a3f9269ab85bcfedf7f8714a4c3c7e2bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Impotence occurs in as many as",
-      "sha256": "0ede2d456d7d5fe4a95acf419178035fa9ae07b03fc491797aaee2bda5ecdcb9"
-    },
-    "study/90s/row/5b809bf5bcbc03ca0c3a@c4229c9fd0fdf57da0f1b058d7a7995de83dc63d38dd5ef386dbda43278c143e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Incontinence is the primary side effect",
-      "sha256": "043331cdfbebaa3e6667f4e18bca230a57e349aa909521fdeb1e495d9925559e"
-    },
-    "study/90s/row/5b809bf5bcbc03ca0c3a@ea42a8c544326aa37b84267c900f41ccfb85b6dcede63279c2dd1bef8f60b07c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Some men may not be candidates",
-      "sha256": "d2ec3b83063bdd55e9eda8b155ce7404879bf925b9221ad623bdc06babf8aa99"
-    },
     "study/90s/row/6878ebf3b314f363432a@1f83fa92c4eb33077d70b6bcfdd8b7435ae6b0f24e8ec14fe65667ce09b61219": {
       "source": "guidelines/AUA-ASTRO-2022-clinically-localized-prostate-cancer-guideline.pdf",
       "locator": "PDF p. 4",
@@ -399478,36 +399250,6 @@
       "firstSix": "High T3a OR Grade group 4",
       "sha256": "912b240fe132dafa2306921af265bb0ae8520e509d55d9172c6c48b55f92c728"
     },
-    "study/90s/row/70579e34ae6b21523c5d@0f719ee8862c6bac149b20d504419c509040f77139b9b6d1122652ef894e4d21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Common side effects include fatigue headaches",
-      "sha256": "20a5949f57bef37beec0ef69adfae8e67797435cd6d9324e0b7bb763513a79cb"
-    },
-    "study/90s/row/70579e34ae6b21523c5d@14d67d1001023ba23dafba17fe81be8ecfea7e3e31a5c9baa9ed0c9f51f57c2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Since enzalutamide is used without prednisone",
-      "sha256": "1cb79f2880f86995f68e1dfcec14d9943a961e56f168714f78daf7dc6b04ee73"
-    },
-    "study/90s/row/70579e34ae6b21523c5d@775a036c95f76ca9fc24ceccd4fb818c88e89548fae1b550a44f29e2c442f265": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Seizures were observed in approximately 1",
-      "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-    },
-    "study/90s/row/70579e34ae6b21523c5d@8c58c31faacfd730c1d33a869395fa1ea65b06a663357d2ab8f8e917eed84679": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Similar to abiraterone acetate enzalutamide increased",
-      "sha256": "939d2f325646514da6dd8b136ff116ce01402aa8ccb84c4e4843f4131a86ed99"
-    },
-    "study/90s/row/70579e34ae6b21523c5d@ded1e0742c2c6280e501e020a000f66308b1bac2922f546d7462f7b0e55e2c31": {
-      "source": "guidelines/FDA-label-Xtandi-enzalutamide-Astellas-2026-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Permanently discontinue XTANDI in patients who",
-      "sha256": "5c6acb9a389cec069ff732bc3985f5b24e6437de07903c5a4015aa758fcde0ba"
-    },
     "study/90s/row/75be9334ee01b9b343e5@67a600a330a3db82123671703beb3ecad3aef33538ee6a746a13067c6acc3be6": {
       "source": "Hazzard 8e",
       "locator": "p. 1413",
@@ -399520,95 +399262,11 @@
       "firstSix": "TABLE 90-2 GUIDELINES FOR STAGING IMAGING",
       "sha256": "cd27445a6a05b3917165f5f373367578256866d9be13ec1bd8d81b5781c55dae"
     },
-    "study/90s/row/86f0f8c7d90805a803be@3d30dfa04b49369c46b156cc0527ba0677da7fe01bb3502417684d218235ff21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "However no PSA decline was observed",
-      "sha256": "7253c2f689b540151fae7b232eb09bbdb7d3d309a6c080d02dc816e7a0d804a1"
-    },
-    "study/90s/row/86f0f8c7d90805a803be@3e1a0eb3164117b47cfde1bfa099ffe78681ca97564ad00eabaea5dff422d224": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Mononuclear blood cells are harvested through",
-      "sha256": "00a9d37eaf3c482fc53f2c2fc9173bd80bca940fbfb5da2a56a0dc46cd03b45e"
-    },
-    "study/90s/row/86f0f8c7d90805a803be@52a7c411fff852463932f5275d81ef431167c05437e7ca52c961c7228d7de32d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "The autologous activated product is reinfused",
-      "sha256": "8fc426819b631e01bdcb98efbbc2c0ebf374e795574348502cc13fa62f5707b3"
-    },
-    "study/90s/row/86f0f8c7d90805a803be@5330b47c7f6800cdc1794e1441e01ce721d98f6ec503680694028a0507cb478a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "One sipuleucel-T trial demonstrated a 4.1-month",
-      "sha256": "e08f364577561a64e7b784b38bbc3c99e79587ab734ffba8f557318b4362c03e"
-    },
-    "study/90s/row/86f0f8c7d90805a803be@89930604e7b4f0d6bf6227b49c1ac4e380abeb7eede33cfbe178524eaa318b46": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Sipuleucel-T Sipuleucel-T was the first active",
-      "sha256": "c9ac2af75d4864243f6673abb05f94e2e23f30659a7c7ce36c81106655432006"
-    },
-    "study/90s/row/8bd14a96dc17b6f41e7f@8bd14a96dc17b6f41e7fec1cdff2d38e6d3503b31a7d6f3bf59bdaa9b78ce6aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Abiraterone acetate is an irreversible inhibitor",
-      "sha256": "0401c65658f3dfae8be8dd904d9a101609022757d90c54cceaf225d9eb824b0f"
-    },
     "study/90s/row/8df12cffd4a1a55b7836@6203199d73e276097b3a235724548c35bdaf8144fd5b757b17ba2d8f79629767": {
       "source": "Hazzard 8e",
       "locator": "p. 1416",
       "firstSix": "PSA-doubling time of fewer than or",
       "sha256": "0bfd06c9373c1d5d77bc956af82a9fc23e43aa3e217ce5cf52ff5e17e815148b"
-    },
-    "study/90s/row/97a3f3a6ea99dc674eaf@4700bc2ef5a677e88a1d409d57f4364c0f42e3e4a248331051fbe08d7897a31b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "EBRT causes short-term irritative bladder symptoms",
-      "sha256": "adf864899554074ed9ad92b33a33b33238f5f4416baa35892f9e6a889cbab92c"
-    },
-    "study/90s/row/97a3f3a6ea99dc674eaf@628a01b0a3dc74fc10c95d1a477006e2f8dcbf459ac263b57c4085d1c114d953": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Bowel dysfunction is a potential short",
-      "sha256": "2824b8fb5625657c1209f9d8a7503cc65aebce8f0d84e8e9a8b7f980aa0231da"
-    },
-    "study/90s/row/97a3f3a6ea99dc674eaf@660bb1b74c2090d38476ca1a305fe987e5cc7176d9f3fc4ab5193767c6520c50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Others may find the 8 to",
-      "sha256": "87fd15a495e1daa91060820061b20ad5f2ab0b40c0cf78b2569d45450efdda90"
-    },
-    "study/90s/row/97a3f3a6ea99dc674eaf@dc1fbb9e53a776ea533aa7b292f6a36cbe313a19476b6836b66e11b42ee37f1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Impotence occurs in as many as",
-      "sha256": "0ede2d456d7d5fe4a95acf419178035fa9ae07b03fc491797aaee2bda5ecdcb9"
-    },
-    "study/90s/row/9b2fe9dba89f8a352a0d@705771bcad23b6861a750805822a51c57e35fbf39f4abef4f008caf29050e608": {
-      "source": "Harrison 22e",
-      "locator": "p. 701",
-      "firstSix": "GnRH agonists such as leuprolide acetate",
-      "sha256": "7681af86e1b447ec81b0d7dd9c0d06009bb9c8903ec99062d79794bbeebea4b8"
-    },
-    "study/90s/row/9b2fe9dba89f8a352a0d@958ec205268396ea2d5cfeb9797b0f17cc63dd9ae013cd611d2d1f5bfc65bc8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
-      "sha256": "48ac001328c88e1bfd8a54df150f90683bdb898eac465a8073cce8bd16e0e94c"
-    },
-    "study/90s/row/9b2fe9dba89f8a352a0d@dfd34dac861c2a80a0187e2c882f856b55400fde8311bece57a564d97d8a4bd9": {
-      "source": "Harrison 22e",
-      "locator": "p. 701",
-      "firstSix": "Increases in testosterone do not occur",
-      "sha256": "5318510746ab778c6caf1c13f5876fe3f60a120fd5baee85ded5f9ae7ad9e129"
-    },
-    "study/90s/row/9b2fe9dba89f8a352a0d@e3573289c9e69ac559d26d2bdcfbbda72ad2ac09b788b24454fcf155a3561f10": {
-      "source": "Harrison 22e",
-      "locator": "p. 701",
-      "firstSix": "Increases in testosterone do not occur",
-      "sha256": "5318510746ab778c6caf1c13f5876fe3f60a120fd5baee85ded5f9ae7ad9e129"
     },
     "study/90s/row/a19bed75ec3db38601aa@1a072898b94cb7af9d94aab6a0aafa4747e71be1ffda8938a51a5a20359cd23d": {
       "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
@@ -399627,30 +399285,6 @@
       "locator": "p. 1419",
       "firstSix": "Most palliative radiation is given in",
       "sha256": "6e09e4c75927e245abb03328f117db4b78227de6011efec44c98bc0299897ea6"
-    },
-    "study/90s/row/a60f20a4c02ce7086070@673be59a0629217919ed0df99d0f7a2a7c5afa3cd1a8bef103cbb38b2487bead": {
-      "source": "Harrison 22e",
-      "locator": "p. 700",
-      "firstSix": "Brachytherapy is well tolerated although most",
-      "sha256": "0c1f1148fecd73ffaf8989d32b05c0dda37e7f7cfce8dba74e9909830d006e7f"
-    },
-    "study/90s/row/a60f20a4c02ce7086070@87ac96f0e598fb628ec3d867abc1973c775eb4db9cab50a32592b865a2c2ec8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Prostate brachytherapy as monotherapy is indicated",
-      "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb"
-    },
-    "study/90s/row/a60f20a4c02ce7086070@db8653a34d8ceb3cbdfa9bcf456e540a228101196483ba1ed8338203b739b247": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Impotence occurs in as many as",
-      "sha256": "0ede2d456d7d5fe4a95acf419178035fa9ae07b03fc491797aaee2bda5ecdcb9"
-    },
-    "study/90s/row/a60f20a4c02ce7086070@f6ee570ea3fdd03f36743c6e3f156630fc69c56004f702377cbb4c870a1809a8": {
-      "source": "Harrison 22e",
-      "locator": "p. 700",
-      "firstSix": "Higher complication rates are observed in",
-      "sha256": "894260071f662ebcb9a1a37825e5ae2501aad8347934c0363abc344957a14e56"
     },
     "study/90s/row/a6a2aa26a17377a1c1ed@1267d61d64c7b0e8a02f34b4ae7d9c6b322ecb551f5ae76f908ed7684beafab0": {
       "source": "Hazzard 8e",
@@ -399688,12 +399322,6 @@
       "firstSix": "Gleason score is currently the standard",
       "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
     },
-    "study/90s/row/ba470fb271bbea4e91d3@ba470fb271bbea4e91d34eaecef1d36587efbdd2263939693c8c0ff5fd696747": {
-      "source": "Harrison 22e",
-      "locator": "p. 703",
-      "firstSix": "Combinations of abiraterone and olaparib are",
-      "sha256": "427d3a39f4e7eecff24fd77847ad4482ab510819766bda7ff9d9e3fb9d967225"
-    },
     "study/90s/row/d0b2a0ed9a272ddbcfba@0924368a57b288cd72bc1056cc85e98192bbc37c6ce7e3e39a230400d39a109e": {
       "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
       "locator": "PDF p. 68",
@@ -399706,65 +399334,11 @@
       "firstSix": "Active surveillance involves regular monitoring with",
       "sha256": "2c036c98664e9de90e3bc8eae009ba0ad5cfe66ba60b4e099df93f8085c792ef"
     },
-    "study/90s/row/fe1dd5cdde8a35767fe2@069fa2edfbec60d0964fb8d6968fd1dc6fc36b08667ae0c4ad5197e76af7745a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Intravenous zoledronic acid is generally well",
-      "sha256": "8003cc173b7644ba69a255a8a617666ab683007dd8f592274b12936bb4774789"
-    },
-    "study/90s/row/fe1dd5cdde8a35767fe2@739070d01462d3a25ed231d187a5f7a46aa013bf182f41c990bb5799f182a10d": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 Multiple Myeloma and Bone Metastasis",
-      "sha256": "9781e1631b2d7c0971f1e7e6421e75c7b30f69d30cd32342bf05bd7e215afd03"
-    },
-    "study/90s/row/fe1dd5cdde8a35767fe2@a4389299250901286b592158ec4c690acebcf0fccf191a60316005993676584d": {
-      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 4 mg as a single-use",
-      "sha256": "c11e40311397241fe5dadbfd6d255bab4d59599a267c4a8df1b94061724f74c9"
-    },
-    "study/90s/row/fe1dd5cdde8a35767fe2@dcbbfc299c3320bc70b6caa09bec2af2678080334b485ea58ac644cc0a5d1842": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Denosumab is a monoclonal antibody directed",
-      "sha256": "d249f5ea8c10416c33e310aa87ef2d6bc0f9612e41ce884690d94bd8e532d97a"
-    },
-    "study/90s/row/ff5eae7e0dcf949c3a01@12db62d4356e242606b06b66132b4e0d1581db437079e66f3e7573664b1333df": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: clinical_studies_table",
-      "firstSix": "Efficacy Results for Xgeva Compared to",
-      "sha256": "3bcfe2a617ad2df6277ee9573af7873f158229cd21ad26f9a58fe456c2334206"
-    },
-    "study/90s/row/ff5eae7e0dcf949c3a01@22394e4f49fb84725e024d639db9b0c78a9cdb2d6fbb21f6444e089ffd1464c5": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: clinical_studies",
-      "firstSix": "Overall survival and progression-free survival were",
-      "sha256": "cfdd55160837ca6d286deab609190b318895a1aea023222340d267a953882150"
-    },
-    "study/90s/row/ff5eae7e0dcf949c3a01@7efa2dfcf57eebefe997614766036faddddb380a9c21c3ab366515928667d9f3": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: clinical_studies_table",
-      "firstSix": "Efficacy Results for Xgeva Compared to",
-      "sha256": "3bcfe2a617ad2df6277ee9573af7873f158229cd21ad26f9a58fe456c2334206"
-    },
-    "study/90s/row/ff5eae7e0dcf949c3a01@84a8fca7fc1c138ae08cf77e932dc9b0d7906fba98af2f1d51547338bb268600": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Although various bisphosphonates have been tested",
-      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2"
-    },
     "study/90s/sentence/01892820fbf92a3baacd@01892820fbf92a3baacdb25bc63bb913ea68c130a4bc8e4239a99a729c73d86e": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
       "firstSix": "Watchful Waiting The concept of observation",
       "sha256": "bf1b332c489a071449d1acb4b6b79623541b5343fcf6423399a31a0c7c9807ef"
-    },
-    "study/90s/sentence/028a243c6d1913e9ab74@028a243c6d1913e9ab746d052ae1991a7fe6710365bde3b2c008673de0832147": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "In the absence of definitive data",
-      "sha256": "66e97034939c4cf2df17fad28954ced045cfa8303db39a5d565bb7270a656115"
     },
     "study/90s/sentence/076fe54b788278a6d736@076fe54b788278a6d736e1584d8dca49306eb562f8cb9f6aab372ce4aadf9d43": {
       "source": "Hazzard 8e",
@@ -399777,12 +399351,6 @@
       "locator": "p. 1411",
       "firstSix": "With additional follow-up in 2011 the",
       "sha256": "896514209c11d517f07f78872ccd7da73eb06ed9a53962bb468ecca51e984add"
-    },
-    "study/90s/sentence/0e505b1cde1643091e9b@0e505b1cde1643091e9b4a5e56f1ecb417882dc9f7c0d3f8aa8c20549e956f73": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Follow-up intervals of two years may",
-      "sha256": "48f6967c8b97d5abb827859d9782f0187d3f15ba5d06aee86192facd9e04308e"
     },
     "study/90s/sentence/0fb3898aad42780fda08@0fb3898aad42780fda0869de29276512540dd04df2917df24bdb45f44010e08d": {
       "source": "Hazzard 8e",
@@ -399802,41 +399370,11 @@
       "firstSix": "In contrast to the PLCO trial",
       "sha256": "27d4a216b8ae6bf7d2e4cf130718adbc9a076b3b6b8618fc0cae2794923fa71d"
     },
-    "study/90s/sentence/12c7bb2c42090f6024c7@12c7bb2c42090f6024c7c0da780d4010fa6296f227d72d2b88a9f841dd1af51c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "In contrast to the PLCO trial",
-      "sha256": "27d4a216b8ae6bf7d2e4cf130718adbc9a076b3b6b8618fc0cae2794923fa71d"
-    },
-    "study/90s/sentence/13b3edf3e0d1c3da6444@13b3edf3e0d1c3da64442ea7e6f5bcce825b056c0ef5925c78e508eb9018d9ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1409",
-      "firstSix": "The prospective Identification of Men With",
-      "sha256": "435de53ad424c8f69799fcc5c62dc4f92f1b30e607f2ff7dbcec1b0a0af529a3"
-    },
     "study/90s/sentence/15aa76b35d7156b1c185@15aa76b35d7156b1c185d0fd351e4c7a342b3abd6cf04c47340959b38da962ed": {
       "source": "Hazzard 8e",
       "locator": "p. 1413",
       "firstSix": "Grade group 3 AND/OR 50 biopsy",
       "sha256": "2a6a23310525529bc466ed7dbf67c5bb81a46b18191e716b6f94e2c5fcd95f4a"
-    },
-    "study/90s/sentence/1be1e367680dcf2f5e64@1be1e367680dcf2f5e64a7d809b0ba3c75f41077025a08e6333615eae8b2331f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1412",
-      "firstSix": "In biopsy-naïve patients the addition of",
-      "sha256": "3d3ec1b7b6e2ab1bf398c15e735ff1a00f6398110ba825303c161d667207ea57"
-    },
-    "study/90s/sentence/1cad609b43ed0233db0d@1cad609b43ed0233db0d543938b6c8dfd3b3df3cdf01799350c4430197e66393": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "Among a prospective cohort of 300",
-      "sha256": "a72aeb115d477e8e8efe468b5cfd871209fbe68c3b0d778ecac877079c3a0960"
-    },
-    "study/90s/sentence/21ef48b4abee460ed805@21ef48b4abee460ed8054a9ee69ce836494e8a7703fdb7ec16b96908817f2e2c": {
-      "source": "guidelines/AUA-ASTRO-2022-clinically-localized-prostate-cancer-guideline.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "In patients with unfavorable intermediate-risk prostate",
-      "sha256": "5672ed3f80a091542cad85e661bce86ae201d80d882030287c01064cdd6c68c7"
     },
     "study/90s/sentence/22bf492cc595a52117c5@22bf492cc595a52117c5b0275a69510925ecc1e1e38b608df8b472640e9bcdc7": {
       "source": "Hazzard 8e",
@@ -399844,42 +399382,12 @@
       "firstSix": "TABLE 90-2 GUIDELINES FOR STAGING IMAGING",
       "sha256": "277b884cfcfc5c0a2a6814e57aea3b8011b530e9da4138a33ba5415fbb9ee0f2"
     },
-    "study/90s/sentence/2306e36e56c5ac5cc7d3@2306e36e56c5ac5cc7d3045473e91bb4e222bf524108367635a096e65d7ea408": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "In patients with high-risk disease watchful",
-      "sha256": "62c0527ff6b4f9e1ca2b3453e464cb0a47d196efb07da48e96fd3ea4f7431847"
-    },
-    "study/90s/sentence/2663267c429e19774807@2663267c429e197748079d44979b06cbdd32829c468d4c679119676f15160d49": {
-      "source": "Harrison 22e",
-      "locator": "p. 725",
-      "firstSix": "Plain films bone scans or even",
-      "sha256": "afcb7cf31948e88f257c9c39ce9ab00aff7e66f86c986891aeee3e6920241e66"
-    },
     "study/90s/sentence/2f301deb0d922f624e48@2f301deb0d922f624e48615552323d839ffedcb3ce9061d216b8260a5125878d": {
       "source": "Hazzard 8e",
       "locator": "p. 1417",
       "firstSix": "Poor functional status and the presence",
       "sha256": "0a8ba6cf06aabc22ea19a4a7baf026b18c233522b6523a19f32c6b880b139cef",
       "continues": true
-    },
-    "study/90s/sentence/2f8631a6d788e399d7df@2f8631a6d788e399d7df90689ef431d711e797580a869592ac3b0c91a265aa92": {
-      "source": "Harrison 22e",
-      "locator": "p. 3562",
-      "firstSix": "Gluco corticoids typically dexamethasone 10 mg",
-      "sha256": "5c424ccaca83ad3ef364e82268834cd0ca5361702094b7283df16c5ada88a155"
-    },
-    "study/90s/sentence/33f0e601f534978e02b6@33f0e601f534978e02b60712e734f3bf9aa8bca81c31b5b08a82357e02db07ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "Often gold fiducial markers are implanted",
-      "sha256": "c68942ddbf6d9e6b721283e7da29bc05caa49b3439156a48b8d935c770c0832b"
-    },
-    "study/90s/sentence/34c5743e5f8835f67697@34c5743e5f8835f67697dc7f6ee9afabc779349a8e63d3bd79d7344b1d3fced2": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 86",
-      "firstSix": "6.3.1.b Active surveillance Active surveillance should",
-      "sha256": "fa8a8e39d70906c165cd2e97571d35ee9c3497eb1e35869a19d3de0157aacafa"
     },
     "study/90s/sentence/3570846794ca0aaf3a0a@3570846794ca0aaf3a0ae4f21925ff379e1254ebc36bf8c37d15a3bf3766e66a": {
       "source": "Hazzard 8e",
@@ -399898,18 +399406,6 @@
       "locator": "p. 1415",
       "firstSix": "Although there are no good randomized",
       "sha256": "e937267006fd0ca0dda5a1158979d5ddffdc9970f861e4847a1f1e5065694565"
-    },
-    "study/90s/sentence/3dc4321dd5b00041b92d@3dc4321dd5b00041b92d17efaf7a8fbe5087f2bbdc89694109792208ebbf762c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "USPSTF 2018 Age 55 69 individualized",
-      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4"
-    },
-    "study/90s/sentence/41044a0e2cca71841727@41044a0e2cca71841727f08629b5ca27b6e35b2702cff5bcf042182d9a30758e": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 87",
-      "firstSix": "87 PROSTATE CANCER LIMITED UPDATE MARCH",
-      "sha256": "4b6337f8650a8f153c1f5de654da89ff4a12aeb7fb34105a112e133400febd6d"
     },
     "study/90s/sentence/4f17a6dffc1ca9275f09@4f17a6dffc1ca9275f094a3ccd0f729bed37fba23c31ef7ab119382fd257ebd3": {
       "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
@@ -399935,35 +399431,17 @@
       "firstSix": "Biochemical Recurrence Biochemical recurrence after RP",
       "sha256": "09776e2b8ef2cf266621af177c61447f32325878e4209e62e44c56f78fb6bd9f"
     },
-    "study/90s/sentence/52839ba623513564722c@52839ba623513564722cdb0f8a780c9ca90aef7d3f1496ec69aeed8acb95fa1c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Adjuvant hormonal therapy as noted earlier",
-      "sha256": "dcbd6de04c33c3367af0efab16e24b24c60ead0b8f7a70fa2ec0b7ab75f511b7"
-    },
     "study/90s/sentence/5372cca6b0d69ffcf461@5372cca6b0d69ffcf461a0c78a7686949e48114972866fc2c850f0af4453cbbc": {
       "source": "Harrison 22e",
       "locator": "p. 703",
       "firstSix": "The use of 177-lutetium PSMA-617 has",
       "sha256": "c0d39bea5f879996f50ef8a232a7ab0dc42d997c68dc467846983d0b666ffd4f"
     },
-    "study/90s/sentence/54f298a1d71baa9f60bd@54f298a1d71baa9f60bdf254bdd4c3a85595e5bce9ccb31027d67725f15541f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1409",
-      "firstSix": "There is no consistent association between",
-      "sha256": "b7c02c5c7c0c3b830af4fbd50768777cfcbfe0eafb5000be7eb34e7d3dcba644"
-    },
     "study/90s/sentence/564cc749c390e55a9451@564cc749c390e55a945184ebedbaac9d74f6a62de05b2c3aa9c9df08c41d3689": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
       "firstSix": "In addition intermediaterisk patients benefit from",
       "sha256": "15d4ae0e7085ac0af049cdc3c78c3627554f2c8afdac1394f66a20504a9b94b5"
-    },
-    "study/90s/sentence/595a008737e30492d509@595a008737e30492d509133c65a5991d1cd00f1ebaa45585150c4f7b7a2a1cea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Patients on testosterone suppressing therapy should",
-      "sha256": "f126b61d08d716495c724f93d9fc6e75bb698af6d1853941e3dd628a994096ea"
     },
     "study/90s/sentence/5acec403eb533032836f@5acec403eb533032836f17becab8def2f6e4e5bdbd33d82fae5038d34598c15f": {
       "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
@@ -400031,12 +399509,6 @@
       "firstSix": "An increased risk of hypocalcemia has",
       "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb"
     },
-    "study/90s/sentence/6ec01c8f8196c977cf30@6ec01c8f8196c977cf30fba5398a2811890466200079d16cf04804f5be4b8f2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1412",
-      "firstSix": "The score is then reported on",
-      "sha256": "6950f12d30213d51e141126c6bb193551a1304f866a06b3d747d96e71b1775cd"
-    },
     "study/90s/sentence/711c1f62df69404f0cba@711c1f62df69404f0cba600a42ce3cc7f5b2486b5099b50687244a81caa932e3": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
@@ -400091,24 +399563,6 @@
       "firstSix": "Impotence occurs in as many as",
       "sha256": "0ede2d456d7d5fe4a95acf419178035fa9ae07b03fc491797aaee2bda5ecdcb9"
     },
-    "study/90s/sentence/7b7c4fc15d1fe5d7639f@7b7c4fc15d1fe5d7639fd065e9ca139d85cebbb4f23e5cdea2e05d534c6cf11e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "Early initiation of ADT in these",
-      "sha256": "d490ff8386a6d92dedd6cb83093409bb6bc34d6c3a1fadb32997f73d4fd0e76e"
-    },
-    "study/90s/sentence/7cdf067eb85af157b936@7cdf067eb85af157b93663d72f1ecf427ebb1aba237205f2237a1264f593ef6c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "The results of the Cluster Randomized",
-      "sha256": "b54aafccbe6ab6a1b53889e60261930e4425548da3141508f3f277938a2e908c"
-    },
-    "study/90s/sentence/7d984c80e9c62cdc8859@7d984c80e9c62cdc88593750046d9d94670b3774a63bd45dd0c9555395c311a2": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 88",
-      "firstSix": "Strong Offer intensity-modulated radiotherapy IMRT volumetric",
-      "sha256": "0cbcffed499bd05427ff18752aea8e45691f9c4f6068b8620a07e3bc90a72e3c"
-    },
     "study/90s/sentence/7f7fadc416ce71ac55fe@7f7fadc416ce71ac55fe2be109e7243bd63410f2d5479008d8bf1836e843b247": {
       "source": "guidelines/AUA-ASTRO-2022-clinically-localized-prostate-cancer-guideline.pdf",
       "locator": "PDF p. 4",
@@ -400126,24 +399580,6 @@
       "locator": "p. 1417",
       "firstSix": "For instance if the CRPC patient",
       "sha256": "d3e6467197fff4890729dc280cddd961a82e26e27ea606a46ec17d5a59f1f96d"
-    },
-    "study/90s/sentence/87aa0de2010d96d8db94@87aa0de2010d96d8db9464f7784992b648b827cbf93d98396cfa14ade6dc809c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1412",
-      "firstSix": "Gleason scores should be reported separately",
-      "sha256": "66ab120c48665c8867bffd46cb992819cd20814cc6b9cd548d69ceaa922ee9aa"
-    },
-    "study/90s/sentence/88d93dc921a9f3f41020@88d93dc921a9f3f41020575deed14e1b6abe9fa34743a365e933faff0bcfdb43": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 129",
-      "firstSix": "Strong Offer ADT combined with darolutamide",
-      "sha256": "c4ff6040e2e2ff4fc1148d9a222eed8e5650cd3e0e3324c152bd9b61cb1b697c"
-    },
-    "study/90s/sentence/8a30113bd9636e9989a6@8a30113bd9636e9989a6c41a0f111dd621fcb405f9a1ad0b69a777c713087b50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1409",
-      "firstSix": "However there are associations between obesity",
-      "sha256": "10bc99c1c4750f52e8a753595b71a674363e306c06327d245f746341f808a88d"
     },
     "study/90s/sentence/8bf0938f54e7f953e9e1@8bf0938f54e7f953e9e1c0079f9297bb738de3211bc666ef8d71b430c7603cf6": {
       "source": "Hazzard 8e",
@@ -400199,12 +399635,6 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/90s/sentence/9d5570e48a4ee7fa757f@9d5570e48a4ee7fa757f94b5fbd2b4b23773ee85be11c46ea9bf46dadbcffc32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "The Prostate Lung Colorectal and Ovarian",
-      "sha256": "93c81f4d773aa49cd4b696bdcf3af5dd1eb0452225de37dba4cea9001e26c362"
-    },
     "study/90s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
@@ -400217,35 +399647,17 @@
       "firstSix": "Denosumab can be administered as a",
       "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd"
     },
-    "study/90s/sentence/a412f1e60d98a549999e@a412f1e60d98a549999e0453c005b9bfacbe6fe7d27f3fe140fcaaf1836bd16b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1419",
-      "firstSix": "Strontium-89 and samarium-153 are both β-emitters",
-      "sha256": "9611fab43e9d987d16b0d7da74b61f1fe1e879c7ada5630a9806790171d36794"
-    },
     "study/90s/sentence/aa48b780dd7eccf7e8f8@aa48b780dd7eccf7e8f86771c668fe532c353f746b8c55e7a8b4247c02ac4fe7": {
       "source": "Hazzard 8e",
       "locator": "p. 1409",
       "firstSix": "The only undisputed risk factors for",
       "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4"
     },
-    "study/90s/sentence/ab4583b51337cb1c9747@ab4583b51337cb1c97472dcc2c2bfafdfd2a05a6b124523e2e6291705443093e": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "males from 50 years of age",
-      "sha256": "dca07724c2f7c154fde7e737d8aac9fa89a5dcd551adbf3151caeb68bcf37bc2"
-    },
     "study/90s/sentence/abde114791bf35375833@abde114791bf353758330a17da3f76190ae334ee6a4c411f34c38b4c1188bfc3": {
       "source": "Hazzard 8e",
       "locator": "p. 1411",
       "firstSix": "Although screening has strongly influenced this",
       "sha256": "33eb9c4e8432929717dd9e292d704f23ae64cbc523809939a13ad7fc01a7ef59"
-    },
-    "study/90s/sentence/ac74f88e6fa7605e855d@ac74f88e6fa7605e855d35983c941ff26b4a0df29b37b9333d1a7d813860de22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1412",
-      "firstSix": "Several of these tools are available",
-      "sha256": "7c0695c4b95bc5f8ea6bc5726eb7d60694f8beffd31dc3feef382d024ca80fad"
     },
     "study/90s/sentence/ad77e156e7c02b62d6d4@ad77e156e7c02b62d6d4fcaf18a720d887fcffae8564ebf5e7359f93f485bf79": {
       "source": "Hazzard 8e",
@@ -400271,12 +399683,6 @@
       "firstSix": "Thus patients with one or two",
       "sha256": "12e04fbf0da28f29110f820c119ed6b8fe214813e5ece18d41ebb02016537f86"
     },
-    "study/90s/sentence/b2866098a28998d2bca6@b2866098a28998d2bca6f681c1169d1a5849fad7fbe5022187bcbf0e07cbe7d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "Many experts feel that this is",
-      "sha256": "4c3e1a732afa97421227cf34ea5b69b26851ec578a9269b5e36ce4ccbccb5659"
-    },
     "study/90s/sentence/b788dfb2c74ab74d77db@b788dfb2c74ab74d77db7ee7b000ba705c39ca13ee03356498f97f6e61cc8dfe": {
       "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
       "locator": "PDF p. 45",
@@ -400288,12 +399694,6 @@
       "locator": "p. 1411",
       "firstSix": "Although screening has strongly influenced this",
       "sha256": "33eb9c4e8432929717dd9e292d704f23ae64cbc523809939a13ad7fc01a7ef59"
-    },
-    "study/90s/sentence/bbf431c0544e85664556@bbf431c0544e85664556fb5c74fbcadc74201b07e12fd959bb998062f738d698": {
-      "source": "Harrison 22e",
-      "locator": "p. 697",
-      "firstSix": "When prostate cancer is diagnosed a",
-      "sha256": "ddc6427b6df6392d5e699c9680bf426754ad0a0b59db23da8ad1182f52a47e97"
     },
     "study/90s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
@@ -400319,41 +399719,11 @@
       "firstSix": "Intravenous zoledronic acid is generally well",
       "sha256": "8003cc173b7644ba69a255a8a617666ab683007dd8f592274b12936bb4774789"
     },
-    "study/90s/sentence/c34b397e2356e8069b26@c34b397e2356e8069b26f049fc07a02153a27f82c34ab45e48f035cd36c9be1c": {
-      "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-      "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
-    },
-    "study/90s/sentence/c371a1340629d7b31b1f@c371a1340629d7b31b1fa8340aa436359e332295e724e07a5558659a9d102496": {
-      "firstSix": "In the AUA guideline watchful waiting",
-      "locator": "p. 1414",
-      "sha256": "80b6181fe3c9b0b0a58a986b2f936de6e4d7ead02ba17d7b95634405a500f4b5",
-      "source": "Hazzard 8e"
-    },
-    "study/90s/sentence/c7ba73eacf0956708788@c7ba73eacf09567087888551d83acff173b762b09ed80bfaa3cd1f70c0f2b4dc": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "Postpone follow-up for up to eight",
-      "sha256": "9cfeebb5f663a89656e02f6082df2159d3362ba8ab2a6a3f9e92737e42285ca0"
-    },
-    "study/90s/sentence/cb464ec32b8bd97f6e10@cb464ec32b8bd97f6e1009235069764d57f2ccaf45b662887e0c64814ac27465": {
-      "source": "Hazzard 8e",
-      "locator": "p. 418",
-      "firstSix": "Vitamin D 600 IU age 9",
-      "sha256": "8c3420e6d23a09df434e7d6919ebbe6374faf9657212628b843df1618d5685a6"
-    },
     "study/90s/sentence/cf72db20348553e3afb5@cf72db20348553e3afb5b20640fbf7373adb65547538f21d73805bd541fcf767": {
       "source": "Hazzard 8e",
       "locator": "p. 1418",
       "firstSix": "Denosumab was shown to be noninferior",
       "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
-    },
-    "study/90s/sentence/d2172a5d25888d980dd6@d2172a5d25888d980dd66deafdb52e888387bf5a1fafbd6e5d9fbf8a8de1237e": {
-      "firstSix": "Patients with known metastatic disease however",
-      "locator": "p. 1416",
-      "sha256": "6c5ad8d775427a6e5cd0114a1c2ac3441cc8690e431f8f1e6c0eb3ed65f837fd",
-      "source": "Hazzard 8e"
     },
     "study/90s/sentence/d3fd818d4b7fc01de6e9@d3fd818d4b7fc01de6e9b13abf45df69074cc5563163452d1b0ee40604aff5d0": {
       "source": "Hazzard 8e",
@@ -400361,23 +399731,11 @@
       "firstSix": "Denosumab was shown to be noninferior",
       "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
     },
-    "study/90s/sentence/d42b780529f81ce92fba@d42b780529f81ce92fbaa9bceb7865576acde30465d7e8ab51a1a3051126f62c": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 66",
-      "firstSix": "6.2.1.b.5 Active surveillance follow-up Based on",
-      "sha256": "c3135c0e1a5980e69af156aa9b599c40e4bb07fcf2ac86e4915d28ccbabae091"
-    },
     "study/90s/sentence/d473bf3faf1fb0f248b5@d473bf3faf1fb0f248b56fbae0e96c32eb4cbe9dc97315d551314b4220857fcb": {
       "source": "Hazzard 8e",
       "locator": "p. 1415",
       "firstSix": "Patients who relapse quickly after local",
       "sha256": "0fcc9cb04b3eb4771304d635a0bd04024d022480a6698d75b7c7d0881d76a87a"
-    },
-    "study/90s/sentence/d4f52371d2296db5d09c@d4f52371d2296db5d09c5e5e85786abf96789f827085497583b0aaf8d4e9cf5f": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "The recommended dose of Prolia is",
-      "sha256": "cea3585fe0e050dd15284658f08b73d501855de54c3a2b94ebafa0d1b585940c"
     },
     "study/90s/sentence/db12692d67169431ba2c@db12692d67169431ba2c60397cde7799b0920c51c5c56a782e912d729fbf4ef6": {
       "source": "Hazzard 8e",
@@ -400409,29 +399767,11 @@
       "firstSix": "Outcome data to date suggest that",
       "sha256": "e3998cc289e2dbb1e90d235608cf5e206d46bf2b825f7fe229bb428eff34130f"
     },
-    "study/90s/sentence/e27678b92c7d0aa1cbde@e27678b92c7d0aa1cbdeadd7a52722480e0b3a4154c734702fabdb5cd3c4adfd": {
-      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "For men with a family history",
-      "sha256": "9e7413fbf1f6ab73333e0177c0ad862b7205e264792040da3ddbd0914e8594a9"
-    },
-    "study/90s/sentence/e35d47a6ee396a438eef@e35d47a6ee396a438eef038740de06d00489391c1b8081a5e5d68a64ca2d8989": {
-      "source": "Harrison 22e",
-      "locator": "p. 702",
-      "firstSix": "Intermittent Androgen Deprivation Therapy One way",
-      "sha256": "4313bd8d5891e3beca75594de812f3282ba606b2f19999e8d65ce7ad0f1f3963"
-    },
     "study/90s/sentence/e638be3e4cfbcff65faf@e638be3e4cfbcff65faf31c1f4991602f235ade59b421f357a97edf1cea83f7f": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
       "firstSix": "Active surveillance involves regular monitoring with",
       "sha256": "2c036c98664e9de90e3bc8eae009ba0ad5cfe66ba60b4e099df93f8085c792ef"
-    },
-    "study/90s/sentence/e763af744cc1b6d807fe@e763af744cc1b6d807fe07dd3117e8366bbc4db2ee254c1c92abbae1907fcf89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "SBRT generally utilizes photon-based IMRT treatment",
-      "sha256": "c7c0cbf0f28947b6723bc3852d64b54102e97ef05f05519b530c5a79c595a3bd"
     },
     "study/90s/sentence/e9f65b18530ca7f150d0@e9f65b18530ca7f150d07bf666d3ce97ce658192a1d68c748bcbc5ebf8482b31": {
       "source": "Harrison 22e",
@@ -400469,12 +399809,6 @@
       "firstSix": "Any patient with symptoms that may",
       "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9"
     },
-    "study/90s/sentence/f604bada711ae7a54865@f604bada711ae7a54865b70ac861197f72f2f861d5dac289baf060e88460c822": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "Several factors predict long-term response to",
-      "sha256": "61f3a73fac3d3bfae02425b4a4e76626e067c947631b2e7be3af4a51dd90838a"
-    },
     "study/90s/sentence/f64ef83bcf77954909ff@f64ef83bcf77954909ff0ecb8963233675522fed70a27ab54d80c1a1ff4f3239": {
       "source": "Hazzard 8e",
       "locator": "p. 1418",
@@ -400492,18 +399826,6 @@
       "locator": "p. 1413",
       "firstSix": "High T3a OR Grade group 4",
       "sha256": "912b240fe132dafa2306921af265bb0ae8520e509d55d9172c6c48b55f92c728"
-    },
-    "study/90s/sentence/f908d7413bb879749dbb@f908d7413bb879749dbbf7073f2b4159811ba8c5df6d3fe44a472af00b5ba849": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Most studies have demonstrated a 2",
-      "sha256": "a472a872e738227270d6f5b01dea9095ec31cd9fd635dd6e5fe7226c67f49ca0"
-    },
-    "study/90s/sentence/f97ee31095c0eb34a68a@f97ee31095c0eb34a68a94fc28ea6f9d66af96db0e0ede8505a274ba40c74806": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "For intermediate-risk patients brachytherapy is frequently",
-      "sha256": "37602df7f6a660b98037eee5fc2e8fc2282ee62a2a8dca0e554fb57097e4bab1"
     },
     "study/90s/sentence/fae3e81d8c5b9c261083@fae3e81d8c5b9c261083d09be3aece629aeafe0626a2153baa80559ba31a6ca6": {
       "source": "Hazzard 8e",
@@ -594034,6 +593356,2584 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/90s/row/453af4903be2f66d0af7@453af4903be2f66d0af7521835582d574f65786fef2d94be364e0110411fca18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason score is currently the standard",
+      "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "study/90s/row/41be85b55f3d8cb43c7b@41be85b55f3d8cb43c7b9aeb85269c1501b5e8d9c932d7e7122893bf42483318": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason score is currently the standard",
+      "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "study/90s/row/61e20db2c168a1eabdba@61e20db2c168a1eabdba477a3a854765488aaa62d7eab1a023d1824961cc8462": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason score is currently the standard",
+      "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "study/90s/row/feba602f6cc65326cf39@feba602f6cc65326cf39238983201edc823fc31c7a9d861533509d7fe5b33414": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason score is currently the standard",
+      "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "study/90s/row/ca07ab3f83172d38a04b@ca07ab3f83172d38a04ba89351e8807cddb69e8e28f86d2c80d38f33b37506df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason score is currently the standard",
+      "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "study/90s/sentence/770cbec633471c768c27@770cbec633471c768c27b048feb779ecaef7f17b082148225ae4a10e9dc446d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1409",
+          "firstSix": "Dietary fat may be a risk",
+          "sha256": "e2ed04e9092fc8d811d97c203b1181869d9ace5dac96663ef45be2efcba627cd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "Both of these randomized double-blind placebo-controlled",
+          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
+        }
+      ]
+    },
+    "study/90s/sentence/03480dcfa38df4ae208c@03480dcfa38df4ae208cc9aed681dbade7f6fe0d46ca584bba6fc8a67c513914": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "and the presence of other medical",
+      "sha256": "75dce3a891996b7a265f5d4df2c6d66e7b8fc81d9a6bcff97d8812762051a1d2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Patients with rapid PSA-doubling times are",
+          "sha256": "6552fa3435a44da4e51559db3cb5b22a1cea07b81a0f13cc44f2a158c74523fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Docetaxel is the first chemotherapeutic agent",
+          "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
+        }
+      ]
+    },
+    "study/90s/sentence/185d53def6e5d54360f0@185d53def6e5d54360f06477e44523b51d7cc8b5ed4121e54ead8d31dee36707": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "less than 10 to 15 years",
+      "sha256": "6beb4b2881869b1488f37048a1c044be15089364b23a11f4e5456caa9d7ba3be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "In the absence of definitive data",
+          "sha256": "66e97034939c4cf2df17fad28954ced045cfa8303db39a5d565bb7270a656115"
+        }
+      ]
+    },
+    "study/90s/sentence/3d98ff5f192d3cf35184@3d98ff5f192d3cf35184ca4f990f819f6ed82a356f658ea4e6d3b5f1afb2413a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "An increase in PSA velocity doubling",
+      "sha256": "a28bc84ffe4a5f224e47cac0ed27efdcd5b1fd62495ae2e7885537d319ec502d"
+    },
+    "study/90s/sentence/8d0c5769c06fbde99b25@8d0c5769c06fbde99b255f73bda94f0e6b243614072e533afc974417faf0cd00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "and the presence of other medical",
+      "sha256": "75dce3a891996b7a265f5d4df2c6d66e7b8fc81d9a6bcff97d8812762051a1d2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Patients with rapid PSA-doubling times are",
+          "sha256": "6552fa3435a44da4e51559db3cb5b22a1cea07b81a0f13cc44f2a158c74523fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Docetaxel is the first chemotherapeutic agent",
+          "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
+        }
+      ]
+    },
+    "study/90s/row/a6ff9c89f3b1ee40a26b@801a1f44b7f6df0c03d2ce64982a47229f1ca5c946ce38591bb0872e3aaf5299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/90s/row/39952bd499c19e58847b@ff4121b298a8ff7a983158530d83d4b4fca5cb4c61bbd17de7e1a366e78f6128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "Age 70 No PSA screening with",
+      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "The National Comprehensive Cancer Network NCCN",
+          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
+          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
+        }
+      ]
+    },
+    "study/90s/row/8519d33ed118f9282e38@abe7b50f4cab784dfadf2c1284572fe84edf398941767d0068a665c7aeb8360d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Active surveillance involves regular monitoring with",
+      "sha256": "2c036c98664e9de90e3bc8eae009ba0ad5cfe66ba60b4e099df93f8085c792ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1414",
+          "firstSix": "Many experts feel that this is",
+          "sha256": "4c3e1a732afa97421227cf34ea5b69b26851ec578a9269b5e36ce4ccbccb5659"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 69",
+          "firstSix": "2 Recommendations Strength rating Offer active",
+          "sha256": "c8c964c9ea9efc82cfb2b6d5367a22f1546473b599b3b4e5c39ca51d02c61ebf"
+        }
+      ]
+    },
+    "study/90s/row/3b474292a23b5d531028@b811b2f5b2d88c02cf81ade534db3c499e6ed6ed05afd62eacc715a7857564eb": {
+      "source": "guidelines/FDA-label-Xtandi-enzalutamide-Astellas-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Permanently discontinue XTANDI in patients who",
+      "sha256": "5c6acb9a389cec069ff732bc3985f5b24e6437de07903c5a4015aa758fcde0ba"
+    },
+    "study/90s/sentence/bc99f16469d8dfabc810@bc99f16469d8dfabc8105beeb014d259e440c32a48af078bbfa4bff0a992509a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients who recur immediately after definitive",
+      "sha256": "eb8c5b9ba8cdfef863c4f2faea3b3138763a04f1bba9c1009c2bd5337beb7c43"
+    },
+    "study/90s/row/4d6e49962fd1a46cfbcd@cf98f844c65b3919725096be7ab44ba0f9085c993f2efd02b50f70e31b6a23aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "T1-T2a AND",
+      "sha256": "29a7f3bdb0427209529d949086b111a9a6726cf9fc123713cc0e28169af45e13",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "PSA 10 ng/mL AND",
+          "sha256": "ec35eb29d281d1daae5f2f7a6482c624781bf0d316cf89490e396f13c6e68fd3"
+        }
+      ]
+    },
+    "study/90s/sentence/0abe81e3938def4a9f53@0abe81e3938def4a9f53fe3b2d699ffcf3155a6f2732a3638c91e2207e2a7860": {
+      "source": "guidelines/PubMed-37100389-2023-PractRadiatOncol-prostate-RT-IBD-systematic-review-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In all but 1 publication the",
+      "sha256": "3fcb7d7e4ee02e264145441111decb70eba5dbe89a5f881a29c408faacf21d5c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37100389-2023-PractRadiatOncol-prostate-RT-IBD-systematic-review-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Twelve retrospective studies with 194 patients",
+          "sha256": "c4793dd5cbbf3b1120f8a20f00854d5b28d16f8cbf08b3982a8e1f7f89dd5fcd"
+        },
+        {
+          "source": "guidelines/PubMed-37100389-2023-PractRadiatOncol-prostate-RT-IBD-systematic-review-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Among these studies patients with active",
+          "sha256": "0fbf2cc17888cc5f1ac4be9e38bff9d7941fcec75ae62c7c1e7c56e58d3564db"
+        }
+      ]
+    },
+    "study/90s/row/a6ff9c89f3b1ee40a26b@bd98a64474fa5f09167f995e7dea2a3546bafb65f3707efb0b78d4064b15c39a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/90s/sentence/7796eb01aa7808705de4@7796eb01aa7808705de4044ed8bd4aff9fbc75d8663c307c99391d32a82721d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 725",
+      "firstSix": "For patients unable to have an",
+      "sha256": "a6a1ce265b9743328f7227fdd59d0848521357f7bd40acc92467cbe03bdce39a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 725",
+          "firstSix": "Plain films bone scans or even",
+          "sha256": "afcb7cf31948e88f257c9c39ce9ab00aff7e66f86c986891aeee3e6920241e66"
+        }
+      ]
+    },
+    "study/90s/sentence/646ec151ee4110212ec4@646ec151ee4110212ec4bdb5c10dad8573ff551dfe644b834de8d4e349d17caf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Bone pain generally responds well to",
+      "sha256": "9306b25fd28bf3ac928bb43f68b3388e57282c3d4cc78a8b3d2138bf62bd32e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Although some older patients are very",
+          "sha256": "e6dc2671a214af4ef4dae0db92883b7f3430dade7217e06f3c85ef0a6df6c398"
+        }
+      ]
+    },
+    "study/90s/sentence/5b76fa8446ee4a4ab618@5b76fa8446ee4a4ab618ede989dbcbcb2fd19033d67fd57fdbe450038cb8529f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "It provides a sensitive but not",
+      "sha256": "327c8516eac9a642d7d57227367baeecb3cc1bd7a894a0089170f05d98f201b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "The usual cutoff is 4 ng/mL",
+          "sha256": "0c4e6765a833c087f3c2c9c7a948a7b0715d1d10053e349df4103bb1416a4517"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "PSA-doubling time is also a factor",
+          "sha256": "b9d1069feb376c7acd5e833ed416527219cd7019b1a0690c144abdf578cd9ddc"
+        }
+      ]
+    },
+    "study/90s/row/5b3ace85c4c40d726293@5b3ace85c4c40d72629379e33f727a2020735a8cf6ffb3843e6180cc6a68e3d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Biochemical Recurrence Biochemical recurrence after RP",
+      "sha256": "09776e2b8ef2cf266621af177c61447f32325878e4209e62e44c56f78fb6bd9f"
+    },
+    "study/90s/sentence/2883fdea8678c7f5d571@2883fdea8678c7f5d5710ab213d8099be2ee4dd1f0cf21bd8f32edffdacd698e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "and the presence of other medical",
+      "sha256": "75dce3a891996b7a265f5d4df2c6d66e7b8fc81d9a6bcff97d8812762051a1d2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Patients with rapid PSA-doubling times are",
+          "sha256": "6552fa3435a44da4e51559db3cb5b22a1cea07b81a0f13cc44f2a158c74523fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Docetaxel is the first chemotherapeutic agent",
+          "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
+        }
+      ]
+    },
+    "study/90s/sentence/82e406db9d868f631898@82e406db9d868f631898b6473d5cc22ba1363335154cff350a47a634c617c06b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The possibility of cord compression should",
+      "sha256": "86f22145f32fd0abb3d57fc2286049602057b67c1e8cef8b5441a534c5d3ebce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Pain from spinal cord compression is",
+          "sha256": "40f51f32d1921eff500f27d1e5006a3ed80fc7fe560618303b2665da22d2b271"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 725",
+          "firstSix": "E DIAGNOSIS Diagnosis is established by",
+          "sha256": "32d0dc276837f99ed5791f5d5805675ee61ac15e6826090b1f19509186da1b09"
+        }
+      ]
+    },
+    "study/90s/sentence/70b8cdc41a99a094af75@70b8cdc41a99a094af751ff4e14857e92d3bb165204e4add855493bb5df10a75": {
+      "source": "guidelines/PubMed-24590644-Smith-2014-CALGB-90202-early-zoledronic-acid-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "In men with castration-sensitive prostate cancer",
+      "sha256": "242871efc721fe2813bdde42863fb914959144f1bc9a3d06ba75226bc0439000"
+    },
+    "study/90s/sentence/3fe8431b55e6fcf85633@3fe8431b55e6fcf85633b1279e6b61fffe16b4c1f3a5f2cff93aa18eb8d8399d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients who relapse quickly after local",
+      "sha256": "0fcc9cb04b3eb4771304d635a0bd04024d022480a6698d75b7c7d0881d76a87a"
+    },
+    "study/90s/row/05350af8fc69d7501a53@853408a5dabf53bc1514e5a538fa768075d0cb4aa4cef31756b94370a78fb4fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "In addition bisphosphonate use is rarely",
+      "sha256": "9e491180d6a491eebab57d1555d3d282d56dccb946c09c0b2a02eae87923392f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Correct pre-existing hypocalcemia prior to Xgeva",
+          "sha256": "6be8f94c8516efb4a06b16d40480c6b50a001b0f45c5d821ed095bc116885105"
+        }
+      ]
+    },
+    "study/90s/sentence/b3508698da506435f727@b3508698da506435f7271b8a25ce644be618d37ae4c2004995a4a2119f23af31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients with known metastatic disease however",
+      "sha256": "6c5ad8d775427a6e5cd0114a1c2ac3441cc8690e431f8f1e6c0eb3ed65f837fd"
+    },
+    "study/90s/sentence/db9ee421818bacba6c30@db9ee421818bacba6c30e0ddc37121bd42d48e152c8d9f1e9d846ff4301cb46e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Bone pain generally responds well to",
+      "sha256": "9306b25fd28bf3ac928bb43f68b3388e57282c3d4cc78a8b3d2138bf62bd32e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Although some older patients are very",
+          "sha256": "e6dc2671a214af4ef4dae0db92883b7f3430dade7217e06f3c85ef0a6df6c398"
+        }
+      ]
+    },
+    "study/90s/sentence/494fe3cd1e1b3d195ad0@494fe3cd1e1b3d195ad05f39c6272d4736370db3f4275ff77f21d53408c6fde1": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 129",
+      "firstSix": "Strong Offer ADT combined with darolutamide",
+      "sha256": "c4ff6040e2e2ff4fc1148d9a222eed8e5650cd3e0e3324c152bd9b61cb1b697c"
+    },
+    "study/90s/row/a8d134ee1fed03542bf4@81d88587802d22e9e7c89ed7aca424e67e74389cf66409bcff715327acf20d85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Most studies have demonstrated a 2",
+      "sha256": "a472a872e738227270d6f5b01dea9095ec31cd9fd635dd6e5fe7226c67f49ca0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Men with osteopenia or osteoporosis should",
+          "sha256": "41041fcdf4efdb272b782be7e722edb8f9e4fb1838620fd4120a7d63a8eb1fe6"
+        }
+      ]
+    },
+    "study/90s/sentence/6b55b732872ecd06dd31@6b55b732872ecd06dd31b7c1192eb575db0b02bf5c16d2e6007f3e6c8d737b57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Any patient with symptoms that may",
+      "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "Most men undergo evaluation after routine",
+          "sha256": "ca5979cc486a8a952b305098c673fe8d63d7c485bd7a2dbb72470cdccc175fc8"
+        }
+      ]
+    },
+    "study/90s/row/372b6848db539658a8d1@08f30e76f795720b0d4be84698ffcf8811cf13d1cf0f11711825463a353a43c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "50 biopsy core positive Bone scan",
+      "sha256": "290aff2b5b996919dac633f63527b0b39f8edd5090dd28e44bddfe027e87a055",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "PSA 10 20 ng/mL Favorable",
+          "sha256": "d100a7e57b2773d98933d240f0b314ba25c29aeb564259215c34f062fd9824c4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "Grade group 2 or 3",
+          "sha256": "69047d8c77af44938050a44ee744395a0e8c58ed611865e1c60b7053471462ca"
+        }
+      ]
+    },
+    "study/90s/sentence/242d6efedfaf763974e8@242d6efedfaf763974e8b0b9d286f9b755d4a806285687798e33efc99b1cd0b1": {
+      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Median time to first on-study skeletal-related",
+      "sha256": "ae5abeee8f3acd37916c20b62273cb12469f78b256c2649655ad24dbe367d1f2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Osteonecrosis of the jaw occurred infrequently",
+          "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 147",
+          "firstSix": "However these findings were not associated",
+          "sha256": "93d1cdc594f42ff1eb7e3d11ff99435b3d770d94339d23c5a1d2acde95ed3739"
+        }
+      ]
+    },
+    "study/90s/row/fbd26c058352d4e22fb3@fbd26c058352d4e22fb38c835be73d7b6fcdb5147d0bbe85ce39f7f5bec2897f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Breast enlargement can be curtailed although",
+      "sha256": "f2238b8e2e9b485130ad08f931768765bd074d97fc9eebe04cf0502d24cb5c06"
+    },
+    "study/90s/row/68ec3c7d0969b0b418ef@fa3768ed9166e9dfcb497962e64e1186a0ab86e7d26e279d531ea8b8cd86d98a": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "In the clinical studies renal deterioration",
+      "sha256": "2bec3fbbb60dcaf8d89b377c14d267f2d7f0a7b05989efe493ca374044dc3e81",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Coadminister oral calcium supplements of 500",
+          "sha256": "754e87a76562486174dff7c892db65007c38e280421bcd4f5f0be67d5eb755be"
+        },
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Monitor calcium levels throughout Xgeva therapy",
+          "sha256": "5092bb3835c4e02f9eacd6c5f9ebbf15fb335e90d8cbdf1ed429ef8e995bed00"
+        }
+      ]
+    },
+    "study/90s/row/05350af8fc69d7501a53@9657d9a3075ffa2936cebe12d485c0d4fdd60bc330ed36b988e04383b09a1a78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "In addition bisphosphonate use is rarely",
+      "sha256": "9e491180d6a491eebab57d1555d3d282d56dccb946c09c0b2a02eae87923392f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Correct pre-existing hypocalcemia prior to Xgeva",
+          "sha256": "6be8f94c8516efb4a06b16d40480c6b50a001b0f45c5d821ed095bc116885105"
+        }
+      ]
+    },
+    "study/90s/sentence/3d00a58e09a0c4e9447a@3d00a58e09a0c4e9447aed63d19b90bfdcfcfe35e942bbe7b60a1daa48e2ce43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
+    },
+    "study/90s/row/ddf419826d447ef37230@ddf419826d447ef37230206e513b213294de28fc174e8d487c66f5b45a1989bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Docetaxel is the first chemotherapeutic agent",
+      "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "It increased overall survival when compared",
+          "sha256": "8a3b846fd0293a79e50c44094a704c054056a0a3122c7d1cb1965b2a7aef021e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "and the presence of other medical",
+          "sha256": "75dce3a891996b7a265f5d4df2c6d66e7b8fc81d9a6bcff97d8812762051a1d2"
+        }
+      ]
+    },
+    "study/90s/sentence/6b75034cd38185ea09d4@6b75034cd38185ea09d4bd00b103a074f0be5d360b9c365db3600f0008025689": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Second-line hormonal therapy Castration-resistant prostate cancer",
+      "sha256": "d6b000a4b851183999989efeef76e9f59e0181f7bd9023683afa7bf41733762a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "For instance if the CRPC patient",
+          "sha256": "d3e6467197fff4890729dc280cddd961a82e26e27ea606a46ec17d5a59f1f96d"
+        }
+      ]
+    },
+    "study/90s/sentence/354bd4e62e100ef54ccd@354bd4e62e100ef54ccdfc268bc814ca808bf24c59ef7321a8ae2ca1970f2c5b": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 88",
+      "firstSix": "Strong Offer intensity-modulated radiotherapy IMRT volumetric",
+      "sha256": "0cbcffed499bd05427ff18752aea8e45691f9c4f6068b8620a07e3bc90a72e3c"
+    },
+    "study/90s/row/3b474292a23b5d531028@38e715114ad06574654e95ecf1e1b21178844f3632627789e8a91d64a50f8bfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Common side effects include fatigue headaches",
+      "sha256": "20a5949f57bef37beec0ef69adfae8e67797435cd6d9324e0b7bb763513a79cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Since enzalutamide is used without prednisone",
+          "sha256": "1cb79f2880f86995f68e1dfcec14d9943a961e56f168714f78daf7dc6b04ee73"
+        }
+      ]
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/option/2@a0562ac1e7d2611c99cc45397cbb090c64537b7ae12259ab44e9fe1c4b00bfba": {
+      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 Multiple Myeloma and Bone Metastasis",
+      "sha256": "4cc5e07051cb0326bfe8d5543cd97ad531d5f11c054b9f57510eb59e0b8f1428"
+    },
+    "study/90s/sentence/6a759b0731d76f4981f8@6a759b0731d76f4981f8c1064be0a7e5382b347aeddf226356d792dc2d86ef2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Hormonal Therapy First-line hormonal therapy Patients",
+      "sha256": "2162d50a01a3381b3d0ae18e5382d718e6e2cce2191516662d0ce75f8e7853a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "Any patient with symptoms that may",
+          "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "Chemotherapy advanced CRC 5-Fluorouracil Until the",
+          "sha256": "9e3011c0c42d4fc79c4ca5a90ae8cb96906061cd63c44afd07d63b87bd0450c3"
+        }
+      ]
+    },
+    "study/90s/sentence/4d6488aff04215379545@4d6488aff0421537954582f3d64c544bdc678e18990e5d75babde320539c4bbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
+    },
+    "study/90s/sentence/9b2054ecf2f8efdc84bd@9b2054ecf2f8efdc84bd714a2ee74b622652c723e9eeb5a8165e3a60866d272a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1409",
+          "firstSix": "Dietary fat may be a risk",
+          "sha256": "e2ed04e9092fc8d811d97c203b1181869d9ace5dac96663ef45be2efcba627cd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "Both of these randomized double-blind placebo-controlled",
+          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
+        }
+      ]
+    },
+    "study/90s/sentence/d75cce8b414fda72b519@d75cce8b414fda72b519168cab13881c36aee67b920b805115e5d86f497fa894": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Although various bisphosphonates have been tested",
+      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Denosumab was shown to be noninferior",
+          "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
+        }
+      ]
+    },
+    "study/90s/row/3b474292a23b5d531028@f3f3529250168884c62eb0810a5a31a7ac9091c81e4ad7c4404e8c0ea0247921": {
+      "source": "guidelines/FDA-label-Xtandi-enzalutamide-Astellas-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "In the combined data of five",
+      "sha256": "72072550184c12b7b75a444eb4c4f4d8217da1a1662e7618d7733cc22d53bca4",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xtandi-enzalutamide-Astellas-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Fractures occurred in 13 of patients",
+          "sha256": "6aa15bfc42d965e00827e4af896e1ae944d070fe9dad4150f5de9a2a1e0d9f4e"
+        }
+      ]
+    },
+    "study/90s/sentence/f0c8680238a25c2ae02b@f0c8680238a25c2ae02baf59d25c398faeaf7942c09944c8c877ef90f113676d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Currently about 248 000 US men",
+      "sha256": "87f8b4e4a9b2bcdd29c95d0a7cd1f7b0dbb891ef7660ce2759862204bee198be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "MANAGEMENT After an initial diagnosis of",
+          "sha256": "a2069c0e299b5e6915e5864a120d4c92f8e43ca77de7172f58b69c5f78eab8dd"
+        }
+      ]
+    },
+    "study/90s/sentence/072444197ca710cab0f1@072444197ca710cab0f14d07bf76db2b5984a4263e7387d25da6d17834449202": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "1 intermediate risk factor AND",
+      "sha256": "e0d6d885eac07513895fd0d5c3337e36f6bea835db612c91b11435342606def7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "50 biopsy core positive Bone scan",
+          "sha256": "8b3e76ad93144cee16748f9ae84f76455a65aa2d9fc0e2561bdf67f978f4c336"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "2 or 3 intermediate risk factor",
+          "sha256": "4b17592caf7cf7d2973bb05cbf806590265b56133f4045a123f30f561c0a45df"
+        }
+      ]
+    },
+    "study/90s/sentence/0d99ffce4aef051ddac0@0d99ffce4aef051ddac01075f4e8141ddc2015ae3ff9ce0b8c414ba0eee1834b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "To date many promising agents have",
+      "sha256": "eb24f9e352c354f700c021a137a594bb89f595d562776fd2271a7690c31d896b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "With additional follow-up in 2011 the",
+          "sha256": "896514209c11d517f07f78872ccd7da73eb06ed9a53962bb468ecca51e984add"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "However both trials also found an",
+          "sha256": "b7b48378b1e69d1227372297d36b90515e72a168a1f86fa6be976f651a1bd413"
+        }
+      ]
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/option/2@8d391a14e6fd9e038467240a8757ff72d9c1cabe49d8a89fbb99f8c8ded4e4ac": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of Prolia is",
+      "sha256": "cea3585fe0e050dd15284658f08b73d501855de54c3a2b94ebafa0d1b585940c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1.4 Treatment of Bone Loss in",
+          "sha256": "f40f1efc6aae3ef0bf73152222afcdd9ee91fda02d0340dfe4a7164e48a8534a"
+        }
+      ]
+    },
+    "study/90s/row/b7ca3a646d30c4777223@d59a2c55709007bf85a1dc09af0648d34bf36b223768a0d9eef0739573413610": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4",
+      "also": [
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "For men with a family history",
+          "sha256": "9e7413fbf1f6ab73333e0177c0ad862b7205e264792040da3ddbd0914e8594a9"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "males from 45 years of age",
+          "sha256": "ecaa3f07ea9647b51e67427ac4d35935b5dfd12ecb7a4a0ed500840df45f8be4"
+        }
+      ]
+    },
+    "study/90s/row/b7ca3a646d30c4777223@e3b8005975857d628c8caf550180c66211628f89c908ba9c2c1bff352b515827": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4",
+      "also": [
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "In men with no other risk",
+          "sha256": "56a5bbb181a5f4b39297e643d49dbb4f842549f4957bf0b3eb87b909907d2a57"
+        }
+      ]
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/key-note@0058ede1623ca8121c4ace183b6f892529429bd04ddf19b6aebcbf3d5f032e5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Denosumab can be administered as a",
+      "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd",
+      "also": [
+        {
+          "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Renal impairment Patients with severe renal",
+          "sha256": "70c2be5a15a906148c409f6ad54533f5452b359f990967eb1a5d646b5b4f83f6"
+        }
+      ]
+    },
+    "study/90s/sentence/0ecd7e19b7abb3cd5530@0ecd7e19b7abb3cd55305575599295aba1cc05b5bd97837140532b4a0756ac41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "ADVANCED DISEASE A positive bone scan",
+      "sha256": "9def9e5d0a13d3da68ced860db973ff0b73db4a8a18626b531d754eeb8a0f86d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Patients should be made nonweightbearing and",
+          "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
+        }
+      ]
+    },
+    "study/90s/sentence/07d2e2a9684f6f1443fc@07d2e2a9684f6f1443fcda552a561e2b6db50090f9b1e999e4f1f9b7ef2639b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Hormonal Therapy First-line hormonal therapy Patients",
+      "sha256": "2162d50a01a3381b3d0ae18e5382d718e6e2cce2191516662d0ce75f8e7853a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "Any patient with symptoms that may",
+          "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "Chemotherapy advanced CRC 5-Fluorouracil Until the",
+          "sha256": "9e3011c0c42d4fc79c4ca5a90ae8cb96906061cd63c44afd07d63b87bd0450c3"
+        }
+      ]
+    },
+    "study/90s/sentence/d430ab35e70aeed00d37@d430ab35e70aeed00d37ec2a93fb7d4d72e4cc770880f146a5d01f7312bd4361": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Any patient with symptoms that may",
+      "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "Most men undergo evaluation after routine",
+          "sha256": "ca5979cc486a8a952b305098c673fe8d63d7c485bd7a2dbb72470cdccc175fc8"
+        }
+      ]
+    },
+    "question/mcq-b21d9ff736b7e48f4a4f96aa/current-practice@1ff3e82923f76bb786b4506ab866ed9d274aaa0cb2ada1a001d901f5014478ab": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 135",
+      "firstSix": "Due to safety concerns following ARPI",
+      "sha256": "bd30388211f9de0d54faadb478597ef4562fbc0a8d6352c3126d4107fb45a805"
+    },
+    "study/90s/sentence/b7ecd218ada2cb4d9caf@b7ecd218ada2cb4d9caf567e12272d5d71a74145ff87595fe4c7da0f7b625433": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Hormonal Therapy First-line hormonal therapy Patients",
+      "sha256": "2162d50a01a3381b3d0ae18e5382d718e6e2cce2191516662d0ce75f8e7853a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "Any patient with symptoms that may",
+          "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "Chemotherapy advanced CRC 5-Fluorouracil Until the",
+          "sha256": "9e3011c0c42d4fc79c4ca5a90ae8cb96906061cd63c44afd07d63b87bd0450c3"
+        }
+      ]
+    },
+    "study/90s/row/a8d134ee1fed03542bf4@bb171d78d4ffd60cd52b3c89eff6d672de6063d1520df8b8ff706579d0e0dae9": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of Prolia is",
+      "sha256": "cea3585fe0e050dd15284658f08b73d501855de54c3a2b94ebafa0d1b585940c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Most studies have demonstrated a 2",
+          "sha256": "a472a872e738227270d6f5b01dea9095ec31cd9fd635dd6e5fe7226c67f49ca0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Men with osteopenia or osteoporosis should",
+          "sha256": "41041fcdf4efdb272b782be7e722edb8f9e4fb1838620fd4120a7d63a8eb1fe6"
+        }
+      ]
+    },
+    "study/90s/row/d805b6a4ec81e67a742e@5e143a936ce28e3977de7a77fef514f93612f7be4c340440e1b1c5eb8fa4635d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "PSA 20 ng/mL Perform bone scan",
+      "sha256": "aa527f95688df41d97cde89abfd19a484f759cc6cf17491547f26003be252fe8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "T3a OR",
+          "sha256": "1d6484f431864a3990aaa6bd08a4c203259c803b3b68940cde89fc2740275186"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "Grade group 4 or 5 OR",
+          "sha256": "916f7b64e835ac7534fee7fbc18ac5a57df6e175b3a24857b5cde7c5b2456b48"
+        }
+      ]
+    },
+    "question/mcq-44ec5232c3b70be5ec3546a8/opening@5fed977f0a9abed5b6e4bc75993fbcfca4993c1db08f920cfd9e06b2c6abaa63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/key-note@9b251bf6f177f9d57f524b5c44c1d8cfc53c7aac5cbc1168abe079f78e48dbca": {
+      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Renal impairment Patients with severe renal",
+      "sha256": "70c2be5a15a906148c409f6ad54533f5452b359f990967eb1a5d646b5b4f83f6"
+    },
+    "study/90s/sentence/35c048673d716ec8d88a~3@35c048673d716ec8d88a9b8f1fe8f951da873eff9b5a47f536119cf1f317f045": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Clearly there is no chance of",
+      "sha256": "df4fccce511467f6d4a1d683bda17d2f32c28dd8b07cc158eccd9d3a3474e39e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "In patients with locally advanced disease",
+          "sha256": "d54a496cf71bbe033880add8968a1e62097c7fee5972d416f8cd59b1f9d03554"
+        }
+      ]
+    },
+    "study/90s/sentence/7bfe96b8c7d236b8bdc0@7bfe96b8c7d236b8bdc07d9efcc0b13f34438b095a272fb797edbf89aed5899d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "In addition intermediaterisk patients benefit from",
+      "sha256": "15d4ae0e7085ac0af049cdc3c78c3627554f2c8afdac1394f66a20504a9b94b5",
+      "also": [
+        {
+          "source": "guidelines/AUA-ASTRO-2022-clinically-localized-prostate-cancer-guideline.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "In patients with high-risk prostate cancer",
+          "sha256": "fc56d7852f371663410808db40d6aa96b9e641d2c0ea73bfd78f12379e957e66"
+        }
+      ]
+    },
+    "study/90s/row/d2930d93c830aee0c508@d2930d93c830aee0c508a310238bad1c0d8a797a922edda63abdf0e26baeef77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Side effects from hormonal therapies include",
+      "sha256": "9bfe6eb83fb6fd66991b0dc01930379857c5c7c1a2b0792b86e504429ec8aa09",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 701",
+          "firstSix": "Agents that lower testosterone are associated",
+          "sha256": "1fa3bc8d4d3248be2f9eca9256b6ec2fa81fe8128b79ab2e5b9763a1196e2cbe"
+        }
+      ]
+    },
+    "study/90s/row/7afbceeb91799697f03c@080a469548a4f991deaa84e1dc724b6a5aeefaa5b5b2c69ddf64301c2c8c3a4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4",
+      "also": [
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Follow-up intervals of two years may",
+          "sha256": "48f6967c8b97d5abb827859d9782f0187d3f15ba5d06aee86192facd9e04308e"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "Postpone follow-up for up to eight",
+          "sha256": "9cfeebb5f663a89656e02f6082df2159d3362ba8ab2a6a3f9e92737e42285ca0"
+        }
+      ]
+    },
+    "study/90s/row/1c1514b7874d29eb5893@1c1514b7874d29eb589300adaa62bbde838ffc58707cb34b4f3075fff9b7cc2c": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Multiple Myeloma and Bone Metastases",
+      "sha256": "2b9e2b22f2216c2311c06cd6967031f746893d251c834010c7dbef20be9cf80b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.1 Multiple Myeloma and Bone Metastasis",
+          "sha256": "4cc5e07051cb0326bfe8d5543cd97ad531d5f11c054b9f57510eb59e0b8f1428"
+        }
+      ]
+    },
+    "study/90s/sentence/41641380c383f39b82cb@41641380c383f39b82cb2446d73b38466a186408a18cac718a8976d861018a52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "less than 10 to 15 years",
+      "sha256": "6beb4b2881869b1488f37048a1c044be15089364b23a11f4e5456caa9d7ba3be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "In the absence of definitive data",
+          "sha256": "66e97034939c4cf2df17fad28954ced045cfa8303db39a5d565bb7270a656115"
+        }
+      ]
+    },
+    "study/90s/row/7afbceeb91799697f03c@e2f9db39b9de9d20ded679f232069ac63476f1949ec1f6e4df717dc9293793e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4",
+      "also": [
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Follow-up intervals of two years may",
+          "sha256": "48f6967c8b97d5abb827859d9782f0187d3f15ba5d06aee86192facd9e04308e"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "Postpone follow-up for up to eight",
+          "sha256": "9cfeebb5f663a89656e02f6082df2159d3362ba8ab2a6a3f9e92737e42285ca0"
+        }
+      ]
+    },
+    "study/90s/sentence/4b7d13bbbcf49af4d2ba@4b7d13bbbcf49af4d2bac24f52d9d53da483c6a6a4793bfbfebd42467ee700b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "PSA-doubling time of fewer than or",
+      "sha256": "0bfd06c9373c1d5d77bc956af82a9fc23e43aa3e217ce5cf52ff5e17e815148b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "The pattern of local recurrence is",
+          "sha256": "e79d5c5fc5bedd64a4ee5fe2e913f5415b13fea8df57827e220f6f6ab4dd3dc4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Salvage Local Therapy Approximately 20 to",
+          "sha256": "80cfcaf8f2e0fcc91172866f4881179ab416930994e11627791bdec72a8676a3"
+        }
+      ]
+    },
+    "study/90s/sentence/4aa3f44a9432347a09d1@4aa3f44a9432347a09d1a50c8d15dcf0e9b2cafb93220b624140dbdb71db2d02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "Thus patients with one or two",
+      "sha256": "12e04fbf0da28f29110f820c119ed6b8fe214813e5ece18d41ebb02016537f86",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "Most palliative radiation is given in",
+          "sha256": "6e09e4c75927e245abb03328f117db4b78227de6011efec44c98bc0299897ea6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "The onset of pain relief may",
+          "sha256": "cbf5e01efcfdeedb7acd86eddf4b7979c1856d01faa773ac587b5b1b6d845ea9"
+        }
+      ]
+    },
+    "study/90s/sentence/8ef9907f825c625911f6@8ef9907f825c625911f603208f7df288fbccc586926df1193fe75f1f9d43bb2c": {
+      "source": "guidelines/PubMed-30288918-Pinsky-2019-PLCO-prostate-extended-follow-up-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The median follow-up for mortality was",
+      "sha256": "db3bbef8cb30df345e30bb8283569166e9fcf4312e00b18a28d5719269232fda"
+    },
+    "question/mcq-b21d9ff736b7e48f4a4f96aa/current-practice@18dbd38e7af8eee84909a612fbc3238579cf75ca7100d92c6c1ded4881e1dd1f": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 135",
+      "firstSix": "Due to safety concerns following ARPI",
+      "sha256": "bd30388211f9de0d54faadb478597ef4562fbc0a8d6352c3126d4107fb45a805"
+    },
+    "study/90s/sentence/d6295d50d9427a638f7f@d6295d50d9427a638f7f93086588b91121186b53a59e91dc9bf2aff0444e0a11": {
+      "source": "guidelines/PMC11060750-Wei-2023-AUA-SUO-early-detection-prostate-cancer-part-I-fulltext.xml",
+      "locator": "section: PSA Screening",
+      "firstSix": "In the IMPACT study after one",
+      "sha256": "3b681b448e7aaf22b28c60c5c34552695a9f3bbcd40b461cf7ca95df8794b7df",
+      "also": [
+        {
+          "source": "guidelines/PMC11060750-Wei-2023-AUA-SUO-early-detection-prostate-cancer-part-I-fulltext.xml",
+          "locator": "section: PSA Screening",
+          "firstSix": "Patients with PSA in the highest",
+          "sha256": "1b14a5e1e5fbaa4c91ee771ed90b9d697dd973cb1850c52abf45d8bbed4ecdac"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/90s/sentence/9c98e580cc2209bce6e1@9c98e580cc2209bce6e13828f4871e8f24f524a524705b0efade32a002e1fa2e": {
+      "source": "guidelines/PubMed-37100389-2023-PractRadiatOncol-prostate-RT-IBD-systematic-review-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In all but 1 publication the",
+      "sha256": "3fcb7d7e4ee02e264145441111decb70eba5dbe89a5f881a29c408faacf21d5c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37100389-2023-PractRadiatOncol-prostate-RT-IBD-systematic-review-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Twelve retrospective studies with 194 patients",
+          "sha256": "c4793dd5cbbf3b1120f8a20f00854d5b28d16f8cbf08b3982a8e1f7f89dd5fcd"
+        },
+        {
+          "source": "guidelines/PubMed-37100389-2023-PractRadiatOncol-prostate-RT-IBD-systematic-review-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Among these studies patients with active",
+          "sha256": "0fbf2cc17888cc5f1ac4be9e38bff9d7941fcec75ae62c7c1e7c56e58d3564db"
+        }
+      ]
+    },
+    "question/mcq-e1679665a965ea90eade835b/trap@596f6ec69b0fbb80c10994972a37e70e0b1f054ffef52c64e6fee61b5568fcbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Although various bisphosphonates have been tested",
+      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2"
+    },
+    "study/90s/row/372b6848db539658a8d1@bdb28011fb387982d990dec6157b632a4497efa12b75a9f81b19d07eedc2cac1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "50 biopsy core positive Bone scan",
+      "sha256": "290aff2b5b996919dac633f63527b0b39f8edd5090dd28e44bddfe027e87a055",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "PSA 10 20 ng/mL Favorable",
+          "sha256": "d100a7e57b2773d98933d240f0b314ba25c29aeb564259215c34f062fd9824c4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "Grade group 2 or 3",
+          "sha256": "69047d8c77af44938050a44ee744395a0e8c58ed611865e1c60b7053471462ca"
+        }
+      ]
+    },
+    "study/90s/sentence/3ab5bcb97bf653e4f347@3ab5bcb97bf653e4f347b1adb64223e7e955eb0d92f46ca270fe0aa66c46ee9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "More recently the calcium mimetic radium-223",
+      "sha256": "e3487d1c46cbd2a2f8818775047f462974db70db4ab0a33bd1154d2a289f3c56",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xofigo-radium-223-Bayer-2026-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1 INDICATIONS AND USAGE Xofigo is",
+          "sha256": "008ec862122cc1ec62a727271e665a285c44a20e1a1a7efa24625becd5723f2e"
+        }
+      ]
+    },
+    "study/90s/sentence/93c48675983514f1beed@93c48675983514f1beed226a7c46b23530806f9c573857b9486efff701c1b58b": {
+      "source": "guidelines/PubMed-24590644-Smith-2014-CALGB-90202-early-zoledronic-acid-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "In men with castration-sensitive prostate cancer",
+      "sha256": "242871efc721fe2813bdde42863fb914959144f1bc9a3d06ba75226bc0439000"
+    },
+    "question/mcq-e1679665a965ea90eade835b/trap@5ed3f6eec58487bab6ce6b7e0293de6a02c2d3086d79a3e0d528c607c260f8be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Although various bisphosphonates have been tested",
+      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2"
+    },
+    "study/90s/sentence/8b805e8e2a2dc1660b6d@8b805e8e2a2dc1660b6db4c871f304b373e0cc7e86c1bd5a0dd1fd7111f525b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Orchiectomy surgical castration is an underused",
+      "sha256": "9872c9ad7496b58e0b648d74d936a05e6c918d583c2bf89bd334b48de89080c8"
+    },
+    "study/90s/row/a6ff9c89f3b1ee40a26b@6ca40cc0e1cdff987bd01cfc1c37d4235dfb490159a9ce883729fdbf0b480a5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/90s/row/7fc59d7191eb832265fd@7fc59d7191eb832265fd8f73fcdf4956d4c922788f38fa54f8a835048e68dcc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Antiandrogen treatment can lead to hepatic",
+      "sha256": "ee686310244ebdfbbea4f65491d4beb3b4654e45b67d0e8cf7b9c4b3b59b5401"
+    },
+    "question/mcq-44ec5232c3b70be5ec3546a8/option/2@d09a74d0ba98d6a88df0fc06f9b715c629c62d48395dc85402cc2073c040dabc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Incontinence is the primary side effect",
+      "sha256": "043331cdfbebaa3e6667f4e18bca230a57e349aa909521fdeb1e495d9925559e"
+    },
+    "study/90s/row/4d6e49962fd1a46cfbcd@8575abd1953504091eb2c4af1d2292c44e82592be2e275f8afba4e791be1578b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "T1-T2a AND",
+      "sha256": "29a7f3bdb0427209529d949086b111a9a6726cf9fc123713cc0e28169af45e13",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "PSA 10 ng/mL AND",
+          "sha256": "ec35eb29d281d1daae5f2f7a6482c624781bf0d316cf89490e396f13c6e68fd3"
+        }
+      ]
+    },
+    "study/90s/sentence/90d876c864d2a1800ce9@90d876c864d2a1800ce9c6f5085012a632faf3ceb65193e5d2650f57112a7503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The possibility of cord compression should",
+      "sha256": "86f22145f32fd0abb3d57fc2286049602057b67c1e8cef8b5441a534c5d3ebce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Pain from spinal cord compression is",
+          "sha256": "40f51f32d1921eff500f27d1e5006a3ed80fc7fe560618303b2665da22d2b271"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 725",
+          "firstSix": "E DIAGNOSIS Diagnosis is established by",
+          "sha256": "32d0dc276837f99ed5791f5d5805675ee61ac15e6826090b1f19509186da1b09"
+        }
+      ]
+    },
+    "study/90s/sentence/9b200abf097c105c7256@9b200abf097c105c7256712b2722881deebe364eca71344afcd6846f5cabc8c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "More recently the calcium mimetic radium-223",
+      "sha256": "e3487d1c46cbd2a2f8818775047f462974db70db4ab0a33bd1154d2a289f3c56",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xofigo-radium-223-Bayer-2026-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1 INDICATIONS AND USAGE Xofigo is",
+          "sha256": "008ec862122cc1ec62a727271e665a285c44a20e1a1a7efa24625becd5723f2e"
+        }
+      ]
+    },
+    "study/90s/row/089ac03faf9877e0586c@7a1b02647ef387f069898e1b3a4856bd1256db4afbd52595e012f514edc50fe6": {
+      "source": "Harrison 22e",
+      "locator": "p. 700",
+      "firstSix": "Higher complication rates are observed in",
+      "sha256": "894260071f662ebcb9a1a37825e5ae2501aad8347934c0363abc344957a14e56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Prostate brachytherapy as monotherapy is indicated",
+          "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Others may find the 8 to",
+          "sha256": "87fd15a495e1daa91060820061b20ad5f2ab0b40c0cf78b2569d45450efdda90"
+        }
+      ]
+    },
+    "study/90s/sentence/46d25b78a3cb64bd7e8e@46d25b78a3cb64bd7e8e3e879675f0fb8d07304701e14a24b53db1bc515e1e6a": {
+      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Median time to first on-study skeletal-related",
+      "sha256": "ae5abeee8f3acd37916c20b62273cb12469f78b256c2649655ad24dbe367d1f2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Osteonecrosis of the jaw occurred infrequently",
+          "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 147",
+          "firstSix": "However these findings were not associated",
+          "sha256": "93d1cdc594f42ff1eb7e3d11ff99435b3d770d94339d23c5a1d2acde95ed3739"
+        }
+      ]
+    },
+    "study/90s/sentence/c008cd212dbaa36d2daf@c008cd212dbaa36d2daf249b5af800aedae1b34e837cf2b33b48683f0223fb6a": {
+      "source": "guidelines/FDA-label-Xofigo-radium-223-Bayer-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.1 Increased Fractures and Mortality in",
+      "sha256": "e3a17f9ad5803d1459a413ada979e1ad699f983f58d59095d601d01b41613def",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "More recently the calcium mimetic radium-223",
+          "sha256": "e3487d1c46cbd2a2f8818775047f462974db70db4ab0a33bd1154d2a289f3c56"
+        },
+        {
+          "source": "guidelines/FDA-label-Xofigo-radium-223-Bayer-2026-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1 INDICATIONS AND USAGE Xofigo is",
+          "sha256": "008ec862122cc1ec62a727271e665a285c44a20e1a1a7efa24625becd5723f2e"
+        }
+      ]
+    },
+    "study/90s/sentence/1115f3c5ae133dc70434@1115f3c5ae133dc7043405f55cd46fc472d4ea87cb39f8e084622a976ceda6f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The possibility of cord compression should",
+      "sha256": "86f22145f32fd0abb3d57fc2286049602057b67c1e8cef8b5441a534c5d3ebce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "A negative neurologic examination should not",
+          "sha256": "ef02a4216b7a9726ab471b5f17994ef65d1073c98a58dd193af782b49edae240"
+        }
+      ]
+    },
+    "study/90s/sentence/3ad5e3c89e7bf5a7e7c7@3ad5e3c89e7bf5a7e7c79db8e774068ecd325d253c9e255b070fa26e34b0018c": {
+      "source": "Harrison 22e",
+      "locator": "p. 725",
+      "firstSix": "For patients unable to have an",
+      "sha256": "a6a1ce265b9743328f7227fdd59d0848521357f7bd40acc92467cbe03bdce39a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 725",
+          "firstSix": "Plain films bone scans or even",
+          "sha256": "afcb7cf31948e88f257c9c39ce9ab00aff7e66f86c986891aeee3e6920241e66"
+        }
+      ]
+    },
+    "study/90s/sentence/5f97352164bdc5cdd00e@5f97352164bdc5cdd00e64dcb84bc79a18bc3f36b77154bd90fabdf87f959052": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Zoledronic acid injection should be used",
+      "sha256": "484ff782fa99fa4146f90e73117429fdc82f2afff6c627992f4cd7d264e5a47a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Caution should be given when prescribing",
+          "sha256": "db8789a35c0a83f052deb57099cc232e8f8b7af1da7eb014d0b91da236658011"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Inhibition of COX-1 is associated with",
+          "sha256": "11cd9ffdc2f0a5e59eaf0458675682adb24876e2d265f71d45fe3c98c5a4c99f"
+        }
+      ]
+    },
+    "study/90s/sentence/2ccfe1d7cdaebd0317dc@2ccfe1d7cdaebd0317dcef898866a6ddfd54983677fd155a285812a98bff4ccf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "To date many promising agents have",
+      "sha256": "eb24f9e352c354f700c021a137a594bb89f595d562776fd2271a7690c31d896b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "With additional follow-up in 2011 the",
+          "sha256": "896514209c11d517f07f78872ccd7da73eb06ed9a53962bb468ecca51e984add"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "However both trials also found an",
+          "sha256": "b7b48378b1e69d1227372297d36b90515e72a168a1f86fa6be976f651a1bd413"
+        }
+      ]
+    },
+    "study/90s/sentence/d0feaec584c38a2e42b6@d0feaec584c38a2e42b63c5cebd9023742f370d3b4133149c0af88d3645638ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1409",
+          "firstSix": "Dietary fat may be a risk",
+          "sha256": "e2ed04e9092fc8d811d97c203b1181869d9ace5dac96663ef45be2efcba627cd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "Both of these randomized double-blind placebo-controlled",
+          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
+        }
+      ]
+    },
+    "study/90s/sentence/ebc9684fdd66d847a031@ebc9684fdd66d847a031da0a28707d047f56f5121eaa64779e98b6efbd814f33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Although various bisphosphonates have been tested",
+      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Denosumab was shown to be noninferior",
+          "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
+        }
+      ]
+    },
+    "study/90s/sentence/de0ac87ae8e9672a7fa0@de0ac87ae8e9672a7fa06f1e1366e0659bf7bec13da11095bea65a51deedcfee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Hormonal Therapy First-line hormonal therapy Patients",
+      "sha256": "2162d50a01a3381b3d0ae18e5382d718e6e2cce2191516662d0ce75f8e7853a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "Any patient with symptoms that may",
+          "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "Chemotherapy advanced CRC 5-Fluorouracil Until the",
+          "sha256": "9e3011c0c42d4fc79c4ca5a90ae8cb96906061cd63c44afd07d63b87bd0450c3"
+        }
+      ]
+    },
+    "study/90s/sentence/5c2a4284f247f4feb62a@5c2a4284f247f4feb62a2f8566b738fa904bebd321ebb792b41b447caccbe115": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "PSA-doubling time of fewer than or",
+      "sha256": "0bfd06c9373c1d5d77bc956af82a9fc23e43aa3e217ce5cf52ff5e17e815148b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "The pattern of local recurrence is",
+          "sha256": "e79d5c5fc5bedd64a4ee5fe2e913f5415b13fea8df57827e220f6f6ab4dd3dc4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Salvage Local Therapy Approximately 20 to",
+          "sha256": "80cfcaf8f2e0fcc91172866f4881179ab416930994e11627791bdec72a8676a3"
+        }
+      ]
+    },
+    "study/90s/sentence/b45b3e264b94e75f3769@b45b3e264b94e75f3769c7e630ad54a3e42f3b38830e9fcfc948a0a35d66d6b4": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 135",
+      "firstSix": "Due to safety concerns following ARPI",
+      "sha256": "bd30388211f9de0d54faadb478597ef4562fbc0a8d6352c3126d4107fb45a805"
+    },
+    "study/90s/sentence/f80f382968657342136d@f80f382968657342136da4168dc09677d4b49ecc4691d82262343da51c1277fc": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 66",
+      "firstSix": "6.2.1.b.5 Active surveillance follow-up Based on",
+      "sha256": "c3135c0e1a5980e69af156aa9b599c40e4bb07fcf2ac86e4915d28ccbabae091"
+    },
+    "study/90s/sentence/d8d777a74e6b19b93e10@d8d777a74e6b19b93e1075cb78eb00f7065690c1984d7a1cb1900ecd92dc034d": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 88",
+      "firstSix": "6.3.2.f Recommendations for the management of",
+      "sha256": "02dac335031fdfc548ef8e5276ac542828a0845613cb6549888095622c41cd5e",
+      "also": [
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 89",
+          "firstSix": "6.3.3.c Recommendations for the management of",
+          "sha256": "d4cde65fedb2e380351f08c89e35d9e594160c6e2b77857404fb5fc3967f7f09"
+        }
+      ]
+    },
+    "study/90s/row/b7e58e7f156fd3a59d9a@b7e58e7f156fd3a59d9ac465c9a4cddf529373a6a2d2535347729a55c25b17d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Olaparib is approved for patients with",
+      "sha256": "93e7378d201044bafdf5f63ee8dcf83c4c3a697bcbdb2bb261de506b48e00d6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "The most common adverse events of",
+          "sha256": "24267d5de394b35a7dc95a1d5e525d25a18e38df0647d8b5cff7bd4f7583bae9"
+        }
+      ]
+    },
+    "study/90s/row/d805b6a4ec81e67a742e@c8881f0eba622767c2cc433fa80336acdf10f0be5b17fc82b3e7fb2bc62db459": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "PSA 20 ng/mL Perform bone scan",
+      "sha256": "aa527f95688df41d97cde89abfd19a484f759cc6cf17491547f26003be252fe8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "T3a OR",
+          "sha256": "1d6484f431864a3990aaa6bd08a4c203259c803b3b68940cde89fc2740275186"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "Grade group 4 or 5 OR",
+          "sha256": "916f7b64e835ac7534fee7fbc18ac5a57df6e175b3a24857b5cde7c5b2456b48"
+        }
+      ]
+    },
+    "study/90s/sentence/ca56633943924e122b4b@ca56633943924e122b4bb4338a723846d7567e79354e017cf3e806c891787883": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "Thus patients with one or two",
+      "sha256": "12e04fbf0da28f29110f820c119ed6b8fe214813e5ece18d41ebb02016537f86",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "Most palliative radiation is given in",
+          "sha256": "6e09e4c75927e245abb03328f117db4b78227de6011efec44c98bc0299897ea6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "The onset of pain relief may",
+          "sha256": "cbf5e01efcfdeedb7acd86eddf4b7979c1856d01faa773ac587b5b1b6d845ea9"
+        }
+      ]
+    },
+    "study/90s/sentence/9c8897448bcda2a8b7cd@9c8897448bcda2a8b7cd15d94093323bba051580435fc4cde47782b0290a26d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 695",
+          "firstSix": "E EPIDEMIOLOGY Epidemiologic studies show that",
+          "sha256": "b43dea826532ef5dcde079b19cb6f6d7563684e680fd95fe611e1f1e851e3d3b"
+        }
+      ]
+    },
+    "study/90s/sentence/2c97d8af6d78209e6cab@2c97d8af6d78209e6cabe2c40931dd05affba02d1f177859e363f564c26ceef9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The only undisputed risk factors for",
+      "sha256": "0bd0ac555a22dff991309ea9a45ec0e6055f09a46fc9f210a5fcb92e8bc658a4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 695",
+          "firstSix": "E EPIDEMIOLOGY Epidemiologic studies show that",
+          "sha256": "b43dea826532ef5dcde079b19cb6f6d7563684e680fd95fe611e1f1e851e3d3b"
+        }
+      ]
+    },
+    "study/90s/sentence/246f28546a75fe081717@246f28546a75fe081717be5cfaf399c12e576dab1158e6b93cf8888079410b14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "More recently the calcium mimetic radium-223",
+      "sha256": "e3487d1c46cbd2a2f8818775047f462974db70db4ab0a33bd1154d2a289f3c56",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xofigo-radium-223-Bayer-2026-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1 INDICATIONS AND USAGE Xofigo is",
+          "sha256": "008ec862122cc1ec62a727271e665a285c44a20e1a1a7efa24625becd5723f2e"
+        }
+      ]
+    },
+    "study/90s/sentence/9155c6adbad9f7b5b889@9155c6adbad9f7b5b889915952bd1e8cec7a798dbf12a14b7768b03ad6776ea1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Outcome data to date suggest that",
+      "sha256": "e3998cc289e2dbb1e90d235608cf5e206d46bf2b825f7fe229bb428eff34130f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1414",
+          "firstSix": "They emit shortrange radiation within the",
+          "sha256": "a0dc7735e662e66c30b526475adf60046bce41e4e38336d1002d16cddd4f03d7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1414",
+          "firstSix": "Randomized clinical trials have shown no",
+          "sha256": "1c74f5e1ba3c7e60331e3478edc15a28fede37ae3f5947d738b13df3974479bd"
+        }
+      ]
+    },
+    "study/90s/row/814a37de5afc8a4addfa@814a37de5afc8a4addfaa0d1c83de0c2882c911d1ac01821a3cadc33990dce16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Local Therapy Surgery Radiation or Brachytherapy",
+      "sha256": "7edb3bdc8e9ffdadfd4a24852a55e1fe8304b1301cfa1b265d1847f40fba08de",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Incontinence is the primary side effect",
+          "sha256": "043331cdfbebaa3e6667f4e18bca230a57e349aa909521fdeb1e495d9925559e"
+        }
+      ]
+    },
+    "study/90s/row/a8d134ee1fed03542bf4@87c409ab494cf45ba8f08044e33d391c8897995e68997c5649a8907d5b6595fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Most studies have demonstrated a 2",
+      "sha256": "a472a872e738227270d6f5b01dea9095ec31cd9fd635dd6e5fe7226c67f49ca0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Men with osteopenia or osteoporosis should",
+          "sha256": "41041fcdf4efdb272b782be7e722edb8f9e4fb1838620fd4120a7d63a8eb1fe6"
+        }
+      ]
+    },
+    "study/90s/row/372b6848db539658a8d1@99d2a5cdde992e9a439483608c4a94d1d762bf344058605361b04caa882b674a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "50 biopsy core positive Bone scan",
+      "sha256": "290aff2b5b996919dac633f63527b0b39f8edd5090dd28e44bddfe027e87a055",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "PSA 10 20 ng/mL Favorable",
+          "sha256": "d100a7e57b2773d98933d240f0b314ba25c29aeb564259215c34f062fd9824c4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "Grade group 2 or 3",
+          "sha256": "69047d8c77af44938050a44ee744395a0e8c58ed611865e1c60b7053471462ca"
+        }
+      ]
+    },
+    "study/90s/sentence/ae52ecd90ab9a066eb5e@ae52ecd90ab9a066eb5eedee05d7e867e1b88511c1c56c2e1e92bfe8891c338d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "It provides a sensitive but not",
+      "sha256": "327c8516eac9a642d7d57227367baeecb3cc1bd7a894a0089170f05d98f201b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "The usual cutoff is 4 ng/mL",
+          "sha256": "0c4e6765a833c087f3c2c9c7a948a7b0715d1d10053e349df4103bb1416a4517"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "PSA-doubling time is also a factor",
+          "sha256": "b9d1069feb376c7acd5e833ed416527219cd7019b1a0690c144abdf578cd9ddc"
+        }
+      ]
+    },
+    "study/90s/sentence/49b78913fea319c3d1e5@49b78913fea319c3d1e559d088340b2d5b68a01fe13d4d9040d5c569c9debad4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4"
+    },
+    "study/90s/sentence/0e471cbf782c5a90609f@0e471cbf782c5a90609f34093953b647466ba5ceae7db27faaefe6c65fa65ca9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "ADVANCED DISEASE A positive bone scan",
+      "sha256": "9def9e5d0a13d3da68ced860db973ff0b73db4a8a18626b531d754eeb8a0f86d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Patients should be made nonweightbearing and",
+          "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
+        }
+      ]
+    },
+    "question/mcq-e1679665a965ea90eade835b/option/3@7dbdbdb6be27e122391a3ddbcb4fc14b31e9f5ad84aa008a74945a8b6df73eda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Although various bisphosphonates have been tested",
+      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2"
+    },
+    "study/90s/sentence/1566cd2d08d48348d9b4@1566cd2d08d48348d9b46b761fbbb657c72af10f1e4115d4e7208e249008f374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Two prospective trials found that intermittent",
+      "sha256": "f2e7133c80b5e24ff88c9e0b56f5e2d30eb987c6e762a05eb7161c1b1a5f1b9d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Additionally QoL indicators were better in",
+          "sha256": "019a37868a78b91a14c42a26f95be27378b076794dad328a3612942791b4c890"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 702",
+          "firstSix": "Intermittent Androgen Deprivation Therapy One way",
+          "sha256": "4313bd8d5891e3beca75594de812f3282ba606b2f19999e8d65ce7ad0f1f3963"
+        }
+      ]
+    },
+    "study/90s/sentence/30d2a61ec05a33b9d07c@30d2a61ec05a33b9d07c451cd094317c7047a66de875d795520efa3e1270a7d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Second-line hormonal therapy Castration-resistant prostate cancer",
+      "sha256": "d6b000a4b851183999989efeef76e9f59e0181f7bd9023683afa7bf41733762a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "For instance if the CRPC patient",
+          "sha256": "d3e6467197fff4890729dc280cddd961a82e26e27ea606a46ec17d5a59f1f96d"
+        }
+      ]
+    },
+    "study/90s/row/665e73fb25807551c235@41413a45d4b201b43f3dd5eebccf38f296b71ed82e1f0429a0e59831de33c7c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Others may find the 8 to",
+          "sha256": "87fd15a495e1daa91060820061b20ad5f2ab0b40c0cf78b2569d45450efdda90"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "EBRT causes short-term irritative bladder symptoms",
+          "sha256": "adf864899554074ed9ad92b33a33b33238f5f4416baa35892f9e6a889cbab92c"
+        }
+      ]
+    },
+    "study/90s/row/784a77305373bc25212c@784a77305373bc25212c70897b1982c5a67ed78b0bc643743ba7a746b4ce36b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Recurrence after EBRT has been redefined",
+      "sha256": "fda4c091d6154987ad464bd7676cf181c70e5bc3e9b2397c73a58739046eb942"
+    },
+    "study/90s/row/089ac03faf9877e0586c@a64ad2af4b118797eeb8491311b69297c212839a2b9b74268cd773ec07cf52ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 700",
+      "firstSix": "Higher complication rates are observed in",
+      "sha256": "894260071f662ebcb9a1a37825e5ae2501aad8347934c0363abc344957a14e56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Prostate brachytherapy as monotherapy is indicated",
+          "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Others may find the 8 to",
+          "sha256": "87fd15a495e1daa91060820061b20ad5f2ab0b40c0cf78b2569d45450efdda90"
+        }
+      ]
+    },
+    "question/mcq-44ec5232c3b70be5ec3546a8/option/2@939c632db8e8c06aad6beb858ebb538d67c6cc81bed67b43f082f070e9d9faa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "They emit shortrange radiation within the",
+      "sha256": "a0dc7735e662e66c30b526475adf60046bce41e4e38336d1002d16cddd4f03d7"
+    },
+    "study/90s/row/3b474292a23b5d531028@54cf2ee438ecbb327128f42e6f5169cd3077c79082fdcf214ce19deb5d18c138": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Seizures were observed in approximately 1",
+      "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+    },
+    "study/90s/row/bbd368e717ec1febda54@bbd368e717ec1febda547bc070681dd83b073b9234fd8f8119515513f2b7419e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Sipuleucel-T Sipuleucel-T was the first active",
+      "sha256": "c9ac2af75d4864243f6673abb05f94e2e23f30659a7c7ce36c81106655432006",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "However no PSA decline was observed",
+          "sha256": "7253c2f689b540151fae7b232eb09bbdb7d3d309a6c080d02dc816e7a0d804a1"
+        }
+      ]
+    },
+    "study/90s/sentence/d29589e495bbf537c565@d29589e495bbf537c5658ca8d92d84f5a90a6f0f0d9af98f722a2f0895eae95c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason scores should be reported separately",
+      "sha256": "66ab120c48665c8867bffd46cb992819cd20814cc6b9cd548d69ceaa922ee9aa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 697",
+          "firstSix": "When prostate cancer is diagnosed a",
+          "sha256": "ddc6427b6df6392d5e699c9680bf426754ad0a0b59db23da8ad1182f52a47e97"
+        }
+      ]
+    },
+    "study/90s/sentence/e71511dffc163f78a9da@e71511dffc163f78a9da5ea9711c068f84bffacd8672fcd804178091ddeb8828": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "PSA 20 ng/mL Perform bone scan",
+      "sha256": "aa527f95688df41d97cde89abfd19a484f759cc6cf17491547f26003be252fe8"
+    },
+    "study/90s/sentence/4b55a3c6b5dcc2c23368@4b55a3c6b5dcc2c23368b0ab0de57526f1cc221a671d2099389c7043176e5677": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Currently about 248 000 US men",
+      "sha256": "87f8b4e4a9b2bcdd29c95d0a7cd1f7b0dbb891ef7660ce2759862204bee198be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "MANAGEMENT After an initial diagnosis of",
+          "sha256": "a2069c0e299b5e6915e5864a120d4c92f8e43ca77de7172f58b69c5f78eab8dd"
+        }
+      ]
+    },
+    "study/90s/sentence/62118220dd6e6c5c3a68@62118220dd6e6c5c3a68c8a440e711c4b0a03ecb652f22e53ff4b535b52c4421": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients with known metastatic disease however",
+      "sha256": "6c5ad8d775427a6e5cd0114a1c2ac3441cc8690e431f8f1e6c0eb3ed65f837fd"
+    },
+    "study/90s/sentence/bf580fce79e8004cd137@bf580fce79e8004cd1379d11411e81acccd91b4e7c4d4b6614bdefb75639e0e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "A negative neurologic examination should not",
+      "sha256": "ef02a4216b7a9726ab471b5f17994ef65d1073c98a58dd193af782b49edae240",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3562",
+          "firstSix": "Gluco corticoids typically dexamethasone 10 mg",
+          "sha256": "5c424ccaca83ad3ef364e82268834cd0ca5361702094b7283df16c5ada88a155"
+        },
+        {
+          "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
+          "locator": "section: 1.8.2",
+          "firstSix": "If dexamethasone is given before imaging",
+          "sha256": "a9ad6ebc52140fb81512c81b1090f6b0c51e4eced598e30a0f2f1a20dfb02720"
+        }
+      ]
+    },
+    "study/90s/sentence/444e50e626f951a0acc1@444e50e626f951a0acc18cc5a9a838fa6c21a26e4615c74ce4ec4d3b740cb807": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Second-line hormonal therapy Castration-resistant prostate cancer",
+      "sha256": "d6b000a4b851183999989efeef76e9f59e0181f7bd9023683afa7bf41733762a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "For instance if the CRPC patient",
+          "sha256": "d3e6467197fff4890729dc280cddd961a82e26e27ea606a46ec17d5a59f1f96d"
+        }
+      ]
+    },
+    "study/90s/row/90294d3fb6264f18891e@90294d3fb6264f18891e4a59a8da8192b16252f52699f8f9784464219a94ad6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Side effects from hormonal therapies include",
+      "sha256": "9bfe6eb83fb6fd66991b0dc01930379857c5c7c1a2b0792b86e504429ec8aa09"
+    },
+    "study/90s/sentence/495cf6654786935900e3@495cf6654786935900e3746d088677b8dce416d256f25317316da31f4d1c2a5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Orchiectomy surgical castration is an underused",
+      "sha256": "9872c9ad7496b58e0b648d74d936a05e6c918d583c2bf89bd334b48de89080c8"
+    },
+    "study/90s/sentence/a8fcdc4e718a6d15a214@a8fcdc4e718a6d15a2142e2433f9dd98c09c94ea6b4724e777a1bc675770988f": {
+      "source": "guidelines/PMC11060750-Wei-2023-AUA-SUO-early-detection-prostate-cancer-part-I-fulltext.xml",
+      "locator": "section: PSA Screening",
+      "firstSix": "In the IMPACT study after one",
+      "sha256": "3b681b448e7aaf22b28c60c5c34552695a9f3bbcd40b461cf7ca95df8794b7df",
+      "also": [
+        {
+          "source": "guidelines/PMC11060750-Wei-2023-AUA-SUO-early-detection-prostate-cancer-part-I-fulltext.xml",
+          "locator": "section: PSA Screening",
+          "firstSix": "Patients with PSA in the highest",
+          "sha256": "1b14a5e1e5fbaa4c91ee771ed90b9d697dd973cb1850c52abf45d8bbed4ecdac"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/90s/sentence/5b0d3f76198788020917@5b0d3f76198788020917a46bb2b3b43730b7247a28f24c18ea87bc79720c0275": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason scores should be reported separately",
+      "sha256": "66ab120c48665c8867bffd46cb992819cd20814cc6b9cd548d69ceaa922ee9aa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 697",
+          "firstSix": "When prostate cancer is diagnosed a",
+          "sha256": "ddc6427b6df6392d5e699c9680bf426754ad0a0b59db23da8ad1182f52a47e97"
+        }
+      ]
+    },
+    "study/90s/row/665e73fb25807551c235@60d38575d52e9832bc5f38ae1a3aa1442ae6ea18a0731b1c480e35f180738547": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Others may find the 8 to",
+          "sha256": "87fd15a495e1daa91060820061b20ad5f2ab0b40c0cf78b2569d45450efdda90"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "EBRT causes short-term irritative bladder symptoms",
+          "sha256": "adf864899554074ed9ad92b33a33b33238f5f4416baa35892f9e6a889cbab92c"
+        }
+      ]
+    },
+    "study/90s/sentence/3f47646dd8c435c9f82a@3f47646dd8c435c9f82af036f78402a3a7243db94f4ffea8e68e7d671e7cd693": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Since 2010 there have been several",
+      "sha256": "786f103f3a82fface71dca658a0a357c83f0c8bc19c9a520ef8907dfb6860775"
+    },
+    "study/90s/sentence/91d4887010807b2738b8@91d4887010807b2738b8baf12676f7243abba6b1943b5bc5b6782e2a817264f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Impotence occurs in as many as",
+      "sha256": "0ede2d456d7d5fe4a95acf419178035fa9ae07b03fc491797aaee2bda5ecdcb9"
+    },
+    "study/90s/sentence/7f00029125beca66be52@7f00029125beca66be527ba9ed4e8016ada9574759d62848bc01190987178177": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason score is currently the standard",
+      "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "study/90s/sentence/86e6039557901c6d61c7@86e6039557901c6d61c713dbd9c8e6045146e5745b4b4f4a1cd8ea885955a26f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "Thus patients with one or two",
+      "sha256": "12e04fbf0da28f29110f820c119ed6b8fe214813e5ece18d41ebb02016537f86",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "Most palliative radiation is given in",
+          "sha256": "6e09e4c75927e245abb03328f117db4b78227de6011efec44c98bc0299897ea6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "The onset of pain relief may",
+          "sha256": "cbf5e01efcfdeedb7acd86eddf4b7979c1856d01faa773ac587b5b1b6d845ea9"
+        }
+      ]
+    },
+    "study/90s/sentence/4088c8a0866e7c4b5eab@4088c8a0866e7c4b5eabc022932853dbb1f3e7112efed85dd16c4603cbf5eeef": {
+      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Median time to first on-study skeletal-related",
+      "sha256": "ae5abeee8f3acd37916c20b62273cb12469f78b256c2649655ad24dbe367d1f2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Osteonecrosis of the jaw occurred infrequently",
+          "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 147",
+          "firstSix": "However these findings were not associated",
+          "sha256": "93d1cdc594f42ff1eb7e3d11ff99435b3d770d94339d23c5a1d2acde95ed3739"
+        }
+      ]
+    },
+    "study/90s/sentence/b0fdfaeadbd260f55c27@b0fdfaeadbd260f55c276c10e5146bc870ef79a8fb720e13f7d9545ab1eff62f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "It provides a sensitive but not",
+      "sha256": "327c8516eac9a642d7d57227367baeecb3cc1bd7a894a0089170f05d98f201b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "The usual cutoff is 4 ng/mL",
+          "sha256": "0c4e6765a833c087f3c2c9c7a948a7b0715d1d10053e349df4103bb1416a4517"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "PSA-doubling time is also a factor",
+          "sha256": "b9d1069feb376c7acd5e833ed416527219cd7019b1a0690c144abdf578cd9ddc"
+        }
+      ]
+    },
+    "study/90s/sentence/b386a537858235196ca8@b386a537858235196ca81b0fb9a8afc7b9c81a3f531d9084ca41c33d36c5ebd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "However it also reconfirms that PSA",
+      "sha256": "ce215d32903dc22a3ceccb9f2d04f9911eb45f095e7a6778186aa0740d2a9b05"
+    },
+    "study/90s/sentence/524fa402155c87f054ad@524fa402155c87f054ad41623ba3a0ffd7e1d67b1b05bd16ecec83e75c7d1c26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Pain control is thus a critical",
+      "sha256": "d96702c70f6e6732e7b48274c351c6583aa87819504d9644561b6f39fee315f3"
+    },
+    "study/90s/sentence/45bfb18042b94ea74249@45bfb18042b94ea74249503fc2d5d22b70d6eb9f649ced72602971f4edc48c68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The possibility of cord compression should",
+      "sha256": "86f22145f32fd0abb3d57fc2286049602057b67c1e8cef8b5441a534c5d3ebce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Pain from spinal cord compression is",
+          "sha256": "40f51f32d1921eff500f27d1e5006a3ed80fc7fe560618303b2665da22d2b271"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 725",
+          "firstSix": "E DIAGNOSIS Diagnosis is established by",
+          "sha256": "32d0dc276837f99ed5791f5d5805675ee61ac15e6826090b1f19509186da1b09"
+        }
+      ]
+    },
+    "study/90s/sentence/c8926d502b6b222cd942@c8926d502b6b222cd94286ffc504dca0194126af33f8fe2abff77ab6c5096acd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Hormonal Therapy First-line hormonal therapy Patients",
+          "sha256": "2162d50a01a3381b3d0ae18e5382d718e6e2cce2191516662d0ce75f8e7853a1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Although various bisphosphonates have been tested",
+          "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2"
+        }
+      ]
+    },
+    "study/90s/sentence/cb480a68c9613b1a5bdf@cb480a68c9613b1a5bdfb049b5258a3bfd6e028fb012a069e76bad2a8c9b0456": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "T1-T2a AND",
+      "sha256": "29a7f3bdb0427209529d949086b111a9a6726cf9fc123713cc0e28169af45e13"
+    },
+    "study/90s/sentence/6b17852713dd46ce4627@6b17852713dd46ce4627205b3d54bce3c3fb18bc4396218aadc13049d61e1b5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "A negative neurologic examination should not",
+      "sha256": "ef02a4216b7a9726ab471b5f17994ef65d1073c98a58dd193af782b49edae240",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3562",
+          "firstSix": "Gluco corticoids typically dexamethasone 10 mg",
+          "sha256": "5c424ccaca83ad3ef364e82268834cd0ca5361702094b7283df16c5ada88a155"
+        },
+        {
+          "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
+          "locator": "section: 1.8.2",
+          "firstSix": "If dexamethasone is given before imaging",
+          "sha256": "a9ad6ebc52140fb81512c81b1090f6b0c51e4eced598e30a0f2f1a20dfb02720"
+        }
+      ]
+    },
+    "study/90s/sentence/af917d5ba6cccccd8066@af917d5ba6cccccd806699283288647ccac75d6d135d2f55ef662292300f43d4": {
+      "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
+      "locator": "section: 1.8.1",
+      "firstSix": "For people with neurological symptoms or",
+      "sha256": "74bb8eb9ebefd0fcef29b6c04e443fa9d572b529bc206c5ab51e9b761dd22bc7",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
+          "locator": "section: 1.8.3",
+          "firstSix": "Consider giving corticosteroids as part of",
+          "sha256": "c19ee6826e5824536c373f2c3fafad688f1d1f6b8fc6fa6ae30b1ce389bb7659"
+        }
+      ]
+    },
+    "study/90s/sentence/e367586ae264acceddce@e367586ae264acceddcee1bc0e362154e683f2d7e9098625ca87951f760b9e2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Denosumab was shown to be noninferior",
+      "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
+    },
+    "study/90s/sentence/f75119754ee8d51ab0ac@f75119754ee8d51ab0ac762048f98842e0097159f54591940c59d4f8a65906c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Any patient with symptoms that may",
+      "sha256": "0df06bbe623570f06cf4826c79018918d1f2909c2593c73e26900bd57064b1d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "Most men undergo evaluation after routine",
+          "sha256": "ca5979cc486a8a952b305098c673fe8d63d7c485bd7a2dbb72470cdccc175fc8"
+        }
+      ]
+    },
+    "study/90s/sentence/f2699fa485352689bf1c@f2699fa485352689bf1cd0ce4d684df5fba28de251dc913c1bd0281439383cd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Clearly there is no chance of",
+      "sha256": "df4fccce511467f6d4a1d683bda17d2f32c28dd8b07cc158eccd9d3a3474e39e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "In patients with locally advanced disease",
+          "sha256": "d54a496cf71bbe033880add8968a1e62097c7fee5972d416f8cd59b1f9d03554"
+        }
+      ]
+    },
+    "study/90s/sentence/5aeae301e53089cf46e6@5aeae301e53089cf46e638d23b3fd97cae5797f62ae724a3fca100f13d0a6adf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Mitoxantrone is currently third-line chemotherapy and",
+      "sha256": "0023fe71d81c00025c1f2335ef9259c51b50a2e8f7f062c884f3f78b592e061b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "These agents have the potential to",
+          "sha256": "185abbc997c8353d1e2c957997d2345ff4a6d2732853cc33ace949e83c61111f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1419",
+          "firstSix": "Strontium-89 and samarium-153 are both β-emitters",
+          "sha256": "9611fab43e9d987d16b0d7da74b61f1fe1e879c7ada5630a9806790171d36794"
+        }
+      ]
+    },
+    "study/90s/sentence/82c36383a1bf24f2d908@82c36383a1bf24f2d90863a1bd8036ad5347d35ae5cf94221ca99f3edf6221b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The possibility of cord compression should",
+      "sha256": "86f22145f32fd0abb3d57fc2286049602057b67c1e8cef8b5441a534c5d3ebce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "A negative neurologic examination should not",
+          "sha256": "ef02a4216b7a9726ab471b5f17994ef65d1073c98a58dd193af782b49edae240"
+        }
+      ]
+    },
+    "study/90s/sentence/b7545ea1bd4132f69c51@b7545ea1bd4132f69c51b0b653d8c3030bc74af5f031fd28c007a87b7f22f93e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Relative contraindications to EBRT include active",
+      "sha256": "c415cb8a5aa6915e5d270d74f7104b55a7c94c4674083d98ad2dacd29c608414"
+    },
+    "study/90s/row/8519d33ed118f9282e38@c7e4b83fe8f396dfdd317e0da3185d6fcc0dec4c6eec8cab22c66c226f28a228": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Active surveillance involves regular monitoring with",
+      "sha256": "2c036c98664e9de90e3bc8eae009ba0ad5cfe66ba60b4e099df93f8085c792ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1414",
+          "firstSix": "Many experts feel that this is",
+          "sha256": "4c3e1a732afa97421227cf34ea5b69b26851ec578a9269b5e36ce4ccbccb5659"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 69",
+          "firstSix": "2 Recommendations Strength rating Offer active",
+          "sha256": "c8c964c9ea9efc82cfb2b6d5367a22f1546473b599b3b4e5c39ca51d02c61ebf"
+        }
+      ]
+    },
+    "study/90s/sentence/b328b6813a49b7891f1f@b328b6813a49b7891f1f6233e070844f6dd98c8030b7ec894cae4723829b7627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Gleason scores should be reported separately",
+      "sha256": "66ab120c48665c8867bffd46cb992819cd20814cc6b9cd548d69ceaa922ee9aa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 697",
+          "firstSix": "When prostate cancer is diagnosed a",
+          "sha256": "ddc6427b6df6392d5e699c9680bf426754ad0a0b59db23da8ad1182f52a47e97"
+        }
+      ]
+    },
+    "study/90s/sentence/a576d48ff9c7bf0a4383@77b5294763c17f4c4c0d19e60008b8fc58e2014fa00d660c1799223437ae26a2": {
+      "source": "guidelines/PMC11060750-Wei-2023-AUA-SUO-early-detection-prostate-cancer-part-I-fulltext.xml",
+      "locator": "section: PSA Screening",
+      "firstSix": "In the IMPACT study after one",
+      "sha256": "3b681b448e7aaf22b28c60c5c34552695a9f3bbcd40b461cf7ca95df8794b7df",
+      "also": [
+        {
+          "source": "guidelines/PMC11060750-Wei-2023-AUA-SUO-early-detection-prostate-cancer-part-I-fulltext.xml",
+          "locator": "section: PSA Screening",
+          "firstSix": "Patients with PSA in the highest",
+          "sha256": "1b14a5e1e5fbaa4c91ee771ed90b9d697dd973cb1850c52abf45d8bbed4ecdac"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/90s/sentence/34621922d9855fb60c18@34621922d9855fb60c18acf87129789d452275cf634c852ce5139d83b416f155": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "1 intermediate risk factor AND",
+      "sha256": "e0d6d885eac07513895fd0d5c3337e36f6bea835db612c91b11435342606def7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "50 biopsy core positive Bone scan",
+          "sha256": "8b3e76ad93144cee16748f9ae84f76455a65aa2d9fc0e2561bdf67f978f4c336"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "2 or 3 intermediate risk factor",
+          "sha256": "4b17592caf7cf7d2973bb05cbf806590265b56133f4045a123f30f561c0a45df"
+        }
+      ]
+    },
+    "study/90s/row/39952bd499c19e58847b@039167d48de3e6b456610de6de79538a14ffc556da7206e1f107c226d4fb5294": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "Age 70 No PSA screening with",
+      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "The National Comprehensive Cancer Network NCCN",
+          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
+          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
+        }
+      ]
+    },
+    "study/90s/sentence/06026b9208af5c74d8d3@06026b9208af5c74d8d30bc0c3f46ab4386c9b9766db4f55003c88bace991fa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "T3b-T4 OR",
+      "sha256": "80d774ee06e1bfa0ea5247951c6a7306b194bc254e5b8aef80b6ad0711fcad42",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "Primary Gleason pattern 5 OR",
+          "sha256": "facc0286b506743f14d61403b864870ad879636fba5f02448c0d44fdf121c965"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1413",
+          "firstSix": "4 cores with grade group 4",
+          "sha256": "044bb920e8b8eb8811d2220b4a30a136df48d98bae23ba2961c731cc11f97b90"
+        }
+      ]
+    },
+    "study/90s/sentence/4d3724d11ef7e2f79afc@4d3724d11ef7e2f79afcb5b319a426bad1ce09de0f5e3029dbdabc869e98c023": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "To date many promising agents have",
+      "sha256": "eb24f9e352c354f700c021a137a594bb89f595d562776fd2271a7690c31d896b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "With additional follow-up in 2011 the",
+          "sha256": "896514209c11d517f07f78872ccd7da73eb06ed9a53962bb468ecca51e984add"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "However both trials also found an",
+          "sha256": "b7b48378b1e69d1227372297d36b90515e72a168a1f86fa6be976f651a1bd413"
+        }
+      ]
+    },
+    "study/90s/sentence/82b2ba2d89a9393e38c5@82b2ba2d89a9393e38c5ad8eab25b3b697a67aeee612ad1159486ff71a3c7a12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Watchful Waiting The concept of observation",
+      "sha256": "bf1b332c489a071449d1acb4b6b79623541b5343fcf6423399a31a0c7c9807ef"
+    },
+    "study/90s/row/9aaf0e11e814428ffbf7@99676a0d5f2a15db453e095dbd37dc33b5c62068848c402ae8b5565cab543f09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Watchful Waiting The concept of observation",
+      "sha256": "bf1b332c489a071449d1acb4b6b79623541b5343fcf6423399a31a0c7c9807ef"
+    },
+    "study/90s/row/fd738d69104504376b22@fd738d69104504376b22ba2b9a9fd96e215d84f900d8e19a15f64c2b9f467361": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 1 Reduced Doses for Patients",
+      "sha256": "69537f11d731a9ada7dc779dd76f878f19a0ce6f059af018eb3894782b043992",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "An increased risk of hypocalcemia has",
+          "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb"
+        }
+      ]
+    },
+    "study/90s/sentence/d8556c0573bfcd7bbcc9@d8556c0573bfcd7bbcc9b0a024bf4d73eac76de0fbb460240cfba0b55f11afb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Side effects from hormonal therapies include",
+      "sha256": "9bfe6eb83fb6fd66991b0dc01930379857c5c7c1a2b0792b86e504429ec8aa09"
+    },
+    "study/90s/sentence/462d3927cccec968701f@462d3927cccec968701f400fcbbb22e3730e5092f2c1182e379a24ccd89fe51b": {
+      "source": "guidelines/PubMed-41160819-Roobol-2025-ERSPC-23-year-follow-up-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "At a median of 23 years",
+      "sha256": "f57487ba136d57f18afbbabf94003f42dfd2e6e777364ae87785a310657f917f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "In contrast to the PLCO trial",
+          "sha256": "27d4a216b8ae6bf7d2e4cf130718adbc9a076b3b6b8618fc0cae2794923fa71d"
+        }
+      ]
+    },
+    "study/90s/sentence/08a9e6b5f5d8e287628b@08a9e6b5f5d8e287628b53a657704b54eddc2c340c0272d84a284cb6902b5825": {
+      "source": "Harrison 22e",
+      "locator": "p. 703",
+      "firstSix": "Combinations of abiraterone and olaparib are",
+      "sha256": "427d3a39f4e7eecff24fd77847ad4482ab510819766bda7ff9d9e3fb9d967225"
+    },
+    "study/90s/sentence/79aaa9e98bf7e14cc722@79aaa9e98bf7e14cc722c497d92b096aa093566a5ee943a997c31b88087c1757": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "An increase in PSA velocity doubling",
+      "sha256": "a28bc84ffe4a5f224e47cac0ed27efdcd5b1fd62495ae2e7885537d319ec502d"
+    },
+    "study/90s/sentence/059ae0e138cbad30ec7a@059ae0e138cbad30ec7ab763e9f5942e3ed2b1b89edb5075592528c8d58d7f21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "It provides a sensitive but not",
+      "sha256": "327c8516eac9a642d7d57227367baeecb3cc1bd7a894a0089170f05d98f201b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "The usual cutoff is 4 ng/mL",
+          "sha256": "0c4e6765a833c087f3c2c9c7a948a7b0715d1d10053e349df4103bb1416a4517"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1412",
+          "firstSix": "PSA-doubling time is also a factor",
+          "sha256": "b9d1069feb376c7acd5e833ed416527219cd7019b1a0690c144abdf578cd9ddc"
+        }
+      ]
+    },
+    "study/90s/sentence/227305bd9e95075b8f68@227305bd9e95075b8f68e601803770d1c0aaf72b307cb0e84fb9718d2745fd9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "PSA-doubling time of fewer than or",
+      "sha256": "0bfd06c9373c1d5d77bc956af82a9fc23e43aa3e217ce5cf52ff5e17e815148b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "The pattern of local recurrence is",
+          "sha256": "e79d5c5fc5bedd64a4ee5fe2e913f5415b13fea8df57827e220f6f6ab4dd3dc4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "Salvage Local Therapy Approximately 20 to",
+          "sha256": "80cfcaf8f2e0fcc91172866f4881179ab416930994e11627791bdec72a8676a3"
+        }
+      ]
+    },
+    "study/90s/sentence/1028023f1223888c9732@1028023f1223888c97322499e9c95020382fe8425da4fb70b3783af8ab1d50f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Biochemical Recurrence Biochemical recurrence after RP",
+      "sha256": "09776e2b8ef2cf266621af177c61447f32325878e4209e62e44c56f78fb6bd9f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Recurrence after EBRT has been redefined",
+          "sha256": "fda4c091d6154987ad464bd7676cf181c70e5bc3e9b2397c73a58739046eb942"
+        }
+      ]
+    },
+    "study/90s/sentence/f6bed4213cd75375d062@f6bed4213cd75375d062c7d2fd9df88efa84fa538d6eb675c18c2a2ffc7d7d15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "An increase in PSA velocity doubling",
+      "sha256": "a28bc84ffe4a5f224e47cac0ed27efdcd5b1fd62495ae2e7885537d319ec502d"
+    },
+    "study/90s/sentence/6fdd5af51eb55bf05ebb@6fdd5af51eb55bf05ebbf563a39ac01bcb7c0474bd52c33d2b3676e8b371a2cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "In 2019 the EAU guidelines for",
+      "sha256": "395b4c390d591ef828edf4c6f8821aa911633acf8e2b3c751d783f48288853bb"
+    },
+    "study/90s/row/68ec3c7d0969b0b418ef@6079ecd6382308fab41b47f5356c840f905c68a6c4c55210a49c6cf7e7b82d5d": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "In the clinical studies renal deterioration",
+      "sha256": "2bec3fbbb60dcaf8d89b377c14d267f2d7f0a7b05989efe493ca374044dc3e81",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Coadminister oral calcium supplements of 500",
+          "sha256": "754e87a76562486174dff7c892db65007c38e280421bcd4f5f0be67d5eb755be"
+        },
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Monitor calcium levels throughout Xgeva therapy",
+          "sha256": "5092bb3835c4e02f9eacd6c5f9ebbf15fb335e90d8cbdf1ed429ef8e995bed00"
+        }
+      ]
+    },
+    "study/90s/sentence/d2c2e3ba4fd22043f483@d2c2e3ba4fd22043f4831ad1af7f433588f5970c8e00bd26a928b3d3cca74dea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Two prospective trials found that intermittent",
+      "sha256": "f2e7133c80b5e24ff88c9e0b56f5e2d30eb987c6e762a05eb7161c1b1a5f1b9d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Additionally QoL indicators were better in",
+          "sha256": "019a37868a78b91a14c42a26f95be27378b076794dad328a3612942791b4c890"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 702",
+          "firstSix": "Intermittent Androgen Deprivation Therapy One way",
+          "sha256": "4313bd8d5891e3beca75594de812f3282ba606b2f19999e8d65ce7ad0f1f3963"
+        }
+      ]
+    },
+    "study/90s/sentence/6ee0182a37687195fdc3@6ee0182a37687195fdc3a14f539902db037a979af500ae3db2c97f30888ba07c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Morphine-3-glucoronide builds up in renal insufficiency",
+      "sha256": "6261d88e34ad4cf434fc721d53386be6bcc58ece8ccc67963cd7e5581b6f8cda"
+    },
+    "question/mcq-e1679665a965ea90eade835b/option/3@12a1b42431a22a75fa6675ee3efd8de4645e8e19d8bd1d92b94147a8eb48c10e": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 1 Reduced Doses for Patients",
+      "sha256": "69537f11d731a9ada7dc779dd76f878f19a0ce6f059af018eb3894782b043992",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "An increased risk of hypocalcemia has",
+          "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb"
+        }
+      ]
+    },
+    "study/90s/sentence/28f78d922c4eaa24e6de@28f78d922c4eaa24e6de531781deb65efc2d5822c67cd52047f52e9e45443c3d": {
+      "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
+      "locator": "section: 1.8.1",
+      "firstSix": "For people with neurological symptoms or",
+      "sha256": "74bb8eb9ebefd0fcef29b6c04e443fa9d572b529bc206c5ab51e9b761dd22bc7",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG234-2023-spinal-metastases-MSCC-recommendations.html",
+          "locator": "section: 1.8.3",
+          "firstSix": "Consider giving corticosteroids as part of",
+          "sha256": "c19ee6826e5824536c373f2c3fafad688f1d1f6b8fc6fa6ae30b1ce389bb7659"
+        }
+      ]
+    },
+    "study/90s/row/9aaf0e11e814428ffbf7@58191c68ded7d1a0139bd78128fe69d0739c67c682f711596320c6ebd319b9f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Watchful Waiting The concept of observation",
+      "sha256": "bf1b332c489a071449d1acb4b6b79623541b5343fcf6423399a31a0c7c9807ef"
+    },
+    "study/90s/sentence/ffe312e18f95dc48f9dd@ffe312e18f95dc48f9dd3d13fc32d03251d91cfe07fb7748ece1b9ce8f04f720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Although various bisphosphonates have been tested",
+      "sha256": "85acfc3194154023d4d546dbbd49163000a63c1d738c975480c9fe049d5c57e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "Denosumab was shown to be noninferior",
+          "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
+        }
+      ]
+    },
+    "study/90s/row/68ec3c7d0969b0b418ef@1d3811f0f7fe79aa27701c65188d8b217eecaa8eda798352c7935f96e8c1ceeb": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "In the clinical studies renal deterioration",
+      "sha256": "2bec3fbbb60dcaf8d89b377c14d267f2d7f0a7b05989efe493ca374044dc3e81",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Coadminister oral calcium supplements of 500",
+          "sha256": "754e87a76562486174dff7c892db65007c38e280421bcd4f5f0be67d5eb755be"
+        },
+        {
+          "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Monitor calcium levels throughout Xgeva therapy",
+          "sha256": "5092bb3835c4e02f9eacd6c5f9ebbf15fb335e90d8cbdf1ed429ef8e995bed00"
+        }
+      ]
+    },
+    "study/90s/row/8519d33ed118f9282e38@ce668eff3dfd25dab8fd822d0cffbe3ab97e13aee6e72156c5e6b4b14314cb18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Active surveillance involves regular monitoring with",
+      "sha256": "2c036c98664e9de90e3bc8eae009ba0ad5cfe66ba60b4e099df93f8085c792ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1414",
+          "firstSix": "Many experts feel that this is",
+          "sha256": "4c3e1a732afa97421227cf34ea5b69b26851ec578a9269b5e36ce4ccbccb5659"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 69",
+          "firstSix": "2 Recommendations Strength rating Offer active",
+          "sha256": "c8c964c9ea9efc82cfb2b6d5367a22f1546473b599b3b4e5c39ca51d02c61ebf"
+        }
+      ]
+    },
+    "study/90s/row/9aaf0e11e814428ffbf7@6c20093cc4002429c2ac471ed23b912d7f66dad8c4a45ebb7f1b3d042f3f971a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Watchful Waiting The concept of observation",
+      "sha256": "bf1b332c489a071449d1acb4b6b79623541b5343fcf6423399a31a0c7c9807ef"
+    },
+    "study/90s/row/a6ff9c89f3b1ee40a26b@33387ddbf3978d8c6bbbfa3cf4d353c0d5024009acc4f993f60f7aa6063d6c4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/90s/row/39952bd499c19e58847b@a405f1702d107039359db72b2e7b4b015a4abb5e33a4d31bd8dc7d318c757253": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "Age 70 No PSA screening with",
+      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "The National Comprehensive Cancer Network NCCN",
+          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
+          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
+        }
+      ]
     }
   },
   "corrections": {
@@ -604262,8 +606162,8 @@
       "change": "e59a0ae3b667fe6ed3096d815cb2cd8826c0d41b67d5fa5bdaf536116c43b43d"
     },
     "question/mcq-44ec5232c3b70be5ec3546a8": {
-      "issue": "explanation-contrast",
-      "change": "22a7ea40815cc9c678d85599b0fab62f8d10c8fafb2220a7e2d95daff8417c06"
+      "issue": "t16-2712/s90/mcq-44ec5232c3b70be5ec3546a8",
+      "change": "f7ef688b1a9dbb3ad7b7fa239be6b83de027d656256896878ee3b7d796369f73"
     },
     "question/mcq-44f98a58fea9fafe083f537b": {
       "issue": "past-2612/st59/mcq-44f98a58fea9fafe083f537b",
@@ -615966,8 +617866,8 @@
       "change": "3164d280ab8a48c3409ad0a7ebe3c89b910286ff67dbb1b91e1902a8d53ce136"
     },
     "question/mcq-b21d9ff736b7e48f4a4f96aa": {
-      "change": "b3bcfe5d8a8989938c383cb16e8e3acc4a196ba4d5e51b8fc4ee835a9aef2cda",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s90/mcq-b21d9ff736b7e48f4a4f96aa",
+      "change": "ca583cbda8da79d06b82fafa06512ca67a25cd02eb75ef4d216354de38c5942b"
     },
     "question/mcq-b22221675230b287d40a29a9": {
       "issue": "explanation-contrast",
@@ -616214,8 +618114,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-b4599465efe05cd85a5bf94c": {
-      "change": "f11921cf0f0fd1ebbe84d80289db465aea283ca9bea116f5a2bd5b05f60d483f",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s90/mcq-b4599465efe05cd85a5bf94c",
+      "change": "65ea82748d958734447161be19439ee70ab63498abf94a6346d9907a4d06d577"
     },
     "question/mcq-b45b35e10095e3042d44274b": {
       "issue": "explanation-contrast",
@@ -620898,8 +622798,8 @@
       "change": "fc820d2abad18945336fd9c92f1a81f1ed49167ed533e512bc3512919875a255"
     },
     "question/mcq-e1679665a965ea90eade835b": {
-      "issue": "explanation-contrast",
-      "change": "2fde067c67f3a69407e625405022bd78ff8358d7a8583b9db845603af15e02d9"
+      "issue": "t16-2712/s90/mcq-e1679665a965ea90eade835b",
+      "change": "30d05c3b6550821c92158427f1a10b8de6add5f3a323602247a447c74dac15c4"
     },
     "question/mcq-e1691852021214f7e2fdb282": {
       "issue": "law-2612/st58/mcq-e1691852021214f7e2fdb282",
@@ -630634,8 +632534,8 @@
       "change": "b45e6eed68f56d6c78265e95910077176871db86aa1f9c0ece22b763b9b21b05"
     },
     "study/90s": {
-      "issue": "U1",
-      "change": "1c1b5632468c669c6f1e998c9db945a7b9fcda98ecf3eed5d7966316eafced90"
+      "issue": "t16-2712/s90/90s",
+      "change": "822056e42ae63acdebc542c7bdc0b1f11e87a354213b52be5c43a8f30e37777a"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",

@@ -10340,7 +10340,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**His Crohn disease makes external beam radiation a relative contraindication even in remission. Bowel toxicity is the concern when planning prostate treatment.**\n\n**A. radical prostatectomy בניתוח \"פתוח\" יעיל יותר מניתוח לפרוסקופי במקרה של ממאירות.** In experienced hands, laparoscopic and robotic outcomes are comparable to open surgery. Surgeon experience matters more than choosing an open incision.\n**B. מחלת מעי דלקתית מהווה קונטראינדיקציה יחסית לטיפול קרינתי חיצוני external beam ( radiation therapy).** Inflammatory bowel disease is the relevant risk. Controlled hypertension without evidence of microvascular injury does not carry the same warning.\n**C. טיפול ב- brachytherapy כרוך בסיכון גבוה לאי שליטה על שתן לטווח ארוך.** Brachytherapy delivers short-range radiation within the prostate. This generally limits exposure of the bladder and rectum.\n**D. טיפול הורמונלי נאו-אדג'ובנטי יכול להפחית סיבוכים גם של ניתוח וגם של קרינה.** Trials did not establish benefit from hormonal treatment before prostatectomy. Combining hormones with radiation can benefit selected higher-risk disease.\n\nTrap: A relative contraindication calls for an individual discussion of risks. Crohn disease does not automatically exclude every form of local treatment.\n\nReference · Hazzard 8e, pp. 1414–1415.",
+    "explanation": "**His Crohn disease, even in remission, is a relative contraindication to external beam radiation. Bowel toxicity is the concern when planning prostate treatment.**\n\n**A. radical prostatectomy בניתוח \"פתוח\" יעיל יותר מניתוח לפרוסקופי במקרה של ממאירות.** In experienced hands, laparoscopic and robotic outcomes are comparable to open surgery. Surgeon experience matters more than choosing an open incision.\n**B. מחלת מעי דלקתית מהווה קונטראינדיקציה יחסית לטיפול קרינתי חיצוני external beam ( radiation therapy).** Inflammatory bowel disease is the relevant risk. Controlled hypertension without evidence of microvascular injury does not carry the same warning.\n**C. טיפול ב- brachytherapy כרוך בסיכון גבוה לאי שליטה על שתן לטווח ארוך.** Seeds radiate over a short distance and mostly spare the bladder and the rectum. Long-term incontinence is the price of the operation, not of the seeds.\n**D. טיפול הורמונלי נאו-אדג'ובנטי יכול להפחית סיבוכים גם של ניתוח וגם של קרינה.** Trials did not establish benefit from hormonal treatment before prostatectomy. Combining hormones with radiation can benefit selected higher-risk disease.\n\nTrap: A relative contraindication calls for an individual discussion of risks. Crohn disease does not automatically exclude every form of local treatment.\n\nReference · Hazzard 8e, pp. 1414–1415.",
     "ref": "Hazzard 7e · p. 1463-1464",
     "images": [],
     "topic": 26,
@@ -10377,7 +10377,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- brachytherapy כרוך בסיכון גבוה לאי שליטה על שתן לטווח ארוך.** Brachytherapy delivers short-range radiation within the prostate. This generally limits exposure of the bladder and rectum."
+          "body": ". טיפול ב- brachytherapy כרוך בסיכון גבוה לאי שליטה על שתן לטווח ארוך.** Seeds radiate over a short distance and mostly spare the bladder and the rectum. Long-term incontinence is the price of the operation, not of the seeds."
         }
       ],
       [
@@ -10390,7 +10390,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**His Crohn disease makes external beam radiation a relative contraindication even in remission. Bowel toxicity is the concern when planning prostate treatment.**\n"
+        "text": "**His Crohn disease, even in remission, is a relative contraindication to external beam radiation. Bowel toxicity is the concern when planning prostate treatment.**\n"
       },
       {
         "options": [
@@ -211855,7 +211855,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Zoledronic acid is the bisphosphonate with demonstrated benefit for bone metastases in advanced prostate cancer.**\n\n**A. ZOLEDRONIC ACID הוכח כיעיל יותר מביספוספונטים אחרים.** The evidence distinguishes zoledronic acid from other drugs in the same class for this indication.\n**B. DENOSUMAB המשמש לטיפול באוסטאופורוזיס לא יעיל במקרה של גרורות לעצמות.** Denosumab was at least as effective as zoledronic acid at preventing skeletal events in metastatic castration-resistant prostate cancer.\n**C. בטיפול בגרורות לעצמות של סרטן הערמונית לא הוכח הבדל ביעילות בין הביספוספונטים השונים.** Shared effects on bone do not establish that every bisphosphonate prevents skeletal complications of prostate cancer.\n**D. במידה והמטופל סובל מאי ספיקה כלייתית עדיף טיפול ב- PAMIDRONATE על ביספוספונטים אחרים.** Renal impairment is a concern with zoledronic acid. It does not establish a preference for pamidronate.\n\nTrap: Denosumab is an antibody. Its efficacy does not show that the bisphosphonates themselves are interchangeable.\n\nReference · Hazzard 8e, pp. 1417–1418; Harrison 22e, p. 731.",
+    "explanation": "**Zoledronic acid is the bisphosphonate with demonstrated benefit for bone metastases in advanced prostate cancer.**\n\n**A. ZOLEDRONIC ACID הוכח כיעיל יותר מביספוספונטים אחרים.** The evidence distinguishes zoledronic acid from other drugs in the same class for this indication.\n**B. DENOSUMAB המשמש לטיפול באוסטאופורוזיס לא יעיל במקרה של גרורות לעצמות.** Denosumab was at least as effective as zoledronic acid at preventing skeletal events in metastatic castration-resistant prostate cancer.\n**C. בטיפול בגרורות לעצמות של סרטן הערמונית לא הוכח הבדל ביעילות בין הביספוספונטים השונים.** Shared effects on bone do not establish that every bisphosphonate prevents skeletal complications of prostate cancer.\n**D. במידה והמטופל סובל מאי ספיקה כלייתית עדיף טיפול ב- PAMIDRONATE על ביספוספונטים אחרים.** Pamidronate has no proven effect on these metastases, so weak kidneys do not make it the better drug. With weak kidneys zoledronic acid is given in a lower dose or not at all, and denosumab can lower the calcium dangerously.\n\nTrap: It is tempting to think that all bisphosphonates do the same, because they belong to one class. In this cancer several were tried, and only zoledronic acid helped the bone metastases.\n\nReference · Hazzard 8e, pp. 1417–1418; Harrison 22e, p. 731; labels of zoledronic acid 4 mg and Xgeva, 2026.",
     "ref": "Hazzard 8e · p. 1418",
     "images": [],
     "topic": 26,
@@ -211894,7 +211894,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". במידה והמטופל סובל מאי ספיקה כלייתית עדיף טיפול ב- PAMIDRONATE על ביספוספונטים אחרים.** Renal impairment is a concern with zoledronic acid. It does not establish a preference for pamidronate."
+          "body": ". במידה והמטופל סובל מאי ספיקה כלייתית עדיף טיפול ב- PAMIDRONATE על ביספוספונטים אחרים.** Pamidronate has no proven effect on these metastases, so weak kidneys do not make it the better drug. With weak kidneys zoledronic acid is given in a lower dose or not at all, and denosumab can lower the calcium dangerously."
         }
       ]
     ],
@@ -211923,7 +211923,7 @@
         ]
       },
       {
-        "text": "\nTrap: Denosumab is an antibody. Its efficacy does not show that the bisphosphonates themselves are interchangeable.\n\nReference · Hazzard 8e, pp. 1417–1418; Harrison 22e, p. 731."
+        "text": "\nTrap: It is tempting to think that all bisphosphonates do the same, because they belong to one class. In this cancer several were tried, and only zoledronic acid helped the bone metastases.\n\nReference · Hazzard 8e, pp. 1417–1418; Harrison 22e, p. 731; labels of zoledronic acid 4 mg and Xgeva, 2026."
       }
     ]
   },
@@ -651648,7 +651648,7 @@
     "id": "mcq-b21d9ff736b7e48f4a4f96aa",
     "sourceIndex": 41129,
     "kind": "practice",
-    "q": "An 83-year-old man with castration-resistant prostate cancer has progressed after enzalutamide. Scans show several metastases, all skeletal. Severe pain in his spine, ribs, pelvis and both thighs persists despite morphine doses that leave him drowsy. What is the best next step for pain control?",
+    "q": "An 83-year-old man with castration-resistant prostate cancer has progressed after enzalutamide and docetaxel. Scans show several metastases, all skeletal, without spinal cord compression or a threatened fracture. Severe pain in his spine, ribs, pelvis and both thighs persists despite morphine doses that leave him drowsy. What is the best next step for pain control?",
     "o": [
       "External-beam radiotherapy",
       "Samarium-153 therapy",
@@ -651660,7 +651660,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When severe pain from castration-resistant prostate cancer arises in many bones and morphine already causes drowsiness, radium-223 is the preferred next step, offering pain relief and longer survival.**\n\n**A. External-beam radiotherapy.** External-beam treatment is especially useful for severe pain in one or two areas. His painful sites are widely distributed.\n**B. Samarium-153 therapy.** Samarium can palliate pain at multiple sites, but marrow suppression and thrombocytopenia limit its appeal.\n**C. Further morphine escalation.** Opioids relieve bone pain, but his current doses already leave him drowsy. Careful titration would suit pain persisting on a low dose that he tolerates well.\n**D. Radium-223 therapy.** His pain spans the spine, ribs, pelvis and thighs while morphine already sedates him, so a bone-targeted systemic treatment fits. Radium-223 improves pain, and in one trial it improved median survival by 3.6 months.\n\nTrap: Before choosing external-beam radiotherapy, map the painful sites. His symptoms extend well beyond a single radiation field.\n\nReference · Hazzard 8e, Ch. 90, pp. 1418–1419",
+    "explanation": "**When severe pain from castration-resistant prostate cancer arises in many bones and morphine already causes drowsiness, radium-223 is the preferred next step, offering pain relief and longer survival.**\n\n**A. External-beam radiotherapy.** External-beam treatment is especially useful for severe pain in one or two areas. His painful sites are widely distributed.\n**B. Samarium-153 therapy.** Samarium can palliate pain at multiple sites, but marrow suppression and thrombocytopenia limit its appeal.\n**C. Further morphine escalation.** Opioids relieve bone pain, but his current doses already leave him drowsy. Careful titration would suit pain persisting on a low dose that he tolerates well.\n**D. Radium-223 therapy.** His pain spans the spine, ribs, pelvis and thighs while morphine already sedates him, so a bone-targeted systemic treatment fits. Radium-223 improves pain, and in one trial it improved median survival by 3.6 months.\n\nTrap: Before choosing external-beam radiotherapy, map the painful sites. His symptoms extend well beyond a single radiation field.\n\nCurrent practice: In Europe radium-223 is given only after docetaxel and at least one of the newer hormone drugs (European Association of Urology, 2026). He has had both.\n\nReference · Hazzard 8e, Ch. 90, pp. 1416, 1418–1419. European Association of Urology, Prostate Cancer Guidelines 2026, PDF p. 135.",
     "ref": "Hazzard 8e, Ch. 90, pp. 1418–1419",
     "images": [],
     "topic": 26,
@@ -651670,9 +651670,10 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 90, pp. 1418–1419",
+      "locator": "p. 1416",
       "outcome": "VERIFIED",
-      "release": "v873"
+      "release": "v1087",
+      "changedAt": "2026-12-27T07:03:07+02:00"
     },
     "optionRationales": [
       [
@@ -651729,9 +651730,10 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing external-beam radiotherapy, map the painful sites. His symptoms extend well beyond a single radiation field.\n\nReference · Hazzard 8e, Ch. 90, pp. 1418–1419"
+        "text": "\nTrap: Before choosing external-beam radiotherapy, map the painful sites. His symptoms extend well beyond a single radiation field.\n\nCurrent practice: In Europe radium-223 is given only after docetaxel and at least one of the newer hormone drugs (European Association of Urology, 2026). He has had both.\n\nReference · Hazzard 8e, Ch. 90, pp. 1416, 1418–1419. European Association of Urology, Prostate Cancer Guidelines 2026, PDF p. 135."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6da89591739e05a385a485fe",
@@ -771749,7 +771751,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Add weekly oral alendronate for established osteoporosis. Androgen deprivation initially reduces hip and spine density by about 2% to 3% a year.**\n\n**A. Yearly bone densitometry.** Monitoring can document further loss but cannot treat the osteoporosis already present.\n**B. Monthly intravenous zoledronic acid.** The monthly oncology regimen targets skeletal complications of bone metastases. His cancer is locally advanced.\n**C. Monthly subcutaneous denosumab.** This schedule addresses metastatic castration-resistant disease. Renal impairment calls for calcium monitoring even though the dose needs no renal adjustment.\n**D. Weekly oral alendronate.** His low hip density warrants considering a bisphosphonate alongside calcium and vitamin D.\n\nTrap: Before choosing yearly densitometry alone, look at the baseline hip result. He is already osteoporotic before starting hormone treatment.\n\nKey note: Hazzard states that subcutaneous denosumab can be used safely in patients with renal insufficiency. Prescribing guidance instead warns that patients with severe renal impairment (creatinine clearance below 30 mL/min) or receiving dialysis are at greater risk of developing hypocalcemia.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418; European Medicines Agency, Xgeva (denosumab) product information, sections 4.2 and 4.4, PDF pp. 3–4.",
+    "explanation": "**Add weekly oral alendronate for established osteoporosis. Androgen deprivation initially reduces hip and spine density by about 2% to 3% a year.**\n\n**A. Yearly bone densitometry.** Monitoring can document further loss but cannot treat the osteoporosis already present.\n**B. Monthly intravenous zoledronic acid.** The monthly oncology regimen targets skeletal complications of bone metastases. His cancer is locally advanced.\n**C. Monthly subcutaneous denosumab.** Every four weeks is the schedule against fractures from bone metastases, and he has none. For his osteoporosis denosumab is given as 60 mg every six months, when the risk of fracture is high.\n**D. Weekly oral alendronate.** His low hip density warrants considering a bisphosphonate alongside calcium and vitamin D.\n\nTrap: Before choosing yearly densitometry alone, look at the baseline hip result. He is already osteoporotic before starting hormone treatment.\n\nKey note: Hazzard calls denosumab safe with weak kidneys, but its label warns that the calcium can fall dangerously below a creatinine clearance of 30 mL/min or on dialysis. His kidneys are normal, so this does not decide here.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417–1418. Xgeva and Prolia labels, 2026. Xgeva product information, European Medicines Agency.",
     "ref": "Hazzard 8e, Ch. 90, pp. 1417, 1418; European Medicines Agency, Xgeva (denosumab) product information, sections 4.2 and 4.4, PDF pp. 3–4",
     "images": [],
     "topic": 26,
@@ -771782,7 +771784,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monthly subcutaneous denosumab.** This schedule addresses metastatic castration-resistant disease. Renal impairment calls for calcium monitoring even though the dose needs no renal adjustment."
+          "body": ". Monthly subcutaneous denosumab.** Every four weeks is the schedule against fractures from bone metastases, and he has none. For his osteoporosis denosumab is given as 60 mg every six months, when the risk of fracture is high."
         }
       ],
       [
@@ -771818,7 +771820,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing yearly densitometry alone, look at the baseline hip result. He is already osteoporotic before starting hormone treatment.\n\nKey note: Hazzard states that subcutaneous denosumab can be used safely in patients with renal insufficiency. Prescribing guidance instead warns that patients with severe renal impairment (creatinine clearance below 30 mL/min) or receiving dialysis are at greater risk of developing hypocalcemia.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418; European Medicines Agency, Xgeva (denosumab) product information, sections 4.2 and 4.4, PDF pp. 3–4."
+        "text": "\nTrap: Before choosing yearly densitometry alone, look at the baseline hip result. He is already osteoporotic before starting hormone treatment.\n\nKey note: Hazzard calls denosumab safe with weak kidneys, but its label warns that the calcium can fall dangerously below a creatinine clearance of 30 mL/min or on dialysis. His kidneys are normal, so this does not decide here.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417–1418. Xgeva and Prolia labels, 2026. Xgeva product information, European Medicines Agency."
       }
     ]
   },
