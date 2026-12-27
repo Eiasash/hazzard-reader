@@ -39,6 +39,7 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
 - Sudden, severe, in any position. It worsens even when rolling in bed, bending, coughing or lifting, and may reach the chest, abdomen or leg.
 - Osteoporosis or long steroid use, with or without a fall.
+- Most vertebral fractures sit at the thoracolumbar junction, T11 to L2.
 - **Always X-ray the spine.**
 
 **Tumor**
@@ -142,6 +143,8 @@ Marked leg weakness and bladder or bowel trouble are uncommon: first exclude cau
 
 **Disc changes prove little.** In one MRI study of people over 60 without back pain, **93%** had degenerative disc disease, 36% a herniated disc and 21% stenosis. They may cause the pain or not: the history and examination decide.
 
+In another study of people over 65 without back pain, all had disc degeneration, 83% a bulging disc and 38% facet joint degeneration.
+
 **A clean MRI speaks against a fresh fracture**, which would show marrow edema<span class="study-source-link"> (Miao et al., 2024)</span>.
 
 **Exam:** When MRI and bone scan are both clean, a tiny hidden fracture is the least likely cause. Disc changes and muscle strain stay possible (2021).
@@ -233,7 +236,7 @@ Older people often have several causes at once. Find the one that hurts most.
 | **L5, S1 roots** | Weak hip extension: he cannot hold the leg on the table when you lift it.<br>Weak turning out of the foot.<br>Disc disease and stenosis can weaken both groups. |
 | **Sacral fracture** | Pressing on the sacrum hurts very much. The lumbar spine and strength are normal. |
 | **Vertebral fracture** | The lumbar spine may be very tender, without a neurologic deficit. |
-| **Irritated root** | Straight leg raise is positive. If raising the other leg brings on sciatica, a herniated disc is likely. A negative test excludes nothing. |
+| **Irritated root** | Straight leg raise is positive. If raising the other leg brings on sciatica, a herniated disc is likely. A negative test excludes nothing.<br>The straight leg raise has a sensitivity of about 80% for compression of the L5 or S1 root. The crossed test, with the other leg, has a low sensitivity but a specificity above 85%. |
 | **Sacroiliac joint** | One-sided pain below L5, sometimes in the groin or down the leg.<br>At least **three** provocation tests, such as the Patrick test, bring on his pain. |
 
 ![Figure 102-2: Resisting hip abduction at the lateral upper thigh to test L4 to L5 gluteus medius strength (p. 1635)](hazzard8e_ch102_figure102-2.webp)

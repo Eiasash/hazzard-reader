@@ -94,6 +94,8 @@ It can also cause sialorrhea, seizures, sustained tachycardia and anticholinergi
 - isoniazid and minocycline
 - sulfasalazine and penicillamine
 
+**TNF inhibitors** often bring autoantibodies (a new antinuclear antibody in 33% on infliximab), but seldom clinical lupus. **Interferon alfa** can cause lupus too, nearly always with anti-dsDNA antibodies.
+
 The risk with hydralazine is highest above **200 mg/day**, and also after more than 100 g in all. Kidney, neuropsychiatric and skin disease are rarer than in <a href="?chapter=101s&amp;focus=full">idiopathic lupus</a>.
 
 Low voltage and electrical alternans on the ECG suggest a pericardial effusion with tamponade.

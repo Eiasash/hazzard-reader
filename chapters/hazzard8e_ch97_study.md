@@ -4,6 +4,8 @@
 
 Hormone disease may show as falls, weakness, cognitive decline or loss of function. Repeat a **mildly** abnormal test when the patient is well again, before treating. Treat suspected adrenal crisis at once. Steroids are the commonest cause of Cushing syndrome (taking them) and of adrenal insufficiency (stopping them quickly).
 
+Some endocrine diseases come almost only in old age, such as the **hyperosmolar hyperglycemic state** and **anaplastic thyroid cancer**.
+
 ## Weak, low pressure, collapse: is it the adrenal?
 
 ### In shock
@@ -35,6 +37,8 @@ He may have fatigue, poor appetite, nausea, weight loss, diffuse abdominal pain,
 Secondary disease removes cortisol but spares aldosterone. Long-standing primary disease can also darken palmar creases, buccal mucosa, gums and nipples.
 
 Bleeding into both adrenals comes perhaps more often on an anticoagulant. Autoimmune disease and tuberculosis are rare. The secondary form also comes from a pituitary mass, radiation or head injury.
+
+**How often:** from age 65 about 100 new cases in 100,000 people, perhaps more from age 85.
 
 ### The test
 
@@ -240,7 +244,7 @@ Mild, low-risk disease without symptoms needs no treatment.
 **Zoledronic acid 5 mg IV** infused over 15 to 20 minutes is the treatment of choice. In most patients, a single dose sustains remission for 5 to 6 years, sometimes longer.
 
 - **Before:** correct a low vitamin D or calcium. **Contraindicated:** low calcium, acute kidney injury, or creatinine clearance below 35 mL/min<span class="study-source-link"> (US Reclast label, 2026)</span>. Below 35, refer to a metabolic bone specialist.
-- **After:** at least 500 mg elemental calcium twice a day for at least 10 days<span class="study-source-link"> (European Aclasta label, 2026)</span>. Acetaminophen before and a few days after may reduce flu-like symptoms.
+- **After:** at least 500 mg elemental calcium twice a day for at least 10 days<span class="study-source-link"> (European Aclasta label, 2026)</span>. Acetaminophen before and a few days after may reduce flu-like symptoms. Osteonecrosis of the jaw is rare.
 - **Relapse:** pain returns and ALP rises: treat again. If only ALP rises, check vitamin D first: deficiency can raise it.
 - **Teriparatide** is contraindicated in Paget disease ([Osteoporosis](?chapter=51s&focus=full)).
 

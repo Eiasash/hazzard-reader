@@ -53,6 +53,8 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 - **FIM:** 18 items with 1 to 7 points each, so 126 is the best result ([Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim)).
 - **Timed Up and Go:** he gets up from a chair, walks 3 m, turns, walks back and sits down, by the clock.
 
+The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim).
+
 **A weak grip is not always sarcopenia.** Think also of arthritis of the hand, low motivation, depression, stroke or another nerve disease, poor balance and poor circulation in the limbs. But it predicts a bad course whatever the cause.
 
 **Which test for the mass?** DXA has the most evidence and shows the bone density too. BIA works at the bedside, but every device and every population needs its own equation. If he already has a CT or MRI, for example for cancer, the psoas or thigh muscle can be measured on it. Low mass alone predicts little.

@@ -495788,20 +495788,6 @@
       "firstSix": "Infection Although a rare cause of",
       "sha256": "03cf0d7db8cf793ddb7f580ab20bc61ebb7f613580008033113186ebbafe1c92"
     },
-    "study/102s/row/b74ecb7bf16bb86ef015@29b2109df207cff1926e6c40b50685753c55663a9c556f104c34533f78900ed1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1634",
-      "firstSix": "In the supine position straight leg",
-      "sha256": "d40508e58f6d260c3ea035797d15bc94c39a3d1268dff68de4ec374985e39cf9",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 120",
-          "firstSix": "In contrast the crossed straight leg",
-          "sha256": "8d63bc2799fd12dca48960f0f2bf4e82c96ab3e6d308298a303408f1253d05cc"
-        }
-      ]
-    },
     "study/102s/sentence/41331bd3471457e8cc3e@41331bd3471457e8cc3ed738a51292d2b65cef80ec569f68bc0d4e79a3ccf8ce": {
       "source": "Hazzard 8e",
       "locator": "p. 1631",
@@ -496504,12 +496490,6 @@
         }
       ]
     },
-    "study/102s/row/b74ecb7bf16bb86ef015@e53f524a002aa6c2190a46b28993f348d18ea168b4fc75996c6477dcf17bc442": {
-      "source": "Harrison 22e",
-      "locator": "p. 120",
-      "firstSix": "In contrast the crossed straight leg",
-      "sha256": "8d63bc2799fd12dca48960f0f2bf4e82c96ab3e6d308298a303408f1253d05cc"
-    },
     "study/102s/sentence/af46df2604cf1e5636b2@af46df2604cf1e5636b2b2d6f1d7991b68df6015f23d6fc9272647a065f986f3": {
       "source": "Hazzard 8e",
       "locator": "p. 1635",
@@ -496635,12 +496615,6 @@
       "locator": "p. 2883",
       "firstSix": "TABLE 374-4 Clinical Features of Inflammatory",
       "sha256": "03ae33d678cc857a05366b078f5ef7be9266b6d21fcb1d7426fa394985dea3e0"
-    },
-    "study/102s/row/b74ecb7bf16bb86ef015@736ca719f7f58f02bb50769b917f87ffc4faacd6b670d3f025c99530da738434": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1634",
-      "firstSix": "In the supine position straight leg",
-      "sha256": "d40508e58f6d260c3ea035797d15bc94c39a3d1268dff68de4ec374985e39cf9"
     },
     "study/102s/sentence/3e83d366519a95f10692@3e83d366519a95f10692b0d6d7c87a51e25f76563b071cab81b0bfd7aaefa0ac": {
       "source": "Hazzard 8e",
@@ -625601,6 +625575,114 @@
       "locator": "p. 1532",
       "firstSix": "Adrenal incidentalomas are rarely catecholamine-producing pheochromocytomas",
       "sha256": "03adf70a8c283e7214eeb7e95f1adf9e4e7033d6adf62679a6f9abd99ce393d2"
+    },
+    "study/102s/row/a6472828e16904e9d21e@29b2109df207cff1926e6c40b50685753c55663a9c556f104c34533f78900ed1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "In the supine position straight leg",
+      "sha256": "d40508e58f6d260c3ea035797d15bc94c39a3d1268dff68de4ec374985e39cf9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 120",
+          "firstSix": "In contrast the crossed straight leg",
+          "sha256": "8d63bc2799fd12dca48960f0f2bf4e82c96ab3e6d308298a303408f1253d05cc"
+        }
+      ]
+    },
+    "study/102s/row/a6472828e16904e9d21e@2f0bbb3c2a7b51ccb85fed7b387b03dd5a9f85408c325cdde347c472fd30b628": {
+      "source": "Harrison 22e",
+      "locator": "p. 121",
+      "firstSix": "High specificity 85 but low sensitivity",
+      "sha256": "1f03bb5bd4b495576ca9df1d46e5336ca32139ad902cee4c137df09e13320536"
+    },
+    "study/102s/row/a6472828e16904e9d21e@736ca719f7f58f02bb50769b917f87ffc4faacd6b670d3f025c99530da738434": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "In the supine position straight leg",
+      "sha256": "d40508e58f6d260c3ea035797d15bc94c39a3d1268dff68de4ec374985e39cf9"
+    },
+    "study/102s/row/a6472828e16904e9d21e@bc3fd66d2808368c0a651d7139537a9a69cd6dba3403f4aa510bc00678d15083": {
+      "source": "Harrison 22e",
+      "locator": "p. 121",
+      "firstSix": "COMMENTS SLR has greatest sensitivity 80",
+      "sha256": "df74bf7f7cf69e3d8d5dbc0370fb67f491a7c16b2ef1cbf4c43c8754e6eb986e"
+    },
+    "study/102s/row/a6472828e16904e9d21e@e53f524a002aa6c2190a46b28993f348d18ea168b4fc75996c6477dcf17bc442": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "In contrast the crossed straight leg",
+      "sha256": "8d63bc2799fd12dca48960f0f2bf4e82c96ab3e6d308298a303408f1253d05cc"
+    },
+    "study/102s/sentence/4dd16328abc54b5e9365@4dd16328abc54b5e93651199964935cd2f94ce31aa37c1f66c932fef5c9a816a": {
+      "source": "Harrison 22e",
+      "locator": "p. 128",
+      "firstSix": "128 Q B 3 5 A",
+      "sha256": "ab7740b4da11235bdbd280042bbb2110469325228cf638441f4a466f15c65b46"
+    },
+    "study/102s/sentence/ffec7d16feb152319b98@ffec7d16feb152319b98a947bf68f65b9de72a4dd617352981ad6f30a6811925": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "In individuals older than 65 years",
+      "sha256": "f9b2ecd07e46d675df3430b92547a1ec301539d46e7767e4b52841628862cb71"
+    },
+    "study/22s/sentence/37e2fab7c329c6492e56@37e2fab7c329c6492e5670c63d1d301604edaa4bdc82a69cb55b56b57dd3a6c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "In one study new ANA and",
+      "sha256": "c60f92680f89aae8add0a8f06cedebff5aa3f78f91f92695ae1253a26cb30559",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1625",
+          "firstSix": "Patients receiving TNF antagonists often develop",
+          "sha256": "fb3e76ebbd1d0fc6434f07e2ec18f510377861eb760c28a90482832f47c37071"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1625",
+          "firstSix": "However there is clear discordance between",
+          "sha256": "366aa6e3771abd1ea535b3aba86ed4c0cb54b141d91a5ab5c1145d77c0210c15"
+        }
+      ]
+    },
+    "study/22s/sentence/aa032537324e48c79eea@aa032537324e48c79eea1ca3600211a928eabb71003b84d0a4e09da331db1a66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Anti-dsDNA antibodies occur in 8 and",
+      "sha256": "59806b150395ea69bd0c8331cf4eb91323661b9080cc069a93d413434eec5057"
+    },
+    "study/49s/sentence/9d45f0ebc3c541c28b48@9d45f0ebc3c541c28b4802eed10c61393ee43a84e1c4d171df05428596a4e721": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "III 3 PROCEDURES FOR SCORING THE",
+          "sha256": "3605c027357791adc60cf097428676d48596f2a4c496f0374ed3494692ca1e92"
+        }
+      ]
+    },
+    "study/97s/sentence/40f7c3fa96a6e1ccd11d@40f7c3fa96a6e1ccd11d37e5820f7ed7de630053e573a1065c0ce5c494b4631e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1525",
+      "firstSix": "Older patients with endocrine disorders may",
+      "sha256": "43d39764ffe4d51ecd00ddd39e70acf38b495b7986aeef3fb20367c3c3da6399"
+    },
+    "study/97s/sentence/626f46a92b7675598869@626f46a92b76755988691fecedecc64b72a459838a5b617b399c3c8128edc073": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Epidemiology and causes The incidence of",
+      "sha256": "a2a6da963b25603e2421219c311a119c120c4f28608d6e2bb278bb512fac97f9"
+    },
+    "study/97s/sentence/fe245fcfed00582b208c@fe245fcfed00582b208ce99c42ef9cc089a635dc1f6dbf8c0c56fcf28616cbcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Osteonecrosis of the jaw occurs rarely",
+      "sha256": "bbfa7ceb8a16112d6f710d6bde37b7f7d82291a941cf5812f1fd50fcd69d74f4"
     }
   },
   "corrections": {
@@ -661821,8 +661903,8 @@
       "change": "65969121ea8d101c15faf58ed88caa66d787df2a2635be35a36ff58dce875b75"
     },
     "study/102s": {
-      "issue": "back2-2712/c/102s",
-      "change": "53a80ec713f2221ceebcedc339a84cd7d283893c723f835c862ce236832bc78b"
+      "issue": "back2-2712/j/102s",
+      "change": "af01cac9845a07cbc866d48c1158bf80ff71281cf8c35c2ae9e9563109a6f72c"
     },
     "study/103s": {
       "issue": "summary2-2612/s103/103s",
@@ -661901,7 +661983,7 @@
       "change": "0efaf1375ead282e6aa889323418c3e4f4a1b6b80799f8ca477e9d1281de5749"
     },
     "study/22s": {
-      "issue": "back2-2712/c/22s",
+      "issue": "back2-2712/j/22s",
       "change": "462f1d5baf1fa83220cc0ebc4962751c58d1512ccd7aee5cfc142d1fc05aaea4"
     },
     "study/23s": {
@@ -662017,7 +662099,7 @@
       "change": "0aa80ac09d24331ede122b831097fc5e189bac5fff119c8d9ccd39e48be915df"
     },
     "study/49s": {
-      "issue": "back2-2712/c/49s",
+      "issue": "back2-2712/j/49s",
       "change": "0d292f638d50bb60533cac2895a1fc11f634a755f4457589768dc0954b5f202d"
     },
     "study/4s": {
@@ -662141,7 +662223,7 @@
       "change": "7d210baac5b7c805b0fa82693baffada9fba6f2a696547dbdf2cd461dc352c3c"
     },
     "study/77s": {
-      "issue": "back2-2712/c/77s",
+      "issue": "back2-2712/j/77s",
       "change": "cf03f65186ed257e5273fb56bde9d9cc7fee12dee2a8131762e3a52e64d130aa"
     },
     "study/78s": {
@@ -662229,7 +662311,7 @@
       "change": "6ef3693da917551adfd359af253a315deb7939d94b41a932190785cda5ad6f8f"
     },
     "study/97s": {
-      "issue": "back2-2712/c/97s",
+      "issue": "back2-2712/j/97s",
       "change": "180ece4c05631c726d54c121866801ca631dbd0a10347ce0d4ce6c1c2585276a"
     },
     "study/98s": {
