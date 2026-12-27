@@ -72,9 +72,11 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 - a healthy woman after menopause
 - a patient with a spinal cord injury or a catheter in place
 - a patient living with an implanted urologic device
-- a kidney transplant recipient after the first **month** (2023); within it the evidence is insufficient<span class="study-source-link"> (IDSA, 2019)</span>
+- a kidney transplant recipient **more than a month** after surgery (exam and IDSA). Within the first month the evidence is insufficient<span class="study-source-link"> (IDSA, 2019)</span>
 - a recipient of another transplanted organ
 - a patient who has finished treatment
+
+**In Israel**, the hospital circular lists kidney transplant recipients as an exception to the advice against screening and treatment, with no time limit. It does not require routine cultures<span class="study-source-link"> (Ministry of Health circular 39/2014, sections 2.7.2–3)</span>.
 
 In four randomized trials in older adults, treating ASB made no difference to illness or death. Persistent colonization is not associated with renal failure or hypertension.
 
@@ -383,7 +385,7 @@ In a study of 25 nursing homes, a program against needless antibiotics for cysti
 | Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
 | Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
 | Staphylococcus aureus in the urine | Without a catheter, suspect spread from the blood and look for bacteremia. This includes methicillin-resistant strains. | <span class="study-source-link"><a href="?chapter=106#p1701">p. 1701</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2023</span> |
-| Bacteriuria without symptoms after a kidney transplant | From 1 month after the transplant, do not screen for it and do not treat it. | <span class="study-source-link"><a href="?chapter=106#p1703">p. 1703</a></span> · <span class="exam-chip">2023</span> |
+| Bacteriuria without symptoms after a kidney transplant | **Exam and IDSA:** more than 1 month after transplant, do not screen or treat.<br>**Israeli hospital circular:** kidney recipients are an exception, with no time limit. | <span class="study-source-link"><a href="?chapter=106#p1703">p. 1703</a></span> · <span class="exam-chip">2023</span> |
 | Old catheter before a culture | Replace or remove a catheter that has been in place for over 2 weeks before you take the culture. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a></span> |
 | Ciprofloxacin for complicated infection | 500 mg twice a day for 5 to 7 days. Where resistance is above 10%, give a long-acting parenteral dose first. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> |
 | Culture cutoffs without symptoms | Women: two voided samples in a row with 10⁵ cfu/mL or more. Men: one sample.<br>From a catheter, 10² cfu/mL or more of one uropathogen. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a>, <a href="?chapter=106#p1701">p. 1701</a></span> |

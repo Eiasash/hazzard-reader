@@ -2,7 +2,9 @@
 
 # Syncope and Dizziness
 
-**Syncope** is transient loss of consciousness from cerebral hypoperfusion, distinct from seizures, true vertigo, and multifactorial disequilibrium. Posture, meals, medications, neck pressure, auditory or focal neurologic clues, and recovery speed narrow the cause. A focused history and orthostatic vitals guide safe disposition and targeted testing.
+**Did he lose consciousness?** Ask what he was doing in the hour or two before he fell. Had he stood up, eaten a meal or taken a drug that lowers blood pressure? How quickly was he himself again?
+
+If he stayed awake, ask whether the room spun or he felt unsteady. Check his pulse and blood pressure lying down and standing.
 
 ## Was it a faint, a seizure or a fall
 

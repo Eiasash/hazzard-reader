@@ -23,9 +23,8 @@ Ask what he does without help:
 | **Intermediate** | Any of these:<br>3 or more chronic illnesses besides diabetes<br>mild cognitive impairment or early dementia<br>2 or more impaired IADLs | Below 8.0%<br>On a drug that can cause hypoglycemia: 7.5% to below 8.0% |
 | **Poor** | Any one of these:<br>an end-stage illness<br>moderate to severe dementia<br>2 or more impaired ADLs<br>residence in a long-term nursing facility | Below 8.5%<br>On a drug that can cause hypoglycemia: 8.0% to below 8.5% |
 
-The chronic illnesses you count include osteoarthritis, hypertension, stroke and chronic kidney disease (CKD) of stages 1 to 3.
-
-**End-stage** illness includes metastatic cancer, lung disease that depends on oxygen, kidney disease that requires dialysis, and advanced heart failure.
+- **The chronic illnesses** you count include <br>osteoarthritis, <br>hypertension, <br>stroke and <br>chronic kidney disease (CKD) of stages 1 to 3.
+- **End-stage** illness includes <br>metastatic cancer, <br>lung disease that depends on oxygen, <br>kidney disease that requires dialysis, and <br>advanced heart failure.
 
 Decide with the patient: his own goal may be lower or higher.
 
@@ -74,7 +73,7 @@ If he cannot reach the goal on these drugs without clinically significant hypogl
 
 **Exam:** for an independent woman with intact cognition, the credited answer was HbA1c below 7.5%, **fasting glucose up to 150 mg/dL and BP 140/80 mm Hg**.
 
-The choice with fasting glucose up to 130 mg/dL and BP 140/90 mm Hg, closer to that ADA table, was not credited.
+The ADA healthy row gave fasting glucose **90 to 130 mg/dL** and BP below 140/90 mm Hg. That choice earned no credit. In that row **150 mg/dL was the bedtime limit**.
 
 ### Cognition and depression
 
@@ -216,7 +215,7 @@ A **sliding scale**, short-acting insulin by a table of readings, complicates tr
 
 1. Give **long-acting insulin once a day** (basal insulin).
 2. In most patients with type 2 diabetes, start low, at **0.1 to 0.2 units/kg a day**.
-3. Raise it by **2 to 5 units every 7 days**.
+3. Check glucose as you adjust the dose by **2 to 5 units**. For a long-acting insulin analog wait **7 days** between changes. For other insulin the interval is **3 to 5 days**.
 4. Watch for lows as glucose falls, because he then responds better to insulin.
 
 ### Which insulin, which dose

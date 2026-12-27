@@ -2,15 +2,15 @@
 
 # Infection and Appropriate Antimicrobial Selection
 
-In serious infection, up to a third of older adults have no fever. Give **full initial antimicrobial doses** promptly, then adjust later doses for kidney and liver function and other drugs.
+**Could this be an infection even without fever?** An older patient may become confused, lose independence or come in because a chronic illness has worsened.
 
-Here the exam asks mostly how to treat *Clostridioides difficile* by severity, and what causes unexplained fever.
+If the infection is serious, give the **full first dose** of the antibiotic promptly. Adjust the next doses for kidney and liver function and for drug interactions.
 
 ## Is it an infection, and what to culture
 
-Serious infections often present atypically as worsening chronic comorbidities or nonspecific functional and cognitive decline. About half of infected older adults have no localizing symptoms or findings<span class="study-source-link"> (Ham's 8e)</span>. Compare mental status, oral intake, and daily function against the patient's baseline.
+About half of infected older adults have no localizing symptoms or findings<span class="study-source-link"> (Ham's 8e)</span>. Compare mental status, oral intake, and daily function against the patient's baseline.
 
-Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection.
+Up to a third of older adults with a serious infection **present without fever** (temperature below 38 °C). In frailty, the usual temperature is often below 37 °C and the inflammatory response is weaker.
 
 <span id="care-home-fever"></span>In long-term care, count as fever one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, repeated rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (revised McGeer criteria, 2012)</span>.
 

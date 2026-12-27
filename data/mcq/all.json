@@ -201580,7 +201580,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Obtain a urine culture before a urologic procedure expected to injure the mucosa. Use the result to select the antibiotic.**\n\n**A. מטופל עם פגיעה בעמוד השדרה.** Screening for and treating asymptomatic bacteriuria are not recommended in patients with spinal cord injury. A urine culture would be right if fever, altered mental status or leukocytosis appeared with no alternate diagnosis.\n**B. דייר במוסד סיעודי.** Screening for and treating asymptomatic bacteriuria are not recommended in long-term care residents without urinary symptoms. The same resident would be screened before transurethral resection of the prostate or another urologic procedure associated with mucosal trauma.\n**C. מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. From one month after it, a kidney recipient without symptoms gets no culture and no antibiotic. Within the first month the evidence is insufficient either way.\n**D. מטופל לקראת פרוצדורה פולשנית אורולוגית.** Screening for and treating asymptomatic bacteriuria are recommended for patients who will undergo an endoscopic urologic procedure associated with mucosal trauma. A short course based on urine culture is started 30 to 60 minutes before the procedure.\n\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Harrison 22e, pp. 1089, 1091–1092.",
+    "explanation": "**Obtain a urine culture before a urologic procedure expected to injure the mucosa. Use the result to select the antibiotic.**\n\n**A. מטופל עם פגיעה בעמוד השדרה.** Screening for and treating asymptomatic bacteriuria are not recommended in patients with spinal cord injury. A urine culture would be right if fever, altered mental status or leukocytosis appeared with no alternate diagnosis.\n**B. דייר במוסד סיעודי.** Screening for and treating asymptomatic bacteriuria are not recommended in long-term care residents without urinary symptoms. The same resident would be screened before transurethral resection of the prostate or another urologic procedure associated with mucosal trauma.\n**C. מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. More than a month after a kidney transplant, do not screen or treat a recipient without symptoms. Within the first month the evidence is insufficient either way.\n**D. מטופל לקראת פרוצדורה פולשנית אורולוגית.** Screening for and treating asymptomatic bacteriuria are recommended for patients who will undergo an endoscopic urologic procedure associated with mucosal trauma. A short course based on urine culture is started 30 to 60 minutes before the procedure.\n\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nKey note: The IDSA guideline advises against routine screening more than a month after transplant. By contrast, the Israeli hospital circular lists kidney recipients as an exception without a time limit. It does not require routine cultures.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Israeli Ministry of Health circular 39/2014, sections 2.7.2 and 2.7.3; Harrison 22e, pp. 1089, 1091–1092.",
     "ref": "Hazzard 8e · p. 1702-1703 · Table 106-2",
     "images": [],
     "topic": 27,
@@ -201612,7 +201612,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. From one month after it, a kidney recipient without symptoms gets no culture and no antibiotic. Within the first month the evidence is insufficient either way."
+          "body": ". מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. More than a month after a kidney transplant, do not screen or treat a recipient without symptoms. Within the first month the evidence is insufficient either way."
         }
       ],
       [
@@ -201648,7 +201648,7 @@
         ]
       },
       {
-        "text": "\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Harrison 22e, pp. 1089, 1091–1092."
+        "text": "\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nKey note: The IDSA guideline advises against routine screening more than a month after transplant. By contrast, the Israeli hospital circular lists kidney recipients as an exception without a time limit. It does not require routine cultures.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Israeli Ministry of Health circular 39/2014, sections 2.7.2 and 2.7.3; Harrison 22e, pp. 1089, 1091–1092."
       }
     ]
   },
@@ -205867,7 +205867,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**After a stent the stress test needs imaging, so stress echocardiography suits him. His symptoms are the reason to test; the 2 years after a stent only rule out routine tests.**\n\n**A. CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** Bad knees alone do not ask for coronary computed tomography: a drug can stress the heart when he cannot walk.\n**B. אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Three years is beyond the two-year interval after stenting in which routine retesting is discouraged. Imaging can help localize ischemia.\n**C. מבחן מאמץ, בבן 70 עם קוצב לב.** A paced rhythm can make the exercise electrocardiogram uninterpretable. Add stress imaging in that situation.\n**D. מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** After a bypass, as after a stent, the test needs imaging, and this one has none. Without new symptoms he would need no test at all: four years are still inside the five without routine tests.\n\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: Coronary CT angiography or stress imaging is the first test in suspected coronary disease (ESC, 2024). So today CT would be accepted for the man with bad knees too, unless his arteries are full of calcium or his kidneys are very weak.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29.",
+    "explanation": "**The exam credits stress echocardiography because a stress test after a stent needs imaging. Test for changed symptoms and avoid routine retesting within 2 years of a stent or 5 years of a bypass.**\n\n**A. CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** If knee pain prevents exercise, use a drug to stress the heart during imaging. Knee disease alone does not make coronary CT the preferred test.\n**B. אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Imaging shows where the ischemia is and how much muscle it involves. Three years since the stent is not by itself a reason to test.\n**C. מבחן מאמץ, בבן 70 עם קוצב לב.** A paced rhythm can make the exercise electrocardiogram uninterpretable. Add stress imaging in that situation.\n**D. מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** After a bypass, as after a stent, the test needs imaging, and this one has none. Without new symptoms he would need no test at all: four years are still inside the five without routine tests.\n\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: For a patient without known coronary disease, the ESC (2024) recommends coronary CT angiography when the likelihood of obstructive disease is low or moderate (over 5% to 50%). It could suit the man with knee disease. Avoid it with extensive coronary calcification or an eGFR below 30 mL/min/1.73 m².\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29.",
     "ref": "Hazzard 8e · p. 1138-1139 · Figure 74-5",
     "images": [],
     "topic": 17,
@@ -205885,14 +205885,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** Bad knees alone do not ask for coronary computed tomography: a drug can stress the heart when he cannot walk."
+          "body": ". CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** If knee pain prevents exercise, use a drug to stress the heart during imaging. Knee disease alone does not make coronary CT the preferred test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Three years is beyond the two-year interval after stenting in which routine retesting is discouraged. Imaging can help localize ischemia."
+          "body": ". אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Imaging shows where the ischemia is and how much muscle it involves. Three years since the stent is not by itself a reason to test."
         }
       ],
       [
@@ -205912,7 +205912,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**After a stent the stress test needs imaging, so stress echocardiography suits him. His symptoms are the reason to test; the 2 years after a stent only rule out routine tests.**\n"
+        "text": "**The exam credits stress echocardiography because a stress test after a stent needs imaging. Test for changed symptoms and avoid routine retesting within 2 years of a stent or 5 years of a bypass.**\n"
       },
       {
         "options": [
@@ -205935,7 +205935,7 @@
         ]
       },
       {
-        "text": "\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: Coronary CT angiography or stress imaging is the first test in suspected coronary disease (ESC, 2024). So today CT would be accepted for the man with bad knees too, unless his arteries are full of calcium or his kidneys are very weak.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29."
+        "text": "\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: For a patient without known coronary disease, the ESC (2024) recommends coronary CT angiography when the likelihood of obstructive disease is low or moderate (over 5% to 50%). It could suit the man with knee disease. Avoid it with extensive coronary calcification or an eGFR below 30 mL/min/1.73 m².\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29."
       }
     ]
   },
@@ -209760,7 +209760,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Guillain-Barré syndrome fits progressive leg weakness beginning two weeks after diarrhea. Campylobacter is a recognized trigger.**\n\n**A. נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy. The preceding diarrheal illness is itself an important clue.\n**B. GUILLAIN-BARRE SYNDROME.** It usually comes 1 to 3 weeks after an infection of the airways or the gut. Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis.\n**C. MYASTHENIA GRAVIS.** Myasthenia often affects the eyelids and eye movements early. Painful legs do not fit its usual pattern of weakness.\n**D. נוירופטיה על רקע סוכרת.** Typical diabetic neuropathy begins distally with gradual sensory loss. That differs from rapidly worsening weakness after infection.\n\nTrap: Diabetes can also cause painful proximal weakness. That pattern often begins in the hip or thigh on one side.\n\nReference · Harrison 22e, Ch. 458, pp. 3617–3619, 3621; Harrison 22e, pp. 1093, 3596, 3604, 3626. European Academy of Neurology and Peripheral Nerve Society guideline, 2023, PMID 37814552.",
+    "explanation": "**Guillain-Barré syndrome fits progressive leg weakness beginning two weeks after diarrhea. Campylobacter is a recognized trigger.**\n\n**A. נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy, but progressive weakness two weeks after Campylobacter diarrhea points to Guillain-Barré syndrome.\n**B. GUILLAIN-BARRE SYNDROME.** It usually comes 1 to 3 weeks after an infection of the airways or the gut. Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis.\n**C. MYASTHENIA GRAVIS.** Myasthenia often affects the eyelids and eye movements early. Painful legs do not fit its usual pattern of weakness.\n**D. נוירופטיה על רקע סוכרת.** Typical diabetic neuropathy begins distally with gradual sensory loss. That differs from rapidly worsening weakness after infection.\n\nTrap: Diabetes can also cause painful proximal weakness. That pattern often begins in the hip or thigh on one side.\n\nReference · Harrison 22e, Ch. 458, pp. 3617–3619, 3621; Harrison 22e, pp. 1093, 3596, 3604, 3626. European Academy of Neurology and Peripheral Nerve Society guideline, 2023, PMID 37814552.",
     "ref": "Harrison · ch. 447 · pp. 3501-3502",
     "images": [],
     "topic": 56,
@@ -209778,7 +209778,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy. The preceding diarrheal illness is itself an important clue."
+          "body": ". נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy, but progressive weakness two weeks after Campylobacter diarrhea points to Guillain-Barré syndrome."
         }
       ],
       [
@@ -293936,7 +293936,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Back pain that worsens at night warrants prompt evaluation for a serious cause. A gradually progressive course with night pain raises particular concern for a spinal tumor.**\n\n**A. כאב שמחמיר בתנועה.** Pain provoked by bending or changing position usually suggests a mechanical cause. Abrupt severe pain even when rolling over in bed can suggest a compression fracture.\n**B. גיל ‏< 70.** Age above 70 is the warning sign, not below it. Above 50 even a milder trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis.\n**C. כאב שמחמיר בלילה.** Pain persisting at rest or worsening at night raises concern for spinal infection or malignancy. Ordinary mechanical pain often eases with rest.\n**D. כאב שנמשך יותר משבועיים.** Many acute episodes resolve within six weeks. Persistence beyond six weeks is the duration warning, so two weeks alone does not qualify.\n\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4.",
+    "explanation": "**Back pain that worsens at night warrants prompt evaluation for a serious cause. A gradually progressive course with night pain raises particular concern for a spinal tumor.**\n\n**A. כאב שמחמיר בתנועה.** Pain provoked by bending or changing position usually suggests a mechanical cause. Abrupt severe pain even when rolling over in bed can suggest a compression fracture.\n**B. גיל ‏< 70.** The exam uses age over 70 as a red flag in itself. After age 50 even minor trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis.\n**C. כאב שמחמיר בלילה.** Pain persisting at rest or worsening at night raises concern for spinal infection or malignancy. Ordinary mechanical pain often eases with rest.\n**D. כאב שנמשך יותר משבועיים.** Many acute episodes resolve within six weeks. Persistence beyond six weeks is the duration warning, so two weeks alone does not qualify.\n\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nCurrent practice: Harrison (2025) lists age over 50 as a warning for a tumor, fracture or aortic aneurysm. The choice “under 70” includes younger adults who meet neither age threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4.",
     "optionRationales": [
       [
         {
@@ -293949,7 +293949,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גיל ‏< 70.** Age above 70 is the warning sign, not below it. Above 50 even a milder trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis."
+          "body": ". גיל ‏< 70.** The exam uses age over 70 as a red flag in itself. After age 50 even minor trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis."
         }
       ],
       [
@@ -293992,7 +293992,7 @@
         ]
       },
       {
-        "text": "\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4."
+        "text": "\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nCurrent practice: Harrison (2025) lists age over 50 as a warning for a tumor, fracture or aortic aneurysm. The choice “under 70” includes younger adults who meet neither age threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4."
       }
     ]
   },

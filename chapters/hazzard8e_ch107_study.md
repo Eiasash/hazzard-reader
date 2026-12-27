@@ -4,7 +4,7 @@
 
 **Zoster (shingles) is his own old chickenpox virus that wakes up.** He gets a tablet within 72 hours of the rash, and after that too when the eye is involved or new blisters come. A very weak immune system gets the drug into the vein.
 
-**HIV is today a disease with which people grow old.** Think of it, test everybody at least once, and treat at any number of CD4 cells.
+**People with HIV now live into old age.** Ask when he was last tested. Test at any age if unexplained illness suggests HIV, and start treatment at any CD4 count.
 
 **The papers ask about zoster:** who gets it, when and how it is treated, whose pain stays, and who is vaccinated.
 
@@ -127,7 +127,7 @@ A severe rash and zoster of the eye also make it more likely.
 | --- | --- |
 | **From which age** | From 50. In Israel the basket pays from 65 when he has no background disease. |
 | **How many doses** | 2, with 2 to 6 months between them. The second is late? Just give it, never start again. |
-| **How well it protects** | 97% at 50 to 69, **91% from 70,** 90% in the frail |
+| **How well it protects** | 97% at ages 50 to 69.<br>**91% from age 70** in the two trials combined.<br>90% in frail adults. |
 | **Who must not get it** | Only who had a severe allergic reaction to it or to a part of it |
 | **He has a cold** | Give it. From 38 °C wait. |
 | **He had the old live vaccine, or zoster** | He gets it too. After zoster wait until every blister has a crust. |
@@ -135,7 +135,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 > Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
-**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, tiredness or fever. Old and frail people feel it less. The next dose need not be the same.
+**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, tiredness or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second.
 
 **It lasts:** in the years 6 to 11 after it the vaccine still prevented 80% of zoster in people vaccinated from 50, and 73% in those vaccinated from 70. The label warns of Guillain-Barré syndrome in the 42 days after vaccination; this is not a contraindication<span class="study-source-link"> (Shingrix label, 2026)</span>.
 

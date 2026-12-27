@@ -58,7 +58,7 @@ An angiography comes only when somebody plans to open the artery.
 
 In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven.
 
-**Cilostazol** can lengthen the walk by up to 50%. Give it when walking and the last cigarette were not enough. It also slows the platelets, so do not add it to aspirin with rivaroxaban.
+**Cilostazol** can lengthen the walk by up to 50%. Consider it if claudication still limits him after exercise and smoking cessation. It also slows the platelets, so do not add it to aspirin with rivaroxaban.
 
 > Current practice (not the book): Exam: use cilostazol with caution in heart failure. Now: do not give it in heart failure of any severity. <span class="study-source-link">— EMA, 2013; ACC/AHA, 2024</span>
 
@@ -111,12 +111,12 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 | --- | --- | --- |
 | **Below 50%** | Drugs | Drugs |
 | **50% to 69%** | Weigh it, and only in a very good center | Drugs |
-| **70% or more** | **Operate,** within 14 days of the symptoms | **Exam:** operate above 70% to 80%. **Now:** strong drugs, perhaps with a stent |
+| **70% or more** | After a TIA or a nondisabling stroke, aim for endarterectomy within 14 days.<br>Defer it after a disabling stroke or a large infarct. | **Exam:** operate above 70% to 80%. **Now:** strong drugs, perhaps with a stent |
 | **Only if this center's own risk of stroke or death in 30 days is** | below 6% | below 3% |
 
 **Why within 14 days:** in studies 11% to 25% had a stroke within 14 days after a transient ischemic attack from a carotid stenosis.
 
-**With or without symptoms** he should have about 5 years to live, because the gain comes slowly. If he has not, he gets drugs only, also after a stroke.
+**Life expectancy:** Hazzard looks for about 5 years of expected survival when weighing a carotid procedure, because the benefit takes time.
 
 **The drugs, for every patient:** an antiplatelet drug and a statin also with a normal cholesterol, a systolic pressure below 120 by the book, a good glucose, and no smoking. The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg for non-diabetic patients aged ≥65.
 
@@ -135,7 +135,9 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 > Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now, after symptoms: already from age 70, and within 14 days of them at any age. After neck radiation each patient is decided alone. <span class="study-source-link">— ESVS, 2023</span>
 
-**Do not look for it** in a healthy person, also not because of a bruit, an aneurysm or an irradiated neck. **Do look** after an attack on one side, and before a coronary bypass.
+**After a focal attack, image the carotids.** Hazzard advises against screening an asymptomatic person solely for a bruit, aneurysm or previous neck radiation.
+
+**Before coronary bypass:** consider carotid duplex if he is over 70, had a TIA or stroke, has a carotid bruit or has left main coronary disease<span class="study-source-link"> (ESVS, 2023)</span>.
 
 **Which test:** ultrasound first, then CT or MR angiography. A catheter angiography itself can cause a stroke. It is only for results that contradict each other.
 
@@ -217,7 +219,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | First treatment of claudication | Stop smoking.<br>Walk past the pain for as long as is safe: supervised, 30 minutes, three times a week.<br>Angioplasty of a short lesion only if conservative care fails. | <span class="study-source-link"><a href="?chapter=78#p1211">p. 1211</a></span> · <span class="exam-chip">2024, 2021</span> |
 | Statin after 75 | With established peripheral arterial disease (PAD), treat at any age.<br>For primary prevention it is uncertain. | <span class="study-source-link"><a href="?chapter=74#p1141">Ch. 74, p. 1141</a></span> · <span class="exam-chip">2022</span> |
 | Carotid stenosis without symptoms | Endarterectomy at over 70% to 80% stenosis, with more than 5 years to live.<br>Now adding stenting to intensive drugs lowers stroke risk. Added endarterectomy showed no clear benefit. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a></span> · <span class="exam-chip">2021</span> |
-| Carotid stenosis with symptoms | A procedure is considered only from 50% stenosis. Operate within 14 days of symptoms.<br>Below 50%, treat medically. A frail patient gains less from surgery. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a>, ESVS, 2023</span> · <span class="exam-chip">2023</span> |
+| Carotid stenosis with symptoms | Below 50%, treat medically.<br>At 50% to 69%, weigh the small benefit. A frail patient gains less from surgery.<br>At 70% to 99%, aim for endarterectomy within 14 days after a TIA or nondisabling stroke.<br>Defer it after a disabling stroke or a large infarct. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a>, ESVS, 2023</span> · <span class="exam-chip">2023</span> |
 | Chronic venous disease | Hemosiderin staining of the lower legs: order venous duplex. Superficial reflux counts from 0.5 seconds.<br>Stockings: 20 to 30 mmHg for varicose veins, 30 to 40 for ulcers. Check the arteries first. | <span class="study-source-link"><a href="?chapter=78#p1217">p. 1217</a>, Harrison 22e, p. 2181</span> · <span class="exam-chip">2026</span> |
 | Statin in diabetes, age 40 to 75 | No cardiovascular disease: at least a moderate-intensity statin, LDL below 100 mg/dL.<br>With another risk factor or 10-year risk of 10% or more: high intensity, below 70. | <span class="study-source-link">ADA Standards of Care, Section 10, 2027</span> · <span class="exam-chip">2022</span> |
 | Ankle-brachial index (ABI) | 0.90 or less is abnormal. 1.00 to 1.40 is normal.<br>Over 1.40 the arteries do not compress: use the toe-brachial index, abnormal at 0.70 or less. | <span class="study-source-link"><a href="?chapter=78#p1210">p. 1210</a>, 2024 American PAD guideline</span> |

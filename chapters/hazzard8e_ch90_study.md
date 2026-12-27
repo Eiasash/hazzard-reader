@@ -20,15 +20,15 @@
 | --- | --- | --- |
 | **From when** | At 55 to 69, decided together | From 50. From 45 with African origin or a relative who got it before 60, from 40 with BRCA2. |
 | **How often** | Every 2 years or more | Every 2 years if the PSA is above 1 at age 40 or above 2 at age 60. If not, up to 8 years. |
-| **Until when** | Above 70 not with less than 10 to 15 years to live, one body says not at all. Above 75 only in a very healthy man. | With at least 15 years to live |
+| **Until when** | Above 70, the USPSTF advises against routine screening.<br>The AUA advises against it if life expectancy is under 10 to 15 years.<br>Above 75, the NCCN would test only a very healthy man. | With at least 15 years to live |
 
 "Today" is the European guideline. The American one (2023) tests every 2 to 4 years at 50 to 69, and from 40 to 45 with a high risk. **In Israel** PSA is no routine check: he decides it with his doctor.
 
 **He has a complaint? Then age does not count.** Bone pain, high calcium, swollen nodes in the pelvis or a hard prostate: take a PSA, because hormones help him much.
 
-**What the tests promise:** in Europe 742 men had to be invited to save one from dying of this cancer in 13 years **(exam),** and 456 in 23 years. In America nobody was saved after 16.9 years. The men do not live longer altogether.
+**What the tests promise:** in Europe 742 men had to be invited to save one from dying of this cancer in 13 years **(exam),** and 456 in 23 years. The US trial found no clear reduction in prostate cancer deaths after 16.9 years. The men do not live longer altogether.
 
-**No pill prevents it.** Vitamin E even brings more cancers. Finasteride and dutasteride bring fewer cancers. They may raise the risk of more serious ones, so they are not approved for prevention.
+**No drug is approved for prevention.** Vitamin E even brings more cancers. Finasteride and dutasteride bring fewer cancers. They may raise the risk of more serious ones, so they are not approved for prevention.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1412</a>, <a href="?chapter=90#book-table-90-1">Table 90-1</a>; EAU, 2026; AUA, 2023; ERSPC (N Engl J Med 2025); PLCO (Pinsky 2019); Harrison 22e, p. 695; Ministry of Health, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b6010174acb8db2434926ba0">Asked 1x · 2020</a></p>
