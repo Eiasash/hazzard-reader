@@ -2,198 +2,210 @@
 
 # Respiratory System and Selected Pulmonary Disorders
 
-Normal respiratory aging reflects structural, cellular, immune, and mechanical changes across the lung parenchyma, airways, respiratory muscles, and chest wall. Even healthy lungs lose airflow, elastic recoil, and gas transfer over time, while lung disease and toxic exposures accelerate decline; understanding these shifts separates expected aging from fibrotic lung disease, severe viral pneumonitis, and preventable functional loss.
+**With age the lung keeps more air and blows out less.** Residual volume (RV) and functional residual capacity (FRC) rise. The air blown out in the first second (FEV1), the forced vital capacity (FVC), their ratio and the gas transfer (DLCO) fall. The total capacity (TLC) stays.
 
-## Lung development and the aging trajectory
+**Breathlessness is not aging:** look for its cause. The lung disease of old age that the exam asks here is **idiopathic pulmonary fibrosis (IPF)**. Nintedanib and pirfenidone slow it. Long treatment with prednisone does harm.
 
-Normal breathing requires the heart and lungs to work together. Four structures drive respiratory function:
+## What age changes in the lung
 
-- Lung parenchyma
-- Airways
-- Respiratory muscles
-- Thoracic skeleton
+**Up, down or the same**
 
-Lung growth continues after birth into young adulthood. Peak capacity usually sits well above resting breathing needs. Pulmonary function declines gradually from the fourth decade of life. This decline affects oxygenation, ventilation, and infection defense.
+| The measure | With age | Why |
+|---|---|---|
+| **RV**, the air left after a full breath out | **Rises** | The lung recoils less, small airways close early, and air is trapped. |
+| **FRC**, the air left after a quiet breath out | **Rises** | The lung pulls inward less and rests at a larger volume. |
+| **TLC**, all the air after a full breath in | **Stays** | Less recoil makes it larger, a smaller and stiffer chest makes it smaller. |
+| **FEV1** | **Falls** | The bronchi are thicker and tighter, the diaphragm is weaker. |
+| **FVC** | **Falls**, but less | The diaphragm is weaker, and more air stays behind. |
+| **FEV1/FVC** | **Falls** | FEV1 falls faster than FVC. |
+| **DLCO** | **Falls** | Capillaries are lost. Most air is at the top, most blood at the base. |
+| **Oxygen in the blood** | **Falls** | From 100 mmHg at 18 to 24 years to 89 mmHg from 65. Carbon dioxide stays normal. |
 
-Normal age-related decline often never causes symptomatic lung disease. When injuries add up, the lung ages faster, and dyspnea, lower exercise capacity and death can follow. Adults either start from a **reduced peak** in early life or face accelerated decline from cumulative injury. Much chronic obstructive pulmonary disease (COPD) arises in adults who never reached optimal early-life lung function.
+**How fast:** FEV1 falls by 25 to 30 mL a year from age 35 to 40, and by up to 60 mL a year after 70<span class="study-source-link"> (Sharma, 2006)</span>.
 
-Evaluating an older adult's lungs requires weighing childhood development, cumulative injury, and drivers of faster decline. New dyspnea warrants checking the airways, parenchyma, respiratory muscles, chest wall, and heart. Immune aging fuels inflammation while blunting antigen responses, making four preventive measures essential:
+**In the tissue and the defense**
 
-- Avoiding tobacco and air pollution
-- Maintaining an ideal body weight
-- Keeping vaccinations current
-- Providing supplemental oxygen when hypoxic
+| What | With age |
+|---|---|
+| **Elastin** | Falls, and stiff collagen takes its place. So the lung recoils less. |
+| **Memory T cells** | Rise, from the infections of a lifetime. |
+| **Naive T cells** | Fall. A new germ meets a weak answer, and the innate defense answers with too much inflammation. |
+| **Cilia** | Move less, so mucus and germs stay longer. |
+
+**Exam:** less elastin was right. Fewer memory T cells, faster cilia and a higher DLCO were wrong (2026).
+
+**Exam:** "the total capacity falls" was wrong, and the falling ratio was right (2024). The chapter on COPD lets the total capacity fall, this chapter keeps it.
+
+**Many people never feel it.** Whoever starts from a low peak in youth reaches the limit of symptoms earlier, and much COPD begins that way. Smoke, dirty air and repeated injuries make the slope steeper.
 
 Figure 80-1 (p. 1230): normal lung aging compared with a reduced peak and an accelerated decline, and when each crosses the threshold for symptoms.
 
 ![Figure 80-1: Lung function over time with the threshold for symptoms (p. 1230)](hazzard8e_ch80_figure-80-1_p1230.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237</a>; Harrison 22e, p. 2253</p>
-
-## Cellular aging: senescence, immune defense, cilia and extracellular matrix
-
-### Cellular senescence and secretory damage
-
-Continual environmental stress and aging drive lung cells into **senescence**, ending their ability to divide and differentiate. Senescent cells stop proliferating and show decreased apoptosis, not increased apoptosis. They also develop a senescence-associated secretory phenotype (SASP) that releases chemokines, interleukin-6 (IL-6), and interleukin-8. While senescence prevents damaged cells from dividing, persistent SASP limits repair and drives chronic inflammation and fibrosis.
-
-Normal oxygen metabolism generates reactive molecules that expand the senescent pool. Environmental toxins and inflammation amplify this oxidative burden. Five main insults trigger pulmonary senescence:
-
-- Oxidative stress
-- Telomere shortening
-- Deoxyribonucleic acid (DNA) damage
-- Inflammation
-- Mitochondrial stress
-
-Telomeres are protective DNA caps that shorten with each cell division. Further replication eventually triggers **senescence**. This threshold arrives earlier in inherited short-telomere syndromes or high-turnover states.
-
-### Immune senescence, cilia and extracellular matrix
-
-Adaptive immunity shifts with age toward **immune senescence**. Repeated exposures expand memory T cells while depleting naive T cells. Faced with a new infection, weaker adaptive clearance triggers an exaggerated innate response. This imbalance causes excess inflammation, oxidative stress, and poorer antigen clearance.
-
-Two structural defenses also decline in parallel. Exam questions often reverse the direction of these two changes:
-
-- **Mucociliary clearance falls:** Airway cilia sweep away mucus, debris, and pathogens. With aging, cilia move less and mucus clearance declines.
-- **Elastic recoil falls:** Aging extracellular matrix loses elastin and gains rigid collagen. Lung tissue becomes stiff and less able to recoil.
-
-Together, these cellular shifts reduce stress resilience and drive abnormal, proinflammatory tissue repair. The aging lung therefore becomes more susceptible to infection.
-
-**Pathway — cellular senescence and immune aging in the lung (p. 1230)**
-
-```flow
-Oxidative stress, telomere shortening, DNA damage, inflammation, and mitochondrial stress (p. 1230) -> Arrested proliferation with decreased apoptosis and persistent SASP (p. 1230) -> Memory T cells rise, naive T cells fall, ciliary movement slows, elastin shifts to rigid collagen (p. 1230) -> Chronic inflammation, abnormal fibrotic repair, and heightened infection susceptibility (p. 1230)
-```
-
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=3#p50">Chapter 3, p. 50, 56–57</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b51ad3fe1826ffb8741047b1">Asked 1x · 2026</a></p>
-
-## Pulmonary function tests, airflow, lung volumes and gas transfer
-
-### Measuring lung mechanics, static volumes and gas transfer
-
-Pulmonary function testing (PFT) centers on three core studies: spirometry, static lung volumes, and diffusing capacity. During spirometry, the patient inhales maximally and exhales as hard and completely as possible into a closed circuit. Total exhaled volume is the **forced vital capacity (FVC)**. Volume exhaled in the first second is the forced expiratory volume in 1 second (FEV1).
-
-A reduced **FEV1/FVC ratio** shows airflow obstruction, because narrowed airways empty slowly. Air trapping can raise residual volume and lower FVC enough to make this ratio look normal despite obstruction. Compare the results with values predicted for age, sex and height. Spirometry cannot measure trapped air after full exhalation. It therefore cannot determine total lung capacity (TLC) or residual volume (RV). Thus, a low FVC alone cannot confirm restriction.
-
-Static volumes require inert gas dilution or body plethysmography, which relates pressure and volume changes. **Functional residual capacity (FRC)** is the resting volume after quiet exhalation. At FRC, inward lung recoil balances outward chest-wall pull. Diffusing capacity of the lung for carbon monoxide (DLCO) uses trace carbon monoxide to estimate alveolar–capillary oxygen uptake. Moderate obesity weakens outward chest wall recoil, lowering FRC while TLC usually stays normal.
-
-In a patient with airflow obstruction, a large rise in FEV1 after bronchodilation with normal TLC and preserved DLCO favors asthma over severe emphysema.
-
-### Airflow and spirometry with aging
-
-Accumulated airway damage thickens the bronchi, smooth-muscle tone rises, and diaphragmatic weakness with age limits inspiration. **FEV1** falls by an estimated 25 to 30 mL/year starting at ages 35–40. The decline can double to 60 mL/year after age 70. Because FVC falls less than FEV1, the FEV1/FVC ratio declines with normal aging.
-
-To separate aging from disease, the American Thoracic Society and European Respiratory Society (ATS/ERS) judge FEV1/FVC against an age-specific lower limit of normal (LLN), the fifth percentile of healthy never-smokers matched for age, height, sex, and ethnicity. The fixed 0.70 ratio often misidentifies COPD in older adults (<a href="?chapter=81#p1242">Chapter 81, p. 1242</a>).
-
-### Static lung volumes: trapped air and constant total lung capacity
-
-Normal aging shifts static volumes in opposite directions. Air trapped behind rises while exhaled volume falls:
-
-**Normal aging changes in lung volumes and mechanisms**
-
-| Volume or measure | Normal aging direction | Primary mechanism |
-| --- | --- | --- |
-| **Residual volume (RV)** | Rises | Loss of elastic recoil causes early small-airway closure and air trapping |
-| **Functional residual capacity (FRC)** | Rises | Weaker inward elastic recoil shifts resting end-expiratory volume upward |
-| **Total lung capacity (TLC)** | Relatively constant | Stiffer chest wall (vertebral height loss, calcified rib joints) offsets lower recoil |
-
-**Pathway — mechanical and gas-transfer shifts in normal lung aging (p. 1231)**
-
-```flow
-Bronchial thickening, diaphragmatic weakness, and loss of elastic recoil (p. 1231) -> FEV1 falls more than FVC, lowering FEV1/FVC while air trapping increases RV (p. 1231) -> Weaker inward recoil offsets smaller, stiffer chest wall so TLC stays relatively constant (p. 1231) -> Capillary destruction and ventilation–perfusion (V/Q) mismatch lower DLCO (p. 1231)
-```
-
-### Diffusing capacity and arterial gases
-
-**DLCO** declines with age because capillary destruction shrinks the microvascular bed and reduces alveolar surface area. Lost elasticity also lets gravity stretch the apices more. Blood flow stays greatest at the bases, which creates ventilation–perfusion mismatch.
-
-Consequently, mean arterial oxygen tension (PaO2) falls from **100 mm Hg** (13.3 kPa) at ages 18–24. It drops to 89 mm Hg (11.9 kPa) at age 65 or older. Arterial carbon dioxide tension (PaCO2) remains normal. Low TLC with low DLCO and progressive exertional dyspnea indicates parenchymal disease beyond normal aging. Pulmonary fibrosis lowers FRC and can markedly reduce DLCO by destroying pulmonary capillaries. If TLC is low despite adequate respiratory muscle pressures, measure DLCO to look for impaired gas transfer.
-
-<p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard p. 1230–1231</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="?chapter=27#p375">Chapter 27, p. 375</a>; Sharma &amp; Goodwin, Clin Interv Aging 2006</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1231</a>; <a href="?chapter=81#p1237">Ch. 81, pp. 1237–1238</a>; Harrison 22e, p. 2253; Sharma &amp; Goodwin, Clin Interv Aging, 2006.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b51ad3fe1826ffb8741047b1,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
-## Idiopathic pulmonary fibrosis
+## Short of breath: which test, and what it says
 
-### Presentation, physiology and computed tomography
+**Do not blame the age.** Think of the airways, the lung tissue, the vessels, the muscles, the chest wall, the heart and the blood.
 
-Unlike airway disorders such as COPD and asthma, interstitial lung disease (ILD) damages the lung parenchyma itself. **Idiopathic pulmonary fibrosis (IPF)** causes slow, progressive replacement of lung tissue by fibrous scar of unknown cause. It is the most common ILD, with an estimated prevalence of 50 to 200 per 100,000 people. Prevalence rises with age and IPF is more common after age 60, reflecting the aging lung's susceptibility to aberrant fibrosis.
+**Sudden, or in attacks:** think first of pulmonary embolism, the heart and bronchospasm. Spirometry waits.
 
-IPF presents with insidious, progressive exertional dyspnea, often causing substantial diagnostic delay. Patients can also have cough, fine bibasilar crackles and, in advanced disease, hypoxemia with possible cyanosis or fingernail clubbing. Before diagnosing IPF, exclude drug toxicity, occupational exposures, and inhaled antigens. Basal reticular changes with room-air saturation around 90% and a normal echocardiogram point to IPF rather than heart failure.
+**Slow, for more than a month:** a blood count for anemia, a look at the heart, and then:
 
-Pulmonary function tests usually show a restrictive pattern with reduced TLC and DLCO. Both FEV1 and FVC fall together without lowering the FEV1/FVC ratio. High-resolution chest computed tomography (CT) is the initial imaging test for suspected interstitial lung disease because a plain film rarely identifies the subtype<span class="study-source-link"> (Harrison 22e, p. 2262)</span>. Diagnosis also requires pulmonologist referral and multidisciplinary ILD team review.
+1. **Spirometry.** A low FEV1/FVC means obstruction, because narrow airways empty slowly. Compare it with the values for his age, sex and height. The fixed limit of 0.70 can label healthy old people as ill: <a href="?chapter=81s&amp;focus=full">the limits for COPD</a>.
+2. **A ratio between 0.6 and 0.8 after the bronchodilator:** repeat it on another day before you call it COPD<span class="study-source-link"> (GOLD, 2027)</span>.
+3. **A low FVC alone does not prove restriction.** Trapped air lowers it too, and can even make the ratio look normal. Measure the total capacity in the body box (plethysmography), because spirometry cannot see the air that stays behind.
+4. **DLCO** when he is more breathless than his spirometry explains, or when the total capacity is low although his muscles are strong.
+5. **High-resolution CT** when crackles, a low total capacity or a low DLCO point to the lung tissue. A plain film rarely names the disease.
 
-**Chest CT patterns in idiopathic pulmonary fibrosis evaluation**
+**Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden: salbutamol 4 to 6 hours, ipratropium 12, formoterol or salmeterol 24, tiotropium 36 to 48. Inhaled steroids go on. **Weigh the risk first** in the first 4 weeks after an operation on brain, chest or abdomen, in the first week after an infarction or an eye operation, and with a pneumothorax or an unstable heart<span class="study-source-link"> (ATS and ERS, 2019)</span>.
 
-| Chest CT feature | Clinical interpretation |
-| --- | --- |
-| Subpleural, basal-predominant reticular changes, honeycombing, traction bronchiectasis, architectural distortion | Classic **usual interstitial pneumonia (UIP)** pattern supporting IPF (worse in the lower zones than in the middle ones) |
-| Extensive ground-glass opacity, mosaic attenuation, micronodules, upper-lung predominance, or hilar/mediastinal adenopathy | Points away from IPF (for example, toward sarcoidosis or hypersensitivity pneumonitis) |
+**What the pattern says**
 
-Patchy consolidation near the pleura that moves between scans, often with surrounding ground-glass change, suggests cryptogenic organizing pneumonia<span class="study-source-link"> (Harrison 22e, p. 2263)</span>. Corticosteroids such as prednisone can help in symptomatic organizing pneumonia when no drug, infection or underlying disease explains it<span class="study-source-link"> (Harrison 22e, pp. 2264–2265)</span>.
+| What you find | Think of |
+|---|---|
+| Low ratio, a large rise of FEV1 after the bronchodilator, normal TLC and DLCO | **Asthma** |
+| Low ratio, high RV, FRC and TLC, low DLCO | **Severe emphysema** |
+| Low TLC, FRC and DLCO, normal ratio | **Fibrosis** |
+| Low TLC, normal DLCO, lost height or a round back | **A small, stiff chest** |
+| FVC falls by 10% or more when he lies down | **A weak diaphragm** |
+| Low DLCO, normal volumes and ratio | **Anemia or the vessels:** pulmonary hypertension, emboli |
+| Low FVC, normal TLC, high RV | **Trapped air** |
+| Low FRC, normal TLC | **Obesity** |
+| Emphysema, and the ratio turns normal while DLCO falls | **Fibrosis has joined it:** CT |
 
-In a smoker, centrilobular nodules, thickened bronchial walls and patchy ground-glass change suggest smoking-related interstitial disease. Start with smoking cessation<span class="study-source-link"> (Harrison 22e, p. 2264)</span>.
+<p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard pp. 1230–1231</a>; <a href="?chapter=81#p1242">Ch. 81, p. 1242</a>; Harrison 22e, pp. 2205–2207, 2262; GOLD, 2027; ATS and ERS spirometry standard, 2019; ATS and ERS statement on fibrosis with emphysema, 2022.</p>
 
-### Antifibrotic therapy, adverse effects and disease course
+## Idiopathic pulmonary fibrosis: when to think of it
 
-IPF is primarily fibrotic rather than inflammatory, so treatment centers on the antifibrotics **nintedanib** and pirfenidone. Chronic corticosteroids and immunosuppressants increase morbidity and mortality, and preventive antibiotics do not treat fibrosis. Antifibrotics slow pulmonary function decline without reversing scar and may not bring immediate relief of dyspnea. Meta-analyses suggest they may also improve survival, and nintedanib reduced acute exacerbations in one of two trials.
+**Exam:** a healthy man of 70 who never smoked is slowly more breathless. Saturation is 90%, both lungs have fine crackles, the echocardiogram is normal, and he denies asbestos, silica, hay and birds. This is **IPF**, and **nintedanib** slows it (2021).
 
-Antifibrotics carry **significant gastrointestinal adverse effects**, particularly nausea and diarrhea. Discontinuation from intolerance is common, so starting and continuing therapy requires individualized discussion.
+IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most common interstitial lung disease, and more common after 60. About 50 to 200 in 100,000 people have it. The diagnosis often comes late.
 
-With nintedanib, treat diarrhea at the first signs with fluids and loperamide, follow weight, and lower the dose if it persists<span class="study-source-link"> (nintedanib label, 2025)</span>.
-
-Pirfenidone can cause a photosensitivity rash: advise daily sunscreen and protective clothing<span class="study-source-link"> (pirfenidone label, 2026)</span>. After 14 or more missed days, restart pirfenidone with the full 2-week titration<span class="study-source-link"> (pirfenidone label, 2026)</span>.
-
-Even with treatment, IPF progresses steadily, with an estimated 50% survival at 3 to 5 years (Hazzard: median survival of only a few years). Known or unknown triggers, including infections and clots, can cause life-threatening **acute exacerbations** of inflammation and scarring. Consider referring suitable patients for lung transplant evaluation, and provide supplemental oxygen when hypoxic; for severe chronic hypoxemia at rest, prescribe it for at least 15 hours a day<span class="study-source-link"> (American Thoracic Society, 2020)</span>.
-
-In pulmonary fibrosis, suspect an acute exacerbation when breathlessness and hypoxemia develop in under 30 days without another explanation such as pneumonia or left heart failure<span class="study-source-link"> (Harrison 22e, p. 2265)</span>.
-
-**Algorithm — idiopathic pulmonary fibrosis evaluation and management (p. 1231)**
-
-```flow
-Progressive exertional dyspnea, cough, and bibasilar crackles past age 60: obtain PFT (reduced TLC and DLCO) and chest CT (UIP reticulation, honeycombing, traction bronchiectasis) (p. 1231) -> Pulmonologist confirms IPF; candidate for individualized antifibrotic therapy (p. 1231)?
-yes: Start nintedanib or pirfenidone (avoid chronic steroids) to slow decline, monitor nausea and diarrhea, consider lung transplant evaluation (p. 1231)
-no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and evaluate suitable patients for lung transplant (p. 1231)
-```
-
-In IPF, antacids and antireflux surgery are for reflux symptoms, not for the lungs<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>.
-
-In fibrotic ILD other than IPF that progresses despite standard treatment, nintedanib is suggested<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Progression means at least two of three in the past year: worse symptoms, worse imaging, or worse lung function<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Worse lung function is an absolute fall within 1 year of at least 5% predicted in FVC or 10% predicted in DLCO<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>.
-
-For interstitial lung disease due to systemic sclerosis, mycophenolate offers similar benefit to cyclophosphamide with better tolerability<span class="study-source-link"> (Harrison 22e, p. 2265)</span>.
-
-Nerandomilast, a newer antifibrotic, also slows the loss of FVC in IPF<span class="study-source-link"> (Richeldi et al., 2025)</span>.
+- **He tells you:** slowly more breathless on effort, a dry cough.
+- **You hear** fine crackles at both bases. In advanced disease the oxygen is low, and he may have cyanosis or clubbing.
+- **Lung function:** TLC and DLCO are low. FEV1 and FVC fall together, so the ratio does not fall.
+- **CT decides:** fine lines and **honeycombing** under the pleura, worst at the bases, with bronchi pulled wide (traction bronchiectasis). The name of this pattern is usual interstitial pneumonia (UIP).
 
 Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with subpleural honeycombing, traction bronchiectasis and worse disease in the lower lungs.
 
 ![Figure 80-2: Idiopathic pulmonary fibrosis on CT scan (p. 1232)](hazzard8e_ch80_figure-80-2_p1232.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1231–1232</a>; Harrison 22e, pp. 2262–2263</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-86b262840f3c7de29023078e,mcq-91b98ca785a73e91ef64d8b4">Asked 3x · 2026, 2025, 2021</a></p>
+**Before you call it idiopathic**
 
-## COVID-19 in the aging lung
+| What you find | Think of |
+|---|---|
+| A three-density pattern on CT, with trapped air. Birds, feather bedding or hay, at home too. | **Hypersensitivity pneumonitis.** Take the source away. In severe or scarring disease prednisone may help. |
+| A wide esophagus. Raynaud, joints, skin, dry eyes and mouth. | **Connective tissue disease** |
+| Pleural plaques | **Asbestos** |
+| Amiodarone, nitrofurantoin, methotrexate, chemotherapy or radiation in his history | **A drug or radiation** |
+| Large hilar nodes, nodules in the middle and upper lung | **Sarcoidosis** |
+| Patches near the pleura that move from scan to scan | **Organizing pneumonia.** Prednisone helps when no drug, infection or other disease explains it. |
+| A smoker with thick bronchial walls and small nodules | **Smoking-related disease.** Stop smoking first. |
 
-The chapter uses coronavirus disease 2019 (COVID-19) to illustrate immune senescence in action. Typical symptoms include fever, cough, fatigue, and anosmia, with dyspnea in some patients. Chest imaging shows bilateral infiltrates from diffuse alveolar damage. This injury can progress to **acute respiratory distress syndrome (ARDS)** requiring mechanical ventilation.
+**Against IPF** speak much ground glass, many small nodules, and disease that is worst in the upper lungs.
 
-Respiratory failure develops within a **highly proinflammatory state**, to which older adults are particularly prone. This state activates disseminated intravascular coagulation (DIC) and multiorgan failure. Fewer T and B cells and impaired antigen-specific responses weaken adaptive viral clearance. An excessive innate response then drives cytokine release, IL-6 overproduction, and overwhelming lung injury.
+**Refer him to a lung specialist.** The team there settles the diagnosis together.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231–1232</a></p>
+**Found by chance on CT:** changes in at least 5% of a lung zone on both sides, also when he lies on his belly, are an **interstitial lung abnormality**. Measure FVC, TLC and DLCO even when he feels well<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 
-## Protecting the aging lung
+**It is a disease** when he coughs or is breathless from it, when one of the three is below normal, when it grows, when scars fill 5% of the lungs or more, or when the CT shows the pattern of IPF, however small. Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
-Although healthy lung function declines with age, targeted measures slow accelerated loss and preserve reserve:
+**In the family:** when two relatives have scarred lungs, offer a CT to their parents, brothers, sisters and children from age 50<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 
-**Preventive measures to protect the aging lung**
+<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard pp. 1231–1232</a>; Harrison 22e, pp. 2260–2265; American Thoracic Society, 2025; ATS, ERS, JRS and ALAT guideline, 2022.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-91b98ca785a73e91ef64d8b4">Asked 1x · 2021</a></p>
 
-| Preventive measure | Clinical rationale |
-| --- | --- |
-| **Avoid tobacco and air pollution** | Prevents direct airway injury and inflammation; quitting slows future decline rather than restoring lost function |
-| **Vaccinate against respiratory infections** | Hazzard advises influenza, 13-valent and 23-valent pneumococcal, and COVID-19 vaccines; in Israel, also discuss one dose of respiratory syncytial virus (RSV) vaccine from age 60, or from age 18 with COPD<span class="study-source-link"> (Ministry of Health, August 2026)</span> |
-| **Maintain ideal body weight** | Limiting abdominal fat makes it easier for the diaphragm and other respiratory muscles to work |
-| **Support linked organs and oxygenation** | Treat heart failure, prevent osteoporotic vertebral fractures that restrict the thorax, and give oxygen if hypoxic |
-| **Refer for rehabilitation** | Cardiac and pulmonary rehabilitation (exercise, education, nutrition, psychosocial support) mitigates decline after acute illness |
+## IPF: what to give, and what not
 
-> Current practice (not the book): Exam: PCV13 once, then PPSV23 once, 6 to 12 months later. Now: in Israel, one dose of the 20-valent vaccine (PCV20) instead of both. <span class="study-source-link">— Ministry of Health, May 2025</span>
+**What each treatment does**
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1232–1233</a>; Ministry of Health pneumococcal vaccine guide 330, May 2025 (PCV20); Ministry of Health RSV vaccine guide 380, August 2026 (RSV ≥60, 18–59 at increased risk including COPD)</p>
+| The treatment | What it does |
+|---|---|
+| **Nintedanib or pirfenidone** | **Slows** the loss of lung function. It does not mend the scar or ease the breathlessness now. It may lengthen life. |
+| **Prednisone, azathioprine and the like for months** | **Harm:** more illness and more deaths. |
+| **Antibiotics as prevention** | No gain. |
+| **Oxygen** | When the saturation is 88% or less. He can then do more. It is not proved to lengthen life in IPF. |
+| **Palliative care** | **Early, at any stage:** symptoms, support and information. |
+| **Lung transplantation** | Refer suitable patients to be judged. Age alone does not rule it out, but serious other diseases and frailty do. |
+| **Acid blockers, reflux surgery** | For reflux only, not for the lung. |
+
+**Exam:** palliative care joins early (2022). Prednisone with azathioprine and N-acetylcysteine brought more deaths and more hospital stays.
+
+**Exam:** diarrhea and nausea are side effects of these drugs, and not rarely a reason to stop them (2025). The drugs slow the disease, they do not halt it.
+
+**Nintedanib,** 150 mg twice a day:
+
+- **The first exacerbation** came later with it in one of two trials.
+- **Diarrhea** in 62% of patients, against 18% with placebo. Give fluids and loperamide at the first sign and watch the weight. If it goes on, 100 mg twice a day. Stop when he does not bear that either, or when severe diarrhea goes on.
+- **Bleeding:** watch him closely when he also takes a full anticoagulant, such as apixaban.
+- **Liver:** test it before the start, regularly in the first 3 months, and later from time to time. Stop the drug when ALT is above 3 times the upper limit with jaundice or other signs of liver injury, or above 5 times without them. Between 3 and 5 times without signs, pause it or give 100 mg twice a day.
+
+**Pirfenidone,** 801 mg three times a day, reached over 2 weeks:
+
+- **Rash in the sun:** sunscreen every day and clothes that cover the skin.
+- **14 days or more without it:** begin again with the 2 weeks of rising doses. After a shorter gap he goes on with his dose.
+- **Ciprofloxacin 750 mg twice a day** raises its level: 534 mg three times a day.
+- **Liver:** test it before the start, monthly for 6 months, then every 3 months. Stop the drug for good when ALT is above 5 times the upper limit, or above 3 times with symptoms or a high bilirubin.
+
+**When comfort matters more to him** than slowing the disease, he can stop. Tell him what he gives up. He needs no other drug in its place.
+
+**Oxygen:** at least 15 hours a day when the saturation at rest is 88% or less (the book asks for 16 hours in COPD), and for walking when it falls to 88% or less. The other limits: <a href="?chapter=81s&amp;focus=full#home-oxygen">Who gets oxygen at home</a>. Who needs more than 3 L/min while he walks outside gets portable liquid oxygen<span class="study-source-link"> (American Thoracic Society, 2020)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262–2263, 2283; NICE quality standard on IPF, 2015; PANTHER-IPF, 2012; EME-TIPAC, 2020; ATS, ERS, JRS and ALAT guideline, 2022; ATS home oxygen guideline, 2020; nintedanib label, 2025; pirfenidone label, 2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-86b262840f3c7de29023078e,mcq-541d754d4b0be259fbc19247,mcq-91b98ca785a73e91ef64d8b4">Asked 4x · 2026, 2025, 2022, 2021</a></p>
+
+## How it goes on
+
+**About half of the patients are alive after 3 to 5 years,** and treatment slows the disease but does not halt it. FVC and DLCO at the diagnosis, after 6 and after 12 months show how fast it goes. The walking distance at the diagnosis does not tell the future.
+
+**When he gets worse**
+
+| What you see | Think of |
+|---|---|
+| Much more breathless within 30 days, low oxygen, no pneumonia, no heart failure | **An acute exacerbation: hospital.** Infections and clots can set it off, and it can kill. |
+| More breathless, but FVC and scars are the same | **Pulmonary hypertension.** Look at the right ventricle in the echocardiogram. |
+| Cough after meals, sour fluid when he lies down | **Reflux.** Treat it. |
+| Fever and new shadows while he takes immunosuppressants | **Infection first:** lavage of the lung before more drugs. |
+
+**In an acute exacerbation** give oxygen, and look for an infection, a clot and heart failure. Prednisone in a high dose for a short time is often given here, without proof that it helps. The harm above is that of months.
+
+**Other scarring lung diseases** that get worse despite treatment get nintedanib too. Worse means two of three within a year, with no other cause: the symptoms, the CT, the lung function. For the lung function that is a loss of 5 points of predicted FVC or 10 points of predicted DLCO<span class="study-source-link"> (ATS, ERS, JRS and ALAT, 2022)</span>.
+
+- **Rheumatoid arthritis, mostly scars:** an antifibrotic, and no prednisone for the lung. The drugs for the joints go on.
+- **Systemic sclerosis:** mycophenolate works as well as cyclophosphamide and is easier to bear. More than 10 mg of prednisone a day can bring on a renal crisis in a patient at high risk of one. When he gets worse, repeat the CT at once.
+
+**Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262, 2265; NICE guideline on IPF; Korean guideline on interstitial lung disease, 2026; British Society for Rheumatology, 2026; ATS, ERS, JRS and ALAT guideline, 2022.</p>
+
+## Protecting the old lung
+
+**What helps, and why**
+
+| What | Why and how |
+|---|---|
+| **No smoke, no dirty air** | They damage the lung and speed up the loss. Who stops smoking slows it again, the earlier the better. |
+| **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent. **Now, in Israel:** one dose of the 20-valent instead of both, from 65, or from 18 with a chronic lung disease. Who had an older vaccine gets it too, at least a year later. RSV once, possible from age 60, or from 18 with a disease such as COPD. |
+| **Less belly fat** | The diaphragm moves more easily. |
+| **A straight spine** | Broken vertebrae make the chest smaller. **Treat the osteoporosis,** also when the back does not hurt. |
+| **A treated heart** | Lung and heart work together: treat heart failure. |
+| **Rehabilitation** | After an acute illness, for every old patient with a chronic heart or lung disease. He recovers slowly, and often not in full. |
+
+**A big belly, breathless on the stairs, and normal tests of lung and heart:** the treatment is to lose some weight and train his strength, so that he keeps his muscle. It is not an inhaler.
+
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229, 1232–1233</a>; Ministry of Health vaccine guide 330, May 2025, and 380, August 2026.</p>
+
+## Why the lung ages, and what a virus shows
+
+**Senescent cells** no longer divide, and they do not die either: their apoptosis falls. At first what they release calms the defense and helps wounds to heal. When it goes on, it keeps up inflammation and scarring.
+
+**What brings a cell there:** oxidative stress, short telomeres, damaged DNA, inflammation and mitochondrial stress. Telomeres are the caps of the DNA. They get shorter with each division, and some families are born with short ones.
+
+**COVID-19 shows both halves of the old defense.** Few T and B cells clear the virus slowly, and the innate defense floods the lung. Shadows on both sides can go on to acute respiratory distress syndrome (ARDS), clotting in the small vessels (DIC) and failure of many organs.
+
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1232</a>; <a href="?chapter=3#p50">Ch. 3, pp. 50, 56–57</a>.</p>
 
 ## Book quirks
 
@@ -207,11 +219,11 @@ Although healthy lung function declines with age, targeted measures slow acceler
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1) and its ratio to forced vital capacity (FVC).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
+| Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC) a little less, their ratio, and gas transfer (DLCO).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
 | Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
 | Diarrhea with nintedanib | About 62%, against 18% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
 | What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, <a href="?chapter=81#p1238">Ch. 81, p. 1238</a></span> |
-| Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
+| Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. Who had an older vaccine gets it too, at least a year later. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
 | Respiratory syncytial virus vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025; Ministry of Health pneumococcal vaccine guide 330, May 2025; Ministry of Health RSV vaccine guide 380, August 2026</p>
