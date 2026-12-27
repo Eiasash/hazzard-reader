@@ -525417,20 +525417,6 @@
         }
       ]
     },
-    "study/104s/sentence/817bf6f9aff92d9069b2@817bf6f9aff92d9069b2b1d49cf74f171569bd18dc14e62b3885a6c2c0ad9ea3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1667",
-      "firstSix": "Full initial dosing of antibiotics is",
-      "sha256": "bca24157a3ec0ef6f6ef712bcfd671c9a4dd10c29c7d4375fc2ff5a39a32e74f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1667",
-          "firstSix": "The adage of start low go",
-          "sha256": "ecde4f69c26a27f5a10257af34382b3c7d83bcabd5b23f473ff2d2819849a72a"
-        }
-      ]
-    },
     "study/104s/sentence/b37cab69ff8a1a6f828a@b37cab69ff8a1a6f828a5b21c46d17fb39a05fda34dd97d59280be103f8cdcff": {
       "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -525474,26 +525460,6 @@
           "locator": "p. 1049",
           "firstSix": "Coxsackievirus A16 characteristically causes vesicles on",
           "sha256": "1ea0b0d0da395878bcbaa39eb9e2e9b2f2e100fb054459141d0cb936c9f2bd21"
-        }
-      ]
-    },
-    "study/104s/sentence/e1ee3148269e07a3c1a2@e1ee3148269e07a3c1a246a68c77ecd67cb178965d25ae58e6eb6fcdd6e43ca4": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "בדיקתClostridium Difficile toxin חיובית מהי הגישה",
-      "sha256": "48c4d27d1deb73046f4331e1f2809fe5253e3d6a665ad557cf08f1dcda71f609",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 37",
-          "firstSix": "בבדיקת צואה CLOSTRIDIUM DIFFICILE TOXIN חיובי",
-          "sha256": "8576e68dc8c8fd0202ff996234e32f9f954fd6ebf176fa01e3f0eee7575401ad"
-        },
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 28",
-          "firstSix": "מה מאפייןFUO Fever of Unknown Origin",
-          "sha256": "88fbe7f4f773b85fcedd45e698c497791ad9e4d0d2afea5d256163e10a9715ad"
         }
       ]
     },
@@ -525706,12 +525672,6 @@
       "locator": "p. 1056",
       "firstSix": "Polyarticular infection is most common among",
       "sha256": "b1b59b840b0e70275b55f3bd107ca5d8f5a0063beec73a68026040a745a2442b"
-    },
-    "study/104s/sentence/4c09f4cb5b83a3337b50@4c09f4cb5b83a3337b508dd58f1a63434d84062d6f7b06ce5ee25f48b68808b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1669",
-      "firstSix": "The predominant indicator of infection fever",
-      "sha256": "98823f28a93f06df7461212f778177932660a7e9a6771b52d2f81c5f3743a527"
     },
     "study/104s/sentence/20b6801cd7f42c453b22@20b6801cd7f42c453b223e0a6c28cb04935ea329801748126223a525e1dc5b21": {
       "source": "Hazzard 8e",
@@ -593891,6 +593851,74 @@
       "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
       "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
     },
+    "study/104s/sentence/381eea2cf452974a2316@381eea2cf452974a231663fd84f7b5b0989b750b27aa8cbb99e63da1679ef2a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "The predominant indicator of infection fever",
+      "sha256": "98823f28a93f06df7461212f778177932660a7e9a6771b52d2f81c5f3743a527"
+    },
+    "study/104s/sentence/a6af2dc9c1247ff47301@a6af2dc9c1247ff4730160946b04fe647ca131de0a76e6eb1edd5aa01c5812ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "Older adults particularly frail older adults",
+      "sha256": "8c71f775915b374eb8710ff57ec686208accde95180e31b19c11b23a4a993c38",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1669",
+          "firstSix": "Further temperature increases in response to",
+          "sha256": "ffa739f34711ae663617621d4c9bb1d8761b437f6d8cdcd0f91ed885e8297504"
+        }
+      ]
+    },
+    "study/104s/sentence/ad71fc70d734adf9eb5c@ad71fc70d734adf9eb5cb1e3dacbc7e64de9d8237b218e8e240fc657b5232950": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1667",
+      "firstSix": "Full initial dosing of antibiotics is",
+      "sha256": "bca24157a3ec0ef6f6ef712bcfd671c9a4dd10c29c7d4375fc2ff5a39a32e74f"
+    },
+    "study/104s/sentence/df182571b88b5a34fbed@df182571b88b5a34fbed6b51e78b4bcbbf9e8120ebff5ae45aebd73e7fc2036b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "The predominant indicator of infection fever",
+      "sha256": "98823f28a93f06df7461212f778177932660a7e9a6771b52d2f81c5f3743a527",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1669",
+          "firstSix": "Further temperature increases in response to",
+          "sha256": "ffa739f34711ae663617621d4c9bb1d8761b437f6d8cdcd0f91ed885e8297504"
+        }
+      ]
+    },
+    "study/104s/sentence/df9584eedd23f34024c8@df9584eedd23f34024c86fe0edf4344697fcb066cfb290a754c76a160b153ff8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1667",
+      "firstSix": "The adage of start low go",
+      "sha256": "ecde4f69c26a27f5a10257af34382b3c7d83bcabd5b23f473ff2d2819849a72a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1667",
+          "firstSix": "Full initial dosing of antibiotics is",
+          "sha256": "bca24157a3ec0ef6f6ef712bcfd671c9a4dd10c29c7d4375fc2ff5a39a32e74f"
+        }
+      ]
+    },
+    "study/104s/sentence/e638eabd6a2382cc5cbc@e638eabd6a2382cc5cbce2f81e6e00d2f8f455990e641ccb06c3ab414696ffda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "PRESENTATION OF INFECTION IN SENIORS Even",
+      "sha256": "75e051e60ec09e89bc1212d4bde5d3434fdf621c225847b374aaa08611d0904b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1669",
+          "firstSix": "Exacerbations of underlying illness or nonspecific",
+          "sha256": "370f01c729fa6ed98cd599f1f701f4e1b0168d0eca7a02f323fc87d0c56dc76c"
+        }
+      ]
+    },
     "study/106s/row/f3a9ac4ae35c5be2d2d9@20a381532b05d70f69c357b18880646337026d6a798d61e54ccd6d6af47487a2": {
       "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
       "locator": "PDF p. 4",
@@ -594082,6 +594110,80 @@
       "locator": "p. 636",
       "firstSix": "Decreased lower limb muscle strength also",
       "sha256": "1a1ccd685980e2a1ee7c72344cf50902f2577ec9caa4f13596bfc28d9158db19"
+    },
+    "study/45s/sentence/10f5093320d85a56d2e1@10f5093320d85a56d2e126171615059e19557cf7d6e9c90c88098183d8edee9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "EVALUATION OF SYNCOPE AND DIZZINESS Evaluation",
+      "sha256": "5c3539e804ade35ba7eda981ca057b6a3d61180f1b45088401f93e92f353f2d3"
+    },
+    "study/45s/sentence/271e4e8d3b3ccfb023ed@271e4e8d3b3ccfb023ed5a333f2462ca4a58ccbcc47290fd9057efc538d07518": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Did the patient take hypotensive or",
+      "sha256": "5cdfe4ddcbbe0edc0c3bac98af6d0ec8dcc5ae72dfee185b132bc985b0733b39"
+    },
+    "study/45s/sentence/788004872a511d48a590@788004872a511d48a590f14f232092ae3930aa568f52baa1b0e7c7963e2c02e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Orthostatic blood pressure and heart rate",
+      "sha256": "d1931af55490bffa454821d08e4e3056163efafd2ab984b097f0c1fcb71b5f19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "They should have orthostatic vital signs",
+          "sha256": "ae81e8c876e08d76a7cd3e297dd3a41b500c2b8163fa40af233e529bdda2a247"
+        }
+      ]
+    },
+    "study/45s/sentence/82e99f53d81509496017@82e99f53d81509496017c2bd5aa439ec3eb180b2254f5d6250914eee7c88cde0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "Dizziness Dizziness is an abnormal perception",
+      "sha256": "1a1071032a82b77d5225e905667b7c42b1f624c20d5ea07a8c3b3c3376c44b1f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 665",
+          "firstSix": "Dizzy symptoms can be classified into",
+          "sha256": "0005b4f42b17171acf20afd572fb434df190f50e05c7f353715a6b80ab8663db"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "If vestibular causes of dizziness are",
+          "sha256": "b57bbbdb77baacc1cc6fbbca348f90d796a4316c366a92801250750e619ce37a"
+        }
+      ]
+    },
+    "study/45s/sentence/d863d1e134141cd627af@d863d1e134141cd627af740eafe642324507cffaf36288139184e85ca38c687c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Recovery from syncope is usually accompanied",
+      "sha256": "fd0ccbb9c8f9af032f42e98e1bc2f0a6f034e8c0e7e980d9f12276e616ccce90",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "Recovery is usually rapid but older",
+          "sha256": "49d70695d76e97b5b21a012eeb425fc280d20e8bb5309aad1b81a7321725775e"
+        }
+      ]
+    },
+    "study/45s/sentence/dc0c7befdada089bbad1@dc0c7befdada089bbad1490bb1e5e66650a8a4b27379632bd4949e1a5113fcdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "DEFINITIONS Syncope Syncope is defined as",
+      "sha256": "5c4ff04a6f9f13e376f90269bc4362cad5b8a768f72e8116c72ec8443eb019d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "Since syncope may be unwitnessed it",
+          "sha256": "8e9b8ca9cc0012aeb8608290912ab58d61cb27bd209a160cc091278e4fc182f1"
+        }
+      ]
     },
     "study/55s/sentence/b2368f13853b3f5bf8a8@b2368f13853b3f5bf8a8234dfda133ed3f79e62613ceafa8c05ed0e9bc62f4fc": {
       "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
@@ -630548,8 +630650,8 @@
       "change": "c8cb34a78a444e48529edc5515819f92ea31e4de91f1b11990e5698e6fa53aab"
     },
     "study/104s": {
-      "issue": "t13-2712/s104/104s",
-      "change": "1b5bdbb19f85322e6c2465b3c6fd61e707ddac0cc1f56edb94f67a55a778f0f4"
+      "issue": "unity-2712/104s",
+      "change": "b0c7839f3da69cc8fddfc038c8ad526fd3852cf8136a0f506fe87fa865f82947"
     },
     "study/105s": {
       "issue": "t3-2612/s105/105s",
@@ -630720,8 +630822,8 @@
       "change": "7073f1406d1e1ac623686e3d8981980365821d364c6bfbbdd2147c75933217e4"
     },
     "study/45s": {
-      "issue": "t13-2712/s45/45s",
-      "change": "72bad5d9f3efb32f3549ba39de6fa0e0aa8199d60e9a7bbe0d8e22d8f0854906"
+      "issue": "unity-2712/45s",
+      "change": "4e8a01494f92502a8dd7b8b651086fc66a42dae6753f27f6f16163668718ca6f"
     },
     "study/46s": {
       "issue": "summary2-2612/s46/46s",

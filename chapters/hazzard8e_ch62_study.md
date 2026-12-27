@@ -144,9 +144,9 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 ### CT first
 
-<span data-study-phrase="vessel-img">Obtain urgent brain and vascular imaging.</span> Noncontrast CT comes first because it quickly excludes hemorrhage. A normal CT does not exclude an infarct, which may stay invisible for **12 to 14 hours**.
-
-CT angiography (CTA) of the head and neck shows whether a large artery is occluded.
+- <span data-study-phrase="vessel-img">Obtain urgent brain and vascular imaging.</span>
+- **Noncontrast CT** comes first because it quickly excludes hemorrhage. A normal CT does not exclude an infarct, which may stay invisible for **12 to 14 hours**.
+- **CT angiography (CTA)** of the head and neck shows whether a large artery is occluded.
 
 ### Thrombolysis
 
@@ -233,7 +233,8 @@ Suspect a hemorrhage when he develops severe headache, a sudden rise in blood pr
 
 ### Swelling of a large infarct
 
-In large hemispheric or cerebellar infarcts, edema can threaten life. Declining consciousness, brainstem compression or hydrocephalus warrants urgent reassessment and consideration of decompression in selected patients.
+- In large hemispheric or cerebellar infarcts, **edema can threaten life**.
+- **Declining consciousness, brainstem compression or hydrocephalus** warrants urgent reassessment and consideration of decompression in selected patients.
 
 **Nondominant hemisphere.** Hemicraniectomy may be considered when edema severely compromises brain perfusion or causes herniation.
 
@@ -527,7 +528,9 @@ The book also considers surgery for a deep hemorrhage when a growing mass effect
 
 The most common cause of a subarachnoid hemorrhage (SAH) without trauma is a ruptured aneurysm.
 
-A ruptured berry aneurysm may cause a sudden severe headache, vomiting, neck stiffness or reduced consciousness. Noncontrast head CT is the initial study (about **90%** sensitive). If CT is negative and suspicion for SAH remains high, Hazzard says **lumbar puncture must be performed**.
+- A ruptured berry aneurysm may cause a **sudden severe headache**, vomiting, neck stiffness or reduced consciousness.
+- **Noncontrast head CT** is the initial study (about **90%** sensitive).
+- If CT is negative and suspicion for SAH remains high, Hazzard says **lumbar puncture must be performed**.
 
 > Current practice (not the book): Exam: a negative CT with high suspicion always needs a lumbar puncture. Now: no routine lumbar puncture when a CT done within 6 hours of onset and reported by a radiologist is negative, but think of another diagnosis and ask a specialist; consider one when the negative CT was done later. <span class="study-source-link">— NICE, 2022</span>
 

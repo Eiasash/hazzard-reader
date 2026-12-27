@@ -23,9 +23,8 @@ Ask what he does without help:
 | **Intermediate** | Any of these:<br>3 or more chronic illnesses besides diabetes<br>mild cognitive impairment or early dementia<br>2 or more impaired IADLs | Below 8.0%<br>On a drug that can cause hypoglycemia: 7.5% to below 8.0% |
 | **Poor** | Any one of these:<br>an end-stage illness<br>moderate to severe dementia<br>2 or more impaired ADLs<br>residence in a long-term nursing facility | Below 8.5%<br>On a drug that can cause hypoglycemia: 8.0% to below 8.5% |
 
-The chronic illnesses you count include osteoarthritis, hypertension, stroke and chronic kidney disease (CKD) of stages 1 to 3.
-
-**End-stage** illness includes metastatic cancer, lung disease that depends on oxygen, kidney disease that requires dialysis, and advanced heart failure.
+- **The chronic illnesses** you count include <br>osteoarthritis, <br>hypertension, <br>stroke and <br>chronic kidney disease (CKD) of stages 1 to 3.
+- **End-stage** illness includes <br>metastatic cancer, <br>lung disease that depends on oxygen, <br>kidney disease that requires dialysis, and <br>advanced heart failure.
 
 Decide with the patient: his own goal may be lower or higher.
 
