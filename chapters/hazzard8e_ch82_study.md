@@ -95,7 +95,8 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **Trimethoprim with sulfamethoxazole** in a patient who takes spironolactone
 - An NSAID
 - Diabetes, weak kidneys and little muscle
-- **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis). Heparin lowers it too.
+- **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis)
+- **Heparin**, which lowers the aldosterone
 - **Constipation** in chronic kidney disease<span class="study-source-link"> (UKKA, 2026)</span>
 - **Adrenal insufficiency:** he comes again and again with dehydration and tiredness, and saline puts it right.
 
