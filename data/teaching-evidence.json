@@ -42433,18 +42433,6 @@
       "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
       "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
     },
-    "question/mcq-1eb064d03b4a7940c7ca9ab5/opening@315a211dbb64ffe331adf33978112c79c42c01295c2924bf28117cfe0ab9f9cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
-      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
-    },
-    "question/mcq-1eb064d03b4a7940c7ca9ab5/opening@ca23302afb1dc3c4ab5b82c30aaa7fe286ea3b218d00984dcc5075ff2d51d7bc": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
-    },
     "question/mcq-1eb064d03b4a7940c7ca9ab5/option/0@d7be379055719816278a957e6ae5046f52e232291ce55b288f19e1546e6d1438": {
       "source": "Hazzard 8e",
       "locator": "p. 1672",
@@ -57403,12 +57391,6 @@
       "locator": "p. 1674",
       "firstSix": "Cure may be difficult with the",
       "sha256": "603f0f4590dd247515a9477e6d7cede0ec1bd5935105a07513622bae971a92e1"
-    },
-    "question/mcq-2c1b837a6bbb6ce877a2d81d/option/3@53682977e5634105d81925afb02d6b9605fd819b4f3b633f34c4344a2d581fe5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "When future ambulation is not likely",
-      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
     },
     "question/mcq-2c1b837a6bbb6ce877a2d81d/trap@10cbd962f023c04b0f1165a9794a41e87a0492535795de6e9805af8b4c700a5f": {
       "source": "Hazzard 8e",
@@ -125849,18 +125831,6 @@
       "firstSix": "Systemic lupus erythematosus SLE the most",
       "sha256": "e025aa8ad3979df695c8748ee2ba0c5d134206f846c2347bbdcb4bf747da84c6"
     },
-    "question/mcq-69627e46d0dee853a8d53e0e/option/3@1735e185d99bc0f92465422a8ed046a7517cf06aa88c90baee70de3d2a56c135": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "The cause of FUO can be",
-      "sha256": "4308a533eaa0db26f5478a2e7ae29c0845b8aae7ff498b4b7d09187eb84bb87b"
-    },
-    "question/mcq-69627e46d0dee853a8d53e0e/option/3@340e4c8b0ec5c944bebe1eaea3480d73e915bf28b769b5d7cd53cb28c35d246b": {
-      "source": "Harrison 22e",
-      "locator": "p. 150",
-      "firstSix": "In Western cohorts noninfectious inflammatory diseases",
-      "sha256": "c4d3e68a3f52b75ab2000081dee72719aa9ff32bcef969dfe8ed56c314732ba2"
-    },
     "question/mcq-69627e46d0dee853a8d53e0e/trap@bec7f1bf438432280e69084bc09820746ee0bf99dcc01198a85eccba68de75d8": {
       "source": "Hazzard 8e",
       "locator": "p. 1675",
@@ -152403,18 +152373,6 @@
       "firstSix": "Smaller chamber size and increased contractility",
       "sha256": "9c71140d813a057fb0ce446a251703f90ea08ec7ef773cc766e3b6cc31982359"
     },
-    "question/mcq-80b1b47e42e14b119b805b9f/opening@64cea14a3143396e844c3fbb68a0fb33c1f90fb758cfb383cd27af70ef3927d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1668",
-      "firstSix": "In the outpatient setting even mild",
-      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
-    },
-    "question/mcq-80b1b47e42e14b119b805b9f/opening@9bdf563191387613b41f2cd41fd0aa0e142f734153c00923cbdfad366b121897": {
-      "source": "guidelines/PubMed-8554224-Fata-1996-B12-pneumococcal-vaccine-response-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The difference between the geometric mean",
-      "sha256": "7c1c7f3e44a383cdc0d72e4fadbae7cbbce8d8bf329756f414174a15b0b69673"
-    },
     "question/mcq-80b1b47e42e14b119b805b9f/option/1@99717747549e2ecd531bd3765da65df543a36a7d18c6e2bc33a38989886bf990": {
       "source": "Hazzard 8e",
       "locator": "p. 1680",
@@ -152426,18 +152384,6 @@
       "locator": "p. 1680",
       "firstSix": "The most significant changes are alterations",
       "sha256": "4b1209a647f6f70d9e702f0304c238b0210baa47035714c15f71ed2b29d68c97"
-    },
-    "question/mcq-80b1b47e42e14b119b805b9f/option/2@28ebdad0d64fc64c427f704e3cd803087f909c7cf23a4543c4bb88589be95d73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1668",
-      "firstSix": "In the outpatient setting even mild",
-      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
-    },
-    "question/mcq-80b1b47e42e14b119b805b9f/option/2@4b9c6f3fab836bf2271c2180813eccf1ab993032fc75fef19b49ffc2173f15d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1668",
-      "firstSix": "In the outpatient setting even mild",
-      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
     },
     "question/mcq-80b1b47e42e14b119b805b9f/option/3@147ba37a3ac889b8d36cbd2980c86c1b6e6fd38253678f668a1fc8a122894046": {
       "firstSix": "Patients identified with true micronutrient deficiencies",
@@ -164793,60 +164739,6 @@
       "locator": "p. 1203",
       "firstSix": "Valvular AF refers to AF in",
       "sha256": "6ba3fc51b909804d83ba77b697e094156b7dd1f1424b8d85938b01de7dc6088d"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/current-practice@c7187b586b01a674359848441feaa70112afb8f2358c7f92e6c47d74dc19a8b1": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "Copyright 2026 American Gastroenterological Association Institute",
-      "sha256": "82bb5c288dd4edaa84902412880d4224b8843833ac58a1348b708908c0cc1dfe"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/current-practice@e79187358173b677c8e31b8f450a9f183a54de149f754a13a1316f7f3621ca6e": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/opening@25ade4a62e9e3ac0e4a7161c7fdaeeb092993e2e125b4b41259606dcc6f068bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "Vancomycin prophylaxis is also be effective",
-      "sha256": "0ceaff72d2bb3dd777fb98ea583f66d727d65d15d07d05aa7a1cd2e02ebde9f7"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/opening@7beea3398e0dae5a846fc52ebc3850af14a0fafa05f0c23a0f3f2609ac1d2d99": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/option/0@b43a4ed3792fc58797bceb072dc82ce0e9dbcdc22d3a62753451e2757d67d73c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "Prolonged taper of vancomycin is commonly",
-      "sha256": "adb408e3fb99a9df13aa3f12e3b65330c2afdff1d05a4362298ff983c2ff2353"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/option/1@3136d9ea450a97286d0599bd0a8abb1a692483e365a50d87f1b763481710c7ac": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/option/2@e3f614e743b5e5af7c8aff02cd38fb27fb68b24f3ff898f7bf81dab2e082c579": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "However refractory relapse may require fecal",
-      "sha256": "0c185a20ce6b7e88e2e86c8c6ed9e699ea2a8933391b77392906124045fe1fff"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/option/3@c5f98f65b9506dc26166d8dd37d668eed7c8924c0d9baeb619d0e4d4f9e3ae48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "Prevention of CDI in high risk",
-      "sha256": "18bbcada7726004c71c26efcc843d3fae73a2a6b09a291c2ac2a890685838a46"
-    },
-    "question/mcq-8cbe1a726835bcd14067cdf9/trap@12e21a455e85180aab6092803c13abfeb2b95e1b30f12aec16d3049e760c7c07": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "Prolonged taper of vancomycin is commonly",
-      "sha256": "adb408e3fb99a9df13aa3f12e3b65330c2afdff1d05a4362298ff983c2ff2353"
     },
     "question/mcq-8cc979e1438d69e16c632bf1/opening@bbb3357b7af007d30d9d59176e804c16c38655c36ee09fc00456ed186732d294": {
       "source": "Hazzard 8e",
@@ -261989,12 +261881,6 @@
       "locator": "p. 1674",
       "firstSix": "The highest cure rates are achieved",
       "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
-    },
-    "question/mcq-e6b5753ac75eb659758d641a/option/1@60624499a7ebaec02601fd056ab54e1f5e4771c94ea664b2e484af5573c3680e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
     },
     "question/mcq-e6b5753ac75eb659758d641a/option/2@2a0b8292d1c67fe369fe992ef9f6a77b63ddbc0b18cb1d5166b86b6896b7b85d": {
       "source": "Hazzard 8e",
@@ -527875,20 +527761,6 @@
         }
       ]
     },
-    "study/104s/row/0ebbb5546e6083f365e6@8c793297cdba0ba4d4c4c74eeacffb8abb3bf5824fe613a294e8c728a4eaa257": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1067",
-          "firstSix": "Implant retention offers a good chance",
-          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
-        }
-      ]
-    },
     "study/104s/row/9fd6f866134b15d1609d@c13e820fc3fd660b2c1bb12cd44e25b93bbe2824782ae1035032c7743fd1634f": {
       "source": "Hazzard 8e",
       "locator": "p. 1673",
@@ -528044,12 +527916,6 @@
           "sha256": "c3fcae6ace1f697816914926e5ce26b3b3c9afac9205fcfde6911036347a0d90"
         }
       ]
-    },
-    "study/104s/row/0ebbb5546e6083f365e6@5eb42b0e9338e827080fea6ddde82a95c26ca2f1f488f5c71adae5e4519dc763": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
     },
     "study/104s/row/d5cc0f2d28ab5ffc5d28@6e42efd6ce7059925e0f5dd93958781ab87def45284a988eae5aaadbb2a12f5a": {
       "source": "Hazzard 8e",
@@ -528236,12 +528102,6 @@
           "sha256": "8ad1f7847803950d099fd7236faac59867315f70c7087ffc95f3a758dbc66077"
         }
       ]
-    },
-    "study/104s/row/0ebbb5546e6083f365e6@8f3839f7c988fc3f401b5a9c306b6513ecc8dabf8a4e4f68d3f78fc27a6ac4ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
     },
     "study/104s/sentence/f095df7c5330c309056d@f095df7c5330c309056d5a5dc5d9f94a156defe7551a632e3dd5478cfaf1dd57": {
       "source": "Harrison 22e",
@@ -590238,6 +590098,344 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-80b1b47e42e14b119b805b9f/opening@ce32d9fa3a3bd7d4db65451b73fad4d400c4f11306f946640a773ddedfa00e2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "In the outpatient setting even mild",
+      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
+    },
+    "question/mcq-80b1b47e42e14b119b805b9f/opening@dd34002d31dbb6166003ba0c964f7a9c50fc3c95fef820561a8e2166c8ba6f3e": {
+      "source": "guidelines/PubMed-8554224-Fata-1996-B12-pneumococcal-vaccine-response-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The difference between the geometric mean",
+      "sha256": "7c1c7f3e44a383cdc0d72e4fadbae7cbbce8d8bf329756f414174a15b0b69673"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/0@0872a105ebe285922adfb9099e771468d2528fad9c71369d978e852f7e0a35ee": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 7 First C",
+      "sha256": "ef70397e319fb1b56372aab6036485850a56c6238d3fdfb24195670c91c553b4",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "An accurate diagnosis requires a thorough",
+          "sha256": "3470990ad33c257520f38209ce44f32e4e6a8d2b14047d81182cd3cf77714527"
+        }
+      ]
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/0@b5bc345465984c6a17ee094308aae7ce665360f4be1cbca83b1037c7f1ceb2cb": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 7 First C",
+      "sha256": "ef70397e319fb1b56372aab6036485850a56c6238d3fdfb24195670c91c553b4"
+    },
+    "question/mcq-4e35f0883cc9baf170f18f71/current-practice@fc3ec06f0c92e80d30dda53ccd155a3663b5f9ece3bff00df4cd85b83b79fca5": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 7 First C",
+      "sha256": "ef70397e319fb1b56372aab6036485850a56c6238d3fdfb24195670c91c553b4"
+    },
+    "study/104s/sentence/0c2ca41b883555074978@0c2ca41b883555074978297e2662e12f327f62c153acd81bbaafa71f9831303c": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Practice guidelines recommend fecal microbiotabased therapies",
+      "sha256": "70cea0f1526f77b0ad5b43740ce5cd0cf4a0e1ab15cabb30ada1eb29da4a0b3d",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Microbiota restoration therapy may be considered",
+          "sha256": "751604b6790a5396c35cb58e72245b122b4a83dc47554558fda806788f9d52cf"
+        }
+      ]
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/2@26445596271da485dbc7acee939e727d537d0bd548950f2b679fcb33a920057c": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Practice guidelines recommend fecal microbiotabased therapies",
+      "sha256": "70cea0f1526f77b0ad5b43740ce5cd0cf4a0e1ab15cabb30ada1eb29da4a0b3d",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "We advise close observation for diarrhea",
+          "sha256": "ea891ad62b41b29f5f1f774810660dc74ce63177845f7837675368ff5c63fc84"
+        }
+      ]
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/opening@8b997f25e27d6ce01f2e44ea5430a4ecd32c0decd9ee6e984f640ffeac11a0a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "question/mcq-80b1b47e42e14b119b805b9f/option/2@31b0c788d3ee654cad71b3b88726a8c774f58e504d67c98d0c09089f64e033a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "In the outpatient setting even mild",
+      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
+    },
+    "question/mcq-69627e46d0dee853a8d53e0e/option/3@aed6226257335eb24a57386765a4b51466f971be3842e6ab9b0ec0c059d7682d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Infections 35 Intraabdominal abscess 12 Tuberculosis",
+      "sha256": "7cfaad82b58f678cb47f1f015cc0b32491f0f662cbdd82633eef8cadd9246a08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Inflammatory disorders 28 Temporal arteritis/polymyalgia rheumatica",
+          "sha256": "f8e987d4441e752ce6ff8ba6bb2d39012b783f5c574f9cdd05458f9c46523fe4"
+        }
+      ]
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/1@d4058c48636b7af5b4ce8f2da9fe654caeeb979666b11dbef008985769c2ffc9": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Asymptomatic carriage and persistent shedding of",
+      "sha256": "a8692a249c4389f1f0caf3d1dc3b790804d8f157e371ba55e9aa78b29090aa8f"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/trap@725dc8e40c287d514d72aa838b4eb184c5c9a7aef70f91acbc9fe71dcb027b54": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Metronidazole should not be used outside",
+          "sha256": "19423752b7b65d9c37ad78ddc68ce1ae70998e324527d1ee250eb8a58fc07bc1"
+        }
+      ]
+    },
+    "study/104s/sentence/1fd69d389257a79a711d@1fd69d389257a79a711d8370a7067cc8fe0b56c5b0977df2ecf0901321d62d1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 155",
+      "firstSix": "The ability of glucocorticoids to mask",
+      "sha256": "14518787c632e3b130c6831156c45736f0c908a0c73234b50c48d6541698cec9"
+    },
+    "study/104s/sentence/0900198c70c35eee6695@0900198c70c35eee6695b4d253a5bfc86feeda1cb9c4641fdb50427b03d7b76b": {
+      "source": "Harrison 22e",
+      "locator": "p. 155",
+      "firstSix": "The ability of glucocorticoids to mask",
+      "sha256": "14518787c632e3b130c6831156c45736f0c908a0c73234b50c48d6541698cec9"
+    },
+    "study/104s/sentence/3743c4cdc065c6d15447@3743c4cdc065c6d15447c9744fe5eccd5917c1ced290319a0562c12ee13f87b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 155",
+      "firstSix": "The ability of glucocorticoids to mask",
+      "sha256": "14518787c632e3b130c6831156c45736f0c908a0c73234b50c48d6541698cec9"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/key-note@78164f0793aca17cf453bb83db44f92eac2382b4b837a02c45daf03a34c15a19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "study/104s/row/b474459955ed6b447301@f38ea8a4a85b2ac192bfab66f2d7919e949a94e00bd1065f76c662973179d887": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/key-note@ce4d298ea880c6955d249244c164c244bc17d57201d92a65e90b81cfd9ce16e1": {
+      "source": "subspecialty/2026_key-after-appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "97א ד",
+      "sha256": "80868b1be1c96fa8db995dcf909827ad9140d702687f733a4cc76570d5a119c7"
+    },
+    "question/mcq-69627e46d0dee853a8d53e0e/option/3@2ad7823b0cbf5cad81c078292192bd96118c328ef47e517f0bb0dea72be98cb1": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "In Western cohorts noninfectious inflammatory diseases",
+      "sha256": "c4d3e68a3f52b75ab2000081dee72719aa9ff32bcef969dfe8ed56c314732ba2"
+    },
+    "study/104s/row/b474459955ed6b447301@8c793297cdba0ba4d4c4c74eeacffb8abb3bf5824fe613a294e8c728a4eaa257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/trap@b92d0c81421c504959eb163b628f5cbdb5ea75caf5386e23f5aa5cb0073bceee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Guideline-driven therapy for CDI does not",
+      "sha256": "fd441a39c01205e4fbb587335a561830c6114f8dc6ddfc5d593385294d323ce3"
+    },
+    "question/mcq-2c1b837a6bbb6ce877a2d81d/option/3@31617542b9e7e1100c9b50e256b37f6cf67528d490db28060fb76ddc638cbeb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "question/mcq-e6b5753ac75eb659758d641a/option/1@ae8406c92d946a94d3b181144cafe8e032ce60adc0958eea0b997f1d7d667325": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "When future ambulation is not likely",
+          "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+        }
+      ]
+    },
+    "study/104s/row/b474459955ed6b447301@5eb42b0e9338e827080fea6ddde82a95c26ca2f1f488f5c71adae5e4519dc763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/3@19baf95c9d6b374a2a53671e15b1db260e1f8043949f2bf1d9f4eb5d63361a92": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Metronidazole should not be used outside",
+      "sha256": "19423752b7b65d9c37ad78ddc68ce1ae70998e324527d1ee250eb8a58fc07bc1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1085",
+          "firstSix": "Initial episode fulminant metronidazole 500 mg",
+          "sha256": "e8d08d4db75c78fa98f8f69a9faff3ef1fe42017251f720b8ec8ec05337d8aca"
+        }
+      ]
+    },
+    "study/104s/row/b474459955ed6b447301@8f3839f7c988fc3f401b5a9c306b6513ecc8dabf8a4e4f68d3f78fc27a6ac4ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/opening@7e67f2f01a103d0d1bfbfbb58ef5077ec139e6d5c7c0833639e0c0325d04c5ec": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/option/1@349345c5036168b6611cf4832ee7c214f15191bc3cdc55f289a5ba82a0bb1847": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+      "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76"
+    },
+    "question/mcq-4e35f0883cc9baf170f18f71/current-practice@e6882e371deb6858b301ccfa28143284b29ee6137cbd278bc2ad649dfa61d5fd": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For patients initially treated with fidaxomicin",
+      "sha256": "9a3e91604f053f5bbbc70a769f082bddbc4f6ee27107797bda99bf4cf32ac5ea"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/option/1@86c29dcce3aeadf269676bc580072ad6b26c0ae3b0307f49b416091fa7b919e0": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+      "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Either conventional FMT or FDA-approved products",
+          "sha256": "c714fa7807f1fa45da8eb1cfd596f4b6d32badb1d5877be9ed21e97d192a37bc"
+        }
+      ]
+    },
+    "question/mcq-e6b5753ac75eb659758d641a/option/1@0fa6cd12a2a6d7dc76adeb3bb83567d407b6c4f51582a5b5945bd0302489eb8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "question/mcq-2c1b837a6bbb6ce877a2d81d/option/3@52369dc3955cfce58c2b4a91f078049fcd1b4eb1f84ebf644bfecd059a079e1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/1@bd04b168ceb0530bf8943949ad76f4b49841abbfcd8ce026fe142ff546140e4e": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "We advise close observation for diarrhea",
+      "sha256": "ea891ad62b41b29f5f1f774810660dc74ce63177845f7837675368ff5c63fc84",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Guideline-driven therapy for CDI does not",
+          "sha256": "fd441a39c01205e4fbb587335a561830c6114f8dc6ddfc5d593385294d323ce3"
+        }
+      ]
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/current-practice@e5d43dfca34c0ed11214dc91025bafda6036e3b31e9591e716bdff7dda485969": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
+    },
+    "question/mcq-69627e46d0dee853a8d53e0e/option/3@b5a4890b6c4b8f69d2407a4a8844aae01dc47ba71cbe1411374c07ea9e8c78a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Inflammatory disorders 28 Temporal arteritis/polymyalgia rheumatica",
+      "sha256": "f8e987d4441e752ce6ff8ba6bb2d39012b783f5c574f9cdd05458f9c46523fe4"
+    },
+    "question/mcq-80b1b47e42e14b119b805b9f/option/2@040842743228e68b31b76a286d842f330d5fcf8b74e1d3af6c2860b57c811706": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "In the outpatient setting even mild",
+      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/3@26bbbc698e5b6fd753734a00cb1074cfff873a576fa7ff12b4a9cbba38578d1a": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 10 Fulminant C",
+      "sha256": "16e68b69ebdcb30ae2e58ec06b4e4b0d07c88c983d2b094d91f573581d5d38a1"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/2@5be3868a8dffcd43752eba9b63a6dd9bcce426b4bfe8ad705e00907519270347": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+      "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/opening@91e4681d290a855ae35e238217da03886e13194521a1e8d0e4f5c4896f47df4e": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/option/0@16ea6744c01339eda8811604c5a275d4641b844a31816f7dee449f657d5a9e22": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/opening@b76464b9ac9791d008e8f28b529a28b77cf3708f807a356a443209047d246e94": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "We advise close observation for diarrhea",
+      "sha256": "ea891ad62b41b29f5f1f774810660dc74ce63177845f7837675368ff5c63fc84",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Asymptomatic carriage and persistent shedding of",
+          "sha256": "a8692a249c4389f1f0caf3d1dc3b790804d8f157e371ba55e9aa78b29090aa8f"
+        }
+      ]
+    },
+    "study/104s/sentence/2f405c6cb50ae7fa9239@2f405c6cb50ae7fa92393de245da3d00aa31da412512253cd36cca3acc4bef7b": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For patients initially treated with fidaxomicin",
+      "sha256": "9a3e91604f053f5bbbc70a769f082bddbc4f6ee27107797bda99bf4cf32ac5ea"
+    },
+    "study/104s/sentence/97d43055c57236a94f2d@97d43055c57236a94f2d2533def8a65568a853ab85badd824876d34c9767d7d8": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Patients with IE might present CNS",
+      "sha256": "5a76173f68ef70fedadc2b9540288b39220fb478c10ea5c32d03939028d069e8"
     }
   },
   "corrections": {
@@ -596214,8 +596412,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-1eb064d03b4a7940c7ca9ab5": {
-      "issue": "official-explanation",
-      "change": "ee42254e02afc9e506d67292ed637e832e1f094b21cdf0ea372304ae4fe5932b"
+      "issue": "t13-2712/s104/mcq-1eb064d03b4a7940c7ca9ab5",
+      "change": "e0bfb9df4ecce2cef522d971828d3729fb06240733f6b400b111362549fda42f"
     },
     "question/mcq-1ebb77982c5c789ab11dac6d": {
       "issue": "parked-unchecked-16.12.2026",
@@ -597714,8 +597912,8 @@
       "change": "9c533c6aa31f5dcdf9a014b0d30379719ec315fe6bb87bc7e9de7f61ef03714f"
     },
     "question/mcq-2c1b837a6bbb6ce877a2d81d": {
-      "issue": "explanation-contrast",
-      "change": "a64ae3bea267f8e5925c8d7d69074ba28fa3a758fc3f908abd3e6392034037bf"
+      "issue": "t13-2712/s104/mcq-2c1b837a6bbb6ce877a2d81d",
+      "change": "ef7375c747f700bad7aaa24d629c010d5ba0a81d7457d776c9f39e1bd5be8a98"
     },
     "question/mcq-2c2087b8c57fe33b61f9f600": {
       "issue": "polypharmacy-over-coverage-mcq-2c2087b8c57fe33b61f9f600",
@@ -601438,8 +601636,8 @@
       "change": "e3081cad4c02000bf0930363ab34e6254c87ae1817d9e81c567dd2c66ae3d542"
     },
     "question/mcq-4e35f0883cc9baf170f18f71": {
-      "change": "86f40bd5b1052caba31ca07ae46f071e3b93ab539f458adda4a0e4d453f7e6a0",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s104/mcq-4e35f0883cc9baf170f18f71",
+      "change": "d283fde4219d18186b702c3892b7021f6f3c0894f406c719de4769370a3d5b31"
     },
     "question/mcq-4e388b7f6e0adb26bcb83894": {
       "issue": "explanation-contrast",
@@ -604422,8 +604620,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-69627e46d0dee853a8d53e0e": {
-      "issue": "explanation-contrast",
-      "change": "a3d487cb7c6cc468520e9c48c386fa5443f7be603627014c753bf9427f1ca853"
+      "issue": "t13-2712/s104/mcq-69627e46d0dee853a8d53e0e",
+      "change": "192fe74358ee9d346dec9c2eee10b3e5409ed611378f790b2dc8fc98fa3b6d50"
     },
     "question/mcq-6962e6e48e89b2a27d56f6de": {
       "issue": "lost-facts-2612/mcq-6962e6e48e89b2a27d56f6de",
@@ -606982,8 +607180,8 @@
       "change": "798293deeef78a02e643f5a16a503a4be2e41634db2803ec79e23399bf0d07ce"
     },
     "question/mcq-80b1b47e42e14b119b805b9f": {
-      "issue": "explanation-contrast",
-      "change": "e7e6f9afacb86938a5b3275adfc2bcae9406464b9e2f43c4224bff9e8ad8d62f"
+      "issue": "t13-2712/s104/mcq-80b1b47e42e14b119b805b9f",
+      "change": "b6993bbf56347df9d023c59b273b8d3d53b38d29b1b5fff8423a946f6c588478"
     },
     "question/mcq-80c2e6399fea9d8a1760b087": {
       "issue": "explanation-contrast",
@@ -608198,8 +608396,8 @@
       "change": "e2eb64c6292e6828858504a7ae75a224279c75a4a203915d18ad86d7295545f0"
     },
     "question/mcq-8cbe1a726835bcd14067cdf9": {
-      "change": "6ad5be029eeb1778804fbc380b2eb4feedc2f8148bf2fbd41cdc02f2a8072bcd",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s104/mcq-8cbe1a726835bcd14067cdf9",
+      "change": "e5fbcd953c9765e2abeceb336b4ee51e652334e1f5fb4db5b6a0159c4b4eb0d2"
     },
     "question/mcq-8cc979e1438d69e16c632bf1": {
       "issue": "explanation-contrast",
@@ -617722,8 +617920,8 @@
       "change": "d1159664d82f634f2cc3b8c926af937c35f4652399d6392ae528303df70ab9ac"
     },
     "question/mcq-e6b5753ac75eb659758d641a": {
-      "change": "36ac3fe13878f9b030eed0b4756efd9549cc03194d48daad1b9907672693f61a",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s104/mcq-e6b5753ac75eb659758d641a",
+      "change": "377391e34da321b4e1aab29d2a29a383f4a507c1de0fc008d0a07144a4b93adb"
     },
     "question/mcq-e6cc05bb11393b730b6f5ea0": {
       "issue": "explanation-contrast",
@@ -626466,8 +626664,8 @@
       "change": "c8cb34a78a444e48529edc5515819f92ea31e4de91f1b11990e5698e6fa53aab"
     },
     "study/104s": {
-      "issue": "t1-2612/s104/104s",
-      "change": "495d6f5eaf5d15853c00fa8c1374b79edfa0636e7cceb2c44dfd3e6515d40f98"
+      "issue": "t13-2712/s104/104s",
+      "change": "1b5bdbb19f85322e6c2465b3c6fd61e707ddac0cc1f56edb94f67a55a778f0f4"
     },
     "study/105s": {
       "issue": "t3-2612/s105/105s",
