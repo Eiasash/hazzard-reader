@@ -90,6 +90,9 @@ body.keyboard-open #markBar:not([hidden]) {display:flex!important;padding:4px 6p
 body.keyboard-open #highlightEditor {max-block-size:calc(var(--vv-height,100dvh) * .45);overflow-y:auto;overscroll-behavior:contain}
 body.keyboard-open #highlightEditor:has(#markNote:not([hidden])) .mark-more {display:none}
 body.keyboard-open #highlightEditor #markNote {height:44px;min-height:36px;max-height:52px;padding:4px 8px;margin-top:2px}
+/* While he writes a note the tabs leave: they stood between the note and the keyboard. */
+body.keyboard-open.mark-bar-open {--tabs-height:0px}
+body.keyboard-open.mark-bar-open #bottomSlot #appTabs:not([hidden]) {display:none}
 /* Keyboard viewport sizing stays independent of floating #markBar. */
 body.mark-bar-open #mcqViewport {padding-bottom:0}
 

@@ -555,7 +555,7 @@
     const controls={};
     for(const day of span)merge(controls,day.c);
     const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
-    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,
+    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
       omitted:{localRows:source.omitted||0,days:0,weeks:0},days};
   }
   function serialize(out,usage){
@@ -625,21 +625,25 @@
     if(!week||!week.sittings)row('Study time',usage?.days?'No study time recorded on this device yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
-      row('Study time',duration(week.activeSec)+' in '+days+(days===1?' day':' days'));
+      // One total and its parts. The way between them, lists and menus, stands by itself.
+      const m=usage.lastSeven.minutes;
+      row('Study time',duration((m.reading+m.questions)*60)+' in '+days+(days===1?' day':' days'));
+      if(m.reading&&m.questions)row('Of it',[m.reading+' min reading',m.questions+' min on questions']);
+      if(m.around)row('Lists, menus, search',m.around+' min');
       const count=week.sittings,typical=week.medianSittingSec;
       row('Study pattern',count+(count===1?' sitting':' sittings')+
         (typical==null?'':(count===1?' of ':', usually ')+duration(typical)));
       if(week.medianQuestionSec!=null||week.medianAfterWrongSec!=null)
         row('Usual time',[[week.medianQuestionSec,'on a question'],[week.medianAfterWrongSec,'on the reason after a miss']]
           .filter(([n])=>n!=null).map(([n,what])=>n+' s '+what));
-      const m=usage.lastSeven.minutes;
-      if(m.reading||m.questions||m.around)row('Recorded minutes',m.reading+' reading · '+m.questions+' questions · '+m.around+' elsewhere');
       if(week.medianAfterWrongSec!=null)row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
       if(usage.lastSeven.crossedRight>0)row('Crossed out the right answer',usage.lastSeven.crossedRight);
       const searches=usage.lastSeven.searches?.length;
       if(searches)row('Searches that led nowhere',usage.lastSeven.searchesToCheck+' of '+searches);
     }
     if(usage?.recordedSince)row('Recording began',usage.recordedSince.split('-').reverse().join('.'));
+    const gone=usage?.logLost?.at(-1);
+    if(gone)row('Earlier log lost',['This device removed the log up to '+gone.d.split('-').reverse().join('.')+': '+gone.days+(gone.days===1?' day, ':' days, ')+gone.steps+' steps.','A file you saved before then still holds it.']);
     if(result?.firstByHour){
       const parts=['Night','Morning','Afternoon','Evening'].map(name=>({name,right:0,tries:0}));
       for(const [hour,x]of entries(result.firstByHour)){

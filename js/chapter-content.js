@@ -1086,8 +1086,11 @@ function wrapInlineCitations(root,opts={}){
       const innerLinks=[...frag.querySelectorAll('a[href]')].filter(a=>!a.classList.contains('study-abbr')&&!a.hasAttribute('data-standalone-link')&&a.getAttribute('role')!=='button'&&!a.querySelector('img'));
       if(!innerLinks.length&&!(plain&&PLAIN_LOCATOR.test(frag.textContent)))continue;
       if(frag.querySelector('.inline-cite-group,.study-source-cite,button,input,details,summary,cite'))continue;
+      const words=text=>text.replace(glueWords,'').replace(heGlue,'').replace(/[\s\d.,;:/–—−\-·+&()\[\]'’"״׳ו]/gu,'');
+      // "(Osteoporosis)" that opens the Study page of that name shows the way on. It is no source and stays in sight.
+      if(innerLinks.some(a=>/^[^#]*[?&]chapter=H?\d+s(?!\w)/.test(a.getAttribute('href'))&&words(a.textContent).length>3))continue;
       for(const a of innerLinks)a.remove();
-      const rest=frag.textContent.replace(glueWords,'').replace(heGlue,'').replace(/[\s\d.,;:/–—−\-·+&()\[\]'’"״׳ו]/gu,'');
+      const rest=words(frag.textContent);
       if(rest.length>3)continue;
       // Allow sibling spans belonging to the same mark-unit (same data-unit ID); extractContents preserves data-unit on split pieces.
       const u1=st[0].parentElement?.closest('span[data-unit]'),u2=en[0].parentElement?.closest('span[data-unit]');

@@ -2123,6 +2123,11 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & :is(td,th) li+li {margin-block-start:5px}
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
 }
+/* The table that opens a fold of the same name stands right under that name. */
+#copy .reading-table-frame:not([hidden]):has(> .reading-table-title > .reading-table-subject[hidden]) {
+  margin-block-start:0;
+  & > .reading-table-title {margin-block-end:4px}
+}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-columns="1"] {table-layout:fixed}
 /* A raised letter or number does not push its line apart. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(thead th,.row-band,.cell-value) sup {line-height:0}
@@ -2296,6 +2301,14 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid td[data-paired-fields] .row-band {display:block;padding:7px 8px;background:var(--table-head);margin:0 0 4px}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name {background:var(--pale)}
+/* A name with words beside it: the name is bold, the words are plain. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name[data-row-name-lead] {font-weight:400}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name strong {font-weight:700}
+/* In a table that stands as rows, the name in a first cell with more lines looks like the names above and below it. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid:not(.visual-cards) [data-row-title-detail] {background:var(--pale)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid:not(.visual-cards) [data-row-title-detail] .row-band {
+  padding:0;margin-block-end:5px;background:none;color:inherit;font:inherit;
+}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .reading-more-row td {padding-block:0}
 
 body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 9px;border-inline-start:2px solid var(--amber);color:var(--ink);background:var(--amber-bg);font:400 13px/1.45 var(--ui)!important}
