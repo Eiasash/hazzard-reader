@@ -17773,7 +17773,7 @@
     "id": "mcq-12bd8ee2ecd178423b7bd568",
     "sourceIndex": 222,
     "kind": "practice",
-    "q": "A 79-year-old woman with longstanding hypertension usually has a pressure of 180/94 mm Hg. The morning after treatment intensification, seated pressure is 142/80 before breakfast and 128/72 an hour later with dizziness. Standing pressure stays at 116/66 for 3 minutes. Pulse remains 76. Which interpretation fits?",
+    "q": "A 79-year-old woman with longstanding hypertension usually has a pressure of 180/94 mm Hg. The morning after treatment intensification, seated pressure is 142/80 before breakfast and 128/72 an hour later with dizziness. She then stands, and the pressure stays at 116/66 for 3 minutes. Pulse remains 76. Which interpretation fits?",
     "o": [
       "The upright fall meets orthostatic criteria",
       "The meal-related fall meets diagnostic limits",
@@ -17785,7 +17785,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic hypertension can shift the lower limit of cerebral autoregulation upward. A sudden reduction to 128/72 mm Hg may then reduce cerebral blood flow.**\n\n**A. The upright fall meets orthostatic criteria.** Standing lowered pressure by 12 systolic and 6 diastolic, short of the respective thresholds of 20 and 10 mm Hg.\n**B. The meal-related fall meets diagnostic limits.** Her seated systolic pressure fell by 14 mm Hg within the first hour, short of the required 20 mm Hg within 2 hours.\n**C. She has a higher cerebral perfusion threshold.** The fall from her usual systolic pressure of 180 to 128 can impair cerebral perfusion even at an apparently normal pressure.\n**D. Her pulse suggests a cardioinhibitory reflex.** A cardioinhibitory episode features slowing of the heart, whereas her pulse stayed at 76 during the dizziness.\n\nTrap: The meal-related fall is measured from the prebreakfast pressure of 142, so the change from her usual 180 overstates it.\n\nReference · Hazzard 8e, ch. 45, pp. 667–669. Harrison 22e, ch. 318, p. 2344, Figure 318-1. Juraschek et al., Hypertension 2024, Treatment Goal and Orthostatic Hypotension, PMID 38205630.",
+    "explanation": "**Chronic hypertension can shift the lower limit of cerebral autoregulation upward. A sudden reduction to 128/72 mm Hg may then reduce cerebral blood flow.**\n\n**A. The upright fall meets orthostatic criteria.** She stands up an hour after breakfast, so the fall counts from 128/72. It is 12 systolic and 6 diastolic, below the limits of 20 and 10 mm Hg.\n**B. The meal-related fall meets diagnostic limits.** Her seated systolic pressure fell by 14 mm Hg within the first hour, short of the required 20 mm Hg within 2 hours.\n**C. She has a higher cerebral perfusion threshold.** The fall from her usual systolic pressure of 180 to 128 can impair cerebral perfusion even at an apparently normal pressure.\n**D. Her pulse suggests a cardioinhibitory reflex.** A cardioinhibitory episode features slowing of the heart, whereas her pulse stayed at 76 during the dizziness.\n\nTrap: The meal-related fall is measured from the prebreakfast pressure of 142, so the change from her usual 180 overstates it.\n\nReference · Hazzard 8e, ch. 45, pp. 667–669. Harrison 22e, ch. 318, p. 2344, Figure 318-1. Juraschek et al., Hypertension 2024, Treatment Goal and Orthostatic Hypotension, PMID 38205630.",
     "ref": "Hazzard 8e, ch. 45, pp. 667–669. Harrison 22e, ch. 318, p. 2344, Figure 318-1. Juraschek et al., Hypertension 2024, Treatment Goal and Orthostatic Hypotension, PMID 38205630",
     "images": [],
     "topic": 46,
@@ -17794,19 +17794,18 @@
     "chapterTitle": "Syncope and Dizziness",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-40",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45",
-      "locator": "Hazzard 8e, ch. 45, pp. 667–669. Harrison 22e, ch. 318, p. 2344, Figure 318-1. Juraschek et al., Hypertension 2024, Treatment Goal and Orthostatic Hypotension, PMID 38205630",
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, p. 667",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T09:08:36+00:00"
+      "release": "v1086",
+      "changedAt": "2026-12-27T04:42:36+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The upright fall meets orthostatic criteria.** Standing lowered pressure by 12 systolic and 6 diastolic, short of the respective thresholds of 20 and 10 mm Hg."
+          "body": ". The upright fall meets orthostatic criteria.** She stands up an hour after breakfast, so the fall counts from 128/72. It is 12 systolic and 6 diastolic, below the limits of 20 and 10 mm Hg."
         }
       ],
       [
@@ -114661,7 +114660,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Fainting while urinating after sitting down suggests micturition syncope, a situational reflex that can slow the heart or lower pressure.**\n\n**A. Cardiac arrhythmia.** Arrhythmia comes without warning and does not depend on the situation. He sweats first, and both events came during urination.\n**B. Carotid sinus hypersensitivity.** Mechanical neck pressure or head turning would support this reflex, whereas the consistent trigger is urination.\n**C. Orthostatic hypotension from tamsulosin.** The drug increases orthostatic risk, but he remains well after standing and collapses during seated voiding.\n**D. Micturition syncope.** Reflex syncope on voiding fits sweating before and quick recovery after. Advise sitting to urinate, rising slowly and avoiding a very full bladder, and review tamsulosin.\n\nTrap: Tamsulosin can cause orthostatic hypotension, but he tolerates the walk to the bathroom without symptoms.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 668, 669 and World Guidelines for Falls Prevention 2022, Cardiovascular assessment.",
+    "explanation": "**Fainting while urinating after sitting down suggests micturition syncope, a situational reflex that can slow the heart or lower pressure.**\n\n**A. Cardiac arrhythmia.** An arrhythmia would be likelier if he dropped without any warning, after palpitations, chest pain or breathlessness, or with an abnormal electrocardiogram. He sweats first, faints only while urinating, and his electrocardiogram is normal.\n**B. Carotid sinus hypersensitivity.** Mechanical neck pressure or head turning would support this reflex, whereas the consistent trigger is urination.\n**C. Orthostatic hypotension from tamsulosin.** The drug increases orthostatic risk, but he remains well after standing and collapses during seated voiding.\n**D. Micturition syncope.** Sweating before the faint and quick recovery after it fit a reflex, and passing urine is the trigger. He already sits to urinate, so teach him to lie down as soon as he feels the warning, and review tamsulosin.\n\nTrap: Tamsulosin can cause orthostatic hypotension, but he tolerates the walk to the bathroom without symptoms.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 668, 669 and World Guidelines for Falls Prevention 2022, Cardiovascular assessment.",
     "ref": "Hazzard 8e, Ch. 45, pp. 667, 668, 669 and World Guidelines for Falls Prevention 2022, Cardiovascular assessment",
     "images": [],
     "topic": 4,
@@ -114683,7 +114682,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiac arrhythmia.** Arrhythmia comes without warning and does not depend on the situation. He sweats first, and both events came during urination."
+          "body": ". Cardiac arrhythmia.** An arrhythmia would be likelier if he dropped without any warning, after palpitations, chest pain or breathlessness, or with an abnormal electrocardiogram. He sweats first, faints only while urinating, and his electrocardiogram is normal."
         }
       ],
       [
@@ -114704,7 +114703,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Micturition syncope.** Reflex syncope on voiding fits sweating before and quick recovery after. Advise sitting to urinate, rising slowly and avoiding a very full bladder, and review tamsulosin."
+          "body": ". Micturition syncope.** Sweating before the faint and quick recovery after it fit a reflex, and passing urine is the trigger. He already sits to urinate, so teach him to lie down as soon as he feels the warning, and review tamsulosin."
         }
       ]
     ],
@@ -115694,7 +115693,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A transient ischemic attack or stroke within the preceding 3 months is a contraindication to carotid sinus massage. Continue the syncope evaluation without this maneuver for now.**\n\n**A. Defer the massage if a bruit is heard.** A bruit calls for a careful assessment of stroke risk. A normal neck examination does not cancel an attack 6 weeks ago.\n**B. Perform the massage if carotid imaging is normal.** Reassuring arterial imaging would not erase the transient ischemic attack within the preceding 3 months.\n**C. Defer the massage until 3 months have passed.** Six weeks falls within the 3-month exclusion period despite complete clinical recovery.\n**D. Perform the massage with continuous monitoring.** Monitoring is normally necessary but does not remove the recent cerebrovascular contraindication.\n\nTrap: Continuous monitoring can detect the reflex response but cannot remove the contraindication imposed by a recent transient ischemic attack.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM.",
+    "explanation": "**A transient ischemic attack or stroke within the preceding 3 months is a contraindication to carotid sinus massage. Continue the syncope evaluation without this maneuver for now.**\n\n**A. Defer the massage if a bruit is heard.** A carotid bruit is a reason to avoid the massage too, but his neck examination is normal. The attack 6 weeks ago rules the massage out for now, with or without a bruit.\n**B. Perform the massage if carotid imaging is normal.** Reassuring arterial imaging would not erase the transient ischemic attack within the preceding 3 months.\n**C. Defer the massage until 3 months have passed.** Six weeks falls within the 3-month exclusion period despite complete clinical recovery.\n**D. Perform the massage with continuous monitoring.** Monitoring is normally necessary but does not remove the recent cerebrovascular contraindication.\n\nTrap: Continuous monitoring can detect the reflex response but cannot remove the contraindication imposed by a recent transient ischemic attack.\n\nKey note: Hazzard keeps carotid massage away from anyone with a carotid bruit. A newer consortium statement no longer counts a bruit as a contraindication and asks for a careful assessment of the stroke risk instead. Both exclude him because of his recent attack.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM.",
     "ref": "Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM",
     "images": [],
     "topic": 46,
@@ -115718,7 +115717,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer the massage if a bruit is heard.** A bruit calls for a careful assessment of stroke risk. A normal neck examination does not cancel an attack 6 weeks ago."
+          "body": ". Defer the massage if a bruit is heard.** A carotid bruit is a reason to avoid the massage too, but his neck examination is normal. The attack 6 weeks ago rules the massage out for now, with or without a bruit."
         }
       ],
       [
@@ -115768,7 +115767,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuous monitoring can detect the reflex response but cannot remove the contraindication imposed by a recent transient ischemic attack.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM."
+        "text": "\nTrap: Continuous monitoring can detect the reflex response but cannot remove the contraindication imposed by a recent transient ischemic attack.\n\nKey note: Hazzard keeps carotid massage away from anyone with a carotid bruit. A newer consortium statement no longer counts a bruit as a contraindication and asks for a careful assessment of the stroke risk instead. Both exclude him because of his recent attack.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM."
       }
     ],
     "content_changed": true
@@ -148514,7 +148513,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange ambulatory blood pressure monitoring with a symptom diary. Pressure drops after meals or exercise can be missed in clinic.**\n\n**A. Ambulatory blood pressure monitoring.** It shows whether blood pressure is low during the episodes and high at other times. The timing or dose of her treatment can then be adjusted.\n**B. Ambulatory Holter monitoring.** Holter monitoring looks for pauses and tachyarrhythmias. It would be preferred if palpitations preceded each episode.\n**C. Transthoracic echocardiography.** Echocardiography looks for structural heart disease. It would come first if she had a murmur of aortic stenosis or exertional syncope.\n**D. Head-up tilt table testing.** Tilt testing provokes reflex syncope. It would fit fainting after prolonged standing.\n\nTrap: Ambulatory Holter monitoring can capture an abnormal rhythm. Her episodes after breakfast and exercise suggest checking for a fall in pressure at those times first.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 672, 675 and American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Practical steps.",
+    "explanation": "**Arrange ambulatory blood pressure monitoring with a symptom diary. Pressure drops after meals or exercise can be missed in clinic.**\n\n**A. Ambulatory blood pressure monitoring.** It shows whether blood pressure is low during the episodes and high at other times. The timing or dose of her treatment can then be adjusted.\n**B. Ambulatory Holter monitoring.** Holter monitoring looks for pauses and tachyarrhythmias. It would be preferred if palpitations preceded each episode.\n**C. Transthoracic echocardiography.** Echocardiography looks for structural heart disease. It would come first with a suspicious murmur or a faint during effort. Hers come after the class, not during it, and after breakfast, which points to a fall in pressure.\n**D. Head-up tilt table testing.** Tilt testing provokes reflex syncope. It would fit fainting after prolonged standing.\n\nTrap: Ambulatory Holter monitoring can capture an abnormal rhythm. Her episodes after breakfast and exercise suggest checking for a fall in pressure at those times first.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 672, 675 and American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Practical steps, and European Society of Cardiology syncope guidelines 2018, PDF p. 29.",
     "ref": "Hazzard 8e, Ch. 45, pp. 668, 672, 675 and American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Practical steps",
     "images": [],
     "topic": 46,
@@ -148553,7 +148552,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transthoracic echocardiography.** Echocardiography looks for structural heart disease. It would come first if she had a murmur of aortic stenosis or exertional syncope."
+          "body": ". Transthoracic echocardiography.** Echocardiography looks for structural heart disease. It would come first with a suspicious murmur or a faint during effort. Hers come after the class, not during it, and after breakfast, which points to a fall in pressure."
         }
       ],
       [
@@ -148589,7 +148588,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ambulatory Holter monitoring can capture an abnormal rhythm. Her episodes after breakfast and exercise suggest checking for a fall in pressure at those times first.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 672, 675 and American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Practical steps."
+        "text": "\nTrap: Ambulatory Holter monitoring can capture an abnormal rhythm. Her episodes after breakfast and exercise suggest checking for a fall in pressure at those times first.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 672, 675 and American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Practical steps, and European Society of Cardiology syncope guidelines 2018, PDF p. 29."
       }
     ],
     "content_changed": true
@@ -187428,7 +187427,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A change in head position can trigger sudden spinning in benign paroxysmal positional vertigo. Each spell typically lasts less than a minute.**\n\n**A. Benign Paroxysmal Positional Vertigo מופיע באופן פתאומי, לפעמים לאחר תנועה חדה עם הראש.** Moving the head shifts loose particles in a semicircular canal. Brief spinning with rotatory nystagmus during positional testing supports the diagnosis.\n**B. ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks of 20 minutes to 12 hours, not daily vertigo. Hearing can worsen during attacks and improve between them.\n**C. ב - Acoustic Neuroma החולה מתלונן בדרך כלל על TRUE VERTIGO.** Look for gradual unilateral hearing loss, especially at high frequencies. Slow vestibular loss allows compensation, making true vertigo less typical.\n**D. ב- Recurrent Vestibulopathy ניתן למצוא ירידה ניכרת בשמיעה באוזן אחת.** Recurrent vestibulopathy causes episodes of vertigo lasting hours. Marked unilateral hearing loss should prompt evaluation for Ménière disease or a vestibular schwannoma.\n\nTrap: A vestibular schwannoma grows slowly enough for the brain to compensate. Progressive hearing loss is a better clue than sudden spinning.\n\n\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164; Lopez-Escamez et al., Diagnostic criteria for Ménière’s disease, Journal of Vestibular Research 2015, abstract.",
+    "explanation": "**Benign paroxysmal positional vertigo starts suddenly when the head moves and typically lasts less than a minute. Ménière disease comes in attacks, acoustic neuroma typically gives no true vertigo, and recurrent vestibulopathy spares the hearing.**\n\n**A. Benign Paroxysmal Positional Vertigo מופיע באופן פתאומי, לפעמים לאחר תנועה חדה עם הראש.** Moving the head shifts loose particles in a semicircular canal. Brief spinning with rotatory nystagmus during positional testing supports the diagnosis.\n**B. ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks of 20 minutes to 12 hours, not daily vertigo. Hearing can worsen during attacks and improve between them. Dizziness that is there every day has other causes, such as several senses failing together, a stroke, peripheral neuropathy, a medicine or deconditioning.\n**C. ב - Acoustic Neuroma החולה מתלונן בדרך כלל על TRUE VERTIGO.** An acoustic neuroma typically gives no true vertigo, because it grows slowly and the brain compensates. Suspect it when hearing fades gradually in one ear, above all in the high frequencies.\n**D. ב- Recurrent Vestibulopathy ניתן למצוא ירידה ניכרת בשמיעה באוזן אחת.** Recurrent vestibulopathy gives attacks of vertigo that last hours, without the hearing loss of Ménière disease. A clear loss of hearing in one ear would fit Ménière disease in the low frequencies and an acoustic neuroma in the high ones.\n\nTrap: It is tempting to expect spinning from a tumor of the balance nerve. But it grows so slowly that the brain compensates, and fading hearing in one ear is the better clue.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164; Lopez-Escamez et al., Diagnostic criteria for Ménière’s disease, Journal of Vestibular Research 2015, abstract.",
     "ref": "Hazzard 7e · p. 753-755",
     "images": [],
     "topic": 46,
@@ -187459,27 +187458,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks of 20 minutes to 12 hours, not daily vertigo. Hearing can worsen during attacks and improve between them."
+          "body": ". ב- Ménière Disease הסחרחורת היא ממושכת ויומיומית.** Ménière disease causes separate attacks of 20 minutes to 12 hours, not daily vertigo. Hearing can worsen during attacks and improve between them. Dizziness that is there every day has other causes, such as several senses failing together, a stroke, peripheral neuropathy, a medicine or deconditioning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ב - Acoustic Neuroma החולה מתלונן בדרך כלל על TRUE VERTIGO.** Look for gradual unilateral hearing loss, especially at high frequencies. Slow vestibular loss allows compensation, making true vertigo less typical."
+          "body": ". ב - Acoustic Neuroma החולה מתלונן בדרך כלל על TRUE VERTIGO.** An acoustic neuroma typically gives no true vertigo, because it grows slowly and the brain compensates. Suspect it when hearing fades gradually in one ear, above all in the high frequencies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ב- Recurrent Vestibulopathy ניתן למצוא ירידה ניכרת בשמיעה באוזן אחת.** Recurrent vestibulopathy causes episodes of vertigo lasting hours. Marked unilateral hearing loss should prompt evaluation for Ménière disease or a vestibular schwannoma."
+          "body": ". ב- Recurrent Vestibulopathy ניתן למצוא ירידה ניכרת בשמיעה באוזן אחת.** Recurrent vestibulopathy gives attacks of vertigo that last hours, without the hearing loss of Ménière disease. A clear loss of hearing in one ear would fit Ménière disease in the low frequencies and an acoustic neuroma in the high ones."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A change in head position can trigger sudden spinning in benign paroxysmal positional vertigo. Each spell typically lasts less than a minute.**\n"
+        "text": "**Benign paroxysmal positional vertigo starts suddenly when the head moves and typically lasts less than a minute. Ménière disease comes in attacks, acoustic neuroma typically gives no true vertigo, and recurrent vestibulopathy spares the hearing.**\n"
       },
       {
         "options": [
@@ -187502,7 +187501,7 @@
         ]
       },
       {
-        "text": "\nTrap: A vestibular schwannoma grows slowly enough for the brain to compensate. Progressive hearing loss is a better clue than sudden spinning.\n\n\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164; Lopez-Escamez et al., Diagnostic criteria for Ménière’s disease, Journal of Vestibular Research 2015, abstract."
+        "text": "\nTrap: It is tempting to expect spinning from a tumor of the balance nerve. But it grows so slowly that the brain compensates, and fading hearing in one ear is the better clue.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 670, 673–674, 676 (exam list cited 7th ed., pp. 753–755); Harrison's Principles of Internal Medicine, 22nd ed., Ch. 24, p. 164; Lopez-Escamez et al., Diagnostic criteria for Ménière’s disease, Journal of Vestibular Research 2015, abstract."
       }
     ]
   },
@@ -189938,7 +189937,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Check for gastrointestinal bleeding with a rectal examination while addressing her low blood pressure. Anemia and disproportionately high blood urea nitrogen strengthen suspicion of an upper tract source.**\n\n**A. בדיקה רקטלית בשאלה של דימום ממערכת העיכול.** Ibuprofen increases the concern for ulcer bleeding, and a blood urea nitrogen to creatinine ratio above 20:1 usually indicates an upper gastrointestinal source, which her ratio well exceeds. Stool on examination may reveal melena even without a history of vomiting blood.\n**B. אקו לב בשאלה של AORTIC STENOSIS.** No murmur or exertional trigger is described, and valve obstruction alone would not account for the anemia. An echocardiogram is warranted when a suspicious murmur is heard.\n**C. CT אנגיו של הריאות בחשד לתסחיף ריאתי.** Tachycardia and collapse can occur with pulmonary embolism, but no new dyspnea is described and the anemia needs an explanation. Imaging for embolism is needed when its clinical probability is high, or when the probability is low but the d-dimer is positive.\n**D. אנמנזה מכוונת בחשד להתעמרות על ידי בעלה.** A safety history may be appropriate, but the immediate priority is possible bleeding with circulatory compromise.\n\nTrap: Waiting for visible blood before investigating a gastrointestinal source could delay recognition of a bleed presenting as a faint.\n\nReference · Hazzard 8e, Ch. 45, pp. 672–673; Ch. 85, pp. 1331–1332; Ch. 84, p. 1312; Hazzard 8e, p. 722; Hazzard 8e, p. 1519.",
+    "explanation": "**Her faint, fast pulse, low pressure and anemia suggest bleeding, and a BUN more than 20 times the creatinine usually means an upper gastrointestinal source. Look for melena with a rectal examination while her circulation is treated.**\n\n**A. בדיקה רקטלית בשאלה של דימום ממערכת העיכול.** Ibuprofen increases the concern for ulcer bleeding, and a blood urea nitrogen to creatinine ratio above 20:1 usually indicates an upper gastrointestinal source, which her ratio well exceeds. Stool on examination may reveal melena even without a history of vomiting blood.\n**B. אקו לב בשאלה של AORTIC STENOSIS.** No murmur or exertional trigger is described, and valve obstruction alone would not account for the anemia. An echocardiogram is warranted when a suspicious murmur is heard.\n**C. CT אנגיו של הריאות בחשד לתסחיף ריאתי.** Tachycardia and collapse can occur with pulmonary embolism, but no new dyspnea is described and the anemia needs an explanation. Imaging for embolism is needed when its clinical probability is high, or when the probability is low but the d-dimer is positive.\n**D. אנמנזה מכוונת בחשד להתעמרות על ידי בעלה.** Her low pressure and probable bleeding come first. Once she is stable, she can be asked about her safety at home, alone and without her husband. Injuries to the left cheek, the neck or the ears would raise the suspicion of abuse.\n\nTrap: Waiting for visible blood before investigating a gastrointestinal source could delay recognition of a bleed presenting as a faint.\n\nReference · Hazzard 8e, Ch. 45, pp. 672–673; Ch. 85, pp. 1331–1332; Ch. 84, p. 1312; Hazzard 8e, p. 722; Hazzard 8e, p. 1519.",
     "ref": "GRS — Syncope + Gastroenterology",
     "images": [],
     "topic": 46,
@@ -190018,13 +190017,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אנמנזה מכוונת בחשד להתעמרות על ידי בעלה.** A safety history may be appropriate, but the immediate priority is possible bleeding with circulatory compromise."
+          "body": ". אנמנזה מכוונת בחשד להתעמרות על ידי בעלה.** Her low pressure and probable bleeding come first. Once she is stable, she can be asked about her safety at home, alone and without her husband. Injuries to the left cheek, the neck or the ears would raise the suspicion of abuse."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Check for gastrointestinal bleeding with a rectal examination while addressing her low blood pressure. Anemia and disproportionately high blood urea nitrogen strengthen suspicion of an upper tract source.**\n"
+        "text": "**Her faint, fast pulse, low pressure and anemia suggest bleeding, and a BUN more than 20 times the creatinine usually means an upper gastrointestinal source. Look for melena with a rectal examination while her circulation is treated.**\n"
       },
       {
         "options": [
@@ -210859,7 +210858,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**After a meal, blood pools in the splanchnic circulation. Dizziness can follow when sympathetic compensation fails to maintain blood pressure.**\n\n**A. עליה בהחזר הורידי ללב.** Pooling in the abdomen reduces venous return to the heart, reversing the proposed direction.\n**B. ירידה בפעילות הפרא-סימפטטית.** Reduced parasympathetic activity can be part of the normal compensatory response. The problem is an inadequate sympathetic response.\n**C. אפקט וזוקונסטריקטורי של אינסולין על כלי הדם של מערכת העיכול.** Insulin and other gut peptides may dilate vessels after a meal and contribute to hypotension.\n**D. הצטברות דם במערכת הספלנכנית.** Measure systolic pressure before and after lunch. A drop of at least 20 mm Hg within two hours supports postprandial hypotension.\n\nTrap: Blood moving into the abdominal circulation does not mean more blood returns to the heart. Venous return and cardiac filling can fall.\n\nReference · Hazzard 8e, ch. 45, pp. 666, 668.",
+    "explanation": "**After a meal, blood pools in the splanchnic circulation. Dizziness can follow when sympathetic compensation fails to maintain blood pressure.**\n\n**A. עליה בהחזר הורידי ללב.** Pooling in the abdomen reduces venous return to the heart, reversing the proposed direction.\n**B. ירידה בפעילות הפרא-סימפטטית.** Reduced parasympathetic activity can be part of the normal compensatory response. The problem is an inadequate sympathetic response.\n**C. אפקט וזוקונסטריקטורי של אינסולין על כלי הדם של מערכת העיכול.** Insulin and other gut peptides may dilate vessels after a meal and contribute to hypotension.\n**D. הצטברות דם במערכת הספלנכנית.** Her dizziness comes about an hour after lunch, inside the 2 hours in which the pressure falls after a meal. A systolic drop of at least 20 mm Hg in that time supports postprandial hypotension.\n\nTrap: It is tempting to blame the parasympathetic system, because autonomic failure goes with this hypotension. But less vagal activity speeds the heart and limits the fall, and what is missing is the sympathetic response.\n\nReference · Hazzard 8e, ch. 45, pp. 666, 668.",
     "ref": "Hazzard 8e · p. 668",
     "images": [],
     "topic": 46,
@@ -210899,7 +210898,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הצטברות דם במערכת הספלנכנית.** Measure systolic pressure before and after lunch. A drop of at least 20 mm Hg within two hours supports postprandial hypotension."
+          "body": ". הצטברות דם במערכת הספלנכנית.** Her dizziness comes about an hour after lunch, inside the 2 hours in which the pressure falls after a meal. A systolic drop of at least 20 mm Hg in that time supports postprandial hypotension."
         }
       ]
     ],
@@ -210928,7 +210927,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blood moving into the abdominal circulation does not mean more blood returns to the heart. Venous return and cardiac filling can fall.\n\nReference · Hazzard 8e, ch. 45, pp. 666, 668."
+        "text": "\nTrap: It is tempting to blame the parasympathetic system, because autonomic failure goes with this hypotension. But less vagal activity speeds the heart and limits the fall, and what is missing is the sympathetic response.\n\nReference · Hazzard 8e, ch. 45, pp. 666, 668."
       }
     ]
   },
@@ -215339,7 +215338,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Her diastolic pressure falls 15 mm Hg on standing, enough for orthostatic hypotension. Sleeping with the head of the bed raised 30 to 45 degrees may help.**\n\n**A. שינה עם הרמה של הראש בזווית של 30-45 מעלות.** Sleeping with the head raised reduces urine output overnight, so she keeps more fluid in the circulation and her pressure falls less when she stands.\n**B. להימנע מסביבה קרה.** Heat can aggravate orthostatic symptoms. Protecting against cold is more relevant for someone with Raynaud phenomenon.\n**C. הגבלת צריכת מלח.** Salt can help expand circulating volume when appropriate. Restricting salt is usually advice for hypertension.\n**D. להימנע מקפה ועישון.** Morning caffeine can sometimes help severe orthostatic symptoms. Avoiding caffeine later in the day is advice for better sleep.\n\nTrap: The small systolic change can distract from the fall in diastolic pressure. A diastolic drop of at least 10 mm Hg is sufficient on its own.\n\nReference · Hazzard 8e, ch. 45, pp. 667, 675; Hazzard 8e, pp. 661, 1225; Harrison 22e, p. 2178; Wieling et al., Lancet Neurology 2022;21:735–746.",
+    "explanation": "**Her diastolic pressure falls 15 mm Hg on standing, enough for orthostatic hypotension. Sleeping with the head of the bed raised 30 to 45 degrees may help.**\n\n**A. שינה עם הרמה של הראש בזווית של 30-45 מעלות.** Sleeping with the head raised reduces urine output overnight, so she keeps more fluid in the circulation and her pressure falls less when she stands.\n**B. להימנע מסביבה קרה.** Heat can aggravate orthostatic symptoms. Protecting against cold is more relevant for someone with Raynaud phenomenon.\n**C. הגבלת צריכת מלח.** Salt can help expand circulating volume when appropriate. Restricting salt is usually advice for hypertension.\n**D. להימנע מקפה ועישון.** Morning caffeine can sometimes help severe orthostatic symptoms. Avoiding caffeine later in the day is advice for better sleep.\n\nTrap: The small systolic change can distract from the fall in diastolic pressure. A diastolic drop of at least 10 mm Hg is sufficient on its own.\n\nCurrent practice: The American Heart Association (2024) asks for the whole bed tilted at least 12 degrees, and judges that impractical, poorly tolerated and unsafe. The European guideline (2018) still advises a tilt of more than 10 degrees. Before any of this, stop or reduce a medicine that lowers her standing pressure.\n\nReference · Hazzard 8e, ch. 45, pp. 667, 675; Hazzard 8e, pp. 661, 1225; Harrison 22e, p. 2178; Wieling et al., Lancet Neurology 2022;21:735–746; American Heart Association scientific statement on orthostatic hypotension 2024, Practical steps; European Society of Cardiology syncope guidelines 2018, PDF p. 39.",
     "ref": "Hazzard 8e · p. 675",
     "images": [],
     "topic": 46,
@@ -215416,7 +215415,7 @@
         ]
       },
       {
-        "text": "\nTrap: The small systolic change can distract from the fall in diastolic pressure. A diastolic drop of at least 10 mm Hg is sufficient on its own.\n\nReference · Hazzard 8e, ch. 45, pp. 667, 675; Hazzard 8e, pp. 661, 1225; Harrison 22e, p. 2178; Wieling et al., Lancet Neurology 2022;21:735–746."
+        "text": "\nTrap: The small systolic change can distract from the fall in diastolic pressure. A diastolic drop of at least 10 mm Hg is sufficient on its own.\n\nCurrent practice: The American Heart Association (2024) asks for the whole bed tilted at least 12 degrees, and judges that impractical, poorly tolerated and unsafe. The European guideline (2018) still advises a tilt of more than 10 degrees. Before any of this, stop or reduce a medicine that lowers her standing pressure.\n\nReference · Hazzard 8e, ch. 45, pp. 667, 675; Hazzard 8e, pp. 661, 1225; Harrison 22e, p. 2178; Wieling et al., Lancet Neurology 2022;21:735–746; American Heart Association scientific statement on orthostatic hypotension 2024, Practical steps; European Society of Cardiology syncope guidelines 2018, PDF p. 39."
       }
     ]
   },
@@ -236009,7 +236008,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The baroreflex becomes less sensitive, making fainting more likely when standing reduces venous return.**\n\n**A. עלייה ברגישות ה- Osmoreceptors.** Osmoreceptors govern thirst and vasopressin secretion rather than autonomic blood-pressure reflex control. With aging thirst perception falls, while the vasopressin response to hyperosmotic stimuli rises.\n**B. תגובת יתר סימפתטית לשינויי תנוחה.** Standing can produce a greater rise in norepinephrine with age. The increase in heart rate and vascular tone can still be smaller.\n**C. ירידה ברגישות ה-Baroreflex.** Declining baroreflex sensitivity is a hallmark autonomic change of normal aging that impairs rapid blood-pressure buffering during standing, meals, or preload-lowering drugs.\n**D. ירידה באיבוד הנתרן בכליות.** Older adults can waste more salt through the kidneys. Reduced renin and aldosterone make sodium conservation harder.\n\nTrap: Test the pressure response after standing because a resting measurement may miss the problem.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39, pp. 581–582, 586; Ch. 45, pp. 665–666.",
+    "explanation": "**The baroreflex becomes less sensitive, making fainting more likely when standing reduces venous return.**\n\n**A. עלייה ברגישות ה- Osmoreceptors.** Osmoreceptors govern thirst and vasopressin secretion rather than autonomic blood-pressure reflex control. With aging thirst perception falls, while the vasopressin response to hyperosmotic stimuli rises.\n**B. תגובת יתר סימפתטית לשינויי תנוחה.** Standing can produce a greater rise in norepinephrine with age. The increase in heart rate and vascular tone can still be smaller.\n**C. ירידה ברגישות ה-Baroreflex.** Declining baroreflex sensitivity is a hallmark autonomic change of normal aging that impairs rapid blood-pressure buffering during standing, meals, or preload-lowering drugs.\n**D. ירידה באיבוד הנתרן בכליות.** Older adults can waste more salt through the kidneys. Reduced renin and aldosterone make sodium conservation harder.\n\nTrap: It is tempting to choose an exaggerated sympathetic response, because norepinephrine rises more on standing in old age. But the heart and the vessels respond to it less, so the pressure is held less well.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39, pp. 581–582, 586; Ch. 45, pp. 665–666.",
     "ref": "Hazzard 8e · p. 666",
     "images": [],
     "topic": 46,
@@ -236078,7 +236077,7 @@
         ]
       },
       {
-        "text": "\nTrap: Test the pressure response after standing because a resting measurement may miss the problem.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39, pp. 581–582, 586; Ch. 45, pp. 665–666."
+        "text": "\nTrap: It is tempting to choose an exaggerated sympathetic response, because norepinephrine rises more on standing in old age. But the heart and the vessels respond to it less, so the pressure is held less well.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39, pp. 581–582, 586; Ch. 45, pp. 665–666."
       }
     ]
   },
@@ -732792,7 +732791,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**He can go home with advice to avoid straining and with someone to observe him. Sweating and nausea before the faint suggest a reflex mechanism.**\n\n**A. Discharge him with a wearable rhythm recorder.** Recording suits a faint that stays unexplained or comes without a trigger. His has a clear cause.\n**B. Discharge him with advice to avoid triggers.** He recovered fully and his cardiac evaluation is reassuring. Confirm that his daughter can watch him and that he can stay hydrated.\n**C. Admit him for a day of close observation.** Admission for at least 24 hours suits recurrent episodes or a person who has nobody to watch over him. His daughter lives with him.\n**D. Admit him for an echo and monitoring.** This suits fainting with a new murmur, on exertion or with an abnormal tracing. His examination and electrocardiogram are normal.\n\nTrap: Close observation in hospital matters more if fainting recurs or if no one can stay with him at home.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 671–673.",
+    "explanation": "**He can go home with advice to avoid straining and with someone to observe him. Sweating and nausea before the faint suggest a reflex mechanism.**\n\n**A. Discharge him with a wearable rhythm recorder.** Recording suits a faint that stays unexplained or comes without a trigger. His has a clear cause.\n**B. Discharge him with advice to avoid triggers.** He recovered fully and his cardiac evaluation is reassuring. Confirm that his daughter can watch him and that he can stay hydrated.\n**C. Admit him for a day of close observation.** Admission for at least 24 hours suits recurrent episodes or a person who has nobody to watch over him. His daughter lives with him.\n**D. Admit him for an echo and monitoring.** Fainting while sitting is a reason to admit when nothing explains it, but his straining, sweating and nausea explain a reflex. Admission would suit a new murmur, a faint on exertion or an abnormal tracing. His examination and electrocardiogram are normal.\n\nTrap: Close observation in hospital matters more if fainting recurs or if no one can stay with him at home.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 671–673.",
     "ref": "Hazzard 8e, Ch. 45, pp. 667, 671–673",
     "images": [],
     "topic": 46,
@@ -732832,7 +732831,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Admit him for an echo and monitoring.** This suits fainting with a new murmur, on exertion or with an abnormal tracing. His examination and electrocardiogram are normal."
+          "body": ". Admit him for an echo and monitoring.** Fainting while sitting is a reason to admit when nothing explains it, but his straining, sweating and nausea explain a reflex. Admission would suit a new murmur, a faint on exertion or an abnormal tracing. His examination and electrocardiogram are normal."
         }
       ]
     ],
@@ -736656,7 +736655,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect transient vertebrobasilar ischemia. Double vision and slurred speech during vertigo are brainstem warning signs even when the examination later normalizes.**\n\n**A. Vestibular migraine.** The duration of 20 to 120 minutes overlaps with migraine, so timing alone cannot decide this case.\n**B. Transient ischemia.** Diplopia and dysarthria accompanying the spinning point to impaired blood flow in the posterior circulation.\n**C. Positional vertigo.** Typical attacks follow a change of head position and last under one minute. His last about 40 minutes.\n**D. Meniere disease.** The exam text groups attacks lasting over 120 minutes to 2 days here. Current criteria allow 20 minutes to 12 hours for definite disease.\n\nTrap: Before settling on Meniere disease, ask about fluctuating ear symptoms and hearing loss. The neurological symptoms are more concerning here.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673. López-Escámez et al., Diagnostic criteria for Menière's disease, 2015, PMID 25882471, Abstract.",
+    "explanation": "**Suspect transient vertebrobasilar ischemia. Double vision and slurred speech during vertigo are brainstem warning signs even when the examination later normalizes.**\n\n**A. Vestibular migraine.** Vestibular migraine can also last 20 to 120 minutes, so the time alone does not decide. It would fit attacks with sensitivity to light and sound or a visual aura. Double vision and slurred speech point to the vertebrobasilar arteries instead.\n**B. Transient ischemia.** Diplopia and dysarthria accompanying the spinning point to impaired blood flow in the posterior circulation.\n**C. Positional vertigo.** Typical attacks follow a change of head position and last under one minute. His last about 40 minutes.\n**D. Meniere disease.** Ménière disease would add hearing loss, tinnitus or fullness in one ear, and he reports none of these. On the exam its attacks last more than 120 minutes to 2 days, today 20 minutes to 12 hours.\n\nTrap: It is tempting to call this migraine, because the attacks last 40 minutes and he is well in between. But double vision and slurred speech during the vertigo are warning signs of the brainstem.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673; Harrison 22e, p. 164. López-Escámez et al., Diagnostic criteria for Menière's disease, 2015, PMID 25882471, Abstract.",
     "ref": "Hazzard 8e, Ch. 45, pp. 670, 673",
     "images": [],
     "topic": 46,
@@ -736675,7 +736674,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vestibular migraine.** The duration of 20 to 120 minutes overlaps with migraine, so timing alone cannot decide this case."
+          "body": ". Vestibular migraine.** Vestibular migraine can also last 20 to 120 minutes, so the time alone does not decide. It would fit attacks with sensitivity to light and sound or a visual aura. Double vision and slurred speech point to the vertebrobasilar arteries instead."
         }
       ],
       [
@@ -736696,7 +736695,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Meniere disease.** The exam text groups attacks lasting over 120 minutes to 2 days here. Current criteria allow 20 minutes to 12 hours for definite disease."
+          "body": ". Meniere disease.** Ménière disease would add hearing loss, tinnitus or fullness in one ear, and he reports none of these. On the exam its attacks last more than 120 minutes to 2 days, today 20 minutes to 12 hours."
         }
       ]
     ],
@@ -736725,7 +736724,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before settling on Meniere disease, ask about fluctuating ear symptoms and hearing loss. The neurological symptoms are more concerning here.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673. López-Escámez et al., Diagnostic criteria for Menière's disease, 2015, PMID 25882471, Abstract."
+        "text": "\nTrap: It is tempting to call this migraine, because the attacks last 40 minutes and he is well in between. But double vision and slurred speech during the vertigo are warning signs of the brainstem.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673; Harrison 22e, p. 164. López-Escámez et al., Diagnostic criteria for Menière's disease, 2015, PMID 25882471, Abstract."
       }
     ]
   },
@@ -770933,7 +770932,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Start losartan and check his standing pressure. He needs blood pressure treatment despite the symptomatic drop on standing.**\n\n**A. Losartan.** Monitor for an early worsening of dizziness. Sustained treatment of hypertension may improve blood pressure regulation over time.\n**B. Doxazosin.** Alpha blockers are particularly likely to contribute to orthostatic hypotension, and adding one for urinary symptoms in an older adult can precipitate syncope. He already feels faint on standing.\n**C. Hydrochlorothiazide.** A diuretic can further reduce circulating volume and aggravate his postural dizziness.\n**D. Bisoprolol.** Beta blockade can worsen orthostatic symptoms. His systolic fall of 28 mm Hg exceeds the diagnostic threshold of 20 mm Hg.\n\nTrap: Doxazosin seems to address both his blood pressure and his urinary frequency, but his symptomatic orthostatic hypotension makes alpha blockade hazardous.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–668.",
+    "explanation": "**Start losartan and check his standing pressure. He needs blood pressure treatment despite the symptomatic drop on standing.**\n\n**A. Losartan.** Losartan belongs to the first-line classes, which carry a lower risk of a fall on standing than alpha blockers and beta-blockers. Monitor for an early worsening of dizziness. Sustained treatment of hypertension may improve blood pressure regulation over time.\n**B. Doxazosin.** Alpha blockers are particularly likely to contribute to orthostatic hypotension, and adding one for urinary symptoms in an older adult can precipitate syncope. He already feels faint on standing.\n**C. Hydrochlorothiazide.** Hydrochlorothiazide improves bone density, which speaks for it in osteoporosis. But diuretics can contribute to orthostatic hypotension, and a thiazide adds to his urinary frequency. It would suit a patient with osteoporosis who has neither problem.\n**D. Bisoprolol.** Beta blockade can worsen orthostatic symptoms. His systolic fall of 28 mm Hg exceeds the diagnostic threshold of 20 mm Hg.\n\nTrap: Doxazosin seems to address both his blood pressure and his urinary frequency, but his symptomatic orthostatic hypotension makes alpha blockade hazardous.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–668; Hazzard 8e, Ch. 79, p. 1226, Table 79-4; American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Antihypertensive Classes.",
     "ref": "Hazzard 8e, Ch. 45, pp. 666–668",
     "images": [],
     "topic": 46,
@@ -770952,7 +770951,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Losartan.** Monitor for an early worsening of dizziness. Sustained treatment of hypertension may improve blood pressure regulation over time."
+          "body": ". Losartan.** Losartan belongs to the first-line classes, which carry a lower risk of a fall on standing than alpha blockers and beta-blockers. Monitor for an early worsening of dizziness. Sustained treatment of hypertension may improve blood pressure regulation over time."
         }
       ],
       [
@@ -770966,7 +770965,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hydrochlorothiazide.** A diuretic can further reduce circulating volume and aggravate his postural dizziness."
+          "body": ". Hydrochlorothiazide.** Hydrochlorothiazide improves bone density, which speaks for it in osteoporosis. But diuretics can contribute to orthostatic hypotension, and a thiazide adds to his urinary frequency. It would suit a patient with osteoporosis who has neither problem."
         }
       ],
       [
@@ -771002,7 +771001,7 @@
         ]
       },
       {
-        "text": "\nTrap: Doxazosin seems to address both his blood pressure and his urinary frequency, but his symptomatic orthostatic hypotension makes alpha blockade hazardous.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–668."
+        "text": "\nTrap: Doxazosin seems to address both his blood pressure and his urinary frequency, but his symptomatic orthostatic hypotension makes alpha blockade hazardous.\n\nReference · Hazzard 8e, Ch. 45, pp. 666–668; Hazzard 8e, Ch. 79, p. 1226, Table 79-4; American Heart Association 2024, Orthostatic Hypotension in Adults With Hypertension, Antihypertensive Classes."
       }
     ]
   },
@@ -788458,7 +788457,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**NSAIDs share an ototoxic route to dizziness with aminoglycosides, macrolides, vancomycin analogs and loop diuretics, especially when renal function is impaired.**\n\n**A. Nonsteroidal anti-inflammatory drugs.** They cause dizziness through ototoxicity, and impaired renal function raises the risk by decreasing their clearance.\n**B. Calcium channel blockers.** They do cause dizziness, but by lowering blood pressure to a level at which symptoms occur.\n**C. Tricyclic antidepressants.** They do cause dizziness, but through their sedating and anticholinergic properties.\n**D. Anticonvulsants.** They do cause dizziness, but through a direct effect on the central nervous system.\n\nTrap: Calcium channel blockers can cause dizziness through blood pressure changes, whereas loop diuretics can also damage the inner ear.\n\nReference · Hazzard 8e, Ch. 45, p. 671.",
+    "explanation": "**NSAIDs share an ototoxic route to dizziness with aminoglycosides, macrolides, vancomycin analogs and loop diuretics, especially when renal function is impaired.**\n\n**A. Nonsteroidal anti-inflammatory drugs.** They cause dizziness through ototoxicity, and impaired renal function raises the risk by decreasing their clearance.\n**B. Calcium channel blockers.** They do cause dizziness, but by lowering blood pressure to a level at which symptoms occur.\n**C. Tricyclic antidepressants.** They do cause dizziness, but through their sedating and anticholinergic properties.\n**D. Anticonvulsants.** They do cause dizziness, but through a direct effect on the central nervous system.\n\nTrap: It is tempting to pass over the painkillers, because they are not known for making people dizzy. But NSAIDs can harm the inner ear, whereas calcium channel blockers cause dizziness by lowering the blood pressure.\n\nReference · Hazzard 8e, Ch. 45, p. 671.",
     "ref": "Hazzard 8e, Ch. 45, p. 671",
     "images": [],
     "topic": 46,
@@ -788527,7 +788526,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calcium channel blockers can cause dizziness through blood pressure changes, whereas loop diuretics can also damage the inner ear.\n\nReference · Hazzard 8e, Ch. 45, p. 671."
+        "text": "\nTrap: It is tempting to pass over the painkillers, because they are not known for making people dizzy. But NSAIDs can harm the inner ear, whereas calcium channel blockers cause dizziness by lowering the blood pressure.\n\nReference · Hazzard 8e, Ch. 45, p. 671."
       }
     ],
     "examForm": "fact"
