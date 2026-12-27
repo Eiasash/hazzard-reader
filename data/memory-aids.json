@@ -12808,12 +12808,12 @@
             "title": "",
             "items": [
               "TRAP is tremor at rest, rigidity, akinesia or bradykinesia, and postural reflex loss. Every set of criteria requires bradykinesia.",
-              "Exposure to manganese and other heavy metals raises the risk. Asked in 2024.",
-              "Contact sport raises the risk of dementia with Lewy bodies. Asked in 2024."
+              "Exposure to manganese and other heavy metals goes with a higher risk. Asked in 2024.",
+              "Contact sport goes with a higher risk of dementia with Lewy bodies. Asked in 2024."
             ]
           }
         ],
-        "source": "Hazzard 8e, p935–939",
+        "source": "Hazzard 8e, p935–939, 999",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -12830,7 +12830,7 @@
       },
       {
         "title": "Braak Parkinson stages (1–6)",
-        "mnemonic": "Nose and gut first (stages 1 and 2), nigra next (from stage 3), neocortex last (5 and 6).",
+        "mnemonic": "Medulla and nose first (stages 1 and 2). Nigra next (from stage 3), neocortex last (5 and 6).",
         "page": "938–939",
         "groups": [
           {
@@ -12861,12 +12861,12 @@
             "title": "",
             "items": [
               "A tremor at rest that starts on one side supports Parkinson disease. Asked in 2024. Again in 2026.",
-              "A symmetric tremor of both hands with a head tremor is essential tremor. Give a beta-blocker. Asked in 2021.",
+              "A symmetric tremor of both hands with a head tremor is essential tremor. If it disables, give a beta-blocker or primidone. Asked in 2021.",
               "Trap: smell loss and cardiac denervation count as a single criterion."
             ]
           }
         ],
-        "source": "Hazzard 8e, p939–941; Postuma et al., MDS 2015; AAN 2011",
+        "source": "Hazzard 8e, p939–941; Harrison 22e, p3509; Postuma et al., MDS 2015; AAN 2011",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -12939,7 +12939,7 @@
             "title": "",
             "items": [
               "Worse before each dose: give levodopa more often. Asked in 2026.",
-              "Dance-like movements on levodopa: lower the dose. Asked in 2024.",
+              "Troublesome dance-like movements at the peak of a dose: make each dose smaller, more often if needed. Asked in 2024.",
               "Gambling, shopping or binge eating: the dopamine agonist is the cause. Asked in 2022. Again in 2024."
             ]
           }
@@ -13003,7 +13003,7 @@
             "title": "",
             "items": [
               "For visions, first exclude infection and metabolic causes, then lower the drug load. Asked in 2026.",
-              "For frightening visions, give quetiapine. Most other antipsychotics worsen parkinsonism. Asked in 2021.",
+              "For frightening visions the answer was quetiapine; clozapine was not offered. Avoid every antipsychotic except these two and pimavanserin. Asked in 2021.",
               "Depression does not improve when the dopaminergic dose is lowered. Asked in 2024."
             ]
           }
