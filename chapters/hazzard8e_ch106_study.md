@@ -175,7 +175,7 @@ Send a urine culture first: older adults more often carry multidrug-resistant ba
 | **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug. |
 | **Cefpodoxime or cefixime** | **Bladder, second-line**, for 5 to 7 days: cefpodoxime 100 mg twice a day, or cefixime 400 mg a day.<br>**Beyond it:** the book gives no dose. |
-| **Ciprofloxacin** | **Bladder, second-line** for resistance and side effects: 250 mg twice a day for **3 days**.<br>**Beyond it:** the only tablet to start before the culture, 500 mg twice a day for **5 to 7 days**. |
+| **Ciprofloxacin** | **Bladder, second-line** for resistance and side effects: 250 mg twice a day for **3 days**.<br>**Beyond it:** the only tablet to start alone before the culture, 500 mg twice a day for **5 to 7 days**. |
 
 Pivmecillinam is another option, for the bladder only<span class="study-source-link"> (Harrison 22e, 2025)</span>.
 
