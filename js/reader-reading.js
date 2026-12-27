@@ -809,8 +809,15 @@ function persistBook(saved,keptFlashIds=null){
 }
 
 function positionMarkBar(){
+  if(markBar.hidden)return;
   // CSS docks the editor against the same measured bottom inset as the main navigation.
-  if(!markBar.hidden)document.body.style.setProperty('--editor-height',markBar.offsetHeight+'px');
+  document.body.style.setProperty('--editor-height',markBar.offsetHeight+'px');
+  // The menu opens and grows over the lower lines: the marked words stay in sight above it.
+  const part=activeMark&&[...document.querySelectorAll('[data-mark-key="'+CSS.escape(activeMark.id)+'"]')].filter(n=>n.getClientRects().length).at(-1),
+    pane=part?.closest('#readerScroll,#mcqViewport');
+  if(!pane)return;
+  const words=part.getBoundingClientRect(),under=Math.min(words.bottom+12-markBar.getBoundingClientRect().top,words.top-readingTopEdge()-12);
+  if(under>0)pane.scrollTop+=under;
 }
 window.visualViewport?.addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
 addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
@@ -1530,7 +1537,7 @@ async function landAtSource(url,state,back,snap,reload){
    if(reloadReading){
      const latest=savedChapterPlace(url);
      if(latest?.at>(snap.capturedAt||0)&&(!host.copy.dataset.summaryMode||savedPlaceMode(latest)===host.copy.dataset.summaryMode))
-       return resumeReadingPlace(latest);
+       return resumeReadingPlace(latest,true);
    }
    if(savedReaderY!==null&&(reloadReading||back&&(snap?.cid===host.cid||!state?.examReturn&&(!h||savedReaderY>0)))){
     const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[host.cid];

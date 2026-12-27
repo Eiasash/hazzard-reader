@@ -237,7 +237,7 @@ self.HazzardHealth = (() => {
       const local=frames(new Error().stack).filter(f=>!f.path.endsWith('/reader-health.js'));
       if(local.length){row.frames=local;row.frameSource='handler';}
     }
-    self.HazzardDebug?.failure?.(row.type);
+    self.HazzardDebug?.failure?.(row.type,row);
     await storage(row);
     const log=write('errors',store=>recordFailure(store,row));
     if(['update save','update activation','update install','worker activate','offline download','update repair'].includes(source))

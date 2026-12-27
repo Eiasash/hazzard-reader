@@ -1069,6 +1069,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const letter=questionScript(q).letters[order.indexOf(index)];
       option.setAttribute('aria-label',he?'תשובה '+letter+(right?' נכונה':' שגויה'):'Option '+letter+(right?', correct':', incorrect'));
       option.dir=lang.dir;
+      option.classList.toggle('letter-right',!he&&questionScript(q).dir==='rtl');
       const icon=option.querySelector('.mcq-explanation-icon');
       if(icon){icon.textContent=letter||'';option.prepend(icon);}
       const reason=option.querySelector('.mcq-option-reason');
