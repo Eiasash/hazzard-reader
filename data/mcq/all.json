@@ -645848,7 +645848,7 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 92, pp. 1449–1450",
       "outcome": "VERIFIED",
-      "release": "v1087",
+      "release": "v1088",
       "changedAt": "2026-12-27T05:57:35+02:00"
     },
     "optionRationales": [
@@ -672211,7 +672211,7 @@
       "source": "Hazzard 8e",
       "locator": "ch. 52, pp. 787-789",
       "outcome": "VERIFIED",
-      "release": "v1086",
+      "release": "v1088",
       "route": "exam-2412",
       "changedAt": "2026-12-27T05:26:12+02:00",
       "blindTest": "two-step decision"
@@ -693412,7 +693412,7 @@
     "id": "mcq-14a7a840ca55c1e68a6c242e",
     "sourceIndex": 41245,
     "kind": "practice",
-    "q": "An 84-year-old woman visits the emergency department for mild dehydration. Vital signs stabilize after fluids, she takes six daily drugs, and bedside delirium assessment is negative. During discharge counseling, she repeatedly asks identical questions and forgets why she came. What is the most appropriate immediate step?",
+    "q": "An 84-year-old woman visits the emergency department with mild dehydration after two days of diarrhea. Her daughter, who helps her daily, is with her. Vital signs stabilize after fluids, she takes six daily drugs, and bedside delirium assessment is negative. During discharge counseling, she repeatedly asks identical questions and forgets why she came. What is the most appropriate immediate step?",
     "o": [
       "Screen for underlying chronic dementia",
       "Consult a geriatric medication pharmacist",
@@ -693424,7 +693424,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Repeated questions and poor recall with a negative delirium assessment suggest undiagnosed dementia. A short validated screen in the emergency department can start the evaluation.**\n\n**A. Screen for underlying chronic dementia.** A brief screen can identify possible dementia for further assessment after discharge.\n**B. Consult a geriatric medication pharmacist.** Medication review supports safer prescribing without answering why she repeatedly forgets the discussion.\n**C. Arrange outpatient fall prevention care.** A fall would warrant a prevention plan, but no fall prompted this visit.\n**D. Coordinate social work neglect review.** Dehydration can be a sign of neglect, so ask who helps her at home. Social work comes first when other signs join it, such as malnutrition or bruises.\n\nTrap: A geriatric pharmacist can review the six medicines, but a drug review alone cannot assess her repeated memory lapses.\n\nReference · Hazzard 8e, Ch. 15, pp. 207–208, 214.",
+    "explanation": "**Repeated questions and poor recall with a negative delirium assessment suggest undiagnosed dementia. A short validated screen in the emergency department can start the evaluation.**\n\n**A. Screen for underlying chronic dementia.** A brief screen can identify possible dementia for further assessment after discharge.\n**B. Consult a geriatric medication pharmacist.** Medication review supports safer prescribing without answering why she repeatedly forgets the discussion.\n**C. Arrange outpatient fall prevention care.** A fall would warrant a prevention plan, but no fall prompted this visit.\n**D. Coordinate social work neglect review.** Dehydration can be a sign of neglect, but here diarrhea explains it and her daughter helps her every day. Social work comes first when other signs join it, such as malnutrition or bruises.\n\nTrap: A geriatric pharmacist can review the six medicines, but a drug review alone cannot assess her repeated memory lapses.\n\nReference · Hazzard 8e, Ch. 15, pp. 207–208, 214.",
     "explanationParts": [
       {
         "text": "**Repeated questions and poor recall with a negative delirium assessment suggest undiagnosed dementia. A short validated screen in the emergency department can start the evaluation.**\n"
@@ -693479,7 +693479,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Coordinate social work neglect review.** Dehydration can be a sign of neglect, so ask who helps her at home. Social work comes first when other signs join it, such as malnutrition or bruises."
+          "body": ". Coordinate social work neglect review.** Dehydration can be a sign of neglect, but here diarrhea explains it and her daughter helps her every day. Social work comes first when other signs join it, such as malnutrition or bruises."
         }
       ]
     ],
@@ -693490,14 +693490,17 @@
     "chapter": "15",
     "chapterTitle": "Emergency Department Care",
     "sourceType": "Hazzard practice",
+    "content_changed": true,
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 15, pp. 207–208",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
+      "blindTest": "two-step decision",
+      "release": "v1088",
+      "changedAt": "2026-12-27T04:50:06+00:00"
     },
     "he": {
-      "q": "בת 84 פנתה למיון בשל התייבשות קלה. הסימנים החיוניים התייצבו לאחר מתן נוזלים. היא נוטלת שש תרופות ביום. בהערכה ליד מיטתה לא נמצא דליריום. בשיחת השחרור היא חוזרת שוב ושוב על אותן שאלות ושוכחת מדוע הגיעה. מהו הצעד המיידי המתאים ביותר?",
+      "q": "בת 84 פנתה למיון בשל התייבשות קלה לאחר יומיים של שלשול. בתה, שעוזרת לה מדי יום, נמצאת איתה. הסימנים החיוניים התייצבו לאחר מתן נוזלים. היא נוטלת שש תרופות ביום. בהערכה ליד מיטתה לא נמצא דליריום. בשיחת השחרור היא חוזרת שוב ושוב על אותן שאלות ושוכחת מדוע הגיעה. מהו הצעד המיידי המתאים ביותר?",
       "o": [
         "לבצע בדיקת סקר לדמנציה ברקע",
         "להתייעץ עם רוקח גריאטרי לגבי הטיפול התרופתי",
@@ -711461,7 +711464,7 @@
       "source": "Hazzard 8e",
       "locator": "p. 879",
       "outcome": "VERIFIED",
-      "release": "v1087",
+      "release": "v1088",
       "changedAt": "2026-12-27T06:07:54+02:00"
     },
     "content_changed": true
@@ -730762,7 +730765,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider duloxetine for persistent knee pain. It can give moderate relief while avoiding the vascular risk of oral anti-inflammatory drugs after her infarction and stroke.**\n\n**A. Oral celecoxib.** Celecoxib relieves osteoarthritis pain with significantly lower gastrointestinal side-effect risk than nonselective agents. However, prescribing it to patients with cardiovascular risk factors requires caution because it may increase the risk of myocardial infarction and stroke.\n**B. Oral duloxetine.** Duloxetine inhibits serotonin and norepinephrine reuptake. It can relieve knee symptoms after exercise and topical treatment have been insufficient.\n**C. Oral tramadol.** Tramadol has its place when anti-inflammatory drugs are unsuitable, as they are for her, but only after the other drugs. She has not yet tried duloxetine, which is no opioid and so spares her the drowsiness, the dizziness and the higher risk of death. Tramadol should not be given beside it.\n**D. Oral ibuprofen.** Concomitant ibuprofen can render low-dose aspirin less effective for cardioprotection and stroke prevention. Patients with cardiovascular disease also face increased risk of myocardial infarction or stroke with NSAIDs.\n\nTrap: Celecoxib offers a gastrointestinal advantage over nonselective drugs. That advantage does not remove the cardiovascular concern after her stroke.\n\nReference · Hazzard 8e, Ch. 52, p. 788 and Ch. 68, p. 1061.",
+    "explanation": "**Consider duloxetine for persistent knee pain. It can give moderate relief while avoiding the vascular risk of oral anti-inflammatory drugs after her infarction and stroke.**\n\n**A. Oral celecoxib.** Celecoxib relieves osteoarthritis pain with significantly lower gastrointestinal side-effect risk than nonselective agents. However, prescribing it to patients with cardiovascular risk factors requires caution because it may increase the risk of myocardial infarction and stroke.\n**B. Oral duloxetine.** Duloxetine inhibits serotonin and norepinephrine reuptake. It can relieve knee symptoms after exercise and topical treatment have been insufficient.\n**C. Oral tramadol.** Tramadol has its place when anti-inflammatory drugs are unsuitable, as they are for her, but only after the other drugs. She has not yet tried duloxetine, and tramadol raises the risk of death. Tramadol should not be given beside it.\n**D. Oral ibuprofen.** Concomitant ibuprofen can render low-dose aspirin less effective for cardioprotection and stroke prevention. Patients with cardiovascular disease also face increased risk of myocardial infarction or stroke with NSAIDs.\n\nTrap: Celecoxib offers a gastrointestinal advantage over nonselective drugs. That advantage does not remove the cardiovascular concern after her stroke.\n\nReference · Hazzard 8e, Ch. 52, p. 788 and Ch. 68, p. 1061.",
     "explanationParts": [
       {
         "text": "**Consider duloxetine for persistent knee pain. It can give moderate relief while avoiding the vascular risk of oral anti-inflammatory drugs after her infarction and stroke.**\n"
@@ -730810,7 +730813,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral tramadol.** Tramadol has its place when anti-inflammatory drugs are unsuitable, as they are for her, but only after the other drugs. She has not yet tried duloxetine, which is no opioid and so spares her the drowsiness, the dizziness and the higher risk of death. Tramadol should not be given beside it."
+          "body": ". Oral tramadol.** Tramadol has its place when anti-inflammatory drugs are unsuitable, as they are for her, but only after the other drugs. She has not yet tried duloxetine, and tramadol raises the risk of death. Tramadol should not be given beside it."
         }
       ],
       [
@@ -763767,7 +763770,7 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 95, pp. 1491, 1492",
       "outcome": "VERIFIED",
-      "release": "v1086",
+      "release": "v1088",
       "changedAt": "2026-12-27T05:20:05+02:00"
     },
     "optionRationales": [
@@ -767390,7 +767393,7 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 100, pp. 1594–1598",
       "outcome": "VERIFIED",
-      "release": "v1087",
+      "release": "v1088",
       "changedAt": "2026-12-27T06:02:25+02:00"
     },
     "optionRationales": [
@@ -846561,7 +846564,7 @@
       "source": "Hazzard 8e",
       "locator": "ch. 52, pp. 780-782",
       "outcome": "VERIFIED",
-      "release": "v1086",
+      "release": "v1088",
       "route": "pics3-2512",
       "changedAt": "2026-12-27T05:26:12+02:00",
       "blindTest": "two-step decision"

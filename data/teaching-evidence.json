@@ -600792,20 +600792,6 @@
         }
       ]
     },
-    "study/30s/sentence/a9dbce0af816eb2093cc@a9dbce0af816eb2093cce10a0842be182fa3b0ed71ccff491f96dc7dc82955e9": {
-      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
-      "locator": "section: Diagnosis of refeeding syndrome",
-      "firstSix": "TABLE 3Australasian Society of Parenteral and",
-      "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3",
-      "also": [
-        {
-          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
-          "locator": "section: Diagnosis of refeeding syndrome",
-          "firstSix": "Clinical symptoms Documented signs and symptoms",
-          "sha256": "c2d3e7664e8c4dcff0fef027a58bcc44cd0682af575c5bac0004ce6df9fcb35c"
-        }
-      ]
-    },
     "study/30s/row/1b2658cc931d3a84ca3b@2f3821bd92ad1097fe2d92ca2027fbfbe8e1113644660c7a92f882f8d1009fd4": {
       "source": "Hazzard 8e",
       "locator": "p. 423",
@@ -606064,20 +606050,6 @@
       "firstSix": "Current guidelines suggest consideration of ACE",
       "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
     },
-    "question/mcq-a319097e2793cc5213edb7ad/option/0@3e232fefe8f76fdef35bf2aba66598895b86a230148691f508b95a9a9022d408": {
-      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "atrioventricular conduction disorders 554 and should",
-      "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2102",
-          "firstSix": "Ranolazine is contraindicated in patients with",
-          "sha256": "0081e7755016630a4ea1f7288d16b38c7d4dc96190fa0b46d7cce6bb81efce90"
-        }
-      ]
-    },
     "study/74s/sentence/6b4400d1c2024d1e13fe@6b4400d1c2024d1e13fe69dd1285eec08c9682f3b1b24ea3947e225a53c004b7": {
       "source": "Hazzard 8e",
       "locator": "p. 1138",
@@ -611090,12 +611062,6 @@
       "firstSix": "These are highly efficacious operations that",
       "sha256": "d493dcc036a4c7081e0ea2b1adea2129b485cb71d5e5ae454e45dc9eafb57f48"
     },
-    "study/52s/sentence/3d094b390df00309166a@3d094b390df00309166a8abf90cc908d6673b7f7c3da7a5b80ea369b3278e5d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 779",
-      "firstSix": "Overall there is a 1 in",
-      "sha256": "87fb47251cb33538b4efd1cf2f925e95363e2e595295539a4c9db9d4a26d9dab"
-    },
     "question/mcq-df7cdf261f46a089b090d1a5/option/2@cb3a0b3b735f16bb9850569e2a418ee7a398b68a090e51cb3156f9dfd98192fa": {
       "source": "Hazzard 8e",
       "locator": "p. 789",
@@ -611711,20 +611677,6 @@
           "locator": "section: Recommendations",
           "firstSix": "The rate of prosthetic infections 3",
           "sha256": "ece524417174f86f6b8a0dab6d299369eed4053dcb7775b7b219cf9d508fcc8c"
-        }
-      ]
-    },
-    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@8820ada6cac8daa528c08d79a7056a49f3d0060e825482afaa915c33641cdd29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Like other narcotic agents it can",
-      "sha256": "177c942c9811b8cce2daeff92c9b702721ae57c317d57ae9a2fcd54250f90d6c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 788",
-          "firstSix": "It has shown moderate efficacy in",
-          "sha256": "cb40c50081329409b8779979e3ec483ef5d3db801e25bc6fcd964192c9766256"
         }
       ]
     },
@@ -612842,12 +612794,6 @@
       "firstSix": "Inpatient studies have reported that head",
       "sha256": "a38bfb0925b753cdb78571b8eab8285c754ccdd4532901249811ac580076dbab"
     },
-    "question/mcq-14a7a840ca55c1e68a6c242e/option/3@941a37aee33a13f4289b28d545436ef48f332d57baea8db06c27aa1a8172a1d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 214",
-      "firstSix": "Evidence of dehydration",
-      "sha256": "b8b5c5e1ac56b3d50df9514c31c71fe1959a9dde337f10f50110b68c8c88ef65"
-    },
     "study/15s/sentence/44110d2533beb1d7d27b@44110d2533beb1d7d27b75f3865ee13121caec15fce0005bb0196d5b9266851e": {
       "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
       "locator": "section: 1.5.13",
@@ -613729,6 +613675,46 @@
       "locator": "p. 587",
       "firstSix": "In contrast individuals who are already",
       "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
+    },
+    "question/mcq-14a7a840ca55c1e68a6c242e/option/3@b148342f9a1da6210b4aad6695e05c862840b64905cdd0743ecaf3e00c3029d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Evidence of dehydration",
+      "sha256": "b8b5c5e1ac56b3d50df9514c31c71fe1959a9dde337f10f50110b68c8c88ef65"
+    },
+    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@267452b8458da60e89606c6b5209d454a6e0522ea5459b79893f291546eae8ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Thus they may be particularly useful",
+      "sha256": "39501bda81f50935b1bad1a7c6a507bc691d69e3d024f38d701e61b60f80a51c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Like other narcotic agents it can",
+          "sha256": "177c942c9811b8cce2daeff92c9b702721ae57c317d57ae9a2fcd54250f90d6c"
+        }
+      ]
+    },
+    "study/30s/sentence/65adbb81182070ee0d9a@65adbb81182070ee0d9aeed87322f9a2a32f3f4bc0f0114e815e4ff53dd8b550": {
+      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+      "locator": "section: Diagnosis of refeeding syndrome",
+      "firstSix": "TABLE 3Australasian Society of Parenteral and",
+      "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3",
+      "also": [
+        {
+          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+          "locator": "section: Diagnosis of refeeding syndrome",
+          "firstSix": "Clinical symptoms Documented signs and symptoms",
+          "sha256": "c2d3e7664e8c4dcff0fef027a58bcc44cd0682af575c5bac0004ce6df9fcb35c"
+        }
+      ]
+    },
+    "study/52s/sentence/ae545c965f33d311cd62@ae545c965f33d311cd629c5cccef57d55724920d7790cb743eb0fd5ad0b9bb3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Overall there is a 1 in",
+      "sha256": "87fb47251cb33538b4efd1cf2f925e95363e2e595295539a4c9db9d4a26d9dab"
     }
   },
   "corrections": {
@@ -617482,7 +617468,7 @@
     },
     "question/mcq-09886a43017d5796064860e1": {
       "issue": "t16-2712/s9/mcq-09886a43017d5796064860e1",
-      "change": "2eabda942a540e7787c4dadf1824758c23b8cdcabafba5e1135a64cf24a230b6"
+      "change": "df6edd247fcac5397f77a890d85e1e1bb73cb5bde1568acf21ee16eb610073e6"
     },
     "question/mcq-099021fc47a1b34486d645da": {
       "issue": "polypharmacy-over-coverage-mcq-099021fc47a1b34486d645da",
@@ -618722,7 +618708,7 @@
     },
     "question/mcq-14a7a840ca55c1e68a6c242e": {
       "issue": "t13-2712/s15/mcq-14a7a840ca55c1e68a6c242e",
-      "change": "da3bd6dd71ebb8e9eddb11744275f8bf06e3cb9b41eb6ebc1359d29361ff6e23"
+      "change": "0bef43e7836bc4931a2f91b16b684a35b9973f854db1368cb68cd893f6a02c3c"
     },
     "question/mcq-14bca1fd9a9d71b56245d719": {
       "issue": "explain-2612",
@@ -627222,7 +627208,7 @@
     },
     "question/mcq-62ae06de1c449ded9bcc6fc1": {
       "issue": "t12-2712/s52/mcq-62ae06de1c449ded9bcc6fc1",
-      "change": "0a6564ad11e8f031fa55b30d8b3262ef48f086a0f5ab484ad10caea676056a62"
+      "change": "f98e7e93b826416e2aa5140fff5ad4a506488632e8b90ff32f7d41bde702680a"
     },
     "question/mcq-62bbbd5fdcb02ef58384ada4": {
       "issue": "explanation-contrast",
@@ -633990,7 +633976,7 @@
     },
     "question/mcq-a16544bf760410b57422e1a9": {
       "issue": "t14-2712/s92/mcq-a16544bf760410b57422e1a9",
-      "change": "2be6c865141e9355290f7323ca1d4493255ed1dbb0aa86ed2ebdc77e090d5261"
+      "change": "4a67903ed359e71b0ba4ad7c2b0d30499c0ebde8c559c65f98f666d96359a549"
     },
     "question/mcq-a178299a90e8aaf7e236df88": {
       "issue": "lost-facts-2612/mcq-a178299a90e8aaf7e236df88",
@@ -636082,7 +636068,7 @@
     },
     "question/mcq-b612eae4644525da0c60efed": {
       "issue": "t15-2712/s95/mcq-b612eae4644525da0c60efed",
-      "change": "0ac3d4e2e03aa592691ceb95f1717fda99bdf6a92fc96b437b2e8981c54e819d"
+      "change": "e1554498527bacb8cd9c6c016c522fa1cd1dc9b177c3ecd4e9c947b7cfe0046d"
     },
     "question/mcq-b636980ea067e5dc8b2d57c5": {
       "issue": "official-explanation",
@@ -639090,7 +639076,7 @@
     },
     "question/mcq-d3211b6d766fd7cff9ab9ddd": {
       "issue": "t14-2712/s100/mcq-d3211b6d766fd7cff9ab9ddd",
-      "change": "d44cf9b0468b24351b03cac792f1b53a498ba2d0f9ac182a34f6343387c5b726"
+      "change": "7963c8868c7ae98e539d461aba391a07ac6e53aba33081d0a1b549d94d0120d8"
     },
     "question/mcq-d332a08b6fe7baa4d221260c": {
       "issue": "t1-2612/s47/mcq-d332a08b6fe7baa4d221260c",
@@ -640154,7 +640140,7 @@
     },
     "question/mcq-dd5f3e1bbbe6c1c6197785b2": {
       "issue": "t12-2712/s52/mcq-dd5f3e1bbbe6c1c6197785b2",
-      "change": "721b19027bc3c78d58c0a1b0a3a875a51a72d2c9c39a23b389e66c4149638697"
+      "change": "0dc6f3aa1e3b73cebf3bf1daf7209703f243ba1c2be6e8944a2c0fe0283175da"
     },
     "question/mcq-dd7035749e1f915370d21c76": {
       "change": "50ef40e02da8c31d8384e4e97466d0718eeaea8816fe8362eff1fcd2242b9442",
@@ -643326,7 +643312,7 @@
     },
     "question/mcq-f9e892b5075dd7e34fcffd08": {
       "issue": "t12-2712/s52/mcq-f9e892b5075dd7e34fcffd08",
-      "change": "925d6faf0f5d1ce8e48218efc468167ba4339e42b803488b0393fd79f461d69f"
+      "change": "474f77a5c190cfb52b29faa66f3193c078dfa695b60e1b6e6676227b64d5f334"
     },
     "question/mcq-f9e9b8fc1da8581521eb0168": {
       "issue": "past-2612/st61/mcq-f9e9b8fc1da8581521eb0168",
