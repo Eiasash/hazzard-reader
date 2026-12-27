@@ -277985,12 +277985,6 @@
       "firstSix": "Data relating BMD to fracture risk",
       "sha256": "1a817fdc17a789cb9d22d2b5e065dcfd5b23a17da41d3e547e195cea2033086a"
     },
-    "question/mcq-f61f4503b91e103bbd6d96d0/option/2@24ae0dc9d1dada0d577faaede59c2c25ef2621a386c5ebe7fa0dee7b20dadc16": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Studies suggest that over 20 of",
-      "sha256": "04c480f437467accaecbbf8afd2c3725b0606d30804dbe21272135bed20c8db0"
-    },
     "question/mcq-f61f4503b91e103bbd6d96d0/option/2@c9cb98001f8e039ecad7096b4bc22556cc96bc0288f43245b44c2fc853094598": {
       "source": "Hazzard 8e",
       "locator": "p. 770",
@@ -550353,20 +550347,6 @@
       "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
       "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8"
     },
-    "study/83s/sentence/fab25759266e17d93a3c@fab25759266e17d93a3cd40bebcb868b130347f4f9a606e3f05a569df9898811": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1278",
-      "firstSix": "Nephrologist referral should be considered under",
-      "sha256": "7c5955dd6a74a0ae47b6b7a1328d60b2d91dd1f2a4acc22264d310a8ccf9ee02",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1279",
-          "firstSix": "Normal or high GFR categories mL/min/1.73",
-          "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
-        }
-      ]
-    },
     "study/83s/row/3a2aab64f5623b0f0ed6@f33ed0fa19948e732abeb904e137ca99791b74693325d78671feed7309468462": {
       "source": "guidelines/PMC6340919-KDIGO-2017-CKD-MBD-guideline-update-fulltext.xml",
       "locator": "section: Summary and comparison of 2017 updated and 2009 KDIGO CKD-MBD recommendations",
@@ -592671,12 +592651,6 @@
         }
       ]
     },
-    "study/27s/row/b58bcd23a228ca9fa5d8@7b4897331f1e9c89f2c5fd7b161ab88881300039f9772fa09810d26fa9f920f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
-    },
     "question/mcq-7bc64cabbc6021884c23286e/option/0@558ca956ab5dce4ae12013fb43595cb227f8f63796e71a2945090a05bdf75dad": {
       "source": "Harrison 22e",
       "locator": "p. 2377",
@@ -592720,20 +592694,6 @@
       "locator": "p. 3907",
       "firstSix": "It is recommended that if possible",
       "sha256": "16ad398686e47a7b06291d88d9f1e35f069b8b8e04879a6ea432e70e4d51490e"
-    },
-    "study/27s/row/b58bcd23a228ca9fa5d8@b628ff107b022148c103e466769476c14a7da212eb984d545b3f23d6f4100db6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1162",
-      "firstSix": "However patients with mechanical mitral or",
-      "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 380",
-          "firstSix": "If this is not possible then",
-          "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
-        }
-      ]
     },
     "study/27s/row/52f5818a5093554d71a8@fdd2332aec67b48b2235565f40dafb088a5831ad5b48ec0d9cf8fc3d489b89f0": {
       "source": "guidelines/ESPEN-2025-Clinical-Nutrition-in-Surgery-update.pdf",
@@ -592853,12 +592813,6 @@
         }
       ]
     },
-    "study/27s/row/b58bcd23a228ca9fa5d8@46dd9bf3f94ffda83f53d8b2cf982fe82c7a66f6793bfdcc171483fe4a852942": {
-      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "High-dose LMWH may be resumed 24",
-      "sha256": "8e325f271982c92def75a8d6507e8ee57d8e6d228fa2665c760fd2ebd28e7d7f"
-    },
     "study/27s/sentence/702b3e70d209d762fdb2@702b3e70d209d762fdb2872d2552f5f4c968ecf855bd050503dfe1360f546a6d": {
       "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
       "locator": "PDF p. 15",
@@ -592898,12 +592852,6 @@
           "sha256": "e5c9cf0fbc94294b0bfb8701ae81ed7a7a4a2a91184ef6d021bcfe2e9dfce7fc"
         }
       ]
-    },
-    "study/27s/row/b58bcd23a228ca9fa5d8@c83b2fd94254c06d0018ca21542e82e9c969f30ba424aa007538c106677814a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
     },
     "study/27s/row/4ab3212fbbedf46e418d@acc620aa47795b6c078a85926bdccaeb56d592356073b890ebbcee6012e360ab": {
       "source": "Hazzard 8e",
@@ -593960,6 +593908,116 @@
       "locator": "p. 670",
       "firstSix": "Episodic dizziness less than 1 minute",
       "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "question/mcq-13c700e294916922f63530ca/key-note@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-13c700e294916922f63530ca/key-note@82282942d6f2c44bf9eed2ba592f49d04b80d57bb83ce0c8c26e98aa055956e3": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "question/mcq-8a3825f7c6be4db044c87b0f/key-note@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-8a3825f7c6be4db044c87b0f/key-note@82282942d6f2c44bf9eed2ba592f49d04b80d57bb83ce0c8c26e98aa055956e3": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "question/mcq-afc59f4904977cff5ceae519/key-note@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-afc59f4904977cff5ceae519/key-note@82282942d6f2c44bf9eed2ba592f49d04b80d57bb83ce0c8c26e98aa055956e3": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/key-note@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/key-note@82282942d6f2c44bf9eed2ba592f49d04b80d57bb83ce0c8c26e98aa055956e3": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "question/mcq-f61f4503b91e103bbd6d96d0/option/2@af9247eaeff8f3e9f676ef984b69868fc8f52bb5ca960190c08a138e77b2ea8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "The overall risk of repeat fracture",
+      "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
+    },
+    "study/27s/row/83bdd6ffafe151d93d2f@46dd9bf3f94ffda83f53d8b2cf982fe82c7a66f6793bfdcc171483fe4a852942": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "High-dose LMWH may be resumed 24",
+      "sha256": "8e325f271982c92def75a8d6507e8ee57d8e6d228fa2665c760fd2ebd28e7d7f"
+    },
+    "study/27s/row/83bdd6ffafe151d93d2f@55d1aa13359034870d155f69e564c7d7ee016ed2d4b7eb3458d4e89bceb57b00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If this is not possible then",
+      "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+          "locator": "PDF p. 54",
+          "firstSix": "TABLE 14 Thromboembolic Risk for Common",
+          "sha256": "d1b059cfe5216cf8537ef2f14bbbc606a846e853cfa44b2563c674eb1be1a0c1"
+        }
+      ]
+    },
+    "study/27s/row/83bdd6ffafe151d93d2f@7b4897331f1e9c89f2c5fd7b161ab88881300039f9772fa09810d26fa9f920f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/27s/row/83bdd6ffafe151d93d2f@c83b2fd94254c06d0018ca21542e82e9c969f30ba424aa007538c106677814a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "study/83s/sentence/06fac7e4293d255ea755@06fac7e4293d255ea7557d6bfbeda30b7a70718d2a521461db80519c843382e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "Nephrologist referral should be considered under",
+      "sha256": "7c5955dd6a74a0ae47b6b7a1328d60b2d91dd1f2a4acc22264d310a8ccf9ee02"
+    },
+    "study/83s/sentence/f28c359271d545e26845@f28c359271d545e26845ace0be45483c0f87a02d258876ade978f5fd38487423": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "A consistent finding of ACR 700",
+      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641"
+    },
+    "study/articles/sentence/1b56a7975d3da4cfce0a@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "study/articles/sentence/a240a4f94ea7615d5e79@a240a4f94ea7615d5e799ba192e15e8156975962afbe6a56adf02bbdc5e5042d": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
     }
   },
   "corrections": {
@@ -597585,7 +597643,7 @@
     },
     "question/mcq-08a345b951688b4d0c0e443c": {
       "issue": "t15-2712/s82/mcq-08a345b951688b4d0c0e443c",
-      "change": "121df540170e7fd28683c27654defaf6f938be614043066f80e3385bb01c46ff"
+      "change": "9a3ed0af818d98858308e91981d078ba0001bb198e0e37668f4c32a3cf4b610d"
     },
     "question/mcq-08a3eb4c63a260ac3e76715e": {
       "change": "e4f801be94e91bc37a54b5ac797e8a17880dd80a1f01e9e21518dc4598791315",
@@ -598725,7 +598783,7 @@
     },
     "question/mcq-12bd8ee2ecd178423b7bd568": {
       "issue": "t13-2712/s45/mcq-12bd8ee2ecd178423b7bd568",
-      "change": "9128e4c6abc19bd27cf1fa2801be05d7657b1fde2431a580486b678374427e81"
+      "change": "0f4d2e0c1f5398a095e7e38f2cfd6251302514691962d296c1dc566b6790d1f8"
     },
     "question/mcq-12c69c59f425d3c5e2eb601a": {
       "issue": "explanation-contrast",
@@ -598865,7 +598923,7 @@
     },
     "question/mcq-13c700e294916922f63530ca": {
       "issue": "past-2612/starticles/mcq-13c700e294916922f63530ca",
-      "change": "a8a0ce3304b08b842c0634ef9e9e06369a4e03a6efab07394efe3c88bf56b3d6"
+      "change": "211319bfa8894cee1ba22c45c01e1530d70f920f57338c94a3177ce324bf4637"
     },
     "question/mcq-13d1c196366e9bc9da3db92c": {
       "issue": "explain-2612",
@@ -604109,7 +604167,7 @@
     },
     "question/mcq-446853f7fb95a67ef209c02f": {
       "issue": "t12-2712/s77/mcq-446853f7fb95a67ef209c02f",
-      "change": "e4c4de10808572b90494525837a846814ffc95539ceb720056789d2f4b39e34f"
+      "change": "f917fc71f994215a9a83e7be1ad6c9c27a8025554e8c2b412efb98a70e7a3b7f"
     },
     "question/mcq-446d37fc47de606f887a5588": {
       "issue": "past-2612/st61/mcq-446d37fc47de606f887a5588",
@@ -611637,7 +611695,7 @@
     },
     "question/mcq-8a3825f7c6be4db044c87b0f": {
       "issue": "past-2612/starticles/mcq-8a3825f7c6be4db044c87b0f",
-      "change": "11c473343c2593d8ce3cd1e11256020bac77480b0475cf56ad7a53951ee2909a"
+      "change": "c3bc8a6b9529e0bbe41c8e99387a54f30daaddff49bbbfc52472abdfdaf125cc"
     },
     "question/mcq-8a50015ab683e2a21bbddcff": {
       "issue": "lost-facts-2612/mcq-8a50015ab683e2a21bbddcff",
@@ -611921,7 +611979,7 @@
     },
     "question/mcq-8cbe1a726835bcd14067cdf9": {
       "issue": "t13-2712/s104/mcq-8cbe1a726835bcd14067cdf9",
-      "change": "e5fbcd953c9765e2abeceb336b4ee51e652334e1f5fb4db5b6a0159c4b4eb0d2"
+      "change": "d39fb7cbe7ffd90331c7789e71b7a44af5e321ede70eed807a061fc254d15d04"
     },
     "question/mcq-8cc979e1438d69e16c632bf1": {
       "issue": "explanation-contrast",
@@ -615697,7 +615755,7 @@
     },
     "question/mcq-afc59f4904977cff5ceae519": {
       "issue": "past-2612/starticlesb/mcq-afc59f4904977cff5ceae519",
-      "change": "888e44e2b0e2b516fb3552828f5d025084eccffed4e18d7123c0ef8f0311c56b"
+      "change": "6c9809157da780a1d8db20860a270cb417bd36f804d746bf00845cdfde791bd8"
     },
     "question/mcq-afc82d0e912ff00e3c80ab3e": {
       "issue": "official-explanation",
@@ -617629,7 +617687,7 @@
     },
     "question/mcq-c27e7a31e944deedbcd0750e": {
       "issue": "past-2612/starticles/mcq-c27e7a31e944deedbcd0750e",
-      "change": "319f81f27ce8e61a8349e7039091317315162b72d9afdc5f1e1110d46fed88d5"
+      "change": "28b00c79f6c13299a85659d727b069ee4d762dd9d2f6d10330c174193b344df3"
     },
     "question/mcq-c292e4b75831314fd7916344": {
       "change": "8f9435aeff146c5adcb60f19a632dfd89c39e9a669e5dac39481e92fc1ca80ec",
@@ -623157,7 +623215,7 @@
     },
     "question/mcq-f61f4503b91e103bbd6d96d0": {
       "issue": "lost-facts-2612/mcq-f61f4503b91e103bbd6d96d0",
-      "change": "94312dd3f2561d19aca21fdaaba1f331dcde1d42e77374c7db501cf690a8562a"
+      "change": "33ce9b582fc69b6e8504e496b224b7aa55e8f10a334dbf33625c0c01dd31bb05"
     },
     "question/mcq-f6207d68539193ecb96cea35": {
       "change": "8dcbca96d79488ed8028f17cccee03f168961968774134095e09fda2e9e9fd44",
@@ -630281,7 +630339,7 @@
     },
     "study/27s": {
       "issue": "t15-2712/s27/27s",
-      "change": "7398dfc424474619fe06d426ad3715841838d4095c7b3b2e5796bbbf99c0ad20"
+      "change": "3ae3982e60299cd4033deace69f9bce7590ee2e394d13bdf573c3426dd90f14a"
     },
     "study/28s": {
       "issue": "lost-facts-2612/28s",
@@ -630529,7 +630587,7 @@
     },
     "study/83s": {
       "issue": "t7-2712/s83/83s",
-      "change": "6946c3508d0209c722a540440f3795694143cda01697202d736a3c0bd495515a"
+      "change": "64c1c8c0d4c78f90b474a5cb12c547aab3a6d75ff95f91e8d6ea9dc4a5dbc13d"
     },
     "study/84s": {
       "issue": "revision-2612/r9/84s",
