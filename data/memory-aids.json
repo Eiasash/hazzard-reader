@@ -20090,7 +20090,7 @@
             "items": [
               "Men after local radiation for prostate cancer have a higher risk of colorectal cancer. Asked in 2026.",
               "Older patients have more tumors on the right side of the colon, and more obstruction and perforation. Asked in 2025.",
-              "Regular aspirin appears to lower the risk, with a relative risk of 0.56 to 0.68."
+              "Regular aspirin appears to lower the risk, with a relative risk of 0.56 to 0.68. That is no reason to start it: trials conflict, and it has side effects."
             ]
           }
         ],
@@ -20190,7 +20190,7 @@
           {
             "title": "",
             "items": [
-              "Remove the primary tumor only for present or impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
+              "Remove the primary tumor only for present or impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease. For a left-sided block without hope of cure, consider a stent.",
               "Fluorouracil, capecitabine and irinotecan match the survival of younger patients. Older adults get more severe neutropenia, stomatitis or diarrhea."
             ]
           }
@@ -20223,7 +20223,7 @@
           {
             "title": "",
             "items": [
-              "Confirm pancreatic cancer with tissue at any age, to avoid misdiagnosis.",
+              "At any age: no verdict of incurable pancreatic cancer and no chemotherapy without tissue.",
               "Resection is the only potential cure."
             ]
           }
