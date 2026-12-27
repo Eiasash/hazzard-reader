@@ -728,6 +728,8 @@
         endPhase();
         // The List or a note does not end the time spent on an open question.
         if(info.phase==='question'&&info.token)phaseTime=frameTimes.get(info.token)||0;
+        // An answer closes it: Try again starts from zero.
+        if(info.phase==='explanation'&&info.token)frameTimes.delete(info.token);
       }
       if(changed||next!==name)step(info.phase||'screen',next,info.q?.id||'',info.read||'');
       name=next;meta=info;
