@@ -1657,7 +1657,10 @@ window.HazzardReading = (() => {
     if(!copy.matches('[data-reading-arranged],[data-reading-book]')){
       readingBoxes(copy);
       // The page never waits for the list of questions, and opens without it when that list cannot be loaded.
-      if(ch==='articles'||/^H\d+s$/.test(ch))chapterPractice(ch).then(ids=>placePractice(copy,ch,[],ids)).catch(()=>{});
+      if(ch==='articles'||/^H\d+s$/.test(ch)){
+        const past=[...HazzardEvidence.chapterExams(copy)?.keys()||[]];
+        chapterPractice(ch,past).then(ids=>placePractice(copy,ch,past,ids)).catch(()=>{});
+      }
       return;
     }
     const book=copy.hasAttribute('data-reading-book');

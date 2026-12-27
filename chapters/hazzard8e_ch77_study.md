@@ -103,7 +103,7 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 **Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory. Without bleeding, hold it at an INR of 3.5 to 10 until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
-**A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, or andexanet where you have it. A long aPTT without anti-Xa activity means dabigatran.
+**A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, and no longer the book's andexanet, whose risk of thrombosis is now judged greater than its benefit<span class="study-source-link"> (FDA, 2025)</span>. A long aPTT without anti-Xa activity means dabigatran.
 
 **After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 

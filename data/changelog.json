@@ -2,6 +2,21 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1102",
+      "date": "2026-12-28",
+      "changes": [
+        "Facts are back in 271 explanations. The shortening of 26 December had cut them, so each explanation was laid beside its older text, sentence by sentence. What came back is what an examiner asks next: the limit, the dose, the name, and when the wrong choice would have been right.",
+        "Israeli law and statistics (31 questions): how long a protection order lasts, a report at once when the main carer is the abuser, the four acute problems that postpone rehabilitation, who sits on the ethics committee, 75% medical disability for special services, and what counts as money when the family's share is set.",
+        "Required articles (13 questions): what counts as setup in the FIM, which aids still allow a 6, and a swallowing screen within 24 hours of a stroke and before anything by mouth. When all their practice questions are answered, the practice button goes on with the past-exam questions.",
+        "Pressure Injuries, Urinary Incontinence, Dementia, Behavioral Symptoms of Dementia and Delirium got the most. Examples: when each dressing and each way of debridement is right, galantamine at most 16 mg a day in moderate liver or kidney impairment, nitrofurantoin not below 30 mL/min, citalopram from 5 to 10 mg, and delirium in the emergency department with a sevenfold risk of death at 6 months.",
+        "Also Diabetes, Depression, Hip Fractures, Osteoporosis, Heart Failure, Arrhythmias and Rehabilitation: for example romosozumab not within a year of a heart attack or stroke, a pause of alendronate after 3 to 5 years, and the first intravenous furosemide at twice the oral dose.",
+        "Changed cases, they count as new: the bladder botulinum question names the nurse who scans at home, and the prosthetic hip with long antibiotic suppression is no longer loose, since suppression needs a stable implant.",
+        "Arrhythmias now says the same as the other pages: for a dangerous bleed on apixaban or rivaroxaban four-factor prothrombin complex. Andexanet is the book's answer, but today its risk of thrombosis is judged greater than its benefit.",
+        "Seven links from a question open the right line of the page again (Diabetes, Herpes Zoster, Intracerebral Hemorrhage).",
+        "The study log saves an answer, a mark, a note and a flag within a second, and writes how a backup or a restore ended."
+      ]
+    },
+    {
       "version": "v1101",
       "date": "2026-12-27",
       "changes": [

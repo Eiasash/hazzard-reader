@@ -340,6 +340,7 @@
             if(out&&(view.q.accepted||[view.q.c]).includes(choice))u.count('crossRight');
           }
         }
+        if(name==='flag explanation'&&view.q)u.step('flag',view.q.id,el.getAttribute('aria-pressed')==='true'?'off':'on');
         if(name==='answer'&&view.q&&(view.kind==='paper'||view.kind==='test')){
           const choice=Number(el.dataset.choice??el.dataset.option);
           if(Number.isInteger(choice))u.step('choose',view.q.id,choice);
@@ -557,12 +558,16 @@
       if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
+    const kept=new Set(['answer','mark','note','flag','exam result','backup result']);
+    let soon=0;
     const step=(event,...fields)=>{
       if(!includeStudyDetails)return;
       const path=row().path||=[];
       if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
       path.push([Date.now(),event,...fields]);
       if(path.length>5000){path.shift();inc(row(),'omittedSteps');}
+      // An answer, a mark or a flag is written within a second. The ten-second write would lose it when the app closes hard.
+      if(kept.has(event)&&!soon)soon=setTimeout(()=>{soon=0;if(active&&!document.hidden){tick();saveExposure();flush();}},800);
     };
     let newAnswer;
     function trackAttempt(id,token,choice){newAnswer={id,token,choice:includeStudyDetails?choice:null};}
@@ -1554,7 +1559,7 @@
   addEventListener('unhandledrejection',e=>H.error('unhandled rejection',e.reason));
   // Preparing an export needs the storage and cache readers only when Settings opens it.
   window.HazzardDebug={
-    begin,expectScroll,recent,usage:usage.report,adoptUsage:usage.adopt,clearUsage:usage.clear,offer:usage.offered,
+    begin,expectScroll,recent,step:usage.track.step,usage:usage.report,adoptUsage:usage.adopt,clearUsage:usage.clear,offer:usage.offered,
     get includeStudyDetails(){return includeStudyDetails;},
     failure(type,row){
       const at=row?.frames?.[0]||row;

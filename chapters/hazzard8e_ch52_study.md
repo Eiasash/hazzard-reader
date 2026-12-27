@@ -47,7 +47,7 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 - normal inflammatory markers, a negative rheumatoid factor and synovial fluid that fits osteoarthritis
 - osteophytes on the X-ray
 
-They serve studies: they classify, they do not make the diagnosis.
+These criteria serve studies: they classify, they do not make the diagnosis.
 
 ![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and fluid in the joint](hazzard8e_ch52_figure52-1.webp)
 
