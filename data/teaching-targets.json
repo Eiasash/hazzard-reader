@@ -9014,7 +9014,7 @@
     "study-target": [
       "74s",
       "full",
-      "a routine invasive strategy appropriate in most older adults with nstemi"
+      "high age is no reason to hold back"
     ]
   },
   "mcq-fcb652262bab4eae401aaf35": {
@@ -11022,7 +11022,7 @@
     "study-target": [
       "74s",
       "full",
-      "test choice depends on exercise ability and ecg interpretability"
+      "discomfort in the upper belly tiredness or confusion can stand for it"
     ]
   },
   "mcq-3ff11b4047e27d5dab0ff9b8": {
@@ -11743,7 +11743,7 @@
     "study-target": [
       "74s",
       "full",
-      "prior stroke or transient ischemic attack is a contraindication"
+      "not from 75 and never after a stroke or tia"
     ]
   },
   "mcq-978e7beb65683db410749b4e": {
@@ -12086,7 +12086,7 @@
     "study-target": [
       "74s",
       "full",
-      "baseline st depression left bundle branch block"
+      "can exercise but the resting ecg is abnormal"
     ]
   },
   "mcq-33a89fc3d7ee51bdd62389c7": {
@@ -12177,7 +12177,7 @@
     "study-target": [
       "74s",
       "full",
-      "oxygen supply demand imbalance"
+      "too little oxygen for the demand"
     ]
   },
   "mcq-b2e7909ca027f47ca334c142": {
@@ -12513,7 +12513,7 @@
     "study-target": [
       "74s",
       "full",
-      "stroke rate versus 1 with angioplasty"
+      "he fears a stroke more than a second procedure"
     ]
   },
   "mcq-00a1be37688c4a0104ed9956": {
@@ -12996,7 +12996,7 @@
     "study-target": [
       "74s",
       "full",
-      "posttest cad probability remains 63 if negative"
+      "a negative test does not clear a patient at high risk"
     ]
   },
   "mcq-293e57bc334efbf29512f510": {
@@ -13122,7 +13122,7 @@
     "study-target": [
       "74s",
       "full",
-      "long term beta blockers did not lower death"
+      "after a year ask again whether he needs it"
     ]
   },
   "mcq-00b9b9822a9b7b24da0bd91d": {
@@ -13521,7 +13521,7 @@
     "study-target": [
       "74s",
       "full",
-      "loss of function cyp2c19 alleles weaken clopidogrel"
+      "in some people the liver turns clopidogrel on poorly"
     ]
   },
   "mcq-08161c86c8657d0982a57d4e": {
@@ -14858,7 +14858,7 @@
     "study-target": [
       "74s",
       "full",
-      "acute heart failure or myocarditis"
+      "acute heart failure myocarditis"
     ]
   },
   "mcq-f59d335b08fc12953b21d1f0": {
@@ -14991,7 +14991,7 @@
     "study-target": [
       "74s",
       "full",
-      "the relative risk of intracranial hemorrhage ich"
+      "drowsy vomiting or weak on one side after fibrinolysis"
     ]
   },
   "mcq-9e1fb8c30c274ce2c9750b17": {
@@ -23547,6 +23547,146 @@
       "80s",
       "full",
       "at first what they release calms the defense"
+    ]
+  },
+  "mcq-13e618f70748ac4d528540ae": {
+    "study-target": [
+      "74s",
+      "full",
+      "beside aspirin clopidogrel and atorvastatin add ramipril alone"
+    ]
+  },
+  "mcq-8c6249eede6e862a64792745": {
+    "study-target": [
+      "74s",
+      "full",
+      "the man of 86 with high blood pressure who smokes does not"
+    ]
+  },
+  "mcq-a4e3d6ba430e0534aff9d3e6": {
+    "study-target": [
+      "74s",
+      "full",
+      "a man of 72 with a stent from 3 years ago gets stress echocardiography"
+    ]
+  },
+  "mcq-50a8d3094541c315ba9859cf": {
+    "study-target": [
+      "74s",
+      "full",
+      "clopidogrel added to aspirin after nstemi lowers cardiovascular death"
+    ]
+  },
+  "mcq-fa33b286f3d03d33e2242529": {
+    "study-target": [
+      "74s",
+      "full",
+      "can exercise normal resting ecg no stent or bypass"
+    ]
+  },
+  "mcq-553f6c53fdebd4744b277d01": {
+    "study-target": [
+      "74s",
+      "full",
+      "go back to the dose he tolerated and add ezetimibe"
+    ]
+  },
+  "mcq-33c500aadbee2b4e641b06a1": {
+    "study-target": [
+      "74s",
+      "full",
+      "a drug with imaging dobutamine adenosine or dipyridamole"
+    ]
+  },
+  "mcq-a319097e2793cc5213edb7ad": {
+    "study-target": [
+      "74s",
+      "full",
+      "he cannot take the drugs a slow pulse low pressure"
+    ]
+  },
+  "mcq-edabde6a768fcad04a392998": {
+    "study-target": [
+      "74s",
+      "full",
+      "stop it when he has only months to live"
+    ]
+  },
+  "mcq-0d29aca9c1bc7be9aba09f6e": {
+    "study-target": [
+      "74s",
+      "full",
+      "clearance below 30 ml min once a day"
+    ]
+  },
+  "mcq-ac73d9abee3cf7cd64d43860": {
+    "study-target": [
+      "74s",
+      "full",
+      "70 mg dl 1 8 and at least half"
+    ]
+  },
+  "mcq-29ddbdfbb41d50ebe63ba773": {
+    "study-target": [
+      "74s",
+      "full",
+      "a beta blocker no diltiazem and no verapamil"
+    ]
+  },
+  "mcq-5a09d3c3f32ba23ab592dd22": {
+    "study-target": [
+      "74s",
+      "full",
+      "still not there add alirocumab or evolocumab"
+    ]
+  },
+  "mcq-ee3f8b4e85169010669cb0ec": {
+    "study-target": [
+      "74s",
+      "full",
+      "he cannot take any statin 13 fewer events"
+    ]
+  },
+  "mcq-7dd9867c9bb8c886e5e93bbc": {
+    "study-target": [
+      "74s",
+      "full",
+      "a plaque tears and a clot forms on it"
+    ]
+  },
+  "mcq-4832b2f7ac649b632574fcc1": {
+    "study-target": [
+      "74s",
+      "full",
+      "more than one artery is narrow and the ejection fraction is below 35"
+    ]
+  },
+  "mcq-9e84d43066a430fd7f5a2266": {
+    "study-target": [
+      "74s",
+      "full",
+      "also years later and also when he bruises"
+    ]
+  },
+  "mcq-4c9402d900c63d16aafb3641": {
+    "study-target": [
+      "74s",
+      "full",
+      "exercise with imaging echocardiography or nuclear perfusion"
+    ]
+  },
+  "mcq-17b4d4b1fd2614bababaca6a": {
+    "study-target": [
+      "74s",
+      "full",
+      "wait while he is in acute heart failure"
+    ]
+  },
+  "mcq-7e0aadcd827746be15fadb83": {
+    "study-target": [
+      "74s",
+      "full",
+      "more plaques and each one tears less easily"
     ]
   }
 }
