@@ -592740,20 +592740,6 @@
         }
       ]
     },
-    "study/107s/row/60d9c6ec642b61399983@dd375c4344dfd685a37f681d5f6b79a1e74f58c3157e81ffa64cfbd8b8678352": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1729",
-      "firstSix": "After the first dose the second",
-      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1729",
-          "firstSix": "It is not necessary to restart",
-          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
-        }
-      ]
-    },
     "study/107s/sentence/336e4482a21a704e506e@336e4482a21a704e506eb2ba75eaa5fe7d89930b089bfca149919561377512b4": {
       "source": "Hazzard 8e",
       "locator": "p. 1725",
@@ -592977,20 +592963,6 @@
       "locator": "p. 1727",
       "firstSix": "Herpes zoster is easily diagnosed when",
       "sha256": "8e03bc7a6eca7e5865cca16cc2c76a3c9e576383c3498cf6bb16b8db3bb8d9a5"
-    },
-    "study/107s/row/60d9c6ec642b61399983@8b542d4b198e3709a15f66a850ce9edc732b7e2159baedc20cbdfb46a0216289": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1729",
-      "firstSix": "After the first dose the second",
-      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1729",
-          "firstSix": "It is not necessary to restart",
-          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
-        }
-      ]
     },
     "study/107s/row/713603735fcf5e5e4cf5@713603735fcf5e5e4cf513a884f1b731e1baf30698c5a8d20c24237e1bb05379": {
       "source": "Hazzard 8e",
@@ -593829,20 +593801,6 @@
           "locator": "PDF p. 2",
           "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
           "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
-        }
-      ]
-    },
-    "study/107s/row/60d9c6ec642b61399983@2e37316eca15e1a7d9117234d6a547fc3c142d20a0ff7d54794394254784fa08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1729",
-      "firstSix": "After the first dose the second",
-      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1729",
-          "firstSix": "It is not necessary to restart",
-          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
         }
       ]
     },
@@ -623060,24 +623018,6 @@
       "firstSix": "Remarks There is insufficient evidence to",
       "sha256": "baa65456968e896aafad22da4a6a184bb22b745641b5053f7135403f10ee54df"
     },
-    "study/107s/row/4828b8605a0a55cd5186@3d6068bcbeaf64f55900d2f38d413dc83ed0f336c714f406111f999af3be26f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The VE against herpes zoster was",
-      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
-    },
-    "study/107s/row/4828b8605a0a55cd5186@90d5eb22a8bedfb5f7b3f9f669c8f62956333cea3260f66f7853d3c01a34b3cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The vaccine efficacy VE for the",
-      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
-    },
-    "study/107s/row/4828b8605a0a55cd5186@e5fe5773ed7f15ec569666cf06fbf77ce794c2250b60dc81b1a7b015da99a822": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1729",
-      "firstSix": "RZV VE against HZ was consistently",
-      "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096"
-    },
     "study/107s/sentence/1b77dbbdf1d4d545604e@1b77dbbdf1d4d545604e34cfa081d31c1e662e310c5fecbf51b95c52627ef382": {
       "source": "Hazzard 8e",
       "locator": "p. 1720",
@@ -624451,6 +624391,404 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/107s/row/26aeae70a6a8cb553216@2e37316eca15e1a7d9117234d6a547fc3c142d20a0ff7d54794394254784fa08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "After the first dose the second",
+      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "It is not necessary to restart",
+          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
+        }
+      ]
+    },
+    "study/107s/row/26aeae70a6a8cb553216@6fee5d506b6ee20f5789665d873d04416e887e07498e3318f7552f33c45c8e24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "RZV may be coadministered with influenza",
+      "sha256": "2d559f2da44adfc5dd7381ec329ca9955498733b679faad7224db7c2267d0a83"
+    },
+    "study/107s/row/26aeae70a6a8cb553216@8b542d4b198e3709a15f66a850ce9edc732b7e2159baedc20cbdfb46a0216289": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "After the first dose the second",
+      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "It is not necessary to restart",
+          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
+        }
+      ]
+    },
+    "study/107s/row/26aeae70a6a8cb553216@dd375c4344dfd685a37f681d5f6b79a1e74f58c3157e81ffa64cfbd8b8678352": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "After the first dose the second",
+      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "It is not necessary to restart",
+          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
+        }
+      ]
+    },
+    "study/107s/row/4fee3dfe9bbdd35aa6ac@032c8b3abad8843a9cca8b1c467b4d5f91463a56833e2bcfbd34b8db58426f9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Some older PWH may continue to",
+      "sha256": "1ae4c8d395ff9580a4c6684e3c2d205452dbf4b15e10304dc11f4685f659adee"
+    },
+    "study/107s/row/4fee3dfe9bbdd35aa6ac@e5ef6808de0dd566d73bbd24c281000805b3da8fbd2a7ae9190dc65c361b5140": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Some older PWH may continue to",
+      "sha256": "1ae4c8d395ff9580a4c6684e3c2d205452dbf4b15e10304dc11f4685f659adee"
+    },
+    "study/107s/row/c85a18006ff7b13919e7@3d6068bcbeaf64f55900d2f38d413dc83ed0f336c714f406111f999af3be26f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The VE against herpes zoster was",
+      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
+    },
+    "study/107s/row/c85a18006ff7b13919e7@90d5eb22a8bedfb5f7b3f9f669c8f62956333cea3260f66f7853d3c01a34b3cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The vaccine efficacy VE for the",
+      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
+    },
+    "study/107s/row/c85a18006ff7b13919e7@b31d9b23d79dc7c934c1463ad386206e8a572d0cf04a5e4bad60fb0a6a08d8c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1730",
+      "firstSix": "RZV VE was demonstrated prospectively in",
+      "sha256": "c017921fce4cab1ec6b1f56c0c7e24e02ad643e807294ce4b8e8df0609e7f92d"
+    },
+    "study/107s/row/c85a18006ff7b13919e7@e5fe5773ed7f15ec569666cf06fbf77ce794c2250b60dc81b1a7b015da99a822": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "RZV VE against HZ was consistently",
+      "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096"
+    },
+    "study/107s/sentence/205bdf14841f5ea79fbe@205bdf14841f5ea79fbe0c4d506883e79081521ae5b13ff451a2ef15dcf31b90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "Without treatment the natural history of",
+      "sha256": "bf06f501f2ab3451110f0a81dc75cf2213b4a2a5782e3b5450693b1bae282cb9"
+    },
+    "study/107s/sentence/28d3bb8e31ceee5f6b9b@28d3bb8e31ceee5f6b9bfb33ecb0675893aa443d225316fd54636913684e0bbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Patients should be instructed to keep",
+      "sha256": "4cef9478365623f048052764e3c5845ca655c2182ef96c2f3631539e78929307"
+    },
+    "study/107s/sentence/34b18bf62b1b4744a635@34b18bf62b1b4744a6351269d69ba6d3f3dd67b17b7b49a25e6e477473a12b99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Herpes Zoster Incidence and Risk Factors",
+      "sha256": "564493c2f67b229c5b6cda8e6b5e0b946ff4091723def8383482b21ad0406d20"
+    },
+    "study/107s/sentence/35b12de24b0702ff5b94@35b12de24b0702ff5b9436f7ff2e31541803204dc5c6a5f27ca1bd4fdf68edd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "Even with early initiation of ART",
+      "sha256": "a80bf61dc79d812a1de8d1af0c8fbc9c0d50f97853f7fbd89082dd1cd2779078"
+    },
+    "study/107s/sentence/42076291450f71dca9ba@42076291450f71dca9ba7e1be8e3f1ce1a0bd48acb1b500805d49b7255bed16e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "1726 CHAPTER 107 OTHER VIRUSES HUMAN",
+      "sha256": "7fbdff628cd78ae56c3d1da55165cf5930e278aa92886aae78a984aff377b30a"
+    },
+    "study/107s/sentence/4281295474401ef283cb@4281295474401ef283cbb845dca39c9289261a1c41b421c762108a5a140ca75f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "We have proposed adding a sixth",
+      "sha256": "a08affc3ed09525c06734637379bc6ac1f73858daed9f0017cabe816b84d1a2c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1722",
+          "firstSix": "As in other geriatric populations consideration",
+          "sha256": "76c8523eed7c1eb252c76d4c7bd27238d8d0ff1dfe9fbbf91f49aad99ecf0d10"
+        }
+      ]
+    },
+    "study/107s/sentence/8024cbacb9536687fb64@8024cbacb9536687fb648c3987a80781b54ae0716b786b7c5272326636b14c66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Cool compresses calamine lotion cornstarch or",
+      "sha256": "ee0bf4957a24994c0670462afddca246e2a2a64ff45613cc053a977ef09394d6"
+    },
+    "study/107s/sentence/9a6b4a75a4e631af4437@9a6b4a75a4e631af4437d643d14cb6ff5aca55aa94d8b23184715d83e170969c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Using pooled data from the ZOE-50",
+      "sha256": "f5cb722051bcb91412f0490c27e29a741fed4265de339cae483813e6b968287a"
+    },
+    "study/107s/sentence/de3b6c0c9bd885a00650@de3b6c0c9bd885a00650a9a453b707b7f141e208b22143a10667b147e556fdc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "VZV-induced damage to the cornea and",
+      "sha256": "e962ddb64be2e441677c1f70016e9ab312c3eebec2ac2f4576d2ac0b2e38b347"
+    },
+    "study/107s/sentence/e0447fc8dbf8f7ca53e4@e0447fc8dbf8f7ca53e4e1d460ec0c29dd6ccad9415296e963831aa0fb648dd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "The T1 to L2 or V1",
+      "sha256": "f872636f464cebe6f5b6ef662c967774a1e6b1b8694c9ef354732f4ef9a9ae50"
+    },
+    "study/107s/sentence/fbf16e3abd6a4d86425b@fbf16e3abd6a4d86425b00876304a7b0b928cc2ed0d5ee16fc092927ea4ea2d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "Standard ART regimens require medications from",
+      "sha256": "221042d191865f51f4f109e8a5df137c8966000de14e0941d2b7593d309e412e"
+    },
+    "study/107s/sentence/fd953d2a2d58c4f94bd4@fd953d2a2d58c4f94bd4a8629713fef56525953554ea12764c8eb60312735377": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "Even with early initiation of ART",
+      "sha256": "a80bf61dc79d812a1de8d1af0c8fbc9c0d50f97853f7fbd89082dd1cd2779078",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "This concept of accelerated versus accentuated",
+          "sha256": "35750b2be32d61d859877b917d037394c541b86f13bc0a89da9a786dd8d1270b"
+        }
+      ]
+    },
+    "study/107s/sentence/fdf09753bc217c886b81@fdf09753bc217c886b810127039d59164d608a7339e61ffdb28e204586944177": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "When branches of the trigeminal nerve",
+      "sha256": "c572286ebe60603295b5b22255180aababd06b12553a31cbb62c8c0fed59dd67"
+    },
+    "study/67s/sentence/074c625761a43ea63639@074c625761a43ea63639f0d2d8b951880c5b7278232302a7699cad3a8dd57e66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615"
+    },
+    "study/67s/sentence/3bf818d49b7de28393e9@3bf818d49b7de28393e9ba293de1c32575ea15ce7c6413ead19429f1658da921": {
+      "source": "guidelines/PubMed-12807591-Warden-2003-PAINAD-abstract.txt",
+      "locator": "section: MEASUREMENTS",
+      "firstSix": "Based on the literature review related",
+      "sha256": "d12a597b3204599ab98b0d900bad8c6d8db2e7935b599caa09277d123254052f"
+    },
+    "study/67s/sentence/484642f7cf28ac1c641d@484642f7cf28ac1c641d9c5726c151ea0bcb717dddb99a9e27c333055d3e735d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Factors such as irreversible weight loss",
+      "sha256": "184770cb18e1587b2de2d8a74aef2f2edd20e38914389d6f5d30277106e9bd88"
+    },
+    "study/67s/sentence/5be62d4f6feb6d0be0ee@5be62d4f6feb6d0be0eeaa878fe403bfdac05d62aa5e9b44d5338909a7361ccc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615"
+    },
+    "study/67s/sentence/70ae6c0646bf9454eb25@70ae6c0646bf9454eb2506fbc487a427a46bd6062d9773b4ae6fbb26a9fdf67f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615"
+    },
+    "study/67s/sentence/8661058d368aa144103f@8661058d368aa144103f50393f99515e79fdd03ba3ecb01164a373194eba724c": {
+      "source": "guidelines/PubMed-12807591-Warden-2003-PAINAD-abstract.txt",
+      "locator": "section: MEASUREMENTS",
+      "firstSix": "Based on the literature review related",
+      "sha256": "d12a597b3204599ab98b0d900bad8c6d8db2e7935b599caa09277d123254052f"
+    },
+    "study/67s/sentence/c013696ad0d283a8967b@c013696ad0d283a8967b5d36103c90607829ed8f0464bccaf6ed927f73c12339": {
+      "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The symptoms most commonly reported in",
+      "sha256": "94d856febceb2fe616d31c03a53d414aa29ccd24151e4f546e5c0ce80658d218"
+    },
+    "study/67s/sentence/c5d51f714572f00d06cc@c5d51f714572f00d06ccba2dd6d2a7b17300c575c4011a2258dc5ebc4524e770": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615"
+    },
+    "study/67s/sentence/d17046ab0a666c4e6742@d17046ab0a666c4e674298f4fc410b17b54f2089e1e4c11ca15d0d8bf59426f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615"
+    },
+    "study/67s/sentence/eec543578b30e5533033@eec543578b30e5533033f99f1b61266555c4fc3016feee5858f6a8170d009f53": {
+      "source": "guidelines/PubMed-18580131-Warden-2003-PAINAD-scale-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "A trained nurse or other health",
+      "sha256": "e92d8b660d63247fb015fb2492dc2579f7e881bb2e062ce73f96c7208f840975"
+    },
+    "study/67s/sentence/fa44c2691e6fb259d950@fa44c2691e6fb259d950ecbaea8c21180e4730d6a20e93e417bb804a4aa57867": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615"
+    },
+    "study/67s/sentence/fde07285774810760b88@fde07285774810760b88194e2ffdc4961fcb822f19b7bbef8897ebdf0b00c701": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "FICA asks questions about Faith Importance",
+      "sha256": "a13d1677b9b423f51cc47473ccf35a1964662e5099510c9ce800299237209dc4"
+    },
+    "study/78s/row/013fbf5e38472ed21a87@013fbf5e38472ed21a87a30f2874fc6c461dfeb146eac99fc08d763873fa99f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Risk factors for expansion include advanced",
+      "sha256": "2f61a9cadff0bd48811eb28db18051631f254c96558799c71fa4895f3a9f9448"
+    },
+    "study/78s/row/c4dbef76498cfdb3a278@c4dbef76498cfdb3a278637c6d2eccff4599501de5af05466d06b6b194221fd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Independent risk factors for AAA rupture",
+      "sha256": "2c41ebafe709cc2260aac1b7d37b8f23e2902cb897ad1c3e103efb1d576e3455"
+    },
+    "study/78s/row/d40a8a52e317d1cd2b3a@d40a8a52e317d1cd2b3a564398bb0338dccb8e22e8c9f0d8e6ef097df26fc200": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "AAA risk factors include tobacco use",
+      "sha256": "173c4878f0c6e398fb1f48c45ae77c276861b8401b096cc88290b5b4a85c4724",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "history for inherited connective tissue disorders",
+          "sha256": "2d0620d6a9f942ffff94f18be22742a8c7c7d820c3c531567b81881b58c97c1c"
+        }
+      ]
+    },
+    "study/78s/sentence/07223be7bf40b9593639@07223be7bf40b9593639e8a1ad6a754b5b2323ad0ccfc71b8a90aa6cecf82e7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "AAAs over 5 cm can be",
+      "sha256": "87603777623e6750012cea5cd0d6dea1c93027f2b5c93707cf08cb0c7ded3cce"
+    },
+    "study/78s/sentence/318dbe207db6119ce8e0@318dbe207db6119ce8e04dc10545582e0f13c9c837c43553b28a73fa27691d63": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/31e706b2fe4745fc4b5d@31e706b2fe4745fc4b5d79995780edb335cebcc50f6815ee3b76fb43e7ec9074": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/3e0bacd792b93557ee0d@3e0bacd792b93557ee0d00ac9f5fe084cd253cfb8a00a03eefa96c05ae8001cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "AAA risk factors include tobacco use",
+      "sha256": "173c4878f0c6e398fb1f48c45ae77c276861b8401b096cc88290b5b4a85c4724"
+    },
+    "study/78s/sentence/4a03441cb95625c0521e@4a03441cb95625c0521e72cda37752c18e72e50014381186c2687d16ddfacaa3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/654c4e9af75ed2f146e6@654c4e9af75ed2f146e6048dfcc6c402c8aef3e0450769785d8331a70340d906": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "The above recommendations are based on",
+      "sha256": "a0cf58261fe2f3e39b8748a3ff7b708eeb6f47a7bbd23b458c92f2a5c63a21e0"
+    },
+    "study/78s/sentence/6a35a85ef8c9aca3b928@6a35a85ef8c9aca3b928a1c2acb44cd0748cb27fd1ef030e3afac794ef421a2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Among the ischemic strokes 20 to",
+      "sha256": "b2f71c3f7e68d04c452889fef8ba4b18375788ba36e07df6aecb67b8440fc34f"
+    },
+    "study/78s/sentence/6f2a964159ac4f68ef79@6f2a964159ac4f68ef794c25c36120c70a94a7c5af67ecd851b4fcb071aeb2b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "AAA less than 4 cm having",
+      "sha256": "86043c33cf06e76a5f47a95f1d7983a451b124a423a41229e579740a039aad37"
+    },
+    "study/78s/sentence/7744070c85f392d8f7c6@7744070c85f392d8f7c61a0f957222a51263074ec92b85a89f249a8f8f3de5c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1216",
+      "firstSix": "In a general population the age-adjusted",
+      "sha256": "07f081998dd8a4e22ba7e5c415adc47a785dec7f8a514b6dc4737e4c0f8bb4b3"
+    },
+    "study/78s/sentence/8a9a9107480d747cbefa@8a9a9107480d747cbefa53b90193ea39fa1f8d68f8935707104d403f8c137f4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/9a2c64e380bee2d59574@9a2c64e380bee2d5957492f0d445c08862bd9594709e4ad6666b11bf01689352": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/ad10e1650e1308810b3e@ad10e1650e1308810b3ef32b38d796fb5d5ecacaa0eebb810a4877c26846d600": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/af8ec5211818debed888@af8ec5211818debed888077fd207e3d1ae0a9ec17f85460f0f4f244e5e736dc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "MORTALITY 1 Y 2 Y 3",
+      "sha256": "748f8d391894c98eada1b22defbdfc17ddc7a09df41f1be41378519a90ae3117",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Asymptomatic 6.20 13.10 19.80 27.90",
+          "sha256": "59e04ccf817b051d380549989845b6d09cec121671eaed3dbcdf72994cb5f152"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Symptomatic 10.00 18.80 27.10 36.30 Data",
+          "sha256": "3f1eba081586a5140352736183aa32c1ec7bcdff5357c632c8d9846f95e3630a"
+        }
+      ]
+    },
+    "study/78s/sentence/c09f52d798ffe2f0bfb3@c09f52d798ffe2f0bfb320b7fa54576175af2136ed972ed4a52e52a40bca979b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1209",
+      "firstSix": "Various studies document a 15 to",
+      "sha256": "c22629762c084f531e6a75b4c097ee8c66bff8f3dcec3947b1113a3cc01d3451"
+    },
+    "study/78s/sentence/c7230407a6d0ae0268d1@c7230407a6d0ae0268d176dcdd53516d33bcdf8c4622cf34afda9f30f435cb48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "The prevalence of asymptomatic carotid artery",
+      "sha256": "0779c84908d00d06e4cd0d34d5fe1e835d968065bb811e61554ff947e5bcc417"
+    },
+    "study/78s/sentence/e805e30226b137b35896@e805e30226b137b35896b41c6b63b4192f02ce53a42b1b4d5b7ea45268336334": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Population 55 y Asymptomatic 50 Stable",
+      "sha256": "2745a466862660879b4841fc0afaaa52a2f9be4acee04dc1b848db6c08dcc1a0"
+    },
+    "study/78s/sentence/ea1cee0a8d1bc792e3e8@ea1cee0a8d1bc792e3e8005eb1063c5821be1f0fc6cd6a4471e8b9385200a3aa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
+    },
+    "study/78s/sentence/ff3add6a231c0769ef90@ff3add6a231c0769ef90b93df38c7118522921f653e6d3d6aa31d35d5c8504db": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
+      "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
     }
   },
   "corrections": {
@@ -660691,8 +661029,8 @@
       "change": "04f056f133ee941cc4d545edf317f939130872717394341c52d274b06ff998f3"
     },
     "study/107s": {
-      "issue": "unity-2712/107s",
-      "change": "908721de4acf9ae9e80d85569233345378e53dd8776beb618f40b87ccad11f40"
+      "issue": "back2-2712/f/107s",
+      "change": "926b4ac8ffd8b3bb7f87d9f20daec786df0b03ed1a0ac7d56b5b7ab032578345"
     },
     "study/108s": {
       "issue": "t16-2712/s108/108s",

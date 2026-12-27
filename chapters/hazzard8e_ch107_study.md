@@ -14,11 +14,13 @@
 
 **Who gets it:** old people, and everybody whose cellular defense is weak: HIV, lymphoma, leukemia, a transplant, lupus, drugs that suppress the immune system. It is a little more common in women and in White people. In 100 people 30 get it once in their life, and of those who reach 85 up to 50.
 
+**How often:** above age 65 about 10 to 14 people in 1000 get it each year. Stress and an injury also raise the risk.
+
 **He did not catch it from anybody.** But who never had chickenpox can catch chickenpox from his blisters.
 
 **The pain comes some days before the rash.** It looks like an infarction, gallstones, a kidney stone or a slipped disc. Touch the skin: a band that burns or feels strange is a clue to zoster. Rule out the dangerous causes all the same.
 
-**The rash:** one side, one band. Red, blisters within 24 hours, dry crusts after 7 to 10 days, healed after 2 to 4 weeks.
+**The rash:** one side, one band. Red, blisters within 24 hours, dry crusts after 7 to 10 days, healed after 2 to 4 weeks. It sits most often on the trunk (T1 to L2) or the forehead (V1).
 
 In an old person it can be only a small patch without blisters. With a weak immune system new blisters come for more than a week. In others they stop after 1 to 4 days, at most after 7.
 
@@ -81,6 +83,8 @@ The leukemia and the spread are each a reason for the vein. Prednisone can sprea
 
 **The eye:** untreated it can go blind. Blisters on the tip or the side of the nose mean that the eye is probably involved. In the weeks and months after it a stroke can follow: think of it when the other side of the body gets weak.
 
+Blisters on the tip of the nose are the **Hutchinson sign**. The virus can bring glaucoma, an ulcer on a cornea that feels nothing, uveitis, optic neuritis and a scarred lid.
+
 **The face droops, and blisters stand in the ear or on the palate:** Ramsay Hunt syndrome. He can be dizzy and hear badly. Here **prednisone is added to the antiviral drug,** so that the face moves again. A painful Bell palsy in an old person strongly suggests zoster.
 
 **A weak arm or leg on the side of the band** can come from the virus too: it harms the muscles beside the band.
@@ -96,6 +100,8 @@ A severe rash and zoster of the eye also make it more likely.
 **Postherpetic neuralgia** is pain 90 days or more after the rash began. A bed sheet or the wind can hurt him (allodynia). He stops washing, sleeps badly, eats less and sees nobody.
 
 **What prevents it:** the vaccine. Antiviral tablets within 72 hours make the pain shorter. **Prednisone and an epidural block do not prevent it.**
+
+**The skin:** keep it clean and dry, so that no bacteria come on top. Cool compresses or calamine ease it and dry the blisters.
 
 **The pain now**
 
@@ -126,8 +132,8 @@ A severe rash and zoster of the eye also make it more likely.
 | The question | The answer |
 | --- | --- |
 | **From which age** | From 50. In Israel the basket pays from 65 when he has no background disease. |
-| **How many doses** | 2, with 2 to 6 months between them. The second is late? Just give it, never start again. |
-| **How well it protects** | 97% at ages 50 to 69.<br>**91% from age 70** in the two trials combined.<br>90% in frail adults. |
+| **How many doses** | 2, with 2 to 6 months between them. The second is late? Just give it, never start again.<br>Together with the influenza, pneumococcal or Tdap vaccine it may be given too. |
+| **How well it protects** | 97% at ages 50 to 69.<br>**91% from age 70** in the two trials combined.<br>90% in frail adults.<br>With a weak defense: 68% after a stem cell transplant, 87% in cancer of the blood, 91% in autoimmune disease. |
 | **Who must not get it** | Only who had a severe allergic reaction to it or to a part of it |
 | **He has a cold** | Give it. From 38 °C wait. |
 | **He had the old live vaccine, or zoster** | He gets it too. After zoster wait until every blister has a crust. |
@@ -135,7 +141,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 > Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
-**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, tiredness or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second.
+**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, tiredness or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second. The arm hurts in 78%, muscle pain and tiredness come in 45% each, headache in 38%, fever in 21%.
 
 **It lasts:** in the years 6 to 11 after it the vaccine still prevented 80% of zoster in people vaccinated from 50, and 73% in those vaccinated from 70. The label warns of Guillain-Barré syndrome in the 42 days after vaccination; this is not a contraindication<span class="study-source-link"> (Shingrix label, 2026)</span>.
 
@@ -163,11 +169,15 @@ A severe rash and zoster of the eye also make it more likely.
 
 **Positive?** A second test confirms it and tells HIV-1 from HIV-2. A quick test or a home kit sees only antibodies and misses more.
 
-**Start the treatment as soon as you can, at any number of CD4 cells.** An HIV specialist chooses the drugs. Old people take the tablets better than young ones, but their CD4 cells recover more slowly.
+**Start the treatment as soon as you can, at any number of CD4 cells.** An HIV specialist chooses the drugs. Old people take the tablets better than young ones, but their CD4 cells recover more slowly. Mostly it is an integrase inhibitor with one or two nucleoside drugs (NRTI). Without treatment AIDS comes 8 to 12 years after the infection.
 
 **The exception: tuberculosis or cryptococcal meningitis.** Treat that infection first, for some weeks.
 
 **Then:** after 6 to 12 months without virus, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less. **The treatment is for life.** It does not remove the virus. As long as the virus cannot be found, he does not pass it on by sex.
+
+**Two ways of aging with HIV:** some diseases come years earlier (accelerated): thin bones, falls, frailty, some cancers. Others are simply more common (accentuated), above all heart disease.
+
+**The M's** put his care in order: Mind, Multimorbidity, Medications, Mobility, what Matters most to him, and as the sixth what is Modifiable.
 
 **From 50 on he counts as old**
 
@@ -180,6 +190,7 @@ A severe rash and zoster of the eye also make it more likely.
 | **Anal cancer** | It is more common. In good health consider looking for it. From 35, treating a high-grade precancer lowers the risk. |
 | **Bowel cancer** | Screen when he will live 10 years. This chapter alone accepts 5 to 7. |
 | **Who decides for him** | Often a partner or a friend, not the family. Write the name down early. |
+| What can be changed | Nearly 60% of old people with HIV are lonely, and hunger is up to six times more common. Ask also about safe sex. |
 
 **New tablets make him gain weight,** and with it come high pressure, diabetes and a fatty liver. Advise food and movement on the first day.
 
