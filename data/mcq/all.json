@@ -12066,7 +12066,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Low vitamin B12 levels are linked to a weaker pneumococcal vaccine response. Protein-energy malnutrition can also impair responses before albumin falls below 3 g/dL.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Interleukin-2 declines with age alongside reduced T-cell proliferation. An increase would reverse the observed pattern.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** Impaired vaccine responses have been observed even with serum albumin of 3.0 to 3.5 g/dL. A lower concentration is not required.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, not excess, is linked to infection risk, for example for tuberculosis and Clostridioides difficile infection. A true deficiency should be reversed with supplements.\n\nTrap: Different cytokines change in opposite directions with aging. Interleukin-6 rises, so its behavior cannot be generalized to interleukin-2.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, ch. 84, p. 1301; ch. 104, p. 1668; ch. 105, p. 1680. Fata et al., Ann Intern Med 1996;124:299–304.",
+    "explanation": "**A low vitamin B12 goes with a weaker response to the pneumococcal vaccine. A low albumin goes with weaker vaccine responses too, even before it falls below 3 g/dL.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** Interleukin-2 declines with age alongside reduced T-cell proliferation. An increase would reverse the observed pattern.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** An albumin below 3 g/dL goes with a weaker response to vaccines. The weakness begins even earlier, already at 3.0 to 3.5 g/dL in outpatients.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, not excess, is linked to infection risk, for example for tuberculosis and Clostridioides difficile infection. A true deficiency should be reversed with supplements.\n\nTrap: Different cytokines change in opposite directions with aging. Interleukin-6 rises, so its behavior cannot be generalized to interleukin-2.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, ch. 84, p. 1301; ch. 104, p. 1668; ch. 105, p. 1680. Fata et al., Ann Intern Med 1996;124:299–304.",
     "ref": "Hazzard 7e · p. 1943-1945",
     "images": [],
     "topic": 27,
@@ -12110,7 +12110,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** Impaired vaccine responses have been observed even with serum albumin of 3.0 to 3.5 g/dL. A lower concentration is not required."
+          "body": ". בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** An albumin below 3 g/dL goes with a weaker response to vaccines. The weakness begins even earlier, already at 3.0 to 3.5 g/dL in outpatients."
         }
       ],
       [
@@ -12123,7 +12123,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Low vitamin B12 levels are linked to a weaker pneumococcal vaccine response. Protein-energy malnutrition can also impair responses before albumin falls below 3 g/dL.**\n"
+        "text": "**A low vitamin B12 goes with a weaker response to the pneumococcal vaccine. A low albumin goes with weaker vaccine responses too, even before it falls below 3 g/dL.**\n"
       },
       {
         "options": [
@@ -206149,7 +206149,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Deep venous thrombosis can cause fever of unknown origin in older adults. It can do so even without recurrent pulmonary embolism.**\n\n**A. פקקת ורידית בגפיים היא אחת מהסיבות ל- FUO במבוגרים.** A venous clot belongs in the differential even when the initial search has focused on infection.\n**B. ממאירות מהווה סיבה ל- FUO במבוגרים בכמחצית מהמקרים.** Cancer accounted for about 20% of cases in this older population. Blood cancers were prominent.\n**C. המחלה האוטואימונית השכיחה ב- FUO במבוגרים היא SLE.** Lupus is a more typical explanation in younger adults. In older patients consider giant cell arteritis or polyarteritis nodosa.\n**D. הסיבה השכיחה ביותר ל- FUO במבוגרים היא מחלות אינפלמטוריות.** In the older cohorts, treatable infections accounted for about a third of cases. Noninfectious inflammation can lead in broader Western cohorts.\n\nTrap: Autoimmune causes are more frequent in older patients than in younger adults. That does not make them the largest group in every older cohort.\n\nReference · Hazzard 8e, ch. 104, pp. 1675–1676, Table 104-2; Harrison 22e, p. 150.",
+    "explanation": "**Deep venous thrombosis can cause fever of unknown origin in older adults. It can do so even without recurrent pulmonary embolism.**\n\n**A. פקקת ורידית בגפיים היא אחת מהסיבות ל- FUO במבוגרים.** A venous clot belongs in the differential even when the initial search has focused on infection.\n**B. ממאירות מהווה סיבה ל- FUO במבוגרים בכמחצית מהמקרים.** Cancer accounted for about 20% of cases in this older population. Blood cancers were prominent.\n**C. המחלה האוטואימונית השכיחה ב- FUO במבוגרים היא SLE.** Lupus is a more typical explanation in younger adults. In older patients consider giant cell arteritis or polyarteritis nodosa.\n**D. הסיבה השכיחה ביותר ל- FUO במבוגרים היא מחלות אינפלמטוריות.** As a group infections lead in older adults, with 35% against 28% for inflammatory disorders. The commonest single cause is temporal arteritis or polymyalgia rheumatica, at 19%. In general Western cohorts, not limited to older adults, noninfectious inflammation leads.\n\nTrap: Autoimmune causes are more frequent in older patients than in younger adults. That does not make them the largest group in every older cohort.\n\nReference · Hazzard 8e, ch. 104, pp. 1675–1676, Table 104-2; Harrison 22e, p. 150.",
     "ref": "Hazzard 8e · p. 1675-1676 · Table 104-2",
     "images": [],
     "topic": 27,
@@ -206188,7 +206188,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הסיבה השכיחה ביותר ל- FUO במבוגרים היא מחלות אינפלמטוריות.** In the older cohorts, treatable infections accounted for about a third of cases. Noninfectious inflammation can lead in broader Western cohorts."
+          "body": ". הסיבה השכיחה ביותר ל- FUO במבוגרים היא מחלות אינפלמטוריות.** As a group infections lead in older adults, with 35% against 28% for inflammatory disorders. The commonest single cause is temporal arteritis or polymyalgia rheumatica, at 19%. In general Western cohorts, not limited to older adults, noninfectious inflammation leads."
         }
       ]
     ],
@@ -238605,7 +238605,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Exam: Recent Clostridioides difficile infection supported oral vancomycin prophylaxis, though withholding it also earned credit. Now: avoid routine vancomycin prophylaxis during systemic antibiotic treatment.**\n\n**A. יש לתת טיפול מניעתי ב- VANCOMYCIN.** Earlier data suggested fewer recurrences with oral vancomycin when other antibiotics became necessary after colitis.\n**B. יש לבצע השתלת צואה.** Fecal microbiota transplantation is for refractory relapse, whereas she has no diarrhea.\n**C. יש לתת טיפול מניעתי ב- FLAGYL.** Intravenous metronidazole is added to high-dose vancomycin in fulminant infection, a different situation from preventing recurrence.\n**D. לא מומלץ טיפול מניעתי.** Her new antibiotic course alone does not justify preventive vancomycin. Long-term suppression is a separate option for selected patients with multiple recurrences.\n\nTrap: Prolonged suppression may be considered in selected patients with multiple recurrences, whereas she has had only one reported episode.\n\nKey note: The key accepts א, ד. An answer was added on appeal. In a patient with recent Clostridioides difficile colitis who needs antibiotics, vancomycin prophylaxis reduces the risk to 4% from 26%. Newer gastroenterology guidance, however, does not advise vancomycin during systemic antibiotics to prevent this infection.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 4, 9, 10 and 12.",
+    "explanation": "**After recent Clostridioides difficile colitis a new antibiotic can bring the infection back, and oral vancomycin was taught to prevent that. Now routine vancomycin during another antibiotic is not advised.**\n\n**A. יש לתת טיפול מניעתי ב- VANCOMYCIN.** Earlier data suggested fewer recurrences with oral vancomycin when other antibiotics became necessary after colitis.\n**B. יש לבצע השתלת צואה.** Stool transplant prevents the next infection and is offered after a second recurrence, which is a third infection, has been treated. She has had only one infection.\n**C. יש לתת טיפול מניעתי ב- FLAGYL.** Intravenous metronidazole is added to high-dose vancomycin in fulminant infection, a different situation from preventing recurrence.\n**D. לא מומלץ טיפול מניעתי.** Her new antibiotic course alone does not justify preventive vancomycin. Long-term suppression is a separate option for selected patients with multiple recurrences.\n\nTrap: Prolonged suppression may be considered in selected patients with multiple recurrences, whereas she has had only one reported episode.\n\nKey note: The key accepts א, ד. An answer was added on appeal. In a patient with recent Clostridioides difficile colitis who needs antibiotics, vancomycin prophylaxis reduces the risk to 4% from 26%. Newer gastroenterology guidance, however, does not advise vancomycin during systemic antibiotics to prevent this infection.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 4, 8, 9, 10 and 12.",
     "ref": "Hazzard 8e · p. 1675",
     "images": [],
     "topic": 27,
@@ -238637,7 +238637,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". יש לבצע השתלת צואה.** Fecal microbiota transplantation is for refractory relapse, whereas she has no diarrhea."
+          "body": ". יש לבצע השתלת צואה.** Stool transplant prevents the next infection and is offered after a second recurrence, which is a third infection, has been treated. She has had only one infection."
         }
       ],
       [
@@ -238657,7 +238657,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Exam: Recent Clostridioides difficile infection supported oral vancomycin prophylaxis, though withholding it also earned credit. Now: avoid routine vancomycin prophylaxis during systemic antibiotic treatment.**\n"
+        "text": "**After recent Clostridioides difficile colitis a new antibiotic can bring the infection back, and oral vancomycin was taught to prevent that. Now routine vancomycin during another antibiotic is not advised.**\n"
       },
       {
         "options": [
@@ -238680,7 +238680,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prolonged suppression may be considered in selected patients with multiple recurrences, whereas she has had only one reported episode.\n\nKey note: The key accepts א, ד. An answer was added on appeal. In a patient with recent Clostridioides difficile colitis who needs antibiotics, vancomycin prophylaxis reduces the risk to 4% from 26%. Newer gastroenterology guidance, however, does not advise vancomycin during systemic antibiotics to prevent this infection.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 4, 9, 10 and 12."
+        "text": "\nTrap: Prolonged suppression may be considered in selected patients with multiple recurrences, whereas she has had only one reported episode.\n\nKey note: The key accepts א, ד. An answer was added on appeal. In a patient with recent Clostridioides difficile colitis who needs antibiotics, vancomycin prophylaxis reduces the risk to 4% from 26%. Newer gastroenterology guidance, however, does not advise vancomycin during systemic antibiotics to prevent this infection.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, Clin Gastroenterol Hepatol 2026;24(9):2359–2369, Best Practice Advice 4, 8, 9, 10 and 12."
       }
     ]
   },
@@ -635416,7 +635416,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Of the listed choices, use a prolonged oral vancomycin taper. Her diarrhea and positive toxin test indicate a first relapse after a short course.**\n\n**A. A 10-day course of oral vancomycin.** This repeats the schedule after which she has just relapsed. A short course would be a reasonable choice if this were her first episode.\n**B. A prolonged, tapering course of oral vancomycin.** Her symptoms and positive toxin test show a relapse after a 10-day course. A prolonged taper is commonly used in this setting and has high rates of success.\n**C. Fecal microbiota transplantation with donor stool.** Transplantation may be required for refractory relapse, such as disease that keeps returning despite tapered treatment. This is her first relapse, and a taper has not yet been tried.\n**D. Fluid and electrolyte replacement without antibiotics.** Fluids matter, but her recurrent toxin-positive diarrhea also needs directed treatment. Supportive care alone would fit a viral gastroenteritis such as norovirus, with a negative toxin test.\n\nTrap: Fecal microbiota transplantation can help with refractory relapse. She has had only a first recurrence and has yet to try tapered treatment.\n\nReference · Hazzard 8e, Ch. 104, p. 1675.",
+    "explanation": "**Of the listed choices, use a prolonged oral vancomycin taper. Her diarrhea and positive toxin test indicate a first relapse after a short course.**\n\n**A. A 10-day course of oral vancomycin.** This repeats the schedule after which she has just relapsed. A short course would be a reasonable choice if this were her first episode.\n**B. A prolonged, tapering course of oral vancomycin.** Her symptoms and positive toxin test show a relapse after a 10-day course. A prolonged taper is commonly used in this setting and has high rates of success.\n**C. Fecal microbiota transplantation with donor stool.** Transplantation may be required for refractory relapse, such as disease that keeps returning despite tapered treatment. This is her first relapse, and a taper has not yet been tried.\n**D. Fluid and electrolyte replacement without antibiotics.** Fluids matter, but her recurrent toxin-positive diarrhea also needs directed treatment. Supportive care alone would fit a viral gastroenteritis such as norovirus, with a negative toxin test.\n\nTrap: Fecal microbiota transplantation can help with refractory relapse. She has had only a first recurrence and has yet to try tapered treatment.\n\nCurrent practice: Since 2026 the American Gastroenterological Association prefers fidaxomicin for a first recurrence when the first infection was treated with vancomycin. A vancomycin taper remains accepted.\n\nReference · Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 7.",
     "ref": "Hazzard 8e, Ch. 104, p. 1675",
     "images": [],
     "topic": 27,
@@ -635485,7 +635485,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fecal microbiota transplantation can help with refractory relapse. She has had only a first recurrence and has yet to try tapered treatment.\n\nReference · Hazzard 8e, Ch. 104, p. 1675."
+        "text": "\nTrap: Fecal microbiota transplantation can help with refractory relapse. She has had only a first recurrence and has yet to try tapered treatment.\n\nCurrent practice: Since 2026 the American Gastroenterological Association prefers fidaxomicin for a first recurrence when the first infection was treated with vancomycin. A vancomycin taper remains accepted.\n\nReference · Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 7."
       }
     ]
   },
@@ -635857,16 +635857,16 @@
     "q": "An 83-year-old woman had two Clostridioides difficile infections this year. Both resolved with treatment, and her stools are now formed. She is admitted with pyelonephritis and needs intravenous ceftriaxone. Which bowel plan is most appropriate?",
     "o": [
       "A tapering course of oral vancomycin",
-      "Observation with prompt stool testing",
+      "Observation, with stool testing if diarrhea returns",
       "Fecal microbiota transplantation",
-      "Prophylactic oral vancomycin"
+      "Oral metronidazole alongside the ceftriaxone"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Exam: oral vancomycin prophylaxis is credited because a new antibiotic course puts her at high risk of recurrence. Now: the American Gastroenterological Association advises against this use of vancomycin.**\n\n**A. A tapering course of oral vancomycin.** There is no active relapse to treat with a gradually decreasing dose.\n**B. Observation with prompt stool testing.** Observation avoids prophylactic vancomycin and fits current advice better than the exam answer.\n**C. Fecal microbiota transplantation.** This intervention can help with refractory relapse, which she does not have now.\n**D. Prophylactic oral vancomycin.** The risk factors behind the exam answer are advanced age, previous infection and renewed antibiotic exposure.\n\nTrap: A tapering course treats recurrent diarrhea, whereas her formed stools indicate that the last episode resolved.\n\nCurrent practice: The American Gastroenterological Association updated its guidance in 2026. During systemic antibiotic treatment, it advises against giving vancomycin to prevent Clostridioides difficile infection.\n\nReference · Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 12.",
+    "explanation": "**Watch her, and test the stool only if diarrhea returns. Vancomycin during another antibiotic is no longer advised to prevent Clostridioides difficile infection.**\n\n**A. A tapering course of oral vancomycin.** A taper treats a relapse, and with formed stools she has none now. Vancomycin only for prevention during another antibiotic is a different use, and it is no longer advised. A taper would fit a first relapse with diarrhea and a positive stool test.\n**B. Observation, with stool testing if diarrhea returns.** Both infections have resolved, so there is nothing to treat, and a test on formed stool cannot tell infection from harmless carriage. Test at once if diarrhea returns, because relapse is much more likely after 65.\n**C. Fecal microbiota transplantation.** Transplantation should be offered after a second recurrence, which is a third infection. After age 65 it may be considered earlier, so it can be discussed later, but it is not the plan while she needs ceftriaxone.\n**D. Oral metronidazole alongside the ceftriaxone.** Metronidazole is only for fulminant infection, with shock, ileus or toxic megacolon. There it is given into a vein beside high-dose vancomycin.\n\nTrap: It is tempting to give her something for the bowel, because the risk of another infection is high. But no drug among the choices is advised to prevent it during another antibiotic.\n\nKey note: Hazzard gives oral vancomycin to prevent the infection when a patient with recent colitis needs another antibiotic, and the risk falls from 26% to 4%. In June 2026 the exam credited both, the prophylaxis and none.\n\nCurrent practice: The American Gastroenterological Association advises against vancomycin for this purpose since 2026.\n\nReference · Hazzard 8e, Ch. 104, pp. 1672, 1675; Harrison 22e, p. 1085; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 6, 7, 8, 10, 12 and 14; official key, June 2026, Q97.",
     "ref": "Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 12",
     "images": [],
     "topic": 27,
@@ -635875,44 +635875,45 @@
     "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e",
-      "locator": "Ch. 104, p. 1675",
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
       "outcome": "VERIFIED",
-      "release": "v866"
+      "release": "v1086",
+      "changedAt": "2026-12-27T04:45:56+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A tapering course of oral vancomycin.** There is no active relapse to treat with a gradually decreasing dose."
+          "body": ". A tapering course of oral vancomycin.** A taper treats a relapse, and with formed stools she has none now. Vancomycin only for prevention during another antibiotic is a different use, and it is no longer advised. A taper would fit a first relapse with diarrhea and a positive stool test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Observation with prompt stool testing.** Observation avoids prophylactic vancomycin and fits current advice better than the exam answer."
+          "body": ". Observation, with stool testing if diarrhea returns.** Both infections have resolved, so there is nothing to treat, and a test on formed stool cannot tell infection from harmless carriage. Test at once if diarrhea returns, because relapse is much more likely after 65."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fecal microbiota transplantation.** This intervention can help with refractory relapse, which she does not have now."
+          "body": ". Fecal microbiota transplantation.** Transplantation should be offered after a second recurrence, which is a third infection. After age 65 it may be considered earlier, so it can be discussed later, but it is not the plan while she needs ceftriaxone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prophylactic oral vancomycin.** The risk factors behind the exam answer are advanced age, previous infection and renewed antibiotic exposure."
+          "body": ". Oral metronidazole alongside the ceftriaxone.** Metronidazole is only for fulminant infection, with shock, ileus or toxic megacolon. There it is given into a vein beside high-dose vancomycin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: oral vancomycin prophylaxis is credited because a new antibiotic course puts her at high risk of recurrence. Now: the American Gastroenterological Association advises against this use of vancomycin.**\n"
+        "text": "**Watch her, and test the stool only if diarrhea returns. Vancomycin during another antibiotic is no longer advised to prevent Clostridioides difficile infection.**\n"
       },
       {
         "options": [
@@ -635935,9 +635936,10 @@
         ]
       },
       {
-        "text": "\nTrap: A tapering course treats recurrent diarrhea, whereas her formed stools indicate that the last episode resolved.\n\nCurrent practice: The American Gastroenterological Association updated its guidance in 2026. During systemic antibiotic treatment, it advises against giving vancomycin to prevent Clostridioides difficile infection.\n\nReference · Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 12."
+        "text": "\nTrap: It is tempting to give her something for the bowel, because the risk of another infection is high. But no drug among the choices is advised to prevent it during another antibiotic.\n\nKey note: Hazzard gives oral vancomycin to prevent the infection when a patient with recent colitis needs another antibiotic, and the risk falls from 26% to 4%. In June 2026 the exam credited both, the prophylaxis and none.\n\nCurrent practice: The American Gastroenterological Association advises against vancomycin for this purpose since 2026.\n\nReference · Hazzard 8e, Ch. 104, pp. 1672, 1675; Harrison 22e, p. 1085; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 6, 7, 8, 10, 12 and 14; official key, June 2026, Q97."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cf4f4a5fd4cd68b11b05d122",
@@ -685662,7 +685664,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Replace the infected prosthesis and give antibiotics because the shifted tibial component shows it is unstable.**\n\n**A. Replacement of the implant, combined with antibiotics.** Replacing a loose implant offers a better chance of cure in a patient fit for surgery.\n**B. Lifelong oral antibiotic suppression without an operation.** Suppression requires a stable implant and usually suits life expectancy under 5 years or inability to undergo curative treatment.\n**C. Debridement with the implant retained, then antibiotics.** Symptoms for under 3 weeks and a susceptible organism favor retention only when fixation is secure.\n**D. Removal of the implant without a new joint, then antibiotics.** Leaving her without a working knee would sacrifice mobility she can reasonably hope to preserve.\n\nTrap: Debridement with the implant retained works best early with a stable joint, and her component has moved.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
+    "explanation": "**Replace the infected prosthesis and give antibiotics because the shifted tibial component shows it is unstable.**\n\n**A. Replacement of the implant, combined with antibiotics.** Replacing a loose implant offers a better chance of cure in a patient fit for surgery.\n**B. Lifelong oral antibiotic suppression without an operation.** Suppression usually asks for a stable implant, and hers has shifted. It suits a patient who cannot have curative surgery or is not expected to walk again, but she walks daily and is fit for surgery.\n**C. Debridement with the implant retained, then antibiotics.** Symptoms for under 3 weeks and a susceptible organism favor retention only when fixation is secure.\n**D. Removal of the implant without a new joint, then antibiotics.** Leaving her without a working knee would sacrifice mobility she can reasonably hope to preserve.\n\nTrap: Debridement with the implant retained works best early with a stable joint, and her component has moved.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
     "ref": "Hazzard 8e, Ch. 104, p. 1674",
     "images": [],
     "topic": 27,
@@ -685688,7 +685690,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lifelong oral antibiotic suppression without an operation.** Suppression requires a stable implant and usually suits life expectancy under 5 years or inability to undergo curative treatment."
+          "body": ". Lifelong oral antibiotic suppression without an operation.** Suppression usually asks for a stable implant, and hers has shifted. It suits a patient who cannot have curative surgery or is not expected to walk again, but she walks daily and is fit for surgery."
         }
       ],
       [
@@ -767825,7 +767827,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Start intravenous antibiotics, then use long-term oral suppression. With advanced heart failure and little prospect of walking again, controlling the infection may help more than major surgery.**\n\n**A. Removal of the prosthesis with later reimplantation.** Replacement offers the best chance of cure. Prolonged immobility after surgery could further impair her function.\n**B. Surgical debridement with the prosthesis left in place.** Retention works best with brief symptoms and a stable implant. Hers is loose after two months of pain.\n**C. Intravenous antibiotics for six weeks, then observation.** A finite course rarely eradicates infection while the infected device remains in place.\n**D. Intravenous antibiotics, then long-term oral suppression.** The isolate is susceptible to oral agents, making continued suppression feasible after initial treatment.\n\nTrap: Before recommending reimplantation, ask what function successful surgery could restore. She has not walked for a year.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
+    "explanation": "**Start intravenous antibiotics, then use long-term oral suppression. With advanced heart failure and little prospect of walking again, controlling the infection may help more than major surgery.**\n\n**A. Removal of the prosthesis with later reimplantation.** Replacement offers the best chance of cure. Prolonged immobility after surgery could further impair her function.\n**B. Surgical debridement with the prosthesis left in place.** Retention works best with brief symptoms and a stable implant. Hers is loose after two months of pain.\n**C. Intravenous antibiotics for six weeks, then observation.** A finite course rarely eradicates infection while the infected device remains in place.\n**D. Intravenous antibiotics, then long-term oral suppression.** Suppression usually asks for a stable implant, and hers is loose. It may still be reasonable when walking is not expected even after cure, and her Staphylococcus is susceptible to oral drugs.\n\nTrap: Before recommending reimplantation, ask what function successful surgery could restore. She has not walked for a year.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
     "ref": "Hazzard 8e, Ch. 104, p. 1674",
     "images": [],
     "topic": 27,
@@ -767866,7 +767868,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous antibiotics, then long-term oral suppression.** The isolate is susceptible to oral agents, making continued suppression feasible after initial treatment."
+          "body": ". Intravenous antibiotics, then long-term oral suppression.** Suppression usually asks for a stable implant, and hers is loose. It may still be reasonable when walking is not expected even after cure, and her Staphylococcus is susceptible to oral drugs."
         }
       ]
     ],

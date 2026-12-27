@@ -193,7 +193,7 @@ Fidaxomicin cures as many patients as vancomycin, with fewer relapses.
 
 Relapse occurs in 15% to 30% of treated patients overall and is **much higher after age 65**. Age changes the risk of relapse, not the drugs: treatment follows severity, as in the young.
 
-Treat first recurrences with a prolonged oral vancomycin taper or fidaxomicin. For **multiple** recurrences, fecal microbiota transplantation (FMT) achieves an 80% to 90% cure rate; offer it after treating the second recurrence<span class="study-source-link"> (AGA, 2026)</span>.
+Treat first recurrences with a prolonged oral vancomycin taper or fidaxomicin. When vancomycin treated the first infection, fidaxomicin comes first now<span class="study-source-link"> (AGA, 2026)</span>. For **multiple** recurrences, fecal microbiota transplantation (FMT) achieves an 80% to 90% cure rate; offer it after treating the second recurrence<span class="study-source-link"> (AGA, 2026)</span>. After age 65 it may be considered already after the first recurrence<span class="study-source-link"> (AGA, 2026)</span>.
 
 ### Carriers
 
@@ -277,6 +277,8 @@ Corticosteroids given beyond a few days can sharply lower the sensitivity of bot
 
 Start corticosteroids at once in **anyone suspected of GCA**, before the biopsy, because sight can be lost suddenly. The doses are in [Giant Cell Arteritis](?chapter=100s&focus=full).
 
+**Fever with a high ESR alone is not enough for steroids.** First rule out infection and lymphoma, because steroids mask the fever while either of them spreads<span class="study-source-link"> (Harrison 22e, p. 155)</span>.
+
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668</a>, <a href="?chapter=104#p1675">1675–1676</a>, <a href="?chapter=100#p1605">Ch. 100 p. 1605</a>; Harrison 22e, p. 153; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c8b02247f79a908e51cd5f6b,mcq-69627e46d0dee853a8d53e0e,mcq-863336ec5faa197f470aa3e6">Asked 3x · 2026, 2024, 2021</a></p>
 
@@ -323,7 +325,7 @@ Function decides the strategy, never age alone.
 
 In endocarditis from age 65, fever occurs in **55% and leukocytosis in 25%**, against 80% and 60% in younger adults. Streptococci and staphylococci lead native-valve disease, though enterococci and gram-negative rods rise with age.
 
-Calcified valves and prosthetic shadows limit the echo through the chest. **If doubt remains, next comes the echo through the esophagus**, which increases the yield by 45%. PET-CT can help with a prosthetic valve when blood cultures are positive and neither echo decides.
+Calcified valves and prosthetic shadows limit the echo through the chest. **If doubt remains, next comes the echo through the esophagus**, which increases the yield by 45%. With a prosthetic valve or a cardiac device, do it whenever endocarditis is suspected<span class="study-source-link"> (ESC, 2023)</span>. PET-CT can help with a prosthetic valve when blood cultures are positive and neither echo decides.
 
 **First antibiotics in endocarditis**
 
@@ -458,7 +460,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 | Sepsis: when to start antibiotics | Septic shock or probable sepsis: ideally within 1 hour.<br>Possible sepsis without shock: within 3 hours if concern persists. | <span class="study-source-link">Surviving Sepsis Campaign, 2026</span> |
 | First dose in a serious infection | Do not "start low, go slow". Give the full first dose promptly, then adjust the later doses. | <span class="study-source-link"><a href="?chapter=104#p1667">p. 1667</a></span> |
 | Endocarditis from age 65 | Fever in 55% and leukocytosis in 25%, against 80% and 60% in younger adults.<br>An echo through the esophagus finds 45% more than one through the chest. | <span class="study-source-link"><a href="?chapter=104#p1671">p. 1671</a></span> |
-| Infected joint: the implant | Symptoms under 3 weeks, or within 30 days of surgery: debride, keep if stable.<br>Later: exchange in one or two steps.<br>No cure, or under 5 years to live: long-term antibiotics if stable. | <span class="study-source-link"><a href="?chapter=104#p1674">p. 1674</a></span> |
+| Infected joint: the implant | Symptoms under 3 weeks, or within 30 days of surgery: debride, keep if stable.<br>Later: exchange in one or two steps.<br>No cure, or under 5 years to live: long-term antibiotics if stable.<br>If the patient will not walk again, the book does not ask for a stable implant. | <span class="study-source-link"><a href="?chapter=104#p1674">p. 1674</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1676</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · <a href="?chapter=105#p1693">Hazzard pp. 1693–1694</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-c8b02247f79a908e51cd5f6b,mcq-cb2418301a941a2746f83dca,mcq-9314de1137fde9d2d0386670,mcq-69627e46d0dee853a8d53e0e,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-80b1b47e42e14b119b805b9f,mcq-863336ec5faa197f470aa3e6,mcq-2f8468da786ef8f8b77c15fe,mcq-4022e7f03af5b3eaeb7ba769">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
