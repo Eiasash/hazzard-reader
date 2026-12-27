@@ -790,6 +790,21 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
 # A study line need not have a matching page in the printed book. Keep it
 # separate from page citations. Only complete sentences or labelled rows
 # from the Study page itself can appear above the list of links.
+def cell_lines(cell):
+    # A cell that lists two doses shows them on two lines. Keep them apart.
+    lines=['']
+    def visit(node):
+        for child in node.children:
+            if not isinstance(child,Node):
+                lines[-1]+=child
+            elif child.tag=='br':
+                lines.append('')
+            elif 'study-source-link' not in child.attrs.get('class','').split():
+                visit(child)
+    visit(cell)
+    return [line for line in map(plain,lines) if line]
+
+
 def study_lines(root):
     heading = section = ''
     for node in root.walk():
@@ -839,11 +854,7 @@ def study_lines(root):
                     name=heads[i] if i<len(heads) else ''
                     if re.search(r'page|source|asked|reference',name,re.I):
                         continue
-                    text=cell.text()
-                    for span in cell.walk():
-                        if 'study-source-link' in span.attrs.get('class','').split():
-                            text=text.replace(span.text(),'')
-                    yield 'row',label,[plain(text)],name
+                    yield 'row',label,cell_lines(cell),name
         elif not any(n!=node and n.tag in {'li','p','table','details'} for n in node.walk()):
             text=plain(node.text())
             for span in node.walk():
@@ -885,9 +896,11 @@ def distinctive(records, chapter, words):
 def selected_line(records, locator):
     chapter,kind,row,first,last,label,*shown=locator
     matches=[]
-    for heading,body,context in records[chapter,kind]:
+    for heading,shape,context in records[chapter,kind]:
         if row and not heading.startswith(row):
             continue
+        body=shape.replace('\n',' ')
+        start=0
         if last is None:
             if not body.startswith(first):continue
             text=body
@@ -897,6 +910,7 @@ def selected_line(records, locator):
             end=body.find(last,start+len(first)) if last else start+len(first)
             if end<0:continue
             text=body[start:end+len(last)]
+        shown_text=shape[start:start+len(text)]
         name={None:heading,'@':context,'+':heading+' · '+context}.get(label,label)
         rev=kind in ('key','hook','cue') and re.fullmatch(r'\d+s',chapter)
         # A printed locator is not visible in the study line.
@@ -908,7 +922,7 @@ def selected_line(records, locator):
             words=words[4:]
         if kind=='row' and len(words)>7:
             words=words[-7:]
-        line={'chapter':chapter,'focus':'revision' if rev else 'full','text':text,
+        line={'chapter':chapter,'focus':'revision' if rev else 'full','text':shown_text,
               'cue':distinctive(records,chapter,words) if not row else ' '.join(words[:5])}
         if name:line['label']=name
         if kind=='key' and re.fullmatch(r'20\d\d(?:,\s*20\d\d)*',context):
@@ -925,7 +939,7 @@ def add_study_lines(source, medicines):
     records=defaultdict(list)
     for chapter,kind,heading,lines,context in source:
         if lines:
-            records[chapter,kind].append((heading,' '.join(lines),context))
+            records[chapter,kind].append((heading,'\n'.join(lines),context))
     lost=[]
     for identity,locators in selections.items():
         if identity not in medicines:continue
