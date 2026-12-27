@@ -328,7 +328,8 @@
           if(button){
             const out=button.getAttribute('aria-pressed')!=='true';
             u.step('cross',view.q.id,choice,out);
-            if((view.q.accepted||[view.q.c]).includes(choice))u.count('crossRight',out?1:-1);
+            // Count each crossing. Restoring one from before the log was cleared must not cancel a new one.
+            if(out&&(view.q.accepted||[view.q.c]).includes(choice))u.count('crossRight');
           }
         }
         if(name==='answer sources'&&!el.parentElement.open)u.count('sources');
