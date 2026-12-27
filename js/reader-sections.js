@@ -176,7 +176,7 @@ window.HazzardSections = (() => {
 
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
-    return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
+    return [...copy.querySelectorAll(headings + ',' + cardTitles + ',section.study-numbers:has(> h2.sr-only)')].filter(node => {
        if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
       const owner=node.parentElement.closest('summary');
       if(owner?.matches(cardTitles))return false;
@@ -466,10 +466,13 @@ window.HazzardSections = (() => {
         heading.id = id;
       }
       targets.set(heading.id, heading);
-      const name = heading.cloneNode(true);
+      // The Key numbers heading is visually replaced by the table caption.
+      // Measure its section, not the clipped text or the following hook.
+      const numbers = heading.matches('section.study-numbers');
+      const name = (numbers ? heading.querySelector('h2') : heading).cloneNode(true);
       name.querySelectorAll('[data-reader-metadata]').forEach(node => node.remove());
-      const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
-      let title = heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
+      const level = numbers ? 2 : heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
+      let title = numbers ? 'Key numbers' : heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
       for(const correction of heading.querySelectorAll('.sic-replacement')){
         const printed=correction.dataset.printed||'',at=title.toLowerCase().indexOf(printed.toLowerCase());
         if(printed&&at>=0)title=title.slice(0,at)+correction.dataset.shown+title.slice(at+printed.length);

@@ -1398,7 +1398,7 @@ window.HazzardMCQ = (() => {
       const id=currentId(q.id);
       const a=grades instanceof Map?grades.get(id):grades[id];
       if(answered(q,a))return false;
-      if(q.kind==='past'&&q.o?.length&&q.accepted?.length===q.o.length){cancelled.push(row);return false;}
+      if(isAnnulledOfficial(q)){cancelled.push(row);return false;}
       return true;
     });
     return fresh.concat(cancelled);
