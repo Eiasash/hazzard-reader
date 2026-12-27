@@ -593825,12 +593825,6 @@
       "firstSix": "Several medications have shown benefit in",
       "sha256": "4ab4a3e6d997e659d4c22a4226eb3ab6118e82024e7cc4e2217d3fac2f39a52f"
     },
-    "study/108s/sentence/a163fd933224ad4e319c@a163fd933224ad4e319c3c074fa4f3663e0367479e0d7e04249be448cc41c290": {
-      "source": "Harrison 22e",
-      "locator": "p. 1489",
-      "firstSix": "The dose should not be given",
-      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
-    },
     "study/108s/sentence/c2b87fc73bca796564e8@c2b87fc73bca796564e88b6b7cbcb370d35b2e3715ed1399ff013eb462420e18": {
       "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -594006,12 +594000,6 @@
           "sha256": "68a8595cd7f876b233031b10041728b3f01a2d86b44812e5d4e2098fea0ddcb1"
         }
       ]
-    },
-    "study/108s/sentence/d4660038dc46e4cea27a@d4660038dc46e4cea27aacf1f1e7475211402b392bc7a42180fb63e2313d352b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1489",
-      "firstSix": "The dose should not be given",
-      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
     },
     "study/108s/sentence/6130beb6ea2b026a9d2b@6130beb6ea2b026a9d2b739ef86527d440da43c00db77595d183b8fb5dacf161": {
       "source": "Hazzard 8e",
@@ -594711,20 +594699,6 @@
       "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
       "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
     },
-    "study/108s/sentence/54ff1831591733802f20@54ff1831591733802f205f8cc79bb7036d7c0259d72c0caf70732ad8e48f307a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1489",
-      "firstSix": "The dose should not be given",
-      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1542",
-          "firstSix": "Remdesivir is approved but administration requires",
-          "sha256": "f0f5a379d8501fb87072b93084f1262a724a2a1d274230a24fc1e21dd744fe63"
-        }
-      ]
-    },
     "study/108s/sentence/9abd79f1f2c3bf928abb@9abd79f1f2c3bf928abb01f439cb669994afa1d168ad3bf57ee5f1036a08bc4a": {
       "source": "Hazzard 8e",
       "locator": "p. 1736",
@@ -595212,12 +595186,6 @@
       "locator": "p. 1737",
       "firstSix": "Since then RSV has been shown",
       "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
-    },
-    "study/108s/sentence/83311a551f5bb615b81d@83311a551f5bb615b81d1603b474fa6f309d2d5671ad42a6dd9a523db31ba9f9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1489",
-      "firstSix": "The dose should not be given",
-      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
     },
     "study/108s/row/290142a8fca62253b93b@07621565b443c6805210d83e0a8954defac83065d76387a156036b00430cb7d9": {
       "source": "Harrison 22e",
@@ -596336,6 +596304,204 @@
           "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
         }
       ]
+    },
+    "study/108s/row/adc4a09418834922daa1@adc4a09418834922daa1622817e5887861922c4403868c0234d54a5b9479bedf": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Moderate renal impairment eGFR 30 to",
+      "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+    },
+    "study/108s/row/cc5edd6c7bbd4b135937@cc5edd6c7bbd4b1359379ae665383013ae21789ea9e15e798db46f69ca61c2ba": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "306c74dcb4c2d41ed5fdc23280b08cd57151a92258023ca7222b991d62f86530",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "No dosage adjustment is recommended in",
+          "sha256": "726e790e6fd619ae26b3c9313b3a0d32dd1e89a3f641e7f81a039e7b1e29f049"
+        }
+      ]
+    },
+    "study/108s/row/56eb64845cfd9cc6a2e6@7bec4d60818d19a67e4d467319810d21be149be0e7e9c47e4071fcc612082a17": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Antiarrhythmics amiodarone dronedarone flecainide propafenone quinidine",
+      "sha256": "debb2d97fde468751988f880b7db84da6c01ef106ce29aaed291d315a104cbd1"
+    },
+    "study/108s/row/f8662af5b52ecce73338@f8662af5b52ecce73338b7e705c144eaf1ead6b9c4ee8fc7d1496740158f009b": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Dosing recommendations for co-administration of apixaban",
+      "sha256": "64f03d5bd98fbe089768da5db903c95270da3760dfcf77ab9dbd556691c8c2c2",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Anticoagulants warfarin warfarin Closely monitor international",
+          "sha256": "e4a545e7428aa633ced258e9505bf37026b3cab63a521c906f2461b821841faf"
+        },
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Cardiac glycosides digoxin digoxin Caution should",
+          "sha256": "690df665561cf0258e499a8fd9458e9ad863a053e607e9765394630d8802ddd1"
+        }
+      ]
+    },
+    "study/108s/row/ce7d3f21dc43e5977092@ce7d3f21dc43e59770921596c9d4df845ff80db32e8e73330c936fe44d3d50e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "For symptomatic adults who are at",
+      "sha256": "4f4cc031b82b7e9aad0b5bee3b81502df36749c9a9d49c7414690dadfab7aefd",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.1 Initiate PAXLOVID treatment as soon",
+          "sha256": "216d33d9b952418d6426f4c535664a7d1d4cfa5d11efeb4af924ff86a31f535f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1489",
+          "firstSix": "The dose should not be given",
+          "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
+        }
+      ]
+    },
+    "study/108s/row/340d01bc02696f1891eb@340d01bc02696f1891eb57692bc2e90a6b1e34d6a5a354f7f4d2511f4cca1371": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "HMG-CoA reductase inhibitors atorvastatin atorvastatin Consider",
+      "sha256": "f5291600c5ba9ee6c6f4edbb9fc9f53a036e558bdf52b14ec4f6f33fe3e12a0f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.2 Recommended Dosage The recommended dosage",
+          "sha256": "306c74dcb4c2d41ed5fdc23280b08cd57151a92258023ca7222b991d62f86530"
+        }
+      ]
+    },
+    "study/108s/row/894a7d2370ef33367d58@3f9b5c26c26d116a9ce09da09407e27b6339b1e66cce67788b119d2fff1c634c": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Moderate renal impairment eGFR 30 to",
+          "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+        }
+      ]
+    },
+    "study/108s/row/a4d89729bee558cc5701@9c650d470df7c8629d2d1551b6ee0ed277d3823b4da452f4239a333dd42424ed": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Cardiovascular agents aliskiren ticagrelor vorapaxar clopidogrel",
+      "sha256": "6e2825f1dd083e5c1cc8761597feff2e2e89a6fdb4e61af49ca6091a51b4cf91"
+    },
+    "study/108s/row/a4d89729bee558cc5701@9bf93a174a70d9a2c19537ee97b3884890368e9e76c7a039cb764c67499e23b8": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Cardiovascular agents aliskiren ticagrelor vorapaxar clopidogrel",
+      "sha256": "6e2825f1dd083e5c1cc8761597feff2e2e89a6fdb4e61af49ca6091a51b4cf91"
+    },
+    "study/108s/row/2bfc9ee5809b13a284cf@2bfc9ee5809b13a284cff9f7a1f50a648e6ab09597c61fac1dc708af69065fb4": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Anti-gout colchicine colchicine Co-administration contraindicated due",
+      "sha256": "c574763d5bbecced9609f95396f6b584ff71bc95bfec5386f7595165020a72b7"
+    },
+    "study/108s/row/56eb64845cfd9cc6a2e6@daabb45e2bdae2d1cdd7a99c6d5674aea64743ccb932f4520e2817719542cd67": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Antiarrhythmics amiodarone dronedarone flecainide propafenone quinidine",
+      "sha256": "debb2d97fde468751988f880b7db84da6c01ef106ce29aaed291d315a104cbd1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1542",
+          "firstSix": "Remdesivir is approved but administration requires",
+          "sha256": "f0f5a379d8501fb87072b93084f1262a724a2a1d274230a24fc1e21dd744fe63"
+        }
+      ]
+    },
+    "study/108s/sentence/49799a85f5a70d9f1773@49799a85f5a70d9f1773b2a45ca38a6ef821f9e48e0c630372fb7dad01c8f72c": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Antiarrhythmics amiodarone dronedarone flecainide propafenone quinidine",
+      "sha256": "debb2d97fde468751988f880b7db84da6c01ef106ce29aaed291d315a104cbd1"
+    },
+    "study/108s/sentence/16ecc46ec71bb2135b79@16ecc46ec71bb2135b79bd0973f6466108deed1e0f5e41cbba22dfb2832e6a38": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "306c74dcb4c2d41ed5fdc23280b08cd57151a92258023ca7222b991d62f86530"
+    },
+    "study/108s/row/894a7d2370ef33367d58@df01f90719f3d86a8f05a8fe2539ed1d425dcb3a0986b0d10acac38c9c60eeee": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Moderate renal impairment eGFR 30 to",
+          "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+        }
+      ]
+    },
+    "study/108s/row/c0b0b4f724ee2f1d4da9@c0b0b4f724ee2f1d4da9af014a58833566aedd7e51539be12740784d3ce0b0ec": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "rivaroxaban rivaroxaban Increased bleeding risk with",
+      "sha256": "4df3b4d713e54e405f8c448d0d170ad666a0fc38adb28631cd19a3c0091108a6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Avoid concomitant use",
+          "sha256": "ae5979468d1f5ca6e30f514fb48f1cd038970fbf986843c1ceb66f772243019b"
+        }
+      ]
+    },
+    "study/108s/row/ff2ddc38562373d39c5f@ff2ddc38562373d39c5fe35f438dc121bf9a6e716827d4d89be43490f8af396b": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "If treatment with PAXLOVID is considered",
+      "sha256": "5464bab84e1469dfb3e6a633d51bd6c3b9424eb28615246a6b5c7e27a034a08b"
+    },
+    "study/108s/row/939479715a163dffc8c3@939479715a163dffc8c3304a442bda9b0fbb271bb6ce00cce6aec8685bbcc597": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Alpha 1 adrenoreceptor antagonist tamsulosin tamsulosin",
+      "sha256": "47cbbb1e29c0e932272327171e02e7e52fc7dd012d646e2b12007ffdc4ab4e7a",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Long-acting beta-adrenoceptor agonist salmeterol salmeterol Avoid",
+          "sha256": "a6bee9cae30ef2cfb1d5be3c6729801fe44e5c6773e98cf503a57ef7f7b22044"
+        }
+      ]
+    },
+    "study/108s/sentence/80134e6ef9e036f4281a@80134e6ef9e036f4281a45847bc60bffb1c3b8fff22a87b6141e030239bafae9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1489",
+      "firstSix": "The dose should not be given",
+      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
+    },
+    "study/108s/sentence/b02fdae393997e6052a9@b02fdae393997e6052a91d49e15b435a0313f6622f1b4e63888326b2a324e432": {
+      "source": "Harrison 22e",
+      "locator": "p. 1489",
+      "firstSix": "The dose should not be given",
+      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
     }
   },
   "corrections": {
@@ -632581,7 +632747,7 @@
     },
     "study/108s": {
       "issue": "t16-2712/s108/108s",
-      "change": "a51d744750251e7584107ea9f7623cc71e7316b3d2148632d62e10bb896376b9"
+      "change": "8ef82fc5f1e31ca0b83ff0e254ed5e16cc32449248fb3145c1519f9759e34d31"
     },
     "study/10s": {
       "issue": "revision-2612/r11/10s",
