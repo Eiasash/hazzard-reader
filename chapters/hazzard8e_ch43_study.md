@@ -288,10 +288,6 @@ Prospective community studies report falls in **32% to 40%** of adults aged 65 a
 
 Roughly **10% to 15%** of falls cause major injuries. A fall without injury can still leave a strong fear of falling. The patient may then avoid daily activities and become less mobile and more frail.
 
-Lying on the floor for **more than an hour** is associated with dehydration, kidney failure, pneumonia and skin damage. A patient who could not get up after a fall should practice rising from the floor, one movement at a time<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
-
-After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury. If you suspect an injury of the cervical spine at this age, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
-
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633</a></p>
 
 ## Book quirks
