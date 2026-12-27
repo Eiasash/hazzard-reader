@@ -122404,7 +122404,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refer for total knee replacement because all compartments are affected, conservative treatment failed and she has surgical clearance.**\n\n**A. Give a fourth steroid injection.** A fourth injection would exceed the recommended maximum of three within six months.\n**B. Refer for total knee replacement.** Persistent pain and disability despite exercise, analgesia and injections justify definitive treatment.\n**C. Offer a partial knee replacement.** Partial replacement suits localized disease and would leave other painful compartments untreated.\n**D. Repeat the cardiopulmonary tests.** The specialists have already assessed her fitness for surgery and no change is reported.\n\nTrap: Her home oxygen use and stent make repeating the cardiopulmonary tests look prudent, but she has already been cleared and comorbidity should not prevent the offer of surgery.\n\nReference · Hazzard 8e, ch. 52, p. 789.",
+    "explanation": "**Refer for total knee replacement because all compartments are affected, conservative treatment failed and she has surgical clearance.**\n\n**A. Give a fourth steroid injection.** A fourth injection would exceed the recommended maximum of three within six months.\n**B. Refer for total knee replacement.** Persistent pain and disability despite exercise, analgesia and injections justify definitive treatment. Set the date at least 3 months after her last injection, because more prostheses become infected when it was closer.\n**C. Offer a partial knee replacement.** Partial replacement suits localized disease and would leave other painful compartments untreated.\n**D. Repeat the cardiopulmonary tests.** The specialists have already assessed her fitness for surgery and no change is reported.\n\nTrap: Her home oxygen use and stent make repeating the cardiopulmonary tests look prudent, but she has already been cleared and comorbidity should not prevent the offer of surgery.\n\nReference · Hazzard 8e, ch. 52, p. 789; EULAR intra-articular therapy recommendations 2021, Recommendations.",
     "ref": "Hazzard 8e, ch. 52, p. 789",
     "images": [],
     "topic": 38,
@@ -122432,7 +122432,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer for total knee replacement.** Persistent pain and disability despite exercise, analgesia and injections justify definitive treatment."
+          "body": ". Refer for total knee replacement.** Persistent pain and disability despite exercise, analgesia and injections justify definitive treatment. Set the date at least 3 months after her last injection, because more prostheses become infected when it was closer."
         }
       ],
       [
@@ -122475,7 +122475,7 @@
         ]
       },
       {
-        "text": "\nTrap: Her home oxygen use and stent make repeating the cardiopulmonary tests look prudent, but she has already been cleared and comorbidity should not prevent the offer of surgery.\n\nReference · Hazzard 8e, ch. 52, p. 789."
+        "text": "\nTrap: Her home oxygen use and stent make repeating the cardiopulmonary tests look prudent, but she has already been cleared and comorbidity should not prevent the offer of surgery.\n\nReference · Hazzard 8e, ch. 52, p. 789; EULAR intra-articular therapy recommendations 2021, Recommendations."
       }
     ],
     "content_changed": true
@@ -206795,7 +206795,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Adding a proton-pump inhibitor lowers the risk of gastrointestinal bleeding with a nonselective anti-inflammatory drug. A selective cyclooxygenase-2 inhibitor also lowers gastrointestinal risk.**\n\n**A. קיים סיכון קרדיו-ווסקולרי גבוה יותר ב- NSAIDS לא סלקטיבים לעומת NSAIDS סלקטיבים.** The selective drugs have a gastrointestinal advantage. They can still increase the risk of myocardial infarction or stroke.\n**B. טיפול בחוסמי משאבות פרוטונים (PPI) תורם להגנה מפני דימום ממערכת העיכול.** Adding a proton-pump inhibitor to a nonselective drug lowers the risk of ulcers and bleeding.\n**C. לצורך הפחתת תופעות לוואי מומלץ להפחית מינון במטופלים עם פינוי קריאטינין < 30 מל/דקה.** Avoid systemic use when creatinine clearance is below 30 mL/min. Simply reducing the dose leaves a risk of acute kidney injury.\n**D. בחלק מהחולים ניתן לראות ירידת לחץ דם משנית להשפעה משתנת של התרופות.** These drugs reduce sodium and water excretion. The resulting fluid retention can worsen heart failure.\n\nTrap: Gastric protection can make an anti-inflammatory prescription look safer overall. Check for heart failure too, because the drug can still cause fluid retention.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788 and ch. 76, p. 1173. AGS Beers Criteria 2023, Table 6.",
+    "explanation": "**Adding a proton-pump inhibitor lowers the risk of gastrointestinal bleeding with a nonselective anti-inflammatory drug. A selective cyclooxygenase-2 inhibitor also lowers gastrointestinal risk.**\n\n**A. קיים סיכון קרדיו-ווסקולרי גבוה יותר ב- NSAIDS לא סלקטיבים לעומת NSAIDS סלקטיבים.** What is higher with the nonselective drugs is the risk of side effects in the gut. The selective drugs can raise the risk of infarction and stroke as well, so they need care in a patient with heart disease.\n**B. טיפול בחוסמי משאבות פרוטונים (PPI) תורם להגנה מפני דימום ממערכת העיכול.** Adding a proton-pump inhibitor to a nonselective drug lowers the risk of ulcers and bleeding.\n**C. לצורך הפחתת תופעות לוואי מומלץ להפחית מינון במטופלים עם פינוי קריאטינין < 30 מל/דקה.** Avoid systemic use when creatinine clearance is below 30 mL/min. Simply reducing the dose leaves a risk of acute kidney injury.\n**D. בחלק מהחולים ניתן לראות ירידת לחץ דם משנית להשפעה משתנת של התרופות.** These drugs reduce sodium and water excretion. The blood pressure may therefore rise, not fall, and heart failure can get worse.\n\nTrap: Gastric protection can make an anti-inflammatory prescription look safer overall. Check for heart failure too, because the drug can still cause fluid retention.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788 and ch. 76, p. 1173; Harrison 22e, p. 2955; AGS Beers Criteria 2023, Table 6.",
     "ref": "Hazzard 8e · p. 787-788,1173",
     "images": [],
     "topic": 8,
@@ -206813,7 +206813,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". קיים סיכון קרדיו-ווסקולרי גבוה יותר ב- NSAIDS לא סלקטיבים לעומת NSAIDS סלקטיבים.** The selective drugs have a gastrointestinal advantage. They can still increase the risk of myocardial infarction or stroke."
+          "body": ". קיים סיכון קרדיו-ווסקולרי גבוה יותר ב- NSAIDS לא סלקטיבים לעומת NSAIDS סלקטיבים.** What is higher with the nonselective drugs is the risk of side effects in the gut. The selective drugs can raise the risk of infarction and stroke as well, so they need care in a patient with heart disease."
         }
       ],
       [
@@ -206834,7 +206834,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בחלק מהחולים ניתן לראות ירידת לחץ דם משנית להשפעה משתנת של התרופות.** These drugs reduce sodium and water excretion. The resulting fluid retention can worsen heart failure."
+          "body": ". בחלק מהחולים ניתן לראות ירידת לחץ דם משנית להשפעה משתנת של התרופות.** These drugs reduce sodium and water excretion. The blood pressure may therefore rise, not fall, and heart failure can get worse."
         }
       ]
     ],
@@ -206863,7 +206863,7 @@
         ]
       },
       {
-        "text": "\nTrap: Gastric protection can make an anti-inflammatory prescription look safer overall. Check for heart failure too, because the drug can still cause fluid retention.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788 and ch. 76, p. 1173. AGS Beers Criteria 2023, Table 6."
+        "text": "\nTrap: Gastric protection can make an anti-inflammatory prescription look safer overall. Check for heart failure too, because the drug can still cause fluid retention.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788 and ch. 76, p. 1173; Harrison 22e, p. 2955; AGS Beers Criteria 2023, Table 6."
       }
     ]
   },
@@ -213395,7 +213395,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**A glucocorticoid injection into her painful knee can relieve symptoms for up to two months. Her advanced kidney disease argues against systemic anti-inflammatory drugs.**\n\n**A. לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Injecting diclofenac still gives systemic exposure. Her GFR of 28 is below the threshold of 30 for avoiding this class.\n**B. זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** Persistent pain limits her activity despite physiotherapy. A local injection may offer temporary relief.\n**C. ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** Persistent osteoarthritis pain alone is not an indication for arthroscopic debridement or joint lavage.\n**D. הליכה עם מקל בצד הפגוע תקל את הכאבים ותשפר את היציבות.** Her left knee hurts more. She should hold the cane in her right hand.\n\nTrap: Topical diclofenac gel and injected diclofenac are different routes. Do not assume the injection confines treatment to the painful knee.\n\nReference · Hazzard 8e, ch. 52, pp. 787–789.",
+    "explanation": "**A glucocorticoid injection into her painful knee can relieve symptoms for up to two months. Her advanced kidney disease argues against systemic anti-inflammatory drugs.**\n\n**A. לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Injecting diclofenac still gives systemic exposure. Her GFR of 28 is below the threshold of 30 for avoiding this class. For the same reason she should stop the ibuprofen.\n**B. זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** Persistent pain limits her activity despite physiotherapy. A local injection may offer temporary relief.\n**C. ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** In most studies cleaning and washing the knee was no better than placebo for this pain. When drugs and injections no longer help, the operation to discuss is joint replacement.\n**D. הליכה עם מקל בצד הפגוע תקל את הכאבים ותשפר את היציבות.** Her left knee hurts more. She should hold the cane in her right hand.\n\nTrap: Topical diclofenac gel and injected diclofenac are different routes. Do not assume the injection confines treatment to the painful knee.\n\nReference · Hazzard 8e, ch. 52, pp. 787–789.",
     "ref": "Hazzard 8e · p. 788-789",
     "images": [],
     "topic": 16,
@@ -213413,7 +213413,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Injecting diclofenac still gives systemic exposure. Her GFR of 28 is below the threshold of 30 for avoiding this class."
+          "body": ". לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Injecting diclofenac still gives systemic exposure. Her GFR of 28 is below the threshold of 30 for avoiding this class. For the same reason she should stop the ibuprofen."
         }
       ],
       [
@@ -213427,7 +213427,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** Persistent osteoarthritis pain alone is not an indication for arthroscopic debridement or joint lavage."
+          "body": ". ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** In most studies cleaning and washing the knee was no better than placebo for this pain. When drugs and injections no longer help, the operation to discuss is joint replacement."
         }
       ],
       [
@@ -220219,7 +220219,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Tramadol has been associated with increased mortality. It can also cause dizziness and drowsiness in older adults.**\n\n**א. מעלה סף לפרכוסים.** Avoid tramadol in a patient with previous seizures. It can make seizures more likely by lowering the threshold.\n**ב. מעלה סיכון לתמותה.** The mortality risk is a reason to reassess ongoing use. Falls are another concern for patients already limited by joint disease.\n**ג. גורם לעצירות בשכיחות גבוהה יותר משאר התרופות האופיואידיות.** Constipation is common with opioids as a class. It is usually less troublesome with tramadol than with other opioids.\n**ד. גורם לדכוי נשימתי בשכיחות גבוהה יותר משאר התרופות האופיואידיות.** Respiratory depression remains possible, particularly with other sedatives. It is not more frequent with tramadol than with other opioids.\n\nTrap: When considering the seizure option, check the direction of the threshold change. High doses of tramadol can provoke seizures.\n\nReference · Hazzard 8e, ch. 52, p. 788, and ch. 68, pp. 1061–1062. Harrison 22e, p. 3690.",
+    "explanation": "**Tramadol has been associated with increased mortality. It can also cause dizziness and drowsiness in older adults.**\n\n**א. מעלה סף לפרכוסים.** Avoid tramadol in a patient with previous seizures. It can make seizures more likely by lowering the threshold.\n**ב. מעלה סיכון לתמותה.** The mortality risk is a reason to reassess ongoing use. Falls are another concern for patients already limited by joint disease.\n**ג. גורם לעצירות בשכיחות גבוהה יותר משאר התרופות האופיואידיות.** Constipation is common with opioids as a class. It is usually less troublesome with tramadol than with other opioids.\n**ד. גורם לדכוי נשימתי בשכיחות גבוהה יותר משאר התרופות האופיואידיות.** Respiratory depression remains possible, particularly with other sedatives. It is not more frequent with tramadol than with other opioids.\n\nTrap: The link between tramadol and seizures is real, but the choice turns the direction round: a drug that raised the threshold would protect from seizures. Tramadol can provoke them even at the usual dose, and more often above it.\n\nReference · Hazzard 8e, ch. 52, p. 788, and ch. 68, pp. 1061–1062; tramadol hydrochloride prescribing information 2025, section 5.10.",
     "ref": "Hazzard 8e · p. 788",
     "images": [],
     "topic": 14,
@@ -220287,7 +220287,7 @@
         ]
       },
       {
-        "text": "\nTrap: When considering the seizure option, check the direction of the threshold change. High doses of tramadol can provoke seizures.\n\nReference · Hazzard 8e, ch. 52, p. 788, and ch. 68, pp. 1061–1062. Harrison 22e, p. 3690."
+        "text": "\nTrap: The link between tramadol and seizures is real, but the choice turns the direction round: a drug that raised the threshold would protect from seizures. Tramadol can provoke them even at the usual dose, and more often above it.\n\nReference · Hazzard 8e, ch. 52, p. 788, and ch. 68, pp. 1061–1062; tramadol hydrochloride prescribing information 2025, section 5.10."
       }
     ]
   },
@@ -238973,7 +238973,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Local heat or cold can help hand osteoarthritis. A cold pack can relieve pain and muscle spasm.**\n\n**A. ירידה במשקל.** Weight loss eases osteoarthritis of the hip and knee, which carry body weight. It is not a treatment for painful hands.\n**B. טאי צ'י.** Tai chi serves osteoarthritis of the legs, not of the hand: it may improve strength, balance and self-efficacy while lowering the risk of falls in patients with lower limb disease.\n**C. TENS (Transcutaneous Electrical Nerve Stimulation).** Electrical nerve stimulation is not advised for osteoarthritis of the knee or hip, and it is not a treatment for the hand. Elsewhere it is a popular treatment for pain, with electrodes placed over peripheral nerves, nerve roots or painful areas.\n**D. חימום או קירור מקומי.** An ice pack or a brief massage with ice can deliver local cold directly to the hand.\n\nTrap: Electrical nerve stimulation and cold packs are different physical treatments. If using ice, limit contact to 20 minutes.\n\nReference · Hazzard 8e, ch. 52, pp. 785, 786, 787, Figures 52-4 and 52-5; Hazzard 8e, p. 826.",
+    "explanation": "**Local heat or cold can help hand osteoarthritis. A cold pack can relieve pain and muscle spasm.**\n\n**A. ירידה במשקל.** Weight loss eases osteoarthritis of the hip and knee, which carry body weight. It is not a treatment for painful hands.\n**B. טאי צ'י.** Tai chi serves osteoarthritis of the legs, not of the hand: it may improve strength, balance and self-efficacy while lowering the risk of falls in patients with lower limb disease.\n**C. TENS (Transcutaneous Electrical Nerve Stimulation).** Electrical nerve stimulation is not advised for osteoarthritis of the knee or hip, and it is not a treatment for the hand. Elsewhere it is a popular treatment for pain, with electrodes placed over peripheral nerves, nerve roots or painful areas.\n**D. חימום או קירור מקומי.** An ice pack or a brief massage with ice can deliver local cold directly to the hand.\n\nTrap: It is tempting to choose weight loss, because excess weight is a risk factor for the hand as well. But losing weight is advised as a treatment only for the knee and the hip.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 785, 786, 787, Figures 52-4 and 52-5; Hazzard 8e, p. 826.",
     "ref": "Hazzard 8e · p. 785-787 · Figures 52-4,52-5",
     "images": [],
     "topic": 16,
@@ -239041,7 +239041,7 @@
         ]
       },
       {
-        "text": "\nTrap: Electrical nerve stimulation and cold packs are different physical treatments. If using ice, limit contact to 20 minutes.\n\nReference · Hazzard 8e, ch. 52, pp. 785, 786, 787, Figures 52-4 and 52-5; Hazzard 8e, p. 826."
+        "text": "\nTrap: It is tempting to choose weight loss, because excess weight is a risk factor for the hand as well. But losing weight is advised as a treatment only for the knee and the hip.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 785, 786, 787, Figures 52-4 and 52-5; Hazzard 8e, p. 826."
       }
     ]
   },
@@ -668786,7 +668786,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Offer a tibiofemoral stabilizing brace. A brace gives more support than a neoprene sleeve for her varus instability on standing.**\n\n**A. Tibiofemoral stabilizing knee brace.** A tibiofemoral knee brace is strongly recommended for tibiofemoral osteoarthritis and reduces pain while improving stability, ambulation, and fall risk in patients with varus or valgus instability.\n**B. Neoprene compression knee sleeve.** Although a neoprene sleeve offers added benefit compared with medical therapy alone, a knee brace tends to be more effective, particularly when varus instability is present.\n**C. Structured weight loss program.** Losing more than 5% of body weight within 20 weeks improves knee osteoarthritis pain and disability in overweight or obese individuals, whereas she already has a healthy BMI of 23.\n**D. Supervised tai chi classes.** Tai chi improves strength, balance, and self-efficacy while lowering fall risk in lower-extremity osteoarthritis, yet it does not directly stabilize mechanical varus knee instability during stance.\n\nTrap: A neoprene sleeve may improve pain. Her priority is controlling the varus movement that makes walking less stable.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786.",
+    "explanation": "**Offer a tibiofemoral stabilizing brace. A brace gives more support than a neoprene sleeve for her varus instability on standing.**\n\n**A. Tibiofemoral stabilizing knee brace.** A tibiofemoral brace reduces pain and improves stability and walking in a knee with varus or valgus instability, and so lowers the risk of falling.\n**B. Neoprene compression knee sleeve.** Although a neoprene sleeve offers added benefit compared with medical therapy alone, a knee brace tends to be more effective, particularly when varus instability is present.\n**C. Structured weight loss program.** Losing more than 5% of body weight within 20 weeks improves knee osteoarthritis pain and disability in overweight or obese individuals, whereas she already has a healthy BMI of 23.\n**D. Supervised tai chi classes.** Tai chi improves strength, balance, and self-efficacy while lowering fall risk in lower-extremity osteoarthritis, yet it does not directly stabilize mechanical varus knee instability during stance.\n\nTrap: A neoprene sleeve may improve pain. Her priority is controlling the varus movement that makes walking less stable.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786.",
     "explanationParts": [
       {
         "text": "**Offer a tibiofemoral stabilizing brace. A brace gives more support than a neoprene sleeve for her varus instability on standing.**\n"
@@ -668820,7 +668820,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tibiofemoral stabilizing knee brace.** A tibiofemoral knee brace is strongly recommended for tibiofemoral osteoarthritis and reduces pain while improving stability, ambulation, and fall risk in patients with varus or valgus instability."
+          "body": ". Tibiofemoral stabilizing knee brace.** A tibiofemoral brace reduces pain and improves stability and walking in a knee with varus or valgus instability, and so lowers the risk of falling."
         }
       ],
       [
@@ -672185,7 +672185,7 @@
     "id": "mcq-f9e892b5075dd7e34fcffd08",
     "sourceIndex": 41690,
     "kind": "practice",
-    "q": "An 84-year-old woman has severe right knee osteoarthritis pain and disability despite exercise, topical diclofenac, paracetamol, duloxetine and tramadol. Estimated glomerular filtration rate is 24 mL/min. Severe lung disease makes surgery unsafe. Which treatment should be started?",
+    "q": "An 84-year-old woman has severe right knee osteoarthritis pain and disability despite exercise, topical diclofenac, capsaicin cream, paracetamol, a steroid injection into the knee and tramadol. Estimated glomerular filtration rate is 24 mL/min. Severe lung disease makes surgery unsafe. Which treatment should be started?",
     "o": [
       "Naproxen at lowest dose",
       "Oxycodone at lowest dose",
@@ -672197,7 +672197,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider oxycodone because other treatments have failed and joint replacement is unsafe. Use the lowest dose for the shortest possible time.**\n\n**A. Naproxen at lowest dose.** Her eGFR of 24 is below 30 mL/min, where these anti-inflammatory drugs should be avoided.\n**B. Oxycodone at lowest dose.** The inability to undergo surgery makes a cautious trial reasonable despite the risks in severe lung disease.\n**C. Gabapentin at lowest dose.** Gabapentin treats neuropathic pain and has little effect in osteoarthritis. It also adds sedation and needs a lower dose at her kidney function.\n**D. Intravenous zoledronic acid.** Zoledronic acid treats osteoporosis and Paget disease, and it does not relieve osteoarthritis pain. It is also contraindicated at her kidney function.\n\nTrap: Gabapentin targets neuropathic pain, whereas her disabling pain arises from the arthritic knee.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788.",
+    "explanation": "**Consider oxycodone only because capsaicin, a steroid injection and the other treatments have failed and joint replacement is unsafe. Use the lowest dose for the shortest possible time.**\n\n**A. Naproxen at lowest dose.** Her eGFR of 24 is below 30 mL/min, where these anti-inflammatory drugs should be avoided.\n**B. Oxycodone at lowest dose.** The inability to undergo surgery makes a cautious trial reasonable despite the risks in severe lung disease.\n**C. Gabapentin at lowest dose.** Gabapentin treats neuropathic pain and has little effect in osteoarthritis. It also adds sedation and needs a lower dose at her kidney function.\n**D. Intravenous zoledronic acid.** Zoledronic acid treats osteoporosis and Paget disease, and it does not relieve osteoarthritis pain. It is also contraindicated at her kidney function.\n\nTrap: Gabapentin targets neuropathic pain, whereas her disabling pain arises from the arthritic knee.\n\nCurrent practice: Newer guidelines advise against opioids in osteoarthritis (2022 and 2026). For her it is an exception, because the safer drugs and the injection have failed and she cannot have the operation.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–789; NICE NG226, 2022, recommendation 1.4.6; American College of Rheumatology osteoarthritis guideline summary 2026, PDF p. 3.",
     "ref": "Hazzard 8e, Ch. 52, pp. 787–788",
     "images": [],
     "topic": 16,
@@ -672207,11 +672207,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 52, pp. 787–788",
+      "locator": "ch. 52, pp. 787-789",
       "outcome": "VERIFIED",
-      "release": "exam-2412",
+      "release": "v1086",
       "route": "exam-2412",
-      "changedAt": "2026-12-24T09:08:45+00:00",
+      "changedAt": "2026-12-27T05:26:12+02:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -672246,7 +672246,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Consider oxycodone because other treatments have failed and joint replacement is unsafe. Use the lowest dose for the shortest possible time.**\n"
+        "text": "**Consider oxycodone only because capsaicin, a steroid injection and the other treatments have failed and joint replacement is unsafe. Use the lowest dose for the shortest possible time.**\n"
       },
       {
         "options": [
@@ -672269,7 +672269,7 @@
         ]
       },
       {
-        "text": "\nTrap: Gabapentin targets neuropathic pain, whereas her disabling pain arises from the arthritic knee.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788."
+        "text": "\nTrap: Gabapentin targets neuropathic pain, whereas her disabling pain arises from the arthritic knee.\n\nCurrent practice: Newer guidelines advise against opioids in osteoarthritis (2022 and 2026). For her it is an exception, because the safer drugs and the injection have failed and she cannot have the operation.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–789; NICE NG226, 2022, recommendation 1.4.6; American College of Rheumatology osteoarthritis guideline summary 2026, PDF p. 3."
       }
     ],
     "content_changed": true
@@ -730215,10 +730215,10 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Use a rigid or neoprene first carpometacarpal orthosis because her pain and bony enlargement localize to the thumb base.**\n\n**A. Warm paraffin wax bath.** Paraffin therapy is only conditionally recommended for hand osteoarthritis. Localized first carpometacarpal osteoarthritis instead merits an orthosis carrying a strong recommendation.\n**B. Interphalangeal joint orthosis.** An interphalangeal splint would support a different joint from the painful thumb base.\n**C. Rigid carpometacarpal orthosis.** Neoprene or rigid orthoses are strongly recommended for first carpometacarpal joint osteoarthritis. Hand orthoses specifically benefit patients with first-digit carpometacarpal joint osteoarthritis.\n**D. Short-course acupuncture therapy.** Acupuncture is only conditionally recommended for osteoarthritis. Its efficacy in patients with knee, hip, or hand osteoarthritis remains controversial.\n\nTrap: A warm paraffin wax bath is a conditional option, but a thumb-base orthosis carries a stronger recommendation.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786.",
+    "explanation": "**Her pain and the square bony base point to the thumb joint. A rigid or neoprene splint for the first carpometacarpal joint treats exactly this joint.**\n\n**A. Warm paraffin wax bath.** Warm paraffin can ease the pain of the hand, but heat helps only for a while. It can be added to the splint, but it does not support the thumb base when she writes or opens a jar.\n**B. Interphalangeal joint orthosis.** An interphalangeal splint would support a different joint from the painful thumb base.\n**C. Rigid carpometacarpal orthosis.** A splint may help patients with osteoarthritis of the first carpometacarpal joint, which is where she is tender.\n**D. Short-course acupuncture therapy.** Acupuncture gives short relief at best, mostly in the knee. Its efficacy in patients with knee, hip, or hand osteoarthritis remains controversial.\n\nTrap: It is tempting to choose paraffin, because heat is a treatment for the osteoarthritic hand. But her pain sits in one joint, and that joint can be splinted.\n\nCurrent practice: The earlier guideline ranked the splint above paraffin and acupuncture. Since 2026 all three are conditional recommendations, and the splint is still the one for the thumb base.\n\nReference · Hazzard 8e, Ch. 52, pp. 782, 785–787; American College of Rheumatology osteoarthritis guideline summary 2026, PDF p. 2.",
     "explanationParts": [
       {
-        "text": "**Use a rigid or neoprene first carpometacarpal orthosis because her pain and bony enlargement localize to the thumb base.**\n"
+        "text": "**Her pain and the square bony base point to the thumb joint. A rigid or neoprene splint for the first carpometacarpal joint treats exactly this joint.**\n"
       },
       {
         "options": [
@@ -730241,7 +730241,7 @@
         ]
       },
       {
-        "text": "\nTrap: A warm paraffin wax bath is a conditional option, but a thumb-base orthosis carries a stronger recommendation.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786."
+        "text": "\nTrap: It is tempting to choose paraffin, because heat is a treatment for the osteoarthritic hand. But her pain sits in one joint, and that joint can be splinted.\n\nCurrent practice: The earlier guideline ranked the splint above paraffin and acupuncture. Since 2026 all three are conditional recommendations, and the splint is still the one for the thumb base.\n\nReference · Hazzard 8e, Ch. 52, pp. 782, 785–787; American College of Rheumatology osteoarthritis guideline summary 2026, PDF p. 2."
       }
     ],
     "optionRationales": [
@@ -730249,7 +730249,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Warm paraffin wax bath.** Paraffin therapy is only conditionally recommended for hand osteoarthritis. Localized first carpometacarpal osteoarthritis instead merits an orthosis carrying a strong recommendation."
+          "body": ". Warm paraffin wax bath.** Warm paraffin can ease the pain of the hand, but heat helps only for a while. It can be added to the splint, but it does not support the thumb base when she writes or opens a jar."
         }
       ],
       [
@@ -730263,14 +730263,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rigid carpometacarpal orthosis.** Neoprene or rigid orthoses are strongly recommended for first carpometacarpal joint osteoarthritis. Hand orthoses specifically benefit patients with first-digit carpometacarpal joint osteoarthritis."
+          "body": ". Rigid carpometacarpal orthosis.** A splint may help patients with osteoarthritis of the first carpometacarpal joint, which is where she is tender."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Short-course acupuncture therapy.** Acupuncture is only conditionally recommended for osteoarthritis. Its efficacy in patients with knee, hip, or hand osteoarthritis remains controversial."
+          "body": ". Short-course acupuncture therapy.** Acupuncture gives short relief at best, mostly in the knee. Its efficacy in patients with knee, hip, or hand osteoarthritis remains controversial."
         }
       ]
     ],
@@ -730758,7 +730758,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider duloxetine for persistent knee pain. It can give moderate relief while avoiding the vascular risk of oral anti-inflammatory drugs after her infarction and stroke.**\n\n**A. Oral celecoxib.** Celecoxib relieves osteoarthritis pain with significantly lower gastrointestinal side-effect risk than nonselective agents. However, prescribing it to patients with cardiovascular risk factors requires caution because it may increase the risk of myocardial infarction and stroke.\n**B. Oral duloxetine.** Duloxetine inhibits serotonin and norepinephrine reuptake. It can relieve knee symptoms after exercise and topical treatment have been insufficient.\n**C. Oral tramadol.** Tramadol relieves knee osteoarthritis pain, yet it should be reserved for patients who have contraindications to nonsteroidal agents, inadequate response to other modalities, or poor surgical candidacy. Like other narcotic agents, it can cause dizziness, somnolence, nausea, vomiting, and increased mortality risk.\n**D. Oral ibuprofen.** Concomitant ibuprofen can render low-dose aspirin less effective for cardioprotection and stroke prevention. Patients with cardiovascular disease also face increased risk of myocardial infarction or stroke with NSAIDs.\n\nTrap: Celecoxib offers a gastrointestinal advantage over nonselective drugs. That advantage does not remove the cardiovascular concern after her stroke.\n\nReference · Hazzard 8e, Ch. 52, p. 788.",
+    "explanation": "**Consider duloxetine for persistent knee pain. It can give moderate relief while avoiding the vascular risk of oral anti-inflammatory drugs after her infarction and stroke.**\n\n**A. Oral celecoxib.** Celecoxib relieves osteoarthritis pain with significantly lower gastrointestinal side-effect risk than nonselective agents. However, prescribing it to patients with cardiovascular risk factors requires caution because it may increase the risk of myocardial infarction and stroke.\n**B. Oral duloxetine.** Duloxetine inhibits serotonin and norepinephrine reuptake. It can relieve knee symptoms after exercise and topical treatment have been insufficient.\n**C. Oral tramadol.** Tramadol has its place when anti-inflammatory drugs are unsuitable, as they are for her, but only after the other drugs. She has not yet tried duloxetine, which is no opioid and so spares her the drowsiness, the dizziness and the higher risk of death. Tramadol should not be given beside it.\n**D. Oral ibuprofen.** Concomitant ibuprofen can render low-dose aspirin less effective for cardioprotection and stroke prevention. Patients with cardiovascular disease also face increased risk of myocardial infarction or stroke with NSAIDs.\n\nTrap: Celecoxib offers a gastrointestinal advantage over nonselective drugs. That advantage does not remove the cardiovascular concern after her stroke.\n\nReference · Hazzard 8e, Ch. 52, p. 788 and Ch. 68, p. 1061.",
     "explanationParts": [
       {
         "text": "**Consider duloxetine for persistent knee pain. It can give moderate relief while avoiding the vascular risk of oral anti-inflammatory drugs after her infarction and stroke.**\n"
@@ -730784,7 +730784,7 @@
         ]
       },
       {
-        "text": "\nTrap: Celecoxib offers a gastrointestinal advantage over nonselective drugs. That advantage does not remove the cardiovascular concern after her stroke.\n\nReference · Hazzard 8e, Ch. 52, p. 788."
+        "text": "\nTrap: Celecoxib offers a gastrointestinal advantage over nonselective drugs. That advantage does not remove the cardiovascular concern after her stroke.\n\nReference · Hazzard 8e, Ch. 52, p. 788 and Ch. 68, p. 1061."
       }
     ],
     "optionRationales": [
@@ -730806,7 +730806,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral tramadol.** Tramadol relieves knee osteoarthritis pain, yet it should be reserved for patients who have contraindications to nonsteroidal agents, inadequate response to other modalities, or poor surgical candidacy. Like other narcotic agents, it can cause dizziness, somnolence, nausea, vomiting, and increased mortality risk."
+          "body": ". Oral tramadol.** Tramadol has its place when anti-inflammatory drugs are unsuitable, as they are for her, but only after the other drugs. She has not yet tried duloxetine, which is no opioid and so spares her the drowsiness, the dizziness and the higher risk of death. Tramadol should not be given beside it."
         }
       ],
       [
@@ -846526,7 +846526,7 @@
     "id": "mcq-62ae06de1c449ded9bcc6fc1",
     "sourceIndex": 45850,
     "kind": "practice",
-    "q": "A 79-year-old woman presents for evaluation of chronic finger pain and stiffness affecting both hands. A photograph of her hands is shown. What is the most appropriate initial management?",
+    "q": "A 79-year-old woman presents for evaluation of chronic pain in the fingers of both hands with use and 15 minutes of morning stiffness. A photograph of her hands is shown. What is the most appropriate initial management?",
     "o": [
       "Topical nonsteroidal anti-inflammatory gel therapy",
       "Serologic rheumatoid testing and rheumatology referral",
@@ -846538,7 +846538,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The photograph shows enlarged end and middle finger joints, typical of nodal hand osteoarthritis. Start a topical anti-inflammatory gel such as diclofenac.**\n\n**A. Topical nonsteroidal anti-inflammatory gel therapy.** Local treatment can relieve hand pain with less systemic exposure than an oral anti-inflammatory drug.\n**B. Serologic rheumatoid testing and rheumatology referral.** Inflammatory features would make rheumatoid testing more useful. The joint distribution favors osteoarthritis.\n**C. Serum urate and crystal arthrocentesis.** An acutely hot swollen joint would raise concern for crystal arthritis. Her symptoms are chronic.\n**D. Antinuclear antibodies and complement testing.** No systemic features are described to justify testing for a connective tissue disorder.\n\nTrap: Before ordering rheumatoid testing, identify the affected joints. Heberden nodes involve the distal finger joints and Bouchard nodes the proximal interphalangeal joints.\n\nReference · Hazzard 8e, ch. 52, pp. 782, 785, 787.",
+    "explanation": "**The photograph shows enlarged end and middle finger joints, typical of nodal hand osteoarthritis. Start a topical anti-inflammatory gel such as diclofenac.**\n\n**A. Topical nonsteroidal anti-inflammatory gel therapy.** Local treatment can relieve hand pain with less systemic exposure than an oral anti-inflammatory drug.\n**B. Serologic rheumatoid testing and rheumatology referral.** Stiffness for more than an hour or swollen knuckles at the base of the fingers would call for rheumatoid testing. Hers lasts 15 minutes, and the end and middle joints are affected.\n**C. Serum urate and crystal arthrocentesis.** Some end joints in the picture are red and swollen, because osteoarthritis can be mildly inflamed. Crystal arthritis would come as a sudden attack in a hot joint, whereas her pain is chronic and comes with use.\n**D. Antinuclear antibodies and complement testing.** No systemic features are described to justify testing for a connective tissue disorder.\n\nTrap: Before ordering rheumatoid testing, identify the affected joints. Heberden nodes involve the distal finger joints and Bouchard nodes the proximal interphalangeal joints.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 781, 782, 783, 785, 787.",
     "ref": "Hazzard 8e, ch. 52, pp. 782, 785, 787",
     "images": [
       "data/mcq/images/4a47452a83612af7b3e6.jpg"
@@ -846551,11 +846551,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, ch. 52, pp. 782, 785, 787",
+      "locator": "ch. 52, pp. 780-782",
       "outcome": "VERIFIED",
-      "release": "v1012",
+      "release": "v1086",
       "route": "pics3-2512",
-      "changedAt": "2026-12-25T06:40:00+00:00",
+      "changedAt": "2026-12-27T05:26:12+02:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -846570,14 +846570,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serologic rheumatoid testing and rheumatology referral.** Inflammatory features would make rheumatoid testing more useful. The joint distribution favors osteoarthritis."
+          "body": ". Serologic rheumatoid testing and rheumatology referral.** Stiffness for more than an hour or swollen knuckles at the base of the fingers would call for rheumatoid testing. Hers lasts 15 minutes, and the end and middle joints are affected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum urate and crystal arthrocentesis.** An acutely hot swollen joint would raise concern for crystal arthritis. Her symptoms are chronic."
+          "body": ". Serum urate and crystal arthrocentesis.** Some end joints in the picture are red and swollen, because osteoarthritis can be mildly inflamed. Crystal arthritis would come as a sudden attack in a hot joint, whereas her pain is chronic and comes with use."
         }
       ],
       [
@@ -846613,18 +846613,19 @@
         ]
       },
       {
-        "text": "\nTrap: Before ordering rheumatoid testing, identify the affected joints. Heberden nodes involve the distal finger joints and Bouchard nodes the proximal interphalangeal joints.\n\nReference · Hazzard 8e, ch. 52, pp. 782, 785, 787."
+        "text": "\nTrap: Before ordering rheumatoid testing, identify the affected joints. Heberden nodes involve the distal finger joints and Bouchard nodes the proximal interphalangeal joints.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 781, 782, 783, 785, 787."
       }
     ],
     "he": {
-      "q": "בת 79 פונה להערכת כאב כרוני ונוקשות באצבעות שתי כפות הידיים. מצורף צילום כפות ידיה. מהי הגישה הטיפולית הראשונית המתאימה ביותר?",
+      "q": "בת 79 פונה להערכת כאב כרוני באצבעות שתי כפות הידיים בזמן מאמץ, עם נוקשות בוקר של 15 דקות. מצורף צילום כפות ידיה. מהי הגישה הטיפולית הראשונית המתאימה ביותר?",
       "o": [
         "טיפול מקומי בג'ל NSAID",
         "בירור סרולוגי ל-Rheumatoid Arthritis והפניה לראומטולוג",
         "חומצה אורית בסרום וניקור מפרק לבדיקת גבישים",
         "בדיקת ANA ורמות משלים בסרום"
       ]
-    }
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-ce597124e1b20e3f05364c49",
