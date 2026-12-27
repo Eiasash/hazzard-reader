@@ -72,7 +72,7 @@ The leukemia and the spread are each a reason for the vein. Prednisone can sprea
 
 **Acyclovir tablets of 800 mg:** 5 times a day above 25, every 8 hours at 10 to 25, every 12 hours below 10. Famciclovir also needs a lower dose in weak kidneys: look it up.
 
-**Into the vein** means over 1 hour, never as a quick push, and he drinks or gets enough fluid. A very fat patient is dosed by his ideal weight.
+**Into the vein** means over 1 hour, never as a quick push, and he drinks or gets enough fluid. In obesity dose it by the ideal weight.
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1727">Hazzard pp. 1727–1728</a>, Table 107-1; Harrison 22e, pp. 224, 852, 1485–1486, 1507; European encephalitis guideline, 2026; labels of acyclovir and valacyclovir.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ac1abd6998b64fa59be16762,mcq-c6b00b5d138b700320dd560b">Asked 2x · 2023, 2022</a></p>
