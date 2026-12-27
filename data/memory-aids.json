@@ -21012,7 +21012,8 @@
             "items": [
               "A platelet crash on day 5 of trimethoprim-sulfamethoxazole (TMP-SMX) is immune recall, not marrow suppression. Asked in 2026.",
               "Before anything else, exclude clumping in the tube (about 0.1% of samples): look at the smear and redraw in citrate.",
-              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1."
+              "Drug-induced thrombocytopenia is the commonest cause in older adults, usually in week 1.",
+              "Low platelets with hemolysis and a normal PT: think of thrombotic thrombocytopenic purpura. Take ADAMTS13, then start plasma exchange without waiting for the result."
             ]
           }
         ],
@@ -21035,8 +21036,8 @@
             "title": "",
             "items": [
               "With falling platelets on heparin, a new deep vein thrombosis supports the diagnosis. Asked in 2022.",
-              "Score with the 4Ts and confirm with a serotonin release assay. Stop all heparin, give no routine platelets and delay warfarin.",
-              "Then use argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant."
+              "A 4Ts score of 4 or more: stop all heparin at once and start another anticoagulant if the bleeding risk allows. Only then test; the serotonin release assay is the most specific.",
+              "Instead of heparin: argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant. No routine platelets, and no warfarin until the platelets recover."
             ]
           }
         ],
@@ -21129,7 +21130,7 @@
             "title": "",
             "items": [
               "Active cancer plus recent surgery tops the Padua score. Asked in 2021.",
-              "For warfarin, vitamin K takes about 24 hours and four-factor concentrate works at once. Idarucizumab reverses dabigatran.",
+              "Serious bleeding on warfarin: four-factor concentrate at once, together with vitamin K, which takes about 24 hours. Idarucizumab reverses dabigatran.",
               "For rivaroxaban or apixaban, four-factor concentrate is now used, because andexanet raised thrombosis."
             ]
           }
