@@ -624451,6 +624451,478 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/articles/sentence/b20e2fcc26eb5f38c307@b20e2fcc26eb5f38c307823e0cb8c582fc28fedc93706f610c09313046d72697": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 2 Levels of evidence ESC",
+      "sha256": "1b12c20d5de6b0a37312740a4b742ec8c37b04b83885b2a7d67654ff16397d98"
+    },
+    "study/articles/sentence/f1636b76c401859b42f9@f1636b76c401859b42f9015f52c919cc16fa592d9d66710c2a9d2974b3c589ae": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "study/articles/sentence/1f3c84b73221612d9a71@1f3c84b73221612d9a7131c10adb6e40881c6ee672dfbaf0fdc0856897219425": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "IIa C Either an increase in",
+      "sha256": "70649f484864497a480e97b5e286650c659bf2f31c5be710706469053a4f5ffc"
+    },
+    "study/articles/sentence/e9cbc74acbe95efaa98c@e9cbc74acbe95efaa98cb109b5cfa684f5fb5c6c27c0b324168766b6057518eb": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Clinical judgment",
+      "firstSix": "98 Certain medications 99 CSF dynamics",
+      "sha256": "e77c1ea7c571b8f934eabe193b549a694256fbfdf47be81cd3d1d51ae58bab29"
+    },
+    "study/articles/sentence/c4fe105628c7fde76cd5@c4fe105628c7fde76cd54ed4fff7da09ba2f5aa3e03130bda59706495734966c": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Should be considered Class II 3608",
+      "sha256": "fe2a2a842307a9461b70eae1b1b56fe57a83509ff1487c8be1a799cb32093800",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Comparative-Effectiveness Phrases Treatment/strategy A is recommended/indicated",
+          "sha256": "6610869b75b23d483377f1a5672a242ff6ee9a0bb1898299b9cf185b136ca054"
+        }
+      ]
+    },
+    "study/articles/sentence/256ebef2be3d2d346f42@256ebef2be3d2d346f42a677ba312426ee21f6d8e000105a9ddfc33bc2b3b1b5": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/laws/sentence/d0f17ef1f335c87d29f2@d0f17ef1f335c87d29f27cdd18567dfaea808230d5959fe440557ac2cfa8ad49": {
+      "source": "guidelines/PMC3537742-Barthel-Collin-stroke-rehabilitation-fulltext.xml",
+      "locator": "section: Measurements",
+      "firstSix": "The total score ranges from 0",
+      "sha256": "6bab0d63a050c3ea596069561cf500d0a6402c4ce6d1235fb4067d09dc4b6dcd"
+    },
+    "study/articles/sentence/d7b91dd8690c92abcb35@d7b91dd8690c92abcb35cd4428de7f3b55b5c596ddd28e60b745262879a575ad": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/articles/row/8270a53390833d81c150@8270a53390833d81c150c4399074db79605453083e646337112ed3939d28e184": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "May be considered Class IIa Weight",
+      "sha256": "1b4db5394c724933ce7e2cd30e37733fcace3d0ce9611ec128e686aaff65584f",
+      "also": [
+        {
+          "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Should be considered Class II 3608",
+          "sha256": "fe2a2a842307a9461b70eae1b1b56fe57a83509ff1487c8be1a799cb32093800"
+        },
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Comparative-Effectiveness Phrases Treatment/strategy A is recommended/indicated",
+          "sha256": "6610869b75b23d483377f1a5672a242ff6ee9a0bb1898299b9cf185b136ca054"
+        }
+      ]
+    },
+    "study/articles/sentence/2e4b16c47e5494b39448@2e4b16c47e5494b39448f26334eb86a703cd000898f47d1e793c35e11883794e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 The EPOS study demonstrated that",
+      "sha256": "f97b58f5ca0f04bce1c272bc342f493617d2b0baae1aca70bc5c94c3133cada0"
+    },
+    "study/articles/sentence/39abe8571300481518d7@39abe8571300481518d77e99d980ba8ba0ed469bebca6683a74aa37078ed10db": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Level of evidence C Consensus of",
+      "sha256": "414894783bb96730ad96c56c25699a23f0601094aff0ddcf3b6b8b83b04dbeb9"
+    },
+    "study/articles/sentence/3651bf27aad0ab94b760@3651bf27aad0ab94b760bd3b85bbd5fd01d7d7f94f468854bb44958f9b9879c2": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Particular attention to dental and cutaneous",
+      "sha256": "fdb0c07a610575bfe4430c7b4785bedb1658f7e1ca58ff9198b85ff1913792ff"
+    },
+    "study/articles/sentence/eda477588ec5db99cc65@eda477588ec5db99cc657bbdbcf072a497c8602bca49ce9cfda27489c0240812": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 1 Classes of recommendations ESC",
+      "sha256": "e9dc25f8f26a99916e5b0e1a9fdfc55b7b190ff880f6315bbcb480d6b9e3bf17",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Comparative-Effectiveness Phrases Treatment/strategy A is recommended/indicated",
+          "sha256": "6610869b75b23d483377f1a5672a242ff6ee9a0bb1898299b9cf185b136ca054"
+        }
+      ]
+    },
+    "study/articles/sentence/42ab530c3db3c48d12e1@42ab530c3db3c48d12e19c1ef6ccd6c95a6233b9fdfbb12fdfdb5f32f2eab04f": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/articles/sentence/9b8a228f55a64a5fc7cf@9b8a228f55a64a5fc7cf9b99df65b7ca6df21d0f02fe3dce64445b3accdd3c8d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 1 Classes of recommendations ESC",
+      "sha256": "e9dc25f8f26a99916e5b0e1a9fdfc55b7b190ff880f6315bbcb480d6b9e3bf17"
+    },
+    "study/articles/sentence/53c62f389a7abde34abe@53c62f389a7abde34abe26a405dfac33861ca05ffe3925c310770fa68947dbb0": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/articles/sentence/c9b7e3b49bebed9ca537@a12c24527a60e4ec0149c1a39caf5084a41250902fc9f2a73f35e86ef9030787": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "An EROA of 30 mm2 and/or",
+      "sha256": "d0df63f53a86063e41da7abda5c2f6d520df4c7a22f46235bd1d91791d021a4f"
+    },
+    "study/articles/row/9d04a7f84e0e0a845d1f@9d04a7f84e0e0a845d1fc8d1c8d02dfe80cf95592f6e8441fce0d8826942c295": {
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "All possible microbleeds mimics should be",
+      "sha256": "f21bdccd333f3ed646ddddfdca54f2bc39242b0bc6770cc0e0a7647ce3c3e5c8",
+      "also": [
+        {
+          "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+          "locator": "section: Results",
+          "firstSix": "On the left one punctate lesion",
+          "sha256": "3f927fec59993ea3a47d2da43da7e73fe33491de2fde6093603e046f8f2675ea"
+        }
+      ]
+    },
+    "study/articles/row/6b47a75b9c9e013bb100@6b47a75b9c9e013bb100af055167244c4b6482275c466bad6fee46344762ed42": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Is recommended or is indicated Wording",
+      "sha256": "40c93cdb19f7bd7d27aa95210b231e7cf32e7f94a07b621a33b63c7761c35599",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Usefulness/effectiveness is unknown/unclear/uncertain or not well-established",
+          "sha256": "cefc7a95ddb70fcce4a7b861d4e03978cded8d255f43064ff7d6cb27cb07c4e2"
+        },
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Should not be performed/administered/other CLASS 3",
+          "sha256": "e3d87bea3cdcafd31ba91a3a0761d88a6a9c903107de811c1919eb8831660c01"
+        }
+      ]
+    },
+    "study/articles/sentence/7ac380f9604096b13e51@7ac380f9604096b13e51b6ff25a05bcb9a35c6e7496ffcda28995328b1871a2c": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 2 Levels of evidence ESC",
+      "sha256": "1b12c20d5de6b0a37312740a4b742ec8c37b04b83885b2a7d67654ff16397d98"
+    },
+    "study/articles/sentence/5156dea4ac66c99c9076@5156dea4ac66c99c9076026fa75cf2bb08a6ee2fb16edff662b2bd955be52c9d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Level of evidence B Data derived",
+      "sha256": "c223d9e03cde30c7023d879e9ba47c747a8d0f371984e166400c87b7d340587e"
+    },
+    "study/articles/sentence/7de1acd3e010c550bab9@7de1acd3e010c550bab9181be0db696a8fd34cbff03600a8813f3f177354bc64": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "By convention fractures of the femoral",
+      "sha256": "6e6ca0eab97d9347664c95be0f460d43ffc9b98527cc22bd06afaf9a32d17a1a"
+    },
+    "study/articles/sentence/2eac5cdf7d8ac7519413@2eac5cdf7d8ac7519413d8035da7a14a2c231df1c0848612c45c1dca813c0cea": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "Biomarker category CSF or plasma analytes",
+      "sha256": "865426208682ac46e4952ae10b499795b3128d70e70771ae74b9d189540e1f0b"
+    },
+    "study/articles/sentence/3726d57bd9c1860bb47d@3726d57bd9c1860bb47da174543493eb4cc6f54117180127f06837419d4ce925": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In asymptomatic patients with severe AR",
+      "sha256": "e33991dd5e3ebf361df7d6505edec376e27656d372d136903dfa11f108e591e7"
+    },
+    "study/articles/sentence/05fdeab63a9ee65b1f76@05fdeab63a9ee65b1f76fbe0ac3a5a701c01c2f7d55674013466ace1d8e637cd": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/articles/row/0b6c91464a067b7b6dcd@0b6c91464a067b7b6dcd98765cec97e063337482c1ccfa0014d05cbde538d20d": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Is not recommended Class IIb Usefulness/efficacy",
+      "sha256": "003f2b3ca8e0dfb289b565200e0638731995a9368576433dedbbf61e6f0fea35",
+      "also": [
+        {
+          "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "May be considered Class IIa Weight",
+          "sha256": "1b4db5394c724933ce7e2cd30e37733fcace3d0ce9611ec128e686aaff65584f"
+        },
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Comparative-Effectiveness Phrases Treatment/strategy A is probably",
+          "sha256": "4fc4af00a58dc212dabf1e1e6709f488fa42ff02a4d448e831d14784b12363b7"
+        }
+      ]
+    },
+    "study/articles/sentence/1a47c78f31805e3279e5@1a47c78f31805e3279e5d1d742058cab4300352ef056f38c1c4aba59874a61df": {
+      "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "One or more RCTs corroborated by",
+      "sha256": "02b653b52aa8d00ed5935d4b2044b278177246bed8e9e05f652977d4a4e6cb13",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Meta-analyses of moderate-quality RCTs LEVEL B-NR",
+          "sha256": "74a92534267746c0503972a7b3bbf4a762294f1f29c37a9865e95125b44bea7a"
+        }
+      ]
+    },
+    "study/articles/sentence/2f75c0d3e17b81d2e1ed@2f75c0d3e17b81d2e1edee4947f3c1c2edda234e658d472924a20b5371a1c0e3": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical On-X",
+      "sha256": "41d89724a213432c88b441ecedc9171a11905805fbfbd3c7df1216799503c66e"
+    },
+    "study/articles/sentence/0b1c655ab8729656e897@0b1c655ab8729656e897ba4cb1da5b5b2532132a87bc77154ddb69d46085be4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1982",
+      "firstSix": "Less than ordinary physical activity e.g",
+      "sha256": "ad0535b796708947435f714160e5b8dbdd1e5fff865aa2d7f0fe760ba8756993"
+    },
+    "study/articles/sentence/8cd533a2430180df63bc@8cd533a2430180df63bc575876e0a4b408295dbc8403468fc6b0feb2a0e223a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1982",
+      "firstSix": "Ordinary physical activity e.g carrying heavy",
+      "sha256": "f0942278d8a979e2ed66a5add000e19617401fd8197282b6e0d9f47be8b61c4c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1982",
+          "firstSix": "Class II Mild Comfortable at rest",
+          "sha256": "0aea557f64f7b99495f0d674c4a08b50f8aa91d6e7016a7b23bffe188b195d88"
+        }
+      ]
+    },
+    "study/articles/sentence/8c59f83b1d23a687a9b8@8c59f83b1d23a687a9b8e957e7b8da066f7b42a5561193fad49f4c79bf9d32d2": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 1 Classes of recommendations ESC",
+      "sha256": "e9dc25f8f26a99916e5b0e1a9fdfc55b7b190ff880f6315bbcb480d6b9e3bf17",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Applying Class of Recommendation and Level",
+          "sha256": "bc5d03439ceba7274b0a4030065caffb277f6087fce8b2ff97e0f51a7d684026"
+        }
+      ]
+    },
+    "study/articles/sentence/dff1eca4c2e1f8dda810@dff1eca4c2e1f8dda8100426abab308e6ca2a176ef81aaa2ee6d234b80959de8": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/articles/sentence/53c8bee39a1432e48541@53c8bee39a1432e48541dd0f225d1b2541a3ec69ea875515a7129ebc96f35b8a": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: TREATMENT EFFECTS",
+      "firstSix": "231 The underlying AD pathophysiologic process",
+      "sha256": "880c8f83def17b86650db425f0aa40084bc5521358502a8e226f0186a977abd1",
+      "also": [
+        {
+          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+          "locator": "section: TREATMENT EFFECTS",
+          "firstSix": "This state has recently been labeled",
+          "sha256": "3fb9cc5483a1ee4fdfdd00ac3d0948c137e335e96aa233bbd9a1de99c2c227c9"
+        },
+        {
+          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+          "locator": "section: TREATMENT EFFECTS",
+          "firstSix": "The biological diagnosis and staging schemes",
+          "sha256": "4f2b810900bbf2c42c09ba5a79cbff15d71e929f5f24953b395d5792966e5afc"
+        }
+      ]
+    },
+    "study/articles/sentence/6d3d20457fd6170b8bc0@6d3d20457fd6170b8bc016902ef146be0230ec52bc4032d4f1c8675201cc7057": {
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "All possible microbleeds mimics should be",
+      "sha256": "f21bdccd333f3ed646ddddfdca54f2bc39242b0bc6770cc0e0a7647ce3c3e5c8"
+    },
+    "study/articles/sentence/969b599d146ac3836e17@969b599d146ac3836e178ca00be5a6854815c09054dd6fe2ba774983981a1bfa": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "changes reached consensus unlike gait disturbance",
+      "sha256": "c9bb0bb22115ff0c460871424f919b9ae8b768f09785bdf33d765f94c546086b"
+    },
+    "study/articles/sentence/4df9d46857f0eb0a775d@4df9d46857f0eb0a775ddbdd824e1fb5576f990bb721570c8da84836cca7f92a": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "study/laws/sentence/65c1238194c88454e40c@65c1238194c88454e40c504293d6857845c173e9a56f982aa3b92849931e9c50": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "לא יינתן טיפול רפואי למטופל אלא",
+      "sha256": "04c3de9eedc6eac5bb3972755bc6760b496b8f3ab90c6f72a724945ada37b289",
+      "also": [
+        {
+          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+          "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+        }
+      ]
+    },
+    "study/laws/sentence/868cc55bca969e9a0236@868cc55bca969e9a02367eb499a084bd7368220c087f4cad50d0ff9556a12628": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/articles/row/a023a9f0e11353ae4e77@a023a9f0e11353ae4e7783720b432799ab7f9fcc2b150868ddff2852dee0a482": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 1 Classes of recommendations ESC",
+      "sha256": "e9dc25f8f26a99916e5b0e1a9fdfc55b7b190ff880f6315bbcb480d6b9e3bf17",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Applying Class of Recommendation and Level",
+          "sha256": "bc5d03439ceba7274b0a4030065caffb277f6087fce8b2ff97e0f51a7d684026"
+        }
+      ]
+    },
+    "study/laws/sentence/9a7d1da6a5d9d5217856@9a7d1da6a5d9d521785687b70743dc4d675b2e83795058ad47ec9273d0549bf4": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/articles/row/015a6a659748366fc500@015a6a659748366fc50004d7f3c8f9635c29a27a435d90dbd89ed125b17c3620": {
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "All possible microbleeds mimics should be",
+      "sha256": "f21bdccd333f3ed646ddddfdca54f2bc39242b0bc6770cc0e0a7647ce3c3e5c8",
+      "also": [
+        {
+          "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+          "locator": "section: Results",
+          "firstSix": "On the left one punctate lesion",
+          "sha256": "3f927fec59993ea3a47d2da43da7e73fe33491de2fde6093603e046f8f2675ea"
+        }
+      ]
+    },
+    "study/articles/row/431521899676474a3f1a@431521899676474a3f1aa94e85c3fc89b2c8d5efd9458688d78d97a67e371032": {
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "All possible microbleeds mimics should be",
+      "sha256": "f21bdccd333f3ed646ddddfdca54f2bc39242b0bc6770cc0e0a7647ce3c3e5c8",
+      "also": [
+        {
+          "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+          "locator": "section: Results",
+          "firstSix": "On the left one punctate lesion",
+          "sha256": "3f927fec59993ea3a47d2da43da7e73fe33491de2fde6093603e046f8f2675ea"
+        }
+      ]
+    },
+    "study/articles/sentence/c91d39d3067b335558a3@c91d39d3067b335558a3141de75f6fecce2acfedfd4960d561b7dce31eee9e8c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 The EPOS study demonstrated that",
+      "sha256": "f97b58f5ca0f04bce1c272bc342f493617d2b0baae1aca70bc5c94c3133cada0"
+    },
+    "study/articles/sentence/cc48fe9bfb3c9a692ed9@cc48fe9bfb3c9a692ed92827a935d654f110bfa96b41a652960eacada9c5a9be": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Table 2 Levels of evidence ESC",
+      "sha256": "1b12c20d5de6b0a37312740a4b742ec8c37b04b83885b2a7d67654ff16397d98"
+    },
+    "study/articles/sentence/2e03479ae0cce2139a09@2e03479ae0cce2139a0900ddc5a46730eeb63371523fbe67bc034bbd4d722a86": {
+      "source": "Harrison 22e",
+      "locator": "p. 1982",
+      "firstSix": "Class IV Severe Symptoms of heart",
+      "sha256": "22e0efe9a6b8789d391776ef92b3b6fc1af23b1e0bcc5be6e23f13fa6a12e8d5"
+    },
+    "study/articles/sentence/dafa0715f89cd902b097@dafa0715f89cd902b097ab421efd8fd968d969d8b36fc53fe02d233a449c4aa1": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Biomarkers that are non‐specific but important in AD pathogenesis",
+      "firstSix": "GFAP can be measured in plasma",
+      "sha256": "def66c6ec9c7fb1a2c832265aca6dc49f334895c74c821040bfc2181c1576a83",
+      "also": [
+        {
+          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+          "locator": "section: Biomarkers that are non‐specific but important in AD pathogenesis",
+          "firstSix": "An I marker that may gain",
+          "sha256": "757bed22ed58c373982b842c501df072808644f7ee9e68bdd3675fe42d668c00"
+        },
+        {
+          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+          "locator": "section: Biomarkers that are non‐specific but important in AD pathogenesis",
+          "firstSix": "178 Biomarkers of inflammatory/immune processes I",
+          "sha256": "b4e6f25067ee8901f57a02256fccdb940c58e97d47d2ffc5337f04255587112e"
+        }
+      ]
+    },
+    "study/articles/sentence/7b7a416591cce5da349f@7b7a416591cce5da349f3022b18c486fa05fc7c82bcc57fe1583649e8d0e0d6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+      "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+    },
+    "study/articles/sentence/e91997ed763ed1c93cd6@e91997ed763ed1c93cd668f88e394e7d64509732e4f7557f22ffd8f64da762a3": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Is recommended or is indicated Wording",
+      "sha256": "40c93cdb19f7bd7d27aa95210b231e7cf32e7f94a07b621a33b63c7761c35599",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Usefulness/effectiveness is unknown/unclear/uncertain or not well-established",
+          "sha256": "cefc7a95ddb70fcce4a7b861d4e03978cded8d255f43064ff7d6cb27cb07c4e2"
+        }
+      ]
+    },
+    "study/laws/sentence/0132ef805634ebf20b46@0132ef805634ebf20b4642198ace42e404d2b245e758adafdeea43686f7907ac": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "study/articles/sentence/b20c03c28ab37770380a@b20c03c28ab37770380a5385f36cc41025a80cf523001ab0d12f26ddb218281f": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "May be considered Class IIa Weight",
+      "sha256": "1b4db5394c724933ce7e2cd30e37733fcace3d0ce9611ec128e686aaff65584f",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2022-ICH-clinical-update-slides.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Comparative-Effectiveness Phrases Treatment/strategy A is probably",
+          "sha256": "4fc4af00a58dc212dabf1e1e6709f488fa42ff02a4d448e831d14784b12363b7"
+        }
+      ]
+    },
+    "study/articles/sentence/a777b7ba6fdbbd6fb4f4@a777b7ba6fdbbd6fb4f4839f09f7c2bc95ef14f73e3e4e3059250229cbd3cd48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
     }
   },
   "corrections": {
@@ -661368,7 +661840,7 @@
     },
     "study/articles": {
       "issue": "past-2612/starticlesb/articles",
-      "change": "c24f36088af3f3bbf23186362a14c5aa97b5e3c79f29654559dc5173e669f02c"
+      "change": "6ad023c7f6acb5cfbb983c4b6ff137d86457db1341c4ea2cfac2475f5362622a"
     },
     "study/law": {
       "issue": "law-2612/slaw/law",
@@ -661376,7 +661848,7 @@
     },
     "study/laws": {
       "issue": "law-2612/slaw3/laws",
-      "change": "55974dfb4dd21c3f47bb6f310c8f5161e53fc4c1a3d170ae315b70ea60969dba"
+      "change": "485da80f19f4856f0d7dd8ddd62e1f952bd3c3c4901ff0b8ceb00b3cc5cdde08"
     },
     "question/mcq-2fdd67bf31eee513e7470b87": {
       "issue": "past-2612/st59/mcq-2fdd67bf31eee513e7470b87",

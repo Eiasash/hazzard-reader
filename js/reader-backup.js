@@ -531,8 +531,9 @@ async function restoreFile(event){
       if(/^hazzard-timer-v[12]$/.test(key))return 'Timer';
       return HazzardStorage.storeLabel(key);
     }))];
+    const logged=await window.HazzardDebug?.adoptUsage?.(backup.diagnostics?.usage).catch(()=>0);
     notebookStatus((changes.length?'Backup merged.':keptNotes.length||unreadableInFile.size||damagedCount?'Saved items checked.':'Everything in this backup is already saved.')+
-      diagnosticsNote+
+      (logged?' The study log in the file was added to the one on this device.':diagnosticsNote)+
       (damagedCount?' Kept '+damagedCount+(damagedCount===1?' damaged entry':' damaged entries')+' aside. Keep the original file.':'')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.restore))}

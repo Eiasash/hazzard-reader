@@ -2347,7 +2347,7 @@ function loadChapter(){
 function hasReadingPlace(place){
   return !!(place?.unit||place?.snippet||place?.readingAnchor||place?.readerY>0||place?.ratio>0);
 }
-async function resumeReadingPlace(place){
+async function resumeReadingPlace(place,reload=false){
   readingTools.restoreOpenDisclosures(copy,place.open||[],place.closed||[]);
   if(hasReadingPlace(place)){
     // On cold open the first font swap can move the saved line after
@@ -2361,6 +2361,13 @@ async function resumeReadingPlace(place){
       await document.fonts.ready;
       if(article!==copy||location.href!==href)return;
       await readingTools.goToPlace(place,true);
+      // A page opened again shows its title and tabs over the line where he stopped. They go when he reads on.
+      if(!reload&&topBarHidden&&readerScroll.scrollTop>0){
+        setHeaderHidden(false);
+        readerScroll.scrollTop-=readingTopEdge()-readerScroll.getBoundingClientRect().top;
+        markReadingLanding();
+        window.HazzardDebug?.expectScroll(readerScroll,landedScrollTop,'saved place');
+      }
       if(readerScroll.scrollTop>0)readingTools.showResumeNotice();
     }finally{delete article.dataset.restoringPlace;}
   }else{scrollReadingTo(0);landedScrollTop=0;}

@@ -1,7 +1,8 @@
 /* Loaded only for Settings > Diagnostics. The reader keeps bounded samples from launch. */
 (() => {
   'use strict';
-  const limit=512*1024,technicalLimit=64*1024;
+  // A study day with every step is about 30 KB, and the phone keeps 90 days.
+  const limit=3*1024*1024,technicalLimit=64*1024;
   const H=HazzardHealth, encoder=new TextEncoder(), KEY='hazzard-debug-log-v1';
   const bytes=s=>encoder.encode(s).length;
   const round=n=>Number.isFinite(n)?Math.round(n):null;
@@ -545,7 +546,7 @@
       if(r.path){
         const final=new Map();
         for(const entry of r.path)if(entry[1]==='search')final.set(entry[2],entry);
-        r.path=r.path.filter(entry=>entry[1]!=='open'&&(entry[1]!=='search'||final.get(entry[2])===entry));
+        r.path=r.path.filter(entry=>entry[1]!=='search'||final.get(entry[2])===entry);
       }
       for(const v of values(r.s)){delete v.m;delete v.h;}
       for(const q of values(r.q))delete q.p;
@@ -560,7 +561,7 @@
   function serialize(out,usage){
     // Keep the original technical limits, then fill the remaining bytes
     // newest first. Count UTF-8 bytes including separators and omission counts.
-    if(usage.lastSeven)out.performance={slowestOpenings:usage.lastSeven.slowest,failedFetches:out.performance.failedFetches};
+    if(usage.lastSeven)out.performance={slowestOpenings:usage.lastSeven.slowest,failedFetches:out.performance.failedFetches,restores:out.performance.restores,stalls:out.performance.stalls};
     const report=JSON.parse(technicalJSON(out));
     report.usage=usage;
     if(!usage?.days)return JSON.stringify(report);
