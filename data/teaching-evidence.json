@@ -33023,12 +33023,6 @@
       "firstSix": "of emergency care and effective fall",
       "sha256": "5cc676ff1ddcbe1a2e19d2ff7dc324440699fe4d72ff2a86973765b40c40860b"
     },
-    "question/mcq-14a7a840ca55c1e68a6c242e/option/3@00614b5bea68615e5e93e19fc09fa931f3a4980eb140cc59e8e7c17c6090f843": {
-      "source": "Hazzard 8e",
-      "locator": "p. 207",
-      "firstSix": "Elder abuse is a hidden epidemic",
-      "sha256": "a278c04c20c22e16a0d335eaa2992f332a9c0a1d129f26a07a01466d4aeb54eb"
-    },
     "question/mcq-14a7a840ca55c1e68a6c242e/trap@29aca7d0aa7607cd312bd15d3a1c24edcd5b34bff6f0ea62ee7c15aa5d187712": {
       "source": "Hazzard 8e",
       "locator": "p. 208",
@@ -118604,12 +118598,6 @@
       "firstSix": "It's all about the baseline If",
       "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
     },
-    "question/mcq-6359c4dd0ed9339f7fc697bf/option/0@d8efcbbfe397fa6f1796a530c1a58f089e3452c1af1e4df81fda37ef0e9cc447": {
-      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "This category applies to people with",
-      "sha256": "c6153190ad4eef94a0a201b7d2f851c08cde912b75d691c8a8f37e26a99b907a"
-    },
     "question/mcq-6359c4dd0ed9339f7fc697bf/option/1@3e12af18fc0dec638041322712ff857993ce51fb4d85e9be89cd1d0dc1650d7a": {
       "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
       "locator": "PDF p. 1",
@@ -121411,18 +121399,6 @@
       "locator": "p. 1151",
       "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-65c8bffe42c22e000a778db8/opening@14849f0995feb17c4e215a36b6fc96bc3fbcb608cad20a66a5c0cad28ffa5b96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 214",
-      "firstSix": "Many instruments exist to quantify such",
-      "sha256": "eba07685a0dd665a3268eacc8f6bf7b57fe3692df7170bf3db29374c4b9821de"
-    },
-    "question/mcq-65c8bffe42c22e000a778db8/opening@d8ddabeb245bc6d1008fba47e037495a3c81c01f67cf47a7560b8017f7100deb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 214",
-      "firstSix": "Many instruments exist to quantify such",
-      "sha256": "eba07685a0dd665a3268eacc8f6bf7b57fe3692df7170bf3db29374c4b9821de"
     },
     "question/mcq-65c8bffe42c22e000a778db8/option/0@b2cc9fde9e20c59817bd55e8d888f4396a031f3c11e0a5985577f4ea13cf5058": {
       "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
@@ -231005,12 +230981,6 @@
       "firstSix": "If any of the changes noted",
       "sha256": "65899c32c127d8619bd77daa64d970d02ff3f65bf8dcf95a46792da7dde987a6"
     },
-    "question/mcq-caddbeea0c2ddb05d26e2f22/option/3@b8015298e78cc4d1e0c73f6837dab5a90650c799643cc88885ef848f059ddcb5": {
-      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
-      "locator": "section: 1.6.9",
-      "firstSix": "Do MRI in addition to CT",
-      "sha256": "234bffecd3aaf70635629e81f873f093d221446e60348955e0e6d2055ed04c14"
-    },
     "question/mcq-caddbeea0c2ddb05d26e2f22/trap@071fec9663c4d06375df01b83a29c2b746631a29279ded8397d3b7e8a6931059": {
       "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
       "locator": "section: 1.6.10",
@@ -265536,12 +265506,6 @@
       "locator": "p. 211",
       "firstSix": "No 0 Yes 4 4 or",
       "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
-    },
-    "question/mcq-eac0a15c981a67e3a08a2fb4/option/1@d660112fb585c84e8ac4ee81bd9d17802128019a755fae6b9188b8572ef0c158": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "Months of the year backward Achieves",
-      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
     },
     "question/mcq-eac0a15c981a67e3a08a2fb4/option/2@541f7b2ee774b71bff7f60e8e299c2ac5237f8670339b45a560bd6c2a8378ec2": {
       "source": "Hazzard 8e",
@@ -302488,18 +302452,6 @@
       "firstSix": "Months of the year backward Achieves",
       "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
     },
-    "study/15s/row/c3f9a37a7d7334c35fca@13b5691d0a67744f5e6e2343a407f76fd9026b34047750c43bbb0e069177418a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "No mistakes 0 1 mistake 1",
-      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
-    },
-    "study/15s/row/c3f9a37a7d7334c35fca@74b7abb6e8561081ab28d03ad4a8d10c93dcb21ca914f585ad43ea906d6ce3e7": {
-      "source": "guidelines/PubMed-23916018-Han-2013-bCAM-DTS-AnnEmergMed-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "As the complement the bCAM had",
-      "sha256": "1c6a6b2b1fe41066a788251b59539fffd7d4907a8899b202c5d21439653fe85b"
-    },
     "study/15s/row/c54ec175609d78b3bbb5@8d3aad8c0ab38a8c0864d04a26f99b4c18ab8ed77deb238bba18778cbed01463": {
       "source": "Hazzard 8e",
       "locator": "p. 217",
@@ -302517,12 +302469,6 @@
       "locator": "PDF p. 10",
       "firstSix": "שיעור הביקורים במיון בקרב בני85 גבוה",
       "sha256": "c7aea48b4d61b58b4e785d1bebef4917f8be8c842ab0345e44acb50671cfe84a"
-    },
-    "study/15s/sentence/079932313c5c8b2d6a90@079932313c5c8b2d6a90195ac5d86b96a7932091c15cfe9944a11c166da0ef5c": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
     },
     "study/15s/sentence/0df752f418659f821e44@0df752f418659f821e445b7cf3c0db68e2d08e6a7140ea739c30d597600f7994": {
       "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
@@ -520237,26 +520183,6 @@
         }
       ]
     },
-    "study/15s/sentence/8828652fae45994b7483@8828652fae45994b7483566f9c7b262e8a4f3694ced240ecc8e0922923539376": {
-      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
-      "locator": "section: 1.6.9",
-      "firstSix": "Do MRI in addition to CT",
-      "sha256": "234bffecd3aaf70635629e81f873f093d221446e60348955e0e6d2055ed04c14",
-      "also": [
-        {
-          "source": "guidelines/PMC11140935-WSES-trauma-older-adults-fulltext.xml",
-          "locator": "section: Primary evaluation/assessment",
-          "firstSix": "In summary there should be a",
-          "sha256": "7fca62ea967b06f7bfc6d25838ab6edadfee30e31a50e9dd7230484a9216e97f"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3564",
-          "firstSix": "A preexisting stenotic spinal canal is",
-          "sha256": "171358b471281d004226295b974ec09edc1a7c52d5a9b6a3e20f7a3cb1edb96e"
-        }
-      ]
-    },
     "study/15s/sentence/a1099cf1fe53fb542eb7@a1099cf1fe53fb542eb7f6e95f6aeaa6e168f1bc80492cedb46c81def0a6dc1b": {
       "source": "guidelines/PubMed-28181639-Boye-2017-IMPROveFALL-AgeAgeing-abstract.txt",
       "locator": "section: RESULTS",
@@ -520868,12 +520794,6 @@
           "sha256": "76078c975c2712fa93436fd995dd3367104cb9e4549dcf782d2762162a74247b"
         }
       ]
-    },
-    "study/15s/sentence/d753e875787042aab71f@d753e875787042aab71ff8d9483dc1afdded74c03b89e7161b5daac544992fcb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 210",
-      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
-      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
     },
     "study/15s/sentence/7a66d66b74f317a6a37b@7a66d66b74f317a6a37bf9e3e7c6f269a4191236093452f0c023fcc45cf6902e": {
       "source": "Hazzard 8e",
@@ -587845,6 +587765,226 @@
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     },
+    "study/15s/sentence/522d50b478b18982a32f@522d50b478b18982a32f96fce2f0b7bd33f740efccedd2c65feccb7b937ec843": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.13",
+      "firstSix": "For people who have sustained a",
+      "sha256": "1729829a15c75683960b53f708f587bbfa949fc00904f4facfa27acb5df28a3c"
+    },
+    "study/15s/row/ed83739df38f7ef84af4@7762202c42d355698dc1b7eeee5c15506f1458606460b975be6df5fac655c92a": {
+      "source": "guidelines/PubMed-23916018-Han-2013-bCAM-DTS-AnnEmergMed-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "As the complement the bCAM had",
+      "sha256": "1c6a6b2b1fe41066a788251b59539fffd7d4907a8899b202c5d21439653fe85b"
+    },
+    "question/mcq-eac0a15c981a67e3a08a2fb4/option/1@68dfd44fd70dd2e02a51e5b996797f7f4a1561ab1c4145a9613ff773a7ceceae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+    },
+    "study/15s/row/ed83739df38f7ef84af4@13386a0f5cf906ac49aaaeec73435bab8281e29211962c4b455ce261a516bef5": {
+      "source": "guidelines/PubMed-23916018-Han-2013-bCAM-DTS-AnnEmergMed-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "As the complement the bCAM had",
+      "sha256": "1c6a6b2b1fe41066a788251b59539fffd7d4907a8899b202c5d21439653fe85b"
+    },
+    "study/15s/sentence/7a09b8e0bb7fae20b891@7a09b8e0bb7fae20b89153a827e70c5e108b39a557d8b8eb02eb7b941303f339": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Evidence of dehydration",
+      "sha256": "b8b5c5e1ac56b3d50df9514c31c71fe1959a9dde337f10f50110b68c8c88ef65"
+    },
+    "study/15s/sentence/738f71a07f373bfe9875@738f71a07f373bfe987504a0be96c512a536642f1f0aa7338974ef4cb69b914a": {
+      "source": "guidelines/MHRA-2021-haloperidol-delirium-older-people-warning.html",
+      "locator": "section: Reminder of neurological and cardiac side effects of haloperidol",
+      "firstSix": "A baseline ECG is recommended before",
+      "sha256": "189dfdbec89aeccaeb0c40c848010c5285d15d4506f08dd2b845b677f5acf49c"
+    },
+    "study/15s/row/ed83739df38f7ef84af4@13b5691d0a67744f5e6e2343a407f76fd9026b34047750c43bbb0e069177418a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No mistakes 0 1 mistake 1",
+      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
+    },
+    "study/15s/sentence/fb84fa049ea0d5789cc1@fb84fa049ea0d5789cc1d1ad68a0d1a2dd15680c0a906dd8f31a157f46c13fb3": {
+      "source": "guidelines/PMC10719942-ED-delirium-evaluation-2023.xml",
+      "locator": "section: The Diagnostic Evaluation Once Delirium is Detected in the ED",
+      "firstSix": "Inpatient studies have reported that head",
+      "sha256": "a38bfb0925b753cdb78571b8eab8285c754ccdd4532901249811ac580076dbab"
+    },
+    "question/mcq-14a7a840ca55c1e68a6c242e/option/3@941a37aee33a13f4289b28d545436ef48f332d57baea8db06c27aa1a8172a1d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Evidence of dehydration",
+      "sha256": "b8b5c5e1ac56b3d50df9514c31c71fe1959a9dde337f10f50110b68c8c88ef65"
+    },
+    "study/15s/sentence/44110d2533beb1d7d27b@44110d2533beb1d7d27b75f3865ee13121caec15fce0005bb0196d5b9266851e": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.13",
+      "firstSix": "For people who have sustained a",
+      "sha256": "1729829a15c75683960b53f708f587bbfa949fc00904f4facfa27acb5df28a3c"
+    },
+    "study/15s/sentence/119a9ac3c96d7c385fa1@119a9ac3c96d7c385fa13abf36096d6766c343809420983ddf0ac6fedb27af0a": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.13",
+      "firstSix": "For people who have sustained a",
+      "sha256": "1729829a15c75683960b53f708f587bbfa949fc00904f4facfa27acb5df28a3c"
+    },
+    "study/15s/sentence/364eb5ae857c92eeb7c8@364eb5ae857c92eeb7c8c3bfbe0ba44bf45076aac1caf70166f601b28a646e7e": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: The Tapering Process",
+      "firstSix": "Tapering StrategiesBZDs should not be discontinued",
+      "sha256": "c96f87b7f9a2a14ce226df14c0102c512c993986d1e9a6b95460fa9a1bcf5084"
+    },
+    "question/mcq-978889445ccf722b32023c22/option/0@f75b9f5a2ac06841a254f82258d1bb9b6a443f86f0ffc81aa7ee1a1f2d020549": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "question/mcq-65c8bffe42c22e000a778db8/opening@452b71f9e1e64c2558ab718d0827f7efad3a85251fd73cc67a3ba129236c23b3": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Five risk screening tools were identified",
+      "sha256": "014c2e78871f003a3a59d3d222070f7243a4ac54563fa2eb9a0c9f624a99f0e6",
+      "also": [
+        {
+          "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+          "locator": "section: Frailty in Emergency Department Patients",
+          "firstSix": "27 The BRIGHT requests the patient",
+          "sha256": "aa1abd73769f916012b4932c08dc49b36c7ab73813cf86ca2ed03ff1ab6fc5d6"
+        },
+        {
+          "source": "guidelines/PubMed-10522957-McCusker-1999-ISAR-screening-tool-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The proposed screening tool ISAR comprises",
+          "sha256": "0fa1e7c5feacf5a8a2cf0fd4b1980936affa4b98c6483905c6a0031b400175de"
+        }
+      ]
+    },
+    "study/15s/sentence/81b508228bd0468e1490@81b508228bd0468e14903761dfda9ffac2b5f977b8fbc7dacb4fd41477aff5d7": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: The Tapering Process",
+      "firstSix": "Tapering StrategiesBZDs should not be discontinued",
+      "sha256": "c96f87b7f9a2a14ce226df14c0102c512c993986d1e9a6b95460fa9a1bcf5084"
+    },
+    "study/15s/sentence/df56c8847b11cdc6547e@df56c8847b11cdc6547e343137a70c28ca1d2b29dfc9873df5cbbe7b1759dcdc": {
+      "source": "guidelines/MHRA-2021-haloperidol-delirium-older-people-warning.html",
+      "locator": "section: Reminder of neurological and cardiac side effects of haloperidol",
+      "firstSix": "A baseline ECG is recommended before",
+      "sha256": "189dfdbec89aeccaeb0c40c848010c5285d15d4506f08dd2b845b677f5acf49c",
+      "also": [
+        {
+          "source": "guidelines/MHRA-2021-haloperidol-delirium-older-people-warning.html",
+          "locator": "section: Reminder of neurological and cardiac side effects of haloperidol",
+          "firstSix": "Accordingly use of haloperidol is contraindicated",
+          "sha256": "dd68a5935eb77e5cd60085111c33d90a178396862c41e4ef3dac3db3466b7324"
+        }
+      ]
+    },
+    "study/15s/sentence/426394ab12e2a9d02342@426394ab12e2a9d023426da590bd621fc466760a74eab9ac14efb53fed158d38": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.6.9",
+      "firstSix": "Do MRI in addition to CT",
+      "sha256": "234bffecd3aaf70635629e81f873f093d221446e60348955e0e6d2055ed04c14",
+      "also": [
+        {
+          "source": "guidelines/PMC11140935-WSES-trauma-older-adults-fulltext.xml",
+          "locator": "section: Primary evaluation/assessment",
+          "firstSix": "In summary there should be a",
+          "sha256": "7fca62ea967b06f7bfc6d25838ab6edadfee30e31a50e9dd7230484a9216e97f"
+        }
+      ]
+    },
+    "question/mcq-eac0a15c981a67e3a08a2fb4/option/1@7b863faf1ad4e1924ace536d6c5f9448a49ffefb7e1baab51204792ed9e41af0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+    },
+    "question/mcq-a4be310e304f55d52250d62b/option/0@6d6abd4e43fb351ae00d33ccb63b313b3b6b5bb501f3b0e2901a6c983456baef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "question/mcq-65c8bffe42c22e000a778db8/opening@3f055bb6ef8c315a101ea071dd062f5e96620f2e5bf9cfb0f4b58b65ec672aae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Many instruments exist to quantify such",
+      "sha256": "eba07685a0dd665a3268eacc8f6bf7b57fe3692df7170bf3db29374c4b9821de"
+    },
+    "question/mcq-14a7a840ca55c1e68a6c242e/option/3@9f5303bd28bb8d4e46ac4cab1f2e90ea5597d4ec8fe3efcddf6387cf5b6e755b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Evidence of malnutrition",
+      "sha256": "b83c475210e94fd0635ff758d02f94c0e7b553491b940f90a5fa3bab2cf11e96",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 207",
+          "firstSix": "Elder abuse is a hidden epidemic",
+          "sha256": "a278c04c20c22e16a0d335eaa2992f332a9c0a1d129f26a07a01466d4aeb54eb"
+        }
+      ]
+    },
+    "study/15s/sentence/0c92e237e8b5757c679e@0c92e237e8b5757c679ebc6331c687ea9e76f7bd8d2d7424d27e195ee3e969a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Normal fully alert but not agitated",
+      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d"
+    },
+    "question/mcq-6359c4dd0ed9339f7fc697bf/option/0@05a7dced7ae9a089a5249ea798faffda6169ea4e9ddcbe18113981c08bebd617": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This category applies to people with",
+      "sha256": "c6153190ad4eef94a0a201b7d2f851c08cde912b75d691c8a8f37e26a99b907a"
+    },
+    "question/mcq-caddbeea0c2ddb05d26e2f22/option/3@5c9f391a12a42a330cd5d36926d878348feffc771856e97e6f01b4226ee8e512": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.6.9",
+      "firstSix": "Do MRI in addition to CT",
+      "sha256": "234bffecd3aaf70635629e81f873f093d221446e60348955e0e6d2055ed04c14"
+    },
+    "question/mcq-6359c4dd0ed9339f7fc697bf/option/0@2915e26f45fc7e4e3671e077080fce04450deb0014feb6bb28f4045a775f76e4": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "It's all about the baseline If",
+      "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
+    },
+    "study/15s/sentence/b07530e68e97fd171bd2@b07530e68e97fd171bd237b7006158cd47ae87ae2ee5042ced6c7065564610d2": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.6.3",
+      "firstSix": "If there is difficulty distinguishing between",
+      "sha256": "8928223c90f3aa4c6de75f8338a4e78947b1e82eeb62f0c3ab3c3b92e9274d49"
+    },
+    "study/15s/sentence/dfcef89bbff1a2f8cbe4@dfcef89bbff1a2f8cbe48e40ef54295e452e8e1ca441117adb0f6318d269e087": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.6.3",
+      "firstSix": "If there is difficulty distinguishing between",
+      "sha256": "8928223c90f3aa4c6de75f8338a4e78947b1e82eeb62f0c3ab3c3b92e9274d49"
+    },
+    "study/15s/sentence/6c1059e784132ca7b648@6c1059e784132ca7b6484e633345b09262273adcbc14d627c1047f2ece6d948c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365",
+      "also": [
+        {
+          "source": "guidelines/PMC10719942-ED-delirium-evaluation-2023.xml",
+          "locator": "section: The Diagnostic Evaluation Once Delirium is Detected in the ED",
+          "firstSix": "Because acute myocardial infarction can precipitate",
+          "sha256": "e7d792ce1bba89108c5a954e4d3a16f4b985ad023e2b3ff511d74feeef510aa6"
+        }
+      ]
+    },
+    "study/15s/sentence/83b9241519252d5900e3@83b9241519252d5900e3ff6bfed186f2c6a3be08658b80478e43e0ace3c67820": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
     "question/mcq-be95dfee622dacbd9d0513f5/option/1@a7c4da8750f1ab123ca40eaaf9a788c8bd3e4e925b72e065b9bb07f01d9454c6": {
       "source": "Hazzard 8e",
       "locator": "p. 1222",
@@ -599288,8 +599428,8 @@
       "change": "2df1f98e460d2e1c3aaa18529f362d7591eb889707ea596244cee6b2576d1ad6"
     },
     "question/mcq-14a7a840ca55c1e68a6c242e": {
-      "issue": "explanation-contrast",
-      "change": "d9e832aefe4ee44e0c13c4ea22e98fe28b58c46a4732f6635a19a14f499222d0"
+      "issue": "t13-2712/s15/mcq-14a7a840ca55c1e68a6c242e",
+      "change": "da3bd6dd71ebb8e9eddb11744275f8bf06e3cb9b41eb6ebc1359d29361ff6e23"
     },
     "question/mcq-14bca1fd9a9d71b56245d719": {
       "issue": "explain-2612",
@@ -607872,8 +608012,8 @@
       "change": "bc089914662879140c7e252d8dfe8d4506f2a8ccef2e0e3ee276fb00f6a44eff"
     },
     "question/mcq-6359c4dd0ed9339f7fc697bf": {
-      "change": "982d1bd994f27fa26a400b00d85f32499ebaf921dbd0ea1bb68480eb7e3e021a",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s15/mcq-6359c4dd0ed9339f7fc697bf",
+      "change": "d62d068956ecdd9738d523df3e074b6d73cb1cc672d2c942a30eb0f676f6c196"
     },
     "question/mcq-635e1fe743b6fc6f70b31d22": {
       "issue": "weakfix-batch02-mcq-635e1fe743b6fc6f70b31d22",
@@ -608144,8 +608284,8 @@
       "change": "0a429333e6bb88757de491087ac88932c2316c631d2f83ee7bf96187f11a4066"
     },
     "question/mcq-65c8bffe42c22e000a778db8": {
-      "issue": "explanation-contrast",
-      "change": "dc23f75880d188e306df71ef8223e93fb330192ad2afdc9fa6cc6dc0b69404a6"
+      "issue": "t13-2712/s15/mcq-65c8bffe42c22e000a778db8",
+      "change": "c3e27cbf5511d78e56e9dd09aaa8a50d301e8767edc94c68c461ffd1ba06ad93"
     },
     "question/mcq-65ce2a487361007a781aed93": {
       "issue": "parked-unchecked-16.12.2026",
@@ -613528,8 +613668,8 @@
       "change": "5231bcbff552e6f3d0595bfd93bed1c76c1deb9f514bfcb961255ad9e748872c"
     },
     "question/mcq-978889445ccf722b32023c22": {
-      "change": "062cb59af013bd61e9f4edaa8b10855f9842a7db831712c9088dd9ccd4655581",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s15/mcq-978889445ccf722b32023c22",
+      "change": "aff49fa87539867973be0c76043c925eb481345492a749ffa7888fa2180cde88"
     },
     "question/mcq-978e7beb65683db410749b4e": {
       "change": "e656c4668ab244a527b2f1860091936820537375d7b9b601652e081f09d0564e",
@@ -614876,8 +615016,8 @@
       "change": "8a6ee453c026c70c7f11ee8a5ba4450d98cf3b38acd8ffc50b09601a5864eacb"
     },
     "question/mcq-a4be310e304f55d52250d62b": {
-      "change": "73409f7571d179e1c3ba77be5929aa3f86561846edf4f12ff472d831bd472518",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s15/mcq-a4be310e304f55d52250d62b",
+      "change": "1814193ed8f887235a1ccc8961f55888e74cd136d5b95a823ef0bc8a091afc32"
     },
     "question/mcq-a4cc116ceb8123bbd04a49a4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -618820,8 +618960,8 @@
       "change": "153a86c408198146ccb0ad9f3cc9ea7b3bcd40dd5937d6c5e7618642d57f89cd"
     },
     "question/mcq-caddbeea0c2ddb05d26e2f22": {
-      "issue": "lost-facts-2612/mcq-caddbeea0c2ddb05d26e2f22",
-      "change": "c387ab964c7306b1ec450c63fed1e6013ae11d7d9f70283f6cd7ac415c44d03e"
+      "issue": "t13-2712/s15/mcq-caddbeea0c2ddb05d26e2f22",
+      "change": "25c7697a0a8daa9d741b2a86d96302ad8db5edb20869fe8afe4136970586fee6"
     },
     "question/mcq-cae00a287bb5d67f443b04bb": {
       "issue": "past-2612/starticlesb/mcq-cae00a287bb5d67f443b04bb",
@@ -622232,8 +622372,8 @@
       "change": "b9350e8400e9e89b8cebe27c36404a2b9bfad66d78982c2a92de0207f4fd30ae"
     },
     "question/mcq-eac0a15c981a67e3a08a2fb4": {
-      "change": "c086246d83d69b1c0f0d2a3ccca6f65d2b4e112df8050326cdd27f493d862913",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s15/mcq-eac0a15c981a67e3a08a2fb4",
+      "change": "af0517608878813c0d122f40ba098ee800a49ef6720b9c8bac2ffd22b3fdc911"
     },
     "question/mcq-eac0f02677e2874611baa511": {
       "issue": "past-2612/st61/mcq-eac0f02677e2874611baa511",
@@ -630564,8 +630704,8 @@
       "change": "48cdbdf59e121f563cf9dd493fbef6b494ee5c00c5b25e1b8bbab188827922a7"
     },
     "study/15s": {
-      "issue": "t2-2612/s15/15s",
-      "change": "e505f19a687b660e9c0315cc7306532195d844bef08d8f994fca27a07c99bef3"
+      "issue": "t13-2712/s15/15s",
+      "change": "affd08a645c5f067b7a378f603bdd8c4af553c5ffa530ca5d8b8757ff8af51e4"
     },
     "study/16s": {
       "issue": "lost-facts-2612/16s",

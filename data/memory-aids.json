@@ -2663,7 +2663,7 @@
             "items": [
               "Delirium in the emergency department goes with depression after discharge from hospital. Asked in 2023.",
               "Dementia, immobility, sensory loss, male sex and psychoactive drugs make a patient vulnerable.",
-              "If distress or danger persists despite de-escalation, consider haloperidol at the lowest dose, usually for 1 week or less (NICE, not the book)."
+              "If distress or danger persists despite de-escalation, consider haloperidol at the lowest dose, usually for 1 week or less (NICE, not the book). Not in Parkinson disease or Lewy body dementia, and only after an ECG."
             ]
           }
         ],
@@ -2685,7 +2685,7 @@
           {
             "title": "",
             "items": [
-              "Without the history of how the change started, CAM cannot be completed and delirium cannot be diagnosed. Asked in 2024.",
+              "Without the history of how the change started, CAM cannot be completed and delirium cannot be diagnosed. Until you know, manage it as delirium. Asked in 2024.",
               "A positive Delirium Triage Screen is not a diagnosis. Go on to the brief Confusion Assessment Method."
             ]
           }
@@ -2741,7 +2741,7 @@
       },
       {
         "title": "ED elder abuse screening",
-        "mnemonic": "Abuse without a bruise: suspect neglect, admit and report.",
+        "mnemonic": "Abuse without a bruise: suspect neglect, report, keep him safe tonight.",
         "page": "213–214",
         "groups": [
           {
