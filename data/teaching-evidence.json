@@ -12045,12 +12045,6 @@
       "firstSix": "Management Pharmacologic Initial management of both",
       "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a"
     },
-    "question/mcq-0248cf414c0e282383f0c986/option/1@f30804f433017d5168055e1a477c82f9294d10d23fc90237f48ee8cb458acc7c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "It is indicated in patients with",
-      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
-    },
     "question/mcq-0248cf414c0e282383f0c986/option/2@15e0582123bb39d275851049556f6db1ee7f4a88e8463d0698c0bc21c2c9840d": {
       "firstSix": "Of interest an interaction between age",
       "locator": "p. 972",
@@ -12074,18 +12068,6 @@
       "locator": "p. 972",
       "firstSix": "For the older adults the risks",
       "sha256": "5179d0675dc498c45736af17434d223f91e153174d638f40b20f36af3d71d8ee"
-    },
-    "question/mcq-0248cf414c0e282383f0c986/trap@721b915f33b78fdd7960ca28d88e1e8546236d71bc305531eca395a2726213bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "CAS is less invasive allowing for",
-      "sha256": "77b52cf45a62844994ff5a1d850699a636e492b368c3448318edd265ef36eebb"
-    },
-    "question/mcq-0248cf414c0e282383f0c986/trap@88ded5e0040caf3d035d1c7ad3fee5b3e1a32dd5cee2490ed60647acab19bb34": {
-      "source": "Hazzard 8e",
-      "locator": "p. 972",
-      "firstSix": "Of interest an interaction between age",
-      "sha256": "6b1b5b33f87378c127cdcd5ca8ca8789c50570cce716706d69b127f812cd6d32"
     },
     "question/mcq-0282c3a14ef305016ee631e2/opening@4b69603e03bc7b0db544bfe9824750e27a0b7ab839e29510947006447279632b": {
       "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
@@ -162994,30 +162976,6 @@
       "firstSix": "Accepted 30-day stroke and death risk",
       "sha256": "c911aa7eb44179090c72b06dd198c0e7928d059f18d6587bd28753a3dfe1a164"
     },
-    "question/mcq-8c2e249d7c54762ff2a08ac6/option/2@50cdd8a34b86322ca72a71c29356e9a5fd60d2b95becfafae321ef6f6f993f55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Management Pharmacologic Initial management of both",
-      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a"
-    },
-    "question/mcq-8c2e249d7c54762ff2a08ac6/option/3@36765755b7c5d977b0e3cdc7e7e3e0abc59ebb928072ecb6d2c1d417180b19a6": {
-      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "Among patients with high-grade stenosis without",
-      "sha256": "bc0feb24bfe98f36fb8ef2a91d6f62815d507d0ba2908a707b8cd01e25c5857c"
-    },
-    "question/mcq-8c2e249d7c54762ff2a08ac6/trap@2310394827d1695b6e4881a992181a36b87c1d075bf277527d10f007026ef2ce": {
-      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
-      "locator": "section: METHODS",
-      "firstSix": "We conducted two parallel observer-blinded clinical",
-      "sha256": "e8f43b519e14efa578b225467553aed6698372375feea6f91d8a450b31bd7cd6"
-    },
-    "question/mcq-8c2e249d7c54762ff2a08ac6/trap@dc97d54e6be01c1651d0a41661309765941216dd170a15acb929e574573cba83": {
-      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
-      "locator": "section: METHODS",
-      "firstSix": "We conducted two parallel observer-blinded clinical",
-      "sha256": "e8f43b519e14efa578b225467553aed6698372375feea6f91d8a450b31bd7cd6"
-    },
     "question/mcq-8c3c56d50dcd26f5d657a721/opening@136132b60ccd92019c1e64712bc56bc4a1448b57e06bbf928c924bffa8206882": {
       "firstSix": "Defecation like urination is a physiologic",
       "locator": "p. 716",
@@ -240633,12 +240591,6 @@
       "locator": "p. 1214",
       "firstSix": "It is indicated in patients with",
       "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
-    },
-    "question/mcq-d606d4971ee0e51892e25d64/option/0@ffa4bd6e1690f855d1c8d9da49864668163575f7bac10567edbfb0397d336ed4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "Carotid endarterectomy CEA is generally preferred",
-      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf"
     },
     "question/mcq-d606d4971ee0e51892e25d64/option/1@8630a149c8cf577528dcd4d60d9da1c60152b224e5760611d447d6bb54f83c86": {
       "source": "Hazzard 8e",
@@ -377492,18 +377444,6 @@
       "firstSix": "C 10.21a For people with diabetes",
       "sha256": "051fa92b75f923258566a00d5a761ec83a60617607d594bb9ce9d22fe4933f28"
     },
-    "study/78s/row/5ac81c34eaecdb2e3b64@3fb3ea68f07b7f696f6a85c3c9319799712805dd959346f73614c6a4455213d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "Carotid endarterectomy CEA is generally preferred",
-      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf"
-    },
-    "study/78s/row/5ac81c34eaecdb2e3b64@c67a39ea6a44545bb37419d59f61fd06a50ceae68d87ffac99cfe54a3433a557": {
-      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
-      "locator": "PDF p. 45",
-      "firstSix": "Class Level References ToE IIa C",
-      "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f"
-    },
     "study/78s/row/9a599b0fc323b7487c6e@be7e3519fd8f0e010fca8947cc4a1e11928c6d5c391466c8e399d08362390c9d": {
       "source": "guidelines/PubMed-41269206-Brott-2026-NEJM-CREST2-asymptomatic-carotid-abstract.txt",
       "locator": "section: CONCLUSIONS",
@@ -377660,12 +377600,6 @@
       "firstSix": "Thus in high-risk patients amputation may",
       "sha256": "8b759b10f590d89d58053fc3e483780a47e74ab04e560cff6a23ec1b81edc765"
     },
-    "study/78s/sentence/11d5123e77d277a1041e@11d5123e77d277a1041e3ed6737ed9342f88c4f9ccc595300d028c7c4ed8c7ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "New data emphasize the additional need",
-      "sha256": "ceb9f68c63b7c0caf17ab0fa340f5dae3921a3b23233f7b0b2f3a4ad6b2f2990"
-    },
     "study/78s/sentence/18c4b4e5ed43699b9e1a@18c4b4e5ed43699b9e1a68898ae0b27e0bd21276c7682445c9018df6f84edfbf": {
       "source": "Hazzard 8e",
       "locator": "p. 1215",
@@ -377702,12 +377636,6 @@
       "firstSix": "Cilostazol has the most data supporting",
       "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96"
     },
-    "study/78s/sentence/23aba2a18405782959ff@23aba2a18405782959ff7865d62033a32e627a8e26d99245e9d8b460084a8489": {
-      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
-      "locator": "PDF p. 45",
-      "firstSix": "Class Level References ToE IIa C",
-      "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f"
-    },
     "study/78s/sentence/254064a3f1e7f458f664@254064a3f1e7f458f6643b9287d3a0fc0b5ba7edea437649c9c2049fb2951d05": {
       "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
       "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
@@ -377726,12 +377654,6 @@
       "firstSix": "Physical examination findings such as swelling",
       "sha256": "b773b903a37106435e1eaa14159cd52061cc6cfb0565c770db95a013db466db0"
     },
-    "study/78s/sentence/2ba40e2aa51491633223@2ba40e2aa5149163322302455042898541105224f790896303e61fd70aff8175": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
-      "firstSix": "In patients with PAD without another",
-      "sha256": "bb4261be3026c66c8e62e4e0f93a37869dde54f3dd9eb2568ca5cf20ab156710"
-    },
     "study/78s/sentence/2fe563524a42e822ca9d@2fe563524a42e822ca9db561b969c576e585fb966d67889d299e3d9a1a7d9ecd": {
       "source": "guidelines/Maccabi-eligibility-2132-abdominal-aortic-ultrasound-screening-men-65-74-Hebrew.html",
       "locator": "section: מי זכאי?",
@@ -377749,12 +377671,6 @@
       "locator": "p. 1212",
       "firstSix": "Contemporary quality databases have demonstrated that",
       "sha256": "e48845b809ceb49d8d32a7fcb0a18f2e740d617494a9a220c77a2b6475a338ce"
-    },
-    "study/78s/sentence/3aa13423a4259570fbc3@3aa13423a4259570fbc3dec6ed09838fa7fb434139e32c1f6038cae1d64cdf07": {
-      "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
-      "locator": "section: ANEURYSMS",
-      "firstSix": "In men with an AAA of",
-      "sha256": "9c7f43f47485c7ad08529f4805d8980c41aae4bc7c9412858f429e502c3ebc66"
     },
     "study/78s/sentence/41d0f0810935e0855049@41d0f0810935e0855049d7c81f4f57d90a1c3f36e2d2407e0ab25f99845791d4": {
       "source": "Hazzard 8e",
@@ -377816,29 +377732,11 @@
       "firstSix": "Patients should be reassured that walking",
       "sha256": "4253e1fc71db72e80f31d44a0e057aa21e28edf87589b006deb135cc3f7f2fc6"
     },
-    "study/78s/sentence/7b6e0834cba8c3276955@7b6e0834cba8c3276955e68a35950a0b68ba444f8f1c5cc85cf6af7213400c69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Therapeutic Goals and Monitoring In accordance",
-      "sha256": "4c84be5e469b70a526883d84c5fc6c7517f15b11f5a0602b0839f13ad2e032e9"
-    },
     "study/78s/sentence/7d38852ff8f45136dfef@7d38852ff8f45136dfef238bf22893626445962b470b24cd5de416c7f4ea0c21": {
       "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
       "locator": "section: DIAGNOSTIC TESTING FOR PAD",
       "firstSix": "In patients with functionally limiting claudication",
       "sha256": "d68887c24736dfb0dca97a511c916e50313f00ebc59c1f7c8e4a448ebd6bd5e5"
-    },
-    "study/78s/sentence/7eb87ab7493fe81ca7c3@7eb87ab7493fe81ca7c369d2b17597649178ea1494633842a142a5431d2564da": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
-      "firstSix": "In patients with symptomatic PAD low-dose",
-      "sha256": "65eedf80d7341a6e1c7d0b3f997b6840d721ed83826406c6836a77322d474925"
-    },
-    "study/78s/sentence/7fff22c548162b3cc33c@7fff22c548162b3cc33cf05e2fcfa6258d209441586062d0ee6d5d0cc14b7cc7": {
-      "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
-      "locator": "section: ANEURYSMS",
-      "firstSix": "In patients with AAA treated with",
-      "sha256": "524ebdb895ff9ab4ff5bd1011049a394ab2d96c504f2ae86cbb92029ad6c7324"
     },
     "study/78s/sentence/8906e9af154923c86d99@8906e9af154923c86d993073b175db1793a5ed380e97a0ab8f631321c46abda3": {
       "source": "Hazzard 8e",
@@ -377863,12 +377761,6 @@
       "locator": "section: היצרות בעורקי התרדמה (קרוטיד)",
       "firstSix": "במטופלים בהם לא ניתן מסיבה כלשהי",
       "sha256": "78a33e9a7f322d7faad91cdcfd6e36b38a22da5720003194f7886b7becc48924"
-    },
-    "study/78s/sentence/90c0d9c1d08891223315@90c0d9c1d088912233155b06672bab1500d070edde1d3e216f31afbf0f84ae63": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1215",
-      "firstSix": "Surveillance imaging at 3-year intervals for",
-      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54"
     },
     "study/78s/sentence/914436a746d683ca256a@914436a746d683ca256a5185e04214af26c3094a4999b87a42ee9a929c2ee604": {
       "source": "subspecialty/2022_paper.pdf",
@@ -377918,12 +377810,6 @@
       "firstSix": "A patient with a life expectancy",
       "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
     },
-    "study/78s/sentence/aa15041eb27ea5b24332@aa15041eb27ea5b2433261dbe9767006dd8265233c19a9383d2f38fa7654fa6a": {
-      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
-      "locator": "PDF p. 45",
-      "firstSix": "Class Level References ToE I A",
-      "sha256": "90abd6d93d2d27da7b8f0767550d80b403b39311931299892da946f7fba31626"
-    },
     "study/78s/sentence/ac6c064060d9c7781a65@ac6c064060d9c7781a6539bfa3d664de5b3700fec6ebec19c1b5da03991b67cb": {
       "source": "Hazzard 8e",
       "locator": "p. 1217",
@@ -377960,12 +377846,6 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/78s/sentence/b502cb84f5314c02b727@b502cb84f5314c02b7272914ea70e94eba8ab86ecbd2798726fe9e04eb1524d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1215",
-      "firstSix": "Surveillance imaging at 3-year intervals for",
-      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54"
-    },
     "study/78s/sentence/b940c9a811848c9f73ae@b940c9a811848c9f73aebeb3f7c6c6e6856d3fbcfbd9ef69b2e23a51df616d4e": {
       "source": "Hazzard 8e",
       "locator": "p. 1213",
@@ -377996,23 +377876,11 @@
       "firstSix": "הפסקת עישון ותרגילי הליכה מעבר לסף",
       "sha256": "83e576f63285e707af43a2909e48ee3de7d87cdb55e8394af9b816f3878fdf1c"
     },
-    "study/78s/sentence/c94b259b56fe292facd1@c94b259b56fe292facd1051c48cfe69ef5be5f4a92d7c86b768f92cdcbc7093c": {
-      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
-      "locator": "PDF p. 45",
-      "firstSix": "Class Level References ToE IIb A",
-      "sha256": "68e9af34bf73283839ed8ff14e03074ac21ff5666d703fb04d8cd903d67ae230"
-    },
     "study/78s/sentence/cebf570620f448ca8844@cebf570620f448ca8844386c5fc9769e5fbd8583bbd0b06079242f1b9f947402": {
       "source": "Hazzard 8e",
       "locator": "p. 1212",
       "firstSix": "Short focal stenoses respond very well",
       "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
-    },
-    "study/78s/sentence/d1b6777de756e338cb17@d1b6777de756e338cb1793ae011f2019029a50da0a444f4e7e194e0129878534": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
-      "firstSix": "A TBI of 0.70 is considered",
-      "sha256": "620b375030e2429710c3d5f6a1de3f47e127ccc950270c9a3ebd078858d9048d"
     },
     "study/78s/sentence/d636e3b85e6207d00d01@d636e3b85e6207d00d01a97d2f5914e172f76fb34236ae9ea88643887d714013": {
       "source": "subspecialty/2021_paper.pdf",
@@ -378055,12 +377923,6 @@
       "locator": "section: מחלות כלי דם פריפריים בגפיים",
       "firstSix": "ולאחר כמה מטרים חייב המטופל לעצור",
       "sha256": "e2339a3eecd5109eb3f3707eead44c6dd714858ccd28883ae0701b50cbf074b3"
-    },
-    "study/78s/sentence/f1bf56f0c3d42fef6303@f1bf56f0c3d42fef6303b90b656f5de5fb5b84e56105e306099bd74a5b3c040b": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
-      "firstSix": "The resting ABI should be reported",
-      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
     },
     "study/78s/sentence/f679dc2ef6d77969f6f5@f679dc2ef6d77969f6f51b8bc6965f78f6024e9d233c72ac2ff14e2820228932": {
       "source": "Hazzard 8e",
@@ -589894,6 +589756,2300 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "study/78s/row/81fa4e76418a665b8dd4@81fa4e76418a665b8dd4f12aa907350c80d105ff2945adf9fa1039971dd01c73": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
+    },
+    "study/78s/row/496e8cd445f54d48e1ac@578a52e28aaf228c56df44a63640cdb11a42cc86119396fa9c34bfd68c133ab3": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+          "firstSix": "Patients with suspected chronic symptomatic PAD",
+          "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
+        }
+      ]
+    },
+    "study/78s/row/5a08cebe633e262e05ed@4e5ee32d73f76434d83f9e9aa1aa664c397a02117680365ec8323dbdf9863259": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+          "firstSix": "Patients with suspected chronic symptomatic PAD",
+          "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
+        }
+      ]
+    },
+    "study/78s/row/4d7ebc6de35cd5534267@4d7ebc6de35cd5534267379934591d3973ffdd645b02363db1550f9fed61b2cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Surveillance imaging at 3-year intervals for",
+      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54"
+    },
+    "study/78s/row/6229e17a4030cd0dd12c@f24dac32c61467d3eeb6809894f8e0b5cb3828355b4eb6bfe42fed8ef8c01681": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Surveillance imaging at 3-year intervals for",
+      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54",
+      "also": [
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "In men with an AAA of",
+          "sha256": "9c7f43f47485c7ad08529f4805d8980c41aae4bc7c9412858f429e502c3ebc66"
+        }
+      ]
+    },
+    "study/78s/row/166aa1ef3a33f1bca0ea@804c09b072ec23320ddb070ec8d83f207fab14ad08e229b838eb2cae0c119be9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Surveillance imaging at 3-year intervals for",
+      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "It is generally accepted that AAAs",
+          "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642"
+        }
+      ]
+    },
+    "study/78s/row/30716e68602547474aee@30716e68602547474aee104f94b7689540c3f07261da8cb52b15db047c083544": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "It is generally accepted that AAAs",
+      "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642",
+      "also": [
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "In patients with unruptured AAA repair",
+          "sha256": "ae5b1e938c3622a81850d255ae08c99b630679f246aba058add2916a34f1aaef"
+        }
+      ]
+    },
+    "study/78s/row/2a92ff5af7711c00419d@2a92ff5af7711c00419de66b0d6433213a0344dcecf73355a779f4373a5e670a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "In symptomatic patients with 50 to",
+      "sha256": "5bd574a3d84bf5170f3881970de472e7e4e5013b6b4115366c34006cd1ede002",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Intervention is recommended in symptomatic patients",
+          "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d"
+        }
+      ]
+    },
+    "study/78s/row/ff47b8f9b0670c93125f@cc0f6795b45fcdc031d82575358523da8c45c1fa41d363fd71cd7e0c1b592032": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "A patient with a life expectancy",
+          "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE IIb A",
+          "sha256": "68e9af34bf73283839ed8ff14e03074ac21ff5666d703fb04d8cd903d67ae230"
+        }
+      ]
+    },
+    "study/78s/sentence/33902b9fc640047c5028@33902b9fc640047c50285d245aeaa2367219e23ee9ca2847d8beefa83392fb5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Alternative modalities include both computed tomography",
+      "sha256": "b3061237bba54afb9245dbcdbb8ef6346adb81310e649ecf19c22f1bd547a34f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "However the US is unable to",
+          "sha256": "25f76e8bc287e886a998995999c596a0f4dc772532d66e82243ab5412e2bef1f"
+        }
+      ]
+    },
+    "study/78s/sentence/32ef15e781c69ab419a6@32ef15e781c69ab419a6abd53bc65d9f38084c413903ec51acfa75261361e90a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Although it would seem β-blockade would",
+      "sha256": "0959ea5afa9dec789b85d4ffdeb93dc83d3a2a34684704736db9c53e5d8a9cb9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "A recent trial to determine the",
+          "sha256": "4ee05c36cf799101b99a7687728d9920e35ce87bb04e722e93f73fc95150afbd"
+        }
+      ]
+    },
+    "study/78s/sentence/03b94a465bd3bb9059d0@03b94a465bd3bb9059d05257e280ca85019eeb1c298f260291ea4133f24f8abc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Aortoiliac revascularization utilizing aortobifemoral bypass has",
+      "sha256": "4aad442c0a23eed4b7901e4fb6b9764f6865b1e78bc55ecc0e8250261f5db8d4"
+    },
+    "study/78s/sentence/a36a89413c96b79e4d23@a36a89413c96b79e4d23f3bd624b9862d7e0b7e60ae31025df5e492511fb9af3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "DUS is an accurate reliable noninvasive",
+      "sha256": "58d76280da9d9c10fb1bcf78c0c6701b7db7fc1b93e18f348d32eb4f896a7339",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Even though DSA is considered the",
+          "sha256": "9e1ea44d76daa2a657ca748e54e03b384033b77c7b3cea525691605dc570b79f"
+        }
+      ]
+    },
+    "study/78s/sentence/ef5d23612dfe0d7d9400@ef5d23612dfe0d7d9400a2f827b51f3d3fc5c60ee46bb002c4de856b38139771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "It has been shown that among",
+      "sha256": "cdc9b97a59f65b255ddbf065e82233bb0682cbe7f681f5e7ede54683bfd8df0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/sentence/7d4d8a1969b9ddf99529@7d4d8a1969b9ddf995296b5989a5e5260cded9ae9b1f37fb6167e6962a42234e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Thus patients presenting to providers worried",
+      "sha256": "8d07b8fbd5c1e55e503053caa5faa6ce042c1ce443b42b47442f712e6454840a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Management Lifestyle modification The most important",
+          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Pharmacologic Medical management should consist of",
+          "sha256": "f8b06ca3b944493475928c89cd40944f7f3504b7761fbc9b108c143be52da53a"
+        }
+      ]
+    },
+    "study/78s/sentence/55c17a7552d8ee6fd1a4@55c17a7552d8ee6fd1a49f294a9ac6e1274b791dd3343aad33afc7d61d912b77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Interventional PAD treatment using a percutaneous",
+      "sha256": "7b277a2b03165a94a40474e3cd6a199ba240945d40efc78e63fa34715024a356",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/sentence/95628f23127192957f9a@95628f23127192957f9a499fdfe09e9dac66c3fdf13b6ea5a5294084b37aec4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Interventional PAD treatment using a percutaneous",
+      "sha256": "7b277a2b03165a94a40474e3cd6a199ba240945d40efc78e63fa34715024a356",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/sentence/b5c8634fcdf31c772308@b5c8634fcdf31c772308b76164dee0a20b70dd4d87f4b499d47b420a5f8f7b27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Standard medical therapy for atherosclerotic occlusive",
+      "sha256": "8ecd6ce52fe0c72303a8661f05562b7dae9d63999ad65fc1c65b4dbbacaa33aa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "Although it would seem β-blockade would",
+          "sha256": "0959ea5afa9dec789b85d4ffdeb93dc83d3a2a34684704736db9c53e5d8a9cb9"
+        }
+      ]
+    },
+    "question/mcq-0248cf414c0e282383f0c986/option/1@64013cdfd32909811d7b95fd332fb6afefefde7f8b53c4e436bae8bf23ff9d9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
+    },
+    "study/78s/sentence/531d8464812d1a4c3fdd@531d8464812d1a4c3fdd63ab8ed242c95b62b70a60aadef1aeff513996683626": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Outcomes for percutaneous intervention are improving",
+      "sha256": "c44758eb7dbff037532d03c6ca9cadbfcb691f3c048b4e7cfdb75d3c39aaaa3f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Although generally believed to be less",
+          "sha256": "11e547fc73130f6959831999cd502b9406e8dbb83c41e9aafa8115c620148eac"
+        }
+      ]
+    },
+    "study/78s/sentence/5d60f9a1eb34b7d96ce1@5d60f9a1eb34b7d96ce16ff1f4cc141d660fd0d3634c1476c2afd878f0a3f7ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Management Pharmacologic Initial management of both",
+      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "In symptomatic patients with 50 to",
+          "sha256": "5bd574a3d84bf5170f3881970de472e7e4e5013b6b4115366c34006cd1ede002"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "The need to ensure long-term survival",
+          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+        }
+      ]
+    },
+    "study/78s/sentence/887a9934cd78ec8310ed@887a9934cd78ec8310ed650ccea252e7cf07de5613c7d559fbb9272dfe6ea23b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Pharmacologic Medical management should consist of",
+      "sha256": "f8b06ca3b944493475928c89cd40944f7f3504b7761fbc9b108c143be52da53a"
+    },
+    "study/78s/sentence/e2ac48000344ec4ffa9f@e2ac48000344ec4ffa9f70b01b34e826ad860f377065240f11e0a9429310f7ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Arterial lesions are primarily located on",
+      "sha256": "47319cf4d880cee47617dd19b764aa42c3db0499c51403893f117e5eb925750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "A history focusing on the time",
+          "sha256": "8713fed5439423f29e69d0c20b7b8d1e0f6275988036fc8de397acfa185de801"
+        }
+      ]
+    },
+    "study/78s/row/c21dce4e64363659fcf2@fff02ca9248ac104d96219b646de7ffcb4dbf9fff73a36bb4604a39fa1358e60": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+          "firstSix": "A TBI of 0.70 is considered",
+          "sha256": "620b375030e2429710c3d5f6a1de3f47e127ccc950270c9a3ebd078858d9048d"
+        }
+      ]
+    },
+    "study/78s/sentence/08f386983dba4bcf1cec@08f386983dba4bcf1cec3110af8244f340faef51acb0faf026f96b9eb7049f27": {
+      "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+      "locator": "section: ANEURYSMS",
+      "firstSix": "In patients with AAA treated with",
+      "sha256": "524ebdb895ff9ab4ff5bd1011049a394ab2d96c504f2ae86cbb92029ad6c7324"
+    },
+    "study/78s/sentence/1d2b11dde7130fea8c92@1d2b11dde7130fea8c92bcc4a8ed3e9ceee5c6b13c2451cff0fb2ab45b287b51": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Class Level References ToE IIa C",
+      "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE I A",
+          "sha256": "90abd6d93d2d27da7b8f0767550d80b403b39311931299892da946f7fba31626"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 49",
+          "firstSix": "The two year risk of stroke",
+          "sha256": "070045fa89df0acd7f53bd114c836a4ae7554dccc7552b54f03bf01601c6dd60"
+        }
+      ]
+    },
+    "study/78s/sentence/a3e5c70c87ae250ecb88@a3e5c70c87ae250ecb88a0503f1b7277f4a8e0870e8c929d401da28e335f18dc": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Age and 30 day rates of",
+      "sha256": "a93ea6bdb2d09505ef9d43223bbd0b3d9df3345e774d840b2733690bd8645425"
+    },
+    "study/78s/sentence/0dc97e70cda642a43dfa@0dc97e70cda642a43dfa2dd7c7105dffde97c070ae6c0ee7249182c6c8408bc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "typically reserved for situations when an",
+      "sha256": "6bdab69cea1da70486c28acfb353cc10ff46fc359d8990ed87e210c351cedc48"
+    },
+    "study/78s/sentence/2bc4937db0e223d9677a@2bc4937db0e223d9677a8bb3de69859629f934430b1b62982a36cf29a81c2081": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
+      "firstSix": "In patients with PAD without another",
+      "sha256": "bb4261be3026c66c8e62e4e0f93a37869dde54f3dd9eb2568ca5cf20ab156710"
+    },
+    "study/78s/sentence/15916877777f077b58fc@15916877777f077b58fc1db6b63dd2ce91179fd6de0f70190ee07a175f42b03d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Arterial lesions are primarily located on",
+      "sha256": "47319cf4d880cee47617dd19b764aa42c3db0499c51403893f117e5eb925750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "A history focusing on the time",
+          "sha256": "8713fed5439423f29e69d0c20b7b8d1e0f6275988036fc8de397acfa185de801"
+        }
+      ]
+    },
+    "study/78s/sentence/eb268fa6e672accb2f6a@eb268fa6e672accb2f6ad65e40a2c7631e10a34efd2f25c32f3d1978cb062889": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is a paucity of RCT",
+          "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+        },
+        {
+          "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+          "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243"
+        }
+      ]
+    },
+    "study/78s/sentence/038fcd02b3445c21eefd@038fcd02b3445c21eefd673d2d2dd25e274670c787f5f634591b55f9cb3342f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Management Pharmacologic Initial management of both",
+      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "In symptomatic patients with 50 to",
+          "sha256": "5bd574a3d84bf5170f3881970de472e7e4e5013b6b4115366c34006cd1ede002"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "The need to ensure long-term survival",
+          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+        }
+      ]
+    },
+    "study/78s/sentence/cedcc4f6d2c6c9683331@cedcc4f6d2c6c9683331fa4590407ac4fbc0a32f968b4ddf17f511dac33a2f5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1217",
+      "firstSix": "Reflux time of greater than or",
+      "sha256": "4e9bea4d1dd53a559c575380cfc64e35da196388b7a98ed302ae6185adc18d97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1217",
+          "firstSix": "Importantly it has recently been shown",
+          "sha256": "8a8ac69baa630e2bebc4c9bcb22e4c432d8a66ae1e1553742df08cb6716a989f"
+        },
+        {
+          "source": "guidelines/PubMed-29688123-Gohel-2018-NEJM-EVRA-venous-ulcer-ablation-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "The median time to ulcer healing",
+          "sha256": "7a21b3ed63ba02eaef3d4f49060489edbf108780fd1bc83a33af9d02369bb272"
+        }
+      ]
+    },
+    "study/78s/row/fea8b3ca99f93e176321@fea8b3ca99f93e176321e14a6f13beeb76ace53c4ba9884bd415728d1ee57a80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Less commonly rapid rate of expansion",
+      "sha256": "ca23582dda7da21d88486e005af5ba6565d46c009c84be7973388bd76bedd054"
+    },
+    "study/78s/row/95980ca0e3dab092a08c@95980ca0e3dab092a08ce427c4c9d1369434e10a26229830ec343b21916bb799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1209",
+      "firstSix": "The most common presentation is that",
+      "sha256": "9007d401a93a49420df2faebfb6585ac0a50fbb0d264caa963e9aabfe8dfe5ec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1209",
+          "firstSix": "The cramping or aching is primarily",
+          "sha256": "0d135312be6b59722b0cfee5adeaabc3f4ec0b09e75f33053d04dea79eb8a0ef"
+        }
+      ]
+    },
+    "study/78s/sentence/3279af88dab4ce7c0506@3279af88dab4ce7c05066ef5a5ac8ddbe613e5738dacf17fd208968418f0689a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1209",
+      "firstSix": "The most common presentation is that",
+      "sha256": "9007d401a93a49420df2faebfb6585ac0a50fbb0d264caa963e9aabfe8dfe5ec"
+    },
+    "study/78s/sentence/ec8fc2f4e1424b57fb15@ec8fc2f4e1424b57fb1547d92735c6209e6fe0b572873695c5d89486ca4f3bcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1216",
+      "firstSix": "The history should also take into",
+      "sha256": "268146719fd0cfb7394e40fbd996d62fca6cdacae9a63acb69e4e250038808e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "In addition to neurologic complaints such",
+          "sha256": "07996c998ed1ac43306aaa48cce49d4f94a07e9d7419208c7c14793aa2488a87"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1217",
+          "firstSix": "Particular attention should be paid to",
+          "sha256": "464d7fb70a4decf8cdc6fe9a31126e31cbc85f61984a3dd3ac2b1c59c8b36038"
+        }
+      ]
+    },
+    "study/78s/row/d96fae4f6358aca70cce@5322988e2f4b076a95909266f0adbb43baf18037f056f7282b26928bda19abe9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Contemporary quality databases have demonstrated that",
+      "sha256": "e48845b809ceb49d8d32a7fcb0a18f2e740d617494a9a220c77a2b6475a338ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Although generally believed to be less",
+          "sha256": "11e547fc73130f6959831999cd502b9406e8dbb83c41e9aafa8115c620148eac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Thus in high-risk patients amputation may",
+          "sha256": "8b759b10f590d89d58053fc3e483780a47e74ab04e560cff6a23ec1b81edc765"
+        }
+      ]
+    },
+    "study/78s/sentence/aa4d64764c5685f52e77@aa4d64764c5685f52e77f05f68bddd4813b0eafaaa12342f2c4ad39e9e39c26f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Management Lifestyle modification The most important",
+      "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "These agents have been variably shown",
+          "sha256": "34f88bc63a55f368bf801240a46a76b8afa6e8f130189c95853e907351de1612"
+        }
+      ]
+    },
+    "question/mcq-0248cf414c0e282383f0c986/option/1@49fbc5a09d26a618ff5c7213ce748a7193b282bcc7d24ec2ed8de6fed8091f6d": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Age and 30 day rates of",
+      "sha256": "a93ea6bdb2d09505ef9d43223bbd0b3d9df3345e774d840b2733690bd8645425"
+    },
+    "study/78s/sentence/ff8f9c4e5d22c5e23807@ff8f9c4e5d22c5e2380788c58f6f10b1510bf124a57fd48fa2353510f95f44fd": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "52 The cut-off point for contraindication",
+      "sha256": "3473ba10787673762c778ad4ba147f17b732cbb6419b44c4b2238ed5045ed27d"
+    },
+    "study/78s/row/a304f98d565ce79080f5@a304f98d565ce79080f5dd09a481efa65a096dffede4c7497629f21b2a1f3811": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Generally medical management is advised for",
+      "sha256": "d707a3d255121c3c6f220935751a2e81f18562a61721ad995901e5ae1fb37aa9"
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/option/3@0169de4b4d6c673718174f58c006e8deb3a6dfb51891820dee52bd98b4e6695d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
+    },
+    "study/78s/row/eaa13f8b02ea8445ae57@3fb3ea68f07b7f696f6a85c3c9319799712805dd959346f73614c6a4455213d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Carotid endarterectomy CEA is generally preferred",
+      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE IIa C",
+          "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f"
+        }
+      ]
+    },
+    "study/78s/sentence/0fc63b26166077e93ffc@0fc63b26166077e93ffc90898d6530fde36df3b19a46a121bf0fcaf708e8b708": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Cilostazol has the most data supporting",
+      "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2174",
+          "firstSix": "Cilostazol a phosphodiesterase-3 inhibitor with vasodilator",
+          "sha256": "a4aa624dbf2094fa471c0af43a149c31ed21053d7bc40e0b9f4f576f20373d6e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Management Lifestyle modification The most important",
+          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
+        }
+      ]
+    },
+    "study/78s/sentence/5d0476bb8224c669a376@5d0476bb8224c669a376cf6d745d75edddbb693fcf8b1007f8171b5908452065": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Screening is not recommended for patients",
+      "sha256": "7251320e68d8dba1ff9b6043ce4f6b92c34247d25487e3163d33de77e9fcb0f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "It is generally agreed upon that",
+          "sha256": "387b8411448ffc333b1a4d7d944a57988e83de37d4bef83343c5db53614fd6ff"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "In contrast a patient with clear",
+          "sha256": "8a7724c44ddbe0bfafac0e16b895013d17f481ba5117b9f2f7b3414e0471bb25"
+        }
+      ]
+    },
+    "study/78s/sentence/3ab7bc64c6d5e388a653@3ab7bc64c6d5e388a653485648115cac818ea43186eb94e442988a03563dedb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Screening is not recommended for patients",
+      "sha256": "7251320e68d8dba1ff9b6043ce4f6b92c34247d25487e3163d33de77e9fcb0f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "It is generally agreed upon that",
+          "sha256": "387b8411448ffc333b1a4d7d944a57988e83de37d4bef83343c5db53614fd6ff"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "In contrast a patient with clear",
+          "sha256": "8a7724c44ddbe0bfafac0e16b895013d17f481ba5117b9f2f7b3414e0471bb25"
+        }
+      ]
+    },
+    "study/78s/sentence/0246d3d6e70194d9855e@0246d3d6e70194d9855e469735f31bb4f48422ef80828c30b93cbd64cf7a9b43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Management Pharmacologic Initial management of both",
+      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "In symptomatic patients with 50 to",
+          "sha256": "5bd574a3d84bf5170f3881970de472e7e4e5013b6b4115366c34006cd1ede002"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "The need to ensure long-term survival",
+          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+        }
+      ]
+    },
+    "study/78s/row/d96fae4f6358aca70cce@79f1af69a6a68a775855c1d907dd4b582124f1cac13d84361b082d294a40dc2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Contemporary quality databases have demonstrated that",
+      "sha256": "e48845b809ceb49d8d32a7fcb0a18f2e740d617494a9a220c77a2b6475a338ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Although generally believed to be less",
+          "sha256": "11e547fc73130f6959831999cd502b9406e8dbb83c41e9aafa8115c620148eac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Thus in high-risk patients amputation may",
+          "sha256": "8b759b10f590d89d58053fc3e483780a47e74ab04e560cff6a23ec1b81edc765"
+        }
+      ]
+    },
+    "study/78s/row/0a92f4172425b60e30e1@79a88dcc75b876eef9a680fb033aaab16017aa4e5c2cb4d5282277cafa141ca9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Carotid endarterectomy CEA is generally preferred",
+      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "As noted above risk of myocardial",
+          "sha256": "e8a5aa07d0ff67a31f9ce792d75b7f433da38829c1d6e94c5c42fd79597b943e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "However complete recovery is typical and",
+          "sha256": "17d480f2cc8339a8078d0ed9a14d4e63c1c9ea3a3d8710a52d369a409cb9e62f"
+        }
+      ]
+    },
+    "study/78s/sentence/b7a36d618967e4f8e116@b7a36d618967e4f8e11661b3cabf5d587c0062f5f390164f1292077505687c61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Management Pharmacologic Initial management of both",
+      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "In symptomatic patients with 50 to",
+          "sha256": "5bd574a3d84bf5170f3881970de472e7e4e5013b6b4115366c34006cd1ede002"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "The need to ensure long-term survival",
+          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+        }
+      ]
+    },
+    "question/mcq-d606d4971ee0e51892e25d64/current-practice@9cdb14b73b5fb7253178f2826cc70c4994b4a106c6dedddb7490e77608142d8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 49",
+          "firstSix": "The two year risk of stroke",
+          "sha256": "070045fa89df0acd7f53bd114c836a4ae7554dccc7552b54f03bf01601c6dd60"
+        }
+      ]
+    },
+    "study/78s/sentence/0bea2bd9829eb9528270@0bea2bd9829eb95282701d4802102407ef580ad9dcf5becd8bfe357df1f00d01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "A patient with a life expectancy",
+      "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
+    },
+    "study/78s/sentence/a2622f7be746549fd743@a2622f7be746549fd7434b890ae9012684b469518f7a440f34971eeeca74eb39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Management Lifestyle modification The most important",
+      "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "These agents have been variably shown",
+          "sha256": "34f88bc63a55f368bf801240a46a76b8afa6e8f130189c95853e907351de1612"
+        }
+      ]
+    },
+    "study/78s/sentence/c9398afe0b0cac958db8@c9398afe0b0cac958db816458cc2bfd071d4be0a52794340921be7feb82b7061": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "It has been shown that among",
+      "sha256": "cdc9b97a59f65b255ddbf065e82233bb0682cbe7f681f5e7ede54683bfd8df0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/sentence/4d190044bd8fbb1a739a@4d190044bd8fbb1a739a30c92080a8193b677d58ec5c93b35b40dc1a60d4829d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1216",
+      "firstSix": "A common finding in older adults",
+      "sha256": "487820effeaf1e3e5ef9a5f43c56ef1fe8a7c6c8aa5df909226636c03e44128a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1217",
+          "firstSix": "Evaluation The gold standard for initial",
+          "sha256": "7a3fc7a055727a366c1f3ce0511421db725b945c5c05cc244de0185f6067d749"
+        }
+      ]
+    },
+    "study/78s/sentence/4999d725d45fec315a0a@4999d725d45fec315a0a8dc86d7efa3238aadda4818ba5fc5924ce4b6eef8a14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is a paucity of RCT",
+          "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+        },
+        {
+          "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+          "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243"
+        }
+      ]
+    },
+    "study/78s/sentence/7400cd046d1fd7bc5c07@7400cd046d1fd7bc5c0746f331f082b3cffe9403f8ed92c942f98b7d4f8cad74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "in less than half of patients",
+      "sha256": "2309aec6a7996a2f97b2fac877e74371eea11b03532df83c9dc8dd8cc9ad5ede",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Often all three conditions arterial spinal",
+          "sha256": "ee7bc014d3844394aca2f6b7043ef8b1d0c116ae67fc432da11b49839c57d017"
+        }
+      ]
+    },
+    "study/78s/sentence/0bdfc16ea5a8ff83e2b7@0bdfc16ea5a8ff83e2b7502799bcb012feeff789353c8afbf02d91a110f688b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Neurologic symptoms including unilateral weakness parasthesias",
+      "sha256": "1cf707357414bad0ebf93474f2a6e296d197ed87e6f3442004c3d7c1e0c55d5a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "By definition patients who experience any",
+          "sha256": "8ddb40bb44dcd4e2bd09a3495dbc8257e6c0b062db2c0e48c1c731c8d8938ff3"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Class Level References ToE I A",
+          "sha256": "6f6d5b57ba0040ac10930c00b730f227f7c0d1254c6873633507b1981c8fcdaa"
+        }
+      ]
+    },
+    "study/78s/sentence/1249ba12892971cca0a1@1249ba12892971cca0a15247c0bff60a01bd8bdfc0ae525afcddd27ffc0bb190": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "52 The cut-off point for contraindication",
+      "sha256": "3473ba10787673762c778ad4ba147f17b732cbb6419b44c4b2238ed5045ed27d"
+    },
+    "question/mcq-c097a4ee0e4ce1d2692e5bb9/option/0@e0e73524d9de52eec251afe5c1d102c4485cb7f32a26ef79cb2bfa7c33ce3cd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Accepted 30-day stroke and death risk",
+      "sha256": "c911aa7eb44179090c72b06dd198c0e7928d059f18d6587bd28753a3dfe1a164"
+    },
+    "study/78s/sentence/3590659088cd90ef6754@3590659088cd90ef6754e8eb0d541cc3f0283ce796b0119b51aa6ba57e779b32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Management Lifestyle modification The most important",
+      "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "These agents have been variably shown",
+          "sha256": "34f88bc63a55f368bf801240a46a76b8afa6e8f130189c95853e907351de1612"
+        }
+      ]
+    },
+    "study/78s/sentence/5689ea5b43679c06744a@5689ea5b43679c06744a9b0cd8898f98cc61a3154a7c5e2e2e9a22b7e4548fc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Cilostazol has the most data supporting",
+      "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2174",
+          "firstSix": "Cilostazol a phosphodiesterase-3 inhibitor with vasodilator",
+          "sha256": "a4aa624dbf2094fa471c0af43a149c31ed21053d7bc40e0b9f4f576f20373d6e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Management Lifestyle modification The most important",
+          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
+        }
+      ]
+    },
+    "study/78s/sentence/0e28b351c831f80fdfaf@0e28b351c831f80fdfaf0807e14ebe7ec2d5e27dd0cdab31023e5496b385f40b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Management Lifestyle modification The most important",
+      "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "These agents have been variably shown",
+          "sha256": "34f88bc63a55f368bf801240a46a76b8afa6e8f130189c95853e907351de1612"
+        }
+      ]
+    },
+    "study/78s/sentence/a14222c5458741c33bb2@a14222c5458741c33bb223f4946d6c668677f338288075f9ebaecb773b3ea88f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Although it would seem β-blockade would",
+      "sha256": "0959ea5afa9dec789b85d4ffdeb93dc83d3a2a34684704736db9c53e5d8a9cb9",
+      "also": [
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "Uncontrolled hypertension is a known risk",
+          "sha256": "d751b0de75201e686173bf60aa31b72d1336ac6efc74a4a488252efb24187337"
+        }
+      ]
+    },
+    "study/78s/sentence/750352881c376d009ab0@750352881c376d009ab005cdac68b705b395ee15533e363ad39b09fb48b7afaf": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
+      "firstSix": "In patients with PAD without another",
+      "sha256": "bb4261be3026c66c8e62e4e0f93a37869dde54f3dd9eb2568ca5cf20ab156710"
+    },
+    "question/mcq-d606d4971ee0e51892e25d64/option/0@5c8402a72f250ab4665e8ccb3fce98bcd35f18e1c5eddaf6e449135b443248d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
+    },
+    "study/78s/sentence/dabce0ef14bfa569bcf0@dabce0ef14bfa569bcf0b0b18e4f095d45c16f246854a2b5c4b7f7b2f762b9b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Exercise therapy is classically performed by",
+      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "On average walking distance can be",
+          "sha256": "771cf9d0ff969a6ef6fb38ecf6a87c6d882db8dc2a10f2322a8054d792b0a8fc"
+        }
+      ]
+    },
+    "study/78s/sentence/c5fb45b1982e20b41900@c5fb45b1982e20b4190066a80ae95a6f3a7cc76717dcbdd4b201b876de1f862b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Surveillance imaging at 3-year intervals for",
+      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54"
+    },
+    "study/78s/sentence/da8311732a0d0ac02382@da8311732a0d0ac023825151c653b70f206fa8aff3d1e8c7d7447605d31d0a2e": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
+    },
+    "study/78s/sentence/316c91f8c570dc001444@316c91f8c570dc001444b5a384e8ed59dd0437b88218b45d74fb8753e75ff0ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "The need to ensure long-term survival",
+          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+        }
+      ]
+    },
+    "study/78s/row/d96fae4f6358aca70cce@836519e830f6c32689139a80637410c4d443267927d5c77bfaf54ee9b14ccce6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Contemporary quality databases have demonstrated that",
+      "sha256": "e48845b809ceb49d8d32a7fcb0a18f2e740d617494a9a220c77a2b6475a338ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Although generally believed to be less",
+          "sha256": "11e547fc73130f6959831999cd502b9406e8dbb83c41e9aafa8115c620148eac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Thus in high-risk patients amputation may",
+          "sha256": "8b759b10f590d89d58053fc3e483780a47e74ab04e560cff6a23ec1b81edc765"
+        }
+      ]
+    },
+    "question/mcq-d606d4971ee0e51892e25d64/option/0@384ffa197240b0abb6b5f7422104fb32b79b28ca3caed77c399194aeb4ed8f21": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Class Level References ToE IIa C",
+      "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f"
+    },
+    "study/78s/sentence/b7cbe1cc6290cf019d62@b7cbe1cc6290cf019d62d8c6f22123b6a3f646e450ef5c14db58adf6a7f0cb6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "AAA less than 4 cm having",
+      "sha256": "86043c33cf06e76a5f47a95f1d7983a451b124a423a41229e579740a039aad37",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "This recommendation is based on current",
+          "sha256": "4f114d7534c7acfda0adfd52e00c0f1fb1a11b12036d071c6a2515643920bd39"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2169",
+          "firstSix": "After acute rupture the mortality rate",
+          "sha256": "94e159869e3bf30b3681738aa83898793fef73d3a35f2549c553302d0222ff13"
+        }
+      ]
+    },
+    "study/78s/sentence/3a19991469e636a98d5b@3a19991469e636a98d5b0f0b07bc83e24b5b28d1f63cf767c9049371f81b54ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Evaluation Current screening recommendations are to",
+      "sha256": "a52c343504b322c356c14e0a473fcc739d4f48165de7f24a3c15c30f2f6f4c20",
+      "also": [
+        {
+          "source": "guidelines/Maccabi-eligibility-2132-abdominal-aortic-ultrasound-screening-men-65-74-Hebrew.html",
+          "locator": "section: מי זכאי?",
+          "firstSix": "גברים בגילאי 65-74 המעשנים כיום או",
+          "sha256": "8f802b6a8afeb40391c4c167ec80b42d9150ad86469a376b5ff1d60b95703d0f"
+        }
+      ]
+    },
+    "study/78s/sentence/25437dc2e2f48633320e@25437dc2e2f48633320ef5196a97b32936d6d6131b1143c0dda2bd741d0c2611": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Class Level References ToE I A",
+      "sha256": "9b0a81a7c94325192955d21c57adf2fd5defe67e4533779cad7f5fb3adf63496"
+    },
+    "study/78s/sentence/2945b427616a8e0b2edd@2945b427616a8e0b2edd4c4cae4e596896a623fa8f7fd831857aed6e4cc9922a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Evaluation Current screening recommendations are to",
+      "sha256": "a52c343504b322c356c14e0a473fcc739d4f48165de7f24a3c15c30f2f6f4c20",
+      "also": [
+        {
+          "source": "guidelines/Maccabi-eligibility-2132-abdominal-aortic-ultrasound-screening-men-65-74-Hebrew.html",
+          "locator": "section: מי זכאי?",
+          "firstSix": "גברים בגילאי 65-74 המעשנים כיום או",
+          "sha256": "8f802b6a8afeb40391c4c167ec80b42d9150ad86469a376b5ff1d60b95703d0f"
+        }
+      ]
+    },
+    "study/78s/sentence/1f43b87bfb146e40a757@1f43b87bfb146e40a757af48ecbe4a46958a343fdab6efd08912ba89ca39f387": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is a paucity of RCT",
+      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+    },
+    "study/78s/sentence/30bddf0091549ff927f0@30bddf0091549ff927f010e38ecb16c1cfd292c6b37040e6b2f3168ce7a98a3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Cilostazol has the most data supporting",
+      "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2174",
+          "firstSix": "Cilostazol a phosphodiesterase-3 inhibitor with vasodilator",
+          "sha256": "a4aa624dbf2094fa471c0af43a149c31ed21053d7bc40e0b9f4f576f20373d6e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Management Lifestyle modification The most important",
+          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
+        }
+      ]
+    },
+    "study/78s/sentence/d9c3642b5f0158b72fd3@d9c3642b5f0158b72fd3194146c3a0405c376474659ae0861672974dd324c541": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "AAA is defined by increase in",
+      "sha256": "efd45309c103764e3eecf7febb6f4a774ab19185f6ecf1eb5120a0cf30374559",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "AAAs over 5 cm can be",
+          "sha256": "87603777623e6750012cea5cd0d6dea1c93027f2b5c93707cf08cb0c7ded3cce"
+        }
+      ]
+    },
+    "study/78s/sentence/2fdfcc16274287dc0c06@2fdfcc16274287dc0c06f28229c5500d27904d599b94719ba152452b8c9a72ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "It has been shown that among",
+      "sha256": "cdc9b97a59f65b255ddbf065e82233bb0682cbe7f681f5e7ede54683bfd8df0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/sentence/65fb2561e9cc913d7dec@65fb2561e9cc913d7decde040f3d3a0fd2b3dc499720d3d89c739d3fd09f2e52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "DUS is an accurate reliable noninvasive",
+      "sha256": "58d76280da9d9c10fb1bcf78c0c6701b7db7fc1b93e18f348d32eb4f896a7339",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Even though DSA is considered the",
+          "sha256": "9e1ea44d76daa2a657ca748e54e03b384033b77c7b3cea525691605dc570b79f"
+        }
+      ]
+    },
+    "study/78s/sentence/67f66377916afe614639@67f66377916afe614639ff8af5bd81514d45310847fb8b0a49a8dddc697d80f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Aortoiliac revascularization utilizing aortobifemoral bypass has",
+      "sha256": "4aad442c0a23eed4b7901e4fb6b9764f6865b1e78bc55ecc0e8250261f5db8d4"
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/trap@7839076567b22ec84127cea432cbde343ba5e582a8a7b8eef35461fd56141ae0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "CAS is less invasive allowing for",
+      "sha256": "77b52cf45a62844994ff5a1d850699a636e492b368c3448318edd265ef36eebb"
+    },
+    "question/mcq-0248cf414c0e282383f0c986/trap@f1bcf90c7a08ed604f41a41dd81568c9d254c3c17529fe1ae2a199d77ad6ecdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "CAS is less invasive allowing for",
+      "sha256": "77b52cf45a62844994ff5a1d850699a636e492b368c3448318edd265ef36eebb"
+    },
+    "study/78s/sentence/fa68a35fb530c703a595@fa68a35fb530c703a595f75652ace7ed6c32076b1a175c1574ab47585c0aea5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1216",
+      "firstSix": "A history focusing on the time",
+      "sha256": "8713fed5439423f29e69d0c20b7b8d1e0f6275988036fc8de397acfa185de801",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "Lipodermatosclerosis is the skin thickening and",
+          "sha256": "de30c3ed41154e419be33dc949c61eb5e975021ec419f6d258d143d873175e12"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "A history focusing on the time",
+          "sha256": "8713fed5439423f29e69d0c20b7b8d1e0f6275988036fc8de397acfa185de801"
+        }
+      ]
+    },
+    "study/78s/row/21184c3e6ea598f2a4c6@8ff5c4ff93a4f2c8bd0dd8721e6a755199e410bc345459d1f4f92ad6c86f640e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Neurogenic claudication most commonly presents with",
+      "sha256": "07159da59c38c6898364935762475b05145f12f9f5e2009f83788087e24abdd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "In contrast to vasculogenic disease neurogenic",
+          "sha256": "5b8e5e9732204e3cc89df935990f01a8b1cd34173e39c14a9b9a42ea674e98f1"
+        }
+      ]
+    },
+    "study/78s/row/6a736c898a4052b69263@6a736c898a4052b692630d4d56a39a9316b36c9e463deb58efc455809a08c18d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Osteoarthritis generally localizes to the joint",
+      "sha256": "f4466c278adc23019f13991ecc55f38ca58415fa59d54b4b844106e0d9939377"
+    },
+    "study/78s/sentence/60c576a0e758f83d3511@60c576a0e758f83d3511526592a368be28eb74a92c56729d49541b8ff19552bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Benefits of endovascular repair include less",
+      "sha256": "b923a4d3a4290f67e48fd869fe5689129210b9a799e066cb27ed383139afabe2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "The gain of 6 to 8",
+          "sha256": "70221437f6d54eb63fd9e2c145507a77ac35203890edea2d25db053c164a081d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "The open approach is generally used",
+          "sha256": "9c717488822444513875d7ca6e5dc2a72519b4afd52ebc3af383d65779942255"
+        }
+      ]
+    },
+    "study/78s/row/166aa1ef3a33f1bca0ea@97d5a8bf9cf6c1fedb104a6b041d5a1d24f5a23afaa84faba0ccadfaafad7314": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Surveillance imaging at 3-year intervals for",
+      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "It is generally accepted that AAAs",
+          "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642"
+        }
+      ]
+    },
+    "study/78s/row/c21dce4e64363659fcf2@6e7104af9e847d561f65483808556b62a4407e506bf1f6619e4cb07cec671697": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+          "firstSix": "A TBI of 0.70 is considered",
+          "sha256": "620b375030e2429710c3d5f6a1de3f47e127ccc950270c9a3ebd078858d9048d"
+        }
+      ]
+    },
+    "study/78s/row/ca267bc56cc9452ee19a@ca267bc56cc9452ee19a48d3d6cac444333a45f55bde2dd82fa6e4c3f2fde092": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Evaluation Current screening recommendations are to",
+      "sha256": "a52c343504b322c356c14e0a473fcc739d4f48165de7f24a3c15c30f2f6f4c20",
+      "also": [
+        {
+          "source": "guidelines/Maccabi-eligibility-2132-abdominal-aortic-ultrasound-screening-men-65-74-Hebrew.html",
+          "locator": "section: מי זכאי?",
+          "firstSix": "גברים בגילאי 65-74 המעשנים כיום או",
+          "sha256": "8f802b6a8afeb40391c4c167ec80b42d9150ad86469a376b5ff1d60b95703d0f"
+        }
+      ]
+    },
+    "study/78s/row/0a92f4172425b60e30e1@407fffbb64b2c836603fb770fe08774a21a3db636a9f50ed8dbf9b5750534b07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Carotid endarterectomy CEA is generally preferred",
+      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "As noted above risk of myocardial",
+          "sha256": "e8a5aa07d0ff67a31f9ce792d75b7f433da38829c1d6e94c5c42fd79597b943e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "However complete recovery is typical and",
+          "sha256": "17d480f2cc8339a8078d0ed9a14d4e63c1c9ea3a3d8710a52d369a409cb9e62f"
+        }
+      ]
+    },
+    "study/78s/row/5a648f31f41c2b28abe2@035292760b398607ddb50191478113b208b1443cf1aa9a789591688a4802eb9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "As noted above risk of myocardial",
+          "sha256": "e8a5aa07d0ff67a31f9ce792d75b7f433da38829c1d6e94c5c42fd79597b943e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "In addition significant controversy exists on",
+          "sha256": "4540297c39b42e1a4b286442ab5a522881ef63d859e90e67af83054f799e9ed5"
+        }
+      ]
+    },
+    "study/78s/sentence/b6e8d2c57139af7c2b41@b6e8d2c57139af7c2b411b5c86f8616f87a455567132016cd4bc876001574a55": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: LONGITUDINAL FOLLOW-UP OF PAD",
+      "firstSix": "In patients with PAD who have",
+      "sha256": "b4859be6bb66cd14e7ab348ee46322e717247c572724897dc60be2df5b3b6a47"
+    },
+    "study/78s/sentence/360e62c97b5909d99e84@360e62c97b5909d99e84e0aa1cd76fb7eb47dce24be04e2afaf63da36656186d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Any symptoms potentially related to the",
+      "sha256": "63d4c26892c6dfc51fcd61b3d1c093fd0dbb6ba0e87ab6db59954b1142cb8802",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "The majority of AAA remains asymptomatic",
+          "sha256": "fcbd04f1f44480fda977652dda85bc1719379ede6765494b709f2930890307aa"
+        },
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "In patients with unruptured AAA who",
+          "sha256": "f306a9a37e4146304552312a61fce57d76b838705e5da5684f7124222ccf4286"
+        }
+      ]
+    },
+    "question/mcq-0248cf414c0e282383f0c986/option/1@1abb303f5f61baf9cc2464107c0ad07ebc38e006c91741f8a960b252404ad2c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/option/3@1abb303f5f61baf9cc2464107c0ad07ebc38e006c91741f8a960b252404ad2c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
+    },
+    "study/78s/row/eaa13f8b02ea8445ae57@33f8e54604b514e7815f1864de81077127ff1caf694c37ff9a556800a5d66939": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Carotid endarterectomy CEA is generally preferred",
+      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE IIa C",
+          "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f"
+        }
+      ]
+    },
+    "study/78s/sentence/1b05d90bfe293e75f9de@1b05d90bfe293e75f9de7124a6fc92c34c20513bd003c49d6c09f47e186e9e8e": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Class Level References ToE IIa C",
+      "sha256": "3fbcfe39f8af4058b52566dd3d8e77029b9751c881f174d107a6fb5945fe045f",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE I A",
+          "sha256": "90abd6d93d2d27da7b8f0767550d80b403b39311931299892da946f7fba31626"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 49",
+          "firstSix": "The two year risk of stroke",
+          "sha256": "070045fa89df0acd7f53bd114c836a4ae7554dccc7552b54f03bf01601c6dd60"
+        }
+      ]
+    },
+    "question/mcq-d606d4971ee0e51892e25d64/current-practice@e7f0365161c9098126df917384e5996202e83fedbb11830451524b677668eebb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 49",
+          "firstSix": "The two year risk of stroke",
+          "sha256": "070045fa89df0acd7f53bd114c836a4ae7554dccc7552b54f03bf01601c6dd60"
+        }
+      ]
+    },
+    "study/78s/row/6229e17a4030cd0dd12c@67b0fc803db3ff3c9954f45efd628d46e35847b6e0b99a28dd33a20190477dac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Surveillance imaging at 3-year intervals for",
+      "sha256": "014fa8a63a058e3a32d0019acaca354a124be2953034f582ce31a24235bfaf54",
+      "also": [
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "In men with an AAA of",
+          "sha256": "9c7f43f47485c7ad08529f4805d8980c41aae4bc7c9412858f429e502c3ebc66"
+        }
+      ]
+    },
+    "study/78s/row/ff47b8f9b0670c93125f@65a99c737f07340244cc1ec7e65bb50ece3475c4d15a0945e617fedd2f4369c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "Among patients with high-grade stenosis without",
+          "sha256": "bc0feb24bfe98f36fb8ef2a91d6f62815d507d0ba2908a707b8cd01e25c5857c"
+        }
+      ]
+    },
+    "study/78s/sentence/0521a2a5fb34883cf282@0521a2a5fb34883cf28226dc39e05a70f65e620024a4fc573f929dc2cad5d8c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Pharmacologic Medical management should consist of",
+      "sha256": "f8b06ca3b944493475928c89cd40944f7f3504b7761fbc9b108c143be52da53a"
+    },
+    "study/78s/row/c13f4176aa9b0c7a76b9@c13f4176aa9b0c7a76b91219030dfe89f1634ae7193a97079c2acdaa84f02cb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Accepted 30-day stroke and death risk",
+      "sha256": "c911aa7eb44179090c72b06dd198c0e7928d059f18d6587bd28753a3dfe1a164"
+    },
+    "study/78s/sentence/63d9f62d9c88a20348ce@63d9f62d9c88a20348cea87f01ddcd3367d9cfd1bcbe2adf5fd322f6e1bb6c0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Benefits of endovascular repair include less",
+      "sha256": "b923a4d3a4290f67e48fd869fe5689129210b9a799e066cb27ed383139afabe2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "The gain of 6 to 8",
+          "sha256": "70221437f6d54eb63fd9e2c145507a77ac35203890edea2d25db053c164a081d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "The open approach is generally used",
+          "sha256": "9c717488822444513875d7ca6e5dc2a72519b4afd52ebc3af383d65779942255"
+        }
+      ]
+    },
+    "study/78s/row/e32ef18cd146a14dca42@9027bbfa987076a9d1cd945b6279b1eb871840a5dec490309a56479a56e6d489": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Interventional PAD treatment using a percutaneous",
+      "sha256": "7b277a2b03165a94a40474e3cd6a199ba240945d40efc78e63fa34715024a356",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Although claudication secondary to arterial disease",
+          "sha256": "81212e05d580d6e71587df0dd6d72472ee251733be6cd81256db55649134281a"
+        }
+      ]
+    },
+    "study/78s/sentence/3459e2ed652054794d61@3459e2ed652054794d61381197b708f911bbd0afddede58cb40882a7182e9086": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Carotid endarterectomy CEA is generally preferred",
+      "sha256": "d40aae21bf131157b718d81bee770de49af8b682c860ec94dfd10aeb27ec6aaf"
+    },
+    "study/78s/row/e32ef18cd146a14dca42@2aa51cbe357406d4873e3d26eea822c86dd8bfa16cf13837c1de3daf2f4a61d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Interventional PAD treatment using a percutaneous",
+      "sha256": "7b277a2b03165a94a40474e3cd6a199ba240945d40efc78e63fa34715024a356",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Although claudication secondary to arterial disease",
+          "sha256": "81212e05d580d6e71587df0dd6d72472ee251733be6cd81256db55649134281a"
+        }
+      ]
+    },
+    "study/78s/sentence/8664313f5f80b27f0140@8664313f5f80b27f0140ecc5aed43907c1c7efb29a9e3eb75f9f0418b152ee48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "in less than half of patients",
+      "sha256": "2309aec6a7996a2f97b2fac877e74371eea11b03532df83c9dc8dd8cc9ad5ede",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Often all three conditions arterial spinal",
+          "sha256": "ee7bc014d3844394aca2f6b7043ef8b1d0c116ae67fc432da11b49839c57d017"
+        }
+      ]
+    },
+    "study/78s/sentence/972ed9d5e55183e828b1@972ed9d5e55183e828b1fece5a21219cffafdd59f5369676672e538ccde49a47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Thus patients presenting to providers worried",
+      "sha256": "8d07b8fbd5c1e55e503053caa5faa6ce042c1ce443b42b47442f712e6454840a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Management Lifestyle modification The most important",
+          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Pharmacologic Medical management should consist of",
+          "sha256": "f8b06ca3b944493475928c89cd40944f7f3504b7761fbc9b108c143be52da53a"
+        }
+      ]
+    },
+    "study/78s/row/21184c3e6ea598f2a4c6@21057c85e145c0a4e39b289d0a8046410d1cae6351aaefd7ce5e12e2fa662fdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Neurogenic claudication most commonly presents with",
+      "sha256": "07159da59c38c6898364935762475b05145f12f9f5e2009f83788087e24abdd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "In contrast to vasculogenic disease neurogenic",
+          "sha256": "5b8e5e9732204e3cc89df935990f01a8b1cd34173e39c14a9b9a42ea674e98f1"
+        }
+      ]
+    },
+    "study/78s/row/5a648f31f41c2b28abe2@555d842642806045167eb0b208929e497a112a153b558627413b8d5e6cf81fbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "As noted above risk of myocardial",
+          "sha256": "e8a5aa07d0ff67a31f9ce792d75b7f433da38829c1d6e94c5c42fd79597b943e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "In addition significant controversy exists on",
+          "sha256": "4540297c39b42e1a4b286442ab5a522881ef63d859e90e67af83054f799e9ed5"
+        }
+      ]
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/option/2@c68c159d27bd3ff578d0e2c310d46f4c40d4d43b3f6b0799bd62422cb20e9ae5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "A patient with a life expectancy",
+      "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
+    },
+    "study/78s/sentence/ddabf6b4430c4c317744@ddabf6b4430c4c317744dcb35260709e684b2dcf2499584246e0e424b22ba45b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Neurologic symptoms including unilateral weakness parasthesias",
+      "sha256": "1cf707357414bad0ebf93474f2a6e296d197ed87e6f3442004c3d7c1e0c55d5a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "By definition patients who experience any",
+          "sha256": "8ddb40bb44dcd4e2bd09a3495dbc8257e6c0b062db2c0e48c1c731c8d8938ff3"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Class Level References ToE I A",
+          "sha256": "6f6d5b57ba0040ac10930c00b730f227f7c0d1254c6873633507b1981c8fcdaa"
+        }
+      ]
+    },
+    "question/mcq-0248cf414c0e282383f0c986/trap@d1c02e5635ee3391980a6e37e350b9233047d55c3de3174c3844651d8b0b144b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "As noted above risk of myocardial",
+      "sha256": "e8a5aa07d0ff67a31f9ce792d75b7f433da38829c1d6e94c5c42fd79597b943e"
+    },
+    "study/78s/sentence/18b3558d6dfaeb37a6be@18b3558d6dfaeb37a6be14f0b94fa9a32b8d18e550b5342b75f255333b934344": {
+      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+      "locator": "section: METHODS",
+      "firstSix": "The primary outcome was a composite",
+      "sha256": "04633ad9f0ac812eb1f7280055175806e9c7ebf509e785178f8256c8a8e99368",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "In the stenting trial the 4-year",
+          "sha256": "10452ba49b42dd9a4204c2642e5038576d8a25c40a9837824e22ded95b9c00f4"
+        },
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "In the endarterectomy trial the 4-year",
+          "sha256": "0bc6af0b7c554e0ea6a84ae4fcdd1a3e1436c69c2c383e601171b2e512150290"
+        }
+      ]
+    },
+    "study/78s/sentence/4f6b1a9c96fa90273e69@4f6b1a9c96fa90273e693f06e07a9c6083640aa9455c31ef41017e15b29c81d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "It is defined as highest systolic",
+      "sha256": "e92378f02f49bf68770b339d59dfe2016e6b7f0f9e7d52bcf00846625c23dede"
+    },
+    "study/78s/sentence/95b5188957cf9dc34871@95b5188957cf9dc34871aa42948ec54f0622e7a9cd038ea101a459dbcf12e3cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "A patient with a life expectancy",
+      "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
+    },
+    "study/78s/sentence/7ef049b209957e04fd37@7ef049b209957e04fd37d64c0aee3cc32f846a7efb7cdca827cabd4e1befa687": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "It is generally accepted that AAAs",
+      "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642",
+      "also": [
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "In patients with unruptured AAA repair",
+          "sha256": "ae5b1e938c3622a81850d255ae08c99b630679f246aba058add2916a34f1aaef"
+        }
+      ]
+    },
+    "study/78s/sentence/bbced150e1a3d7696315@bbced150e1a3d769631539ff93660491165f209cc2589f364ee7191285401819": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Thus patients presenting to providers worried",
+      "sha256": "8d07b8fbd5c1e55e503053caa5faa6ce042c1ce443b42b47442f712e6454840a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Management Lifestyle modification The most important",
+          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Pharmacologic Medical management should consist of",
+          "sha256": "f8b06ca3b944493475928c89cd40944f7f3504b7761fbc9b108c143be52da53a"
+        }
+      ]
+    },
+    "study/78s/sentence/c4fe701b97d080c20ec8@c4fe701b97d080c20ec8843ca26b147bd034ad0bc51364d74d20ea79862161db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Exercise therapy is classically performed by",
+      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "On average walking distance can be",
+          "sha256": "771cf9d0ff969a6ef6fb38ecf6a87c6d882db8dc2a10f2322a8054d792b0a8fc"
+        }
+      ]
+    },
+    "study/78s/sentence/1f25a9d301ea66e0c212@1f25a9d301ea66e0c2125b47ff796db437d32ee25f9ec86e928bae5d5062fd2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Pharmacologic Medical management should consist of",
+      "sha256": "f8b06ca3b944493475928c89cd40944f7f3504b7761fbc9b108c143be52da53a"
+    },
+    "study/78s/sentence/efed313efbca1fdd4cf5@efed313efbca1fdd4cf51c602d2e7d524d6e5f3cb5a383c38b2fc3cbed27f94d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Management Pharmacologic Initial management of both",
+      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "New data emphasize the additional need",
+          "sha256": "ceb9f68c63b7c0caf17ab0fa340f5dae3921a3b23233f7b0b2f3a4ad6b2f2990"
+        }
+      ]
+    },
+    "study/78s/sentence/9fbb590d65b426fa5d90@9fbb590d65b426fa5d90e3efedc62f4f3ef4920511832d0f2a2954cabb56fb30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Benefits of endovascular repair include less",
+      "sha256": "b923a4d3a4290f67e48fd869fe5689129210b9a799e066cb27ed383139afabe2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "The gain of 6 to 8",
+          "sha256": "70221437f6d54eb63fd9e2c145507a77ac35203890edea2d25db053c164a081d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "The open approach is generally used",
+          "sha256": "9c717488822444513875d7ca6e5dc2a72519b4afd52ebc3af383d65779942255"
+        }
+      ]
+    },
+    "study/78s/sentence/9ce1f43c0a190b1c79d7@9ce1f43c0a190b1c79d72cda867fee8bda03ea8a90ba985fe9ed6d31cd14b4ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "AAA is defined by increase in",
+      "sha256": "efd45309c103764e3eecf7febb6f4a774ab19185f6ecf1eb5120a0cf30374559",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "AAAs over 5 cm can be",
+          "sha256": "87603777623e6750012cea5cd0d6dea1c93027f2b5c93707cf08cb0c7ded3cce"
+        }
+      ]
+    },
+    "study/78s/row/e7512de5b032078120b4@aca813612a6c2f8af55061da76a13a925c6c9612c5186766029ae79983356aa8": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: ACUTE LIMB ISCHEMIA",
+      "firstSix": "In patients with ALI regardless of",
+      "sha256": "0946c29a3fb8b0cab661c8b224be1934be3ec1e8cbd02394158aa1b4c5c059a8",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: ACUTE LIMB ISCHEMIA",
+          "firstSix": "The category IIb limb is immediately",
+          "sha256": "50591aa382679f5ba80c81f1038df4295780bbaadf00bccc7488f4d2b7435f33"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Neuromotor functioning of the foot should",
+          "sha256": "1e7712d705e0343e9927d1b528390292b1244304d3722f807414cd53f4db20c0"
+        }
+      ]
+    },
+    "study/78s/sentence/cca52718e932811c49b4@cca52718e932811c49b41b7d33db5186410f8c2efd69d62fae13b6ff3f1954c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Exercise therapy is classically performed by",
+      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "On average walking distance can be",
+          "sha256": "771cf9d0ff969a6ef6fb38ecf6a87c6d882db8dc2a10f2322a8054d792b0a8fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Patients should be reassured that walking",
+          "sha256": "4253e1fc71db72e80f31d44a0e057aa21e28edf87589b006deb135cc3f7f2fc6"
+        }
+      ]
+    },
+    "study/78s/sentence/2d21a9dc72b904a81372@2d21a9dc72b904a81372f6c89caacdfed7ff752c66c91ffb8f83dbaf2998c22f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "In fact ambulation is the first-line",
+      "sha256": "f9200df07c6f7a22120e9f74d1293034d3f52ae4fd9c8063898d85320db878e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Interventional Once a diagnosis of carotid",
+          "sha256": "dfcc82959db14a16fb351703e9e749d4db4813c1805a3616979e027508e91bc2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "The size of the AAA is",
+          "sha256": "49f469798232ad8e93caf206a289eec894cdd4f175c292b20f1943cc1383b292"
+        }
+      ]
+    },
+    "study/78s/row/e7512de5b032078120b4@3feda0d39f51172dcab538e8a0205fc827b855601fd202df2fca3e2c83f216e4": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: ACUTE LIMB ISCHEMIA",
+      "firstSix": "In patients with ALI regardless of",
+      "sha256": "0946c29a3fb8b0cab661c8b224be1934be3ec1e8cbd02394158aa1b4c5c059a8",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: ACUTE LIMB ISCHEMIA",
+          "firstSix": "The category IIb limb is immediately",
+          "sha256": "50591aa382679f5ba80c81f1038df4295780bbaadf00bccc7488f4d2b7435f33"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Neuromotor functioning of the foot should",
+          "sha256": "1e7712d705e0343e9927d1b528390292b1244304d3722f807414cd53f4db20c0"
+        }
+      ]
+    },
+    "study/78s/row/d96fae4f6358aca70cce@fd9cc15e9d339cc912eac3b8f381979b80e6c0690db6e80c867f05fc78a1910a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Contemporary quality databases have demonstrated that",
+      "sha256": "e48845b809ceb49d8d32a7fcb0a18f2e740d617494a9a220c77a2b6475a338ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Although generally believed to be less",
+          "sha256": "11e547fc73130f6959831999cd502b9406e8dbb83c41e9aafa8115c620148eac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Thus in high-risk patients amputation may",
+          "sha256": "8b759b10f590d89d58053fc3e483780a47e74ab04e560cff6a23ec1b81edc765"
+        }
+      ]
+    },
+    "study/78s/sentence/3143c07d81f0219e67eb@3143c07d81f0219e67eb814bec760a59dbb157502c843de11cf4be537a7297e8": {
+      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "From day 0 to 44 in",
+      "sha256": "d6b91a00969f17280a6d8ebe2bd874d67c3cc792fa15388969f4e17afe53680b"
+    },
+    "study/78s/sentence/4a8765d92ba79f103030@4a8765d92ba79f1030304f82ee75140b366ec83b13f9a086f0ec3cb24b817cf8": {
+      "source": "guidelines/Nadeau-2013-CanJSurg-neurogenic-vs-vascular-claudication.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Patients with symptoms in the calf",
+      "sha256": "23c35db78e0c8271545a4e8b964994055190fbf768851fbef64ed8f4dd65b214"
+    },
+    "study/78s/sentence/0d257947701fcc6294ac@0d257947701fcc6294ac6db7c3e40515a5eb76cc1a4e0e51a70866ab91c8727d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1216",
+      "firstSix": "A common finding in older adults",
+      "sha256": "487820effeaf1e3e5ef9a5f43c56ef1fe8a7c6c8aa5df909226636c03e44128a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1217",
+          "firstSix": "Evaluation The gold standard for initial",
+          "sha256": "7a3fc7a055727a366c1f3ce0511421db725b945c5c05cc244de0185f6067d749"
+        }
+      ]
+    },
+    "study/78s/sentence/4b55f1c5bf30b63d2713@4b55f1c5bf30b63d2713734580d124be1f678949a6c82d0ec0728a3a7bf0d968": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1217",
+      "firstSix": "Reflux time of greater than or",
+      "sha256": "4e9bea4d1dd53a559c575380cfc64e35da196388b7a98ed302ae6185adc18d97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1217",
+          "firstSix": "Importantly it has recently been shown",
+          "sha256": "8a8ac69baa630e2bebc4c9bcb22e4c432d8a66ae1e1553742df08cb6716a989f"
+        },
+        {
+          "source": "guidelines/PubMed-29688123-Gohel-2018-NEJM-EVRA-venous-ulcer-ablation-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "The median time to ulcer healing",
+          "sha256": "7a21b3ed63ba02eaef3d4f49060489edbf108780fd1bc83a33af9d02369bb272"
+        }
+      ]
+    },
+    "study/78s/sentence/07b0f7fb97f27dcbb8d2@07b0f7fb97f27dcbb8d2626bdc76e9b0eda47645ccf1e772a8f05afe1fcf8747": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is a paucity of RCT",
+          "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+        },
+        {
+          "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+          "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243"
+        }
+      ]
+    },
+    "study/78s/sentence/f0422b686972f7d3710e@f0422b686972f7d3710e62114998b109312b15f460475cc0e3a722833692c3fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Exercise therapy is classically performed by",
+      "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "On average walking distance can be",
+          "sha256": "771cf9d0ff969a6ef6fb38ecf6a87c6d882db8dc2a10f2322a8054d792b0a8fc"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2174",
+          "firstSix": "2174 J ô a a o",
+          "sha256": "3a7b333c888399b9719d21cc78d45ef84907e84a002c573d29421160a433474b"
+        }
+      ]
+    },
+    "study/78s/sentence/0aa78e1c046592be302a@0aa78e1c046592be302a42f30c0085472b65e48dcd62690774d8b69e9c9f6f02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1217",
+      "firstSix": "With regards to ulcer healing 90",
+      "sha256": "f41c0daa226c7a35d18a9e0a5d6b8bc31a324bff9f19b6e6ab9329b7a480df3e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2181",
+          "firstSix": "Graduated compression stockings with pressures of",
+          "sha256": "44f7876f4d2868d31c7babd7357d389e067dd7de975577349a0b65d5eddb2127"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2181",
+          "firstSix": "Graduated compression stockings of 30-40 mmHg",
+          "sha256": "c1ff59ebbc0aa1454587042c2a54510b2d120a313439f26c9c7c5afe12b4d1bc"
+        }
+      ]
+    },
+    "study/78s/sentence/b24ecdb617deeb953de9@b24ecdb617deeb953de94c9553ac632438f8f476b1cf2de65b700a44a2856017": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1216",
+      "firstSix": "The history should also take into",
+      "sha256": "268146719fd0cfb7394e40fbd996d62fca6cdacae9a63acb69e4e250038808e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1216",
+          "firstSix": "In addition to neurologic complaints such",
+          "sha256": "07996c998ed1ac43306aaa48cce49d4f94a07e9d7419208c7c14793aa2488a87"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1217",
+          "firstSix": "Particular attention should be paid to",
+          "sha256": "464d7fb70a4decf8cdc6fe9a31126e31cbc85f61984a3dd3ac2b1c59c8b36038"
+        }
+      ]
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/option/2@51946ffff527d85bff04baf4b6fb4a8d2e4cb6568936984c5e465e504dfa79eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Management Pharmacologic Initial management of both",
+      "sha256": "1547407989b956a376bc51259afebc8a9dd67fd04f4af8bf1d53b09a69fb591a"
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/trap@a610f6433dc52ae6562331133b99836562a8aea08a4a7ad8ea12be0900cac142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "As noted above risk of myocardial",
+      "sha256": "e8a5aa07d0ff67a31f9ce792d75b7f433da38829c1d6e94c5c42fd79597b943e"
+    },
+    "study/78s/sentence/b985115bf42b2e00023c@b985115bf42b2e00023ce2a20d35101ed64f72c2591038a2c5fa34dfa084f382": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
+      "firstSix": "Patients with PAD who smoke cigarettes",
+      "sha256": "6abd43a94e6727c01303863c2de72acb96133e4e84f111ddf765417ed67449fc"
+    },
+    "question/mcq-8c2e249d7c54762ff2a08ac6/option/3@61239e5c521660202effee27e1fb70809ac2028bbdafc3de6a6cbba8671af7d8": {
+      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+      "locator": "section: METHODS",
+      "firstSix": "We conducted two parallel observer-blinded clinical",
+      "sha256": "e8f43b519e14efa578b225467553aed6698372375feea6f91d8a450b31bd7cd6",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "Among patients with high-grade stenosis without",
+          "sha256": "bc0feb24bfe98f36fb8ef2a91d6f62815d507d0ba2908a707b8cd01e25c5857c"
+        }
+      ]
+    },
+    "study/78s/sentence/89f054926ed0dc61218e@89f054926ed0dc61218eef59a6d33f6bfaaacab9b379d27ad72f0b531bf5a5ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Alternative modalities include both computed tomography",
+      "sha256": "b3061237bba54afb9245dbcdbb8ef6346adb81310e649ecf19c22f1bd547a34f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "However the US is unable to",
+          "sha256": "25f76e8bc287e886a998995999c596a0f4dc772532d66e82243ab5412e2bef1f"
+        }
+      ]
+    },
+    "study/78s/sentence/4de0332387f1a5cffae4@4de0332387f1a5cffae4ec382cb964ad4067b9ef84e470ca915930a597ae45c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "It is also important to note",
+      "sha256": "304f6eb7bb8615d91ea4f48e16bac9d60bf825e7592308d238756e5b94794faa"
+    },
+    "study/78s/sentence/65deae4e5d5c1ea8e8c3@65deae4e5d5c1ea8e8c341f681909b65173a855601a947f931d42e6e2f42314f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Management Lifestyle modification The most important",
+      "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Exercise therapy is classically performed by",
+          "sha256": "9423053a3665ce611637e86d7d0a2750e935c09f90d4921fdd5424eaf1f61711"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "These agents have been variably shown",
+          "sha256": "34f88bc63a55f368bf801240a46a76b8afa6e8f130189c95853e907351de1612"
+        }
+      ]
+    },
+    "study/78s/sentence/5020f7529452e4b8894a@5020f7529452e4b8894a33c167cd9ff1f07f742deebb92ba2bd1eaaf7af09fdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Thus patients presenting to providers worried",
+      "sha256": "8d07b8fbd5c1e55e503053caa5faa6ce042c1ce443b42b47442f712e6454840a"
+    },
+    "study/78s/sentence/1f0adc5d111d3ba15ed3@1f0adc5d111d3ba15ed33267bc78750b36a85525e766f0072ad7b24d2af95628": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "Neuromotor functioning of the foot should",
+      "sha256": "1e7712d705e0343e9927d1b528390292b1244304d3722f807414cd53f4db20c0"
+    },
+    "study/78s/row/e7512de5b032078120b4@bb0dcacaee433b6759fc99b490209ac5fdd8ec38bba0e73a8a8c3ad864332830": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: ACUTE LIMB ISCHEMIA",
+      "firstSix": "In patients with ALI regardless of",
+      "sha256": "0946c29a3fb8b0cab661c8b224be1934be3ec1e8cbd02394158aa1b4c5c059a8",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: ACUTE LIMB ISCHEMIA",
+          "firstSix": "The category IIb limb is immediately",
+          "sha256": "50591aa382679f5ba80c81f1038df4295780bbaadf00bccc7488f4d2b7435f33"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1210",
+          "firstSix": "Neuromotor functioning of the foot should",
+          "sha256": "1e7712d705e0343e9927d1b528390292b1244304d3722f807414cd53f4db20c0"
+        }
+      ]
+    },
+    "study/78s/row/496e8cd445f54d48e1ac@e38bae8f15581945460b683e9dc7b4d0b6a2ea06ef4780501b3ccefadd47a983": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+          "firstSix": "Patients with suspected chronic symptomatic PAD",
+          "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
+        }
+      ]
+    },
+    "study/78s/sentence/6d6eb0cf9ab1efd455b0@6d6eb0cf9ab1efd455b06c9aecd914625b6ebac00164c941542113465016cf77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Interventional PAD treatment using a percutaneous",
+      "sha256": "7b277a2b03165a94a40474e3cd6a199ba240945d40efc78e63fa34715024a356",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/row/5a08cebe633e262e05ed@2f6b1311f835d59bec0ed8038ceee16626fcc942a33ad42e44fcfc64e03fd7e0": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+      "firstSix": "The resting ABI should be reported",
+      "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e",
+      "also": [
+        {
+          "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+          "locator": "section: DIAGNOSTIC TESTING FOR PAD",
+          "firstSix": "Patients with suspected chronic symptomatic PAD",
+          "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
+        }
+      ]
+    },
+    "study/78s/sentence/69e0c8452f91723e22f4@69e0c8452f91723e22f4fb6ceb8d5be646269ac6901c52452aed25f7b8dbb1fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Interventional PAD treatment using a percutaneous",
+      "sha256": "7b277a2b03165a94a40474e3cd6a199ba240945d40efc78e63fa34715024a356",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Short focal stenoses respond very well",
+          "sha256": "bebd7e36407b61f50ebd69a19939f7933fce0e247543e01d2546928b3998e30e"
+        }
+      ]
+    },
+    "study/78s/sentence/90a4406ca106d42ff9dd@90a4406ca106d42ff9dded93d12a5d2b8bf2fd6d008094bb28f373578f06ee89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Any symptoms potentially related to the",
+      "sha256": "63d4c26892c6dfc51fcd61b3d1c093fd0dbb6ba0e87ab6db59954b1142cb8802",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1214",
+          "firstSix": "The majority of AAA remains asymptomatic",
+          "sha256": "fcbd04f1f44480fda977652dda85bc1719379ede6765494b709f2930890307aa"
+        },
+        {
+          "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+          "locator": "section: ANEURYSMS",
+          "firstSix": "In patients with unruptured AAA who",
+          "sha256": "f306a9a37e4146304552312a61fce57d76b838705e5da5684f7124222ccf4286"
+        }
+      ]
+    },
+    "study/78s/sentence/b46fc96a946386943680@b46fc96a9463869436803831af525e8fdf378760a8a10e099fefe619d972d3d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Generally medical management is advised for",
+      "sha256": "d707a3d255121c3c6f220935751a2e81f18562a61721ad995901e5ae1fb37aa9"
+    },
+    "study/78s/sentence/5de3e39dceace6c9d736@5de3e39dceace6c9d7367cbd726b0e704e91a07ac376ab49ce7d5b27f1030cf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "DUS is an accurate reliable noninvasive",
+      "sha256": "58d76280da9d9c10fb1bcf78c0c6701b7db7fc1b93e18f348d32eb4f896a7339",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "Even though DSA is considered the",
+          "sha256": "9e1ea44d76daa2a657ca748e54e03b384033b77c7b3cea525691605dc570b79f"
+        }
+      ]
+    },
+    "study/78s/sentence/60228bd7a72c59c58485@60228bd7a72c59c5848580556686b55c849e0784515bf588440188f519a8bc42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is a paucity of RCT",
+          "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+        },
+        {
+          "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+          "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243"
+        }
+      ]
+    },
+    "study/78s/sentence/28a7592cfc092413594a@28a7592cfc092413594aeb10fe31a3910ca3863b7304462b240cf2c9416367ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Evaluation Current screening recommendations are to",
+      "sha256": "a52c343504b322c356c14e0a473fcc739d4f48165de7f24a3c15c30f2f6f4c20"
+    },
+    "study/78s/sentence/0d91b7142a96100c0b26@0d91b7142a96100c0b26c3493da00a8112dc5d8dee2d62976c4a8d1f2461b6bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "AAA less than 4 cm having",
+      "sha256": "86043c33cf06e76a5f47a95f1d7983a451b124a423a41229e579740a039aad37",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "This recommendation is based on current",
+          "sha256": "4f114d7534c7acfda0adfd52e00c0f1fb1a11b12036d071c6a2515643920bd39"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2169",
+          "firstSix": "After acute rupture the mortality rate",
+          "sha256": "94e159869e3bf30b3681738aa83898793fef73d3a35f2549c553302d0222ff13"
+        }
+      ]
+    },
+    "study/78s/sentence/bf7164e42c54eebdad0b@bf7164e42c54eebdad0b718126d3e04218367f8c9dc7dd0913f14ba3db9d1132": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Natural history studies suggest the incidence",
+      "sha256": "92abec3ab83ee8915fbe5e191459f027bd5a5c9954c3d090901f615896d1fb0b"
+    },
+    "study/78s/sentence/145e704a1df42a6c3609@145e704a1df42a6c360971d111a8a23e5bfcbac7fd9e466a47335b8fc071a872": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "It should be noted that exercise",
+      "sha256": "b1235c9ca2dd5651718ddcc291e46dbb98fcaad2e7a630950738b67ee7c128a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1215",
+          "firstSix": "Although it would seem β-blockade would",
+          "sha256": "0959ea5afa9dec789b85d4ffdeb93dc83d3a2a34684704736db9c53e5d8a9cb9"
+        }
+      ]
+    },
+    "study/78s/sentence/1373b5761d4c249ef27b@1373b5761d4c249ef27b3f14fcae9a4f1f22cf2c67cddb1a8879d53a5e636f92": {
+      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+      "locator": "section: METHODS",
+      "firstSix": "The primary outcome was a composite",
+      "sha256": "04633ad9f0ac812eb1f7280055175806e9c7ebf509e785178f8256c8a8e99368",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "In the stenting trial the 4-year",
+          "sha256": "10452ba49b42dd9a4204c2642e5038576d8a25c40a9837824e22ded95b9c00f4"
+        },
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "In the endarterectomy trial the 4-year",
+          "sha256": "0bc6af0b7c554e0ea6a84ae4fcdd1a3e1436c69c2c383e601171b2e512150290"
+        }
+      ]
+    },
+    "study/78s/sentence/d0f752acb1427187f1e6@d0f752acb1427187f1e660a78e899dbea3d55e523ed92154f0a3d6be7677fb63": {
+      "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+      "locator": "section: METHODS",
+      "firstSix": "The primary outcome was a composite",
+      "sha256": "04633ad9f0ac812eb1f7280055175806e9c7ebf509e785178f8256c8a8e99368",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "In the stenting trial the 4-year",
+          "sha256": "10452ba49b42dd9a4204c2642e5038576d8a25c40a9837824e22ded95b9c00f4"
+        },
+        {
+          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "In the endarterectomy trial the 4-year",
+          "sha256": "0bc6af0b7c554e0ea6a84ae4fcdd1a3e1436c69c2c383e601171b2e512150290"
+        }
+      ]
+    },
+    "study/78s/sentence/5994500128561aae7919@5994500128561aae79198871d8aa4d0280ac9c596a82774b9f8cfd7e1367e5ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1217",
+      "firstSix": "With regards to ulcer healing 90",
+      "sha256": "f41c0daa226c7a35d18a9e0a5d6b8bc31a324bff9f19b6e6ab9329b7a480df3e"
+    },
+    "study/78s/sentence/73e75909e5ca0f0a4752@73e75909e5ca0f0a4752b496b5dcb6837716cf67300c2c5a4ef53b98e28a52e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1213",
+          "firstSix": "The need to ensure long-term survival",
+          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+        }
+      ]
+    },
+    "study/78s/sentence/53a9893b7e4ee27702c6@53a9893b7e4ee27702c6b62ed9420b01cdb458a0d39b573f055bd8e0b82223bb": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
+      "firstSix": "In patients with symptomatic PAD low-dose",
+      "sha256": "65eedf80d7341a6e1c7d0b3f997b6840d721ed83826406c6836a77322d474925"
+    },
+    "study/78s/sentence/796d9dbec4d4e38fa5b9@796d9dbec4d4e38fa5b9dad00156cd010bff697deb2ed1612aebebe40a0e0335": {
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
+      "locator": "section: MEDICAL THERAPY AND PREVENTIVE FOOT CARE FOR PATIENTS WITH PAD",
+      "firstSix": "In patients with PAD and type",
+      "sha256": "f3ab944262ee8e836f849ecb7a0bc5bc606d38f5c68db959f2585992f8eefaf8"
+    },
+    "study/78s/row/9df056b04c4a14eb37f2@9df056b04c4a14eb37f22737855880e54764243c82f00aa04b153946561d7533": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Women should be screened with US",
+      "sha256": "a7e6775272cdef941dfc9967d740b4c5aafcae2cb1b3e4f57483cd5ad6af5e99",
+      "also": [
+        {
+          "source": "guidelines/IMA-Israeli-Society-for-Vascular-Surgery-CategoryId-9068-intra-abdominal-aneurysm-screening-FAQ-patient-page-Hebrew.html",
+          "locator": "section: מפרצת תוך בטנית",
+          "firstSix": "במידה וקרוב משפחה מקרבה ראשונה לוקה",
+          "sha256": "52d1e91f67f76caf6a4afbe080c3fc38b1d4e392c3812f3f0f4a7853d18e621d"
+        }
+      ]
+    },
+    "study/78s/row/d96fae4f6358aca70cce@27081b24e2ea617f15646d2b565982b2483fa9343b22ceb2d0a3be8321647cc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1212",
+      "firstSix": "Contemporary quality databases have demonstrated that",
+      "sha256": "e48845b809ceb49d8d32a7fcb0a18f2e740d617494a9a220c77a2b6475a338ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Although generally believed to be less",
+          "sha256": "11e547fc73130f6959831999cd502b9406e8dbb83c41e9aafa8115c620148eac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1212",
+          "firstSix": "Thus in high-risk patients amputation may",
+          "sha256": "8b759b10f590d89d58053fc3e483780a47e74ab04e560cff6a23ec1b81edc765"
+        }
+      ]
+    },
     "study/67s/row/af965ec99469b7504585@2754ab187f56fb8032a3c90b0e059d3418ed8adf18b18f9b01e0166d1b6208a3": {
       "source": "Hazzard 8e",
       "locator": "p. 1049",
@@ -616615,8 +618771,8 @@
       "change": "972391e36e4bf426649ef58713a6f8d2f6cc9991d6cd75e27d3913eac4ee33b5"
     },
     "question/mcq-0248cf414c0e282383f0c986": {
-      "issue": "official-explanation",
-      "change": "e5407a086388040f8151baf1c8b25c88c0d1b56e433006dc73c785f748a333c2"
+      "issue": "t16-2712/s78/mcq-0248cf414c0e282383f0c986",
+      "change": "2626ee02989e38966202c79af5c35f8b2596f718cf06b716d086a8040e391c32"
     },
     "question/mcq-024e07e2ff08e1de62ff6a0b": {
       "issue": "parked-unchecked-16.12.2026",
@@ -631631,8 +633787,8 @@
       "change": "f128a73d3f8a44c22224ca1bac582d40ee03992ce46f39583fd3d42178006645"
     },
     "question/mcq-8c2e249d7c54762ff2a08ac6": {
-      "issue": "explanation-contrast",
-      "change": "7b872ea9a6c7348e1f98163b04195d4c6a84e072e416cb999f877f710a7e2841"
+      "issue": "t16-2712/s78/mcq-8c2e249d7c54762ff2a08ac6",
+      "change": "31f636bebabbed85d5c5ab71f49a8311d7251a6913605097bbb754bdfd4694c3"
     },
     "question/mcq-8c3c56d50dcd26f5d657a721": {
       "issue": "meaning-meaning-b13-mcq-8c3c56d50dcd26f5d657a721",
@@ -637239,8 +639395,8 @@
       "change": "595542be5e2bab1daa05cbb2a192efd9c2f3eb788541addebf63aa601173c3b8"
     },
     "question/mcq-c097a4ee0e4ce1d2692e5bb9": {
-      "issue": "explanation-contrast",
-      "change": "73f0f6cd34d5253e2660131b1e8e32bf1193d612da1b971988eefb4b1bf21358"
+      "issue": "t16-2712/s78/mcq-c097a4ee0e4ce1d2692e5bb9",
+      "change": "ea232d17047f9a500c2c618f0f1fb2a9ffb1c9a1b2d0d81251b097c9b4b2d81f"
     },
     "question/mcq-c09945af9c96bebb1f738a78": {
       "issue": "parked-unchecked-16.12.2026",
@@ -639351,8 +641507,8 @@
       "change": "228a84ac0d0d63d8cc58c479cf08b3669b3f5149a0606dd8caaf83fbb7ce59a6"
     },
     "question/mcq-d606d4971ee0e51892e25d64": {
-      "change": "7131390ed49d001a94600ce414c7519fca3d683323543689dfac113ac488fb4b",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s78/mcq-d606d4971ee0e51892e25d64",
+      "change": "aca51ad23d1e4b49ac947c11112db40b96c1047a41e3429a9038f81bb170bdad"
     },
     "question/mcq-d610cab663179720b481290d": {
       "issue": "explanation-contrast",
@@ -650259,8 +652415,8 @@
       "change": "ec11624595ac62003202bf279b255d5e8c934e89a92d96c6b080b9d7ad4d6cf7"
     },
     "study/78s": {
-      "issue": "lost-facts-2612/78s",
-      "change": "aaef6da6e0ce151ef9e595aa551c98a38c0d76e9b86f27f9a77708be4b091c4c"
+      "issue": "t16-2712/s78/78s",
+      "change": "c54906dd1de0bcaa93dea934f02bba9a32fac6d153036dcfbee17d5fcdbc6a7e"
     },
     "study/79s": {
       "issue": "t13-2712/s79/79s",

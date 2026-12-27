@@ -14060,7 +14060,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Exam: Her asymptomatic 80% carotid stenosis favors endarterectomy if survival exceeds five years and operative risk is low. Now: trials did not establish added benefit from surgery over intensive medical treatment.**\n\n**A. התחלת טיפול בסטטינים רק במידה ויש לה היפרליפידמיה.** Statin treatment helps stabilize plaque. It is part of risk reduction even without a history of high cholesterol.\n**B. ניתוח carotid endarterectomy.** Assess procedural risk before recommending surgery. The accepted 30-day risk of stroke or death for asymptomatic disease is below 3%.\n**C. שינוי אורחות חיים כולל הפסקת עישון ומעקב לחצי שנה.** Smoking cessation matters, but she also needs medical risk reduction with lipid-lowering and antiplatelet therapy.\n**D. צנתור וסטנט לעורק הקרוטידי.** In high-grade asymptomatic disease, adding stenting to intensive medical care reduced a combined stroke and death outcome compared with medical care alone.\n\nTrap: The stenting and surgery groups were studied in separate parallel trials. Do not treat the results as a direct comparison of the procedures.\n\nKey note: Hazzard advises carotid endarterectomy for asymptomatic stenosis greater than 70% to 80% when life expectancy exceeds 5 years. By contrast, in parallel trials of high-grade asymptomatic carotid stenosis, adding stenting led to a lower 4-year risk of perioperative stroke or death or ipsilateral stroke than intensive medical management alone. Carotid endarterectomy did not lead to a significant benefit.\n\nReference · Hazzard 8e, pp. 972–973, 1210, 1213–1214; Brott et al., NEJM 2026;394:219–231 (CREST-2).",
+    "explanation": "**Exam: Her asymptomatic 80% carotid stenosis favors endarterectomy if survival exceeds five years and operative risk is low. Now: trials did not establish added benefit from surgery over intensive medical treatment.**\n\n**A. התחלת טיפול בסטטינים רק במידה ויש לה היפרליפידמיה.** Statin treatment helps stabilize plaque. It is part of risk reduction even without a history of high cholesterol.\n**B. ניתוח carotid endarterectomy.** Assess procedural risk before recommending surgery. The accepted 30-day risk of stroke or death for asymptomatic disease is below 3%.\n**C. שינוי אורחות חיים כולל הפסקת עישון ומעקב לחצי שנה.** Stopping to smoke matters, but at 80% the exam wants more than waiting: an operation, when she has more than 5 years to live. This choice also leaves out the statin and the antiplatelet drug.\n**D. צנתור וסטנט לעורק הקרוטידי.** By the rule behind the key a stent is for an irradiated or operated neck, a paralyzed vocal cord on the other side, or serious heart disease. None of these is told of her. Today it is less clear: in a newer trial of patients without symptoms, a stent added to strong drugs lowered the risk of stroke.\n\nTrap: It is tempting to choose the stent, because it needs no cut in the neck. Through the groin it brings more strokes around the procedure than the operation.\n\nKey note: Hazzard advises carotid endarterectomy for asymptomatic stenosis greater than 70% to 80% when life expectancy exceeds 5 years. By contrast, in parallel trials of high-grade asymptomatic carotid stenosis, adding stenting led to a lower 4-year risk of perioperative stroke or death or ipsilateral stroke than intensive medical management alone. Carotid endarterectomy did not lead to a significant benefit.\n\nReference · Hazzard 8e, pp. 972–973, 1210, 1213–1214; Brott et al., NEJM 2026;394:219–231 (CREST-2).",
     "ref": "Hazzard 7e · p. 1219-1220",
     "images": [],
     "topic": 20,
@@ -14097,14 +14097,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שינוי אורחות חיים כולל הפסקת עישון ומעקב לחצי שנה.** Smoking cessation matters, but she also needs medical risk reduction with lipid-lowering and antiplatelet therapy."
+          "body": ". שינוי אורחות חיים כולל הפסקת עישון ומעקב לחצי שנה.** Stopping to smoke matters, but at 80% the exam wants more than waiting: an operation, when she has more than 5 years to live. This choice also leaves out the statin and the antiplatelet drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". צנתור וסטנט לעורק הקרוטידי.** In high-grade asymptomatic disease, adding stenting to intensive medical care reduced a combined stroke and death outcome compared with medical care alone."
+          "body": ". צנתור וסטנט לעורק הקרוטידי.** By the rule behind the key a stent is for an irradiated or operated neck, a paralyzed vocal cord on the other side, or serious heart disease. None of these is told of her. Today it is less clear: in a newer trial of patients without symptoms, a stent added to strong drugs lowered the risk of stroke."
         }
       ]
     ],
@@ -14133,7 +14133,7 @@
         ]
       },
       {
-        "text": "\nTrap: The stenting and surgery groups were studied in separate parallel trials. Do not treat the results as a direct comparison of the procedures.\n\nKey note: Hazzard advises carotid endarterectomy for asymptomatic stenosis greater than 70% to 80% when life expectancy exceeds 5 years. By contrast, in parallel trials of high-grade asymptomatic carotid stenosis, adding stenting led to a lower 4-year risk of perioperative stroke or death or ipsilateral stroke than intensive medical management alone. Carotid endarterectomy did not lead to a significant benefit.\n\nReference · Hazzard 8e, pp. 972–973, 1210, 1213–1214; Brott et al., NEJM 2026;394:219–231 (CREST-2)."
+        "text": "\nTrap: It is tempting to choose the stent, because it needs no cut in the neck. Through the groin it brings more strokes around the procedure than the operation.\n\nKey note: Hazzard advises carotid endarterectomy for asymptomatic stenosis greater than 70% to 80% when life expectancy exceeds 5 years. By contrast, in parallel trials of high-grade asymptomatic carotid stenosis, adding stenting led to a lower 4-year risk of perioperative stroke or death or ipsilateral stroke than intensive medical management alone. Carotid endarterectomy did not lead to a significant benefit.\n\nReference · Hazzard 8e, pp. 972–973, 1210, 1213–1214; Brott et al., NEJM 2026;394:219–231 (CREST-2)."
       }
     ]
   },
@@ -155264,7 +155264,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Her prior neck radiation favors stenting for this symptomatic right carotid stenosis.**\n\n**A. Endarterectomy through a cervical incision.** This is generally preferred after age 80, whereas she is younger and has an irradiated neck.\n**B. Percutaneous endovascular stent placement.** A percutaneous approach avoids an incision through tissue exposed to radiation during lymphoma treatment.\n**C. Maximal medical therapy without a procedure.** Her symptomatic stenosis exceeds 70% and life expectancy exceeds 5 years, favoring intervention alongside medical therapy.\n**D. Catheter angiography before deciding.** Reserve invasive angiography for conflicting or uncertain imaging because it carries a stroke risk.\n\nTrap: Endarterectomy is the standard operation for high-grade stenosis, so look for a reason to avoid a neck incision.\n\nReference · Hazzard 8e, pp. 1213–1214.",
+    "explanation": "**Her prior neck radiation favors stenting for this symptomatic right carotid stenosis.**\n\n**A. Endarterectomy through a cervical incision.** In a healthy neck this would be the first choice for her: symptoms 6 days ago, and older than 70. Her neck was irradiated, and this speaks for the stent.\n**B. Percutaneous endovascular stent placement.** A percutaneous approach avoids an incision through tissue exposed to radiation during lymphoma treatment.\n**C. Maximal medical therapy without a procedure.** Her symptomatic stenosis exceeds 70% and life expectancy exceeds 5 years, favoring intervention alongside medical therapy.\n**D. Catheter angiography before deciding.** Reserve invasive angiography for conflicting or uncertain imaging because it carries a stroke risk.\n\nTrap: Endarterectomy is the standard operation for high-grade stenosis, so look for a reason to avoid a neck incision.\n\nCurrent practice: Exam: a stent after radiation of the neck. Now: after radiation the operation or the stent is chosen for each patient alone (ESVS, 2023).\n\nReference · Hazzard 8e, pp. 1213–1214. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, recommendations 42 and 54, PDF pp. 45, 49.",
     "ref": "Hazzard 8e, pp. 1213–1214",
     "images": [],
     "topic": 20,
@@ -155285,7 +155285,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Endarterectomy through a cervical incision.** This is generally preferred after age 80, whereas she is younger and has an irradiated neck."
+          "body": ". Endarterectomy through a cervical incision.** In a healthy neck this would be the first choice for her: symptoms 6 days ago, and older than 70. Her neck was irradiated, and this speaks for the stent."
         }
       ],
       [
@@ -155335,7 +155335,7 @@
         ]
       },
       {
-        "text": "\nTrap: Endarterectomy is the standard operation for high-grade stenosis, so look for a reason to avoid a neck incision.\n\nReference · Hazzard 8e, pp. 1213–1214."
+        "text": "\nTrap: Endarterectomy is the standard operation for high-grade stenosis, so look for a reason to avoid a neck incision.\n\nCurrent practice: Exam: a stent after radiation of the neck. Now: after radiation the operation or the stent is chosen for each patient alone (ESVS, 2023).\n\nReference · Hazzard 8e, pp. 1213–1214. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, recommendations 42 and 54, PDF pp. 45, 49."
       }
     ],
     "content_changed": true,
@@ -197305,7 +197305,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Start optimal medical treatment for the carotid stenosis. At 50% narrowing, confirm that the event arose in that artery’s territory and weigh operative risk before considering surgery.**\n\n**A. טיפול תרופתי כולל נוגדי טסיות, סטטינים, איזון סוכרת ויתר לחץ דם.** Initial management of symptomatic and asymptomatic stenosis maximizes antiplatelet and lipid-lowering therapy, with tight blood pressure control and optimized diabetes management.\n**B. Carotid artery stenting.** Prior neck irradiation or previous carotid surgery could make stenting a more attractive option.\n**C. Carotid endarterectomy.** Endarterectomy for a transient ischemic attack in the territory of the internal carotid artery has been proven effective for patients with 50% to 69% stenosis. In trial data, endarterectomy tended to show greater efficacy than stenting at older ages.\n**D. ההחלטה הטיפולית תלויה בתוחלת החיים הצפויה.** Benefit from intervention takes time to accrue. Expected survival under five years weighs against surgery.\n\nTrap: Carotid stenting avoids open surgery, but that alone does not make it safer. Older patients have a higher procedural stroke risk with stenting than with endarterectomy.\n\nKey note: The key accepts א, ג, ד. An answer was added on appeal. Medical therapy is appropriate now. Endarterectomy for 50 percent stenosis requires symptoms attributable to that artery and a favorable balance of benefit and procedural risk. Frailty and life expectancy matter.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214; ch. 62, p. 972.",
+    "explanation": "**Start optimal medical treatment for the carotid stenosis. At 50% narrowing, confirm that the event arose in that artery’s territory and weigh operative risk before considering surgery.**\n\n**A. טיפול תרופתי כולל נוגדי טסיות, סטטינים, איזון סוכרת ויתר לחץ דם.** Initial management of symptomatic and asymptomatic stenosis maximizes antiplatelet and lipid-lowering therapy, with tight blood pressure control and optimized diabetes management.\n**B. Carotid artery stenting.** A stent is for an irradiated or operated neck, a paralyzed vocal cord on the other side, or heart disease. None of these is told of her. At her age, after symptoms, it also brings more strokes and deaths within 30 days than the operation: 11.9% against 6.5%.\n**C. Carotid endarterectomy.** Endarterectomy for a transient ischemic attack in the territory of the internal carotid artery has been proven effective for patients with 50% to 69% stenosis. In trial data, endarterectomy tended to show greater efficacy than stenting at older ages.\n**D. ההחלטה הטיפולית תלויה בתוחלת החיים הצפויה.** Benefit from intervention takes time to accrue. Expected survival under five years weighs against surgery.\n\nTrap: It is tempting to give the stent to a frail woman, because it spares her the operation. That does not make it safer: through the groin it brings more strokes than endarterectomy.\n\nKey note: The key accepts א, ג, ד. An answer was added on appeal. Medical therapy is appropriate now. Endarterectomy for 50 percent stenosis requires symptoms attributable to that artery and a favorable balance of benefit and procedural risk. Frailty and life expectancy matter.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214; ch. 62, p. 972.",
     "ref": "Hazzard 8e · p. 1213-1214",
     "images": [],
     "topic": 20,
@@ -197340,7 +197340,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Carotid artery stenting.** Prior neck irradiation or previous carotid surgery could make stenting a more attractive option."
+          "body": ". Carotid artery stenting.** A stent is for an irradiated or operated neck, a paralyzed vocal cord on the other side, or heart disease. None of these is told of her. At her age, after symptoms, it also brings more strokes and deaths within 30 days than the operation: 11.9% against 6.5%."
         }
       ],
       [
@@ -197383,7 +197383,7 @@
         ]
       },
       {
-        "text": "\nTrap: Carotid stenting avoids open surgery, but that alone does not make it safer. Older patients have a higher procedural stroke risk with stenting than with endarterectomy.\n\nKey note: The key accepts א, ג, ד. An answer was added on appeal. Medical therapy is appropriate now. Endarterectomy for 50 percent stenosis requires symptoms attributable to that artery and a favorable balance of benefit and procedural risk. Frailty and life expectancy matter.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214; ch. 62, p. 972."
+        "text": "\nTrap: It is tempting to give the stent to a frail woman, because it spares her the operation. That does not make it safer: through the groin it brings more strokes than endarterectomy.\n\nKey note: The key accepts א, ג, ד. An answer was added on appeal. Medical therapy is appropriate now. Endarterectomy for 50 percent stenosis requires symptoms attributable to that artery and a favorable balance of benefit and procedural risk. Frailty and life expectancy matter.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214; ch. 62, p. 972."
       }
     ]
   },
@@ -571729,7 +571729,7 @@
     "id": "mcq-c097a4ee0e4ce1d2692e5bb9",
     "sourceIndex": 12224,
     "kind": "practice",
-    "q": "A 76-year-old man with life expectancy over 5 years had transient dysarthria; imaging shows a small left middle cerebral artery infarct. Angiography shows 85% right and 90% left internal carotid stenosis. His center's 30-day stroke or death rate after endarterectomy is 4%. What is the best plan?",
+    "q": "A 76-year-old man with life expectancy over 5 years had transient dysarthria 8 days ago; imaging shows a small acute left middle cerebral artery infarct. Angiography shows 85% right and 90% left internal carotid stenosis. His center's 30-day stroke or death rate after endarterectomy is 4%. What is the best plan?",
     "o": [
       "Endarterectomy of the right stenosis",
       "Endarterectomy of the left stenosis",
@@ -571741,7 +571741,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Choose left endarterectomy because the infarct makes that stenosis symptomatic. A procedural risk of 4% meets the limit below 6% for symptomatic disease but exceeds the limit below 3% on the asymptomatic right.**\n\n**A. Endarterectomy of the right stenosis.** The right stenosis is opposite the recent infarct and has caused no reported symptoms.\n**B. Endarterectomy of the left stenosis.** His symptomatic left stenosis exceeds 70% and expected survival exceeds five years, supporting surgery.\n**C. Endarterectomy of both stenoses.** The right side is asymptomatic, so its acceptable procedural risk is lower than the center reports.\n**D. Medical therapy for both stenoses.** Medical therapy remains important but alone misses the surgical benefit on the symptomatic side.\n\nTrap: Before treating both stenoses, identify the territory of the infarct because only the artery supplying that territory is symptomatic here.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214.",
+    "explanation": "**Choose left endarterectomy because the infarct makes that stenosis symptomatic. A procedural risk of 4% meets the limit below 6% for symptomatic disease but exceeds the limit below 3% on the asymptomatic right.**\n\n**A. Endarterectomy of the right stenosis.** The right stenosis is opposite the recent infarct and has caused no reported symptoms. For a side without symptoms this center's 4% is above the limit of 3%.\n**B. Endarterectomy of the left stenosis.** His symptomatic left stenosis exceeds 70% and expected survival exceeds five years, supporting surgery.\n**C. Endarterectomy of both stenoses.** The right side is asymptomatic, so its acceptable procedural risk is lower than the center reports.\n**D. Medical therapy for both stenoses.** Medical therapy remains important but alone misses the surgical benefit on the symptomatic side.\n\nTrap: Before treating both stenoses, identify the territory of the infarct because only the artery supplying that territory is symptomatic here.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, recommendation 40, PDF p. 44.",
     "ref": "Hazzard 8e, ch. 78, pp. 1212–1214",
     "images": [],
     "topic": 20,
@@ -571754,7 +571754,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Endarterectomy of the right stenosis.** The right stenosis is opposite the recent infarct and has caused no reported symptoms."
+          "body": ". Endarterectomy of the right stenosis.** The right stenosis is opposite the recent infarct and has caused no reported symptoms. For a side without symptoms this center's 4% is above the limit of 3%."
         }
       ],
       [
@@ -571804,16 +571804,15 @@
         ]
       },
       {
-        "text": "\nTrap: Before treating both stenoses, identify the territory of the infarct because only the artery supplying that territory is symptomatic here.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214."
+        "text": "\nTrap: Before treating both stenoses, identify the territory of the infarct because only the artery supplying that territory is symptomatic here.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, recommendation 40, PDF p. 44."
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
-      "locator": "Hazzard 8e, ch. 78, pp. 1212–1214",
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 44",
       "outcome": "VERIFIED",
-      "release": "v851",
-      "route": "unpark",
-      "changedAt": "2026-12-18T01:56:07+00:00"
+      "release": "v1087",
+      "changedAt": "2026-12-27T06:34:46+02:00"
     },
     "content_changed": true
   },
