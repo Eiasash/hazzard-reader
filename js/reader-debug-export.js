@@ -679,6 +679,8 @@
     const status=section.querySelector('[role=status]');
     const summary=document.createElement('p');summary.className='meta';
     status.before(summary);
+    // An error of an earlier version stays in the file, not on this screen.
+    const current=async()=>({errors:(await H.rows('errors')).filter(e=>e.version===window.HazzardRelease?.version).length});
     function describe(records){
       // The file keeps the updates and releases. Here only errors count.
       summary.textContent=records&&!records.unavailable&&records.errors?
@@ -686,7 +688,7 @@
     }
     HazzardDebug.show=async()=>{
       await H.release(window.HazzardRelease?.version);
-      const [records,usage]=await Promise.all([safely(H.totals),safely(()=>usageReport(false))]);
+      const [records,usage]=await Promise.all([safely(current),safely(()=>usageReport(false))]);
       showWeek(table,usage);describe(records);
     };
     let busy=false;
@@ -702,7 +704,7 @@
             if(action==='all'&&await HazzardDebug.clearUsage()===false)throw Error();
             status.textContent=action==='all'?'Errors and usage cleared.':'Errors cleared.';
           }catch{status.textContent='The log could not be fully cleared. Try again.'}
-          describe(await safely(H.totals));showWeek(table,await safely(()=>usageReport(false)));return;
+          describe(await safely(current));showWeek(table,await safely(()=>usageReport(false)));return;
         }
       }catch{status.textContent=HazzardHealth.trouble.diagnostics}finally{busy=false}
     });
