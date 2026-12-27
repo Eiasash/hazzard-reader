@@ -238,8 +238,6 @@ A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually
 | **Tolterodine** | 1 to 2 mg twice a day.<br>Extended release: 4 mg a day. | Lower dose in severe kidney disease or reduced liver function.<br>Extended release: less dry mouth. |
 | **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day.<br>Darifenacin 7.5 to 15 mg a day. | The same side effects.<br>Darifenacin: lower dose in reduced liver function. |
 
-Hazzard's drug table gives the doses of tolterodine, fesoterodine and darifenacin<span class="study-source-link"> (<a href="?chapter=47#p712">p. 712</a>)</span>.
-
 Hazzard uses neither beta-3 agonist in uncontrolled hypertension.
 
 **Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
