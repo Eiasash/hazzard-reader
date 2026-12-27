@@ -279,6 +279,9 @@ function renderLibraryHits(rows,host,groups,preferredChapter,word){
     function priority(chapter,hits){
       if(chapter==='drugs')return 4;
       if(hits.every(row=>row.source==='Question'))return 0;
+      // The exact name of a dosing row beats the number of times a
+      // different indication happens to mention the same drug.
+      if(hits.some(row=>row.focused&&studyView(row)&&row.rowName&&HazzardSearchTerms.fold(row.rowName).includes(query)))return 3.75;
       if(hits.some(row=>row.focused&&studyView(row)))return 3.5;
       if(chapter===preferredChapter)return 3;
       return hits.some(studyView)?2:1;

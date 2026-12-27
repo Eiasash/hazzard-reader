@@ -543,7 +543,11 @@ function landOnMatch(target,block){
     const bottom=Math.min(v.bottom,window.visualViewport?.height+(window.visualViewport?.offsetTop||0)||innerHeight);
     const r=target.getClientRects()[0]||target.getBoundingClientRect();
     const table=element.closest('.table-wrap');if(table){const box=table.getBoundingClientRect();if(r.left<box.left+8||r.right>box.right-8)table.scrollLeft+=r.left-box.left-12}
-    readerScroll.scrollBy(0,r.top-(top+Math.min(32,Math.max(0,bottom-top)*.12)));
+    // A dose or limit without its row label can belong to the next drug
+    // on screen. Bring the row into view if the match will fit beside it.
+    const row=element.closest('tr')?.getBoundingClientRect();
+    const lead=row&&row.top<=r.top&&r.bottom-row.top<(bottom-top)*.72?row.top:r.top;
+    readerScroll.scrollBy(0,lead-(top+Math.min(32,Math.max(0,bottom-top)*.12)));
   };
   align();
   if(target instanceof Range&&CSS.highlights)CSS.highlights.set('page-find-current',new Highlight(target));
