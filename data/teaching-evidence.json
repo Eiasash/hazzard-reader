@@ -311375,30 +311375,6 @@
       "firstSix": "אישה בת65 צפויה לחיות בממוצע עד",
       "sha256": "a77aaecccc7da2ba0a5dcf6e1a18a5fa1a59c2a41246aad3cb7c5e32af0fb46d"
     },
-    "study/2s/row/a2498d45d9b2f267d185@38c8c56c2aed4fcc34fc16dc6b0bc990034063f3da1a585e4423f952722af76e": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 270",
-      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
-      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98"
-    },
-    "study/2s/row/a2498d45d9b2f267d185@4b747775fc664b6b417d34d28fe24f90b00fe0403411f3c69c98713d4289bf49": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 30",
-      "firstSix": "12 מהקשישים גרים במשק בית של",
-      "sha256": "a86d9cbb579478ec946246c48b9597a170ada4c39d9abcdacd2e36b6751532a2"
-    },
-    "study/2s/row/a2498d45d9b2f267d185@e8f8d3b1473ea239bb21db012d300c5f100f6659607bfccff3314e99233e5a55": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 270",
-      "firstSix": "בסוף שנת2023 שהו1.7 מבני65 במוסד לטיפול",
-      "sha256": "c1d212fa27c515fdd6666546819c3bb89dd2e4cdd31ac6dde37f55afd37d821d"
-    },
-    "study/2s/row/a2498d45d9b2f267d185@ec7bf749eacdc26076e73dc1f69efb80d4f79637d8ff1987ac699eee3267053b": {
-      "source": "guidelines/CBS-Israel-2026-Senior-Citizen-Month-EN.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Approximately 292 000 persons aged 65",
-      "sha256": "ad5078bbb6b322d131e2226e35890d0e6e7817ae9608a7e31398aa40aa408b19"
-    },
     "study/2s/row/c2262269eafb19cfa68c@17bbe38428d980766d20ece7001290f79537954fb18601b9ade1cbd4f23b8fc6": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 35",
@@ -624639,6 +624615,54 @@
       "locator": "PDF p. 34",
       "firstSix": "In moderate or profound hyponatraemia we",
       "sha256": "f8f703456c6c0505f09534c52e8c2c994e5195dde7bab9238860a99983998b52"
+    },
+    "study/23s/sentence/02e14638295ffb7f7d1a@02e14638295ffb7f7d1ae1a49cd23b3e9e4cd1fcd72cdfa26bfebe15f34126d0": {
+      "source": "guidelines/MoH-IL-Nyxoid-doctor-leaflet-2024-11-Rishum01_19_702105624.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "QUALITATIVE AND QUANTITATIVE COMPOSITION Each nasal",
+      "sha256": "cba5554ff673fd3613a55500f6fc7975df45f8e4262c97a603db38df0b446229"
+    },
+    "study/2s/row/b48becdf5dbbbf3c7063@38c8c56c2aed4fcc34fc16dc6b0bc990034063f3da1a585e4423f952722af76e": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 270",
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98"
+    },
+    "study/2s/row/b48becdf5dbbbf3c7063@4b747775fc664b6b417d34d28fe24f90b00fe0403411f3c69c98713d4289bf49": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "12 מהקשישים גרים במשק בית של",
+      "sha256": "a86d9cbb579478ec946246c48b9597a170ada4c39d9abcdacd2e36b6751532a2"
+    },
+    "study/2s/row/b48becdf5dbbbf3c7063@6eb06388f086ffb0bdb5f0a1659eb68ad9cf243d8ecc2fa7c1dbbcc87cbb8b2a": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 120",
+      "firstSix": "בני65 לפי סוג משק הבית 1",
+      "sha256": "e28a4e575696d0e79c27aa38d50c87c1a39c4c9115bf5e4b02acbddc7adadf81"
+    },
+    "study/2s/row/b48becdf5dbbbf3c7063@e8f8d3b1473ea239bb21db012d300c5f100f6659607bfccff3314e99233e5a55": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 270",
+      "firstSix": "בסוף שנת2023 שהו1.7 מבני65 במוסד לטיפול",
+      "sha256": "c1d212fa27c515fdd6666546819c3bb89dd2e4cdd31ac6dde37f55afd37d821d"
+    },
+    "study/2s/row/b48becdf5dbbbf3c7063@ec7bf749eacdc26076e73dc1f69efb80d4f79637d8ff1987ac699eee3267053b": {
+      "source": "guidelines/CBS-Israel-2026-Senior-Citizen-Month-EN.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Approximately 292 000 persons aged 65",
+      "sha256": "ad5078bbb6b322d131e2226e35890d0e6e7817ae9608a7e31398aa40aa408b19"
+    },
+    "study/54s/sentence/19f3bba4f49efa3ff6be@ab99de5bca899ab5f0649bfd7d218026d221a325dee44d96a08200bab89837a6": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "High-gradient AS mean gradient 40 mmHg",
+      "sha256": "27ccc0156a4e2db777ea82b5158efd918a96c22a1132fbc57574f1fe376774d2"
+    },
+    "study/54s/sentence/2ef82b4cdf4ac0069ea5@2ef82b4cdf4ac0069ea595d2c0fc211aded4255f97eb7474da4e76273217a6ad": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "High-gradient AS mean gradient 40 mmHg",
+      "sha256": "27ccc0156a4e2db777ea82b5158efd918a96c22a1132fbc57574f1fe376774d2"
     }
   },
   "corrections": {
@@ -660879,7 +660903,7 @@
       "change": "04f056f133ee941cc4d545edf317f939130872717394341c52d274b06ff998f3"
     },
     "study/107s": {
-      "issue": "back2-2712/h/107s",
+      "issue": "back2-2712/n/107s",
       "change": "3f48ba2b4b05066a45af3cd0be47bdc80616897f1f877ff570166d9934939e68"
     },
     "study/108s": {
@@ -660907,7 +660931,7 @@
       "change": "48cdbdf59e121f563cf9dd493fbef6b494ee5c00c5b25e1b8bbab188827922a7"
     },
     "study/15s": {
-      "issue": "back2-2712/h/15s",
+      "issue": "back2-2712/n/15s",
       "change": "52972061a4ea330b6edab2aa5afbf503fafc6a203284cd44f83ddd964c8fa2d8"
     },
     "study/16s": {
@@ -660919,7 +660943,7 @@
       "change": "e22bc2181e8fb31199cbbd62064cd20ee02bf0e43124ae9832bcf92cb9d76052"
     },
     "study/18s": {
-      "issue": "back2-2712/h/18s",
+      "issue": "back2-2712/n/18s",
       "change": "363795a6edddf54e528e5034feff80553c1abe9450e3aec97d50648bc33ec5aa"
     },
     "study/19s": {
@@ -660971,8 +660995,8 @@
       "change": "595a5a6e191a0f04d9530013a1ad3ad02db1f0db242db7c21eb0da68c21f2c7a"
     },
     "study/2s": {
-      "issue": "lost-facts-2612/2s",
-      "change": "e74584b9dc4c2f61a35d09d159795ad9c0bb7f54491ad6288ae8411f600cc2d7"
+      "issue": "back2-2712/n/2s",
+      "change": "49c960f5980a42f8d06d84501f252162f8b96837b0e08a60ee2ca9bcbd3ca837"
     },
     "study/30s": {
       "issue": "t12-2712/s30/30s",
@@ -661167,7 +661191,7 @@
       "change": "0c909d8e3820eed7449ef520de25e41b9d784303d4536d1c6d28b233f2b05113"
     },
     "study/74s": {
-      "issue": "back2-2712/h/74s",
+      "issue": "back2-2712/n/74s",
       "change": "b31ad9e6d1a4b46f98e33907391da84b13245742e9c4fcb87d0d1729b4035568"
     },
     "study/75s": {
@@ -661183,7 +661207,7 @@
       "change": "ec11624595ac62003202bf279b255d5e8c934e89a92d96c6b080b9d7ad4d6cf7"
     },
     "study/78s": {
-      "issue": "back2-2712/h/78s",
+      "issue": "back2-2712/n/78s",
       "change": "b9d5b956a74b3e1a8c79fec12fa7b128bfde4154d962e39e9bf334f8a2814a5e"
     },
     "study/79s": {
@@ -661215,7 +661239,7 @@
       "change": "22bb59192978341cc54f9d783042eb544c83a448f4491421b46a27ec310c8422"
     },
     "study/85s": {
-      "issue": "back2-2712/h/85s",
+      "issue": "back2-2712/n/85s",
       "change": "01e893c7d0abf29f29113e3987455e1528f3195bf4eaeec9b0a1607f87a1a9c7"
     },
     "study/86s": {
