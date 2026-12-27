@@ -2540,7 +2540,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Taper brotizolam gradually while starting cognitive behavioral therapy for insomnia. After years of nightly dosing she needs both withdrawal prevention and durable relief.**\n\n**A. הפסקה מידית של BROTIZOLAM בעקבות הנפילות, גם במחיר של הפרעה בשינה.** Her falls make continued use hazardous, but abrupt withdrawal can cause rebound insomnia.\n**B. החלפה של הטיפול מ- BROTIZOLAM ל- TRAZODIL.** She has no clear depressive symptoms, and trazodone can worsen postural hypotension in someone already falling.\n**C. הפחתה הדרגתית של הטיפול ב BROTIZOLAM ובמקביל הפניה לטיפול קוגניטיבי התנהגותי להפרעות שינה.** Daily use for more than 30 days can bring physical dependence, so a benzodiazepine is tapered. Behavioral therapy can sustain the improvement in sleep longer than medication.\n**D. הערכה במעבדת שינה לקביעת דפוס השינה והתאמת טיפול תרופתי.** Reserve a sleep study for suspected coexisting disease such as sleep apnea. Longstanding insomnia alone does not require it.\n\nTrap: An early response to trazodone may mislead. In a study of people without depression the benefit faded after two weeks.\n\nReference · Hazzard 8e, ch. 44, pp. 658–661; ch. 68, p. 1065.",
+    "explanation": "**Taper brotizolam gradually while starting cognitive behavioral therapy for insomnia. After years of nightly dosing she needs both withdrawal prevention and durable relief.**\n\n**A. הפסקה מידית של BROTIZOLAM בעקבות הנפילות, גם במחיר של הפרעה בשינה.** Her falls are a reason to stop, but not at once. After ten years of nightly use, sudden withdrawal can cost her more than sleep: it can bring seizures and delirium.\n**B. החלפה של הטיפול מ- BROTIZOLAM ל- TRAZODIL.** She has no clear depressive symptoms, and trazodone can worsen postural hypotension in someone already falling.\n**C. הפחתה הדרגתית של הטיפול ב BROTIZOLAM ובמקביל הפניה לטיפול קוגניטיבי התנהגותי להפרעות שינה.** Daily use for more than 30 days can bring physical dependence, so a benzodiazepine is tapered. Behavioral therapy can sustain the improvement in sleep longer than medication.\n**D. הערכה במעבדת שינה לקביעת דפוס השינה והתאמת טיפול תרופתי.** Reserve a sleep study for suspected coexisting disease such as sleep apnea. Longstanding insomnia alone does not require it.\n\nTrap: An early response to trazodone may mislead. In a study of people without depression the benefit faded after two weeks.\n\nReference · Hazzard 8e, ch. 44, pp. 658–661; ch. 68, p. 1065; joint clinical practice guideline on benzodiazepine tapering (J Gen Intern Med 2025), Background and Assessing the Potential for Physical Dependence and Withdrawal.",
     "ref": "Hazzard 7e · p. 780",
     "images": [],
     "topic": 13,
@@ -2558,7 +2558,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הפסקה מידית של BROTIZOLAM בעקבות הנפילות, גם במחיר של הפרעה בשינה.** Her falls make continued use hazardous, but abrupt withdrawal can cause rebound insomnia."
+          "body": ". הפסקה מידית של BROTIZOLAM בעקבות הנפילות, גם במחיר של הפרעה בשינה.** Her falls are a reason to stop, but not at once. After ten years of nightly use, sudden withdrawal can cost her more than sleep: it can bring seizures and delirium."
         }
       ],
       [
@@ -2608,7 +2608,7 @@
         ]
       },
       {
-        "text": "\nTrap: An early response to trazodone may mislead. In a study of people without depression the benefit faded after two weeks.\n\nReference · Hazzard 8e, ch. 44, pp. 658–661; ch. 68, p. 1065."
+        "text": "\nTrap: An early response to trazodone may mislead. In a study of people without depression the benefit faded after two weeks.\n\nReference · Hazzard 8e, ch. 44, pp. 658–661; ch. 68, p. 1065; joint clinical practice guideline on benzodiazepine tapering (J Gen Intern Med 2025), Background and Assessing the Potential for Physical Dependence and Withdrawal."
       }
     ]
   },
@@ -5197,7 +5197,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**A Z-drug may shorten the time he takes to fall asleep slightly. The small benefit comes with substantial risks at his age.**\n\n**A. גורמות לפחות נפילות ושברים לעומת בנזודיאזיפינים.** Falls and fractures remain concerns in older adults, much as they are with benzodiazepines.\n**B. מפחיתות סיכוי לדליריום.** Delirium is a recognized adverse effect, so this is no way to prevent confusion.\n**C. מקצרות מעט את הזמן שלוקח להירדם.** A small reduction in the time spent awake before sleep addresses his particular complaint.\n**D. ההשפעה שלהם טובה מאוד לגבי משך השינה.** The increase in total sleep duration is generally small in older adults.\n\nTrap: Ask about driving as well as falls. The same medicines have been linked to motor vehicle crashes.\n\nReference · American Geriatrics Society Beers Criteria 2019, Table 2, PDF p. 7. Beers Criteria 2023, Table 2.",
+    "explanation": "**A Z-drug may shorten the time he takes to fall asleep slightly. The small benefit comes with substantial risks at his age.**\n\n**A. גורמות לפחות נפילות ושברים לעומת בנזודיאזיפינים.** Falls and fractures remain concerns in older adults, much as they are with benzodiazepines.\n**B. מפחיתות סיכוי לדליריום.** Delirium is a recognized adverse effect, so this is no way to prevent confusion.\n**C. מקצרות מעט את הזמן שלוקח להירדם.** A small reduction in the time spent awake before sleep addresses his particular complaint.\n**D. ההשפעה שלהם טובה מאוד לגבי משך השינה.** The increase in total sleep duration is generally small in older adults.\n\nTrap: It is tempting to see Z-drugs as the safer sleeping pill, because they act for a short time. But delirium, falls, fractures and car crashes are similar to those with benzodiazepines, so older adults should avoid them.\n\nReference · American Geriatrics Society Beers Criteria 2019, Table 2, PDF p. 7. Beers Criteria 2023, Table 2. Hazzard 8e, ch. 44, p. 659.",
     "ref": "2019 AGS Beers Criteria / Pocket Guide",
     "images": [],
     "topic": 13,
@@ -5271,7 +5271,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask about driving as well as falls. The same medicines have been linked to motor vehicle crashes.\n\nReference · American Geriatrics Society Beers Criteria 2019, Table 2, PDF p. 7. Beers Criteria 2023, Table 2."
+        "text": "\nTrap: It is tempting to see Z-drugs as the safer sleeping pill, because they act for a short time. But delirium, falls, fractures and car crashes are similar to those with benzodiazepines, so older adults should avoid them.\n\nReference · American Geriatrics Society Beers Criteria 2019, Table 2, PDF p. 7. Beers Criteria 2023, Table 2. Hazzard 8e, ch. 44, p. 659."
       }
     ]
   },
@@ -18257,7 +18257,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Nine obstructive events per hour exceed the threshold of 5 with significant symptoms. Start positive airway pressure because he falls asleep while driving.**\n\n**A. Repeat sleep study in one year.** More than 15 events per hour can establish the diagnosis even without significant symptoms.\n**B. Positive airway pressure therapy.** Falling asleep at the wheel is severe sleepiness, so his mild apnea needs treatment. He must not drive until the sleepiness has resolved.\n**C. Modafinil every morning.** Reserve wake-promoting medication for persistent sleepiness despite effective treatment of the breathing disorder.\n**D. Mandibular advancement device.** A dental device can treat mild apnea when the mask is refused or not tolerated. With sleepiness at the wheel, the most effective treatment comes first.\n\nTrap: Waiting to repeat the sleep study overlooks the immediate risk from sleepiness at the wheel.\n\nReference · Hazzard 8e, Ch. 44, pp. 645, 646, 649, 650.",
+    "explanation": "**Nine obstructive events per hour exceed the threshold of 5 with significant symptoms. Start positive airway pressure because he falls asleep while driving.**\n\n**A. Repeat sleep study in one year.** Waiting a year leaves him asleep at traffic lights. Going without treatment is reasonable only for a patient with minimal symptoms who declines it.\n**B. Positive airway pressure therapy.** Falling asleep at the wheel is severe sleepiness, so his mild apnea needs treatment. He must not drive until the sleepiness has resolved.\n**C. Modafinil every morning.** Reserve wake-promoting medication for persistent sleepiness despite effective treatment of the breathing disorder.\n**D. Mandibular advancement device.** A dental device can treat mild apnea when the mask is refused or not tolerated. With sleepiness at the wheel, the most effective treatment comes first.\n\nTrap: Waiting to repeat the sleep study overlooks the immediate risk from sleepiness at the wheel.\n\nReference · Hazzard 8e, Ch. 44, pp. 645, 646, 649, 650.",
     "ref": "Hazzard 8e, Ch. 44, pp. 645, 646, 649, 650",
     "images": [],
     "topic": 13,
@@ -18280,7 +18280,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat sleep study in one year.** More than 15 events per hour can establish the diagnosis even without significant symptoms."
+          "body": ". Repeat sleep study in one year.** Waiting a year leaves him asleep at traffic lights. Going without treatment is reasonable only for a patient with minimal symptoms who declines it."
         }
       ],
       [
@@ -213877,7 +213877,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Magnesium is not an established treatment for restless legs syndrome. Pregabalin is an effective option.**\n\n**A. TRAMADOL.** Tramadol is listed among the opioid options for refractory disease. Reserve this class for difficult cases rather than starting it routinely.\n**B. PREGABALIN (LYRICA).** Pregabalin relieved restless legs as effectively as pramipexole, with less treatment-related worsening of symptoms.\n**C. CARBIDOPA/LEVODOPA (SINEMET).** Carbidopa-levodopa is used as needed when symptoms are infrequent, because augmentation is frequent with regular use.\n**D. MAGNESIUM.** Magnesium is not an established treatment for restless legs, whereas iron is given when ferritin is less than 75 mcg/L.\n\nTrap: Low-dose opioids may help refractory symptoms. Levodopa also has a limited role for infrequent episodes, even though neither is a routine first choice.\n\nCurrent practice: Dopamine agonists were taught as the long-established treatment of choice for restless legs syndrome. The current guidance is the American Academy of Sleep Medicine guideline of 2025. Weighing the risks of augmentation against the clinical benefits, it suggests against dopamine agonists or levodopa as standard treatments in adults with restless legs syndrome.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653, Table 44-2; American Academy of Sleep Medicine guideline (Winkelman et al., J Clin Sleep Med 2025), recommendations 11 to 14 and Discussion. German sleep and neurological societies, 2024, Magnesium (PMC11539677).",
+    "explanation": "**Magnesium is not an established treatment for restless legs syndrome. Pregabalin is an effective option.**\n\n**A. TRAMADOL.** Tramadol is listed among the opioid options for refractory disease. Reserve this class for difficult cases rather than starting it routinely.\n**B. PREGABALIN (LYRICA).** Pregabalin relieved restless legs as effectively as pramipexole, with less treatment-related worsening of symptoms.\n**C. CARBIDOPA/LEVODOPA (SINEMET).** Carbidopa-levodopa is used as needed when symptoms are infrequent, because augmentation is frequent with regular use.\n**D. MAGNESIUM.** Magnesium is not an established treatment for restless legs, whereas iron is given when ferritin is less than 75 mcg/L.\n\nTrap: It is tempting to choose tramadol or levodopa, because neither is a routine first drug. But each treats some patients with restless legs, whereas magnesium is not a treatment for it at all.\n\nCurrent practice: Dopamine agonists were taught as the long-established treatment of choice. Since 2025 the American guideline strongly recommends gabapentin, gabapentin enacarbil or pregabalin. It suggests against dopamine agonists and levodopa as standard treatment, because of augmentation.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653, Table 44-2; American Academy of Sleep Medicine guideline (Winkelman et al., J Clin Sleep Med 2025), recommendations 11 to 14 and Discussion. German sleep and neurological societies, 2024, Magnesium (PMC11539677).",
     "ref": "Hazzard 8e · p. 652-653 · Table 44-2",
     "images": [],
     "topic": 13,
@@ -213945,7 +213945,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low-dose opioids may help refractory symptoms. Levodopa also has a limited role for infrequent episodes, even though neither is a routine first choice.\n\nCurrent practice: Dopamine agonists were taught as the long-established treatment of choice for restless legs syndrome. The current guidance is the American Academy of Sleep Medicine guideline of 2025. Weighing the risks of augmentation against the clinical benefits, it suggests against dopamine agonists or levodopa as standard treatments in adults with restless legs syndrome.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653, Table 44-2; American Academy of Sleep Medicine guideline (Winkelman et al., J Clin Sleep Med 2025), recommendations 11 to 14 and Discussion. German sleep and neurological societies, 2024, Magnesium (PMC11539677)."
+        "text": "\nTrap: It is tempting to choose tramadol or levodopa, because neither is a routine first drug. But each treats some patients with restless legs, whereas magnesium is not a treatment for it at all.\n\nCurrent practice: Dopamine agonists were taught as the long-established treatment of choice. Since 2025 the American guideline strongly recommends gabapentin, gabapentin enacarbil or pregabalin. It suggests against dopamine agonists and levodopa as standard treatment, because of augmentation.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653, Table 44-2; American Academy of Sleep Medicine guideline (Winkelman et al., J Clin Sleep Med 2025), recommendations 11 to 14 and Discussion. German sleep and neurological societies, 2024, Magnesium (PMC11539677)."
       }
     ]
   },
@@ -217565,7 +217565,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Shouting and hitting during sleep suggest REM sleep behavior disorder. It can precede Parkinson disease or dementia with Lewy bodies.**\n\n**A. המצב שכיח בנשים וקשור בהזדקנות תקינה.** The disorder is more common in men and usually starts after age 50. Violent sleep behavior is not normal aging.\n**B. המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Snoring and witnessed breathing pauses would suggest sleep apnea. Treating apnea can resolve similar movements when disordered breathing is the cause.\n**C. מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment. Up to 90% of patients develop Parkinson disease or another synuclein disease over 10 to 15 years.\n**D. מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Her episodes are confined to sleep, with no history suggesting dementia-related psychosis. Antipsychotics are reserved for selected severe, dangerous symptoms in dementia.\n\nTrap: Before attributing every nighttime movement to a dream, ask the partner about breathing pauses. Sleep apnea can mimic this disorder.\n\nReference · Hazzard 8e, ch. 44, pp. 646, 654–655, 658, Figure 44-8; Hazzard 8e, p. 927.",
+    "explanation": "**Shouting and hitting during sleep suggest REM sleep behavior disorder. It can precede Parkinson disease or dementia with Lewy bodies.**\n\n**A. המצב שכיח בנשים וקשור בהזדקנות תקינה.** REM sleep behavior disorder is more common in men and usually starts after age 50. Violent sleep behavior is not normal aging. What is more common in women is insomnia, and also restless legs syndrome.\n**B. המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Sleep apnea can cause similar movements, which typically resolve when the apnea is treated. CPAP would be right if a sleep study showed that apnea causes hers.\n**C. מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment. Up to 90% of patients who present with this disorder develop Parkinson disease or another synuclein disease over 10 to 15 years.\n**D. מדובר בהפרעת התנהגות על רקע דמנציה ויש צורך בטיפול אנטיפסיכוטי.** Her episodes are confined to sleep, with no history suggesting dementia-related psychosis. Antipsychotics are reserved for selected severe, dangerous symptoms in dementia.\n\nTrap: It is tempting to blame sleep apnea and start CPAP, because arousals from apnea can look like dream enactment. But no snoring or breathing pauses are reported, and apnea has to be shown on a sleep study first.\n\nReference · Hazzard 8e, ch. 44, pp. 646–647, 651, 654–655, 658, Figure 44-8; Hazzard 8e, p. 927.",
     "ref": "Hazzard 8e · p. 653-654",
     "images": [],
     "topic": 13,
@@ -217591,21 +217591,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המצב שכיח בנשים וקשור בהזדקנות תקינה.** The disorder is more common in men and usually starts after age 50. Violent sleep behavior is not normal aging."
+          "body": ". המצב שכיח בנשים וקשור בהזדקנות תקינה.** REM sleep behavior disorder is more common in men and usually starts after age 50. Violent sleep behavior is not normal aging. What is more common in women is insomnia, and also restless legs syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Snoring and witnessed breathing pauses would suggest sleep apnea. Treating apnea can resolve similar movements when disordered breathing is the cause."
+          "body": ". המצב קשור בדום נשימה בשינה ויש לשקול שימוש ב- CPAP.** Sleep apnea can cause similar movements, which typically resolve when the apnea is treated. CPAP would be right if a sleep study showed that apnea causes hers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment. Up to 90% of patients develop Parkinson disease or another synuclein disease over 10 to 15 years."
+          "body": ". מצב זה יכול להקדים הופעה של מחלת פרקינסון.** The brain regions that normally suppress muscle activity during dream sleep can accumulate alpha-synuclein. Loss of that suppression allows dream enactment. Up to 90% of patients who present with this disorder develop Parkinson disease or another synuclein disease over 10 to 15 years."
         }
       ],
       [
@@ -217641,7 +217641,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before attributing every nighttime movement to a dream, ask the partner about breathing pauses. Sleep apnea can mimic this disorder.\n\nReference · Hazzard 8e, ch. 44, pp. 646, 654–655, 658, Figure 44-8; Hazzard 8e, p. 927."
+        "text": "\nTrap: It is tempting to blame sleep apnea and start CPAP, because arousals from apnea can look like dream enactment. But no snoring or breathing pauses are reported, and apnea has to be shown on a sleep study first.\n\nReference · Hazzard 8e, ch. 44, pp. 646–647, 651, 654–655, 658, Figure 44-8; Hazzard 8e, p. 927."
       }
     ]
   },
@@ -219602,7 +219602,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Melatonin is the preferred option for suspected rapid eye movement sleep behavior disorder in this older man with Parkinson disease. The timing fits, but nightmares alone do not establish the diagnosis.**\n\n**A. Brotizolam (Bondormin).** Brotizolam is a sedative for insomnia. The benzodiazepine studied for dream enactment is clonazepam, which requires caution in older adults.\n**B. Melatonin (Circadin).** Melatonin can reduce abnormal muscle activity during dream sleep. A retrospective comparison also found fewer injuries and falls with melatonin.\n**C. Zolpidem (Stilnox).** Zolpidem can itself trigger complex behaviors during sleep, such as cooking or driving. This is a poor fit when abnormal nighttime behavior is suspected.\n**D. Zopiclone (Nocturno).** Zopiclone can treat short-term insomnia. Longer use in older adults increases the risk of falls and fractures.\n\nTrap: Before prescribing zolpidem for the reported insomnia, ask whether anyone has seen him act out the dreams. That detail distinguishes dream enactment from nightmares alone.\n\nReference · Hazzard 8e, ch. 44, pp. 654–655, 659; Brazilian Sleep Association, insomnia guidelines, 2023, Zopiclone; STOPP/START version 3, 2023, PDF p. 5.",
+    "explanation": "**Nightmares at least 90 minutes into the night, with Parkinson disease, loss of smell and constipation, point to rapid eye movement (REM) sleep behavior disorder. Melatonin is usually the first drug in an older patient.**\n\n**A. Brotizolam (Bondormin).** Brotizolam is a sedative for insomnia. The benzodiazepine studied for dream enactment is clonazepam, which requires caution in older adults.\n**B. Melatonin (Circadin).** Melatonin can reduce abnormal muscle activity during dream sleep. A retrospective comparison also found fewer injuries and falls with melatonin.\n**C. Zolpidem (Stilnox).** Zolpidem can itself trigger complex behaviors during sleep, such as cooking or driving. This is a poor fit when abnormal nighttime behavior is suspected.\n**D. Zopiclone (Nocturno).** Zopiclone is for insomnia, not for dream enactment. Even for insomnia, older adults should avoid Z-drugs because of delirium, falls and fractures.\n\nTrap: It is tempting to give a sleeping pill for the insomnia he complains of. But the late nightmares and the early signs of Parkinson disease are the clue, so ask whether anyone has seen him act out his dreams.\n\nCurrent practice: The 2023 sleep guideline suggests immediate-release melatonin for dream enactment with Parkinson disease, starting with 3 mg and raised in steps of 3 mg up to 15 mg. For prolonged-release melatonin, the form in Circadin, it found the evidence insufficient.\n\nReference · Hazzard 8e, ch. 44, pp. 654–655, 659; Brazilian Sleep Association, insomnia guidelines, 2023, Zopiclone; STOPP/START version 3, 2023, PDF p. 5; American Geriatrics Society Beers Criteria 2023, Table 2; American Academy of Sleep Medicine guideline (Howell et al., J Clin Sleep Med 2023), Secondary RBD due to a medical condition; Circadin product information (EMA), PDF p. 2.",
     "ref": "Hazzard 8e · p. 655",
     "images": [],
     "topic": 13,
@@ -219641,13 +219641,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Zopiclone (Nocturno).** Zopiclone can treat short-term insomnia. Longer use in older adults increases the risk of falls and fractures."
+          "body": ". Zopiclone (Nocturno).** Zopiclone is for insomnia, not for dream enactment. Even for insomnia, older adults should avoid Z-drugs because of delirium, falls and fractures."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Melatonin is the preferred option for suspected rapid eye movement sleep behavior disorder in this older man with Parkinson disease. The timing fits, but nightmares alone do not establish the diagnosis.**\n"
+        "text": "**Nightmares at least 90 minutes into the night, with Parkinson disease, loss of smell and constipation, point to rapid eye movement (REM) sleep behavior disorder. Melatonin is usually the first drug in an older patient.**\n"
       },
       {
         "options": [
@@ -219670,7 +219670,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before prescribing zolpidem for the reported insomnia, ask whether anyone has seen him act out the dreams. That detail distinguishes dream enactment from nightmares alone.\n\nReference · Hazzard 8e, ch. 44, pp. 654–655, 659; Brazilian Sleep Association, insomnia guidelines, 2023, Zopiclone; STOPP/START version 3, 2023, PDF p. 5."
+        "text": "\nTrap: It is tempting to give a sleeping pill for the insomnia he complains of. But the late nightmares and the early signs of Parkinson disease are the clue, so ask whether anyone has seen him act out his dreams.\n\nCurrent practice: The 2023 sleep guideline suggests immediate-release melatonin for dream enactment with Parkinson disease, starting with 3 mg and raised in steps of 3 mg up to 15 mg. For prolonged-release melatonin, the form in Circadin, it found the evidence insufficient.\n\nReference · Hazzard 8e, ch. 44, pp. 654–655, 659; Brazilian Sleep Association, insomnia guidelines, 2023, Zopiclone; STOPP/START version 3, 2023, PDF p. 5; American Geriatrics Society Beers Criteria 2023, Table 2; American Academy of Sleep Medicine guideline (Howell et al., J Clin Sleep Med 2023), Secondary RBD due to a medical condition; Circadin product information (EMA), PDF p. 2."
       }
     ]
   },
@@ -236926,7 +236926,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Increase daytime light exposure first. Too little daytime light and activity in a nursing ward can contribute to poor nighttime sleep.**\n\n**A. C-PAP.** CPAP treats sleep apnea, which is not established by the report of poor sleep.\n**B. Cognitive Behavioural Treatment.** Cognitive behavioral treatment works for insomnia when patients can follow the program. His substantial cognitive impairment may limit participation.\n**C. חשיפה לאור בשעות היום.** Lack of exposure to light and alerting activities during the day can contribute to poor sleep at night, and this resident lives in a nursing ward. Increased daytime light exposure is therefore among the most promising approaches for this resident.\n**D. Z-Drugs.** Most drug treatments for insomnia are relatively contraindicated in significant dementia, which he has. Guidelines recommend this drug class only for short-term insomnia, so its place is a patient without dementia whose insomnia is brief.\n\nTrap: Z-drugs may induce sleep quickly, but increase the risk of confusion, falls and fractures.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 662–663, Table 44-9.",
+    "explanation": "**Increase daytime light exposure first. Too little daytime light and activity in a nursing ward can contribute to poor nighttime sleep.**\n\n**A. C-PAP.** CPAP treats sleep apnea, which is not established by the report of poor sleep.\n**B. Cognitive Behavioural Treatment.** Cognitive behavioral treatment works for insomnia when patients can follow the program. His substantial cognitive impairment may limit participation.\n**C. חשיפה לאור בשעות היום.** Lack of exposure to light and alerting activities during the day can contribute to poor sleep at night, and this resident lives in a nursing ward. Increased daytime light exposure is therefore among the most promising approaches for this resident.\n**D. Z-Drugs.** Most drug treatments for insomnia are relatively contraindicated in significant dementia, which he has. Guidelines keep Z-drugs for short-term insomnia, and even then older adults should avoid them because of delirium, falls and fractures.\n\nTrap: It is tempting to choose cognitive behavioral treatment, because it comes first for insomnia in adults. But it needs a patient who can take part, and his dementia may prevent that.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 662–663, Table 44-9; American Geriatrics Society Beers Criteria 2023, Table 2.",
     "ref": "Hazzard 8e · p. 662-663",
     "images": [],
     "topic": 13,
@@ -236965,7 +236965,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Z-Drugs.** Most drug treatments for insomnia are relatively contraindicated in significant dementia, which he has. Guidelines recommend this drug class only for short-term insomnia, so its place is a patient without dementia whose insomnia is brief."
+          "body": ". Z-Drugs.** Most drug treatments for insomnia are relatively contraindicated in significant dementia, which he has. Guidelines keep Z-drugs for short-term insomnia, and even then older adults should avoid them because of delirium, falls and fractures."
         }
       ]
     ],
@@ -236994,7 +236994,7 @@
         ]
       },
       {
-        "text": "\nTrap: Z-drugs may induce sleep quickly, but increase the risk of confusion, falls and fractures.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 662–663, Table 44-9."
+        "text": "\nTrap: It is tempting to choose cognitive behavioral treatment, because it comes first for insomnia in adults. But it needs a patient who can take part, and his dementia may prevent that.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 662–663, Table 44-9; American Geriatrics Society Beers Criteria 2023, Table 2."
       }
     ]
   },
@@ -242033,7 +242033,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Falling out of bed while acting out a dream suggests rapid eye movement sleep behavior disorder. Melatonin is usually preferred in an older person at risk of falls.**\n\n**A. טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is one of the antidepressants that can precipitate this disorder, so adding it could worsen his dream enactment. It is used for insomnia with depression.\n**B. טיפול ב- MELATONIN (CIRCADIN).** Melatonin can reduce dream enactment, and in one retrospective comparison melatonin, unlike clonazepam, was associated with fewer injuries and falls.\n**C. טיפול ב- OXAZEPAM (VABEN).** Avoiding benzodiazepines is generally preferable in older patients, and he has just broken his hip in a fall. Oxazepam is among the benzodiazepines preferred for older patients in alcohol withdrawal, because of its intermediate half-life and relatively low lipid solubility.\n**D. הפסקת טיפול ב- BUPROPION (WELLBUTRIN).** Bupropion is often used as a substitute when another antidepressant aggravates dream enactment, so stopping it is not the preferred step.\n\nTrap: Review mirtazapine as a possible trigger before prescribing it for sleep. Moving the mattress to the floor can reduce the danger of another fall.\n\nReference · Hazzard 8e, ch. 44, pp. 654, 655, 660, and p. 1037.",
+    "explanation": "**Falling out of bed while acting out a dream suggests rapid eye movement sleep behavior disorder. Melatonin is usually preferred in an older person at risk of falls.**\n\n**A. טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is one of the antidepressants that can precipitate this disorder, so adding it could worsen his dream enactment. It is used for insomnia with depression.\n**B. טיפול ב- MELATONIN (CIRCADIN).** Melatonin can reduce dream enactment, and in one retrospective comparison melatonin, unlike clonazepam, was associated with fewer injuries and falls. Make the bedroom safe as well: a soft mat beside the bed lowers the risk of another injury.\n**C. טיפול ב- OXAZEPAM (VABEN).** Avoiding benzodiazepines is generally preferable in older patients, and he has just broken his hip in a fall. Oxazepam is among the benzodiazepines preferred for older patients in alcohol withdrawal, because of its intermediate half-life and relatively low lipid solubility.\n**D. הפסקת טיפול ב- BUPROPION (WELLBUTRIN).** Bupropion is often used as a substitute when another antidepressant aggravates dream enactment, so stopping it is not the preferred step.\n\nTrap: It is tempting to stop bupropion, because most antidepressants can provoke dream enactment. But bupropion is the exception, so stopping it would only take away the treatment of his depression.\n\nCurrent practice: The 2023 sleep guideline suggests immediate-release melatonin for dream enactment with Parkinson disease, starting with 3 mg and raised in steps of 3 mg up to 15 mg. For prolonged-release melatonin, the form in Circadin, it found the evidence insufficient.\n\nReference · Hazzard 8e, ch. 44, pp. 654, 655, 660, and p. 1037; American Academy of Sleep Medicine guideline (Howell et al., J Clin Sleep Med 2023), Good Practice Statement and Secondary RBD due to a medical condition; Circadin product information (EMA), PDF p. 2.",
     "ref": "Hazzard 8e · p. 655",
     "images": [],
     "topic": 13,
@@ -242058,7 +242058,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול ב- MELATONIN (CIRCADIN).** Melatonin can reduce dream enactment, and in one retrospective comparison melatonin, unlike clonazepam, was associated with fewer injuries and falls."
+          "body": ". טיפול ב- MELATONIN (CIRCADIN).** Melatonin can reduce dream enactment, and in one retrospective comparison melatonin, unlike clonazepam, was associated with fewer injuries and falls. Make the bedroom safe as well: a soft mat beside the bed lowers the risk of another injury."
         }
       ],
       [
@@ -242101,7 +242101,7 @@
         ]
       },
       {
-        "text": "\nTrap: Review mirtazapine as a possible trigger before prescribing it for sleep. Moving the mattress to the floor can reduce the danger of another fall.\n\nReference · Hazzard 8e, ch. 44, pp. 654, 655, 660, and p. 1037."
+        "text": "\nTrap: It is tempting to stop bupropion, because most antidepressants can provoke dream enactment. But bupropion is the exception, so stopping it would only take away the treatment of his depression.\n\nCurrent practice: The 2023 sleep guideline suggests immediate-release melatonin for dream enactment with Parkinson disease, starting with 3 mg and raised in steps of 3 mg up to 15 mg. For prolonged-release melatonin, the form in Circadin, it found the evidence insufficient.\n\nReference · Hazzard 8e, ch. 44, pp. 654, 655, 660, and p. 1037; American Academy of Sleep Medicine guideline (Howell et al., J Clin Sleep Med 2023), Good Practice Statement and Secondary RBD due to a medical condition; Circadin product information (EMA), PDF p. 2."
       }
     ]
   },
@@ -255554,7 +255554,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Short-term insomnia fits her disrupted sleep and daytime irritability despite adequate opportunity to sleep. Count from the first disturbed night.**\n\n**A. Her sleep timing is misaligned.** Restoration of sustained sleep on a preferred schedule would favor a timing disorder, whereas changing bedtime has not helped.\n**B. She has short-term insomnia.** Her symptoms have lasted 10 weeks, even though she moved five months ago.\n**C. She lacks time for sleep.** An externally curtailed night would limit opportunity, whereas she lies awake for hours with time available for sleep.\n**D. She has chronic insomnia.** This requires symptoms lasting at least 3 months, whereas the onset of disturbed sleep was 10 weeks ago.\n\nTrap: Before diagnosing chronic insomnia or misaligned timing, ask whether she sleeps soundly on her preferred schedule. Changing bedtime has not helped her.\n\nReference · Hazzard 8e, ch. 44, pp. 643–644 and 657–658. Riemann et al., Journal of Sleep Research 2023, European Insomnia Guideline, diagnostic assessment.",
+    "explanation": "**Short-term insomnia fits her disrupted sleep and daytime irritability despite adequate opportunity to sleep. Count from the first disturbed night.**\n\n**A. Her sleep timing is misaligned.** Restoration of sustained sleep on a preferred schedule would favor a timing disorder, whereas changing bedtime has not helped.\n**B. She has short-term insomnia.** Her symptoms have lasted 10 weeks, even though she moved five months ago.\n**C. She lacks time for sleep.** An externally curtailed night would limit opportunity, whereas she lies awake for hours with time available for sleep.\n**D. She has chronic insomnia.** This requires symptoms lasting at least 3 months, whereas the onset of disturbed sleep was 10 weeks ago.\n\nTrap: It is tempting to count from the move five months ago and call the insomnia chronic. But her sleep has been disturbed for only 10 weeks, and chronic insomnia lasts more than 3 months.\n\nReference · Hazzard 8e, ch. 44, pp. 643–644 and 657–658. Riemann et al., Journal of Sleep Research 2023, European Insomnia Guideline, diagnostic assessment.",
     "ref": "Hazzard 8e, ch. 44, pp. 643–644 and 657–658. Riemann et al., Journal of Sleep Research 2023, European Insomnia Guideline, diagnostic assessment",
     "images": [],
     "topic": 13,
@@ -255619,7 +255619,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before diagnosing chronic insomnia or misaligned timing, ask whether she sleeps soundly on her preferred schedule. Changing bedtime has not helped her.\n\nReference · Hazzard 8e, ch. 44, pp. 643–644 and 657–658. Riemann et al., Journal of Sleep Research 2023, European Insomnia Guideline, diagnostic assessment."
+        "text": "\nTrap: It is tempting to count from the move five months ago and call the insomnia chronic. But her sleep has been disturbed for only 10 weeks, and chronic insomnia lasts more than 3 months.\n\nReference · Hazzard 8e, ch. 44, pp. 643–644 and 657–658. Riemann et al., Journal of Sleep Research 2023, European Insomnia Guideline, diagnostic assessment."
       }
     ],
     "sourceChecked": {
@@ -597504,7 +597504,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Start continuous positive airway pressure for Cheyne-Stokes breathing in heart failure, with oxygen if needed.**\n\n**A. Adaptive servo-ventilation.** A trial found increased mortality with this treatment below 45% ejection fraction, and this patient is at 35%.\n**B. Continuous positive airway pressure.** Many patients respond to this initial treatment without needing a more complex device.\n**C. Bilevel pressure with a backup rate.** Consider more advanced support if central events persist despite simpler initial treatment.\n**D. Mandibular advancement device.** Moving the jaw forward treats upper airway obstruction rather than loss of respiratory drive.\n\nTrap: Adaptive servo-ventilation may improve daytime function in selected patients with preserved ejection fraction.\n\nReference · Hazzard 8e, ch. 44, p. 649.",
+    "explanation": "**Start continuous positive airway pressure for Cheyne-Stokes breathing in heart failure, with oxygen if needed.**\n\n**A. Adaptive servo-ventilation.** A trial found increased mortality with this treatment below 45% ejection fraction, and this patient is at 35%.\n**B. Continuous positive airway pressure.** Many patients respond to this initial treatment without needing a more complex device.\n**C. Bilevel pressure with a backup rate.** In heart failure, oxygen at night is the next step if central events go on under continuous positive airway pressure. Bilevel pressure with a backup rate is suggested for central apnea from other causes, such as a medicine.\n**D. Mandibular advancement device.** Moving the jaw forward treats upper airway obstruction rather than loss of respiratory drive.\n\nTrap: Adaptive servo-ventilation may improve daytime function in selected patients with preserved ejection fraction.\n\nReference · Hazzard 8e, ch. 44, p. 649. Badr et al., Journal of Clinical Sleep Medicine 2025, central sleep apnea guideline, recommendations 2 and 5.",
     "ref": "Hazzard 8e, ch. 44, p. 649",
     "images": [],
     "topic": 13,
@@ -597531,7 +597531,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bilevel pressure with a backup rate.** Consider more advanced support if central events persist despite simpler initial treatment."
+          "body": ". Bilevel pressure with a backup rate.** In heart failure, oxygen at night is the next step if central events go on under continuous positive airway pressure. Bilevel pressure with a backup rate is suggested for central apnea from other causes, such as a medicine."
         }
       ],
       [
@@ -597567,7 +597567,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adaptive servo-ventilation may improve daytime function in selected patients with preserved ejection fraction.\n\nReference · Hazzard 8e, ch. 44, p. 649."
+        "text": "\nTrap: Adaptive servo-ventilation may improve daytime function in selected patients with preserved ejection fraction.\n\nReference · Hazzard 8e, ch. 44, p. 649. Badr et al., Journal of Clinical Sleep Medicine 2025, central sleep apnea guideline, recommendations 2 and 5."
       }
     ],
     "sourceChecked": {
@@ -597870,7 +597870,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Consider low-dose methadone for refractory restless legs syndrome. She has had adequate trials of both pramipexole and pregabalin without relief.**\n\n**A. Ropinirole at full dose.** It belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. It would be right if she had never received a dopamine agonist.\n**B. Oral gabapentin.** It is an α2δ ligand like pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried.\n**C. Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both first-line classes have failed here. Use needs caution because of adverse cognitive effects in older patients.\n**D. Clonazepam each night.** Evidence for benzodiazepines in intermittent symptoms is limited. Her symptoms are nightly and older adults are vulnerable to cognitive adverse effects.\n\nTrap: Oral gabapentin acts through the same class of calcium channel targets as pregabalin. She has already had an adequate trial of that class.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653",
+    "explanation": "**Consider low-dose methadone for refractory restless legs syndrome. She has had adequate trials of both pramipexole and pregabalin without relief.**\n\n**A. Ropinirole at full dose.** Ropinirole belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. This class was long the treatment of choice, but today it is kept for limited situations, such as short-term use on a flight.\n**B. Oral gabapentin.** It is an α2δ ligand like pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried.\n**C. Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both main drug classes have failed here. Use needs caution because of adverse cognitive effects in older patients.\n**D. Clonazepam each night.** Evidence for benzodiazepines in intermittent symptoms is limited. Her symptoms are nightly and older adults are vulnerable to cognitive adverse effects.\n\nTrap: Oral gabapentin acts through the same class of calcium channel targets as pregabalin. She has already had an adequate trial of that class.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653. Winkelman et al., American Academy of Sleep Medicine guideline 2025, Discussion.",
     "ref": "Hazzard 8e, ch. 44, pp. 652–653",
     "images": [],
     "topic": 13,
@@ -597883,7 +597883,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ropinirole at full dose.** It belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. It would be right if she had never received a dopamine agonist."
+          "body": ". Ropinirole at full dose.** Ropinirole belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. This class was long the treatment of choice, but today it is kept for limited situations, such as short-term use on a flight."
         }
       ],
       [
@@ -597897,7 +597897,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both first-line classes have failed here. Use needs caution because of adverse cognitive effects in older patients."
+          "body": ". Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both main drug classes have failed here. Use needs caution because of adverse cognitive effects in older patients."
         }
       ],
       [
@@ -597933,7 +597933,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oral gabapentin acts through the same class of calcium channel targets as pregabalin. She has already had an adequate trial of that class.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653"
+        "text": "\nTrap: Oral gabapentin acts through the same class of calcium channel targets as pregabalin. She has already had an adequate trial of that class.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653. Winkelman et al., American Academy of Sleep Medicine guideline 2025, Discussion."
       }
     ],
     "sourceChecked": {
@@ -665546,10 +665546,10 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The exam choice is trazodone after food for insomnia accompanying depression. Sleep guidelines suggest against routine trazodone use for insomnia.**\n\n**A. Mirtazapine 7.5 mg nightly.** A half-life of 31 to 39 hours in older adults raises concern about daytime effects. Increased appetite and weight gain also conflict with his priorities.\n**B. Doxepin 3 mg nightly.** The low dose targets sleep and should be separated from a meal by at least 3 hours.\n**C. Trazodone 25 mg nightly.** Starting at 25 mg after a snack may lessen sedation and postural hypotension. Recheck standing pressure.\n**D. Ramelteon 8 mg nightly.** Ramelteon is a melatonin receptor agonist with minimal withdrawal or rebound insomnia. It does not address his coexisting depression.\n\nTrap: Before selecting mirtazapine because he also has depression, ask whether stimulation of appetite would be welcome.\n\nReference · Hazzard 8e, Ch. 44, p. 660. Sateia et al., American Academy of Sleep Medicine guideline 2017, trazodone recommendation 9.",
+    "explanation": "**For insomnia with depression, low-dose trazodone after food suits a man who takes his pills after a snack. Mirtazapine can bring weight gain and daytime drowsiness, which he wants to avoid.**\n\n**A. Mirtazapine 7.5 mg nightly.** A half-life of 31 to 39 hours in older adults raises concern about daytime effects. Increased appetite and weight gain also conflict with his priorities.\n**B. Doxepin 3 mg nightly.** The low dose targets sleep and should be separated from a meal by at least 3 hours.\n**C. Trazodone 25 mg nightly.** Starting at 25 mg after a snack may lessen sedation and postural hypotension. Recheck standing pressure.\n**D. Ramelteon 8 mg nightly.** Ramelteon is a melatonin receptor agonist with minimal withdrawal or rebound insomnia. It does not address his coexisting depression.\n\nTrap: Before selecting mirtazapine because he also has depression, ask whether stimulation of appetite would be welcome.\n\nKey note: Hazzard gives trazodone for insomnia with depression, whereas the 2017 American sleep guideline suggests against it as a treatment for insomnia.\n\nReference · Hazzard 8e, Ch. 44, p. 660. Sateia et al., American Academy of Sleep Medicine guideline 2017, trazodone recommendation 9.",
     "explanationParts": [
       {
-        "text": "**The exam choice is trazodone after food for insomnia accompanying depression. Sleep guidelines suggest against routine trazodone use for insomnia.**\n"
+        "text": "**For insomnia with depression, low-dose trazodone after food suits a man who takes his pills after a snack. Mirtazapine can bring weight gain and daytime drowsiness, which he wants to avoid.**\n"
       },
       {
         "options": [
@@ -665572,7 +665572,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before selecting mirtazapine because he also has depression, ask whether stimulation of appetite would be welcome.\n\nReference · Hazzard 8e, Ch. 44, p. 660. Sateia et al., American Academy of Sleep Medicine guideline 2017, trazodone recommendation 9."
+        "text": "\nTrap: Before selecting mirtazapine because he also has depression, ask whether stimulation of appetite would be welcome.\n\nKey note: Hazzard gives trazodone for insomnia with depression, whereas the 2017 American sleep guideline suggests against it as a treatment for insomnia.\n\nReference · Hazzard 8e, Ch. 44, p. 660. Sateia et al., American Academy of Sleep Medicine guideline 2017, trazodone recommendation 9."
       }
     ],
     "optionRationales": [
@@ -719720,10 +719720,10 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Exam: Add supplemental oxygen at night for persistent central apneas despite continuous positive airway pressure. Now: In reduced ejection fraction, consider adaptive servo-ventilation only at experienced centers with close monitoring.**\n\n**A. Switch to adaptive servo-ventilation.** His ejection fraction falls in the trial range of 45% or less. Mortality was higher with adaptive servo-ventilation in that trial.\n**B. Initiate modafinil therapy.** Modafinil treats residual sleepiness after effective treatment of obstructive apnea, whereas central apneas persist here.\n**C. Add supplemental nocturnal oxygen.** Low-flow oxygen remains an option for central sleep apnea caused by heart failure.\n**D. Refer for hypoglossal nerve stimulation.** This treatment opens an obstructed upper airway rather than restoring central drive to breathe.\n\nTrap: Symptom improvement with adaptive servo-ventilation in patients with preserved ejection fraction does not establish safety in this man.\n\nReference · Hazzard 8e, Ch. 44, pp. 649–650. Cowie et al., New England Journal of Medicine 2015, methods and conclusions (PMID 26323938). Badr et al., Journal of Clinical Sleep Medicine 2025, recommendations 4–5 (PMID 40820608).",
+    "explanation": "**Add oxygen at night when central apneas go on despite continuous positive airway pressure. At his ejection fraction of 35%, adaptive servo-ventilation is not the next step, because it raised mortality.**\n\n**A. Switch to adaptive servo-ventilation.** His ejection fraction falls in the trial range of 45% or less. Mortality was higher with adaptive servo-ventilation in that trial.\n**B. Initiate modafinil therapy.** Modafinil treats residual sleepiness after effective treatment of obstructive apnea, whereas central apneas persist here.\n**C. Add supplemental nocturnal oxygen.** Low-flow oxygen remains an option for central sleep apnea caused by heart failure.\n**D. Refer for hypoglossal nerve stimulation.** This treatment opens an obstructed upper airway rather than restoring central drive to breathe.\n\nTrap: Symptom improvement with adaptive servo-ventilation in patients with preserved ejection fraction does not establish safety in this man.\n\nKey note: Hazzard generally advises against adaptive servo-ventilation below an ejection fraction of 45%. The 2025 American guideline allows it there only in experienced centers with close follow-up, whereas the 2026 European guideline advises against it when central apnea predominates.\n\nReference · Hazzard 8e, Ch. 44, pp. 649–650. Cowie et al., New England Journal of Medicine 2015, methods and conclusions (PMID 26323938). Badr et al., Journal of Clinical Sleep Medicine 2025, recommendations 4–5 (PMID 40820608). European Society of Cardiology, heart failure guideline 2026, PDF p. 68.",
     "explanationParts": [
       {
-        "text": "**Exam: Add supplemental oxygen at night for persistent central apneas despite continuous positive airway pressure. Now: In reduced ejection fraction, consider adaptive servo-ventilation only at experienced centers with close monitoring.**\n"
+        "text": "**Add oxygen at night when central apneas go on despite continuous positive airway pressure. At his ejection fraction of 35%, adaptive servo-ventilation is not the next step, because it raised mortality.**\n"
       },
       {
         "options": [
@@ -719746,7 +719746,7 @@
         ]
       },
       {
-        "text": "\nTrap: Symptom improvement with adaptive servo-ventilation in patients with preserved ejection fraction does not establish safety in this man.\n\nReference · Hazzard 8e, Ch. 44, pp. 649–650. Cowie et al., New England Journal of Medicine 2015, methods and conclusions (PMID 26323938). Badr et al., Journal of Clinical Sleep Medicine 2025, recommendations 4–5 (PMID 40820608)."
+        "text": "\nTrap: Symptom improvement with adaptive servo-ventilation in patients with preserved ejection fraction does not establish safety in this man.\n\nKey note: Hazzard generally advises against adaptive servo-ventilation below an ejection fraction of 45%. The 2025 American guideline allows it there only in experienced centers with close follow-up, whereas the 2026 European guideline advises against it when central apnea predominates.\n\nReference · Hazzard 8e, Ch. 44, pp. 649–650. Cowie et al., New England Journal of Medicine 2015, methods and conclusions (PMID 26323938). Badr et al., Journal of Clinical Sleep Medicine 2025, recommendations 4–5 (PMID 40820608). European Society of Cardiology, heart failure guideline 2026, PDF p. 68."
       }
     ],
     "optionRationales": [
@@ -720293,7 +720293,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic morphine use favors central apnea. The absence of respiratory effort means the drive to breathe has paused.**\n\n**A. Excess central adiposity.** Obesity favors upper airway obstruction, where chest effort persists despite absent airflow.\n**B. Long-term opioid therapy.** Chronic opioid exposure is a recognized cause of central breathing pauses during sleep.\n**C. Reduced thyroid function.** Mild thyroid dysfunction can contribute to sleep problems without explaining the link to respiratory drive as well.\n**D. Narrow upper airway anatomy.** An anatomically narrow airway would obstruct airflow despite continued attempts to breathe.\n\nTrap: Excess central adiposity is a major risk factor for obstructive sleep apnea, but absent chest and abdominal effort during her apneas identifies central sleep apnea caused by daily morphine.\n\nReference · Hazzard 8e, Ch. 44, pp. 645–646.",
+    "explanation": "**Chronic morphine use favors central apnea. The absence of respiratory effort means the drive to breathe has paused.**\n\n**A. Excess central adiposity.** Obesity favors upper airway obstruction, where chest effort persists despite absent airflow.\n**B. Long-term opioid therapy.** Chronic opioid exposure is a recognized cause of central breathing pauses during sleep.\n**C. Reduced thyroid function.** Reduced thyroid function is a risk factor for sleep-disordered breathing. But it does not explain why her effort to breathe stops, and daily morphine does.\n**D. Narrow upper airway anatomy.** An anatomically narrow airway would obstruct airflow despite continued attempts to breathe.\n\nTrap: Excess central adiposity is a major risk factor for obstructive sleep apnea, but absent chest and abdominal effort during her apneas identifies central sleep apnea caused by daily morphine.\n\nReference · Hazzard 8e, Ch. 44, pp. 645–646.",
     "explanationParts": [
       {
         "text": "**Chronic morphine use favors central apnea. The absence of respiratory effort means the drive to breathe has paused.**\n"
@@ -720341,7 +720341,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced thyroid function.** Mild thyroid dysfunction can contribute to sleep problems without explaining the link to respiratory drive as well."
+          "body": ". Reduced thyroid function.** Reduced thyroid function is a risk factor for sleep-disordered breathing. But it does not explain why her effort to breathe stops, and daily morphine does."
         }
       ],
       [
