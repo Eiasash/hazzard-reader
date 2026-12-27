@@ -22427,12 +22427,6 @@
       "firstSix": "Nucleic acid amplification testing such as",
       "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319"
     },
-    "question/mcq-0b4aec119ffd7c77928d6358/option/0@ba48860012050ecf6076dfcb4043d4860def6166f3f8f8b7d4419c006db4437e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1735",
-      "firstSix": "Nucleic acid amplification testing such as",
-      "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319"
-    },
     "question/mcq-0b4aec119ffd7c77928d6358/option/1@511e1cb5314792ee6acfb7049a514f23efd6fc1ed66c0713a74545094fbb615a": {
       "source": "Hazzard 8e",
       "locator": "p. 1735",
@@ -22444,12 +22438,6 @@
       "locator": "p. 1734",
       "firstSix": "Additionally an outbreak of influenza in",
       "sha256": "12ecb7c1e473a50fd245900bfcb6c93ac6bfe2533c21eba30dfa0419fe213287"
-    },
-    "question/mcq-0b4aec119ffd7c77928d6358/option/3@72aa5d066cd5b8365c7b26a5c27550140480ad2db1f8de2e140b2f99ed589ea0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1734",
-      "firstSix": "Infection with influenza virus predisposes to",
-      "sha256": "bd106a1dd8438ac31a24791a4cd2ba3e2aba3f8bb02f64fea8643ffc3a7edf5d"
     },
     "question/mcq-0b4aec119ffd7c77928d6358/trap@e837692cbfa4e763faa16046d2aae09a98a93558b7d722b0415db0ba6afeb907": {
       "source": "Hazzard 8e",
@@ -119312,18 +119300,6 @@
       "firstSix": "The incidences of both overall and",
       "sha256": "1006dddad037b78115e854f78209dc0e1a7ab082195da19fc6d059985ebd37a5"
     },
-    "question/mcq-64640bac662198d1ca08d8b2/opening@4853191c118ceaaab0fba5d665d65644651e64b515a80c1d5e5688da7c8ea9f2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "Oseltamivir and zanamivir but not peramivir",
-      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737"
-    },
-    "question/mcq-64640bac662198d1ca08d8b2/opening@96ca5e6239a1237f5ecd75d56eec76346132e7e502ba3bc8553114a3b3b588b1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "For other high-risk persons prophylaxis is",
-      "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42"
-    },
     "question/mcq-64640bac662198d1ca08d8b2/option/0@076e3c9d6a20bb38ff3436c2dd3ebfbaf4a2c4d2bd913db9a024ed8e77bfa30c": {
       "source": "Harrison 22e",
       "locator": "p. 1488",
@@ -119335,12 +119311,6 @@
       "locator": "p. 1488",
       "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
       "sha256": "6942e978037a78dc94d5bd96ceaed5700809f0d7e36e96edf749cd309f147ad1"
-    },
-    "question/mcq-64640bac662198d1ca08d8b2/option/1@39f2cbe1cc3853a2f932feaf85bd9f78d0cd9356d5c07a31e63da3e661593e5b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "For other high-risk persons prophylaxis is",
-      "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42"
     },
     "question/mcq-64640bac662198d1ca08d8b2/option/1@f5902c52e0017c2989c56f802e9032b72a3e06ca4dba348a03d35f0f9b8bffe1": {
       "source": "Harrison 22e",
@@ -119359,24 +119329,6 @@
       "locator": "p. 1488",
       "firstSix": "Prophylaxis 200 mg/d Influenza A Rimantadine",
       "sha256": "25c0e3626d479e8b29a375ab27a0f706e532b0acee67eb942288d6d0001b5ef7"
-    },
-    "question/mcq-64640bac662198d1ca08d8b2/option/3@938954ba746e7695648481ef188507b4d1a4985f063c37333a1ac932a723dd84": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "Oseltamivir and zanamivir but not peramivir",
-      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737"
-    },
-    "question/mcq-64640bac662198d1ca08d8b2/trap@078b4ccad229ab43ec74816abec41e2c2d8ea22ee3ca56bed5e831ac2b610d14": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "Oseltamivir and zanamivir but not peramivir",
-      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737"
-    },
-    "question/mcq-64640bac662198d1ca08d8b2/trap@960d013b3dd7684fa525261d6d77525f8d5dc5bc931e56433e63d5a7df5c449f": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
-      "sha256": "6942e978037a78dc94d5bd96ceaed5700809f0d7e36e96edf749cd309f147ad1"
     },
     "question/mcq-6488628bc15d3c858bfc9158/opening@b1475531ca75a2fe10cd291b91f4641dfd0c8ca358091f5ddd6e1dc9125b656e": {
       "source": "Hazzard 8e",
@@ -170542,49 +170494,7 @@
       "firstSix": "At the present time there are",
       "sha256": "f9f2e8150abc09afceb81dc5912e92965bb23f8708601c08ed7f05d7bf503340"
     },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/opening@0154981058d711335738c69ebe7865ce2a66ba16ce16acc09e156841bab7a18c": {
-      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
-      "locator": "section: Conditions that increase risk of severe RSV illness",
-      "firstSix": "The following conditions increase the risk",
-      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
-    },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/opening@734ca15ea290566249c319de972632140a4bb64e9a1d301c9dabc16228b704d2": {
-      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
-      "locator": "section: Conditions that increase risk of severe RSV illness",
-      "firstSix": "The following conditions increase the risk",
-      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
-    },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/option/0@276285e72cd41405e96b678dd9837f62e05bbafe513afeac446680542625bd13": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
-      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
-    },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/option/0@8d951c29f948ae88c4894f5f9b5eb6e54d2bf7a130488e7f111e01c33769feaa": {
-      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
-      "locator": "section: Conditions that increase risk of severe RSV illness",
-      "firstSix": "The following conditions increase the risk",
-      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
-    },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/option/1@e6c7bae68b3117100db0dea8cf524febf412dd4f5ce6da707812a0a39deef573": {
-      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
-      "locator": "section: Conditions that increase risk of severe RSV illness",
-      "firstSix": "The following conditions increase the risk",
-      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
-    },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/option/2@7a4f8ab25a669aa90ff110aa123c25de099b1e9fbc6264e4fe9ac4d835ee74b5": {
-      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
-      "locator": "section: Conditions that increase risk of severe RSV illness",
-      "firstSix": "The following conditions increase the risk",
-      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
-    },
     "question/mcq-92ed4d36f9d5fbed41f3d901/option/3@0454c35d889b27e0995bf9338e52ccac13cd41557c5b3265f8b28d892fdce48b": {
-      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
-      "locator": "section: Conditions that increase risk of severe RSV illness",
-      "firstSix": "The following conditions increase the risk",
-      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
-    },
-    "question/mcq-92ed4d36f9d5fbed41f3d901/trap@530bf0895675064110841af539fdda9b62495bcc9a83d3066b8a92497835c5cf": {
       "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
       "locator": "section: Conditions that increase risk of severe RSV illness",
       "firstSix": "The following conditions increase the risk",
@@ -203011,60 +202921,6 @@
       "locator": "p. 1737",
       "firstSix": "Since then RSV has been shown",
       "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/opening@880a67a1524c60e405d4d29919ecd9c22abf818fbe5a32b9fb983a1542e02819": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
-      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/opening@b78560826428fcd3bf7e9162ec4bdb8125cadc1eec3611755d1f640f037458b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Since then RSV has been shown",
-      "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/0@c2e6bfaf04e15050dd4dccf4c7a3240b4cc100cc3457dfe55c7e69193458efe8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
-      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/1@ab0c7566c7183252311859b5bf423ede1357aed6856391309f78ed472d8562f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Since then RSV has been shown",
-      "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/2@af08a5a8e01a7aab017d2dd71e69ca7b37755291d6acd35e6fe568590261c20a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1736",
-      "firstSix": "General Epidemiology Like influenza RSV circulates",
-      "sha256": "0339b13ea36564c14e03435a5d98938e886f9c46eaeae340b671a84e11507858"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/2@eacbab8fc2c179f87c7c9e955b495a869ff7dbd900b1b3e5303f1c7ee883f8e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1736",
-      "firstSix": "General Epidemiology Like influenza RSV circulates",
-      "sha256": "0339b13ea36564c14e03435a5d98938e886f9c46eaeae340b671a84e11507858"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/3@544f57042c12b86455f335453a48188d17303e382d5b00d0e9fde035a065aa64": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
-      "sha256": "6942e978037a78dc94d5bd96ceaed5700809f0d7e36e96edf749cd309f147ad1"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/trap@ca2ee8c4d218a5c416ad9f00fb8dbd9d82e54a4af31f7c74c43bd1457b772cd4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
-      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/trap@f8af19d7c2e5af480ded5ace56401b6d2234777776872b5b91833728c4f3ee22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
-      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
     },
     "question/mcq-b11d068495c23dfb9f9ff913/opening@3ea772b2091da4977d9e4481bf640af7ad043a9d5be6eaa8ab3ffaccd35523a9": {
       "source": "Hazzard 8e",
@@ -273597,60 +273453,6 @@
       "firstSix": "For adequate interpretation it should be",
       "sha256": "1d26888eb8cb74e2e2b2221cb65f711606a699a5fb1677e391af82596fdc7e79"
     },
-    "question/mcq-f297a4ae2b83c4e68890a250/opening@554cbf84192c993fbdc94612bec40bb2463cda934b01b0fc1b6ff97b5ba2b0c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
-      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/option/0@fb6cc5c01898fdc72d51872f0efc62e84381d0d60afbef2e55431c6d78459c85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "SARS-COV-2 AND OTHER CORONAVIRUSES Coronaviruses are",
-      "sha256": "a9d3bfca85d60ea399784eb4cf4b6149a620eb7de6e9c2474ffddb7e17f9249e"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/option/1@2b638d04a543fc405500aa7fbdc145eeeed1af9bbb2d7a2d3b3d9388dd45fbd7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "In the past two decades however",
-      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/option/1@362b12adbfb413a4ac9067ba4588f812fbb4e639c5e5e755177a3393b8489a20": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "The main mechanism of transmission is",
-      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/option/2@84da4d531da6adb2bf7f70cef5f91aa627307524f666625d051f339db4317e2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
-      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/option/3@3eb8b0c17a48ca2c7552d030d2ba1755235ddf8acdc41ca77fe2bc9c9c54829d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "Though prolonged viral shedding in fecal",
-      "sha256": "e2d18f88e34ff77ac0cc267a1947f781d8dbab137a705cdffd6f67d723568525"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/option/3@e3409ed1bff83d5e54a6c5e781e300d11e5ed890b4138f5714251b73934d7ed1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "Though prolonged viral shedding in fecal",
-      "sha256": "e2d18f88e34ff77ac0cc267a1947f781d8dbab137a705cdffd6f67d723568525"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/trap@5e43ca0815a2573f3da665f7e96a50f5edfd226e99cb93dadc060559bb34c6a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "The main mechanism of transmission is",
-      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c"
-    },
-    "question/mcq-f297a4ae2b83c4e68890a250/trap@b5a5abed4b6515ed8b27760216615c1b7b489b0ee3b543638da98ca328c26274": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "The main mechanism of transmission is",
-      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c"
-    },
     "question/mcq-f29b903fff4aac6dfaebb157/opening@dd39fd79a8014b69dfb30f2e5adabbb30b99af0fccd4305bdd062201ef225095": {
       "source": "Harrison 22e",
       "locator": "p. 594",
@@ -298292,30 +298094,6 @@
       "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
       "sha256": "6942e978037a78dc94d5bd96ceaed5700809f0d7e36e96edf749cd309f147ad1"
     },
-    "study/108s/row/a3a02ddb501742870887@01081f8f65a5b8dea26114f72864a917fcc9264fed9ca589bb057735920a81db": {
-      "source": "Harrison 22e",
-      "locator": "p. 1540",
-      "firstSix": "E DIAGNOSIS OF COVID-19 Testing for",
-      "sha256": "37a48554f647ff1a98fd5bd86036f5eeb85bc97820fe3d0951a435d368327596"
-    },
-    "study/108s/row/a3a02ddb501742870887@885922403c520f000893afee7d8ce47e203ec949c7af77af9204a7a4225e05a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1738",
-      "firstSix": "There is evidence that older adults",
-      "sha256": "b143ae6c716e55a7e00f7853209c27c3944c1563f923eaec1b289a855663d511"
-    },
-    "study/108s/row/a3a02ddb501742870887@afcbc3f6d72b8c2c0bf209cad3ea45f43f9a31d1983d73b3385bf3c63c9529e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1735",
-      "firstSix": "Infection Control Aspects The incubation period",
-      "sha256": "be2ced2c171ce1a3e9a64aca8202ca521dd554334e4ef97dbb18dc7dcdd93d6b"
-    },
-    "study/108s/row/a3a02ddb501742870887@fd1d02915f991e0c565c66f22ee0d8638d30d72c126087a05a71778eaa6ca3a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "The incubation period of RSV is",
-      "sha256": "cfae39aefb5a2a9a8575f2f8f21876f0ff92aab78c2d90481e898344771e0814"
-    },
     "study/108s/row/b395cb92a1dd53ce46f2@59d40ab5b879b703c86a2b901e1d3b45207db4ed1bf6d03beff9d78b548bfd5a": {
       "source": "guidelines/PMC6653685-Uyeki-2019-IDSA-seasonal-influenza-guideline-fulltext.xml",
       "locator": "section: BACKGROUND",
@@ -298339,24 +298117,6 @@
       "locator": "section: For Influenza",
       "firstSix": "For control of outbreaks CDC recommends",
       "sha256": "31614725431c74a93906ec3290b8d28fe6227ce965895d6086e33183a4812f9b"
-    },
-    "study/108s/row/d965182ee111be9dd990@56f85bb4705afddef718bb7209d98c74dd07241881aed2af4c606b7a0d7e1546": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1736",
-      "firstSix": "It is important to note that",
-      "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
-    },
-    "study/108s/row/d965182ee111be9dd990@8994ceba137ad50303703417fda3255bd817a74f6f5337f27baad69719a3e25f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1736",
-      "firstSix": "The neuraminidase inhibitors zanamivir and oseltamivir",
-      "sha256": "6519604b3e3a9f4a429a64e661bc341ddae93227630de4f2dc45ab72fd5effa5"
-    },
-    "study/108s/row/d965182ee111be9dd990@cf13a20c442a365f0834f06e7a5b117e0dd399f1daedb09cbae5130076fd0c59": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "Inhalation of zanamivir may cause bron",
-      "sha256": "4560da69cdf3810850c4cba5235d35a4336e8dec08ed2d7265d0c4a420004b8b"
     },
     "study/108s/row/e0ddf2a6d9123ae6fe01@3e4a37713e6049d9e832679daeefca0bb6efb526f555f7ef42a3b470003a888b": {
       "source": "Hazzard 8e",
@@ -298393,12 +298153,6 @@
       "locator": "p. 1542",
       "firstSix": "The typical dose is nirmatrelvir 300",
       "sha256": "f48771f79837540dd3839352b9285671fb2513b85c5f6415113224ec6daa2162"
-    },
-    "study/108s/row/f49a25e20507652e693a@a3dcb2be3ec2da293d799daf97c168906bc152bcc8eb0944b5ab5302c2608a78": {
-      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
-      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
     },
     "study/108s/sentence/009a1f4d2c5936885114@009a1f4d2c59368851144d69ffa8631a8bdab34c6162e9889d0d4155477f920c": {
       "source": "Hazzard 8e",
@@ -298508,12 +298262,6 @@
       "firstSix": "Influenza A viruses are characterized by",
       "sha256": "7ff61bdc53898fb00ced7d58add8f86f33a3aa81f13c3d4ae1a7a5a8e633929c"
     },
-    "study/108s/sentence/3f7137225606afc48539@3f7137225606afc48539d92c1d797d12e5e8d8d119aac6d2149c5f7889bdb660": {
-      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
-      "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7"
-    },
     "study/108s/sentence/40a18729ca52410527f9@40a18729ca52410527f95aa29b70c015d4e36449fc8972ec6e8ff2bf29e6429e": {
       "source": "Hazzard 8e",
       "locator": "p. 1737",
@@ -298537,12 +298285,6 @@
       "locator": "p. 1488",
       "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
       "sha256": "6942e978037a78dc94d5bd96ceaed5700809f0d7e36e96edf749cd309f147ad1"
-    },
-    "study/108s/sentence/465f2d89ac1b66e6f775@465f2d89ac1b66e6f775b3dc7849ea1f39f80d4be5459364a1464d148f7575cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1739",
-      "firstSix": "This is comparable to the risk",
-      "sha256": "68a8595cd7f876b233031b10041728b3f01a2d86b44812e5d4e2098fea0ddcb1"
     },
     "study/108s/sentence/479cf814d9ec449aebde@479cf814d9ec449aebde7ce378efd6e545cb90c723947516b000793731d853b1": {
       "source": "Harrison 22e",
@@ -298624,12 +298366,6 @@
         }
       ]
     },
-    "study/108s/sentence/70691348da1a3ee9a63a~2@70691348da1a3ee9a63afef7ea9e160c7f042763695b6fb4c9ff8265881ac042": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1739",
-      "firstSix": "While there is no role for",
-      "sha256": "10b47742d40546bb753c25aa753dbf9a393b495d4f5357d2443b94a0599136f0"
-    },
     "study/108s/sentence/72968570a13690cb98a8@72968570a13690cb98a8bca6b82f5dd0e616b7caffd3c8b841706e9b53348937": {
       "source": "Hazzard 8e",
       "locator": "p. 1733",
@@ -298647,12 +298383,6 @@
       "locator": "PDF p. 1",
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/108s/sentence/7ad5dc203b30d4148957@7ad5dc203b30d4148957ac59ce4e29f7778904b14e05c518b6bc9cadc078d920": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1739",
-      "firstSix": "association between frailty measured using the",
-      "sha256": "3b93e3527f4842cbf5e41b66df3defc9024b85a28b2a2ebfde27c8f4f9aca2b9"
     },
     "study/108s/sentence/7e8d1b015d22b183b544@7e8d1b015d22b183b544886672b7f97487bed944016d7ee16eb84b443bc944d8": {
       "source": "Hazzard 8e",
@@ -298689,12 +298419,6 @@
       "locator": "p. 1739",
       "firstSix": "In this study frailty was a",
       "sha256": "0cc6d2947b0f1b7e5a0fc45a149aac78ec2e13a6f1165d7192b3eb52ef012c8c"
-    },
-    "study/108s/sentence/8d4964d7ee57dac47b25@8d4964d7ee57dac47b255e37e9436f8375855851d4911d54e47bb5c457b34dc0": {
-      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
-      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
     },
     "study/108s/sentence/91a8334f09f11eb75424@91a8334f09f11eb754249fc1cbd7d0e726e1b6648e45380da76b79d01979d632": {
       "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
@@ -298737,12 +298461,6 @@
       "locator": "p. 1487",
       "firstSix": "Oseltamivir is much less active against",
       "sha256": "4efb066002b6f3c8c7c7ef9a161b5363149a3b5e8a3ad03a75b34543e0f74abc"
-    },
-    "study/108s/sentence/ac453df6fa7bf83e08e7@ac453df6fa7bf83e08e72ed4723ac2cbe756618a26aed863617b187d8f0623b3": {
-      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
-      "locator": "section: For Influenza",
-      "firstSix": "For control of outbreaks CDC recommends",
-      "sha256": "31614725431c74a93906ec3290b8d28fe6227ce965895d6086e33183a4812f9b"
     },
     "study/108s/sentence/b22fdb1319ed4b9295ce@b22fdb1319ed4b9295cede2b257d80e3b96567bc88e59b2ff5ae0cc40db6c6ef": {
       "source": "Hazzard 8e",
@@ -298816,12 +298534,6 @@
       "firstSix": "It is important to note that",
       "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
     },
-    "study/108s/sentence/cdc402149fef658757f9@cdc402149fef658757f9ef06af8d264644be8651303afb75989a7f9513cfa0d3": {
-      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
-      "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69"
-    },
     "study/108s/sentence/d1f62b9654d4f85aa2ca@d1f62b9654d4f85aa2ca310a125501e5d6f5a4c7aa51a2a2876d1e1ccbc6bef0": {
       "source": "Hazzard 8e",
       "locator": "p. 1738",
@@ -298851,12 +298563,6 @@
       "locator": "section: Critical Illness",
       "firstSix": "Although the benefits of therapy are",
       "sha256": "772e743953a8a1a25a7defca9959c481cb548263e46493a06e869b3e33b1291c"
-    },
-    "study/108s/sentence/d8e4656b47c8cbf13e44@d8e4656b47c8cbf13e4480cadb23f6d16d6b84668ecc1b21bfc635ed85d70ac5": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
-      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
     },
     "study/108s/sentence/e676f565c81d026e3f48@e676f565c81d026e3f4834eeb29d4081f9134101260fd1fbed1dd54f8dfc1f87": {
       "source": "guidelines/PMC6653685-Uyeki-2019-IDSA-seasonal-influenza-guideline-fulltext.xml",
@@ -591703,6 +591409,2768 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "study/108s/sentence/2d0a27ac1546d389e96c@2d0a27ac1546d389e96c0abac2995c5c024458ffd65e7f8958e7f33bb9eeb1a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In contrast RT-PCR is relatively sensitive",
+      "sha256": "04ed1548a8b63bd636c686d61c754c780b54d00df814940ca04c18ecac83127d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "It is important to note that",
+          "sha256": "982d9d34bff140e4397f0e9b9f648c5522111208ff4c1cc5d9f13374be5c597b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "For diagnosis in real time only",
+          "sha256": "1d2164b207360e25b6aa8c974d4266e4c10f6e10a92eb4be0507dd376669bbfe"
+        }
+      ]
+    },
+    "study/108s/sentence/25970c72dfdcb042e9eb@25970c72dfdcb042e9ebd56d02a173ed93e47ca9564def9fec1212091893404f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Even when there are peaks of",
+          "sha256": "b057233e830c2c9fd4d469da2265166af21a03e0302a1050f4ed977e44093b15"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Nucleic acid amplification testing such as",
+          "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319"
+        }
+      ]
+    },
+    "study/108s/sentence/884c7209a8e839052bd1@884c7209a8e839052bd1388e274559b34bafda9e5d753cb9c3d072366a5224c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "For persons with influenza requiring hospitalization",
+      "sha256": "d5a6e2fc2f00fc40312762569302a97d19c9f932d65861b7a02da3469bb435f3"
+    },
+    "study/108s/sentence/cc3f7abb84e0ac843fc5@cc3f7abb84e0ac843fc53a94857f33e2e64a0961f503d690b0b98f23c4fc58d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "In older adults however the presentation",
+      "sha256": "9fad696abb57ac5a6ab4837002936f66f446ab61ded9b17f147513db2df2a296",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "It is important to note that",
+          "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
+        },
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Recommendations",
+          "firstSix": "Clinicians should test for influenza and",
+          "sha256": "44a5ee79c7e3a0b16117b53d12e7ddb7b6dfd0651abee28fa52a19c61a7f06d6"
+        }
+      ]
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/2@05244a9c7eb719349a17419108a1775082aef386e2ac236989bfa2bb570fdf9e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Rhinovirus infections occur year-round",
+      "sha256": "9867abd94fd10ba1be745793fc0f452d020edbfb08b4437ee2e1a461e6b64881"
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/0@d2bfa3ee5f95c9e2850e2a310776b45e9caf646deffef43fc4d540965ef4b4dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1535",
+      "firstSix": "These double-stranded DNA viruses are 100",
+      "sha256": "563a2adee7046905ba1ed60a02035e3094f17a99dd2c984e8587de18a71e480f"
+    },
+    "study/108s/sentence/e63d57cdf1caf74c13d8@e63d57cdf1caf74c13d8d0b26b8f388a28280df4143d856156a8c3e2c26dea76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Several medications have shown benefit in",
+      "sha256": "4ab4a3e6d997e659d4c22a4226eb3ab6118e82024e7cc4e2217d3fac2f39a52f"
+    },
+    "study/108s/sentence/c2b87fc73bca796564e8@c2b87fc73bca796564e88b6b7cbcb370d35b2e3715ed1399ff013eb462420e18": {
+      "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2 General Administration and Dosing Information",
+      "sha256": "0d75750742184e72b789491d6274ca5829d034349467c3ba7738cf56062899e7",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "In patients with COVID-19 testing for",
+          "sha256": "f5aa1ebce41b4a8e6316f1571b6231c9036cfecddb73e3acfdf52094d7faf6dd"
+        }
+      ]
+    },
+    "study/108s/row/b256943b4146d0f9af24@b256943b4146d0f9af24076c4f84065c700c568d09ab83b586c443a3dba356a7": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Immunocompromised Patients",
+      "firstSix": "Rebound in influenza viral replication has",
+      "sha256": "cea5f67c02ad9ec212c9aa715fc92ee15f2980de38075ecd1fafca843c4294f8"
+    },
+    "study/108s/row/48f0430620c7c4366159@ad32ec36e27d4c07c32fc4f8721a6b64dc542d1283da6bb1b8ebbd04400b1a5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1535",
+      "firstSix": "Conjunctivitis is associated with infection by",
+      "sha256": "665241f0fff75381b88d38b00a723f2c4af7eda3bd1404eb6088f1108415e386",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "In contrast gastroenteritis has been associated",
+          "sha256": "07fa4647233a73720fad541bc3e47b347574288b46389a7e085143b5363bd5ba"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1537",
+          "firstSix": "Intravenous cidofovir has been effective in",
+          "sha256": "fe659dce96cd602f8d3225261870ca8aa41cc82410f0bed6fa0ef2c1dacc4401"
+        }
+      ]
+    },
+    "study/108s/row/f9fbd85aa8618a63b0c1@f9fbd85aa8618a63b0c15f10c218d6685827771213620d3b3460a3d4f4ab71a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1550",
+      "firstSix": "For hospitalized patients with suspected or",
+      "sha256": "0675764c126abf698394f85dde78171c738fc1043b29b71284cb02e8fa10d689",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "Oseltamivir should be dosed based on",
+          "sha256": "1e6bf931bff6d5622c1e87cca2b5a670134f6be7baf78dc366acb7ec0f03edc9"
+        }
+      ]
+    },
+    "question/mcq-0b4aec119ffd7c77928d6358/option/3@e18dcc83524afe2ed43908ecfe024481c764625f88554cbc479cad84f01c38d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "In secondary bacterial pneumonia or mixed",
+      "sha256": "cc1067367e8e745294dc686abf965dde4b400b8c5fa2e368044b10cc3c004e6a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1547",
+          "firstSix": "When present localized pulmonary findings suggest",
+          "sha256": "7d0c335e8f4ea125eacb4c5c269e813cd6d58305dd93b126772242d068ce98b7"
+        }
+      ]
+    },
+    "study/108s/sentence/cce67e8466867a7b25dd@cce67e8466867a7b25ddf9a72928fe3aa6811d81f52d87651561a925753c006d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Even when there are peaks of",
+          "sha256": "b057233e830c2c9fd4d469da2265166af21a03e0302a1050f4ed977e44093b15"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Nucleic acid amplification testing such as",
+          "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/1@ce40554127057d65c31d11846c91c68e17db7c5f02c70f1db4515284bb3d78c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1781",
+      "firstSix": "Transmission may be anthroponotic ie the",
+      "sha256": "4b33ea98cdb7bbc76cc97ccd0690dde7dbb68f120eb8bcdc02473509ce8d8ec7"
+    },
+    "study/108s/sentence/1dfaa8a52098a703c2e2@1dfaa8a52098a703c2e2a4713ba325485b302ec414ce9874846ba3f0a7b7426b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In contrast RT-PCR is relatively sensitive",
+      "sha256": "04ed1548a8b63bd636c686d61c754c780b54d00df814940ca04c18ecac83127d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "It is important to note that",
+          "sha256": "982d9d34bff140e4397f0e9b9f648c5522111208ff4c1cc5d9f13374be5c597b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "For diagnosis in real time only",
+          "sha256": "1d2164b207360e25b6aa8c974d4266e4c10f6e10a92eb4be0507dd376669bbfe"
+        }
+      ]
+    },
+    "study/108s/row/cadfda40a5dbe4f7c409@1b7d2e5007909505475aecb294baafde01d86aca3ca4abbc30b30bbdd1d8de51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "Zanamivir may worsen or provoke respiratory",
+      "sha256": "efb2998317cb52b86b031b3b50a1c02e83d4aa7919356644b7125f847c559c0d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "Inhalation of zanamivir may cause bron",
+          "sha256": "4560da69cdf3810850c4cba5235d35a4336e8dec08ed2d7265d0c4a420004b8b"
+        }
+      ]
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/trap@29f18d832f74ce777a0b8cd90a2a7d70205672073887cd0eb94827de28e576e2": {
+      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
+      "locator": "section: Conditions that increase risk of severe RSV illness",
+      "firstSix": "The following conditions increase the risk",
+      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+          "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+        }
+      ]
+    },
+    "study/108s/sentence/0fdba6470069046d7937@0fdba6470069046d79379eb29155cd82f43d7d48f16e51fc8144d72801f57bf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In one pre-pandemic study social isolation",
+      "sha256": "0bb93defece6e434a275d774ba7c6f982ab06d4fbce4fec41b8169aab2031f0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "This is comparable to the risk",
+          "sha256": "68a8595cd7f876b233031b10041728b3f01a2d86b44812e5d4e2098fea0ddcb1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "The loss of social interaction may",
+          "sha256": "99c427c135a0dd33d604b08e2039edb1123f9ec30ccd4b8d80bc86073b2e9cef"
+        }
+      ]
+    },
+    "study/108s/sentence/57c55638ec008917322d@57c55638ec008917322da06a991e5f786ac7c1a654f2dc472449dbf22ec3bbc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In one pre-pandemic study social isolation",
+      "sha256": "0bb93defece6e434a275d774ba7c6f982ab06d4fbce4fec41b8169aab2031f0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "This is comparable to the risk",
+          "sha256": "68a8595cd7f876b233031b10041728b3f01a2d86b44812e5d4e2098fea0ddcb1"
+        }
+      ]
+    },
+    "study/108s/sentence/6130beb6ea2b026a9d2b@6130beb6ea2b026a9d2b739ef86527d440da43c00db77595d183b8fb5dacf161": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "That is if a community is",
+      "sha256": "098ae3a99fb3f7e9f33768247d8826275e72ec57c0396af86cc63266426ce11a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Even when there are peaks of",
+          "sha256": "b057233e830c2c9fd4d469da2265166af21a03e0302a1050f4ed977e44093b15"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "In the nursing home setting it",
+          "sha256": "e428a2c048beb87db43939d1446626c1003c86d032d8721cdaa5b707b61148af"
+        }
+      ]
+    },
+    "study/108s/sentence/d6a8352ae294aaa76e36@d6a8352ae294aaa76e368cafb616b5c5c571bec0cf6a040ecb42c590203f7e6b": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
+      "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7"
+    },
+    "study/108s/sentence/c8a05029a1cc389c9ce5@c8a05029a1cc389c9ce5d3afda44a952aca3f8848c7447e9e13a0b137cc3858c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Important Host Considerations in Older Adults",
+      "sha256": "4e395317241f0db21c2705efd82867d8a446f031837d08db29cc073f3e6d5f6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Rates of hospitalization for influenza in",
+          "sha256": "e8bb36320ad178340346cfaf06814d2befff31011f5c8ad31c7e7b0a6f3f8f4a"
+        }
+      ]
+    },
+    "study/108s/sentence/5782cd1263c073edacc1@5782cd1263c073edacc17ed8085cbfdc9a6dff85c9a2932cb427d86181373c25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Over a quarter of deaths have",
+      "sha256": "3d1f42880f4f4e1c747b01b978aa63a6fd9fe76a700883e418de44c8698affe5"
+    },
+    "study/108s/row/bd48e8d0a9a3738e8ab0@6218a77575647398c3d60e0b1f0c6266f0a738d7930f463314dd9b848d9e9ee5": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+      "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+          "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
+        },
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "גילאי שנתיים עד74 שנים מנת חיסון",
+          "sha256": "0d97bcd4e67853e028381643b8d2faa69892d836c136d9c1f7f7794424a46d3d"
+        }
+      ]
+    },
+    "study/108s/sentence/86d86059ad6ad6a4ab55@86d86059ad6ad6a4ab55ebba923ce93fb394a3ed1bdf5f7c89f496452b0476c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "One study found that 40 of",
+      "sha256": "2da5bb654a47dcb31bcbd574c5045fb77f87cf7a1118e162cc2df6de4b662571"
+    },
+    "study/108s/sentence/e014aed80cadf2a8daa5@e014aed80cadf2a8daa5e451b656f2315821ee46ac589c056bd22c1e7b2f775b": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
+    },
+    "study/108s/row/612093e7a40eb9f3eae5@612093e7a40eb9f3eae58831d747484be3021232c8a9df4b9cea47be3e4d236f": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+      "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+          "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
+        },
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "גילאי שנתיים עד74 שנים מנת חיסון",
+          "sha256": "0d97bcd4e67853e028381643b8d2faa69892d836c136d9c1f7f7794424a46d3d"
+        }
+      ]
+    },
+    "study/108s/row/ad256e5d5bee6273cb79@ad256e5d5bee6273cb799e6074da38edce48b9c5687e0c4e9586d5e999f3efa3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "A wide variety of symptoms including",
+      "sha256": "b3a3266407891b29d5875762f8bf75f5f0fbb65b9b3aa4617d0fcfc55d3c115d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Other notable clinical features include lymphopenia",
+          "sha256": "18776bc502f988caeb9fff92f2000be439f04aa7bb6846f4767afa75660afc82"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "There is evidence that older adults",
+          "sha256": "b143ae6c716e55a7e00f7853209c27c3944c1563f923eaec1b289a855663d511"
+        }
+      ]
+    },
+    "study/108s/sentence/627b72aa91381283d1f3@627b72aa91381283d1f38d69a2f0cab697bfa79a79c618010d3769b4a435caec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Diagnosis RT-PCR for detection of viral",
+      "sha256": "ffa65648a3570bd7f488b3f11cf2faceb1c1c271f4ec60125399ba8984d47817",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "Compared to other diagnostic tests it",
+          "sha256": "ed9b146ee9d0ce4b700fad9418f73ea79a34a1a33f201729d399c1bd79aff627"
+        }
+      ]
+    },
+    "study/108s/row/2741359f70532700c63e@36595a945976aee00108ebabeb1e66a6fca9369d101e6b6c4af6a816d3692b1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Most recent data estimates symptom onset",
+      "sha256": "439bc283a8ab51496b507b0203fa5136e95279f1c4f09f53d70c4499fa8ae704",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "There is evidence that older adults",
+          "sha256": "b143ae6c716e55a7e00f7853209c27c3944c1563f923eaec1b289a855663d511"
+        }
+      ]
+    },
+    "study/108s/sentence/279bd82c12639ef5e552@279bd82c12639ef5e55251d3594f1fc1c47cecc5c0f35536626211d5e26b30ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "As of late 2024 the principal",
+      "sha256": "8db0c50d20357c9509f62f7561976a2a7d041a7497022dac00b77efc8dcbd334",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "Several medications have shown benefit in",
+          "sha256": "4ab4a3e6d997e659d4c22a4226eb3ab6118e82024e7cc4e2217d3fac2f39a52f"
+        }
+      ]
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/option/0@ccc1535b47e339ed0498cbc21baf08ef2459d26f8f3e57ef59367a91dfb70b1c": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "study/108s/row/48f0430620c7c4366159@afcc38ec31b6fd714f07dba87ed1cb57d8aaa4622064cc269f3cef7c6632aa2e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1535",
+      "firstSix": "Conjunctivitis is associated with infection by",
+      "sha256": "665241f0fff75381b88d38b00a723f2c4af7eda3bd1404eb6088f1108415e386",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "In contrast gastroenteritis has been associated",
+          "sha256": "07fa4647233a73720fad541bc3e47b347574288b46389a7e085143b5363bd5ba"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1537",
+          "firstSix": "Intravenous cidofovir has been effective in",
+          "sha256": "fe659dce96cd602f8d3225261870ca8aa41cc82410f0bed6fa0ef2c1dacc4401"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/0@620428eb26f11600419349ff7686c13ae7f77173ca8a6754966b17eadc71ccda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "SARS-COV-2 AND OTHER CORONAVIRUSES Coronaviruses are",
+      "sha256": "a9d3bfca85d60ea399784eb4cf4b6149a620eb7de6e9c2474ffddb7e17f9249e"
+    },
+    "study/108s/row/f8b3949120660caf17b5@fb4a2b2819b01abd867ea323b0a2ecc1cbc0632049e202466544e5d34dbae947": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "In secondary bacterial pneumonia or mixed",
+      "sha256": "cc1067367e8e745294dc686abf965dde4b400b8c5fa2e368044b10cc3c004e6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1689",
+          "firstSix": "If influenza is circulating in the",
+          "sha256": "7378fd2b538d967a0cb80687cf6aecd926816fc18ebf853429c28f4f33b34faf"
+        }
+      ]
+    },
+    "study/108s/sentence/369b6e6f336b9244c84a@369b6e6f336b9244c84a9b34256352d8b7fc8c617dc0d5a06e630256af9b858a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Several medications have shown benefit in",
+      "sha256": "4ab4a3e6d997e659d4c22a4226eb3ab6118e82024e7cc4e2217d3fac2f39a52f"
+    },
+    "study/108s/sentence/569e17bf2eb1c0c7eaab@569e17bf2eb1c0c7eaab97bc414aa377048346fd1c006b49a62b84dc50f4d590": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In addition to frailty many common",
+      "sha256": "dab38b85b4df4bfa68c06dd8dda65c5d7585bd4694a9f2418de3d1ccf453ae40"
+    },
+    "study/108s/sentence/f629d2debfef0e156dfc@f629d2debfef0e156dfcd3359bc9dda6468a69d9139d9e2b7c93e1afce28cfff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In one pre-pandemic study social isolation",
+      "sha256": "0bb93defece6e434a275d774ba7c6f982ab06d4fbce4fec41b8169aab2031f0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "This is comparable to the risk",
+          "sha256": "68a8595cd7f876b233031b10041728b3f01a2d86b44812e5d4e2098fea0ddcb1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "The loss of social interaction may",
+          "sha256": "99c427c135a0dd33d604b08e2039edb1123f9ec30ccd4b8d80bc86073b2e9cef"
+        }
+      ]
+    },
+    "study/108s/sentence/ccf35463ba1a5f5fdc9c@ac2f5a7fbc3ab9f9dd50cabab1c9bae29799e3d5723ae840345ea6c5d6d0d983": {
+      "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2 General Administration and Dosing Information",
+      "sha256": "0d75750742184e72b789491d6274ca5829d034349467c3ba7738cf56062899e7",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "In patients with COVID-19 testing for",
+          "sha256": "f5aa1ebce41b4a8e6316f1571b6231c9036cfecddb73e3acfdf52094d7faf6dd"
+        }
+      ]
+    },
+    "study/108s/sentence/6e7c0fe20f8db19ae70b@6e7c0fe20f8db19ae70b8d4bdf933fa52b6308ba4a9ef398614c948e14a8e901": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Seasonal Influenza Background Information",
+      "firstSix": "Antiviral treatment when indicated should not",
+      "sha256": "66c9ab30761d0e02eba661dbceb09a3bc05cff5ca35443e6c3b631899f3ee586",
+      "also": [
+        {
+          "source": "guidelines/PMC6653685-Uyeki-2019-IDSA-seasonal-influenza-guideline-fulltext.xml",
+          "locator": "section: BACKGROUND",
+          "firstSix": "Most people recover from influenza without",
+          "sha256": "3043dc329a7071b8a2a5a5442840bb7b76acd2c5d244b62089337d23d776ce50"
+        }
+      ]
+    },
+    "study/108s/row/dbccc3faab60b3d75e13@dbccc3faab60b3d75e13b99081d2b9220f8ae6f0003a1cc66f5752358422bac2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1733",
+      "firstSix": "Each year new mutations occur resulting",
+      "sha256": "4cf7e6e886df06485a716618b04df3763830f2e2d0f22ccbce374dcf0af43c4e"
+    },
+    "study/108s/sentence/1e8183f8b6f3c1f607b4@1e8183f8b6f3c1f607b44d0bb6ec82b3e0c9951abdf69716db90828f0aba8572": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "A high dose vaccine quadrivalent formulation",
+      "sha256": "9bf084e8d957f556eed5944021b6b3242693d6541b96b5caaaded0085f192b08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "The MF59 adjuvanted influenza vaccine abbreviated",
+          "sha256": "57a5376163f75f701c6a20843dc5c8c37a80611b0a0f3b364a959ed7b62b26ee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "The quadrivalent recombinant influenza vaccine RIV4",
+          "sha256": "498f30ba7da3b2b733e2a78a85f9e75ab7475d5e3043aced82e239e89490e124"
+        }
+      ]
+    },
+    "study/108s/sentence/343cb671d841e8e5a138@343cb671d841e8e5a13843b356e1b26ffdacb0d0438ddc3e393a49b28c8d74d8": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "Provide antiviral treatment immediately for all",
+      "sha256": "ad20ed53235fc80bca53a4f842d4c10f0b9554b4c6cdf2b7df4824480b6f420a"
+    },
+    "study/108s/sentence/3a362b41513cb96c9562@3a362b41513cb96c95629ba6635f788f8ce22c4ae595b212ed0c2ba6e8595bc1": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "Provide antiviral prophylaxis to non-ill residents",
+      "sha256": "6e9cee9753476f0e9d39348be708160d541c513d9320ca13a52b5d0a311995d3",
+      "also": [
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "For control of outbreaks CDC recommends",
+          "sha256": "31614725431c74a93906ec3290b8d28fe6227ce965895d6086e33183a4812f9b"
+        },
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "Consideration may be given to extending",
+          "sha256": "6c2b1f101764c67bc4e2f8f1702d1294d679d3c797865faaef4f0aa83db1a411"
+        }
+      ]
+    },
+    "study/108s/sentence/318a958abc3b3f356ed6@318a958abc3b3f356ed6a94d497c4f02afe262ae39829e521a35386dcf4935fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Such outbreaks are best managed using",
+      "sha256": "b9163decdec9a49500c585135efba9c8877a979d4531e5162d5bdb3fc853b892",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "The majority of spread of influenza",
+          "sha256": "cbd0a596aea9655e4479811bf01e88ce1ce8eebb73dc3ddeca7890a6c8d8de5e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "It should be noted that because",
+          "sha256": "d6a7b2cd056dfc098fbaf35a201b9ef208ced9c67a697f6d86d7b810ddc0f9cf"
+        }
+      ]
+    },
+    "study/108s/sentence/e931e6d3241243869391@e931e6d324124386939123d7c8793ec9f1d26126c682d5776dccbc2e96dad240": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "study/108s/sentence/e832debd6900acc833c2@e832debd6900acc833c2f490b4a38860f0a1afd8070c27f8dea05a9532e66ac7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09"
+    },
+    "study/108s/sentence/f917c26ffd7652a74327@f917c26ffd7652a74327bdd63d0f172e7ab5fdd7b03a61d81ba6b012572797a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "Amantadine and rimantadine are only active",
+      "sha256": "854ea3d07363574d54124c3d48043d75237bb26b4a9bb1c4e15b4525d1132c7f"
+    },
+    "study/108s/sentence/3705e360be60eb74092b@3705e360be60eb74092bea68f4825edb1df3fa45838d190637dae71f2625d409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Infection with influenza virus predisposes to",
+      "sha256": "bd106a1dd8438ac31a24791a4cd2ba3e2aba3f8bb02f64fea8643ffc3a7edf5d"
+    },
+    "study/108s/sentence/ccdf2f559e468159dec5@ccdf2f559e468159dec5c8eab470b013938dcb11693cef1db3b3039a3ee2f21e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "It is important to note that",
+          "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
+        }
+      ]
+    },
+    "study/108s/sentence/93c157d39cb88c07e79c@93c157d39cb88c07e79c89b63c76586b9a8d13eed8fad0e61e95883f10f3a3e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "General Epidemiology Like influenza RSV circulates",
+      "sha256": "0339b13ea36564c14e03435a5d98938e886f9c46eaeae340b671a84e11507858",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The only licensed antiviral with activity",
+          "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+        }
+      ]
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/opening@2a7594071ac5017d1847608bba3643adc0443604ceb53db330030564cefce832": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "study/108s/sentence/550ebba236076a8612ef@550ebba236076a8612ef083985d393a3ae92b06da917fd978403431f703b8301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/opening@5addd1eebcb63b4bbf8728ad84145c2e261a1af439ae769811a7b6f1fe8a61d7": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "study/108s/sentence/2bbf936209e802394219@2bbf936209e8023942199a5b791ba82626c2eea0a024df2d083ff82a3a170b6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737"
+    },
+    "study/108s/row/bad1947db1d6a7ad2697@15014652f394b7cef2dfc965b4e56ca38a1558eab0aba28127bdb195e1366a6f": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "study/108s/sentence/46e7feb774466a541016@46e7feb774466a541016b28892be1f9c585c28beb3d1c468b7a3e0ce2e2f2d8f": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
+      "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7"
+    },
+    "study/108s/sentence/315d473a4b48072795b1@315d473a4b48072795b1acf7f6133d6a94411f9a4afcfe5f86c447c5e2505016": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Seasonal Influenza Background Information",
+      "firstSix": "Antiviral treatment when indicated should not",
+      "sha256": "66c9ab30761d0e02eba661dbceb09a3bc05cff5ca35443e6c3b631899f3ee586",
+      "also": [
+        {
+          "source": "guidelines/PMC6653685-Uyeki-2019-IDSA-seasonal-influenza-guideline-fulltext.xml",
+          "locator": "section: BACKGROUND",
+          "firstSix": "Most people recover from influenza without",
+          "sha256": "3043dc329a7071b8a2a5a5442840bb7b76acd2c5d244b62089337d23d776ce50"
+        }
+      ]
+    },
+    "study/108s/sentence/1aceed65aaba8de625ac@1aceed65aaba8de625ac2389937828d3cff53477188a336d57b57c98c45cc6d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "It is important to note that",
+          "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
+        }
+      ]
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/opening@87ba402e9c5cff9e300a7a6c1b8a62922db13db4a04a51f04adfafb8d87ac709": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "For other high-risk persons prophylaxis is",
+          "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42"
+        }
+      ]
+    },
+    "study/108s/sentence/3be2ef9edf2b67929a75@3be2ef9edf2b67929a753da976611dd8afbdcdcf7d8f1d2621fb6f6260e197c1": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
+      "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7"
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/option/1@09eb2ff33e1007d9aaf7c4061e19f0270efcee5636de1c21ad3168d535e799a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "For other high-risk persons prophylaxis is",
+      "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Recommendations",
+          "firstSix": "Clinicians should administer postexposure antiviral chemoprophylaxis",
+          "sha256": "178c339cb9f078b44a9be8f75d972bcd9b5b7341b91dfecd1dd6a9bae7ba0d3e"
+        }
+      ]
+    },
+    "study/108s/sentence/801acb6ac2ea819bfcca@801acb6ac2ea819bfcca9bbf0f471ef93978e5bab228f2b8347608496b12619b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Isolation practices for RSV include gowning",
+      "sha256": "cfe9a57dd6d08bbc76767f373dcda4798196dd9da27e1d5d18f5049004fa67c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "RSV is spread primarily by large",
+          "sha256": "1e60dc3daf4e4c323413694101bb49362d6770e047d2ffb22bbce4e71426add9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The only licensed antiviral with activity",
+          "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+        }
+      ]
+    },
+    "study/108s/row/290142a8fca62253b93b@7ae516edfb8315b5b3d31bba4fe2a8765da94f440e14400adf052185d15daebd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Like RSV hMPV plays an important",
+      "sha256": "e5574604dcb901c0171a14c57ce996a31711370f23b1bb54d3d26dc6386b805d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1534",
+          "firstSix": "1534 somewhat less virulent than RSV",
+          "sha256": "1ac4e621dd3fbc850e728fc4da360ca7c0df8a06e5a4e107339ca6f4f8f91ef2"
+        }
+      ]
+    },
+    "study/108s/row/31c7c86509d81645ca2a@f7ae6c8ea25ca43bf4a00b1f41171bd6cc55bdcb02c9d0edd76a593743b0d5d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1550",
+      "firstSix": "Poor oral intake or absorption is",
+      "sha256": "2b04c525023c8b99a712ec180130975ba9651dbc0c44a952feb48840586eb90c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1550",
+          "firstSix": "For patients who cannot tolerate or",
+          "sha256": "65875b33874f267b597b35d25e47354e700a47e00e162ef5651873d71d5d464a"
+        }
+      ]
+    },
+    "study/108s/sentence/f3cdc1748b801d4d3202@f3cdc1748b801d4d320220ae401eff588d6c17cb409c5010b65ebc546e66166b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Often older adults present with worsening",
+      "sha256": "01651ea49ac125d90df564e58df26c821f549f4695fdf68ba3691f7c7633c9b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1547",
+          "firstSix": "In the elderly the respiratory presentation",
+          "sha256": "d53dcde441f88b629072710471b144514b50792d32eb0bd537c9c90d1ce0aebb"
+        }
+      ]
+    },
+    "study/108s/sentence/7cb21d1c1097405f2938@7cb21d1c1097405f2938eb94ba148375eb9a8361dca827ccde26b1d04cd9bd1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "The main mechanism of transmission is",
+      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Evidence for transmission via droplet contact",
+          "sha256": "77babd3561d39959212172dda00f24fc28c8e3c42b3ca560358c9c105f68a247"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though SARS-CoV and influenza transmission occur",
+          "sha256": "0fd14c30725c8fe9a8d2200f9457345ca9702ae44a1252815ba79b082feab4bb"
+        }
+      ]
+    },
+    "study/108s/row/236688e654686401c982@fb4f2ee6a731334dc1f914f3fa3f1b63a5be9d15764462afbc70b71e1c1865ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "Patients receiving low-flow supplemental oxygen are",
+      "sha256": "5739d623cbda4ffaa00f505ab1c31f73afbfd32885f9e2abeef22739744307ba",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "IV 200 mg on day 1",
+          "sha256": "c77604aa51a4a784e370f01a0b3b76987704782cdaa5d0311ee89197715e9cc8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1542",
+          "firstSix": "If the oxygen requirement escalates during",
+          "sha256": "567976fe2570307fb63742f66649f0b104841a4f285e998615cd890270ae13d3"
+        }
+      ]
+    },
+    "study/108s/row/6ca4d4955996d817f248@adc581a7ddf5cb8a81f7cd346040b386c207a7a6f6fc128434133fb563227009": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "Primary viral pneumonia is characterized by",
+      "sha256": "e4ceb26b0860d9b21d09c85968bb3446f055b6cc17175cbe16698361a2e50ec7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1547",
+          "firstSix": "Pneumonia in influenza can be primary",
+          "sha256": "3b12eb44f2541c3cc583c84ef762ee4efe88565fe3c4de0567072fd6d042508e"
+        },
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Recommendations",
+          "firstSix": "Clinicians should investigate and empirically treat",
+          "sha256": "052d9f69c0acfa955465278fd48363a65c32cef15a5ba53ffdc42943cf8b882c"
+        }
+      ]
+    },
+    "study/108s/row/f8b3949120660caf17b5@e137c37fda77ea7dd04860602bf58c417cc83a0fbe5035fe1dd40718ac62c375": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "In secondary bacterial pneumonia or mixed",
+      "sha256": "cc1067367e8e745294dc686abf965dde4b400b8c5fa2e368044b10cc3c004e6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1689",
+          "firstSix": "If influenza is circulating in the",
+          "sha256": "7378fd2b538d967a0cb80687cf6aecd926816fc18ebf853429c28f4f33b34faf"
+        }
+      ]
+    },
+    "question/mcq-0b4aec119ffd7c77928d6358/option/0@b73a1c863f16a6ecf392db9a8316966a37055348a3ada4d82834e84b68bebae5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "commercially available but are very insensitive",
+      "sha256": "02b13c854276c724c50878f7bc94174024abefa07b960a21176b494e3f0ff89e"
+    },
+    "study/108s/sentence/84759e56133485530022@84759e5613348553002224b76b98da6a551281353740b6ec4661e45cb463fdb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1733",
+      "firstSix": "Influenza A viruses are characterized by",
+      "sha256": "7ff61bdc53898fb00ced7d58add8f86f33a3aa81f13c3d4ae1a7a5a8e633929c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1733",
+          "firstSix": "The other surface projection neuraminidase cleaves",
+          "sha256": "e8c8d4bf6aeb42030da12dc6edf9ee86bc76ef4f37767c933af2cc162f7fa7a0"
+        }
+      ]
+    },
+    "question/mcq-0b4aec119ffd7c77928d6358/option/0@4bd47098439619f7c08a0a611daa47ec7bb0c84ad518d2775d145650165bfa6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Nucleic acid amplification testing such as",
+      "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319"
+    },
+    "question/mcq-0b4aec119ffd7c77928d6358/option/3@47adc4e21f764fddbf8b02e57235add3653562b71d12317e1f9130a69869fa9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "When present localized pulmonary findings suggest",
+      "sha256": "7d0c335e8f4ea125eacb4c5c269e813cd6d58305dd93b126772242d068ce98b7"
+    },
+    "study/108s/sentence/d2a4f543748e41cec28d@d2a4f543748e41cec28d664de9205fd26445e62eff88b0f3340df9646ae336dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "An infected individual becomes contagious 1",
+      "sha256": "25013ccc32be000e1cbf43c42db4fdbe75202e5be44ac6f15fc09742797d934f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "In adults viral shedding at levels",
+          "sha256": "256e52914117882b129554bf432e4a5a1fcbe6262339601ff71a147368b2e2e1"
+        }
+      ]
+    },
+    "study/108s/sentence/910793eedb8697ed11f9@910793eedb8697ed11f91df8a950e985b1c775ac6e3fd2b9257a013c95126ad6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Vaccine effectiveness for the prevention of",
+      "sha256": "11a3e200dfd8d877007f3324a31dd1b77b8169c63f1c6c0894d9678d97cc62f4",
+      "also": [
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "Provide antiviral prophylaxis to non-ill residents",
+          "sha256": "6e9cee9753476f0e9d39348be708160d541c513d9320ca13a52b5d0a311995d3"
+        }
+      ]
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/option/1@264e1836941a61ab4049f273b74cf6582534458fa0f19861edecfdb803526a19": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "study/108s/sentence/9abd79f1f2c3bf928abb@9abd79f1f2c3bf928abb01f439cb669994afa1d168ad3bf57ee5f1036a08bc4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "It is important to note that",
+      "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
+    },
+    "study/108s/sentence/9518bf0e36975211fbfe@9518bf0e36975211fbfe845791d569e268611fb1dc40b20bf832a1e50689655e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Nucleic acid amplification testing such as",
+      "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Administering neuraminidase inhibitors as chemoprophylaxis to",
+          "sha256": "eb2d9a99a7fc41cc1f61e0968318bbf261c7d3273d66efe1a6abc87edf98f047"
+        }
+      ]
+    },
+    "study/108s/sentence/fa0dc8efac1aecfde0fd@fa0dc8efac1aecfde0fd38bd9495c6628aa6eccb0a5512e3c94a73df513b1e30": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Recommendations",
+      "firstSix": "Clinicians should test for influenza and",
+      "sha256": "44a5ee79c7e3a0b16117b53d12e7ddb7b6dfd0651abee28fa52a19c61a7f06d6",
+      "also": [
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "Residents receiving antiviral medications who do",
+          "sha256": "89a45f408b966688904f280c57fd405eb9034461cea0c0547411e0c37a2a596f"
+        }
+      ]
+    },
+    "study/108s/row/ae7a4088eaeb0319937a@56f85bb4705afddef718bb7209d98c74dd07241881aed2af4c606b7a0d7e1546": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "It is important to note that",
+      "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
+    },
+    "study/108s/sentence/4e403863b2596d86c8c4@4e403863b2596d86c8c40262bd98f59f90e6d841816bf7ba877a3c3324802a9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Of note the highest mortality rates",
+      "sha256": "6fc9079dbd64a888eac781c99b797998bd01f4833cdf78e5c4c13c22fe35dd28"
+    },
+    "study/108s/sentence/1db9b3570521a9ece7cd@1db9b3570521a9ece7cda75d1468127b4663361d160e46712255e25fe949234c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "There have been four cluster-randomized controlled",
+      "sha256": "8a1c90e28206f6601476cfa858ac046f55c6f858c33a332a050ed42f0beb3ec0"
+    },
+    "study/108s/sentence/6da49bf4d29a42134e74@6da49bf4d29a42134e743bedf7bd53c25826fea101b16a8329bc62231bda1f9b": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "משרד הבריאות ממשיך לה מליץ על",
+      "sha256": "94bca47a18c4cdf86e821b08e74b70ed6eda5a00e0341704f215ffda55092ae6"
+    },
+    "study/108s/sentence/b885eccb998cf830030b@b885eccb998cf830030bd456fe1951af9e338633cc9611323e5de17d8e23be79": {
+      "source": "guidelines/Israel-official-moh-mr09-2026-winter-20261226.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "עטיית מסיכות יש לעטות מסיכות פה",
+      "sha256": "aab75da22aa6a6abd7625088f3d06b2b9283da7710e42b56981a44d67c09e71e",
+      "also": [
+        {
+          "source": "guidelines/Israel-official-moh-mr09-2026-winter-20261226.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "הגעת עובדי בריאות למקום עבודה בעת",
+          "sha256": "6578de76f5bb54e400efe194b15c8114c1601e97051e8caa4039900945133b90"
+        }
+      ]
+    },
+    "study/108s/sentence/dcd67096b37284d90fe7@dcd67096b37284d90fe7cbb6a2e721e7b28ed34066fa42138cb03f2bf0f35cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1740",
+      "firstSix": "1740 CHAPTER 108 INFLUENZA COVID-19 AND",
+      "sha256": "6aa8c9d9e219fd397f45964fd193578183c102002971d22805bd39d52b5929ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1740",
+          "firstSix": "Contract tracing and isolation of positive",
+          "sha256": "d5117f2e309e99d0bfa7d386d7560dc1bcbf95fe54bbcd5b7214301117f3a21c"
+        }
+      ]
+    },
+    "study/108s/sentence/26dc03178fd0b730f9d8@26dc03178fd0b730f9d8e4fdc31a34334d052112e2ca4bd9c8adb1ba27687fb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "Other respiratory viruses such as parainfluenza",
+      "sha256": "42bc7f45f3817a9f16af106e3c676126eb6b0186f4912cd183ff0baf42357b34"
+    },
+    "study/108s/sentence/11cf9861e4291a44c31d@11cf9861e4291a44c31d27df29a00aa8ef33851529297b7611057f2e265728fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In one pre-pandemic study social isolation",
+      "sha256": "0bb93defece6e434a275d774ba7c6f982ab06d4fbce4fec41b8169aab2031f0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "This is comparable to the risk",
+          "sha256": "68a8595cd7f876b233031b10041728b3f01a2d86b44812e5d4e2098fea0ddcb1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "The loss of social interaction may",
+          "sha256": "99c427c135a0dd33d604b08e2039edb1123f9ec30ccd4b8d80bc86073b2e9cef"
+        }
+      ]
+    },
+    "study/108s/sentence/f84537b4f01c4aeb30f6@f84537b4f01c4aeb30f6498505e633ce51578337e39d60b99db2f4e0f8be1287": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In this study frailty was a",
+      "sha256": "0cc6d2947b0f1b7e5a0fc45a149aac78ec2e13a6f1165d7192b3eb52ef012c8c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "association between frailty measured using the",
+          "sha256": "3b93e3527f4842cbf5e41b66df3defc9024b85a28b2a2ebfde27c8f4f9aca2b9"
+        }
+      ]
+    },
+    "study/108s/row/236688e654686401c982@b6c3919a729c0d8b3aec61264531dfae77579def2c8faa9d7edd79a6fc457847": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "Patients receiving low-flow supplemental oxygen are",
+      "sha256": "5739d623cbda4ffaa00f505ab1c31f73afbfd32885f9e2abeef22739744307ba",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "IV 200 mg on day 1",
+          "sha256": "c77604aa51a4a784e370f01a0b3b76987704782cdaa5d0311ee89197715e9cc8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "Duration of treatment extended up to",
+          "sha256": "e063dbd4770589bb4cfdea7eef2177bfb4d239a8164928d03ae62e81f278ae6e"
+        }
+      ]
+    },
+    "study/108s/sentence/d47265427e7692bb65ef@d47265427e7692bb65efbf9bef094b15a2f39762b2ba0b888433ced0f91d60c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Forty-six 8 of the 608 participants",
+      "sha256": "145a65085897f0ef6f2f6d0b15c61586a524bd4f43010498232b0f5f44346b06",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Morbidity was greater in the high-risk",
+          "sha256": "bc00db693f1852a77a3a11fa13cf62de56703592269912458d4a6082113461b2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Epidemiology of Respiratory Syncytial Virus in",
+          "sha256": "4fa7528e23450f8d199d619edbcc01aeac77940c97dae372bb487d345c13e5fa"
+        }
+      ]
+    },
+    "study/108s/sentence/1a5f6c6bd671f5ca7466@1a5f6c6bd671f5ca7466dc9b3bf9efc3bf1949cc5193bfb05289915671c70c66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "In older adults however the presentation",
+      "sha256": "9fad696abb57ac5a6ab4837002936f66f446ab61ded9b17f147513db2df2a296"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/1@891eacd5d7620ebcbca58438e1058464f8bba9557893fa8ff4483d7e4cf970e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "The impact of RSV infection was",
+      "sha256": "358aac739ef75e78fcbe7e5da94367d28e59dc28a086c918d41fdcee6d8fff08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The study was also useful because",
+          "sha256": "23bd709d0f185e458996a5f640afa68991832ac576d907bf9c6d7a2e7a687825"
+        }
+      ]
+    },
+    "study/108s/sentence/720a70f4a06a41fa2738@720a70f4a06a41fa27384ba827218e61da2bdac923f51016730754779dc208e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "In the Tecumseh studies selectively immunizing",
+      "sha256": "b6c8b281612038a821a9d84d3e9a4db3500be49d6fbff7267334b3530307f013",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "However randomized clinical trial evidence of",
+          "sha256": "880ee88cb50ef7c25687b90f2c3b6b7e9291246c50245a207ea4e5fd8bb0e171"
+        }
+      ]
+    },
+    "study/108s/row/2741359f70532700c63e@afcbc3f6d72b8c2c0bf209cad3ea45f43f9a31d1983d73b3385bf3c63c9529e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Infection Control Aspects The incubation period",
+      "sha256": "be2ced2c171ce1a3e9a64aca8202ca521dd554334e4ef97dbb18dc7dcdd93d6b"
+    },
+    "study/108s/row/b3c1b5c8c080e37af278@868c0c5d88ea0ba19f335f89c576ac3f2cdf5d776af748f228c0759a9d280b8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Based on our current understanding the",
+      "sha256": "731a178ae8d56a9b1fd41bd1c7c11d4428993d40c1b7cf32292200423fb7db95"
+    },
+    "study/108s/row/3d8b5c422ba1ed11f35c@3d8b5c422ba1ed11f35c06bc30c08189697591cf8a3b70175c16c1130f95e789": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "משרד הבריאות ממשיך לה מליץ על",
+      "sha256": "94bca47a18c4cdf86e821b08e74b70ed6eda5a00e0341704f215ffda55092ae6",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "ה שמנת יתר חולנית BMI 35",
+          "sha256": "89eb9706def39b88e2f794b1b5b63838e2aaf98e29070b483a0f024472302402"
+        },
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "1.1.2.3 מטפלים ומתנדבים המבצעים ביקורי בית",
+          "sha256": "c0e71d8a13682224727222af7933b6330c0bf1ccd4eebe75ab768d18ffbcee9a"
+        }
+      ]
+    },
+    "study/108s/row/ab11f80712bad8eff8f7@ab11f80712bad8eff8f7ece0147e9fab29d4cd6c2ea822bdfd8db22a0ba3b592": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Clinical Presentation Young healthy individuals with",
+      "sha256": "7983bcc1e1d766fb1af21b6f4fb048ffa9ed4f4464f9f4c8826f440b1c58ccc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "General Epidemiology of Influenza Epidemics of",
+          "sha256": "18333f16a3dca4c28a6a9ee3f21a14721fc055e356c2f9fc23fd92b539c9ba76"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Infection Control Aspects The incubation period",
+          "sha256": "be2ced2c171ce1a3e9a64aca8202ca521dd554334e4ef97dbb18dc7dcdd93d6b"
+        }
+      ]
+    },
+    "study/108s/sentence/08e8b0453c4bbeecc6cd@08e8b0453c4bbeecc6cd0f578649258aa28b2f9701ed5f7af185d9578a74afb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Nucleic acid amplification testing such as",
+      "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319"
+    },
+    "study/108s/sentence/b55d02f1517db128e736@b55d02f1517db128e7366f196944febca9650fe5181dd97b39c059d4130b2eae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1733",
+      "firstSix": "Each year new mutations occur resulting",
+      "sha256": "4cf7e6e886df06485a716618b04df3763830f2e2d0f22ccbce374dcf0af43c4e"
+    },
+    "study/108s/sentence/d2f564a2bb1a0f1b1efa@d2f564a2bb1a0f1b1efa15f5a4d0f226c3237b8c1b01e78c560ce1d23aa6755f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Antiviral therapy with neuraminidase inhibitors is",
+      "sha256": "f46e41cec3f65cd153a9e58a954f2856d0f9e4c1478a8527d9afd33125c8159b",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Seasonal Influenza Background Information",
+          "firstSix": "Antiviral treatment when indicated should not",
+          "sha256": "66c9ab30761d0e02eba661dbceb09a3bc05cff5ca35443e6c3b631899f3ee586"
+        }
+      ]
+    },
+    "study/108s/sentence/5af4d95aaf6c871665e5@5af4d95aaf6c871665e5b5f8f32716918c14c97065497d72db9fafdc07bcbab1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "SARS-COV-2 AND OTHER CORONAVIRUSES Coronaviruses are",
+      "sha256": "a9d3bfca85d60ea399784eb4cf4b6149a620eb7de6e9c2474ffddb7e17f9249e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "In the past two decades however",
+          "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though prolonged viral shedding in fecal",
+          "sha256": "e2d18f88e34ff77ac0cc267a1947f781d8dbab137a705cdffd6f67d723568525"
+        }
+      ]
+    },
+    "study/108s/row/3394030ec2d35fcd2047@8a48fd823c40d00b883f1c12081564edef5ccee0c78d1e8ec447fc1961cfa86a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "hPIV3 species name Respirovirus pneumoniae most",
+      "sha256": "00f3510157ebc85311a2fdb72686c0a3156f2b1209f80f12ccda104632fb194d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1489",
+          "firstSix": "Ribavirin has not been shown to",
+          "sha256": "4ff6235377ddc4274bc50b53a865142c91be7c02514c7406e822892e6fcd97a0"
+        }
+      ]
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/trap@b778448ff28681d445905fa24b222cddb70ef8e239aea481bbcfcc4d5481cb59": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "For newly vaccinated healthcare personnel antiviral",
+      "sha256": "9c996ab2cea9d9f414b219793340fcb15e253aa0cb4b11e3fe269727702f4830"
+    },
+    "study/108s/sentence/4690945f7420b21dfb46@4690945f7420b21dfb46e6389b2cc8fa53f2e704b70fd9781d81cf4702cc0864": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Forty-six 8 of the 608 participants",
+      "sha256": "145a65085897f0ef6f2f6d0b15c61586a524bd4f43010498232b0f5f44346b06",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Morbidity was greater in the high-risk",
+          "sha256": "bc00db693f1852a77a3a11fa13cf62de56703592269912458d4a6082113461b2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Epidemiology of Respiratory Syncytial Virus in",
+          "sha256": "4fa7528e23450f8d199d619edbcc01aeac77940c97dae372bb487d345c13e5fa"
+        }
+      ]
+    },
+    "study/108s/row/48f0430620c7c4366159@0f59fef027e6e8df9a04582bdb63f690ccdf449de7a55bacf0660f481751e4fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 1535",
+      "firstSix": "Conjunctivitis is associated with infection by",
+      "sha256": "665241f0fff75381b88d38b00a723f2c4af7eda3bd1404eb6088f1108415e386",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "In contrast gastroenteritis has been associated",
+          "sha256": "07fa4647233a73720fad541bc3e47b347574288b46389a7e085143b5363bd5ba"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1537",
+          "firstSix": "Intravenous cidofovir has been effective in",
+          "sha256": "fe659dce96cd602f8d3225261870ca8aa41cc82410f0bed6fa0ef2c1dacc4401"
+        }
+      ]
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/trap@ea267d1cc4e450ca9aa3ac0fce92dc0b6588c419e2f8a213611f9fc0c9175863": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "For newly vaccinated healthcare personnel antiviral",
+      "sha256": "9c996ab2cea9d9f414b219793340fcb15e253aa0cb4b11e3fe269727702f4830"
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/trap@6403d078a9409da3128f0120ff02bd15f69d403378a4494ec2665198f83b9125": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "The main mechanism of transmission is",
+      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c"
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/trap@ff944d1068ac2a024d7938cf7ba6a9b9433aef06203c9188c50596ce92701832": {
+      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
+      "locator": "section: Conditions that increase risk of severe RSV illness",
+      "firstSix": "The following conditions increase the risk",
+      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/trap@fd816bc99283df2a82c7335780cb86fc617efc1eb26bd5e716f35a936c3a9d91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "study/108s/sentence/a2e14ca6b34b6dff764b@a2e14ca6b34b6dff764b7ecb01f9ce8812420fd71340b1d191e5e72028d46b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "Because RSV infection does not produce",
+      "sha256": "12c3da7a6720d6eea21b73885bd7a5dcdc7069d002d0ae488f2e46361fe867c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "An important feature of RSV is",
+          "sha256": "3aa4704e7354800442b2161be2282348266c99cc931ee7e99299ca72497f0f21"
+        }
+      ]
+    },
+    "study/108s/sentence/d591d48285bb83f0231c@d591d48285bb83f0231ca12f600240d974c16a1858bd2fa8f092e38848ab4595": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Several medications have shown benefit in",
+      "sha256": "4ab4a3e6d997e659d4c22a4226eb3ab6118e82024e7cc4e2217d3fac2f39a52f"
+    },
+    "study/108s/row/f95046618e7fc45734f7@c28e82ff2496884ac1dd4a57b8d4662558fb9ccba28b2f82e62e469e1a963cba": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Rhinoviruses are responsible for at least",
+      "sha256": "101c4761efbfaebc79badd4a6eee2d52458d2673f289f9a12b95418d18a89ade",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "However recent studies have discerned strong",
+          "sha256": "3c78fc3ce787b114306ac4177e84cfd9199bf87e26852f6b03fa32733c6a4c2a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "RT-PCR diagnostic tests are difficult to",
+          "sha256": "37a11f8027309e81fdab85c42856e5b29bb959bc07eb60ea8377e54280ed7848"
+        }
+      ]
+    },
+    "study/108s/sentence/98518f18e73d9db82ab3@98518f18e73d9db82ab3ea7e494204a306eda0d4bc8a196953ab6fe5941eda80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "The main mechanism of transmission is",
+      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Evidence for transmission via droplet contact",
+          "sha256": "77babd3561d39959212172dda00f24fc28c8e3c42b3ca560358c9c105f68a247"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though SARS-CoV and influenza transmission occur",
+          "sha256": "0fd14c30725c8fe9a8d2200f9457345ca9702ae44a1252815ba79b082feab4bb"
+        }
+      ]
+    },
+    "study/108s/sentence/d7f7027d22d74ae772a9@d7f7027d22d74ae772a9627a4e6bd96854bebd3b06203f1e7fd8ed776eefe2c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Outbreaks of influenza are well characterized",
+      "sha256": "65aa94f9861622b60e1fc537d79e0f1bb48002bb7558e762fb2cde82aa53d0e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Such outbreaks are usually first detected",
+          "sha256": "2c07a887f385f996f8ec671b80c1dea46cf90c3894fb1b5ff94bd8fceb1b008f"
+        }
+      ]
+    },
+    "study/108s/sentence/3f26d0516ba389502fbf@3f26d0516ba389502fbfde40c634355e8c8f0761b1ed7c11ba9cbea1025f662b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "SARS-COV-2 AND OTHER CORONAVIRUSES Coronaviruses are",
+      "sha256": "a9d3bfca85d60ea399784eb4cf4b6149a620eb7de6e9c2474ffddb7e17f9249e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "In the past two decades however",
+          "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though prolonged viral shedding in fecal",
+          "sha256": "e2d18f88e34ff77ac0cc267a1947f781d8dbab137a705cdffd6f67d723568525"
+        }
+      ]
+    },
+    "question/mcq-0b4aec119ffd7c77928d6358/option/3@256e3f3df2959ed2222eefcbc243ca9f0a8b2dd443e2f691221b5644134565a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "If influenza is circulating in the",
+      "sha256": "7378fd2b538d967a0cb80687cf6aecd926816fc18ebf853429c28f4f33b34faf"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/1@8da886c2c2aa815aa0238c352b3d894f7bb5df66b2d4fed402982b0e527b4b62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Since then RSV has been shown",
+      "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
+    },
+    "study/108s/row/290142a8fca62253b93b@07621565b443c6805210d83e0a8954defac83065d76387a156036b00430cb7d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Like RSV hMPV plays an important",
+      "sha256": "e5574604dcb901c0171a14c57ce996a31711370f23b1bb54d3d26dc6386b805d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1534",
+          "firstSix": "1534 somewhat less virulent than RSV",
+          "sha256": "1ac4e621dd3fbc850e728fc4da360ca7c0df8a06e5a4e107339ca6f4f8f91ef2"
+        }
+      ]
+    },
+    "study/108s/sentence/dd2fa184427ae9305adc@dd2fa184427ae9305adcbc7e1b9496a8fb607e363f0ac984a229aa003ce0f2b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1733",
+      "firstSix": "Influenza A viruses are characterized by",
+      "sha256": "7ff61bdc53898fb00ced7d58add8f86f33a3aa81f13c3d4ae1a7a5a8e633929c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1733",
+          "firstSix": "The other surface projection neuraminidase cleaves",
+          "sha256": "e8c8d4bf6aeb42030da12dc6edf9ee86bc76ef4f37767c933af2cc162f7fa7a0"
+        }
+      ]
+    },
+    "study/108s/sentence/cef3afe27c08b0a64cf0@cef3afe27c08b0a64cf08f799b0885d41c784b05de8fa8c3640572755bd8221a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Therapy Care is mainly supportive in",
+      "sha256": "0d512ceb3c067432e7b0a73e4bb60aa3950e65d4a20dab44b80a0afa7d2cfdec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The only licensed antiviral with activity",
+          "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Practical considerations surrounding ribavirin include that",
+          "sha256": "caccaa18f96dda431294ff5339b7b6a981047aacf67958b997ff6d9636d4e9e3"
+        }
+      ]
+    },
+    "study/108s/sentence/150049caca4917cc47ef@150049caca4917cc47ef9df10497a8c6310b5998c4d3f09c91dba78adc25219f": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Corticosteroid Therapy",
+      "firstSix": "While current evidence is limited corticosteroid",
+      "sha256": "903ef7f9657979795faa51a42664f0cfde89c2465992d47083ebd96cf04d5e46"
+    },
+    "study/108s/sentence/f59b2672d20a475370b5@f59b2672d20a475370b5caeeb21d15020c444303a942fffc52eab23ffc2fcfac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Such outbreaks are best managed using",
+      "sha256": "b9163decdec9a49500c585135efba9c8877a979d4531e5162d5bdb3fc853b892"
+    },
+    "study/108s/row/cadfda40a5dbe4f7c409@b908ad87ab3feffc03b4401525559423c004e93f8b7e472bd028059f878a22dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "Zanamivir may worsen or provoke respiratory",
+      "sha256": "efb2998317cb52b86b031b3b50a1c02e83d4aa7919356644b7125f847c559c0d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "Inhalation of zanamivir may cause bron",
+          "sha256": "4560da69cdf3810850c4cba5235d35a4336e8dec08ed2d7265d0c4a420004b8b"
+        }
+      ]
+    },
+    "study/108s/sentence/e67b0c34f5783f4c5fa8@e67b0c34f5783f4c5fa8f630b43ae3cc145de2b432d1d2adfa59ff355bac3695": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Forty-six 8 of the 608 participants",
+      "sha256": "145a65085897f0ef6f2f6d0b15c61586a524bd4f43010498232b0f5f44346b06",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Morbidity was greater in the high-risk",
+          "sha256": "bc00db693f1852a77a3a11fa13cf62de56703592269912458d4a6082113461b2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Epidemiology of Respiratory Syncytial Virus in",
+          "sha256": "4fa7528e23450f8d199d619edbcc01aeac77940c97dae372bb487d345c13e5fa"
+        }
+      ]
+    },
+    "study/108s/sentence/0f02c2b4df60d836ecd6@0f02c2b4df60d836ecd69b38299d96c811dc6292bdc2eb0ef5131962f0f768d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "In older adults however the presentation",
+      "sha256": "9fad696abb57ac5a6ab4837002936f66f446ab61ded9b17f147513db2df2a296"
+    },
+    "study/108s/sentence/e6083efeb300a8da7b9b@e6083efeb300a8da7b9bb1b75e1272d9c92e18ffab0137ebf56bf25debbf5e6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Important Host Considerations in Older Adults",
+      "sha256": "4e395317241f0db21c2705efd82867d8a446f031837d08db29cc073f3e6d5f6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Rates of hospitalization for influenza in",
+          "sha256": "e8bb36320ad178340346cfaf06814d2befff31011f5c8ad31c7e7b0a6f3f8f4a"
+        }
+      ]
+    },
+    "study/108s/sentence/ecd424d2db0659497848@ecd424d2db06594978488484e3194388ef030444c2da67028bfef3d7d053db8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "In this study frailty was a",
+      "sha256": "0cc6d2947b0f1b7e5a0fc45a149aac78ec2e13a6f1165d7192b3eb52ef012c8c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1739",
+          "firstSix": "association between frailty measured using the",
+          "sha256": "3b93e3527f4842cbf5e41b66df3defc9024b85a28b2a2ebfde27c8f4f9aca2b9"
+        }
+      ]
+    },
+    "study/108s/sentence/d20253c2da97b0a6efa8@d20253c2da97b0a6efa8b2f7ac0704d3f9b9d7bdfdeb7fad81b4c9610c654023": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "The main mechanism of transmission is",
+      "sha256": "9af0ccfa3d4cac3b34eb705282306efc1fd4706895c3109c236171146fe64d0c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Evidence for transmission via droplet contact",
+          "sha256": "77babd3561d39959212172dda00f24fc28c8e3c42b3ca560358c9c105f68a247"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though SARS-CoV and influenza transmission occur",
+          "sha256": "0fd14c30725c8fe9a8d2200f9457345ca9702ae44a1252815ba79b082feab4bb"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/2@74c0bae8ee56a986fa6006bce64a55eeab462ee94b830dbc3f6be5ba99c8e1d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09"
+    },
+    "study/108s/sentence/a5668508e7f1b4a71c23@a5668508e7f1b4a71c23201cd001da217f9f62091de1014cb52c75081a65b608": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Since then RSV has been shown",
+      "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/0@61f5f2cfe54ccc9ed46f8a231c2fe78bded93499868254542306fab58c72c97c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "The nonspecific nature of the clinical",
+      "sha256": "9cca1a96c72dc26f0adc0a2e3bd26f534d1c996fe051df229ff8e512cbf0d9e0"
+    },
+    "study/108s/sentence/557d5ea8ea6572e48fe1@557d5ea8ea6572e48fe1ad3c778dff770d05cc96dfcc9c2dd53f31e9139e10b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1733",
+      "firstSix": "There are three types of influenza",
+      "sha256": "5dd605a59d1b1058963f59ef77a495a16dd0de1e62ec3a9ab83f4e29c1369005"
+    },
+    "study/108s/sentence/f2453cb0b5e24d68fc48@f2453cb0b5e24d68fc488e2f598e9af272bb08e6c33f2814baf3357c07f1fc10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Often older adults present with worsening",
+      "sha256": "01651ea49ac125d90df564e58df26c821f549f4695fdf68ba3691f7c7633c9b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1547",
+          "firstSix": "In the elderly the respiratory presentation",
+          "sha256": "d53dcde441f88b629072710471b144514b50792d32eb0bd537c9c90d1ce0aebb"
+        }
+      ]
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/3@f073573fa9b4a67e4b8073f87e4402de1bed1eba1e10516c5d75df4f9f49b863": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "TABLE 196-2 Antiviral Drugs for Respiratory",
+      "sha256": "6942e978037a78dc94d5bd96ceaed5700809f0d7e36e96edf749cd309f147ad1"
+    },
+    "study/108s/sentence/2458ea1ce8c6c84231a8@2458ea1ce8c6c84231a813090cfb35ae3db5d6b4926223bb4a59024dac961e4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Isolation practices for RSV include gowning",
+      "sha256": "cfe9a57dd6d08bbc76767f373dcda4798196dd9da27e1d5d18f5049004fa67c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "RSV is spread primarily by large",
+          "sha256": "1e60dc3daf4e4c323413694101bb49362d6770e047d2ffb22bbce4e71426add9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The only licensed antiviral with activity",
+          "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+        }
+      ]
+    },
+    "study/108s/sentence/12cc0a214415044d4f20@12cc0a214415044d4f20518dcc96586a1edb7af693978a7526088392b643192f": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "Provide antiviral prophylaxis to non-ill residents",
+      "sha256": "6e9cee9753476f0e9d39348be708160d541c513d9320ca13a52b5d0a311995d3",
+      "also": [
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "For control of outbreaks CDC recommends",
+          "sha256": "31614725431c74a93906ec3290b8d28fe6227ce965895d6086e33183a4812f9b"
+        },
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "Consideration may be given to extending",
+          "sha256": "6c2b1f101764c67bc4e2f8f1702d1294d679d3c797865faaef4f0aa83db1a411"
+        }
+      ]
+    },
+    "study/108s/row/3394030ec2d35fcd2047@c15cff3aca929dc00126047d0d48737d9c5a243fc2333ffebbe81c682930cea0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "hPIV3 species name Respirovirus pneumoniae most",
+      "sha256": "00f3510157ebc85311a2fdb72686c0a3156f2b1209f80f12ccda104632fb194d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1489",
+          "firstSix": "Ribavirin has not been shown to",
+          "sha256": "4ff6235377ddc4274bc50b53a865142c91be7c02514c7406e822892e6fcd97a0"
+        }
+      ]
+    },
+    "study/108s/row/ae7a4088eaeb0319937a@2e8199d76003313e16985e1d48b0bacdcd3fa74139f6095a5655904c9ff814a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/opening@108aa8e1ab0608fe39c0370710fa2d85264e8444f0302feae89c0f804eec08a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/2@0718a463b4ab1258239a399532491211059a0174dba2967058aa1b353d290767": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "General Epidemiology Like influenza RSV circulates",
+      "sha256": "0339b13ea36564c14e03435a5d98938e886f9c46eaeae340b671a84e11507858"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/3@247a3f3eb0fcb9d5ee001b967909a74587d43918a47d778ee7103b11e75a9425": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Therapy Care is mainly supportive in",
+      "sha256": "0d512ceb3c067432e7b0a73e4bb60aa3950e65d4a20dab44b80a0afa7d2cfdec"
+    },
+    "study/108s/sentence/050a24a7acfcecdd20e7@050a24a7acfcecdd20e7ef639145cf074a4e208352a6b9fcbd2f26de9b741f2c": {
+      "source": "guidelines/Israel-official-moh-mr09-2026-winter-20261226.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "חיסון מבוגרים נגדRSV בישראל מאושרים לשימוש",
+      "sha256": "04a56fa1d2cc2385c9b98621608a9167cb84b78b21119d1f2778a837dba10b78"
+    },
+    "study/108s/row/bad1947db1d6a7ad2697@d9c6d502d9a4a0c571fe60ee529a5d6634e68a2866d98cd3d303352088a349c6": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "study/108s/row/592d34815ecb58e6ac7b@592d34815ecb58e6ac7b850c3afcc0c32f8d4e81f229c1414b8401784f201be8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "General Epidemiology Like influenza RSV circulates",
+          "sha256": "0339b13ea36564c14e03435a5d98938e886f9c46eaeae340b671a84e11507858"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The incubation period of RSV is",
+          "sha256": "cfae39aefb5a2a9a8575f2f8f21876f0ff92aab78c2d90481e898344771e0814"
+        }
+      ]
+    },
+    "study/108s/row/2741359f70532700c63e@fd1d02915f991e0c565c66f22ee0d8638d30d72c126087a05a71778eaa6ca3a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "The incubation period of RSV is",
+      "sha256": "cfae39aefb5a2a9a8575f2f8f21876f0ff92aab78c2d90481e898344771e0814"
+    },
+    "study/108s/sentence/0180f84849e7306df0ec@0180f84849e7306df0ec1d208b57406d2068ae317de392308d6174157b23e592": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In contrast RT-PCR is relatively sensitive",
+      "sha256": "04ed1548a8b63bd636c686d61c754c780b54d00df814940ca04c18ecac83127d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "It is important to note that",
+          "sha256": "982d9d34bff140e4397f0e9b9f648c5522111208ff4c1cc5d9f13374be5c597b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "For diagnosis in real time only",
+          "sha256": "1d2164b207360e25b6aa8c974d4266e4c10f6e10a92eb4be0507dd376669bbfe"
+        }
+      ]
+    },
+    "study/108s/sentence/a2412060459e24d26401@a2412060459e24d264019287e0d09151df80f3df5d9d00bf1b0d4b61157f2aed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Therapy Care is mainly supportive in",
+      "sha256": "0d512ceb3c067432e7b0a73e4bb60aa3950e65d4a20dab44b80a0afa7d2cfdec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Isolation practices for RSV include gowning",
+          "sha256": "cfe9a57dd6d08bbc76767f373dcda4798196dd9da27e1d5d18f5049004fa67c5"
+        }
+      ]
+    },
+    "study/108s/row/f95046618e7fc45734f7@2b2862dacb43ef4d0444f7775c3f66f69f225c1668b6a1e5ebd74eae2e334eef": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Rhinoviruses are responsible for at least",
+      "sha256": "101c4761efbfaebc79badd4a6eee2d52458d2673f289f9a12b95418d18a89ade",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "However recent studies have discerned strong",
+          "sha256": "3c78fc3ce787b114306ac4177e84cfd9199bf87e26852f6b03fa32733c6a4c2a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "RT-PCR diagnostic tests are difficult to",
+          "sha256": "37a11f8027309e81fdab85c42856e5b29bb959bc07eb60ea8377e54280ed7848"
+        }
+      ]
+    },
+    "study/108s/row/3394030ec2d35fcd2047@1c978bc01078a6eddae197e8eff453045097cdb4dc646073b4dd709c130f63ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "hPIV3 species name Respirovirus pneumoniae most",
+      "sha256": "00f3510157ebc85311a2fdb72686c0a3156f2b1209f80f12ccda104632fb194d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1489",
+          "firstSix": "Ribavirin has not been shown to",
+          "sha256": "4ff6235377ddc4274bc50b53a865142c91be7c02514c7406e822892e6fcd97a0"
+        }
+      ]
+    },
+    "study/108s/sentence/510af3726cd9228e13c5@510af3726cd9228e13c5331c3cadc1dd5ecec81931af4853bb8d6cd23c400689": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Therapy Care is mainly supportive in",
+      "sha256": "0d512ceb3c067432e7b0a73e4bb60aa3950e65d4a20dab44b80a0afa7d2cfdec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The only licensed antiviral with activity",
+          "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Practical considerations surrounding ribavirin include that",
+          "sha256": "caccaa18f96dda431294ff5339b7b6a981047aacf67958b997ff6d9636d4e9e3"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/opening@15c3d187bb53f97c5dd1c104c96a0bc4a6f1acf537c43c0d582bfee2272c2794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09"
+    },
+    "study/108s/sentence/e76ba7cd08a18045b7f2@e76ba7cd08a18045b7f2c016f2afc884dddcb888edec572965f0705132fa8e0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "While SARS-CoV and MERS largely reproduce",
+          "sha256": "0ac3100a93c14798b5c51618dd0d5009318e166cce2586f26887aec9229f9ea4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though SARS-CoV and influenza transmission occur",
+          "sha256": "0fd14c30725c8fe9a8d2200f9457345ca9702ae44a1252815ba79b082feab4bb"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/1@6b34490a8e8034ca633ef93e47f5d268631f819ae7a64ede35ae001b741b771a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In the past two decades however",
+      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/opening@bb17bc3e23843134636ef46f581249c53de204b9b102c3a1c7e6d39695269b0e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1488",
+          "firstSix": "For other high-risk persons prophylaxis is",
+          "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42"
+        }
+      ]
+    },
+    "study/108s/sentence/85717e0f881883a6d4a9@85717e0f881883a6d4a9221f43074f91f1d8f4559dbb32530bba1a5f90283f9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "It is important to note that",
+          "sha256": "0298497775fe76b4225b2586fc818cb0071582738099b4c9e4f796b2c7969bb1"
+        }
+      ]
+    },
+    "study/108s/row/1073bc6f064ba5b6548a@1073bc6f064ba5b6548a638af923e8f9725f5ade8103e9501d593d3ccfa764da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1733",
+      "firstSix": "An important feature of influenza is",
+      "sha256": "caf921486d1061cac15594c83624caec22dba4ff590ca49f88a57f50a3b262c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1733",
+          "firstSix": "This is known as antigenic shift",
+          "sha256": "08b5500fb18034f3b319a3ba021b05830583a0c0d5ee2b2707fd21025bf853ed"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "1734 CHAPTER 108 INFLUENZA COVID-19 AND",
+          "sha256": "42453b20701b748fa91e79945a4a8a50b5546633fe02159c1a6f845f2c6f04be"
+        }
+      ]
+    },
+    "study/108s/row/946f3284c459488bb302@946f3284c459488bb30237472296e13ab3e56bf551c715b6a149fd7b2232dc19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "MRSA infection should be suspected with",
+      "sha256": "5762555deab6dc57f65b37c2f5f81ef2170e16d15016b5e528634e182472aa82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1688",
+          "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+          "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
+        }
+      ]
+    },
+    "study/108s/sentence/563fe29166bc338cb30a@563fe29166bc338cb30a7f5d61b8ba96555066ee42b3dfe68889b9404e13a6ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "commercially available but are very insensitive",
+      "sha256": "02b13c854276c724c50878f7bc94174024abefa07b960a21176b494e3f0ff89e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1733",
+          "firstSix": "Detection of influenza virus by direct",
+          "sha256": "7e7af6906ea31bed4e4bda577169fa588e8ab81482366933572c505a0cb24538"
+        }
+      ]
+    },
+    "study/108s/sentence/02ca158ab54b88777b45@02ca158ab54b88777b4586a764c25364a3a28aa63f66abb6618c4f4db0265176": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Vaccine effectiveness for the prevention of",
+      "sha256": "11a3e200dfd8d877007f3324a31dd1b77b8169c63f1c6c0894d9678d97cc62f4",
+      "also": [
+        {
+          "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+          "locator": "section: For Influenza",
+          "firstSix": "Provide antiviral prophylaxis to non-ill residents",
+          "sha256": "6e9cee9753476f0e9d39348be708160d541c513d9320ca13a52b5d0a311995d3"
+        }
+      ]
+    },
+    "study/108s/sentence/a41b46a2682818fa8a5d@a41b46a2682818fa8a5dacde755cbe34da8cdb2a5397d34a7fdd29fc96a3fb84": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "For other high-risk persons prophylaxis is",
+      "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Recommendations",
+          "firstSix": "Clinicians should administer postexposure antiviral chemoprophylaxis",
+          "sha256": "178c339cb9f078b44a9be8f75d972bcd9b5b7341b91dfecd1dd6a9bae7ba0d3e"
+        }
+      ]
+    },
+    "study/108s/row/ae7a4088eaeb0319937a@04df9e9fd571e893697402094cd61909e4a561389a00500819adb48fa6f3c891": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "For other high-risk persons prophylaxis is",
+      "sha256": "deedd291524381eacfd92e383df7a8ffe4ab30a8416b15a4cd545aeb3d231f42",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Recommendations",
+          "firstSix": "Clinicians should administer postexposure antiviral chemoprophylaxis",
+          "sha256": "178c339cb9f078b44a9be8f75d972bcd9b5b7341b91dfecd1dd6a9bae7ba0d3e"
+        }
+      ]
+    },
+    "study/108s/sentence/f9df481697339afcabf2@f9df481697339afcabf239c81afe17120818e000db17565d2adc8ff2a382a6ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Nucleic acid amplification testing such as",
+      "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Administering neuraminidase inhibitors as chemoprophylaxis to",
+          "sha256": "eb2d9a99a7fc41cc1f61e0968318bbf261c7d3273d66efe1a6abc87edf98f047"
+        }
+      ]
+    },
+    "study/108s/row/b3c1b5c8c080e37af278@9a476624389443adfe02d67448bca2f9cade469bebe46a35a61904250f143b02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Based on our current understanding the",
+      "sha256": "731a178ae8d56a9b1fd41bd1c7c11d4428993d40c1b7cf32292200423fb7db95"
+    },
+    "study/108s/sentence/807b0c03ee21bb389e5d@807b0c03ee21bb389e5d28c26dd6a710382ded18a7e8a15bb0fec73126a7d080": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Therapy Care is mainly supportive in",
+      "sha256": "0d512ceb3c067432e7b0a73e4bb60aa3950e65d4a20dab44b80a0afa7d2cfdec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "The only licensed antiviral with activity",
+          "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "Practical considerations surrounding ribavirin include that",
+          "sha256": "caccaa18f96dda431294ff5339b7b6a981047aacf67958b997ff6d9636d4e9e3"
+        }
+      ]
+    },
+    "study/108s/sentence/e5821e31205835ecfb06@e5821e31205835ecfb0678ed673fe51033635d91ac67642ce86e8cc13dfdfadd": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Recommendations",
+      "firstSix": "Clinicians should test for influenza and",
+      "sha256": "44a5ee79c7e3a0b16117b53d12e7ddb7b6dfd0651abee28fa52a19c61a7f06d6",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Seasonal Influenza Background Information",
+          "firstSix": "Antiviral treatment when indicated should not",
+          "sha256": "66c9ab30761d0e02eba661dbceb09a3bc05cff5ca35443e6c3b631899f3ee586"
+        }
+      ]
+    },
+    "study/108s/sentence/17b688e71be5df5636c8@17b688e71be5df5636c88c370c94215496aa6bd8d3e308676ed792946524b2fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1540",
+      "firstSix": "E DIAGNOSIS OF COVID-19 Testing for",
+      "sha256": "37a48554f647ff1a98fd5bd86036f5eeb85bc97820fe3d0951a435d368327596"
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/opening@4fbd1b62eb5070475029f54d7942385897432290fe714cb881d4ad711f0c227c": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "study/108s/sentence/05565a704bca2a1eed04@05565a704bca2a1eed046a22822b5f466733be8ca954c88bc04e0aa48d77d867": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "For persons with influenza requiring hospitalization",
+      "sha256": "d5a6e2fc2f00fc40312762569302a97d19c9f932d65861b7a02da3469bb435f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "The neuraminidase inhibitors zanamivir and oseltamivir",
+          "sha256": "6519604b3e3a9f4a429a64e661bc341ddae93227630de4f2dc45ab72fd5effa5"
+        }
+      ]
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/option/0@ec1ec880ba048f1d29e5bb17badf78859b20307f618654b33dfbad3add9752d3": {
+      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
+      "locator": "section: Conditions that increase risk of severe RSV illness",
+      "firstSix": "The following conditions increase the risk",
+      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/option/2@ff63c06b985b43d6531d5c381fa5e7d0a7201bc9037e9affd981f724d01e786d": {
+      "source": "guidelines/CDC-2026-RSV-vaccine-guidance-adults-page.html",
+      "locator": "section: Conditions that increase risk of severe RSV illness",
+      "firstSix": "The following conditions increase the risk",
+      "sha256": "298902688e035976076d7328532698217c7d28ea1c11647edbc40979fff743f9"
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/option/2@827727843e6658b6a9927ff7569fd2e25dc3eb73948bae15ceb0e511f25ac178": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "question/mcq-92ed4d36f9d5fbed41f3d901/option/1@00a9fcf79c04cbd947f233b3e389c4f2cc69a6171fd3c571abb2f37c9863b274": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "study/108s/row/f95046618e7fc45734f7@2f41a25403f84073c9bdd0b29af3f01034ac67dd00530915ba7f65eba09740f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Rhinoviruses are responsible for at least",
+      "sha256": "101c4761efbfaebc79badd4a6eee2d52458d2673f289f9a12b95418d18a89ade",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "However recent studies have discerned strong",
+          "sha256": "3c78fc3ce787b114306ac4177e84cfd9199bf87e26852f6b03fa32733c6a4c2a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1535",
+          "firstSix": "RT-PCR diagnostic tests are difficult to",
+          "sha256": "37a11f8027309e81fdab85c42856e5b29bb959bc07eb60ea8377e54280ed7848"
+        }
+      ]
+    },
+    "study/108s/sentence/e3aad7c3f4557cd3b329@e3aad7c3f4557cd3b32943444c5ff775faec593f3f4fb189a346a809de660542": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Nucleic acid amplification testing such as",
+      "sha256": "e4bf400ae69baf80216abce8352a9bea56d62728dde80a1b529841ddc86f1319",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "Administering neuraminidase inhibitors as chemoprophylaxis to",
+          "sha256": "eb2d9a99a7fc41cc1f61e0968318bbf261c7d3273d66efe1a6abc87edf98f047"
+        }
+      ]
+    },
+    "study/108s/sentence/7397a936715080c0785b@7397a936715080c0785becebac96e7b4f6e12652751b74943e8d58f29020676c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "While SARS-CoV and MERS largely reproduce",
+          "sha256": "0ac3100a93c14798b5c51618dd0d5009318e166cce2586f26887aec9229f9ea4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though SARS-CoV and influenza transmission occur",
+          "sha256": "0fd14c30725c8fe9a8d2200f9457345ca9702ae44a1252815ba79b082feab4bb"
+        }
+      ]
+    },
+    "study/108s/sentence/28f1e2abe42407a1abda@28f1e2abe42407a1abda05a69f28b80bf7418e18f80ab8a47424f16927b73625": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "While SARS-CoV and MERS largely reproduce",
+          "sha256": "0ac3100a93c14798b5c51618dd0d5009318e166cce2586f26887aec9229f9ea4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though SARS-CoV and influenza transmission occur",
+          "sha256": "0fd14c30725c8fe9a8d2200f9457345ca9702ae44a1252815ba79b082feab4bb"
+        }
+      ]
+    },
+    "study/108s/sentence/5393bdcfff8096fb732e@5393bdcfff8096fb732ecba31bf8b8a0309761e3231ec3a4f06e77de7dfa497e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Infection with influenza virus predisposes to",
+      "sha256": "bd106a1dd8438ac31a24791a4cd2ba3e2aba3f8bb02f64fea8643ffc3a7edf5d"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/trap@a07d68e8a9dd24fc4916d0d430b215dfe77dd17a788e6bad9bdddcf30d87b95c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "The only licensed antiviral with activity",
+      "sha256": "50a870461a6d17796b46246d1af7596a7e18fd1133ba9a4e1a7e5ed608729e4e"
+    },
+    "study/108s/sentence/7331e9d0178d602e03d8@7331e9d0178d602e03d8d3e73e4b060b7fe67868b1318baea3ed74c8e08917a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "commercially available but are very insensitive",
+      "sha256": "02b13c854276c724c50878f7bc94174024abefa07b960a21176b494e3f0ff89e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1733",
+          "firstSix": "Detection of influenza virus by direct",
+          "sha256": "7e7af6906ea31bed4e4bda577169fa588e8ab81482366933572c505a0cb24538"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/2@46da1fe7b941e6ad760906287d339857663e7a284171ba86a10ffb015c650bf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Transmission of SARS-CoV-2 Similar to SARS-CoV",
+      "sha256": "a012a689a64b9fa30307ab005016cdf1cf4a7bea32a5a940631d5cce0700ac09"
+    },
+    "study/108s/sentence/50f6baf5dfc66760db38@50f6baf5dfc66760db38bbbdbba5126623231ba7530aa7ed29772dc9b63ee99d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "A high dose vaccine quadrivalent formulation",
+      "sha256": "9bf084e8d957f556eed5944021b6b3242693d6541b96b5caaaded0085f192b08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "The MF59 adjuvanted influenza vaccine abbreviated",
+          "sha256": "57a5376163f75f701c6a20843dc5c8c37a80611b0a0f3b364a959ed7b62b26ee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "The quadrivalent recombinant influenza vaccine RIV4",
+          "sha256": "498f30ba7da3b2b733e2a78a85f9e75ab7475d5e3043aced82e239e89490e124"
+        }
+      ]
+    },
+    "study/108s/sentence/dcfe50d26636489b1e55@dcfe50d26636489b1e55688b83c6a6fae385f0f6448524c3718517681487e3a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Additionally an outbreak of influenza in",
+      "sha256": "12ecb7c1e473a50fd245900bfcb6c93ac6bfe2533c21eba30dfa0419fe213287",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Even when there are peaks of",
+          "sha256": "b057233e830c2c9fd4d469da2265166af21a03e0302a1050f4ed977e44093b15"
+        }
+      ]
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/option/0@41a095aa51a4ac165ae55d952c98d09cf23db4f64a4876b5d5ea9ca8a7aa2d53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "study/108s/sentence/645bac2e965b5f8478ad@645bac2e965b5f8478adf6313a3912697e43485d6495edf31b903e3e46c7b1c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "SARS-COV-2 AND OTHER CORONAVIRUSES Coronaviruses are",
+      "sha256": "a9d3bfca85d60ea399784eb4cf4b6149a620eb7de6e9c2474ffddb7e17f9249e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1737",
+          "firstSix": "In the past two decades however",
+          "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1738",
+          "firstSix": "Though prolonged viral shedding in fecal",
+          "sha256": "e2d18f88e34ff77ac0cc267a1947f781d8dbab137a705cdffd6f67d723568525"
+        }
+      ]
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/option/3@f3bae16880a0fdd16e9ec25befb512f1dddf06661e6eda5e01ce0af298955f22": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Oseltamivir and zanamivir but not peramivir",
+      "sha256": "c79b0247f75a5eccbf10bd2e9f1e8fad9b21e5a38108698778fa25db88989737"
+    },
+    "question/mcq-64640bac662198d1ca08d8b2/option/3@87f258f36f1324c71e4ff97ac578a28c9c363926dee69b99de31644236aa9bfd": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "For newly vaccinated healthcare personnel antiviral",
+      "sha256": "9c996ab2cea9d9f414b219793340fcb15e253aa0cb4b11e3fe269727702f4830"
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/trap@57be53dda1108d722876c62bda74376429b2ed6d6e3f77dbb2dfed2874a5a72d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "In the past two decades however",
+      "sha256": "ac5071f039c17ccf73b6f67aca2350040a53451daa6f4baadc6560663b5c4f4a"
+    },
+    "study/108s/sentence/217426a7b9ed1f3f0a0f@217426a7b9ed1f3f0a0fcaea5f9763615c3ed63e1f2007951f34b4d1bcb20c56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "Amantadine and rimantadine are only active",
+      "sha256": "854ea3d07363574d54124c3d48043d75237bb26b4a9bb1c4e15b4525d1132c7f"
+    },
+    "study/108s/sentence/0262f441eb928ce28d8d@0262f441eb928ce28d8d00c13d600d65777ec1295e5d31959435d497816075ce": {
+      "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+      "locator": "section: Corticosteroid Therapy",
+      "firstSix": "While current evidence is limited corticosteroid",
+      "sha256": "903ef7f9657979795faa51a42664f0cfde89c2465992d47083ebd96cf04d5e46"
+    },
+    "study/108s/sentence/833a4a36a037266dd5c9@833a4a36a037266dd5c945fa654e5fb0f90ee1a53c56183f9963902f5f07ac76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "Such outbreaks are best managed using",
+      "sha256": "b9163decdec9a49500c585135efba9c8877a979d4531e5162d5bdb3fc853b892",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "The majority of spread of influenza",
+          "sha256": "cbd0a596aea9655e4479811bf01e88ce1ce8eebb73dc3ddeca7890a6c8d8de5e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1735",
+          "firstSix": "It should be noted that because",
+          "sha256": "d6a7b2cd056dfc098fbaf35a201b9ef208ced9c67a697f6d86d7b810ddc0f9cf"
+        }
+      ]
+    },
+    "study/108s/sentence/d9435085ae95d549ea23@d9435085ae95d549ea23a5d36441118332052938fac83519c35ebb69d6035570": {
+      "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Coronavirus Disease 2019 COVID-19 1.7 Hospitalized",
+      "sha256": "7d52ceb07bbbb97069dae2949a164a43bc17906f43775c6372da322a96228681"
+    },
+    "study/108s/row/bd48e8d0a9a3738e8ab0@85650a6d70349f229f6f5b9cde89acb19d73dcbbd8cf5f978b756ab13a2c3c7d": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+      "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+          "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
+        },
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "מומלצ ו ת שתי מנות חיסון",
+          "sha256": "ac883885cbc85ff60078e3319e8e7aaa89942f3d46ca1a063e2dd9d79e2ce539"
+        }
+      ]
+    },
+    "study/108s/sentence/e1b24532f8ecdf5eb508@e1b24532f8ecdf5eb50890afae04cf897e2840533c1a3477eedcf290af843822": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Variable case fatality rates have been",
+      "sha256": "b0d6496147d9acc3d8d0972a31e318cc26a8c026ffdbc8aeb029c1c0d409e59b"
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/3@2b7a752ba8710b638276fdf36994cd599d8d18914388c59f7105512814a13df6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1647",
+      "firstSix": "Mumps virus has been isolated from",
+      "sha256": "c14e09075e95dd497148fe6c8299afc4f3f2c57123f98711e6615be97b70fec7"
+    },
+    "study/108s/sentence/08f0da43444d90e95000@08f0da43444d90e95000dd28871687b34e59c7d84baa6424101ca9ec785456a7": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך החיסונים",
+      "sha256": "3b2941a007c0bb3a30d862cf7a8e6d0413a26ac1a5f2cd8b2668c1e6b58f3c1d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "יש לשמור על רווח זמן של4",
+          "sha256": "316428d40176daf846e78e55d2f49bac9fee67d1b3b3d783d68382ba8d42aa00"
+        }
+      ]
+    },
+    "study/108s/sentence/97d6bbf0b94db888e1f2@97d6bbf0b94db888e1f22af5205bd31ef24687a592d77eb7c36e9ec4c2967683": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1735",
+      "firstSix": "There have been four cluster-randomized controlled",
+      "sha256": "8a1c90e28206f6601476cfa858ac046f55c6f858c33a332a050ed42f0beb3ec0"
+    },
+    "study/108s/sentence/bcdebdfea1608eb8f284@bcdebdfea1608eb8f2842455269e91b2ccd5bc193f6de5af6eb65a346048d75b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "In the Tecumseh studies selectively immunizing",
+      "sha256": "b6c8b281612038a821a9d84d3e9a4db3500be49d6fbff7267334b3530307f013",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1736",
+          "firstSix": "However randomized clinical trial evidence of",
+          "sha256": "880ee88cb50ef7c25687b90f2c3b6b7e9291246c50245a207ea4e5fd8bb0e171"
+        }
+      ]
+    },
+    "question/mcq-f297a4ae2b83c4e68890a250/option/3@2a5bd6e41a5adc5715e1bb1a64e0918ee66cb476ae3441b1e9c9422260d56a68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Though prolonged viral shedding in fecal",
+      "sha256": "e2d18f88e34ff77ac0cc267a1947f781d8dbab137a705cdffd6f67d723568525"
+    },
+    "study/108s/sentence/43f68ba23551204711fc@43f68ba23551204711fc332c7b62c894cf5cf11590a7d283ab0c767ea25d40c4": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך החיסונים",
+      "sha256": "3b2941a007c0bb3a30d862cf7a8e6d0413a26ac1a5f2cd8b2668c1e6b58f3c1d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "יש לשמור על רווח זמן של4",
+          "sha256": "316428d40176daf846e78e55d2f49bac9fee67d1b3b3d783d68382ba8d42aa00"
+        }
+      ]
+    },
+    "study/108s/sentence/390c5c584a469b28e9db@390c5c584a469b28e9db77f4a949d0f2349232fc844b91957e8f9e5c52655acd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "In secondary bacterial pneumonia or mixed",
+      "sha256": "cc1067367e8e745294dc686abf965dde4b400b8c5fa2e368044b10cc3c004e6a"
+    },
+    "study/108s/sentence/74d43fb55876a960d822@74d43fb55876a960d822ea9f25e2f3093549445f54314c879b30d9c8de7f2ad4": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מצבים אלה תומכים בהחלטה לחסן 6.2.1",
+      "sha256": "571a15d7f15a8e42f6e5e4218a428e6e8f0fe61dfa414b130dd7cc559b879736"
+    },
+    "study/108s/sentence/9d862625e690c4f62d75@9d862625e690c4f62d75735b7f9d38e61c429038a1afcf0591c2329104f47257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Clinical Presentation Young healthy individuals with",
+      "sha256": "7983bcc1e1d766fb1af21b6f4fb048ffa9ed4f4464f9f4c8826f440b1c58ccc2"
+    },
+    "study/108s/sentence/3bf8659b4f8badf0ffbd@3bf8659b4f8badf0ffbd6886bae549f80657adab89883f5f9a380950e4218a12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "study/108s/row/6ca4d4955996d817f248@76ee8a664729ad1e23aa9bc5b84b6c6a99ddb8f4f757eb9222200de7b11e1e48": {
+      "source": "Harrison 22e",
+      "locator": "p. 1547",
+      "firstSix": "Primary viral pneumonia is characterized by",
+      "sha256": "e4ceb26b0860d9b21d09c85968bb3446f055b6cc17175cbe16698361a2e50ec7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1547",
+          "firstSix": "Pneumonia in influenza can be primary",
+          "sha256": "3b12eb44f2541c3cc583c84ef762ee4efe88565fe3c4de0567072fd6d042508e"
+        },
+        {
+          "source": "guidelines/IDSA-2018-seasonal-influenza-clinical-guideline.html",
+          "locator": "section: Recommendations",
+          "firstSix": "Clinicians should investigate and empirically treat",
+          "sha256": "052d9f69c0acfa955465278fd48363a65c32cef15a5ba53ffdc42943cf8b882c"
+        }
+      ]
+    },
+    "study/108s/sentence/7e8b2fabddddc11d2243@7e8b2fabddddc11d2243833738481d0992d8c69350fc315cf456c282ed5898a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "That is if a community is",
+      "sha256": "098ae3a99fb3f7e9f33768247d8826275e72ec57c0396af86cc63266426ce11a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "Even when there are peaks of",
+          "sha256": "b057233e830c2c9fd4d469da2265166af21a03e0302a1050f4ed977e44093b15"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1734",
+          "firstSix": "In the nursing home setting it",
+          "sha256": "e428a2c048beb87db43939d1446626c1003c86d032d8721cdaa5b707b61148af"
+        }
+      ]
+    },
+    "study/108s/sentence/2715dbbe899adea71a96@2715dbbe899adea71a9663c43126ba59d89bbda975f3d87120e13e5d48d2bb26": {
+      "source": "Harrison 22e",
+      "locator": "p. 1534",
+      "firstSix": "Like RSV hMPV plays an important",
+      "sha256": "e5574604dcb901c0171a14c57ce996a31711370f23b1bb54d3d26dc6386b805d"
+    },
+    "study/108s/sentence/0391cce990c379e2c303@0391cce990c379e2c3037296a1e9b4f93b54b625c7496b9daa8e577585dd5cee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1550",
+      "firstSix": "For hospitalized patients with suspected or",
+      "sha256": "0675764c126abf698394f85dde78171c738fc1043b29b71284cb02e8fa10d689"
+    },
+    "study/108s/sentence/b5b749a7a6093da474b4@b5b749a7a6093da474b47274b7571f4c695347206588c031cdfe8da2bcfed4ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1738",
+      "firstSix": "Severe illness occurs in a minority",
+      "sha256": "9c0de8baaac4066784de9bff20ae3c8be12f843fdd9ec514403465b7056fdfa0"
+    },
+    "study/108s/sentence/c622f93fde46ba4c6db2@c622f93fde46ba4c6db2c2600f47d6c32bf098c59167f2ebd4f02c566b680994": {
+      "source": "guidelines/CDC-2026-respiratory-toolkit-LTC.html",
+      "locator": "section: For Influenza",
+      "firstSix": "For newly vaccinated healthcare personnel antiviral",
+      "sha256": "9c996ab2cea9d9f414b219793340fcb15e253aa0cb4b11e3fe269727702f4830"
+    },
+    "study/108s/row/ae7a4088eaeb0319937a@cf13a20c442a365f0834f06e7a5b117e0dd399f1daedb09cbae5130076fd0c59": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Inhalation of zanamivir may cause bron",
+      "sha256": "4560da69cdf3810850c4cba5235d35a4336e8dec08ed2d7265d0c4a420004b8b"
+    },
+    "study/108s/row/31c7c86509d81645ca2a@01f729c90683d004ba64ed7d0302b53a4fe6fbd969aff8feea5dad5f72d90fec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1550",
+      "firstSix": "Poor oral intake or absorption is",
+      "sha256": "2b04c525023c8b99a712ec180130975ba9651dbc0c44a952feb48840586eb90c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1550",
+          "firstSix": "For patients who cannot tolerate or",
+          "sha256": "65875b33874f267b597b35d25e47354e700a47e00e162ef5651873d71d5d464a"
+        }
+      ]
+    },
+    "study/108s/sentence/85cd21a3f1a45d2aecae@85cd21a3f1a45d2aecae6097f74789b1342b4581028a709ad088308005d7441a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Several medications have shown benefit in",
+      "sha256": "4ab4a3e6d997e659d4c22a4226eb3ab6118e82024e7cc4e2217d3fac2f39a52f"
+    },
+    "study/108s/sentence/00b708f6a79494db001b@00b708f6a79494db001b15c0c049eb459c1da7c338e5d12c2a5091292915a50c": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מומלצ ו ת שתי מנות חיסון",
+      "sha256": "ac883885cbc85ff60078e3319e8e7aaa89942f3d46ca1a063e2dd9d79e2ce539"
+    },
+    "study/108s/sentence/2894b5af112ade371bb6@2894b5af112ade371bb67c30179c9c9a1eebaf1508709921dd2f836749674065": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+      "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69"
+    },
+    "study/108s/sentence/5b6f87ec570ff8eb8880@5b6f87ec570ff8eb888041064d6aeb0c685265b779546f73fb4e8193cb343a7e": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
+    },
+    "study/108s/row/b3c1b5c8c080e37af278@ca986b020e9de2285ef0f3acef40d8dfacb482d992606cc505cfca57cdadf99f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1734",
+      "firstSix": "Based on our current understanding the",
+      "sha256": "731a178ae8d56a9b1fd41bd1c7c11d4428993d40c1b7cf32292200423fb7db95"
+    },
+    "study/108s/row/bad1947db1d6a7ad2697@f0c7b118b9c1c20d8d4f4e627c2f49f77120cd65ff7b5a86a0954309133bae15": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "study/108s/row/adc4a09418834922daa1@adc4a09418834922daa1622817e5887861922c4403868c0234d54a5b9479bedf": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Moderate renal impairment eGFR 30 to",
+      "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+    },
+    "study/108s/row/cc5edd6c7bbd4b135937@cc5edd6c7bbd4b1359379ae665383013ae21789ea9e15e798db46f69ca61c2ba": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "306c74dcb4c2d41ed5fdc23280b08cd57151a92258023ca7222b991d62f86530",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "No dosage adjustment is recommended in",
+          "sha256": "726e790e6fd619ae26b3c9313b3a0d32dd1e89a3f641e7f81a039e7b1e29f049"
+        }
+      ]
+    },
+    "study/108s/row/56eb64845cfd9cc6a2e6@7bec4d60818d19a67e4d467319810d21be149be0e7e9c47e4071fcc612082a17": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Antiarrhythmics amiodarone dronedarone flecainide propafenone quinidine",
+      "sha256": "debb2d97fde468751988f880b7db84da6c01ef106ce29aaed291d315a104cbd1"
+    },
+    "study/108s/row/f8662af5b52ecce73338@f8662af5b52ecce73338b7e705c144eaf1ead6b9c4ee8fc7d1496740158f009b": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Dosing recommendations for co-administration of apixaban",
+      "sha256": "64f03d5bd98fbe089768da5db903c95270da3760dfcf77ab9dbd556691c8c2c2",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Anticoagulants warfarin warfarin Closely monitor international",
+          "sha256": "e4a545e7428aa633ced258e9505bf37026b3cab63a521c906f2461b821841faf"
+        },
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Cardiac glycosides digoxin digoxin Caution should",
+          "sha256": "690df665561cf0258e499a8fd9458e9ad863a053e607e9765394630d8802ddd1"
+        }
+      ]
+    },
+    "study/108s/row/ce7d3f21dc43e5977092@ce7d3f21dc43e59770921596c9d4df845ff80db32e8e73330c936fe44d3d50e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "For symptomatic adults who are at",
+      "sha256": "4f4cc031b82b7e9aad0b5bee3b81502df36749c9a9d49c7414690dadfab7aefd",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.1 Initiate PAXLOVID treatment as soon",
+          "sha256": "216d33d9b952418d6426f4c535664a7d1d4cfa5d11efeb4af924ff86a31f535f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1489",
+          "firstSix": "The dose should not be given",
+          "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
+        }
+      ]
+    },
+    "study/108s/row/340d01bc02696f1891eb@340d01bc02696f1891eb57692bc2e90a6b1e34d6a5a354f7f4d2511f4cca1371": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "HMG-CoA reductase inhibitors atorvastatin atorvastatin Consider",
+      "sha256": "f5291600c5ba9ee6c6f4edbb9fc9f53a036e558bdf52b14ec4f6f33fe3e12a0f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.2 Recommended Dosage The recommended dosage",
+          "sha256": "306c74dcb4c2d41ed5fdc23280b08cd57151a92258023ca7222b991d62f86530"
+        }
+      ]
+    },
+    "study/108s/row/894a7d2370ef33367d58@3f9b5c26c26d116a9ce09da09407e27b6339b1e66cce67788b119d2fff1c634c": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Moderate renal impairment eGFR 30 to",
+          "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+        }
+      ]
+    },
+    "study/108s/row/a4d89729bee558cc5701@9c650d470df7c8629d2d1551b6ee0ed277d3823b4da452f4239a333dd42424ed": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Cardiovascular agents aliskiren ticagrelor vorapaxar clopidogrel",
+      "sha256": "6e2825f1dd083e5c1cc8761597feff2e2e89a6fdb4e61af49ca6091a51b4cf91"
+    },
+    "study/108s/row/a4d89729bee558cc5701@9bf93a174a70d9a2c19537ee97b3884890368e9e76c7a039cb764c67499e23b8": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Cardiovascular agents aliskiren ticagrelor vorapaxar clopidogrel",
+      "sha256": "6e2825f1dd083e5c1cc8761597feff2e2e89a6fdb4e61af49ca6091a51b4cf91"
+    },
+    "study/108s/row/2bfc9ee5809b13a284cf@2bfc9ee5809b13a284cff9f7a1f50a648e6ab09597c61fac1dc708af69065fb4": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Anti-gout colchicine colchicine Co-administration contraindicated due",
+      "sha256": "c574763d5bbecced9609f95396f6b584ff71bc95bfec5386f7595165020a72b7"
+    },
+    "study/108s/row/56eb64845cfd9cc6a2e6@daabb45e2bdae2d1cdd7a99c6d5674aea64743ccb932f4520e2817719542cd67": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Antiarrhythmics amiodarone dronedarone flecainide propafenone quinidine",
+      "sha256": "debb2d97fde468751988f880b7db84da6c01ef106ce29aaed291d315a104cbd1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1542",
+          "firstSix": "Remdesivir is approved but administration requires",
+          "sha256": "f0f5a379d8501fb87072b93084f1262a724a2a1d274230a24fc1e21dd744fe63"
+        }
+      ]
+    },
+    "study/108s/sentence/49799a85f5a70d9f1773@49799a85f5a70d9f1773b2a45ca38a6ef821f9e48e0c630372fb7dad01c8f72c": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Antiarrhythmics amiodarone dronedarone flecainide propafenone quinidine",
+      "sha256": "debb2d97fde468751988f880b7db84da6c01ef106ce29aaed291d315a104cbd1"
+    },
+    "study/108s/sentence/16ecc46ec71bb2135b79@16ecc46ec71bb2135b79bd0973f6466108deed1e0f5e41cbba22dfb2832e6a38": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "306c74dcb4c2d41ed5fdc23280b08cd57151a92258023ca7222b991d62f86530"
+    },
+    "study/108s/row/894a7d2370ef33367d58@df01f90719f3d86a8f05a8fe2539ed1d425dcb3a0986b0d10acac38c9c60eeee": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Moderate renal impairment eGFR 30 to",
+          "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+        }
+      ]
+    },
+    "study/108s/row/c0b0b4f724ee2f1d4da9@c0b0b4f724ee2f1d4da9af014a58833566aedd7e51539be12740784d3ce0b0ec": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "rivaroxaban rivaroxaban Increased bleeding risk with",
+      "sha256": "4df3b4d713e54e405f8c448d0d170ad666a0fc38adb28631cd19a3c0091108a6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Avoid concomitant use",
+          "sha256": "ae5979468d1f5ca6e30f514fb48f1cd038970fbf986843c1ceb66f772243019b"
+        }
+      ]
+    },
+    "study/108s/row/ff2ddc38562373d39c5f@ff2ddc38562373d39c5fe35f438dc121bf9a6e716827d4d89be43490f8af396b": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "If treatment with PAXLOVID is considered",
+      "sha256": "5464bab84e1469dfb3e6a633d51bd6c3b9424eb28615246a6b5c7e27a034a08b"
+    },
+    "study/108s/row/939479715a163dffc8c3@939479715a163dffc8c3304a442bda9b0fbb271bb6ce00cce6aec8685bbcc597": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Alpha 1 adrenoreceptor antagonist tamsulosin tamsulosin",
+      "sha256": "47cbbb1e29c0e932272327171e02e7e52fc7dd012d646e2b12007ffdc4ab4e7a",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Long-acting beta-adrenoceptor agonist salmeterol salmeterol Avoid",
+          "sha256": "a6bee9cae30ef2cfb1d5be3c6729801fe44e5c6773e98cf503a57ef7f7b22044"
+        }
+      ]
+    },
+    "study/108s/sentence/80134e6ef9e036f4281a@80134e6ef9e036f4281a45847bc60bffb1c3b8fff22a87b6141e030239bafae9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1489",
+      "firstSix": "The dose should not be given",
+      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
+    },
+    "study/108s/sentence/b02fdae393997e6052a9@b02fdae393997e6052a91d49e15b435a0313f6622f1b4e63888326b2a324e432": {
+      "source": "Harrison 22e",
+      "locator": "p. 1489",
+      "firstSix": "The dose should not be given",
+      "sha256": "78672402eb931293e35295209a95ad5fdd9a21f6c13038c354416121936c3af5"
+    },
     "study/74s/sentence/54809c04a2fbf9461728@54809c04a2fbf946172888da5901ca5af59b473cb64fc43509905e7d8fc55963": {
       "source": "Hazzard 8e",
       "locator": "p. 1147",
@@ -605418,8 +607886,8 @@
       "change": "cd8aa8bc77dee16762f288c4d580993bda96babb76d5a49ffcbb23a1f48b9183"
     },
     "question/mcq-0b4aec119ffd7c77928d6358": {
-      "issue": "lost-facts-2612/mcq-0b4aec119ffd7c77928d6358",
-      "change": "688ecfcffffd2fca64042034f818e7c5ddf5d102ba3be652ca9f9dca632564b0"
+      "issue": "t16-2712/s108/mcq-0b4aec119ffd7c77928d6358",
+      "change": "8c8c3d2ee14ef7ff41463a5a0dc1a95ed0f24279dd06997fabb79fd4acb2e896"
     },
     "question/mcq-0b52c61d654f02debc281edf": {
       "issue": "explain-2612",
@@ -615170,8 +617638,8 @@
       "change": "5f3355c9b4a039c388ad7ff94fc087dd76d63ce7c4ebf8b4cb1c17cdcb7c5d7e"
     },
     "question/mcq-64640bac662198d1ca08d8b2": {
-      "issue": "explanation-contrast",
-      "change": "de745bc07468f80ea782bd1535bf3c4f94dbad41046277521906c1796947a190"
+      "issue": "t16-2712/s108/mcq-64640bac662198d1ca08d8b2",
+      "change": "b27c157d48a3f07461e4db52efcb769fe2e08851e2a55fbede0d31da68ab6a7c"
     },
     "question/mcq-64697dbbe0116e769b7ec7db": {
       "issue": "parked-unchecked-16.12.2026",
@@ -620106,8 +622574,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-92ed4d36f9d5fbed41f3d901": {
-      "issue": "lost-facts-2612/mcq-92ed4d36f9d5fbed41f3d901",
-      "change": "ec566fcd19b42b55f6890c1d142b0ef0d30b7b5b517dff5506ef807255ec784f"
+      "issue": "t16-2712/s108/mcq-92ed4d36f9d5fbed41f3d901",
+      "change": "ed2cdff1a74b12903098facce07e29ed54d8a9c0ca65fdfd6dbeff2b49f8a053"
     },
     "question/mcq-92f16c89e1580d869ecb67c6": {
       "issue": "law-2612/slaw3/mcq-92f16c89e1580d869ecb67c6",
@@ -623326,8 +625794,8 @@
       "change": "ebd8dd2ad1caf9c461a7b2ff3af12d89dbd4686706dcbd90bef5fa3d819fd51f"
     },
     "question/mcq-b0f7ab1d00cb03ea73d29af6": {
-      "issue": "explanation-contrast",
-      "change": "eb42e494660ce4b6be34cb022cf72dfac8a2e22e7db91a7059e0e7ddf76df33d"
+      "issue": "t16-2712/s108/mcq-b0f7ab1d00cb03ea73d29af6",
+      "change": "38c7c1b66c5d9827df19f1471d6ee29bf80f03f7b901c0fd732f40e89369fcd9"
     },
     "question/mcq-b11d068495c23dfb9f9ff913": {
       "issue": "explain-2612",
@@ -630302,8 +632770,8 @@
       "change": "e66610a5e50fd40317ef7af5cbab016a8a1d24cff7df531dec1328bc44a3fceb"
     },
     "question/mcq-f297a4ae2b83c4e68890a250": {
-      "issue": "explanation-contrast",
-      "change": "406c366fb4163301c659f7af00c29a392c5b7336d7d2c57cad63eec3c22fffba"
+      "issue": "t16-2712/s108/mcq-f297a4ae2b83c4e68890a250",
+      "change": "0331fb2e5970078ae40cbfd0494b93ee3ee07726678d6cca5530c21144a6e2e1"
     },
     "question/mcq-f29b903fff4aac6dfaebb157": {
       "issue": "explanation-contrast",
@@ -637722,8 +640190,8 @@
       "change": "30a3dc5adf6d3d8cf8c2d9e0427fda5212008af0553ab28e807f795d13e3b6c7"
     },
     "study/108s": {
-      "issue": "lost-facts-2612/108s",
-      "change": "9026079b1d0467d7e60fcceb97d82b88ddc8b5c21bba8c3bab2679b2bde65ff4"
+      "issue": "t16-2712/s108/108s",
+      "change": "8ef82fc5f1e31ca0b83ff0e254ed5e16cc32449248fb3145c1519f9759e34d31"
     },
     "study/10s": {
       "issue": "revision-2612/r11/10s",

@@ -208556,7 +208556,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Severe acute respiratory syndrome coronavirus 2 uses the angiotensin-converting enzyme 2 receptor to enter respiratory epithelial cells.**\n\n**A. משתייך למשפחת ה- DNA-Viruses.** Coronaviruses are enveloped viruses with a genome made of positive-strand ribonucleic acid.\n**B. וירוס שגורם למחלה בבני אדם בשיטת ה- Anthroponotic Transmission.** The original emergence involved an animal reservoir. Subsequent spread between people occurs through respiratory particles.\n**C. וירוס שחודר למערכת הנשימה דרך רצפטורים של Angiotensin Converting Enzymes -2.** The receptor on respiratory epithelial cells allows entry, explaining the specific enzyme named here.\n**D. ניתן לאתר את הווירוס בדגימות שתן וזרע אך לא בדגימות צואה.** Viral material has been detected in stool. Detection alone does not establish fecal transmission.\n\nTrap: Human-to-human spread is familiar from the pandemic. Distinguish that route of ongoing spread from the origin of the infection.\n\nReference · Hazzard 8e, pp. 1737–1738; Harrison 22e, pp. 1535, 1647, 1781.",
+    "explanation": "**SARS-CoV-2 enters the cells of the airway through the angiotensin-converting enzyme 2 (ACE2) receptor, as the first SARS virus did.**\n\n**A. משתייך למשפחת ה- DNA-Viruses.** Coronaviruses are ribonucleic acid (RNA) viruses. A respiratory virus with a DNA genome is adenovirus.\n**B. וירוס שגורם למחלה בבני אדם בשיטת ה- Anthroponotic Transmission.** Anthroponotic means that the infection goes from infected people to healthy people, without an animal as its source. SARS-CoV-2 reached man from an animal, so its origin is zoonotic.\n**C. וירוס שחודר למערכת הנשימה דרך רצפטורים של Angiotensin Converting Enzymes -2.** The receptor stands on the epithelial cells of the airway. Once inside, the virus multiplies quickly along the whole respiratory tract.\n**D. ניתן לאתר את הווירוס בדגימות שתן וזרע אך לא בדגימות צואה.** Viral material was found in the stool over a long time, although nobody is known to have caught the virus that way. Urine and semen together fit the mumps virus, which was isolated from both.\n\nTrap: It is tempting to choose the anthroponotic spread, because today people infect each other. The virus began as an infection from an animal, and that is what this choice denies.\n\nReference · Hazzard 8e, pp. 1737–1738; Harrison 22e, pp. 1535, 1647, 1781.",
     "ref": "Hazzard 8e · p. 1737-1738",
     "images": [],
     "topic": 27,
@@ -208574,34 +208574,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". משתייך למשפחת ה- DNA-Viruses.** Coronaviruses are enveloped viruses with a genome made of positive-strand ribonucleic acid."
+          "body": ". משתייך למשפחת ה- DNA-Viruses.** Coronaviruses are ribonucleic acid (RNA) viruses. A respiratory virus with a DNA genome is adenovirus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". וירוס שגורם למחלה בבני אדם בשיטת ה- Anthroponotic Transmission.** The original emergence involved an animal reservoir. Subsequent spread between people occurs through respiratory particles."
+          "body": ". וירוס שגורם למחלה בבני אדם בשיטת ה- Anthroponotic Transmission.** Anthroponotic means that the infection goes from infected people to healthy people, without an animal as its source. SARS-CoV-2 reached man from an animal, so its origin is zoonotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". וירוס שחודר למערכת הנשימה דרך רצפטורים של Angiotensin Converting Enzymes -2.** The receptor on respiratory epithelial cells allows entry, explaining the specific enzyme named here."
+          "body": ". וירוס שחודר למערכת הנשימה דרך רצפטורים של Angiotensin Converting Enzymes -2.** The receptor stands on the epithelial cells of the airway. Once inside, the virus multiplies quickly along the whole respiratory tract."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ניתן לאתר את הווירוס בדגימות שתן וזרע אך לא בדגימות צואה.** Viral material has been detected in stool. Detection alone does not establish fecal transmission."
+          "body": ". ניתן לאתר את הווירוס בדגימות שתן וזרע אך לא בדגימות צואה.** Viral material was found in the stool over a long time, although nobody is known to have caught the virus that way. Urine and semen together fit the mumps virus, which was isolated from both."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe acute respiratory syndrome coronavirus 2 uses the angiotensin-converting enzyme 2 receptor to enter respiratory epithelial cells.**\n"
+        "text": "**SARS-CoV-2 enters the cells of the airway through the angiotensin-converting enzyme 2 (ACE2) receptor, as the first SARS virus did.**\n"
       },
       {
         "options": [
@@ -208624,7 +208624,7 @@
         ]
       },
       {
-        "text": "\nTrap: Human-to-human spread is familiar from the pandemic. Distinguish that route of ongoing spread from the origin of the infection.\n\nReference · Hazzard 8e, pp. 1737–1738; Harrison 22e, pp. 1535, 1647, 1781."
+        "text": "\nTrap: It is tempting to choose the anthroponotic spread, because today people infect each other. The virus began as an infection from an animal, and that is what this choice denies.\n\nReference · Hazzard 8e, pp. 1737–1738; Harrison 22e, pp. 1535, 1647, 1781."
       }
     ]
   },
@@ -209186,7 +209186,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Fever tends to be more prominent with influenza. Fewer admissions with respiratory syncytial virus also earned credit, although studies in older adults found similar or higher admission rates.**\n\n**A. לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The symptoms overlap too much to distinguish these viruses reliably by clinical examination alone.\n**B. RSV גורר פחות אשפוזים ביחס לשפעת.** A lower rate of outpatient visits would not establish that fewer older adults need hospitalization.\n**C. שפעת היא מחלה עונתית (חורף) וה- RSV לא.** Both viruses circulate in winter in temperate climates. Season alone cannot separate them.\n**D. טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir targets influenza A and B. It does not treat respiratory syncytial virus infection.\n\nTrap: Less prominent fever can make respiratory syncytial virus look milder. Fever intensity is not a measure of the likelihood of hospital admission.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Office visits were lower for RSV than for influenza in community cohorts, whereas studies show RSV causes similar or higher hospitalization rates in older adults.\n\nReference · Hazzard 8e, pp. 1736–1737. Harrison 22e, pp. 1488, 1534.",
+    "explanation": "**RSV and influenza look alike in old age. Fever is more typical of influenza, wheezing of RSV.**\n\n**A. לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The symptoms overlap, and in RSV the fever is usually less marked. Only a test tells the two apart.\n**B. RSV גורר פחות אשפוזים ביחס לשפעת.** In one study RSV led to fewer visits to the doctor than influenza, 17% against 42% of healthy older adults. Later studies found as many admissions as with influenza, or more.\n**C. שפעת היא מחלה עונתית (חורף) וה- RSV לא.** RSV comes in winter too, from about October until early spring. A respiratory virus that comes all year round is rhinovirus.\n**D. טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir acts against both types of influenza, A and B, but not against RSV. RSV gets mainly supportive care.\n\nTrap: It is tempting to give oseltamivir to both, because they cannot be told apart at the bedside. The only licensed antiviral with an effect on RSV is ribavirin, and it was hardly studied in adults.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Office visits were lower for RSV than for influenza in community cohorts, whereas studies show RSV causes similar or higher hospitalization rates in older adults.\n\nReference · Hazzard 8e, pp. 1736–1737. Harrison 22e, pp. 1488, 1534.",
     "ref": "Hazzard 8e · p. 1736-1737",
     "images": [],
     "topic": 27,
@@ -209215,34 +209215,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The symptoms overlap too much to distinguish these viruses reliably by clinical examination alone."
+          "body": ". לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The symptoms overlap, and in RSV the fever is usually less marked. Only a test tells the two apart."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". RSV גורר פחות אשפוזים ביחס לשפעת.** A lower rate of outpatient visits would not establish that fewer older adults need hospitalization."
+          "body": ". RSV גורר פחות אשפוזים ביחס לשפעת.** In one study RSV led to fewer visits to the doctor than influenza, 17% against 42% of healthy older adults. Later studies found as many admissions as with influenza, or more."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שפעת היא מחלה עונתית (חורף) וה- RSV לא.** Both viruses circulate in winter in temperate climates. Season alone cannot separate them."
+          "body": ". שפעת היא מחלה עונתית (חורף) וה- RSV לא.** RSV comes in winter too, from about October until early spring. A respiratory virus that comes all year round is rhinovirus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir targets influenza A and B. It does not treat respiratory syncytial virus infection."
+          "body": ". טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir acts against both types of influenza, A and B, but not against RSV. RSV gets mainly supportive care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fever tends to be more prominent with influenza. Fewer admissions with respiratory syncytial virus also earned credit, although studies in older adults found similar or higher admission rates.**\n"
+        "text": "**RSV and influenza look alike in old age. Fever is more typical of influenza, wheezing of RSV.**\n"
       },
       {
         "options": [
@@ -209265,7 +209265,7 @@
         ]
       },
       {
-        "text": "\nTrap: Less prominent fever can make respiratory syncytial virus look milder. Fever intensity is not a measure of the likelihood of hospital admission.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Office visits were lower for RSV than for influenza in community cohorts, whereas studies show RSV causes similar or higher hospitalization rates in older adults.\n\nReference · Hazzard 8e, pp. 1736–1737. Harrison 22e, pp. 1488, 1534."
+        "text": "\nTrap: It is tempting to give oseltamivir to both, because they cannot be told apart at the bedside. The only licensed antiviral with an effect on RSV is ribavirin, and it was hardly studied in adults.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Office visits were lower for RSV than for influenza in community cohorts, whereas studies show RSV causes similar or higher hospitalization rates in older adults.\n\nReference · Hazzard 8e, pp. 1736–1737. Harrison 22e, pp. 1488, 1534."
       }
     ],
     "sourceOptionOrder": true
@@ -222584,7 +222584,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Consider oseltamivir after her household exposure to influenza. Start prophylaxis within two days of exposure in a high-risk contact.**\n\n**A. Amantadine.** Amantadine covers influenza A alone. Most circulating strains are resistant to this drug.\n**B. Oseltamivir.** Her asthma, age and exposure at home favor prevention while she is still unprotected by vaccination. Continue prophylaxis for a week after exposure.\n**C. Rimantadine.** Rimantadine also faces widespread resistance. Its use would require a susceptible strain.\n**D. פרט לחיסון אין מקום לטיפול נוסף.** The vaccine still matters, but she is being vaccinated only after her daughter became ill.\n\nTrap: Amantadine requires a susceptible strain. An exposed household contact at high risk has an alternative with established preventive use.\n\nReference · Hazzard 8e, pp. 1735–1736; Harrison 22e, p. 1488.",
+    "explanation": "**She is at high risk, not vaccinated, and lives with a patient. Give preventive oseltamivir beside the vaccine, within 2 days of the contact.**\n\n**A. Amantadine.** Amantadine covers influenza A alone. Most circulating strains are resistant to this drug.\n**B. Oseltamivir.** Her asthma, age and exposure at home favor prevention while she is still unprotected by vaccination. Go on until a week after her last contact with the ill daughter.\n**C. Rimantadine.** Rimantadine also faces widespread resistance. Its use would require a susceptible strain.\n**D. פרט לחיסון אין מקום לטיפול נוסף.** The vaccine needs up to 2 weeks to protect, and she is exposed now. The vaccine alone would be enough if nobody near her were ill.\n\nTrap: It is tempting to be content with the vaccine, because she has finally agreed to it. It does not cover the first days after this contact.\n\nReference · Hazzard 8e, pp. 1735–1736; Harrison 22e, p. 1488; Infectious Diseases Society of America, Seasonal Influenza, 2018; CDC, respiratory viruses in long-term care, 2026.",
     "ref": "Hazzard 8e · p. 1736",
     "images": [],
     "topic": 27,
@@ -222609,7 +222609,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oseltamivir.** Her asthma, age and exposure at home favor prevention while she is still unprotected by vaccination. Continue prophylaxis for a week after exposure."
+          "body": ". Oseltamivir.** Her asthma, age and exposure at home favor prevention while she is still unprotected by vaccination. Go on until a week after her last contact with the ill daughter."
         }
       ],
       [
@@ -222623,13 +222623,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פרט לחיסון אין מקום לטיפול נוסף.** The vaccine still matters, but she is being vaccinated only after her daughter became ill."
+          "body": ". פרט לחיסון אין מקום לטיפול נוסף.** The vaccine needs up to 2 weeks to protect, and she is exposed now. The vaccine alone would be enough if nobody near her were ill."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Consider oseltamivir after her household exposure to influenza. Start prophylaxis within two days of exposure in a high-risk contact.**\n"
+        "text": "**She is at high risk, not vaccinated, and lives with a patient. Give preventive oseltamivir beside the vaccine, within 2 days of the contact.**\n"
       },
       {
         "options": [
@@ -222652,7 +222652,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amantadine requires a susceptible strain. An exposed household contact at high risk has an alternative with established preventive use.\n\nReference · Hazzard 8e, pp. 1735–1736; Harrison 22e, p. 1488."
+        "text": "\nTrap: It is tempting to be content with the vaccine, because she has finally agreed to it. It does not cover the first days after this contact.\n\nReference · Hazzard 8e, pp. 1735–1736; Harrison 22e, p. 1488; Infectious Diseases Society of America, Seasonal Influenza, 2018; CDC, respiratory viruses in long-term care, 2026."
       }
     ],
     "sourceOptionOrder": true
@@ -500375,7 +500375,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Poststroke swallowing impairment threatens airway clearance and favors vaccination. His BMI falls short of the separate severe obesity threshold of 40 kg/m².**\n\n**A. His swallowing dysfunction.** Chronic neurologic disease favors vaccination. Poststroke dysphagia compromises airway protection, whereas a remote stroke with intact clearance would carry less weight.\n**B. His blood pressure history.** Heart failure or coronary disease would confer cardiovascular risk for severe infection, but isolated hypertension is excluded.\n**C. His degree of obesity.** The specified obesity criterion begins at a BMI of 40 kg/m², above his value of 37 kg/m².\n**D. His attendance at day care.** Residence in a nursing home is a recognized risk setting, whereas attending daytime activities does not establish institutional residence.\n\nTrap: Obesity is tempting because his BMI is markedly high, but it falls below 40 kg/m² while his swallowing impairment qualifies.\n\nKey note: Hazzard reports no licensed vaccine. Israeli guidance now permits vaccination from age 60 by shared decision.\n\nReference · Hazzard 8e, ch. 108, p. 1737. Israeli Ministry of Health, Respiratory Syncytial Virus Vaccines, August 2026, p. 8, section 6.2. Respiratory Syncytial Virus Vaccine Guidance for Adults, 2026, Conditions That Increase Risk of Severe Illness.",
+    "explanation": "**Fluids enter his airway since the stroke, so he has a chronic neurologic disease. That is on the Israeli list that favors the RSV vaccine, and obesity is not.**\n\n**A. His swallowing dysfunction.** Chronic neurologic disease is on the Israeli list, and his stroke still disturbs his swallowing. The American list asks for more: the stroke must impair the clearing of the airway, as it does here.\n**B. His blood pressure history.** The Israeli list names chronic heart disease, and he has none. Hypertension alone is not on it.\n**C. His degree of obesity.** The Israeli list does not name obesity. The American list does, but only from a BMI of 40 kg/m2, and his is 37 kg/m2.\n**D. His attendance at day care.** Residence in a nursing home is a recognized risk setting, whereas attending daytime activities does not establish institutional residence.\n\nTrap: It is tempting to choose the obesity, because it is the risk one sees first. At 37 kg/m2 it counts on neither list.\n\nKey note: Hazzard reports no licensed vaccine. Israeli guidance now permits vaccination from age 60 by shared decision.\n\nReference · Hazzard 8e, ch. 108, p. 1737. Israeli Ministry of Health, Respiratory Syncytial Virus Vaccines, August 2026, p. 8, section 6.2. Respiratory Syncytial Virus Vaccine Guidance for Adults, 2026, Conditions That Increase Risk of Severe Illness.",
     "ref": "Hazzard 8e, ch. 108, p. 1737. Israeli Ministry of Health, Respiratory Syncytial Virus Vaccines, August 2026, p. 8, section 6.2. Respiratory Syncytial Virus Vaccine Guidance for Adults, 2026, Conditions That Increase Risk of Severe Illness",
     "images": [],
     "topic": 27,
@@ -500396,21 +500396,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His swallowing dysfunction.** Chronic neurologic disease favors vaccination. Poststroke dysphagia compromises airway protection, whereas a remote stroke with intact clearance would carry less weight."
+          "body": ". His swallowing dysfunction.** Chronic neurologic disease is on the Israeli list, and his stroke still disturbs his swallowing. The American list asks for more: the stroke must impair the clearing of the airway, as it does here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His blood pressure history.** Heart failure or coronary disease would confer cardiovascular risk for severe infection, but isolated hypertension is excluded."
+          "body": ". His blood pressure history.** The Israeli list names chronic heart disease, and he has none. Hypertension alone is not on it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His degree of obesity.** The specified obesity criterion begins at a BMI of 40 kg/m², above his value of 37 kg/m²."
+          "body": ". His degree of obesity.** The Israeli list does not name obesity. The American list does, but only from a BMI of 40 kg/m2, and his is 37 kg/m2."
         }
       ],
       [
@@ -500423,7 +500423,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Poststroke swallowing impairment threatens airway clearance and favors vaccination. His BMI falls short of the separate severe obesity threshold of 40 kg/m².**\n"
+        "text": "**Fluids enter his airway since the stroke, so he has a chronic neurologic disease. That is on the Israeli list that favors the RSV vaccine, and obesity is not.**\n"
       },
       {
         "options": [
@@ -500446,7 +500446,7 @@
         ]
       },
       {
-        "text": "\nTrap: Obesity is tempting because his BMI is markedly high, but it falls below 40 kg/m² while his swallowing impairment qualifies.\n\nKey note: Hazzard reports no licensed vaccine. Israeli guidance now permits vaccination from age 60 by shared decision.\n\nReference · Hazzard 8e, ch. 108, p. 1737. Israeli Ministry of Health, Respiratory Syncytial Virus Vaccines, August 2026, p. 8, section 6.2. Respiratory Syncytial Virus Vaccine Guidance for Adults, 2026, Conditions That Increase Risk of Severe Illness."
+        "text": "\nTrap: It is tempting to choose the obesity, because it is the risk one sees first. At 37 kg/m2 it counts on neither list.\n\nKey note: Hazzard reports no licensed vaccine. Israeli guidance now permits vaccination from age 60 by shared decision.\n\nReference · Hazzard 8e, ch. 108, p. 1737. Israeli Ministry of Health, Respiratory Syncytial Virus Vaccines, August 2026, p. 8, section 6.2. Respiratory Syncytial Virus Vaccine Guidance for Adults, 2026, Conditions That Increase Risk of Severe Illness."
       }
     ],
     "content_changed": true,
@@ -748156,7 +748156,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A negative PCR test, unlike a negative antigen test, makes influenza very unlikely. With clear lungs, stop oseltamivir and treat his symptoms.**\n\n**A. Continue oseltamivir at the treatment dose.** The molecular test he had is over 95% sensitive and specific for influenza.\n**B. Stop oseltamivir and give supportive care.** His negative molecular test and reassuring lung examination support symptom relief without continued antiviral treatment.\n**C. Continue oseltamivir at the prophylaxis dose.** Preventive dosing can protect exposed residents during a nursing home outbreak, unlike this outpatient illness.\n**D. Stop oseltamivir and start oral amoxicillin.** The clear lungs and preserved oxygenation give no specific evidence of bacterial pneumonia.\n\nTrap: Continuing oseltamivir after a negative rapid antigen test is different because that test misses more cases.\n\nReference · Hazzard 8e, Ch. 108, pp. 1733, 1734, 1735, 1737.",
+    "explanation": "**A negative PCR test, unlike a negative antigen test, makes influenza very unlikely. With clear lungs, stop oseltamivir and treat his symptoms.**\n\n**A. Continue oseltamivir at the treatment dose.** His PCR is over 95% sensitive, so a negative result makes influenza very unlikely. He would go on with the treatment dose if only a rapid antigen test were negative, because in old age it may find as few as 20%.\n**B. Stop oseltamivir and give supportive care.** His negative molecular test and reassuring lung examination support symptom relief without continued antiviral treatment.\n**C. Continue oseltamivir at the prophylaxis dose.** Preventive dosing can protect exposed residents during a nursing home outbreak, unlike this outpatient illness.\n**D. Stop oseltamivir and start oral amoxicillin.** His lungs are clear and he has just fallen ill. An antibiotic would fit if the fever came back after he had improved, or if the chest gave a local finding. It would then also have to cover Staphylococcus aureus.\n\nTrap: Continuing oseltamivir after a negative rapid antigen test is different because that test misses more cases.\n\nReference · Hazzard 8e, Ch. 108, pp. 1733, 1734, 1735, 1737 and p. 1689; Harrison 22e, p. 1547.",
     "ref": "Hazzard 8e, Ch. 108, pp. 1733, 1734, 1735, 1737",
     "images": [],
     "topic": 27,
@@ -748175,7 +748175,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue oseltamivir at the treatment dose.** The molecular test he had is over 95% sensitive and specific for influenza."
+          "body": ". Continue oseltamivir at the treatment dose.** His PCR is over 95% sensitive, so a negative result makes influenza very unlikely. He would go on with the treatment dose if only a rapid antigen test were negative, because in old age it may find as few as 20%."
         }
       ],
       [
@@ -748196,7 +748196,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop oseltamivir and start oral amoxicillin.** The clear lungs and preserved oxygenation give no specific evidence of bacterial pneumonia."
+          "body": ". Stop oseltamivir and start oral amoxicillin.** His lungs are clear and he has just fallen ill. An antibiotic would fit if the fever came back after he had improved, or if the chest gave a local finding. It would then also have to cover Staphylococcus aureus."
         }
       ]
     ],
@@ -748225,7 +748225,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing oseltamivir after a negative rapid antigen test is different because that test misses more cases.\n\nReference · Hazzard 8e, Ch. 108, pp. 1733, 1734, 1735, 1737."
+        "text": "\nTrap: Continuing oseltamivir after a negative rapid antigen test is different because that test misses more cases.\n\nReference · Hazzard 8e, Ch. 108, pp. 1733, 1734, 1735, 1737 and p. 1689; Harrison 22e, p. 1547."
       }
     ]
   },
