@@ -9318,7 +9318,7 @@
     "study-target": [
       "22s",
       "full",
-      "avoid lithium with angiotensin converting enzyme"
+      "lithium with an ace inhibitor arb arni or loop diuretic"
     ]
   },
   "mcq-b895a1d7a51ebe702e37c4d9": {
@@ -15225,7 +15225,7 @@
     "study-target": [
       "22s",
       "full",
-      "dofetilide lower dose at 20 to 59 avoid below 20"
+      "dofetilide long qtc torsades de pointes"
     ]
   },
   "mcq-0c89e4620e4b0ee397959201": {
@@ -15316,7 +15316,7 @@
     "study-target": [
       "22s",
       "full",
-      "avoid opioids with benzodiazepines"
+      "opioid with a benzodiazepine"
     ]
   },
   "mcq-8ca6469d156b9958785fd27a": {
@@ -22346,6 +22346,62 @@
       "44s",
       "full",
       "the first treatment is more light by day"
+    ]
+  },
+  "mcq-6dd18e86c2b0884c947a0130": {
+    "study-target": [
+      "22s",
+      "full",
+      "age spares it"
+    ]
+  },
+  "mcq-96e73d093ad671f5ad7ae40e": {
+    "study-target": [
+      "22s",
+      "full",
+      "bipolar disorder the answer in the exam"
+    ]
+  },
+  "mcq-9ede49a4be37835024268ced": {
+    "study-target": [
+      "22s",
+      "full",
+      "fesoterodine or another bladder antimuscarinic"
+    ]
+  },
+  "mcq-13327a29535d18ffb684c32a": {
+    "study-target": [
+      "22s",
+      "full",
+      "avoid scheduled use beyond 8 weeks unless he has"
+    ]
+  },
+  "mcq-95f642a729895dc17239d748": {
+    "study-target": [
+      "22s",
+      "full",
+      "first consider lowering or stopping it"
+    ]
+  },
+  "mcq-6e143cb30a2a136307230c2d": {
+    "study-target": [
+      "22s",
+      "full",
+      "two drugs from two separate chains levodopa after risperidone"
+    ]
+  },
+  "mcq-2d928ababba95770cc9cd5c7": {
+    "study-target": [
+      "22s",
+      "full",
+      "do not start warfarin for nonvalvular atrial fibrillation"
+    ]
+  },
+  "mcq-6394b74a1a69f2de3bcda7b2": {
+    "study-target": [
+      "22s",
+      "full",
+      "consider stopping gradually wrong choices a lower dose"
     ]
   }
 }

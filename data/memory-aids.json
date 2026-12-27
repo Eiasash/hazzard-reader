@@ -4004,19 +4004,19 @@
       },
       {
         "title": "Sex dosing and reconciliation",
-        "mnemonic": "Every handover is a drug review. Women get half the zolpidem.",
+        "mnemonic": "Every handover is a drug review. Zolpidem in old age: avoid it.",
         "page": "309–312",
         "groups": [
           {
             "title": "",
             "items": [
               "Review all medications at care transitions. Changes caused adverse events in 20% of transfers from hospital to nursing home.",
-              "The recommended zolpidem dose for women is now half.",
+              "The recommended zolpidem dose for women is now half. In older patients the label gives both sexes 5 mg, but the Beers list says avoid it.",
               "Try non-drug care first, such as gentle exercise for pain or a structured bedtime routine in dementia."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp309–312; ACR 2026 OA Summary; AGS 2025 Alternatives",
+        "source": "Hazzard 8e, pp309–312; Ambien label (FDA); AGS Beers 2023; ACR 2026 OA Summary; AGS 2025 Alternatives",
         "tested": [],
         "revisionGroup": "Drug cautions & clinical pitfalls"
       },
@@ -4028,9 +4028,9 @@
           {
             "title": "",
             "items": [
-              "Digoxin for years without heart failure, now dehydrated: reassess it and consider tapering off. Asked in 2026.",
+              "Digoxin for years, stable sinus rhythm, no heart failure, weaker kidneys: with a normal ejection fraction, consider tapering off. Asked in 2026.",
               "Stop drugs that harm the appetite. Tube feeding sometimes requires chemical or physical restraint. Asked in 2020.",
-              "Generally avoid drugs to push hemoglobin A1c below 7.5% in most older adults."
+              "Generally avoid drugs other than metformin to push hemoglobin A1c below 7.5% in most older adults."
             ]
           }
         ],
