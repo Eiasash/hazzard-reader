@@ -78,7 +78,7 @@ body #reader #copy.drug-index .drug-batch>.drug-entry:last-child {margin-block-e
   padding:6px 0;border-bottom:1px solid var(--rule);color:var(--ink);
   font:400 var(--type-body)/1.45 var(--ui);
 }
-#copy.drug-index .drug-study-line p {margin:1px 0 0;font:inherit;color:inherit}
+#copy.drug-index .drug-study-line p {margin:1px 0 0;font:inherit;color:inherit;white-space:pre-line}
 #copy.drug-index .drug-study-line small {display:block;font:500 var(--type-small)/1.45 var(--ui);color:var(--muted);margin:2px 0 0}
 #copy.drug-index .drug-body .drug-study-line .drug-study-link {
   display:block;min-height:24px;padding:0;color:var(--accent);text-decoration:none;

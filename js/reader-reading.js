@@ -407,10 +407,9 @@ function teachingMatch(record,id,medicine=false){
         block.querySelector('p,li,td,th')&&!(review&&block.matches('li')))continue;
     const map=blockTextMap(block,block.matches("figure>.reading-table-title"));
     if(rowName){
-      const cell=block.closest('tr')?.cells[0];
-      if(!cell)continue;
-      const title=(blockTextMap(cell).text.toLowerCase().match(tokens)||[]).join(' ');
-      if(!title.startsWith(rowName))continue;
+      // A table that groups its rows moves the first column into a heading: a medicine then names its row from the next cell.
+      const cells=[...block.closest('tr')?.cells||[]].slice(0,medicine?2:1);
+      if(!cells.some(cell=>(blockTextMap(cell).text.toLowerCase().match(tokens)||[]).join(' ').startsWith(rowName)))continue;
     }
     const parts=Array.from(map.text.matchAll(tokens));
     for(let i=0;i+needle.length<=parts.length;i++){

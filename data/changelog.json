@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1096",
+      "date": "2026-12-27",
+      "changes": [
+        "Medicines shows its doses and warnings again. When the Summary pages were rewritten, about 350 medicines lost lines there without notice, such as enoxaparin, warfarin, metoprolol and clozapine.",
+        "About 45 more medicines now open on a dose, among them clopidogrel, ticagrelor, cefepime, meropenem and hydromorphone.",
+        "Each line opens the place in the Summary or Revision page where it is written."
+      ]
+    },
+    {
       "version": "v1095",
       "date": "2026-12-27",
       "changes": [

@@ -790,6 +790,21 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
 # A study line need not have a matching page in the printed book. Keep it
 # separate from page citations. Only complete sentences or labelled rows
 # from the Study page itself can appear above the list of links.
+def cell_lines(cell):
+    # A cell that lists two doses shows them on two lines. Keep them apart.
+    lines=['']
+    def visit(node):
+        for child in node.children:
+            if not isinstance(child,Node):
+                lines[-1]+=child
+            elif child.tag=='br':
+                lines.append('')
+            elif 'study-source-link' not in child.attrs.get('class','').split():
+                visit(child)
+    visit(cell)
+    return [line for line in map(plain,lines) if line]
+
+
 def study_lines(root):
     heading = section = ''
     for node in root.walk():
@@ -839,11 +854,7 @@ def study_lines(root):
                     name=heads[i] if i<len(heads) else ''
                     if re.search(r'page|source|asked|reference',name,re.I):
                         continue
-                    text=cell.text()
-                    for span in cell.walk():
-                        if 'study-source-link' in span.attrs.get('class','').split():
-                            text=text.replace(span.text(),'')
-                    yield 'row',label,[plain(text)],name
+                    yield 'row',label,cell_lines(cell),name
         elif not any(n!=node and n.tag in {'li','p','table','details'} for n in node.walk()):
             text=plain(node.text())
             for span in node.walk():
@@ -866,18 +877,30 @@ def study_hooks(chapter, aids):
 # The locator format is [chapter, source type, row name, first words,
 # last words, display heading]. Null last words select the entire block.
 # Null heading keeps the row name, @ the column name, + keeps both.
+# A seventh value names the row by its second cell, where a table groups
+# its rows by the first column.
 # Always take the text from the actual page. A revised or ambiguous
 # source must not silently attach the old regimen to a different row.
 def study_words(text):
     return ''.join(ch.lower() if ch.isalpha() or ch.isdecimal() else ' ' for ch in text).split()
 
 
+def distinctive(records, chapter, words):
+    # The link opens the first place that holds these five words.
+    page=records.setdefault(('words',chapter),
+        [' '.join(['',*study_words(body),'']) for (ch,_),lines in list(records.items()) if ch==chapter for _,body,_ in lines])
+    windows=[' '.join(words[i:i+5]) for i in range(max(1,len(words)-4))]
+    return next((w for w in windows if sum(f' {w} ' in line for line in page)==1),windows[0])
+
+
 def selected_line(records, locator):
-    chapter,kind,row,first,last,label=locator
+    chapter,kind,row,first,last,label,*shown=locator
     matches=[]
-    for heading,body,context in records[chapter,kind]:
+    for heading,shape,context in records[chapter,kind]:
         if row and not heading.startswith(row):
             continue
+        body=shape.replace('\n',' ')
+        start=0
         if last is None:
             if not body.startswith(first):continue
             text=body
@@ -887,6 +910,7 @@ def selected_line(records, locator):
             end=body.find(last,start+len(first)) if last else start+len(first)
             if end<0:continue
             text=body[start:end+len(last)]
+        shown_text=shape[start:start+len(text)]
         name={None:heading,'@':context,'+':heading+' · '+context}.get(label,label)
         rev=kind in ('key','hook','cue') and re.fullmatch(r'\d+s',chapter)
         # A printed locator is not visible in the study line.
@@ -898,13 +922,13 @@ def selected_line(records, locator):
             words=words[4:]
         if kind=='row' and len(words)>7:
             words=words[-7:]
-        line={'chapter':chapter,'focus':'revision' if rev else 'full','text':text,
-              'cue':' '.join(words[:5])}
+        line={'chapter':chapter,'focus':'revision' if rev else 'full','text':shown_text,
+              'cue':distinctive(records,chapter,words) if not row else ' '.join(words[:5])}
         if name:line['label']=name
         if kind=='key' and re.fullmatch(r'20\d\d(?:,\s*20\d\d)*',context):
             line['years']=context
         if kind in ('row','key') and row:
-            line['row']=' '.join(study_words(row)[:5])
+            line['row']=' '.join(study_words(shown[0] if shown else row)[:5])
         matches.append(line)
     if matches and all(row==matches[0] for row in matches):
         return matches[0]
@@ -915,11 +939,17 @@ def add_study_lines(source, medicines):
     records=defaultdict(list)
     for chapter,kind,heading,lines,context in source:
         if lines:
-            records[chapter,kind].append((heading,' '.join(lines),context))
+            records[chapter,kind].append((heading,'\n'.join(lines),context))
+    lost=[]
     for identity,locators in selections.items():
         if identity not in medicines:continue
         chosen=[line for ref in locators if (line:=selected_line(records,ref))]
         if chosen:medicines[identity]['studyLines']=chosen
+        lost+=[identity+' '+json.dumps(ref,ensure_ascii=False) for ref in locators if not selected_line(records,ref)]
+    # A rewritten sentence once took 394 doses and warnings out of Medicines
+    # without a word. Name it here, so its line is pointed at the new sentence.
+    if lost:raise ValueError(f'Medicines: {len(lost)} study lines are no longer on their page. Point them at the new sentence in '
+        'tools/drug-study-selections.json, or take them out if the page no longer says it:\n'+'\n'.join(lost))
 
 
 def build(destination=None, audit=None, book=None):

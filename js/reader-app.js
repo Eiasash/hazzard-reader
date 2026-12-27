@@ -1345,8 +1345,14 @@ function blockTextMap(block,figureTitle=false){
   // out of ordinary searches, which already index the underlying figure.
   const skip=figureTitle?'button':HazzardChapterContent.searchMetadata+',button';
   const walker=HazzardChapterContent.proseWalker(block,{acceptNode:n=>n.parentElement.closest(skip)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-  let text='',points=[],node,space=false;
-  while(node=walker.nextNode())for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
+  let text='',points=[],node,space=false,line;
+  while(node=walker.nextNode()){
+   // Two lines of one table cell have no space between them in the page.
+   const own=node.parentElement.closest('.cell-line');
+   if(own!==line&&text&&!space){text+=' ';points.push({node,offset:0});space=true;}
+   line=own;
+   for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
+  }
   return {text,points};
 }
 function mappedRange(map,at,length){const a=map.points[at],z=map.points[at+length-1];if(!a||!z)return null;const range=document.createRange();range.setStart(a.node,a.offset);range.setEnd(z.node,z.offset+1);return HazzardChapterContent.isProseRange(range)?range:null}
