@@ -30806,18 +30806,6 @@
       "firstSix": "A mild symmetric nonerosive polyarthritis of",
       "sha256": "7988f0140fd45302480e06710a040eb8784acc96294cf6355c089a5b55d02d6c"
     },
-    "question/mcq-12c69c59f425d3c5e2eb601a/trap@dd0106afb5a1a90987442d611e7e49477e92df2c1c5efc3f7b24b5a5f5881eef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1601",
-      "firstSix": "Shoulder and hip motion may be",
-      "sha256": "737d1b3c825f514580f2918a378947115f063a32f34911ac5e0f4abb7a876c4a"
-    },
-    "question/mcq-12c69c59f425d3c5e2eb601a/trap@f2a2f6053ce442a69677a47cb402d1b778c349d79d32c29fbb97c75cd96b1eab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1601",
-      "firstSix": "Shoulder and hip motion may be",
-      "sha256": "737d1b3c825f514580f2918a378947115f063a32f34911ac5e0f4abb7a876c4a"
-    },
     "question/mcq-12ca30e551ce7a1a86471d9c/opening@61779b37a8295209830388b898a765de7d8fece47e4fc63e402d41a1e1ee6779": {
       "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
       "locator": "section: results[0].warnings_and_cautions",
@@ -42000,12 +41988,6 @@
       "locator": "p. 1604",
       "firstSix": "However Doppler US is neither sufficiently",
       "sha256": "e895271454f1096704cad03c8265f880682f1d081e7373dc4a82257541ca7e98"
-    },
-    "question/mcq-1e7d61b70e35eee8f111ee7d/option/2@6142a4af0f41b0eb2f08e516b8d3b2aa48829394cb783b102473314539a9923a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1604",
-      "firstSix": "Magnetic resonance MR or CT angiography",
-      "sha256": "fe48da25b4580bbda0c160a24f91d199035c10d7c48cd4b9e248f3fd59624f16"
     },
     "question/mcq-1e7d61b70e35eee8f111ee7d/option/3@1fe6de8ef65a50092cae06c30777d9ba5e4d69d8b448e8cf8ae1b8a61714af6e": {
       "source": "Hazzard 8e",
@@ -134595,18 +134577,6 @@
       "firstSix": "Myocarditis can also develop",
       "sha256": "81ea715b92f90546d978249f2dea24851a6afc3d95533aca22420a1038ae0ebd"
     },
-    "question/mcq-72095c898a683d869eca5473/option/0@7a80b742316d1aa312f8fb70be4fb55b5394c10eb0da483d264257826c2a58ba": {
-      "source": "Harrison 22e",
-      "locator": "p. 2015",
-      "firstSix": "Admission to the coronary care unit",
-      "sha256": "14f9d105141f17355c93435ed185e363f141f6c68617b385bd6bd9fbb6ecfff3"
-    },
-    "question/mcq-72095c898a683d869eca5473/option/0@d691a82286c66d72a6e43dba5b81515f859c94860e2574331f9f5d56f0b81202": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "Early myocardial involvement can be identified",
-      "sha256": "dd6e6fa4033d2b5eb7869492bffbe4c49685644168fce0a217799dac133c0c8f"
-    },
     "question/mcq-72095c898a683d869eca5473/option/1@74c5b9d040fa520d393be96739f6cc44a6262a84180505162497d5ce325687b4": {
       "source": "Harrison 22e",
       "locator": "p. 2015",
@@ -134618,18 +134588,6 @@
       "locator": "p. 2917",
       "firstSix": "In such cases an elevated CK",
       "sha256": "a8d0cdffbef4d44ca9bbc5a46b4d2781c0e1648518ba4371c1a964c6778a2b92"
-    },
-    "question/mcq-72095c898a683d869eca5473/option/3@a0efb0f35d9644642726f49406b05ead36dc424ace8376e2a7f294d39b695e8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "Often the presenting symptom is dyspnea",
-      "sha256": "8df59a98c4f5e76e4cc44bd03bb8b9d8a62a500b092b79ab016be67684695890"
-    },
-    "question/mcq-72095c898a683d869eca5473/option/3@e233d6e46d6b1a1f60b67acb672423cdd7f544af29e26b2f32ced8cca8e84b8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "In evaluating cardiopulmonary symptoms in an",
-      "sha256": "6defd22eb31f42f1f2a434f10a13d8b9a5117fd00df9c494683aedd87eb4d475"
     },
     "question/mcq-72095c898a683d869eca5473/trap@bac8cc80a559f330818372d2876b40c60a89bec62cc7cfa6bc3d9f210a01779e": {
       "source": "Harrison 22e",
@@ -145123,18 +145081,6 @@
       "sha256": "028a530f6f9b4343907c9f325a4bd9b52e80b23892e31321670e5890404f4c6c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-7a9040756ef9905402192678/opening@483935cad9ae6df1b9511af4adce8079a87d94205dc20d64282b2ee3c6aced50": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "R 2.2 Glucocorticoid taper for patients",
-      "sha256": "dc389ea94e566bc9ab7c582546087c092642db998cedc9703f84be30972e4d24"
-    },
-    "question/mcq-7a9040756ef9905402192678/opening@8a33b674851bad37c95ca7a4dbb7d4037e4ac4f039a4c4666eb0dd6ca2f09cf5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "Therapy for steroid myopathy involves steroid",
-      "sha256": "6e9978db3f4915db5c10f735110a06689b3d84ad14b303b1a3b19fdee5873731"
-    },
     "question/mcq-7a9040756ef9905402192678/option/0@a192b786946d0b80d6bfa75d218a76c45b0acd8ec8a73231bf3c7884148ceebc": {
       "source": "Hazzard 8e",
       "locator": "p. 1597",
@@ -145152,12 +145098,6 @@
       "locator": "p. 1597",
       "firstSix": "Proximal hip girdle muscles are mainly",
       "sha256": "875ba7ca14536133af667bd6294cd6e5326d3a277e119b648139cb94ccde1a83"
-    },
-    "question/mcq-7a9040756ef9905402192678/option/1@2c9a9de3aae8386ad3087fabdc693187e5e765de2a06a7fb9bcdde50f49a0f86": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "R 2.2 Glucocorticoid taper for patients",
-      "sha256": "dc389ea94e566bc9ab7c582546087c092642db998cedc9703f84be30972e4d24"
     },
     "question/mcq-7a9040756ef9905402192678/option/2@b5f138983070c9802b480f5e0ead982536756d7b79b92e0e5330550aef70d977": {
       "source": "Hazzard 8e",
@@ -155480,12 +155420,6 @@
       "locator": "p. 1593",
       "firstSix": "Cardiac manifestations can be present in",
       "sha256": "79720d863a2fb50aea657667bd14e756f3d1f4d2364a1190551febffd2157100"
-    },
-    "question/mcq-8526e55308f14f25347a602d/option/2@f0b9118c062ed027b22d7190fe33652c531f90edc36dfe8222a15a891918df9b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "In evaluating cardiopulmonary symptoms in an",
-      "sha256": "6defd22eb31f42f1f2a434f10a13d8b9a5117fd00df9c494683aedd87eb4d475"
     },
     "question/mcq-8526e55308f14f25347a602d/option/3@722d3ef53c79b1cfc04b77f2e846f7aa9690da8cf6ffbe0af8ab7d2a209dbc25": {
       "source": "Hazzard 8e",
@@ -178692,12 +178626,6 @@
       "locator": "p. 1604",
       "firstSix": "New headache scalp tenderness 3.9 2.9",
       "sha256": "71a3922bd06429a32954d0c78d8b50e4f83d1703553ba67596428ec940eb45f6"
-    },
-    "question/mcq-99d3765d58a250cd421c1ec0/option/3@0d25ba16887a73ca7d9831310214ea8b79877f52845f5c21fc5c4f69a75281a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Disease exacerbations during tapering of steroids",
-      "sha256": "0a1bebed4ad502dd84e88b37092e6eb0ac188c10f627350eafa7304a7088aaf6"
     },
     "question/mcq-99d3765d58a250cd421c1ec0/option/3@3079b331cfb67a79a799139435a983e7b2e1d00893dd4fb67d5950ff9787056c": {
       "source": "Hazzard 8e",
@@ -204439,12 +204367,6 @@
       "locator": "p. 2902",
       "sha256": "97b711f62429f13b97659ffb3b11a2494b5c44b48863d48b3bc3804a5fcc3ac4",
       "source": "Harrison 22e"
-    },
-    "question/mcq-b278a02fd7eb7f2e75f74912/trap@f3db43ff089a10cc85db2102c17e822304401241367a2c323dea2d7b1110aeab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "The muscle biopsy specimens from patients",
-      "sha256": "22f1524a3edaed850823b69ec2b49f26e7879afe9d9bb701ee02f1713ef7294c"
     },
     "question/mcq-b279e83e228404a30ed965fe/opening@066aaf4889bf9a1dfe02d7e9ec741bbf72d9d39a64767a151a65f580f5b446b9": {
       "source": "Hazzard 8e",
@@ -235036,18 +234958,6 @@
       "firstSix": "A negative biopsy does not preclude",
       "sha256": "cbe9fbd91ab9be2b27a3cf473441cdadbfef9acdc73dd7ddd1b10b45155f81b1"
     },
-    "question/mcq-cfe01ba290518f68475f0111/option/0@3b3c6f9c93b27c1889bffa02f501725cf32865550a4e59fb0d76cb1bb9561d0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Biopsy of the contralateral artery infrequently",
-      "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
-    },
-    "question/mcq-cfe01ba290518f68475f0111/option/0@ef3cff5d98a18a1025aded39415cb4fa40484ca6e9570a4f610a63cf959df26a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Biopsy of the contralateral artery infrequently",
-      "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
-    },
     "question/mcq-cfe01ba290518f68475f0111/option/1@0de4318d248f8abdac5145904fce925c599f81096485eff43471d1c6017cf29a": {
       "source": "Hazzard 8e",
       "locator": "p. 1605",
@@ -237826,18 +237736,6 @@
       "firstSix": "Methotrexate is the only immunosuppressive agent",
       "sha256": "14e3c7ae363e4e06cb50ae1a14b6c6c6662294403af4a203c09ee35a6c3b105e"
     },
-    "question/mcq-d3211b6d766fd7cff9ab9ddd/opening@0fc527f1e097b9586f98453b2366d8e472fd43f55d6f7a784b027892335e5c2d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "There may be a profound weakness",
-      "sha256": "8ae6fe54a18a4d6f697712f31cb57a170caf7474851056677a6bd39406c19f3b"
-    },
-    "question/mcq-d3211b6d766fd7cff9ab9ddd/opening@71ebee8580a61354add87ef9cb59022d3991d8691c26cf92771d75cb1ce70ff7": {
-      "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
-      "locator": "section: Introduction",
-      "firstSix": "Precipitation of myoglobin in the renal",
-      "sha256": "7c69d13806c7490c655afd91a8a690fdd563e4afc59fd79c9659ea1af2072c2e"
-    },
     "question/mcq-d3211b6d766fd7cff9ab9ddd/option/0@058684143208da40bcbae8a251398523c8070a9d184d2d11fc9d7473ddb63ad4": {
       "source": "Hazzard 8e",
       "locator": "p. 1598",
@@ -237849,18 +237747,6 @@
       "locator": "p. 1594",
       "firstSix": "Once the diagnosis is confirmed and",
       "sha256": "d66c7582c17be8c6f88c579995bed320a8c1a0ac357bfe00c12b8ad9c35d4ef3"
-    },
-    "question/mcq-d3211b6d766fd7cff9ab9ddd/option/1@3b228115a9dc7ac3673f35401134d9d0352d446493df27304910b13baeae4676": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "1598 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
-      "sha256": "99a02877f7e043a338263c6d2b72e0dabcdc88f471cd2bc60313f0c319c574f1"
-    },
-    "question/mcq-d3211b6d766fd7cff9ab9ddd/option/1@cf8618cda76f79359b0d809497929caa03a04c94524a0bf88af5e24639ce5dfa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "With conservative care the CK may",
-      "sha256": "c84f44e833438de28161dc8a5d9fb6ce716cbb09969668312fe0b3e8435a7721"
     },
     "question/mcq-d3211b6d766fd7cff9ab9ddd/option/2@61d6dbd78d75371607f52337563484ddba4624884e329c0bcb0816dc20acf28f": {
       "source": "Hazzard 8e",
@@ -244480,18 +244366,6 @@
       "locator": "p. 1601",
       "firstSix": "Normochromic normocytic anemia during active disease",
       "sha256": "9b25b917b8581df5277c07c9a90ab493005204890331d1b08fac2625d12fd865"
-    },
-    "question/mcq-d9237aba5608ead24fbab02e/trap@78a93ba49dd98ce1ce65b5cd5a25240ccc4e1d66e11b7352bf98b757641443f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1601",
-      "firstSix": "CK levels are normal but EMG",
-      "sha256": "b3ce7a538669e615a2582cbadd13f6410482a6a9279bbf7634fc683560b880d2"
-    },
-    "question/mcq-d9237aba5608ead24fbab02e/trap@af55dfd1336ad57243271cf4b9890dc0ba7514ac3346babbc20b528262f50b0c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1601",
-      "firstSix": "CK levels are normal but EMG",
-      "sha256": "b3ce7a538669e615a2582cbadd13f6410482a6a9279bbf7634fc683560b880d2"
     },
     "question/mcq-d92ff85c8ea558635f9c9190/opening@38a9b0108f22a61a131cda22e3db3b1bcc7795d1cb697c466565f1eeb8a95050": {
       "source": "Harrison 22e",
@@ -286423,12 +286297,6 @@
       "firstSix": "טיפ ול ב AMIODARONE יכול לעלות",
       "sha256": "d582667241c27b1bca93db488a8f960abc4fde67a6b7dae0c73cca91c5b7e3db"
     },
-    "study/100s/sentence/8cc470411050635a6810@8cc470411050635a6810e770f243e5495b432edf584c077a5895c1bd9098f2da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "With conservative care the CK may",
-      "sha256": "c84f44e833438de28161dc8a5d9fb6ce716cbb09969668312fe0b3e8435a7721"
-    },
     "study/100s/sentence/983631fb9da70b335d5d@983631fb9da70b335d5db76d4e0154727952bda6e487d798a79f1cea2633c5f7": {
       "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
       "locator": "PDF p. 98",
@@ -286458,12 +286326,6 @@
       "locator": "p. 1596",
       "firstSix": "A physical therapy program of strength",
       "sha256": "4b4652ff55b6db86629431b68e9b37e92cab5bc4153818127a69f66f3fb511d3"
-    },
-    "study/100s/sentence/9d5615bcf007bd9c696e@9d5615bcf007bd9c696ea38d0a059312ec512e0cb36e9aafd537c791a15f3c45": {
-      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 98",
-      "firstSix": "In adults on statin therapy routine",
-      "sha256": "29d9f0f799b8503757dba06e6dcc1afac66b15e15e766d90d248bc42fd48688b"
     },
     "study/100s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
@@ -286536,12 +286398,6 @@
       "locator": "section: RESULTS",
       "firstSix": "Age 50 years at diagnosis was",
       "sha256": "dd35066183e812d0bb33b0c601051c77dee386e05adae072b63cc6738091401f"
-    },
-    "study/100s/sentence/d0445e4c75340bfc790f@d0445e4c75340bfc790f04402a10a28b1e2f48bc592a05ffd3471694d15aadc9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1594",
-      "firstSix": "These therapies include methotrexate azathioprine in",
-      "sha256": "406c47418e728ea515babae1ce5d945cb25be509fda297cb512d5f10b128a574"
     },
     "study/100s/sentence/d9bb3bfc1e9824842e51@d9bb3bfc1e9824842e510cec7c8c4d8cb3a700fdc64fb767c44202aeaf63f8f6": {
       "source": "Harrison 22e",
@@ -518967,26 +518823,6 @@
       "firstSix": "Other acute phase reactants such as",
       "sha256": "6a5a02a8a27c0822041ccd99e34979164cfbd3f9681cf14b346e8c0ca51efd1f"
     },
-    "study/100s/row/9d8ab49f844ff7397eae@41f8d4e1d58b593d329e686f08029c6ff451d4b0aba0f1747063aefee90b44c8": {
-      "source": "guidelines/PMC12344504-ACR-VF-2021-GCA-Takayasu-guideline-Maz-ArthritisCareRes-fulltext.xml",
-      "locator": "section: Results",
-      "firstSix": "B.TreatmentRecommendation 8 In patients with newly",
-      "sha256": "db9bd48fa77ebe8ec019c742362cadaf8f5554ac32c79078e1271b582b10dcbb",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2903",
-          "firstSix": "When ocular signs and symptoms occur",
-          "sha256": "5bfd1bab5cfa93d92cb1d691151d945028acc2330f0b258e68448f8b67b94c8c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1604",
-          "firstSix": "Warning signs include symptoms of amaurosis",
-          "sha256": "876c3df3f21ea3ff6b20f7b16d1109ada3576cb7f02871c8c9478ecdb1cfe6de"
-        }
-      ]
-    },
     "study/100s/sentence/2864cb562f487a963e99@2864cb562f487a963e993a011a55a7a800136c0b88166ad05a61faa68e96c586": {
       "source": "Harrison 22e",
       "locator": "p. 2910",
@@ -519149,20 +518985,6 @@
         }
       ]
     },
-    "study/100s/row/ac1dfff627bdbdbbc927@790b2352a8152857bf0964e9d35aec7420457775d261381a967c91b8fed3a5c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "There may be a profound weakness",
-      "sha256": "8ae6fe54a18a4d6f697712f31cb57a170caf7474851056677a6bd39406c19f3b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1597",
-          "firstSix": "Second acute alcoholic myopathy is associated",
-          "sha256": "f197e63ad698d51d16d5dfa0881a1c6d76ea457965df22a0fbde3077dfd6c1ce"
-        }
-      ]
-    },
     "study/100s/row/9667628fb853bb76622d@2c19e589560374fcc1d2ba31ff87c1359e518f63ba9ec2d570545167337a8ffc": {
       "source": "Hazzard 8e",
       "locator": "p. 1598",
@@ -519226,20 +519048,6 @@
           "locator": "p. 153",
           "firstSix": "18F-FLUORDEOXYGLUCOSE POSITRON EMISSION TOMOGRAPHY 18F-FDG-PET has",
           "sha256": "22138a4c412f9654d3938ad693dbd2b318923db37da90f2a252550e23dd905d3"
-        }
-      ]
-    },
-    "study/100s/sentence/428af8d0a2ef0720c64f@428af8d0a2ef0720c64f22faa50dd19966a04c7fc885a1fe46a0c24080b845f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "In addition it is not cost-effective",
-      "sha256": "73dd9e7a7ea9d232e2535161ed5fa79cab3dc07e76d27ff7b23a680106434803",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1593",
-          "firstSix": "Although an intensive clinical evaluation to",
-          "sha256": "e35afd5dca6923911a6d5fdefc97c619ec12147c91ee9b72b3ba27cb360a2271"
         }
       ]
     },
@@ -519395,26 +519203,6 @@
         }
       ]
     },
-    "study/100s/row/9d8ab49f844ff7397eae@b1fbf3137d37950c3d0c22990402960e1cef55c47f7f42a3627bb1cf5782e949": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Even higher doses of 15 mg/kg",
-      "sha256": "b831e7f0dc2ece376723ee8ea74669d6c81aa639b533edf6d10f8be3b9bfc74b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2903",
-          "firstSix": "When ocular signs and symptoms occur",
-          "sha256": "5bfd1bab5cfa93d92cb1d691151d945028acc2330f0b258e68448f8b67b94c8c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1604",
-          "firstSix": "Warning signs include symptoms of amaurosis",
-          "sha256": "876c3df3f21ea3ff6b20f7b16d1109ada3576cb7f02871c8c9478ecdb1cfe6de"
-        }
-      ]
-    },
     "study/100s/sentence/07d7a1336edff2d2c34e@07d7a1336edff2d2c34eb732a733789049e31b8fa4ab741472689d4cf067cf0d": {
       "source": "Hazzard 8e",
       "locator": "p. 1593",
@@ -519432,12 +519220,6 @@
       "locator": "p. 1599",
       "firstSix": "The presence of dysrhythmia or contractures",
       "sha256": "c58de3d044d2872176b03f2e0162946d895c4a2d45daaeae402675446dbc08a0"
-    },
-    "study/100s/row/ac1dfff627bdbdbbc927@ac80f416268f78463b44003f9ba4ead686233f7d49a39a26a33a6d93641c3b38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "Third the syndrome may mimic severe",
-      "sha256": "173dbe88d047f666fedaf2d295eb0e6f3fa1c99bbe6e9db9838bd3a98bff10fd"
     },
     "study/100s/sentence/7f293454a0ae5a593167@7f293454a0ae5a593167550be84a368b8af1cf127a92f97e6d979ca207a63ab1": {
       "source": "Hazzard 8e",
@@ -519579,12 +519361,6 @@
         }
       ]
     },
-    "study/100s/row/ac1dfff627bdbdbbc927@a3823c8381a700655aa230ee3de36b836a0219dc88e2b21a099d402e4c6c4bec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "With conservative care the CK may",
-      "sha256": "c84f44e833438de28161dc8a5d9fb6ce716cbb09969668312fe0b3e8435a7721"
-    },
     "study/100s/row/dafa1d39da4ef9a3ad57@dafa1d39da4ef9a3ad574906346b6204d3229c95800307bebe20091d2bd41874": {
       "source": "Harrison 22e",
       "locator": "p. 2911",
@@ -519723,20 +519499,6 @@
         }
       ]
     },
-    "study/100s/sentence/587e869996d90e146301@587e869996d90e1463016efacc6ca9070eb4fe9d4b994a61b35854fbec46d99e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1602",
-      "firstSix": "Methotrexate is the only immunosuppressive agent",
-      "sha256": "14e3c7ae363e4e06cb50ae1a14b6c6c6662294403af4a203c09ee35a6c3b105e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1602",
-          "firstSix": "While there are case reports and",
-          "sha256": "46d9828672f441968232a2626bffd0cd60fdad4caed3dea417233f1980d4ddf5"
-        }
-      ]
-    },
     "study/100s/sentence/19efc4fd643d2e0e1975@19efc4fd643d2e0e19756b34d1ff69a8a87d2ad253702260f549f4e128c7e6c4": {
       "source": "Hazzard 8e",
       "locator": "p. 1598",
@@ -519809,12 +519571,6 @@
       "firstSix": "Typical findings include normal serum CK",
       "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
     },
-    "study/100s/row/ac1dfff627bdbdbbc927@c4c9bf9a722f1c37c6cbec44c8fa9af8f53ef5df1acf1dac0d49024bc7c26fe8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "Findings of an inflammatory myopathy are",
-      "sha256": "b02cde546909452e7b8c2d568c1f3fc5f5e4dcc83409130231daab4681225859"
-    },
     "study/100s/row/14d8d293815d338fcf27@14d8d293815d338fcf2714e84cc9d9b1e7873daf282efe9a6fd544c5da1b0785": {
       "source": "Hazzard 8e",
       "locator": "p. 1601",
@@ -519866,12 +519622,6 @@
       "locator": "p. 1602",
       "firstSix": "A course of steroids under these",
       "sha256": "1457a34cad7bd608eba49114d7cb921294d419c6ef880c66b1800f3857e13d7b"
-    },
-    "study/100s/row/20be642fd216396c40e0@2fbfbb55c3eca995bb852982efa75e2b0a177f7cdf30c86d459b59238e379c51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Most patients require an average of",
-      "sha256": "6c43da6ce169c21c7f56e35f133191287006f467ecac171d11a5f540691116b8"
     },
     "study/100s/sentence/8b2e761d3416a3179fd0@8b2e761d3416a3179fd0a0585506c1b8a3eeb6ed45f324e6e0f6bc3b40288f8f": {
       "source": "subspecialty/2023_paper.pdf",
@@ -520087,26 +519837,6 @@
       "firstSix": "Biopsy of the contralateral artery infrequently",
       "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
     },
-    "study/100s/sentence/f191d611af175c724bb8@f191d611af175c724bb88a1675f7eb6e921366104ccb06ef636aa2ba07580c5f": {
-      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
-      "locator": "section: Myocarditis",
-      "firstSix": "Suspicion of ICI-induced myocarditis should trigger",
-      "sha256": "d71b6e2c55a07f1eb0b706238bfee1fef0dcd8de56153d5c8b9ee07fa175777c",
-      "also": [
-        {
-          "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
-          "locator": "section: Myocarditis",
-          "firstSix": "In the analysis nearly all myocarditis",
-          "sha256": "a921760d3958fe534c7661d2286b5125b1c71d4f77e043313dcf48b3f079a191"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1593",
-          "firstSix": "Early myocardial involvement can be identified",
-          "sha256": "dd6e6fa4033d2b5eb7869492bffbe4c49685644168fce0a217799dac133c0c8f"
-        }
-      ]
-    },
     "study/100s/sentence/f90e9701ff8ff3955435@f90e9701ff8ff39554357cb7a57625d607592fbc2f714038620aad7131bb009a": {
       "source": "Hazzard 8e",
       "locator": "p. 1596",
@@ -520265,12 +519995,6 @@
       "firstSix": "Intravenous immunoglobulin has shown efficacy in",
       "sha256": "5694aaa1e29826e1096aca49aebbbe26ef198c5ad2d9912182fd43181853938c"
     },
-    "study/100s/sentence/f7d624ed1577bb60c371@f7d624ed1577bb60c3712cb32cd991b29321b571a49615cbc7c6df3f45ab2a2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Even higher doses of 15 mg/kg",
-      "sha256": "b831e7f0dc2ece376723ee8ea74669d6c81aa639b533edf6d10f8be3b9bfc74b"
-    },
     "study/100s/sentence/db1da76392bf715aa1e0@db1da76392bf715aa1e00679949314f93c9b053abf50544c9469c345b11b44cf": {
       "source": "Hazzard 8e",
       "locator": "p. 1601",
@@ -520374,12 +520098,6 @@
       "locator": "p. 1603",
       "firstSix": "The most prevalent symptoms include headache",
       "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec"
-    },
-    "study/100s/sentence/7c3878a21ad8ef57181c@7c3878a21ad8ef57181c15ed36e95831e2f0788a41a968c68b0d8b101229b7ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "The initial dose is maintained for",
-      "sha256": "b67f262c718dbb93c95abee4d86406cbe518b206e03a4b40fbd7575c8bd78a9d"
     },
     "study/100s/sentence/f9558a7ce6b8da068638@f9558a7ce6b8da068638ff7a8d2fc327a44d95050568510704f8f0aaf4044748": {
       "source": "Hazzard 8e",
@@ -520720,12 +520438,6 @@
       "locator": "PDF p. 12",
       "firstSix": "In the absence of consistent and",
       "sha256": "e63ad2dc0187e8aa3e95df364b965d08fbfeb0c7fee5a7479f97213912b67369"
-    },
-    "study/100s/row/20be642fd216396c40e0@edf3c6a681f33e4d42c1ab269911fdde893f150e4ba32c26ea7765128a28ea75": {
-      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "In patients with new-onset GCA GC",
-      "sha256": "2a26a692de6cdac7c5978b6476d06f6c8bae04a65720aa8663a9895c67da50e6"
     },
     "study/100s/sentence/b62daa6fc57a224722b8@b62daa6fc57a224722b837b73fb28ef6a9aea8c26a1f52b03354a5db7c5a1639": {
       "source": "guidelines/PubMed-37550004-2023-EULAR-Imaging-LVV-Update-abstract.xml",
@@ -521651,12 +521363,6 @@
         }
       ]
     },
-    "study/100s/row/20be642fd216396c40e0@c236d3a8312f6e8f8f386b7268071702e8393a5e518b81d8e823fc2bb8e5bbc9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "For patients with new-onset GCA who",
-      "sha256": "8750b08fc8e29c23f8b6362117333b8d309e1d84d515327231fe3317a1582606"
-    },
     "study/100s/sentence/7678b8ae393bdd0f625b@7678b8ae393bdd0f625b12565af5077baf8f4598ca31ac29534791502c4ce2f5": {
       "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -521670,12 +521376,6 @@
           "sha256": "39e7b27e283449e25264159cfcbbdd760819292a6c744bfe1109aa094299c2ef"
         }
       ]
-    },
-    "study/100s/row/20be642fd216396c40e0@71879857487e7d6f8e0433440376feb73149fcee59967e863dc8dd77bb1cd1f1": {
-      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 98",
-      "firstSix": "In adults treated with statin therapy",
-      "sha256": "26def68317fa420a7c90cb470d85735cdba4092cb5c0a1d6b0329c85927696c0"
     },
     "study/100s/sentence/08f0cb75c4224ad2ba9a@08f0cb75c4224ad2ba9ac42c1e443c645365389b5201f64bec88ec7d8dcec0f4": {
       "source": "Hazzard 8e",
@@ -521871,20 +521571,6 @@
       "firstSix": "In adults treated with statin therapy",
       "sha256": "26def68317fa420a7c90cb470d85735cdba4092cb5c0a1d6b0329c85927696c0"
     },
-    "study/100s/sentence/da34e9e9744660a7a8a9@da34e9e9744660a7a8a97a06bb746cb0444f008089cb062bb473c2b02243aa88": {
-      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "The 2018 recommendation defined major relapse",
-      "sha256": "74ffed5926463445349fbf7603f7c5697ba97ac259bf847fd9dc967d17573aae",
-      "also": [
-        {
-          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "In case of major relapse therapy",
-          "sha256": "d7527069c96c91a9ed52b93f523c12b35100fc4a83ae080cf8e5ac90e5e4f5af"
-        }
-      ]
-    },
     "study/100s/sentence/04251bec8a89c5b4bece@04251bec8a89c5b4bece44ce524b9c958b08cd8ed7a23c1bef77b1e593d44433": {
       "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -521928,12 +521614,6 @@
       "locator": "p. 1597",
       "firstSix": "This proximal myopathy from amyloid is",
       "sha256": "f3478fee9ce953a733ec361d845590a6467f314fe8c36720e84a768e66f20636"
-    },
-    "study/100s/row/ac1dfff627bdbdbbc927@c5b0b6ff79d09fcbe605b0ac5807a076d1c6085a143cff01b6ddc9d578f8f4da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "1598 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
-      "sha256": "99a02877f7e043a338263c6d2b72e0dabcdc88f471cd2bc60313f0c319c574f1"
     },
     "study/100s/row/ff041ebd4ff717add67d@b809ff82b0ecdc167fb0d664174abc7efd7186ec469a0ab5f89b3a83237fdf32": {
       "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
@@ -590971,6 +590651,804 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "study/100s/row/13a95501387d271463c4@41f8d4e1d58b593d329e686f08029c6ff451d4b0aba0f1747063aefee90b44c8": {
+      "source": "guidelines/PMC12344504-ACR-VF-2021-GCA-Takayasu-guideline-Maz-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "B.TreatmentRecommendation 8 In patients with newly",
+      "sha256": "db9bd48fa77ebe8ec019c742362cadaf8f5554ac32c79078e1271b582b10dcbb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2903",
+          "firstSix": "When ocular signs and symptoms occur",
+          "sha256": "5bfd1bab5cfa93d92cb1d691151d945028acc2330f0b258e68448f8b67b94c8c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1604",
+          "firstSix": "Warning signs include symptoms of amaurosis",
+          "sha256": "876c3df3f21ea3ff6b20f7b16d1109ada3576cb7f02871c8c9478ecdb1cfe6de"
+        }
+      ]
+    },
+    "study/100s/sentence/16501ed4189e7aef068f@16501ed4189e7aef068f57cfeb2da58710ab285cda9d0baf818d64197ca88f97": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Adrenal insufficiency may present with constitutional",
+      "sha256": "0509d8f301283d1bb9311e624a0d071e1d449208aeae5d156348d980834e5817"
+    },
+    "study/100s/sentence/ae076e9d719ec839a1ca@ae076e9d719ec839a1ca99dd6a66eabc28265dda70892ae063af64bc1f4d9813": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The use of both upadacitinib and",
+      "sha256": "91b940b320d7d398338d0a1b8b4e83858c1acd5e4d74deb790272cfb23725f13"
+    },
+    "study/100s/sentence/fa144099ea4ff51330bd@fa144099ea4ff51330bdb534e85821e88d74d3bded87bc23a2973b7a1e75a522": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Recommendations on diagnosis and therapy of",
+      "sha256": "4b5f0ce8cd5ea394ec3f11da5c8100697392e70c2b775da33301ba918e67ffe9"
+    },
+    "study/100s/sentence/8a930e4c53daea5310b4@8a930e4c53daea5310b471231ed2d1b7a01cd3607ac53bef4c6bb175d28950b5": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 98",
+      "firstSix": "Patients who experience statinassociated rhabdomyolysis may",
+      "sha256": "6a6caf8f805e44f44740679bd3a1d4f4dbb585c1785d6f24294dc34f065e7046"
+    },
+    "question/mcq-862c68200e590f0e00fe347c/option/0@cd97b332cc2de646616d17ca291fe3e24ba38335d4be2e80074d0b92afcd3f1a": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Adrenal insufficiency may present with constitutional",
+      "sha256": "0509d8f301283d1bb9311e624a0d071e1d449208aeae5d156348d980834e5817",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Summary of Recommendations",
+          "firstSix": "R 2.7 If confirmation of recovery",
+          "sha256": "16fc53ecce074f8eb8be6ec9b117eba3deb90428a9e0c9b495d911c1ca7e43e5"
+        }
+      ]
+    },
+    "study/100s/row/5ce59114934a5c134f28@790b2352a8152857bf0964e9d35aec7420457775d261381a967c91b8fed3a5c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "There may be a profound weakness",
+      "sha256": "8ae6fe54a18a4d6f697712f31cb57a170caf7474851056677a6bd39406c19f3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1597",
+          "firstSix": "Second acute alcoholic myopathy is associated",
+          "sha256": "f197e63ad698d51d16d5dfa0881a1c6d76ea457965df22a0fbde3077dfd6c1ce"
+        }
+      ]
+    },
+    "question/mcq-cfe01ba290518f68475f0111/option/0@3c4e849dcc3d56479c97d53cba163cf51494f0fa82f86e3950f970b3dfa9eb87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "An initial negative biopsy occurs in",
+      "sha256": "1900ff5e441b9c6d6f29708ee539dbe3b03f985a0647bd61960f044145a75663",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1605",
+          "firstSix": "Biopsy of the contralateral artery infrequently",
+          "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
+        }
+      ]
+    },
+    "question/mcq-1e7d61b70e35eee8f111ee7d/option/2@52c59da6496e99feb041bba35a1cefa08242fa9ee9b9385ebe099c5881392ce8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "Magnetic resonance MR or CT angiography",
+      "sha256": "fe48da25b4580bbda0c160a24f91d199035c10d7c48cd4b9e248f3fd59624f16"
+    },
+    "study/100s/row/13a95501387d271463c4@b1fbf3137d37950c3d0c22990402960e1cef55c47f7f42a3627bb1cf5782e949": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Even higher doses of 15 mg/kg",
+      "sha256": "b831e7f0dc2ece376723ee8ea74669d6c81aa639b533edf6d10f8be3b9bfc74b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2903",
+          "firstSix": "When ocular signs and symptoms occur",
+          "sha256": "5bfd1bab5cfa93d92cb1d691151d945028acc2330f0b258e68448f8b67b94c8c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1604",
+          "firstSix": "Warning signs include symptoms of amaurosis",
+          "sha256": "876c3df3f21ea3ff6b20f7b16d1109ada3576cb7f02871c8c9478ecdb1cfe6de"
+        }
+      ]
+    },
+    "study/100s/row/5ce59114934a5c134f28@ac80f416268f78463b44003f9ba4ead686233f7d49a39a26a33a6d93641c3b38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "Third the syndrome may mimic severe",
+      "sha256": "173dbe88d047f666fedaf2d295eb0e6f3fa1c99bbe6e9db9838bd3a98bff10fd"
+    },
+    "question/mcq-b278a02fd7eb7f2e75f74912/trap@9c46ccd469e5c8cb7cac1f44a6d7b5609b2ff99aba51279b2e34a1e83d3ad12a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "The predominant inflammatory infiltrate is seen",
+      "sha256": "9701230efca16e5ff808d24a86f81cb2ae7b04b5527ad9f1f209f8efb1d651e9"
+    },
+    "question/mcq-12c69c59f425d3c5e2eb601a/trap@5f1cc9ddb3c09ce9693bf05e29e5f280aebf0dc8247489df69e4c44fa29ad03b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "A mild symmetric nonerosive polyarthritis of",
+      "sha256": "7988f0140fd45302480e06710a040eb8784acc96294cf6355c089a5b55d02d6c"
+    },
+    "question/mcq-72095c898a683d869eca5473/option/3@9b12bc8a72b3a2bfbe8eb19a0f1d2574cb53aa7ad17c48d0d086a5dab15e4dd7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2015",
+      "firstSix": "Admission to the coronary care unit",
+      "sha256": "14f9d105141f17355c93435ed185e363f141f6c68617b385bd6bd9fbb6ecfff3"
+    },
+    "question/mcq-d9237aba5608ead24fbab02e/trap@317ff5ac3bf14478faa034c64534e46db01797e75c15fc4cf7a06bb1dfa7986e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Rheumatoid factor and antinuclear antibody testing",
+      "sha256": "618d77d8909e3c1401474f0d6989878f330ada6b43caa1c51c7fb5808f57dec0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "Normochromic normocytic anemia during active disease",
+          "sha256": "9b25b917b8581df5277c07c9a90ab493005204890331d1b08fac2625d12fd865"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "CK levels are normal but EMG",
+          "sha256": "b3ce7a538669e615a2582cbadd13f6410482a6a9279bbf7634fc683560b880d2"
+        }
+      ]
+    },
+    "study/100s/row/5ce59114934a5c134f28@a3823c8381a700655aa230ee3de36b836a0219dc88e2b21a099d402e4c6c4bec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "With conservative care the CK may",
+      "sha256": "c84f44e833438de28161dc8a5d9fb6ce716cbb09969668312fe0b3e8435a7721"
+    },
+    "question/mcq-862c68200e590f0e00fe347c/option/0@6d156a6f3e8108d4f46ac845fbd78fed7a09839375f8a7c091a6c640d2053744": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Adrenal insufficiency may present with constitutional",
+      "sha256": "0509d8f301283d1bb9311e624a0d071e1d449208aeae5d156348d980834e5817",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Summary of Recommendations",
+          "firstSix": "R 2.7 If confirmation of recovery",
+          "sha256": "16fc53ecce074f8eb8be6ec9b117eba3deb90428a9e0c9b495d911c1ca7e43e5"
+        }
+      ]
+    },
+    "study/100s/sentence/96a233109ea3131f1b1a@96a233109ea3131f1b1a6c6f68fd30d89fc02f54313ba42f2808cc594826b311": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "R 2.7 If confirmation of recovery",
+      "sha256": "16fc53ecce074f8eb8be6ec9b117eba3deb90428a9e0c9b495d911c1ca7e43e5"
+    },
+    "question/mcq-d3211b6d766fd7cff9ab9ddd/option/1@9ac31b85fbb3159a2c9313837c3b3c3fb23b2ac8a97eeaa784df44b9f1afbae6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2382",
+      "firstSix": "Marked hyper kalemia is particularly common",
+      "sha256": "7cda2c5f53c76734193e94cd4f2224516b0d3040ad47764c7d95bc412df25d92",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2384",
+          "firstSix": "Early and aggressive volume repletion is",
+          "sha256": "1bf956470ac01e8aa0f85cb96137cef8bd14415d2fdb084b8b7db10cac72ed04"
+        }
+      ]
+    },
+    "study/100s/sentence/64e6d2004d98bd72bfb8@64e6d2004d98bd72bfb8e439061035108dc02eb1b45fa47da607711429399847": {
+      "source": "Harrison 22e",
+      "locator": "p. 2382",
+      "firstSix": "Marked hyper kalemia is particularly common",
+      "sha256": "7cda2c5f53c76734193e94cd4f2224516b0d3040ad47764c7d95bc412df25d92"
+    },
+    "study/100s/sentence/9713ec86e7ea544d284e@9713ec86e7ea544d284e311d186c3a3ff78fe76186ee6ca411980105162baa59": {
+      "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Patients with renal or",
+      "sha256": "7cb29163d248d9f5c184c035131236a5d83eeb2c8f16f33641ff655d34b6802d",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Other Lipid-Lowering Drugs fibrates gemfibrozil Digitalis",
+          "sha256": "63b05538eb65637aa732e5fe22d639b09e5d8fa3e8da4584aaaadd2087dd297a"
+        }
+      ]
+    },
+    "question/mcq-d3211b6d766fd7cff9ab9ddd/option/1@2db7420f0ca25fca23ea16f13bee41d6187f7a0448dbfb2fc7d3ae147f6ecffc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "With conservative care the CK may",
+      "sha256": "c84f44e833438de28161dc8a5d9fb6ce716cbb09969668312fe0b3e8435a7721"
+    },
+    "study/100s/sentence/148f9f017686ff9b608f@148f9f017686ff9b608fd3c8708fec461f69d55ce3f37a725544681280bd2bc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1602",
+      "firstSix": "Methotrexate is the only immunosuppressive agent",
+      "sha256": "14e3c7ae363e4e06cb50ae1a14b6c6c6662294403af4a203c09ee35a6c3b105e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1594",
+          "firstSix": "Special considerations in older people before",
+          "sha256": "1cda654c6db89c5cfa4ef4ea0e0ad592fe5375938bd358fb77fec2c306c4479c"
+        }
+      ]
+    },
+    "study/100s/row/5ce59114934a5c134f28@c4c9bf9a722f1c37c6cbec44c8fa9af8f53ef5df1acf1dac0d49024bc7c26fe8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Findings of an inflammatory myopathy are",
+      "sha256": "b02cde546909452e7b8c2d568c1f3fc5f5e4dcc83409130231daab4681225859"
+    },
+    "study/100s/row/d0ee3c83cf0e49998fec@2fbfbb55c3eca995bb852982efa75e2b0a177f7cdf30c86d459b59238e379c51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Most patients require an average of",
+      "sha256": "6c43da6ce169c21c7f56e35f133191287006f467ecac171d11a5f540691116b8"
+    },
+    "study/100s/sentence/7da61a668be3a9460fe8@7da61a668be3a9460fe82a60942e6fc7d50f4c358529f00df01c4e7ba1142417": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 94",
+      "firstSix": "Before concluding that such symptoms are",
+      "sha256": "dfad4d021bb1687048605e1097e31f63e243e422ec39a3e1079f1293eaac7de1",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 94",
+          "firstSix": "Hypothyroidism 6",
+          "sha256": "9ae2730f03245f5662337546fef3b3d221f64e4169f9c250f493cb06ebcba115"
+        }
+      ]
+    },
+    "question/mcq-d3211b6d766fd7cff9ab9ddd/opening@f4a250859e4c162ab4bc4af8e45446c1a6aa1f44c15ca64a2bb499a559737cde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "There may be a profound weakness",
+      "sha256": "8ae6fe54a18a4d6f697712f31cb57a170caf7474851056677a6bd39406c19f3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2384",
+          "firstSix": "Early and aggressive volume repletion is",
+          "sha256": "1bf956470ac01e8aa0f85cb96137cef8bd14415d2fdb084b8b7db10cac72ed04"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1598",
+          "firstSix": "1598 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
+          "sha256": "99a02877f7e043a338263c6d2b72e0dabcdc88f471cd2bc60313f0c319c574f1"
+        }
+      ]
+    },
+    "study/100s/sentence/a6ca7b7bb1b9d046f801@a6ca7b7bb1b9d046f80182c9c7d50bbee5768925526f63fa8beb8a3a455a9fd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "In addition it is not cost-effective",
+      "sha256": "73dd9e7a7ea9d232e2535161ed5fa79cab3dc07e76d27ff7b23a680106434803"
+    },
+    "study/100s/sentence/7d5ddc04eab3786388c0@7d5ddc04eab3786388c063615b117b7158e6efdb5a4ac29e87ae3401a54af6c0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2274",
+      "firstSix": "E DIAGNOSIS The hallmark of the",
+      "sha256": "2fcce13bf7cd26e598d68c06927c1ec9e23801546f90f33bbce44a0a6a495e6a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2275",
+          "firstSix": "TREATMENT Hypoventilation Nocturnal noninvasive positive-pressure ventilation",
+          "sha256": "31d1460cc5b51848e24802f3f7234b8a895bd88a6153013d7a4f64081c02e06c"
+        }
+      ]
+    },
+    "question/mcq-8526e55308f14f25347a602d/option/2@bc8c70cafd33d1b3d4bb31589c2384bcc1ff4e54a0afae7787c71637e98d8c4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2274",
+      "firstSix": "E DIAGNOSIS The hallmark of the",
+      "sha256": "2fcce13bf7cd26e598d68c06927c1ec9e23801546f90f33bbce44a0a6a495e6a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2275",
+          "firstSix": "TREATMENT Hypoventilation Nocturnal noninvasive positive-pressure ventilation",
+          "sha256": "31d1460cc5b51848e24802f3f7234b8a895bd88a6153013d7a4f64081c02e06c"
+        }
+      ]
+    },
+    "study/100s/sentence/0779e2c9bfa4c6600c68@0779e2c9bfa4c6600c68323c4ccc5e26861183c26b9b59f4ff8d3b11168ccdca": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Early and aggressive volume repletion is",
+      "sha256": "1bf956470ac01e8aa0f85cb96137cef8bd14415d2fdb084b8b7db10cac72ed04",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1597",
+          "firstSix": "With conservative care the CK may",
+          "sha256": "c84f44e833438de28161dc8a5d9fb6ce716cbb09969668312fe0b3e8435a7721"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1598",
+          "firstSix": "1598 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
+          "sha256": "99a02877f7e043a338263c6d2b72e0dabcdc88f471cd2bc60313f0c319c574f1"
+        }
+      ]
+    },
+    "question/mcq-7a9040756ef9905402192678/opening@2fac6febcd52e7b8b00d3f145ca8a4dc3128727ba8dc96c3be0eb303362602de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1597",
+          "firstSix": "Therapy for steroid myopathy involves steroid",
+          "sha256": "6e9978db3f4915db5c10f735110a06689b3d84ad14b303b1a3b19fdee5873731"
+        }
+      ]
+    },
+    "question/mcq-cfe01ba290518f68475f0111/option/0@ad9f80ab64d08bd7cf4789e87712afc4aca548c0c20438203062470c517096f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Biopsy of the contralateral artery infrequently",
+      "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
+    },
+    "question/mcq-72095c898a683d869eca5473/option/3@7a1670770eeead4ef68ba37a1258935ffa4a8f07a1ee6dd6df8268b960c63447": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: General panel recommendations",
+      "firstSix": "Factors that may cause clinicians to",
+      "sha256": "7492b9463983fbc45918492ad8d81a3fe384dce04ff446a24a9d464a9c729860"
+    },
+    "question/mcq-8526e55308f14f25347a602d/option/2@abc493baa25d9f7384a6c3aa77728ef4be0187b10fe619e51292619941b14c75": {
+      "source": "Harrison 22e",
+      "locator": "p. 2274",
+      "firstSix": "E DIAGNOSIS The hallmark of the",
+      "sha256": "2fcce13bf7cd26e598d68c06927c1ec9e23801546f90f33bbce44a0a6a495e6a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2275",
+          "firstSix": "TREATMENT Hypoventilation Nocturnal noninvasive positive-pressure ventilation",
+          "sha256": "31d1460cc5b51848e24802f3f7234b8a895bd88a6153013d7a4f64081c02e06c"
+        }
+      ]
+    },
+    "study/100s/sentence/f23956e00df8d03ddd25@f23956e00df8d03ddd258b6b212639d7992c29451ec8370322eaa025b51f8d67": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Myocarditis",
+      "firstSix": "Suspicion of ICI-induced myocarditis should trigger",
+      "sha256": "d71b6e2c55a07f1eb0b706238bfee1fef0dcd8de56153d5c8b9ee07fa175777c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1593",
+          "firstSix": "Early myocardial involvement can be identified",
+          "sha256": "dd6e6fa4033d2b5eb7869492bffbe4c49685644168fce0a217799dac133c0c8f"
+        }
+      ]
+    },
+    "study/100s/sentence/fa848f206a96056ed6bc@fa848f206a96056ed6bcb64496dcda05087a5b8368180fa824ea462cc067bbbf": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Recommendations on diagnosis and therapy of",
+      "sha256": "4b5f0ce8cd5ea394ec3f11da5c8100697392e70c2b775da33301ba918e67ffe9"
+    },
+    "question/mcq-fd815884857e83af4e0f4d20/current-practice@7d1c491c1eb9d27ccba241db36ac3dde3d2555dbeb29586768d951a74449530c": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Adjunctive therapy with an IL-6R inhibitor",
+      "sha256": "c66ca08681b2ac2e1a1d1adb7efbfbd6a8158fc6772ece393ab7f7290023b020",
+      "also": [
+        {
+          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Methotrexate may be used as an",
+          "sha256": "18b5a780ffa7c898b7188473851071e0c37e199e267703889b7cfdf60cfc4e48"
+        }
+      ]
+    },
+    "question/mcq-12c69c59f425d3c5e2eb601a/trap@26f32671f43ad502844520f08b90067470e649f8cae1526e70838511d0e78fec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "A mild symmetric nonerosive polyarthritis of",
+      "sha256": "7988f0140fd45302480e06710a040eb8784acc96294cf6355c089a5b55d02d6c"
+    },
+    "question/mcq-b278a02fd7eb7f2e75f74912/trap@e89acea46463a7bc7f09af984e3f180e90586b64cb26eecd4e6d782fb595e991": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "The predominant inflammatory infiltrate is seen",
+      "sha256": "9701230efca16e5ff808d24a86f81cb2ae7b04b5527ad9f1f209f8efb1d651e9"
+    },
+    "question/mcq-d9237aba5608ead24fbab02e/trap@e7ac67edcd8afb779f3109839fccc44e7095876bb7d581288485038e38b1801b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Rheumatoid factor and antinuclear antibody testing",
+      "sha256": "618d77d8909e3c1401474f0d6989878f330ada6b43caa1c51c7fb5808f57dec0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "Normochromic normocytic anemia during active disease",
+          "sha256": "9b25b917b8581df5277c07c9a90ab493005204890331d1b08fac2625d12fd865"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "CK levels are normal but EMG",
+          "sha256": "b3ce7a538669e615a2582cbadd13f6410482a6a9279bbf7634fc683560b880d2"
+        }
+      ]
+    },
+    "study/100s/sentence/2dcbb9f46a841bf10c27@2dcbb9f46a841bf10c275ad79cea032815ad5412089104b53ec9a11a211353f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "The initial dose is maintained for",
+      "sha256": "b67f262c718dbb93c95abee4d86406cbe518b206e03a4b40fbd7575c8bd78a9d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1605",
+          "firstSix": "Initial doses of 1 mg/kg eg",
+          "sha256": "078e10ec056c21c1200105e1137590d7f13b99b1ba4a6a9f3bd5a1aa86fb9733"
+        }
+      ]
+    },
+    "question/mcq-72095c898a683d869eca5473/option/0@03c7a53609173ec5228b1c7375c640204b247a6e7fabea92f2b28f49a629a1b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "Early myocardial involvement can be identified",
+      "sha256": "dd6e6fa4033d2b5eb7869492bffbe4c49685644168fce0a217799dac133c0c8f"
+    },
+    "study/100s/sentence/c4e5f6b3f27076c6be2c@c4e5f6b3f27076c6be2c3d4629172b1f05446543c88153a2594819b941f18ffd": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: General panel recommendations",
+      "firstSix": "Factors that may cause clinicians to",
+      "sha256": "7492b9463983fbc45918492ad8d81a3fe384dce04ff446a24a9d464a9c729860",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3633",
+          "firstSix": "Following the patient with spirometry with",
+          "sha256": "5fd147c2ac29b4c9053d612ce3c0bf1232c1efd4276b5a1219f61a5a85b6478f"
+        }
+      ]
+    },
+    "study/100s/sentence/b1b3cc6c81bec631b9bc@b1b3cc6c81bec631b9bca99e65e9a2d81d80ebe03c8071d606413230be4328a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1594",
+      "firstSix": "Special considerations in older people before",
+      "sha256": "1cda654c6db89c5cfa4ef4ea0e0ad592fe5375938bd358fb77fec2c306c4479c"
+    },
+    "question/mcq-fd815884857e83af4e0f4d20/current-practice@d972459b9f72d38c86c2e611bcaa16575705688cb5fe4c24c81494dcd416dae9": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Adjunctive therapy with an IL-6R inhibitor",
+      "sha256": "c66ca08681b2ac2e1a1d1adb7efbfbd6a8158fc6772ece393ab7f7290023b020",
+      "also": [
+        {
+          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Methotrexate may be used as an",
+          "sha256": "18b5a780ffa7c898b7188473851071e0c37e199e267703889b7cfdf60cfc4e48"
+        }
+      ]
+    },
+    "study/100s/row/5ce59114934a5c134f28@296f1397697edb5567a75c81a656cfcf2a29b35460522e3235a5e5a2dc846e49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "1598 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
+      "sha256": "99a02877f7e043a338263c6d2b72e0dabcdc88f471cd2bc60313f0c319c574f1"
+    },
+    "study/100s/sentence/9e740b0063adba9d66a2@9e740b0063adba9d66a27ddd0ce5c22c076ef236203b5246aa795343e365118a": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 92",
+      "firstSix": "In adults with clinical ASCVD who",
+      "sha256": "3613e964224d0a268ad01921192395495e9f820e564c4f712d5c924953836d64"
+    },
+    "study/100s/row/d0ee3c83cf0e49998fec@edf3c6a681f33e4d42c1ab269911fdde893f150e4ba32c26ea7765128a28ea75": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In patients with new-onset GCA GC",
+      "sha256": "2a26a692de6cdac7c5978b6476d06f6c8bae04a65720aa8663a9895c67da50e6"
+    },
+    "study/100s/sentence/c6b9aa8edb9dabc5124c@c6b9aa8edb9dabc5124ca9aeb1685b1c754d67b030b94a34e282d9e699af20aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Biopsy of the contralateral artery infrequently",
+      "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
+    },
+    "study/100s/sentence/79c0a2f40da2fbc0a924@79c0a2f40da2fbc0a924e627c0ccaff8ec6a0f1592171529804a648e6fdbf995": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Myocarditis",
+      "firstSix": "Suspicion of ICI-induced myocarditis should trigger",
+      "sha256": "d71b6e2c55a07f1eb0b706238bfee1fef0dcd8de56153d5c8b9ee07fa175777c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2015",
+          "firstSix": "Therapy with high-dose glucocorticoids should be",
+          "sha256": "69e1621decc86409f0644a026df87bc1c9bf52c955d7de43523e0bf80d3fb876"
+        }
+      ]
+    },
+    "question/mcq-d9237aba5608ead24fbab02e/trap@d208830899e03bbd5d5f96dc86ddb7b01034188f34958d60df0a47e3237cc12a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Rheumatoid factor and antinuclear antibody testing",
+      "sha256": "618d77d8909e3c1401474f0d6989878f330ada6b43caa1c51c7fb5808f57dec0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "Normochromic normocytic anemia during active disease",
+          "sha256": "9b25b917b8581df5277c07c9a90ab493005204890331d1b08fac2625d12fd865"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "CK levels are normal but EMG",
+          "sha256": "b3ce7a538669e615a2582cbadd13f6410482a6a9279bbf7634fc683560b880d2"
+        }
+      ]
+    },
+    "question/mcq-99d3765d58a250cd421c1ec0/option/3@fdb0bab93a5ec6c61fe8887dd23b2d4524a8388ed738cd388958e04d9df378b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Disease manifestations are generally the result",
+      "sha256": "f027f2e7b35e389207641e88270de09f21f087a1eaea35b58af7d124494e8c40",
+      "also": [
+        {
+          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "The 2018 recommendation defined major relapse",
+          "sha256": "74ffed5926463445349fbf7603f7c5697ba97ac259bf847fd9dc967d17573aae"
+        },
+        {
+          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "In patients with new-onset GCA GC",
+          "sha256": "2a26a692de6cdac7c5978b6476d06f6c8bae04a65720aa8663a9895c67da50e6"
+        }
+      ]
+    },
+    "question/mcq-1e7d61b70e35eee8f111ee7d/option/2@5fb2ac152f72a99868d4cb15c30ee936958928c2d21e2c0f78a64a5d03acb104": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Treatment The risk of acute visual",
+      "sha256": "8272f8db6567ed43614f220542a95dbd7d9b9e444ba84bd41fdd88322edb6da9"
+    },
+    "study/100s/sentence/52f1fa0a812eaa3be292@52f1fa0a812eaa3be292ce40b3a62a1287b9dd34ef16b0ee0a20cbdf15ff6e0e": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "In the absence of long-term data",
+      "sha256": "390252b32ea6e7524b3f91e0c500c5f074f55ad060e94aa8fba1224a1bfe62b7"
+    },
+    "study/100s/sentence/b29fb3729db1d8ab478e@b29fb3729db1d8ab478eff0e27120490c98db6ebc4726c9b729880d81afc38d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2911",
+      "firstSix": "Thus enhanced vigilance for underlying cancer",
+      "sha256": "7bda12e6e8e3e2e742b7fb097bd785c76cbb94eedf2e5824252d576f1a103714",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1594",
+          "firstSix": "Patients with seronegative and anti-HMGCR-positive IMNM",
+          "sha256": "d63eaff6af87826f13d6d2c6c2ea8c75853a5a2a9f45e5f6ac111ae8be6080e5"
+        }
+      ]
+    },
+    "study/100s/row/d0ee3c83cf0e49998fec@66ab2fddaf801011868248ab2dfef5e2b216076aad45910fc6cfe6078a8cc05c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1606",
+      "firstSix": "Twenty to fifty percent of patients",
+      "sha256": "c02fdd79c5f8a23635d672a0b8d78184afa842ade28a1848c81a81b490349b3f"
+    },
+    "question/mcq-7a9040756ef9905402192678/option/1@3bc9a513012bb1deccccc33c26e8c8ce19ada787f164d55242c40dd70c49ff43": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "As the total daily glucocorticoid dose",
+      "sha256": "504dd31fbc293ea9718ba6b08463ed24206f56e26f0aff0cf1c275c275b571d3"
+    },
+    "study/100s/sentence/1ac756fdc6722f0a3634@1ac756fdc6722f0a3634b6e29a76e3f2227e9541109a2c9c7f298b93f1c4b041": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 98",
+      "firstSix": "Patients who experience statinassociated rhabdomyolysis may",
+      "sha256": "6a6caf8f805e44f44740679bd3a1d4f4dbb585c1785d6f24294dc34f065e7046"
+    },
+    "study/100s/row/13a95501387d271463c4@206b55697d14b5d409a7dbb445168c73214d65328ab3646cbe512377d08b45d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Initial doses of 1 mg/kg eg",
+      "sha256": "078e10ec056c21c1200105e1137590d7f13b99b1ba4a6a9f3bd5a1aa86fb9733",
+      "also": [
+        {
+          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "There remains consensus that patients with",
+          "sha256": "5f90cea4b8a5f5884b3349becaf274e36558ec8471a0912dd0065866fd8918cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1605",
+          "firstSix": "The initial dose is maintained for",
+          "sha256": "b67f262c718dbb93c95abee4d86406cbe518b206e03a4b40fbd7575c8bd78a9d"
+        }
+      ]
+    },
+    "question/mcq-8526e55308f14f25347a602d/option/2@7e783a1e0c3ba851002b2f6a37793a3ecd7cb34434aa152c867b938da12d9cf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "In evaluating cardiopulmonary symptoms in an",
+      "sha256": "6defd22eb31f42f1f2a434f10a13d8b9a5117fd00df9c494683aedd87eb4d475"
+    },
+    "question/mcq-d3211b6d766fd7cff9ab9ddd/opening@00fe1aa6697e61ac0abbf236a8f4eada35da441b0f35498b71b6240d9998fe45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "There may be a profound weakness",
+      "sha256": "8ae6fe54a18a4d6f697712f31cb57a170caf7474851056677a6bd39406c19f3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2384",
+          "firstSix": "Early and aggressive volume repletion is",
+          "sha256": "1bf956470ac01e8aa0f85cb96137cef8bd14415d2fdb084b8b7db10cac72ed04"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1598",
+          "firstSix": "1598 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
+          "sha256": "99a02877f7e043a338263c6d2b72e0dabcdc88f471cd2bc60313f0c319c574f1"
+        }
+      ]
+    },
+    "study/100s/row/d0ee3c83cf0e49998fec@c236d3a8312f6e8f8f386b7268071702e8393a5e518b81d8e823fc2bb8e5bbc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "For patients with new-onset GCA who",
+      "sha256": "8750b08fc8e29c23f8b6362117333b8d309e1d84d515327231fe3317a1582606"
+    },
+    "question/mcq-72095c898a683d869eca5473/option/0@925fb69ad77cf7e441206f96be335bfa78e73b8c3a4fff6e112513e20066acb5": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Myocarditis",
+      "firstSix": "Suspicion of ICI-induced myocarditis should trigger",
+      "sha256": "d71b6e2c55a07f1eb0b706238bfee1fef0dcd8de56153d5c8b9ee07fa175777c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2917",
+          "firstSix": "The immune checkpoint inhibitor should be",
+          "sha256": "28cf503dfc1eb324fbb93942f06772d1b4e0a311887619e6c47ead2183267838"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2015",
+          "firstSix": "Therapy with high-dose glucocorticoids should be",
+          "sha256": "69e1621decc86409f0644a026df87bc1c9bf52c955d7de43523e0bf80d3fb876"
+        }
+      ]
+    },
+    "question/mcq-7a9040756ef9905402192678/opening@d33be37c0978344f84f6e8ee308a7987fa19812795cd581b68a3993f3df72651": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1597",
+          "firstSix": "Therapy for steroid myopathy involves steroid",
+          "sha256": "6e9978db3f4915db5c10f735110a06689b3d84ad14b303b1a3b19fdee5873731"
+        }
+      ]
+    },
+    "study/100s/sentence/df5000b1f76feaf00878@df5000b1f76feaf008780e8d8fcc2e79c238832432ca59add0012fa92cdd1ca5": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Neurological toxicity panel recommendations",
+      "firstSix": "Pyridostigmine may be considered starting at",
+      "sha256": "fe4f1148534f1e7f8c778f0ef315078216a64ec978c7b6920f768611abbd1752",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3633",
+          "firstSix": "The mainstay of treatment for ICI-associated",
+          "sha256": "20fc6f449684de392637d7dea538338e6304f34a91280db4d87c5417e1229978"
+        }
+      ]
+    },
+    "study/100s/sentence/beb255cd56397f9cdd4a@beb255cd56397f9cdd4a5acebc24fc282b2784dbf45be4446813861efe3d447f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2274",
+      "firstSix": "E DIAGNOSIS The hallmark of the",
+      "sha256": "2fcce13bf7cd26e598d68c06927c1ec9e23801546f90f33bbce44a0a6a495e6a"
+    },
+    "study/100s/sentence/2154b25f0fa080d4e4ed@2154b25f0fa080d4e4ed4d4ee4baf17f7424e2eaae1b319c92e4ae63c4da9c27": {
+      "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Table 4 Other Potentially Significant Drug",
+      "sha256": "5008da1549fdaef1dffdf7caf6889e209eccaa35ea1cb2954988ebbaaa9b3abb"
+    },
+    "study/100s/sentence/ee9bc9db8a36123bd1a4@ee9bc9db8a36123bd1a49b43ea7a4574769c68a6343adb7660e2617c30b8be6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Early and aggressive volume repletion is",
+      "sha256": "1bf956470ac01e8aa0f85cb96137cef8bd14415d2fdb084b8b7db10cac72ed04",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2380",
+          "firstSix": "Red or brown urine may be",
+          "sha256": "48b17e94293f650970ce40219b944493131d74a24acbbb22fe8962d06d1845b5"
+        }
+      ]
+    },
+    "study/100s/sentence/d7241894186c3e9edb37@d7241894186c3e9edb37252e6989330f8d6825eb9cf66b7b2895be42d4f6a786": {
+      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The 2018 recommendation defined major relapse",
+      "sha256": "74ffed5926463445349fbf7603f7c5697ba97ac259bf847fd9dc967d17573aae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1605",
+          "firstSix": "Initial doses of 1 mg/kg eg",
+          "sha256": "078e10ec056c21c1200105e1137590d7f13b99b1ba4a6a9f3bd5a1aa86fb9733"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1605",
+          "firstSix": "Even higher doses of 15 mg/kg",
+          "sha256": "b831e7f0dc2ece376723ee8ea74669d6c81aa639b533edf6d10f8be3b9bfc74b"
+        }
+      ]
+    },
+    "study/100s/sentence/b5b7e47f37f84a3536e5@b5b7e47f37f84a3536e5a89abedb02ad28531672ff8fb700d98850630c56fb57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "There is agreement that the statin",
+      "sha256": "02aad2ccd7ad6b1fb86db29dc11198badbb89a70bf349e25c4096d62b501c5d1"
+    },
+    "study/100s/sentence/7647e30626f1d30650ac@7647e30626f1d30650ac1c98c02f852b9b8db38eed130e998c20e7a877ae6601": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
+      "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "If an established or impending adrenal",
+          "sha256": "3ae442505fe88e959d8b19429271d7317a72cae5bf7f33e2ad24593cf9517679"
+        }
+      ]
+    },
+    "study/100s/row/5ce59114934a5c134f28@a6dff8b256ff45db896c55c2f70ad72ff9732121eac60d36d9c7710cc0931320": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Early and aggressive volume repletion is",
+      "sha256": "1bf956470ac01e8aa0f85cb96137cef8bd14415d2fdb084b8b7db10cac72ed04",
+      "also": [
+        {
+          "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
+          "locator": "section: Introduction",
+          "firstSix": "Precipitation of myoglobin in the renal",
+          "sha256": "7c69d13806c7490c655afd91a8a690fdd563e4afc59fd79c9659ea1af2072c2e"
+        }
+      ]
+    },
     "question/mcq-f1f0bd47bd20ae24a96a6fa3/current-practice@f9ec4074e4d6f56d0b9573d6ffef6dc85a1ffdc28819b6e4cb0ceb7ec30dbeda": {
       "source": "Harrison 22e",
       "locator": "p. 664",
@@ -609730,8 +610208,8 @@
       "change": "0f4d2e0c1f5398a095e7e38f2cfd6251302514691962d296c1dc566b6790d1f8"
     },
     "question/mcq-12c69c59f425d3c5e2eb601a": {
-      "issue": "explanation-contrast",
-      "change": "14d3cea846efe8b45de9749ddc0ec9fcc4c8098e2f64c2c03e13e19f8b4e23a2"
+      "issue": "t14-2712/s100/mcq-12c69c59f425d3c5e2eb601a",
+      "change": "7496d1de2edc677f2135f795ce7ab26c8073a44438163da7c5539c3e8b476133"
     },
     "question/mcq-12ca30e551ce7a1a86471d9c": {
       "issue": "past-2612/st60/mcq-12ca30e551ce7a1a86471d9c",
@@ -610922,8 +611400,8 @@
       "change": "05fdbd21f20ac2f12a293d62cc2baa5e8daf64c9a1e9ab5cdb5100a446715c8f"
     },
     "question/mcq-1e7d61b70e35eee8f111ee7d": {
-      "change": "9e3a7c923e1fb22c60c64c67bffd2fdc4f03470b69a10990a234bd46a5a320fc",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s100/mcq-1e7d61b70e35eee8f111ee7d",
+      "change": "e607394ecdb896f36dc39bb51c0cb16156522dc3de31704525d6a825cd5cde21"
     },
     "question/mcq-1e893ca9cafc19e3704d095d": {
       "change": "43cda53d7a8f6c9e080b263976710730d1af2e2929aa84b54d9896503465893d",
@@ -620118,8 +620596,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-72095c898a683d869eca5473": {
-      "issue": "lost-facts-2612/mcq-72095c898a683d869eca5473",
-      "change": "7943b4cc6febce98ee7d29649f11e77a5407cd84cd7c5e8bbf6c96d630b1fe73"
+      "issue": "t14-2712/s100/mcq-72095c898a683d869eca5473",
+      "change": "c92fc381ac8972c11a94cca5a671c96d604753a1b0c9d52557c3f03834028899"
     },
     "question/mcq-721819d0264740374be69c37": {
       "issue": "polypharmacy-over-coverage-mcq-721819d0264740374be69c37",
@@ -621078,8 +621556,8 @@
       "change": "1cce7968c377ca5d3f1bce9151e43436c8095b8757facd725e6d4b6b6d561ca7"
     },
     "question/mcq-7a9040756ef9905402192678": {
-      "change": "b847d07f4cd6f6a7ac5145b9919c484a031afd4667b0d72305e8dd54c6f65af3",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s100/mcq-7a9040756ef9905402192678",
+      "change": "b1732ed7c47098d99ddc5b8d778f0737e8611f0b2bdb7faa759aa9eced68ea67"
     },
     "question/mcq-7a9f3769d1614b4c8504df9c": {
       "change": "f6f9453dc13949f96d56c4a0beb5a89662627e7f1d572df7845e45303e929790",
@@ -622122,8 +622600,8 @@
       "change": "67569437ec0ec1efdcb570f8a2efff7cc7806977846e0fa1fc32c9f253e88129"
     },
     "question/mcq-8526e55308f14f25347a602d": {
-      "change": "829a375f6b95cf88de4b6bacb9e07e92903d2bc9414f609615d9cfa2a940ef2c",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s100/mcq-8526e55308f14f25347a602d",
+      "change": "420a83ca03e33e0ed0e6342421d26a45a718c9523dc71bb0f46363bd84442c75"
     },
     "question/mcq-853f055b351088b453cad3a1": {
       "issue": "lost-facts-2612/mcq-853f055b351088b453cad3a1",
@@ -622194,8 +622672,8 @@
       "change": "7dc0b9d73e7d98092ff798ad89e6d751e0d46f15b0af8c730346c54aae31fbc9"
     },
     "question/mcq-862c68200e590f0e00fe347c": {
-      "issue": "lost-facts-2612/mcq-862c68200e590f0e00fe347c",
-      "change": "d3ec6fefcefdbb83d5c4aded981b3a86085fc5c3511a982f05506eb658dbd1cf"
+      "issue": "t14-2712/s100/mcq-862c68200e590f0e00fe347c",
+      "change": "30314aeadf9517bc1acca400b13cc61304c2fc92742c26334bd85aa29e540c80"
     },
     "question/mcq-8632b57e622908538b588c2d": {
       "issue": "parked-unchecked-16.12.2026",
@@ -624406,8 +624884,8 @@
       "change": "8245d8f91f0c3636cb6e57eee0427990566a9c6f67d025f09027789165271516"
     },
     "question/mcq-99d3765d58a250cd421c1ec0": {
-      "issue": "lost-facts-2612/mcq-99d3765d58a250cd421c1ec0",
-      "change": "29dd4e5630cb91f75f04e9b8cde283f1cfa8ecd66b150d7d9ca312547feb8f07"
+      "issue": "t14-2712/s100/mcq-99d3765d58a250cd421c1ec0",
+      "change": "1bc940f9e5a208b8462d063b23db026132872ad735c96f8eeb3d638da6107457"
     },
     "question/mcq-99dfdc7aaaa879002dbadef2": {
       "issue": "t4-2612/s76/mcq-99dfdc7aaaa879002dbadef2",
@@ -626950,8 +627428,8 @@
       "change": "2e05045bbbc77b1d8f2af3d9b7c31d44e29f0a4988f7f6cd6037b7eb43492dd2"
     },
     "question/mcq-b278a02fd7eb7f2e75f74912": {
-      "issue": "lost-facts-2612/mcq-b278a02fd7eb7f2e75f74912",
-      "change": "d3e94b771f601fcdf7d4598b40a899dc68691792a036e6270b865bfbd0430247"
+      "issue": "t14-2712/s100/mcq-b278a02fd7eb7f2e75f74912",
+      "change": "a30200531776dcc94bf1273709e5e2be960c4f45cd6d70c6a0093b76bda0cd03"
     },
     "question/mcq-b279e83e228404a30ed965fe": {
       "issue": "t6-2712/s44/mcq-b279e83e228404a30ed965fe",
@@ -629998,8 +630476,8 @@
       "change": "7030588f93fa25b2b22b54482d4d884c294b96a6c392059d59c0d3cfc5cb8a1b"
     },
     "question/mcq-cfe01ba290518f68475f0111": {
-      "issue": "lost-facts-2612/mcq-cfe01ba290518f68475f0111",
-      "change": "2ec84c9383c432248336c637220d6425bfb5bd1858c5550e8ca7cac1553890e3"
+      "issue": "t14-2712/s100/mcq-cfe01ba290518f68475f0111",
+      "change": "731e3d7c1a7bfa46c1510ea43aa920b43e3030ed51b5e806301d8445549eb4ee"
     },
     "question/mcq-cffe10956485d34b0b9134a4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -630322,8 +630800,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-d3211b6d766fd7cff9ab9ddd": {
-      "change": "8abd3e76d11e568255d188087aace0d0b177655994f7d656151ff7f190334755",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s100/mcq-d3211b6d766fd7cff9ab9ddd",
+      "change": "d44cf9b0468b24351b03cac792f1b53a498ba2d0f9ac182a34f6343387c5b726"
     },
     "question/mcq-d332a08b6fe7baa4d221260c": {
       "issue": "t1-2612/s47/mcq-d332a08b6fe7baa4d221260c",
@@ -630946,8 +631424,8 @@
       "change": "f35a0edb67417dd176f67dff3e777509a4d241c24599bbc02f378fd34992f337"
     },
     "question/mcq-d9237aba5608ead24fbab02e": {
-      "issue": "explanation-contrast",
-      "change": "feb1faadd36b554e9efd0d05d633b489a342e8982d440b9ee32d5e9edce74985"
+      "issue": "t14-2712/s100/mcq-d9237aba5608ead24fbab02e",
+      "change": "fbaaff138e595519391f26ea6e33ac5c714d5b890644bacf3497cca52bf4fed6"
     },
     "question/mcq-d92ff85c8ea558635f9c9190": {
       "change": "b981166ade8edc9228ed6b15adc676f7eaa7ab2f603e5b3b9a75ac58ae482afb",
@@ -634862,8 +635340,8 @@
       "change": "ffb827e093c81d734fae16b7560e482d089756b4db848ce249e40989376428ef"
     },
     "question/mcq-fd815884857e83af4e0f4d20": {
-      "issue": "lost-facts-2612/mcq-fd815884857e83af4e0f4d20",
-      "change": "819a48b25568af2ceef5b2f4774e99741d18b725d7f6b0cf080e31117a39ce1d"
+      "issue": "t14-2712/s100/mcq-fd815884857e83af4e0f4d20",
+      "change": "aa31fc1c0d2e73086cc67cc71f36fc51243c324a634cc851c99ee53af46572aa"
     },
     "question/mcq-fd83624f98f072b4ab4ae5a9": {
       "issue": "explanation-contrast",
@@ -641174,8 +641652,8 @@
       "issue": "Harrison-review-originals-2412"
     },
     "study/100s": {
-      "issue": "t2-2612/s100/100s",
-      "change": "f9c3b67a6a1ecdb19075066578117504619c1ed300d25b9fc9f3af5d10015d8e"
+      "issue": "t14-2712/s100/100s",
+      "change": "bf20261ffb79b9e9e435c908bd29515d96989485a6165a52d70a3dd4dd8406c7"
     },
     "study/101s": {
       "issue": "t8-2712/s101/101s",
