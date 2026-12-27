@@ -916,10 +916,16 @@ def add_study_lines(source, medicines):
     for chapter,kind,heading,lines,context in source:
         if lines:
             records[chapter,kind].append((heading,' '.join(lines),context))
+    lost=[]
     for identity,locators in selections.items():
         if identity not in medicines:continue
         chosen=[line for ref in locators if (line:=selected_line(records,ref))]
         if chosen:medicines[identity]['studyLines']=chosen
+        lost+=[identity+' '+json.dumps(ref,ensure_ascii=False) for ref in locators if not selected_line(records,ref)]
+    # A rewritten sentence once took 394 doses and warnings out of Medicines
+    # without a word. Name it here, so its line is pointed at the new sentence.
+    if lost:raise ValueError(f'Medicines: {len(lost)} study lines are no longer on their page. Point them at the new sentence in '
+        'tools/drug-study-selections.json, or take them out if the page no longer says it:\n'+'\n'.join(lost))
 
 
 def build(destination=None, audit=None, book=None):
