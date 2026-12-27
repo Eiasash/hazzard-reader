@@ -23795,7 +23795,7 @@
           {
             "title": "",
             "items": [
-              "Do not wait for CD4 to fall: older adults suppress the virus well but rebuild CD4 slowly.",
+              "Do not wait for CD4 to fall: older adults suppress the virus well but rebuild CD4 slowly. Exception: treat tuberculosis or cryptococcal meningitis first.",
               "Newer regimens bring weight gain, with hypertension, high lipids, diabetes and fatty liver. Advise exercise when therapy starts."
             ]
           }
@@ -23886,7 +23886,7 @@
             "items": [
               "Prodromal pain mimics myocardial infarction, cholecystitis, renal colic or disk disease. Look for hypersensitive skin along a dermatome.",
               "Ramsay Hunt (cranial nerves VII and VIII): facial palsy with ear vesicles. A painful Bell palsy in an older adult suggests zoster.",
-              "Vesicle-fluid PCR when herpes simplex is possible, organs are involved or the host is immunocompromised."
+              "Vesicle-fluid PCR when herpes simplex is possible, organs are involved, or the rash is unusual, above all with weak immunity."
             ]
           }
         ],
@@ -23937,9 +23937,9 @@
           {
             "title": "",
             "items": [
-              "Schedule analgesia: acetaminophen or a nonsteroidal anti-inflammatory drug for mild pain, an opioid such as oxycodone for moderate to severe pain.",
+              "Schedule analgesia: acetaminophen for mild pain, an opioid such as oxycodone for moderate to severe pain. A nonsteroidal drug beside acyclovir can harm the kidneys.",
               "Prednisone and a single epidural block ease acute pain, but neither prevents postherpetic neuralgia (PHN).",
-              "Avoid amitriptyline in older adults (Beers Criteria 2023)."
+              "Avoid amitriptyline and nortriptyline in older adults (Beers Criteria 2023)."
             ]
           }
         ],
