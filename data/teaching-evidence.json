@@ -18125,12 +18125,6 @@
       "firstSix": "In a multisite study of 200",
       "sha256": "f4df0a62907a6f2b1d44658a562e8cf9c5b2b868822b0e31883ca63a41d28876"
     },
-    "question/mcq-07d5f0df11465a7265260599/option/0@04c1f90dfb822aafaf6360992ca499b3893558e141d2e4179ea4f9f5f9d1cc6e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "In a study of nasal cannula",
-      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
-    },
     "question/mcq-07d5f0df11465a7265260599/option/0@a42ed139c564f0649a04b65684c5fff1c383a416a7c77e0fc537a3f6e3f94f25": {
       "source": "Hazzard 8e",
       "locator": "p. 1073",
@@ -57548,29 +57542,11 @@
       "firstSix": "For patients with concomitant hypercapnia noninvasive",
       "sha256": "ff0a409842f688349e1c1be6e7e795482eb8a8f483864c4c91d3425c43447fab"
     },
-    "question/mcq-2c7017b813b7c66ebc8cf29d/option/0@46a68eb16de94b0587750888bdb98dad4b797746ac16efdeb2d7eb08f0fb4336": {
-      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
-      "locator": "section: Guideline Recommendations and Explanations",
-      "firstSix": "Recommendation 16 Standard oxygen therapy is",
-      "sha256": "9f6ed3d257bb47ce17c764f915f1502c810cb8d83b70cddb132bfa37c4670181"
-    },
     "question/mcq-2c7017b813b7c66ebc8cf29d/option/1@8651b7881e48b24135c4a0cbf0338a30a6761d66fe15e142b704bfc289411b37": {
       "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
       "locator": "section: Guideline Recommendations and Explanations",
       "firstSix": "Another RCT n 200 showed that",
       "sha256": "b9fe8c3a8fb0b587735f3280be0857b1708c8198eebf7ee319125c1446a369a6"
-    },
-    "question/mcq-2c7017b813b7c66ebc8cf29d/option/2@977a94773d31a63e3af31e5f29dfb01cbd50155c633955fde6d6f4ada4047863": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "For some patients decreased mental functioning",
-      "sha256": "88d84e1b5cb85b4939f7dcc5ac5b408928de7f72d98f9d505ee3e97b1d15981f"
-    },
-    "question/mcq-2c7017b813b7c66ebc8cf29d/option/3@6d92df2f3834bde2149f0e929089486281b3be7c2ff5c0f172a2e8735da299ea": {
-      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
-      "locator": "section: Guideline Recommendations and Explanations",
-      "firstSix": "Recommendation 13 In patients whose dyspnea",
-      "sha256": "91d979dbce151a20c8fd720e0c05360c461e8133a0890722e2d2410a8dc367e7"
     },
     "question/mcq-2c7017b813b7c66ebc8cf29d/trap@b6402394fa9b2e604e7801b1a0d655c61b9d1bbf1f03294e053e06020139475c": {
       "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
@@ -82385,18 +82361,6 @@
       "locator": "p. 1075",
       "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-436c68e83cfd3b4ab7732abc/option/2@76a2eab96e17e333be818aca7cab28b728fe5e9373fa47a810eba8d731b09da3": {
-      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
-      "locator": "section: 1.1.7",
-      "firstSix": "Seek specialist advice before prescribing strong",
-      "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
-    },
-    "question/mcq-436c68e83cfd3b4ab7732abc/option/2@ee5a1161aba36dd6de94730cf2c568f14ac562d5b91bdb917f6baccd0c6836f5": {
-      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
-      "locator": "section: 1.1.7",
-      "firstSix": "Seek specialist advice before prescribing strong",
-      "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
     },
     "question/mcq-436c68e83cfd3b4ab7732abc/option/3@7b0cf4c244872a6437627dfac54c2248811b83d0f37e4f7871b0f3e4e6b6f726": {
       "source": "Hazzard 8e",
@@ -153581,12 +153545,6 @@
       "firstSix": "In a study of nasal cannula",
       "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
     },
-    "question/mcq-8316e2fc95e543f3f26c8898/option/3@3b7ccc42a2c98e40b5e37b5173b2fe50eeab7eabc91114c4d68c4a9eb5b20e57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "Treatment may include a β-agonist for",
-      "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c"
-    },
     "question/mcq-8316e2fc95e543f3f26c8898/trap@81a00ca2565b5239fd655ebd76cb9eea0c40f3cd6c15e764402ad9b5d2452ef7": {
       "source": "Harrison 22e",
       "locator": "p. 83",
@@ -175940,12 +175898,6 @@
       "locator": "section: Question 5: Should ambulatory oxygen be prescribed to adults with ILD who have severe exertional room air hypoxemia?",
       "firstSix": "ATS recommendationFor adults with ILD who",
       "sha256": "17086bde7a3b0ca177d41c9e13e43609ab73eb21d919c71ce9336a38997f35ab"
-    },
-    "question/mcq-96df5f4fa9877bdbd9b58463/option/0@0137eb4127b790914190b48ca232802e01365c3a723b95c1de128a7f2286bd37": {
-      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
-      "locator": "section: Interstitial Lung Disease",
-      "firstSix": "For adults with interstitial lung disease",
-      "sha256": "325ce93b8b0f9b3fbb285e61e190aa3930fe214a10da283a1a989bb789fb4006"
     },
     "question/mcq-96df5f4fa9877bdbd9b58463/option/1@c83f9ff1ef7199cde2aefea4a2282f139c42221e9fcb84a953ea8900a6d34751": {
       "source": "Hazzard 8e",
@@ -235971,18 +235923,6 @@
       "locator": "p. 1158",
       "firstSix": "Secondary functional regurgitation is due to",
       "sha256": "a46ea9d1142a202eaf411ea4e3ba037e009b50e3ccbdee1298318535b7203012"
-    },
-    "question/mcq-d0c122ff80001a3a8a9c3490/key-note@103bf87ee6d54a12b5efefecaa20227a3017ec9a0bb18816f216f5f4b2ab888f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1256",
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
-    },
-    "question/mcq-d0c122ff80001a3a8a9c3490/key-note@e3de8a5e650ba7a0038f199afbe2ffb1e1c89a48e74d4e6dd61382b3d0cde563": {
-      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "Chronic Obstructive Pulmonary Disease In adults",
-      "sha256": "d6dc7bac90e376d84c5865c18087c8ef658e579a750992b49377fcaf25b2db52"
     },
     "question/mcq-d0c122ff80001a3a8a9c3490/opening@b5e3f78bbac6ec76c99430591fbed24eff72cba6fbee25b6633dd626960f9e25": {
       "source": "Hazzard 8e",
@@ -366054,12 +365994,6 @@
       "locator": "p. 1073",
       "firstSix": "Dyspnea does not always correlate with",
       "sha256": "dd1b48ea1d60d76f04549c8037b98bf0bdbd05cd5f47a5796909e501a1c31513"
-    },
-    "study/69s/sentence/044c6f6c01f6a9882a1e@044c6f6c01f6a9882a1e60e37495fa1cfc9e78c96e9f9eb8f7142bca08c2e7ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1073",
-      "firstSix": "A number of physical conditions are",
-      "sha256": "8e47756835ea469864f801aca51b5fc010a2a0423732d278ddfaec2bd798e4d4"
     },
     "study/69s/sentence/0683d3b2fbf45dffc3c9@0683d3b2fbf45dffc3c93355dfbcd77cbd235c7c747d18490d04ee2f07b7a380": {
       "source": "guidelines/PubMed-42136049-abstract.xml",
@@ -515953,12 +515887,6 @@
       "firstSix": "Specific causes of nausea include metabolic",
       "sha256": "b8498946b1370f14b5b5422b628defec028a3cc7589df1de8f6f959f23c0e2da"
     },
-    "study/69s/row/8f9eac9368e71f922320@a8a1b054e0cf18aa51b83f7a3997cc2e86ae00c3fd6332d31385e98d2c914f1c": {
-      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
-      "locator": "section: Guideline Recommendations and Explanations",
-      "firstSix": "Recommendation 64 Short term use of",
-      "sha256": "da972988f8a7ea21ed5d3d926755265ea3fe911c504b03b2754a780d210d295a"
-    },
     "study/69s/sentence/1bcce1903f3da0dff889@1bcce1903f3da0dff88911a996d5f7352c0cb0631aa11323c198394a49766ea1": {
       "source": "Hazzard 8e",
       "locator": "p. 1073",
@@ -517074,12 +517002,6 @@
           "sha256": "99dbac9eb3aac772a8c737234b76018f2ee6800fc1d9cf7388fe217c9c13c388"
         }
       ]
-    },
-    "study/69s/row/8f9eac9368e71f922320@0b202e16f6a172a9694e1373057e2c46685f561f487b1a0a45e534a19af4b800": {
-      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
-      "locator": "section: Guideline Recommendations and Explanations",
-      "firstSix": "Recommendation 64 Short term use of",
-      "sha256": "da972988f8a7ea21ed5d3d926755265ea3fe911c504b03b2754a780d210d295a"
     },
     "study/69s/row/50c9cee6cab36d18b5e3@6785966f13a4102d3ec9fc7679abe8df72dabd22d2e8aa8dd243e318c893dc40": {
       "source": "Hazzard 8e",
@@ -591223,6 +591145,224 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "question/mcq-07d5f0df11465a7265260599/current-practice@d5d35ab5d2b4474472f62119e950c2723793b48b1710a7b04f484d763d175725": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Clinical Question 8 Combined Pharmacological and",
+      "sha256": "9a6937232bb348930ccf78417b190748ece3e5b93b6df02ffdad006c92c1dc0f"
+    },
+    "question/mcq-d0c122ff80001a3a8a9c3490/key-note@5178ff5258f623fb6708e99009ef26581a81e0650b9e31574664f2209a0b6fe9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "study/69s/row/c14fb2d847c4858e22d1@a8a1b054e0cf18aa51b83f7a3997cc2e86ae00c3fd6332d31385e98d2c914f1c": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 64 Short term use of",
+      "sha256": "da972988f8a7ea21ed5d3d926755265ea3fe911c504b03b2754a780d210d295a"
+    },
+    "study/69s/sentence/7f1394abf37abec39803@7f1394abf37abec3980322683b25d40d6d86799e93e1671525abd1beb3593663": {
+      "source": "Harrison 22e",
+      "locator": "p. 84",
+      "firstSix": "INTERVENTIONS Reversible causes of fatigue such",
+      "sha256": "463bf1b6eab50aed95479c8d3faa389e80b4bdaa59b966a91761c92fe7de1f8f"
+    },
+    "question/mcq-d0c122ff80001a3a8a9c3490/key-note@2225023ecaa631ec81855e144827985764c99d1d213954758738388925dfdd0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "question/mcq-436c68e83cfd3b4ab7732abc/option/2@f8bb700258471f6acb3c031f022716de045b6d8fa852e8d12d6b9edc98da1fcf": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Hydromorphone a semisynthetic opioid that is",
+      "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+    },
+    "study/69s/sentence/f8bb700258471f6acb3c@f8bb700258471f6acb3c031f022716de045b6d8fa852e8d12d6b9edc98da1fcf": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Hydromorphone a semisynthetic opioid that is",
+      "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+    },
+    "study/69s/sentence/530d921df69be07e6676@530d921df69be07e667662cbb88151ca08327db06811058fd7cf2996da5e4cbc": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "ETIOLOGY The multiple causes of fatigue",
+      "sha256": "d42426092f871b246cf4987422f77edd4627275131be83e1c0be189a4be7b63c"
+    },
+    "question/mcq-07d5f0df11465a7265260599/current-practice@b668ca846def9103f4209c1e6e5ea80b34aeb86fb3691151771c2f4a8845ed26": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 16 Standard oxygen therapy is",
+      "sha256": "9f6ed3d257bb47ce17c764f915f1502c810cb8d83b70cddb132bfa37c4670181",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "Routine oxygen therapy is not recommended",
+          "sha256": "b227d8e75dc00733f994c18dd8b715796c0601614a783b545ea81511a3f1d6b7"
+        }
+      ]
+    },
+    "study/69s/sentence/f5bbecc409748920aeb7@f5bbecc409748920aeb7e29785d522c91b68405c24a59862adb741a1295c9b96": {
+      "source": "Harrison 22e",
+      "locator": "p. 2259",
+      "firstSix": "Oxygen Supplemental O should be supplied",
+      "sha256": "9bd19d0ce304b93b34c0a1d855d0ce806e9b611700ae2b0949c9951966a1cccc"
+    },
+    "question/mcq-2c7017b813b7c66ebc8cf29d/option/0@6fd46fde8cbd815d0ad225823fb8be27da4153201787ef501ee4ac5ade0cc845": {
+      "source": "Harrison 22e",
+      "locator": "p. 2259",
+      "firstSix": "It does in some patients result",
+      "sha256": "298e238e68d8eb8e97ef20e2f070718339a8518687d9f8b57a8816bdc68cae14"
+    },
+    "question/mcq-8316e2fc95e543f3f26c8898/option/3@af2b057a929e0f28f53a65ab73e5527b96813d829b18ee34bc400d182fd1d0f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "For those with heart failure or",
+      "sha256": "e6ae41ebb161ace6799f5fce51cfcbe86045149a9c39608022d54e1ed7c07b7b"
+    },
+    "study/69s/sentence/09f1048a3c1e458843e4@09f1048a3c1e458843e4b49efaf0d3def71f858610e004cad0eb212072455652": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A number of physical conditions are",
+      "sha256": "8e47756835ea469864f801aca51b5fc010a2a0423732d278ddfaec2bd798e4d4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Fatigue may be a silent harbinger",
+          "sha256": "41c6cfd7084ddb21bbf986342a757d79ccae078f6874fe2a372dd3efa37167c4"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 83",
+          "firstSix": "ETIOLOGY The multiple causes of fatigue",
+          "sha256": "d42426092f871b246cf4987422f77edd4627275131be83e1c0be189a4be7b63c"
+        }
+      ]
+    },
+    "question/mcq-2c7017b813b7c66ebc8cf29d/option/3@ecf571c70ea233743e29c6124e804013c7668424e7282445e83cf2af36dd5251": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 13 In patients whose dyspnea",
+      "sha256": "91d979dbce151a20c8fd720e0c05360c461e8133a0890722e2d2410a8dc367e7"
+    },
+    "study/69s/sentence/0c75c3bf5bae3b8d7b70@0c75c3bf5bae3b8d7b70da370996595a6e9cef833490104b2280ba8a30fe646c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2259",
+      "firstSix": "It does in some patients result",
+      "sha256": "298e238e68d8eb8e97ef20e2f070718339a8518687d9f8b57a8816bdc68cae14",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2259",
+          "firstSix": "This should not deter practitioners from",
+          "sha256": "fd2fa0e93452922a370cc7d09a931742fd337482a81996a7faf411768bc211d0"
+        }
+      ]
+    },
+    "question/mcq-2c7017b813b7c66ebc8cf29d/option/0@17f427232daa2aaac5f269f3f74d600d9a58a15a578a23bbca55404516de971a": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 16 Standard oxygen therapy is",
+      "sha256": "9f6ed3d257bb47ce17c764f915f1502c810cb8d83b70cddb132bfa37c4670181"
+    },
+    "question/mcq-436c68e83cfd3b4ab7732abc/option/2@11ae0a5754b29ef3977e9ef4aa284b7d2e3b5761d201fd2583b0c4ab1776844f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Morphine-3-glucoronide builds up in renal insufficiency",
+      "sha256": "6261d88e34ad4cf434fc721d53386be6bcc58ece8ccc67963cd7e5581b6f8cda"
+    },
+    "study/69s/sentence/e31a9bfc602a3d56e49a@e31a9bfc602a3d56e49a0586669a664ee552e276397d204fc83398dd0687850a": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Fatigue panel recommendations",
+      "firstSix": "Evaluation for patients with new or",
+      "sha256": "1d4a9773be2a0ad1970d810df864fa0fd20903179e59ea9f10a9efa77a3a1cd5"
+    },
+    "question/mcq-96df5f4fa9877bdbd9b58463/option/0@878e0c6013d4afe03421cb1cc8ff9a9248ce82105eb6c65bbd32a3cf5df4e85a": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Interstitial Lung Disease",
+      "firstSix": "For adults with interstitial lung disease",
+      "sha256": "325ce93b8b0f9b3fbb285e61e190aa3930fe214a10da283a1a989bb789fb4006"
+    },
+    "question/mcq-07d5f0df11465a7265260599/option/0@3e570f6fdfc437b2064e18e4d2d6d543dc7e4a4d3e0263d7080989f17153d4c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "question/mcq-2c7017b813b7c66ebc8cf29d/option/2@957981c98cb14696e23215b3487e37102061e3aa442a3fa09dda692e5fca378e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "For some patients decreased mental functioning",
+      "sha256": "88d84e1b5cb85b4939f7dcc5ac5b408928de7f72d98f9d505ee3e97b1d15981f"
+    },
+    "question/mcq-436c68e83cfd3b4ab7732abc/option/2@2fd8ae4f47b002c36f9e1a0455faf54a267f41d76f960d27cce49114dc343eba": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.7",
+      "firstSix": "Seek specialist advice before prescribing strong",
+      "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
+    },
+    "question/mcq-2c7017b813b7c66ebc8cf29d/option/2@326bac21b4c7c362b107db630bb52a207ef1045d5be382072900713245fbda9b": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Extra caution is required in acute",
+      "sha256": "ea33afaa21a37c8addcc74d554d0c4ceffa0d06e2553f2c6a6f3da609c67086b"
+    },
+    "study/69s/sentence/ce4546a86dadf22da92b@ce4546a86dadf22da92b9634d3a0699637dbe79782e26ce6ef277c165298ac52": {
+      "source": "Harrison 22e",
+      "locator": "p. 84",
+      "firstSix": "Discontinuing medications that worsen fatigue may",
+      "sha256": "4729effdee37492b98633ea45e43d121469f56bd68d17a6240a7229000973b31"
+    },
+    "study/69s/sentence/bd0dd6205f22d618b374@bd0dd6205f22d618b3749f30711287de6544a6d85ae1c4a6f2dc91999f777e07": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Extra caution is required in acute",
+      "sha256": "ea33afaa21a37c8addcc74d554d0c4ceffa0d06e2553f2c6a6f3da609c67086b"
+    },
+    "question/mcq-07d5f0df11465a7265260599/current-practice@ca6e3b57b2f676740827cfbfb5679020afcc81ba29b37a0864fddb399a1fbe65": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "However clinical symptoms should be considered",
+      "sha256": "616a48d3e4322da55711495e5e3d3acbbff261afb89ea2539f8439cef9c8741d"
+    },
+    "question/mcq-07d5f0df11465a7265260599/option/0@dad07c48bf8d53ccc2380f59b973f2fa719a694c870b8e5376396215678d95c6": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "However clinical symptoms should be considered",
+      "sha256": "616a48d3e4322da55711495e5e3d3acbbff261afb89ea2539f8439cef9c8741d"
+    },
+    "question/mcq-2c7017b813b7c66ebc8cf29d/option/3@10bab604948751acbac330499b73eb6be69ba397230cc392089e0582481167cc": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "When used in combination with opioids",
+      "sha256": "64ca512be84d8241046954eb55144ad23b98d187632bea10cc9dace05ae2a212"
+    },
+    "question/mcq-8316e2fc95e543f3f26c8898/option/3@5a34290632e172fd1083b1631984cf5056a708765312863a8d81d183cd8924dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Treatment may include a β-agonist for",
+      "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c"
+    },
+    "study/69s/row/c14fb2d847c4858e22d1@e825ad83f0b0b8f1698cd825f5c8d8152b3ceb1a0357c69e479480a86d59d717": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 64 Short term use of",
+      "sha256": "da972988f8a7ea21ed5d3d926755265ea3fe911c504b03b2754a780d210d295a",
+      "also": [
+        {
+          "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Patients at the end of life",
+          "sha256": "240c6fdc5f1d800730d268dc39a0a4c333cba2ceb1fc23c075a6846684b379b2"
+        }
+      ]
+    },
     "study/30s/sentence/bb4664404e14eeb803cd@bb4664404e14eeb803cdfca93d6ae92002f2868e404182e04ffef58ee4a0a1e5": {
       "source": "Hazzard 8e",
       "locator": "p. 435",
@@ -607784,8 +607924,8 @@
       "change": "6bf126321aec1b1d4dfe796d69e8900a1b85dd11fa48342ae3f1d95f07c4c6aa"
     },
     "question/mcq-07d5f0df11465a7265260599": {
-      "issue": "explanation-contrast",
-      "change": "c1dcf40fe4f442895663288966787edbf66ea94fe9f91b1680f2b76dce7768b7"
+      "issue": "t12-2712/s69/mcq-07d5f0df11465a7265260599",
+      "change": "14c2cc44d70f7dab9b030890ecd2b63d6f51190e955463ed2c6a41a2bc4b6c6d"
     },
     "question/mcq-07da7728ab49ee4436db6558": {
       "issue": "approved-surplus-mcq-07da7728ab49ee4436db6558",
@@ -611800,8 +611940,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-2c7017b813b7c66ebc8cf29d": {
-      "issue": "explanation-contrast",
-      "change": "aa9642968dc7f007f86d4273268d266dae1cda0d42971a3e791214a67c6d80ec"
+      "issue": "t12-2712/s69/mcq-2c7017b813b7c66ebc8cf29d",
+      "change": "3dc35473f398488d02299b353a41030bf0281f333ca28c24dc11b2f5f5ae780a"
     },
     "question/mcq-2c7d999fca2f3dbc8f8a510d": {
       "issue": "C40",
@@ -614264,8 +614404,8 @@
       "change": "91cf0120136734547f3cd4517cc5f0538665ea484809f43640ada3a9801a62b0"
     },
     "question/mcq-436c68e83cfd3b4ab7732abc": {
-      "issue": "explanation-contrast",
-      "change": "c90247ef8ef59e55f40ff3aed1a9db97121e69e78ed211b910a2879e3bf78aa8"
+      "issue": "t12-2712/s69/mcq-436c68e83cfd3b4ab7732abc",
+      "change": "b31ca8d92d539f52f1b0b2e50e047a1f98629852fb70c9fd8fb2b638c1c3304e"
     },
     "question/mcq-436c899e3720649337c99663": {
       "issue": "parked-unchecked-16.12.2026",
@@ -621260,8 +621400,8 @@
       "change": "5ed12b01455a18cdf0106af2845487aa82a8ab1fd0db76fe22365649182ae998"
     },
     "question/mcq-8316e2fc95e543f3f26c8898": {
-      "issue": "explanation-contrast",
-      "change": "9b12e38d7065ec598111020ae7d7d825cceb8b59f5acd84b97e9c972f3e6caef"
+      "issue": "t12-2712/s69/mcq-8316e2fc95e543f3f26c8898",
+      "change": "8aa1b0b3a5f364c329d4ba0d7fb72677a779cdd17d225e1f578146cdce1b056f"
     },
     "question/mcq-832bf5cad5950b448e05a7e4": {
       "issue": "explanation-contrast",
@@ -623392,8 +623532,8 @@
       "change": "8a04114a0590ed4d9db6d3b7abe3ca8daf87f4b359caeae085e0b68d497a0b50"
     },
     "question/mcq-96df5f4fa9877bdbd9b58463": {
-      "change": "025ae45962bd77fde190f1deb8ee1a0ac6bfa3450c5bd053aa845a06b2a755ac",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s69/mcq-96df5f4fa9877bdbd9b58463",
+      "change": "82f204866965b79d732aab2c739acacb6190a3d9e54000f3d78f38fafc366e55"
     },
     "question/mcq-96e3876d2526f44cc605e340": {
       "change": "db45661f221f551b187c24be2a187bc810560fb1cbab484b7eae9684dfcf719c",
@@ -629392,8 +629532,8 @@
       "change": "13148b5877bf418a92d37317ff0ef96a780720f2696f111d1b738b2a5d645e89"
     },
     "question/mcq-d0c122ff80001a3a8a9c3490": {
-      "issue": "explanation-contrast",
-      "change": "2b32b1294476172ce46fa9482e9c8a68db42061cbe674005a5947044a1d1946d"
+      "issue": "t12-2712/s69/mcq-d0c122ff80001a3a8a9c3490",
+      "change": "12316f6914ae4ea062f5338d8cf5edf75c4e051f43e5380b36b4be245e84c278"
     },
     "question/mcq-d0c5d42627ea2f42a7ec99e4": {
       "issue": "meaning-meaning-b08-mcq-d0c5d42627ea2f42a7ec99e4",
@@ -640764,8 +640904,8 @@
       "change": "76db496b36e8eaa921175aa4fac35c3aec2510a3446069c85fae99270fb4904e"
     },
     "study/69s": {
-      "issue": "t2-2612/s69/69s",
-      "change": "04dc77e4b39b7c08c60ed61f1fb64074806c4002d255c4f3a029457192fd4174"
+      "issue": "t12-2712/s69/69s",
+      "change": "e3cddecc638f1341ef906e82177885e4f372ae1074bfc1eb4da373ff9936ab01"
     },
     "study/6s": {
       "issue": "revision-2612/r12/6s",
