@@ -52,7 +52,7 @@ After a fracture 20% break a bone again within the first year. Half do so within
 - **Menopause before 45**, or periods that stayed away for more than 1 year
 - Weight below 57.6 kg, smoking, more than 2 drinks a day, little calcium
 - Prednisone for more than 3 months, sedatives, drugs against seizures
-- Falls, poor sight, dementia, frailty, little movement
+- Falls, poor vision, dementia, frailty, little movement
 - She needs her arms to stand up from a chair
 
 **FRAX** gives the risk of a fracture in the next 10 years: for the hip alone, and for hip, spine, wrist and upper arm together. It asks for:
@@ -87,7 +87,7 @@ In Israel the health basket covers DXA every **5 years** over age 60, and every 
 
 **Turnover markers in the blood** do not find osteoporosis. They tell you from 6 weeks on whether she takes her drug. With an antiresorptive they fall, the resorption markers first and the formation markers months later. With teriparatide they rise.
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a>; <a href="?chapter=51#book-table-51-4">Table 51-4</a>; <a href="?chapter=51#book-figure-51-7">Fig. 51-7</a>; Harrison 22e, p. 3292; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024.; Harrison 22e, p. 3297</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a>; <a href="?chapter=51#book-table-51-4">Table 51-4</a>; <a href="?chapter=51#book-figure-51-7">Fig. 51-7</a>; Harrison 22e, pp. 3292, 3297; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f61f4503b91e103bbd6d96d0">Asked 1x · 2022</a></p>
 
 ## Is a disease behind it
@@ -102,7 +102,7 @@ In Israel the health basket covers DXA every **5 years** over age 60, and every 
 
 | Think of | Test |
 |---|---|
-| **Overactive thyroid, or too much thyroxine** | T4 and TSH |
+| **Hyperthyroidism, or too much thyroxine** | T4 and TSH |
 | **Primary hyperparathyroidism** | Ionized calcium and PTH |
 | **Osteomalacia** | Calcium and phosphate in blood and urine, alkaline phosphatase, 25(OH)D |
 | **Multiple myeloma** | Blood count, electrophoresis of serum and urine |
@@ -148,13 +148,13 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 | **Alendronate** | 70 mg by mouth once a week. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
 | **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. |
 | **Zoledronic acid** | 5 mg into a vein once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
-| **Denosumab** | 60 mg under the skin every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
-| **Teriparatide** | 20 mcg under the skin every day. It builds bone. Vertebral fractures fall by 65%, others by 53%. At most 2 years. Not together with a bisphosphonate. |
-| **Romosozumab** | 210 mg under the skin once a month. It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows. At most 12 months. Not after an infarction or a stroke. |
+| **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
+| **Teriparatide** | 20 mcg subcutaneously every day. It builds bone. Vertebral fractures fall by 65%, others by 53%. At most 2 years. Not together with a bisphosphonate. |
+| **Romosozumab** | 210 mg subcutaneously once a month. It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows. At most 12 months. Not after an infarction or a stroke. |
 | **Raloxifene** | 60 mg by mouth every day. It protects only the vertebra (30% to 55% fewer fractures). It can cause clots in the leg. |
 | **Ibandronate** | 150 mg by mouth once a month, or 3 mg into a vein every 3 months. It protects only the vertebra, by about half. |
 
-**Abaloparatide** builds bone too: 80 mcg under the skin every day, at most 2 years. Vertebral fractures fall by 86%, others by 43%.
+**Abaloparatide** builds bone too: 80 mcg subcutaneously every day, at most 2 years. Vertebral fractures fall by 86%, others by 43%.
 
 Other adverse effects of each drug:
 
@@ -177,7 +177,7 @@ Other adverse effects of each drug:
 
 **From denosumab to teriparatide:** do not change directly, because the hip loses bone. Think of giving both together.
 
-**Weak kidneys:** no alendronate or zoledronic acid below 35 mL/min, and no risedronate at 30 or below. Below 30 mL/min or on dialysis denosumab can drop the calcium severely. Measure PTH, calcium and 25(OH)D first, and calcium often afterwards. Correct a low calcium before any of these drugs.
+**Renal impairment:** no alendronate or zoledronic acid below 35 mL/min, and no risedronate at 30 or below. Below 30 mL/min or on dialysis denosumab can drop the calcium severely. Measure PTH, calcium and 25(OH)D first, and calcium often afterwards. Correct a low calcium before any of these drugs.
 
 **A short life is no reason to wait:** above age 70 alendronate protects after 8 months.
 
@@ -287,7 +287,7 @@ One cycle of bone remodeling, resorption and then formation, lasts 6 to 9 months
 | Which fracture means treat now | Wrist, vertebral or hip fragility fracture: drug therapy without waiting for a bone density scan.<br>Now: only hip and vertebral fractures. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a></span> · <span class="exam-chip">2023</span> |
 | Bone density T-score categories | Normal: −1.0 or higher. Osteoporosis: −2.5 or lower.<br>Osteopenia: in between. Severe: add a fragility fracture.<br>Over 50% of hip fractures occur above −2.5. | <span class="study-source-link"><a href="?chapter=51#p760">p. 760</a>, <a href="?chapter=51#p759">p. 759</a>, <a href="?chapter=51#p771">p. 771</a></span> · <span class="exam-chip">2020</span> |
 | Alendronate | 70 mg by mouth weekly. It cuts hip and vertebral fractures about 50% over 3 years.<br>Avoid with an eGFR below 35 mL/min. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p775">p. 775</a></span> · <span class="exam-chip">2021, 2020</span> |
-| Denosumab and stopping it | 60 mg under the skin every 6 months.<br>Vertebral fractures can come 7 months after the last dose. The effect is gone by 12 months. Switch to another antiresorptive.<br>Below an eGFR of 30 it can drop the calcium severely: first PTH, calcium and vitamin D. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2026, 2022</span> |
+| Denosumab and stopping it | 60 mg subcutaneously every 6 months.<br>Vertebral fractures can come 7 months after the last dose. The effect is gone by 12 months. Switch to another antiresorptive.<br>Below an eGFR of 30 it can drop the calcium severely: first PTH, calcium and vitamin D. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2026, 2022</span> |
 | Atypical femoral fracture (AFF) | Risk rises with use over 5 years and falls quickly after stopping.<br>Thigh pain: image both femurs.<br>3.2 to 50 per 100,000 person-years. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a>, <a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2026</span> |
 | Bisphosphonate drug holiday | May be considered after 3 to 5 years at low or moderate risk. Now: 5 years of tablets or 3 years of infusions.<br>Go on at −2.5 or lower, or after a broken hip or vertebra. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2021</span> |
 | Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg into a vein or a muscle at once, also above 10 mg. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
@@ -299,7 +299,7 @@ One cycle of bone remodeling, resorption and then formation, lasts 6 to 9 months
 | Calcium and vitamin D doses | Calcium 1,200 to 1,500 mg/day for postmenopausal women and men over 65.<br>Vitamin D at least 800 IU/day. | <span class="study-source-link"><a href="?chapter=51#p772">p. 772</a>, <a href="?chapter=30#p420">Ch. 30, p. 420</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Vitamin D level and boluses | Below 35 nmol/L, falls rise 30%. Aim for 75 or more; on another page the book asks for more than 80.<br>At 30 nmol/L or less, 50,000 IU once, or once a week for 8 to 12 weeks.<br>Avoid 500,000 IU a year or 60,000 IU a month. | <span class="study-source-link"><a href="?chapter=51#p767">p. 767</a>, <a href="?chapter=51#p773">p. 773</a></span> |
 | Zoledronic acid | 5 mg intravenously once a year. Vertebral fractures fall 70%, hip 41%.<br>After hip fracture, deaths were 9.6% versus 13% on placebo. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> |
-| Romosozumab | 210 mg under the skin once a month, at most 12 months.<br>Do not start within a year of a heart attack or stroke.<br>Against alendronate, hip fractures were 38% lower. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> |
+| Romosozumab | 210 mg subcutaneously once a month, at most 12 months.<br>Do not start within a year of a myocardial infarction or stroke.<br>Against alendronate, hip fractures were 38% lower. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> |
 | Risedronate and ibandronate | Risedronate cuts vertebral and nonvertebral fractures. It is approved with glucocorticoids.<br>Ibandronate: no proven hip or nonvertebral benefit. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p775">p. 775</a>, <a href="?chapter=51#p774">p. 774</a></span> |
 | Screening with bone density scan | All women over 65. Usually 2 years pass between scans.<br>Resorption markers can be checked from 6 weeks. | <span class="study-source-link"><a href="?chapter=51#p771">p. 771</a>, <a href="?chapter=51#p772">p. 772</a></span> |
 

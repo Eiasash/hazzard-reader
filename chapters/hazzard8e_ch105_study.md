@@ -2,7 +2,7 @@
 
 # Bacterial Pneumonia and Tuberculosis
 
-In older adults with pneumonia or tuberculosis, fever and cough are less common than in the young. The place of treatment and the antibiotic depend on **how ill the patient is**, his earlier function and risk of resistant germs. Vaccination against influenza and pneumococcus goes with fewer infections and deaths.
+In older adults with pneumonia or tuberculosis, fever and cough are less common than in the young. The place of treatment and the antibiotic depend on **how ill the patient is**, his earlier function and risk of resistant organisms. Vaccination against influenza and pneumococcus goes with fewer infections and deaths.
 
 ## Could this be pneumonia
 
@@ -149,13 +149,13 @@ In advanced dementia with a limited prognosis, antibiotics by vein have no prove
 <p class="section-sources">Sources: <a href="?chapter=105#p1685">Hazzard pp. 1685–1687</a> (<a href="?chapter=105#book-table-105-4">Tables 105-4</a>, <a href="?chapter=105#book-table-105-5">105-5</a>, <a href="?chapter=105#book-table-105-6">105-6</a>, <a href="?chapter=105#book-table-105-7">105-7</a>, <a href="?chapter=105#book-figure-105-2">Figure 105-2</a>), <a href="?chapter=105#p1690">p. 1690</a>, <a href="?chapter=67#p1048">Ch. 67 p. 1048</a>; Harrison 22e, p. 1029; Lim et al., CURB-65 derivation study, <em>Thorax</em> 2003; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026); Goldstein et al., frailty in the emergency department, 2012; ISAR manual, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
-## Which germ do I have to think of
+## Which organism is likely
 
 Pneumonia usually has a single cause, most often *Streptococcus pneumoniae*. It causes 20% to 65% of cases, and viruses 12% to 18%. In some studies 10% to 15% were mixed infections.
 
 With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, while *Haemophilus influenzae* and gram-negative bacilli become relatively more frequent.
 
-**The germ and its clues**
+**The organism and its clues**
 
 | Think of | The patient has | What helps you decide |
 | --- | --- | --- |
@@ -167,13 +167,13 @@ With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, wh
 
 The Shorr score for MRSA gives 2 points for recent hospitalization or intensive care, and 1 point each for age below 30 or above 79, earlier antibiotics by vein, dementia, cerebrovascular disease, diabetes in a woman, and a residential care home. A total of **1 or less is low risk**.
 
-**Special situations and their germs**
+**Special situations and their organisms**
 
 | The patient has | Think of |
 | --- | --- |
 | Influenza or institutional outbreak | The virus itself<br>Superinfection with *S. pneumoniae*, *Staphylococcus aureus* or *H. influenzae* |
 | Neutropenia | Enteric gram-negative bacilli such as *Pseudomonas*<br>*S. aureus*<br>Fungi, especially *Aspergillus*, *Mucor* or *Candida* |
-| Weak cellular immunity | In advanced HIV, after a transplant or on immunosuppressants, also tuberculosis, *Pneumocystis jiroveci*, cytomegalovirus and invasive fungi |
+| Impaired cellular immunity | In advanced HIV, after a transplant or on immunosuppressants, also tuberculosis, *Pneumocystis jiroveci*, cytomegalovirus and invasive fungi |
 | Steroid treatment | *S. aureus*, *Aspergillus*, *Legionella* |
 | Alcohol intoxication | *S. pneumoniae*, *Klebsiella pneumoniae*, anaerobes, *S. aureus* |
 | Prison | *S. pneumoniae*, *Mycobacterium tuberculosis* |
@@ -188,14 +188,14 @@ The Shorr score for MRSA gives 2 points for recent hospitalization or intensive 
 
 **Early and late hospital-acquired pneumonia**
 
-| It began | The germs |
+| It began | The organisms |
 | --- | --- |
 | Within 5 days | Most common are enteric bacilli (*Escherichia coli*, *K. pneumoniae*, *Proteus*, *Serratia*), *H. influenzae*, *S. aureus* and *S. pneumoniae*. |
 | After more than 5 days | ***Acinetobacter*, *Pseudomonas* and MRSA** become more frequent. |
 
 The book's treatment table counts day 5 itself as late.
 
-### Health care–associated pneumonia and resistant germs
+### Health care–associated pneumonia and resistant organisms
 
 **Exam:** Health care–associated pneumonia (HCAP) is pneumonia in a patient who meets **one** of these criteria:
 
@@ -217,11 +217,11 @@ Resistant bacteria cause only 10% to 30% of these pneumonias. So the book covers
 - Immunosuppression
 - Antibiotics within 6 months
 
-Without recent hospitalization, long-term care, hemodialysis or critical illness, resistant germs are unlikely (negative predictive value 84%). The Shorr scale for resistant germs gives these four 4, 3, 2 and 1 points in this order.
+Without recent hospitalization, long-term care, hemodialysis or critical illness, resistant organisms are unlikely (negative predictive value 84%). The Shorr scale for resistant organisms gives these four 4, 3, 2 and 1 points in this order.
 
 **Now:** HCAP is abandoned. Extra cover for MRSA or *Pseudomonas* needs locally validated risk factors<span class="study-source-link"> (ATS/IDSA, 2019)</span>. The main ones:
 
-- The germ was found in his airways within the last year.
+- The organism was found in his airways within the last year.
 - In the last 90 days he was in hospital and received antibiotics by vein. Here the extra cover is for severe pneumonia only. Otherwise take cultures and start the standard treatment.
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard pp. 1680–1683</a> (<a href="?chapter=105#book-table-105-1">Tables 105-1</a>, <a href="?chapter=105#book-table-105-2">105-2</a>, <a href="?chapter=105#book-table-105-3">105-3</a>), <a href="?chapter=105#p1688">p. 1688</a> (<a href="?chapter=105#book-table-105-10">Table 105-10</a>); Harrison 22e, p. 1024; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016; <a href="?chapter=105#p1689">Hazzard p. 1689</a></p>
@@ -253,13 +253,13 @@ A low procalcitonin does not exclude bacteria either.
 
 ## Which antibiotic do I start
 
-Is the pneumonia severe, or an unusual germ likely? Is he frail? If neither, treat him like a younger adult, whatever his age.
+Is the pneumonia severe, or an unusual organism likely? Is he frail? If neither, treat him like a younger adult, whatever his age.
 
 **First antibiotic by patient**
 
 | The patient | Exam (Hazzard) | Now (ATS/IDSA, 2019) |
 |---|---|---|
-| Fit, at home | Amoxicillin-clavulanate or a second-generation cephalosporin (cefuroxime),<br>**plus** azithromycin or a fluoroquinolone. | Healthy, no risk of a resistant germ: amoxicillin or doxycycline alone.<br>With comorbidities: the β-lactam plus a macrolide or doxycycline, or a respiratory fluoroquinolone alone. |
+| Fit, at home | Amoxicillin-clavulanate or a second-generation cephalosporin (cefuroxime),<br>**plus** azithromycin or a fluoroquinolone. | Healthy, no risk of a resistant organism: amoxicillin or doxycycline alone.<br>With comorbidities: the β-lactam plus a macrolide or doxycycline, or a respiratory fluoroquinolone alone. |
 | On the ward, or mildly frail | Amoxicillin-clavulanate, ceftriaxone, cefotaxime or ceftaroline,<br>**plus** azithromycin or a fluoroquinolone.<br>Mildly frail: independent or nearly so in basic daily activities before the pneumonia. | On the ward: also a respiratory fluoroquinolone alone. |
 | Severe pneumonia | Ceftriaxone, cefotaxime, ceftaroline or ertapenem,<br>**plus** azithromycin or a fluoroquinolone: better than a fluoroquinolone alone.<br>Risk of *S. aureus* or *Pseudomonas*: add its drug (below). | The same pairs. |
 | Moderately or severely frail | Ertapenem,<br>or amoxicillin-clavulanate alone,<br>or ceftriaxone plus clindamycin.<br>They cover *Enterobacteriaceae* and anaerobes: weigh local resistance. | No routine anaerobic cover, even after suspected aspiration, unless abscess or empyema is suspected. |
@@ -275,9 +275,9 @@ In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate a
 
 **Cefepime and ceftazidime** share *Pseudomonas*. Neither covers MRSA or *Legionella*, nor anaerobes reliably.
 
-**When the germ is known or suspected**
+**When the organism is known or suspected**
 
-| The germ | Exam (Hazzard) | Now |
+| The organism | Exam (Hazzard) | Now |
 |---|---|---|
 | *Pseudomonas aeruginosa* | An antipseudomonal β-lactam **plus** ciprofloxacin, levofloxacin, amikacin or tobramycin. | Proven susceptible: one β-lactam, preferably not a carbapenem<span class="study-source-link"> (IDSA, 2026)</span>.<br>But still in septic shock or at high risk of death: consider two active drugs.<br>Hospital-acquired: 7 days<span class="study-source-link"> (IDSA/ATS, 2016)</span>. |
 | ESBL-producing Enterobacteriaceae | Ertapenem. | Consider it only if his culture within 12 months or local data show one<span class="study-source-link"> (ATS/IDSA, 2019; IDSA, 2026)</span>.<br>Critically ill or low albumin: meropenem or imipenem.<br>Avoid piperacillin-tazobactam and cefepime, even if reported susceptible<span class="study-source-link"> (IDSA, 2026)</span>. |
@@ -299,22 +299,24 @@ In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate a
 
 **Dose by creatinine clearance (mL/min)**
 
-| The drug | Usual dose | With a weak kidney |
+| The drug | Usual dose | In renal impairment |
 |---|---|---|
 | Cefepime | 2 g every 8 h | 30–50: 2 g every 12 h<br>10–30: 2 g every 24 h<br>Below 10: 1 g every 24 h |
 | Levofloxacin | 500 mg every 12–24 h | 20–50: 250 mg every 12–24 h<br>10–20: 125 mg every 12–24 h<br>Below 10: 125 mg every 24 h |
 | Meropenem | 1 g every 8 h | 30–50: 1 g every 12 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
+| Imipenem | 1 g every 6–8 h | 30–50: 250–500 mg every 6–8 h<br>Below 30: 250–500 mg every 12 h |
 | Piperacillin-tazobactam | 4/0.5 g every 6–8 h | 20–50: 2/0.25 g every 6 h<br>Below 20: 2/0.25 g every 8 h |
 | Amoxicillin-clavulanate by vein | 2 g every 6–8 h | 30–50: 1 g every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
 | Amoxicillin-clavulanate by mouth | 2/0.125 g every 12 h | 30–50: 500 mg every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
 | Ciprofloxacin | By vein 400 mg every 12 h<br>By mouth 500 mg every 12 h | Below 30, by vein: 200 mg every 12 h<br>Below 30, by mouth: 250 mg every 12 h |
-| Tobramycin | 4–7 mg/kg every 24 h | 40–60: 3.5 mg/kg every 24 h<br>30–40: 2.5 mg/kg<br>20–30: 2 mg/kg<br>10–20: 1.5 mg/kg |
+| Amikacin | 15–20 mg/kg every 24 h | 60–80: 9–12 mg/kg every 24 h<br>40–60: 6–9 mg/kg<br>30–40: 4.5–6 mg/kg<br>20–30: 3–4.5 mg/kg<br>10–20: 1.5–3 mg/kg<br>Below 10: 1–1.5 mg/kg |
+| Tobramycin | 4–7 mg/kg every 24 h | 60–80: 4 mg/kg every 24 h<br>40–60: 3.5 mg/kg<br>30–40: 2.5 mg/kg<br>20–30: 2 mg/kg<br>10–20: 1.5 mg/kg |
 
 Below 30, halve ertapenem to 500 mg. Ceftriaxone needs no change above 10. Azithromycin, linezolid, and moxifloxacin need no renal adjustment. Below 10 give at most 2 g of ceftriaxone in 24 hours.
 
 By its label, **levofloxacin** 500 mg daily starts with a full dose, then 250 mg every 24 hours at 20 to 49. There, 750 mg daily becomes 750 mg every 48 hours<span class="study-source-link"> (levofloxacin label, 2024)</span>.
 
-**New confusion or hallucinations on cefepime**, above all with a weak kidney, suggest neurotoxicity: stop it<span class="study-source-link"> (cefepime label, 2023)</span>.
+**New confusion or hallucinations on cefepime**, above all in renal impairment, suggest neurotoxicity: stop it<span class="study-source-link"> (cefepime label, 2023)</span>.
 
 With a prolonged QT interval, doxycycline is an option for *Mycoplasma*. Azithromycin can prolong it, and sotalol or a fluoroquinolone adds to that risk<span class="study-source-link"> (Harrison 22e, pp. 1172, 1177, 1466)</span>.
 
@@ -336,7 +338,7 @@ Most patients stabilize in 3 to 4 days, or up to 7 days if frail. He may go home
 
 ### Tablets and length of treatment
 
-Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment. Once the germ is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
+Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment. Once the organism is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
 
 **Exam:** 5 to 7 days are enough. Treat longer for *Legionella*, resistant gram-negative bacilli or MRSA. Fever over 72 hours, more than one sign of instability, inadequate first cover or complications may also lengthen it.
 
@@ -481,7 +483,7 @@ He stops the drug if new symptoms appear, above all unexplained tiredness, poor 
 
 ### Active tuberculosis
 
-Give isoniazid, rifampin, pyrazinamide and ethambutol for **2 months**, then isoniazid and rifampin for **at least 4 more**. Ethambutol may stop once the germ proves susceptible to the other three.
+Give isoniazid, rifampin, pyrazinamide and ethambutol for **2 months**, then isoniazid and rifampin for **at least 4 more**. Ethambutol may stop once the organism proves susceptible to the other three.
 
 - Add pyridoxine 10 to 50 mg/day in alcoholism, malnutrition, diabetes or kidney failure, against neuropathy.
 - Stop pyrazinamide if gout develops, but an isolated rise in uric acid usually allows treatment to continue<span class="study-source-link"> (Harrison 22e, p. 1397)</span>.
@@ -496,7 +498,7 @@ A sputum culture still positive after **4 to 5 months** means treatment failure.
 
 **A 4-month course** is a conditional alternative from age 12 in drug-susceptible pulmonary disease: isoniazid, rifapentine and moxifloxacin daily for 17 weeks, with pyrazinamide for the first 8<span class="study-source-link"> (ATS/CDC/ERS/IDSA, 2025, Table 1)</span>.
 
-**When he cannot take a drug (susceptible germ)**
+**When he cannot take a drug (susceptible organism)**
 
 | He cannot take | What he gets |
 |---|---|
@@ -535,7 +537,7 @@ Above age 65 there are 25 to 40 cases per 1,000 people a year, and 7% to 35% of 
 
 Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Silent microaspiration occurs in up to half of older adults hospitalized for pneumonia.
 
-Less often the germ is inhaled (tuberculosis, viruses, fungi), spreads from nearby, enters through an endotracheal tube or comes through the blood. Staphylococcal pneumonia after influenza does not come through the blood.
+Less often the organism is inhaled (tuberculosis, viruses, fungi), spreads from nearby, enters through an endotracheal tube or comes through the blood. Staphylococcal pneumonia after influenza does not come through the blood.
 
 With age the rib cage stiffens, the breathing muscles and the immune system weaken, and the brain responds less to low oxygen and high carbon dioxide. So an older patient feels less breathless, the infection advances faster, and respiratory failure comes more easily.
 
@@ -586,7 +588,7 @@ The scars have names. A **Ghon focus** is the small first lesion in the lung, wi
 | Hospital-acquired pneumonia (HAP) | It starts after more than 48 hours in the hospital. Book: also within 10 to 14 days of discharge.<br>Early is before day 5, late from day 5 on. Now cover Pseudomonas in both. | <span class="study-source-link"><a href="?chapter=105#p1681">p. 1681</a>, <a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2026</span> |
 | Cefepime and ceftazidime | Both cover Pseudomonas aeruginosa.<br>Neither covers methicillin-resistant Staphylococcus aureus (MRSA) or Legionella. | <span class="study-source-link"><a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2026</span> |
 | Tuberculin skin test | Under 10 mm: test again after 2 weeks.<br>Positive at 10 mm or more with a rise of at least 6 mm.<br>Bacillus Calmette-Guerin (BCG) vaccination can make it falsely positive. | <span class="study-source-link"><a href="?chapter=105#p1693">p. 1693</a></span> · <span class="exam-chip">2025</span> |
-| Health care-associated pneumonia (HCAP) | One is enough: chronic dialysis within 30 days, a nursing home, 2 days or more in hospital in the last 90, home infusions or wound care, or a resistant germ in the family.<br>Now abandoned. | <span class="study-source-link"><a href="?chapter=105#p1682">p. 1682</a></span> · <span class="exam-chip">2024</span> |
+| Health care-associated pneumonia (HCAP) | One is enough: chronic dialysis within 30 days, a nursing home, 2 days or more in hospital in the last 90, home infusions or wound care, or a resistant organism in the family.<br>Now abandoned. | <span class="study-source-link"><a href="?chapter=105#p1682">p. 1682</a></span> · <span class="exam-chip">2024</span> |
 | Fit for discharge | Heart rate below 100, respiratory rate below 24, axillary temperature below 37.2 °C.<br>Systolic above 90 mmHg and saturation above 90%.<br>Good awareness, takes drugs by mouth. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a></span> · <span class="exam-chip">2022</span> |
 | SCAP severity score | Heaviest item: arterial pH below 7.30, 13 points.<br>Then systolic pressure below 90 mmHg, 11 points.<br>Above 20 points the risk is high.<br>More than 30 breaths/min gives 9 points, low oxygen 6.<br>Confusion, blood urea nitrogen above 30, more than one lobe and age 80 or more give 5 each.<br>Below 10 points the risk is low, 10 to 19 intermediate. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> · <span class="exam-chip">2021</span> |
 | Who is prone to pneumonia | Diabetes, COPD, cancer, and heart, liver or kidney disease.<br>Drugs: sedatives, antipsychotics and proton pump inhibitors. | <span class="study-source-link"><a href="?chapter=105#p1680">p. 1680</a></span> · <span class="exam-chip">2021</span> |

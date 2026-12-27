@@ -259,7 +259,7 @@ Mild, low-risk disease without symptoms needs no treatment.
 - hematocrit above 50%, thrombophilia, untreated sleep apnea
 - International Prostate Symptom Score (IPSS) above 19 (0 to 35 points; 20 or more is severe)
 - uncontrolled heart failure
-- heart attack or stroke within 6 months
+- myocardial infarction or stroke within 6 months
 
 ### Work-up
 
@@ -292,9 +292,9 @@ Sexual function and anemia improve moderately. Walking, mood and bone density im
 
 From age 65, do not treat a low level routinely. Offer it for symptoms with clearly low mornings, after discussing risks<span class="study-source-link"> (Endocrine Society, 2018)</span>.
 
-**Exam:** the long-term effect on heart attack, stroke and fractures is unknown.
+**Exam:** the long-term effect on myocardial infarction, stroke and fractures is unknown.
 
-**Now:** in men aged 45 to 80 at high cardiovascular risk, heart attacks and strokes did not increase. Atrial fibrillation, pulmonary embolism, acute kidney injury and fractures did<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024)</span>.
+**Now:** in men aged 45 to 80 at high cardiovascular risk, myocardial infarctions and strokes did not increase. Atrial fibrillation, pulmonary embolism, acute kidney injury and fractures did<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024)</span>.
 
 ### Preparation
 
@@ -472,7 +472,7 @@ Thyroid hormone, hydrocortisone and testosterone are cleared more slowly: start 
 | High calcium: read the PTH | Low parathyroid hormone (PTH): look for malignancy, such as multiple myeloma.<br>High PTH with renal failure: tertiary hyperparathyroidism. | <span class="study-source-link"><a href="?chapter=97#p1538">p. 1538</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Steroid dose above the normal | Prednisone of only 5 mg a day is already too much for many older patients.<br>After more than 1 month, taper over days to months. | <span class="study-source-link">p. 1530, p. 1532</span> · <span class="exam-chip">2026, 2025</span> |
 | Daily hydrocortisone replacement | 15 to 20 mg a day: 20 mg once, or 15 mg in the morning and 5 mg at lunch.<br>Avoid late afternoon and evening. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023</span> |
-| When testosterone is forbidden | Active prostate or breast cancer.<br>Caution: PSA above 4.0 ng/mL, hematocrit above 50, heart attack or stroke within 6 months. | <span class="study-source-link"><a href="?chapter=97#p1534">p. 1534</a></span> · <span class="exam-chip">2025</span> |
+| When testosterone is forbidden | Active prostate or breast cancer.<br>Caution: PSA above 4.0 ng/mL, hematocrit above 50, myocardial infarction or stroke within 6 months. | <span class="study-source-link"><a href="?chapter=97#p1534">p. 1534</a></span> · <span class="exam-chip">2025</span> |
 | Follow-up on testosterone | Check the hematocrit after 3 to 6 months. Above 54%, reduce the dose or stop.<br>Stop after 6 months without benefit.<br>From age 70, no PSA monitoring. | <span class="study-source-link"><a href="?chapter=97#p1535">p. 1535</a>, <a href="?chapter=97#p1536">p. 1536</a></span> |
 | Paget disease bone pain | It develops in 40%: a constant ache, worse under load and at night. | <span class="study-source-link"><a href="?chapter=97#p1541">p. 1541</a></span> · <span class="exam-chip">2024</span> |
 | Water balance in old age | Antidiuretic hormone (ADH) rises with age.<br>The kidney's response to it may be impaired.<br>Thirst is weaker. | <span class="study-source-link">p. 1529, p. 1530</span> · <span class="exam-chip">2020</span> |

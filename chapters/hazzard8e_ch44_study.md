@@ -2,7 +2,7 @@
 
 # Sleep Disorders
 
-Poor sleep in old age goes with illness more than with age. Before any sleeping pill, look for the illness or the drug that disturbs his sleep.
+Poor sleep in old age goes with illness more than with age. Before any hypnotic, look for the illness or the drug that disturbs his sleep.
 
 ## "I sleep badly": what is normal, and what is not
 
@@ -48,7 +48,7 @@ Count insomnia under 3 months as short term, from the first bad night and not fr
 **Which drug keeps him awake**
 
 - **Alerting drugs near bedtime** can disturb sleep: caffeine, nicotine, stimulants, bronchodilators, corticosteroids, thyroid hormone, beta-blockers and calcium channel blockers.
-- **Sedating drugs** make him sleep by day, and then he often cannot at night: sleeping pills, antihistamines, antipsychotics, antidepressants and other antihypertensives.
+- **Sedating drugs** make him sleep by day, and then he often cannot at night: hypnotics, antihistamines, antipsychotics, antidepressants and other antihypertensives.
 - **Alcohol (late-night fragmentation):** taken before bed, it makes him fall asleep faster, but he often wakes 2 to 3 hours later.
 
 **A sleep study is not necessary** unless you suspect another sleep disorder, such as apnea. Use a 1- to 2-week sleep diary, with actigraphy (a wrist recorder) if it may be inaccurate.
@@ -85,7 +85,7 @@ Sleep restriction can make him sleepier at first, so warn about driving and fall
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–658</a>, <a href="?chapter=44#p661">661–662</a>; Harrison 22e, p. 215; Ham's 8e, p. 356; AASM insomnia drug guideline (Sateia et al.), 2017; AASM chronic insomnia combination treatment guideline (Buysse et al.), 2026; Brazilian Sleep Association insomnia guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bec9f7bc700b6732cb9a08cd">Asked 1x · 2022</a></p>
 
-## Sleeping pills: what they give, how to stop one, which one if he must
+## Hypnotics: what they give, how to stop one, which one if he must
 
 **Benzodiazepines** shorten sleep onset by about 10 minutes and add 30 to 60 minutes of sleep. They bring confusion, falls, fractures and tolerance, and rebound insomnia and withdrawal when stopped. They calm anxiety; Z-drugs generally do not. In Alzheimer disease they are linked with more pneumonia.
 
@@ -157,7 +157,7 @@ If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="stud
 
 - **Behavioral treatment for insomnia** needs a patient who can take part, which dementia may prevent. Some programs involve the caregiver.
 - **CPAP** treats sleep apnea found on a sleep study. It can succeed in mild to moderate dementia and improve thinking, but severe dementia may prevent its use.
-- **Most sleeping pills** are relatively contraindicated in significant dementia. They bring falls and confusion.
+- **Most hypnotics** are relatively contraindicated in significant dementia. They bring falls and confusion.
 
 **Sleep rules for the nursing home**
 
@@ -329,7 +329,7 @@ Other clues:
 
 | Look at | Obstructive (OSA) | Central |
 | --- | --- | --- |
-| Chest and belly | Effort goes on | No effort |
+| Chest and abdomen | Effort goes on | No effort |
 | Who | Obesity, male sex, older age, menopause<br>Low thyroid function | Heart failure first (breathing waxes and wanes). Stroke, opioids, atrial fibrillation, chronic kidney disease |
 
 **Mixed** events have parts of both, and one patient can have both kinds.
@@ -338,7 +338,7 @@ Other clues:
 
 The apnea-hypopnea index (AHI) counts events of at least 10 seconds per hour of sleep. **Above 15**, or **above 5** with significant symptoms or related illness, is sleep apnea. **Above 30** is severe. An apnea is a full stop of the airflow, a hypopnea a partial one. By grade, 5 to 14 is **mild** and 15 to 29 is **moderate**.
 
-**A night in the sleep laboratory** records brain waves, eye movements and muscle tone, so it shows the sleep stage. It also records the airflow and the effort of chest and belly. Most home tests record only airflow, effort and oxygen.
+**A night in the sleep laboratory** records brain waves, eye movements and muscle tone, so it shows the sleep stage. It also records the airflow and the effort of chest and abdomen. Most home tests record only airflow, effort and oxygen.
 
 Home sleep apnea testing (HSAT) is only for patients with a high pretest probability of OSA and no significant cardiopulmonary disease.
 
@@ -351,7 +351,7 @@ Home sleep apnea testing (HSAT) is only for patients with a high pretest probabi
 | Atrial fibrillation or an alpha-blocker | Avoid peripheral arterial tone home devices. This does not apply to home tests of airflow and effort. |
 | A negative home test, still suspected | It never excludes OSA. It usually cannot tell whether he slept. |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–649</a>, <a href="?chapter=47#p704">Ch. 47 p. 704</a>; Harrison 22e, pp. 2278–2282; Harrison 22e, p. 2280; Ham's 8e, p. 360</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–649</a>, <a href="?chapter=47#p704">Ch. 47 p. 704</a>; Harrison 22e, pp. 2278–2282; Ham's 8e, p. 360</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Keep him on CPAP, and what to do if he cannot
@@ -383,7 +383,7 @@ A patient with minimal symptoms may decline. A **sleepy driver** must be urged t
 
 If he cannot tolerate CPAP, modest treatments together may be enough.
 
-**Sleeping pills are avoided** in most patients with moderate to severe OSA. Avoid alcohol too.
+**Hypnotics are avoided** in most patients with moderate to severe OSA. Avoid alcohol too.
 
 **Instead of CPAP**
 
@@ -444,7 +444,7 @@ In most studies the risk of obstructive sleep apnea rises until **age 70**, then
 
 Central apnea is two to three times as common at 65 to 90 as at 39 to 64. In middle age, moderate to severe apnea was found in 6% of women and 13% of men.
 
-Broken sleep and falling oxygen in sleep apnea are linked with high blood pressure, diabetes and disease of the coronary and brain arteries.
+Broken sleep and falling oxygen in sleep apnea are linked with hypertension, diabetes and disease of the coronary and brain arteries.
 
 Poor sleep is linked with cognitive decline, nursing home placement and death. In dementia, frequent wandering and confusion at night are a leading cause of placement. Both short and long sleep go with a higher risk of death, and the cause is unknown.
 

@@ -135,7 +135,7 @@ In average-risk stage II or III disease, preoperative fluoropyrimidine with oxal
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Regular CT is of uncertain value; if done, it is once or twice a year for the first 3 years.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e, pp. 657–658; André et al., Lancet Oncol 2020 (IDEA); SEOM adjuvant colon cancer guideline, 2023; NICE colorectal cancer guideline (NG151); Harrison 22e, p. 656</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e, pp. 656, 657–658; André et al., Lancet Oncol 2020 (IDEA); SEOM adjuvant colon cancer guideline, 2023; NICE colorectal cancer guideline (NG151)</p>
 
 ## Colorectal cancer that has spread
 
@@ -188,7 +188,7 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 | **Irinotecan alone** | Over 70, more severe neutropenia and diarrhea. |
 | **Bevacizumab** | It may cause arterial clots (infarction, stroke). At 65 or older the risk was **7.1%**, against 2.3% with chemotherapy alone, and **17.9%** after an earlier clot.<br>After an infarction or stroke, keep it for carefully selected patients. |
 
-**Before bevacizumab** ask about a recent operation and a bleed. It can cause bleeding, a hole in the bowel, high blood pressure and poor wound healing.
+**Before bevacizumab** ask about a recent operation and a bleed. It can cause bleeding, bowel perforation, hypertension and poor wound healing.
 
 **Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less. With warfarin check the INR more often, because patients have bled to death.
 
@@ -283,7 +283,7 @@ With up to 3 nodules of 3 cm or less, surgery was not superior to radiofrequency
 
 With inoperable HCC and Child–Pugh A, sorafenib prolonged survival. Lenvatinib gave similar survival at 65 or older and in younger adults.
 
-Hand–foot syndrome appears more common in older adults on sorafenib, and hypertension on lenvatinib. Let **sore feet** or **high blood pressure** guide the choice.
+Hand–foot syndrome appears more common in older adults on sorafenib, and hypertension on lenvatinib. Let **sore feet** or **hypertension** guide the choice.
 
 Regorafenib, cabozantinib and nivolumab showed benefit after **sorafenib**. So did ramucirumab, if alpha-fetoprotein exceeds 400 ng/mL<span class="study-source-link"> (Harrison 22e, p. 664)</span>.
 
@@ -295,7 +295,7 @@ Before atezolizumab–bevacizumab, look for varices by endoscopy and band large 
 
 More: [cirrhosis surveillance](?chapter=86s&focus=full).
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1389">Ch. 88 p. 1389</a>; <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF); Yopp et al., J Hepatol 2026 (IMbrave050); Harrison 22e, p. 2633; Harrison 22e, p. 2633; Hazzard p. 1389</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1389">Ch. 88 p. 1389</a>; <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664, 2633; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF); Yopp et al., J Hepatol 2026 (IMbrave050); Hazzard p. 1389</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-20e54ddaf7f4529fefdbae47">Asked 1x · 2024</a></p>
 
 ## Esophageal cancer: which type, which risk
@@ -309,7 +309,7 @@ More: [cirrhosis surveillance](?chapter=86s&focus=full).
 
 Long PPI treatment has not been shown to raise the risk in Barrett esophagus. More: [Upper Gastrointestinal Disorders](?chapter=85s&focus=full).
 
-Trouble swallowing in a patient who drinks and smokes points to squamous cell cancer.
+Dysphagia in a patient who drinks and smokes points to squamous cell cancer.
 
 ### Treatment
 
@@ -321,7 +321,7 @@ After chemoradiation and a complete resection, tumor may still be found in the s
 
 A single drug, such as capecitabine, may palliate **metastatic** disease, particularly with poor function or serious comorbidity. If the tumor blocks his swallowing, a stent opens the way.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644–645; Harrison 22e, p. 644</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644–645</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edac86c45eaf0d742915980">Asked 1x · 2021</a></p>
 
 ## Anal cancer, and the pelvic bones after it

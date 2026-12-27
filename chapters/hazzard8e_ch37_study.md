@@ -216,7 +216,7 @@ yes: This is hypogonadism. Testosterone improves libido, activity and ED modestl
 no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
 ```
 
-In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more heart attacks or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
+In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more myocardial infarctions or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 

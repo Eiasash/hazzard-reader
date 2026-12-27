@@ -233,7 +233,7 @@ An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsc
 
 Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs urgent reassessment. If confirmed, consider immediate CT. With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
-<p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3572, 3575; NICE NG232 head injury guideline, 2023; Harrison 22e, p. 3571</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3571, 3572, 3575; NICE NG232 head injury guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-14a74b272deb47e84ad4ed44">Asked 1x · 2024</a></p>
 
 ## First seizure in old age

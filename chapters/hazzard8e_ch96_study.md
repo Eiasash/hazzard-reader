@@ -102,7 +102,7 @@ After history and examination, send a blood count with reticulocytes, metabolic 
 
 Bone marrow is not routine. Examine it when a second cytopenia is unexplained or the first treatment fails.
 
-**Serious bleeding** (brain, or gut with a falling hemoglobin): admit him and give immunoglobulin into the vein, high-dose dexamethasone and platelets together. Stop at once every drug that promotes bleeding.
+**Serious bleeding** (brain, or gut with a falling hemoglobin): admit him and give intravenous immunoglobulin, high-dose dexamethasone and platelets together. Stop at once every drug that promotes bleeding.
 
 **No or minor bleeding, exam:** treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L`. First-line therapy is **prednisone 0.5–2.0 mg/kg/day** or dexamethasone 40 mg/day for 4 days. On steroids, watch blood pressure, glucose, sleep, mood, stomach, muscles and bones.
 
@@ -192,7 +192,7 @@ SSRIs may cause bleeding instead.
 
 Think of it when a clot, or a stroke before 55, comes with unexplained low platelets, 20 to 130 × 10⁹/L in the criteria<span class="study-source-link"> (Harrison 22e, p. 2838)</span>.
 
-**Exam:** At 65, a second ischemic stroke with low platelets calls for the tests. Palpitations point to atrial fibrillation. On-and-off fever and a father's heart attack at 80 point to neither.
+**Exam:** At 65, a second ischemic stroke with low platelets calls for the tests. Palpitations point to atrial fibrillation. On-and-off fever and a father's myocardial infarction at 80 point to neither.
 
 Test for lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I. Repeat a positive test after at least 12 weeks: an acute clot can make it transiently positive. Do not screen older adults routinely.
 
@@ -352,7 +352,7 @@ After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice 
 
 | The patient has | The choice |
 | :--- | :--- |
-| Poor kidney function or high bleeding risk | Unfractionated heparin (UFH) into the vein, if rapid reversal may be needed: half-life 30 to 60 minutes.<br>Low-molecular-weight heparin (LMWH) can accumulate: below a CrCl of 30 mL/min enoxaparin 1 mg/kg **once** a day.<br>No fondaparinux below a CrCl of 30 mL/min. |
+| Poor kidney function or high bleeding risk | Intravenous unfractionated heparin (UFH), if rapid reversal may be needed: half-life 30 to 60 minutes.<br>Low-molecular-weight heparin (LMWH) can accumulate: below a CrCl of 30 mL/min enoxaparin 1 mg/kg **once** a day.<br>No fondaparinux below a CrCl of 30 mL/min. |
 | CrCl of 15 to 29 mL/min | Apixaban at full clot dose, with caution.<br>In Israel, not recommended below 15 mL/min or on dialysis<span class="study-source-link"> (Israeli apixaban guide, 2026)</span>. |
 | Cancer | A DOAC or LMWH<span class="study-source-link"> (ASH, 2021)</span>, until he is declared cancer-free.<br>For a DVT or pulmonary embolism with an active gastrointestinal cancer, favor LMWH<span class="study-source-link"> (Harrison 22e, p. 2163)</span>. |
 | Antiphospholipid syndrome | Warfarin, not a DOAC. |
@@ -364,7 +364,7 @@ Give an IV bolus of 80 U/kg of UFH followed by 18 U/kg/h, monitored every 6 hour
 
 **Which heparin first:** LMWH. It brings fewer clots, fewer major bleeds and fewer deaths than UFH, and usually needs no monitoring.
 
-UFH can also go under the skin in a fixed dose without monitoring: 333 U/kg first, then 250 U/kg every 12 hours. This is rarely used, for a short time and in some patients.
+UFH can also be given subcutaneously in a fixed dose without monitoring: 333 U/kg first, then 250 U/kg every 12 hours. This is rarely used, for a short time and in some patients.
 
 If the aPTT stays short despite therapeutic anti-Xa activity, follow the anti-Xa level, not the aPTT<span class="study-source-link"> (Harrison 22e, p. 947)</span>.
 
@@ -399,8 +399,8 @@ In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and it
 **HAS-BLED adds up the risk of bleeding, one point each**
 
 - systolic pressure above 160 mm Hg
-- a sick liver: cirrhosis, bilirubin above 2 times the limit, enzymes above 3 times
-- sick kidneys: dialysis, a transplant, creatinine from 2.26 mg/dL
+- abnormal liver function: cirrhosis, bilirubin above 2 times the limit, enzymes above 3 times
+- abnormal kidney function: dialysis, a transplant, creatinine from 2.26 mg/dL
 - an earlier stroke
 - a bleed that needed the hospital or a transfusion
 - an unstable INR: in the range less than 60% of the time

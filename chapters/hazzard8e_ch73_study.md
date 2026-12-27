@@ -63,7 +63,7 @@ About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old
 
 **The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific. Calcium in the aortic cusps, the mitral ring and the coronary arteries often comes together in old age.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, p. 2038; ACC/AHA valvular heart disease guideline, 2020.; Harrison 22e, p. 2002; Harrison 22e, p. 2002</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
 
 ## The ECG, the pulse and extra beats
@@ -108,7 +108,7 @@ When you suspect it, first exclude light-chain amyloidosis with serum free light
 
 **After an infarction** old patients die and develop heart failure far more often, probably because the reserve is used up. A sudden rise in blood pressure is badly tolerated too.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1117">Hazzard pp. 1117–1118</a>, <a href="?chapter=73#p1121">1121</a>, <a href="?chapter=73#p1123">1123–1126</a>; Harrison 22e, pp. 2023, 2027; European Society of Cardiology heart failure guideline, 2026.; Harrison 22e, p. 1883</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1117">Hazzard pp. 1117–1118</a>, <a href="?chapter=73#p1121">1121</a>, <a href="?chapter=73#p1123">1123–1126</a>; Harrison 22e, pp. 1883, 2023, 2027; European Society of Cardiology heart failure guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f6a934085589d01c76d9730c,mcq-d852902c476364b525be2fb0">Asked 2x · 2025, 2023</a></p>
 
 ## On effort: the stress test, and why he tires

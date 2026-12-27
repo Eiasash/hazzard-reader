@@ -29,7 +29,7 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 - **Malnutrition or nephrotic syndrome:** albumin is low here too.
 - **Heart failure:** output is low, even with leg and lung edema.
 - **Septic shock:** fluid moves out of the effective circulation.
-- **Diuretics, loss of salt, or too little to drink:** he is dry.
+- **Diuretics, loss of salt, or too little to drink:** he is volume-depleted.
 - **ACE inhibitors, NSAIDs and cyclosporine:** the kidney can no longer regulate its own blood flow.
 
 If his renal arteries are already diseased, a little fluid loss or a slightly low pressure is enough.
@@ -43,7 +43,7 @@ If his renal arteries are already diseased, a little fluid loss or a slightly lo
 - **Myeloma:** its proteins block the tubules.
 - **Glomerulonephritis and vasculitis:** they injure the glomeruli and the small vessels.
 - **Interstitial nephritis,** usually from a drug. Leukemia, lymphoma and sarcoidosis can infiltrate the same tissue.
-- **Poisons of the tubules:** aminoglycosides, contrast, intravenous immunoglobulin, heavy metals and organic solvents.
+- **Tubular toxins:** aminoglycosides, contrast, intravenous immunoglobulin, heavy metals and organic solvents.
 - **A blocked vessel:** atheroembolic disease, or a clot in the vena cava.
 
 **After the kidney (postrenal)**
@@ -106,7 +106,7 @@ ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenou
 
 **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1283</a>, <a href="?chapter=83#p1287">1287</a>; <a href="?chapter=60#p929">Ch. 60 p. 929</a>; <a href="?chapter=68#p1063">Ch. 68 p. 1063</a>; Harrison 22e, pp. 340, 342, 2373–2377, 2380–2382, 2427; KDIGO AKI guideline, 2012; KDIGO CKD guideline, 2024; ACR gout guideline, part 2, 2012; Harrison 22e, p. 2379; Harrison 22e, p. 2379</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1283</a>, <a href="?chapter=83#p1287">1287</a>; <a href="?chapter=60#p929">Ch. 60 p. 929</a>; <a href="?chapter=68#p1063">Ch. 68 p. 1063</a>; Harrison 22e, pp. 340, 342, 2373–2377, 2379, 2380–2382, 2427; KDIGO AKI guideline, 2012; KDIGO CKD guideline, 2024; ACR gout guideline, part 2, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7e475d72d1c6b9b8c726614b,mcq-7f71419177e54d446b41de5d,mcq-37ef49b08af5012046c10790">Asked 3x · 2026, 2024, 2022</a></p>
 
 ## What to do first, and when to dialyze at once
@@ -125,6 +125,8 @@ He may need fluid urgently when:
 - the systolic pressure is below 100 mm Hg
 - the pulse is above 90
 - he takes more than 20 breaths per minute
+- the capillary refill takes more than 2 seconds, or his hands and feet are cold
+- the NEWS score is 5 or more
 
 In advanced liver disease too much fluid may worsen the ascites and the breathing.
 
@@ -200,7 +202,7 @@ Malnutrition on dialysis has several causes: diet restrictions, poor appetite, d
 
 Low albumin just before dialysis predicts death. It does not prove malnutrition, but malnutrition is believed to be a major contributor.
 
-Zinc, or pyridoxine 50 mg/day by mouth, may help.
+Against malnutrition food supplements may help, and so may zinc or pyridoxine 50 mg/day by mouth.
 
 Look from time to time for cognitive impairment. <a href="?chapter=42s&amp;focus=full#cognition-and-specific-medical-conditions">Frailty</a> is common too, with a high risk of falls.
 
@@ -373,7 +375,7 @@ Leg edema is the commonest symptom. Often only albuminuria is found. Renal vein 
 | **The urine** | Foamy<br>Blood, if any, only under the microscope | Blood, with red-cell casts |
 | **Blood tests** | Low albumin<br>High lipids | Rising creatinine |
 
-Edema and high blood pressure occur in both.
+Edema and hypertension occur in both.
 
 **Nephrotic: think of**
 
@@ -503,7 +505,7 @@ Consider a biopsy if the diagnosis would change treatment. Corticosteroids impro
 
 About **80%** of older patients recover partly or fully within 6 months.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard pp. 1283–1285</a>, <a href="?chapter=83#p1287">1287</a>; Harrison 22e, pp. 2381, 2414, 2417; Harrison 22e, p. 2420</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard pp. 1283–1285</a>, <a href="?chapter=83#p1287">1287</a>; Harrison 22e, pp. 2381, 2414, 2417, 2420</p>
 
 ## Is it chronic, which stage, and who goes to the nephrologist?
 
@@ -569,7 +571,7 @@ Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or 
 
 ## How to slow it down
 
-Without treatment, a chronic kidney disease such as diabetic nephropathy cost 7 to 10 mL/min a year in the past.
+Untreated, a chronic kidney disease such as diabetic nephropathy used to cost 7 to 10 mL/min a year.
 
 ### Blood pressure
 
@@ -620,7 +622,7 @@ At first the eGFR may be high, above 120 mL/min/1.73 m², with a little albumin 
 
 ## Is the renal artery narrow?
 
-It explains 2% to 3% of all hypertension, but perhaps 40% of hypertension that resists treatment. In old patients almost 90% of it is atherosclerosis.
+A narrow renal artery explains 2% to 3% of all hypertension, but perhaps 40% of hypertension that resists treatment. In old patients almost 90% of it is atherosclerosis.
 
 Suspect renal artery stenosis with:
 

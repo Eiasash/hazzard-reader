@@ -158,7 +158,7 @@ The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairm
 
 | What he has | Think of |
 | --- | --- |
-| People or animals, poor sight, a clear mind. **He knows that they are not real.** | **Charles Bonnet syndrome** |
+| People or animals, poor vision, a clear mind. **He knows that they are not real.** | **Charles Bonnet syndrome** |
 | Children or furry animals, early in the disease. His thinking changes from day to day, he is stiff and slow. | **Dementia with Lewy bodies** |
 | Vague pictures, late in the disease | Alzheimer disease |
 | He is drowsy or restless, and it is worse at night. | **Delirium** |
@@ -194,7 +194,7 @@ Of all eye patients 10.2% have a Charles Bonnet syndrome.
 
 **One side is not washed, not shaved or not dressed:** neglect. Show him a finger on both sides at once. He sees only one, although each side alone was seen.
 
-**Depression** is the most frequent mood disorder in old age. Look for a cause: a stroke, Parkinson disease, a slow thyroid, and drugs such as beta-blockers, reserpine and clonidine. Euphoria is rarer and points to the frontal lobe or to mania.
+**Depression** is the most frequent mood disorder in old age. Look for a cause: a stroke, Parkinson disease, hypothyroidism, and drugs such as beta-blockers, reserpine and clonidine. Euphoria is rarer and points to the frontal lobe or to mania.
 
 Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives and their withdrawal, epilepsy, multiple sclerosis, Alzheimer disease, frontotemporal dementia and dementia with Lewy bodies.
 

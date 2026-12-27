@@ -394,7 +394,7 @@ Impaired thirst and reduced urinary water conservation heighten dehydration risk
 A measured serum osmolality **above 300 mOsm/kg** with normal glucose and urea means that he drinks too little<span class="study-source-link"> (ESPEN, 2022)</span>:
 
 - **He looks well:** encourage him to drink more of the drinks he likes. Oral rehydration solution is not indicated.
-- **He looks unwell:** offer fluid under the skin or into a vein as well.
+- **He looks unwell:** offer subcutaneous or intravenous fluid as well.
 - **He cannot drink:** consider fluid into a vein.
 
 ### Fiber and diet

@@ -319,7 +319,7 @@ Low glucose is linked to falls and dementia and can be fatal.
 | **Insulin or a sulfonylurea** | The main risk factor. |
 | **Poor kidney function** | The kidney clears part of the insulin, so the dose must often be cut substantially. |
 | **Impaired autonomic reflexes** | Warning signs and catecholamine release are weaker. |
-| **Poor sight, hearing, hand skill or mobility** | He may find it hard to test his glucose or act quickly. |
+| **Poor vision, hearing, hand skill or mobility** | He may find it hard to test his glucose or act quickly. |
 | **Cognitive decline** | He may not recognize a low. |
 | **Poor or irregular meals** | Glycogen stores run low. |
 | **A beta-blocker** | It can weaken the response and hide the fast pulse<span class="study-source-link"> (FDA label)</span>.<br>If his heart needs it, avoid insulin and sulfonylureas if possible. |

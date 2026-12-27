@@ -46,7 +46,7 @@ Whatever the cause, check the sodium often and keep its rise **≤8 mmol/L in th
 
 In chronic hyponatremia stay below 6–8 mmol/L in the first 24 hours, then below 6 mmol/L a day<span class="study-source-link"> (Harrison 22e, p. 351)</span>. Faster correction risks **osmotic demyelination**, above all in malnutrition, alcoholism or low potassium.
 
-**Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, trouble swallowing or double vision, and he can lose consciousness.
+**Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, dysphagia or double vision, and he can lose consciousness.
 
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
@@ -151,7 +151,7 @@ Isolated mineralocorticoid deficiency responds to fludrocortisone 0.1 mg daily. 
 
 ### Swollen legs
 
-Edema of the legs and water in the lungs are the marks of too much salt. But look first for a local cause: venous insufficiency gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
+Edema of the legs and pulmonary edema are the marks of too much salt. But look first for a local cause: venous insufficiency gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
 
 ### Drugs that hold salt
 
@@ -165,7 +165,7 @@ These may contribute to fluid overload, even without heart failure:
 
 Fludrocortisone can cause hypertension and low potassium with alkalosis<span class="study-source-link"> (<a href="?chapter=45">chapter 45</a>)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p588">Hazzard pp. 588–589</a>, <a href="?chapter=97#p1531">Ch. 97 p. 1531</a>, <a href="?chapter=99#p1560">Ch. 99 p. 1560</a>, <a href="?chapter=99#p1580">1580</a>; Harrison 22e, p. 347; fludrocortisone label (FDA), 2026; Harrison 22e, p. 2381</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p588">Hazzard pp. 588–589</a>, <a href="?chapter=97#p1531">Ch. 97 p. 1531</a>, <a href="?chapter=99#p1560">Ch. 99 p. 1560</a>, <a href="?chapter=99#p1580">1580</a>; Harrison 22e, pp. 347, 2381; fludrocortisone label (FDA), 2026</p>
 
 ## Found on the floor, cold
 
@@ -216,7 +216,7 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 - **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
 - **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core safely.
-- **When he has survived the first hours:** watch for pneumonia, water in the lungs, pancreatitis, bleeding from the gut, kidney failure and clots.
+- **When he has survived the first hours:** watch for pneumonia, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
 
 > Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
 

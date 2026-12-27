@@ -16,7 +16,7 @@ A previously independent patient who becomes quiet, distractible, and slow to re
 **Who gets delirium more easily**
 
 - old age, male sex, little schooling
-- dementia, depression, weak kidneys, cirrhosis, the end of life
+- dementia, depression, renal impairment, cirrhosis, the end of life
 - he needs help in daily life, or he hardly moves
 - alcohol, many drugs, drugs that act on the brain
 - poor hearing or sight, dehydration, poor nutrition
@@ -104,13 +104,13 @@ Find the cause and treat it. Discharging untreated delirium invites return ED vi
 Besides infection, medication changes and metabolic disorders, these can bring it on<span class="study-source-link"> (<a href="?chapter=58s&amp;focus=full">more causes: Delirium</a>)</span>:
 
 - hypoxia, hypercarbia or shock
-- a heart attack, sometimes without chest pain, or heart failure
+- a myocardial infarction, sometimes without chest pain, or heart failure
 - undertreated pain
 - drug use or withdrawal
 - stroke, intracranial hemorrhage or seizure
 - meningitis or encephalitis
 - hypothermia or hyperthermia
-- sodium or calcium out of range, thyroid disease, failing kidneys or liver
+- sodium or calcium out of range, thyroid disease, kidney or liver failure
 - a brain tumor, a very high blood pressure, serotonin syndrome, autoimmune encephalitis
 
 Ward teams often use a different scale, so tell them clearly what you found and what you did.

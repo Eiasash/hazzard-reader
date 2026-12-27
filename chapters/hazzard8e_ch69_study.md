@@ -119,7 +119,7 @@ The Medical Research Council (MRC) scale grades how far breathlessness limits hi
 
 The modified scale (mMRC) is the MRC grade minus 1. In COPD, an mMRC of 2 or more marks “more breathlessness”<span class="study-source-link"> (GOLD, 2027)</span>.
 
-In COPD, offer **pulmonary rehabilitation** to a patient who feels disabled by the disease, usually from **MRC grade 3**. It does not suit a patient who cannot walk, has unstable angina or had a recent heart attack<span class="study-source-link"> (NICE NG115)</span>. <a href="?chapter=81s&amp;focus=full">Pulmonary rehabilitation in COPD</a>.
+In COPD, offer **pulmonary rehabilitation** to a patient who feels disabled by the disease, usually from **MRC grade 3**. It does not suit a patient who cannot walk, has unstable angina or had a recent myocardial infarction<span class="study-source-link"> (NICE NG115)</span>. <a href="?chapter=81s&amp;focus=full">Pulmonary rehabilitation in COPD</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>; Harrison 22e, p. 268; GOLD, 2027; NICE COPD guideline NG115, 2019</p>
 
@@ -133,7 +133,7 @@ No single opioid, such as morphine versus oxycodone, is proven superior. If used
 
 **Take extra care when his carbon dioxide is very high,** in untreated respiratory failure, or beside another sedative<span class="study-source-link"> (Li et al., 2026)</span>. Watch his breathing, and look for drowsiness, confusion or delirium, and constipation. Some patients will not accept a duller mind for easier breathing.
 
-### Morphine in weak kidneys
+### Morphine in renal impairment
 
 The active metabolites of morphine, morphine-3-glucuronide and morphine-6-glucuronide, build up in renal failure. Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus.
 
@@ -159,7 +159,7 @@ If only liquid stool leaks, suspect overflow around impacted stool and **examine
 
 ### What stays and what stops
 
-**Exam:** a woman of 87 with advanced heart failure and failing kidneys refuses dialysis and wants comfort care only. An intravenous diuretic can be part of it.
+**Exam:** a woman of 87 with advanced heart failure and kidney failure refuses dialysis and wants comfort care only. An intravenous diuretic can be part of it.
 
 It relieves breathlessness from pulmonary edema in heart failure. In advanced COPD, inhalers and other treatments that relieve symptoms continue.
 
@@ -239,7 +239,7 @@ An NSAID such as ibuprofen may weaken the protection that low-dose aspirin gives
 
 One drug's side effect frequently triggers a second prescription (<a href="?chapter=22s&amp;focus=full">prescribing cascade</a>).
 
-> Current practice (not the book): Exam: an NSAID often needs a proton pump inhibitor against bleeding, or aspirin against heart attack and stroke. Now: do not start aspirin for primary prevention in older adults; it raises major bleeding. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
+> Current practice (not the book): Exam: an NSAID often needs a proton pump inhibitor against bleeding, or aspirin against myocardial infarction and stroke. Now: do not start aspirin for primary prevention in older adults; it raises major bleeding. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 Evidence in patients with several diseases is thin, so more than one choice may be reasonable. Ask what matters most to him:
 
@@ -292,7 +292,7 @@ Two other tools:
 | Noninvasive ventilation | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a>, Nava et al., Lancet Oncol, 2013</span> · <span class="exam-chip">2021</span> |
 | Asking about constipation | Ask every day in palliative care. | <span class="study-source-link"><a href="?chapter=69#p1071">p. 1071</a>, December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
 | Refractory breathlessness | Treat the cause first: a beta-agonist for COPD, a diuretic for heart failure.<br>Opioids may then help. Study results are mixed. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
-| Morphine in weak kidneys | Morphine-3-glucuronide accumulates and is neurotoxic: hyperalgesia, allodynia and myoclonus. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+| Morphine in renal impairment | Morphine-3-glucuronide accumulates and is neurotoxic: hyperalgesia, allodynia and myoclonus. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 | MRC breathlessness grades 1 to 3 | 1: only on strenuous exercise. 2: hurrying on level ground or up a slight hill.<br>3: walks slower than most people, or stops after 15 minutes at own pace. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 | MRC breathlessness grades 4 and 5 | **MRC 4:** stops after a few minutes on level ground.<br>**MRC 5:** too breathless to leave home or undress comfortably.<br>On the modified scale these are **mMRC 3 and 4**, respectively. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 

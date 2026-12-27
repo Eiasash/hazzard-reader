@@ -31,8 +31,8 @@
 |---|---|
 | **Elastin** | Falls, and stiff collagen takes its place. So the lung recoils less. |
 | **Memory T cells** | Rise, from the infections of a lifetime. |
-| **Naive T cells** | Fall. A new germ meets a weak answer, and the innate defense answers with too much inflammation. |
-| **Cilia** | Move less, so mucus and germs stay longer. |
+| **Naive T cells** | Fall. A new pathogen meets a weak response, and innate immunity answers with too much inflammation. |
+| **Cilia** | Move less, so mucus and bacteria stay longer. |
 
 **Exam:** less elastin was right. Fewer memory T cells, faster cilia and a higher DLCO were wrong (2026).
 
@@ -113,7 +113,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 
 **Refer him to a lung specialist.** The team there settles the diagnosis together.
 
-**Found by chance on CT:** changes in at least 5% of a lung zone on both sides, also when he lies on his belly, are an **interstitial lung abnormality**. Measure FVC, TLC and DLCO even when he feels well<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
+**Found by chance on CT:** changes in at least 5% of a lung zone on both sides, also when he lies prone, are an **interstitial lung abnormality**. Measure FVC, TLC and DLCO even when he feels well<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 
 **It is a disease** when he coughs or is breathless from it, when one of the three is below normal, when it grows, when scars fill 5% of the lungs or more, or when the CT shows the pattern of IPF, however small. Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
@@ -193,14 +193,14 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 |---|---|
 | **No smoke, no dirty air** | They damage the lung and speed up the loss. Who stops smoking slows it again, the earlier the better. |
 | **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent. |
-| **Less belly fat** | The diaphragm moves more easily. |
+| **Less abdominal fat** | The diaphragm moves more easily. |
 | **A straight spine** | Broken vertebrae make the chest smaller. **Treat the osteoporosis,** also when the back does not hurt. |
 | **A treated heart** | Lung and heart work together: treat heart failure. |
 | **Rehabilitation** | After an acute illness, for every old patient with a chronic heart or lung disease. He recovers slowly, and often not in full. |
 
 **Vaccines now, in Israel:** against pneumococcus one dose of the 20-valent instead of both, from 65, or from 18 with a chronic lung disease. Who had an older vaccine gets it too, at least a year later. RSV once, possible from age 60, or from 18 with a disease such as COPD.
 
-**A big belly, breathless on the stairs, and normal tests of lung and heart:** the treatment is to lose some weight and train his strength, so that he keeps his muscle. It is not an inhaler.
+**Abdominal obesity, breathless on the stairs, and normal tests of lung and heart:** the treatment is to lose some weight and train his strength, so that he keeps his muscle. It is not an inhaler.
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229, 1232–1233</a>; Ministry of Health vaccine guide 330, May 2025, and 380, August 2026.</p>
 

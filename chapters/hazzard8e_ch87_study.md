@@ -65,7 +65,7 @@ That study defined retention as a **postvoid residual (PVR) over 100 mL**. <a hr
 <p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1354</a>, <a href="?chapter=87#p1361">1361–1365</a>, <a href="?chapter=87#p1376">1376</a>, <a href="?chapter=87#p1378">1378–1379</a>; Ham's 8e, p. 206; NICE CG49 on faecal incontinence, 2007; GoLYTELY label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175">Asked 1x · 2020</a></p>
 
-## The belly is swollen: Ogilvie syndrome, or something else
+## Abdominal distension: Ogilvie syndrome, or something else
 
 Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional colonic dilatation. Excessive sympathetic tone drives it in acutely ill or postoperative frail adults. It is most common after abdominal surgery or orthopedic procedures on the pelvis, hips or knees.
 
@@ -75,7 +75,7 @@ Constipation, Parkinson disease, long-term neuroleptics and low potassium also g
 
 **Exam:** sudden severe pain and vomiting after a hip replacement, without peritoneal signs, was **Ogilvie syndrome**, not volvulus. The film showed a widely gassy colon, not one huge loop.
 
-**Which swollen belly is it**
+**Which abdominal distension is it**
 
 | Think of | What you find | First treatment |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ Constipation, Parkinson disease, long-term neuroleptics and low potassium also g
 
 <span data-exam-ids="mcq-e4acb3e9acd387f3ab55774a" data-reader-metadata="exam"></span>**Low potassium** weakens the effect of acetylcholine on the gut muscle and slows the bowel. Look for it in Ogilvie syndrome and in sigmoid volvulus. Low sodium can add to an ileus, but potassium and magnesium matter most.
 
-**Exam:** with a swollen belly after a hip replacement, the common disturbance was **low potassium**. Low calcium, sodium and glucose were wrong.
+**Exam:** with a distended abdomen after a hip replacement, the common disturbance was **low potassium**. Low calcium, sodium and glucose were wrong.
 
 ### Treating Ogilvie syndrome step by step
 
@@ -246,7 +246,7 @@ Less levothyroxine was a wrong choice: hypothyroidism itself constipates. Kayexa
 - **Spinal cord disease, stroke and dementia.** In dementia the patient may ignore the urge. Constipation is more likely in the dementia of Parkinson disease, Lewy body and vascular dementia than in Alzheimer disease.
 - **Immobility, dialysis and hypothyroidism.**
 - **High calcium:** he may also be thirsty. If a repeat test confirms it, measure <a href="?chapter=97s&amp;focus=full">parathyroid hormone (PTH)</a> next.
-- **Low potassium:** see the swollen belly, above.
+- **Low potassium:** see abdominal distension, above.
 - **A blockage,** such as a tumor or a rectocele.
 
 In single studies 56% of outpatients with type 2 diabetes were constipated (30% of controls), 60% of patients in stroke rehabilitation and 63% of patients on hemodialysis.
@@ -345,7 +345,7 @@ Clear an impacted rectum first. If he strains and soft stool does not come out, 
 
 Suspect the opioid when constipation is **new or worse after an opioid was started or its dose raised**. Two signs, such as hard stools and straining, on more than 25% of occasions are enough. Rare stools are only one of the possible signs, so he may still go every day<span class="study-source-link"> (Rome V, 2026)</span>. It affects 41% to 94% of patients on opioids.
 
-Recurrent belly pain that worsens as the opioid dose rises, with no other explanation, suggests **narcotic bowel syndrome**<span class="study-source-link"> (Rome V, 2026)</span>. Constipation is not among its criteria.
+Recurrent abdominal pain that worsens as the opioid dose rises, with no other explanation, suggests **narcotic bowel syndrome**<span class="study-source-link"> (Rome V, 2026)</span>. Constipation is not among its criteria.
 
 Diet and laxatives come first, with a suppository where needed. If they fail, a drug that blocks the opioid receptors of the gut is added.
 
@@ -422,7 +422,7 @@ Take a plain film when:
 - you suspect a fecal impaction
 - leakage persists after rectal clearing
 - complaints persist despite more laxatives
-- the belly is distended or painful (always)
+- the abdomen is distended or painful (always)
 
 For volvulus CT is preferred, because a film can miss it<span class="study-source-link"> (ASGE, 2020)</span>.
 

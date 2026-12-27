@@ -186,7 +186,7 @@ It is a sustained fall in pressure on standing, of at least **20 mm Hg systolic*
 | Multifocal or bifocal glasses | They blur hazards at ground level, such as uneven pavement. |
 | Other new glasses | In one trial, vision assessment with treatment as needed raised falls by about 50%. |
 | Stopping a drug that raises fall risk | On its own this did not significantly lower falls over 6 to 12 months. |
-| Another sleeping pill, such as zolpidem | Z-drugs also carry a risk of falls, confusion and fracture. |
+| Another hypnotic, such as zolpidem | Z-drugs also carry a risk of falls, confusion and fracture. |
 | Psychological treatment of fear alone | Most of these programs have not prevented falls. |
 | A walker after a trip on a rug | **Exam:** it was a wrong choice, because the hazard stays. A walker is for a patient who needs more support than a cane gives. |
 | Tighter glucose control | Hypoglycemia is associated with more falls in older patients with diabetes. |
@@ -227,7 +227,7 @@ Removing hazards is not enough, because the effect seems to depend also on safer
 
 Offer the program to people at higher risk of falling; it did not lower falls in people not selected for risk<span class="study-source-link"> (Cochrane review, 2023)</span>.
 
-### Sleeping pills and other drugs
+### Hypnotics and other drugs
 
 Review his drugs, for example with the STOPPFall list of drugs that raise fall risk<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Better still, do not start a centrally acting drug.
 

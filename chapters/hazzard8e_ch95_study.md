@@ -94,7 +94,7 @@ A molecular score (IPSS-M), which adds gene mutations to the revised score, is b
 | Patient group | Therapy | Key rules and caveats |
 |---|---|---|
 | Lower-risk anemia | Erythropoiesis-stimulating agents (ESAs) | Best response if serum erythropoietin <500 mU/mL, low transfusion burden, and early start |
-| Ringed sideroblasts failing ESAs | Luspatercept | Reduces transfusion needs at low or intermediate risk.<br>Given under the skin. |
+| Ringed sideroblasts failing ESAs | Luspatercept | Reduces transfusion needs at low or intermediate risk.<br>Given subcutaneously. |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
 | Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care.<br>Isolated means alone, or with one other change that is not monosomy 7 or a 7q deletion<span class="study-source-link"> (Harrison 22e, p. 815, 2025)</span>.<br>Suppresses the marrow and raises the risk of thrombosis.<br>Adjust even for mild renal impairment. |
 | Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75.<br>Myelosuppression often worsens for several months before a response shows.<br>Assess azacitidine after at least 4 cycles. |
@@ -302,7 +302,7 @@ In **Waldenström macroglobulinemia**, urgent plasma exchange for symptomatic **
 | The patient has | Give | Watch |
 |---|---|---|
 | No severe kidney impairment | Intravenous pamidronate 90 mg or zoledronic acid 4 mg, once a month for 12 to 24 months, then every 2 to 3 months. | Creatinine<br>Osteonecrosis of the jaw |
-| Severe kidney impairment, below 30 mL/min | No bisphosphonate, but denosumab **120 mg under the skin every 4 weeks** | Low calcium |
+| Severe kidney impairment, below 30 mL/min | No bisphosphonate, but denosumab **120 mg subcutaneously every 4 weeks** | Low calcium |
 
 **Exam:** for a vertebral fracture with lytic lesions, Aredia (pamidronate) was credited. Prolia is denosumab 60 mg every 6 months, the osteoporosis dose.
 
@@ -350,7 +350,7 @@ Late diarrhea on lenalidomide may reflect bile acid malabsorption and respond to
 
 Recommended vaccines: pneumococcal, preferably conjugate, annual influenza, COVID-19 and inactivated zoster.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1504">Hazzard pp. 1504–1505</a>, <a href="?chapter=51#p774">Ch. 51 p. 774</a>; Harrison 22e, pp. 757, 886–887, 891–893, 3285; EHA-EMN multiple myeloma guidelines, 2025; Xgeva (denosumab) label (EMA), 2026; Prolia (denosumab) label (FDA), 2026; Velcade (bortezomib) label (FDA), 2025; Harrison 22e, p. 889; Harrison 22e, p. 889</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1504">Hazzard pp. 1504–1505</a>, <a href="?chapter=51#p774">Ch. 51 p. 774</a>; Harrison 22e, pp. 757, 886–887, 889, 891–893, 3285; EHA-EMN multiple myeloma guidelines, 2025; Xgeva (denosumab) label (EMA), 2026; Prolia (denosumab) label (FDA), 2026; Velcade (bortezomib) label (FDA), 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7f65ec8a88d55d3dce770791">Asked 1x · 2021</a></p>
 
 ## Amyloidosis and the single plasmacytoma
@@ -454,7 +454,7 @@ Burning red feet (erythromelalgia) usually respond to aspirin. If aspirin fails,
 
 If polycythemia vera remains symptomatic despite tolerated hydroxyurea, consider ruxolitinib. It can shrink an enlarged spleen and relieve night sweats and itching<span class="study-source-link"> (Harrison 22e, p. 821)</span>. It also works when he cannot tolerate hydroxyurea.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019; Harrison 22e, p. 837</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-356253b1a4c51ce96b4853a6,mcq-b87950cb6b2124547e0a8d7f,mcq-ec9219ca017b0042d2b52e06">Asked 3x · 2023, 2022</a></p>
 
 ## What cancer treatment harms
@@ -586,7 +586,7 @@ Their two dangers are cytokine release syndrome, which can mimic sepsis, and neu
 
 End-of-treatment complete metabolic response equals complete remission despite residual masses, and routine surveillance imaging is increasingly discouraged. In slow lymphoma, follow-up scans can still be considered.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1494">1494–1501</a>; Harrison 22e, pp. 558, 863–865, 870; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024); Harrison 22e, p. 503; Harrison 22e, p. 861; Harrison 22e, p. 503; Harrison 22e, p. 861</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1494">1494–1501</a>; Harrison 22e, pp. 503, 558, 861, 863–865, 870; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024)</p>
 
 ## How common these diseases are, and what causes them
 

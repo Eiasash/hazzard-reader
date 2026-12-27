@@ -85,8 +85,8 @@ The pathologist grades the cancer from 1 to 5. The first number is the most freq
 | --- | --- |
 | **Very low.** All of these: T1c, grade group 1, PSA below 10, fewer than 3 cores with cancer (at most half of each), PSA density below 0.15 | None |
 | **Low.** All of these: PSA below 10, grade group 1, and no more than half of one lobe (T1 to T2a) | None |
-| **Intermediate.** PSA 10 to 20, or grade group 2 or 3, or T2b to T2c | Belly and pelvis. Bones too when it is unfavorable, T2 and the PSA above 10. |
-| **High. One of these is enough:** PSA above 20, grade group 4 or 5, or growth through the capsule (T3a) | Belly and pelvis, **and bones** |
+| **Intermediate.** PSA 10 to 20, or grade group 2 or 3, or T2b to T2c | Abdomen and pelvis. Bones too when it is unfavorable, T2 and the PSA above 10. |
+| **High. One of these is enough:** PSA above 20, grade group 4 or 5, or growth through the capsule (T3a) | Abdomen and pelvis, **and bones** |
 
 So a PSA above 20 is high risk also when the Gleason score is low.
 
@@ -98,13 +98,13 @@ PSA density is the PSA divided by the volume of the prostate.
 
 > Current practice (not the book): Exam: pelvic and abdominal imaging in favorable intermediate risk, plus a bone scan in high risk. Now: no staging imaging in favorable intermediate risk; PSMA PET/CT, if available, in unfavorable intermediate and high risk. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 698, 2025</span>
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard pp. 1412–1413</a>, <a href="?chapter=90#book-table-90-2">Table 90-2</a>; Harrison 22e, p. 697.; Harrison 22e, p. 698; Harrison 22e, p. 698</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard pp. 1412–1413</a>, <a href="?chapter=90#book-table-90-2">Table 90-2</a>; Harrison 22e, pp. 697, 698</p>
 
 ## The cancer is only in the prostate
 
 **Exam:** an old independent man with Crohn disease at rest chooses between the local treatments. **Crohn disease, also at rest, speaks against radiation from outside.** Open surgery is not better than through the laparoscope, seeds do not make him incontinent for years, and hormones before the operation bring nothing.
 
-**Three things speak against radiation from outside:** Crohn disease or ulcerative colitis, an active connective tissue disease, and small vessels damaged by high blood pressure or diabetes. All three are relative: weigh them. In small studies severe late harm of the bowel was rare, but most used seeds, and few men had an active bowel disease.
+**Three things speak against radiation from outside:** Crohn disease or ulcerative colitis, an active connective tissue disease, and small vessels damaged by hypertension or diabetes. All three are relative: weigh them. In small studies severe late harm of the bowel was rare, but most used seeds, and few men had an active bowel disease.
 
 **Watch him or cure him**
 
@@ -116,7 +116,7 @@ PSA density is the PSA divided by the volume of the prostate.
 | **Radiation from outside** | None of the three things above | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
 | **Seeds (brachytherapy)** | Low risk and a prostate below 60 g | Once, under anesthesia. More trouble when he had a TURP before. |
 
-**Waiting until it hurts has a price:** more bone pain, broken bones, spinal cord compression and blocked ureters.
+**Waiting until it hurts has a price:** more bone pain, fractures, spinal cord compression and blocked ureters.
 
 **For an operation** choose a surgeon and a hospital that do many. Almost half of the tumors with Gleason 6 on the biopsy turn out to be 7 or more.
 
@@ -173,7 +173,7 @@ Most of the recurrences after an operation come within 5 years, and 96% within 9
 
 No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
-**The steroid, exam:** as soon as you suspect it, before the scan, typically dexamethasone 10 mg into the vein, then 4 mg by mouth every 6 hours. **Stop it when the scan shows no compression.**
+**The steroid, exam:** as soon as you suspect it, before the scan, typically intravenous dexamethasone 10 mg, then 4 mg by mouth every 6 hours. **Stop it when the scan shows no compression.**
 
 **The steroid, now** (NICE, 2023): with weak legs or another neurologic sign at once. Without any sign only for severe pain.
 
@@ -215,19 +215,19 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 > Current practice (not the book): Exam: during androgen deprivation, supplement with 500 mg of calcium and 400 IU of vitamin D daily. Now: total calcium intake 1,000 mg (1,200 mg from age 71) and vitamin D 800 to 1,000 IU daily. <span class="study-source-link">— BHOF, 2022</span>
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard pp. 1416–1417</a>, <a href="?chapter=90#book-table-90-3">Table 90-3</a>; Harrison 22e, pp. 701, 725, 3562; EAU, 2026; NICE NG234, 2023; Prolia label, 2026.; Harrison 22e, p. 701</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard pp. 1416–1417</a>, <a href="?chapter=90#book-table-90-3">Table 90-3</a>; Harrison 22e, pp. 701, 725, 3562; EAU, 2026; NICE NG234, 2023; Prolia label, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ac3eccdcd0b272b7e74ac6e3">Asked 1x · 2023</a></p>
 
 ## The bones hurt and break
 
-**Exam:** which supportive drug is right for his bone metastases? **Zoledronic acid is the only bisphosphonate that was proven to help.** Not all of them are the same, denosumab works too, and weak kidneys are no reason for pamidronate.
+**Exam:** which supportive drug is right for his bone metastases? **Zoledronic acid is the only bisphosphonate that was proven to help.** Not all of them are the same, denosumab works too, and renal impairment is no reason for pamidronate.
 
 **The two drugs for the bone**
 
 | | Zoledronic acid | Denosumab |
 | --- | --- | --- |
-| **How** | Into the vein, 4 mg every 3 to 4 weeks | Under the skin, 120 mg every 4 weeks |
-| **Weak kidneys** | 3.5 to 3.0 mg from a clearance of 60 down, **none below 30** | Allowed, but **below 30 the calcium can fall dangerously** |
+| **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks |
+| **Renal impairment** | 3.5 to 3.0 mg from a clearance of 60 down, **none below 30** | Allowed, but **below 30 the calcium can fall dangerously** |
 | **Before the first dose** | Dentist | Dentist. Correct a low calcium. |
 | **With every dose** | Creatinine: **no dose when it rose by 0.5 mg/dL.** Calcium 500 mg and vitamin D 400 IU a day. | Calcium and vitamin D. Measure the calcium, above all in the first weeks. |
 
@@ -240,8 +240,8 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 **The pain**
 
 - An anti-inflammatory drug or an opioid. Begin low and give a laxative from the first day.
-- **No anti-inflammatory drug** with weak kidneys or beside zoledronic acid, and care with an anticoagulant or a past ulcer.
-- **With weak kidneys an opioid, but not morphine:** its products build up and bring jerks and more pain.
+- **No anti-inflammatory drug** in renal impairment or beside zoledronic acid, and care with an anticoagulant or a past ulcer.
+- **In renal impairment an opioid, but not morphine:** its metabolites accumulate and bring myoclonus and more pain.
 - **One or two bad places:** radiation there. In 80% to 90% the pain gets less, in some after 48 hours. The full effect can take until 2 weeks after the end.
 - **Many places, and opioids are not enough:** radium-223. It eases pain and he lives longer. In one trial by 3.6 months. Only when hormones have failed and there are no metastases in other organs. **Never together with abiraterone and prednisone:** more fractures and deaths.
 

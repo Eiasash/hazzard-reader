@@ -213,7 +213,7 @@ An older patient may not recall cardiac symptoms before the event. A myocardial 
 
 Think of severe aortic stenosis, hypertrophic cardiomyopathy, atrioventricular (AV) block, sinus node dysfunction, and supraventricular (SVT) or ventricular tachycardia (VT). Outside the heart, hemorrhage, aortic dissection and pulmonary embolism also cause syncope.
 
-Less common causes in the book's table:
+Also possible:
 
 - **Valves and vessels of the heart:** a prosthetic valve that fails, a mass, a coronary anomaly
 - **Heart muscle and pericardium:** dilated cardiomyopathy, myocarditis, pericardial disease
@@ -415,7 +415,7 @@ A positive Romberg sign suggests a proprioceptive or vestibular disorder. A wide
 | Imaging of the cervical spine | It can be considered when you suspect cervical osteoarthritis, but false positives are frequent. |
 | Vestibular tests, such as caloric testing | Older people without dizziness often have abnormal results, so a positive test is neither sensitive nor specific. |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p670">Hazzard pp. 670–671</a>, <a href="?chapter=45#p673">673–674</a> (<a href="?chapter=45#p674">Figure 45-1</a>); Harrison 22e, pp. 162–165; Ham's 8e, pp. 237–240; Bárány Society criteria, 2015; GRACE-3, 2023; American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017; Harrison 22e, p. 163; Harrison 22e, p. 172; Harrison 22e, p. 162</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p670">Hazzard pp. 670–671</a>, <a href="?chapter=45#p673">673–674</a> (<a href="?chapter=45#p674">Figure 45-1</a>); Harrison 22e, pp. 162–165, 172; Ham's 8e, pp. 237–240; Bárány Society criteria, 2015; GRACE-3, 2023; American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
 
 ## Treating dizziness
@@ -487,7 +487,7 @@ Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it i
 | Pressure around a meal or drug | Ask about the 1 to 2 hours before the event.<br>Measure before the meal or drug, and 30 and 60 minutes after it. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
 | Dix-Hallpike test | The head is turned 45 degrees.<br>Vertigo and a rotatory nystagmus start after 1 to 5 seconds.<br>They last 10 to 20 seconds and fatigue with repeat testing. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a>, <a href="?chapter=45#p674">p. 674</a></span> |
 | Carotid sinus hypersensitivity | Asystole of 3 seconds or longer, a systolic fall of more than 50 mmHg, or both.<br>If stimulation causes syncope, it is carotid sinus syndrome. | <span class="study-source-link"><a href="?chapter=45#p669">p. 669</a></span> |
-| Carotid sinus massage | Massage one side, then the other, each for 5 to 10 seconds.<br>Not with a carotid bruit or heart block, or within 3 months of a TIA, stroke or heart attack. | <span class="study-source-link">[<a href="?chapter=45#p669">p. 669</a>]</span> |
+| Carotid sinus massage | Massage one side, then the other, each for 5 to 10 seconds.<br>Not with a carotid bruit or heart block, or within 3 months of a TIA, stroke or myocardial infarction. | <span class="study-source-link">[<a href="?chapter=45#p669">p. 669</a>]</span> |
 | Drugs for severe orthostatic hypotension | Midodrine 2.5 to 10 mg three times a day. Not in urinary retention or severe heart disease.<br>Fludrocortisone 0.1 to 0.5 mg daily. Now 0.05 to 0.2 mg, and none in heart failure. | <span class="study-source-link">[<a href="?chapter=45#p675">p. 675</a>]</span> |
 | Cardiac syncope in older adults | It is about one-third of cases.<br>Known heart disease points to it with 95% sensitivity but only 45% specificity. | <span class="study-source-link"><a href="?chapter=45#p667">p. 667</a>, <a href="?chapter=45#p671">p. 671</a></span> |
 | Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole over 3 seconds while awake is diagnostic.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |

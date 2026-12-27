@@ -2,7 +2,7 @@
 
 # Aging of the Kidney
 
-**A normal creatinine can hide a weak kidney.** With age he loses muscle and so makes less creatinine, while the filtration falls. The creatinine should therefore stay about the same. **If it rises, do not call it age.**
+**A normal creatinine can hide renal impairment.** With age he loses muscle and so makes less creatinine, while the filtration falls. The creatinine should therefore stay about the same. **If it rises, do not call it age.**
 
 At rest the old kidney keeps water, salt and potassium in balance. Under load it fails: dehydration, too much fluid, acute illness. So estimate the filtration in every old patient.
 
@@ -47,9 +47,9 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 
 **Never normal: lasting protein in the urine.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise or heart failure (below 1 g a day), or only while standing, is harmless.
 
-About 5% to 10% lose filtration fast without another disease. High blood pressure and diabetes speed the loss up.
+About 5% to 10% lose filtration fast without another disease. Hypertension and diabetes speed the loss up.
 
-**So take care:** the old kidney is hurt easily by poor blood flow and by poisons (**acute kidney injury**). Give fluids slowly, because he does not get rid of salt and water fast.
+**So take care:** the old kidney is injured easily by poor perfusion and by toxins (**acute kidney injury**). Give fluids slowly, because he does not get rid of salt and water fast.
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1274</a>; Harrison 22e, pp. 2413–2414.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ed04f987b65bb44e392ebaeb,mcq-644ec3dbed6cc9d59591d245,mcq-03e515ea1394f1b7d0176064,mcq-9d2304f27d614fa4907fbfd2">Asked 4x · 2024, 2023, 2022, 2020</a></p>
@@ -94,7 +94,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - An ACE inhibitor, an ARB or a potassium-sparing diuretic, above all two of them together
 - **Trimethoprim with sulfamethoxazole** in a patient who takes spironolactone
 - An NSAID
-- Diabetes, weak kidneys and little muscle
+- Diabetes, renal impairment and little muscle
 - **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis)
 - **Heparin**, which lowers the aldosterone
 - **Constipation** in chronic kidney disease<span class="study-source-link"> (UKKA, 2026)</span>
@@ -116,7 +116,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 **A high potassium that lasts, outside the hospital:** start SZC from 5.5 mmol/L and patiromer from 6.0 mmol/L, when it is confirmed<span class="study-source-link"> (UKKA, 2026)</span>. Both are for heart failure, or CKD stage 3b to 5 not on dialysis, when the ACE inhibitor or ARB cannot reach its full dose<span class="study-source-link"> (UKKA, 2026)</span>. They replace the resin (SPS), which can kill the bowel wall.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard p. 1271</a>; Harrison 22e, pp. 358, 361; UKKA, 2026; KDIGO, 2024.; Harrison 22e, p. 368</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard p. 1271</a>; Harrison 22e, pp. 358, 361, 368; UKKA, 2026; KDIGO, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7f1da57f641c281b8dd1d40,mcq-a048ac58a4684acecde15357,mcq-99459c812e2b52319571977f,mcq-4ad821566fb38aba47438d71">Asked 4x · 2025, 2024</a></p>
 
 ## The potassium is low
@@ -169,7 +169,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
 - **The albumin** stays above 300 mg/g, by the book. Now: above 700 mg/g, or from 300 with blood in the urine.
 
-**Complications:** high blood pressure, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
+**Complications:** hypertension, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
 
 **Protect what is left**
 
@@ -187,7 +187,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 Treat blood lipids, glucose and overweight too.
 
-**Contrast for CT, exam:** take great care to avoid it with weak kidneys.
+**Contrast for CT, exam:** take great care to avoid it in renal impairment.
 
 **Now:** the risk is very small above an eGFR of 30. Give saline first in acute kidney injury or below 30 without dialysis, and consider it from 30 to 44 in a patient at high risk<span class="study-source-link"> (ACR and NKF, 2020)</span>.
 
@@ -234,8 +234,8 @@ Kidney failure is a disease of old age: new cases peak from 80 to 84. After givi
 | Estimating filtration in the very old | Exam: 24-hour urine creatinine clearance is most reliable, though it always overestimates.<br>Now: estimated filtration (eGFR) from creatinine plus cystatin C. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a>, <a href="?chapter=82#p1269">p. 1269</a>, KDIGO 2024</span> |
 | Cockcroft–Gault formula | [(140 − age) × kg] ÷ (72 × creatinine in mg/dL), × 0.85 in women.<br>It probably overestimates in frail women. | <span class="study-source-link"><a href="?chapter=82#p1268">[p. 1268</a>]</span> |
 | Working up low potassium | A urine potassium above 40 mmol/L suggests renal loss.<br>Oral replacement is safest. IV: 10 to 20 mmol at a time, and recheck.<br>When severe, consider avoiding dextrose. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> |
-| Protecting a weak kidney | Systolic below 120 mmHg. Kidney Diseases says 120 to 130.<br>Use an ACE inhibitor or an angiotensin receptor blocker.<br>Avoid aminoglycosides, NSAIDs and contrast. | <span class="study-source-link"><a href="?chapter=82#p1275">p. 1275</a>, <a href="?chapter=82#p1276">p. 1276</a>, <a href="?chapter=83#p1279">Ch. 83, p. 1279</a></span> |
-| Contrast with weak kidneys | Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
+| Protecting the kidney in chronic kidney disease | Systolic below 120 mmHg. Kidney Diseases says 120 to 130.<br>Use an ACE inhibitor or an angiotensin receptor blocker.<br>Avoid aminoglycosides, NSAIDs and contrast. | <span class="study-source-link"><a href="?chapter=82#p1275">p. 1275</a>, <a href="?chapter=82#p1276">p. 1276</a>, <a href="?chapter=83#p1279">Ch. 83, p. 1279</a></span> |
+| Contrast in renal impairment | Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; Harrison 22e, p. 361</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>

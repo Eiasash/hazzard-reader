@@ -294,7 +294,7 @@ No fixed upper age stops IBD surveillance, which continues until life expectancy
 
 With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repeat every year<span class="study-source-link"> (BSG, 2025)</span>, preferably with chromoendoscopy<span class="study-source-link"> (Harrison 22e, p. 2570, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025; Harrison 22e, p. 2557</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2557, 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025</p>
 
 ## Small bowel ischemia
 

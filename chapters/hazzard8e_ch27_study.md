@@ -49,7 +49,7 @@ Do not open a coronary artery only to make the operation safer. An ejection frac
 
 | The drug | Before | After |
 |---|---|---|
-| **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer with weak kidneys. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
+| **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
 | **Warfarin** | Book: leave out 4 doses. Now: stop 5 days before. On the morning the INR must be below 1.5. | When the bleeding has stopped |
 | **Clopidogrel, prasugrel, ticagrelor** | Clopidogrel 5 to 7 days before, prasugrel 7 to 10 days, ticagrelor 3 to 5 days. | Start again soon. |
 | **Aspirin** | Go on, unless a bleed would be a catastrophe. | Go on. |
@@ -112,7 +112,7 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 
 **Fluid is dangerous both ways.** Much fluid fills the lungs behind the stiff ventricle, and bleeding makes the pressure fall sharply.
 
-**Lungs:** about 14% have a major complication, mostly after an operation on the chest or abdomen. A pneumonia after surgery kills 15% to 20%. Ask about smoking, lung disease, dust at work, trouble swallowing and earlier aspiration. An albumin below 3.5 g/dL marks a high risk.
+**Lungs:** about 14% have a major complication, mostly after an operation on the chest or abdomen. A pneumonia after surgery kills 15% to 20%. Ask about smoking, lung disease, dust at work, dysphagia and earlier aspiration. An albumin below 3.5 g/dL marks a high risk.
 
 No routine spirometry or chest X-ray before surgery. They may help in COPD or asthma. A stroke makes aspiration more likely too.
 
@@ -139,7 +139,7 @@ No routine spirometry or chest X-ray before surgery. They may help in COPD or as
 | **Mood** | Depression, anxiety, PTSD | A longer stay. Depression brings delirium, PTSD a wild awakening. |
 | **Alcohol, sedatives, opioids** | He takes more than the file says. | Complications |
 
-After a recent fall look for its cause: a risky drug, poor sight or hearing, weak muscles, poor cognition, low mood, or a danger at home.
+After a recent fall look for its cause: a risky drug, poor vision or hearing, muscle weakness, poor cognition, low mood, or a danger at home.
 
 The **Mini-Cog** is three words to recall and a clock to draw: [the short cognitive tests](?chapter=59s&focus=full).
 
@@ -158,7 +158,7 @@ The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 3
 | Scale | What it counts, and when he is frail |
 |---|---|
 | **Clinical Frailty Scale** | 1 is very fit. At 5 he needs help with tasks such as shopping, at 6 also with washing or dressing, at 7 with all of them.<br>[All the steps](?chapter=42s&focus=full) |
-| **FRAIL** | 1 point each: fatigue, he cannot climb one flight of stairs or walk one block, more than 5 illnesses, more than 5% weight loss.<br>3 or more is frail, 1 or 2 is prefrail. |
+| **FRAIL** | 1 point each: fatigue, he cannot climb one flight of stairs, he cannot walk one block, more than 5 illnesses, more than 5% weight loss.<br>3 or more is frail, 1 or 2 is prefrail. |
 | **Edmonton** | 0 to 17 points in 9 domains, such as cognition, mood, medicines, nutrition and continence.<br>Higher is more frail. |
 | **Risk Analysis Index** | 14 questions: sex, age, cancer, other illnesses, where he lives, daily tasks |
 
@@ -289,7 +289,7 @@ For anxiety and pain the book advises exercise as far as he can, deep breathing,
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer with weak kidneys. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Revised Cardiac Risk Index | 1 point each: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes.<br>And creatinine above 2.0 mg/dL. | <span class="study-source-link">Harrison 22e, p. 3905</span> · <span class="exam-chip">2021</span> |
 | Stress test before surgery | None at low risk, or if stable at 4 metabolic equivalents or more.<br>Elevated risk, poor or unknown capacity: consider drug stress imaging if it would change care. | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
 | Clopidogrel before surgery | After coronary stenting: stop 5 to 7 days before, or continue in selected patients.<br>Keep aspirin unless bleeding would be catastrophic. | <span class="study-source-link"><a href="?chapter=27#ch27-clopidogrel">AHA/ACC guideline</a></span> · <span class="exam-chip">2022</span> |

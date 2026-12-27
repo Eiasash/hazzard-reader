@@ -76,7 +76,7 @@ Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis* prophy
 
 ### Tocilizumab and aspirin
 
-**Begin with the glucocorticoid. Tocilizumab may be added.** In new disease, add it early when the risk of steroid harm (such as osteoporosis or glucose intolerance), of relapse or of long treatment is high. The dose is 162 mg under the skin every week or every other week<span class="study-source-link"> (Harrison 22e, p. 2903)</span>. After diverticulitis be careful with it, because the bowel may perforate<span class="study-source-link"> (EULAR, 2025)</span>.
+**Begin with the glucocorticoid. Tocilizumab may be added.** In new disease, add it early when the risk of steroid harm (such as osteoporosis or glucose intolerance), of relapse or of long treatment is high. The dose is 162 mg subcutaneously every week or every other week<span class="study-source-link"> (Harrison 22e, p. 2903)</span>. After diverticulitis be careful with it, because the bowel may perforate<span class="study-source-link"> (EULAR, 2025)</span>.
 
 > Current practice (not the book): Exam: low-dose aspirin lowers cranial ischemic events. Now: no routine aspirin. The ACR conditionally adds it for critical or flow-limiting narrowing of a vertebral or carotid artery. Harrison still considers 81 mg a day if nothing forbids it. <span class="study-source-link">— EULAR, 2025; ACR, 2021; Harrison 22e, p. 2903</span>
 
@@ -146,7 +146,7 @@ The points, from age 50:
 
 Classification criteria should not be used for diagnosis<span class="study-source-link"> (EULAR, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1604">Hazzard pp. 1604–1606</a>; Harrison 22e, pp. 153, 2093, 2902; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ACR/Vasculitis Foundation giant cell arteritis guideline, 2021; Ponte et al., <em>Ann Rheum Dis</em> 2022 (2022 ACR/EULAR GCA criteria); Harrison 22e, p. 25; Harrison 22e, p. 25</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1604">Hazzard pp. 1604–1606</a>; Harrison 22e, pp. 25, 153, 2093, 2902; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ACR/Vasculitis Foundation giant cell arteritis guideline, 2021; Ponte et al., <em>Ann Rheum Dis</em> 2022 (2022 ACR/EULAR GCA criteria)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-186034b9ada01a15d0310a5d">Asked 2x · 2026, 2022</a></p>
 
 ## Arteritis later: taper, relapse, aorta
@@ -179,7 +179,7 @@ Aortic aneurysm is more frequent within 10 years of the diagnosis. In the chest 
 
 > Current practice (not the book): Exam: a yearly chest radiograph for aortic aneurysm, then CT if the film is equivocal; now: no routine follow-up imaging, but MR or CT angiography or ultrasound may be used for damage, particularly where an artery was inflamed. <span class="study-source-link">— EULAR, 2023</span>
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603</a>, <a href="?chapter=100#p1605">1605–1606</a>; Harrison 22e, p. 2902; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; Harrison 22e, p. 2903; Harrison 22e, p. 2903</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603</a>, <a href="?chapter=100#p1605">1605–1606</a>; Harrison 22e, pp. 2902, 2903; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025</p>
 
 ## Is it polymyalgia
 
@@ -255,7 +255,7 @@ A course may take at least 12 to 18 months. The aim today is to stop within 1 ye
 
 Three-quarters stop glucocorticoids by 2 years. Between 10% and 30% need longer treatment or a chronic dose of up to 5 mg a day.
 
-**After months of prednisone the adrenals may be asleep,** in polymyalgia and in arteritis. In a fever or an infection he needs a stress dose. With vomiting, diarrhea or low blood pressure suspect an **adrenal crisis**: hydrocortisone 100 mg into the vein or muscle at once, and fluids<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
+**After months of prednisone the adrenals may be asleep,** in polymyalgia and in arteritis. In a fever or an infection he needs a stress dose. With vomiting, diarrhea or low blood pressure suspect an **adrenal crisis**: hydrocortisone 100 mg intravenously or intramuscularly at once, and fluids<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
 
 **Aching or fatigue late in the taper** can come from the adrenals and not from a flare<span class="study-source-link"> (EULAR, 2025)</span>. Check a morning cortisol.
 
@@ -289,7 +289,7 @@ Symptoms start after a median of 6 months, but can start as late as 4 years. Onc
 
 **Discontinue the statin** if CK exceeds 10 times the upper limit of normal.
 
-**With dark urine, severe weakness or a rising creatinine** treat it as rhabdomyolysis: fluids into the vein early<span class="study-source-link"> (Harrison 22e, p. 2384)</span>. Check potassium and creatinine at once.
+**With dark urine, severe weakness or a rising creatinine** treat it as rhabdomyolysis: early intravenous fluids<span class="study-source-link"> (Harrison 22e, p. 2384)</span>. Check potassium and creatinine at once.
 
 **With pain and a normal CK, or a CK below 10 times normal,** there is no agreed rule. First look for another cause, such as hypothyroidism or an interacting drug.
 
@@ -319,7 +319,7 @@ Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that 
 | The drug | What gives it away | What to do |
 | :--- | :--- | :--- |
 | **Steroids** | Weak hips, sometimes shoulders too, with a **normal CK**.<br>EMG is myopathic, without inflammatory changes.<br>The breathing muscles can be weak even when the limbs stay strong. | Treat with steroid tapering and reconditioning exercises. |
-| **Alcohol, acute** | Muscle pain, profound weakness and rhabdomyolysis during a binge, with a **very high CK**.<br>EMG looks inflammatory and the biopsy shows necrosis with inflammation.<br>At the onset it may mimic severe polymyositis. | **Fluids into the vein early,** to protect the kidneys<span class="study-source-link"> (Harrison 22e, p. 2384)</span>.<br>No early corticosteroids.<br>CK may fall rapidly over days to a week with conservative care. |
+| **Alcohol, acute** | Muscle pain, profound weakness and rhabdomyolysis during a binge, with a **very high CK**.<br>EMG looks inflammatory and the biopsy shows necrosis with inflammation.<br>At the onset it may mimic severe polymyositis. | **Early intravenous fluids,** to protect the kidneys<span class="study-source-link"> (Harrison 22e, p. 2384)</span>.<br>No early corticosteroids.<br>CK may fall rapidly over days to a week with conservative care. |
 | **Alcohol, chronic** | Muscle wasting, more in the legs than the arms, with a **normal CK**.<br>It is more common than the acute form. | When he stops drinking, a CK raised by alcohol without symptoms returns to normal. |
 | **Colchicine** | Proximal weakness with a **raised CK**.<br>Tingling feet, because colchicine harms the nerves too<span class="study-source-link"> (Harrison 22e, p. 3609)</span>.<br>The biopsy shows vacuoles.<br>Renal insufficiency is a major risk factor even at low daily prophylactic gout doses. | **Stop colchicine** when this happens<span class="study-source-link"> (label)</span>.<br>Always adjust the colchicine dose for renal function. |
 | **Hydroxychloroquine** | Proximal and axial weakness, dysphagia, **heart failure and a long QT**.<br>It starts after 6 months to 21 years of use, is rare, and is often found late.<br>Biopsy shows rimmed vacuoles, marked acid phosphatase reactivity and curvilinear bodies. | Stop it.<br>The strength may return only in part. |
@@ -328,7 +328,7 @@ Steroid myopathy is more likely with larger doses, longer use, more frequent dos
 
 Two tests speak for steroid myopathy. Creatinuria in a 24-hour urine is 6% or more. The biopsy shows atrophy of type II fibers.
 
-**Colchicine can kill:** with weak kidneys or a weak liver never give it together with clarithromycin or cyclosporine. With a statin, ask about muscle pain and weakness<span class="study-source-link"> (label)</span>.
+**Colchicine can kill:** in renal or hepatic impairment never give it together with clarithromycin or cyclosporine. With a statin, ask about muscle pain and weakness<span class="study-source-link"> (label)</span>.
 
 ### Immune checkpoint inhibitors
 
@@ -337,8 +337,8 @@ Two tests speak for steroid myopathy. Creatinuria in a 24-hour urine is 6% or mo
 In a multicenter cancer registry, myositis was the most common neuromuscular side effect of drugs such as pembrolizumab. In **32%** of the myositis cases there was myocarditis.
 
 - **Stop the checkpoint inhibitor.** Most patients also need glucocorticoids or intravenous immunoglobulin (IVIG)<span class="study-source-link"> (Harrison 22e, p. 2917)</span>.
-- **Look for myocarditis** with troponin and ECG in every patient<span class="study-source-link"> (SITC, 2021)</span>. If you suspect it, admit him, call a cardiologist and order a cardiac MRI, even with a normal ejection fraction. Once it is likely, start methylprednisolone 1000 mg a day into the vein as soon as possible.
-- **Look for myasthenia gravis:** ptosis, double vision, trouble swallowing or slurred speech. Check acetylcholine receptor antibodies, which can be negative<span class="study-source-link"> (Harrison 22e, p. 3633)</span>.
+- **Look for myocarditis** with troponin and ECG in every patient<span class="study-source-link"> (SITC, 2021)</span>. If you suspect it, admit him, call a cardiologist and order a cardiac MRI, even with a normal ejection fraction. Once it is likely, start intravenous methylprednisolone 1000 mg a day as soon as possible.
+- **Look for myasthenia gravis:** ptosis, double vision, dysphagia or slurred speech. Check acetylcholine receptor antibodies, which can be negative<span class="study-source-link"> (Harrison 22e, p. 3633)</span>.
 - **Measure his breathing the same day,** and again: vital capacity and breathing pressures. When it is severe, admit him; he may need intensive care, and a steroid with immunoglobulin or plasma exchange<span class="study-source-link"> (SITC, 2021)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1593">Hazzard p. 1593</a>, <a href="?chapter=100#p1597">1597–1599</a>; Harrison 22e, pp. 2015, 2380, 2382, 2384, 2917, 3609–3610, 3627, 3633, 3648; ACC/AHA dyslipidemia guideline, 2026; CPIC statin pharmacogenetics guideline, 2022; SITC immune checkpoint inhibitor adverse events guideline, 2021; Colcrys (colchicine) label (FDA), 2022</p>
@@ -407,7 +407,7 @@ About 15% of adult DM patients, especially past age 40, have or later develop a 
 
 Start **high-dose systemic glucocorticoids** (oral or intravenous based on acuity and organ involvement) with a slow taper. Add a steroid-sparing drug early:
 
-- **Methotrexate** (not preferred in ILD, and toxic with weak kidneys or a weak liver) or **azathioprine** (in patients with normal thiopurine methyltransferase [TPMT] activity).
+- **Methotrexate** (not preferred in ILD, and toxic in renal or hepatic impairment) or **azathioprine** (in patients with normal thiopurine methyltransferase [TPMT] activity).
 - **Mycophenolate mofetil**, the second-line choice in ILD<span class="study-source-link"> (Harrison 22e, p. 2916)</span>, or calcineurin inhibitors (cyclosporine or tacrolimus).
 - **Intravenous immunoglobulin (IVIG)** for DM and necrotizing myopathy. Watch for thromboembolism, which occurred in the trial in DM<span class="study-source-link"> (N Engl J Med, 2022)</span>. After 16 weeks 79% had improved, against 44% on placebo.
 
@@ -419,7 +419,7 @@ Older patients with DM or polymyositis do worse. In one series of 79 patients, 4
 
 The older ones also had dysphagia more often (35% against 16%) and more bacterial pneumonia (21% against 5%). Only 13.6% reached complete remission, against 41% of the younger.
 
-<p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274–2275, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis); Harrison 22e, p. 2911</p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274–2275, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b278a02fd7eb7f2e75f74912">Asked 1x · 2023</a></p>
 
 ## EMG, imaging and biopsy: which muscle, and what age does
@@ -476,7 +476,7 @@ Immunosuppression does not stop the disease, and in a recent study treated patie
 
 Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap.
 
-When he has trouble swallowing, evaluate it first, to see whether he needs IVIG, esophageal dilation, botulinum toxin injections or cricopharyngeal myotomy.
+When he has dysphagia, evaluate it first, to see whether he needs IVIG, esophageal dilation, botulinum toxin injections or cricopharyngeal myotomy.
 
 ### Thyroid, osteomalacia and amyloid
 

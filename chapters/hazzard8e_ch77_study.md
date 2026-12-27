@@ -4,7 +4,7 @@
 
 **Atrial fibrillation** (AF) is the arrhythmia you will meet most. Ask three things: does he need an anticoagulant, which one and how much, and is it enough to slow the heart?
 
-A **slow heart** gets a pacemaker when it gives symptoms or when the block lies below the node. A **weak heart** (ejection fraction 35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
+A **slow heart** gets a pacemaker when it gives symptoms or when the block lies below the node. A patient with a **low ejection fraction** (35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
 
 ## Atrial fibrillation: does he need an anticoagulant
 
@@ -29,17 +29,17 @@ AF makes a stroke **5 times** as likely, and warfarin takes away 64% of that ris
 | Points | For what |
 |---|---|
 | **2 each** | Age 75 or more. An earlier stroke, TIA or embolus. |
-| **1 each** | Age 65 to 74, female sex, high blood pressure, diabetes, heart failure, vascular disease (infarction, leg arteries, plaque in the aorta) |
+| **1 each** | Age 65 to 74, female sex, hypertension, diabetes, heart failure, vascular disease (infarction, leg arteries, plaque in the aorta) |
 
 The two small 2s in the name mark what counts double: **A**ge 75 and **S**troke.
 
-**Exam:** give an anticoagulant from **2 points in a man and 3 in a woman**. A woman of 73 with diabetes and high blood pressure has 4 points, and 4 points mean a stroke risk of **4% a year**.
+**Exam:** give an anticoagulant from **2 points in a man and 3 in a woman**. A woman of 73 with diabetes and hypertension has 4 points, and 4 points mean a stroke risk of **4% a year**.
 
 **Now:** the sex is left out (CHA₂DS₂-VA). Give it from 2 points, and think of it at 1<span class="study-source-link"> (ESC, 2026)</span>.
 
 The risk a year is 1.3% at 1 point, 2.2% at 2, 3.2% at 3, 4.0% at 4, 6.7% at 5 and 9.8% at 6. At 0 points it is 0%. At 7, 8 and 9 points it is 9.6%, 6.7% and 15.2%.
 
-**The bleeding score, HAS-BLED**, gives 1 point each for **high blood pressure (systolic above 160 mm Hg)**, a sick liver, sick kidneys, a stroke, an earlier bleed, an unstable INR, age above 65, alcohol, and aspirin or an NSAID. From **3** the risk is high. Heart failure and diverticulosis are not in it.
+**The bleeding score, HAS-BLED**, gives 1 point each for **hypertension (systolic above 160 mm Hg)**, abnormal liver function, abnormal kidney function, a stroke, an earlier bleed, an unstable INR, age above 65, alcohol, and aspirin or an NSAID. From **3** the risk is high. Heart failure and diverticulosis are not in it.
 
 **A high score or falls do not forbid the drug.** They tell you what to repair: the blood pressure, alcohol, an NSAID, aspirin. See him more often, with blood count, liver and kidney tests.
 
@@ -47,7 +47,7 @@ The risk a year is 1.3% at 1 point, 2.2% at 2, 3.2% at 3, 4.0% at 4, 6.7% at 5 a
 
 In stable coronary disease, more than 1 year after a stent or bypass, the anticoagulant alone is enough. After AF in an acute illness see him again in the clinic, because it often returns.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=77#book-table-77-7">Table 77-7</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; Harrison 22e, p. 1950; ACC/AHA, 2023; ESC, 2026.; <a href="?chapter=77#p1200">Hazzard p. 1200</a>; Harrison 22e, p. 1947</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=77#book-table-77-7">Table 77-7</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; Harrison 22e, pp. 1947, 1950; ACC/AHA, 2023; ESC, 2026.; <a href="?chapter=77#p1200">Hazzard p. 1200</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0cd20cd280f46d0acf25449c,mcq-9cf3a3d46c26e13809d224e1,mcq-93e0cbe108de9a8412f0af06,mcq-ef2bb73ec06eb89fbd6291e8,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 6x · 2025, 2024, 2023, 2020</a></p>
 
 ## Which anticoagulant, and how much
@@ -61,9 +61,9 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 | The drug | Dose and limits |
 |---|---|
 | **Apixaban** | **5 mg twice a day.** 2.5 mg twice a day when **2 of 3** are true: age 80 or more, 60 kg or less, creatinine 1.5 mg/dL or more. Israel: 2.5 mg also at a creatinine clearance of 15 to 29 mL/min. |
-| **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It bleeds more from the gut. |
+| **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It causes more gastrointestinal bleeding. |
 | **Edoxaban** | 60 mg a day. 30 mg at a clearance of 15 to 50 mL/min, at 60 kg or less, or with dronedarone, cyclosporine, erythromycin or ketoconazole. It protects less above 95 mL/min. |
-| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It bleeds more from the gut. |
+| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It causes more gastrointestinal bleeding. |
 | **Warfarin** | An INR of 2 to 3 for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
 
 **Never dabigatran together with** dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth.
@@ -82,7 +82,7 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 **A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, or andexanet where you have it. A long aPTT without anti-Xa activity means dabigatran.
 
-**After a bleed from the gut** he may start again once the cause is treated and the benefit is weighed anew.
+**After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 
 **A pacemaker is put in or changed while he takes warfarin:** at a stroke risk of 5% a year or more go on with warfarin. Stopping it for a heparin bridge brings more bleeding into the pocket.
 
@@ -94,7 +94,7 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 **A stroke without a cause:** do not give an anticoagulant on suspicion. It prevents no more strokes than aspirin and bleeds more. Look for AF with an implanted loop recorder.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1206</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; <a href="?chapter=77#book-table-77-9">Table 77-9</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161</a>; Harrison 22e, pp. 950–954; Beers, 2023; apixaban guide of the Ministry of Health, 2026; dabigatran leaflet of the Ministry of Health, 2022; labels of apixaban, rivaroxaban and edoxaban.; Harrison 22e, pp. 663, 2633</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1206</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; <a href="?chapter=77#book-table-77-9">Table 77-9</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161</a>; Harrison 22e, pp. 663, 950–954, 2633; Beers, 2023; apixaban guide of the Ministry of Health, 2026; dabigatran leaflet of the Ministry of Health, 2022; labels of apixaban, rivaroxaban and edoxaban</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb">Asked 1x · 2026</a></p>
 
 ## Slow the heart, or bring back the sinus rhythm
@@ -190,7 +190,7 @@ In sinus node disease a pacemaker relieves the symptoms and improves the quality
 - AF, when the ventricle has to be paced
 - an old pacemaker that is changed and paces the right ventricle more than 40% of the time
 
-After an infarction it may help even in NYHA I, with an ejection fraction below 30%, left bundle branch block and a QRS of 150 ms or more.
+In ischemic heart disease it may help even in NYHA I, with an ejection fraction below 30%, left bundle branch block and a QRS of 150 ms or more.
 
 **It does not help** without left bundle branch block when the QRS is below 150 ms in NYHA I or II, or when he has less than 1 year to live.
 
@@ -198,7 +198,7 @@ After an infarction it may help even in NYHA I, with an ejection fraction below 
 
 **Pace before discharge** when the block stays or makes him unstable. A right bundle branch block before the operation warns you. So do a wide left ventricle, a valve large for the outflow tract and a new left bundle branch block.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930; ESC, 2025.; Harrison 22e, p. 1982</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930, 1982; ESC, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-80487577b314a49f9eb9ccb2,mcq-bbdf22cee53921218b095602">Asked 2x · 2023, 2022</a></p>
 
 ## The defibrillator (ICD)

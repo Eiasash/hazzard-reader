@@ -123,7 +123,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor function or erosions on the film. An early biologic has helped these patients.
 
 1. **First drug.** In moderate or high activity give methotrexate alone, 10 to 25 mg **once a week**, with daily folic acid, also with mild, stable lung disease, nodules, or a fatty liver without fibrosis or abnormal liver tests. **Exam:** no steroid, not even short term. **Now:** ideally with a short steroid course<span class="study-source-link"> (EULAR, 2025)</span>.<br>In low activity, prefer hydroxychloroquine, then sulfasalazine, methotrexate, leflunomide.
-2. **The tablets do too little, upset her stomach or are hard to swallow.** Inject methotrexate under the skin.
+2. **The tablets do too little, upset her stomach or are hard to swallow.** Give methotrexate subcutaneously.
 3. **Not enough after 3 to 6 months at the highest tolerated dose.** **Exam:** add a biologic or a JAK inhibitor, not conventional triple therapy. **Now:** add a biologic; a JAK inhibitor only after weighing heart, cancer and clot risks, highest from age 65 and in smokers, even past ones.<br>If the first biologic fails: **Exam:** change the class. **Now:** another biologic of any class.
 4. **At target (remission or low activity) for at least 6 months.** **Exam:** keep all doses; second best, lower them; stop last, gradually. **Now:** in lasting remission reduce with caution: stopping often brings a flare.
 
@@ -190,9 +190,9 @@ Pleuritis and pericarditis occur in 20% to 30%, usually without symptoms.
 What he can still do gives the functional class:
 
 - **Class I:** self-care, work and leisure, all without limits.
-- **Class II:** self-care and work, but he is limited in leisure.
-- **Class III:** self-care, but he is limited in work and leisure.
-- **Class IV:** he is limited in self-care too.
+- **Class II:** self-care and work, but limited in leisure.
+- **Class III:** self-care, but limited in work and leisure.
+- **Class IV:** limited in self-care too.
 
 **Function.** Class IV (limited in self-care) was reported to have the survival of multivessel coronary disease. Another disease, such as a stroke, may be the reason for the limitation: treat swollen joints, not the class.
 

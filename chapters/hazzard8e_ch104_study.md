@@ -34,7 +34,7 @@ With cognitive impairment and subtle symptoms, needless cultures can detect harm
 
 The 30-day death rate from sepsis is 50% higher after age 65 than in younger adults. In one study, about 40% of survivors older than 65 needed long-term care, against 15% of younger ones. Moderate to severe cognitive impairment rose from 6% before the admission to almost 17% after it.
 
-In old age the germ is more often a gram-negative one, from the gut or the urinary tract.
+In old age the organism is more often gram-negative, from the gut or the urinary tract.
 
 ### The first hours
 
@@ -46,7 +46,7 @@ In old age the germ is more often a gram-negative one, from the gut or the urina
 
 Start broad empiric antimicrobials immediately, ideally within 1 hour of recognition, in septic shock, even if only possible, and in probable or definite sepsis<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>. Draw blood cultures first without delaying treatment, and de-escalate once results return.
 
-Broad cover matters most when resistant germs are likely, for example known colonization or an indwelling device in a nursing-home resident.
+Broad cover matters most when resistant organisms are likely, for example known colonization or an indwelling device in a nursing-home resident.
 
 For septic shock without a clear focus, pair IV vancomycin with imipenem-cilastatin, meropenem, or piperacillin-tazobactam. Consider intravenous immunoglobulin (IVIG) and added clindamycin if streptococcal toxic shock syndrome is suspected.
 
@@ -56,21 +56,21 @@ In septic shock at age 65 or older, aim first for a mean arterial pressure of 60
 
 **Drain the source.** Sepsis from infection above a blocked ureter needs an emergency ureteral stent or percutaneous nephrostomy beside the antibiotics, ideally within 6 hours of diagnosis. Without drainage, prolonged stabilization is unlikely to succeed.
 
-### Full first dose, even with weak kidneys
+### Full first dose, even in renal impairment
 
 **Never "start low, go slow" initially** in serious infection. The outcome depends on reaching an adequate drug level quickly, particularly with concentration-dependent antibiotics such as fluoroquinolones.
 
 Give full initial and loading doses promptly, then adjust maintenance for renal or hepatic function and interactions.
 
-Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. With a weak kidney the interval lengthens first: at a creatinine clearance of 10 to 30 mL/min, give 2 g every 24 hours<span class="study-source-link"> (<a href="?chapter=105s&amp;focus=full#kidney-doses-and-drug-dangers">Chapter 105</a>)</span>.
+Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. In renal impairment the interval lengthens first: at a creatinine clearance of 10 to 30 mL/min, give 2 g every 24 hours<span class="study-source-link"> (<a href="?chapter=105s&amp;focus=full#kidney-doses-and-drug-dangers">Chapter 105</a>)</span>.
 
-### The germ is susceptible and he does not improve
+### The organism is susceptible and he does not improve
 
 - **The blood level is too low.** A slow stomach, poor absorption, more fat tissue and other drugs can lower it.
 - **Minerals reduce the absorption of ciprofloxacin.** Give it at least 2 hours before or 6 hours after calcium, iron, zinc or a magnesium antacid<span class="study-source-link"> (label, 2025)</span>.
 - **The blood does not reach the tissue.** Disease of large or small vessels can keep the antibiotic out.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667</a>, <a href="?chapter=104#p1670">1670–1671</a>, <a href="?chapter=105#p1689">Ch. 105 p. 1689</a>; Harrison 22e, p. 2450; Surviving Sepsis Campaign, 2026; cefepime label (FDA), 2023; ciprofloxacin label (FDA), 2025; Harrison 22e, p. 2320</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667</a>, <a href="?chapter=104#p1670">1670–1671</a>, <a href="?chapter=105#p1689">Ch. 105 p. 1689</a>; Harrison 22e, pp. 2320, 2450; Surviving Sepsis Campaign, 2026; cefepime label (FDA), 2023; ciprofloxacin label (FDA), 2025</p>
 
 ## Which antibiotic first, by site
 
@@ -118,11 +118,11 @@ In palliative care, limit tests for infection that neither change the longer-ter
 <p class="section-sources">Sources: <a href="?chapter=104#p1670">Hazzard pp. 1670–1673</a>, <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>; Harrison 22e, pp. 991, 1084, 1175–1176, 1710, 2513; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f487d5826d3f57bd7350d653">Asked 1x · 2023</a></p>
 
-## Skin and soft tissue: which germ, which drug
+## Skin and soft tissue: which organism, which drug
 
-**The usual germ** <span class="study-source-link">(Harrison 22e, pp. 1049–1053)</span>
+**The usual organism** <span class="study-source-link">(Harrison 22e, pp. 1049–1053)</span>
 
-| The infection | The germ | What helps you decide |
+| The infection | The organism | What helps you decide |
 |---|---|---|
 | Folliculitis | *Staphylococcus aureus* is the usual cause of localized folliculitis. | After a hot tub: *Pseudomonas aeruginosa*. |
 | Erysipelas | *Streptococcus pyogenes* | In erysipelas, swelling may spread despite penicillin even as fever, pain and redness improve. Flaccid blisters may appear on the second or third day. |
@@ -308,14 +308,14 @@ Treat staphylococcal infection of a native joint for 4 weeks. Without endocardit
 
 Renewed pain and a draining wound after joint replacement suggest an infected prosthesis.
 
-In the first 60 days skin germs predominate. Later infection more likely comes through the blood, with new pain and rarely lasting fever. Skin staphylococci still predominate then.
+In the first 60 days skin organisms predominate. Later infection more likely comes through the blood, with new pain and rarely lasting fever. Skin staphylococci still predominate then.
 
 In clinically stable patients, **withhold empiric antibiotics** before sampling. Culture joint fluid, and at surgery at least three tissue samples, best six. **With sepsis or shock, start intravenous antibiotics now.**
 
 Function decides the strategy, never age alone.
 
 - **To keep the implant, one time limit must be met:** symptoms under 3 weeks, or under 30 days since implantation. A week of symptoms in an old implant fits both, keeping and exchange.
-- **Then the implant and the germ decide.** Stable, with a germ highly susceptible to a well-absorbed tablet: keep it. Loose, or with a germ that no such tablet reaches: exchange it for cure, even when symptoms are recent.
+- **Then the implant and the organism decide.** Stable, with an organism highly susceptible to a well-absorbed tablet: keep it. Loose, or with an organism that no such tablet reaches: exchange it for cure, even when symptoms are recent.
 - **If he will not walk again even when cured**, or life is short and surgery risky: aspiration, intravenous antibiotics, then long-term tablets may be reasonable. For this patient the book does not ask for a stable implant.
 - **Antibiotics without surgery** as a rule only suppress the infection<span class="study-source-link"> (Harrison 22e, pp. 1066–1067)</span>.
 
@@ -323,9 +323,9 @@ Function decides the strategy, never age alone.
 
 | Strategy | When | Antibiotics |
 |---|---|---|
-| Debridement, implant kept | Within one of the time limits.<br>Stable implant.<br>Germ highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
-| One-step exchange | Past one limit or both.<br>Highly susceptible germ. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
-| Two-step exchange | Both limits passed.<br>**Highest cure rate**, particularly with resistant germs, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant. |
+| Debridement, implant kept | Within one of the time limits.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
+| One-step exchange | Past one limit or both.<br>Highly susceptible organism. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
+| Two-step exchange | Both limits passed.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant. |
 | Suppression | Both limits passed.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
 | Palliative care | Any symptom duration.<br>To avoid sepsis or relieve pain. | Lifelong oral.<br>Consider amputation. |
 
@@ -423,7 +423,7 @@ Of patients above 65 admitted to hospital, 30% to 60% are malnourished, which go
 
 Close contact spreads influenza, RSV and *C. difficile* between residents and staff. Outbreaks can be severe, with high mortality, as in COVID-19.
 
-Residents with a urinary catheter or a feeding tube, and those with marked functional impairment, are at highest risk of resistant germs.
+Residents with a urinary catheter or a feeding tube, and those with marked functional impairment, are at highest risk of resistant organisms.
 
 ### Travel
 

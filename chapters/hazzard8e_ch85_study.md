@@ -17,14 +17,14 @@
 | The symptom | Mean age 37 | Mean age 88 |
 |---|---|---|
 | **Heartburn or acid reflux** | 76% | **24%** |
-| **Pain in the upper belly** | 56% | **28%** |
+| **Pain in the upper abdomen** | 56% | **28%** |
 | **Vomiting** | 4% | **30%** |
 | **Anemia** | 0% | **21%** |
 | **No appetite** | 0% | **15%** |
-| **Trouble swallowing** | 0% | **12%** |
+| **Dysphagia** | 0% | **12%** |
 | **Weight loss** | 1% | **10%** |
 
-**Exam:** what is typical of reflux in old age? **Trouble swallowing, no appetite and anemia.** Heartburn becomes rarer. Asthma, bronchitis and hoarseness are rare in old age too.
+**Exam:** what is typical of reflux in old age? **Dysphagia, anorexia and anemia.** Heartburn becomes rarer. Asthma, bronchitis and hoarseness are rare in old age too.
 
 **Few symptoms do not mean mild disease.** He feels acid and pain less, while the damage tends to be worse.
 
@@ -34,9 +34,9 @@
 
 > Current practice (not the book): Exam: endoscopy first, rarely a PPI trial without it; now: with classic heartburn and no alarm feature, 8 weeks of a once-daily PPI first; endoscopy first for dysphagia, weight loss or bleeding. <span class="study-source-link">— ACG, 2022</span>
 
-**Trouble swallowing:** endoscopy and a barium swallow together. With video it shows a Zenker pouch or a tight upper sphincter muscle, which no PPI can treat. Biopsies can show eosinophilic esophagitis, at least 15 eosinophils in one field. Its first treatment is a PPI, a diet or a steroid that he swallows<span class="study-source-link"> (Harrison 22e, p. 2512)</span>.
+**Dysphagia:** endoscopy and a barium swallow together. With video it shows a Zenker pouch or a tight upper sphincter muscle, which no PPI can treat. Biopsies can show eosinophilic esophagitis, at least 15 eosinophils in one field. Its first treatment is a PPI, a diet or a steroid that he swallows<span class="study-source-link"> (Harrison 22e, p. 2512)</span>.
 
-In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed steroid 50% to 80%. There is also dupilumab, injected under the skin once a week.
+In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed steroid 50% to 80%. There is also dupilumab, injected subcutaneously once a week.
 
 **Barrett esophagus** is a change after reflux: the lower esophagus gets a lining like that of the bowel. It turns into cancer in 0.1% to 0.5% of patients a year.
 
@@ -52,7 +52,7 @@ In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed
 | **Barrett esophagus** | Standard or half dose, **for good** |
 | **Cough, hoarseness or asthma from reflux** | Standard or double dose, at least 12 weeks |
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1318</a>, <a href="?chapter=85#p1321">pp. 1321–1322</a>; ACG, 2022; Harrison 22e, p. 2512.; Harrison 22e, pp. 642, 2510</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1318</a>, <a href="?chapter=85#p1321">pp. 1321–1322</a>; ACG, 2022; Harrison 22e, pp. 642, 2510, 2512</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-dd84ab2a8a962111bd9b32b2">Asked 1x · 2021</a></p>
 
 ## Which of his drugs makes the reflux worse?
@@ -106,11 +106,11 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more in 
 
 **Two old helpers that can harm**
 
-- **Metoclopramide:** tardive dyskinesia, confusion and drowsiness, more in old age. **Not** in Parkinson disease, beside levodopa, in epilepsy or with bleeding from the gut.
+- **Metoclopramide:** tardive dyskinesia, confusion and drowsiness, more in old age. **Not** in Parkinson disease, beside levodopa, in epilepsy or with gastrointestinal bleeding.
 - **Its dose:** at most 10 mg three times a day, and never above 0.5 mg/kg in a day. Half of it when the creatinine clearance is 15 to 60 mL/min, a quarter at 15 or below. Usually for no longer than 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
 - **Antacids:** salt, constipation, high calcium. They block the uptake of quinolones, tetracycline and azithromycin. Careful in kidney or liver disease.
 
-**Surgery** is for reflux that drugs do not control, a stricture that cannot be opened by endoscopy, or a large hernia with aspiration or severe trouble swallowing. It belongs in a center that does it often.
+**Surgery** is for reflux that drugs do not control, a stricture that cannot be opened by endoscopy, or a large hernia with aspiration or severe dysphagia. It belongs in a center that does it often.
 
 > Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery. <span class="study-source-link">— Harrison 22e, pp. 2510–2511, 2025</span>
 
@@ -143,7 +143,7 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more in 
 
 - After severe esophagitis, an ulcer or a stricture of the esophagus.
 - With Barrett esophagus, eosinophilic esophagitis, a gastrinoma or idiopathic pulmonary fibrosis.
-- At high risk of bleeding from the gut: he bled before, takes two drugs against clots, or takes aspirin or an NSAID above age 60.
+- At high risk of gastrointestinal bleeding: he bled before, takes two drugs against clots, or takes aspirin or an NSAID above age 60.
 
 **After stopping** heartburn can come back for a while, because the stomach makes more acid for a time. This does not prove that he needs the drug.
 
@@ -163,9 +163,9 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more in 
 
 ## An ulcer that hardly hurts
 
-**Above 60 only one in three has the typical pain.** The others have a vague pain in the belly. Nausea, vomiting, no appetite or weight loss may be all there is, and sometimes bleeding is the first sign.
+**Above 60 only one in three has the typical pain.** The others have a vague abdominal pain. Nausea, vomiting, no appetite or weight loss may be all there is, and sometimes bleeding is the first sign.
 
-**New belly symptoms in old age: endoscopy,** and no trial of a PPI first. It is safe and well tolerated.
+**New abdominal symptoms in old age: endoscopy,** and no trial of a PPI first. It is safe and well tolerated.
 
 **Every gastric ulcer gets biopsies,** from the center and from the edges, even when it looks harmless. It may be a cancer.
 
@@ -203,7 +203,7 @@ Without a PPI 42% of these patients bleed again within 7 years.
 - **Deficiency** of iron, vitamin B12 and folate. Vitamin D and calcium are absorbed poorly too, so he gets both for good.
 - **Cancer** of the gastric stump is more common from 15 years after the operation.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1324">Hazzard pp. 1324–1327</a>, <a href="?chapter=85#p1330">p. 1330</a>; Harrison 22e, pp. 317, 2533.; Harrison 22e, p. 2534</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1324">Hazzard pp. 1324–1327</a>, <a href="?chapter=85#p1330">p. 1330</a>; Harrison 22e, pp. 317, 2533, 2534</p>
 
 ## H. pylori: find it, treat it, prove that it is gone
 
@@ -219,9 +219,9 @@ Without a PPI 42% of these patients bleed again within 7 years.
 | Culture | Shows which antibiotics work | It takes more than a week, and often nothing grows |
 | **Antibodies in the blood** | Little | They stay after a cure, and are unreliable in old age. |
 
-**One negative biopsy is not enough in old age.** Under a PPI the germ may live only in the body and fundus of the stomach. Take biopsies from the antrum **and** the body, and do a second test when the first is negative.
+**One negative biopsy is not enough in old age.** Under a PPI the bacterium may live only in the body and fundus of the stomach. Take biopsies from the antrum **and** the body, and do a second test when the first is negative.
 
-**Treatment in the book:** a PPI, clarithromycin 500 mg and amoxicillin 1 g, each twice a day, for at least 7 days. Metronidazole 500 mg twice a day can replace amoxicillin. In old patients a PPI once a day and 250 mg of clarithromycin did as well. Fourteen days cure more than seven. No clarithromycin where 15% or more of the germs resist it, and no metronidazole where 40% do.
+**Treatment in the book:** a PPI, clarithromycin 500 mg and amoxicillin 1 g, each twice a day, for at least 7 days. Metronidazole 500 mg twice a day can replace amoxicillin. In old patients a PPI once a day and 250 mg of clarithromycin did as well. Fourteen days cure more than seven. No clarithromycin where 15% or more of the strains resist it, and no metronidazole where 40% do.
 
 **Resistance:** to amoxicillin it is rare, to metronidazole 20% to 30%. To clarithromycin it is above 70% in some countries.
 
@@ -229,7 +229,7 @@ Without a PPI 42% of these patients bleed again within 7 years.
 
 In old patients the book's triple treatment cured 80% to 88%. The four drugs with bismuth cured 91%, but 28% had side effects.
 
-**It failed:** send him to a specialist. After a full course with bismuth the next choice is rifabutin with amoxicillin and a PPI. Clarithromycin or levofloxacin only if the germ is known to be sensitive<span class="study-source-link"> (ACG, 2024)</span>.
+**It failed:** send him to a specialist. After a full course with bismuth the next choice is rifabutin with amoxicillin and a PPI. Clarithromycin or levofloxacin only if the strain is known to be sensitive<span class="study-source-link"> (ACG, 2024)</span>.
 
 **Always prove the cure. Two clocks must have run:**
 
@@ -285,10 +285,10 @@ In intensive care a PPI prevents stress ulcers in patients at high risk: on a ve
 
 - **Fluids and blood first.** Hold the anticoagulant. No endoscopy until his circulation is stable.
 - **He has cirrhosis, or you suspect it:** octreotide or terlipressin and an antibiotic at once. They do not wait for the endoscopy<span class="study-source-link"> (Harrison 22e, p. 319)</span>.
-- **A PPI into the vein:** 80 mg, then 8 mg/h. It spares some endoscopic treatments, but does not change the outcome.
-- **Endoscopy.** Erythromycin 250 mg into the vein 30 to 90 minutes before gives a better view<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Look at the ECG first: not with a long QT<span class="study-source-link"> (Baveno VIII, 2026)</span>.
-- **After endoscopic treatment, or when a clot was left,** go on with the PPI into the vein for **72 hours.** Then by mouth twice a day until two weeks after the endoscopy<span class="study-source-link"> (ACG, 2021)</span>.
-- **By mouth does as well, in a high dose:** first 80 mg into the vein, then 40 mg by mouth two to four times a day for 3 days. After a flat spot or a clean base the standard dose is enough<span class="study-source-link"> (Harrison 22e, p. 317)</span>.
+- **An intravenous PPI:** 80 mg, then 8 mg/h. It spares some endoscopic treatments, but does not change the outcome.
+- **Endoscopy.** Intravenous erythromycin 250 mg 30 to 90 minutes before gives a better view<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Look at the ECG first: not with a long QT<span class="study-source-link"> (Baveno VIII, 2026)</span>.
+- **After endoscopic treatment, or when a clot was left,** go on with the intravenous PPI for **72 hours.** Then by mouth twice a day until two weeks after the endoscopy<span class="study-source-link"> (ACG, 2021)</span>.
+- **By mouth does as well, in a high dose:** first 80 mg intravenously, then 40 mg by mouth two to four times a day for 3 days. After a flat spot or a clean base the standard dose is enough<span class="study-source-link"> (Harrison 22e, p. 317)</span>.
 - **Endoscopic treatment and a PPI together** mean fewer new bleeds and operations, but not fewer deaths.
 - **He bleeds again:** a second endoscopy. Only when this fails, the radiologist or the surgeon. No routine second look.
 - **Treat the cause,** or he bleeds again: stop the NSAID, and test every ulcer for H. pylori. A negative test during the bleed does not count. Repeat it later.
@@ -388,7 +388,7 @@ A is 5 or 6 points, B 7 to 9, C 10 to 15.
 
 Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones with red marks. A slow hidden loss can come from the swollen lining of the stomach (portal hypertensive gastropathy). There too a beta-blocker may help.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1332">Hazzard pp. 1332–1334</a>; Baveno VIII, 2026; Harrison 22e, pp. 319, 2714.; Harrison 22e, p. 2633</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1332">Hazzard pp. 1332–1334</a>; Baveno VIII, 2026; Harrison 22e, pp. 319, 2633, 2714</p>
 
 ## Iron does not help, or vitamin B12 is low: atrophic gastritis
 

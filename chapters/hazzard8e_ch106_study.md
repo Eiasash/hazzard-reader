@@ -31,7 +31,7 @@ None of these changes the decision:
 
 In cognitively intact older adults, as a rule, symptomatic UTI begins with new or worsening urinary symptoms. Urgency and leaking unchanged for years do not count.
 
-New pain on passing urine is **enough alone**. Without it and without fever, she needs **at least two** of these, new or worse:
+New dysuria is **enough alone**. Without it and without fever, she needs **at least two** of these, new or worse:
 
 - urgency
 - frequency
@@ -96,7 +96,7 @@ In the nursing home, chronic urinary complaints and advanced dementia hide the u
 
 **Without a catheter**, one of these, new or worse:
 
-- burning on passing urine, which is enough alone
+- dysuria, which is enough alone
 - fever (37.8 °C, or 1.3 °C above baseline) with at least one of: urgency, frequency, visible blood, suprapubic or flank tenderness, incontinence
 
 A newer tool (AHRQ) accepts two of these signs without fever. Rigors and new delirium are only warning signs.
@@ -135,7 +135,7 @@ With fever, rigors, new clear-cut delirium, unstable vital signs, hypothermia or
 
 If it looks like a UTI, send urinalysis and culture, then start a broad-spectrum antibiotic. In suspected sepsis with fever, bacteriuria and no clear source, cover other sources too<span class="study-source-link"> (IDSA, 2019)</span>.
 
-**Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021). With burning or flank pain, suspect infection beyond the bladder.
+**Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021). With dysuria or flank pain, suspect infection beyond the bladder.
 
 ### A vague change
 
@@ -288,7 +288,7 @@ Most of these studies left out catheters, severe sepsis, a weak immune system, a
 
 | She also takes | What happens, and what to do |
 |---|---|
-| **A sulfonylurea** | She is confused and sweating from low blood sugar. Measure glucose at once.<br>Stop the sulfonylurea during the course. Metformin may continue with normal kidney function. |
+| **A sulfonylurea** | She is confused and sweating from hypoglycemia. Measure glucose at once.<br>Stop the sulfonylurea during the course. Metformin may continue with normal kidney function. |
 | **Warfarin** | The INR rises and she may bleed. Avoid the pair when possible, otherwise monitor INR closely<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>Usually cut warfarin by at least 50% for the whole course. |
 | **An ACE inhibitor or ARB** | Potassium rises when creatinine clearance is low, also with sacubitril-valsartan.<br>Use with caution and check potassium<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Phenytoin** | Phenytoin toxicity becomes more likely. Avoid TMP-SMX with phenytoin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |

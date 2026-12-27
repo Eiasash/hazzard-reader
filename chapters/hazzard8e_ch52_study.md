@@ -64,7 +64,7 @@ They serve studies: they classify, they do not make the diagnosis.
 
 ## Who gets it
 
-**Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. High blood pressure, an overactive thyroid and smoking do not cause it.
+**Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. Hypertension, hyperthyroidism and smoking do not cause it.
 
 **Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. Over a lifetime one person in two gets a painful knee from osteoarthritis.
 
@@ -168,7 +168,7 @@ The book is also against modified shoes, manual therapy, iontophoresis and pulse
 
 **Names that mislead:** meloxicam is selective for the book and an ordinary NSAID for Beers, so give a proton pump inhibitor with it. The book calls sulindac and nabumetone milder for the kidney; below an eGFR of 30 they are forbidden as well<span class="study-source-link"> (Beers, 2023)</span>.
 
-**The gel is safer, not free of risk.** Only about a tenth reaches the blood, so it suits a patient with a weak heart, kidney or stomach. Put it on at most 2 areas of the body at once. Its label still warns of stomach bleeding, heart attack and stroke.
+**The gel is safer, not free of risk.** Only about a tenth reaches the blood, so it suits a patient with a weak heart, kidney or stomach. Put it on at most 2 areas of the body at once. Its label still warns of gastrointestinal bleeding, myocardial infarction and stroke.
 
 **Paracetamol** helps little. Use it for a short time, or when he may take neither gel nor tablet. When he takes it for long, check the liver.
 
@@ -184,7 +184,7 @@ The book is also against modified shoes, manual therapy, iontophoresis and pulse
 
 It is a weak opioid that also blocks the reuptake of serotonin and norepinephrine. The usual complaints are nausea, vomiting, dizziness and sleepiness, and long use can make him dependent.
 
-**Tramadol can lower the sodium,** mostly in the first week. Doses with weak kidneys: [Pain](?chapter=68s).
+**Tramadol can lower the sodium,** mostly in the first week. Doses in renal impairment: [Pain](?chapter=68s).
 
 **Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol at once.
 

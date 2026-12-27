@@ -171,7 +171,7 @@ Set a concrete plan to taper or stop the drug, and monitor for withdrawal or reb
 
 ```flow
 Review every drug with explicit criteria (Beers, STOPP/START) and with judgment (the 10 questions of the MAI)
-Is there a reason to stop: no valid indication, a duplicate, weak kidneys or liver, an interaction, no time to benefit, a small effect, a side effect or a high cost?
+Is there a reason to stop: no valid indication, a duplicate, renal or hepatic impairment, an interaction, no time to benefit, a small effect, a side effect or a high cost?
 yes: Ask about the goals of the patient and the family, plan how to taper or stop, and watch what happens
 no: Go on with the drug, and check again when the function of an organ or the general health changes
 ```

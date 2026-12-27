@@ -83,7 +83,7 @@ In a patient with known Alzheimer disease, an acute episode of confusion may mea
 
 **Depression** may mimic dementia or be the first sign of Alzheimer disease, where it develops in more than 30%. Early signs include irritability, withdrawal and changes in sleep or appetite. Treat it, then test his cognition again.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p900">Hazzard p. 900</a>, <a href="?chapter=59#p910">910</a>, <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=59#p895">Hazzard pp. 895–896</a>, <a href="?chapter=59#p901">901</a>, <a href="?chapter=59#p903">903–907</a>, <a href="?chapter=59#p911">911</a>, <a href="?chapter=59#p915">915–916</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>; Harrison 22e, p. 3380; VasCog-2-WSO vascular dementia criteria, 2025; Kaur et al., MoCA Memory Index Score, 2018; ADA Standards of Care in Diabetes, 2027; Harrison 22e, p. 197; Stroke Rehabilitation Clinician Handbook, 2020; Nasreddine et al., MoCA, 2005</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p900">Hazzard p. 900</a>, <a href="?chapter=59#p910">910</a>, <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=59#p895">Hazzard pp. 895–896</a>, <a href="?chapter=59#p901">901</a>, <a href="?chapter=59#p903">903–907</a>, <a href="?chapter=59#p911">911</a>, <a href="?chapter=59#p915">915–916</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>; Harrison 22e, pp. 197, 3380; VasCog-2-WSO vascular dementia criteria, 2025; Kaur et al., MoCA Memory Index Score, 2018; ADA Standards of Care in Diabetes, 2027; Stroke Rehabilitation Clinician Handbook, 2020; Nasreddine et al., MoCA, 2005</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-969d468917902ea022b54f50,mcq-6512e0a92fe1fe2be71f47ee,mcq-98ec853f03c4ddcd93ba163a,mcq-a0fa9b557074f9332ce13a1b,mcq-2ef61450ff3feeb769b59483,mcq-a68f3e9d6b27e3350372761f,mcq-1c4533a4cd0e8662d06d60b3">Asked 7x · 2026, 2021</a></p>
 
 ## Which dementia is it
@@ -204,7 +204,7 @@ The CDR-SB adds up six areas: memory, orientation, judgment, community affairs, 
 |---|---|---|
 | **Brain edema (ARIA-E)** | 12.6% | 1.7% |
 | **Edema with two ε4 copies** | **32.6%** | 3.8% |
-| **Brain bleeding (ARIA-H)** | 17.3% | 9.0% |
+| **Brain hemorrhage (ARIA-H)** | 17.3% | 9.0% |
 | **Infusion reaction** | 26.4% | 7.4% |
 | **Death** | 0.7% | 0.8% |
 
@@ -226,7 +226,7 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 
 - two *APOE* ε4 copies
 - an anticoagulant
-- a previous brain bleed, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
+- a previous intracranial hemorrhage, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
 
 **Donanemab** slowed decline by 22% at 76 weeks, with ARIA-E in 24%. On placebo it was 2%.
 
@@ -389,7 +389,7 @@ Not shown to prevent dementia:
 - aspirin in healthy people over 65
 - cholinesterase inhibitors in MCI
 - cognitive training, which may improve only the trained skill
-- sleeping pills, which might harm
+- hypnotics, which might harm
 - MIND diet, over 3 years
 - hearing aids in a 3-year trial (still advised)
 - strict glucose control

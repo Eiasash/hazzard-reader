@@ -109,7 +109,7 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 **After age 70, or with cognitive impairment, start with levodopa**, given with carbidopa or benserazide. It is the strongest drug. At this age an agonist more often causes hallucinations and confusion.
 
-**Slowness and rigidity of the arms and legs respond best.** Tremor responds in some patients. A soft voice, trouble swallowing, poor balance and some freezing often do not respond.
+**Slowness and rigidity of the arms and legs respond best.** Tremor responds in some patients. A soft voice, dysphagia, poor balance and some freezing often do not respond.
 
 **Levodopa beside a dopamine agonist**
 
@@ -165,7 +165,7 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 
 A few patients keep raising their levodopa beyond what they need to move, and finish their tablets too soon. This is **dopamine dysregulation**, an addiction to the drug.
 
-**If he is still slow on six or more doses a day**, his stomach may be emptying too slowly. A pump that gives levodopa into the intestine or under the skin keeps the level steady, so he has less "off" time without more dyskinesia. The other way is deep brain stimulation.
+**If he is still slow on six or more doses a day**, his stomach may be emptying too slowly. A pump that gives levodopa into the intestine or subcutaneously keeps the level steady, so he has less "off" time without more dyskinesia. The other way is deep brain stimulation.
 
 **Consider advanced therapy** (a pump or deep brain stimulation) when one of these is true, the 5-2-1 rule:
 
@@ -175,7 +175,7 @@ A few patients keep raising their levodopa beyond what they need to move, and fi
 
 **Exam:** for disabling peak-dose dyskinesia with good movement, the pump was the answer. A smaller dose and amantadine were not among the choices.
 
-**In Israel** the health basket covers a pump that gives apomorphine under the skin, for patients with strong motor fluctuations who need continuous treatment.
+**In Israel** the health basket covers a pump that gives subcutaneous apomorphine, for patients with strong motor fluctuations who need continuous treatment.
 
 <p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–948</a>; <a href="?chapter=61#book-table-61-6">Table 61-6</a>; Harrison 22e, pp. 3501, 3502, 3504, 3506; German Society of Neurology, 2024; amantadine label; inhaled levodopa label; National Health Insurance Law.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-8967c8cfe2bde76fda19ff30,mcq-229f23d07885f884509c55bc">Asked 3x · 2026, 2024, 2022</a></p>
@@ -222,7 +222,7 @@ Hallucinations from the drugs are mostly visual, mild and not frightening. Go st
 
 ## Memory, mood, sleep and blood pressure
 
-**Exam:** constipation is a **nonmotor** sign. Trouble swallowing, drooling, a soft voice and a masked face are **motor** signs. The book itself counts drooling as nonmotor.
+**Exam:** constipation is a **nonmotor** sign. Dysphagia, drooling, a soft voice and a masked face are **motor** signs. The book itself counts drooling as nonmotor.
 
 **Nonmotor problems, and what helps**
 

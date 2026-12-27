@@ -89,7 +89,7 @@ Brief office tests screen range of motion (ROM), strength, balance, and activiti
 | Romberg test (eyes closed) | Proprioception | Balance without visual input |
 | Life-Space Assessment | 4-week home and community mobility | Nonphysical barriers (emotional, socioeconomic) |
 
-The Short Physical Performance Battery (SPPB) combines gait speed, five chair rises, and three standing stances. It predicts falls, nursing home placement, and mortality. A score below 10 points signals a risk of disability.
+The Short Physical Performance Battery (SPPB) combines gait speed, five chair rises, and three standing stances. Each of the three parts gives up to 4 points, so 12 is the best score. It predicts falls, nursing home placement, and mortality. A score below 10 points signals a risk of disability.
 
 A gait speed below 1.0 m/s signals a risk of future disability.
 
@@ -97,7 +97,7 @@ A gait speed below 1.0 m/s signals a risk of future disability.
 
 Both scales score daily life item by item, and in both a high score is good.
 
-**The Barthel Index** has 10 items, all of them physical. He gets fewer points when he needs help and 0 when he cannot do it. 100 points mean that he needs nobody.
+**The Barthel Index** has 10 items, all of them physical. He gets fewer points when he needs help and 0 when he cannot do it. 100 points mean that he needs nobody. The smallest change that matters to a patient is 9.8 points.
 
 **The 10 items of the Barthel Index**
 
@@ -211,7 +211,7 @@ A wheelchair is for the patient who can no longer walk safely or whose walking e
 
 A wheelchair given to a patient who can still walk may discourage walking, weaken him and raise the risk of falling. Most power chairs are hard to maneuver inside a home.
 
-In the bathroom, grab bars near the toilet and the shower or tub should be considered for every older adult. A raised toilet seat helps the patient who cannot rise from a low seat.
+In the bathroom, grab bars near the toilet and the shower or tub should be considered for every older adult. A raised toilet seat helps the patient who cannot rise from a low seat, and a bedside commode the one who needs more. A tub bench helps him in and out of the tub, and a shower chair is for the patient who cannot stand for a shower.
 
 The occupational therapist chooses the aids for dressing and eating. The speech and language pathologist advises on aids for communication.
 
@@ -233,7 +233,7 @@ Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, 
 | When | What to expect and do |
 |---|---|
 | Within 72 hours | A patient who could not walk at first but regains sitting balance and some voluntary movement of the leg has a 98% chance of walking independently within 6 months. Unable to sit for 30 seconds and unable to contract the leg, the chance is 27%. |
-| First month | Urinary incontinence affects 50% to 70%. Use timed voiding and check the postvoid residual. By 6 months the rate is back to that of the general population. |
+| First month | Urinary incontinence affects 50% to 70%. Use timed voiding and check the postvoid residual. By 6 months the rate is back to that of the general population.<br>Now: 25% at hospital discharge and 16% after 1 year<span class="study-source-link"> (AHA/ASA, 2026)</span>. |
 | First 1 to 3 months | Most of the neurological recovery comes now. Ham's places most of the gain in the first 2 months. |
 | After that | Recovery may go on much more slowly, for up to a year. Ham's adds that gains still come with continued exercise programs at home and in the community. Only about 10% of patients with a moderate or severe stroke recover fully. |
 
@@ -249,7 +249,7 @@ Dysphagia puts the patient at risk of aspiration, and the aspiration can be sile
 
 A patient admitted to rehabilitation with an indwelling urinary catheter should have it removed within 24 hours<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-Hemiplegic shoulder pain affects 34% to 84% of patients after a stroke. The main risks are advanced age and the change in muscle tone. Treat it with positioning that keeps the joint from subluxing, and with early range-of-motion exercises against contracture and spasticity. Electrical stimulation may ease the pain for up to 6 months after the treatment.
+Hemiplegic shoulder pain affects 34% to 84% of patients after a stroke. The American guideline counts 22% to 47%<span class="study-source-link"> (AHA/ASA, 2026)</span>. The main risks are advanced age and the change in muscle tone. Treat it with positioning that keeps the joint from subluxing, and with early range-of-motion exercises against contracture and spasticity. Electrical stimulation may ease the pain for up to 6 months after the treatment.
 
 For a subluxed shoulder a sling or another positioning device is reasonable<span class="study-source-link"> (AHA/ASA, 2026)</span>. To prevent subluxation Ham's names a lap tray on the wheelchair and a GivMohr sling, which supports the arm without turning the shoulder inward<span class="study-source-link"> (Ham's 8e, p. 145)</span>.
 
@@ -317,7 +317,7 @@ Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may 
 - **Cortical PCA occlusion** causes contralateral homonymous hemianopsia, with dominant lesions causing alexia without agraphia, memory loss and color anomia, and nondominant lesions causing topographic disorientation and prosopagnosia, the failure to recognize faces.
 - **Thalamogeniculate occlusion** (thalamic syndrome) causes contralateral hemisensory loss, transient hemiparesis, mild involuntary movements, and intense, persistent burning pain, while <br>**bilateral PCA infarction** causes cortical blindness with intact pupillary reflexes and severe amnesia.
 
-- **Lacunar infarcts** are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]. They result from hypertensive lipohyalinosis occluding these small arteries.
+- **Lacunar infarcts** are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]. They result from hypertensive lipohyalinosis occluding these small arteries. Because they lie below the cortex, they spare language, attention to both sides and the visual fields.
 - **The four classic lacunar syndromes** are <br>**pure motor hemiparesis** (posterior limb of the internal capsule or lower pons), <br>**pure sensory stroke** (thalamus), <br>**dysarthria–clumsy hand** (upper pons) and <br>**ataxic hemiparesis** (upper pons).
 
 ### Brainstem: the nerve gives the level
@@ -498,7 +498,14 @@ Complex disability requires an interdisciplinary team with clear roles and pract
 
 ### Disability models
 
-Nagi's disablement model, the first, dates from the 1960s. It runs in a line of four steps: active pathology, impairment, functional limitation and disability.
+Nagi's disablement model, the first, dates from the 1960s. It runs in a line of four steps:
+
+1. **Active pathology:** the normal work of the cells is disrupted.
+2. **Impairment:** a tissue or an organ is abnormal or lost.
+3. **Functional limitation:** the person himself is restricted.
+4. **Disability:** he is limited in his social setting, in his roles and tasks.
+
+The World Health Organization followed in 1980 with the International Classification of Impairments, Disabilities, and Handicaps (ICIDH), which the World Health Assembly never endorsed.
 
 In 2001 the World Health Organization replaced the line with the International Classification of Functioning, Disability and Health (ICF), a dynamic, biopsychosocial model.
 

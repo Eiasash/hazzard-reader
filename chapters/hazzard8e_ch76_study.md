@@ -154,7 +154,7 @@ Angiography and the stress test are for patients who could undergo revasculariza
 
 Weigh each test against the patient's other diseases, disability and goals. In a frail patient with severe diabetic nephropathy, angiography can lead to dialysis.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds); <a href="?chapter=76#p1181">Hazzard p. 1181</a>; Harrison 22e, p. 1982</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 1982, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds); <a href="?chapter=76#p1181">Hazzard p. 1181</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-551b3101ea16a79edb40dc20,mcq-1464838102c98ff3a34184c7,mcq-b2813530d13478a3f7078dae">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## What set it off
@@ -592,7 +592,7 @@ Check the pulse during activity, not only at rest.
 | **Beta blocker** | There was no benefit at an ejection fraction of 50% or more. | Give or continue it for another reason: angina, prior myocardial infarction or atrial fibrillation. Weigh a slow pulse and conduction disease. |
 | **ARB** | Candesartan left mortality unchanged. Hazzard's text counts fewer heart failure admissions, but its table shows no significant fall. | It is reasonable for preventing heart failure admissions. |
 | **MRA (spironolactone)** | Admissions for heart failure fell by 17%.<br>Total mortality and admissions for any cause did not change.<br>A later analysis of the patients from the Americas alone found fewer cardiovascular deaths. | It may help. |
-| **ACE inhibitor** | Perindopril lowered heart failure admissions and improved functional class and exercise tolerance in the first year.<br>Mortality did not fall significantly. | It may be reasonable, especially with high blood pressure or diabetes. |
+| **ACE inhibitor** | Perindopril lowered heart failure admissions and improved functional class and exercise tolerance in the first year.<br>Mortality did not fall significantly. | It may be reasonable, especially with hypertension or diabetes. |
 | **Sacubitril/valsartan** | Heart failure admissions and cardiovascular deaths together did not fall significantly. | It may help women and patients with an ejection fraction of 40% to 50%. |
 | **Long-acting nitrate** | Isosorbide mononitrate did not improve quality of life or exercise capacity, and might reduce activity. | Not routinely. With a diuretic, it may relieve congestion, particularly orthopnea. |
 
@@ -668,7 +668,7 @@ For refractory HFrEF, a left ventricular assist device (LVAD) improves symptoms,
 
 A palliative care consultation on the goals of care is part of the evaluation for an LVAD. Advanced comorbidity or frailty may make a patient unsuitable. Older recipients face higher gastrointestinal bleeding risk. Infection, stroke and pump thrombosis can also occur.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, p. 1999; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=76#p1171">Hazzard p. 1171</a>; <a href="?chapter=75#p1158">Ch. 75 p. 1158</a>; Harrison 22e, p. 2054</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, pp. 1999, 2054; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=76#p1171">Hazzard p. 1171</a>; <a href="?chapter=75#p1158">Ch. 75 p. 1158</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-78efef2ee60d19f031350bbc,mcq-61c1dacfc6182349c975f40d,mcq-eb45fa8e6fd33a1b05b2b1d4">Asked 3x · 2025, 2024, 2020</a></p>
 
 ## Prognosis and talking about it

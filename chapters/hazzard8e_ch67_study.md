@@ -200,7 +200,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 ## The last weeks and days
 
-**Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** A diuretic into the vein can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
+**Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** An intravenous diuretic can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
 
 ### He is short of breath
 
@@ -227,9 +227,9 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 
 **Start a laxative on the same day.** Constipation comes in 41% to 94% of these patients.
 
-**Weak kidneys?** Avoid morphine: its products build up and poison him. Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
+**Renal impairment?** Avoid morphine: its metabolites accumulate and are toxic. Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
 
-**He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous infusion under the skin.
+**He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous subcutaneous infusion.
 
 ### His breath rattles
 

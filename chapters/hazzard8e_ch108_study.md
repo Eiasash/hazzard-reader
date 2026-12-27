@@ -104,7 +104,7 @@ It starts suddenly, and even trained nurses missed outbreaks. In Israel, start o
 
 ## He gets worse after influenza
 
-**Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The germ is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
+**Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The cause is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
 
 **What is it now**
 
@@ -113,7 +113,7 @@ It starts suddenly, and even trained nurses missed outbreaks. In Israel, start o
 | **He was better, then fever and chest signs return** | Bacteria on top of the virus | Antibiotics **beside** oseltamivir. Cover *S. aureus* until the cultures are back. |
 | **Shock, and cavities in both lungs** | *S. aureus* resistant to methicillin (MRSA) | Add linezolid or vancomycin. |
 | **He never got better:** more and more breathless, still with fever | The virus itself is in the lungs, or virus and bacteria together | Oseltamivir. **When he is severely ill, antibiotics as well.** |
-| **Suddenly breathless, with pressure in the chest or upper belly, and sweating** | **Myocardial infarction**. Influenza can end in a stroke too. | Look for the infarction before you settle for "pneumonia" or "heart failure". |
+| **Suddenly breathless, with pressure in the chest or upper abdomen, and sweating** | **Myocardial infarction**. Influenza can end in a stroke too. | Look for the infarction before you settle for "pneumonia" or "heart failure". |
 
 Old people catch influenza no more often than the young. But they are admitted far more often: 136 to 508 per 100,000, against 10 to 25 at age 5 to 49.
 

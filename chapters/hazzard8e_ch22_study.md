@@ -123,7 +123,7 @@ The American Geriatrics Society names in it:
 - drugs to avoid in certain illnesses
 - drugs to use with caution
 - pairs that clash
-- doses for weak kidneys
+- doses in renal impairment
 
 **STOPP/START**, from Ireland, has two parts: STOPP finds drugs to stop, START drugs that are missing.
 
@@ -189,7 +189,7 @@ Do not restrain him: it can injure or kill, and may worsen agitation. Treat disc
 <p class="section-sources">Sources: <a href="?chapter=22#p304">Hazzard p. 304</a>, <a href="?chapter=22#p308">308</a>, <a href="?chapter=22#p312">312</a>; <a href="?chapter=11#p169">Ch. 11 p. 169</a>; Ham's 8e, p. 214; AGS Beers Criteria, 2023 (Tables 2–5, 7); AGS Beers Alternatives, 2025; AGS Choosing Wisely, revised 2015; O'Mahony et al., Eur Geriatr Med, 2023 (STOPP/START v3); Ratner et al., alcohol withdrawal in liver disease, 2024; <a href="?chapter=22#p303">Hazzard pp. 303</a>, <a href="?chapter=22#p307">307</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-96e73d093ad671f5ad7ae40e">Asked 2x · 2026, 2020</a></p>
 
-## Blood thinners, clonidine, acid blockers: the Beers list
+## Anticoagulants, clonidine, proton pump inhibitors: the Beers list
 
 ### Anticoagulants
 
@@ -348,7 +348,7 @@ Illness, other drugs, supplements, diet and lifestyle may change clearance more 
 <p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard pp. 302–303</a>; <a href="?chapter=68#p1060">Ch. 68 p. 1060</a>; Ham's 8e, p. 15.e5; Klonopin (clonazepam) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026; Harrison 22e, p. 483</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6dd18e86c2b0884c947a0130,mcq-89fe56c9f8817bf5df610ee7">Asked 2x · 2021, 2020</a></p>
 
-## Weak kidneys, and drugs that clash
+## Renal impairment, and drugs that interact
 
 **Avoid by creatinine clearance**
 
@@ -567,7 +567,7 @@ In this chapter the **zolpidem** dose for women is half the dose for men. In old
 | Weight loss and drugs | Stop drugs that suppress appetite first.<br>Avoid megestrol. | <span class="study-source-link">AGS Choosing Wisely 2015</span> · <span class="exam-chip">2020</span> |
 | Blood pressure targets | In one large trial (SPRINT), below 120 mmHg lowered death at 75 or older.<br>Go cautiously below 140 over age 80, if frail or with orthostasis. | <span class="study-source-link"><a href="?chapter=22#p307">p. 307</a></span> |
 | HbA1c targets | Healthy: 7% to 7.5%.<br>Moderate comorbidity, under 10 years to live: 7.5% to 8%.<br>Many illnesses, shorter life: 8% to 9%. The Diabetes chapter and the exam: below 8.5%.<br>Now (ADA, 2027), if very ill: no number. Avoid hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=22#p315">p. 315</a>, <a href="?chapter=99#p1571">Ch. 99, p. 1571</a>, ADA 2027</span> |
-| Drugs to avoid with weak kidneys | Creatinine clearance below 30: NSAIDs, nitrofurantoin, dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023</span> |
+| Drugs to avoid in renal impairment | Creatinine clearance below 30: NSAIDs, nitrofurantoin, dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023</span> |
 | Drugs that act on the brain | Avoid 3 or more together: falls and fractures become more likely. | <span class="study-source-link">AGS Beers 2023</span> |
 | Trial of a cholinesterase inhibitor | Stop it if the desired effect is not seen within about 12 weeks. Benefit beyond a year is unproven. | <span class="study-source-link">AGS Choosing Wisely 2015</span> |
 | Cancer screening cutoff | Avoid breast, colorectal and prostate screening when life expectancy is under 10 years. | <span class="study-source-link">AGS Choosing Wisely 2014</span> |

@@ -99,7 +99,7 @@ Lumbar stenosis is felt mainly **in the legs**, not in the neck or upper back. T
 The other form is pain along one root, mostly **L5**, from a narrow lateral recess or foramen.
 
 - **Flexion relieves:** Sitting, bending forward, squatting, and leaning on a walker or cart (shopping cart sign). Walking uphill or upstairs is easier, because he bends forward.
-- **Extension worsens:** Prolonged standing, walking, going downhill or downstairs, and lying on the belly.
+- **Extension worsens:** Prolonged standing, walking, going downhill or downstairs, and lying prone.
 
 The reason: extension bulges discs, infolds yellow ligaments (ligamentum flavum), and thickens relaxed roots. Flexion does the opposite and makes the canal larger.
 
@@ -203,7 +203,7 @@ Nonrandomized vertebroplasty data showed brief relief, in the first days, with n
 
 Do not use cement with:
 
-- a blood thinner or clotting disorder
+- an anticoagulant or a coagulation disorder
 - a burst fracture with bone pushed back
 - vertebral height loss over 66%
 - a fracture after stopping denosumab: cement may bring on others nearby<span class="study-source-link"> (Harrison 22e, p. 3310)</span>

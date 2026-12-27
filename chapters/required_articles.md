@@ -191,7 +191,7 @@ Once testing confirms a decline that the patient, the family or the doctor notic
 
 **Exam:** for Alzheimer disease the stem gave only a positive tau and an APOE4 carrier, and the key still credited mixed vascular and Alzheimer dementia.
 
-**Limits:** these are expert consensus criteria that remain to be tested in the field.
+**Limits:** these are expert consensus criteria that remain to be tested in the field. They come from three Delphi rounds: a statement was accepted when at least 75% of the 49 to 54 experts agreed.
 
 <details class="reading-extra reading-guide"><summary>Level, cause and certainty in one table</summary>
 
@@ -248,6 +248,7 @@ Vascular lesions are common incidental findings in cognitively healthy older peo
 - **Urinary frequency** is not a criterion either: it is too nonspecific, like gait disturbance.
 - Multiple strokes may give a stepwise or fluctuating course.
 - The experts reached no consensus on a time limit after stroke (3 months 39%, 6 months 30%); beyond 3 months was kept as the most supported.
+- **New vascular markers** on imaging, in blood or in the retina: the experts agreed not to use them for the diagnosis.
 - **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
 - Apathy, depressive symptoms, personality change and emotional lability are supportive, not essential.
 - **Alzheimer disease** may be the main or an added cause when onset is insidious and no vascular lesion or event matches it. Amyloid PET or an Alzheimer gene mutation can also support it.
@@ -291,8 +292,8 @@ A cognitively normal adult with Down syndrome meets the presymptomatic category:
 
 ### Normal cognition, positive amyloid PET: two labels
 
-- **Alzheimer's Association (AA) 2024:** AD, because one abnormal Core 1 biomarker, such as amyloid PET, is enough.
-- **IWG 2024:** at risk, because AD needs objective cognitive deficits and biomarkers together.
+- **Alzheimer's Association (AA) 2024:** AD, because one abnormal Core 1 biomarker, such as amyloid PET, is enough. By this definition he can be told that he has AD.
+- **IWG 2024:** at risk, because AD needs objective cognitive deficits and biomarkers together. He can be told that he is at risk.
 - In the clinic the advice is the same: the AA also advises against diagnosing AD in people without symptoms at this time.
 
 </details>
@@ -308,6 +309,7 @@ Almost everyone with Down syndrome develops AD dementia. Once memory has decline
 - **Amyloid with fluid p-tau:** only marginally higher risk of progression (hazard ratio 1.08 to 1.31).
 - **Amyloid with positive tau PET, region not specified:** 35% progressed over 7 years.
 - **Genetic profiles:** the person's age and the parent's age at onset help estimate when symptoms will start.
+- **Why the risk differs (probabilistic amyloid cascade):** with a dominant variant almost everyone gets the disease, with `APOE ε4` fewer, and without it the fewest. Where the gene does not decide, other genes, the environment and other brain diseases weigh more.
 - **Uncommon presentations of AD:** corticobasal syndrome, behavioral and dysexecutive variants.
 
 </details>
@@ -357,7 +359,8 @@ Independence is preserved at both stages. The test result separates them: still 
 | **Other diseases:** infarcts on MRI or CT,<br>α-synuclein seed test in CSF | Is there also vascular or Lewy body disease? | AD may be present too |
 
 - **Amyloid PET (florbetapir), read by eye:** sensitivity 96%, specificity 100% for moderate or frequent plaques at autopsy within 1 year.
-- **Blood tests:** accuracy from 60% to over 90%, depending on the assay. Plasma p-tau217 typically does better than the other plasma tests.
+- **Why one Core 1 test is enough:** of the people with symptoms and with moderate or frequent plaques, 95% also had intermediate or high Alzheimer change at autopsy. Without symptoms it was 74% to 87%.
+- **Blood tests:** accuracy from 60% to over 90%, depending on the assay. Plasma p-tau217 typically does better than the other plasma tests. Plasma Aβ42/40 changes by only 10% to 15% when amyloid is present, against about 50% in CSF.
 - **Staging by fluids alone** (p-tau205, MTBR-tau243) is conceptual, not equivalent to PET.
 - **GFAP** (glial fibrillary acidic protein) in plasma or CSF shows reactive astrocytes, a sign of inflammation. It is not specific for AD either.
 
@@ -420,9 +423,9 @@ Still look for other causes of the symptoms: in old age, mixed disease is the ru
 
 - **Between the two cut-offs:** indeterminate, so test further.
 - **Head trauma or cardiac arrest** may raise p-tau for a time, so a sample soon after can mislead.
-- **Weak kidneys, some drugs and disorders of CSF flow** can alter plasma results.
+- **Renal impairment, some drugs and disorders of CSF flow** can alter plasma results.
 - **A recent brain infarct, head trauma or anoxia** raises total tau sharply, so the total tau/Aβ42 ratio can mislead. An abnormal amyloid PET still diagnoses AD.
-- **After anti-amyloid antibodies** a negative amyloid PET (treatment-related amyloid clearance, TRAC) is not a cure: the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
+- **After anti-amyloid antibodies** a negative amyloid PET is not a cure (treatment-related amyloid clearance, TRAC): the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
 
 </details>
 
@@ -476,16 +479,21 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 
 - **2020:** hearing loss 8.2% (largest single share), less education 7.1%, smoking 5.2%, depression 3.9%, social isolation 3.5%, brain injury 3.4%, air pollution 2.3%, hypertension 1.9%, inactivity 1.6%, diabetes 1.1%, alcohol above 21 UK units (168 g) a week 0.8%, obesity 0.7%.
 - **2024:** hearing loss and high LDL cholesterol lead, 7% each.
+- **Relative risks (2020):** hearing loss and depression 1.9, brain injury 1.8. Less education, hypertension, obesity, smoking and social isolation 1.6. Diabetes 1.5, inactivity 1.4, alcohol 1.2, air pollution 1.1.
+- **A share also counts how common the factor is.** So hearing loss, in 31.7% of people, weighs more than depression, in 13.2%, with the same risk.
 
 **Other evidence**
 
 - No benefit shown: statins, aspirin, or intensive against standard diabetes control at 5 years.
 - Combined exercise with strength training improved cognition, especially in mild cognitive impairment. More social activity gave small gains on some tests. Computerized training improves the tasks trained, without convincing benefit for cognition.
 - Stopping smoking was associated with less dementia over 8 years (observational).
+- Treating major depression can improve psychomotor speed and delayed recall. No trial has shown that it prevents dementia.
 
 </details>
 
 <details class="reading-extra reading-guide"><summary>Treatment by dementia type and behavioral symptom</summary>
+
+**How common each type is, in this review:** Alzheimer disease 60% to 80%, vascular dementia 5% to 10%, Lewy body disease about 5%. Frontotemporal degeneration is 3% when dementia begins from age 65 and 10% when it begins earlier. VasCog-2 counts more vascular dementia, 15% to 20%.
 
 - Care mapping: watch the patient during care, note what brings distress, and change the care. Agitation falls for up to 6 months.
 - Even sertraline can trigger GI distress or akathisia presenting as agitation.
@@ -582,11 +590,11 @@ The article asks for both: a PTA4 of generally **at least 60 dB** in one or both
 | Finding | What to do |
 | --- | --- |
 | **Red flags requiring ENT referral**<br>Ear drainage or abnormal otoscopy<br>Unremitting tinnitus or vertigo<br>Fluctuating or asymmetric hearing | Ear, nose and throat (ENT) specialist, before hearing aids |
-| **Sudden loss without a conductive cause**<br>Often painless, one ear, near-complete. | ENT specialist urgently, ideally **within 3 days after onset**<br>Early glucocorticoids may improve the chance of recovery.<br>NICE NG98 is stricter: refer at once, seen within 24 hours, if it began in the past 30 days |
+| **Sudden loss without a conductive cause**<br>Often painless, one ear, near-complete.<br>About 1 person in 10,000 a year, mostly from age 40. | ENT specialist urgently, ideally **within 3 days after onset**<br>Early glucocorticoids may improve the chance of recovery.<br>NICE NG98 is stricter: refer at once, seen within 24 hours, if it began in the past 30 days |
 | **Sensorineural loss, one ear worse by at least 15 dB**<br>At any 2 adjacent test frequencies<br>No localizing signs | Consider **MRI of the internal auditory canals**<span class="study-source-link"> (NICE NG98)</span><br>An equal PTA4 can hide this: it stops at 4000 Hz, the audiogram at 8000 Hz |
 | **Wax blocking the whole canal, or otitis media** | Treat it in primary care |
 | **Normal whispered-voice or finger-rub test**<br>Older patient with symptoms, no other findings | Presume age-related loss anyway<br>Refer to an audiologist to confirm |
-| **Speech lost in background noise** | Talk face to face, at arm's length<br>Reduce the noise<br>More advanced aids lift the voice above it |
+| **Speech lost in background noise** | Talk face to face, at arm's length<br>Reduce the noise<br>More advanced aids lift the voice above it, with directional microphones and digital processing |
 | **Speech lost in a quiet room with a high ceiling and hard surfaces** | This is reverberation<br>Choose a room with carpets, upholstered furniture and a lower ceiling |
 
 </details>
@@ -621,7 +629,7 @@ In mild cognitive impairment, hearing aids did not significantly reduce dementia
 Device ranges overlap:
 
 - **Any level:** communication strategies, internet phone calls, captions.
-- **Over-the-counter aids, about 10 to 60 dB:** for adults who notice mild to moderate loss.
+- **Over-the-counter aids, about 10 to 60 dB:** for adults who notice mild to moderate loss. Below 60 dB lie 90% to 95% of all people with hearing loss.
 - **Prescription aids, about 20 to 90 dB:** higher output, fitted through a hearing professional.
 - **Cochlear implant, when aids are not enough:** it stimulates the cochlear nerve directly. Outpatient surgery takes about 2 hours. Getting used to it takes 6 to 12 months, and results vary.
 
@@ -629,11 +637,13 @@ Device ranges overlap:
 
 <details class="reading-extra reading-guide"><summary>Presentation, tests, screening and the dementia link</summary>
 
+**How common:** more than two thirds of people from age 60 have a clinically significant hearing loss. It nearly doubles with every decade of life.
+
 **Presentation:** gradual, in both ears, worst at high frequencies, trouble following speech in noise first. A patient with mild loss often blames others for not speaking clearly.
 
 **Strongest risk factors:** older age, lighter skin color, male sex and noise exposure.
 
-**Tests:** bone conduction and speech tests help to show a conductive or central (brain) cause. A smartphone app can measure and track the PTA4 ("hearing number"), but an audiologist confirms the loss.
+**Tests:** audiometry finds the softest sound he hears, from 125 to 8000 Hz. Bone conduction and speech tests help to show a conductive or central (brain) cause. A smartphone app can measure and track the PTA4 ("hearing number"), but an audiologist confirms the loss.
 
 **Screening at 50 or older without symptoms:** the US Preventive Services Task Force (2021) found too little evidence to weigh benefit against harm. Clinical update: AAO-HNSF (2024) recommends screening adults aged ≥50 at healthcare encounters and obtaining or referring for audiometry when screening suggests hearing loss.
 
@@ -720,7 +730,7 @@ Slow down the impulsive eater, often after right hemisphere stroke.
 
 <h2 data-article-card="cited-lancet-dementia-2024">Lancet Commission · Dementia risk</h2>
 
-In midlife, treat high blood pressure and LDL cholesterol. At any age, correct hearing loss and help smokers stop.
+In midlife, treat hypertension and LDL cholesterol. At any age, correct hearing loss and help smokers stop.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2a6291bad9a3b4e07c81b32e"><span>June 2023 Q56</span> Which factor had the largest share?</a></p>
 

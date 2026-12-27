@@ -213,7 +213,7 @@ Cholangiocarcinoma arises de novo or in PSC, presenting on surveillance or with 
 
 Gallbladder cancer occurs mainly in older adults, presents late, and carries a poor prognosis, especially with distant spread. Roughly **80%** of patients have a history of cholelithiasis, and chronic gallstone inflammation is thought to induce metaplasia. Prophylactic cholecystectomy is controversial but may benefit patients with porcelain gallbladder, polyps 1 cm or larger, or a congenital pancreatobiliary duct junction defect.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a>; Harrison 22e, p. 664; Harrison 22e, p. 665</p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a>; Harrison 22e, pp. 664, 665</p>
 
 ## Biliary disease
 

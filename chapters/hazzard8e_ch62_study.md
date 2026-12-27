@@ -184,7 +184,7 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 | --- | --- |
 | Hemorrhage or an extensive infarct on CT | Always |
 | Symptoms of a subarachnoid hemorrhage, or any earlier intracranial hemorrhage | Always |
-| Bleeding from the gut | Within the last **21 days**. A cancer of the gut also bars it. |
+| Gastrointestinal bleeding | Within the last **21 days**. A gastrointestinal cancer also bars it. |
 | An earlier stroke, a head injury, or surgery on the brain or spine | Within the last **3 months** |
 | Low platelets | Below **100,000/mm³** |
 | Warfarin or a clotting disorder | INR above **1.7**<br>aPTT above 40 seconds<br>PT above 15 seconds |
@@ -193,7 +193,7 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 | Infective endocarditis, aortic arch dissection, or a tumor within the brain tissue | Always |
 | Blood pressure above **185/110 mm Hg** | Only if it stays there despite intravenous labetalol or nicardipine |
 
-**Now** bleeding from the gut in the last 21 days is a relative contraindication: weigh it for each patient, together with a gastroenterologist<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+**Now** gastrointestinal bleeding in the last 21 days is a relative contraindication: weigh it for each patient, together with a gastroenterologist<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 **Age above 80 does not bar it**, nor does an earlier stroke with diabetes. Between 3 and 4.5 hours, weigh risk and benefit.
 
@@ -360,7 +360,7 @@ A wedge-shaped infarct that reaches the cortex looks embolic. Search for a sourc
 
 **Memory hook:** "**Clots and AF**, anticoagulate; **Bugs and myxoma**, beware".
 
-The other possible sources in the book's table are mitral annular calcification, dilated cardiomyopathy, spontaneous echo contrast in the left atrium, atrial septal aneurysm and valvular strands.
+Other possible sources are mitral annular calcification, dilated cardiomyopathy, spontaneous echo contrast in the left atrium, atrial septal aneurysm and valvular strands.
 
 A **patent foramen ovale** may be an innocent bystander. About 15% to 35% of people have one. It matters more in a younger patient with few or no risk factors for stroke.
 
@@ -430,7 +430,7 @@ In nonvalvular atrial fibrillation, for an older patient with adequate kidney fu
 
 With a mechanical heart valve, or with moderate to severe rheumatic mitral stenosis, he needs **warfarin, not a DOAC**<span class="study-source-link"> (Ham's 8e, p. 184)</span>. The INR for each valve is under [Valvular Heart Disease](?chapter=75s&focus=full).
 
-In nonvalvular atrial fibrillation, DOACs cause **less bleeding in the brain** than warfarin, but more major bleeding elsewhere, mainly from the gut.
+In nonvalvular atrial fibrillation, DOACs cause **less intracranial bleeding** than warfarin, but more major bleeding elsewhere, mainly gastrointestinal.
 
 If he may fall, weigh the benefit against the risk of bleeding in the head. In most cases **continue the anticoagulant**<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
 
@@ -480,6 +480,8 @@ A goal **below 130/80 mm Hg** is reasonable in the long term. If he was treated 
 
 **Exam:** after a stroke or TIA in a patient with atherosclerosis, bring LDL below **70 mg/dL**.
 
+**Now:** below 55 mg/dL at very high risk, which is an ischemic stroke together with two features such as age 65 or more, hypertension or diabetes. When the statin is not enough, add ezetimibe or a PCSK9 antibody<span class="study-source-link"> (ACC/AHA, 2026)</span>.
+
 After a large-artery or lacunar stroke with LDL above 100 mg/dL, atorvastatin **80 mg** daily prevented further strokes.
 
 In a frail patient with a life expectancy of less than 5 years the benefit is uncertain, so decide together with him<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
@@ -496,14 +498,14 @@ In a frail patient with a life expectancy of less than 5 years the benefit is un
 
 ### Cerebral venous sinus thrombosis
 
-The usual treatment is **early heparin**, unfractionated or low-molecular-weight, often even when there is already bleeding in the brain.
+The usual treatment is **early heparin**, unfractionated or low-molecular-weight, often even when there is already intracranial bleeding.
 
 When he is neurologically stable, change to an oral anticoagulant such as warfarin for **3 to 6 months**, or until imaging shows that the thrombosis has resolved, depending on risk and benefit.
 
 <p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p970">pp. 970–975</a>; <a href="?chapter=78#p1213">Ch. 78 pp. 1213–1214</a>; Harrison 22e, p. 3449; Ham's 8e, pp. 621–622; AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); CREST-2 (Brott et al., <em>N Engl J Med</em> 2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0248cf414c0e282383f0c986,mcq-8c2e249d7c54762ff2a08ac6">Asked 2x · 2023, 2021</a></p>
 
-## Bleeding into the brain
+## Intracerebral hemorrhage
 
 About 15% of all strokes are hemorrhages.
 

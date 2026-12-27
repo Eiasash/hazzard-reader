@@ -169,9 +169,9 @@ Start with an SSRI, but not **paroxetine**.
 | Confusion or large prostate | Avoid **paroxetine**<br>**Exam:** citalopram instead | Anticholinergic: delirium, urinary retention |
 | Long QT | Avoid **citalopram** and escitalopram | QT lengthens with the dose: torsades de pointes. Its QRS complexes grow and shrink. |
 | Tramadol | Avoid SSRIs, **venlafaxine** and **mirtazapine** | Serotonin syndrome |
-| NSAID or anticoagulant | SSRIs with care | Can cause bleeding from the gut |
+| NSAID or anticoagulant | SSRIs with care | Can cause gastrointestinal bleeding |
 | Seizures or psychosis | Avoid **bupropion** | Seizures, but no orthostatic hypotension |
-| High blood pressure | **Venlafaxine** with care | Rises with the dose |
+| Hypertension | **Venlafaxine** with care | Rises with the dose |
 | Low sodium or falls | SSRIs and SNRIs with care | Can worsen both: check **everyone's** sodium at start and dose changes |
 | Kidney failure | **Mirtazapine** allowed, maybe a lower dose | Slower clearance |
 | Sexual side effects | **Mirtazapine**, **bupropion** or **vortioxetine** | Fewer with all three |

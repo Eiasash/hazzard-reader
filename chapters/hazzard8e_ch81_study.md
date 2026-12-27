@@ -116,7 +116,7 @@ In an autopsy study of 43 older patients hospitalized for a flare, the causes of
 
 **Exam:** for a winter admission, the influenza test, sputum culture and procalcitonin were all accepted. Withholding antibiotics because of a positive rhinovirus PCR was wrong. Of the accepted tests, Hazzard supports only the influenza test in a routine flare.
 
-### Which germs
+### Which organisms
 
 Respiratory infections cause about 70% of flares. Viruses are found in up to two-thirds, rhinovirus most often.
 
@@ -462,7 +462,7 @@ Think of it in emphysema with one of these:
 
 Intravenous replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. It may slow the emphysema, but its clinical benefit is disputed<span class="study-source-link"> (Harrison 22e, p. 2257, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1246">Hazzard pp. 1246–1255</a>; Harrison 22e, pp. 2256–2257; GOLD, 2027; Osteoporosis Clinician's Guide, 2022; Harrison 22e, p. 268</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1246">Hazzard pp. 1246–1255</a>; Harrison 22e, pp. 268, 2256–2257; GOLD, 2027; Osteoporosis Clinician's Guide, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2">Asked 3x · 2024, 2023</a></p>
 
 ## More breathless, but the lung is not worse
