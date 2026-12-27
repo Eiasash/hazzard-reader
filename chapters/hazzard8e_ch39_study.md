@@ -48,6 +48,8 @@ In chronic hyponatremia stay below 6–8 mmol/L in the first 24 hours, then belo
 
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
+**If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with 5% dextrose by vein, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
+
 ### Is it real
 
 First verify true hypotonicity: a measured serum osmolality **below 275 mOsm/kg**<span class="study-source-link"> (European guideline)</span>. Hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison adds 1.6 to 2.4 mmol/L<span class="study-source-link"> (p. 350)</span>.
@@ -60,8 +62,8 @@ Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with norm
 
 | Cause | What you find | What to do |
 |---|---|---|
-| Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself. |
-| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Low pressure, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline** |
+| Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself.<br>After beer or poor food it can rise **too fast** with saline or a normal diet: check the sodium often. |
+| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Low pressure, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
 | SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Severe symptoms:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
 | Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
 
@@ -133,7 +135,9 @@ Two tests suggest depletion, but can mislead:
 
 Suspect it when fatigue and low pressure keep returning and respond to saline, with a relatively high urine sodium. The potassium may be high, but is often normal.
 
-If suspicion is high, consider fasting morning cortisol, renin and aldosterone.
+**In shock or collapse do not wait for the tests.** Give hydrocortisone 100 mg by vein or muscle at once, together with saline<span class="study-source-link"> (Endocrine Society, 2016; <a href="?chapter=97s&amp;focus=full">chapter 97</a>)</span>.
+
+If he is stable and suspicion is high, consider fasting morning cortisol, renin and aldosterone.
 
 Isolated mineralocorticoid deficiency responds to fludrocortisone 0.1 mg daily. Primary adrenal insufficiency lacks cortisol too and requires both glucocorticoid and mineralocorticoid replacement<span class="study-source-link"> (<a href="?chapter=97#p1531">chapter 97</a>)</span>.
 
@@ -170,7 +174,7 @@ Basal temperature does not change.
 
 | Core temperature | What you find | What you do |
 |---|---|---|
-| 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and a warm room generally suffice; active external heat risks vasodilation and shock.<br>**Unstable or very old:** today, active warming (see Now, below). |
+| 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and a warm room generally suffice; active external heat risks vasodilation and shock.<br>**Unstable, very old, confused, or cold from an illness:** today, active warming (see Now, below). |
 | 28 to <32°C (advanced) | Cold, cyanotic skin, falling mental status and reflexes, hypopnea, bradycardia, cold diuresis, J (Osborn) waves, atrial or ventricular arrhythmias | Active core rewarming |
 | <28°C (near death) | Absent reflexes, fixed pupils, apnea | Active core rewarming<br>Resuscitation may be required |
 
@@ -195,14 +199,14 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 - **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
 
-> Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, or with a disturbed brain or hormones. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
+> Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=39#p582">Hazzard pp. 582–584</a>, <a href="?chapter=98#p1552">Ch. 98 p. 1552</a>; Harrison 22e, pp. 3769–3771; Paal et al., accidental hypothermia, 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-28f16301f638acf0121222dd">Asked 1x · 2025</a></p>
 
 ## Too hot: is it heatstroke
 
-**Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C.
+**Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C. Moist skin does not exclude it: after heat, a temperature this high with a disturbed brain is enough to start cooling<span class="study-source-link"> (Harrison 22e, pp. 3774–3775)</span>.
 
 **Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with a fast pulse and a pressure that falls on standing. The core temperature is generally below 40.5°C and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
 
@@ -212,7 +216,7 @@ Anticholinergics can block sweating, for example those for urge incontinence. Di
 
 - Undress him, cool the skin with cold water or ice packs, and move him somewhere cooler.
 - Monitor core temperature continuously. Stop cooling at about **38 to 39°C**: it goes on falling<span class="study-source-link"> (Harrison 22e, p. 3775)</span>.
-- Consider cool fluid **by vein**: drinking may lead to aspiration.
+- Consider cool fluid **by vein**: drinking may lead to aspiration. Old patients often need only little, and cold fluid by vein cools poorly<span class="study-source-link"> (Harrison 22e, p. 3775)</span>.
 
 > Current practice (not the book): Exam: any fast method, such as an ice-water bath, cold gastrointestinal lavage, or cool water with warm air. Now: cool-water spray and fans, with ice packs to neck, axillae and groin. Immersion is best proven safe in the young, not in classic heatstroke. <span class="study-source-link">— Harrison 22e, p. 3775, 2025</span>
 
@@ -265,13 +269,13 @@ In heart failure with kidney disease the advice pulls in two directions: diuresi
 | Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Stable circulation: oral water if under 3 L with a safe swallow, otherwise 5% dextrose in water by vein. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
 | Low sodium with very dilute urine | Urine osmolality of 100 mOsm/kg or less: antidiuretic hormone (ADH) is suppressed.<br>Think of water excess or low solute intake. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, European hyponatraemia guideline, 2014</span> · <span class="exam-chip">2021</span> |
 | How fast to correct sodium | Low sodium: raise it by no more than 8 mmol/L in the first 24 hours.<br>High sodium: lower it by no more than about 8 to 10 mmol/L in 24 hours. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p588">p. 588</a></span> |
-| Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Now: forced-air blankets above 32°C too if very old or unstable.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> |
+| Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Now: forced-air blankets above 32°C too if unstable, very old, confused, or cold from an illness.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> |
 | Severe hypothermia | Mortality is above 50%, worse with age and comorbidity.<br>Below 30°C insulin does not work. | <span class="study-source-link"><a href="?chapter=39#p583">p. 583</a>, <a href="?chapter=39#p584">p. 584</a></span> |
 | Heatstroke | Core temperature above 40°C with failure of the central nervous system. | <span class="study-source-link"><a href="?chapter=39#p584">p. 584</a></span> |
 | Orthostatic hypotension | A fall of at least 20 mmHg systolic or 10 diastolic within 3 minutes of standing. | <span class="study-source-link"><a href="?chapter=77#p1193">Ch. 77, p. 1193</a></span> |
 | Low sodium: the cutoffs | Below 135 mmol/L is hyponatremia.<br>Below 115 it is virtually always symptomatic. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p587">p. 587</a></span> |
 | Sodium when glucose is high | Add 1.5 mmol/L to the sodium for every 100 mg/dL of glucose above 100. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a></span> |
-| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia unless the urine is dilute. Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p589">p. 589</a></span> |
+| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia, unless the urine is dilute or there is edema (heart failure, cirrhosis). Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p589">p. 589</a></span> |
 | Urine when sodium is high | Above 600 mOsm/kg, and little of it: water lost outside the kidney, or poor access to water.<br>Over 50 to 100 mL an hour, or 300 mOsm/kg or less: the kidney is losing water. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> |
 | BUN to creatinine ratio | Above 20:1 suggests volume depletion, but it misleads with low muscle mass. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
 | Aldosterone deficiency alone | Fludrocortisone 0.1 mg daily. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
