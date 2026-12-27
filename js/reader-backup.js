@@ -477,7 +477,10 @@ async function restoreFile(event){
         const merged=mergeNotebookValue(key,current,incoming,paper,log?JSON.parse(log).items:undefined);
         if(key===HazzardMCQ.PAPER_KEY)paper=merged.paper;
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
-        mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
+        // A merge can reorder object properties without changing a single
+        // place. Keep the original bytes in that case, including on reimport.
+        const prior=current===null?raw:previous;
+        mergedStorage[key]=next===prior||equalNotebookStorage({[key]:next},{[key]:prior})?prior:next;
       }
       const unreadable=new Set([...invalid,...HazzardStorage.blockedKeys()]);
       const pendingRemovals=HazzardStorage.blockedKeys().includes(removals.key)?removals.read():null;
