@@ -31,6 +31,8 @@ Between the trochanters the blood supply is plentiful, so both are less common a
 
 In trials, after fixation of a displaced neck from age 65, 10.0% to 48.8% needed another operation. Replacement, total or partial, brought fewer repeat operations but more infections.
 
+A break of the neck is graded by its **Garden type**. In types I and II the bone is not displaced, or its ends are pressed into each other (impacted). In types III and IV it is displaced.
+
 **The break, the operation, the film afterwards**
 
 | Where it broke | What is done | The film afterwards |
@@ -46,6 +48,8 @@ In trials, after fixation of a displaced neck from age 65, 10.0% to 48.8% needed
 After the operation, a displaced neck (inside the capsule) usually shows a metal head and stem.
 
 A break between the trochanters usually shows a large screw into his own head, with a side plate or a nail of any length. Other breaks can show this too.
+
+A partial replacement (hemiarthroplasty) puts a metal head and stem into the femur. A total replacement adds a cup in the hip socket.
 
 **Total or partial replacement**
 
@@ -104,6 +108,8 @@ Across 18 studies, orthogeriatric collaboration was associated with lower **in-h
 
 Interdisciplinary care on a geriatric ward improved mobility, daily activities and quality of life more than usual orthopedic ward care<span class="study-source-link"> (NEJM, 2017)</span>.
 
+There are three models: a geriatric consultation or liaison service, a geriatric ward with an orthopedic consultant, or one integrated orthogeriatric unit.
+
 **What to put right first, and what to leave alone**
 
 | The patient has | What you do |
@@ -125,7 +131,7 @@ Before a spinal or epidural, <a href="?chapter=28s&amp;focus=full">apixaban</a> 
 
 ### Delirium
 
-Delirium develops in up to **60%** of patients after hip fracture repair. It goes with more deaths in the next year and a poorer recovery. Most at risk are patients with dementia or heart failure, and those from a nursing home (<a href="?chapter=58s&amp;focus=full">other risk factors</a>).
+Delirium develops in up to **60%** of patients after hip fracture repair. It goes with more deaths in the next year and a poorer recovery. Most at risk are patients with dementia or heart failure, and those from a nursing home (<a href="?chapter=58s&amp;focus=full">other risk factors</a>). Infection, restraints, lack of sleep, pain that is not treated enough, and psychoactive drugs raise the risk too.
 
 Proactive geriatric consultation cuts overall delirium by one-third and halved severe delirium in one randomized trial. It sees to:
 
@@ -191,6 +197,8 @@ About 18% of women and **36% of men** die within the first year. Together, it is
 A review article counts more, among those who lived in the community before the fracture: at 1 year 80% use a walking aid, 11% are bedridden and 16% are in long-term care<span class="study-source-link"> (Bhandari and Swiontkowski, 2017)</span>.
 
 Of those who managed alone before, 40% need help or equipment a year later to walk across a small room, 66% to use the toilet and 90% to climb five stairs.
+
+After an injury from a fall, such as a hip fracture, admission to a skilled nursing facility is 10 times more likely.
 
 Tell the patient and the family that the legs will probably improve much in the first few months, but many patients do not get back to what they could do before. Over the age of 85 rehabilitation takes longer, the legs recover less well, and long-term care and lasting pain are more likely.
 
@@ -271,6 +279,11 @@ A transfer can bring medical errors. The receiving doctor may rarely see him and
 
 The Functional Independence Measure (FIM) shows how much help he needs. It has 18 items, 13 motor and 5 cognitive, each scored 1 to 7. When his function differs by place or time of day, the lowest score is recorded.
 
+- **Motor (13):** eating, grooming, bathing, dressing the upper body, dressing the lower body, toileting, bladder, bowel, transfers to the bed, the toilet and the bath, walking or wheelchair, and stairs.
+- **Cognitive (5):** comprehension, expression, social interaction, problem solving and memory.
+
+The total runs from 18, total help in everything, to 126, no help at all.
+
 **Exam:** a man with dementia scored 6 for walking and 2 for problem solving. The answer: he **needs supervision**, because of the gap between his motor and cognitive ability. At 2 he needs direction more than half the time, even for simple daily activities.
 
 Two traps:
@@ -290,7 +303,7 @@ Two traps:
 | **2** | 25% to 49% | Maximal assistance |
 | **1** | Under 25% | Total assistance, also whenever two helpers are needed |
 
-Consider writing the distance he walks beside the score, because the FIM does not show everything he can do. Its other rules and the Barthel Index are in <a href="?chapter=55s&amp;focus=full">Rehabilitation</a>.
+Consider writing the distance he walks beside the score, because the FIM does not show everything he can do. Its other rules and the Barthel Index are in <a href="?chapter=55s&amp;focus=full">Rehabilitation</a>. The Barthel has 10 items, all physical. It runs from 0 to 100, and at 100 he is fully independent.
 
 <p class="section-sources">Sources: Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>); FIM training manual (IRF-PAI) 2012, pp. III-3, III-5–6, III-9, III-53; <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d77dd3b1ab1dbb492058f5df">Asked 1x · 2021</a></p>
@@ -300,6 +313,8 @@ Consider writing the distance he walks beside the score, because the FIM does no
 ### The bone drug
 
 After a hip fracture consider an osteoporosis drug in women and men alike.
+
+A **fracture liaison service** makes sure of it: one coordinator sees that every patient with a fracture gets the bone work-up, the treatment and the support he needs.
 
 Vitamin D deficiency is very common. Check the level in hospital if it was not measured recently, and **replete vitamin D** before starting a bisphosphonate.
 

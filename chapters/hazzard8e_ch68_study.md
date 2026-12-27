@@ -19,11 +19,15 @@ His **own answer** is the best measure. Ask simply: "Does this hurt?" Ask about 
 | **Prefers faces to numbers** | Faces Pain Scale-Revised, 6 faces in a row | He needs good sight, and he chooses the face himself. |
 | **Severe dementia, no reliable answer** | **PAINAD** | You score breathing, vocalization, facial expression, body language and consolability. |
 
+**What the numbers mean.** The Numeric Rating Scale usually runs from 0 (no pain) to 10 (extreme pain). The Iowa Pain Thermometer is an upright thermometer with colors, words and numbers. The five items of the PAINAD add up to 0 to 10, and a higher score means more pain.
+
 **Do not use the Visual Analog Scale**, a line of 100 mm: it is hard to understand, and it often fails.
 
 Score PAINAD before and after a trial of a pain drug.
 
 **To follow treatment**, the PEG scale asks three things: pain, enjoyment of life and general activity. The Brief Pain Inventory, with 15 questions, also helps to judge the risk of falls.
+
+The Geriatric Pain Measure-Short Form has 12 simple questions on pain, walking, tasks, company and sleep. The McGill questionnaire (78 words) and the WOMAC for osteoarthritis are long and hard to score.
 
 Ask about **falls, sleep, losses and mood**. Addiction in him or in his family raises the risk with an opioid. Examine him for weakness, muscle wasting and numbness: they point to a nerve disease.
 
@@ -40,9 +44,13 @@ Ask about **falls, sleep, losses and mood**. Addiction in him or in his family r
 | **Examples** | Arthritis, cellulitis, **angina**, bone metastases | Diabetic neuropathy, postherpetic neuralgia, **phantom limb pain** |
 | **Treatment** | Analgesics usually help. | An **adjuvant drug** can come first. Start early, with the least harmful one. |
 
-**Allodynia** is pain from what should not hurt, such as clothing or a cool breeze: touch nerves have been rewired to the pain pathways. **Hyperalgesia** is too much pain from a pinprick or heat, because the threshold of the pain receptors is lower.
+**Allodynia** is pain from what should not hurt, such as clothing or a cool breeze: touch nerves have been rewired to the pain pathways. **Hyperalgesia** is too much pain from a pinprick or heat, because the threshold of the pain receptors is lower. The first is **central** sensitization, the second **peripheral** sensitization.
 
 Pain that lasts or returns for **more than 3 months** is chronic. Fibromyalgia, nonspecific low back pain and complex regional pain syndrome are **primary** pain, a disease of their own. Other neuropathic pain, cancer pain and pain after surgery are secondary.
+
+**High-impact chronic pain** limits life or work on most days, or every day, of the past 6 months.
+
+Pain from a disease of the joints and muscles, of the head or face, or of the inner organs is secondary too.
 
 <span id="ch68-bursa-study" data-reader-metadata="navigation"></span>**Joint or bursa:** disease around the joint, such as bursitis, hurts on active movement, not on passive movement, and is tender in a small spot. Arthritis hurts deep and diffuse, and limits both. A hot, swollen joint with fever that hurts on passive movement may be septic arthritis.
 
@@ -57,7 +65,7 @@ With age weak pain may be felt less, above all from heat, but strong pain is tol
 
 **Paracetamol (acetaminophen):** 500 to 1,000 mg every 6 hours, at most **4,000 mg a day** from tablets, infusions, combination tablets and over-the-counter drugs together. With liver disease or alcohol use the limit is 2,000 to 3,000 mg.
 
-**Exam:** 1 g by infusion four times a day is already the maximum, so add no more.
+**Exam:** 1 g by infusion four times a day is already the maximum, so add no more. Its main danger is liver damage from an overdose.
 
 Below 50 kg the infusion is dosed by weight, 15 mg/kg every 6 hours.
 
@@ -93,7 +101,7 @@ COX-1 protects the lining of the stomach. COX-2 appears with injury and inflamma
 | **Carbamazepine or oxcarbazepine** | **Trigeminal neuralgia.** Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1,200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2,400 mg a day. | **Low sodium.** Check sodium, drug level, blood count, liver and kidney tests. |
 | **Amitriptyline or nortriptyline** | **Avoid it**, even at 10 to 50 mg. | **Anticholinergic:** confusion, hallucinations, dry mouth, blurred vision, constipation, urinary retention, tachycardia. |
 | **Lidocaine patch or capsaicin 0.075%** | A small painful area, when he cannot take tablets | Only on intact skin. Capsaicin burns at first and needs 4 to 6 weeks to work. |
-| **Muscle relaxant** | For spasm only: tizanidine 2 to 4 mg, an alpha-2 agonist | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen when the eGFR is below 60. |
+| **Muscle relaxant** | For spasm only: tizanidine 2 to 4 mg, an alpha-2 agonist | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen when the eGFR is below 60.<br>Tizanidine up to four times a day. Baclofen 5 to 10 mg, at most morning, noon and evening. |
 | **Clonazepam** | 0.5 mg at bedtime, for burning mouth syndrome | Falls and confusion. After 30 days of daily use he may be dependent: taper it. |
 
 **SNRIs** (duloxetine, and venlafaxine at 37.5 to 75 mg a day) sedate little and are hardly anticholinergic. An SSRI does far less for pain. Taper an SNRI over 4 weeks: shock-like sensations, irritability and insomnia after a sudden stop are withdrawal.
@@ -132,7 +140,10 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 | **Buprenorphine patch** | 5 mcg/h, changed every 7 days, at most 20 mcg/h | A partial agonist: it slows the breathing less than the others (Ham's). |
 | **Methadone** | 2.5 to 10 mg once a day | It builds up, because its half-life is long. |
 
-**Used to opioids** means a week or more on at least 60 mg of oral morphine or 30 mg of oxycodone a day. Until then give no fentanyl patch and no extended-release tablet. Extended-release tramadol is not for a creatinine clearance below 30 mL/min.
+- **Tapentadol**, 50 mg every 4 to 6 hours. It also works on norepinephrine, so it may help neuropathic pain.
+- **Extended-release tablets**, only for a patient already used to opioids. Morphine: 15 mg two or three times a day. Oxycodone: 10 mg twice a day.
+
+**Used to opioids** means a week or more on at least 60 mg of oral morphine or 30 mg of oxycodone a day. For oral hydromorphone it is 8 mg. Until then give no fentanyl patch and no extended-release tablet. Extended-release tramadol is not for a creatinine clearance below 30 mL/min.
 
 **What to tell him**
 
@@ -158,6 +169,20 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 
 **Follow-up:** see him 1 to 4 weeks after the start, then at least every 3 months. Before each increase check pain relief, sleepiness, delirium, constipation, falls and breathing. Think again above 50 morphine milligram equivalents a day, and avoid more than 90.
 
+**Morphine milligram equivalents:** multiply the daily dose of each opioid by its factor, and add them up.
+
+**Each opioid and its factor**
+
+| Opioid | Factor |
+|---|---|
+| Morphine | 1 |
+| Oxycodone | 1.5 |
+| Hydromorphone | 5 |
+| Codeine | 0.15 |
+| Tramadol | 0.2 |
+| Fentanyl patch, in mcg/h | 2.4 |
+| Methadone | 4.7 |
+
 In Israel, opioids for noncancer pain require a monitoring program that reviews misuse and continuity between prescribers<span class="study-source-link"> (Ministry of Health circular 9/2022)</span>.
 
 **Breathing:** the risk is highest with sleep apnea, obesity, COPD and benzodiazepines. COPD calls for caution, it does not forbid an opioid. Extra oxygen keeps the pulse oximeter normal although he breathes too little. So after surgery watch his end-tidal carbon dioxide, above all in the first 24 hours.
@@ -182,11 +207,11 @@ In Israel, opioids for noncancer pain require a monitoring program that reviews 
 
 | The pain | The procedure | What to know |
 |---|---|---|
-| **Down the leg, or spinal stenosis** | Epidural steroid | It helps for weeks to months. Not with an anticoagulant, an infection or uncontrolled diabetes. |
+| **Down the leg, or spinal stenosis** | Epidural steroid | It helps for weeks to months. Not with an anticoagulant, an infection or uncontrolled diabetes.<br>Nor with a bleeding disorder, immunosuppression or an allergy to what is injected. |
 | **Back, worse on bending back and turning** | Block of the facet nerves | **80% relief** allows radiofrequency denervation. |
-| **Buttock, with positive sacroiliac tests** | Sacroiliac block | Here too 80% relief allows denervation. |
+| **Buttock, with positive sacroiliac tests** | Sacroiliac block | Here too 80% relief allows denervation.<br>The tests: FABER, distraction, compression, Gaenslen and thigh thrust. |
 | **Fresh vertebral fracture** | Pain drugs, a brace and physiotherapy. In hospital, injected calcitonin for up to 4 weeks. | Vertebroplasty is not advised now, and never with a bleeding tendency, a burst fracture or over 66% loss of height. |
-| **Knee or hip osteoarthritis** | Steroid into the joint. Imaging helps in the knee, and the hip needs it. | It helps for 2 to 10 weeks, long enough to start exercise. |
+| **Knee or hip osteoarthritis** | Steroid into the joint. Imaging helps in the knee, and the hip needs it. | It helps for 2 to 10 weeks, long enough to start exercise.<br>Usually 40 to 80 mg of a depot steroid with a local anesthetic. |
 | **Face, trigeminal or postherpetic** | Nerve block when he cannot tolerate the drugs | MRI of the brain first. If blocks fail too, neurosurgery. |
 
 **Exam:** vertebroplasty or kyphoplasty for a painful fracture, and hyaluronic acid or platelet-rich plasma for the knee.

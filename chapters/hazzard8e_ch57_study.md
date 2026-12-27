@@ -67,11 +67,11 @@ Neither cholinesterase inhibitors nor memantine have <a href="?chapter=59s&amp;f
 
 ### A normal short test in an educated man
 
-The MMSE and MoCA can miss MCI at high education, and wrongly suggest it with little education or another ethnic background.
+The MMSE and MoCA can miss MCI at high education, and wrongly suggest it with little education or another ethnic background. Both have 30 points. What each asks and its cut-off: [Dementia Including Alzheimer Disease](?chapter=59s&focus=full).
 
 In an educated man who repeats himself or errs with money, a normal short test does not settle it. Refer him for full neuropsychological testing. It compares him with his estimated earlier level or last normal detailed test.
 
-<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862</a>, <a href="?chapter=57#p867">867–869</a>; <a href="?chapter=59#p904">Ch. 59 p. 904</a>, <a href="?chapter=59#p906">906–907</a>; Harrison 22e, p. 3480</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862</a>, <a href="?chapter=57#p867">867–869</a>; <a href="?chapter=59#p904">Ch. 59 p. 904</a>, <a href="?chapter=59#p906">906–907</a>; Harrison 22e, p. 3480; Harrison 22e, p. 197</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de043ba5e122226b81f19afc,mcq-7b2b812163373e9d00543031">Asked 2x · 2020</a></p>
 
 ## Before you call it dementia: what can be treated
@@ -106,12 +106,16 @@ Once impairment is proven, these are recommended: a blood count, a metabolic pan
 |---|---|---|
 | **Uncontrolled high blood pressure** | It may impair speed, attention, planning, verbal fluency, drawing and sometimes memory. | Lower the pressure gradually and monitor it.<br>If it was high for years, sudden sharp lowering may starve the brain of blood. |
 | **Type 2 diabetes** | **Complex attention** most often: he cannot handle several streams of information, or attend when something competes.<br>**Verbal memory**: he has trouble taking in new verbal information. | Treating the diabetes may improve his thinking (<a href="?chapter=99s&amp;focus=full">glucose goals</a>). |
-| **Chronic kidney disease** | Early stage: speed and attention<br>Moderate stage: memory and planning<br>End stage: memory and visuospatial skills<br>Any stage: language may decline | Dialysis or a transplant often improves or steadies thinking. |
+| **Chronic kidney disease** | Early stage: speed and attention<br>Moderate stage: memory and planning<br>End stage: memory and visuospatial skills<br>Any stage: language may decline | Dialysis or a transplant often improves or steadies thinking.<br>Between 10% and 40% of these patients have cognitive impairment. |
 | **COPD** | Memory, attention, abstraction and speed, probably from low oxygen | Oxygen helps thinking modestly.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">Home oxygen</a> is for a resting saturation of **88% or less**, or a PaO2 of 55 mm Hg or less. |
 | **Sleep apnea** | Attention, memory and planning.<br>In old age this link may be weak or absent, but the risk of later dementia is higher. | CPAP may improve some aspects of thinking in some patients. |
 | **Recent heart surgery** | Attention, speed, memory and visuospatial skills, straight after the operation.<br>Decline is reported in 30% to 70% at discharge, and 15% to 25% are still impaired at 12 months. | Thinking often steadies or improves over about 12 months.<br>Keep checking it, because some patients decline further. |
 | **Low vitamin B12 or folate** | The pattern varies, and the evidence is mixed | Replace what is low.<br>A benefit for thinking is not widely shown, and the effects of low B12 may persist.<br>Vitamin D supplements have no clear benefit either. |
 | **Thyroid too low or too high** | When it is too low, speed, visuospatial skills and recall may fail, while **recognition** may be better kept.<br>When it is too high, attention, planning and memory may fail. | Check it routinely in dementia: it is often abnormal, and treatable.<br>Thyroid replacement often helps, but some patients do not return to baseline. |
+
+**After heart surgery** the risk is higher with older age, cerebrovascular or neurodegenerative disease, a long bypass time, manipulation of the ascending aorta and brain hyperthermia.
+
+**Coronary artery disease** first slows attention, speed and planning, and later memory and fluency. The evidence that cardiac rehabilitation and exercise improve thinking is limited.
 
 In people with hypertension aged 50 or older, aiming for a systolic pressure **below 120** instead of below 140 mm Hg lowered mild cognitive impairment, though not dementia alone<span class="study-source-link"> (Harrison 22e, p. 3489, 2025)</span>. The goals for each patient stand under <a href="?chapter=79s&amp;focus=full#bp-comparison">Hypertension</a>.
 
@@ -146,6 +150,8 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 In corticobasal syndrome memory usually holds early. In up to 30% of some series it is Alzheimer disease<span class="study-source-link"> (Harrison 22e, p. 3488)</span>.
 
 The frontotemporal group starts gradually, usually in the late 50s to early 60s. In the behavioral variant the MMSE and even detailed tests can be normal early, so ask the family. Three of six features make it **possible**. Functional decline with frontal or temporal atrophy makes it **probable**.
+
+Under age 65 the frontotemporal group is thought to be the second most common dementia. Up to 75% of proven cases also meet the criteria for probable Alzheimer disease.
 
 An aphasia is **primary** only when language fails first, the rest is relatively spared and the scan does not explain it.
 
@@ -199,6 +205,8 @@ In patients who respond to temporary CSF drainage, shunting improves gait at 3 m
 ## He has Parkinson disease and his thinking fails
 
 Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
+
+At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairment. Mild cognitive impairment affects about 30% to 40%. Of those who live with it for 20 years or more, over 80% are expected to get dementia.
 
 Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
 
