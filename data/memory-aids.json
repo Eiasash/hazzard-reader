@@ -17992,7 +17992,7 @@
             "title": "",
             "items": [
               "Advanced cirrhosis points to a prerenal cause. Asked in 2026.",
-              "Hemolytic-uremic syndrome is an intrinsic cause. Asked in 2024.",
+              "Hemolytic-uremic syndrome is an intrinsic cause. Acute heart failure from malignant hypertension was credited too. Asked in 2024.",
               "Trap: myoglobin after a long seizure injures the kidney itself. Fecal impaction is postrenal."
             ]
           }
@@ -18020,7 +18020,7 @@
           {
             "title": "",
             "items": [
-              "Escitalopram is not linked to acute kidney injury. NSAIDs, diuretics, ACE inhibitors, ARBs and antibiotics are. Asked in 2022.",
+              "Escitalopram is not among the common culprits of acute kidney injury. NSAIDs, diuretics, ACE inhibitors, ARBs and antibiotics are. Asked in 2022.",
               "Little urine, low oxygen and lung congestion after fluids: overload is the reason to dialyze. Asked in 2021.",
               "Trap: diuretics help overload, but pushing the urine output does not improve outcomes."
             ]
@@ -18043,7 +18043,7 @@
       },
       {
         "title": "Glomerulonephritis in older adults",
-        "mnemonic": "Childhood diseases come back: postinfectious glomerulonephritis and small-vessel vasculitis peak again in old age.",
+        "mnemonic": "A childhood disease comes back: postinfectious glomerulonephritis peaks again in old age. So does small-vessel vasculitis.",
         "page": "1283–1284",
         "groups": [
           {
@@ -18066,7 +18066,7 @@
           {
             "title": "",
             "items": [
-              "The commonest cause of nephrotic syndrome in older adults is diabetic nephropathy. Asked in 2024.",
+              "The commonest cause of nephrotic syndrome in adults overall is diabetic nephropathy, also the exam's answer for older adults. Asked in 2024.",
               "Typical diabetic patients are rarely biopsied, so biopsy series look different."
             ]
           }
@@ -18107,7 +18107,7 @@
           {
             "title": "",
             "items": [
-              "Uremic delirium or dementia? Offer a time-limited dialysis trial with goals agreed in advance.",
+              "Uremic delirium or dementia? Offer a time-limited dialysis trial with its length fixed in advance.",
               "Trap: a low pre-dialysis albumin predicts death but does not necessarily mean protein-energy malnutrition."
             ]
           }
@@ -18196,7 +18196,7 @@
             "title": "",
             "items": [
               "A competent patient asks to stop: first make sure depression is not driving it. Asked in 2023.",
-              "Then document capacity, involve family as desired, and arrange palliative or hospice care."
+              "Then document capacity, involve family and friends, and arrange palliative or hospice care."
             ]
           }
         ],
@@ -18223,7 +18223,7 @@
             "title": "",
             "items": [
               "In Israel dialysis, like any treatment, needs informed consent, so a competent patient may refuse it.",
-              "Under the Dying Patient Act, a cyclic treatment such as hemodialysis may be left unrenewed.",
+              "Under the Dying Patient Act, a cyclic treatment may be left unrenewed if a dying patient does not want his life prolonged. For the exam, dialysis is not continuous.",
               "Trap: stopping a continuous treatment that may cause death is not allowed."
             ]
           }

@@ -455,7 +455,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Diabetic nephropathy is the credited leading cause of nephrotic syndrome. It is underrepresented in biopsy series because typical cases seldom need biopsy.**\n\n**A. MINIMAL CHANGE DISEASE.** Minimal change disease peaks in childhood and again after age 50. It does not lead the overall adult group.\n**B. DIABETIC NEPHROPATHY.** When all adults with nephrotic syndrome are considered, diabetic kidney disease may be the commonest cause.\n**C. PROLIFERATIVE GLUMERULONEPHRITIS.** Proliferative glomerulonephritis is less frequent even among older patients biopsied for nephrotic syndrome.\n**D. MEMBRANOUS NEPHROPATHY.** Membranous nephropathy accounts for about 30% to 40% of biopsies in older adults with isolated nephrotic syndrome.\n\nTrap: Membranous nephropathy stands out in biopsy series, but that sample is selected. Typical cases of kidney damage from longstanding diabetes often never enter that sample.\n\nReference · Hazzard 8e, ch. 83, pp. 1285–1286; Harrison 22e, pp. 2416, 2421.",
+    "explanation": "**The commonest cause of nephrotic syndrome in adults overall is diabetic nephropathy. Membranous nephropathy leads only among older adults who had a kidney biopsy.**\n\n**A. MINIMAL CHANGE DISEASE.** Minimal change disease peaks in childhood and again after age 50. It does not lead the overall adult group.\n**B. DIABETIC NEPHROPATHY.** At a later stage diabetic nephropathy can present with nephrotic syndrome. Many typical patients do not need a biopsy, so they are missing from the biopsy figures.\n**C. PROLIFERATIVE GLUMERULONEPHRITIS.** Proliferative glomerulonephritis is less frequent even among older patients biopsied for nephrotic syndrome. Think of glomerulonephritis when the urine shows blood together with protein.\n**D. MEMBRANOUS NEPHROPATHY.** Membranous nephropathy accounts for about 30% to 40% of biopsies in older adults with isolated nephrotic syndrome. It is the right answer when the question asks what the biopsy shows.\n\nTrap: Membranous nephropathy stands out in biopsy series, but that sample is selected. Typical cases of kidney damage from longstanding diabetes often never enter that sample.\n\nKey note: Hazzard ranks diabetic nephropathy first for adults in general, but for older adults it gives only biopsy figures, and there membranous nephropathy leads.\n\nReference · Hazzard 8e, ch. 83, pp. 1285–1286; Harrison 22e, pp. 2416, 2421.",
     "ref": "Hazzard 8e · p. 1285-1286",
     "images": [],
     "topic": 87,
@@ -480,27 +480,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". DIABETIC NEPHROPATHY.** When all adults with nephrotic syndrome are considered, diabetic kidney disease may be the commonest cause."
+          "body": ". DIABETIC NEPHROPATHY.** At a later stage diabetic nephropathy can present with nephrotic syndrome. Many typical patients do not need a biopsy, so they are missing from the biopsy figures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". PROLIFERATIVE GLUMERULONEPHRITIS.** Proliferative glomerulonephritis is less frequent even among older patients biopsied for nephrotic syndrome."
+          "body": ". PROLIFERATIVE GLUMERULONEPHRITIS.** Proliferative glomerulonephritis is less frequent even among older patients biopsied for nephrotic syndrome. Think of glomerulonephritis when the urine shows blood together with protein."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MEMBRANOUS NEPHROPATHY.** Membranous nephropathy accounts for about 30% to 40% of biopsies in older adults with isolated nephrotic syndrome."
+          "body": ". MEMBRANOUS NEPHROPATHY.** Membranous nephropathy accounts for about 30% to 40% of biopsies in older adults with isolated nephrotic syndrome. It is the right answer when the question asks what the biopsy shows."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diabetic nephropathy is the credited leading cause of nephrotic syndrome. It is underrepresented in biopsy series because typical cases seldom need biopsy.**\n"
+        "text": "**The commonest cause of nephrotic syndrome in adults overall is diabetic nephropathy. Membranous nephropathy leads only among older adults who had a kidney biopsy.**\n"
       },
       {
         "options": [
@@ -523,7 +523,7 @@
         ]
       },
       {
-        "text": "\nTrap: Membranous nephropathy stands out in biopsy series, but that sample is selected. Typical cases of kidney damage from longstanding diabetes often never enter that sample.\n\nReference · Hazzard 8e, ch. 83, pp. 1285–1286; Harrison 22e, pp. 2416, 2421."
+        "text": "\nTrap: Membranous nephropathy stands out in biopsy series, but that sample is selected. Typical cases of kidney damage from longstanding diabetes often never enter that sample.\n\nKey note: Hazzard ranks diabetic nephropathy first for adults in general, but for older adults it gives only biopsy figures, and there membranous nephropathy leads.\n\nReference · Hazzard 8e, ch. 83, pp. 1285–1286; Harrison 22e, pp. 2416, 2421."
       }
     ]
   },
@@ -174844,7 +174844,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Withholding routine iron is reasonable when ferritin exceeds 700 ng/mL or transferrin saturation reaches 40%. Her ferritin meets the criterion independently.**\n\n**A. Reduce the epoetin dose.** A rise above 1 g/dL in 2 to 4 weeks after initiation warrants reduction, whereas her increase was just 0.7 g/dL.\n**B. Withhold the iron doses.** Ferritin of 790 ng/mL exceeds the routine withholding threshold. Refractory anemia with saturation below 20% might justify an exception, whereas her hemoglobin is improving and saturation is 29%.\n**C. Stop epoetin for now.** An acute stroke or thrombosis of the dialysis access could warrant interruption, whereas this stable outpatient has a gradual response.\n**D. Change to oral iron.** Oral iron is poorly absorbed in patients on hemodialysis. Her stores are already high, so another route would not solve the problem.\n\nTrap: Reduce the epoetin dose is tempting as hemoglobin improves, but the rise is below 1 g/dL in four weeks.\n\nKey note: Hazzard describes functional iron deficiency when either ferritin is below 500 ng/mL or saturation is below 30%. Current guidance uses both ferritin at most 500 ng/mL and saturation at most 30% for routine initiation on hemodialysis. The Kidney Disease: Improving Global Outcomes anemia guideline also sets the threshold for withholding routine iron at ferritin above 700 ng/mL or transferrin saturation of 40% or higher, which Hazzard does not specify.\n\nReference · Hazzard 8e, ch. 83, p. 1294 and Kidney Disease Improving Global Outcomes anemia guideline, Kidney International 2026, recommendation 2.1 and practice points 2.2, 3.4.1.2, 3.4.3.4 and 4.4, pp. S20, S25, S28 and S45.",
+    "explanation": "**Withholding routine iron is reasonable when ferritin exceeds 700 ng/mL or transferrin saturation reaches 40%. Her ferritin meets the criterion independently.**\n\n**A. Reduce the epoetin dose.** A rise above 1 g/dL in 2 to 4 weeks after initiation warrants reduction, whereas her increase was just 0.7 g/dL.\n**B. Withhold the iron doses.** Ferritin of 790 ng/mL exceeds the routine withholding threshold. Refractory anemia with saturation below 20% might justify an exception, whereas her hemoglobin is improving and saturation is 29%.\n**C. Stop epoetin for now.** An acute stroke or thrombosis of the dialysis access could warrant interruption, whereas this stable outpatient has a gradual response.\n**D. Change to oral iron.** Oral iron is poorly absorbed in patients on hemodialysis. Her stores are already high, so another route would not solve the problem.\n\nTrap: It is tempting to lower the epoetin dose, because the hemoglobin is rising. But it rose by 0.7 g/dL in four weeks, and only a rise above 1 g/dL is too fast.\n\nKey note: Hazzard describes functional iron deficiency when either ferritin is below 500 ng/mL or saturation is below 30%. Current guidance uses both ferritin at most 500 ng/mL and saturation at most 30% for routine initiation on hemodialysis. It also withholds routine iron above a ferritin of 700 ng/mL or from a saturation of 40%, which Hazzard does not specify.\n\nReference · Hazzard 8e, ch. 83, p. 1294 and Kidney Disease Improving Global Outcomes anemia guideline, Kidney International 2026, recommendation 2.1 and practice points 2.2, 3.4.1.2, 3.4.3.4 and 4.4, pp. S20, S25, S28 and S45.",
     "ref": "Hazzard 8e, ch. 83, p. 1294 and Kidney Disease Improving Global Outcomes anemia guideline, Kidney International 2026, recommendation 2.1 and practice points 2.2, 3.4.1.2, 3.4.3.4 and 4.4, pp. S20, S25, S28 and S45",
     "images": [],
     "topic": 25,
@@ -174916,7 +174916,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reduce the epoetin dose is tempting as hemoglobin improves, but the rise is below 1 g/dL in four weeks.\n\nKey note: Hazzard describes functional iron deficiency when either ferritin is below 500 ng/mL or saturation is below 30%. Current guidance uses both ferritin at most 500 ng/mL and saturation at most 30% for routine initiation on hemodialysis. The Kidney Disease: Improving Global Outcomes anemia guideline also sets the threshold for withholding routine iron at ferritin above 700 ng/mL or transferrin saturation of 40% or higher, which Hazzard does not specify.\n\nReference · Hazzard 8e, ch. 83, p. 1294 and Kidney Disease Improving Global Outcomes anemia guideline, Kidney International 2026, recommendation 2.1 and practice points 2.2, 3.4.1.2, 3.4.3.4 and 4.4, pp. S20, S25, S28 and S45."
+        "text": "\nTrap: It is tempting to lower the epoetin dose, because the hemoglobin is rising. But it rose by 0.7 g/dL in four weeks, and only a rise above 1 g/dL is too fast.\n\nKey note: Hazzard describes functional iron deficiency when either ferritin is below 500 ng/mL or saturation is below 30%. Current guidance uses both ferritin at most 500 ng/mL and saturation at most 30% for routine initiation on hemodialysis. It also withholds routine iron above a ferritin of 700 ng/mL or from a saturation of 40%, which Hazzard does not specify.\n\nReference · Hazzard 8e, ch. 83, p. 1294 and Kidney Disease Improving Global Outcomes anemia guideline, Kidney International 2026, recommendation 2.1 and practice points 2.2, 3.4.1.2, 3.4.3.4 and 4.4, pp. S20, S25, S28 and S45."
       }
     ],
     "content_changed": true
@@ -182003,7 +182003,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**New pulmonary congestion with hypoxemia and persistent oliguria makes fluid overload the urgent concern. Dialysis is indicated if medical treatment cannot promptly control the life-threatening overload.**\n\n**A. עודף נוזלים.** Despite restored blood pressure, he remains oliguric and his oxygen saturation has fallen to 88%. The pulmonary congestion now threatens breathing.\n**B. היפרקלמיה.** Potassium of 6.2 mmol/L still requires urgent attention because of arrhythmia risk. Refractory life-threatening hyperkalemia would itself warrant dialysis.\n**C. קריאטנין מוגבר שלא יורד.** A persistently high creatinine confirms severe renal dysfunction. No isolated creatinine value establishes an emergency dialysis indication.\n**D. חמצת מטבולית.** The pH has risen from 7.21 to 7.28. Severe acidosis that persists despite treatment would favor dialysis.\n\nTrap: Compare the trends after fluid treatment. Potassium and acidosis have improved, but his ability to oxygenate has worsened.\n\nReference · Hazzard 8e, Ch. 83, p. 1283.",
+    "explanation": "**Dialyze urgently for a complication that threatens life and that drugs cannot control. Here the danger is fluid overload: his lungs filled while his potassium and his acidosis improved.**\n\n**A. עודף נוזלים.** Despite restored blood pressure, he remains oliguric and his oxygen saturation has fallen to 88%. The pulmonary congestion now threatens breathing. A diuretic can be tried, but he hardly passes urine, and overload that does not yield to it needs dialysis.\n**B. היפרקלמיה.** His potassium fell from 6.8 to 6.2 mmol/L with treatment. It still needs drug treatment, because it can cause arrhythmia. It would be the reason for dialysis if it stayed life-threatening despite the drugs.\n**C. קריאטנין מוגבר שלא יורד.** A persistently high creatinine confirms severe renal dysfunction. No isolated creatinine value establishes an emergency dialysis indication.\n**D. חמצת מטבולית.** The pH has risen from 7.21 to 7.28. Severe acidosis that persists despite treatment would favor dialysis.\n\nTrap: It is tempting to dialyze for the potassium, because 6.2 mmol/L can cause a life-threatening arrhythmia. But the potassium is coming down, while his oxygen saturation has dropped from 97% to 88%.\n\nReference · Hazzard 8e, Ch. 83, p. 1283.",
     "ref": "Hazzard 7e · p. 1306 · Table 88-2",
     "images": [],
     "topic": 83,
@@ -182085,14 +182085,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עודף נוזלים.** Despite restored blood pressure, he remains oliguric and his oxygen saturation has fallen to 88%. The pulmonary congestion now threatens breathing."
+          "body": ". עודף נוזלים.** Despite restored blood pressure, he remains oliguric and his oxygen saturation has fallen to 88%. The pulmonary congestion now threatens breathing. A diuretic can be tried, but he hardly passes urine, and overload that does not yield to it needs dialysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". היפרקלמיה.** Potassium of 6.2 mmol/L still requires urgent attention because of arrhythmia risk. Refractory life-threatening hyperkalemia would itself warrant dialysis."
+          "body": ". היפרקלמיה.** His potassium fell from 6.8 to 6.2 mmol/L with treatment. It still needs drug treatment, because it can cause arrhythmia. It would be the reason for dialysis if it stayed life-threatening despite the drugs."
         }
       ],
       [
@@ -182112,7 +182112,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**New pulmonary congestion with hypoxemia and persistent oliguria makes fluid overload the urgent concern. Dialysis is indicated if medical treatment cannot promptly control the life-threatening overload.**\n"
+        "text": "**Dialyze urgently for a complication that threatens life and that drugs cannot control. Here the danger is fluid overload: his lungs filled while his potassium and his acidosis improved.**\n"
       },
       {
         "options": [
@@ -182135,7 +182135,7 @@
         ]
       },
       {
-        "text": "\nTrap: Compare the trends after fluid treatment. Potassium and acidosis have improved, but his ability to oxygenate has worsened.\n\nReference · Hazzard 8e, Ch. 83, p. 1283."
+        "text": "\nTrap: It is tempting to dialyze for the potassium, because 6.2 mmol/L can cause a life-threatening arrhythmia. But the potassium is coming down, while his oxygen saturation has dropped from 97% to 88%.\n\nReference · Hazzard 8e, Ch. 83, p. 1283."
       }
     ]
   },
@@ -188158,7 +188158,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Exam: Escitalopram is the exception among drugs that can impair renal perfusion or reduce circulating volume. Now: empagliflozin does not appear to increase overall acute kidney injury risk either.**\n\n**A. Etoricoxib ( ארקוקסיה).** NSAIDs such as etoricoxib double the risk of acute kidney injury after age 65 and reduce glomerular perfusion, especially when combined with an angiotensin receptor blocker.\n**B. Empagliflozin ( ג'רדיינס).** Empagliflozin can cause intravascular volume depletion and acute transient creatinine increases—seen here with creatinine rising from 1.2 to 2.3—particularly in older adults or with reduced baseline filtration.\n**C. Candesartan ( אטקנד).** Candesartan interferes with renal autoregulatory mechanisms and lowers glomerular filtration pressure during hypovolemia, particularly alongside an NSAID.\n**D. Ecitralopam ( ציפרלקס).** Escitalopram is not among the drugs commonly associated with acute kidney injury, which include NSAIDs, diuretics, angiotensin receptor blockers and antibiotics. Its side effects include gastrointestinal distress, hyponatremia and SIADH.\n\nTrap: With empagliflozin, check volume status before interpreting a creatinine rise as direct kidney damage.\n\nKey note: The key counts empagliflozin among the drugs that can cause acute kidney injury, while Harrison says that this class does not appear to increase that risk and that recent studies have suggested a protective effect.\n\nReference · Hazzard 8e, p. 929; Hazzard 8e, Ch. 83, pp. 1280–1282, Table 83-1; Harrison 22e, p. 2373; Jardiance prescribing information, 2026 label, section 5.2 (Volume Depletion).",
+    "explanation": "**Exam: Escitalopram is the exception among drugs that can impair renal perfusion or reduce circulating volume. Now: empagliflozin does not appear to increase overall acute kidney injury risk either.**\n\n**A. Etoricoxib ( ארקוקסיה).** NSAIDs such as etoricoxib double the risk of acute kidney injury after age 65 and reduce glomerular perfusion, especially when combined with an angiotensin receptor blocker.\n**B. Empagliflozin ( ג'רדיינס).** Empagliflozin can deplete volume, which may show as a short-lived change in creatinine. Older patients and those with an eGFR below 60 mL/min/1.73 m2 may be at increased risk.\n**C. Candesartan ( אטקנד).** Candesartan interferes with renal autoregulatory mechanisms and lowers glomerular filtration pressure during hypovolemia, particularly alongside an NSAID.\n**D. Ecitralopam ( ציפרלקס).** Escitalopram is not among the drugs commonly associated with acute kidney injury, which include NSAIDs, diuretics, angiotensin receptor blockers and antibiotics. Its side effects include gastrointestinal distress, hyponatremia and SIADH.\n\nTrap: It is tempting to choose empagliflozin, because its class protects the kidney. But it can still deplete volume and raise the creatinine for a while, whereas escitalopram is not among the common culprits.\n\nKey note: The key counts empagliflozin among the drugs that can cause acute kidney injury, while Harrison says that this class does not appear to increase that risk and that recent studies have suggested a protective effect.\n\nReference · Hazzard 8e, p. 929; Hazzard 8e, Ch. 83, pp. 1280–1282, Table 83-1; Harrison 22e, p. 2373; Jardiance prescribing information, 2026 label, section 5.2 (Volume Depletion).",
     "ref": "GRS — Nephrology — Acute Kidney Injury",
     "images": [],
     "topic": 83,
@@ -188182,7 +188182,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Empagliflozin ( ג'רדיינס).** Empagliflozin can cause intravascular volume depletion and acute transient creatinine increases—seen here with creatinine rising from 1.2 to 2.3—particularly in older adults or with reduced baseline filtration."
+          "body": ". Empagliflozin ( ג'רדיינס).** Empagliflozin can deplete volume, which may show as a short-lived change in creatinine. Older patients and those with an eGFR below 60 mL/min/1.73 m2 may be at increased risk."
         }
       ],
       [
@@ -188225,7 +188225,7 @@
         ]
       },
       {
-        "text": "\nTrap: With empagliflozin, check volume status before interpreting a creatinine rise as direct kidney damage.\n\nKey note: The key counts empagliflozin among the drugs that can cause acute kidney injury, while Harrison says that this class does not appear to increase that risk and that recent studies have suggested a protective effect.\n\nReference · Hazzard 8e, p. 929; Hazzard 8e, Ch. 83, pp. 1280–1282, Table 83-1; Harrison 22e, p. 2373; Jardiance prescribing information, 2026 label, section 5.2 (Volume Depletion)."
+        "text": "\nTrap: It is tempting to choose empagliflozin, because its class protects the kidney. But it can still deplete volume and raise the creatinine for a while, whereas escitalopram is not among the common culprits.\n\nKey note: The key counts empagliflozin among the drugs that can cause acute kidney injury, while Harrison says that this class does not appear to increase that risk and that recent studies have suggested a protective effect.\n\nReference · Hazzard 8e, p. 929; Hazzard 8e, Ch. 83, pp. 1280–1282, Table 83-1; Harrison 22e, p. 2373; Jardiance prescribing information, 2026 label, section 5.2 (Volume Depletion)."
       }
     ]
   },
@@ -207554,7 +207554,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Hemolytic uremic syndrome and malignant hypertension can both injure small vessels within the kidney. This is intrinsic acute kidney injury.**\n\n**A. אי ספיקת לב אקוטית משנית ל- MALIGNANT HYPERTENSION.** Severely elevated pressure can cause fibrinoid necrosis and thrombosis in renal vessels.\n**B. HYPOCALCEMIA.** Low calcium can follow acute kidney injury through disordered vitamin D and PTH regulation.\n**C. תת תזונה.** Malnutrition can impair effective circulating volume. That is a prerenal mechanism.\n**D. HEMOLYTIC-UREMIC SYNDROME.** Hemolytic uremic syndrome causes thrombotic microangiopathy. The renal microcirculation itself is injured.\n\nTrap: Hypocalcemia can develop when phosphate accumulates after filtration falls. Check the direction of cause and effect.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Hemolytic uremic syndrome directly injures renal microvessels. Acute heart failure can cause prerenal injury, while malignant hypertension can itself damage the renal vessels.\n\nReference · Hazzard 8e, ch. 83, p. 1281, Table 83-1; Harrison 22e, pp. 2377, 2382, 2427.",
+    "explanation": "**Hemolytic uremic syndrome and malignant hypertension can both injure small vessels within the kidney. This is intrinsic acute kidney injury.**\n\n**A. אי ספיקת לב אקוטית משנית ל- MALIGNANT HYPERTENSION.** Heart failure alone lowers the blood flow to the kidneys, which is prerenal. The malignant hypertension behind it damages the small renal vessels themselves, and that is intrinsic.\n**B. HYPOCALCEMIA.** Low calcium can follow acute kidney injury through disordered vitamin D and PTH regulation.\n**C. תת תזונה.** Malnutrition can impair effective circulating volume. That is a prerenal mechanism.\n**D. HEMOLYTIC-UREMIC SYNDROME.** Hemolytic uremic syndrome causes thrombotic microangiopathy. The renal microcirculation itself is injured.\n\nTrap: It is tempting to choose hypocalcemia, because a calcium disorder does stand among the intrinsic causes. But that disorder is hypercalcemia; low calcium follows the kidney injury.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Hemolytic uremic syndrome directly injures renal microvessels. Acute heart failure can cause prerenal injury, while malignant hypertension can itself damage the renal vessels.\n\nReference · Hazzard 8e, ch. 83, pp. 1281–1282, Table 83-1; Harrison 22e, pp. 2377, 2381–2382, 2427.",
     "ref": "Hazzard 8e · p. 1281 · Table 83-1",
     "images": [],
     "topic": 83,
@@ -207583,7 +207583,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אי ספיקת לב אקוטית משנית ל- MALIGNANT HYPERTENSION.** Severely elevated pressure can cause fibrinoid necrosis and thrombosis in renal vessels."
+          "body": ". אי ספיקת לב אקוטית משנית ל- MALIGNANT HYPERTENSION.** Heart failure alone lowers the blood flow to the kidneys, which is prerenal. The malignant hypertension behind it damages the small renal vessels themselves, and that is intrinsic."
         }
       ],
       [
@@ -207633,7 +207633,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypocalcemia can develop when phosphate accumulates after filtration falls. Check the direction of cause and effect.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Hemolytic uremic syndrome directly injures renal microvessels. Acute heart failure can cause prerenal injury, while malignant hypertension can itself damage the renal vessels.\n\nReference · Hazzard 8e, ch. 83, p. 1281, Table 83-1; Harrison 22e, pp. 2377, 2382, 2427."
+        "text": "\nTrap: It is tempting to choose hypocalcemia, because a calcium disorder does stand among the intrinsic causes. But that disorder is hypercalcemia; low calcium follows the kidney injury.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Hemolytic uremic syndrome directly injures renal microvessels. Acute heart failure can cause prerenal injury, while malignant hypertension can itself damage the renal vessels.\n\nReference · Hazzard 8e, ch. 83, pp. 1281–1282, Table 83-1; Harrison 22e, pp. 2377, 2381–2382, 2427."
       }
     ]
   },
@@ -209580,7 +209580,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Low-dose gabapentin can relieve uremic itching in patients receiving hemodialysis.**\n\n**A. GABAPENTIN במינון נמוך.** The evidence for low-dose gabapentin specifically includes people undergoing hemodialysis for advanced kidney disease.\n**B. CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Adding phosphate goes in the wrong direction. Check for excess phosphate as part of the evaluation.\n**C. CIPRALEX (ESCITALOPRAM).** Escitalopram can treat depression in later life. That indication does not establish benefit for uremic itching.\n**D. LYCLEAR CREAM (PERMETHRIN ).** Permethrin treats scabies. It would fit an infestation rather than itching attributed to kidney failure.\n\nTrap: Before using permethrin, look for a separate skin disorder. A dialysis patient can have another reason to itch.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296; Hazzard 8e, p. 929; Harrison 22e, pp. 2394, 3265, 3729.",
+    "explanation": "**Low-dose gabapentin can relieve uremic itching in patients receiving hemodialysis.**\n\n**A. GABAPENTIN במינון נמוך.** The evidence for low-dose gabapentin specifically includes people undergoing hemodialysis for advanced kidney disease. Watch for sleepiness and falls, and for slow breathing when an opioid is given too.\n**B. CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Adding phosphate goes in the wrong direction. Oral phosphate treats a mildly low serum phosphate.\n**C. CIPRALEX (ESCITALOPRAM).** Escitalopram can treat depression in later life. That indication does not establish benefit for uremic itching.\n**D. LYCLEAR CREAM (PERMETHRIN ).** Permethrin treats scabies. It would fit an infestation rather than itching attributed to kidney failure.\n\nTrap: It is tempting to choose Calciless, because phosphate plays a part in this itch. But it is high phosphate that causes the itch, and this tablet adds more.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296; Hazzard 8e, p. 929; Harrison 22e, pp. 2394, 3265, 3729; Neurontin (gabapentin) label (FDA), 2022, warnings and medication guide.",
     "ref": "Hazzard 8e · p. 1296",
     "images": [],
     "topic": 24,
@@ -209598,14 +209598,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". GABAPENTIN במינון נמוך.** The evidence for low-dose gabapentin specifically includes people undergoing hemodialysis for advanced kidney disease."
+          "body": ". GABAPENTIN במינון נמוך.** The evidence for low-dose gabapentin specifically includes people undergoing hemodialysis for advanced kidney disease. Watch for sleepiness and falls, and for slow breathing when an opioid is given too."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Adding phosphate goes in the wrong direction. Check for excess phosphate as part of the evaluation."
+          "body": ". CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Adding phosphate goes in the wrong direction. Oral phosphate treats a mildly low serum phosphate."
         }
       ],
       [
@@ -209648,7 +209648,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before using permethrin, look for a separate skin disorder. A dialysis patient can have another reason to itch.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296; Hazzard 8e, p. 929; Harrison 22e, pp. 2394, 3265, 3729."
+        "text": "\nTrap: It is tempting to choose Calciless, because phosphate plays a part in this itch. But it is high phosphate that causes the itch, and this tablet adds more.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296; Hazzard 8e, p. 929; Harrison 22e, pp. 2394, 3265, 3729; Neurontin (gabapentin) label (FDA), 2022, warnings and medication guide."
       }
     ]
   },
@@ -232822,7 +232822,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Low-dose gabapentin can relieve severe uremic itching in people on hemodialysis. His nighttime symptoms are disrupting sleep and causing skin injury.**\n\n**א. התחלת GABAPENTIN במינון נמוך.** Low-dose gabapentin has reduced uremic itching in patients receiving hemodialysis, the setting described here.\n**ב. העלאת מינון BUTRANS.** Increasing transdermal buprenorphine would address severe pain after fracture, whereas his complaint is itching.\n**ג. להפחית דיאליזות לפעמיים בשבוע.** Check dialysis adequacy and improve clearance if needed. Reducing treatment frequency could worsen the uremic symptoms.\n**ד. להפסיק טיפול ב- RENVELLA.** Sevelamer helps control phosphate. Stopping it without evidence of intolerance could undermine management of uremic pruritus.\n\nTrap: Before attributing all itch on dialysis to uremia, examine the skin for dryness and review new medicines.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer starts low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, pp. 1280, 1296; Hazzard 8e, p. 1060; Harrison 22e, pp. 2394, 2400.",
+    "explanation": "**Low-dose gabapentin can relieve severe uremic itching in people on hemodialysis. His nighttime symptoms are disrupting sleep and causing skin injury.**\n\n**א. התחלת GABAPENTIN במינון נמוך.** Low-dose gabapentin has reduced uremic itching in patients receiving hemodialysis, the setting described here. He already uses an opioid patch, so start low and watch for sleepiness, slow breathing and falls.\n**ב. העלאת מינון BUTRANS.** Increasing transdermal buprenorphine would address severe pain after fracture, whereas his complaint is itching.\n**ג. להפחית דיאליזות לפעמיים בשבוע.** Check dialysis adequacy and improve clearance if needed. Reducing treatment frequency could worsen the uremic symptoms.\n**ד. להפסיק טיפול ב- RENVELLA.** Sevelamer helps control phosphate. Stopping it without evidence of intolerance could undermine management of uremic pruritus.\n\nTrap: It is tempting to stop a tablet, because sensitivity to a drug is one cause of itching on dialysis. But Renvella (sevelamer) keeps the phosphate down, and high phosphate itself causes itch.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer starts low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, pp. 1280, 1296; Hazzard 8e, p. 1060; Harrison 22e, pp. 2394, 2400; Neurontin (gabapentin) label (FDA), 2022, warnings and medication guide.",
     "ref": "Hazzard 8e · p. 1296",
     "images": [],
     "topic": 24,
@@ -232840,7 +232840,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". התחלת GABAPENTIN במינון נמוך.** Low-dose gabapentin has reduced uremic itching in patients receiving hemodialysis, the setting described here."
+          "body": ". התחלת GABAPENTIN במינון נמוך.** Low-dose gabapentin has reduced uremic itching in patients receiving hemodialysis, the setting described here. He already uses an opioid patch, so start low and watch for sleepiness, slow breathing and falls."
         }
       ],
       [
@@ -232890,7 +232890,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before attributing all itch on dialysis to uremia, examine the skin for dryness and review new medicines.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer starts low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, pp. 1280, 1296; Hazzard 8e, p. 1060; Harrison 22e, pp. 2394, 2400."
+        "text": "\nTrap: It is tempting to stop a tablet, because sensitivity to a drug is one cause of itching on dialysis. But Renvella (sevelamer) keeps the phosphate down, and high phosphate itself causes itch.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer starts low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, pp. 1280, 1296; Hazzard 8e, p. 1060; Harrison 22e, pp. 2394, 2400; Neurontin (gabapentin) label (FDA), 2022, warnings and medication guide."
       }
     ]
   },
@@ -237808,7 +237808,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Advanced cirrhosis can reduce effective circulating volume and renal perfusion even when total body fluid is increased. That pattern supports prerenal injury.**\n\n**A. מטופל לאחר פרכוס ממושך.** Sustained muscle activity can cause rhabdomyolysis. The resulting pigment injury affects the renal tubules.\n**B. למטופל עצירות קשה.** Compression of a ureter from outside the urinary tract is a postrenal cause of kidney injury.\n**C. למטופל שחמת כבד מתקדמת.** The key mechanism is reduced blood flow to the kidneys. Cirrhosis can cause this through redistribution of fluid outside the effective circulation.\n**D. מאובחן עם דלקת בשתן מזה שבוע.** Urinary infection that involves the kidney as acute pyelonephritis is an infectious, intrinsic cause of acute kidney injury. It would suggest a prerenal mechanism if he developed septic shock, which redistributes the extracellular volume and lowers renal perfusion.\n\nTrap: Constipation can harm the kidneys even without dehydration if an impacted stool mass blocks urine flow.\n\nReference · Hazzard 8e, ch. 83, pp. 1279, 1281, Table 83-1; Harrison 22e, p. 2377.",
+    "explanation": "**Advanced cirrhosis can reduce effective circulating volume and renal perfusion even when total body fluid is increased. That pattern supports prerenal injury.**\n\n**A. מטופל לאחר פרכוס ממושך.** Sustained muscle activity can cause rhabdomyolysis. The resulting pigment injury affects the renal tubules.\n**B. למטופל עצירות קשה.** An impacted stool can press on the ureter from outside, and that injury is postrenal. Diarrhea, vomiting or a fistula would point to a prerenal cause, because they lose fluid.\n**C. למטופל שחמת כבד מתקדמת.** In liver failure the albumin is low, so fluid leaves the vessels and too little blood reaches the kidneys.\n**D. מאובחן עם דלקת בשתן מזה שבוע.** Urinary infection that involves the kidney as acute pyelonephritis is an infectious, intrinsic cause of acute kidney injury. It would suggest a prerenal mechanism if he developed septic shock, which redistributes the extracellular volume and lowers renal perfusion.\n\nTrap: It is tempting to link a bowel problem with dehydration. But what severe constipation can do is block the urine with an impacted stool.\n\nReference · Hazzard 8e, ch. 83, pp. 1279, 1281–1282, Table 83-1; Harrison 22e, p. 2377.",
     "ref": "Hazzard 8e · p. 1281 · Table 83-1",
     "images": [],
     "topic": 83,
@@ -237833,14 +237833,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". למטופל עצירות קשה.** Compression of a ureter from outside the urinary tract is a postrenal cause of kidney injury."
+          "body": ". למטופל עצירות קשה.** An impacted stool can press on the ureter from outside, and that injury is postrenal. Diarrhea, vomiting or a fistula would point to a prerenal cause, because they lose fluid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". למטופל שחמת כבד מתקדמת.** The key mechanism is reduced blood flow to the kidneys. Cirrhosis can cause this through redistribution of fluid outside the effective circulation."
+          "body": ". למטופל שחמת כבד מתקדמת.** In liver failure the albumin is low, so fluid leaves the vessels and too little blood reaches the kidneys."
         }
       ],
       [
@@ -237876,7 +237876,7 @@
         ]
       },
       {
-        "text": "\nTrap: Constipation can harm the kidneys even without dehydration if an impacted stool mass blocks urine flow.\n\nReference · Hazzard 8e, ch. 83, pp. 1279, 1281, Table 83-1; Harrison 22e, p. 2377."
+        "text": "\nTrap: It is tempting to link a bowel problem with dehydration. But what severe constipation can do is block the urine with an impacted stool.\n\nReference · Hazzard 8e, ch. 83, pp. 1279, 1281–1282, Table 83-1; Harrison 22e, p. 2377."
       }
     ]
   },
@@ -528663,7 +528663,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Doubling of the urine albumin-to-creatinine ratio exceeds expected variability. The rise from 140 to 295 mg/g qualifies even within the moderately increased category.**\n\n**A. The rise in albuminuria exceeds usual variation.** Doubling his previous ratio gives 280 mg/g, which the confirmed value of 295 mg/g exceeds.\n**B. The fall in eGFR exceeds usual variation.** His filtration rate has dropped by 9 from 50 while treatment remains unchanged.\n**C. His albuminuria is now severely increased.** The severe category starts above 300 mg/g, so 295 mg/g remains in the moderate category.\n**D. His chronic kidney disease remains at stage 3a.** The boundary is 45 mL/min/1.73 m², so the fall to 41 places him in stage 3b.\n\nTrap: The fall in eGFR crosses a stage boundary but is only 18%, short of the change above 20% that exceeds expected variability.\n\nReference · Hazzard 8e, ch. 83, pp. 1278–1279, Figure 83-1. KDIGO 2024 chronic kidney disease guideline, practice points 2.1.3–2.1.5, PDF pp. 40 and 81–82.",
+    "explanation": "**Doubling of the urine albumin-to-creatinine ratio exceeds expected variability. The rise from 140 to 295 mg/g qualifies even within the moderately increased category.**\n\n**A. The rise in albuminuria exceeds usual variation.** Doubling his previous ratio gives 280 mg/g, which the confirmed value of 295 mg/g exceeds.\n**B. The fall in eGFR exceeds usual variation.** The fall from 50 to 41 is 18%. Only a change above 20% exceeds the usual variation, so a value below 40 would have counted.\n**C. His albuminuria is now severely increased.** The severe category starts above 300 mg/g, so 295 mg/g remains in the moderate category.\n**D. His chronic kidney disease remains at stage 3a.** The boundary is 45 mL/min/1.73 m², so the fall to 41 places him in stage 3b.\n\nTrap: It is tempting to act on the eGFR, because it crossed the line from stage 3a to stage 3b. But a stage line is not a measure of change, and the albumin ratio is what more than doubled.\n\nReference · Hazzard 8e, ch. 83, pp. 1278–1279, Figure 83-1. KDIGO 2024 chronic kidney disease guideline, practice points 2.1.3–2.1.5, PDF pp. 40 and 81–82.",
     "ref": "Hazzard 8e, ch. 83, pp. 1278–1279, Figure 83-1. KDIGO 2024 chronic kidney disease guideline, practice points 2.1.3–2.1.5, PDF pp. 40 and 81–82",
     "images": [],
     "topic": 24,
@@ -528692,7 +528692,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The fall in eGFR exceeds usual variation.** His filtration rate has dropped by 9 from 50 while treatment remains unchanged."
+          "body": ". The fall in eGFR exceeds usual variation.** The fall from 50 to 41 is 18%. Only a change above 20% exceeds the usual variation, so a value below 40 would have counted."
         }
       ],
       [
@@ -528735,7 +528735,7 @@
         ]
       },
       {
-        "text": "\nTrap: The fall in eGFR crosses a stage boundary but is only 18%, short of the change above 20% that exceeds expected variability.\n\nReference · Hazzard 8e, ch. 83, pp. 1278–1279, Figure 83-1. KDIGO 2024 chronic kidney disease guideline, practice points 2.1.3–2.1.5, PDF pp. 40 and 81–82."
+        "text": "\nTrap: It is tempting to act on the eGFR, because it crossed the line from stage 3a to stage 3b. But a stage line is not a measure of change, and the albumin ratio is what more than doubled.\n\nReference · Hazzard 8e, ch. 83, pp. 1278–1279, Figure 83-1. KDIGO 2024 chronic kidney disease guideline, practice points 2.1.3–2.1.5, PDF pp. 40 and 81–82."
       }
     ],
     "content_changed": true
@@ -652590,7 +652590,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange kidney biopsy because nephrotic syndrome developing fewer than 5 years after diabetes was discovered is atypical.**\n\n**A. Give empiric corticosteroids.** Stable creatinine argues against rapidly progressive glomerulonephritis requiring treatment before the diagnosis is clear.\n**B. Start an angiotensin receptor blocker.** This treatment may protect his kidneys but should not delay investigation for another glomerular disease.\n**C. Arrange kidney biopsy.** Heavy proteinuria, edema and low albumin after only three years of known diabetes warrant tissue diagnosis.\n**D. Order serologic tests.** These tests can accompany referral but cannot replace tissue examination when the cause remains uncertain.\n\nTrap: An angiotensin receptor blocker can lower proteinuria without identifying its cause.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1286.",
+    "explanation": "**Arrange kidney biopsy because nephrotic syndrome developing fewer than 5 years after diabetes was discovered is atypical.**\n\n**A. Give empiric corticosteroids.** Stable creatinine argues against rapidly progressive glomerulonephritis requiring treatment before the diagnosis is clear.\n**B. Start an angiotensin receptor blocker.** This treatment may protect his kidneys but should not delay investigation for another glomerular disease.\n**C. Arrange kidney biopsy.** Heavy proteinuria, edema and low albumin after only three years of known diabetes warrant tissue diagnosis.\n**D. Order serologic tests.** Many clinicians defer other tests until the biopsy has shown the cause. Only in membranous nephropathy may a biopsy be unnecessary: with a positive phospholipase A2 receptor antibody, normal creatinine and no other cause. His diabetes is another possible cause.\n\nTrap: An angiotensin receptor blocker can lower proteinuria without identifying its cause.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1286. Harrison 22e, p. 2423.",
     "ref": "Hazzard 8e, Ch. 83, pp. 1284–1286",
     "images": [],
     "topic": 87,
@@ -652633,7 +652633,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Order serologic tests.** These tests can accompany referral but cannot replace tissue examination when the cause remains uncertain."
+          "body": ". Order serologic tests.** Many clinicians defer other tests until the biopsy has shown the cause. Only in membranous nephropathy may a biopsy be unnecessary: with a positive phospholipase A2 receptor antibody, normal creatinine and no other cause. His diabetes is another possible cause."
         }
       ]
     ],
@@ -652662,7 +652662,7 @@
         ]
       },
       {
-        "text": "\nTrap: An angiotensin receptor blocker can lower proteinuria without identifying its cause.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1286."
+        "text": "\nTrap: An angiotensin receptor blocker can lower proteinuria without identifying its cause.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1286. Harrison 22e, p. 2423."
       }
     ]
   },
@@ -688023,7 +688023,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Tumor lysis syndrome best explains his acute kidney injury. Potassium, phosphate and uric acid rose together soon after lymphoma treatment.**\n\n**A. Tumor lysis syndrome from his treatment.** Chemotherapy can rapidly break down a bulky lymphoma, releasing cell contents that injure the kidneys.\n**B. Lymphomatous infiltration of both kidneys.** Infiltration can impair kidney function before treatment but fits this abrupt metabolic pattern less well.\n**C. Injury from the iodinated contrast medium.** Age and diabetes increase his risk, but this exposure alone poorly explains the marked hyperuricemia and hyperphosphatemia.\n**D. Obstruction of both ureters by large nodes.** Look for dilation of both ureters without bladder retention if a pelvic mass is obstructing drainage.\n\nTrap: The timing of the contrast study could explain a creatinine rise. Check the other results before assigning the cause.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282",
+    "explanation": "**Tumor lysis syndrome best explains his acute kidney injury. Potassium, phosphate and uric acid rose together soon after lymphoma treatment.**\n\n**A. Tumor lysis syndrome from his treatment.** Chemotherapy can rapidly break down a bulky lymphoma, releasing cell contents that injure the kidneys.\n**B. Lymphomatous infiltration of both kidneys.** Infiltration can impair kidney function before treatment but fits this abrupt metabolic pattern less well.\n**C. Injury from the iodinated contrast medium.** Age and diabetes increase his risk, but this exposure alone poorly explains the marked hyperuricemia and hyperphosphatemia.\n**D. Obstruction of both ureters by large nodes.** Blocked ureters would raise the creatinine but would not explain phosphate of 7.8 mg/dL and uric acid of 12 mg/dL two days after chemotherapy. Suspect the nodes when both ureters are dilated and the bladder does not retain urine.\n\nTrap: It is tempting to blame the contrast, because he is old, has diabetes and was scanned 4 days ago. But potassium, phosphate and uric acid that rise together during lymphoma treatment mark tumor lysis.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282",
     "ref": "Hazzard 8e, Ch. 83, pp. 1281–1282",
     "images": [],
     "topic": 83,
@@ -688063,7 +688063,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obstruction of both ureters by large nodes.** Look for dilation of both ureters without bladder retention if a pelvic mass is obstructing drainage."
+          "body": ". Obstruction of both ureters by large nodes.** Blocked ureters would raise the creatinine but would not explain phosphate of 7.8 mg/dL and uric acid of 12 mg/dL two days after chemotherapy. Suspect the nodes when both ureters are dilated and the bladder does not retain urine."
         }
       ]
     ],
@@ -688092,7 +688092,7 @@
         ]
       },
       {
-        "text": "\nTrap: The timing of the contrast study could explain a creatinine rise. Check the other results before assigning the cause.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282"
+        "text": "\nTrap: It is tempting to blame the contrast, because he is old, has diabetes and was scanned 4 days ago. But potassium, phosphate and uric acid that rise together during lymphoma treatment mark tumor lysis.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282"
       }
     ]
   },
@@ -709456,7 +709456,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Evaluate for cancer because new membranous nephropathy in an older adult can be a paraneoplastic presentation.**\n\n**A. High-dose prednisone.** Immunosuppression is considered for primary membranous nephropathy with high risk. A cancer behind it must be sought first, because treating the cancer can clear the proteinuria.\n**B. Repeat kidney biopsy.** The histology is already clear. A repeat biopsy would help if the course did not fit the diagnosis or kidney function fell quickly.\n**C. Renal vein Doppler ultrasonography.** Renal vein thrombosis complicates nephrotic syndrome and causes flank pain, blood in the urine or a swollen leg. She has none of these.\n**D. Cancer evaluation.** Membranous nephropathy and minimal change disease are among the causes of nephrotic syndrome that are paraneoplastic syndromes. With membranous nephropathy shown on biopsy, a malignancy work-up should be considered.\n\nTrap: High-dose prednisone would treat a renal manifestation before looking for a possible underlying cancer.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1285.",
+    "explanation": "**Evaluate for cancer because new membranous nephropathy in an older adult can be a paraneoplastic presentation.**\n\n**A. High-dose prednisone.** Immunosuppression is for primary membranous nephropathy with proteinuria that persists. Hers is new, and a cancer behind it has not been looked for.\n**B. Repeat kidney biopsy.** The histology is already clear. A repeat biopsy would help if the course did not fit the diagnosis or kidney function fell quickly.\n**C. Renal vein Doppler ultrasonography.** Membranous nephropathy has the highest reported rate of renal vein thrombosis, but nothing in her case points to a clot. Doppler would fit if a clot were suspected, because it shows reduced or absent flow in the vein.\n**D. Cancer evaluation.** Membranous nephropathy and minimal change disease are among the causes of nephrotic syndrome that are paraneoplastic syndromes. With membranous nephropathy shown on biopsy, a malignancy work-up should be considered.\n\nTrap: High-dose prednisone would treat a renal manifestation before looking for a possible underlying cancer.\n\nReference · Hazzard 8e, Ch. 83, pp. 1283–1285. Harrison 22e, p. 2423.",
     "ref": "Hazzard 8e, Ch. 83, pp. 1284–1285",
     "images": [],
     "topic": 87,
@@ -709478,7 +709478,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". High-dose prednisone.** Immunosuppression is considered for primary membranous nephropathy with high risk. A cancer behind it must be sought first, because treating the cancer can clear the proteinuria."
+          "body": ". High-dose prednisone.** Immunosuppression is for primary membranous nephropathy with proteinuria that persists. Hers is new, and a cancer behind it has not been looked for."
         }
       ],
       [
@@ -709492,7 +709492,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Renal vein Doppler ultrasonography.** Renal vein thrombosis complicates nephrotic syndrome and causes flank pain, blood in the urine or a swollen leg. She has none of these."
+          "body": ". Renal vein Doppler ultrasonography.** Membranous nephropathy has the highest reported rate of renal vein thrombosis, but nothing in her case points to a clot. Doppler would fit if a clot were suspected, because it shows reduced or absent flow in the vein."
         }
       ],
       [
@@ -709528,7 +709528,7 @@
         ]
       },
       {
-        "text": "\nTrap: High-dose prednisone would treat a renal manifestation before looking for a possible underlying cancer.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1285."
+        "text": "\nTrap: High-dose prednisone would treat a renal manifestation before looking for a possible underlying cancer.\n\nReference · Hazzard 8e, Ch. 83, pp. 1283–1285. Harrison 22e, p. 2423."
       }
     ],
     "content_changed": true
@@ -710387,7 +710387,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Stop omeprazole first because white cell casts and a subacute rise in creatinine suggest drug-induced interstitial nephritis.**\n\n**A. Stop the proton pump inhibitor.** Proton pump inhibitors are common culprits even when the patient has used the drug for a long time.\n**B. Stop the renin-angiotensin system blocker.** His stable lisinopril regimen fits the inflammatory urine findings less well than omeprazole.\n**C. Start oral corticosteroid drug therapy.** Steroids may help when started within 14 days of symptoms, but removing the offending drug comes first.\n**D. Order a kidney tissue biopsy.** Consider biopsy if diagnostic uncertainty would change treatment after withdrawing the likely culprit.\n\nTrap: Stopping the renin-angiotensin system blocker overlooks white cell casts and a familiar cause of interstitial inflammation.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1287.",
+    "explanation": "**Stop omeprazole first because white cell casts and a subacute rise in creatinine suggest drug-induced interstitial nephritis.**\n\n**A. Stop the proton pump inhibitor.** Proton pump inhibitors are common culprits even when the patient has used the drug for a long time.\n**B. Stop the renin-angiotensin system blocker.** Suspect lisinopril when creatinine rises within days to weeks after it is started. He has taken it unchanged for two years, and white cell casts point to interstitial nephritis.\n**C. Start oral corticosteroid drug therapy.** Steroids improved the outcome when they were started within 14 days of the first symptoms, and his began three weeks ago. Removing the offending drug comes first.\n**D. Order a kidney tissue biopsy.** Consider biopsy if diagnostic uncertainty would change treatment after withdrawing the likely culprit.\n\nTrap: It is tempting to clear omeprazole, because he has taken it for two years. But when no drug is new, a proton pump inhibitor taken for a long time is the one to suspect.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1288.",
     "explanationParts": [
       {
         "text": "**Stop omeprazole first because white cell casts and a subacute rise in creatinine suggest drug-induced interstitial nephritis.**\n"
@@ -710413,7 +710413,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping the renin-angiotensin system blocker overlooks white cell casts and a familiar cause of interstitial inflammation.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1287."
+        "text": "\nTrap: It is tempting to clear omeprazole, because he has taken it for two years. But when no drug is new, a proton pump inhibitor taken for a long time is the one to suspect.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1288."
       }
     ],
     "optionRationales": [
@@ -710428,14 +710428,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the renin-angiotensin system blocker.** His stable lisinopril regimen fits the inflammatory urine findings less well than omeprazole."
+          "body": ". Stop the renin-angiotensin system blocker.** Suspect lisinopril when creatinine rises within days to weeks after it is started. He has taken it unchanged for two years, and white cell casts point to interstitial nephritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start oral corticosteroid drug therapy.** Steroids may help when started within 14 days of symptoms, but removing the offending drug comes first."
+          "body": ". Start oral corticosteroid drug therapy.** Steroids improved the outcome when they were started within 14 days of the first symptoms, and his began three weeks ago. Removing the offending drug comes first."
         }
       ],
       [
@@ -710578,7 +710578,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Begin advance care planning now that he has stage 4 kidney disease, while he still feels well.**\n\n**A. Begin kidney transplant workup.** Transplantation is one option to discuss alongside dialysis and medical management before choosing a path.\n**B. Arrange outpatient hospice care.** Hospice is relevant near the end of life, whereas he is clinically stable.\n**C. Maintain current kidney therapy.** Continue measures that delay kidney failure while making plans for possible progression.\n**D. Begin advance care planning.** At stages 4 and 5, review treatment options, prognosis and expected quality of life with him.\n\nTrap: Maintaining current therapy alone leaves his wishes unknown if kidney function worsens suddenly.\n\nReference · Hazzard 8e, Ch. 83, p. 1297.",
+    "explanation": "**Begin advance care planning now that he has stage 4 kidney disease, while he still feels well.**\n\n**A. Begin kidney transplant workup.** A workup comes after he has heard all the options and chosen a transplant. Consider planning one once the glomerular filtration rate falls below 15 to 20 mL/min per 1.73 m2, or when the two-year risk of kidney replacement therapy exceeds 40%.\n**B. Arrange outpatient hospice care.** Hospice is relevant near the end of life, whereas he is clinically stable.\n**C. Maintain current kidney therapy.** Continue measures that delay kidney failure while making plans for possible progression.\n**D. Begin advance care planning.** At stages 4 and 5, review treatment options, prognosis and expected quality of life with him.\n\nTrap: Maintaining current therapy alone leaves his wishes unknown if kidney function worsens suddenly.\n\nReference · Hazzard 8e, Ch. 83, p. 1297. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.3.",
     "explanationParts": [
       {
         "text": "**Begin advance care planning now that he has stage 4 kidney disease, while he still feels well.**\n"
@@ -710604,7 +710604,7 @@
         ]
       },
       {
-        "text": "\nTrap: Maintaining current therapy alone leaves his wishes unknown if kidney function worsens suddenly.\n\nReference · Hazzard 8e, Ch. 83, p. 1297."
+        "text": "\nTrap: Maintaining current therapy alone leaves his wishes unknown if kidney function worsens suddenly.\n\nReference · Hazzard 8e, Ch. 83, p. 1297. KDIGO Chronic Kidney Disease guideline 2024, practice point 5.4.3."
       }
     ],
     "optionRationales": [
@@ -710612,7 +710612,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin kidney transplant workup.** Transplantation is one option to discuss alongside dialysis and medical management before choosing a path."
+          "body": ". Begin kidney transplant workup.** A workup comes after he has heard all the options and chosen a transplant. Consider planning one once the glomerular filtration rate falls below 15 to 20 mL/min per 1.73 m2, or when the two-year risk of kidney replacement therapy exceeds 40%."
         }
       ],
       [
@@ -822638,7 +822638,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Duplex ultrasound scans the renal arteries and measures kidney size, and neither medications nor the level of kidney function affects it.**\n\n**A. Magnetic resonance angiography.** Nephrogenic systemic fibrosis has been reported after gadolinium exposure in patients with kidney disease.\n**B. Computed tomographic angiography.** The contrast used for this test makes impaired renal function relevant to its safety.\n**C. Duplex ultrasound scanning.** The main limitation is the technical skill required for a reliable study.\n**D. Radionuclide scan with an angiotensin-converting enzyme inhibitor.** The reliability of this test in patients with azotemia has not been established.\n\nTrap: Magnetic resonance angiography using gadolinium still requires attention to kidney function.\n\nReference · Hazzard 8e, Ch. 83, p. 1288.",
+    "explanation": "**Duplex ultrasound scans the renal arteries and measures kidney size, and neither medications nor the level of kidney function affects it.**\n\n**A. Magnetic resonance angiography.** Magnetic resonance angiography screens well and is less invasive than an arteriogram. But kidney function limits it: nephrogenic systemic fibrosis has been reported after gadolinium in chronic kidney disease.\n**B. Computed tomographic angiography.** Computed tomographic angiography is highly accurate. But kidney function limits it too, because the contrast can harm the kidneys in chronic kidney disease.\n**C. Duplex ultrasound scanning.** The main limitation is the technical skill required for a reliable study.\n**D. Radionuclide scan with an angiotensin-converting enzyme inhibitor.** A positive scan predicts that the blood pressure will improve after the artery is opened. But the scan has not been evaluated in patients with azotemia.\n\nTrap: It is tempting to choose computed tomographic angiography, because it is so accurate. But the question is which test does not depend on the kidneys, and that one needs contrast.\n\nReference · Hazzard 8e, Ch. 83, p. 1288.",
     "ref": "Hazzard 8e, Ch. 83, p. 1288",
     "images": [],
     "topic": 24,
@@ -822657,14 +822657,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Magnetic resonance angiography.** Nephrogenic systemic fibrosis has been reported after gadolinium exposure in patients with kidney disease."
+          "body": ". Magnetic resonance angiography.** Magnetic resonance angiography screens well and is less invasive than an arteriogram. But kidney function limits it: nephrogenic systemic fibrosis has been reported after gadolinium in chronic kidney disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Computed tomographic angiography.** The contrast used for this test makes impaired renal function relevant to its safety."
+          "body": ". Computed tomographic angiography.** Computed tomographic angiography is highly accurate. But kidney function limits it too, because the contrast can harm the kidneys in chronic kidney disease."
         }
       ],
       [
@@ -822678,7 +822678,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Radionuclide scan with an angiotensin-converting enzyme inhibitor.** The reliability of this test in patients with azotemia has not been established."
+          "body": ". Radionuclide scan with an angiotensin-converting enzyme inhibitor.** A positive scan predicts that the blood pressure will improve after the artery is opened. But the scan has not been evaluated in patients with azotemia."
         }
       ]
     ],
@@ -822707,7 +822707,7 @@
         ]
       },
       {
-        "text": "\nTrap: Magnetic resonance angiography using gadolinium still requires attention to kidney function.\n\nReference · Hazzard 8e, Ch. 83, p. 1288."
+        "text": "\nTrap: It is tempting to choose computed tomographic angiography, because it is so accurate. But the question is which test does not depend on the kidneys, and that one needs contrast.\n\nReference · Hazzard 8e, Ch. 83, p. 1288."
       }
     ],
     "examForm": "fact"
