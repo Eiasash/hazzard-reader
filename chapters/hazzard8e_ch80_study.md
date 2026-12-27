@@ -70,10 +70,11 @@ Figure 80-1 (p. 1230): normal lung aging compared with a reduced peak and an acc
 | Low TLC, FRC and DLCO, normal ratio | **Fibrosis** |
 | Low TLC, normal DLCO, lost height or a round back | **A small, stiff chest** |
 | FVC falls by 10% or more when he lies down | **A weak diaphragm** |
-| Low DLCO, normal volumes and ratio | **Anemia or the vessels:** pulmonary hypertension, emboli |
 | Low FVC, normal TLC, high RV | **Trapped air** |
 | Low FRC, normal TLC | **Obesity** |
 | Emphysema, and the ratio turns normal while DLCO falls | **Fibrosis has joined it:** CT |
+
+**DLCO is low, volumes and ratio are normal:** think of anemia and of the vessels of the lung (pulmonary hypertension, emboli).
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard pp. 1230–1231</a>; <a href="?chapter=81#p1242">Ch. 81, p. 1242</a>; Harrison 22e, pp. 2205–2207, 2262; GOLD, 2027; ATS and ERS spirometry standard, 2019; ATS and ERS statement on fibrosis with emphysema, 2022.</p>
 
@@ -187,11 +188,13 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 | What | Why and how |
 |---|---|
 | **No smoke, no dirty air** | They damage the lung and speed up the loss. Who stops smoking slows it again, the earlier the better. |
-| **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent. **Now, in Israel:** one dose of the 20-valent instead of both, from 65, or from 18 with a chronic lung disease. Who had an older vaccine gets it too, at least a year later. RSV once, possible from age 60, or from 18 with a disease such as COPD. |
+| **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent. |
 | **Less belly fat** | The diaphragm moves more easily. |
 | **A straight spine** | Broken vertebrae make the chest smaller. **Treat the osteoporosis,** also when the back does not hurt. |
 | **A treated heart** | Lung and heart work together: treat heart failure. |
 | **Rehabilitation** | After an acute illness, for every old patient with a chronic heart or lung disease. He recovers slowly, and often not in full. |
+
+**Vaccines now, in Israel:** against pneumococcus one dose of the 20-valent instead of both, from 65, or from 18 with a chronic lung disease. Who had an older vaccine gets it too, at least a year later. RSV once, possible from age 60, or from 18 with a disease such as COPD.
 
 **A big belly, breathless on the stairs, and normal tests of lung and heart:** the treatment is to lose some weight and train his strength, so that he keeps his muscle. It is not an inhaler.
 
