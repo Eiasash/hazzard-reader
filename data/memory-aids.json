@@ -21240,12 +21240,12 @@
             "title": "",
             "items": [
               "Weakness, weight loss, low sodium and high potassium: expect a reduced response to ACTH. Asked in 2020.",
-              "With adrenal insufficiency, triple the usual dose during a febrile illness. Asked in 2023.",
+              "With adrenal insufficiency, triple the usual dose during a febrile illness. Asked in 2023. Now double is usually enough.",
               "Suspect it when long steroid treatment was stopped abruptly, or after severe hypotension in a patient on an anticoagulant."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1531",
+        "source": "Hazzard 8e, p1531; European Society of Endocrinology/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -21269,8 +21269,9 @@
             "title": "",
             "items": [
               "On prednisone 5 mg for months, raise the dose during a febrile illness. Asked in 2026.",
+              "Now, in a febrile illness, raise a lower dose to hydrocortisone 40 mg or prednisone 10 mg a day in all. From that dose up, usually no increase.",
               "Shock after an injury in a patient who takes prednisone calls for intravenous hydrocortisone. Asked in 2022.",
-              "Trap: intensive care and major surgery need stress doses, whatever the maintenance dose."
+              "Trap: intensive care and major surgery need stress doses, also above prednisone 10 mg a day. Now, from prednisone 50 mg a day, usually no further increase."
             ]
           }
         ],
@@ -21291,10 +21292,10 @@
       },
       {
         "title": "Adrenal incidentaloma",
-        "mnemonic": "Under 10 Hounsfield units clears an adrenal mass. Over 4 cm is suspicious.",
+        "mnemonic": "Homogeneous and 10 Hounsfield units or less without contrast: the adrenal mass is benign, now at any size. A denser one over 4 cm is suspicious.",
         "page": "1526, 1532",
         "groups": [],
-        "source": "Hazzard 8e, p1532",
+        "source": "Hazzard 8e, p1532; ESE/ENSAT guideline, 2023",
         "tested": [],
         "revisionGroup": "Adrenal"
       },
@@ -21437,19 +21438,19 @@
       },
       {
         "title": "Vitamin D deficiency",
-        "mnemonic": "Vitamin D above 20 is enough for most. The frail need above 30.",
+        "mnemonic": "An older patient is short of vitamin D below 30. For bone in the general population, above 20 is enough.",
         "page": "1526, 1539–1540",
         "groups": [
           {
             "title": "",
             "items": [
-              "Measure 25-hydroxyvitamin D. Above 20 ng/mL is sufficient for bone, and below 12 ng/mL is a deficiency.",
+              "Measure 25-hydroxyvitamin D. For the exam, below 30 ng/mL is deficiency in an older patient. Now no cut-off is agreed.",
               "For a frail patient at high risk of falls or fractures, the American Geriatrics Society wants more than 30 ng/mL.",
               "Up to 4000 IU a day is safe. The first sign of too much is calcium in the urine."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1539–1540; American Geriatrics Society consensus, 2014",
+        "source": "Hazzard 8e, p1526, 1539–1540; American Geriatrics Society consensus, 2014; Endocrine Society, 2024",
         "tested": [],
         "revisionGroup": "Calcium, Parathyroid, Vitamin D"
       },
@@ -22257,7 +22258,7 @@
       },
       {
         "title": "RA evaluation and imaging",
-        "mnemonic": "After ten years of disease, film the neck before you intubate.",
+        "mnemonic": "After ten years of disease, warn the anesthetist about the neck.",
         "page": "1611–1613",
         "groups": [
           {
@@ -22334,7 +22335,7 @@
             "title": "",
             "items": [
               "Before an anti-TNF drug, do a Mantoux test for latent tuberculosis. Asked in 2024.",
-              "Trap: from age 65, a JAK inhibitor is now used only when no other drug suits."
+              "Trap: now give a JAK inhibitor only after weighing heart, cancer and clot risks, highest from age 65 and in smokers."
             ]
           }
         ],
@@ -23486,8 +23487,8 @@
             "title": "",
             "items": [
               "Weakness and decline without fever or urinary symptoms, with E. coli in the culture, gets no antibiotic. Asked in 2026.",
-              "Culture without complaints only before an invasive urologic procedure, such as cystoscopy for a suspected bladder mass. Asked in 2022. Again in 2023.",
-              "Before an elective nephrostomy change, take a culture even without symptoms. Now only if infection is suspected. Asked in 2021."
+              "Culture without complaints only before a urologic procedure that injures the mucosa, such as cystoscopy with tissue taken from a suspected bladder mass. Asked in 2022. Again in 2023.",
+              "Before an elective nephrostomy change, take a culture even without symptoms. Now, before a nephrostomy is placed, only if infection is suspected. Asked in 2021."
             ]
           }
         ],
@@ -23548,7 +23549,7 @@
           {
             "title": "",
             "items": [
-              "In a febrile nursing-home resident, gross hematuria or urinary retention points to the urinary tract. Asked in 2020.",
+              "In a febrile nursing-home resident, new visible blood in the urine points to the urinary tract. The key also took retention and cloudy urine, against the book. Asked in 2020.",
               "Loeb without a catheter: acute dysuria alone, or fever plus a new urinary sign.",
               "With a catheter: fever, rigors, new delirium or costovertebral angle tenderness."
             ]

@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1086",
+      "date": "2026-12-27",
+      "changes": [
+        "Rheumatoid Arthritis, Back Pain, Endocrine Disorders and Urinary Tract Infections are matched: the page, the past questions and the practice questions give the same rule.",
+        "Each rewritten explanation says why the other choices do not fit this patient. One practice question is clearer: the woman with aching shoulders has swollen shoulders, which is what makes it rheumatoid arthritis."
+      ]
+    },
+    {
       "version": "v1085",
       "date": "2026-12-27",
       "changes": [
