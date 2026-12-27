@@ -377627,12 +377627,6 @@
       "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
       "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d"
     },
-    "study/80s/row/ae989bf39e2fd5ed0739@58bfe4f77791e8c0d2a26309a963630dcea762ed0e0faa60ad08c655311e1cc9": {
-      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "In IPF studies Study 1 Study",
-      "sha256": "792cf72b52aff433c423acf17732806c5098cc05c10ccf8d576b48486ac17175"
-    },
     "study/80s/row/fcd7190d5d2c47af2b32@473e666f4f2fcd8377bfaa4a0bdc236e62a9128493625544220a95f23716584f": {
       "source": "Hazzard 8e",
       "locator": "p. 1231",
@@ -392491,24 +392485,6 @@
       "firstSix": "In another study the Chemotherapy Risk",
       "sha256": "258dd089031b898b1974cbb46cc6d57e1672127958885382ce8419dff56381c8"
     },
-    "study/88s/row/a6315710d7cc92321842@655ccd169316b8ec3058b762939a41d1dc78b6a63508957412cf45125b7379b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "Pain Cancer-related pain is experienced by",
-      "sha256": "38a0f498b91a27625eb340ca3ed590a61d2f929a0c6660bfb5861d5c95041234"
-    },
-    "study/88s/row/a6315710d7cc92321842@a25d760836362cd291d3c111badd94c9791888589d6ca34712daf40f7f12cb3b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "More commonly nonpharmacologic interventions are used",
-      "sha256": "5f398361500e5f363da5a2a47134ae2916672cc724211f9a2b4a21172a49aa51"
-    },
-    "study/88s/row/a6315710d7cc92321842@e4b0ea8e35480fd42334b43b055dd586a52e16b2f77186204917312e152840ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1392",
-      "firstSix": "In one systematic review the prevalence",
-      "sha256": "a51a9b4de6d5db1cebd89357c3c932d3b3c4d479a8a892a901e473c6636fee3b"
-    },
     "study/88s/row/d0db1a2797f0b11a4c4c@364a88e242ba2002a80f39c7e0934d101499e163907a29609ef8d44c4eb36010": {
       "source": "subspecialty/2021_paper.pdf",
       "locator": "PDF p. 28",
@@ -399049,24 +399025,6 @@
       "locator": "p. 1499",
       "firstSix": "Asymptomatic patients with low burden of",
       "sha256": "c78bc8796139ad90d9836b774383b3b6c64c5fecacb4a980860d5d8a937cf86b"
-    },
-    "study/96s/row/04cdb33ef865c53fc441@d2cc8e6563c73a4c845131aca50a8575d07be1550c9e1f914b445751b1eac21b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1521",
-      "firstSix": "As a result these bleeding risk",
-      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
-    },
-    "study/96s/row/04cdb33ef865c53fc441@e0445f00a3391d7421247ff6b8e64686f3c3a489b94fce4721e678aeae95fc86": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Risk of bleeding on anticoagulation is",
-      "sha256": "f571460c6bed51cad6e24d7bdf2129b9e736bf2a92be1b92c5f3789b9c6b0bb1"
-    },
-    "study/96s/row/04cdb33ef865c53fc441@fce92cac0a1bb3e0096566a032004a161c87df8a53b0bb8b68e1a124d34b33b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1521",
-      "firstSix": "As a result these bleeding risk",
-      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
     },
     "study/96s/row/1cd2990b7a477befede6@2856a106139f318b9d4e9aa06c721ad9c15b2650312ca8bd9cbed656265e48b0": {
       "source": "Hazzard 8e",
@@ -521952,12 +521910,6 @@
         }
       ]
     },
-    "study/96s/sentence/fc7d29233fd81db49a43@fc7d29233fd81db49a4370f1fd0779f80e3e303f251758ee678fa20eceaee40c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "Patients with malignancy have a four",
-      "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
-    },
     "study/96s/sentence/f686efb676db8aa6faa1@f686efb676db8aa6faa1cc6ebc6ca732ce39ce823d395623259555ad838e4958": {
       "source": "Hazzard 8e",
       "locator": "p. 1518",
@@ -584150,12 +584102,6 @@
         }
       ]
     },
-    "study/82s/row/7b53ac04f47eec5f87af@889f83fc93c7666d5f45793aa34ab3d24c82b887194ed510721c7d3b41f95861": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
-      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
-    },
     "study/82s/sentence/44106301410897a0ab35@44106301410897a0ab35197513a117fb8b2d4e426f015efcb94d9afc838e7120": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
       "locator": "PDF p. 7",
@@ -584204,12 +584150,6 @@
         }
       ]
     },
-    "study/82s/row/1afe4de6ed68ace2fb62@f4ac59db157f784e82f875a80331b5cff9fbb73298c6524644d06e8a96aa668d": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Above-knee amputation128 Non-GFR determinants of SCr",
-      "sha256": "ffb955255889fead40b3717c3de27fc87ec6517e2a9f2a0053280ea94c911460"
-    },
     "study/82s/sentence/2ce1781228a8128cf470@2ce1781228a8128cf470f3163030a8391e51b9a12c07e1ba74d0e3e6bf800073": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
       "locator": "PDF p. 44",
@@ -584247,32 +584187,6 @@
       "locator": "PDF p. 38",
       "firstSix": "Constipation reduces K excretion by the",
       "sha256": "735852640fb512305b94cec7e8ff32cb925884d622d0637ed32d6267afe6c501"
-    },
-    "study/82s/row/1afe4de6ed68ace2fb62@01f45206c2f29e44951dd5704d3893ea723c9490b59cc627e562e291db3065c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "Using cystatin C as a measure",
-      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
-    },
-    "study/82s/row/b655eddd68424a8f7fff@2203d6e4787573305a6ad955455da788f7e905a7d1c8439d31f703fd3e909bd4": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1271",
-          "firstSix": "Severe hyperkalemia manifested as advanced degrees",
-          "sha256": "68bb8759d4f77f3c6df116d492c63bd596047eb30bded2d80a6acb50d55c6a9e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1271",
-          "firstSix": "Intravenous calcium gluconate will stabilize the",
-          "sha256": "6816721873d200b7ed5decad1f2d441b1f5645487b5821ebbd8003e92cd04a5b"
-        }
-      ]
     },
     "study/82s/row/3dc26a781292919d9499@65b1d6a3de443c0b9f19ff41cdfee7d7a2d1ea2f1383f145222710cd06fc18cb": {
       "source": "Hazzard 8e",
@@ -584458,26 +584372,6 @@
         }
       ]
     },
-    "study/82s/row/7b53ac04f47eec5f87af@48c76e7d1232879fc2340d0440dd588dea9105179218688e17f4f72ae63dff37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "The three options listed in order",
-      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3",
-      "also": [
-        {
-          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-          "locator": "PDF p. 15",
-          "firstSix": "2C Guideline 16.6.1a Hyperkalaemia STEP 3",
-          "sha256": "41287dcad91a5f941008c6f1b37de5ce67bb8640af2ba5903a98334ec09a9518"
-        },
-        {
-          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-          "locator": "PDF p. 107",
-          "firstSix": "Administration of SZC in the acute",
-          "sha256": "68adbc4f817db788352a10f56f75dc453bb5115d9b4d4234c36706d55a3e518c"
-        }
-      ]
-    },
     "study/82s/sentence/5b900d60af7e1334edd9@5b900d60af7e1334edd97634edd8fc443cfbf622ee498f7866959db40cbdc791": {
       "source": "Harrison 22e",
       "locator": "p. 361",
@@ -584537,12 +584431,6 @@
           "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
         }
       ]
-    },
-    "study/82s/row/b5e68798c16620b9eb96@a97089f2cf95be59b6a6c816044bb68e75222fce5ef3bdd0d45edfdd7ee35a75": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
     },
     "study/82s/sentence/efab63ee4b5c6f46e859@efab63ee4b5c6f46e8598d54e85b2d7f907f981975549827c3e2dcea11c8b5a8": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
@@ -584666,29 +584554,11 @@
       "firstSix": "Persistent abnormalities of serum potassium",
       "sha256": "73851be29bd14b17e2682a0cd40a1319c074c8fe3b98573ef96b9e7ed6cc0cbb"
     },
-    "study/82s/row/b655eddd68424a8f7fff@656854fbf967a93fb277f22a0f19fdd1b9c85956a7a7a6c229bf6d651fad9375": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "This effect is essentially immediate but",
-      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
-    },
     "question/mcq-0125d35f346669aaa64dd3a7/option/0@69c4b1f26bcb1058ebc2782287d25acf1c2b21b025e5db9ffa2ecd7181e2d182": {
       "source": "Hazzard 8e",
       "locator": "p. 1272",
       "firstSix": "This suggests that mesangial expansion is",
       "sha256": "6cd7faa18083ac95fdb701d2959beb42f1904d5f936e99b6cf1c4e1e1feb1f1a"
-    },
-    "study/82s/row/b5e68798c16620b9eb96@8a33e64fa1de4d3423baaed13152a95e14a8d0a954240fc11f3acbce43ffe4a3": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "The recommended dose is 10 units",
-      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908"
-    },
-    "study/82s/row/b5e68798c16620b9eb96@2d33224a4f2022f7b62fa15269576c763940f6f72acaaed6142eaaf64f359b68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "The three options listed in order",
-      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3"
     },
     "study/82s/row/0050329e19f0b807a2bb@b3001cf0d148147183e7c515fd85e1c465d56c72537061798588d1608f0ee321": {
       "source": "Harrison 22e",
@@ -584708,26 +584578,6 @@
       "firstSix": "Proteinuria is always a pathological finding",
       "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
     },
-    "study/82s/row/b5e68798c16620b9eb96@fb351246a30aac4ef19b8505e47a6173ab89d64318e877dc8db139eb9fbc4157": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "The recommended dose is 10 mL",
-      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 361",
-          "firstSix": "The effect of the infusion starts",
-          "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
-        },
-        {
-          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-          "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
-        }
-      ]
-    },
     "question/mcq-644ec3dbed6cc9d59591d245/option/0@4321cec4dc109cd52dd8040d00005ff09f1f35a93724f1f6d942ab44a047a483": {
       "source": "Hazzard 8e",
       "locator": "p. 1268",
@@ -584739,12 +584589,6 @@
       "locator": "p. 1268",
       "firstSix": "The bulk of the population loses",
       "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
-    },
-    "study/82s/row/1afe4de6ed68ace2fb62@556bbe349421926cf74aa62e14128ffa17c18970008c477d5a511110ad5a1f10": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 68",
-      "firstSix": "The combination of eGFRcr and eGFRcys",
-      "sha256": "27fcbe46f11592fe09a3d148acf7bdca40576eeeb0ebb545b313d8c7db7cb762"
     },
     "study/82s/row/3dc26a781292919d9499@921b945f4a7dbd2564c861d065b0d412c9ee708e9b3cee320523c0c9914291a3": {
       "source": "Hazzard 8e",
@@ -624451,6 +624295,834 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/104s/sentence/240bf6679260c434f49c@240bf6679260c434f49cd063ce73b992ebd719177685529a35d2bbef0c3d9e33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "In one study seniors surviving sepsis",
+      "sha256": "d13eb29c08cbd96f5638ac23496636f31b864c538722c160abd5401b0e633161"
+    },
+    "study/104s/sentence/378edabd195e4346b923@378edabd195e4346b923a2bd8b62f532ec9e3a5fea599e01ef92428b3e1507e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "This is particularly important in older",
+      "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
+    },
+    "study/104s/sentence/516cbd1c7448430dc8fb@516cbd1c7448430dc8fb550ee57cde92ed3c2bfe997a6779276c9aa043589038": {
+      "source": "Harrison 22e",
+      "locator": "p. 2320",
+      "firstSix": "To operationalize updated Sepsis-3 definitions consensus",
+      "sha256": "f7649703fe79e86cbce37762e79e439bcadcefba74d87346d8900253c44f1572"
+    },
+    "study/104s/sentence/6eba1a71a3ddf8910604@6eba1a71a3ddf89106041bac0cb28bfb49767f3018b5d41a36e4aa2fe2ad2b7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "In addition gram-negative bacilli usually from",
+      "sha256": "7a5a4de59b0f74ece6b7b430f2c6a407cb574b141195dee2248942c6ae33e892"
+    },
+    "study/104s/sentence/89977dcd616e15d55bb6@89977dcd616e15d55bb626b5bd92ea020b0ede2d40aaca0148bf0cb2db0d6794": {
+      "source": "Harrison 22e",
+      "locator": "p. 2320",
+      "firstSix": "To more rapidly screen patients for",
+      "sha256": "08ac02b1ddfe02fa7a3e6a3ad5e33e3234441db9ff9950ab70f94aaae9449483"
+    },
+    "study/104s/sentence/99b0354adb85a7e1ad1e@99b0354adb85a7e1ad1e451c220911d3ef8f63310101c8c0de7c253fb8ff9543": {
+      "source": "Harrison 22e",
+      "locator": "p. 2320",
+      "firstSix": "To operationalize updated Sepsis-3 definitions consensus",
+      "sha256": "f7649703fe79e86cbce37762e79e439bcadcefba74d87346d8900253c44f1572"
+    },
+    "study/104s/sentence/ae70a2d485e04e48ef14@ae70a2d485e04e48ef1411b7f9f0ebd27ed12b16d024ec855ba8e0a550d069d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2320",
+      "firstSix": "To operationalize updated Sepsis-3 definitions consensus",
+      "sha256": "f7649703fe79e86cbce37762e79e439bcadcefba74d87346d8900253c44f1572"
+    },
+    "study/80s/row/fc3e9218b7abb1bf18ee@58bfe4f77791e8c0d2a26309a963630dcea762ed0e0faa60ad08c655311e1cc9": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "In IPF studies Study 1 Study",
+      "sha256": "792cf72b52aff433c423acf17732806c5098cc05c10ccf8d576b48486ac17175"
+    },
+    "study/80s/row/fc3e9218b7abb1bf18ee@65e7ab369c3e543c224bf74b5699f9db884cd3382532eafb2edd26cbe991d9ee": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Adverse reactions leading to discontinuation were",
+      "sha256": "7bed06ae5a935631804adf9f9f43a7ff93e918af1f50bc78fa4b0de83e0c0918"
+    },
+    "study/80s/sentence/06110b810514cb8ce0ec@06110b810514cb8ce0ecdb193259f1e6a78639351e341040eb8689f9d53d4b33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "The total amount of air exhaled",
+      "sha256": "8ea9b3a745e8b79ceea62caf8b4bb7c2838fadad2b8c91aa2a7b3c13b9939cb6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1230",
+          "firstSix": "The patient maximally inhales and then",
+          "sha256": "e511009577ac95e578ffb568b24d35c81200047644de6d57d7295b288286399a"
+        }
+      ]
+    },
+    "study/80s/sentence/44f077a252febbeafa86@44f077a252febbeafa86f07a90ca65b6ba8c22a4daf8cd93e87bba158a4af856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "cell proliferation coupled with decreased apoptosis",
+      "sha256": "ef7a238674b88178daa7ac78d20403155d96fc656d90bd207129df475ae8c9a8"
+    },
+    "study/80s/sentence/5437ef3125427e107adf@5437ef3125427e107adfe27cae0c165c1a7952310d03e6e124cca8418e882ca0": {
+      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The most frequent adverse event in",
+      "sha256": "6e2415bd302abd2f6acf28e31a0cbdd450b91c47d69e4c7c1a291c08678d6838",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41738262-FIBRONEER-IPF-2026-AJRCCM-whole-follow-up-abstract.txt",
+          "locator": "section: MEASUREMENTS AND MAIN RESULTS",
+          "firstSix": "Compared with placebo the hazard ratio",
+          "sha256": "192bd6cd0e202a6ee09cbd3ffe58f264da615c482cdb432f2e815b8c6bf6b73f"
+        }
+      ]
+    },
+    "study/80s/sentence/852881e7a6229854b150@852881e7a6229854b150e9758c8e4a5f25ad5c2ee2d098d91779ba764517ccd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "However very low levels can be",
+      "sha256": "d9b5b6f71a49967a52a0694c2a85db364f9bdd32327f07110345c859c833a936"
+    },
+    "study/80s/sentence/9a602b8947834f677346@9a602b8947834f677346264c34d56deab777a90cb1c60a3f0352d139d86de1c9": {
+      "source": "guidelines/FDA-label-Ofev-nintedanib-BoehringerIngelheim-2025-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Adverse reactions leading to discontinuation were",
+      "sha256": "7bed06ae5a935631804adf9f9f43a7ff93e918af1f50bc78fa4b0de83e0c0918",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "At the recommended dosage of 2",
+          "sha256": "27efccf27e298d4232bb34afe25782a9ee09fcd959a36f55ae3ae93b77657067"
+        }
+      ]
+    },
+    "study/80s/sentence/e1630324ef90e6533c32@e1630324ef90e6533c32e6c0a7c31460e580dde9c15865fed703bbf1a4316a9e": {
+      "source": "guidelines/PMC6794117-ATS-ERS-2019-spirometry-technical-standard-fulltext.xml",
+      "locator": "section: Bronchodilator Responsiveness Testing",
+      "firstSix": "Table 8.Bronchodilator Withholding TimesBronchodilator MedicationWithholding TimeSABA",
+      "sha256": "21c526914b276b0939fb791f5d4013fe5c2ea82fc4ebc7a7f9c5cc21a0faf10d"
+    },
+    "study/80s/sentence/eeacbb584e74a5df295d@eeacbb584e74a5df295dbb4b09f6e29fa20dc9e1e731c5e3ccad9c6ad6b1129a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "The patient maximally inhales and then",
+      "sha256": "e511009577ac95e578ffb568b24d35c81200047644de6d57d7295b288286399a"
+    },
+    "study/80s/sentence/f7c27e15224c22ad9ef5@f7c27e15224c22ad9ef50ef36fa638bd586d109240a4e572025c8948b5d11268": {
+      "source": "guidelines/PubMed-40387033-FIBRONEER-IPF-2025-NEJM-nerandomilast-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "In this phase 3 double-blind trial",
+      "sha256": "a7bb479c7bfc062a7b2f4ebae53784a8845c0f37f5629d1c62a9e410d705894f"
+    },
+    "study/82s/row/2539b1c21fc4e7fb2c21@01f45206c2f29e44951dd5704d3893ea723c9490b59cc627e562e291db3065c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Using cystatin C as a measure",
+      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
+    },
+    "study/82s/row/2539b1c21fc4e7fb2c21@556bbe349421926cf74aa62e14128ffa17c18970008c477d5a511110ad5a1f10": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 68",
+      "firstSix": "The combination of eGFRcr and eGFRcys",
+      "sha256": "27fcbe46f11592fe09a3d148acf7bdca40576eeeb0ebb545b313d8c7db7cb762"
+    },
+    "study/82s/row/2539b1c21fc4e7fb2c21@bea5cc0606c3330b723fabad9f2631fa9dd5435553b0ebc25dcfd555fc19b8a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 339",
+      "firstSix": "Cystatin C a member of the",
+      "sha256": "e0d425bd531387c9ab7365d6072e11e165b052e599b65a21b2efdc9f320fab23"
+    },
+    "study/82s/row/2539b1c21fc4e7fb2c21@f4ac59db157f784e82f875a80331b5cff9fbb73298c6524644d06e8a96aa668d": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Above-knee amputation128 Non-GFR determinants of SCr",
+      "sha256": "ffb955255889fead40b3717c3de27fc87ec6517e2a9f2a0053280ea94c911460"
+    },
+    "study/82s/row/3a961c0bb032a5340196@2d33224a4f2022f7b62fa15269576c763940f6f72acaaed6142eaaf64f359b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "The three options listed in order",
+      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3"
+    },
+    "study/82s/row/3a961c0bb032a5340196@8a33e64fa1de4d3423baaed13152a95e14a8d0a954240fc11f3acbce43ffe4a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 units",
+      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908"
+    },
+    "study/82s/row/3a961c0bb032a5340196@a075aa728161b5df99af4ca0621d66a54b343214615a52574662f3e7e6630c85": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The effect of the infusion starts",
+      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+    },
+    "study/82s/row/3a961c0bb032a5340196@a97089f2cf95be59b6a6c816044bb68e75222fce5ef3bdd0d45edfdd7ee35a75": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+    },
+    "study/82s/row/3a961c0bb032a5340196@fb351246a30aac4ef19b8505e47a6173ab89d64318e877dc8db139eb9fbc4157": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "The effect of the infusion starts",
+          "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+        },
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+          "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+        }
+      ]
+    },
+    "study/82s/row/b0032dbc586b0917baba@3170097cbbb2bdda117a27b2440ac16c9dabcebc5088d039ce8f8f2f84ef1422": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "The onset of action of SZC",
+      "sha256": "c10d58750a197e8e33f40baa1be3c39b5fc9be130e920a8dda77be5b9bd54fcb"
+    },
+    "study/82s/row/b0032dbc586b0917baba@48c76e7d1232879fc2340d0440dd588dea9105179218688e17f4f72ae63dff37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "The three options listed in order",
+      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "2C Guideline 16.6.1a Hyperkalaemia STEP 3",
+          "sha256": "41287dcad91a5f941008c6f1b37de5ce67bb8640af2ba5903a98334ec09a9518"
+        },
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 107",
+          "firstSix": "Administration of SZC in the acute",
+          "sha256": "68adbc4f817db788352a10f56f75dc453bb5115d9b4d4234c36706d55a3e518c"
+        }
+      ]
+    },
+    "study/82s/row/b0032dbc586b0917baba@889f83fc93c7666d5f45793aa34ab3d24c82b887194ed510721c7d3b41f95861": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
+      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
+    },
+    "study/82s/row/b0032dbc586b0917baba@9daaa36a1c96904efb6ee3ec7d22602eab85e42afbedad700736943a30360f4a": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "1A Guideline 10.1 Sodium Zirconium Cyclosilicate",
+      "sha256": "7a48571187ce93a6dd81dec00180aadd1ad5300cf7660fabc84de45371f6e076"
+    },
+    "study/82s/row/cc678a88e4fd902b4681@2203d6e4787573305a6ad955455da788f7e905a7d1c8439d31f703fd3e909bd4": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Severe hyperkalemia manifested as advanced degrees",
+          "sha256": "68bb8759d4f77f3c6df116d492c63bd596047eb30bded2d80a6acb50d55c6a9e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Intravenous calcium gluconate will stabilize the",
+          "sha256": "6816721873d200b7ed5decad1f2d441b1f5645487b5821ebbd8003e92cd04a5b"
+        }
+      ]
+    },
+    "study/82s/row/cc678a88e4fd902b4681@656854fbf967a93fb277f22a0f19fdd1b9c85956a7a7a6c229bf6d651fad9375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "This effect is essentially immediate but",
+      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
+    },
+    "study/82s/row/cc678a88e4fd902b4681@bdf3f69025d00d35bc974672afe3737e906b630125ce0d1030809eb1b7a57495": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The effect of the infusion starts",
+      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+    },
+    "study/82s/sentence/02f7d473d60e8c9c47f5@02f7d473d60e8c9c47f510ae6b1d31c956bed0799037947b88251ea97eae49f4": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "UKKA Clinical Practice Guideline Management of",
+      "sha256": "25b444d10f5f18400649e0c540b337cbbd9ff0f8928a1406b73a43bee6901efc"
+    },
+    "study/82s/sentence/077f840b9e595ea0c4f4@077f840b9e595ea0c4f41725566329681e7d247c1cb930bbb0f2952879088f31": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Severity of Hyperkalaemia Clinically well no",
+      "sha256": "af66cac20a70df2dd5f6c05250aef6d33cc203fe4459cfb104c9c5f69933ef62"
+    },
+    "study/82s/sentence/2fa83342a58beca824cb@2fa83342a58beca824cbc0b9daea8f077675b49948d44cd8304ef5f06b7bd96c": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "UKKA Clinical Practice Guideline Management of",
+      "sha256": "25b444d10f5f18400649e0c540b337cbbd9ff0f8928a1406b73a43bee6901efc"
+    },
+    "study/82s/sentence/4c4698e615722190a101@4c4698e615722190a1012ee23ba3e191f4d26f8efc5d23254969bf3d6f8a9502": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Severity of Hyperkalaemia Clinically well no",
+      "sha256": "af66cac20a70df2dd5f6c05250aef6d33cc203fe4459cfb104c9c5f69933ef62"
+    },
+    "study/82s/sentence/7b78112093f9300b2833@7b78112093f9300b28335a8e70162f2eb837d85f1db1300de9a013461ab61205": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "The AG is calculated either by",
+      "sha256": "74223f1bf3f2ad6b01217cbc05d8337001ed8d34fdd3a8663f748e1c7e1d3ec5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 368",
+          "firstSix": "Assum ing a normal value for",
+          "sha256": "0273cdbd1226d77deb2592db9d980357dd016d7dbd8160238f4bac357c2d85a6"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 368",
+          "firstSix": "For each g/dL of serum albumin",
+          "sha256": "b8b01e4ab08c5554f9c86b708fd9b5f96edfce1f54d78cf4e7cacdb8eced1a64"
+        }
+      ]
+    },
+    "study/82s/sentence/be58f6044472e1a651c8@be58f6044472e1a651c8a189a5e3d351988e09bb92138f12ac7b818c6d238397": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Several factors will regulate the movement",
+      "sha256": "86fac40b38e40f34bb122466f97fab88a388d3faa25660ba244c76524c1a1f1c"
+    },
+    "study/88s/row/51365ac6a0992e3ad598@51365ac6a0992e3ad59874fb9855092ad25f50c2ff74c2ed7ca974a8fba4291d": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Up and about 50 of waking",
+      "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+    },
+    "study/88s/row/5fd13b1088182bcbc3c4@5fd13b1088182bcbc3c4f13080e85ecb3bf254a9c0df510a1f9cd63ddd18c1ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Totally confined to bed or chair",
+      "sha256": "2875f4c669e54f4754032c967236479927c0979f1dc8aca20efa29b216cd2b82"
+    },
+    "study/88s/row/7e00ea23e010c0142cea@7e00ea23e010c0142cea0bcc5f68a5604aec56798d8843ac97bf65a41eb09bd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/88s/row/807345d4bb72f71af57c@807345d4bb72f71af57c564879da971a98edd4c997885f2e6d5da6cabc46066e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "If comorbidities preclude surgery stereotactic body",
+      "sha256": "3a17025be350d83d6b9ba3efd8f9223dd383db8267ff6843bdd20995e78df7a8"
+    },
+    "study/88s/row/af7ae3bcd629603b4108@af7ae3bcd629603b410831c9c2af280587fba9e62218725f345531622b0728a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/88s/row/b040ae5fa915df0c5c67@08c5462aa4d0938b98f3fb257ee07eb904a110ba7534c068a44878e689a13bc4": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 503",
+          "firstSix": "Up and about 50 of waking",
+          "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+        }
+      ]
+    },
+    "study/88s/row/b040ae5fa915df0c5c67@8743e77c9b0cd7610a8e8981b79660ace7ada49cdbc289de4b5fc361b6b543ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 503",
+          "firstSix": "Up and about 50 of waking",
+          "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+        }
+      ]
+    },
+    "study/88s/row/b13fb9d24bfd0022c39b@655ccd169316b8ec3058b762939a41d1dc78b6a63508957412cf45125b7379b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Pain Cancer-related pain is experienced by",
+      "sha256": "38a0f498b91a27625eb340ca3ed590a61d2f929a0c6660bfb5861d5c95041234"
+    },
+    "study/88s/row/b13fb9d24bfd0022c39b@a25d760836362cd291d3c111badd94c9791888589d6ca34712daf40f7f12cb3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "More commonly nonpharmacologic interventions are used",
+      "sha256": "5f398361500e5f363da5a2a47134ae2916672cc724211f9a2b4a21172a49aa51"
+    },
+    "study/88s/row/b13fb9d24bfd0022c39b@a5055157a205b3cf50bb191700a525318c9404703893afb67d2e887748419449": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "In one systematic review the prevalence",
+      "sha256": "a51a9b4de6d5db1cebd89357c3c932d3b3c4d479a8a892a901e473c6636fee3b"
+    },
+    "study/88s/row/b13fb9d24bfd0022c39b@e4b0ea8e35480fd42334b43b055dd586a52e16b2f77186204917312e152840ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "In one systematic review the prevalence",
+      "sha256": "a51a9b4de6d5db1cebd89357c3c932d3b3c4d479a8a892a901e473c6636fee3b"
+    },
+    "study/88s/row/b7ce5afed723aa431cf4@2771057693c4a6ac8081d2a929f29cd796bb81dc84975e74e80dc0c9b9bf4515": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 503",
+          "firstSix": "Up and about 50 of waking",
+          "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+        }
+      ]
+    },
+    "study/88s/row/b7ce5afed723aa431cf4@734c49c2f145a089720463afe0c2630ac8d82608505e2584f5f162b581588c21": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 503",
+          "firstSix": "Up and about 50 of waking",
+          "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+        }
+      ]
+    },
+    "study/88s/row/d0575f422a169d18dfbe@d0575f422a169d18dfbefa8ce8519035127d7de835c5460ac990d497d067e35e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Stereotactic RT provides an alternative to",
+      "sha256": "60fa7addb8b33d2cda520587bb1a555df6999515907bfc712e08ddd8240f5d39"
+    },
+    "study/88s/row/d280a6868b56e1c0818a@d280a6868b56e1c0818a495109b0bd20666aaf599c95d2360341a5fce2a420c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Short-course EBRT is an alternative to",
+      "sha256": "e5d3d52cf4eab1e85efda56e99deece3f894034a7660bd486a15a2b4e05bcad7"
+    },
+    "study/88s/sentence/124126e9ba273d071375@124126e9ba273d071375fa66bae089543899344e79b98f79a58292213df72100": {
+      "source": "guidelines/IDSA-2010-Freifeld-neutropenic-patients-with-cancer-guideline-CID-52-e56-fulltext-UCSD-copy.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The Multinational Association for Supportive Care",
+      "sha256": "bd08e5d4fa374d0a60e91df55735358c743f27b1188d29655e00b71984046f31",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2010-Freifeld-neutropenic-patients-with-cancer-guideline-CID-52-e56-fulltext-UCSD-copy.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "The maximum value of the score",
+          "sha256": "717d02ced963e38f3a1d971c36d5f9b7a91be1ca901a8a54ba2840ab4e61db9e"
+        }
+      ]
+    },
+    "study/88s/sentence/143c4a4eae3433a73ed8@143c4a4eae3433a73ed80a518ff07f0ca92bf2abbf0677e123904f69a38d2bab": {
+      "source": "Harrison 22e",
+      "locator": "p. 555",
+      "firstSix": "Cancer drug clinical trials conventionally use",
+      "sha256": "9a60cfd803b53081dac2441992dc97888a21a3db3f484db0d73a64db742a5521"
+    },
+    "study/88s/sentence/2a6908a52aa6bde3e0b0@2a6908a52aa6bde3e0b0e041ef6113468c70f9ae299b29846fefb9241b03b5dc": {
+      "source": "guidelines/PubMed-21810685-Hurria-2011-CARG-chemo-toxicity-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A predictive model for grade 3",
+      "sha256": "da146652746dac1ec05d56cfb393f800fb04aed24aec99bc61071e07c40d2b38",
+      "also": [
+        {
+          "source": "guidelines/PubMed-21810685-Hurria-2011-CARG-chemo-toxicity-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "A scoring system in which the",
+          "sha256": "503395c6677a25daa16c5d401004eba8746312985c2e7bb67e6f68d61060ebf8"
+        }
+      ]
+    },
+    "study/88s/sentence/465bcdabf6028051feb1@465bcdabf6028051feb1f2bfe22997ed810886d268dacb8dff96092a350f2b39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "This tailored approach includes many drugs",
+      "sha256": "393de9b335f0b40465cf351d49b6e62865dff312bfdb8a5536d50ff0e05c82b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "Many of these agents are orally",
+          "sha256": "e8a3a4188e11ed4ae5a63731956cddd8a7d14fe083c5e6340e653c1b3a906d26"
+        }
+      ]
+    },
+    "study/88s/sentence/5dca2f5d86ddef5a690d@5dca2f5d86ddef5a690d05a0784c0f2eab3c943a627dce646204d44626e7b167": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "This tailored approach includes many drugs",
+      "sha256": "393de9b335f0b40465cf351d49b6e62865dff312bfdb8a5536d50ff0e05c82b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "Many of these agents are orally",
+          "sha256": "e8a3a4188e11ed4ae5a63731956cddd8a7d14fe083c5e6340e653c1b3a906d26"
+        }
+      ]
+    },
+    "study/88s/sentence/6ed90a6b708784ae4bda@6ed90a6b708784ae4bdacdfa32e4fc253230b2e4366579db80d93c4407af7dd7": {
+      "source": "Harrison 22e",
+      "locator": "p. 555",
+      "firstSix": "Cancer drug clinical trials conventionally use",
+      "sha256": "9a60cfd803b53081dac2441992dc97888a21a3db3f484db0d73a64db742a5521"
+    },
+    "study/88s/sentence/7e31141721a557858543@7e31141721a557858543d327e51dee316a9340556f9345479b52fd963c320915": {
+      "source": "Harrison 22e",
+      "locator": "p. 555",
+      "firstSix": "Cancer drug clinical trials conventionally use",
+      "sha256": "9a60cfd803b53081dac2441992dc97888a21a3db3f484db0d73a64db742a5521"
+    },
+    "study/88s/sentence/8e9ad901bbf9dc9df906@8e9ad901bbf9dc9df906d3cfa99e3c5abdbdd4e2274227b56807f5918da13b25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "One of the main types of",
+      "sha256": "29a7b0932282e18ca334ae1799c94572c127830eb5bc6fa5f79ad0238c9c1c69"
+    },
+    "study/88s/sentence/998311d1a75068fec41d@998311d1a75068fec41da7e461ac253eb0036725ac1b8c4894b0b6226534930d": {
+      "source": "guidelines/PubMed-25800768-Bakitas-2015-ENABLE-III-early-vs-delayed-palliative-care-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Kaplan-Meier 1-year survival rates were 63",
+      "sha256": "862066a58745ffef251db0297daa78133b922ccc6ad023bbe2eaa8d232f88846"
+    },
+    "study/88s/sentence/aad17f788e0e27f1084e@aad17f788e0e27f1084e0a5880c2441b1670eb50baf53084a90a7f34f04532cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "irAEs can affect almost every organ",
+      "sha256": "29f2305fc7a9dd9a92a4b1ab6faa69dafc59fb9d961fc40625d8560231a5835f"
+    },
+    "study/88s/sentence/b0603a2402b0f64704fd@b0603a2402b0f64704fd9f4a140453183f7bdb7d7350e58bec5a8e83d478ec68": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/88s/sentence/b801b4e50c395aad9550@b801b4e50c395aad9550c8923d12a527b2497dd2d2488194722d3d147c074593": {
+      "source": "Harrison 22e",
+      "locator": "p. 555",
+      "firstSix": "Cancer drug clinical trials conventionally use",
+      "sha256": "9a60cfd803b53081dac2441992dc97888a21a3db3f484db0d73a64db742a5521"
+    },
+    "study/88s/sentence/c9ca430f3afa54c72bee@c9ca430f3afa54c72bee438b3d39c1d569e9133f2d2066a3f0491a1353486741": {
+      "source": "Harrison 22e",
+      "locator": "p. 555",
+      "firstSix": "Cancer drug clinical trials conventionally use",
+      "sha256": "9a60cfd803b53081dac2441992dc97888a21a3db3f484db0d73a64db742a5521"
+    },
+    "study/88s/sentence/e960e700af271a799ec0@e960e700af271a799ec093f53435c9a78ace72361aeca75a1b440e4186f697e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "However autologous SCT for lymphoma and",
+      "sha256": "9738b58a1cc2bc34b40f95fbb59bfaa127d05a89334bb5bd1f07dbaea20d1708"
+    },
+    "study/88s/sentence/f56a8adfadb23469a572@f56a8adfadb23469a5727b8cdd51310a02843672fc182e789449d12f49ce4242": {
+      "source": "Harrison 22e",
+      "locator": "p. 555",
+      "firstSix": "Cancer drug clinical trials conventionally use",
+      "sha256": "9a60cfd803b53081dac2441992dc97888a21a3db3f484db0d73a64db742a5521"
+    },
+    "study/96s/row/05ebf1c3c545de202ceb@d2cc8e6563c73a4c845131aca50a8575d07be1550c9e1f914b445751b1eac21b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "study/96s/row/05ebf1c3c545de202ceb@e0445f00a3391d7421247ff6b8e64686f3c3a489b94fce4721e678aeae95fc86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Risk of bleeding on anticoagulation is",
+      "sha256": "f571460c6bed51cad6e24d7bdf2129b9e736bf2a92be1b92c5f3789b9c6b0bb1"
+    },
+    "study/96s/row/05ebf1c3c545de202ceb@eb1e394e99dd2f906ada395fac10682d073e967a165a6e2459cbb2aea187e13e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "TABLE 96-8 THE HAS-BLED BLEEDING RISK",
+      "sha256": "69f92337c68f44a485ed079de7e8008c4acac4cc3855c60ada22a429d774555d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1521",
+          "firstSix": "Drugsg or alcoholh 1 or 2",
+          "sha256": "57d2ca3735a1ea9bf878f9918adc4105b35c73d0c0b3bf3eeba94088167b5ae8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1521",
+          "firstSix": "fAge 65",
+          "sha256": "3c01267a7f689e8dfe38c122b6bd5f86fd2bf1fc46bfb29d7f5fca3afc572d81"
+        }
+      ]
+    },
+    "study/96s/row/05ebf1c3c545de202ceb@fce92cac0a1bb3e0096566a032004a161c87df8a53b0bb8b68e1a124d34b33b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "study/96s/sentence/0a922c429f8bb6deae3d@0a922c429f8bb6deae3ddbc85c24b616c87c7d946dcc56147018c2e8f394fb19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In the ATTRACT trial the addition",
+      "sha256": "42cba9e29e83523ca280e0ad7c676a5e41b199107d12e25e9a2598d78668619a"
+    },
+    "study/96s/sentence/0c266c01768ac9d75797@0c266c01768ac9d75797c330146e54e8ce99f42cf4af576c664cdcb95142d27e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Although the increased use of CTPA",
+      "sha256": "268ccf1fef9e71b36328f2fa442bf32e3040e9f23baad7c1594ec10297dc7f6e"
+    },
+    "study/96s/sentence/15d83a44bf6ee0612377@15d83a44bf6ee061237758aa8726b5b1d488533dbed3d3fcecf4e27a509932e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Identifiable signs of PE on chest",
+      "sha256": "7c66b5b9af5f6b48b8d2b692760136e6a29be351acd837b07a4cd7f395612405"
+    },
+    "study/96s/sentence/15f72b7fb8dda0063482@15f72b7fb8dda00634824bd0808120eaf0323cba38120b909841fb55ba73981b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Alternatively and less commonly used short",
+      "sha256": "8fc9409438a7d6ae8048a3ded6a6480be6ea775066230c87aa2327c41b50f814"
+    },
+    "study/96s/sentence/1dec7e3c675d77f27702@1dec7e3c675d77f277024736d587d069296e884e388ce3fc5437acaa3c7ce438": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "When compared to UFH for VTE",
+      "sha256": "8333fd4ebe466b5c0c804b38683c2c6e316750589e85b641cbec597c725819ef"
+    },
+    "study/96s/sentence/23d48356ec7c0a470ed3@23d48356ec7c0a470ed320402adda15993c6115eb1fed9e59e981aab02314db3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "Typically CDT of acute proximal DVT",
+      "sha256": "5b55c45ddffc75d7bb8184d039e0ccfeb1e331507e37383491c3e4e407d4f9a8"
+    },
+    "study/96s/sentence/26b141a68939e37fed53@26b141a68939e37fed53da98fbae3457fb81ca7f1d803d65df9e4f4b0f783032": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "It is predominantly a disease of",
+      "sha256": "f6d65c6a7deffbdab2a49e9dd11e469d6af19357438c639f5b1cbf97ebd09947"
+    },
+    "study/96s/sentence/29cce91c8b0644bcfa15@29cce91c8b0644bcfa15ffc782de4027ef7cda669fb8bd7ab2bbe6680f5c68e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "TABLE 96-4 MEDICATIONS IMPLICATED AS DEFINITE",
+      "sha256": "812ec7e8e1038a94680f2779eb6c84d47a27b4b8b6c0a98fb3990571355ee78f"
+    },
+    "study/96s/sentence/2c2e72f7a332d22fc9a8@2c2e72f7a332d22fc9a8e5c759ff7dd24b993b29de8264a0b02759a1037c2764": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "While the timing severity and duration",
+      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
+    },
+    "study/96s/sentence/300acaf1c9cde8da7223@300acaf1c9cde8da7223426b5364b7c06b794c9c970a273960e33b74628c0a23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "TABLE 96-4 MEDICATIONS IMPLICATED AS DEFINITE",
+      "sha256": "812ec7e8e1038a94680f2779eb6c84d47a27b4b8b6c0a98fb3990571355ee78f"
+    },
+    "study/96s/sentence/3b46f921a8e7fd0191c0@3b46f921a8e7fd0191c07b6ae858c2e65cbf40418bbea0337bb8f809c6c1ed6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "Symptoms of DVT leg pain and",
+      "sha256": "834a9015b34945144369d5179ae1b919607e6ae8e5e1c50f33ae54b95aefee55"
+    },
+    "study/96s/sentence/43864a45f9c1e95b9b60@43864a45f9c1e95b9b606a5e67eecfcc852faad790db76858c74d9c0439480df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "gUse of antiplatelet agents or nonsteroidal",
+      "sha256": "c90609282a9e427f62632448beca06844003f0f96b411df34c5e3a8be8cb42f7"
+    },
+    "study/96s/sentence/4be06a3c0c533a0ca973@4be06a3c0c533a0ca973c0c5316dca137cbf3a1c956ec05126a1830da2601da2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "Stroke 1 B",
+      "sha256": "a95e8143dd243849e3a84b71d903b1dab546a951b5781a6d53c2b94a8e21b413"
+    },
+    "study/96s/sentence/561337199faee5ac21c4@561337199faee5ac21c47679b04564814b68ce68ccd275bd3f84dbde2753a02e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Due to chronic venous occlusion from",
+      "sha256": "3a7c7b5289c753e47fc3221b619d91f84aeb76969514b7a96bb879c178d21cdf"
+    },
+    "study/96s/sentence/68688458125debff5317@68688458125debff5317dce0e4d52377eb799aded579f69532d18a5610898bd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "When compared to UFH for VTE",
+      "sha256": "8333fd4ebe466b5c0c804b38683c2c6e316750589e85b641cbec597c725819ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1520",
+          "firstSix": "This allows outpatient VTE treatment with",
+          "sha256": "169f59d1d9421130bb42625562c03501283612bd7e23a56250bd0ab61ce94be6"
+        }
+      ]
+    },
+    "study/96s/sentence/752f8abcaec800b0ef3a@752f8abcaec800b0ef3a45ceb5ac3b0a51ea9fd13ae3533ff5a895a215f1d871": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "TABLE 96-4 MEDICATIONS IMPLICATED AS DEFINITE",
+      "sha256": "812ec7e8e1038a94680f2779eb6c84d47a27b4b8b6c0a98fb3990571355ee78f"
+    },
+    "study/96s/sentence/7b0bd1d94b92df8684de@7b0bd1d94b92df8684deb538aeb025ec3a1c85aa701fd1f97fbb99cf094955ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "eTime in therapeutic range 60",
+      "sha256": "f5ee76c0d29081528f4a63f5526181e72784ed973fedff2dc61151f00d7333c5"
+    },
+    "study/96s/sentence/86d51d5f26689a369203@86d51d5f26689a369203ba337da4b166074f0437c8d8ae8a77174bedfab3e4a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "dRequiring hospitalization decrease in hemoglobin 2",
+      "sha256": "ff3851c96dbd140abf61b565e8c94e6e047a54d560cd53a253aacdd80c8fee82"
+    },
+    "study/96s/sentence/8e587949015c4031f9c3@8e587949015c4031f9c33353a7616504c32b5860e3a2f46f6e330d2711c294af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "Older adults who are anticoagulated have",
+      "sha256": "effbaf1e2c79c1f938cb5db48592360dbe420f6b48732a1d58647607bc203b17"
+    },
+    "study/96s/sentence/a08b57ee094953eab198@a08b57ee094953eab198751f17ef37a93bfcb26afa7c9e0535f85859c5eac0d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Although the increased use of CTPA",
+      "sha256": "268ccf1fef9e71b36328f2fa442bf32e3040e9f23baad7c1594ec10297dc7f6e"
+    },
+    "study/96s/sentence/a4a19b88a68a6ebc149c@a4a19b88a68a6ebc149c1ab10943f633de1598d90e6661b54dbf2b3204c343e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "This includes drug-induced thrombocytopenia which is",
+      "sha256": "9f1e8cd5a3ef655e0954d4cdc64c33171cf4c422bc77aeeded6a40496735503d"
+    },
+    "study/96s/sentence/ac7c0b79dc78fca6f2f1@ac7c0b79dc78fca6f2f1d16b46517c987bb899c259ad5323dafb875c5cfab5bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "In up to 50 of patients",
+      "sha256": "6319cae9bb908a9a2ea44c9dfb18e97ef281bd8d0ec20e13831c78fc5e42c4b6"
+    },
+    "study/96s/sentence/af904202956fda63dafd@af904202956fda63dafde362bf3178174140ba4793cd5984c5acfb497b808b7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Alternatively and less commonly used short",
+      "sha256": "8fc9409438a7d6ae8048a3ded6a6480be6ea775066230c87aa2327c41b50f814"
+    },
+    "study/96s/sentence/bb8f32fee4ae33ec80c3@bb8f32fee4ae33ec80c3e30d85629ae266a11816868842ee876e68982dbbf6ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "Additionally as both studies excluded patients",
+      "sha256": "4b7c4f0e787a45c1bdf656edc27e08949672e63d3c38641e291f8903a4df9ebf"
+    },
+    "study/96s/sentence/c9f3525396d5755c0d93@c9f3525396d5755c0d93c0b81d7db74b5083b1036c7fe4c7613c6dc31d1e4e42": {
+      "source": "guidelines/PMC11355627-2024-heparin-induced-thrombocytopenia-contemporary-review-fulltext.json",
+      "locator": "section: 3. Diagnosis",
+      "firstSix": "A total score of 0 3",
+      "sha256": "6036f674db0124484140df9644b14ae5fd48ed070c40f7cdb9e334a27b4efc2b"
+    },
+    "study/96s/sentence/cc1e9668d3b62fc01755@cc1e9668d3b62fc017550c16c56c8512e6745216e96c466c3dd3fc81689ede7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "cRenal dialysis history of renal transplant",
+      "sha256": "3ea43de036f394fa9c4f30b45b29c96afde9ab8c8ea8d8c063c6123bb1bee3ba"
+    },
+    "study/96s/sentence/cfc51abe79d9f351a45c@cfc51abe79d9f351a45c7e20e1a16dc828094a946ff719280165b4831617c7ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "In addition many anticancer therapies are",
+      "sha256": "2842006284e33f68bcf74afd4bf70e96828cd12008eee7d1642bd6994388fa24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "Patients with malignancy have a four",
+          "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
+        }
+      ]
+    },
+    "study/96s/sentence/d229a03ba4688b08dd17@d229a03ba4688b08dd17a7098084834a157d42e598f420ead8baee8115b392c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "Drugsg or alcoholh 1 or 2",
+      "sha256": "57d2ca3735a1ea9bf878f9918adc4105b35c73d0c0b3bf3eeba94088167b5ae8"
+    },
+    "study/96s/sentence/dbd1b80f8ecc7b6b83e3@dbd1b80f8ecc7b6b83e30cf85e5fce5f381529d26f6cbbdc7ad2cbcc678f2acc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Due to chronic venous occlusion from",
+      "sha256": "3a7c7b5289c753e47fc3221b619d91f84aeb76969514b7a96bb879c178d21cdf"
+    },
+    "study/96s/sentence/dfaf829caa88f1dcb0c3@dfaf829caa88f1dcb0c356994244a0bb67273dce5b17cf9dc7c0d8cccd43142a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "fAge 65",
+      "sha256": "3c01267a7f689e8dfe38c122b6bd5f86fd2bf1fc46bfb29d7f5fca3afc572d81"
+    },
+    "study/96s/sentence/e0f93dcf5a7b133bb3e2@e0f93dcf5a7b133bb3e246f304523e1070b29db67f4800bfb5ffc1e591973f56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "bCirrhosis bilirubin 2 ULN upper limit",
+      "sha256": "a81c14e9a0e7571e1b66b9a675bf6e0a42bb9eb62775c2cde2ffb4a4bc6927d1"
+    },
+    "study/96s/sentence/e1443dbc4bec5ab9531f@e1443dbc4bec5ab9531f462f65da25a3b77716f74bebc90bee37144694fa8860": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "TABLE 96-4 MEDICATIONS IMPLICATED AS DEFINITE",
+      "sha256": "812ec7e8e1038a94680f2779eb6c84d47a27b4b8b6c0a98fb3990571355ee78f"
+    },
+    "study/96s/sentence/e6a22efe119733543430@e6a22efe119733543430299c21955e42f40a0695fcc0b39d6dd9815cd394445a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "TABLE 96-8 THE HAS-BLED BLEEDING RISK",
+      "sha256": "69f92337c68f44a485ed079de7e8008c4acac4cc3855c60ada22a429d774555d"
+    },
+    "study/96s/sentence/eb54a9206af0b9a32f1a@eb54a9206af0b9a32f1aa2780aee0ef21505cad44e896cc4dd72be5854a85574": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "It has an incidence of 2",
+      "sha256": "4861acab43fb6dbcd974089f52e4f45619674fc5f35cc87439bf1d7f3d5cc857"
+    },
+    "study/96s/sentence/edb87ae650889b46c3de@edb87ae650889b46c3de0abf8e363d2bbe3a84174778b8d8ec00f77b3d1778f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "TABLE 96-4 MEDICATIONS IMPLICATED AS DEFINITE",
+      "sha256": "812ec7e8e1038a94680f2779eb6c84d47a27b4b8b6c0a98fb3990571355ee78f"
+    },
+    "study/96s/sentence/f815b96cda76f34c59d9@f815b96cda76f34c59d90e45b6a9785a869f975fd95ead01adfcde0511ab086b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "h 8 drinks per week",
+      "sha256": "17e92c3fcb77b81f7432e1c64d63d756ffce01d9acd1dbf1362624571195598e"
     }
   },
   "corrections": {
@@ -661007,16 +661679,16 @@
       "change": "5c854d38af46286d019e2606cc14fa7baea0098ff7099e8a8f07a202a3e4eb7b"
     },
     "study/80s": {
-      "issue": "t14-2712/s80/80s",
-      "change": "3b0cab452618d9bc7451dc130db3783d5c00a92f35389cf3f55556e3d7cbe985"
+      "issue": "back2-2712/d/80s",
+      "change": "99f0aaea63b537c7a8787faaca2a1e1536abb0dd51cc8133bf4623aa318df68e"
     },
     "study/81s": {
       "issue": "t3-2612/s81/81s",
       "change": "009ef073643f19462aa1b69b60022bec96a79c8990c21233fa4286dbc8235ec8"
     },
     "study/82s": {
-      "issue": "t15-2712/s82/82s",
-      "change": "14dcaebc16af320e6ce45155f7db7bc489a757414ca1d9ee0e90e15d7124e6e3"
+      "issue": "back2-2712/d/82s",
+      "change": "2db1a2eab58ba1615778859f05b9e69fbd65e56deb2b1693a9f113c182d30d1e"
     },
     "study/83s": {
       "issue": "t7-2712/s83/83s",
@@ -661039,8 +661711,8 @@
       "change": "bb3996c98fc74267888c0f088132c7e74d47d9eb13a2bc68e479aa7fe6a924be"
     },
     "study/88s": {
-      "issue": "t12-2712/s88/88s",
-      "change": "00e44d1b5c36163898bab9f963fdf5444fcf9aff09b075b137f2e179ef38da3f"
+      "issue": "back2-2712/d/88s",
+      "change": "c803cc747170c30a4cf7d8fd0d473ca11fdd3ace55f8695593e13647b3860501"
     },
     "study/89s": {
       "issue": "t17-2712/s1/89s",
@@ -661075,8 +661747,8 @@
       "change": "3a16beb5497acc1d7da51212360f1ece2e8453fb44b827ce2f93f64b21d02bc4"
     },
     "study/96s": {
-      "issue": "t14-2712/s96/96s",
-      "change": "6ef3693da917551adfd359af253a315deb7939d94b41a932190785cda5ad6f8f"
+      "issue": "back2-2712/d/96s",
+      "change": "63efd60a1e32c51afda0f19d7432013a4ba2d623f6183deba3eae94fae6e08f8"
     },
     "study/97s": {
       "issue": "t9-2712/s97/97s",

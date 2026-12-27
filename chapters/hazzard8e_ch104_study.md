@@ -32,9 +32,17 @@ With cognitive impairment and subtle symptoms, needless cultures can detect harm
 
 ## Sepsis and the first dose
 
-The 30-day death rate from sepsis is 50% higher after age 65 than in younger adults. In one study, about 40% of survivors older than 65 needed long-term care, against 15% of younger ones.
+The 30-day death rate from sepsis is 50% higher after age 65 than in younger adults. In one study, about 40% of survivors older than 65 needed long-term care, against 15% of younger ones. Moderate to severe cognitive impairment rose from 6% before the admission to almost 17% after it.
+
+In old age the germ is more often a gram-negative one, from the gut or the urinary tract.
 
 ### The first hours
+
+**Sepsis or septic shock**
+
+- **Sepsis:** an infection that damages the organs, 2 points or more on the SOFA score of organ failure.
+- **Septic shock:** sepsis that needs a vasopressor to keep the mean pressure above 65 mm Hg, with a lactate above 2 mmol/L in spite of fluids.
+- **qSOFA**, a quick look at the bedside: 22 breaths a minute or more, a clouded mind, systolic of 100 mm Hg or less.
 
 Start broad empiric antimicrobials immediately, ideally within 1 hour of recognition, in septic shock, even if only possible, and in probable or definite sepsis<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>. Draw blood cultures first without delaying treatment, and de-escalate once results return.
 
@@ -62,7 +70,7 @@ Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. With a weak 
 - **Minerals reduce the absorption of ciprofloxacin.** Give it at least 2 hours before or 6 hours after calcium, iron, zinc or a magnesium antacid<span class="study-source-link"> (label, 2025)</span>.
 - **The blood does not reach the tissue.** Disease of large or small vessels can keep the antibiotic out.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667</a>, <a href="?chapter=104#p1670">1670–1671</a>, <a href="?chapter=105#p1689">Ch. 105 p. 1689</a>; Harrison 22e, p. 2450; Surviving Sepsis Campaign, 2026; cefepime label (FDA), 2023; ciprofloxacin label (FDA), 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667</a>, <a href="?chapter=104#p1670">1670–1671</a>, <a href="?chapter=105#p1689">Ch. 105 p. 1689</a>; Harrison 22e, p. 2450; Surviving Sepsis Campaign, 2026; cefepime label (FDA), 2023; ciprofloxacin label (FDA), 2025; Harrison 22e, p. 2320</p>
 
 ## Which antibiotic first, by site
 
@@ -269,7 +277,7 @@ Infections lead in these older adults and in non-Western cohorts, whereas noninf
 
 When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. The first imaging test is now ultrasound of the temporal and axillary arteries where expertise exists, with MRI as an alternative<span class="study-source-link"> (EULAR, 2023)</span>.
 
-PET/CT can diagnose most cases of GCA, but **a negative scan does not exclude it**. Some authors then skip the biopsy. From age 55 it is still advised<span class="study-source-link"> (Harrison 22e, p. 153, 2025)</span>, and it is the safe answer.
+PET/CT can diagnose most cases of GCA, but **a negative scan does not exclude it**. Some authors then skip the biopsy. From age 55 it is still advised<span class="study-source-link"> (Harrison 22e, p. 153, 2025)</span>, and it is the safe answer. In small studies the arteries of the head took up the tracer in 64% to 82% of the patients.
 
 Corticosteroids given beyond a few days can sharply lower the sensitivity of both the scan and the biopsy. The biopsy is still worth doing, ideally within 1 week of starting them<span class="study-source-link"> (<a href="?chapter=100#p1605">p. 1605</a>)</span>.
 

@@ -48,7 +48,16 @@ A positive antiglobulin test points to Evans syndrome, a long PT or low fibrinog
 
 Sources differ on a first exposure: a median of 21 days in Harrison<span class="study-source-link"> (p. 923)</span>, usually 5 to 10 days in a review<span class="study-source-link"> (2022)</span>.
 
+A drug is the most common cause of low platelets in old age. Usually the platelets are already low in the first week.
+
 Quinine, vancomycin, piperacillin and furosemide are known culprits<span class="study-source-link"> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>)</span>. A new drug is the likely cause if platelets recover after stopping it, usually in 7 to 10 days, and stay normal on the other drugs. Exclude other causes.
+
+**Other drugs that can lower the platelets**
+
+- **For infections:** meropenem, imipenem, gentamicin, daptomycin, fluconazole
+- **For heart and pressure:** digoxin, captopril, spironolactone, hydrochlorothiazide with triamterene
+- **Against clots:** clopidogrel, dipyridamole, eptifibatide, tirofiban
+- **Others:** phenytoin, famotidine, the influenza vaccine
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1513">Hazzard pp. 1513–1515</a> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>); Harrison 22e, pp. 437, 443, 784, 828, 921, 923–925, 1219; Kashiwagi et al., diagnosis of immune thrombocytopenia, 2023; Marini et al., drug-induced immune thrombocytopenias, 2022; ISTH guideline on thrombotic thrombocytopenic purpura, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e247c689f7a545bc6908eec6,mcq-3906ed2ba944bc31f884ba0c">Asked 2x · 2026, 2023</a></p>
@@ -67,7 +76,7 @@ A fall at 48 hours is too early without recent heparin. A long aPTT fits heparin
 
 **The steps**
 
-1. Score with the 4Ts: thrombocytopenia, timing of the fall, thrombosis, and no other cause. A low score, 3 or less, needs no laboratory test.
+1. Score with the 4Ts: thrombocytopenia, timing of the fall, thrombosis, and no other cause. A low score, 3 or less, needs no laboratory test. The highest score is 8: 4 or 5 points are intermediate, 6 to 8 are high.
 2. At an intermediate or high score, 4 or more, stop **all heparin at once**, also low-molecular-weight, and do not wait for the test. Start another anticoagulant if the bleeding risk does not outweigh the clotting risk.
 3. Test for the antibody by immunoassay: sensitive, not specific. The **serotonin release assay** is the most specific.
 4. Give no platelets routinely.
@@ -86,6 +95,8 @@ A fall at 48 hours is too early without recent heparin. A long aPTT fits heparin
 ## Immune thrombocytopenia: what to test, when to treat
 
 In primary immune thrombocytopenia (ITP) only platelets are low, below **100 × 10⁹/L**, without another cause. Petechiae, purpura, and epistaxis typically appear below `30 × 10⁹/L`. However, many patients remain asymptomatic at 10 to 30 × 10⁹/L.
+
+ITP becomes more common with age.
 
 After history and examination, send a blood count with reticulocytes, metabolic panel, smear, HIV and hepatitis C tests. Lupus, immunodeficiency and *Helicobacter pylori* may also cause it.
 
@@ -136,7 +147,7 @@ Factor XI deficiency is frequent among Ashkenazi and Iraqi Jews: **6% are carrie
 
 The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs the aPTT in vitro but causes thrombosis rather than bleeding.
 
-**Acquired hemophilia A** is rare and caused by an antibody against factor VIII. Suspect it when an older adult who never bled before suddenly bleeds into the skin, a muscle or the gut without an injury, and only the aPTT is long. Bleeding into a joint is rare.
+**Acquired hemophilia A** is rare and caused by an antibody against factor VIII. Suspect it when an older adult who never bled before suddenly bleeds into the skin, a muscle or the gut without an injury, and only the aPTT is long. Bleeding into a joint is rare. In up to half of the patients no cause is found. In the others look for cancer or a rheumatic disease.
 
 More than 20% die when the diagnosis is late or missed.
 
@@ -167,7 +178,7 @@ Platelets may work poorly even when their count is normal.
 
 - A recent hospital stay, commonest in a first VTE
 - Recent **surgery**, above all hip or knee replacement and hip fracture repair
-- **Cancer**, four- to sevenfold
+- **Cancer**, four- to sevenfold ; some of its drugs add to it (lenalidomide, cisplatin, asparaginase)
 - Immobility, acute infection or an earlier VTE
 - Worsening heart failure, chronic lung or kidney disease, inflammatory bowel disease, obesity, a central venous catheter
 - **Hormones after menopause**, nearly threefold, most in the first year; **tamoxifen**
@@ -234,7 +245,7 @@ After a stroke, stockings do not prevent clots<span class="study-source-link"> (
 
 A **deep vein thrombosis (DVT)** from the knee up (proximal), if occlusive, typically gives one swollen, tender, red leg. Up to 50% of leg DVTs are in the calf (distal) and may be silent.
 
-A **pulmonary embolism (PE)** may give no symptoms, breathlessness, pleuritic pain or sudden death. Look also for hemoptysis, syncope, hypoxemia, fast breathing and a fast pulse.
+A **pulmonary embolism (PE)** may give no symptoms, breathlessness, pleuritic pain or sudden death. Look also for hemoptysis, syncope, hypoxemia, fast breathing and a fast pulse. More than 40% also have pain and swelling of a leg, and in up to 60% a leg clot is found.
 
 A tender, warm, red vein, often with a palpable cord, is superficial thrombosis. An arm DVT can give a swollen, painful, red arm.
 
@@ -288,7 +299,9 @@ Oxygen saturation is not part of the score. The page [Respiratory System](?chapt
 
 Sinus tachycardia with an S wave in lead I and a Q wave and inverted T wave in lead III can suggest PE<span class="study-source-link"> (Harrison 22e, p. 2160)</span>.
 
-**CT pulmonary angiography** is the first imaging test for PE. It also shows a dilated right ventricle and other diagnoses. A chest film mainly excludes other causes.
+**CT pulmonary angiography** is the first imaging test for PE. It also shows a dilated right ventricle and other diagnoses. A chest film mainly excludes other causes. Rarely the film shows a dark area without vessels (Westermark sign) or a wedge on the pleura (Hampton hump).
+
+CT now finds more small clots, but deaths have not fallen. It is not sure that a clot in a small (subsegmental) branch matters.
 
 In severe kidney failure or contrast allergy, or to spare a young woman's chest the radiation, use a **ventilation-perfusion (V/Q) scan** instead:
 
@@ -309,6 +322,8 @@ In severe kidney failure or contrast allergy, or to spare a young woman's chest 
 In a pulmonary embolism (PE) with a systolic pressure **below 90 mm Hg**, or a fall of at least 40 mm Hg from baseline, systemic thrombolysis may be warranted on top of the anticoagulant.
 
 With a normal pressure and a strained right ventricle it brought more major bleeding and no fewer deaths. Age over 75 is a relative contraindication.
+
+Do not dissolve a leg clot through a catheter as a routine. In one trial it did not prevent the post-thrombotic syndrome and brought more major bleeding within 10 days (1.7% against 0.3%). The trials took nobody above 75.
 
 An uncomplicated leg clot, or a PE at low risk by the PE severity index (PESI), can usually be treated at home. Other diseases, bleeding risk or little support may require admission.
 
@@ -347,6 +362,10 @@ After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice 
 
 Give an IV bolus of 80 U/kg of UFH followed by 18 U/kg/h, monitored every 6 hours until stable. Aim for an anti-Xa level of 0.35 to 0.7 U/mL, which is typically 1.5 to 2.5 times the control aPTT. Harrison gives 0.3 to 0.7.
 
+**Which heparin first:** LMWH. It brings fewer clots, fewer major bleeds and fewer deaths than UFH, and usually needs no monitoring.
+
+UFH can also go under the skin in a fixed dose without monitoring: 333 U/kg first, then 250 U/kg every 12 hours. This is rarely used, for a short time and in some patients.
+
 If the aPTT stays short despite therapeutic anti-Xa activity, follow the anti-Xa level, not the aPTT<span class="study-source-link"> (Harrison 22e, p. 947)</span>.
 
 **Warfarin** (target INR 2.0–3.0) starts with UFH or LMWH. Continue overlap for at least 5 days AND until INR remains `>2.0` for at least 24 hours.
@@ -367,11 +386,27 @@ After stopping, under 3% a year recur if the trigger was major surgery or trauma
 
 **Post-thrombotic syndrome** affects 20% to 50%, 1 to 2 years after a leg clot. **Chronic thromboembolic pulmonary hypertension (CTEPH)** follows 0.4% to 6.2% of PEs and, untreated, can lead to right heart failure and death.
 
+In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and its skin turns dark and hard. In 5% to 10%, the most severe cases, it breaks open (venous ulcer).
+
 <p class="section-sources">Sources: <a href="?chapter=96#p1517">Hazzard p. 1517</a>, <a href="?chapter=96#p1519">pp. 1519–1521</a>; Harrison 22e, pp. 947, 949, 952–953, 2162–2163; ASH guideline on venous thromboembolism in cancer, 2021; Lovenox (enoxaparin) label (FDA); Eliquis (apixaban) label (FDA), 2025; Israeli apixaban guide, 2026; Xarelto (rivaroxaban) label (FDA), 2026; Savaysa (edoxaban) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026</p>
 
 ## Bleeding on an anticoagulant
 
 **Serious bleeding now:** stop the anticoagulant and any antiplatelet drug, give fluids and blood as needed, and find and treat the site. Reverse the drug when the bleeding threatens life, sits in a critical organ or a closed space, or goes on. Vitamin K does not help against a DOAC.
+
+**How often:** on an anticoagulant 3% to 5% of older patients have a major bleed each year, against 1% to 2% of younger ones.
+
+**HAS-BLED adds up the risk of bleeding, one point each**
+
+- systolic pressure above 160 mm Hg
+- a sick liver: cirrhosis, bilirubin above 2 times the limit, enzymes above 3 times
+- sick kidneys: dialysis, a transplant, creatinine from 2.26 mg/dL
+- an earlier stroke
+- a bleed that needed the hospital or a transfusion
+- an unstable INR: in the range less than 60% of the time
+- age above 65
+- an antiplatelet drug or an NSAID
+- more than 8 drinks a week
 
 **Before he bleeds:** a HAS-BLED score of **3 or more** means high bleeding risk<span class="study-source-link"> (<a href="?chapter=77#p1202">chapter 77</a>)</span>. By itself it never forbids the drug. Tested mainly in atrial fibrillation on warfarin, it shows what to correct:
 
@@ -439,7 +474,7 @@ An injured vessel wall, slow flow and blood that clots too easily (Virchow's tri
 | How long to anticoagulate | Provoked by a passing risk factor: 3 months.<br>Unprovoked with low to moderate bleeding risk: longer. Nearly 20% recur within 2 years. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a></span> |
 | Starting warfarin for a clot | Overlap heparin at least 5 days, and until the international normalized ratio (INR) is over 2.0 for 24 hours.<br>Target INR 2.0 to 3.0. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> |
 | Heparin infusion for a clot | 80 U/kg bolus, then 18 U/kg/h.<br>Anti-Xa target 0.35 to 0.7 U/mL. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> |
-| HAS-BLED score | 3 or more is high bleeding risk. Fix the risks. It is not a reason to withhold the anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a>, <a href="?chapter=77#p1202">Ch. 77, p. 1202</a></span> |
+| HAS-BLED score | 3 or more is high bleeding risk. Fix the risks. It is not a reason to withhold the anticoagulant.<br>One point each: systolic above 160, liver, kidneys, stroke, bleeding, unstable INR, over 65, antiplatelet drug or NSAID, alcohol. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a>, <a href="?chapter=77#p1202">Ch. 77, p. 1202</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a>; Harrison 22e p. 948 (HIT onset), p. 2838 (Table 369-2, 2023 ACR/EULAR antiphospholipid syndrome classification criteria); <a href="?chapter=77#p1202">Hazzard p. 1202</a> (ch. 77; HAS-BLED score of 3–9 is high risk); Pradaxa (dabigatran) and Savaysa (edoxaban) prescribing information, 2026; Lavon &amp; Tamir, Sci Rep, 2022, Table 1 (Padua).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>
