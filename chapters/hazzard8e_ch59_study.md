@@ -107,7 +107,7 @@ Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Al
 
 In Alzheimer disease, amyloid beta 42 **falls** in the spinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
 
-**Exam:** A credited choice wrongly had both rising. Chronic ischemic changes on MRI, from chronic hypertension, were credited too.
+**Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
 
 By each definition, the diagnosis needs:
 
@@ -319,12 +319,14 @@ The Lancet Commission advises<span class="study-source-link"> (2020, 2024)</span
 
 - systolic pressure **130 mm Hg or below** from age 40
 - **hearing aids** for hearing loss
-- **stopping smoking**, even in later life
+- **stopping smoking**, even in later life (2020). In 2024 a study showed the gain before age 65, not later; still advise it.
 - limiting alcohol to at most 21 units a week
 
 **Exam:** By the 2020 Lancet report, treating hypertension is the only known preventive drug treatment. By the 2024 JAMA Internal Medicine review, no single intervention has conclusive trial proof. Hearing aids were credited, not adding spironolactone.
 
-**Now:** Follow cardiovascular prevention guidelines even with memory complaints, weighing his other illnesses, quality of life and life expectancy.
+**Now:** In a 2025 trial in rural China, treating uncontrolled hypertension to below 130/80 mm Hg from age 40 lowered dementia (risk ratio 0.85).
+
+Follow cardiovascular prevention guidelines even with memory complaints, weighing his other illnesses, quality of life and life expectancy.
 
 SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI. Probable dementia did not fall significantly.
 

@@ -4,6 +4,16 @@
 
 Falls signal interacting deficits across mobility, sensation, cognition, medicines, and the environment. Effective care starts with **reconstructing the fall** and assessing gait, vision, and medications. Prevention then matches proven interventions to specific risk factors and care settings.
 
+## He has just fallen: what now
+
+After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury. If you suspect an injury of the cervical spine at this age, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
+
+He takes an anticoagulant, or an antiplatelet drug other than aspirin alone: **consider a head CT** within the same times even when none of these signs is present<span class="study-source-link"> (NICE NG232, 2023)</span>.
+
+Lying on the floor for **more than an hour** is associated with dehydration, kidney failure, pneumonia and skin damage. A patient who could not get up after a fall should practice rising from the floor, one movement at a time<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
+
+<p class="section-sources">Sources: NICE guideline NG232 (head injury, 2023); World Falls Guidelines, Age Ageing 2022</p>
+
 ## Why did he fall: the strong risk factors
 
 The table grades each risk factor by the strength of the evidence from prospective cohort studies. Strong means consistently found in high-quality studies.
@@ -137,6 +147,8 @@ With a cut-off of 10 seconds for the Alternate Step Test, sensitivity for multip
 - **T-score:** the risk of fracture.
 
 ### Orthostatic hypotension
+
+**Exam:** among the risk factors for falls it is a **weak** one.
 
 It is a sustained fall in pressure on standing, of at least **20 mm Hg systolic** or at least **10 mm Hg diastolic**. A systolic fall of only 10 mm Hg does not count.
 
@@ -287,10 +299,6 @@ When you suspect an arrhythmia, for example because palpitations come before the
 Prospective community studies report falls in **32% to 40%** of adults aged 65 and older. Beyond age 75 the rate is 40% to 50%, and in care homes 30% to 56%.
 
 Roughly **10% to 15%** of falls cause major injuries. A fall without injury can still leave a strong fear of falling. The patient may then avoid daily activities and become less mobile and more frail.
-
-Lying on the floor for **more than an hour** is associated with dehydration, kidney failure, pneumonia and skin damage. A patient who could not get up after a fall should practice rising from the floor, one movement at a time<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
-
-After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury. If you suspect an injury of the cervical spine at this age, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633</a></p>
 

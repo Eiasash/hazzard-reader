@@ -2663,7 +2663,7 @@
             "items": [
               "Delirium in the emergency department goes with depression after discharge from hospital. Asked in 2023.",
               "Dementia, immobility, sensory loss, male sex and psychoactive drugs make a patient vulnerable.",
-              "If distress or danger persists despite de-escalation, consider short-term haloperidol, usually 1 week or less (NICE, not the book)."
+              "If distress or danger persists despite de-escalation, consider haloperidol at the lowest dose, usually for 1 week or less (NICE, not the book)."
             ]
           }
         ],
@@ -2747,7 +2747,7 @@
           {
             "title": "",
             "items": [
-              "Suspected neglect, even by a legal guardian: admit for at least 24 hours and report it. Asked in 2026.",
+              "Suspected neglect, even by a legal guardian: report it. If he needs admission because of it, at least 24 hours or other immediate protection. Asked in 2026.",
               "Trap: dehydration, poor medical control or malnutrition may point to neglect, even without injury."
             ]
           }
@@ -2772,7 +2772,7 @@
             "items": [
               "Stopping risky drugs alone in the emergency department did not reduce falls at 1 year.",
               "The STRIDE trial in primary care did not prevent the first serious fall injury.",
-              "Trap: hyperextension with cervical stenosis causes central cord syndrome, not anterior cord syndrome."
+              "Trap: hyperextension with cervical stenosis can cause central cord syndrome, not anterior cord syndrome."
             ]
           }
         ],
@@ -4004,19 +4004,19 @@
       },
       {
         "title": "Sex dosing and reconciliation",
-        "mnemonic": "Every handover is a drug review. Women get half the zolpidem.",
+        "mnemonic": "Every handover is a drug review. Zolpidem in old age: avoid it.",
         "page": "309–312",
         "groups": [
           {
             "title": "",
             "items": [
               "Review all medications at care transitions. Changes caused adverse events in 20% of transfers from hospital to nursing home.",
-              "The recommended zolpidem dose for women is now half.",
+              "The recommended zolpidem dose for women is now half. In older patients the label gives both sexes 5 mg, but the Beers list says avoid it.",
               "Try non-drug care first, such as gentle exercise for pain or a structured bedtime routine in dementia."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp309–312; ACR 2026 OA Summary; AGS 2025 Alternatives",
+        "source": "Hazzard 8e, pp309–312; Ambien label (FDA); AGS Beers 2023; ACR 2026 OA Summary; AGS 2025 Alternatives",
         "tested": [],
         "revisionGroup": "Drug cautions & clinical pitfalls"
       },
@@ -4028,9 +4028,9 @@
           {
             "title": "",
             "items": [
-              "Digoxin for years without heart failure, now dehydrated: reassess it and consider tapering off. Asked in 2026.",
+              "Digoxin for years, stable sinus rhythm, no heart failure, weaker kidneys: with a normal ejection fraction, consider tapering off. Asked in 2026.",
               "Stop drugs that harm the appetite. Tube feeding sometimes requires chemical or physical restraint. Asked in 2020.",
-              "Generally avoid drugs to push hemoglobin A1c below 7.5% in most older adults."
+              "Generally avoid drugs other than metformin to push hemoglobin A1c below 7.5% in most older adults."
             ]
           }
         ],
@@ -5567,7 +5567,7 @@
             "title": "",
             "items": [
               "Hazzard's normal BMI is 19 to 25. Central obesity is a waist of 89 cm or more in women and 102 cm in men.",
-              "Now, for Europeans, a waist above 80 cm in women and above 94 cm in men counts.",
+              "Now, for European or Middle Eastern origin, above 80 cm in women and 94 cm in men.",
               "Mortality is J-shaped, higher below a BMI of 19. In old age fat may cushion falls and protect bone."
             ]
           }
@@ -5798,7 +5798,7 @@
             "title": "",
             "items": [
               "With the first tube feeds, phosphate shifts into the cells. Potassium falls and glucose rises too. Asked in 2020. Again in 2023.",
-              "Start low and advance gradually. For the first three days check weight, glucose and electrolytes, and give thiamine.",
+              "Start low and advance gradually. Check weight, glucose and electrolytes daily until stable, and give thiamine.",
               "Insulin drives phosphate, potassium, and magnesium into cells during early feeding, while sodium and water retention can bring on heart failure."
             ]
           }
@@ -7610,7 +7610,7 @@
           {
             "title": "",
             "items": [
-              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first.",
+              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first, also above 32 °C if he is unstable or very old.",
               "Handle gently and avoid central lines, because cold hearts fibrillate easily.",
               "Trap: no chest compressions or pacemaker while the patient still has a heartbeat and breathes."
             ]
@@ -7680,7 +7680,7 @@
             "title": "",
             "items": [
               "Confusion on escitalopram with a very dilute urine means too much water, not inappropriate antidiuretic hormone. Asked in 2021.",
-              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless diuretics confound.",
+              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless the urine is dilute or diuretics confound.",
               "SSRIs, small-cell lung cancer and head trauma cause inappropriate ADH without volume loss. Primary adrenal insufficiency causes hypovolemia that answers to saline."
             ]
           }
@@ -7703,7 +7703,7 @@
           {
             "title": "",
             "items": [
-              "For seizures or coma, treat immediately whatever the cause and cap the rise at no more than 8 millimoles per liter in 24 hours.",
+              "For seizures or coma, treat immediately whatever the cause and cap the rise at no more than 8 millimoles per liter in the first 24 hours.",
               "Check serum sodium frequently because restoring volume shuts off antidiuretic hormone, triggering rapid water diuresis and dangerous overcorrection."
             ]
           }
@@ -7744,7 +7744,7 @@
           {
             "title": "",
             "items": [
-              "Renin and aldosterone fall with age, so the kidney saves sodium too slowly during a loss.",
+              "With age renin rises less on standing and aldosterone tends to be lower, so the kidney saves sodium too slowly during a loss.",
               "Low pressure that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium."
             ]
           }
@@ -8623,7 +8623,7 @@
           {
             "title": "",
             "items": [
-              "Magnesium is not a drug to start for restless legs. Asked in 2024.",
+              "Magnesium is not a treatment for restless legs. Asked in 2024.",
               "Most antidepressants worsen restless legs. Bupropion does so less often.",
               "Trap: augmentation means earlier and more severe symptoms, or spread to the upper body."
             ]
@@ -8698,7 +8698,7 @@
           {
             "title": "",
             "items": [
-              "On bisoprolol, enalapril, valsartan and doxazosin, the beta-blocker is the likeliest to disturb sleep. Asked in 2022.",
+              "On bisoprolol, enalapril, valsartan and doxazosin, the beta-blocker bisoprolol is the likeliest to disturb sleep. Asked in 2022.",
               "Alerting drugs: beta-blockers and calcium channel blockers (other antihypertensives sedate), corticosteroids, bronchodilators, thyroid hormone, central nervous system stimulants, alcohol and nicotine.",
               "Trap: polysomnography is not necessary to evaluate uncomplicated insomnia."
             ]
@@ -8740,7 +8740,7 @@
       },
       {
         "title": "Insomnia pharmacotherapy",
-        "mnemonic": "Low-dose doxepin, ramelteon or orexin blockers are safer. Avoid benzodiazepines, Z-drugs and antihistamines.",
+        "mnemonic": "Low-dose doxepin, ramelteon or orexin blockers may be safer. Avoid benzodiazepines, Z-drugs and antihistamines.",
         "page": "659–661",
         "groups": [
           {
@@ -10697,13 +10697,14 @@
           {
             "title": "",
             "items": [
+              "Now operate on the day of admission or the day after.",
               "Walking with a walker before the fall is not a reason to avoid surgery. Asked in 2020.",
               "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the risk of death at 30 days compared with early mobilization. Asked in 2022.",
               "Trap: the 6-hour target of the HIP ATTACK trial did not lower 90-day mortality or major complications."
             ]
           }
         ],
-        "source": "Hazzard 8e, p795, 797; Bhandari & Swiontkowski, NEJM 2017; Jain, Int Orthop 2003; HIP ATTACK, Lancet 2020; AAOS 2021",
+        "source": "Hazzard 8e, p795, 797; Bhandari & Swiontkowski, NEJM 2017; Jain, Int Orthop 2003; HIP ATTACK, Lancet 2020; AAOS 2021; NICE CG124, 2023",
         "tested": [
           {
             "sitting": "2020",
@@ -10727,7 +10728,7 @@
             "title": "",
             "items": [
               "Orthogeriatric collaboration goes with a shorter stay and lower in-hospital and long-term mortality. Asked in 2021.",
-              "On apixaban, general anesthesia avoids the wait before a spinal; neither technique lowers mortality or delirium. Asked in 2025, then cancelled."
+              "On apixaban, general anesthesia avoids the wait of at least 72 hours before a spinal; neither technique lowers mortality or delirium. Asked in 2025, then cancelled."
             ]
           }
         ],
@@ -11900,7 +11901,7 @@
             "title": "",
             "items": [
               "Stop trospium, other anticholinergics and antihistamines first. Taper a benzodiazepine taken for a long time. Asked in 2020. Again in 2021.",
-              "Untreated pain drives delirium. Give analgesia around the clock, with rescue doses. Asked in 2021.",
+              "Untreated pain drives delirium. Give analgesia for continuous pain around the clock, with rescue doses. Asked in 2021.",
               "The blood work-up includes calcium and albumin. Asked in 2022. Again in 2023."
             ]
           }
@@ -11975,7 +11976,7 @@
             "title": "",
             "items": [
               "Without someone who knows the patient, the onset is unknown and the CAM cannot be completed. Asked in 2024.",
-              "In a lucid morning the CAM can be negative, while reported fluctuation makes the 4AT positive. Asked in 2026.",
+              "Sudden confusion with inattention makes the CAM and the 4AT positive. In a lucid morning only the 4AT stays positive. Asked in 2024. Again in 2026.",
               "Delirium stays the diagnosis even when no clear cause is found. Asked in 2026."
             ]
           }
@@ -12073,7 +12074,7 @@
             "title": "",
             "items": [
               "Untie the patient. Take out the urinary catheter and the monitor leads as soon as they are not needed. Asked in 2020.",
-              "After a hip fracture, early mobilization prevents delirium. Asked in 2023.",
+              "After a hip fracture, early mobilization lowers the risk of delirium. Asked in 2023.",
               "For sleep, try warm milk or herbal tea, relaxation music and a back massage before a pill."
             ]
           }
@@ -12108,7 +12109,7 @@
             "items": [
               "An antipsychotic is for agitation that endangers the patient or the treatment. Asked in 2024. Again in 2026.",
               "For consent, talk to the patient in the morning. The patient may then be lucid. Asked in 2022.",
-              "Trap: no antipsychotic shortens delirium. Avoid them in Parkinson disease and Lewy body dementia."
+              "Trap: no antipsychotic shortens delirium. Avoid them in Parkinson disease and Lewy body dementia. Quetiapine and clozapine worsen parkinsonism less."
             ]
           }
         ],
@@ -12654,8 +12655,8 @@
             "title": "",
             "items": [
               "Aggression that harms or risks harm is an indication for an antipsychotic. Asked in 2023.",
-              "When non-drug care has failed, give a low dose of an atypical antipsychotic for a short time. Asked in 2026.",
-              "Trap: distress alone does not qualify. Agitation that threatens safety is another exception."
+              "When non-drug care has failed and severe symptoms persist, give a low dose of an atypical antipsychotic for a short time. Asked in 2026.",
+              "Trap: distress alone does not qualify. An emergency with danger does not wait either."
             ]
           }
         ],
@@ -12683,12 +12684,13 @@
             "title": "",
             "items": [
               "Change one drug at a time. Use no long-acting injection unless a chronic psychotic disorder coexists.",
-              "Antipsychotics raise cardiovascular death, and haloperidol can cause seizures. Limit the course and stop when symptoms resolve. Asked in 2021. Again in 2024.",
-              "Beers accepts an antipsychotic for bipolar disorder or schizophrenia, not for dementia behavior or delirium prevention. Asked in 2020."
+              "Antipsychotics raise cardiovascular death, and haloperidol can cause seizures. Limit the course: even when it works, try a taper within 4 months. Asked in 2021. Again in 2024.",
+              "Beers accepts an antipsychotic for bipolar disorder or schizophrenia, not for routine behavior in dementia or to prevent delirium. Asked in 2020.",
+              "Now Beers (2023) allows one for behavior in dementia only when non-drug care failed or is impossible and he threatens substantial harm."
             ]
           }
         ],
-        "source": "Hazzard 8e, p927–928; AGS Beers Criteria 2019 (exam-cited)",
+        "source": "Hazzard 8e, p927–928; AGS Beers Criteria 2019 (exam-cited) and 2023; APA 2016",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -12732,12 +12734,12 @@
             "title": "",
             "items": [
               "With clonazepam, venlafaxine, mirtazapine and quetiapine on the list, reduce or stop clonazepam first. Asked in 2026.",
-              "The advantage of Z-drugs is small: they only shorten the time to fall asleep a little. Asked in 2020.",
+              "Avoid Z-drugs: they only shorten the time to fall asleep a little, and they cause delirium, falls and fractures. Asked in 2020.",
               "Trap: a new thiazide, added to lithium and an angiotensin-converting enzyme (ACE) inhibitor, can bring on lithium toxicity."
             ]
           }
         ],
-        "source": "Hazzard 8e, p929–931; AGS Beers Criteria 2019, Table 4, p. 13 (exam-cited)",
+        "source": "Hazzard 8e, p929–931; AGS Beers Criteria 2019, Table 4, p. 13 (exam-cited) and 2023, Table 2",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -12808,12 +12810,12 @@
             "title": "",
             "items": [
               "TRAP is tremor at rest, rigidity, akinesia or bradykinesia, and postural reflex loss. Every set of criteria requires bradykinesia.",
-              "Exposure to manganese and other heavy metals raises the risk. Asked in 2024.",
-              "Contact sport raises the risk of dementia with Lewy bodies. Asked in 2024."
+              "Exposure to manganese and other heavy metals goes with a higher risk. Asked in 2024.",
+              "Contact sport goes with a higher risk of dementia with Lewy bodies. Asked in 2024."
             ]
           }
         ],
-        "source": "Hazzard 8e, p935–939",
+        "source": "Hazzard 8e, p935–939, 999",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -12830,7 +12832,7 @@
       },
       {
         "title": "Braak Parkinson stages (1–6)",
-        "mnemonic": "Nose and gut first (stages 1 and 2), nigra next (from stage 3), neocortex last (5 and 6).",
+        "mnemonic": "Medulla and nose first (stages 1 and 2). Nigra next (from stage 3), neocortex last (5 and 6).",
         "page": "938–939",
         "groups": [
           {
@@ -12861,12 +12863,12 @@
             "title": "",
             "items": [
               "A tremor at rest that starts on one side supports Parkinson disease. Asked in 2024. Again in 2026.",
-              "A symmetric tremor of both hands with a head tremor is essential tremor. Give a beta-blocker. Asked in 2021.",
+              "A symmetric tremor of both hands with a head tremor is essential tremor. If it disables, give a beta-blocker or primidone. Asked in 2021.",
               "Trap: smell loss and cardiac denervation count as a single criterion."
             ]
           }
         ],
-        "source": "Hazzard 8e, p939–941; Postuma et al., MDS 2015; AAN 2011",
+        "source": "Hazzard 8e, p939–941; Harrison 22e, p3509; Postuma et al., MDS 2015; AAN 2011",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -12939,7 +12941,7 @@
             "title": "",
             "items": [
               "Worse before each dose: give levodopa more often. Asked in 2026.",
-              "Dance-like movements on levodopa: lower the dose. Asked in 2024.",
+              "Troublesome dance-like movements at the peak of a dose: make each dose smaller, more often if needed. Asked in 2024.",
               "Gambling, shopping or binge eating: the dopamine agonist is the cause. Asked in 2022. Again in 2024."
             ]
           }
@@ -13003,7 +13005,7 @@
             "title": "",
             "items": [
               "For visions, first exclude infection and metabolic causes, then lower the drug load. Asked in 2026.",
-              "For frightening visions, give quetiapine. Most other antipsychotics worsen parkinsonism. Asked in 2021.",
+              "For frightening visions the answer was quetiapine; clozapine was not offered. Avoid every antipsychotic except these two and pimavanserin. Asked in 2021.",
               "Depression does not improve when the dopaminergic dose is lowered. Asked in 2024."
             ]
           }
@@ -14802,7 +14804,7 @@
           {
             "title": "",
             "items": [
-              "In COPD with low oxygen saturation, oxygen improves quality of life and prolongs life. Asked in 2022.",
+              "In COPD with severe resting hypoxemia, oxygen improves quality of life and prolongs life. Asked in 2022.",
               "Without hypoxemia, air flow relieves dyspnea as well as oxygen does. CPAP does not suit an unconscious, dying patient. Asked in 2024.",
               "Noninvasive ventilation can help relieve symptoms in advanced lung cancer with COPD. Asked in 2021."
             ]
@@ -16779,7 +16781,7 @@
       },
       {
         "title": "Secondary hypertension workup",
-        "mnemonic": "A sudden diastolic rise points to the renal arteries.",
+        "mnemonic": "Mainly diastolic pressure, above all a sudden one, points to the renal arteries.",
         "page": "1222–1223",
         "groups": [
           {
@@ -16880,7 +16882,7 @@
             "items": [
               "At 68 with pressures around 135/85: weight loss, exercise and a low-salt diet, without drugs. Asked in 2023.",
               "Weight loss, aerobic exercise, and lower sodium or alcohol each roughly equal one drug (few trials were solely in older adults).",
-              "In the TONE trial, losing 4 kg and 40 mmol/day sodium cut drug restart 30%."
+              "In the TONE trial, losing 4 kg or 40 mmol/day sodium cut drug restart 30%."
             ]
           }
         ],
@@ -16936,7 +16938,7 @@
           {
             "title": "",
             "items": [
-              "After a myocardial infarction, the drug to choose is an ACE inhibitor. Asked in 2022.",
+              "After a myocardial infarction, the credited drug is an ACE inhibitor. Asked in 2022.",
               "Thiazides cut systolic pressure best and improve bone density. Low potassium, high uric acid and impaired glucose tolerance are uncommon at low doses.",
               "Hazzard prefers longer-acting chlorthalidone. A later trial found no fewer events than with hydrochlorothiazide, and more hypokalemia."
             ]
@@ -17008,7 +17010,7 @@
       },
       {
         "title": "Israeli hypertension guidelines",
-        "mnemonic": "Go by function, not by age: the independent old are treated like the young old.",
+        "mnemonic": "Go by function, not only by age: the independent old are treated like the young old.",
         "groups": [
           {
             "title": "",
@@ -17351,18 +17353,19 @@
       },
       {
         "title": "COPD spirometry thresholds",
-        "mnemonic": "Fixed ratio fools you twice: old lungs look sick, stiff chests hide disease — trust the Z-score.",
+        "mnemonic": "Fixed ratio fools you twice: old lungs look sick, stiff chests hide disease.",
         "page": "1236, 1243–1244",
         "groups": [
           {
             "title": "",
             "items": [
               "GOLD can overdiagnose older adults because FEV1/FVC falls with normal aging. Asked in 2026.",
-              "Trap: kyphosis, obesity or weak muscles lower FVC. The ratio then looks normal and hides disease."
+              "Trap: kyphosis, obesity or weak muscles lower FVC. The ratio then looks normal and hides disease.",
+              "Now: with symptoms and exposure the limit is 0.70. Between 0.6 and 0.8 repeat the spirometry on another day."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-5, pp1236, 1243–1244",
+        "source": "Hazzard 8e, Table 81-5, pp1236, 1243–1244; GOLD 2027 Report",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -17441,11 +17444,11 @@
           {
             "title": "",
             "items": [
-              "A LAMA usually comes first because it cuts flares more than a LABA. Keep the rescue short-acting β2-agonist (SABA)."
+              "Exam: a LAMA usually comes first because it cuts flares more than a LABA. Now: a LAMA for few symptoms without flares, otherwise LABA+LAMA from the start. Keep the rescue short-acting β2-agonist (SABA)."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, pp1250, 1253",
+        "source": "Hazzard 8e, Table 81-10, pp1250, 1253; GOLD 2027 Report",
         "tested": [],
         "revisionGroup": "Pharmacologic management (stable COPD)"
       },
@@ -17586,7 +17589,7 @@
             "title": "",
             "items": [
               "In a winter flare, take an influenza swab to decide on antiviral treatment. Asked in 2025.",
-              "Treat a positive test for influenza or coronavirus as the cause.",
+              "Treat a positive test for influenza or SARS-CoV-2 as the cause.",
               "Culture sputum only after outpatient failure or with Pseudomonas risk."
             ]
           }
@@ -17989,7 +17992,7 @@
             "title": "",
             "items": [
               "Advanced cirrhosis points to a prerenal cause. Asked in 2026.",
-              "Hemolytic-uremic syndrome is an intrinsic cause. Asked in 2024.",
+              "Hemolytic-uremic syndrome is an intrinsic cause. Acute heart failure from malignant hypertension was credited too. Asked in 2024.",
               "Trap: myoglobin after a long seizure injures the kidney itself. Fecal impaction is postrenal."
             ]
           }
@@ -18017,7 +18020,7 @@
           {
             "title": "",
             "items": [
-              "Escitalopram is not linked to acute kidney injury. NSAIDs, diuretics, ACE inhibitors, ARBs and antibiotics are. Asked in 2022.",
+              "Escitalopram is not among the common culprits of acute kidney injury. NSAIDs, diuretics, ACE inhibitors, ARBs and antibiotics are. Asked in 2022.",
               "Little urine, low oxygen and lung congestion after fluids: overload is the reason to dialyze. Asked in 2021.",
               "Trap: diuretics help overload, but pushing the urine output does not improve outcomes."
             ]
@@ -18040,7 +18043,7 @@
       },
       {
         "title": "Glomerulonephritis in older adults",
-        "mnemonic": "Childhood diseases come back: postinfectious glomerulonephritis and small-vessel vasculitis peak again in old age.",
+        "mnemonic": "A childhood disease comes back: postinfectious glomerulonephritis peaks again in old age. So does small-vessel vasculitis.",
         "page": "1283–1284",
         "groups": [
           {
@@ -18063,7 +18066,7 @@
           {
             "title": "",
             "items": [
-              "The commonest cause of nephrotic syndrome in older adults is diabetic nephropathy. Asked in 2024.",
+              "The commonest cause of nephrotic syndrome in adults overall is diabetic nephropathy, also the exam's answer for older adults. Asked in 2024.",
               "Typical diabetic patients are rarely biopsied, so biopsy series look different."
             ]
           }
@@ -18104,7 +18107,7 @@
           {
             "title": "",
             "items": [
-              "Uremic delirium or dementia? Offer a time-limited dialysis trial with goals agreed in advance.",
+              "Uremic delirium or dementia? Offer a time-limited dialysis trial with its length fixed in advance.",
               "Trap: a low pre-dialysis albumin predicts death but does not necessarily mean protein-energy malnutrition."
             ]
           }
@@ -18193,7 +18196,7 @@
             "title": "",
             "items": [
               "A competent patient asks to stop: first make sure depression is not driving it. Asked in 2023.",
-              "Then document capacity, involve family as desired, and arrange palliative or hospice care."
+              "Then document capacity, involve family and friends, and arrange palliative or hospice care."
             ]
           }
         ],
@@ -18220,7 +18223,7 @@
             "title": "",
             "items": [
               "In Israel dialysis, like any treatment, needs informed consent, so a competent patient may refuse it.",
-              "Under the Dying Patient Act, a cyclic treatment such as hemodialysis may be left unrenewed.",
+              "Under the Dying Patient Act, a cyclic treatment may be left unrenewed if a dying patient does not want his life prolonged. For the exam, dialysis is not continuous.",
               "Trap: stopping a continuous treatment that may cause death is not allowed."
             ]
           }
@@ -20146,7 +20149,7 @@
             "items": [
               "Examine at least 12 lymph nodes. Older adults often get too few, which goes with more recurrence and lower survival.",
               "High-volume centers show lower mortality after colon surgery, most clearly above 80.",
-              "In one study of people aged 70 or older laparoscopy lowered overall morbidity (17.6% against 37.3%), not mortality."
+              "In one study of people aged 70 or older laparoscopy lowered overall morbidity (17.6% against 37.3%)."
             ]
           }
         ],
@@ -20184,7 +20187,7 @@
           {
             "title": "",
             "items": [
-              "Remove the primary tumor only for impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
+              "Remove the primary tumor only for present or impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
               "Fluorouracil, capecitabine and irinotecan match the survival of younger patients. Older adults get more severe neutropenia, stomatitis or diarrhea."
             ]
           }
@@ -20201,7 +20204,7 @@
           {
             "title": "",
             "items": [
-              "Cetuximab and panitumumab need wild-type KRAS. An early, severe acne-like rash predicts a better response."
+              "Cetuximab and panitumumab need wild-type KRAS. Now, first-line, also a left-sided tumor with no other RAS or BRAF mutation. An early, severe acne-like rash predicts a better response."
             ]
           }
         ],
@@ -20983,7 +20986,7 @@
             "items": [
               "A long prothrombin time alone points to warfarin, poor vitamin K intake or factor VII. A lupus anticoagulant clots and does not bleed.",
               "Prolonged bleeding after surgery with an isolated long aPTT means factor XI deficiency. Asked in 2023.",
-              "Think of acquired hemophilia A with new soft-tissue or gut bleeding and a long aPTT that mixing does not correct."
+              "Think of acquired hemophilia A with new soft-tissue or gut bleeding and a long aPTT that mixing does not correct after incubation."
             ]
           }
         ],
@@ -21030,7 +21033,7 @@
             "title": "",
             "items": [
               "With falling platelets on heparin, a new deep vein thrombosis supports the diagnosis. Asked in 2022.",
-              "Score with the 4Ts and confirm with a serotonin release assay. Stop all heparin, give no platelets and delay warfarin.",
+              "Score with the 4Ts and confirm with a serotonin release assay. Stop all heparin, give no routine platelets and delay warfarin.",
               "Then use argatroban (suits severe kidney disease), bivalirudin, fondaparinux or a direct oral anticoagulant."
             ]
           }
@@ -21053,7 +21056,7 @@
           {
             "title": "",
             "items": [
-              "Escitalopram does not raise the risk of deep vein thrombosis. It impairs platelets: more bleeding, not more clots. Asked in 2025.",
+              "Escitalopram does not raise the risk of deep vein thrombosis. It may impair platelets: think of bleeding, not clots. Asked in 2025.",
               "A second stroke with platelets around 100 should raise suspicion of antiphospholipid syndrome. Asked in 2026.",
               "Cancer raises the risk of venous thromboembolism (VTE) four- to sevenfold. Hormone therapy raises it nearly threefold, especially in the first year."
             ]
@@ -21647,7 +21650,7 @@
             "title": "",
             "items": [
               "A solid 2 cm nodule with microcalcifications needs aspiration, even with normal thyroid tests. Asked in 2021.",
-              "Calcifications in the gland on ultrasound raise the risk of cancer. Asked in 2025.",
+              "Microcalcifications in a nodule on ultrasound raise the risk of cancer. Asked in 2025.",
               "Medullary cancer: test the RET gene. Lymphoma needs a large-needle or surgical biopsy, without thyroidectomy."
             ]
           }
@@ -22015,7 +22018,7 @@
             "title": "",
             "items": [
               "Never biopsy the muscle just needled for electromyography. Let magnetic resonance imaging pick the muscle.",
-              "Trap: aging and cool limbs slightly lengthen motor unit potentials, but aging alone never produces fibrillations or positive sharp waves."
+              "Trap: aging (slightly) and cool limbs lengthen motor unit potentials, but aging alone never produces fibrillations or positive sharp waves."
             ]
           }
         ],
@@ -22032,7 +22035,7 @@
             "items": [
               "Rash, leg pain and a high CK: expect myopathic changes in the proximal muscles on electromyography. Asked in 2023.",
               "Anti-melanoma differentiation-associated protein 5: skin ulcers and fast-moving lung disease, often with little weakness.",
-              "Older patients have fewer remissions and more deaths (cancer, aspiration pneumonia). Check swallowing early."
+              "Older patients have fewer remissions and more deaths (cancer, bacterial pneumonia). Check swallowing early."
             ]
           }
         ],
@@ -22072,7 +22075,7 @@
             "title": "",
             "items": [
               "Hypothyroid myopathy poses as polymyositis (high CK) or polymyalgia. Look for slow relaxation after a tap.",
-              "In hyperthyroid weakness and in osteomalacia CK stays normal."
+              "In hyperthyroid weakness and in osteomalacia CK is usually normal."
             ]
           }
         ],
@@ -22088,7 +22091,7 @@
             "title": "",
             "items": [
               "Amiodarone can raise the risk of statin myopathy. So can macrolides, cyclosporine, fibrates and grapefruit. Asked in 2020.",
-              "Steroid myopathy or myositis relapse? Normal CK and high urine creatinuria favor the steroid: taper it and exercise.",
+              "Steroid myopathy or myositis relapse? Normal CK and an EMG without inflammatory changes favor the steroid: taper it and exercise.",
               "Acute alcoholic rhabdomyolysis mimics severe polymyositis. With conservative care, CK may drop over days to a week."
             ]
           }
@@ -22191,7 +22194,7 @@
             "title": "",
             "items": [
               "With a high risk of steroid side effects, add tocilizumab from the start. Asked in 2025.",
-              "Never wait for the biopsy to start steroids. It stays informative for about a week.",
+              "Never wait for the biopsy to start steroids. Take it ideally within 1 week.",
               "Relapses return mostly as polymyalgia, not blindness. A rising ESR without symptoms means look for aortitis or hidden infection."
             ]
           }
@@ -22941,7 +22944,7 @@
             "title": "",
             "items": [
               "With a long-term catheter, culture the urine only if you suspect a symptomatic infection.",
-              "Delirium alone with bacteriuria: observe, and look for other causes."
+              "Delirium alone with bacteriuria, no catheter: observe, and look for other causes."
             ]
           }
         ],
@@ -22958,7 +22961,7 @@
             "items": [
               "Septic shock without a clear focus: vancomycin into a vein plus piperacillin-tazobactam or a carbapenem.",
               "In septic shock at age 65 or older, aim first for a mean arterial pressure of 60 to 65 mmHg.",
-              "A native valve gets vancomycin plus ceftriaxone, and now so does a prosthetic valve after its first year. In that year: vancomycin, gentamicin and cefepime."
+              "A native valve gets vancomycin plus ceftriaxone, and now so does a prosthetic valve after its first year, plus doxycycline. In that year: vancomycin, gentamicin and cefepime."
             ]
           }
         ],
@@ -23005,7 +23008,7 @@
       },
       {
         "title": "Gastrointestinal infection and C. difficile",
-        "mnemonic": "Vancomycin first in the exam, fidaxomicin first now. Stool transplant for the relapse.",
+        "mnemonic": "Vancomycin first in the exam, fidaxomicin first now. Stool transplant for repeated relapse.",
         "page": "1672–1673, 1675",
         "groups": [
           {
@@ -23076,7 +23079,7 @@
             "items": [
               "Autoimmune disease is commoner than in the young. The commonest single cause is temporal arteritis or polymyalgia rheumatica. Asked in 2021. Again in 2026.",
               "Deep vein thrombosis is one cause of fever of unknown origin. Asked in 2024.",
-              "Trap: when giant cell arteritis threatens vision, start the steroid at once, before the biopsy."
+              "Trap: when giant cell arteritis is suspected, start the steroid at once, before the biopsy."
             ]
           }
         ],
@@ -23169,7 +23172,7 @@
       },
       {
         "title": "Resistant pneumonia risk scores",
-        "mnemonic": "Zero Shorr points lower the suspicion of resistance, but do not rule it out.",
+        "mnemonic": "No recent hospital stay, nursing home, dialysis or critical illness: resistant germs are unlikely, but not ruled out.",
         "page": "1682–1684",
         "groups": [
           {
@@ -23219,7 +23222,7 @@
       },
       {
         "title": "Pneumonia severity and admission",
-        "mnemonic": "Admit at PSI class III or a CURB-65 of 2.",
+        "mnemonic": "CURB-65 of 2: consider the hospital. CURB-65 of 3 or PSI class III: admit.",
         "page": "1686–1687",
         "groups": [
           {
@@ -23279,13 +23282,13 @@
           {
             "title": "",
             "items": [
-              "A fit older man treated at home: cefuroxime with azithromycin. Asked in 2022.",
+              "A fit older man treated at home: cefuroxime with azithromycin. Asked in 2022. Now amoxicillin or doxycycline alone if healthy.",
               "Frail patients take ertapenem, amoxicillin-clavulanate, or ceftriaxone with clindamycin. Now no routine cover for anaerobes.",
               "Trap: intensive care needs combination therapy. A fluoroquinolone alone is not enough."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 105-8 and 105-11, p1687–1689; Harrison 22e, Table 131-4, p1027",
+        "source": "Hazzard 8e, Tables 105-8 and 105-11, p1687–1689; Harrison 22e, Table 131-4, p1027; ATS/IDSA 2019",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -23327,13 +23330,14 @@
           {
             "title": "",
             "items": [
+              "Now under 5 days, at least 3, once nonsevere community-acquired pneumonia is stable.",
               "Poor mouth care and aspiration: order careful oral hygiene. Asked in 2025.",
               "Starting omeprazole does not protect against aspiration pneumonia. Asked in 2020.",
               "Trap: raising the head of the bed after meals makes sense, but trials have not proven it."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1690–1691; Chapter 11, p165; Harrison 22e, p1028",
+        "source": "Hazzard 8e, p1690–1691; Chapter 11, p165; Harrison 22e, p1028; ATS 2025",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -24286,7 +24290,7 @@
             "items": [
               "בטיפול שבתוספת הראשונה בחירום אפשר להסכים בעל פה. מתעדים בכתב בהקדם האפשרי גם הסכמה בעל פה וגם הסכמה בפני עדים.",
               "אם בגלל החירום אי אפשר לקבל הסכמה, נותנים טיפול דחוף. לטיפול שבתוספת נדרשת הסכמת שלושה רופאים, אלא אם נסיבות החירום אינן מאפשרות זאת.",
-              "מטופל כשיר רשאי לסרב גם לדיאליזה. רק ועדת האתיקה רשאית לאשר טיפול למרות הסירוב בסכנה חמורה ובתנאי החוק.",
+              "מטופל כשיר רשאי לסרב גם לדיאליזה. רק ועדת האתיקה רשאית לאשר טיפול למרות הסירוב בסכנה חמורה ובתנאי החוק. אם אי אפשר לכנס אותה בזמן, סמכויותיה עוברות לבית המשפט המחוזי.",
               "תרשומת אישית של המטפל אינה חלק מהרשומה הרפואית."
             ]
           }
@@ -24325,7 +24329,7 @@
               "ייפוי כוח לפי חוק החולה הנוטה למות נפרד מייפוי כוח מתמשך. העדים אינם מיופי הכוח ואין להם עניין בממנה.",
               "הרופא האחראי חייב לעיין גם בהנחיות מקדימות שפג תוקפן, אף שכבר אינן מחייבות.",
               "חובה לפעול להקלת כאב וסבל גם כשכרוך בכך סיכון סביר לחיים.",
-              "אין מונעים מזון בגלל קיהיון בלבד. מעדיפים האכלה איטית דרך הפה. בהזנה מלאכותית ממושכת מעדיפים גסטרוסטומיה אנדוסקופית מלעורית (PEG) על זונדה קבועה אם הפעולה מתאימה. אין מתקינים PEG במחלה חריפה או בשלב הסופי."
+              "אין מונעים מזון בגלל דמנציה בלבד. מעדיפים האכלה איטית דרך הפה. בהזנה מלאכותית ממושכת מעדיפים גסטרוסטומיה אנדוסקופית מלעורית (PEG) על זונדה קבועה אם הפעולה מתאימה. אין מתקינים PEG במחלה חריפה או בשלב הסופי."
             ]
           }
         ]
@@ -24354,7 +24358,7 @@
           {
             "title": "",
             "items": [
-              "בודקים מצב כרוני או קבוע. מדווחים על פגיעה בפועל או על סכנה ממשית לאובדן שליטה פתאומי.",
+              "בודקים מצב כרוני או קבוע. מדווחים על פגיעה בפועל, על ספק בכושר הנהיגה או על סכנה ממשית לאובדן שליטה פתאומי.",
               "אבחנה התחלתית בלי פגיעה או סיכון אינה מספיקה. במצב חריף חולף מזהירים מפני נהיגה עד להתייצבות ומתעדים.",
               "החריג של עילפון ואזווגאלי אופייני חל ברישיון פרטי בלבד."
             ]
@@ -24363,7 +24367,7 @@
       },
       {
         "title": "התעמרות בזקנים",
-        "mnemonic": "יש יסוד? שוברים סוד. חשד סביר לעבירה בחסר ישע בידי האחראי עליו מחייב דיווח מיידי לפקיד סעד או למשטרה. אם הפגיעה מצריכה אשפוז, מאשפזים ל־24 שעות לפחות או נוקטים אמצעי הגנה מיידיים אחרים.",
+        "mnemonic": "יש יסוד? שוברים סוד. חשד סביר לעבירה בחסר ישע בידי האחראי עליו מחייב דיווח בהקדם האפשרי לפקיד סעד או למשטרה. אם הפגיעה מצריכה אשפוז, מאשפזים ל־24 שעות לפחות או נוקטים אמצעי הגנה מיידיים אחרים.",
         "source": "חוק העונשין (סעיף 368ד, תיקון 152); חוזרי מנכ״ל 22/03 ו־20/2012; פקודת התעבורה (סעיף 12ב) וחוזר 6/2023 (עדכון 24.08.2023)",
         "revisionGroup": "התעמרות בזקנים",
         "groups": [
@@ -24371,7 +24375,7 @@
             "title": "",
             "items": [
               "כאשר קיימת חובת דיווח מדווחים גם אם חסר הישע מתנגד. אין לכפות טיפול על זקן כשיר שאינו חסר ישע.",
-              "בודקים ביחידות ומזמינים עובד סוציאלי מיד. מצלמים רק בהסכמה. מתאמים שחרור עם פקיד סעד והצוות המטפל."
+              "בודקים ביחידות ומזמינים עובד סוציאלי מיד. מצלמים רק בהסכמה. מחליטים על השחרור בעצה אחת עם פקיד הסעד והצוות המטפל."
             ]
           }
         ]
