@@ -79,7 +79,7 @@ Below 10 points the risk is low, 10 to 19 intermediate.
 
 - **Oxygen.** CURB-65 leaves it out, yet it may be the best predictor in older adults.
 - **Earlier function.** Patients with moderate to severe dependence die more often.
-- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more ([Emergency Department Care](?chapter=15s&focus=full)).
+- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more ([Emergency Department Care](?chapter=15s&focus=full)). What they ask: [Emergency Department Care](?chapter=15s&focus=full).
 - **Lactate.** A serum lactate of 2 mmol/L or higher predicts 30-day mortality.
 
 CRP and white cells may underestimate the severity in old age. Procalcitonin may help to judge it.
@@ -151,7 +151,7 @@ In advanced dementia with a limited prognosis, antibiotics by vein have no prove
 
 ## Which germ do I have to think of
 
-Pneumonia usually has a single cause, most often *Streptococcus pneumoniae*. It causes 20% to 65% of cases, and viruses 12% to 18%.
+Pneumonia usually has a single cause, most often *Streptococcus pneumoniae*. It causes 20% to 65% of cases, and viruses 12% to 18%. In some studies 10% to 15% were mixed infections.
 
 With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, while *Haemophilus influenzae* and gram-negative bacilli become relatively more frequent.
 
@@ -224,7 +224,7 @@ Without recent hospitalization, long-term care, hemodialysis or critical illness
 - The germ was found in his airways within the last year.
 - In the last 90 days he was in hospital and received antibiotics by vein. Here the extra cover is for severe pneumonia only. Otherwise take cultures and start the standard treatment.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard pp. 1680–1683</a> (<a href="?chapter=105#book-table-105-1">Tables 105-1</a>, <a href="?chapter=105#book-table-105-2">105-2</a>, <a href="?chapter=105#book-table-105-3">105-3</a>), <a href="?chapter=105#p1688">p. 1688</a> (<a href="?chapter=105#book-table-105-10">Table 105-10</a>); Harrison 22e, p. 1024; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard pp. 1680–1683</a> (<a href="?chapter=105#book-table-105-1">Tables 105-1</a>, <a href="?chapter=105#book-table-105-2">105-2</a>, <a href="?chapter=105#book-table-105-3">105-3</a>), <a href="?chapter=105#p1688">p. 1688</a> (<a href="?chapter=105#book-table-105-10">Table 105-10</a>); Harrison 22e, p. 1024; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016; <a href="?chapter=105#p1689">Hazzard p. 1689</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
 ## What the cultures, the urine antigen and the virus test tell me

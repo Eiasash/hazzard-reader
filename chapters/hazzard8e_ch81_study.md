@@ -83,7 +83,7 @@ Some people without obstruction also need follow-up with spirometry, among them<
 
 A flare (acute exacerbation) is a worsening of dyspnea, sputum volume or purulence beyond the usual daily variation that calls for a change in therapy. It builds up over a few days, at most 14<span class="study-source-link"> (GOLD, 2027)</span>.
 
-An older patient has two to three flares a year on average. Two or more flares in a year, or one that needed admission, announce the next one. A flare also raises the risk of myocardial infarction, pulmonary embolism and stroke.
+An older patient has two to three flares a year on average. Two or more flares in a year, or one that needed admission, announce the next one. A flare also raises the risk of myocardial infarction, pulmonary embolism and stroke. From age 75, flares cause up to 20% of hospital admissions.
 
 ### What only looks like a flare
 
@@ -325,6 +325,13 @@ Before starting long-term nocturnal NIV for stable COPD with persistent hypercap
 ## Which inhaler can this patient use
 
 Watch him prepare and use the inhaler, then ask him to show it back to you (teach-back). Check this before you change the drug<span class="study-source-link"> (GOLD, 2027)</span>.
+
+**Nonadherence:** 50% to 60% of the patients do not take their drugs as prescribed, and this goes with more flares. Look for the cause:
+
+- cognitive impairment, or hands that cannot work the device
+- a complicated regimen
+- cost
+- no benefit that he feels, or side effects
 
 Cognitive impairment impairs inhaler learning. The warning signs are a **Mini-Mental State Examination (MMSE) below 24**, failed intersecting pentagons, or 15 or more on the EXIT-25, a test of executive function.
 
