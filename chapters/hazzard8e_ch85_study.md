@@ -430,10 +430,10 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 | Upper GI bleeding: blood and endoscopy | Exam: transfuse at hemoglobin 8 g/dL or less.<br>Now: below 7, or below 8 with cardiovascular disease.<br>Endoscopy within 24 to 48 hours. Now within 24 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
 | High-risk bleeding ulcer | Forrest rebleeding risk: 55% if active, 43% with a visible vessel, 5% with a clean base.<br>After hemostasis: 80 mg bolus, then 8 mg/h into a vein for 72 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
 | Aspirin after an ulcer bleed | Secondary prevention: restart within 1 to 3 days, at most 7.<br>Now do not stop it, or restart once hemostasis is confirmed. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
-| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Complete Rockall of 2 or less, on a scale of 0 to 11. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, ACG 2021</span> |
+| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Complete Rockall of 2 or less, on a scale of 0 to 11.<br>Glasgow-Blatchford 0 means: blood urea nitrogen below 18.2 mg/dL, hemoglobin 13 or more in men and 12 or more in women, systolic above 109, pulse below 100, and none of the other signs. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, ACG 2021</span> |
 | Bleeding in cirrhosis | Over 50% of upper gastrointestinal bleeding in cirrhosis is nonvariceal.<br>Varices can bleed when the hepatic venous pressure gradient exceeds 12 mmHg. | <span class="study-source-link"><a href="?chapter=85#p1332">p. 1332</a></span> |
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a></p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a>; Harrison 22e, p. 319</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9c4a66523aee26652ec01e3,mcq-5148c45e20a14edc6b3c205b,mcq-0cd4f4f46a752c02ded1a842,mcq-dd84ab2a8a962111bd9b32b2,mcq-df7467a91c55e65d07e6d730">Asked 5x · 2024, 2022, 2021</a></p>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>

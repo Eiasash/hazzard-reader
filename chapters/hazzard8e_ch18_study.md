@@ -30,7 +30,7 @@ Poorly managed transitions cause predictable, measurable harms. The main ones ar
 | Adverse events within 3 weeks | **19%** (~1 in 5 medical patients); 66% adverse drug events (ADEs), ~1/3 preventable and ~1/3 ameliorable | Over half of avoidable events stem from poor inter-provider communication |
 | Uncommunicated pending tests | **~1/3** of discharged patients; ≥10% actionable | Results never reach the receiving team |
 | Medication discrepancies | **30%–50%** of posthospital patients; causes ED visits, readmission, or death | Incomplete reconciliation or inadequate caregiver preparation |
-| Early 30-day rehospitalization | Nearly half could be avoided with better transitional care | Fragmented follow-up in complex older adults |
+| Early 30-day rehospitalization | Nearly half could be avoided with better transitional care<br>A systematic review says 27.1%, with a range of 5% to 79% | Fragmented follow-up in complex older adults |
 
 <p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares)</p>
 

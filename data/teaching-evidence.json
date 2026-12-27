@@ -295869,24 +295869,6 @@
       "firstSix": "בן85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית",
       "sha256": "37658454a3182e12bcb1973f060daa5ea57686b5c942793d54182e4ae1154e2e"
     },
-    "study/107s/row/0225c63aeb5e7234948b@0c35f5039e2fa61122e88692e56b18e8e591cb367dd2789b63cdd6b2e56ede93": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
-      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2"
-    },
-    "study/107s/row/0225c63aeb5e7234948b@130087e48ad1da4db5a5df2cb79496ea588a150cda5bff183dab0e5ac292a089": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The vaccine efficacy VE for the",
-      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
-    },
-    "study/107s/row/0225c63aeb5e7234948b@a57deda8f988787b884e1ea53ec849c0c142b93e22f456a94910e7fd08f636bb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The VE against herpes zoster was",
-      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
-    },
     "study/107s/row/0e57f5808a9fc2b53a6b@8999e33c3c4de15a04a00a8e4b7b5d834df2a9e42778b0e89c25ec5d6947155a": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 27",
@@ -299521,24 +299503,6 @@
       "locator": "p. 199",
       "firstSix": "The days spent delirious and the",
       "sha256": "1b4658faa38cce14a48d868d0a3df39869beb8dea00168bcea2212f2cb29ba3f"
-    },
-    "study/15s/row/07d614e50a7ab805b8d9@21cf78cd7e66e7ae18ba7b9e3b55c49781264cf34dca9f363ff01c6316f50a10": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "1 Drowsy not alert but awake",
-      "sha256": "76d1fc9232c1496b1f9d8721aeb044118a38bee23fbf00f1bcaf8bc0cf1716c9"
-    },
-    "study/15s/row/07d614e50a7ab805b8d9@8a741a1b275761bca78ec54d6362a97ad3e60f610d16f9480b83921ea797ab6d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "2 Light sedation briefly awakens with",
-      "sha256": "6386009b9c50a2e21e065681db4e96cb0194ae3c1430d5bc671ef1f8e761e96a"
-    },
-    "study/15s/row/07d614e50a7ab805b8d9@b93c41c5c15f319b19b2ad160172e8d782d40931b6834a039e3ee9e5525bfa41": {
-      "source": "guidelines/PubMed-26113020-Han-2015-RASS-delirium-older-ED-patients-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Using a RASS 1 or 1",
-      "sha256": "c1fb4d1b5c253c94410877330533f17d313863fe3cd2665f99506dee5d192fa9"
     },
     "study/15s/row/5da32eb652a5bad40d91@674845f024ba6fd4f83947f31a3787ec30525cc8529d475edfa09d7454329340": {
       "source": "Hazzard 8e",
@@ -375305,30 +375269,6 @@
       "locator": "p. 1141",
       "firstSix": "A meta-analysis of data from patients",
       "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
-    },
-    "study/78s/row/b9fd6b85d9c645df9995@cd5a43d3a0bfd24ea6f132c84e64610b807be3556056c7f76f3040146c7d2e74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1215",
-      "firstSix": "Any symptoms potentially related to the",
-      "sha256": "63d4c26892c6dfc51fcd61b3d1c093fd0dbb6ba0e87ab6db59954b1142cb8802"
-    },
-    "study/78s/row/b9fd6b85d9c645df9995@ce5b96cae9ac848ae31ae5ebd9bfdfa23a2141d6b28f96f4086eed34103c50a1": {
-      "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
-      "locator": "section: ANEURYSMS",
-      "firstSix": "Thus balancing the risks aneurysms with",
-      "sha256": "fa87e6427bb0c3e5b11b0ce2adfbfaa272f2ddac6dd64208d1e87bf2c0337911"
-    },
-    "study/78s/row/b9fd6b85d9c645df9995@d4b21b8337bd7cfef9ccdc3641076960cd00e65ababf6ea9028d4ddbe9de86a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1215",
-      "firstSix": "It is generally accepted that AAAs",
-      "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642"
-    },
-    "study/78s/row/b9fd6b85d9c645df9995@ee272871188d79f85dad77c3bd35887d48edbfbfb18887e5a8113fe1e53961c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "AAA is defined by increase in",
-      "sha256": "efd45309c103764e3eecf7febb6f4a774ab19185f6ecf1eb5120a0cf30374559"
     },
     "study/78s/row/c8b7aea5ac4cc9e726fd@76e95b3e01461b46b40ffab1895eed94542903c3f6ca8ede61799e96d61c63f0": {
       "source": "Hazzard 8e",
@@ -603842,12 +603782,6 @@
       "firstSix": "Due to omeprazole and esomeprazole's competitive",
       "sha256": "eccd96a7b15e74b918c95fd68f1d3093ffb0a7d410bf1c578fd034e2b09026d5"
     },
-    "study/85s/row/977db5d2eefa06e86390@ec476d86475b820d276811de18f51bc69ecaae2ad69cf291c52e1eda03d8ad5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1335",
-      "firstSix": "Score ranges 0 23 0 11",
-      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
-    },
     "study/85s/row/a76f75a7d78e95c53578@a76f75a7d78e95c535784bdeca02164cb84ccd3e32f14cd7f3f243b69e74054a": {
       "source": "Hazzard 8e",
       "locator": "p. 1322",
@@ -604682,12 +604616,6 @@
         }
       ]
     },
-    "study/85s/row/977db5d2eefa06e86390@56d8b6ab24c549b7a4510988c1a653ecca05a9455d67fb09c2f85c26fbb06506": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1335",
-      "firstSix": "Score ranges 0 23 0 11",
-      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
-    },
     "study/85s/sentence/e3cd205fa852736226c3@e3cd205fa852736226c3d1784ff53d2cf150d05b2a156f97dfe5ab5cc578845d": {
       "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
       "locator": "PDF p. 8",
@@ -604899,12 +604827,6 @@
           "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d"
         }
       ]
-    },
-    "study/85s/row/977db5d2eefa06e86390@e65ddaec0d6e7a04acba21a9fade5d50b2d8002bcc7a672ed2544e08ae3d6d75": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "We suggest risk assessment in the",
-      "sha256": "a0a2c16f354232b104cb0e876243037105bcce12f88f92288ff9c015987f0f5a"
     },
     "study/85s/row/23672df1f218dfadc7f6@e4d9eedada161a993039e99c13ae0e38af040b425bbdee0789232f8c15dc52f0": {
       "source": "Harrison 22e",
@@ -612750,12 +612672,6 @@
       "firstSix": "It can be used in combination",
       "sha256": "37c27170c86f463989103d70efacf65f38fe3c3257cbcf6af57f5c34b0ec59ef"
     },
-    "study/74s/row/afb29be4890584d5d593@c1b9f13af5f132811936694a5a41e7b9b4031dcaaf13d6ee6bf408ca18b8cfff": {
-      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 74",
-      "firstSix": "In adults aged 75 years with",
-      "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
-    },
     "study/74s/sentence/587d23978b805cf7df74@587d23978b805cf7df7447047f1d5d7e58320e69522c7ad2cc53f2f5749a525a": {
       "source": "guidelines/ESC-2024-CCS-guideline.pdf",
       "locator": "PDF p. 65",
@@ -612937,12 +612853,6 @@
           "sha256": "8c7ff6b83dbad7563011833b59e90da039768fc6ea4c49560c9acfe0f0c94617"
         }
       ]
-    },
-    "study/74s/row/afb29be4890584d5d593@028f6131a5202cc8321c3ee7fd510be0c911a5cebf5309e54e0b8a65dc3ed9e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "There is no question that for",
-      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
     },
     "study/74s/sentence/aa4b323143124d0af05b@aa4b323143124d0af05bd5b69124794f3b417507c4a808d6f013d3594eaf8cce": {
       "source": "guidelines/ESC-2023-ACS-guideline.pdf",
@@ -613427,12 +613337,6 @@
           "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
         }
       ]
-    },
-    "study/74s/row/afb29be4890584d5d593@e740cc1d5fde2a1897c460e3b981f9775989d964b4677ade10c4795ed92a6b9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "A meta-analysis of data from patients",
-      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
     },
     "question/mcq-a4e3d6ba430e0534aff9d3e6/option/3@a632216ff4e6f480f4d648b502e2359388b62d2df54ef777e1e78f2afc9438b4": {
       "source": "Hazzard 8e",
@@ -622235,6 +622139,290 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/107s/row/a3de56adefe88c65c924@0c35f5039e2fa61122e88692e56b18e8e591cb367dd2789b63cdd6b2e56ede93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
+      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2"
+    },
+    "study/107s/row/a3de56adefe88c65c924@130087e48ad1da4db5a5df2cb79496ea588a150cda5bff183dab0e5ac292a089": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The vaccine efficacy VE for the",
+      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
+    },
+    "study/107s/row/a3de56adefe88c65c924@a57deda8f988787b884e1ea53ec849c0c142b93e22f456a94910e7fd08f636bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The VE against herpes zoster was",
+      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
+    },
+    "study/107s/row/a3de56adefe88c65c924@b31d9b23d79dc7c934c1463ad386206e8a572d0cf04a5e4bad60fb0a6a08d8c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1730",
+      "firstSix": "RZV VE was demonstrated prospectively in",
+      "sha256": "c017921fce4cab1ec6b1f56c0c7e24e02ad643e807294ce4b8e8df0609e7f92d"
+    },
+    "study/15s/row/3ef5d51babc5fcf17fdc@13ef053002f98094220edad8014fb061a2caaa0dd3b151b0694a61ef74fb89cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "3 Moderate sedation movement or eye",
+      "sha256": "b453cc0603eb6f7c833b3df75036104e908ab6ea1569930de792ace5e8389e7f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "4 Deep sedation no response to",
+          "sha256": "37c3acb4b262f1305ae9443636d339e02c7ae1d55ffead6995a2e3e2fdc0f679"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "5 Unarousable no response to voice",
+          "sha256": "9a9bfc67960b21017598452f0554949404e13d635c1d898775949adb911c95ce"
+        }
+      ]
+    },
+    "study/15s/row/3ef5d51babc5fcf17fdc@21cf78cd7e66e7ae18ba7b9e3b55c49781264cf34dca9f363ff01c6316f50a10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "1 Drowsy not alert but awake",
+      "sha256": "76d1fc9232c1496b1f9d8721aeb044118a38bee23fbf00f1bcaf8bc0cf1716c9"
+    },
+    "study/15s/row/3ef5d51babc5fcf17fdc@74f8503b0d68113abe3b0c33cf0b56611b7170ebe911bc67927df448276e55d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "1 Restless anxious but movements not",
+      "sha256": "7157c478f2e9fb29c0ead0dce726f1036db19729ff429f31ffcb15df7fc1b7c3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "2 Agitated frequent nonpurposeful movement fights",
+          "sha256": "80a98b516a260931c48db1893e11a655f9e8939a3217e5364e461791ec30d132"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "Richmond Agitation Sedation Scale RASS 3",
+          "sha256": "eb3e4af0e2a54d381594d0e6bcfd3e189913374341d74c54caa7f1169130f64a"
+        }
+      ]
+    },
+    "study/15s/row/3ef5d51babc5fcf17fdc@8a741a1b275761bca78ec54d6362a97ad3e60f610d16f9480b83921ea797ab6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "2 Light sedation briefly awakens with",
+      "sha256": "6386009b9c50a2e21e065681db4e96cb0194ae3c1430d5bc671ef1f8e761e96a"
+    },
+    "study/15s/row/3ef5d51babc5fcf17fdc@b93c41c5c15f319b19b2ad160172e8d782d40931b6834a039e3ee9e5525bfa41": {
+      "source": "guidelines/PubMed-26113020-Han-2015-RASS-delirium-older-ED-patients-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Using a RASS 1 or 1",
+      "sha256": "c1fb4d1b5c253c94410877330533f17d313863fe3cd2665f99506dee5d192fa9"
+    },
+    "study/18s/row/43d8e3d21948e0fa2df6@43d8e3d21948e0fa2df645e59f6cc125a96aed3391b26271d3e7cd7fdac91737": {
+      "source": "guidelines/PMC3080556-vanWalraven-2011-CMAJ-readmissions-deemed-avoidable-systematic-review-abstract.xml",
+      "locator": "section: Results",
+      "firstSix": "The median proportion of readmissions deemed",
+      "sha256": "d84c48f442846aacc1f64a069a0e9cdf7968498c00b77e033f001b1fe89ae001",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 250",
+          "firstSix": "Rehospitalization within 30 days of discharge",
+          "sha256": "9253cc59fd24e236cb7f92a16c11bedcdf18c7c446dce323ab587f06d59382f3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 250",
+          "firstSix": "Research suggests that nearly half of",
+          "sha256": "3ccd1bc816f3dc4f19d1c2ba63b7790d3b1938d7278debdde994ed84626dc0f6"
+        }
+      ]
+    },
+    "study/23s/sentence/51d3b37a1cb9085113c3@51d3b37a1cb9085113c342b16b7a8f235595c0ef1efc3b76cee3149320bbc447": {
+      "source": "Harrison 22e",
+      "locator": "p. 2629",
+      "firstSix": "TABLE 347-2 CAGE Questions Have you",
+      "sha256": "67cedaae7c8a1dbbd12deca4bd50ee22a521a8ce5747894804444574e3837245"
+    },
+    "study/23s/sentence/61403c6b6400fc28ee06@61403c6b6400fc28ee06ec00587ebf583977073be4b10fb43f05b32690311682": {
+      "source": "Harrison 22e",
+      "locator": "p. 2629",
+      "firstSix": "TABLE 347-2 CAGE Questions Have you",
+      "sha256": "67cedaae7c8a1dbbd12deca4bd50ee22a521a8ce5747894804444574e3837245"
+    },
+    "study/23s/sentence/6f5ed76a017a2053bec6@6f5ed76a017a2053bec65a8f27da3ed70f6ea716d78509748a1454297c05558b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2629",
+      "firstSix": "TABLE 347-2 CAGE Questions Have you",
+      "sha256": "67cedaae7c8a1dbbd12deca4bd50ee22a521a8ce5747894804444574e3837245"
+    },
+    "study/23s/sentence/969418af9a060c2167fa@969418af9a060c2167fa5269c0138cd75458acb5e2827d53b3bf7a8144a156ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 2629",
+      "firstSix": "TABLE 347-2 CAGE Questions Have you",
+      "sha256": "67cedaae7c8a1dbbd12deca4bd50ee22a521a8ce5747894804444574e3837245"
+    },
+    "study/23s/sentence/a86f13004864282e6428@a86f13004864282e64288e4db58542f79db5ea8b975fa959cbb3a517ade55a21": {
+      "source": "Harrison 22e",
+      "locator": "p. 2629",
+      "firstSix": "TABLE 347-2 CAGE Questions Have you",
+      "sha256": "67cedaae7c8a1dbbd12deca4bd50ee22a521a8ce5747894804444574e3837245"
+    },
+    "study/37s/sentence/0c9fa52753935f34760c@0c9fa52753935f34760c95711c210c664a57410ca89c4df545fd64a91b23fe1a": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Nitrates should not be given to",
+      "sha256": "6f9970a0b2711a17f715fe20fd635ed2079eb617b2633543426190204a76ede0",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Cialis-tadalafil-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "In such a patient who has",
+          "sha256": "baabd3fe2cf2ffcefaf94ae041a698341c1576717abd9a2b602911d43c95e715"
+        },
+        {
+          "source": "guidelines/FDA-2022-Stendra-avanafil-label.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In a patient who has taken",
+          "sha256": "646bde253dba2e22c57b9bf3d5ea7a721fa6631cadb06119b555ea1a28744c07"
+        }
+      ]
+    },
+    "study/38s/sentence/4805d4e7da2d864f0d9c@4805d4e7da2d864f0d9cad465a2c1f57680a0d4b8fb284cd25066b92bff2d6dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Efficacy declines over time from 87",
+      "sha256": "f3202e1d1bf924b42af5417d3f0a3c5c27e3067cb45d6139d954ac77c4149b7b"
+    },
+    "study/40s/sentence/1ac0926356c931370d13@1ac0926356c931370d13caab1d0a0835fc7a1991faef93cdf0aee1324b8b73ea": {
+      "source": "guidelines/PubMed-36599349-LopezOtin-2023-Cell-12-hallmarks-of-aging-abstract.txt",
+      "locator": "section: UK.",
+      "firstSix": "We propose the following twelve hallmarks",
+      "sha256": "a5120c33c4c2ff4dd96f428052164f88e1664a4cd197641c169c2014d748e361"
+    },
+    "study/40s/sentence/4901b93a1966853b2ca8@4901b93a1966853b2ca8dc4a01a6ce79a9323fdd0c1a19b86754b8fb34d4e60c": {
+      "source": "guidelines/PubMed-36599349-LopezOtin-2023-Cell-12-hallmarks-of-aging-abstract.txt",
+      "locator": "section: UK.",
+      "firstSix": "We propose the following twelve hallmarks",
+      "sha256": "a5120c33c4c2ff4dd96f428052164f88e1664a4cd197641c169c2014d748e361"
+    },
+    "study/40s/sentence/82946852f4ac9e7f80fe@82946852f4ac9e7f80feb6178a13fb8a60bded286c3d70437d2a6ded3f96e96b": {
+      "source": "guidelines/PubMed-36599349-LopezOtin-2023-Cell-12-hallmarks-of-aging-abstract.txt",
+      "locator": "section: UK.",
+      "firstSix": "We propose the following twelve hallmarks",
+      "sha256": "a5120c33c4c2ff4dd96f428052164f88e1664a4cd197641c169c2014d748e361"
+    },
+    "study/40s/sentence/c2d2474be5bf150850d5@c2d2474be5bf150850d5551ea3021111d07554015e2ebd720d31170f75c28ce0": {
+      "source": "guidelines/PubMed-36599349-LopezOtin-2023-Cell-12-hallmarks-of-aging-abstract.txt",
+      "locator": "section: UK.",
+      "firstSix": "We propose the following twelve hallmarks",
+      "sha256": "a5120c33c4c2ff4dd96f428052164f88e1664a4cd197641c169c2014d748e361"
+    },
+    "study/74s/row/4f24942a08c4a0249be9@028f6131a5202cc8321c3ee7fd510be0c911a5cebf5309e54e0b8a65dc3ed9e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/row/4f24942a08c4a0249be9@2bec8e974cee76c615a5717fd33af984919a916dc4e66bd429fa0b0ea0c61f9d": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Niacin should generally be avoided due",
+      "sha256": "c854e84e3b19d74ba75b9411a6eff395613940bf0edd93e7e76c7841f4b25c43"
+    },
+    "study/74s/row/4f24942a08c4a0249be9@2c6e7e1ca4beffae9055b5d55861e6ec5ca002e272391f3fc33198b1820777a1": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Niacin should generally be avoided due",
+      "sha256": "c854e84e3b19d74ba75b9411a6eff395613940bf0edd93e7e76c7841f4b25c43"
+    },
+    "study/74s/row/4f24942a08c4a0249be9@c1b9f13af5f132811936694a5a41e7b9b4031dcaaf13d6ee6bf408ca18b8cfff": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In adults aged 75 years with",
+      "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
+    },
+    "study/74s/row/4f24942a08c4a0249be9@e740cc1d5fde2a1897c460e3b981f9775989d964b4677ade10c4795ed92a6b9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "A meta-analysis of data from patients",
+      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
+    },
+    "study/78s/row/c47773293a0abdb08763@2966907fb3bb6ff60bef6ce7c02790d3a872f0310e24de37b402f71d7a645e9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "The above recommendations are based on",
+      "sha256": "a0cf58261fe2f3e39b8748a3ff7b708eeb6f47a7bbd23b458c92f2a5c63a21e0"
+    },
+    "study/78s/row/c47773293a0abdb08763@cd5a43d3a0bfd24ea6f132c84e64610b807be3556056c7f76f3040146c7d2e74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Any symptoms potentially related to the",
+      "sha256": "63d4c26892c6dfc51fcd61b3d1c093fd0dbb6ba0e87ab6db59954b1142cb8802"
+    },
+    "study/78s/row/c47773293a0abdb08763@ce5b96cae9ac848ae31ae5ebd9bfdfa23a2141d6b28f96f4086eed34103c50a1": {
+      "source": "guidelines/PMC9876736-Isselbacher-2022-ACC-AHA-Aortic-Disease-Guideline-fulltext.xml",
+      "locator": "section: ANEURYSMS",
+      "firstSix": "Thus balancing the risks aneurysms with",
+      "sha256": "fa87e6427bb0c3e5b11b0ce2adfbfaa272f2ddac6dd64208d1e87bf2c0337911"
+    },
+    "study/78s/row/c47773293a0abdb08763@d4b21b8337bd7cfef9ccdc3641076960cd00e65ababf6ea9028d4ddbe9de86a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "It is generally accepted that AAAs",
+      "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642"
+    },
+    "study/78s/row/c47773293a0abdb08763@ee272871188d79f85dad77c3bd35887d48edbfbfb18887e5a8113fe1e53961c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "AAA is defined by increase in",
+      "sha256": "efd45309c103764e3eecf7febb6f4a774ab19185f6ecf1eb5120a0cf30374559"
+    },
+    "study/85s/row/fd381648836cf26fbdc3@2cddf1fcf38c28e10645bed80691b5963fa930fb0ffabc633c62289e0e3c4611": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "TABLE 51-1 Glasgow-Blatchford Score RISK FACTORS",
+      "sha256": "8f66494d836767ea941ab7ab8248e2be74ddde403cd2408b04a78c612f99be2f"
+    },
+    "study/85s/row/fd381648836cf26fbdc3@56d8b6ab24c549b7a4510988c1a653ecca05a9455d67fb09c2f85c26fbb06506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/85s/row/fd381648836cf26fbdc3@e65ddaec0d6e7a04acba21a9fade5d50b2d8002bcc7a672ed2544e08ae3d6d75": {
+      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "We suggest risk assessment in the",
+      "sha256": "a0a2c16f354232b104cb0e876243037105bcce12f88f92288ff9c015987f0f5a"
+    },
+    "study/85s/row/fd381648836cf26fbdc3@ec476d86475b820d276811de18f51bc69ecaae2ad69cf291c52e1eda03d8ad5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/H436s/sentence/c262114ad5a3f6f222af@c262114ad5a3f6f222afd2ac9da48f383b969cbeae994658ef244e51c1f9b8c3": {
+      "source": "guidelines/AES-2016-convulsive-status-epilepticus-treatment-algorithm-chart.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Intravenous fosphenytoin 20 mg PE/kg max",
+      "sha256": "e79a99aead1ceb85b786915038fa83bdf50826659a8448abe21890389ee911a8"
+    },
+    "study/H56s/sentence/09d1395d3eeeb19646aa@09d1395d3eeeb19646aa765dad8746554ab2a35ab7651803438625b85831484f": {
+      "source": "guidelines/Merck-Manual-Professional-Hypophosphatemia-fulltext.html",
+      "locator": "section: Treatment of Hypophosphatemia",
+      "firstSix": "Treat underlying disorder Oral phosphate replacement",
+      "sha256": "e1e3abdd5023c938531f684b09dccaed1adc56faab3dbdddab3642a6a730566c"
+    },
+    "study/H56s/sentence/d6b24a987bdd520ca58c@d6b24a987bdd520ca58cec9e317face5fdb82ae9f70121082974e1eef9138b39": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate or profound hyponatraemia we",
+      "sha256": "f8f703456c6c0505f09534c52e8c2c994e5195dde7bab9238860a99983998b52"
     },
     "study/107s/row/26aeae70a6a8cb553216@2e37316eca15e1a7d9117234d6a547fc3c142d20a0ff7d54794394254784fa08": {
       "source": "Hazzard 8e",
@@ -675822,10 +676010,6 @@
       "issue": "back1-2712/b1c/106s",
       "change": "f2b2d89dd4e8a6db66d5d31166c5c7349de3b3cf63df58f06abfe783ef43be01"
     },
-    "study/107s": {
-      "issue": "back2-2712/m/107s",
-      "change": "926b4ac8ffd8b3bb7f87d9f20daec786df0b03ed1a0ac7d56b5b7ab032578345"
-    },
     "study/108s": {
       "issue": "back2-2712/l/108s",
       "change": "913cbb44de42926b3f5f83fa382095d10f0d6720d252c6235c47888f46ff3d32"
@@ -675851,8 +676035,8 @@
       "change": "48cdbdf59e121f563cf9dd493fbef6b494ee5c00c5b25e1b8bbab188827922a7"
     },
     "study/15s": {
-      "issue": "t13-2712/s15/15s",
-      "change": "affd08a645c5f067b7a378f603bdd8c4af553c5ffa530ca5d8b8757ff8af51e4"
+      "issue": "back2-2712/h/15s",
+      "change": "52972061a4ea330b6edab2aa5afbf503fafc6a203284cd44f83ddd964c8fa2d8"
     },
     "study/16s": {
       "issue": "lost-facts-2612/16s",
@@ -675863,8 +676047,8 @@
       "change": "e22bc2181e8fb31199cbbd62064cd20ee02bf0e43124ae9832bcf92cb9d76052"
     },
     "study/18s": {
-      "issue": "lost-facts-2612/18s",
-      "change": "db74ae877263a1310bb8f3ddb01a11c0276fe2d52b5b9790cea6c452e38e3212"
+      "issue": "back2-2712/h/18s",
+      "change": "363795a6edddf54e528e5034feff80553c1abe9450e3aec97d50648bc33ec5aa"
     },
     "study/19s": {
       "issue": "lost-facts-2612/19s",
@@ -676110,10 +676294,6 @@
       "issue": "back1-2712/b1d/73s",
       "change": "296b313b3fe01207daa4d43c5c78bed109159e8aa2f2a2bc129203fc14249528"
     },
-    "study/74s": {
-      "issue": "back2-2712/l/74s",
-      "change": "26c9717062d637f39d2654ee39053b91c7f6db563c920762865ddbd37fa819dc"
-    },
     "study/75s": {
       "issue": "t4-2612/s75/75s",
       "change": "c89e8c1ea4683e24ceb4d690f1da164a3bdbf4d74c36f7dcea2a80a1558a6996"
@@ -676127,8 +676307,8 @@
       "change": "cf03f65186ed257e5273fb56bde9d9cc7fee12dee2a8131762e3a52e64d130aa"
     },
     "study/78s": {
-      "issue": "unity-2712/78s",
-      "change": "e4208e89ba725a73a49d81883b9400fe62d38742a652bb135a9675d08980a85e"
+      "issue": "back2-2712/h/78s",
+      "change": "b9d5b956a74b3e1a8c79fec12fa7b128bfde4154d962e39e9bf334f8a2814a5e"
     },
     "study/79s": {
       "issue": "t13-2712/s79/79s",
@@ -676157,10 +676337,6 @@
     "study/84s": {
       "issue": "t18-2712/s2/84s",
       "change": "22bb59192978341cc54f9d783042eb544c83a448f4491421b46a27ec310c8422"
-    },
-    "study/85s": {
-      "issue": "back2-2712/l/85s",
-      "change": "e7bca718724d6e426cb3d66cbb6e78f699b553135683592af48d135d80b1aaef"
     },
     "study/86s": {
       "issue": "revision-2612/r9/86s",
@@ -676537,6 +676713,18 @@
     "flashcard/ch30-study-5": {
       "issue": "t12-2712/s30/ch30-study-5",
       "change": "cb647c6b2fcc76738760ad7e47eceaa1222270cdeb19d02ba75853de643f8155"
+    },
+    "study/107s": {
+      "issue": "back2-2712/h/107s",
+      "change": "3f48ba2b4b05066a45af3cd0be47bdc80616897f1f877ff570166d9934939e68"
+    },
+    "study/74s": {
+      "issue": "back2-2712/h/74s",
+      "change": "b31ad9e6d1a4b46f98e33907391da84b13245742e9c4fcb87d0d1729b4035568"
+    },
+    "study/85s": {
+      "issue": "back2-2712/h/85s",
+      "change": "01e893c7d0abf29f29113e3987455e1528f3195bf4eaeec9b0a1607f87a1a9c7"
     }
   }
 }
