@@ -43,7 +43,7 @@ Send urinalysis and culture, and start the antibiotic at once. Do the same when 
 
 If the culture taken before the first dose grows nothing, **stop the antibiotic**, even if she feels better and has pus cells.
 
-Burning without pus cells or bacteria in a sexually active woman: think of a sexually transmitted infection. If the history fits, test for chlamydia, gonorrhea, trichomonas, herpes and HIV.
+Dysuria without pyuria or bacteriuria in a sexually active woman: think of a sexually transmitted infection. If the history fits, test for chlamydia, gonorrhea, trichomonas, herpes and HIV.
 
 After treatment, send no urinalysis or culture: her symptoms show whether it worked.
 
@@ -82,7 +82,7 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 
 In four randomized trials in older adults, treating ASB made no difference to illness or death. Persistent colonization is not associated with renal failure or hypertension.
 
-In hospital patients with delirium, those treated for bacteria without symptoms had 1.3 times the risk of a poor recovery. That means death, an institution for good, or less independence.
+In hospital patients with delirium, those treated for asymptomatic bacteriuria had 1.3 times the risk of a poor recovery. That means death, permanent institutional care, or less independence.
 
 Outside older adults, pregnancy is the other screening indication.
 
@@ -107,16 +107,16 @@ A newer tool (AHRQ) accepts two of these signs without fever. Rigors and new del
 
 | Tool | No catheter | Catheter |
 |---|---|---|
-| **AHRQ** | Burning alone.<br>Fever with one urinary sign.<br>Two urinary signs without fever. | Fever, flank pain or another acute pain.<br>Rigors, a dramatic mental change, low blood pressure. |
-| **IOU, for cystitis** | Burning with visible blood, suprapubic pain or frequency.<br>Visible blood with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
+| **AHRQ** | Dysuria alone.<br>Fever with one urinary sign.<br>Two urinary signs without fever. | Fever, flank pain or another acute pain.<br>Rigors, a dramatic mental change, low blood pressure. |
+| **IOU, for cystitis** | Dysuria with gross hematuria, suprapubic pain or frequency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
 | **Delphi, for the frail** | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
 
 Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
 
 Without a catheter, revised McGeer counts an infection when the culture is positive and there is one of these:
 
-- burning, or pain or swelling of the testes, the epididymis or the prostate
-- fever or high white cells, with one urinary sign
+- dysuria, or pain or swelling of the testes, the epididymis or the prostate
+- fever or leukocytosis, with one urinary sign
 - two urinary signs without fever
 
 The culture needs 10⁵ cfu/mL with at most 2 species, or 10² cfu/mL when the sample was taken with an in-and-out catheter.
@@ -190,7 +190,7 @@ Little urine in the bag and a full bladder on ultrasound mean a **blocked cathet
 
 Send a urine culture first: older adults more often carry multidrug-resistant bacteria. Until it is back, choose by an earlier culture; without one, by local resistance (generally much higher in nursing homes). Check the creatinine clearance.
 
-In proven cystitis an antibiotic relieves the symptoms better than placebo or an NSAID. With an NSAID the infection reached the kidney more often.
+In proven cystitis an antibiotic relieves the symptoms better than placebo or an NSAID. With an NSAID pyelonephritis was more frequent.
 
 **Drug, dose and days (creatinine clearance above 60 mL/min)**
 
@@ -376,7 +376,7 @@ These numbers show the family why a positive culture means little. Bacteria with
 - 15% to 50% of nursing-home residents
 - practically everybody after 1 month with a catheter
 
-Infections with symptoms are much rarer. After menopause there are 0.07 per woman in a year. In nursing homes there are 0.15 per woman and 0.11 per man in a year.
+Symptomatic infections are much rarer. After menopause there are 0.07 per woman in a year. In nursing homes there are 0.15 per woman and 0.11 per man in a year.
 
 At home almost 30% clear by themselves within 6 months.
 

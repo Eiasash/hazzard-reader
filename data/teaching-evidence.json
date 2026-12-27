@@ -627866,20 +627866,6 @@
       "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
       "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8"
     },
-    "study/106s/row/dfca7c2cbbd5d72ae56c@4e5dfe642f23c12e9f14b91cfdea9a57c39625150ac3518353dbbe856cd00dea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For residents without an indwelling catheter",
-      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "For residents with an indwelling catheter",
-          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
-        }
-      ]
-    },
     "study/101s/sentence/5fdae24c122fe035cdea@5fdae24c122fe035cdeaa51a1e6d782f6566d8dcd2d7401f58bd6936e069cb78": {
       "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
       "locator": "section: RESULTS",
@@ -627940,12 +627926,6 @@
       "firstSix": "And patients with poor prognostic factors",
       "sha256": "f20215944e85bddafc52db5ce29d18bc567db9223f12926b5e3db1a47ad5c94e"
     },
-    "study/45s/sentence/8344e41925324f3a23b6@8344e41925324f3a23b6d412d2b9d006649a3c9244296d5e59a7d838221f3525": {
-      "source": "Harrison 22e",
-      "locator": "p. 162",
-      "firstSix": "Alignment of the two eyes can",
-      "sha256": "c3cdd7a6a60151614ce998c1124781a7a54b64754b8514436df17af9c22f73b5"
-    },
     "study/101s/sentence/7d6e10cf94e8508f1e32@7d6e10cf94e8508f1e328220a3e11725683ab21649e62eab32a43a4915762e4e": {
       "source": "guidelines/PMC6827566-2019-EULAR-ACR-SLE-classification.json",
       "locator": "section: Results.",
@@ -627992,23 +627972,11 @@
       "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
       "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
     },
-    "study/62s/sentence/6648f3e9bf46896ccf10@6648f3e9bf46896ccf102bee3ddcea3a17dd77d69160dd2f165933ca685d81ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 967",
-      "firstSix": "In acute ischemic stroke there is",
-      "sha256": "361719b8d4d0cc7f62330c306e061461679f07af6eed7889abb0f6d6b8cdc636"
-    },
     "study/83s/sentence/e6e25dc22c73770e0c53@e6e25dc22c73770e0c53e02e00f9184e096e9a0696f5cb33510604e856807567": {
       "source": "Hazzard 8e",
       "locator": "p. 1281",
       "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
       "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8"
-    },
-    "study/62s/sentence/f2c1f7ea1e33ffa29aa1@f2c1f7ea1e33ffa29aa1eb1664a3408e803b239fbb335bd87cccba496d3ab45e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 977",
-      "firstSix": "Patients with Glasgow Coma Scale GCS",
-      "sha256": "12565d70e79638a1745c3ea80fdfbf2dadad7e236f281bf76dbef40a13d499f8"
     },
     "study/83s/sentence/f138ccaa5a9fae871f83@a19149d564596590b17d800ca286cf02659dc96cf1b723b1e02a9be03ff88d09": {
       "source": "Hazzard 8e",
@@ -628090,29 +628058,11 @@
       "firstSix": "TABLE 101-9 EXTRAGLANDULAR MANIFESTATIONS OF SJÖGREN",
       "sha256": "034dc0a1ee4339ec8cd2388a7f3484d42b5cc9eced9a0b0a71a27a9b9d5ad9f3"
     },
-    "study/101s/row/0292ead93fb72ba5f13c@0292ead93fb72ba5f13cf571bd21b0a0c39620ed353526d61e5d6fa8b7308c88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1620",
-      "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
-      "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
-    },
     "study/101s/row/5f8b3ef521104a3b8b22@5f8b3ef521104a3b8b22e14eefd475082c3ad7b6b5025557d9b1f0f831f4ffcb": {
       "source": "Hazzard 8e",
       "locator": "p. 1620",
       "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
       "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
-    },
-    "study/106s/sentence/01dba105164ec088b509@01dba105164ec088b509bca16b0a464d24040ddef15f117963b10a7ebd9ddb32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "Although uncommon symptomatic sexually active women",
-      "sha256": "faa32fb65f631521ac1452fe6abc8a056674e76afa86f4eeb13d70feb9c8a8b9"
-    },
-    "study/62s/sentence/2463db220dcefb8dd75a@2463db220dcefb8dd75af3dbb6c5152728fa3ea961367f6e83fec55b2110aa43": {
-      "source": "Hazzard 8e",
-      "locator": "p. 966",
-      "firstSix": "This benefit was present despite a",
-      "sha256": "8dcc972d9f56ac36640c61a3afafb79847369de252c583cfb22a735abb4c1533"
     },
     "study/62s/sentence/f4becac2706bd5f50c43@f4becac2706bd5f50c4355c6f6823c226d1965f5b30416b51b63305e6e79b2dc": {
       "source": "Hazzard 8e",
@@ -628240,20 +628190,6 @@
       "firstSix": "TABLE 55-2 Laboratory Findings in Acute",
       "sha256": "56f08f2b51e2ef753918925d2da9b3680de92ec3c16ee6f792410ebff91d01ec"
     },
-    "study/106s/row/dfca7c2cbbd5d72ae56c@1c2d3a662e5a4babbf1b988644256572bb3e0178a9d481e9c583a1ec24cc9da8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For residents without an indwelling catheter",
-      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "For residents with an indwelling catheter",
-          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
-        }
-      ]
-    },
     "study/101s/row/487c3c9e9be49e97ce1c@487c3c9e9be49e97ce1c5ee0d432a1f28df372ab1a19375596862066d61156ad": {
       "source": "Hazzard 8e",
       "locator": "p. 1620",
@@ -628310,12 +628246,6 @@
       "firstSix": "Glucosuria high fractional excretion of sodium",
       "sha256": "c63d47311827c1c86bc8e07538606e516c121255dca7a9610c5f6ae0d4080934"
     },
-    "study/101s/row/3bfe8e5137b9095de158@3bfe8e5137b9095de158e53062dd52885d6a183e783cf608d5a36f1424a7a194": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1623",
-      "firstSix": "TABLE 101-9 EXTRAGLANDULAR MANIFESTATIONS OF SJÖGREN",
-      "sha256": "034dc0a1ee4339ec8cd2388a7f3484d42b5cc9eced9a0b0a71a27a9b9d5ad9f3"
-    },
     "study/83s/sentence/7f1c2a64a079bd1d29f3@7f1c2a64a079bd1d29f3c400c0d690f11b0fc5de9505627869d4bee5f91af02a": {
       "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
       "locator": "section: 1.2.1",
@@ -628358,20 +628288,6 @@
       "firstSix": "TABLE 83-2 CLASSIFICATION OF RAPIDLY PROGRESSIVE",
       "sha256": "76b5dc7471db8d02ccfb9204d690482e2601c53b6990c73ee9a5435430eb7b2a"
     },
-    "study/106s/row/d14245af452491dcec0b@af36c75c47bb7d4ae43d13febb188a1fdb98a5a6d513284afa80085b7381252b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "Uncomplicated cystitis diagnosis is considered to",
-      "sha256": "734c75ec60912cf24db16de0c2e3cbf34aa71aa995bcc073abd526a0b486e14e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "Also described warning signs and symptoms",
-          "sha256": "172babdbb23ddfbc7dd94c639ac14a97973fb32c6cb55845e4a7bc6101051f62"
-        }
-      ]
-    },
     "study/83s/row/2d270d7710c8d35a15f9@2d270d7710c8d35a15f9453bbc27aefb664dc707abce5bc68a258f3f72a29985": {
       "source": "Hazzard 8e",
       "locator": "p. 1284",
@@ -628403,12 +628319,6 @@
           "sha256": "4f02d57feb17b2cf5230a3a8fd12b64174cf62b74df6679d4b40103aa0f4985d"
         }
       ]
-    },
-    "study/45s/sentence/671ac86065459485a024@671ac86065459485a024eb04e3c16e4aa6242d176fa4529bfe9baef22d1d0af3": {
-      "source": "Harrison 22e",
-      "locator": "p. 163",
-      "firstSix": "The head impulse test can identify",
-      "sha256": "45564dc05e5ad9d1ccbb98a8ee19231f3e0fec0afe1a843ca35f47c9cb3fecd1"
     },
     "study/106s/sentence/28f532da201321e57b57@28f532da201321e57b578219d5eed9b30abf7938da724342ccd669f0fb6f808a": {
       "source": "Hazzard 8e",
@@ -628465,12 +628375,6 @@
       "locator": "p. 1707",
       "firstSix": "Among E coli fluoroquinolone FQs and",
       "sha256": "56386db73c865def34a6f064d8f678cc61a99e7cce316db443e4a51ae9ce6514"
-    },
-    "study/106s/sentence/0d3a89496ae1c3695d88@0d3a89496ae1c3695d8896269a04e543151a36ebb4d0677f00d4c1f77fcc1b01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Treatment for asymptomatic UTI was associated",
-      "sha256": "2c13c322f234ee97cf99a553411ece336006463c9238ed900cc721bd5429bccc"
     },
     "study/101s/sentence/d18460334e69f479fc5e@d18460334e69f479fc5e1bc5e167b0c8b2a95990e6b138930954384e6bdd63f7": {
       "source": "Hazzard 8e",
@@ -628592,12 +628496,6 @@
       "firstSix": "Of patients with renal artery stenosis",
       "sha256": "f8f6e5b495c5e7f485832e0536864eb34210300fcf847a862fdd25da084f0a83"
     },
-    "study/106s/sentence/f398807c577076b5e3cf@f398807c577076b5e3cfb00d6922684f17ebf35c1c004a920ff36c852830bffc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1701",
-      "firstSix": "UTI in Older Adults The incidence",
-      "sha256": "b03c9872b4f2a4558ff80228e2c25ab392e68545df3a2678ebe2b1fde3afcac9"
-    },
     "study/101s/sentence/440094caed6c42f8cc42@440094caed6c42f8cc426916df91bdeba44bde40193e0446284dfc279ed650a4": {
       "source": "Hazzard 8e",
       "locator": "p. 1625",
@@ -628668,18 +628566,6 @@
       "firstSix": "DN is more common in patients",
       "sha256": "f8a353f7fea6c00a71d7b3049754e72b79cb16799b9e66b5713bea6fa061e00d"
     },
-    "study/101s/sentence/9f025460126ac386e6ee@9f025460126ac386e6ee881ba70817acd0cf7eff0da213d68d4f9d1696437ef8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1626",
-      "firstSix": "POEMS syndrome polyneuropathy organomegaly endocrinopathy M",
-      "sha256": "e30efb547e4debb27a0c08056609602fa7a602b7eb0839758b7c7399ea0e358d"
-    },
-    "study/62s/sentence/4e474b1f639b20216879@4e474b1f639b20216879f3dfd496418292e2cbf46fcd9a2a3539f90a6554a764": {
-      "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "53 The NIHSS is not a",
-      "sha256": "cf8257ac21e89a3e9cf7f6f99fb9eb7f7dc1d6f0bcdb70dd1007139d948eddd4"
-    },
     "study/62s/sentence/28fb7ed1788795606284@28fb7ed17887956062849cfbfcf4f5c9c21105f106315f9fae0bf817b2d9a179": {
       "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
       "locator": "PDF p. 6",
@@ -628706,12 +628592,6 @@
         }
       ]
     },
-    "study/101s/row/77b1ecc5d35b10aee6db@77b1ecc5d35b10aee6dbf1f6dab4131cc131157c17e2442e9e5201636fc93f61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1620",
-      "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
-      "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
-    },
     "study/101s/row/822ee7dac2deffd569b3@822ee7dac2deffd569b3a6a3e9818d823273e5b587b9f89a2415e9480a3a4623": {
       "source": "Hazzard 8e",
       "locator": "p. 1623",
@@ -628731,12 +628611,6 @@
           "sha256": "36086ddf2ce9ac13399c25a57be57b07b1f19353fc872f7194371c2343912019"
         }
       ]
-    },
-    "study/62s/sentence/97618970e25824d0d924@97618970e25824d0d924b6e0e4bddd89202cec6eea8945bb27d2efab9655aee9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 954",
-      "firstSix": "Despite more recent challenges to the",
-      "sha256": "ec85555630f0e826d59ea73615da8e2f560a6b8390668061210289d1e0538369"
     },
     "study/45s/sentence/6e625c23758b6825f776@6e625c23758b6825f776b1cdf6b465a0c536f7f6b6e5dc7f7952b6cc974be16a": {
       "source": "Hazzard 8e",
@@ -628990,20 +628864,6 @@
       "firstSix": "TABLE 45-1 CARDIAC AND NONCARDIAC CAUSES",
       "sha256": "25917cab9c680165f58ab0a0dc6f68e785fe1ec86017d07e87ba18d7c8b8f039"
     },
-    "study/106s/row/dfca7c2cbbd5d72ae56c@801411d1fecd3a881b2005b40642613b899b9313a89ee1b199296de5b7bad319": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For residents without an indwelling catheter",
-      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "For residents with an indwelling catheter",
-          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
-        }
-      ]
-    },
     "study/101s/sentence/86a6a1af8ae583d7a457@86a6a1af8ae583d7a4573183a9d4ef31177fb15b8c47216b0957de9b283e35f9": {
       "source": "Hazzard 8e",
       "locator": "p. 1623",
@@ -629083,12 +628943,6 @@
       "locator": "p. 974",
       "firstSix": "Among other recommendations for a healthy",
       "sha256": "d938717352807a723ff8f5a3bb3aced7ced95433eda1d3400f99b07f2e763209"
-    },
-    "study/106s/sentence/e9035daace37fc7bdf3a@e9035daace37fc7bdf3add78b131797f43ce87a3db105af305471e8088a59e4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "They defined poor functional recovery as",
-      "sha256": "9ec82b6c8ab3edf33d6bd68210dfeb158ca69e9f7a0987ec929aac6f2eae9c5d"
     },
     "study/62s/sentence/1cd0ad658cd32a0250a0@1cd0ad658cd32a0250a034f13311a7b20d54074cc3af095d57b5f5177b7bd712": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
@@ -629292,12 +629146,6 @@
       "firstSix": "Intracranial aneurysms can be associated with",
       "sha256": "1e3d84db2c91c1324282c89fa6c0163b135bae6e81d8fb9700937e3253e55e85"
     },
-    "study/62s/sentence/7d9f00a8954674c2f615@7d9f00a8954674c2f6151736a153ceebc1dc73172322a4705f5ee6c64ea48381": {
-      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext.txt",
-      "locator": "section: AND GUIDELINES",
-      "firstSix": "MRI enables application of the updated",
-      "sha256": "12d3e7afdd11b4a02d7aebf7d8624635a338c9c5c2af3a69d241e315d2082ee0"
-    },
     "study/106s/sentence/bcb0a3a894ee6293bae8@bcb0a3a894ee6293bae81c10760f83766c2f231bf1c88a4faa9046a890bb0b2c": {
       "source": "Hazzard 8e",
       "locator": "p. 1705",
@@ -629315,20 +629163,6 @@
           "locator": "p. 1706",
           "firstSix": "For frail older adults with an",
           "sha256": "3a89e41b621f5a0dfb3ef12af5768402bfd7d901ad9e3197f38997a93d50ed63"
-        }
-      ]
-    },
-    "study/106s/row/dfca7c2cbbd5d72ae56c@c2255f69b08206b7f21033f4431a2ae6175fd29f9bf515f7a60239a638524aa5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For residents without an indwelling catheter",
-      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "For residents with an indwelling catheter",
-          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
         }
       ]
     },
@@ -629367,20 +629201,6 @@
       "locator": "p. 667",
       "firstSix": "TABLE 45-1 CARDIAC AND NONCARDIAC CAUSES",
       "sha256": "25917cab9c680165f58ab0a0dc6f68e785fe1ec86017d07e87ba18d7c8b8f039"
-    },
-    "study/106s/row/d14245af452491dcec0b@322e4e4d2e4bcbfe7aac7927f224790004518f19bfa4a2db52c114b8eaecc607": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "Uncomplicated cystitis diagnosis is considered to",
-      "sha256": "734c75ec60912cf24db16de0c2e3cbf34aa71aa995bcc073abd526a0b486e14e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "Also described warning signs and symptoms",
-          "sha256": "172babdbb23ddfbc7dd94c639ac14a97973fb32c6cb55845e4a7bc6101051f62"
-        }
-      ]
     },
     "study/62s/sentence/a273728d36102ecde1e4@a273728d36102ecde1e4626ec2189793e30e93cf9b9978fce03e5ccdbe3ee364": {
       "source": "Hazzard 8e",
@@ -629424,12 +629244,6 @@
       "firstSix": "Selective renal vein renin measurement is",
       "sha256": "4e00c1de870508577fa8dcd2f33c031895a601799844b9002cd76dc73c49aa5a"
     },
-    "study/106s/sentence/42576694a51024faa228@42576694a51024faa228608d430866e39f8f2ce5d38892f6ba7e0949b54fd530": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1704",
-      "firstSix": "The odds of developing upper UTI",
-      "sha256": "5f8c6a7bd30289ecf94e472c2cf4acb7dd881864c620018c17b764dbd3b5a99b"
-    },
     "study/106s/sentence/ae9653ea8b02c0607422@ae9653ea8b02c0607422bec9b75af76e5ab82b426b9c97b6cd13cffffdd26ab2": {
       "source": "Hazzard 8e",
       "locator": "p. 1705",
@@ -629460,23 +629274,11 @@
       "firstSix": "Causes of peripheral autonomic neuropathies include",
       "sha256": "deff969c631f810ee3d0c5df045a1e8f181b5500fa92b91109ffe4d2d9c18b19"
     },
-    "study/106s/sentence/c473f1af970a7245cd9a@c473f1af970a7245cd9a6fe936b59055bb72e3cc3a8b8b51cdd892f42170181d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "Acute dysuria or acute pain swelling",
-      "sha256": "9fa4fce76dc850082036f64cd05e3a149239e199f1d0cdcf550b74bf0ef08b91"
-    },
     "study/83s/sentence/8c8891443ed03409d2d0@8c8891443ed03409d2d01fe49c465412152981c2d5188a39317e1f4c07fba329": {
       "source": "Hazzard 8e",
       "locator": "p. 1288",
       "firstSix": "Presentation Findings that might prompt the",
       "sha256": "795fc71fd4d9779bbf1a2335455809405cddea3f25bbc40f53e571a6d2caaf76"
-    },
-    "study/106s/sentence/0170846a0d398f7cd1d4@0170846a0d398f7cd1d4862e70ae214d679667db64164fe52608851e36d03e9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "Fevera or leukocytosisb and 1 of",
-      "sha256": "caa04bc03e5de6090837d57aa1cabfec141e9ce32e714e683ae9200f9820a335"
     },
     "study/83s/sentence/f81dce04a6a38461e82c@f81dce04a6a38461e82cbc8e76abeeffd5b141e111fc621abdcd2441bacde2c6": {
       "source": "guidelines/NICE-CG174-intravenous-fluid-therapy-in-hospital.html",
@@ -629531,34 +629333,6 @@
           "locator": "p. 1706",
           "firstSix": "For frail older adults with an",
           "sha256": "3a89e41b621f5a0dfb3ef12af5768402bfd7d901ad9e3197f38997a93d50ed63"
-        }
-      ]
-    },
-    "study/106s/row/dfca7c2cbbd5d72ae56c@e0ec69c1e4a448f925c9327e7e50a9cc7c72f8243145cdaa878d200bbab352a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For residents without an indwelling catheter",
-      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "For residents with an indwelling catheter",
-          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
-        }
-      ]
-    },
-    "study/106s/row/d14245af452491dcec0b@180606766158e070867747e0dc7bfaad10057689b10e7682eddd57f117ef0b58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "Uncomplicated cystitis diagnosis is considered to",
-      "sha256": "734c75ec60912cf24db16de0c2e3cbf34aa71aa995bcc073abd526a0b486e14e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "Also described warning signs and symptoms",
-          "sha256": "172babdbb23ddfbc7dd94c639ac14a97973fb32c6cb55845e4a7bc6101051f62"
         }
       ]
     },
@@ -629704,12 +629478,6 @@
       "firstSix": "Older age 65 years is also",
       "sha256": "22cf51a8d45ecaceb2a13e73c7566209938c6b1590f54edb5914d043c6584ca8"
     },
-    "study/95s/sentence/756a7982e3f2401a711e@756a7982e3f2401a711e0b0153ccdce3166a29bab047182686877a08fafa82df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1496",
-      "firstSix": "TABLE 95-11 VARIOUS PROGNOSTIC SCORES FOR",
-      "sha256": "5ecec2e2ce1ed273f366bd84806d3399eeed4e5762a1eccf01b0c6691f39eb5f"
-    },
     "study/27s/sentence/b0bd6b05ef612be77e42@b0bd6b05ef612be77e42d6645c23b9dbd68b9f3f5f84d61027861750b4f3a571": {
       "source": "Hazzard 8e",
       "locator": "p. 374",
@@ -629721,12 +629489,6 @@
       "locator": "p. 1489",
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
-    },
-    "study/27s/sentence/03a4be4de8cbeb9e3bb6@03a4be4de8cbeb9e3bb6aba1af046238a8f63b3308a013aae8bc8068c70883a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "Nonpharmacologic management should include exercise as",
-      "sha256": "2fb3c8a9e0193ad0dc53d502877e1c81eaf43fcb4197cc6feb5c832acf14fa46"
     },
     "study/27s/row/3aaf7ed6fe4c8002c956@3e0649020b9b81a80579af9247ddb62fb1c7dfe21d33a6a773b68858318c998e": {
       "source": "Hazzard 8e",
@@ -629757,12 +629519,6 @@
       "locator": "p. 760",
       "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
       "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
-    },
-    "study/51s/sentence/600360532b3bb3d3aae9@600360532b3bb3d3aae9d39999e710daca873d1ef1165ec71505fc1674f22f44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "Approved for use in patients on",
-      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
     },
     "study/95s/sentence/5c3e08c20359899d5034@5c3e08c20359899d5034c0554407455c2d53a2ffdacff2c0f502804cac835c60": {
       "source": "Hazzard 8e",
@@ -629807,12 +629563,6 @@
           "sha256": "3022653e688cc4fd4a4aac995bc73c78dc979ce4725bce5a458725a77f013912"
         }
       ]
-    },
-    "study/51s/sentence/e79b0f76a2dd9f6f5a4b@e79b0f76a2dd9f6f5a4b802064016eedd32a082a0576184e5f23c29be211ef35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "tebral fractures by 20 over 3",
-      "sha256": "7ad2f14f1c840a2847b56501727f0b076b0457c8957d16145575795f3d4acea4"
     },
     "study/95s/row/2ad1acde2351ba382296@2ad1acde2351ba382296f81beb9e9f014a6d00a4690a56ae057aac9570d8da90": {
       "source": "Hazzard 8e",
@@ -629980,12 +629730,6 @@
       "firstSix": "The most salient changes included formal",
       "sha256": "c59f3840342547e1e8e35501f34692bb799d8dc353aa82c057fb9cbbeb852676"
     },
-    "study/95s/sentence/4bf323ef6a050f4fe88d@4bf323ef6a050f4fe88d4b186b9abd554b6ac580140c574baffad754c747b5ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1498",
-      "firstSix": "Employing a week of corticosteroid and",
-      "sha256": "a37d08e9b17765235e05718099dabb7fb67ffa0055228ffe0ccc2fe7977cdbee"
-    },
     "study/95s/row/a65d952c4e00cea44604@b2f90641ca4adbbe6ef47c95e0e544fda95c1cba986a927772ee26d70c4ca989": {
       "source": "Harrison 22e",
       "locator": "p. 503",
@@ -630104,12 +629848,6 @@
         }
       ]
     },
-    "study/27s/sentence/11ae8901eb130219aabd@11ae8901eb130219aabde2f8a78883785832f02c94d2afa6bfd48ac644613aba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Ventricular arrhythmias frequent ventricular ectopic beats",
-      "sha256": "75e6f724b3b99b414deec33e7bce0db6d9185bc532500bcc86717c30423c04e8"
-    },
     "study/73s/row/a84b15a8ee4ea1c554c1@68f5e395c6eae40ca73a04751fe451436427091f324a598e2f315d695a783a7a": {
       "source": "Hazzard 8e",
       "locator": "p. 1116",
@@ -630121,12 +629859,6 @@
       "locator": "p. 1492",
       "firstSix": "In the United States the B-cell",
       "sha256": "2be7ed3b13bff366ab95fbdb54f0843c851508b8216f3a4fcb0b51fa29807dfb"
-    },
-    "study/51s/sentence/2dfafb4827583325d07b@2dfafb4827583325d07b05aa5a72fe332d9daf9010498f4efe7978a4a331d7e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 763",
-      "firstSix": "The coordinated process of bone resorption",
-      "sha256": "a4866a8ffe293a4c55ac70ebcc3ceaa2315b7b59cbc83e2dc419899c284a3139"
     },
     "study/95s/sentence/4ebaab8db3a6bdba3488@4ebaab8db3a6bdba3488f98ffbbb4184eb1188a63d3d1edbb4722955d4e8a367": {
       "source": "Hazzard 8e",
@@ -630246,12 +629978,6 @@
         }
       ]
     },
-    "study/27s/sentence/85fe5cb94f35f83576a2@85fe5cb94f35f83576a259e7b1c239a8205c7a3264319a1c535fb0ec2bff3497": {
-      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
-      "locator": "PDF p. 65",
-      "firstSix": "Synopsis Perioperative myocardial injury occurs in",
-      "sha256": "0cdeeee830a4567f8d1d7fb48feb39df498dbcb546cf6fc5f2d68beb4e42ed9f"
-    },
     "study/51s/sentence/854718102f3d8fba7bf1@854718102f3d8fba7bf140bf0e0559da5ff7da2e4f49f04922cb597c89146341": {
       "source": "Hazzard 8e",
       "locator": "p. 774",
@@ -630362,23 +630088,11 @@
       "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
       "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
     },
-    "study/73s/sentence/2799f26bf1564b78ee60@2799f26bf1564b78ee608b3e3101bf4c59edd888265fc88e2f872facd4beef2a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1883",
-      "firstSix": "Left ventricle diastolic filling patterns normal",
-      "sha256": "b8bca1ad43529ffd2f97e662999649c4bb0a561e53b1268d2e8f0c3db9b7e169"
-    },
     "study/95s/sentence/9958a3a62b39c567c8e9@9958a3a62b39c567c8e96ad916950c28bada4bb4e79dc9b0df5bd249cadd25d5": {
       "source": "Harrison 22e",
       "locator": "p. 889",
       "firstSix": "Combination of serum β2-microglobulin and albumin",
       "sha256": "7359203399f935fcd9edce39dc41496aa0d22e3f50d88f1f5762134215078408"
-    },
-    "study/51s/sentence/1f688d30c1f65de1a268@1f688d30c1f65de1a268d3fecf5364291f70c294bb9a159700ef707a00bf3fc7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "In cortical bone the resorption period",
-      "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
     },
     "study/52s/sentence/3fe9000ec1cac66a170c@3fe9000ec1cac66a170c8dc5181afef5919a50a6d91273e387fe83f2485063f2": {
       "source": "Hazzard 8e",
@@ -630399,12 +630113,6 @@
       "locator": "p. 788",
       "firstSix": "Intra-Articular Therapies Glucocorticoid agents Intra-articular glucocorticoid",
       "sha256": "10d6f4307e31220ad8205dd6fe34f029c674ced1c7e56fe6c846089c04f77f50"
-    },
-    "study/51s/sentence/ad479b72e49429e14a1f@ad479b72e49429e14a1fbf502a6c6187714f58eef5450170b5b50c7cab868962": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "Pain and kyphosis height loss and",
-      "sha256": "3e8a0e2e404ed0876b4fb6d5d3b0cd77078a43e432ebc7032d87d0daf6969265"
     },
     "study/52s/sentence/ef2c2618264bdf06431c@ef2c2618264bdf06431c516e395985bded71e715043731ab10e7638be9e8382e": {
       "source": "Hazzard 8e",
@@ -630462,20 +630170,6 @@
       "firstSix": "TABLE 27-2 SELECTED FRAILTY SCALES USED",
       "sha256": "41e60efa51385f1662c03bf5e3df2662a949b0a1f6bbd50e84845a1f66e4a25b"
     },
-    "study/51s/sentence/268809e2aabb1f5b1312@268809e2aabb1f5b1312c7128f630b9e963c56f22ed75a523581bd8f5d6c5bb8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "Approved for use in patients on",
-      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 774",
-          "firstSix": "Common leg cramps nausea and dizziness",
-          "sha256": "97726798f2a3802c180e4df38584d6e508f276626da2137b6ff0ee8c50a628ea"
-        }
-      ]
-    },
     "study/95s/sentence/cf26ea5237d64dcbf4f3@cf26ea5237d64dcbf4f3e9ddb1f2c40c7aace88c8d2a24305c3eec0fbe154979": {
       "source": "Hazzard 8e",
       "locator": "p. 1497",
@@ -630493,12 +630187,6 @@
       "locator": "p. 1502",
       "firstSix": "imaging 60 bone or 20 soft",
       "sha256": "7c3a6fefd052b97d81a984a81d9dcc990d860da53f9da9c141ea42f315fae7b8"
-    },
-    "study/95s/sentence/e720e1a33328f7699c5a@e720e1a33328f7699c5ad0a6fc8f8d723f8dedefd367a2f6649b4c444e3e28a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1506",
-      "firstSix": "Cardiac involvement portends a particularly poor",
-      "sha256": "617b00590a94d0d229c624c752a26ae1ba64074dc17067d9722263611c58037e"
     },
     "study/95s/sentence/d263231bb543a213914c@d263231bb543a213914cbbeecb2501cc5fd1acdb571f8ae6c9182898ae746d8a": {
       "source": "Hazzard 8e",
@@ -630572,12 +630260,6 @@
       "firstSix": "TABLE 113-7 International Prognostic Index for",
       "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
     },
-    "study/52s/sentence/5f5e146384a62ffbacb5@5f5e146384a62ffbacb5f93c5e9ef6ec37f6614043d525dac05282504ba9dc04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "These criteria are based on a",
-      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
-    },
     "study/52s/sentence/8f4d404e55fd7ad34c83@8f4d404e55fd7ad34c8383fbac8dffdb21c2a953d057ba122ff5dca194f4f353": {
       "source": "Hazzard 8e",
       "locator": "p. 781",
@@ -630589,12 +630271,6 @@
       "locator": "p. 861",
       "firstSix": "TABLE 113-7 International Prognostic Index for",
       "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
-    },
-    "study/51s/sentence/51c97ded812939bdfe8c@51c97ded812939bdfe8cedd0b2caa0ce10bdb892a6d9d83c35a801a191d90028": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "Table 8 Risk factors included in",
-      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
     },
     "study/95s/sentence/7f02145da318a0c46c24@7f02145da318a0c46c24b327d944c7fa8c183e03f96216ea0519b37a25f47059": {
       "source": "Hazzard 8e",
@@ -630964,12 +630640,6 @@
       "firstSix": "For example in the National Hospice",
       "sha256": "053a77ff865f376d47123cfb0d0965eb7705da8cd73ef548233ea2a2a45d6ef4"
     },
-    "study/30s/sentence/8d53e52d6f32c54a622a@8d53e52d6f32c54a622a8aabafc7c6195540035dfa77038da65e5b6cef0117b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 435",
-      "firstSix": "Causes are likely multifactorial and include",
-      "sha256": "868f307248f9b8c3ca617f25c83c2f13ebca5b4144d08b8b434288ef8711ebd7"
-    },
     "study/69s/sentence/7f9006a261b5d9669add@7f9006a261b5d9669add98e89035b46225e3bc48212b1e92d7f63b883645ad1f": {
       "source": "Hazzard 8e",
       "locator": "p. 1072",
@@ -631019,12 +630689,6 @@
       "locator": "p. 416",
       "firstSix": "Since protein requirements represent approximately 15",
       "sha256": "f6cf246955735e99bc93c64ad334f72ba5a38eba0700873fb2143cdead03c979"
-    },
-    "study/30s/row/9ca244d0c9aa5870c220@64697cf3975b3d7a699792e337826c5036360ec1492871b77aaf7a00bcd791b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "Liver abnormalities that can occur with",
-      "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
     },
     "study/92s/sentence/54fb3aa5cbefc743eb05@54fb3aa5cbefc743eb05053b0660611621c6196ae5bd7c86eee322274ea5d706": {
       "source": "Harrison 22e",
@@ -631084,12 +630748,6 @@
         }
       ]
     },
-    "study/30s/row/9ca244d0c9aa5870c220@91f3a2a81bf0adcf2315caa0f358edf0edc45f33cc7b7ff8dcc430db0d12a8d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "EN even in small amounts may",
-      "sha256": "bd09d14fbe654331651964742bae0c117412f8537f74419dde18c2835e880cda"
-    },
     "study/30s/row/4e997ae3255d1f597149@389f884ba4e2e1d1aa53235aa658b3f4e936423202fc60691eb7aecf6fb69776": {
       "source": "subspecialty/2021_paper.pdf",
       "locator": "PDF p. 19",
@@ -631108,20 +630766,6 @@
       "firstSix": "These include weight loss or anorexia",
       "sha256": "e0c011af43eebe2ff1a1f2ae14d38497eb0d3a11e3357c49ac621d389f1cd448"
     },
-    "study/30s/row/9ca244d0c9aa5870c220@63c71e9544cbd99d147fe893e4dea76cc1ef840df046d43cebfb2208b9502eed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 434",
-          "firstSix": "Liver abnormalities that can occur with",
-          "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
-        }
-      ]
-    },
     "study/92s/row/f9cfd85c3b0d5023165d@3998876726a17b526c87e6126589b39d297d819736fcebffcfd4228565a99856": {
       "source": "Hazzard 8e",
       "locator": "p. 1445",
@@ -631133,12 +630777,6 @@
       "locator": "p. 1451",
       "firstSix": "Increased risk of anal cancer has",
       "sha256": "8c3ec36035dbab7dbfa744bd9808b74eeeb6e3c6f74b4a9a3f23ac5bbf3c818c"
-    },
-    "study/69s/sentence/9686d468a167aafc161c@9686d468a167aafc161c6b4f68ec214290f2a5136afca5c66aec13f5950d352e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "These results may be in part",
-      "sha256": "8f84113ec85aa134ed0a3ec77bb91ee502168186f5fd8b28a6fe90024bd609f8"
     },
     "study/30s/sentence/e29e439c61a3ab07a285@e29e439c61a3ab07a285949f932efd4777f84547140710f616a66b7d4a9d73fa": {
       "source": "Hazzard 8e",
@@ -631303,12 +630941,6 @@
       "locator": "section: RESULTS",
       "firstSix": "A primary cardiovascular end-point event occurred",
       "sha256": "e96b4b80d83de47c004d7f974116e8894840bd882e99cac4dc5364c2307dd1a8"
-    },
-    "study/92s/sentence/c79321e579c08b0cd7d9@c79321e579c08b0cd7d9ace8035620e57615176080273d00da94eb1d6f63d058": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1451",
-      "firstSix": "For example studies in adults with",
-      "sha256": "c0130bdcd3db3d5da75f923adbb4a9cf8f9ef94fd7795faaed90e6d847b982b9"
     },
     "study/92s/sentence/d1431669031cc5dd47f4@d1431669031cc5dd47f477250450251b2d3ca382b86d697b68f41e1813c94420": {
       "source": "Hazzard 8e",
@@ -631624,12 +631256,6 @@
       "firstSix": "Although colonoscopy appears to be particularly",
       "sha256": "1e066172f1285813d2d50dedfc2c857b3828583c9c64780b2b798970e0dfd461"
     },
-    "study/100s/sentence/2baa43da62f82ed70dde@2baa43da62f82ed70dde9ecb6d8e5d305df1f5d98f5e566ffec01c3b824e64e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1603",
-      "firstSix": "The most prevalent symptoms include headache",
-      "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec"
-    },
     "study/92s/row/f9cfd85c3b0d5023165d@6250d878c3aab6282714650af2298cecdfbc22ecb8285cd30ca9cb6cabf16eb1": {
       "source": "Hazzard 8e",
       "locator": "p. 1445",
@@ -631750,12 +631376,6 @@
       "firstSix": "Patients present with proximal muscle weakness",
       "sha256": "1dde050b55a7b7f89f4ebe63443a60bc71ec9beea5f3e4376d6c724fcebec113"
     },
-    "study/100s/sentence/4da6d3d06955d0b9a521@4da6d3d06955d0b9a5214a1730e60a4a8065db348f80fdc56eaa766389cc2986": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "Typical findings include normal serum CK",
-      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
-    },
     "study/30s/sentence/43b29fe9fb46aac53086@43b29fe9fb46aac530866ebfa7693f6f4b7fa04cac7149ae582b1e114f04cc1b": {
       "source": "Hazzard 8e",
       "locator": "p. 424",
@@ -631817,12 +631437,6 @@
       "locator": "p. 1599",
       "firstSix": "Nivolumab pembrolizumab cemiplimab and dostarlimab all",
       "sha256": "497713bb75ca3897567b183a6682b6a185849876e49f015cbd55ac65ee72a6c2"
-    },
-    "study/100s/sentence/a9e3c83a493a232ee511@a9e3c83a493a232ee51160d61ec1d30dceed6439a0007bd35b27a00da7b176d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1595",
-      "firstSix": "There was a statistically higher frequency",
-      "sha256": "9b235536410446d50c540aa6d1af1d9fa362887b81a5b28b5ceedc068d2361aa"
     },
     "study/30s/sentence/58fc965634bb2e6dece5@58fc965634bb2e6dece542b3a6c75a8a1de5baab55d4b486635f1e34a34b5071": {
       "source": "Hazzard 8e",
@@ -632032,20 +631646,6 @@
       "firstSix": "There is no evidence that routine",
       "sha256": "19385ec96d35867ff038b7124f0d56c369e47dbcd542c4778cd5a6bed10ddefe"
     },
-    "study/79s/sentence/b2cb1868886314d41af2@b2cb1868886314d41af2b9bceafdc56f5de90062ed3f13c1894bc5d3ca64f6fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "Decreased ability to excrete sodium load",
-      "sha256": "e38b4a6fd0dd56e63c76be155466821e92f40a8cfd8074e49a96467f3aa31ee7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "Low plasma renin activity",
-          "sha256": "9cb159bf80a7db5e6c06ea952bc5c6b7dfe382583b715d60f00b2586209f3530"
-        }
-      ]
-    },
     "study/79s/sentence/629042be6d866d7279b2@629042be6d866d7279b26a94f71bcecec59ae4ed8b22e99f83910cac2fe9ae46": {
       "source": "Hazzard 8e",
       "locator": "p. 1221",
@@ -632060,39 +631660,11 @@
         }
       ]
     },
-    "study/79s/sentence/db04eeecd01ff6673b04@db04eeecd01ff6673b0408ba077f51b50039c3393b2b1e1055673dda5ca025b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "Endothelial dysfunction demonstrated by a decrease",
-      "sha256": "6fada15669192abd45c367d740362428233d3298a7a99c2d71a70bbb1115a1da",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "Impaired nitric oxide mediated vasodilation is",
-          "sha256": "30efcd0d4c644b1681904b87bcdc6a586225e14e0b125ad2baa756b37e5b6980"
-        }
-      ]
-    },
     "study/92s/sentence/c8eb9011f5d62f887580@c8eb9011f5d62f887580c4c55cd0288fe6accd10e26277e8a79b6ec949398f32": {
       "source": "Hazzard 8e",
       "locator": "p. 1439",
       "firstSix": "Guidelines from the American Cancer Society",
       "sha256": "0d0075fb0f1a17ce29ed2ad23c8f247cd0fd24624005378d97f6ecf1e84a472e"
-    },
-    "study/79s/sentence/5a51395b907f57021223@5a51395b907f57021223aab854ca2cc76f8deb5ab76501aeb443b2d6c4b433ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "Resistance to insulin's effect on carbohydrate",
-      "sha256": "ee4d8ceaf39b1b39c8afdee49bcbb108be2d2806a3afe6f07bb0c17cd2893130",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "Central adiposity experience little difficulty maintaining",
-          "sha256": "2701645035122e9833efcccc5aa33c5d9ccd79c82628339dca55cd34d569dc78"
-        }
-      ]
     },
     "study/92s/sentence/5ccafffba334f8e41b28@5ccafffba334f8e41b28cbc3a987fcf94eee0d736fb214632ccb3869d4538c73": {
       "source": "Hazzard 8e",
@@ -632120,12 +631692,6 @@
       "firstSix": "Older adults can be counseled on",
       "sha256": "90b502defb96c007317e348da568bfbd86cb26acdd2812914d0ffbaf4b1bd79c"
     },
-    "study/9s/sentence/f6ef00676a0c9705ab19@f6ef00676a0c9705ab191d942c8a010260f6cd5e776ca034fb55efe1bba52cf1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 144",
-      "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
-      "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
-    },
     "study/9s/sentence/d2e7522f9654e39f95be@d2e7522f9654e39f95bef662eb83d51a5de3362f633bf72386b886494fb3a2fa": {
       "source": "Hazzard 8e",
       "locator": "p. 135",
@@ -632150,26 +631716,6 @@
       "firstSix": "For instance a thunderclap severe headache",
       "sha256": "d427cb37ad198e36e3ea161ef4f0f5cd96ee317aa6c472da1155cfd618639d59"
     },
-    "study/90s/row/50a8d6bba88c3efbd38e@801a1f44b7f6df0c03d2ce64982a47229f1ca5c946ce38591bb0872e3aaf5299": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
-    },
     "study/9s/sentence/9746b300db6747aefeca@9746b300db6747aefeca076dcd5449a138515f8ce3eda606d971e58eb8ce206d": {
       "source": "Harrison 22e",
       "locator": "p. 3509",
@@ -632181,12 +631727,6 @@
       "locator": "p. 1409",
       "firstSix": "More than half of prostate cancer",
       "sha256": "5a102d2b0df907794b41999c8b7c1de005ba3579576e927fffd796cf9edffb95"
-    },
-    "study/11s/sentence/73646200aa765c4aee1d@73646200aa765c4aee1d8a871a8d229e6c4902bfcca637ac06ff75c1dee5dbba": {
-      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
-      "locator": "section: Introduction",
-      "firstSix": "Postherpetic neuralgia commonly defined as persistent",
-      "sha256": "0a94dc3c3a4c009a45949cf2572f7c2165db262d7d3f1892c954f06d681a264b"
     },
     "study/90s/sentence/5018b93b642f04703ae3@5018b93b642f04703ae37405b336dc9c8b5961e0ab6e81c3dd671148b9b9800c": {
       "source": "Hazzard 8e",
@@ -632217,26 +631757,6 @@
       "locator": "p. 1414",
       "firstSix": "Almost 50 of patients with biopsy",
       "sha256": "d95386a7c9fa1319344cd35fea07228067308ba3edae3fae0c1bb63b77ec20c3"
-    },
-    "study/90s/row/50a8d6bba88c3efbd38e@bd98a64474fa5f09167f995e7dea2a3546bafb65f3707efb0b78d4064b15c39a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
     },
     "study/103s/sentence/5a459f3c4c574ac1b6e1@5a459f3c4c574ac1b6e14c6c57646b8333ee854771829a98e2bb2509ec0d2b5f": {
       "source": "Hazzard 8e",
@@ -632280,20 +631800,6 @@
       "firstSix": "Clinical Manifestations The onset of Bell's",
       "sha256": "1fe81432745cd49b665560815582b74f5ac3601407236eddfd9ab039ce1672bf"
     },
-    "study/11s/sentence/e743d6b2f6bc65a60d77@e743d6b2f6bc65a60d779791be05b987dcff6ec225d6266d743e4f59e98cfa42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 163",
-      "firstSix": "Cervical Cancer Time-to-benefit for cervical cancer",
-      "sha256": "2ce836456d857c147c94b272423784b95e660bead1fbd8336e9ced578147f7c6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 163",
-          "firstSix": "In contrast screening with cervical cytology",
-          "sha256": "95da350dfb36c87bd9ec366a1e4d7d4ef4c0e1af85475b5e7ffda628a5c22697"
-        }
-      ]
-    },
     "study/90s/sentence/d535eb249e53f9745bab@d535eb249e53f9745bab495c7d87d2cf79d4afc05baebf9afb5c7a759fc8272f": {
       "source": "Hazzard 8e",
       "locator": "p. 1412",
@@ -632330,12 +631836,6 @@
       "firstSix": "Diminished endogenous pain inhibition also contributes",
       "sha256": "f4087b51184b50107b996f8e4a7e1c6d26d99c3b7480c2f5133d0ba7a731d991"
     },
-    "study/90s/row/df0d6c5141ca1521e4a4@df0d6c5141ca1521e4a4616467d528f25c6cfee2c768b757b0c70d1f2bbd8262": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
-      "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
-    },
     "study/11s/sentence/5bb2f7aece694b1ebb8c@5bb2f7aece694b1ebb8c6b7bdd12ed8451ad0acac278f34c1409e18169a027cf": {
       "source": "Hazzard 8e",
       "locator": "p. 161",
@@ -632361,12 +631861,6 @@
           "sha256": "23c3a84e5d3bfadec8ab43121e36699177e96903952c81a89c5e32a083bd98ad"
         }
       ]
-    },
-    "study/11s/sentence/2a7164756796f870d35a@2a7164756796f870d35a1f0b001ae6b196e0aadeacef75b4c81331ca607183ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 163",
-      "firstSix": "Recommendations Guidelines recommend cervical cancer screening",
-      "sha256": "beff774f8d7bea9fa13a13f8d98c29a72c3ed260ec543c1835611ab81c75e852"
     },
     "study/103s/sentence/da4ab79dd192927780d8@da4ab79dd192927780d84aec986b60cc890b1daa9284f948c6939926c5a8c8b0": {
       "source": "Hazzard 8e",
@@ -632399,18 +631893,6 @@
       "locator": "p. 144",
       "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
       "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
-    },
-    "study/90s/row/50a8d6bba88c3efbd38e@7e075c0eb4ab16bc2f27879c736f8ae7273d36647b5561f58f6e5f13bbaa3037": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530"
-    },
-    "study/9s/sentence/9cef974f926836ebdcd6@9cef974f926836ebdcd6a4286b4c7996a0a4f0592801dd5eb9a2cdc0b3841152": {
-      "source": "Hazzard 8e",
-      "locator": "p. 141",
-      "firstSix": "Hallucinations occur with ocular and structural",
-      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c"
     },
     "study/90s/row/abc628667f7456478b48@abc628667f7456478b48b1554f14f8255c73e295f3dd207b6b4c6f5b677f5dd6": {
       "source": "Harrison 22e",
@@ -632558,12 +632040,6 @@
       "firstSix": "TABLE 8-4 COMMONLY USED COGNITIVE SCREENS",
       "sha256": "1c0c88ea4d3c347360742a2e7e9073683b3a616f2a7683dc9432f4318d71b7f2"
     },
-    "study/90s/sentence/656435359c9fd19f7f56@656435359c9fd19f7f56a8553077c3085bc9314a2e7af4613e39d84e7b82055a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1415",
-      "firstSix": "Patients whose PSA levels do not",
-      "sha256": "7c081036d939d0bf6c0f935c99771cc8a2deccf94fef8433da73f417323269b5"
-    },
     "study/11s/sentence/54ebf85c8fe2fa981697@54ebf85c8fe2fa98169748e933ee88759b5f7967f684b9a3d37cfddbdd0734ed": {
       "source": "Hazzard 8e",
       "locator": "p. 161",
@@ -632689,26 +632165,6 @@
       "locator": "p. 142",
       "firstSix": "Visual acuity can be evaluated with",
       "sha256": "581329d9eb0994d819528f0a7b08288b5836d564c68633589ac61a48d2c3a3d0"
-    },
-    "study/90s/row/50a8d6bba88c3efbd38e@6ca40cc0e1cdff987bd01cfc1c37d4235dfb490159a9ce883729fdbf0b480a5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
     },
     "study/11s/sentence/555eb923865a05ef3a1b@555eb923865a05ef3a1b2189de12abad2a4bfebb4c428ad1aff4d0db6e992dc9": {
       "source": "Hazzard 8e",
@@ -632854,12 +632310,6 @@
       "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
       "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
     },
-    "study/103s/sentence/e000e16ce5179dba2b60@e000e16ce5179dba2b60b48ede0f311a49f12288140197982d40446812844864": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1647",
-      "firstSix": "TABLE 103-2 FIBROMYALGIA-ASSOCIATED SYMPTOMS AND DISORDERS",
-      "sha256": "716ff0cf9f3845a62dad7b433a8acd1927ee3be956e61d1cff758ca283ff9241"
-    },
     "study/90s/sentence/b5792d15c64866b5c083@b5792d15c64866b5c0839fd2d1cf0695402443c1fabc9131109941eeae3f2725": {
       "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
       "locator": "PDF p. 28",
@@ -632884,12 +632334,6 @@
       "firstSix": "Patients with Parkinson disease may display",
       "sha256": "4cc810c223455bee4272446ce6931ce7065b96a55d62babf778c48469ae9a5b8"
     },
-    "study/90s/sentence/49b5740351f419a43798@49b5740351f419a43798c22457fa68562ba6048b4d4de85b4c7569b8f8057968": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "Several factors predict long-term response to",
-      "sha256": "61f3a73fac3d3bfae02425b4a4e76626e067c947631b2e7be3af4a51dd90838a"
-    },
     "study/9s/sentence/ae3bdef84ce4c8c1bfdd@ae3bdef84ce4c8c1bfdd78538fbdd6cd98209096ffc69c31b7535393e3d4fa6c": {
       "source": "Harrison 22e",
       "locator": "p. 3381",
@@ -632903,12 +632347,6 @@
           "sha256": "1ff12503952fbf3fe9af45e63e00a904b4b77ce83414bd22dfffff39cbe8abce"
         }
       ]
-    },
-    "study/90s/sentence/5875511cf8f288bd6fab@5875511cf8f288bd6fab7dfa72cdf03e22731e61f6e199b8dcf9dfe5e8572b57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Rucaparib is approved for patients with",
-      "sha256": "7a2feac0896d20f2ce8e2648ac8632f31f7494afc0ecb9df9d6c572a4f51aa34"
     },
     "study/103s/sentence/98ae580ddcf42705e9df@98ae580ddcf42705e9dfdef4bf5ebdd268f26e22c5ceee3d1499d19be3cd8dc8": {
       "source": "Hazzard 8e",
@@ -633170,18 +632608,6 @@
       "firstSix": "Several germline mutations such as BRCA1/2",
       "sha256": "646f216c86cf3665839cb52234e6b89f76963b6083ee0fd317c70fb37e0463e6"
     },
-    "study/103s/sentence/9e83a27f3e4ac415d3d1@9e83a27f3e4ac415d3d1b9c6aba2e8ecbfe53909ac115b1868ba8c5d771aec24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1660",
-      "firstSix": "Internal hip rotation 15 hip flexion",
-      "sha256": "482681516288fd38aef692e8790f4db2d03959515b17a028cdf33ceb68659402"
-    },
-    "study/103s/sentence/34884092b3f39304f538@34884092b3f39304f53848cae5befb59b6900a9ef8f8134dbd7f17911912abe1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1660",
-      "firstSix": "Internal hip rotation 15 and painful",
-      "sha256": "abfb25e733ac1853de97b81efbe236a30ebb9226857cb9cb624eccf79c0c6f33"
-    },
     "study/90s/sentence/e4a8c34b6b804d2af716@e4a8c34b6b804d2af7162fcaeced5f0c876886004645c1702aef5168faed5a64": {
       "source": "Hazzard 8e",
       "locator": "p. 1416",
@@ -633225,12 +632651,6 @@
       "locator": "p. 1412",
       "firstSix": "The pathologist assigns a numerical value",
       "sha256": "99da227f43867af8755bc819e5ea997c7a8c651390a7b86b906dafdf4064c0b2"
-    },
-    "study/11s/sentence/40dc3d972c819a6880a0@40dc3d972c819a6880a0980eba7a8ec36389dccc9da7c00af37553f823703ae0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "Guaiac-based fecal occult blood testing has",
-      "sha256": "4d05ec9b668ad15374f269c331c98a695c150b8caf76c4c78a1947094cef22c8"
     },
     "study/11s/sentence/482c0cc85c53160127cd@482c0cc85c53160127cd193cb94c0a8cd0d78f983d3dcd33c09b3d4e91039ee9": {
       "source": "Hazzard 8e",
@@ -633281,12 +632701,6 @@
           "sha256": "797c75aeb2a3c0a75d9f3fddf5988534e259697c9b3c74862f35caf85ee9e392"
         }
       ]
-    },
-    "study/90s/sentence/70fd9ff1c6d0d3d359a2@70fd9ff1c6d0d3d359a29ad2aaa50cee617aa409639d30a5ca629badb4a972d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "Patients rarely have urinary symptoms as",
-      "sha256": "3631578cf70a86738663325f626e3ce93d22384a9ae6a78760551eb09b40c54e"
     },
     "study/9s/sentence/2ebda617479dd4a97859@2ebda617479dd4a97859c1b1716e704f2dfa81907b46a8639e00ae60233dc31e": {
       "source": "Harrison 22e",
@@ -633359,26 +632773,6 @@
       "locator": "p. 1413",
       "firstSix": "TABLE 90-2 GUIDELINES FOR STAGING IMAGING",
       "sha256": "cd27445a6a05b3917165f5f373367578256866d9be13ec1bd8d81b5781c55dae"
-    },
-    "study/9s/sentence/1b3b3856fd8b6ae7dcfc@1b3b3856fd8b6ae7dcfc4c1e57a5a66711966195d555af3711b0eeac74f542c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 147",
-      "firstSix": "Vibration Vibration is carried by large",
-      "sha256": "94c7fa8f0b2e0f035cdb0aebaeda8ff6e4168b87d9396ba818b79cdace48f1c1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 146",
-          "firstSix": "Pain and temperature Pain and temperature",
-          "sha256": "763a46bc4af92ccbf6585fbf97f1ba77fc13e65aecc11f5f819da4d265f2abf7"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 147",
-          "firstSix": "The Romberg sign is performed to",
-          "sha256": "7464f47736648068b6f976924d117756c1b8edd576a5a7757611d9224a753f1b"
-        }
-      ]
     },
     "study/9s/sentence/4c026ca14292ff1e87be@4c026ca14292ff1e87be4b2af9e44b9e697c39edf1aadc010f26242901ac44a8": {
       "source": "Hazzard 8e",
@@ -633587,26 +632981,6 @@
       "locator": "p. 148",
       "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
       "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
-    },
-    "study/90s/row/50a8d6bba88c3efbd38e@33387ddbf3978d8c6bbbfa3cf4d353c0d5024009acc4f993f60f7aa6063d6c4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
     },
     "study/61s/sentence/8fa203907b912f925176@8fa203907b912f9251767385ad671aa2907412824d052e9222e162299e6eeb25": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -634139,6 +633513,632 @@
       "locator": "p. 896",
       "firstSix": "Midlife obesity RR 1.60 95 CI",
       "sha256": "e4404560980646e85bb3b493baabbc9acf91e71c36759d398ac7b17e66dde03e"
+    },
+    "study/106s/row/c6837c33005603cf01f2@da217b157dc4b196704f7c58677e18f352802809995b9fec318514574431a412": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling catheter",
+      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling catheter",
+          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
+        }
+      ]
+    },
+    "study/90s/row/eee2cb3753f9ecf7101e@801a1f44b7f6df0c03d2ce64982a47229f1ca5c946ce38591bb0872e3aaf5299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/95s/sentence/28559ed16d861e8100a9@28559ed16d861e8100a91013da13dcebe47ebc638853222d4183d99174262401": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1496",
+      "firstSix": "TABLE 95-11 VARIOUS PROGNOSTIC SCORES FOR",
+      "sha256": "5ecec2e2ce1ed273f366bd84806d3399eeed4e5762a1eccf01b0c6691f39eb5f"
+    },
+    "study/11s/sentence/1c1af9f37b85c981949e@1c1af9f37b85c981949e100f69e70a0a1aa87f93105eed0b92903fe6895921be": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Postherpetic neuralgia commonly defined as persistent",
+      "sha256": "0a94dc3c3a4c009a45949cf2572f7c2165db262d7d3f1892c954f06d681a264b"
+    },
+    "study/90s/row/eee2cb3753f9ecf7101e@bd98a64474fa5f09167f995e7dea2a3546bafb65f3707efb0b78d4064b15c39a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/45s/sentence/b9e5641c9b3ed6ed351c@b9e5641c9b3ed6ed351c097bed3430959175b5a6a9438fabdd0b0033599eb936": {
+      "source": "Harrison 22e",
+      "locator": "p. 162",
+      "firstSix": "Alignment of the two eyes can",
+      "sha256": "c3cdd7a6a60151614ce998c1124781a7a54b64754b8514436df17af9c22f73b5"
+    },
+    "study/62s/sentence/26d8540aaea5f7543548@26d8540aaea5f754354827bf449c142b93cd35422899550fb5826ec1e95c3247": {
+      "source": "Hazzard 8e",
+      "locator": "p. 967",
+      "firstSix": "In acute ischemic stroke there is",
+      "sha256": "361719b8d4d0cc7f62330c306e061461679f07af6eed7889abb0f6d6b8cdc636"
+    },
+    "study/62s/sentence/1b4a049d5f75e503daf9@1b4a049d5f75e503daf9c61383ddbe7e32fb5676333c10e6b186acfc8b7e6851": {
+      "source": "Hazzard 8e",
+      "locator": "p. 977",
+      "firstSix": "Patients with Glasgow Coma Scale GCS",
+      "sha256": "12565d70e79638a1745c3ea80fdfbf2dadad7e236f281bf76dbef40a13d499f8"
+    },
+    "study/11s/sentence/2cff83a1a434920b4797@2cff83a1a434920b4797a41227ac401f3ebc265e9df6cdebb6da449ecc37a700": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Cervical Cancer Time-to-benefit for cervical cancer",
+      "sha256": "2ce836456d857c147c94b272423784b95e660bead1fbd8336e9ced578147f7c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "In contrast screening with cervical cytology",
+          "sha256": "95da350dfb36c87bd9ec366a1e4d7d4ef4c0e1af85475b5e7ffda628a5c22697"
+        }
+      ]
+    },
+    "study/51s/sentence/3bb2e65275d112f80861@3bb2e65275d112f808613250eb407813fc575558aa7c179e7c4fb08aaf38b8a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
+    },
+    "study/101s/row/f5d3b9d4cadd968e9d0f@f5d3b9d4cadd968e9d0f92317abfe5cba544c7c1f2cd22310c82a84214461e65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1620",
+      "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
+      "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
+    },
+    "study/62s/sentence/a23738cfd04c929d091a@a23738cfd04c929d091a1da83e1f47b2c5f7b90783011e326d3f1826f85195fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 966",
+      "firstSix": "This benefit was present despite a",
+      "sha256": "8dcc972d9f56ac36640c61a3afafb79847369de252c583cfb22a735abb4c1533"
+    },
+    "study/90s/row/47a3fa6e76726fff62db@47a3fa6e76726fff62db874108ba9ec24e6c4d483e858a554e3fa1ed516bb388": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
+      "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
+    },
+    "study/11s/sentence/af0b5017fa84085019dd@af0b5017fa84085019dd4a143b1ccafae060ab8c60351337f05e1b7da8d3c508": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Recommendations Guidelines recommend cervical cancer screening",
+      "sha256": "beff774f8d7bea9fa13a13f8d98c29a72c3ed260ec543c1835611ab81c75e852"
+    },
+    "study/30s/row/3014e2e7b5dc0f94d76b@64697cf3975b3d7a699792e337826c5036360ec1492871b77aaf7a00bcd791b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "Liver abnormalities that can occur with",
+      "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
+    },
+    "study/51s/sentence/e1b44f91ddd9d8b7ba2d@e1b44f91ddd9d8b7ba2d17d6b58589d927cf31a44b4a5e7c39b143c23e10a886": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "tebral fractures by 20 over 3",
+      "sha256": "7ad2f14f1c840a2847b56501727f0b076b0457c8957d16145575795f3d4acea4"
+    },
+    "study/30s/sentence/723d91ae2acee5a0cb0a@723d91ae2acee5a0cb0ae388f3ad806028f08ad8a9a19239a2a4d3576c250772": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Causes are likely multifactorial and include",
+      "sha256": "868f307248f9b8c3ca617f25c83c2f13ebca5b4144d08b8b434288ef8711ebd7"
+    },
+    "study/106s/sentence/c35c5fd1b624350d0b5f@c35c5fd1b624350d0b5f27a927d25c040757a0d8179147cecd4445af10deba4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Although uncommon symptomatic sexually active women",
+      "sha256": "faa32fb65f631521ac1452fe6abc8a056674e76afa86f4eeb13d70feb9c8a8b9"
+    },
+    "study/90s/row/eee2cb3753f9ecf7101e@3746ae447ed49c7f3715827dabea7fbe7999bde6ab0cb08d92a5f0b4feaa8eb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530"
+    },
+    "study/9s/sentence/2eb2c02e332195528844@2eb2c02e332195528844c3b24e92f6b5fb7c22c1ece854fd9c77e724458ba301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c"
+    },
+    "study/30s/row/3014e2e7b5dc0f94d76b@963a60b6c6a301b2f604dbb42ccb6958403b32f9f52a907a7dddb4bf2ea771f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "EN even in small amounts may",
+      "sha256": "bd09d14fbe654331651964742bae0c117412f8537f74419dde18c2835e880cda"
+    },
+    "study/30s/row/3014e2e7b5dc0f94d76b@63c71e9544cbd99d147fe893e4dea76cc1ef840df046d43cebfb2208b9502eed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 434",
+          "firstSix": "Liver abnormalities that can occur with",
+          "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
+        }
+      ]
+    },
+    "study/106s/row/c6837c33005603cf01f2@1c2d3a662e5a4babbf1b988644256572bb3e0178a9d481e9c583a1ec24cc9da8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling catheter",
+      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling catheter",
+          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
+        }
+      ]
+    },
+    "study/69s/sentence/5e3d51426dc51e2fe929@5e3d51426dc51e2fe929d74c5722256774131cbe7298fadc4ce83f752d3b8a4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "These results may be in part",
+      "sha256": "8f84113ec85aa134ed0a3ec77bb91ee502168186f5fd8b28a6fe90024bd609f8"
+    },
+    "study/27s/sentence/ee3394618fb11d704382@ee3394618fb11d70438208527cb1633a5a101dea6153af79e7da4e004e280131": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Nonpharmacologic management should include exercise as",
+      "sha256": "2fb3c8a9e0193ad0dc53d502877e1c81eaf43fcb4197cc6feb5c832acf14fa46"
+    },
+    "study/27s/sentence/ded06cf9a89a41f04e11@ded06cf9a89a41f04e11fc28c2dea703ef7aec448ecbe71266d9f2b446e903da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Ventricular arrhythmias frequent ventricular ectopic beats",
+      "sha256": "75e6f724b3b99b414deec33e7bce0db6d9185bc532500bcc86717c30423c04e8"
+    },
+    "study/106s/row/c8ed9c09acd0a4e1710c@45945e1e5f39b80d0bda0e371c736db21361579458a74b29163e7bdfcb68e623": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "Uncomplicated cystitis diagnosis is considered to",
+      "sha256": "734c75ec60912cf24db16de0c2e3cbf34aa71aa995bcc073abd526a0b486e14e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "Also described warning signs and symptoms",
+          "sha256": "172babdbb23ddfbc7dd94c639ac14a97973fb32c6cb55845e4a7bc6101051f62"
+        }
+      ]
+    },
+    "study/101s/row/1610b2a37d94dba7f59e@1610b2a37d94dba7f59ef2fca8eea9733e204c331987b936f7dae9e0f1849884": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "TABLE 101-9 EXTRAGLANDULAR MANIFESTATIONS OF SJÖGREN",
+      "sha256": "034dc0a1ee4339ec8cd2388a7f3484d42b5cc9eced9a0b0a71a27a9b9d5ad9f3"
+    },
+    "study/106s/row/c8ed9c09acd0a4e1710c@a8905f414fd491f47e07b09485c054364c53a5b1d5d267acd4050bce513c5f5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "Uncomplicated cystitis diagnosis is considered to",
+      "sha256": "734c75ec60912cf24db16de0c2e3cbf34aa71aa995bcc073abd526a0b486e14e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "Also described warning signs and symptoms",
+          "sha256": "172babdbb23ddfbc7dd94c639ac14a97973fb32c6cb55845e4a7bc6101051f62"
+        }
+      ]
+    },
+    "study/90s/sentence/6d04e80c9e5a8a48301e@6d04e80c9e5a8a48301ec68c87937b0eb68be35ce00ec690d1dadf9616f73a78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients whose PSA levels do not",
+      "sha256": "7c081036d939d0bf6c0f935c99771cc8a2deccf94fef8433da73f417323269b5"
+    },
+    "study/45s/sentence/26fdb9a7d5a6178e69bd@26fdb9a7d5a6178e69bdca77698fc2c3d7d22818a354579332f4ae112fec06c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "The head impulse test can identify",
+      "sha256": "45564dc05e5ad9d1ccbb98a8ee19231f3e0fec0afe1a843ca35f47c9cb3fecd1"
+    },
+    "study/92s/sentence/f8b9cf416cdd69803a5a@f8b9cf416cdd69803a5a5d327ac15893ba626448c83ef320143a6cfd0290511f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "For example studies in adults with",
+      "sha256": "c0130bdcd3db3d5da75f923adbb4a9cf8f9ef94fd7795faaed90e6d847b982b9"
+    },
+    "study/95s/sentence/cc05967bd8da6438a93b@cc05967bd8da6438a93bda8dae35ae8d79166626452b10243283617243da16c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "Employing a week of corticosteroid and",
+      "sha256": "a37d08e9b17765235e05718099dabb7fb67ffa0055228ffe0ccc2fe7977cdbee"
+    },
+    "study/106s/sentence/14d6da43f156fb7d70e7@14d6da43f156fb7d70e78c69248beded911fb719602f0c5df996edc49b5d673d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Treatment for asymptomatic UTI was associated",
+      "sha256": "2c13c322f234ee97cf99a553411ece336006463c9238ed900cc721bd5429bccc"
+    },
+    "study/103s/sentence/b44e59fb744e682d8473@b44e59fb744e682d84732fa85345a634dba401c716bc2aef4ffa5e6ab01eaab0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "Internal hip rotation 15 hip flexion",
+      "sha256": "482681516288fd38aef692e8790f4db2d03959515b17a028cdf33ceb68659402"
+    },
+    "study/103s/sentence/a893d0199ba20743a138@a893d0199ba20743a1387ab5d5a0a96c67d950d5937c9345ee572f352c99dc27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "Internal hip rotation 15 and painful",
+      "sha256": "abfb25e733ac1853de97b81efbe236a30ebb9226857cb9cb624eccf79c0c6f33"
+    },
+    "study/101s/sentence/7112abed151628bf41a5@7112abed151628bf41a5baa4596def2024eb820e3d02f1896009bf040b03ea12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "POEMS syndrome polyneuropathy organomegaly endocrinopathy M",
+      "sha256": "e30efb547e4debb27a0c08056609602fa7a602b7eb0839758b7c7399ea0e358d"
+    },
+    "study/62s/sentence/d56eda7395bd6c57f269@d56eda7395bd6c57f26921757b6f869e42e270ada36ec0843b9bb2eb86e38848": {
+      "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "53 The NIHSS is not a",
+      "sha256": "cf8257ac21e89a3e9cf7f6f99fb9eb7f7dc1d6f0bcdb70dd1007139d948eddd4"
+    },
+    "study/101s/row/13be107b808cd3043e96@13be107b808cd3043e96c49fc28cdec5f120e8a061bd73ff1beeb0d3d8cb376c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1620",
+      "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
+      "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
+    },
+    "study/62s/sentence/b5284ab46d8dd2b6d960@b5284ab46d8dd2b6d960066f6f92fe6cfb93727c34996b4c12cd7f349f7dc1a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 954",
+      "firstSix": "Despite more recent challenges to the",
+      "sha256": "ec85555630f0e826d59ea73615da8e2f560a6b8390668061210289d1e0538369"
+    },
+    "study/90s/row/eee2cb3753f9ecf7101e@6ca40cc0e1cdff987bd01cfc1c37d4235dfb490159a9ce883729fdbf0b480a5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/51s/sentence/ad8f041d4e97ff631d61@ad8f041d4e97ff631d61f30b6680126c28c56f29fb5fcbf4ee9f0fddaa234dec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 763",
+      "firstSix": "The coordinated process of bone resorption",
+      "sha256": "a4866a8ffe293a4c55ac70ebcc3ceaa2315b7b59cbc83e2dc419899c284a3139"
+    },
+    "study/51s/sentence/325f42347b47e4e51e40@325f42347b47e4e51e40f2a5f1fbd07752539b0e9434f64c7f9916a306e04c25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "Common leg cramps nausea and dizziness",
+          "sha256": "97726798f2a3802c180e4df38584d6e508f276626da2137b6ff0ee8c50a628ea"
+        }
+      ]
+    },
+    "study/103s/sentence/fd54ec74abc9996cd2b0@fd54ec74abc9996cd2b04e123d7af55b2cfc48840aadb973faf799d5adf78b09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "TABLE 103-2 FIBROMYALGIA-ASSOCIATED SYMPTOMS AND DISORDERS",
+      "sha256": "716ff0cf9f3845a62dad7b433a8acd1927ee3be956e61d1cff758ca283ff9241"
+    },
+    "study/9s/sentence/7fe3e2be3de3f92a9871@7fe3e2be3de3f92a9871005a82498610b21669d3f78d5ed533b55af9d4b84c5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
+      "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
+    },
+    "study/90s/sentence/9b048c2aedf6272f3fa3@9b048c2aedf6272f3fa3b15855794a6119b4cb4a9b0fb45b2c653f08d15a5a05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Several factors predict long-term response to",
+      "sha256": "61f3a73fac3d3bfae02425b4a4e76626e067c947631b2e7be3af4a51dd90838a"
+    },
+    "study/100s/sentence/02b8a0ab38db0665a8e4@02b8a0ab38db0665a8e42dfe15f4220e9896c3f4b85fb12acd592b9ccaafc110": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "The most prevalent symptoms include headache",
+      "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec"
+    },
+    "study/51s/sentence/a8da9695ee4ca5b3db56@a8da9695ee4ca5b3db56a2e9c32d50d9043f292f6b86f8b0dacbb7fc966ab297": {
+      "source": "Hazzard 8e",
+      "locator": "p. 762",
+      "firstSix": "In cortical bone the resorption period",
+      "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
+    },
+    "study/106s/row/c6837c33005603cf01f2@801411d1fecd3a881b2005b40642613b899b9313a89ee1b199296de5b7bad319": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling catheter",
+      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling catheter",
+          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
+        }
+      ]
+    },
+    "study/90s/sentence/dd63078ffc0d631427e0@dd63078ffc0d631427e0be43412ccde2c6d3788edb068e4af4b6404128b7967a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Rucaparib is approved for patients with",
+      "sha256": "7a2feac0896d20f2ce8e2648ac8632f31f7494afc0ecb9df9d6c572a4f51aa34"
+    },
+    "study/27s/sentence/dd85ec6730658926fc83@dd85ec6730658926fc83018a147ba29ef7400ca95abebbe87022552540fbdfab": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Synopsis Perioperative myocardial injury occurs in",
+      "sha256": "0cdeeee830a4567f8d1d7fb48feb39df498dbcb546cf6fc5f2d68beb4e42ed9f"
+    },
+    "study/106s/sentence/0389c917351fd7a4d1aa@0389c917351fd7a4d1aa5742aa15a610f1f896dc9fb45a20ebd4f0569747bc38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "UTI in Older Adults The incidence",
+      "sha256": "b03c9872b4f2a4558ff80228e2c25ab392e68545df3a2678ebe2b1fde3afcac9"
+    },
+    "study/106s/sentence/f8dcb7b112ff23cb357e@f8dcb7b112ff23cb357ec1b585b0103018d8cf02e2d464d3d5709bb110aea119": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "They defined poor functional recovery as",
+      "sha256": "9ec82b6c8ab3edf33d6bd68210dfeb158ca69e9f7a0987ec929aac6f2eae9c5d"
+    },
+    "study/100s/sentence/93bdc29f17d80d562406@93bdc29f17d80d562406fdf62080594cf15e96d25fcb1c38a9f5a4038edb37cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
+    },
+    "study/11s/sentence/a82010c7bb4b87e698ab@a82010c7bb4b87e698ab501b7322d05f05cb14a001238b3d897e6ee4c83daa38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Guaiac-based fecal occult blood testing has",
+      "sha256": "4d05ec9b668ad15374f269c331c98a695c150b8caf76c4c78a1947094cef22c8"
+    },
+    "study/100s/sentence/aebe0c11f0f8527ecfb0@aebe0c11f0f8527ecfb05bd946554a8167a680e4a016a1f97659c00b40c5a825": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "There was a statistically higher frequency",
+      "sha256": "9b235536410446d50c540aa6d1af1d9fa362887b81a5b28b5ceedc068d2361aa"
+    },
+    "study/73s/sentence/e1a2e5c90f9f00b029f7@e1a2e5c90f9f00b029f7eba0fa8e6484e0c0d7ecbd7786f17ac73e666420c3d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1883",
+      "firstSix": "Left ventricle diastolic filling patterns normal",
+      "sha256": "b8bca1ad43529ffd2f97e662999649c4bb0a561e53b1268d2e8f0c3db9b7e169"
+    },
+    "study/51s/sentence/d82dd35dd48deb3659e9@d82dd35dd48deb3659e981c3df9a7e7da174bfeea77ba85dd420b7cada85266e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "Pain and kyphosis height loss and",
+      "sha256": "3e8a0e2e404ed0876b4fb6d5d3b0cd77078a43e432ebc7032d87d0daf6969265"
+    },
+    "study/62s/sentence/8a77285163febc623e4d@8a77285163febc623e4dd617c14aeede380fc3b1e9cc954618b78300b2f8d9c0": {
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext.txt",
+      "locator": "section: AND GUIDELINES",
+      "firstSix": "MRI enables application of the updated",
+      "sha256": "12d3e7afdd11b4a02d7aebf7d8624635a338c9c5c2af3a69d241e315d2082ee0"
+    },
+    "study/106s/row/c6837c33005603cf01f2@c2255f69b08206b7f21033f4431a2ae6175fd29f9bf515f7a60239a638524aa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling catheter",
+      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling catheter",
+          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
+        }
+      ]
+    },
+    "study/90s/sentence/bd9280d3317831447818@bd9280d3317831447818600f4ef834abd81539b105d19219ffbd3fe579d1c251": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "Patients rarely have urinary symptoms as",
+      "sha256": "3631578cf70a86738663325f626e3ce93d22384a9ae6a78760551eb09b40c54e"
+    },
+    "study/9s/sentence/5e437499ccceae90b351@5e437499ccceae90b351969421d02f50cbecd21bf961ac701ff46dc97658a55e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Vibration Vibration is carried by large",
+      "sha256": "94c7fa8f0b2e0f035cdb0aebaeda8ff6e4168b87d9396ba818b79cdace48f1c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Pain and temperature Pain and temperature",
+          "sha256": "763a46bc4af92ccbf6585fbf97f1ba77fc13e65aecc11f5f819da4d265f2abf7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The Romberg sign is performed to",
+          "sha256": "7464f47736648068b6f976924d117756c1b8edd576a5a7757611d9224a753f1b"
+        }
+      ]
+    },
+    "study/106s/sentence/be71dcbb0406e7e492a4@be71dcbb0406e7e492a4a1a6ee2597867650f751a811a55428b72994ca877336": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "The odds of developing upper UTI",
+      "sha256": "5f8c6a7bd30289ecf94e472c2cf4acb7dd881864c620018c17b764dbd3b5a99b"
+    },
+    "study/95s/sentence/abd58040acc4647ad800@abd58040acc4647ad800efdb3cb9145d0cf572ad4f7265be1e8a95f9c2bfdb17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Cardiac involvement portends a particularly poor",
+      "sha256": "617b00590a94d0d229c624c752a26ae1ba64074dc17067d9722263611c58037e"
+    },
+    "study/106s/sentence/2d09c744daf1c9214fc8@2d09c744daf1c9214fc8c2f5ed1456ebc0241aa932398e81c4ca74eec645b8ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Acute dysuria or acute pain swelling",
+      "sha256": "9fa4fce76dc850082036f64cd05e3a149239e199f1d0cdcf550b74bf0ef08b91"
+    },
+    "study/79s/sentence/e1ffc2b7f27954bcaed8@e1ffc2b7f27954bcaed88cf9817de5d2ed27b1c403cce5e37618f656b8d20520": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Endothelial dysfunction demonstrated by a decrease",
+      "sha256": "6fada15669192abd45c367d740362428233d3298a7a99c2d71a70bbb1115a1da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Impaired nitric oxide mediated vasodilation is",
+          "sha256": "30efcd0d4c644b1681904b87bcdc6a586225e14e0b125ad2baa756b37e5b6980"
+        }
+      ]
+    },
+    "study/106s/sentence/e201d95305ada4543219@e201d95305ada4543219b834dc8558a85d876b8d17762ccf44c058b648ce79d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Fevera or leukocytosisb and 1 of",
+      "sha256": "caa04bc03e5de6090837d57aa1cabfec141e9ce32e714e683ae9200f9820a335"
+    },
+    "study/79s/sentence/a3b35cee95ab333a9c0b@a3b35cee95ab333a9c0b016bf6593c4899dce033232b773eb0db1a75045845bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Resistance to insulin's effect on carbohydrate",
+      "sha256": "ee4d8ceaf39b1b39c8afdee49bcbb108be2d2806a3afe6f07bb0c17cd2893130",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Central adiposity experience little difficulty maintaining",
+          "sha256": "2701645035122e9833efcccc5aa33c5d9ccd79c82628339dca55cd34d569dc78"
+        }
+      ]
+    },
+    "study/52s/sentence/714e4abf09454826e746@714e4abf09454826e7460221b37f831161b6cd90a7ebebe6bda535c3c4ac8096": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria are based on a",
+      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
+    },
+    "study/51s/sentence/651f49b7781321661aad@651f49b7781321661aadeee5855d5507b1b3c0decae86089a5422a993aef81c4": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
+    },
+    "study/79s/sentence/6a1a793e7333dfb0f13e@6a1a793e7333dfb0f13edf11f54ee094807ac5bdc4eecf6dff1fed03bca2ba9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Decreased ability to excrete sodium load",
+      "sha256": "e38b4a6fd0dd56e63c76be155466821e92f40a8cfd8074e49a96467f3aa31ee7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Low plasma renin activity",
+          "sha256": "9cb159bf80a7db5e6c06ea952bc5c6b7dfe382583b715d60f00b2586209f3530"
+        }
+      ]
+    },
+    "study/106s/row/c6837c33005603cf01f2@e0ec69c1e4a448f925c9327e7e50a9cc7c72f8243145cdaa878d200bbab352a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling catheter",
+      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling catheter",
+          "sha256": "8c42590a8beba04874dbb81e4207e31c6e6cc315623703e5ecd041705ac785b9"
+        }
+      ]
+    },
+    "study/90s/row/eee2cb3753f9ecf7101e@33387ddbf3978d8c6bbbfa3cf4d353c0d5024009acc4f993f60f7aa6063d6c4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/106s/row/c8ed9c09acd0a4e1710c@180606766158e070867747e0dc7bfaad10057689b10e7682eddd57f117ef0b58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "Uncomplicated cystitis diagnosis is considered to",
+      "sha256": "734c75ec60912cf24db16de0c2e3cbf34aa71aa995bcc073abd526a0b486e14e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "Also described warning signs and symptoms",
+          "sha256": "172babdbb23ddfbc7dd94c639ac14a97973fb32c6cb55845e4a7bc6101051f62"
+        }
+      ]
     }
   },
   "corrections": {
@@ -670475,8 +670475,8 @@
       "change": "e74584b9dc4c2f61a35d09d159795ad9c0bb7f54491ad6288ae8411f600cc2d7"
     },
     "study/30s": {
-      "issue": "back1-2712/b1e/30s",
-      "change": "c7d30e68bea3acbe1434bb9aaf145c0466d1d35697c8aca1ae099f2ca3e7b346"
+      "issue": "back1-2712/b1h/30s",
+      "change": "722309943fa82f0bc5d7cbecbccf5eb2dacad00e204a52aba8cfdf9bbb8b5662"
     },
     "study/31s": {
       "issue": "revision-2612/r10/31s",
@@ -670739,8 +670739,8 @@
       "change": "b45e6eed68f56d6c78265e95910077176871db86aa1f9c0ece22b763b9b21b05"
     },
     "study/90s": {
-      "issue": "back1-2712/b1f/90s",
-      "change": "4f456b75e61420400dbbdad3c9edc3cc1d0386fb195589a63643ab4bff829eb8"
+      "issue": "back1-2712/b1h/90s",
+      "change": "dfe0fe86ea4bd39781e305a90741ae6cd84abaac18ced2a9252ea4335c2273c4"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",

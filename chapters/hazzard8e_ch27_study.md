@@ -215,11 +215,11 @@ The antipsychotics in the book are risperidone, haloperidol, olanzapine and quet
 - **Exam:** without known coronary disease look for it only when there are signs. It is mostly a clot in a coronary artery, so consider opening it.
 - **Now:** after a big operation measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, low pressure and a fast heart. Angiography is for ST elevation, or when a plaque has probably torn.
 
-Such damage to the heart is found after about 20% of operations. About 10% of these patients die within 30 days.
+Such myocardial injury is found after about 20% of noncardiac operations. About 10% of these patients die within 30 days.
 
 **Atrial fibrillation** comes in about 25%. First look for infection, low pressure, low oxygen, low potassium and low magnesium. No drug to prevent it as a routine, except the beta-blocker he already takes. For a sustained ventricular tachycardia call the cardiologist.
 
-Many ventricular extra beats or short runs are common: more than one-third of high-risk patients have them.
+Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are common: more than one-third of high-risk patients have them.
 
 **Blood, exam:** transfuse for symptoms, and possibly below 7 g/dL.
 
@@ -268,7 +268,7 @@ Old patients die most often after an **emergency** operation, because the diseas
 
 Ask the surgeon what the result will be, and speak openly about a possible stoma. After orthopedic surgery patients with good support at home do better at 6 months.
 
-Against fear and pain the book advises exercise as far as he can, deep breathing, music, massage and cognitive behavioral techniques.
+For anxiety and pain the book advises exercise as far as he can, deep breathing, music, massage and cognitive behavioral techniques.
 
 **Anesthesia itself is safe.** His own risk factors predict death within 7 days better than the length of the anesthesia.
 

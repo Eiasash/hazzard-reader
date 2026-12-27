@@ -92,7 +92,7 @@ The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute e
 
 **When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral ring (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
 
-The report compares two waves: **E** is the early filling, **A** the push of the atrium. From mild to severe the patterns are:
+The report compares two waves: **E** is the early filling, **A** the atrial contraction. From mild to severe the patterns are:
 
 - **Delayed relaxation** (mild): E is lower than A.
 - **Pseudonormal** (moderate): E is higher than A again.

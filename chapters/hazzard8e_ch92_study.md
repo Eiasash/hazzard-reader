@@ -358,7 +358,7 @@ In advanced disease, age did not predict survival. A pooled analysis found more 
 
 Resection is the only potentially curative treatment; adjuvant options include 6 months of capecitabine. ERCP is well tolerated even at **90 or older**.
 
-In advanced bile duct cancer that was already treated, test the tumor: pemigatinib is for an FGFR2 fusion and ivosidenib for an IDH1 mutation.
+In advanced cholangiocarcinoma that was already treated, test the tumor: pemigatinib is for an FGFR2 fusion and ivosidenib for an IDH1 mutation.
 
 > Current practice (not the book): Exam: in advanced biliary tract cancer, a single drug such as gemcitabine appears better for older adults than a combination. Now: gemcitabine–cisplatin plus durvalumab or pembrolizumab for fit patients. <span class="study-source-link">— Harrison 22e, pp. 668–669, 2025</span>
 

@@ -33,7 +33,7 @@ Broken fingers, toes, face and skull do not count as fragility fractures.
 
 **Look for silent vertebral fractures:** height loss, a round back, and the distance from the back of the head to the wall. From 4 cm of height loss take a picture of the spine<span class="study-source-link"> (UK guideline, 2024)</span>.
 
-These fractures bring pain, a round back and lost height. In time they limit washing, dressing and walking, and also the lungs and the bowel.
+These fractures bring pain, kyphosis and loss of height. In time they limit washing, dressing and walking, and also the lungs and the bowel.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–760</a>, <a href="?chapter=51#p768">768</a>, <a href="?chapter=51#p771">771–772</a>; <a href="?chapter=51#book-table-51-1">Table 51-1</a>; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024; Harrison 22e, p. 3298.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3bde7ff46a9992e97fc59c24,mcq-d445375f0e6d51ddd11cf38f">Asked 2x · 2023, 2020</a></p>
@@ -60,7 +60,7 @@ After a fracture 20% break a bone again within the first year. Half do so within
 - age, sex, weight and height
 - an earlier fracture, and a hip fracture in a parent
 - smoking, and 3 or more drinks a day
-- prednisone, rheumatoid arthritis, and other diseases that take bone
+- prednisone, rheumatoid arthritis, and secondary osteoporosis
 - the density of the femoral neck, if it was measured
 
 **FRAX leaves out falls**, so a patient who falls often is in more danger than it says. **Garvan** counts them, and gives the risk for 5 and for 10 years. The newer FRAXplus counts them too<span class="study-source-link"> (UK guideline, 2024)</span>.
@@ -156,10 +156,10 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 **Abaloparatide** builds bone too: 80 mcg under the skin every day, at most 2 years. Vertebral fractures fall by 86%, others by 43%.
 
-What she may feel from each drug:
+Other adverse effects of each drug:
 
-- **Bisphosphonate:** uncommonly an inflamed eye
-- **Denosumab:** uncommonly a low calcium, cellulitis or a rash
+- **Bisphosphonate:** uncommonly ocular inflammation
+- **Denosumab:** uncommonly hypocalcemia, cellulitis or a rash
 - **Teriparatide:** leg cramps, nausea and dizziness are common
 - **Raloxifene:** uncommonly leg cramps
 
@@ -258,7 +258,7 @@ First ask what she can still do and how long she may live. But a hip fracture ta
 | **Osteoblast** | It builds bone. | **Teriparatide** in daily pulses makes it build. PTH that is high all day takes bone away. |
 | **Osteocyte** | It feels the load. Its **sclerostin** is the brake on building, and exercise releases the brake. | **Romosozumab** blocks sclerostin. |
 
-One round of taking bone away and building it again lasts 6 to 9 months. The taking away alone lasts about 30 days in cortical bone. In trabecular bone it lasts about 43 days.
+One cycle of bone remodeling, resorption and then formation, lasts 6 to 9 months. Resorption alone lasts about 30 days in cortical bone. In trabecular bone it lasts about 43 days.
 
 **After menopause** (age 51 to 75) estrogen is missing and bone is taken away fast, 3% to 5% a year. **In old age** (over 60, women and men) too few osteoblasts are left, turnover is slow, and fat fills the marrow.
 

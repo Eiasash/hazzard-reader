@@ -44,7 +44,7 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 
 - age above 50, pain, and less than 30 minutes of stiffness in the morning
 - crepitus, and bony enlargement or tenderness
-- normal inflammation tests, a negative rheumatoid factor and joint fluid that fits
+- normal inflammatory markers, a negative rheumatoid factor and synovial fluid that fits osteoarthritis
 - osteophytes on the X-ray
 
 They serve studies: they classify, they do not make the diagnosis.

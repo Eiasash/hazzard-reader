@@ -165,7 +165,7 @@ The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairm
 | Taste or smell | A seizure, a tumor of the inner temporal lobe, or a psychiatric disease |
 | Something touches or crawls on the skin. | A drug, withdrawal, or a psychiatric disease |
 
-Epilepsy, narcolepsy and migraine can bring visions too.
+Epilepsy, narcolepsy and migraine can cause visual hallucinations too.
 
 Before reassuring a patient with suspected Charles Bonnet syndrome, consider delirium, neurodegenerative disease, drug effects and focal brain lesions<span class="study-source-link"> (Dinarvand et al., 2026)</span>. Then explain the condition, treat reversible visual impairment and offer vision rehabilitation; drugs are only for exceptional, severe distress after specialist assessment<span class="study-source-link"> (Dinarvand et al., 2026)</span>.
 
@@ -255,7 +255,7 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 - the fourth (trochlear) moves the superior oblique
 - the third (oculomotor) moves all the others
 
-**A hanging lid** can also come from a muscle: myasthenia gravis, oculopharyngeal or myotonic dystrophy, polymyositis, a slow thyroid. Diabetes and vasculitis can cause it too.
+**Ptosis** can also come from a muscle disease: myasthenia gravis, oculopharyngeal or myotonic dystrophy, polymyositis, hypothyroidism. Diabetes and vasculitis can cause it too.
 
 **Nystagmus types and their typical localization or causes**
 
@@ -397,7 +397,7 @@ About half of the patients have relatives with it.
 
 **The Romberg test asks the same:** he stands with open eyes and falls when he closes them. The feeling of position is lost, from the nerves or from the back of the spinal cord. If he falls with open eyes too, think of the cerebellum.
 
-Test vibration with the 128 Hz fork. Vibration and position run in thick fibers and the back of the spinal cord, pain and temperature in thin fibers.
+Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
 
 **What you see, and what it is**
 

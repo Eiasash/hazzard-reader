@@ -247,12 +247,12 @@ The classification criteria need an ANA of at least 1:80 and **10 points** (only
 | Where | What counts |
 |---|---|
 | **Fever** | Above 38.3 °C |
-| **Blood** | Hemolytic anemia, low white cells or low platelets |
+| **Blood** | Hemolytic anemia, leukopenia or thrombocytopenia |
 | **Brain** | Seizures or psychosis |
 | **Skin, mouth** | Acute, subacute or discoid lupus. Ulcers in the mouth or nose, often painless. |
 | **Pleura, pericardium** | Effusion, or acute pericarditis |
 | **Joints** | Arthritis of small joints without erosions |
-| **Kidney** | Protein above 0.5 g/day, or lupus nephritis on biopsy |
+| **Kidney** | Proteinuria above 0.5 g/day, or lupus nephritis on biopsy |
 | **Antibodies** | Anti-double-stranded DNA, anti-Smith or antiphospholipid. Low C3 or C4 counts too. |
 
 An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the most: with a positive ANA it is enough alone.
@@ -310,7 +310,7 @@ About 60% are affected, most often in the joints, **without erosions**. Lungs, n
 |---|---|
 | **Skin** | Dry skin, nose and vagina. Raynaud phenomenon, vasculitis. |
 | **Lungs** | Dry airways, interstitial pneumonitis, pleuritis, pulmonary hypertension |
-| **Gut, liver** | Trouble swallowing, atrophic gastritis, malabsorption, pancreatitis, hepatitis, primary biliary cholangitis |
+| **Gut, liver** | Dysphagia, atrophic gastritis, malabsorption, pancreatitis, hepatitis, primary biliary cholangitis |
 | **Kidneys** | Interstitial nephritis, glomerulonephritis, distal renal tubular acidosis, stones |
 | **Blood** | Anemia, cryoglobulinemia |
 | **Nerves, muscle** | Sensory and trigeminal neuralgia, mononeuritis multiplex, seizures, myelitis, aseptic meningitis, dementia, myositis |
@@ -357,7 +357,7 @@ It may be mistaken for rheumatoid arthritis for months or years. Search only whe
 | **Weak thighs and reflexes, dry mouth** | <a href="?chapter=H459s&amp;focus=full">Lambert-Eaton syndrome</a>: small-cell **lung**. |
 | **One or a few large joints** | Metastasis of **lung** or **breast**. |
 
-**POEMS syndrome** points to myeloma or another plasma cell disease. It is polyneuropathy, large organs, endocrine disease, a monoclonal protein and skin changes.
+**POEMS syndrome** points to myeloma or another plasma cell disease. It is polyneuropathy, organomegaly, endocrinopathy, a monoclonal protein and skin changes.
 
 ### Myositis
 

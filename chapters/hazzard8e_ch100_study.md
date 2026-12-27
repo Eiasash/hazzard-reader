@@ -53,7 +53,7 @@ Giant cell arteritis inflames the whole wall of medium and large arteries, with 
 - **Visual disturbance:** 30%, with loss of sight in 10% to 15%
 - **Fatigue:** 40%
 - **Arthritis without erosions:** about 25%, in the knuckles, wrists and knees
-- **Rare:** trouble swallowing (8%), claudication of the tongue (6%) or of an arm (4%), a stubborn cough or sore throat (4%)
+- **Rare:** dysphagia (8%), claudication of the tongue (6%) or of an arm (4%), a stubborn cough or sore throat (4%)
 
 **At the bedside:** up to two-thirds have a sign at the arteries. In one study the temporal pulse was weak in 46% and the scalp artery tender in 27%. A swollen or nodular artery and a bruit over a large artery were found in 20% each.
 
@@ -326,7 +326,7 @@ Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that 
 
 Steroid myopathy is more likely with larger doses, longer use, more frequent dosing and fluorinated steroids: dexamethasone, triamcinolone and betamethasone<span class="study-source-link"> (Harrison 22e, p. 3648)</span>.
 
-Two tests speak for steroid myopathy. Creatinuria in a 24-hour urine is 6% or more. The biopsy shows wasted type II fibers.
+Two tests speak for steroid myopathy. Creatinuria in a 24-hour urine is 6% or more. The biopsy shows atrophy of type II fibers.
 
 **Colchicine can kill:** with weak kidneys or a weak liver never give it together with clarithromycin or cyclosporine. With a statin, ask about muscle pain and weakness<span class="study-source-link"> (label)</span>.
 
@@ -417,7 +417,7 @@ Supervised physical therapy is safe and recommended in all inflammatory myopathi
 
 Older patients with DM or polymyositis do worse. In one series of 79 patients, 48% of those aged 65 and older died, against 7% of the younger. Cancer and bacterial pneumonia caused most of the deaths in the older patients, so examine swallowing and the lungs early.
 
-The older ones also had trouble swallowing more often (35% against 16%) and more bacterial pneumonia (21% against 5%). Only 13.6% reached complete remission, against 41% of the younger.
+The older ones also had dysphagia more often (35% against 16%) and more bacterial pneumonia (21% against 5%). Only 13.6% reached complete remission, against 41% of the younger.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274–2275, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis); Harrison 22e, p. 2911</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b278a02fd7eb7f2e75f74912">Asked 1x · 2023</a></p>

@@ -37,7 +37,7 @@ It is the most common cancer in men apart from skin cancer. Half of the men are 
 
 **He has a complaint? Then age does not count.** Bone pain, high calcium, swollen nodes in the pelvis or a hard prostate: take a PSA, because hormones help him much.
 
-Most men have no complaint when it is found. Trouble with urine is rare, because most tumors grow at the back of the prostate.
+Most men have no complaint when it is found. Urinary symptoms are rare, because most tumors arise in the posterior part of the prostate.
 
 **What the tests promise:** in Europe 742 men had to be invited to save one from dying of this cancer in 13 years **(exam),** and 456 in 23 years. The US trial found no clear reduction in prostate cancer deaths after 16.9 years. The men do not live longer altogether.
 
@@ -143,7 +143,7 @@ In the book: 70 to 75 Gy in low risk, and 75 to 80 Gy in intermediate and high r
 
 ## After the treatment the PSA rises
 
-**After an operation the PSA must fall until it cannot be measured.** If it does not, cancer is left: think of radiation, with or without hormones, or of hormones alone. Hormones after an operation are only for cancer in the lymph nodes.
+**After an operation the PSA must fall until it cannot be measured.** If it does not, there is residual cancer: think of radiation, with or without hormones, or of hormones alone. Hormones after an operation are only for cancer in the lymph nodes.
 
 **How often to look:**
 
@@ -161,7 +161,7 @@ Most of the recurrences after an operation come within 5 years, and 96% within 9
 
 **Now look how fast it doubles.** In 3 months or less, the cancer may kill him: talk about hormones now. When it rises slowly, 1 to 3 years after an operation, radiation can still cure 20% to 25%. Back within 6 months means that it had probably spread before.
 
-**Radiation helps longest** when the Gleason score was 7 or less, the cut edge showed cancer, the nodes and the seminal vesicles were free, and the PSA rises slowly.
+**Radiation helps longest** when the Gleason score was 7 or less, the surgical margins were positive, the nodes and the seminal vesicles were free, and the PSA rises slowly.
 
 **The cancer is back after radiation:** hormones or watching, and for a few selected men an operation. Today seeds can also be an option for a few, when a biopsy proves that it came back in the prostate<span class="study-source-link"> (EAU, 2026)</span>. **Which scan:** PSMA PET/CT, when the result will change what you do.
 
@@ -191,7 +191,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 | **LHRH antagonist** | Degarelix (injection), relugolix (tablet).<br>No rise of testosterone at the start. |
 | **First antiandrogens** | Bicalutamide, nilutamide, flutamide: a tablet every day |
 | **Newer antiandrogens** | Enzalutamide, apalutamide, darolutamide |
-| **CYP17 inhibitor** | Abiraterone: it stops the making of androgens. |
+| **CYP17 inhibitor** | Abiraterone: it blocks androgen synthesis. |
 
 **Before the first injection:** the agonist first raises testosterone, and the pain can get worse. Start an antiandrogen tablet 7 to 10 days before it, for at least 30 days.
 
@@ -262,7 +262,7 @@ Stopping the antiandrogen helps for 5 months at most.
 
 | The drug, and for whom | Look out for |
 | --- | --- |
-| **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Swollen legs, high pressure, low potassium.** Liver, heart rhythm.<br>Edema in 31%, low potassium in 17%, hypertension in 10%. |
+| **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Swollen legs, high pressure, low potassium.** Liver, heart rhythm.<br>Edema in 31%, hypokalemia in 17%, hypertension in 10%. |
 | **Enzalutamide,** without prednisone | Tired. **Falls in 12% against 6%, fractures in 13% against 6% with placebo.** Seizures in 1%: with epilepsy rather abiraterone. After a seizure stop it for good. |
 | **Docetaxel** for a fit man, then **cabazitaxel** | Too heavy for a man who needs help with washing and dressing |
 | **Olaparib,** when a gene for DNA repair is damaged and abiraterone or enzalutamide has failed | Anemia, nausea |
@@ -272,7 +272,7 @@ Stopping the antiandrogen helps for 5 months at most.
 
 **When a BRCA gene is damaged** and the hormones have failed, olaparib can also be given together with abiraterone.
 
-Rucaparib is another such drug, for a damaged BRCA gene after a newer hormone drug and chemotherapy with a taxane.
+Rucaparib is another such drug, for a BRCA mutation after a newer hormone drug and chemotherapy with a taxane.
 
 **Beside the first hormones** in new metastases docetaxel is given only together with abiraterone or darolutamide.
 
