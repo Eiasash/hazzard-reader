@@ -767360,7 +767360,7 @@
     "id": "mcq-d3211b6d766fd7cff9ab9ddd",
     "sourceIndex": 45075,
     "kind": "practice",
-    "q": "A 72-year-old man has had painful, profound weakness of his thighs and shoulders for four days, beginning during a drinking binge. Creatine kinase is 18,000 U/L. Electromyography shows an inflammatory myopathy, and muscle biopsy shows necrosis with inflammation. What is the most appropriate management now?",
+    "q": "A 72-year-old man has had painful, profound weakness of his thighs and shoulders for four days, beginning during a drinking binge. Creatine kinase is 18,000 U/L. Electromyography shows an inflammatory myopathy, and muscle biopsy shows necrosis with inflammation. Intravenous fluids are running. What is the most appropriate management now?",
     "o": [
       "Start oral prednisone today",
       "Defer corticosteroids and follow creatine kinase over one week",
@@ -767384,7 +767384,8 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 100, pp. 1594–1598",
       "outcome": "VERIFIED",
-      "release": "v934"
+      "release": "v1087",
+      "changedAt": "2026-12-27T06:02:25+02:00"
     },
     "optionRationales": [
       [
@@ -767443,7 +767444,8 @@
       {
         "text": "\nTrap: Before starting prednisone for an inflammatory biopsy, check when the weakness began. Alcohol intoxication can produce both muscle necrosis and inflammation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-3f0a1a2f8beaefaa2993056d",
