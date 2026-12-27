@@ -2,335 +2,180 @@
 
 # The Aging Cardiovascular System
 
-Normal cardiovascular aging reshapes heart cells, chamber geometry, diastolic filling, autonomic rate control, and arterial stiffness. These changes erode **physiologic reserve** even without disease. Separating aging from pathology prevents misdiagnosis and prioritizes aerobic conditioning, which partially reverses cardiovascular decline.
+**The exam asks one thing here: is the finding age or disease?** Mild valve leaks, a stiffer left ventricle, a larger left atrium and a wider pulse pressure come with age. Atheroma in a coronary artery and a wall segment that does not move are disease at any age.
 
-## Principles of aging biology in the cardiovascular system
+**Age itself does not cause disease.** It uses up the reserve, so the old heart fails sooner under stress, and a disease that has begun gets worse faster.
 
-### Reserve loss versus disease
+## Is it age or disease
 
-After maturation, competing degenerative and compensatory processes erode cardiovascular **reserve capacity**. Resilience is the ability to recover from physiologic stress. Aging itself does not cause cardiovascular disease. Instead, it lowers the threshold for clinical disorders and worsens severity once present.
+**Exam:** of the changes in an old heart, **atheroma in the coronary arteries** is disease. Calcium and fat in the valves and fibrosis of the conduction system come with age. The walls may thicken a little, but the mass does not rise.
 
-A proposed definition holds that a true age-related change meets four criteria. Many clinical findings once blamed on age actually reflect **subclinical pathology** or lifestyle confounders.
+**Exam:** a **mild mitral leak** is normal in old age. A right axis, a narrower pulse pressure, a lower aortic impedance and a lighter heart are not.
 
-- Absent in young adults
-- Increase progressively with age
-- Appear universally in very old adults
-- Remain unrelated to any definable disease
+**Exam:** the **left atrium gets larger** and the **axis turns to the left**. The mass of the left ventricle does not rise, and the septum between the atria gets thicker, not thinner.
 
-### Separating intrinsic aging from environment
+**The echo report**
 
-Isolating pure aging requires screening out occult coronary atherosclerosis and systemic arterial hypertension. These are the two most common subclinical cardiovascular disorders. Investigators must also control for cohort and lifestyle confounders.
+| What you look at | Age alone | Look for disease |
+| --- | --- | --- |
+| **Valve leaks** | Mild and central, with leaflets normal for age | Moderate or severe, or off center |
+| **Left ventricle** | Same or slightly less mass, smaller and shorter cavity | More mass, for example from aortic stenosis |
+| **Wall movement** | Every segment moves, same ejection fraction at rest | **A segment that moves poorly**, even in the very old |
+| **Filling of the left ventricle** | Delayed relaxation, and a fourth heart sound after age 75 | Pseudonormal or restrictive filling |
+| **Left atrium** | Larger; after age 70 even clearly large | Clearly large before age 70 |
+| **Base of the ventricular septum** | Mildly thick (sigmoid septum) | Hypertension may be the cause |
+| **Septum between the atria** | Thicker, stiffer and less mobile | **Thin and very mobile** |
+| **Right ventricle** | Less mass, lower TAPSE, same size and ejection fraction | A large chamber |
 
-**Confounders affecting cardiovascular aging research and interpretation**
+**A segment that moves poorly** makes you think of coronary disease. Without known coronary disease it is rare: 0.4% of women and 0.5% of men in one large study.
 
-| Confounder | Effect or research requirement |
-| :--- | :--- |
-| Subclinical disorders | Screen out occult coronary atherosclerosis and hypertension |
-| Lifestyle and cohort factors | Adjust for cohort effects, diet, obesity, and sedentary behavior |
-| Westernization and diet | Blood pressure (BP) rises in westernized Yekwana Amerindians; stays flat in isolated hunter-gatherer Yanomami |
-| Physical inactivity | Humans and many animals grow increasingly sedentary with age |
+**A large left atrium** is not harmless, even when it comes with age alone: it goes with atrial fibrillation and with a higher risk of stroke and death.
 
-Physical inactivity adds its own effects to vascular and cardiac decline. Humans grow increasingly sedentary with age, mirroring declining spontaneous movement across aging mammals. Fortunately, **regular aerobic exercise** partially prevents and reverses age-related cardiovascular and functional decline.
+**A sigmoid septum** can be mistaken for hypertrophic cardiomyopathy. **A lower TAPSE** means that the right ventricle shortens less along its length.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1116</a>, <a href="?chapter=73#p1132">1132</a>.</p>
-
-## Cellular changes of the aging heart
-
-### Cardiomyocytes and pigment accumulation
-
-Reactive oxygen species (ROS) and mitochondrial injury drive cardiomyocyte dropout faster than stem cells replace lost cells. Total cardiomyocyte count may fall by **50%** across the lifespan. Surviving myocytes hypertrophy to compensate for higher afterload and vary widely in size. The largest cells are most vulnerable to stress.
-
-Aging myocardium nearly universally develops focal basophilic degeneration and lipofuscin. Lipofuscin is a pigment occupying up to 10% of myocyte volume. Mitochondrial DNA deletions may accumulate as well, though their clinical impact remains uncertain.
-
-### Pacemaker and conduction-system dropout
-
-Conduction loss hits the **sinoatrial (SA) node** hardest. Pacemaker cells fall by 75% to 90% by age 70, with most nodal volume replaced by fat. Although L-type calcium-channel density stays stable, channel function declines. Sensitivity of the old SA node to calcium-channel blockers appears to increase (shown in the older guinea pig pacemaker).
-
-The **atrioventricular (AV) node** shows far less dropout. Instead, it develops fibrosis alongside the His bundle and left anterior fascicle. This distinction is clinically critical. Fatty pacemaker loss belongs to the SA node, whereas distal conduction changes remain minimal.
-
-### Calcium cycling and active relaxation
-
-Aged cardiomyocytes stiffen intrinsically; old rat papillary muscle shows slower contraction and relaxation without losing peak force. Normally, L-type calcium entry triggers sarcoplasmic reticulum (SR) release. Relaxation relies on adenosine triphosphate (ATP)-driven reuptake via **SR Ca²⁺-ATPase (SERCA)**.
-
-With aging, human SERCA content declines and SR calcium reuptake slows. Spontaneous calcium sparks also leak from SR stores. Blunted reuptake impairs active relaxation. Calcium also leaves the cell through the sodium-calcium exchanger (NCX).
-
-### Fibrosis and cardiac amyloid
-
-Healthy aging causes **diffuse delicate interstitial fibrosis**, distinct from focal post-myocardial infarction (MI) scars. Interstitial collagen roughly doubles on magnetic resonance imaging (MRI).
-
-A shifted matrix metalloproteinase (MMP) balance may favor matrix accumulation; thicker, cross-linked collagen stiffens the myocardium and may partly underlie the diastolic changes, while atrial fibrosis might lower the threshold for atrial arrhythmias.
-
-Fibrosis does not appear to require ischemia or hypertension (both accelerate it), though cardiac MRI extracellular volume (ECV) studies remain mixed.
-
-Amyloid deposits appear in over 90% of hearts past age 90. They are rare before age 60 and favor the left atrial (LA) endocardium. Heavy infiltration causes progressive heart failure (HF), termed systemic senile amyloidosis (SSA), today wild-type transthyretin amyloid cardiomyopathy. This infiltration represents pathology rather than normal aging.
-
-When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a positive bone scan make the diagnosis<span class="study-source-link"> (Harrison 22e, p. 2023, 2025)</span>. Tafamidis or acoramidis slows the disease, and vutrisiran is another option<span class="study-source-link"> (Harrison 22e, p. 2027, 2025; ESC, 2026)</span>.
-
-### Epicardial fat and neurohormones
-
-Total body fat peaks between ages 60 and 75. Epicardial fat deposits along the right ventricular (RV) surface and AV groove. These echocardiographic fat stripes mimic **pericardial effusion**. Metabolically active fat links to atrial fibrillation (AF) and heart failure with preserved ejection fraction (HFpEF).
-
-Diabetes and obesity worsen myocardial triglyceride accumulation. This accumulation promotes lipotoxicity, impaired relaxation, and lower exercise reserve. Rising catecholamines simultaneously uncouple β-adrenergic receptors from adenylyl cyclase. Meanwhile, renin-angiotensin-aldosterone system (RAAS) signaling through angiotensin II may promote hypertrophy, fibrosis, and diastolic dysfunction.
-
-**Cellular cardiac aging changes and their clinical consequences**
-
-| Tissue or pathway | Key aging change | Clinical consequence |
-| :--- | :--- | :--- |
-| Sinoatrial node | 75%–90% pacemaker loss, fat replacement | Lower threshold for conduction disease; calcium-channel blocker sensitivity |
-| Conduction system | Modest cell loss at the atrioventricular (AV) node.<br>Fibrosis affects the AV node, His bundle and left bundle branch.<br>The left anterior fascicle is specifically involved. | Greater susceptibility to conduction disturbances |
-| Interstitial matrix | Diffuse collagen roughly doubles | Left ventricular stiffness, arrhythmias |
-| Epicardial fat | RV and AV groove stripes | Mimics effusion, links to AF and HFpEF |
-
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>, <a href="?chapter=73#p1131">1131</a></p>
-
-## Changes in cardiac structure
-
-### Chambers, left atrium, and sigmoid septum
-
-Modern screened echocardiography and MRI show unchanged to slightly lower indexed **left ventricular (LV)** mass. Meanwhile, the base-to-apex long axis shortens. LV end-diastolic volume (LVEDV) falls, and the aortic root dilates and shifts rightward.
-
-Conversely, **left atrial (LA) enlargement** develops steadily across adulthood. Frank dilation before age 70 suggests disease, whereas after age 70 it can reflect aging alone. LA enlargement tracks chronic filling pressure and predicts AF, stroke, and death. However, it cannot diagnose HFpEF alone.
-
-Mild thickening affects both the ventricular septum and LV free wall. Relative wall thickness changes modestly and inconsistently across modern imaging cohorts. Disproportionate basal thickening creates a **sigmoid septum** that may reflect hypertension rather than pure aging. It can confound the diagnosis of hypertrophic cardiomyopathy (HCM) in older patients.
+In the report write "delayed relaxation" or "normal for age", not "impaired relaxation".
 
 ![Figure 73-3: Normal 18-year-old versus 84-year-old heart showing chamber shortening, aortic dilation, sigmoid septum, and left atrial dilation (p. 1121)](hazzard8e_ch73_figure-73-3_p1121.webp)
 
 A is the heart of an 18-year-old. B is the heart of an 84-year-old man.
 
-### Cardiac valves and annular dilation
+### The valves
 
-Valve leaflets thicken along closure margins from collagen degeneration, lipid deposition, and dystrophic calcium. All four valve annuli dilate with age, especially the semilunar valves. By age 80, **90%** of healthy adults show multivalvular regurgitation, earliest and greatest at the aortic valve.
+**The mild leaks** probably come from the valve rings, which get wider with age. By age 80, 90% of healthy people have leaks of several valves, the aortic valve first and most.
 
-Normal aging regurgitation is always trivial or mild, central, and paired with age-normal leaflets. By contrast, isolated severe aortic regurgitation is disease; age is its strongest risk factor, and idiopathic annular dilation is its most common surgical cause.
+**Aortic sclerosis** is a thick valve without significant narrowing. The jet is slower than 2.5 m/s<span class="study-source-link"> (Harrison 22e, p. 2038)</span>. The American guideline draws the line at 2 m/s, where mild stenosis begins<span class="study-source-link"> (ACC/AHA, 2020)</span>. It is common in old age but not harmless: cardiovascular mortality is 1.5 times higher.
 
-Statins fail to slow calcific aortic stenosis, and gross mitral annular calcification (MAC) is likely a disease process. Gross MAC is often associated with AV block, bundle-branch block, and modest mitral regurgitation but rarely with significant stenosis.
+**Calcific aortic stenosis** is disease, and statins do not slow it. **A severe aortic leak** is disease too. Age is its strongest risk factor. In patients who come to aortic valve surgery, the commonest cause of the leak is a wide aortic ring of unknown cause.
 
-**Valvular heart findings distinguishing normal aging from disease**
+**Heavy calcium in the mitral ring** is probably disease. Up to 40% of women over 90 have it, four women for each man. Look for AV block and bundle branch block beside it. The valve often leaks a little and is rarely narrow.
 
-| Valvular finding | Key feature or threshold | Aging versus disease |
-| :--- | :--- | :--- |
-| Physiologic regurgitation | Trivial or mild, central | Normal aging (90% by age 80) |
-| Aortic valve sclerosis | Leaflet thickening without significant obstruction (jet ≤2.5 m/s) | Simulates disease (1.5-fold cardiovascular mortality) |
-| Calcific aortic stenosis | Progressive valve obstruction | Disease (statins ineffective) |
-| Gross MAC | Up to 40% women >90 years (4:1 female) | Likely disease (AV block, mitral regurgitation) |
+### The septum between the atria, and a stroke
 
-**How to read the valvular aging table**
+A thin, very mobile septum is not age. Look with color Doppler and **agitated saline** for an atrial septal aneurysm, a patent foramen ovale (PFO) or an atrial septal defect.
 
-- **Normal aging:** only trivial or mild, central regurgitation with age-normal leaflets.
-- **Simulates disease:** aortic sclerosis has no significant obstruction (jet &lt;2.5 m/s, peak gradient &lt;25 mm Hg; Harrison [p. 2038]), yet its excess cardiovascular mortality questions calling it normal.
-- **Disease:** calcific aortic stenosis, isolated severe aortic regurgitation and gross MAC are not explained by aging.
+About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old age the opening is larger. A clot from a vein can pass through it and cause a stroke **in old age too**. So agitated saline is often used after an atypical stroke, also in older patients.
 
-![Figure 73-2: Normal indexed valve circumferences widen across adulthood, steepest in the aortic and pulmonary valves (p. 1120)](hazzard8e_ch73_figure-73-2_p1120.webp)
+### Fat and calcium that mislead
 
-### Atrial septum, pericardium, and coronaries
+**Fat around the heart** lies on the right ventricle and in the groove between atria and ventricles, above all in women and in obesity. On the echo its stripes look like a **pericardial effusion**. People with more of this fat more often have atrial fibrillation and heart failure with preserved ejection fraction (HFpEF).
 
-Aging straightens pericardial collagen and thickens the atrial septum with fat and fibrosis, reducing respiratory mobility. Therefore, a **thin, hypermobile atrial septum** is abnormal. It warrants color Doppler plus agitated saline contrast. Rule out atrial septal aneurysm, patent foramen ovale (PFO), or atrial septal defect (ASD).
+**Fat in the atrial septum** (lipomatous hypertrophy) can look like a tumor. The dumbbell shape gives it away.
 
-Lipomatous hypertrophy of the atrial septum creates a benign, dumbbell-shaped pseudo-tumor almost exclusively in older adults. Meanwhile, PFO prevalence drops from ~35% under age 30 to 20% at age 80. However, larger defect size preserves paradoxical stroke risk.
+**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific.
 
-Epicardial coronary arteries grow dilated and tortuous with aging. **Coronary atherosclerosis** (atheroma formation) is always pathology, whereas Mönckeberg medial calcification likely reflects aging. Meanwhile, the senile calcification triad affects the aortic cusps, mitral annulus, and coronary arteries. This triad may lower coronary calcium-score specificity after age 75.
+<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, p. 2038; ACC/AHA valvular heart disease guideline, 2020.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
 
-Table 73-1 (p. 1116): every structural change of the aging heart on one list, from unchanged left ventricular mass to fibrosis of the conduction system.
+## The ECG, the pulse and extra beats
 
-![Table 73-1: Age-related changes in the anatomy of the heart (p. 1116)](hazzard8e_ch73_table-73-1_p1116.webp)
+**On the ECG** PR, QRS and QT get **longer** with age, and the axis turns to the left. A left anterior fascicular block fits the fibrosis of age. A patient who feels well on effort and has never fainted or nearly fainted can start training with it.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a>; Harrison 22e, p. 2038; <a href="https://doi.org/10.1093/ehjci/jew335">European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.)</a></p>
+**At rest the pulse stays the same.** What falls is the highest pulse on effort: **208 − (0.7 × age)**. Training does not stop this fall.
 
-## Resting cardiac function and clinical implications
+**The heart answers its nerves less.** Norepinephrine in the blood is higher, not lower. Yet adrenergic drugs, at doses that raised the pulse by 25 beats a minute in young men, raised it by 10 or less in older adults. Atropine speeds the old heart less too.
 
-### Resting cardiac profile and electrocardiogram
+The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute each decade, and the pulse varies less from beat to beat.
 
-Healthy aging preserves resting heart rate (HR) and global **left ventricular ejection fraction (LVEF)**. However, LV stiffness increases and diastolic relaxation slows. On the electrocardiogram (ECG), PR, QRS, and QT intervals prolong with left axis deviation.
+**What this means for drugs:** atropine, dobutamine and other beta-adrenergic drugs may need a higher dose. But the risk that a drug causes **bradycardia or high-grade AV block** is higher in the old.
 
-Older studies reported stable resting cardiac output (CO) and stroke volume (SV) despite rising blood pressure. By contrast, one rigorously screened invasive cohort (104 volunteers) showed smaller resting LVEDV and higher pulmonary capillary wedge pressure (PCWP). Resting SV and cardiac index decline, while resting arteriovenous oxygen (`A-V O₂`) extraction increases.
+**Extra beats are normal.** In healthy older adults atrial premature beats reach 88% on a 24-hour recording, without more cardiac risk over the next decade. On exertion more than half of healthy people over 80 have single ventricular beats.
 
-![Figure 73-5: Resting oxygen uptake, cardiac index, and stroke volume index decline with age while A-V O2 extraction rises (p. 1124)](hazzard8e_ch73_figure-73-5_p1124.webp)
+<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1122</a>, <a href="?chapter=73#p1125">1125</a>; <a href="?chapter=27#p375">Hazzard ch. 27, p. 375</a>; Harrison 22e, p. 1872; European Society of Cardiology syncope guidelines, 2018.</p>
 
-A is oxygen uptake, B the cardiac index, C the stroke volume index and D the oxygen that the tissues take out.
+## Breathless, with swollen legs
 
-### Autonomic tone and benign ectopy
+**Exam:** a man of 83 gets breathless on effort and his legs swell. Two changes of the old heart can explain it, because both can stiffen the ventricle: **fibrosis of the heart muscle** and **amyloid** in it. Wider coronary arteries and lost conduction fibers do not.
 
-Resting HR stays unchanged despite higher plasma norepinephrine. Maximum exercise HR falls predictably as **`208 − (0.7 × age)`**. Under propranolol and atropine blockade, intrinsic HR declines 5 to 6 beats/min per decade. By age 80, resting vagal tone is minimal and atropine response is blunted.
+**Exam:** with age the left ventricle gets **stiffer and relaxes more slowly**. Narrow valves are disease, and the impedance of the aorta rises.
 
-Sympathomimetic HR surges shrink from 25 beats/min in young men to ≤10 beats/min in older adults. Heart rate variability (HRV) also declines, though exercise partly forestalls this loss. On 24-hour monitoring, benign atrial premature beats (APBs) affect up to 88% without excess 10-year risk. Isolated exercise premature ventricular contractions (PVCs) also occur in >50% of healthy adults past age 80.
+**How the old ventricle fills:** early filling falls, and the atrium has to push in more at the end. Healthy old people without any heart disease have this pattern too.
 
-### Diastolic filling
+**When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral ring (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
 
-Aging lowers early transmitral filling (E) and boosts atrial contraction filling (A), lengthening isovolumic relaxation time (IVRT). Clinically, an audible fourth heart sound (S4) can be normal past age 75. Report this pattern as **delayed relaxation**. Pseudonormalized or restrictive filling is more specific for disease in older adults; pseudonormalization marks the tip into heart failure.
+On peak effort the wedge pressure of healthy people over 60 is about 8 mm Hg. A wedge pressure of **25 mm Hg or more on effort**, with a ventricle that contracts well, means HFpEF, the commonest heart failure in old age<span class="study-source-link"> (ESC, 2026)</span>. A large left atrium alone does not prove it. More: <a href="?chapter=76s&amp;focus=full">Heart Failure</a>.
 
-Mitral annular tissue Doppler velocity (`e'`) is relatively load-independent and declines with age. Lifelong aerobic fitness improves LV compliance. Intense training for up to 2 years improved invasive stiffness in middle-aged adults, though not in older adults. Five years of caloric restriction improves diastole, and intentional weight loss cuts filling pressure by ~20%.
+**Amyloid** is found in more than 90% of hearts over age 90 and is uncommon before 60. Mostly it stays in the atria. In some patients there is so much that the heart fails: that is a disease, wild-type transthyretin amyloid cardiomyopathy.
 
-### Systolic and right ventricular aging
+**Think of amyloid** in heart failure with thick walls when a red flag is there too, above all after age 65<span class="study-source-link"> (ESC, 2026)</span>. Red flags are, for example, small voltages on the ECG, carpal tunnel syndrome in both hands, and a low-normal pressure after years of hypertension.
 
-Resting global LVEF stays normal, though contraction and relaxation grow asynchronous. Aortic outflow velocity and time-velocity integral (TVI) also decline. **Regional wall-motion abnormalities** are never normal aging.
+When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a positive bone scan make the diagnosis<span class="study-source-link"> (Harrison 22e, p. 2023, 2025)</span>. Tafamidis or acoramidis slows the disease, and vutrisiran is another option<span class="study-source-link"> (Harrison 22e, p. 2027, 2025; ESC, 2026)</span>. More: <a href="?chapter=76s&amp;focus=full#transthyretin-cardiac-amyloidosis">Transthyretin cardiac amyloidosis</a>.
 
-In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteries raise right ventricular afterload and slow relaxation. Longitudinal function drops, measured by tricuspid annular plane systolic excursion (TAPSE). Meanwhile, right ventricular ejection fraction (EF) and size remain relatively preserved.
+**After an infarction** old patients die and develop heart failure far more often, probably because the reserve is used up. A sudden rise in blood pressure is badly tolerated too.
 
-**Normal cardiac aging versus pathology at rest and on testing**
+<p class="section-sources">Sources: <a href="?chapter=73#p1117">Hazzard pp. 1117–1118</a>, <a href="?chapter=73#p1121">1121</a>, <a href="?chapter=73#p1123">1123–1126</a>; Harrison 22e, pp. 2023, 2027; European Society of Cardiology heart failure guideline, 2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f6a934085589d01c76d9730c,mcq-d852902c476364b525be2fb0">Asked 2x · 2025, 2023</a></p>
 
-| Parameter | Normal cardiovascular aging | Pathologic (never normal aging) |
-| :--- | :--- | :--- |
-| Resting LV systolic function | Preserved global LVEF, asynchronous relaxation | Regional wall-motion abnormalities |
-| Diastolic transmitral pattern | Delayed relaxation, S4 past age 75 | Pseudonormalized or restrictive filling |
-| Right ventricle | Lower mass and TAPSE, preserved EF | — |
-| Ectopy on testing | Atrial premature beats reach 88% on 24-hour ambulatory monitoring in highly screened older adults. Isolated exercise-related ventricular beats in more than half of screened adults over age 80. | — |
+## On effort: the stress test, and why he tires
 
-**Algorithm — separating normal cardiac aging from pathology on echo and stress testing (p. 1120–1124, 1127)**
+**Reading the stress test**
 
-```flow
-Evaluate echocardiography, ECG, and exercise responses against age-expected norms (p. 1120–1124)
-Is there a regional wall-motion abnormality, pseudonormal or restrictive filling, or a thin, very mobile atrial septum?
-yes: Treat it as disease, and look for coronary disease, for heart failure, or for an atrial septal aneurysm and a PFO with agitated saline
-no: It can be normal aging: delayed relaxation, an S4 past age 75, trivial or mild central regurgitation, benign APBs, or isolated PVCs during exercise. In exercise the LVEF stays flat in men and falls slightly in women
-```
+| What you see | What it means |
+| --- | --- |
+| The ejection fraction stays flat in an older man or falls mildly in an older woman | Normal for age, when every segment moves well |
+| **A segment that moves poorly on effort** | Disease, even when the ejection fraction hardly changes |
+| Single ventricular beats | Normal for age |
+| The highest pulse is far below 208 − (0.7 × age) | More than age. Ask first about a beta-blocker or another drug that slows the heart. |
 
-### Homeostenosis and clinical vulnerability
+**The most oxygen he can use (VO₂max)** falls in everybody, by about 3% to 8% each decade, and after age 70 by more than 20% each decade.
 
-Depleted reserve (**homeostenosis**) raises mortality and heart failure after acute MI, and acute hypertension is poorly tolerated.
+**The main reason is the lower highest pulse.** Then comes a smaller stroke volume, above all from age 60. At peak effort the muscles take as much oxygen out of the blood as in the young. Only the reserve is smaller, because they already take out more at rest. Old muscles add to it: there is less muscle and more fat in it.
 
-In old rats, ventricular atrial natriuretic peptide (ANP) is already elevated at baseline and cannot rise further under pressure overload.
+**Training still helps in old age.** It raises VO₂max by 15% or more, mainly because more blood reaches the legs. Intense training for up to 2 years made the ventricle less stiff in middle age, but not in old age. Planned weight loss lowers the filling pressure of the left heart by about 20%.
 
-Ischemic preconditioning is lost in old hearts, though exercise training, caloric restriction, or certain growth factors may restore it. In young hearts it works through:
+<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1123</a>, <a href="?chapter=73#p1125">1125–1129</a>; <a href="?chapter=73#book-table-73-3">Table 73-3</a>; <a href="?chapter=76#p1178">Hazzard p. 1178</a>.</p>
 
-- Heat-shock proteins
-- ATP-gated potassium channels
-- Tumor necrosis factor-alpha (TNF-α)
+## Stiff arteries and the wide pulse pressure
 
-Older adults may require higher doses of atropine, dobutamine, and other β-adrenergic agents. Conversely, conduction degeneration heightens vulnerability to drug-induced bradycardia and AV block. Heart failure prevalence exceeds 10% in older adults. Heart failure with preserved ejection fraction (HFpEF), the predominant form, is likely facilitated by these myocardial and arterial changes.
+**The aorta gets stiffer, and the pulse pressure widens.** Its **compliance** (how easily the wall gives way) falls. Its **impedance** (what the ventricle has to push against) rises. The papers offered the opposite as a wrong choice more than once.
 
-Table 73-2 (p. 1121): every functional change of normal cardiovascular aging, including longer PR, QRS and QT and higher aortic impedance.
+**Why it widens.** In the young the pressure wave comes back from the periphery after the aortic valve has closed, and helps to fill the coronary arteries. In the old it comes back **while the valve is still open**. The systolic pressure rises and the diastolic hardly changes or falls. The left ventricle works against more load, and the coronary arteries get less blood.
 
-![Table 73-2: Age-related changes in cardiovascular physiology (p. 1121)](hazzard8e_ch73_table-73-2_p1121.webp)
+From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood pressure. The **augmentation index (AIx)**, which shows how much the returning wave adds, becomes four times as high.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1125</a>; <a href="?chapter=27#p375">Hazzard Ch. 27 p. 375</a></p>
+**Systolic hypertension is therefore common in old age**, but common is not harmless. When to treat: <a href="?chapter=79s&amp;focus=full">Hypertension</a>. A part of the rise is lifestyle: blood pressure rises with age in the Yekwana of Venezuela, who know the western way of life, but not in the isolated Yanomami.
 
-## Cardiovascular response during exercise
+**What stiff arteries go with:** stroke, kidney disease, HFpEF, cognitive decline, frailty, sarcopenia and a slow walk. The young aorta stores half of the blood of each beat and lets it flow on evenly. The stiff one sends the full pulse into the small vessels.
 
-### Inevitable decline in aerobic capacity
+**What makes them stiff:** broken elastin, cross-linked collagen, and calcium in the middle layer. The aorta also gets wider and longer, so on the chest X-ray it winds and shifts to the right.
 
-Maximal oxygen consumption (**`VO₂max`**) declines inescapably with normal aging regardless of sex or body size. The overall drop averages 3% to 8% per decade, reaching ~40% across ages 20 to 76. Decline runs 3% to 6% per decade up to age 40. Past age 70, it accelerates to over 20% per decade.
+**The lining fails too.** Old arteries still open fully to nitroprusside, which brings its own nitric oxide. They open less to acetylcholine, which needs a healthy endothelium. This is also a part of why arginine supplements help so little.
 
-### Fick determinants and stress-test interpretation
+**What lowers the stiffness:** hard endurance training. Classic drugs for hypertension did not change the PWV. The cross-link breaker alagebrium lowered PWV and AIx in older primates and people, but in heart failure it improved neither exercise capacity nor cardiac function<span class="study-source-link"> (European Journal of Heart Failure, 2011)</span>.
 
-By the Fick equation, `VO₂ = CO × A-V O₂ difference`. Stroke volume equals end-diastolic volume (EDV) minus end-systolic volume (ESV). Reduced **peak cardiac output** drives the fall in aerobic capacity. Lower maximal HR is the single largest mechanism.
+<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1116</a>, <a href="?chapter=73#p1129">1129–1131</a>; <a href="?chapter=73#book-table-73-4">Table 73-4</a>.</p>
 
-Four central and peripheral shifts reinforce this drop. Once elevated afterload is considered, maximal stroke work remains similar with age.
+## Inside the old heart: what the exam turns around
 
-- Lower peak stroke volume, especially at age ≥60
-- Blunted Frank-Starling ventricular filling
-- Higher peak end-systolic volume (ESV)
-- Greater exercise afterload
+**Exam:** in the old heart **collagen builds up between the muscle cells, as diffuse fibrosis**. The three wrong choices each turned a line of this table around.
 
-![Figure 73-6: Central and peripheral mechanisms driving the decline in peak oxygen uptake with healthy aging (p. 1126)](hazzard8e_ch73_figure-73-6_p1126.webp)
+**The parts of the heart, and what age does to them**
 
-Stress testing for **coronary heart disease (CHD)** requires age-aware interpretation. A flat exercise LVEF in older men can be normal. A mild LVEF drop in older women can also be normal. However, new regional wall-motion abnormalities are always abnormal.
+| Part | What age does |
+| --- | --- |
+| **Collagen between the cells** | It about doubles and is more cross-linked. It lies in fine strands everywhere, unlike the patches after an infarction. Not every study found this in healthy people. |
+| **Muscle cells** | Up to half may be lost. Those that stay get **larger**, not smaller, and differ more in size. The largest are the most vulnerable to stress. |
+| **Sinus node** | It loses most of its pacemaker cells, and **fat** takes their place: 90% by age 70 in the text of the book, 75% in its table. |
+| **AV node** | It loses only a few cells. It gets **fibrosis**, like the His bundle and the left anterior fascicle. |
+| **Calcium store of the muscle cell** (sarcoplasmic reticulum) | It takes up and holds **less** calcium, so the muscle relaxes more slowly. In the young heart 90% of the calcium goes in and out of this store. |
+| **Beta-receptors** | More norepinephrine in the blood, and a weaker answer to it |
 
-**Peak upright exercise in healthy younger versus older adults**
+The old sinus node seems more sensitive to calcium channel blockers. So far this was shown in guinea pigs.
 
-| Fick determinant | Younger adults (<40 years) | Older adults (>60 years) |
-| :--- | :--- | :--- |
-| Peak heart rate | 178 beats/min | 148 beats/min |
-| Peak stroke volume index | 52 mL/m² | 39 mL/m² |
-| Peak LV end-diastolic volume index | 67 mL/m² | 56 mL/m² |
-| Peak ejection fraction | 78% | 71% |
-| Peak PCWP | 9 mm Hg | 8 mm Hg |
-| Resting to peak A-V O₂ extraction | 5.5 to 13.5 vol% | 6.7 to 13.4 vol% |
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a">Asked 1x · 2026</a></p>
 
-```chart
-type: bar
-title: Peak upright exercise cardiac index across healthy age groups (L/m²/min)
-<40 (mean) | 9.3 | p. 1126
-40–60 (mean) | 8.2 | p. 1126
->60 (mean) | 5.8 | p. 1126
-```
+## When a change may be called age
 
-![Figure 73-9: Exercise LV end-diastolic volume and stroke volume index fall steeply past age 60 (p. 1128)](hazzard8e_ch73_figure-73-9_p1128.webp)
+It has to meet all four:
 
-### Peripheral extraction and training response
+- It is absent in the young.
+- It increases with age.
+- Everybody who is very old has it.
+- No known disease explains it.
 
-Peak `A-V O₂` difference remains virtually unchanged with age. However, **`A-V O₂` reserve** declines because resting oxygen extraction is already higher. Reserve means the rest-to-peak rise in oxygen extraction.
+So hidden coronary disease and hypertension have to be excluded first. Early studies did not do this and made age look worse than it is.
 
-Regular aerobic training can raise `VO₂max` by **≥15%** in older adults. This gain comes chiefly from higher leg arterial blood flow. Four skeletal-muscle changes may also contribute to the lower `VO₂max`:
-
-- Skeletal muscle loss
-- Intramuscular fatty infiltration
-- Muscle fiber-type shifts
-- Variable changes in mitochondrial density and function
-
-<p class="section-sources">Sources: <a href="?chapter=73#p1125">Hazzard pp. 1125–1129</a>.</p>
-
-## Aging of the vasculature
-
-### Arterial wall remodeling and senescence
-
-Large-artery stiffening arises from medial calcification, cross-linked collagen, and elastin fragmentation. Matrix metalloproteinases, perhaps behind the elastin fragmentation, may also liberate proinflammatory nuclear factor-κB (NFκB). Vascular smooth muscle cell (SMC) migration and hypertrophy thicken the arterial wall. Because the aorta also lengthens between fixed ends, chest radiographs show a **tortuous, rightward-shifted aorta**.
-
-At turbulent sites, high endothelial turnover suggests replicative senescence, linked to telomere shortening. Reactive oxygen species rise, mammalian target of rapamycin (mTOR) signaling may increase, and senescent endothelial cells release proinflammatory cytokines. Meanwhile, senescent endothelial progenitor cells impair vascular repair, and protective pathways decline:
-
-- Nitric oxide (NO) and superoxide dismutase (SOD)
-- Forkhead box O (FOXO)
-- Sirtuins
-- Adenosine monophosphate-activated protein kinase (AMPK)
-
-![Table 73-4: Molecular, cellular, structural, and dynamic components of vascular aging across endothelium, intima, and media (p. 1129)](hazzard8e_ch73_table-73-4_p1129.webp)
-
-### Endothelial dysfunction and microvasculature
-
-**Endothelial dysfunction** develops later than arterial stiffening. Dilation to acetylcholine and flow-mediated dilation (FMD) declines. Nitric oxide synthase (NOS) uncouples while arginase depletes L-arginine, partly explaining the poor efficacy of arginine supplements. However, aged vessels remain fully responsive to direct NO donors like nitroprusside.
-
-Elevated endothelin-1 (ET-1) raises basal vascular tone. Aging increases vasoconstricting endothelin A (ETA) receptors while reducing vasodilating endothelin B (ETB) receptors. Exercise training appears to lower basal ET-1 and restore its responsiveness.
-
-Microvascular capillarity drops across skin, muscle, and brain, while angiogenesis is impaired because endothelial (not SMC) proliferation fails. The aging brain microvasculature shows three further defects:
-
-- Hypoxic micropockets from uneven arteriolar density (in old mice)
-- Impaired neurovascular coupling
-- Selectively increased blood-brain barrier permeability
-
-### Pulse-wave velocity and systolic hypertension
-
-From age 20 to 80, **pulse-wave velocity (PWV) doubles** independently of blood pressure. Over the same span, augmentation index (AIx), a more direct measure of the reflected waves' added pressure, quadruples. In compliant young arteries, reflected waves return in diastole after aortic valve closure to support coronary perfusion.
-
-In stiff aged arteries, larger reflected waves arrive early in **late systole** before valve closure. This shift raises systolic BP, pulse pressure, LV afterload, and hypertrophy. It also lowers diastolic BP and coronary perfusion. Systolic BP climbs steeper after midlife and earlier in women, whereas diastolic BP plateaus or falls.
-
-**Pathway — large-artery stiffening to systolic hypertension and end-organ vulnerability (p. 1129–1131)**
-
-```flow
-Elastin fragmentation, cross-linked collagen, and medial calcification stiffen conduit arteries, doubling pulse-wave velocity and quadrupling augmentation index from age 20 to 80 (pp. 1129–1131)
-Reflected waves arrive early in late systole before aortic valve closure, raising systolic BP, pulse pressure, and LV afterload while lowering diastolic BP and coronary perfusion (pp. 1130–1131)
-Loss of proximal aortic buffering sends pulsatile stress to cerebral and renal microvessels, predisposing to systolic hypertension, LV hypertrophy, HFpEF, stroke, renal disease, and frailty (p. 1131)
-```
-
-### Systemic stiffness and clinical interventions
-
-The young proximal aorta stores **half** of LV stroke volume. Losing this cushion transmits pulsatile damage to cerebral and renal microvessels. Arterial stiffness links to multiple clinical outcomes:
-
-- Stroke and renal disease
-- Heart failure with preserved ejection fraction (HFpEF)
-- Cognitive decline
-- Frailty (Fried and Rockwood criteria)
-- Sarcopenia and slow gait
-
-Intensive aerobic training lowers PWV, which correlates inversely with `VO₂max`. Classic antihypertensives show no direct PWV effect. RAAS blockers attenuate collagen deposition and inflammation, though normotensive older-adult trials are lacking. The cross-link breaker alagebrium lowered PWV and AIx in older primates and people, but in heart failure it improved neither exercise capacity nor cardiac function<span class="study-source-link"> (European Journal of Heart Failure, 2011)</span>.
-
-### Distinguishing normal aging from disease
-
-Cardiovascular aging lowers the threshold for overt disorders even when some findings merely simulate pathology. Clinicians must separate benign age-related changes from true disease.
-
-**Classifying cardiovascular findings across aging and true disease**
-
-| Category | Representative cardiovascular findings |
-| :--- | :--- |
-| Normal aging or epiphenomena | Smaller LV cavity, trivial-to-mild regurgitation, delayed relaxation, SA node loss |
-| Simulates pathology | Aortic sclerosis, sigmoid septum, flat exercise LVEF in older men |
-| True disease process | Coronary atheroma, calcific aortic stenosis, severe aortic regurgitation, gross MAC, cardiac amyloid, regional wall-motion or restrictive abnormalities |
-
-**How to read the aging-versus-disease classification**
-
-- **Normal aging or epiphenomena:** expected in healthy older adults; describe them as normal for age (for example, "delayed relaxation").
-- **Simulates pathology:** looks like disease on echo or stress testing yet occurs with aging; aortic sclerosis still carries excess cardiovascular mortality.
-- **True disease process:** never attribute to age, even when common in the very old.
-
-<p class="section-sources">Sources: <a href="?chapter=73#p1129">Hazzard pp. 1129–1132</a></p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1116</a>.</p>
 
 ## Book quirks
 
@@ -344,9 +189,9 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Normal aging or disease | Normal: mild, central leaks of several valves, with leaflets normal for age.<br>Disease: atheroma of the coronary arteries, always. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
-| Stiffness of heart and aorta | The left ventricle gets stiffer and relaxes more slowly in diastole.<br>Aortic impedance rises and pulse pressure widens. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a>, <a href="?chapter=73#p1123">p. 1123</a>, <a href="?chapter=73#p1131">p. 1131</a></span> · <span class="exam-chip">2025, 2022, 2021</span> |
+| Stiffness of heart and aorta | The left ventricle gets stiffer and relaxes more slowly in diastole.<br>Aortic compliance falls, impedance rises and pulse pressure widens. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a>, <a href="?chapter=73#p1123">p. 1123</a>, <a href="?chapter=73#p1131">p. 1131</a></span> · <span class="exam-chip">2025, 2022, 2021</span> |
 | Myocardial interstitial collagen | It about doubles in the old heart on magnetic resonance imaging (MRI). The link with healthy aging is still debated. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026, 2023</span> |
-| ECG changes with age | On the electrocardiogram (ECG), PR and QRS prolong, and the axis deviates to the left. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> · <span class="exam-chip">2025, 2024</span> |
+| ECG changes with age | On the electrocardiogram (ECG), PR, QRS and QT prolong, and the axis deviates to the left. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Left atrial size | It increases between ages 30 and 70.<br>A frankly large atrium before 70 may reflect disease, and after 70 it can be age alone. | <span class="study-source-link"><a href="?chapter=73#p1118">p. 1118</a></span> · <span class="exam-chip">2024</span> |
 | Valve regurgitation by age 80 | 90% of apparently healthy people had leaks of several valves, the aortic earliest and most. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> · <span class="exam-chip">2022, 2021</span> |
 | Senile cardiac amyloid | It is found in more than 90% of hearts over 90 and is uncommon before 60.<br>Heavy deposits can progress to heart failure. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2023</span> |
