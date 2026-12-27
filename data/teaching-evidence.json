@@ -10507,53 +10507,17 @@
       "firstSix": "Erythrocyte sedimentation rate ESR normally increases",
       "sha256": "2d7656e113c9f2f4c305b135a2f490061dbe07afade45d739b09e025cbd4d1b0"
     },
-    "question/mcq-0102d7d6e5b1cbbe232c2184/option/0@773494858b7fd7a0db5a3d1566aa8e7d611a685a400c75d4c5dfd295e2e42e5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "The prevalence of RF similarly increases",
-      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
-    },
-    "question/mcq-0102d7d6e5b1cbbe232c2184/option/0@d534722067100f19c582b22af970e0171e79eb7d5f2fc648cbbc340b2cd16d49": {
-      "source": "Harrison 22e",
-      "locator": "p. 2941",
-      "firstSix": "For example the ESR that rises",
-      "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0"
-    },
     "question/mcq-0102d7d6e5b1cbbe232c2184/option/1@d648d3211b73c42b95d73a81e922d8b31f93b003b05507e43f9b533079dc2ea1": {
       "source": "Hazzard 8e",
       "locator": "p. 1610",
       "firstSix": "Erythrocyte sedimentation rate ESR normally increases",
       "sha256": "2d7656e113c9f2f4c305b135a2f490061dbe07afade45d739b09e025cbd4d1b0"
     },
-    "question/mcq-0102d7d6e5b1cbbe232c2184/option/2@2d68290cfdd76a3cccea2e9c2be07a10f23bdeafa6d31b026f80a93025c6eee1": {
-      "source": "Harrison 22e",
-      "locator": "p. 2884",
-      "firstSix": "Presence of SpA features IBP inflammatory",
-      "sha256": "f4044ccc1a44344e6ed24cd82924e30673700b45f74b60c6042599ff1a017941"
-    },
-    "question/mcq-0102d7d6e5b1cbbe232c2184/option/2@5b0855c41094fb5f854f75071a1a9d3356002dee8b618b4af8b35f2a21bd2fb5": {
-      "source": "Harrison 22e",
-      "locator": "p. 2884",
-      "firstSix": "Presence of SpA features IBP inflammatory",
-      "sha256": "f4044ccc1a44344e6ed24cd82924e30673700b45f74b60c6042599ff1a017941"
-    },
     "question/mcq-0102d7d6e5b1cbbe232c2184/option/3@75b38a4b4babefc4554d133591f17bc68396705e8006c05fd32902f24dc5c346": {
       "source": "Hazzard 8e",
       "locator": "p. 783",
       "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
       "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
-    },
-    "question/mcq-0102d7d6e5b1cbbe232c2184/trap@d10a91d932a2cd939baf8b4f17077167a38290a67b3a5bdd4b26277f7102cbf4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2941",
-      "firstSix": "For example the ESR that rises",
-      "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0"
-    },
-    "question/mcq-0102d7d6e5b1cbbe232c2184/trap@f790ba98996cfb584392ac14cb4e3b20c6a74ba6a22ac31d8ff4ae659ad1f4c8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2941",
-      "firstSix": "For example the ESR that rises",
-      "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0"
     },
     "question/mcq-0107ec2e60a7235cc9216189/opening@7466ac3eb6c293187cd3ff5d0f18b97a74dce9cde76b9cfcda6f8ebeebeed447": {
       "source": "Hazzard 8e",
@@ -25062,23 +25026,11 @@
       "firstSix": "Therefore NPWT therapy should begin after",
       "sha256": "f154ba0c5a249307442c48e8fec8e2182d67cb66510dbf9e8f0e06c7993d0a12"
     },
-    "question/mcq-0d8068fdc74c058fbd18d6e2/opening@5fa613fba6bba2e5de6efd47529deb4c1a888e72a6ab658c4a732c385a3f2373": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "Clinical presentation varies but most often",
-      "sha256": "557305d0b771a4667ace5398c2ea30551e0113a3b6e048d1e30f0f99f04a688a"
-    },
     "question/mcq-0d8068fdc74c058fbd18d6e2/option/0@f0be7755af85fa7fda870922d20a2e33cf055277c13c8e7c9ebb76c169a915f9": {
       "source": "Hazzard 8e",
       "locator": "p. 1459",
       "firstSix": "Differential diagnosis The differential diagnosis for",
       "sha256": "9951b84d7408deea6014879c46ab686a598eecaa1b4e45ec7f9a52bffd40ad6f"
-    },
-    "question/mcq-0d8068fdc74c058fbd18d6e2/option/1@ceb1ce133838dc85d66f3c9ed251ff289e297ae7d7f907114ffcd72a8f724948": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "Clinical presentation varies but most often",
-      "sha256": "557305d0b771a4667ace5398c2ea30551e0113a3b6e048d1e30f0f99f04a688a"
     },
     "question/mcq-0d8068fdc74c058fbd18d6e2/option/2@0700fb7ab3ff33740fd01666f46a25247b26ee175d8aa18d25ee8deea1a38874": {
       "source": "Hazzard 8e",
@@ -90294,24 +90246,6 @@
       "firstSix": "This is typically accomplished using cation",
       "sha256": "374fa5b0d14ffeae03751e362dbfdc4e401acea58e4ee570ebe1e7100336dd2f"
     },
-    "question/mcq-4adf25ce6341971ebdd52dc8/opening@590accb21723b7d2ccab68a088c8d6b10e9574db98e4233aee7db96658439003": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1403",
-      "firstSix": "Chemotherapy may also be a first-line",
-      "sha256": "b4fb09c5f5c2076aa2fffcc0f92943c9c01e72195ec64070b9acd9c7066039ca"
-    },
-    "question/mcq-4adf25ce6341971ebdd52dc8/opening@97e76fee5f6713f81ed6b1ce595fe05c8601af8129bced30f2cd967afcc40b4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1403",
-      "firstSix": "Sequential single-agent therapy as opposed to",
-      "sha256": "6846e8d1ac29d84655ac6a6f1b6808cc64456eb7cc5d142e3fd3e496efb51875"
-    },
-    "question/mcq-4adf25ce6341971ebdd52dc8/option/0@8c0ae32fae1c2b989965b1c58869666d3411c8bb0b4baad0ab225dacf9deb742": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1403",
-      "firstSix": "Provided that metastases are not rapidly",
-      "sha256": "a5d002366231d198756c8f99b19568e49d983ae0999c0f5f9f9e1b7f850648e6"
-    },
     "question/mcq-4adf25ce6341971ebdd52dc8/option/1@8684eb23ba2c0a89096a0e33e04f40e59f805444a6bc9fdbde39fccaf8d0beb4": {
       "source": "Hazzard 8e",
       "locator": "p. 1404",
@@ -90323,18 +90257,6 @@
       "locator": "p. 1403",
       "firstSix": "Women with localized symptomatic lesions in",
       "sha256": "5ad6e4e855d9efe8a672082251dfdaa26dcac3f3a610ec281dbc07cf72fde33b"
-    },
-    "question/mcq-4adf25ce6341971ebdd52dc8/option/3@62a0bde8306c95da96d1aa4a5cbb917a3d7eb5c42aeecdffa3d5e5798f157e71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1403",
-      "firstSix": "Sequential single-agent therapy as opposed to",
-      "sha256": "6846e8d1ac29d84655ac6a6f1b6808cc64456eb7cc5d142e3fd3e496efb51875"
-    },
-    "question/mcq-4adf25ce6341971ebdd52dc8/trap@c0a2bfc59cf73b404fc09e9a3b16b6a19266f4862efcc7b20a47234f38567522": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1403",
-      "firstSix": "Chemotherapy may also be a first-line",
-      "sha256": "b4fb09c5f5c2076aa2fffcc0f92943c9c01e72195ec64070b9acd9c7066039ca"
     },
     "question/mcq-4afc412b33ecf3fcbf96a26a/opening@5c426a938fe87a3c16bf4c34e7c73da68d1cfaf651a8ae2269cd7cabf93239ad": {
       "source": "Hazzard 8e",
@@ -106884,18 +106806,6 @@
       "firstSix": "Practice Point 1.1.3.2 Do not assume",
       "sha256": "bc90cc2550b37fd3fa9223b8e3d174adfe32c3624698bcc93d8d2629a1662fec"
     },
-    "question/mcq-5967f5970f29d909cde6fe19/option/0@7ccac225aa66b20c46fdcf29edb0d69a5dd4bdc9f78ff2f93905a3cadb9fac6c": {
-      "source": "Harrison 22e",
-      "locator": "p. 764",
-      "firstSix": "Not infrequently absolute and functional iron",
-      "sha256": "345af8ec2def6678f221410e8c950c535d8dea8098147820a27b876fa35fbda5"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/option/0@acd4cba312d1e719e0114c22fbca2d76d1a099fb4e755c73fd82ebca5263dc8a": {
-      "source": "Harrison 22e",
-      "locator": "p. 764",
-      "firstSix": "Similarly in inflammation high hepcidin levels",
-      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
-    },
     "question/mcq-5967f5970f29d909cde6fe19/option/1@1f3996d04e430916eef54b4911f8b66cb6864a3b78c5ee86b1f0938a74eb03ab": {
       "source": "Harrison 22e",
       "locator": "p. 791",
@@ -106927,30 +106837,6 @@
       "locator": "p. 1294",
       "firstSix": "Since 1989 synthetic erythropoietin has been",
       "sha256": "d58d394138e0ca4434148ab2da500c021538738d70667f3aeb0ee3531a4b30ff"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/option/3@909a6d9e6a70242fd36d444befc4dbdb3c1b744a31aa5e5b438d587937ade439": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1480",
-      "firstSix": "At last if a hematological malignancy",
-      "sha256": "11d44e17534656e13afb93fd24175d2b2c685c4fffc02927a27fd06b212f2805"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/option/3@b3d3c9640428372c3eb31f978659d85f3625e2d57373ea1810b441d25a6f1216": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1480",
-      "firstSix": "Evaluation of Anemia Initial work-up for",
-      "sha256": "8811951e7fff6489885cbcbb4337a28168e5432f58a06689f299d03fb39a3fb7"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/trap@6451c6b42cee05db574cb34f9316c2167acd867460ae55f53e429004885d7ad6": {
-      "source": "Harrison 22e",
-      "locator": "p. 764",
-      "firstSix": "Similarly in inflammation high hepcidin levels",
-      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/trap@815246ad0303a93149d7e19f1b91bbf25b3d467c8453e62857bb0b08a356140a": {
-      "source": "Harrison 22e",
-      "locator": "p. 764",
-      "firstSix": "Not infrequently absolute and functional iron",
-      "sha256": "345af8ec2def6678f221410e8c950c535d8dea8098147820a27b876fa35fbda5"
     },
     "question/mcq-5979d685bba983cb32e90749/opening@33debfaeaad5bdf2481ff3f8f9f7cd5c8e07a7b2e6ab1943dc9311b798e294b0": {
       "source": "Hazzard 8e",
@@ -138307,55 +138193,7 @@
       "firstSix": "Only one randomized trial examining mammography",
       "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
     },
-    "question/mcq-754300e4e14e133ec8506c3d/option/0@23b8f5449fa9afb2a9ca40691b9c981469340830606f77d189d81f934faee6cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1396",
-      "firstSix": "Breast cancer incidence and mortality rates",
-      "sha256": "a5cf4cdaa79cad67662444f457ce68b4f23d942beae60a4a961bc0960f182d03"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/option/0@37134bc5a4288dd9eff8b2c4cc87d007e384717021e796fd9f1c84fcf67d9b1d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1396",
-      "firstSix": "Breast cancer incidence and mortality rates",
-      "sha256": "a5cf4cdaa79cad67662444f457ce68b4f23d942beae60a4a961bc0960f182d03"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/option/1@34870b7b2ab5dafadd9f8d6fd1b0a7f02d206b60f7e564138a02fd8ce688a281": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1396",
-      "firstSix": "These data suggest that breast cancer",
-      "sha256": "bca3e73f0b314b7d63dc19e86e1b9551d26771984f0e8d19dfeeab1ac59541a8"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/option/1@ffed60d86e15fe81b4b3d775a19f33174ad7a7d8041ffe0ee24de34dd7ffb8b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1396",
-      "firstSix": "These data suggest that breast cancer",
-      "sha256": "bca3e73f0b314b7d63dc19e86e1b9551d26771984f0e8d19dfeeab1ac59541a8"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/option/2@919fa0d4a8014c42e83f212dc3814c26d7445270d20a5af91a70695a760a461c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "Only one randomized trial examining mammography",
-      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/option/3@172368aa65a9f5ea9f457d9c20a0f0dd40a33bd5cd18c397fd252602dd04958d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "Further modeling studies suggest it is",
-      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/option/3@aac9ec9f59d67856baadf513564ccd6f119b0535919c1ebd08dd88ce82745cfc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "Further modeling studies suggest it is",
-      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e"
-    },
     "question/mcq-754300e4e14e133ec8506c3d/trap@38a666ed4f8f41784a6d32b59a3aac8f29078a4f9459962a1398f3c53035536d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "of serious complications after screening mammography",
-      "sha256": "98d1f04356439050f1e3eb7a26ccab9427b7114fdced87b11b928b35595030f0"
-    },
-    "question/mcq-754300e4e14e133ec8506c3d/trap@6ed12b9923be51b0083bb120668d9a45da69b4dcfd6ddef2bae0c2b173f75e92": {
       "source": "Hazzard 8e",
       "locator": "p. 161",
       "firstSix": "of serious complications after screening mammography",
@@ -192170,30 +192008,6 @@
       "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669",
       "source": "Harrison 22e"
     },
-    "question/mcq-a71b7ae51235fd1aa80e4961/opening@1f7bae212e559708b089cadf3eedf6eb7a31d681c5fa4bf967cb7c0b99cdb6ab": {
-      "source": "Harrison 22e",
-      "locator": "p. 2835",
-      "firstSix": "Other substances associated with DIL include",
-      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
-    },
-    "question/mcq-a71b7ae51235fd1aa80e4961/opening@20b9d79633fe200da178c5d26812c0d863f20bd191e4d8389c3ce1080e5e89e6": {
-      "source": "Harrison 22e",
-      "locator": "p. 414",
-      "firstSix": "In many patients with SCLE drugs",
-      "sha256": "a6a0fa41ded567b46d5a8951dd3aa1d628dca3b1fafb3b0a2f239e17631df258"
-    },
-    "question/mcq-a71b7ae51235fd1aa80e4961/option/0@c0b7047890d86da2bffb438a15897998e43a0929e0850e876f7c739ea9840c13": {
-      "source": "Harrison 22e",
-      "locator": "p. 414",
-      "firstSix": "In many patients with SCLE drugs",
-      "sha256": "a6a0fa41ded567b46d5a8951dd3aa1d628dca3b1fafb3b0a2f239e17631df258"
-    },
-    "question/mcq-a71b7ae51235fd1aa80e4961/option/0@ff9c3ac6725b20ef6e29aba3fb6e76939757ec64568b6d36f36d86b19f81b566": {
-      "source": "Harrison 22e",
-      "locator": "p. 414",
-      "firstSix": "In many patients with SCLE drugs",
-      "sha256": "a6a0fa41ded567b46d5a8951dd3aa1d628dca3b1fafb3b0a2f239e17631df258"
-    },
     "question/mcq-a71b7ae51235fd1aa80e4961/option/1@9bebc1b6683a8a453ebd26dfd70ffc657878f74acca12fa0d8a97701ef67faf0": {
       "source": "Harrison 22e",
       "locator": "p. 2835",
@@ -192211,12 +192025,6 @@
       "locator": "p. 414",
       "firstSix": "In many patients with SCLE drugs",
       "sha256": "a6a0fa41ded567b46d5a8951dd3aa1d628dca3b1fafb3b0a2f239e17631df258"
-    },
-    "question/mcq-a71b7ae51235fd1aa80e4961/option/3@d8bf3646cae4121ae0e1beb42a1b87a3ad24410d085235a633085784c94dab85": {
-      "source": "Harrison 22e",
-      "locator": "p. 2835",
-      "firstSix": "Other substances associated with DIL include",
-      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
     },
     "question/mcq-a71b7ae51235fd1aa80e4961/trap@69db71cf38b265ca822b3db9704d161c26ce6fa12fbcc437e5129cd9d0bb2040": {
       "source": "Harrison 22e",
@@ -200064,30 +199872,6 @@
       "firstSix": "2026 The American Society of Breast",
       "sha256": "044ce10f33efd67888d2529426978919f24b97cb8b351d15b2a0102e4295703e"
     },
-    "question/mcq-aea8e8560da00e1606d6e0b1/opening@ae1dea1bf4ec70b0e92d5a385ef4723f37b6a5aeff3aeb7e3a88327773bb9cdb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1400",
-      "firstSix": "Criteria that preclude breast-conserving surgery include",
-      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
-    },
-    "question/mcq-aea8e8560da00e1606d6e0b1/opening@fd455088fbb16104302350d8399d8b904080a252d22a31d52dad94d1fdaf46ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1400",
-      "firstSix": "Mastectomy A mastectomy is indicated for",
-      "sha256": "4ed3d1e53ee57b60ae88772b4c8479be1d9fa8bca32b05cf680e7760a7118959"
-    },
-    "question/mcq-aea8e8560da00e1606d6e0b1/option/0@60492f2c0faa40ce99a964e4388bd1b9227aa5d3a31b585c78b215d36d4e4da6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1400",
-      "firstSix": "Criteria that preclude breast-conserving surgery include",
-      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
-    },
-    "question/mcq-aea8e8560da00e1606d6e0b1/option/1@89447cf596840dabb9f50c37bf8913fc65008d97c12e2d6416b6b45cd36c8c06": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1400",
-      "firstSix": "Although radiation after breast conservation is",
-      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
-    },
     "question/mcq-aea8e8560da00e1606d6e0b1/option/2@6d6a5c419c1acfb4a6416428ebf343655429d091137a4f3e28a9428c17167c77": {
       "source": "Hazzard 8e",
       "locator": "p. 1403",
@@ -200100,29 +199884,11 @@
       "firstSix": "In the authors opinion older women",
       "sha256": "6d5882d30d4cf0af2ff1b58065aebb11b0e576b88b675841604f4724d763dc1a"
     },
-    "question/mcq-aea8e8560da00e1606d6e0b1/option/3@5f4628ac088b731af946dbeef8fff3552c605e881b8349e0a108c5a6b64d7a02": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1402",
-      "firstSix": "Endocrine therapy Almost all patients with",
-      "sha256": "a45c33fd86bceb4cb4b0f151a92b01c81c71e4dfe73c69a565c6e573530f04b4"
-    },
     "question/mcq-aea8e8560da00e1606d6e0b1/option/3@826ef7694ab23d216b3c28c9017c0a652920fdbe4912f8939e6447063d89909f": {
       "source": "Hazzard 8e",
       "locator": "p. 1400",
       "firstSix": "Reasonably healthy older women tolerate simple",
       "sha256": "fc6d8dbe61e2384caef69fd8983b84c07be146bebcb75f6b64798dd689cbb0d5"
-    },
-    "question/mcq-aea8e8560da00e1606d6e0b1/trap@64afd78b9d86bee8f52c3d5b3f168ff64112ae456d3291808a7793af652a53da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1400",
-      "firstSix": "Although radiation after breast conservation is",
-      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
-    },
-    "question/mcq-aea8e8560da00e1606d6e0b1/trap@8aa8d11f0075688bfc41d16a37f79d8daf7e51704239bc00726136f122bb20a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1400",
-      "firstSix": "Although radiation after breast conservation is",
-      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
     },
     "question/mcq-aeac31ca62252849619140d3/opening@e8624b2487641bef79318a9124e75615313fefb2a2165f3985f9ca6b1a9c91c9": {
       "source": "Harrison 22e",
@@ -226558,12 +226324,6 @@
       "locator": "p. 3628",
       "firstSix": "Most commonly botulism is caused by",
       "sha256": "ee6c7f980f4a6261b2b6ca9ab6b86d9191f4bd8dfcaf4d71cd3b0afbdd72422c"
-    },
-    "question/mcq-c74de0a0c671ce548b7cd01d/trap@6ea038d8c719d403d88e55eadfaa4db04f73a99796895ab1d725d0a09fa6b70f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3628",
-      "firstSix": "However LEMS can be further distinguished",
-      "sha256": "df57850cb1bcfeedcd70e07af5480ac9b89ddffaaa0f9f3cebb26c48350039e8"
     },
     "question/mcq-c775f4a6b0a67768a1e99c64/opening@6478d4de56aea886f1a7a3a8175ed1a377391158b7adb7b0df4b134822cdedd2": {
       "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
@@ -255246,18 +255006,6 @@
       "firstSix": "Although the precise cutoff is debated",
       "sha256": "e367d7b6de52c17935592a850fe338a418ab1e802620ca67cc56034476457484"
     },
-    "question/mcq-e3641c7ad953ca3a3d403746/trap@0e61d37d853652c220f1835ea719a9ff790a016f2fdfa96bacfafb0c6d6c9f23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Hemoglobin levels often fall after major",
-      "sha256": "aaef83cb5b06d917fabe6842c476d96ca67a831641ffa9473885afe62e8f5140"
-    },
-    "question/mcq-e3641c7ad953ca3a3d403746/trap@2540bc1222e65760eb90b859fa0beea5c856ab48f0d506a81e824118962d9d2c": {
-      "source": "Harrison 22e",
-      "locator": "p. 767",
-      "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
-      "sha256": "12aef4d90983c35726dc0b7a9ec4896a89ea0b9e758707ff0989d02a945b6279"
-    },
     "question/mcq-e3682940da67f696841ee7d2/key-note@973bd640a9de08908b1338cf49f27497f7c33b75310d34cb26cdd99e0f1d094a": {
       "firstSix": "Use when the eGFR is 30",
       "locator": "p. 1580",
@@ -260454,18 +260202,6 @@
       "firstSix": "genetic predisposition early menarche late age",
       "sha256": "0354cf38c16c642a0aafc30d657dad13b93c14542fe9d0f45f4c261a92900d79"
     },
-    "question/mcq-e761fdbaf9a3e692c91a5d37/option/1@419a2da188d3711a87de4348c471c47d00bcf17e290ac562d8aa18bf497f473d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1396",
-      "firstSix": "genetic predisposition early menarche late age",
-      "sha256": "0354cf38c16c642a0aafc30d657dad13b93c14542fe9d0f45f4c261a92900d79"
-    },
-    "question/mcq-e761fdbaf9a3e692c91a5d37/option/1@f15a8a9a940f4961658e61782bfd874e545585c652f3345a5ae6f0998f29a066": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1396",
-      "firstSix": "genetic predisposition early menarche late age",
-      "sha256": "0354cf38c16c642a0aafc30d657dad13b93c14542fe9d0f45f4c261a92900d79"
-    },
     "question/mcq-e761fdbaf9a3e692c91a5d37/option/2@2e9f229b448bfd58f5c9a48ba87bdf85303e32d60afbc490de32672d3596f94f": {
       "source": "Harrison 22e",
       "locator": "p. 633",
@@ -261403,12 +261139,6 @@
       "sha256": "aa687096af490559edb85aaf78db97caba45fea36a1736199c85a7417b55cc57"
     },
     "question/mcq-e8482e204c5ed512bec605e9/opening@d09b8d79a6c841dcc1e671af5eaacde20683c1bcc352e35c6fcaeb39e02a7bc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1480",
-      "firstSix": "For the transfusion threshold we generally",
-      "sha256": "aa687096af490559edb85aaf78db97caba45fea36a1736199c85a7417b55cc57"
-    },
-    "question/mcq-e8482e204c5ed512bec605e9/option/0@14692efe1b9f53425a85627fbaa4b889c2047cf4776f4362b87f2aedb0112da9": {
       "source": "Hazzard 8e",
       "locator": "p. 1480",
       "firstSix": "For the transfusion threshold we generally",
@@ -263049,12 +262779,6 @@
       "locator": "p. 1462",
       "firstSix": "Mohs micrographic surgery MMS is considered",
       "sha256": "cb64140887dee09bbc2ff9f41d1761581355a74ececf99bd23d6d8c2b3d7c022"
-    },
-    "question/mcq-e99608483295f8c27035046e/option/0@78c70696dedfd8bda2bac4760063588c97b88243009fd422e4629eb982aab472": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1462",
-      "firstSix": "Recommended margins for keratinocyte carcinoma excision",
-      "sha256": "01e72a29abf75b7f52d8e1340ce687085a4994a4172aa53ccc00c6659e729be1"
     },
     "question/mcq-e99608483295f8c27035046e/option/1@a82aa9a30b10a2d01f3c8d537372427bd0146c0a455478c7cf4c34c16e0bf7b8": {
       "source": "Hazzard 8e",
@@ -394257,12 +393981,6 @@
       "firstSix": "efficacy in men to that in",
       "sha256": "63ad438798000e539af6b52ecdea8a7691b64b7abe7ba910d7e339727d3ec897"
     },
-    "study/89s/sentence/43c317e586452dc02f21@43c317e586452dc02f21c65b97cb7e8989de92214d2593ad4c8dfe6bb2f2d5b5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1405",
-      "firstSix": "Mammography is an exception and in",
-      "sha256": "31e0f616b1f183dcefa803a640b19333cb77f85c17645a6d56a08308344a078e"
-    },
     "study/89s/sentence/44368415ba69ea161421@44368415ba69ea16142167c1cf2be1bb434bf2aa1d91e89d323c46d81803894d": {
       "source": "Hazzard 8e",
       "locator": "p. 1404",
@@ -394322,12 +394040,6 @@
       "locator": "p. 1401",
       "firstSix": "As demonstrated in these figures women",
       "sha256": "8a7ec07ac767628fd4f12ad387c6691b10ed7cae3b8a44d8fbbeb12d371aa005"
-    },
-    "study/89s/sentence/5fba5c85fdc4e91ad2a8@5fba5c85fdc4e91ad2a8161c7e85576fccadab9e8c6c37679e0f0edf9a3282f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1403",
-      "firstSix": "Sequential single-agent therapy as opposed to",
-      "sha256": "6846e8d1ac29d84655ac6a6f1b6808cc64456eb7cc5d142e3fd3e496efb51875"
     },
     "study/89s/sentence/6a965ed7f8726bec4984@6a965ed7f8726bec4984363e82d42bb2db3f334ea2863bb67add21d60c30a947": {
       "source": "Harrison 22e",
@@ -399107,12 +398819,6 @@
       "locator": "p. 1474",
       "firstSix": "This is probably why although aged",
       "sha256": "0b470952706bf1b77d2982ebc6c05cdf7bf88f52720d62ce7b3c279b2814837f"
-    },
-    "study/94s/sentence/36bcead4c63265c6aa9b@36bcead4c63265c6aa9b44c3a936154d960a8162c968db216e8ff8e4e7209494": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "מדובר באנמיה של אי ספיקה כלייתית",
-      "sha256": "51e6492fe364911299e76241f30277edefa84fbfc6b7bd826bd678ebb1fa3c19"
     },
     "study/94s/sentence/37109bc3d88e693b1a19@37109bc3d88e693b1a195b78d57e9203938891dedd6ec0a4334ae3049b2ad2a1": {
       "source": "Hazzard 8e",
@@ -588622,6 +588328,620 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "question/mcq-4adf25ce6341971ebdd52dc8/option/3@1d487e7a2acb168f60b36255f7a193af20605da201d22bb2b92d7ffcb5070a79": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "Unlike in the setting of early",
+      "sha256": "bb977b0e7731336ce750300097629753a9cb871728c71d6ab844d54af5e035fc"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/option/0@57f9b05f35bebdb3809ebf35ba9876c0fa48b9aa7480cc599bf1fe45c218e0db": {
+      "source": "Harrison 22e",
+      "locator": "p. 767",
+      "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
+      "sha256": "12aef4d90983c35726dc0b7a9ec4896a89ea0b9e758707ff0989d02a945b6279"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/option/3@7970681c3fc40bc26e00a52e6b43759db385a0a35a95b8afa1e8f093eeb8e32a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1480",
+      "firstSix": "At last if a hematological malignancy",
+      "sha256": "11d44e17534656e13afb93fd24175d2b2c685c4fffc02927a27fd06b212f2805"
+    },
+    "study/H382s/sentence/0dcfe07c29e1f9765c82@0dcfe07c29e1f9765c82daca32e2d89f6f7fd5b270fb7ac0831e596765e23937": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Drug-induced lupus Hydralazine procainamide quinidine phenytoin",
+      "sha256": "4c820cc4b1e129d5b16db41b95070120365e00a1b7a2c7fbaed56d35b0712cf5"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/opening@78cdafdbb8e5723ab25575ae80f3ab07b4ce046b0f7b0529f3e7c37a8c17cdf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Mastectomy A mastectomy is indicated for",
+      "sha256": "4ed3d1e53ee57b60ae88772b4c8479be1d9fa8bca32b05cf680e7760a7118959"
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/option/0@3704666f3dd81eadac45e89990dd43bb0a2858afa0dafcb4d4d80d704a9d338c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "For example the ESR that rises",
+      "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1610",
+          "firstSix": "The prevalence of RF similarly increases",
+          "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+        }
+      ]
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/option/0@a79904abe386daa1d10f272d2ec3f7def646f1e26c3eb7385cdc37f19574fdda": {
+      "source": "Harrison 22e",
+      "locator": "p. 2945",
+      "firstSix": "Both are comparably sensitive but CCP",
+      "sha256": "3d9f3435760876b46b3be766990ce5d0e09683c1369c5b5a6890221742c47c3e"
+    },
+    "question/mcq-c74de0a0c671ce548b7cd01d/trap@dc97a42d228462dd215c78063dcea96dfd7bfae78b373fd3298aee0b7dfcc7b4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3628",
+      "firstSix": "However LEMS can be further distinguished",
+      "sha256": "df57850cb1bcfeedcd70e07af5480ac9b89ddffaaa0f9f3cebb26c48350039e8"
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/option/3@0868fae871f145ad8e090df66f1e417ed9083e81b15347d54ce62962ecdf6b62": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-e8482e204c5ed512bec605e9/current-practice@f7fd8d70ff3ce3f1005e76053a6809aef52256036bdf8a3e3467fa1954047224": {
+      "source": "guidelines/PubMed-40825204-Pagano-2025-AABB-AMI-transfusion-guideline-abstract.xml",
+      "locator": "section: RECOMMENDATION",
+      "firstSix": "For hospitalized patients with AMI the",
+      "sha256": "9d6a6a67bd7790236d45816da4ca291f337259d6759066ed5c7354a846c84028",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1480",
+          "firstSix": "For the transfusion threshold we generally",
+          "sha256": "aa687096af490559edb85aaf78db97caba45fea36a1736199c85a7417b55cc57"
+        }
+      ]
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/trap@27026173c3ffd3a3eb842b4a0ce568232e296e5bdcbbd37528ce715df4e3b2c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Provided that metastases are not rapidly",
+      "sha256": "a5d002366231d198756c8f99b19568e49d983ae0999c0f5f9f9e1b7f850648e6"
+    },
+    "question/mcq-c74de0a0c671ce548b7cd01d/trap@4fc64769c29ec2f85490cd0e5e52154643095338fd5cb2526eac39bb3d91c199": {
+      "source": "Harrison 22e",
+      "locator": "p. 3628",
+      "firstSix": "However LEMS can be further distinguished",
+      "sha256": "df57850cb1bcfeedcd70e07af5480ac9b89ddffaaa0f9f3cebb26c48350039e8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3628",
+          "firstSix": "However in older adults LEMS is",
+          "sha256": "3c959c5be9afd3bea59b5283a409687d9c9725e4df66d95c5b737317904967d1"
+        }
+      ]
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/trap@4b22af813797b453d26ef3597ae6fe16e0535fb9c79105155b3db7b9dbcbfbcf": {
+      "source": "Harrison 22e",
+      "locator": "p. 764",
+      "firstSix": "Similarly in inflammation high hepcidin levels",
+      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
+    },
+    "question/mcq-e3641c7ad953ca3a3d403746/trap@62c25e1aaf7ea8702b0c13ff8dc706dcfd8813a86890dba12586e82b3edf035a": {
+      "source": "Harrison 22e",
+      "locator": "p. 764",
+      "firstSix": "Similarly in inflammation high hepcidin levels",
+      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/trap@5fa5063c2a43aabdfff4fff80ab266a9890d6f170c61420207495cf8da176807": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2941",
+          "firstSix": "For example the ESR that rises",
+          "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0"
+        }
+      ]
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/trap@066ed73d61ea2df245c507d3aeba7f4418156c8cc001cbf0a03414580c61476b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/trap@2f98f4237c230ef56f08173530d0c3e0ef14fc0f14109bdcdde76b2644b72ade": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Although radiation after breast conservation is",
+      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/option/3@d52cc19322e109c86836bc6df50eb75981ef8b65c43d2bc83bc7ba0f6206e250": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "Use of chemotherapy can be reserved",
+      "sha256": "0c7085d05ed3089371439d7ea3235e7fa02577ec6f0ca4cf1da52f024e179000"
+    },
+    "study/89s/sentence/0ea53f4bf545f9ce49cf@0ea53f4bf545f9ce49cf0c992a8c88f0f968eb66c44cbda4ce4388737d178496": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Chemotherapy may also be a first-line",
+      "sha256": "b4fb09c5f5c2076aa2fffcc0f92943c9c01e72195ec64070b9acd9c7066039ca"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/0@128ac451d61e30e8d29bcb0987f92e01f9ae3fd0934a4ded8fb37450879157bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Criteria that preclude breast-conserving surgery include",
+      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/current-practice@fb31a9a2661901081b2e0b72f316f68cd10054ed549efc3e5f3740730fdb10a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "However a prospective trial has suggested",
+      "sha256": "046e018baeb0532de5e9be0255eea0c9455216ee37e8792c070f8cacebc35a25"
+    },
+    "study/94s/sentence/a84b7cebaf3da327fcdd@a84b7cebaf3da327fcdda3c26169f421a98ff4d32b9ae3a3720e3e2e2664ca1f": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Practice Point 1.1.3.2 Do not assume",
+      "sha256": "bc90cc2550b37fd3fa9223b8e3d174adfe32c3624698bcc93d8d2629a1662fec"
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/option/2@919c9a069b6b75d3d0c1157652d8ba5b478c3c403721b1bdd1ed466998873e3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2888",
+      "firstSix": "HLA-B27 is positive in 20 of",
+      "sha256": "edef874b08aa17a6cc225e53514e15bcfe9c444a6548bba99b14d14b0e57eb91"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/3@df97e98bfec9bae4dcc6174c5acf75fe54f8e8fdd08903c62e4ec1699ce77217": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1402",
+      "firstSix": "Endocrine therapy Almost all patients with",
+      "sha256": "a45c33fd86bceb4cb4b0f151a92b01c81c71e4dfe73c69a565c6e573530f04b4"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/option/0@071f650652c73f849104a1ab5f6b65cebcb842494e9d5df1e6e5ba5c55c097c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 764",
+      "firstSix": "Similarly in inflammation high hepcidin levels",
+      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/option/3@bf960ecb06b0abbb82ae79cec0799adae0210925c9b51f52e05786c02b826e09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "A frequent presentation is progressive macrocytic",
+      "sha256": "2cafedb1093a023ec31812f869aade647b02611550df8ad14d714c178802d37b"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/option/0@87cb0035a7f6b8c1225bbae56c36ac3a4c6ebb784f38402435abd8834a3792d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "Use of chemotherapy can be reserved",
+      "sha256": "0c7085d05ed3089371439d7ea3235e7fa02577ec6f0ca4cf1da52f024e179000"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/1@c56b20cf2db84e3105cbcc5320c6868957ca27051f8495a44581457b4436b682": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Although radiation after breast conservation is",
+      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
+    },
+    "question/mcq-e99608483295f8c27035046e/option/0@cd5b7f16a1ea300b2c7b0833e4d34cb56ed0cd48fc9da50ffac64714ee3bb1d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "High-risk lesions require wider margins to",
+      "sha256": "12122a3a8ad0b4149a0310505a8957739fbad10f079b21fed2a73c7c57a12cdf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1460",
+          "firstSix": "High-risk lesions are usually treated with",
+          "sha256": "29eb438d3ccbeb2a1ecb281dc085170460cfb15e3d50dafc683f3e19934bd984"
+        }
+      ]
+    },
+    "question/mcq-c74de0a0c671ce548b7cd01d/option/0@d75e83f5116638bdec31aa326838de6a38b8c7fdf125b3ece61624aa0b928b16": {
+      "source": "Harrison 22e",
+      "locator": "p. 3626",
+      "firstSix": "Deep ten don reflexes are typically",
+      "sha256": "28868dd824c5a126e657c90941ecceafa0aa1e4643a4eae160161a430c377c79"
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/opening@76178951f08d74a030442865a088c377d6cd86b1f09f74d382445188003e8913": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Other substances associated with DIL include",
+      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/2@ceee6086f72ec69fdc9822b1ce40b7c2757a07b39d9a1cbd2035df97de588628": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "מי מממן בדיקת ממוגרפיה נכללת במסגרת",
+      "sha256": "1af8fc9bfc043d8ef24c676aae5d5250387de7980669b9347fc12da9977a1405"
+    },
+    "question/mcq-c74de0a0c671ce548b7cd01d/option/0@13c6363c8fb49681774d14a7b7324f9124c3943e4f3f2f784ea9570cf4385fc5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3628",
+      "firstSix": "However in older adults LEMS is",
+      "sha256": "3c959c5be9afd3bea59b5283a409687d9c9725e4df66d95c5b737317904967d1"
+    },
+    "study/89s/sentence/3392effc18b34d1ec1b6@3392effc18b34d1ec1b6adc68178b981da91c13fa53b321537bef57326828046": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "Unlike in the setting of early",
+      "sha256": "bb977b0e7731336ce750300097629753a9cb871728c71d6ab844d54af5e035fc"
+    },
+    "question/mcq-e8482e204c5ed512bec605e9/current-practice@5890feae8885b212beacb1299425cfe5d3b017a7fa120b0e5f223f2921d95efb": {
+      "source": "guidelines/PubMed-40825204-Pagano-2025-AABB-AMI-transfusion-guideline-abstract.xml",
+      "locator": "section: RECOMMENDATION",
+      "firstSix": "For hospitalized patients with AMI the",
+      "sha256": "9d6a6a67bd7790236d45816da4ca291f337259d6759066ed5c7354a846c84028"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/current-practice@d1cbce998df671c1b231df644086845eedd961c46e17a5a66853bc5a33b40a44": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "However a prospective trial has suggested",
+      "sha256": "046e018baeb0532de5e9be0255eea0c9455216ee37e8792c070f8cacebc35a25"
+    },
+    "question/mcq-e8482e204c5ed512bec605e9/option/0@c2ab60c0e82173677b91cd67056e417950f4d8afba1c3695b303013944609a7a": {
+      "source": "guidelines/PubMed-37824153-Carson-2023-JAMA-AABB-red-cell-transfusion-guideline-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In accordance with the restrictive strategy",
+      "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/option/3@02777d178c06d42a0dd5da8c9fae674fcf05f9f8a2d24a2d526b37b3c5649da8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Sequential single-agent therapy as opposed to",
+      "sha256": "6846e8d1ac29d84655ac6a6f1b6808cc64456eb7cc5d142e3fd3e496efb51875"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/option/0@45dbc4c68aa91c76f81062b547dd1b29e3345ef618980e02f6e2a7b592d042ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1480",
+      "firstSix": "In situations when oral iron does",
+      "sha256": "5b4e1c483cd2c23fb1b5454942d6c5431e37baf36930c2fd3d846ff6808fccf2",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+          "locator": "PDF p. 46",
+          "firstSix": "Therefore i.v iron is usually not",
+          "sha256": "3074e961fb41f449b80324f037834bceb24489d91de123eace9ca062bd1b0903"
+        }
+      ]
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/option/2@30fe28296b2be95bda86309d3b3fb277d3741708570fb7397db94684963868f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2884",
+      "firstSix": "Presence of SpA features IBP inflammatory",
+      "sha256": "f4044ccc1a44344e6ed24cd82924e30673700b45f74b60c6042599ff1a017941"
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/trap@ee848cbaef5cd8d394cdbcc3a99f32838afa4f438a1022fac04f013a7c93441f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+    },
+    "question/mcq-e3641c7ad953ca3a3d403746/trap@161a5bec96f1a1c9661df45c429fd1b6a48a95f4b07f9ffbe8ac8a07c648a4a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 767",
+      "firstSix": "ANEMIA OF INFLAMMATION Anemia of chronic",
+      "sha256": "58855a2b5ce9df58adb624e5149783f24e6991b09f506483211e1eb05cd13128"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/trap@affa3dd4896a2641217017d5e40438cdb29a3ae498f3e389ad3b43d82c76c557": {
+      "source": "Harrison 22e",
+      "locator": "p. 764",
+      "firstSix": "Similarly in inflammation high hepcidin levels",
+      "sha256": "3892cd3c5a39f3318c372518c7db646e37a55dd3fc2f3e2149cb39bf84b750c9"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/trap@15d7ebbeaf594099bdbc355b0d4e6b551d0ea97092339c057bbd316f3d1fc1ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Although radiation after breast conservation is",
+      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/trap@66c170fbedaed71362ab71610656a1c50296f615edcb5b613d1d0db1fdd83eaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1396",
+      "firstSix": "These data suggest that breast cancer",
+      "sha256": "bca3e73f0b314b7d63dc19e86e1b9551d26771984f0e8d19dfeeab1ac59541a8"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/trap@bb126a322639f3b3f718c2e0f0e578468798dd489f2b167e023c04a12eb800c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Provided that metastases are not rapidly",
+      "sha256": "a5d002366231d198756c8f99b19568e49d983ae0999c0f5f9f9e1b7f850648e6"
+    },
+    "question/mcq-c74de0a0c671ce548b7cd01d/trap@0bed1f99bdf5f91085bd5c52fe233a17229641ede11db67833bb99b51d96e5a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "TABLE 459-1 Diagnosis of Myasthenia Gravis",
+      "sha256": "01740ccba6f2e22acb0129651c887f16b8066790b1643b4d3473a1627c943fc3"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/1@f916bcff43deb29b36ac5bcd34e0b74402badfae06879d56e8ca6f7b2e2ff825": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Although radiation after breast conservation is",
+      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/opening@76c56a73a25eb80d7cc4aae7c20d017a4fb6d6866e506829b23912114731228f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Chemotherapy may also be a first-line",
+      "sha256": "b4fb09c5f5c2076aa2fffcc0f92943c9c01e72195ec64070b9acd9c7066039ca",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 640",
+          "firstSix": "Use of chemotherapy can be reserved",
+          "sha256": "0c7085d05ed3089371439d7ea3235e7fa02577ec6f0ca4cf1da52f024e179000"
+        }
+      ]
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/opening@72e9b9831ded194788718c03448ecd2a17ef070fd6222bf3cd8128661fd0a91c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "For healthy older patients at high",
+      "sha256": "2794fea89b986bc9f4fb0928167a8a3965ff4054e48f63b4074b7978edd23b25",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1400",
+          "firstSix": "Criteria that preclude breast-conserving surgery include",
+          "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
+        }
+      ]
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/0@b15ed99178bb9cd96a255ce368b5b14dcbb434af3b07222193b410a65fb360cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Criteria that preclude breast-conserving surgery include",
+      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
+    },
+    "study/89s/sentence/f17e3d3abac9d38c69af@f17e3d3abac9d38c69af80cbe955277b07eeadec824c008a0fb46d47e0c9c086": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1405",
+      "firstSix": "Mammography is an exception and in",
+      "sha256": "31e0f616b1f183dcefa803a640b19333cb77f85c17645a6d56a08308344a078e"
+    },
+    "question/mcq-e761fdbaf9a3e692c91a5d37/option/1@ad890cbb475e92b0aa8839bedeedb9b0d81aefec1b7e64c8a6f65b61831ce414": {
+      "source": "guidelines/NCI-reproductive-history-and-cancer-risk-fact-sheet.html",
+      "locator": "section: Are any pregnancy-related factors associated with a lower risk of breast cancer?",
+      "firstSix": "Women who have given birth to",
+      "sha256": "0ace02f663e8ab3b8662a2f4e2e1b6bb6701892674b4604699671e63bf510db7"
+    },
+    "question/mcq-5967f5970f29d909cde6fe19/option/3@87894625e04670722fccff406b31583a8f4ce60edc714142c4b2354f59b2be7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "A frequent presentation is progressive macrocytic",
+      "sha256": "2cafedb1093a023ec31812f869aade647b02611550df8ad14d714c178802d37b"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/2@89069250816d11e972377438d0a364ed763ad2dddcd3c431b4d06f7fe76c0ec1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "study/89s/sentence/ec7c8f96b32bdf521251@ec7c8f96b32bdf5212517be54e2fd21fc38ae4582df25cd7fcf1fa7de8879296": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "However a prospective trial has suggested",
+      "sha256": "046e018baeb0532de5e9be0255eea0c9455216ee37e8792c070f8cacebc35a25"
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/opening@2f715a50cf550a111c98798172fffa7fc978c8ad0e929fed38635654e03bae28": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2835",
+          "firstSix": "Other substances associated with DIL include",
+          "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
+        }
+      ]
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/option/0@4db1a1531ab6ad188596a40fe45b463a0df1393050a605e6b7556a62c18770f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Other substances associated with DIL include",
+      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
+    },
+    "study/89s/sentence/da415378436b513ce76e@da415378436b513ce76eff94bf3b8f447cc32d1368dc1b39b7c8a88e37af3ffb": {
+      "source": "Harrison 22e",
+      "locator": "p. 640",
+      "firstSix": "However a prospective trial has suggested",
+      "sha256": "046e018baeb0532de5e9be0255eea0c9455216ee37e8792c070f8cacebc35a25",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 640",
+          "firstSix": "Use of chemotherapy can be reserved",
+          "sha256": "0c7085d05ed3089371439d7ea3235e7fa02577ec6f0ca4cf1da52f024e179000"
+        }
+      ]
+    },
+    "question/mcq-e8482e204c5ed512bec605e9/option/0@a9400553af5b9f8260fe14a5165040409b48e481d9d690335764b9231159f0d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1480",
+      "firstSix": "For the transfusion threshold we generally",
+      "sha256": "aa687096af490559edb85aaf78db97caba45fea36a1736199c85a7417b55cc57",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37824153-Carson-2023-JAMA-AABB-red-cell-transfusion-guideline-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "In accordance with the restrictive strategy",
+          "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
+        }
+      ]
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/option/3@cc534218c4765315cb6cb7b09e70d0c07136467fbd44eabc1448621c73605cf7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Other substances associated with DIL include",
+      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
+    },
+    "study/89s/sentence/b1ed2eef63a693c25e19@b1ed2eef63a693c25e1934aed7f93e5a787d21cda46bcc2f04193f4256cecfd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Sequential single-agent therapy as opposed to",
+      "sha256": "6846e8d1ac29d84655ac6a6f1b6808cc64456eb7cc5d142e3fd3e496efb51875",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 640",
+          "firstSix": "Unlike in the setting of early",
+          "sha256": "bb977b0e7731336ce750300097629753a9cb871728c71d6ab844d54af5e035fc"
+        }
+      ]
+    },
+    "question/mcq-0102d7d6e5b1cbbe232c2184/option/2@5d87ba4968323bd4f9dfd22ad2ce4653a54f2c54e88a9023dd1b68edbdd7f906": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "a J a na Trauma/fracture Low",
+      "sha256": "9f3286a52c5ac03aaea041fe550962de3d159d577bb41c6b0bca93df8de332ef",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2888",
+          "firstSix": "While patients with PsA have i",
+          "sha256": "7273db6e32bfcb0e92ca12da0dc399fee747ac8d42f177e07f537f1c2c1fe010"
+        }
+      ]
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/3@d57850f06e6866ff69423e406d8de019f6b9644d07dfc877d8fa505703d1df50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Postoperative adjuvant irradiation is generally recommended",
+      "sha256": "2adc40951d2e2e27fee47323a52f56169dee21bf188c3ba20fe1720cde383f48"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/0@625084aca4d476fa7237c2b69d629baa96c7698a1b4a74210209d1e4767848e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1395",
+      "firstSix": "The incidence of breast cancer like",
+      "sha256": "3ebc63095ca82b1c6c712d37f9e024929533429bfe8deb5fa1189ad6b1a4382d"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/opening@3471f8a4b2f01431bf7e2caf4b692058908b0f08eba261d45a0a5b5b45289a18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Chemotherapy may also be a first-line",
+      "sha256": "b4fb09c5f5c2076aa2fffcc0f92943c9c01e72195ec64070b9acd9c7066039ca"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/1@de0292a0220f977eafa5f33080c85920b8eb5227babe49cc905f1ee2d8cbcfa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1396",
+      "firstSix": "Mortality from breast cancer however is",
+      "sha256": "186652e3b165eedcc7279e915b9e3d6e9ba6bbe4f6ba87f59d5666a4d39e851d"
+    },
+    "question/mcq-e99608483295f8c27035046e/option/0@31661d5256427e5561de30d7b043de26d6c5ee571ccbc2679c02d00b4f607787": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "study/94s/sentence/5238324db3c2816d4838@5238324db3c2816d48385bf261335617afa30e729c96fd1736c0eec6f1592415": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "מדובר באנמיה של אי ספיקה כלייתית",
+      "sha256": "51e6492fe364911299e76241f30277edefa84fbfc6b7bd826bd678ebb1fa3c19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1294",
+          "firstSix": "Thus the anemia seen with kidney",
+          "sha256": "7c2609a917eb6563b511f7855aca423d081ff64f91e681d524f93347600eb8bf"
+        }
+      ]
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/3@43682832f7b268d4b7415da595b7b51561aa6e55f0491476a184fb96392b25b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Harms of breast cancer screening Among",
+      "sha256": "b6252f9c52399b735129ac2c629a7e0c65aa3b99551799c992afdeda466d4413"
+    },
+    "question/mcq-e761fdbaf9a3e692c91a5d37/option/1@0fcd2029cac948f080bce1c89dc67a3f4be70598368809be7c36f04eea032975": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1396",
+      "firstSix": "genetic predisposition early menarche late age",
+      "sha256": "0354cf38c16c642a0aafc30d657dad13b93c14542fe9d0f45f4c261a92900d79"
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/option/0@6d2e926f9833d3baadd85632b158bfd24e750029f6f9128255b4db64aad462ae": {
+      "source": "Harrison 22e",
+      "locator": "p. 414",
+      "firstSix": "In many patients with SCLE drugs",
+      "sha256": "a6a0fa41ded567b46d5a8951dd3aa1d628dca3b1fafb3b0a2f239e17631df258"
+    },
+    "question/mcq-e3641c7ad953ca3a3d403746/trap@464d25665c7833009b6ac0606a961e18635a3dbdf50bd99a3153fc0e2870e6d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Hemoglobin levels often fall after major",
+      "sha256": "aaef83cb5b06d917fabe6842c476d96ca67a831641ffa9473885afe62e8f5140"
+    },
+    "study/H382s/sentence/f5af7ed2681f50893204@f5af7ed2681f5089320457b7f35da13b3990b4217323fa39b0638e05228a7d71": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Other substances associated with DIL include",
+      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/2@d10aaf26ae61e991ad5aef02c0817fd2f8ec8e07736f5fd3172cce02c9776b44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "question/mcq-0d8068fdc74c058fbd18d6e2/opening@1634314221b5f96f832ab3a67054f1e0b2f156f08077d4e2d840083889c3ceee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1459",
+      "firstSix": "Clinical presentation varies but most often",
+      "sha256": "557305d0b771a4667ace5398c2ea30551e0113a3b6e048d1e30f0f99f04a688a"
+    },
+    "question/mcq-0d8068fdc74c058fbd18d6e2/option/1@1896b18206ae956cd479593f8e32602ddc52a03320365ae276938617cec53799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1464",
+      "firstSix": "C stands for color since the",
+      "sha256": "1898df1439a37ae3adef9a0f924947fbb3f2af19f62627bb8ebc253b5afa97c5"
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/3@fed5b74e72a8d97b00f7cb058b6cc7c41d4934f2deeb6f851cc90124d6763320": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "question/mcq-4adf25ce6341971ebdd52dc8/option/0@16d03a64b01db80cd1a31e2c7d65916ac97665ad464a98605c0b8492ae2c7e80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Provided that metastases are not rapidly",
+      "sha256": "a5d002366231d198756c8f99b19568e49d983ae0999c0f5f9f9e1b7f850648e6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 640",
+          "firstSix": "For the uncommon patient who presents",
+          "sha256": "d4c7dcf9352ece89b296c63828454d3bad3beb0c67e8b70a60d81c14027c225d"
+        }
+      ]
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/1@a5dc0efde4b31957ed5f3b2e5b7f8294a6b45747e20e8f40e5b422c4e488c4f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1396",
+      "firstSix": "These data suggest that breast cancer",
+      "sha256": "bca3e73f0b314b7d63dc19e86e1b9551d26771984f0e8d19dfeeab1ac59541a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1396",
+          "firstSix": "Mortality from breast cancer however is",
+          "sha256": "186652e3b165eedcc7279e915b9e3d6e9ba6bbe4f6ba87f59d5666a4d39e851d"
+        }
+      ]
+    },
+    "question/mcq-754300e4e14e133ec8506c3d/option/0@11bd177f9df102be6eb34450e61ead17ed63ffc8664027d4a02c5874471f84cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
     "study/90s/row/453af4903be2f66d0af7@453af4903be2f66d0af7521835582d574f65786fef2d94be364e0110411fca18": {
       "source": "Hazzard 8e",
       "locator": "p. 1412",
@@ -625445,8 +625765,8 @@
       "change": "73a1d13a3041c43933119d2ca4189660c9836149a7bb8e1cd593d4ad5473f22d"
     },
     "question/mcq-0102d7d6e5b1cbbe232c2184": {
-      "issue": "explanation-contrast",
-      "change": "75487a0cc1478435db0fc075ae47f4cfb1c533de8d150e8ff2cd69b94c44da8d"
+      "issue": "t17-2712/s1/mcq-0102d7d6e5b1cbbe232c2184",
+      "change": "926c01b8885b0897c4cfa13332d34e37dc35238f51b48e433d021c6c5233776e"
     },
     "question/mcq-0107ec2e60a7235cc9216189": {
       "issue": "explanation-contrast",
@@ -626877,8 +627197,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-0d8068fdc74c058fbd18d6e2": {
-      "change": "f0e3982848d6068be8c08d1291ee1849633f1eabc0525afe7447fda8edeae69d",
-      "issue": "explanation-contrast"
+      "issue": "t17-2712/s1/mcq-0d8068fdc74c058fbd18d6e2",
+      "change": "bdade5a6389d70444b2e3aa47782438bc1601b386bf9ee98c513ba3879f59f76"
     },
     "question/mcq-0d87162f0849fdb1142251f0": {
       "change": "8832afff017ba95fb4920c1a63a1719e936caba6336677bb86f927eccd84bfc6",
@@ -633537,8 +633857,8 @@
       "change": "89bc7d1a2be8fd355eeb46398a4a15d22f3dc9b37b1e77685ad06a3af7bf3948"
     },
     "question/mcq-4adf25ce6341971ebdd52dc8": {
-      "issue": "explanation-contrast",
-      "change": "2e73e5e41672ea9b5d72afc9e3f1a4ad7649b412244c66880b0c21080f6d71b2"
+      "issue": "t17-2712/s1/mcq-4adf25ce6341971ebdd52dc8",
+      "change": "44987c2c749d0601b52667accd2322d620af855360a91e5127890ec92119425e"
     },
     "question/mcq-4afc412b33ecf3fcbf96a26a": {
       "issue": "explanation-contrast",
@@ -635209,8 +635529,8 @@
       "change": "4ba424464efce8abab053022cf15e84e23233a6bcfa9e56fb3f8c1c2253c6ad9"
     },
     "question/mcq-5967f5970f29d909cde6fe19": {
-      "issue": "lost-facts-2612/mcq-5967f5970f29d909cde6fe19",
-      "change": "c2ea403020ae3d3b61376577d112e10c905dcded374303568faae3fbc6c1bde4"
+      "issue": "t17-2712/s1/mcq-5967f5970f29d909cde6fe19",
+      "change": "d210f281b2d9ab8fda5e81b39227d128b1a809c6d25a2f4a2c28e1a1c116844b"
     },
     "question/mcq-5979d685bba983cb32e90749": {
       "change": "63debd7d959fb953ad02a23af103946b61bde30a53da97d5114fcf3b670a1aa8",
@@ -638201,8 +638521,8 @@
       "change": "27a4a4f690277744f6ee0882bc6f292403dcdf2d7331829d8ff44e2479f1548b"
     },
     "question/mcq-754300e4e14e133ec8506c3d": {
-      "issue": "explanation-contrast",
-      "change": "e662d6c77d09d44e749ae23ffe32b312e9997851b202addca315ac33fb166620"
+      "issue": "t17-2712/s1/mcq-754300e4e14e133ec8506c3d",
+      "change": "8594689ab5161db7dae62796213615addb4bef8ce8db4bb5659bcb59a6a7b63c"
     },
     "question/mcq-754c2867fe864109de5d9bba": {
       "change": "68ba6eac0dae659fa3b3e97f28fe02dad159aa75419cbbcc5b9f65c93742f950",
@@ -643541,8 +643861,8 @@
       "change": "ab726cb77bcfff773c6e335a5be2b9417f24ba24e9d28004bc1807a958307463"
     },
     "question/mcq-a71b7ae51235fd1aa80e4961": {
-      "issue": "lost-facts-2612/mcq-a71b7ae51235fd1aa80e4961",
-      "change": "8003548c5a7ad577d30bf2826e4bb41d6ec3f4e3fac36066da10e26a7c512d18"
+      "issue": "t17-2712/s1/mcq-a71b7ae51235fd1aa80e4961",
+      "change": "20aacbae8ddcf73093271a83a68bf19e26f0810441622ace8dcec39fc77c4894"
     },
     "question/mcq-a7281baa9e47a1ae8a80819e": {
       "issue": "explanation-contrast",
@@ -644309,8 +644629,8 @@
       "change": "068ce269de38a0b1a191a7211d65605599cc14d830017653be64e12a5c66f65e"
     },
     "question/mcq-aea8e8560da00e1606d6e0b1": {
-      "change": "10192e7217940f9c2cad462d49c5dc0fef21bdd5fd679369389562a72a70d77b",
-      "issue": "explanation-contrast"
+      "issue": "t17-2712/s1/mcq-aea8e8560da00e1606d6e0b1",
+      "change": "cfcc15ab60927bf3dfe51f57329554625c2dcedbbab06f8a9158d02df788cf3d"
     },
     "question/mcq-aeac31ca62252849619140d3": {
       "issue": "explanation-contrast",
@@ -646865,8 +647185,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-c74de0a0c671ce548b7cd01d": {
-      "issue": "official-explanation",
-      "change": "f32c80b73f6c66185883787abb39b79fe11e307e67e5f5afb1a0089fc9d321ae"
+      "issue": "t17-2712/s1/mcq-c74de0a0c671ce548b7cd01d",
+      "change": "13e3935b907545d5092a71dc4b547e99b1b8365dbce95462ca106ed497a41070"
     },
     "question/mcq-c754381222bdc39bc104bb3f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -649761,8 +650081,8 @@
       "change": "78040e759a39e70531ac59325d456dcdd4d1ab805fc1f497f8d7a9110e5c8662"
     },
     "question/mcq-e3641c7ad953ca3a3d403746": {
-      "issue": "explanation-contrast",
-      "change": "a9c23ad6261391ca230eeb79bfe468d45146b17f10284fe9fb0f401b4c0877b5"
+      "issue": "t17-2712/s1/mcq-e3641c7ad953ca3a3d403746",
+      "change": "31208b475029493f220e1567b6dffc3e00d436d84574ba401dfcdcb1de2e57d0"
     },
     "question/mcq-e3682940da67f696841ee7d2": {
       "issue": "t1-2612/s99/mcq-e3682940da67f696841ee7d2",
@@ -650269,8 +650589,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-e761fdbaf9a3e692c91a5d37": {
-      "issue": "explanation-contrast",
-      "change": "3f69ed4549f94df8490f74d34cdafc9a3596949755dffd75acb0b26a34b49549"
+      "issue": "t17-2712/s1/mcq-e761fdbaf9a3e692c91a5d37",
+      "change": "807100c1cdcc356ba4aa7962a05c4cbec93c493bed41a7f524f66ca18b410114"
     },
     "question/mcq-e76705078ad7c7d2b4ee2abd": {
       "issue": "explanation-contrast",
@@ -650361,8 +650681,8 @@
       "change": "9481f7eb46ab0b363ed3bbe9070ecddb79a9f2fd1158ef37eac95971268ac4fd"
     },
     "question/mcq-e8482e204c5ed512bec605e9": {
-      "issue": "explain-2612",
-      "change": "4c2ba8c896e5ed809b5c8a432db36097ad0dfe8bc05acd81805118298521d230"
+      "issue": "t17-2712/s1/mcq-e8482e204c5ed512bec605e9",
+      "change": "efcb8461d84868505ccad7d9cd63c4f869596f34b05380242fba2cccc488a4e9"
     },
     "question/mcq-e8573ac68f956ee7f23de459": {
       "issue": "B8-mcq-e8573ac68f956ee7f23de459",
@@ -650505,8 +650825,8 @@
       "change": "95c9f74198a770707e5ba32be5029011f7634784d7d21b53efbd3676da357264"
     },
     "question/mcq-e99608483295f8c27035046e": {
-      "issue": "explanation-contrast",
-      "change": "f8493002d89e08b364db3033081fbcf1604980c39d1302c852fd378b6fb875e8"
+      "issue": "t17-2712/s1/mcq-e99608483295f8c27035046e",
+      "change": "808ddf7c4da76c9131af466c08129a74066c3768c52c69ea66da3c6c96682f01"
     },
     "question/mcq-e996e9c780915e57fd5153f7": {
       "issue": "explanation-contrast",
@@ -659285,8 +659605,8 @@
       "change": "00e44d1b5c36163898bab9f963fdf5444fcf9aff09b075b137f2e179ef38da3f"
     },
     "study/89s": {
-      "issue": "lost-facts-2612/89s",
-      "change": "937e3416b379ad307429ebd00b3e838ab04d3593134bdddf4da41f3b2f2620ab"
+      "issue": "t17-2712/s1/89s",
+      "change": "254bda8a2a3d7eaac534b384334ec09cafaf025b9fb9673d37b31ec317d8b3da"
     },
     "study/8s": {
       "issue": "lost-facts-2612/8s",
@@ -659309,8 +659629,8 @@
       "change": "f47708d563a5e9e879934c511afe34e47c67f0b3608fb4593c522ca3a156e623"
     },
     "study/94s": {
-      "issue": "U1b-dose-CKD-oxygen",
-      "change": "00c16aa7cf9cf4db2fe04f54f828eaa317582f40288dd083ce174c6c7b820991"
+      "issue": "t17-2712/s1/94s",
+      "change": "b6f70e02b0975a96262fd8d04fd6faec38b25792527f5e9f9072cc759256af02"
     },
     "study/95s": {
       "issue": "t15-2712/s95/95s",
@@ -659481,8 +659801,8 @@
       "change": "91b907e25bdebff70553e8ff942269919da7727163579021f8d8920c0cb7c438"
     },
     "study/H382s": {
-      "issue": "C58",
-      "change": "13876fdecc008c1d3557f8856ec62ff69f531085137c7745f8e74f48b8b679ea"
+      "issue": "t17-2712/s1/H382s",
+      "change": "d09960ec280b75693a5aead0f3f10965370676fbdacfa91670fce91d691fe4c0"
     },
     "study/H384s": {
       "issue": "U2-H384s",

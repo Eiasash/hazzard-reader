@@ -252,6 +252,10 @@ Start hormone receptor-positive disease with endocrine therapy unless visceral d
 
 Choose chemotherapy first for visceral crisis, endocrine-refractory disease, or triple-negative tumors. Sequential single agents match combinations in survival with less toxicity, though patients declining chemotherapy may choose endocrine therapy. Single agents produce responses in 20% to 30% and combinations in 50% to 70%, lasting on average 6 to 12 months; later salvage responses are generally low and brief.
 
+In a visceral crisis, where the tumor must shrink fast, a combination may be used<span class="study-source-link"> (Harrison 22e, p. 640, 2025)</span>.
+
+> Current practice (not the book): Exam: chemotherapy comes first when visceral metastases threaten life or grow fast. Now: fast growth alone may no longer call for it. One trial suggested the same survival with endocrine therapy and a CDK4/6 inhibitor, and chemotherapy can be kept for disease that threatens life, such as impending liver failure. <span class="study-source-link">— Harrison 22e, p. 640, 2025</span>
+
 ### Bone protection and chemotherapy tolerance
 
 **Protect bone and palliate focal symptoms.** Palliative radiation relieves localized symptomatic lesions in bone, brain, skin, or lymph nodes. Bisphosphonates or denosumab inhibit osteoclasts and substantially reduce skeletal-related events such as pathologic fractures. Before cancer-dose denosumab correct hypocalcemia, then give calcium and vitamin D and monitor calcium, especially in the first weeks<span class="study-source-link"> (Xgeva label, 2026)</span>. The risk of severe hypocalcemia is highest with creatinine clearance below 30 mL/min or on dialysis<span class="study-source-link"> (Xgeva label, 2026)</span>.
