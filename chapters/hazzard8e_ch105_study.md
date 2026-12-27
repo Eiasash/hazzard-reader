@@ -369,7 +369,7 @@ Vaccination against influenza and pneumococcus is recommended for all adults age
 
 Old and frail patients respond less to a vaccine. Still, vaccinated patients have fewer infections, complications and deaths than unvaccinated ones, and in an institution herd immunity protects the others.
 
-> Current practice (not the book): Exam: PCV13 first, then PPSV23 at least 8 weeks later. Now: in Israel, a single dose of PCV20, at least 1 year after any earlier PCV13 or PPSV23. <span class="study-source-link">— Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>
+> Current practice (not the book): Exam: PCV13 first, then PPSV23 after 6 to 12 months. The shortest gap is 8 weeks. Now: in Israel, a single dose of PCV20, at least 1 year after any earlier PCV13 or PPSV23. <span class="study-source-link">— Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>
 
 The vaccines against COVID-19 and RSV have their own chapters<span class="study-source-link"> (<a href="?chapter=11#p165">Chapter 11</a>, <a href="?chapter=108#p1733">Chapter 108</a>)</span>.
 
@@ -562,7 +562,7 @@ In about 95% of cases, immunity halts replication around 3 weeks. This establish
 | Treatment failure | No stability after 3 to 4 days, or worse within 72 hours.<br>Frail patients may need up to 7 days to stabilize.<br>Mortality rises fivefold. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a>, <a href="?chapter=105#p1690">p. 1690</a></span> |
 | Pneumonia Severity Index (PSI) | 30-day mortality: class III (71 to 90 points) 2.8%, class IV 8.2%, class V (over 130) 29.2%.<br>Admit from class III. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> |
 | Who needs intensive care | One major or three minor criteria of the American thoracic and infectious diseases societies.<br>SMART-COP 7 or more: very high risk of needing vasopressors or respiratory support. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a></span> |
-| Pneumococcal vaccine | Book: the 13-valent first, then the 23-valent at least 8 weeks later.<br>Now in Israel: one 20-valent dose, at least 1 year after any earlier one. | <span class="study-source-link"><a href="?chapter=105#p1690">p. 1690</a></span> |
+| Pneumococcal vaccine | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose, at least 1 year after any earlier one. | <span class="study-source-link"><a href="?chapter=11#p165">Ch. 11, p. 165</a>, <a href="?chapter=105#p1690">p. 1690</a></span> |
 | Treating active tuberculosis | Four drugs for 2 months, then isoniazid and rifampin for at least 4 more months.<br>Pyridoxine 10 to 50 mg/day if at risk of neuropathy. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
 | When tuberculosis needs 9 months | A cavity with a culture still positive after 2 months.<br>Or no pyrazinamide in the first phase. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
 | Treating latent tuberculosis (LTBI) | Older adults: generally only if the skin test grew by 15 mm or more after a negative one.<br>Isoniazid for 9 months. Rifampin for 4 months for isoniazid resistance or intolerance. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a></span> |

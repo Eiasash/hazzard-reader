@@ -23315,18 +23315,6 @@
       "sha256": "7737025b3506dabfeb4e0ca3d0044e8d6a8155c49a7dec6122ede6953afcbf16",
       "source": "Hazzard 8e"
     },
-    "question/mcq-0bb518af51e4c54d65f5c097/option/3@9d8cb3d4acf9973415b889cd3bc3b58f55d7b54090d00a5dd00739640b86e5cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "Finally it is known that colonization",
-      "sha256": "cb54dceacfcc4a878bead21ffa4b80ec793b1e94ee94eed195eebb712d310054"
-    },
-    "question/mcq-0bb518af51e4c54d65f5c097/option/3@e019bf496e695460c4a14d5a1923ada7de804fd00d53af6db5095b8a0015e039": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "Finally it is known that colonization",
-      "sha256": "cb54dceacfcc4a878bead21ffa4b80ec793b1e94ee94eed195eebb712d310054"
-    },
     "question/mcq-0bb518af51e4c54d65f5c097/trap@a8a7eb7536b7130ce5401c1b3f0b240f9fe445182635dba45a171bafb9c96b44": {
       "source": "Hazzard 8e",
       "locator": "p. 1690",
@@ -72968,18 +72956,6 @@
       "firstSix": "Nondihydropyridine calcium channel blockers slow conduction",
       "sha256": "c7a5e0de8a6eb58fd11b5dbcecaf633efd30fd9833de6b89a2f5cb9bb92e42d4"
     },
-    "question/mcq-3877d8bf6c827ba155cc74d5/opening@635dde51934aad08655bd51d303e0bf1dc9acfd983cdbf01f1cea8c228913e58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "This microorganism should be suspected in",
-      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
-    },
-    "question/mcq-3877d8bf6c827ba155cc74d5/opening@ced42d4b29504a61ad2b212bfc2c998477202b7ec767a38e6f868cbea42c7513": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1688",
-      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
-      "sha256": "bcf63cbded3c498a97b4548135f717bbcda9b3862aca874f59dc8b774587fee2"
-    },
     "question/mcq-3877d8bf6c827ba155cc74d5/option/0@cd7b7c58a69dd3045e7b218aaeb8084fbdb5cff253654c07c36ffe83adc21858": {
       "source": "Hazzard 8e",
       "locator": "p. 1688",
@@ -72993,12 +72969,6 @@
       "sha256": "bcf63cbded3c498a97b4548135f717bbcda9b3862aca874f59dc8b774587fee2"
     },
     "question/mcq-3877d8bf6c827ba155cc74d5/option/1@d4436f6db70ad23d1605302cbe11184d93a40bba1d8718c0ec1c978ccda336fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
-      "sha256": "8daf936398862672f527e6b338cf18e5aaaed597386f8a6c0ea9fd34fdcaf81e"
-    },
-    "question/mcq-3877d8bf6c827ba155cc74d5/option/1@d9dd307a8a3d49e48b44e3b66cab9435a0e7e6969fae66d61556ffcbeb14d874": {
       "source": "Hazzard 8e",
       "locator": "p. 1683",
       "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
@@ -145651,12 +145621,6 @@
       "firstSix": "In addition other issues should be",
       "sha256": "81bde818c241805dc863e38a3d71066a05cf23c8509ea4a92946ef009aa84b35"
     },
-    "question/mcq-77cd058ab91332515a340950/option/0@25cfe3db397118b90c8bd25b830dc9e15543a74a7017a0918915a2e013c8e07d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1686",
-      "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
-      "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
-    },
     "question/mcq-77cd058ab91332515a340950/option/1@1ce19cd8cc647fa807e65fbd8cabddc5aa233c2d4dd8a137a3cb985ad2f0a7f1": {
       "source": "Hazzard 8e",
       "locator": "p. 1685",
@@ -150654,12 +150618,6 @@
       "locator": "p. 1690",
       "firstSix": "Isolation of a causative organism should",
       "sha256": "a3a5cb9510f60d0956f1c3c17c3a006df49e74193cf4a4e19fda7f6687fc5844"
-    },
-    "question/mcq-7baadb1e7f36e8d8d3bc63a7/option/3@1ea72961f8eb5689d2f61f33fe55fc6590393e4a1eeaab200fe00ac75f3ff8ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1688",
-      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
-      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
     },
     "question/mcq-7baadb1e7f36e8d8d3bc63a7/trap@ae4d30c06e42f61a5db6dabb85da93a4e891e68884757a35fbc2dc50d4d24e69": {
       "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
@@ -186263,12 +186221,6 @@
       "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
       "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
     },
-    "question/mcq-9c1d5d8d13688e7d73482691/option/3@84630cd532e9e2ed9e3c8ae6150794ec3a6a0d4313d5c98ad3b7184d298c7318": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1688",
-      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
-      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
-    },
     "question/mcq-9c1d5d8d13688e7d73482691/trap@49382568a927c05ad66db6d89ff2e4954364cfdddfb522806c6793b6a9c2c295": {
       "source": "Hazzard 8e",
       "locator": "p. 1688",
@@ -198281,12 +198233,6 @@
       "locator": "p. 1686",
       "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
       "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
-    },
-    "question/mcq-a755639ae8845f1d1ee36a9e/option/2@6f922988f0adb948c484648d03c87c79a57b3a0ffe15a7db4c4f2e65c3eec60e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1687",
-      "firstSix": "Patients with PSI greater than or",
-      "sha256": "b3a6a5081fdba03f4d799c5baf4a5c0163df69463ac0449d0a63d4a2ae6563c8"
     },
     "question/mcq-a755639ae8845f1d1ee36a9e/option/2@f8340082c11e584985e4027fdea34a94b52eb62f7efb907931100111d521245f": {
       "source": "Hazzard 8e",
@@ -277999,30 +277945,6 @@
       "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
       "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
     },
-    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@166927abbf7c653b3c417ca2c0d87180d5cc58c04d892b73b451994ed6cbae40": {
-      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
-      "locator": "section: Recommendations (See Table 4 for Specific Antibiotic Recommendations)",
-      "firstSix": "If patient has structural lung disease",
-      "sha256": "bdfd6b08aa94edb2475f711fe5455fd2ec881583d8f819c05bfd482322eb6a42"
-    },
-    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@77c38dfe323eaa32648f41aa541cdb053ba9f5223fb9e4db08a34c8dfd71f3a6": {
-      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
-      "locator": "section: Recommendations (See Table 4 for Specific Antibiotic Recommendations)",
-      "firstSix": "All other patients with HAP who",
-      "sha256": "63d16b098612587b2f939b8edd6712ea0bb7b514e4808aff1bc446ad5f3cea2e"
-    },
-    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@78e87b55be416522aa45aab0b9b3a1890a89aabe5ff2011616c4c7679814e981": {
-      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
-      "locator": "section: ATS/IDSA 2016 Clinical Practice Guidelines for the Management of Adults With Hospital-Acquired and Ventilator-Associated Pneumonia",
-      "firstSix": "Download PDF View Citation Copy Link",
-      "sha256": "7af02aad7e541b0d54bd7fbefc48652e99b9d0e8dd24a2b6e83ba8dd60f972b2"
-    },
-    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@eadb0f4126cf2c5e2b7dc7d5d56ba23fc0b792c0b7d831dc9ddcc874a428f08b": {
-      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
-      "locator": "section: Recommendations (See Table 4 for Specific Antibiotic Recommendations)",
-      "firstSix": "For patients with HAP who are",
-      "sha256": "2332f307db56677d1aac4012bf0705064d1d83f50b193bb49ac4d46a9433327f"
-    },
     "question/mcq-ef2f99ecad0e60f0df1a9045/opening@be63f69ddafe317a516012559c7205c8590cbf53a0ffce41a3f49a253404b6b5": {
       "source": "Hazzard 8e",
       "locator": "p. 1688",
@@ -282294,30 +282216,6 @@
       "locator": "section: Discussion",
       "firstSix": "The FRAIL scale is a simple",
       "sha256": "a62cd3304bd182023847975cbb9a184d28e96c004d0128e0f3804d7f5bbdade4"
-    },
-    "question/mcq-f3014e4124339403b1e47209/opening@71e7dc5310d60631555099fd31cbc1d236b3e380d29cd513792a0757baef3c21": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1687",
-      "firstSix": "The criteria that should be met",
-      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
-    },
-    "question/mcq-f3014e4124339403b1e47209/opening@878d2d7b07a9c44537156df7a197e2d5b46594d8e79968aeb9c2ca4c9675959d": {
-      "source": "basic/2022/key_after_appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "32א ד",
-      "sha256": "8f110eb91de03a6f6a14e3a36325e101e11a135587651cc05246daadaf7199d6"
-    },
-    "question/mcq-f3014e4124339403b1e47209/option/0@a80ee09eb87076aac01a67db48759052155eebff4fedd621bf1a1b3337323e94": {
-      "source": "basic/2022/key_after_appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "32א ד",
-      "sha256": "8f110eb91de03a6f6a14e3a36325e101e11a135587651cc05246daadaf7199d6"
-    },
-    "question/mcq-f3014e4124339403b1e47209/option/0@b7ef5e452aa9c0a6b3ff643b68d238b1d0396acce461ca6dd04f537c042ffafd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1687",
-      "firstSix": "The criteria that should be met",
-      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
     },
     "question/mcq-f3014e4124339403b1e47209/option/1@62a8e4647a44889319e21f28d5d316679af377a50361bfb1a50f8607c263bf85": {
       "source": "Hazzard 8e",
@@ -302817,26 +302715,6 @@
       "firstSix": "7 points very high risk for",
       "sha256": "7a2feb9146e45efaa1145457fcf0c8b743eb339b3f6897ca77153f5a8558bb8e"
     },
-    "study/105s/row/5340838689fbde822d1d@b2076cb2829347bb9e197a916b1c6be70dae6af7a84addecf3d291a640c56af3": {
-      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "במקרים אלה יש לתת מנת חיסון",
-      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
-    },
-    "study/105s/row/5340838689fbde822d1d@b9c3cf52dbdbbdb4fb697804dc9191220f437a754d97b5c758f09da106adf023": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1690",
-      "firstSix": "According to the Advisory Committee for",
-      "sha256": "005ea62fe7cccd5395194ce742625fefe68e88c33c6267aa4eff60334a2e5d62",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 165",
-          "firstSix": "The US Advisory Council on Immunization",
-          "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
-        }
-      ]
-    },
     "study/105s/row/54dec66260866006649d@54dec66260866006649daa0666dcfcb2d6304f7ed09e39288a5b0cfd9d0f6640": {
       "source": "Hazzard 8e",
       "locator": "p. 1686",
@@ -304653,31 +304531,11 @@
       "firstSix": "Active disease Healthy people who are",
       "sha256": "475ec8a47d66875d3ab08e1fa62387a4b500d73dc5a33e07880554cee1b69a49"
     },
-    "study/105s/sentence/3f0e597947e7ddaf29ae@3f0e597947e7ddaf29aec2315d2e4ec3ab1b4669c0ae109c6798d089f7175874": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "The US Advisory Council on Immunization",
-      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1686",
-          "firstSix": "Score 0 or 1 2 3",
-          "sha256": "3792368b59387d62c64d745c1621f501bbb35e9463ace16f916d9028af0e5f40"
-        }
-      ]
-    },
     "study/105s/sentence/3f7c1052571974809e44@3f7c1052571974809e4445f1478edc36b8e2b35d77aaab8178cfab7045ee2c24": {
       "source": "Hazzard 8e",
       "locator": "p. 1693",
       "firstSix": "However the IGRA test is still",
       "sha256": "b9c312ef1f692909d4231effcc8e455e19acd410e886f3695bda7da20c5f2d22"
-    },
-    "study/105s/sentence/3f8e268e334ad6e081a3@3f8e268e334ad6e081a34f3bc6deef8d8defeaef27fd18c1dada2dd656dba4e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1682",
-      "firstSix": "When the total score is zero",
-      "sha256": "c06a8cd158d90d6b39b8b6466c9d968aecc21167f7bc8a2707e83f8c71e895d4"
     },
     "study/105s/sentence/417a2db2ab257af9dac9@417a2db2ab257af9dac91d31eb82c2bbdad4858b219f33a9c1f2274dfa07e931": {
       "source": "Hazzard 8e",
@@ -305968,12 +305826,6 @@
       "locator": "p. 1690",
       "firstSix": "Postural measures for feeding elevation of",
       "sha256": "0db5a417bf3c367ca061bb79e95478e5de75a1d47fa06d4d3e140764baae2679"
-    },
-    "study/105s/sentence/b9220acebafb1c47726a@b9220acebafb1c47726ab84009b94b9674c3198595b53d10c0ac760c0cc0a2d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1687",
-      "firstSix": "Patients with PSI greater than or",
-      "sha256": "b3a6a5081fdba03f4d799c5baf4a5c0163df69463ac0449d0a63d4a2ae6563c8"
     },
     "study/105s/sentence/ba272dc15dfd9cd047dc@ba272dc15dfd9cd047dcec04eb535ee229b860d9a450c508e9ff06b0c1321383": {
       "source": "guidelines/PMC11755361-Saukkonen-2025-ATS-CDC-ERS-IDSA-TB-guideline-fulltext-BioC.json",
@@ -465120,6 +464972,332 @@
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
     },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@f546b332e8f36baea612fb5ecfad4b2d02c18483ed2fdbb48ad7b2842e2e249b": {
+      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+      "locator": "section: Initial Treatment of VAP and HAP",
+      "firstSix": "For patients with HAP who are",
+      "sha256": "c9a88f66832c554e8460d7f1786ce8dc29db68f9e0ee7ae0d7002e178e38e5bc",
+      "also": [
+        {
+          "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+          "locator": "section: Initial Treatment of VAP and HAP",
+          "firstSix": "For patients with HAP who require",
+          "sha256": "0c992e66cf5fede75a99d21f70892445bfdeef78abbcd27ab9aceab7f0fcba60"
+        }
+      ]
+    },
+    "question/mcq-77cd058ab91332515a340950/option/0@6481aa91a55744734f4c4f89d2481daa03cf385cbb31dbdd2d772a48263922e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1685",
+      "firstSix": "CURB-65 has the limitation of not",
+      "sha256": "0d302ada11d799f8103a3b44b9c3c1b789e71ccff0cbd217784ff1ddf2d1d2d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "In addition other issues should be",
+          "sha256": "81bde818c241805dc863e38a3d71066a05cf23c8509ea4a92946ef009aa84b35"
+        }
+      ]
+    },
+    "study/105s/sentence/9be6de2c424d48ee4995@9be6de2c424d48ee499586b5744bf065922d8aa110e8ef82e8cee426c1cf9495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Possible outpatient treatment Intermediate mortality 9.2",
+      "sha256": "6e9abb3f62cf539c1f35a4bc849798afe098c48fb630092364dd7c7d9bc8cfcf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "Patients with PSI greater than or",
+          "sha256": "b3a6a5081fdba03f4d799c5baf4a5c0163df69463ac0449d0a63d4a2ae6563c8"
+        }
+      ]
+    },
+    "study/105s/sentence/71f8223938663973915d@71f8223938663973915d639c935ab5a7f07a524665d424fc621983b228c561af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Score 0 or 1 2 3",
+      "sha256": "3792368b59387d62c64d745c1621f501bbb35e9463ace16f916d9028af0e5f40",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "Patients with PSI greater than or",
+          "sha256": "b3a6a5081fdba03f4d799c5baf4a5c0163df69463ac0449d0a63d4a2ae6563c8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1686",
+          "firstSix": "Consider hospital treatment High mortality 15",
+          "sha256": "38e2399e7145e6773ea0e02b6c0457f845d60c47c0c7aea541e98415c8b6a77d"
+        }
+      ]
+    },
+    "question/mcq-7baadb1e7f36e8d8d3bc63a7/option/3@d567566b3e31bbd299cbf75445a7dad5a64617782ee0eb02f1697b99020adcf3": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 11: In the Inpatient Setting, Should Adults with CAP and Risk Factors for MRSA or P. aeruginosa Be Treated with Extended-Spectrum Antibiotic Therapy Instead of Standard CAP Regimens?",
+      "firstSix": "In patients with recent hospitalization and",
+      "sha256": "94a71708884aca0fe60840ec8e7eaf67489de84970aa3835e646dae4ba193181"
+    },
+    "study/105s/sentence/c6286ecb835f84de7881@c6286ecb835f84de78817565b532a1a76431d92015d2dc4f67b0e00c7999de98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
+    },
+    "question/mcq-0bb518af51e4c54d65f5c097/option/3@b1a56c96194c98b0218a4ba4509abaa72cf50c93941abcb93f7aae692ce837c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Despite the existence of a reduced",
+      "sha256": "6209019a72295d1069546dea8afdbcef0bae6fae0cea2b37f27536dac3ba1397"
+    },
+    "question/mcq-f3014e4124339403b1e47209/option/0@8129c516b775a09250541671dc9b278de25fe7ec145ed58a831a281782885b73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Switch From Intravenous to Oral Antibiotics",
+      "sha256": "0d307ae850e403bd09c9757a258b022fcf6ddebaec2e047124e658d7bfd10b0e"
+    },
+    "question/mcq-7baadb1e7f36e8d8d3bc63a7/option/3@7634e7c58ca4a577e2b4b801dfca44e68992ef515d8752c89aacb62e1a651650": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 11: In the Inpatient Setting, Should Adults with CAP and Risk Factors for MRSA or P. aeruginosa Be Treated with Extended-Spectrum Antibiotic Therapy Instead of Standard CAP Regimens?",
+      "firstSix": "In patients with recent hospitalization and",
+      "sha256": "94a71708884aca0fe60840ec8e7eaf67489de84970aa3835e646dae4ba193181"
+    },
+    "question/mcq-f3014e4124339403b1e47209/option/0@171eaf6b26da756b9934cbb43ad04a61374eda0d7201e74c11b5a79589badc0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "The criteria that should be met",
+      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
+    },
+    "question/mcq-0bb518af51e4c54d65f5c097/option/3@eea35eef96dba07f87238b66677ff9ed6890fe54f7ef83bc7c4182e3882703b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1680",
+      "firstSix": "Vaccination and the use of angiotensin-converting",
+      "sha256": "7737025b3506dabfeb4e0ca3d0044e8d6a8155c49a7dec6122ede6953afcbf16"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/1@5a18afa86d4f53f0cdb726c9a4016559094fef0fd1b0c6ae7250f30346dca441": {
+      "source": "Harrison 22e",
+      "locator": "p. 1175",
+      "firstSix": "The antipseudomonal penicillins include ticarcillin and",
+      "sha256": "a1cc556e87b87cb2e55f96296c939be04153d07587efb96fec4318a9753bc5fa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1683",
+          "firstSix": "This microorganism should be suspected in",
+          "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
+        }
+      ]
+    },
+    "study/105s/sentence/94f48be75dbbb71a5900@94f48be75dbbb71a5900fa2070f7e9a229610a93eaea4a90583106a140541aea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1682",
+      "firstSix": "Shorr et al proposed a scale",
+      "sha256": "8f7cc55f7d8377e0a455e3edf8bc74f5c614e763fcbadf49bdaa3d8ccb3f23b8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1682",
+          "firstSix": "When the total score is zero",
+          "sha256": "c06a8cd158d90d6b39b8b6466c9d968aecc21167f7bc8a2707e83f8c71e895d4"
+        }
+      ]
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@b41bb73cad13936dd42528667165c5dbacab87fce2d6bf60bfe893b62b96af3a": {
+      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+      "locator": "section: Initial Treatment of VAP and HAP",
+      "firstSix": "All other patients with HAP who",
+      "sha256": "63d16b098612587b2f939b8edd6712ea0bb7b514e4808aff1bc446ad5f3cea2e",
+      "also": [
+        {
+          "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+          "locator": "section: Initial Treatment of VAP and HAP",
+          "firstSix": "For patients being treated empirically for",
+          "sha256": "be3dae49cff5800e3c673a7973e22e75222518591513fc1dc9d4642681893f06"
+        },
+        {
+          "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+          "locator": "section: Initial Treatment of VAP and HAP",
+          "firstSix": "When empiric treatment that includes coverage",
+          "sha256": "768ef2ca41f100227089685be7491e7461d994f9d26b98c242beee40c5ab2fdb"
+        }
+      ]
+    },
+    "question/mcq-f547478edb34790220a0c2ec/current-practice@a3ebb019ce40a95d8bf20b1c53960ded73aa5889a70c48b3fc57a9ee7ad8055e": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "For healthy outpatient adults without comorbidities",
+      "sha256": "7292b3f66317f1a2a8b86838aa72e9f1a2e681f85e6cc3a018a813c5721b8b79"
+    },
+    "question/mcq-5d548801480e61ffd63be3da/current-practice@a4e37dc8129e2611d3a3cc062de932a216f777d4f2a57158fc158c45ce94caee": {
+      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recommendation 1 For adult outpatients with",
+      "sha256": "8ad8e002633ed77d5daf9d35e09f1972e7bf3b3a7944f3fc0b00b4db03af48e4"
+    },
+    "study/105s/sentence/6db423844f3b24624752@6db423844f3b24624752993f5524c9d247564382a86c86826acace7d2643be39": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "For healthy outpatient adults without comorbidities",
+      "sha256": "7292b3f66317f1a2a8b86838aa72e9f1a2e681f85e6cc3a018a813c5721b8b79"
+    },
+    "study/105s/row/e521f4312afec434f55f@b2076cb2829347bb9e197a916b1c6be70dae6af7a84addecf3d291a640c56af3": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "במקרים אלה יש לתת מנת חיסון",
+      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+    },
+    "study/105s/sentence/e8e4333cf59d0f00103b@e8e4333cf59d0f00103b00d048cef2f9c9384638b0aae62a21f7311e481ae08d": {
+      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recommendation 1 For adult outpatients with",
+      "sha256": "8ad8e002633ed77d5daf9d35e09f1972e7bf3b3a7944f3fc0b00b4db03af48e4"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/opening@92f3fbcdc0851f9a09a3f0c36d5d423183370169630e7847124dedb693178488": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1688",
+          "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+          "sha256": "bcf63cbded3c498a97b4548135f717bbcda9b3862aca874f59dc8b774587fee2"
+        }
+      ]
+    },
+    "question/mcq-f3014e4124339403b1e47209/opening@a3b77db228c032247a40cd64e9bbd2fef49b920ac8fb95eea08ad3333a8d4481": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "The criteria that should be met",
+      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
+    },
+    "question/mcq-77cd058ab91332515a340950/option/0@ef4c2c21062f8d85a9619e8d5d1120d4bb69b7d094d96ae429ca8cf8bdb1ebb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
+      "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1686",
+          "firstSix": "Score 0 or 1 2 3",
+          "sha256": "3792368b59387d62c64d745c1621f501bbb35e9463ace16f916d9028af0e5f40"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1686",
+          "firstSix": "Possible outpatient treatment Intermediate mortality 9.2",
+          "sha256": "6e9abb3f62cf539c1f35a4bc849798afe098c48fb630092364dd7c7d9bc8cfcf"
+        }
+      ]
+    },
+    "question/mcq-f547478edb34790220a0c2ec/current-practice@72b3c32bda82346fc62b53b8f566fe3bbe1338d69e8b2c195ed500de9a5287d2": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "For outpatient adults with comorbidities such",
+      "sha256": "7b88d52e9deea86061f8d8a9bd50247c16a35fe589f927fcd125bc5c66431c6a"
+    },
+    "question/mcq-9c1d5d8d13688e7d73482691/option/3@f4d42a3486a16fcd8d7ee3e10263d2c9863a0380a8ac1dfc457f39615c9ce601": {
+      "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In contrast piperacillin tazobactam is not",
+      "sha256": "87342d52a68662b6762b4d06e572695426818e735178242a323683cb457b96a8"
+    },
+    "study/105s/row/e521f4312afec434f55f@7636e562928d2ce02b5a992b6d29459416bc381bd1a356db670ff052f929a788": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/opening@8cb080eb64c36b70acf2072d4e70a15610f12355c76de5037b7ca607358cc443": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "This microorganism should be suspected in",
+      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
+    },
+    "question/mcq-f3014e4124339403b1e47209/opening@40b0ce221e50aac58f1ce5b8fcf0ab6f7d1efaac86cc6bd2b2aee9501db20f13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "In addition there are clinical situations",
+      "sha256": "24888e09e33e09e81f1469de3ecd387a4c0307c48d727326873afd6f1f1cb20a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "The criteria that should be met",
+          "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
+        }
+      ]
+    },
+    "question/mcq-5d548801480e61ffd63be3da/current-practice@85531e2c5beb904d163ff6f9cbf9dea4f32dcac177b9ad83335fc0855241aa67": {
+      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Conditional Low-quality evidence 94 consensus Higher",
+      "sha256": "4229cd0751a00fa30c81d76f41602b994bbaef480800ddb64b7a3719e2faaf9f",
+      "also": [
+        {
+          "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Conditional Low-quality evidence 69 consensus Patient",
+          "sha256": "836ae0981c30e5fc50cc90e5718cf867c42ed48a492b304417efc68ab7b91c95"
+        }
+      ]
+    },
+    "question/mcq-a755639ae8845f1d1ee36a9e/option/2@443549a4abaa3bd9a95b70750ef27041abd0fa1e1a2c96213755846896552acd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "Score 0 or 1 2 3",
+      "sha256": "3792368b59387d62c64d745c1621f501bbb35e9463ace16f916d9028af0e5f40",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1686",
+          "firstSix": "Consider hospital treatment High mortality 15",
+          "sha256": "38e2399e7145e6773ea0e02b6c0457f845d60c47c0c7aea541e98415c8b6a77d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1686",
+          "firstSix": "Hospital admission",
+          "sha256": "ab808d9e12a67d0fe32768351107152a3b52612086a4d0be9bcdc5bfbc9a2aca"
+        }
+      ]
+    },
+    "study/105s/row/e521f4312afec434f55f@253894f3f23982bf5388fcc02b6c483c376c386c54ebda6a08b144a67ad31aaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "According to the Advisory Committee for",
+      "sha256": "005ea62fe7cccd5395194ce742625fefe68e88c33c6267aa4eff60334a2e5d62"
+    },
+    "study/105s/sentence/253894f3f23982bf5388@253894f3f23982bf5388fcc02b6c483c376c386c54ebda6a08b144a67ad31aaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "According to the Advisory Committee for",
+      "sha256": "005ea62fe7cccd5395194ce742625fefe68e88c33c6267aa4eff60334a2e5d62"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/current-practice@d9c5ad8d1d0abaa076e3f78213b98484821ac66da4a344523f57bf248c31e38d": {
+      "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+      "locator": "section: Initial Treatment of VAP and HAP",
+      "firstSix": "For patients with HAP who are",
+      "sha256": "2332f307db56677d1aac4012bf0705064d1d83f50b193bb49ac4d46a9433327f",
+      "also": [
+        {
+          "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+          "locator": "section: Initial Treatment of VAP and HAP",
+          "firstSix": "Risk factors for mortality include need",
+          "sha256": "65fa41e41351653f5220869b423ea7dfd961eaa764a817436432604ad4de15e3"
+        },
+        {
+          "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+          "locator": "section: Initial Treatment of VAP and HAP",
+          "firstSix": "If patient has structural lung disease",
+          "sha256": "bdfd6b08aa94edb2475f711fe5455fd2ec881583d8f819c05bfd482322eb6a42"
+        }
+      ]
+    },
     "question/mcq-4bf8c49aa696a62bd8364e0c/current-practice@0feefbe6b2e00bcbe3830285f11d60e504d1870622f3d28b278864d74692ee2c": {
       "source": "articles/1_AGS-Beers-2023.pdf",
       "locator": "PDF p. 11",
@@ -539967,8 +540145,8 @@
       "change": "8f986a097d04eef6af9efc749002a7b53f9b5c775f5f18d89c84799d45916bb3"
     },
     "question/mcq-0bb518af51e4c54d65f5c097": {
-      "issue": "explanation-contrast",
-      "change": "d3c91a0b8a26b73f6878b9ea80bafc44122964daa575b93d1472453f305d351a"
+      "issue": "t3-2612/s105/mcq-0bb518af51e4c54d65f5c097",
+      "change": "04d40f2bb1f1e74cf075e89fb18d8168233a47c8df7769ea8830a7daefabe1b0"
     },
     "question/mcq-0bc3f87851eec6c1dbe14f6a": {
       "issue": "lost-facts-2612/mcq-0bc3f87851eec6c1dbe14f6a",
@@ -544887,8 +545065,8 @@
       "change": "8fc9525730e0de686b98040ba5448fe9d0b1a8548eb163ef62167452bcf90c14"
     },
     "question/mcq-3877d8bf6c827ba155cc74d5": {
-      "issue": "lost-facts-2612/mcq-3877d8bf6c827ba155cc74d5",
-      "change": "a3e098c41471ece8d459ba24345c2382185b83ef6f5a59f1df20d2434e6fa37e"
+      "issue": "t3-2612/s105/mcq-3877d8bf6c827ba155cc74d5",
+      "change": "785f4562ee3771c4675613f093d4a3845aa46f04f1135916669a00333c5f8a18"
     },
     "question/mcq-387917d4060a5205b0e628ea": {
       "issue": "lost-facts-2612/mcq-387917d4060a5205b0e628ea",
@@ -548927,8 +549105,8 @@
       "change": "6faa71ee8091a45457fa7f6d09ddc6faf0399ec96c310c1b5f1c6a6300498ccf"
     },
     "question/mcq-5d548801480e61ffd63be3da": {
-      "change": "1e7c20be2ca21f29ce18ec12fc0a39dc41b689cffb7306c86ae211a28ffdf4b2",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s105/mcq-5d548801480e61ffd63be3da",
+      "change": "f5220eee71624b31299ef121cb98d07f54fb8289f35abf4f3ea7c02caad6bfe6"
     },
     "question/mcq-5d5e6bceb2d9ff0127364f73": {
       "issue": "official-explanation",
@@ -551779,8 +551957,8 @@
       "change": "879744c82ac0fbde588cc302ff2ab8d405dc329d618be529b4ab464a4dab096b"
     },
     "question/mcq-77cd058ab91332515a340950": {
-      "issue": "lost-facts-2612/mcq-77cd058ab91332515a340950",
-      "change": "ef6a52cd456685982271596c7475a1cc930456e7aee45a53818df8e41261dc1b"
+      "issue": "t3-2612/s105/mcq-77cd058ab91332515a340950",
+      "change": "01b3dd95c1d1cf82df07f7c6ef53b210b0a2cf07fed9cbdf813188e316b584a8"
     },
     "question/mcq-77e6ef73149271bca24a7601": {
       "issue": "explanation-contrast",
@@ -552215,8 +552393,8 @@
       "change": "e954666106fdcaadbb28e53a1ba05736aa8f8d197179734004ca48370897f1d7"
     },
     "question/mcq-7baadb1e7f36e8d8d3bc63a7": {
-      "issue": "rewrite-24/narrow-after-negative-findings",
-      "change": "01e25f8ed99067f98242684f45cc813ed0c699adef5b555a359fd271a5ae4d18"
+      "issue": "t3-2612/s105/mcq-7baadb1e7f36e8d8d3bc63a7",
+      "change": "b9b09923a563e39c2939b568fcb0758c19d5ee773046e1faaf64328f1f770de8"
     },
     "question/mcq-7bc64cabbc6021884c23286e": {
       "change": "403b6bb89a6494d44d398e71f2f5fddbde370fbac9dea57545b0658019d3c0c6",
@@ -555651,8 +555829,8 @@
       "change": "407537c9603f5d182c1829a22c2ef6e8d8d7384e58ba6697fed4b0f28e4ee37b"
     },
     "question/mcq-9c1d5d8d13688e7d73482691": {
-      "change": "62d57eef8eb39eb8190a509568a383d4c5495d4ca5ac384e06b5dfa7b56d33dc",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s105/mcq-9c1d5d8d13688e7d73482691",
+      "change": "25639aa44013f1c9bf779c9d8a4fdf3133a34a9c621f95362513c6c9cc3b814e"
     },
     "question/mcq-9c2684a71032f1440e2c3652": {
       "change": "a3f76501fcdcf3643cbb29d94e3c155175194ba0f45215cc8b9a073d54312def",
@@ -556839,8 +557017,8 @@
       "change": "733f9a8b24ddca0e97340705b656572501b635cdea21bd4700e0c383b60a4e9d"
     },
     "question/mcq-a755639ae8845f1d1ee36a9e": {
-      "issue": "lost-facts-2612/mcq-a755639ae8845f1d1ee36a9e",
-      "change": "64867937391d0ef275d241ef17311f83cde595861c1e2619037810f743c773c2"
+      "issue": "t3-2612/s105/mcq-a755639ae8845f1d1ee36a9e",
+      "change": "f154fd29ffe9331cbc40784d8a5c088e984f45e7492f075a3c404aa98e1339b4"
     },
     "question/mcq-a755b0e0fd88aa644f9201fa": {
       "issue": "parked-unchecked-16.12.2026",
@@ -564443,8 +564621,8 @@
       "change": "a6964768560f72492b6deac6b3a761210d6d67b3513bb2fbdd2b98bb69c95a0c"
     },
     "question/mcq-ef2f99ecad0e60f0df1a9045": {
-      "issue": "explanation-contrast",
-      "change": "ee0ac496cdc349c1d06a0fbc22823d6d23c02d16d0b4606a19a07a6503c4c3c9"
+      "issue": "t3-2612/s105/mcq-ef2f99ecad0e60f0df1a9045",
+      "change": "fd58cdb35832f316bc9e749abb22db88aef5b5e7a02c9e99969787cc66f3afae"
     },
     "question/mcq-ef3426028fa6cb667671712a": {
       "issue": "explanation-contrast",
@@ -564871,8 +565049,8 @@
       "change": "d5a5c2f85721df58d74df14d789ce1509f33b1f3a0866dec2f9d3e6d31ccbd34"
     },
     "question/mcq-f3014e4124339403b1e47209": {
-      "issue": "lost-facts-2612/mcq-f3014e4124339403b1e47209",
-      "change": "7b10d5e92c0d003dc20cb4f5c01f9cc3718e327f52359045332527b9be919ed0"
+      "issue": "t3-2612/s105/mcq-f3014e4124339403b1e47209",
+      "change": "8a8a42c57985fdbfae9e74b31c191eb7f757643be38a68a73bf99818e4ef553f"
     },
     "question/mcq-f3046b242760ef7b0aeed272": {
       "change": "a040ef9fcd105186811794072e856c927bdc24ef82cb99e49fcc55b1e60107d7",
@@ -565091,8 +565269,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-f547478edb34790220a0c2ec": {
-      "issue": "official-explanation",
-      "change": "2e060db2f1052bd8ae87e9f205a90620bff376bbb87b0a89b54ebc83800bd987"
+      "issue": "t3-2612/s105/mcq-f547478edb34790220a0c2ec",
+      "change": "7f327e56c27b1c2db5a7a8e9daa62c785dc62a245cc3a4a54d10c6ee727adebf"
     },
     "question/mcq-f556595337dab9b80a0af6b5": {
       "change": "6e967e9c045f6a4636f2055791fbfc01bd5fd887d9e1d2167069443c6a92a1d7",
@@ -572215,8 +572393,8 @@
       "change": "ac39de95e0c64b845e1c124fb2ede5b25f94bbf927de10011ad266d6ac6bf618"
     },
     "study/105s": {
-      "issue": "summary2-2612/s105/105s",
-      "change": "14f6892e80b6ae9b40496b2a005b05e17e2e532d481bcf5cf71ae93f5998b8a1"
+      "issue": "t3-2612/s105/105s",
+      "change": "d7cf21fe984cd0030c042f5b35528159a20eed57beab3fcb48068a2ccb47057c"
     },
     "study/106s": {
       "issue": "lost-facts-2612/106s",

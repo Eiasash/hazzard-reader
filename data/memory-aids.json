@@ -23171,7 +23171,7 @@
       },
       {
         "title": "Resistant pneumonia risk scores",
-        "mnemonic": "Zero Shorr points lower the suspicion of resistance, but do not rule it out.",
+        "mnemonic": "No recent hospital stay, nursing home, dialysis or critical illness: resistant germs are unlikely, but not ruled out.",
         "page": "1682–1684",
         "groups": [
           {
@@ -23221,7 +23221,7 @@
       },
       {
         "title": "Pneumonia severity and admission",
-        "mnemonic": "Admit at PSI class III or a CURB-65 of 2.",
+        "mnemonic": "CURB-65 of 2: consider the hospital. CURB-65 of 3 or PSI class III: admit.",
         "page": "1686–1687",
         "groups": [
           {
@@ -23281,13 +23281,13 @@
           {
             "title": "",
             "items": [
-              "A fit older man treated at home: cefuroxime with azithromycin. Asked in 2022.",
+              "A fit older man treated at home: cefuroxime with azithromycin. Asked in 2022. Now amoxicillin or doxycycline alone if healthy.",
               "Frail patients take ertapenem, amoxicillin-clavulanate, or ceftriaxone with clindamycin. Now no routine cover for anaerobes.",
               "Trap: intensive care needs combination therapy. A fluoroquinolone alone is not enough."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 105-8 and 105-11, p1687–1689; Harrison 22e, Table 131-4, p1027",
+        "source": "Hazzard 8e, Tables 105-8 and 105-11, p1687–1689; Harrison 22e, Table 131-4, p1027; ATS/IDSA 2019",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -23329,13 +23329,14 @@
           {
             "title": "",
             "items": [
+              "Now under 5 days, at least 3, once nonsevere community-acquired pneumonia is stable.",
               "Poor mouth care and aspiration: order careful oral hygiene. Asked in 2025.",
               "Starting omeprazole does not protect against aspiration pneumonia. Asked in 2020.",
               "Trap: raising the head of the bed after meals makes sense, but trials have not proven it."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1690–1691; Chapter 11, p165; Harrison 22e, p1028",
+        "source": "Hazzard 8e, p1690–1691; Chapter 11, p165; Harrison 22e, p1028; ATS 2025",
         "tested": [
           {
             "sitting": "2025-Jun",
