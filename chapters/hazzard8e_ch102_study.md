@@ -45,12 +45,13 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
 - It begins slowly and worsens for over 4 weeks. It is usually worse at night, often the same in every position.
 - Past cancer or weight loss. He often blames a recent small injury.
+- Think of a metastasis, multiple myeloma or lymphoma, more rarely a tumor of the spinal cord or behind the peritoneum.
 - **Blood tests and imaging**, even with a normal examination.
 
 **Infection**
 
 - Rest does not relieve it. It can begin suddenly, change with position and weaken L4 to S1, like a herniated disc.
-- Fever may be absent, so check for prosthetic valves, venous catheters, injected drugs or recent *Staphylococcus aureus* bacteremia.
+- Fever may be absent, so check for prosthetic valves, venous catheters, injected drugs or recent *Staphylococcus aureus* bacteremia. In endocarditis back pain is the most common complaint of the muscles and bones.
 - **On suspicion, before any antibiotic:** two sets of blood cultures, ESR and CRP.
 
 **Aneurysm or another organ**
@@ -86,7 +87,7 @@ Give no antibiotic until the organism is known, except in sepsis, unstable circu
 - **Mechanical:** the X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis).
 - **Herniated disc:** half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55.
 - **Stenosis:** the leg pain may be only in the calf, and may last longer than disc sciatica.
-- **Inflammatory:** examples are ankylosing spondylitis and psoriatic arthritis.
+- **Inflammatory:** examples are ankylosing spondylitis and psoriatic arthritis. Reactive arthritis and inflammatory bowel disease can cause it too.
 
 Brief pain on sitting up, with comfortable walking, is **mechanical**, even when the MRI shows stenosis.
 
@@ -121,7 +122,7 @@ Calf and buttock pain occurs in both, so the place alone does not decide.
 | **Treadmill and bicycle** | Worse on the treadmill, eased on the bicycle | Trouble on both |
 | **Foot pulses** | Normal | Weak or absent |
 
-An ankle-brachial index (ABI) of **0.90 or lower** proves arterial disease, not that it limits his walking. The two can coexist, so let posture and the bicycle decide.
+An ankle-brachial index (ABI) of **0.90 or lower** proves arterial disease, not that it limits his walking. The index is the systolic pressure at the ankle divided by that in the arm. The two can coexist, so let posture and the bicycle decide.
 
 An ABI above 0.90 does not exclude arterial disease: repeat it after treadmill exercise. **Above 1.40** the arteries cannot be compressed: measure the toe-brachial index (<a href="?chapter=78s&amp;focus=full">Peripheral Vascular Disease</a>)<span class="study-source-link"> (ACC/AHA, 2024)</span>.
 
@@ -153,7 +154,7 @@ In older patients a plain film may be reasonable. Red flags, or a serious or pro
 |---|---|
 | **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first film can be normal: collapse may show days to weeks later. |
 | **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one. |
-| **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue. |
+| **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue.<br>A pars defect is a gap in the arch of a vertebra, which lets it slip forward. |
 | **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
 | **Nerve tests (EMG, NCV)** | Atypical story, such as numbness or weakness that posture does not change.<br>They tell old from active damage. |
 
@@ -163,7 +164,7 @@ On a T2 MRI, a disc that blots out the bright spinal fluid is severe stenosis.
 
 ### Silent fractures
 
-Only **30% to 40%** of vertebral fractures are symptomatic, mostly lower thoracic and lumbar. Slow mid and upper thoracic fractures are often silent and show later as lost height and a rounded back.
+Only **30% to 40%** of vertebral fractures are symptomatic, mostly lower thoracic and lumbar. Slow mid and upper thoracic fractures are often silent and show later as lost height and a rounded back. A vertebra is the most common place of an osteoporotic fracture.
 
 Consider a spine film after menopause, and in men from 50, when height is at least 4 cm below its peak or 2 cm is lost between measurements<span class="study-source-link"> (Harrison 22e, p. 3298)</span>.
 
@@ -206,7 +207,7 @@ Do not use cement with:
 
 ### Sacrum
 
-Suspect a fracture in an older woman with osteoporosis, low weight or glucocorticoids, and sudden or persistent pain in the low back, buttock or groin. **Pressing on the sacrum is very painful**; leg strength is normal. About half had a fall.
+Suspect a fracture in an older woman with osteoporosis, low weight or glucocorticoids, and sudden or persistent pain in the low back, buttock or groin. **Pressing on the sacrum is very painful**; leg strength is normal. About half had a fall. Most have an older fracture of the pelvis or a vertebra on the film.
 
 First film the pelvis, for a hip, pelvic or lumbosacral spine fracture. If it is clean but suspicion stays high, MRI or CT may show a small one. Some only treat and follow up, once other diagnoses are excluded.
 
@@ -226,13 +227,14 @@ Older people often have several causes at once. Find the one that hurts most.
 
 | Think of | What you find |
 |---|---|
-| **The hip** | Groin pain, sometimes buttock pain, a limp, pain on rising from a chair or bearing weight.<br>Lying down, passive internal rotation is below 20°, abduction below 40° before the pelvis tilts, or flexion not over 100°. |
+| **The hip** | Groin pain, sometimes buttock pain, a limp, pain on rising from a chair or bearing weight.<br>Lying down, passive internal rotation is below 20°, abduction below 40° before the pelvis tilts, or flexion not over 100°.<br>Tender over the side of the hip: think of trochanteric bursitis. |
 | **Mechanical back pain** | Pain from lying to sitting. The back bends less in one direction. Muscle spasm, as in a vertebral fracture. Slight L4 to S1 weakness is common. |
 | **L4, L5 roots** | Weakness of great toe extensor and hip abductor, and of lifting the foot.<br>On one side, think of the L5 root, which stenosis catches most often. In both hips equally, think of a muscle disease. |
 | **L5, S1 roots** | Weak hip extension: he cannot hold the leg on the table when you lift it.<br>Weak turning out of the foot.<br>Disc disease and stenosis can weaken both groups. |
 | **Sacral fracture** | Pressing on the sacrum hurts very much. The lumbar spine and strength are normal. |
 | **Vertebral fracture** | The lumbar spine may be very tender, without a neurologic deficit. |
 | **Irritated root** | Straight leg raise is positive. If raising the other leg brings on sciatica, a herniated disc is likely. A negative test excludes nothing. |
+| **Sacroiliac joint** | One-sided pain below L5, sometimes in the groin or down the leg.<br>At least **three** provocation tests, such as the Patrick test, bring on his pain. |
 
 ![Figure 102-2: Resisting hip abduction at the lateral upper thigh to test L4 to L5 gluteus medius strength (p. 1635)](hazzard8e_ch102_figure102-2.webp)
 
@@ -243,7 +245,7 @@ The book finds weakness in almost every sciatica, Harrison<span class="study-sou
 **Spinal stenosis**
 
 - **First:** physical therapy aims to strengthen the abdominal muscles and reduce the lumbar lordosis, with stretching and aerobic exercise. Analgesics are often added.
-- **Then:** when moderate to severe leg pain persists despite full conservative care, consider **surgical decompression**.
+- **Then:** when moderate to severe leg pain persists despite full conservative care, consider **surgical decompression**. The operation is a laminectomy, with or without fusion, or a laminotomy, and he usually goes home the same day.
 
 **Disc with sciatica**
 
@@ -282,7 +284,7 @@ This is about **chronic** back pain, not a fresh fracture (see above).
 
 Begin with exercise for strength, flexibility, balance and endurance (also yoga or tai chi), with cautious [analgesics](?chapter=68s). Education, cognitive behavioral therapy (CBT), operant therapy, acupuncture and massage may be offered<span class="study-source-link"> (WHO, 2023)</span>. Nearly all trials of these lasted under 6 months. Choose what he likes, can reach and can afford.
 
-Manipulation is best supported in acute pain without radiculopathy, which does well anyway.
+Manipulation is best supported in acute pain without radiculopathy, which does well anyway. Most studies left out patients with stenosis, a marked slip, scoliosis of 20° or more, osteoporosis or an earlier vertebral fracture, so there its safety is not known.
 
 ### Fear, mood, family
 
