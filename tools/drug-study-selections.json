@@ -32,8 +32,8 @@
   ],
   "acetaminophen": [
     ["68s", "key", "Acetaminophen", "500 to 1,000 mg every", null, null],
-    ["68s", "row", "Nonopioid", "1,000 mg 3×/day, up", null, "@"],
-    ["68s", "row", "Nonopioid", "First choice for mild-to-moderate", null, "@"],
+    ["68s", "row", "Nonopioid", "1,000 mg 3×/day, up", null, "@", "Acetaminophen"],
+    ["68s", "row", "Nonopioid", "First choice for mild-to-moderate", null, "@", "Acetaminophen"],
     ["52s", "key", "Acetaminophen daily ceiling", "3 g a day", null, null]
   ],
   "acetaminophen-orphenadrine": [
@@ -417,8 +417,8 @@
   ],
   "capsaicin": [
     ["68s", "key", "Capsaicin 0.075% cream", "A thin film on intact", null, null],
-    ["68s", "row", "Topical", "0.025% or 0.075% gel", null, "@"],
-    ["68s", "row", "Topical", "Burning of skin/eyes/airway; needs", null, "@"]
+    ["68s", "row", "Topical", "0.025% or 0.075% gel", null, "@", "Capsaicin"],
+    ["68s", "row", "Topical", "Burning of skin/eyes/airway; needs", null, "@", "Capsaicin"]
   ],
   "captopril": [
     ["76s", "key", "ACE inhibitors: start and target", "Start enalapril at 2.5", null, null],
@@ -426,7 +426,6 @@
   ],
   "carbamazepine": [
     ["68s", "key", "Carbamazepine and oxcarbazepine", "Both can lower the sodium.", null, "Pain management · Carbamazepine and oxcarbazepine"],
-    ["68s", "key", "Carbamazepine and oxcarbazepine", "Both can lower the", "mg a day.", null],
     ["68s", "line", "", "Before carbamazepine or oxcarbazepine", "of Stevens-Johnson syndrome.", null],
     ["68s", "line", "", "Carbamazepine also weakens warfarin.", "", null],
     ["68s", "hook", "", "Carbamazepine can lower the sodium. Asked in 2024.", null, null]
@@ -462,7 +461,7 @@
   ],
   "cefepime": [
     ["105s", "row", "Cefepime", "2 g every 8", null, "Pneumonia, usual dose"],
-    ["105s", "row", "Cefepime", "30–50: 2 g every", null, "Pneumonia, with a weak kidney"],
+    ["105s", "row", "Cefepime", "30–50: 2 g every", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["105s", "hook", "", "Cefepime and ceftazidime both cover Pseudomonas. Asked in 2026.", null, null],
     ["105s", "hook", "", "Germs with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
   ],
@@ -678,7 +677,7 @@
     ["95s", "row", "Daratumumab", "Infusion reactions and infections", null, "@"]
   ],
   "darifenacin": [
-    ["47s", "row", "Antimuscarinic", "Gastric retention; not recommended in severe liver impairment", "", "@"]
+    ["47s", "row", "Antimuscarinic", "Gastric retention; not recommended in severe liver impairment", "", "@", "Darifenacin"]
   ],
   "darolutamide": [
     ["90s", "line", "", "Beside the first hormones", null, null]
@@ -744,7 +743,7 @@
     ["77s", "key", "Heart rate in atrial fibrillation", "Few symptoms: aim for 80", null, null]
   ],
   "diphenhydramine": [
-    ["44s", "row", "Antihistamine", "12.5–25 mg", null, "Dose in old age"],
+    ["44s", "row", "Antihistamine", "12.5–25 mg", null, "Dose in old age", "Diphenhydramine"],
     ["83s", "key", "Uremic itch on hemodialysis", "Low-dose gabapentin. Watch for sedation", null, null]
   ],
   "dipyridamole": [
@@ -805,7 +804,7 @@
     ["75s", "row", "Allergic to penicillin", "Azithromycin or clarithromycin 500", null, "Before dental work, allergic to penicillin"]
   ],
   "doxylamine": [
-    ["44s", "row", "Antihistamine", "25 mg", null, "Dose in old age"],
+    ["44s", "row", "Antihistamine", "25 mg", null, "Dose in old age", "Doxylamine"],
     ["93s", "line", "", "Avoid first-generation sedating antihistamines", "the least sedating.", null]
   ],
   "dronabinol": [
@@ -923,8 +922,8 @@
     ["106s", "line", "", "After menopause, consider vaginal", null, null]
   ],
   "eszopiclone": [
-    ["44s", "row", "Z-drug", "1–2 mg", null, "Dose in old age"],
-    ["44s", "row", "Z-drug", "Eszopiclone", null, "Half-life"],
+    ["44s", "row", "Z-drug", "1–2 mg", null, "Dose in old age", "Eszopiclone"],
+    ["44s", "line", "", "Eszopiclone 6 hours", null, "Half-life"],
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null],
     ["44s", "line", "", "After even one complex", "or eszopiclone again.", null]
   ],
@@ -987,7 +986,7 @@
     ["94s", "line", "", "ferrous sulfate 325 mg supplies 65 mg elemental iron", "", null]
   ],
   "fesoterodine": [
-    ["47s", "row", "Antimuscarinic", "Max 4 mg if", null, "@"],
+    ["47s", "row", "Antimuscarinic", "Max 4 mg if", null, "@", "Fesoterodine"],
     ["22s", "hook", "", "Donepezil, then incontinence, then fesoterodine", null, null]
   ],
   "fidaxomicin": [
@@ -1162,11 +1161,11 @@
     ["79s", "row", "Thiazide / thiazide-like diuretics (chlorthalidone, hydrochlorothiazide, indapamide)", "Volume depletion, hypotension, hyponatremia, hypokalemia,", null, "+"]
   ],
   "hydrocodone": [
-    ["68s", "row", "Opioid", "5 mg q6h", null, "@"],
-    ["68s", "row", "Opioid", "Often combined with nonopioids,", null, "@"]
+    ["68s", "row", "Opioid", "5 mg q6h", null, "@", "Hydrocodone"],
+    ["68s", "row", "Opioid", "Often combined with nonopioids,", null, "@", "Hydrocodone"]
   ],
   "hydrocodone-acetaminophen": [
-    ["68s", "row", "Opioid", "5 mg q6h", null, "Ingredient · Hydrocodone"]
+    ["68s", "row", "Opioid", "5 mg q6h", null, "Ingredient · Hydrocodone", "Hydrocodone"]
   ],
   "hydrocortisone": [
     ["97s", "key", "Daily hydrocortisone replacement", "15 to 20 mg a", null, null],
@@ -1408,7 +1407,7 @@
     ["90s", "line", "", "Exam: a very old", "an LHRH agonist.", "LHRH agonist"]
   ],
   "levalbuterol": [
-    ["80s", "row", "SABA", "Tremors, tachycardia, arrhythmia, hypokalemia", null, "@"]
+    ["80s", "row", "SABA", "Tremors, tachycardia, arrhythmia, hypokalemia", null, "@", "Levalbuterol"]
   ],
   "levetiracetam": [
     ["63s", "line", "", "Levetiracetam: dose by kidney", "after each hemodialysis.", null],
@@ -1421,7 +1420,7 @@
   ],
   "levofloxacin": [
     ["105s", "row", "Levofloxacin", "500 mg every 12–24", null, "Pneumonia, usual dose"],
-    ["105s", "row", "Levofloxacin", "20–50: 250 mg every", null, "Pneumonia, with a weak kidney"],
+    ["105s", "row", "Levofloxacin", "20–50: 250 mg every", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["45s", "hook", "", "Amiodarone, levofloxacin and escitalopram prolong", null, null]
   ],
   "levothyroxine": [
@@ -1539,7 +1538,7 @@
   ],
   "meropenem": [
     ["105s", "row", "Meropenem", "1 g every 8", null, "Pneumonia, usual dose"],
-    ["105s", "row", "Meropenem", "30–50: 1 g every", null, "Pneumonia, with a weak kidney"],
+    ["105s", "row", "Meropenem", "30–50: 1 g every", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["104s", "line", "", "For septic shock without a", null, null]
   ],
   "mesalamine": [
@@ -1561,7 +1560,7 @@
   "methadone": [
     ["68s", "row", "Methadone", "2.5 to 10 mg", null, "@"],
     ["68s", "row", "Methadone", "It builds up, because", null, "@"],
-    ["68s", "row", "Opioid", "Highly variable half-life (toxicity", null, "@"],
+    ["68s", "row", "Opioid", "Highly variable half-life (toxicity", null, "@", "Methadone"],
     ["23s", "row", "Methadone", "Slight retention advantage over buprenorphine,", null, "@"]
   ],
   "methenamine": [
@@ -1615,7 +1614,6 @@
   "metoprolol": [
     ["76s", "hook", "", "Atenolol is not a proven", null, null],
     ["76s", "key", "Beta blockers: start and target", "Metoprolol succinate 12.5 to", "to 200 mg.", null],
-    ["76s", "hook", "", "Atenolol is not a", "and bisoprolol are.", null],
     ["79s", "row", "Beta-blockers — β1-selective (metoprolol)", "Sinus bradycardia, heart block, fatigue,", null, "+"]
   ],
   "metronidazole": [
@@ -1696,7 +1694,7 @@
     ["105s", "line", "", "Azithromycin, linezolid, and moxifloxacin need no renal adjustment.", "", null]
   ],
   "mycophenolate-mofetil": [
-    ["100s", "line", "", "Mycophenolate mofetil, the second-line", null, null],
+    ["83s", "line", "", "Anti-CD20 antibodies, calcineurin inhibitors", "may be added.", null],
     ["H459s", "row", "Long-term steroid-sparing (months–1.5 yr)", "Mycophenolate mofetil (1–1.5 g", null, "@"]
   ],
   "nabumetone": [
@@ -2122,7 +2120,8 @@
     ["51s", "row", "Raloxifene", "60 mg by mouth", null, "@"]
   ],
   "ramelteon": [
-    ["44s", "row", "Melatonin receptor agonist", "8 mg", null, "Dose in old age"]
+    ["44s", "row", "Melatonin receptor agonist", "8 mg", null, "Dose in old age", "Ramelteon"],
+    ["44s", "row", "Cannot fall asleep", "Ramelteon 8 mg Dizziness,", null, null]
   ],
   "ramipril": [
     ["74s", "key", "Ramipril for high cardiovascular risk", "The dose tested was 10", null, null],
@@ -2333,8 +2332,7 @@
     ["H315s", "row", "Renal (AKI)", "Give sodium bicarbonate only for", "(pH 7.2 or lower).", "Sepsis and Septic Shock"]
   ],
   "sodium-chloride": [
-    ["39s", "row", "Hypotension or shock", "0.9% sodium chloride", null, "Hypernatremia · Hypotension or shock"],
-    ["97s", "line", "", "Before any test, give", null, "High sodium with low blood pressure: the first fluid"]
+    ["39s", "row", "Hypotension or shock", "0.9% sodium chloride", null, "Hypernatremia · Hypotension or shock"]
   ],
   "sodium-phosphate": [
     ["84s", "hook", "", "Colonoscopy is safe past the", null, null]
@@ -2348,8 +2346,7 @@
   "solifenacin": [
     ["47s", "row", "Antimuscarinic", "not recommended in severe liver", "mg if CrCl <30", "Solifenacin"],
     ["47s", "row", "Solifenacin", "5 to 10 mg", null, "@"],
-    ["47s", "row", "Solifenacin", "Lower dose in severe", null, "@"],
-    ["47s", "row", "Antimuscarinic", "Gastric retention; not recommended in severe liver impairment;", null, "@"]
+    ["47s", "row", "Solifenacin", "Lower dose in severe", null, "@"]
   ],
   "sonidegib": [
     ["93s", "key", "Hedgehog pills for basal cell cancer", "For metastatic or inoperable locally", null, null]
@@ -2416,7 +2413,8 @@
     ["28s", "line", "", "Light sedation deepens rapidly", "mask severe hypoventilation.", null]
   ],
   "suvorexant": [
-    ["44s", "row", "Either problem", "Orexin antagonists (DORAs) Suvorexant", null, null]
+    ["44s", "row", "Either problem", "Orexin antagonists (DORAs) Suvorexant", null, null],
+    ["44s", "line", "", "Suvorexant is contraindicated in", "a strong one).", null]
   ],
   "tacrolimus": [
     ["H56s", "line", "", "Other causes include epithelial sodium", "cyclosporine, tacrolimus and heparins.", "Impaired potassium excretion"]
@@ -2443,8 +2441,8 @@
     ["44s", "row", "One sleep, later every day", "Non-24-hour rhythm, mostly in", null, null]
   ],
   "temazepam": [
-    ["44s", "row", "Benzodiazepine", "7.5 mg", null, "Dose in old age"],
-    ["44s", "row", "Benzodiazepine", "Temazepam", null, "Half-life"],
+    ["44s", "row", "Benzodiazepine", "7.5 mg", null, "Dose in old age", "Temazepam"],
+    ["44s", "line", "", "Temazepam 8.8 hours", null, "Half-life"],
     ["44s", "line", "", "All benzodiazepines, above all", null, "Not for sleep"]
   ],
   "tenapanor": [
@@ -2582,7 +2580,7 @@
   ],
   "trazodone": [
     ["44s", "row", "Depression", "Trazodone from 25 mg", null, null],
-    ["44s", "row", "Antidepressant", "Trazodone", null, "@"]
+    ["44s", "line", "", "Why not trazodone? Reserve", null, null]
   ],
   "triamcinolone": [
     ["52s", "line", "", "A steroid injection into the", "for up to 2 months.", "Steroid injection into the knee"]
@@ -2592,8 +2590,8 @@
     ["22s", "row", "Two RAS inhibitors", "High potassium In chronic", null, null]
   ],
   "triazolam": [
-    ["44s", "row", "Benzodiazepine", "0.125–0.25 mg", null, "Dose in old age"],
-    ["44s", "row", "Benzodiazepine", "Enhances GABA; drowsiness, dizziness, amnesia, falls, tolerance,", null, null],
+    ["44s", "row", "Benzodiazepine", "0.125–0.25 mg", null, "Dose in old age", "Triazolam"],
+    ["44s", "row", "Benzodiazepine", "Enhances GABA; drowsiness, dizziness, amnesia, falls, tolerance,", null, null, "Triazolam"],
     ["44s", "line", "", "Triazolam is indicated only for", "tolerance develops with temazepam.", null]
   ],
   "trihexyphenidyl": [
@@ -2714,7 +2712,7 @@
     ["H79s", "row", "CNS infections", "CNS Aspergillus: voriconazole; Mucorales: liposomal", "on echinocandins—poor CNS penetration).", ""]
   ],
   "warfarin": [
-    ["77s", "row", "Warfarin target INR in older adults", "States older adults typically", null, "Dose and INR in old age"],
+    ["77s", "row", "Warfarin target INR in older adults", "States older adults typically", null, "Ham’s: dose and INR in old age"],
     ["77s", "key", "Valvular atrial fibrillation", "Warfarin, whatever the score. Moderate", null, null],
     ["106s", "hook", "", "Trap: avoid trimethoprim-sulfamethoxazole with warfarin when possible (Beers Criteria).", null, null]
   ],
@@ -2722,7 +2720,7 @@
     ["80s", "row", "Leukotriene receptor antagonist (LRA)", "Controller medication; not as effective as ICS", null, "Class · Leukotriene receptor antagonist (LRA) · Asthma"]
   ],
   "zaleplon": [
-    ["44s", "row", "Z-drug", "5 mg", null, "Dose in old age"],
+    ["44s", "row", "Z-drug", "5 mg", null, "Dose in old age", "Zaleplon"],
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null],
     ["44s", "line", "", "After even one complex", "or eszopiclone again.", null]
   ],
