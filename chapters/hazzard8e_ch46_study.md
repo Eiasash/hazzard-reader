@@ -58,14 +58,14 @@ Give **systemic antibiotics** only for sepsis, **spreading cellulitis** or osteo
 
 If you suspect bacteremia, **start broad** while cultures are pending, against gram-negative rods, gram-positive cocci and anaerobes. **Exam:** cellulitis without fever also got broad cover. Cefazolin alone (too narrow) and drugs matched to the swab were wrong.
 
-**Which antibiotic, by the germ you suspect**
+**Which antibiotic, by the organism you suspect**
 
 | Suspected | Drug |
 |---|---|
 | **Streptococci, or staphylococci sensitive to methicillin** | By mouth: cephalexin, cefadroxil, dicloxacillin or clindamycin |
 | **MRSA** | By mouth: clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin together with doxycycline.<br>Vancomycin may be needed. |
 | **Anaerobes** | Metronidazole, a carbapenem or a β-lactamase inhibitor |
-| **Germ not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above. |
+| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above. |
 
 **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
 
@@ -77,7 +77,7 @@ Debridement brings bacteria into the blood for a short time in as many as **50%*
 
 **Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is palpable or visible bone. **Exam:** pain, warmth and 6 weeks without healing called for a bone culture. There was no fever or leukocytosis.
 
-An X-ray can suggest it. MRI and **bone biopsy** confirm it. Most infections have several germs: *S. aureus*, Enterobacteriaceae and anaerobes.
+An X-ray can suggest it. MRI and **bone biopsy** confirm it. Most infections have several organisms: *S. aureus*, Enterobacteriaceae and anaerobes.
 
 1. Take bone for culture.
 2. Start broad intravenous antibiotics, then narrow them by the culture.
@@ -212,7 +212,7 @@ If he will not stay off his wound, consider a better mattress or an overlay, and
 
 ### Turning
 
-Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress. In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference.
+Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress. In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference. New pressure injuries occurred in 2.5%, 0.6% and 3.1%.
 
 Tilt them **30°** to the side, with the upper leg in front of the lower one and a pillow between the legs. In obesity 40° may be needed<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
 

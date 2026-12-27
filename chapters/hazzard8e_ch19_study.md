@@ -302,7 +302,7 @@ For example, a pharmacist medication-review program fails if inner-setting staff
 **Workflow — Donabedian quality measurement and CFIR implementation in older adults (p. 272)**
 
 ```flow
-Structure: accreditation, electronic records and orders, checked from time to time -> Process: beta-blocker after a heart attack, vaccines, screening, checked in real time
+Structure: accreditation, electronic records and orders, checked from time to time -> Process: beta-blocker after a myocardial infarction, vaccines, screening, checked in real time
 Outcome: use what matters to the patient (events, reported outcomes) together with valid indirect measures, such as blood pressure and HbA1c. Readmission within 30 days is another such measure
 Does the older adult have several diseases or a short life expectancy?
 yes: Weigh a benefit that comes after 5-10 years against hypoglycemia now, drug interactions and an impractical regimen

@@ -33,7 +33,7 @@ In Israel, the statutory health basket funds palliative and hospice care through
 
 ## Advanced dementia
 
-**Exam:** how does palliative care in dementia differ from that in cancer? **Not in the burden: the physical symptoms are as heavy.** In their last year 64% of these patients had pain, 59% constipation and 57% no appetite.
+**Exam:** how does palliative care in dementia differ from that in cancer? **Not in the burden: the physical symptoms are as heavy.** In their last year 64% of these patients had pain, 59% constipation and 57% no appetite. Confusion came in 83%, urinary incontinence in 72% and low mood in 61%.
 
 It is not only for the last stage, and a specialist helps here as well. What differs is that he can no longer tell you what hurts.
 
@@ -99,7 +99,17 @@ Only in the final stage is it left out, when he suffers much and had not wanted 
 
 **Exam:** he cannot speak and is restless. Measure his pain with [PAINAD](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf): you watch his breathing, his sounds, his face, his body and whether he can be comforted. Scales of numbers or faces need his own answer. Score him while he is moved. If he grimaces each time you turn the hip, it hurts, and he is not aggressive.
 
+The five parts of PAINAD together give 0 to 10 points. The more points, the more pain. It takes less than 5 minutes.
+
 **Treat in steps:** paracetamol first, then a small dose of an opioid. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
+
+**The five steps when he is restless**
+
+1. Say exactly what he does, and how bad it is.
+2. Look for what sets it off.
+3. Take it away: pain, a full bladder, noise.
+4. Try what is not a drug.
+5. Only then a drug, when he or those who care for him are in danger.
 
 **An antipsychotic is the last step,** only when he is in danger or suffers badly: the lowest dose, for the shortest time, looked at again at least every 6 weeks<span class="study-source-link"> (NICE, 2018)</span>.
 
@@ -112,6 +122,8 @@ Only in the final stage is it left out, when he suffers much and had not wanted 
 
 **The surprise question:** would I be surprised if he died in the next year? If not, talk with him about his goals now.
 
+**In advanced dementia** these say that the time is short: weight loss that cannot be turned, a low BMI, needing help with everything, and a very high age.
+
 **What no longer pays:** cancer screening and tight control of the glucose need years to help. If he will not live that long, he gets only the harm. In a fit old person who has more than 10 years, screening for bowel cancer can still be right.
 
 **How to tell him:**
@@ -123,7 +135,7 @@ Only in the final stage is it left out, when he suffers much and had not wanted 
 
 The truth, told well, does not take away his hope and does not make him more anxious.
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp. 1050–1052</a>, <a href="?chapter=11#p162">Ch. 11, p. 162</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp. 1050–1052</a>, <a href="?chapter=11#p162">Ch. 11, p. 162</a>.; <a href="?chapter=67#p1048">Hazzard p. 1048</a></p>
 
 ## What he wants
 
@@ -188,7 +200,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 ## The last weeks and days
 
-**Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** A diuretic into the vein can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
+**Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** An intravenous diuretic can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
 
 ### He is short of breath
 
@@ -215,9 +227,9 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 
 **Start a laxative on the same day.** Constipation comes in 41% to 94% of these patients.
 
-**Weak kidneys?** Avoid morphine: its products build up and poison him. Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
+**Renal impairment?** Avoid morphine: its metabolites accumulate and are toxic. Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
 
-**He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous infusion under the skin.
+**He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous subcutaneous infusion.
 
 ### His breath rattles
 
@@ -229,9 +241,11 @@ He is not choking, and it probably does not trouble him. Tell this to the family
 
 **Palliative sedation is the last resort:** a symptom that he cannot bear, after every other treatment failed. That he is dying is no reason by itself.
 
-**Suffering is more than pain.** It has a body, a mind, a family and a faith. Ask what gives him strength, and call the person he trusts.
+**Suffering is more than pain.** It has a body, a mind, a family and a faith. Ask what gives him strength, and call the person he trusts. FICA helps you to ask: about his **F**aith, its **I**mportance for him, his **C**ommunity, and how to **A**ddress it in his care.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp. 1071–1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; <a href="?chapter=72#p1105">p. 1105</a>; Abernethy 2010; Nava 2013; NICE NG31, 2015; Harrison 22e, p. 91.</p>
+Cicely Saunders, the founder of modern palliative care, called this **total pain**: physical, psychological, social and spiritual.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp. 1071–1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; <a href="?chapter=72#p1105">p. 1105</a>; Abernethy 2010; Nava 2013; NICE NG31, 2015; Harrison 22e, p. 91.; <a href="?chapter=67#p1053">Hazzard p. 1053</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
 
 ## Book quirks

@@ -8,6 +8,8 @@ Thyroid disease becomes more common with age, but its symptoms are often weaker 
 
 Measure **TSH first**, then free T4 if TSH is abnormal. A normal TSH means normal function, but in suspected central disease measure free T4 too. If TSH is low and free T4 is normal, **check T3**.
 
+**Why free T4:** the thyroid secretes 11 times as much T4 as T3. Only 0.04% of the T4 and 0.4% of the T3 is free, and only the free hormone is active. The rest is protein-bound.
+
 **Memory hook:** The pituitary is the thermostat. It sends more TSH when thyroid hormone is low.
 
 **The tests give the name, symptoms play no part**
@@ -140,11 +142,11 @@ Evidence is insufficient to recommend routine screening<span class="study-source
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1550">Hazzard pp. 1550–1551</a>, <a href="?chapter=98#p1553">1553–1554</a>; NICE guideline NG145, 2023; ETA subclinical hyperthyroidism guideline (Biondi et al.), 2015; USPSTF thyroid dysfunction screening, 2015</p>
 
-## Underactive thyroid: start low, recheck late
+## Hypothyroidism: start low, recheck late
 
 Fatigue (68%) and weakness (53%) are the only signs found in more than half of older patients. Others are dry skin, cold intolerance, high cholesterol, slow pulse and muscle disease. Cognitive decline comes late. The main cause is **Hashimoto thyroiditis**. Other causes: thyroid surgery, radioiodine, radiation for head and neck cancer, and drugs.
 
-**Signs of an underactive thyroid that are rarer in the old**
+**Signs of hypothyroidism that are rarer in the old**
 
 | Sign | 70 and over | 55 and under |
 | --- | --- | --- |
@@ -204,7 +206,7 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 <p class="section-sources">Sources: <a href="?chapter=98#p1552">Hazzard pp. 1552–1553</a>; Harrison 22e, p. 3032; ATA hypothyroidism guideline, 2014</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-766aecb1c1359ae07b51af4b,mcq-b2542a05496f3c5c65789a5f">Asked 2x · 2025, 2020</a></p>
 
-## Overactive thyroid in the old
+## Hyperthyroidism in old age
 
 It can look like a wasting illness: apathy, few adrenergic signs (weaker response or a beta blocker), often no goiter or eye disease. Look for proximal muscle weakness, atrial fibrillation and heart failure.
 
@@ -337,7 +339,7 @@ If you suspect compression by an untreated benign goiter, repeat ultrasound and 
 
 ### Thyroid cancer
 
-Most thyroid cancers are papillary. In older patients the disease is more often aggressive and multicentric, and it recurs more. Still, 5-year survival is 98% at ages 50 to 64, 97% at 65 to 74, and 88% from 75.
+Most thyroid cancers are papillary. The incidence rises with age and peaks at 65 to 69. In older patients the disease is more often aggressive and multicentric, and it recurs more. Still, 5-year survival is 98% at ages 50 to 64, 97% at 65 to 74, and 88% from 75.
 
 **Types of thyroid cancer**
 
@@ -354,9 +356,9 @@ Most thyroid cancers are papillary. In older patients the disease is more often 
 
 After surgery, high-dose levothyroxine to suppress TSH is recommended in high-risk disease. Beta blockers can soften its effect on the heart, and bisphosphonates its effect on bone. **Exam:** in low-risk disease, TSH in the lower half of the normal range is acceptable. **Now:** anywhere in the normal range, in low- or intermediate-risk disease. Long-term suppression is not suggested there with no sign of recurrence<span class="study-source-link"> (ATA, 2025)</span>.
 
-Some patients need radioactive iodine for residual disease in the neck or spread outside it. With recombinant TSH the iodine scan can be done without stopping levothyroxine first. Kinase inhibitors are for metastases that do not respond to it.
+Some patients need radioactive iodine for residual disease in the neck or spread outside it. With recombinant TSH the iodine scan can be done without stopping levothyroxine first. Some metastases do not respond to radioactive iodine. Kinase inhibitors are for metastases that do not respond to it.
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1555">Hazzard pp. 1555–1556</a>; Harrison 22e, p. 3049; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); NICE guideline NG145, 2023; ATA differentiated thyroid cancer guideline (Ringel et al.), 2025; Harrison 22e, p. 3048</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1555">Hazzard pp. 1555–1556</a>; Harrison 22e, pp. 3048, 3049; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); NICE guideline NG145, 2023; ATA differentiated thyroid cancer guideline (Ringel et al.), 2025</p>
 
 ## How common it is, and what age does to the gland
 

@@ -147,6 +147,7 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 - **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
 - **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
 - **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
+- **He took one and now needs a nitrate to save his life:** wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
 
 > Current practice (not the book): Exam: take sildenafil and vardenafil on an empty stomach; now: with or without food, though a high-fat meal delays the effect. <span class="study-source-link">— Viagra label, 2023; EAU, 2026</span>
@@ -215,7 +216,7 @@ yes: This is hypogonadism. Testosterone improves libido, activity and ED modestl
 no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
 ```
 
-In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more heart attacks or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
+In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more myocardial infarctions or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 

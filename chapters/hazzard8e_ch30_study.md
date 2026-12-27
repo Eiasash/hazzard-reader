@@ -48,7 +48,7 @@ It rises falsely in renal failure or high-dose corticosteroid therapy. In a pati
 
 ### Measure what she eats
 
-Use a 24-hour recall or 3-day food diary in outpatients, and record measured intake in hospitals and nursing homes. In one study of older inpatients who were not terminally ill, eating under half of the maintenance needs went with a sevenfold mortality risk.
+Use a 24-hour recall or 3-day food diary in outpatients, and record measured intake in hospitals and nursing homes. In one study of older inpatients who were not terminally ill, eating under half of the maintenance needs went with a sevenfold mortality risk. More than 20% of them ate so little.
 
 In hospital, measure intake daily, until she eats enough again, when she is:
 
@@ -57,6 +57,8 @@ In hospital, measure intake daily, until she eats enough again, when she is:
 - Losing weight or showing persistently low prealbumin
 
 ### Is it malnutrition, and how severe
+
+The **short MNA** (Mini-Nutrition Assessment) has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index. The **MUST** looks at the body mass index, the weight lost, and how long he has eaten too little.
 
 Screen with the Malnutrition Screening Tool (MST), Malnutrition Universal Screening Tool (MUST), or Mini-Nutrition Assessment (MNA). Proposed adult malnutrition criteria require at least 2 of these 6 features:
 
@@ -80,6 +82,11 @@ No severity criteria are definitive, so read each column as one pattern.
 | Serum transferrin | 1.5–2.0 g/L (150–200 mg/dL) | < 1 g/L (100 mg/dL) |
 | Total lymphocytes | 800–1200/µL | < 800/µL |
 
+Two roads lead to malnutrition, alone or together:
+
+- **Starvation:** he only eats too little. The body burns its fat and spares the muscle. Eating again usually repairs it.
+- **Cachexia:** inflammation breaks down protein and muscle, and feeding may not stop it. It goes with cancer, kidney failure and chronic obstructive pulmonary disease (COPD).
+
 ### Find the cause
 
 Once the loss is **confirmed**, ask **whether she eats enough**. If not, see the next section.
@@ -94,9 +101,11 @@ A watery stool can make **fecal elastase** falsely low. Consider a repeat test t
 
 The most common single causes of involuntary loss are depression, gastrointestinal disease and cancer.
 
+After age 65 poor nutrition is common: 6% to 15% of outpatients, 12% to 50% of patients in hospital and 25% to 60% in institutions. In COPD 20% to 70% are malnourished. Dyspnea, inflammation and early satiety are among the causes.
+
 Cancer that causes weight loss is rarely occult, as careful history, physical examination, and basic tests find most cases. Active surveillance is preferred over extensive undirected testing for the ~25% left unexplained.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p411">Hazzard pp. 411–412</a>, <a href="?chapter=30#p422">422–425</a>, <a href="?chapter=30#p427">427</a>; Harrison 22e, pp. 2616, 2618, 3188; GLIM, 2025; UK pancreatic exocrine insufficiency guideline, 2021</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p435">Hazzard p. 435</a>; <a href="?chapter=30#p411">Hazzard pp. 411–412</a>, <a href="?chapter=30#p422">422–425</a>, <a href="?chapter=30#p427">427</a>; Harrison 22e, pp. 2616, 2618, 3188; GLIM, 2025; UK pancreatic exocrine insufficiency guideline, 2021; NICE nutrition support guideline CG32, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b26cdc007e22b5187d35b3b">Asked 1x · 2024</a></p>
 
 ## Why is she not eating, and what to do first
@@ -197,6 +206,15 @@ After prolonged poor intake, carbohydrate given too rapidly releases insulin. Ph
 
 **At risk of refeeding, thiamine comes before the first feed:** 200 to 300 mg a day, starting at least 30 minutes before it and for the first 10 days<span class="study-source-link"> (NICE; Reber et al., 2019)</span>. Without it, feeding or even a glucose infusion can cause thiamine deficiency encephalopathy<span class="study-source-link"> (Harrison 22e, p. 2626)</span>.
 
+**Who is at high risk of refeeding syndrome (NICE)**
+
+| The sign | One is enough | Two are needed |
+|---|---|---|
+| **Body mass index** | Below 16 | Below 18.5 |
+| **Weight lost in 3 to 6 months** | More than 15% | More than 10% |
+| **Almost no food** | More than 10 days | More than 5 days |
+| **Other** | Low potassium, phosphate or magnesium before feeding | Alcohol abuse, or a drug: insulin, chemotherapy, antacids, diuretics |
+
 High risk is, for example, almost no food for more than 10 days<span class="study-source-link"> (NICE)</span>. **How fast to feed then, the guidelines differ:**
 
 - **NICE, cautious:** at most 10 kcal/kg a day at first, full needs in 4 to 7 days. After more than 15 days of almost no food, or with a BMI below 14, only 5 kcal/kg a day with the heart rhythm monitored all the time.
@@ -204,7 +222,7 @@ High risk is, for example, almost no food for more than 10 days<span class="stud
 
 **Two definitions of the syndrome are in use**
 
-- **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories.
+- **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories. A fall of 10% to 20% is mild, and of 20% to 30% moderate. More than 30%, or an organ that fails from it, is severe.
 - **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of the needs, without another cause and with symptoms.
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="431" data-reader-metadata="exam"></span>
@@ -223,6 +241,8 @@ First ask about her prognosis and wishes.
 **In advanced dementia, no feeding tube.** Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort. Tube feeding goes with agitation, restraints and worsening pressure ulcers<span class="study-source-link"> (AGS Choosing Wisely)</span>. <a href="?chapter=71#p1094">Feeding decisions in dementia</a>.
 
 In hospital, **start support early**: do not wait for her intake to improve. One approach acts after 5 to 7 days of severely limited intake, or a loss of over 10% of the weight before the illness. Take that as the latest point, because lost muscle is hard to regain.
+
+In sepsis or a major injury she can lose almost 0.6 kg of lean body mass a day. A loss of more than 40% of the lean mass is probably fatal. After a major injury, tube feeding within 24 hours did better than later feeding.
 
 When food and supplements fail, a functioning gut favors tube feeding. Avoid it in:
 
@@ -243,13 +263,15 @@ When food and supplements fail, a functioning gut favors tube feeding. Avoid it 
 
 Always confirm tube placement radiologically before feeding. Endoscopic or radiologic gastrostomy placement carries a 1%–3% risk each for infection, hemorrhage, and peritonitis.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p425">Hazzard pp. 425</a>, <a href="?chapter=30#p428">428–432</a>, <a href="?chapter=30#p435">435</a>; AGS Choosing Wisely, 2015</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p407">Hazzard p. 407</a>; <a href="?chapter=30#p425">Hazzard pp. 425</a>, <a href="?chapter=30#p428">428–432</a>, <a href="?chapter=30#p435">435</a>; AGS Choosing Wisely, 2015</p>
 
 ## The tube feed runs: what goes wrong
 
 Start at 10 to 30 mL/h. Outside intensive care, advance by 25 mL/h every 6 to 12 hours as tolerated. At risk of refeeding syndrome, the calories allowed for the day set the pace, not this rate.
 
-No formula covers the basal water need (about 30 mL/kg a day), so most patients need extra. Fever adds 300 to 400 mL per degree Celsius.
+In intensive care there are two ways. One is a small ("trophic") feed, 25% to 30% of the needs for 6 days. The other goes up to the full rate within 24 to 48 hours, and ASPEN prefers it for the severely malnourished.
+
+No formula covers the basal water need (about 30 mL/kg a day), so most patients need extra. A formula is at most 70% to 80% water. Fever adds 300 to 400 mL per degree Celsius.
 
 **Flush the tube with water** every 4 to 8 hours on a continuous feed. Before and after each separate feed or drug, flush with 30 mL of warm water. This helps to keep it from plugging.
 
@@ -257,11 +279,12 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 
 **Which formula**
 
-- **Standard:** most patients, also most with diabetes if glucose treatment is adjusted.
-- **Concentrated:** when volume must be limited. It clogs more easily.
+- **Standard:** most patients, also most with diabetes if glucose treatment is adjusted. It has 1.0 to 1.2 kcal/mL.
+- **Concentrated:** when volume must be limited. It clogs more easily. It has 1.5 to 2.0 kcal/mL.
 - **Renal, low in electrolytes:** before dialysis, when potassium or fluid must be limited.
 - **Hepatic:** only when encephalopathy limits protein despite treatment.
 - **Predigested:** rarely needed.
+- **With added fiber:** to try when a patient on the feed has diarrhea or constipation. Fiber for everybody does not prevent diarrhea.
 
 **Problems on the feed**
 
@@ -279,7 +302,7 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 
 ## Obesity: what it harms, and who should lose weight
 
-By body mass index (BMI), overweight is 25 to under 30 kg/m², and obesity is **30 kg/m² or more**.
+By body mass index (BMI), overweight is 25 to under 30 kg/m², and obesity is **30 kg/m² or more**. Obesity has three classes: class I from 30, class II from 35 and class III from 40.
 
 > Current practice (not the book): Exam: abdominal obesity is a waist of 89 cm or more in women and 102 cm or more in men. Now: above 80 cm in women and above 94 cm in men of European or Middle Eastern origin. <span class="study-source-link">— Harrison 22e, p. 3188, 2025</span>
 
@@ -301,7 +324,7 @@ A waist-to-hip ratio above 1.0 in men and 0.8 in women also marks central fat.
 
 ### Bone, muscle and survival
 
-- **Bone:** overweight or obesity after age 65 may protect against fractures. Bone density is higher, partly because the extra weight loads the bone.
+- **Bone:** overweight or obesity after age 65 may protect against fractures. Bone density is higher, partly because the extra weight loads the bone. Fat tissue also turns androstenedione into estrone, an estrogen.
 - **Muscle:** obesity in general goes with **more** lean mass. The special case is sarcopenic obesity: heavy with relatively little muscle, and an especially high risk of disability. The BMI does not show it.
 - **Survival:** it is unclear at which BMI mortality begins to rise. Some analyses see it rise from 25. Others suggest a possible survival advantage in selected older adults.
 
@@ -327,6 +350,8 @@ Semaglutide and a dual GLP-1 and GIP agonist promote weight loss. Their safety a
 
 In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers the combined rate of cardiovascular death, nonfatal infarction and nonfatal stroke<span class="study-source-link"> (SELECT, 2023)</span>. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
 
+In SELECT 6.5% had such an event with the drug and 8.0% without it.
+
 <p class="section-sources">Sources: <a href="?chapter=30#p411">Hazzard pp. 411–414</a>; Harrison 22e, p. 3188; SELECT, 2023; STEP-HFpEF, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5a499e769081989f66f37ce2">Asked 1x · 2021</a></p>
 
@@ -336,11 +361,13 @@ In overweight or obesity with cardiovascular disease and no diabetes, semaglutid
 
 Maintenance takes **25 to 30 kcal/kg a day**. The book estimates 30 to 40 kcal/kg under stress and 40 to 50 kcal/kg in sepsis. All three tend to overestimate in older and obese patients.
 
+Another way starts from the resting need, by the Harris-Benedict or the Schofield formula. Multiply it by 1.3 in mild illness, 1.5 in moderate and 1.7 to 1.8 in severe illness.
+
 **Check the energy as well as the protein.** Below 30 kcal/kg (126 kJ/kg) of energy, more protein is needed to hold nitrogen balance, and a negative energy balance usually precipitates negative nitrogen balance.
 
 This risk is particularly high in bed-bound patients with injury, infection or acute inflammation. High-dose corticosteroids can have a similar effect.
 
-Because micronutrient needs drop less than energy needs, meals must be nutrient dense.
+Because micronutrient needs drop less than energy needs, meals must be nutrient dense. The energy needed per kilogram falls by up to 33% between the third and the ninth decade.
 
 ### Protein
 
@@ -367,7 +394,7 @@ Impaired thirst and reduced urinary water conservation heighten dehydration risk
 A measured serum osmolality **above 300 mOsm/kg** with normal glucose and urea means that he drinks too little<span class="study-source-link"> (ESPEN, 2022)</span>:
 
 - **He looks well:** encourage him to drink more of the drinks he likes. Oral rehydration solution is not indicated.
-- **He looks unwell:** offer fluid under the skin or into a vein as well.
+- **He looks unwell:** offer subcutaneous or intravenous fluid as well.
 - **He cannot drink:** consider fluid into a vein.
 
 ### Fiber and diet
@@ -383,9 +410,11 @@ The goal is **20 to 35 g a day**. Raise fiber slowly, over several weeks, becaus
 
 Psyllium, although soluble, relieves constipation<span class="study-source-link"> (AGA/ACG, 2023)</span>. Give a fiber supplement only with **enough fluid**, otherwise constipation may get worse. If he is bed-bound or drinks little, start with another laxative. <a href="?chapter=87s&amp;focus=full">Which laxative for which patient</a>.
 
+Carbohydrate usually gives 55% to 70% of the energy, fat less than 30% and protein about 15%. At least 50 to 100 g of carbohydrate a day prevents ketosis. Ketosis takes away the appetite, and may bring lethargy and depression.
+
 Some experts support a Mediterranean-style diet: olive oil, nuts, fish and white meat, with little red or processed meat. It may not suit frail patients, especially with involuntary weight loss or a BMI below 20. They may need a high-fat diet.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 415–418</a>, <a href="?chapter=30#p425">425</a>, <a href="?chapter=46#p692">Ch. 46 p. 692</a>, <a href="?chapter=49#p737">Ch. 49 p. 737</a>, <a href="?chapter=87#p1378">Ch. 87 p. 1378</a>; Harrison 22e, p. 2717; ESPEN geriatric nutrition guideline, 2022; KDIGO CKD guideline, 2024; AGA/ACG chronic idiopathic constipation guideline, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p414">Hazzard p. 414</a>; <a href="?chapter=30#p415">Hazzard pp. 415–418</a>, <a href="?chapter=30#p425">425</a>, <a href="?chapter=46#p692">Ch. 46 p. 692</a>, <a href="?chapter=49#p737">Ch. 49 p. 737</a>, <a href="?chapter=87#p1378">Ch. 87 p. 1378</a>; Harrison 22e, p. 2717; ESPEN geriatric nutrition guideline, 2022; KDIGO CKD guideline, 2024; AGA/ACG chronic idiopathic constipation guideline, 2023</p>
 
 ## Vitamin B12 and folate
 
@@ -434,6 +463,19 @@ Folate deficiency goes with general malnutrition, above all with alcohol abuse, 
 - **Treating deficiency:** the endocrine chapter gives 800 to 1,000 IU/day of vitamin D for mild to moderate deficiency. Severe deficiency can require 2,000 IU/day of vitamin D3 for 6 to 12 months. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Replacement regimens and thresholds</a>.
 
 The upper limit of vitamin D is 4,000 IU/day. Choosing Wisely advises against routine vitamin D screening, and high-dose vitamin D may raise falls, hospitalization, and death.
+
+**The other vitamins: what he needs a day, and the upper limit**
+
+| Vitamin | Needed a day | Upper limit |
+|---|---|---|
+| **A** | 900 µg men, 700 µg women | 3000 µg |
+| **E** | 15 mg | 1000 mg |
+| **K** | 120 µg men, 90 µg women | Not known |
+| **B6** | 1.7 mg men, 1.5 mg women | 100 mg |
+| **B12** | 2.4 µg | Not known |
+| **Folic acid** | 400 µg | 1000 µg |
+| **C** | 90 mg men, 75 mg women | 2000 mg |
+| **Selenium** | 55 µg | 400 µg |
 
 ### Choosing a calcium supplement
 
@@ -496,9 +538,12 @@ Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
 | Low glucose | Prevent it: do not stop or interrupt PN suddenly. |
 | High triglycerides | Lower the fat infusion rate, the frequency of lipids, or both. |
 | High carbon dioxide | Lower total calories and give more of the energy as fat. |
-| Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes. |
+| Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes.<br>Cholestasis comes later, after 3 weeks or more. Even a little enteral feeding may help. |
 | Line infection | Hand hygiene and maximal barrier precautions at insertion<br>Single-lumen catheter<br>A line used only for PN<br>Aseptic line care |
 | Fluid overload | Give less volume with more concentrated nutrients. |
+| Acidosis or alkalosis | Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |
+
+**To keep the line open,** flush it regularly and draw no blood from it. Urokinase can open a blocked line.
 
 Refeeding syndrome can follow PN too: start it slowly and do not overfeed (<a href="#the-first-days-of-feeding-refeeding-syndrome">The first days of feeding</a>).
 
@@ -508,11 +553,13 @@ Refeeding syndrome can follow PN too: start it slowly and do not overfeed (<a hr
 
 **Fat rises and muscle falls, even at a stable weight.** Between the second and ninth decades the share of weight that is fat grows by 35% to 50% in women, and more in men. Older adults carry more visceral fat at any given waist circumference.
 
+Muscle falls by up to 45% between the third and the eighth decade, above all the fast (type II) fibers. Weight usually rises until age 60. After 70 the risk of losing weight grows with every year.
+
 Even 1 to 2 weeks of bed rest can cost muscle mass, strength and function although he eats enough. Overfeeding does not prevent this, and the excess turns into fat.
 
 Nutrition alone has not been shown to restore muscle, strength or endurance in frail older adults with recent weight loss. In studies of healthy older men, progressive resistance training plus high protein (up to 1.6 g/kg/day) may build muscle best.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p407">Hazzard pp. 407</a>, <a href="?chapter=30#p409">409</a></p>
+<p class="section-sources">Sources: <a href="?chapter=30#p408">Hazzard p. 408</a>; <a href="?chapter=30#p407">Hazzard pp. 407</a>, <a href="?chapter=30#p409">409</a></p>
 
 ## Book quirks
 
@@ -526,7 +573,7 @@ Nutrition alone has not been shown to restore muscle, strength or endurance in f
 | Refeeding in the first days | Glucose rises. Phosphate, potassium and magnesium fall, because they move into the cells.<br>At risk: thiamine before the first feed.<br>First three days: check them and thiamine, and replace even mild deficiency. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a>, ESPEN 2022, NICE</span> · <span class="exam-chip">2023, 2020</span> |
 | Drugs that cut appetite | Suspect any drug being taken. Levetiracetam can cause anorexia.<br>Also antidepressants, cardiac drugs, antimicrobials and antiparkinsonian drugs. | <span class="study-source-link"><a href="?chapter=30#p410">p. 410</a>, <a href="?chapter=30#p422">p. 422</a></span> · <span class="exam-chip">2022</span> |
 | Anorexia or cachexia: first steps | Stop drugs that interfere with eating, help with feeding and clarify the goals.<br>Avoid prescription appetite stimulants and high-calorie supplements. | <span class="study-source-link"><a href="?chapter=30#p422">p. 422</a>, AGS Choosing Wisely</span> · <span class="exam-chip">2020</span> |
-| Obesity by body mass index | 30 or more is obesity. From 25 to under 30 is overweight.<br>Excess weight can cause or worsen urinary incontinence. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
+| Obesity by body mass index | 30 or more is obesity. From 25 to under 30 is overweight.<br>Class II starts at 35, class III at 40.<br>Excess weight can cause or worsen urinary incontinence. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
 | Low body mass index in old age | Below 19: higher mortality.<br>Now, from age 70, below 22 counts as low and below 20 as severely low. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
 | Albumin and prealbumin | Albumin: a half-life of about 20 days.<br>Prealbumin: 2 to 3 days.<br>Both fall with inflammation alone.<br>**Now:** neither is recommended to diagnose malnutrition. | <span class="study-source-link"><a href="?chapter=30#p423">p. 423</a></span> · <span class="exam-chip">2024</span> |
 | Severe protein-energy malnutrition | Read together: more than 20% weight loss, albumin below 21 g/L, transferrin below 1 g/L and lymphocytes below 800/µL. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |

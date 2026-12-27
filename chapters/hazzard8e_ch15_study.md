@@ -13,6 +13,14 @@ A previously independent patient who becomes quiet, distractible, and slow to re
 - **Male sex** is a risk factor (<a href="?chapter=15#book-table-15-3">Table 15-3</a>).
 - ED delirium is associated with prolonged hospital stays, cognitive and functional decline, and **post-hospital depression**.
 
+**Who gets delirium more easily**
+
+- old age, male sex, little schooling
+- dementia, depression, renal impairment, cirrhosis, the end of life
+- he needs help in daily life, or he hardly moves
+- alcohol, many drugs, drugs that act on the brain
+- poor hearing or sight, dehydration, poor nutrition
+
 Clinician judgment alone misses delirium. The chapter favors the **brief Confusion Assessment Method (bCAM), Richmond Agitation-Sedation Scale (RASS), and 4 'A's Test (4AT)**.
 
 ### 4AT: the points
@@ -48,6 +56,9 @@ The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) th
 
 - **–1, drowsy:** to your voice he keeps eye contact for **more than 10 seconds**.
 - **–2, light sedation:** less than 10 seconds.
+- **–3, moderate sedation:** he moves or opens his eyes to your voice, but without eye contact.
+- **–4, deep sedation:** no answer to your voice, only to touch.
+- **+1** is restless, **+2** agitated, **+3** very agitated: he pulls out tubes or is aggressive.
 
 A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. A negative DTS makes delirium unlikely, and a positive one leads to bCAM.
 
@@ -57,6 +68,8 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 - **Step II, inattention:** the months backward from December to July. **More than 1 error** is positive, and so is a patient too agitated or sedated to test.
 - **Step III:** after positive steps I and II, any RASS score other than 0 makes bCAM positive. If it is 0, Step IV decides.
 - **Step IV, disorganized thinking:** four yes/no questions and a two-finger command. **1 error** is enough.
+- **The four questions:** Does a stone sink in water? Are there fish in the sea? Do 2 pounds weigh more than 1? Can you use a hammer to pound a nail?
+- **The command:** show him two fingers and ask for the same. Then with the other hand, without showing it.
 
 A negative bCAM does not exclude delirium: its sensitivity was 78% to 84%<span class="study-source-link"> (Han et al., 2013)</span>.
 
@@ -91,12 +104,14 @@ Find the cause and treat it. Discharging untreated delirium invites return ED vi
 Besides infection, medication changes and metabolic disorders, these can bring it on<span class="study-source-link"> (<a href="?chapter=58s&amp;focus=full">more causes: Delirium</a>)</span>:
 
 - hypoxia, hypercarbia or shock
-- a heart attack, sometimes without chest pain, or heart failure
+- a myocardial infarction, sometimes without chest pain, or heart failure
 - undertreated pain
 - drug use or withdrawal
 - stroke, intracranial hemorrhage or seizure
 - meningitis or encephalitis
 - hypothermia or hyperthermia
+- sodium or calcium out of range, thyroid disease, kidney or liver failure
+- a brain tumor, a very high blood pressure, serotonin syndrome, autoimmune encephalitis
 
 Ward teams often use a different scale, so tell them clearly what you found and what you did.
 
@@ -134,6 +149,19 @@ After excluding delirium, about **31%** of ED patients older than 65 years still
 | **AMT4** | The four orientation questions<br>**Any error** = high risk | Fast orientation screen<br>Often misses highly educated patients |
 | **Ottawa 3DY (O3DY)** | 4 items: day, date, "world" spelled backward, year; **any error** = positive | Brief bedside screen; often misses highly educated patients |
 
+**The 8 questions of the cAD8.** The person who knows him says whether, in the last years, his thinking has changed in:
+
+- judgment, as when he falls for a scam or decides badly about money
+- interest in hobbies
+- repeating questions and stories
+- learning to use a device
+- knowing the month or the year
+- complicated money matters, such as bills and taxes
+- remembering appointments
+- thinking and memory in general
+
+Each yes is 1 point.
+
 ### Before he goes home
 
 A positive screen is not a diagnosis of dementia, but he may not understand or remember the plan at home. Reflexive hospital admission is probably inappropriate for medically stable patients. Instead, verify discharge comprehension, adjust care transitions, and arrange outpatient evaluation.
@@ -146,7 +174,7 @@ A positive screen is not a diagnosis of dementia, but he may not understand or r
 
 ## Bruises or neglect: protect and report
 
-Elder abuse includes physical or psychological harm, financial exploitation, and neglect. It remains severely underreported because of fear or caregiver dependence. Interview privately and check dehydration or poor disease control for neglect<span class="study-source-link"> (<a href="?chapter=48">chapter 48</a>)</span>.
+Elder abuse includes physical or psychological harm, financial exploitation, and neglect. It remains severely underreported because of fear or caregiver dependence. Interview privately and check dehydration or poor disease control for neglect<span class="study-source-link"> (<a href="?chapter=48">chapter 48</a>)</span>. As few as 1 in 14 cases is reported.
 
 The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>) combines AMT4 with six past-6-month questions. Questions cover daily help, belittling and being told that he gives too much trouble. Others cover threats, financial coercion and attempted physical harm. Sensitivity was 94.1%, specificity 84.3%<span class="study-source-link"> (Platts-Mills et al., 2020)</span>.
 
@@ -193,7 +221,7 @@ If the patient reports reliably, integrate answers, complaint, and observations,
 
 ### The Clinical Frailty Scale
 
-The **Clinical Frailty Scale (CFS)** appears to predict **death within 30 days**. Whether it can also sort patients by their risk of return visits or loss of function is not known. The present scale has nine points, and 5 or more is frailty.
+The **Clinical Frailty Scale (CFS)** appears to predict **death within 30 days**. Whether it can also sort patients by their risk of return visits or loss of function is not known. The present scale has nine points, and 5 or more is frailty. [Frailty](?chapter=42s&focus=full) tells what each of the nine points means.
 
 In acute illness, score how he was **two weeks ago**, not how he is today. A man who then drove, shopped and gardened alone is fit or managing well, even if pneumonia keeps him in bed today<span class="study-source-link"> (<a href="?chapter=42#p620">chapter 42</a>)</span>.
 
@@ -201,11 +229,15 @@ In acute illness, score how he was **two weeks ago**, not how he is today. A man
 
 Two checklists are positive at **2 or more**: the Identification of Seniors at Risk (ISAR), with 6 questions, one on more than 3 drugs, and the Triage Risk Screening Tool (TRST), also positive with cognitive impairment alone.
 
+**ISAR asks:** Did he need help before this illness? Does he need more since? Was he in hospital in the last 6 months? Does he see badly? Is his memory bad? Does he take more than 3 drugs?
+
+**TRST looks for** poor memory, trouble walking or a fall, 5 or more drugs, an ED visit in the last 30 days or a hospital stay in the last 90, living alone without help, and the worry of the nurse.
+
 Neither accurately separates high from low risk of return visits, decline, institutionalization or death. Pooled with a third tool, their positive likelihood ratio is **0.98 to 1.40**, so a positive screen barely moves the risk.
 
 Give every older patient simple, harmless measures against delirium and falls.
 
-<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard pp. 214</a>, <a href="?chapter=15#p217">217–218</a>; Goldstein et al. 2012 (frailty in the emergency department, review with the TRST and ISAR items); McCusker et al. 1999 (ISAR); ISAR manual, version 2, 2022; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Dalhousie University, Clinical Frailty Scale guidance and top tips, 2020; <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard pp. 214</a>, <a href="?chapter=15#p217">217–218</a>; Goldstein et al. 2012 (frailty in the emergency department, review with the TRST and ISAR items); McCusker et al. 1999 (ISAR); ISAR manual, version 2, 2022; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Dalhousie University, Clinical Frailty Scale guidance and top tips, 2020; <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; Goldstein et al., frailty in the emergency department, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-65c8bffe42c22e000a778db8">Asked 1x · 2020</a></p>
 
 ## After a fall: why, what is hidden, what prevents the next
@@ -213,6 +245,9 @@ Give every older patient simple, harmless measures against delirium and falls.
 **First, what cannot wait:**
 
 - **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
+- A head injury and more than one vomit, a seizure, a focal sign, or a GCS below 15 after 2 hours: head CT within 1 hour.
+- **Also within 1 hour:** a GCS of 12 or less on arrival, a suspected open or depressed skull fracture, or any sign of a basal skull fracture: hemotympanum, bruising around both eyes, CSF from the ear or nose, or bruising behind the ear (Battle sign).
+- A head injury from age 65 with any loss of consciousness or memory: head CT within 8 hours.
 - **Numb or weak hands** can mean cord injury, even when the CT is normal: add an **MRI of the neck** now<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
 
 **Which bedside test fits his story**
@@ -225,7 +260,7 @@ Give every older patient simple, harmless measures against delirium and falls.
 | Hard to rise from a chair | 30-Second Chair Stand, for leg strength |
 | Unsteady while standing still | Four-stage balance test |
 
-Falls are often **multifactorial**<span class="study-source-link"> (<a href="?chapter=15#book-figure-15-5">Figure 15-5</a>)</span>.
+Falls are often **multifactorial**<span class="study-source-link"> (<a href="?chapter=15#book-figure-15-5">Figure 15-5</a>)</span>. How the chair stand and the balance test are done, and their limits by age: [Mobility](?chapter=50s&focus=full).
 
 **Mechanisms and risk factors driving fall injuries in elders**
 
@@ -275,6 +310,7 @@ The Beers list generally applies to longer prescriptions in clinics and long-ter
 | --- | --- |
 | Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** |
 | Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older |
+| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 20.4% of the admissions, 5.3% of the population |
 | Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% |
 | Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) |
 
@@ -319,7 +355,7 @@ The geriatric model of emergency care looks at seven domains: function, cognitio
 | Suspected abuse or neglect | If he needs admission because of the harm: at least 24 hours, or other immediate protection.<br>A dependent patient (חסר ישע), harmed by the person responsible: report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
 | Emergency visits after 85 in Israel | The visit rate at 85 and older is about 2.5 times the rate at 65 to 74. | <span class="study-source-link">Brookdale 2024, p. 164</span> · <span class="exam-chip">2026</span> |
 | Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
-| Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> |
+| Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium.<br>Above 0: +1 restless, +2 agitated, +3 very agitated.<br>Below –2: –3 moderate sedation, –4 deep sedation, –5 unarousable. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> |
 | Delirium Triage Screen | Positive: an abnormal RASS level, or more than 1 error spelling "LUNCH" backward. Go on to bCAM.<br>A negative screen makes delirium unlikely, with 98% sensitivity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a></span> |
 | Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM makes delirium much more likely: 95.8% to 96.9% of patients without delirium test negative.<br>A negative one does not exclude it: the sensitivity is only 78% to 84%. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a></span> |
 | Informant screen for dementia | A caregiver answers 8 questions (cAD8). A score of 2 or more means high risk of dementia. | <span class="study-source-link"><a href="?chapter=15#p212">p. 212</a></span> |

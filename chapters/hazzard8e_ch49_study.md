@@ -49,9 +49,17 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 **Tests that look alike:** the Barthel index measures basic daily tasks such as washing and dressing. The FIM measures how much help he needs in rehabilitation, and the Timed Up and Go how he moves.
 
+- **Barthel index:** 10 items, 0 to 100 points, and 100 is full independence.
+- **FIM:** 18 items with 1 to 7 points each, so 126 is the best result ([Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim)).
+- **Timed Up and Go:** he gets up from a chair, walks 3 m, turns, walks back and sits down, by the clock.
+
+The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim).
+
 **A weak grip is not always sarcopenia.** Think also of arthritis of the hand, low motivation, depression, stroke or another nerve disease, poor balance and poor circulation in the limbs. But it predicts a bad course whatever the cause.
 
 **Which test for the mass?** DXA has the most evidence and shows the bone density too. BIA works at the bedside, but every device and every population needs its own equation. If he already has a CT or MRI, for example for cancer, the psoas or thigh muscle can be measured on it. Low mass alone predicts little.
+
+Without a machine, measure the calf with a tape: a thin calf speaks for muscle loss.
 
 **Gait speed** over 4 to 6 m is a vital sign in old age: a loss of 0.1 m/s already predicts a worse course. The **SPPB** (0 to 12 points) adds three standing positions and five chair rises. Below 10 points there is a risk of disability. Other purposes have other limits: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 
@@ -63,9 +71,11 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 | **Asia (AWGS)** | Below 28 and 18 kg | Low mass. Low gait speed is below 1.0 m/s. |
 | **SDOC** | Below 35.5 and 20 kg | A slow gait. It leaves the mass out. |
 
+**Poor muscle quality** means little force for the size of the muscle, or fat inside it. It is not yet defined well enough for daily use.
+
 **Now** a poor performance counts as a result of sarcopenia, not as a part of it<span class="study-source-link"> (GLIS, 2024)</span>. This world definition has no limits yet, so stay with one recent definition.
 
-<p class="section-sources">Sources: <a href="?chapter=49#p732">Hazzard pp. 732–736</a>; <a href="?chapter=49#book-table-49-4">Table 49-4</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=8#p121">Ch. 8, p. 121</a>; EWGSOP2, 2019; GLIS, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p732">Hazzard pp. 732–736</a>; <a href="?chapter=49#book-table-49-4">Table 49-4</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=8#p121">Ch. 8, p. 121</a>; EWGSOP2, 2019; GLIS, 2024.; <a href="?chapter=43#p637">Ch. 43 p. 637</a>; Harrison 22e, p. 2618; Rehabilitation research on the FIM, 2011; FIM training manual, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a476927383fb7c173d729ef2,mcq-e04066f84a3a95a8b9aab699,mcq-f6ef6ea91e391566fe18e81f">Asked 3x · 2024, 2023, 2021</a></p>
 
 ## Little muscle but a good grip: sarcopenia or malnutrition
@@ -81,9 +91,11 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 **To call it malnutrition** (GLIM) you need one sign and one cause. The signs: weight loss without wanting it, a low BMI, little muscle. The causes: he eats or absorbs too little, or has inflammation or a heavy disease.
 
+**Sarcopenic obesity** means much fat together with little lean mass.
+
 **In obesity** he can have enough muscle and still be too weak for his weight. Test the function first, then the body composition<span class="study-source-link"> (ESPEN and EASO, 2022)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; GLIM, 2025; ESPEN and EASO, 2022.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; GLIM, 2025; ESPEN and EASO, 2022.; <a href="?chapter=49#p733">Hazzard p. 733</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-26395cd7bc1ac5981b1b7da5">Asked 1x · 2026</a></p>
 
 ## Treatment: resistance exercise, then protein
@@ -118,8 +130,8 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 | The patient | Protein a day |
 |---|---|
 | **Another disease** | Up to 1.5 g/kg |
-| **In hospital: acute illness, major surgery or trauma** | At least 1.5 g/kg. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less. |
-| **Severe stress or sepsis** | Up to 1.8 g/kg |
+| **In hospital: acute illness, major surgery or trauma** | At least 1.5 g/kg. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less.<br>Another table of the book: 1.2 to 1.4 g/kg in injury or illness. |
+| **Severe stress or sepsis** | Up to 1.8 g/kg<br>The range is 1.4 to 1.8 g/kg. |
 | **Kidney disease, stages 3 to 5, no dialysis** | **Exam:** 0.5 to 0.6 g/kg in stages 4 and 5. **Now:** 0.8 g/kg, and more when he is frail or sarcopenic. Not above 1.3 g/kg if the kidney disease may progress. |
 
 All targets in one place: <a href="?chapter=30s&amp;focus=full#protein-purpose">Which protein target applies?</a>
@@ -144,7 +156,7 @@ If none is found and it came slowly, it is **primary**, from age. With a cause i
 
 **What patients want most** is to move better, then to manage at home, to fall less, to be less tired and to live better.
 
-**What it means for him:** mortality is 3 to 4 times that of people in similar health. Frailty and disability are much more frequent, falls and fractures only slightly.
+**What it means for him:** mortality is 3 to 4 times that of people in similar health. Frailty and disability are much more frequent, falls and fractures only slightly. Admissions and readmissions also seem more frequent, and the quality of life is poorer.
 
 <p class="section-sources">Sources: <a href="?chapter=49#p733">Hazzard p. 733</a>, <a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=49#p738">p. 738</a>; <a href="?chapter=49#book-table-49-5">Table 49-5</a>; <a href="?chapter=50#p744">Ch. 50, p. 744</a>; EWGSOP2, 2019.</p>
 
@@ -159,6 +171,8 @@ After age 40 he loses about 8% of his muscle per decade. At 70 about 24% is gone
 | **Type I** | Slow and weak | Aerobic. It hardly tires. |
 | **Type IIa** | Fast and strong | Aerobic and anaerobic. It resists fatigue. |
 | **Type IIx** | Very fast and very strong | Anaerobic. It tires quickly. |
+
+A **motor unit** is one motor neuron with all the muscle fibers it drives.
 
 **The fast fibers go first**, and with them **power**, the force he can use in a short time. At 70 about 40% of the motor units are gone, and in the nineties two-thirds. The nerves that are left take over the orphaned fibers, which then become slower. So rising from a chair costs him almost his full force. Exercise over many years slows this.
 
@@ -193,7 +207,7 @@ After age 40 he loses about 8% of his muscle per decade. At 70 about 24% is gone
 | Low muscle mass with normal function | It points to malnutrition.<br>The Global Leadership Initiative on Malnutrition (GLIM) asks for at least one phenotypic and one etiologic finding. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
 | SARC-F questionnaire | Strength, assistance in walking, rising from a chair, climbing stairs and falls.<br>A score of 4 or more is positive. Specificity is about 95%. | <span class="study-source-link"><a href="?chapter=49#p734">p. 734</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2024</span> |
 | Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability, 8 or less severe sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: up to 1.8 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: up to 1.8 g/kg.<br>The book gives 1.4 to 1.8 g/kg there. Injury or illness, in another table: 1.2 to 1.4 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 | Gait speed limits | Above 1.2 m/s is desired. Below 1.0 m/s there is a risk of disability.<br>Below 0.6 m/s is slow, below 0.4 very slow. | <span class="study-source-link"><a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
 | A gain that matters | Gait speed up by 0.1 m/s, or SPPB up by 1 point.<br>A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a></span> |
 | Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |

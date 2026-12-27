@@ -36,6 +36,12 @@ Hazzard defines **eight interrelated hallmarks** or pillars of biological aging 
 | Cellular senescence | Cell-cycle arrest with a proinflammatory senescence-associated secretory phenotype (SASP), triggered by molecular damage and metabolic stress |
 | Stem cells and regeneration | Depletion of adult stem cells and declining capacity for cellular and tissue repair |
 
+**The newer list has twelve hallmarks**
+
+- genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis
+- disabled macroautophagy, deregulated nutrient-sensing, mitochondrial dysfunction, cellular senescence
+- stem cell exhaustion, altered intercellular communication, chronic inflammation, dysbiosis
+
 Model-organism studies prove that biological aging is malleable across diverse species. Lifespan can be extended experimentally in:
 
 - Worms (*Caenorhabditis elegans*)
@@ -45,7 +51,7 @@ Model-organism studies prove that biological aging is malleable across diverse s
 
 Restricting food intake in laboratory rodents without malnutrition was first reported in the 1930s. This dietary restriction extended rodent lifespan by **up to 40%**. Specific molecular signaling pathways mediate many of these effects and can be manipulated genetically or with drugs. Drugs targeting mechanistic target of rapamycin (mTOR) signaling extended lifespan and healthspan in worms, flies, and rodents.
 
-<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a></p>
+<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a>; López-Otín et al., Cell, 2023</p>
 
 ## Multifactorial geriatric syndromes and upstream targeting
 

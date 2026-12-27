@@ -20,6 +20,8 @@
 
 Fewer than half of the patients with narrow leg arteries tell this classic story, and often the three come together. So measure.
 
+**How often:** 15% to 20% of people above 70 have narrow leg arteries. Half of the patients feel nothing, 40% have claudication, and in 10% the leg is in danger.
+
 **The ankle-brachial index (ABI):** the higher pressure at the ankle divided by the higher pressure of the two arms.
 
 **How to read the ABI**
@@ -54,7 +56,7 @@ An angiography comes only when somebody plans to open the artery.
 
 **An anticoagulant in full dose for PAD alone does harm**<span class="study-source-link"> (ACC/AHA, 2024)</span>. He takes it only for another reason, such as atrial fibrillation.
 
-**Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only high blood pressure and smoking.** An infarction or PAD needs one at any age, and so does diabetes up to 75.
+**Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.** An infarction or PAD needs one at any age, and so does diabetes up to 75.
 
 In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven.
 
@@ -93,6 +95,8 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 **First ask: did it make symptoms?** Symptoms are a weak or numb arm or leg on the other side, trouble with speech, or a short blindness of the eye on the same side, in the last 6 months, with a narrowing of at least 50%.
 
+**How often:** 20% to 30% of the ischemic strokes come from a narrow carotid. From age 80 a moderate narrowing without symptoms is found in 7.5%, a severe one in 3.1%.
+
 **Vertigo, double vision, unsteadiness, nausea and general weakness usually do not come from the carotid.**
 
 **Exam:** a frail woman of 78 after a transient ischemic attack has a stenosis of 50%. **Drugs for sure.** An operation is possible, and **how long she is likely to live** decides about it. A stent was the only wrong answer.
@@ -116,7 +120,7 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 **Why within 14 days:** in studies 11% to 25% had a stroke within 14 days after a transient ischemic attack from a carotid stenosis.
 
-**Life expectancy:** Hazzard looks for about 5 years of expected survival when weighing a carotid procedure, because the benefit takes time.
+**Life expectancy:** Hazzard looks for about 5 years of expected survival when weighing a carotid procedure, because the benefit takes time. Of old Americans who got a stent 27.9% were dead after 4 years when they had no symptoms, and 36.3% when they had.
 
 **The drugs, for every patient:** an antiplatelet drug and a statin also with a normal cholesterol, a systolic pressure below 120 by the book, a good glucose, and no smoking. The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg for non-diabetic patients aged ≥65.
 
@@ -146,9 +150,13 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 ## An aneurysm of the abdominal aorta
 
-**New pain in the belly or back with a known aneurysm is an emergency: call the vascular surgeon and image it now,** whatever the last scan said. When the pain comes from the aneurysm, it is repaired at any size.
+**New pain in the abdomen or back with a known aneurysm is an emergency: call the vascular surgeon and image it now,** whatever the last scan said. When the pain comes from the aneurysm, it is repaired at any size.
 
 **It is an aneurysm from about 3 cm.** The hand feels most of the large ones and misses most of the small ones, so ultrasound decides.
+
+The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. An aneurysm grows by 0.1 to 0.4 cm a year on average.
+
+**Who gets it:** 1% to 3% of people, depending on whom you screen. Over 95% of the patients have smoked. Below age 80 it is twice as common in men, above 80 equally common.
 
 **Whom to screen, once, with ultrasound**
 
@@ -175,13 +183,23 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 **Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst. In a year at most 1.5% burst at 4.0 to 4.9 cm, **1% to 11% at 5.0 to 5.9 cm,** 11% to 22% at 6.0 to 6.9 cm and 30% above 7 cm.
 
+Below 4 cm at most 0.5% burst in a year.
+
+**What makes an aneurysm form, grow and burst**
+
+| It | More likely with |
+| --- | --- |
+| Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, high cholesterol, hypertension, Marfan or Ehlers-Danlos syndrome |
+| Grows | High age, severe heart disease, an earlier stroke, smoking |
+| Bursts | Female sex, a large size at the start, a low FEV1, smoking now, hypertension |
+
 **With a small aneurysm he goes on** walking, swimming and cycling: effort does not burst it. He stops smoking, and his blood pressure goes below 130/80. A beta-blocker or doxycycline does not slow it down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
 
 **The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit or renal arteries that are involved.
 
 **After it:** CT after 1 month, then ultrasound once a year if nothing leaks and it does not grow<span class="study-source-link"> (ACC/AHA, 2022)</span>.
 
-**Ultrasound cannot see it** through his belly? A CT without contrast is enough to measure, also when his kidneys fail.
+**Ultrasound cannot show it** through the abdomen? A CT without contrast is enough to measure, also when his kidneys fail.
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a>; American aortic guideline, 2022; ESC 2024; Harrison 22e, p. 2169; Maccabi, 2026; Israeli Society for Vascular Surgery.</p>
 
@@ -189,13 +207,23 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 **Exam:** brown stains (hemosiderin) on both lower legs. The test is a **venous ultrasound (duplex)**.
 
+**How often:** 21.2% of men and 12.0% of women above 50 have weak leg veins (chronic venous insufficiency).
+
+**The letters on the report (CEAP)**
+
+- **C0:** nothing to see or feel
+- **C1:** spider veins. **C2:** varicose veins
+- **C3:** edema
+- **C4:** the skin has changed: brown, eczema, or hard and white
+- **C5:** an ulcer that healed. **C6:** an open ulcer
+
 **It is the veins** when the legs are heavy and swollen in the evening and thin in the morning, the skin above the ankle is brown and hard, and the foot itself is not swollen. Ask about an old clot in the leg. Think of heart failure and of a chair in which he also sleeps.
 
 **First the arteries: feel the pulses, and measure the ABI when they are weak.** Below 0.8 is usually taken as the limit: no strong compression.
 
 **Then legs up, and a stocking or a bandage:** 20 to 30 mm Hg for varicose veins, 30 to 40 mm Hg for an ulcer. With good arteries 90% of the ulcers heal, if he really wears it.
 
-**An ulcer, and the ultrasound shows blood running back** in the vein under the skin for 0.5 seconds or more: compression **and** closing that vein early. The ulcer heals after 56 instead of 82 days.
+**An ulcer, and the ultrasound shows reflux** in the superficial vein for 0.5 seconds or more: compression **and** closing that vein early. The ulcer heals after 56 instead of 82 days.
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1216">Hazzard pp. 1216–1217</a>; Harrison 22e, p. 2181; Ham's 8e, ch. 33; EVRA (N Engl J Med 2018).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ee6477061bffbce186548a21">Asked 1x · 2026</a></p>
@@ -225,7 +253,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | Ankle-brachial index (ABI) | 0.90 or less is abnormal. 1.00 to 1.40 is normal.<br>Over 1.40 the arteries do not compress: use the toe-brachial index, abnormal at 0.70 or less. | <span class="study-source-link"><a href="?chapter=78#p1210">p. 1210</a>, 2024 American PAD guideline</span> |
 | Carotid surgery or stent in old age | Above 80, prefer endarterectomy over transfemoral stenting. Now, after symptoms, from age 70. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a>, ESVS, 2023</span> |
 | Accepted risk of carotid surgery | Stroke or death within 30 days: under 3% without symptoms, under 6% with symptoms. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a></span> |
-| Abdominal aortic aneurysm: repair | Over 3 cm in men is an aneurysm (AAA).<br>Repair over 5.5 cm, or 5 cm in women. Repair too if it grows over 0.5 cm in 6 months.<br>New symptoms call for a new scan. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, <a href="?chapter=78#p1215">p. 1215</a></span> |
+| Abdominal aortic aneurysm: repair | Over 3 cm in men is an aneurysm (AAA).<br>Repair over 5.5 cm, or 5 cm in women. Repair too if it grows over 0.5 cm in 6 months.<br>New symptoms call for a new scan.<br>The usual growth is 0.1 to 0.4 cm a year. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, <a href="?chapter=78#p1215">p. 1215</a></span> |
 | Aneurysm imaging intervals | 3.0 to 3.9 cm: every 3 years. 4.0 to 4.9 cm: every 12 months. 5.0 to 5.4 cm: every 6 months.<br>In women, every 6 months from 4.5 cm. | <span class="study-source-link"><a href="?chapter=78#p1215">p. 1215</a>, American aortic guideline, 2022</span> |
 | Follow-up after endovascular repair | CT at 1 month, then duplex every year if there is no endoleak and the sac has not grown. | <span class="study-source-link">American aortic guideline, 2022</span> |
 

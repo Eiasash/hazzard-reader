@@ -8,6 +8,8 @@ Chronic obstructive pulmonary disease (COPD) in older adults compounds normal lu
 
 COPD needs **persistent symptoms and exposure, plus an obstruction** on spirometry that does not fully reverse. Symptoms alone do not prove it: half of the people whom a doctor diagnosed with emphysema or COPD have normal spirometry. They may still be at risk of a poor outcome.
 
+Up to two-thirds of the patients still improve partly after a bronchodilator.
+
 COPD changes the lung mostly in the same direction as age, only further. Total lung capacity is the exception.
 
 **Normal aging beside COPD**
@@ -23,11 +25,15 @@ COPD changes the lung mostly in the same direction as age, only further. Total l
 | Cardiac output | **Falls** | Falls further |
 | Bone | Osteopenia<br>**Exam:** aging raises the risk of osteoporosis | Osteoporosis |
 
+The **air left after a quiet breath** (functional residual capacity) also rises with age. In COPD it rises more, above all on effort.
+
+**Maximum breathing capacity** falls with age. In COPD it falls further and limits his effort.
+
 ### Overdiagnosis and missed disease
 
 The ratio falls with age, so the **fixed limit of 0.70** can label healthy old people as ill. A ratio below it is frequent in healthy people of 65 or older who never smoked and have no symptoms.
 
-GOLD finds obstruction in **37.7%** of older adults, the age-adjusted Z-score of the Global Lung Initiative (GLI) in only **15.4%**. This overdiagnosis is not linked to symptoms, COPD admissions or death. Measuring before a bronchodilator is not the cause: GOLD uses the value after it.
+GOLD finds obstruction in **37.7%** of older adults, the age-adjusted Z-score of the Global Lung Initiative (GLI) in only **15.4%**. This overdiagnosis is not linked to symptoms, COPD admissions or death. Measuring before a bronchodilator is not the cause: GOLD uses the value after it. The lower limit of normal finds it in 19.2%.
 
 The opposite mistake is a missed COPD. Kyphosis, scoliosis, obesity or weak breathing muscles can lower the FVC. The ratio then **looks normal and may hide COPD**.
 
@@ -38,6 +44,8 @@ The opposite mistake is a missed COPD. Kyphosis, scoliosis, obesity or weak brea
 | GOLD | FEV₁/FVC below **0.70** after a bronchodilator | Mild: 80% of predicted or more<br>Moderate: 50% to below 80%<br>Severe: 30% to below 50%<br>Very severe: below 30% |
 | GLI, in Hazzard | Z-score of FEV₁/FVC below **–1.64**<br>Covers ages up to 95 | Z-score of FEV₁<br>Mild: –1.64 or higher<br>Moderate: below –1.64, down to –2.55<br>Severe: below –2.55 |
 | ERS and ATS | FEV₁/FVC below the lower limit of normal, the fifth percentile | Z-score of FEV₁<br>Mild: –1.65 to –2.5<br>Moderate: –2.51 to –4<br>Severe: below –4.1 |
+
+A **Z-score** says how far his result lies from the normal for his age. A Z-score of –1.64 is the lower limit of normal: only 5% of healthy people lie below it.
 
 The exam book, Hazzard, prints the GLI grades. A Z-score that is severe there may be only moderate for the European and American societies (ERS and ATS)<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -75,6 +83,8 @@ Some people without obstruction also need follow-up with spirometry, among them<
 
 A flare (acute exacerbation) is a worsening of dyspnea, sputum volume or purulence beyond the usual daily variation that calls for a change in therapy. It builds up over a few days, at most 14<span class="study-source-link"> (GOLD, 2027)</span>.
 
+An older patient has two to three flares a year on average. Two or more flares in a year, or one that needed admission, announce the next one. A flare also raises the risk of myocardial infarction, pulmonary embolism and stroke. From age 75, flares cause up to 20% of hospital admissions.
+
 ### What only looks like a flare
 
 The diagnosis is clinical, so first rule out what imitates it:
@@ -106,9 +116,11 @@ In an autopsy study of 43 older patients hospitalized for a flare, the causes of
 
 **Exam:** for a winter admission, the influenza test, sputum culture and procalcitonin were all accepted. Withholding antibiotics because of a positive rhinovirus PCR was wrong. Of the accepted tests, Hazzard supports only the influenza test in a routine flare.
 
-### Which germs
+### Which organisms
 
 Respiratory infections cause about 70% of flares. Viruses are found in up to two-thirds, rhinovirus most often.
+
+COVID-19 runs a worse course in COPD. He goes on with his usual inhalers, and you watch the oxygen and the work of breathing closely.
 
 Bacteria cause 40% to 60% and may infect together with a virus. Consider an antibiotic when the sputum is more purulent or larger in volume, especially in a moderate or severe flare.
 
@@ -131,7 +143,7 @@ A living situation that does not allow careful observation and reliable treatmen
 
 Impending respiratory failure goes to intensive care.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard pp. 1236</a>, <a href="?chapter=81#p1247">1247</a>, <a href="?chapter=81#p1259">1259–1261</a>; Harrison 22e, p. 2258; GOLD, 2027</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard pp. 1236</a>, <a href="?chapter=81#p1247">1247</a>, <a href="?chapter=81#p1259">1259–1261</a>; Harrison 22e, p. 2258; GOLD, 2027; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1f85de60d97070cafa120390">Asked 1x · 2025</a></p>
 
 ## A flare: what to give, and when the mask
@@ -177,6 +189,16 @@ If MRSA is a concern, also send a nasal swab and a sputum culture.
 **Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest film do not rule it out. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
 
 **Now:** give it for more purulent sputum with more dyspnea, more sputum or fever. A positive sputum culture in an earlier flare, or mechanical ventilation (also by mask), is a reason too<span class="study-source-link"> (GOLD, 2027)</span>.
+
+**Severity now (GOLD, 2027).** A moderate flare meets at least three of these five:
+
+- breathlessness of 5 or more on a scale (VAS)
+- 24 or more breaths a minute
+- a pulse of 95 or more
+- a saturation below 92% on room air, or a fall of more than 3%
+- a CRP of 10 mg/L or more
+
+With fewer it is mild. In a severe flare CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
 
 Without pneumonia or bronchiectasis the course is typically 3 to 7 days. Bronchiectasis may need 10 to 14. At home, 5 days or less are advised now<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -246,6 +268,8 @@ Discuss one dose of respiratory syncytial virus (RSV) vaccine from age 60, or fr
 
 Stopping smoking matters at **any age**. It slows the decline of lung function and lowers the risk of flares and death. Treatments to quit work as well in older as in younger adults. Counseling with a drug works best.
 
+At each visit use the **5 A's**: ask, advise, assess, assist, arrange.
+
 **Which drug to stop smoking**
 
 | The drug | Best for | Beware |
@@ -302,6 +326,13 @@ Before starting long-term nocturnal NIV for stable COPD with persistent hypercap
 
 Watch him prepare and use the inhaler, then ask him to show it back to you (teach-back). Check this before you change the drug<span class="study-source-link"> (GOLD, 2027)</span>.
 
+**Nonadherence:** 50% to 60% of the patients do not take their drugs as prescribed, and this goes with more flares. Look for the cause:
+
+- cognitive impairment, or hands that cannot work the device
+- a complicated regimen
+- cost
+- no benefit that he feels, or side effects
+
 Cognitive impairment impairs inhaler learning. The warning signs are a **Mini-Mental State Examination (MMSE) below 24**, failed intersecting pentagons, or 15 or more on the EXIT-25, a test of executive function.
 
 If he cannot show it back, treat him as impaired.
@@ -321,6 +352,12 @@ If he cannot show it back, treat him as impaired.
 
 A soft mist needs only a gentle breath, and helps when he cannot press and breathe together. A metered-dose inhaler needs a slow, deep breath, preferably through a spacer.
 
+How much of the dose reaches the lung:
+
+- soft mist: 40% to 60%
+- dry powder: 10% to 40%
+- metered-dose inhaler: 10% to 20%
+
 **Weak or arthritic hands** make the metered-dose inhaler hard to use, and some dry powder and soft-mist inhalers need hand strength too. With a spacer the canister must still be pressed. With weak hands and a low flow, the nebulizer remains. It needs power and cleaning, and travels badly.
 
 If he sees poorly, mark the rescue inhaler.
@@ -335,7 +372,13 @@ If he sees poorly, mark the rescue inhaler.
 1. **Rescue.** A short-acting β₂-agonist (SABA) for every patient, at every step.
 2. **One long-acting drug.** Prefer a LAMA first (long-acting muscarinic antagonist, such as tiotropium), because it prevents more flares than a long-acting β₂-agonist (LABA). Stop ipratropium.
 3. **Both, LABA+LAMA.** Add the other class if symptoms or flares go on and it is safe for him. The two together prevent more flares than either alone.
-4. **An inhaled corticosteroid (ICS).** Add it for flares despite both, or after an admission for a flare. It helps most at blood eosinophils of 300 cells/µL or more, and does not help below 100<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>.
+4. **An inhaled corticosteroid (ICS).** Add it for flares despite both, or after an admission for a flare. It helps most at blood eosinophils of 300 cells/µL or more, and does not help below 100<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>. The three together may also lower deaths in patients with frequent flares.
+
+**Which drug is which**
+
+- **SABA:** albuterol (salbutamol).
+- **LAMA:** tiotropium, umeclidinium, aclidinium, glycopyrrolate.
+- **LABA:** formoterol, indacaterol, olodaterol, vilanterol.
 
 Watch the heart in the first 30 days after starting a LABA or LAMA.
 
@@ -348,6 +391,18 @@ Never give ICS alone in COPD. A patient who also has asthma always needs an ICS<
 - **Group A** (fewer symptoms, no flares): LAMA.
 - **Group B** (higher symptoms, no flares): LABA+LAMA. Higher symptoms: he walks slower than his peers or stops for breath, or scores 10 or more on the COPD Assessment Test (CAT, now called CAAT).
 - **Group E** (moderate or severe flare in the prior year): LABA+LAMA. Consider LABA+LAMA+ICS at once if blood eosinophils are 300 cells/µL or more.
+
+**The scores behind the groups: mMRC and CAT**
+
+| mMRC grade | When he is breathless |
+|---|---|
+| **0** | Only with strenuous exercise |
+| **1** | Walking up a slight hill |
+| **2** | Walks slower than his peers, or stops to rest at his own pace |
+| **3** | Stops after 100 m or a few minutes on level ground |
+| **4** | Too breathless to leave the house, or breathless when dressing |
+
+The **CAT** has 8 questions on how COPD affects him, 0 to 40 points in all, and more is worse. Group B starts at mMRC 2 or CAT 10.
 
 ### When to stop the inhaled steroid
 
@@ -407,7 +462,7 @@ Think of it in emphysema with one of these:
 
 Intravenous replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. It may slow the emphysema, but its clinical benefit is disputed<span class="study-source-link"> (Harrison 22e, p. 2257, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1246">Hazzard pp. 1246–1255</a>; Harrison 22e, pp. 2256–2257; GOLD, 2027; Osteoporosis Clinician's Guide, 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1246">Hazzard pp. 1246–1255</a>; Harrison 22e, pp. 268, 2256–2257; GOLD, 2027; Osteoporosis Clinician's Guide, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2">Asked 3x · 2024, 2023</a></p>
 
 ## More breathless, but the lung is not worse
@@ -416,7 +471,7 @@ Measured SpO₂ often correlates poorly with breathlessness. Look for another ca
 
 - **Trapped air (dynamic hyperinflation).** When effort, pain or anxiety makes him breathe fast, he has no time to empty the lungs. Pacing and pursed-lips breathing help.
 - **The heart.** About 40% of patients ventilated for a COPD flare with high CO₂ have left ventricular dysfunction, systolic or diastolic. A normal ejection fraction does not clear the heart: look for a raised natriuretic peptide and a large left atrium.
-- **The muscles.** They lose type I endurance fibers and oxidative enzyme capacity, so mass, strength and endurance all fall.
+- **The muscles.** They lose type I endurance fibers and oxidative enzyme capacity, so mass, strength and endurance all fall. Sarcopenia is found in about 22%, and in nursing homes in up to 63%.
 - **A statin.** It may damage the muscles of walking and of breathing.
 - **An opioid or a benzodiazepine.** Both may weaken the control of breathing. If the opioid is to blame, he breathes slowly, is sleepy and may retain CO₂. Pain and anxiety make breathing fast.
 
@@ -437,13 +492,13 @@ When a chest radiograph shows a very dark area with few lung markings, use chest
 | Procedure | The patient has | Not when, or the danger |
 |---|---|---|
 | Bullectomy | Breathlessness and one bulla that fills more than a third of a hemithorax and presses on good lung<span class="study-source-link"> (GOLD, 2027)</span>. | Show the bulla on CT first. |
-| Volume reduction surgery | Ideally severe upper-lobe emphysema with trapped air, FEV₁ below 50%.<br>Still limited after full drugs and rehabilitation, and long off tobacco.<br>No chronic bronchitis, extreme weight, other unstable illness or regular systemic steroids. | No surgery when FEV₁ or DLCO is below 20% predicted and emphysema is homogeneous. Mortality is higher. |
+| Volume reduction surgery | Ideally severe upper-lobe emphysema with trapped air, FEV₁ below 50%.<br>Still limited after full drugs and rehabilitation, and long off tobacco.<br>No chronic bronchitis, extreme weight, other unstable illness or regular systemic steroids.<br>Trapped air here means a residual volume above 150% to 200% of predicted. | No surgery when FEV₁ or DLCO is below 20% predicted and emphysema is homogeneous. Mortality is higher. |
 | Endobronchial valves | Severe emphysema, also homogeneous, with complete fissures and no collateral ventilation. | Pneumothorax in up to 30%, usually within the first 3 days after placement<span class="study-source-link"> (Harrison 22e, p. 2258, 2025)</span>. |
-| Lung transplant | Decline despite full treatment and rehabilitation, and long off tobacco.<br>FEV₁ and DLCO below 25%, BODE above 5.<br>PaCO₂ above 50 or PaO₂ below 60 mm Hg, pulmonary hypertension or cor pulmonale.<br>In the past year, an admission with acute high CO₂ or at least 3 severe flares. | Age over 65 is a relative contraindication.<br>Median survival is 5 to 6 years. |
+| Lung transplant | Decline despite full treatment and rehabilitation, and long off tobacco.<br>FEV₁ and DLCO below 25%, BODE above 5.<br>PaCO₂ above 50 or PaO₂ below 60 mm Hg, pulmonary hypertension or cor pulmonale.<br>In the past year, an admission with acute high CO₂ or at least 3 severe flares. | Age over 65 is a relative contraindication.<br>Median survival is 5 to 6 years.<br>Not with a BMI above 35 kg/m², recent cancer or active tuberculosis. |
 
-BODE scores body mass index (BMI), obstruction, dyspnea, and exercise.
+BODE scores body mass index (BMI), obstruction, dyspnea, and exercise. Obstruction is the FEV₁, dyspnea the grade of breathlessness, and exercise the distance walked in 6 minutes. The higher the score, the worse the prognosis.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1258">Hazzard pp. 1258–1259</a>; Harrison 22e, pp. 2255, 2258, 2271; GOLD, 2027; NICE COPD guideline NG115, 2019; British Thoracic Society pleural disease guideline, 2010; Chaturvedi et al., imaging of persistent pneumothorax, Insights into Imaging, 2016</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1258">Hazzard pp. 1258–1259</a>; Harrison 22e, pp. 2255, 2258, 2271; GOLD, 2027; NICE COPD guideline NG115, 2019; British Thoracic Society pleural disease guideline, 2010; Chaturvedi et al., imaging of persistent pneumothorax, Insights into Imaging, 2016; <a href="?chapter=81#p1245">Hazzard pp. 1245</a>, <a href="?chapter=81#p1247">1247</a></p>
 
 ## Advanced COPD: relief and what he wants
 
@@ -463,6 +518,15 @@ Continue the inhalers that relieve him. Consider stopping other drugs when the g
 
 ### Relief of symptoms
 
+**How often the symptoms come**
+
+- breathlessness: 94%
+- fatigue or weakness: 68%
+- poor appetite: 67%
+- pain: 54%
+- constipation: 44%
+- poor sleep: 40%
+
 **What helps in advanced COPD**
 
 | Symptom | Without drugs, and what to watch | Drugs |
@@ -476,32 +540,36 @@ Continue the inhalers that relieve him. Consider stopping other drugs when the g
 | Anxiety | Cognitive-behavioral therapy and relaxation, as well as the drug. | A benzodiazepine. Watch breathing and delirium. |
 | Depression | Supportive counseling. | An antidepressant. |
 
+**Fatigue** also responds to dietary advice, enriched food and rehabilitation. Look for a drug as the cause.
+
 When breathlessness stays uncontrolled despite everything else, consider an opioid, such as **morphine** by mouth in a low dose. Titrate it to the breathlessness he reports and watch for CO₂ retention.
 
-Early studies of sustained-release morphine by mouth suggest relief in patients not yet on opioids. In a later trial 8 or 16 mg a day did no better than placebo<span class="study-source-link"> (Ekström, JAMA, 2022; GOLD, 2027)</span>. **Nebulized morphine** was not proved better either.
+Early studies of sustained-release morphine by mouth suggest relief in patients not yet on opioids. The dose was 10 to 30 mg. In a later trial 8 or 16 mg a day did no better than placebo<span class="study-source-link"> (Ekström, JAMA, 2022; GOLD, 2027)</span>. **Nebulized morphine** was not proved better either.
 
 *Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. They can also cause dependence.
 
 ### What matters to him
 
-Ask what matters most to him in an unhurried visit with a doctor he trusts, not in a crisis. Complete an advance directive and name a healthcare proxy. For bad news use [SPIKES](?chapter=72s&focus=full).
+Ask what matters most to him in an unhurried visit with a doctor he trusts, not in a crisis. Complete an advance directive and name a healthcare proxy. For bad news use [SPIKES](?chapter=72s&focus=full). It stands for setting, perception, invitation, knowledge, empathy, and strategy with a summary.
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1262">Hazzard pp. 1262–1264</a>; Harrison 22e, p. 82; GOLD, 2027; Ekström, JAMA, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-765f7737231c2578f2a85a38">Asked 1x · 2024</a></p>
 
 ## How common it is, and what happens in the lung
 
-COPD affects an estimated **10% to 12%** of people worldwide. It is already the third leading cause of death in the world<span class="study-source-link"> (GOLD, 2027)</span>.
+COPD affects an estimated **10% to 12%** of people worldwide. It is already the third leading cause of death in the world<span class="study-source-link"> (GOLD, 2027)</span>. From the diagnosis patients live 14 years on average, against 21 years in heart disease.
 
-An estimated **20% to 40%** of the patients never smoked. Ask them about dust and fumes at work, smoke from cooking or heating with biomass, premature birth and childhood asthma.
+An estimated **20% to 40%** of the patients never smoked. Ask them about dust and fumes at work, smoke from cooking or heating with biomass, premature birth and childhood asthma. Passive smoke in childhood, HIV infection and heroin also raise the risk.
 
 The main site of obstruction is the **small airways**, less than 2 mm wide. Inflammation, mucus and fibrosis narrow them.
 
-Chronic bronchitis is cough and sputum for at least 3 months a year in 2 consecutive years.
+Chronic bronchitis is cough and sputum for at least 3 months a year in 2 consecutive years. Up to 30% of patients with COPD also have bronchiectasis, another cause of cough and sputum.
 
 Emphysema destroys alveoli. The small airways lose the tissue that holds them open, and the lung loses its elastic recoil.
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235</a>, <a href="?chapter=81#p1237">1237</a>, <a href="?chapter=81#p1239">1239–1240</a>; GOLD, 2027</p>
+It is **centrilobular** (typical of smoking), **panacinar** (typical of alpha-1 antitrypsin deficiency) or **paraseptal**. Air sacs larger than 1 to 2 cm are bullae.
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235</a>, <a href="?chapter=81#p1237">1237</a>, <a href="?chapter=81#p1239">1239–1240</a>; GOLD, 2027; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 
 ## Book quirks
 
@@ -529,11 +597,11 @@ Emphysema destroys alveoli. The small airways lose the tissue that holds them op
 | Pulmonary rehabilitation after a flare | Within 90 days of hospitalization it is linked to better survival.<br>People over 70 benefit as much as younger ones. | <span class="study-source-link"><a href="?chapter=81#p1258">p. 1258</a></span> · <span class="exam-chip">2020</span> |
 | Theophylline | Target 8 to 12 mcg/mL.<br>It can cause tachyarrhythmias and seizures.<br>Ciprofloxacin is linked to a twofold risk of hospitalization. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2024</span> |
 | Harms of inhaled corticosteroids | Pneumonia: 1.2 to 1.6 times the risk.<br>It is highest with frailty, thinness and a high dose.<br>Above 1000 mcg/day of fluticasone, bone loss and fractures appear to speed up. | <span class="study-source-link"><a href="?chapter=81#p1254">p. 1254</a>, <a href="?chapter=81#p1253">p. 1253</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Inhaler flow and lung delivery | Dry powder needs a peak inspiratory flow above 45 L/min. A soft mist needs a gentle breath.<br>Soft mist: 40% to 60% reaches the lung.<br>Dry powder: 10% to 40% reaches the lung. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2023</span> |
+| Inhaler flow and lung delivery | Dry powder needs a peak inspiratory flow above 45 L/min. A soft mist needs a gentle breath.<br>Soft mist: 40% to 60% reaches the lung.<br>Dry powder: 10% to 40% reaches the lung.<br>Metered-dose inhaler: 10% to 20% reaches the lung. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2023</span> |
 | Pneumococcal vaccine in COPD | Book, over age 65: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>All adults with COPD or who smoke need the 23-valent.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a>, <a href="?chapter=11#p165">Ch. 11, p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a>, MoH, May 2025</span> · <span class="exam-chip">2023</span> |
 | What aging does to the lung | FEV1 falls about 30 mL a year, and FEV1/FVC falls.<br>Carbon dioxide stays normal, even during exercise. | <span class="study-source-link">p. 1237, p. 1238</span> · <span class="exam-chip">2023</span> |
 | Oxygen pressure in normal aging | Resting PaO2 falls from 100 mmHg in young adults to 89 mmHg at 65 and older. | <span class="study-source-link"><a href="?chapter=81#p1238">p. 1238</a></span> |
-| Severity grades by FEV1 | GOLD: 80% or more mild, 50% to 79% moderate, below 50% severe.<br>Full GOLD: below 30% is very severe.<br>GLI: a Z-score below –2.55 is severe. | <span class="study-source-link">[<a href="?chapter=81#p1244">p. 1244</a>]</span> |
+| Severity grades by FEV1 | GOLD: 80% or more mild, 50% to 79% moderate, below 50% severe.<br>Full GOLD: below 30% is very severe.<br>GLI: a Z-score below –2.55 is severe.<br>Only 5% of healthy people have a Z-score below –1.64. | <span class="study-source-link">[<a href="?chapter=81#p1244">p. 1244</a>]</span> |
 | First inhalers by GOLD group | A (few symptoms): a long-acting muscarinic antagonist (LAMA).<br>B (slower than his peers, or a CAT score of 10 or more) and E: add a long-acting β2-agonist (LABA).<br>E had a moderate or severe flare in the last year. At eosinophils of 300 cells/µL or more, consider an inhaled steroid too. | <span class="study-source-link">GOLD 2027</span> |
 | New LAMA or LABA | Watch the heart closely for the first 30 days. | <span class="study-source-link"><a href="?chapter=81#p1253">p. 1253</a></span> |
 | Adding and stopping inhaled steroids | Add for flares despite a LABA and a LAMA, above all at blood eosinophils of 300 cells/µL or more.<br>Book: consider stopping below 300, especially below 100, or after more than 1 year without flares.<br>Now, in triple therapy, only if wrongly started, useless or harmful. | <span class="study-source-link"><a href="?chapter=81#p1253">p. 1253</a>, <a href="?chapter=81#p1254">p. 1254</a></span> |

@@ -25,7 +25,7 @@
 
 **Decide in three steps**
 
-1. **How long will he live?** His age alone does not tell you. Of women of 80, one in four lives more than 13 years and one in four 5 years or less. Look at his diseases and function, or use ePrognosis.
+1. **How long will he live?** His age alone does not tell you. Of women of 80, one in four lives more than 13 years and one in four 5 years or less. Look at his diseases and function, or use ePrognosis. That is a website: you enter his age, diseases and function, and it estimates how long he will live.
 2. **Is that longer than the screen needs?** Then advise it. If it is shorter, do not offer it. If it is about the same, what he wants decides.
 3. **Would he accept the next test?** Who refuses a colonoscopy needs no stool test.
 
@@ -33,13 +33,15 @@ In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for me
 
 **Strict blood pressure:** with more than 3 years to live it probably helps him. With less than 1 year it may harm more.
 
+Of 100 people aged 60 or older on strict control, 1 is spared a major event of the heart or vessels in 34.4 months.
+
 **A statin above 75 without a disease of the arteries:** the benefit is not proven, so weigh his risk with him. When he becomes frail or has little time left, you may stop it. For primary prevention after age 75, Israel also accepts a low-intensity statin when cardiovascular risk is high and function is good<span class="study-source-link"> (Israeli dyslipidemia guideline, 2021)</span>.
 
 **He is depressed and cannot wait 6 weeks,** in rehabilitation or at the end of life? A stimulant such as methylphenidate works within days. Ask about his heart first.
 
 **The harm nobody sees is overdiagnosis:** a cancer is found and treated that would never have hurt him. Fewer than 25 of 100 cases of ductal carcinoma in situ become invasive in 5 to 10 years, but many of these women are operated on.
 
-<p class="section-sources">Sources: <a href="?chapter=11#p158">Hazzard pp. 157–161, 163–165</a>; <a href="?chapter=65#p1014">Ch. 65, p. 1014</a>; Chen 2022; Central Bureau of Statistics, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p159">Hazzard p. 159</a>; <a href="?chapter=11#p158">Hazzard pp. 157–161, 163–165</a>; <a href="?chapter=65#p1014">Ch. 65, p. 1014</a>; Chen 2022; Central Bureau of Statistics, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96c14291d2e808ba8a7b3d45">Asked 1x · 2022</a></p>
 
 ## Which screen, and until when
@@ -47,6 +49,14 @@ In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for me
 **Exam:** which advice on screening is right in old age? Mammography for a woman who will live more than **9.5 years**. Colonoscopy was accepted too. **Wrong** was to stop looking for diabetes at 65, and to begin with a hearing test by an audiologist.
 
 **9.5, 10 or 11 years?** From 9.5 years mammography is worth its cost. After 11 years one death in 1,000 women is prevented. In the clinic use 10.
+
+Between 50 and 69 mammography lowers deaths from breast cancer by 27%.
+
+**Cancers found that would never have hurt her** (overdiagnosis) become more frequent the longer she is screened:
+
+- until 74: 12% to 29%
+- until 80: 17% to 41%
+- until 90: 32% to 48%
 
 **Exam:** she is well above 75 and angry that the basket does not pay for her mammography. Tell her: **no trial has shown that it prevents deaths above 75.** Not because cancer is rare at her age, and not only because of money.
 
@@ -64,7 +74,11 @@ In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for me
 
 **A complaint is no screening.** A lump in the breast, blood in the stool or a new iron deficiency anemia needs an answer, also when he stopped all screening. In a frail or very ill person weigh how far you go. CT colonography is gentler than colonoscopy.
 
+**The whisper test:** whisper 3 to 6 words at a set distance from his ear, up to 24 inches (an arm's length). He fails when he cannot repeat half of them. The HHIE-S is a questionnaire on hearing loss.
+
 **Bowel, which test:** a stool test every year, a sigmoidoscopy every 5 years or a colonoscopy every 10 years. No study shows that one is better.
+
+The guaiac stool test lowered deaths from colorectal cancer by 11% to 16% in three European trials. In an American trial it was 22% to 32%, and 53% at ages 70 to 80.
 
 In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse than one colonoscopy: 0.24% against 0.22% died of bowel cancer within 10 years. More people came, 40 of 100 instead of 32<span class="study-source-link"> (COLONPREV, 2025)</span>.
 
@@ -74,9 +88,13 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 
 **Cervix, when you may stop:** 3 clean smears in a row, or 2 clean smears with a virus test, within 10 years, **the last one within 5 years**. A healthy woman who never had this is still screened after 65.
 
+**Cervix, how often:** a Pap smear every 3 years from 21 to 65. Between 30 and 59 the HPV test lowered deaths within 2 to 3 years, the Pap smear within 6 to 7.
+
 **When her earlier smear was normal,** nearly every new abnormal one is a false alarm: of 110 only 1 was true.
 
 **Lung:** in one trial 96 of 100 positive scans were false alarms. Do not screen with less than 10 years to live, although deaths fall after 6 years already. Do not screen a person who could not be operated on or treated.
+
+Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At least one positive scan came in 39%.
 
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>; <a href="?chapter=8#p119">Ch. 8, p. 119</a>; <a href="?chapter=99#p1561">Ch. 99, p. 1561</a>; Ministry of Health, 2024 and 2026; COLONPREV (Lancet 2025); British Society of Gastroenterology, 2021. More on PSA: <a href="?chapter=90s">Summary of Prostate Cancer</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8ffe5e4732e7d63293662ad,mcq-754300e4e14e133ec8506c3d">Asked 2x · 2024, 2020</a></p>
@@ -84,6 +102,8 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 ## Which vaccine for whom
 
 **Exam:** a very old man enters a nursing ward, and nobody knows whether he ever had a pneumococcal vaccine. **When in doubt, you may give it again.** He is not too old for it, and he need not have had pneumonia.
+
+Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a chronic lung disease. These are examples, not the whole list.
 
 **Exam:** an old man with COPD. Beside the influenza vaccine he gets **both** pneumococcal vaccines, PCV13 and Pneumovax, **once** each. Not every 5 years, and no vaccine against Haemophilus.
 
@@ -117,13 +137,18 @@ Unlike those age-based vaccines, **meningococcal vaccination** in adults depends
 **How well they work**
 
 - **Zoster, from age 70:** in the two trials combined, the recombinant vaccine prevented 91% of shingles and 89% of postherpetic neuralgia. The old live vaccine prevents 38% and 67%. The arm hurts more after the new one.
+- **Zoster, when he is younger:** it prevents 96.6% at ages 50 to 59 and 97.4% at 60 to 69.
+- **Without it:** 30% get shingles in their lifetime. After age 50, 10% to 13% of them get postherpetic neuralgia.
+- **Tell him before:** 78% have pain in the arm, and 45% muscle pain or fatigue.
 - **Influenza, from age 65:** with the high dose 1.4% fell ill, with the usual dose 1.9%. That is 24.2% fewer.
 
 **Before a drug that weakens the immune system:** the first zoster dose at least a month earlier, and the second may follow after 4 weeks, never sooner. The pneumococcal vaccine at least 2 weeks earlier.
 
 **Influenza vaccine: an egg allergy is no obstacle.** Think twice only when he had Guillain-Barré syndrome within 6 weeks after an earlier influenza vaccine. With a moderate or severe acute illness wait until he is well.
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p61">p. 61</a>; Ministry of Health immunization guides, 2025 and 2026; CDC adult schedule, 2025; MMWR 2018 (zoster), 2020 (meningococcus); DiazGranados 2014.</p>
+The vaccine adds 1 to 2 cases of Guillain-Barré syndrome per 1 million people.
+
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p61">p. 61</a>; Ministry of Health immunization guides, 2025 and 2026; CDC adult schedule, 2025; MMWR 2018 (zoster), 2020 (meningococcus); DiazGranados 2014.; Dooling et al., MMWR 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-4022e7f03af5b3eaeb7ba769,mcq-d99b606239fb4820b0b484db">Asked 4x · 2023, 2022, 2020</a></p>
 
 ## His drug list and his habits
@@ -148,11 +173,25 @@ If a scheduled opioid such as tramadol is stopped perioperatively, watch for anx
 
 The weekly target, in the book and in Israel, is at least 150 minutes of moderate or 75 minutes of vigorous aerobic activity<span class="study-source-link"> (Hazzard p. 790; Ministry of Health)</span>.
 
+Another way: 20 minutes or more of vigorous exercise on 3 days a week. He may split the day's exercise into pieces of 10 to 15 minutes.
+
+**He keeps it up when he believes that he can.** Ask whether he is ready, make a plan for each week, and solve what stands in the way.
+
 **After 70 fear thin more than fat:** a BMI below 19 goes with more deaths than one above 35. Overweight (25 to 30) does not raise the death rate.
+
+Losing weight and gaining it back again and again raises the mortality.
+
+**A Mediterranean diet** (olive oil, vegetables, nuts, fruit) goes with less progression of heart and vessel disease.
+
+**Mood:** the PHQ-2 asks how often in the last 2 weeks he had low mood or no joy. With 3 points or more, of 6, go on to the PHQ-9. A positive screen needs a full assessment.
+
+**Loneliness** is the distress of feeling that one's ties are not enough. It goes with pain, distress and a higher mortality. Ask with the UCLA scale (3 questions). The Berkman-Syme index asks about his social contacts.
+
+Social ties act on health through habits, through the mind, and through stress hormones and the immune system.
 
 **Bupropion and varenicline:** watch for agitation, low mood and thoughts of suicide.
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard pp. 165–169</a>; <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; <a href="?chapter=30#p406">Ch. 30, p. 406</a>; AGS Beers Criteria, 2023; Izquierdo 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=11#p165">Hazzard pp. 165–169</a>; <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; <a href="?chapter=30#p406">Ch. 30, p. 406</a>; AGS Beers Criteria, 2023; Izquierdo 2025.; PHQ and GAD-7 instruction manual</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## He lives in a nursing home or is very ill
@@ -187,7 +226,7 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 | Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p161">p. 161</a></span> |
 | Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a></span> |
 | Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
-| Time to benefit: pressure and statins | Blood pressure drugs: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent heart attack: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
+| Time to benefit: pressure and statins | Blood pressure drugs: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent myocardial infarction: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
 | High-dose influenza vaccine | In a trial of people aged 65 or older it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
 | Tetanus boosters | One dose with pertussis (Tdap) if none since age 19.<br>Then a booster every 10 years. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |

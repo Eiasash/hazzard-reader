@@ -323,7 +323,7 @@
     ["95s", "row", "Bosutinib", "Gastrointestinal (GI), hepatic, and renal toxicity", null, null]
   ],
   "bremelanotide": [
-    ["35s", "key", "Bremelanotide", "Premenopausal only. 1.75 mg under", null, null]
+    ["35s", "key", "Bremelanotide", "Premenopausal only. 1.75 mg subcutaneously", null, null]
   ],
   "brexpiprazole": [
     ["60s", "row", "Brexpiprazole (FDA-approved for AD agitation)", "0.5 mg daily; target 2", null, null],
@@ -1233,7 +1233,7 @@
   ],
   "indomethacin": [
     ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "Avoid indomethacin and ketorolac.", "", null],
-    ["68s", "row", "Indomethacin or ketorolac", "Bleeding from the gut", null, "@"]
+    ["68s", "row", "Indomethacin or ketorolac", "Gastrointestinal bleeding", null, "@"]
   ],
   "infliximab": [
     ["101s", "row", "Infliximab", "3–10 mg/kg IV at weeks", null, "Rheumatoid arthritis: usual dose"],
@@ -1336,7 +1336,7 @@
   ],
   "ketorolac": [
     ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "Avoid indomethacin and ketorolac.", "", null],
-    ["68s", "row", "Indomethacin or ketorolac", "Bleeding from the gut", null, "@"]
+    ["68s", "row", "Indomethacin or ketorolac", "Gastrointestinal bleeding", null, "@"]
   ],
   "labetalol": [
     ["62s", "row", "Labetalol", "10–20 mg IV over", null, "Acute stroke, high blood pressure: dose"],
@@ -2120,7 +2120,7 @@
     ["74s", "key", "Ramipril for high cardiovascular risk", "The dose tested was 10", null, null],
     ["76s", "line", "", "A dry cough makes", "the ACE inhibitor.", null],
     ["76s", "line", "", "Combining an ACE inhibitor", "events without benefit.", null],
-    ["74s", "hook", "", "After a heart attack with", null, null]
+    ["74s", "hook", "", "After a myocardial infarction with", null, null]
   ],
   "ramucirumab": [
     ["92s", "line", "", "Ramucirumab, alone or with", null, "Stomach cancer"],
@@ -2216,7 +2216,7 @@
     ["81s", "row", "Roflumilast 500 micrograms daily", "Nausea, diarrhea and weight", null, "@"]
   ],
   "romosozumab": [
-    ["51s", "key", "Romosozumab", "210 mg under the", null, null]
+    ["51s", "key", "Romosozumab", "210 mg subcutaneously", null, null]
   ],
   "ropinirole": [
     ["44s", "key", "Dopamine agonists in restless legs", "Ropinirole 0.25 to 4 mg,", null, null]
@@ -2730,7 +2730,7 @@
   ],
   "zoledronic-acid": [
     ["51s", "row", "Zoledronic acid", "5 mg into a", null, "Osteoporosis: dose, effect, trap"],
-    ["51s", "line", "", "Weak kidneys: no alendronate", "30 or below.", null],
+    ["51s", "line", "", "Renal impairment: no alendronate", "30 or below.", null],
     ["90s", "hook", "", "Zoledronic acid is proven", null, null],
     ["90s", "key", "Bone drugs for metastases", "Zoledronic acid is the only", "in severe renal impairment.", "Advanced prostate cancer · Bone metastases"]
   ],

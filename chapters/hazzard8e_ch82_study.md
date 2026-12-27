@@ -2,7 +2,7 @@
 
 # Aging of the Kidney
 
-**A normal creatinine can hide a weak kidney.** With age he loses muscle and so makes less creatinine, while the filtration falls. The creatinine should therefore stay about the same. **If it rises, do not call it age.**
+**A normal creatinine can hide renal impairment.** With age he loses muscle and so makes less creatinine, while the filtration falls. The creatinine should therefore stay about the same. **If it rises, do not call it age.**
 
 At rest the old kidney keeps water, salt and potassium in balance. Under load it fails: dehydration, too much fluid, acute illness. So estimate the filtration in every old patient.
 
@@ -23,13 +23,13 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 | **Cockcroft-Gault** | Doses of drugs | Probably too high in frail women with little muscle |
 | **MDRD** | The older automatic eGFR | Made from people of 18 to 70, never tested in the very old or frail |
 | **CKD-EPI** | Today's automatic eGFR, more accurate than MDRD | It still needs the creatinine, and so the muscle. |
-| **Cystatin C** | A patient with little muscle: it does not depend on it. | Best used together with creatinine. After an amputation in a healthy person use it alone. |
+| **Cystatin C** | A patient with little muscle: it does not depend on it.<br>A protein that all cells make at a steady rate and the kidney filters. | Best used together with creatinine. After an amputation in a healthy person use it alone. |
 | **24-hour urine** | **Exam:** the most reliable routine test in the very old and frail | A little too high, because the tubule adds creatinine |
 | **Iothalamate clearance** | The gold standard | Too expensive for every day |
 
 **Now:** creatinine and cystatin C together, or a measured filtration when the decision needs precision. Timed urine is only the last resort<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; KDIGO, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; KDIGO, 2024.; Harrison 22e, p. 339</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-3000a3b52a1c7be7af13bd6b">Asked 2x · 2025, 2020</a></p>
 
 ## What age does to the kidney, and what it never does
@@ -47,9 +47,9 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 
 **Never normal: lasting protein in the urine.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise or heart failure (below 1 g a day), or only while standing, is harmless.
 
-About 5% to 10% lose filtration fast without another disease. High blood pressure and diabetes speed the loss up.
+About 5% to 10% lose filtration fast without another disease. Hypertension and diabetes speed the loss up.
 
-**So take care:** the old kidney is hurt easily by poor blood flow and by poisons (**acute kidney injury**). Give fluids slowly, because he does not get rid of salt and water fast.
+**So take care:** the old kidney is injured easily by poor perfusion and by toxins (**acute kidney injury**). Give fluids slowly, because he does not get rid of salt and water fast.
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1274</a>; Harrison 22e, pp. 2413–2414.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ed04f987b65bb44e392ebaeb,mcq-644ec3dbed6cc9d59591d245,mcq-03e515ea1394f1b7d0176064,mcq-9d2304f27d614fa4907fbfd2">Asked 4x · 2024, 2023, 2022, 2020</a></p>
@@ -66,9 +66,9 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 | The step | What you give | What to know |
 |---|---|---|
-| **First: protect the heart** | Calcium gluconate IV, when the ECG has changed | It works at once, but not for long. The potassium stays as high as it was. |
+| **First: protect the heart** | Calcium gluconate IV, when the ECG has changed | It works at once, but not for long. The potassium stays as high as it was.<br>It starts in 1 to 3 minutes and lasts 30 to 60. |
 | **Then: push it into the cells** | **Insulin**, 10 units with 25 g of glucose. Add nebulized salbutamol, 10 to 20 mg, never alone. | Insulin works within 15 minutes, salbutamol longer. In heart disease give 10 mg, on a monitor. |
-| **Last: take it out of the body** | A loop diuretic, the binder **SZC** (10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once. |
+| **Last: take it out of the body** | A loop diuretic, the binder **SZC** (10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once.<br>SZC is sodium zirconium cyclosilicate. It works within 1 hour, and the potassium is normal after a median of 2.2 hours. |
 
 **How much calcium gluconate 10%?**
 
@@ -94,13 +94,13 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - An ACE inhibitor, an ARB or a potassium-sparing diuretic, above all two of them together
 - **Trimethoprim with sulfamethoxazole** in a patient who takes spironolactone
 - An NSAID
-- Diabetes, weak kidneys and little muscle
+- Diabetes, renal impairment and little muscle
 - **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis)
 - **Heparin**, which lowers the aldosterone
 - **Constipation** in chronic kidney disease<span class="study-source-link"> (UKKA, 2026)</span>
 - **Adrenal insufficiency:** he comes again and again with dehydration and tiredness, and saline puts it right.
 
-**Exam:** a normal anion gap acidosis with a high potassium means **too little aldosterone**, that is type 4 renal tubular acidosis.
+**Exam:** a normal anion gap acidosis with a high potassium means **too little aldosterone**, that is type 4 renal tubular acidosis. The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L. When albumin is low, add 2.5 mmol/L for each g/dL below 4.5.
 
 **Exam:** stop the drug that causes a high potassium.
 
@@ -108,9 +108,15 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 **In acute illness, dehydration or acute kidney injury hold it,** whatever the potassium. From 6.0 mmol/L stop it too, if he may not get a binder<span class="study-source-link"> (UKKA, 2026)</span>.
 
+**A high value from the community laboratory: repeat it**
+
+- 5.5 to 5.9 mmol/L: within 3 days, or within 14 days when the patient is well.
+- 6.0 to 6.4 mmol/L: within 24 hours, or on the next working day when he is well.
+- From 6.5 mmol/L: to the hospital at once.
+
 **A high potassium that lasts, outside the hospital:** start SZC from 5.5 mmol/L and patiromer from 6.0 mmol/L, when it is confirmed<span class="study-source-link"> (UKKA, 2026)</span>. Both are for heart failure, or CKD stage 3b to 5 not on dialysis, when the ACE inhibitor or ARB cannot reach its full dose<span class="study-source-link"> (UKKA, 2026)</span>. They replace the resin (SPS), which can kill the bowel wall.
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard p. 1271</a>; Harrison 22e, pp. 358, 361; UKKA, 2026; KDIGO, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard p. 1271</a>; Harrison 22e, pp. 358, 361, 368; UKKA, 2026; KDIGO, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7f1da57f641c281b8dd1d40,mcq-a048ac58a4684acecde15357,mcq-99459c812e2b52319571977f,mcq-4ad821566fb38aba47438d71">Asked 4x · 2025, 2024</a></p>
 
 ## The potassium is low
@@ -124,7 +130,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **He loses it in the urine:** a diuretic, or too much aldosterone. A single urine potassium above 40 mmol/L points to it.
 - **He loses it from the gut:** diarrhea.
 - **He eats too little:** alcoholism, an eating disorder.
-- **It goes into the cells:** insulin.
+- **It goes into the cells:** insulin. Adrenergic drugs and shifts in the acid-base balance or the osmolality move it too.
 
 **Treat it by mouth**, that is the safest. IV only when it is severe or he has an arrhythmia: **10 or 20 mmol at a time**, and measure again and again. No glucose in the infusion at first, because insulin pushes potassium into the cells.
 
@@ -163,7 +169,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
 - **The albumin** stays above 300 mg/g, by the book. Now: above 700 mg/g, or from 300 with blood in the urine.
 
-**Complications:** high blood pressure, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
+**Complications:** hypertension, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
 
 **Protect what is left**
 
@@ -181,7 +187,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 Treat blood lipids, glucose and overweight too.
 
-**Contrast for CT, exam:** take great care to avoid it with weak kidneys.
+**Contrast for CT, exam:** take great care to avoid it in renal impairment.
 
 **Now:** the risk is very small above an eGFR of 30. Give saline first in acute kidney injury or below 30 without dialysis, and consider it from 30 to 44 in a patient at high risk<span class="study-source-link"> (ACR and NKF, 2020)</span>.
 
@@ -218,7 +224,7 @@ Kidney failure is a disease of old age: new cases peak from 80 to 84. After givi
 | Renal blood flow and resistance | Flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade.<br>Resistance rises in both afferent and efferent arterioles. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
 | Kidney mass with age | It declines after the fourth decade, chiefly the cortex.<br>The medulla is relatively spared. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
 | Glomeruli on biopsy in old age | Basement membrane thickening and sclerosis.<br>By age 50, every autopsy without known kidney disease showed some sclerosis. | <span class="study-source-link"><a href="?chapter=82#p1272">p. 1272</a></span> · <span class="exam-chip">2023</span> |
-| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
+| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis.<br>The calcium works in 1 to 3 minutes and lasts 30 to 60. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
 | Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>Moderate from 6.0, severe from 6.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, UKKA 2026</span> |
 | Drug pairs that raise potassium | Trimethoprim–sulfamethoxazole with spironolactone.<br>Two renin–angiotensin blockers together. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
 | Hypokalemia: cutoff and frequency | Below 3.5 mmol/L in serum.<br>It is reported in 21% of hospital patients.<br>On diuretics or a low-potassium diet, up to 5% of older adults have it. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> · <span class="exam-chip">2024, 2023</span> |
@@ -228,10 +234,10 @@ Kidney failure is a disease of old age: new cases peak from 80 to 84. After givi
 | Estimating filtration in the very old | Exam: 24-hour urine creatinine clearance is most reliable, though it always overestimates.<br>Now: estimated filtration (eGFR) from creatinine plus cystatin C. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a>, <a href="?chapter=82#p1269">p. 1269</a>, KDIGO 2024</span> |
 | Cockcroft–Gault formula | [(140 − age) × kg] ÷ (72 × creatinine in mg/dL), × 0.85 in women.<br>It probably overestimates in frail women. | <span class="study-source-link"><a href="?chapter=82#p1268">[p. 1268</a>]</span> |
 | Working up low potassium | A urine potassium above 40 mmol/L suggests renal loss.<br>Oral replacement is safest. IV: 10 to 20 mmol at a time, and recheck.<br>When severe, consider avoiding dextrose. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> |
-| Protecting a weak kidney | Systolic below 120 mmHg. Kidney Diseases says 120 to 130.<br>Use an ACE inhibitor or an angiotensin receptor blocker.<br>Avoid aminoglycosides, NSAIDs and contrast. | <span class="study-source-link"><a href="?chapter=82#p1275">p. 1275</a>, <a href="?chapter=82#p1276">p. 1276</a>, <a href="?chapter=83#p1279">Ch. 83, p. 1279</a></span> |
-| Contrast with weak kidneys | Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
+| Protecting the kidney in chronic kidney disease | Systolic below 120 mmHg. Kidney Diseases says 120 to 130.<br>Use an ACE inhibitor or an angiotensin receptor blocker.<br>Avoid aminoglycosides, NSAIDs and contrast. | <span class="study-source-link"><a href="?chapter=82#p1275">p. 1275</a>, <a href="?chapter=82#p1276">p. 1276</a>, <a href="?chapter=83#p1279">Ch. 83, p. 1279</a></span> |
+| Contrast in renal impairment | Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a></p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; Harrison 22e, p. 361</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>

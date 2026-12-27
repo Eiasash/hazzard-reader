@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | **Influenza** | Sudden fever, cough and muscle pain, November to April | 1 to 4 days, mostly 2 |
 | **RSV** | More wheeze and less fever, October to early spring, often before the influenza season | 3 to 5 days |
-| **COVID-19** | Loss of smell or taste, few lymphocytes, ground-glass opacities on the chest image | About 5 days, in old age mostly 7 |
+| **COVID-19** | Loss of smell or taste, few lymphocytes, ground-glass opacities on the chest image | About 5 days, in old age mostly 7<br>Most who fall ill do so within 12 days |
 
 **In old age the picture is quieter.** Often there is only a cough and a temperature that differs from his usual one. Or his COPD or heart failure gets worse. He does less and eats less.
 
@@ -63,7 +63,7 @@ Test at the first symptoms, or from 5 days after the contact.
 | Agent | Treatment & prophylaxis dosing | Key cautions & renal adjustment |
 | :--- | :--- | :--- |
 | **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy.<br>Renal (treatment): **30 mg** twice daily at creatinine clearance (CrCl) >30–60 mL/min;<br>**30 mg** once daily at CrCl >10–30 mL/min (prophylaxis **30 mg** daily or every other day) |
-| **Zanamivir** (inhaled) | Active against influenza A and B; **70%–90%** prophylactic efficacy | Can provoke **bronchospasm**; **not recommended in asthma or COPD** |
+| **Zanamivir** (inhaled) | Active against influenza A and B; **70%–90%** prophylactic efficacy<br>To treat: 10 mg twice daily for 5 days. To prevent: 10 mg once daily | Can provoke **bronchospasm**; **not recommended in asthma or COPD** |
 | **Peramivir** (IV) | Single **600 mg** IV dose | Adjust for renal insufficiency |
 | **Baloxavir marboxil** (oral) | Single dose within 48 hours (age ≥5 years): **40 mg** (20 to <80 kg) or **80 mg** (≥80 kg) | Resistance emerges quickly (treatment-emergent in **1%–11%** of adult trial infections, by subtype); avoid dairy, calcium-fortified drinks, and polyvalent-cation antacids or supplements |
 
@@ -104,7 +104,7 @@ It starts suddenly, and even trained nurses missed outbreaks. In Israel, start o
 
 ## He gets worse after influenza
 
-**Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The germ is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
+**Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The cause is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
 
 **What is it now**
 
@@ -113,7 +113,7 @@ It starts suddenly, and even trained nurses missed outbreaks. In Israel, start o
 | **He was better, then fever and chest signs return** | Bacteria on top of the virus | Antibiotics **beside** oseltamivir. Cover *S. aureus* until the cultures are back. |
 | **Shock, and cavities in both lungs** | *S. aureus* resistant to methicillin (MRSA) | Add linezolid or vancomycin. |
 | **He never got better:** more and more breathless, still with fever | The virus itself is in the lungs, or virus and bacteria together | Oseltamivir. **When he is severely ill, antibiotics as well.** |
-| **Suddenly breathless, with pressure in the chest or upper belly, and sweating** | **Myocardial infarction**. Influenza can end in a stroke too. | Look for the infarction before you settle for "pneumonia" or "heart failure". |
+| **Suddenly breathless, with pressure in the chest or upper abdomen, and sweating** | **Myocardial infarction**. Influenza can end in a stroke too. | Look for the infarction before you settle for "pneumonia" or "heart failure". |
 
 Old people catch influenza no more often than the young. But they are admitted far more often: 136 to 508 per 100,000, against 10 to 25 at age 5 to 49.
 
@@ -164,7 +164,7 @@ These are the ones an old patient often takes. The full list is longer, so check
 
 **In hospital frailty tells you more than age.** On the Clinical Frailty Scale it predicted the outcome better than age or other diseases alone.
 
-**On the ward:** masks, clean hands and protection for the eyes. It spreads by droplets and by fine particles in the air at close range. He is most contagious at the very beginning, often before the first symptom.
+**On the ward:** masks, clean hands and protection for the eyes. It spreads by droplets and by fine particles in the air at close range. He is most contagious at the very beginning, often before the first symptom. In one study up to 79% of the documented cases came from people who had no symptoms, or none yet.
 
 **In a nursing home** test residents and staff regularly, and keep those who are positive apart. By November 2020 this sector had 2% of the cases and over a quarter of the deaths.
 
@@ -204,7 +204,7 @@ It leaves only weak immunity, so he can get it again and again.
 
 **RSV is not in the health basket of adults.** What speaks for the vaccine is a high risk: chronic disease of heart, lung, liver, kidney, blood or nerves, diabetes, moderate or severe immune suppression, very old age, frailty, or life in an institution<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
-**Give the influenza vaccine that is there today.** From age 65 the high-dose vaccine protects better. But if it is not there, do not send him away for it: he may not come back.
+**Give the influenza vaccine that is there today.** From age 65 the high-dose vaccine protects better. But if it is not there, do not send him away for it: he may not come back. In Israel the high-dose vaccine is licensed from age 60.
 
 **Vaccinate also** with a mild cold, a temperature below 38 °C, or an allergy to egg, even a severe one. Wait only when he has a moderate or severe acute illness, until he is well.
 
@@ -221,6 +221,12 @@ It leaves only weak immunity, so he can get it again and again.
 **Exam:** SARS-CoV-2 enters the cells of the airway through the **ACE2 receptor** (angiotensin-converting enzyme 2).
 
 **The three wrong answers, put right:** it is an RNA virus, not a DNA virus. It came to man from an animal, so its origin is zoonotic, not anthroponotic (from infected people). It was found in the stool, although nobody is known to have caught it that way.
+
+**Three coronaviruses came from animals in the last decades:**
+
+- SARS in 2002, by way of the palm civet
+- MERS in 2012, by way of the camel
+- SARS-CoV-2 in 2019. Bats and pangolins are suspected; whether an animal stood between is not known.
 
 **The first SARS virus uses the same receptor.** The difference is the time: it grows deep in the lungs and spreads most when the patient is most ill. SARS-CoV-2 is highest in the throat at the very beginning, so people pass it on before they feel ill.
 
@@ -245,6 +251,8 @@ Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps 
 | **Adenovirus** | Colds, red eyes, pneumonia. It is severe when the immune system is weak. Cidofovir by vein helps then, but it harms the kidneys. |
 
 In adults with a healthy immune system they are usually milder than influenza, RSV or COVID-19.
+
+**How often:** a virus takes part in 12% to 18% of the pneumonias of old age. Influenza, RSV and metapneumovirus are behind 8% to 14%.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1737">1737–1738</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>

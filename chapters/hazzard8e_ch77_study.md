@@ -4,11 +4,21 @@
 
 **Atrial fibrillation** (AF) is the arrhythmia you will meet most. Ask three things: does he need an anticoagulant, which one and how much, and is it enough to slow the heart?
 
-A **slow heart** gets a pacemaker when it gives symptoms or when the block lies below the node. A **weak heart** (ejection fraction 35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
+A **slow heart** gets a pacemaker when it gives symptoms or when the block lies below the node. A patient with a **low ejection fraction** (35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
 
 ## Atrial fibrillation: does he need an anticoagulant
 
+**What he may feel:** palpitations, fatigue, dizziness, breathlessness, chest discomfort or less strength for effort. The first sign can also be heart failure or a faint.
+
 **On the ECG** the P waves are missing and the beats come irregularly. An early P wave with its own QRS is only a premature atrial beat. Do an echo, a blood count and thyroid tests.
+
+Add electrolytes, kidney and liver tests. Look for ischemia or sleep apnea only when something points to it.
+
+**The kinds of AF, by how long it lasts**
+
+- **Paroxysmal:** it stops by itself or after treatment, within 7 days.
+- **Persistent:** more than 7 days.
+- **Long-standing persistent:** more than 1 year.
 
 AF makes a stroke **5 times** as likely, and warfarin takes away 64% of that risk. Aspirin alone does not protect him.
 
@@ -19,17 +29,17 @@ AF makes a stroke **5 times** as likely, and warfarin takes away 64% of that ris
 | Points | For what |
 |---|---|
 | **2 each** | Age 75 or more. An earlier stroke, TIA or embolus. |
-| **1 each** | Age 65 to 74, female sex, high blood pressure, diabetes, heart failure, vascular disease (infarction, leg arteries, plaque in the aorta) |
+| **1 each** | Age 65 to 74, female sex, hypertension, diabetes, heart failure, vascular disease (infarction, leg arteries, plaque in the aorta) |
 
 The two small 2s in the name mark what counts double: **A**ge 75 and **S**troke.
 
-**Exam:** give an anticoagulant from **2 points in a man and 3 in a woman**. A woman of 73 with diabetes and high blood pressure has 4 points, and 4 points mean a stroke risk of **4% a year**.
+**Exam:** give an anticoagulant from **2 points in a man and 3 in a woman**. A woman of 73 with diabetes and hypertension has 4 points, and 4 points mean a stroke risk of **4% a year**.
 
 **Now:** the sex is left out (CHA₂DS₂-VA). Give it from 2 points, and think of it at 1<span class="study-source-link"> (ESC, 2026)</span>.
 
-The risk a year is 1.3% at 1 point, 2.2% at 2, 3.2% at 3, 4.0% at 4, 6.7% at 5 and 9.8% at 6.
+The risk a year is 1.3% at 1 point, 2.2% at 2, 3.2% at 3, 4.0% at 4, 6.7% at 5 and 9.8% at 6. At 0 points it is 0%. At 7, 8 and 9 points it is 9.6%, 6.7% and 15.2%.
 
-**The bleeding score, HAS-BLED**, gives 1 point each for **high blood pressure (systolic above 160 mm Hg)**, a sick liver, sick kidneys, a stroke, an earlier bleed, an unstable INR, age above 65, alcohol, and aspirin or an NSAID. From **3** the risk is high. Heart failure and diverticulosis are not in it.
+**The bleeding score, HAS-BLED**, gives 1 point each for **hypertension (systolic above 160 mm Hg)**, abnormal liver function, abnormal kidney function, a stroke, an earlier bleed, an unstable INR, age above 65, alcohol, and aspirin or an NSAID. From **3** the risk is high. Heart failure and diverticulosis are not in it.
 
 **A high score or falls do not forbid the drug.** They tell you what to repair: the blood pressure, alcohol, an NSAID, aspirin. See him more often, with blood count, liver and kidney tests.
 
@@ -37,21 +47,23 @@ The risk a year is 1.3% at 1 point, 2.2% at 2, 3.2% at 3, 4.0% at 4, 6.7% at 5 a
 
 In stable coronary disease, more than 1 year after a stent or bypass, the anticoagulant alone is enough. After AF in an acute illness see him again in the clinic, because it often returns.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=77#book-table-77-7">Table 77-7</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; Harrison 22e, p. 1950; ACC/AHA, 2023; ESC, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=77#book-table-77-7">Table 77-7</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; Harrison 22e, pp. 1947, 1950; ACC/AHA, 2023; ESC, 2026.; <a href="?chapter=77#p1200">Hazzard p. 1200</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0cd20cd280f46d0acf25449c,mcq-9cf3a3d46c26e13809d224e1,mcq-93e0cbe108de9a8412f0af06,mcq-ef2bb73ec06eb89fbd6291e8,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 6x · 2025, 2024, 2023, 2020</a></p>
 
 ## Which anticoagulant, and how much
 
 **A DOAC before warfarin**, because it bleeds less into the brain. **Apixaban before rivaroxaban**, because it bleeds less overall<span class="study-source-link"> (Beers, 2023)</span>. A patient who is stable on warfarin (more than 70% of the time in range) can stay on it. If the INR does not stay in range, change to a DOAC.
 
+Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli and 31% fewer major bleeds.
+
 **The dose in atrial fibrillation**
 
 | The drug | Dose and limits |
 |---|---|
 | **Apixaban** | **5 mg twice a day.** 2.5 mg twice a day when **2 of 3** are true: age 80 or more, 60 kg or less, creatinine 1.5 mg/dL or more. Israel: 2.5 mg also at a creatinine clearance of 15 to 29 mL/min. |
-| **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It bleeds more from the gut. |
+| **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It causes more gastrointestinal bleeding. |
 | **Edoxaban** | 60 mg a day. 30 mg at a clearance of 15 to 50 mL/min, at 60 kg or less, or with dronedarone, cyclosporine, erythromycin or ketoconazole. It protects less above 95 mL/min. |
-| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It bleeds more from the gut. |
+| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It causes more gastrointestinal bleeding. |
 | **Warfarin** | An INR of 2 to 3 for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
 
 **Never dabigatran together with** dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth.
@@ -64,11 +76,13 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 
 **Before you start, and later:** weight, creatinine, liver, memory and his other drugs. Check the kidneys **once a year**, and every 6 months when they are weak. On dabigatran check them at once when he has diarrhea or drinks too little. Below 50,000 platelets decide case by case. Severe cirrhosis (Child-Pugh C) forbids every DOAC. With full-dose dabigatran or rivaroxaban give a proton pump inhibitor.
 
+**Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
+
 **Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory. Without bleeding, hold it at an INR of 3.5 to 10 until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
 **A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, or andexanet where you have it. A long aPTT without anti-Xa activity means dabigatran.
 
-**After a bleed from the gut** he may start again once the cause is treated and the benefit is weighed anew.
+**After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 
 **A pacemaker is put in or changed while he takes warfarin:** at a stroke risk of 5% a year or more go on with warfarin. Stopping it for a heparin bridge brings more bleeding into the pocket.
 
@@ -80,7 +94,7 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 
 **A stroke without a cause:** do not give an anticoagulant on suspicion. It prevents no more strokes than aspirin and bleeds more. Look for AF with an implanted loop recorder.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1206</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; <a href="?chapter=77#book-table-77-9">Table 77-9</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161</a>; Harrison 22e, pp. 950–954; Beers, 2023; apixaban guide of the Ministry of Health, 2026; dabigatran leaflet of the Ministry of Health, 2022; labels of apixaban, rivaroxaban and edoxaban.</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1202">Hazzard pp. 1202–1206</a>; <a href="?chapter=77#book-table-77-8">Table 77-8</a>; <a href="?chapter=77#book-table-77-9">Table 77-9</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161</a>; Harrison 22e, pp. 663, 950–954, 2633; Beers, 2023; apixaban guide of the Ministry of Health, 2026; dabigatran leaflet of the Ministry of Health, 2022; labels of apixaban, rivaroxaban and edoxaban</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb">Asked 1x · 2026</a></p>
 
 ## Slow the heart, or bring back the sinus rhythm
@@ -105,7 +119,7 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 
 | His heart | Use | Never |
 |---|---|---|
-| **Heart failure or a weak ventricle** | **Amiodarone**, or **dofetilide** (not marketed in Israel) | **Dronedarone, flecainide, propafenone** |
+| **Heart failure or a weak ventricle** | **Amiodarone**, or **dofetilide** (not marketed in Israel) | **Dronedarone, flecainide, propafenone**<br>Dronedarone also not in permanent AF. |
 | **Coronary disease** | Sotalol, dofetilide, dronedarone, amiodarone | **Flecainide, propafenone** |
 | **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. | Amiodarone only later: it harms thyroid, lung, liver and skin. |
 
@@ -116,6 +130,8 @@ Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long
 **A stable patient, when AF has lasted more than 48 hours or nobody knows how long:** give an anticoagulant for 3 weeks before the cardioversion, or start it and look for a clot in the left atrium by an echo through the esophagus. Go on with the anticoagulant for at least 4 weeks after it<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
 
 **Catheter ablation** keeps the rhythm better than drugs and helps the symptoms. It is not proved to prevent strokes, so the anticoagulant stays. In heart failure with a low ejection fraction fewer patients died after it. Above age 75 no gain was seen. When nothing slows the heart, ablate the AV node and give a pacemaker: the AF and the anticoagulant stay.
+
+During a heart operation the surgeon can treat the AF too (Cox maze).
 
 **Treat what feeds it:** blood pressure, diabetes, alcohol and sleep apnea. Above a BMI of 27 he should lose 10% of his weight.
 
@@ -130,7 +146,7 @@ Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long
 
 **First take away the cause:** a drug, ischemia, a disturbed potassium. If he cannot live without the drug, he gets the pacemaker.
 
-**Sinus node disease** is the most common reason for a pacemaker in old age.
+**Sinus node disease** is the most common reason for a pacemaker in old age. The node scars with age. Outside causes are ischemia, infiltrative and connective tissue disease, heart surgery, hormone and muscle disease. The ECG shows a pulse below 60, pauses, or P waves that drop out (sinoatrial exit block). He is dizzy, tired on effort or faints.
 
 **What the ECG shows**
 
@@ -154,20 +170,35 @@ A block that gets worse on exercise lies below the node.
 
 - **Atrial (AAI):** the sinus node is ill and the AV node healthy.
 - **Dual-chamber (DDD):** the AV node is ill too.
-- **Ventricular (VVI), or without leads:** only for rare symptoms, a bedridden patient or less than 1 year to live. Otherwise it brings more AF and the pacemaker syndrome.
+- **Ventricular (VVI), or without leads:** only for rare symptoms, a bedridden patient or less than 1 year to live. Otherwise it brings more AF and the pacemaker syndrome. In this syndrome atria and ventricles beat out of step, so valves leak and he feels heart failure.
 - **Resynchronization (CRT):** he will be paced more than 40% of the time and the ejection fraction is below 50%, because pacing the right ventricle weakens the heart. On the X-ray it has three leads: right atrium, right ventricle and coronary sinus.
 
 **Now:** resynchronization also in every AV block that needs pacing when the ejection fraction is 40% or less.
 
+**Another way** is to place the lead at the His bundle or the left bundle branch (conduction-system pacing), so that the ventricles beat together.
+
+In sinus node disease a pacemaker relieves the symptoms and improves the quality of life.
+
+**The NYHA class** tells how much heart failure limits him: I no symptoms in ordinary activity, II symptoms in ordinary activity, III already in less than ordinary activity, IV at rest ([Heart Failure](?chapter=76s&focus=full#nyha-class)).
+
 **CRT in heart failure** helps most with an ejection fraction of 35% or less, sinus rhythm, **left bundle branch block** and a **QRS of 150 ms or more**, in NYHA II to IV (walking). With a QRS of 120 to 149 ms it helps less.
+
+**It may also help** with an ejection fraction of 35% or less in:
+
+- another block with a QRS of 150 ms or more, in NYHA II to IV (walking)
+- another block with a QRS of 120 to 149 ms, in NYHA III or IV (walking)
+- AF, when the ventricle has to be paced
+- an old pacemaker that is changed and paces the right ventricle more than 40% of the time
+
+In ischemic heart disease it may help even in NYHA I, with an ejection fraction below 30%, left bundle branch block and a QRS of 150 ms or more.
 
 **It does not help** without left bundle branch block when the QRS is below 150 ms in NYHA I or II, or when he has less than 1 year to live.
 
 **After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of them lose it before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
 
-**Pace before discharge** when the block stays or makes him unstable. A right bundle branch block before the operation warns you.
+**Pace before discharge** when the block stays or makes him unstable. A right bundle branch block before the operation warns you. So do a wide left ventricle, a valve large for the outflow tract and a new left bundle branch block.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930; ESC, 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930, 1982; ESC, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-80487577b314a49f9eb9ccb2,mcq-bbdf22cee53921218b095602">Asked 2x · 2023, 2022</a></p>
 
 ## The defibrillator (ICD)
@@ -200,11 +231,11 @@ A block that gets worse on exercise lies below the node.
 
 | The rhythm | What to do |
 |---|---|
-| **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then a beta-blocker or diltiazem into a vein. In old age it is mostly AV nodal reentry. |
+| **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then a beta-blocker or diltiazem into a vein. In old age it is mostly AV nodal reentry.<br>Atrial tachycardia and a circuit through an extra pathway come next. |
 | **SVT, unstable, or adenosine fails** | Cardiovert at once. |
 | **With pre-excitation (delta wave)** | Ibutilide or procainamide into a vein. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone. |
-| **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart. |
-| **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%. |
+| **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart.<br>Major complications of the ablation: below 2% to 3%. |
+| **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
 | **Torsades de pointes** | Magnesium 1 to 2 g into a vein. Stop the drug that prolongs the QT, and put the potassium right. |
 | **Extra beats, short runs without symptoms** | Look for coronary disease and a weak ventricle. In a healthy heart they are harmless. |
 
@@ -216,7 +247,15 @@ A block that gets worse on exercise lies below the node.
 
 **Orthostatic hypotension** is a fall of 20 mm Hg systolic or 10 diastolic within 3 minutes of standing. An initial form comes within 15 seconds and passes, a delayed one after 3 minutes. It is found in 30% of people over 75. Stop the drug, give salt and fluids, then midodrine or fludrocortisone.
 
+**Three kinds of vasovagal faint**
+
+- **The heart stops (cardioinhibitory):** a pause of 3 seconds or more, or a pulse below 40 for more than 10 seconds.
+- **The pressure falls (vasodepressor):** systolic down by 50 mm Hg, or by 30 to 50 with symptoms. The pulse falls by at most 10%.
+- **Mixed:** both, but the pulse does not reach those limits. The pressure usually falls first.
+
 **Carotid sinus:** massage it in every old patient who fainted, unless he has a carotid bruit or had a TIA, stroke or infarction within 3 months. It is positive when the heart stops for 3 seconds or the pressure falls by 50 mm Hg. With a faint in the history he gets a **dual-chamber pacemaker**.
+
+The massage is positive in up to 30% of older people with unexplained falls. Without a faint or near-faint this is only hypersensitivity, not the syndrome.
 
 **Vasovagal faint** with pauses that comes again: from age 40 a dual-chamber pacemaker is reasonable. Everything else about fainting: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
 
@@ -241,7 +280,7 @@ A block that gets worse on exercise lies below the node.
 | Measure | Value | Page / Asked |
 |---|---|---|
 | When to anticoagulate in atrial fibrillation | CHA₂DS₂-VASc score of 2 or more in men, 3 or more in women. Now sex does not count: 2 or more.<br>A score of 4 means about 4.0% stroke risk a year.<br>Ablation of the AV node does not end the need. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1203">p. 1203</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
-| CHA₂DS₂-VASc points | 1 point each: heart failure, hypertension, diabetes, age 65 to 74, female, vascular disease.<br>2: age 75 or more, prior stroke or transient ischemic attack. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2024</span> |
+| CHA₂DS₂-VASc points | 1 point each: heart failure, hypertension, diabetes, age 65 to 74, female, vascular disease.<br>2: age 75 or more, prior stroke or transient ischemic attack.<br>Stroke risk a year: 0% at 0 points, 2.2% at 2, 4.0% at 4, 9.8% at 6, 15.2% at 9. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2024</span> |
 | Apixaban dose if nonvalvular | 5 mg twice daily.<br>2.5 mg with 2 of: age 80 or more, weight 60 kg or less, creatinine 1.5 mg/dL or more.<br>Israel: 2.5 mg also at a clearance of 15 to 29 mL/min alone. | <span class="study-source-link"><a href="?chapter=77#p1205">p. 1205</a>, Israeli apixaban guide, 2026</span> · <span class="exam-chip">2025, 2023, 2020</span> |
 | Valvular atrial fibrillation | Warfarin, whatever the score.<br>Moderate to severe mitral stenosis: INR 2 to 3.<br>Mechanical mitral valve, or mechanical aortic valve with fibrillation: INR 2.5 to 3.5. | <span class="study-source-link"><a href="?chapter=77#p1203">[p. 1203</a>], <a href="?chapter=75#p1161">[p. 1161</a>]</span> · <span class="exam-chip">2024, 2023</span> |
 | Rhythm drug in heart failure | Low ejection fraction or heart failure: amiodarone or dofetilide.<br>No dronedarone and no class Ic drugs. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a>, <a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2026, 2024</span> |
@@ -250,7 +289,7 @@ A block that gets worse on exercise lies below the node.
 | Heart rate in atrial fibrillation | Few symptoms: aim for 80 to 110 bpm at rest.<br>Ejection fraction below 40%: no diltiazem or verapamil. Mortality is higher. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a></span> · <span class="exam-chip">2024</span> |
 | Defibrillator after infarction | Wait over 40 days, or 90 after revascularization.<br>Then ejection fraction 35% or less in NYHA class II to III, or below 30% in class I. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> · <span class="exam-chip">2023</span> |
 | AV block: when to pace | Acquired Mobitz II, high-grade or third-degree block, not reversible or physiologic.<br>Book: if symptomatic. Now: even without symptoms. | <span class="study-source-link"><a href="?chapter=77#p1195">p. 1195</a>, <a href="?chapter=77#p1198">p. 1198</a>, <a href="?chapter=77#p1199">p. 1199</a></span> |
-| Heart failure: who gains from CRT | Cardiac resynchronization therapy (CRT) works best with: ejection fraction 35% or less, sinus rhythm, left bundle branch block, QRS 150 ms or more, and NYHA class II, III or ambulatory IV. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
+| Heart failure: who gains from CRT | Cardiac resynchronization therapy (CRT) works best with: ejection fraction 35% or less, sinus rhythm, left bundle branch block, QRS 150 ms or more, and NYHA class II, III or ambulatory IV.<br>Less sure: another block with a QRS of 150 ms or more, or of 120 to 149 ms in NYHA III or IV. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
 | Heavy right ventricular pacing | Pacing 40% of the time or more raised heart failure admissions 2.6-fold.<br>Resynchronize in AV block with ejection fraction below 50% and expected pacing above 40%. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
 | Block after transcatheter valve | New left bundle branch block (LBBB) in 19% to 55%, high-degree block in 10%.<br>In up to 30% with new bundle block, high-degree block comes after discharge. | <span class="study-source-link"><a href="?chapter=77#p1200">p. 1200</a></span> |
 | Orthostatic hypotension | A sustained fall of 20 mmHg systolic or 10 diastolic within 3 minutes of standing.<br>Delayed: after 3 minutes. Initial: within 15 seconds. | <span class="study-source-link"><a href="?chapter=77#p1193">p. 1193</a>, <a href="?chapter=77#p1193">p. 1193</a>, <a href="?chapter=77#p1194">p. 1194</a></span> |

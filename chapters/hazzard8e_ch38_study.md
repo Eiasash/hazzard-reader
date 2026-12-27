@@ -252,6 +252,8 @@ Consider surgery for moderate-to-severe LUTS (AUASI ≥ 8) failing medical thera
 
 Men over 80 experience more early (30%–40%) and late (13%–22%) complications after TURP. They face 4% annual reoperation versus 1%–2% overall. Perioperative mortality is **2%–3% versus 0.4%**, without lower long-term survival.
 
+After TURP the symptoms fall by 87% at 3 months, and still by 75% at 7 years.
+
 **Surgical procedures for enlarged prostate and their trade-offs**
 
 | Procedure | Mechanism and gland size | Key trade-offs |

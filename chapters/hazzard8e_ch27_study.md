@@ -17,9 +17,13 @@ Heart disease causes **25% to 30%** of all deaths around surgery. Count one poin
 - **Diabetes treated with insulin**
 - **Creatinine above 2.0 mg/dL**
 
-With 3 points or more the risk of a major cardiac event is about 11%. Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
+With 3 points or more the risk of a major cardiac event is about 11%. With no point it is 0.4%, with 1 point 0.9% and with 2 points 7%. Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
 
 **Exam:** a stroke 5 years ago raises his risk of a cardiac event after surgery, also when the ejection fraction is normal.
+
+Above age 65 the risk of a new stroke around the operation is higher too.
+
+**METs** measure what he can do. Four METs are climbing a flight of stairs, walking up a hill, or fast walking on the level.
 
 **Go, test or wait**
 
@@ -36,7 +40,7 @@ Do not open a coronary artery only to make the operation safer. An ejection frac
 
 **Now:** in heart disease or above age 65, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard p. 375</a>; <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77f06f1660813e299868c240,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-c69b8e39936a3e480b518b24">Asked 4x · 2023, 2022, 2021, 2020</a></p>
 
 ## Which drugs to stop, and when
@@ -45,7 +49,7 @@ Do not open a coronary artery only to make the operation safer. An ejection frac
 
 | The drug | Before | After |
 |---|---|---|
-| **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer with weak kidneys. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
+| **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
 | **Warfarin** | Book: leave out 4 doses. Now: stop 5 days before. On the morning the INR must be below 1.5. | When the bleeding has stopped |
 | **Clopidogrel, prasugrel, ticagrelor** | Clopidogrel 5 to 7 days before, prasugrel 7 to 10 days, ticagrelor 3 to 5 days. | Start again soon. |
 | **Aspirin** | Go on, unless a bleed would be a catastrophe. | Go on. |
@@ -108,7 +112,7 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 
 **Fluid is dangerous both ways.** Much fluid fills the lungs behind the stiff ventricle, and bleeding makes the pressure fall sharply.
 
-**Lungs:** about 14% have a major complication, mostly after an operation on the chest or abdomen. A pneumonia after surgery kills 15% to 20%. Ask about smoking, lung disease, dust at work, trouble swallowing and earlier aspiration. An albumin below 3.5 g/dL marks a high risk.
+**Lungs:** about 14% have a major complication, mostly after an operation on the chest or abdomen. A pneumonia after surgery kills 15% to 20%. Ask about smoking, lung disease, dust at work, dysphagia and earlier aspiration. An albumin below 3.5 g/dL marks a high risk.
 
 No routine spirometry or chest X-ray before surgery. They may help in COPD or asthma. A stroke makes aspiration more likely too.
 
@@ -135,6 +139,10 @@ No routine spirometry or chest X-ray before surgery. They may help in COPD or as
 | **Mood** | Depression, anxiety, PTSD | A longer stay. Depression brings delirium, PTSD a wild awakening. |
 | **Alcohol, sedatives, opioids** | He takes more than the file says. | Complications |
 
+After a recent fall look for its cause: a risky drug, poor vision or hearing, muscle weakness, poor cognition, low mood, or a danger at home.
+
+The **Mini-Cog** is three words to recall and a clock to draw: [the short cognitive tests](?chapter=59s&focus=full).
+
 **He drinks every day and has had a withdrawal seizure:** admit him for withdrawal before the planned operation. A taper at home is not safe for him<span class="study-source-link"> (NICE CG100)</span>.
 
 Weigh every patient, also the obese one, and ask what he eats: in hospital 86% are malnourished or close to it. The **Mini Nutritional Assessment** (MNA) goes deeper.
@@ -145,9 +153,31 @@ Weigh every patient, also the obese one, and ask what he eats: in hospital 86% a
 
 The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 30 or more deficits. By Fried, 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, exhaustion, slow walk, little activity. A frailty score makes the surgical scores (ASA, STS, EuroSCORE II) better.
 
+**What each frailty scale counts**
+
+| Scale | What it counts, and when he is frail |
+|---|---|
+| **Clinical Frailty Scale** | 1 is very fit. At 5 he needs help with tasks such as shopping, at 6 also with washing or dressing, at 7 with all of them.<br>[All the steps](?chapter=42s&focus=full) |
+| **FRAIL** | 1 point each: fatigue, he cannot climb one flight of stairs, he cannot walk one block, more than 5 illnesses, more than 5% weight loss.<br>3 or more is frail, 1 or 2 is prefrail. |
+| **Edmonton** | 0 to 17 points in 9 domains, such as cognition, mood, medicines, nutrition and continence.<br>Higher is more frail. |
+| **Risk Analysis Index** | 14 questions: sex, age, cancer, other illnesses, where he lives, daily tasks |
+
+**The ASA class: how ill he is before the operation**
+
+| Class | The patient |
+|---|---|
+| **1** | Healthy |
+| **2** | A mild systemic disease |
+| **3** | A severe systemic disease |
+| **4** | A severe disease that threatens his life all the time |
+| **5** | He is not expected to survive without the operation. |
+| **6** | Brain-dead, an organ donor |
+
+STS and EuroSCORE II estimate the risk of dying in a heart operation.
+
 **Past 80, one complication changes everything:** after a big operation 26% of those with a complication die within 30 days, and 4% of those without.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; NICE CG100.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p121">Ch. 8 p. 121</a>, <a href="?chapter=42#p622">Ch. 42 p. 622</a>, <a href="?chapter=75#p1152">Ch. 75 p. 1152</a>; <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; NICE CG100.; Harrison 22e, p. 2581</p>
 
 ## After the operation
 
@@ -174,6 +204,8 @@ The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 3
 
 Give an antipsychotic only when he endangers himself or others and this has failed, at the lowest dose for the shortest time. It does not shorten the delirium. A short-acting benzodiazepine is only for alcohol withdrawal. No chlorpromazine and no thioridazine.
 
+The antipsychotics in the book are risperidone, haloperidol, olanzapine and quetiapine.
+
 **Fast-track pathways** with few opioids, early extubation and quick return to function are safe in old patients too.
 
 **Spinal or general anesthesia?** The overall result is the same, and delirium is not rarer with the spinal. But there are fewer pneumonias. In intensive care dexmedetomidine is better than propofol when delirium is the worry.
@@ -183,7 +215,11 @@ Give an antipsychotic only when he endangers himself or others and this has fail
 - **Exam:** without known coronary disease look for it only when there are signs. It is mostly a clot in a coronary artery, so consider opening it.
 - **Now:** after a big operation measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, low pressure and a fast heart. Angiography is for ST elevation, or when a plaque has probably torn.
 
+Such myocardial injury is found after about 20% of noncardiac operations. About 10% of these patients die within 30 days.
+
 **Atrial fibrillation** comes in about 25%. First look for infection, low pressure, low oxygen, low potassium and low magnesium. No drug to prevent it as a routine, except the beta-blocker he already takes. For a sustained ventricular tachycardia call the cardiologist.
+
+Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are common: more than one-third of high-risk patients have them.
 
 **Blood, exam:** transfuse for symptoms, and possibly below 7 g/dL.
 
@@ -232,11 +268,13 @@ Old patients die most often after an **emergency** operation, because the diseas
 
 Ask the surgeon what the result will be, and speak openly about a possible stoma. After orthopedic surgery patients with good support at home do better at 6 months.
 
+For anxiety and pain the book advises exercise as far as he can, deep breathing, music, massage and cognitive behavioral techniques.
+
 **Anesthesia itself is safe.** His own risk factors predict death within 7 days better than the length of the anesthesia.
 
 **The five Ms** put it in order: what **matters** most, **mind**, **mobility**, **medication**, and **multimorbidity** (heart, lungs, nutrition, support). A geriatrician and the surgeon should share the care from the day the operation is planned.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard p. 371</a>, <a href="?chapter=27#p376">pp. 376–378</a>; <a href="?chapter=27#book-table-27-4">Table 27-4</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard p. 374</a>; <a href="?chapter=27#p371">Hazzard p. 371</a>, <a href="?chapter=27#p376">pp. 376–378</a>; <a href="?chapter=27#book-table-27-4">Table 27-4</a>.</p>
 
 ## Book quirks
 
@@ -251,7 +289,7 @@ Ask the surgeon what the result will be, and speak openly about a possible stoma
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer with weak kidneys. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Revised Cardiac Risk Index | 1 point each: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes.<br>And creatinine above 2.0 mg/dL. | <span class="study-source-link">Harrison 22e, p. 3905</span> · <span class="exam-chip">2021</span> |
 | Stress test before surgery | None at low risk, or if stable at 4 metabolic equivalents or more.<br>Elevated risk, poor or unknown capacity: consider drug stress imaging if it would change care. | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
 | Clopidogrel before surgery | After coronary stenting: stop 5 to 7 days before, or continue in selected patients.<br>Keep aspirin unless bleeding would be catastrophic. | <span class="study-source-link"><a href="?chapter=27#ch27-clopidogrel">AHA/ACC guideline</a></span> · <span class="exam-chip">2022</span> |

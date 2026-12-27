@@ -59,7 +59,7 @@ If delirium brings dangerous agitation and non-drug measures have failed, a shor
 Non-drug care comes **first** for almost all BPSD, and **DICE** gives it an order.
 
 - **Describe** what happens: when, where, with whom, and how much it distresses him and the caregiver.
-- **Investigate** the causes: delirium, **pain, constipation**, dehydration, infection, the **drugs**, poor sight or hearing, boredom or too much noise, fear, unmet needs, and a caregiver who expects too much.
+- **Investigate** the causes: delirium, **pain, constipation**, dehydration, infection, the **drugs**, poor vision or hearing, boredom or too much noise, fear, unmet needs, and a caregiver who expects too much.
 - **Create** a plan with him, the caregiver and the team: treat the cause, simplify the task, give him something meaningful to do, make the home safe.
 - **Evaluate** whether the plan was carried out and whether it worked. If the caregiver did not use it, ask what stood in the way.
 
@@ -219,7 +219,7 @@ Every SSRI can cause it, above all beside a second serotonergic drug. Look for a
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=60#p923">Hazzard p. 923</a>, <a href="?chapter=60#p928">pp. 928–930</a>, <a href="?chapter=88#p1392">p. 1392</a>, <a href="?chapter=68#p1064">p. 1064</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Harrison 22e, pp. 1171, 1868, 1874, 3659, 3660, 3666; Porsteinsson et al., JAMA, 2014 (CitAD); Israeli leaflets of citalopram and escitalopram, 2021; donepezil label, 2021; bupropion label, 2026; Banerjee et al., Lancet, 2021 (SYMBAD); Gheysens et al., 2024 (hyponatremia); escitalopram label; AGS Beers Criteria, 2023 (Table 4, hyponatremia; Table 6, duloxetine kidney cut-off); Ham's 8e, ch. 22</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-45b29368078d5d087a1a0b91,mcq-4641bad3c4f4169ea022ed51,mcq-aa5c10df9c19aad52cd3cfa8,mcq-57825e4b2e4819d0b41d9393,mcq-241d17b10ca8797e300714dc,mcq-e912594a9fb26110b2414061,mcq-77b00818873a0ab6f67a6a08,mcq-1dfbf73e2dc873a06712d01b,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-63bf3798074f1dec36283b45">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
-## Benzodiazepines and sleeping pills
+## Benzodiazepines and other hypnotics
 
 Avoid a **benzodiazepine** in any older adult, with or without dementia. It raises the risk of cognitive impairment, delirium, falls, fractures and car crashes<span class="study-source-link"> (Beers, 2023)</span>. **Exam:** of venlafaxine, mirtazapine, quetiapine and clonazepam, clonazepam is reduced first.
 

@@ -1091,6 +1091,26 @@
         if(!receipt||raw&&JSON.parse(raw).receipt===receipt)sessionStorage.removeItem(pendingKey);
       }catch{}
     }
+    // A full phone can throw this database away and leave the notebook. A small marker beside the notebook knows how much
+    // log there was, so the next save says that it is gone instead of going on from nothing in silence.
+    const markKey='hazzard-usage-mark-v1';
+    function merged(work){
+      let mark,gone;
+      return H.usage('merge',rows=>{
+        const db=work(rows);gone=null;
+        if(!db.id){
+          db.id=crypto.randomUUID();
+          try{gone=JSON.parse(localStorage.getItem(markKey));}catch{}
+          if(gone?.steps||gone?.days)db.gone=[...(db.gone||[]),{d:gone.d,days:gone.days,steps:gone.steps,found:cal.d}].slice(-5);else gone=null;
+        }
+        const parts=Object.values(db.days).flatMap(r=>[r,...r.from||[]]);
+        mark={d:cal.d,days:Object.keys(db.days).length,steps:parts.reduce((n,r)=>n+(r.path?.length||0)+(r.omittedSteps||0),0)};
+        return db;
+      }).then(()=>{
+        try{localStorage.setItem(markKey,JSON.stringify(mark));}catch{}
+        if(gone)step('log lost',gone.days,gone.steps,gone.d);
+      });
+    }
     let pending;
     try{pending=JSON.parse(sessionStorage.getItem(pendingKey))}catch{forgetPending()}
     if(!pending?.receipt||!Array.isArray(pending.sits)||!pending.days)pending=null;
@@ -1098,7 +1118,7 @@
       restrict(pending);
       try{sessionStorage.setItem(pendingKey,JSON.stringify(pending));}catch{}
     }
-    H.usage('merge',rows=>{
+    merged(rows=>{
       const db=fold(rows)||{days:{},omitted:0};
       if(pending)add(db,pending,cal.d);
       else updateCutoffs(db);
@@ -1116,7 +1136,7 @@
       if(!data.sits.length&&!Object.keys(data.days).length)return;
       const batch=data;
       data=local();part=null;writeAt=at;
-      if(active)H.usage('merge',rows=>add(fold(rows),batch,cal.d)).catch(()=>{});
+      if(active)merged(rows=>add(fold(rows),batch,cal.d)).catch(()=>{});
       else{
         batch.receipt=crypto.randomUUID();
         try{sessionStorage.setItem(pendingKey,JSON.stringify(batch));}catch{}
@@ -1170,7 +1190,7 @@
       if(!matchMedia('(display-mode: standalone)').matches)return;
       const start=firstLaunch;firstLaunch=false;
       let interrupted=false;
-      H.usage('merge',rows=>{
+      merged(rows=>{
         const db=fold(rows)||{days:{},omitted:0};
         interrupted=start&&!!db.foreground;
         if(on)db.foreground=runId;
@@ -1224,7 +1244,7 @@
       const steps=parts=>parts.reduce((n,p)=>n+(p.path||[]).length,0);
       const spent=parts=>parts.flatMap(p=>Object.values(p.s||{})).reduce((n,o)=>n+(o.t||0),0);
       let added=0;
-      await H.usage('merge',saved=>{
+      await merged(saved=>{
         const db=fold(saved)||{days:{},omitted:0};added=0;
         for(const r of rows){
           const own=db.days[r.d];
@@ -1257,6 +1277,7 @@
     async function clear(){
       try{
         await H.usage('clear');
+        try{localStorage.removeItem(markKey);}catch{}
         reset();channel?.postMessage('clear');return true;
       }catch{return false}
     }
@@ -1289,7 +1310,7 @@
         const latest=db.tail&&db.days[db.tail.d]?.i?.at(-1);
         if(latest&&wall-db.tail.stop>=0&&wall-db.tail.stop<gap)latest[6]='open';
         const days=Object.values(db.days).map(whole).sort((a,b)=>a.d.replace(/^W/,'').localeCompare(b.d.replace(/^W/,''))).map(describe);
-        return {today:cal.d,known:[...new Set(controls.map(c=>c[1]))],days,omitted:db.omitted,lost:db.lost||[]};
+        return {today:cal.d,known:[...new Set(controls.map(c=>c[1]))],days,omitted:db.omitted,lost:db.lost||[],gone:db.gone||[]};
       }catch{return null}
     }
     // Only fixed selectors can name a missed target. Never derive a name from HTML,

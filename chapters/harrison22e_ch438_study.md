@@ -162,7 +162,8 @@ The Harrison authors continue **dual antiplatelet therapy for 21 to 30 days**, t
 The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking, **low HDL**, **high LDL** and a high lipoprotein(a). It is much higher after an earlier stroke or TIA. Heart disease such as atrial fibrillation or a recent infarction raises it, and so do oral contraceptives, hormone replacement and a clotting tendency.
 
 - **Hypertension is the most important risk factor.** Treat it to below **130/80 mm Hg**. In SPRINT, a systolic below 120 lowered strokes and heart attacks by 43%, without more falls or syncope. Patients with an earlier stroke were not in that trial. In the first days or weeks after a stroke, a higher pressure is allowed. The evidence is strongest for thiazides and ACE inhibitors.
-- **Lipids:** give a high-intensity statin, such as atorvastatin 80 mg or rosuvastatin 40 mg. After an atherothrombotic stroke, aim for LDL below 70 mg/dL. Use a PCSK9 inhibitor if the patient cannot tolerate a statin.
+- **Lipids:** give a high-intensity statin, such as atorvastatin 80 mg or rosuvastatin 40 mg. After an atherothrombotic stroke, aim for LDL below 70 mg/dL. **Now:** below 55 mg/dL at very high risk, which is an ischemic stroke together with two features such as age 65 or more, hypertension or diabetes<span class="study-source-link"> (ACC/AHA, 2026)</span>. Use a PCSK9 inhibitor if the patient cannot tolerate a statin.
+- **LDL above the goal on the maximally tolerated statin:** add ezetimibe, a PCSK9 antibody or bempedoic acid, depending on how far it still has to fall.
 - **Primary prevention:** in JUPITER, patients had high C-reactive protein despite LDL below 130 mg/dL. Rosuvastatin reduced first strokes by **51%**, without increasing intracranial hemorrhage.
 - **Smoking and diabetes:** One year after a patient stops smoking, the risk is halved. After 5 years it is back to normal. Pioglitazone does not prevent strokes in patients with type 2 diabetes, but it lowers vascular events in patients with a stroke and prediabetes.
 
@@ -214,7 +215,7 @@ The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking,
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In a healthy 77-year-old with a recent TIA and 80% symptomatic ICA stenosis, do <em>not</em> defer surgery 6 weeks (early recurrence clusters in the first days) and do <em>not</em> choose stenting (periprocedural morbidity is higher than CEA at age <strong>≥70</strong>)—perform <strong>CEA within 2 weeks</strong>.</p></div>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3440, 3445–3446, 3448–3452; Tables 438-3, 438-4.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3440, 3445–3446, 3448–3452; Tables 438-3, 438-4.; ACC/AHA dyslipidemia guideline, 2026</p>
 
 ## Key numbers
 

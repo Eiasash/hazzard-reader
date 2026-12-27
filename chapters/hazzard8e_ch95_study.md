@@ -65,6 +65,16 @@ Normal chromosomes and a 5q deletion are a good group. Monosomy 7, alone or with
 
 Up to **3 points** is lower risk, above 3 to **4.5** is intermediate, and above **4.5** is higher risk.
 
+**The five risk groups of the IPSS-R**
+
+| Group, points | Half are alive after | AML in one of four after |
+|---|---|---|
+| **Very low,** up to 1.5 | 8.8 years | More than 14.5 years |
+| **Low,** above 1.5 to 3.0 | 5.3 years | 10.8 years |
+| **Intermediate,** above 3 to 4.5 | 3.0 years | 3.2 years |
+| **High,** above 4.5 to 6 | 1.6 years | 1.4 years |
+| **Very high,** above 6 | 0.8 years | 0.7 years |
+
 **Memory hook:** score bands step by **1.5** (1.5, 3, 4.5, 6), and median survival falls from about **9** years to under **1**: "one and a half points, one step down".
 
 In one prospective study of older adults treated nonintensively, most of them with AML, needing help with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. In another, instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation.
@@ -84,7 +94,7 @@ A molecular score (IPSS-M), which adds gene mutations to the revised score, is b
 | Patient group | Therapy | Key rules and caveats |
 |---|---|---|
 | Lower-risk anemia | Erythropoiesis-stimulating agents (ESAs) | Best response if serum erythropoietin <500 mU/mL, low transfusion burden, and early start |
-| Ringed sideroblasts failing ESAs | Luspatercept | Reduces transfusion needs at low or intermediate risk.<br>Given under the skin. |
+| Ringed sideroblasts failing ESAs | Luspatercept | Reduces transfusion needs at low or intermediate risk.<br>Given subcutaneously. |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
 | Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care.<br>Isolated means alone, or with one other change that is not monosomy 7 or a 7q deletion<span class="study-source-link"> (Harrison 22e, p. 815, 2025)</span>.<br>Suppresses the marrow and raises the risk of thrombosis.<br>Adjust even for mild renal impairment. |
 | Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75.<br>Myelosuppression often worsens for several months before a response shows.<br>Assess azacitidine after at least 4 cycles. |
@@ -117,6 +127,12 @@ Cytogenetic abnormalities are the single strongest prognostic factor in AML. Old
 
 Their blasts are less prone to apoptosis after standard induction, and the RAS and TNF pathways are more active (see [cancer and aging](?chapter=88)).
 
+Ask about what can cause AML:
+
+- MDS before it, or Down syndrome
+- chemotherapy: alkylating agents, topoisomerase inhibitors, nitrosoureas
+- radiation or benzene
+
 **Two groups carry a favorable prognosis:** the core-binding factor leukemias, `inv(16)`, `t(8;21)` and `t(16;16)`, and acute promyelocytic leukemia, `t(15;17)`.
 
 ### Who can be treated, and with what
@@ -137,7 +153,11 @@ Consider supportive care alone for the minority who were already frail, have lim
 
 The trial of venetoclax counted as unfit everybody from age 75. At 60 to 74 it took patients with heart failure, a creatinine clearance of 30 to 45 mL/min, lung disease or another limiting illness.
 
+Half were alive after 14.7 months with it, and after 9.6 months on azacitidine alone.
+
 On **geriatric assessment before treatment**, poor cognition or physical performance predicts shorter survival with intensive therapy. With less intensive therapy, dependence in daily activities or more comorbidity does.
+
+The limits were a modified Mini-Mental score below 77 and a Short Physical Performance Battery (SPPB) below 9. The SPPB tests balance, walking and getting up from a chair: [Physical function](?chapter=50s&focus=full).
 
 Test for mutations: with an *IDH1* R132 mutation, patients with newly diagnosed AML who are unfit for standard induction can start ivosidenib plus azacitidine<span class="study-source-link"> (EMA, 2026)</span>. Relapsed or refractory AML with an *FLT3* mutation can be treated with oral gilteritinib<span class="study-source-link"> (EMA, 2026)</span>.
 
@@ -147,11 +167,13 @@ Acute promyelocytic leukemia (APL) is defined by `t(15;17)`, which fuses *PML* a
 
 Give ATRA (tretinoin) with arsenic trioxide when the white cell count is 10,000/µL or less, and with an anthracycline when it is higher.
 
+After induction and consolidation about 90% are in remission and stay free of the disease.
+
 In the first 3 weeks watch for **APL differentiation syndrome**: fever, fluid retention, dyspnea, lung infiltrates, pleural or pericardial effusions and low oxygen. Glucocorticoids, cytoreductive chemotherapy or supportive care can control it. In severe cases stop ATRA for a time.
 
 Treat APL aggressively in older adults too, because a response is likely. Regimens without chemotherapy are possible even in the very old and frail.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1487">Hazzard pp. 1487–1489</a>, <a href="?chapter=88#p1385">Ch. 88 pp. 1385–1386</a>; Harrison 22e, pp. 826, 834; WHO classification of myeloid neoplasms, 2022; DiNardo et al., NEJM 2020; Tibsovo (ivosidenib) label (EMA), 2026; Xospata (gilteritinib) label (EMA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486</a>, <a href="?chapter=43#p637">Ch. 43 p. 637</a>; <a href="?chapter=95#p1487">Hazzard pp. 1487–1489</a>, <a href="?chapter=88#p1385">Ch. 88 pp. 1385–1386</a>; Harrison 22e, pp. 826, 834; WHO classification of myeloid neoplasms, 2022; DiNardo et al., NEJM 2020; Tibsovo (ivosidenib) label (EMA), 2026; Xospata (gilteritinib) label (EMA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-68050a5cca6b5c86ca5a1754">Asked 1x · 2025</a></p>
 
 ## Many lymphocytes on a routine count: chronic lymphocytic leukemia
@@ -245,6 +267,8 @@ In kidney failure both chains may rise, but their ratio stays close to normal (0
 
 MGUS may show monoclonal protein in the urine.
 
+IgM MGUS progresses in 1.5% a year, to Waldenström macroglobulinemia or amyloidosis. Light-chain MGUS progresses in 0.3% a year, to light-chain myeloma or amyloidosis.
+
 **Limits of CRAB and SLiM**
 
 - Hypercalcemia: serum calcium >11 mg/dL or >1 mg/dL above the upper limit of normal
@@ -268,7 +292,7 @@ In MGUS, consider treatment for severe polyneuropathy when the clone is the like
 
 In **Waldenström macroglobulinemia**, urgent plasma exchange for symptomatic **IgM hyperviscosity** can control serious symptoms, such as altered consciousness or paresis. Visual disturbances may also occur. With a high IgM, exchange before rituximab or withhold it at first, because it can raise the IgM.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501</a>, <a href="?chapter=95#p1503">1503</a>; Harrison 22e, pp. 439, 765, 887–889, 893–894; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5505575/">Revised IMWG criteria, Table 1</a>; EHA-EMN multiple myeloma guidelines, 2025; Darzalex (daratumumab) label (EMA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1502">Hazzard p. 1502</a>; <a href="?chapter=95#p1501">Hazzard p. 1501</a>, <a href="?chapter=95#p1503">1503</a>; Harrison 22e, pp. 439, 765, 887–889, 893–894; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5505575/">Revised IMWG criteria, Table 1</a>; EHA-EMN multiple myeloma guidelines, 2025; Darzalex (daratumumab) label (EMA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-39946414e0773be4fb99f910,mcq-bd9893fe8c4027b4668a863e,mcq-bcbe84b9e53edf0334e59617">Asked 3x · 2025, 2023, 2022</a></p>
 
 ## Myeloma: protect the bones, then treat
@@ -278,7 +302,7 @@ In **Waldenström macroglobulinemia**, urgent plasma exchange for symptomatic **
 | The patient has | Give | Watch |
 |---|---|---|
 | No severe kidney impairment | Intravenous pamidronate 90 mg or zoledronic acid 4 mg, once a month for 12 to 24 months, then every 2 to 3 months. | Creatinine<br>Osteonecrosis of the jaw |
-| Severe kidney impairment, below 30 mL/min | No bisphosphonate, but denosumab **120 mg under the skin every 4 weeks** | Low calcium |
+| Severe kidney impairment, below 30 mL/min | No bisphosphonate, but denosumab **120 mg subcutaneously every 4 weeks** | Low calcium |
 
 **Exam:** for a vertebral fracture with lytic lesions, Aredia (pamidronate) was credited. Prolia is denosumab 60 mg every 6 months, the osteoporosis dose.
 
@@ -294,9 +318,19 @@ New leg weakness, severe back pain or loss of bladder or bowel control may mean 
 
 Excess filtered light chains can injure the proximal tubules and cause Fanconi syndrome, with urinary loss of glucose and amino acids despite normal blood glucose.
 
+Bone pain brings three of five patients.
+
 Multiple punched-out bone lesions suggest myeloma and warrant serum protein studies and bone marrow examination. Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease.
 
 ### Myeloma drugs
+
+The stage comes from two blood tests (International Staging System):
+
+- **Stage I:** β2-microglobulin below 3.5 mg/L, and albumin 3.5 g/dL or more. Half are alive after 62 months.
+- **Stage II:** neither I nor III. Half are alive after 44 months.
+- **Stage III:** β2-microglobulin above 5.5 mg/L. Half are alive after 29 months.
+
+A frailty score from age above 80, dependence in daily activities and other diseases predicts harm from the treatment, and survival.
 
 Selected fit adults, generally under age 75, may have an autologous stem cell transplantation. Induction before it now often adds daratumumab as a fourth drug<span class="study-source-link"> (Harrison 22e, p. 891, 2025)</span>.
 
@@ -307,6 +341,7 @@ Selected fit adults, generally under age 75, may have an autologous stem cell tr
 | Lenalidomide | Given continuously with dexamethasone, a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
 | Bortezomib | Once-weekly subcutaneous better tolerated than twice-weekly intravenous; **no renal adjustment** | Peripheral neuropathy, cytopenias, and herpes zoster (give acyclovir/valacyclovir) |
 | Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis) |
+| Dexamethasone | Low dose: 40 mg once a week | High doses shortened life, by more clots and infections. |
 | Carfilzomib | For relapsed or refractory disease, as is pomalidomide | Cardiotoxicity, dyspnea and cytopenias |
 
 Existing neuropathy may limit bortezomib. **Lower the dose** when the tingling hurts, or when numb hands stop him cooking or telephoning. **Stop it** when he has both, or can no longer feed or dress himself. When this settles, restart lower, once a week<span class="study-source-link"> (Velcade label)</span>.
@@ -315,7 +350,7 @@ Late diarrhea on lenalidomide may reflect bile acid malabsorption and respond to
 
 Recommended vaccines: pneumococcal, preferably conjugate, annual influenza, COVID-19 and inactivated zoster.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1504">Hazzard pp. 1504–1505</a>, <a href="?chapter=51#p774">Ch. 51 p. 774</a>; Harrison 22e, pp. 757, 886–887, 891–893, 3285; EHA-EMN multiple myeloma guidelines, 2025; Xgeva (denosumab) label (EMA), 2026; Prolia (denosumab) label (FDA), 2026; Velcade (bortezomib) label (FDA), 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1504">Hazzard pp. 1504–1505</a>, <a href="?chapter=51#p774">Ch. 51 p. 774</a>; Harrison 22e, pp. 757, 886–887, 889, 891–893, 3285; EHA-EMN multiple myeloma guidelines, 2025; Xgeva (denosumab) label (EMA), 2026; Prolia (denosumab) label (FDA), 2026; Velcade (bortezomib) label (FDA), 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7f65ec8a88d55d3dce770791">Asked 1x · 2021</a></p>
 
 ## Amyloidosis and the single plasmacytoma
@@ -329,7 +364,7 @@ Think of light-chain (**AL**) amyloidosis with unexplained:
 
 Congo red staining of a fat-pad aspirate may prove it. If it is negative and the suspicion stands, consider biopsy of the affected organ.
 
-Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma. NT-proBNP, troponin T and FLCs give the stage.
+Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma. NT-proBNP, troponin T and FLCs give the stage. With cardiac involvement and raised biomarkers half die within 6 months. With no high-risk sign half live nearly 8 years.
 
 Treatment aims at the plasma cell clone. Newly diagnosed patients who cannot have a stem cell transplant generally receive daratumumab with cyclophosphamide, bortezomib, and dexamethasone<span class="study-source-link"> (Harrison 22e, p. 898, 2025; EMA, 2026)</span>.
 
@@ -337,7 +372,9 @@ When nerve damage rules out bortezomib, melphalan with dexamethasone or a drug l
 
 A **solitary plasmacytoma**, most often in the axial skeleton or upper aerodigestive tract, has no CRAB damage. Radiation of about 40 Gy aims at cure.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1506">Hazzard p. 1506</a>; Harrison 22e, pp. 890, 895–898; Darzalex (daratumumab) label (EMA), 2026</p>
+With a few clonal cells in the marrow (under 10%), it becomes myeloma within 3 years in 60% of bone lesions and in 20% of soft-tissue lesions.
+
+<p class="section-sources">Sources: <a href="?chapter=95#p1502">Hazzard p. 1502</a>; <a href="?chapter=95#p1506">Hazzard p. 1506</a>; Harrison 22e, pp. 890, 895–898; Darzalex (daratumumab) label (EMA), 2026</p>
 
 ## Pairs to know: disease, mutation, drug
 
@@ -384,6 +421,8 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 
 In Hazzard, blasts climb by tens: under **10%** is **C**hronic (**C**alm), **10% to 19%** is **A**ccelerated (**A**larm), **20%** or more is **B**last (**B**lown). Harrison starts the last two at 15% and 30%.
 
+Without so many blasts these also mean the accelerated phase: platelets below 100,000/µL, or above 1,000,000/µL in spite of treatment. Blasts outside the marrow mean the blast phase.
+
 Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage.
 
 **Choosing the tyrosine kinase inhibitor**
@@ -401,6 +440,8 @@ Asciminib is a further first-line choice where available<span class="study-sourc
 
 The drug may be stopped in first chronic phase without high Sokal risk, after at least 5 years of treatment and more than 2 to 5 years of deep molecular response, under close PCR monitoring. About half then stay in remission, and at least 80% when the deep response lasted 5 years or more<span class="study-source-link"> (Harrison 22e, p. 841)</span>.
 
+The Sokal score rates the risk at the diagnosis: 60% to 65% of patients are at low risk, 25% to 30% at intermediate and 10% at high risk.
+
 ### Polycythemia vera
 
 Diagnosis: a *JAK2* mutation with hematocrit above **49% (men) or 48% (women)**, or hemoglobin above 16.5 or 16 g/dL. Most patients also need a marrow biopsy<span class="study-source-link"> (Thiele et al., 2025)</span>.
@@ -413,7 +454,7 @@ Burning red feet (erythromelalgia) usually respond to aspirin. If aspirin fails,
 
 If polycythemia vera remains symptomatic despite tolerated hydroxyurea, consider ruxolitinib. It can shrink an enlarged spleen and relieve night sweats and itching<span class="study-source-link"> (Harrison 22e, p. 821)</span>. It also works when he cannot tolerate hydroxyurea.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-356253b1a4c51ce96b4853a6,mcq-b87950cb6b2124547e0a8d7f,mcq-ec9219ca017b0042d2b52e06">Asked 3x · 2023, 2022</a></p>
 
 ## What cancer treatment harms
@@ -458,13 +499,26 @@ When PET shows nodes of different activity, it may direct the biopsy to **the mo
 - **Stage III (advanced):** nodes on both sides of the diaphragm, or above it with spleen involvement.
 - **Stage IV (advanced):** additional noncontiguous involvement outside the lymphatic system.
 
+In Hodgkin lymphoma a letter is added: A without B symptoms, B with them.
+
 Bulky means 10 cm or more on CT or over one third of the transthoracic diameter.
 
 PET-CT stages lymphomas that take up its tracer, and CT the others. If PET shows no bone lesions, a marrow biopsy may not be necessary in Hodgkin lymphoma and most large B-cell lymphoma. Slow lymphoma in the marrow is generally not seen on PET.
 
 ### Fitness before treatment
 
-Do a **comprehensive geriatric assessment**, because performance status alone may misjudge many older patients. In one study of large B-cell lymphoma, frail patients gained nothing from treatment meant to cure.
+Do a **comprehensive geriatric assessment**, because performance status alone may misjudge many older patients. In one study of large B-cell lymphoma, frail patients gained nothing from treatment meant to cure. Overall survival was 84% in fit and 47% in nonfit patients.
+
+**The performance status (ECOG), from 0 to 5**
+
+| Grade | The patient |
+|---|---|
+| **0** | Fully active |
+| **1** | Walks and does light work, no hard work |
+| **2** | Cares for himself but cannot work. Up more than half of the day. |
+| **3** | Limited self-care. In bed or a chair more than half of the day. |
+| **4** | Completely disabled, always in bed or a chair |
+| **5** | Dead |
 
 ### Treatment
 
@@ -481,6 +535,8 @@ Do a **comprehensive geriatric assessment**, because performance status alone ma
 | Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
 | Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin | Protects older patients' lungs. |
 
+With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
+
 ### Follicular lymphoma: when watching ends
 
 **Three threes or one seven:** 3 node sites of at least 3 cm each, or one of at least 7 cm, call for treatment. So does any one of these:
@@ -489,6 +545,9 @@ Do a **comprehensive geriatric assessment**, because performance status alone ma
 - pleural effusion or ascites
 - B symptoms or low blood counts
 - high LDH or a performance status of at least 1
+- high β2-microglobulin, or more than 5 × 10⁹/L lymphoma cells in the blood
+
+Average survival can be longer than 15 years.
 
 Up to half of patients may transform to aggressive disease, about 3% a year<span class="study-source-link"> (Harrison 22e, p. 865)</span>. Suspect it with rapid nodal growth, new B symptoms, hypercalcemia, high LDH or Ki-67, or higher uptake on PET.
 
@@ -500,7 +559,24 @@ Even advanced Hodgkin lymphoma can be cured with chemotherapy. When cure is poss
 
 ### Newer treatment of large B-cell lymphoma
 
+The **International Prognostic Index (IPI)** gives 1 point for each of five signs:
+
+- age 60 or more
+- high LDH
+- performance status 2 or more
+- stage III or IV
+- more than 1 place outside the lymph nodes
+
+With R-CHOP, 94% are alive after 4 years at 0 points, 80% at 1 or 2, and 53% at 3 to 5.
+
 With an International Prognostic Index of 2 or higher, polatuzumab vedotin may replace the vincristine of R-CHOP<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
+
+Other lymphomas have their own score:
+
+- **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
+- **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, anemia, low albumin, leukocytosis, lymphopenia
+
+  Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
 
 In the book, chimeric antigen receptor (CAR) T cells come after two or more lines of treatment. Today they are also given when first treatment fails or relapse comes within 12 months<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
 
@@ -510,7 +586,7 @@ Their two dangers are cytokine release syndrome, which can mimic sepsis, and neu
 
 End-of-treatment complete metabolic response equals complete remission despite residual masses, and routine surveillance imaging is increasingly discouraged. In slow lymphoma, follow-up scans can still be considered.
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1494">1494–1501</a>; Harrison 22e, pp. 558, 863–865, 870; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024)</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1494">1494–1501</a>; Harrison 22e, pp. 503, 558, 861, 863–865, 870; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024)</p>
 
 ## How common these diseases are, and what causes them
 
@@ -523,8 +599,9 @@ End-of-treatment complete metabolic response equals complete remission despite r
 | Chronic myelogenous leukemia | Average about 65 | Just over 10% of leukemias |
 | Myelodysplastic syndrome | About 80% above 70 | Overall 3-year survival 45% |
 | Hodgkin lymphoma | Peaks: 20s–30s and 60s–70s | Reed-Sternberg cells with CD15 and CD30 |
+| Diffuse large B-cell lymphoma | Median 65 or more | About 30% of non-Hodgkin lymphomas.<br>Follicular lymphoma is another 30%. |
 
-Multiple myeloma is the second most common hematologic malignancy.
+Multiple myeloma is the second most common hematologic malignancy. Of the lymphomas, 80% to 85% come from B cells.
 
 Lymphoma is associated with:
 
@@ -532,7 +609,7 @@ Lymphoma is associated with:
 - autoimmune diseases, such as rheumatoid arthritis, lupus, Sjögren syndrome and celiac disease
 - HIV, human T-lymphotropic virus type 1, Epstein-Barr virus, hepatitis B and C, *Helicobacter pylori* and human herpesvirus 8
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483</a>, <a href="?chapter=95#p1486">1486</a>, <a href="?chapter=95#p1489">1489–1490</a>, <a href="?chapter=95#p1493">1493–1494</a>, <a href="?chapter=95#p1500">1500</a>, <a href="?chapter=95#p1503">1503</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1497">1497</a>, <a href="?chapter=95#p1499">1499</a>; <a href="?chapter=95#p1483">Hazzard p. 1483</a>, <a href="?chapter=95#p1486">1486</a>, <a href="?chapter=95#p1489">1489–1490</a>, <a href="?chapter=95#p1493">1493–1494</a>, <a href="?chapter=95#p1500">1500</a>, <a href="?chapter=95#p1503">1503</a></p>
 
 ## Book quirks
 

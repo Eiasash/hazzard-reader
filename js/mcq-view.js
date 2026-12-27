@@ -1142,7 +1142,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            const result=setScore(list),more=quickDraw(todayRows()).length,misses=remainingMisses(result.misses);
            HazzardSetComplete.mount(content,{title:list.length?'Quick 4 complete':bonusMode?HazzardHealth.trouble.emptyBank:'Today questions complete',
              score:list.length?result.right+' / '+list.length+' right':'',
-             steps:[misses.length?{label:'See the '+misses.length+' you missed',attrs:'data-mcq="review-todays-mistakes"'}:null,more?{label:more===4?'Four more':more+' more',attrs:'data-mcq="quick-more"'}:null,
+             steps:[misses.length?{label:'Practise what you missed ('+misses.length+')',attrs:'data-mcq="review-todays-mistakes"'}:null,more?{label:more===4?'Four more':more+' more',attrs:'data-mcq="quick-more"'}:null,
                {label:'Done',href:'?home=1',back:true}],bar:!!list.length});
            mountQuestionControls(host);saveView();return;
          }
@@ -1166,7 +1166,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const result=setScore(scored);
         const missed=remainingMisses(result.misses);
          const moreStep=next?.count?{label:'Next questions ('+next.count+')',attrs:'data-mcq="next-questions"'}:null,
-           mistakesStep=missed.length?{label:'See the '+missed.length+' you missed',attrs:'data-mcq="review-todays-mistakes"'}:null;
+           mistakesStep=missed.length?{label:'Practise what you missed ('+missed.length+')',attrs:'data-mcq="review-todays-mistakes"'}:null;
          const steps=todayMode?[moreStep,mistakesStep,
              {label:'Flashcards',className:'today-flashcards',href:'?tab=flashcards&order=due&daily=1',hidden:true},moreStep||mistakesStep?null:HazzardSetComplete.practice()]:
            [mistakesStep,...nextSteps()];

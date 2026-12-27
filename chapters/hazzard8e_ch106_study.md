@@ -31,7 +31,7 @@ None of these changes the decision:
 
 In cognitively intact older adults, as a rule, symptomatic UTI begins with new or worsening urinary symptoms. Urgency and leaking unchanged for years do not count.
 
-New pain on passing urine is **enough alone**. Without it and without fever, she needs **at least two** of these, new or worse:
+New dysuria is **enough alone**. Without it and without fever, she needs **at least two** of these, new or worse:
 
 - urgency
 - frequency
@@ -42,6 +42,8 @@ New pain on passing urine is **enough alone**. Without it and without fever, she
 Send urinalysis and culture, and start the antibiotic at once. Do the same when fever, vomiting or flank pain join these symptoms.
 
 If the culture taken before the first dose grows nothing, **stop the antibiotic**, even if she feels better and has pus cells.
+
+Dysuria without pyuria or bacteriuria in a sexually active woman: think of a sexually transmitted infection. If the history fits, test for chlamydia, gonorrhea, trichomonas, herpes and HIV.
 
 After treatment, send no urinalysis or culture: her symptoms show whether it worked.
 
@@ -80,6 +82,8 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 
 In four randomized trials in older adults, treating ASB made no difference to illness or death. Persistent colonization is not associated with renal failure or hypertension.
 
+In hospital patients with delirium, those treated for asymptomatic bacteriuria had 1.3 times the risk of a poor recovery. That means death, permanent institutional care, or less independence.
+
 Outside older adults, pregnancy is the other screening indication.
 
 ## Fever or a vague change: what to do today
@@ -92,14 +96,30 @@ In the nursing home, chronic urinary complaints and advanced dementia hide the u
 
 **Without a catheter**, one of these, new or worse:
 
-- burning on passing urine, which is enough alone
+- dysuria, which is enough alone
 - fever (37.8 °C, or 1.3 °C above baseline) with at least one of: urgency, frequency, visible blood, suprapubic or flank tenderness, incontinence
 
 A newer tool (AHRQ) accepts two of these signs without fever. Rigors and new delirium are only warning signs.
 
 **With a catheter**, one of these is enough alone: fever, flank tenderness, rigors or new delirium. Burning and the other urinary signs are not listed.
 
+**Three other tools: when they allow an antibiotic**
+
+| Tool | No catheter | Catheter |
+|---|---|---|
+| **AHRQ** | Dysuria alone.<br>Fever with one urinary sign.<br>Two urinary signs without fever. | Fever, flank pain or another acute pain.<br>Rigors, a dramatic mental change, low blood pressure. |
+| **IOU, for cystitis** | Dysuria with gross hematuria, suprapubic pain or frequency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
+| **Delphi, for the frail** | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
+
 Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
+
+Without a catheter, revised McGeer counts an infection when the culture is positive and there is one of these:
+
+- dysuria, or pain or swelling of the testes, the epididymis or the prostate
+- fever or leukocytosis, with one urinary sign
+- two urinary signs without fever
+
+The culture needs 10⁵ cfu/mL with at most 2 species, or 10² cfu/mL when the sample was taken with an in-and-out catheter.
 
 What does not make fever urinary:
 
@@ -111,11 +131,11 @@ What does not make fever urinary:
 
 ### Warning signs
 
-With fever, rigors, new clear-cut delirium, unstable vital signs, hypothermia or hyperglycemia, look for **any** infection and other causes.
+With fever, rigors, new clear-cut delirium, unstable vital signs, hypothermia or hyperglycemia, look for **any** infection and other causes. The <a href="?chapter=58s&amp;focus=full">Confusion Assessment Method (CAM)</a> shows whether it is delirium.
 
 If it looks like a UTI, send urinalysis and culture, then start a broad-spectrum antibiotic. In suspected sepsis with fever, bacteriuria and no clear source, cover other sources too<span class="study-source-link"> (IDSA, 2019)</span>.
 
-**Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021). With burning or flank pain, suspect infection beyond the bladder.
+**Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021). With dysuria or flank pain, suspect infection beyond the bladder.
 
 ### A vague change
 
@@ -123,7 +143,7 @@ She fell, eats less, functions worse or behaves differently, without warning or 
 
 1. Send no dipstick, urinalysis or culture yet, and look for other causes. If she is not seriously ill, an antibiotic can wait up to 1 week.
 2. **Active monitoring:** fluids, vital signs and complaints at set times, and a rule for calling the doctor. If possible, consider holding diuretics or antipsychotics.
-3. If symptoms persist without another cause, perform a urine dipstick.
+3. If symptoms persist without another cause, perform a urine dipstick. Leukocyte esterase stands for white cells, nitrite for bacteria.
 4. If leukocyte esterase and nitrite are both negative, stop. If either is positive, send urinalysis and culture and **wait for the result**.
 5. If both come back positive, consider a short course only if she is no better. If the antibiotic changes nothing, UTI is unlikely.
 
@@ -138,6 +158,8 @@ Collect a clean-catch midstream sample. In severe dementia or incontinence with 
 With a long-term catheter, nearly everyone has bacteria and pus cells in the urine. Cloudy or smelly urine proves nothing.
 
 Catheter-associated UTI (CAUTI) needs a catheter, compatible symptoms without another cause, and a qualifying culture.
+
+In older adults it often shows itself vaguely: fever in 33%, a change of the mental state in 13%.
 
 1. **The catheter:** urethral, suprapubic or intermittent, now or within the last 48 hours.
 2. **The new sign:** fever, rigors, clear-cut delirium, visible blood, or flank or suprapubic pain or tenderness. In a man also a painful or swollen prostate, testis or epididymis. After removal only urinary signs count, including burning, urgency and frequency.
@@ -168,13 +190,15 @@ Little urine in the bag and a full bladder on ultrasound mean a **blocked cathet
 
 Send a urine culture first: older adults more often carry multidrug-resistant bacteria. Until it is back, choose by an earlier culture; without one, by local resistance (generally much higher in nursing homes). Check the creatinine clearance.
 
+In proven cystitis an antibiotic relieves the symptoms better than placebo or an NSAID. With an NSAID pyelonephritis was more frequent.
+
 **Drug, dose and days (creatinine clearance above 60 mL/min)**
 
 | The drug | Only the bladder, or beyond it |
 |---|---|
 | **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Trimethoprim-sulfamethoxazole (TMP-SMX)** | **Bladder, first-line:** 160/800 mg twice a day for **3 days**.<br>**Beyond it:** 160/800 mg twice a day for 7 to 14 days. Without a culture, one injected dose first. |
-| **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>**Beyond it:** never, too little reaches the kidney. |
+| **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>If he needs more than 3 days: another dose every 2 to 3 days.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug. |
 | **Cefpodoxime or cefixime** | **Bladder, second-line**, for 5 to 7 days: cefpodoxime 100 mg twice a day, or cefixime 400 mg a day.<br>**Beyond it:** the book gives no dose. |
 | **Ciprofloxacin** | **Bladder, second-line** for resistance and side effects: 250 mg twice a day for **3 days**.<br>**Beyond it:** the only tablet to start alone before the culture, 500 mg twice a day for **5 to 7 days**. |
@@ -264,7 +288,7 @@ Most of these studies left out catheters, severe sepsis, a weak immune system, a
 
 | She also takes | What happens, and what to do |
 |---|---|
-| **A sulfonylurea** | She is confused and sweating from low blood sugar. Measure glucose at once.<br>Stop the sulfonylurea during the course. Metformin may continue with normal kidney function. |
+| **A sulfonylurea** | She is confused and sweating from hypoglycemia. Measure glucose at once.<br>Stop the sulfonylurea during the course. Metformin may continue with normal kidney function. |
 | **Warfarin** | The INR rises and she may bleed. Avoid the pair when possible, otherwise monitor INR closely<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>Usually cut warfarin by at least 50% for the whole course. |
 | **An ACE inhibitor or ARB** | Potassium rises when creatinine clearance is low, also with sacubitril-valsartan.<br>Use with caution and check potassium<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Phenytoin** | Phenytoin toxicity becomes more likely. Avoid TMP-SMX with phenytoin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
@@ -292,13 +316,13 @@ At home, think of another organism with:
 - TMP-SMX failure
 - symptoms for over 7 days, or fever, vomiting or flank pain
 
-About half of nursing-home *E. coli* resist fluoroquinolones, but in one study 93% were susceptible to nitrofurantoin.
+About half of nursing-home *E. coli* resist fluoroquinolones, but in one study 93% were susceptible to nitrofurantoin. In another count 20% resisted extended-spectrum cephalosporins.
 
 ## Cystitis that keeps coming back
 
 Recurrent means at least **3 infections in 12 months or 2 in 6 months**, with symptoms, each cleared by treatment before the next.
 
-**After menopause, consider vaginal estrogen:** a cream with 0.5 mg estriol or a ring with 2 mg estradiol. In one trial estriol cut the infections from 5.9 to 0.5 a year. With a history or high risk of estrogen-dependent cancer, ask her oncologist first.
+**After menopause, consider vaginal estrogen:** a cream with 0.5 mg estriol or a ring with 2 mg estradiol. In one trial estriol cut the infections from 5.9 to 0.5 a year. It can irritate the vagina, or burn or itch. With a history or high risk of estrogen-dependent cancer, ask her oncologist first.
 
 **Exam:** There is too little evidence for or against methenamine, cranberry or D-mannose.
 
@@ -352,9 +376,13 @@ These numbers show the family why a positive culture means little. Bacteria with
 - 15% to 50% of nursing-home residents
 - practically everybody after 1 month with a catheter
 
+Symptomatic infections are much rarer. After menopause there are 0.07 per woman in a year. In nursing homes there are 0.15 per woman and 0.11 per man in a year.
+
 At home almost 30% clear by themselves within 6 months.
 
 **An earlier infection** is the most common risk factor for a new one, and a catheter is a strong one. Among diseases diabetes is the strongest, at every age, with more pyelonephritis and with uncommon organisms such as *Pseudomonas* and *Proteus*.
+
+A large prostate or a cystocele keeps urine in the bladder. Stroke, Alzheimer disease and Parkinson disease go with more infections too.
 
 Most healthy older people do well with antibiotics. In hospital, from age 65, a catheter infection carries 19% mortality, against 11% without a catheter. With bacteremia it is 14% to 33%, but bacteremia from another source is usually worse.
 

@@ -2,6 +2,22 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1099",
+      "date": "2026-12-27",
+      "changes": [
+        "Israeli law: the figures of the yearbook's picture pages (pp. 34–43) are on the page, in five tables at the end of the aging figures: how older people live, what rises with age, the nursing benefit by age and sex, trends, and Israel beside other countries.",
+        "Required articles: facts that were cut are back, among them how often each type of dementia occurs, the relative risk of each risk factor, why one Core 1 test is enough for Alzheimer disease, and what audiometry measures.",
+        "Facts that earlier rewriting had cut are also back on 45 more chapters, among them Falls, Stroke, Kidney Diseases, COPD, Pneumonia, Medication Prescribing, Arrhythmias, Osteoporosis, Rehabilitation and Palliative Care.",
+        "Scores say what they consist of and what each level means where a page uses them: NIHSS, Glasgow Coma Scale, CHA2DS2-VASc, SMART-COP, FRAX, SPPB, ECOG, Child-Pugh, ASA and more.",
+        "Valvular Heart Disease: what low, intermediate, high and prohibitive risk of surgery mean, the named signs of chronic aortic regurgitation, how many are alive after 10 years without surgery, and what can go wrong with the balloon.",
+        "Pneumonia: the kidney doses of amikacin and imipenem.",
+        "The pages use the ward's words again: renal impairment, intravenous, subcutaneous, myocardial infarction, hypertension, dysphagia, gastrointestinal bleeding. Lay words such as weak kidneys, heart attack and belly are gone.",
+        "The names of other chapters, which a page points to, show again. They had been hidden as if they were sources.",
+        "Tables and Notebook: the name of a row stands out from the words beside it, and a numbered highlight in Hebrew reads from the right.",
+        "While you type, in a search or in a note, the row of tabs leaves, so that more of the page stays in sight above the keyboard. Diagnostics says when the phone has removed your study log."
+      ]
+    },
+    {
       "version": "v1098",
       "date": "2026-12-27",
       "changes": [

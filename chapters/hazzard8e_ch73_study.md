@@ -31,7 +31,7 @@
 
 **A large left atrium** is not harmless, even when it comes with age alone: it goes with atrial fibrillation and with a higher risk of stroke and death.
 
-**A sigmoid septum** can be mistaken for hypertrophic cardiomyopathy. **A lower TAPSE** means that the right ventricle shortens less along its length.
+**A sigmoid septum** can be mistaken for hypertrophic cardiomyopathy. In that disease the septum is at least 15 mm in men and 13 mm in women. **A lower TAPSE** means that the right ventricle shortens less along its length.
 
 In the report write "delayed relaxation" or "normal for age", not "impaired relaxation".
 
@@ -61,9 +61,9 @@ About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old
 
 **Fat in the atrial septum** (lipomatous hypertrophy) can look like a tumor. The dumbbell shape gives it away.
 
-**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific.
+**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific. Calcium in the aortic cusps, the mitral ring and the coronary arteries often comes together in old age.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, p. 2038; ACC/AHA valvular heart disease guideline, 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
 
 ## The ECG, the pulse and extra beats
@@ -92,17 +92,23 @@ The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute e
 
 **When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral ring (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
 
+The report compares two waves: **E** is the early filling, **A** the atrial contraction. From mild to severe the patterns are:
+
+- **Delayed relaxation** (mild): E is lower than A.
+- **Pseudonormal** (moderate): E is higher than A again.
+- **Restrictive** (severe): E is more than 1.5 times A.
+
 On peak effort the wedge pressure of healthy people over 60 is about 8 mm Hg. A wedge pressure of **25 mm Hg or more on effort**, with a ventricle that contracts well, means HFpEF, the commonest heart failure in old age<span class="study-source-link"> (ESC, 2026)</span>. A large left atrium alone does not prove it. More: <a href="?chapter=76s&amp;focus=full">Heart Failure</a>.
 
 **Amyloid** is found in more than 90% of hearts over age 90 and is uncommon before 60. Mostly it stays in the atria. In some patients there is so much that the heart fails: that is a disease, wild-type transthyretin amyloid cardiomyopathy.
 
-**Think of amyloid** in heart failure with thick walls when a red flag is there too, above all after age 65<span class="study-source-link"> (ESC, 2026)</span>. Red flags are, for example, small voltages on the ECG, carpal tunnel syndrome in both hands, and a low-normal pressure after years of hypertension.
+**Think of amyloid** in heart failure with thick walls when a red flag is there too, above all after age 65<span class="study-source-link"> (ESC, 2026)</span>. Thick means a wall of 12 mm or more. Red flags are, for example, small voltages on the ECG, carpal tunnel syndrome in both hands, and a low-normal pressure after years of hypertension.
 
 When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a positive bone scan make the diagnosis<span class="study-source-link"> (Harrison 22e, p. 2023, 2025)</span>. Tafamidis or acoramidis slows the disease, and vutrisiran is another option<span class="study-source-link"> (Harrison 22e, p. 2027, 2025; ESC, 2026)</span>. More: <a href="?chapter=76s&amp;focus=full#transthyretin-cardiac-amyloidosis">Transthyretin cardiac amyloidosis</a>.
 
 **After an infarction** old patients die and develop heart failure far more often, probably because the reserve is used up. A sudden rise in blood pressure is badly tolerated too.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1117">Hazzard pp. 1117–1118</a>, <a href="?chapter=73#p1121">1121</a>, <a href="?chapter=73#p1123">1123–1126</a>; Harrison 22e, pp. 2023, 2027; European Society of Cardiology heart failure guideline, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1117">Hazzard pp. 1117–1118</a>, <a href="?chapter=73#p1121">1121</a>, <a href="?chapter=73#p1123">1123–1126</a>; Harrison 22e, pp. 1883, 2023, 2027; European Society of Cardiology heart failure guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f6a934085589d01c76d9730c,mcq-d852902c476364b525be2fb0">Asked 2x · 2025, 2023</a></p>
 
 ## On effort: the stress test, and why he tires
@@ -153,7 +159,7 @@ From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood 
 | Part | What age does |
 | --- | --- |
 | **Collagen between the cells** | It about doubles and is more cross-linked. It lies in fine strands everywhere, unlike the patches after an infarction. Not every study found this in healthy people. |
-| **Muscle cells** | Up to half may be lost. Those that stay get **larger**, not smaller, and differ more in size. The largest are the most vulnerable to stress. |
+| **Muscle cells** | Up to half may be lost. Those that stay get **larger**, not smaller, and differ more in size. The largest are the most vulnerable to stress.<br>A brown pigment (lipofuscin) fills up to 10% of the cell in very old hearts. |
 | **Sinus node** | It loses most of its pacemaker cells, and **fat** takes their place: 90% by age 70 in the text of the book, 75% in its table. |
 | **AV node** | It loses only a few cells. It gets **fibrosis**, like the His bundle and the left anterior fascicle. |
 | **Calcium store of the muscle cell** (sarcoplasmic reticulum) | It takes up and holds **less** calcium, so the muscle relaxes more slowly. In the young heart 90% of the calcium goes in and out of this store. |

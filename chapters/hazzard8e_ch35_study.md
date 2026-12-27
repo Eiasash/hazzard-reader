@@ -264,12 +264,12 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 | Skin collagen after menopause | About a third is lost in the first 5 years.<br>It keeps falling by about 2.1% a year over 15 years. | <span class="study-source-link"><a href="?chapter=35#p513">p. 513</a></span> |
 | Local estrogen for vaginal dryness | Insert or tablet, 4 µg or 10 µg: daily for 2 weeks, then twice weekly.<br>Ring of 7.5 µg. It is replaced every 90 days.<br>Conjugated estrogens cream: 0.5 to 1 g, 1 to 3 times a week. | <span class="study-source-link"><a href="?chapter=35#p523">p. 523</a></span> |
 | Vaginal dryness without hormones | Moisturizer 2 to 3 times a week.<br>After breast cancer this comes first. Avoid ospemifene. Prasterone is unstudied. | <span class="study-source-link"><a href="?chapter=35#p522">p. 522</a></span> |
-| Sex after a heart attack | After an uncomplicated infarction it may resume within a week (book).<br>The American Heart Association says at least one week. | <span class="study-source-link"><a href="?chapter=35#p514">p. 514</a></span> |
+| Sex after a myocardial infarction | After an uncomplicated infarction it may resume within a week (book).<br>The American Heart Association says at least one week. | <span class="study-source-link"><a href="?chapter=35#p514">p. 514</a></span> |
 | Ospemifene by mouth | 60 mg daily with food.<br>Boxed warning: deep vein thrombosis, stroke and endometrial cancer. | <span class="study-source-link"><a href="?chapter=35#p523">p. 523</a>, FDA label</span> |
 | Vaginal prasterone (DHEA) | 6.5 mg once daily. Insert at bedtime.<br>Avoid with undiagnosed bleeding. | <span class="study-source-link"><a href="?chapter=35#p523">p. 523</a></span> |
 | Female sexual disorders (DSM-5) | At least about 6 months, with personal distress.<br>Interest or arousal disorder: 3 or more of 6 symptoms. Pain disorder: one or more persistent or recurrent difficulties. | <span class="study-source-link"><a href="?chapter=35#p518">p. 518</a></span> |
 | Flibanserin | 100 mg at bedtime. Stop at 8 weeks without benefit. Not indicated at age 65 or older. | <span class="study-source-link">FDA label</span> |
-| Bremelanotide | Premenopausal only. 1.75 mg under the skin at least 45 minutes before sex.<br>At most 1 dose a day and 8 a month. | <span class="study-source-link">FDA label</span> |
+| Bremelanotide | Premenopausal only. 1.75 mg subcutaneously at least 45 minutes before sex.<br>At most 1 dose a day and 8 a month. | <span class="study-source-link">FDA label</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard pp. 507–523</a>; <a href="?chapter=36#p536">Ch 36 p. 536</a>; Kamp et al. 2022; FDA labels</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>

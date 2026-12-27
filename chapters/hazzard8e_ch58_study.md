@@ -187,7 +187,7 @@ Simultaneously confirm delirium, look for its causes, rule out the life-threaten
 | **Heart or lung disease** | ECG, chest radiograph or arterial blood gas | Either may hide behind delirium. |
 | **A clue to rarer causes** | Thyroid tests, B12, cortisol, ammonia<br>Drug levels, toxicology, syphilis serology | Not routine. |
 | **Fever with suspected meningitis or encephalitis** | Lumbar puncture | Hazzard's flowchart adds unexplained fever.<br>If he needs a brain scan first, take blood cultures and give antibiotics before it.<br>On warfarin, start the antibiotics without waiting, and give vitamin K and prothrombin complex before the puncture. |
-| **A new focal sign or head trauma** | Brain CT or MRI | Suspect a stroke or subdural hematoma. Tremor and asterixis can be the delirium itself. Image also when no other cause is found. |
+| **A new focal sign or head trauma** | Brain CT or MRI | Suspect a stroke or subdural hematoma. Tremor and asterixis can be the delirium itself. Image also when no other cause is found.<br>After a head injury, CT within 1 hour for a GCS below 15 after 2 hours, a seizure, a focal deficit or more than one vomit, among other signs. The whole list: [Emergency Department Care](?chapter=15s&focus=full).<br>Within 8 hours from age 65 after any loss of consciousness or amnesia. |
 | **Suspected nonconvulsive seizures** | EEG | Lip smacking raises the suspicion. |
 
 Lumbar puncture, brain imaging and EEG are probably indicated in fewer than 5% to 10% of cases.
@@ -370,7 +370,7 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 | Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 | What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
-| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>Hip Fractures says by a third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
+| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
 | Confusion Assessment Method (CAM) | Sensitivity is 94% to 100%.<br>Specificity is 90% to 95%.<br>Its ultra-brief form starts with the day of the week and the months backward. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> |
 | Delirium and dementia | Dementia raises the risk of delirium two- to fivefold.<br>Delirium can speed up existing dementia, and raises the risk of a later dementia. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2026</span> |
 | Mortality with delirium | Intensive care unit: fourfold in the hospital, sixfold at 6 months.<br>Emergency department: sevenfold at 6 months. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2022</span> |
@@ -513,12 +513,12 @@ CAM-ICU specificity | 95.9% | Ham's 8e (p. 212)</code></pre>
 
 | Category | Common conditions | Possible tests | Interventions |
 | --- | --- | --- | --- |
-| **Cardiovascular** | Heart attack, heart failure | Troponin, ECG, echocardiogram | Treat underlying condition; consider cardiology consult |
+| **Cardiovascular** | Myocardial infarction, heart failure | Troponin, ECG, echocardiogram | Treat underlying condition; consider cardiology consult |
 | **Drugs** | Anticholinergic medications, recreational drugs, alcohol, withdrawal from centrally acting drugs | Anticholinergic chart, urine drug screen, blood alcohol level | Pharmacy consult; monitor for and treat withdrawal |
 | **Environment** | Lack of sleep, hearing impairment, vision impairment | Whisper test, Snellen eye chart | Ensure hearing and vision aids, Pocket Talker, magnifying lights |
 | **Infection** | UTI, pneumonia, meningitis, osteomyelitis, cellulitis, wound infection, line infection | Urinalysis (if symptomatic), chest x-ray, lumbar puncture | Treat underlying condition |
 | **Input / output** | Constipation, urinary retention | Bladder scan, abdominal x-ray, intake/output review | Proper bowel regimen; treat cause of urinary retention |
-| **Intracranial** | Head trauma, brain bleed, stroke, seizure | EEG, head CT or brain MRI | Treat underlying condition |
+| **Intracranial** | Head trauma, intracranial hemorrhage, stroke, seizure | EEG, head CT or brain MRI | Treat underlying condition |
 | **Metabolic** | Uncontrolled diabetes, hypo- or hyperthyroidism, hypercalcemia, hypo- or hypernatremia, uremia | Thyroid hormone, metabolic panel, glucose levels | Treat underlying causes |
 | **Oxygen** | Pneumonia, COPD, pulmonary embolism, empty oxygen tank | Oxygen saturation, chest x-ray, chest CT angiogram | Supplemental oxygen; treat underlying cause |
 

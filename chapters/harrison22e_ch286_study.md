@@ -93,6 +93,8 @@ Intracranial hemorrhage occurs in about 0.5% to 0.9% of treated patients. Risk i
 
 Add a P2Y12 inhibitor to aspirin. Clopidogrel reduces death, reinfarction and stroke and helps keep the artery open after fibrinolysis. During PCI, prasugrel and ticagrelor prevent more ischemic events than clopidogrel but cause more bleeding. Reserve GP IIb/IIIa inhibitors for thrombotic complications of PCI.
 
+**Prasugrel** is generally not recommended from age 75, except in high-risk patients, with diabetes or a previous infarction. It is contraindicated after a stroke or TIA. Below 60 kg consider a maintenance dose of 5 mg a day.
+
 - **Unfractionated heparin (UFH):** Harrison describes its use in primary PCI and with fibrinolysis. The regimen in the chapter starts with 60 units/kg IV, up to 4,000 units. The initial infusion is 12 units/kg per hour, up to 1,000 units per hour. Target an aPTT of 1.5 to 2 times control.
 - **Enoxaparin with fibrinolysis** has a net clinical advantage over UFH despite more serious bleeding.
 - **Bivalirudin** is an alternative to UFH in primary PCI. Trials found fewer access-site hematomas measuring at least 5 cm.
@@ -105,7 +107,7 @@ Add a P2Y12 inhibitor to aspirin. Clopidogrel reduces death, reinfarction and st
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>STEMI reperfusion clock: 30 · 90 · 120 · 3–24</strong></summary><div class="memory-hook-body"><ul><li><strong>≤30 min:</strong> door-to-needle for fibrinolysis (and DIDO for transfer).</li><li><strong>≤90 / ≤120 min:</strong> FMC-to-device for primary PCI (in-house / transfer).</li><li><strong>&gt;90 min post-lysis</strong> with ongoing pain/ST elevation = <strong>rescue PCI now</strong>; successful lysis = transfer for angiography at <strong>3–24 h</strong>.</li></ul></div></details>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 286, pp. 2117–2122; Fig. 286-5.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 286, pp. 2117–2122; Fig. 286-5.; Effient (prasugrel) label (FDA)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-650b82d5eabb65bc0e75f6ac,mcq-92fb4b43790e0815a2591e91">Asked 2x · 2025, 2024</a></p>
 
 ## Hemodynamic, right ventricular, and mechanical complications

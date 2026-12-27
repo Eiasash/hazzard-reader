@@ -27,7 +27,7 @@ Loss of grammar is not normal aging. Test hearing before blaming comprehension. 
 | **Finding words** | Age-related word-finding pauses improve markedly with cues.<br>Vague words and pronouns increase.<br>He names fewer animals, but words by first letter (phonemic fluency) generally hold. | The first sound does not help.<br>He cannot define familiar words. |
 | **Learning a list** | He learns less, more slowly, but generally keeps the same share after 15 to 30 minutes. | He forgets what he learned, or repeats questions. |
 | **New problems** | Scores fall slightly, but real-world executive functions stay intact. | Bills or multistep errands fail (dysexecutive syndrome).<br>Look for stroke, long heavy drinking, head injury or neurodegenerative disease. |
-| **Attention** | Two things at once may be harder. | He clearly cannot stay with one task (vigilance).<br>Look for illness, pain, drugs, poor sight or hearing, depression, anxiety. |
+| **Attention** | Two things at once may be harder. | He clearly cannot stay with one task (vigilance).<br>Look for illness, pain, drugs, poor vision or hearing, depression, anxiety. |
 | **Blocks and drawings** | Slowness explains part of the loss: a low timed score that turns normal without the time limit points to slowing.<br>But rotation, complex copying and assembly typically worsen even untimed. | Simple copying fails. |
 
 The average 85-year-old learns and recalls about half the list items of age 18<span class="study-source-link"> (Harrison 22e, p. 194)</span>. Teach him to group items by category: it narrows the age gap in recall, and some older adults do it less. As reactions slow, watch his driving.
@@ -71,7 +71,7 @@ The MMSE and MoCA can miss MCI at high education, and wrongly suggest it with li
 
 In an educated man who repeats himself or errs with money, a normal short test does not settle it. Refer him for full neuropsychological testing. It compares him with his estimated earlier level or last normal detailed test.
 
-<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862</a>, <a href="?chapter=57#p867">867–869</a>; <a href="?chapter=59#p904">Ch. 59 p. 904</a>, <a href="?chapter=59#p906">906–907</a>; Harrison 22e, p. 3480; Harrison 22e, p. 197</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862</a>, <a href="?chapter=57#p867">867–869</a>; <a href="?chapter=59#p904">Ch. 59 p. 904</a>, <a href="?chapter=59#p906">906–907</a>; Harrison 22e, pp. 197, 3480</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de043ba5e122226b81f19afc,mcq-7b2b812163373e9d00543031">Asked 2x · 2020</a></p>
 
 ## Before you call it dementia: what can be treated
@@ -104,7 +104,7 @@ Once impairment is proven, these are recommended: a blood count, a metabolic pan
 
 | He has | What fails | What helps |
 |---|---|---|
-| **Uncontrolled high blood pressure** | It may impair speed, attention, planning, verbal fluency, drawing and sometimes memory. | Lower the pressure gradually and monitor it.<br>If it was high for years, sudden sharp lowering may starve the brain of blood. |
+| **Uncontrolled hypertension** | It may impair speed, attention, planning, verbal fluency, drawing and sometimes memory. | Lower the pressure gradually and monitor it.<br>If it was high for years, sudden sharp lowering may starve the brain of blood. |
 | **Type 2 diabetes** | **Complex attention** most often: he cannot handle several streams of information, or attend when something competes.<br>**Verbal memory**: he has trouble taking in new verbal information. | Treating the diabetes may improve his thinking (<a href="?chapter=99s&amp;focus=full">glucose goals</a>). |
 | **Chronic kidney disease** | Early stage: speed and attention<br>Moderate stage: memory and planning<br>End stage: memory and visuospatial skills<br>Any stage: language may decline | Dialysis or a transplant often improves or steadies thinking.<br>Between 10% and 40% of these patients have cognitive impairment. |
 | **COPD** | Memory, attention, abstraction and speed, probably from low oxygen | Oxygen helps thinking modestly.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">Home oxygen</a> is for a resting saturation of **88% or less**, or a PaO2 of 55 mm Hg or less. |
@@ -155,7 +155,7 @@ Under age 65 the frontotemporal group is thought to be the second most common de
 
 An aphasia is **primary** only when language fails first, the rest is relatively spared and the scan does not explain it.
 
-Slow meals or a wet voice suggest trouble swallowing. An early consultation with a speech-language pathologist may help, not only with speech.
+Slow meals or a wet voice suggest dysphagia. An early consultation with a speech-language pathologist may help, not only with speech.
 
 Features, scans, drugs: [Other Neurodegenerative Disorders](?chapter=63s&focus=full).
 

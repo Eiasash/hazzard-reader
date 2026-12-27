@@ -46,6 +46,8 @@ Whatever the cause, check the sodium often and keep its rise **≤8 mmol/L in th
 
 In chronic hyponatremia stay below 6–8 mmol/L in the first 24 hours, then below 6 mmol/L a day<span class="study-source-link"> (Harrison 22e, p. 351)</span>. Faster correction risks **osmotic demyelination**, above all in malnutrition, alcoholism or low potassium.
 
+**Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, dysphagia or double vision, and he can lose consciousness.
+
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
 **If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with dextrose in water by vein, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
@@ -57,6 +59,8 @@ First verify true hypotonicity: a measured serum osmolality **below 275 mOsm/kg*
 Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality. Look for and treat high triglycerides or myeloma. A blood gas analyzer gives the true sodium; a repeated laboratory test repeats the error<span class="study-source-link"> (European guideline)</span>.
 
 ### Urine osmolality first
+
+**SIADH** is the syndrome of inappropriate ADH secretion. The body makes too much ADH, the hormone that holds back water, so the kidney cannot get rid of water and the sodium is diluted.
 
 **Low sodium: cause and treatment**
 
@@ -84,6 +88,8 @@ Concentrated urine is not always SIADH: gut losses concentrate it too and need 0
 A serum sodium **below 135 mmol/L** is hyponatremia. Mild: 130–135, moderate: 125–129, profound: below 125<span class="study-source-link"> (European guideline)</span>. Correcting mild cases without symptoms has unclear benefit.
 
 Chronic hyponatremia (≥48 hours by the European guideline) may look quiet at 120–125 mmol/L, whereas <115 mmol/L is virtually always symptomatic.
+
+**How often:** about 10% of old people at home, and 25% to 50% in a hospital or an institution. With it go more deaths, falls, osteoporosis, fractures, readmissions and moves into long-term care.
 
 <p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard pp. 586–587</a>; Harrison 22e, pp. 347, 350–351; European hyponatraemia guideline, 2014</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a607490c61c3576b8a25b473">Asked 1x · 2021</a></p>
@@ -117,6 +123,8 @@ Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg means the kidney
 
 Look for reduced thirst, no access to water, severe diarrhea or uncontrolled diabetes. Acute high sodium can be silent, or cause weakness, irritability, lethargy, seizures or coma.
 
+**How often:** in 0.3% to 8.9% of nursing home residents, and in up to 30% of them during a stay in hospital. It is much rarer than low sodium. When it comes slowly, the symptoms are milder.
+
 <p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard pp. 587–588</a>, <a href="?chapter=99#p1585">Ch. 99 p. 1585</a>; Harrison 22e, pp. 353, 3016, 3217; Yun et al., hypernatremia, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8d25a66a3df7ec66e248a685">Asked 1x · 2025</a></p>
 
@@ -129,7 +137,7 @@ The old kidney excretes a salt load slowly, which predisposes to overload and wo
 Two tests suggest depletion, but can mislead:
 
 - **BUN-to-creatinine ratio above 20:1.** Low muscle mass alone can raise it; poor protein intake can lower it and mask depletion.
-- **Urine sodium of 20 mmol/L or less, or fractional excretion (FENa) below 1%.** The old kidney may lose this clue, so a higher value does not exclude depletion.
+- **Urine sodium of 20 mmol/L or less, or fractional excretion (FENa) below 1%.** The old kidney may lose this clue, so a higher value does not exclude depletion. FENa is the part of the filtered sodium that the kidney does not take back.
 
 ### Aldosterone or adrenal deficiency
 
@@ -140,6 +148,10 @@ Suspect it when fatigue and low pressure keep returning and respond to saline, w
 If he is stable and suspicion is high, consider fasting morning cortisol, renin and aldosterone.
 
 Isolated mineralocorticoid deficiency responds to fludrocortisone 0.1 mg daily. Primary adrenal insufficiency lacks cortisol too and requires both glucocorticoid and mineralocorticoid replacement<span class="study-source-link"> (<a href="?chapter=97#p1531">chapter 97</a>)</span>.
+
+### Swollen legs
+
+Edema of the legs and pulmonary edema are the marks of too much salt. But look first for a local cause: venous insufficiency gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
 
 ### Drugs that hold salt
 
@@ -153,11 +165,13 @@ These may contribute to fluid overload, even without heart failure:
 
 Fludrocortisone can cause hypertension and low potassium with alkalosis<span class="study-source-link"> (<a href="?chapter=45">chapter 45</a>)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p588">Hazzard pp. 588–589</a>, <a href="?chapter=97#p1531">Ch. 97 p. 1531</a>, <a href="?chapter=99#p1560">Ch. 99 p. 1560</a>, <a href="?chapter=99#p1580">1580</a>; Harrison 22e, p. 347; fludrocortisone label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p588">Hazzard pp. 588–589</a>, <a href="?chapter=97#p1531">Ch. 97 p. 1531</a>, <a href="?chapter=99#p1560">Ch. 99 p. 1560</a>, <a href="?chapter=99#p1580">1580</a>; Harrison 22e, pp. 347, 2381; fludrocortisone label (FDA), 2026</p>
 
 ## Found on the floor, cold
 
 Hypothermia is a core temperature **below 35°C** on a low-reading tympanic, rectal, or esophageal thermometer.
+
+**How often:** in one British report 3.6% of the patients above 65 who were admitted had it. Of old people at home nearly 10% were close to it. In an air-conditioned nursing home it happens too.
 
 With age the defenses against cold weaken:
 
@@ -180,13 +194,16 @@ Basal temperature does not change.
 
 **Memory hook:** below 35 insulate, below 32 warm the core, below 28 he looks dead.
 
+**The ECG in the cold:** a J (Osborn) wave follows each QRS and disappears as he warms. The pulse is slow, PR, QRS and QT are long, and it can look like an infarction.
+
 Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 
 ### Causes
 
 - **Illness:** severe infection, hypoglycemia, malnutrition.
-- **Drugs:** alcohol, benzodiazepines, opioids, antidepressants, neuroleptics.
+- **Drugs:** alcohol, benzodiazepines, opioids, antidepressants, neuroleptics. Also barbiturates and anesthetics.
 - **Surroundings:** immobility in a cold or air-conditioned room.
+- **Brain:** damage to the hypothalamus by a stroke, an injury, a tumor or lack of oxygen.
 
 Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroid disease or a neck scar may be the only clue. Neck irradiation can cause hypothyroidism. After pituitary surgery measure free T4 too.
 
@@ -198,6 +215,8 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 - **Volume:** correct the depletion, which constricted vessels hide until he warms<span class="study-source-link"> (Paal, 2021)</span>.
 - **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
+- **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core safely.
+- **When he has survived the first hours:** watch for pneumonia, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
 
 > Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
 
@@ -213,6 +232,8 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 Rhabdomyolysis, DIC and acute renal failure are more common in the exertional heatstroke of the young.
 
 Anticholinergics can block sweating, for example those for urge incontinence. Diuretics can deplete volume, and neuroleptics carry a rare risk of **neuroleptic malignant syndrome**.
+
+**Who is at risk:** patients with heart failure, diabetes, COPD or alcoholism, and those without air conditioning.
 
 - Undress him, cool the skin with cold water or ice packs, and move him somewhere cooler.
 - Monitor core temperature continuously. Stop cooling at about **38 to 39°C**: it goes on falling<span class="study-source-link"> (Harrison 22e, p. 3775)</span>.
@@ -230,7 +251,7 @@ Frail patients may develop postprandial hypotension with confusion or syncope. M
 
 During **bed rest**, muscle mass declines up to **5% per week**, and strength may fall nearly 40% by 6 weeks. Early mobilization, exercise, nutritional supplements and stopping offending drugs limit the loss.
 
-**Anticholinergics** easily cause confusion, dry mouth, constipation and urinary retention, above all with a weak bladder muscle.
+**Anticholinergics** easily cause confusion, dry mouth, constipation and urinary retention, above all with a weak bladder muscle. One reason: with age the muscarinic receptors can no longer be upregulated when an anticholinergic drug blocks them.
 
 In old age, antidopaminergic drugs more often cause **parkinsonian rigidity**, poverty of movement, and tardive dyskinesia, whereas acute dystonia is relatively rare. Early Parkinson disease may add risk.
 
@@ -242,12 +263,15 @@ In old age, antidopaminergic drugs more often cause **parkinsonian rigidity**, p
 - **Reserve** is what comes into play when resilience is overwhelmed. Its loss may show, for example, as falling dopamine release in the brain.
 - **Allostatic load** is the wear and tear of repeated or chronic stress. It can reset the set point, so the next stress makes decompensation more likely.
 - **Variability** can rise with age while **complexity** falls: blood pressure varies more, but its pattern over time is less complex.
+- **Heterogeneity** rises: old people differ from each other more than young ones, for example in gait speed and blood pressure.
+- **The organs answer less:** receptors are fewer or weaker, so the answer comes later and is smaller.
+- **Negative feedback weakens:** stress hormones are higher at rest and are switched off less well.
 
 A urinary tract infection may present as delirium and be missed unless you look for it.
 
 In heart failure with kidney disease the advice pulls in two directions: diuresis for the heart, more salt and water for the kidney.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p576">Hazzard p. 576</a>, <a href="?chapter=39#p578">578–580</a></p>
+<p class="section-sources">Sources: <a href="?chapter=39#p576">Hazzard p. 576</a>, <a href="?chapter=39#p578">578–580</a>; <a href="?chapter=39#p582">Hazzard p. 582</a></p>
 
 ## Book quirks
 

@@ -83,7 +83,7 @@ In a patient with known Alzheimer disease, an acute episode of confusion may mea
 
 **Depression** may mimic dementia or be the first sign of Alzheimer disease, where it develops in more than 30%. Early signs include irritability, withdrawal and changes in sleep or appetite. Treat it, then test his cognition again.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p900">Hazzard p. 900</a>, <a href="?chapter=59#p910">910</a>, <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=59#p895">Hazzard pp. 895–896</a>, <a href="?chapter=59#p901">901</a>, <a href="?chapter=59#p903">903–907</a>, <a href="?chapter=59#p911">911</a>, <a href="?chapter=59#p915">915–916</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>; Harrison 22e, p. 3380; VasCog-2-WSO vascular dementia criteria, 2025; Kaur et al., MoCA Memory Index Score, 2018; ADA Standards of Care in Diabetes, 2027; Harrison 22e, p. 197; Stroke Rehabilitation Clinician Handbook, 2020; Nasreddine et al., MoCA, 2005</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p900">Hazzard p. 900</a>, <a href="?chapter=59#p910">910</a>, <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=59#p895">Hazzard pp. 895–896</a>, <a href="?chapter=59#p901">901</a>, <a href="?chapter=59#p903">903–907</a>, <a href="?chapter=59#p911">911</a>, <a href="?chapter=59#p915">915–916</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>; Harrison 22e, pp. 197, 3380; VasCog-2-WSO vascular dementia criteria, 2025; Kaur et al., MoCA Memory Index Score, 2018; ADA Standards of Care in Diabetes, 2027; Stroke Rehabilitation Clinician Handbook, 2020; Nasreddine et al., MoCA, 2005</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-969d468917902ea022b54f50,mcq-6512e0a92fe1fe2be71f47ee,mcq-98ec853f03c4ddcd93ba163a,mcq-a0fa9b557074f9332ce13a1b,mcq-2ef61450ff3feeb769b59483,mcq-a68f3e9d6b27e3350372761f,mcq-1c4533a4cd0e8662d06d60b3">Asked 7x · 2026, 2021</a></p>
 
 ## Which dementia is it
@@ -116,13 +116,15 @@ By the VasCog-2-WSO criteria<span class="study-source-link"> (2025)</span>, vasc
 
 Full criteria: [Cerebrovascular Disease](?chapter=62s&focus=full).
 
+**The [Fazekas score](?chapter=articles#law-card-ima-article-vascog-2-wso-2025)** grades white matter lesions on MRI from 0 to 3: 0 to 1 is generally normal in aging, 2 can be normal over age 70, and 3 carries a risk of cognitive and physical decline.
+
 The dementia is **mixed** when he also meets the criteria for a neurodegenerative disease such as Alzheimer disease. Suspect it when he declined gradually before or after the stroke. The Alzheimer part is then called **possible**, not probable, Alzheimer disease.
 
 Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Alzheimer disease is present too, or is the cause instead. So may a causal mutation or two copies of *APOE* ε4.
 
 **Exam:** New focal signs, four lacunes, positive CSF tau and *APOE* ε4 meant **mixed vascular and Alzheimer dementia**.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard p. 895</a>, <a href="?chapter=59#p900">900–901</a>, <a href="?chapter=59#p904">904</a>, <a href="?chapter=59#p908">908</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; VasCog-2-WSO vascular dementia criteria, 2025; NIA-AA criteria of Alzheimer dementia (McKhann et al.), 2011; Livingston et al., Lancet 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard p. 895</a>, <a href="?chapter=59#p900">900–901</a>, <a href="?chapter=59#p904">904</a>, <a href="?chapter=59#p908">908</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; VasCog-2-WSO vascular dementia criteria, 2025; NIA-AA criteria of Alzheimer dementia (McKhann et al.), 2011; Livingston et al., Lancet 2024; Italian consensus on MRI in dementia, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6,mcq-e571d83442c0d0404eb7e495,mcq-4dff765078655193f686e847,mcq-6d95836c1f971f2123c4f768">Asked 5x · 2026, 2024, 2023, 2020</a></p>
 
 ## Which drug, for whom, and what to promise
@@ -156,14 +158,15 @@ Evidence on ginkgo conflicts. Use caution with anticoagulants.
 
 **Cholinesterase inhibitors:** the text suggests raising the dose about every **2 months**. The table gives the minimum wait for each drug, for example **4 to 6 weeks** for donepezil.
 
-- **Donepezil 23 mg:** in moderate to severe disease, after 3 months on 10 mg, if strongly indicated. Never split, crush or chew it.
+- **Donepezil 23 mg:** in moderate to severe disease, after 3 months on 10 mg, if strongly indicated. Never split, crush or chew it. Below 55 kg it causes more nausea, vomiting and weight loss.
 - **Galantamine:** with meals. At most **16 mg** a day at creatinine clearance 9 to 59 mL/min. Avoid it below 9. From tablets to extended release, give the same daily dose: last tablet in the evening, capsule the next morning.
 - **Food:** galantamine and oral rivastigmine with meals, donepezil and memantine with or without.
 - **Memantine:** 5 mg twice daily at creatinine clearance 5 to 29 mL/min. After several missed days it may have to be restarted low and raised again by steps.
 - **Rivastigmine capsules to patch:** below 6 mg a day, use the 4.6 patch. At 6 to 12 mg, the 9.5 patch.
+- **Rivastigmine capsules interrupted for more than 3 days:** restart at 1.5 mg twice a day and titrate again.
 - **Oral rivastigmine:** in moderate to severe kidney or mild to moderate liver impairment he may tolerate only lower doses.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p910">Hazzard pp. 910–913</a>, <a href="?chapter=24#p334">Ch. 24 pp. 334–335</a>, <a href="?chapter=63#p984">Ch. 63 pp. 984</a>, <a href="?chapter=63#p991">991</a>; memantine tablets label (FDA), 2026; rivastigmine patch label (FDA), 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p910">Hazzard pp. 910–913</a>, <a href="?chapter=24#p334">Ch. 24 pp. 334–335</a>, <a href="?chapter=63#p984">Ch. 63 pp. 984</a>, <a href="?chapter=63#p991">991</a>; memantine tablets label (FDA), 2026; rivastigmine patch label (FDA), 2024; rivastigmine capsules label (FDA), 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-333c6cc4d497b022ec3bf4c1,mcq-4de2f99d12c0f96618a8056a,mcq-141fb224311d4c71ea10eacd,mcq-08e57c41fba38974834cfcc7,mcq-0971fea2ad0a50b32c98cc69">Asked 5x · 2026, 2023, 2021, 2020</a></p>
 
 ## He fainted, or feels unwell on the drug
@@ -201,11 +204,21 @@ The CDR-SB adds up six areas: memory, orientation, judgment, community affairs, 
 |---|---|---|
 | **Brain edema (ARIA-E)** | 12.6% | 1.7% |
 | **Edema with two ε4 copies** | **32.6%** | 3.8% |
-| **Brain bleeding (ARIA-H)** | 17.3% | 9.0% |
+| **Brain hemorrhage (ARIA-H)** | 17.3% | 9.0% |
 | **Infusion reaction** | 26.4% | 7.4% |
 | **Death** | 0.7% | 0.8% |
 
 ARIA causes no symptoms in about 80%. The others have headache, dizziness, visual disturbance or nausea.
+
+**Severity of ARIA-E on MRI:**
+
+- **Mild:** one site, less than 5 cm
+- **Moderate:** 5 to 10 cm, or more than one site
+- **Severe:** more than 10 cm, with gyral swelling and sulcal effacement
+
+Suspend the infusions with moderate or severe ARIA-E, or with moderate or severe symptoms, until it has resolved on MRI and the symptoms are gone.
+
+Most ARIA-E occurs early, within the first 7 doses. By 17 weeks 81% has resolved on MRI.
 
 Test the *APOE* genotype first: two ε4 copies are a danger. Repeat the MRI during treatment.
 
@@ -213,7 +226,7 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 
 - two *APOE* ε4 copies
 - an anticoagulant
-- a previous brain bleed, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
+- a previous intracranial hemorrhage, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
 
 **Donanemab** slowed decline by 22% at 76 weeks, with ARIA-E in 24%. On placebo it was 2%.
 
@@ -376,7 +389,7 @@ Not shown to prevent dementia:
 - aspirin in healthy people over 65
 - cholinesterase inhibitors in MCI
 - cognitive training, which may improve only the trained skill
-- sleeping pills, which might harm
+- hypnotics, which might harm
 - MIND diet, over 3 years
 - hearing aids in a 3-year trial (still advised)
 - strict glucose control
@@ -394,13 +407,20 @@ Not shown to prevent dementia:
 
 Hazzard puts about **a third** of Alzheimer cases worldwide down to risk factors that may be modified.
 
+**Relative risk of Alzheimer disease:**
+
+- physical inactivity in midlife: 1.82
+- low education: 1.80
+- obesity in midlife: 1.60
+- late-life depression: 1.65 (odds ratio)
+
 **Exam:** *APOE* ε4 is a major risk factor that no outside intervention can lower.
 
 **Now:** The risk of dementia can be lowered whatever the *APOE* genotype<span class="study-source-link"> (Lancet, 2024)</span>.
 
 <span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In Alzheimer disease, more than 3 vascular risk factors went with faster decline than none (adjusted difference 1.16 MMSE points). This was significant **in ε4 carriers**, not in noncarriers<span class="study-source-link"> (Lee, 2020)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p896">Hazzard p. 896</a>; <a href="?chapter=59#p911">Hazzard p. 911</a>, <a href="?chapter=59#p915">915</a>, <a href="?chapter=79#p1223">Ch. 79 p. 1223</a>; Livingston et al., Lancet 2020, 2024; Reuben et al., JAMA Intern Med 2024; Lee et al., <em>J Am Geriatr Soc</em> 2020</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p897">Hazzard p. 897</a>; <a href="?chapter=59#p896">Hazzard p. 896</a>; <a href="?chapter=59#p911">Hazzard p. 911</a>, <a href="?chapter=59#p915">915</a>, <a href="?chapter=79#p1223">Ch. 79 p. 1223</a>; Livingston et al., Lancet 2020, 2024; Reuben et al., JAMA Intern Med 2024; Lee et al., <em>J Am Geriatr Soc</em> 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26ba0a6e4969ec4edfbd0987,mcq-4bec111cf773419535c13cb7,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-cae00a287bb5d67f443b04bb,mcq-7c85e40d5ccc8aaa1481c211,mcq-41b2b9e9aed4c3e21ea1a031">Asked 7x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Age and genes
@@ -438,6 +458,8 @@ Worldwide, about **5% to 9%** of people older than 60 have dementia.
 Over half of those diagnosed with AD have mixed dementia.
 
 The hallmarks of AD are **amyloid plaques**, **neurofibrillary tangles** (tau) and neuritic plaques. **Loss of neurons and synapses** is constant and eventually the direct cause of the dementia. A cut at the **α-site** (α-secretase) prevents amyloid β.
+
+**The neuropathologic ABC score** rates amyloid plaques (A), neurofibrillary tangles (B, Braak stage) and neuritic plaques (C, CERAD). The result is one of four levels: none, low, intermediate or high.
 
 **Amyloid β** is cut out of its precursor protein (APP) in two steps. β-secretase (BACE1) comes first and sets the pace, then γ-secretase.
 

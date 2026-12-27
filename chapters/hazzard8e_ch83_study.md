@@ -8,7 +8,15 @@ Compare the creatinine with earlier values, and look at urine and kidney size, t
 
 Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days: by at least 0.3 mg/dL (26.5 µmol/L) within 48 hours or to at least 1.5 times baseline within 7 days; urine output below 0.5 mL/kg/h for 6 hours also qualifies<span class="study-source-link"> (KDIGO, 2012)</span>.
 
-Creatinine lags behind early renal injury. Even a creatinine rise under 50% is associated with a higher long-term risk of chronic kidney disease (CKD).
+**The three stages of AKI**
+
+| Stage | Creatinine | Urine |
+|---|---|---|
+| **1** | 1.5 to 1.9 times baseline, or up by 0.3 mg/dL | Below 0.5 mL/kg/h for 6 to 12 hours |
+| **2** | 2.0 to 2.9 times | Below 0.5 mL/kg/h for 12 hours or more |
+| **3** | 3.0 times, or 4.0 mg/dL or more, or dialysis | Below 0.3 mL/kg/h for 24 hours, or no urine for 12 hours |
+
+Creatinine lags behind early renal injury. Even a creatinine rise under 50% is associated with a higher long-term risk of chronic kidney disease (CKD). Patients who already have CKD are less likely to recover their function.
 
 Outcomes are better when the urine is above 400 mL/day. Oliguria is 100 to 400 mL/day. Early anuria, below 100 mL/day, suggests complete obstruction, a blocked renal artery, septic shock, severe ischemia, or severe glomerulonephritis or vasculitis.
 
@@ -21,6 +29,10 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 - **Malnutrition or nephrotic syndrome:** albumin is low here too.
 - **Heart failure:** output is low, even with leg and lung edema.
 - **Septic shock:** fluid moves out of the effective circulation.
+- **Diuretics, loss of salt, or too little to drink:** he is volume-depleted.
+- **ACE inhibitors, NSAIDs and cyclosporine:** the kidney can no longer regulate its own blood flow.
+
+If his renal arteries are already diseased, a little fluid loss or a slightly low pressure is enough.
 
 **In the kidney (intrinsic)**
 
@@ -29,11 +41,18 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 - **Hemolytic-uremic syndrome:** it injures the small renal vessels.
 - **Hypercalcemia,** for example from calcitriol: the renal vessels constrict.
 - **Myeloma:** its proteins block the tubules.
+- **Glomerulonephritis and vasculitis:** they injure the glomeruli and the small vessels.
+- **Interstitial nephritis,** usually from a drug. Leukemia, lymphoma and sarcoidosis can infiltrate the same tissue.
+- **Tubular toxins:** aminoglycosides, contrast, intravenous immunoglobulin, heavy metals and organic solvents.
+- **A blocked vessel:** atheroembolic disease, or a clot in the vena cava.
 
 **After the kidney (postrenal)**
 
 - **Large prostate or neuropathic bladder:** the bladder does not empty.
 - **Fecal impaction:** it presses on the ureter from outside.
+- **In the ureter:** a stone, a blood clot, or a sloughed papilla (in diabetes or after analgesics).
+- **Around the ureter:** retroperitoneal fibrosis.
+- **Bladder and urethra:** cancer, a stone, a clot, a stricture or phimosis.
 
 **Malignant hypertension** injures the small renal vessels, but the book lists the acute heart failure it causes as prerenal.
 
@@ -44,6 +63,19 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 One blocked ureter usually does not raise the creatinine much, unless he had CKD before or the other kidney does not work. When **both ureters are blocked but the bladder does not retain urine**, strongly suspect a malignant mass in the lower abdomen.
 
 If the first blood and urine tests are abnormal, consider a kidney ultrasound with Doppler.
+
+In prerenal injury the tubules still work: they hold back sodium and concentrate the urine. The **fractional excretion of sodium (FENa)** measures this.
+
+**Prerenal injury or ATN**
+
+| Test | Prerenal | ATN |
+|---|---|---|
+| FENa | Below 1% | Above 2% |
+| Urine sodium | Below 20 meq/L | Above 40 meq/L |
+| Urine osmolality | Above 500 mosmol/L | Below 350 mosmol/L |
+| BUN to creatinine | Above 20 | 10 to 15 |
+
+A diuretic or CKD can hide the prerenal pattern. A bleeding stomach raises the BUN too.
 
 **In the urine**
 
@@ -74,7 +106,7 @@ ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenou
 
 **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1283</a>, <a href="?chapter=83#p1287">1287</a>; <a href="?chapter=60#p929">Ch. 60 p. 929</a>; <a href="?chapter=68#p1063">Ch. 68 p. 1063</a>; Harrison 22e, pp. 340, 342, 2373–2377, 2380–2382, 2427; KDIGO AKI guideline, 2012; KDIGO CKD guideline, 2024; ACR gout guideline, part 2, 2012</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1283</a>, <a href="?chapter=83#p1287">1287</a>; <a href="?chapter=60#p929">Ch. 60 p. 929</a>; <a href="?chapter=68#p1063">Ch. 68 p. 1063</a>; Harrison 22e, pp. 340, 342, 2373–2377, 2379, 2380–2382, 2427; KDIGO AKI guideline, 2012; KDIGO CKD guideline, 2024; ACR gout guideline, part 2, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7e475d72d1c6b9b8c726614b,mcq-7f71419177e54d446b41de5d,mcq-37ef49b08af5012046c10790">Asked 3x · 2026, 2024, 2022</a></p>
 
 ## What to do first, and when to dialyze at once
@@ -87,6 +119,14 @@ ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenou
 | Swollen but dry inside | Edema with low albumin and low pressure.<br>**Isotonic fluid too.** The edema does not mean a full circulation. |
 | Congested | Lung and leg edema from heart failure.<br>**A diuretic, not saline,** although the creatinine rose. |
 | Blocked | A full bladder or a dilated renal pelvis.<br>**Drain promptly.**<br>Bladder outlet: a catheter.<br>Ureter: a stent or nephrostomy. |
+
+He may need fluid urgently when:
+
+- the systolic pressure is below 100 mm Hg
+- the pulse is above 90
+- he takes more than 20 breaths per minute
+- the capillary refill takes more than 2 seconds, or his hands and feet are cold
+- the NEWS score is 5 or more
 
 In advanced liver disease too much fluid may worsen the ascites and the breathing.
 
@@ -162,6 +202,8 @@ Malnutrition on dialysis has several causes: diet restrictions, poor appetite, d
 
 Low albumin just before dialysis predicts death. It does not prove malnutrition, but malnutrition is believed to be a major contributor.
 
+Against malnutrition food supplements may help, and so may zinc or pyridoxine 50 mg/day by mouth.
+
 Look from time to time for cognitive impairment. <a href="?chapter=42s&amp;focus=full#cognition-and-specific-medical-conditions">Frailty</a> is common too, with a high risk of falls.
 
 ### Bones
@@ -224,12 +266,16 @@ An ESA comes before hypoxia-inducible factor tablets (HIF-PHI), whose cardiovasc
 
 On dialysis cardiovascular death is 10 to 100 times more likely than in the general population. Individualize treatment, statins included.
 
+The usual risk factors explain only part of it. Kidney failure adds its own: anemia, too much fluid, hyperparathyroidism and a high homocysteine.
+
 <p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard pp. 1280</a>, <a href="?chapter=83#p1291">1291</a>, <a href="?chapter=83#p1294">1294–1295</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; Harrison 22e, p. 2391; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; KDIGO CKD-MBD guideline update, 2017; KDIGO anemia in CKD guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-28b6d2af7cf87462379ebe90,mcq-39fad91c5b4510f05efdb072,mcq-56a930970c2bcf04fdd39deb,mcq-5cc3bcb961bbfb9897e8af66">Asked 4x · 2026, 2025, 2024, 2023</a></p>
 
 ## Should he start dialysis, and may he stop?
 
 ### A request to stop
+
+Up to one-third of patients stop dialysis, or are taken off it, each year.
 
 Cognitively intact patients have the right to stop dialysis. Before stopping:
 
@@ -278,7 +324,7 @@ Separately, unsafe or violent behavior may harm other patients' care.
 
 ### Access, transplant or conservative care
 
-Consider planning the access, or a transplant before any dialysis, once the GFR falls **below 15 to 20 mL/min/1.73 m²** or the risk of needing dialysis or a transplant within 2 years is above 40%<span class="study-source-link"> (KDIGO, 2024)</span>.
+Consider planning the access, or a transplant before any dialysis, once the GFR falls **below 15 to 20 mL/min/1.73 m²** or the risk of needing dialysis or a transplant within 2 years is above 40%<span class="study-source-link"> (KDIGO, 2024)</span>. The Kidney Failure Risk Equation (KFRE) gives this risk from age, sex, eGFR and ACR.
 
 Hemodialysis takes three sessions a week, about 4 hours each.
 
@@ -300,6 +346,8 @@ Hemodialysis takes three sessions a week, about 4 hours each.
 ### Prognosis and advance care planning
 
 Of octogenarians and nonagenarians who start dialysis, **54%** are alive after 1 year. Death is linked with older age, inability to walk, comorbidity and frailty. Of nursing home residents who start hemodialysis, 87% die or lose function within 1 year.
+
+On dialysis, physical well-being falls clearly with age. Mental well-being is much the same at all ages.
 
 Would I be surprised if he died within 6 months? Combined with albumin, age, dementia and peripheral vascular disease, this "surprise question" estimates survival adequately. No existing tool predicts quality of life or independence.
 
@@ -327,7 +375,7 @@ Leg edema is the commonest symptom. Often only albuminuria is found. Renal vein 
 | **The urine** | Foamy<br>Blood, if any, only under the microscope | Blood, with red-cell casts |
 | **Blood tests** | Low albumin<br>High lipids | Rising creatinine |
 
-Edema and high blood pressure occur in both.
+Edema and hypertension occur in both.
 
 **Nephrotic: think of**
 
@@ -395,6 +443,18 @@ When the creatinine also rises quickly, particularly over a few days, it is call
 - **Creatinine rising:** exclude prerenal and postrenal causes, then consider an **urgent biopsy**.
 - **Rapidly progressive disease:** empiric immunosuppression, mainly corticosteroids, may be justified before the biopsy result, for example when full anticoagulation makes a biopsy risky.
 
+The antibodies give the type. Pauci-immune means that the biopsy shows few or no immune deposits.
+
+**Rapidly progressive glomerulonephritis: the five types**
+
+| Type | Anti-GBM | ANCA |
+|---|---|---|
+| **I:** anti-GBM disease | Yes | No |
+| **II:** immune complexes | No | No |
+| **III:** pauci-immune | No | Yes |
+| **IV:** mixed | Yes | Yes |
+| **V:** pauci-immune | No | No |
+
 A biopsy is riskier with:
 
 - Frailty and limited life expectancy
@@ -411,6 +471,7 @@ A biopsy is riskier with:
 | **Lung bleeding and anti-GBM antibodies** | **Goodpasture disease**<br>Anti-GBM disease also has a primary form without lung bleeding. |
 | **Persistent hematuria alone** | **IgA nephropathy**, once cancer of the urinary tract is excluded, above all in an older man. |
 | **A drug such as hydralazine** | **Drug-induced glomerulonephritis**<br>Allopurinol, rifampin and D-penicillamine can also cause it. |
+| **Another disease** | Lupus, hepatitis B or C, mixed cryoglobulinemia (with hepatitis C).<br>Cancer of lung, bladder or prostate, or lymphoma. |
 
 **Infected graft:** When an infected vascular graft causes glomerulonephritis, the priority is to eradicate infection, usually with antibiotics as for endocarditis (4 to 6 weeks).
 
@@ -434,6 +495,8 @@ Maintenance treatment is usually needed, at the lowest dose that prevents a flar
 
 Virtually any drug can cause it. The commonest are antibiotics (especially penicillins, cephalosporins and ciprofloxacin), proton pump inhibitors, NSAIDs and diuretics.
 
+Autoimmune disease and infections can cause it too. Glucose in the urine, a fractional sodium excretion above 1% and renal tubular acidosis are signs of damaged tubules.
+
 Nausea, vomiting and malaise are nonspecific, and older adults may have few symptoms. Fever or rash suggests an allergic drug reaction, but may be absent.
 
 White cells and white-cell casts in the urine support the diagnosis. Eosinophils in blood or urine do not decide. Proteinuria is usually mild, but an NSAID can also cause nephrotic syndrome.
@@ -442,7 +505,7 @@ Consider a biopsy if the diagnosis would change treatment. Corticosteroids impro
 
 About **80%** of older patients recover partly or fully within 6 months.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard pp. 1283–1285</a>, <a href="?chapter=83#p1287">1287</a>; Harrison 22e, pp. 2381, 2414, 2417</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard pp. 1283–1285</a>, <a href="?chapter=83#p1287">1287</a>; Harrison 22e, pp. 2381, 2414, 2417, 2420</p>
 
 ## Is it chronic, which stage, and who goes to the nephrologist?
 
@@ -458,10 +521,12 @@ One abnormal creatinine or urine albumin does not prove that the disease is chro
 
 ### Stages
 
-- **By eGFR:** G1 is 90 or more, G2 60 to 89, G3a 45 to 59, G3b 30 to 44, G4 15 to 29, and G5, kidney failure, below 15 mL/min/1.73 m².
+- **By eGFR:** G1 is 90 or more, G2 60 to 89, G3a 45 to 59, G3b 30 to 44, G4 15 to 29, and G5, kidney failure, below 15 mL/min/1.73 m². A healthy young adult has about 125 mL/min/1.73 m².
 - **By ACR:** A1 is below 30 mg/g (3 mg/mmol), A2 30 to 300, and A3 above 300 mg/g (30 mg/mmol).
 
 ![Figure 83-1: Prognosis of chronic kidney disease by GFR and albuminuria category (p. 1279)](hazzard8e_ch83_figure83-1.webp)
+
+In the grid green is a low risk, yellow a moderately increased risk, orange a high risk and red a very high risk.
 
 Always stage **both letters**, because a low eGFR and a high albuminuria each go with more deaths and kidney failure. G3a with A3 is red, very high risk. G4 is red even with A1, while G1 with A3 is orange.
 
@@ -506,6 +571,8 @@ Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or 
 
 ## How to slow it down
 
+Untreated, a chronic kidney disease such as diabetic nephropathy used to cost 7 to 10 mL/min a year.
+
 ### Blood pressure
 
 With diabetes and CKD, this chapter's goal is below **130/80 mm Hg**. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. <a href="?chapter=99s&amp;focus=full#diabetes-bp">Diabetes targets</a>.
@@ -547,9 +614,15 @@ The very low diet stays an option for a willing patient at risk of kidney failur
 
 In diabetes with an eGFR below 60, diabetic nephropathy is the likely cause, even without heavy proteinuria. Glucose control improves the outcome. Watch for a high potassium from **type IV renal tubular acidosis**.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1279">Hazzard pp. 1279–1280</a>, <a href="?chapter=83#p1286">1286</a>; <a href="?chapter=99#p1576">Ch. 99 p. 1576</a>, <a href="?chapter=99#p1580">1580</a>; KDIGO CKD guideline, 2024; ADA Standards of Care 2027, section 11; European Medicines Agency metformin review, 2016</p>
+About 30% of patients with diabetes get it in their lifetime. It is more common with retinopathy, neuropathy, or kidney disease in the family.
+
+At first the eGFR may be high, above 120 mL/min/1.73 m², with a little albumin in the urine that the dipstick misses. Below 45 mL/min/1.73 m² many lose function faster.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1290">Hazzard p. 1290</a>; <a href="?chapter=83#p1279">Hazzard pp. 1279–1280</a>, <a href="?chapter=83#p1286">1286</a>; <a href="?chapter=99#p1576">Ch. 99 p. 1576</a>, <a href="?chapter=99#p1580">1580</a>; KDIGO CKD guideline, 2024; ADA Standards of Care 2027, section 11; European Medicines Agency metformin review, 2016</p>
 
 ## Is the renal artery narrow?
+
+A narrow renal artery explains 2% to 3% of all hypertension, but perhaps 40% of hypertension that resists treatment. In old patients almost 90% of it is atherosclerosis.
 
 Suspect renal artery stenosis with:
 
@@ -560,12 +633,18 @@ Suspect renal artery stenosis with:
 - recurrent pulmonary edema
 - an abdominal or flank bruit
 - low potassium without a diuretic
+- hypertensive retinopathy of grade III or IV
+- erythrocytosis, microangiopathic hemolytic anemia or a high uric acid
+
+In up to 50% the narrowing gets worse with time, by up to 5% a year.
 
 After a procedure inside the aorta, consider atheroembolic disease.
 
 ### Tests and drugs
 
 **Duplex ultrasound** screens noninvasively and is unaffected by drugs or GFR level. CT angiography is accurate but needs contrast. In CKD, gadolinium for MR angiography risks nephrogenic systemic fibrosis. Renal angiography is the gold standard.
+
+Whether the narrowing itself raises the pressure is measured by **renin in both renal veins**, the gold standard for this question. A ratio of 1.5 or more between the two veins predicts a better pressure once it is opened. No difference does not rule this out, so the test cannot decide alone.
 
 **Medical therapy is first-line treatment**: antihypertensives, antiplatelets, lipid and glucose control. Smoking cessation and exercise help prevent the disease. An ACE inhibitor or ARB is allowed, but check the creatinine afterwards.
 
@@ -586,7 +665,7 @@ Reserve revascularization for failed medical therapy, drug intolerance, a GFR fa
 
 Angioplasty at the origin needs a **stent**. Reserve surgery for complex anatomy or failed angioplasty.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278</a>, <a href="?chapter=83#p1288">1288–1289</a>; Harrison 22e, pp. 2139, 2152</p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1287">Hazzard p. 1287</a>; <a href="?chapter=83#p1278">Hazzard pp. 1278</a>, <a href="?chapter=83#p1288">1288–1289</a>; Harrison 22e, pp. 2139, 2152</p>
 
 ## How common it is, and what aging does to the kidney
 

@@ -276,7 +276,8 @@ window.HazzardSections = (() => {
       name.textContent = row.title;
       const isHe = copyLang === 'he' || /^[^A-Za-z]*[\u05d0-\u05ea]/.test(row.title);
       button.type = 'button';
-      button.dir = isHe ? 'rtl' : 'auto';
+      // A Hebrew title that begins with Latin letters still reads from the right.
+      button.dir = name.dir = isHe ? 'rtl' : 'auto';
       item.dir = isHe ? 'rtl' : 'auto';
       button.dataset.jump = row.heading.id;
        button.className = 'reader-section-link';

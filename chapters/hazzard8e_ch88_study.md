@@ -18,6 +18,17 @@ ASCO, NCCN and the geriatric society SIOG recommend a CGA in all older patients 
 
 A good **Eastern Cooperative Oncology Group (ECOG)** performance status (0 = perfect health to 5 = death) is not enough to call a patient fit. The CGA can still uncover a risk of falls, cognitive impairment, malnutrition or too many drugs. It also covers function, other diseases, mood, social problems and geriatric syndromes.
 
+**The ECOG performance status**
+
+| Grade | What he can do |
+|---|---|
+| **0** | Fully active, as before the disease |
+| **1** | No strenuous effort, but he walks and does light work |
+| **2** | Cares for himself but cannot work. Up more than half of the waking hours |
+| **3** | Only limited self-care. In bed or a chair more than half of the waking hours |
+| **4** | Completely disabled, always in bed or a chair |
+| **5** | Dead |
+
 Limited self-care and spending more than half the waking day in bed or a chair indicate ECOG 3. When cure is not possible, only ECOG 0 to 2 is generally considered suitable for cancer treatment, so ECOG 3 favors supportive care<span class="study-source-link"> (Harrison 22e, pp. 503 and 558)</span>.
 
 **Findings to recognize**
@@ -42,6 +53,16 @@ A positive screen shows who is likely to benefit from the full assessment. A neg
 
 To estimate chemotherapy toxicity, use CARG or CRASH instead<span class="study-source-link"> (ASCO, 2018)</span>.
 
+**CARG** adds up points from 0 to 19 for age, the tumor and its drugs, blood tests, and findings of the geriatric assessment.
+
+**The grades of toxicity**
+
+- **1:** needs no treatment.
+- **2:** may need treatment of the symptoms, but does not threaten life.
+- **3:** can threaten life when it is not treated.
+- **4:** threatens life.
+- **5:** he dies of it.
+
 **Risk of severe toxicity from chemotherapy**
 
 | Score | What it predicts | The risk |
@@ -60,6 +81,19 @@ Acting on the findings can make severe toxicity rarer:
 
 All along, go back to the goals of the patient and the caregiver.
 
+**What has aged in the patient, and what it matters for**
+
+| What has aged | It matters for |
+|---|---|
+| **Heart and lungs:** lower cardiac output and oxygen uptake at maximal effort, less elasticity | Surgery. Cardiotoxic and pulmonary toxic drugs |
+| **Skin:** impaired wound healing | Surgery |
+| **Brain:** lower weight and blood flow | Communication with the patient. Neurotoxic drugs |
+| **Taste, smell and saliva:** reduced | Nutrition. Radiation |
+| **Bone marrow:** weaker response under stress | Chemotherapy and radiation |
+| **Immune system:** weaker response | Infection |
+| **Body composition:** less lean mass, more fat | Distribution of drugs |
+| **Liver and kidneys:** a smaller liver with less blood flow, a lower GFR | Hepatic metabolism and renal excretion of drugs |
+
 **In Israel**, the assessment is in the health basket. Reasons to refer include recurrent falls, a new unexplained decline in function, six or more regular drugs and repeated admissions<span class="study-source-link"> (Ministry of Health, 2023)</span>.
 
 ### If surgery is planned
@@ -70,7 +104,7 @@ In one retrospective cohort from age 75, adjusted 90-day mortality was 4.3% with
 
 After losing more than 10% to 15% of weight within 6 months, give nutrition before surgery, even if this postpones it. Consider 10 to 14 days, by mouth or tube rather than by vein whenever feasible<span class="study-source-link"> (ESPEN, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1382">Hazzard p. 1382</a>, <a href="?chapter=88#p1387">1387–1389</a>, <a href="?chapter=88#p1393">1393</a>, <a href="?chapter=8#p122">Ch. 8 pp. 122–123</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a>, <a href="?chapter=89#p1403">Ch. 89 p. 1403</a>; Harrison 22e, pp. 503, 557–558; ASCO geriatric oncology guidelines, 2018 and 2023; ASCO palliative care guideline, 2024; Hurria et al. J Clin Oncol 2011; Extermann et al. Cancer 2012; Mohile et al. Lancet 2021 (GAP70+ trial); Li et al. JAMA Oncol 2021 (GAIN trial); Shahrokni et al. JAMA Netw Open 2020; ESPEN clinical nutrition in surgery guideline, 2025; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">Ministry of Health, geriatric consultation, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1382">Hazzard p. 1382</a>, <a href="?chapter=88#p1387">1387–1389</a>, <a href="?chapter=88#p1393">1393</a>, <a href="?chapter=8#p122">Ch. 8 pp. 122–123</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a>, <a href="?chapter=89#p1403">Ch. 89 p. 1403</a>; Harrison 22e, pp. 503, 555, 557–558; ASCO geriatric oncology guidelines, 2018 and 2023; ASCO palliative care guideline, 2024; Hurria et al. J Clin Oncol 2011; Extermann et al. Cancer 2012; Mohile et al. Lancet 2021 (GAP70+ trial); Li et al. JAMA Oncol 2021 (GAIN trial); Shahrokni et al. JAMA Netw Open 2020; ESPEN clinical nutrition in surgery guideline, 2025; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">Ministry of Health, geriatric consultation, 2023</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4">Asked 1x · 2022</a></p>
 
 ## Still nauseated, constipated or eating little
@@ -132,7 +166,7 @@ Before diagnosing depression, exclude medical mimics. Check TSH, vitamin B₁₂
 
 ## Tired or in pain, and when to bring in palliative care
 
-**Palliative care** relieves symptoms of cancer and its treatment, alongside active treatment. Refer patients with an advanced solid tumor or hematologic malignancy early<span class="study-source-link"> (ASCO, 2024)</span>. Early palliative care can improve **survival** as well as quality of life (<a href="?chapter=67s&amp;focus=full">Palliative care</a>).
+**Palliative care** relieves symptoms of cancer and its treatment, alongside active treatment. Refer patients with an advanced solid tumor or hematologic malignancy early<span class="study-source-link"> (ASCO, 2024)</span>. Early palliative care can improve **survival** as well as quality of life (<a href="?chapter=67s&amp;focus=full">Palliative care</a>). In one trial 63% lived a year when it started early, against 48% when it started later.
 
 Older adults often underreport symptoms, so ask early and routinely. Asking and treating can lengthen survival by “upwards of 5 months” without changing cancer treatment.
 
@@ -157,7 +191,7 @@ Natural dehydration and ketosis correlate with analgesia, while xerostomia respo
 
 **In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless they cause suffering or harm.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, p. 1723; ASCO palliative care guideline, 2024; Temel et al., N Engl J Med 2010 (early palliative care in lung cancer); ASCO and Society for Integrative Oncology cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Israel Dying Patient Law, 2005, sections 16 and 17</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, p. 1723; ASCO palliative care guideline, 2024; Temel et al., N Engl J Med 2010 (early palliative care in lung cancer); ASCO and Society for Integrative Oncology cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Israel Dying Patient Law, 2005, sections 16 and 17; Bakitas et al., ENABLE III, 2015</p>
 
 ## Which cancer, which risk, and how it behaves in old age
 
@@ -248,6 +282,8 @@ ADT causes anemia, not polycythemia. It is **not a cure**, although measurable d
 
 ### Breast cancer
 
+About 70% to 80% of the breast tumors in older patients are **ER-positive**. So tamoxifen and aromatase inhibitors are used widely.
+
 Tamoxifen increases thromboembolism and stroke risk. Use caution in patients with severe venous insufficiency, hypertension, or atrial fibrillation.
 
 The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the risk of osteoporosis and fractures. Assess her fracture risk, and recommend exercise, calcium and vitamin D.
@@ -292,6 +328,9 @@ In an immunocompromised patient, white plaques that scrape off, with painful swa
 | Non-small-cell lung | No elective nodal irradiation. |
 | Intermediate-risk prostate | **4 to 6 months** of hormonal therapy plus external-beam radiotherapy may be an option. |
 | Primary brain tumors | Shorter postoperative radiotherapy after maximal debulking gives equal survival. |
+| Early lung cancer or pancreatic cancer that cannot be operated | Stereotactic body radiotherapy (SBRT) is an option. |
+| Rectal | A short course is an alternative to chemotherapy with radiation, when he has no other serious disease. |
+| A few brain metastases | Stereotactic radiotherapy instead of the whole brain. |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1389">Hazzard p. 1389</a>; Harrison 22e, pp. 554, 596, 753–756, 1723, 2513; Wang et al., radiation-induced bladder injury guideline, 2024; Infectious Diseases Society of America candidiasis guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d41070f456b3c0fbf7f70a1,mcq-898666baf9496c7d8416520f">Asked 2x · 2023, 2022</a></p>
@@ -299,6 +338,10 @@ In an immunocompromised patient, white plaques that scrape off, with painful swa
 ## Chemotherapy: the dose, and what to watch
 
 Dose drugs like methotrexate, bleomycin, cisplatin and ifosfamide by **creatinine clearance**, not creatinine alone, because older adults have less muscle.
+
+**Oral cancer drugs** are absorbed adequately in old age, although the stomach empties more slowly. But check whether he also takes an H2 blocker, an antacid or a proton pump inhibitor.
+
+**Targeted tablets**, such as tyrosine kinase inhibitors, may clash with his other drugs, because both go through cytochrome P450. Check the whole list.
 
 With muscle wasting and high-dose glucocorticoids, creatinine and cystatin C can both mislead. If cisplatin depends on the result, measure filtration, for example by iohexol clearance<span class="study-source-link"> (KDIGO, 2024)</span>.
 
@@ -319,6 +362,7 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 **At home, with antibiotics by mouth, only when all of this holds:**
 
 - The neutropenia will last 7 days or less, and the MASCC score is above 21.
+- **MASCC** gives at most 26 points, and more is safer: few symptoms (5), no low blood pressure (5), no COPD (4), a solid tumor or no earlier fungal infection (4), no dehydration (3), falling ill at home (3) and age below 60 (2).
 - ECOG 0 or 1, temperature below 39 °C, no dehydration, no COPD, no diabetes.
 - He is fully conscious, takes his tablets, and had no fluoroquinolone as prevention.
 - He is not alone, answers the phone, is seen every day, and a cancer center is within 1 hour.
@@ -331,13 +375,17 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 | Taxane | Numb feet | If painful: duloxetine<span class="study-source-link"> (ASCO, 2020)</span>.<br>Falls: balance exercise reduces them<span class="study-source-link"> (<a href="?chapter=43">chapter 43</a>)</span>. |
 | Capecitabine | Red, swollen, painful hands (moderate) | Pause until almost clear, then give the same dose.<br>Second episode: 75%<br>Third: 50%<br>Fourth: stop<span class="study-source-link"> (label)</span>. |
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=43#p641">Ch. 43 p. 641</a>; Harrison 22e, pp. 564–565, 580; KDIGO CKD guideline, 2024; methotrexate label (FDA), 2025; Herceptin (trastuzumab) label (EMA), 2025; ASCO chemotherapy-induced peripheral neuropathy guideline, 2020; capecitabine label (FDA), 2026; febrile neutropenia guideline of the German infectious diseases working party (AGIHO), 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=43#p641">Ch. 43 p. 641</a>; Harrison 22e, pp. 564–565, 580; KDIGO CKD guideline, 2024; methotrexate label (FDA), 2025; Herceptin (trastuzumab) label (EMA), 2025; ASCO chemotherapy-induced peripheral neuropathy guideline, 2020; capecitabine label (FDA), 2026; febrile neutropenia guideline of the German infectious diseases working party (AGIHO), 2025; IDSA guideline on neutropenic patients with cancer, 2010</p>
 
 ## Immunotherapy and transplantation
 
 In an unresectable or metastatic solid tumor, deficient DNA mismatch repair can make pembrolizumab an option after progression on prior treatment when no satisfactory alternative remains<span class="study-source-link"> (Harrison 22e, p. 560; Keytruda Qlex label)</span>.
 
 Checkpoint inhibitors can harm almost any organ. Severe events are no more frequent in older adults, but survival after them is worse. Some severe events need high-dose glucocorticoids and admission. Thyroid disease and new diabetes generally do not: replace the hormone.
+
+**What they are:** antibodies such as pembrolizumab, nivolumab, ipilimumab and atezolizumab, which free the T cells to attack the tumor.
+
+**What they inflame:** bowel, lung, liver, skin, thyroid, joints, heart muscle and pituitary.
 
 **Heart.** For checkpoint inhibitor myocarditis, stop the drug immediately and do not restart it after recovery. Give high-dose glucocorticoids promptly<span class="study-source-link"> (Harrison 22e, p. 754)</span>. Cardiac MRI can be normal.
 
@@ -347,7 +395,7 @@ Checkpoint inhibitors can harm almost any organ. Severe events are no more frequ
 
 **Blinatumomab.** Worsening handwriting during blinatumomab infusion can be the first sign of neurotoxicity. Pause the infusion and assess urgently whether glucocorticoids are needed<span class="study-source-link"> (Harrison 22e, p. 559)</span>.
 
-**Transplantation.** Reduced-intensity conditioning lowered mortality and removed the age limit of 50 for allogeneic transplantation. Delirium occurs in up to 50% of recipients.
+**Transplantation.** Reduced-intensity conditioning lowered mortality and removed the age limit of 50 for allogeneic transplantation. Delirium occurs in up to 50% of recipients. Transplantation of his own stem cells (autologous), for lymphoma or myeloma, has been done in fit patients above 70.
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard p. 1391</a>; Harrison 22e, pp. 559–560, 754; SITC immune checkpoint inhibitor adverse events guideline, 2021; Keytruda Qlex (pembrolizumab) label (FDA), 2026</p>
 
@@ -355,11 +403,21 @@ Checkpoint inhibitors can harm almost any organ. Severe events are no more frequ
 
 Age is the single most important risk factor for developing cancer. According to the Israeli Ministry of Health (MoH), about **60%** of cancers occur after age 65 (MoH, "Cancer in older women and men" page, 09.10.2024).
 
+**Seven possible reasons why cancer is more common with age**
+
+- **Longer exposure** to carcinogens: a cancer needs many steps, and these take time.
+- **Susceptibility:** aging cells may react more to carcinogens, but the data contradict each other.
+- **DNA repair** works less well in old cells.
+- **Oncogenes** may become more active, and **tumor-suppressor genes** less.
+- **Telomeres,** the ends of the chromosomes, lose about 1% a year from age 30. This may lead to genetic instability.
+- **Senescent cells** no longer divide, but they cause inflammation around them, and this can promote a tumor.
+- **Immune surveillance** is weaker. In humans the evidence is mostly circumstantial.
+
 **Five-year survival** declines with age for most cancers, possibly because of other diseases and poorer tolerance of treatment.
 
 Frailty and heart disease are described in some survivors, mostly of childhood cancer. Caregiver burden goes with more deaths and admissions of the patient.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381</a>, <a href="?chapter=88#p1393">1393</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381</a>, <a href="?chapter=88#p1393">1393</a>; <a href="?chapter=88#p1383">Hazzard pp. 1383</a>, <a href="?chapter=88#p1384">1384</a></p>
 
 ## Book quirks
 
@@ -390,7 +448,7 @@ Frailty and heart disease are described in some survivors, mostly of childhood c
 | Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Without a bone density: 2 or more risk factors. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
 | Asking about symptoms | Routine assessment and treatment can lengthen survival by upwards of 5 months. | <span class="study-source-link"><a href="?chapter=88#p1391">p. 1391</a></span> |
 | How common depression is with cancer | 17% to 25% have it, most often with lung cancer and in older patients.<br>Check thyroid, vitamin B12, calcium and liver tests first. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Cancer pain and fatigue | Pain: 50% to 90% of patients with advanced disease.<br>Fatigue: 40% to 90% during treatment. Exercise helps. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> |
+| Cancer pain and fatigue | Pain: 50% to 90% of patients with advanced disease.<br>Fatigue: 40% to 90% during treatment. Exercise helps.<br>Fatigue after treatment: 19% to 80%. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a>; <a href="?chapter=11#p158">Ch. 11</a>; <a href="?chapter=90#p1409">Ch. 90</a>; Harrison 22e, pp. 642, 695, 702</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>

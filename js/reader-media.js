@@ -605,6 +605,10 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
       shared.dataset.tableHeadingCopy='';
     }
   }
+  // A table that opens a fold of the same name does not say the name again under it.
+  if(subject!==source&&previous?.matches('.reading-guide > summary')&&sameTitle(previous)&&!subject.matches('[data-marked],:has([data-marked])')){
+    subject.hidden=true;title.removeAttribute('role');title.removeAttribute('aria-level');
+  }
   wrap.prepend(title);
   if(source&&subject!==source){
     source.dataset.tableHeadingCopy='';
@@ -1341,8 +1345,11 @@ function layoutGrid(table){
           // On a Study page a first cell without a bold title or a colon lists equal things, so every line is the row's name.
           if(/s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&!cell.querySelector('.cell-line strong')&&!/:$/.test(tableText(cell.querySelector('.cell-line'))))cell.classList.add('row-name');
           else{const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';}
-        }else if(!cell.querySelector('p,ul,ol'))cell.classList.add('row-name');
-        else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
+        }else if(!cell.querySelector('p,ul,ol')){
+          cell.classList.add('row-name');
+          // "**Zoster** (recombinant)": the name is the bold part, and what stands beside it is plain.
+          if([...cell.children].some(node=>node.matches('strong')&&tableText(node)&&tableText(node)!==text))cell.dataset.rowNameLead='';
+        }else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
       }else if(!parallelList&&rowFields[col]&&!cell.hasAttribute('data-paired-fields')){
         let label=rowFields[col];
         if(number==='5-1'&&/^Age-adjusted ratio/i.test(tableText(row.cells[0]))){

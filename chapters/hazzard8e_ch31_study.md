@@ -194,9 +194,11 @@ Two additional esophageal disorders warrant attention in older adults. **Zenker 
 
 In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
 
+**Pneumatic dilation is only for a patient fit for surgery:** it perforates the esophagus in 1.9%, and a perforation may need surgical repair.
+
 Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a>; Harrison 22e, p. 294 (Zenker diverticulum) and p. 2508 (achalasia); American College of Gastroenterology achalasia guideline (Vaezi et al., 2020).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a>; Harrison 22e, p. 294 (Zenker diverticulum) and p. 2508 (achalasia); American College of Gastroenterology achalasia guideline (Vaezi et al., 2020).; ACG achalasia guideline, 2020</p>
 
 ## Screening, the team, and assessment tools
 

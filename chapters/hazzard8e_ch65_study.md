@@ -139,6 +139,8 @@ Food, housing, safety and critical medicines usually come first: call the social
 | **Severe major depression** | A drug, alone or with psychotherapy. |
 | **Dementia** | The benefit is doubtful: drugs generally do not work. You may try one in clear-cut major depression, but continue it only if the benefit is measurable. |
 
+Ask for his preference. In the largest trial of late-life depression 51% preferred psychotherapy or counseling, and 38% an antidepressant.
+
 **The placebo response is large**, especially in milder depression. The drug may add something only in more severe depression.
 
 If the depression would have passed by itself, the drug gets the credit and is hard to stop.
@@ -167,9 +169,9 @@ Start with an SSRI, but not **paroxetine**.
 | Confusion or large prostate | Avoid **paroxetine**<br>**Exam:** citalopram instead | Anticholinergic: delirium, urinary retention |
 | Long QT | Avoid **citalopram** and escitalopram | QT lengthens with the dose: torsades de pointes. Its QRS complexes grow and shrink. |
 | Tramadol | Avoid SSRIs, **venlafaxine** and **mirtazapine** | Serotonin syndrome |
-| NSAID or anticoagulant | SSRIs with care | Can cause bleeding from the gut |
+| NSAID or anticoagulant | SSRIs with care | Can cause gastrointestinal bleeding |
 | Seizures or psychosis | Avoid **bupropion** | Seizures, but no orthostatic hypotension |
-| High blood pressure | **Venlafaxine** with care | Rises with the dose |
+| Hypertension | **Venlafaxine** with care | Rises with the dose |
 | Low sodium or falls | SSRIs and SNRIs with care | Can worsen both: check **everyone's** sodium at start and dose changes |
 | Kidney failure | **Mirtazapine** allowed, maybe a lower dose | Slower clearance |
 | Sexual side effects | **Mirtazapine**, **bupropion** or **vortioxetine** | Fewer with all three |
@@ -264,6 +266,12 @@ In a **nursing home**, offer choices, meaningful activity and company, and reduc
 About **5%** of older adults have major depression, fewer than in other age groups. It goes with disability, cognitive impairment, harder control of his other diseases and pain, and higher mortality. Poor health deepens the depression in return.
 
 Living alone by choice is no problem in itself. **Isolation** is few contacts, **loneliness** is a feeling. If chronic depression limits his personal and social life, consider regular contact with a **trained volunteer**, added to his drug or psychotherapy<span class="study-source-link"> (NICE, 2022)</span>.
+
+**Act, Belong, Commit** does not replace treatment. It is a simple framework for the clinic:
+
+- **Act:** do something, such as physical activity, reading or a hobby.
+- **Belong:** do something together with other people, such as a book club.
+- **Commit:** do something meaningful, such as volunteer work.
 
 Erikson: midlife sets generativity against stagnation (care). Later life sets ego integrity against despair (wisdom).
 

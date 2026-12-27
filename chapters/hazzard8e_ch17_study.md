@@ -198,7 +198,7 @@ Telemedicine historically served rural or integrated systems for dermatology, op
 | --- | --- |
 | **Intensive care unit (ICU)** | Reduced ICU mortality |
 | **Emergency department (ED)** | Reduced ED length of stay via specialty teleconsultations |
-| **Prehospital emergency medical services (EMS)** | Reduced heart attack mortality |
+| **Prehospital emergency medical services (EMS)** | Reduced mortality from myocardial infarction |
 | **Outpatient specialty care** | Likely improved access and clinical outcomes |
 
 The coronavirus disease 2019 (COVID-19) pandemic rapidly scaled virtual outpatient, primary, and specialty care. It also accelerated virtual delivery within Hospital at Home (HaH) programs.

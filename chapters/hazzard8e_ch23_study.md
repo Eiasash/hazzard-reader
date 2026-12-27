@@ -136,6 +136,13 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 | CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD;<br>misses binge use and cannot distinguish current from past use;<br>CAGE-AID unvalidated in older adults |
 | Multi-substance tools (NIDA Quick Screen V1.0, TAPS, WHO ASSIST) | Any positive screen | Not specifically validated in older adults; cover past-year alcohol, tobacco, prescription misuse, and illicit drugs |
 
+**The four questions of CAGE**
+
+- **C:** Did you ever feel that you should **cut down**?
+- **A:** Were you **annoyed** when people criticized your drinking?
+- **G:** Did you feel **guilty** about it?
+- **E:** Did you need an **eye-opener**, a drink first thing in the morning?
+
 **How to read older-adult alcohol screening thresholds**
 
 - **Lower geriatric cutoffs:** **AUDIT ≥5** (vs ≥8 general adult), **AUDIT-C ≥3**, **MAST-G ≥5** (SMAST-G ≥2), and **CAGE ≥1** flag risky drinking in older adults.
@@ -178,7 +185,7 @@ Several clinical pitfalls further obscure the diagnosis. Clinicians must watch f
 - Withdrawal can be subtle and protracted
 - Appropriately prescribed medications such as benzodiazepines may cause physical dependence without SUD
 
-<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a></p>
+<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a>; Harrison 22e, p. 2629</p>
 
 ## Psychosocial interventions, withdrawal care, and pharmacotherapy
 
@@ -238,7 +245,7 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
 ### Opioid overdose reversal and smoking cessation
-Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>.
+Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
 
 Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services immediately, as intranasal naloxone does not replace emergency medical care<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
 - Daily opioid doses ≥50 morphine milligram equivalents (MME)

@@ -77,7 +77,7 @@ Below 50 kg the infusion is dosed by weight, 15 mg/kg every 6 hours.
 | **Celecoxib** | 100 to 200 mg twice a day | It blocks only COX-2: easier on stomach and platelets. The risk for the heart stays. |
 | **Ibuprofen or naproxen** | Ibuprofen at most 2,400 mg a day, naproxen at most 1,000 mg a day | Not for long-term use |
 | **Meloxicam or diclofenac** | Meloxicam 7.5 to 15 mg a day, diclofenac at most 150 to 200 mg a day | Not for long-term use |
-| **Indomethacin or ketorolac** | **Avoid** | Bleeding from the gut and acute kidney injury |
+| **Indomethacin or ketorolac** | **Avoid** | Gastrointestinal bleeding and acute kidney injury |
 
 Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion. Give no NSAID by mouth with an active peptic ulcer, in symptomatic heart failure or below a creatinine clearance of 30 mL/min. Beside a nonselective NSAID give a proton pump inhibitor. Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
 
@@ -149,7 +149,7 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 
 - **Nausea and drowsiness** usually pass within days. He must not drive until the dose is stable and he is awake.
 - **Constipation** does not pass, so he takes a laxative from the first dose.
-- He must not stop suddenly. Anxiety, sleeplessness and belly pain then are **withdrawal** from physical dependence, not addiction.
+- He must not stop suddenly. Anxiety, sleeplessness and abdominal pain then are **withdrawal** from physical dependence, not addiction.
 - A pure opioid has no highest dose. A combination tablet has one, because of its paracetamol.
 
 **When the opioid does not go well**
@@ -160,8 +160,8 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 | **Sleepy, but without pain** | Lower the dose. |
 | **Pain breaks through now and then** | Add a rescue dose of an immediate-release opioid. |
 | **More pain after each increase** | **Opioid-induced hyperalgesia:** taper the opioid. Add a nonopioid, buprenorphine or an NMDA antagonist. |
-| **Anxious, sleepless or with belly pain after a cut** | Withdrawal: slow down or pause. After a year of use lower it by 10% a month or slower. |
-| **Cannot swallow, and needs more each day** | An opioid under the skin, not a patch |
+| **Anxious, sleepless or with abdominal pain after a cut** | Withdrawal: slow down or pause. After a year of use lower it by 10% a month or slower. |
+| **Cannot swallow, and needs more each day** | A subcutaneous opioid, not a patch |
 | **The pain after surgery has gone** | Taper back to the dose he had before. |
 | **Asks for more because it still hurts** | Pseudoaddiction: his pain is undertreated. |
 
@@ -229,6 +229,8 @@ In Israel, opioids for noncancer pain require a monitoring program that reviews 
 ## How common, and what makes it worse
 
 Chronic pain affects 25% to 75% of older adults, and more in residential care. It goes with falls, disability and cognitive decline. Poor sleep, low mood, fear of moving, loneliness and poverty all make it worse.
+
+Of older patients with chronic pain, 60% to 70% have it at more than one site, and more than 60% have more than one type of pain.
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1057</a>; <a href="?chapter=68#book-table-68-1">Table 68-1</a>; <a href="?chapter=68#book-figure-68-1">Figure 68-1</a>.</p>
 

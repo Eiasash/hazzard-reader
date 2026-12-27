@@ -103,6 +103,10 @@ AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas
 
 With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation, and they may not be aware that a scotoma is present. In intermediate AMD, the antioxidant supplement should contain lutein and zeaxanthin instead of beta-carotene, which nearly doubled the risk of lung cancer<span class="study-source-link"> (AREDS2 report 28, 2022)</span>.
 
+**Wet AMD** is treated with intravitreal anti-VEGF injections. The first injections are monthly, three of them with aflibercept. Then aflibercept 2 mg is given every 8 weeks, aflibercept 8 mg every 12 or 16 weeks, and faricimab up to every 16 weeks.
+
+**Dry AMD with geographic atrophy:** intravitreal pegcetacoplan slows the growth of the lesion, but does not improve visual function.
+
 In diabetic retinopathy, macular edema blurs foveal vision. Retinal hemorrhages and laser photocoagulation create scattered central, midperipheral, and peripheral scotomas. Retinal detachment can cause larger areas of field loss if not reattached, and diabetic retinopathy can progress to total blindness.
 
 Clinical hallmarks include **fluctuating vision** and sudden hemorrhage. Patients describe sudden bleeding as smoky vision, a dropped veil, or black and red strings.
@@ -134,7 +138,7 @@ Brain injury also causes higher-order cortical deficits beyond field cuts. These
 
 Undetected visual deficits often make patients fail visual cognitive or motor tests. Those failures can mask their true rehabilitation potential.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022)</p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA and LUCERNE, 2022; PULSAR, 2024; OAKS and DERBY, 2023</p>
 
 ## Geriatrician's role, referral criteria, and assessments
 

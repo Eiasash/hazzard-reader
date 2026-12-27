@@ -118,6 +118,7 @@ B-type natriuretic peptide (BNP) or its fragment NT-proBNP is the single most us
 | BNP **below 100** | Heart failure is much less likely, if the patient is not obese. |
 | BNP **above 500** | Active heart failure is very likely, if the clinical picture fits. |
 | NT-proBNP below 300 in acute dyspnea | Heart failure is unlikely<span class="study-source-link"> (ESC, 2026)</span>. |
+| NT-proBNP in acute dyspnea:<br>under age 50 above **450**<br>at 50–74 above **900**<br>over age 74 above **1800** | Heart failure is likely<span class="study-source-link"> (ESC, 2026)</span>. |
 | NT-proBNP in an outpatient:<br>125 or more below age 50<br>250 or more at 50–74<br>500 or more from 75 | Heart failure is likely<span class="study-source-link"> (ESC, 2026)</span>. |
 
 Levels **rise with declining renal function**, advancing age (especially in women) and worsening anemia. Atrial fibrillation raises them too<span class="study-source-link"> (ESC, 2026)</span>. As a result, an elevated natriuretic peptide level loses specificity for HF with advancing age.
@@ -153,7 +154,7 @@ Angiography and the stress test are for patients who could undergo revasculariza
 
 Weigh each test against the patient's other diseases, disability and goals. In a frail patient with severe diabetic nephropathy, angiography can lead to dialysis.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds); <a href="?chapter=76#p1181">Hazzard p. 1181</a>; Harrison 22e, p. 1982</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 1982, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds); <a href="?chapter=76#p1181">Hazzard p. 1181</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-551b3101ea16a79edb40dc20,mcq-1464838102c98ff3a34184c7,mcq-b2813530d13478a3f7078dae">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## What set it off
@@ -591,7 +592,7 @@ Check the pulse during activity, not only at rest.
 | **Beta blocker** | There was no benefit at an ejection fraction of 50% or more. | Give or continue it for another reason: angina, prior myocardial infarction or atrial fibrillation. Weigh a slow pulse and conduction disease. |
 | **ARB** | Candesartan left mortality unchanged. Hazzard's text counts fewer heart failure admissions, but its table shows no significant fall. | It is reasonable for preventing heart failure admissions. |
 | **MRA (spironolactone)** | Admissions for heart failure fell by 17%.<br>Total mortality and admissions for any cause did not change.<br>A later analysis of the patients from the Americas alone found fewer cardiovascular deaths. | It may help. |
-| **ACE inhibitor** | Perindopril lowered heart failure admissions and improved functional class and exercise tolerance in the first year.<br>Mortality did not fall significantly. | It may be reasonable, especially with high blood pressure or diabetes. |
+| **ACE inhibitor** | Perindopril lowered heart failure admissions and improved functional class and exercise tolerance in the first year.<br>Mortality did not fall significantly. | It may be reasonable, especially with hypertension or diabetes. |
 | **Sacubitril/valsartan** | Heart failure admissions and cardiovascular deaths together did not fall significantly. | It may help women and patients with an ejection fraction of 40% to 50%. |
 | **Long-acting nitrate** | Isosorbide mononitrate did not improve quality of life or exercise capacity, and might reduce activity. | Not routinely. With a diuretic, it may relieve congestion, particularly orthopnea. |
 
@@ -667,7 +668,7 @@ For refractory HFrEF, a left ventricular assist device (LVAD) improves symptoms,
 
 A palliative care consultation on the goals of care is part of the evaluation for an LVAD. Advanced comorbidity or frailty may make a patient unsuitable. Older recipients face higher gastrointestinal bleeding risk. Infection, stroke and pump thrombosis can also occur.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, p. 1999; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=76#p1171">Hazzard p. 1171</a>; <a href="?chapter=75#p1158">Ch. 75 p. 1158</a>; Harrison 22e, p. 2054</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, pp. 1999, 2054; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=76#p1171">Hazzard p. 1171</a>; <a href="?chapter=75#p1158">Ch. 75 p. 1158</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-78efef2ee60d19f031350bbc,mcq-61c1dacfc6182349c975f40d,mcq-eb45fa8e6fd33a1b05b2b1d4">Asked 3x · 2025, 2024, 2020</a></p>
 
 ## Prognosis and talking about it
@@ -764,7 +765,7 @@ Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes af
 |---|---|---|
 | Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an angiotensin-converting enzyme (ACE) inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
 | Heart failure (HF) with preserved ejection fraction (HFpEF) | Empagliflozin lowered cardiovascular death or HF admission (hazard ratio 0.79), mainly the admissions.<br>No drug trial significantly cut all-cause mortality alone, except tafamidis in transthyretin amyloidosis. | <span class="study-source-link"><a href="?chapter=76#p1186">p. 1186</a>, <a href="?chapter=76#p1188">p. 1188</a></span> · <span class="exam-chip">2024, 2022</span> |
-| B-type natriuretic peptide (BNP) | Below 100 pg/mL in a nonobese patient, active HF is much less likely.<br>Above 500 pg/mL, it is very likely if the clinical picture fits. | <span class="study-source-link"><a href="?chapter=76#p1174">p. 1174</a></span> |
+| B-type natriuretic peptide (BNP) | Below 100 pg/mL in a nonobese patient, active HF is much less likely.<br>Above 500 pg/mL, it is very likely if the clinical picture fits.<br>NT-proBNP in acute dyspnea over age 74: heart failure is likely above 1800 pg/mL and unlikely below 300. | <span class="study-source-link"><a href="?chapter=76#p1174">p. 1174</a></span> |
 | Assist device or transplant: the age limit | A left ventricular assist device (LVAD) helps selected patients even in their 70s and early 80s.<br>Most centers do not transplant above age 70 to 75. | <span class="study-source-link"><a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2025, 2020</span> |
 | Biventricular pacing (CRT) | Cardiac resynchronization therapy: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
 | Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |
