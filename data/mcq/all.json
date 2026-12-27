@@ -107127,7 +107127,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Give hypertonic saline in boluses now for the seizure. Aim for an initial rise of 4 to 6 mmol/L within a few hours.**\n\n**A. Isotonic saline until urine studies return.** Isotonic saline can treat hypovolemia but the seizure calls for urgent hypertonic correction regardless of the pending cause.\n**B. Fluid restriction until volume status is clear.** Restriction with a loop diuretic can help in fluid overload. Restriction alone acts too slowly for a seizure.\n**C. Hypertonic saline to reach 116 to 118 mmol/L.** Starting from 112 mmol/L, this range addresses the immediate neurological danger without exhausting the daily limit.\n**D. Hypertonic saline for a rise to 120 to 122 mmol/L.** An immediate rise of 8 to 10 mmol/L leaves no safety margin. A further 5 mmol/L after an initial 5 is reserved for persistent severe symptoms when onset is clearly under 48 hours.\n\nTrap: A target of 120 to 122 mmol/L confuses the initial aim with a ceiling. Malnutrition limits correction to 8 mmol/L in any 24 hours, below the usual first-day limit of 10.\n\nReference · Hazzard 8e, Ch. 39, p. 587 and Sterns et al., Clin J Am Soc Nephrol 2024, Practice Guidelines, and Kamel et al., Managing hyponatremia 2026, Patients with severe symptoms and Controversy regarding hyponatremia correction rates.",
+    "explanation": "**Give hypertonic saline in boluses now for the seizure. Aim for an initial rise of 4 to 6 mmol/L within a few hours.**\n\n**A. Isotonic saline until urine studies return.** Isotonic saline can treat hypovolemia but the seizure calls for urgent hypertonic correction regardless of the pending cause.\n**B. Fluid restriction until volume status is clear.** Restriction with a loop diuretic can help in fluid overload. Restriction alone acts too slowly for a seizure.\n**C. Hypertonic saline to reach 116 to 118 mmol/L.** Starting from 112 mmol/L, this range addresses the immediate neurological danger without exhausting the daily limit.\n**D. Hypertonic saline for a rise to 120 to 122 mmol/L.** An immediate rise of 8 to 10 mmol/L uses up the whole first day at once, or passes it. After the first 5 mmol/L the European guideline allows a second 5 only when severe symptoms persist and the onset is clearly under 48 hours, and here it is unknown.\n\nTrap: It is tempting to aim for 120 to 122 mmol/L, because a rise of 8 mmol/L is the well-known number. But 8 mmol/L is a ceiling and not the goal, and in malnutrition it holds for any 24 hours, because a faster rise can cause osmotic demyelination.\n\nReference · Hazzard 8e, Ch. 39, p. 587 and Sterns et al., Clin J Am Soc Nephrol 2024, Practice Guidelines, and Kamel et al., Managing hyponatremia 2026, Patients with severe symptoms and Controversy regarding hyponatremia correction rates.",
     "ref": "Hazzard 8e, Ch. 39, p. 587 and Sterns et al., Clin J Am Soc Nephrol 2024, Practice Guidelines, and Kamel et al., Managing hyponatremia 2026, Patients with severe symptoms and Controversy regarding hyponatremia correction rates",
     "images": [],
     "topic": 69,
@@ -107170,7 +107170,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypertonic saline for a rise to 120 to 122 mmol/L.** An immediate rise of 8 to 10 mmol/L leaves no safety margin. A further 5 mmol/L after an initial 5 is reserved for persistent severe symptoms when onset is clearly under 48 hours."
+          "body": ". Hypertonic saline for a rise to 120 to 122 mmol/L.** An immediate rise of 8 to 10 mmol/L uses up the whole first day at once, or passes it. After the first 5 mmol/L the European guideline allows a second 5 only when severe symptoms persist and the onset is clearly under 48 hours, and here it is unknown."
         }
       ]
     ],
@@ -107199,7 +107199,7 @@
         ]
       },
       {
-        "text": "\nTrap: A target of 120 to 122 mmol/L confuses the initial aim with a ceiling. Malnutrition limits correction to 8 mmol/L in any 24 hours, below the usual first-day limit of 10.\n\nReference · Hazzard 8e, Ch. 39, p. 587 and Sterns et al., Clin J Am Soc Nephrol 2024, Practice Guidelines, and Kamel et al., Managing hyponatremia 2026, Patients with severe symptoms and Controversy regarding hyponatremia correction rates."
+        "text": "\nTrap: It is tempting to aim for 120 to 122 mmol/L, because a rise of 8 mmol/L is the well-known number. But 8 mmol/L is a ceiling and not the goal, and in malnutrition it holds for any 24 hours, because a faster rise can cause osmotic demyelination.\n\nReference · Hazzard 8e, Ch. 39, p. 587 and Sterns et al., Clin J Am Soc Nephrol 2024, Practice Guidelines, and Kamel et al., Managing hyponatremia 2026, Patients with severe symptoms and Controversy regarding hyponatremia correction rates."
       }
     ]
   },
@@ -178893,7 +178893,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A large urinary glucose load causes osmotic diuresis. Water losses can exceed replacement despite a urine osmolality above 300 mOsm/kg.**\n\n**A. Renal loss from osmotic diuresis.** Polyuria with glycosuria and urine osmolality between 300 and 800 mOsm/kg fits solute-driven water loss.\n**B. Osmotic movement of water out of cells.** Extracellular glucose draws water from cells, which dilutes serum sodium and opposes the rise seen here.\n**C. Reduced thirst with intact conservation.** Effective conservation would yield less than 500 mL/day with urine osmolality above 800 mOsm/kg. He passes 4 L.\n**D. Complete loss of vasopressin secretion.** Complete diabetes insipidus generally produces urine below 300 mOsm/kg, much more dilute than his 520.\n\nTrap: Movement of water out of cells explains a fall in measured sodium during hyperglycemia, but his sodium is already high.\n\nReference · Hazzard 8e, Ch. 39, pp. 586, 588 and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach.",
+    "explanation": "**A large urinary glucose load causes osmotic diuresis. Water losses can exceed replacement despite a urine osmolality above 300 mOsm/kg.**\n\n**A. Renal loss from osmotic diuresis.** Polyuria with glycosuria and urine osmolality between 300 and 800 mOsm/kg fits solute-driven water loss.\n**B. Osmotic movement of water out of cells.** Extracellular glucose draws water from cells, which dilutes serum sodium and opposes the rise seen here.\n**C. Reduced thirst with intact conservation.** Kidneys that save water pass little urine, with an osmolality above 600 mOsm/kg. He passes 4 L a day at only 520 mOsm/kg, so his kidneys are losing water. Poor access to water adds to it and would explain it alone with little, concentrated urine.\n**D. Complete loss of vasopressin secretion.** Complete diabetes insipidus generally produces urine below 300 mOsm/kg, much more dilute than his 520.\n\nTrap: Movement of water out of cells explains a fall in measured sodium during hyperglycemia, but his sodium is already high.\n\nReference · Hazzard 8e, Ch. 39, pp. 586, 588 and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach.",
     "ref": "Hazzard 8e, Ch. 39, pp. 586, 588 and Yun et al., Evaluation and Management of Hypernatremia in Adults 2023, Diagnostic Approach",
     "images": [],
     "topic": 69,
@@ -178928,7 +178928,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced thirst with intact conservation.** Effective conservation would yield less than 500 mL/day with urine osmolality above 800 mOsm/kg. He passes 4 L."
+          "body": ". Reduced thirst with intact conservation.** Kidneys that save water pass little urine, with an osmolality above 600 mOsm/kg. He passes 4 L a day at only 520 mOsm/kg, so his kidneys are losing water. Poor access to water adds to it and would explain it alone with little, concentrated urine."
         }
       ],
       [
@@ -493993,7 +493993,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**His urine sodium of 12 mmol/L is below 30 mmol/L, which may indicate total body sodium depletion even though his plasma sodium is normal. He is losing the salt through his ileostomy.**\n\n**A. Cardiac fluid overload.** Fluid overload would show as peripheral and pulmonary edema, and neither is reported. He loses 2 L daily through his ileostomy, and gastrointestinal losses like this cause volume depletion.\n**B. Adrenal salt wasting.** In adrenal insufficiency the kidneys lose salt and the urine sodium is relatively high, but at 12 mmol/L his is low. Think of it in a patient with repeated episodes of fatigue and hypotension that respond to parenteral saline.\n**C. Hypertonic dehydration.** Hypertonic dehydration generally comes from a loss of water that raises the plasma sodium, but at 138 mmol/L his is normal. It would fit if his sodium were high and he could not get fluids for himself, for example after a stroke.\n**D. Intestinal salt losses.** His kidneys are holding back salt, and the urine value can be trusted because his kidney function is normal and he takes no diuretics. Treat the depletion with sodium, given orally, parenterally or both.\n\nTrap: It is tempting to call this hypertonic dehydration, because he loses 2 L daily and feels weak. But his plasma sodium is normal and his urine sodium is low, so he has lost salt together with the water and needs both replaced.\n\nReference · Hazzard 8e, Ch. 29, pp. 400, 401 and Hazzard 8e, Ch. 39, pp. 587 through 589, and NICE CG174, recommendation 1.2.4.",
+    "explanation": "**His urine sodium of 12 mmol/L is low (20 mmol/L or less), so he lacks salt even though his plasma sodium is normal. He is losing the salt through his ileostomy.**\n\n**A. Cardiac fluid overload.** Fluid overload would show as peripheral and pulmonary edema, and neither is reported. He loses 2 L daily through his ileostomy, and gastrointestinal losses like this cause volume depletion.\n**B. Adrenal salt wasting.** In adrenal insufficiency the kidneys lose salt and the urine sodium is relatively high, but at 12 mmol/L his is low. Think of it in a patient with repeated episodes of fatigue and hypotension that respond to parenteral saline.\n**C. Hypertonic dehydration.** Hypertonic dehydration generally comes from a loss of water that raises the plasma sodium, but at 138 mmol/L his is normal. It would fit if his sodium were high and he could not get fluids for himself, for example after a stroke.\n**D. Intestinal salt losses.** His kidneys are holding back salt, and the urine value can be trusted because his kidney function is normal and he takes no diuretics. Treat the depletion with sodium, given orally, parenterally or both.\n\nTrap: It is tempting to call this hypertonic dehydration, because he loses 2 L daily and feels weak. But his plasma sodium is normal and his urine sodium is low, so he has lost salt together with the water and needs both replaced.\n\nReference · Hazzard 8e, Ch. 29, pp. 400, 401 and Hazzard 8e, Ch. 39, pp. 587 through 589, and NICE CG174, recommendation 1.2.4.",
     "ref": "Hazzard 8e, Ch. 29, pp. 400, 401 and Hazzard 8e, Ch. 39, pp. 587 through 589, and NICE CG174, recommendation 1.2.4",
     "images": [],
     "topic": 69,
@@ -494041,7 +494041,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**His urine sodium of 12 mmol/L is below 30 mmol/L, which may indicate total body sodium depletion even though his plasma sodium is normal. He is losing the salt through his ileostomy.**\n"
+        "text": "**His urine sodium of 12 mmol/L is low (20 mmol/L or less), so he lacks salt even though his plasma sodium is normal. He is losing the salt through his ileostomy.**\n"
       },
       {
         "options": [
@@ -526150,7 +526150,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Slow the dextrose infusion now. Correcting hypernatremia this rapidly after days of water loss risks cerebral edema.**\n\n**A. Continue at the same rate.** The same rate would be right if sodium had fallen by about 5 mEq/L in twelve hours.\n**B. Speed it up.** A faster rate would fit if sodium had not moved and she were still drowsy.\n**C. Slow it down.** Her sodium has fallen by 16 mEq/L in twelve hours, already beyond the intended 8 to 10 mEq/L in 24 hours. Recheck sodium every few hours.\n**D. Change it to 0.9% saline.** Saline restores the circulation. It would fit if she had a fast pulse and low blood pressure.\n\nTrap: Improved alertness can make the same rate seem safe. Compare the fall in sodium with the daily limit.\n\nReference · Hazzard 8e, Ch. 39, p. 588 and Harrison 22e, Ch. 56, p. 353.",
+    "explanation": "**Slow the dextrose infusion now. Correcting hypernatremia this rapidly after days of water loss risks cerebral edema.**\n\n**A. Continue at the same rate.** The same rate would be right if sodium had fallen by about 5 mEq/L in twelve hours.\n**B. Speed it up.** A faster rate would fit if sodium had not moved and she were still drowsy.\n**C. Slow it down.** Her sodium has fallen by 16 mEq/L in twelve hours, already beyond the intended 8 to 10 mEq/L in 24 hours. Slow the infusion until it only replaces the water she still loses, and recheck the sodium every few hours.\n**D. Change it to 0.9% saline.** Saline restores the circulation, but her blood pressure is 128/76 mm Hg. A high sodium that fell too fast does not have to be raised again.\n\nTrap: Improved alertness can make the same rate seem safe. Compare the fall in sodium with the daily limit.\n\nReference · Hazzard 8e, Ch. 39, p. 588 and Harrison 22e, Ch. 56, pp. 351, 353.",
     "ref": "Hazzard 8e, Ch. 39, p. 588 and Harrison 22e, Ch. 56, p. 353",
     "images": [],
     "topic": 69,
@@ -526186,14 +526186,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slow it down.** Her sodium has fallen by 16 mEq/L in twelve hours, already beyond the intended 8 to 10 mEq/L in 24 hours. Recheck sodium every few hours."
+          "body": ". Slow it down.** Her sodium has fallen by 16 mEq/L in twelve hours, already beyond the intended 8 to 10 mEq/L in 24 hours. Slow the infusion until it only replaces the water she still loses, and recheck the sodium every few hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Change it to 0.9% saline.** Saline restores the circulation. It would fit if she had a fast pulse and low blood pressure."
+          "body": ". Change it to 0.9% saline.** Saline restores the circulation, but her blood pressure is 128/76 mm Hg. A high sodium that fell too fast does not have to be raised again."
         }
       ]
     ],
@@ -526222,7 +526222,7 @@
         ]
       },
       {
-        "text": "\nTrap: Improved alertness can make the same rate seem safe. Compare the fall in sodium with the daily limit.\n\nReference · Hazzard 8e, Ch. 39, p. 588 and Harrison 22e, Ch. 56, p. 353."
+        "text": "\nTrap: Improved alertness can make the same rate seem safe. Compare the fall in sodium with the daily limit.\n\nReference · Hazzard 8e, Ch. 39, p. 588 and Harrison 22e, Ch. 56, pp. 351, 353."
       }
     ],
     "content_changed": true
@@ -617536,7 +617536,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A hypothermic older adult is presumed infected until shown otherwise, so broad-spectrum antibiotics start without waiting for culture results, even when the white cell count is normal.**\n\n**A. Active core rewarming with warm dialysate.** Her temperature of 33.8 °C lies in the mild range of 32 to 35 °C. Insulation and a warm environment generally suffice at that level.\n**B. Broad-spectrum intravenous antibiotics.** A normal white cell count does not exclude infection in a hypothermic older adult. Start antibiotics without waiting for cultures.\n**C. Intravenous dextrose bolus.** Dextrose would treat hypoglycemia, but a glucose of 88 mg/dL does not suggest it.\n**D. Thyroid hormone with steroid cover.** Thyroid hormone with steroid cover can be needed in severe hypothyroidism. Her normal free thyroxine argues against myxedema coma.\n\nTrap: Before choosing thyroid hormone on the strength of a neck scar, check whether the blood tests support severe hormone deficiency.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2.",
+    "explanation": "**A hypothermic older adult is presumed infected until shown otherwise, so broad-spectrum antibiotics start without waiting for culture results, even when the white cell count is normal.**\n\n**A. Active core rewarming with warm dialysate.** Her 33.8 °C is above the limit of 32 °C for warm dialysate. At 32 to 35 °C insulation and a warm room generally suffice. Today a forced-air blanket is added at her age, but not dialysate.\n**B. Broad-spectrum intravenous antibiotics.** A normal white cell count does not exclude infection in a hypothermic older adult. Start antibiotics without waiting for cultures.\n**C. Intravenous dextrose bolus.** Dextrose would treat hypoglycemia, but a glucose of 88 mg/dL does not suggest it.\n**D. Thyroid hormone with steroid cover.** Thyroid hormone with steroid cover can be needed in severe hypothyroidism. Her normal free thyroxine argues against myxedema coma.\n\nTrap: Before choosing thyroid hormone on the strength of a neck scar, check whether the blood tests support severe hormone deficiency.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2; Harrison 22e, p. 3770.",
     "ref": "Hazzard 8e, ch. 39, pp. 583–584, Table 39-2",
     "images": [],
     "topic": 76,
@@ -617549,7 +617549,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Active core rewarming with warm dialysate.** Her temperature of 33.8 °C lies in the mild range of 32 to 35 °C. Insulation and a warm environment generally suffice at that level."
+          "body": ". Active core rewarming with warm dialysate.** Her 33.8 °C is above the limit of 32 °C for warm dialysate. At 32 to 35 °C insulation and a warm room generally suffice. Today a forced-air blanket is added at her age, but not dialysate."
         }
       ],
       [
@@ -617599,7 +617599,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing thyroid hormone on the strength of a neck scar, check whether the blood tests support severe hormone deficiency.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2."
+        "text": "\nTrap: Before choosing thyroid hormone on the strength of a neck scar, check whether the blood tests support severe hormone deficiency.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584, Table 39-2; Harrison 22e, p. 3770."
       }
     ],
     "sourceChecked": {
