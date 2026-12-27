@@ -5757,7 +5757,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Replace aspirin with apixaban 5 mg twice daily. His age and prior infarction confer substantial stroke risk after atrial fibrillation, despite the return to sinus rhythm.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** Reduced dosing requires at least two criteria among age at least 80 years, weight at most 60 kg and creatinine at least 1.5 mg/dL.\n**B. הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** In a patient on an anticoagulant, aspirin stops 12 months after an infarction. His was 5 years ago, with no new coronary indication.\n**C. הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** The reduced rivaroxaban dose offered here is used at a creatinine clearance of 15 to 49 mL/min, whereas his kidney function is normal.\n**D. המשך טיפול ב ASPIRIN בלבד.** Aspirin alone would leave him without anticoagulation to lower the stroke risk from atrial fibrillation. His CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2.\n\nTrap: The June 2025 paper also credited replacing aspirin with full-dose apixaban despite the previous fall and return to sinus rhythm.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952 and ch. 285, p. 2112; FDA Eliquis prescribing information, section 2.1. June 2025 subspecialty paper, Q74, PDF p. 21 and final key p. 3.",
+    "explanation": "**Replace aspirin with apixaban 5 mg twice daily. His age and prior infarction confer substantial stroke risk after atrial fibrillation, despite the return to sinus rhythm.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** Apixaban 2.5 mg needs two of three (age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher), or in Israel a creatinine clearance of 15 to 29 mL/min. He is 75, weighs 70 kg and has normal kidneys, so nothing lowers his dose. It also keeps the aspirin, which adds bleeding.\n**B. הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** In a patient on an anticoagulant, aspirin stops 12 months after an infarction. His was 5 years ago, with no new coronary indication.\n**C. הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** The reduced rivaroxaban dose offered here is used at a creatinine clearance of 15 to 49 mL/min, whereas his kidney function is normal.\n**D. המשך טיפול ב ASPIRIN בלבד.** Aspirin alone would leave him without anticoagulation to lower the stroke risk from atrial fibrillation. His CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2.\n\nTrap: It is tempting to send him home without an anticoagulant, because the sinus rhythm came back and he has had a fall. But his stroke score is still 3, and in most patients the benefit of an anticoagulant outweighs the bleeding risk.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952 and ch. 285, p. 2112; European Society of Cardiology, acute coronary syndromes guideline, 2023, PDF p. 42; FDA Eliquis prescribing information, section 2.1; Israeli Apixaban Taro physician guide, PDF p. 4.",
     "ref": "Hazzard 7e · p. 1209",
     "images": [],
     "topic": 41,
@@ -5775,7 +5775,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** Reduced dosing requires at least two criteria among age at least 80 years, weight at most 60 kg and creatinine at least 1.5 mg/dL."
+          "body": ". הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** Apixaban 2.5 mg needs two of three (age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher), or in Israel a creatinine clearance of 15 to 29 mL/min. He is 75, weighs 70 kg and has normal kidneys, so nothing lowers his dose. It also keeps the aspirin, which adds bleeding."
         }
       ],
       [
@@ -5825,7 +5825,7 @@
         ]
       },
       {
-        "text": "\nTrap: The June 2025 paper also credited replacing aspirin with full-dose apixaban despite the previous fall and return to sinus rhythm.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952 and ch. 285, p. 2112; FDA Eliquis prescribing information, section 2.1. June 2025 subspecialty paper, Q74, PDF p. 21 and final key p. 3."
+        "text": "\nTrap: It is tempting to send him home without an anticoagulant, because the sinus rhythm came back and he has had a fall. But his stroke score is still 3, and in most patients the benefit of an anticoagulant outweighs the bleeding risk.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952 and ch. 285, p. 2112; European Society of Cardiology, acute coronary syndromes guideline, 2023, PDF p. 42; FDA Eliquis prescribing information, section 2.1; Israeli Apixaban Taro physician guide, PDF p. 4."
       }
     ]
   },
@@ -115592,7 +115592,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Offer elective electrical cardioversion to assess whether restoring sinus rhythm improves exercise tolerance. His rate is controlled but emphysema could also limit walking.**\n\n**A. Higher metoprolol dose.** A resting pulse of 74 is already below the usual upper target of 100 to 110 per minute.\n**B. Atrioventricular node ablation.** Ablation with pacing can control rapid rates when medication fails. Metoprolol already controls his rate.\n**C. Elective electrical cardioversion.** Verify at least three weeks of uninterrupted therapeutic anticoagulation. He has been prescribed apixaban for six weeks.\n**D. Pulmonary vein isolation.** Consider ablation if symptoms attributable to atrial fibrillation recur and ongoing rhythm control is desired.\n\nTrap: Before pulmonary vein isolation, determine whether sinus rhythm actually helps him walk uphill.\n\nReference · Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2.",
+    "explanation": "**Offer elective electrical cardioversion to assess whether restoring sinus rhythm improves exercise tolerance. His rate is controlled but emphysema could also limit walking.**\n\n**A. Higher metoprolol dose.** His rate is already controlled, 74 at rest and 104 on exertion. A higher dose would fit a resting rate above 110 beats per minute.\n**B. Atrioventricular node ablation.** Ablation with pacing can control rapid rates when medication fails. Metoprolol already controls his rate.\n**C. Elective electrical cardioversion.** Verify at least three weeks of uninterrupted therapeutic anticoagulation. He has been prescribed apixaban for six weeks.\n**D. Pulmonary vein isolation.** Pulmonary vein isolation suits symptoms that are known to come from atrial fibrillation, for example when they return with a relapse after cardioversion. In him sinus rhythm has not been tried yet, and emphysema may also explain them.\n\nTrap: Before pulmonary vein isolation, determine whether sinus rhythm actually helps him walk uphill.\n\nReference · Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2.",
     "ref": "Hazzard 8e, ch. 77, pp. 1200–1201. Joglar et al., Circulation 2024, sections 7.1, 8.1 and 8.2",
     "images": [],
     "topic": 41,
@@ -115613,7 +115613,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher metoprolol dose.** A resting pulse of 74 is already below the usual upper target of 100 to 110 per minute."
+          "body": ". Higher metoprolol dose.** His rate is already controlled, 74 at rest and 104 on exertion. A higher dose would fit a resting rate above 110 beats per minute."
         }
       ],
       [
@@ -115634,7 +115634,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pulmonary vein isolation.** Consider ablation if symptoms attributable to atrial fibrillation recur and ongoing rhythm control is desired."
+          "body": ". Pulmonary vein isolation.** Pulmonary vein isolation suits symptoms that are known to come from atrial fibrillation, for example when they return with a relapse after cardioversion. In him sinus rhythm has not been tried yet, and emphysema may also explain them."
         }
       ]
     ],
@@ -153305,7 +153305,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Choose amiodarone for rhythm control. A new fall in ejection fraction during persistent atrial fibrillation raises concern for arrhythmia-induced cardiomyopathy even with a mean rate of 86.**\n\n**A. Start digoxin.** This helps control rate. Below 110 beats/min during moderate exercise is a possible stricter target, not a threshold for starting digoxin.\n**B. Start amiodarone.** At an ejection fraction of 35%, this drug can help maintain sinus rhythm after cardioversion.\n**C. Start flecainide.** Flecainide suits rhythm control in a structurally normal heart, but it raises mortality when ejection fraction is reduced, as hers now is at 35%.\n**D. Start diltiazem.** Diltiazem can control rate when ejection fraction is preserved, but below 40% it depresses contractility and can worsen heart failure.\n\nTrap: A normal coronary angiogram does not make flecainide suitable. Her reduced ejection fraction is itself a reason to avoid it.\n\nReference · Hazzard 8e, ch. 77, p. 1201, rate and rhythm control, and Joglar et al., Circulation 2024, goals of rhythm control and management of atrial fibrillation in heart failure.",
+    "explanation": "**Choose amiodarone for rhythm control. A new fall in ejection fraction during persistent atrial fibrillation raises concern for arrhythmia-induced cardiomyopathy even with a mean rate of 86.**\n\n**A. Start digoxin.** Digoxin only slows the heart, and her mean rate of 86 is already controlled. She needs sinus rhythm, because the arrhythmia itself may have weakened her heart. Digoxin is reasonable in heart failure when the rate stays fast and other drugs are not enough or not tolerated.\n**B. Start amiodarone.** At an ejection fraction of 35%, this drug can help maintain sinus rhythm after cardioversion. First she needs at least 3 weeks of an anticoagulant without a break, or imaging that shows no clot in the left atrium. Amiodarone itself can also bring back sinus rhythm, with the same danger of a stroke.\n**C. Start flecainide.** Flecainide suits rhythm control in a structurally normal heart, but it raises mortality when ejection fraction is reduced, as hers now is at 35%.\n**D. Start diltiazem.** Diltiazem can control rate when ejection fraction is preserved, but below 40% it depresses contractility and can worsen heart failure.\n\nTrap: A normal coronary angiogram does not make flecainide suitable. Her reduced ejection fraction is itself a reason to avoid it.\n\nReference · Hazzard 8e, ch. 77, p. 1201, rate and rhythm control; Harrison 22e, ch. 258, p. 1949; Joglar et al., Circulation 2024, goals of rhythm control, management of atrial fibrillation in heart failure and prevention of thromboembolism in the setting of cardioversion.",
     "ref": "Hazzard 8e, ch. 77, p. 1201, rate and rhythm control, and Joglar et al., Circulation 2024, goals of rhythm control and management of atrial fibrillation in heart failure",
     "images": [],
     "topic": 41,
@@ -153326,14 +153326,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start digoxin.** This helps control rate. Below 110 beats/min during moderate exercise is a possible stricter target, not a threshold for starting digoxin."
+          "body": ". Start digoxin.** Digoxin only slows the heart, and her mean rate of 86 is already controlled. She needs sinus rhythm, because the arrhythmia itself may have weakened her heart. Digoxin is reasonable in heart failure when the rate stays fast and other drugs are not enough or not tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start amiodarone.** At an ejection fraction of 35%, this drug can help maintain sinus rhythm after cardioversion."
+          "body": ". Start amiodarone.** At an ejection fraction of 35%, this drug can help maintain sinus rhythm after cardioversion. First she needs at least 3 weeks of an anticoagulant without a break, or imaging that shows no clot in the left atrium. Amiodarone itself can also bring back sinus rhythm, with the same danger of a stroke."
         }
       ],
       [
@@ -153376,7 +153376,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal coronary angiogram does not make flecainide suitable. Her reduced ejection fraction is itself a reason to avoid it.\n\nReference · Hazzard 8e, ch. 77, p. 1201, rate and rhythm control, and Joglar et al., Circulation 2024, goals of rhythm control and management of atrial fibrillation in heart failure."
+        "text": "\nTrap: A normal coronary angiogram does not make flecainide suitable. Her reduced ejection fraction is itself a reason to avoid it.\n\nReference · Hazzard 8e, ch. 77, p. 1201, rate and rhythm control; Harrison 22e, ch. 258, p. 1949; Joglar et al., Circulation 2024, goals of rhythm control, management of atrial fibrillation in heart failure and prevention of thromboembolism in the setting of cardioversion."
       }
     ],
     "content_changed": true
@@ -153956,7 +153956,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Choose amiodarone to maintain sinus rhythm. His symptoms still limit walking despite adequate rate control and his ejection fraction is low.**\n\n**A. Oral dronedarone.** Decompensated heart failure within the past four weeks rules this out, even if his congestion has resolved since discharge.\n**B. Oral flecainide.** His previous infarction and ejection fraction of 30% both increase concern for worsening heart failure and proarrhythmia.\n**C. Oral sotalol.** Adding a second beta blocker to metoprolol is poorly tolerated in systolic heart failure, even though sotalol can maintain sinus rhythm in other patients.\n**D. Oral amiodarone.** An ejection fraction of 40% or less still permits this drug. Weigh its potential lung and thyroid toxicity against the severity of his symptoms.\n\nTrap: Dronedarone remains unsuitable even if the congestion has cleared. His admission for pulmonary edema was just two weeks ago.\n\nReference · Hazzard 8e, ch. 77, p. 1201, Table 77-6, and Joglar et al., Circulation 2024, section 8.3.1.",
+    "explanation": "**Choose amiodarone to maintain sinus rhythm. His symptoms still limit walking despite adequate rate control and his ejection fraction is low.**\n\n**A. Oral dronedarone.** Decompensated heart failure within the past four weeks rules this out, even if his congestion has resolved since discharge.\n**B. Oral flecainide.** His previous infarction and ejection fraction of 30% both increase concern for worsening heart failure and proarrhythmia.\n**C. Oral sotalol.** Sotalol is best avoided with his reduced ejection fraction, and beside metoprolol it would be a second beta-blocker. It can be used in coronary disease when the ejection fraction is not reduced and there is no heart failure.\n**D. Oral amiodarone.** An ejection fraction of 40% or less still permits this drug. Weigh its potential lung and thyroid toxicity against the severity of his symptoms.\n\nTrap: Dronedarone remains unsuitable even if the congestion has cleared. His admission for pulmonary edema was just two weeks ago.\n\nReference · Hazzard 8e, ch. 77, p. 1201, Table 77-6, and Joglar et al., Circulation 2024, section 8.3.1.",
     "ref": "Hazzard 8e, ch. 77, p. 1201, Table 77-6, and Joglar et al., Circulation 2024, section 8.3.1",
     "images": [],
     "topic": 41,
@@ -153991,7 +153991,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral sotalol.** Adding a second beta blocker to metoprolol is poorly tolerated in systolic heart failure, even though sotalol can maintain sinus rhythm in other patients."
+          "body": ". Oral sotalol.** Sotalol is best avoided with his reduced ejection fraction, and beside metoprolol it would be a second beta-blocker. It can be used in coronary disease when the ejection fraction is not reduced and there is no heart failure."
         }
       ],
       [
@@ -202346,7 +202346,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Six months after infarction, class III symptoms and an ejection fraction of 35% meet primary prevention criteria if they persist on recommended medical therapy.**\n\n**A. מטופל עם EF-35%, NIHA- III, חצי שנה לאחר אוטם שריר הלב.** For patients with class II or III symptoms, the ejection fraction threshold includes exactly 35%.\n**B. מטופל עם EF-30%, NIHA - IV, שבועיים לאחר אוטם שריר הלב.** Two weeks falls inside the 40-day wait, and class IV is outside the class II to III range. The same ejection fraction of 30% would qualify more than 40 days after the infarction if symptoms on guideline-directed medical therapy were class II or III.\n**C. מטופל עם EF-45%, NIHA- II, חצי שנה לאחר אוטם שריר הלב עם אירוע של VF.** At 45% the ejection fraction exceeds the primary prevention threshold. Secondary prevention requires an arrest without a reversible cause.\n**D. מטופל עם EF-25%, NIHA - II, חודש לאחר ניתוח מעקפים.** Revascularization needs a 90-day wait, so 1 month after bypass is too early. With the same low ejection fraction and class II symptoms on guideline-directed medical therapy, this patient would qualify more than 90 days after the surgery.\n\nTrap: Check when ventricular fibrillation occurred because an arrhythmia caused by acute infarction does not automatically warrant a permanent defibrillator.\n\nReference · Hazzard 8e, ch. 77, p. 1206.",
+    "explanation": "**Six months after infarction, class III symptoms and an ejection fraction of 35% meet primary prevention criteria if they persist on recommended medical therapy.**\n\n**A. מטופל עם EF-35%, NIHA- III, חצי שנה לאחר אוטם שריר הלב.** For patients with class II or III symptoms, the ejection fraction threshold includes exactly 35%.\n**B. מטופל עם EF-30%, NIHA - IV, שבועיים לאחר אוטם שריר הלב.** Two weeks falls inside the 40-day wait, and class IV is outside the class II to III range. The same ejection fraction of 30% would qualify more than 40 days after the infarction if symptoms on guideline-directed medical therapy were class II or III.\n**C. מטופל עם EF-45%, NIHA- II, חצי שנה לאחר אוטם שריר הלב עם אירוע של VF.** An ejection fraction of 45% is above the limit of 35% for prevention. The ventricular fibrillation is told as part of the infarction, and an arrest from an acute infarction does not count. The same arrhythmia later, without a passing cause, would call for a defibrillator.\n**D. מטופל עם EF-25%, NIHA - II, חודש לאחר ניתוח מעקפים.** Revascularization needs a 90-day wait, so 1 month after bypass is too early. With the same low ejection fraction and class II symptoms on guideline-directed medical therapy, this patient would qualify more than 90 days after the surgery.\n\nTrap: It is tempting to take the ventricular fibrillation for a survived arrest that needs a defibrillator. But an acute infarction is a passing cause, and it gives no indication by itself.\n\nReference · Hazzard 8e, ch. 77, p. 1206.",
     "ref": "Hazzard 8e · p. 1206-1207",
     "images": [],
     "topic": 41,
@@ -202378,7 +202378,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מטופל עם EF-45%, NIHA- II, חצי שנה לאחר אוטם שריר הלב עם אירוע של VF.** At 45% the ejection fraction exceeds the primary prevention threshold. Secondary prevention requires an arrest without a reversible cause."
+          "body": ". מטופל עם EF-45%, NIHA- II, חצי שנה לאחר אוטם שריר הלב עם אירוע של VF.** An ejection fraction of 45% is above the limit of 35% for prevention. The ventricular fibrillation is told as part of the infarction, and an arrest from an acute infarction does not count. The same arrhythmia later, without a passing cause, would call for a defibrillator."
         }
       ],
       [
@@ -202414,7 +202414,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check when ventricular fibrillation occurred because an arrhythmia caused by acute infarction does not automatically warrant a permanent defibrillator.\n\nReference · Hazzard 8e, ch. 77, p. 1206."
+        "text": "\nTrap: It is tempting to take the ventricular fibrillation for a survived arrest that needs a defibrillator. But an acute infarction is a passing cause, and it gives no indication by itself.\n\nReference · Hazzard 8e, ch. 77, p. 1206."
       }
     ],
     "sourceOptionOrder": true
@@ -214683,7 +214683,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Beta-blockers slow conduction through the atrioventricular node. Raising the dose too quickly can impair conduction and lower blood pressure.**\n\n**A. הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin can slow the ventricular rate but has a narrow therapeutic range. Unstable kidney function makes it harder to use safely.\n**B. טיפול בחוסמי סידן מקבוצת dihydropyridine מהווה קו ראשון בטיפול.** Dihydropyridines are mainly used to lower blood pressure. For rate control, the useful calcium channel blockers are the non-dihydropyridines.\n**C. הטיפול בחוסמי בטא יכול לגרום להפרעות הולכה.** The very effect that controls the ventricular rate can become excessive. Watch for conduction problems after a rapid dose increase.\n**D. טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Avoid diltiazem and verapamil in heart failure with reduced ejection fraction. Mortality is higher when the ejection fraction is below 40%.\n\nTrap: Before choosing a non-dihydropyridine calcium channel blocker for rate control, check ventricular function. Reduced ejection fraction changes that choice.\n\nReference · Hazzard 8e, ch. 77, p. 1201; Hazzard 8e, pp. 1182–1183; Harrison 22e, p. 2143.",
+    "explanation": "**Beta-blockers slow conduction through the atrioventricular node. Raising the dose too quickly can impair conduction and lower blood pressure.**\n\n**A. הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin slows the rate less well than the first-line drugs and has a narrow therapeutic range. Unstable kidney function makes it harder to use safely, so kidney failure is a reason for care, not a reason to prefer it.\n**B. טיפול בחוסמי סידן מקבוצת dihydropyridine מהווה קו ראשון בטיפול.** Dihydropyridines are mainly used to lower blood pressure. For rate control, the useful calcium channel blockers are the non-dihydropyridines.\n**C. הטיפול בחוסמי בטא יכול לגרום להפרעות הולכה.** The very effect that controls the ventricular rate can become excessive. Watch for conduction problems after a rapid dose increase.\n**D. טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Avoid diltiazem and verapamil in heart failure with reduced ejection fraction. Mortality is higher when the ejection fraction is below 40%. When it is not reduced, they are first-line drugs for the rate, like a beta-blocker.\n\nTrap: Before choosing a non-dihydropyridine calcium channel blocker for rate control, check ventricular function. Reduced ejection fraction changes that choice.\n\nReference · Hazzard 8e, ch. 77, p. 1201; Hazzard 8e, pp. 1182–1183; Harrison 22e, p. 2143.",
     "ref": "Hazzard 8e · p. 1201",
     "images": [],
     "topic": 41,
@@ -214709,7 +214709,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin can slow the ventricular rate but has a narrow therapeutic range. Unstable kidney function makes it harder to use safely."
+          "body": ". הטיפול ב- DIGOXIN מועדף לחולים עם אי ספיקת כליות.** Digoxin slows the rate less well than the first-line drugs and has a narrow therapeutic range. Unstable kidney function makes it harder to use safely, so kidney failure is a reason for care, not a reason to prefer it."
         }
       ],
       [
@@ -214730,7 +214730,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Avoid diltiazem and verapamil in heart failure with reduced ejection fraction. Mortality is higher when the ejection fraction is below 40%."
+          "body": ". טיפול בחוסמי סידן מסוג non-dihydropyridine מועדף לחולים עם אי ספיקת לב.** Avoid diltiazem and verapamil in heart failure with reduced ejection fraction. Mortality is higher when the ejection fraction is below 40%. When it is not reduced, they are first-line drugs for the rate, like a beta-blocker."
         }
       ]
     ],
@@ -215160,7 +215160,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Amiodarone can maintain sinus rhythm in a patient with severe heart failure. The recent decompensation makes dronedarone unsafe.**\n\n**A. Flecainide (Tambocor).** Flecainide can depress contractility and provoke arrhythmia in structural heart disease. It suits patients without significant structural disease.\n**B. Propafenone (Rythmex).** Propafenone also depresses myocardial function. That is particularly concerning after an admission for worsening heart failure.\n**C. Amiodarone (Procor).** Amiodarone helps maintain sinus rhythm and can be used in patients with heart failure.\n**D. Dronaderone (Multaq).** Dronedarone increases mortality in severe heart failure. Recent decompensation rules it out in this patient.\n\nTrap: Multaq contains dronedarone. Despite its resemblance to another rhythm-control drug, it increases mortality in patients with severe heart failure.\n\nReference · Hazzard 8e, ch. 77, p. 1201, Table 77-6, and pp. 1173, 1206; Harrison 22e, pp. 1952, 1958.",
+    "explanation": "**Amiodarone can maintain sinus rhythm in a patient with severe heart failure. The recent decompensation makes dronedarone unsafe.**\n\n**A. Flecainide (Tambocor).** Flecainide can depress contractility and provoke arrhythmia in structural heart disease. It suits patients without significant structural disease.\n**B. Propafenone (Rythmex).** Propafenone also depresses the heart muscle, which is a particular concern after an admission for worsening heart failure. Like flecainide, it is an option for a heart without significant structural disease.\n**C. Amiodarone (Procor).** Amiodarone helps maintain sinus rhythm and can be used in patients with heart failure.\n**D. Dronaderone (Multaq).** Dronedarone increases mortality in patients with heart failure, and his has just worsened. It can be used in coronary disease when there is no heart failure and the ejection fraction is not reduced.\n\nTrap: Multaq contains dronedarone. Despite its resemblance to another rhythm-control drug, it increases mortality in patients with severe heart failure.\n\nReference · Hazzard 8e, ch. 77, p. 1201, Table 77-6, and pp. 1173, 1206; Harrison 22e, pp. 1952, 1958.",
     "ref": "Hazzard 8e · p. 1201 · Table 77-6",
     "images": [],
     "topic": 41,
@@ -215185,7 +215185,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Propafenone (Rythmex).** Propafenone also depresses myocardial function. That is particularly concerning after an admission for worsening heart failure."
+          "body": ". Propafenone (Rythmex).** Propafenone also depresses the heart muscle, which is a particular concern after an admission for worsening heart failure. Like flecainide, it is an option for a heart without significant structural disease."
         }
       ],
       [
@@ -215199,7 +215199,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dronaderone (Multaq).** Dronedarone increases mortality in severe heart failure. Recent decompensation rules it out in this patient."
+          "body": ". Dronaderone (Multaq).** Dronedarone increases mortality in patients with heart failure, and his has just worsened. It can be used in coronary disease when there is no heart failure and the ejection fraction is not reduced."
         }
       ]
     ],
@@ -232559,7 +232559,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Prefer apixaban over rivaroxaban for long-term anticoagulation in this older adult with nonvalvular atrial fibrillation. Major and gastrointestinal bleeding appear less frequent with apixaban.**\n\n**A. עדיפות לטיפול ב- Apixaban במקום Rivaroxaban בגלל פרופיל בטיחות יותר טוב.** He is 80 and needs long-term treatment, the setting in which rivaroxaban appears to have a higher risk of major and gastrointestinal bleeding, particularly when compared with apixaban, and is to be avoided in favor of a safer anticoagulant.\n**B. עדיפות לטיפול ב- Rivaroxaban בעקבות גיל מבוגר ומתן חד יומי.** Once-daily dosing can be convenient, but older age increases concern about bleeding. It does not favor rivaroxaban over apixaban.\n**C. עדיפות לתת Rivaroxaban במידה ו- GFR מתחת ל- 30 מ\"ל/לדקה.** Evidence for rivaroxaban is limited at creatinine clearance of 15 to 30 mL/min. In Israel, apixaban is also not recommended below 15 mL/min or on dialysis.\n**D. עדיפות לטיפול ב- Dabigatran בשל אפשרות למתן Antidote במידת הצורך.** Idarucizumab reverses dabigatran in severe bleeding but cannot prevent the initial bleeding event.\n\nTrap: Dabigatran can be reversed, but the immediate prescribing decision concerns bleeding risk during long-term treatment. That comparison favors apixaban.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203; Hazzard 8e, p. 1333; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2, Table 4, Table 6. Israeli Apixaban Taro physician guide, PDF p. 4.",
+    "explanation": "**Prefer apixaban over rivaroxaban for long-term anticoagulation in this older adult with nonvalvular atrial fibrillation. Major and gastrointestinal bleeding appear less frequent with apixaban.**\n\n**A. עדיפות לטיפול ב- Apixaban במקום Rivaroxaban בגלל פרופיל בטיחות יותר טוב.** He is 80 and needs long-term treatment, the setting in which rivaroxaban appears to have a higher risk of major and gastrointestinal bleeding, particularly when compared with apixaban, and is to be avoided in favor of a safer anticoagulant.\n**B. עדיפות לטיפול ב- Rivaroxaban בעקבות גיל מבוגר ומתן חד יומי.** Once a day can justify rivaroxaban when a patient would not manage a second dose, but he is independent and has no cognitive decline. His age is a reason against it, because rivaroxaban appears to cause more major bleeding in older adults.\n**C. עדיפות לתת Rivaroxaban במידה ו- GFR מתחת ל- 30 מ\"ל/לדקה.** There is little evidence for rivaroxaban at a creatinine clearance of 15 to 30 mL/min, and none below 15 mL/min. In Israel apixaban is given at 2.5 mg twice daily at 15 to 29 mL/min, and it is not recommended below 15 mL/min or on dialysis.\n**D. עדיפות לטיפול ב- Dabigatran בשל אפשרות למתן Antidote במידת הצורך.** Dabigatran carries a higher risk of major and gut bleeding than apixaban in older adults, and with his kidney failure it may be ruled out, because it is avoided at a creatinine clearance below 30 mL/min. Idarucizumab reverses it in a severe bleed but does not prevent the bleed.\n\nTrap: Dabigatran can be reversed, but the immediate prescribing decision concerns bleeding risk during long-term treatment. That comparison favors apixaban.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203; Hazzard 8e, p. 1333; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2, Table 4, Table 6. Israeli Apixaban Taro physician guide, PDF p. 4.",
     "ref": "Beers Criteria",
     "images": [],
     "topic": 41,
@@ -232583,21 +232583,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עדיפות לטיפול ב- Rivaroxaban בעקבות גיל מבוגר ומתן חד יומי.** Once-daily dosing can be convenient, but older age increases concern about bleeding. It does not favor rivaroxaban over apixaban."
+          "body": ". עדיפות לטיפול ב- Rivaroxaban בעקבות גיל מבוגר ומתן חד יומי.** Once a day can justify rivaroxaban when a patient would not manage a second dose, but he is independent and has no cognitive decline. His age is a reason against it, because rivaroxaban appears to cause more major bleeding in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". עדיפות לתת Rivaroxaban במידה ו- GFR מתחת ל- 30 מ\"ל/לדקה.** Evidence for rivaroxaban is limited at creatinine clearance of 15 to 30 mL/min. In Israel, apixaban is also not recommended below 15 mL/min or on dialysis."
+          "body": ". עדיפות לתת Rivaroxaban במידה ו- GFR מתחת ל- 30 מ\"ל/לדקה.** There is little evidence for rivaroxaban at a creatinine clearance of 15 to 30 mL/min, and none below 15 mL/min. In Israel apixaban is given at 2.5 mg twice daily at 15 to 29 mL/min, and it is not recommended below 15 mL/min or on dialysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עדיפות לטיפול ב- Dabigatran בשל אפשרות למתן Antidote במידת הצורך.** Idarucizumab reverses dabigatran in severe bleeding but cannot prevent the initial bleeding event."
+          "body": ". עדיפות לטיפול ב- Dabigatran בשל אפשרות למתן Antidote במידת הצורך.** Dabigatran carries a higher risk of major and gut bleeding than apixaban in older adults, and with his kidney failure it may be ruled out, because it is avoided at a creatinine clearance below 30 mL/min. Idarucizumab reverses it in a severe bleed but does not prevent the bleed."
         }
       ]
     ],
@@ -245515,7 +245515,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Start apixaban 5 mg twice daily for atrial fibrillation. Stop aspirin because his coronary disease is stable and he now needs long-term anticoagulation.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg פעמיים ביום.** Reduce the dose when at least two apply. The thresholds are age 80 or older, weight 60 kg or less and serum creatinine 1.5 mg/dL or higher.\n**B. הפסקת טיפול ב- ASPIRIN התחלת טיפול ב- APIXABAN 5mg פעמיים ביום.** At 75 years and 70 kg with normal renal function, he meets none of the reduction criteria. Anticoagulation alone is preferred after a remote coronary event.\n**C. הוספת טיפול ב- RIVAROXABAN 15mg פעם ביום.** Rivaroxaban 15 mg daily is for a creatinine clearance of 15 to 49 mL/min. With normal clearance the dose is 20 mg daily.\n**D. המשך טיפול ב- ASPIRIN בלבד.** Aspirin alone could suit his previous infarct in the absence of another indication. Now he has atrial fibrillation, and his CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2.\n\nTrap: The 2020 paper also credited stopping aspirin and starting full-dose apixaban after atrial fibrillation during pneumonia.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-8, 77-9; Harrison 22e, ch. 123, p. 952; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1. 2020 subspecialty paper, Q63, PDF p. 27 and final key p. 2.",
+    "explanation": "**Start apixaban 5 mg twice daily for atrial fibrillation. Stop aspirin because his coronary disease is stable and he now needs long-term anticoagulation.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg פעמיים ביום.** Apixaban 2.5 mg needs two of three (age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher), or in Israel a creatinine clearance of 15 to 29 mL/min. This choice also keeps the aspirin, which adds bleeding.\n**B. הפסקת טיפול ב- ASPIRIN התחלת טיפול ב- APIXABAN 5mg פעמיים ביום.** At 75 years and 70 kg with normal renal function, he meets none of the reduction criteria. Anticoagulation alone is preferred after a remote coronary event.\n**C. הוספת טיפול ב- RIVAROXABAN 15mg פעם ביום.** Rivaroxaban 15 mg daily is for a creatinine clearance of 15 to 49 mL/min. With normal clearance the dose is 20 mg daily.\n**D. המשך טיפול ב- ASPIRIN בלבד.** Aspirin alone could suit his previous infarct in the absence of another indication. Now he has atrial fibrillation, and his CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2.\n\nTrap: It is tempting to send him home without an anticoagulant, because the sinus rhythm came back and he has had a fall. But his stroke score is still 3, and in most patients the benefit of an anticoagulant outweighs the bleeding risk.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1; Israeli Apixaban Taro physician guide, PDF p. 4.",
     "ref": "Hazzard 8e · p. 1202-1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -245533,7 +245533,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הוספת טיפול ב- APIXABAN 2.5mg פעמיים ביום.** Reduce the dose when at least two apply. The thresholds are age 80 or older, weight 60 kg or less and serum creatinine 1.5 mg/dL or higher."
+          "body": ". הוספת טיפול ב- APIXABAN 2.5mg פעמיים ביום.** Apixaban 2.5 mg needs two of three (age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher), or in Israel a creatinine clearance of 15 to 29 mL/min. This choice also keeps the aspirin, which adds bleeding."
         }
       ],
       [
@@ -245583,7 +245583,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 2020 paper also credited stopping aspirin and starting full-dose apixaban after atrial fibrillation during pneumonia.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-8, 77-9; Harrison 22e, ch. 123, p. 952; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1. 2020 subspecialty paper, Q63, PDF p. 27 and final key p. 2."
+        "text": "\nTrap: It is tempting to send him home without an anticoagulant, because the sinus rhythm came back and he has had a fall. But his stroke score is still 3, and in most patients the benefit of an anticoagulant outweighs the bleeding risk.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1; Israeli Apixaban Taro physician guide, PDF p. 4."
       }
     ]
   },
@@ -571013,7 +571013,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider left atrial appendage occlusion because recurrent bleeding prevents long-term anticoagulation but he can tolerate a short course of warfarin.**\n\n**A. Long-term apixaban.** Apixaban still requires prolonged anticoagulation despite the repeated episodes of intestinal bleeding.\n**B. Left atrial appendage occlusion.** After the device is placed, warfarin is needed for only 45 days, so it suits a patient who cannot take an anticoagulant for life.\n**C. Atrioventricular node ablation.** Ablation treats an uncontrolled ventricular rate, whereas his rate is already controlled.\n**D. Long-term warfarin.** He can tolerate warfarin briefly, but recurrent bleeding rules out continued use.\n\nTrap: Atrioventricular node ablation addresses a rate problem, whereas this patient needs stroke prevention despite already having a controlled rate.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203.",
+    "explanation": "**Consider left atrial appendage occlusion because recurrent bleeding prevents long-term anticoagulation but he can tolerate a short course of warfarin.**\n\n**A. Long-term apixaban.** Apixaban still requires prolonged anticoagulation despite the repeated episodes of intestinal bleeding.\n**B. Left atrial appendage occlusion.** After the device is placed he takes warfarin for 45 days, then aspirin with clopidogrel for 6 months, and then aspirin for life. This spares him an anticoagulant for life, but not every drug that adds bleeding.\n**C. Atrioventricular node ablation.** Ablation treats an uncontrolled ventricular rate, whereas his rate is already controlled.\n**D. Long-term warfarin.** He can tolerate warfarin briefly, but recurrent bleeding rules out continued use.\n\nTrap: Atrioventricular node ablation addresses a rate problem, whereas this patient needs stroke prevention despite already having a controlled rate.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203.",
     "ref": "Hazzard 8e, ch. 77, pp. 1201–1203",
     "images": [],
     "topic": 20,
@@ -571033,7 +571033,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left atrial appendage occlusion.** After the device is placed, warfarin is needed for only 45 days, so it suits a patient who cannot take an anticoagulant for life."
+          "body": ". Left atrial appendage occlusion.** After the device is placed he takes warfarin for 45 days, then aspirin with clopidogrel for 6 months, and then aspirin for life. This spares him an anticoagulant for life, but not every drug that adds bleeding."
         }
       ],
       [
@@ -571184,7 +571184,7 @@
     "id": "mcq-446853f7fb95a67ef209c02f",
     "sourceIndex": 12218,
     "kind": "practice",
-    "q": "A 76-year-old man with nonvalvular atrial fibrillation cannot keep a therapeutic international normalized ratio on warfarin and will switch to a direct oral anticoagulant. Creatinine clearance is 70 mL/min. Verapamil controls his heart rate. Which regimen is correctly dosed for him?",
+    "q": "A 76-year-old man with nonvalvular atrial fibrillation cannot keep a therapeutic international normalized ratio on warfarin and will switch to a direct oral anticoagulant. He weighs 78 kg, and creatinine clearance is 70 mL/min. Verapamil controls his heart rate. Which regimen is correctly dosed for him?",
     "o": [
       "Dabigatran 150 mg twice daily",
       "Edoxaban 30 mg once daily",
@@ -571196,7 +571196,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Concomitant verapamil calls for dabigatran 110 mg twice daily. His creatinine clearance of 70 mL/min lies above the ranges that reduce the rivaroxaban and edoxaban doses.**\n\n**A. Dabigatran 150 mg twice daily.** This usual dose is too high with verapamil, which calls for dose reduction.\n**B. Edoxaban 30 mg once daily.** The renal dose reduction applies at a creatinine clearance of 15 to 50 mL/min, below his measured clearance.\n**C. Rivaroxaban 15 mg once daily.** The reduced dose is used at a creatinine clearance of 15 to 49 mL/min, whereas his clearance supports 20 mg daily.\n**D. Dabigatran 110 mg twice daily.** Verapamil is the reason for reducing dabigatran despite his preserved kidney function.\n\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9; Harrison 22e, ch. 123, p. 952.",
+    "explanation": "**Concomitant verapamil calls for dabigatran 110 mg twice daily. His creatinine clearance of 70 mL/min lies above the ranges that reduce the rivaroxaban and edoxaban doses.**\n\n**A. Dabigatran 150 mg twice daily.** This usual dose is too high with verapamil, which calls for dose reduction.\n**B. Edoxaban 30 mg once daily.** Edoxaban goes down to 30 mg at a creatinine clearance of 15 to 50 mL/min, at a weight of 60 kg or less, or with cyclosporine, dronedarone, erythromycin or ketoconazole. His clearance is 70 mL/min, he weighs 78 kg, and verapamil is not on that list.\n**C. Rivaroxaban 15 mg once daily.** The reduced dose is used at a creatinine clearance of 15 to 49 mL/min, whereas his clearance supports 20 mg daily.\n**D. Dabigatran 110 mg twice daily.** Verapamil is the reason for reducing dabigatran despite his preserved kidney function.\n\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1205, Table 77-8 and Table 77-9; Harrison 22e, ch. 123, p. 952 and ch. 258, p. 1951.",
     "ref": "Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9",
     "images": [],
     "topic": 20,
@@ -571216,7 +571216,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Edoxaban 30 mg once daily.** The renal dose reduction applies at a creatinine clearance of 15 to 50 mL/min, below his measured clearance."
+          "body": ". Edoxaban 30 mg once daily.** Edoxaban goes down to 30 mg at a creatinine clearance of 15 to 50 mL/min, at a weight of 60 kg or less, or with cyclosporine, dronedarone, erythromycin or ketoconazole. His clearance is 70 mL/min, he weighs 78 kg, and verapamil is not on that list."
         }
       ],
       [
@@ -571259,16 +571259,15 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9; Harrison 22e, ch. 123, p. 952."
+        "text": "\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1205, Table 77-8 and Table 77-9; Harrison 22e, ch. 123, p. 952 and ch. 258, p. 1951."
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
-      "locator": "Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9",
+      "source": "Hazzard 8e",
+      "locator": "ch. 77, p. 1205, Table 77-9",
       "outcome": "VERIFIED",
-      "release": "v846",
-      "route": "unpark",
-      "changedAt": "2026-12-17T21:12:57+00:00"
+      "release": "v1086",
+      "changedAt": "2026-12-27T04:55:08+02:00"
     },
     "content_changed": true
   },
@@ -771290,7 +771289,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The short PR interval and slurred start of each QRS complex indicate pre-excitation. Flecainide suits her preference for medication because testing shows no structural disease or ischemia.**\n\n**A. Flecainide taken every day.** Normal heart structure and the absence of ischemia make this drug an option for ongoing prevention of her attacks.\n**B. Verapamil taken at the onset of attacks.** An occasional dose can suit infrequent, well-tolerated AV nodal reentry. Her attacks occur weekly and the resting tracing shows pre-excitation.\n**C. Bisoprolol taken every day.** The slurred upstroke is a delta wave from conduction through an accessory pathway. This finding changes the choice of preventive therapy.\n**D. Referral for catheter ablation.** Ablation is an option if she wants a procedure. In adults older than 75, treatment should reflect her stated preference.\n\nTrap: Bisoprolol could help with a regular narrow-complex tachycardia in the absence of pre-excitation. Check the resting tracing before prescribing it.\n\nReference · Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940.",
+    "explanation": "**The short PR interval and slurred start of each QRS complex indicate pre-excitation. Flecainide suits her preference for medication because testing shows no structural disease or ischemia.**\n\n**A. Flecainide taken every day.** Normal heart structure and the absence of ischemia make this drug an option for ongoing prevention of her attacks.\n**B. Verapamil taken at the onset of attacks.** Verapamil at the onset of an attack suits well-tolerated atrioventricular nodal reentry. Her resting tracing shows pre-excitation, and there verapamil is harmful. If atrial fibrillation comes, a drug that slows only the atrioventricular node can speed up the ventricles dangerously through the accessory pathway.\n**C. Bisoprolol taken every day.** A daily beta-blocker is a usual choice against returning attacks, but only without pre-excitation. The slurred upstroke is a delta wave from conduction through an accessory pathway, and with it a beta-blocker is harmful.\n**D. Referral for catheter ablation.** Ablation is an option if she wants a procedure. In adults older than 75, treatment should reflect her stated preference.\n\nTrap: Bisoprolol could help with a regular narrow-complex tachycardia in the absence of pre-excitation. Check the resting tracing before prescribing it.\n\nReference · Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, pp. 1940, 1941.",
     "ref": "Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940",
     "images": [
       "data/mcq/images/6650faa974c341d12cad.jpg"
@@ -771322,14 +771321,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Verapamil taken at the onset of attacks.** An occasional dose can suit infrequent, well-tolerated AV nodal reentry. Her attacks occur weekly and the resting tracing shows pre-excitation."
+          "body": ". Verapamil taken at the onset of attacks.** Verapamil at the onset of an attack suits well-tolerated atrioventricular nodal reentry. Her resting tracing shows pre-excitation, and there verapamil is harmful. If atrial fibrillation comes, a drug that slows only the atrioventricular node can speed up the ventricles dangerously through the accessory pathway."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bisoprolol taken every day.** The slurred upstroke is a delta wave from conduction through an accessory pathway. This finding changes the choice of preventive therapy."
+          "body": ". Bisoprolol taken every day.** A daily beta-blocker is a usual choice against returning attacks, but only without pre-excitation. The slurred upstroke is a delta wave from conduction through an accessory pathway, and with it a beta-blocker is harmful."
         }
       ],
       [
@@ -771365,7 +771364,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bisoprolol could help with a regular narrow-complex tachycardia in the absence of pre-excitation. Check the resting tracing before prescribing it.\n\nReference · Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940."
+        "text": "\nTrap: Bisoprolol could help with a regular narrow-complex tachycardia in the absence of pre-excitation. Check the resting tracing before prescribing it.\n\nReference · Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, pp. 1940, 1941."
       }
     ],
     "content_changed": true
@@ -806399,7 +806398,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Sinus node dysfunction is the most common reason older adults receive a permanent pacemaker.**\n\n**A. Complete atrioventricular block.** Acquired complete block without a reversible or physiological cause warrants pacing, but is less common as an indication.\n**B. Sinus node dysfunction.** People aged 65 or older receive over 80% of all permanent pacemakers. Sinus node disease leads within that age group.\n**C. Mobitz type II atrioventricular block.** Pacing can be appropriate even when this symptomatic block results from medication required for another condition.\n**D. Carotid sinus syndrome.** Pacing can reduce recurrent symptoms here, but this accounts for fewer implants in older adults.\n\nTrap: Complete atrioventricular block can result from age-related conduction system fibrosis. Severity of the block and frequency of implantation are different questions.\n\nReference · Hazzard 8e, Ch. 77, pp. 1193, 1195, 1198, 1199.",
+    "explanation": "**Sinus node dysfunction is the most common reason older adults receive a permanent pacemaker.**\n\n**A. Complete atrioventricular block.** Acquired complete block without a reversible or physiological cause warrants pacing, but is less common as an indication.\n**B. Sinus node dysfunction.** People aged 65 or older receive over 80% of all permanent pacemakers. Sinus node disease leads within that age group.\n**C. Mobitz type II atrioventricular block.** Acquired Mobitz type II block that cannot be reversed is paced too, also without symptoms, but sinus node dysfunction leads in this age group.\n**D. Carotid sinus syndrome.** Pacing can reduce recurrent symptoms here, but this accounts for fewer implants in older adults.\n\nTrap: Complete atrioventricular block can result from age-related conduction system fibrosis. Severity of the block and frequency of implantation are different questions.\n\nReference · Hazzard 8e, Ch. 77, pp. 1193, 1195, 1198, 1199; Harrison 22e, ch. 252, p. 1930.",
     "ref": "Hazzard 8e, Ch. 77, pp. 1193, 1195, 1198, 1199",
     "images": [],
     "topic": 41,
@@ -806432,7 +806431,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mobitz type II atrioventricular block.** Pacing can be appropriate even when this symptomatic block results from medication required for another condition."
+          "body": ". Mobitz type II atrioventricular block.** Acquired Mobitz type II block that cannot be reversed is paced too, also without symptoms, but sinus node dysfunction leads in this age group."
         }
       ],
       [
@@ -806468,7 +806467,7 @@
         ]
       },
       {
-        "text": "\nTrap: Complete atrioventricular block can result from age-related conduction system fibrosis. Severity of the block and frequency of implantation are different questions.\n\nReference · Hazzard 8e, Ch. 77, pp. 1193, 1195, 1198, 1199."
+        "text": "\nTrap: Complete atrioventricular block can result from age-related conduction system fibrosis. Severity of the block and frequency of implantation are different questions.\n\nReference · Hazzard 8e, Ch. 77, pp. 1193, 1195, 1198, 1199; Harrison 22e, ch. 252, p. 1930."
       }
     ],
     "examForm": "fact"
@@ -806489,7 +806488,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Choose intravenous procainamide or ibutilide for pre-excited supraventricular tachycardia.**\n\n**A. Diltiazem.** Blocking the atrioventricular node alone may accelerate ventricular activation through the accessory pathway.\n**B. Amiodarone.** Avoid the intravenous preparation in pre-excited atrial fibrillation because it can worsen conduction through the accessory pathway.\n**C. Digoxin.** A usual rate-control drug can be harmful in the presence of pre-excitation.\n**D. Procainamide.** This can slow the ventricular rate or terminate the arrhythmia. Electrical cardioversion is also an option.\n\nTrap: Before choosing diltiazem, ask whether impulses can reach the ventricle without crossing the atrioventricular node.\n\nReference · Hazzard 8e, Ch. 77, p. 1206 and Harrison 22e, p. 1941.",
+    "explanation": "**Choose intravenous procainamide or ibutilide for pre-excited supraventricular tachycardia.**\n\n**A. Diltiazem.** Diltiazem is a first-line drug for ordinary supraventricular tachycardia. With pre-excitation diltiazem slows only the atrioventricular node, and the impulses can reach the ventricles even faster through the accessory pathway.\n**B. Amiodarone.** Avoid the intravenous preparation in pre-excited atrial fibrillation because it can worsen conduction through the accessory pathway.\n**C. Digoxin.** Digoxin has a place in the ongoing treatment of supraventricular tachycardia, but it is harmful when there is pre-excitation.\n**D. Procainamide.** This can slow the ventricular rate or terminate the arrhythmia. Electrical cardioversion is also an option.\n\nTrap: Before choosing diltiazem, ask whether impulses can reach the ventricle without crossing the atrioventricular node.\n\nReference · Hazzard 8e, Ch. 77, p. 1206 and Harrison 22e, p. 1941.",
     "ref": "Hazzard 8e, Ch. 77, p. 1206 and Harrison 22e, p. 1941",
     "images": [],
     "topic": 41,
@@ -806508,7 +806507,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diltiazem.** Blocking the atrioventricular node alone may accelerate ventricular activation through the accessory pathway."
+          "body": ". Diltiazem.** Diltiazem is a first-line drug for ordinary supraventricular tachycardia. With pre-excitation diltiazem slows only the atrioventricular node, and the impulses can reach the ventricles even faster through the accessory pathway."
         }
       ],
       [
@@ -806522,7 +806521,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Digoxin.** A usual rate-control drug can be harmful in the presence of pre-excitation."
+          "body": ". Digoxin.** Digoxin has a place in the ongoing treatment of supraventricular tachycardia, but it is harmful when there is pre-excitation."
         }
       ],
       [
