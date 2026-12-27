@@ -591,7 +591,8 @@ function displayPane(name,snap=null){
     syncBookmark();
     if(!snap){
       const saved=HazzardScreenResume.get('notebook');
-      if(saved?.notebookQuery)snap=saved;
+      // A search left half an hour ago is over: he sees all his highlights, the new ones too.
+      if(saved?.notebookQuery&&Date.now()-saved.at<30*60000)snap=saved;
     }
     if(snap&&typeof snap.notebookQuery==='string')$('#notebookSearch').value=snap.notebookQuery;
     else if(enteringNotebook)$('#notebookSearch').value='';
