@@ -243,6 +243,8 @@ He is not choking, and it probably does not trouble him. Tell this to the family
 
 **Suffering is more than pain.** It has a body, a mind, a family and a faith. Ask what gives him strength, and call the person he trusts. FICA helps you to ask: about his **F**aith, its **I**mportance for him, his **C**ommunity, and how to **A**ddress it in his care.
 
+Cicely Saunders, the founder of modern palliative care, called this **total pain**: physical, psychological, social and spiritual.
+
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp. 1071–1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; <a href="?chapter=72#p1105">p. 1105</a>; Abernethy 2010; Nava 2013; NICE NG31, 2015; Harrison 22e, p. 91.; <a href="?chapter=67#p1053">Hazzard p. 1053</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
 

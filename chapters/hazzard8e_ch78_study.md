@@ -156,6 +156,8 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. An aneurysm grows by 0.1 to 0.4 cm a year on average.
 
+**Who gets it:** 1% to 3% of people, depending on whom you screen. Over 95% of the patients have smoked. Below age 80 it is twice as common in men, above 80 equally common.
+
 **Whom to screen, once, with ultrasound**
 
 | | The book | In Israel |

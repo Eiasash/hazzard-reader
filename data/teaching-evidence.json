@@ -622634,6 +622634,30 @@
       "firstSix": "TABLE 293-1 CEAP Clinical Etiologic Anatomic",
       "sha256": "372a7fafd4c76c5189cc834611068e55ff34dd41c2c1475da6a8e0c753ffb2f7"
     },
+    "study/67s/sentence/23dc07755de536a47659@23dc07755de536a47659fdbc4ddf82867d849be56126f6ccb3b2ce8e702f78d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "The founder of modern palliative care",
+      "sha256": "aaaa6681053b36f9ba3f09cfe1ee3bde8f76bea3762dd8cc160c1a37a7b1457a"
+    },
+    "study/78s/sentence/6b70f612351212f3f51d@6b70f612351212f3f51d8783023bf52754989a4b10148142e8be43f59dee9794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "This results in a male-to-female ratio",
+      "sha256": "d0e88f5528fdd122bbf9c1f652c9a5ea5ec7a3bdf95d7a41e3e5fbd6f1c240ed"
+    },
+    "study/78s/sentence/6bbde9f71f3eef6d3c90@6bbde9f71f3eef6d3c906fb4cf9e04ee71154f56286dd8ad5342b6643d142d83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "In contrast some inciting event generally",
+      "sha256": "60db9acfc565561ce901242807fdf39fc91d99ad5120f163c8af2e06bb37d102"
+    },
+    "study/78s/sentence/87cb08fa0f61854b56b4@87cb08fa0f61854b56b463a38e4f18ea839e8707f8bfbb954bdc9bdd3ff18e46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "Epidemiology Aortic aneurysms occur 95 of",
+      "sha256": "f6ea61f1a3a9aad9fcbce57fa2fce9e730b3d25c66f9d8deb2a654f18fc9b06a"
+    },
     "study/108s/row/b034643e61193a504c34@a2f4cfcec1164356d4bb21f22eb1da83e5cfe07eef42f2d4e6c4a56e145620e7": {
       "source": "Harrison 22e",
       "locator": "p. 1488",
@@ -675799,7 +675823,7 @@
       "change": "f2b2d89dd4e8a6db66d5d31166c5c7349de3b3cf63df58f06abfe783ef43be01"
     },
     "study/107s": {
-      "issue": "back2-2712/f/107s",
+      "issue": "back2-2712/m/107s",
       "change": "926b4ac8ffd8b3bb7f87d9f20daec786df0b03ed1a0ac7d56b5b7ab032578345"
     },
     "study/108s": {
