@@ -29,7 +29,9 @@ The wrong choices look different: small red cells in thalassemia minor, many sma
 | **Sequestration** | Chronic liver disease, hypersplenism |
 | **Dilution** | Massive transfusion after trauma |
 
-Low platelets with hemolysis, normal PT and aPTT and a negative direct antiglobulin test point to a **thrombotic microangiopathy**. Look for red cell fragments and measure ADAMTS13 urgently for TTP. A positive antiglobulin test points to Evans syndrome, a long PT or low fibrinogen to DIC.
+Low platelets with hemolysis, normal PT and aPTT and a negative direct antiglobulin test point to a **thrombotic microangiopathy**. Look for red cell fragments. **If TTP is likely,** take blood for ADAMTS13 and start plasma exchange and a steroid **without waiting for the result**.
+
+A positive antiglobulin test points to Evans syndrome, a long PT or low fibrinogen to DIC.
 
 ### After a new drug
 
@@ -48,7 +50,7 @@ Sources differ on a first exposure: a median of 21 days in Harrison<span class="
 
 Quinine, vancomycin, piperacillin and furosemide are known culprits<span class="study-source-link"> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>)</span>. A new drug is the likely cause if platelets recover after stopping it, usually in 7 to 10 days, and stay normal on the other drugs. Exclude other causes.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1513">Hazzard pp. 1513–1515</a> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>); Harrison 22e, pp. 437, 443, 784, 828, 921, 923–925, 1219; Kashiwagi et al., diagnosis of immune thrombocytopenia, 2023; Marini et al., drug-induced immune thrombocytopenias, 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1513">Hazzard pp. 1513–1515</a> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>); Harrison 22e, pp. 437, 443, 784, 828, 921, 923–925, 1219; Kashiwagi et al., diagnosis of immune thrombocytopenia, 2023; Marini et al., drug-induced immune thrombocytopenias, 2022; ISTH guideline on thrombotic thrombocytopenic purpura, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e247c689f7a545bc6908eec6,mcq-3906ed2ba944bc31f884ba0c">Asked 2x · 2026, 2023</a></p>
 
 ## Platelets fall on heparin
@@ -89,9 +91,13 @@ After history and examination, send a blood count with reticulocytes, metabolic 
 
 Bone marrow is not routine. Examine it when a second cytopenia is unexplained or the first treatment fails.
 
-Treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L` with no or minor bleeding. First-line therapy is **prednisone 0.5–2.0 mg/kg/day** or dexamethasone 40 mg/day for 4 days. On steroids, watch blood pressure, glucose, sleep, mood, stomach, muscles and bones.
+**Serious bleeding** (brain, or gut with a falling hemoglobin): admit him and give immunoglobulin into the vein, high-dose dexamethasone and platelets together. Stop at once every drug that promotes bleeding.
 
-At **20 to 50 × 10⁹/L** the added bleeding risks decide. One review<span class="study-source-link"> (2023)</span> advises considering treatment at this count when a patient without an anticoagulant has more than two of these:
+**No or minor bleeding, exam:** treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L`. First-line therapy is **prednisone 0.5–2.0 mg/kg/day** or dexamethasone 40 mg/day for 4 days. On steroids, watch blood pressure, glucose, sleep, mood, stomach, muscles and bones.
+
+**In older patients** one review<span class="study-source-link"> (2023)</span> gives prednisone for only 3 weeks, and often dexamethasone 20 mg/day instead of 40 when he is frail. It treats everyone below `20 × 10⁹/L`. With an anticoagulant, a count above 50 is safer.
+
+At **20 to 50 × 10⁹/L** the added bleeding risks decide. The same review advises considering treatment when a patient without an anticoagulant has more than two of these:
 
 - age over 80, frailty
 - earlier bleeding
@@ -124,7 +130,7 @@ PT tests the extrinsic pathway (factor VII) and aPTT the intrinsic pathway (fact
 
 The wrong choices, liver disease, DIC and vitamin K deficiency, prolong the PT first.
 
-Factor XI deficiency is frequent among Ashkenazi and Iraqi Jews: **6% are carriers**. The bleeding varies and often follows surgery. Spontaneous bleeding is rare, but bruises, bleeding gums, nosebleeds and heavy periods are common.
+Factor XI deficiency is frequent among Ashkenazi and Iraqi Jews: **6% are carriers**. The bleeding varies and often follows surgery. Spontaneous bleeding is rare, but bruises, bleeding gums, nosebleeds and heavy periods are common, above all after an injury.
 
 ### Lupus anticoagulant and acquired hemophilia A
 
@@ -134,7 +140,11 @@ The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs t
 
 More than 20% die when the diagnosis is late or missed.
 
-In the mixing study the aPTT may correct at first, but it is long again after incubation at 37 °C.
+**The mixing study** tells who bleeds and who clots. His plasma is mixed with normal plasma, and the aPTT is measured at once and after incubation at 37 °C:
+
+- **It corrects and stays corrected:** a factor is missing, such as factor XI.
+- **It may correct at first, but is long after incubation:** an antibody against factor VIII, and he bleeds.
+- **It does not correct:** a lupus anticoagulant, and he clots. Heparin in the sample can look the same.
 
 The bleeding requires a bypassing agent: activated prothrombin complex concentrate or recombinant factor VIIa. Recombinant porcine factor VIII can be effective too. Usually start immunosuppression early to remove the antibody.
 
@@ -240,7 +250,9 @@ Only about 20% of patients examined for DVT have one, so score first.
 | **Unlikely** | D-dimer first.<br>Negative: ruled out.<br>Positive: ultrasound. | D-dimer first.<br>Negative: ruled out.<br>Positive: CT angiography. |
 | **Likely** | Ultrasound first, even if D-dimer is negative.<br>Ultrasound negative: measure D-dimer.<br>D-dimer negative: essentially ruled out.<br>D-dimer positive: ultrasound again in 1 week. | Straight to CT angiography. |
 
-From age 50, in outpatients with suspected PE, the D-dimer cutoff is **age × 10 µg/L** if the assay's usual cutoff is 500. A result between 500 and his own cutoff is still negative.
+**In a patient already in hospital** the scores were not validated, and D-dimer is often high from the illness itself. It rarely helps.
+
+From age 50, in outpatients in whom PE is **unlikely**, the D-dimer cutoff is **age × 10 µg/L** if the assay's usual cutoff is 500. A result between 500 and his own cutoff is still negative.
 
 > Current practice (not the book): Exam: in suspected DVT, the age-adjusted D-dimer cutoff is still being validated and not yet in clinical use. Now: from age 50, the same cutoff may safely rule out DVT when the Wells score says DVT is unlikely. The study used a highly sensitive test. <span class="study-source-link">— JAMA, 2026</span>
 
@@ -268,7 +280,7 @@ Subtract 2 points if an alternative diagnosis is at least as likely.
 
 Oxygen saturation is not part of the score. The page [Respiratory System](?chapter=80s&focus=full) reads the same points in three bands.
 
-**Exam:** Hip fracture surgery two weeks ago (1.5), a pulse of 120 (1.5) and hemoptysis (1) make 4, the highest score, yet still "unlikely". Cancer in remission and a pulse of 95 give no points.
+**Exam:** Hip fracture surgery two weeks ago (1.5), a pulse of 120 (1.5) and hemoptysis (1) make 4, the highest of the four patients. If no other diagnosis is as likely as PE, add 3: with 7 she is "likely" and goes straight to CT. Cancer in remission and a pulse of 95 give no points.
 
 ### The pictures
 
@@ -306,12 +318,12 @@ An uncomplicated leg clot, or a PE at low risk by the PE severity index (PESI), 
 
 | DOAC | Dose for a clot | Limits |
 | :--- | :--- | :--- |
-| Apixaban | 10 mg twice daily for 7 days, then 5 mg twice daily. | No dose adjustment for the kidneys. |
-| Rivaroxaban | 15 mg twice daily for 21 days, then 20 mg once daily, both with food. | Avoid if creatinine clearance (CrCl) is below 30 mL/min. |
+| Apixaban | 10 mg twice daily for 7 days, then 5 mg twice daily. | **Exam:** no dose adjustment for the kidneys. **Now, in Israel:** caution at a CrCl of 15 to 29, not below 15 or on dialysis. |
+| Rivaroxaban | 15 mg twice daily for 21 days, then 20 mg once daily, both with food. | **Exam:** avoid if creatinine clearance (CrCl) is below 30 mL/min. **Now:** below 15 mL/min. Between 15 and 30 the proof is thin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | Dabigatran | 150 mg twice daily, after 5 days of parenteral therapy. | Avoid if CrCl is below 30 mL/min. |
 | Edoxaban | 60 mg daily, after 5 days of parenteral therapy. | 30 mg daily if CrCl is 15 to 50 mL/min, weight is 60 kg or less, or with certain P-glycoprotein inhibitors.<br>Avoid below 15 mL/min. |
 
-**From age 75 a DOAC does better than warfarin for a clot**: fewer new clots and fewer major bleeds.
+**From age 75 a DOAC does better than warfarin for a clot**: fewer new clots and fewer major bleeds. For long treatment choose apixaban before rivaroxaban, because it bleeds less<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 Before an anticoagulant, and from time to time on it, check kidney and liver function, platelets and all his drugs.
 
@@ -325,7 +337,7 @@ After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice 
 
 | The patient has | The choice |
 | :--- | :--- |
-| Poor kidney function or high bleeding risk | Unfractionated heparin (UFH) into the vein, if rapid reversal may be needed: half-life 30 to 60 minutes.<br>Low-molecular-weight heparin (LMWH) can accumulate.<br>No fondaparinux below a CrCl of 30 mL/min. |
+| Poor kidney function or high bleeding risk | Unfractionated heparin (UFH) into the vein, if rapid reversal may be needed: half-life 30 to 60 minutes.<br>Low-molecular-weight heparin (LMWH) can accumulate: below a CrCl of 30 mL/min enoxaparin 1 mg/kg **once** a day.<br>No fondaparinux below a CrCl of 30 mL/min. |
 | CrCl of 15 to 29 mL/min | Apixaban at full clot dose, with caution.<br>In Israel, not recommended below 15 mL/min or on dialysis<span class="study-source-link"> (Israeli apixaban guide, 2026)</span>. |
 | Cancer | A DOAC or LMWH<span class="study-source-link"> (ASH, 2021)</span>, until he is declared cancer-free.<br>For a DVT or pulmonary embolism with an active gastrointestinal cancer, favor LMWH<span class="study-source-link"> (Harrison 22e, p. 2163)</span>. |
 | Antiphospholipid syndrome | Warfarin, not a DOAC. |
@@ -355,11 +367,13 @@ After stopping, under 3% a year recur if the trigger was major surgery or trauma
 
 **Post-thrombotic syndrome** affects 20% to 50%, 1 to 2 years after a leg clot. **Chronic thromboembolic pulmonary hypertension (CTEPH)** follows 0.4% to 6.2% of PEs and, untreated, can lead to right heart failure and death.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1517">Hazzard p. 1517</a>, <a href="?chapter=96#p1519">pp. 1519–1521</a>; Harrison 22e, pp. 947, 949, 952–953, 2162–2163; ASH guideline on venous thromboembolism in cancer, 2021; Eliquis (apixaban) label (FDA), 2025; Israeli apixaban guide, 2026; Xarelto (rivaroxaban) label (FDA), 2026; Savaysa (edoxaban) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1517">Hazzard p. 1517</a>, <a href="?chapter=96#p1519">pp. 1519–1521</a>; Harrison 22e, pp. 947, 949, 952–953, 2162–2163; ASH guideline on venous thromboembolism in cancer, 2021; Lovenox (enoxaparin) label (FDA); Eliquis (apixaban) label (FDA), 2025; Israeli apixaban guide, 2026; Xarelto (rivaroxaban) label (FDA), 2026; Savaysa (edoxaban) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026</p>
 
 ## Bleeding on an anticoagulant
 
-A HAS-BLED score of **3 or more** means high bleeding risk<span class="study-source-link"> (<a href="?chapter=77#p1202">chapter 77</a>)</span>. By itself it never forbids the drug. Tested mainly in atrial fibrillation on warfarin, it shows what to correct:
+**Serious bleeding now:** stop the anticoagulant and any antiplatelet drug, give fluids and blood as needed, and find and treat the site. Reverse the drug when the bleeding threatens life, sits in a critical organ or a closed space, or goes on. Vitamin K does not help against a DOAC.
+
+**Before he bleeds:** a HAS-BLED score of **3 or more** means high bleeding risk<span class="study-source-link"> (<a href="?chapter=77#p1202">chapter 77</a>)</span>. By itself it never forbids the drug. Tested mainly in atrial fibrillation on warfarin, it shows what to correct:
 
 - Stop unindicated antiplatelets and replace NSAIDs with acetaminophen or a selective COX-2 inhibitor
 - Control blood pressure
@@ -417,10 +431,10 @@ An injured vessel wall, slow flow and blood that clots too easily (Virchow's tri
 | Wells points for pulmonary embolism | 3 each: signs of a leg clot, embolism likeliest.<br>1.5 each: heart rate over 100, surgery or immobility within 4 weeks, earlier clot.<br>1 each: hemoptysis, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> · <span class="exam-chip">2021</span> |
 | Padua score | 4 or more: high clot risk in medical inpatients.<br>3 each: earlier clot, active cancer, immobility 3 days or more, thrombophilia. 2: trauma or surgery in the last month. | <span class="study-source-link"><a href="?chapter=96#p1522">p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Wells score: likely or not | Deep vein thrombosis (DVT) is likely at 2 or more.<br>Pulmonary embolism (PE) is likely above 4. | <span class="study-source-link"><a href="?chapter=96#p1517">p. 1517</a>, <a href="?chapter=96#p1518">p. 1518</a></span> |
-| Age-adjusted D-dimer cutoff | From age 50 in outpatients with suspected PE: age × 10 µg/L, if the usual cutoff is 500. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> |
-| Immune thrombocytopenia (ITP) | Isolated platelets below 100 × 10⁹/L define it.<br>Treat below 30 with no or minor bleeding: prednisone 0.5 to 2.0 mg/kg a day, or dexamethasone 40 mg a day for 4 days. | <span class="study-source-link"><a href="?chapter=96#p1513">p. 1513</a>, <a href="?chapter=96#p1514">p. 1514</a></span> |
-| Apixaban for a clot | 10 mg twice daily for 7 days, then 5 mg twice daily.<br>After 6 months, 2.5 mg twice daily is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953</span> |
-| Rivaroxaban for a clot | 15 mg twice daily for 21 days, then 20 mg a day.<br>Avoid below a creatinine clearance (CrCl) of 30 mL/min. After 6 months, 10 mg is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953</span> |
+| Age-adjusted D-dimer cutoff | Only when PE is unlikely by the Wells score, in outpatients from age 50: age × 10 µg/L, if the usual cutoff is 500. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> |
+| Immune thrombocytopenia (ITP) | Isolated platelets below 100 × 10⁹/L define it.<br>Treat below 30 with no or minor bleeding: prednisone 0.5 to 2.0 mg/kg a day, or dexamethasone 40 mg a day for 4 days.<br>Serious bleeding: immunoglobulin, dexamethasone and platelets together. | <span class="study-source-link"><a href="?chapter=96#p1513">p. 1513</a>, <a href="?chapter=96#p1514">p. 1514</a></span> |
+| Apixaban for a clot | 10 mg twice daily for 7 days, then 5 mg twice daily.<br>Now, in Israel: not below a creatinine clearance of 15 mL/min or on dialysis.<br>After 6 months, 2.5 mg twice daily is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953</span> |
+| Rivaroxaban for a clot | 15 mg twice daily for 21 days, then 20 mg a day, both with food.<br>**Exam:** avoid below a creatinine clearance (CrCl) of 30 mL/min. **Now:** below 15, and between 15 and 30 the proof is thin.<br>After 6 months, 10 mg is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953; AGS Beers Criteria, 2023</span> |
 | Dabigatran and edoxaban | Both start after 5 days of parenteral therapy. Dabigatran: 150 mg twice daily, not below CrCl 30.<br>Edoxaban: 60 mg a day, 30 mg if CrCl is 15 to 50, weight 60 kg or less, or with certain P-glycoprotein inhibitors. None below CrCl 15. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a></span> |
 | How long to anticoagulate | Provoked by a passing risk factor: 3 months.<br>Unprovoked with low to moderate bleeding risk: longer. Nearly 20% recur within 2 years. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a></span> |
 | Starting warfarin for a clot | Overlap heparin at least 5 days, and until the international normalized ratio (INR) is over 2.0 for 24 hours.<br>Target INR 2.0 to 3.0. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> |
