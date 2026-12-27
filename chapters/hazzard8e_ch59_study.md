@@ -107,7 +107,7 @@ Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Al
 
 In Alzheimer disease, amyloid beta 42 **falls** in the spinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
 
-**Exam:** A credited choice wrongly had both rising. Chronic ischemic changes on MRI, from chronic hypertension, were credited too.
+**Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
 
 By each definition, the diagnosis needs:
 
