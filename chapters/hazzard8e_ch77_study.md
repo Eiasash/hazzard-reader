@@ -51,8 +51,10 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 | **Apixaban** | **5 mg twice a day.** 2.5 mg twice a day when **2 of 3** are true: age 80 or more, 60 kg or less, creatinine 1.5 mg/dL or more. Israel: 2.5 mg also at a creatinine clearance of 15 to 29 mL/min. |
 | **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It bleeds more from the gut. |
 | **Edoxaban** | 60 mg a day. 30 mg at a clearance of 15 to 50 mL/min, at 60 kg or less, or with dronedarone, cyclosporine, erythromycin or ketoconazole. It protects less above 95 mL/min. |
-| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30, and never with dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth. It bleeds more from the gut. |
+| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It bleeds more from the gut. |
 | **Warfarin** | An INR of 2 to 3 for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
+
+**Never dabigatran together with** dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth.
 
 **On dialysis, or below 15 mL/min,** give no dabigatran, rivaroxaban or edoxaban.
 
