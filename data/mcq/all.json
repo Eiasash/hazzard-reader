@@ -50979,20 +50979,20 @@
     "id": "mcq-c4c4d93a9f3bef6915e4b40c",
     "sourceIndex": 691,
     "kind": "practice",
-    "q": "A 71-year-old with stable lung disease starts supervised strengthening. Vital signs recover promptly after the session. At 24 hours he has severe thigh soreness and fatigue that limited dressing and walking, with normal-colored urine and no swelling. Which plan is best for the next session after recovery?",
+    "q": "A 71-year-old with stable lung disease starts supervised strengthening. Vital signs recover promptly after the session. At 24 hours he has severe thigh soreness and fatigue that limited dressing and walking. Creatine kinase is normal. Which plan is best for the next session after recovery?",
     "o": [
       "Repeat the same load next session",
       "Progress to a heavier load",
       "Lower the load next session",
-      "Pause and measure creatine kinase"
+      "Switch from strengthening to treadmill walking"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Resume at a lower load after recovery. Soreness that limits dressing and walking indicates excessive stress, so allow at least a day of rest between strengthening sessions.**\n\n**A. Repeat the same load next session.** Mild next-day soreness is expected and allows the same load. His soreness was severe and limited dressing and walking, which exceeds that response.\n**B. Progress to a heavier load.** Progression follows when he completes the sets easily without lasting symptoms. Prompt recovery of vital signs shows only acute tolerance, not recovery at 24 hours.\n**C. Lower the load next session.** Ask about daily function the day after each session while adjusting the exercise load.\n**D. Pause and measure creatine kinase.** Dark urine with muscle pain would strengthen concern for rhabdomyolysis. Normal urine color alone cannot exclude muscle injury.\n\nTrap: Do not repeat the same load solely because his vital signs recovered in the gym. Ask what he could do the following morning.\n\nReference · Hazzard 8e, ch. 55, pp. 824–825. Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 824, 825 and Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118",
+    "explanation": "**Resume at a lower load after recovery. Soreness that limits dressing and walking indicates excessive stress, so allow at least a day of rest between strengthening sessions.**\n\n**A. Repeat the same load next session.** Mild next-day soreness is expected and allows the same load. His soreness was severe and limited dressing and walking, which exceeds that response.\n**B. Progress to a heavier load.** Progression follows when he completes the sets easily without lasting symptoms. Prompt recovery of vital signs shows only acute tolerance, not recovery at 24 hours.\n**C. Lower the load next session.** Severe soreness and fatigue show that the last load was too heavy for him. Rhabdomyolysis is confirmed by a raised creatine kinase, and his is normal. Normal urine alone would not have ruled it out.\n**D. Switch from strengthening to treadmill walking.** One session that was too heavy is a reason to lower the load, not to stop strengthening. Treadmill walking would fit peripheral arterial disease, where it improves walking more than strength training does.\n\nTrap: Do not repeat the same load solely because his vital signs recovered in the gym. Ask what he could do the following morning.\n\nReference · Hazzard 8e, ch. 55, pp. 824–825, 830. Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 824, 825, 830 and Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118",
     "images": [],
     "topic": 36,
     "law": false,
@@ -51001,11 +51001,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 55, pp. 824, 825 and Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118",
+      "locator": "Hazzard 8e, Ch. 55, pp. 824, 825, 830 and Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B5",
+      "release": "v1100",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T03:03:54+00:00"
+      "changedAt": "2026-12-27T19:06:59+00:00"
     },
     "optionRationales": [
       [
@@ -51026,14 +51026,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower the load next session.** Ask about daily function the day after each session while adjusting the exercise load."
+          "body": ". Lower the load next session.** Severe soreness and fatigue show that the last load was too heavy for him. Rhabdomyolysis is confirmed by a raised creatine kinase, and his is normal. Normal urine alone would not have ruled it out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pause and measure creatine kinase.** Dark urine with muscle pain would strengthen concern for rhabdomyolysis. Normal urine color alone cannot exclude muscle injury."
+          "body": ". Switch from strengthening to treadmill walking.** One session that was too heavy is a reason to lower the load, not to stop strengthening. Treadmill walking would fit peripheral arterial disease, where it improves walking more than strength training does."
         }
       ]
     ],
@@ -51062,17 +51062,17 @@
         ]
       },
       {
-        "text": "\nTrap: Do not repeat the same load solely because his vital signs recovered in the gym. Ask what he could do the following morning.\n\nReference · Hazzard 8e, ch. 55, pp. 824–825. Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction."
+        "text": "\nTrap: Do not repeat the same load solely because his vital signs recovered in the gym. Ask what he could do the following morning.\n\nReference · Hazzard 8e, ch. 55, pp. 824–825, 830. Izquierdo et al., ICFSR global consensus 2025, Progressive resistance training, PMC11812118. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction."
       }
     ],
     "content_changed": true,
     "he": {
-      "q": "בן 71 עם מחלת ריאות יציבה, מתחיל תרגול לחיזוק שרירים בהשגחה. לאחר האימון הסימנים החיוניים חוזרים במהירות לערכם הקודם. כעבור 24 שעות יש לו כאב שרירים חזק בירכיים ועייפות, שהגבילו אותו בהתלבשות ובהליכה; צבע השתן תקין ואין נפיחות. איזו תוכנית מתאימה ביותר לאימון הבא, לאחר ההתאוששות?",
+      "q": "בן 71 עם מחלת ריאות יציבה, מתחיל תרגול לחיזוק שרירים בהשגחה. לאחר האימון הסימנים החיוניים חוזרים במהירות לערכם הקודם. כעבור 24 שעות יש לו כאב שרירים חזק בירכיים ועייפות, שהגבילו אותו בהתלבשות ובהליכה. CPK תקין. איזו תוכנית מתאימה ביותר לאימון הבא, לאחר ההתאוששות?",
       "o": [
         "חזרה על אותו עומס באימון הבא",
         "התקדמות לעומס כבד יותר",
         "הפחתת העומס באימון הבא",
-        "הפסקה ומדידת CPK"
+        "הליכה על מסילה במקום תרגול לחיזוק"
       ]
     }
   },

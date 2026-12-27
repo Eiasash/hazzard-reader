@@ -223426,24 +223426,6 @@
       "firstSix": "Initial training sessions can use weights",
       "sha256": "2369d3602498d9804d11b2846bbaa5abcb661f67fb358f4314136b426e855392"
     },
-    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/2@41b54c3b1a272f0df1d9fc282a7faac57423a0d11b84d7999d3507d48a27e1ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Persons who are beginning an exercise",
-      "sha256": "c8d056f054b6d2461d28cf8f09e99ae87b2aa2cc54e9a388b522675d92117ff5"
-    },
-    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/3@0ba3399b1bbb3fe4ea9a688036305615cc06a13777f8e16d5f364e41f2da876b": {
-      "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
-      "locator": "section: Introduction",
-      "firstSix": "The diagnosis is based on clinical",
-      "sha256": "7a20080148593d870b82529dcbb7d74be0d6e475fa6bf3022d07a0ba59d9c75e"
-    },
-    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/3@622cd7aa0fc385fd7877df10762800db98a03432a092f8e7c67090346a4749bf": {
-      "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
-      "locator": "section: Introduction",
-      "firstSix": "The diagnosis is based on clinical",
-      "sha256": "7a20080148593d870b82529dcbb7d74be0d6e475fa6bf3022d07a0ba59d9c75e"
-    },
     "question/mcq-c4c4d93a9f3bef6915e4b40c/trap@6a1f2883f9ee3274f72e7efc25767fc75467afb32be7c3a2a511b43f470370c3": {
       "source": "Hazzard 8e",
       "locator": "p. 825",
@@ -642173,6 +642155,44 @@
       "locator": "PDF p. 2",
       "firstSix": "Estimated Percentages of Dementia Attributable to",
       "sha256": "d677f60a33be5bd7a1b645b41504b2f12c43a94fd064e99c9aa501fb2fdce5e8"
+    },
+    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/3@61a1c872499cde1060aa40e4fe9df559c9bc4d2fc3329b6c80da3c916178339f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Severe muscle soreness and general body",
+      "sha256": "6e73c314c1f67364e7f98ff649aab7eeec784852364456e07e6d9471a7877f21"
+    },
+    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/3@1d4afc0e3761b3e57b469deb975e9f723fb6004f58f30c5261d69614475e7163": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Treadmill walking has been shown to",
+      "sha256": "d738bb751ce51bc6ea71c0958791135f6053be9e59df063add8f1ed433189cac"
+    },
+    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/2@5ef0aeff204d6caba33036e7ba24778d9ed75518daf4cbcf5ddebd33ef5d2914": {
+      "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "The diagnosis is based on clinical",
+      "sha256": "7a20080148593d870b82529dcbb7d74be0d6e475fa6bf3022d07a0ba59d9c75e",
+      "also": [
+        {
+          "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
+          "locator": "section: Introduction",
+          "firstSix": "It is confirmed by increased creatine",
+          "sha256": "8085012e7053d8f53d83392ab950eca82dcb85dcb64198003dcf266f256bb10e"
+        }
+      ]
+    },
+    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/2@8f834ad72c7a21d79e6d7836f95940bac2ed2cea224f2eb94b305011e93cf011": {
+      "source": "guidelines/PMC10782688-2024-rhabdomyolysis-older-adults-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "It is confirmed by increased creatine",
+      "sha256": "8085012e7053d8f53d83392ab950eca82dcb85dcb64198003dcf266f256bb10e"
+    },
+    "question/mcq-c4c4d93a9f3bef6915e4b40c/option/2@f80201d3937eb4e2e5bd9244a17190192c4d06e79aa60a4982e34e8c7860dca2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Severe muscle soreness and general body",
+      "sha256": "6e73c314c1f67364e7f98ff649aab7eeec784852364456e07e6d9471a7877f21"
     }
   },
   "corrections": {
@@ -666122,7 +666142,7 @@
     },
     "question/mcq-c4c4d93a9f3bef6915e4b40c": {
       "issue": "explanation-contrast",
-      "change": "33f6cbaf5d0eb9ccc1570d8ff73502e4c7e572d7926eb939d2d355d7d1ae0cb6"
+      "change": "30813351bceca5c796b9cb5fef4993633a7c307ec7543593e5b87592772f0528"
     },
     "question/mcq-c4c84a0afda2637f304aced5": {
       "change": "653006715907248930abfcb933b8269d36ab980ebac3af67f68e171d73430b27",
