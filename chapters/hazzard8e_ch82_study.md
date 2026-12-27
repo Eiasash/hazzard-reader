@@ -10,6 +10,8 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 
 **Exam:** a woman of 79 goes from 0.8 to 1.1 mg/dL within a year, without complaints. This is not age: her muscle has shrunk, so the creatinine should have stayed stable. An eGFR of 51.1 is stage 3a, not stage 2.
 
+**A rise of 0.3 mg/dL within 48 hours is acute kidney injury,** also when the result is still inside the normal range<span class="study-source-link"> (KDIGO, 2012)</span>. A meal of cooked meat or fish can raise it for some hours too, so repeat the test at least 12 hours after such a meal<span class="study-source-link"> (KDIGO, 2024)</span>.
+
 **The first rise costs the most.** Clearance and creatinine lie on a curve, not on a straight line. From 0.8 to 1.5 mg/dL he loses far more filtration than from 1.5 to 3, or from 3 to 5.5.
 
 **Cockcroft-Gault** gives the clearance in mL/min: (140 − age) × weight in kg ÷ (72 × creatinine in mg/dL). Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL.
@@ -21,7 +23,7 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 | **Cockcroft-Gault** | Doses of drugs | Probably too high in frail women with little muscle |
 | **MDRD** | The older automatic eGFR | Made from people of 18 to 70, never tested in the very old or frail |
 | **CKD-EPI** | Today's automatic eGFR, more accurate than MDRD | It still needs the creatinine, and so the muscle. |
-| **Cystatin C** | A patient with little muscle: it does not depend on it. | Best used together with creatinine |
+| **Cystatin C** | A patient with little muscle: it does not depend on it. | Best used together with creatinine. After an amputation in a healthy person use it alone. |
 | **24-hour urine** | **Exam:** the most reliable routine test in the very old and frail | A little too high, because the tubule adds creatinine |
 | **Iothalamate clearance** | The gold standard | Too expensive for every day |
 
@@ -58,15 +60,28 @@ About 5% to 10% lose filtration fast without another disease. High blood pressur
 
 **How high?** The book counts from above 5.3, and today 5.5 mmol/L is the limit<span class="study-source-link"> (Harrison 22e, p. 358)</span>. It is **mild from 5.5, moderate from 6.0 and severe from 6.5 mmol/L**<span class="study-source-link"> (UKKA, 2026)</span>.
 
-He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. Peaked T waves, a long PR, a lost P wave and a wide QRS are typical, but seldom come in this order. **A normal ECG does not make it safe.**
+He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. Peaked T waves, a long PR, a lost P wave and a wide QRS are typical, but seldom come in this order. **From 6.0 mmol/L take an ECG at once, but a normal one does not make it safe.**
 
 **Severe, or a slow heart or a block on the ECG: three steps at once**
 
 | The step | What you give | What to know |
 |---|---|---|
-| **First: protect the heart** | Calcium gluconate IV | It works at once, but not for long. The potassium stays as high as it was. |
-| **Then: push it into the cells** | **Insulin**, 10 units in 25 g of glucose, or an inhaled beta-agonist | Insulin works within 15 minutes, the beta-agonist longer. Check the blood glucose for at least 6 hours. |
-| **Last: take it out of the body** | A loop diuretic, a binder or dialysis | The diuretic needs a kidney that still works. |
+| **First: protect the heart** | Calcium gluconate IV, when the ECG has changed | It works at once, but not for long. The potassium stays as high as it was. |
+| **Then: push it into the cells** | **Insulin**, 10 units with 25 g of glucose. Add nebulized salbutamol, 10 to 20 mg, never alone. | Insulin works within 15 minutes, salbutamol longer. In heart disease give 10 mg, on a monitor. |
+| **Last: take it out of the body** | A loop diuretic, the binder **SZC** (10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once. |
+
+**How much calcium gluconate 10%?**
+
+- **Harrison:** 10 mL over 2 to 3 minutes. Look at the ECG: no change, or the changes come back, give it again<span class="study-source-link"> (22e, p. 361)</span>.
+- **Now:** 30 mL over 10 minutes, because the repeats are easily left out<span class="study-source-link"> (UKKA, 2026)</span>.
+- **On digoxin,** only if he really needs it: 10 mL in 100 mL of 5% glucose, over 20 to 30 minutes.
+
+**Measure the glucose before the insulin,** and check it for at least 6 hours after.
+
+- **Below 126 mg/dL:** add 10% glucose, 50 mL an hour for 5 hours<span class="study-source-link"> (UKKA, 2026)</span>.
+- **From 200 to 250 mg/dL:** give the insulin without glucose<span class="study-source-link"> (Harrison 22e, p. 361)</span>.
+
+**Moderate, 6.0 to 6.4 mmol/L:** calcium if the ECG has changed, and think of insulin with glucose<span class="study-source-link"> (UKKA, 2026)</span>.
 
 **Exam:** a push of bicarbonate is not part of the acute treatment. The book gives bicarbonate only when he is also acidotic.
 
@@ -80,16 +95,19 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **Trimethoprim with sulfamethoxazole** in a patient who takes spironolactone
 - An NSAID
 - Diabetes, weak kidneys and little muscle
-- **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis)
+- **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis). Heparin lowers it too.
+- **Constipation** in chronic kidney disease<span class="study-source-link"> (UKKA, 2026)</span>
 - **Adrenal insufficiency:** he comes again and again with dehydration and tiredness, and saline puts it right.
 
 **Exam:** a normal anion gap acidosis with a high potassium means **too little aldosterone**, that is type 4 renal tubular acidosis.
 
 **Exam:** stop the drug that causes a high potassium.
 
-**Now:** in chronic kidney disease keep the ACE inhibitor or ARB. Lower the potassium with diet, a diuretic or a binder, and reduce the drug only if that fails<span class="study-source-link"> (KDIGO, 2024)</span>.
+**Now:** in a stable patient with chronic kidney disease keep the ACE inhibitor or ARB. Lower the potassium with diet, a diuretic or a binder, and reduce the drug only if that fails<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-**Start SZC from 5.5 mmol/L and patiromer from 6.0 mmol/L**, when the high potassium persists and is confirmed<span class="study-source-link"> (UKKA, 2026)</span>. Both are for heart failure, or CKD stage 3b to 5 not on dialysis, when the ACE inhibitor or ARB cannot reach its full dose<span class="study-source-link"> (UKKA, 2026)</span>. They replace the resin (SPS), which can kill the bowel wall.
+**In acute illness, dehydration or acute kidney injury hold it,** whatever the potassium. From 6.0 mmol/L stop it too, if he may not get a binder<span class="study-source-link"> (UKKA, 2026)</span>.
+
+**A high potassium that lasts, outside the hospital:** start SZC from 5.5 mmol/L and patiromer from 6.0 mmol/L, when it is confirmed<span class="study-source-link"> (UKKA, 2026)</span>. Both are for heart failure, or CKD stage 3b to 5 not on dialysis, when the ACE inhibitor or ARB cannot reach its full dose<span class="study-source-link"> (UKKA, 2026)</span>. They replace the resin (SPS), which can kill the bowel wall.
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard p. 1271</a>; Harrison 22e, pp. 358, 361; UKKA, 2026; KDIGO, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7f1da57f641c281b8dd1d40,mcq-a048ac58a4684acecde15357,mcq-99459c812e2b52319571977f,mcq-4ad821566fb38aba47438d71">Asked 4x · 2025, 2024</a></p>
@@ -122,7 +140,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 ## Chronic kidney disease: stage it, refer, protect
 
-**It is chronic** when damage (mostly protein in the urine) or a low filtration lasts **3 months or more**. So repeat a single low value.
+**It is chronic** when damage (mostly protein in the urine) or a low filtration lasts **3 months or more**. So repeat a single low value. Small kidneys on an ultrasound prove it at once<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 **The stages**
 
@@ -134,9 +152,15 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 | **4** | 15 to 29 | **Refer** to a nephrologist, and talk about dialysis. |
 | **5** | Below 15, or dialysis | Kidney failure |
 
-**Add the albumin** in the urine: A1 is a ratio to creatinine below 30 mg/g, A2 is 30 to 300, A3 above 300 mg/g. Confirm 30 or more in the first urine of the morning<span class="study-source-link"> (KDIGO, 2024)</span>.
+**Add the albumin** in the urine: A1 is a ratio to creatinine below 30 mg/g, A2 is 30 to 300, A3 above 300 mg/g. Confirm 30 or more in the first urine of the morning<span class="study-source-link"> (KDIGO, 2024)</span>. In a light patient with little muscle the ratio reads too high.
 
-**Refer also** when the ratio stays above 700 mg/g, the blood pressure resists treatment, the potassium stays abnormal, or the calculated risk of kidney failure within 5 years reaches 3% to 5%<span class="study-source-link"> (KDIGO, 2024)</span>.
+**Refer also**<span class="study-source-link"> (KDIGO, 2024)</span>:
+
+- **The filtration falls** by more than 20% and stays down, or by more than 30% after starting an ACE inhibitor, an ARB or an SGLT2 inhibitor.
+- **The blood pressure** stays high on 4 drugs.
+- **The potassium** stays abnormal.
+- **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
+- **The albumin** stays above 300 mg/g, by the book. Now: above 700 mg/g, or from 300 with blood in the urine.
 
 **Complications:** high blood pressure, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
 
@@ -145,10 +169,12 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 | What | The target | Take care |
 |---|---|---|
 | **Blood pressure** | Systolic below 120 mm Hg, with an ACE inhibitor or an ARB. | Never both. Less strict in frailty, falls, orthostatic hypotension or a very short life ahead. |
-| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more. | Go on with it below 20, until dialysis. |
+| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more. | Go on with it below 20, until dialysis. Pause it when he vomits, eats almost nothing or has an operation: danger of ketoacidosis. |
 | **Finerenone** | Type 2 diabetes, eGFR above 25, and albumin above 30 mg/g in spite of the full ACE inhibitor or ARB | Only with a normal potassium |
 | **Protein** | 0.8 g/kg a day in stages 3 to 5. | More in frailty or sarcopenia. Not above 1.3 g/kg if the disease may progress. |
-| **Poisons** | No NSAID, no aminoglycoside. | Fit the dose and the interval of every drug to the kidney. |
+| **Poisons** | No NSAID by mouth, no aminoglycoside. For a painful knee diclofenac gel is safer than tablets, but take care in severe kidney disease. | Fit the dose and the interval of every drug to the kidney. |
+
+**After starting an ACE inhibitor or an ARB** the creatinine may rise. Go on, unless it rises by more than 30% within 4 weeks<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 Treat blood lipids, glucose and overweight too.
 
@@ -189,7 +215,7 @@ Kidney failure is a disease of old age: new cases peak from 80 to 84. After givi
 | Renal blood flow and resistance | Flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade.<br>Resistance rises in both afferent and efferent arterioles. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
 | Kidney mass with age | It declines after the fourth decade, chiefly the cortex.<br>The medulla is relatively spared. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
 | Glomeruli on biopsy in old age | Basement membrane thickening and sclerosis.<br>By age 50, every autopsy without known kidney disease showed some sclerosis. | <span class="study-source-link"><a href="?chapter=82#p1272">p. 1272</a></span> · <span class="exam-chip">2023</span> |
-| Treating acute hyperkalemia | First calcium gluconate 10%, 10 mL IV over 2 to 3 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
+| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
 | Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>Moderate from 6.0, severe from 6.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, UKKA 2026</span> |
 | Drug pairs that raise potassium | Trimethoprim–sulfamethoxazole with spironolactone.<br>Two renin–angiotensin blockers together. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
 | Hypokalemia: cutoff and frequency | Below 3.5 mmol/L in serum.<br>It is reported in 21% of hospital patients.<br>On diuretics or a low-potassium diet, up to 5% of older adults have it. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> · <span class="exam-chip">2024, 2023</span> |
