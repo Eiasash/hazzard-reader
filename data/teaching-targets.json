@@ -1821,7 +1821,7 @@
     "study-target": [
       "106s",
       "full",
-      "intravenous ceftriaxone or ertapenem before any"
+      "with fever and vomiting start ceftriaxone into a vein"
     ]
   },
   "mcq-615da4372f3d7cd89c632fe0": {
@@ -3892,6 +3892,11 @@
       "106",
       "full",
       "rarely infection may be hematogenous"
+    ],
+    "study-target": [
+      "106s",
+      "full",
+      "staphylococcus aureus also mrsa may come from the blood"
     ]
   },
   "mcq-d4fd47aa770b9e610bf17b41": {
@@ -11332,7 +11337,7 @@
     "study-target": [
       "106s",
       "full",
-      "perineal pain and a tender prostate on digital exam point to acute prostatitis"
+      "cystitis that keeps coming back fever or pain"
     ]
   },
   "mcq-d9456b2f5c7dbf7f2d6c437f": {
@@ -11388,7 +11393,7 @@
     "study-target": [
       "106s",
       "full",
-      "2 species or in and out"
+      "cfu ml is enough"
     ]
   },
   "mcq-f5077299180bad4ac4e614a8": {
@@ -13327,7 +13332,7 @@
     "study-target": [
       "106s",
       "full",
-      "reserve only tendon rupture aortic dissection qt prolongation"
+      "ciprofloxacin explained why a woman on amiodarone and risperidone fainted"
     ]
   },
   "mcq-9a99d84c53c51ab5655c9e9f": {
@@ -13838,7 +13843,7 @@
     "study-target": [
       "106s",
       "full",
-      "tmp smx raises serum creatinine by roughly 20 and potentiates sulfonylurea hypoglycemia"
+      "stop the sulfonylurea during the course"
     ]
   },
   "mcq-42dfe7e32acf271212d48d0e": {
@@ -15658,7 +15663,7 @@
     "study-target": [
       "106s",
       "full",
-      "preferred start for vomiting sepsis or 10 resistance"
+      "with fever and vomiting start ceftriaxone into a vein"
     ]
   },
   "pq-27435f4df8cb1043": {
@@ -16176,7 +16181,7 @@
     "study-target": [
       "106s",
       "full",
-      "keep carbapenems for sepsis or an earlier resistant culture"
+      "keep carbapenems for sepsis or an earlier culture that resisted these drugs"
     ]
   },
   "pq-6ed59a06dced98c4": {
@@ -23164,6 +23169,55 @@
       "97s",
       "full",
       "active prostate cancer metastatic included and active breast cancer"
+    ]
+  },
+  "mcq-6cd2288bce5f4bc9856bf941": {
+    "study-target": [
+      "106s",
+      "full",
+      "answer was visible blood the key also took retention"
+    ]
+  },
+  "mcq-c2587af5add4e2fcc0bfd570": {
+    "study-target": [
+      "106s",
+      "full",
+      "first line 100 mg twice a day for 5 days"
+    ]
+  },
+  "mcq-ae154a823b266b763176fd45": {
+    "study-target": [
+      "106s",
+      "full",
+      "low saturation fine crackles on both sides"
+    ]
+  },
+  "mcq-3cb8fac0718a2905aacae94c": {
+    "study-target": [
+      "106s",
+      "full",
+      "suspected bladder mass goes to cystoscopy to have tissue taken"
+    ]
+  },
+  "mcq-526291ef04bcef123eab45db": {
+    "study-target": [
+      "106s",
+      "full",
+      "screen and treat asb only before an endoscopic urologic procedure"
+    ]
+  },
+  "mcq-81abf0ac32298245ce5a44eb": {
+    "study-target": [
+      "106s",
+      "full",
+      "the right patient had a catheter delirium and suprapubic tenderness"
+    ]
+  },
+  "mcq-f7b82a0ad50cab63832650a2": {
+    "study-target": [
+      "106s",
+      "full",
+      "without a new urinary symptom she gets no antibiotic"
     ]
   }
 }
