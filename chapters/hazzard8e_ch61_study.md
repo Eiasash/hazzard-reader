@@ -18,7 +18,7 @@ Let him tap finger and thumb: the taps get smaller or slower. At rest his hand s
 |---|---|---|
 | **Start** | On one side | On both sides alike |
 | **Tremor at rest** | Usual, but he can have PD without it | Often missing |
-| **Levodopa** | A clear benefit. A mild change does not count. | Little benefit from a sufficient dose |
+| **Levodopa** | A clear benefit. A mild change does not count. | Little benefit from a sufficient dose<br>No dyskinesia in spite of a high dose. |
 | **Falls and freezing** | Late | Early. More than one fall a year from poor balance, or freezing, within 3 years speaks against PD. In the first year falls point to progressive supranuclear palsy. |
 | **Course** | Slow | Fast: a wheelchair within 5 years, or early trouble with speech or swallowing |
 | **Autonomic failure** | Mild to moderate | Severe, and no drug explains it: multiple system atrophy |
@@ -27,6 +27,28 @@ Let him tap finger and thumb: the taps get smaller or slower. At rest his hand s
 **Exam:** the UK Brain Bank criteria count **postural instability** for PD, beside bradykinesia. The Gelb criteria play it down, because atypical parkinsonism has it too, and make the **one-sided start** the key sign.
 
 **MDS criteria (2015):** PD is clinically established with bradykinesia and rest tremor or rigidity, no absolute exclusion, no red flag, and at least **2 of 4 supportive criteria**: a clear response to levodopa, dyskinesia from levodopa, rest tremor of a limb, and lost smell or a denervated heart on a MIBG scan.
+
+**Absolute exclusions.** Any one of them rules PD out:
+
+- cerebellar signs
+- he cannot look down, or his eyes move down slowly
+- frontotemporal dementia (behavioral form) or primary progressive aphasia within the first 5 years
+- signs only in the legs for more than 3 years
+- a drug that blocks or depletes dopamine and fits the time of onset
+- no response to high-dose levodopa, although the disease is at least moderate
+- cortical sensory loss, clear apraxia of a limb, or progressive aphasia
+- a normal dopamine transporter scan
+- another disease that explains the parkinsonism better
+
+**Red flags.** Most stand in the table above: a wheelchair within 5 years, early trouble with speech or swallowing, severe autonomic failure, more than one fall a year within 3 years, both sides alike. The others are:
+
+- no worsening at all in 5 years, unless treatment explains it
+- no nonmotor sign after 5 years
+- stridor or frequent sighs
+- a neck bent far forward, or contractures of hands or feet, within 10 years
+- pyramidal signs that nothing else explains
+
+PD is still **clinically probable** with one or two red flags, if at least as many supportive criteria balance them.
 
 <div hidden data-study-aid="MDS Parkinson criteria" data-reader-metadata="study-aid"></div>
 
@@ -128,7 +150,7 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 |---|---|---|
 | **Slow again before the next dose** | **Wearing-off**: a sufficient dose lasts less than 6 hours | **Give levodopa more often, or add a COMT inhibitor.** An MAO-B inhibitor, an agonist, istradefylline or extended-release levodopa can help too. |
 | **Panic, pain, low mood or bloating before the next dose** | Wearing-off too, even if he still moves well | Shorten the interval. Do not start an antidepressant for it. |
-| **Dance-like movements when he moves best** | **Peak-dose dyskinesia** | **Make each dose smaller**, if needed at shorter intervals. Or add amantadine. Mild movements that do not bother him need no change. |
+| **Dance-like movements when he moves best** | **Peak-dose dyskinesia** | **Make each dose smaller**, if needed at shorter intervals. Or add amantadine. Mild movements that do not bother him need no change.<br>An agonist can cause them at its peak too. |
 | **Leg movements when a dose starts and ends** | Diphasic dyskinesia | This is not a peak-dose dyskinesia: a higher dose can relieve it. |
 | **Stops moving within minutes, without warning** | A sudden "off" | Inhaled levodopa works in 10 to 30 minutes. It is not recommended in asthma, COPD or another chronic lung disease. Apomorphine works fast but can cause strong nausea. **Ondansetron is contraindicated with it.** |
 | **Painful foot cramp on waking** | Early-morning dystonia | It responds to levodopa: give the extended-release form at bedtime. |
@@ -230,9 +252,11 @@ Midodrine, fludrocortisone and droxidopa can all raise the pressure when he lies
 
 **For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. Send him to a speech therapist when he swallows badly. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
 
+**The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down. Twelve seconds or more means a risk of falling.
+
 A neurologist should follow him too, because that is linked to lower mortality. Start **palliative care** when he needs a wheelchair, swallows worse or plans to enter a nursing home. Talk about his goals before a feeding tube.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a>, <a href="?chapter=55#p828">Ch. 55, p. 828</a>; Rehab - Gait, falls and Parkinson 2020, pp. 11–13.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a>, <a href="?chapter=55#p828">Ch. 55, p. 828</a>; Rehab - Gait, falls and Parkinson 2020, pp. 11–13.; CDC STEADI, Timed Up and Go, 2017</p>
 
 ## Why it happens and who gets it
 
@@ -248,11 +272,15 @@ When the motor signs appear, **over 60% to 80%** of the dopamine nerve endings i
 
 It affects 1% to 2% of people over 60, and over 90% of cases are sporadic. Of the genes, *GBA1* and *LRRK2* are common in Ashkenazi Jews, *LRRK2* also in North Africans, and *GBA1* goes with more dementia. Autopsy proves 10% to 20% of the clinical diagnoses wrong.
 
+**The other genes:** *SNCA* and *LRRK2* are dominant. *PRKN* (parkin), *PINK1* and *DJ-1* are recessive and begin at a young age.
+
+**How it ends:** mortality is slightly higher than in others of the same age, and dementia raises it. Tremor-dominant disease worsens the slowest.
+
 **How common the others are:** progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together are only 5% to 10% as common as PD. Dementia with Lewy bodies is more common than these. Progressive supranuclear palsy starts in the sixth and seventh decades.
 
 **Exam:** contact sport goes with a higher risk of dementia with Lewy bodies.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–939</a>, <a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p948">p. 948</a>; <a href="?chapter=61#book-table-61-2">Table 61-2</a>; <a href="?chapter=64#p999">Ch. 64, p. 999</a>; Ham's 8e, ch. 53, p. 585.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–939</a>, <a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p948">p. 948</a>; <a href="?chapter=61#book-table-61-2">Table 61-2</a>; <a href="?chapter=64#p999">Ch. 64, p. 999</a>; Ham's 8e, ch. 53, p. 585.; Harrison 22e, p. 3498</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-66ccc4806be30db38956eb5f,mcq-c52415f4d7c73e695361110a,mcq-5461c18463aace56c08459fe">Asked 3x · 2024</a></p>
 
 ## Book quirks
