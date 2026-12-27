@@ -37,7 +37,7 @@ Healthy older adults are actually less likely to fall asleep when offered naps. 
 
 **Insomnia** means difficulty falling asleep, staying asleep, or waking early despite adequate time and place, with harm by day. Treating a comorbid illness alone often leaves insomnia unresolved.
 
-Count insomnia under 3 months as short term. Chronic means at least 3 months, at least 3 times a week<span class="study-source-link"> (AASM, 2017)</span>.
+Count insomnia under 3 months as short term, from the first bad night and not from the event before it. Chronic means at least 3 months, at least 3 times a week<span class="study-source-link"> (AASM, 2017)</span>.
 
 **Review the drugs first.**
 
