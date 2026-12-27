@@ -265,7 +265,8 @@ window.HazzardReview = (() => {
       // Keep old settings intact in backups. Only the review queue sets today's size.
       if(v.batch?.day===today&&!v.batch.extra&&v.batch.ids.length>DAY_REVIEWS)return BACKLOG_REVIEWS;
       // A review outside today's eligible pool cannot enlarge the fresh batch.
-      const overdue=all?catalogDue(all,Date.now(),true):due(v,today,true);
+      const {waits}=HazzardMCQ.readingOrder();
+      const overdue=all?catalogDue(all.filter(q=>!waits(q)),Date.now(),true):due(v,today,true);
       return overdue.length?BACKLOG_REVIEWS:DAY_REVIEWS;
     }catch{return DAY_REVIEWS;}
   }
@@ -294,7 +295,8 @@ window.HazzardReview = (() => {
   // Keep the same uncapped membership, including yesterday's due misses
   // while a backlog exists. Only this set breaks due-date ties by grade.
   function overdueSet(all){
-    all=all.filter(HazzardMCQ.dailyEligible);
+    const {waits}=HazzardMCQ.readingOrder();
+    all=all.filter(HazzardMCQ.dailyEligible).filter(q=>!waits(q));
     const now=Date.now(),today=day(now),overdue=catalogDue(all,now,true);
     // Oldest first can leave yesterday's misses until after the last older
     // item. Keep counting them on return, only for a set opened this day.

@@ -401,9 +401,7 @@ async function restoreFile(event){
   try{
     const backup=readBackup(await file.text());
     if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw new Error(HazzardHealth.trouble.wrongFile);
-    const canOffer=window.HazzardDebug?.importUsage&&backup.diagnostics?.usage?.days?.length&&
-      !HazzardStorage.storageKeys().some(key=>key===HazzardMCQ.LOG_KEY||key===BOOKMARK_KEY||key.startsWith('stage-a-highlights-v1:'));
-    let diagnosticsNote=backup.diagnostics?' Study history on this device was kept.':Object.hasOwn(backup,'diagnostics')?' The study report was incomplete.':'';
+    const diagnosticsNote=backup.diagnostics?' Study history on this device was kept.':Object.hasOwn(backup,'diagnostics')?' The study report was incomplete.':'';
     if(reader.mcq?.hasUnsaved)throw new Error(HazzardHealth.trouble.pendingGrade);
     await HazzardMCQ.loadAliases();
     HazzardStorage.invalidateStudyValues();
@@ -524,12 +522,6 @@ async function restoreFile(event){
     });
     restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
     showRestored(changes.map(change=>change.key));
-    if(canOffer&&window.confirm('Your notebook has been restored. Also bring in the recorded study activity from this file?')){
-      try{
-        diagnosticsNote=await HazzardDebug.importUsage(backup.diagnostics.usage)?
-          ' Recorded study activity restored.':' Recorded activity could not be added. The notebook is safe.';
-      }catch{diagnosticsNote=' Recorded activity could not be added. The notebook is safe.';}
-    }
     const damagedCount=[...damaged.values()].reduce((sum,item)=>sum+item.count,0);
     const skipped=[...new Set([...unreadableInFile].map(key=>{
       if(deviceFileKeys.has(key)||recoveryFileKey(key))return 'Device settings';

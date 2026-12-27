@@ -2,17 +2,17 @@
 (() => {
   'use strict';
   const H=HazzardHealth,sw=navigator.serviceWorker;
-  // Release policy. No user setting, URL, saved file or previous session
-  // can opt a device into recording a study sequence.
-  const includeStudyDetails=false;
+  // Eias opted into a local study history on 27.12.2026. Only a manual
+  // notebook export includes it. Never feed it to technical diagnostics.
+  const includeStudyDetails=true;
   const round=n=>Number.isFinite(n)?Math.round(n):null;
   function observe(kind,callback) {
     if (!window.PerformanceObserver?.supportedEntryTypes?.includes(kind))return false;
     const observer=new PerformanceObserver(list=>list.getEntries().forEach(callback));
     observer.observe({type:kind,buffered:true});return true;
   }
-  // Never collect DOM text, values, raw URLs, arguments, answer indices or error messages. The one exception: the words of
-  // the last 50 searches that found nothing, on this device and in the reader's own saved file.
+  // Technical events use fixed labels only. Search words, question IDs,
+  // answers and study steps belong exclusively to the local usage store.
   const events=[], opens=[], stalls=[], restores=[], timing={};
   const keep=(list,item,max=30)=>{list.push(item);if(list.length>max)list.shift();return item};
   const stamp=()=>new Date().toISOString();
@@ -537,6 +537,7 @@
       const path=row().path||=[];
       if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
       path.push([Date.now(),event,...fields]);
+      if(path.length>5000){path.shift();inc(row(),'omittedSteps');}
     };
     let newAnswer;
     function trackAttempt(id,token,choice){newAnswer={id,token,choice:includeStudyDetails?choice:null};}
@@ -738,7 +739,7 @@
     function fault(reason){
       if(active&&name)inc(bucket(row(),'f',name),reason);
     }
-    // Only a chapter number and numeric topic leave the transient question view.
+    // Topic counters use the chapter number and numeric topic only.
     // The exporter resolves both against the published titles, never question text.
     function chapter(q){
       const raw=String(q?.chapter||'').replace(/^ima-harrison-\d+e-ch/,'H');
@@ -1008,6 +1009,7 @@
           bump(get(today).u||={},'back',dt);
         delete db.update;
       }
+      if(db.lost)db.lost=db.lost.filter(([d])=>Date.parse(today)-Date.parse(d)<90*day);
       // Keep 90 local dates. Fold older dates into Monday weeks. Do not expire
       // a notebook year's diagnostics just because one boot claims a far future date.
       const now=Date.parse(today),dates=Object.keys(db.days).sort();
@@ -1162,43 +1164,6 @@
         await H.usage('clear');
         reset();channel?.postMessage('clear');return true;
       }catch{return false}
-    }
-    // Restore dated counters only on an unused reader. Never bring another
-    // phone's error log, installation state or performance samples across.
-    async function importUsage(usage){
-      if(!includeStudyDetails)return false;
-      const incoming=usage?.days;
-      if(!Array.isArray(incoming)||!incoming.length||incoming.length>144||JSON.stringify(usage).length>524288)return false;
-      const forbidden=new Set(['__proto__','constructor','prototype']);
-      function safe(item,depth=0){
-        if(depth>12)return false;
-        if(typeof item==='number')return Number.isSafeInteger(item)||Number.isFinite(item)&&Math.abs(item)<1e12;
-        if(typeof item!=='object'||item===null)return typeof item!=='string'||item.length<=512;
-        return Object.keys(item).every(key=>!forbidden.has(key)&&safe(item[key],depth+1));
-      }
-      const rows={};
-      for(const r of structuredClone(incoming)){
-        if(!/^W?\d{4}-\d\d-\d\d$/.test(r?.d)||!safe(r)||Object.hasOwn(rows,r.d))return false;
-        if((r.i||[]).some(i=>!Array.isArray(i)||!Array.isArray(i[3]))||(r.path||[]).some(x=>!Array.isArray(x)||typeof x[1]!=='string'))return false;
-        for(const group of [r.s,r.r,r.x,r.topics])for(const o of Object.values(group||{})){
-          for(const k of ['t','z','e'])if(typeof o[k]==='number')o[k]*=1000;
-          for(const h of Object.values(o.h||{}))if(typeof h.t==='number')h.t*=1000;
-        }
-        for(const o of Object.values(r.s||{})){delete o.m;delete o.h;}
-        for(const i of r.i||[]){i[1]*=1000;if(i[7]!=null)i[7]*=1000;}
-        rows[r.d]=r;
-      }
-      let used=false;
-      await H.usage('merge',stored=>{
-        const db=fold(stored)||{days:{},omitted:0};
-        if(Object.values(db.days).some(d=>d.marks?.length||Object.keys(d.r||{}).length||d.i?.some(i=>i[2])))return db;
-        for(const [d,r] of Object.entries(rows)){
-          const here=db.days[d];db.days[d]=here?merge(r,here)||r:r;
-        }
-        used=true;
-        return db;
-      });
-      return used;
     }
     function describe(r){
       for(const o of Object.values(r.s||{})){
@@ -1356,7 +1321,7 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,clear,importUsage,tap,activity,fault,route,settled,offered};
+    return {track,report,clear,tap,activity,fault,route,settled,offered};
   }
   const usage=usageClock();
   const remember=type=>keep(events,{at:stamp(),type,...context()});
@@ -1466,7 +1431,6 @@
   window.HazzardDebug={
     begin,expectScroll,recent,usage:usage.report,clearUsage:usage.clear,offer:usage.offered,
     get includeStudyDetails(){return includeStudyDetails;},
-    importUsage:includeStudyDetails?usage.importUsage:null,
     failure:type=>usage.fault('error '+type),
     report:()=>({progress,performance:{...timing,...recent(),failedFetches:failed.slice()}}),
     clearSamples(){
