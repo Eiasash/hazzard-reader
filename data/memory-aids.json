@@ -18584,7 +18584,7 @@
             "items": [
               "Long-term use raises the risk of hip fracture and of C. difficile infection. Asked in 2021.",
               "Avoid omeprazole or esomeprazole with clopidogrel. Ketoconazole and atazanavir absorption halves.",
-              "Trap: the kidney is on the list too, since proton pump inhibitors are among the most common culprits in acute interstitial nephritis."
+              "Trap: the kidney is on the list too, since proton pump inhibitors are among the most common culprits in acute interstitial nephritis. Worse COPD is not on it. Asked in 2022."
             ]
           }
         ],
@@ -18656,14 +18656,14 @@
       },
       {
         "title": "NSAID ulcer prophylaxis",
-        "mnemonic": "Shield the stomach from the first NSAID dose. A steroid or an anticoagulant alone needs no shield.",
+        "mnemonic": "Shield the stomach from the first NSAID dose. A steroid or an anticoagulant alone needs no shield, unless he has bled.",
         "page": "1329–1331",
         "groups": [
           {
             "title": "",
             "items": [
               "Identify the risk, lower the dose, use a coxib, protect the stomach, eradicate H. pylori and educate.",
-              "Give a PPI from the first NSAID or antiplatelet dose. A steroid or anticoagulant alone needs none.",
+              "Give a PPI from the first NSAID or antiplatelet dose. A steroid or anticoagulant alone needs none, unless he has bled before.",
               "Misoprostol works but causes diarrhea."
             ]
           }
