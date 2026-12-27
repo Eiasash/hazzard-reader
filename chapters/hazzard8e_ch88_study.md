@@ -26,7 +26,9 @@ Limited self-care and spending more than half the waking day in bed or a chair i
 - **Lack of appreciation.** A patient recites the risks but says they cannot happen to her. Decision capacity includes appreciating that they apply to her ([Legal Issues](?chapter=26s&focus=full)).
 - **Severe visual loss.** Choose a cognitive screen without visual tasks, such as the Brief Alzheimer Screen.
 
-**Brief screens: who needs the full assessment**
+A positive screen shows who is likely to benefit from the full assessment. A negative one does not cancel it before systemic therapy.
+
+**Brief screens: who is likely to benefit from the full assessment**
 
 | Screen | When it is positive | How it is done |
 | --- | --- | --- |
@@ -73,7 +75,7 @@ After losing more than 10% to 15% of weight within 6 months, give nutrition befo
 
 ## Still nauseated, constipated or eating little
 
-**Exam:** advanced cancer, no constipation, nausea despite ondansetron and metoclopramide. Answer: **haloperidol**.
+**Exam:** advanced cancer, no constipation, nausea despite ondansetron and metoclopramide. Answer: **haloperidol**, in place of the metoclopramide.
 
 For nausea of advanced cancer, give metoclopramide or **haloperidol** first, then olanzapine or methotrimeprazine<span class="study-source-link"> (MASCC, 2021)</span>. Harrison finds low-dose olanzapine very effective here, and the older drugs less so<span class="study-source-link"> (22e, p. 509)</span>.
 
@@ -87,7 +89,7 @@ Antiemetics are given routinely **before** chemotherapy to prevent nausea, not o
 
 | Class | Agents | Clinical note |
 | --- | --- | --- |
-| Benzamides | **Metoclopramide** | Useful when the stomach empties slowly.<br>It can cause irreversible tardive dyskinesia, particularly in older patients. |
+| Benzamides | **Metoclopramide** | Useful when the stomach empties slowly.<br>It can cause irreversible tardive dyskinesia, particularly in older patients.<br>**Stop it before haloperidol or olanzapine:** together they bring more movement disorders. |
 | Butyrophenones | **Haloperidol** | For nausea from drugs, toxins or metabolic disturbances. It acts at the chemoreceptor trigger zone. |
 | Benzodiazepines | Lorazepam | For anticipatory nausea, before the chemotherapy. |
 | Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron | From age 65, palonosetron worked better than the other two before moderately emetogenic chemotherapy. |
@@ -139,7 +141,7 @@ In **fatigue**, first treat reversible contributors:
 - Deconditioning, pain, depression, and poor nutrition.
 - Anemia (treat with iron, vitamin B₁₂, folate, or transfusions).
 - Medications and metabolic disorders.
-- Hypothyroidism from immunotherapy<span class="study-source-link"> (ASCO, 2024)</span>.
+- Hypothyroidism from immunotherapy<span class="study-source-link"> (ASCO, 2024)</span>. Before levothyroxine, test **morning cortisol**: his adrenal may fail too<span class="study-source-link"> (SITC, 2021)</span>.
 
 Increasing **physical activity and exercise** is among the most effective treatments. Cognitive behavioral therapy and mindfulness also help<span class="study-source-link"> (ASCO, 2024)</span>. <a href="?chapter=69s&amp;focus=full">More on fatigue</a>.
 
@@ -155,7 +157,7 @@ Natural dehydration and ketosis correlate with analgesia, while xerostomia respo
 
 **In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless they cause suffering or harm.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, p. 1723; ASCO palliative care guideline, 2024; Temel et al., N Engl J Med 2010 (early palliative care in lung cancer); ASCO and Society for Integrative Oncology cancer fatigue guideline, 2024; Israel Dying Patient Law, 2005, sections 16 and 17</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, p. 1723; ASCO palliative care guideline, 2024; Temel et al., N Engl J Med 2010 (early palliative care in lung cancer); ASCO and Society for Integrative Oncology cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Israel Dying Patient Law, 2005, sections 16 and 17</p>
 
 ## Which cancer, which risk, and how it behaves in old age
 
@@ -258,6 +260,8 @@ The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the
 
 Yearly zoledronic acid is contraindicated below a creatinine clearance of 35 mL/min, and oral bisphosphonates in achalasia. When neither can be given, consider denosumab every 6 months and check calcium before each dose<span class="study-source-link"> (NOGG, 2024; <a href="?chapter=51">chapter 51</a>)</span>.
 
+With a clearance below 35 mL/min, check calcium again within two weeks after the first denosumab dose. Do not stop denosumab without another drug to follow, because vertebral fractures can come.
+
 <p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=90#p1417">Ch. 90 p. 1417</a>; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019; NOGG osteoporosis guideline (UK), 2024; Reclast (zoledronic acid) label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6ae30a391bf09c01f274cc21">Asked 1x · 2022</a></p>
 
@@ -308,6 +312,15 @@ Acute nausea and vomiting are **less** frequent in older patients, but can quick
 - Cardiotoxicity with doxorubicin.
 - Mucositis with 5-fluorouracil.
 
+**Fever with few neutrophils is an emergency.** Take blood cultures and give at once an intravenous antibiotic that covers Pseudomonas. Admit him when the neutropenia will last more than 7 days or he has another risk factor<span class="study-source-link"> (febrile neutropenia guideline, 2025)</span>.
+
+**At home, with antibiotics by mouth, only when all of this holds:**
+
+- The neutropenia will last 7 days or less, and the MASCC score is above 21.
+- ECOG 0 or 1, temperature below 39 °C, no dehydration, no COPD, no diabetes.
+- He is fully conscious, takes his tablets, and had no fluoroquinolone as prevention.
+- He is not alone, answers the phone, is seen every day, and a cancer center is within 1 hour.
+
 **Danger signs**
 
 | Treatment | What you see | What to do |
@@ -316,19 +329,19 @@ Acute nausea and vomiting are **less** frequent in older patients, but can quick
 | Taxane | Numb feet | If painful: duloxetine<span class="study-source-link"> (ASCO, 2020)</span>.<br>Falls: balance exercise reduces them<span class="study-source-link"> (<a href="?chapter=43">chapter 43</a>)</span>. |
 | Capecitabine | Red, swollen, painful hands (moderate) | Pause until almost clear, then give the same dose.<br>Second episode: 75%<br>Third: 50%<br>Fourth: stop<span class="study-source-link"> (label)</span>. |
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=43#p641">Ch. 43 p. 641</a>; Harrison 22e, pp. 564–565; KDIGO CKD guideline, 2024; methotrexate label (FDA), 2025; Herceptin (trastuzumab) label (EMA), 2025; ASCO chemotherapy-induced peripheral neuropathy guideline, 2020; capecitabine label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=43#p641">Ch. 43 p. 641</a>; Harrison 22e, pp. 564–565, 580; KDIGO CKD guideline, 2024; methotrexate label (FDA), 2025; Herceptin (trastuzumab) label (EMA), 2025; ASCO chemotherapy-induced peripheral neuropathy guideline, 2020; capecitabine label (FDA), 2026; febrile neutropenia guideline of the German infectious diseases working party (AGIHO), 2025</p>
 
 ## Immunotherapy and transplantation
 
 In an unresectable or metastatic solid tumor, deficient DNA mismatch repair can make pembrolizumab an option after progression on prior treatment when no satisfactory alternative remains<span class="study-source-link"> (Harrison 22e, p. 560; Keytruda Qlex label)</span>.
 
-Checkpoint inhibitors can harm almost any organ. Severe events are no more frequent in older adults, but survival after them is worse. They need high-dose glucocorticoids.
+Checkpoint inhibitors can harm almost any organ. Severe events are no more frequent in older adults, but survival after them is worse. Some severe events need high-dose glucocorticoids and admission. Thyroid disease and new diabetes generally do not: replace the hormone.
 
 **Heart.** For checkpoint inhibitor myocarditis, stop the drug immediately and do not restart it after recovery. Give high-dose glucocorticoids promptly<span class="study-source-link"> (Harrison 22e, p. 754)</span>. Cardiac MRI can be normal.
 
 **Colon.** If colitis persists after glucocorticoids and two doses of infliximab, change to vedolizumab. If severe, repeat endoscopy and look for infection<span class="study-source-link"> (SITC, 2021)</span>.
 
-**Pituitary.** Low TSH with low free thyroxine suggests hypophysitis. Check morning cortisol and ACTH next<span class="study-source-link"> (SITC, 2021)</span>.
+**Pituitary.** Low TSH with low free thyroxine suggests hypophysitis. Check morning cortisol and ACTH next, before any levothyroxine<span class="study-source-link"> (SITC, 2021)</span>.
 
 **Blinatumomab.** Worsening handwriting during blinatumomab infusion can be the first sign of neurotoxicity. Pause the infusion and assess urgently whether glucocorticoids are needed<span class="study-source-link"> (Harrison 22e, p. 559)</span>.
 
