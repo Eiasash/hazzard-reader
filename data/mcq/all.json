@@ -12865,7 +12865,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**The woman with recent hip surgery has the highest Wells score for pulmonary embolism. Recent surgery and tachycardia both contribute, and she is coughing up blood.**\n\n**A. בן 85, ברקע קרצינומה של המעי הגס ברמיסיה. סימנים חיוניים- חום 38, דופק 95, לחץ דם 145/85, סטורציה 88%.** His cancer is in remission with no recent treatment described. His pulse of 95 also falls short of the tachycardia criterion.\n**B. בת 78, שבועיים לאחר ניתוח עקב שבר בצואר הירך, מדווחת על שיעול דמי. סימנים חיוניים- דופק 120, לחץ דם 130/78, סטורציה 94%, ללא חום.** Surgery within four weeks and a pulse above 100 each score 1.5 points. Hemoptysis adds one, giving her the highest score of four.\n**C. בת 68, ברקע סכרת ויתר לחץ דם, מתלוננת על כאבים בחזה וקוצר נשימה. סימנים חיוניים - דופק 92 לחץ דם 170/95 סטורציה 86% ללא חום.** Her severe hypoxemia requires attention, but it adds no Wells points. Objective signs of deep vein thrombosis would change the score.\n**D. בן 82, מעשן כבד. מתלונן על המופטיזיס. סימנים חיוניים - דופק 92 לחץ דם 150/75 סטורציה 89% ללא חום.** Hemoptysis earns a point, while smoking does not. A history of venous thromboembolism would add further points.\n\nTrap: The highest score in a group is not necessarily above the diagnostic cutoff. A score of 4 still falls in the lower category of the two-level model.\n\nReference · Hazzard 8e, pp. 1517, 1519, Tables 96-5 and 96-6.",
+    "explanation": "**The woman with recent hip surgery has the highest Wells score for pulmonary embolism. Recent surgery and tachycardia both contribute, and she is coughing up blood.**\n\n**A. בן 85, ברקע קרצינומה של המעי הגס ברמיסיה. סימנים חיוניים- חום 38, דופק 95, לחץ דם 145/85, סטורציה 88%.** His cancer is in remission with no recent treatment described. His pulse of 95 also falls short of the tachycardia criterion.\n**B. בת 78, שבועיים לאחר ניתוח עקב שבר בצואר הירך, מדווחת על שיעול דמי. סימנים חיוניים- דופק 120, לחץ דם 130/78, סטורציה 94%, ללא חום.** Surgery within four weeks and a pulse above 100 each score 1.5 points. Hemoptysis adds one, so these findings alone give her four points, the most in this group.\n**C. בת 68, ברקע סכרת ויתר לחץ דם, מתלוננת על כאבים בחזה וקוצר נשימה. סימנים חיוניים - דופק 92 לחץ דם 170/95 סטורציה 86% ללא חום.** Her severe hypoxemia requires attention, but it adds no Wells points. Objective signs of deep vein thrombosis would change the score.\n**D. בן 82, מעשן כבד. מתלונן על המופטיזיס. סימנים חיוניים - דופק 92 לחץ דם 150/75 סטורציה 89% ללא חום.** Hemoptysis earns a point, while smoking does not. A history of venous thromboembolism would add further points.\n\nTrap: It is tempting to stop at four points and call embolism unlikely. When no other diagnosis is as likely, add 3 more points. She then needs imaging without a D-dimer first.\n\nReference · Hazzard 8e, pp. 1517, 1519, Tables 96-5 and 96-6.",
     "ref": "Hazzard 7e · p. 1576 · Table 106-2",
     "images": [],
     "topic": 80,
@@ -12890,7 +12890,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בת 78, שבועיים לאחר ניתוח עקב שבר בצואר הירך, מדווחת על שיעול דמי. סימנים חיוניים- דופק 120, לחץ דם 130/78, סטורציה 94%, ללא חום.** Surgery within four weeks and a pulse above 100 each score 1.5 points. Hemoptysis adds one, giving her the highest score of four."
+          "body": ". בת 78, שבועיים לאחר ניתוח עקב שבר בצואר הירך, מדווחת על שיעול דמי. סימנים חיוניים- דופק 120, לחץ דם 130/78, סטורציה 94%, ללא חום.** Surgery within four weeks and a pulse above 100 each score 1.5 points. Hemoptysis adds one, so these findings alone give her four points, the most in this group."
         }
       ],
       [
@@ -12933,7 +12933,7 @@
         ]
       },
       {
-        "text": "\nTrap: The highest score in a group is not necessarily above the diagnostic cutoff. A score of 4 still falls in the lower category of the two-level model.\n\nReference · Hazzard 8e, pp. 1517, 1519, Tables 96-5 and 96-6."
+        "text": "\nTrap: It is tempting to stop at four points and call embolism unlikely. When no other diagnosis is as likely, add 3 more points. She then needs imaging without a D-dimer first.\n\nReference · Hazzard 8e, pp. 1517, 1519, Tables 96-5 and 96-6."
       }
     ]
   },
@@ -154708,7 +154708,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Clopidogrel inhibits repaglinide breakdown. Exposure rises about 3.9-fold to 5.1-fold, so his usual dose can cause hypoglycemia.**\n\n**A. Declining kidney function.** There is no reported deterioration in kidney function to explain this sudden change.\n**B. Unintended weight loss.** Weight loss could lower his dose requirement, but no such change is reported.\n**C. Drug interaction.** Avoid the combination if possible. If unavoidable, start repaglinide at 0.5 mg before each meal and limit the total to 4 mg daily.\n**D. Occult infection.** An infection with reduced food intake could contribute, but his meals are unchanged.\n\nTrap: Declining kidney function could increase hypoglycemia risk, but the new prescription explains the abrupt change.\n\nReference · Hazzard 8e, Ch. 96, p. 1515. Plavix prescribing information, section 7.8. Repaglinide prescribing information, sections 2.1–2.3 and 7.",
+    "explanation": "**Clopidogrel inhibits repaglinide breakdown. Exposure rises about 3.9-fold to 5.1-fold, so his usual dose can cause hypoglycemia.**\n\n**A. Declining kidney function.** There is no reported deterioration in kidney function to explain this sudden change.\n**B. Unintended weight loss.** Weight loss could lower his dose requirement, but no such change is reported.\n**C. Drug interaction.** Keep clopidogrel, because his stent is six days old, and replace repaglinide if possible. If repaglinide must stay, give 0.5 mg before each meal and at most 4 mg a day.\n**D. Occult infection.** An infection with reduced food intake could contribute, but his meals are unchanged.\n\nTrap: Declining kidney function could increase hypoglycemia risk, but the new prescription explains the abrupt change.\n\nReference · Hazzard 8e, Ch. 96, p. 1515. Plavix prescribing information, sections 5.3 and 7.8. Repaglinide prescribing information, sections 2.1–2.3 and 7.",
     "ref": "Hazzard 8e, Ch. 96, p. 1515. Plavix prescribing information, section 7.8. Repaglinide prescribing information, sections 2.1–2.3 and 7",
     "images": [],
     "topic": 8,
@@ -154744,7 +154744,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Drug interaction.** Avoid the combination if possible. If unavoidable, start repaglinide at 0.5 mg before each meal and limit the total to 4 mg daily."
+          "body": ". Drug interaction.** Keep clopidogrel, because his stent is six days old, and replace repaglinide if possible. If repaglinide must stay, give 0.5 mg before each meal and at most 4 mg a day."
         }
       ],
       [
@@ -154780,7 +154780,7 @@
         ]
       },
       {
-        "text": "\nTrap: Declining kidney function could increase hypoglycemia risk, but the new prescription explains the abrupt change.\n\nReference · Hazzard 8e, Ch. 96, p. 1515. Plavix prescribing information, section 7.8. Repaglinide prescribing information, sections 2.1–2.3 and 7."
+        "text": "\nTrap: Declining kidney function could increase hypoglycemia risk, but the new prescription explains the abrupt change.\n\nReference · Hazzard 8e, Ch. 96, p. 1515. Plavix prescribing information, sections 5.3 and 7.8. Repaglinide prescribing information, sections 2.1–2.3 and 7."
       }
     ],
     "content_changed": true
@@ -176252,7 +176252,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Unexplained splanchnic vein thrombosis is tested for the Janus kinase 2 V617F mutation and, if that is negative, for a calreticulin mutation. Iron deficiency and hypersplenism can mask the raised counts of an underlying neoplasm.**\n\n**A. Philadelphia fusion gene.** Detecting this fusion gene defines chronic myeloid leukemia, so it would come first if her blood counts suggested that disease. Her counts are normal and her problem is an unexplained abdominal venous thrombosis.\n**B. Janus kinase 2 exon 12 mutation.** Sustained absolute erythrocytosis would make this the test in suspected polycythemia vera. She presents with hepatic vein thrombosis and normal counts.\n**C. Thrombopoietin receptor mutation.** This is a less frequent driver in essential thrombocythemia, at about 3% to 8%. After a negative V617F result in splanchnic thrombosis, the recommended next target is calreticulin.\n**D. Calreticulin gene mutation.** Hepatic veins belong to the splanchnic circulation. After a negative V617F result in unexplained splanchnic thrombosis, calreticulin is the recommended second test.\n\nTrap: A negative Janus kinase test and normal blood counts can mislead when iron deficiency or hypersplenism masks an underlying disorder.\n\nReference · Hazzard 8e, Ch. 96, p. 1516. British Society for Haematology, recommendations on splanchnic vein thrombosis. Thiele et al., Evolution of WHO diagnostic criteria, 2025, sections on polycythemia vera and essential thrombocythemia. European LeukemiaNet recommendations 2025, Diagnosis.",
+    "explanation": "**Unexplained splanchnic vein thrombosis is tested for the Janus kinase 2 V617F mutation and, if that is negative, for a calreticulin mutation. Iron deficiency and hypersplenism can mask the raised counts of an underlying neoplasm.**\n\n**A. Philadelphia fusion gene.** Detecting this fusion gene defines chronic myeloid leukemia, so it would come first if her blood counts suggested that disease. Her counts are normal and her problem is an unexplained abdominal venous thrombosis.\n**B. Janus kinase 2 exon 12 mutation.** This test is for a red cell count that stays high without V617F. Iron deficiency could hide that here, but in a clot of the splanchnic veins the guideline names calreticulin next.\n**C. Thrombopoietin receptor mutation.** This is a less frequent driver in essential thrombocythemia, at about 3% to 8%. After a negative V617F result in splanchnic thrombosis, the recommended next target is calreticulin.\n**D. Calreticulin gene mutation.** Hepatic veins belong to the splanchnic circulation. After a negative V617F result in unexplained splanchnic thrombosis, calreticulin is the recommended second test.\n\nTrap: A negative Janus kinase test and normal blood counts can mislead when iron deficiency or hypersplenism masks an underlying disorder.\n\nReference · Hazzard 8e, Ch. 96, p. 1516. British Society for Haematology, recommendations on splanchnic vein thrombosis. Thiele et al., Evolution of WHO diagnostic criteria, 2025, sections on polycythemia vera and essential thrombocythemia. European LeukemiaNet recommendations 2025, Diagnosis.",
     "ref": "Hazzard 8e, Ch. 96, p. 1516. British Society for Haematology, recommendations on splanchnic vein thrombosis. Thiele et al., Evolution of WHO diagnostic criteria, 2025, sections on polycythemia vera and essential thrombocythemia. European LeukemiaNet recommendations 2025, Diagnosis",
     "images": [],
     "topic": 26,
@@ -176280,7 +176280,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Janus kinase 2 exon 12 mutation.** Sustained absolute erythrocytosis would make this the test in suspected polycythemia vera. She presents with hepatic vein thrombosis and normal counts."
+          "body": ". Janus kinase 2 exon 12 mutation.** This test is for a red cell count that stays high without V617F. Iron deficiency could hide that here, but in a clot of the splanchnic veins the guideline names calreticulin next."
         }
       ],
       [
@@ -179277,7 +179277,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Severe renal impairment and a possible need for rapid reversal favor intravenous unfractionated heparin.**\n\n**A. Subcutaneous fondaparinux.** Creatinine clearance below 30 mL/min contraindicates this agent. It can be chosen for venous thromboembolism in suspected or proven heparin-induced thrombocytopenia, but not at her clearance of 12 mL/min.\n**B. Unfractionated heparin.** This agent is useful at her low clearance. Protamine can reverse its effect if serious bleeding recurs.\n**C. Adjusted enoxaparin.** Renal dose adjustment is possible for treatment of acute thrombosis. Protamine only partially neutralizes its anticoagulant activity.\n**D. Rivaroxaban tablets.** An oral start is possible with adequate renal function. This drug is avoided at a creatinine clearance below 30 mL/min, and hers is 12 mL/min.\n\nTrap: Adjusted enoxaparin addresses accumulation, but protamine reverses at most about 60% of its activity against factor Xa.\n\nReference · Hazzard 8e, Ch. 96, p. 1520. Harrison 22e, Ch. 290, pp. 2162-2163. Arixtra section 4, Lovenox sections 2.3 and 10, Xarelto section 2.1, prescribing information.",
+    "explanation": "**Severe renal impairment and a possible need for rapid reversal favor intravenous unfractionated heparin.**\n\n**A. Subcutaneous fondaparinux.** Creatinine clearance below 30 mL/min contraindicates this agent. It can be chosen for venous thromboembolism in suspected or proven heparin-induced thrombocytopenia, but not at her clearance of 12 mL/min.\n**B. Unfractionated heparin.** This agent is useful at her low clearance. Protamine can reverse its effect if serious bleeding recurs.\n**C. Adjusted enoxaparin.** Below 30 mL/min enoxaparin is given at 1 mg/kg once a day. But protamine only partly neutralizes it, and she may need a rapid reversal.\n**D. Rivaroxaban tablets.** Rivaroxaban is avoided below 30 mL/min in the exam's book, and below 15 mL/min today. Her clearance of 12 mL/min is under both.\n\nTrap: Adjusted enoxaparin addresses accumulation, but protamine reverses at most about 60% of its activity against factor Xa.\n\nReference · Hazzard 8e, Ch. 96, p. 1520. Harrison 22e, Ch. 290, pp. 2162-2163. Arixtra section 4, Lovenox sections 2.3 and 10, Xarelto section 2.1, prescribing information.",
     "ref": "Hazzard 8e, Ch. 96, p. 1520. Harrison 22e, Ch. 290, pp. 2162-2163. Arixtra section 4, Lovenox sections 2.3 and 10, Xarelto section 2.1, prescribing information",
     "images": [],
     "topic": 80,
@@ -179312,14 +179312,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adjusted enoxaparin.** Renal dose adjustment is possible for treatment of acute thrombosis. Protamine only partially neutralizes its anticoagulant activity."
+          "body": ". Adjusted enoxaparin.** Below 30 mL/min enoxaparin is given at 1 mg/kg once a day. But protamine only partly neutralizes it, and she may need a rapid reversal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rivaroxaban tablets.** An oral start is possible with adequate renal function. This drug is avoided at a creatinine clearance below 30 mL/min, and hers is 12 mL/min."
+          "body": ". Rivaroxaban tablets.** Rivaroxaban is avoided below 30 mL/min in the exam's book, and below 15 mL/min today. Her clearance of 12 mL/min is under both."
         }
       ]
     ],
@@ -247660,7 +247660,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Escitalopram is the exception among these choices. Its better-established concern is bleeding from impaired platelet aggregation.**\n\n**A. טיפול ב- TAMOXIFEN.** Tamoxifen increases the risk of thromboembolic events. Consider that risk before prescribing it to a patient with additional vascular risk factors.\n**B. תסמונת נפרוטית.** Nephrotic syndrome can predispose to thrombosis. A renal vein clot should raise suspicion for this syndrome.\n**C. סרטן לבלב.** Pancreatic cancer carries a risk of venous thrombosis. Tumor cells can activate coagulation and platelets directly.\n**D. טיפול תרופתי ב- ESCITALOPRAM ( CIPRALEX).** Escitalopram can reduce platelet serotonin and impair aggregation. Gastrointestinal bleeding is the more characteristic concern.\n\nTrap: Thrombosis is an uncommon first sign of nephrotic syndrome. The underlying tendency to clot is still important.\n\nReference · Hazzard 8e, pp. 1034, 1285–1286, 1390, 1515–1516; Harrison 22e, p. 2521.",
+    "explanation": "**Escitalopram is the exception among these choices. Its better-established concern is bleeding from impaired platelet aggregation.**\n\n**A. טיפול ב- TAMOXIFEN.** Tamoxifen increases the risk of thromboembolic events. Consider that risk before prescribing it to a patient with additional vascular risk factors.\n**B. תסמונת נפרוטית.** Nephrotic syndrome can predispose to thrombosis. A renal vein clot should raise suspicion for this syndrome.\n**C. סרטן לבלב.** Pancreatic cancer carries a risk of venous thrombosis. Tumor cells can activate coagulation and platelets directly.\n**D. טיפול תרופתי ב- ESCITALOPRAM ( CIPRALEX).** Escitalopram can reduce platelet serotonin and impair aggregation. Gastrointestinal bleeding is the more characteristic concern.\n\nTrap: It is tempting to clear tamoxifen, because in the breast it works against estrogen. But it raises the risk of clots, as hormone replacement does.\n\nReference · Hazzard 8e, pp. 1034, 1285–1286, 1390, 1515–1516; Harrison 22e, p. 2521.",
     "ref": "Hazzard 8e · p. 1516",
     "images": [],
     "topic": 80,
@@ -247736,7 +247736,7 @@
         ]
       },
       {
-        "text": "\nTrap: Thrombosis is an uncommon first sign of nephrotic syndrome. The underlying tendency to clot is still important.\n\nReference · Hazzard 8e, pp. 1034, 1285–1286, 1390, 1515–1516; Harrison 22e, p. 2521."
+        "text": "\nTrap: It is tempting to clear tamoxifen, because in the breast it works against estrogen. But it raises the risk of clots, as hormone replacement does.\n\nReference · Hazzard 8e, pp. 1034, 1285–1286, 1390, 1515–1516; Harrison 22e, p. 2521."
       }
     ]
   },
@@ -541063,7 +541063,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hemolysis with thrombocytopenia and a negative direct antiglobulin test warrants urgent evaluation for thrombotic thrombocytopenic purpura.**\n\n**A. A thrombotic microangiopathy is likely.** The negative antiglobulin test directs attention to a microangiopathy requiring measurement of the protease that cleaves von Willebrand factor.\n**B. Combined immune cytopenias are favored.** An immune process affecting both cell lines would favor Evans syndrome, but the negative antiglobulin test weakens that explanation.\n**C. Disseminated intravascular coagulation fits.** Abnormal clotting times or low fibrinogen would support a consumptive coagulopathy, whereas her coagulation studies are normal.\n**D. Primary immune thrombocytopenia fits best.** Immune thrombocytopenia can present with this count, but the accompanying hemolysis requires a broader explanation.\n\nTrap: Combined immune cytopenias would explain both low counts, but the red cell destruction lacks the expected immune marker.\n\nReference · Hazzard 8e, Ch. 96, pp. 1513–1515. Reference guide for adult primary immune thrombocytopenia, 2023, PMC10770234, Diagnostic procedure and Figure 1.",
+    "explanation": "**Hemolysis with thrombocytopenia and a negative direct antiglobulin test warrants urgent evaluation for thrombotic thrombocytopenic purpura.**\n\n**A. A thrombotic microangiopathy is likely.** The negative antiglobulin test directs attention to a microangiopathy. Take blood for ADAMTS13 at once. When thrombotic thrombocytopenic purpura is likely, plasma exchange and a steroid start without waiting for the result.\n**B. Combined immune cytopenias are favored.** An immune process affecting both cell lines would favor Evans syndrome, but the negative antiglobulin test weakens that explanation.\n**C. Disseminated intravascular coagulation fits.** Abnormal clotting times or low fibrinogen would support a consumptive coagulopathy, whereas her coagulation studies are normal.\n**D. Primary immune thrombocytopenia fits best.** Immune thrombocytopenia can present with this count, but the accompanying hemolysis requires a broader explanation.\n\nTrap: Combined immune cytopenias would explain both low counts, but the red cell destruction lacks the expected immune marker.\n\nReference · Hazzard 8e, Ch. 96, pp. 1513–1515. Harrison 22e, p. 925. Reference guide for adult primary immune thrombocytopenia, 2023, PMC10770234, Diagnostic procedure and Figure 1. ISTH guideline on thrombotic thrombocytopenic purpura, 2020, Recommendation 1.",
     "ref": "Hazzard 8e, Ch. 96, pp. 1513–1515. Reference guide for adult primary immune thrombocytopenia, 2023, PMC10770234, Diagnostic procedure and Figure 1",
     "images": [],
     "topic": 85,
@@ -541084,7 +541084,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A thrombotic microangiopathy is likely.** The negative antiglobulin test directs attention to a microangiopathy requiring measurement of the protease that cleaves von Willebrand factor."
+          "body": ". A thrombotic microangiopathy is likely.** The negative antiglobulin test directs attention to a microangiopathy. Take blood for ADAMTS13 at once. When thrombotic thrombocytopenic purpura is likely, plasma exchange and a steroid start without waiting for the result."
         }
       ],
       [
@@ -541134,7 +541134,7 @@
         ]
       },
       {
-        "text": "\nTrap: Combined immune cytopenias would explain both low counts, but the red cell destruction lacks the expected immune marker.\n\nReference · Hazzard 8e, Ch. 96, pp. 1513–1515. Reference guide for adult primary immune thrombocytopenia, 2023, PMC10770234, Diagnostic procedure and Figure 1."
+        "text": "\nTrap: Combined immune cytopenias would explain both low counts, but the red cell destruction lacks the expected immune marker.\n\nReference · Hazzard 8e, Ch. 96, pp. 1513–1515. Harrison 22e, p. 925. Reference guide for adult primary immune thrombocytopenia, 2023, PMC10770234, Diagnostic procedure and Figure 1. ISTH guideline on thrombotic thrombocytopenic purpura, 2020, Recommendation 1."
       }
     ],
     "content_changed": true
@@ -726207,7 +726207,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Von Willebrand disease best fits lifelong nosebleeds and bruising. The pattern of bleeding helps distinguish disorders with similar clotting tests.**\n\n**A. Factor nine deficiency.** Hemophilia would more typically cause recurrent joint and deep soft-tissue bleeding from an early age.\n**B. Factor eleven deficiency.** Bleeding varies and often follows procedures. His nosebleeds began long before the planned operation.\n**C. Von Willebrand disease.** It is the most common inherited bleeding disorder and typically causes mucocutaneous bleeding. His lifelong nosebleeds and bruising fit this presentation.\n**D. Antibody against factor eight.** Acquired hemophilia usually causes new bleeding in an older adult without a lifelong bleeding tendency.\n\nTrap: Before favoring factor eleven deficiency during a surgical assessment, ask whether bleeding followed earlier procedures or occurred spontaneously.\n\nReference · Hazzard 8e, Ch. 96, p. 1512",
+    "explanation": "**Von Willebrand disease best fits lifelong nosebleeds and bruising. The pattern of bleeding helps distinguish disorders with similar clotting tests.**\n\n**A. Factor nine deficiency.** Hemophilia would more typically cause recurrent joint and deep soft-tissue bleeding from an early age.\n**B. Factor eleven deficiency.** Nosebleeds and bruises also occur in factor XI deficiency, mostly after an injury. Its usual story is bleeding after an operation, and von Willebrand disease is the more common of the two.\n**C. Von Willebrand disease.** It is the most common inherited bleeding disorder and typically causes mucocutaneous bleeding. His lifelong nosebleeds and bruising fit this presentation.\n**D. Antibody against factor eight.** Acquired hemophilia usually causes new bleeding in an older adult without a lifelong bleeding tendency.\n\nTrap: Before favoring factor eleven deficiency during a surgical assessment, ask whether bleeding followed earlier procedures or occurred spontaneously.\n\nReference · Hazzard 8e, Ch. 96, p. 1512; Harrison 22e, p. 932.",
     "ref": "Hazzard 8e, Ch. 96, p. 1512",
     "images": [],
     "topic": 80,
@@ -726233,7 +726233,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Factor eleven deficiency.** Bleeding varies and often follows procedures. His nosebleeds began long before the planned operation."
+          "body": ". Factor eleven deficiency.** Nosebleeds and bruises also occur in factor XI deficiency, mostly after an injury. Its usual story is bleeding after an operation, and von Willebrand disease is the more common of the two."
         }
       ],
       [
@@ -726276,7 +726276,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before favoring factor eleven deficiency during a surgical assessment, ask whether bleeding followed earlier procedures or occurred spontaneously.\n\nReference · Hazzard 8e, Ch. 96, p. 1512"
+        "text": "\nTrap: Before favoring factor eleven deficiency during a surgical assessment, ask whether bleeding followed earlier procedures or occurred spontaneously.\n\nReference · Hazzard 8e, Ch. 96, p. 1512; Harrison 22e, p. 932."
       }
     ]
   },
