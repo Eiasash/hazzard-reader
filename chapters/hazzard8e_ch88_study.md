@@ -312,7 +312,9 @@ Acute nausea and vomiting are **less** frequent in older patients, but can quick
 - Cardiotoxicity with doxorubicin.
 - Mucositis with 5-fluorouracil.
 
-**Fever with few neutrophils is an emergency.** Take blood cultures and give at once an intravenous antibiotic that covers Pseudomonas. Admit him when the neutropenia will last more than 7 days or he has another risk factor<span class="study-source-link"> (febrile neutropenia guideline, 2025)</span>.
+**Fever with few neutrophils is an emergency.** Take blood cultures and give at once an intravenous antibiotic that covers Pseudomonas<span class="study-source-link"> (febrile neutropenia guideline, 2025)</span>.
+
+Admit him when the neutropenia will last more than 7 days, or when one of these is present: heart or kidney failure, poor performance status, first cycle of chemotherapy, low white cells before it, or high bilirubin and alkaline phosphatase.
 
 **At home, with antibiotics by mouth, only when all of this holds:**
 
