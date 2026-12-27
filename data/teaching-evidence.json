@@ -10321,18 +10321,6 @@
       "firstSix": "Initial Management Acute stroke survivors should",
       "sha256": "fab39e57ac62041e22490b63eb2a14484f8982f456aa678fec4998a51427978f"
     },
-    "question/mcq-00e8dfdf8adec2ded435f657/option/0@445e8ce01a22e1d4bf89cd536e1a041d1151eda9104c89456a4977ab3d88e668": {
-      "source": "Hazzard 8e",
-      "locator": "p. 445",
-      "firstSix": "Between 50 and 75 of patients",
-      "sha256": "9947c38b632fc934daca46a22ac216f8f6de210fa221a89d6a7a14668dbc2296"
-    },
-    "question/mcq-00e8dfdf8adec2ded435f657/option/1@961975ddb3d95224cae72cba5ae70a94d764fbc7fc4d32f0dee4ac82e80e5b4e": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Initial Management Acute stroke survivors should",
-      "sha256": "fab39e57ac62041e22490b63eb2a14484f8982f456aa678fec4998a51427978f"
-    },
     "question/mcq-00e8dfdf8adec2ded435f657/option/2@03f195fc2d9a781155a2af4feacf938f6b87f4ac7d1f1a3b71997fcfbbe8866f": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
       "locator": "PDF p. 9",
@@ -10344,12 +10332,6 @@
       "locator": "PDF p. 9",
       "firstSix": "These two studies provide good support",
       "sha256": "314c84d97946a985d0bf90adc9007e5b00fdaf3078fee32504d4d7656f87d54f"
-    },
-    "question/mcq-00e8dfdf8adec2ded435f657/option/3@c9c86b4db5cbd49d4b448719f93b6b0d7ad2b3eba734f2a4d4288c64ebe24119": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "Non-oral feedings can be implemented almost",
-      "sha256": "4965e3d887fb24e84155904c04fff42bd14901a5514243c86b247ec09946dca4"
     },
     "question/mcq-00e8dfdf8adec2ded435f657/trap@24bd085f01262234c9e55b2c80393e2a6680b31a6f06067e4ad8e0e7c19a3c38": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
@@ -127817,18 +127799,6 @@
       "firstSix": "A second approach is to administer",
       "sha256": "a19569214452eff5c753aa21aa7914010dd9ddec984011cf7acce7282c7e14ed"
     },
-    "question/mcq-6c87fd27d359b9bdf3630c3b/option/0@1ab207f698299eeee16ff5223812e52a7323cb91ca89c10ac66044f39915a002": {
-      "source": "Harrison 22e",
-      "locator": "p. 1507",
-      "firstSix": "Two doses are Administration of aspirin",
-      "sha256": "e43e810e7d99824818cc190db473f5a3a31ebc6543a7c6e7eb40e3c1b2dd0697"
-    },
-    "question/mcq-6c87fd27d359b9bdf3630c3b/option/0@7e2e64473730a3f03f18ee4593ad1a088601d881b161d82bbf386e508f808c79": {
-      "source": "Harrison 22e",
-      "locator": "p. 1507",
-      "firstSix": "and for adults known to be",
-      "sha256": "4775bc57f440b38acf127b1049437865e4bfb0135102cb06d69fd69005fcf2be"
-    },
     "question/mcq-6c87fd27d359b9bdf3630c3b/option/1@05b5cffd6bc76b0e7cb3f72bac602922adf6c84d60311ef3754a7cdb36e6d048": {
       "source": "Harrison 22e",
       "locator": "p. 1507",
@@ -132961,12 +132931,6 @@
       "sha256": "f62f66463ee2cd774bf5263e192d2cfa1c9ac79ff356fce7e78fbae80e60227c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-70ad7b8acd5368cde6d6a062/option/2@7c680f42e4ab10088b77ba7c0dbf6a19a903e4122ce32b29a716f08020ca551f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1649",
-      "firstSix": "Sleep hygiene education may be helpful",
-      "sha256": "7a930cc8dd5013f18d272ea279a10a51108c5815e29d92c5b928632c81a12df4"
-    },
     "question/mcq-70ad7b8acd5368cde6d6a062/option/3@2dca40f5b266f1704495ce35cba8775ee8b5b3a1956f039b0223b2c32159e143": {
       "firstSix": "Sleep deprivation increases the rapidity of",
       "locator": "p. 210",
@@ -132978,12 +132942,6 @@
       "locator": "p. 1649",
       "sha256": "cafc75217533c09f889b2111db30e5c0a6120c7cd0ac68b3ca7850e0c3872adb",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-70ad7b8acd5368cde6d6a062/trap@0a9bb5073c0afe1a982d4527c5b42b21a5a8247df4039d8fb7d0286b07153e6a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1649",
-      "firstSix": "Sleep hygiene education may be helpful",
-      "sha256": "f62f66463ee2cd774bf5263e192d2cfa1c9ac79ff356fce7e78fbae80e60227c"
     },
     "question/mcq-70aff5a16afd9ed9dec0284b/opening@3016ea7ac573f23ecd239a25a689b38f037faba8f237b2fd17e8df2219a5d7e8": {
       "source": "Hazzard 8e",
@@ -157276,12 +157234,6 @@
       "sha256": "98071c8498c880729b3d49836dee9ee7fb94407f7e9a60cfe77906b04dda2ab0"
     },
     "question/mcq-8730faf159857d6174d73ada/opening@ae2da204c72cb8e376403c07c781b73dfc3575d7a849c2e5748f31ba7712264f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Ticagrelor has the advantage of not",
-      "sha256": "3d18df4ffe947531bf142947d7b8ed12d102d3ca63e11a9c16508121d928f5c3"
-    },
-    "question/mcq-8730faf159857d6174d73ada/option/0@677c202d04581b4befedc7db0253887d4c09ccbcff8e978d64c3a2addfc9d626": {
       "source": "Harrison 22e",
       "locator": "p. 3440",
       "firstSix": "Ticagrelor has the advantage of not",
@@ -190364,12 +190316,6 @@
       "firstSix": "C CT perfusion performed immediately following",
       "sha256": "09dd01e3b0a6d8c54c43b053df14116bc6a8d9f5e40611101a2de52511dddfb1"
     },
-    "question/mcq-a5cac48fc04ebfcf54a18075/option/0@0c26f6aabb057f3383ed64b1f38ea8dbbe34511ac2247a51d740207f7838f28a": {
-      "source": "Harrison 22e",
-      "locator": "p. 3442",
-      "firstSix": "The head CT shows no intracerebral",
-      "sha256": "69cd8cbf2c7cc744c4b3c75303f080ce532064f265e1f6d70f637d5e87b60970"
-    },
     "question/mcq-a5cac48fc04ebfcf54a18075/option/1@1247369a67d6ee6345d6d51ff68bc9014d906a56f76b60934435a8461a9d6683": {
       "source": "Harrison 22e",
       "locator": "p. 3442",
@@ -193447,12 +193393,6 @@
       "locator": "p. 3444",
       "firstSix": "Recent MI may be a source",
       "sha256": "69a4a6c3ea2b17f4e54292f01d6f6bcb125081e858ef27da106b9fa54707c5fe"
-    },
-    "question/mcq-a8c742ef7d15b7939469308c/option/2@dfc5271a137206711d3907fdbb19df93ecd85e2e553f3baa16c4e047c5517368": {
-      "source": "Harrison 22e",
-      "locator": "p. 3443",
-      "firstSix": "The short-term combination of aspirin with",
-      "sha256": "c04405f4056ea03353d22d024bab1bbb5b2f5951cbeaa9de60c1a7d21fc5fe64"
     },
     "question/mcq-a8c742ef7d15b7939469308c/option/3@9610b0b8162ba19d468968acaf8a631f3b5170ed0a18cfcb90d3d0546b4100b9": {
       "source": "Harrison 22e",
@@ -385521,24 +385461,6 @@
       "firstSix": "Probiotic agents such as Lactobacillus GG",
       "sha256": "b560b91de44614080fdd7321b1693e7bb273764c944cf391518aeaa8f190551d"
     },
-    "study/84s/diagram/72c9b52532a146707910@25d2621c2de86bdf74b64c3736734c97a9ac737ece514f10055a8be30cdedbbc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "The usual initial therapy in mild-moderate",
-      "sha256": "e4f2728fdf32dde7bbcfa258e5bac8d6fee938609bf32084311d450f71ce23d1"
-    },
-    "study/84s/diagram/72c9b52532a146707910@4738040daabbbedf2a7e3a13c16bbd44c84a783f2db0db54982afe205f486a03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "Older patients treated with metronidazole appear",
-      "sha256": "4e180355e81bbb58dfc1c805a6203cdee251f49a26926dcc7af24406366dc779"
-    },
-    "study/84s/diagram/83a18bd41fbcb452e264@83a18bd41fbcb452e264e4c310f055702290c0f0998cbc2ec3440f6a17cb152e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1304",
-      "firstSix": "While there is no evidence that",
-      "sha256": "7d040f7ec3314ecf3542bfa0d67c9a6e3265dd5d643c152f8801dcf3e8443685"
-    },
     "study/84s/diagram/9db332c862c15e5d8f09@51490c3716c5fd3895e3e2e633eb362e7996e59cb7bcdd59a7f307fbac421b28": {
       "source": "Hazzard 8e",
       "locator": "p. 1305",
@@ -385556,24 +385478,6 @@
       "locator": "p. 1362",
       "firstSix": "Nothing by mouth flatus tube and",
       "sha256": "f49dd8dc1d509f03dce932c3c138852670dbd38bec57e261af7516d633f708f7"
-    },
-    "study/84s/diagram/ea3ee57b5edce9721e6c@39904bbbfd26fe1929c13f2f86e112ded2f2bcb47a81cba729cc51b4e3b53320": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "TABLE 84-7 INDICATIONS FOR FECAL MICROBIOTA",
-      "sha256": "4ce1ee0b3da3a14c9b1eee596eec9e1186f356fe6c9534cd5fc4aef969d7671b"
-    },
-    "study/84s/diagram/ea3ee57b5edce9721e6c@3b68735149ef3bea14b1d4fd4a6e711054e4174614e979f43d0cef0e8cfd0f98": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "Symptomatic recurrence may result from relapse",
-      "sha256": "347aa52ab2204c4d7f798b89c29c85dbef7e4d30116377b5497d9991fe666bde"
-    },
-    "study/84s/diagram/ea3ee57b5edce9721e6c@42d42919491b10342fb1f047bb77dec438ff5160a4609ac56f968bceeffaf9c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "TABLE 84-6 VANCOMYCIN TAPER FOR SECOND",
-      "sha256": "6a5d05010d0dd3e727d6aa105e618b678fa426b7f775f38a33e6d2d213ecea2a"
     },
     "study/84s/row/13132abf6d0565c7d638@100ba2699715696e78bf90bb922aeb60102e7d5f74aa2db20e75861dcd41e371": {
       "source": "Hazzard 8e",
@@ -385742,18 +385646,6 @@
       "locator": "p. 1303",
       "firstSix": "Patients who require more than three",
       "sha256": "dc1fa9aebdf7ac5a8e9a161a177ae92a19a5e0c1cf4f700490280053bd993353"
-    },
-    "study/84s/row/f627e2c2a435b7bdddc3@8474d83dc9a490976643c53662c9c871d0badc493259ec8db868edab60372363": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "Patients who are very ill should",
-      "sha256": "c1ced9513fecb3149d99efdbcbbb84cb218f66573da60ffb173fbaa4bbdc04a9"
-    },
-    "study/84s/row/f627e2c2a435b7bdddc3@9d15d58b8571cab594dcadba79e2d6c6daa57ee5f633918d760349721f7ecee2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "Patients who are very ill should",
-      "sha256": "c1ced9513fecb3149d99efdbcbbb84cb218f66573da60ffb173fbaa4bbdc04a9"
     },
     "study/84s/sentence/01ff736e1bfef08102ad@01ff736e1bfef08102ad4fee1c92e7250dfdc63ede011503a46a2b92ad9ed657": {
       "source": "Hazzard 8e",
@@ -425057,12 +424949,6 @@
       "locator": "section: p. e70",
       "sha256": "b7e9faaae3bfc6e8e358edf6432c6b08f9adb57569937e5ffd836dc06001c3b4",
       "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
-    },
-    "study/H439s/sentence/59b50118da91323968c1@59b50118da91323968c1f46365f43ab7ec61a7e89b8350d193422f726180ae1d": {
-      "firstSix": "The oral Xa inhibitors apixaban and",
-      "locator": "p. 3456",
-      "sha256": "92e1e13214ec8421f351f3d39276e1ebe558926974ae65c7206f723448658e7e",
-      "source": "Harrison 22e"
     },
     "study/H439s/sentence/74ac969092791bb4f3b3@74ac969092791bb4f3b3265a41f7bbd2d2141a8a39a68d0f3f910c39db8707c7": {
       "firstSix": "While the specific optimal target remains",
@@ -587938,6 +587824,388 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "study/H439s/sentence/9c47bc4a58df41a92c72@9c47bc4a58df41a92c72708f419c1579b6d032cc66e8082aa4f161bc491208c7": {
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+      "locator": "section: p. e56",
+      "firstSix": "For patients with cerebellar ICH who",
+      "sha256": "2a55194f467c2d762c49282c0244260475ab5c7f879f766523367d2efda3fde8"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/3@2ee963b67335a59ee83ef9702f4fde910c192e8564c0bffa9f0d339a614f53d8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Non-oral feedings can be implemented almost",
+      "sha256": "4965e3d887fb24e84155904c04fff42bd14901a5514243c86b247ec09946dca4"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/1@c3dbfe778c27e784d48902927b7a61da9b02ec05ef00811713121ef08420f32f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Initial Management Acute stroke survivors should",
+      "sha256": "fab39e57ac62041e22490b63eb2a14484f8982f456aa678fec4998a51427978f"
+    },
+    "study/H439s/row/61dd7fb4cdc4a47b9d95@f079b547a69e5e2df920455cdd82b8735a28687083f3b9bbfbea3b343efe9da4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "While the specific optimal target remains",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3453",
+          "firstSix": "INTERACT2 randomized patients with spontaneous ICH",
+          "sha256": "540a7491d38bd9f5ed7a5b85686431930f8c92cdcb49e558057ccc8542fb051a"
+        }
+      ]
+    },
+    "study/84s/diagram/d90f6c109fac13e6f322@ab0c625ebde9bb8291ba9852eb8b66a24c83ba04783d5986a2355ad9f7040d7b": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+      "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "BEST PRACTICE ADVICE 11 Multi-dose fecal",
+          "sha256": "65385a913d0e5d0a5d6573a32a7196a60e576ae8079420303c8d12d9a23b7782"
+        }
+      ]
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/0@4e7317c673d2e68ca34f1db4601f109aa40b630c809e1f350dd4dfb46d81142a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Initial Management Acute stroke survivors should",
+      "sha256": "fab39e57ac62041e22490b63eb2a14484f8982f456aa678fec4998a51427978f"
+    },
+    "question/mcq-70ad7b8acd5368cde6d6a062/option/2@306683b182f3d6da3f1135d6bf6f48702fa92eda17e7f6f235f8842611122a8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1649",
+      "firstSix": "Sleep hygiene education may be helpful",
+      "sha256": "7a930cc8dd5013f18d272ea279a10a51108c5815e29d92c5b928632c81a12df4"
+    },
+    "study/31s/sentence/51ca20ebddf4051d3343@51ca20ebddf4051d334353d6e11f60824509f0055bcd1e4f1e5018661341f031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 446",
+      "firstSix": "In general testing an inattentive adult",
+      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 446",
+          "firstSix": "If swallowing is assessed during one",
+          "sha256": "e7539802aac688b890b8216977daeb61ede456475d19c4a78ddcdbd8d06abc1d"
+        }
+      ]
+    },
+    "study/H439s/sentence/659d3f1536ccbafc261d@659d3f1536ccbafc261de8fa31a880b8c76595039a0daa29c9d8aad2763e486d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3456",
+      "firstSix": "The oral Xa inhibitors apixaban and",
+      "sha256": "92e1e13214ec8421f351f3d39276e1ebe558926974ae65c7206f723448658e7e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3456",
+          "firstSix": "PCC may partially reverse the effects",
+          "sha256": "559de06419b4576abf2de6b145b4368c9d61dcc87d5e2b3fa0ec6791398e6200"
+        }
+      ]
+    },
+    "question/mcq-a8c742ef7d15b7939469308c/option/2@eb94e5ba30c3449f4f963dc1b83cd43ea61d78c2344f011ea012fafc236f7972": {
+      "source": "Harrison 22e",
+      "locator": "p. 3444",
+      "firstSix": "Recent MI may be a source",
+      "sha256": "69a4a6c3ea2b17f4e54292f01d6f6bcb125081e858ef27da106b9fa54707c5fe"
+    },
+    "question/mcq-70ad7b8acd5368cde6d6a062/trap@172d1a5426fbdb42e7f403ae82a3f8073a07139f85ee925d4076a7150654d428": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1649",
+      "firstSix": "Sleep hygiene education may be helpful",
+      "sha256": "7a930cc8dd5013f18d272ea279a10a51108c5815e29d92c5b928632c81a12df4"
+    },
+    "study/H439s/row/61dd7fb4cdc4a47b9d95@0f0f341235aab787f2a97206d3001168910a61abb5fc3331bcc988d586d9a361": {
+      "source": "Harrison 22e",
+      "locator": "p. 3456",
+      "firstSix": "Once ICP is recorded CSF drainage",
+      "sha256": "414cab7f3da25e281a3d6f56196a4555903eba5985559b80d3f87f224f640547",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3453",
+          "firstSix": "While the specific optimal target remains",
+          "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
+        }
+      ]
+    },
+    "question/mcq-8730faf159857d6174d73ada/option/0@bd90dc3a3141f0479c6793a2ee9fdf3b1bab5224bbe2082110cd6dc909e0de97": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "For all else we use the",
+      "sha256": "98071c8498c880729b3d49836dee9ee7fb94407f7e9a60cfe77906b04dda2ab0"
+    },
+    "study/64s/sentence/6d3abc2f209c335cb5a0@6d3abc2f209c335cb5a0e040e49dfa4865782b12e7e51f1eb61c3285339a8647": {
+      "source": "Hazzard 8e",
+      "locator": "p. 997",
+      "firstSix": "TRAUMATIC BRAIN INJURY AND DEMENTIA For",
+      "sha256": "6a6786835171e479a0a706a82456546d4b6ae1ad017e46102db6239f08d28c9c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3483",
+          "firstSix": "Some patients provide a history of",
+          "sha256": "cbe07981282f8f263972ad30b448ef81e6272b83dcc2de338504d4e3b589b911"
+        }
+      ]
+    },
+    "study/84s/row/e635643f13e18a54b42e@9cb6bfb93579d72b076389e95f66a38eb65c047a5d33a49f42a19e3ba322d5a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Patients who are very ill should",
+      "sha256": "c1ced9513fecb3149d99efdbcbbb84cb218f66573da60ffb173fbaa4bbdc04a9",
+      "also": [
+        {
+          "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+          "locator": "section: PRACTICE ADVICE 3",
+          "firstSix": "Patients with additional findings of shock",
+          "sha256": "c3691d88ed0f0a2437cfe8022aaaa34cf148d1cf3b473ae5df1642ba527d6eb0"
+        }
+      ]
+    },
+    "study/32s/sentence/8e55cb6e2805a8b40a28@8e55cb6e2805a8b40a2851b7a90f5bd55062dc9b32796558490c4f1f57425ba8": {
+      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Oral fluconazole 200 400 mg 3",
+      "sha256": "cf2765e7170522e62294aea086245eeaa25329975496bc06febde13d0db9f626"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/0@bb448c77bd18ad9a39e6d05256df38199e1c88bf66705e6b75e3f089fa1fa708": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "While the WST is the major",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506"
+    },
+    "study/70s/sentence/e4c3d6ac5c5809ee9239@e4c3d6ac5c5809ee92390d7c4cb7bf5e5f8deec6ebe926e04b397a968bd872ea": {
+      "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Recommendation 6 Deprescribing of ChEIs or",
+      "sha256": "f961d06fcb6273e9b38134bd3636fa0717b847c3cb85cd3b5fffa78fec53e041"
+    },
+    "study/H438s/sentence/07973b798d56bd925f09@07973b798d56bd925f093df1123006a5a5ec8619dae08688e3a93167355e8174": {
+      "source": "Harrison 22e",
+      "locator": "p. 3444",
+      "firstSix": "Alternatively a right-to-left shunt is implied",
+      "sha256": "fbdc44419dd2692c4fdaa6c3d2f23f01c72565ddeea33747b59fb396e7c0a5cb"
+    },
+    "study/84s/diagram/2a055e3f5cc67227392a@4738040daabbbedf2a7e3a13c16bbd44c84a783f2db0db54982afe205f486a03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Older patients treated with metronidazole appear",
+      "sha256": "4e180355e81bbb58dfc1c805a6203cdee251f49a26926dcc7af24406366dc779"
+    },
+    "study/84s/diagram/c929421c1adda7c39723@c929421c1adda7c3972348ea579f2fc9c2b142364b39cbf5165ea7a40f77472c": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: PRACTICE ADVICE 3",
+      "firstSix": "Patients with additional findings of shock",
+      "sha256": "c3691d88ed0f0a2437cfe8022aaaa34cf148d1cf3b473ae5df1642ba527d6eb0"
+    },
+    "question/mcq-70ad7b8acd5368cde6d6a062/trap@1a1c3b9d6dd133fa52d34a41bbcb8140ce91ca8c9bee676d0e7fb20d7ab7558c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1649",
+      "firstSix": "Sleep hygiene education may be helpful",
+      "sha256": "7a930cc8dd5013f18d272ea279a10a51108c5815e29d92c5b928632c81a12df4"
+    },
+    "study/H438s/sentence/7e59c555e872f0a9e767@7e59c555e872f0a9e767e2cbc1f5b850c80063796e4d93e3c438a7048485e064": {
+      "source": "guidelines/PMC13151662-Sandset-2026-ESO-blood-pressure-acute-stroke-ICH-guideline-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "In AIS patients undergoing reperfusion therapy",
+      "sha256": "c125a9e28d6ca6e18dcc536e852169b000bb8249062deb101a24b1cae8a28a21"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/option/0@891ebb2ef044e65fbb350b87ab7eb674f62896a171348eefa4de716be9089240": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Because collateral blood flow within the",
+      "sha256": "f1b53ccbb710f89336753f4c552d46ae7eba68aa7feb772f13bfd848e465f852"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/1@9add4b5a36f4169aabe7116959118b149585323c6e944075c77cc42165da9429": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Initial Management Acute stroke survivors should",
+      "sha256": "fab39e57ac62041e22490b63eb2a14484f8982f456aa678fec4998a51427978f"
+    },
+    "study/H439s/row/61dd7fb4cdc4a47b9d95@909d70ca7300fd62a03586f3882a502be2eec9eb1c6b7652f6d5f6d0a91dc924": {
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+      "locator": "section: p. e5",
+      "firstSix": "In all patients with spontaneous ICH",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922"
+    },
+    "study/H438s/sentence/11dd6619e655ef79192a@11dd6619e655ef79192aa21b3985146ad1d2839a98e66a2dfba390a92789a771": {
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+      "locator": "section: p. e27",
+      "firstSix": "In patients with direct factor Xa",
+      "sha256": "70c5044ad90bec95b1af6bb3ff8060923827117ece9fb275f19298c00e9d572a",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+          "locator": "section: p. e30",
+          "firstSix": "However there was a significantly higher",
+          "sha256": "fe7c5ab52ffdb378a05b621edec3fe5d96ce2606efebfbd1b5b3d4cf46dfefca"
+        },
+        {
+          "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+          "locator": "section: p. e30",
+          "firstSix": "As a result of the increased",
+          "sha256": "e77cd014caf44f468daf77fa467c0ebbf056b9be7915eaa402b69a21c7b842d9"
+        }
+      ]
+    },
+    "study/H439s/sentence/11dd6619e655ef79192a@11dd6619e655ef79192aa21b3985146ad1d2839a98e66a2dfba390a92789a771": {
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+      "locator": "section: p. e27",
+      "firstSix": "In patients with direct factor Xa",
+      "sha256": "70c5044ad90bec95b1af6bb3ff8060923827117ece9fb275f19298c00e9d572a",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+          "locator": "section: p. e30",
+          "firstSix": "However there was a significantly higher",
+          "sha256": "fe7c5ab52ffdb378a05b621edec3fe5d96ce2606efebfbd1b5b3d4cf46dfefca"
+        },
+        {
+          "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+          "locator": "section: p. e30",
+          "firstSix": "As a result of the increased",
+          "sha256": "e77cd014caf44f468daf77fa467c0ebbf056b9be7915eaa402b69a21c7b842d9"
+        }
+      ]
+    },
+    "study/32s/sentence/a697145e0319d9bc0155@a697145e0319d9bc01553dcfc35b5731efeb910a97582d3726111e8c5a626c2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 447",
+      "firstSix": "TABLE 31-6 HISTORICAL DATA USED FOR",
+      "sha256": "29dc450a5981f4220f3cfb54c5f3785e3e1d481c4abae4f0abdb7a72202b2df6"
+    },
+    "study/84s/row/e635643f13e18a54b42e@9d15d58b8571cab594dcadba79e2d6c6daa57ee5f633918d760349721f7ecee2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Patients who are very ill should",
+      "sha256": "c1ced9513fecb3149d99efdbcbbb84cb218f66573da60ffb173fbaa4bbdc04a9"
+    },
+    "study/64s/sentence/067e158df97035227c44@067e158df97035227c44d0b8df53fefa73100cdf84a4d2571d94d71bf9c3eb84": {
+      "source": "Harrison 22e",
+      "locator": "p. 3483",
+      "firstSix": "Some patients provide a history of",
+      "sha256": "cbe07981282f8f263972ad30b448ef81e6272b83dcc2de338504d4e3b589b911"
+    },
+    "study/31s/sentence/80b30d1d81d6b43efafa@80b30d1d81d6b43efafa9f86aecac3c6052fecc5a2caf78ec1a9bd8310e71ef0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 446",
+      "firstSix": "In general testing an inattentive adult",
+      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/option/0@b8ea6ca8ece09c03fb7c58529111a0e533184f7cc2d842bd18498b06f8fbbb30": {
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md",
+      "locator": "section: p. e5",
+      "firstSix": "In all patients with spontaneous ICH",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3442",
+          "firstSix": "The head CT shows no intracerebral",
+          "sha256": "69cd8cbf2c7cc744c4b3c75303f080ce532064f265e1f6d70f637d5e87b60970"
+        }
+      ]
+    },
+    "study/84s/diagram/d90f6c109fac13e6f322@17548bf3d7f3e361dec8523fbb50cd5754ad9f7d797e3446fc07a5f77a0ae39a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Therefore patients with recurrent C difficile",
+      "sha256": "e17464f9cca194933da19f18bf4152c354c5adc0b9fdcc109ad85739e1da8bad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1305",
+          "firstSix": "In some patients a prolonged taper",
+          "sha256": "9232f4bb9f73b851aece04a8d8c869164b1464621adf91e173329b90e96618af"
+        }
+      ]
+    },
+    "question/mcq-8730faf159857d6174d73ada/option/0@da8e2c7713ae38ffe3b47a612f39f7caf7e8b2f36a3096dc6b8738220b9a9931": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Ticagrelor has the advantage of not",
+      "sha256": "3d18df4ffe947531bf142947d7b8ed12d102d3ca63e11a9c16508121d928f5c3"
+    },
+    "study/32s/sentence/287c8aacc7f3b2906948@287c8aacc7f3b29069481cc688c0a21b51093015b6be502f78460a16fde03567": {
+      "source": "guidelines/PubMed-35136583-Kate-2021-ocular-BP.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Ocular involvement in cases of bullous",
+      "sha256": "3b26c14237a61420030809f6a1de2d29f8aafca895ff5e29f2ac58e722f4f4e3"
+    },
+    "question/mcq-a8c742ef7d15b7939469308c/option/2@d9f55c96d032e96dc40bcd5a5e8cfeb6c7f3bb8e394f1c689835cdcf7a43ac27": {
+      "source": "Harrison 22e",
+      "locator": "p. 3443",
+      "firstSix": "The short-term combination of aspirin with",
+      "sha256": "c04405f4056ea03353d22d024bab1bbb5b2f5951cbeaa9de60c1a7d21fc5fe64"
+    },
+    "question/mcq-6c87fd27d359b9bdf3630c3b/option/0@2c7d29977afacd2975eb9fc73c5861502759561d1eecfd4f5b7db0edb5e1f75b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1005",
+      "firstSix": "For this reason live-virus vaccines are",
+      "sha256": "0bf1182752fda13a4ebfad1eeb35570a1b9e8ec1a1bd18f52cb37f8401b352d3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 585",
+          "firstSix": "Live vaccines should not be given",
+          "sha256": "163b53cae588b600e1d0ad7f4c30514de9d94c86b693161c5caf8a72fa9bd738"
+        }
+      ]
+    },
+    "question/mcq-6c87fd27d359b9bdf3630c3b/option/0@dee16e6ca74e6cf953c4d2dd26067fcc50ddd1a35b92d1b4ea04827818768a52": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "VZV-seronegative persons 13 years of age",
+      "sha256": "df04ec9c7e1854e89e0f4f651cc05d779c420c7caa4113bea06ddb9bceece42c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 585",
+          "firstSix": "Live vaccines should not be given",
+          "sha256": "163b53cae588b600e1d0ad7f4c30514de9d94c86b693161c5caf8a72fa9bd738"
+        }
+      ]
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/3@9c111ad4296485a6e3e8ab357cfc44fc2429ff09e8373b60b06b6eb93d7c7ddc": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Need to carefully monitor hydration and",
+      "sha256": "045345ff86d14f422fe4275d2334c289b45e226b80f2bd745cfc28419dd23d2f"
+    },
+    "question/mcq-00e8dfdf8adec2ded435f657/option/3@66c1dd9bafa40edbae8a248d7ac34bda50523e644ce7255ef093b2432864cf6e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Initial Management Acute stroke survivors should",
+      "sha256": "fab39e57ac62041e22490b63eb2a14484f8982f456aa678fec4998a51427978f"
+    },
+    "study/84s/diagram/2a055e3f5cc67227392a@cea2df5dbe4273ec500922f9d746477dac05b7eb29667b1b342fe022447bb80c": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: PRACTICE ADVICE 4",
+      "firstSix": "Fidaxomicin 200 mg twice daily oral",
+      "sha256": "4a52ca69f3d065b2349b1f52801c6f813d9ece6960b55b053b54daca4ba3ff99",
+      "also": [
+        {
+          "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+          "locator": "section: PRACTICE ADVICE 4",
+          "firstSix": "However given practical considerations vancomycin 125",
+          "sha256": "7d386a75f9586478141b6f24e83ab84031462ba5508fccf9e468d1dda25331ef"
+        }
+      ]
+    },
+    "study/84s/diagram/d90f6c109fac13e6f322@c78bfe5e4963821fcfbfdc242158bf6b5b4c7892b0863f803e5f19296561eede": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 7 First C",
+      "sha256": "ef70397e319fb1b56372aab6036485850a56c6238d3fdfb24195670c91c553b4"
+    },
     "question/mcq-581409cd4ae0e2b23e476d23/option/2@e2d4c94b9b66bc61e8e8f6de097f871f8f85d64edfe6b4f52f9254b782248643": {
       "source": "Harrison 22e",
       "locator": "p. 3381",
@@ -626133,8 +626401,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-00e8dfdf8adec2ded435f657": {
-      "change": "befd68f78b01ca270bc425786a0329c7d86bb91c1626a4d70febfdb7a0681b53",
-      "issue": "explanation-contrast"
+      "issue": "t18-2712/s2/mcq-00e8dfdf8adec2ded435f657",
+      "change": "d5b541d54fdb87182910727ad6be337d6099e4938c9cbae994f297d45bccb851"
     },
     "question/mcq-00ff881c7510535484e23172": {
       "issue": "editions-2512/mcq-00ff881c7510535484e23172",
@@ -637897,8 +638165,8 @@
       "change": "fe69d79e3b8e48afac8fbaa6ec158955b805070295b8da531accd660c43abdbc"
     },
     "question/mcq-6c87fd27d359b9bdf3630c3b": {
-      "issue": "explanation-contrast",
-      "change": "30c774e15db613d685b5bba6b1e10e8ab61df993e06362e4a117c0983de5047e"
+      "issue": "t18-2712/s2/mcq-6c87fd27d359b9bdf3630c3b",
+      "change": "3d6dde848f411c927178dddd050647b06faf24d62c1acd9be69217fc110e2024"
     },
     "question/mcq-6c8fdecc2d703bfc5a14daf7": {
       "issue": "lost-facts-2612/mcq-6c8fdecc2d703bfc5a14daf7",
@@ -638409,8 +638677,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-70ad7b8acd5368cde6d6a062": {
-      "issue": "official-explanation",
-      "change": "ed61e7f7cb50318c2068bca4ec6c6f2b62c96308a3ed7c285ea559c28c36a583"
+      "issue": "t18-2712/s2/mcq-70ad7b8acd5368cde6d6a062",
+      "change": "fe17319cb1e40cfb077b8de279c787f0aa7ff7e47f5b4690672ae51e0f2ecd87"
     },
     "question/mcq-70aff5a16afd9ed9dec0284b": {
       "change": "1583c9b5064e4cb8d2de4cd9025b44c299beb50c406f29820626f04be0956856",
@@ -640745,8 +641013,8 @@
       "change": "c1dc7561eb65f9d76d412f2e644c10c09a494fd2b6092056521f713e073a1c93"
     },
     "question/mcq-8730faf159857d6174d73ada": {
-      "issue": "explanation-contrast",
-      "change": "aef00970154af595d1b856c90bf92fc5859afbaa5358523bcd02262f50b70b21"
+      "issue": "t18-2712/s2/mcq-8730faf159857d6174d73ada",
+      "change": "3a5eb2f007c952a9f7d89dc6f30e59a264a21393d0fb3fb840589bab13e87063"
     },
     "question/mcq-87312a8c96865604bb378691": {
       "issue": "lost-facts-2612/mcq-87312a8c96865604bb378691",
@@ -644097,8 +644365,8 @@
       "change": "ca27d754c6cfe5bdbe6bd3e944d69682e1ff54abaa1dccbe91794fed530a8a8a"
     },
     "question/mcq-a5cac48fc04ebfcf54a18075": {
-      "issue": "editions-2512/mcq-a5cac48fc04ebfcf54a18075",
-      "change": "4e5aefef26c94905e997b40761924d69bf74e78935d8499ac4b4c5a453eea614"
+      "issue": "t18-2712/s2/mcq-a5cac48fc04ebfcf54a18075",
+      "change": "554d33076fcdeaefc56607b5d7edf9e51527e962f318a548b4fab33a8276ee14"
     },
     "question/mcq-a5cf0739a062eb249e9d86d9": {
       "issue": "lost-facts-2612/mcq-a5cf0739a062eb249e9d86d9",
@@ -644401,8 +644669,8 @@
       "change": "042a5af6a7fd739ff59917e012ff1b90ad3f4756a988a6591c28d229ec36d739"
     },
     "question/mcq-a8c742ef7d15b7939469308c": {
-      "issue": "explanation-contrast",
-      "change": "eaa0718212bf802bd2eb774933facb7ee0df46c26c402f9cb4c7050ea536d220"
+      "issue": "t18-2712/s2/mcq-a8c742ef7d15b7939469308c",
+      "change": "ba29856d80886b84c664d6793c2df4f80c81c5d1b376172f44912dba4d6e5c4a"
     },
     "question/mcq-a8d812455a3b0023b85d4869": {
       "issue": "explanation-contrast",
@@ -659961,8 +660229,8 @@
       "change": "64c1c8c0d4c78f90b474a5cb12c547aab3a6d75ff95f91e8d6ea9dc4a5dbc13d"
     },
     "study/84s": {
-      "issue": "revision-2612/r9/84s",
-      "change": "e5dc7adc9cd814103a98be4348a3b00cf2cf99234a37f682e58baf1cd2ff683d"
+      "issue": "t18-2712/s2/84s",
+      "change": "22bb59192978341cc54f9d783042eb544c83a448f4491421b46a27ec310c8422"
     },
     "study/85s": {
       "issue": "t15-2712/s85/85s",
@@ -660225,8 +660493,8 @@
       "change": "0122b5fb01dcc8545a97acade2df629d1faa75594ffffb011500b4dd74fe835d"
     },
     "study/H439s": {
-      "issue": "prose-2512/s23/H439s",
-      "change": "68a46967fa661b2d626355ad0c8979127ca3e8e592398f87eb4de6773430806b"
+      "issue": "t18-2712/s2/H439s",
+      "change": "be7e12c2bf1f730e9b1f4d07be62baec5b5fceab49afcc16aa4578fc76da12c4"
     },
     "study/H43s": {
       "issue": "final-2612/t1/H43s",

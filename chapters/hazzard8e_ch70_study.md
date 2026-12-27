@@ -54,7 +54,7 @@ Geriatrics and palliative care share core clinical territory while contributing 
 
 An ideal continuum tracks patients across all care intensities, anchoring palliative principles in home and ambulatory settings. In reality, specialty palliative access clusters in **acute inpatient hospitals** and hospice. This community gap produces reactionary, episode-driven care and missed opportunities for upstream palliation.
 
-Frailty causes gradual multidimensional vulnerability rather than clear single-organ terminal decline. This makes prognosis uncertain over a longer horizon. A high-yield upstream step is structured **polypharmacy review and deprescribing**. Retain symptom-relieving QOL drugs, taper futile preventive or burdensome agents, and document the rationale for downstream prescribers.
+Frailty causes gradual multidimensional vulnerability rather than clear single-organ terminal decline. This makes prognosis uncertain over a longer horizon. A high-yield upstream step is structured **polypharmacy review and deprescribing**. Retain symptom-relieving QOL drugs, taper futile preventive or burdensome agents, and document the rationale for downstream prescribers. If a patient with dementia clearly gets worse after memantine or a cholinesterase inhibitor was tapered, and the taper seems to be the cause, start the drug again<span class="study-source-link"> (Canadian dementia consensus, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1080</a>, <a href="?chapter=70#p1086">p. 1086</a>; CBS press release 344/2026.</p>
 

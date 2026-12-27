@@ -241057,7 +241057,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Fibromyalgia sleep shows deficient rapid eye movement (REM) sleep, which is considered restorative, together with alpha-wave intrusion into slow-wave deep sleep.**\n\n**א. עליה במשך השינה הכללי.** Frequent awakenings reduce overall sleep time in fibromyalgia rather than lengthening it. A longer total sleep time is an effect of benzodiazepines, which increase it by 30 to 60 minutes during the nighttime.\n**ב. ירידה במשך שנת REM.** Deficiency of rapid eye movement sleep is an abnormality of sleep architecture found in fibromyalgia, and this sleep is considered restorative.\n**ג. EEG יראה ירידה בכמות של גלי אלפא.** Alpha activity normally associated with light sleep can appear in deep sleep in fibromyalgia.\n**ד. הירדמות מהירה ויקיצה איטית.** Fibromyalgia causes delayed sleep onset compared with controls rather than rapid falling asleep. Falling asleep faster is an effect of sleep deprivation, which increases the rapidity of sleep onset and the amount of slow-wave sleep.\n\nTrap: Frequent awakenings can leave patients tired even after a night in bed because total sleep time is usually shorter.\n\nReference · Hazzard 8e, pp. 659 and 1649, Table 103-4; Harrison 22e, pp. 210 and 3417.",
+    "explanation": "**Fibromyalgia sleep shows deficient rapid eye movement (REM) sleep, which is considered restorative, together with alpha-wave intrusion into slow-wave deep sleep.**\n\n**א. עליה במשך השינה הכללי.** Frequent awakenings reduce overall sleep time in fibromyalgia rather than lengthening it. A longer total sleep time is an effect of benzodiazepines, which increase it by 30 to 60 minutes during the nighttime.\n**ב. ירידה במשך שנת REM.** Deficiency of rapid eye movement sleep is an abnormality of sleep architecture found in fibromyalgia, and this sleep is considered restorative.\n**ג. EEG יראה ירידה בכמות של גלי אלפא.** Alpha waves are not lost: they usually belong to light sleep, and in fibromyalgia they appear in deep sleep as well.\n**ד. הירדמות מהירה ויקיצה איטית.** Fibromyalgia causes delayed sleep onset compared with controls rather than rapid falling asleep. Falling asleep faster is an effect of sleep deprivation, which increases the rapidity of sleep onset and the amount of slow-wave sleep.\n\nTrap: It is tempting to link the poor sleep with fewer alpha waves. But what is reduced is REM sleep, while alpha waves intrude into deep sleep.\n\nReference · Hazzard 8e, pp. 659 and 1649, Table 103-4; Harrison 22e, pp. 210 and 3417.",
     "ref": "Hazzard 8e · p. 1640 · Table 103-4",
     "images": [],
     "topic": 13,
@@ -241092,7 +241092,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". EEG יראה ירידה בכמות של גלי אלפא.** Alpha activity normally associated with light sleep can appear in deep sleep in fibromyalgia."
+          "body": ". EEG יראה ירידה בכמות של גלי אלפא.** Alpha waves are not lost: they usually belong to light sleep, and in fibromyalgia they appear in deep sleep as well."
         }
       ],
       [
@@ -241128,7 +241128,7 @@
         ]
       },
       {
-        "text": "\nTrap: Frequent awakenings can leave patients tired even after a night in bed because total sleep time is usually shorter.\n\nReference · Hazzard 8e, pp. 659 and 1649, Table 103-4; Harrison 22e, pp. 210 and 3417."
+        "text": "\nTrap: It is tempting to link the poor sleep with fewer alpha waves. But what is reduced is REM sleep, while alpha waves intrude into deep sleep.\n\nReference · Hazzard 8e, pp. 659 and 1649, Table 103-4; Harrison 22e, pp. 210 and 3417."
       }
     ]
   },
@@ -572310,7 +572310,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Keep her nil by mouth pending swallowing assessment. Her weak asymmetric tongue movement is concerning despite a clear voice after water.**\n\n**A. Nil by mouth until swallowing assessment.** Monitor hydration and nutrition carefully while determining how to feed her safely.\n**B. Soft diet with thickened drinks from today.** Choose a texture only after assessing what she can swallow safely.\n**C. Regular diet with supervision at meals.** The water trial tests only part of swallowing. Supervision cannot resolve the abnormal tongue test.\n**D. Nil by mouth with nasogastric tube feeding.** A nasogastric tube may be appropriate early for high-risk patients unable to take oral feeds safely.\n\nTrap: Before ordering a regular diet, check oral motor function as well as voice. Combining the tests detects more problems than water alone.\n\nReference · Hazzard 8e, ch. 31, p. 445. Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF pp. 8, 9 and 19.",
+    "explanation": "**Keep her nil by mouth pending swallowing assessment. Her weak asymmetric tongue movement is concerning despite a clear voice after water.**\n\n**A. Nil by mouth until swallowing assessment.** After an acute stroke she stays without food and drink until it is known whether she can swallow. Her weak, asymmetric tongue is the finding that the water test alone would have missed.\n**B. Soft diet with thickened drinks from today.** No texture can be called safe before her swallowing is assessed. A soft diet with thickened drinks would be right if the assessment showed that she swallows them safely.\n**C. Regular diet with supervision at meals.** The water trial tests only part of swallowing. Supervision cannot resolve the abnormal tongue test.\n**D. Nil by mouth with nasogastric tube feeding.** Whether she needs a tube is not known before her swallowing is assessed. Until then watch her hydration and nutrition. A nasogastric tube is right early for a high-risk patient who cannot take food by mouth safely.\n\nTrap: Before ordering a regular diet, check oral motor function as well as voice. Combining the tests detects more problems than water alone.\n\nReference · Hazzard 8e, ch. 31, p. 445. Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF pp. 8, 9 and 19.",
     "ref": "Hazzard 8e, ch. 31, p. 445. Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF pp. 8, 9 and 19",
     "images": [],
     "topic": 20,
@@ -572323,14 +572323,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nil by mouth until swallowing assessment.** Monitor hydration and nutrition carefully while determining how to feed her safely."
+          "body": ". Nil by mouth until swallowing assessment.** After an acute stroke she stays without food and drink until it is known whether she can swallow. Her weak, asymmetric tongue is the finding that the water test alone would have missed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Soft diet with thickened drinks from today.** Choose a texture only after assessing what she can swallow safely."
+          "body": ". Soft diet with thickened drinks from today.** No texture can be called safe before her swallowing is assessed. A soft diet with thickened drinks would be right if the assessment showed that she swallows them safely."
         }
       ],
       [
@@ -572344,7 +572344,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nil by mouth with nasogastric tube feeding.** A nasogastric tube may be appropriate early for high-risk patients unable to take oral feeds safely."
+          "body": ". Nil by mouth with nasogastric tube feeding.** Whether she needs a tube is not known before her swallowing is assessed. Until then watch her hydration and nutrition. A nasogastric tube is right early for a high-risk patient who cannot take food by mouth safely."
         }
       ]
     ],
@@ -635590,7 +635590,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**Give varicella-zoster immune globulin now because she is susceptible, immunocompromised and recently exposed. Aim for 96 hours or less, preferably within 72 hours, but it can still help up to 10 days after exposure.**\n\n**A. Varicella vaccine, two doses a month apart.** Two doses at least 1 month apart are advised for seronegative people older than 13 years, but this exposed, high-risk woman needs protection now. The series would suit routine prevention in a seronegative adult without a current exposure.\n**B. Observation, with treatment if rash appears.** Waiting would suit a contact who is already immune. Her negative antibody test marks her as susceptible, and delay would lose the window for immune globulin.\n**C. Intravenous acyclovir for seven days.** This treats chickenpox or zoster at the outset in a severely immunocompromised host, but her skin is clear. It would be right if a vesicular rash had appeared.\n**D. Varicella-zoster immune globulin without delay.** Zoster can transmit chickenpox to her because she lacks antibodies, and lymphoma places her at high risk. Contact began two days ago, so she is still within the preferred window.\n\nTrap: Intravenous acyclovir treats active zoster in severe immunosuppression. She has no rash and needs protection after exposure.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507.",
+    "explanation": "**Give varicella-zoster immune globulin now because she is susceptible, immunocompromised and recently exposed. Aim for 96 hours or less, preferably within 72 hours, but it can still help up to 10 days after exposure.**\n\n**A. Varicella vaccine, two doses a month apart.** The varicella vaccine is live, and live vaccines are contraindicated in severe immunosuppression such as hers. Two doses at least 1 month apart would suit a seronegative adult with normal immunity.\n**B. Observation, with treatment if rash appears.** Waiting would suit a contact who is already immune. Her negative antibody test marks her as susceptible, and delay would lose the window for immune globulin.\n**C. Intravenous acyclovir for seven days.** This treats chickenpox or zoster at the outset in a severely immunocompromised host, but her skin is clear. It would be right if a vesicular rash had appeared.\n**D. Varicella-zoster immune globulin without delay.** Zoster can transmit chickenpox to her because she lacks antibodies, and lymphoma places her at high risk. Contact began two days ago, so she is still within the preferred window.\n\nTrap: Intravenous acyclovir treats active zoster in severe immunosuppression. She has no rash and needs protection after exposure.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507, and pp. 585, 1005.",
     "ref": "Harrison 22e, Ch. 198, pp. 1506–1507",
     "images": [],
     "topic": 27,
@@ -635609,7 +635609,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Varicella vaccine, two doses a month apart.** Two doses at least 1 month apart are advised for seronegative people older than 13 years, but this exposed, high-risk woman needs protection now. The series would suit routine prevention in a seronegative adult without a current exposure."
+          "body": ". Varicella vaccine, two doses a month apart.** The varicella vaccine is live, and live vaccines are contraindicated in severe immunosuppression such as hers. Two doses at least 1 month apart would suit a seronegative adult with normal immunity."
         }
       ],
       [
@@ -635659,7 +635659,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous acyclovir treats active zoster in severe immunosuppression. She has no rash and needs protection after exposure.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507."
+        "text": "\nTrap: Intravenous acyclovir treats active zoster in severe immunosuppression. She has no rash and needs protection after exposure.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507, and pp. 585, 1005."
       }
     ]
   },
@@ -680019,7 +680019,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Choose aspirin plus ticagrelor for 21 to 30 days. The inherited variant reduces the effectiveness of clopidogrel.**\n\n**A. Aspirin plus clopidogrel for 21 to 30 days.** Changing the duration cannot overcome poor activation of clopidogrel by this enzyme.\n**B. Aspirin plus ticagrelor for 21 to 30 days.** This combination provides short-term protection without relying on activation of clopidogrel.\n**C. Aspirin plus clopidogrel for at least 3 months.** The arteries are patent, so there is no symptomatic intracranial stenosis to justify longer treatment.\n**D. Apixaban 5 mg twice daily lifelong.** No atrial fibrillation was detected to support anticoagulation for secondary stroke prevention.\n\nTrap: Aspirin plus clopidogrel depends on converting clopidogrel to its active form, which this variant impairs.\n\nReference · Harrison 22e, Ch. 438, p. 3440.",
+    "explanation": "**Choose aspirin plus ticagrelor for 21 to 30 days. The inherited variant reduces the effectiveness of clopidogrel.**\n\n**A. Aspirin plus clopidogrel for 21 to 30 days.** The duration is right, but her variant limits the effect of clopidogrel. Clopidogrel with aspirin would suit her without this variant.\n**B. Aspirin plus ticagrelor for 21 to 30 days.** This combination provides short-term protection without relying on activation of clopidogrel.\n**C. Aspirin plus clopidogrel for at least 3 months.** The arteries are patent, so there is no symptomatic intracranial stenosis to justify longer treatment.\n**D. Apixaban 5 mg twice daily lifelong.** No atrial fibrillation was detected to support anticoagulation for secondary stroke prevention.\n\nTrap: Aspirin plus clopidogrel depends on converting clopidogrel to its active form, which this variant impairs.\n\nReference · Harrison 22e, Ch. 438, p. 3440.",
     "explanationParts": [
       {
         "text": "**Choose aspirin plus ticagrelor for 21 to 30 days. The inherited variant reduces the effectiveness of clopidogrel.**\n"
@@ -680053,7 +680053,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aspirin plus clopidogrel for 21 to 30 days.** Changing the duration cannot overcome poor activation of clopidogrel by this enzyme."
+          "body": ". Aspirin plus clopidogrel for 21 to 30 days.** The duration is right, but her variant limits the effect of clopidogrel. Clopidogrel with aspirin would suit her without this variant."
         }
       ],
       [
@@ -718819,7 +718819,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Use systemic anticoagulation. A left ventricular thrombus after transmural anteroapical infarction puts her at risk of embolic stroke.**\n\n**A. Daily aspirin monotherapy.** Aspirin alone does not provide the protection established for anticoagulation with a ventricular thrombus.\n**B. Systemic anticoagulation.** Anticoagulation reduces stroke risk when a clot forms in the ventricle after infarction.\n**C. Aspirin plus clopidogrel.** Short-term dual antiplatelet therapy can prevent early recurrence after minor stroke or transient ischemic attack.\n**D. No antithrombotic therapy.** Leaving a documented ventricular clot untreated exposes her to preventable embolic stroke.\n\nTrap: A regular pulse can make aspirin alone seem sufficient. An embolus can arise from the ventricle even without atrial fibrillation.\n\nReference · Harrison 22e, Ch. 438, pp. 3443–3444.",
+    "explanation": "**Use systemic anticoagulation. A left ventricular thrombus after transmural anteroapical infarction puts her at risk of embolic stroke.**\n\n**A. Daily aspirin monotherapy.** Aspirin alone does not provide the protection established for anticoagulation with a ventricular thrombus.\n**B. Systemic anticoagulation.** Anticoagulation reduces stroke risk when a clot forms in the ventricle after infarction.\n**C. Aspirin plus clopidogrel.** Aspirin with clopidogrel does not replace the anticoagulant that a clot in the left ventricle needs. The pair is right for a short time after a minor stroke or a transient ischemic attack.\n**D. No antithrombotic therapy.** Leaving a documented ventricular clot untreated exposes her to preventable embolic stroke.\n\nTrap: A regular pulse can make aspirin alone seem sufficient. An embolus can arise from the ventricle even without atrial fibrillation.\n\nReference · Harrison 22e, Ch. 438, pp. 3443–3444.",
     "explanationParts": [
       {
         "text": "**Use systemic anticoagulation. A left ventricular thrombus after transmural anteroapical infarction puts her at risk of embolic stroke.**\n"
@@ -718867,7 +718867,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aspirin plus clopidogrel.** Short-term dual antiplatelet therapy can prevent early recurrence after minor stroke or transient ischemic attack."
+          "body": ". Aspirin plus clopidogrel.** Aspirin with clopidogrel does not replace the anticoagulant that a clot in the left ventricle needs. The pair is right for a short time after a minor stroke or a transient ischemic attack."
         }
       ],
       [
@@ -838022,7 +838022,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**The scans exclude hemorrhage and show a left middle cerebral artery (MCA) occlusion with a large salvageable perfusion mismatch, making urgent endovascular mechanical thrombectomy the indicated intervention despite the 8-hour window.**\n\n**A. Lower systolic blood pressure to 130 to 140 mmHg.** Noncontrast head imaging shows no intracerebral hemorrhage and instead reveals a hyperdense left middle cerebral artery sign indicating acute arterial occlusion.\n**B. Proceed with urgent endovascular mechanical thrombectomy.** Extending the endovascular thrombectomy window beyond 6 hours improves functional outcomes when perfusion imaging demonstrates good vascular collaterals and salvageable tissue with minimal core infarction.\n**C. Start oral aspirin and supportive stroke-unit care alone.** Aspirin and supportive care alone miss the large salvageable ischemic penumbra on perfusion imaging, where mechanical thrombectomy substantially increases functional independence.\n**D. Start therapeutic intravenous anticoagulation for venous thrombosis.** Routine therapeutic heparin has no proven benefit in acute arterial ischemic stroke and increases the risk of hemorrhage, being reserved for dural venous sinus thrombosis rather than arterial occlusion.\n\nTrap: Starting oral aspirin and supportive care alone is tempting at 8 hours after last known well outside the intravenous thrombolysis window, yet perfusion imaging demonstrates a large salvageable mismatch amenable to urgent mechanical thrombectomy.\n\nReference · Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3.",
+    "explanation": "**The scans exclude hemorrhage and show a left middle cerebral artery (MCA) occlusion with a large salvageable perfusion mismatch, making urgent endovascular mechanical thrombectomy the indicated intervention despite the 8-hour window.**\n\n**A. Lower systolic blood pressure to 130 to 140 mmHg.** That target belongs to bleeding in the brain, and his scan shows no blood but a closed left middle cerebral artery. Lowering the pressure so far could take away the collateral flow that still feeds his brain.\n**B. Proceed with urgent endovascular mechanical thrombectomy.** Extending the endovascular thrombectomy window beyond 6 hours improves functional outcomes when perfusion imaging demonstrates good vascular collaterals and salvageable tissue with minimal core infarction.\n**C. Start oral aspirin and supportive stroke-unit care alone.** Aspirin and supportive care alone miss the large salvageable ischemic penumbra on perfusion imaging, where mechanical thrombectomy substantially increases functional independence.\n**D. Start therapeutic intravenous anticoagulation for venous thrombosis.** Routine therapeutic heparin has no proven benefit in acute arterial ischemic stroke and increases the risk of hemorrhage, being reserved for dural venous sinus thrombosis rather than arterial occlusion.\n\nTrap: Starting oral aspirin and supportive care alone is tempting at 8 hours after last known well outside the intravenous thrombolysis window, yet perfusion imaging demonstrates a large salvageable mismatch amenable to urgent mechanical thrombectomy.\n\nReference · Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3.",
     "ref": "Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3",
     "images": [
       "data/mcq/images/6716d561845701ca6933.png"
@@ -838046,7 +838046,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower systolic blood pressure to 130 to 140 mmHg.** Noncontrast head imaging shows no intracerebral hemorrhage and instead reveals a hyperdense left middle cerebral artery sign indicating acute arterial occlusion."
+          "body": ". Lower systolic blood pressure to 130 to 140 mmHg.** That target belongs to bleeding in the brain, and his scan shows no blood but a closed left middle cerebral artery. Lowering the pressure so far could take away the collateral flow that still feeds his brain."
         }
       ],
       [

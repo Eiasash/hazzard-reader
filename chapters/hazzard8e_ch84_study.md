@@ -181,11 +181,11 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 
 ```flow
 Stop the antibiotic that caused it if you can, and confirm the C. difficile colitis
-Is the disease severe or fulminant (very ill, hypotension, shock, ileus or toxic megacolon)?
+Is the disease fulminant (hypotension, shock, ileus or toxic megacolon)?
 yes: Give oral vancomycin 500 mg four times daily plus intravenous metronidazole 500 mg every 8 hours. If the oral route is not available, give vancomycin as a retention enema, never intravenously
-no: Give oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily for 10 days. In older adults metronidazole fails more often
+no: Give oral fidaxomicin 200 mg twice daily, now the first choice, or oral vancomycin 125 mg four times daily, for 10 days. In older adults metronidazole fails more often
 Does the colitis come back (usually within 28 days), or does it not respond?
-yes: Treat the first recurrence with the same antibiotic again. For a second relapse, give a long vancomycin taper. Consider fecal microbiota transplantation if the taper fails or if severe disease does not respond
+yes: For a first recurrence give fidaxomicin or a vancomycin taper now. The book repeats the first antibiotic and keeps the taper for the second. After a second recurrence, or if severe disease does not respond, consider fecal microbiota transplantation
 no: Complete the 10-day course. Do not add other antibiotics by reflex, or probiotics, which are unproven
 ```
 
@@ -433,7 +433,7 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 | Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg. | <span class="study-source-link"><a href="?chapter=84#p1311">p. 1311</a></span> · <span class="exam-chip">2023</span> |
 | Cancer surveillance in colitis | First colonoscopy 8 to 10 years after onset, then every 1 to 3 years.<br>Ulcerative colitis: cancer risk 2% at 10 years, 18% at 30.<br>Stop when life expectancy is below 10 years. | <span class="exam-chip">2024</span> |
 | First C. difficile infection | Oral vancomycin 125 mg four times a day for 10 days, or fidaxomicin 200 mg twice daily.<br>Now fidaxomicin first. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a>, AGA 2026</span> |
-| Very ill with C. difficile | Oral vancomycin 500 mg four times a day.<br>Plus intravenous metronidazole 500 mg every 8 hours. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a></span> |
+| Fulminant C. difficile (shock, ileus, megacolon) | Oral vancomycin 500 mg four times a day.<br>Plus intravenous metronidazole 500 mg every 8 hours. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a></span> |
 | Diverticulitis: when surgery | Most improve in 48 to 72 hours.<br>Surgery if medical therapy fails within 72 hours. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
 | Lower bleed from an upper source | A BUN-to-creatinine ratio above 20:1 usually points to an upper source.<br>About 12% of presumed lower bleeds come from there. | <span class="study-source-link"><a href="?chapter=84#p1312">p. 1312</a></span> |
 | Diverticular bleeding | It stops on its own in 70% to 80%.<br>More than 3 units in 24 hours may require surgery. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
