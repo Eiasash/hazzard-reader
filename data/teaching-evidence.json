@@ -78912,12 +78912,6 @@
       "firstSix": "Administer recommended vaccines if vaccination history",
       "sha256": "f9619326a52171cf165bd6a39403c52523cf0b1c71b00265279fd00421bc40a8"
     },
-    "question/mcq-4022e7f03af5b3eaeb7ba769/option/0@d51e290633fd1d4f0a2f09bfbebd9de0ccfa71eb1f525005456679fa6286d22e": {
-      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
-      "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
-      "firstSix": "Pneumococcal vaccine-naïve personsAdults aged 65 years",
-      "sha256": "35abdbb8c74b58515fb58ce3cc3bdc57a3f2cc09f18fd0476bb104891aaa0dbb"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/option/1@f18c605a9a28c6007110b4301f8cbc3e28adb878f727ece684b8725cba3cb541": {
       "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
       "locator": "section: Administer recommended vaccines",
@@ -78935,18 +78929,6 @@
       "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
       "firstSix": "Both PCV13 and PPSV23 should be",
       "sha256": "5f6a206e58d7c9ac5e35b4deb4a64fa458ff4fef4d03fe4344da4fd19f96be2c"
-    },
-    "question/mcq-4022e7f03af5b3eaeb7ba769/trap@7e22e800a2a7e602b3a6e8ab1fd7645f75b8655fabed0213dbc6775c82aabb7d": {
-      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
-      "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
-      "firstSix": "For those for whom an additional",
-      "sha256": "99dd6a47814ffbcab2cfaff7b577e3b96ad132bb607bcffa55c39de99424dce8"
-    },
-    "question/mcq-4022e7f03af5b3eaeb7ba769/trap@c0876144211d35e91b09ab4396fa799783837a59b4f23c4aada4647bcca30733": {
-      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
-      "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
-      "firstSix": "For those for whom an additional",
-      "sha256": "99dd6a47814ffbcab2cfaff7b577e3b96ad132bb607bcffa55c39de99424dce8"
     },
     "question/mcq-402d18975029ef34145f3aba/opening@081f180f547d491c6c15bc95c9c3933a487df2707a1a2536d325f5999e68d744": {
       "source": "Harrison 22e",
@@ -203666,18 +203648,6 @@
       "firstSix": "ACIP also recommends routine vaccination with",
       "sha256": "27c7bcb10373ce110aed615a5959f2d784420c5ce4e4007aa3fba297b0b9be6c"
     },
-    "question/mcq-b12477251a8488577c30c601/trap@0c962a360e36364734e11e096f644cb71dc52945c80634b40ff0d8969c3a6e2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "The ACIP also recommends pneumococcal vaccination",
-      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657"
-    },
-    "question/mcq-b12477251a8488577c30c601/trap@7480a23cd8afc349e6a36c761ea9674def59c0bdf65ec95dfe095c9baa3977e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "The ACIP also recommends pneumococcal vaccination",
-      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657"
-    },
     "question/mcq-b1301f87c03da7628e080984/opening@0b52affd8e72c4d56c83964e109901e207f678f897f2f48e47a1f9d9682db545": {
       "source": "Hazzard 8e",
       "locator": "p. 818",
@@ -300150,48 +300120,6 @@
         }
       ]
     },
-    "study/11s/row/066b559965233ae7fced@0e7787c9da947ad3b4424c72af0750af4b72a2ca5f96246767ffbf5f7a67d4ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The mortality benefit is small and",
-      "sha256": "935607c5fc60ce6881403d76c892ca893592b4056d39aef433f971c849618e2b"
-    },
-    "study/11s/row/066b559965233ae7fced@5f7671162e092a2090649cbfbee8cce077607c8c2e7366f3f3b5e5d6b9f6c6f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The USPSTF and American Cancer Society",
-      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-    },
-    "study/11s/row/066b559965233ae7fced@5f86a34edea2d1ea2c2ebfa60a1839f7d1d82f627bbfefe004773e3aef8cba39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 162",
-      "firstSix": "Men age 50 and older with",
-      "sha256": "603e330d4cc4bf9697bb0828a4dbd70dbc51c760ba87ecbaf3b15d59c865e377"
-    },
-    "study/11s/row/066b559965233ae7fced@8b73e523c32c6af6f27d7e6491b10a63f78e9a73a6327daebc81fd2b39b942d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 162",
-      "firstSix": "for PSA screening in men 55",
-      "sha256": "f7635c0718533017032392fdf1e143c5c4f26c2b5f958819584776deeb51c715"
-    },
-    "study/11s/row/066b559965233ae7fced@cdd8ee1b4018099de25a8275de12a87c76cf170221b983a465ac226f95ae0236": {
-      "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-      "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
-    },
-    "study/11s/row/066b559965233ae7fced@e354e19c8fc909b4337f4fbd4273214e23972ff3b53177cf1406853410a8039b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 162",
-      "firstSix": "Recommend against routine screening for men",
-      "sha256": "facc4aede92a8626ecba96ad7133e73cc413515b9bd1fd68beb7bc25197f66d5"
-    },
-    "study/11s/row/066b559965233ae7fced@f67283dcca304d0fabf364bf601ae7a3d93ebeafa7c0b83ffcbd1e82b94a9a4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The authors do not recommend routine",
-      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465"
-    },
     "study/11s/row/07a1fe2d95c627ac42a5@07a1fe2d95c627ac42a5733f32c372fdb7c2931eef643d16bfaefeb3383b6ac3": {
       "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf",
       "locator": "PDF p. 12",
@@ -300270,59 +300198,11 @@
       "sha256": "1d41c2fc011812209d69e17dd876730098b3c7ec8e6569a4fed3f07bc013ae8c",
       "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
     },
-    "study/11s/row/2ff3cca5b2ac3429e983@12443f6b8eb2465cb341794466f9627c2d8c382024c9e302746f0e36d1ac5eb8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "For HMG-CoA Reductase inhibitors statins the",
-      "sha256": "b9fec920e0cf5768fa0fb09a7b18a8840a01fc5a78e5844865c3c572848395ac"
-    },
-    "study/11s/row/2ff3cca5b2ac3429e983@635229e22edbe1d205b75e9dfba3853ed93877e5125ca8dde003a4754ea02574": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1142",
-      "firstSix": "A recent meta-analysis of randomized clinical",
-      "sha256": "d20b694e6daba025ef8525a2491f61385cb43770e88bed93b3440d2933f54243"
-    },
-    "study/11s/row/2ff3cca5b2ac3429e983@74cd45469a518be77f81abc2d73307836fd0e372078ab51964dab0b291470105": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "follow-up 1 5 y Hypertension Hypertension",
-      "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b"
-    },
     "study/11s/row/306d9058f88ab11579de@0674c09df38ef88e1bb68ced9c3433b401d3fcf3c9a3d287da6314a32cdf3a1b": {
       "source": "Hazzard 8e",
       "locator": "p. 162",
       "firstSix": "TABLE 11-1 GUIDELINE RECOMMENDATIONS FOR CANCER",
       "sha256": "9678f4829d52110bcd600a8646ab2cb981c8575cc0b6417dac7815ef2f9a4370"
-    },
-    "study/11s/row/331646f5aafce7ccc5ab@0ad4b8a180d6708f477385abd4688aaf518576c4d95b4dfec019d89dc55c65a3": {
-      "firstSix": "One benefit with psychostimulants is that",
-      "locator": "PDF p. 12",
-      "sha256": "4c52c8de7f4b4ea96b0f40a7a2a3612b0d28cf06213091be357ad60d3394ba52",
-      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf"
-    },
-    "study/11s/row/331646f5aafce7ccc5ab@1542608377ca8adfa2c46d6da5b1af741c23e4e940c6131703b78a42462809a9": {
-      "firstSix": "Appreciating this point is especially important",
-      "locator": "p. 1014",
-      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3",
-      "source": "Hazzard 8e"
-    },
-    "study/11s/row/332ce0ab762a100212b0@332ce0ab762a100212b0647c91fe3e9f78dcafa734080adadac08a821cec24c2": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
-      "sha256": "95c3899090860c9d0ffbe16d3abc874478537610594c1e9c61917349537c4e46"
-    },
-    "study/11s/row/3574d8ab994ed5f58d06@91ff3ddcc27c3d44b5b2dd5b6c1cd1fe001960274da3d6947eae7d7c19fb2e7d": {
-      "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
-      "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4"
-    },
-    "study/11s/row/3574d8ab994ed5f58d06@aec4b5a999a05dad2d4cc30f3f027320ecf1e2a9908ac307a778b73ec7a717f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "Recommendations The American Cancer Society and",
-      "sha256": "397217b0216ce8f4cb3c032e24c97651cd755b6429b9c5519349ed38ec44c427"
     },
     "study/11s/row/3fd819dfe9b661477798@2b0565090b133d1c3985709fe726e988ab466ed237b0738970dddae1960337b7": {
       "source": "Hazzard 8e",
@@ -300396,18 +300276,6 @@
       "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32",
       "source": "Hazzard 8e"
     },
-    "study/11s/row/705c0a6c9f1628fd2c90@328cba13773c01e40bd15da10b0234483c63ad16608fb173e512f24ed0f9f09f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "Older adults taking daily benzodiazepines for",
-      "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d"
-    },
-    "study/11s/row/705c0a6c9f1628fd2c90@6ce2f0ce405638452f1a5bbbdb46047544094a0b66cc154e7a878a2663241802": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
-      "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
-    },
     "study/11s/row/7c0caf8a1fb6e1ed01d2@7c0caf8a1fb6e1ed01d24b7e7b8a0ca9cf1307453b179da20d727b5e8d8cebc7": {
       "firstSix": "Vitamin D 600 IU age 9",
       "locator": "p. 418",
@@ -300463,12 +300331,6 @@
       "locator": "p. 168",
       "firstSix": "Nearly 15 of adults older than",
       "sha256": "93c6d1775f31adf0bebc4cbdc181e1031e3fa131dcc6cae449cebf412e6abb78"
-    },
-    "study/11s/row/d7ef8b2f033809bf7a50@d7ef8b2f033809bf7a509d0ff3ddfdd368d87b8ee725ee8b5508616b7db5833c": {
-      "firstSix": "מגיל 50 ועד 75 אחת לשנה",
-      "locator": "section: גילוי דם סמוי בצואה",
-      "sha256": "702dc20a3e55ac63e3c7c813542d430b0aa79639f8ca1b874ff8846afa0f993c",
-      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
     },
     "study/11s/row/dc77d6ab51af30ec7f36@58f998ca654fe5f6687df718f937fba8307055c7fa06300aae1b17e663b63fac": {
       "source": "Hazzard 8e",
@@ -300590,12 +300452,6 @@
       "firstSix": "In summary the ACIP recommends that",
       "sha256": "f51f000b769c984a17b6c2d8b3b07b8c670a48cf44bf738a5f997055cf7f1b80"
     },
-    "study/11s/sentence/18345a0356a04519fca1@18345a0356a04519fca17ae8d8a1f54099b8cb4a2faa23bd5482a939031aeb8d": {
-      "firstSix": "In contrast the harms from testing",
-      "locator": "p. 164",
-      "sha256": "27563291e1e4dca611d52b2942b4a691e1f32eeacccc7b6033019c04c136f0de",
-      "source": "Hazzard 8e"
-    },
     "study/11s/sentence/1a257b761188078f3bb8@1a257b761188078f3bb867ad65ddca948790944a172bbbe1d4e0feb166d01502": {
       "source": "subspecialty/2024b_paper.pdf",
       "locator": "PDF p. 22",
@@ -300644,23 +300500,11 @@
         }
       ]
     },
-    "study/11s/sentence/2682e80da0f60d3f472b@b4186863440670fc52e0c8d78b3a5f3cf859282b5e353fee0db9b8148cc7b5fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The USPSTF and American Cancer Society",
-      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-    },
     "study/11s/sentence/2cf3b356cbf9caa0a8f4@2cf3b356cbf9caa0a8f498ff276bfe2c0cb586c2f4a50040fb16d823f5554db8": {
       "source": "Hazzard 8e",
       "locator": "p. 164",
       "firstSix": "The authors do not recommend routine",
       "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465"
-    },
-    "study/11s/sentence/2d7a5fdea42f598e086c@2d7a5fdea42f598e086c22a0b1200d85bbaaffb152731dbab4b9622ab9d88946": {
-      "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-      "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
     },
     "study/11s/sentence/326d03b7660aeb2f2ec4@326d03b7660aeb2f2ec49ae20e12c4f6d84b1a9c26e67ca408ac04c8a3f8dc90": {
       "source": "subspecialty/2022_paper.pdf",
@@ -300674,35 +300518,11 @@
       "firstSix": "Annual screening for women 45 54",
       "sha256": "1e68ed3c53cf9a2099b33dfc88442da9bc1c303ae0157f79bb9f95ada718857f"
     },
-    "study/11s/sentence/37f187c86465da47324c@37f187c86465da47324c645df74f3d7f2eb7fa8d4d3c99bc226bfee959bcd6f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "The US Advisory Council on Immunization",
-      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
-    },
     "study/11s/sentence/38ca57b582831906dd4a@38ca57b582831906dd4af21e91765b55a14d3a8979723419aabca6fa6cd6164e": {
       "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
       "locator": "PDF p. 3",
       "firstSix": "הערה התרכיב מומלץ לשימוש בבני50 שנה",
       "sha256": "501f77241558b521ca0963047384dfe905513e061b8c232b7afe579cba763760"
-    },
-    "study/11s/sentence/38fcac01655771bfc5ef@38fcac01655771bfc5efbae55ad1e37d8d187aa8db78aefbda84c17c863bfe35": {
-      "firstSix": "Recommendations The US Preventive Services Task",
-      "locator": "p. 161",
-      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4",
-      "source": "Hazzard 8e"
-    },
-    "study/11s/sentence/39427590a556be7cf070@39427590a556be7cf07078fa5203b384c4112ebfae66f909fb055113af2a9471": {
-      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "אם המנה השנייה ניתנה תוך פחות",
-      "sha256": "a37342a26077c75091df87f95fd289a9aadc01514cc80cc882ecaa382713a9eb"
-    },
-    "study/11s/sentence/396b61b57be2b08d1744@396b61b57be2b08d17445e9f0932d0250a15bed9ba4e835b8f6fae69c32460c2": {
-      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
-      "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7"
     },
     "study/11s/sentence/3b4ac9048f72392914f1@3b4ac9048f72392914f1a93565464185cb943225f73ee76ec3c3e97084c505a9": {
       "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
@@ -300721,12 +300541,6 @@
       "locator": "p. 164",
       "firstSix": "For HMG-CoA Reductase inhibitors statins the",
       "sha256": "b9fec920e0cf5768fa0fb09a7b18a8840a01fc5a78e5844865c3c572848395ac"
-    },
-    "study/11s/sentence/3e6a21e3caff0d85436c@3e6a21e3caff0d85436c930fffdde7340268d2c7e016ae39699b432f193cbc67": {
-      "firstSix": "The American Cancer Society recommends annual",
-      "locator": "p. 161",
-      "sha256": "d3ef9f07eb5be1688f0eb9bb7155c90a79b373e55b6aae76e8064d441097b9ac",
-      "source": "Hazzard 8e"
     },
     "study/11s/sentence/3ea6dc32efdac9bce93f@3ea6dc32efdac9bce93f9a10fcb0ac27a436819d23fdf5cb95dcf635d0c2c4d0": {
       "source": "Hazzard 8e",
@@ -300752,12 +300566,6 @@
       "firstSix": "The mortality benefit is small and",
       "sha256": "935607c5fc60ce6881403d76c892ca893592b4056d39aef433f971c849618e2b"
     },
-    "study/11s/sentence/49c47d053a8e66f1a880@49c47d053a8e66f1a880a9edafa024fc18379ba26eac37860dac5e85000cb0db": {
-      "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "Faecal immunochemical testing was non-inferior to",
-      "sha256": "e865eea37c2a9001fa224ac4d812364cead91607eeff452447644a9a92079f17"
-    },
     "study/11s/sentence/4c1749e04d8503ba9135@4c1749e04d8503ba91356a600cfd448afa78b4ad0e06d845272cc2ab79142aad": {
       "source": "Hazzard 8e",
       "locator": "p. 772",
@@ -300775,12 +300583,6 @@
       "locator": "p. 164",
       "firstSix": "DATA SOURCES 8 15 y Diabetes",
       "sha256": "0e3f98599021801dfac7e6985ebb692b2d7807477d6d6c5aa6fa25d3ec34bea5"
-    },
-    "study/11s/sentence/4d7cfce4c64a0a05b4a5@4d7cfce4c64a0a05b4a5286a91e37b4fa55b8ed4b5d33d8c01476eff3124a6b5": {
-      "source": "guidelines/CDC-2025-pertussis-vaccination-recommendations-page.html",
-      "locator": "section: Never received Tdap",
-      "firstSix": "CDC recommends a single dose of",
-      "sha256": "dd1f3275ed04133863541b9a92743c9eb93f63f16c1e1744d83372a5705601d3"
     },
     "study/11s/sentence/4ddb3e041616286e568b@4ddb3e041616286e568b814986487b0a7bfba8ed141279a729b23a7d4edb1f24": {
       "source": "subspecialty/2026_paper.pdf",
@@ -300836,12 +300638,6 @@
       "firstSix": "32 Older adults can lose the",
       "sha256": "5803eb80565ce14eaf57c86e02823927ea6de4a4551c0d5c61ad1fa5e13af8f2"
     },
-    "study/11s/sentence/66765ff1e8c409c4b757@66765ff1e8c409c4b757df1f852ca841fbdfd5e0bdcaec2301e4939ea9c5ce63": {
-      "source": "Hazzard 8e",
-      "locator": "p. 169",
-      "firstSix": "For older adults obesity is also",
-      "sha256": "67bd6f98361a93c6b6f3e1b6f68b976a0ea04a94658313547cac40a363300bd7"
-    },
     "study/11s/sentence/6b7518eb7cdafd5e19a9@6b7518eb7cdafd5e19a913c54c5aabf2ae3eb797f6a70567fc170947f3fa1539": {
       "source": "Hazzard 8e",
       "locator": "p. 790",
@@ -300872,18 +300668,6 @@
       "firstSix": "Preventive intervention NOT recommended C If",
       "sha256": "2c7b26845f5229b14fae938913457926c74551367a3a903044aa1e545713d3db"
     },
-    "study/11s/sentence/79812d3833f05d4366de@79812d3833f05d4366dea57c5520fef462e1c1c78d6f02f24f3d3694110f041b": {
-      "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
-      "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4"
-    },
-    "study/11s/sentence/7b8e1edfa1ed3ed459b1@7b8e1edfa1ed3ed459b12f0ad06f542d69a1337494f792e277d11d2abb3f13dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "At the present time there are",
-      "sha256": "f9f2e8150abc09afceb81dc5912e92965bb23f8708601c08ed7f05d7bf503340"
-    },
     "study/11s/sentence/7de56067a2c73ec0c41e@7de56067a2c73ec0c41e9ec84009a55b9258cf3c63e578c56d16b3ded1186547": {
       "source": "Hazzard 8e",
       "locator": "p. 161",
@@ -300901,12 +300685,6 @@
       "locator": "p. 163",
       "firstSix": "Potential harms False positives are common",
       "sha256": "0bd172c398424d426e4b33e3e430e4a14dd7ebd48ac9e4bd5c19c11deb1f40e8"
-    },
-    "study/11s/sentence/84085195297f34ff2150@84085195297f34ff2150471fe8306cf49f53807ba186862b351ab69b523a7635": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "Recommendations The American Cancer Society and",
-      "sha256": "397217b0216ce8f4cb3c032e24c97651cd755b6429b9c5519349ed38ec44c427"
     },
     "study/11s/sentence/8486fcefd31e0f60ce12@8486fcefd31e0f60ce12b968fac8a5afabf10b46b7e56fa48d9fee5c6db9add4": {
       "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf",
@@ -300974,12 +300752,6 @@
       "firstSix": "There is some evidence that a",
       "sha256": "f90c45171c0b35c2bf84d9e25ab0ad9365bbe14821c7f15a6e0b1518b6fb439f"
     },
-    "study/11s/sentence/a7f39ce84238120fb9e6@a7f39ce84238120fb9e60d306207e4e09621279ce8752ee824f3f2f4099b21d7": {
-      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
-      "locator": "section: Introduction",
-      "firstSix": "Postherpetic neuralgia commonly defined as persistent",
-      "sha256": "0a94dc3c3a4c009a45949cf2572f7c2165db262d7d3f1892c954f06d681a264b"
-    },
     "study/11s/sentence/ae0756d819232d76954c@ae0756d819232d76954c1dbc73459d9be593fe68ebfdb9d26bd6d4446df0eb26": {
       "source": "Hazzard 8e",
       "locator": "p. 166",
@@ -301010,24 +300782,6 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/11s/sentence/b96227c505ea7a15c188@b96227c505ea7a15c188fdabd17596506fd1789247e1d5ce97ca442e4c76bf2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 163",
-      "firstSix": "Guidelines recommend that Pap smears be",
-      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664"
-    },
-    "study/11s/sentence/bb162a6c0d0bf19714b5@bb162a6c0d0bf19714b55eb5bd9d0e605417155d6c4ef2e7f7773dc719521bb6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 163",
-      "firstSix": "Recommendations The USPSTF recommends colorectal cancer",
-      "sha256": "e410f76a643e091888ebb8bda3795465d7254be0b5f821135ac1e8de4ec05b75"
-    },
-    "study/11s/sentence/bbb6157d37393685546c@bbb6157d37393685546c143d5ff535f152a731adbc0d76e5b9b32d550922337a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 169",
-      "firstSix": "Thus regardless of the relationship between",
-      "sha256": "24a1306ca1b01899f8d5aba695a6cc34c7865fccf749bdf343800405a543fdff"
-    },
     "study/11s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
@@ -301040,23 +300794,11 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/11s/sentence/bd6773562dd2a08e6941@bd6773562dd2a08e694183f628688373eadb066064e9686052742bb9965f5ecf": {
-      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "במקרים אלה יש לתת מנת חיסון",
-      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
-    },
     "study/11s/sentence/bee27a0c205e3c65b932@bee27a0c205e3c65b9329bd881c7211e61062ae708c75427da85e0b2bef945b0": {
       "source": "Hazzard 8e",
       "locator": "p. 119",
       "firstSix": "An affirmative answer is then considered",
       "sha256": "c35c30af9c85a513b12458fa1bd332dbdce7e60d5244c12086891cd6c7c269d5"
-    },
-    "study/11s/sentence/c2a23bf383a3daa83758@c2a23bf383a3daa83758b8bd7027cb76b05bd0121bdfd59d9376791e86c74d30": {
-      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מי מממן בדיקת ממוגרפיה נכללת במסגרת",
-      "sha256": "1af8fc9bfc043d8ef24c676aae5d5250387de7980669b9347fc12da9977a1405"
     },
     "study/11s/sentence/c2a41deb4ef97555a3ca@c2a41deb4ef97555a3cabc0f225c4b06aa6a5523f35c3ddeb2b0a59a5553d5ed": {
       "source": "Hazzard 8e",
@@ -301100,12 +300842,6 @@
       "firstSix": "Harms of cervical cancer screening False",
       "sha256": "e0441af8ea176a14297e2f22c4bb573ed4ba1614b9a0b9cf13523fc0777d9cca"
     },
-    "study/11s/sentence/d1c7c9ad93782702d71d@d1c7c9ad93782702d71dfd15cf27522c3f7f6dea0f7386894c4fbc39b58bbd6d": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
-      "sha256": "95c3899090860c9d0ffbe16d3abc874478537610594c1e9c61917349537c4e46"
-    },
     "study/11s/sentence/d247a942cd1313b11143@d247a942cd1313b111436a51d8c8336df3f53f1443b2334f8f00645e0c894e83": {
       "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf",
       "locator": "PDF p. 6",
@@ -301148,18 +300884,6 @@
       "firstSix": "There is a paucity of RCT",
       "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
     },
-    "study/11s/sentence/ea3457c7fe47894db552@ea3457c7fe47894db5529beca1896955902e2f66b5d781335fcd264a1741559d": {
-      "firstSix": "Zoster Vaccination Reactivation of herpes zoster",
-      "locator": "p. 165",
-      "sha256": "62c5d3c4053c6388723fbef7131addf1949f47003b78440ca53556ba5ef99eaa",
-      "source": "Hazzard 8e"
-    },
-    "study/11s/sentence/ed2a255a4e5202df8e44@ed2a255a4e5202df8e444f1f4acdcd4ba5bdbe959277fb2ba88ded73ae81fded": {
-      "firstSix": "In comparison the one-dose live zoster",
-      "locator": "p. 165",
-      "sha256": "4e5eeaaf4ca36f4b1cc5e947093d7e016c13b79b23b6d9735478cc12499765c6",
-      "source": "Hazzard 8e"
-    },
     "study/11s/sentence/edbd912b96b205b859ac@edbd912b96b205b859ac7af637d47984b0506f4f11afe07dcb8e162b722b6f66": {
       "source": "Hazzard 8e",
       "locator": "p. 164",
@@ -301172,12 +300896,6 @@
       "firstSix": "Harms of colorectal cancer screening Approximately",
       "sha256": "7538a18744a506f56f719137d472b0882a074e47c03ee589bce3984d275a4d73"
     },
-    "study/11s/sentence/f355a5f9a9ecbe1587af@f355a5f9a9ecbe1587afa713a026f58ea5a5ce02bca293bbe7244ff67efd77b8": {
-      "firstSix": "Weight management leading to a slow",
-      "locator": "p. 169",
-      "sha256": "9cde14deb2735a5ef826cccb0274e7a9d4715d8297aa317c264d1667252d3a24",
-      "source": "Hazzard 8e"
-    },
     "study/11s/sentence/f6b52897cd0dd8cb36d4@f6b52897cd0dd8cb36d403379dd00654909a462ef8964366c2b66384e7df198f": {
       "source": "Hazzard 8e",
       "locator": "p. 157",
@@ -301189,18 +300907,6 @@
       "locator": "p. 160",
       "firstSix": "In summary the authors recommend estimating",
       "sha256": "3eb6730ac3af954b105dea940c7e95e01558218a5408bf098016b30388e76b3c"
-    },
-    "study/11s/sentence/f8f94d7dd1326d643753@f8f94d7dd1326d643753afa438b3198193389115d53045ee4a5f60742ea8393d": {
-      "firstSix": "This may be helpful in cases",
-      "locator": "PDF p. 12",
-      "sha256": "06d92709bc133725bf3db7663cb892a9871d70972e85a0279a17cd3f5cdf6171",
-      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf"
-    },
-    "study/11s/sentence/fb05f766af9dc22071a3@fb05f766af9dc22071a3620e4839a57631f836fdd8b96655b84436aff48f7e27": {
-      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מתי בודקים מגיל 50 ועד 75",
-      "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
     },
     "study/12s/diagram/537ac07df8e6ee1c09e5@537ac07df8e6ee1c09e5454c0ad04fae231239f899c02e783166d93fce4459d3": {
       "source": "Hazzard 8e",
@@ -594034,6 +593740,2588 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/11s/sentence/eaffdea0d055742c1ebe@eaffdea0d055742c1ebeec02a8c565b2fa692593155f03004a30f1e88c168953": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "APPLICATION OF SCREENING PRINCIPLES TO SPECIFIC",
+          "sha256": "c265a25f8bc4994221802a0a9a4d567284b5cb69a6cce34a2f1ff4c3db57dc59"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "of serious complications after screening mammography",
+          "sha256": "98d1f04356439050f1e3eb7a26ccab9427b7114fdced87b11b928b35595030f0"
+        }
+      ]
+    },
+    "study/11s/sentence/5e7a8a0e75112a4136ac@5e7a8a0e75112a4136ace67419e112f46fe564d637be109ea63e2502966a6da1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 157",
+      "firstSix": "Cancer screening should be primarily considered",
+      "sha256": "138816bb5de8b3805339a18732786eb38e8271adbfa858a1b2dc4be3c8fb6c2a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 157",
+          "firstSix": "Treatments for many asymptomatic chronic medical",
+          "sha256": "8b132b45f4e8193fcaaf728c06278fa6d50650452670244a5aaa04e480101de6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 158",
+          "firstSix": "The risks associated with immunizations healthy",
+          "sha256": "9cd75e386b935be0e17819a6b107f034cd8ae6bb1e952ff30a3c216b6b6cf0d2"
+        }
+      ]
+    },
+    "study/11s/sentence/eb8bca7d3bfa122d358f@eb8bca7d3bfa122d358f62d56caee65b663ca276a8e7538bb7cb3c07562754eb": {
+      "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+      "locator": "section: The elderly",
+      "firstSix": "Evaluation of the upper and lower",
+      "sha256": "4a435a0aeea72e2cc5b177100b0ebefd81c916487255b6cbfc902a73fd381cf5",
+      "also": [
+        {
+          "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+          "locator": "section: The elderly",
+          "firstSix": "The prevalence of malignancy and of",
+          "sha256": "541c86861e043744f20f62e55343968c5f1428a2a21f0289ac979a7714c09251"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "Harms that would be accepted to",
+          "sha256": "6025bdb6031b366667e6b4589a75b2d641144498e8be0a1e0e241ffee4175992"
+        }
+      ]
+    },
+    "study/11s/sentence/4fef2214dee33fd220bb@4fef2214dee33fd220bbf3afb9f16b326bcfc013d18d213d21fcdad39ca6d876": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Guidelines recommend that Pap smears be",
+      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The authors recommend cervical cancer screening",
+          "sha256": "0ce15a5590daeef3860aff4d8fc09989f4c1f3cfe078293cdb0386e93a6583cf"
+        }
+      ]
+    },
+    "study/11s/sentence/c0d1fecdb47430d994f8@c0d1fecdb47430d994f8fafc831108f370ed27e49937b9f8a5c3081864a939b8": {
+      "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+      "locator": "section: The elderly",
+      "firstSix": "Evaluation of the upper and lower",
+      "sha256": "4a435a0aeea72e2cc5b177100b0ebefd81c916487255b6cbfc902a73fd381cf5",
+      "also": [
+        {
+          "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+          "locator": "section: The elderly",
+          "firstSix": "The prevalence of malignancy and of",
+          "sha256": "541c86861e043744f20f62e55343968c5f1428a2a21f0289ac979a7714c09251"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "Harms that would be accepted to",
+          "sha256": "6025bdb6031b366667e6b4589a75b2d641144498e8be0a1e0e241ffee4175992"
+        }
+      ]
+    },
+    "study/11s/sentence/06c88a6ed2b85202a54a@06c88a6ed2b85202a54a8738ae8a9b15aedfb486bdc0c665075bda8f296286ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is a paucity of RCT",
+      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "The guideline states that a moderate-intensity",
+          "sha256": "48c982dec3dd09250c09f9265455b470bf0bc90e1e561c0f8c823805b8dc9cdd"
+        }
+      ]
+    },
+    "study/11s/sentence/d57baeed88cabc473020@d57baeed88cabc473020b4c3a40ec30a8e9d56c3232da7504262a6fcea736a30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "One benefit with psychostimulants is that",
+          "sha256": "4c52c8de7f4b4ea96b0f40a7a2a3612b0d28cf06213091be357ad60d3394ba52"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "A 16-week double-blind placebo-controlled RCT of",
+          "sha256": "73da493bc3c38d4d09bf79b56a87836185f18cfc377676549f1f2aa548f2bd41"
+        }
+      ]
+    },
+    "study/11s/sentence/f29f82b7c9c1428bd274@f29f82b7c9c1428bd27417de231b48fd04ac600ca6eac6b2cccce1f289272ec9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "However it should be remembered that",
+      "sha256": "accb99e70acc39d7023080f4dbff0dd8bf4a9fe3047e4ecc2d8519758bfbbd6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If a person with dementia is",
+          "sha256": "e7e2094004a072140081497e10091a94ebadd5a222cdd17dbe7d5692c895f660"
+        }
+      ]
+    },
+    "study/11s/sentence/fc0032ef8e2afe26dae2@fc0032ef8e2afe26dae21ddda7a2b028cc4ded1f58b0a21aaeea4cfaa2e1cf68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 157",
+      "firstSix": "Cancer screening should be primarily considered",
+      "sha256": "138816bb5de8b3805339a18732786eb38e8271adbfa858a1b2dc4be3c8fb6c2a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 157",
+          "firstSix": "Treatments for many asymptomatic chronic medical",
+          "sha256": "8b132b45f4e8193fcaaf728c06278fa6d50650452670244a5aaa04e480101de6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 158",
+          "firstSix": "The risks associated with immunizations healthy",
+          "sha256": "9cd75e386b935be0e17819a6b107f034cd8ae6bb1e952ff30a3c216b6b6cf0d2"
+        }
+      ]
+    },
+    "study/11s/sentence/8b3fd20c4f9ec53de8b4@8b3fd20c4f9ec53de8b4e42c6a981fb769f5a009d63c7d8768679e44b271e8a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "The ACIP recommends the two-dose RZV",
+          "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/11s/row/f56b16d999b50d06016f@bceb9458db8b1bcffb75f7f9d301e0f208e86b26a4bd7e5ff41fa31bb4c7cd2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 168",
+      "firstSix": "If providers do advise patients not",
+      "sha256": "f883c057373776f4d90fb0f4017c4c17abdefa32302a627850b8a2515325075e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Firstline pharmacotherapies that have been shown",
+          "sha256": "1aa9e916709615101b73ac389f44de5a08d92c8bef7bbb68a0867323f8b0195c"
+        }
+      ]
+    },
+    "study/11s/sentence/2d6b1c520b0a1fa417d1@2d6b1c520b0a1fa417d1696f8c4ded0273309df3b7f536ced27a6928cd3175ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "APPLICATION OF SCREENING PRINCIPLES TO SPECIFIC",
+          "sha256": "c265a25f8bc4994221802a0a9a4d567284b5cb69a6cce34a2f1ff4c3db57dc59"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "of serious complications after screening mammography",
+          "sha256": "98d1f04356439050f1e3eb7a26ccab9427b7114fdced87b11b928b35595030f0"
+        }
+      ]
+    },
+    "study/11s/sentence/e25623bd13b1e23737ee@e25623bd13b1e23737eeed4e369834abd12b66522b517bd627d29b73e0ae3930": {
+      "source": "Hazzard 8e",
+      "locator": "p. 169",
+      "firstSix": "In fact for adults older than",
+      "sha256": "72c8252df88c0bb86092abc2599203ccf87d9966aae628f81f39fecc8de17d30",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Research suggests that although obesity and",
+          "sha256": "7c10b0f50a1f166623615f469695ab99b1cf7f3b5f64682059144df1018faac7"
+        }
+      ]
+    },
+    "study/11s/row/119afd7723de93bf515f@12443f6b8eb2465cb341794466f9627c2d8c382024c9e302746f0e36d1ac5eb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "follow-up 1 5 y Hypertension Hypertension",
+      "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Studies of more intensive blood pressure",
+          "sha256": "9fd0b330758f18cd7f4ae9a66fbfbc8375ca85336445f8b5d48392b9c165d745"
+        },
+        {
+          "source": "guidelines/PubMed-33196766-Yourman-2021-time-to-benefit-statins-primary-prevention-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The meta-analysis results suggested that 2.5",
+          "sha256": "8379bbd4a432d183f6bdfe6dbfd35b637d926e23be83895f502b7c1aab747c32"
+        }
+      ]
+    },
+    "study/11s/sentence/3ea925174cea81a171d8@3ea925174cea81a171d82a32fc53321e00964bf9f2b73c22a2ac219c34edff56": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "However benzodiazepines must be prescribed with",
+          "sha256": "eaf951f647a6b950997a2604facc6698eee6bca0594a145689763fbf4f6c3fb7"
+        }
+      ]
+    },
+    "study/11s/row/4adedc3e309d7f2b0e5d@702cb473376e75a2427fd275c7b6c39222c92b7b0e416a4c8a16dfc44c55c8c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 406",
+      "firstSix": "Weight loss of 5 or more",
+      "sha256": "98bf514e734b56b3f3da37186bc94c7299d9f243c9f9c238061ff636407c4112",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 166",
+          "firstSix": "Prevention of malnutrition may require addressing",
+          "sha256": "1e155c25a26f8c2cec0adf3551dc229254d08b92e820d3d4c01acce930cc36a2"
+        }
+      ]
+    },
+    "study/11s/row/2c2ee95f3c2a1e058145@af38214e89b93631cecc4627f91b994206ed5434a3075503bf8213efa35ec956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 168",
+      "firstSix": "Nearly 15 of adults older than",
+      "sha256": "93c6d1775f31adf0bebc4cbdc181e1031e3fa131dcc6cae449cebf412e6abb78",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Dependent drinkers should be referred to",
+          "sha256": "b5159c806e37cde5d2dcb45d91440a5dee5b32c653a7b9eb4eade95f21ca083c"
+        }
+      ]
+    },
+    "study/11s/row/10201adc4b31bbd968c6@cc48ec5e80c3fcbc79fd608a8463ded3a5d590753658af9c8edd8824728a7178": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP recommends the two-dose RZV",
+      "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc"
+    },
+    "study/11s/row/7abebddb893903a45b2f@2a599f2fc02962e2dea914b2cb170aecb4e9b74abd1284773256167d15ad2995": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
+    },
+    "study/11s/sentence/ad23f026c8dafd9b5019@ad23f026c8dafd9b501918161789b8cee7daa326375edf956c95d85aa3037d89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "One benefit with psychostimulants is that",
+          "sha256": "4c52c8de7f4b4ea96b0f40a7a2a3612b0d28cf06213091be357ad60d3394ba52"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "A 16-week double-blind placebo-controlled RCT of",
+          "sha256": "73da493bc3c38d4d09bf79b56a87836185f18cfc377676549f1f2aa548f2bd41"
+        }
+      ]
+    },
+    "study/11s/sentence/972263c22eb5a6ac695a@972263c22eb5a6ac695ae4b5252875298bea730c5dfee53b5adabcd8ab32981f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 157",
+      "firstSix": "Cancer screening should be primarily considered",
+      "sha256": "138816bb5de8b3805339a18732786eb38e8271adbfa858a1b2dc4be3c8fb6c2a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 157",
+          "firstSix": "Treatments for many asymptomatic chronic medical",
+          "sha256": "8b132b45f4e8193fcaaf728c06278fa6d50650452670244a5aaa04e480101de6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 158",
+          "firstSix": "The risks associated with immunizations healthy",
+          "sha256": "9cd75e386b935be0e17819a6b107f034cd8ae6bb1e952ff30a3c216b6b6cf0d2"
+        }
+      ]
+    },
+    "study/11s/row/63043634e8635ae1bd52@09e29605d0d4e528c29e485d2b8632c2fd6122835bb98a910086254ba7f72007": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The authors do not recommend routine",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The USPSTF and American Cancer Society",
+          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/11s/row/0d408695a69fa16e7284@d5cbb6ba0089ecc6c0ca53d9eb10e274ffcd24c83ccf2f92f54313f4fdb997f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Recommendations The USPSTF recommends colorectal cancer",
+      "sha256": "e410f76a643e091888ebb8bda3795465d7254be0b5f821135ac1e8de4ec05b75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The American Cancer Society recommends screening",
+          "sha256": "e0a6bc4e8babbda849ca4aca392375f8cc14dcd3f2dc7f9346051bd2bdfdb4f7"
+        },
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "מתי בודקים מגיל 50 ועד 75",
+          "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
+        }
+      ]
+    },
+    "study/11s/sentence/4d899787eb002bd1d4f5@4d899787eb002bd1d4f54483af0aa83bea0d7c2f45a59d214c66fc042720982c": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה ולא ניתן מומלץ לחסן6-12 חודשים",
+      "sha256": "c492626b9f685edbcf1787ca3f81bf609c3416da733525c76fb8cdfe1283b504",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
+          "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
+        },
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "מומלץ על מתן החיסון שבועיים לפחות",
+          "sha256": "ccdb5ff6906b168bcb711f9bf86dde11ddfffd5beda3c3a7efcfcff0c9070904"
+        }
+      ]
+    },
+    "study/11s/row/aa88ed509cb7f4b2b617@ed46568fb94423c114eb8f4bce25a2959f6e04e3cae8e384352ebd0384d3d021": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Older adults taking daily benzodiazepines for",
+      "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Avoid High Strong Benzodiazepines Alprazolam Chlordiazepoxide",
+          "sha256": "7eebdc3eb9ffcf24db8f2948c25205824eb59894630f8328ff34df79815d98d0"
+        }
+      ]
+    },
+    "study/11s/sentence/192213653d76ecc22abd@192213653d76ecc22abd3df8f303cd8c1647db40553e9cf5c7794c24892f5805": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "Patients should therefore be vaccinated according",
+          "sha256": "fb9a26680e053043ba882de360953f12855c18577d437a6577025d1398b02f47"
+        }
+      ]
+    },
+    "study/11s/row/1587659d880f21d668f5@7c5c680bb8c18f35e56778a3bbdd167996742e669aac9542b17d1bd43ffaccd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "follow-up 1 5 y Hypertension Hypertension",
+      "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Studies of more intensive blood pressure",
+          "sha256": "9fd0b330758f18cd7f4ae9a66fbfbc8375ca85336445f8b5d48392b9c165d745"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "However initiating antihypertensive medications appears to",
+          "sha256": "b7d941a07e4ea8a692c866bae9df11ff4a30f61498606ef701e020a90e496f06"
+        }
+      ]
+    },
+    "study/11s/row/0d408695a69fa16e7284@c9dbea9fbed8bfe109516e3e88fd1cfea295f9fb4fe4ebcc8deb098c5bde7c53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Recommendations The USPSTF recommends colorectal cancer",
+      "sha256": "e410f76a643e091888ebb8bda3795465d7254be0b5f821135ac1e8de4ec05b75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The American Cancer Society recommends screening",
+          "sha256": "e0a6bc4e8babbda849ca4aca392375f8cc14dcd3f2dc7f9346051bd2bdfdb4f7"
+        },
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "מתי בודקים מגיל 50 ועד 75",
+          "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
+        }
+      ]
+    },
+    "study/11s/sentence/c2ea4322c229e9e1e310@c2ea4322c229e9e1e310d8e65e54a45ed4aa84d81d1a6018fd517c8779e64900": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Most guidelines recommend annual screening fecal",
+      "sha256": "35dc6d997950351e0eb92453224b9dd06a03e31cfad59f605074ec396a5a72d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "There is no evidence available to",
+          "sha256": "bd6b2e63cddd3daa169284ce3b58322a047da816f081d7c7e334344442df291c"
+        }
+      ]
+    },
+    "study/11s/row/a63d873e4e1ebe75da9d@f2f415edc8d2dc96300a368b9cc803180ecf567b14ef5bd580fb692ba2fc5d37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Recommendations The US Preventive Services Task",
+      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "For healthy older women who have",
+          "sha256": "4765ab0694c9bc2a43b7bfb43dd9ea8188d03913db01d2e11e4ffff6331ad82f"
+        },
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "מי מממן בדיקת ממוגרפיה נכללת במסגרת",
+          "sha256": "1af8fc9bfc043d8ef24c676aae5d5250387de7980669b9347fc12da9977a1405"
+        }
+      ]
+    },
+    "study/11s/sentence/15c6cfe1601a51617ec7@15c6cfe1601a51617ec709bc5c31a2bc76b5dfc4004e31387c2a183833f084ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Harms of breast cancer screening Among",
+      "sha256": "b6252f9c52399b735129ac2c629a7e0c65aa3b99551799c992afdeda466d4413"
+    },
+    "study/11s/sentence/daa5f62dae3b1a4f6e78@daa5f62dae3b1a4f6e7852349c37fb16944ae776153811e494b4f25a9a59307f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 168",
+      "firstSix": "Thus patients started on either medication",
+      "sha256": "9eba717deffef300b4b9bcccde1c3711aa01602a43b21ee21932a0d42b0b57b7"
+    },
+    "study/11s/row/c1ee10460f4ace815f3d@1c4c766f8eda2219daa8662e168c916205336168dbd6c2cbd6562b556e12808a": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "החל מעונת החורף הקודמת משרד הבריאות",
+      "sha256": "48253631634501e4f92b3ff51e43808ac4e5cdf6fa2e78d018d588235fe029f9",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "מומלץ לתת את החיסון בחודשי הסתיו",
+          "sha256": "81abf423c39d3278a3d850be1afe40c177c12126417c85a1d07305d9cddcbfb4"
+        }
+      ]
+    },
+    "study/11s/sentence/0f4f670b5c7e5df119bd@0f4f670b5c7e5df119bd98b52725dff3c4ccc840334b2f2364b74a8377f82156": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+          "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69"
+        },
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "מומלץ לתת את החיסון בחודשי הסתיו",
+          "sha256": "81abf423c39d3278a3d850be1afe40c177c12126417c85a1d07305d9cddcbfb4"
+        }
+      ]
+    },
+    "study/11s/sentence/c436a5bf1477d4ee4941@c436a5bf1477d4ee4941f26f7d6bc378e9ed1e1c5fa09f70b56c3468b44dce51": {
+      "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+      "locator": "section: The elderly",
+      "firstSix": "Evaluation of the upper and lower",
+      "sha256": "4a435a0aeea72e2cc5b177100b0ebefd81c916487255b6cbfc902a73fd381cf5",
+      "also": [
+        {
+          "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+          "locator": "section: The elderly",
+          "firstSix": "The prevalence of malignancy and of",
+          "sha256": "541c86861e043744f20f62e55343968c5f1428a2a21f0289ac979a7714c09251"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "Harms that would be accepted to",
+          "sha256": "6025bdb6031b366667e6b4589a75b2d641144498e8be0a1e0e241ffee4175992"
+        }
+      ]
+    },
+    "study/11s/row/c3d62b3b1bc6db79580c@c3d62b3b1bc6db79580c6a3b3f84c8b682f532b65241046f5ece55709611f7f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Lung Cancer Screening Time-to-benefit for lung",
+      "sha256": "dd826f066c19748d2f21acd70cfc8f4e1cea8363bd78263919f76db4a46d4ad6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Potential harms False positives are common",
+          "sha256": "0bd172c398424d426e4b33e3e430e4a14dd7ebd48ac9e4bd5c19c11deb1f40e8"
+        }
+      ]
+    },
+    "study/11s/row/cc4374fbcc5435161de5@cc4374fbcc5435161de51bdbf221d46015cdfd8f94a8d488f8a9d6c739587974": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Guidelines recommend that Pap smears be",
+      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664",
+      "also": [
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בגיל המבוגר מומלץ לבצע את הבדיקות",
+          "sha256": "4aece55d18d791742c918b74d0ceafee2a291a85d764069bb9e303c3d83c87f6"
+        }
+      ]
+    },
+    "study/11s/sentence/e3e2e53b3eac2ae5ae7a@e3e2e53b3eac2ae5ae7a1bc9387beb271c6a00b25340d9d1fca50d3f6a1eafb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Guidelines recommend that Pap smears be",
+      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The authors recommend cervical cancer screening",
+          "sha256": "0ce15a5590daeef3860aff4d8fc09989f4c1f3cfe078293cdb0386e93a6583cf"
+        }
+      ]
+    },
+    "study/11s/sentence/964b7f9301f0f181e807@964b7f9301f0f181e807dec6a5c07266f15eeecb9c3c51a1e0f9faebfdf5904c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "The ACIP recommends the two-dose RZV",
+          "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/11s/sentence/f0442893c077780ef22d@f0442893c077780ef22dceef7c7e71b23506c81a9347db037999c03de8f9547f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Most guidelines recommend annual screening fecal",
+          "sha256": "35dc6d997950351e0eb92453224b9dd06a03e31cfad59f605074ec396a5a72d9"
+        }
+      ]
+    },
+    "study/11s/sentence/0eb930b0484a35e6e8cb@0eb930b0484a35e6e8cb6959d465c83958e32fc166963bee10b76ef12675a1b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "In summary the authors recommend estimating",
+      "sha256": "3eb6730ac3af954b105dea940c7e95e01558218a5408bf098016b30388e76b3c"
+    },
+    "study/11s/row/2942f3745f8fe4411436@2942f3745f8fe4411436a7ddcee78ccb92ccf611c8cc1526ad6cc57e611f2ab9": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בגיל המבוגר מומלץ לבצע את הבדיקות",
+      "sha256": "4aece55d18d791742c918b74d0ceafee2a291a85d764069bb9e303c3d83c87f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1561",
+          "firstSix": "The ADA standards and the Endocrine",
+          "sha256": "91daada191101034ad8cc0fabd7a5215a2c0cf492b37bb7a62a624a8f77e5977"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1561",
+          "firstSix": "Diagnostic Testing for Older Adults The",
+          "sha256": "25ee4a3eebd5f738825d571601d620d353dcab915a94b3410137e6461711063b"
+        }
+      ]
+    },
+    "study/11s/sentence/0ca3a91dcf20ae35f26f@0ca3a91dcf20ae35f26fcf81a4a7bde552c92a7d903e1a777981e56fee2ec4a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Potential harms False positives are common",
+      "sha256": "0bd172c398424d426e4b33e3e430e4a14dd7ebd48ac9e4bd5c19c11deb1f40e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Guidelines suggest avoiding screening in older",
+          "sha256": "7740378957f5a09972a6352aa40ccd1403c8e776c581025f7681da0f9f4d9da9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Lung Cancer Screening Time-to-benefit for lung",
+          "sha256": "dd826f066c19748d2f21acd70cfc8f4e1cea8363bd78263919f76db4a46d4ad6"
+        }
+      ]
+    },
+    "study/11s/sentence/bdcda5becfff62007953@bdcda5becfff62007953d9135de4d735f02da9628031cd613f1bfa98efc71bdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Potential harms False positives are common",
+      "sha256": "0bd172c398424d426e4b33e3e430e4a14dd7ebd48ac9e4bd5c19c11deb1f40e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Guidelines suggest avoiding screening in older",
+          "sha256": "7740378957f5a09972a6352aa40ccd1403c8e776c581025f7681da0f9f4d9da9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Lung Cancer Screening Time-to-benefit for lung",
+          "sha256": "dd826f066c19748d2f21acd70cfc8f4e1cea8363bd78263919f76db4a46d4ad6"
+        }
+      ]
+    },
+    "study/11s/row/ed565f48f71c7efc579c@bd06fb0c6194ddbe49323c0675b13e5a0d535b3a6bb74ded72a04cd8c6d2bb9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Patient Health Questionnaire 2-item or 9-item",
+      "sha256": "fe92e1e20d99350ec7774f73e1044917337873b4ebcd5f6a0a8ad8351dcf9aaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "Clinicians can facilitate social connections by",
+          "sha256": "fbb9003f4944e6d4e62ffc2dfab5b79a45291956a391fc3924b3c15105d64ca5"
+        }
+      ]
+    },
+    "study/11s/sentence/b329bc668f38f684fbf0@b329bc668f38f684fbf018d0937e81febb86aeafafb467355c784bff188d8fb2": {
+      "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
+      "locator": "section: Administer recommended vaccines",
+      "firstSix": "Administer recommended vaccines if vaccination history",
+      "sha256": "f9619326a52171cf165bd6a39403c52523cf0b1c71b00265279fd00421bc40a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65"
+        }
+      ]
+    },
+    "study/11s/sentence/62ba25ef86c30b5fcd26@62ba25ef86c30b5fcd2628386197b5e585edbcc329428d17494fb16628031eef": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "However benzodiazepines must be prescribed with",
+          "sha256": "eaf951f647a6b950997a2604facc6698eee6bca0594a145689763fbf4f6c3fb7"
+        }
+      ]
+    },
+    "study/11s/sentence/accc7d9c1944920e3ac8@accc7d9c1944920e3ac87584604d70c3f1a000c39ac206f1ad1d3d001223bb47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "Patients should therefore be vaccinated according",
+          "sha256": "fb9a26680e053043ba882de360953f12855c18577d437a6577025d1398b02f47"
+        }
+      ]
+    },
+    "study/11s/sentence/0e88a0e665f10ddce6df@0e88a0e665f10ddce6df43f6b2709a9967b1916949c6cc46acc30b978e08b799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "The ACIP recommends the two-dose RZV",
+          "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/11s/sentence/8f44e07500af97037fe4@8f44e07500af97037fe4c420ede13fd0902f540f6e966e37b2999265931bc40c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "study/11s/sentence/0390e5aa13f2fc40f942@0390e5aa13f2fc40f94227760a59744c1737017f398aab3f7d28143c0c39fb7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Most guidelines recommend annual screening fecal",
+          "sha256": "35dc6d997950351e0eb92453224b9dd06a03e31cfad59f605074ec396a5a72d9"
+        }
+      ]
+    },
+    "study/11s/sentence/7e5b5881e32b3f524286@7e5b5881e32b3f524286fe64f580daaad9510ef9e48e5ec8fc17625734188f58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "Thus targeting is less important and",
+      "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65",
+      "also": [
+        {
+          "source": "guidelines/PMC7527029-Mbaeyi-2020-ACIP-meningococcal-vaccination-MMWR-RR-fulltext.xml",
+          "locator": "section: Summary",
+          "firstSix": "ACIP also recommends routine vaccination with",
+          "sha256": "27c7bcb10373ce110aed615a5959f2d784420c5ce4e4007aa3fba297b0b9be6c"
+        }
+      ]
+    },
+    "study/11s/sentence/a2e51d26cdb6b69a4931@a2e51d26cdb6b69a49313a7b2d879542b4826bf0ba845ee9691066f911e714f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "The authors recommend against screening for",
+      "sha256": "132a0381d0ab87cbed458a00eedb2ec3677f367fc28172eb8db34b13c91d0fc6"
+    },
+    "study/11s/sentence/fb6810a237eab6909145@fb6810a237eab69091451dbcb9a668ad997a69afd60351f2b9216ce341a5f0b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "However what is often forgotten is",
+      "sha256": "bd2d7be273753a43a2f5bd917f7df5d8a8df1eafeaeee903987db2443ee65860",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "Fewer than 25 of DCIS lesions",
+          "sha256": "e9306dc087335c9d62749bed1a9b8219e8b1789425aa2a7f0111ee3ae8854db1"
+        }
+      ]
+    },
+    "study/11s/row/4adedc3e309d7f2b0e5d@ce3747a0c39db3d0700bd18d0cfd00320c390bf5612c622c71c2bcf7da86a072": {
+      "source": "Hazzard 8e",
+      "locator": "p. 406",
+      "firstSix": "Weight loss of 5 or more",
+      "sha256": "98bf514e734b56b3f3da37186bc94c7299d9f243c9f9c238061ff636407c4112",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 166",
+          "firstSix": "Prevention of malnutrition may require addressing",
+          "sha256": "1e155c25a26f8c2cec0adf3551dc229254d08b92e820d3d4c01acce930cc36a2"
+        }
+      ]
+    },
+    "study/11s/row/10201adc4b31bbd968c6@4565937b57245d2faa523f9445e5de604c30cab6f98d87e70673378b79646c27": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+      "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+    },
+    "study/11s/row/d84bdfdb97840881ffb0@d930ee48787bd1502b0ee50b4e8fa58215361c1816d596627537dc259107b98d": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "question/mcq-b12477251a8488577c30c601/trap@14f070b8ea57bec24e5b5d5f3bb219521e430481f5515ef91147ed57325f6355": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP also recommends pneumococcal vaccination",
+      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65"
+        }
+      ]
+    },
+    "study/11s/row/c1ee10460f4ace815f3d@8af1f4f07a853f9de6468ada4fa3ab51f93687ab8473d19fd7533095719604cd": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+          "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69"
+        }
+      ]
+    },
+    "study/11s/sentence/f68917146b0dd4232bf9@f68917146b0dd4232bf9f6fc6a22e20284a9de465e8a1ccdd36fb58279193f0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "APPLICATION OF SCREENING PRINCIPLES TO SPECIFIC",
+          "sha256": "c265a25f8bc4994221802a0a9a4d567284b5cb69a6cce34a2f1ff4c3db57dc59"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "of serious complications after screening mammography",
+          "sha256": "98d1f04356439050f1e3eb7a26ccab9427b7114fdced87b11b928b35595030f0"
+        }
+      ]
+    },
+    "study/11s/sentence/deeefb9132e99ca1e6e7@deeefb9132e99ca1e6e7a4934d2f30fe58c9d814a605813a788905c4fb5696f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "The ACIP recommends the two-dose RZV",
+          "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/11s/sentence/f4cadc84430deeb937b0@f4cadc84430deeb937b09601279dd97121241bef22595290bda848ddc2cb2fbe": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+      "firstSix": "Once an acceptable strength gain is",
+      "sha256": "ebdc3efc39a6f71ff919fd111658050add4a1dc3c88f62ae7c74fc1c6a10de18",
+      "also": [
+        {
+          "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+          "locator": "section: Principles of exercise prescription for older individuals with mobility challenges",
+          "firstSix": "Finally endurance training should be incorporated",
+          "sha256": "f4ae0175a6d071cc3378c2b59f0d71795e77937e5a6f9d33b87e55d2b7be3b6b"
+        }
+      ]
+    },
+    "study/11s/sentence/254ad608f9904e4ffdb8@254ad608f9904e4ffdb80f7f35400c3868bfc5ac78d2fce0071d27827e849fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "One benefit with psychostimulants is that",
+          "sha256": "4c52c8de7f4b4ea96b0f40a7a2a3612b0d28cf06213091be357ad60d3394ba52"
+        },
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "A 16-week double-blind placebo-controlled RCT of",
+          "sha256": "73da493bc3c38d4d09bf79b56a87836185f18cfc377676549f1f2aa548f2bd41"
+        }
+      ]
+    },
+    "study/11s/sentence/17b5d0ec68e81b32e11d@17b5d0ec68e81b32e11d8f8c2c487e2ec7ea359a3d05b793183c986f1da97bcc": {
+      "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
+      "locator": "section: Administer recommended vaccines",
+      "firstSix": "Administer recommended vaccines if vaccination history",
+      "sha256": "f9619326a52171cf165bd6a39403c52523cf0b1c71b00265279fd00421bc40a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65"
+        }
+      ]
+    },
+    "study/11s/sentence/e9f17dea90e7a8c297c3@e9f17dea90e7a8c297c37e2e89da109a63af4ac3ccd1b90aef20a69c745b77fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "However it should be remembered that",
+      "sha256": "accb99e70acc39d7023080f4dbff0dd8bf4a9fe3047e4ecc2d8519758bfbbd6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If a person with dementia is",
+          "sha256": "e7e2094004a072140081497e10091a94ebadd5a222cdd17dbe7d5692c895f660"
+        }
+      ]
+    },
+    "study/11s/row/215517007393d00a4838@fc1e1934059c526a7f75b46e94c8d15b801f39e658b04ec70e1a3a61723de5cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 119",
+      "firstSix": "The AudioScope 3 can be set",
+      "sha256": "a9d1919bbe0382dd7127cdf491eafaa35568e8deff5cd2887897cb3a87d76aa4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 119",
+          "firstSix": "Another alternative is the whispered voice",
+          "sha256": "d124ef90ffebe29dd037d0e15f8f9aae5c70903dba2eedd4366e23a32cd6cd4f"
+        }
+      ]
+    },
+    "study/11s/sentence/5d33f2dd05f8ba63f6e9@5d33f2dd05f8ba63f6e955759f3a72a86c2f5a45535fa1cadde71d2477c15456": {
+      "source": "Hazzard 8e",
+      "locator": "p. 159",
+      "firstSix": "For example when estimating the life",
+      "sha256": "65947afcbb1e1633e246e4ff5cd4dcc3689848919fa67ee584cbe9e5711d4a41",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 159",
+          "firstSix": "These mortality risk calculators have been",
+          "sha256": "37b5e1b8e178105a1e00c69d0bfd97ecbd634ee95ee48ecdde32b0535c54e4f3"
+        }
+      ]
+    },
+    "study/11s/sentence/23eee0216dd768f21ea0@23eee0216dd768f21ea0d621ac1028020bd6261792375c6a073d006287a7e2a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 158",
+      "firstSix": "Thus targeting is less important and",
+      "sha256": "5e8e656d06fd8a7c927228405102db2025a2524e72ce6d7e0209b4017251c904"
+    },
+    "study/11s/sentence/33c378830812060b3ac0@33c378830812060b3ac0b14a39ad257a4eeff12fa913b127c23158d9e4c852ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "For HMG-CoA Reductase inhibitors statins the",
+      "sha256": "b9fec920e0cf5768fa0fb09a7b18a8840a01fc5a78e5844865c3c572848395ac"
+    },
+    "study/11s/sentence/0790b5d700dcf55ad567@0790b5d700dcf55ad56715e5db0493d97672b965a9eebdc12ea0dd1a8290f07e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 159",
+      "firstSix": "For example when estimating the life",
+      "sha256": "65947afcbb1e1633e246e4ff5cd4dcc3689848919fa67ee584cbe9e5711d4a41",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 159",
+          "firstSix": "These mortality risk calculators have been",
+          "sha256": "37b5e1b8e178105a1e00c69d0bfd97ecbd634ee95ee48ecdde32b0535c54e4f3"
+        }
+      ]
+    },
+    "study/11s/sentence/11f3a53ce1ff8cece262@11f3a53ce1ff8cece262acb65d7c57084ac820e4e215ff5ff5d178a9a3efc89d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213"
+    },
+    "study/11s/row/2c2ee95f3c2a1e058145@db3a060da6c41590fd8bcf9914799f98c29c8dd2406532dbcc8c935513cfcbba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 168",
+      "firstSix": "Nearly 15 of adults older than",
+      "sha256": "93c6d1775f31adf0bebc4cbdc181e1031e3fa131dcc6cae449cebf412e6abb78",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Dependent drinkers should be referred to",
+          "sha256": "b5159c806e37cde5d2dcb45d91440a5dee5b32c653a7b9eb4eade95f21ca083c"
+        }
+      ]
+    },
+    "study/11s/row/215517007393d00a4838@87350c0000c81f1acd36281bcc1837c71862272134637303fc0bf14dfbb62d36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 119",
+      "firstSix": "An affirmative answer is then considered",
+      "sha256": "c35c30af9c85a513b12458fa1bd332dbdce7e60d5244c12086891cd6c7c269d5"
+    },
+    "study/11s/row/82d1f6618b4cb8409f56@8c1d2b2b99b0116dd2eeb2f7747fb1861e394f25298430a2099fe41d1a28fe90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "במקרים אלה יש לתת מנת חיסון",
+          "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+        },
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
+        }
+      ]
+    },
+    "study/11s/sentence/56ef86673db3bfcb03e8@56ef86673db3bfcb03e861c66cbd967314f766311f6c0b37ac621626b19835f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy is less",
+          "sha256": "eebc0c7733315b2f724d88ec27100ecbb112897cbb6093cdc03969a6eb36625f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy approximates the",
+          "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+        }
+      ]
+    },
+    "study/11s/sentence/d12a803efdf8c3a111b3@d12a803efdf8c3a111b32c1deaad6c3cf750097cad79e61d420bd6084ea25471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy is less",
+          "sha256": "eebc0c7733315b2f724d88ec27100ecbb112897cbb6093cdc03969a6eb36625f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy approximates the",
+          "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+        }
+      ]
+    },
+    "study/11s/sentence/e6a497b04acb03aae6a7@e6a497b04acb03aae6a7f7720f64a27513849bfa6ce9a67872bed0463fcdf174": {
+      "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+      "locator": "section: The elderly",
+      "firstSix": "Evaluation of the upper and lower",
+      "sha256": "4a435a0aeea72e2cc5b177100b0ebefd81c916487255b6cbfc902a73fd381cf5",
+      "also": [
+        {
+          "source": "guidelines/PMC8515119-BSG-2021-iron-deficiency-anaemia-in-adults-fulltext.xml",
+          "locator": "section: The elderly",
+          "firstSix": "The prevalence of malignancy and of",
+          "sha256": "541c86861e043744f20f62e55343968c5f1428a2a21f0289ac979a7714c09251"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "Harms that would be accepted to",
+          "sha256": "6025bdb6031b366667e6b4589a75b2d641144498e8be0a1e0e241ffee4175992"
+        }
+      ]
+    },
+    "study/11s/sentence/19bbedc0e8067e0395fd@19bbedc0e8067e0395fdf199a449f45422f53f82fb448cb3d6c8f9a8068a90c5": {
+      "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מגיל75 שנים ומעלה מומלצ ו ת",
+      "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה נובמבר 2026",
+          "sha256": "e5fbebc6d4cdac32637f2649210e3046096a20eca4b4ccc71e4c4e794bc08d69"
+        },
+        {
+          "source": "guidelines/MoH-2026-11-COVID19-vaccines-guide-365-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "מומלץ לתת את החיסון בחודשי הסתיו",
+          "sha256": "81abf423c39d3278a3d850be1afe40c177c12126417c85a1d07305d9cddcbfb4"
+        }
+      ]
+    },
+    "study/11s/sentence/fcf116b4c066368bd247@fcf116b4c066368bd247f336c87735ffde336ae0657b2d348e44ce0e91ab4ca0": {
+      "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Eligible participants were presumptively healthy and",
+      "sha256": "57fb17adf62d5b719ad23b687866f91628e6e78c59d0e28907b7c03887d6ce58",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Faecal immunochemical testing was non-inferior to",
+          "sha256": "e865eea37c2a9001fa224ac4d812364cead91607eeff452447644a9a92079f17"
+        },
+        {
+          "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "In the intention-to-screen population participation in",
+          "sha256": "158c966d523e9c05244c2094bc166954afd1bdf2bc4f743709e140d060a77dbb"
+        }
+      ]
+    },
+    "study/11s/sentence/90f8f94234f2653a53d9@90f8f94234f2653a53d9ffd0bf7c961a90dc1f354bf001c1f8b75ef6e3001df1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "APPLICATION OF SCREENING PRINCIPLES TO SPECIFIC",
+          "sha256": "c265a25f8bc4994221802a0a9a4d567284b5cb69a6cce34a2f1ff4c3db57dc59"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "of serious complications after screening mammography",
+          "sha256": "98d1f04356439050f1e3eb7a26ccab9427b7114fdced87b11b928b35595030f0"
+        }
+      ]
+    },
+    "study/11s/sentence/87055d57024882d8ab40@87055d57024882d8ab4003d5abb33e00a05a4202d357db290e9f84a964929f7b": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "יש לשמור על רווח זמן של4",
+      "sha256": "316428d40176daf846e78e55d2f49bac9fee67d1b3b3d783d68382ba8d42aa00",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך החיסונים",
+          "sha256": "3b2941a007c0bb3a30d862cf7a8e6d0413a26ac1a5f2cd8b2668c1e6b58f3c1d"
+        }
+      ]
+    },
+    "study/11s/row/e12579d2b83f2b6d090d@e12579d2b83f2b6d090dbae2e61c1687e1acbd47b7897b69cdf0d6fcf7c7a9ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "Vaccination has been shown to decrease",
+      "sha256": "652074fa8984949271cedaf113d5087dc40065141bf8f7fe2f98907ce13bb61b",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "אולם רק בקרב בני65 שנים ומעלה",
+          "sha256": "f4923040f9537f5f2c78db8a04f0a7b0d8847d142692308006f51dc4e3c57fd7"
+        }
+      ]
+    },
+    "study/11s/sentence/8200df506f4feb27b626@8200df506f4feb27b626f92fda20c7e1214fdc2e215fbcf7c8cb830a3e4f40d6": {
+      "source": "guidelines/PubMed-25119609-DiazGranados-2014-high-dose-influenza-vaccine-older-adults-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In the intention-to-treat analysis 228 participants",
+      "sha256": "dc5780fdc0d4a776ece484a149102cd3b2b53dce3c529536c7c53a2aea10ec4d",
+      "also": [
+        {
+          "source": "guidelines/PubMed-25119609-DiazGranados-2014-high-dose-influenza-vaccine-older-adults-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "We conducted a phase IIIb-IV multicenter",
+          "sha256": "86bbf1a615051f9aa4d32ef0bb9404cf2e8c57104b9aa7e948fd4874b2e102c2"
+        }
+      ]
+    },
+    "study/11s/sentence/c3e24eb8a5742117867a@c3e24eb8a5742117867aaacd3bd79f2785750098af0b760f128f5f0a80d78ddc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "Thus targeting is less important and",
+      "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65",
+      "also": [
+        {
+          "source": "guidelines/PMC7527029-Mbaeyi-2020-ACIP-meningococcal-vaccination-MMWR-RR-fulltext.xml",
+          "locator": "section: Summary",
+          "firstSix": "ACIP also recommends routine vaccination with",
+          "sha256": "27c7bcb10373ce110aed615a5959f2d784420c5ce4e4007aa3fba297b0b9be6c"
+        }
+      ]
+    },
+    "study/11s/sentence/897d7705f836802ed08c@897d7705f836802ed08c7620d82e79c118bacb73f4ba0a5f1201631bee755238": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy is less",
+          "sha256": "eebc0c7733315b2f724d88ec27100ecbb112897cbb6093cdc03969a6eb36625f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy approximates the",
+          "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+        }
+      ]
+    },
+    "question/mcq-4022e7f03af5b3eaeb7ba769/option/0@09081fc3496f30b35fd7fde1be463210de7407697bfeb2534f1428266c677bc9": {
+      "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
+      "locator": "section: Administer recommended vaccines",
+      "firstSix": "Administer recommended vaccines if vaccination history",
+      "sha256": "f9619326a52171cf165bd6a39403c52523cf0b1c71b00265279fd00421bc40a8"
+    },
+    "question/mcq-b12477251a8488577c30c601/trap@df71f021d9def5df40a8f778da0de7eab6a3e8f1809cd82b38307aa20e038a3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP also recommends pneumococcal vaccination",
+      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657"
+    },
+    "question/mcq-4022e7f03af5b3eaeb7ba769/trap@7312194738c691133ac7e0d83123ced760f0eb53ca83ff37a6bfd7a4c70cc4b0": {
+      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
+      "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
+      "firstSix": "For those for whom an additional",
+      "sha256": "99dd6a47814ffbcab2cfaff7b577e3b96ad132bb607bcffa55c39de99424dce8"
+    },
+    "question/mcq-4022e7f03af5b3eaeb7ba769/trap@072ee229b651c91318678d250d94d97a938281958f0a30fb1c2521ab8b98e508": {
+      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
+      "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
+      "firstSix": "For those for whom an additional",
+      "sha256": "99dd6a47814ffbcab2cfaff7b577e3b96ad132bb607bcffa55c39de99424dce8"
+    },
+    "study/11s/row/a63d873e4e1ebe75da9d@6a56e51c26a4016e6d6f4ac4ffb7472b10b57db03f4624ff8b67e58a0e7449ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Recommendations The US Preventive Services Task",
+      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "For healthy older women who have",
+          "sha256": "4765ab0694c9bc2a43b7bfb43dd9ea8188d03913db01d2e11e4ffff6331ad82f"
+        },
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "מי מממן בדיקת ממוגרפיה נכללת במסגרת",
+          "sha256": "1af8fc9bfc043d8ef24c676aae5d5250387de7980669b9347fc12da9977a1405"
+        }
+      ]
+    },
+    "study/11s/sentence/b8d5f339cedfd7e6a18e@b8d5f339cedfd7e6a18e301da6e1183ee72f156d07f8adc72d8ca3f07d6b6a12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 159",
+      "firstSix": "For example when estimating the life",
+      "sha256": "65947afcbb1e1633e246e4ff5cd4dcc3689848919fa67ee584cbe9e5711d4a41",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 159",
+          "firstSix": "These mortality risk calculators have been",
+          "sha256": "37b5e1b8e178105a1e00c69d0bfd97ecbd634ee95ee48ecdde32b0535c54e4f3"
+        }
+      ]
+    },
+    "study/11s/row/b30bd62b8d576d43678c@aec4b5a999a05dad2d4cc30f3f027320ecf1e2a9908ac307a778b73ec7a717f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "Recommendations The American Cancer Society and",
+      "sha256": "397217b0216ce8f4cb3c032e24c97651cd755b6429b9c5519349ed38ec44c427",
+      "also": [
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
+          "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4"
+        },
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "במקרים של בדיקת סקר תקינה ציוןLung-RADS",
+          "sha256": "4d02ca56d5d69de1b1ef516d6115965dd06b175a63d02c9fca88536ace54d91b"
+        }
+      ]
+    },
+    "study/11s/row/a1c8950634eb4331ecb9@a1c8950634eb4331ecb95defe7ece28eac43b6993378c2377b8a46d84b1033dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "Recommendations The American Cancer Society and",
+      "sha256": "397217b0216ce8f4cb3c032e24c97651cd755b6429b9c5519349ed38ec44c427",
+      "also": [
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
+          "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4"
+        },
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "במקרים של בדיקת סקר תקינה ציוןLung-RADS",
+          "sha256": "4d02ca56d5d69de1b1ef516d6115965dd06b175a63d02c9fca88536ace54d91b"
+        }
+      ]
+    },
+    "study/11s/sentence/ed3daf8f37bd665f566a@ed3daf8f37bd665f566a3e57d936845af24d87b3e2cc600066748c2027c3284e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Potential harms False positives are common",
+      "sha256": "0bd172c398424d426e4b33e3e430e4a14dd7ebd48ac9e4bd5c19c11deb1f40e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Guidelines suggest avoiding screening in older",
+          "sha256": "7740378957f5a09972a6352aa40ccd1403c8e776c581025f7681da0f9f4d9da9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Lung Cancer Screening Time-to-benefit for lung",
+          "sha256": "dd826f066c19748d2f21acd70cfc8f4e1cea8363bd78263919f76db4a46d4ad6"
+        }
+      ]
+    },
+    "study/11s/sentence/ed50ec91e413ef5f83bd@ed50ec91e413ef5f83bdd90a45691b4311ffb0e381c20f2b665b564b352ad74e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Most guidelines recommend annual screening fecal",
+          "sha256": "35dc6d997950351e0eb92453224b9dd06a03e31cfad59f605074ec396a5a72d9"
+        }
+      ]
+    },
+    "study/11s/row/ed565f48f71c7efc579c@3d33a09670d0b18b23f705768d0f5a7f93918d840b3d3afbf2bae6294a62e52b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Patient Health Questionnaire 2-item or 9-item",
+      "sha256": "fe92e1e20d99350ec7774f73e1044917337873b4ebcd5f6a0a8ad8351dcf9aaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "Clinicians can facilitate social connections by",
+          "sha256": "fbb9003f4944e6d4e62ffc2dfab5b79a45291956a391fc3924b3c15105d64ca5"
+        }
+      ]
+    },
+    "study/11s/row/4b248ef4fd81659ee5ed@4b248ef4fd81659ee5edd2ef71738ada407aff7c867740362ef192eb0722ba36": {
+      "source": "guidelines/MoH-older-adult-recommended-vaccines-right-for-me-page-2024-Hebrew.html",
+      "locator": "section: תקציר לקריאה מהירה",
+      "firstSix": "בנוסף יש חיסונים שמקבלים באופן חד",
+      "sha256": "ac32dbe087a1d2ad594795499d9a71115773ccbbf3e8515f07234b1f2f504f1b",
+      "also": [
+        {
+          "source": "guidelines/PMC7527029-Mbaeyi-2020-ACIP-meningococcal-vaccination-MMWR-RR-fulltext.xml",
+          "locator": "section: Summary",
+          "firstSix": "ACIP also recommends routine vaccination with",
+          "sha256": "27c7bcb10373ce110aed615a5959f2d784420c5ce4e4007aa3fba297b0b9be6c"
+        }
+      ]
+    },
+    "study/11s/sentence/b18376f03f6ccb2f1404@b18376f03f6ccb2f1404e88d7c3609686a4bc964d7ae4c81da6ce3ee99d571f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "Thus targeting is less important and",
+      "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65",
+      "also": [
+        {
+          "source": "guidelines/PMC7527029-Mbaeyi-2020-ACIP-meningococcal-vaccination-MMWR-RR-fulltext.xml",
+          "locator": "section: Summary",
+          "firstSix": "ACIP also recommends routine vaccination with",
+          "sha256": "27c7bcb10373ce110aed615a5959f2d784420c5ce4e4007aa3fba297b0b9be6c"
+        }
+      ]
+    },
+    "study/11s/row/ed565f48f71c7efc579c@bc61e3adba0e543034afa622a29d61dda0db8ae88fa38af55a9ae4180e858d91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Patient Health Questionnaire 2-item or 9-item",
+      "sha256": "fe92e1e20d99350ec7774f73e1044917337873b4ebcd5f6a0a8ad8351dcf9aaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "Clinicians can facilitate social connections by",
+          "sha256": "fbb9003f4944e6d4e62ffc2dfab5b79a45291956a391fc3924b3c15105d64ca5"
+        }
+      ]
+    },
+    "study/11s/sentence/e01c1e889e76c749df67@e01c1e889e76c749df6710755e6211ccab6e05cbf6da975f2504149a0175d23a": {
+      "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Eligible participants were presumptively healthy and",
+      "sha256": "57fb17adf62d5b719ad23b687866f91628e6e78c59d0e28907b7c03887d6ce58",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Faecal immunochemical testing was non-inferior to",
+          "sha256": "e865eea37c2a9001fa224ac4d812364cead91607eeff452447644a9a92079f17"
+        },
+        {
+          "source": "guidelines/PubMed-40158525-Castells-2025-COLONPREV-colonoscopy-vs-FIT-Lancet-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "In the intention-to-screen population participation in",
+          "sha256": "158c966d523e9c05244c2094bc166954afd1bdf2bc4f743709e140d060a77dbb"
+        }
+      ]
+    },
+    "study/11s/sentence/e20c36d5b948fd3c0041@e20c36d5b948fd3c00411acb849cbfb709b2d496032b746c457802217f60e3e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 169",
+      "firstSix": "Nearly half have a diagnosis of",
+      "sha256": "cadf39b5ce12fac442a9237ac9041afded30ea30b111700923152af6b507c18c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 170",
+          "firstSix": "Medications for asymptomatic conditions should be",
+          "sha256": "2d4ab3a9180b9c55179896491373bba90735d86249f4f5a3ed4223f10f02b67b"
+        }
+      ]
+    },
+    "study/11s/row/a92e4bb1e7369320ff2b@c33fb3b9a0f9af032e413a69353cd0a61a97f79e8a7cb18563b1f4bb085b2cf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Current national guidelines suggest at least",
+      "sha256": "bacab8406373bbebeb99d42184eb3370c93ce065428541f19ef247c85af784b7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "The authors recommend that older adults",
+          "sha256": "5b1756df26ae90ef090969cbad5ccbd2f3744ceb6e770605e7b706fe890962b8"
+        }
+      ]
+    },
+    "study/11s/row/2c2ee95f3c2a1e058145@36e9ccbbac70d2bb4b10e44cb80161ddbeb548c74afa032a9d8e318469107556": {
+      "source": "Hazzard 8e",
+      "locator": "p. 325",
+      "firstSix": "Precipitates severe opioid withdrawal if concurrently",
+      "sha256": "9fd4882d293a1b8e50218853911fd8ec9b542435e5336ea6cea87d4adcadee88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Nearly 15 of adults older than",
+          "sha256": "93c6d1775f31adf0bebc4cbdc181e1031e3fa131dcc6cae449cebf412e6abb78"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Dependent drinkers should be referred to",
+          "sha256": "b5159c806e37cde5d2dcb45d91440a5dee5b32c653a7b9eb4eade95f21ca083c"
+        }
+      ]
+    },
+    "study/11s/sentence/8f1464db5f64ebb68dc7@8f1464db5f64ebb68dc7e46ffbc1679ed15b439cdd62cf7c2639de5e34baacdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 158",
+      "firstSix": "Example Mammography has an expected time-to-benefit",
+      "sha256": "1eef9774b8a004b9696f7c9d0e26537e3cabcb8c5f5c5d028a4207ee818fee98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 170",
+          "firstSix": "Medications for asymptomatic conditions should be",
+          "sha256": "2d4ab3a9180b9c55179896491373bba90735d86249f4f5a3ed4223f10f02b67b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 158",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "5e8e656d06fd8a7c927228405102db2025a2524e72ce6d7e0209b4017251c904"
+        }
+      ]
+    },
+    "study/11s/sentence/0491dc1d890ea8ccb73b@0491dc1d890ea8ccb73ba85b4e9f22616e5040c0d4388de7fb85fb7d8501dcf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Most guidelines recommend annual screening fecal",
+      "sha256": "35dc6d997950351e0eb92453224b9dd06a03e31cfad59f605074ec396a5a72d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "There is no evidence available to",
+          "sha256": "bd6b2e63cddd3daa169284ce3b58322a047da816f081d7c7e334344442df291c"
+        }
+      ]
+    },
+    "study/11s/row/63043634e8635ae1bd52@2f2ecc1805a45fdbd9f4561a128671b860ea27cfdc99d4307dcca5c44d231373": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The authors do not recommend routine",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The USPSTF and American Cancer Society",
+          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/11s/sentence/a8939b45efb819355e1b@a8939b45efb819355e1beecd96675beebaeafd79e9242d79f940e955644ebaf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "study/11s/sentence/a5e1b8680b99a7dd409d@a5e1b8680b99a7dd409d2244e4d2285f7cec9930ac320ad68d61e1c03f923483": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "Patients should therefore be vaccinated according",
+          "sha256": "fb9a26680e053043ba882de360953f12855c18577d437a6577025d1398b02f47"
+        }
+      ]
+    },
+    "study/11s/row/a92e4bb1e7369320ff2b@84cbbe5f738130554c3e3ac63cce395b499101124c95ba6ba30ba5a1da1bd5cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Current national guidelines suggest at least",
+      "sha256": "bacab8406373bbebeb99d42184eb3370c93ce065428541f19ef247c85af784b7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "The authors recommend that older adults",
+          "sha256": "5b1756df26ae90ef090969cbad5ccbd2f3744ceb6e770605e7b706fe890962b8"
+        }
+      ]
+    },
+    "study/11s/row/b30bd62b8d576d43678c@af3323421a1fbd21e590c136f33d4eb75f72ae1d1289f5e8a7704eec2f7a675d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "Recommendations The American Cancer Society and",
+      "sha256": "397217b0216ce8f4cb3c032e24c97651cd755b6429b9c5519349ed38ec44c427",
+      "also": [
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הבדיקה תבוצע בגברים ונשים בגיל 60",
+          "sha256": "82362ea9f6a2c7bf53e78820d30d5b6745948d56aecc32b71885adf5a333f2d4"
+        },
+        {
+          "source": "guidelines/MoH-circular-mtr-01-2026-health-basket-2026-expansion-clinical-guidelines-LDCT-lung-screening-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "במקרים של בדיקת סקר תקינה ציוןLung-RADS",
+          "sha256": "4d02ca56d5d69de1b1ef516d6115965dd06b175a63d02c9fca88536ace54d91b"
+        }
+      ]
+    },
+    "study/11s/sentence/7401c594c7c873a24520@7401c594c7c873a2452012826236ad1073346c350a42dabb269f514f2dc2759b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Harms of colorectal cancer screening Approximately",
+      "sha256": "7538a18744a506f56f719137d472b0882a074e47c03ee589bce3984d275a4d73",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "Colonoscopy is the standard work-up following",
+          "sha256": "b33b5eb28350abef9bca3fcf5fa67905006992e437e6241d7dbe6dcadbc6a7fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Notably colorectal screening may have a",
+          "sha256": "f64e2a71552dde4bd3e8e71d59e79a22953d011ade08fd78cd1a7744b008ad0a"
+        }
+      ]
+    },
+    "study/11s/sentence/b3662dd63d4c6e0fa9c4@b3662dd63d4c6e0fa9c45118cb4fc59a5a475cb13023242d9dc7ee2512c6366d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 159",
+      "firstSix": "For example when estimating the life",
+      "sha256": "65947afcbb1e1633e246e4ff5cd4dcc3689848919fa67ee584cbe9e5711d4a41",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 159",
+          "firstSix": "These mortality risk calculators have been",
+          "sha256": "37b5e1b8e178105a1e00c69d0bfd97ecbd634ee95ee48ecdde32b0535c54e4f3"
+        }
+      ]
+    },
+    "study/11s/row/8cac11994b781878ba77@7580668fdabb7ada9d605b6b6678525b31b967526929ae48732111a7f72c979a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "In summary the ACIP recommends that",
+      "sha256": "f51f000b769c984a17b6c2d8b3b07b8c670a48cf44bf738a5f997055cf7f1b80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In addition adults older than age",
+          "sha256": "b9d2cae529843f6fdee2e5a829fc8419823de72e236b1ad76289eeb1af742e30"
+        }
+      ]
+    },
+    "study/11s/sentence/d3e5fb00c287b512d72e@d3e5fb00c287b512d72e3845b7b93bc213314b0409c902862f01279b75873758": {
+      "source": "Hazzard 8e",
+      "locator": "p. 169",
+      "firstSix": "In fact for adults older than",
+      "sha256": "72c8252df88c0bb86092abc2599203ccf87d9966aae628f81f39fecc8de17d30",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Research suggests that although obesity and",
+          "sha256": "7c10b0f50a1f166623615f469695ab99b1cf7f3b5f64682059144df1018faac7"
+        }
+      ]
+    },
+    "study/11s/row/eb5996d8581ed5712cad@eb5996d8581ed5712cad9a7f12f231d8fe156fe3f5504027d0fc2761bdddd100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The mortality benefit is small and",
+      "sha256": "935607c5fc60ce6881403d76c892ca893592b4056d39aef433f971c849618e2b"
+    },
+    "study/11s/row/82d1f6618b4cb8409f56@568e01c55ddcbe942cfba28341b1d6fe4eb31acd87579825fe514c13f4369b9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "במקרים אלה יש לתת מנת חיסון",
+          "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+        },
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
+        }
+      ]
+    },
+    "study/11s/row/63043634e8635ae1bd52@4485d464f2d034a04192d0a062182087e2a96051e9bafd07340e1f7e8bc094da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The authors do not recommend routine",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The USPSTF and American Cancer Society",
+          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/11s/row/d84bdfdb97840881ffb0@663ebed697cbcaf8e7699ecf8c887508d10ea244dad27a45e77dd0666b6d3f46": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "study/11s/sentence/690d06dd25a6435d3983@690d06dd25a6435d39831c6f10d5c1bba882d4408cf58029ca9028d7dcdaa493": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "The authors recommend against screening for",
+      "sha256": "132a0381d0ab87cbed458a00eedb2ec3677f367fc28172eb8db34b13c91d0fc6"
+    },
+    "study/11s/row/f56b16d999b50d06016f@b636a99179bcb7f64df39de3c6c5d2e6844cc428786cf46a29670958595b1329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 168",
+      "firstSix": "If providers do advise patients not",
+      "sha256": "f883c057373776f4d90fb0f4017c4c17abdefa32302a627850b8a2515325075e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Firstline pharmacotherapies that have been shown",
+          "sha256": "1aa9e916709615101b73ac389f44de5a08d92c8bef7bbb68a0867323f8b0195c"
+        }
+      ]
+    },
+    "study/11s/sentence/2627e8da24dce504cdc8@2627e8da24dce504cdc8c727f860a71bc2e49f7e6607167e16e560f22bec5a61": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Avoid High Strong Benzodiazepines Alprazolam Chlordiazepoxide",
+      "sha256": "7eebdc3eb9ffcf24db8f2948c25205824eb59894630f8328ff34df79815d98d0"
+    },
+    "study/11s/row/37055220ce3340e4bcad@37055220ce3340e4bcadcc73fa71e0aca5d6b352b68e0f69f1486bda243a7d38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "For HMG-CoA Reductase inhibitors statins the",
+      "sha256": "b9fec920e0cf5768fa0fb09a7b18a8840a01fc5a78e5844865c3c572848395ac"
+    },
+    "study/11s/row/119afd7723de93bf515f@635229e22edbe1d205b75e9dfba3853ed93877e5125ca8dde003a4754ea02574": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "follow-up 1 5 y Hypertension Hypertension",
+      "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Studies of more intensive blood pressure",
+          "sha256": "9fd0b330758f18cd7f4ae9a66fbfbc8375ca85336445f8b5d48392b9c165d745"
+        },
+        {
+          "source": "guidelines/PubMed-33196766-Yourman-2021-time-to-benefit-statins-primary-prevention-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The meta-analysis results suggested that 2.5",
+          "sha256": "8379bbd4a432d183f6bdfe6dbfd35b637d926e23be83895f502b7c1aab747c32"
+        }
+      ]
+    },
+    "study/11s/row/cf146041ad08d511a725@cf146041ad08d511a725369dac3d1657909011ecf57d398538422ce242abbbb1": {
+      "source": "guidelines/PubMed-33196766-Yourman-2021-time-to-benefit-statins-primary-prevention-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The meta-analysis results suggested that 2.5",
+      "sha256": "8379bbd4a432d183f6bdfe6dbfd35b637d926e23be83895f502b7c1aab747c32"
+    },
+    "study/11s/row/d0581f46a3699bd7060e@d0581f46a3699bd7060ee32130d04dc16a3808957663619608df216bb2d6ac6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Colorectal Cancer Time-to-benefit for colorectal cancer",
+      "sha256": "717bb56d17575ddbfe2fb9a1e2ee617c06b1a10f17284fa4f6a59455bce70491",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "APPLICATION OF SCREENING PRINCIPLES TO SPECIFIC",
+          "sha256": "c265a25f8bc4994221802a0a9a4d567284b5cb69a6cce34a2f1ff4c3db57dc59"
+        }
+      ]
+    },
+    "study/11s/sentence/3d30c34ff471b71a05af@3d30c34ff471b71a05af2760eac0115f48f9026b1117679756afae305ffca31c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 169",
+      "firstSix": "Nearly half have a diagnosis of",
+      "sha256": "cadf39b5ce12fac442a9237ac9041afded30ea30b111700923152af6b507c18c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 170",
+          "firstSix": "Medications for asymptomatic conditions should be",
+          "sha256": "2d4ab3a9180b9c55179896491373bba90735d86249f4f5a3ed4223f10f02b67b"
+        }
+      ]
+    },
+    "study/11s/sentence/989f9c5f107326c09c34@989f9c5f107326c09c3425a243230318d02cc54785fa8077fbc469b0b4b9f8a3": {
+      "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These findings suggests that intensive SBP",
+      "sha256": "17cc8f1bc6dce2fd5db0df9727dc25448b8251fdf1dba59480c748945e18509d"
+    },
+    "study/11s/row/1b5b66d736acd9422a08@1b5b66d736acd9422a08d1ea1664d420d1a1daba27bfdf0d0010b4aefeb78e74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "Long-term follow up studies of more",
+      "sha256": "209dbe9615ac69712d641bdd2c22bbdb484b6838c933dc59b41544f4389f48bd"
+    },
+    "study/11s/row/1587659d880f21d668f5@0f85a29a6e5424070686b5905e8569e1e6704c5ccf45e87756e7734c3a816def": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "follow-up 1 5 y Hypertension Hypertension",
+      "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Studies of more intensive blood pressure",
+          "sha256": "9fd0b330758f18cd7f4ae9a66fbfbc8375ca85336445f8b5d48392b9c165d745"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "However initiating antihypertensive medications appears to",
+          "sha256": "b7d941a07e4ea8a692c866bae9df11ff4a30f61498606ef701e020a90e496f06"
+        }
+      ]
+    },
+    "study/11s/row/aa88ed509cb7f4b2b617@328cba13773c01e40bd15da10b0234483c63ad16608fb173e512f24ed0f9f09f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Older adults taking daily benzodiazepines for",
+      "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Avoid High Strong Benzodiazepines Alprazolam Chlordiazepoxide",
+          "sha256": "7eebdc3eb9ffcf24db8f2948c25205824eb59894630f8328ff34df79815d98d0"
+        }
+      ]
+    },
+    "study/11s/row/8cac11994b781878ba77@7913c1d97962aac62904a1ce61f82d8ec6ea8d6a835eaad59f6fc52eabddffe5": {
+      "source": "guidelines/CDC-2025-pertussis-vaccination-recommendations-page.html",
+      "locator": "section: Never received Tdap",
+      "firstSix": "CDC recommends a single dose of",
+      "sha256": "dd1f3275ed04133863541b9a92743c9eb93f63f16c1e1744d83372a5705601d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In summary the ACIP recommends that",
+          "sha256": "f51f000b769c984a17b6c2d8b3b07b8c670a48cf44bf738a5f997055cf7f1b80"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In addition adults older than age",
+          "sha256": "b9d2cae529843f6fdee2e5a829fc8419823de72e236b1ad76289eeb1af742e30"
+        }
+      ]
+    },
+    "study/11s/sentence/d1f9e7089ffbe1971d05@d1f9e7089ffbe1971d058ad4e6e779392e7c2f5724e9867f263a06016e3a35c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Only one randomized trial examining mammography",
+      "sha256": "48d7a50a597b03aa788fcdd51a935213f709543d0389d4139e8e189f3487d30a"
+    },
+    "study/11s/row/8cac11994b781878ba77@6acd0376dbb6ec49ecc2c106e8b74fd763f1c840e354bfab392d6a47ba6ddd10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "In summary the ACIP recommends that",
+      "sha256": "f51f000b769c984a17b6c2d8b3b07b8c670a48cf44bf738a5f997055cf7f1b80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In addition adults older than age",
+          "sha256": "b9d2cae529843f6fdee2e5a829fc8419823de72e236b1ad76289eeb1af742e30"
+        }
+      ]
+    },
+    "study/11s/sentence/fb797fe4840ea8b5aabe@fb797fe4840ea8b5aabeec639a92c1137582876a269ef48adfcec4d39e651d7d": {
+      "source": "guidelines/PubMed-25119609-DiazGranados-2014-high-dose-influenza-vaccine-older-adults-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In the intention-to-treat analysis 228 participants",
+      "sha256": "dc5780fdc0d4a776ece484a149102cd3b2b53dce3c529536c7c53a2aea10ec4d"
+    },
+    "study/11s/sentence/37e7645ee2edad2ba983@37e7645ee2edad2ba983a23b4a85feb72682e42e3e7388c8390f9dea84a6a561": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "However benzodiazepines must be prescribed with",
+          "sha256": "eaf951f647a6b950997a2604facc6698eee6bca0594a145689763fbf4f6c3fb7"
+        }
+      ]
+    },
+    "study/11s/row/aa88ed509cb7f4b2b617@64ee0c71e7afd93bcd38efcfedb7b271ac81b08669a4860cd74081c1896f9aa6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Older adults taking daily benzodiazepines for",
+      "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Avoid High Strong Benzodiazepines Alprazolam Chlordiazepoxide",
+          "sha256": "7eebdc3eb9ffcf24db8f2948c25205824eb59894630f8328ff34df79815d98d0"
+        }
+      ]
+    },
+    "study/11s/sentence/b472526aeb16a74c0558@b472526aeb16a74c0558bf6bcbb7abe7fc0ba25f59d2ecb1755aef1903639564": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Avoid High Strong Benzodiazepines Alprazolam Chlordiazepoxide",
+      "sha256": "7eebdc3eb9ffcf24db8f2948c25205824eb59894630f8328ff34df79815d98d0"
+    },
+    "study/11s/sentence/e942c813bff162b299c2@e942c813bff162b299c276b097de400c6203b146d261d4b2deea8cc370775894": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 61",
+          "firstSix": "This last trial also found an",
+          "sha256": "bc8cfc10d3661962eb7c99df12a3e65d11e8c0911ac76dbb905f6c81001a2844"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In comparison the one-dose live zoster",
+          "sha256": "4e5eeaaf4ca36f4b1cc5e947093d7e016c13b79b23b6d9735478cc12499765c6"
+        }
+      ]
+    },
+    "question/mcq-4022e7f03af5b3eaeb7ba769/option/0@1efde522213729acf9b1f03d7b504e6a62b2dfa37493b976b12d399ad6f86738": {
+      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
+      "locator": "section: ACIP Recommendations for PCV13 and PPSV23 Use",
+      "firstSix": "Pneumococcal vaccine-naïve personsAdults aged 65 years",
+      "sha256": "35abdbb8c74b58515fb58ce3cc3bdc57a3f2cc09f18fd0476bb104891aaa0dbb"
+    },
+    "study/11s/sentence/34bc8387a8954603eafc@34bc8387a8954603eafcf93a5ba4e400836d17c7c311ac411a45679fe9751ecd": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "However benzodiazepines must be prescribed with",
+          "sha256": "eaf951f647a6b950997a2604facc6698eee6bca0594a145689763fbf4f6c3fb7"
+        }
+      ]
+    },
+    "study/11s/sentence/7b511d6be1dbfc41903a@7b511d6be1dbfc41903a93103a1dc144029a58e412773eabc86e93424fa4799e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "However what is often forgotten is",
+      "sha256": "bd2d7be273753a43a2f5bd917f7df5d8a8df1eafeaeee903987db2443ee65860",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "Fewer than 25 of DCIS lesions",
+          "sha256": "e9306dc087335c9d62749bed1a9b8219e8b1789425aa2a7f0111ee3ae8854db1"
+        }
+      ]
+    },
+    "study/11s/sentence/5e9f2d04514136b13738@5e9f2d04514136b137388acc26f2e2adb0495fe377954b66f9dd3f2c70cef9d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 61",
+          "firstSix": "This last trial also found an",
+          "sha256": "bc8cfc10d3661962eb7c99df12a3e65d11e8c0911ac76dbb905f6c81001a2844"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In comparison the one-dose live zoster",
+          "sha256": "4e5eeaaf4ca36f4b1cc5e947093d7e016c13b79b23b6d9735478cc12499765c6"
+        }
+      ]
+    },
+    "study/11s/sentence/6028f9c6062b8101d997@6028f9c6062b8101d9977c159212d61e81080a54a9dd0a9963bef757f25f1599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "For HMG-CoA Reductase inhibitors statins the",
+          "sha256": "b9fec920e0cf5768fa0fb09a7b18a8840a01fc5a78e5844865c3c572848395ac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "follow-up 1 5 y Hypertension Hypertension",
+          "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b"
+        }
+      ]
+    },
+    "study/11s/sentence/1af18695337cc72ace9d@1af18695337cc72ace9d6104c6d742a623139f8f2e75305066144f5fecf4f7a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 159",
+      "firstSix": "Second determine the time-to-benefit for a",
+      "sha256": "289462cdbdd918e41735f527e7c23f7a95acc0676c0a37769eb26fce6e0ff376",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "There is no evidence available to",
+          "sha256": "bd6b2e63cddd3daa169284ce3b58322a047da816f081d7c7e334344442df291c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65"
+        }
+      ]
+    },
+    "study/11s/sentence/e6070332c76fa05a3e0e@e6070332c76fa05a3e0e8e82ebaddc0009326841b316a3c33205b9e0e2d497dc": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה ולא ניתן מומלץ לחסן6-12 חודשים",
+      "sha256": "c492626b9f685edbcf1787ca3f81bf609c3416da733525c76fb8cdfe1283b504",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
+          "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
+        },
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "מומלץ על מתן החיסון שבועיים לפחות",
+          "sha256": "ccdb5ff6906b168bcb711f9bf86dde11ddfffd5beda3c3a7efcfcff0c9070904"
+        }
+      ]
+    },
+    "study/11s/sentence/c7f93c093f4a150bbed2@c7f93c093f4a150bbed29708c7025de5d8938b0f408f0af688d292c66398d0c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 158",
+      "firstSix": "Example Mammography has an expected time-to-benefit",
+      "sha256": "1eef9774b8a004b9696f7c9d0e26537e3cabcb8c5f5c5d028a4207ee818fee98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 170",
+          "firstSix": "Medications for asymptomatic conditions should be",
+          "sha256": "2d4ab3a9180b9c55179896491373bba90735d86249f4f5a3ed4223f10f02b67b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 158",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "5e8e656d06fd8a7c927228405102db2025a2524e72ce6d7e0209b4017251c904"
+        }
+      ]
+    },
+    "study/11s/sentence/d040e0b88c7e46cf8d7b@d040e0b88c7e46cf8d7b82a5d9fddede79c2f626ff14663f012da3f00f4e175f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Recommendations The US Preventive Services Task",
+      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4"
+    },
+    "study/11s/sentence/ba33528f1816f0c754ef@ba33528f1816f0c754ef986e92013c24fffabc574ebbdb9e4ffe1aaf8d44d29c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
+    },
+    "study/11s/sentence/65b24972a1c425e6f9bc@65b24972a1c425e6f9bc97a1c2df785500d9034162513cbada9ca9681a11181f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy is more",
+      "sha256": "740c66075231c4df147f47e99d5fca417e43f55e3a916be69d5c39a9a7db20ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy is less",
+          "sha256": "eebc0c7733315b2f724d88ec27100ecbb112897cbb6093cdc03969a6eb36625f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If the life expectancy approximates the",
+          "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+        }
+      ]
+    },
+    "question/mcq-b12477251a8488577c30c601/trap@4f499a43064f02cab7d4b9d372ccf1ecb8586d696ef75112720e5316df7da170": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP also recommends pneumococcal vaccination",
+      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65"
+        }
+      ]
+    },
+    "study/11s/sentence/47259cde92520933de76@47259cde92520933de768fd81899c9326005b25d5ed92bf14fc76318086909d6": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "יש לשמור על רווח זמן של4",
+      "sha256": "316428d40176daf846e78e55d2f49bac9fee67d1b3b3d783d68382ba8d42aa00",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך החיסונים",
+          "sha256": "3b2941a007c0bb3a30d862cf7a8e6d0413a26ac1a5f2cd8b2668c1e6b58f3c1d"
+        }
+      ]
+    },
+    "study/11s/row/119afd7723de93bf515f@6ac719d24fffd7ba6fb46e6305028afd518b4885c9b1b25da273cf12c86a7599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "follow-up 1 5 y Hypertension Hypertension",
+      "sha256": "8cdd0a84b82a7b67792bfe96b7a756268cb6bc095f472c229ce3c8d500266b9b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "Studies of more intensive blood pressure",
+          "sha256": "9fd0b330758f18cd7f4ae9a66fbfbc8375ca85336445f8b5d48392b9c165d745"
+        },
+        {
+          "source": "guidelines/PubMed-33196766-Yourman-2021-time-to-benefit-statins-primary-prevention-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The meta-analysis results suggested that 2.5",
+          "sha256": "8379bbd4a432d183f6bdfe6dbfd35b637d926e23be83895f502b7c1aab747c32"
+        }
+      ]
+    },
+    "study/11s/sentence/b6481ed3a7a912bd5d9f@b6481ed3a7a912bd5d9ffd20cfdb1db21bc9d56cb2b0c60a1a362729c54e29e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Harms of colorectal cancer screening Approximately",
+      "sha256": "7538a18744a506f56f719137d472b0882a074e47c03ee589bce3984d275a4d73",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "Colonoscopy is the standard work-up following",
+          "sha256": "b33b5eb28350abef9bca3fcf5fa67905006992e437e6241d7dbe6dcadbc6a7fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Notably colorectal screening may have a",
+          "sha256": "f64e2a71552dde4bd3e8e71d59e79a22953d011ade08fd78cd1a7744b008ad0a"
+        }
+      ]
+    },
+    "study/11s/sentence/0e41eb1ef06ebae9b13d@0e41eb1ef06ebae9b13dc03990a9a38027b8319512da729db542fee8e9af110e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is a paucity of RCT",
+      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "The guideline states that a moderate-intensity",
+          "sha256": "48c982dec3dd09250c09f9265455b470bf0bc90e1e561c0f8c823805b8dc9cdd"
+        }
+      ]
+    },
+    "study/11s/sentence/ac9de7e32904983c5f51@ac9de7e32904983c5f5160040c7799dcfa026a6eb87fdb1226a2c2edd01d8055": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "In one study of 2561 older",
+      "sha256": "6b3fed95393bece3b5d4a1e9ba82ec9d5198aafc85fd11437120422d4e1fc5a2"
+    },
+    "study/11s/sentence/73dac341de6284562538@73dac341de6284562538755cf2becb64401e3a18c1674414b58f8a17a699cdcf": {
+      "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
+      "locator": "section: Administer recommended vaccines",
+      "firstSix": "Administer recommended vaccines if vaccination history",
+      "sha256": "f9619326a52171cf165bd6a39403c52523cf0b1c71b00265279fd00421bc40a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "9ce81248aa7d1935f7836c280a732df06e62b9e50b993b9c3eba16746c7d2c65"
+        }
+      ]
+    },
+    "study/11s/sentence/8ed954bbcf681babf9ec@8ed954bbcf681babf9ec196e3c0fd2fb0eba623b922a699ccdb76cfe154fe17a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "Persons who would not want further",
+      "sha256": "dc2476bc9299cc735621444d725eaa38f1b20328c98924787d21137344da4340",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "However prior to FOBT or FIT",
+          "sha256": "104bfc15002b529fe2b46d7b5d43fa9d8a6941d320560357bab66fc28b452933"
+        }
+      ]
+    },
+    "study/11s/sentence/8cf5933cef50ba7d81bf@8cf5933cef50ba7d81bfcb602bdd0b449d6a921c70c4cfab25a34c3be4593201": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Harms of colorectal cancer screening Approximately",
+      "sha256": "7538a18744a506f56f719137d472b0882a074e47c03ee589bce3984d275a4d73",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "Colonoscopy is the standard work-up following",
+          "sha256": "b33b5eb28350abef9bca3fcf5fa67905006992e437e6241d7dbe6dcadbc6a7fc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Notably colorectal screening may have a",
+          "sha256": "f64e2a71552dde4bd3e8e71d59e79a22953d011ade08fd78cd1a7744b008ad0a"
+        }
+      ]
+    },
+    "study/11s/sentence/6369dda3394b2792419d@6369dda3394b2792419d41b9069612e462d297ffa42d859d019c53ac452c441b": {
+      "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "יש לשמור על רווח זמן של4",
+      "sha256": "316428d40176daf846e78e55d2f49bac9fee67d1b3b3d783d68382ba8d42aa00",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-influenza-vaccines-guide-360-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך החיסונים",
+          "sha256": "3b2941a007c0bb3a30d862cf7a8e6d0413a26ac1a5f2cd8b2668c1e6b58f3c1d"
+        }
+      ]
+    },
+    "study/11s/sentence/9d66c02ed19f3ca7b181@9d66c02ed19f3ca7b1810b42e202444949e813d2f508921f43c42d9c17dacc0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "However it should be remembered that",
+      "sha256": "accb99e70acc39d7023080f4dbff0dd8bf4a9fe3047e4ecc2d8519758bfbbd6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 160",
+          "firstSix": "If a person with dementia is",
+          "sha256": "e7e2094004a072140081497e10091a94ebadd5a222cdd17dbe7d5692c895f660"
+        }
+      ]
+    },
+    "study/11s/sentence/b1f203a2c50ac911dff5@b1f203a2c50ac911dff5909a8a70b7a19328ba881b81545263629e2d199e230a": {
+      "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These findings suggests that intensive SBP",
+      "sha256": "17cc8f1bc6dce2fd5db0df9727dc25448b8251fdf1dba59480c748945e18509d"
+    },
+    "study/11s/sentence/e560b510deeae6a9296a@e560b510deeae6a9296ad0d475105c66afd2fc003079425032034ee4a20655e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "Persons who would not want further",
+      "sha256": "dc2476bc9299cc735621444d725eaa38f1b20328c98924787d21137344da4340",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "However prior to FOBT or FIT",
+          "sha256": "104bfc15002b529fe2b46d7b5d43fa9d8a6941d320560357bab66fc28b452933"
+        }
+      ]
+    },
+    "study/11s/sentence/37e0b416d9b20dec5e4f@37e0b416d9b20dec5e4f51f3428d35f97c05f1545d10d733eb9d744715a48b20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "Diagnostic Testing for Older Adults The",
+      "sha256": "25ee4a3eebd5f738825d571601d620d353dcab915a94b3410137e6461711063b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 119",
+          "firstSix": "An affirmative answer is then considered",
+          "sha256": "c35c30af9c85a513b12458fa1bd332dbdce7e60d5244c12086891cd6c7c269d5"
+        }
+      ]
+    },
+    "study/11s/sentence/5b6e880a4af8ea596a37@5b6e880a4af8ea596a37dacbef8873ae86278b4183dcad50c65b0923bcd2220c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 158",
+      "firstSix": "Example Mammography has an expected time-to-benefit",
+      "sha256": "1eef9774b8a004b9696f7c9d0e26537e3cabcb8c5f5c5d028a4207ee818fee98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 170",
+          "firstSix": "Medications for asymptomatic conditions should be",
+          "sha256": "2d4ab3a9180b9c55179896491373bba90735d86249f4f5a3ed4223f10f02b67b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 158",
+          "firstSix": "Thus targeting is less important and",
+          "sha256": "5e8e656d06fd8a7c927228405102db2025a2524e72ce6d7e0209b4017251c904"
+        }
+      ]
+    },
+    "study/11s/row/10201adc4b31bbd968c6@878539f65b3b88b6e6da52e9b064a385c34b777ff0587b76bfe5e9fa3d87f342": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP recommends the two-dose RZV",
+      "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc",
+      "also": [
+        {
+          "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+          "locator": "section: Clinical Guidance",
+          "firstSix": "Following the first dose of RZV",
+          "sha256": "f38b5ef25d0a57ecee0a3cbc405dfdd961ed111eef14edb2fd6ceb3b4c842455"
+        }
+      ]
+    },
+    "study/11s/sentence/343f8b6b8b41cd14cc9b@343f8b6b8b41cd14cc9be511acc3f30872a1ed74b80087373d5f1c6e8dc0bd2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The two-dose recombinant zoster vaccination RZV",
+      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 61",
+          "firstSix": "This last trial also found an",
+          "sha256": "bc8cfc10d3661962eb7c99df12a3e65d11e8c0911ac76dbb905f6c81001a2844"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In comparison the one-dose live zoster",
+          "sha256": "4e5eeaaf4ca36f4b1cc5e947093d7e016c13b79b23b6d9735478cc12499765c6"
+        }
+      ]
+    },
+    "study/11s/row/a92e4bb1e7369320ff2b@1a9b7ec49c53116d859e04b8da6d3a368d85e7f2827e6d6a2711a04eeeb9987c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Current national guidelines suggest at least",
+      "sha256": "bacab8406373bbebeb99d42184eb3370c93ce065428541f19ef247c85af784b7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "The authors recommend that older adults",
+          "sha256": "5b1756df26ae90ef090969cbad5ccbd2f3744ceb6e770605e7b706fe890962b8"
+        }
+      ]
+    },
+    "study/11s/row/2c2ee95f3c2a1e058145@2afc5d0e5c1868289b24bf9528649729f85969db3dece984a57226a425600fc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 168",
+      "firstSix": "Nearly 15 of adults older than",
+      "sha256": "93c6d1775f31adf0bebc4cbdc181e1031e3fa131dcc6cae449cebf412e6abb78",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Dependent drinkers should be referred to",
+          "sha256": "b5159c806e37cde5d2dcb45d91440a5dee5b32c653a7b9eb4eade95f21ca083c"
+        }
+      ]
+    },
+    "study/11s/row/63043634e8635ae1bd52@3568b82129edb26792ce681ac52875a2d0dd261726a4f12af58d2b1f1c61fab2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The authors do not recommend routine",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The USPSTF and American Cancer Society",
+          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/11s/row/8cac11994b781878ba77@577efde371a2291d7d4ab87bfc34cc0ee97912509d4d223f3f7c7e4776197161": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "In summary the ACIP recommends that",
+      "sha256": "f51f000b769c984a17b6c2d8b3b07b8c670a48cf44bf738a5f997055cf7f1b80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "In addition adults older than age",
+          "sha256": "b9d2cae529843f6fdee2e5a829fc8419823de72e236b1ad76289eeb1af742e30"
+        }
+      ]
+    },
+    "study/11s/row/215517007393d00a4838@b8d1f59b98419523c21fea393a322d194a6ab6fd1dec392fe64c21386ac76297": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "איך בודקים בדיקה ראשונית תיעשה על",
+      "sha256": "c9a3bac8c1c8007f24ac3fdd32b961246e7f44fa4d1a7348ea33f476c17f0ad7"
+    },
+    "study/11s/row/10201adc4b31bbd968c6@c6823277cb9963ba504bf61829e566ff2a386be7a6ad744c0a201df3d8f0467c": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "הערה התרכיב מומלץ לשימוש בבני50 שנה",
+      "sha256": "501f77241558b521ca0963047384dfe905513e061b8c232b7afe579cba763760"
+    },
+    "study/11s/row/4adedc3e309d7f2b0e5d@a4f8a36262e0d3c909f80486c3481d5664646d1a1af556d2953ecc8714b825c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 406",
+      "firstSix": "Weight loss of 5 or more",
+      "sha256": "98bf514e734b56b3f3da37186bc94c7299d9f243c9f9c238061ff636407c4112",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 166",
+          "firstSix": "Prevention of malnutrition may require addressing",
+          "sha256": "1e155c25a26f8c2cec0adf3551dc229254d08b92e820d3d4c01acce930cc36a2"
+        }
+      ]
+    },
+    "study/11s/row/0d408695a69fa16e7284@d099583cb3f64ffe5db27a1684edda9e417e3a5032c716a1019c63b3d0a69ee7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Recommendations The USPSTF recommends colorectal cancer",
+      "sha256": "e410f76a643e091888ebb8bda3795465d7254be0b5f821135ac1e8de4ec05b75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The American Cancer Society recommends screening",
+          "sha256": "e0a6bc4e8babbda849ca4aca392375f8cc14dcd3f2dc7f9346051bd2bdfdb4f7"
+        },
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "מתי בודקים מגיל 50 ועד 75",
+          "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
+        }
+      ]
+    },
+    "study/11s/row/a63d873e4e1ebe75da9d@e03de49b8555a1814abf6d1fdfb13e72d96326ef7abafc55c380ee5cea2a4fd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Recommendations The US Preventive Services Task",
+      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 161",
+          "firstSix": "For healthy older women who have",
+          "sha256": "4765ab0694c9bc2a43b7bfb43dd9ea8188d03913db01d2e11e4ffff6331ad82f"
+        },
+        {
+          "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "מי מממן בדיקת ממוגרפיה נכללת במסגרת",
+          "sha256": "1af8fc9bfc043d8ef24c676aae5d5250387de7980669b9347fc12da9977a1405"
+        }
+      ]
+    },
+    "study/11s/row/ed565f48f71c7efc579c@9545ecdae940d349ddf71c7480fb0e349e0c50c914f5c37cf1421e30573231a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Patient Health Questionnaire 2-item or 9-item",
+      "sha256": "fe92e1e20d99350ec7774f73e1044917337873b4ebcd5f6a0a8ad8351dcf9aaf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "Clinicians can facilitate social connections by",
+          "sha256": "fbb9003f4944e6d4e62ffc2dfab5b79a45291956a391fc3924b3c15105d64ca5"
+        }
+      ]
     }
   },
   "corrections": {
@@ -603662,8 +605950,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-4022e7f03af5b3eaeb7ba769": {
-      "issue": "explanation-contrast",
-      "change": "a1ea65a8265e6cf10efd3de031d4444b8b665261d79e5a226034c135b07f6dcd"
+      "issue": "t16-2712/s11/mcq-4022e7f03af5b3eaeb7ba769",
+      "change": "87d5cc40e67af9419cafb0961c508f5a50a1d51313c8235e7866a797c715056d"
     },
     "question/mcq-402d18975029ef34145f3aba": {
       "issue": "explanation-contrast",
@@ -615890,8 +618178,8 @@
       "change": "adc61bec847468b1d43aa03301238d0823d2700c5e8a83e5e08caa73ec136728"
     },
     "question/mcq-b12477251a8488577c30c601": {
-      "issue": "explanation-contrast",
-      "change": "8ea8e57344701e65691ed310f0f1434f763eabdad5983a7df79893efdb35f7ae"
+      "issue": "t16-2712/s11/mcq-b12477251a8488577c30c601",
+      "change": "a1dda1ad0ba32831b59c9d28bfc6645839fb3ada21cedcad23b8e27f6ac10094"
     },
     "question/mcq-b1301f87c03da7628e080984": {
       "issue": "explanation-contrast",
@@ -630286,8 +632574,8 @@
       "change": "4646216a34f186f110ca3165b2d178e2350cb5135b72532d370b433ef7cace48"
     },
     "study/11s": {
-      "issue": "join-1070/11s",
-      "change": "6f6d5a5850a3ccb8793ea898393414fbf9568982a7ac00230e1fb4f4d8c66b86"
+      "issue": "t16-2712/s11/11s",
+      "change": "e0093443cd9c5710b868785debcb9a7924ad095489fedb5992ae382419c810de"
     },
     "study/12s": {
       "issue": "lost-facts-2612/12s",
