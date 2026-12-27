@@ -748,7 +748,6 @@ details.reader-long>summary bdi {
 .reading-tested-former:not(.reading-revealed-target),
 .reading-source-former:not(.reading-revealed-target){display:none!important}
 .reading-copy .reading-revealed-target {display:revert!important}
-:is(#copy,#cramBody) .reading-plain {font-weight:400}
 :is(#copy,#cramBody) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
 #copy .reading-section-footer:not(:has(>:is(.reading-sources,.reading-asked):not([hidden]))) {margin-block:0}
 :is(#copy,#cramBody) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
@@ -776,7 +775,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:0}
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
-body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}
 
 #copy .study-memory[data-reader-metadata="memory-aid"]:not(:has([data-marked])):not(.reading-revealed-target) {display:none}
 
@@ -1327,7 +1325,7 @@ body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#reade
 /* Share the tab row whenever Sections is the only reading action.
    A question return, notice or editor retains its own space. */
 body.reader-section-mode:has(#readerActions:not(.show-resume)>#edgeSections:not([hidden])):not(:has(
-  #readerActions .exam-return, dialog[open], :is(#readerUpdateButton,#readerUpdateProgress,#highlightEditor,#markBar):not([hidden]))) {
+  #readerActions .exam-return, dialog[open], :is(#highlightEditor,#markBar):not([hidden]))) {
   & #readerActions {
     box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0;
     padding-block:5px calc(6px + env(safe-area-inset-bottom,0px));
@@ -1450,8 +1448,7 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
    display:inline-block!important;box-sizing:border-box;align-content:center;
    min-inline-size:var(--control-hit-width);max-inline-size:100%;margin:0;padding:0;
    font:inherit;vertical-align:middle;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.16em;
-   /* A page link carries its label ("p. 823"); centred, any slack of its tap box splits evenly instead of opening a gap before it. */
-   &.mcq-ref-page {text-align:center}
+   &.mcq-ref-page {text-align:end}
    &:is(.mcq-ref-links a) {text-align:end}
  }
  #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row {display:flex;align-items:center;min-block-size:44px}
@@ -2066,13 +2063,6 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
     font:700 var(--small-size)/var(--small-line) var(--reading);
     & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
-  & .table-actions {float:inline-end;display:flex;margin:0;margin-inline-start:8px;gap:0}
-  & .table-actions button {
-    display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;
-    color:var(--blue);border:0;background:none;box-shadow:none;
-  }
-  & .table-actions svg {width:16px;height:16px}
-  & .table-actions [aria-pressed=true] svg {fill:var(--next)}
   & > :is(img,svg):not([hidden]) {display:block;max-width:100%;height:auto;margin:0 auto;border-radius:var(--radius)}
   & > figcaption {display:block;margin:12px 0 0;text-align:start;font:400 13px/19px var(--reading);color:var(--muted)}
   & .reading-media-footer {display:flex;flex-wrap:wrap;gap:0 16px;margin-top:4px}
@@ -2222,10 +2212,9 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 
 #copy .reading-table-title.reading-actions-only .reading-table-subject {display:none}
 #copy .reading-table-title.reading-actions-only {min-height:36px}
-#copy.reading-copy h2.heading-beside-actions {margin-block-end:0}
-#copy h2.heading-beside-actions + .table-wrap {margin-block-start:0}
-#copy h2.heading-beside-actions + .table-wrap > .reading-actions-only {margin-block:-50px 16px;pointer-events:none}
-#copy h2.heading-beside-actions + .table-wrap > .reading-actions-only button {pointer-events:auto}
+#copy.reading-copy .heading-beside-actions {display:flow-root;margin-block-end:4px}
+#copy .heading-beside-actions + .table-wrap {margin-block-start:0}
+#copy .heading-beside-actions + .table-wrap > .reading-actions-only[hidden] {display:none}
 #copy table.visual-grid[data-grouped-rows] :is(td,th)[hidden] {display:none!important}
 #copy table.visual-grid[data-grouped-rows] tr[data-group-band] td {font-weight:700;background:var(--table-head);color:var(--title)}
 
@@ -2360,6 +2349,24 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
   #copy :is(h2, h3, h4) {break-after:avoid}
   #copy :is(tr, .mistake-trap, .memory-hook) {break-inside:avoid}
 }
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) :is(.reading-table-frame:not([hidden]),.heading-beside-actions) {
+  & .table-actions {float:inline-end;display:flex;margin:0;margin-inline-start:8px;gap:0}
+  & .table-actions button {
+    display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;
+    color:var(--blue);border:0;background:none;box-shadow:none;
+  }
+  & .table-actions svg {width:16px;height:16px}
+  & .table-actions [aria-pressed=true] svg {fill:var(--next)}
+}
+
+.reader-section-link .section-exam-count {margin-inline-start:auto;padding-inline:5px;color:var(--accent);font-size:var(--type-label);font-weight:600}
+#copy .study-question-row:has(+.study-question-row){margin-block-end:0}
+#copy .study-question-row + .study-question-row {margin-block-start:0;border-block-start:0}
+#copy .related-article-questions {border-inline-start:2px solid var(--line);padding-inline-start:10px;margin-block-end:var(--prose-gap)}
+#copy .related-article-questions > p {margin-block:0}
+
+#copy .wound-detail:not(:has([data-marked],[data-mark-key])):not(.reading-revealed-target) {display:none}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {

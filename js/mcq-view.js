@@ -1180,7 +1180,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
          // Prev inspects the last answer. Each next step has its own named action.
          HazzardSetComplete.mount(content,{title,
-           score:scored.length?(todayMode?'This set · ':'')+result.right+' / '+result.total+' right':'',
+           score:scored.length?(todayMode?'Today, new and review · ':'')+result.right+' / '+result.total+' right':'',
            notes:nextNote,steps,below:leftNote+reading+misses,bar:!!list.length,kind:todayMode?'today-complete':''});
          const missList=content.querySelector('.practice-missed-list');
          if(missList){
@@ -1494,7 +1494,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!chosen.length)return;
       // The device keeps one timed paper. Starting another removes access to the old one.
       const previous=readPaper()?.paper;
-      if(previous&&(previous.finished||testAnswerCount(previous)||Object.keys(previous.crossed||{}).length)&&!window.confirm(previous.finished?
+      if(previous&&!window.confirm(previous.finished?
         'Replace the last test result? Your graded answers will stay in Progress.':
         'Discard the unfinished test and start a new one? Its answers and remaining time will be lost.'))return;
       settings.length=chosen.length;

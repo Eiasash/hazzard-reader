@@ -277,6 +277,13 @@ function layOutReadableBlocks(root,{book=false}={}){
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
       for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
     }
+    // Label transitions remain part of their original passage and mark.
+    if(!book&&block.closest('.study-current-practice,.reader-guidance')&&!block.querySelector('p,li,.reader-guidance')){
+      for(const part of text.matchAll(/(?:^|[.!?;]\s+)(?:Exam|Now|In Israel|לבחינה|כיום|בישראל):/giu)){
+        const at=part.index+part[0].search(/[\p{L}]/u);
+        if(at&&!edges.has(at)&&text.slice(0,at).trim()&&safe(at)){edges.add(at);cuts.set(at,'paragraph');}
+      }
+    }
     const bounds=[...edges].sort((a,b)=>a-b),lines=readableLineCount(block);
     for(let i=1;i<bounds.length;i++){
       const start=bounds[i-1],end=bounds[i];

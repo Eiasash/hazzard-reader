@@ -347,11 +347,14 @@ function* restoreHighlightSteps(){
       if(!res.placed)unplacedRanges.push({id,...m});
       yield;
     }
+    for(const end of host.copy.querySelectorAll('[data-noted]'))end.removeAttribute('data-noted');
     for(const node of host.copy.querySelectorAll('[data-mark-key]')){
       node.removeAttribute('data-mark-key');node.removeAttribute('data-point');node.removeAttribute('data-point-ink');node.removeAttribute('tabindex');node.removeAttribute('role');
     }
     for(const {kind,id,mark} of bookItems(saved)){
-      const node=unitParts(id).find(n=>n.textContent.trim()&&!n.closest('[data-reader-metadata],.exam-page-badge'));
+      const parts=unitParts(id).filter(n=>n.textContent.trim()&&!n.closest('[data-reader-metadata],.exam-page-badge'));
+      const node=parts[0];
+      if(mark.note?.trim()&&node)parts.at(-1).dataset.noted=id;
       if(node){node.dataset.markKey=id;node.tabIndex=0;node.setAttribute('role','button');if(mark.number){node.dataset.point=mark.number;node.dataset.pointInk=mark.colour;}}
       yield;
     }
@@ -580,7 +583,7 @@ function showNumberHint(message,action){
   numberHint.hidden=false;placeUndo();
 }
 function syncNumbering(){
-  if(host.erasing){showNumberHint('Drag over highlights to erase them','Cancel');return;}
+  if(host.erasing){showNumberHint('Hold, then drag over highlights to erase them','Cancel');return;}
   if(!numbering){numberHint.hidden=true;placeUndo();return;}
   const root=numbering.kind==='answer'?document.querySelector('.mcq-question[data-mark-prompt],.mcq-explanation'):host.copy;
   const shown=numbering.ids.map(id=>root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')).filter(node=>node?.getClientRects().length);
@@ -882,6 +885,10 @@ function modifyMark(fields){
       const prior=host.noteDrafts.get(key)?.prior || structuredClone(mark);
       host.noteDrafts.set(key,{kind,id,storageKey,note:fields.note,prior,at:Date.now()});
       activeMark.mark={...mark,note:fields.note};
+      if(kind!=='answer'){
+        const end=unitParts(id).findLast(n=>n.textContent.trim()&&!n.closest('[data-reader-metadata],.exam-page-badge'));
+        if(end){if(fields.note.trim())end.dataset.noted=id;else delete end.dataset.noted;}
+      }
       clearTimeout(host.pendingNoteTimer);host.pendingNoteTimer=setTimeout(saveHighlightNote,200);
       return;
     }

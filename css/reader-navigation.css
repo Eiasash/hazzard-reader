@@ -34,7 +34,7 @@ body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#reade
 /* Share the tab row whenever Sections is the only reading action.
    A question return, notice or editor retains its own space. */
 body.reader-section-mode:has(#readerActions:not(.show-resume)>#edgeSections:not([hidden])):not(:has(
-  #readerActions .exam-return, dialog[open], :is(#readerUpdateButton,#readerUpdateProgress,#highlightEditor,#markBar):not([hidden]))) {
+  #readerActions .exam-return, dialog[open], :is(#highlightEditor,#markBar):not([hidden]))) {
   & #readerActions {
     box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0;
     padding-block:5px calc(6px + env(safe-area-inset-bottom,0px));
@@ -157,8 +157,7 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
    display:inline-block!important;box-sizing:border-box;align-content:center;
    min-inline-size:var(--control-hit-width);max-inline-size:100%;margin:0;padding:0;
    font:inherit;vertical-align:middle;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.16em;
-   /* A page link carries its label ("p. 823"); centred, any slack of its tap box splits evenly instead of opening a gap before it. */
-   &.mcq-ref-page {text-align:center}
+   &.mcq-ref-page {text-align:end}
    &:is(.mcq-ref-links a) {text-align:end}
  }
  #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row {display:flex;align-items:center;min-block-size:44px}

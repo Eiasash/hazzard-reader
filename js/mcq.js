@@ -1392,12 +1392,16 @@ window.HazzardMCQ = (() => {
   }
   function unanswered(rows,answers,questionOf=row=>row){
     const grades=answers??readStore().answers;
-    return rows.filter(row=>{
+    const cancelled=[];
+    const fresh=rows.filter(row=>{
       const item=questionOf(row),q=typeof item==='string'?{id:item}:item;
       const id=currentId(q.id);
       const a=grades instanceof Map?grades.get(id):grades[id];
-      return !answered(q,a);
+      if(answered(q,a))return false;
+      if(q.kind==='past'&&q.o?.length&&q.accepted?.length===q.o.length){cancelled.push(row);return false;}
+      return true;
     });
+    return fresh.concat(cancelled);
   }
   const noMatches='No questions match these filters.';
   // Standalone yes/no filter for question menus without a directory. A paper or test has its own Unanswered slots,
@@ -1649,7 +1653,7 @@ window.HazzardMCQ = (() => {
   function dailyScore(counts){
     // A damaged history should not prevent the completed set itself from opening.
     if(counts===undefined)try{counts=answeredToday();}catch{return '';}
-    return counts?.new?counts.firstRight+' / '+counts.new+' right first try':'';
+    return counts?.new?counts.firstRight+' / '+counts.new+' right on new questions today':'';
   }
   function attemptsLabel({answered:n,new:fresh,reviews}){
     return 'All practice today · '+n+(n===1?' attempt':' attempts')+' · '+fresh+' new, '+reviews+(reviews===1?' review':' reviews');

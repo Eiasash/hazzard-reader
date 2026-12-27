@@ -1177,10 +1177,7 @@ function handleTab(button){
   const tab=button.dataset.tab;
   if(!Object.hasOwn(tabRoots,tab))return;
   const currentTab=activeTab();
-  for(const item of appTabs.querySelectorAll('[data-tab]')){
-    if(item===button)item.setAttribute('aria-current','page');
-    else item.removeAttribute('aria-current');
-  }
+  // syncTabs paints the destination only once the route really changes.
   // Every tab returns to the last screen open in it (same chapter, view and scroll; same question set, question
   // and answer state; same Settings panel). The tab already open goes to its top level.
   if(tab==='practice'&&currentTab===tab&&router.finishedSet()){router.returnTo(tabRoots[tab]);return;}
@@ -2693,6 +2690,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   launchParams=url.searchParams;
   const tab=launchParams.get('tab'),settings=launchParams.get('debug')==='1',hub=launchParams.get('practice')==='1';
   const stats=launchParams.get('stats')==='1';opensOnHome=settings||!!tab||hub||launchParams.get('home')==='1';
+  if(launchParams.has('panel')&&!launchParams.has('chapter')&&!stats)opensOnHome=true;
   let routeChapter=launchParams.get('chapter')||(!opensOnHome&&!stats&&launchParams.has('q')?'bank':'home');
   if(!stats&&!settings&&!hub&&!Object.hasOwn(tabDestinations,tab)&&!launchParams.has('panel')&&(routeChapter==='home'||!['bank','mock','drugs'].includes(routeChapter)&&!manifestChapters.some(c=>String(c.number)===routeChapter)&&(manifestLoaded||!/^\d+s?$/.test(routeChapter))&&!['laws','law','articles'].includes(routeChapter))){
     if(routeChapter!=='home'){useHome();HazzardScreenResume.keep({},url);}

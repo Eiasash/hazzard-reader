@@ -397,6 +397,7 @@ window.HazzardScreenResume = (() => {
     delete state.hazzardPreviousURL;delete state.hazzardDepth;delete state.hazzardTabReturn;delete state.hazzardTrail;
     if(snapshot.readingAnchor)state.hazzardReadingAnchor=snapshot.readingAnchor;
     const visit={href:location.pathname+location.search+location.hash,state,snapshot,y:snapshot.windowY,inner:snapshot.surfaceY};
+    if(name==='practice'&&HazzardRouter.finishedSet())visit.finishedOn=HazzardReview.day();
     visits[name]=visit;
     if(rememberNext)visits.bonus=visit;
     // An older window leaving Settings must never overwrite another window's Next set.
@@ -464,7 +465,14 @@ window.HazzardScreenResume = (() => {
     drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
     rememberTab,restoreScroll,
-    tabVisit(name){return visits[name];},
+    tabVisit(name){
+      const visit=visits[name];
+      if(name==='practice'&&visit&&!visit.state?.hazzardExamReview){
+        if(visit.finishedOn&&visit.finishedOn!==HazzardReview.day())return null;
+        if(!visit.finishedOn&&(visit.snapshot?.mcq?.simulationResult||visit.state?.hazzardExamResults))return null;
+      }
+      return visit;
+    },
     lastScreen(){return HazzardStorage.launchValue||localStorage.getItem(last);},
     rememberScreen(record){
       let raw=JSON.stringify(record);

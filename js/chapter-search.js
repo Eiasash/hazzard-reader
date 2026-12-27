@@ -279,6 +279,7 @@ function renderLibraryHits(rows,host,groups,preferredChapter,word){
     function priority(chapter,hits){
       if(chapter==='drugs')return 4;
       if(hits.every(row=>row.source==='Question'))return 0;
+      if(hits.some(row=>row.focused&&studyView(row)))return 3.5;
       if(chapter===preferredChapter)return 3;
       return hits.some(studyView)?2:1;
     }
@@ -377,16 +378,39 @@ async function searchChapters(groups,trial){
    const selected=context.length===1&&term.phrases.length>1?context[0]:null;
    if(selected)preferredChapter=selected.chapter;
    const within=selected?HazzardSearchTerms.compile(term.phrases.filter((_,i)=>i!==selected.i).join(' ')):null;
+   // A dose, a laboratory interval and an instruction can occupy separate
+   // blocks. Require a subject in the heading, row or preceding line. Open
+   // and mark the words in the answer itself, never a fabricated excerpt.
+   const askDose=/(?:^|\s)(?:dose|dosage|dosing|מינון|מנת)(?:\s|$)/i.test(query);
+   const subject=term.phrases.filter((_,i)=>i!==selected?.i).filter(x=>!/^(?:dose|dosing|dosage|מינון|מנת)$/i.test(x)).join(' ');
+   const drug=askDose&&subject?HazzardSearchTerms.compile(subject):null;
+   const correction=/\bcorrect(?:ion|ing)?\b/i.test(query)&&selected;
+   const value=/\binr\s+(\d+(?:\.\d+)?)(?![\d.])/i.exec(query);
+   const topic=selected?HazzardSearchTerms.compile(term.phrases[selected.i]):null;
+   const decision=(text,nearby,title,local)=>{
+     let found;
+     if(value){
+       const interval=/\bINR\s+(\d+(?:\.\d+)?)\s*(?:to|[-–])\s*(\d+(?:\.\d+)?)/i.exec(text);
+       if(interval&&+interval[1]<=+value[1]&&+value[1]<=+interval[2])found=interval;
+     }
+     if(drug&&(!selected||local)&&drug.match(title+' '+text,false,false))
+       found=/\b\d+(?:\.\d+)?(?:[-–]\d+(?:\.\d+)?)?\s*(?:mg|mcg|µg|micrograms?|units?)\b/i.exec(text);
+     if(correction&&local&&topic.match(nearby,false,false)&&/sodium|correction/i.test(text))
+       found=/(?:rise|raise|correct(?:ion)?)[^.]{1,60}\b24 hours/i.exec(text);
+     if(found)return {at:found.index,term:found[0],length:found[0].length,focused:true,guess:'name'};
+     return null;
+   };
    const match=(text,title)=>term.match(text,title),rows=[],seen=new Set(),problems=[];
    const bookOrder=(a,b)=>Number(!/^\d+$/.test(a))-Number(!/^\d+$/.test(b))||String(a).localeCompare(String(b),'en',{numeric:true});
    const isLead=row=>!row.heading&&(row.hit.at===0&&row.hit.length===row.text.length||
      row.hit.at<48&&/^[^.:]{1,70}:/.test(row.text)&&row.hit.at<row.text.indexOf(':'));
-   const sourceOrder=row=>row.source==='Medicine'?-1:row.source==='Question'?4:row.titleMatch?0:
+   const sourceOrder=row=>row.source==='Medicine'?-1:row.citation?5:row.source==='Question'?4:row.focused&&row.source!=='Book'?(row.view==='Revision'?-0.9:row.source==='Table'?-0.5:-0.7):row.titleMatch?0:
       ['Summary','Revision'].includes(row.view||row.source)?(isLead(row)?0.5:1):2;
    const relevance=row=>row.titleMatch?-1:row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
    const examRank=id=>examYieldRank.get(String(id))??9999;
    // Within a reading view, exact wording precedes spelling suggestions.
-   const compare=(a,b)=>sourceOrder(a)-sourceOrder(b)||Number(!!a.hit.guess)-Number(!!b.hit.guess)||relevance(a)-relevance(b)||Number(!!b.exam)-Number(!!a.exam)||examRank(a.chapter)-examRank(b.chapter)||
+   const compare=(a,b)=>sourceOrder(a)-sourceOrder(b)||
+       (a.focused&&b.focused?Number(a.source==='Book')-Number(b.source==='Book')||Number(b.view==='Revision')-Number(a.view==='Revision'):0)||Number(!!a.hit.guess)-Number(!!b.hit.guess)||relevance(a)-relevance(b)||Number(!!b.exam)-Number(!!a.exam)||examRank(a.chapter)-examRank(b.chapter)||
        bookOrder(a.chapter,b.chapter)||a.href.localeCompare(b.href);
    // The first matches are listed at once. Until every part is read the line says Searching with the count so far, so a
    // count without that word is always the final one.
@@ -406,6 +430,7 @@ async function searchChapters(groups,trial){
   const add=row=>{
     const key=[row.chapter,row.href,row.source].join('\0');
     if(seen.has(key))return;
+    row.citation=/^(?:sources?|references?|adapted from|reproduced (?:from|with)|מקורות)\s*[:·]|\bet al\.\s|\bdoi:\s*/i.test(row.text);
     seen.add(key);rows.push(row);
   };
   const place=entry=>{
@@ -456,6 +481,7 @@ async function searchChapters(groups,trial){
    }
    // A medicine by its name or an Israeli brand opens in Medicines, unless a chapter title answers the word.
    const addMedicine=async slip=>{
+     if(askDose&&subject&&/\bdose\b/i.test(query))return;
      const medicine=await HazzardSearchTerms.medicine(query,slip).catch(()=>null);
      if(medicine&&ticket===searchTicket)add({chapter:'drugs',label:'Medicines',text:medicine.label,titleMatch:true,hit:{at:0,length:medicine.label.length,exact:true,guess:medicine.guessed?'spelling':undefined},heading:true,source:'Medicine',href:'?chapter=drugs&drug='+encodeURIComponent(medicine.id)});
    };
@@ -472,7 +498,8 @@ async function searchChapters(groups,trial){
        const visited=new Set();
        const run=async partial=>{
          if(!partial)visited.clear();
-         const ids=await (partial?index.inside(term.keys[0]?.word):index.parts(within&&index===readingIndex?[...term.keys,...within.keys]:term.keys));
+         const extra=index===readingIndex?(value?HazzardSearchTerms.compile('INR'):drug||topic):null;
+         const ids=await (partial?index.inside(term.keys[0]?.word):index.parts(extra?[...term.keys,...extra.keys,...(within?.keys||[])]:term.keys));
          const consume=async()=>{
            let slice=performance.now();
            while(ticket===searchTicket&&ids.length){
@@ -509,11 +536,16 @@ async function searchChapters(groups,trial){
         const tableInfo=tableByBlock.get(i);
         const direct=match(original,heading);
         const inChapter=within&&info.chapter===selected.chapter&&!question;
-        const hit=direct&&!direct.partial?direct:inChapter?within.match(original,heading,false)||direct:direct;
+        const contextMatch=summary&&!question&&(value||drug||correction)?
+          decision(original,blocks[i-1]||'',tableInfo?.rowNames?.[i]||blocks[i-1]||'',inChapter):null;
+        const topicHit=summary&&inChapter&&heading&&topic.match(original,true,false);
+        if(topicHit&&topicHit.term?.includes(' ')&&direct)direct.focused=true;
+        const hit=contextMatch||direct&&!direct.partial&&direct||inChapter&&within.match(original,heading,false)||
+          (topicHit&&topicHit.term?.includes(' ')&&{...topicHit,focused:true,guess:'name'})||direct;
         if(!hit)continue;
         if(tableInfo){
           const previous=tableHits.get(tableInfo);
-          if(!previous||previous.partial&&!hit.partial||!previous.exact&&hit.exact||previous.guess&&!hit.guess&&!hit.partial)tableHits.set(tableInfo,{...hit,index:i});
+          if(!previous||!previous.focused&&(hit.focused||previous.partial&&!hit.partial||!previous.exact&&hit.exact||previous.guess&&!hit.guess&&!hit.partial))tableHits.set(tableInfo,{...hit,index:i});
           continue;
         }
         const text=cleanSearchSnippet(original);
@@ -521,7 +553,7 @@ async function searchChapters(groups,trial){
         found.add(text);
         const view=viewFor(i);
         const cleanedHit=text===original?hit:match(text,heading);
-        add({...info,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
+        add({...info,focused:hit.focused,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
           source:table?'Table':question?'Question':view,href:passage(id,view,original,hit)});
       }
       for(const [table,hit] of tableHits){
@@ -530,7 +562,7 @@ async function searchChapters(groups,trial){
         const view=viewFor(hit.index);
         const caption=kinds[hit.index]==='table-title';
         const text=cleanSearchSnippet(blocks[hit.index]),shownHit=match(text,caption)||hit;
-        add({...info,text,hit:shownHit,rowName:!caption?table.rowNames?.[hit.index]||'':'',
+        add({...info,text,focused:hit.focused,hit:shownHit,rowName:!caption?table.rowNames?.[hit.index]||'':'',
           heading:caption,number:true,source:view==='Revision'?view:'Table',
           href:passage(id,view,blocks[hit.index],hit),tableCaption:caption,view});
       }

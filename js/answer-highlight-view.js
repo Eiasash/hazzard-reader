@@ -140,6 +140,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       const spans=bridge().wrapIndexRange(ix,match.start,match.end,m.id,m.colour,pieces);
       for(const span of spans)span.dataset.answerHighlight=m.id;
       if(spans.length){
+        if(m.note?.trim())spans.at(-1).dataset.noted=m.id;
         spans[0].dataset.markKey=m.id;
         if(!spans[0].closest('button')){spans[0].tabIndex=0;spans[0].setAttribute('role','button');}
         if(m.number){spans[0].dataset.point=m.number;spans[0].dataset.pointInk=m.colour;}}

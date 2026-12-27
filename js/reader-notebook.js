@@ -501,6 +501,7 @@ window.HazzardCreateNotebook=reader=>{
     if(highlight){
       body.classList.add('nb-highlight');
       body.dataset.colour=m.colour;
+      if(markColours.includes(m.colour))body.style.setProperty('--nb-ink',m.colour==='green'?'var(--wrong)':'var(--hl-'+m.colour+')');
       if(markColours.includes(m.colour))body.title=colourLabel(m.colour);
     }
     const href=destination(r);
@@ -516,7 +517,9 @@ window.HazzardCreateNotebook=reader=>{
     }else link.classList.add('nb-quote');
     const line=el('span','nb-line');line.dir='auto';
     if(highlight){
-      const context=order==='recent'?{quote:m.text}:r.context||savedContext(m,[m]);
+      const short=!/\s/u.test(m.text.trim());
+      const context=order==='recent'&&!short?{quote:m.text}:r.context||savedContext(m,[m]);
+      if(short)line.classList.add('nb-fragment');
       const original=r.unplaced?m.text:context.quote||m.text;
       const quote=el('span','nb-quote-text');
       let offset=0;
@@ -585,7 +588,8 @@ window.HazzardCreateNotebook=reader=>{
         if(!s.heading){appendRows(wrap,s.items);continue;}
         const fold=el('details','nb-reading-section');
         fold.id=box.id+'-'+view+'-'+encodeURIComponent(s.items[0].qid||s.heading);
-        fold.append(groupHeading(s.heading,s.items.length));
+        const heading=view==='Book'&&/^summary$/i.test(s.heading.trim())?'Book summary':s.heading;
+        fold.append(groupHeading(heading,s.items.length));
         appendRows(fold,s.items);wrap.append(fold);
         fold.open=openSections.has(fold.id)||searching||count<=8||sections.length===1;
       }
@@ -770,6 +774,11 @@ window.HazzardCreateNotebook=reader=>{
     const total=visible.reduce((n,v)=>n+v.records.length,0);
     host.replaceChildren(...boxes.map(b=>b.box));
     status.textContent=query?HazzardSearchTerms.resultLine(total?HazzardSearchTerms.countFor(total+(total===1?' match':' matches'),layout):''):'';
+    if(mode==='places'&&!query){
+      status.replaceChildren('For saved questions, open ');
+      const link=el('a','','Questions · Only saved');
+      link.href='?chapter=bank&browse=1&onlySaved=1';status.append(link);
+    }
     status.hidden=!status.textContent;
     empty.hidden=!!total;
     if(query)window.HazzardDebug?.study?.matches(search,total);

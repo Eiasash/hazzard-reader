@@ -417,3 +417,9 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 :is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}
 
 #tableViewer .table-versions:not([hidden]) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+
+/* The note sign belongs to the final word and never changes the line box. */
+:is(#copy,.mcq-explanation) [data-noted]::after {
+  content:"✎";display:inline;font:700 .78em/0 var(--ui);vertical-align:.32em;
+  margin-inline-start:2px;white-space:nowrap;color:var(--accent);text-decoration:none
+}

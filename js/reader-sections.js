@@ -282,6 +282,13 @@ window.HazzardSections = (() => {
        button.className = 'reader-section-link';
        button.setAttribute('aria-label','Jump to '+row.title);
       button.replaceChildren(name);
+      if(row.exams?.size){
+        const count=document.createElement('small');
+        count.className='section-exam-count';count.dir='ltr';
+        count.textContent=String(row.exams.size);
+        button.append(count);
+        button.setAttribute('aria-label',button.getAttribute('aria-label')+' · '+row.exams.size+' exam question'+(row.exams.size===1?'':'s'));
+      }
       item.className = row.level > 2 ? 'section-nested' : '';
       item.replaceChildren(button);
       items.push({row, item, button});
@@ -471,6 +478,21 @@ window.HazzardSections = (() => {
       return {heading,level,title,scope:heading.closest('details,section')};
     });
     const list = pane.querySelector('.rows');
+    // Count each linked paper question once per heading. A collapsed
+    // chapter section includes the questions in its subsections.
+    if(/^\d+$/.test(chapter)){
+      const parents=[],byHeading=new Map(rows.map(row=>[row.heading,row]));
+      for(const el of copy.querySelectorAll('h1,h2,h3,h4,h5,h6,summary,[data-exam-ids]')){
+        const row=byHeading.get(el);
+        if(row){
+          while(parents.length&&parents.at(-1).level>=row.level)parents.pop();
+          parents.push(row);
+        }
+        const ids=el.dataset.examIds;
+        if(ids)for(const id of ids.split(/[,\s]+/))if(id.startsWith('mcq-'))
+          for(const parent of parents)(parent.exams ||= new Set()).add(id);
+      }
+    }
     loadGroupState(chapter, title);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
@@ -559,7 +581,14 @@ window.HazzardSections = (() => {
       frame=0;if(!copy.isConnected||scroll.inert)return;
       offsets();
       const top=scroll.scrollTop+readingTopEdge()-scroll.getBoundingClientRect().top;
-      const selected=cachedOffsets[sectionAt(cachedOffsets,top)]?.row;
+      // Follow the section occupying the largest part of the actual reading area.
+      const bottom=scroll.scrollTop+scroll.clientHeight;
+      let activeIndex=sectionAt(cachedOffsets,top),most=0;
+      for(let i=activeIndex;i<cachedOffsets.length&&cachedOffsets[i].top<bottom;i++){
+        const depth=Math.min(bottom,cachedOffsets[i+1]?.top??bottom)-Math.max(top,cachedOffsets[i].top);
+        if(depth>most){most=depth;activeIndex=i;}
+      }
+      const selected=cachedOffsets[activeIndex]?.row;
       const active=selected?.title;
       const headingId=selected?.heading?.id||null;
       if(headingId!==activeHeadingId)markActiveButtons(headingId);

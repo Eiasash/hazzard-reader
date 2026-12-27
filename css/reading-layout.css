@@ -28,7 +28,6 @@ details.reader-long>summary bdi {
 .reading-tested-former:not(.reading-revealed-target),
 .reading-source-former:not(.reading-revealed-target){display:none!important}
 .reading-copy .reading-revealed-target {display:revert!important}
-:is(#copy,#cramBody) .reading-plain {font-weight:400}
 :is(#copy,#cramBody) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
 #copy .reading-section-footer:not(:has(>:is(.reading-sources,.reading-asked):not([hidden]))) {margin-block:0}
 :is(#copy,#cramBody) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
@@ -56,7 +55,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:0}
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
-body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}
 
 #copy .study-memory[data-reader-metadata="memory-aid"]:not(:has([data-marked])):not(.reading-revealed-target) {display:none}
 
