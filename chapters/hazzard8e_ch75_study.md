@@ -58,7 +58,7 @@ Angina with only moderate stenosis: look for coronary disease before you blame t
 
 **Now** the limits themselves already count as severe: 1.0 cm², 4 m/s and 40 mm Hg<span class="study-source-link"> (ACC/AHA, 2020)</span>.
 
-**When the numbers disagree:** a weak or small ventricle pumps little blood, so the gradient can stay below 40 although the stenosis is severe. Calcium above 2,000 units on CT in a man, or 1,200 in a woman, then proves it.
+**When the numbers disagree:** a weak or small ventricle pumps little blood, so the gradient can stay below 40 although the stenosis is severe. Calcium above 2,000 units on CT in a man, or 1,200 in a woman, then points to a severe stenosis. Above 3,000 or 1,600 this is very specific<span class="study-source-link"> (European guideline, 2025)</span>.
 
 The other way round, anemia, an overactive thyroid or a fistula can raise the gradient: treat that first and repeat the echo.
 
@@ -85,7 +85,7 @@ If he says that he feels well, a supervised **exercise test** can bring out symp
 
 After an abnormal test only 19% stay free of symptoms for 2 years, after a normal one 85%.
 
-**Repeat the echo:** severe once or twice a year, moderate every 1 to 2 years, mild every 3 to 5 years, and at once when symptoms come. **Now** a moderate stenosis with much calcium is seen at least once a year.
+**Repeat the echo:** severe once or twice a year, moderate every 1 to 2 years, mild every 3 to 5 years, and at once when symptoms come. **Now** a severe stenosis is seen at least every 6 months, and a moderate one with much calcium at least once a year<span class="study-source-link"> (European guideline, 2025)</span>.
 
 **What to tell him:** without symptoms he lives as long as others of his age, and sudden death is rare (below 1%). But within 5 years half of those with severe stenosis get symptoms.
 
@@ -137,7 +137,7 @@ A **mechanical valve needs warfarin for life**. No direct oral anticoagulant suc
 | **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one |
 | **Catheter valve (TAVR)** | Not in the table | Aspirin alone, 75 to 100 mg a day, for 12 months, and often longer. If he needs an anticoagulant, only that. |
 
-**Risk factors** are atrial fibrillation, an earlier embolus, a clotting disorder, and an ejection fraction below 30% (now below 35%).
+**Risk factors** in the book are atrial fibrillation, an earlier embolus, a clotting disorder, and an ejection fraction below 30%. **Now** a clotting disorder still counts, and so does an ejection fraction below 35%. A clot or embolus counts only within the last 12 months, and atrial fibrillation only together with a significant mitral stenosis<span class="study-source-link"> (European guideline, 2025)</span>.
 
 **INR 5 to 10:** hold warfarin.
 
@@ -278,7 +278,7 @@ After age 65, 90% of aortic stenosis comes from calcium on a normal valve with t
 | Antibiotic before dental work | Amoxicillin 2 g by mouth, 1 hour before. In penicillin allergy the exam answer is clindamycin 600 mg.<br>Cephalexin 2 g is the other choice. Now clindamycin is no longer advised. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2025</span> |
 | Penicillin allergy, current practice | Give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg, 30 to 60 minutes before.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC, 2023</span> |
 | Who needs endocarditis antibiotics | Prosthetic valve, prior endocarditis, transplant valve disease, complex congenital heart disease.<br>Before dental work that handles the gum or the root tip, or pierces the mucosa.<br>Not for native mitral stenosis or bronchoscopy. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2021</span> |
-| Mechanical valve anticoagulation | Lifelong warfarin, never a direct oral anticoagulant. Mitral INR 2.5 to 3.5, aortic 2 to 3.<br>The book adds aspirin 75 to 325 mg daily. Now aspirin only in selected patients. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a>, ESC/EACTS, 2025</span> · <span class="exam-chip">2025</span> |
+| Mechanical valve anticoagulation | Lifelong warfarin, never a direct oral anticoagulant. Mitral INR 2.5 to 3.5. Aortic 2 to 3, or 2.5 to 3.5 with a risk factor such as an ejection fraction below 30%.<br>The book adds aspirin 75 to 325 mg daily. Now aspirin only in selected patients. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a>, ESC/EACTS, 2025</span> · <span class="exam-chip">2025</span> |
 | Echo in silent aortic stenosis | Severe: once or twice a year.<br>Moderate: every 1 to 2 years. Mild: every 3 to 5 years. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
 | Angina with aortic stenosis | Angina occurs in two-thirds. Coronary artery disease may be the cause, though 40% have none that is significant. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a>, <a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2023</span> |
 | Bleeding in severe aortic stenosis | Platelet function is impaired, and 20% may have nosebleeds or bruises.<br>Heyde syndrome is bowel bleeding from angiodysplasia of the colon. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
