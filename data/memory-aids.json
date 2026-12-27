@@ -7610,7 +7610,7 @@
           {
             "title": "",
             "items": [
-              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first.",
+              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first, also above 32 °C if he is unstable or very old.",
               "Handle gently and avoid central lines, because cold hearts fibrillate easily.",
               "Trap: no chest compressions or pacemaker while the patient still has a heartbeat and breathes."
             ]
@@ -7680,7 +7680,7 @@
             "title": "",
             "items": [
               "Confusion on escitalopram with a very dilute urine means too much water, not inappropriate antidiuretic hormone. Asked in 2021.",
-              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless diuretics confound.",
+              "High urine osmolality means impaired free-water excretion. Urine sodium below 20 to 40 mmol/L points to hypovolemia, unless the urine is dilute or diuretics confound.",
               "SSRIs, small-cell lung cancer and head trauma cause inappropriate ADH without volume loss. Primary adrenal insufficiency causes hypovolemia that answers to saline."
             ]
           }
@@ -7703,7 +7703,7 @@
           {
             "title": "",
             "items": [
-              "For seizures or coma, treat immediately whatever the cause and cap the rise at no more than 8 millimoles per liter in 24 hours.",
+              "For seizures or coma, treat immediately whatever the cause and cap the rise at no more than 8 millimoles per liter in the first 24 hours.",
               "Check serum sodium frequently because restoring volume shuts off antidiuretic hormone, triggering rapid water diuresis and dangerous overcorrection."
             ]
           }
@@ -7744,7 +7744,7 @@
           {
             "title": "",
             "items": [
-              "Renin and aldosterone fall with age, so the kidney saves sodium too slowly during a loss.",
+              "With age renin rises less on standing and aldosterone tends to be lower, so the kidney saves sodium too slowly during a loss.",
               "Low pressure that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium."
             ]
           }
