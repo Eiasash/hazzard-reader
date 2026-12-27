@@ -208,6 +208,14 @@ Once testing confirms a decline that the patient, the family or the doctor notic
 
 A single strategic lacune may suffice, for example in the thalamus or basal ganglia, and so may one lacune with extensive white matter changes.
 
+**Fazekas score: white matter changes on the scan**
+
+| Score | What the scan shows | What it means |
+| --- | --- | --- |
+| **0–1** | Nothing, or single dots | Generally normal in aging |
+| **2** | Patches that run together | Can still be normal over age 70 |
+| **3** | Large areas that run together | Risk of cognitive and physical decline |
+
 </details>
 
 <details class="reading-extra reading-guide"><summary>Cognitive testing and independent function</summary>
@@ -237,6 +245,7 @@ For Alzheimer disease, **phosphorylated** tau or amyloid in spinal fluid or plas
 Vascular lesions are common incidental findings in cognitively healthy older people, and their severity relates only modestly to impairment.
 
 - **Signs of stroke** include hemiparesis, lower facial weakness, Babinski sign, visual field defect, pseudobulbar signs and limb ataxia.
+- **Urinary frequency** is not a criterion either: it is too nonspecific, like gait disturbance.
 - Multiple strokes may give a stepwise or fluctuating course.
 - The experts reached no consensus on a time limit after stroke (3 months 39%, 6 months 30%); beyond 3 months was kept as the most supported.
 - **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
@@ -250,7 +259,7 @@ Vascular lesions are common incidental findings in cognitively healthy older peo
 
 </details>
 
-<p class="section-sources">Sources: Sachdev et al., VasCog-2-WSO Criteria Consortium (JAMA Neurol 2025;82(11):1103–1112, pp. 1103–1109, Boxes 1–3, Table); Harrison 22e, p. 207</p>
+<p class="section-sources">Sources: Sachdev et al., VasCog-2-WSO Criteria Consortium (JAMA Neurol 2025;82(11):1103–1112, pp. 1103–1109, Boxes 1–3, Table); Harrison 22e, p. 207; Fazekas score: Italian consensus on MRI in dementia, 2022, Table 5</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6">Asked 2x · 2026</a></p>
 
 <h2 data-article-card="ima-article-iwg-2024">IWG 2024: Alzheimer disease as a clinical-biological construct</h2>
@@ -350,6 +359,7 @@ Independence is preserved at both stages. The test result separates them: still 
 - **Amyloid PET (florbetapir), read by eye:** sensitivity 96%, specificity 100% for moderate or frequent plaques at autopsy within 1 year.
 - **Blood tests:** accuracy from 60% to over 90%, depending on the assay. Plasma p-tau217 typically does better than the other plasma tests.
 - **Staging by fluids alone** (p-tau205, MTBR-tau243) is conceptual, not equivalent to PET.
+- **GFAP** (glial fibrillary acidic protein) in plasma or CSF shows reactive astrocytes, a sign of inflammation. It is not specific for AD either.
 
 ### Which blood test is good enough?
 
@@ -410,8 +420,9 @@ Still look for other causes of the symptoms: in old age, mixed disease is the ru
 
 - **Between the two cut-offs:** indeterminate, so test further.
 - **Head trauma or cardiac arrest** may raise p-tau for a time, so a sample soon after can mislead.
+- **Weak kidneys, some drugs and disorders of CSF flow** can alter plasma results.
 - **A recent brain infarct, head trauma or anoxia** raises total tau sharply, so the total tau/Aβ42 ratio can mislead. An abnormal amyloid PET still diagnoses AD.
-- **After anti-amyloid antibodies** a negative amyloid PET is not a cure: the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
+- **After anti-amyloid antibodies** a negative amyloid PET (treatment-related amyloid clearance, TRAC) is not a cure: the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
 
 </details>
 
@@ -683,9 +694,12 @@ Slow down the impulsive eater, often after right hemisphere stroke.
 
 ### Recovery after stroke
 
+**Functional Independence Measure (FIM):** 18 items, 13 motor and 5 cognitive. Each is scored from 1 (dependent) to 7 (independent), so the total runs from 18 to 126. What each level means: [Rehabilitation](?chapter=55).
+
 - **Best neurological recovery:** 95% of survivors within 11 weeks.
 - **Best daily function:** 95% of survivors within 12.5 weeks, with severe disability 16, very severe 17.
 - **Hemorrhagic against ischemic stroke** in rehabilitation: start lower (FIM 51 against 59), gain more (28 against 23.3 points) and end alike.
+- **The hand:** some finger extension and shoulder abduction on day 2 gives a 98% chance of some dexterity at 6 months. Without them it is 25%.
 
 **Limits:** Up to 5% keep recovering for up to one year. Age alone predicts recovery poorly.
 
@@ -826,8 +840,10 @@ Before treating, ask the proxy what the patient would want. Over 90% choose comf
 
 Hospice criteria (survival under 6 months) need **both**:
 
-- **Loss of independent walking** (stage 7c), with all losses from 6a. Not enough: bathing help (6b), few words (7a).
+- **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a).
 - **A complication in the past year:** aspiration pneumonia, upper urinary infection, septicemia, recurrent fever after antibiotics, multiple stage 3–4 pressure ulcers, or intake too low to sustain life.
+
+The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
 
 **In tube-fed patients**, that means albumin below 2.5 g/dL or weight loss over 10% in 6 months.
 
@@ -865,7 +881,7 @@ The site of the break, its displacement and the patient's condition choose the o
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-03f2d251e63e4dd9a8c4925b"><span>December 2021 Q60</span> Garden I: which operation?</a></p>
 
-**Internal fixation**, as for Garden II: both are nondisplaced. A basicervical or vertical line needs a sliding hip screw.
+**Internal fixation**, as for Garden II: both are nondisplaced. Garden III and IV are displaced. A basicervical or vertical line needs a sliding hip screw.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> Displaced femoral neck fracture?</a></p>
 
@@ -982,6 +998,27 @@ Before sending an old patient with severe aortic stenosis for a valve, ask what 
 
 **Exam:** the woman with neither (no symptoms, ejection fraction 55%) had no indication for a new valve.
 
+<details class="reading-extra reading-guide"><summary>What do grades such as I/B and 2a/B-NR mean?</summary>
+
+**The first part is how strong the advice is**
+
+| Advice | Europe | America |
+| --- | --- | --- |
+| **Recommended** | I | 1 |
+| **Should be considered,** or reasonable | IIa | 2a |
+| **May be considered:** weaker support | IIb | 2b |
+| **Not recommended:** no benefit, or harm | III | 3 |
+
+**The letter is how good the evidence is**
+
+- **A:** several randomized trials, or meta-analyses.
+- **B:** one randomized trial, or large nonrandomized studies. America writes B-R for randomized and B-NR for nonrandomized.
+- **C:** small studies, registries or the opinion of experts.
+
+<p class="section-sources">Sources: ESC 2021 heart failure guideline p. 3608, Tables 1 and 2 · AHA/ASA 2022, Table 1</p>
+
+</details>
+
 <details class="reading-extra reading-guide"><summary>Aortic stenosis · Which valve, and what the trials showed</summary>
 
 **Now:** if her procedural risk is low, Europe (2025) says to consider early replacement as an alternative to close follow-up, at least every 6 months.
@@ -1069,6 +1106,8 @@ The seven frailty indices are feeding, bathing, dressing, transferring, toiletin
 
 Both guidelines recommend surgery for symptomatic severe regurgitation regardless of left ventricular function. Europe excepts prohibitive surgical risk.
 
+**Severe, on the echo:** a jet at least 65% as wide as the outflow tract, a vena contracta (the jet at its narrowest) of at least 0.6 cm, a regurgitant volume of at least 60 mL a beat or a regurgitant fraction of at least 50%.
+
 **Severe aortic regurgitation without symptoms: when to operate**
 
 | Finding | Europe 2025 | America 2020 |
@@ -1077,6 +1116,8 @@ Both guidelines recommend surgery for symptomatic severe regurgitation regardles
 | **End-systolic size** | Diameter above 50 mm or 25 mm/m²: operate (I/B)<br>Above 22 mm/m², or volume above 45 mL/m², at low risk: may operate (IIb/B) | Diameter above 50 mm or 25 mm/m²: reasonable (2a/B-NR) |
 
 Use the number per square meter in small patients (body surface below 1.68 m²).
+
+**The ventricle is getting worse, but the ejection fraction is still above 55%:** at low risk America may operate when it falls to 55–60% on at least three echos, or when the end-diastolic diameter passes 65 mm (2b/B-NR).
 
 **Catheter valve:** in Europe it may be considered for symptoms when surgery is not possible and the anatomy fits (IIb/B). In isolated regurgitation America calls it harmful if the patient can have surgery (3/B-NR).
 
@@ -1088,6 +1129,8 @@ Use the number per square meter in small patients (body surface below 1.68 m²).
 
 Repair is preferred when it is likely to last: fewer die around the operation and long-term survival is better than with replacement. America says this for degenerative disease.
 
+**Severe, on the echo:** a vena contracta of at least 0.7 cm, a regurgitant volume of at least 60 mL a beat or a regurgitant fraction of at least 50%.
+
 **Severe primary mitral regurgitation: when to intervene**
 
 | Patient | Europe 2025 | America 2020 |
@@ -1098,6 +1141,8 @@ Repair is preferred when it is likely to last: fewer die around the operation an
 | **Symptoms, high surgical risk** | Suitable anatomy: consider a clip (edge-to-edge repair, IIa/B) | Class III or IV, favorable anatomy and life expectancy of at least 1 year: a clip is reasonable (2a/B-NR) |
 
 An ejection fraction of 60% is already low here: with this leak, normal is about 70%.
+
+**Class III** (New York Heart Association) means symptoms with less than ordinary activity, such as getting dressed. **Class IV** means symptoms at rest.
 
 **Europe's signs:**
 
@@ -1114,6 +1159,8 @@ With fewer than three, still consider surgery for that pulmonary pressure or for
 
 <details class="reading-extra reading-guide"><summary>Secondary mitral regurgitation · Who benefits from catheter repair?</summary>
 
+**Severe starts lower here:** an orifice of at least 30 mm² or a regurgitant volume of at least 45 mL a beat already worsens the outcome (Europe 2025).
+
 **Ventricular type (diseased left ventricle).** First give full heart failure treatment, with resynchronization if the ejection fraction is at most 35% and the QRS is wide. In about 40% the leak improves within 1 to 3 months. For very frail patients or those with limited life expectancy, drugs are the only option.
 
 If severe regurgitation and symptoms persist in a stable patient, Europe recommends a clip (edge-to-edge repair, I/A) and America calls it reasonable (2a/B-R). It lowers heart failure readmissions (hazard ratio 0.63 at 24 months) and improves quality of life, with no significant difference in deaths.
@@ -1121,7 +1168,7 @@ If severe regurgitation and symptoms persist in a stable patient, Europe recomme
 **Both ask for:**
 
 - Valve anatomy suitable for repair.
-- Symptoms of New York Heart Association class II or worse.
+- Symptoms of New York Heart Association class II or worse: ordinary activity brings fatigue, breathlessness, palpitations or angina.
 - Ejection fraction of 20–50%.
 - Left ventricular end-systolic diameter at most 70 mm.
 - Pulmonary artery systolic pressure at most 70 mm Hg.
@@ -1155,6 +1202,8 @@ With a mechanical valve the patient stays on warfarin, even with atrial fibrilla
 
 <details class="reading-extra reading-guide"><summary>Mechanical valves · How much anticoagulation?</summary>
 
+**Grades in brackets:** I or 1, recommended. IIa or 2a, should be considered. IIb or 2b, may be considered. III or 3, not recommended. The letter is the evidence, from A (strongest) to C.
+
 **INR target (range) for a mechanical valve**
 
 | Valve | Europe 2025 | America 2020 |
@@ -1166,6 +1215,10 @@ With a mechanical valve the patient stays on warfarin, even with atrial fibrilla
 
 A modern aortic valve with atrial fibrillation but no mitral stenosis: 2.5 in Europe, 3.0 in America.
 
+**On-X aortic valve, no added risk (America):** from three months after surgery an INR of 1.5–2.0 with aspirin 75–100 mg/day may be reasonable (2b/B-NR).
+
+**A major clot or embolus although the INR was adequate:** Europe says to consider a higher INR target or adding aspirin 75–100 mg/day (IIa/C).
+
 Do not add aspirin to warfarin by habit. It raised clinically relevant bleeding (odds ratio 1.50 against warfarin alone); Europe considers 75–100 mg/day in selected patients with symptomatic atherosclerotic disease at low bleeding risk.
 
 Without an anticoagulant, first-generation mitral valves clotted or sent emboli at 22% per year, aortic ones at 12%.
@@ -1176,7 +1229,7 @@ Without an anticoagulant, first-generation mitral valves clotted or sent emboli 
 - Before major surgery stop it at least four days ahead; bridge with heparin for a mitral or old valve or added risk. A modern aortic valve without added risk may need only 3–4 days and no bridging (IIb/B).
 - INR 4.5–10 without bleeding: pause warfarin; vitamin K adds no benefit. Above 10, give vitamin K 2–3 mg by mouth.
 
-<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 57, 59, 60 · ACC/AHA 2020 PDF pp. 71, 72</p>
+<p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 14, 57, 59, 60 · ACC/AHA 2020 PDF pp. 71, 72</p>
 
 </details>
 
@@ -1205,6 +1258,8 @@ Without an anticoagulant, first-generation mitral valves clotted or sent emboli 
 <details class="reading-extra reading-guide"><summary>Valve disease · When is the next echocardiogram?</summary>
 
 **Aortic stenosis without symptoms: the interval follows severity**
+
+By peak velocity (America 2020): mild is 2.0–2.9 m/s, moderate 3.0–3.9 m/s, severe at least 4 m/s.
 
 | Severity | Europe 2025: review | America 2020: echo |
 | --- | --- | --- |
@@ -1241,6 +1296,7 @@ In regurgitation America uses the same echo intervals as in aortic stenosis.
 - Disease of the patient's own valve alone is not on the list.
 - Amoxicillin 2 g by mouth once, 30–60 minutes before. Penicillin allergy: cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg. No cephalosporin after anaphylaxis, angioedema or urticaria.
 - No prophylaxis for transesophageal echo, gastroscopy, colonoscopy or cystoscopy without active infection.
+- All these patients also need good dental and skin hygiene, and strict asepsis in every invasive procedure (Europe).
 
 <p class="section-sources">Sources: ESC/EACTS 2025 PDF p. 64 · ACC/AHA 2020 PDF p. 11 · AHA wallet card 2026</p>
 

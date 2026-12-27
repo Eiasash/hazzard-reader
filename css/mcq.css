@@ -318,6 +318,11 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 #mcqViewport .mcq-explanation .answer-sources :is(span,bdi){display:inline;min-height:0;padding:0;font:inherit;color:inherit}
 
 #mcqViewport .mcq-explanation .mcq-option-explanation[dir="ltr"]{direction:ltr!important;text-align:left}
+/* A Hebrew choice reads from the right, with its letter beside it, as on the answer button. The English reason stays left. */
+#mcqViewport .mcq-explanation .letter-right{grid-template-columns:minmax(0,1fr) 25px}
+#mcqViewport .mcq-explanation .letter-right>.mcq-explanation-icon{order:1}
+#mcqViewport .mcq-explanation .letter-right :is(.mcq-option-lead,.mcq-option-tag){display:block;text-align:right}
+#mcqViewport .mcq-explanation .letter-right [data-reader-metadata="option-punctuation"]{display:none}
 #mcqViewport .mcq-explanation .mcq-option-explanation[dir="rtl"]{direction:rtl!important;text-align:right}
 
 #mcqViewport .mcq-explanation .answer-sources button{display:inline;min-width:0;min-height:0;border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:.16em;cursor:pointer}

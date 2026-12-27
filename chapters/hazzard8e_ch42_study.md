@@ -48,6 +48,13 @@ Fried **misses cognition**, often impaired in frailty. Its weight-loss criterion
 | All personal care, near life's end | **8**, very severe |
 | Perhaps nothing, but terminally ill | **9**, under 6 months to live, not otherwise severely frail<br>Here today's state counts.<br>7 in the book's old Table 42-3. |
 
+**The first four levels, before he needs daily help**
+
+- **1, very fit:** robust, active, energetic and among the fittest of his age.
+- **2, fit:** no symptoms of active disease, but less fit than level 1.
+- **3, managing well:** his illnesses are well controlled, but he does no regular activity beyond routine walking.
+- **4, vulnerable:** he does not depend on others for daily help, but symptoms often limit him.
+
 For levels 5 to 7, the help he needs decides.
 
 **Exam:** A patient confined to a wheelchair is level 7.
@@ -79,6 +86,9 @@ The **Clinical Frailty Scale** is the clinician’s overall impression.
 |---|---|---|
 | Only a telephone | **FRAIL**<span class="study-source-link"> (Morley, 2012)</span> | One point each, no grip test:<br>fatigue<br>cannot climb one flight of stairs<br>cannot walk one block<br>more than 5 illnesses<br>weight loss over 5%<br>**3 or more** is frail, 1 or 2 intermediate. |
 | Little time, no geriatric training | **Edmonton Frail Scale** | 0 to 17, higher is more frail. Nine domains include cognition (clock drawing), mobility (Timed Up and Go) and mood<span class="study-source-link"> (Rolfson, 2006)</span>. |
+| Only a questionnaire about age, health and function | **VES-13** (Vulnerable Elders Survey) | 0 to 10: age, self-rated health, physical function and daily activities.<br>**3 or more** is frail. |
+| A chair and a corridor | **Gill measure** | He walks 3 m and back quickly, and stands up from a chair.<br>Over 10 seconds, or he cannot stand up: moderately frail.<br>Both: severely frail. |
+| Only his daily function | **Brief Frailty Instrument** | Four levels, 0 to 3, by help with walking and daily activities, continence and cognition.<br>3 is the frailest: two or more of total dependence, incontinence of bowel and bladder, and dementia. |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p619">Hazzard pp. 619–623</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>, <a href="?chapter=8#p125">125</a>; Searle et al., BMC Geriatrics, 2008 (30–40 deficits); Morley et al., FRAIL scale, 2012; Rolfson et al., Edmonton Frail Scale, 2006; Goldstein et al., frailty tools in emergency care, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-427dd5d1617e80e5e1500067">Asked 1x · 2025</a></p>
@@ -100,6 +110,7 @@ Frailty is not disability: he may still be independent. Sarcopenia or multimorbi
 | **Cardiovascular disease** | Frailty is about **three times** more common. The frail more often have **subclinical** disease. | Assess frailty before a procedure. |
 | **Diabetes** | More common in the frail and prefrail, but which causes which is unknown. Insulin resistance predicts later frailty. The frail have **higher** glucose and insulin on a tolerance test. | Expect faster loss of strength. |
 | **Cancer** | Tolerance of aggressive treatment is hard to predict. | Do a comprehensive geriatric assessment. In a very old patient who looks fit, the Fried phenotype helps to estimate the risk of side effects. |
+| **HIV** | 5% to 20% are frail even at a younger age. | Expect it with a CD4 count below 350/mm³, a low albumin or AIDS. The risk is higher still below 100. |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617</a>, <a href="?chapter=42#p627">627–628</a>; Fried et al., frailty phenotype, 2001</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-672a2233d40478f8ffec6636,mcq-709d9ab5d0c401eb1452d6ac,mcq-bbf366bf4045abbb79de704d">Asked 3x · 2026, 2022, 2020</a></p>
@@ -108,11 +119,13 @@ Frailty is not disability: he may still be independent. Sarcopenia or multimorbi
 
 **Cognitive frailty** is **physical frailty with mild cognitive impairment** (Clinical Dementia Rating 0.5), **without dementia** or underlying neurologic disease. Dependence and depression are not criteria.
 
+The **Clinical Dementia Rating (CDR)** comes from an interview with the patient and someone who knows him. It rates cognition and daily function from 0, no impairment, to 3, the greatest.
+
 If he now needs help because cognition fails, think of <a href="?chapter=59s&amp;focus=full">dementia</a>. Watch him do the task: is it his memory or his hands?
 
 Frailty raises the risk of cognitive decline and dementia, even for the same brain pathology. Dementia and disability risk is especially high when walking and cognition decline together.
 
-<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620</a>, <a href="?chapter=42#p626">626–627</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=59#p895">Ch. 59 pp. 895–896</a></p>
+<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620</a>, <a href="?chapter=42#p626">626–627</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=59#p895">Ch. 59 pp. 895–896</a>; van Dyck et al., New England Journal of Medicine, 2023 (Clinical Dementia Rating)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d50163430af0b0650aca37fe">Asked 1x · 2024</a></p>
 
 ## What to do for him
@@ -137,6 +150,14 @@ Severe frailty threatens independence even without acute illness, so arrange hom
 
 ## What happens in the body
 
+**Primary** frailty comes with aging itself. **Secondary** frailty comes with a chronic disease, such as cardiovascular, kidney or rheumatologic disease.
+
+**Three ways to picture frailty**
+
+- **Deficits add up:** each disease, symptom or lost function takes away reserve. The Frailty Index counts them.
+- **A vicious cycle (Fried):** poor intake and disease waste muscle, so strength, walking speed and resting metabolic rate fall. He moves and eats less, and it starts again.
+- **An onion:** outside is what you see, under it are the disturbed body systems, and at the core is the biology of aging.
+
 **What falls and what rises**
 
 | What changes | How |
@@ -151,7 +172,7 @@ Severe frailty threatens independence even without acute illness, so arrange hom
 - After age 70, fat-free mass, fat mass and weight tend to fall together.
 - Motor units become fewer and larger.
 
-<p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617</a>, <a href="?chapter=42#p619">619</a>, <a href="?chapter=42#p624">624–626</a></p>
+<p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617</a>, <a href="?chapter=42#p619">619</a>, <a href="?chapter=42#p624">624–626</a>; <a href="?chapter=42#p620">Hazzard pp. 620</a>, <a href="?chapter=42#p621">621</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c248e85aeb9a0ac89190125f">Asked 1x · 2025</a></p>
 
 ## How common it is, and does it turn back
@@ -177,13 +198,13 @@ After age 70, **nearly 60%** change frailty state within 4.5 years. Moves for th
 | Slow walk and weak grip | Slow walk: the slowest 20% for sex and height, over 4.6 m.<br>Weak grip: the lowest 20% for sex and body mass index (BMI), on a hand dynamometer. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a></span> · <span class="exam-chip">2025</span> |
 | What Fried does not count | Age, a low BMI alone (Table 8-5 accepts one below 19 kg/m²), falls, a cane, memory scores, depression and disability in daily activities score nothing. | <span class="study-source-link"><a href="?chapter=42#p619">p. 619</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Frailty Index | The deficits present divided by the deficits considered. It never goes much above 0.7.<br>It is a simple unweighted count. Shorter versions can come from the medical record. | <span class="study-source-link"><a href="?chapter=42#p623">p. 623</a></span> · <span class="exam-chip">2025</span> |
-| Cognitive frailty | Physical frailty with mild cognitive impairment (Clinical Dementia Rating 0.5), and no Alzheimer disease or other dementia. | <span class="study-source-link"><a href="?chapter=42#p627">p. 627</a></span> · <span class="exam-chip">2024</span> |
+| Cognitive frailty | Physical frailty with mild cognitive impairment (Clinical Dementia Rating 0.5), and no Alzheimer disease or other dementia.<br>The rating runs from 0, no impairment, to 3, the greatest. | <span class="study-source-link"><a href="?chapter=42#p627">p. 627</a></span> · <span class="exam-chip">2024</span> |
 | Resting metabolic rate | It makes up 60% to 70% of the energy used in a day. It may rise at first, but falls as frailty develops. | <span class="study-source-link"><a href="?chapter=42#p619">p. 619</a>, <a href="?chapter=42#p626">p. 626</a></span> · <span class="exam-chip">2025</span> |
 | Frailty before surgery | More pneumonia, delirium and urinary tract infections after the operation.<br>Longer stays, more discharges to nursing homes and higher mortality. | <span class="study-source-link"><a href="?chapter=42#p627">p. 627</a></span> · <span class="exam-chip">2020</span> |
 | Frailty on dialysis | Higher risk of hospital admission and death in patients who are starting it.<br>Frail patients start it earlier, with no data that this helps them. | <span class="study-source-link"><a href="?chapter=42#p628">p. 628</a></span> · <span class="exam-chip">2022</span> |
 | FRAIL scale | At least 3 of 5: fatigue, trouble with one flight of stairs, trouble walking one block, more than 5 illnesses, and weight loss over 5%. | <span class="study-source-link"><a href="?chapter=42#p622">p. 622</a></span> · <span class="exam-chip">2025</span> |
 | Exhaustion | Felt 3 to 4 days a week, or most of the time, on either of the questions asked.<br>It is the criterion most likely to appear first. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a>, Ch. 8 p. 125</span> |
-| Clinical Frailty Scale 1 to 5 | 1 to 3 are fit or doing well, and 4 is vulnerable (now very mild frailty).<br>5 is mild: the patient needs help with instrumental activities of daily living. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a>, <a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
+| Clinical Frailty Scale 1 to 5 | 1 to 3 are fit or doing well, and 4 is vulnerable (now very mild frailty).<br>5 is mild: the patient needs help with instrumental activities of daily living.<br>Level 1 is very fit, 2 is well without active disease, 3 has his illnesses well controlled. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a>, <a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
 | Clinical Frailty Scale, top levels | Level 8 is very severe frailty: fully dependent and near the end of life.<br>Level 9 is terminal illness. It means less than 6 months to live in someone not otherwise severely frail. | <span class="study-source-link"><a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
 | Who to screen | A consensus conference advised screening everyone aged 70 or older. Now: offer screening to everyone from 65 with a validated tool (2019 guideline).<br>Exercise improves frailty, but in Hazzard no randomized trial has yet shown reversal. | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
 | How common frailty is | In the community about 11% from age 65. It reaches 16% at age 80 to 84, and 26% from age 85. More in women.<br>Older hospital patients: 27% to 80%. Institutions: 30% to 70%. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a></span> |
