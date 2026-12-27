@@ -614,7 +614,7 @@
     const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
     for(const item of usage?.weak?.slice(0,3)||[]){
       row(item.topic,[item.mistakes+(item.mistakes===1?' mistake':' mistakes'),item.share+'% of the exam',
-        ...(item.newTries?['New this week: '+item.newRight+' of '+item.newTries+' right']:[]),
+        ...(item.newTries?['New: '+item.newRight+' of '+item.newTries+' right']:[]),
         ...(item.last?['Last studied '+item.last.split('-').reverse().join('.')]:[])]);
     }
     show(table.previousElementSibling);
