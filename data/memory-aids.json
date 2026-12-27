@@ -12655,8 +12655,8 @@
             "title": "",
             "items": [
               "Aggression that harms or risks harm is an indication for an antipsychotic. Asked in 2023.",
-              "When non-drug care has failed, give a low dose of an atypical antipsychotic for a short time. Asked in 2026.",
-              "Trap: distress alone does not qualify. Agitation that threatens safety is another exception."
+              "When non-drug care has failed and severe symptoms persist, give a low dose of an atypical antipsychotic for a short time. Asked in 2026.",
+              "Trap: distress alone does not qualify. An emergency with danger does not wait either."
             ]
           }
         ],
@@ -12684,12 +12684,13 @@
             "title": "",
             "items": [
               "Change one drug at a time. Use no long-acting injection unless a chronic psychotic disorder coexists.",
-              "Antipsychotics raise cardiovascular death, and haloperidol can cause seizures. Limit the course and stop when symptoms resolve. Asked in 2021. Again in 2024.",
-              "Beers accepts an antipsychotic for bipolar disorder or schizophrenia, not for dementia behavior or delirium prevention. Asked in 2020."
+              "Antipsychotics raise cardiovascular death, and haloperidol can cause seizures. Limit the course: even when it works, try a taper within 4 months. Asked in 2021. Again in 2024.",
+              "Beers accepts an antipsychotic for bipolar disorder or schizophrenia, not for routine behavior in dementia or to prevent delirium. Asked in 2020.",
+              "Now Beers (2023) allows one for behavior in dementia only when non-drug care failed or is impossible and he threatens substantial harm."
             ]
           }
         ],
-        "source": "Hazzard 8e, p927–928; AGS Beers Criteria 2019 (exam-cited)",
+        "source": "Hazzard 8e, p927–928; AGS Beers Criteria 2019 (exam-cited) and 2023; APA 2016",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -12733,12 +12734,12 @@
             "title": "",
             "items": [
               "With clonazepam, venlafaxine, mirtazapine and quetiapine on the list, reduce or stop clonazepam first. Asked in 2026.",
-              "The advantage of Z-drugs is small: they only shorten the time to fall asleep a little. Asked in 2020.",
+              "Avoid Z-drugs: they only shorten the time to fall asleep a little, and they cause delirium, falls and fractures. Asked in 2020.",
               "Trap: a new thiazide, added to lithium and an angiotensin-converting enzyme (ACE) inhibitor, can bring on lithium toxicity."
             ]
           }
         ],
-        "source": "Hazzard 8e, p929–931; AGS Beers Criteria 2019, Table 4, p. 13 (exam-cited)",
+        "source": "Hazzard 8e, p929–931; AGS Beers Criteria 2019, Table 4, p. 13 (exam-cited) and 2023, Table 2",
         "tested": [
           {
             "sitting": "2021-Dec",
