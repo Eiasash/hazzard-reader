@@ -109,47 +109,6 @@ Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Al
 <p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard p. 895</a>, <a href="?chapter=59#p900">900–901</a>, <a href="?chapter=59#p904">904</a>, <a href="?chapter=59#p908">908</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; VasCog-2-WSO vascular dementia criteria, 2025; NIA-AA criteria of Alzheimer dementia (McKhann et al.), 2011; Livingston et al., Lancet 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6,mcq-e571d83442c0d0404eb7e495,mcq-4dff765078655193f686e847,mcq-6d95836c1f971f2123c4f768">Asked 5x · 2026, 2024, 2023, 2020</a></p>
 
-## Alzheimer markers and stages
-
-In Alzheimer disease, amyloid beta 42 **falls** in the spinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
-
-**Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
-
-By each definition, the diagnosis needs:
-
-- **AT(N), 2018:** abnormal amyloid and abnormal tau.
-- **Alzheimer's Association, 2024:** one abnormal **Core 1** marker, even without symptoms.
-- **International Working Group (IWG), 2024:** cognitive impairment in a specific clinical picture, and positive CSF or PET markers.
-
-**Core 1** markers change early: amyloid PET, CSF ratios and accurate plasma **p-tau217**. **Core 2** markers (tau PET) change later and, with Core 1, may stage biological severity.
-
-Total tau, atrophy and neurofilament light are not specific. Neurogranin in the CSF marks synaptic damage.
-
-**Clinical stages (Alzheimer's Association)**
-
-| Stage | Cognitive tests | Daily life |
-|---|---|---|
-| **Stage 0** | Normal, and so are the markers | No symptoms, but a causal mutation or Down syndrome |
-| **Stage 1** | Normal, with abnormal markers | No decline |
-| **Stage 2** | Still in the expected range | Recent decline, fully independent |
-| **Stage 3** | Impaired (on the MoCA, 26 and above is normal) | Independent, maybe slower |
-| **Stages 4 to 6** | Impaired | Mild, moderate and severe dementia |
-
-For the IWG, normal cognition with amyloid is only **at risk**, even with positive p-tau in CSF or blood. **Presymptomatic** disease is normal cognition with a very high lifetime risk, for example:
-
-- Down syndrome
-- a mutation in *APP*, *PSEN1* or *PSEN2*
-- two *APOE* ε4 copies with loss of function of *SORL1*
-- amyloid PET and neocortical tau PET, both positive
-
-Outside research, do not test people with normal cognition. Blood tests are for objective impairment, in specialist memory care, after a full clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
-
-- **Triage test** (sensitivity at least 90%, specificity at least 75%): confirm a positive result by amyloid PET or CSF.
-- **At least 90% for both:** the test can replace them.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p908">Hazzard pp. 908–910</a>; Harrison 22e, pp. 3448, 3477; Alzheimer's Association revised criteria (Jack et al.), 2024; International Working Group recommendation (Dubois et al.), 2024; Alzheimer's Association blood biomarker guideline, 2025; MoCA Cognition, MoCA Test FAQ</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-892f3ac99385c931f627310d,mcq-a1dae018a6c6f55cc5b317e8,mcq-910c7b9e34f0328d4580d477">Asked 4x · 2026, 2022</a></p>
-
 ## Which drug, for whom, and what to promise
 
 **How severe is Alzheimer disease?** The MMSE ranges used by NICE were **21 to 26** for mild, **10 to 20** for moderate and **below 10** for severe disease<span class="study-source-link"> (NICE TA217, final scope)</span>.
@@ -239,6 +198,47 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 
 <p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>; lecanemab trial (Clarity AD), NEJM 2023; Kisunla (donanemab) label (FDA), 2026; European Medicines Agency overviews of Leqembi (lecanemab) and Kisunla (donanemab), 2026; Rabinovici et al., donanemab appropriate use recommendations, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-be30faa89f4f223edef3ac59">Asked 1x · 2025</a></p>
+
+## Alzheimer markers and stages
+
+In Alzheimer disease, amyloid beta 42 **falls** in the spinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
+
+**Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
+
+By each definition, the diagnosis needs:
+
+- **AT(N), 2018:** abnormal amyloid and abnormal tau.
+- **Alzheimer's Association, 2024:** one abnormal **Core 1** marker, even without symptoms.
+- **International Working Group (IWG), 2024:** cognitive impairment in a specific clinical picture, and positive CSF or PET markers.
+
+**Core 1** markers change early: amyloid PET, CSF ratios and accurate plasma **p-tau217**. **Core 2** markers (tau PET) change later and, with Core 1, may stage biological severity.
+
+Total tau, atrophy and neurofilament light are not specific. Neurogranin in the CSF marks synaptic damage.
+
+**Clinical stages (Alzheimer's Association)**
+
+| Stage | Cognitive tests | Daily life |
+|---|---|---|
+| **Stage 0** | Normal, and so are the markers | No symptoms, but a causal mutation or Down syndrome |
+| **Stage 1** | Normal, with abnormal markers | No decline |
+| **Stage 2** | Still in the expected range | Recent decline, fully independent |
+| **Stage 3** | Impaired (on the MoCA, 26 and above is normal) | Independent, maybe slower |
+| **Stages 4 to 6** | Impaired | Mild, moderate and severe dementia |
+
+For the IWG, normal cognition with amyloid is only **at risk**, even with positive p-tau in CSF or blood. **Presymptomatic** disease is normal cognition with a very high lifetime risk, for example:
+
+- Down syndrome
+- a mutation in *APP*, *PSEN1* or *PSEN2*
+- two *APOE* ε4 copies with loss of function of *SORL1*
+- amyloid PET and neocortical tau PET, both positive
+
+Outside research, do not test people with normal cognition. Blood tests are for objective impairment, in specialist memory care, after a full clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
+
+- **Triage test** (sensitivity at least 90%, specificity at least 75%): confirm a positive result by amyloid PET or CSF.
+- **At least 90% for both:** the test can replace them.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p908">Hazzard pp. 908–910</a>; Harrison 22e, pp. 3448, 3477; Alzheimer's Association revised criteria (Jack et al.), 2024; International Working Group recommendation (Dubois et al.), 2024; Alzheimer's Association blood biomarker guideline, 2025; MoCA Cognition, MoCA Test FAQ</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-892f3ac99385c931f627310d,mcq-a1dae018a6c6f55cc5b317e8,mcq-910c7b9e34f0328d4580d477">Asked 4x · 2026, 2022</a></p>
 
 ## Living with it: activity, behavior, safety
 
