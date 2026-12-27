@@ -5132,7 +5132,7 @@
       },
       {
         "title": "Perioperative anticoagulation",
-        "mnemonic": "A direct anticoagulant needs no heparin bridge. Warfarin needs one only for a recent clot or a mechanical valve.",
+        "mnemonic": "A direct anticoagulant needs no heparin bridge. Warfarin needs one only for a recent clot or stroke, or for a mechanical valve that is mitral or has another risk.",
         "page": "380",
         "groups": [
           {
