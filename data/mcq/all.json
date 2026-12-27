@@ -238971,7 +238971,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Local heat or cold can help hand osteoarthritis. A cold pack can relieve pain and muscle spasm.**\n\n**A. ירידה במשקל.** Weight loss eases osteoarthritis of the hip and knee, which carry body weight. It is not a treatment for painful hands.\n**B. טאי צ'י.** Tai chi serves osteoarthritis of the legs, not of the hand: it may improve strength, balance and self-efficacy while lowering the risk of falls in patients with lower limb disease.\n**C. TENS (Transcutaneous Electrical Nerve Stimulation).** Electrical nerve stimulation is not advised for osteoarthritis of the knee or hip, and it is not a treatment for the hand. Elsewhere it is a popular treatment for pain, with electrodes placed over peripheral nerves, nerve roots or painful areas.\n**D. חימום או קירור מקומי.** An ice pack or a brief massage with ice can deliver local cold directly to the hand.\n\nTrap: It is tempting to choose weight loss, because excess weight is a risk factor for the hand as well. But losing weight is advised as a treatment only for the knee and the hip.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 785, 786, 787, Figures 52-4 and 52-5; Hazzard 8e, p. 826.",
+    "explanation": "**Local heat or cold can help hand osteoarthritis. A cold pack can relieve pain and muscle spasm.**\n\n**A. ירידה במשקל.** Weight loss eases osteoarthritis of the hip and knee, which carry body weight. It is not a treatment for painful hands.\n**B. טאי צ'י.** Tai chi serves osteoarthritis of the legs, not of the hand: it may improve strength, balance and self-efficacy while lowering the risk of falls in patients with lower limb disease.\n**C. TENS (Transcutaneous Electrical Nerve Stimulation).** Electrical nerve stimulation is not advised for osteoarthritis of the knee or hip, and it is not a treatment for the hand. Elsewhere it is a popular treatment for pain, with electrodes placed over peripheral nerves, nerve roots or painful areas.\n**D. חימום או קירור מקומי.** Heat packs, warm water or a paraffin bath warm the hand; an ice pack or a massage with ice cools it. Either may ease the symptoms for a while, up to 20 minutes at a time.\n\nTrap: It is tempting to choose weight loss, because excess weight is a risk factor for the hand as well. But losing weight is advised as a treatment only for the knee and the hip.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 785, 786, 787, Figures 52-4 and 52-5; Hazzard 8e, p. 826.",
     "ref": "Hazzard 8e · p. 785-787 · Figures 52-4,52-5",
     "images": [],
     "topic": 16,
@@ -239010,7 +239010,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". חימום או קירור מקומי.** An ice pack or a brief massage with ice can deliver local cold directly to the hand."
+          "body": ". חימום או קירור מקומי.** Heat packs, warm water or a paraffin bath warm the hand; an ice pack or a massage with ice cools it. Either may ease the symptoms for a while, up to 20 minutes at a time."
         }
       ]
     ],
@@ -736194,7 +736194,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Refer her to a heart team for transcatheter mitral repair assessment. Severe secondary regurgitation still limits dressing despite adequate medical therapy and normal volume status.**\n\n**A. Cardiac resynchronization therapy.** Her ventricular complex (QRS) lasts 118 milliseconds, far short of the 150 milliseconds associated with strongest benefit. Left bundle branch block favors a response.\n**B. Ivabradine.** The benefit of ivabradine was shown in sinus rhythm with a resting rate of at least 70 beats/min, whereas her rate is 64. A faster rate despite beta blockade at target or maximally tolerated dose would make it a consideration.\n**C. Implantable defibrillator.** Preventing sudden death is worthwhile, but that alone will not ease her breathlessness.\n**D. Transcatheter edge-to-edge mitral repair.** Her severe regurgitation and symptoms persist despite maximally tolerated therapy and euvolemia, a setting in which repair reduced heart failure admissions and mortality. A multidisciplinary heart team including a geriatrician should evaluate her carefully.\n\nTrap: Before recommending resynchronization for an ejection fraction of 30%, check the electrical delay. Poor contraction alone is insufficient.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
+    "explanation": "**Refer her to a heart team for transcatheter mitral repair assessment. Severe secondary regurgitation still limits dressing despite adequate medical therapy and normal volume status.**\n\n**A. Cardiac resynchronization therapy.** Her QRS is only 118 milliseconds. Resynchronization needs at least 150, with an ejection fraction of 35% or less. It helps most in left bundle branch block.\n**B. Ivabradine.** The benefit of ivabradine was shown in sinus rhythm with a resting rate of at least 70 beats/min, whereas her rate is 64. A faster rate despite beta blockade at target or maximally tolerated dose would make it a consideration.\n**C. Implantable defibrillator.** Preventing sudden death is worthwhile, but that alone will not ease her breathlessness.\n**D. Transcatheter edge-to-edge mitral repair.** Her severe regurgitation and symptoms persist despite maximally tolerated therapy and euvolemia, a setting in which repair reduced heart failure admissions and mortality. A multidisciplinary heart team including a geriatrician should evaluate her carefully.\n\nTrap: Before recommending resynchronization for an ejection fraction of 30%, check the electrical delay. Poor contraction alone is insufficient.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184",
     "images": [],
     "topic": 18,
@@ -736216,7 +736216,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiac resynchronization therapy.** Her ventricular complex (QRS) lasts 118 milliseconds, far short of the 150 milliseconds associated with strongest benefit. Left bundle branch block favors a response."
+          "body": ". Cardiac resynchronization therapy.** Her QRS is only 118 milliseconds. Resynchronization needs at least 150, with an ejection fraction of 35% or less. It helps most in left bundle branch block."
         }
       ],
       [
