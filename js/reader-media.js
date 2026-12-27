@@ -432,7 +432,8 @@ function tableTitle(table,wrap,scan,above,chapter){
   if(above?.matches('p:not([data-repeated-table-title])')&&!above.querySelector('img,svg')){
     const lead=above.querySelector(':scope > strong,:scope > em');
     const label=withoutPrintLocator(name);
-    if(label&&lead&&label===withoutPrintLocator(titleOf(lead))&&(!/[.!?]$/.test(label)||isTableHeading(label))){
+    // A question set entirely as a caption names its answer table, in either direction.
+    if(label&&lead&&label===withoutPrintLocator(titleOf(lead))&&(!/[.!]$/.test(label)||isTableHeading(label))){
       return {caption:label,source:above};
     }
   }
@@ -582,18 +583,26 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   if(bookmark)bar.prepend(bookmark);
   title.append(bar,subject);
   const previous=neighbor(wrap,'previousElementSibling');
-  if(previous?.matches('h2,h3,h4,p:has(>strong:only-child)')&&
-     tableText(previous).trim()===display.trim()&&!subject.matches('[data-marked],:has([data-marked])')){
-    // Use the actual heading as the table title, including its existing
-    // jump ID and saved marks. The icons stay inside the same title bar.
+  const heading='h2,h3,h4,h5,h6';
+  const sameTitle=node=>node&&titleOf(node)===display.trim();
+  // A short introduction may separate a section title from the first
+  // table. Keep both original nodes in order, once, with their jump IDs.
+  const intro=item.matches('table')&&!source&&
+    previous?.matches('p:not([hidden],.section-sources,.study-question-row)')&&
+    !previous.querySelector('img,svg,button,.exam-chip')&&previous.previousElementSibling?.matches(heading)&&
+    sameTitle(previous.previousElementSibling)?previous:null;
+  const shared=intro?.previousElementSibling||previous;
+  if(shared?.matches(heading+',p:has(>strong:only-child)')&&sameTitle(shared)&&
+      !subject.matches('[data-marked],:has([data-marked])')){
     if(subject!==source){
-      previous.classList.add('reading-table-subject');
-      subject.replaceWith(previous);
-      if(previous.matches('h2,h3,h4')){
+      shared.classList.add('reading-table-subject');
+      subject.replaceWith(shared);
+      if(intro)wrap.prepend(intro);
+      if(shared.matches(heading)){
         title.removeAttribute('role');title.removeAttribute('aria-level');
       }
-    }else if(!previous.matches('[data-marked],:has([data-marked]),h2,h3,h4')){
-      previous.dataset.tableHeadingCopy='';
+    }else if(!shared.matches(heading+',[data-marked],:has([data-marked])')){
+      shared.dataset.tableHeadingCopy='';
     }
   }
   wrap.prepend(title);
