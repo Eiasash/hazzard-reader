@@ -20149,7 +20149,7 @@
             "items": [
               "Examine at least 12 lymph nodes. Older adults often get too few, which goes with more recurrence and lower survival.",
               "High-volume centers show lower mortality after colon surgery, most clearly above 80.",
-              "In one study of people aged 70 or older laparoscopy lowered overall morbidity (17.6% against 37.3%), not mortality."
+              "In one study of people aged 70 or older laparoscopy lowered overall morbidity (17.6% against 37.3%)."
             ]
           }
         ],
@@ -20187,7 +20187,7 @@
           {
             "title": "",
             "items": [
-              "Remove the primary tumor only for impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
+              "Remove the primary tumor only for present or impending obstruction, uncontrollable bleeding, or potentially curable oligometastatic disease.",
               "Fluorouracil, capecitabine and irinotecan match the survival of younger patients. Older adults get more severe neutropenia, stomatitis or diarrhea."
             ]
           }
@@ -20204,7 +20204,7 @@
           {
             "title": "",
             "items": [
-              "Cetuximab and panitumumab need wild-type KRAS. An early, severe acne-like rash predicts a better response."
+              "Cetuximab and panitumumab need wild-type KRAS. Now, first-line, also a left-sided tumor with no other RAS or BRAF mutation. An early, severe acne-like rash predicts a better response."
             ]
           }
         ],

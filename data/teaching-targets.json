@@ -548,6 +548,11 @@
       "92",
       "full",
       "similarly transarterial chemoembolization increased survival"
+    ],
+    "study-target": [
+      "92s",
+      "full",
+      "similar 5 year survival and complication rates to younger patients"
     ]
   },
   "mcq-2123175e42ed252688cfa361": {
@@ -2361,6 +2366,11 @@
       "92",
       "full",
       "incidence of barrett associated adenocarcinoma"
+    ],
+    "study-target": [
+      "92s",
+      "full",
+      "chronic reflux leads to barrett esophagus"
     ]
   },
   "mcq-7f4a3ed0b5c9a81e1780006a": {
@@ -16992,7 +17002,7 @@
     "study-target": [
       "92s",
       "full",
-      "esophageal cancer has a median diagnosis age"
+      "trouble swallowing in a patient who drinks and smokes"
     ]
   },
   "pq-e86de08845b530b3": {
@@ -23035,6 +23045,20 @@
       "39s",
       "full",
       "homeostenosis is a gradual narrowing of the capacity to keep"
+    ]
+  },
+  "mcq-f9ddad4ce7003ed68fcf7bd8": {
+    "study-target": [
+      "92s",
+      "full",
+      "these differences was cancelled all four choices were accepted"
+    ]
+  },
+  "mcq-e43d0fa9a584161a9b6e8a68": {
+    "study-target": [
+      "92s",
+      "full",
+      "radiation for localized prostate cancer increases irradiated bowel cancer risk"
     ]
   }
 }

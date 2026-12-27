@@ -405291,12 +405291,6 @@
       "firstSix": "Patients with central masses are best",
       "sha256": "04842a9e6094ebed73a387bdddef3e64773c0de0032f7536d561b3e5eecc42dd"
     },
-    "study/92s/diagram/2464b7b714e1fbe122c0@2464b7b714e1fbe122c03767adc76f00cbab69870c66aaa07a9ae711e844bd97": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1446",
-      "firstSix": "Palliative Care Pancreatic cancer patients may",
-      "sha256": "e4f05239b8fbabd11a5b76f8e44b49fbf8131f9bd54c5c55694ea3db71e6866c"
-    },
     "study/92s/row/18a6160e128d2a54ddcf@0c8b608854dfb0e55afd7c357976e223f6496dda9d71f0d69d3718f5c615553b": {
       "source": "Harrison 22e",
       "locator": "p. 642",
@@ -405369,18 +405363,6 @@
       "firstSix": "In multivariate analysis persons 65 years",
       "sha256": "e89b7f7dfaac7ae1132ee195e4462dda969e4745645b7189e3cdb831410415df"
     },
-    "study/92s/row/994752b0d5e3bd8150cc@bbbfbba9191f365539b30eaf7fd2bed33f279d48e37b90e3f829a9fefe6fc5f9": {
-      "source": "Harrison 22e",
-      "locator": "p. 658",
-      "firstSix": "Oxaliplatin is a platinum analogue that",
-      "sha256": "ae5333ce41ec4e7942b7f620d1b43ea55d5fa9bd84a7bf1cce27403bbccacf1a"
-    },
-    "study/92s/row/994752b0d5e3bd8150cc@c861c8f202645543890d9b8a23a2d8d6b23fcbc874eade56e9c397c9db6d359d": {
-      "source": "guidelines/PubMed-33271092-Andre-2020-IDEA-final-overall-survival-LancetOncol-abstract.txt",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "Overall survival results support the use",
-      "sha256": "1b253bba2a6acd007bef33ddaec8ba9da43f4eb7fb9cf923fbd08e899ac59be8"
-    },
     "study/92s/row/b4b9a749f7963833e174@1dcab5cb92d59b184c674cf5c62c9c4c56ccb0aea6d2e9b77bafd6d4bf1fabcb": {
       "source": "Hazzard 8e",
       "locator": "p. 1437",
@@ -405410,12 +405392,6 @@
       "locator": "p. 1440",
       "firstSix": "It may be reasonable to discontinue",
       "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
-    },
-    "study/92s/row/e23a35fb2f967fcc162b@ec2a2952669963f05ed79f9d39f09b4c2e6b6a4dd5425ae50f07fa47a6baf1cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1446",
-      "firstSix": "Following at least 16 weeks of",
-      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
     },
     "study/92s/row/e2d813e7e67f58b5ce38@c335b4e7bfa9f747c249ed4dcb32944fef118dc26e748cb62c5a2c61eb16735b": {
       "source": "Hazzard 8e",
@@ -405459,12 +405435,6 @@
       "firstSix": "For adults with metastatic CRC if",
       "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be"
     },
-    "study/92s/sentence/0fd2e875380181ed8336@0fd2e875380181ed8336a3933fa17d6d637a073651a699ea7f478c3b09b755ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1442",
-      "firstSix": "Disease-free and metastasis-free survival at 3",
-      "sha256": "1c4c1737e2d3d9d939c4b1029d3c804847052eee37b17312c4273461fc69a185"
-    },
     "study/92s/sentence/11f58450ca9ad82d502d@11f58450ca9ad82d502d7d64fa476c9d18b43ee61bb923c704fcfc2195998840": {
       "source": "Hazzard 8e",
       "locator": "p. 1450",
@@ -405476,12 +405446,6 @@
       "locator": "p. 1444",
       "firstSix": "A severe rash early in the",
       "sha256": "34b3a218b13d8d3dd72004005b03b7bc2552012d2d79bb232646efa9ca727ee3"
-    },
-    "study/92s/sentence/1594a1d4083ef03e302b@1594a1d4083ef03e302bc83d52d938830a49c02efb2c30a4a5f3d47669a61bd9": {
-      "source": "Harrison 22e",
-      "locator": "p. 664",
-      "firstSix": "In patients with contraindications for immunotherapies",
-      "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
     },
     "study/92s/sentence/16bd3ba1e5cfaa660f77@16bd3ba1e5cfaa660f772286896c9cb8880f6bc4419ba36e13268438d17d682a": {
       "source": "Hazzard 8e",
@@ -405495,23 +405459,11 @@
       "firstSix": "Median OS was highest for those",
       "sha256": "a1ebd68851e88a24fa17904f99f7284a0377fca9eecbe7a8988eb63a5dadac93"
     },
-    "study/92s/sentence/1e05e465bfcf4afeaf84@1e05e465bfcf4afeaf844c4bfcf7f5b11be935b3dfc2c5e71b36b4ca3ac06bbc": {
-      "source": "Harrison 22e",
-      "locator": "p. 644",
-      "firstSix": "The CheckMate 577 trial demonstrated that",
-      "sha256": "b1a56e04bf6570c02903e25aba5f72def237d0917822eeaa9f6baaf3ae658c56"
-    },
     "study/92s/sentence/20a82644d6f18783faf5@20a82644d6f18783faf52c9e88ab892257a19a083bb92a1574b363d568c8962e": {
       "source": "Hazzard 8e",
       "locator": "p. 1443",
       "firstSix": "While severe neutropenia 40.4 vs 33.6",
       "sha256": "05657b7ddf93d15ec7c67da363c0b2f7b37f396f101e817bcbffec2746303c5c"
-    },
-    "study/92s/sentence/20abd187920a060275b8@20abd187920a060275b86d1cc7532f55d8f96a8e5df09f5902c13808ec386e2c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "The side effects of FOLFIRINOX include",
-      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
     },
     "study/92s/sentence/20ecb71a27733471eca7@20ecb71a27733471eca7b061541754fae2386083d97a831738d915c7cffa57ca": {
       "source": "Hazzard 8e",
@@ -405525,23 +405477,11 @@
       "firstSix": "Although colonoscopy appears to be particularly",
       "sha256": "1e066172f1285813d2d50dedfc2c857b3828583c9c64780b2b798970e0dfd461"
     },
-    "study/92s/sentence/229a26a6374a1c07ad22@229a26a6374a1c07ad226ccdf2c3e96d9228a8aedc0c796d2c45ff61a3705ce9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1442",
-      "firstSix": "Advanced CRC Surgery advanced CRC Removal",
-      "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
-    },
     "study/92s/sentence/22bca098975da204983d@22bca098975da204983d4d0436d4be719e3a55f562ee25aea5367d41f9d9bd4a": {
       "source": "Hazzard 8e",
       "locator": "p. 1445",
       "firstSix": "Adults treated with gemcitabine have a",
       "sha256": "4796c5de25f928b0e70df65584b8ae130232d2df17a72ad44efbf68f2725cbdc"
-    },
-    "study/92s/sentence/25e8b7191eb2ac7006c6@25e8b7191eb2ac7006c628fbb18ad0b4d521672a174f961461d94fa7aec03103": {
-      "firstSix": "The US Preventive Services Task Force",
-      "locator": "p. 1439",
-      "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
-      "source": "Hazzard 8e"
     },
     "study/92s/sentence/283416e0d43b799318c3@283416e0d43b799318c3acf2046e7473a8d13135308827696742787f3d224569": {
       "source": "Hazzard 8e",
@@ -405572,12 +405512,6 @@
       "locator": "p. 1440",
       "firstSix": "Since the risk of advanced neoplasia",
       "sha256": "d2e44189d8df2495265cf154481f6a7c50ba5e963da2acbeb7c08ace3febc549"
-    },
-    "study/92s/sentence/330ad4494301dbd0fd7a@330ad4494301dbd0fd7a145d606c770c117e7990be79519b3f75ceff8952d121": {
-      "source": "Harrison 22e",
-      "locator": "p. 664",
-      "firstSix": "First-line therapy for advanced HCC includes",
-      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9"
     },
     "study/92s/sentence/3887134742b6eb99ed8f@3887134742b6eb99ed8f0ad7103f55b16e9fb63a6fd543c206e779105b972080": {
       "source": "guidelines/PubMed-37459573-Dale-2023-ASCO-geriatric-assessment-guideline-abstract.txt",
@@ -405615,23 +405549,11 @@
       "firstSix": "Median PFS 6.4 vs 3.3 months",
       "sha256": "76d63f3e330fa521f24216b8007c6e57c46931dd75afec71ca9729f6d0faf03d"
     },
-    "study/92s/sentence/4d670f6fe44ee900c85b@4d670f6fe44ee900c85b86d6038c03ddb66bc181bbc511920e298343c0eccba3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "The DESTINY CRC01 study noted remarkable",
-      "sha256": "eda11fbe39f11d761582cc4eda7d57fc922a85f0d945f05588a52c3aadff87a4"
-    },
     "study/92s/sentence/4ef6778a0d5b8752d04a@4ef6778a0d5b8752d04a1e7642b6b41580a9e0116f489c97f73299340c9159e5": {
       "source": "Hazzard 8e",
       "locator": "p. 1435",
       "firstSix": "Where we lack data specific to",
       "sha256": "feab5df2f62097ee2ffce3f85ba6570dffe8a73b615016d439837ff39880fd68"
-    },
-    "study/92s/sentence/5b4fca47c3ae10f2ab80@5b4fca47c3ae10f2ab80c85cafac1d788f922ba79e41a1b635b4ccbe2e29dd2b": {
-      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "Encorafenib plus cetuximab is recommended for",
-      "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
     },
     "study/92s/sentence/5bb7b45e9d27d13c680a@5bb7b45e9d27d13c680a07b5b407780f84d97cc3f9cdadb116b79f9b88e01987": {
       "source": "Hazzard 8e",
@@ -405669,12 +405591,6 @@
       "firstSix": "It may be reasonable to discontinue",
       "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
     },
-    "study/92s/sentence/669cbcfca2394579acef@669cbcfca2394579acefed3d293240eea86f7dd9c9f76d98ed483b5db3d999d2": {
-      "source": "Harrison 22e",
-      "locator": "p. 674",
-      "firstSix": "Several treatment regimens including FOLFIRINOX gemcitabine",
-      "sha256": "a312595149bf51eef16451a4d1727086681cd4535670f36fd6daf27d59959689"
-    },
     "study/92s/sentence/69f807c26a1b69fdc249@69f807c26a1b69fdc249233b0899299f084567cb541171ea7ce47d021460a052": {
       "source": "Hazzard 8e",
       "locator": "p. 1440",
@@ -405698,12 +405614,6 @@
       "locator": "p. 664",
       "firstSix": "In patients with contraindications for immunotherapies",
       "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
-    },
-    "study/92s/sentence/6fbfd4d200fb194bf11e@6fbfd4d200fb194bf11e4c6ccaffedda590508227771737ab5514ef5771d61d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1448",
-      "firstSix": "The REFLECT study of lenvatinib demonstrated",
-      "sha256": "ea6e78f3d088ad439c013e2591209219baa65c59ccf646558c96673f86c1f676"
     },
     "study/92s/sentence/70affc35369867483fda@70affc35369867483fda174f22c1ed54e061eed7db59f2cf023e661440440405": {
       "source": "Harrison 22e",
@@ -405777,12 +405687,6 @@
       "firstSix": "Overall survival results support the use",
       "sha256": "1b253bba2a6acd007bef33ddaec8ba9da43f4eb7fb9cf923fbd08e899ac59be8"
     },
-    "study/92s/sentence/8675bb4ae1c159f75f25@8675bb4ae1c159f75f25c2bdde14faf04a9541b61bb566a535c6fc76d1810c30": {
-      "source": "Harrison 22e",
-      "locator": "p. 657",
-      "firstSix": "MSI-high rectal cancers can be treated",
-      "sha256": "c7623f13d9ab865b008e242df24aca4d0058ba7c6fe2a68465edc10ea786288e"
-    },
     "study/92s/sentence/88564f767566eff6d2e0@88564f767566eff6d2e065c63ce7dae28c28f1ce1c68684ad580bd7bdd11c852": {
       "source": "Hazzard 8e",
       "locator": "p. 1440",
@@ -405818,12 +405722,6 @@
       "locator": "p. 658",
       "firstSix": "Preoperative therapy with a fluo ropyrimidine",
       "sha256": "c5f3350086307a0dbf78b2bc54aaa159f5a2904265376ab3f786e69608d8bd02"
-    },
-    "study/92s/sentence/8e9d12202f48f292c1d8@8e9d12202f48f292c1d80ef484c4e1b3064bdd5a2887161218b8c55ed9c80dda": {
-      "source": "Harrison 22e",
-      "locator": "p. 649",
-      "firstSix": "CheckMate 649 and other data have",
-      "sha256": "b93de9c204a6ac9c07204bad55153e38f7fbedf4d757e4767bbe0ef6484b1ec5"
     },
     "study/92s/sentence/8f5f1d63aca410b39f68@8f5f1d63aca410b39f6853fa2a74e6ac144ad7058afdb985085195d40eb744a6": {
       "source": "Harrison 22e",
@@ -405886,12 +405784,6 @@
       "sha256": "428d0019e7e7443c2eff9ebc0b477ce4995bae7d64f307531b1f348da4b218bd",
       "continues": true
     },
-    "study/92s/sentence/a3d86052376c3d2495fe@a3d86052376c3d2495fe08d73cea4c57b255a73b7424906968bca7fed32e0794": {
-      "source": "Harrison 22e",
-      "locator": "p. 644",
-      "firstSix": "For locally advanced adenocarcinomas of the",
-      "sha256": "f9dd34a0d3060f121f43696f2ef7122d5017537fba50d48cd441ac6debaf6d2e"
-    },
     "study/92s/sentence/a81b68e67d7b9d456373@a81b68e67d7b9d456373d49959e3aa8aad37bd65afac9b3655c9b47f4dc56ab5": {
       "source": "Hazzard 8e",
       "locator": "p. 1450",
@@ -405940,12 +405832,6 @@
       "firstSix": "Similarly transarterial chemoembolization increased survival at",
       "sha256": "97743423e4ab129b4e9f07736d70178fae01a99bb6a10cc22cd7d1cacc6d96d1"
     },
-    "study/92s/sentence/b631705745bcbfc84226@b631705745bcbfc842265f53feeffa243fcc7150a32675da54aa944cc47f48d7": {
-      "source": "Harrison 22e",
-      "locator": "p. 518",
-      "firstSix": "However the rate of extracolonic findings",
-      "sha256": "32b246f388a5adff9656520a98e418596a4afa33346a237d2ec898cf9058729a"
-    },
     "study/92s/sentence/b63a2a4a390c340dbde8@b63a2a4a390c340dbde8223ad95928783f1943d4a8fb0f46b07e4d2cd7495cd7": {
       "source": "Hazzard 8e",
       "locator": "p. 1450",
@@ -405964,43 +405850,17 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/92s/sentence/bf992e1ff220916f999b@bf992e1ff220916f999bbc7c346e73bb4213ce26c3d0c5b7db3d9dc73371be60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1448",
-      "firstSix": "Only 34 of adults with solitary",
-      "sha256": "186fc218aaa3c576b0760855262e5149df910f861c91c02f443de57029b5663f"
-    },
     "study/92s/sentence/c08ae744f28da8856263@c08ae744f28da88562637cd00c4d43dcc9908ba5785364bd692d76f421d7e254": {
       "source": "Hazzard 8e",
       "locator": "p. 1449",
       "firstSix": "A contradictory study suggested that age",
       "sha256": "6a086d7ea678bcd9a3f26b7dfa095b0df82397485c27ef31641fd70812ef3136"
     },
-    "study/92s/sentence/c0f43e05fcf279e01b5e@c0f43e05fcf279e01b5e455e44ea40d70b221af787a992bbd455cdce600b95da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1440",
-      "firstSix": "One study compared 51 adults ages",
-      "sha256": "89063a4eb8babcdc6f6f30854a438437d5f9d1f2c7c2bc04ac42141788a8e41e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1440",
-          "firstSix": "Older adults had less overall morbidity",
-          "sha256": "1edbf8bd40f917fcd5e742c1b7b94f7ef82dfdd89638a5b3bb265681245a1334"
-        }
-      ]
-    },
     "study/92s/sentence/c92201abb986f93e7006@c92201abb986f93e7006ebcab70883fc05b4dbd170b2f9e91c82074d9673d412": {
       "source": "Hazzard 8e",
       "locator": "p. 1451",
       "firstSix": "With this technique 60 to 73",
       "sha256": "51773fc87e76dbe718b47a5dc274b19363866ef7d617cb80af8eff71cf2590a1"
-    },
-    "study/92s/sentence/cc0a240f4468da1dce04@cc0a240f4468da1dce041c689f24a0dc12a5e9fc0e6e1e8aa03de3a1a0094949": {
-      "source": "Harrison 22e",
-      "locator": "p. 658",
-      "firstSix": "The effect of cetuximab and panitumumab",
-      "sha256": "208a62a2567070b6cc30209dbc6bee00ad4d7746ba3e09d1d583ad2306552735"
     },
     "study/92s/sentence/cceead1a5565a93986a5@cceead1a5565a93986a524c925f9ea985595d7b6b33de1fd2ce55ef98536e32a": {
       "source": "Hazzard 8e",
@@ -406019,12 +405879,6 @@
       "locator": "p. 1440",
       "firstSix": "Multiple studies have now demonstrated that",
       "sha256": "b360c027762105d6a8a35b5e2cf0c93aba49fafb909f1812078ec01da5e1c3f8"
-    },
-    "study/92s/sentence/d88f93aa8b5a0d1c1173@d88f93aa8b5a0d1c11733227ed10a23a96da6122db2ffbaae83060c25ca4217b": {
-      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מתי בודקים מגיל 50 ועד 75",
-      "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
     },
     "study/92s/sentence/d8974722aaa5d00dbb52@d8974722aaa5d00dbb524b507e0da2055bf6db79ab31ef0624ab73382de02d46": {
       "source": "Hazzard 8e",
@@ -406056,35 +405910,11 @@
       "firstSix": "Where we lack data specific to",
       "sha256": "feab5df2f62097ee2ffce3f85ba6570dffe8a73b615016d439837ff39880fd68"
     },
-    "study/92s/sentence/edfc0ce777d504cd8e8b@edfc0ce777d504cd8e8bbdf66ca7b26a8d32cc094bfa34708378ddd8440678fc": {
-      "source": "guidelines/PMC10663390-Singal-2023-AASLD-HCC-practice-guidance-fulltext.xml",
-      "locator": "section: First-line therapy",
-      "firstSix": "In clinical practice patients with large",
-      "sha256": "860d8ae2919003a5637a1cf8354f13cb3e32c3299bdd062c092a812ff14ace47"
-    },
-    "study/92s/sentence/ef95956ef4366edfe4e9@ef95956ef4366edfe4e97a664ac223a591cb12623a7fcaf9e7d98047c9f27288": {
-      "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html",
-      "locator": "section: Guidance statement",
-      "firstSix": "AASLD advises against the use of",
-      "sha256": "99c3a6a6b53695636bfd92730812e8a5296093d05b772ca633272b9b58cf4437"
-    },
     "study/92s/sentence/f0196b2aa52233686124@f0196b2aa522336861246accaab17507cf36f4ebbb3f24e1faec5d31fbda1dcc": {
       "source": "Hazzard 8e",
       "locator": "p. 1448",
       "firstSix": "Molecularly targeted agents particularly sorafenib offer",
       "sha256": "48580f108ee3d04077a225625059ff284f3d92a9ac94070f19f5be3c2527cf4a"
-    },
-    "study/92s/sentence/fc70ae1ae7c1f91861ee@fc70ae1ae7c1f91861eeed4ee5590ed44add8f190125a9bd3f1f4ff48a71da42": {
-      "source": "guidelines/PubMed-29782209-Mohile-2018-ASCO-geriatric-oncology-guideline-JCO-abstract.txt",
-      "locator": "section: A(1).",
-      "firstSix": "Evidence supports at a minimum assessment",
-      "sha256": "26600206d0b28f782ddee2319e6013f0a43c0d02a31a9223ab5639a38ccf6168"
-    },
-    "study/92s/sentence/fee8db5697caa834b528@fee8db5697caa834b528d52bddc23752f75b25828eb4e8427b1dda5e44de6b03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1439",
-      "firstSix": "Guidelines from the American Cancer Society",
-      "sha256": "0d0075fb0f1a17ce29ed2ad23c8f247cd0fd24624005378d97f6ecf1e84a472e"
     },
     "study/93s/row/00259442f29dffb99177@0522dc4d3eda804f27826e95d6777a43e33cd9a7a5fd98ed00f539a5d4e5ce9a": {
       "firstSix": "Treatment should be continued for at",
@@ -498348,6 +498178,1986 @@
       "locator": "PDF p. 39",
       "firstSix": "Recommendation Table 6 Recommendations for implan",
       "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
+    },
+    "study/92s/sentence/b91c38422f4be70f9d9f@b91c38422f4be70f9d9fd6318499a8378020ac661b6c8d51c573fd89a2dd53b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Older adults with oligometastatic disease or",
+      "sha256": "fd5ad0611bd7073274db970e0440783da28bec1bda1558bd4f2a084c51596638",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "METASTATIC COLORECTAL CANCER The first principle",
+          "sha256": "cd75d8fbc129c4adf1b1a3ba0fbffc77123c72719c4527663cb91f4669aacf75"
+        }
+      ]
+    },
+    "study/92s/sentence/0d749ac4eac2159f7ade@0d749ac4eac2159f7ade8759a861ca40b2be05b29d3ba233c480eaeb31ad9233": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "A slight increase in toxicity should",
+      "sha256": "e04aee8e2b886671b5ab7bc3e47a66a115457c8ca69af5934ee3dd4600f12b1b"
+    },
+    "study/92s/sentence/880eaab86f8b10f16c10@880eaab86f8b10f16c10c27d7d897d0fce8a7146721cc349d0084c1c3a470330": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
+      "sha256": "7e593a39b0c6e57017468bc36a62f307b35aeb0df24d4525fffb803cc581b52f"
+    },
+    "study/92s/row/c3f0ebc956420d398d95@6a8721798db925084cfd92b1e714fdf833e060860bfb059a3a81df8f9785b57f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Colonography has sensitivity of 82 to",
+      "sha256": "470552fe60cfbf3061832b68f9a132f9b7223b4b32e7438da98135a30c5532c6",
+      "conversions": [
+        {
+          "from": "0.6 cm",
+          "to": "6 mm"
+        }
+      ]
+    },
+    "study/92s/sentence/eb2f1d86cfe2b286e6b7@eb2f1d86cfe2b286e6b762b5b915c15a45f1b8dec62872c967832ab2db79b619": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1447",
+      "firstSix": "Pooled analysis of eight North Central",
+      "sha256": "a6286f60381685adc17cfebf41ff014263b704e54b34e3675b5fc801f191d7d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1447",
+          "firstSix": "However two pooled analyses provide some",
+          "sha256": "e942bd244ff6fea4e8f972ac5e6e6f10724567c1adf9c0fcd6f7a21f62c2071e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1447",
+          "firstSix": "Age was not predictive of survival",
+          "sha256": "55bb4a5447f717e2de5bd39bfb8bbe0156914e7a5e1c8cd53a5b6a04ecf0afc6"
+        }
+      ]
+    },
+    "study/92s/sentence/9812fb4d006007eb69e0@9812fb4d006007eb69e06d41b93fd18a93e1dea0550a8d40434cecb7cc7bc72b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1450",
+      "firstSix": "Treatment Advanced Esophageal Cancer Single agents",
+      "sha256": "98cb4bd610f695779b972cbb18bd4b525298183bb86708f8a45d8dd5b0d7fa04"
+    },
+    "study/92s/sentence/6ebf529740518669351b@6ebf529740518669351b3097263565b3b37d95a5235504275a13d5ca84d03c92": {
+      "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html",
+      "locator": "section: Guidance statement",
+      "firstSix": "AASLD advises against the use of",
+      "sha256": "99c3a6a6b53695636bfd92730812e8a5296093d05b772ca633272b9b58cf4437"
+    },
+    "study/92s/sentence/1c5e7caa71d9696ceba7@1c5e7caa71d9696ceba76faf611c47fa3d9d5cc4a0995fc3bd6ea966d107d1df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Considering life expectancy of older adults",
+      "sha256": "d1298c40ce0b11e80d1341f5be3deda948f5607441fc3f01be8859a19bf6646b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Around 40 of patients are diagnosed",
+          "sha256": "d7502316469432c220d081362755132483166b2135ca2eb47ce9551f75ac9376"
+        }
+      ]
+    },
+    "study/92s/sentence/0e35caf8667c398d3c7b@0e35caf8667c398d3c7bd2c9666af421b9d9a6d6029c55f1e089e3ce97ef8bd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Considering life expectancy of older adults",
+      "sha256": "d1298c40ce0b11e80d1341f5be3deda948f5607441fc3f01be8859a19bf6646b"
+    },
+    "study/92s/row/d97e4b06ce892c1a6cf6@e569f0540213b71da56e5250415e5fed4dc7dd9fbf5085170de06aeeb0b140d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "Risk of progression of Barretts esophagus",
+      "sha256": "0b16756eaf1d791823c4117c993abeca0ca8de7a84acb432fba1ae4412fbf3ca"
+    },
+    "study/92s/row/d97e4b06ce892c1a6cf6@6f8a5277d6eaa1512887d591b372f0c710bee13b247612e87f42d6e5e9e53be9": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "Risk factors for adenocarcinoma include chronic",
+      "sha256": "d50157d5f5f210f80327b28ce6a5368578469219735c597b8a0cc02287c44d64"
+    },
+    "study/92s/row/50ba7b6ad2626b1215e9@50ba7b6ad2626b1215e9f3edcb13f191e5efe67e6fb966a3664fb6f9bca8ad23": {
+      "source": "Harrison 22e",
+      "locator": "p. 663",
+      "firstSix": "Conversely HCC is considered at advanced",
+      "sha256": "ffcb4c9b52b688cee0cc6ebd717008a5d9b1ea8dc3b261f0de5b4d5f15f6238d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Asymptomatic patients with multinodular HCC stage",
+          "sha256": "da3f39a2859a62fcb3250d4a7df3983c832a3c83e2ecae1af18539fd27c2943a"
+        }
+      ]
+    },
+    "study/92s/sentence/50d50102aabac3a83fbb@50d50102aabac3a83fbbcbdc175f8293baa77f295d8eb559afc59f1c92f74173": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Similarly transarterial chemoembolization increased survival at",
+      "sha256": "97743423e4ab129b4e9f07736d70178fae01a99bb6a10cc22cd7d1cacc6d96d1"
+    },
+    "study/92s/sentence/79001ff7c12ad57884c6@79001ff7c12ad57884c6cc46ae20e7dd850d0f816509cf94ef8a64617dcca2d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "Therefore older women treated with chemotherapy",
+      "sha256": "0f550aa012bbdbe13045dd9f86714e9e75d29d78ddaa413615c9bd200942d412"
+    },
+    "study/92s/sentence/4f4d0ccd01d621fed332@4f4d0ccd01d621fed332ba811a76393f43c84dc08d32f96f16fd6efbe087384e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "In a retrospective multicenter study by",
+      "sha256": "dd74305fbb22e573381bc1de6ede0d2250d9a4c5cc319f18a36ea67c6f61d2de"
+    },
+    "study/92s/sentence/aeea91f160bd3d617cac@aeea91f160bd3d617cac24a33e690d65ea0c9f5879c8ecdae71cb6959e5c0a76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "With over 700 adults enrolled the",
+      "sha256": "b71ab65d07333e8111b0a24e5437d855eface5f2188bfbffe96cceea96e9b1dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "In 2018 a study published in",
+          "sha256": "0f72612323f7ba16b8819d90c0ca0b10a6c4b919659a24a864757a21227dba94"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 676",
+          "firstSix": "TABLE 88-4 Combination Chemotherapy Regimens That",
+          "sha256": "34351a3758267689607f26b33aec906a0f3695baa7de5d9974f9381b4b214c17"
+        }
+      ]
+    },
+    "study/92s/sentence/7de8fe60deb2fd897918@7de8fe60deb2fd897918a84e9df2f29ebe03683edc714fea5ce3f916204e8832": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "A study published in 2018 demonstrated",
+      "sha256": "c68520945f7b14a27aa8b3f06f45f4579363f7a629d77bd334aa5b16d97a0e41",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Based on data from this and",
+          "sha256": "c932a8355c79a738399143ec03770bce8a3dc6aa16a88ec4d277a0c848ac50ae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1451",
+          "firstSix": "In GI cancer NGS gene panels",
+          "sha256": "f8ea4f86b5dbc8de03ed87bf2dbad13e23e3e77481c75d07682dd1a8e4d4c5e3"
+        }
+      ]
+    },
+    "study/92s/sentence/3429bc03cf4ac1fb5b8d@3429bc03cf4ac1fb5b8d1a0e935850137974dad1a74b9b138da67937da9f01e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "One measure of frailty G8 was",
+      "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0"
+    },
+    "study/92s/sentence/8a1b9d5ba1583b6bb85b@8a1b9d5ba1583b6bb85b1a3e1a43cd696e6a92c9589afb3517464a94ae0febb6": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Most professional societies agree that screening",
+      "sha256": "4a9d321431358fae6665292b5a002f5ea629b49a1f4cf565550ca5c69b69e0bb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "Guidelines from the American Cancer Society",
+          "sha256": "0d0075fb0f1a17ce29ed2ad23c8f247cd0fd24624005378d97f6ecf1e84a472e"
+        }
+      ]
+    },
+    "study/92s/sentence/a431e0f9960b512f75a6@a431e0f9960b512f75a6d5bc6ae0699da622ea54c0bd6e4b12baf380fe5bed2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "0 20 Stage at diagnosis Regional",
+      "sha256": "ac71df634517b7903ce5b052fa9141f5aa4e0e1678c3772932098b9ce11f4036",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "Colon and rectum cancer 5-year relative",
+          "sha256": "f7b49997921a0cdb4cb676781079a5a0f677e3506eed3fefcf6cae4b6f1e6cf3"
+        }
+      ]
+    },
+    "study/92s/sentence/d8a26cce62002cbfd129@d8a26cce62002cbfd12917eb6d34b5a9837fc09f3040c2999f9bbf25a9e858d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 657",
+      "firstSix": "A minimum of 12 sampled lymph",
+      "sha256": "62ce57d7a0d5efeebb78c808004c4809758d50f69b9e49685379862159253dd1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1440",
+          "firstSix": "Adjuvant therapy localized colon cancer Since",
+          "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
+        }
+      ]
+    },
+    "study/92s/row/e7475fcf282087789acc@52d68632f0b862591a0ce549010f76f2dd7ba38b14fd3d688573ed80a8e7569c": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Encorafenib plus cetuximab is recommended for",
+      "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
+    },
+    "study/92s/sentence/4388f194d61e19e951b9@4388f194d61e19e951b94c32f3803ff900803eeec0c2e55059fbeb6f5bf5e01a": {
+      "source": "Harrison 22e",
+      "locator": "p. 662",
+      "firstSix": "The most accepted staging system is",
+      "sha256": "bfea9f3388c7f932e60b32f0f36aa5ea9daaa30facfb2a9a314aabe18fd5a390"
+    },
+    "study/92s/sentence/75faf5800144d694c1a1@75faf5800144d694c1a10df272cfe99c8f75ef3d59baccadf4b751da66d57030": {
+      "source": "guidelines/PMC10663390-Singal-2023-AASLD-HCC-practice-guidance-fulltext.xml",
+      "locator": "section: First line",
+      "firstSix": "Patients considered for atezolizumab plus bevacizumab",
+      "sha256": "b03c2d8ff5d742294a6be0c9d52722803d64cb89abee71cf061e436239ef2273"
+    },
+    "study/92s/row/9cfb9408c982cb5d968c@cbd0bb2553102e6aa129226f4dc2f78280aefd71161e2894c3ccd78827af47e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "pivotal studies in adults with advanced",
+      "sha256": "54eddd255a7d915ec344a101eb7f4903245d19b09ab9f474b89a7cdd01358e83",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "The mainstays of therapy for patients",
+          "sha256": "da84ceff5d5cb9c8e5f5681b0d919bec834892d6de81c6d26d8d886aced6b2a7"
+        }
+      ]
+    },
+    "study/92s/row/d3881e887e68bbac1eb5@d3881e887e68bbac1eb5aa73d35dde82cdf7c27cec870f49b8b2db373c283644": {
+      "source": "Harrison 22e",
+      "locator": "p. 674",
+      "firstSix": "Pancreatic enzyme replacement therapy PERT is",
+      "sha256": "626aebe0ff870257c61086f23d466005a27cd978ad4d57999c54690cbeb0c369",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "Cachexia anorexia and weight loss occur",
+          "sha256": "7529cc94ea7088acef9cba8532b5390e0f3261ccf743b687cf672c59291de236"
+        }
+      ]
+    },
+    "study/92s/sentence/62dec1f73f2f82691084@62dec1f73f2f826910841a59dfb90b19e08d8b0e3edd5f160c4437b99635be25": {
+      "source": "Harrison 22e",
+      "locator": "p. 518",
+      "firstSix": "However the rate of extracolonic findings",
+      "sha256": "32b246f388a5adff9656520a98e418596a4afa33346a237d2ec898cf9058729a"
+    },
+    "study/92s/row/c3f0ebc956420d398d95@1597c77421c1fdc3e13ef92b70a174390b91be8b9395b74995f3e8b41c06a7c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 518",
+      "firstSix": "CT colonography if done at expert",
+      "sha256": "a15ac4cf2a56b596a4b34b98dc93f34f924c9dbeda0e8381aa81f5be7acbf098",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "CT colonography also requires bowel preparation",
+          "sha256": "daec311e7e70c3e8509eb511e523cd86f4ed76352251bafe77fdd869f77dd2bd"
+        }
+      ]
+    },
+    "study/92s/row/00dfd43b7c9849ebfb51@00dfd43b7c9849ebfb511975055f6ed27ed4158796e5072f853d92ea6b713e5b": {
+      "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+      "locator": "section: spl_patient_package_insert",
+      "firstSix": "Hand and foot syndrome is common",
+      "sha256": "88bb5ce276448d73803dcdfc8d05b1639bd6512528fc5fdcc6bcf2d381ada3cb"
+    },
+    "study/92s/sentence/bdfee0488b6b2337bce0@bdfee0488b6b2337bce0c90794deacd5c57d676e948ceda5770348079739f79f": {
+      "source": "guidelines/PMC10663390-Singal-2023-AASLD-HCC-practice-guidance-fulltext.xml",
+      "locator": "section: First line",
+      "firstSix": "Carvedilol may be considered as an",
+      "sha256": "88862a87a6021c2dea10188b1ce145ae39e49a64c11cc016d422c2f227f24f09"
+    },
+    "study/92s/sentence/55144cf563fc9ac662dd@55144cf563fc9ac662ddd97d7c17fd127c5a44a503d050f58815b665d9d03ab4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "The regimen of cisplatin plus FU",
+      "sha256": "0e6bef23258885d5afc48e1512229aaa9d6294bf39e577d50d1569938c0dd3cc"
+    },
+    "study/92s/sentence/b346a78937d78108c785@b346a78937d78108c78541f587cfc0cf570f6e07320785f75f97bbceb318e59f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Studies suggest that older adults present",
+      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
+    },
+    "study/92s/row/8f8ff4e3340634c26f0a@974e1025964397999c253752fa3fa4fe38bda8955c8152a2d4e6243c2de6bbd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Colonoscopy is the most invasive CRC",
+      "sha256": "704ae62c56710bd9e25f1b058965a0d00900fabecaabc0525a1f87c2626ffbaa"
+    },
+    "study/92s/sentence/408263226d1099084f92@408263226d1099084f924d056e7383e4c1c7ea8ab7a406f6c3d7656defd003f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Since the rates of serious complications",
+      "sha256": "567ad14fe80ef0942bd9e1968b64c41c2e63ed6c8d3ca5e5a08692d26cc04f91"
+    },
+    "study/92s/row/71996615be2827f46ac6@71996615be2827f46ac67f6a8262e43d33ccaae35a169c454f5d3ea305fa3439": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "This in turn results in a",
+      "sha256": "51c890bf90feefa6b36610356e5fd002d58b9aab68ffd6a61467abf4c68089cd"
+    },
+    "study/92s/sentence/cb1fb8b0436b7671e64a@cb1fb8b0436b7671e64a05f058d047c1339b5463c52744063c78e2bd947f171d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "In adults 70 to 79 years",
+      "sha256": "5edde0df2d267b0122b7b3adc9c600cf3ce7f3381983d61d0aa1d11a112d9d89",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1442",
+          "firstSix": "However higher perioperative mortality rates for",
+          "sha256": "cc750d4f48ccaf14ad68aa87525b87eec274a417216e060c6ab3659496c4c277"
+        }
+      ]
+    },
+    "study/92s/sentence/428120a00ae614015794@428120a00ae6140157942b03561f8169a0e536244e053f0f3ae73a5bb6d88ff5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1386",
+      "firstSix": "The Comprehensive Geriatric Model Physicians cannot",
+      "sha256": "345005e825a0faf27910abb39b49b27966fa3f9aa569f749df36886537c1ea37"
+    },
+    "study/92s/sentence/8ac8c8f8a52e85981661@8ac8c8f8a52e85981661b7c45e187763f5c9819fc3b03709cc20643050335d21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1447",
+      "firstSix": "Platinum analogues must be carefully dosed",
+      "sha256": "dd3e073647730f793a78c0ee64a5004abdd33f6abcb203bc869a7ed0202d6b32"
+    },
+    "study/92s/sentence/8a8125e0e13aa44de83d@8a8125e0e13aa44de83dd4a611fb92eb264ed15e7f83c1aa7e1d9ad112f90b11": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "Molecular genotyping of the primary tumor",
+      "sha256": "d1c3c83a5fcbe63b44913fd622b6fb2cb7cbde3f9b9655bc93cffc0b2c80b4a0"
+    },
+    "study/92s/sentence/7c0a6f4335d6cf9c3b04@7c0a6f4335d6cf9c3b044b638d42c5f604f9e46ec468fd8f83651684702153ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1450",
+      "firstSix": "Endoscopic retrograde cholangiopancreatography ERCP is often",
+      "sha256": "a43b4253b34afba1045eedb7cf51be90b11068f65db407a0f4ca3dd64eadba77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1450",
+          "firstSix": "In a study of 126 adults",
+          "sha256": "4ba713952423b8f3a9a1c600c5601c5f4a914d4c4fbccddba023400aa737ba04"
+        }
+      ]
+    },
+    "study/92s/row/1784f03d7a3e0d1d2b26@1784f03d7a3e0d1d2b263a2cc9319e0406b93ea1147e009c27c221f96b3679da": {
+      "source": "Harrison 22e",
+      "locator": "p. 663",
+      "firstSix": "Early HCC BCLC A includes either",
+      "sha256": "4c0248de703216140e628c087b7f17a0e24e4ddbb2800da2db6e2eabc2799911",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Patients with asymptomatic early tumors stages",
+          "sha256": "9d994e78dd761ceba627fb9f5c382acb29e3e2cd556fee782cfe6fb71ee62310"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Patients with liver-only neoplastic disease no",
+          "sha256": "05111f1317a36af3a547110921144c406c0655ee0535f646cb04427bd15ed56a"
+        }
+      ]
+    },
+    "study/92s/row/4b0ea80b605370bc3ee3@4b0ea80b605370bc3ee380dc06c41582f23dafdf919eeac1ea10114a41e564cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 663",
+      "firstSix": "Finally end-stage disease BCLC D is",
+      "sha256": "5d59ae9dc0e19a0fcc54a9fc672d5815efe954e174d20dd596d43c519137ffc4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "End-stage disease stage D includes patients",
+          "sha256": "63bd347147ffbf76520211af70128d976af0598226e246d7c4c486376e7a2161"
+        }
+      ]
+    },
+    "study/92s/sentence/5b2ed20e2334dd5e3bef@95a45775b369bb28837b2c6f62d2d692a3616064a6f6fed3605902bbec6eb6ba": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "טיפול בtyrosine kinase inhibitors בקשישים עדיף",
+      "sha256": "a941272164ee7b7e445c8c05eb32cae8ba4deda6bac489bb990a0246f8a3e378"
+    },
+    "study/92s/sentence/aa5d8b16d25713423063@820872b1a5fdfa6e70e1985b4b1d57ef7ca4212b00c1eb2b4045d6e107bf9fb2": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "במחלה לא נתיחה שילובי כימותרפיה המכיליםADRIAMYCIN",
+      "sha256": "36780af1c732df4d44f83b80641629f5730eb5e4f44b59708d7bd41f2729c62c"
+    },
+    "study/92s/sentence/92d22c214e620e509277@906ab9fd2717eaacee5bc06251079e9609b0d74d2a2ea7d2f899439d4bb07e3b": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "בגיל75 ומעלה הסיכון הניתוחי עולה על",
+      "sha256": "95f105c855058bb7008d9158371d90a8aeeeaea2d863e9ddd5af7400709dc092",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "עקב סיכון מוגבר בכל הטיפולים המוצעים",
+          "sha256": "e452bdce00ca0793f4c663e4a2cff35e78ad1301cf7fc5e037f39fa5d16fc2a0"
+        }
+      ]
+    },
+    "study/92s/sentence/3d65e5755ccc1f871303@3d65e5755ccc1f87130367aa762c6fd95bafdd3505fe8ef89e86209723fdd083": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "86א ב ג ד כל התשובות",
+      "sha256": "4f00b3690bb154a94e31463e199adf25bfdda4ff686ec3d4a2acc1ce1488fa61",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "מה מאפיין סרטן של המעי הגסCOLON",
+          "sha256": "45b9973e0f0fcb78fd83891c482a8e6a39025bf926cd1168b496c272a8e0cbf7"
+        }
+      ]
+    },
+    "study/92s/sentence/4a87a492cd40b3337d5f@4a87a492cd40b3337d5ff182772086053a7fd54cbeca8497496be099d9bc6ef3": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "גברים לאחר הקרנה מקומית לממאירות ערמונית",
+      "sha256": "81ff2263f8acd510629510bf8c03f57fad1c20f0f2a53563b686cd057c8adf0f",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "גברים עם מחלת ריאות חסימתית כרונית",
+          "sha256": "09849987333d2b5006e4e8b5c091e2c8b0732403cdb49c0cb3acac47f309ac09"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "נשים לאחר ניתוחים קיסריים חוזרים 9",
+          "sha256": "da6e021dca12b4f36fea8f9ab22d6cc46d9a496523fe2b3fb113df85c4bf1184"
+        }
+      ]
+    },
+    "study/92s/sentence/e99ced2216a6d5f50758@c80c4fbfa548c8d8fb20018b3d0c6710b0813fd410ba659219ebe6261a673ce5": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 48",
+      "firstSix": "בדיקתCT COLONOGRAPHY יכולה להראות ממצאים נוספים",
+      "sha256": "7fc411772064b0f7f809a015e98f067a4a1c541de188a2134e47d78aa4e1d1ee",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 48",
+          "firstSix": "בדיקתCT COLONOGRAPHY טובה פחות מקולונוסקופיה בזיהוי",
+          "sha256": "2178d2822c19febe7ca15650d062de39ad8d1cfc9661d52cf0b708cd403939cc"
+        },
+        {
+          "source": "basic/2023/key_after_appeal.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "150ג",
+          "sha256": "9b6f84864c194292af2300fdd236497f5e96b425e7df5e0249d053754b26cb1c"
+        }
+      ]
+    },
+    "study/92s/row/2b440438b478d23acc02@b0a0d0125f65af8c3fae3f5c570cdd270f3668b561ae051a3d5445470fb4547f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Median PFS 6.4 vs 3.3 months",
+      "sha256": "76d63f3e330fa521f24216b8007c6e57c46931dd75afec71ca9729f6d0faf03d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
+          "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550"
+        }
+      ]
+    },
+    "study/92s/row/ecf06d1a6a40c119889d@3998876726a17b526c87e6126589b39d297d819736fcebffcfd4228565a99856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "study/92s/sentence/f5fe8ee3a4c6fb116b1a@f5fe8ee3a4c6fb116b1ab1e377a1db16686f9c5388da9e73f1180bb671c20c0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 653",
+      "firstSix": "Less than 5 of adenomatous polyps",
+      "sha256": "44fdce25206a303b6c0bb7c39c123932a82c614fce2924cebdec0096bac62bc8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "The risk of sporadic CRC can",
+          "sha256": "3a11cdce3fd11c060eb1033b429a0ab44b22c8201cf6bc6b6cef0356656251fe"
+        }
+      ]
+    },
+    "study/92s/sentence/78b75be4232263a8dcdf@78b75be4232263a8dcdfcb158ccab88fcfbcbedd1c5df541a0aeee7cd8029a03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "However the probability of 5-year survival",
+      "sha256": "76a77efee182bd556d4a5ed4aa767935e1248a2366203b003e74f53314e19cc0"
+    },
+    "study/92s/row/c5b99031d1b1ba2acfa0@c5b99031d1b1ba2acfa0df0c114395cffed0de986bc2634a83720a0d62b91aa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Sigmoidoscopy is associated with a 20",
+      "sha256": "722477335e6ad6ce00423d0205decba3199d7c1355c7f52a8c1b7d80866855ed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "While sigmoidoscopy offers lower risk of",
+          "sha256": "0e980f02fc5e5ce54f480ab595bf3728d7ed49ff71ddcaf5d98af55cc12625d8"
+        }
+      ]
+    },
+    "study/92s/row/79001b30205c0527b272@908dafaa4b9e3c66b37c2a8d2c81a63abbf798b4f546c73bceffb42e56ac3503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "While severe neutropenia 40.4 vs 33.6",
+      "sha256": "05657b7ddf93d15ec7c67da363c0b2f7b37f396f101e817bcbffec2746303c5c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "Similar results were obtained in a",
+          "sha256": "7f5e633dd55cdee1ddd6b4b1b6596b468cc5e97e940083133de3e20f81eb5d3a"
+        }
+      ]
+    },
+    "study/92s/row/06f8ef6952e7e7647944@43515c033a560901c9fc2c282bffeac80d0aeaa540b54430fc5db92a6ed1e2b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "In metastatic CRC the toxicity following",
+      "sha256": "08b02c6707345908c9a87b1a668eea437fcb65a43c4cd637983577403a56a917",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "Although severe hematologic toxicity was increased",
+          "sha256": "d13dd162c8a29605b205a6a08981967b63c7c2187383b30047e186b9aad290b5"
+        }
+      ]
+    },
+    "study/92s/sentence/b4518224ced01c9d61fb@b4518224ced01c9d61fb5fd485bc7a9b7e9e5e58d2c9722446c54b6987357635": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Although the addition of erlotinib an",
+      "sha256": "9b16a8a0489f06b07f29748eee3f7896dd6e6e5f7018c24c260e86617654300e"
+    },
+    "study/92s/sentence/bb29ff41cd905b4cfcc9@bb29ff41cd905b4cfcc9dcdabc31e5625d5dccc34576aa3e0e69f856beaae975": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1435",
+      "firstSix": "Many older persons however have additional",
+      "sha256": "5285d83f3c382854851f0905e56aee8e522ac2bf68994a249337aa58dcfb69ca"
+    },
+    "study/92s/row/ecf06d1a6a40c119889d@5cd7023666f28989f50fe2912e826a2f95105b0fbd75bf18425f48e229037915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
+      "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "The side effects of FOLFIRINOX include",
+          "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+        }
+      ]
+    },
+    "study/92s/row/e8ff61498d147b5c1a94@ba715ac80d634a23b3dee8087ba0fc7afd6f02ffd0bc3af06a277e2ffb46bb61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "An alternative to FOLFIRINOX for metastatic",
+      "sha256": "a2c3354e86752271dc25ce29662063076ac5bbcf3f9ff2a4dc002251f565e54a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "Median OS was 8.5 months in",
+          "sha256": "d30d01f1bcbb4752c98da1b4e8545bb4edd8d57e4037949d4275f64e0c9f3f3f"
+        }
+      ]
+    },
+    "study/92s/row/866b0c14b5e15452c676@12b95971699d015a85055f360f44a95395ffd0e5eaae5cbdb4f4f6e40269b286": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "HER2/neu Targeted Therapy Trastuzumab deruxtecan is",
+      "sha256": "70a61b82601b1cb8c5b2ed49b5daa8e46afef4205eb0986d8b422aa162602a1c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "The DESTINY CRC01 study noted remarkable",
+          "sha256": "eda11fbe39f11d761582cc4eda7d57fc922a85f0d945f05588a52c3aadff87a4"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "HER2 overexpression can be seen in",
+          "sha256": "b57a682adef3dde6011d50d6cc8cfd19720b7c2358f3a4bdcc71af68ef2f0ccc"
+        }
+      ]
+    },
+    "study/92s/sentence/9f479182bce6b5961580@9f479182bce6b596158011bae34c6803af41e6abc475b8d2a6dde1cd0786be14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Hand-foot syndrome appears higher for older",
+      "sha256": "9f3d7a4da15593d1dd46444f0f4c6b2eabe1f31b5aeb9efa1899a2a8f4297b83",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1449",
+          "firstSix": "lenvatinib",
+          "sha256": "1bc8e84e0e7ddf2710c6b832d897c06988414170c85cbf0e763ae58038f0761b"
+        }
+      ]
+    },
+    "study/92s/sentence/603411a84bca518a0ca3@603411a84bca518a0ca38206a6c9227437b541c2c646bf9d383259cb9e3501c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 663",
+      "firstSix": "Adjuvant therapy with atezolizumab plus bevacizumab",
+      "sha256": "addfefc7e88f674791ed1f0bb0be2aa1779040069e302dafca6e72af459d0702"
+    },
+    "study/92s/sentence/f7d221f7ed09a893525c@f7d221f7ed09a893525c06ddc331dfe9f7ab6cfcba74052bdbbd84a7553d23aa": {
+      "source": "guidelines/PMC12803700-ASCO-geriatric-oncology-2023-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "A GA should include high priority",
+      "sha256": "a1ef4fbe55a3f1ac18a0b89871827091030c38bb4aa29435f75d0830e9278d5f"
+    },
+    "study/92s/sentence/2a93c1c8472e9a987cef@2a93c1c8472e9a987cef07731a7374d74f678eaa1b7bdc867b7bffc2ee1b2531": {
+      "source": "Harrison 22e",
+      "locator": "p. 654",
+      "firstSix": "Germline testing is recommended for all",
+      "sha256": "3e8a2016a973ac2a0781d874ff05f3d076e61b998b6aaf4b0f0493c8b1dc0d9e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 654",
+          "firstSix": "Universal testing of colorectal tumors for",
+          "sha256": "239246db38a798319b6d51013d07b20987711dc6891b46dd1c3fb49f9b0a4e2e"
+        }
+      ]
+    },
+    "study/92s/row/68c9bdfdaefa01d10690@bf6f3e28655caac917552499d43dece0980fcd8430ada98171f052e534b06f3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Sensitivity of FIT to detect CRC",
+      "sha256": "068481d202538e8b5ede221f2e70fa434333a1cfeb3609700c044693599fe5d3",
+      "also": [
+        {
+          "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
+          "locator": "section: Stool-Based Tests",
+          "firstSix": "9 10 Using the threshold recommended",
+          "sha256": "aa3e683e01aaba27963bd431d16b7bc496b0084f5c1413479b7facc000298748"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "In fact sensitivity of fecal immunochemical",
+          "sha256": "ab716a9234c0a61bb685d329e9211c39b80ac495a483003cc4d77c8ad52b695b"
+        }
+      ]
+    },
+    "study/92s/sentence/ab233a35ca1349e30b40@ab233a35ca1349e30b40d4371ab33dc9990de863a8573c72a5c65f5fc908e00d": {
+      "source": "Harrison 22e",
+      "locator": "p. 649",
+      "firstSix": "Overall survival progres sion-free survival and",
+      "sha256": "cc809170fc59672e1c66f8f2171da85445bd51430c1be5fa7c9ec5dcde8a8d0b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 649",
+          "firstSix": "CheckMate 649 and other data have",
+          "sha256": "b93de9c204a6ac9c07204bad55153e38f7fbedf4d757e4767bbe0ef6484b1ec5"
+        }
+      ]
+    },
+    "study/92s/sentence/d26bf2d5770ebf5ddfff@d26bf2d5770ebf5ddfff426c7318d1daf2cd74bd10dd66a7d9628beaabc942cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1447",
+      "firstSix": "In 2010 the phase III ToGA",
+      "sha256": "6f884102791a9905a2709787875ca1c1a0d08552044710ef5896df602673d062"
+    },
+    "study/92s/sentence/ab1b4cea71e71623d8d0@ab1b4cea71e71623d8d0141143360c32748e63f0b2b6167e37a488473861cf1f": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html",
+      "locator": "section: מתי בודקים",
+      "firstSix": "מגיל 50 ועד 75 אחת לשנה",
+      "sha256": "702dc20a3e55ac63e3c7c813542d430b0aa79639f8ca1b874ff8846afa0f993c",
+      "also": [
+        {
+          "source": "guidelines/MoH-older-adult-cancer-page-Hebrew.html",
+          "locator": "section: בדיקות תקופתיות",
+          "firstSix": "כאשר הבדיקה מגלה סימנים של דם",
+          "sha256": "57b6d943a0dcb23cef7aa3e5414af94534b91229ad03c49ad99d8f2ddfd98fd6"
+        }
+      ]
+    },
+    "study/92s/sentence/267e3b9f7a8a1c214c86@267e3b9f7a8a1c214c86fafeee159e78119561cbff5e17cb74524a6eb46a45fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1447",
+      "firstSix": "Age was not predictive of survival",
+      "sha256": "55bb4a5447f717e2de5bd39bfb8bbe0156914e7a5e1c8cd53a5b6a04ecf0afc6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1447",
+          "firstSix": "Pooled analysis of three United Kingdom",
+          "sha256": "f86ec4ff28b2c659fcc22549ed9480358f55e71705a6213420aeef76a63d739f"
+        }
+      ]
+    },
+    "study/92s/sentence/d2b73346e4b4e04a2fec@d2b73346e4b4e04a2feccdeebc45c8e55695a95ac2addf8c30be94776affe85b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Median age at diagnosis of CRC",
+      "sha256": "1490d8a4b534756773b5074142793da3bc80a334030c88ff7bc256548c973e7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1437",
+          "firstSix": "Nearly onethird of cases diagnosed occur",
+          "sha256": "8167b9703e7e6b5fe0e7dd857923fc027bc654b19f60f688836f5da91590ca4a"
+        }
+      ]
+    },
+    "study/92s/sentence/1db021804170d29c3e08@1db021804170d29c3e081039a1ef53859f3c94c0a7e07369abdfd718754f24b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Similarly transarterial chemoembolization increased survival at",
+      "sha256": "97743423e4ab129b4e9f07736d70178fae01a99bb6a10cc22cd7d1cacc6d96d1"
+    },
+    "study/92s/sentence/4fb8e9108c4b6242266d@4fb8e9108c4b6242266d7b161ee70d62545b9bab230b809dd1c22b9effee3962": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "In one study of 29 733",
+      "sha256": "eac94ce7b287b564263a34bfa56d679ea4bede95c39996ea49c0eaff662ee7d1"
+    },
+    "study/92s/sentence/1c94845d4ea6eef092d8@1c94845d4ea6eef092d85af05ed84862c2d8e130bd2e7b4b92df375b88700eae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "In a series from the Memorial",
+      "sha256": "6f3d766c2ab4918d14eafb0bc47792d38401d5d501060971e590ce61b52901c7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1442",
+          "firstSix": "While these adults experienced a 4",
+          "sha256": "37cf8a2c1a87e8c7854c6fba7a287fe296a3eba11446b5051bebb742afdbe2fe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1442",
+          "firstSix": "These older adults had a similar",
+          "sha256": "86e1d3ef01dc0dcf33c64161f12aa3b16ae60e58c654103b6316ff83a39bb54e"
+        }
+      ]
+    },
+    "study/92s/sentence/f795e2973d837d0a24c5@f795e2973d837d0a24c52c8294929a0187c72dfbea3aaeddf9ba3911b2ad896a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Older adults had less overall morbidity",
+      "sha256": "1edbf8bd40f917fcd5e742c1b7b94f7ef82dfdd89638a5b3bb265681245a1334",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1440",
+          "firstSix": "One study compared 51 adults ages",
+          "sha256": "89063a4eb8babcdc6f6f30854a438437d5f9d1f2c7c2bc04ac42141788a8e41e"
+        }
+      ]
+    },
+    "study/92s/sentence/4abc37354d890547f987@4abc37354d890547f98771442fa40d387d5cb267cb9087cda2b983cdb78445ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Similarly the operative mortality in 138",
+      "sha256": "028b0cb73e3acd92bd88cbc900034d8b0b205adc17fd261136e965b7fbb0e543",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "These results are virtually identical to",
+          "sha256": "03bfd056fbf8ceaa08066541a691e356af6d4a3c3e040f1b77a96e5ed142edd7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Ample evidence suggests that surgical resection",
+          "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
+        }
+      ]
+    },
+    "study/92s/row/cd4322b8086ee7609b9a@89facaec6fd97dadce97d102af48d3cf5b5ed13e62e82696bc107403d25e95bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "The benefit of adding oxaliplatin to",
+      "sha256": "18024efbd9376cc2c6f919c363931348a21d6f8c17e94112321a4c3c29c9c6d4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1440",
+          "firstSix": "For stage III colon cancer single-agent",
+          "sha256": "dcb280e827419965b4eab2ee8fb445ae41b8ea569018f59bf6e492f4cdb13fb1"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "Adjuvant chemotherapy for 3-6 months either",
+          "sha256": "2b15bc02ab999977f2620f5835637b916181d5016dca677bb43e037d79132746"
+        }
+      ]
+    },
+    "study/92s/sentence/6f1aff105aed0d5e944e@6f1aff105aed0d5e944e3a4fb17a71079f722fd1947e1570c2bd968a0eeced84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Ample evidence suggests that surgical resection",
+      "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
+    },
+    "study/92s/sentence/90cd87dbdb5b237e062d@90cd87dbdb5b237e062d4e44f98a51c838f1d49bfbd77f94229d867a02d93a32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "Radiation used in the treatment of",
+      "sha256": "42a4e4a4bb9c988d3ed895db4864aa0aa58b9ee44595486645e97549c41f752f"
+    },
+    "study/92s/row/a7ceac65d3e9076b3ae5@a7ceac65d3e9076b3ae5b5cff250b0420a97f1682732d33584c756352a638e96": {
+      "source": "Harrison 22e",
+      "locator": "p. 663",
+      "firstSix": "Asymptomatic patients with multinodular HCC stage",
+      "sha256": "da3f39a2859a62fcb3250d4a7df3983c832a3c83e2ecae1af18539fd27c2943a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Intermediate stage BCLC B is defined",
+          "sha256": "7a0799696fe9691d5c24e1f37f007f8021615dc003f50034235e0068ebad961b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Patients at intermediate stage stage B",
+          "sha256": "96332f3b4719fbd87d806a417c4c0a4c143c4d93df57a1bc2c8faf8279324810"
+        }
+      ]
+    },
+    "study/92s/row/68dabd1889e0dc33238f@68dabd1889e0dc33238fb36d58c9dbee44011ae33c91d67f87d9ad32dc9909ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "Age greater than 70 did not",
+      "sha256": "d9c1460d44abdcf9dbae1f23e59e0ffcb9696feea849c860f0dfd70d3f4680a7"
+    },
+    "study/92s/row/2b440438b478d23acc02@4fb87a1708cb2ba73aa427823cd4980e4b1db5e1fb39b70f5b10f4b747c78404": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "study/92s/row/e8ff61498d147b5c1a94@5bffeb6c1dec796116e3a045ed554426735a5e286080683ad0aa3db25cee49ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The added toxicity of nab-paclitaxel includes",
+      "sha256": "a4177a399d938aa0fbb859b48fb3562c0b705563a98069cdeb7b90afba52303e"
+    },
+    "study/92s/row/d97e4b06ce892c1a6cf6@c29b1b5cdc8b9a5de82610d7a6a178af028438c13c44e680ae625ed7ec749a93": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "In patients with adenocarcinoma of the",
+      "sha256": "9d0de641fda8bad20155e2acdb4865030d7699cad30fe6fb73a686f7e0abe4c7"
+    },
+    "study/92s/row/06f8ef6952e7e7647944@92ae899553731c9ebce13c18bcc08c90759a18ecae38f400f25de23d836bf5ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+      "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+    },
+    "study/92s/row/7c4a1934573ee552fb34@7c4a1934573ee552fb34c8bdbf3f8f881abe87d5b96720551902c8a81f6d5ba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Stents or percutaneous biliary drainage may",
+      "sha256": "c896b81091fd947e98049f3fcc7de661e63aa0188557eb2251ea298866b2b7ea"
+    },
+    "study/92s/sentence/66a4cf5c7c53bbc3ab34@66a4cf5c7c53bbc3ab340b3accf4afbe7fd815fb4fa222bab21a9fee99f78afc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "This estimate must be adjusted for",
+      "sha256": "c06d13d8b575b5ce1c07f690738de28bad6cb2b3ce03dbe98ae01fd16c321103",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1440",
+          "firstSix": "Since the risk of advanced neoplasia",
+          "sha256": "d2e44189d8df2495265cf154481f6a7c50ba5e963da2acbeb7c08ace3febc549"
+        }
+      ]
+    },
+    "study/92s/row/9cfb9408c982cb5d968c@d5078c9749a970a1db613af7aca0a5383e9a2d88a83231793ad455ab4f547a14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "For adults with metastatic CRC if",
+      "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "The mainstays of therapy for patients",
+          "sha256": "da84ceff5d5cb9c8e5f5681b0d919bec834892d6de81c6d26d8d886aced6b2a7"
+        }
+      ]
+    },
+    "study/92s/sentence/3874864735639b0886fc@3874864735639b0886fc8f68546220b9c98905b124964484381b963dc9c532d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "The REFLECT study of lenvatinib demonstrated",
+      "sha256": "ea6e78f3d088ad439c013e2591209219baa65c59ccf646558c96673f86c1f676"
+    },
+    "study/92s/sentence/6e5ac474262ebcd9cfce@6e5ac474262ebcd9cfce99ade6d008e54adcd2ec1468320223aee4f5b717127e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Optimal treatment for HCC in older",
+      "sha256": "b99a432c79d77321efbbb91dc1fae454654f60daecba8523a9895a3e5d5ec65c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1448",
+          "firstSix": "Hand-foot syndrome appears higher for older",
+          "sha256": "9f3d7a4da15593d1dd46444f0f4c6b2eabe1f31b5aeb9efa1899a2a8f4297b83"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1449",
+          "firstSix": "lenvatinib",
+          "sha256": "1bc8e84e0e7ddf2710c6b832d897c06988414170c85cbf0e763ae58038f0761b"
+        }
+      ]
+    },
+    "study/92s/sentence/0ad20bfe150c4af5f7c4@0ad20bfe150c4af5f7c40da8e6bfee4ccd9f62bbeabcb4d3100ffa0cae75bb87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "Treatment Anal Cancer Since the 1970s",
+      "sha256": "d61621f95f51fcac1b5a35300d1ef990752e2706fe6c83f15162617185a4b602"
+    },
+    "study/92s/sentence/1384aa6aaadb569e1440@1384aa6aaadb569e1440d1501e06a6dfd810b69921343573652d3de9b9929459": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "There is presently no evidence supporting",
+      "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d"
+    },
+    "study/92s/row/a46badda47ab7b66db19@a46badda47ab7b66db19a6d8395cfe2f27841447def77dd5ab0b5e12470e459a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Palliative Care Pancreatic cancer patients may",
+      "sha256": "e4f05239b8fbabd11a5b76f8e44b49fbf8131f9bd54c5c55694ea3db71e6866c"
+    },
+    "study/92s/row/69f377c78682f77147b2@b0f90d42a9a29088333389578a619c9968f0402b48cef488b458c1a72f1664de": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3"
+    },
+    "study/92s/row/4a045f6a944b22341ea2@637ea81499ce693ad6e7fad11813b0c1dbacef7d09f20089c5d849f8c2df2329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "In 2019 the New England Journal",
+      "sha256": "be16acf0f403876816374b7a0c738463881a49ecdab4ede598d195bf9e2b5ccb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "Following at least 16 weeks of",
+          "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "The median PFS was significantly longer",
+          "sha256": "6ef2c56083624b21b316664c91d6edeab1f39bd1025fa80a0a98b80f6539c28c"
+        }
+      ]
+    },
+    "study/92s/sentence/64bdec713234404c0fdd@64bdec713234404c0fdd0fb617b2b51c531287f6dcd6cfa9ed2cc2baf2f733c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Many oncologists recommend continuing 6-month IV-based",
+      "sha256": "10219a0b23b13c182718227aa51ef0a21d56d67da7c09d1f2e213edc171d8f58"
+    },
+    "study/92s/sentence/283396aa8f8d1af9358a@283396aa8f8d1af9358a42324fd37be7533e51d8504c5fff827feab6e88dcd83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Palliative Care Pancreatic cancer patients may",
+      "sha256": "e4f05239b8fbabd11a5b76f8e44b49fbf8131f9bd54c5c55694ea3db71e6866c"
+    },
+    "study/92s/sentence/7ce31d4a4cd22743c74d@7ce31d4a4cd22743c74da79a401f3e3cbdf359ace5ba1ba29b75dfff9c0995b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "For healthy older people who have",
+      "sha256": "4274dee985030051127fe522b8218ed844a8e313e53569e2e6f880e3ff05290f"
+    },
+    "study/92s/sentence/0a5fd278cb32ff205a45@0a5fd278cb32ff205a4564f82a2554ef333a13bd600ba96a23c012d3d019c1ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "There is presently no evidence supporting",
+      "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d"
+    },
+    "study/92s/sentence/5463a4dcae8527b16acd@5463a4dcae8527b16acdd970453bf02453113f7d9c48e3410dbd08cfd590c476": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "The risk factors for primary liver",
+      "sha256": "42d707f6a59ad31ecfbdbd2464ecc9f726f0dcab80e535296b00769e6c6e020b"
+    },
+    "study/92s/sentence/ccaf32fdb61f3e944ef5@ccaf32fdb61f3e944ef5e2eb3f291fb814fa1ef9ecdbc761a477a797a04c333a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Overall improvements in surgical technique and",
+      "sha256": "f12bc1c5fefa6d60df06b09970d0a7342963ee6412da42ba9eb27f1b75986449"
+    },
+    "study/92s/sentence/3915d71a5731670c6be0@3915d71a5731670c6be01613a6909365f1a4c01ba175f7127456b75d7847a2cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Older adults in the Nationwide Inpatient",
+      "sha256": "14d2f85e79695779073a0a2e02dd95e492d792c312cbfed7bc28b9fa8cebd4b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1440",
+          "firstSix": "This effect was even more pronounced",
+          "sha256": "f226716b5a44e826a576a96e858a828c0dc94f6a964f5dd6a44da1ddec3915dd"
+        }
+      ]
+    },
+    "study/92s/sentence/028245c3b05afe57fb1e@028245c3b05afe57fb1ee2454b176cfae8a5cfda680d8d4c012bd1eb71015199": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "Risk Factors of CRC Most older",
+      "sha256": "fc70f71146e4bcc0d12020d55d2583ccd0bddbf07e642f41591a8e395af2ec4f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "Hereditary syndromes such as familial adenomatosis",
+          "sha256": "aec388121e2c7b981566927ffa4ae08dc293f6475af332b5bef67531a7717c6f"
+        }
+      ]
+    },
+    "study/92s/sentence/60a0fca3f5d9985317d4@60a0fca3f5d9985317d40807bbb85bf5b7d27569c7e076bf3abb4392e9164d97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Extrapolating from subgroup and retrospective analyses",
+      "sha256": "10bd578e48b22915c7d09d318fe0332e3382283c5e6b3d006ad202972f989329"
+    },
+    "study/92s/row/69bd9d1982ec1ad2293c@d636c360b680e2e2e7c68d7a495534b9f32fe4533c2811de70b47c0b3e5c6738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "However stage II cancers with high-risk",
+      "sha256": "185a322d4a7a07dac46d899ada262f1d94a71da960fb5b67af18b109aa7db55f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "Patients with high-risk stage II and",
+          "sha256": "c75607607ed55ca103ba9a39d9df040fa4a62c7e2e4a10ead03efbc9da54c32a"
+        }
+      ]
+    },
+    "study/92s/row/cd4322b8086ee7609b9a@75366c9ad8e399161b3cef204ffaf96f8818a8563ca31b10b90a000a98130c18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Until then the current data need",
+      "sha256": "0694b97d999efc41567666bbd6dd342abb788023de0bddb6ff43ffe0036bc701",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+          "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+        }
+      ]
+    },
+    "study/92s/sentence/ad5ece11da397e8b24e4@ad5ece11da397e8b24e4e745f4667289410fd208492e1ec1d246f720f28391af": {
+      "source": "Harrison 22e",
+      "locator": "p. 644",
+      "firstSix": "For locally advanced adenocarcinomas of the",
+      "sha256": "f9dd34a0d3060f121f43696f2ef7122d5017537fba50d48cd441ac6debaf6d2e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 644",
+          "firstSix": "For selected patients with adenocar cinomas",
+          "sha256": "8bf3f2b3c49efc86ec302d4f26e0789863f1d8d34ef04ffea6ad066727ac8ae1"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 644",
+          "firstSix": "While the cytotoxic chemotherapy regimens used",
+          "sha256": "74a99e92e98d128e66db4da876ce3c78cee31496cf8244859cbcccf584638e55"
+        }
+      ]
+    },
+    "study/92s/sentence/eed84f1a4428f006096f@eed84f1a4428f006096fdbcadcfdfc113bd7cd0cc4b543ca491514691906ab1a": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "First-line therapy for advanced HCC includes",
+      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "In patients with contraindications for immunotherapies",
+          "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
+        }
+      ]
+    },
+    "study/92s/sentence/d398d03af9b21a91e47d@d398d03af9b21a91e47dddd12519b00228c23717774a65677efb358d24b74fbf": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "Patients with stage II and III",
+      "sha256": "6f326bbad949b101dc6fe1ad774e4a97d04a8ae51f3ed4fe8126d8a6f174bead",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "MSI-high rectal cancers can be treated",
+          "sha256": "c7623f13d9ab865b008e242df24aca4d0058ba7c6fe2a68465edc10ea786288e"
+        }
+      ]
+    },
+    "study/92s/row/b5e35737a66c101789cb@b5e35737a66c101789cbf3bbeff4e056bc3ffe56e6f22d6e4e3c13c5e626f58f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Older adults also appear to have",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1437",
+          "firstSix": "This in turn results in a",
+          "sha256": "51c890bf90feefa6b36610356e5fd002d58b9aab68ffd6a61467abf4c68089cd"
+        }
+      ]
+    },
+    "study/92s/row/1a6b3afe36e30a7eeb28@5ea3755913d313cbb0380b223c9d7d85501eae2e284051cab87f23bfbe145e8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Following at least 16 weeks of",
+      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "In 2019 the New England Journal",
+          "sha256": "be16acf0f403876816374b7a0c738463881a49ecdab4ede598d195bf9e2b5ccb"
+        }
+      ]
+    },
+    "study/92s/sentence/2ba6f78ba28e17c92f71@2ba6f78ba28e17c92f71f44a5c0b665395dc91ffeb990bf462645f895051780b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "The primary conclusion of this pooled",
+      "sha256": "474634c8af9667adf86d95ddb510d647d7b55e2d26307fef3e4cb122344e4fac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Another US study however could not",
+          "sha256": "b63e261e2a371782b529052d3666f2d9027626455582cc9486046c9f246ecf98"
+        }
+      ]
+    },
+    "study/92s/sentence/b82351b58c4b2c586e2f@b82351b58c4b2c586e2f642621cb738d968c5d27051d6632535fa6c4324ece1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Although older adults tend to have",
+      "sha256": "c80739c5515241aa5d1157bd8f9a42b59149c9a2bda7d5876dcea8ce8e83a4fa"
+    },
+    "study/92s/row/8f8ff4e3340634c26f0a@b5e80d128c0d63ab8a9e2d2081776201041c77ecbe40929358ceb7f05fec0625": {
+      "source": "Harrison 22e",
+      "locator": "p. 518",
+      "firstSix": "18 i AZopoyewsy pue AZo osuC",
+      "sha256": "ce86cc7a81cdd643e60f2f528348cb250e6eaf01a3a9e9987ac1ab705789c09b"
+    },
+    "study/92s/sentence/31a699049795dfff276e@31a699049795dfff276e8db5e1768a6afbae1b513c83d7815d4443dca2e9493f": {
+      "source": "Harrison 22e",
+      "locator": "p. 653",
+      "firstSix": "TABLE 86-1 Risk Factors for the",
+      "sha256": "5a84d82542d4b0ae9161362b143c191478f936f126e8aad3f9800bc0c75afeda"
+    },
+    "study/92s/row/06f8ef6952e7e7647944@92c7ec6bcb1d5dab8ad7515e28562d0c03df8790c721dede1965b3cb9929d13f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "Although severe hematologic toxicity was increased",
+      "sha256": "d13dd162c8a29605b205a6a08981967b63c7c2187383b30047e186b9aad290b5"
+    },
+    "study/92s/row/a8a84b493a10ec8357b4@a8a84b493a10ec8357b4077d6a0f7752d361392ff664d526c134064ca33998c3": {
+      "source": "guidelines/NICE-NG85-pancreatic-cancer-recommendations.html",
+      "locator": "section: 1.5.1",
+      "firstSix": "Consider EUS-guided or image-guided percutaneous neurolytic",
+      "sha256": "2ef0538b3c90e1e9b6b133bdc3343d5032a2203d05d9544c73bfd915ec0861fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "For pain management celiac plexus neurolysis",
+          "sha256": "02aba6c37e3202f63e8a16568f04a9d52e8c22816cbaf59f5a6af0a3e2d135de"
+        }
+      ]
+    },
+    "study/92s/row/a6a545a3caefb149ec50@57a200b7f25f2814a44bf454d49c9e1ab11db6cfe07924fcae2f6c317da4c281": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "In adults 70 years and older",
+          "sha256": "123d044688229f742d50d8d62b4ef383ffbace4e489a9a7dc4da0ecb545f13aa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1442",
+          "firstSix": "In conclusion it appears that postoperative",
+          "sha256": "44c5c465ada5f6b4bf967df834389b9d14aab083aa89795e63240fe56d99b502"
+        }
+      ]
+    },
+    "study/92s/sentence/d802a060f48e8a52b418@d802a060f48e8a52b418e784d2aad603c03621a36a1b9b1420059709a1ba994b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Advanced CRC Surgery advanced CRC Removal",
+      "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
+    },
+    "study/92s/sentence/35898b63136f3ffaa650@35898b63136f3ffaa650d963bb51ae929ae59728a4bbd2312e50f02123d4aec4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Results were released from the RAINBOW",
+      "sha256": "d091eaf09337cd724e2ee353243c1657270db99fb696e28be2a613948d3b4558",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 649",
+          "firstSix": "When disease progresses after first-line treatment",
+          "sha256": "72ffbe25cf5871a72b13cd979e5039e22d9715867c1c6c3139b1194eadcf388b"
+        }
+      ]
+    },
+    "study/92s/row/ecf06d1a6a40c119889d@6250d878c3aab6282714650af2298cecdfbc22ecb8285cd30ca9cb6cabf16eb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "HUS is characterized by microangiopathic hemolytic",
+          "sha256": "be9f6f19cab3236c342eaf1ddbf009f0d30003ca7dad3b39717c5d1aa0b7cae7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2381",
+          "firstSix": "Other laboratory findings of thrombotic microangi",
+          "sha256": "6a5a04fbe2c3e140e1b7552eb45ff67e3d5cc33e3d6a97fe7fcf76727a45deb8"
+        }
+      ]
+    },
+    "study/92s/sentence/e997ca1ccb1dfb23cc2c@e997ca1ccb1dfb23cc2c6724292f687a6e611a1e455388fb8c9917aa15609098": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Thus far age-specific data are not",
+      "sha256": "b7fe26738053e4ff2a5541a0dbc4193fa3d840d97399cd04a2bb27d4b0fd9cd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1449",
+          "firstSix": "Second-line therapy for HCC now includes",
+          "sha256": "31cf64a46a829c77bb85852b4869417ade90648db81ff5c0848430a98a80b17d"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "In patients with contraindications for immunotherapies",
+          "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
+        }
+      ]
+    },
+    "study/92s/sentence/5543efee816cfeceb1ec@5543efee816cfeceb1ec0c3591bcf902772d4acbe7e46b237a9964037208b9ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "The value of periodic CT scans",
+      "sha256": "04baab3d9522815e9bc440a32e1b6590aeda16a2babba41aaf4486abb2629bdb"
+    },
+    "study/92s/sentence/d9a0ad99e6fe310e5b60@d9a0ad99e6fe310e5b6003dba068cf7676ea5091377e152e5ea5b67f43a5566f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "Of these aspirin has been the",
+      "sha256": "4e4e47174335bb850103699756da89b8cb2354a1367dd77bb13ca72ebaaafb20"
+    },
+    "study/92s/sentence/bee1253086b10b671f0d@bee1253086b10b671f0db26c5360e7fb14b62c42a8b0996effbf21def439759a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Advanced CRC Surgery advanced CRC Removal",
+      "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
+    },
+    "study/92s/sentence/640a572ac656e42c6c8f@640a572ac656e42c6c8f35565779b7538f16e050b16793f321c0d17e38d9c241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Surgical resection represents the only potentially",
+      "sha256": "765dcf72acb170f0f42571300235734bb21a561ce0e38300b4ceb2cf6516a633"
+    },
+    "study/92s/sentence/2443108387fc1313102b@2443108387fc1313102b252532b2b9e4814360eb5bc888db5971e15f009ec3e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "Risk factors for adenocarcinoma include chronic",
+      "sha256": "d50157d5f5f210f80327b28ce6a5368578469219735c597b8a0cc02287c44d64",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 642",
+          "firstSix": "The most established high-risk factors for",
+          "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5"
+        }
+      ]
+    },
+    "study/92s/sentence/2272cfdc01a966c5cf13@2272cfdc01a966c5cf13654c990a04913fdba4be339289386046ee1699d3c235": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "Increased risk of anal cancer has",
+      "sha256": "8c3ec36035dbab7dbfa744bd9808b74eeeb6e3c6f74b4a9a3f23ac5bbf3c818c"
+    },
+    "study/92s/row/69f377c78682f77147b2@b6c1b7cbe04ae409e710d52779c5afc50d63632d71ece31563d395c25cb17015": {
+      "source": "guidelines/PubMed-33264544-Andre-2020-KEYNOTE-177-pembrolizumab-MSI-H-CRC-NEJM-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Treatment-related adverse events of grade 3",
+      "sha256": "dc5cbdbfb10a9f54a6217aa17fcc4bbe27d68f283cba2fdfc8271b8268cee7e3"
+    },
+    "study/92s/sentence/4778032c2f337d11983e@4778032c2f337d11983e76b57373abd43b20d8314295c00517fbd3904ff0f927": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "While severe neutropenia 40.4 vs 33.6",
+      "sha256": "05657b7ddf93d15ec7c67da363c0b2f7b37f396f101e817bcbffec2746303c5c"
+    },
+    "study/92s/row/ccffaecc7d637a5e2af7@ccffaecc7d637a5e2af70e69cccde4815e9be78c28da7227c158ee53bf38f4a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Older adults also appear to have",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91"
+    },
+    "study/92s/sentence/49b250125811ee18ad23@49b250125811ee18ad23cd455819dee9a3ad9eb23a297d7151e0aa5eee964fdb": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "In patients with contraindications for immunotherapies",
+      "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
+    },
+    "study/92s/sentence/b643bca4e16ef0feff82@b643bca4e16ef0feff822ca1c3201ccee759d0172358aac574672e08d3c6e6a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 674",
+      "firstSix": "674 Histologic Diagnosis A histologic tissue",
+      "sha256": "429c3ad79ef5800dcfa163ba1264a5e11e5986ae0925f944be5396d9ea8468b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 674",
+          "firstSix": "A core needle 18 to 22-gauge",
+          "sha256": "4ec525a5fe019d0680ed8b68680da9f5563fb0527a87e3e1978133e35978bbf3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Thus a disproportionate number of older",
+          "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c"
+        }
+      ]
+    },
+    "study/92s/sentence/a9d45d01f63e2b079c49@a9d45d01f63e2b079c497b33332c4191fb382876f0bd0dfb0d46cfb66b70618a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Therefore it may be preferable to",
+      "sha256": "2938a72093ca85040078f6c28714d3798afef9aff21a18cd21d0f622a8ccfad9"
+    },
+    "study/92s/sentence/efc3e05827a6e36732ea@efc3e05827a6e36732ea7b275ec8e1ac1b363697a057fb727313f5629880415b": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "As a result the unexplained presence",
+      "sha256": "22872f7b80bccf64813e6557a30a30654e53e25b199b11ea670c27e39f9b0f6f"
+    },
+    "study/92s/row/6305b4e0cc62bc96d3b4@6305b4e0cc62bc96d3b41e97a8aeb566d17c070f0c7dc0dcee63a0b106d77ca5": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "The most established high-risk factors for",
+      "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 642",
+          "firstSix": "Less common risk factors include chronic",
+          "sha256": "d52a071a9bee6097fe7e136fe120a03c71127108ba6874b1ccc9e72428d123a5"
+        }
+      ]
+    },
+    "study/92s/row/01fef22be83526ae8615@01fef22be83526ae8615a9dc4456972d71db0afa41f7ec590199b84a3cc00ba2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Studies suggest that older adults present",
+      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
+    },
+    "study/92s/sentence/1f4435d201a05db09d6b@1f4435d201a05db09d6b05efb8b7b646766d78021c99792f48f7e385698fd25b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "In this study patients who received",
+      "sha256": "72155aa92bfe10d5c47b016d8a7d8e276c99faf6307f607b5eb1d53b32db1beb"
+    },
+    "study/92s/row/12947e9c3fa5a95c6820@12947e9c3fa5a95c68206b1b3ea54cd7f5f821ded263538fd30f11e4a097d1c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Sensitivity of FIT to detect CRC",
+      "sha256": "068481d202538e8b5ede221f2e70fa434333a1cfeb3609700c044693599fe5d3",
+      "also": [
+        {
+          "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
+          "locator": "section: Stool-Based Tests",
+          "firstSix": "In 4 studies n 12 424",
+          "sha256": "7c3365f05c50cd53e7cf861d8011ddea96dbbf945c06135e992dea5fc4ef10a5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "Despite better sensitivity stool DNA testing",
+          "sha256": "2e12be59d6fcd3c46d1af569be593fc8b480c1550ae84e4ff9d08cec39505d2e"
+        }
+      ]
+    },
+    "study/92s/row/1361ca2607800cd2e2ee@1361ca2607800cd2e2ee6b6d77db15a2e2d9d87241d80e15c495fef8f137180a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Randomized trials have demonstrated that routine",
+      "sha256": "063f57a616a686e4dd997b92840e1799ddc0a5ccc0fe9f37cab36de36d3fff72",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "However false-positive rates are high with",
+          "sha256": "7cd63ddc65cf6b78e9dff58238b03ed8b12811240ec848b6127c65e83e2b9cf4"
+        }
+      ]
+    },
+    "study/92s/sentence/60fc45898f73949ff137@60fc45898f73949ff1373f7e9a7d07f80fa4bbb75dc12e349c32a3d86977a01e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Colorectal Cancer Time-to-benefit for colorectal cancer",
+      "sha256": "717bb56d17575ddbfe2fb9a1e2ee617c06b1a10f17284fa4f6a59455bce70491"
+    },
+    "study/92s/sentence/c1126c094daf94aed844@c1126c094daf94aed844734d7c9408f208f8832e0699ddd44d90f6383b88da5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "It may be reasonable to discontinue",
+      "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
+    },
+    "study/92s/row/4a045f6a944b22341ea2@e5574950a3a91036689dcdcc394ff69465776b3303be18ad677f6b6c9c1a463e": {
+      "source": "guidelines/PubMed-35834777-Kindler-2022-POLO-final-overall-survival-JCO-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "No statistically significant OS benefit was",
+      "sha256": "be7c051a9f18967e4dfe201edd952c345bf8099f8cc86e08489610e3e8a25aa4"
+    },
+    "study/92s/row/79001b30205c0527b272@29689b4004d8da7dc545fdf0da89825591e7f06e93bcbe31294673534d94c89f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "While severe neutropenia 40.4 vs 33.6",
+      "sha256": "05657b7ddf93d15ec7c67da363c0b2f7b37f396f101e817bcbffec2746303c5c"
+    },
+    "study/92s/sentence/d7c5067b59c6e1af5072@d7c5067b59c6e1af507264c5f209587aca9216892423562e8449968579a2fb09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Molecularly targeted agents particularly sorafenib offer",
+      "sha256": "48580f108ee3d04077a225625059ff284f3d92a9ac94070f19f5be3c2527cf4a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 663",
+          "firstSix": "Asymptomatic patients with multinodular HCC stage",
+          "sha256": "da3f39a2859a62fcb3250d4a7df3983c832a3c83e2ecae1af18539fd27c2943a"
+        }
+      ]
+    },
+    "study/92s/sentence/75a46e9e91807905677e@75a46e9e91807905677e8e39ee5e03e27636d9eab8129e986b25a8b461cf6876": {
+      "source": "Harrison 22e",
+      "locator": "p. 654",
+      "firstSix": "Universal testing of colorectal tumors for",
+      "sha256": "239246db38a798319b6d51013d07b20987711dc6891b46dd1c3fb49f9b0a4e2e"
+    },
+    "study/92s/sentence/f9ef0f03c78f05f82523@f9ef0f03c78f05f825234356c733e654394f1ae0a16996c52c00b0205f8cdcfe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "The US Preventive Services Task Force",
+      "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7"
+    },
+    "study/92s/sentence/46d2bd1a5cf0d37f4eb7@46d2bd1a5cf0d37f4eb71cc405d3210e23b4095e24a5b9cae068c5d0c9306b1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Colonoscopy is the most invasive CRC",
+      "sha256": "704ae62c56710bd9e25f1b058965a0d00900fabecaabc0525a1f87c2626ffbaa"
+    },
+    "study/92s/sentence/04a4c34693cc6235d478@04a4c34693cc6235d4789a34017a259349c2ad46cbf8a0e0bfd9a317766e5ac8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "With this technique 60 to 73",
+      "sha256": "51773fc87e76dbe718b47a5dc274b19363866ef7d617cb80af8eff71cf2590a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1451",
+          "firstSix": "A small study evaluating this nonsurgical",
+          "sha256": "9da23504d814b0ca98a17390aa153c1bd635dd477bf04dd729cbeb0a7f10972a"
+        }
+      ]
+    },
+    "study/92s/sentence/ea45a67d68f84811df27@ea45a67d68f84811df2796dbccc75b343e9fb1a71fc1c5ddbef9f0f2261480a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "The analysis established similar 5-year overall",
+      "sha256": "9c3e70af94e66532b005dc0c17e80b5290b10f099044bec05f7c0a967005c8a9"
+    },
+    "study/92s/sentence/ed91472074e469175ab7@ed91472074e469175ab7c8b324e20238bf172e6921222d390cab11baff0babde": {
+      "source": "Harrison 22e",
+      "locator": "p. 655",
+      "firstSix": "However prospective trials using aspirin to",
+      "sha256": "9597b8a9ed6ce627becbe8dd4beba7ba5bf697b81fdd1097b296d38ae638688d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 655",
+          "firstSix": "However given the potential side effects",
+          "sha256": "c4bf525d8f2457b5d3dd2891f4e51a8d310ff781ce4d9a0588ce9803891cd506"
+        }
+      ]
+    },
+    "study/92s/sentence/41b127f15a07fcfc7bfc@41b127f15a07fcfc7bfcccefb8b03db7a1db90fe0852d07c13e3a9eeb3ef87c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 642",
+      "firstSix": "The most established high-risk factors for",
+      "sha256": "f425da3444f74795c50e56fc5850538384a37e0ff715e6b8c19a0e38187c7ea5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 642",
+          "firstSix": "CLINICAL FEATURES E PRESENTING SYMPTOMS The",
+          "sha256": "64ed07f156b7389e68466454a6e1248742b373a66f8858b6268b26d0ad969aa9"
+        }
+      ]
+    },
+    "study/92s/row/7173fb176140af3e4ec7@7173fb176140af3e4ec7a0ddee7981137c325e90298909a127c8791a70b57c61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "In randomized studies older adults are",
+      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55"
+    },
+    "study/92s/sentence/7d3e09319926d1dd87c7@7d3e09319926d1dd87c7a3f38f1e29ee805c5696bb7806c5d4fb7d6d9392a25f": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Because stool becomes more formed as",
+      "sha256": "041c20e24d29dacba7d34d2c404680ce95457c625ef9f2ae73fb42b832808e0d"
+    },
+    "study/92s/sentence/9bd3ace6be23ad4320a6@9bd3ace6be23ad4320a6eb529b6c435aa5cd6d5ccae79eac1f30cd37a3f9f2d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "The detection of metastases should not",
+      "sha256": "aeba1d02be99d3d9a069d9120899aaa38b51e4bc983a2b6c989f8fe17190b338"
+    },
+    "study/92s/sentence/3e8eb5752ce68ec3a435@3e8eb5752ce68ec3a4352d919d098ae225724cec3d0ef9be8530aecda5cb717d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "One measure of frailty G8 was",
+      "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1435",
+          "firstSix": "Where we lack data specific to",
+          "sha256": "feab5df2f62097ee2ffce3f85ba6570dffe8a73b615016d439837ff39880fd68"
+        },
+        {
+          "source": "guidelines/PMC12803700-ASCO-geriatric-oncology-2023-fulltext.xml",
+          "locator": "section: PATIENT AND CLINICIAN COMMUNICATION",
+          "firstSix": "The decision making for choosing the",
+          "sha256": "af3a18b9b3d6fa9609933421f3d9063424764a92430bd8a61b427b1cec1488bc"
+        }
+      ]
+    },
+    "study/92s/sentence/11b44f28510b1f1c291f@11b44f28510b1f1c291f05bc49503df18ea36efb460979b7b24a49502e016e40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Palliative Care Pancreatic cancer patients may",
+      "sha256": "e4f05239b8fbabd11a5b76f8e44b49fbf8131f9bd54c5c55694ea3db71e6866c"
+    },
+    "study/92s/sentence/454d4fb6cfba96abf2b1@454d4fb6cfba96abf2b10a499dba165a02e7570223c97de572ee736199b9dea0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
+    },
+    "study/92s/sentence/d70c53e459e7be04473d@d70c53e459e7be04473d50192d6e4eb3709e2e5109bb485bfd679de0ca168568": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "The detection of metastases should not",
+      "sha256": "aeba1d02be99d3d9a069d9120899aaa38b51e4bc983a2b6c989f8fe17190b338",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1442",
+          "firstSix": "Advanced CRC Surgery advanced CRC Removal",
+          "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
+        }
+      ]
+    },
+    "study/92s/sentence/7691e98404b7eb7e5ba3@7691e98404b7eb7e5ba3a8fa280b24fa0f2c68456af65efe45a4052d19a576f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 649",
+      "firstSix": "While the cytotoxic chemotherapy regimens most",
+      "sha256": "b6fce749343628b383abb2397fae290a0b2e6bb9035a020ee4650aed2c982369"
+    },
+    "study/92s/sentence/ba28866776c8255e5413@ba28866776c8255e541317a4b5f132595fe81f36b0b03e06321b552e9d816bc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1435",
+      "firstSix": "Where we lack data specific to",
+      "sha256": "feab5df2f62097ee2ffce3f85ba6570dffe8a73b615016d439837ff39880fd68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1435",
+          "firstSix": "Additionally early referral to an oncologist",
+          "sha256": "d1ac48f018ab83789940cf8948624bde7e29581ed8e0b9b305287da0de83235f"
+        }
+      ]
+    },
+    "study/92s/sentence/5e9a3ec7664e8c48d908@5e9a3ec7664e8c48d9081c57e214096dbfa75f82ef1aa202e66825bb4ed19e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
+      "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550"
+    },
+    "study/92s/sentence/72810d1ea41b513322d2@72810d1ea41b513322d2e001f0d9aa94dd1be32a803f97afb5062d6e18f10656": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "The phase III multicenter European SHARP",
+      "sha256": "2d141d5b4e292fa2a7ceff69798f93690c723ffa1152c88d54e21d1180d89776",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1448",
+          "firstSix": "OS was significantly longer in the",
+          "sha256": "d00fad12623b080aa3fb3ebeee2eb3839f895c290ba6c41cabfca1c8c92b3fab"
+        }
+      ]
+    },
+    "study/92s/sentence/1e86446f597485446506@73172cdb6b9da60713044dbb9691891565e746f3b295bb3249674ea0c6b19903": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "While some investigators have noted that",
+      "sha256": "ce895d1582b98815115374c7163933258393c246cd4dd61835df1abda5a28902"
+    },
+    "study/92s/sentence/1140217298d7d83d2ed8@1140217298d7d83d2ed8ea2dc879788eafac88d33b026b8398363e6f35aee5d7": {
+      "source": "guidelines/PubMed-40554738-Kawaguchi-2025-SURF-RCT-surgery-vs-ablation-HCC-JCO-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Patients with a largest HCC diameter",
+      "sha256": "987b4540f623583da207f936353fed7e42bb6b5c355ab453da440595dfcf4428",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40554738-Kawaguchi-2025-SURF-RCT-surgery-vs-ablation-HCC-JCO-abstract.txt",
+          "locator": "section: CONCLUSION",
+          "firstSix": "The SURF trial did not demonstrate",
+          "sha256": "185633f1561e49784390596a02e6fa59fb9683e05269dd69e90d4f7e622f844b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1448",
+          "firstSix": "While recurrence-free survival appeared similar with",
+          "sha256": "4c825c9d84a96c6f44000f73cf40c04306de352d476b08e0c8fa029907cf8822"
+        }
+      ]
+    },
+    "study/92s/sentence/97d06d89f7bea94a1b88@97d06d89f7bea94a1b884ac6f5960752d9d566c8dbfbc0fc143616114d86834b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Advanced CRC Surgery advanced CRC Removal",
+      "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
+    },
+    "study/92s/row/68c9bdfdaefa01d10690@d07e7af0487466e19dea5b442e5022308a332a2f6d63c128930fc84b3bff6229": {
+      "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
+      "locator": "section: Stool-Based Tests",
+      "firstSix": "Positive results on stool-based screening tests",
+      "sha256": "1dc095976147d01a2e30e3f7fd0b014278edf8170515cab13cc68c00f36e2443"
+    },
+    "study/92s/row/e7475fcf282087789acc@d77eb75bfec51e0622b398750054c5a8f59949c2bab331d4d8bd85d09b039c3f": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Encorafenib plus cetuximab is recommended for",
+      "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
+    },
+    "study/92s/row/69bd9d1982ec1ad2293c@e759e0e5367c53c64ac27d74b8bca370c781fd48066fd7cc7dd38d310c485885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "A benefit for postoperative chemotherapy has",
+      "sha256": "ab12d0db9596c490ed1a3b0590f976334dfd4de7c72e72ae7226d58f8f4f0498"
+    },
+    "study/92s/row/a6a545a3caefb149ec50@d6bed21b6ea09da5e3734483ccf3ecdd8756caa9fc9d4e4fc413b295510d79f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
+    },
+    "study/92s/row/866b0c14b5e15452c676@fd0d7dbb71c76bce68d4a00a1b6c07fe59e75ddc04000b883c2381642d024264": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Patients with known interstitial lung disease",
+      "sha256": "296aacf883bec583ef39dc49c59ac50bce516bc6fe8bdd50fe2d968cf4ebcf28"
+    },
+    "study/92s/row/69f377c78682f77147b2@1253af067b394ecff710202018645b6e14701694754fdd4aa9e549c9f568b5ca": {
+      "source": "guidelines/PubMed-33264544-Andre-2020-KEYNOTE-177-pembrolizumab-MSI-H-CRC-NEJM-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "At the second interim analysis after",
+      "sha256": "ebe9d6c0e31c856cd77f9a530e03bcba13e60c01e3f8d25488b59e3893307b74"
+    },
+    "study/92s/row/8f8ff4e3340634c26f0a@881b11e794aa200b054d685f308de5219ea29d5d68b0a1fc22d651c8e7d726f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Although colonoscopy appears to be particularly",
+      "sha256": "1e066172f1285813d2d50dedfc2c857b3828583c9c64780b2b798970e0dfd461"
+    },
+    "study/92s/row/9cfb9408c982cb5d968c@d623826b12aeab84deefa6991bdf6a3b47a6013fdb26d7f3763aa01f3286f6aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "For adults with metastatic CRC if",
+      "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "Cetuximab/Panitumumab Cetuximab and panitumumab are monoclonal",
+          "sha256": "2237e9b0d13e0fad1341535258648c065c524cd6eefaee7d8630fb5796f6df57"
+        }
+      ]
+    },
+    "study/92s/row/cd4322b8086ee7609b9a@4f6e584f3fcf886c46201293492d9b41b4488ebc8fbb878966c749f789e8604a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+      "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+    },
+    "study/92s/row/f86ca21465bcb6cc1e2f@69bb3c65b740581263559f266eaffb22b088cba8483f1e3c969133997de837d4": {
+      "source": "guidelines/PubMed-33271092-Andre-2020-IDEA-final-overall-survival-LancetOncol-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "Overall survival results support the use",
+      "sha256": "1b253bba2a6acd007bef33ddaec8ba9da43f4eb7fb9cf923fbd08e899ac59be8"
+    },
+    "study/92s/row/df41c34072aeb15f58ab@f6ffd04345044646512a11816c66bc867b29fb1ad9b1063c280fe4057aa1d0ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Currently oxaliplatin can be considered for",
+      "sha256": "a56f335188ad3c736cb0fab1d9aaf654600d71bd06805f6633486e2ceaacfc7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Until then the current data need",
+          "sha256": "0694b97d999efc41567666bbd6dd342abb788023de0bddb6ff43ffe0036bc701"
+        }
+      ]
+    },
+    "study/92s/row/f86ca21465bcb6cc1e2f@317cf328192cc13c894537a9a6df56d6787ba8384fe784f39c0414522ca95040": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "In 2013 an updated analysis of",
+      "sha256": "aaa208a52044cf1ced7e8575f755b21de6fa9f4768c8d56513383aa5066aae8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+          "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+        }
+      ]
+    },
+    "study/92s/row/df41c34072aeb15f58ab@b0ba1cb4166b085e2f79b14f7bc280704a72b11ae4bccb600ef971a564537fba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Currently oxaliplatin can be considered for",
+      "sha256": "a56f335188ad3c736cb0fab1d9aaf654600d71bd06805f6633486e2ceaacfc7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Until then the current data need",
+          "sha256": "0694b97d999efc41567666bbd6dd342abb788023de0bddb6ff43ffe0036bc701"
+        }
+      ]
+    },
+    "study/92s/sentence/c2cb9fa195c01112ec63@c2cb9fa195c01112ec632003618d288b3f38b2a7300dc9b1d6ead3af44c6e3c1": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Patients without mutations of the RAS/RAF",
+          "sha256": "32f7c9843dd4988aa285daf9269fab1c69496b149d33c49421c2741e9cc819f7"
+        }
+      ]
+    },
+    "study/92s/sentence/54b9e9e28f8a0d3e4ebd@54b9e9e28f8a0d3e4ebdbe077e30fc39d5c05d5ab39922e6ef923deecbb18b20": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Patients without mutations of the RAS/RAF",
+          "sha256": "32f7c9843dd4988aa285daf9269fab1c69496b149d33c49421c2741e9cc819f7"
+        },
+        {
+          "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "Encorafenib plus cetuximab is recommended for",
+          "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
+        }
+      ]
+    },
+    "study/92s/row/df41c34072aeb15f58ab@e10173f61240a0ae5a109074927da46125c4300a4a0a3cae6f3b0fc569cba677": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "The data showed trend toward a",
+      "sha256": "89234642f4ff9bb09f1d1dbc6a3d66185bea1139cbdaf44c5ad7ca15e8ac6a10",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "In 2012 Sanoff et al published",
+          "sha256": "a40f63eb7f0adeb34f281cb4bb25d6dc81a5e5df04474d9154e41a911f6c4280"
+        }
+      ]
+    },
+    "study/92s/row/55d1066d3c87e1a8651f@83c9c4fd71a7c5952d08a06142ad4e7738110cc54fe4645d9b3fe050dbf433ea": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Patients without mutations of the RAS/RAF",
+          "sha256": "32f7c9843dd4988aa285daf9269fab1c69496b149d33c49421c2741e9cc819f7"
+        }
+      ]
+    },
+    "study/92s/sentence/8d57cb2243402c5540e8@8d57cb2243402c5540e8a3bf32768ebc9c83a5f455e21f32b285b275e083826f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "One measure of frailty G8 was",
+      "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1448",
+          "firstSix": "In a retrospective multicenter study by",
+          "sha256": "dd74305fbb22e573381bc1de6ede0d2250d9a4c5cc319f18a36ea67c6f61d2de"
+        }
+      ]
+    },
+    "study/92s/sentence/5465a6ce335d1e694d6d@5465a6ce335d1e694d6d52dc52caf67a6b90483d1f44c4bd5baa54dcd83809aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Similarly the operative mortality in 138",
+      "sha256": "028b0cb73e3acd92bd88cbc900034d8b0b205adc17fd261136e965b7fbb0e543",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "These results are virtually identical to",
+          "sha256": "03bfd056fbf8ceaa08066541a691e356af6d4a3c3e040f1b77a96e5ed142edd7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Ample evidence suggests that surgical resection",
+          "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
+        }
+      ]
+    },
+    "study/92s/row/55d1066d3c87e1a8651f@1dfe3ee518da2e4bb12b335b518c6eca4ffc19a3b02373b6fb29d9faf16ecfd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "A severe rash early in the",
+      "sha256": "34b3a218b13d8d3dd72004005b03b7bc2552012d2d79bb232646efa9ca727ee3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "The most common severe toxicities of",
+          "sha256": "2371d4fd5b95e6549815fac2642806f00fce3b24958a18a26ac852e65f8b7e74"
+        }
+      ]
+    },
+    "study/92s/row/df41c34072aeb15f58ab@30876f4d98eb3823737bee5297a0daea465a83668f8c2d7012882ecd56fb5c92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "In 2013 an updated analysis of",
+      "sha256": "aaa208a52044cf1ced7e8575f755b21de6fa9f4768c8d56513383aa5066aae8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "Additionally a subgroup analysis of adults",
+          "sha256": "28883e0d2b1737d9c3a6262262cd610acabb3e44e4c010bd02d16afc7afcbd53"
+        }
+      ]
+    },
+    "study/92s/row/5074cd313683b67a08f8@ec21e3a878ec099afbeaa26f9605178972c501395da033645c889a0dd2e1e8ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "Therefore bevacizumab was felt to potentially",
+      "sha256": "029380263b875053061ba8164161e9b97f134206e1ec78301296d6e4b4b3a880",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "Bevacizumab may increase the risk of",
+          "sha256": "102de77941dddf4e8efdc14008caca20faf0900cf267111c86ce377096d0b420"
+        }
+      ]
+    },
+    "study/92s/row/5074cd313683b67a08f8@14bcfe73a6bef41ec9b211fff40e22144f4c97cd7e151917c0efd1179f0a8f0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "In multivariate analysis persons 65 years",
+      "sha256": "e89b7f7dfaac7ae1132ee195e4462dda969e4745645b7189e3cdb831410415df",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "This risk increased further to 17.9",
+          "sha256": "f6766638ae587fcd586e5948f197d5c59cbee3b6f6b1c83f45954b3c1521b857"
+        }
+      ]
+    },
+    "study/92s/row/5074cd313683b67a08f8@60e1f15b4b5da3558db152514c134cc123057ae71580d3fe766446fdc0dd0f5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "Bevacizumab may increase the risk of",
+      "sha256": "102de77941dddf4e8efdc14008caca20faf0900cf267111c86ce377096d0b420"
     },
     "study/39s/row/e81e8458e5378988ce8c@e81e8458e5378988ce8c316ac9474bdf72136b685915a689fcf271c6abe93148": {
       "source": "Hazzard 8e",
@@ -612748,8 +614558,8 @@
       "change": "4325e8c194749c83a8f692acf78c21243d50844a8e29e3073df641fa45bf2c96"
     },
     "study/92s": {
-      "issue": "lost-facts-2612/92s",
-      "change": "c54a3f456728b7dd7fabeb44959a2a83ff51c5fd708e724f1f9d335bc7ee9531"
+      "issue": "t5-2712/s92/92s",
+      "change": "a9561455352ec1c1d9d51535c1f093e47184450e23a54e850a6c2244bfdc3624"
     },
     "study/93s": {
       "issue": "lost-facts-2612/93s",
