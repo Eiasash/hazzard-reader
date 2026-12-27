@@ -1877,7 +1877,7 @@
     "study-target": [
       "108s",
       "full",
-      "unvaccinated or not recently vaccinated high risk"
+      "give her oseltamivir as well in the preventive dose"
     ]
   },
   "mcq-64f1451ca05f716a54ecf7ae": {
@@ -3391,7 +3391,7 @@
     "study-target": [
       "108s",
       "full",
-      "less pronounced fever more wheezing in hospitalized"
+      "both come in winter and oseltamivir does nothing against rsv"
     ]
   },
   "mcq-b12477251a8488577c30c601": {
@@ -7642,7 +7642,7 @@
     "study-target": [
       "108s",
       "full",
-      "inhaled zanamivir and intravenous iv peramivir"
+      "a single dose of peramivir into a vein"
     ]
   },
   "mcq-21029fed127325963180bbf5": {
@@ -11519,7 +11519,7 @@
     "study-target": [
       "108s",
       "full",
-      "hand hygiene gowning and gloving may curb transmission"
+      "gowns gloves and clean hands can hold it back"
     ]
   },
   "mcq-90ad42a1c408715c50aac594": {
@@ -11687,7 +11687,7 @@
     "study-target": [
       "108s",
       "full",
-      "reduces mortality in hospitalized patients requiring oxygen"
+      "it lowers the mortality of hospital patients who need oxygen"
     ]
   },
   "mcq-4ca8757426e0f445b1b3a4fe": {
@@ -12240,7 +12240,7 @@
     "study-target": [
       "108s",
       "full",
-      "myocardial infarction"
+      "look for the infarction before you settle for"
     ]
   },
   "mcq-f87c56a418e9b4c3bc372b7a": {
@@ -17287,7 +17287,7 @@
     "study-target": [
       "108s",
       "full",
-      "rsv is clinically indistinguishable from influenza despite typically milder fever and more prominent wheezing"
+      "fever is more typical of influenza wheezing is stronger in rsv"
     ]
   },
   "mcq-4022e7f03af5b3eaeb7ba769": {
@@ -23218,6 +23218,97 @@
       "106s",
       "full",
       "without a new urinary symptom she gets no antibiotic"
+    ]
+  },
+  "mcq-f297a4ae2b83c4e68890a250": {
+    "study-target": [
+      "108s",
+      "full",
+      "enters the cells of the airway through the ace2 receptor"
+    ]
+  },
+  "mcq-fd87e9c1bd94354816599257": {
+    "study-target": [
+      "108s",
+      "full",
+      "gets pneumonia soon after influenza"
+    ]
+  },
+  "mcq-92ed4d36f9d5fbed41f3d901": {
+    "study-target": [
+      "108s",
+      "full",
+      "rsv is not in the health basket of adults"
+    ]
+  },
+  "mcq-285c7971b6051b8dfad8d054": {
+    "study-target": [
+      "108s",
+      "full",
+      "no steroids for influenza itself"
+    ]
+  },
+  "mcq-38230992ebe320c760d01c79": {
+    "study-target": [
+      "108s",
+      "full",
+      "give the influenza vaccine that is there today"
+    ]
+  },
+  "mcq-69078630639c3dd408db8b82": {
+    "study-target": [
+      "108s",
+      "full",
+      "do not start it with platelets below 50 000"
+    ]
+  },
+  "mcq-d3fa3a3a8945541ad8686762": {
+    "study-target": [
+      "108s",
+      "full",
+      "add linezolid or vancomycin"
+    ]
+  },
+  "mcq-ae991feb0f18e623e8275d77": {
+    "study-target": [
+      "108s",
+      "full",
+      "still very ill after 5 days and the swab still positive"
+    ]
+  },
+  "mcq-b5157ce2d4c403165425ae69": {
+    "study-target": [
+      "108s",
+      "full",
+      "the swab shows rsv not influenza"
+    ]
+  },
+  "mcq-785a3fba5e6a0178ef23d53e": {
+    "study-target": [
+      "108s",
+      "full",
+      "a resident on the preventive dose starts to cough"
+    ]
+  },
+  "mcq-0b4aec119ffd7c77928d6358": {
+    "study-target": [
+      "108s",
+      "full",
+      "the pcr is negative and the lungs are clear"
+    ]
+  },
+  "mcq-754c2867fe864109de5d9bba": {
+    "study-target": [
+      "108s",
+      "full",
+      "the first sars virus uses the same receptor"
+    ]
+  },
+  "mcq-e91c7135332059d06279a052": {
+    "study-target": [
+      "108s",
+      "full",
+      "every well resident on a ward with cases vaccinated or not"
     ]
   },
   "mcq-5eb797ed9d3cec22b634c30d": {

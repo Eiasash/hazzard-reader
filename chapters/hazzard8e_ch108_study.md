@@ -2,66 +2,61 @@
 
 # Influenza, COVID-19, and Other Respiratory Viruses
 
-Influenza, respiratory syncytial virus (RSV), and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) cause disproportionate morbidity, hospitalization, and mortality in older adults—especially long-term care (LTC) residents—and frequently present subtly or as exacerbations of chronic illness. Prompt molecular testing (reverse transcriptase polymerase chain reaction [RT-PCR]), timely antiviral therapy or prophylaxis for high-risk patients, infection control, and updated adult immunizations are the clinical cornerstones.
+**An old patient who coughs in winter may have influenza, RSV (respiratory syncytial virus) or COVID-19, and the bedside cannot tell them apart.** A molecular swab (RT-PCR) can.
 
-## Influenza
+**Influenza:** oseltamivir at once. **COVID-19:** nirmatrelvir–ritonavir at home, dexamethasone when he needs oxygen. **RSV:** no drug, only support, and gowns and gloves for the staff.
 
-### Virology, antigenic drift, and antigenic shift
+## Which virus is it
 
-Influenza is an enveloped virus with a single-stranded ribonucleic acid (RNA) core divided into **eight segments**. Each segment codes for a structural or enzymatic component. Humans carry types A, B, and C, though only A and B are clinically relevant. Type D infects cattle without known human infection.
+**Exam:** RSV and influenza give similar symptoms. Fever is more typical of **influenza**. Wheezing is stronger in **RSV**.
 
-Two surface glycoproteins govern infection and antiviral therapy. Hemagglutinin (HA) binds respiratory epithelial glycoproteins to enable endosomal viral entry and host-cell replication. **Neuraminidase (NA)** cleaves terminal sialic acid residues from infected cells to release virions. It serves as the target of neuraminidase inhibitors.
+**Exam:** both come in winter, and oseltamivir does nothing against RSV. One paper also accepted "fewer admissions with RSV", but later studies in older adults found as many as with influenza, or more.
 
-Annual mutations cause **antigenic drift**, producing small changes in hemagglutinin and neuraminidase that require yearly vaccine reformulation. By contrast, antigenic shift recombines whole RNA segments with an animal-origin virus. This creates a novel hemagglutinin lacking preexisting human immunity. Antigenic shift drove the pandemics of 1957–1958, 1968–1969, and 2009.
+**What speaks for which virus**
 
-Mortality during the 1918–1919 and 2009 pandemics peaked in younger adults. Lifetime exposures may have conferred cross-protection in older people, whereas interpandemic mortality peaks at age extremes. Only **three hemagglutinins (H1, H2, H3) and two neuraminidases (N1, N2)** have established stable human lineages. H1N1, H3N2, and B/Victoria drive current seasonal epidemics.
+| The virus | What speaks for it | From contact to illness |
+| --- | --- | --- |
+| **Influenza** | Sudden fever, cough and muscle pain, November to April | 1 to 4 days, mostly 2 |
+| **RSV** | More wheeze and less fever, October to early spring, often before the influenza season | 3 to 5 days |
+| **COVID-19** | Loss of smell or taste, few lymphocytes, ground-glass opacities on the chest image | About 5 days, in old age mostly 7 |
 
-### Epidemiology, host risk factors, and complications
+**In old age the picture is quieter.** Often there is only a cough and a temperature that differs from his usual one. Or his COPD or heart failure gets worse. He does less and eats less.
 
-Northern Hemisphere epidemics occur annually between **November and April**, often with multiple strains. Outbreaks strike nursing homes and long-term care (LTC) facilities despite immunization. Older adults catch influenza at rates similar to young adults, yet face higher hospitalizations. Rates reach 136 to 508 per 100,000 versus 10 to 25 per 100,000 at ages 5 to 49 years.
+**COVID-19 can begin with a fall, weakness or delirium:** in one study with a mean age of 81 it did so in 40%.
 
-Studies find **age older than 65 years** independently associated with influenza complications, and treatment guidelines use age 65 years or older as the high-risk threshold. Deficits in innate immunity and acquired immunity also contribute.
+**When influenza is around,** fever and cough make it likely. But RSV and other viruses circulate at the same time, so in a nursing home every such resident is tested at once.
 
-- **Comorbid risk factors:** chronic lung disease, congestive heart failure (CHF), aspiration risk, and metabolic disease.
-- **Innate immune deficits:** impaired phagocytes and natural killer (NK) cells.
-- **Acquired immune deficits:** impaired T cells, cytokines, and antibodies.
+<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard pp. 1734–1738</a>; Harrison 22e, p. 1547.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
 
-Older adults, especially nursing-home residents, face high mortality from respiratory viruses. Major threats include influenza, respiratory syncytial virus (RSV), and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). Interpandemic deaths result from five main causes:
+## The swab
 
-- Viral pneumonia
-- **Secondary bacterial pneumonia**
-- Myocardial infarction
-- Stroke
-- Exacerbated comorbidities
+**Influenza:** RT-PCR is over 95% sensitive and specific. The rapid antigen test may find only 20% of the old patients who have it. So a **negative rapid test does not rule out influenza**.
 
-Influenza specifically predisposes patients to *Streptococcus pneumoniae* and *Staphylococcus aureus* pneumonia. Illness may be biphasic, with recovery followed by renewed fever and chest symptoms. Overall, *S. pneumoniae* causes **20% to 65%** of older-adult pneumonias, and *Haemophilus influenzae* appears in nursing-home outbreaks. Bacterial superinfection complicates up to 10% of influenza pneumonia series.
+**The PCR is negative and the lungs are clear?** Stop oseltamivir and treat the symptoms. If influenza is on his ward, he goes on with the preventive dose instead.
 
-### Clinical presentation and diagnostic testing
+**RSV:** again RT-PCR. A culture finds only half of the cases, and antigen tests miss many in old age. Antibodies in the blood come too late to help.
 
-Clinical presentation differs sharply by age. Younger adults typically develop abrupt symptoms. Older adults often present subtly with **cough and a change in baseline temperature**.
+**COVID-19:** RT-PCR from the back of the nose is the best test in the first days. A negative rapid or home antigen test does not rule out infection, least of all in an exposed person without symptoms: repeat it or send a molecular test<span class="study-source-link"> (Harrison 22e, p. 1540, 2025)</span>.
 
-- **Younger adult symptoms:** abrupt fever, cough, myalgia, sore throat, and headache.
-- **Older adult presentation:** worsened chronic obstructive pulmonary disease (COPD) or CHF, plus declined baseline activity and appetite.
+Test at the first symptoms, or from 5 days after the contact.
 
-During community peaks, fever and cough raise diagnostic probability. Still, nursing-home testing remains essential because signs overlap with RSV. Confirmed outbreaks also trigger chemoprophylaxis and vaccination.
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard p. 1733</a>, <a href="?chapter=108#p1735">1735</a>, <a href="?chapter=108#p1737">1737</a>, <a href="?chapter=108#p1739">1739</a>; Harrison 22e, p. 1540.</p>
 
-**Influenza diagnostic test accuracy and clinical limitations**
+## He has influenza
 
-| Diagnostic test | Hazzard grade & accuracy | Clinical limitation |
-| :--- | :--- | :--- |
-| **Reverse transcription–polymerase chain reaction (RT-PCR)** | Optimal (`+++`); **>95%** sensitive and specific | Preferred test (Hazzard: "most promising"), though not every laboratory runs it daily |
-| **Rapid enzyme-linked immunosorbent assay (ELISA) / enzyme immunoassay (EIA)** | Fair (`+`); sensitivity **as low as 20%** | Negative rapid antigen test does not rule out influenza |
-| **Direct fluorescent antigen (DFA) / immunofluorescence assay (IFA)** | Fair (`+`); monoclonal antibody detection | Returns results within hours; lower sensitivity than RT-PCR |
-| **Viral culture** | Good (`++`); the traditional method | Moderate accuracy and delayed turnaround |
-| **Serology** | Good (`++`); retrospective antibody rise | Complicated by prior vaccination; no real-time utility |
-
-How to read: the grades are Table 108-1's sensitivity scale in older adults (+/– poor, + fair, ++ good, +++ optimal).
-
-### Antiviral therapy and post-exposure prophylaxis
+**Do not wait for the result.** From age 65, in a nursing home, or with heart or lung disease or a weak immune system, start oseltamivir as soon as you think of influenza.
 
 > Current practice (not the book): Exam: start influenza antivirals within 48 hours of symptom onset. Now: as early as possible, and still after 48 hours in anyone hospitalized, severely ill or getting worse. <span class="study-source-link">— IDSA, 2019; Harrison 22e, p. 1550, 2025</span>
 
-Six antivirals are approved for influenza across three mechanisms. **Adamantanes (amantadine and rimantadine) are no longer recommended** because circulating influenza A strains are predominantly resistant. Neuraminidase inhibitors include oral oseltamivir, inhaled zanamivir, and intravenous (IV) peramivir. These agents and the polymerase acidic (PA) cap-dependent endonuclease inhibitor baloxavir marboxil act against influenza A and B.
+**Which drug for which patient**
+
+| The patient | What to give |
+| --- | --- |
+| **Almost everybody, also in hospital** | **Oseltamivir**, less when the kidneys are weak |
+| **Asthma or COPD** | Oseltamivir. **Not zanamivir:** the inhaled powder can close the airways. |
+| **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir into a vein**. |
+| **A weak immune system, still very ill after 5 days, and the swab still positive** | Go on with oseltamivir. |
 
 **Influenza antiviral dosing, cautions, and renal adjustments**
 
@@ -72,180 +67,64 @@ Six antivirals are approved for influenza across three mechanisms. **Adamantanes
 | **Peramivir** (IV) | Single **600 mg** IV dose | Adjust for renal insufficiency |
 | **Baloxavir marboxil** (oral) | Single dose within 48 hours (age ≥5 years): **40 mg** (20 to <80 kg) or **80 mg** (≥80 kg) | Resistance emerges quickly (treatment-emergent in **1%–11%** of adult trial infections, by subtype); avoid dairy, calcium-fortified drinks, and polyvalent-cation antacids or supplements |
 
-Unvaccinated or not recently vaccinated high-risk adults exposed to confirmed influenza can receive **post-exposure chemoprophylaxis** alongside vaccination. Start within 48 hours of exposure. Continue for 7 days after the last exposure, switching to full treatment dosing if symptoms develop. In patients with asthma or COPD, choose oral oseltamivir rather than inhaled zanamivir.
+**The 48 hours in the table are for a mild illness.** A patient in hospital with pneumonia still gets oseltamivir later.
 
-**Algorithm — diagnostic testing and antiviral selection for influenza (p. 1734–1736)**
+**Exam:** amantadine and rimantadine are wrong answers. They act only on influenza A, and most of its strains are resistant.
 
-```flow
-Suspect influenza from fever, cough, or chronic disease exacerbation in an older adult or nursing home (p. 1734) -> Confirm with RT-PCR since rapid ELISA sensitivity can be as low as 20% (p. 1734–1735)
-Underlying obstructive lung disease such as asthma or COPD (p. 1736)?
-yes: Give oral oseltamivir adjusted for renal function, avoiding inhaled zanamivir and resistant adamantanes (p. 1736)
-no: Choose oral oseltamivir, inhaled zanamivir, IV peramivir, or single-dose baloxavir within 48 hours, avoiding adamantanes (p. 1736)
-Use distinct treatment versus prophylaxis dosing, and pair LTC outbreak prophylaxis with hand hygiene and resident plus staff vaccination (p. 1735–1736)
-```
+**No steroids for influenza itself.** They need another reason: a flare of asthma or COPD, adrenal insufficiency or refractory septic shock.
 
-### Transmission and immunization
+<p class="section-sources">Sources: <a href="?chapter=108#p1736">Hazzard p. 1736</a>; IDSA influenza guideline 2019; Harrison 22e, pp. 1488, 1550; oseltamivir and baloxavir prescribing information 2025.</p>
 
-Influenza incubation averages **2 days**, with a range of 1 to 4 days. Infected people become contagious 1 day before symptoms, while adults shed transmissible virus for 5 or 6 days. Spread occurs predominantly via large droplets from coughing and sneezing, so healthcare workers should wear masks. Respiratory etiquette, such as coughing into tissues, may protect older adults despite limited epidemiologic evidence.
+## Somebody near him has influenza
 
-Hazzard recommends influenza immunization for all older adults. **Enhanced vaccines are more effective than standard-dose vaccine in seniors**, who mount weaker responses. Seasonal formulations recently reverted from quadrivalent to trivalent after the B/Yamagata lineage ceased circulating.
+**Exam:** an older woman with asthma lives with her daughter, who has influenza. She was not vaccinated and now agrees to the vaccine. **Give her oseltamivir as well**, in the preventive dose.
 
-A 2014 review of 35 studies across 15 countries quantified **vaccine effectiveness** in older adults against medically attended acute respiratory illness. Protection reached 38% to 70% in matched seasons. In mismatched seasons, effectiveness fell to 15% to 59%, an important but modest role.
+**Why the vaccine is not enough:** it needs up to 2 weeks to protect, and she has met the virus now.
 
-**Influenza vaccine formulations and evidence in older adults**
+**For whom:** a person at high risk who was in contact with influenza and was not vaccinated lately. Start within 2 days of the contact and go on until 1 week after the **last** contact. If he falls ill, change to the treatment dose.
 
-| Vaccine formulation | Antigen composition | Evidence in older adults |
-| :--- | :--- | :--- |
-| **Standard-dose inactivated** | **15 µg** hemagglutinin per strain (Hazzard describes quadrivalent; now trivalent) | Modest protection; lower antibody titers than enhanced vaccines |
-| **High-dose inactivated** | **Four times** the antigen (**60 µg** per strain) | Higher antibody titers; better prevents illness and hospitalization |
-| **MF59-adjuvanted inactivated** | Standard antigen plus MF59 adjuvant | Higher immunogenicity; observationally associated with fewer influenza, pneumonia, and cardiovascular hospitalizations |
-| **Recombinant vaccine** | Recombinant hemagglutinin | Hazzard: "shows promise"; one trial (Dunkle 2017) cut RT-PCR-confirmed **influenza-like illness (ILI)** by **30%** vs standard dose in adults ≥50 years |
+### An outbreak in the nursing home
 
-In Israel, do not wait for a preferred product: give any available vaccine suited to age and medical history; the high-dose vaccine is licensed from age 60, and its clinical advantage over standard dose is shown only from age 65<span class="study-source-link"> (Ministry of Health, 2026)</span>.
+It starts suddenly, and even trained nurses missed outbreaks. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, and include unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
-### Long-term care outbreaks and community transmission
+- **Every resident who is ill:** the treatment dose at once.
+- **Every well resident on a ward with cases, vaccinated or not:** the preventive dose, for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (CDC, 2026)</span>. Other wards only when residents or staff mix.
+- **Not vaccinated yet:** vaccinate now.
+- **Everybody:** clean hands, and masks for the staff. To keep the ill apart is right, but mostly there is no room.
+- **How long he infects others:** from 1 day before the first symptom, and for 5 or 6 days.
 
-Nursing-home outbreaks are characteristically **explosive**, and at least one study found them commonly missed even under active surveillance by trained nurses. Because cohorting is rarely feasible, multifaceted control relies on three measures:
+**A resident on the preventive dose starts to cough, or her temperature rises from her usual one:** that is influenza until proven otherwise. Take a swab and give the treatment dose before the result. If it is influenza, the virus may be resistant to the drug she took: think of another one.
 
-- Hand hygiene
-- Neuraminidase-inhibitor chemoprophylaxis of noninfected residents, vaccinated or not, for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (Ministry of Health, 2022; CDC, 2026)</span>
-- Vaccinating unimmunized residents
+**The swab shows RSV, not influenza:** she still gets the preventive dose, because influenza is on her ward.
 
-In one LTC randomized controlled trial (RCT), influenza risk was **3% with zanamivir versus 8% with rimantadine** (*p* = 0.038). Crucially, four cluster-RCTs show that immunizing healthcare workers reduces mortality in LTC residents. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, and include unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
+**Vaccinate the staff.** In 4 trials fewer residents died when the staff was vaccinated. In Israel the staff also wears a mask at every contact with a patient at risk in winter, and stays home while they have symptoms<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
-Observational data suggest school-aged children play an important role in household and community spread. In one surveillance study, children were about twice as likely as adults to acquire and shed influenza. Studies documented **54% infection** in Seattle epidemics, >33% virus isolation in Tecumseh, and 14-fold higher influenza B serology.
+<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard pp. 1734–1736</a>; Harrison 22e, p. 1488; CDC, 2026; Medical Directorate circular 9/2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-64640bac662198d1ca08d8b2">Asked 1x · 2024</a></p>
 
-Vaccinating **86%** of children in Tecumseh, a town of 7,500 residents, cut adult influenza by one-third. Japan's school program from 1962 to 1994 lowered excess mortality until rates rebounded after cessation. However, randomized trial proof that childhood vaccination prevents older-adult influenza remains limited.
+## He gets worse after influenza
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1488, 1533, 1546–1550; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; Dunkle et al. <em>N Engl J Med</em> 2017; Ministry of Health immunization guide: influenza vaccines, August 2026.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-64640bac662198d1ca08d8b2,mcq-fd87e9c1bd94354816599257">Asked 2x · 2024, 2023</a></p>
+**Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The germ is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
 
-## Respiratory syncytial virus
+**What is it now**
 
-### Virology, seasonality, and disease burden
+| What you see | Think of | What it changes |
+| --- | --- | --- |
+| **He was better, then fever and chest signs return** | Bacteria on top of the virus | Antibiotics **beside** oseltamivir. Cover *S. aureus* until the cultures are back. |
+| **Shock, and cavities in both lungs** | *S. aureus* resistant to methicillin (MRSA) | Add linezolid or vancomycin. |
+| **He never got better:** more and more breathless, still with fever | The virus itself is in the lungs, or virus and bacteria together | Oseltamivir. **When he is severely ill, antibiotics as well.** |
+| **Suddenly breathless, with pressure in the chest or upper belly, and sweating** | **Myocardial infarction**. Influenza can end in a stroke too. | Look for the infarction before you settle for "pneumonia" or "heart failure". |
 
-Long recognized for pediatric bronchiolitis, RSV causes severe lower respiratory illness in older adults and LTC residents. It is an enveloped RNA virus with two antigenic groups, **A and B**. Natural infection confers weak immunity, causing lifelong reinfection. Viral lability lowers culture and antigen test sensitivity outside hospital transport conditions.
+Old people catch influenza no more often than the young. But they are admitted far more often: 136 to 508 per 100,000, against 10 to 25 at age 5 to 49.
 
-**Comparison of RSV and influenza features**
+<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard p. 1734</a>, <a href="?chapter=105#p1683">1683</a>, <a href="?chapter=105#p1688">1688–1689</a>; Harrison 22e, pp. 1547, 1550. More: <a href="?chapter=105s&amp;focus=full">Bacterial Pneumonia and Tuberculosis</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-fd87e9c1bd94354816599257">Asked 1x · 2023</a></p>
 
-| Feature | RSV | Influenza |
-| :--- | :--- | :--- |
-| **Seasonality** | **October to early spring**, often preceding influenza | **November to April** |
-| **Incubation & shedding** | Incubation **3–5 days**; infants shed **10⁵–10⁶ plaque-forming units (pfu)/mL** (10–14 days) vs adults **10²–10³ pfu/mL** (3–6 days) | Incubation **2 days** (1–4); contagious **1 day** before symptoms; adults shed **5–6 days** |
-| **Transmission** | **Large droplets and fomites** | Predominantly **large droplets** |
-| **Clinical clues** | **Less pronounced fever**; **more wheezing**; in hospitalized adults vs influenza A (Walsh 2007): wheeze by history **73% vs 53%**, on exam **82% vs 68%**, nasal congestion **68% vs 55%** | **Abrupt fever** more typical; cough, myalgia |
-
-A four-winter Rochester cohort followed 608 healthy adults ≥65 years and 540 high-risk cardiopulmonary adults. RSV infected **8% of healthy elderly** (46 of 608, or 3%–7% yearly). It also infected 10% of high-risk adults (56 of 540, or 4%–10% yearly), hospitalizing 16% of high-risk cases.
-
-In that cohort, RSV prompted office visits in 17% of healthy cases and 23% of high-risk cases. Influenza prompted visits in 42% and 60% of cases, respectively. However, later studies show similar or higher **RSV hospitalization rates** in older adults.
-
-```chart
-type: bar
-title: Physician office visits during RSV vs influenza infection (%)
-RSV in healthy older adults | 17% | p. 1737
-RSV in high-risk adults | 23% | p. 1737
-Influenza in healthy older adults | 42% | p. 1737
-Influenza in high-risk adults | 60% | p. 1737
-```
-
-Nursing-home RSV outbreak attack rates vary from **2% to 90%**. A prospective Rochester study found a 7% attack rate, accounting for 27% of illness. In a Tennessee nursing-home cohort spanning 81,885 person-years, 63% of residents had comorbidities. Among those comorbid residents, RSV annually caused 15 hospitalizations and 17 deaths per 1,000 persons.
-
-### Clinical features, diagnosis, treatment, and prevention
-
-RSV is **clinically indistinguishable from influenza** despite typically milder fever and more prominent wheezing. Diagnostic testing is therefore essential. Common manifestations include:
-
-- Rhinorrhea and nasal congestion
-- Sore throat and cough
-- Dyspnea
-- Asthma or COPD exacerbations
-
-**RT-PCR (`+++`)** is the preferred diagnostic test for RSV. By contrast, viral culture (`+`) is only 50% sensitive. Rapid antigen assays (`+/–`) are very insensitive in seniors, and serology (`+++`) lacks real-time utility.
-
-Management in older adults is **mainly supportive**, because influenza antivirals like oseltamivir lack activity against RSV. Ribavirin is the only licensed RSV antiviral, yet adult efficacy data remain sparse. Mask aerosol delivery is difficult for older patients, and teratogenicity creates hazards for staff and visitors. Because RSV spreads via large droplets and fomites, hand hygiene, gowning, and gloving may curb transmission.
-
-Hazzard states there are **no licensed RSV vaccines**, so prevention in the textbook relies on isolation and hygiene. Now that vaccines exist, chronic lung, heart, liver, kidney, blood or neurologic disease, diabetes, immune suppression, frailty and institutional residence favor vaccination; in Israel it is not in the health basket<span class="study-source-link"> (Ministry of Health, 2026)</span>.
-
-> Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
-
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; Ministry of Health immunization guide: RSV vaccines, August 2026; Medical Directorate circular 9/2026.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
-
-## Other respiratory viruses
-
-Viruses contribute to **12% to 18%** of pneumonias in older adults. Influenza, RSV, and human metapneumovirus (hMPV) may account for 8% to 14%, particularly during seasonal outbreaks. Several other respiratory viruses usually cause milder illness in immunocompetent adults:
-
-- Parainfluenza and human metapneumovirus
-- Adenovirus and rhinovirus
-- Seasonal coronaviruses
-
-**Other respiratory viruses: syndromes, diagnosis, and management**
-
-| Virus | Virology & clinical syndrome | Diagnosis & management |
-| :--- | :--- | :--- |
-| **Human metapneumovirus (hMPV)** | Related to RSV (discovered 2001); causes ~half as much severe lower respiratory illness as RSV, driving asthma/COPD exacerbations, wheezing, and pneumonia in frail or institutionalized seniors | RT-PCR; supportive care |
-| **Human parainfluenza viruses** | Four serotypes (1–4) of single-stranded negative-sense RNA viruses;<br>type 3 causes most severe disease;<br>lifelong reinfection occurs | RT-PCR; ribavirin lacks proven benefit |
-| **Rhinoviruses** | Cause ≥50% of common colds (>100 serotypes, year-round); trigger wheezing and asthma exacerbations (rhinovirus C also linked to pneumonia and COPD exacerbation) | PCR can remain positive without symptoms; no vaccine |
-| **Adenoviruses** | Nonenveloped double-stranded **deoxyribonucleic acid (DNA)** viruses (year-round); cause colds, croup, bronchiolitis, pneumonia, conjunctivitis, and pharyngoconjunctival fever | Severe disease in immunocompromised hosts; IV **cidofovir** is effective but risks serious nephrotoxicity |
-
-<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard 8e Ch. 105 pp. 1681–1683</a>; table: Harrison 22e pp. 1533–1537.</p>
-
-## SARS-CoV-2 and COVID-19
-
-### Virology, zoonotic origin, and transmission
-
-Coronaviruses are enveloped, **positive-strand RNA** viruses with nearly 30,000 nucleotides, not DNA, and crown-like surface spikes. They are endemic in animals and usually cause common colds in humans. Over two decades, three novel coronaviruses crossed from animals to cause severe human disease:
-
-- Severe acute respiratory syndrome coronavirus (SARS-CoV, 2002)
-- Middle East respiratory syndrome coronavirus (MERS-CoV, 2012)
-- SARS-CoV-2 (2019), causing coronavirus disease 2019 (COVID-19)
-
-Bats serve as the likely ecological reservoir, spilling over via **palm civets** for SARS-CoV and dromedary camels for MERS-CoV. Bats and pangolins are linked to SARS-CoV-2, though whether an intermediate host occurred remains unknown. Sustained human-to-human transmission was essential for global spread.
-
-Like SARS-CoV, SARS-CoV-2 binds the **angiotensin-converting enzyme 2 (ACE2)** receptor to enter respiratory epithelial cells and replicate rapidly. Host transmembrane protease, serine 2 (TMPRSS2) primes this entry. Unlike SARS-CoV and MERS-CoV, which target the lower tract, SARS-CoV-2 reaches high upper-airway viral loads. Pharyngeal shedding peaks at onset, enabling presymptomatic spread; possibly a third of infected people stay asymptomatic yet can transmit.
-
-Transmission occurs mainly via **respiratory droplets and airborne particles** during close contact. Some "super spreaders" are hypothesized to shed more particles, and evidence of conjunctival spread led to eye protection for all caregivers. Viable virus persists on surfaces for several days, but fomites are thought a possible, not major, route. Prolonged fecal shedding occurs without documented fecal-oral spread at Hazzard's writing.
-
-### Clinical features, frailty, and congregate-setting impact
-
-SARS-CoV-2 incubation averages **5 days**, with most people symptomatic within 12 days. Incubation extends to about 7 days in older adults. Most infections are asymptomatic or mild, while symptomatic illness causes diverse complaints:
-
-- Fever, cough, fatigue, dyspnea, and myalgia
-- Sore throat, gastrointestinal upset, and loss of smell or taste
-- **Atypical older-adult onset (40% in one study, mean age 81):** falls, generalized weakness, or delirium
-- **Laboratory and imaging findings:** lymphopenia, elevated inflammatory markers, and ground-glass chest opacities
-
-Symptomatic cases require respiratory support more often than in 2009 pandemic influenza. A proinflammatory **"cytokine storm"** may drive severe cases, and the sheer number of infections strained hospital and intensive care unit (ICU) capacity. Severe illness is most frequent above 70 years; fatal illness occurs mainly above 50 years, and up to 80% of deaths have been in adults 65 years or older.
-
-In one observational cohort of hospitalized adults, frailty on the **Clinical Frailty Scale (CFS)** was associated with 7-day mortality and predicted outcome better than age or comorbidity alone. Several chronic conditions also raise the risk of severe disease:
-
-- Type 2 diabetes and obesity
-- COPD and heart failure
-- Chronic kidney disease (CKD)
-- Cancer and solid organ transplantation
-
-Congregate outbreaks struck cruise ships, meat-packing plants, dormitories, and especially **nursing homes**. Understaffing and frail residents with high care needs amplified mortality. By November 2020, postacute and LTC settings held 2% of confirmed cases yet over 25% of deaths. In one pre-pandemic study, social disconnection raised the likelihood of mortality about as much as smoking or inactivity; losing contact may harm people with dementia most:
-
-- **Social isolation:** raised mortality likelihood by 29%
-- **Loneliness:** raised mortality likelihood by 26%
-- **Living alone:** raised mortality likelihood by 32%
-
-```chart
-type: bar
-title: Average increased mortality likelihood from social disconnection (%)
-Living alone | 32% | p. 1739
-Social isolation | 29% | p. 1739
-Loneliness | 26% | p. 1739
-```
-
-### Diagnosis, treatment, infection control, and vaccines
-
-**Nasopharyngeal RT-PCR** is the diagnostic cornerstone for active infection, offering the highest early sensitivity. Turnaround ranges from 15 minutes to several days. Point-of-care (POC) nasal antigen tests return results under 1 hour with high specificity but lower sensitivity. Serology has no role in acute diagnosis.
-
-Testing is advised during respiratory symptoms or from 5 days after exposure. A negative rapid or home antigen test does not rule out infection, least of all in an exposed person without symptoms: repeat it or send a molecular test<span class="study-source-link"> (Harrison 22e, p. 1540, 2025)</span>.
-
-Hazzard notes **dexamethasone** reduces mortality in hospitalized patients requiring oxygen or mechanical ventilation. It shows no benefit in patients not needing respiratory support. At Hazzard's writing, antivirals and monoclonal antibodies remained investigational.
+## He has COVID-19
 
 > Current practice (not the book): Exam: dexamethasone when oxygen is needed; antivirals are unproven. Now: high-risk outpatients get nirmatrelvir–ritonavir within 5 days of symptom onset or intravenous remdesivir; inpatients on oxygen get remdesivir plus dexamethasone. <span class="study-source-link">— Harrison 22e, pp. 1488, 1542, 2025; Paxlovid and Veklury labels, 2026</span>
+
+**Dexamethasone needs oxygen.** It lowers the mortality of hospital patients who need oxygen or a ventilator. Without that need it does not help. A saturation that is normal only **with** oxygen counts as needing it.
 
 **COVID-19 outpatient antiviral regimens, dosing, and precautions**
 
@@ -254,19 +133,99 @@ Hazzard notes **dexamethasone** reduces mortality in hospitalized patients requi
 | **High-risk symptomatic outpatient** (including ≥65 years) | Oral **nirmatrelvir–ritonavir** (≤5 days) | **300 mg/100 mg** twice daily × 5 d;<br>**150/100 mg** twice daily if estimated glomerular filtration rate (eGFR) 30 to <60 mL/min;<br>**300/100 mg** once day 1 then **150/100 mg** once daily days 2–5 if eGFR <30 mL/min (after dialysis).<br>Check drug interactions: **cytochrome P450 3A (CYP3A)** inhibitor |
 | **High-risk symptomatic outpatient** (alternative) | IV **remdesivir** (≤7 days) | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
 | **High-risk outpatient** (last-line) | Oral **molnupiravir** | Reserve only when nirmatrelvir–ritonavir and remdesivir are unavailable or unsuitable |
-| **Hospitalized on low-flow oxygen** | **Remdesivir** + low-dose **dexamethasone** | Add **baricitinib** or **tocilizumab** if oxygen needs escalate with elevated inflammatory markers |
+| **In hospital, on low-flow oxygen** | **Remdesivir** and low-dose **dexamethasone** | Remdesivir 200 mg on day 1, then 100 mg a day for 4 more days, up to 10 days in all if he does not improve.<br>He needs more and more oxygen, and the inflammatory markers are high: add **baricitinib** or **tocilizumab**. |
 
-### Infection control and vaccination
+**Look at his drug list before nirmatrelvir–ritonavir.** Beside it statins, colchicine, tacrolimus and many others rise to a dangerous level. A statin is no reason to withhold it: stop the statin for these days. If he cannot do without the other drug, give remdesivir.
 
-Nursing-home infection control combines multiple layers to halt transmission. Staffing limits often impede cohorting, so facilities rely on core measures:
+**Tocilizumab** comes only on top of a steroid and oxygen. Do not start it with platelets below 50,000/µL, neutrophils below 1,000/µL, or an ALT or AST above 10 times the upper limit. A test for latent tuberculosis is not needed first.
 
-- Regular staff and resident testing
-- Hand hygiene, masks, and appropriate **personal protective equipment (PPE)**
-- Contact tracing and isolating positive residents
+**Who gets very ill:** most of all people over 70. Up to 80% of the deaths were at age 65 or older. Diabetes, obesity, COPD, heart failure, kidney disease, cancer and an organ transplant add to the risk.
 
-Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messenger RNA (mRNA) vaccines are now periodically updated to prevent severe COVID-19, hospitalization, and death. In Israel, vaccinate from age 65, and younger people in risk groups; residents of geriatric institutions aged 65 or older get a second dose after 6 months. From age 75, give two doses a year, 6 months apart<span class="study-source-link"> (Ministry of Health, 2026)</span>.
+**In hospital frailty tells you more than age.** On the Clinical Frailty Scale it predicted the outcome better than age or other diseases alone.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard 8e p. 1734</a>, <a href="?chapter=108#p1737">pp. 1737–1740</a>; Harrison 22e pp. 1488–1489, 1539–1542; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health COVID-19 vaccine guide, November 2026.</p>
+**On the ward:** masks, clean hands and protection for the eyes. It spreads by droplets and by fine particles in the air at close range. He is most contagious at the very beginning, often before the first symptom.
+
+**In a nursing home** test residents and staff regularly, and keep those who are positive apart. By November 2020 this sector had 2% of the cases and over a quarter of the deaths.
+
+**Distance has a price.** Before the pandemic isolation, loneliness and living alone went with a 26% to 32% higher risk of death, about as much as smoking. In dementia the loss may weigh most.
+
+<p class="section-sources">Sources: <a href="?chapter=108#p1738">Hazzard pp. 1738–1740</a>; Harrison 22e, pp. 1488–1489, 1541–1542; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; tocilizumab prescribing information.</p>
+
+## He has RSV
+
+**Support him, and treat the flare of his asthma, COPD or heart failure.** No drug is of proven use in old age. Ribavirin is the only licensed one, it was hardly studied in adults, and it can harm an unborn child of a nurse or visitor.
+
+**Gowns, gloves and clean hands can hold it back,** because it travels in large droplets and on things that were touched. Oseltamivir for the roommates does not.
+
+**It is not a children's disease.** Of old people with heart failure or lung disease 10% caught it in a study over four winters, and 16% of these went to hospital. In nursing homes an outbreak reaches 2% to 90% of the residents.
+
+It leaves only weak immunity, so he can get it again and again.
+
+<p class="section-sources">Sources: <a href="?chapter=108#p1736">Hazzard pp. 1736–1737</a>.</p>
+
+## The three vaccines
+
+> Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
+
+**In Israel**
+
+| The vaccine | For whom | How often |
+| --- | --- | --- |
+| **Influenza** | Everybody, above all from age 65, and whoever cares for an old person | Every year |
+| **COVID-19** | From age 65, and younger people in risk groups | Once a year, some people twice (below) |
+| **RSV** | From age 60 when he and you decide so. From 18 to 59 at increased risk. | One dose |
+
+**COVID-19 vaccine twice a year, 6 months apart:**
+
+- from age 75
+- from age 65 in an institution, an old age home or sheltered housing
+- at any age with severe immune suppression
+
+**RSV is not in the health basket of adults.** What speaks for the vaccine is a high risk: chronic disease of heart, lung, liver, kidney, blood or nerves, diabetes, moderate or severe immune suppression, very old age, frailty, or life in an institution<span class="study-source-link"> (Ministry of Health, 2026)</span>.
+
+**Give the influenza vaccine that is there today.** From age 65 the high-dose vaccine protects better. But if it is not there, do not send him away for it: he may not come back.
+
+**Vaccinate also** with a mild cold, a temperature below 38 °C, or an allergy to egg, even a severe one. Wait only when he has a moderate or severe acute illness, until he is well.
+
+**Enhanced vaccines work better in old age:** the high dose, with 4 times the antigen, and the one with the MF59 adjuvant. The recombinant one looks promising.
+
+**How well the influenza vaccine protects** from an illness that needs a doctor: 38% to 70% when it fits the strain, 15% to 59% when it does not. So in an outbreak the vaccinated need oseltamivir too.
+
+**Vaccinating the children** may protect the grandparents. In one town 86% of the children were vaccinated and a third fewer adults fell ill, but proof from trials is thin.
+
+<p class="section-sources">Sources: <a href="?chapter=108#p1735">Hazzard pp. 1735–1737</a>; Ministry of Health immunization guide: influenza and RSV vaccines, August 2026, COVID-19 vaccines, November 2026; Medical Directorate circular 9/2026; CDC, 2026.</p>
+
+## What the exam asks about the viruses
+
+**Exam:** SARS-CoV-2 enters the cells of the airway through the **ACE2 receptor** (angiotensin-converting enzyme 2).
+
+**The three wrong answers, put right:** it is an RNA virus, not a DNA virus. It came to man from an animal, so its origin is zoonotic, not anthroponotic (from infected people). It was found in the stool, although nobody is known to have caught it that way.
+
+**The first SARS virus uses the same receptor.** The difference is the time: it grows deep in the lungs and spreads most when the patient is most ill. SARS-CoV-2 is highest in the throat at the very beginning, so people pass it on before they feel ill.
+
+**Influenza: drift and shift**
+
+| | What happens | What follows |
+| --- | --- | --- |
+| **Drift** | Small mutations every year | A new vaccine every year |
+| **Shift** | A whole piece of the RNA (it has 8) comes from an animal virus | A pandemic, as in 1957, 1968 and 2009 |
+
+**Hemagglutinin** lets the virus into the cell. **Neuraminidase** lets the new viruses out, and oseltamivir blocks it.
+
+Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps because the old had met similar strains before.
+
+**When the swab shows another virus**
+
+| The virus | What to know |
+| --- | --- |
+| **Metapneumovirus** | Like RSV: wheeze, flares of asthma and COPD, pneumonia in the frail. Half as much severe disease. |
+| **Parainfluenza** | Type 3 is the worst. It comes back all through life. Ribavirin does not help. |
+| **Rhinovirus** | At least half of all colds. It sets off wheeze and asthma. The PCR can stay positive for long, even without symptoms. |
+| **Adenovirus** | Colds, red eyes, pneumonia. It is severe when the immune system is weak. Cidofovir by vein helps then, but it harms the kidneys. |
+
+In adults with a healthy immune system they are usually milder than influenza, RSV or COVID-19.
+
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1737">1737–1738</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>
 
 ## Book quirks
@@ -285,15 +244,15 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 | Measure | Value | Page / Asked |
 |---|---|---|
 | When to treat influenza | From age 65, do not wait for the test result: the risk of severe disease is higher.<br>Now: also after 48 hours in anyone hospitalized, severely ill or getting worse. | <span class="study-source-link">IDSA 2019, Harrison 22e, p. 1550</span> |
-| Prophylaxis after influenza exposure | Oseltamivir is an option alongside vaccination.<br>With asthma or COPD, do not use inhaled zanamivir.<br>If symptoms appear, use treatment doses. | <span class="study-source-link"><a href="?chapter=108#p1736">p. 1736</a></span> · <span class="exam-chip">2024</span> |
+| Prophylaxis after influenza exposure | At high risk and not vaccinated lately: oseltamivir beside the vaccine.<br>Start within 2 days of the contact, go on until 1 week after the last contact.<br>With asthma or COPD, do not use inhaled zanamivir.<br>If symptoms appear, use treatment doses. | <span class="study-source-link"><a href="?chapter=108#p1736">p. 1736</a>, Harrison 22e, p. 1488</span> · <span class="exam-chip">2024</span> |
 | Oseltamivir adult dose | 75 mg twice a day for 5 days to treat, or once a day to prevent.<br>The dose is adjusted in renal insufficiency. | <span class="study-source-link">Harrison 22e, p. 1487, p. 1488</span> · <span class="exam-chip">2024</span> |
 | Influenza outbreak in a nursing home | Give oseltamivir or zanamivir to exposed residents, vaccinated or not.<br>At least 2 weeks, and until 1 week after the last case. | <span class="study-source-link">CDC, 2026</span> |
 | Testing for influenza | RT-PCR is over 95% sensitive.<br>A rapid antigen test may catch as few as 20%.<br>So a negative rapid test does not rule out influenza. | <span class="study-source-link">p. 1733, p. 1735</span> |
 | Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions. | <span class="study-source-link">Harrison 22e, p. 1542</span> |
 | RSV vaccine in Israel | One dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
-| COVID vaccine in Israel | From age 75: two doses a year, 6 months apart. | <span class="study-source-link">MoH, November 2026</span> |
+| COVID vaccine in Israel | From age 65: one dose a year.<br>Two, 6 months apart: from age 75, from 65 in an institution or sheltered housing, and at any age with severe immune suppression. | <span class="study-source-link">MoH, November 2026</span> |
 | High-dose influenza vaccine | It has 4 times the antigen of the standard dose.<br>Enhanced vaccines work better in older adults. | <span class="study-source-link">p. 1734, p. 1735</span> |
-| Incubation of the three viruses | Influenza: 1 to 4 days, typically 2.<br>RSV: 3 to 5 days.<br>COVID-19: about 5 days.<br>In older adults it is typically 7 days. | <span class="study-source-link">p. 1735, p. 1737, p. 1738</span> |
+| Incubation of the three viruses | Influenza: 1 to 4 days, typically 2.<br>RSV: 3 to 5 days.<br>COVID-19: about 5 days, in older adults typically 7. | <span class="study-source-link">p. 1735, p. 1737, p. 1738</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a>; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health RSV vaccine guide, August 2026, and COVID-19 vaccine guide, November 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-64640bac662198d1ca08d8b2,mcq-b0f7ab1d00cb03ea73d29af6,mcq-f297a4ae2b83c4e68890a250,mcq-fd87e9c1bd94354816599257">Asked 5x · 2026, 2024, 2023</a></p>
