@@ -2,13 +2,26 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v1090",
+      "version": "v1091",
       "date": "2026-12-27",
       "changes": [
         "After a question, Read the summary stays in view. A page in Sources can take you straight to the relevant comparison in the Book.",
         "Search by a medicine, its Israeli name, a dose or a symptom. The row name stays beside the result.",
         "Practice separates missed questions from unanswered ones. Notebook shows highlight colours, note markers and the sentence around a short mark.",
         "Use Backup to save your notebook and study report together. Diagnostics shows how you spent your study time."
+      ]
+    },
+    {
+      "version": "v1090",
+      "date": "2026-12-27",
+      "changes": [
+        "After a question, the way to the Summary now lands on the passage that answers it, for 430 questions.",
+        "Dementia has a new part, At diagnosis, with the family: what to tell them, and the power of attorney while he can still sign. The MMSE ranges for mild, moderate and severe disease stand beside the drugs.",
+        "Peripheral Vascular Disease: after a TIA or a stroke that does not disable, aim for carotid surgery within 14 days. Defer it after a disabling stroke or a large infarct.",
+        "Paracetamol: at most 3 g a day in osteoarthritis, 4 g a day in general, the same on every page.",
+        "Urinary Tract Infections: bacteria in the urine after a kidney transplant, the exam beside the Israeli circular.",
+        "Rehabilitation and Cerebrovascular Disease: the arteries and their signs stand as short lists.",
+        "Falls: the walking test shows who needs an assessment. It does not foresee well who will fall."
       ]
     },
     {

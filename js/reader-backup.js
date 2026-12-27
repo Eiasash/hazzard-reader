@@ -401,7 +401,7 @@ async function restoreFile(event){
   try{
     const backup=readBackup(await file.text());
     if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw new Error(HazzardHealth.trouble.wrongFile);
-    const canOffer=backup.diagnostics?.usage?.days?.length&&
+    const canOffer=window.HazzardDebug?.importUsage&&backup.diagnostics?.usage?.days?.length&&
       !HazzardStorage.storageKeys().some(key=>key===HazzardMCQ.LOG_KEY||key===BOOKMARK_KEY||key.startsWith('stage-a-highlights-v1:'));
     let diagnosticsNote=backup.diagnostics?' Study history on this device was kept.':Object.hasOwn(backup,'diagnostics')?' The study report was incomplete.':'';
     if(reader.mcq?.hasUnsaved)throw new Error(HazzardHealth.trouble.pendingGrade);

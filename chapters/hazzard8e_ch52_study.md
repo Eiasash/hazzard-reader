@@ -151,7 +151,7 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 **Paracetamol** helps little. Use it for a short time, or when he may take neither gel nor tablet. When he takes it for long, check the liver.
 
-**Exam:** at most 3 g/day of paracetamol in osteoarthritis. The ceiling for any pain is 4 g a day. Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
+**For osteoarthritis, use at most 3 g/day of paracetamol.** The general adult limit is 4 g/day. Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
 
 **Count every product:** cold remedies and combination tablets hold it too. Nausea and very high liver enzymes then mean an overdose. Stop all of it and call the poison center at once.
 
@@ -339,7 +339,7 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Acetaminophen ceiling and NSAID gastroprotection** | Acetaminophen ceiling **3 g/day**; add PPI or use celecoxib for GI risk | First-line pharmacotherapy combines topical NSAIDs and acetaminophen up to **4 g/day** (daily cumulative dose **<3–4 g**); add gastric mucosal protection if oral NSAID duration exceeds **2 weeks** |
+| **Acetaminophen ceiling and NSAID gastroprotection** | For osteoarthritis, **at most 3 g/day** of paracetamol.<br>For GI risk, add a PPI or use celecoxib. | First try a topical NSAID and oral paracetamol.<br>Ham's lists up to 4 g/day and also gives a daily total of **<3–4 g**.<br>Add gastric protection if an oral NSAID continues for more than **2 weeks**. |
 | **Opioids including tramadol** | Reserves **tramadol** if NSAIDs fail; stronger opioids as last resort | Opioids, **including tramadol**, have not shown efficacy for symptoms or function and are best avoided due to falls, mental status changes, constipation, respiratory depression, and sometimes death |
 | **Intra-articular corticosteroids** | Pain relief typically lasts up to **2 months** | Moderate short-term knee pain relief lasts **1–2 weeks** (sustained benefit beyond 1–2 weeks is inconsistent);<br>injections every **3 months** over **2 years** caused slightly greater cartilage loss than placebo in an RCT;<br>efficacy in **hand OA** is not convincing |
 
@@ -357,7 +357,7 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 | **Brace / splinting** | May be effective | Limited evidence |
 | **Tai chi, yoga, qi gong** | Variable efficacy, safe, limited by access | Limited evidence |
 | **Acupuncture** | Variable efficacy (depends on practitioner), safe, limited by access | Limited evidence |
-| **Acetaminophen (APAP, up to 4 g/day)** | Small symptom relief compared with oral NSAIDs but better safety profile; daily cumulative dose <3–4 g | Limited evidence |
+| **Paracetamol (acetaminophen, APAP)** | Small benefit compared with oral NSAIDs, with a better safety profile.<br>For osteoarthritis, use the Hazzard limit of **3 g/day**. | Limited evidence |
 | **Nonaspirin NSAIDs (hand, knee, and hip OA)** | Smaller efficacy for topical than oral, but topical NSAIDs are preferred because of oral GI, renal, and cardiovascular adverse effects;<br>use lowest effective dose for shortest duration;<br>suggest gastric mucosal protection if duration >2 weeks | LOE = D, high consensus, conditional |
 | **Intra-articular steroids** | Moderate short-term efficacy improving pain and function | LOE = D, high consensus, conditional |
 | **Intra-articular viscosupplementation** | Small, clinically non-meaningful efficacy; potential for post-injection reactions (usually effusion) leading to ED visits | LOE = D, low consensus, conditional |

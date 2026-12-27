@@ -132,7 +132,7 @@ Because FIM scores actual performance rather than capacity, four practical pitfa
 
 - **Safety policies.** A patient who walks alone in his room but must be supervised at night under the ward's fall policy scores 5. No-lift policies may lower the score too.
 - **Full distance.** The full walking distance is **50 m (150 ft)**. Scores above 2 usually require the full distance. For stairs, the usual requirement is **12–14 steps**. A shorter supervised walk can score 2. Fewer than 4 steps scores 1.
-- **Two ways to score 5.** The patient can cover the full distance with supervision. Alternatively, the patient can manage a shorter household distance independently, with or without a device. For walking, the minimum is **15 m**. For stairs, the IRF-PAI manual gives **4–6 steps**. Cournan gives **6–8 steps**.
+- **Two ways to score 5.** The patient can cover the full distance with supervision. Alternatively, the patient can manage a shorter household distance independently, with or without a device. For walking, the minimum is **15 m**. On stairs, use the FIM household exception in the IRF-PAI manual: **4 to 6 steps** up and down independently, with or without a device.
 - **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. Inconsistent training impairs cross-facility comparisons.
 
 <p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch. 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a> · Cournan, Rehabil Nurs 2011, pp. 112–115 · Barthel Index scoring guidelines, Acta Medica Philippina 2024, Appendix A, PDF p. 10 · IRF-PAI training manual 2012, pp. III-9, III-25–28, III-41, III-45, H-2</p>
@@ -266,31 +266,23 @@ Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may 
 
 ## Localizing the stroke
 
-**Anterior cerebral artery (ACA)** infarcts account for less than 3% of all strokes (proximal occlusions may be compensated through the Circle of Willis) and involve the medial frontal and parietal cortex.
+- **Anterior cerebral artery (ACA)** infarcts account for less than 3% of all strokes (proximal occlusions may be compensated through the Circle of Willis) and involve the medial frontal and parietal cortex.
+- **The classic features** are contralateral weakness and cortical sensory loss affecting the distal leg more than the arm, abulia (mutism or slowed mentation), urinary incontinence, a contralateral grasp reflex with paratonic rigidity, gait apraxia and, with left-sided lesions, transcortical motor aphasia.
+- **Interruption of the fibers** that join the frontal lobes adds sympathetic apraxia of the left arm.
 
-The classic features are contralateral weakness and cortical sensory loss affecting the distal leg more than the arm, abulia (mutism or slowed mentation), urinary incontinence, a contralateral grasp reflex with paratonic rigidity, gait apraxia and, with left-sided lesions, transcortical motor aphasia.
-
-Interruption of the fibers that join the frontal lobes adds sympathetic apraxia of the left arm.
-
-**Middle cerebral artery (MCA)** infarction is the most common ischemic stroke, and the usual picture of internal carotid artery atherothrombosis.
-
-The cortical MCA branches supply two-thirds (2/3) of the lateral hemispheric surface, temporal pole, primary face and upper-extremity sensorimotor cortex, and dominant Broca and Wernicke language areas.
-
-Unlike ACA stroke, MCA occlusion affects the contralateral face and arm more than the leg, paired with contralateral sensory loss, contralateral homonymous hemianopsia, aphasia in dominant (left) lesions, and visuospatial perceptual deficits including left neglect in nondominant (right) lesions.
-
-Superior division (M1) infarction causes contralateral sensorimotor hemiparesis with expressive (Broca) aphasia on the left or visuospatial perceptual disorders on the right, whereas inferior division (M2) infarction produces superior quadrantanopsia or homonymous hemianopsia with Wernicke aphasia on the left or left visual neglect on the right<span class="study-source-link"> (Handbook Ch. 1, p. 7)</span>.
+- **Middle cerebral artery (MCA)** infarction is the most common ischemic stroke, and the usual picture of internal carotid artery atherothrombosis.
+- **The cortical MCA branches** supply two-thirds (2/3) of the lateral hemispheric surface, temporal pole, primary face and upper-extremity sensorimotor cortex, and dominant Broca and Wernicke language areas.
+- **Unlike ACA stroke, MCA occlusion** affects the contralateral face and arm more than the leg, paired with contralateral sensory loss, contralateral homonymous hemianopsia, aphasia in dominant (left) lesions, and visuospatial perceptual deficits including left neglect in nondominant (right) lesions.
+- **Superior division** (M1) infarction causes contralateral sensorimotor hemiparesis with expressive (Broca) aphasia on the left or visuospatial perceptual disorders on the right, whereas <br>**inferior division (M2)** infarction produces superior quadrantanopsia or homonymous hemianopsia with Wernicke aphasia on the left or left visual neglect on the right<span class="study-source-link"> (Handbook Ch. 1, p. 7)</span>.
 
 **The labels M1 and M2 above are the handbook's.** Elsewhere M1 is the trunk before it divides, and both divisions are M2<span class="study-source-link"> (Harrison 22e, p. 3429)</span>. A report of an M1 occlusion therefore means the trunk, and the whole territory is at risk.
 
-**Posterior cerebral artery (PCA)** trunks arise as terminal branches of the basilar artery in 70% of people, from one basilar and the opposite carotid in 20% to 25%, and directly from the carotid system in 5% to 10%.
+- **Posterior cerebral artery (PCA)** trunks arise as terminal branches of the basilar artery in 70% of people, from one basilar and the opposite carotid in 20% to 25%, and directly from the carotid system in 5% to 10%.
+- **Cortical PCA occlusion** causes contralateral homonymous hemianopsia, with dominant lesions causing alexia without agraphia, memory loss and color anomia, and nondominant lesions causing topographic disorientation and prosopagnosia, the failure to recognize faces.
+- **Thalamogeniculate occlusion** (thalamic syndrome) causes contralateral hemisensory loss, transient hemiparesis, mild involuntary movements, and intense, persistent burning pain, while <br>**bilateral PCA infarction** causes cortical blindness with intact pupillary reflexes and severe amnesia.
 
-Cortical PCA occlusion causes contralateral homonymous hemianopsia, with dominant lesions causing alexia without agraphia, memory loss and color anomia, and nondominant lesions causing topographic disorientation and prosopagnosia, the failure to recognize faces.
-
-Thalamogeniculate occlusion (thalamic syndrome) causes contralateral hemisensory loss, transient hemiparesis, mild involuntary movements, and intense, persistent burning pain, while bilateral PCA infarction causes cortical blindness with intact pupillary reflexes and severe amnesia.
-
-Lacunar infarcts are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]. They result from hypertensive lipohyalinosis occluding these small arteries.
-
-The four classic lacunar syndromes are pure motor hemiparesis (posterior limb of the internal capsule or lower pons), pure sensory stroke (thalamus), dysarthria–clumsy hand (upper pons) and ataxic hemiparesis (upper pons).
+- **Lacunar infarcts** are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]. They result from hypertensive lipohyalinosis occluding these small arteries.
+- **The four classic lacunar syndromes** are <br>**pure motor hemiparesis** (posterior limb of the internal capsule or lower pons), <br>**pure sensory stroke** (thalamus), <br>**dysarthria–clumsy hand** (upper pons) and <br>**ataxic hemiparesis** (upper pons).
 
 ### Brainstem: the nerve gives the level
 

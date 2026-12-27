@@ -2,7 +2,7 @@
 
 # Prevention and Screening
 
-**Ask first: will he live long enough to gain from it?** A cancer screen helps after about 10 years, and it can harm him today. A vaccine, a walk and the last cigarette help soon and harm little, so almost everybody gets them.
+**Ask first: will he live long enough to gain from it?** A cancer screen helps after about 10 years, and it can harm him today. Even late in life, offer influenza vaccination, regular physical activity and help to stop smoking.
 
 **The papers ask three things:** how many years a screen needs, with which test you begin, and which vaccine is for whom.
 
@@ -58,7 +58,7 @@ In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for me
 | **Bowel** | At 45 to 75. At 76 to 85 only some, after 85 nobody. | Stool test every year at 50 to 75 |
 | **Lung** | 55 to 74 (or 80), 30 pack-years, still smokes or stopped less than 15 years ago: CT every year | 60 to 74, 20 pack-years, still smokes or stopped up to 15 years ago: CT every 2 years when it is normal |
 | **Cervix** | Stop after 65 when the last tests were clean (below) | Not on the Ministry's list for older adults |
-| **Prostate** | No routine PSA. At 55 to 69 decide it with him, if he will live more than 10 to 15 years. Not above 70. | Decide it with him |
+| **Prostate** | At 55 to 69, decide together if he expects to live more than 10 to 15 years.<br>Above 70, the USPSTF advises against routine screening. | Decide it with him |
 | **Diabetes** | Fasting glucose or HbA1c every 2 to 3 years, no upper age | Not on the Ministry's list for older adults |
 | **Hearing** | Ask him, whisper, or use a handheld device at 40 dB. If he fails: audiologist. | First the family doctor |
 
@@ -101,7 +101,7 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 | **Influenza** | Every year | Every year, the usual or the high dose |
 | **Zoster** (recombinant) | From 50: 2 doses, 2 to 6 months apart. Also after the old live vaccine. | From 50, in the basket from 65. From 18 when the immune system is weak. |
 | **Tetanus** | Every 10 years. Once with pertussis (Tdap). | Every 10 years. Tdap once, if he never had it. |
-| **RSV** | None exists yet | **One dose** from 60, decide it with him. From 18 with a high risk. |
+| **RSV** | No vaccine when the book was written | **One dose** from 60, decide it with him. From 18 with a high risk. |
 | **COVID-19** | Not in this chapter | From 65, in autumn. **From 75, or in an institution: twice a year.** |
 | **Meningococcus** | Only with a risk (below) | Not on the Ministry's list for older adults |
 
@@ -116,7 +116,7 @@ Unlike those age-based vaccines, **meningococcal vaccination** in adults depends
 
 **How well they work**
 
-- **Zoster, from age 70:** the recombinant vaccine prevents 91% of zoster and 89% of the nerve pain. The old live vaccine prevents 38% and 67%. The arm hurts more after the new one.
+- **Zoster, from age 70:** in the two trials combined, the recombinant vaccine prevented 91% of shingles and 89% of postherpetic neuralgia. The old live vaccine prevents 38% and 67%. The arm hurts more after the new one.
 - **Influenza, from age 65:** with the high dose 1.4% fell ill, with the usual dose 1.9%. That is 24.2% fewer.
 
 **Before a drug that weakens the immune system:** the first zoster dose at least a month earlier, and the second may follow after 4 weeks, never sooner. The pneumococcal vaccine at least 2 weeks earlier.

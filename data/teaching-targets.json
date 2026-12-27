@@ -108,7 +108,7 @@
     "study-target": [
       "articles",
       "ima-harrison-22e-ch47",
-      "severe cough during swallowing may indicate a tracheoesophageal"
+      "severe cough during swallowing may indicate a tracheoesophageal fistula"
     ]
   },
   "mcq-05f45a8e8aa646d680352777": {
@@ -1551,6 +1551,11 @@
       "58s",
       "full",
       "slowly titrated iv haloperidol were both accepted for a ventilated patient"
+    ],
+    "exam-mcq-535b7272267f485ef68e8cac": [
+      "58",
+      "full",
+      "the intravenous route should be reserved for monitored settings"
     ]
   },
   "mcq-541d754d4b0be259fbc19247": {
@@ -1940,7 +1945,7 @@
     "study-target": [
       "H439s",
       "full",
-      "pinpoint 1 mm light reactive pupils"
+      "pons 1 mm pinpoint reactive pupils coma quadriplegia in minutes"
     ]
   },
   "mcq-67b7012b2c6b8397c06e1497": {
@@ -2431,7 +2436,7 @@
     "study-target": [
       "99s",
       "full",
-      "stop prandial doses of 10 units or less"
+      "mealtime insulin 10 units or less per dose"
     ]
   },
   "mcq-825df84a1ac736a4d39649d1": {
@@ -2439,6 +2444,11 @@
       "59s",
       "full",
       "leverage preserved abilities in mild dementia"
+    ],
+    "p915": [
+      "59",
+      "full",
+      "activities that promote use of their intact areas of cognitive function"
     ]
   },
   "mcq-837f9818968d2dc7da0bc96e": {
@@ -2732,7 +2742,7 @@
     "study-target": [
       "59s",
       "full",
-      "chronic ischemic changes on mri from chronic hypertension were credited"
+      "chronic ischemic changes on mri are right in a man with chronic hypertension"
     ]
   },
   "mcq-92095288eae48f2eb7420b46": {
@@ -3010,7 +3020,7 @@
     "study-target": [
       "articles",
       "ima-harrison-22e-ch246",
-      "s3 occurs during rapid ventricular filling a right"
+      "a right sided s3 becomes louder with inspiration"
     ]
   },
   "mcq-9f480bcc831187d54db7aa64": {
@@ -3167,7 +3177,7 @@
     "study-target": [
       "55s",
       "full",
-      "for stairs the irf pai manual gives 4 6 steps"
+      "on stairs use the fim household exception"
     ]
   },
   "mcq-a48ff09dba8d7490a501c290": {
@@ -3891,7 +3901,7 @@
     "p1702": [
       "106",
       "full",
-      "rarely infection may be hematogenous"
+      "rarely infection may be hematogenous rather than ascending with urinary infection secondary to bacteremia from a nonurinary source this is particularly a consideration when staphylococcus aureus is isolated in patients without an indwelling catheter"
     ],
     "study-target": [
       "106s",
@@ -4090,7 +4100,7 @@
     "study-target": [
       "H48s",
       "full",
-      "metoclopramide 5 ht"
+      "the classic prokinetic that accelerates gut motility"
     ]
   },
   "mcq-dd7ed65ce061caa70a48b6d8": {
@@ -4137,7 +4147,7 @@
     "study-target": [
       "articles",
       "ima-harrison-22e-ch183",
-      "a tst induration of at least 5 mm"
+      "a tst induration of at least 5 mm is positive in recent close contacts immunosuppressed people transplant recipients"
     ]
   },
   "mcq-de625b9e324bfea06a586c39": {
@@ -4402,6 +4412,11 @@
       "43s",
       "full",
       "impaired cognition and incontinence matter even more in care homes"
+    ],
+    "exam-p635-mcq-ea5d2390c7896a41cfa7e3a6": [
+      "43",
+      "full",
+      "impaired cognition"
     ]
   },
   "mcq-eb1d5bba9a6717079d54d5d1": {
@@ -8321,7 +8336,7 @@
     "study-target": [
       "78s",
       "full",
-      "before a coronary bypass"
+      "before coronary bypass consider carotid duplex if he is over 70"
     ]
   },
   "mcq-e2cbf8f48ee04b221662a825": {
@@ -11974,7 +11989,7 @@
     "study-target": [
       "105s",
       "full",
-      "deterioration respiratory failure or shock within 72 hours"
+      "deterioration respiratory failure or septic shock within 72 hours"
     ]
   },
   "mcq-c0fb7c71c363397e743bad51": {
@@ -15460,7 +15475,7 @@
     "study-target": [
       "H439s",
       "full",
-      "pinpoint 1 mm light reactive pupils"
+      "pons 1 mm pinpoint reactive pupils coma quadriplegia in minutes"
     ]
   },
   "pq-0367ce65bb5e977d": {
@@ -15551,7 +15566,7 @@
     "study-target": [
       "H22s",
       "full",
-      "fever 38 3 c 101 f on at least two occasions"
+      "fever 38 3 c on at least two occasions"
     ]
   },
   "pq-17c2e237cbf8d0ea": {
@@ -16048,7 +16063,7 @@
     "study-target": [
       "105s",
       "full",
-      "now amoxicillin or doxycycline alone if healthy"
+      "healthy no risk of a resistant germ amoxicillin or doxycycline"
     ]
   },
   "pq-5c8b1bf1c8d56513": {
@@ -16220,11 +16235,7 @@
     ]
   },
   "pq-7881e750d22ed130": {
-    "study-target": [
-      "H459s",
-      "full",
-      "rheumatoid arthritis are the most common coexisting autoimmune diseases"
-    ]
+    "study-target": null
   },
   "pq-793cfe7cc33edb19": {
     "study-target": [
@@ -16517,7 +16528,7 @@
     "study-target": [
       "H51s",
       "full",
-      "target the three main factors h pylori nsaids and gastric acid"
+      "high dose ppi for 3 days"
     ]
   },
   "pq-ab562def36483788": {
@@ -17260,6 +17271,11 @@
       "59s",
       "full",
       "complex tasks may take longer or require a list"
+    ],
+    "p896": [
+      "59",
+      "full",
+      "the patient maintains preserved independence in functional abilities"
     ]
   },
   "mcq-b50ef7b89d34aea2228e11f4": {
@@ -17279,8 +17295,8 @@
   "mcq-e2f476b23df1d76c68961d12": {
     "study-target": [
       "107s",
-      "revision",
-      "all of these make lasting pain more likely except one"
+      "full",
+      "the place on the chest intercostal nerve no"
     ]
   },
   "mcq-79f5aabcf9100a6621351cea": {
@@ -17392,7 +17408,7 @@
     "study-target": [
       "articles",
       "ima-harrison-22e-ch23",
-      "diabetes and acquired or hereditary amyloidosis are listed causes"
+      "peripheral autonomic neuropathies diabetes and acquired or hereditary amyloidosis are listed causes"
     ]
   },
   "mcq-235a744b6fd4b73d0c43befc": {
@@ -18907,6 +18923,11 @@
       "46s",
       "full",
       "reconsider the plan if no healing signs appear within 2 weeks"
+    ],
+    "p688": [
+      "46",
+      "full",
+      "if the wound does not show signs of healing in 2 weeks"
     ]
   },
   "mcq-b73262804959fc6937caaaf4": {
@@ -21524,6 +21545,11 @@
       "58s",
       "full",
       "cannot be completed ask someone who knows him"
+    ],
+    "p885": [
+      "58",
+      "full",
+      "history taking from a knowledgeable informant"
     ]
   },
   "mcq-b7006903934b0d274994136e": {
@@ -21733,7 +21759,7 @@
     "study-target": [
       "58s",
       "full",
-      "on warfarin first give vitamin k and prothrombin complex"
+      "give vitamin k and prothrombin complex before the puncture"
     ]
   },
   "mcq-dc5e56c7d334b19a12b59481": {
@@ -21832,6 +21858,11 @@
       "58s",
       "full",
       "finding the cause and guiding the family were both accepted"
+    ],
+    "exam-mcq-194c7693fedb20234ecb92da": [
+      "58",
+      "full",
+      "strategies for reorientation and behavioral intervention"
     ]
   },
   "mcq-6b8ad9219ef01f065f26f949": {
@@ -22182,6 +22213,11 @@
       "58s",
       "full",
       "exam and now titrate short acting midazolam"
+    ],
+    "exam-mcq-72a9aa156cbc5b8eae1840a9": [
+      "58",
+      "full",
+      "an agent that is short acting and easily titrated to effect is recommended"
     ]
   },
   "mcq-eccca84830066af8dba63fda": {
@@ -24183,7 +24219,7 @@
     "study-target": [
       "78s",
       "full",
-      "operate within 14 days of the symptoms"
+      "after a tia or a nondisabling stroke aim for endarterectomy within 14 days"
     ]
   },
   "mcq-7b7a470a6281026e784dd2dd": {
@@ -24232,7 +24268,7 @@
     "study-target": [
       "78s",
       "full",
-      "if he has not he gets drugs only"
+      "hazzard looks for about 5 years of expected survival when weighing a carotid procedure"
     ]
   },
   "mcq-932bba73465f214a3238ea0f": {
@@ -24520,6 +24556,3135 @@
       "90s",
       "full",
       "now look how fast it doubles"
+    ]
+  },
+  "mcq-01c74c02d735c6062fec1fb3": {
+    "study-target": [
+      "102s",
+      "full",
+      "fear he can walk but fears damaging his"
+    ]
+  },
+  "mcq-03e2215fa553c26b4b516ad9": {
+    "study-target": [
+      "63s",
+      "full",
+      "stridor carries a risk of sudden death"
+    ]
+  },
+  "mcq-03e28da92e27e549e85f18d3": {
+    "study-target": [
+      "105s",
+      "full",
+      "after weeks of cough with weight loss suspect"
+    ]
+  },
+  "mcq-044fda38ec480cff8f0e5ccd": {
+    "study-target": [
+      "61s",
+      "full",
+      "avoid it after 70",
+      "anticholinergic"
+    ]
+  },
+  "mcq-04b05ef9f4f3be0d04762f0c": {
+    "study-target": [
+      "81s",
+      "full",
+      "on exertion",
+      "on exertion"
+    ]
+  },
+  "mcq-05c727253f09a315e317a630": {
+    "study-target": [
+      "101s",
+      "full",
+      "the tablets do too little upset her stomach"
+    ]
+  },
+  "mcq-05d7a2d28b1e5c308f933d53": {
+    "study-target": [
+      "65s",
+      "full",
+      "response the score has fallen by at least"
+    ]
+  },
+  "mcq-06a6caa25a2e0ad69c95299b": {
+    "study-target": null
+  },
+  "mcq-0798a3cfc1e1166c2c6e7d8a": {
+    "study-target": [
+      "81s",
+      "full",
+      "at rest with a complication",
+      "at rest with"
+    ]
+  },
+  "mcq-07f28315122babbb543388c7": {
+    "study-target": [
+      "22s",
+      "full",
+      "ags 8 to 9",
+      "very ill"
+    ]
+  },
+  "mcq-08b6d64961a7ebdcb044735a": {
+    "study-target": [
+      "47s",
+      "full",
+      "in women the outlet is usually loose",
+      "stress"
+    ]
+  },
+  "mcq-097a3bdd5a95a5bdd8b70445": {
+    "study-target": [
+      "42s",
+      "full",
+      "9 edmonton frail scale domains"
+    ]
+  },
+  "mcq-0a3ff3ff57554dc7e99dd4a9": {
+    "study-target": [
+      "47s",
+      "full",
+      "alpha blockers",
+      "alpha blockers"
+    ]
+  },
+  "mcq-0a92575d261039ee22465451": {
+    "study-target": [
+      "44s",
+      "full",
+      "ssris venlafaxine and mirtazapine can provoke rbd so"
+    ]
+  },
+  "mcq-0ad2e280b2ada605b831cf90": {
+    "study-target": [
+      "44s",
+      "full",
+      "low sodium new confusion weakness falls",
+      "depression"
+    ]
+  },
+  "mcq-0af0743d61fcbc69ed176690": {
+    "study-target": [
+      "87s",
+      "full",
+      "magnesium can rise even with a normal creatinine",
+      "magnesium hydroxide"
+    ]
+  },
+  "mcq-0b727e3e3e3d4ad8ee8fa78d": {
+    "study-target": [
+      "61s",
+      "full",
+      "exam for disabling peak dose dyskinesia with good"
+    ]
+  },
+  "mcq-0bdad62b353d1fb1d79b28f6": {
+    "study-target": [
+      "102s",
+      "full",
+      "on a t2 mri a disc that blots"
+    ]
+  },
+  "mcq-0ceadf0d4044aa67db827f93": {
+    "study-target": [
+      "83s",
+      "full",
+      "ferritin above 700 ng ml or tsat 40",
+      "enough iron"
+    ]
+  },
+  "mcq-0d2d6814b0802a6ee6df9449": {
+    "study-target": [
+      "47s",
+      "full",
+      "infection with symptoms is treated"
+    ]
+  },
+  "mcq-0d2f460da84ffe9787e50a63": {
+    "study-target": [
+      "83s",
+      "full",
+      "measure it for example by iohexol clearance"
+    ]
+  },
+  "mcq-0d39df9d30c25db0caf64053": {
+    "study-target": [
+      "65s",
+      "full",
+      "see him within 2 to 4 weeks and"
+    ]
+  },
+  "mcq-0d90e2fabfce03a264839cb0": {
+    "study-target": [
+      "47s",
+      "full",
+      "if enemas fail exclude obstruction and give oral"
+    ]
+  },
+  "mcq-0e29c83fa4e034cec7a58761": {
+    "study-target": [
+      "87s",
+      "full",
+      "glycerin suppository",
+      "glycerin suppository"
+    ]
+  },
+  "mcq-0e34fdd81c251e6f2b12ae73": {
+    "study-target": [
+      "61s",
+      "full",
+      "the gelb criteria play it down because atypical"
+    ]
+  },
+  "mcq-0f5980839fdcf9136b86fb63": {
+    "study-target": [
+      "63s",
+      "full",
+      "possible dlb is one core feature alone or"
+    ]
+  },
+  "mcq-0fdff73e3a9bc14b8b0602a6": {
+    "study-target": [
+      "42s",
+      "full",
+      "if he now needs help because cognition fails"
+    ]
+  },
+  "mcq-104f3ab6bfdea956d5321fb3": {
+    "study-target": [
+      "22s",
+      "full",
+      "levetiracetam and gabapentin can build up on an"
+    ]
+  },
+  "mcq-105b4094fc740f214a35ad29": {
+    "study-target": [
+      "102s",
+      "full",
+      "low mood treat depression and anxiety together with"
+    ]
+  },
+  "mcq-10a79c37fd7f79258a055ad6": {
+    "study-target": [
+      "47s",
+      "full",
+      "if he leaks only on the way for"
+    ]
+  },
+  "mcq-1129ae5f2d8a857b6fe4b0e2": {
+    "study-target": [
+      "47s",
+      "full",
+      "in women the outlet is usually loose",
+      "stress"
+    ]
+  },
+  "mcq-1216c1f04bbfa4158d7249f3": {
+    "study-target": [
+      "105s",
+      "full",
+      "an ace inhibitor such as enalapril enaladex when"
+    ]
+  },
+  "mcq-122f5f899caa657cab8d50b4": {
+    "study-target": [
+      "65s",
+      "full",
+      "under half responded and under a third remitted at 6 months"
+    ]
+  },
+  "mcq-1274723adbeb0ca0c00911ee": {
+    "study-target": [
+      "57s",
+      "full",
+      "probable dementia with lewy bodies is dementia plus"
+    ]
+  },
+  "mcq-12e40830f2b4b0de3f8cb5cb": {
+    "study-target": [
+      "83s",
+      "full",
+      "small echogenic kidneys suggest chronicity"
+    ]
+  },
+  "mcq-1320ebd427e7048e64cfa545": {
+    "study-target": [
+      "44s",
+      "full",
+      "lemborexant 17 to 19 hours"
+    ]
+  },
+  "mcq-133cfec5c5df3d979203abc3": {
+    "study-target": [
+      "87s",
+      "full",
+      "creatinine clearance below 60 ml min tablets 150",
+      "methylnaltrexone"
+    ]
+  },
+  "mcq-1369d752a8d6eb710ba7456a": {
+    "study-target": null
+  },
+  "mcq-139db027298c95019723f985": {
+    "study-target": [
+      "44s",
+      "full",
+      "in older adults gradual adjustments reducing time in",
+      "sleep restriction therapy"
+    ]
+  },
+  "mcq-13a9a4a26f6cd545117b8e4f": {
+    "study-target": [
+      "61s",
+      "full",
+      "recent use of antipsychotics metoclopramide reserpine valproate lithium",
+      "drugs"
+    ]
+  },
+  "mcq-13c2d4e8947ee3319a13aad7": {
+    "study-target": [
+      "83s",
+      "full",
+      "a drug such as hydralazine",
+      "a drug such"
+    ]
+  },
+  "mcq-1510779761d1220448112d92": {
+    "study-target": [
+      "105s",
+      "full",
+      "a patient who aspirates stomach contents for example"
+    ]
+  },
+  "mcq-15bfbb62b6181ba7e77d54e6": {
+    "study-target": [
+      "101s",
+      "full",
+      "hydroxychloroquine first",
+      "joints"
+    ]
+  },
+  "mcq-16e3cb868a94d1eb9e7cffcb": {
+    "study-target": [
+      "68s",
+      "full",
+      "sedation",
+      "muscle relaxant"
+    ]
+  },
+  "mcq-1741c95abf8208f4c97a45c4": {
+    "study-target": [
+      "68s",
+      "full",
+      "a gabapentinoid with an opioid can stop his"
+    ]
+  },
+  "mcq-17f3488247c30640591d893f": {
+    "study-target": [
+      "65s",
+      "full",
+      "the benefit is doubtful drugs generally do not",
+      "dementia"
+    ]
+  },
+  "mcq-1943e9855f21858f55a7695f": {
+    "study-target": [
+      "44s",
+      "full",
+      "stop bang snoring tiredness observed apnea high blood"
+    ]
+  },
+  "mcq-1a600327d37cdbbd4ebcf0e4": {
+    "study-target": [
+      "57s",
+      "full",
+      "dementia before the motor signs or within 1"
+    ]
+  },
+  "mcq-1a94839135489215a3ee061f": {
+    "study-target": [
+      "102s",
+      "full",
+      "consider surgical decompression"
+    ]
+  },
+  "mcq-1abcc4ebf64ed717fd54218d": {
+    "study-target": [
+      "57s",
+      "full",
+      "in mild impairment he is independent and typically"
+    ]
+  },
+  "mcq-1b0192a332196e360df7c59d": {
+    "study-target": [
+      "47s",
+      "full",
+      "after breast cancer start without hormones"
+    ]
+  },
+  "mcq-1b3905ad4e48f31947e14ab8": {
+    "study-target": [
+      "47s",
+      "full",
+      "shorten any interval that gives more"
+    ]
+  },
+  "mcq-1b935f088ea2d978eb27f125": {
+    "study-target": [
+      "61s",
+      "full",
+      "little benefit from levodopa",
+      "normal pressure hydrocephalus"
+    ]
+  },
+  "mcq-1bb1df26244ae4e52b12d615": {
+    "study-target": [
+      "87s",
+      "full",
+      "polystyrene sulfonate kayexalate can lead to fecal impaction",
+      "potassium binding resin"
+    ]
+  },
+  "mcq-1bbec2ed2f69fbfb1344138f": {
+    "study-target": null
+  },
+  "mcq-1c09720da724c448454914ad": {
+    "study-target": [
+      "83s",
+      "full",
+      "now 0 8 g kg day in stages"
+    ]
+  },
+  "mcq-1c9bbdb11dad135a3eb214e4": {
+    "study-target": [
+      "68s",
+      "full",
+      "opioid rotation and or dose reduction"
+    ]
+  },
+  "mcq-1d5097c8c53b3d410b5548c1": {
+    "study-target": [
+      "65s",
+      "full",
+      "if a small dose works keep it"
+    ]
+  },
+  "mcq-1f4d2619334a9181f0470c9a": {
+    "study-target": [
+      "83s",
+      "full",
+      "lung and leg edema from heart failure a",
+      "congested"
+    ]
+  },
+  "mcq-1f53e6eb14734df353a79cd6": {
+    "study-target": [
+      "101s",
+      "full",
+      "fingers that drift toward the little finger at"
+    ]
+  },
+  "mcq-20b72cb4178057846b5ba029": {
+    "study-target": [
+      "81s",
+      "full",
+      "copd with sleep apnea and night hypoventilation",
+      "copd with sleep"
+    ]
+  },
+  "mcq-20dd7ce83c32148bd168762c": {
+    "study-target": [
+      "61s",
+      "full",
+      "add or raise a bedtime dose of levodopa",
+      "stiff at night"
+    ]
+  },
+  "mcq-214cdef0824c05cdc2e938c6": {
+    "study-target": [
+      "87s",
+      "full",
+      "manometry and balloon expulsion come first when outlet"
+    ]
+  },
+  "mcq-21822b29cb0f292b96aca686": {
+    "study-target": [
+      "47s",
+      "full",
+      "pelvic or lower urinary tract surgery or radiation"
+    ]
+  },
+  "mcq-22f88418bfdfb6fd0dbfa1d0": {
+    "study-target": [
+      "81s",
+      "full",
+      "impaired with helper low flow",
+      "impaired with helper"
+    ]
+  },
+  "mcq-2490e4a83fd1ed15c5287669": {
+    "study-target": [
+      "105s",
+      "full",
+      "pulmonary embolism",
+      "pulmonary embolism"
+    ]
+  },
+  "mcq-24bedb4fc2743f9050842ceb": {
+    "study-target": [
+      "102s",
+      "full",
+      "numb perineum new urinary retention or incontinence or"
+    ]
+  },
+  "mcq-25e4fe27c7b411eb023f5473": {
+    "study-target": null
+  },
+  "mcq-26066099db82036cf847b06b": {
+    "study-target": [
+      "83s",
+      "full",
+      "rapidly progressive disease empiric immunosuppression mainly corticosteroids may"
+    ]
+  },
+  "mcq-26e987c8c112a6aed081ad07": {
+    "study-target": [
+      "57s",
+      "full",
+      "he learns less more slowly but generally keeps",
+      "learning a list"
+    ]
+  },
+  "mcq-277f8c36ed4179683df50c13": {
+    "study-target": [
+      "22s",
+      "full",
+      "warfarin with an ssri",
+      "warfarin with an"
+    ]
+  },
+  "mcq-2836661fd991fdeac05b22e3": {
+    "study-target": [
+      "44s",
+      "full",
+      "the apnea hypopnea index ahi counts events of"
+    ]
+  },
+  "mcq-28deb3d15cc25d27870a9371": {
+    "study-target": [
+      "87s",
+      "full",
+      "fleet the ready 118 ml saline enema",
+      "phosphate enema"
+    ]
+  },
+  "mcq-28e79ddab051fe22e8829584": {
+    "study-target": [
+      "81s",
+      "full",
+      "both laba lama"
+    ]
+  },
+  "mcq-28ebb6079ff29f1906f980f5": {
+    "study-target": [
+      "81s",
+      "full",
+      "an airway he cannot protect or a high"
+    ]
+  },
+  "mcq-290c43cf994ada46465582fd": {
+    "study-target": [
+      "61s",
+      "full",
+      "botulinum toxin into the muscle which it can",
+      "one foot always"
+    ]
+  },
+  "mcq-2a09c97ca6f5da38a11c36eb": {
+    "study-target": [
+      "87s",
+      "full",
+      "constipation raised the risk of urinary retention fourfold"
+    ]
+  },
+  "mcq-2a19dfcf163024a297f6349b": {
+    "study-target": [
+      "102s",
+      "full",
+      "groin pain sometimes buttock pain a limp pain",
+      "the hip"
+    ]
+  },
+  "mcq-2a73c3f5ee1b2f6f7c77bd81": {
+    "study-target": null
+  },
+  "mcq-2ae48a5cfa3e3bd8c750803a": {
+    "study-target": [
+      "44s",
+      "full",
+      "levodopa",
+      "levodopa"
+    ]
+  },
+  "mcq-2b3adbf681949a5e84e1f567": {
+    "study-target": [
+      "83s",
+      "full",
+      "on a repeat test an acr that doubles"
+    ]
+  },
+  "mcq-2b9faca41266fa8637eb4145": {
+    "study-target": [
+      "61s",
+      "full",
+      "painful foot cramp on waking",
+      "painful foot cramp"
+    ]
+  },
+  "mcq-2bd576a6059459128ad1e87f": {
+    "study-target": [
+      "101s",
+      "full",
+      "another disease such as a stroke may be"
+    ]
+  },
+  "mcq-2bdc8cc48bea18394c657100": {
+    "study-target": [
+      "101s",
+      "full",
+      "older age vasculitis of the fingers and a"
+    ]
+  },
+  "mcq-2bed597c32fe379c447c85c9": {
+    "study-target": [
+      "47s",
+      "full",
+      "a delayed leak for example after 3 seconds"
+    ],
+    "p703": [
+      "47",
+      "full",
+      "leakage coincident with increases in intra abdominal pressure"
+    ]
+  },
+  "mcq-2bf2dc3c2d6324aa29ac8c5e": {
+    "study-target": [
+      "68s",
+      "full",
+      "face trigeminal or postherpetic",
+      "face trigeminal or"
+    ]
+  },
+  "mcq-2dc86b5f6cb8f95632dda5a4": {
+    "study-target": [
+      "81s",
+      "full",
+      "go by his needs not by a very"
+    ]
+  },
+  "mcq-2f065ad1b64332daa43c4d42": {
+    "study-target": [
+      "42s",
+      "full",
+      "all outside activities housework and bathing",
+      "all outside activities"
+    ]
+  },
+  "mcq-2f13693cc42719415193c0c4": {
+    "study-target": [
+      "87s",
+      "full",
+      "magnesium can rise even with a normal creatinine",
+      "magnesium hydroxide"
+    ]
+  },
+  "mcq-2f73a8a4d4704bd22e35f5be": {
+    "study-target": [
+      "47s",
+      "full",
+      "intermittent catheterization comes first when the bladder does"
+    ]
+  },
+  "mcq-30a9d40e3467e66cd4d35441": {
+    "study-target": null
+  },
+  "mcq-311c94117f86c61caaf32188": {
+    "study-target": [
+      "57s",
+      "full",
+      "slowness explains part of the loss a low",
+      "blocks and drawings"
+    ]
+  },
+  "mcq-3152090f4460b0beb78b1bc9": {
+    "study-target": [
+      "44s",
+      "full",
+      "low dose doxepin 3 mg at most 6",
+      "wakes and lies"
+    ]
+  },
+  "mcq-318700fbbbe8272f4f342004": {
+    "study-target": [
+      "65s",
+      "full",
+      "action",
+      "action"
+    ]
+  },
+  "mcq-31cf84cf197872047d98f8d3": {
+    "study-target": [
+      "68s",
+      "full",
+      "it works only after the liver turns it",
+      "codeine"
+    ]
+  },
+  "mcq-3268a560461467cf9e81efa9": {
+    "study-target": [
+      "57s",
+      "full",
+      "as many as 15 to 40 later test"
+    ]
+  },
+  "mcq-3366943ea6366a3318654eaa": {
+    "study-target": [
+      "42s",
+      "full",
+      "severe frailty threatens independence even without acute illness"
+    ]
+  },
+  "mcq-33e05a15737f134c19c77192": {
+    "study-target": [
+      "57s",
+      "full",
+      "alzheimer disease is likelier when memory fails probably"
+    ]
+  },
+  "mcq-343ec151726f3da5b6945773": {
+    "study-target": [
+      "83s",
+      "full",
+      "duplex ultrasound screens noninvasively"
+    ]
+  },
+  "mcq-348866d453c07503db9bd9e7": {
+    "study-target": [
+      "106s",
+      "full",
+      "prolonged use risks pulmonary fibrosis"
+    ]
+  },
+  "mcq-34a0bf614f4ba4b956e58736": {
+    "study-target": [
+      "22s",
+      "full",
+      "avoid such as cyclobenzaprine methocarbamol carisoprodol orphenadrine",
+      "muscle relaxants"
+    ]
+  },
+  "mcq-36258ead3f0abd7bfd8d5f68": {
+    "study-target": [
+      "61s",
+      "full",
+      "severe and early autonomic failure orthostatic hypotension incontinence",
+      "multiple system atrophy"
+    ]
+  },
+  "mcq-366fd4063c9e6294acdb98d1": {
+    "study-target": [
+      "47s",
+      "full",
+      "if that is not enough consider a drug"
+    ]
+  },
+  "mcq-36e14d0cc7ca9198ffbb9b8d": {
+    "study-target": [
+      "53s",
+      "full",
+      "healthy no cognitive impairment walks independently nice 2023",
+      "for whom"
+    ]
+  },
+  "mcq-3864f36f45040ed1b66400bd": {
+    "study-target": [
+      "87s",
+      "full",
+      "the two calcium channel blockers that slow the",
+      "verapamil and nifedipine"
+    ]
+  },
+  "mcq-3930432ad2e2d08988109924": {
+    "study-target": [
+      "102s",
+      "full",
+      "family therapists train the caregiver in body mechanics"
+    ]
+  },
+  "mcq-3a80928b478cd7c2ed23be40": {
+    "study-target": [
+      "68s",
+      "full",
+      "transdermal fentanyl up to 100"
+    ]
+  },
+  "mcq-3adc42b55ef9e3f0d29e014c": {
+    "study-target": [
+      "101s",
+      "full",
+      "anti double stranded dna in 31 to 86",
+      "antibodies"
+    ]
+  },
+  "mcq-3b8977d20d271e273a46a67e": {
+    "study-target": [
+      "61s",
+      "full",
+      "now for restless legs gabapentin or pregabalin first"
+    ]
+  },
+  "mcq-3b8faf6e64daca2d45b372a4": {
+    "study-target": [
+      "42s",
+      "full",
+      "proportion of accumulated deficits"
+    ]
+  },
+  "mcq-3d7999beead3072e8a944785": {
+    "study-target": [
+      "68s",
+      "full",
+      "a gabapentinoid with an opioid can stop his"
+    ]
+  },
+  "mcq-3e3afe020cec64ccd6185595": {
+    "study-target": null
+  },
+  "mcq-3eca612455045072cb43e410": {
+    "study-target": [
+      "101s",
+      "full",
+      "blood lung pleura",
+      "blood lung pleura"
+    ]
+  },
+  "mcq-3ee9dd8a7e99399e659ce3f4": {
+    "study-target": [
+      "61s",
+      "full",
+      "a high pitched noise at night stridor in"
+    ]
+  },
+  "mcq-3fa1deb35ad69192fccb1def": {
+    "study-target": [
+      "105s",
+      "full",
+      "most patients stabilize in 3 to 4 days"
+    ]
+  },
+  "mcq-40b47298ce126cf107bce372": {
+    "study-target": [
+      "83s",
+      "full",
+      "uremic delirium can look like progressive dementia"
+    ]
+  },
+  "mcq-413d3e0dbdfd7b412154d731": {
+    "study-target": [
+      "47s",
+      "full",
+      "start with supervised pelvic floor kegel exercises for"
+    ]
+  },
+  "mcq-41711ac46fd9a482ffa6139f": {
+    "study-target": null
+  },
+  "mcq-41e7d88c76fb95a3e46507f9": {
+    "study-target": [
+      "102s",
+      "full",
+      "first film the pelvis for a hip pelvic"
+    ]
+  },
+  "mcq-426f4be5da0b79e0f434eeba": {
+    "study-target": [
+      "47s",
+      "full",
+      "any bladder relaxant can rarely cause retention above"
+    ]
+  },
+  "mcq-42847f6d8e362c82ad6a8b28": {
+    "study-target": [
+      "47s",
+      "full",
+      "trospium",
+      "trospium"
+    ]
+  },
+  "mcq-441d85d95d4bc133bc780392": {
+    "study-target": [
+      "102s",
+      "full",
+      "atypical story such as numbness or weakness that",
+      "nerve tests emg"
+    ]
+  },
+  "mcq-45644b8b302e507754585387": {
+    "study-target": [
+      "47s",
+      "full",
+      "earlier births vaginal or cesarean are linked to"
+    ]
+  },
+  "mcq-458c67e9cb4f693400e738f9": {
+    "study-target": [
+      "22s",
+      "full",
+      "parkinsonism stop the drug or lower the dose"
+    ]
+  },
+  "mcq-459fa7697d693f0f39f662e0": {
+    "study-target": [
+      "53s",
+      "full",
+      "one floor the home is rearranged for life"
+    ]
+  },
+  "mcq-45faa3f3aed45862274c9663": {
+    "study-target": [
+      "63s",
+      "full",
+      "he mispronounces irregularly spelled words"
+    ]
+  },
+  "mcq-460880ac9d8e9344e926f741": {
+    "study-target": [
+      "87s",
+      "full",
+      "no stool",
+      "no stool"
+    ]
+  },
+  "mcq-4654eededfa12b0bc05e16a0": {
+    "study-target": [
+      "105s",
+      "full",
+      "after antiretroviral drugs start fever bigger nodes and"
+    ]
+  },
+  "mcq-47262ea4927e5cb26f7a2ffe": {
+    "study-target": null
+  },
+  "mcq-4734adc3e48c6e168e06694e": {
+    "study-target": [
+      "22s",
+      "full",
+      "a systolic target below 140 mm hg may"
+    ]
+  },
+  "mcq-4848306c814784d0e7cd36f1": {
+    "study-target": [
+      "81s",
+      "full",
+      "in an acute hypercapnic flare start bilevel ventilation"
+    ]
+  },
+  "mcq-4892adf316b0593d71d7300c": {
+    "study-target": null
+  },
+  "mcq-4c5ab005dcb095a0da9fedf3": {
+    "study-target": [
+      "47s",
+      "full",
+      "duloxetine is only second line for those who"
+    ]
+  },
+  "mcq-4c87a69fb6cfbb1ec43212e4": {
+    "study-target": [
+      "68s",
+      "full",
+      "anticholinergic confusion hallucinations dry mouth blurred vision constipation",
+      "amitriptyline or nortriptyline"
+    ]
+  },
+  "mcq-4d65090c76e08c93f66e2753": {
+    "study-target": [
+      "57s",
+      "full",
+      "recall fails recognition is often kept",
+      "recall fails recognition"
+    ]
+  },
+  "mcq-4e247703738a586b8ed8ec4a": {
+    "study-target": [
+      "61s",
+      "full",
+      "early autonomic failure speaks against it",
+      "progressive supranuclear palsy"
+    ]
+  },
+  "mcq-4f48db0ec823bc895f071d31": {
+    "study-target": null
+  },
+  "mcq-4f48f83dad420a18532aac88": {
+    "study-target": [
+      "68s",
+      "full",
+      "every oral nsaid can cause bleeding most with"
+    ]
+  },
+  "mcq-4ffaaaf7e18c4ea72232aa40": {
+    "study-target": [
+      "47s",
+      "full",
+      "loop diuretic furosemide",
+      "urgency after the"
+    ]
+  },
+  "mcq-503de8c7b22b5c392c180c16": {
+    "study-target": [
+      "44s",
+      "full",
+      "add wrist actigraphy when he cannot keep it"
+    ]
+  },
+  "mcq-505b569c334f00291571555e": {
+    "study-target": [
+      "63s",
+      "full",
+      "stridor carries a risk of sudden death"
+    ]
+  },
+  "mcq-51e7c34ecac76b0c5d7b65d4": {
+    "study-target": [
+      "61s",
+      "full",
+      "diphasic dyskinesia",
+      "leg movements when"
+    ]
+  },
+  "mcq-52294a944186b61bd9e9e9d5": {
+    "study-target": [
+      "68s",
+      "full",
+      "lidocaine patch or capsaicin 0 075",
+      "lidocaine patch or"
+    ]
+  },
+  "mcq-5246ac527e9c88418e062ad9": {
+    "study-target": [
+      "81s",
+      "full",
+      "a statin"
+    ]
+  },
+  "mcq-5272b71dabe1b0a79fc27593": {
+    "study-target": [
+      "47s",
+      "full",
+      "silodosin 4 to 8 mg a day or",
+      "alpha blockers"
+    ]
+  },
+  "mcq-52919ee9b949f047034c8ca0": {
+    "study-target": [
+      "44s",
+      "full",
+      "itraconazole and other strong cyp3a4 inhibitors raise the"
+    ]
+  },
+  "mcq-52ac609ad191f3bbf238eb39": {
+    "study-target": [
+      "102s",
+      "full",
+      "early tumor pain comes from stretched periosteum"
+    ]
+  },
+  "mcq-53ee281e63511cb90b2cef62": {
+    "study-target": [
+      "44s",
+      "full",
+      "a titration study can find the right pressure",
+      "events go on"
+    ]
+  },
+  "mcq-53f0bdd6facd6499fe3610a2": {
+    "study-target": [
+      "61s",
+      "full",
+      "when he holds his arms out lifts a",
+      "when it shakes"
+    ]
+  },
+  "mcq-53f3b8af86b51c2dc33c850a": {
+    "study-target": [
+      "102s",
+      "full",
+      "pressing on the sacrum hurts very much",
+      "sacral fracture"
+    ]
+  },
+  "mcq-53f3f3dfba6cba7bd697a2fb": {
+    "study-target": [
+      "47s",
+      "full",
+      "he leaks at similar times",
+      "habit training"
+    ]
+  },
+  "mcq-54273fd4b3c18322aa5e29ec": {
+    "study-target": [
+      "22s",
+      "full",
+      "regular acetaminophen check liver enzymes above all at"
+    ]
+  },
+  "mcq-563d67018d30ce7fd7a45119": {
+    "study-target": [
+      "87s",
+      "full",
+      "the tablet acts overnight in 6 to 12",
+      "bisacodyl"
+    ]
+  },
+  "mcq-57744fabbf6555c7062b0a6b": {
+    "study-target": [
+      "87s",
+      "full",
+      "milk of magnesia",
+      "magnesium"
+    ]
+  },
+  "mcq-589055450881a43205d5fec4": {
+    "study-target": null
+  },
+  "mcq-58b328e4cbe6658e1392e2ee": {
+    "study-target": [
+      "47s",
+      "full",
+      "antimuscarinics cause dry mouth constipation blurred vision and"
+    ]
+  },
+  "mcq-58c4e20355063878b4e4c93f": {
+    "study-target": [
+      "105s",
+      "full",
+      "dullness with faint breath sounds suggests pleural fluid"
+    ]
+  },
+  "mcq-590fc5d637ef6cc2e17761fb": {
+    "study-target": [
+      "63s",
+      "full",
+      "levodopa once the cholinesterase inhibitor controls fluctuations and",
+      "troublesome parkinsonism"
+    ]
+  },
+  "mcq-59f329c45d213b5d9c08400d": {
+    "study-target": [
+      "44s",
+      "full",
+      "non 24 hour rhythm mostly in complete blindness",
+      "one sleep later"
+    ]
+  },
+  "mcq-5a042a0d1e27f25f30fa9fba": {
+    "study-target": [
+      "87s",
+      "full",
+      "soiling or a weak but intact sphincter is"
+    ]
+  },
+  "mcq-5a5099a128c7b070538811c0": {
+    "study-target": [
+      "87s",
+      "full",
+      "no obstruction slowly with higher dose senna plus",
+      "loaded colon stairs"
+    ]
+  },
+  "mcq-5adaca1e9fbc2bcc6b2f9a64": {
+    "study-target": [
+      "42s",
+      "full",
+      "its weight loss criterion can miss sarcopenic obesity"
+    ]
+  },
+  "mcq-5b0407fa596e7b5eab04d6b0": {
+    "study-target": [
+      "63s",
+      "full",
+      "msa the tremor is postural not at rest"
+    ]
+  },
+  "mcq-5b3c5045c946b0fc76f2d3a4": {
+    "study-target": [
+      "102s",
+      "full",
+      "calcitonin for 2 to 4 weeks adds some"
+    ]
+  },
+  "mcq-5d471de9c66c5027c6cb7922": {
+    "study-target": [
+      "22s",
+      "full",
+      "in nursing homes there are nearly 10 events"
+    ]
+  },
+  "mcq-5d7f4cd38f9754d4cbdb9684": {
+    "study-target": [
+      "65s",
+      "full",
+      "allow 6 8 weeks for a measurable effect"
+    ]
+  },
+  "mcq-5dfe3338ff7a2bb0d5ebb8c6": {
+    "study-target": [
+      "44s",
+      "full",
+      "opioids suppress brainstem respiratory drive"
+    ]
+  },
+  "mcq-5e50bd9cd46f472c7e711150": {
+    "study-target": [
+      "81s",
+      "full",
+      "copd with sleep apnea",
+      "copd with sleep"
+    ]
+  },
+  "mcq-5e5574bbfc8585a98abea808": {
+    "study-target": [
+      "22s",
+      "full",
+      "past peptic stricture to prevent recurrence"
+    ]
+  },
+  "mcq-5e73261724b533b67de6d3c5": {
+    "study-target": [
+      "101s",
+      "full",
+      "panniculitis with swollen joints and pleural fluid pancreas",
+      "tender red shin"
+    ]
+  },
+  "mcq-5f9fb4264bc47a2fdde747b9": {
+    "study-target": [
+      "81s",
+      "full",
+      "asleep",
+      "asleep"
+    ]
+  },
+  "mcq-5fdb1c84f845820cd821c1d8": {
+    "study-target": [
+      "65s",
+      "full",
+      "he should drive with extra caution until he"
+    ]
+  },
+  "mcq-60c11f712fa4f0921f3ce7c0": {
+    "study-target": [
+      "47s",
+      "full",
+      "bladder retraining after a catheter"
+    ]
+  },
+  "mcq-6112dd6b32f410e6f4b6fedc": {
+    "study-target": [
+      "65s",
+      "full",
+      "if a small dose works keep it"
+    ]
+  },
+  "mcq-616924f78920339a5d333846": {
+    "study-target": [
+      "53s",
+      "full",
+      "stable able to take part transfers and walks",
+      "lives in a"
+    ]
+  },
+  "mcq-62c5b9db3f40ecdee6de5c27": {
+    "study-target": [
+      "61s",
+      "full",
+      "dementia with agitation at night in spite of"
+    ]
+  },
+  "mcq-62f9aef30b1d0e735705013e": {
+    "study-target": [
+      "61s",
+      "full",
+      "severe and early autonomic failure orthostatic hypotension incontinence",
+      "multiple system atrophy"
+    ]
+  },
+  "mcq-636087193fc2d43272209421": {
+    "study-target": [
+      "47s",
+      "full",
+      "a small stress leak that does not bother"
+    ]
+  },
+  "mcq-63b5261b256797d5f7e138f9": {
+    "study-target": [
+      "87s",
+      "full",
+      "the rectum is wide and slack over 4",
+      "rectal dysmotility the"
+    ]
+  },
+  "mcq-6535babe08fdbf997929afea": {
+    "study-target": [
+      "83s",
+      "full",
+      "one blocked ureter usually does not raise the"
+    ]
+  },
+  "mcq-655f609d730d27eadb70d4c2": {
+    "study-target": [
+      "102s",
+      "full",
+      "consider surgical decompression"
+    ]
+  },
+  "mcq-6560be38b3ca743f17cde9aa": {
+    "study-target": [
+      "44s",
+      "full",
+      "in most studies the risk of obstructive sleep"
+    ]
+  },
+  "mcq-67281ad28b8b20a5cc1bcee0": {
+    "study-target": [
+      "44s",
+      "full",
+      "with an opioid and any sleep complaint think"
+    ]
+  },
+  "mcq-68c33f40d9052c676c666772": {
+    "study-target": [
+      "63s",
+      "full",
+      "cingulate island sign"
+    ]
+  },
+  "mcq-68f64b53bf7c49169f118707": {
+    "study-target": [
+      "57s",
+      "full",
+      "the mmse and moca can miss mci at"
+    ]
+  },
+  "mcq-6b025091eb85cd69f8c5ad3e": {
+    "study-target": [
+      "47s",
+      "full",
+      "just before a cough"
+    ]
+  },
+  "mcq-6b0b9b6e4ed6f44799910233": {
+    "study-target": null
+  },
+  "mcq-6b8fe8efbddf1a5eb79a49c3": {
+    "study-target": [
+      "57s",
+      "full",
+      "early dementia",
+      "poor concentration little"
+    ]
+  },
+  "mcq-6c8fdecc2d703bfc5a14daf7": {
+    "study-target": [
+      "83s",
+      "full",
+      "replete prerenal hypovolemia with isotonic fluid"
+    ]
+  },
+  "mcq-6d9364163058775e4dd1dfa4": {
+    "study-target": [
+      "81s",
+      "full",
+      "a recent flare with hypercapnic respiratory failure",
+      "a recent flare"
+    ]
+  },
+  "mcq-6d946dc50b7a8031a5e1f7dd": {
+    "study-target": [
+      "57s",
+      "full",
+      "he repeats single words but not sentences probably",
+      "pauses to find"
+    ]
+  },
+  "mcq-6dd0582ccbebe8441d37dde5": {
+    "study-target": [
+      "61s",
+      "full",
+      "restless legs",
+      "restless legs"
+    ]
+  },
+  "mcq-6ddc5ba3ad8d62cb7157abdd": {
+    "study-target": [
+      "53s",
+      "full",
+      "a previous hip fracture also an intertrochanteric one"
+    ]
+  },
+  "mcq-6e31836e7631d476f39cb0b7": {
+    "study-target": [
+      "65s",
+      "full",
+      "if two adequate trials failed adding aripiprazole helps"
+    ]
+  },
+  "mcq-6e8aa6b655f54e142c70f0c9": {
+    "study-target": [
+      "61s",
+      "full",
+      "vomiting in hospital ondansetron but not to a"
+    ]
+  },
+  "mcq-6e8c44962a3d728c76ccf859": {
+    "study-target": [
+      "65s",
+      "full",
+      "today the dose is cut stepwise over weeks"
+    ]
+  },
+  "mcq-6f17abc40d9ca5895f0a7ecf": {
+    "study-target": [
+      "65s",
+      "full",
+      "he chooses psychotherapy a drug or both",
+      "moderate major depression"
+    ]
+  },
+  "mcq-6f682861103f0399368bf3db": {
+    "study-target": [
+      "57s",
+      "full",
+      "the mmse and moca can miss mci at"
+    ]
+  },
+  "mcq-6fa5fe39695bf3cf7881ce0f": {
+    "study-target": [
+      "44s",
+      "full",
+      "augmentation means that the symptoms come earlier in"
+    ]
+  },
+  "mcq-705a7dd63bd2b53167291138": {
+    "study-target": [
+      "63s",
+      "full",
+      "melatonin first then clonazepam",
+      "severe acting out"
+    ]
+  },
+  "mcq-7075f28f69d5395b2656a308": {
+    "study-target": [
+      "81s",
+      "full",
+      "repeat the blood gas 30 to 60 minutes"
+    ]
+  },
+  "mcq-70aff5a16afd9ed9dec0284b": {
+    "study-target": [
+      "57s",
+      "full",
+      "he names fewer animals but words by first",
+      "finding words"
+    ]
+  },
+  "mcq-71855a80aea5e215de9f0fbf": {
+    "study-target": [
+      "22s",
+      "full",
+      "ciprofloxacin achilles tendon above all over age 60",
+      "pain behind the"
+    ]
+  },
+  "mcq-71c148e2566fe38e50c01d15": {
+    "study-target": [
+      "87s",
+      "full",
+      "lower spinal injury if the rectum still does"
+    ]
+  },
+  "mcq-71ffa95e8c2a6c195d4b1dba": {
+    "study-target": [
+      "105s",
+      "full",
+      "is stable but crackles or the shadow remain",
+      "leftover signs"
+    ]
+  },
+  "mcq-728f5c6f61cfaecf6bb6fc38": {
+    "study-target": [
+      "61s",
+      "full",
+      "add or raise a bedtime dose of levodopa",
+      "stiff at night"
+    ]
+  },
+  "mcq-72ab3ddd4d1a035ff4b825bb": {
+    "study-target": [
+      "101s",
+      "full",
+      "immune checkpoint inhibitors can cause new arthritis polymyalgia"
+    ]
+  },
+  "mcq-72d1c2e051e8228f0ee8098c": {
+    "study-target": [
+      "101s",
+      "full",
+      "test anti ro if dryness began before the"
+    ]
+  },
+  "mcq-72ec9475b053196055f36d12": {
+    "study-target": [
+      "63s",
+      "full",
+      "melatonin first then clonazepam",
+      "severe acting out"
+    ]
+  },
+  "mcq-7382110ee70996ff7cef8022": {
+    "study-target": [
+      "57s",
+      "full",
+      "semantic vocabulary general knowledge"
+    ]
+  },
+  "mcq-73d03d4f16d54697f3f76736": {
+    "study-target": [
+      "22s",
+      "full",
+      "the inr may rise with amiodarone and some",
+      "warfarin with amiodarone"
+    ]
+  },
+  "mcq-74e2cad216a2756c12498a40": {
+    "study-target": null
+  },
+  "mcq-75cc056eb693745914ad3cbc": {
+    "study-target": null
+  },
+  "mcq-75e38041467ddc34ddbfc115": {
+    "study-target": [
+      "68s",
+      "full",
+      "exam celecoxib is easier on the organs except"
+    ]
+  },
+  "mcq-76571f7c56c0c9710bd2ad4b": {
+    "study-target": [
+      "44s",
+      "full",
+      "antihistamines dopamine antagonists"
+    ]
+  },
+  "mcq-777f69fb56325d8c9f0954aa": {
+    "study-target": null
+  },
+  "mcq-77c0e841e39929271adbadf5": {
+    "study-target": [
+      "22s",
+      "full",
+      "confusion with low sodium",
+      "confusion with low"
+    ]
+  },
+  "mcq-77cd058ab91332515a340950": {
+    "study-target": [
+      "105s",
+      "full",
+      "a low score does not send home a"
+    ]
+  },
+  "mcq-782d8b9278c74d4866e31ebb": {
+    "study-target": [
+      "65s",
+      "full",
+      "sexual side effects",
+      "sexual side effects"
+    ]
+  },
+  "mcq-788b772cbbf8d459f27abd83": {
+    "study-target": [
+      "87s",
+      "full",
+      "emptying the bowel can set off a vasovagal"
+    ]
+  },
+  "mcq-7a0f4866704cdf1687ea11e7": {
+    "study-target": [
+      "68s",
+      "full",
+      "after hemodialysis he needs an extra dose of"
+    ]
+  },
+  "mcq-7a88ba37423c018d21a742c5": {
+    "study-target": [
+      "22s",
+      "full",
+      "fainting on standing"
+    ]
+  },
+  "mcq-7baadb1e7f36e8d8d3bc63a7": {
+    "study-target": [
+      "105s",
+      "full",
+      "add linezolid or vancomycin",
+      "mrsa"
+    ]
+  },
+  "mcq-7c03c49424e31bb061f3d53c": {
+    "study-target": [
+      "87s",
+      "full",
+      "calcium polycarbophil 2 to 4 tablets once a",
+      "other bulk fibers"
+    ]
+  },
+  "mcq-7c7f0ee2380167f2df4e2671": {
+    "study-target": [
+      "105s",
+      "full",
+      "by its label levofloxacin 500 mg daily starts"
+    ]
+  },
+  "mcq-7c9f2acf34dd73d71de69a94": {
+    "study-target": [
+      "83s",
+      "full",
+      "reserve revascularization for failed medical therapy"
+    ]
+  },
+  "mcq-7d32e8d63d24ad562e825e28": {
+    "study-target": [
+      "22s",
+      "full",
+      "these point to anticholinergic burden which adds up"
+    ]
+  },
+  "mcq-7d49ade42676d681f447d1c1": {
+    "study-target": [
+      "44s",
+      "full",
+      "low dose opioids refractory moderate to severe disease",
+      "low dose opioids"
+    ]
+  },
+  "mcq-7e00f386db49e5e3c78a09cf": {
+    "study-target": null
+  },
+  "mcq-7f60dc6ab9c4c85df4cf3761": {
+    "study-target": [
+      "47s",
+      "full",
+      "a delayed leak for example after 3 seconds"
+    ]
+  },
+  "mcq-7ff5e87e900c75388d3c70d9": {
+    "study-target": [
+      "57s",
+      "full",
+      "snap suspected non alzheimer disease pathophysiology is a"
+    ]
+  },
+  "mcq-811227a03065bd034b2d5d1b": {
+    "study-target": [
+      "68s",
+      "full",
+      "nonverbal and dementia assessment"
+    ]
+  },
+  "mcq-83e959b9abab81aafbe1a48d": {
+    "study-target": [
+      "47s",
+      "full",
+      "at night you can look in every hour"
+    ]
+  },
+  "mcq-84f17610c4848b348062ee33": {
+    "study-target": [
+      "53s",
+      "full",
+      "before each infusion correct dehydration and low calcium"
+    ]
+  },
+  "mcq-859c7a6c1d3be06baf0dcfc7": {
+    "study-target": [
+      "87s",
+      "full",
+      "at least 2 hours apart from other drugs",
+      "psyllium"
+    ]
+  },
+  "mcq-85c88a05522e02a311ccde9d": {
+    "study-target": [
+      "102s",
+      "full",
+      "flexion relieves"
+    ]
+  },
+  "mcq-86553ffd9d4634598286984c": {
+    "study-target": [
+      "65s",
+      "full",
+      "ask about missed doses and side effects"
+    ]
+  },
+  "mcq-881c35f0ef71e7e3dcfb2f2e": {
+    "study-target": [
+      "105s",
+      "full",
+      "give isoniazid rifampin pyrazinamide and ethambutol for 2"
+    ]
+  },
+  "mcq-89a9e29e4ffdeda09dd3618a": {
+    "study-target": [
+      "68s",
+      "full",
+      "lower the dose when creatinine clearance is below",
+      "gabapentin or pregabalin"
+    ]
+  },
+  "mcq-8aac14cd350b773a34114a49": {
+    "study-target": null
+  },
+  "mcq-8abd221d4504584009908109": {
+    "study-target": [
+      "47s",
+      "full",
+      "intermittent catheterization comes first when the bladder does"
+    ]
+  },
+  "mcq-8c1e41ea57be71fad0f36b75": {
+    "study-target": [
+      "83s",
+      "full",
+      "stop the offending drug this is the most"
+    ]
+  },
+  "mcq-8e209a121eb90b127a3a3025": {
+    "study-target": [
+      "47s",
+      "full",
+      "when a procedure works stop the tablets aua"
+    ]
+  },
+  "mcq-8ed6c384a6d2158995ac8e76": {
+    "study-target": [
+      "87s",
+      "full",
+      "raise fiber slowly from 3 to 4 g"
+    ]
+  },
+  "mcq-8ef998b3c87a0ca6df11d3e1": {
+    "study-target": [
+      "47s",
+      "full",
+      "men taking bladder antimuscarinics avoid them above 150"
+    ]
+  },
+  "mcq-8f17dcaf82076af1d15cd089": {
+    "study-target": [
+      "57s",
+      "full",
+      "age related word finding pauses improve markedly with cues"
+    ]
+  },
+  "mcq-8f5a390af6db7275098137ce": {
+    "study-target": [
+      "61s",
+      "full",
+      "continuous infusions intestinal gel lcig or lecig with"
+    ]
+  },
+  "mcq-90337fd96599748cef044523": {
+    "study-target": [
+      "87s",
+      "full",
+      "unhurried toilet time after breakfast uses the gastrocolic"
+    ]
+  },
+  "mcq-90507ce1829dae10f6d7ca4a": {
+    "study-target": [
+      "83s",
+      "full",
+      "less strict with frailty falls postural hypotension"
+    ]
+  },
+  "mcq-91457454e2e7efc121998655": {
+    "study-target": [
+      "65s",
+      "full",
+      "if he cannot bear it change to another"
+    ]
+  },
+  "mcq-91774f31cea353009ae41738": {
+    "study-target": [
+      "47s",
+      "full",
+      "oxybutynin patch",
+      "oxybutynin patch"
+    ]
+  },
+  "mcq-929be238bcf157c5e795b077": {
+    "study-target": [
+      "63s",
+      "full",
+      "semantic aphasia speech is fluent and he repeats"
+    ]
+  },
+  "mcq-932719fda3a77cf867a660f4": {
+    "study-target": [
+      "53s",
+      "full",
+      "scan the bladder after he voids",
+      "pain above the"
+    ]
+  },
+  "mcq-93354becb4215261814175fc": {
+    "study-target": [
+      "63s",
+      "full",
+      "watch for supranuclear palsy or corticobasal degeneration"
+    ]
+  },
+  "mcq-936b99c3c0891721c5b57685": {
+    "study-target": [
+      "105s",
+      "full",
+      "acinetobacter pseudomonas and mrsa become more frequent",
+      "after more than"
+    ]
+  },
+  "mcq-93db3fccbf249702c5d70219": {
+    "study-target": [
+      "44s",
+      "full",
+      "one jolt of the whole body as he",
+      "one jolt of"
+    ]
+  },
+  "mcq-944856ded0c76511b507a98f": {
+    "study-target": [
+      "22s",
+      "full",
+      "drug induced lupus hydralazine or procainamide was started",
+      "joint pain chest"
+    ]
+  },
+  "mcq-945820b54e99f6c9d18f5934": {
+    "study-target": [
+      "102s",
+      "full",
+      "flexion relieves"
+    ]
+  },
+  "mcq-947ad90823b9ad3a52a1b672": {
+    "study-target": [
+      "101s",
+      "full",
+      "negative 0up to and including 3 times the",
+      "rf or anti"
+    ]
+  },
+  "mcq-94d61aa07d3be97b7fe1ea63": {
+    "study-target": [
+      "61s",
+      "full",
+      "probable dementia with lewy bodies means dementia with"
+    ]
+  },
+  "mcq-94e84a40e8ac550ca60e108f": {
+    "study-target": [
+      "61s",
+      "full",
+      "corticobasal syndrome",
+      "corticobasal syndrome"
+    ]
+  },
+  "mcq-959ef926c69993fddf35e106": {
+    "study-target": [
+      "63s",
+      "full",
+      "probable dlb is dementia with two core features"
+    ]
+  },
+  "mcq-961f8a3881deb77f65f491dd": {
+    "study-target": [
+      "87s",
+      "full",
+      "weak anal sphincter",
+      "weak anal sphincter"
+    ]
+  },
+  "mcq-962f9a2a700574cc4be972ba": {
+    "study-target": [
+      "105s",
+      "full",
+      "biopsy for example of a lymph node"
+    ]
+  },
+  "mcq-9708ad4e7976a81b3ea4b324": {
+    "study-target": [
+      "87s",
+      "full",
+      "loaded colon with obstruction",
+      "loaded colon with"
+    ]
+  },
+  "mcq-97a3c8e68cd7ff9065a45ca4": {
+    "study-target": [
+      "87s",
+      "full",
+      "large firm mass in the rectum",
+      "large firm mass"
+    ]
+  },
+  "mcq-9877a18609909acbcf78082a": {
+    "study-target": [
+      "87s",
+      "full",
+      "lifestyle advice and another laxative or a higher",
+      "stool throughout the"
+    ]
+  },
+  "mcq-98b5e7a8811d3459f5435e93": {
+    "study-target": [
+      "42s",
+      "full",
+      "the clinical frailty scale is the clinician s"
+    ]
+  },
+  "mcq-995c0cd72d2f69b30ead44ef": {
+    "study-target": [
+      "65s",
+      "full",
+      "extend or lifelong after a second or third episode"
+    ]
+  },
+  "mcq-995c9f4b3aebdd750558e07c": {
+    "study-target": [
+      "87s",
+      "full",
+      "so a stool chart for a week may"
+    ]
+  },
+  "mcq-9a6515a518530847497cc2ba": {
+    "study-target": [
+      "81s",
+      "full",
+      "may be preferable in bipolar disorder because antidepressants",
+      "nicotine replacement"
+    ]
+  },
+  "mcq-9ab814190f15985799248cbf": {
+    "study-target": [
+      "68s",
+      "full",
+      "steroid into the joint",
+      "knee or hip"
+    ]
+  },
+  "mcq-9bbfcbcdc6869a78e092fd15": {
+    "study-target": [
+      "47s",
+      "full",
+      "anticholinergic oxybutynin",
+      "weak stream high"
+    ]
+  },
+  "mcq-9c439e8f401916512f613a01": {
+    "study-target": [
+      "102s",
+      "full",
+      "fracture slipped vertebra dish spondylosis",
+      "x ray"
+    ]
+  },
+  "mcq-9c8b9082671ca90bb6c359e3": {
+    "study-target": [
+      "87s",
+      "full",
+      "repeated purging leaves no stool to fill the"
+    ]
+  },
+  "mcq-9d950da52fb944fd0c582587": {
+    "study-target": [
+      "105s",
+      "full",
+      "severe pneumonia",
+      "severe pneumonia"
+    ]
+  },
+  "mcq-9e8b34a1a6ebdbc3336f9c70": {
+    "study-target": [
+      "61s",
+      "full",
+      "cut the parkinson drugs as far as his"
+    ]
+  },
+  "mcq-9eb504634160c4bce04a1d3a": {
+    "study-target": [
+      "53s",
+      "full",
+      "would benefit from rehabilitation has enough caregiver support",
+      "cannot leave the"
+    ]
+  },
+  "mcq-9ec89992a83ad21a3ae50420": {
+    "study-target": [
+      "68s",
+      "full",
+      "drowsiness sedation",
+      "drowsiness"
+    ]
+  },
+  "mcq-9ecdd962b5cc2474ed169cf7": {
+    "study-target": [
+      "61s",
+      "full",
+      "if these fail or the hallucinations frighten him"
+    ]
+  },
+  "mcq-9fb5129af3039d03c380796e": {
+    "study-target": [
+      "81s",
+      "full",
+      "for exertion test him walking on oxygen also"
+    ]
+  },
+  "mcq-9fe5339f7b1bebfb383f7f8a": {
+    "study-target": [
+      "22s",
+      "full",
+      "time a diuretic for when a toilet is"
+    ]
+  },
+  "mcq-9ffc14a126e730d4cbf47c96": {
+    "study-target": [
+      "61s",
+      "full",
+      "it affects one side but it is not",
+      "corticobasal syndrome"
+    ]
+  },
+  "mcq-a0506a840c4e2eab930a6aed": {
+    "study-target": [
+      "22s",
+      "full",
+      "with clopidogrel avoid omeprazole and esomeprazole"
+    ]
+  },
+  "mcq-a06aada7d4008649524d7b5e": {
+    "study-target": [
+      "83s",
+      "full",
+      "in kidney failure new and unexplained cognitive impairment"
+    ]
+  },
+  "mcq-a3b99f2c60aa93890711b772": {
+    "study-target": [
+      "57s",
+      "full",
+      "oxygen helps thinking modestly",
+      "copd"
+    ]
+  },
+  "mcq-a3bda36f293f2ad9135fe261": {
+    "study-target": [
+      "47s",
+      "full",
+      "change to an angiotensin receptor blocker",
+      "dry cough leak"
+    ]
+  },
+  "mcq-a3d289b01e0ebc03c9182d22": {
+    "study-target": [
+      "81s",
+      "full",
+      "refer everyone who still has symptoms on the"
+    ]
+  },
+  "mcq-a4807426f3dd39e385e55c77": {
+    "study-target": [
+      "53s",
+      "full",
+      "scan the bladder after he voids",
+      "pain above the"
+    ]
+  },
+  "mcq-a5d2c920f5d5cc17b96e37ab": {
+    "study-target": [
+      "57s",
+      "full",
+      "dementia before the motor signs or within 1"
+    ]
+  },
+  "mcq-a5e048bf96fad67fcd180fa4": {
+    "study-target": [
+      "105s",
+      "full",
+      "a positive test does not exclude bacteria",
+      "virus test"
+    ]
+  },
+  "mcq-a79bbdb06ff29fd089e29553": {
+    "study-target": [
+      "47s",
+      "full",
+      "it raises digoxin levels start digoxin low and",
+      "mirabegron"
+    ]
+  },
+  "mcq-a8bc42d8684aad7530c799ac": {
+    "study-target": [
+      "47s",
+      "full",
+      "excess urine high glucose or high calcium not"
+    ]
+  },
+  "mcq-a9b57e84609ed0e85d3f8575": {
+    "study-target": [
+      "102s",
+      "full",
+      "if staphylococcus aureus grew in the blood within"
+    ]
+  },
+  "mcq-a9c76ae88b71901e2543a753": {
+    "study-target": [
+      "105s",
+      "full",
+      "20 points",
+      "20 points"
+    ]
+  },
+  "mcq-aa0092daa52f25c70a9e9456": {
+    "study-target": [
+      "68s",
+      "full",
+      "taper an snri over 4 weeks shock like"
+    ]
+  },
+  "mcq-aab446babb95527aeafccf25": {
+    "study-target": [
+      "61s",
+      "full",
+      "withdrawal emergencies phs and daws abruptly stopping or"
+    ]
+  },
+  "mcq-aaf24e8d64944ebaecc4ca1b": {
+    "study-target": [
+      "47s",
+      "full",
+      "biofeedback helps a patient who bears down instead"
+    ]
+  },
+  "mcq-ab31ff6965b36712559c3147": {
+    "study-target": [
+      "22s",
+      "full",
+      "with a life expectancy up to 1 year"
+    ]
+  },
+  "mcq-ab464132213bcbc0624ddf8b": {
+    "study-target": [
+      "22s",
+      "full",
+      "chewing and tongue movements"
+    ]
+  },
+  "mcq-ac463d5cca925f4ddacb4509": {
+    "study-target": [
+      "44s",
+      "full",
+      "the next step of sleep restriction at 80"
+    ]
+  },
+  "mcq-ac8e5de5cb0fd4c6ba85f75e": {
+    "study-target": [
+      "65s",
+      "full",
+      "withdrawal or relapse"
+    ]
+  },
+  "mcq-ad0950450061a0eec0fdbceb": {
+    "study-target": null
+  },
+  "mcq-ad9d83be9e99900482b72838": {
+    "study-target": [
+      "81s",
+      "full",
+      "delirium is more likely with more than 60 mg"
+    ]
+  },
+  "mcq-aeb87c1911d4032a249ad56f": {
+    "study-target": [
+      "105s",
+      "full",
+      "30 points",
+      "30 points"
+    ]
+  },
+  "mcq-af1c88c8c99826135bc03eb4": {
+    "study-target": [
+      "68s",
+      "full",
+      "taper back to the dose he had before",
+      "the pain after"
+    ]
+  },
+  "mcq-af3f64fefd2acdcfbe6967c6": {
+    "study-target": null
+  },
+  "mcq-b141d875ced91adb957f257b": {
+    "study-target": [
+      "63s",
+      "full",
+      "semantic aphasia speech is fluent and he repeats"
+    ]
+  },
+  "mcq-b42e03fc3dc193bbd0b2a7dd": {
+    "study-target": [
+      "65s",
+      "full",
+      "urgent and specialty referral refer patients with chronic"
+    ]
+  },
+  "mcq-b43fa99b09f35d8c1ea9db0e": {
+    "study-target": [
+      "101s",
+      "full",
+      "severe interstitial pneumonitis or nephritis vasculitis",
+      "severe interstitial pneumonitis"
+    ]
+  },
+  "mcq-b4a96b767f65f19bf3afc082": {
+    "study-target": [
+      "102s",
+      "full",
+      "pain usually resolves in 4 to 6 weeks"
+    ]
+  },
+  "mcq-b4fa6fc48457f06a9a03ab39": {
+    "study-target": [
+      "57s",
+      "full",
+      "current practice not the book exam high dose"
+    ]
+  },
+  "mcq-b59f5d9b56e7c0cc13830a9d": {
+    "study-target": [
+      "68s",
+      "full",
+      "below 50 kg the infusion is dosed by"
+    ]
+  },
+  "mcq-b5c32cd98895576a322ba009": {
+    "study-target": [
+      "65s",
+      "full",
+      "if he cannot bear it change to another"
+    ]
+  },
+  "mcq-b695ec0358bd4b7d6e3ff301": {
+    "study-target": [
+      "102s",
+      "full",
+      "sudden back pain with new dermatomal numbness weakness"
+    ]
+  },
+  "mcq-b6f33164f0ecb1de363bd848": {
+    "study-target": [
+      "65s",
+      "full",
+      "tricyclics except lofepramine are the most dangerous antidepressants"
+    ]
+  },
+  "mcq-b6f9dc276a2b0fdc73b3d628": {
+    "study-target": [
+      "87s",
+      "full",
+      "chest tightness within 30 to 60 minutes of",
+      "lubiprostone"
+    ]
+  },
+  "mcq-b75876f6594beb483f5f5e32": {
+    "study-target": [
+      "63s",
+      "full",
+      "amyotrophic lateral sclerosis als combines upper and lower"
+    ]
+  },
+  "mcq-b80f7395c8d20b3718e510da": {
+    "study-target": [
+      "87s",
+      "full",
+      "add senna 1 to 3 tablets at bedtime",
+      "walks and drinks"
+    ]
+  },
+  "mcq-b91bdd3afab2e48870e8982f": {
+    "study-target": null
+  },
+  "mcq-b929b3d7a73967a0c1a1d05c": {
+    "study-target": [
+      "47s",
+      "full",
+      "pelvic or lower urinary tract surgery or radiation"
+    ]
+  },
+  "mcq-ba2ec73cad917fbeef5debf6": {
+    "study-target": [
+      "47s",
+      "full",
+      "if the rectum is loaded empty it from"
+    ]
+  },
+  "mcq-ba48f762bba7e7d35d9f5013": {
+    "study-target": [
+      "99s",
+      "full",
+      "measure the residual urine",
+      "urinary incontinence or"
+    ]
+  },
+  "mcq-ba8f51660d4d7900efcf1227": {
+    "study-target": [
+      "63s",
+      "full",
+      "nonfluent aphasia halting speech with distorted sounds and"
+    ]
+  },
+  "mcq-bc420409290bf0d0c6fc1427": {
+    "study-target": null
+  },
+  "mcq-bcad2ae9ed5d8f6005ec7700": {
+    "study-target": [
+      "61s",
+      "full",
+      "measure the residual urine before you give a"
+    ]
+  },
+  "mcq-bcbeeb1e0c00b60d0ecb4bb6": {
+    "study-target": [
+      "44s",
+      "full",
+      "the apnea hypopnea index ahi counts events of"
+    ]
+  },
+  "mcq-bcc65825212a207367481a5d": {
+    "study-target": [
+      "101s",
+      "full",
+      "remitting seronegative symmetric synovitis with pitting edema"
+    ]
+  },
+  "mcq-bd0f0052aa882a252622a349": {
+    "study-target": [
+      "42s",
+      "full",
+      "all personal care but stable",
+      "all personal care"
+    ]
+  },
+  "mcq-bdd6a773f35884709151ce30": {
+    "study-target": [
+      "68s",
+      "full",
+      "pain drugs a brace and physiotherapy",
+      "fresh vertebral fracture"
+    ]
+  },
+  "mcq-c03ed33ac5da281ba9d159d1": {
+    "study-target": [
+      "105s",
+      "full",
+      "in the last 90 days he was in"
+    ]
+  },
+  "mcq-c101e21709bfcd156a3906d1": {
+    "study-target": [
+      "61s",
+      "full",
+      "on demand rescue options for off periods"
+    ]
+  },
+  "mcq-c20bfd8f3c78d3b8b8c85f02": {
+    "study-target": [
+      "83s",
+      "full",
+      "correct other causes",
+      "hemoglobin 9 to"
+    ]
+  },
+  "mcq-c2f57e7777522d9743e16102": {
+    "study-target": [
+      "44s",
+      "full",
+      "diphenhydramine",
+      "diphenhydramine"
+    ]
+  },
+  "mcq-c2ff5fea7ab733f983f93027": {
+    "study-target": [
+      "47s",
+      "full",
+      "in every sudden leakage think of a high"
+    ]
+  },
+  "mcq-c4f19cb61d6f91b26b387c0a": {
+    "study-target": [
+      "87s",
+      "full",
+      "suspect the opioid when constipation is new or"
+    ]
+  },
+  "mcq-c51f3594cfbb7a7eb8ed1def": {
+    "study-target": [
+      "105s",
+      "full",
+      "in a dependent patient growth may be only",
+      "sputum gram stain"
+    ]
+  },
+  "mcq-c5e270ceb54bf301674f278f": {
+    "study-target": [
+      "47s",
+      "full",
+      "night diarrhea leakage fast resting pulse postural drop",
+      "diabetic autonomic neuropathy"
+    ]
+  },
+  "mcq-c6c1e434afdb641736f42f77": {
+    "study-target": [
+      "63s",
+      "full",
+      "progressive supranuclear palsy psp",
+      "falls often backward"
+    ]
+  },
+  "mcq-c89cbd99f0f30325b1a3514f": {
+    "study-target": [
+      "87s",
+      "full",
+      "weak anal sphincter",
+      "weak anal sphincter"
+    ]
+  },
+  "mcq-c8ac05492eb019648c556a92": {
+    "study-target": [
+      "105s",
+      "full",
+      "legionella pneumophila",
+      "legionella pneumophila"
+    ]
+  },
+  "mcq-c8b71dab412201b1d909fee3": {
+    "study-target": [
+      "87s",
+      "full",
+      "recurrent belly pain that worsens as the opioid"
+    ]
+  },
+  "mcq-c9d739e83acf9ba260ecbaa8": {
+    "study-target": [
+      "65s",
+      "full",
+      "daily maximum above age 60 citalopram 20 mg"
+    ]
+  },
+  "mcq-cb3ee2dcbc4281bbfe17752b": {
+    "study-target": [
+      "47s",
+      "full",
+      "anticholinergic oxybutynin",
+      "weak stream high"
+    ]
+  },
+  "mcq-cbe5a4a09d9470ced453b3c3": {
+    "study-target": [
+      "61s",
+      "full",
+      "before them or within 1 year dementia with",
+      "dementia"
+    ]
+  },
+  "mcq-cbfa12281a246d6ddef2a48d": {
+    "study-target": [
+      "83s",
+      "full",
+      "start urgent dialysis for life threatening complications"
+    ]
+  },
+  "mcq-cbff21d2939dce61849cef5d": {
+    "study-target": [
+      "83s",
+      "full",
+      "one blocked ureter usually does not raise the"
+    ]
+  },
+  "mcq-ccdc034e4ecb697b6da24f9c": {
+    "study-target": [
+      "106s",
+      "full",
+      "stop the sulfonylurea during the course"
+    ]
+  },
+  "mcq-cf0914b0d0e81052b340de08": {
+    "study-target": [
+      "61s",
+      "full",
+      "if both fail a rivastigmine patch above all",
+      "acting out dreams"
+    ]
+  },
+  "mcq-cf36df531b34df478c92f653": {
+    "study-target": [
+      "53s",
+      "full",
+      "continue for 21 to 31 days after the"
+    ]
+  },
+  "mcq-cf373fcbd97f14e6d8bb3639": {
+    "study-target": [
+      "87s",
+      "full",
+      "the pressure in the abdomen rises only a",
+      "weak push"
+    ]
+  },
+  "mcq-cf95a85269819d934bae8808": {
+    "study-target": [
+      "87s",
+      "full",
+      "the goal is a comfortable stool at least"
+    ]
+  },
+  "mcq-cfa314a96fbba37469d7c990": {
+    "study-target": [
+      "61s",
+      "full",
+      "a few patients keep raising their levodopa beyond"
+    ]
+  },
+  "mcq-d093701b50288f277340d15f": {
+    "study-target": [
+      "105s",
+      "full",
+      "a complication on the film such as pleural"
+    ]
+  },
+  "mcq-d0a312440bd4cd342915649b": {
+    "study-target": [
+      "44s",
+      "full",
+      "sleep apnea that mimics dreamsa sleep study shows",
+      "he snores or"
+    ]
+  },
+  "mcq-d0f6fae5fcbe47628b8351c9": {
+    "study-target": [
+      "65s",
+      "full",
+      "withdrawal or relapse"
+    ]
+  },
+  "mcq-d24d9fe781fca54fa69502c0": {
+    "study-target": [
+      "68s",
+      "full",
+      "withdrawal slow down or pause",
+      "anxious sleepless or"
+    ]
+  },
+  "mcq-d39000d0e027aafe5290c303": {
+    "study-target": [
+      "44s",
+      "full",
+      "low dose doxepin 3 mg at most 6",
+      "wakes and lies"
+    ]
+  },
+  "mcq-d3a534d06f43db35d8c02de1": {
+    "study-target": [
+      "57s",
+      "full",
+      "afterwards consider occupational therapy or cognitive rehabilitation",
+      "syphilitic dementia"
+    ]
+  },
+  "mcq-d470730d53d9dc2d11e6c3fb": {
+    "study-target": [
+      "57s",
+      "full",
+      "he a relative or doctor noticed a change",
+      "mild cognitive impairment"
+    ]
+  },
+  "mcq-d4ffcaf62406056cf53956ea": {
+    "study-target": [
+      "42s",
+      "full",
+      "severe frailty threatens independence even without acute illness"
+    ]
+  },
+  "mcq-d56614d63515f3b2d65a2e57": {
+    "study-target": [
+      "87s",
+      "full",
+      "never with clarithromycin or another strong cyp3a4 inhibitor",
+      "naloxegol"
+    ]
+  },
+  "mcq-d671fb5cc9cd33610b8bfed6": {
+    "study-target": [
+      "87s",
+      "full",
+      "linaclotide and plecanatide",
+      "linaclotide and plecanatide"
+    ]
+  },
+  "mcq-d78e1fb15d5d7118efa92db9": {
+    "study-target": [
+      "61s",
+      "full",
+      "if the morning dose starts too slowly add"
+    ]
+  },
+  "mcq-d804f7d3b3fc1ae114e226d3": {
+    "study-target": [
+      "87s",
+      "full",
+      "restore the fluids first if he drinks less"
+    ]
+  },
+  "mcq-d81e98afa15fa8c20560cb7f": {
+    "study-target": [
+      "22s",
+      "full",
+      "benzodiazepine or alcohol withdrawal in severe liver disease"
+    ]
+  },
+  "mcq-d8790a2a9316f4d59d78c424": {
+    "study-target": null
+  },
+  "mcq-dab406d7d1b72255c764472d": {
+    "study-target": [
+      "47s",
+      "full",
+      "if it drains less leaks at its side"
+    ]
+  },
+  "mcq-db35f41289e8ea16b14f500e": {
+    "study-target": [
+      "65s",
+      "full",
+      "continue indefinitely only after several episodes or a"
+    ]
+  },
+  "mcq-dc2e6342e3d100b88aab4c10": {
+    "study-target": [
+      "44s",
+      "full",
+      "it never excludes osa",
+      "a negative home"
+    ]
+  },
+  "mcq-dc8106f603658454fb8dba52": {
+    "study-target": [
+      "68s",
+      "full",
+      "steroid into the joint",
+      "knee or hip"
+    ]
+  },
+  "mcq-dca48b8099c5d6f820ff97ad": {
+    "study-target": [
+      "63s",
+      "full",
+      "hot cross bun in the pons from degenerated"
+    ]
+  },
+  "mcq-dd041e4573e2ba7795de906e": {
+    "study-target": [
+      "68s",
+      "full",
+      "seizures serotonin syndrome low sodium",
+      "tramadol"
+    ]
+  },
+  "mcq-deba4d2f44c82d40100dde38": {
+    "study-target": [
+      "87s",
+      "full",
+      "lactulose or sorbitol",
+      "lactulose or sorbitol"
+    ]
+  },
+  "mcq-def61e8caade30d13b59cd2e": {
+    "study-target": [
+      "63s",
+      "full",
+      "atypical neuroleptics can be considered if delusions are a problem"
+    ]
+  },
+  "mcq-e05cf4e9c14efe3190ae45e0": {
+    "study-target": [
+      "44s",
+      "full",
+      "cpap treats sleep apnea found on a sleep"
+    ]
+  },
+  "mcq-e0bdc251ee2d28c1c47b0686": {
+    "study-target": [
+      "47s",
+      "full",
+      "mirabegron can raise blood pressure and heart rate",
+      "mirabegron"
+    ]
+  },
+  "mcq-e0d4a0676133ca433fd6a245": {
+    "study-target": [
+      "101s",
+      "full",
+      "a new monoclonal igm band is already a"
+    ]
+  },
+  "mcq-e18676d21b0ab30b7a7e2180": {
+    "study-target": [
+      "61s",
+      "full",
+      "vascular parkinsonism lower body bradykinesia without rest tremor"
+    ]
+  },
+  "mcq-e1c101998a9937cc6c4f62c5": {
+    "study-target": null
+  },
+  "mcq-e1e5dc1bb10390b3a87b7b83": {
+    "study-target": [
+      "65s",
+      "full",
+      "response the score has fallen by at least"
+    ]
+  },
+  "mcq-e2a9f5ace31e635c39772ebc": {
+    "study-target": [
+      "47s",
+      "full",
+      "start with bladder training for at least 6"
+    ]
+  },
+  "mcq-e382fa30650b4449c55eab84": {
+    "study-target": [
+      "101s",
+      "full",
+      "first drug"
+    ]
+  },
+  "mcq-e3d10a857e07527d2c01f50a": {
+    "study-target": [
+      "65s",
+      "full",
+      "cbt behavioral activation problem solving therapy"
+    ]
+  },
+  "mcq-e3e9a06344272cc4ee36c7c3": {
+    "study-target": [
+      "63s",
+      "full",
+      "cortical bodies lack dense core and pale halo"
+    ]
+  },
+  "mcq-e42105d5a44fca1231cb0b1e": {
+    "study-target": [
+      "105s",
+      "full",
+      "worsening of an underlying disease such as heart"
+    ]
+  },
+  "mcq-e56fafb8b52a7f2d9882b084": {
+    "study-target": null
+  },
+  "mcq-e6aedfe8b1ef8aba1b4d610b": {
+    "study-target": [
+      "47s",
+      "full",
+      "nonselective alpha blocker doxazosin prazosin terazosin relaxes the",
+      "woman with any"
+    ]
+  },
+  "mcq-e6cc05bb11393b730b6f5ea0": {
+    "study-target": [
+      "22s",
+      "full",
+      "tmp smx with methotrexate",
+      "tmp smx with"
+    ]
+  },
+  "mcq-e726ffefaa45d63c3554e902": {
+    "study-target": [
+      "47s",
+      "full",
+      "if that is not enough consider a drug"
+    ]
+  },
+  "mcq-e7fe43a7387b3068876d713c": {
+    "study-target": [
+      "68s",
+      "full",
+      "transdermal fentanyl up to 100"
+    ]
+  },
+  "mcq-e817bdda20dbd2e4a2124856": {
+    "study-target": [
+      "83s",
+      "full",
+      "metformin do not start it below an egfr"
+    ]
+  },
+  "mcq-e910c8f797bf47c122de49cf": {
+    "study-target": [
+      "102s",
+      "full",
+      "slow pain that starts insidiously worsens steadily and"
+    ]
+  },
+  "mcq-e929079533b6f4be38b9895c": {
+    "study-target": [
+      "44s",
+      "full",
+      "in stable heart failure waking breathless can be"
+    ]
+  },
+  "mcq-e99c70e470ddb1d38dea9c3e": {
+    "study-target": [
+      "47s",
+      "full",
+      "hyperosmotic tube feeding",
+      "hyperosmotic tube feeding"
+    ]
+  },
+  "mcq-ea0d0a4b90150b8dc14d7584": {
+    "study-target": [
+      "101s",
+      "full",
+      "the same at both ages a positive rf"
+    ]
+  },
+  "mcq-eb49755a326a415fcf02d861": {
+    "study-target": [
+      "22s",
+      "full",
+      "avoid such as amitriptyline nortriptyline paroxetine and doxepin",
+      "anticholinergic antidepressants"
+    ]
+  },
+  "mcq-eb632e618b15f7d9c30f0214": {
+    "study-target": [
+      "65s",
+      "full",
+      "initial activation insomnia jitteriness"
+    ]
+  },
+  "mcq-ebab75ef46efa1ab0af51a43": {
+    "study-target": [
+      "102s",
+      "full",
+      "upper thoracic fractures are often silent"
+    ]
+  },
+  "mcq-ec1d106d81841ef0d50a11f5": {
+    "study-target": [
+      "83s",
+      "full",
+      "nephrotic syndrome within 5 years of diabetes diagnosis"
+    ]
+  },
+  "mcq-ec6d054d45cd26fff8ef86fd": {
+    "study-target": [
+      "83s",
+      "full",
+      "consider a search for cancer because membranous nephropathy"
+    ]
+  },
+  "mcq-ec7600684f0b566d8deae272": {
+    "study-target": [
+      "63s",
+      "full",
+      "impulsive answers can falsely lower the memory score"
+    ]
+  },
+  "mcq-ed4d2bbcd90a14655e17c9a4": {
+    "study-target": [
+      "105s",
+      "full",
+      "influenza or institutional outbreak",
+      "influenza or institutional"
+    ]
+  },
+  "mcq-ed6abfbf7fdd7f8b056306f8": {
+    "study-target": [
+      "57s",
+      "full",
+      "lower the pressure gradually and monitor it",
+      "uncontrolled high blood"
+    ]
+  },
+  "mcq-ee932e717022b76574c5c475": {
+    "study-target": [
+      "87s",
+      "full",
+      "stop at once if mood or behavior changes",
+      "prucalopride"
+    ]
+  },
+  "mcq-eec33179ae088ec1b9105a86": {
+    "study-target": [
+      "105s",
+      "full",
+      "cefepime",
+      "cefepime"
+    ]
+  },
+  "mcq-eec4c1f014d24403a5b5520d": {
+    "study-target": [
+      "44s",
+      "full",
+      "with ferritin above 75 and up to 100"
+    ]
+  },
+  "mcq-ef4f7eff887a5a2cc0e0d0fb": {
+    "study-target": [
+      "87s",
+      "full",
+      "if impaction returns despite regular laxatives and suppositories"
+    ]
+  },
+  "mcq-f095835ae3e5fd7f0ec7b26b": {
+    "study-target": [
+      "22s",
+      "full",
+      "fluoxetine with timolol eye drops slow pulse",
+      "ssri that blocks"
+    ]
+  },
+  "mcq-f1589279c5d1ec00eddda651": {
+    "study-target": [
+      "61s",
+      "full",
+      "look for an acute cause delirium infection a"
+    ]
+  },
+  "mcq-f165dca9c56a9bbc8b8e7b4c": {
+    "study-target": null
+  },
+  "mcq-f1c3a5bc15d26f12564b740c": {
+    "study-target": [
+      "22s",
+      "full",
+      "after stopping metoclopramide stiffness generally clears within 2"
+    ]
+  },
+  "mcq-f1cc13450fbfa60b3cef2c3c": {
+    "study-target": [
+      "63s",
+      "full",
+      "an affected relative or a start before age"
+    ]
+  },
+  "mcq-f27931ddb2ff92362de32e91": {
+    "study-target": [
+      "81s",
+      "full",
+      "do spirometry when the patient is stable and"
+    ]
+  },
+  "mcq-f2fa2020050b1185cfdb8d59": {
+    "study-target": [
+      "42s",
+      "full",
+      "one point each no grip test fatiguecannot climb",
+      "only a telephone"
+    ]
+  },
+  "mcq-f3471ea6d2d26289577dac81": {
+    "study-target": null
+  },
+  "mcq-f40e2058f9f67fa92f985172": {
+    "study-target": [
+      "22s",
+      "full",
+      "women get more psychoactive drugs have more adverse"
+    ]
+  },
+  "mcq-f430df552bfb4db219e67c06": {
+    "study-target": [
+      "63s",
+      "full",
+      "progressive lower motor neuron signs in at least"
+    ]
+  },
+  "mcq-f54516913b410574abd0a42f": {
+    "study-target": [
+      "68s",
+      "full",
+      "an opioid under the skin not a patch",
+      "cannot swallow and"
+    ]
+  },
+  "mcq-f55fcdf16887e85895bc2e10": {
+    "study-target": [
+      "22s",
+      "full",
+      "nsaid ace inhibitor and diuretic",
+      "nsaid ace inhibitor"
+    ]
+  },
+  "mcq-f56230a8cb93a732b21025c4": {
+    "study-target": [
+      "68s",
+      "full",
+      "nausea",
+      "nausea"
+    ]
+  },
+  "mcq-f5efe93cc5d51d1f445f8811": {
+    "study-target": [
+      "101s",
+      "full",
+      "joint pain or arthritis 60",
+      "joints and skin"
+    ]
+  },
+  "mcq-f5f0052431f8612a4f49e3a7": {
+    "study-target": [
+      "53s",
+      "full",
+      "if it is not available within 24 hours"
+    ]
+  },
+  "mcq-f6553076861d31c331326ffb": {
+    "study-target": [
+      "63s",
+      "full",
+      "levodopa once the cholinesterase inhibitor controls fluctuations and",
+      "troublesome parkinsonism"
+    ]
+  },
+  "mcq-f7a4f3cebe02f085a370ffdd": {
+    "study-target": [
+      "61s",
+      "full",
+      "botulinum toxin into the muscle which it can",
+      "one foot always"
+    ]
+  },
+  "mcq-f87cedfc00ec7744e82aee8b": {
+    "study-target": [
+      "22s",
+      "full",
+      "compare the lists"
+    ]
+  },
+  "mcq-f9524b46b1a938ac2f210cf3": {
+    "study-target": [
+      "47s",
+      "full",
+      "a small wet patch just after a void"
+    ]
+  },
+  "mcq-f954429720bdcb467d94a119": {
+    "study-target": [
+      "81s",
+      "full",
+      "falls with smoking carbamazepine phenytoin phenobarbital and hyperthyroidism"
+    ]
+  },
+  "mcq-f9596714b034c676372ad18f": {
+    "study-target": [
+      "87s",
+      "full",
+      "for an uncomplicated case no ischemia peritonitis or"
+    ]
+  },
+  "mcq-fa0581d6f44912ccf4d1f0f5": {
+    "study-target": [
+      "101s",
+      "full",
+      "antibodies against infliximab rarer with methotrexate or azathioprine"
+    ]
+  },
+  "mcq-fa9340b846871c0f09e57cbd": {
+    "study-target": [
+      "81s",
+      "full",
+      "not routinely",
+      "sputum culture"
+    ]
+  },
+  "mcq-faec9df07edfc815a28deada": {
+    "study-target": [
+      "105s",
+      "full",
+      "in advanced dementia with a limited prognosis antibiotics"
+    ]
+  },
+  "mcq-fd72a920f8d1af02df86fb17": {
+    "study-target": [
+      "87s",
+      "full",
+      "obstruction gone tap water enemas as below",
+      "loaded colon with"
+    ]
+  },
+  "mcq-fdaadb8876ceebefd9e2dad4": {
+    "study-target": [
+      "81s",
+      "full",
+      "tracheobronchomalacia",
+      "tracheobronchomalacia"
+    ]
+  },
+  "mcq-ff33e1e4856c0c6432b0fb92": {
+    "study-target": [
+      "44s",
+      "full",
+      "to reduce injury if he falls out of"
+    ]
+  },
+  "mcq-f325648ac07812a3f61a9834": {
+    "study-target": [
+      "77s",
+      "full",
+      "the aim at rest is 80 to 110 beats"
+    ]
+  },
+  "mcq-df5d41f539edd7a15b86fb89": {
+    "study-target": [
+      "51s",
+      "full",
+      "give a drug when the density is low",
+      "broke a wrist"
+    ]
+  },
+  "mcq-ccd2711cf256f7a096138cdb": {
+    "study-target": [
+      "96s",
+      "full",
+      "ultrasound again in 1 week",
+      "likely"
     ]
   }
 }

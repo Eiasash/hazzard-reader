@@ -2,6 +2,9 @@
 (() => {
   'use strict';
   const H=HazzardHealth,sw=navigator.serviceWorker;
+  // Release policy. No user setting, URL, saved file or previous session
+  // can opt a device into recording a study sequence.
+  const includeStudyDetails=false;
   const round=n=>Number.isFinite(n)?Math.round(n):null;
   function observe(kind,callback) {
     if (!window.PerformanceObserver?.supportedEntryTypes?.includes(kind))return false;
@@ -176,7 +179,7 @@
     function commit(empty=search?.empty??null){
       if(!search)return;
       clearTimeout(search.timer);
-      u.search(search.box,search.length,empty,search.text);
+      u.search(search.box,search.length,empty,search.text,search.none===true);
       search=null;
     }
     function hit(el){
@@ -189,7 +192,8 @@
     }
     function matches(input,count,partial=false){
       if(!search||search.input!==input)return;
-      search.empty=count===null?null:partial||count===0;
+      search.none=count===0;
+      search.empty=count===null?null:partial||search.none;
       if(search.waited)commit();
     }
     function typed({target:input,isTrusted}){
@@ -501,8 +505,10 @@
     let at=performance.now(),wall=Date.now(),last=at,writeAt=at,studyTime=0;
     let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
     const searches=new Map();
-    // Only the owner's manual file carries study history. Never put identifiers or
-    // search strings into the error log, error frames or update receipts.
+    // Reading recency is transient. Only counts by chapter, topic and hour
+    // survive, never an ordered list of pages or of individual attempts.
+    const studied=new Map();
+    let previousSearch,exposureWrite;
     let frameAttempts=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
     let sitting=0,taps=0,started=false,answeredAt=-Infinity;
@@ -512,12 +518,13 @@
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
     const step=(event,...fields)=>{
+      if(!includeStudyDetails)return;
       const path=row().path||=[];
       if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
       path.push([Date.now(),event,...fields]);
     };
     let newAnswer;
-    function trackAttempt(id,token,choice){newAnswer={id,token,choice};}
+    function trackAttempt(id,token,choice){newAnswer={id,token,choice:includeStudyDetails?choice:null};}
     function resumeAttempt(id,token){
       const list=window.HazzardMCQ?.historyItems()?.[id];
       const prior=list?.findLast(e=>!e[5]&&e[4]==='answer'&&(!token||e[3]===token));
@@ -526,12 +533,11 @@
     function saveExposure(){
       if(!attempt)return;
       const seconds=Math.round(attempt.ms/1000);
-      // A closing page can lose the async notebook write. Its final reading
-      // stays in the same usage transaction as the visit, with the same clock.
+      // The notebook's existing attempt clock owns the per-answer time.
       if(attempt.last===seconds&&attempt.sent===attempt.opened)return;
       attempt.last=seconds;attempt.sent=attempt.opened;
       step('reason',attempt.id,attempt.token,seconds,attempt.opened);
-      window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,seconds,attempt.opened);
+      exposureWrite=window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,seconds,attempt.opened);
     }
     function firstStudy(delay=sitting){
       if(!part||started)return;
@@ -539,10 +545,15 @@
     }
     function closeArrival(){
       if(!arrival)return;
-      inc(bucket(row(),'landings',arrival.kind),studyTime-arrival.at<readyToRead?'back':'stayed');
+      const elapsed=studyTime-arrival.at,totals=bucket(row(),'landings',arrival.kind);
+      inc(totals,elapsed<10000?'leftEarly':'stayed');
+      if(elapsed<10000&&arrival.search)checkSearch(arrival.search);
       arrival=null;
     }
-    function arrive(kind){closeArrival();arrival={kind,at:studyTime,name};}
+    function arrive(kind,search){closeArrival();arrival={kind,at:studyTime,name,search};}
+    function checkSearch(s){
+      if(!s.checked){inc(bucket(row(),'x',s.box),'check');s.checked=true;}
+    }
     function heading(){return focus.reduce((a,b)=>!a||b.share>a.share?b:a,null)?.title}
 
     const row=(d=cal.d)=>data.days[d]||={d};
@@ -556,7 +567,7 @@
         data.sits.push(part);
       }
       const i=part.i;
-      if(!i[3].includes(name))i[3].push(name);
+      if(!i[3].includes(name)){i[3].push(name);i[3].sort();}
       i[4]=name;
       i[5]=Number.isInteger(meta.left)&&meta.left>=0?meta.left:null;
       i[6]=meta.phase==='finished'||i[5]===0?'finished':meta.kind?'set':meta.read?'reading':'other';
@@ -602,13 +613,14 @@
       sitting+=ms;
       if(meta.read&&!meta.read.endsWith('/Questions')){
         if(!visit.studied&&visit.ms+ms>=readyToRead){
+          studied.set(meta.read.split('/')[0],Date.now());
           step('read',meta.read,heading());visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
           part.i[7]+=visit.ms;
         }
         if(visit.studied)part.i[7]+=ms;
       }
       if(meta.phase==='explanation'&&watching&&attempt)attempt.ms+=ms;
-      if(arrival&&studyTime+ms-arrival.at>=readyToRead){inc(bucket(row(),'landings',arrival.kind),'stayed');arrival=null;}
+      if(arrival&&studyTime+ms-arrival.at>=10000){inc(bucket(row(),'landings',arrival.kind),'stayed');arrival=null;}
       visit.ms+=ms;studyTime+=ms;phaseTime+=ms;part.i[1]+=ms;
     }
     let online=navigator.onLine,checkpoint;
@@ -725,6 +737,13 @@
       const o=subject(q);inc(o,'answers');inc(questionTab(q),'answers');
       if(result==='right'||result==='wrong')inc(o,result);
       if(review)inc(o,'reviews');
+      else if(result&&chapter(q)&&!includeStudyDetails){
+        const last=studied.get(chapter(q)),tab=questionTab(q);
+        if(q.kind==='past'&&last&&Date.now()>=last&&Date.now()-last<60*minute){
+          inc(tab,'justRead');
+          inc(bucket(row(),'justRead',topic(q)||'unknown'),cal.hour+'-'+result);
+        }else inc(tab,(last==null?'before':'after')+(result==='right'?'Right':'Wrong'));
+      }
     }
     let focus=[],lastVisible;
     function resetSections(){focus=[];lastVisible=null}
@@ -743,6 +762,8 @@
         const key=meta.read+'|'+place+'|'+(unit||'');
         if(sequences.get(key)===n)continue;
         sequences.set(key,n);step('list',meta.read,place,n,unit);
+        const r=bucket(reading(),'h',place);
+        r.numbered=Math.max(r.numbered||0,n);
       }
     }
     function sections(){
@@ -786,7 +807,7 @@
     function opened(ch,type,title){
       const list=row().opened||=[];
       ch=ch||meta.read?.split('/')[0]||chapter(meta.q);
-      title=title||(type==='figure'&&meta.q?'Question '+meta.q.id:null);
+      title=title||(type==='figure'&&meta.q?'Question picture':null);
       const entry=list.find(r=>r.ch===ch&&r.title===title&&r.type===type);
       if(entry)entry.n++;else list.push({ch,type,title,n:1});
       if(type==='table')tableOpen(ch,title);
@@ -861,34 +882,40 @@
         tick();lookedAgain();
         const prev=searches.get(box);
         const continuation=prev?.text&&!prev.hit&&studyTime-prev.start<minute&&text.trim().startsWith(prev.text);
-        searches.set(box,continuation?{...prev,done:false}:{start:studyTime,key:Date.now()});
+        if(!continuation&&previousSearch&&studyTime-previousSearch.start<minute)checkSearch(previousSearch);
+        searches.set(box,continuation?{...prev,done:false}:{box,start:studyTime,key:Date.now()});
       },
-      search(box,letters,empty,text){
+      search(box,letters,empty,text,none){
         tick();
-        const s=searches.get(box)||{start:studyTime};
+        const s=searches.get(box)||{box,start:studyTime};
         if(s.done)return;
         const x=bucket(row(),'x',box);
         if(s.text){
           if(s.empty)inc(x,'miss',-1);
+          if(s.checked)inc(x,'check',-1);
           if(s.empty===null)inc(x,'unknown',-1);
+          if(s.none){
+            // A paused prefix and its completion are one search, even
+            // across a checkpoint. Do not keep the prefix of a hit.
+            if(data.lost?.at(-1)?.[1]===box)data.lost.pop();
+            else (data.replaceMiss||=[]).push(box);
+          }
         }else inc(x,'n');
-        s.text=text.trim().slice(0,300);s.empty=empty;
+        inc(x,'l',letters-(s.letters||0));
+        s.text=text.trim().slice(0,300);s.letters=letters;s.empty=empty;s.checked=false;
         step('search',s.key||Date.now(),box,s.text,empty);
-        if(empty===true){
-          inc(x,'miss');
-          // One word typed with pauses is one search.
-          const list=data.lost||=[],before=list.at(-1),words=text.trim().slice(0,60);
-          if(before?.[1]===box&&words.startsWith(before[2]))list.pop();
-          list.push([cal.d,box,words]);
-        }
+        if(empty===true){inc(x,'miss');checkSearch(s);}
+        // Partial results count as a miss, but they did find something.
+        s.none=empty===true&&none&&!!s.text;
+        if(s.none)data.lost=[...(data.lost||[]),[cal.d,box,s.text.slice(0,60)]].slice(-50);
         if(empty===null)inc(x,'unknown');
-        s.done=true;searches.set(box,s);
+        s.done=true;previousSearch=s;searches.set(box,s);
       },
       hit(box,destination){
         tick();
         const s=searches.get(box);if(!s?.done||s.hit)return;
         const x=bucket(row(),'x',box);
-        step('result',s.key,String(destination).slice(0,80));arrive('search');arrival.pending=true;
+        step('result',s.key,String(destination).slice(0,80));arrive('search',s);arrival.pending=true;
         inc(x,'hit');inc(x,'t',studyTime-s.start);s.hit=true;
       },
       end(step){if(name)inc(bucket(row(),'end',name),step)}
@@ -900,7 +927,7 @@
       for(const [k,v] of Object.entries(delta)){
         if(!group&&k==='d')continue;
         if(!group&&k==='path'){
-          if(!to.d.startsWith('W')){
+          if(includeStudyDetails&&!to.d.startsWith('W')){
             const path=to.path||=[];
             for(const event of v){
               if(event[1]==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===event[3])path.pop();
@@ -922,7 +949,7 @@
         }
         if(k==='i'&&Array.isArray(v))(to.i||=[]).push(...v);
         else if(typeof v==='object')merge(Object.hasOwn(to,k)?to[k]:(to[k]=Object.create(null)),v,group||k);
-        else if(group==='r'&&k==='p')to[k]=Math.max(to[k]||0,v);
+        else if((group==='r'&&(k==='p'||k==='numbered'))||(group==='s'&&k==='slowestMs'))to[k]=Math.max(to[k]||0,v);
         else inc(to,k,v);
       }
     }
@@ -944,7 +971,7 @@
           }
           prior[7]=(prior[7]||0)+i[7];
           prior[1]+=i[1];prior[2]+=i[2];
-          prior[3]=[...new Set([...prior[3],...i[3]])];
+          prior[3]=[...new Set([...prior[3],...i[3]])].sort();
           if(stop>=prev.stop)prior.splice(4,3,...i.slice(4,7));
           prev.start=Math.min(prev.start,start);prev.stop=Math.max(prev.stop,stop);
         }else{
@@ -952,6 +979,7 @@
           db.tail={d,start,stop};
         }
       }
+      for(const box of batch.replaceMiss||[])if(db.lost?.at(-1)?.[1]===box)db.lost.pop();
       if(batch.lost)db.lost=[...(db.lost||[]),...batch.lost].slice(-50);
       for(const version of batch.takes||[])if(!db.takes?.includes(version)){
         db.takes=[...(db.takes||[]).slice(-99),version];
@@ -982,7 +1010,20 @@
       while(keys.length>144){delete db.days[keys.shift()];db.omitted++}
       return db;
     }
+    // Drop earlier preview traces before merging, replaying a closing tab
+    // or exporting. Keep the old reader's counts, timings and failed lookups.
+    function restrict(record){
+      if(!record||includeStudyDetails)return;
+      for(const r of Object.values(record.days)){
+        if(r.path){delete r.path;delete r.omittedSteps;delete record.lost;}
+        for(const item of r.opened||[])if(item.type==='figure'&&/^Question (mcq-|pq-)/.test(item.title))item.title='Question picture';
+        for(const item of r.marks||[])delete item.words;
+        for(const i of r.i||[])if(Array.isArray(i[3]))i[3].sort();
+      }
+      for(const part of record.sits||[])if(Array.isArray(part.i?.[3]))part.i[3].sort();
+    }
     function fold(rows){
+      for(const r of rows)restrict(r);
       let saved=rows.find(r=>!r.sits);
       for(const batch of rows)if(batch.sits)saved=add(saved,batch,cal.d);
       return saved;
@@ -999,9 +1040,20 @@
     }
     let pending;
     try{pending=JSON.parse(sessionStorage.getItem(pendingKey))}catch{forgetPending()}
-    if(pending?.receipt&&Array.isArray(pending.sits)&&pending.days){
-      H.usage('merge',rows=>add(fold(rows),pending,cal.d)).then(()=>forgetPending(pending.receipt)).catch(()=>{});
-    }else H.usage('fold',fold).catch(()=>{});
+    if(!pending?.receipt||!Array.isArray(pending.sits)||!pending.days)pending=null;
+    if(pending){
+      restrict(pending);
+      try{sessionStorage.setItem(pendingKey,JSON.stringify(pending));}catch{}
+    }
+    H.usage('merge',rows=>{
+      const db=fold(rows)||{days:{},omitted:0};
+      if(pending)add(db,pending,cal.d);
+      for(const r of Object.values(db.days))for(const [place,reading] of Object.entries(r.r||{})){
+        const ch=place.split('/')[0];
+        if(reading.studied&&!studied.has(ch))studied.set(ch,0);
+      }
+      return db;
+    }).then(()=>{if(pending)forgetPending(pending.receipt);}).catch(()=>{});
 
     function flush(){
       if(!data.sits.length&&!Object.keys(data.days).length)return;
@@ -1060,7 +1112,9 @@
         if(!interrupted)return;
         if(document.readyState!=='complete')await new Promise(done=>addEventListener('load',done,{once:true}));
         await window.HazzardStorage?.ready;
-        step('restart',window.HazzardStorage?.status?.answersRecovered||0);
+        const recovered=window.HazzardStorage?.status?.answersRecovered||0;
+        inc(row(),'interruptions');inc(row(),'recovered',recovered);
+        step('restart',recovered);
       }).catch(()=>{});
     }
     if(!document.hidden)running(true);
@@ -1070,7 +1124,7 @@
     addEventListener('pageshow',resume);
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
-      forgetPending();
+      forgetPending();studied.clear();previousSearch=null;
       frameAttempts=new WeakMap();attempt=arrival=returnTo=recentReturn=null;started=watching=false;sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
@@ -1092,6 +1146,7 @@
     // Restore dated counters only on an unused reader. Never bring another
     // phone's error log, installation state or performance samples across.
     async function importUsage(usage){
+      if(!includeStudyDetails)return false;
       const incoming=usage?.days;
       if(!Array.isArray(incoming)||!incoming.length||incoming.length>144||JSON.stringify(usage).length>524288)return false;
       const forbidden=new Set(['__proto__','constructor','prototype']);
@@ -1148,7 +1203,8 @@
     async function report(){
       try{
         tick();
-        saveExposure();const snapshot=structuredClone(data);
+        saveExposure();await exposureWrite;
+        const snapshot=structuredClone(data);
         const db=add(fold(await H.usage('read')),snapshot,cal.d);
         const latest=db.tail&&db.days[db.tail.d]?.i?.at(-1);
         if(latest&&wall-db.tail.stop>=0&&wall-db.tail.stop<gap)latest[6]='open';
@@ -1241,7 +1297,10 @@
       if(!data.returned&&r.cold)data.returned={at:Date.now(),screen:name,version:window.HazzardRelease?.version};
       if(waiting.start==null)return;
       const ms=r.start+r.settledMs-waiting.start;
-      if(!waiting.sample&&ms>=0&&ms<minute){waiting.sample=true;step('open',name,Math.round(ms));}
+      if(!waiting.sample&&ms>=0&&ms<minute){
+        waiting.sample=true;step('open',name,Math.round(ms));
+        const o=screenRow();o.slowestMs=Math.max(o.slowestMs||0,Math.round(ms));
+      }
       if(ms<=1000||ms>=minute)return;
       const o=screenRow();
       if(!waiting.logged){
@@ -1385,7 +1444,9 @@
   addEventListener('unhandledrejection',e=>H.error('unhandled rejection',e.reason));
   // Preparing an export needs the storage and cache readers only when Settings opens it.
   window.HazzardDebug={
-    begin,expectScroll,recent,usage:usage.report,clearUsage:usage.clear,importUsage:usage.importUsage,offer:usage.offered,
+    begin,expectScroll,recent,usage:usage.report,clearUsage:usage.clear,offer:usage.offered,
+    get includeStudyDetails(){return includeStudyDetails;},
+    importUsage:includeStudyDetails?usage.importUsage:null,
     failure:type=>usage.fault('error '+type),
     report:()=>({progress,performance:{...timing,...recent(),failedFetches:failed.slice()}}),
     clearSamples(){

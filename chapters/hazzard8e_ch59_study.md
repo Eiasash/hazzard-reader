@@ -53,6 +53,12 @@ In a specialty clinic, FDG-PET helps to tell frontotemporal dementia from Alzhei
 
 After a sudden change, or with a carotid bruit, prefer MRI and add carotid ultrasound or MRA. Consider EEG for suspected seizures or Creutzfeldt-Jakob disease.
 
+### At diagnosis, with the family
+
+- Ask whom the patient wants involved and what you may share.
+- Explain the diagnosis, what may change and whom to contact for help. Give it in writing too<span class="study-source-link"> (NICE NG97, 1.1.6–8)</span>.
+- **In Israel**, discuss an [enduring power of attorney](?chapter=laws&focus=full) while he can still understand and sign it. He chooses who can act for him later<span class="study-source-link"> (Ministry of Justice, 2026)</span>.
+
 ### Delirium and depression
 
 **Delirium** may last weeks to months after an illness. Do not diagnose dementia while it is resolving: ask about his earlier level and **retest after recovery**. Dementia is a risk factor for delirium, so a delirium may suggest an underlying dementia.
@@ -103,6 +109,96 @@ Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Al
 <p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard p. 895</a>, <a href="?chapter=59#p900">900–901</a>, <a href="?chapter=59#p904">904</a>, <a href="?chapter=59#p908">908</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; VasCog-2-WSO vascular dementia criteria, 2025; NIA-AA criteria of Alzheimer dementia (McKhann et al.), 2011; Livingston et al., Lancet 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6,mcq-e571d83442c0d0404eb7e495,mcq-4dff765078655193f686e847,mcq-6d95836c1f971f2123c4f768">Asked 5x · 2026, 2024, 2023, 2020</a></p>
 
+## Which drug, for whom, and what to promise
+
+**How severe is Alzheimer disease?** The MMSE ranges used by NICE were **21 to 26** for mild, **10 to 20** for moderate and **below 10** for severe disease<span class="study-source-link"> (NICE TA217, final scope)</span>.
+
+If language or a disability makes the score unreliable, do not let it decide treatment on its own<span class="study-source-link"> (NICE NG97, 1.5.8)</span>.
+
+Who gets a cholinesterase inhibitor:
+
+- **Alzheimer dementia:** yes. If severe, use donepezil or the rivastigmine patch.
+- **Lewy body dementia:** yes. It often reduces or eliminates the visual hallucinations.
+- **Frontotemporal dementia:** no. It can aggravate agitation.
+
+Hazzard reports possible cognitive improvement in **18% to 48%** of treated patients, while most have no noticeable improvement but plateau or decline more slowly. Slower decline may improve quality of life and lighten the caregiver's load. These agents have not been shown to delay progression from MCI to dementia. Generic drugs are cost-effective.
+
+Evidence on ginkgo conflicts. Use caution with anticoagulants.
+
+**Dose steps**
+
+| Drug | Dose | Minimum weeks per step |
+|---|---|---|
+| **Donepezil** | 5, then 10 mg daily | 4 to 6 |
+| **Galantamine** | 4, 8, 12 mg twice daily.<br>Extended release: 8, 16, 24 mg every morning. | 4 |
+| **Rivastigmine capsules** | 1.5, 3, 4.5, 6 mg twice daily<br>(effective: 6 to 12 mg a day) | 2 |
+| **Rivastigmine patch** | 4.6, 9.5, 13.3 mg/24 h<br>(a new patch every 24 h) | 4<br>(4 to 6 before the 9.5 patch in mild to moderate disease) |
+| **Memantine** | 5 mg once daily, rising to 10 mg twice daily | 1 |
+
+**Cholinesterase inhibitors:** the text suggests raising the dose about every **2 months**. The table gives the minimum wait for each drug, for example **4 to 6 weeks** for donepezil.
+
+- **Donepezil 23 mg:** in moderate to severe disease, after 3 months on 10 mg, if strongly indicated. Never split, crush or chew it.
+- **Galantamine:** with meals. At most **16 mg** a day at creatinine clearance 9 to 59 mL/min. Avoid it below 9. From tablets to extended release, give the same daily dose: last tablet in the evening, capsule the next morning.
+- **Food:** galantamine and oral rivastigmine with meals, donepezil and memantine with or without.
+- **Memantine:** 5 mg twice daily at creatinine clearance 5 to 29 mL/min. After several missed days it may have to be restarted low and raised again by steps.
+- **Rivastigmine capsules to patch:** below 6 mg a day, use the 4.6 patch. At 6 to 12 mg, the 9.5 patch.
+- **Oral rivastigmine:** in moderate to severe kidney or mild to moderate liver impairment he may tolerate only lower doses.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p910">Hazzard pp. 910–913</a>, <a href="?chapter=24#p334">Ch. 24 pp. 334–335</a>, <a href="?chapter=63#p984">Ch. 63 pp. 984</a>, <a href="?chapter=63#p991">991</a>; memantine tablets label (FDA), 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-333c6cc4d497b022ec3bf4c1,mcq-4de2f99d12c0f96618a8056a,mcq-141fb224311d4c71ea10eacd,mcq-08e57c41fba38974834cfcc7,mcq-0971fea2ad0a50b32c98cc69">Asked 5x · 2026, 2023, 2021, 2020</a></p>
+
+## He fainted, or feels unwell on the drug
+
+Any cholinesterase inhibitor (donepezil, rivastigmine, galantamine) can cause **bradycardia, AV block, syncope** and unintentional weight loss. If so, stop it. It may also provoke seizures<span class="study-source-link"> (donepezil label)</span>.
+
+Memantine is for moderate-to-severe Alzheimer disease. Studies found better results in **cognition, daily activities and behavior**. In moderate-to-severe disease, memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor. It cannot yet be recommended in earlier stages. In moderate-to-severe disease, combining the two was not shown superior.
+
+**Exam:** after intolerance of a cholinesterase inhibitor, memantine was credited without a stage, for a man with an MMSE of 22 (2023).
+
+**Other complaints**
+
+| Complaint | Drug | What to do |
+|---|---|---|
+| **Gut upset** | Cholinesterase inhibitors: nausea, anorexia, diarrhea.<br>Oral rivastigmine: also dyspepsia. | Give it with food. |
+| **Disturbed sleep** | Cholinesterase inhibitors | A morning dose may help. |
+| **Urinary urgency** | Cholinesterase inhibitors | If urgency began on the drug, consider reducing or stopping it.<br>A bladder antimuscarinic can cause retention and counter the benefit to cognition. |
+
+Headache is among the adverse effects listed for memantine, with dizziness, confusion and constipation.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>, <a href="?chapter=59#p913">913</a>, <a href="?chapter=22#p306">Ch. 22 p. 306</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>; Aricept (donepezil) label (FDA), 2021; AGS Beers Criteria, 2023</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-f7dd1def9d494cc738077131,mcq-dfce84d3a202c484afe8b6bc,mcq-d867a75a5001c634eaea9903,mcq-432e69e7294ba1333bbb87f6,mcq-dcd1c4f9584716e2e478c212,mcq-aa26bdef996a98dd1c649114,mcq-b779bb4d9377055ce33a959e">Asked 8x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
+
+## He asks for the antibody treatment
+
+<span id="ch59s-lecanemab" data-practice-ids="mcq-be30faa89f4f223edef3ac59" data-reader-metadata="exam"></span>**Lecanemab** and **donanemab** are for **mild cognitive impairment or mild dementia** due to Alzheimer disease, with amyloid proven by PET or CSF.
+
+On lecanemab he still declines, only a little more slowly: **0.45 points** less on the Clinical Dementia Rating–Sum of Boxes (CDR-SB) at 18 months. The exam credited this as an “improvement” of unclear clinical meaning.
+
+**Harms of lecanemab (ARIA: amyloid-related imaging abnormalities)**
+
+| Harm | Lecanemab | Placebo |
+|---|---|---|
+| **Brain edema (ARIA-E)** | 12.6% | 1.7% |
+| **Edema with two ε4 copies** | **32.6%** | 3.8% |
+| **Brain bleeding (ARIA-H)** | 17.3% | 9.0% |
+| **Infusion reaction** | 26.4% | 7.4% |
+| **Death** | 0.7% | 0.8% |
+
+ARIA causes no symptoms in about 80%. The others have headache, dizziness, visual disturbance or nausea.
+
+Test the *APOE* genotype first: two ε4 copies are a danger. Repeat the MRI during treatment.
+
+In Europe, neither antibody is given with<span class="study-source-link"> (European Medicines Agency, 2026)</span>:
+
+- two *APOE* ε4 copies
+- an anticoagulant
+- a previous brain bleed, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
+
+**Donanemab** slowed decline by 22% at 76 weeks, with ARIA-E in 24%.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>; lecanemab trial (Clarity AD), NEJM 2023; Kisunla (donanemab) label (FDA), 2026; European Medicines Agency overviews of Leqembi (lecanemab) and Kisunla (donanemab), 2026; Rabinovici et al., donanemab appropriate use recommendations, 2025</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-be30faa89f4f223edef3ac59">Asked 1x · 2025</a></p>
+
 ## Alzheimer markers and stages
 
 In Alzheimer disease, amyloid beta 42 **falls** in the spinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
@@ -143,92 +239,6 @@ Outside research, do not test people with normal cognition. Blood tests are for 
 
 <p class="section-sources">Sources: <a href="?chapter=59#p908">Hazzard pp. 908–910</a>; Harrison 22e, pp. 3448, 3477; Alzheimer's Association revised criteria (Jack et al.), 2024; International Working Group recommendation (Dubois et al.), 2024; Alzheimer's Association blood biomarker guideline, 2025; MoCA Cognition, MoCA Test FAQ</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-892f3ac99385c931f627310d,mcq-a1dae018a6c6f55cc5b317e8,mcq-910c7b9e34f0328d4580d477">Asked 4x · 2026, 2022</a></p>
-
-## Which drug, for whom, and what to promise
-
-Who gets a cholinesterase inhibitor:
-
-- **Alzheimer dementia:** yes. If severe, use donepezil or the rivastigmine patch.
-- **Lewy body dementia:** yes. It often reduces or eliminates the visual hallucinations.
-- **Frontotemporal dementia:** no. It can aggravate agitation.
-
-Hazzard reports possible cognitive improvement in **18% to 48%** of treated patients, while most have no noticeable improvement but plateau or decline more slowly. Slower decline may improve quality of life and lighten the caregiver's load. These agents have not been shown to delay progression from MCI to dementia. Generic drugs are cost-effective.
-
-Evidence on ginkgo conflicts. Use caution with anticoagulants.
-
-**Dose steps**
-
-| Drug | Dose | Minimum weeks per step |
-|---|---|---|
-| **Donepezil** | 5, then 10 mg daily | 4 to 6 |
-| **Galantamine** | 4, 8, 12 mg twice daily.<br>Extended release: 8, 16, 24 mg every morning. | 4 |
-| **Rivastigmine capsules** | 1.5, 3, 4.5, 6 mg twice daily<br>(effective: 6 to 12 mg a day) | 2 |
-| **Rivastigmine patch** | 4.6, 9.5, 13.3 mg/24 h<br>(a new patch every 24 h) | 4<br>(4 to 6 before the 9.5 patch in mild to moderate disease) |
-| **Memantine** | 5 mg once daily, rising to 10 mg twice daily | 1 |
-
-**Exam:** Raise the dose about every **2 months**.
-
-- **Donepezil 23 mg:** in moderate to severe disease, after 3 months on 10 mg, if strongly indicated. Never split, crush or chew it.
-- **Galantamine:** with meals. At most **16 mg** a day at creatinine clearance 9 to 59 mL/min. Avoid it below 9. From tablets to extended release, give the same daily dose: last tablet in the evening, capsule the next morning.
-- **Food:** galantamine and oral rivastigmine with meals, donepezil and memantine with or without.
-- **Memantine:** 5 mg twice daily at creatinine clearance 5 to 29 mL/min. After several missed days it may have to be restarted low and raised again by steps.
-- **Rivastigmine capsules to patch:** below 6 mg a day, use the 4.6 patch. At 6 to 12 mg, the 9.5 patch.
-- **Oral rivastigmine:** in moderate to severe kidney or mild to moderate liver impairment he may tolerate only lower doses.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p910">Hazzard pp. 910–913</a>, <a href="?chapter=24#p334">Ch. 24 pp. 334–335</a>, <a href="?chapter=63#p984">Ch. 63 pp. 984</a>, <a href="?chapter=63#p991">991</a>; memantine tablets label (FDA), 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-333c6cc4d497b022ec3bf4c1,mcq-4de2f99d12c0f96618a8056a,mcq-141fb224311d4c71ea10eacd,mcq-08e57c41fba38974834cfcc7,mcq-0971fea2ad0a50b32c98cc69">Asked 5x · 2026, 2023, 2021, 2020</a></p>
-
-## He fainted, or feels unwell on the drug
-
-Any cholinesterase inhibitor (donepezil, rivastigmine, galantamine) can cause **bradycardia, AV block, syncope** and unintentional weight loss. If so, stop it. It may also provoke seizures<span class="study-source-link"> (donepezil label)</span>.
-
-Memantine is for moderate-to-severe Alzheimer disease. Studies found better results in **cognition, daily activities and behavior**. In moderate-to-severe disease, memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor. It cannot yet be recommended in earlier stages. In moderate-to-severe disease, combining the two was not shown superior.
-
-**Exam:** after intolerance of a cholinesterase inhibitor, memantine was credited without a stage, for a man with an MMSE of 22 (2023).
-
-**Other complaints**
-
-| Complaint | Drug | What to do |
-|---|---|---|
-| **Gut upset** | Cholinesterase inhibitors: nausea, anorexia, diarrhea.<br>Oral rivastigmine: also dyspepsia. | Give it with food. |
-| **Disturbed sleep** | Cholinesterase inhibitors | A morning dose may help. |
-| **Urinary urgency** | Cholinesterase inhibitors | Avoid anticholinergics, which may cause retention. |
-
-Headache is among the adverse effects listed for memantine, with dizziness, confusion and constipation.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>, <a href="?chapter=59#p913">913</a>, <a href="?chapter=22#p306">Ch. 22 p. 306</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>; Aricept (donepezil) label (FDA), 2021; AGS Beers Criteria, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-f7dd1def9d494cc738077131,mcq-dfce84d3a202c484afe8b6bc,mcq-d867a75a5001c634eaea9903,mcq-432e69e7294ba1333bbb87f6,mcq-dcd1c4f9584716e2e478c212,mcq-aa26bdef996a98dd1c649114,mcq-b779bb4d9377055ce33a959e">Asked 8x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
-
-## He asks for the antibody treatment
-
-<span id="ch59s-lecanemab" data-practice-ids="mcq-be30faa89f4f223edef3ac59" data-reader-metadata="exam"></span>**Lecanemab** and **donanemab** are for **mild cognitive impairment or mild dementia** due to Alzheimer disease, with amyloid proven by PET or CSF.
-
-On lecanemab he still declines, only a little more slowly: **0.45 points** less on the Clinical Dementia Rating–Sum of Boxes (CDR-SB) at 18 months. The exam credited this as an “improvement” of unclear clinical meaning.
-
-**Harms of lecanemab (ARIA: amyloid-related imaging abnormalities)**
-
-| Harm | Lecanemab | Placebo |
-|---|---|---|
-| **Brain edema (ARIA-E)** | 12.6% | 1.7% |
-| **Edema with two ε4 copies** | **32.6%** | 3.8% |
-| **Brain bleeding (ARIA-H)** | 17.3% | 9.0% |
-| **Infusion reaction** | 26.4% | 7.4% |
-| **Death** | 0.7% | 0.8% |
-
-ARIA causes no symptoms in about 80%. The others have headache, dizziness, visual disturbance or nausea.
-
-Test the *APOE* genotype first: two ε4 copies are a danger. Repeat the MRI during treatment.
-
-In Europe, neither antibody is given with<span class="study-source-link"> (European Medicines Agency, 2026)</span>:
-
-- two *APOE* ε4 copies
-- an anticoagulant
-- a previous brain bleed, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
-
-**Donanemab** slowed decline by 22% at 76 weeks, with ARIA-E in 24%.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>; lecanemab trial (Clarity AD), NEJM 2023; Kisunla (donanemab) label (FDA), 2026; European Medicines Agency overviews of Leqembi (lecanemab) and Kisunla (donanemab), 2026; Rabinovici et al., donanemab appropriate use recommendations, 2025</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-be30faa89f4f223edef3ac59">Asked 1x · 2025</a></p>
 
 ## Living with it: activity, behavior, safety
 

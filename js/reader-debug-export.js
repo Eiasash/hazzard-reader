@@ -178,6 +178,22 @@
         read.get(id).push(at);
       }else if(event==='answer')episodes.set(key+'|'+token,at);
     }
+    const recentFirst=new Map(),reasonTimes=index.reasonTimes={};
+    for(const day of index.days){
+      if(Date.parse(day.d)<start)continue;
+      for(const [place,v] of entries(day.r)){
+        if(!place.endsWith('/Questions')||!(v.beforeRight||v.beforeWrong||v.afterRight||v.afterWrong||v.justRead))continue;
+        const chapter=topicFor(place.split('/')[0]);
+        for(const group of ['before','after']){
+          chapter[group].right+=v[group+'Right']||0;
+          chapter[group].wrong+=v[group+'Wrong']||0;
+        }
+        chapter.justRead+=v.justRead||0;
+      }
+      for(const [topic,counts] of entries(day.justRead))for(const [slot,n] of entries(counts)){
+        recentFirst.set(day.d+'|'+topic+'|'+slot,n);
+      }
+    }
     const answer={answers:0,firstRight:0,firstWrong:0,repeatedOpen:0,slowRight:0,unknownAnswerTime:0,
       firstByHour:{},byTopic:{},afterMiss:{},nextAfterSlowRight:{}};
     const by=(map,k)=>map[k]||={right:0,wrong:0};
@@ -212,7 +228,13 @@
         const at=episodes.get(q.id+'|'+e[3])||ms;
         const last=read.get(ch)?.findLast(time=>time<=at);
         if(e.length===10&&e[6]!=null)answer.timedSince=Math.min(answer.timedSince??ms,ms);
+        if(e[1]==='w'&&e[7]!=null)add(reasonTimes,e[7],1);
         if(e===first){
+          const slot=HazzardReview.day(ms)+'|'+key+'|'+Number(hour.format(ms))+'-'+(e[1]==='c'?'right':'wrong');
+          if(q.kind==='past'&&recentFirst.get(slot)>0){
+            recentFirst.set(slot,recentFirst.get(slot)-1);add(answer,'justRead',1);
+            continue;
+          }
           if(q.kind==='past'&&last!=null&&at-last<3600000){
             chapter.justRead++;add(answer,'justRead',1);
             continue;
@@ -391,10 +413,21 @@
     const slowest=[],questions=[],searches=new Map(),landings=[],missed={},minutes={reading:0,questions:0,around:0,offline:0};
     const reasonTimes={},disclosures={},repeat={},newest=new Map(),numbered=new Map(),interruptions=[];
     let latestSearch,link,opened;
+    let searchesToCheck=0,uncleanExits=0,recoveredAnswers=0;
+    const detailed=HazzardDebug.includeStudyDetails;
     for(const r of recent){
       for(const [name,view]of entries(r.f))for(const [key,n]of entries(view))
         if(key==='back twice'||key.startsWith('repeat '))add(repeat,name,n);
       for(const [key,counts]of entries(r.disclosures))merge(disclosures[key]||={},counts);
+      if(!detailed){
+        uncleanExits+=r.interruptions||0;recoveredAnswers+=r.recovered||0;
+        for(const box of values(r.x))searchesToCheck+=box.check??box.miss??0;
+        for(const [screen,v] of entries(r.s))if(v.slowestMs)slowest.push({screen,ms:v.slowestMs});
+        for(const [page,reading] of entries(r.r))for(const [section,h] of entries(reading.h)){
+          const key=page+'|'+section;
+          if(h.numbered>(numbered.get(key)?.count||0))numbered.set(key,{page,section,count:h.numbered});
+        }
+      }
       const times=r.time||{};
       if(!r.time){
         for(const [name,view]of entries(r.s)){
@@ -451,12 +484,21 @@
         }
       }
     }
+    if(!detailed){
+      for(const [sec,n] of entries(index.reasonTimes)){
+        add(reasonTimes,sec,n);
+        if(Number(sec)<5)add(missed,'all',n);
+      }
+    }
     const byTopic=entries(index.byChapter).filter(([,v])=>v.open||v.justRead||v.before.right||v.before.wrong||v.after.right||v.after.wrong)
       .sort((a,b)=>b[1].asked-a[1].asked).map(([id,v])=>({topic:index.chapters[id]||id,...v}));
     const papers=values(readJSON('hazzard-exam-simulation-v1')?.history).filter(r=>Date.parse(HazzardReview.day(r.at))>=windowStart)
-      .map(r=>({at:r.at,paper:r.sitting,answered:r.answered,right:r.correct,minutes:tenth(r.timeMs/60000)}));
-    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,interruptions,numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
-      slowest:slowest.sort((a,b)=>b.ms-a.ms).slice(0,5),disclosures,questions,searches:[...searches.values()],landings,papers}};
+      .map(r=>({...(detailed?{at:r.at}:{}),paper:r.sitting,answered:r.answered,right:r.correct,minutes:tenth(r.timeMs/60000)}));
+    if(!detailed)papers.sort((a,b)=>String(a.paper).localeCompare(String(b.paper)));
+    const extra=detailed?{interruptions,questions,searches:[...searches.values()],landings,searchesToCheck:[...searches.values()].filter(v=>v.failed).length}:
+      {uncleanExits,recoveredAnswers,searchesToCheck};
+    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,...extra,numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
+      slowest:slowest.sort((a,b)=>b.ms-a.ms).slice(0,5),disclosures,papers}};
   }
   async function usageReport(full=true){
     const source=await HazzardDebug.usage();
@@ -490,8 +532,8 @@
     }
     const controls={};
     for(const day of span)merge(controls,day.c);
-    const {topics,log,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,...results}=index;
-    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,
+    const {topics,log,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
+    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,
       omitted:{localRows:source.omitted||0,days:0,weeks:0},days};
   }
   function serialize(out,usage){
@@ -539,7 +581,7 @@
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
     row('Wrong twice or more, still open (all time)',result?.repeatedOpen??'Unknown');
-    if(!week||!week.sittings)row('Study time',usage?.days?'No study sittings recorded yet':'Unknown');
+    if(!week||!week.sittings)row('Study time',usage?.days?'No study time recorded on this device yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
       row('Study time',duration(week.activeSec)+' in '+days+(days===1?' day':' days'));
@@ -551,7 +593,7 @@
       const m=usage.lastSeven.minutes;
       if(m.reading||m.questions||m.around)row('Recorded minutes',m.reading+' reading · '+m.questions+' questions · '+m.around+' elsewhere');
       row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
-      row('Searches to check',usage.lastSeven.searches.filter(v=>v.failed).length);
+      row('Searches to check',usage.lastSeven.searchesToCheck);
       const again=entries(usage.lastSeven.repeatedTapsOrBack)[0];
       if(again)row('Repeated taps or Back',again[0]+' · '+again[1]);
     }
@@ -588,7 +630,7 @@
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
       <table><caption>Last 7 days</caption></table>
-      <p>Use Backup → Save file to keep your notebook and study report together, including search terms and answers.</p>
+      <p>Use Backup → Save file to keep your notebook and study report together.</p>
       <p role="status"></p>`);
     const table=section.querySelector('table'),dialog=section.querySelector('dialog');
     const status=section.querySelector('[role=status]');

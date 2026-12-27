@@ -355,8 +355,7 @@
     ["23s", "hook", "", "Buprenorphine needs no renal dose", null, "Medications for opioid use disorder"]
   ],
   "bupropion": [
-    ["81s", "row", "Bupropion", "Monitor closely for neuropsychiatric symptoms", null, "@"],
-    ["60s", "key", "Mirtazapine and bupropion doses", "Mirtazapine 7.5 mg a day,", null, null]
+    ["60s", "key", "Mirtazapine and bupropion doses", "Bupropion XL 150 to 450 mg a day. Not with seizures or psychosis.", "", "Depression in dementia"]
   ],
   "buspirone": [
     ["66s", "hook", "", "Buspirone is no rescue drug.", null, null]
@@ -558,7 +557,7 @@
     ["91s", "hook", "", "Carboplatin can replace cisplatin in", null, "Small-cell lung cancer"]
   ],
   "citalopram": [
-    ["65s", "line", "", "Cap >60 yr doses: citalopram", null, "Citalopram and escitalopram · Dose limits"],
+    ["65s", "key", "Citalopram and the QT", "Start with 5", null, null],
     ["66s", "hook", "", "Constant worry in mild dementia,", null, null]
   ],
   "clarithromycin": [
@@ -878,7 +877,8 @@
     ["89s", "line", "", "The highest incidence of cardiac", "(which independently causes cardiomyopathy).", "Class · anthracycline"]
   ],
   "eplerenone": [
-    ["76s", "key", "Aldosterone blockers: dose and checks", "Spironolactone 12.5 to 50 mg", null, "Heart failure · Aldosterone blockers: dose and checks"],
+    ["76s", "key", "Aldosterone blockers: dose", "eplerenone 25 to 50 mg a day.", "", "Heart failure · once daily"],
+    ["76s", "key", "Aldosterone blockers: dose", "Not with creatinine", "raising the dose.", "Kidney function and potassium"],
     ["76s", "hook", "", "Eplerenone does not change the", null, null]
   ],
   "eptifibatide": [
@@ -904,8 +904,8 @@
     ["H51s", "key", "Pre-endoscopic erythromycin dose & timing / UGIB endoscopy window", "250 mg IV 30–90 min", null, null]
   ],
   "escitalopram": [
-    ["96s", "hook", "", "Escitalopram does not raise the", null, null],
-    ["65s", "line", "", "Cap >60 yr doses: citalopram", null, "Citalopram and escitalopram · Dose limits"]
+    ["60s", "key", "Citalopram and escitalopram limits", "Citalopram at most", null, null],
+    ["96s", "hook", "", "Escitalopram does not raise the", null, null]
   ],
   "esomeprazole": [
     ["85s", "line", "", "40 mg", "", "Standard dose"],
@@ -1067,11 +1067,13 @@
     ["89s", "line", "", "Fulvestrant causes injection-site pain, hot flashes, malaise, and nausea.", "", null]
   ],
   "furosemide": [
+    ["76s", "row", "Furosemide", "20 to 160 mg", null, "Heart failure · usual daily range"],
     ["22s", "hook", "", "Levodopa then furosemide is no", null, null],
     ["H53s", "key", "Cirrhotic ascites sodium restriction & max diuretics (40:100 ratio)", "Na⁺ 2 g/d; furosemide max", null, null]
   ],
   "gabapentin": [
-    ["103s", "key", "Gabapentinoid doses", "Pregabalin: 150 to 300 mg", null, "Fibromyalgia · Gabapentinoid doses"],
+    ["68s", "key", "Gabapentin and pregabalin", "Gabapentin: from 100 mg at bedtime to 900 mg three times a day.", "", "Neuropathic pain"],
+    ["68s", "key", "Gabapentin and pregabalin", "Reduce below creatinine clearance 60 mL/min.", "", "Kidney function"],
     ["103s", "hook", "", "Pregabalin and gabapentin may cause", null, null]
   ],
   "galantamine": [
@@ -1130,8 +1132,9 @@
     ["101s", "cue", "", "Before a biologic, look for tuberculosis and hepatitis.", null, "Class · Biologics"]
   ],
   "haloperidol": [
-    ["58s", "key", "Haloperidol for dangerous agitation", "Only if severe agitation threatens", null, null],
+    ["58s", "key", "Haloperidol for dangerous agitation", "Medication is the last resort", null, null],
     ["58s", "key", "Haloperidol: repeat and stop", "It may be repeated every", null, null],
+    ["58s", "key", "Haloperidol after the first doses", "Most patients new to", null, null],
     ["88s", "hook", "", "Nausea not helped by ondansetron", null, "Supportive and palliative oncology"]
   ],
   "heparin": [
@@ -1609,8 +1612,8 @@
     ["38s", "hook", "", "An older woman with frequency", null, null]
   ],
   "mirtazapine": [
-    ["60s", "hook", "", "With clonazepam, venlafaxine, mirtazapine and", null, null],
-    ["60s", "key", "Mirtazapine and bupropion doses", "Mirtazapine 7.5 mg a day,", null, null]
+    ["60s", "key", "Mirtazapine and bupropion doses", "Mirtazapine 7.5 mg a day, up to 30 to 45 mg.", "", "Depression in dementia"],
+    ["60s", "hook", "", "With clonazepam, venlafaxine, mirtazapine and", null, null]
   ],
   "misoprostol": [
     ["85s", "hook", "", "Misoprostol works but causes diarrhea.", null, "NSAID ulcer prophylaxis"]
@@ -1634,7 +1637,8 @@
     ["80s", "row", "Inhaled corticosteroid (ICS)", "Candidiasis, hoarseness; osteoporosis and cataracts", null, "Class · Inhaled corticosteroid (ICS)"]
   ],
   "morphine": [
-    ["28s", "hook", "", "In kidney failure, a morphine", null, null]
+    ["68s", "row", "Morphine", "Avoid it in poor kidney function", null, "Kidney impairment"],
+    ["67s", "line", "", "In an opioid-naive patient with distressing dyspnea", "low-risk comfort measures.", "Oral morphine for breathlessness"]
   ],
   "moxifloxacin": [
     ["105s", "line", "", "Azithromycin, linezolid, and moxifloxacin need no renal adjustment.", "", null]
@@ -1738,6 +1742,7 @@
     ["H51s", "key", "Octreotide regimen for variceal bleeding", "50 μg IV bolus →", null, null]
   ],
   "olanzapine": [
+    ["60s", "key", "Daily antipsychotic dose in dementia", "Olanzapine 2.5 to 10 mg.", "", null],
     ["60s", "key", "Antipsychotics and death in dementia", "All carry a boxed warning.", null, null]
   ],
   "olaparib": [
@@ -1807,6 +1812,7 @@
     ["47s", "hook", "", "A residual of 300 mL", null, null]
   ],
   "oxycodone": [
+    ["68s", "line", "", "A frail patient new to opioids", null, "First oral dose in frailty"],
     ["68s", "hook", "", "Bone pain despite full-dose acetaminophen:", null, null]
   ],
   "oxycodone-naloxone": [
@@ -1965,7 +1971,8 @@
     ["97s", "hook", "", "Shock after an injury in", null, null]
   ],
   "pregabalin": [
-    ["68s", "key", "Gabapentin and pregabalin", "Gabapentin: from 100 mg at", null, null]
+    ["68s", "key", "Gabapentin and pregabalin", "Pregabalin: from 25 mg at bedtime to 75 mg three times a day.", "", "Neuropathic pain"],
+    ["68s", "key", "Gabapentin and pregabalin", "Reduce below creatinine clearance 60 mL/min.", "", "Kidney function"]
   ],
   "prilocaine": [
     ["46s", "line", "", "Topical options are EMLA cream", null, null]
@@ -2032,7 +2039,6 @@
     ["44s", "line", "", "Avoid long-acting flurazepam and quazepam.", "", "Benzodiazepines and Z-drugs"]
   ],
   "quetiapine": [
-    ["60s", "line", "", "Quetiapine 12.5 to 25 mg by mouth.", "", "Agitation in delirium, every 6 hours as needed"],
     ["60s", "key", "Daily antipsychotic dose in dementia", "Quetiapine 12.5 to 150 mg.", "", null],
     ["87s", "hook", "", "A bedbound patient full of", null, null]
   ],
@@ -2292,7 +2298,8 @@
     ["77s", "line", "", "Monitor QT intervals inpatient when", null, null]
   ],
   "spironolactone": [
-    ["76s", "key", "Aldosterone blockers: dose and checks", "Spironolactone 12.5 to 50 mg", null, "Heart failure · Aldosterone blockers: dose and checks"],
+    ["76s", "key", "Aldosterone blockers: dose", "Spironolactone 12.5 to 50 mg", "", "Heart failure · once daily"],
+    ["76s", "key", "Aldosterone blockers: dose", "Not with creatinine", "raising the dose.", "Kidney function and potassium"],
     ["76s", "hook", "", "After pulmonary edema with a", null, null]
   ],
   "streptomycin": [
