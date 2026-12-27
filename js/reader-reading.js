@@ -623,7 +623,8 @@ function syncNumbering(){
   const points=[...root.querySelectorAll('[data-mark-key][data-point]')];
   let last=Math.max(...shown.map(node=>points.indexOf(node)));
   while(Number(points[last+1]?.dataset.point)===Number(points[last].dataset.point)+1)last++;
-  showNumberHint('The next highlight gets number '+(Number(points[last].dataset.point)+1),'Done');
+  const next=Number(points[last].dataset.point)+1;
+  showNumberHint((numbering.kind==='answer'?'The next highlight gets number ':'Next in this section: number ')+next,'Done');
 }
 function startNumbering(kind,id){
   let place=null;

@@ -1048,7 +1048,6 @@ window.HazzardMCQ = (() => {
       .replace(/\b4AT [^;]*?Clinical User Guide[^;]*/g,'4AT Clinical User Guide and test')
       .replace(/(\d{4});\d+(?:\(\d+\))?:[e\d]+(?:[-–]\d+)?/g,'$1')
       .replaceAll('Prescribing Information','drug label');
-    if (q.kind === 'practice' && (q.t === 'Israeli law' || q.t === 'Israeli law / MoH')) return 'Israeli law question';
     if (q.kind === 'practice') return 'Practice question';
     const match = /^(\d{4})(?:-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?(?:-(Subspec|Basic))?$/.exec(q.t);
     if (!match) return 'Shlav A';
