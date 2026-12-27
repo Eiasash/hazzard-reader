@@ -1054,7 +1054,7 @@
         if(age>=(d.startsWith('W')?371:365))delete db.days[d];
         else if(age>=90&&!d.startsWith('W')){
           const monday=ms-((new Date(ms).getUTCDay()+6)%7)*day;
-          merge(get('W'+new Date(monday).toISOString().slice(0,10)),db.days[d]);
+          merge(get('W'+new Date(monday).toISOString().slice(0,10)),whole(db.days[d]));
           delete db.days[d];
         }
       }
@@ -1105,7 +1105,7 @@
       for(const [ch,until] of Object.entries(db.recentStudy||{})){
         if(!studied.has(ch))studied.set(ch,until);
       }
-      for(const r of Object.values(db.days))for(const [place,reading] of Object.entries(r.r||{})){
+      for(const r of Object.values(db.days).flatMap(r=>[r,...r.from||[]]))for(const [place,reading] of Object.entries(r.r||{})){
         const ch=place.split('/')[0];
         if(reading.studied&&!studied.has(ch))studied.set(ch,0);
       }
@@ -1205,32 +1205,54 @@
       };
       if(active)channel.postMessage('active');
     }catch{}
-    // A saved file holds the log as describe() shows it, in seconds. Days this phone lacks come back whole;
-    // on a day it has, only the steps it has not seen are added. Nothing on the phone is replaced.
+    // A saved file holds the log as describe() shows it, in seconds. What another device logged on a day stands
+    // beside this device's own part of it, so that a later copy of the same day takes the place of the earlier one.
+    // Nothing is counted twice, and no step that is here is ever dropped.
     async function adopt(file){
       if(!includeStudyDetails||!Array.isArray(file?.days))return 0;
       const ms=(o,...keys)=>{for(const k of keys)if(Number.isFinite(o?.[k]))o[k]*=1000;};
       const rows=structuredClone(file.days).filter(r=>/^W?\d{4}-\d\d-\d\d$/.test(r?.d));
       for(const r of rows){
+        delete r.from;r.path||=[];
         for(const o of Object.values(r.s||{})){ms(o,'t','z');delete o.m;delete o.h;}
         for(const group of [r.r,r.x,r.topics])for(const o of Object.values(group||{})){
           ms(o,'t','e');for(const h of Object.values(o.h||{}))ms(h,'t');
         }
         for(const i of r.i||[])ms(i,1,7);
       }
+      const step=x=>x[1]==='reason'?x.slice(1,4).join():String(x);
+      const steps=parts=>parts.reduce((n,p)=>n+(p.path||[]).length,0);
+      const spent=parts=>parts.flatMap(p=>Object.values(p.s||{})).reduce((n,o)=>n+(o.t||0),0);
       let added=0;
       await H.usage('merge',saved=>{
         const db=fold(saved)||{days:{},omitted:0};added=0;
         for(const r of rows){
-          const own=db.days[r.d],path=r.path||[],step=x=>x[1]==='reason'?x.slice(1,4).join():String(x);
-          const seen=new Set((own?.path||[]).map(step)),fresh=path.filter(x=>!seen.has(step(x)));
-          if(!own||path.length&&fresh.length===path.length){merge(db.days[r.d]||={d:r.d},r);added++;}
-          else if(fresh.length){own.path.push(...fresh);added++;}
-          db.days[r.d].path?.sort((a,b)=>a[0]-b[0]);
+          const own=db.days[r.d];
+          if(!own){db.days[r.d]={d:r.d,from:[r]};added++;continue;}
+          const inFile=new Set(r.path.map(step)),has=x=>inFile.has(step(x));
+          const met=[own,...own.from||[]].filter(p=>p.path?.some(has));
+          if(!r.path.length)continue;
+          if(!met.length)own.from=[...own.from||[],r];
+          else if(met.every(p=>p.path.every(has))){
+            if(r.path.length<=steps(met)&&spent([r])<=spent(met)+5000)continue;
+            const from=[...(own.from||[]).filter(p=>!met.includes(p)),r];
+            if(met.includes(own))db.days[r.d]={d:r.d,from};else own.from=from;
+          }else{
+            const here=new Set([own,...own.from||[]].flatMap(p=>(p.path||[]).map(step))),fresh=r.path.filter(x=>!here.has(step(x)));
+            if(!fresh.length)continue;
+            own.path=[...own.path||[],...fresh].sort((a,b)=>a[0]-b[0]);
+          }
+          added++;
         }
         return db;
       });
       return added;
+    }
+    function whole(r){
+      if(!r.from)return r;
+      for(const part of r.from)merge(r,part);
+      delete r.from;r.path?.sort((a,b)=>a[0]-b[0]);
+      return r;
     }
     async function clear(){
       try{
@@ -1266,7 +1288,7 @@
         const db=add(fold(await H.usage('read')),snapshot,cal.d);
         const latest=db.tail&&db.days[db.tail.d]?.i?.at(-1);
         if(latest&&wall-db.tail.stop>=0&&wall-db.tail.stop<gap)latest[6]='open';
-        const days=Object.values(db.days).sort((a,b)=>a.d.replace(/^W/,'').localeCompare(b.d.replace(/^W/,''))).map(describe);
+        const days=Object.values(db.days).map(whole).sort((a,b)=>a.d.replace(/^W/,'').localeCompare(b.d.replace(/^W/,''))).map(describe);
         return {today:cal.d,known:[...new Set(controls.map(c=>c[1]))],days,omitted:db.omitted,lost:db.lost||[]};
       }catch{return null}
     }
