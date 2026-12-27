@@ -32546,59 +32546,11 @@
       "firstSix": "PRESENTATION Cardinal Features Acute onset and",
       "sha256": "c65cb5e81e96cd0b0f99ba5e8e3246cbe905476e86ee3ab0906fde75d4aa0a36"
     },
-    "question/mcq-13e618f70748ac4d528540ae/opening@7410f0857d071ac2d3044e35bd72961be68825ed635c98af85b42acc4ccd5b74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1147",
-      "firstSix": "For example increased calcification of the",
-      "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/opening@80a1d9a5dee92b68cb7e7df7a47836a717411e8fce79c016ba28c52de3508d47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Current guidelines suggest consideration of ACE",
-      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/option/0@3feae27849f9e130f16ef2676bce6a80b3bcb1b73c91d01187db8a70743aed7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1147",
-      "firstSix": "For example increased calcification of the",
-      "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/option/1@289ea3f60040e2125a0c1ba0e69802594733aefc3d3ab68c98472f96c58a780f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Consider combination of low doses of",
-      "sha256": "b6a151e248370378c481c539fccf7465a60c624cafeeef742f382a4c4dbb911c"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/option/1@f3a083063b176d8a763e1e50e4547e66318ce96d2fa21fc42b5fa5c56fc36d7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Consider combination of low doses of",
-      "sha256": "b6a151e248370378c481c539fccf7465a60c624cafeeef742f382a4c4dbb911c"
-    },
     "question/mcq-13e618f70748ac4d528540ae/option/2@e23db1334ed666001743ec5883816c983ce061de92301f36f287bc73e44e6d4c": {
       "source": "Hazzard 8e",
       "locator": "p. 1143",
       "firstSix": "Current guidelines suggest consideration of ACE",
       "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/option/3@d724d885f8ed5311d4f4a20507e15bc65e20b29d21085ee09c7500bccf740b0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "Thus β-blockers should be administered to",
-      "sha256": "a866ab35285beeaa81a880784b39f6b786f6b026a53131a0a422517c107d8da6"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/trap@2249fba06d0f834c4edb1cac307694c5431b953f39b46b9fe8ee2e430e7ec7aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "Older patients are often vulnerable to",
-      "sha256": "8fa446e9c317ae85c97d62c62d1e06ed795a040fe249a2352aa8a228d4a38bf0"
-    },
-    "question/mcq-13e618f70748ac4d528540ae/trap@8f6b0da0067cf133b17406b364943f89abd00a171baa61d165bfed941fa52214": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "Older patients are often vulnerable to",
-      "sha256": "8fa446e9c317ae85c97d62c62d1e06ed795a040fe249a2352aa8a228d4a38bf0"
     },
     "question/mcq-13fabc9f0d6f8fd34d20852e/key-note@6e21f3f1d06456a1b7edd433775855eae900dd3c4cc4fc910b5d61761da0c8ea": {
       "continues": true,
@@ -146431,24 +146383,6 @@
       "firstSix": "Intravitreal anti-VEGF agents bevacizumab ranibizumab and",
       "sha256": "a8348382853eb049f89c5c60382ffc7aebb463943cfabf581620ceac3b482301"
     },
-    "question/mcq-7b6cc300fca7b2feb736490d/opening@4c4105d8707062e1fdf097693dab2ae90a052bbb01cf5ee80e3f22dc0a496a2b": {
-      "source": "subspecialty/2022_Q4_official_plate.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "תמונה 1 שאלה 4 I aVL",
-      "sha256": "e433c0ffea74866fdc55a28f49f1a59964c700094908fb41e6a73ca532e28d24"
-    },
-    "question/mcq-7b6cc300fca7b2feb736490d/opening@cb116c47bcd6197ce1d4fc97e684b79ed2d3c397c7bb9317d81e0c5ce98bd4a4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2094",
-      "firstSix": "248 When the resting ECG is",
-      "sha256": "5a54b642daa7fd307dc70a3d7f72dd8ac94873d1786458dfb178911b0e4af19f"
-    },
-    "question/mcq-7b6cc300fca7b2feb736490d/option/0@9dc8d74186ec179fb37924aca41386d755969a6d4368d30dc42f340c895e7c46": {
-      "source": "Harrison 22e",
-      "locator": "p. 3906",
-      "firstSix": "3906 e 2 5 3 S",
-      "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9"
-    },
     "question/mcq-7b6cc300fca7b2feb736490d/option/1@696f8d4692e2fd0a8dee6567ac3e3afa35b11dd3f986d8cd753a1377642971f1": {
       "source": "Harrison 22e",
       "locator": "p. 1873",
@@ -146492,18 +146426,6 @@
       "locator": "p. 3906",
       "firstSix": "Options for pharmacologic stress testing include",
       "sha256": "6d6472cb3d5724a64bc88cc773c1253c2f8d1c3b345fcf0549ac2e6456c622ea"
-    },
-    "question/mcq-7b6cc300fca7b2feb736490d/teaching/27401b945e8f6090fded@39480fad1eb5bf3602ae25b857a2e6513de984c4c1a5e32bb60ef10eb3e7c8f7": {
-      "source": "subspecialty/2022_Q4_official_plate.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "תמונה 1 שאלה 4 I aVL",
-      "sha256": "e433c0ffea74866fdc55a28f49f1a59964c700094908fb41e6a73ca532e28d24"
-    },
-    "question/mcq-7b6cc300fca7b2feb736490d/teaching/27401b945e8f6090fded@e43e78c14c56fa018e642da3098a3a4cb27ba6c08ad5abb128f6706dfdeb35c7": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "However clinicians may also overdiagnose ischemia",
-      "sha256": "a57eab379e0007c0a1a5e88dff773acf3a2d1d319d4b81fc1714d672f1ac7e9c"
     },
     "question/mcq-7b6cc300fca7b2feb736490d/trap@b3fd72bd5afa8b026a11492bb146c3d7efe452115529497b7ab8a8dc4269d428": {
       "source": "Harrison 22e",
@@ -163786,30 +163708,6 @@
       "firstSix": "Aldosterone antagonist Block aldosterone receptor activation",
       "sha256": "9034f0010e54f2a93d11ec5fb5338151a9362cb09105aa94ec53578e45db3bb5"
     },
-    "question/mcq-8c6249eede6e862a64792745/opening@016ef3bc6c3079fdf476075d5403827c6b309917cce6e531272bb4f971ed9846": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "There is a paucity of RCT",
-      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
-    },
-    "question/mcq-8c6249eede6e862a64792745/opening@f36fc45a7ce3fc98e2ad10f13db32861c16b4360dcda131f27c3c4e447c35a58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "A meta-analysis of data from patients",
-      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
-    },
-    "question/mcq-8c6249eede6e862a64792745/option/0@a2b4c0abf0db2162bb600e6d717a94800fd1f6f15e03f5359f004e4bf9b1d0a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "There is a paucity of RCT",
-      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
-    },
-    "question/mcq-8c6249eede6e862a64792745/option/0@fab021236647902991a0ad5b0839c6197232085abadcf1bf06912b76cd21afe7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "There is a paucity of RCT",
-      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
-    },
     "question/mcq-8c6249eede6e862a64792745/option/1@8c332e85c94a0d327cd5e507d346a8bcde858c9f5e5c8cfff1ccaa5e197088dc": {
       "source": "Hazzard 8e",
       "locator": "p. 1141",
@@ -163845,18 +163743,6 @@
       "locator": "PDF p. 42",
       "firstSix": "Elevated CV risk has led to",
       "sha256": "3c479280a146fb48c7280c683a719e1f19b1ae8d416b1660062e01493b12915a"
-    },
-    "question/mcq-8c6249eede6e862a64792745/trap@3ecf03575da44a242f3ecd3cdf36d5701d30eea876dad48928bea60c35b55259": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1142",
-      "firstSix": "Time to benefit is an important",
-      "sha256": "8c7ff6b83dbad7563011833b59e90da039768fc6ea4c49560c9acfe0f0c94617"
-    },
-    "question/mcq-8c6249eede6e862a64792745/trap@708351649a40b0fae251c3fe9e9f2049a06edd325e7b10a78c0a50fca8fb9bdc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1142",
-      "firstSix": "Time to benefit is an important",
-      "sha256": "8c7ff6b83dbad7563011833b59e90da039768fc6ea4c49560c9acfe0f0c94617"
     },
     "question/mcq-8c634d791bfa8fb79fa28c25/opening@3b2434c8d3f1005c7bfdc7ad064d8a42dd16455be9b01c57bbf5a0bf8a02cb73": {
       "source": "Hazzard 8e",
@@ -188646,18 +188532,6 @@
       "firstSix": "On the other hand if patients",
       "sha256": "9e46fdbefe6a51c333be866a7e5b29296917bff296c65e29342313d32de49c0c"
     },
-    "question/mcq-a319097e2793cc5213edb7ad/option/0@008f9c57e0181786540c15a9f2c7b11755e219d72d89742073238dd93b540f5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "In summary if symptoms can be",
-      "sha256": "f11aaccb45f28939b40bee79ccb068d96828717ed8d12cea8d3f724087b635aa"
-    },
-    "question/mcq-a319097e2793cc5213edb7ad/option/0@890094892f114a5262057fd90d0d7d3a144aca9ab80cbe6632dd7e95b104534b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "On the other hand if patients",
-      "sha256": "9e46fdbefe6a51c333be866a7e5b29296917bff296c65e29342313d32de49c0c"
-    },
     "question/mcq-a319097e2793cc5213edb7ad/option/1@543b5a213c15ba0b9228ca94164b327a2b0f87e37b694ab038339b129e08c656": {
       "source": "Hazzard 8e",
       "locator": "p. 1144",
@@ -190694,30 +190568,6 @@
       "firstSix": "Rasburicase is known to cause ex",
       "sha256": "046da2828c9cf51e28f1a91c6696ed3ffc87a6f7c00282f2a52e8849087584f7"
     },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@0b425e1787078b3ec93a7cc520212f62d76c299cb4fffaf3df28e187abc7b5e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "There is no need to repeat",
-      "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9"
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@9fddbbd274421c32dbfb033ffd4102416153ca040dc0903b42bacec6f5eb25df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Guidelines advise against repeat testing within",
-      "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/0@654d6301c5e30a963132415a560861047e919770a11b29bd1aa82652996cccf5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Alternatively for patients who cannot exercise",
-      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/0@b5ddf74d85c75e46ebab21913f634dd1fb9d4149855907d8042b22f030467abf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Alternatively for patients who cannot exercise",
-      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
-    },
     "question/mcq-a4e3d6ba430e0534aff9d3e6/option/1@242a4133b8d981b56b3ef5a98292912a6bd194566aafeff76bf85494a72b932d": {
       "source": "Hazzard 8e",
       "locator": "p. 1138",
@@ -190741,12 +190591,6 @@
       "locator": "p. 1138",
       "firstSix": "In older patients with baseline ECGs",
       "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/3@a591e92ef2ed4cd7d90fda9fcf10f6fa429170e084784610f36f6984d54d42f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Guidelines advise against repeat testing within",
-      "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
     },
     "question/mcq-a4e3d6ba430e0534aff9d3e6/trap@861f634e162138060dc582f2b973fd59f32d9af2ed022557c66cb58175f01b78": {
       "source": "Hazzard 8e",
@@ -198502,18 +198346,6 @@
       "locator": "PDF p. 18",
       "sha256": "cf8349f31f79b9643c8e238b9444449f8c2f01887078ab95959105d296dd4151",
       "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf"
-    },
-    "question/mcq-ac73d9abee3cf7cd64d43860/trap@b693d5a0643f6df72a64b0805208ae5f79f704ea13683823fd377121e8598df3": {
-      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "A calculated SCORE2 or SCORE2-OP 10",
-      "sha256": "a0fdd71eadee3906665a45acf613e1a4c42d2cde6f1aff58089723629e7b0e21"
-    },
-    "question/mcq-ac73d9abee3cf7cd64d43860/trap@fd4681d282efafb0bc119f4fc441f23caf56c161eb590732f3f0e02316585207": {
-      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "A calculated SCORE2 or SCORE2-OP 10",
-      "sha256": "a0fdd71eadee3906665a45acf613e1a4c42d2cde6f1aff58089723629e7b0e21"
     },
     "question/mcq-ac78425d31aff77f8821da4d/opening@80637c1f5192ac48e3ec0f0be01507f1f2e83a7c535a3acaef1ec4a3bc3cb71c": {
       "source": "Harrison 22e",
@@ -281320,18 +281152,6 @@
       "locator": "section: CONCLUSIONS",
       "firstSix": "In older adults with NSTEMI an",
       "sha256": "1f34bd917a1b58e56e10dd4ef81097865306f762f13b8d9efbc7557f0ebacc6d"
-    },
-    "question/mcq-f947767591dd2fd3fba78179/option/1@349eaf98896e2d6abc8301e7c70ba05e03d85d93c16df984843b4bf36c73f7bd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "In patients with NSTEMI the two",
-      "sha256": "d40583baa9a4a0e4ab0d453258a61db4f8e9aeed8bdfe9325cc368d7dd2b3903"
-    },
-    "question/mcq-f947767591dd2fd3fba78179/option/1@e2a7ff5499743f70f9f9fe20fde7828d5ba18961e4298e3a76ce34b9f09b1110": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "In patients with NSTEMI the two",
-      "sha256": "d40583baa9a4a0e4ab0d453258a61db4f8e9aeed8bdfe9325cc368d7dd2b3903"
     },
     "question/mcq-f947767591dd2fd3fba78179/option/2@c81a75f719b508756f620dd0450fa42a49f6c8f7ceafc534e50f222c9efc7630": {
       "source": "Hazzard 8e",
@@ -370288,30 +370108,6 @@
       "firstSix": "Because patients with AL amyloid cardiomyopathy",
       "sha256": "42a3c36dd6824deda93119c60bb053becd6a1071aa6ce4642e2dc800743f0e3a"
     },
-    "study/74s/diagram/26a183e1f80f276cb975@b664e5facf50865a08989340c7072f7b4b883b99245b2f8fdba62b03f973a766": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "In older patients with baseline ECGs",
-      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "study/74s/diagram/26a183e1f80f276cb975@d0377b4a25372375afcd6a597856c9b6134d9e813f02f42efdbb462494dd6bb8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Alternatively for patients who cannot exercise",
-      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
-    },
-    "study/74s/diagram/26a183e1f80f276cb975@dc93952aac398c425a27cba2dffff57fa56e51df15c9fed8658b690536d78aad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1139",
-      "firstSix": "Yes MPI or echo w exercise",
-      "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0"
-    },
-    "study/74s/diagram/d8b786380ad32fd01248@d8b786380ad32fd012482bae407c2a2063a32be1e0b8ec38b2117ed5fea2d0be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1139",
-      "firstSix": "No Pharm stress Previous coronary revascularization",
-      "sha256": "5c8c6ac93de0fe7859765f6b0b765efb7fefbff1563b717583e4351b64f6f8f6"
-    },
     "study/74s/row/184b7ca2276477b9ef06@1af6b57677333c0dd6d990b82e7faebcbedf586be1002bfd50e738c8cdd4126d": {
       "source": "basic/2024-09/questions.pdf",
       "locator": "PDF p. 23",
@@ -370354,18 +370150,6 @@
       "firstSix": "This suggests the greatest benefit in",
       "sha256": "14a1d0443139fa76e69dba817ac874cae29aeee1b3d113c307145c645f2baa8f"
     },
-    "study/74s/row/5eea66cf36c0dbd3f49f@b8453c2b6c2372a569be8a465d2e68f00766104605534ddab62cfb5861c05d40": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "The guideline states that a moderate-intensity",
-      "sha256": "48c982dec3dd09250c09f9265455b470bf0bc90e1e561c0f8c823805b8dc9cdd"
-    },
-    "study/74s/row/5eea66cf36c0dbd3f49f@bf814af3a2d3547372d0f3af8d83f512022d9ec3c75503ab13881d8d55ca76d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1142",
-      "firstSix": "A recent meta-analysis of randomized clinical",
-      "sha256": "d20b694e6daba025ef8525a2491f61385cb43770e88bed93b3440d2933f54243"
-    },
     "study/74s/row/6fc93b6b2b9921b728e3@f4204276b5b7766cb55b7a4095be799c3da0f6f2b3906419acab6e69bedf0728": {
       "source": "Hazzard 8e",
       "locator": "p. 1146",
@@ -370390,42 +370174,6 @@
       "firstSix": "Patients who require long-term dual antiplatelet",
       "sha256": "e728bdb831eeb62a55700212cf8904ccdc58d063cb3acc7d78a3f413410989a7"
     },
-    "study/74s/row/790f78de9cb0090cd64d@a3b90f60d69c0e220ccc8feb3486b5f71c2ddbbea248143c58f5702bebc39710": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1144",
-      "firstSix": "The selection of patients for CABG",
-      "sha256": "a9d022493fc00a2b30505a06b323f9b8295e1f0828fd11df99b851d25b0772da"
-    },
-    "study/74s/row/790f78de9cb0090cd64d@ddde5e0cd4b1670551e81b6042d8db17e4fe9f12627e7296d54096eaa0db498f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1144",
-      "firstSix": "The use of third-generation stents has",
-      "sha256": "74b32a899eeee99f16b31d0107a1e5783c7059f3115e490995cc15469823b2a3"
-    },
-    "study/74s/row/88972048996ee0622344@079abe444e5734c02955506058d69eb299ae77e1e5285a58960f416e80b3c4c8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3257",
-      "firstSix": "Proprotein convertase subtilisin kexin type 9",
-      "sha256": "dc4580a068af8bd65bbb5f7682fb56fceaeacd6c932f03b74dae919f970e1796"
-    },
-    "study/74s/row/88972048996ee0622344@3779bfe42d8a75e58762c5ae2d0899f2fa2b16528f0441d5f909ee599507f954": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "In recent years two landmark trials",
-      "sha256": "b2c5d878ecf5f305acfdbae5c2a84d44d08549ec6549e4665eb985d80aa104a7"
-    },
-    "study/74s/row/88972048996ee0622344@8f3bfb317f6cb917e86b98c02c7bde7a3087ba038afb0ecf8f29fbd8009783fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Monoclonal antibodies against the proprotein convertase",
-      "sha256": "2ca3c49337306eafba4995e0ee6ca4bd669231faac0a36fb91f473dc2f9fb1ab"
-    },
-    "study/74s/row/88972048996ee0622344@d2092641475be138f559c07e38d88e722f694871976f8b052374ce552e3713d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "A prespecified secondary analysis of the",
-      "sha256": "47b603f37e5f5c04874f3062123413543b91b12c1bb51a4d21ae8893759f5d94"
-    },
     "study/74s/row/89831f91abc8e84a9097@345236881d694b03da7d97f9bb51cd43051718f01e62c19d5c4b3c8b35146d4b": {
       "source": "Hazzard 8e",
       "locator": "p. 1138",
@@ -370437,72 +370185,6 @@
       "locator": "p. 1138",
       "firstSix": "In older patients with baseline ECGs",
       "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "study/74s/row/9012c6b35e677f95e155@1a2fbc4d3dba79a84c0e0c4bee678a53cff4f84124f116808e48ae078ec6d180": {
-      "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 1 Dosage Regimens for Patients",
-      "sha256": "78d80a0cc2be99ce9d11a53ef91a87c55244d8c4253ab6bb25890b27d9e42659"
-    },
-    "study/74s/row/9012c6b35e677f95e155@396f8f2e7162c720191e15b07bb86a2a49a12af18bb271b05367dd204877d596": {
-      "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Unstable Angina and Non Q-Wave Myocardial",
-      "sha256": "91990c7ac2aa1b27c632f5f3099a022a322796d043349609a574fd59ef6eb6e1"
-    },
-    "study/74s/row/9012c6b35e677f95e155@550ec94eca3bc6b225abbdacabbe9e880505861510dd1fbdff3cf1f9a9905f06": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Renal impairment see sections 4.4 and",
-      "sha256": "c8108e800d14cf61dbc7ab4193428b5b95c4225b743de896f10d25d3acbcff21"
-    },
-    "study/74s/row/9012c6b35e677f95e155@5b743468223aea9f698ed847f96bb02c74e17f9dc47a500aeac05565e1f2c706": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Dose table for patients with severe",
-      "sha256": "5fc49be7283a11cadd6b42957103a5efa1da7bfbc41eefb36c457dbbc91f71f3"
-    },
-    "study/74s/row/9012c6b35e677f95e155@7b290c0af2741effddc87ef82c14eb31efa51cdf0caac724f92a88b27cd9fe87": {
-      "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "If the last Lovenox subcutaneous administration",
-      "sha256": "958864fe541b4352d461478f795de4d707147e5756bb2f76370816afe2fdb583"
-    },
-    "study/74s/row/9012c6b35e677f95e155@829fbf4ad4268baa4fd1277e97847a0b8b68d95dbff20cbf8835b01f64f62235": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Moderate and mild renal impairment Although",
-      "sha256": "3b582575edd83d9e478f4eaca1a338f2f6e5caa5625289900ae4460c41bd4080"
-    },
-    "study/74s/row/9012c6b35e677f95e155@8e11b8c86ee95a1bcb1629305e4334ba51b71936509de1988c5544790d1176f1": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "For treatment of acute STEMI in",
-      "sha256": "7a175765531a038cad33edc92998acbd6efa53940569e4e9ab83c9aed90832ee"
-    },
-    "study/74s/row/9012c6b35e677f95e155@a8837c5e246700917174110f1d73b58005971e5732ebfc8b2d677f0828a57c81": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Dose table for patients with severe",
-      "sha256": "5fc49be7283a11cadd6b42957103a5efa1da7bfbc41eefb36c457dbbc91f71f3"
-    },
-    "study/74s/row/9012c6b35e677f95e155@b93bb8601461d6576947442ff8cd2a0b2b7c9b0097241ccd0fc3fcb214e30403": {
-      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Initiate dosing with 75 IU/kg 0.75",
-      "sha256": "ead1572bda2885f8c5b80731c0cd3651b25fe62b729aae465c9c7bbb6e3aaebd"
-    },
-    "study/74s/row/9012c6b35e677f95e155@fb65cfa95f4e38e017bc9d6769870c5b610ac598ee729b7992608b6035eb9a5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1140",
-      "firstSix": "Low-molecular-weight heparin also improves clinical outcomes",
-      "sha256": "61b7967ccbc6091ef6cdbb241c9e92d3cf945464968140e12e8d716959ad3cb4"
-    },
-    "study/74s/row/a3cf3de8f3a9d5351dc6@a3cf3de8f3a9d5351dc60e57e5b79b4f07f741697757edf9325ed530ea7db030": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1139",
-      "firstSix": "No Low-to-intermediate likelihood IHD Intermediate-to-high likelihood",
-      "sha256": "e0509ea594310c8bbc27904932a499081ca2d2286e8c78219e91d54914b95496"
     },
     "study/74s/row/b4f861ef9bc93a9adca7@16c25063373daf5da093e48a4a1a68fce196d24af88151695f101669750e39ed": {
       "source": "Hazzard 8e",
@@ -370516,36 +370198,6 @@
       "firstSix": "Consistent with recommendations from the Panel",
       "sha256": "97f1a3c07866d1a699557ea1a47202cf367739ce26150f2b8f7629484a8c94d5"
     },
-    "study/74s/row/cd53ed8adffad66fb1b4@8aa57ffc68363b23d95283ab052a68bf879d7c070d6c4685ad797b50b9983c31": {
-      "source": "guidelines/FDA-label-Effient-prasugrel-openFDA.txt",
-      "locator": "section: WARNING",
-      "firstSix": "Patients were randomized to receive Effient",
-      "sha256": "92ef5841f65fc24560c5eafab61c46aaa3f23c234599d7c5037a6bbad4e690fa"
-    },
-    "study/74s/row/cd53ed8adffad66fb1b4@9074542b113d500af40dd182c03f035a2107655ad63d9c10ce385d185a52d253": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1140",
-      "firstSix": "Prasugrel has a black box warning",
-      "sha256": "741a282bd33054c9168907263d642d6a7bd5911320c6aa7ec61195c2f1100634"
-    },
-    "study/74s/row/cd53ed8adffad66fb1b4@a059d499aedeefc8bb7df6e7e3a0c3a6397680270d19cfd2322e3f11e5fdaf53": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "Prasugrel LD of 60 mg orally",
-      "sha256": "76f80e5c8a1ece139274f5adf27c6985df3df565c1f30ae5686f4fda5d358a50"
-    },
-    "study/74s/row/cd53ed8adffad66fb1b4@b9a57cba9806d89d8bc9c133563ee2d6af23dad313bcd24f8588b8202296d04b": {
-      "source": "guidelines/FDA-label-Effient-prasugrel-openFDA.txt",
-      "locator": "section: WARNING",
-      "firstSix": "4.2 Prior Transient Ischemic Attack or",
-      "sha256": "def1a536d5040e67abaf0b07d55b677ba4bd8aed2adb5652399773a2c8c7d194"
-    },
-    "study/74s/row/cd53ed8adffad66fb1b4@ec67438be3f3790af7a16732199ec880cbe89b911c83960cb12e35916fd18bc1": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "In patients aged 75 years prasugrel",
-      "sha256": "efec7cb88da1ba0d58432d6c787a438165f84d19f80ecd50e7040d06e83a4e2b"
-    },
     "study/74s/row/d130aabd521f33d29cb0@0b2d7604ce5832b401ea90c064b3d389b0bbbb4d32c6c6dc85f21d1f58b84689": {
       "source": "Hazzard 8e",
       "locator": "p. 1137",
@@ -370557,12 +370209,6 @@
       "locator": "PDF p. 27",
       "firstSix": "Exercise ECG testing has a lower",
       "sha256": "3d2c8a8960e58dd43b1cfe19be9263a422ee5d18dc21b58fdcdc5fdf7b9042a2"
-    },
-    "study/74s/row/d1d973944d6e10b3c664@d1d973944d6e10b3c6649dae9ddfb28cd4e7b2e33840ad68809abf4684307f8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Alternatively for patients who cannot exercise",
-      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
     },
     "study/74s/row/d44bab8e00a9e0b3bba6@52921d4b1165c2cb724c857b70dfbb8967e168f027d46d438e45b4774d605e31": {
       "source": "Hazzard 8e",
@@ -370672,24 +370318,6 @@
       "firstSix": "The pitfalls attributed to using the",
       "sha256": "ec977f6753ba7147be178d41b2e5ddd14b3db5febb6aff880fc692d06c4d7f20"
     },
-    "study/74s/sentence/0972bb0387fcc30709e4@0972bb0387fcc30709e45c54032b151dcaa732b2d329eb22a4cecc77a7ab4be3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1139",
-      "firstSix": "No Low-to-intermediate likelihood IHD Intermediate-to-high likelihood",
-      "sha256": "e0509ea594310c8bbc27904932a499081ca2d2286e8c78219e91d54914b95496"
-    },
-    "study/74s/sentence/0ac3bdfee575d23ee71c@0ac3bdfee575d23ee71c0d503bee64285faeb32db2ffc06f65e920578de2051a": {
-      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 74",
-      "firstSix": "In adults aged 75 years with",
-      "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
-    },
-    "study/74s/sentence/0b12aa8c592685a4796d@0b12aa8c592685a4796d67888fe164335e01c89c859342ed1e60dee8e8c99469": {
-      "source": "guidelines/PubMed-32334703-Gimbel-2020-Lancet-POPular-AGE-abstract.xml",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "In patients aged 70 years or",
-      "sha256": "2f9a1e89c34eb33103ffa641fb09ef931365815487e87a947f72e325e547062a"
-    },
     "study/74s/sentence/0c0d9163ef042c01f5eb@0c0d9163ef042c01f5eb2220f3805b015d9e46155b9933b6b34f37657b834c7b": {
       "source": "Hazzard 8e",
       "locator": "p. 1144",
@@ -370726,12 +370354,6 @@
       "firstSix": "These type 2 MIs occur in",
       "sha256": "0b59f48e426bcbc07f7592ffe192d1a4b0726415183be937042aba76b7b6fc7a"
     },
-    "study/74s/sentence/188969f6ccfdc23ff485@188969f6ccfdc23ff4856934c3c73f952a897980aa7cb79ac841bf71ba67623b": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 80",
-      "firstSix": "I B Multivessel disease in haemodynamically",
-      "sha256": "dc268d04b21adb121388714dcd5619da1aa47984a14752ac114caa771f3a7c63"
-    },
     "study/74s/sentence/18f19c638ec2c833f4e2@18f19c638ec2c833f4e22d64d42e3cc392ccb8a4bd5371ae67efa7d3cb0daf9c": {
       "source": "Hazzard 8e",
       "locator": "p. 1136",
@@ -370750,35 +370372,11 @@
       "firstSix": "Despite older patients achieving a smaller",
       "sha256": "d52917308124806ff2c79cd24f13eebc7af32e7cb0582538102a9c4b0d26f2cd"
     },
-    "study/74s/sentence/28371c99a31f4eb22f70@28371c99a31f4eb22f704d5e26c5fab70a939a9f3faa9b915a9ac8678698f172": {
-      "source": "Harrison 22e",
-      "locator": "p. 944",
-      "firstSix": "Because patients older than 75 years",
-      "sha256": "76459d7600c1ce76cf17a1a77045eac9d3efb40f50ff4260999ec14cde0c6d7c"
-    },
-    "study/74s/sentence/335ce7f948106c936413@335ce7f948106c936413d003913393af13d889db49ef86d8f091bea7c899aac1": {
-      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
-      "locator": "PDF p. 84",
-      "firstSix": "For CCS patients requiring OAC and",
-      "sha256": "62527a7df19ef9175e4f293b0d9c90f5fcd3f3d5abf5928e30cdc27a382956ec"
-    },
     "study/74s/sentence/3dc93c497a3041d4fc89@3dc93c497a3041d4fc89155de931ab72af45e9d506ccecbd46b01a9131ea5383": {
       "source": "Hazzard 8e",
       "locator": "p. 1142",
       "firstSix": "In this trial 90 of symptom",
       "sha256": "4f79c3c6530a165f74c8bb4b525efd2a3ccd7a29747fb594d510a92dedd5d9d3"
-    },
-    "study/74s/sentence/40f2329438afa598138e@40f2329438afa598138e9c89deaa7cfe8025eba505e8e8b95e6b966fac6bae2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1135",
-      "firstSix": "Atherogenic lipid particles include apolipoprotein B",
-      "sha256": "faa908a3a59f3f6dc6b014665191029d622eed1bdabede6b03b6e1d647fb8358"
-    },
-    "study/74s/sentence/452617fe55a659deb2ba@452617fe55a659deb2ba6ec80cd4de4cbba22c112d8b0438df9b5c0cf53c876a": {
-      "source": "guidelines/IMA-2017-aspirin-primary-prevention-rId51-Hebrew.html",
-      "locator": "section: אין לטפל באספירין באופן שגרתי כמניעה ראשונית למחלת לב כלילית אלא אם קיימת עדות למחלה טרשתית בלב או באיבר אחר",
-      "firstSix": "מתן אספירין בהעדר מחלה טרשתית אינו",
-      "sha256": "4e1bc5e1debe50b248d21dc2cdc8e55d9e0b108602e35f47cd09e1c7644d2ce4"
     },
     "study/74s/sentence/4aa79fd0ecc6d5c1d0d0@4aa79fd0ecc6d5c1d0d03f582b47cf1ea951f368a7b5a7ded71fe5f317211c6c": {
       "source": "basic/2023/questions.pdf",
@@ -370786,23 +370384,11 @@
       "firstSix": "מבחן מאמץ ד",
       "sha256": "7fda5dfa932303ed855242f654be39cb3dc0515691abdf9544f830ea4005eb62"
     },
-    "study/74s/sentence/4ced817a9efe84c82416@4ced817a9efe84c824161f6aa698226f10486f10a718d6d3e078190a8d90c216": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1141",
-      "firstSix": "However the risk calculator was derived",
-      "sha256": "a3a4df8508a3074f01016273145408155a489253cf879987e7c0dc65170e9ff5"
-    },
     "study/74s/sentence/4eff15dc7de66df2057c@4eff15dc7de66df2057cb65d853130b834429d8ebf0ca17e16677cdf7b4002dc": {
       "source": "Hazzard 8e",
       "locator": "p. 1140",
       "firstSix": "Prasugrel has a black box warning",
       "sha256": "741a282bd33054c9168907263d642d6a7bd5911320c6aa7ec61195c2f1100634"
-    },
-    "study/74s/sentence/51b175bb76231de81753@51b175bb76231de817532cb026a95612e676514200438bdc8d1b85e0f843798c": {
-      "source": "guidelines/PubMed-38587241-Yndigegn-2024-NEJM-REDUCE-AMI-beta-blockers-post-MI-preserved-EF-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "Among patients with acute myocardial infarction",
-      "sha256": "e82e50ecb7fc8fa8fc0f9d2e9b71f48458b073cb70b3e4cf5ab544d30a5d056e"
     },
     "study/74s/sentence/51c674c022e9edce043d@51c674c022e9edce043d84723d74b2a1cdbe001a3b6b78dfc2dc3edd0dcd3b3a": {
       "source": "Harrison 22e",
@@ -370834,18 +370420,6 @@
       "firstSix": "In this trial 90 of symptom",
       "sha256": "4f79c3c6530a165f74c8bb4b525efd2a3ccd7a29747fb594d510a92dedd5d9d3"
     },
-    "study/74s/sentence/5aef44e3f1bcb977162a@5aef44e3f1bcb977162a7995468046687f51b07c706326871916bcccb6c82388": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 80",
-      "firstSix": "Multivessel disease in ACS patients presenting",
-      "sha256": "6b18f5ee27271bd08b24d0e58a1ace3849f39524bcdb0901f8122f0f1efe259d"
-    },
-    "study/74s/sentence/5e037de405dc9fb9dc5f@5e037de405dc9fb9dc5ff7021563cd14c3616cc83c698ae4a0004707325dfb16": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 68",
-      "firstSix": "reduced sedentary time724 761 763 772",
-      "sha256": "802c2ac7bb2beafb1b66a62047d59f0634aeae4a257e07612d26d4034c1e41f4"
-    },
     "study/74s/sentence/6074779e090aad264371@6074779e090aad2643713987f589c301b3b71781728bdb89799c21876a8a04c6": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 22",
@@ -370857,12 +370431,6 @@
       "locator": "p. 3249",
       "firstSix": "In settings of elevated TGs where",
       "sha256": "b630f3193057869d401cc03f3eb320e8a1615e8625cb12480cd6ba172711b063"
-    },
-    "study/74s/sentence/677e85718c2213bd8cb0@677e85718c2213bd8cb06bfb1900f6ec51c74f441bc0d9fce932cf0f710ffdf7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Cardiac rehabilitation can be especially important",
-      "sha256": "48500b5abd759bae6c6a3621282fa7fce0032cc5aded51d2aa20b8a0a636ff1f"
     },
     "study/74s/sentence/67887b4fc825d63eb458@67887b4fc825d63eb458782ceb388813aa4a98a7032afb6a786c68be9a6cf11b": {
       "source": "Hazzard 8e",
@@ -370876,12 +370444,6 @@
       "firstSix": "In the PROMISE trial functional testing",
       "sha256": "b1267948dce7a478c81ef2db41961b8d7b1263409a8cb5eb22c5cc0287ff1ba3"
     },
-    "study/74s/sentence/73fb330651747503fbed@73fb330651747503fbede8332682ef16dd38068e082a648530135dd4b50a8a12": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 38",
-      "firstSix": "Summary of alternative antiplatelet strategies to",
-      "sha256": "e0356404d6e0dd3d62647f52d14970606966478dd8dff9d86717acda968032f3"
-    },
     "study/74s/sentence/74363f798a442a4be8a9@74363f798a442a4be8a97a3522b2df575bc08af8c6ff82710f30a9f6b861a810": {
       "source": "guidelines/PubMed-39225274-Kunadian-2024-NEJM-SENIOR-RITA-abstract.xml",
       "locator": "section: CONCLUSIONS",
@@ -370893,12 +370455,6 @@
       "locator": "p. 3249",
       "firstSix": "In settings of elevated TGs where",
       "sha256": "b630f3193057869d401cc03f3eb320e8a1615e8625cb12480cd6ba172711b063"
-    },
-    "study/74s/sentence/918777c7cdbadb7a579e@918777c7cdbadb7a579eda68855fa34e4da156dc93277686555e35a95e2b244d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1144",
-      "firstSix": "In an open-label randomized controlled trial",
-      "sha256": "eeb70cbd8a111208ebc23933c667110ca1ece2a823ca68a22698c1bcbf0a1c77"
     },
     "study/74s/sentence/937d56272a5b6e742345@937d56272a5b6e7423453ce0d59e501c5bd4dd8724920129011fed0b848fe474": {
       "source": "Hazzard 8e",
@@ -370923,12 +370479,6 @@
       "locator": "p. 1138",
       "firstSix": "In older patients with baseline ECGs",
       "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "study/74s/sentence/9a07c35a0024fdf7d376@9a07c35a0024fdf7d3762bfc4b15544b424d899801e5fdf6a295ea46934d8017": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1136",
-      "firstSix": "When the patient has a characteristic",
-      "sha256": "ca66b5d826c1e471dadb95d681234133b8bd678beb090169cbf482fbfb8258dd"
     },
     "study/74s/sentence/9d1799d048f3560ea36a@9d1799d048f3560ea36a54b97b7cea34bad1185fc2edceb61b50395f17e8aa69": {
       "source": "Hazzard 8e",
@@ -370960,35 +370510,17 @@
       "firstSix": "Functional testing is a valuable diagnostic",
       "sha256": "5517b75c8980a5e4664c806dce5db1eab737f0f8c473923af4b1724b2169e30e"
     },
-    "study/74s/sentence/a96fa29684fc3ff63c6b@a96fa29684fc3ff63c6b9304e366aa658eab6b0eebee5c96e9b1aa0432af13ee": {
-      "source": "Harrison 22e",
-      "locator": "p. 944",
-      "firstSix": "Ticagrelor As an orally active inhibitor",
-      "sha256": "5bb5c0a9c9a846480999f9b85e37f83510dcac6deee8063aa756de6c869c58a1"
-    },
     "study/74s/sentence/acf7af18b7c0d68fd422@acf7af18b7c0d68fd422b2bcceb0478c89bafa64d250ddf1c9a37ab3d00c6e5d": {
       "source": "Hazzard 8e",
       "locator": "p. 1144",
       "firstSix": "The selection of patients for CABG",
       "sha256": "a9d022493fc00a2b30505a06b323f9b8295e1f0828fd11df99b851d25b0772da"
     },
-    "study/74s/sentence/b1b55051be9768a01d84@b1b55051be9768a01d84d20e3c1eca1f6dc430687544c65a33f8f2b3bfe9464b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1136",
-      "firstSix": "Troponin 99th percentile of the URL",
-      "sha256": "4f4e36827cca4d57e5682abb5e4d0cede9d0247c1fe1f9848fbb22922bf579e0"
-    },
     "study/74s/sentence/b697efccef53630972f2@b697efccef53630972f2d297b23dbe683a01c82e720b3654c88195c4cd3b46f6": {
       "source": "Hazzard 8e",
       "locator": "p. 1140",
       "firstSix": "Given the increased bleeding risk oral",
       "sha256": "f5dcc830ce58b4464ee427a955f66870d65bd7909a4558f76e0243cdb2f943bf"
-    },
-    "study/74s/sentence/b7c838cf5afc20fd3da9@b7c838cf5afc20fd3da91a7da5fc5824d312c5d313e2cf55d9adc1bb0357f8bc": {
-      "source": "guidelines/PubMed-40897190-Rossello-2025-Lancet-beta-blockers-post-MI-mildly-reduced-EF-IPD-meta-analysis-abstract.txt",
-      "locator": "section: BACKGROUND",
-      "firstSix": "The effects of β-blocker therapy on",
-      "sha256": "28308618727a8d94496a86e76d1574fe48866f3bbbabdf293ba42c1bbcc1b04d"
     },
     "study/74s/sentence/bb99643494baf1b3f2bb@bb99643494baf1b3f2bbdf3e6be6490dffced3745749c51f6d8a0eff56b6b96b": {
       "source": "Hazzard 8e",
@@ -371032,24 +370564,6 @@
       "firstSix": "Dementia was found in one trial",
       "sha256": "db04ba90d470422a085042b64d62dff95ce9486b2a8f81c5fd4664a43fd22361"
     },
-    "study/74s/sentence/d081e549b5e1ef3a829f@d081e549b5e1ef3a829fbc9e703cdc5420211ce529b9125514b6809913912112": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1136",
-      "firstSix": "Troponin 99th percentile of the URL",
-      "sha256": "4f4e36827cca4d57e5682abb5e4d0cede9d0247c1fe1f9848fbb22922bf579e0"
-    },
-    "study/74s/sentence/d1de46d7bf94a3704e61@d1de46d7bf94a3704e6138710af911541da22b64348de16e61ddadddbee15afc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "There is likely a role for",
-      "sha256": "8747afe667e8b68264a42975502a8ecce6b25e39d46390b71c5761f06712d48a"
-    },
-    "study/74s/sentence/de75239b4df48a8edeb8@de75239b4df48a8edeb823d9757b77e26d7a76e8d8a09d0ae58b52101cd15683": {
-      "source": "Harrison 22e",
-      "locator": "p. 944",
-      "firstSix": "Clopidogrel-treated patients who are homozygous for",
-      "sha256": "919b94eb1d96e222e8bf33c6629284c06b3092c786d6ea97672c336cc2e521f4"
-    },
     "study/74s/sentence/e1391b4326ef7bb16c6a@e1391b4326ef7bb16c6ab4120ff9af9edd1efbaa253ccd8cd691278e33075a12": {
       "source": "Hazzard 8e",
       "locator": "p. 1147",
@@ -371074,12 +370588,6 @@
       "firstSix": "For example increased calcification of the",
       "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
     },
-    "study/74s/sentence/e9e97d106ee38c0c594c@e9e97d106ee38c0c594cad82d548f0cbe44e079e7659127656011ba52eb9f6ba": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "I A For frail older patients",
-      "sha256": "e0153e029928fad0c58ce4c2dc9b19d7fa031184f1489577cd48e7d97ba52b73"
-    },
     "study/74s/sentence/ecef34ac3e92aacf1560@ecef34ac3e92aacf1560edd1c843ac5088f22daff85f68701c77c95ac88a62e2": {
       "source": "Hazzard 8e",
       "locator": "p. 1135",
@@ -371103,12 +370611,6 @@
       "locator": "p. 1136",
       "firstSix": "The prevalence of angina increases with",
       "sha256": "7f8cd341a392bef026e9823da18fd57b21c42670137b90dc08ca27b464535fa1"
-    },
-    "study/74s/sentence/f74dcd157a11d9226129@f74dcd157a11d922612972090873def4f546e4073267ad01f6095709b0a587a8": {
-      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
-      "locator": "PDF p. 65",
-      "firstSix": "For patients who experience a second",
-      "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
     },
     "study/74s/sentence/ff6a2006de428bb6af82@ff6a2006de428bb6af820868b5ce7d16ac0b0e3ce3583807d3722b18d05424cb": {
       "source": "subspecialty/2024a_paper.pdf",
@@ -594034,6 +593536,2806 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/74s/sentence/54809c04a2fbf9461728@54809c04a2fbf946172888da5901ca5af59b473cb64fc43509905e7d8fc55963": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "From the Global Registry of Acute",
+      "sha256": "e72c51395f7409ca58a8498adf7ce95ab085e1b1b8f076e37187c3a36441d6cf"
+    },
+    "question/mcq-ac73d9abee3cf7cd64d43860/trap@deb5ab9d7b4797079c13250448717d55d2e2895ce14c8616de9a35c97b31f475": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In older adults the benefit-risk discussion",
+      "sha256": "b4e571878b8867bc8a9fac55e962dfbdb4325530d79b23db2773145266edb3fb"
+    },
+    "study/74s/row/533988e23246e2ba26e5@eb2c26325dea6f8f147296275d9fd866de97486dc76b0a95b63416917a9a2983": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Furthermore the guideline states that it",
+      "sha256": "23759b28c860ee7f754ea3f3d1ee2a6dc4fdf39b357c2675ba6ca53b75b1dd8c"
+    },
+    "study/74s/sentence/6fdf75b8f2e2079bc34b@6fdf75b8f2e2079bc34b90d074beda931bd239cd50e40a07719e17eb4c314015": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/sentence/9b552495ef85ce4d1151@9b552495ef85ce4d1151402250da54955b92fd4a215d103838eec2ccb32c8f68": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "I C Selection of antianginal medication",
+      "sha256": "975bab4fde102d630005c117acab95da4c16c751f980f072fa91ee051ae58e12"
+    },
+    "study/74s/sentence/f7e7fa2c5d04764e1f80@f7e7fa2c5d04764e1f80398e504ccb2644007c4d118e5dd8e33dde6d4dfdac13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "The decline in cholesterol levels observed",
+      "sha256": "ed386b161479718acb71e87cf3f8f6979f90d1d684af6ce50df93a179b0fc650",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1134",
+          "firstSix": "Lower cholesterol levels in adults 75",
+          "sha256": "ca01467eb01faf06a3cc2ca3c14856058cf6f362a502992d490d9441529cbcfb"
+        }
+      ]
+    },
+    "study/74s/sentence/a161d7082521dfa106a6@a161d7082521dfa106a616b2d221b5867ffaff08faa03590f48e9d41350cbf9c": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "בן86 ברקע יתר לחץ דם ועישון",
+      "sha256": "2155705dbdcee502ae2b5270656195f7dad5ea4243455d1b1ac1df536bc39b07",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "A meta-analysis of data from patients",
+          "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
+        }
+      ]
+    },
+    "study/74s/row/533988e23246e2ba26e5@05e709854e7cdb0b6f3a80e30bc824542d433f892ae67a7c85d3938e2c87db37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/sentence/f8a1955b521c5c113854@f8a1955b521c5c113854521f0a1430ae3e2b8ce2677a648be5829fd9ebcc8c26": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "In such cases recording wire-based intracoronary",
+      "sha256": "c6c700a082e897928734feec8cd0a9c61c598b01096d16512fb9062959f7aa86",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1144",
+          "firstSix": "The use of fractional flow reserve",
+          "sha256": "fab62c8de173250ccb16d449cec552f268c33d0f0d11e4b7152d36088ddea0eb"
+        }
+      ]
+    },
+    "study/74s/sentence/15d5ff36a34b8e642e54@15d5ff36a34b8e642e540852cd53cd90e27d206cfba6317997c31bada311a8c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "For example clinicians may interpret a",
+      "sha256": "dc5df83fda05e0ab431beda7e9ddb34d8919ee48f9aaa197a60a59055062f780"
+    },
+    "study/74s/sentence/27eb70fff104d5a851fb@27eb70fff104d5a851fb6d0d1bcf66b3873ba8630d2929d07737c4f72b7b41b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Obtaining a baseline ECG is also",
+      "sha256": "07338b344dc4aa12151b1c7f636a57b92d87d9ba79a59a59375b5f068b5f39fe"
+    },
+    "study/74s/row/def46a37d9f24b9bc3e3@d2131e483a5d3efb640e5f9aed66e8e1285c4e5146164d980a12cd328899faa4": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "atrioventricular conduction disorders 554 and should",
+      "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90"
+    },
+    "study/74s/sentence/8e3cbbbea98bba8df31a@8e3cbbbea98bba8df31af239abeb9ee4f7f58889eab62e0cb967a014f63b6be5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "If however the findings are related",
+      "sha256": "8f7b854a2e90b327c05e13710dc01bb7dea3f149a44bf8b4e976dee7ca0ebbb6"
+    },
+    "study/74s/sentence/3a3e2247900f126af777@3a3e2247900f126af777735c1c46bd8b31d04432352521bd10c3b785c597fb5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Revascularization does continue to provide important",
+      "sha256": "47582a75b271b40ef0895792b9dd2a630b95282228fb0b10fb2f2f75f8567541"
+    },
+    "study/74s/sentence/4be810c00fddc1e23169@4be810c00fddc1e231695e4a55836f89ed155722f67f471e31897c1fac16c73e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In summary if symptoms can be",
+      "sha256": "f11aaccb45f28939b40bee79ccb068d96828717ed8d12cea8d3f724087b635aa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "This is a helpful clarification particularly",
+          "sha256": "7a3bb74b8f908d49f7a2ecf5d070a6825d3acf5a2639149665f9e5eece910b6e"
+        }
+      ]
+    },
+    "study/74s/sentence/e428a59ce3f6e0878b71@e428a59ce3f6e0878b71eb22560b2308565055c12152b5742eb6f3338944fd7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "In an open-label randomized controlled trial",
+      "sha256": "eeb70cbd8a111208ebc23933c667110ca1ece2a823ca68a22698c1bcbf0a1c77"
+    },
+    "study/74s/row/691de67637768fa4be0a@9c7322a3f1e77f5a1a7504e3dabe407a6db4fa298d7d058be2fbb2b6f3cb2f68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Long-term benefits from β-blockers include management",
+      "sha256": "95abe455021269c8547422e4ee377414a5bfefd17410d41db857acc62cf50296",
+      "also": [
+        {
+          "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+          "locator": "PDF p. 54",
+          "firstSix": "Angiotensin-converting enzyme inhibitors ACE-Is can reduce",
+          "sha256": "5fb207b0a063e929f50a8821cd202a1063647e4d736c3927c1f08781d5878f3f"
+        }
+      ]
+    },
+    "study/74s/sentence/2849918094eaf6c0ddbf@2849918094eaf6c0ddbf6b58e6472f6dc0153b1bd4a23d4657cd4c89a2b5fd71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "For example clinicians may interpret a",
+      "sha256": "dc5df83fda05e0ab431beda7e9ddb34d8919ee48f9aaa197a60a59055062f780",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Negative 16 Lipids 75 80",
+          "sha256": "b457228bf1075ebd3af02dd062c7bc597d1ebc00538bdae0ae58fbebcb462263"
+        }
+      ]
+    },
+    "study/74s/sentence/f7dd27459a7f454317ed@f7dd27459a7f454317ed18ab77cef7f89fa7079f29895b019d44f7a5cd9dd35e": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "בת89 לאחר אוטם והכנסת תומכן ג",
+      "sha256": "552ed4a6864364a92b11337593c70912f7a5442d44a54b8f9981d44ccef421bb",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "בן75 עם סוכרת מאוזנת ד",
+          "sha256": "2291c41a88afeea297704cfa1e1f73ce5bbe92b7679888d2ecee24e928d74ec5"
+        },
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "בת79 עםPVD",
+          "sha256": "986ada574be35c37a851afadac18c6ca4f5780203a1a59415a698f911d780a63"
+        }
+      ]
+    },
+    "study/74s/sentence/f81eda87df6f43236026@f81eda87df6f43236026a3ae4f13ae4d7ec0b21b45bef28942fc4d7f320204e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "After 5 years treated patients had",
+      "sha256": "58f0cad60e60c577cf9891842a226ab914a2aff1e5338af0b714257d9b6903d4"
+    },
+    "study/74s/row/43f4c7f528ac65562cd8@7b9ab98af6098a4e88f79e463f09dd4b2ac4abaeb6653986fdcebcd882907cb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
+      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "Current guidelines suggest consideration of ACE",
+          "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "When used in older patients one",
+          "sha256": "7dc7bd2407b9d2dbc0e4630d43d6340cbc2e7102932f7446938fda5cf5a62b54"
+        }
+      ]
+    },
+    "study/74s/sentence/e80e49ba0e7e71639db0@e80e49ba0e7e71639db01ae0f71020085a190d6fb22980c2e4b8eb94e87ef4b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "A retrospective study demonstrated that approximately",
+      "sha256": "d951f67291aefd67dafebc06bb47b6762838f05f0fb57af861ddfc77fcdd04e6"
+    },
+    "study/74s/row/f8f58c3ce4ccae37ffb2@2aba77d5fc7da5bce97d63bbe0d80f287279a355c46dcce16bb7ef29e35cbebe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Older patients with an intermediate pretest",
+      "sha256": "d4de47feb7d7c497cc27f81308b93c4329f0399932b1d5d92e055ff27d589ad0"
+    },
+    "study/74s/row/77d496a5b2df1f44c9d3@77d496a5b2df1f44c9d32ca2d1aa0a43a5f019a53f7d57dea808b1eb1cb0d511": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "For these reasons older patients with",
+      "sha256": "e9d498c2d9c9cc17c871432ef49208164eea0ecda2de506975b0caa4c599ad56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1137",
+          "firstSix": "Older patients with an intermediate pretest",
+          "sha256": "d4de47feb7d7c497cc27f81308b93c4329f0399932b1d5d92e055ff27d589ad0"
+        }
+      ]
+    },
+    "question/mcq-8c6249eede6e862a64792745/opening@3c340f4adb14652b89a3d5eae1bd9e8a737ec6e418ca064d1ba31e6f8f3b0e7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "A meta-analysis of data from patients",
+      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is no question that for",
+          "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+        }
+      ]
+    },
+    "study/74s/sentence/181a6189f1ddd5c16859@181a6189f1ddd5c16859e5744b26150e31aae55fe0b4025e64bae8294849cb23": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Recommendation Table 7 Recommendations for fibrinolytic",
+      "sha256": "3361e20bad1e65e45f16bc9bf03b4d2c2e25ba69521a40a58f4ad17148c1ff16"
+    },
+    "question/mcq-8c6249eede6e862a64792745/current-practice@426496496452fd7e508932c2b2fc6f6fe2627fbe6b6b1246e2111388f0e1920a": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In adults aged 75 years with",
+      "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
+    },
+    "study/74s/sentence/e3f3a1a59c33e5f62059@e3f3a1a59c33e5f6205975d04c84bdc5468dee65bb399b54877b9df48229188f": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In older adults the benefit-risk discussion",
+      "sha256": "b4e571878b8867bc8a9fac55e962dfbdb4325530d79b23db2773145266edb3fb",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 74",
+          "firstSix": "In adults aged 75 years with",
+          "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
+        }
+      ]
+    },
+    "question/mcq-ac73d9abee3cf7cd64d43860/trap@026c3052f060681884ac9aab47756e0f1ba36bccdc5dd929998b558391a5779a": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In older adults the benefit-risk discussion",
+      "sha256": "b4e571878b8867bc8a9fac55e962dfbdb4325530d79b23db2773145266edb3fb",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 74",
+          "firstSix": "In adults aged 75 years with",
+          "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
+        }
+      ]
+    },
+    "study/74s/row/4577b9867f038a83b004@9bb6333182db06b003d852a82b677b1f772b5df4eaff9501c9046dc0b0da1ec4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "A meta-analysis of data from patients",
+      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
+    },
+    "study/74s/row/7f04ad0b09dc9e5a2afe@c75a410af494e413307607e088ae92918301915b3e614bd51dc29e74be17d6bb": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "For patients presenting after 12 h",
+      "sha256": "a3f9f6088180f74388b5be74689ff8a637b82f78356a0d360bf6edce8f44a804"
+    },
+    "study/74s/sentence/f9ac1d92c106d78d0a04@f9ac1d92c106d78d0a04ac6e46c751dc8eb22abf43b67ca3d9b717ea2dab740d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "In the latter focus on supply-demand",
+      "sha256": "54a3151dd3f70c8f961f6c12499c6dfdb343d4d344f1dcfae77d3e5617bb7e96",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "These type 2 MIs occur in",
+          "sha256": "0b59f48e426bcbc07f7592ffe192d1a4b0726415183be937042aba76b7b6fc7a"
+        }
+      ]
+    },
+    "study/74s/sentence/7fd3fd280467da462b9a@7fd3fd280467da462b9a75116bc5cdd9731592a2eb246d8c0c59f3d6d63114fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "Yes MPI or echo w exercise",
+      "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Guidelines advise against repeat testing within",
+          "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "There is no need to repeat",
+          "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/3@1381897febd9c8043715bbdca34b09f7f4c73f735864400fded5fd10e9ce62d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "Yes MPI or echo w exercise",
+      "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0"
+    },
+    "study/74s/sentence/8a024a5c5356f9f12d81@8a024a5c5356f9f12d8103f61ec82969fad9160cbe1b6356c5d0018747ece43e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Negative 63",
+      "sha256": "0ae72aedcea8a4ddd8d52c2d6ee40ecdb592d9d0823e6cfdf1520da9fb5e65c7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Positive 92",
+          "sha256": "6385e7fece45fc4bc72050618407a176c9fda30f01e0f0444b41f536c9582e33"
+        }
+      ]
+    },
+    "study/74s/sentence/76f7ffc104c6bbf581b1@76f7ffc104c6bbf581b1a7c6a17b6b59b1f9f126eab1d8776897d9b2ccd9fb9a": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 84",
+      "firstSix": "For CCS patients requiring OAC and",
+      "sha256": "62527a7df19ef9175e4f293b0d9c90f5fcd3f3d5abf5928e30cdc27a382956ec"
+    },
+    "study/74s/sentence/f591d4a4f067affe2c0c@f591d4a4f067affe2c0c3dc0eec433525acb4cd000cbdaa58982e3cc50512aa7": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "For patients who experience a second",
+      "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
+    },
+    "study/74s/row/8b4229097c9642e4728c@2bcfa0b0d880e8a797b3b318ed308257818bcc40865de194ce552cf7a3e868d5": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "For patients who experience a second",
+      "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@e4118abaab72007586d54bba1c5ecef02e93a6bb311b3156434bb329acef14c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "Yes MPI or echo w exercise",
+      "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0"
+    },
+    "study/74s/sentence/c5045ba0049a4004e41d@c5045ba0049a4004e41dd74507394b2ef0aae1241cb8fb351fbed59be5c765b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "The distinction between a type 1",
+      "sha256": "3e070b26d4c5a374c0367c4453dc15254f6072c3ea3e93b7788fc77ffd3ad020",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "In the latter focus on supply-demand",
+          "sha256": "54a3151dd3f70c8f961f6c12499c6dfdb343d4d344f1dcfae77d3e5617bb7e96"
+        }
+      ]
+    },
+    "study/74s/sentence/27153f148b890f796a4f@27153f148b890f796a4f14f54b26ded223aa57b28b505da64e9b437054164748": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "However a major shift in the",
+      "sha256": "10eac199218db10ac67d4df8346371400725e2a550f2a585d9b97cd66fc0c8aa"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/3@967a41be572ba272f5776af171bcc6fb1e47aa7616f1d7188350e1a8f14e6bde": {
+      "source": "guidelines/PubMed-40897190-Rossello-2025-Lancet-beta-blockers-post-MI-mildly-reduced-EF-IPD-meta-analysis-abstract.txt",
+      "locator": "section: BACKGROUND",
+      "firstSix": "The effects of β-blocker therapy on",
+      "sha256": "28308618727a8d94496a86e76d1574fe48866f3bbbabdf293ba42c1bbcc1b04d",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40897190-Rossello-2025-Lancet-beta-blockers-post-MI-mildly-reduced-EF-IPD-meta-analysis-abstract.txt",
+          "locator": "section: INTERPRETATION",
+          "firstSix": "In patients with acute myocardial infarction",
+          "sha256": "f240b11ca82fdc52675691dd17aafabf260b54b6cea2c3293f6350557395921e"
+        }
+      ]
+    },
+    "study/74s/sentence/0399eca723a5c4859816@0399eca723a5c4859816f07cd4582e57023930b3955e9e4c00092d3c0f11256a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "The Antithrombotic Trialists Collaboration which performed",
+      "sha256": "a564f9dc287f2049a4f10a0b44d4936c6ff3934f5751696744d9108a9fd5e070",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Thus 81 mg of aspirin is",
+          "sha256": "eca910a07ed0b757f557db1f9ea22b8d0923b9161207d73c2c6bccddc05f0b7f"
+        }
+      ]
+    },
+    "question/mcq-8c6249eede6e862a64792745/option/0@8e36f57f1f7824eea23d34d8cc4dcb0d9746033bf7898647fdee230ff28c09f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/sentence/26d42a8b3c386f006806@26d42a8b3c386f006806a37675b03e43d86d33eae4604377a7e0bb57b4354f6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+          "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243"
+        },
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Documented ASCVD includes previous ACS MI",
+          "sha256": "b730cd32a0a507fa7a0ade30017ddd61fc9afcd89061b8ac1ec11a04be60adbe"
+        }
+      ]
+    },
+    "study/74s/sentence/6d0a1039aded02fe5225@6d0a1039aded02fe5225e469c8b99a20505b931c1c50bccb10322a652d80abe8": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 84",
+      "firstSix": "For CCS patients requiring OAC and",
+      "sha256": "62527a7df19ef9175e4f293b0d9c90f5fcd3f3d5abf5928e30cdc27a382956ec"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/opening@8d8b62f1f40630d03aa7427470a815390e4f794d04fbb0b15488c63c2a42bc0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Current guidelines suggest consideration of ACE",
+      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1147",
+          "firstSix": "For example increased calcification of the",
+          "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
+        }
+      ]
+    },
+    "study/74s/row/533988e23246e2ba26e5@b0e0ed10137985930b8e5409696ae1d13b6cffc42367ee053daae84669f89032": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Documented ASCVD includes previous ACS MI",
+      "sha256": "b730cd32a0a507fa7a0ade30017ddd61fc9afcd89061b8ac1ec11a04be60adbe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is no question that for",
+          "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+        }
+      ]
+    },
+    "study/74s/sentence/03ff9b069eb3e531a6c5@03ff9b069eb3e531a6c57e0ed22ddefcda926fe9a958780bd8c76da3363acf58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "The cardiac examination may include signs",
+      "sha256": "ece9a9d1567fe40a9908e1a93ceb2c46c707f752f7ecc8b9046067dc8d103169"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/0@52fffd85cf2ca791503fd501228744a713da995344dcd9cd4dd35040f2f4e690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Current guidelines suggest consideration of ACE",
+      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+    },
+    "study/74s/sentence/189a93514252fa234a27@189a93514252fa234a277bcc7ddd11c9af80965e82a2f12fe7e8a40bd2871f3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "Other risk factors such as early",
+      "sha256": "34efb339acc0949070c4736de64ec2dee26a6ac5a7b79236778838891b108df7"
+    },
+    "question/mcq-8c6249eede6e862a64792745/trap@05278d8f6bd1f2d8305a9dea9543d98b4d0b7b0e5b470a8f0001bfc949cc739e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/sentence/aaa47c739d3014ea3575@aaa47c739d3014ea3575d3782f5e44abaea6ba17ccac1a860e88f35a37a8bc7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Troponin 99th percentile of the URL",
+      "sha256": "4f4e36827cca4d57e5682abb5e4d0cede9d0247c1fe1f9848fbb22922bf579e0"
+    },
+    "study/74s/sentence/70b8c594fa5e1bba2bde@70b8c594fa5e1bba2bde88bdab0941f0db0d55ebe7f1189ae955e84b5e0df6c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "Patient Preferences Cardiac treatment plans need",
+      "sha256": "629ba9396b74d8ae9f242f1a60c73fb3ffd0549a9a995a9bff853f6739f4ca5c"
+    },
+    "study/74s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/74s/row/2e93e7fe8f8876b8d9d9@ac91d3ae8ca7e6386d013459af23c283e6474e886a8625d22fc3cee856b29951": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Summary of alternative antiplatelet strategies to",
+      "sha256": "e0356404d6e0dd3d62647f52d14970606966478dd8dff9d86717acda968032f3",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "For HBR patients aspirin or P2Y12",
+          "sha256": "0fd33930544d12e80f8814c86a8f7132291a18282513c694e38ed765c69ef7a8"
+        },
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "Long-term treatment By default DAPT consisting",
+          "sha256": "f827e86ca5618362bcee79c9b8a3277b04eb9f2e875f9030f17862c6fa1abf98"
+        }
+      ]
+    },
+    "study/74s/sentence/9fc0cae3bb5c37c679f9@9fc0cae3bb5c37c679f9bd001e4c5444cdbab51c06e5deb423ea124867a09352": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Recent randomized controlled trial data have",
+      "sha256": "028389b24707799abce454e547f296d4bb2e342f8a7f43e0659a9621d1167cf6"
+    },
+    "study/74s/row/4bab8b16e33068fbd56f@4bab8b16e33068fbd56f878bf9380006cb035208e222f2413278ed1fb6638992": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Table 6 Dose regimen of antiplatelet",
+      "sha256": "202b95e297878b384d7401fd03383a1ee280504b2118bd9a39abd2b9d3c4a9a9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Thus 81 mg of aspirin is",
+          "sha256": "eca910a07ed0b757f557db1f9ea22b8d0923b9161207d73c2c6bccddc05f0b7f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Aspirin dose continues to be debated",
+          "sha256": "4f6716517db94c51e9b32b3077703bfb676bf81719467502e07e5d0c77079180"
+        }
+      ]
+    },
+    "study/74s/sentence/66e3e645b948100e3b99@66e3e645b948100e3b99be3002fdb7a6fd225072dacb51731dadfe1f89f6b812": {
+      "source": "guidelines/PubMed-40897190-Rossello-2025-Lancet-beta-blockers-post-MI-mildly-reduced-EF-IPD-meta-analysis-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "In patients with acute myocardial infarction",
+      "sha256": "f240b11ca82fdc52675691dd17aafabf260b54b6cea2c3293f6350557395921e",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40897190-Rossello-2025-Lancet-beta-blockers-post-MI-mildly-reduced-EF-IPD-meta-analysis-abstract.txt",
+          "locator": "section: BACKGROUND",
+          "firstSix": "The effects of β-blocker therapy on",
+          "sha256": "28308618727a8d94496a86e76d1574fe48866f3bbbabdf293ba42c1bbcc1b04d"
+        }
+      ]
+    },
+    "study/74s/sentence/34e113df08646b5d013d@34e113df08646b5d013d0296cefc22c5f6cc7aba471c955786f827caf937c1f0": {
+      "source": "guidelines/PubMed-38587241-Yndigegn-2024-NEJM-REDUCE-AMI-beta-blockers-post-MI-preserved-EF-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Among patients with acute myocardial infarction",
+      "sha256": "e82e50ecb7fc8fa8fc0f9d2e9b71f48458b073cb70b3e4cf5ab544d30a5d056e"
+    },
+    "question/mcq-4832b2f7ac649b632574fcc1/current-practice@4027d0b2e70249e3c631c87e32f0d24627cd0145b7f8a1b4fba497175dfac972": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "CCTA is recommended in patients with",
+      "sha256": "0e539135d83fc325c6900f0163a5d2108de944127ebb7b50b1321d83ba05b52a"
+    },
+    "study/74s/sentence/f3676711ffc3e465d01b@f3676711ffc3e465d01bc7efa2296ba43bd4a2bfb052f79493aead5f37d67136": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Alternatively for patients who cannot exercise",
+      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "CT Angio קרדיאלי בבן70 עם שינויים",
+          "sha256": "471f25dd733ccb797a6cabca1c46b8c46a78000fd8a4eb3f2baa41172e8c440e"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/0@11f4b67eef7cffe1d8ced1fc7c287e6c7f9250335b36bb37931d913575b4ff06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Alternatively for patients who cannot exercise",
+      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
+    },
+    "study/74s/sentence/0bf51bf2a36bd39439a1@0bf51bf2a36bd39439a1737d12a75fadf26e81f6caa5af5720855fba6d16c8b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "Those patients with poor 4 METs",
+      "sha256": "a004a9c1d82945e219434c0b1cea8b0631bdceef7cfcb6a86c073bf4caed4ace"
+    },
+    "study/74s/sentence/63b3a24ec97d4d43fe25@63b3a24ec97d4d43fe25560d43b096b6f78248ef80c52baee63e66dc6cc206a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Thus β-blockers should be administered to",
+      "sha256": "a866ab35285beeaa81a880784b39f6b786f6b026a53131a0a422517c107d8da6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "Additionally a recent trial found that",
+          "sha256": "77fdeb548272e66169f22aa26609a9bdadbbbbfd2662648e258f870cae3e34d8"
+        }
+      ]
+    },
+    "study/74s/row/4bc0f486eb53be47b0e2@a135a591efbba02ef9ebc11a7204c5ecd81ed9ffb2558da671f35054bf6c4ea2": {
+      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Renal impairment see sections 4.4 and",
+      "sha256": "c8108e800d14cf61dbc7ab4193428b5b95c4225b743de896f10d25d3acbcff21"
+    },
+    "study/74s/row/089075bf8f969d1334a1@7c860762a4eb7515b5e684001d6d37f932e0c4fb465eb82e9465a2baab839e8a": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Prasugrel LD of 60 mg orally",
+      "sha256": "76f80e5c8a1ece139274f5adf27c6985df3df565c1f30ae5686f4fda5d358a50"
+    },
+    "study/74s/row/0ab82d7b3b4b9a6b976a@051fbe941a80dcafffe39cf0ac11eccf03cb49bb96edd55f9e85bd3419afcfe1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3251",
+      "firstSix": "In a large cardiovascular outcomes trial",
+      "sha256": "e09ea4a92a122fef3b254ab1a71f783627d8c7911c59205ef286a2c7e034279c"
+    },
+    "study/74s/sentence/ff3f37531641c6401256@ff3f37531641c6401256d52fec9b6c2efe8582fd9c53d674103b56aa7e7ef3c6": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "בשחרור הומלץ על טיפול ב ASPIRIN",
+      "sha256": "df65604706effd048b84722fcc021905a1ef16e1dc7bf94e6414e9e52c6b378c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "Current guidelines suggest consideration of ACE",
+          "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+        }
+      ]
+    },
+    "study/74s/sentence/f013c0dfd3e3a28c9aab@f013c0dfd3e3a28c9aab907e6888b01d4222b87ab2dd74f95f85b33de12a29eb": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 52",
+      "firstSix": "Proton pump inhibitors Antithrombotic therapy may",
+      "sha256": "dc9c7bec819c6fb01b7f6244cb15ef15606b34852bb486cfeb5b3136618819e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1324",
+          "firstSix": "Due to omeprazole and esomeprazole's competitive",
+          "sha256": "eccd96a7b15e74b918c95fd68f1d3093ffb0a7d410bf1c578fd034e2b09026d5"
+        }
+      ]
+    },
+    "study/74s/row/917b14e75e4fb5523710@917b14e75e4fb5523710b8596c6bfce2882c1896d230c6551c1bee8f2e634162": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "7 Ongoing beta blocker therapy is",
+      "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "Older patients are often vulnerable to",
+          "sha256": "8fa446e9c317ae85c97d62c62d1e06ed795a040fe249a2352aa8a228d4a38bf0"
+        }
+      ]
+    },
+    "study/74s/sentence/e0027680c7e1c5f1033e@e0027680c7e1c5f1033e5bc866f323dfe9b0b96eee296dc1fd49c68684c3eb8e": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "However a major shift in the",
+      "sha256": "10eac199218db10ac67d4df8346371400725e2a550f2a585d9b97cd66fc0c8aa",
+      "also": [
+        {
+          "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+          "locator": "section: Beta blockers",
+          "firstSix": "7 Ongoing beta blocker therapy is",
+          "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
+        }
+      ]
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/0@43c39d00c8d31707dce4491bb44a26e6a7fbc696350078ea5ab7efe4694d2a9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "For example increased calcification of the",
+      "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
+    },
+    "study/74s/row/0b4537e59a913c2ffe4f@8d20d9670db9cc29664168ac69f50aa9305dbafcc642fb9dc5e63d0acb6b1942": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Bivalirudin During PPCI 0.75 mg/kg i.v",
+      "sha256": "a6fb2bbf9321f6616db82579f5ca603d3121af975a3a5ac3981fad6dd80331f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "It has equivalent antithrombotic activity with",
+          "sha256": "8c970eb5fb2f9677f33ac94f111e69fe60ef1bd15dd5bc8695ef60a4afb2cc65"
+        }
+      ]
+    },
+    "study/74s/sentence/7f472b0f7c60648084dc@7f472b0f7c60648084dcfb736522e1b704fdc149453de5fd46e4187ac6f09e2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Exercise and lifestyle interventions should be",
+      "sha256": "dc2e9f488c9262f34e2913df9065b5a13a51bc9eccfcfe7d2fc18a0296ebaafe"
+    },
+    "study/74s/sentence/ea198648b35a1ddedd13@ea198648b35a1ddedd13dcf55e7f22321ba55c4fe977469b064fc6a0eb119283": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "However one recent study that compared",
+      "sha256": "8a8b4d42a1c6c689bf931c8e03bf5cbc5ce50d4ee2d5826773b6be1bf4736f93"
+    },
+    "study/74s/sentence/7e99d715847d06c87450@7e99d715847d06c87450a04c9ae3a2160aeda4bee2e3fd260dea97bbfdd7d079": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "While more advanced calcified plaques are",
+      "sha256": "430dc14387c5f0c4745ff626b8816980047dbaa7fe0cceac1b5de2f761a3a77e"
+    },
+    "study/74s/sentence/95f40f3b10b62c4cae6f@95f40f3b10b62c4cae6fa1e32c81ba172074ddda3efb72321741db03ec7e9919": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "The selection of patients for CABG",
+      "sha256": "a9d022493fc00a2b30505a06b323f9b8295e1f0828fd11df99b851d25b0772da"
+    },
+    "study/74s/sentence/5709f8f0de99a5de7736@5709f8f0de99a5de773635010d8563096102e6d0b9f07afc549e8f0b7e95283e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In the PROMISE trial functional testing",
+      "sha256": "b1267948dce7a478c81ef2db41961b8d7b1263409a8cb5eb22c5cc0287ff1ba3"
+    },
+    "study/74s/sentence/0ab8ce3d9e986be2cd61@0ab8ce3d9e986be2cd610a2fabeec0949348b908cbee528b807ac6262988a4e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "Coronary calcifications frequently noted on nongated",
+      "sha256": "074cb9d6ab559d0e6284aa0750cc532899be32bf71d22278b07d129968e7c44a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1136",
+          "firstSix": "and management of risk factors and/or",
+          "sha256": "1d3c94c6e4d49502db538da955de02900d76a866c9746228262d6606f74c9fc9"
+        }
+      ]
+    },
+    "study/74s/sentence/69144d8e5738c2797d9b@69144d8e5738c2797d9b2e6fa3391155744af4c7a5f1eb35047b38e2175c4ea9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "Consistent with recommendations from the Panel",
+      "sha256": "97f1a3c07866d1a699557ea1a47202cf367739ce26150f2b8f7629484a8c94d5"
+    },
+    "study/74s/row/e5215ef14c1e7633562d@e5215ef14c1e7633562d9bc75abe297e3646ceb2c8315791afe6b00f9568c9f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In older patients with baseline ECGs",
+      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2094",
+          "firstSix": "248 When the resting ECG is",
+          "sha256": "5a54b642daa7fd307dc70a3d7f72dd8ac94873d1786458dfb178911b0e4af19f"
+        }
+      ]
+    },
+    "study/74s/row/d641f8cca8c30512121d@d641f8cca8c30512121d68b3467d71e11c9fd8321230fa28de51e215ad284379": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "Yes MPI or echo w exercise",
+      "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "No Pharm stress Previous coronary revascularization",
+          "sha256": "5c8c6ac93de0fe7859765f6b0b765efb7fefbff1563b717583e4351b64f6f8f6"
+        }
+      ]
+    },
+    "study/74s/row/9b9656eff72aefe272bc@f9aaaa90b2b92a334845b1cff347280c5c7c55daf1d092619f2eff169cbf9a86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "When stress testing is indicated guidelines",
+      "sha256": "2551cc692b6e64f65a112d07a6709e9c705681e6e66cf48ec3a9efa81636c17b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "No Pharm stress Previous coronary revascularization",
+          "sha256": "5c8c6ac93de0fe7859765f6b0b765efb7fefbff1563b717583e4351b64f6f8f6"
+        }
+      ]
+    },
+    "study/74s/row/41f9d03b9a01ec70c6b7@41f9d03b9a01ec70c6b77d079f322b0db2793f31a6542cdd15248156d943d085": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Alternatively for patients who cannot exercise",
+      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
+    },
+    "study/74s/sentence/d5caea90296d9d3b54fe@d5caea90296d9d3b54fed1b724d8d6380ad5bf154fd18078b902a0f6bba6e713": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "However the risk to life remains",
+      "sha256": "ffa0852965a1b816393666480eb252af747ac917656a9adaebab6c463d245d39"
+    },
+    "study/74s/sentence/28dac95163a7cbb61c2d@28dac95163a7cbb61c2d377df1e24ae80b96b97f63b91a585565580748ad097e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "In general total cholesterol LDL-C and",
+      "sha256": "5ba716d845644216b47567e036c381f0e753195899304b66ad06e8be2ea84c1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1134",
+          "firstSix": "Changes in LDL-C are accelerated in",
+          "sha256": "00476255286aa093c808cea23f32d3f5d5b46ddc1002d2a71c7e92c60c1c489f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1134",
+          "firstSix": "Beyond the seventh and eighth decades",
+          "sha256": "b13e70aabc2827650db4671720dcdfd3e1d7ea1318ffc31250bb4099ce4dfb64"
+        }
+      ]
+    },
+    "study/74s/sentence/e1f7add1630a6d3887b0@e1f7add1630a6d3887b0e3e582411bd5c8ffcfe0626cb93e21ce2be882c6dea2": {
+      "source": "guidelines/PubMed-32334703-Gimbel-2020-Lancet-POPular-AGE-abstract.xml",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "In patients aged 70 years or",
+      "sha256": "2f9a1e89c34eb33103ffa641fb09ef931365815487e87a947f72e325e547062a",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "Thrombolysis In Myocardial Infarction 38 TRITON-TIMI",
+          "sha256": "2627a2ea757a5ac9602f8ffe766209e41b412a4dbc9483d3b50869e0f42d8312"
+        }
+      ]
+    },
+    "study/74s/row/4760a7f7f0cdacb22106@e98e6bd3d80e9f8905b38c2e6dfbf51ba81eba8df993fbb2dd9938bd7f5f2c56": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Avoid if CrCl 20 mL/min",
+      "sha256": "56f92edb538388f80c795df70b67f5184c579646325d464ce03fd246aa5eab1f"
+    },
+    "study/74s/row/0b4537e59a913c2ffe4f@727853ca9d658f12f5653374b3bc3d44166256decc5aeefe9bd732bd619e1736": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "In patients whose CrCl is below",
+      "sha256": "3ee4c549545ba67c3e72f57faafa767d8a9baec67101bebed76cb972cc06fa66"
+    },
+    "study/74s/row/fe9817671df3aae64ad3@dcdc9b2dbf8a73913ca8feeb140d13771161632a291ee80d46a8d77b179e31e5": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Clopidogrel LD of 300 600 mg",
+      "sha256": "e9fe3c93a5e365145d99317bccfd3c045e51f89a654b4da0d05eeb9d6ea2137f",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32334703-Gimbel-2020-Lancet-POPular-AGE-abstract.xml",
+          "locator": "section: INTERPRETATION",
+          "firstSix": "In patients aged 70 years or",
+          "sha256": "2f9a1e89c34eb33103ffa641fb09ef931365815487e87a947f72e325e547062a"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@0cfe202dc1f5a65564f1dbde8dc0f12e5a919d4de8de5f42cd79187350720b85": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Exercise ECG testing has a lower",
+      "sha256": "3d2c8a8960e58dd43b1cfe19be9263a422ee5d18dc21b58fdcdc5fdf7b9042a2"
+    },
+    "study/74s/sentence/7f2cccf82a06715eb094@7f2cccf82a06715eb09487b671897332895bc2e50ca1b1cc039231d572738b60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "In-hospital mortality following an MI also",
+      "sha256": "bdc8661f08fb5730d9d60c614189d7b6dc7d5608623b374cbf60ca3fa01ab488"
+    },
+    "study/74s/sentence/ef95417a54c599bab752@ef95417a54c599bab752996a1417650a4e479ba5d61e6fd5d8c30395042cf120": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Patients with DM without target organ",
+      "sha256": "ac047ab946a5f327a074de0b465a77340e07cafd31d1e91655a5ad6184dd5004"
+    },
+    "study/74s/row/80746430a9ac9175abfa@80746430a9ac9175abfa84ac86a84f72d7a90434e9cd28c361afb79f98e18674": {
+      "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+      "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243"
+    },
+    "study/74s/sentence/87403d630d7408407f22@87403d630d7408407f2251ff1b50678a5124b4d787f4d7f3f1564422c124978b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "ASCEND demonstrated that low-dose aspirin reduced",
+      "sha256": "326dc702eb18acdfbb7cc29d4d81963c793deee77a6e643ea6c5ae17c96aeaa2"
+    },
+    "study/74s/sentence/ae5f555720cb84325414@ae5f555720cb843254145c6e103db6fc42430551cf9ca6f7f40f60e9038d3c65": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "In general a crossover between anticoagulants",
+      "sha256": "76fb5b7ea75d1b0ae902518cc2a71847f49081346136cb52799f6b61b7f0b83a"
+    },
+    "study/74s/sentence/375aea374164942bebbd@375aea374164942bebbd16a6c0dc0ff1c26c6455b437ef470525c8d82a83c62a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "However one recent study that compared",
+      "sha256": "8a8b4d42a1c6c689bf931c8e03bf5cbc5ce50d4ee2d5826773b6be1bf4736f93"
+    },
+    "study/74s/sentence/747ab19ef1a11251d552@747ab19ef1a11251d552587ed0c4275d824eebba6e926fc80c9b34e26c290086": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Table 6 Dose regimen of antiplatelet",
+      "sha256": "202b95e297878b384d7401fd03383a1ee280504b2118bd9a39abd2b9d3c4a9a9"
+    },
+    "study/74s/sentence/c8c1cee42e73c9b40f69@c8c1cee42e73c9b40f69851c93aaeb6a5e2983b82274108858cf6726ba7137e9": {
+      "source": "guidelines/AHA-ASA-2026-Prabhakaran-guideline-early-management-acute-ischemic-stroke-STR0000000000000513-prepublication-pdf-strokemanual-copy.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Treatment of AIS in Adults IVT",
+      "sha256": "817d81cf435fde2a5e96f4c4ef1b39ca943b175a644bef9e978adeb05564f5b2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1146",
+          "firstSix": "Data from the Fibrinolytic Therapy Trialists",
+          "sha256": "1468f3510b6694cb27ee190cf3a96d79b4ee52b12a61106caeea92e23df172bc"
+        }
+      ]
+    },
+    "study/74s/sentence/584ba7f95946ce3d1597@584ba7f95946ce3d15971af8d07d04c6a10bcbc1e919d414159dc7f0beaf9ac6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "Thus the use of DES is",
+      "sha256": "6ff2f7504daf0b021f8c74121dbcfe58092ef28cb64752b40146e9e832b29e93",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1147",
+          "firstSix": "In another single-blind randomized trial of",
+          "sha256": "3d7415155f41d8908fdc5ea98daf7848e408d08c5509c91e2d2246179ddde531"
+        }
+      ]
+    },
+    "study/74s/sentence/a09e837a52a90a67da83@a09e837a52a90a67da837724be49e7ad565c6f58d10e714ecfe4573bfc4ae130": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "I C Selection of antianginal medication",
+      "sha256": "975bab4fde102d630005c117acab95da4c16c751f980f072fa91ee051ae58e12"
+    },
+    "study/74s/sentence/aa4a9a875bc87447175f@aa4a9a875bc87447175f31ee8c753f9ddd688c6768299c20bf682fc42f493e01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "For example increased calcification of the",
+      "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
+    },
+    "study/74s/sentence/810f61a33913a0ad4101@810f61a33913a0ad4101542268377045c3e4a0006a4462d9d8f257c3eccb11fc": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "In these patients fondaparinux therapy is",
+      "sha256": "804111cabbf11cbf5b11a98359ced0c23bee76ed742a3cfd7ec338fc50020f71"
+    },
+    "study/74s/sentence/0595406b327a915c4fc0@0595406b327a915c4fc0fa8c3003e20a3f552a504437206ab49b4b720cc8a586": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "CATHETERIZATION AND REVASCULARIZATION Unstable Angina or",
+      "sha256": "f96fe45afb951d55faf983b59b5ae01dcd61fc47de0e3f2c421d59484bfbf9ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "Current guidelines suggest consideration of ACE",
+          "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+        }
+      ]
+    },
+    "study/74s/sentence/3ec4bfe02ffe13192fb5@3ec4bfe02ffe13192fb5b5b6f2dda371a32c27851f91d06b597a49f8098970e0": {
+      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "For treatment of acute STEMI in",
+      "sha256": "7a175765531a038cad33edc92998acbd6efa53940569e4e9ab83c9aed90832ee"
+    },
+    "study/74s/sentence/ef5382590b193b58e34a@ef5382590b193b58e34a24f9643218b373f7c76eb6c09d195e5eb561d1708a1a": {
+      "source": "basic/2024-09/questions.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Aspirin Enoxaparin Fondaparinux Arixtra 102",
+      "sha256": "b2d2aac2c8657f6cf9f62cd2359425b7e81f4c01c121e7119590933ddd57257f",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 39",
+          "firstSix": "and an MD of 75 100",
+          "sha256": "9ac85770c4554486e683682fed8cd20207c5bbe9338751b5e8d92737dae1c752"
+        }
+      ]
+    },
+    "study/74s/row/4bc0f486eb53be47b0e2@ab7b9e33c9d8ff2764d8a88bc62f6aff489e18f706a9929fa4ae6e1cba151c3a": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Enoxaparin Initial treatment for treatment of",
+      "sha256": "01cd8bc2303c79db235078b8d74b3ccf0ddab55c52121fd8774f487e08eb1349",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "In patients whose CrCl is below",
+          "sha256": "a112ea53784b42f455795fcd5c5cbb5a3012a90d1d9ab239e11f8cf725dfe2b7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2110",
+          "firstSix": "or 1 mg/kg subcutaneous every 12",
+          "sha256": "db3aa5e6aa7c45efd44cb2583119cb352e5b70c8964c64cf52a512434d0b4b7b"
+        }
+      ]
+    },
+    "study/74s/sentence/f4eb4a8eb56b9612019f@f4eb4a8eb56b9612019fd36f3cbaf1bb021442842b37b5dcb748767a281627e6": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אקו לב במאמץ בבן72 שעבר צנתור",
+      "sha256": "f8768a00a525f8d42f6ae98afc480c2179a1367c7cb8e567f52f556b8082d641",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Guidelines advise against repeat testing within",
+          "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+        }
+      ]
+    },
+    "study/74s/sentence/1379e5a27cf0bbc06e70@1379e5a27cf0bbc06e7053453483f667e9f3a56ea81de9892b994def7da28681": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Multisystem Atrophy 55 בת 81 הולכת",
+      "sha256": "9994991f1980bf4c50e45cb815442b2336bdc9ae3829c186403fcec68d86a921"
+    },
+    "study/74s/sentence/30e01f5277a76ede36ee@30e01f5277a76ede36eec776cede7d29bb08d5c82eb08b95147ee8b42b19c93e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Clopidogrel a thienopyridine that inhibits ADPdependent",
+      "sha256": "c66307102fdd8610939287a89334a445def61592826f42db926766da59a77b6a"
+    },
+    "study/74s/sentence/50050750585bc72eaa2c@50050750585bc72eaa2c2ab9a22e0eb2f3b03803ab07bd8f587b14d1d02e285c": {
+      "source": "basic/2024-09/questions.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן85 ברקע סוכרת ויתר לחץ דם",
+      "sha256": "34b03f1f37ea80808b19a35487e06edbc540abfa479c589c4a7f7b6959e3b4d0",
+      "also": [
+        {
+          "source": "basic/2024-09/questions.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Aspirin Heparin Ticagrelor Brilinta ב",
+          "sha256": "0e587ab7380d8c7c4d95ee354a39d7f679c6dd3ba085ca6c1fed5ef71662ee1f"
+        },
+        {
+          "source": "basic/2024-09/questions.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Aspirin Enoxaparin Clopidogrel Plavix ג",
+          "sha256": "685d1b5eae8639ec335c819d11de67450455c3c27ca4453616098e372a772c4a"
+        }
+      ]
+    },
+    "study/74s/sentence/4f3d3e33e6b3bde14971@4f3d3e33e6b3bde1497138d4da29e0f7696cadf07b98a193ca14f8b3a2314d75": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "ארבעה מטופלים עצמאיים בתפקודם ושמורים קוגניטיבית",
+      "sha256": "316b0bbc1166e43d1092aa784fff2b0482f9bb2c10acb961a52128985a771ebe"
+    },
+    "study/74s/sentence/a28b7483a3084361cc62@a28b7483a3084361cc62054b46741b242de86ff8bd6bf1f5ef6a8597c616d902": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "טיפול ב ASPIRIN במינון נמוך למניעה",
+      "sha256": "f77d0a202e45817999a7366886e9809b13cf1a96da604ef3746fb59f5db89c05",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "ASCEND demonstrated that low-dose aspirin reduced",
+          "sha256": "326dc702eb18acdfbb7cc29d4d81963c793deee77a6e643ea6c5ae17c96aeaa2"
+        }
+      ]
+    },
+    "study/74s/sentence/ccd328db8d27bb6b115c@ccd328db8d27bb6b115cf28378e8827548b9db87ce1bc12b8e19fe1200c890be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "There is no upper age limit",
+      "sha256": "87528e824546bcad61ee6bef73baa4c761c4a27d6cd199c468c090fdd8c2a75b"
+    },
+    "study/74s/sentence/0c5a2eff188621087ad3@0c5a2eff188621087ad360d9ae45f6c55804cae0816791b0be4c64906be373da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "For instance a frail older person",
+      "sha256": "0976d61bdae32d0f3db616bbebd3c1200339b9b90d0a391eb151b25f313d59f8"
+    },
+    "study/74s/sentence/c5b50953d6d683ed756b@c5b50953d6d683ed756bf3ea2d68c455df0649862a09fe661be401e9a19ca049": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "An overview of the major thrombolytic",
+      "sha256": "72e393f9e86ed134194ac3fb7466a32c9affe1fa518625e7da12d72b8d7f5d4d"
+    },
+    "study/74s/sentence/5438134c9505522a7257@5438134c9505522a72570e1137d7877a81def211eb9c5db427f92d2dfff6c352": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Patients with new progressive or refractory",
+      "sha256": "e3b426a2f9713a9b2d81127663cc292511d93f4dc8a108199d8437be142582b5"
+    },
+    "study/74s/sentence/a55d288c5738b7be2fc4@a55d288c5738b7be2fc41670a9f2e7d7324e0c31093f48f531edf786e7c6bab3": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "IIa C Patients with STEMI Enoxaparin",
+      "sha256": "32bc9401ac3038ce5a46bdbee55bab1599557787132c62c7c74adceb3095abbd",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "NSTE-ACS patients who do not undergo",
+          "sha256": "e42de656ae3e7eb90c0661e51f5528db3909e2ee0c9c5de86e82bf709e793a75"
+        }
+      ]
+    },
+    "study/74s/row/4760a7f7f0cdacb22106@c6a555369e99eefbe34e256f1a16beb77c9f9532c255945979c6b4077e6bbca9": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Fondaparinux Initial treatment 2.5 mg/d subcutaneously",
+      "sha256": "55c8d31dea7cbcd0a98575f8fef4eae1badb7599911d36912e3899258381843d",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Enoxaparin and bivalirudin should be considered",
+          "sha256": "226fa5281beb2d3a1306b815d69c920e1b14fa85a79861c4b369a0c6de8df5c2"
+        }
+      ]
+    },
+    "study/74s/sentence/761b238fb1448c1aae13@761b238fb1448c1aae139e98c6a9613fb5c58f13408de057ff3b1f252d4e2bd6": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "I C Selection of antianginal medication",
+      "sha256": "975bab4fde102d630005c117acab95da4c16c751f980f072fa91ee051ae58e12"
+    },
+    "study/74s/sentence/679fbb72804727049452@679fbb728047270494528ac28d580eb51f62d873c0bb45a7bdf812b89f503fa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "In fact hearing impairment mobility impairment",
+      "sha256": "74b5f2005f5197a6386aae9c06d4eb5b92f98ac68d8814054f76528b8fda61a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1146",
+          "firstSix": "Recently the SILVER-AMI registry assessed older",
+          "sha256": "acd80343b6d14e526bc1fd9c2526fb16793a4ca75f030a101d5dc10c73c89435"
+        }
+      ]
+    },
+    "study/74s/sentence/bb32f1b9b6fe5e6c1cdf@bb32f1b9b6fe5e6c1cdf8320db14eb9a6a7da5892bff6ab1c2d7e32f6e50242b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "Frailty increases mortality and morbidity among",
+      "sha256": "628ebfc2fffb4122f8ca009f70c4ecdcc234ad72544ba3ad833024717dc1615f"
+    },
+    "study/74s/sentence/5174e5bb39f39147bdb3@5174e5bb39f39147bdb3619271544045c2b30b0af208a94de9d97e404f42bd9d": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Moreover while the SCORE algorithm assessed",
+      "sha256": "3f15b511bbbf9eb1329b3e3fc54aa489cf0feee5f10f908a12cb3fb57104c17c"
+    },
+    "study/74s/sentence/864eedcec9b0b6d9b230@864eedcec9b0b6d9b2307d03e84b8d9f41373207fb29e8461a94afa0f272be48": {
+      "source": "guidelines/PubMed-32334703-Gimbel-2020-Lancet-POPular-AGE-abstract.xml",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "In patients aged 70 years or",
+      "sha256": "2f9a1e89c34eb33103ffa641fb09ef931365815487e87a947f72e325e547062a"
+    },
+    "study/74s/sentence/38fb296b03ac3e01eec6@38fb296b03ac3e01eec6b0f80eb32d3c0e2d4398800db66ec598c1e2803a3fb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "In the latter focus on supply-demand",
+      "sha256": "54a3151dd3f70c8f961f6c12499c6dfdb343d4d344f1dcfae77d3e5617bb7e96"
+    },
+    "study/74s/sentence/301efcf54c9e11c15f4f@301efcf54c9e11c15f4f45cb462dbe1d0cc3e905f7d00d0a50782fed887527bb": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/sentence/04ea65eed51f7b6073ea@04ea65eed51f7b6073ea4fbb48134345d2860679e6a61c139f86abc8e21e5573": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "Procedural Considerations Despite the challenge of",
+      "sha256": "2e15909e82db9573e169ed0fcd71e33e08e5a8babaceb60d96793ceeae273647"
+    },
+    "study/74s/sentence/ecd58912a272c25ac707@ecd58912a272c25ac7077c067603fab3f4575a1e68141d2f881e768666b9b03c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Although half of patients with initial",
+      "sha256": "f12bbb559c05d62089578c5e8b9800ce57ba766ce2e860631d66da05d67cb666"
+    },
+    "study/74s/sentence/e030ee7d240d0dfb7d96@e030ee7d240d0dfb7d96501791718c4e00414f537caa7ec2010b6351b8af6530": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "IIa C Patients with STEMI Enoxaparin",
+      "sha256": "32bc9401ac3038ce5a46bdbee55bab1599557787132c62c7c74adceb3095abbd"
+    },
+    "study/74s/sentence/91cc733b04d6b1767776@91cc733b04d6b176777626923335cd6ad2c68a6fa929e616d00be43a105887c8": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "De-escalation of antiplatelet therapy in the",
+      "sha256": "366bd31f0557e6783ef39846d7ea7780fa9e35d59405f149b8c4f0896432ed3c"
+    },
+    "study/74s/sentence/f5d5019258b69472a56e@f5d5019258b69472a56e61d2592ae346e502e0aa2cf77931d1f7f8ca6e084b9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Difficulty in recognizing symptoms contributes to",
+      "sha256": "fe6122e75c94343c4391001823183cd344bbd084ffee6471ba3d00fec21b95ce"
+    },
+    "study/74s/sentence/4ae19a19a436caa820e8@4ae19a19a436caa820e87fbec3df06cbb79f665854658890e01fc637914512ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Patients with CABG aged 75 or",
+      "sha256": "55b06f760a208e75710b1928510b5b4628345b09a52eca98b42b4330ab187eb3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1147",
+          "firstSix": "Patient Preferences Cardiac treatment plans need",
+          "sha256": "629ba9396b74d8ae9f242f1a60c73fb3ffd0549a9a995a9bff853f6739f4ca5c"
+        }
+      ]
+    },
+    "study/74s/sentence/f0cadc8b369675e6bb10@f0cadc8b369675e6bb10e1c38b51cdb887716b640b2160f45ad1373e5087fd1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "Older patients benefit as much if",
+      "sha256": "c9363fe41aa3d744830fa66a09e6f678e79db4e3532ee8425ff4cfa31dfaf55f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Older patients are more often susceptible",
+          "sha256": "941a2a410d3c7b60be84114c6a066ff6063e657e6ee1b57e5ca0da27131ef8f7"
+        }
+      ]
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/option/0@2fa4bd6fbad0124fc25ed00c128830d002a18ae91b7702dd796f97f355a3a1bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "3906 e 2 5 3 S",
+      "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3906",
+          "firstSix": "Those patients with poor 4 METs",
+          "sha256": "a004a9c1d82945e219434c0b1cea8b0631bdceef7cfcb6a86c073bf4caed4ace"
+        }
+      ]
+    },
+    "question/mcq-f947767591dd2fd3fba78179/option/1@ec6a3c6cc8a673887d1492ea274f5c7c2ed977ed6ce5bde37c36b6fb7b589945": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "I A For frail older patients",
+      "sha256": "e0153e029928fad0c58ce4c2dc9b19d7fa031184f1489577cd48e7d97ba52b73"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/opening@8903ce2a6a9d19c4d211e5d9455ae0922231ba06463e5fb293a514094ce349f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2094",
+      "firstSix": "248 When the resting ECG is",
+      "sha256": "5a54b642daa7fd307dc70a3d7f72dd8ac94873d1786458dfb178911b0e4af19f"
+    },
+    "study/74s/sentence/cb2402073fb5012cbe23@cb2402073fb5012cbe232d707439a1427539fdf67ec54b2d84df7a5268aa63ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Over 5 years aspirin did not",
+      "sha256": "4aab00c8f822d7d65c8e293839b28cc3c50d199f586d65ddcbac78657b4c8112",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "ASPREE also demonstrated a higher mortality",
+          "sha256": "1f956da2e61c917dbab55fd1b1eb2c2114cff9d0cd49c7d74531a53dd125f971"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "The ASPREE Aspiring in Reducing Events",
+          "sha256": "8ef6377fd145e23e155914f10dc642efbbc38829e21a19e417857d722b5f80e3"
+        }
+      ]
+    },
+    "study/74s/sentence/b0c7ca9fbc5d884c0e7d@b0c7ca9fbc5d884c0e7d5f559875063a9a406ddabc9092623e6000cd355a0627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Secondary prevention strategies target control of",
+      "sha256": "94c71a45b48b0d21bbb161e377943e2474b8a7e25c928cb90c479bdab87ccf80"
+    },
+    "study/74s/row/4c0d3b518e3c33117161@4c0d3b518e3c33117161a45ceb14f85a42ebcff2489e1526d063c9f0da2ecdb0": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Anticoagulant drugs UFH Initial treatment i.v",
+      "sha256": "16f97723cf3642009f62b19e257b83cf3055d9dc31d837251abe74c5af3aa9cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Older patients are more often susceptible",
+          "sha256": "941a2a410d3c7b60be84114c6a066ff6063e657e6ee1b57e5ca0da27131ef8f7"
+        }
+      ]
+    },
+    "study/74s/sentence/0f2f35196e3a0e4ba07a@0f2f35196e3a0e4ba07a939254bd17e498416bb04e85e993079da491200e916a": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Multisystem Atrophy 55 בת 81 הולכת",
+      "sha256": "9994991f1980bf4c50e45cb815442b2336bdc9ae3829c186403fcec68d86a921"
+    },
+    "study/74s/sentence/4d26c9fe0062a23332da@4d26c9fe0062a23332dad858a2b3505e64db9d2328061a5ff672069ca774c769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Older patients are often vulnerable to",
+      "sha256": "8fa446e9c317ae85c97d62c62d1e06ed795a040fe249a2352aa8a228d4a38bf0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "Thus β-blockers should be administered to",
+          "sha256": "a866ab35285beeaa81a880784b39f6b786f6b026a53131a0a422517c107d8da6"
+        }
+      ]
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/3@45ef302c6119e32476ff7aab06aaa393afe63eedc6df32f33df95840a4a59a11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "For example increased calcification of the",
+      "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
+    },
+    "study/74s/row/f8f58c3ce4ccae37ffb2@850498d5c2775aa885651007363797acee07e81bf9eb0c8b61244a4e0a3f0bb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Older patients with an intermediate pretest",
+      "sha256": "d4de47feb7d7c497cc27f81308b93c4329f0399932b1d5d92e055ff27d589ad0"
+    },
+    "study/74s/sentence/34f78f0f274e7a016c83@34f78f0f274e7a016c8331a5c16f86d642cb46b8b3b977ef7b16b6f61fa32ba7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Similarly a meta-analysis assessing the longterm",
+      "sha256": "507821d942dd6476ac74416bba71ef96b9ca2575226a759bb8418afb14316c4e"
+    },
+    "study/74s/row/d27ba4baa93a664274a1@d27ba4baa93a664274a1fa648c1b1a6ef5887ddab38bde29d44480f06730a48c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Finally if troponin levels are stable",
+      "sha256": "462bfb9df5e2c382eb6cc2ab7e72e1e0abc1d606ee6cdb8ec76e553adcfcc696",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1136",
+          "firstSix": "This can be seen with left",
+          "sha256": "9e58c5c7f259db35f102ea6d430323f866728aacb37d5cd0019c085b8bb51ae6"
+        }
+      ]
+    },
+    "question/mcq-8c6249eede6e862a64792745/option/0@458d757efd3a48316a6ccc39d0fd3ba13bb54ab87784eaf37168a944732ce2c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is a paucity of RCT",
+      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+    },
+    "study/74s/sentence/642e0a01dffeac778a23@642e0a01dffeac778a232c5fcdf346ee1b156897ee31757787987b55d2d77b8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Abnormal cardiac biomarkers are generally defined",
+      "sha256": "473e8a0763d40180a44dc9415aa3b3b1dca3213d339d01151ae465f472cfb70f"
+    },
+    "study/74s/row/f2a442f45fc95ae7cce1@f2a442f45fc95ae7cce1ac1420004d377e1d9ce6ec65f5f8f2c6521fc0892472": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "In the immediate post-MI period high-intensity",
+      "sha256": "104e14b1ce208d6a7f0204021a0ad379be904f8b8d0562f4c73bbb96437125e7",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 65",
+          "firstSix": "If the LDL-C goals are not",
+          "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+        }
+      ]
+    },
+    "study/74s/row/078692b73cb87bdb6b3f@078692b73cb87bdb6b3f02a8d305a470defba32e6baa87fcf3a1fd2838c6989a": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "A calculated SCORE2 or SCORE2-OP 10",
+      "sha256": "a0fdd71eadee3906665a45acf613e1a4c42d2cde6f1aff58089723629e7b0e21",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "For people at high CV risk",
+          "sha256": "f80b6ef5e275883a8850357018f7187010d4d348493a9d02ece2c4513e3aac01"
+        }
+      ]
+    },
+    "question/mcq-a319097e2793cc5213edb7ad/option/0@0a8c148c1a5d5f6a23ac2391671ca2647376808f722d6cc6ef46928fab072ee9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "On the other hand if patients",
+      "sha256": "9e46fdbefe6a51c333be866a7e5b29296917bff296c65e29342313d32de49c0c"
+    },
+    "study/74s/sentence/c9306d35fed4513498b6@c9306d35fed4513498b63a7c6ef08d4f0091e980a9a8ad7e50e07b88d64e35e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "The prevalence of angina increases with",
+      "sha256": "7f8cd341a392bef026e9823da18fd57b21c42670137b90dc08ca27b464535fa1"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/opening@61958f67760fdb1fcbaa50d94e19a5c676a23de654fca6d18035cc79bd110aa0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1940",
+      "firstSix": "If the impulse from the sinus",
+      "sha256": "a546feec99aa202705829a7d8ad862357dbbca795577823df9daa9d9a89a9d45",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2094",
+          "firstSix": "248 When the resting ECG is",
+          "sha256": "5a54b642daa7fd307dc70a3d7f72dd8ac94873d1786458dfb178911b0e4af19f"
+        }
+      ]
+    },
+    "study/74s/sentence/ba3729f5f73ebf72b7ff@ba3729f5f73ebf72b7ffaed5d27a08bd48a8f034e2a5d72b3c27e83e61f1cac0": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Moderate CKD eGFR 30 59 mL/min/1.73",
+      "sha256": "44c370e917b919dc20f5ef9801de19af831517de4a6057b7dc17ba649bcf7e94",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Severe CKD eGFR 30 mL/min/1.73 m2",
+          "sha256": "ecd8b73ab4f64d2521358adc9cec64dfc65719a166e148314a5e5b98f8fc0529"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@bd0937e17ca4d3c965800952990541de112ea56b565af1b8eee9149ec51753dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "There is no need to repeat",
+      "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Guidelines advise against repeat testing within",
+          "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+        }
+      ]
+    },
+    "study/74s/sentence/7007f93e4cb922bffef1@7007f93e4cb922bffef161a8b16d68bb4d3db377b57ee20a74a347d4838ae8ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "The initial manifestation of CHD may",
+      "sha256": "43e467a6b6ff29634ba8da4194d350393dc4e6e55ad25a33b7a7437608e56817"
+    },
+    "study/74s/row/2c05d8a8e2ab429dd710@2c05d8a8e2ab429dd71063d829e92595ea626f5a6410f28a78ae0f3c052a26bb": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/sentence/5224ff48cdf97934acae@5224ff48cdf97934acae2ad3e891a7451ff9996e5469155d518ad79aa84b4c42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "The use of clopidogrel is also",
+      "sha256": "6aa9a4dc3f9ddc2c478dd4f12e56e3ddf762c63fba4d592d62c47905a30877d8"
+    },
+    "study/74s/row/43f4c7f528ac65562cd8@80d83f3fc0b2794ba1890c76da9e7e1748fdbe28ac24cd6e67761c31df8ecbf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Overall the data favor the use",
+      "sha256": "b9daa94074b8661884255a358605247ea1bcccfdafae3141f69689e53c056249"
+    },
+    "study/74s/row/9b9656eff72aefe272bc@6f23a1ba3392b9bd461a1c523a7f3977947eddfb410bc4465534b9732dbda1c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "patients however frequently experience difficulty with",
+      "sha256": "76ae2bc0f2d924df4e3fbf3a1518acc8f92b36ee9a34dc48c5f2583e7d237a25",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Alternatively for patients who cannot exercise",
+          "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
+        }
+      ]
+    },
+    "study/74s/row/089075bf8f969d1334a1@b63815ef1647936677004df9970877ee63bc61acdd276ed8543cf84b0bc96089": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "In patients aged 75 years prasugrel",
+      "sha256": "efec7cb88da1ba0d58432d6c787a438165f84d19f80ecd50e7040d06e83a4e2b"
+    },
+    "study/74s/sentence/d3d96479a3b20cad3ebb@d3d96479a3b20cad3ebbb0b4cb0c0c2e90dd8dd9c051df6713ffef35c2a9a4ef": {
+      "source": "guidelines/MoH-me-health-2026-cardiac-rehabilitation-Hebrew.html",
+      "locator": "section: זכאות לשיקום לב",
+      "firstSix": "קיימים מגוון מצבים רפואיים שסל הבריאות",
+      "sha256": "fde81eec5f59d9a43289e52cbe788a32087e2924f66402faaf2013d6797969bf",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-11-2018-telerehabilitation-cardiac-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "מסקנות הוועדה הינן כי ככל שמדובר",
+          "sha256": "c7f113366926d40681129d34df733fba2914a307a6ffccaf16e6e68f5e40bbf6"
+        }
+      ]
+    },
+    "study/74s/sentence/9ac9c803a5d918e92b54@9ac9c803a5d918e92b5457a58dd772f599648d76498ede96d47ff509c88de207": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Interestingly the successful enrollment of older",
+      "sha256": "82738c2b8eb47cf9e94b42367616cf89c9a212428523fbd4d8d6132470970c33"
+    },
+    "study/74s/sentence/7c98dcd4a79fb89ac237@7c98dcd4a79fb89ac237a6315c82b991415612ac37df7481766dc6e8f335dbc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "For example a randomized study of",
+      "sha256": "7a8287df9d977f5c4575e70a6c4b8203177fbb9857580f250f7cd374908ac1da"
+    },
+    "study/74s/row/8eff3a79df131dd6159b@62095b2520f99093d274d3974c1cbc20da0027d8e410f6c817545b6528d9ef11": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "I A For frail older patients",
+      "sha256": "e0153e029928fad0c58ce4c2dc9b19d7fa031184f1489577cd48e7d97ba52b73"
+    },
+    "study/74s/sentence/d23a29f829b89e13e535@d23a29f829b89e13e535dcc2b0fb911a5c41907c52b34fe38d27bfabd1241eba": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 80",
+      "firstSix": "I B Multivessel disease in haemodynamically",
+      "sha256": "dc268d04b21adb121388714dcd5619da1aa47984a14752ac114caa771f3a7c63"
+    },
+    "study/74s/sentence/ee2823f9c92b1515778b@ee2823f9c92b1515778b174132b01afed524cdf0edb9d950ee9536d3bb4bcae7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "The pitfalls attributed to using the",
+      "sha256": "ec977f6753ba7147be178d41b2e5ddd14b3db5febb6aff880fc692d06c4d7f20"
+    },
+    "study/74s/sentence/1bf26d18b93016b9ebc0@1bf26d18b93016b9ebc0b650aa412c0849472e04d4ec6145bb504df9ddb7d295": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "In EWTOPIA ezetimibe treatment was associated",
+      "sha256": "21a77c690329d93ceb2cf406f84d70a6f9ab02090e1149477ced6c5b572bc88f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "The Ezetimibe Lipid-Lowering Trial on Prevention",
+          "sha256": "5c9d015968868cb3dffdf349870f60051d88a9d1bced0726992486c2a1719338"
+        }
+      ]
+    },
+    "study/74s/sentence/9dba7d2389c9235c2621@9dba7d2389c9235c262184baec7254fdd15794d07837f3777e79ff3d13cb9f6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1142",
+      "firstSix": "In this trial 90 of symptom",
+      "sha256": "4f79c3c6530a165f74c8bb4b525efd2a3ccd7a29747fb594d510a92dedd5d9d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1142",
+          "firstSix": "Reassuringly half of the SAMSON trial",
+          "sha256": "4296c84d0e5193c3a81445bf91d4fc4d78e11cd8954df4e42b80818e03ad2bd9"
+        }
+      ]
+    },
+    "study/74s/sentence/04b658fb1cd5acafc498@04b658fb1cd5acafc498cb22fa124247d8f9eb0951d5c0a2fe974977a92d29dc": {
+      "source": "guidelines/PubMed-42670961-STAREE-2026-abstract.xml",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Treatment with atorvastatin led to a",
+      "sha256": "5e27239ecaadee1df43e69f4aadea2988c05342c413979756abb3371a53125ab",
+      "also": [
+        {
+          "source": "guidelines/PubMed-42670961-STAREE-2026-abstract.xml",
+          "locator": "section: METHODS",
+          "firstSix": "Community-dwelling adults at least 70 years",
+          "sha256": "6bdc2a98b83613141d5495715035f1997cfaea472e0a9e75bb31cbae804f913e"
+        }
+      ]
+    },
+    "study/74s/sentence/24bf2df16dee34756262@24bf2df16dee34756262e472e671a2267470b1d4c943b63c3d272bbb4dfba289": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 80",
+      "firstSix": "Multivessel disease in ACS patients presenting",
+      "sha256": "6b18f5ee27271bd08b24d0e58a1ace3849f39524bcdb0901f8122f0f1efe259d",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "In the IABP-SHOCK II Intraaortic Balloon",
+          "sha256": "3e7646469266972429e9ac74722a15a952d3db057046d740343c3dd394535f24"
+        }
+      ]
+    },
+    "study/74s/sentence/af12f7a955f65b2822ec@af12f7a955f65b2822ec286e31f2d3fae2f77f7d5b2069aa74e01757c1386a23": {
+      "source": "Harrison 22e",
+      "locator": "p. 944",
+      "firstSix": "Clopidogrel-treated patients who are homozygous for",
+      "sha256": "919b94eb1d96e222e8bf33c6629284c06b3092c786d6ea97672c336cc2e521f4"
+    },
+    "study/74s/sentence/abde74d71ee0c8583347@abde74d71ee0c858334760c25c495f8f6b76ec6754d0f16fa20b188944ed36e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In this study there was no",
+      "sha256": "5adf3a95ffbe514b822da8e94d7bf70508086338c0fb9553232e07cce9d1b5f3",
+      "also": [
+        {
+          "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+          "locator": "PDF p. 56",
+          "firstSix": "Appropriate indication for myocardial revascularization In",
+          "sha256": "95ba6de5dcf6c999810d65731cbb08904b8b35eb28271516d3684ac052a5fe31"
+        }
+      ]
+    },
+    "study/74s/row/2101198e0e81fe2f53e7@2101198e0e81fe2f53e7272f71e8031c89b6626dbcc7d1522f7b79f90b6d031a": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "Bempedoic acid is an oral cholesterol",
+      "sha256": "8a5e4cb54e2f31dd79c959d02fa6011ee12f8d54190db6f721e07363d170ea11"
+    },
+    "study/74s/sentence/176a8676e412a4115efa@176a8676e412a4115efa35a38f995246c078d80f16454b1d7dde70816b76a125": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "For example by using published risk",
+      "sha256": "9ed8fcb56b05f25cadcfe2d5415ac0a559bebb6719e0883c48db51c3a403f4b2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1145",
+          "firstSix": "While chronologic age is a major",
+          "sha256": "af8cf7e3a8927275be2197344bb1ebc3aafac017cdf8983dbcc603570447f4bf"
+        }
+      ]
+    },
+    "study/74s/sentence/382cd256b1e317cbba7b@382cd256b1e317cbba7bba7f4e9a7bac87cc32ecd6e483349c30e584631e5f5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "Patients with more frequent angina daily",
+      "sha256": "3e3553a320a1f4fef292c944df4e2e081367df108035c79453dc0b8c6961a6af"
+    },
+    "study/74s/sentence/17982fad147df0cb726e@17982fad147df0cb726ef62ed4ea066369b12be07b0b79e2429dd8afdfaa5bc3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Clear contraindications to the use of",
+      "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+    },
+    "study/74s/sentence/588efb072365fcb9e1d2@588efb072365fcb9e1d2171832af6cf761701aedc42a0b077869f880e8172d49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "The risk factors for intracranial hemorrhage",
+      "sha256": "afa7a2a6d6a2e0a41641f26c0559c3a77480c46026e4affb8a8e6e4d247de03e"
+    },
+    "study/74s/sentence/759d589c199d2659e093@759d589c199d2659e0930a357accb0fba3d3ee27b3566cec4eb9c7e6502a83bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1142",
+      "firstSix": "The addition of ezetimibe to statin",
+      "sha256": "f8e5217572758f126e5dec83e68df95156073b4f1d9796ebe71229a20037e8ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "The authors determined that older adults",
+          "sha256": "ed72a63093fa57a9e94ad4bc93abb5f1b5f1025ec3b0a0f82f75ff311b678766"
+        }
+      ]
+    },
+    "study/74s/sentence/b331fca3b2b79385f672@b331fca3b2b79385f6724abd921117114b3e6ba70ee54432ab4928e98cb06bed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "The decline in cholesterol levels observed",
+      "sha256": "ed386b161479718acb71e87cf3f8f6979f90d1d684af6ce50df93a179b0fc650"
+    },
+    "study/74s/sentence/a24b02a97dcd3d77caa0@a24b02a97dcd3d77caa06a362957c12544f7f0a3f11ce1633c37efc12cd8c442": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "There is likely a role for",
+      "sha256": "8747afe667e8b68264a42975502a8ecce6b25e39d46390b71c5761f06712d48a"
+    },
+    "study/74s/sentence/331a44797ece651bd1a4@331a44797ece651bd1a4cae09e19beaa71ea94fb98c97d9e5746713c5243708f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1142",
+      "firstSix": "A recent meta-analysis of randomized clinical",
+      "sha256": "d20b694e6daba025ef8525a2491f61385cb43770e88bed93b3440d2933f54243"
+    },
+    "study/74s/row/8b4229097c9642e4728c@7d3531e827db644f042abbaa724f00fe028629c354bff0ea1f2151a7c2f7fc3f": {
+      "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "Therefore for patients at very high",
+      "sha256": "cf8349f31f79b9643c8e238b9444449f8c2f01887078ab95959105d296dd4151"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/1@aac201eb9a074c0b3816e00f010de638951f554e7d378096d401819612aa0adc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1225",
+      "firstSix": "Consider combination of low doses of",
+      "sha256": "b6a151e248370378c481c539fccf7465a60c624cafeeef742f382a4c4dbb911c"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/trap@9e293dbee143b27fee033204b8c39f9189e812eb1fe2564faeb8cf0b5b247dc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "For example increased calcification of the",
+      "sha256": "f1664fc4b29d95f70eda2d44242dc8f62a5fddc66e842ab51758a723098ef0f8"
+    },
+    "study/74s/row/ae1cb91a80239623cac3@ae1cb91a80239623cac31a8c155efb0d412623038e1b432cf0c186c3330f3e88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "The guideline states that a moderate-intensity",
+      "sha256": "48c982dec3dd09250c09f9265455b470bf0bc90e1e561c0f8c823805b8dc9cdd",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 74",
+          "firstSix": "In patients with a life expectancy",
+          "sha256": "4442de46a6a61d45b7208567c12430e162a08b7b764da470bb2868ea6dc864c6"
+        }
+      ]
+    },
+    "study/74s/row/f9c197dba8a4d06fa47e@f9c197dba8a4d06fa47e8263a924fef23a6683993d210012b28cf22b8f4d70d2": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Calculated SCORE2 or SCORE2-OP 2 for",
+      "sha256": "455efa777bdbfd992a993d19d928229b7d4cf4c61c95b27c65f9dfc8a9c4621d",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "In patients at moderate CV risk",
+          "sha256": "9bb3a06cffb81458e5f6efc42ca27b734180d8c089c422b8ee44e769bd1c4b93"
+        }
+      ]
+    },
+    "study/74s/sentence/21a10f4fb19cfb6605eb@21a10f4fb19cfb6605ebccbdec359911134498f0cd4f7f239f0f1514b9b04199": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Measurement of Lp a N/A COR",
+      "sha256": "a42e53ece1a78d10c1a423b6d1c77676e90af18969823d2a474c985664646a57"
+    },
+    "study/74s/sentence/7bb24f79be5f86bed329@7bb24f79be5f86bed32919b11049e3b1af87117612d6734bae2f0fb40b2ae479": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/sentence/9cc1f2ac355536626197@a5cde857bd6c5de1057584548dbfb9b5496f54b631258654cd19325cf3662eda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Troponin 99th percentile of the URL",
+      "sha256": "4f4e36827cca4d57e5682abb5e4d0cede9d0247c1fe1f9848fbb22922bf579e0"
+    },
+    "study/74s/sentence/e55c7e18d19bd6913c05@e55c7e18d19bd6913c058e8884af3affd27264e46cfd1e084ed27b7a105ddb5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "At 5 years of follow-up the",
+      "sha256": "cc7b916a055d931fbb875fb7378599b0c8a9d5e6a0be8c8db1568fef7dd59d62",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "The ARRIVE Aspirin to Reduce Risks",
+          "sha256": "5691ecb6a016769437ceaed13eff220d42f0a75796b2db02b60ceea327609205"
+        }
+      ]
+    },
+    "study/74s/row/22080f9a27869d850036@22080f9a27869d850036174db1698996cd421bb5278bb6039abdb71f308bdc00": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Calculated SCORE2 or SCORE2-OP 2 and",
+      "sha256": "66bf5039bd8d88c3a2a7fdd421a3b7fb2164ee896a788c85af398863b881241c",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "In patients at moderate CV risk",
+          "sha256": "9bb3a06cffb81458e5f6efc42ca27b734180d8c089c422b8ee44e769bd1c4b93"
+        }
+      ]
+    },
+    "study/74s/sentence/4005987289d2bde3a132@4005987289d2bde3a1329ff159408b968e9e8f3298dbf44d298809818b60f1c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "While more advanced calcified plaques are",
+      "sha256": "430dc14387c5f0c4745ff626b8816980047dbaa7fe0cceac1b5de2f761a3a77e"
+    },
+    "study/74s/sentence/895a4dd00d84f1b3dbf7@895a4dd00d84f1b3dbf7b6daa676508c3bba487dad4c1d88a304edf400643431": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "More than 80 of deaths from",
+      "sha256": "77c5c6710074146aa0a503479aae1bdd5de97994c17e67ae3eb4991dcd86be10",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1133",
+          "firstSix": "Furthermore the majority of patients with",
+          "sha256": "1aee8b996b2fb6eb66e7e85349d991aa55fb6338df181c5d485c73340f913ed7"
+        }
+      ]
+    },
+    "study/74s/sentence/b936848a84668779881c@b936848a84668779881cf1a62c2539112c67726892e48aa21401608d96f2d2d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "More than two-thirds of patients with",
+      "sha256": "43e700b4e8adc94cedf9249f7ab919a987daa00bfb7bc7dd8915343417f74eb7"
+    },
+    "study/74s/row/2f6e7fb7cb4757ad88e5@f4e7b2ebd03ed33325c0addd4a69f90e5dc0a9df23afddf0a4c9ff9e771313c5": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "I C Selection of antianginal medication",
+      "sha256": "975bab4fde102d630005c117acab95da4c16c751f980f072fa91ee051ae58e12"
+    },
+    "study/74s/sentence/c1a928109886e9bf5a3b@c1a928109886e9bf5a3b8ac8018453aae61277bd7d1eff42b98d9a17daa6fc75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1142",
+      "firstSix": "In this trial 90 of symptom",
+      "sha256": "4f79c3c6530a165f74c8bb4b525efd2a3ccd7a29747fb594d510a92dedd5d9d3"
+    },
+    "study/74s/row/b84619ff9b574ea1ba86@a75a113d95d432b6895bfeba784e0af79b7cf1b833df2b0ac5319c4ffbd7c139": {
+      "source": "guidelines/FDA-label-Brilinta-ticagrelor-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Do not use BRILINTA in patients",
+      "sha256": "7aba1076229eff2a8aa30aeccf3deb85df19d744ef26fb02f2eb4cca8f1e1cb8"
+    },
+    "study/74s/sentence/eb8be67e398bbc7ce097@eb8be67e398bbc7ce0974dbf5d9b3fc8f7eadf143faad812bbe613da238bb56b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Patients with new progressive or refractory",
+      "sha256": "e3b426a2f9713a9b2d81127663cc292511d93f4dc8a108199d8437be142582b5"
+    },
+    "study/74s/row/8eff3a79df131dd6159b@d68cd035693ad280753a35257afdd08da2e80811b51c337f2d2d49305598aa40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Taken together a routine invasive strategy",
+      "sha256": "f62166bac14772ef7b9d2ce956d1055a04013e1fb0133bec3706cd0d78df517a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1144",
+          "firstSix": "with an Invasive or Conservative Strategy",
+          "sha256": "3ecc931021129ebd04c9c531e4ce8381ba513798e4935f08dbccc0530214bb1b"
+        }
+      ]
+    },
+    "study/74s/row/6d9dbda5c72d9fe70e4f@6d9dbda5c72d9fe70e4f8d2e61c31d3be7ba0961b97e3759813b2fa72bf5ef26": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Haemodynamic instability or CS",
+      "sha256": "fdd6cc53bc48fcc02b634a4e06f02c252b5398dfe6f7b1fcddbb20303a644ddf",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "Life-threatening arrhythmias or cardiac arrest after",
+          "sha256": "c49e6e852b10a57794a53c19599088cbfec8c6875611718bc14161a90bc64eb8"
+        },
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "Recurrent dynamic ECG changes suggestive of",
+          "sha256": "1f97aec363aa02c1621e86cc44436c7ea93ddcda37c192589d46331f2aeb4701"
+        }
+      ]
+    },
+    "study/74s/sentence/b9e34e5fa3df82ac3600@b9e34e5fa3df82ac360092aede5e37a1e3aa8224f49adcec66a8327ad14a882d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Given the increased bleeding risk oral",
+      "sha256": "f5dcc830ce58b4464ee427a955f66870d65bd7909a4558f76e0243cdb2f943bf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "They found an increased risk of",
+          "sha256": "cddae24c5747cc3d08dfbe61b7633214dc392d25ba216239498468a11db1e4a3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "The Apixaban for Prevention of Acute",
+          "sha256": "74f478c1582af99090f33d9e93fe2d45e046ed3657763000566e3a9302cd8c98"
+        }
+      ]
+    },
+    "study/74s/row/691de67637768fa4be0a@98727692aecec843de8302834ca9178f9812f0f1e39d44ce661224c7499c5113": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "It can be used as an",
+      "sha256": "cf02a637cd312c2b0b8d9546c958966ccc1cdaa75ca1c10bf8afd33c44af9797"
+    },
+    "study/74s/row/2e93e7fe8f8876b8d9d9@a230bd47975df3cd873a63989ecb6391659b1b476bb4033e64c509c52a7ef795": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "DAPT abbreviation strategies followed preferably by",
+      "sha256": "182071593ecd70dac4c252d9d7cbaf4ed2e658513cadc42406de22f2dc03ad82",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "Summary of alternative antiplatelet strategies to",
+          "sha256": "e0356404d6e0dd3d62647f52d14970606966478dd8dff9d86717acda968032f3"
+        }
+      ]
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/option/0@54b1c534ab78a039f8f9ee68fa599509cb3379349a3dcb117832d54ca17b6e1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "Patients with moderate or greater 4",
+      "sha256": "ee8245015b807a97921d0b9f9cc19eb681346143978a300c68b9ebc2c0107660"
+    },
+    "study/74s/sentence/d8f1651bfb192342556b@d8f1651bfb192342556ba0ac74c227b9a3d22a60399c37d1c071f017cc2af131": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "I C Selection of antianginal medication",
+      "sha256": "975bab4fde102d630005c117acab95da4c16c751f980f072fa91ee051ae58e12",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2102",
+          "firstSix": "TABLE 284-7 Antianginal Agents AGENT COMMON",
+          "sha256": "a71085d7bb5fd7216ce1244a1f8d823617e3b8fd8cdca7dc6b9b2bb50d2831b9"
+        }
+      ]
+    },
+    "study/74s/sentence/12a1a2d9f2ef4e8cdf5b@12a1a2d9f2ef4e8cdf5bedd46b3933d5b7379a0cc6ca1ce0a1f95b500ec97ecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "Suspected ischemic heart disease Intermediate or",
+      "sha256": "618891d52368888c16e2e08f9112de78e0d1dd720861ffbe8743e4ebcfc5f07a"
+    },
+    "study/74s/row/2f6e7fb7cb4757ad88e5@a49c7661b89f38ab7964af58cda2bdf494f6e2eebe638c0882a7777899f95b10": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "The combination of a beta-blocker with",
+      "sha256": "10a4b8cd220ebcf124748c2f05fa41c11ff0c90ea6f7231e49adb253a58acc09"
+    },
+    "study/74s/row/7f04ad0b09dc9e5a2afe@e4abe5573e81a3a78b4145b09baceaa2590cb5d0f4c6443459a34f176e7627d8": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "If PPCI is not feasible within",
+      "sha256": "3d2c285b31c2d89b18bd4b70530a0022113b60231ab53c982c540bca4be1167a",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "RCTs have shown that if the",
+          "sha256": "77e25e9730e4d10856941444e3060e886e279c542dbbd4884825ddf101bef074"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2120",
+          "firstSix": "Clear contraindications to the use of",
+          "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+        }
+      ]
+    },
+    "study/74s/sentence/be4382ae8b0aecdb3bdc@be4382ae8b0aecdb3bdcfc5d3962682a6e56e33d4e80912c5ba41c55b5de8c6e": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/row/def46a37d9f24b9bc3e3@c33010c09f13d1b5ba533fb53cc02a180c020c3d3737f8abea4c24edf970c89e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2102",
+      "firstSix": "Ranolazine is contraindicated in patients with",
+      "sha256": "0081e7755016630a4ea1f7288d16b38c7d4dc96190fa0b46d7cce6bb81efce90"
+    },
+    "study/74s/sentence/5feb1ccd65fc35c074bf@5feb1ccd65fc35c074bfecac02e70a2c2d939c422f4689b39e4e19f78bb1ae39": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Compromised image quality especially in obese",
+      "sha256": "0299cd397ca27950516151c97c077949ca33976f7463c2831a35f022f14f344d"
+    },
+    "study/74s/row/0ab82d7b3b4b9a6b976a@5142744d331a0809a32cc00a2924c765b4468b397a81c0f0374c7893f2aa7977": {
+      "source": "Harrison 22e",
+      "locator": "p. 3251",
+      "firstSix": "It can be used in combination",
+      "sha256": "37c27170c86f463989103d70efacf65f38fe3c3257cbcf6af57f5c34b0ec59ef"
+    },
+    "study/74s/row/afb29be4890584d5d593@c1b9f13af5f132811936694a5a41e7b9b4031dcaaf13d6ee6bf408ca18b8cfff": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In adults aged 75 years with",
+      "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
+    },
+    "study/74s/sentence/587d23978b805cf7df74@587d23978b805cf7df7447047f1d5d7e58320e69522c7ad2cc53f2f5749a525a": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "CCTA is recommended in patients with",
+      "sha256": "0e539135d83fc325c6900f0163a5d2108de944127ebb7b50b1321d83ba05b52a"
+    },
+    "study/74s/row/4577b9867f038a83b004@d8b42cbfedb537b7af51e279e9f344251d025e80b667b32457ff98e8e5edbc6a": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In adults aged 75 years with",
+      "sha256": "5bc017ba14adbc408cac99476f2deae355b50ceb123ce591cade5e1632fcc265"
+    },
+    "study/74s/row/8eff3a79df131dd6159b@ac489939658fa1699968261de297a8db3b9d92de09b03c762f4d464d43528e52": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Early vs delayed invasive strategy for",
+      "sha256": "b534afc3398cdf8de78b0f21c288c4ea56634f6c3b1a276d69d71b0bdd27bc9a"
+    },
+    "study/74s/sentence/019922e7ff91a5bf982b@019922e7ff91a5bf982b46264f0748612541fd76ce98c70920aeddaa208a38d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "The composition of these atherosclerotic lesions",
+      "sha256": "fa5b664837a89acdea6e0abcc78797f5fbbb3151c2e0087a4a34927f0d295f66",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1135",
+          "firstSix": "While more advanced calcified plaques are",
+          "sha256": "430dc14387c5f0c4745ff626b8816980047dbaa7fe0cceac1b5de2f761a3a77e"
+        }
+      ]
+    },
+    "study/74s/sentence/93a18ffd2e0f8b5c2046@93a18ffd2e0f8b5c2046b5960900c7a20d4563f7ad5801397ea24fa5dfbc140c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "In a series of patients with",
+      "sha256": "0c42326d0f8fd65924673250c2f3f8e55bf0ce095502f17b89c25b4e9876aef4"
+    },
+    "study/74s/sentence/d36fc52b230553ee0258@d36fc52b230553ee0258714f86b583a839ce9c61c4e758eb9af18230ff07e530": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Recommendation Table 6 Recommendations for alternative",
+      "sha256": "dd9e6d859fdc6eea69ada95f4cf43a12456e3f3a08014a086ce57f1a6ac67aef"
+    },
+    "study/74s/sentence/2e7dba92f1e0fcf75b08@2e7dba92f1e0fcf75b08bda54a739d82d4804e3ec0ebdd751576514d0157bdcd": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In older adults the benefit-risk discussion",
+      "sha256": "b4e571878b8867bc8a9fac55e962dfbdb4325530d79b23db2773145266edb3fb"
+    },
+    "study/74s/sentence/ec707fb98a1c6dd597bb@ec707fb98a1c6dd597bb219e6242f42d1864497934fe37992e4ec84a2f11b730": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "Fibrinolysis and Primary PCI The primary",
+      "sha256": "b53d6dfa6f20c2d49b8d9791dc7bdfd192a961a23efec01d2d39d61c2eee0e04"
+    },
+    "study/74s/sentence/41eb751deaad067d8b86@41eb751deaad067d8b867c4bc2d77785d77bbf84fdbec6b732af518539c1772f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "Despite this increased risk PCI still",
+      "sha256": "50f71372a66668a49262ed42687e7d0a6259e012b392ef896b17687a22cae63e"
+    },
+    "study/74s/sentence/9fe003278b2f99de5867@9fe003278b2f99de586767f0ac3879dbfaff5ce074a0b8762e601025f5493914": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/sentence/a65acdca67ed1613cb47@a65acdca67ed1613cb47c473b68834737c95a4bc8803a506f8bdfe5829215b2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Although evidence of safety regarding concomitant",
+      "sha256": "16c8d1d3b78d6bf8a5a949ccb451fb043e90e69c609a43ab14a0681a6d324e79"
+    },
+    "study/74s/sentence/0cf878f52652ebe0f7eb@0cf878f52652ebe0f7ebba9e063bf769f5dc2083e8ef28dcfa096d9b58982dee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Prasugrel has a black box warning",
+      "sha256": "741a282bd33054c9168907263d642d6a7bd5911320c6aa7ec61195c2f1100634"
+    },
+    "study/74s/row/089075bf8f969d1334a1@763b53790ee98c8b2803c343504c37a3fd62ebc6fca2555ad0832e6ca6486bf0": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Prasugrel LD of 60 mg orally",
+      "sha256": "76f80e5c8a1ece139274f5adf27c6985df3df565c1f30ae5686f4fda5d358a50"
+    },
+    "study/74s/sentence/35c27c4ebc9ca2855286@35c27c4ebc9ca2855286733dcef1d4ff45fe99261a1c22776b9bd6603a6e13c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "In HOPE patients with CHD and",
+      "sha256": "0e861401efad2f0cfe495bc0bd74997f00a958cff6a407684da672b13e29d7c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "After 5 years treated patients had",
+          "sha256": "58f0cad60e60c577cf9891842a226ab914a2aff1e5338af0b714257d9b6903d4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "The treatment effects of ACE inhibition",
+          "sha256": "1c066ae321892eb02dafc87801eac167e219f8acf744cd6fb9066eabe6ecd460"
+        }
+      ]
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/1@82379e787755fb94800ba65277349e9e889c29b050dda9fe498052d3618cfd27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Current guidelines suggest consideration of ACE",
+      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+    },
+    "question/mcq-a319097e2793cc5213edb7ad/option/0@3e232fefe8f76fdef35bf2aba66598895b86a230148691f508b95a9a9022d408": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "atrioventricular conduction disorders 554 and should",
+      "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2102",
+          "firstSix": "Ranolazine is contraindicated in patients with",
+          "sha256": "0081e7755016630a4ea1f7288d16b38c7d4dc96190fa0b46d7cce6bb81efce90"
+        }
+      ]
+    },
+    "study/74s/sentence/6b4400d1c2024d1e13fe@6b4400d1c2024d1e13fe69dd1285eec08c9682f3b1b24ea3947e225a53c004b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "There is no need to repeat",
+      "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9"
+    },
+    "study/74s/row/27d25ea25df4c78f541e@27d25ea25df4c78f541eedd708d3b095693d16a60a30f7ce356a43cf84703325": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "When the patient has a characteristic",
+      "sha256": "ca66b5d826c1e471dadb95d681234133b8bd678beb090169cbf482fbfb8258dd"
+    },
+    "study/74s/row/afdd32a43e2e92a2a85b@afdd32a43e2e92a2a85b523a3e50ccba4ef3b78a9bd2d9846469f3450655dab5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "When patients present with a cardiac",
+      "sha256": "386bb278296a1096fa5d20e63e61ff117252962aee73ff55f148aeaf85378fd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1136",
+          "firstSix": "Signs of myocardial ischemia include clinical",
+          "sha256": "ca1d8b43206b1a811f1c82e96d139158a95241a11d85b3924ac4c416ff9b23da"
+        }
+      ]
+    },
+    "study/74s/sentence/2a6f5a9f09d5f5880e7a@2a6f5a9f09d5f5880e7a80c80b50ba5e33bd46ba82e6fea9491320351ae13483": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "PATHOPHYSIOLOGY OF DYSLIPIDEMIA AND CHD The",
+      "sha256": "19080723b476a3f9e7352e1891be5b967edb1e56c8783f7875de61c339bea6ef"
+    },
+    "study/74s/row/7f04ad0b09dc9e5a2afe@d56d8115051486ecf2d41da3d262a0501f37f28d20ec942df844c39c46bf7b48": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Patients with ST-elevation myocardial infarction STEMI",
+      "sha256": "1802b1c79921a6c62d0648357011e5f33ed760a75e0a7184b14dfe8a501937b7"
+    },
+    "study/74s/sentence/e86823e4fbfe7f5c39ec@e86823e4fbfe7f5c39ec03749688f30c5ab4f0d19183e387a5295e82719b4b5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Cardiac rehabilitation can be especially important",
+      "sha256": "48500b5abd759bae6c6a3621282fa7fce0032cc5aded51d2aa20b8a0a636ff1f"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/opening@543326e276216495b2ce5823bc74b7debc6d8c541d244acff2cfcad87800ce41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Current guidelines suggest consideration of ACE",
+      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+    },
+    "question/mcq-4832b2f7ac649b632574fcc1/current-practice@8f5022b4c5fde97e367f1d8d5b1d96437ae19cd607adcfc4528b72182570ab26": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "CCTA is recommended in patients with",
+      "sha256": "0e539135d83fc325c6900f0163a5d2108de944127ebb7b50b1321d83ba05b52a"
+    },
+    "study/74s/sentence/6033036f313717a51225@6033036f313717a51225201e36f4745ddedcde2c5b0264367f6ba3f892c517ec": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "In patients with a life expectancy",
+      "sha256": "4442de46a6a61d45b7208567c12430e162a08b7b764da470bb2868ea6dc864c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1142",
+          "firstSix": "Time to benefit is an important",
+          "sha256": "8c7ff6b83dbad7563011833b59e90da039768fc6ea4c49560c9acfe0f0c94617"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@10a56994505dacafb78f12f9a06f84a984afd2015f537e82ba4bfa1bbd6fde3f": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Exercise ECG testing has a lower",
+      "sha256": "3d2c8a8960e58dd43b1cfe19be9263a422ee5d18dc21b58fdcdc5fdf7b9042a2",
+      "also": [
+        {
+          "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "Compromised image quality especially in obese",
+          "sha256": "0299cd397ca27950516151c97c077949ca33976f7463c2831a35f022f14f344d"
+        }
+      ]
+    },
+    "study/74s/row/afb29be4890584d5d593@028f6131a5202cc8321c3ee7fd510be0c911a5cebf5309e54e0b8a65dc3ed9e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/sentence/aa4b323143124d0af05b@aa4b323143124d0af05bd5b69124794f3b417507c4a808d6f013d3594eaf8cce": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
+    },
+    "study/74s/sentence/50e01677381fd7cda087@50e01677381fd7cda087cae7d20ddad0ff9154f58da8374f0c349b0753031241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1135",
+      "firstSix": "Arterial stiffening is prevalent and results",
+      "sha256": "a8094b9ce913b4459e5602ac0ee51d383d2bb6e05ecc63b3d91521d47544070c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1135",
+          "firstSix": "Heart failure with preserved ejection fraction",
+          "sha256": "868b13f00bdab93d878d93b2848fcc35f2fab80ac9268952cc9a5b3b5e3849de"
+        }
+      ]
+    },
+    "study/74s/sentence/064fa550a5f8d83883df@064fa550a5f8d83883df70b7167806fc94179767d1fdeb0c2a7bde384eaa1f53": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "If the LDL-C goals are not",
+      "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1143",
+          "firstSix": "In recent years two landmark trials",
+          "sha256": "b2c5d878ecf5f305acfdbae5c2a84d44d08549ec6549e4665eb985d80aa104a7"
+        }
+      ]
+    },
+    "study/74s/sentence/f08780fcc67d307cdbaf@f08780fcc67d307cdbafccf4a28bbd17d81fef95bd7ca6caeb810f26dda4e343": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "In another analysis from the Copenhagen",
+      "sha256": "6956ba277386fd5fea301c80d92a4839564a5f98b3b62436cdf5e4e95533ff9e"
+    },
+    "study/74s/sentence/fcf91749ebe8cde9af58@fcf91749ebe8cde9af58077dd78f13669904f0c95182a192675b579df97c258b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "MI Evaluation Older patients with MI",
+      "sha256": "e847611b597295c4bae682b091f0f3bfaa62a222aa03dedaac986d55797d2950"
+    },
+    "study/74s/sentence/0fdb30fba1fcdc0e632f@0fdb30fba1fcdc0e632fa81b35a461f2915541dedce72644af9b4411ec13ae5b": {
+      "source": "guidelines/IMA-2017-aspirin-primary-prevention-rId51-Hebrew.html",
+      "locator": "section: אין לטפל באספירין באופן שגרתי כמניעה ראשונית למחלת לב כלילית אלא אם קיימת עדות למחלה טרשתית בלב או באיבר אחר",
+      "firstSix": "מתן אספירין בהעדר מחלה טרשתית אינו",
+      "sha256": "4e1bc5e1debe50b248d21dc2cdc8e55d9e0b108602e35f47cd09e1c7644d2ce4"
+    },
+    "study/74s/sentence/9f5bd9bfe24c98af8401@9f5bd9bfe24c98af8401b3eea3fbc492bf04c23090c7cbea406bd6c726714b43": {
+      "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "The lipid goals are part of",
+      "sha256": "de734dfc402737ba7ce34a616062d10a6d291541a21070349fb11c0b2efdeaad"
+    },
+    "study/74s/sentence/fb5f6462099b94d48859@fb5f6462099b94d488597deebc23bb23e17064672ced77173f3952adba4c455a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Thus β-blockers should be administered to",
+      "sha256": "a866ab35285beeaa81a880784b39f6b786f6b026a53131a0a422517c107d8da6"
+    },
+    "study/74s/sentence/b1d54423dbfa49984611@b1d54423dbfa499846116e1d1acc6dcf95c9f102f23798f3228ce649b5e95647": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "This initial assessment of a patient's",
+      "sha256": "b2a2fd728cc01013465f3631edf2ac9f91a8156fe30550bb92a0a94bc2c630c8"
+    },
+    "study/74s/sentence/1c47e01b9a7b36bdb3e3@1c47e01b9a7b36bdb3e3d5be705c73f9713ddf7c89ebfe128245f15a6a2f1b7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "Bearing this in mind clinicians should",
+      "sha256": "b0e8665c24f07ba68730342510b487a828c873ef1aa769a1dcf346d3e2905006"
+    },
+    "study/74s/sentence/43542155a9dc08534f91@43542155a9dc08534f91108bf5eaf2f7fc6151b3d72422a45175a4fa877b67c5": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "and an MD of 75 100",
+      "sha256": "9ac85770c4554486e683682fed8cd20207c5bbe9338751b5e8d92737dae1c752",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Therefore parenteral anticoagulation is recommended for",
+          "sha256": "bc996cad9246aaf77b42a04ca72ae38422314dcd13a15a6b64e03236827f681b"
+        }
+      ]
+    },
+    "study/74s/sentence/dfd0dd1d62c4fe4398c5@dfd0dd1d62c4fe4398c597e6b930b35d160c95412c0ab0ee10e21425d69b81a0": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "7 Ongoing beta blocker therapy is",
+      "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
+    },
+    "question/mcq-13e618f70748ac4d528540ae/trap@12ce453db8e972d16965d82edf6bb519a1ae6d73c322b5ba9558fb397794d925": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Thus β-blockers should be administered to",
+      "sha256": "a866ab35285beeaa81a880784b39f6b786f6b026a53131a0a422517c107d8da6"
+    },
+    "study/74s/sentence/fea3e797de8ae67b4113@fea3e797de8ae67b41139987d8631f754585376b687430712208194328069215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "The average age of first MI",
+      "sha256": "b73fd402626e8f73d5e9b86342606c155f180bb29fe42596a9412338de2e06af"
+    },
+    "study/74s/sentence/591bdfb9439445707c64@591bdfb9439445707c64d84eea0182521b841c416f9d15b9a688ad9b78da77f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "This suggests the greatest benefit in",
+      "sha256": "14a1d0443139fa76e69dba817ac874cae29aeee1b3d113c307145c645f2baa8f"
+    },
+    "study/74s/sentence/4c37078714f1c1ab55f6@4c37078714f1c1ab55f6457e856aea9ab3e9ca3798395c99cf5ee89e05d20dd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1134",
+      "firstSix": "Older persons at both ends of",
+      "sha256": "bf3c6eb9b1a52f7688de6834598b093c28a0edba4beb2a8df1d871c499acf133"
+    },
+    "question/mcq-8c6249eede6e862a64792745/opening@9881bcd10cfc3eeef1a7263eeb2457514038cde9acd426795f04d718bef61645": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is a paucity of RCT",
+      "sha256": "4f7038ecbefac75d1cc2c28105419a53eb4010b3835c30a36f353d9173d88834"
+    },
+    "study/74s/sentence/8fd3261252ad787c4118@8fd3261252ad787c41188b899f3c8f2e7dcc184271fe3c178e8ebfe882ce5488": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "בן86 ברקע יתר לחץ דם ועישון",
+      "sha256": "2155705dbdcee502ae2b5270656195f7dad5ea4243455d1b1ac1df536bc39b07",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "A meta-analysis of data from patients",
+          "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
+        }
+      ]
+    },
+    "study/74s/sentence/119f7cc27b93ab0ac1f2@119f7cc27b93ab0ac1f267e863523e0f6efee24e8fac138d106a5d5bfacec963": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "Dyslipidemia is a well-established risk factor",
+      "sha256": "c1bbc04f8e2eb3fa7419e36fe6d6da9d6e77d6e55d844f54a644ab006db35967"
+    },
+    "study/74s/sentence/dafdb160d0055f79291d@dafdb160d0055f79291db6ae445ecf1caa2cc9050b746585754b2f1090cbef3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Additionally at any age patients with",
+      "sha256": "c982dae8f0ae80faab9530697fc68d747d67c8fbf715ef45207f7a64da97d141"
+    },
+    "question/mcq-8c6249eede6e862a64792745/trap@1b422123b8e2990c25f79be54e4143f10b9fa59c02bf417766f79a4e5b70144a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/sentence/fc4779009dda5e272174@fc4779009dda5e272174e3d2ba13031417953f0af5b0d35ec19904eee2c07e2a": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "IIa C Patients with STEMI Enoxaparin",
+      "sha256": "32bc9401ac3038ce5a46bdbee55bab1599557787132c62c7c74adceb3095abbd",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "IIb B In patients requiring OAC",
+          "sha256": "24a8dc67e7e5e8d95eec91a3867b9d9ee20762daa9af2a326243557eb9ab4f45"
+        }
+      ]
+    },
+    "study/74s/sentence/cdff4f80d52afb370974@cdff4f80d52afb370974c98a43282405444253e6a5c5f5a7cf9f84201fffcfea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "In recent years two landmark trials",
+      "sha256": "b2c5d878ecf5f305acfdbae5c2a84d44d08549ec6549e4665eb985d80aa104a7"
+    },
+    "study/74s/sentence/b7a3a7de67cdd4e45645@b7a3a7de67cdd4e45645be8da4e8d4c6fbfbd8068490b6f400c77b39b5b6fba6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Findings from the Global Registry of",
+      "sha256": "591c56c82160f332cfea3951bafd1af4195318234ec53efa00b8a279f56e6bf5"
+    },
+    "study/74s/sentence/46c6c7a3c03650ffc5e3@46c6c7a3c03650ffc5e360048d124060ea276edfe8da3e418de9cb6c5c14e239": {
+      "source": "Harrison 22e",
+      "locator": "p. 944",
+      "firstSix": "Ticagrelor As an orally active inhibitor",
+      "sha256": "5bb5c0a9c9a846480999f9b85e37f83510dcac6deee8063aa756de6c869c58a1"
+    },
+    "study/74s/row/b84619ff9b574ea1ba86@81858546244ec9ce7608aeb82a97080996fed6f1b83f01e4642b5a60e247522d": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Ticagrelor LD of 180 mg orally",
+      "sha256": "6242b6afcdc8db3a53235172825188aa7ae9547672bb7baad738d3dbe70e6d26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Ticagrelor with a different risk profile",
+          "sha256": "b398ec6731f92b6d0118325eb0e0217a98b4a2d015ae5791042ba85f091ca059"
+        }
+      ]
+    },
+    "study/74s/sentence/df07ff2de4456201882c@df07ff2de4456201882c06f2811c479d30b393900dd1eeed1351685248e315ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "In the latter focus on supply-demand",
+      "sha256": "54a3151dd3f70c8f961f6c12499c6dfdb343d4d344f1dcfae77d3e5617bb7e96"
+    },
+    "study/74s/sentence/5294861dd2becfbb54ef@5294861dd2becfbb54efaff5c3b03146fde94865932dd8371472cb7b0b671f2a": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 52",
+      "firstSix": "Proton pump inhibitors Antithrombotic therapy may",
+      "sha256": "dc9c7bec819c6fb01b7f6244cb15ef15606b34852bb486cfeb5b3136618819e8"
+    },
+    "study/74s/sentence/dac4b1af2fcb3ddc1fe2@dac4b1af2fcb3ddc1fe26d356c9af178d10ccf68c76e4542ce9f62953d4deb43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "If the MI is due to",
+      "sha256": "4590e74e305f9e8c6a1c03b0eda4f4cb0cd4f299fd742a74fc916f8a1bcef851",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1136",
+          "firstSix": "This is often triggered by plaque",
+          "sha256": "0ad4e8fcd384447f756fd4c3ca477d669caad2be820426cd15d4e618f2a665ae"
+        }
+      ]
+    },
+    "study/74s/sentence/a6ed743a917d496e8f3f@a6ed743a917d496e8f3fd4f5915856a3cde5a10cf55a8a909c1ec6cc1aac1252": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "If however the findings are related",
+      "sha256": "8f7b854a2e90b327c05e13710dc01bb7dea3f149a44bf8b4e976dee7ca0ebbb6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "These type 2 MIs occur in",
+          "sha256": "0b59f48e426bcbc07f7592ffe192d1a4b0726415183be937042aba76b7b6fc7a"
+        }
+      ]
+    },
+    "study/74s/sentence/7b75c66dc29bc146d0f9@7b75c66dc29bc146d0f949920cf51603f8580fabdfd93c47a427b439741607b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1133",
+      "firstSix": "Typical angina is the most common",
+      "sha256": "2ab7cd53cff575d6b9ee0209e1740a3d95944c86a4ac91d6c6227ca29a59f295",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1136",
+          "firstSix": "The prevalence of angina increases with",
+          "sha256": "7f8cd341a392bef026e9823da18fd57b21c42670137b90dc08ca27b464535fa1"
+        }
+      ]
+    },
+    "study/74s/row/2cc8bac87329f5262a3a@2cc8bac87329f5262a3a6746960fb12eb8c2cb7fa25b76ed5acaf4f009e1bfb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "At the other extreme patients with",
+      "sha256": "05fffc13307ea72b427f4cea8e606000642d29501e5febcbd965c13f0ff81fcb"
+    },
+    "study/74s/sentence/14c2a6b9593a8cae5e17@14c2a6b9593a8cae5e174fd042eb147ae0d2c803d0948ecb661a9f77e6f1e8e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Additionally by using highly sensitive neurocognitive",
+      "sha256": "3fe122090d028edbe2799f1af62c9f86b300ae1c613198e0aa8d36b8db1496a0"
+    },
+    "study/74s/row/bd227c3c3da671c084f6@bd227c3c3da671c084f681618c422f3ba2c08596e8c686d38448474cdc3e412f": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "A calculated SCORE2 or SCORE2-OP 20",
+      "sha256": "7e10f968843840581f47a6af8b76816adce53139f6328d5c00c3fcf6d4b4306b",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "Therefore for patients at very high",
+          "sha256": "cf8349f31f79b9643c8e238b9444449f8c2f01887078ab95959105d296dd4151"
+        },
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Documented ASCVD either clinical or unequivocal",
+          "sha256": "da5e7d901599f241dc437103834fc059ef54cff88edd5caf73aa69113e617652"
+        }
+      ]
+    },
+    "study/74s/sentence/31cc67cced3073686ff5@31cc67cced3073686ff52db159def832f3e25c5da417bbd66d1c1780a0a3e162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Additionally a recent trial found that",
+      "sha256": "77fdeb548272e66169f22aa26609a9bdadbbbbfd2662648e258f870cae3e34d8"
+    },
+    "question/mcq-f947767591dd2fd3fba78179/option/1@c56ce517aac4999aa2a591b471d6a9fe5ed3333ce2a646caefa8874fd447e59f": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "I A For frail older patients",
+      "sha256": "e0153e029928fad0c58ce4c2dc9b19d7fa031184f1489577cd48e7d97ba52b73"
+    },
+    "study/74s/sentence/44a8dd08dc54ef45c916@44a8dd08dc54ef45c9163962df5a2aa8d56e0cc736d16c934778e6d0751b1589": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "One study of NSTEMI patients 80",
+      "sha256": "202556b08273a4624b8b01333758fc237e29b4018027b6a2779d17c394ee7c74"
+    },
+    "study/74s/sentence/6f9c0d9bc84417e398d3@6f9c0d9bc84417e398d332f21c665db314eaeb22f9ad789544de37f5e265e187": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Diminution of the femoral pulses or",
+      "sha256": "96a248b945f9c7ff38b3c2336ccef13ef6dd2807691fcced2f8169e435785618",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1137",
+          "firstSix": "Performing ankle-brachial indices remains a useful",
+          "sha256": "2c19152a457699949875a23cc36762a4d2a5c03efc104804db9e961cf62b063c"
+        }
+      ]
+    },
+    "study/74s/row/5d100ac6ef9792f5e733@5d100ac6ef9792f5e73375a44c83a06f50ab9be749a8a8c897ffff6a24f1e9e2": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "It can be used as an",
+      "sha256": "cf02a637cd312c2b0b8d9546c958966ccc1cdaa75ca1c10bf8afd33c44af9797",
+      "also": [
+        {
+          "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+          "locator": "PDF p. 47",
+          "firstSix": "atrioventricular conduction disorders 554 and should",
+          "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90"
+        }
+      ]
+    },
+    "study/74s/sentence/c5f09a958e5055a0af5c@c5f09a958e5055a0af5c1f7cde0973cf5875f985153fca1dc56b115299c64afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "Patients with CABG aged 75 or",
+      "sha256": "55b06f760a208e75710b1928510b5b4628345b09a52eca98b42b4330ab187eb3"
+    },
+    "study/74s/sentence/a2f206fca6a4443f6ee9@a2f206fca6a4443f6ee943130b937714956b284b470dd107ff24fd86e01a0687": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "and an MD of 75 100",
+      "sha256": "9ac85770c4554486e683682fed8cd20207c5bbe9338751b5e8d92737dae1c752",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "In the latter focus on supply-demand",
+          "sha256": "54a3151dd3f70c8f961f6c12499c6dfdb343d4d344f1dcfae77d3e5617bb7e96"
+        }
+      ]
+    },
+    "study/74s/sentence/7256040220e877882abe@7256040220e877882abe7d9afb1f57ac26ce5d1fbff772bcfc2c876d47efeb3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "Patient Preferences Cardiac treatment plans need",
+      "sha256": "629ba9396b74d8ae9f242f1a60c73fb3ffd0549a9a995a9bff853f6739f4ca5c"
+    },
+    "study/74s/sentence/0bdcd01b7d12aa056bbe@0bdcd01b7d12aa056bbe1040288c4bc8c9702172fe3e269dc5695e6c8bfeb73a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "Troponin 99th percentile of the URL",
+      "sha256": "4f4e36827cca4d57e5682abb5e4d0cede9d0247c1fe1f9848fbb22922bf579e0"
+    },
+    "study/74s/sentence/515f99f7756e6e027ffe@515f99f7756e6e027ffe269ad034ebb741c71588e521538e217ca957193456d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1147",
+      "firstSix": "When goals of care prioritize comfort",
+      "sha256": "65306386d2ece934e3b0a7755cbd67ba4d65512fa048604e9935151d431a27ca"
+    },
+    "study/74s/sentence/cb0b80213ac723232f6f@cb0b80213ac723232f6f37b3fefffbb6bfcc74c12a82321eee90bbec27e6045e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2100",
+      "firstSix": "When these therapies are not sufficient",
+      "sha256": "27cf40be1679db077dc9a1c63e3f184511f3945e95de9e23eb9bfb86e6c94695"
+    },
+    "study/74s/sentence/821b5c3872232065d08b@821b5c3872232065d08bc7f517e2c3c92e684a87b6a9777a7d9b06ad819d3512": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "No Pharm stress Previous coronary revascularization",
+      "sha256": "5c8c6ac93de0fe7859765f6b0b765efb7fefbff1563b717583e4351b64f6f8f6"
+    },
+    "study/74s/sentence/45d6a788d5a62386a68d@45d6a788d5a62386a68db789cc4e54854bc279df437f3e1e16ec5efe66f19dc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "There is no question that for",
+      "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+    },
+    "study/74s/sentence/82233037a658dfe51793@82233037a658dfe51793fc5d7b4d5cec37c0ab17eb288e3edf977c40831716fb": {
+      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "5 Treatment of acute STEMI patients",
+      "sha256": "a83ccdd9ce121038c1bfadf09ab54d1d9307a010023acba274f91b6edebbdc3e",
+      "also": [
+        {
+          "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Dose table for patients with severe",
+          "sha256": "5fc49be7283a11cadd6b42957103a5efa1da7bfbc41eefb36c457dbbc91f71f3"
+        }
+      ]
+    },
+    "study/74s/sentence/2ef89392eaac5aedb707@2ef89392eaac5aedb7072172163e781412db7eba3dc7fbdf07320a5c380925bd": {
+      "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Initiate dosing with 75 IU/kg 0.75",
+      "sha256": "ead1572bda2885f8c5b80731c0cd3651b25fe62b729aae465c9c7bbb6e3aaebd",
+      "also": [
+        {
+          "source": "guidelines/EMA-inhixa-epar-product-information_en.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Moderate and mild renal impairment Although",
+          "sha256": "3b582575edd83d9e478f4eaca1a338f2f6e5caa5625289900ae4460c41bd4080"
+        }
+      ]
+    },
+    "question/mcq-13e618f70748ac4d528540ae/option/3@82f0847d1675760f35f8c300b01b5f8a82b2657c660bfd108dc9c55e6f32b691": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "Thus β-blockers should be administered to",
+      "sha256": "a866ab35285beeaa81a880784b39f6b786f6b026a53131a0a422517c107d8da6"
+    },
+    "study/74s/sentence/9e460978042311c0c614@9e460978042311c0c6149aa34ac59a199db9c246c2539e3efd057173b716a9af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In older patients with baseline ECGs",
+      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    },
+    "study/74s/sentence/1386b25c8cafddc0af3d@1386b25c8cafddc0af3dddb94e886701580b62d104776001fde908a1be526a3a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Relative contraindications to fibrinolytic therapy which",
+      "sha256": "75acb63c385de10fe828eb86e5ca108a5fac01766386a0242722c90fb844e276"
+    },
+    "study/74s/sentence/73199e9a6cdd5f418ba8@73199e9a6cdd5f418ba89113472151b666b6e287f46864e5b158861c6a82079d": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "7 Ongoing beta blocker therapy is",
+      "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
+    },
+    "study/74s/sentence/38b3557cd5369f74cbc3@38b3557cd5369f74cbc31984cca26930cb9c5776aafc9f75ca693891f724b7de": {
+      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "DM with target organ damage c",
+      "sha256": "0399af2e1b01221a4a415bc6384f2f19e27ae5239a17e689d71c51712e1215b4",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "cTarget organ damage is defined as",
+          "sha256": "af635ce1d1eb81d75fc32bcc0bf77bfdb46624ae4aa8fa44ad2acb348444cba6"
+        }
+      ]
+    },
+    "study/74s/row/fe9817671df3aae64ad3@50bc334734b10e549ddd94cdfab3e2106be276f54217932c7203f63d8e27017e": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "Fibrinolysis at the time of fibrinolysis",
+      "sha256": "964889fbfc3a8f1c336ebb25ec60a8375cbf0c590a15641e84b4ab98b13d30d7"
+    },
+    "study/74s/sentence/4398943560f6dc2f9168@4398943560f6dc2f916804e5cb478eee9a8d05719d7a4a1ae2d02178f3752fd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1144",
+      "firstSix": "The use of third-generation stents has",
+      "sha256": "74b32a899eeee99f16b31d0107a1e5783c7059f3115e490995cc15469823b2a3"
+    },
+    "study/74s/sentence/1f9e9867ece5fed1ab47@1f9e9867ece5fed1ab4749929fe787bd6622cc7bd92daf1586a996a673b55b5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "MEDICAL MANAGEMENT Antiplatelet Therapy There is",
+      "sha256": "9ff6fd3709d6764ef277dd4b980110bf0d5e54d0c8248df06d0c2905f15f9cc7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1141",
+          "firstSix": "There is no question that for",
+          "sha256": "95e6d3f140938b1fd207e93ddac837d84a5a6803f42722ec20892b7b433d44ce"
+        }
+      ]
+    },
+    "study/74s/row/afb29be4890584d5d593@e740cc1d5fde2a1897c460e3b981f9775989d964b4677ade10c4795ed92a6b9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "A meta-analysis of data from patients",
+      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1"
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/3@a632216ff4e6f480f4d648b502e2359388b62d2df54ef777e1e78f2afc9438b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Guidelines advise against repeat testing within",
+      "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "There is no need to repeat",
+          "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9"
+        }
+      ]
+    },
+    "study/74s/sentence/ffccceb8a6e37275b939@ffccceb8a6e37275b939ce19f7f6b8dcc76ff4037250c8c1713b167fffe50931": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1137",
+      "firstSix": "Beyond the standard history physical examination",
+      "sha256": "955a6efef785fa0aa98641eeeeb3f14bb164b7bb1ecb805820ee4b9166b198c1"
+    },
+    "study/74s/sentence/30f9f6910fa247065e9e@30f9f6910fa247065e9ec8f2a609fddbac534118fe5ba99e5bc9eedb654c1bab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Guidelines advise against repeat testing within",
+      "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+    },
+    "study/74s/sentence/4721a3ae5f4d67ea7b90@4721a3ae5f4d67ea7b90badf88f2446ebfc7c1e52414c24f8714626351b969f8": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "7 Ongoing beta blocker therapy is",
+      "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
+    },
+    "study/74s/sentence/5f32774bedbfd1b4ffb7@5f32774bedbfd1b4ffb735d1f5619c870f8ff17eae2ba5235d0007937902f226": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1141",
+      "firstSix": "A meta-analysis of data from patients",
+      "sha256": "d1b2bec5bb3355ba90581613f8cf29d0e0292aaf3adb145df2130e60cef87ea1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1140",
+          "firstSix": "Over 5 years aspirin did not",
+          "sha256": "4aab00c8f822d7d65c8e293839b28cc3c50d199f586d65ddcbac78657b4c8112"
+        }
+      ]
+    },
+    "study/74s/sentence/595cc3891a0543c7eb76@595cc3891a0543c7eb760a786b31ed676736d4f2bb08260788a0e06947cf5602": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Revascularization does continue to provide important",
+      "sha256": "47582a75b271b40ef0895792b9dd2a630b95282228fb0b10fb2f2f75f8567541"
+    },
+    "study/74s/sentence/f77a4c0035b362dc39be@f77a4c0035b362dc39be733a69724c66039660394934c102ef7ecf4ad21cc56f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "On the other hand if patients",
+      "sha256": "9e46fdbefe6a51c333be866a7e5b29296917bff296c65e29342313d32de49c0c"
+    },
+    "study/74s/sentence/1e87e75c04c76949e666@1e87e75c04c76949e66655e5c522a335c7af8eaa33dbe718fd3cd6f0958d5c07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "It also improves survival for those",
+      "sha256": "26173007afc4f86e7377e4478637899db6927568b3427d6aaf1fb6141ce3d484"
+    },
+    "study/74s/row/0ab82d7b3b4b9a6b976a@aa0dd0b755b4aa663bde57ba48ec66bc0a96d5b2ceaf78a5b1ffafb3a5941538": {
+      "source": "Harrison 22e",
+      "locator": "p. 3251",
+      "firstSix": "Bempedoic acid is associated with increased",
+      "sha256": "d55807791e1b23f7a4284a1478a3c9c9d9c67cf243651c0be74b8e5d754d76cb"
+    },
+    "study/74s/row/089075bf8f969d1334a1@4ab3083d76ecc6c6535544eacfaa5c1cd0b7e378befcd969886eeec5cbd7e7cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Prasugrel has a black box warning",
+      "sha256": "741a282bd33054c9168907263d642d6a7bd5911320c6aa7ec61195c2f1100634",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 944",
+          "firstSix": "Because patients older than 75 years",
+          "sha256": "76459d7600c1ce76cf17a1a77045eac9d3efb40f50ff4260999ec14cde0c6d7c"
+        }
+      ]
     }
   },
   "corrections": {
@@ -598958,8 +601260,8 @@
       "change": "5ceed9d5e3eb491911e6f7d87c2b90e33dc9fbf62f8c88d36ccb1bc76d391054"
     },
     "question/mcq-13e618f70748ac4d528540ae": {
-      "issue": "explanation-contrast",
-      "change": "e6593eb679ab96f8e892fe50b7b08d4361c7d2de2d8cebec532986150898cdfe"
+      "issue": "t15-2712/s74/mcq-13e618f70748ac4d528540ae",
+      "change": "ac88255632a4485df423fb4d38b23c3e8af1d8ef55a438ccaa1b18ea223111a3"
     },
     "question/mcq-13ec837d5d1d2185d165b744": {
       "issue": "parked-unchecked-16.12.2026",
@@ -604614,8 +606916,8 @@
       "change": "dd3eede81915c63c42aded2cb23aa1a39751047dead71839e48f4648c36ed34b"
     },
     "question/mcq-4832b2f7ac649b632574fcc1": {
-      "issue": "explanation-contrast",
-      "change": "d62f250057d2428cb41c0974a630eee25df1e850048d3a0bc56468c0e6c43200"
+      "issue": "t15-2712/s74/mcq-4832b2f7ac649b632574fcc1",
+      "change": "6016d43026d90312c5194dfd1c6ca3fccc6936b1c7e5e6fa489703e4cd59891f"
     },
     "question/mcq-4836517560af31775ad04d18": {
       "issue": "parked-unchecked-16.12.2026",
@@ -610238,8 +612540,8 @@
       "change": "b8d323f004b5d01e3c51c1a1401a30167009eb1c0225707de4a6d6b2d23ed9da"
     },
     "question/mcq-7b6cc300fca7b2feb736490d": {
-      "issue": "lost-facts-2612/mcq-7b6cc300fca7b2feb736490d",
-      "change": "ebc1a433b363cdec1a22a5625726bf55cb1ebcbc79678047bf3ce14eeef56f0c"
+      "issue": "t15-2712/s74/mcq-7b6cc300fca7b2feb736490d",
+      "change": "a777bfb6479a6169ffd9ce9eb37c618fae423630f1aaee74e0a847b58c2bf670"
     },
     "question/mcq-7b70f07311595f68ed7aa9ea": {
       "change": "2da1c2df2aa27d6f14e723132a0673d578d9bbb6a59dd313d2014d5ad9ff5f70",
@@ -611962,8 +614264,8 @@
       "change": "38458afd7161b0d25da48f6bac721f29c27c25377e6eae5f3a810aac6113f567"
     },
     "question/mcq-8c6249eede6e862a64792745": {
-      "issue": "explanation-contrast",
-      "change": "cb1b92b5ed00aa1540ff954480d93861290ffd327e8fcab0db685329be96beab"
+      "issue": "t15-2712/s74/mcq-8c6249eede6e862a64792745",
+      "change": "b4abde344bc4e404cea3472a229135d63416fbace6ed4014c2f58bd7fef2709d"
     },
     "question/mcq-8c634d791bfa8fb79fa28c25": {
       "issue": "past-2612/st60/mcq-8c634d791bfa8fb79fa28c25",
@@ -614414,8 +616716,8 @@
       "change": "eedc3faa0e15beb5b70b6538a1fabb5c0f4a816efa2efa30653f5ff7083c816c"
     },
     "question/mcq-a319097e2793cc5213edb7ad": {
-      "issue": "explanation-contrast",
-      "change": "c7dd6e9fb705cfadcac749c201cde6b3a7235016bb0f16bf3b3b06302fd3d4dd"
+      "issue": "t15-2712/s74/mcq-a319097e2793cc5213edb7ad",
+      "change": "d702f4132d2f2a1bf9dce638b95127457fb23c29e533bb6e31724e195ebbc949"
     },
     "question/mcq-a32b7a0537e12a6509369427": {
       "issue": "parked-unchecked-16.12.2026",
@@ -614642,8 +616944,8 @@
       "change": "603aebdbd1a42c63bd115fe579888e64d41462989e6ea1ebf5639c275fb63b5b"
     },
     "question/mcq-a4e3d6ba430e0534aff9d3e6": {
-      "issue": "explanation-contrast",
-      "change": "e8fac5fbcf06e53a09b06b3e9344bd0500ffd430350352d053049f3e8e0c14b7"
+      "issue": "t15-2712/s74/mcq-a4e3d6ba430e0534aff9d3e6",
+      "change": "12ce5b2d47e9ba7feb6caf204f2aae978261bcf32d901617edbf0ed7b53956fb"
     },
     "question/mcq-a4f15d730720d308efa7a40e": {
       "issue": "explanation-contrast",
@@ -615410,8 +617712,8 @@
       "change": "af8d24c175cc4eba186df85681105c1958831795fc0f334e4fd7dc5b30cf1e5d"
     },
     "question/mcq-ac73d9abee3cf7cd64d43860": {
-      "change": "e47659e1e99a2c8a10e0ed0d1c46f265b611f414dbc87eb7fdbb3217fc350f55",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s74/mcq-ac73d9abee3cf7cd64d43860",
+      "change": "00a35fc2d7f75fd9a823e2fad25cbf8e1c12bedcfb726c988e45f776c5734eee"
     },
     "question/mcq-ac78425d31aff77f8821da4d": {
       "issue": "explanation-contrast",
@@ -623558,8 +625860,8 @@
       "change": "548a7c9569a56db14c4a3b31f4412c6fc3d88888ada26db956ed4dfd24edbb85"
     },
     "question/mcq-f947767591dd2fd3fba78179": {
-      "issue": "explanation-contrast",
-      "change": "77b4ad11525df66e5f6472a2f5c878dbc267280d80bc016651b4b323026448f6"
+      "issue": "t15-2712/s74/mcq-f947767591dd2fd3fba78179",
+      "change": "a1fc0bd85053ddc5dff020a8351a9b541c0ee673c5f9fc9a0eb48b4785ca8841"
     },
     "question/mcq-f94957c688e051f74a5dd7d3": {
       "issue": "lost-facts-2612/mcq-f94957c688e051f74a5dd7d3",
@@ -630562,8 +632864,8 @@
       "change": "0c909d8e3820eed7449ef520de25e41b9d784303d4536d1c6d28b233f2b05113"
     },
     "study/74s": {
-      "issue": "lost-facts-2612/74s",
-      "change": "8227a26eb9502a583928166203bdebc402a6e5ab00803669dbf704c2358f14e4"
+      "issue": "t15-2712/s74/74s",
+      "change": "30cd25fcb0db2e78818c10cbc8a370a4f4ac89053adb7a26b242257747f0ee3b"
     },
     "study/75s": {
       "issue": "t4-2612/s75/75s",

@@ -148609,7 +148609,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Discuss coronary stenting for symptom relief. He wants to keep walking but cannot tolerate the antianginal drugs he has tried.**\n\n**A. Maximal-dose antianginal drug titration.** Medical treatment is appropriate when it controls symptoms and is tolerated. Bradycardia and hypotension already forced him to stop several agents.\n**B. Coronary artery bypass grafting.** Left main disease or an ejection fraction below 35% with viable myocardium would favor bypass. His ejection fraction is 52%.\n**C. Percutaneous coronary stent placement.** Revascularization can improve angina when adverse effects limit medical therapy. Focus on whether the procedure could help him walk comfortably.\n**D. Outpatient palliative care referral.** Palliative care can support someone who prioritizes comfort and avoiding procedures. He has not expressed a wish to avoid intervention.\n\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147.",
+    "explanation": "**Discuss coronary stenting for symptom relief. He wants to keep walking but cannot tolerate the antianginal drugs he has tried.**\n\n**A. Maximal-dose antianginal drug titration.** Higher doses of the same drugs bring back the slow pulse and the low pressure that made him stop. Ranolazine spares both and could be added if his QT and his liver are normal, but it is one more drug and not a higher dose.\n**B. Coronary artery bypass grafting.** Left main disease or an ejection fraction below 35% with viable myocardium would favor bypass. His ejection fraction is 52%.\n**C. Percutaneous coronary stent placement.** Revascularization can improve angina when adverse effects limit medical therapy. Focus on whether the procedure could help him walk comfortably.\n**D. Outpatient palliative care referral.** Palliative care can support someone who prioritizes comfort and avoiding procedures. He has not expressed a wish to avoid intervention.\n\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147. Harrison 22e, p. 2102. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 47.",
     "ref": "Hazzard 8e, pp. 1138, 1144, 1147",
     "images": [],
     "topic": 17,
@@ -148630,7 +148630,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maximal-dose antianginal drug titration.** Medical treatment is appropriate when it controls symptoms and is tolerated. Bradycardia and hypotension already forced him to stop several agents."
+          "body": ". Maximal-dose antianginal drug titration.** Higher doses of the same drugs bring back the slow pulse and the low pressure that made him stop. Ranolazine spares both and could be added if his QT and his liver are normal, but it is one more drug and not a higher dose."
         }
       ],
       [
@@ -148680,7 +148680,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147."
+        "text": "\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147. Harrison 22e, p. 2102. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 47."
       }
     ],
     "content_changed": true
@@ -150760,7 +150760,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A 12% estimate places her at high cardiovascular risk. The treatment goal is below 70 mg/dL with at least a 50% reduction from baseline.**\n\n**A. Below 116 mg/dL.** This goal may be considered for people at low risk. That means a 10-year estimate below 2% on this scale, far under her 12%.\n**B. Below 100 mg/dL.** This goal should be considered at moderate risk. An estimate of at least 2% but below 10% would place her there, and hers is 12%.\n**C. Below 70 mg/dL.** Her 12% falls in the high-risk band of at least 10% and below 20%. The high-risk goal requires both an absolute target and a reduction of at least half from her untreated level.\n**D. Below 55 mg/dL.** This goal, with a reduction of at least 50% from baseline, is recommended at very high risk. She would need an estimate of at least 20% to reach that category by her score.\n\nTrap: The goal below 100 mg/dL belongs to moderate risk. Her calculated risk can put her in a higher category even without diabetes.\n\nReference · Hazzard 8e, Ch. 74, p. 1141. European Society of Cardiology and European Atherosclerosis Society dyslipidaemia guideline 2019, treatment goals, PDF p. 18 and 2025 focused update, Table 3 and Figure 1, PDF pp. 6–9.",
+    "explanation": "**A 12% estimate places her at high cardiovascular risk. The treatment goal is below 70 mg/dL with at least a 50% reduction from baseline.**\n\n**A. Below 116 mg/dL.** This goal may be considered for people at low risk. That means a 10-year estimate below 2% on this scale, far under her 12%.\n**B. Below 100 mg/dL.** This goal should be considered at moderate risk. An estimate of at least 2% but below 10% would place her there, and hers is 12%.\n**C. Below 70 mg/dL.** Her 12% falls in the high-risk band of at least 10% and below 20%. The high-risk goal requires both an absolute target and a reduction of at least half from her untreated level.\n**D. Below 55 mg/dL.** This goal, with a reduction of at least 50% from baseline, is recommended at very high risk. She would need an estimate of at least 20% to reach that category by her score.\n\nTrap: A goal is not yet a prescription. Above 75 without vascular disease first decide with her whether a statin is worth taking.\n\nReference · Hazzard 8e, Ch. 74, p. 1141. European Society of Cardiology and European Atherosclerosis Society dyslipidaemia guideline 2019, treatment goals, PDF p. 18 and 2025 focused update, Table 3 and Figure 1, PDF pp. 6–9. American College of Cardiology and American Heart Association dyslipidemia guideline 2026, PDF p. 74.",
     "ref": "Hazzard 8e, Ch. 74, p. 1141. European Society of Cardiology and European Atherosclerosis Society dyslipidaemia guideline 2019, treatment goals, PDF p. 18 and 2025 focused update, Table 3 and Figure 1, PDF pp. 6–9",
     "images": [],
     "topic": 17,
@@ -150831,7 +150831,7 @@
         ]
       },
       {
-        "text": "\nTrap: The goal below 100 mg/dL belongs to moderate risk. Her calculated risk can put her in a higher category even without diabetes.\n\nReference · Hazzard 8e, Ch. 74, p. 1141. European Society of Cardiology and European Atherosclerosis Society dyslipidaemia guideline 2019, treatment goals, PDF p. 18 and 2025 focused update, Table 3 and Figure 1, PDF pp. 6–9."
+        "text": "\nTrap: A goal is not yet a prescription. Above 75 without vascular disease first decide with her whether a statin is worth taking.\n\nReference · Hazzard 8e, Ch. 74, p. 1141. European Society of Cardiology and European Atherosclerosis Society dyslipidaemia guideline 2019, treatment goals, PDF p. 18 and 2025 focused update, Table 3 and Figure 1, PDF pp. 6–9. American College of Cardiology and American Heart Association dyslipidemia guideline 2026, PDF p. 74."
       }
     ],
     "content_changed": true
@@ -181125,7 +181125,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Choose ramipril alone to add to the discharge regimen. It suits her hypertension and mild ventricular dysfunction after infarction, while her slow pulse argues for caution with bisoprolol.**\n\n**A. LERCANIDIPINE (VASODIP), BISOPROLOL (CARDILOC).** With her pulse already at 58, adding bisoprolol could produce clinically important bradycardia.\n**B. LERCANIDIPINE (VASODIP), RAMIPRIL (TRITACE).** Lercanidipine could be reconsidered if pressure remains high on ramipril. Her discharge readings do not suggest that need now.\n**C. RAMIPRIL (TRITACE).** An angiotensin-converting enzyme inhibitor is appropriate in coronary disease with hypertension or impaired ventricular function.\n**D. BISOPROLOL (CARDILOC).** Beta blockade may help after infarction, but its use depends on her ability to tolerate it.\n\nTrap: Do not use lercanidipine just because it was her previous prescription. Recheck how well she tolerates blood pressure lowering after discharge.\n\nReference · Hazzard 8e, pp. 1141, 1143, 1147, 1225; Harrison 22e, p. 2102.",
+    "explanation": "**She goes home with ramipril alone added to the three drugs. An infarction with a mildly reduced ejection fraction and high blood pressure asks for an angiotensin-converting enzyme (ACE) inhibitor, and her pulse of 58 leaves no room for bisoprolol.**\n\n**A. LERCANIDIPINE (VASODIP), BISOPROLOL (CARDILOC).** Bisoprolol could slow a pulse of 58 too far. And this pair leaves out ramipril, which her blood pressure and her ejection fraction both ask for.\n**B. LERCANIDIPINE (VASODIP), RAMIPRIL (TRITACE).** Ramipril is right, but her pressure is already 116/80. Lercanidipine comes back only if the pressure stays high on ramipril.\n**C. RAMIPRIL (TRITACE).** An angiotensin-converting enzyme inhibitor is appropriate in coronary disease with hypertension or impaired ventricular function.\n**D. BISOPROLOL (CARDILOC).** After an infarction an ejection fraction of 40% to 49% is a good reason for a beta-blocker. Her pulse of 58 is what stops it. With a faster pulse she would get it beside ramipril.\n\nTrap: The ejection fraction of 45% pulls toward bisoprolol. Look at the pulse before you write it.\n\nReference · Hazzard 8e, pp. 1141, 1143, 1147, 1225; Harrison 22e, p. 2102. Rossello et al., Lancet 2025.",
     "ref": "Hazzard 7e · p. 1161",
     "images": [],
     "topic": 17,
@@ -181148,14 +181148,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". LERCANIDIPINE (VASODIP), BISOPROLOL (CARDILOC).** With her pulse already at 58, adding bisoprolol could produce clinically important bradycardia."
+          "body": ". LERCANIDIPINE (VASODIP), BISOPROLOL (CARDILOC).** Bisoprolol could slow a pulse of 58 too far. And this pair leaves out ramipril, which her blood pressure and her ejection fraction both ask for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". LERCANIDIPINE (VASODIP), RAMIPRIL (TRITACE).** Lercanidipine could be reconsidered if pressure remains high on ramipril. Her discharge readings do not suggest that need now."
+          "body": ". LERCANIDIPINE (VASODIP), RAMIPRIL (TRITACE).** Ramipril is right, but her pressure is already 116/80. Lercanidipine comes back only if the pressure stays high on ramipril."
         }
       ],
       [
@@ -181169,13 +181169,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". BISOPROLOL (CARDILOC).** Beta blockade may help after infarction, but its use depends on her ability to tolerate it."
+          "body": ". BISOPROLOL (CARDILOC).** After an infarction an ejection fraction of 40% to 49% is a good reason for a beta-blocker. Her pulse of 58 is what stops it. With a faster pulse she would get it beside ramipril."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Choose ramipril alone to add to the discharge regimen. It suits her hypertension and mild ventricular dysfunction after infarction, while her slow pulse argues for caution with bisoprolol.**\n"
+        "text": "**She goes home with ramipril alone added to the three drugs. An infarction with a mildly reduced ejection fraction and high blood pressure asks for an angiotensin-converting enzyme (ACE) inhibitor, and her pulse of 58 leaves no room for bisoprolol.**\n"
       },
       {
         "options": [
@@ -181198,7 +181198,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not use lercanidipine just because it was her previous prescription. Recheck how well she tolerates blood pressure lowering after discharge.\n\nReference · Hazzard 8e, pp. 1141, 1143, 1147, 1225; Harrison 22e, p. 2102."
+        "text": "\nTrap: The ejection fraction of 45% pulls toward bisoprolol. Look at the pulse before you write it.\n\nReference · Hazzard 8e, pp. 1141, 1143, 1147, 1225; Harrison 22e, p. 2102. Rossello et al., Lancet 2025."
       }
     ]
   },
@@ -188244,7 +188244,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The short PR interval and slurred upstroke (delta wave) indicate ventricular preexcitation. If testing is indicated, use pharmacologic stress imaging because his hip limits exercise and preexcitation makes ST changes unreliable.**\n\nLook for the delta wave in I, aVL and V4 to V6. The negative complexes in III and aVF can mimic an old inferior infarct.\n\n**א. אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** His limited exercise capacity and cardiovascular risk factors warrant risk assessment before dismissing further testing.\n**ב. יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload. Even if he reaches it, preexcitation can mask ischemic changes on the tracing.\n**ג. יש צורך צנתור קורונרי לאחר הכנה כילייתית.** Angiography would be more appropriate if he had refractory angina or suspected severe coronary disease.\n**ד. יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. It is for patients at elevated risk whose fitness is unknown or below 4 metabolic equivalents (less than a flight of stairs), when the result would change management.\n\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1. Harrison 22e, pp. 1873, 2094.",
+    "explanation": "**He needs a stress test with a drug and with imaging. His hip stops him from exercising, and his resting tracing hides ischemia: a short PR interval and a slurred upstroke (delta wave) mean preexcitation.**\n\n**א. אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** He has diabetes, kidney failure and high blood pressure, and nobody knows how his heart does on effort. No further test would fit a patient who climbs a flight of stairs without symptoms.\n**ב. יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload. Even if he reaches it, preexcitation can mask ischemic changes on the tracing.\n**ג. יש צורך צנתור קורונרי לאחר הכנה כילייתית.** Angiography would be more appropriate if he had refractory angina or suspected severe coronary disease.\n**ד. יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. It is for patients at elevated risk whose fitness is unknown or below 4 metabolic equivalents (less than a flight of stairs), when the result would change management.\n\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 1873, 1940, 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1.",
     "ref": "GRS — Perioperative Care",
     "images": [
       "data/mcq/images/6061dda9b4d47f6fb51f.png"
@@ -188263,7 +188263,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** His limited exercise capacity and cardiovascular risk factors warrant risk assessment before dismissing further testing."
+          "body": ". אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** He has diabetes, kidney failure and high blood pressure, and nobody knows how his heart does on effort. No further test would fit a patient who climbs a flight of stairs without symptoms."
         }
       ],
       [
@@ -188290,7 +188290,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The short PR interval and slurred upstroke (delta wave) indicate ventricular preexcitation. If testing is indicated, use pharmacologic stress imaging because his hip limits exercise and preexcitation makes ST changes unreliable.**\n\nLook for the delta wave in I, aVL and V4 to V6. The negative complexes in III and aVF can mimic an old inferior infarct.\n"
+        "text": "**He needs a stress test with a drug and with imaging. His hip stops him from exercising, and his resting tracing hides ischemia: a short PR interval and a slurred upstroke (delta wave) mean preexcitation.**\n"
       },
       {
         "options": [
@@ -188313,7 +188313,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1. Harrison 22e, pp. 1873, 2094."
+        "text": "\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 1873, 1940, 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1."
       }
     ]
   },
@@ -196319,7 +196319,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The 86-year-old smoker has no reported vascular disease. Starting a statin for primary prevention at his age requires an individual risk assessment.**\n\n**A. בן 86, ברקע יתר לחץ דם ועישון.** Hypertension and smoking increase risk. Trial evidence for starting a statin after age 75 is limited in people without established disease.\n**B. בת 89 לאחר אוטם והכנסת תומכן.** Her infarct and stent make this secondary prevention. Even older patients can benefit from fewer recurrent vascular events.\n**C. בן 75, עם סוכרת מאוזנת.** At 75 he is still within the diabetes statin recommendation for ages 40 to 75. Good glucose control does not remove the indication.\n**D. בת 79, עם PVD.** Peripheral arterial disease establishes vascular disease even without a previous infarct. It gives her a secondary prevention indication.\n\nTrap: Choosing the oldest patient by age alone misses the distinction. Consider prior vascular events and whether the person is likely to live long enough to benefit.\n\nReference · Hazzard 8e, Ch. 74, pp. 1141, 1142; Hazzard 8e, p. 1571; American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19; American Diabetes Association, Standards of Care in Diabetes 2027, p. S255, recommendation 10.19; ESC/EAS Guidelines for the management of dyslipidaemias 2019, Atherosclerosis 290, p. 181.",
+    "explanation": "**The man of 86 is the only one without vascular disease or diabetes. Above 75 a statin has no proven benefit for such a patient, while each of the other three has a reason for one.**\n\n**A. בן 86, ברקע יתר לחץ דם ועישון.** High blood pressure and smoking raise his risk, but they are not vascular disease. After an infarction, a stent or an ischemic stroke he would need a statin at 86 too.\n**B. בת 89 לאחר אוטם והכנסת תומכן.** Her infarct and stent make this secondary prevention. Even older patients can benefit from fewer recurrent vascular events.\n**C. בן 75, עם סוכרת מאוזנת.** At 75 he is still within the diabetes statin recommendation for ages 40 to 75. Good glucose control does not remove the indication.\n**D. בת 79, עם PVD.** Peripheral arterial disease establishes vascular disease even without a previous infarct. It gives her a secondary prevention indication.\n\nTrap: The woman of 89 is the oldest, and she needs the statin. Ask first about vascular disease, and only then about the age.\n\nCurrent practice: Above 75 without vascular disease a moderate-dose statin may be reasonable when he is likely to live at least 2.5 years (ACC/AHA, 2026).\n\nReference · Hazzard 8e, Ch. 74, pp. 1141, 1142; Hazzard 8e, p. 1571; American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19; American Diabetes Association, Standards of Care in Diabetes 2027, p. S255, recommendation 10.19; ESC/EAS Guidelines for the management of dyslipidaemias 2019, Atherosclerosis 290, p. 181; American College of Cardiology and American Heart Association dyslipidemia guideline 2026, PDF p. 74.",
     "ref": "GRS — Cardiovascular Disease",
     "images": [],
     "topic": 17,
@@ -196336,7 +196336,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 86, ברקע יתר לחץ דם ועישון.** Hypertension and smoking increase risk. Trial evidence for starting a statin after age 75 is limited in people without established disease."
+          "body": ". בן 86, ברקע יתר לחץ דם ועישון.** High blood pressure and smoking raise his risk, but they are not vascular disease. After an infarction, a stent or an ischemic stroke he would need a statin at 86 too."
         }
       ],
       [
@@ -196363,7 +196363,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The 86-year-old smoker has no reported vascular disease. Starting a statin for primary prevention at his age requires an individual risk assessment.**\n"
+        "text": "**The man of 86 is the only one without vascular disease or diabetes. Above 75 a statin has no proven benefit for such a patient, while each of the other three has a reason for one.**\n"
       },
       {
         "options": [
@@ -196386,7 +196386,7 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing the oldest patient by age alone misses the distinction. Consider prior vascular events and whether the person is likely to live long enough to benefit.\n\nReference · Hazzard 8e, Ch. 74, pp. 1141, 1142; Hazzard 8e, p. 1571; American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19; American Diabetes Association, Standards of Care in Diabetes 2027, p. S255, recommendation 10.19; ESC/EAS Guidelines for the management of dyslipidaemias 2019, Atherosclerosis 290, p. 181."
+        "text": "\nTrap: The woman of 89 is the oldest, and she needs the statin. Ask first about vascular disease, and only then about the age.\n\nCurrent practice: Above 75 without vascular disease a moderate-dose statin may be reasonable when he is likely to live at least 2.5 years (ACC/AHA, 2026).\n\nReference · Hazzard 8e, Ch. 74, pp. 1141, 1142; Hazzard 8e, p. 1571; American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19; American Diabetes Association, Standards of Care in Diabetes 2027, p. S255, recommendation 10.19; ESC/EAS Guidelines for the management of dyslipidaemias 2019, Atherosclerosis 290, p. 181; American College of Cardiology and American Heart Association dyslipidemia guideline 2026, PDF p. 74."
       }
     ]
   },
@@ -205868,7 +205868,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Stress echocardiography three years after stenting fits if symptoms warrant reassessment. Elapsed time alone is not a reason to repeat testing.**\n\n**A. CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** If knee disease prevents exercise, a drug can provide the stress stimulus. Limited walking alone does not dictate coronary imaging by computed tomography.\n**B. אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Three years is beyond the two-year interval after stenting in which routine retesting is discouraged. Imaging can help localize ischemia.\n**C. מבחן מאמץ, בבן 70 עם קוצב לב.** A paced rhythm can make the exercise electrocardiogram uninterpretable. Add stress imaging in that situation.\n**D. מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** Four years after bypass is still within the five-year interval in which routine repeat testing is discouraged.\n\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5.",
+    "explanation": "**After a stent the stress test needs imaging, so stress echocardiography suits him. His symptoms are the reason to test; the 2 years after a stent only rule out routine tests.**\n\n**A. CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** Bad knees alone do not ask for coronary computed tomography: a drug can stress the heart when he cannot walk.\n**B. אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Three years is beyond the two-year interval after stenting in which routine retesting is discouraged. Imaging can help localize ischemia.\n**C. מבחן מאמץ, בבן 70 עם קוצב לב.** A paced rhythm can make the exercise electrocardiogram uninterpretable. Add stress imaging in that situation.\n**D. מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** After a bypass, as after a stent, the test needs imaging, and this one has none. Without new symptoms he would need no test at all: four years are still inside the five without routine tests.\n\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: Coronary CT angiography or stress imaging is the first test in suspected coronary disease (ESC, 2024). So today CT would be accepted for the man with bad knees too, unless his arteries are full of calcium or his kidneys are very weak.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29.",
     "ref": "Hazzard 8e · p. 1138-1139 · Figure 74-5",
     "images": [],
     "topic": 17,
@@ -205886,7 +205886,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** If knee disease prevents exercise, a drug can provide the stress stimulus. Limited walking alone does not dictate coronary imaging by computed tomography."
+          "body": ". CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** Bad knees alone do not ask for coronary computed tomography: a drug can stress the heart when he cannot walk."
         }
       ],
       [
@@ -205907,13 +205907,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** Four years after bypass is still within the five-year interval in which routine repeat testing is discouraged."
+          "body": ". מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** After a bypass, as after a stent, the test needs imaging, and this one has none. Without new symptoms he would need no test at all: four years are still inside the five without routine tests."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stress echocardiography three years after stenting fits if symptoms warrant reassessment. Elapsed time alone is not a reason to repeat testing.**\n"
+        "text": "**After a stent the stress test needs imaging, so stress echocardiography suits him. His symptoms are the reason to test; the 2 years after a stent only rule out routine tests.**\n"
       },
       {
         "options": [
@@ -205936,7 +205936,7 @@
         ]
       },
       {
-        "text": "\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5."
+        "text": "\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: Coronary CT angiography or stress imaging is the first test in suspected coronary disease (ESC, 2024). So today CT would be accepted for the man with bad knees too, unless his arteries are full of calcium or his kidneys are very weak.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29."
       }
     ]
   },
@@ -703882,7 +703882,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refer for revascularization assessment. His multivessel disease and ejection fraction below 35% make survival relevant even with infrequent angina.**\n\n**A. Reserve revascularization for refractory angina.** An initial medical approach can suit stable patients with an ejection fraction of at least 35%. His ejection fraction is 30%.\n**B. Refer now for coronary revascularization.** His three-vessel disease and ejection fraction of 30% indicate a survival benefit, and referral matches his wish to live longer and his acceptance of procedural risk.\n**C. Add an oral anticoagulant to current therapy.** Oral anticoagulants add bleeding risk and are not recommended for coronary disease without another indication, such as atrial fibrillation.\n**D. Add another antianginal drug and defer procedures.** His angina is infrequent, and further drug treatment would forgo the survival benefit of revascularization given his ventricular function and anatomy.\n\nTrap: Waiting for refractory angina focuses on symptom relief alone. In the referral discussion, distinguish a survival benefit from the relief an elective stent might offer.\n\nReference · Hazzard 8e, Ch. 74, pp. 1138, 1140.",
+    "explanation": "**Refer for revascularization assessment. His multivessel disease and ejection fraction below 35% make survival relevant even with infrequent angina.**\n\n**A. Reserve revascularization for refractory angina.** An initial medical approach can suit stable patients with an ejection fraction of at least 35%. His ejection fraction is 30%.\n**B. Refer now for coronary revascularization.** His three-vessel disease and ejection fraction of 30% indicate a survival benefit, and referral matches his wish to live longer and his acceptance of procedural risk.\n**C. Add an oral anticoagulant to current therapy.** Oral anticoagulants add bleeding risk and are not recommended for coronary disease without another indication, such as atrial fibrillation.\n**D. Add another antianginal drug and defer procedures.** His angina is infrequent, and further drug treatment would forgo the survival benefit of revascularization given his ventricular function and anatomy.\n\nTrap: Waiting for refractory angina focuses on symptom relief alone. In the referral discussion, distinguish a survival benefit from the relief an elective stent might offer.\n\nCurrent practice: At an ejection fraction this low the longer life is proven for bypass surgery and not for stents (ESC, 2024). So send him to a team that can operate.\n\nReference · Hazzard 8e, Ch. 74, pp. 1138, 1140. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 65.",
     "ref": "Hazzard 8e, Ch. 74, pp. 1138, 1140",
     "images": [],
     "topic": 17,
@@ -703951,7 +703951,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting for refractory angina focuses on symptom relief alone. In the referral discussion, distinguish a survival benefit from the relief an elective stent might offer.\n\nReference · Hazzard 8e, Ch. 74, pp. 1138, 1140."
+        "text": "\nTrap: Waiting for refractory angina focuses on symptom relief alone. In the referral discussion, distinguish a survival benefit from the relief an elective stent might offer.\n\nCurrent practice: At an ejection fraction this low the longer life is proven for bypass surgery and not for stents (ESC, 2024). So send him to a team that can operate.\n\nReference · Hazzard 8e, Ch. 74, pp. 1138, 1140. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 65."
       }
     ],
     "he": {
@@ -761429,7 +761429,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Offer coronary angiography during this admission. Elevated troponin and ST depression remain concerning for infarction despite pain relief.**\n\n**A. Coronary angiography during this admission.** A Norwegian trial favored invasive care at age 80 or older. A later trial found no significant reduction in the combined risk of cardiovascular death or nonfatal infarction.\n**B. Drug treatment, with angiography if pain recurs.** A selective strategy reserves angiography for recurrent or refractory ischemia. Discuss his procedural risk and goals before choosing it.\n**C. An exercise stress test before he goes home.** Exercise testing would be more appropriate after excluding an acute infarction.\n**D. Fibrinolytic treatment in the emergency room.** This reperfusion treatment is for suitable patients with ST elevation. He has ST depression.\n\nTrap: Waiting until pain recurs ignores the objective evidence of risk. His age alone should not determine treatment.\n\nReference · Hazzard 8e, Ch. 74, pp. 1143–1145. Kunadian et al., Invasive Treatment Strategy for Older Patients with Myocardial Infarction, N Engl J Med 2024, Conclusions.",
+    "explanation": "**Offer coronary angiography during this admission. Elevated troponin and ST depression remain concerning for infarction despite pain relief.**\n\n**A. Coronary angiography during this admission.** A Norwegian trial favored invasive care at age 80 or older. A later trial found no significant reduction in the combined risk of cardiovascular death or nonfatal infarction.\n**B. Drug treatment, with angiography if pain recurs.** Waiting for new pain can be right for a patient who does not want a procedure, or for a frail one after you weigh his risk and his gain. He lives alone, drives and tends a vineyard, and he wants to stay active.\n**C. An exercise stress test before he goes home.** Exercise testing would be more appropriate after excluding an acute infarction.\n**D. Fibrinolytic treatment in the emergency room.** This reperfusion treatment is for suitable patients with ST elevation. He has ST depression.\n\nTrap: Waiting until pain recurs ignores the objective evidence of risk. His age alone should not determine treatment.\n\nReference · Hazzard 8e, Ch. 74, pp. 1143–1145. Kunadian et al., Invasive Treatment Strategy for Older Patients with Myocardial Infarction, N Engl J Med 2024, Conclusions. European Society of Cardiology, acute coronary syndromes guideline, 2023, PDF p. 14.",
     "ref": "Hazzard 8e, Ch. 74, pp. 1143–1145",
     "images": [],
     "topic": 17,
@@ -761455,7 +761455,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Drug treatment, with angiography if pain recurs.** A selective strategy reserves angiography for recurrent or refractory ischemia. Discuss his procedural risk and goals before choosing it."
+          "body": ". Drug treatment, with angiography if pain recurs.** Waiting for new pain can be right for a patient who does not want a procedure, or for a frail one after you weigh his risk and his gain. He lives alone, drives and tends a vineyard, and he wants to stay active."
         }
       ],
       [
@@ -761498,7 +761498,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting until pain recurs ignores the objective evidence of risk. His age alone should not determine treatment.\n\nReference · Hazzard 8e, Ch. 74, pp. 1143–1145. Kunadian et al., Invasive Treatment Strategy for Older Patients with Myocardial Infarction, N Engl J Med 2024, Conclusions."
+        "text": "\nTrap: Waiting until pain recurs ignores the objective evidence of risk. His age alone should not determine treatment.\n\nReference · Hazzard 8e, Ch. 74, pp. 1143–1145. Kunadian et al., Invasive Treatment Strategy for Older Patients with Myocardial Infarction, N Engl J Med 2024, Conclusions. European Society of Cardiology, acute coronary syndromes guideline, 2023, PDF p. 14."
       }
     ],
     "he": {
