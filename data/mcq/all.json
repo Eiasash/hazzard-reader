@@ -174089,7 +174089,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The older exam approach starts erythropoietin and considers luspatercept after failure. Luspatercept is now an initial option for this untreated patient with lower-risk disease and transfusion dependence.**\n\n**A. Lenalidomide.** A deletion of chromosome 5q would favor this drug for transfusion-dependent anemia, whereas his cytogenetics are normal.\n**B. Azacitidine.** A higher risk of progression would favor disease-directed hypomethylating therapy, whereas reducing transfusion needs is his immediate goal.\n**C. Iron chelation.** Chronic transfusions can cause iron overload. Chelation addresses accumulated iron in appropriate lower-risk patients, rather than the anemia requiring repeated transfusions.\n**D. Luspatercept.** He needs regular transfusions and has never received an erythropoiesis-stimulating drug. In this setting luspatercept achieved transfusion independence more often than epoetin alfa.\n\nTrap: Lenalidomide fits transfusion-dependent anemia with a chromosome 5q deletion, but his cytogenetics are normal.\n\nKey note: Hazzard lists erythropoietin first when levels are below 500 mU/mL and considers luspatercept after failure. Newer trial evidence supports luspatercept as an initial option in transfusion-dependent lower-risk disease.\n\nReference · Hazzard 8e, ch. 95, pp. 1485–1486, Table 95-4. Della Porta and colleagues, Lancet Haematology 2024, Interpretation. Luspatercept European product information, section 4.1, p. 2. Lenalidomide prescribing information, section 1.2.",
+    "explanation": "**He needs regular transfusions for lower-risk disease, so luspatercept can be his first drug. The older order is erythropoietin first, and luspatercept when it fails.**\n\n**A. Lenalidomide.** A deletion of chromosome 5q would favor this drug for transfusion-dependent anemia, whereas his cytogenetics are normal.\n**B. Azacitidine.** A higher risk of progression would favor disease-directed hypomethylating therapy, whereas reducing transfusion needs is his immediate goal.\n**C. Iron chelation.** Chronic transfusions can cause iron overload. Chelation addresses accumulated iron in appropriate lower-risk patients, rather than the anemia requiring repeated transfusions.\n**D. Luspatercept.** He needs regular transfusions and has never received an erythropoiesis-stimulating drug. In this setting luspatercept achieved transfusion independence more often than epoetin alfa.\n\nTrap: Lenalidomide fits transfusion-dependent anemia with a chromosome 5q deletion, but his cytogenetics are normal.\n\nKey note: Hazzard lists erythropoietin first when levels are below 500 mU/mL and considers luspatercept after failure. Newer trial evidence supports luspatercept as an initial option in transfusion-dependent lower-risk disease.\n\nReference · Hazzard 8e, ch. 95, pp. 1485–1486, Table 95-4. Della Porta and colleagues, Lancet Haematology 2024, Interpretation. Luspatercept European product information, section 4.1, p. 2. Lenalidomide prescribing information, section 1.2.",
     "ref": "Hazzard 8e, ch. 95, pp. 1485–1486, Table 95-4. Della Porta and colleagues, Lancet Haematology 2024, Interpretation. Luspatercept European product information, section 4.1, p. 2. Lenalidomide prescribing information, section 1.2",
     "images": [],
     "topic": 25,
@@ -174140,7 +174140,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The older exam approach starts erythropoietin and considers luspatercept after failure. Luspatercept is now an initial option for this untreated patient with lower-risk disease and transfusion dependence.**\n"
+        "text": "**He needs regular transfusions for lower-risk disease, so luspatercept can be his first drug. The older order is erythropoietin first, and luspatercept when it fails.**\n"
       },
       {
         "options": [
@@ -175124,7 +175124,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce bortezomib because the neuropathy now prevents cooking and telephone use despite preserved independence in basic self-care.**\n\n**A. Lower the bortezomib dose.** Her neuropathy limits cooking and telephone use but not self-care. A lower dose at this stage protects the nerves and keeps the response.\n**B. Give both drugs unchanged.** Unchanged treatment suits tingling without pain or loss of function. It would be right if she could still cook.\n**C. Lower the lenalidomide dose.** Lenalidomide is lowered for low blood counts or impaired kidney function. It would fit if her neutrophils had fallen below 1,000 per microliter.\n**D. Stop bortezomib permanently.** Permanent discontinuation is for life-threatening or disabling neuropathy. Loss of self-feeding or dressing would call for a pause and then a reduced dose after recovery.\n\nTrap: Before leaving both drugs unchanged, ask what she can still do with her hands, even without pain.\n\nReference · Hazzard 8e, Ch. 95, p. 1505. Velcade prescribing information, sections 2.7 and 8.6, Table 5.",
+    "explanation": "**Reduce bortezomib because the neuropathy now prevents cooking and telephone use despite preserved independence in basic self-care.**\n\n**A. Lower the bortezomib dose.** Her neuropathy limits cooking and telephone use but not self-care. A lower dose at this stage protects the nerves and keeps the response.\n**B. Give both drugs unchanged.** Unchanged treatment suits tingling without pain or loss of function. It would be right if she could still cook.\n**C. Lower the lenalidomide dose.** Lenalidomide is lowered for impaired kidney function, or when it restarts after platelets fell below 30,000 per microliter. Her blood count is normal, and it is bortezomib that numbs the fingers.\n**D. Stop bortezomib permanently.** Permanent discontinuation is for life-threatening or disabling neuropathy. Loss of self-feeding or dressing would call for a pause and then a reduced dose after recovery.\n\nTrap: Before leaving both drugs unchanged, ask what she can still do with her hands, even without pain.\n\nReference · Hazzard 8e, Ch. 95, p. 1505. Velcade prescribing information, sections 2.7 and 8.6, Table 5.",
     "ref": "Hazzard 8e, Ch. 95, p. 1505. Velcade prescribing information, sections 2.7 and 8.6, Table 5",
     "images": [],
     "topic": 26,
@@ -175160,7 +175160,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower the lenalidomide dose.** Lenalidomide is lowered for low blood counts or impaired kidney function. It would fit if her neutrophils had fallen below 1,000 per microliter."
+          "body": ". Lower the lenalidomide dose.** Lenalidomide is lowered for impaired kidney function, or when it restarts after platelets fell below 30,000 per microliter. Her blood count is normal, and it is bortezomib that numbs the fingers."
         }
       ],
       [
@@ -175972,7 +175972,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Interrupt lenalidomide now. She is in the first 4 weeks and started with at least 100,000 platelets per microliter.**\n\n**A. Interrupt treatment.** At week 3 her count of 43,000 per microliter is below the early interruption threshold of 50,000.\n**B. Continue 10 mg daily.** After week 4, interrupt below 30,000 per microliter or below 50,000 if platelet transfusions are required.\n**C. Reduce to 5 mg daily.** Resume at this lower dose only when her platelets recover to at least 50,000 per microliter.\n**D. Transfuse platelets.** Without additional bleeding risks the usual prophylactic threshold is 10,000 per microliter or less.\n\nTrap: Before continuing 10 mg, check the start date and baseline count. The later interruption rules do not yet apply.\n\nReference · Hazzard 8e, ch. 95, pp. 1485–1487 and p. 1514. Lenalidomide prescribing information, section 2.2. The evolving landscape of platelet therapy, 2026, Current evidence for prophylactic platelet transfusion.",
+    "explanation": "**Interrupt lenalidomide now. She is in the first 4 weeks and started with at least 100,000 platelets per microliter.**\n\n**A. Interrupt treatment.** At week 3 her count of 43,000 per microliter is below the early interruption threshold of 50,000.\n**B. Continue 10 mg daily.** Going on would fit after week 4, when treatment stops only below 30,000 per microliter, or below 50,000 if she needs platelet transfusions. She is in week 3, and in the first 4 weeks it stops below 50,000.\n**C. Reduce to 5 mg daily.** Resume at this lower dose only when her platelets recover to at least 50,000 per microliter.\n**D. Transfuse platelets.** Without additional bleeding risks the usual prophylactic threshold is 10,000 per microliter or less.\n\nTrap: Before continuing 10 mg, check the start date and baseline count. The later interruption rules do not yet apply.\n\nReference · Hazzard 8e, ch. 95, pp. 1485–1487 and p. 1514. Lenalidomide prescribing information, section 2.2. The evolving landscape of platelet therapy, 2026, Current evidence for prophylactic platelet transfusion.",
     "ref": "Hazzard 8e, ch. 95, pp. 1485–1487 and p. 1514. Lenalidomide prescribing information, section 2.2. The evolving landscape of platelet therapy, 2026, Current evidence for prophylactic platelet transfusion",
     "images": [],
     "topic": 53,
@@ -176003,7 +176003,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue 10 mg daily.** After week 4, interrupt below 30,000 per microliter or below 50,000 if platelet transfusions are required."
+          "body": ". Continue 10 mg daily.** Going on would fit after week 4, when treatment stops only below 30,000 per microliter, or below 50,000 if she needs platelet transfusions. She is in week 3, and in the first 4 weeks it stops below 50,000."
         }
       ],
       [
@@ -198218,7 +198218,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**In IgG disease, MGUS requires a serum monoclonal protein below 30 g/L, less than 10% marrow plasma cells, and no end-organ damage.**\n\n**א. ב- MGUS יש חלבון מונוקלונלי IgG פחות מ- 30 גרם/ליטר.** An IgG monoclonal protein concentration below 30 g/L distinguishes this premalignant state from smoldering myeloma, which begins at 30 g/L or higher, provided marrow plasma cells and organ damage criteria are also met.\n**ב. ב- MGUS יש פחות מ- 30% תאי פלסמה במח העצם.** The marrow must contain less than 10% clonal plasma cells to fit this diagnosis. From 10% to 60% it is smoldering myeloma.\n**ג. ב- MGUS ההמוגלובין בסביבות 10.** Hemoglobin near 10 g/dL due to the plasma cell clone represents end-organ anemia, placing the patient into symptomatic multiple myeloma unless another cause such as iron deficiency explains it.\n**ד. ב- MGUS אין חלבון מונוקלונלי בשתן.** A urinary monoclonal protein can be present. At least 500 mg in 24 hours meets a protein criterion for smoldering myeloma.\n\nTrap: Keep the units beside each cutoff because the 30 belongs to grams per liter in serum, not the percentage of marrow cells.\n\nReference · Hazzard 8e, ch. 95, pp. 1501–1503, Table 95-14.",
+    "explanation": "**In IgG disease, MGUS requires a serum monoclonal protein below 30 g/L, less than 10% marrow plasma cells, and no end-organ damage.**\n\n**א. ב- MGUS יש חלבון מונוקלונלי IgG פחות מ- 30 גרם/ליטר.** An IgG monoclonal protein concentration below 30 g/L distinguishes this premalignant state from smoldering myeloma, which begins at 30 g/L or higher, provided marrow plasma cells and organ damage criteria are also met.\n**ב. ב- MGUS יש פחות מ- 30% תאי פלסמה במח העצם.** The marrow must contain less than 10% clonal plasma cells to fit this diagnosis. From 10% to under 60%, without organ damage from the clone, it is smoldering myeloma.\n**ג. ב- MGUS ההמוגלובין בסביבות 10.** Hemoglobin near 10 g/dL due to the plasma cell clone represents end-organ anemia, placing the patient into symptomatic multiple myeloma unless another cause such as iron deficiency explains it.\n**ד. ב- MGUS אין חלבון מונוקלונלי בשתן.** A urinary monoclonal protein can be present. At least 500 mg in 24 hours meets a protein criterion for smoldering myeloma.\n\nTrap: Keep the units beside each cutoff because the 30 belongs to grams per liter in serum, not the percentage of marrow cells.\n\nReference · Hazzard 8e, ch. 95, pp. 1501–1503, Table 95-14.",
     "ref": "Hazzard 8e · p. 1502",
     "images": [],
     "topic": 26,
@@ -198246,7 +198246,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". ב- MGUS יש פחות מ- 30% תאי פלסמה במח העצם.** The marrow must contain less than 10% clonal plasma cells to fit this diagnosis. From 10% to 60% it is smoldering myeloma."
+          "body": ". ב- MGUS יש פחות מ- 30% תאי פלסמה במח העצם.** The marrow must contain less than 10% clonal plasma cells to fit this diagnosis. From 10% to under 60%, without organ damage from the clone, it is smoldering myeloma."
         }
       ],
       [
@@ -267429,7 +267429,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Symptomatic heart failure limits her ability to tolerate intensive induction despite her independence. Choose azacitidine with venetoclax to pursue remission at lower intensity.**\n\n**A. Azacitidine plus venetoclax.** Adding venetoclax improved remission rates and survival compared with azacitidine alone in patients unsuitable for intensive treatment.\n**B. Daunorubicin plus cytarabine.** Intensive induction fits intermediate-risk disease better when physical function is good and other illnesses are minor.\n**C. Single-agent decitabine.** Decitabine alone can improve outcomes over supportive care when combination treatment is impractical.\n**D. Tretinoin plus arsenic trioxide.** In acute promyelocytic leukemia this combination is used when leukocytes are at most 10,000 per microliter.\n\nTrap: A low leukocyte count alone does not establish the promyelocytic subtype treated with tretinoin and arsenic.\n\nReference · Hazzard 8e, ch. 95, pp. 1487–1489. DiNardo and colleagues, New England Journal of Medicine 2020, abstract, Conclusions.",
+    "explanation": "**Symptomatic heart failure limits her ability to tolerate intensive induction despite her independence. Choose azacitidine with venetoclax to pursue remission at lower intensity.**\n\n**A. Azacitidine plus venetoclax.** Adding venetoclax improved remission rates and survival compared with azacitidine alone in patients unsuitable for intensive treatment.\n**B. Daunorubicin plus cytarabine.** Daunorubicin is an anthracycline, which can damage the heart, and her ejection fraction is already 25%. This induction fits intermediate-risk disease when physical function is good and other illnesses are minor.\n**C. Single-agent decitabine.** Decitabine alone can improve outcomes over supportive care when combination treatment is impractical.\n**D. Tretinoin plus arsenic trioxide.** This pair treats only acute promyelocytic leukemia, which often presents with bleeding and carries a favorable risk, while hers is of intermediate risk. Her count of 8,500 would matter only in that disease, where the pair is used up to 10,000 per microliter.\n\nTrap: It is tempting to choose the strong induction, because she is independent and her leukemia is of intermediate risk. But heart failure by itself makes her unfit for it.\n\nReference · Hazzard 8e, ch. 95, pp. 1487–1489, 1497. DiNardo and colleagues, New England Journal of Medicine 2020, abstract, Conclusions.",
     "ref": "Hazzard 8e, ch. 95, pp. 1487–1489. DiNardo and colleagues, New England Journal of Medicine 2020, abstract, Conclusions",
     "images": [],
     "topic": 53,
@@ -267459,7 +267459,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daunorubicin plus cytarabine.** Intensive induction fits intermediate-risk disease better when physical function is good and other illnesses are minor."
+          "body": ". Daunorubicin plus cytarabine.** Daunorubicin is an anthracycline, which can damage the heart, and her ejection fraction is already 25%. This induction fits intermediate-risk disease when physical function is good and other illnesses are minor."
         }
       ],
       [
@@ -267473,7 +267473,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tretinoin plus arsenic trioxide.** In acute promyelocytic leukemia this combination is used when leukocytes are at most 10,000 per microliter."
+          "body": ". Tretinoin plus arsenic trioxide.** This pair treats only acute promyelocytic leukemia, which often presents with bleeding and carries a favorable risk, while hers is of intermediate risk. Her count of 8,500 would matter only in that disease, where the pair is used up to 10,000 per microliter."
         }
       ]
     ],
@@ -267502,7 +267502,7 @@
         ]
       },
       {
-        "text": "\nTrap: A low leukocyte count alone does not establish the promyelocytic subtype treated with tretinoin and arsenic.\n\nReference · Hazzard 8e, ch. 95, pp. 1487–1489. DiNardo and colleagues, New England Journal of Medicine 2020, abstract, Conclusions."
+        "text": "\nTrap: It is tempting to choose the strong induction, because she is independent and her leukemia is of intermediate risk. But heart failure by itself makes her unfit for it.\n\nReference · Hazzard 8e, ch. 95, pp. 1487–1489, 1497. DiNardo and colleagues, New England Journal of Medicine 2020, abstract, Conclusions."
       }
     ],
     "content_changed": true
@@ -763739,7 +763739,7 @@
     "id": "mcq-b612eae4644525da0c60efed",
     "sourceIndex": 45074,
     "kind": "practice",
-    "q": "An 81-year-old woman with chronic lymphocytic leukemia has had three bacterial pneumonias in ten months despite pneumococcal and influenza vaccination. Neck nodes are small and unchanged. Hemoglobin is 12.4 g/dL and platelets 160,000 per microliter, both stable. Which treatment fits her best now?",
+    "q": "An 81-year-old woman with chronic lymphocytic leukemia has had three bacterial pneumonias in ten months despite pneumococcal and influenza vaccination. Serum IgG is 3.1 g/L (normal 7 to 16). Neck nodes are small and unchanged. Hemoglobin is 12.4 g/dL and platelets 160,000 per microliter, both stable. Which treatment fits her best now?",
     "o": [
       "Oral ibrutinib treatment",
       "Intravenous immunoglobulin treatment",
@@ -763751,7 +763751,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider intravenous immunoglobulin because bacterial pneumonia keeps recurring despite vaccination.**\n\n**A. Oral ibrutinib treatment.** The small unchanged nodes and stable blood counts give no indication for leukemia therapy.\n**B. Intravenous immunoglobulin treatment.** This may reduce recurrent bacterial infections in selected patients with chronic lymphocytic leukemia.\n**C. Oral corticosteroid treatment.** Stable hemoglobin and platelets argue against an autoimmune cytopenia requiring steroid treatment.\n**D. Intravenous obinutuzumab treatment.** This antibody treats the leukemia itself rather than replacing deficient protective antibodies.\n\nTrap: Oral ibrutinib targets active leukemia, whereas her stable nodes and counts point to a different problem.\n\nReference · Hazzard 8e, Ch. 95, pp. 1491, 1492.",
+    "explanation": "**Give intravenous immunoglobulin, because bacterial pneumonia keeps coming back despite vaccination and her IgG is low.**\n\n**A. Oral ibrutinib treatment.** The small unchanged nodes and stable blood counts give no indication for leukemia therapy.\n**B. Intravenous immunoglobulin treatment.** Repeated infections together with a low IgG are the indication. The infusions reduce minor and moderate bacterial infections, but have not been shown to lengthen life.\n**C. Oral corticosteroid treatment.** Stable hemoglobin and platelets argue against an autoimmune cytopenia requiring steroid treatment.\n**D. Intravenous obinutuzumab treatment.** This antibody treats the leukemia itself rather than replacing deficient protective antibodies.\n\nTrap: Oral ibrutinib targets active leukemia, whereas her stable nodes and counts point to a different problem.\n\nReference · Hazzard 8e, Ch. 95, pp. 1491, 1492; Harrison 22e, p. 853.",
     "ref": "Hazzard 8e, Ch. 95, pp. 1491, 1492",
     "images": [],
     "topic": 53,
@@ -763763,7 +763763,8 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 95, pp. 1491, 1492",
       "outcome": "VERIFIED",
-      "release": "v931"
+      "release": "v1086",
+      "changedAt": "2026-12-27T05:20:05+02:00"
     },
     "optionRationales": [
       [
@@ -763777,7 +763778,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous immunoglobulin treatment.** This may reduce recurrent bacterial infections in selected patients with chronic lymphocytic leukemia."
+          "body": ". Intravenous immunoglobulin treatment.** Repeated infections together with a low IgG are the indication. The infusions reduce minor and moderate bacterial infections, but have not been shown to lengthen life."
         }
       ],
       [
@@ -763797,7 +763798,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Consider intravenous immunoglobulin because bacterial pneumonia keeps recurring despite vaccination.**\n"
+        "text": "**Give intravenous immunoglobulin, because bacterial pneumonia keeps coming back despite vaccination and her IgG is low.**\n"
       },
       {
         "options": [
@@ -763820,9 +763821,10 @@
         ]
       },
       {
-        "text": "\nTrap: Oral ibrutinib targets active leukemia, whereas her stable nodes and counts point to a different problem.\n\nReference · Hazzard 8e, Ch. 95, pp. 1491, 1492."
+        "text": "\nTrap: Oral ibrutinib targets active leukemia, whereas her stable nodes and counts point to a different problem.\n\nReference · Hazzard 8e, Ch. 95, pp. 1491, 1492; Harrison 22e, p. 853."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-bbdc8f23deb593ec06197157",
