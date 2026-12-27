@@ -440,6 +440,21 @@ async function searchChapters(groups,trial){
     const chapter=baseChapterId(entry.number);
     return {chapter,label:notebookTitle(chapter)};
   };
+  // The index keeps lines together for passage URLs. Display text can
+  // acquire spaces or lose a citation. Locate the same words again there,
+  // including a match inferred from a table heading or a nearby dose.
+  function snippetMatch(original,hit){
+    const text=cleanSearchSnippet(original);
+    if(text===original||!hit.length)return {text,hit};
+    const phrase=cleanSearchSnippet(original.slice(hit.at,hit.at+hit.length));
+    if(!phrase)return {text:original,hit};
+    const prefix=cleanSearchSnippet(original.slice(0,hit.at)).length;
+    let at=-1;
+    for(let pos=text.indexOf(phrase);pos!==-1;pos=text.indexOf(phrase,pos+1)){
+      if(at<0||Math.abs(pos-prefix)<Math.abs(at-prefix))at=pos;
+    }
+    return at<0?{text:original,hit}:{text,hit:{...hit,at,length:phrase.length}};
+  }
   // A result opens the view it names, even if the last reading place
   // was in another tab. A missing anchor goes to the chapter start.
   function passage(id,view,original,hit){
@@ -551,12 +566,11 @@ async function searchChapters(groups,trial){
           if(!previous||!previous.focused&&(hit.focused||previous.partial&&!hit.partial||!previous.exact&&hit.exact||previous.guess&&!hit.guess&&!hit.partial))tableHits.set(tableInfo,{...hit,index:i});
           continue;
         }
-        const text=cleanSearchSnippet(original);
+        const {text,hit:shownHit}=snippetMatch(original,hit);
         if(found.has(text)||heading&&text===entry.title.replace(/ — Study$/i,''))continue;
         found.add(text);
         const view=viewFor(i);
-        const cleanedHit=text===original?hit:match(text,heading);
-        add({...info,focused:hit.focused,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
+        add({...info,focused:hit.focused,text,hit:shownHit,heading,number:table||kind==='number',
           source:table?'Table':question?'Question':view,href:passage(id,view,original,hit)});
       }
       for(const [table,hit] of tableHits){
@@ -564,7 +578,7 @@ async function searchChapters(groups,trial){
         // different captions. Follow the matched copy, not the first one.
         const view=viewFor(hit.index);
         const caption=kinds[hit.index]==='table-title';
-        const text=cleanSearchSnippet(blocks[hit.index]),shownHit=match(text,caption)||hit;
+        const {text,hit:shownHit}=snippetMatch(blocks[hit.index],hit);
         add({...info,text,focused:hit.focused,hit:shownHit,rowName:!caption?table.rowNames?.[hit.index]||'':'',
           heading:caption,number:true,source:view==='Revision'?view:'Table',
           href:passage(id,view,blocks[hit.index],hit),tableCaption:caption,view});
