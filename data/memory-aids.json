@@ -21237,12 +21237,12 @@
             "title": "",
             "items": [
               "Weakness, weight loss, low sodium and high potassium: expect a reduced response to ACTH. Asked in 2020.",
-              "With adrenal insufficiency, triple the usual dose during a febrile illness. Asked in 2023.",
+              "With adrenal insufficiency, triple the usual dose during a febrile illness. Asked in 2023. Now double is usually enough.",
               "Suspect it when long steroid treatment was stopped abruptly, or after severe hypotension in a patient on an anticoagulant."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1531",
+        "source": "Hazzard 8e, p1531; European Society of Endocrinology/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -21266,8 +21266,9 @@
             "title": "",
             "items": [
               "On prednisone 5 mg for months, raise the dose during a febrile illness. Asked in 2026.",
+              "Now, in a febrile illness, raise a lower dose to hydrocortisone 40 mg or prednisone 10 mg a day in all. From that dose up, usually no increase.",
               "Shock after an injury in a patient who takes prednisone calls for intravenous hydrocortisone. Asked in 2022.",
-              "Trap: intensive care and major surgery need stress doses, whatever the maintenance dose."
+              "Trap: intensive care and major surgery need stress doses, also above prednisone 10 mg a day. Now, from prednisone 50 mg a day, usually no further increase."
             ]
           }
         ],
@@ -21288,10 +21289,10 @@
       },
       {
         "title": "Adrenal incidentaloma",
-        "mnemonic": "Under 10 Hounsfield units clears an adrenal mass. Over 4 cm is suspicious.",
+        "mnemonic": "Homogeneous and 10 Hounsfield units or less without contrast: the adrenal mass is benign, now at any size. A denser one over 4 cm is suspicious.",
         "page": "1526, 1532",
         "groups": [],
-        "source": "Hazzard 8e, p1532",
+        "source": "Hazzard 8e, p1532; ESE/ENSAT guideline, 2023",
         "tested": [],
         "revisionGroup": "Adrenal"
       },
@@ -21434,19 +21435,19 @@
       },
       {
         "title": "Vitamin D deficiency",
-        "mnemonic": "Vitamin D above 20 is enough for most. The frail need above 30.",
+        "mnemonic": "An older patient is short of vitamin D below 30. For bone in the general population, above 20 is enough.",
         "page": "1526, 1539–1540",
         "groups": [
           {
             "title": "",
             "items": [
-              "Measure 25-hydroxyvitamin D. Above 20 ng/mL is sufficient for bone, and below 12 ng/mL is a deficiency.",
+              "Measure 25-hydroxyvitamin D. For the exam, below 30 ng/mL is deficiency in an older patient. Now no cut-off is agreed.",
               "For a frail patient at high risk of falls or fractures, the American Geriatrics Society wants more than 30 ng/mL.",
               "Up to 4000 IU a day is safe. The first sign of too much is calcium in the urine."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1539–1540; American Geriatrics Society consensus, 2014",
+        "source": "Hazzard 8e, p1526, 1539–1540; American Geriatrics Society consensus, 2014; Endocrine Society, 2024",
         "tested": [],
         "revisionGroup": "Calcium, Parathyroid, Vitamin D"
       },
