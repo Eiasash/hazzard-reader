@@ -545,7 +545,20 @@
     if(!usage?.days)return JSON.stringify(report);
     const rows=usage.days;
     usage.days=[];
-    let room=limit-bytes(JSON.stringify(report))-24,first=rows.length;
+    // A busy week can exceed the file budget even without the day rows.
+    // Keep the totals and newest activity, shortening the detailed copies first.
+    const recent=usage.lastSeven;
+    const streams=recent?[recent.questions,recent.searches,recent.landings,recent.interruptions].filter(Array.isArray):[];
+    let room=limit-bytes(JSON.stringify(report))-128,first=rows.length;
+    if(room<0){
+      const older=streams.flat().sort((a,b)=>a.at-b.at);
+      let removed=0;
+      while(room<0&&removed<older.length)room+=bytes(JSON.stringify(older[removed++]));
+      const drop=new Set(older.slice(0,removed));
+      for(const list of streams)list.splice(0,list.length,...list.filter(item=>!drop.has(item)));
+      usage.omitted.detailRows=removed;
+      room=limit-bytes(JSON.stringify(report))-64;
+    }
     while(first>0){
       room-=bytes(JSON.stringify(rows[first-1]))+1;
       if(room<0)break;
@@ -630,7 +643,7 @@
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
       <table><caption>Last 7 days</caption></table>
-      <p>Use Backup → Save file to keep your notebook and study report together.</p>
+      <p>Backup → Save file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order.</p>
       <p role="status"></p>`);
     const table=section.querySelector('table'),dialog=section.querySelector('dialog');
     const status=section.querySelector('[role=status]');

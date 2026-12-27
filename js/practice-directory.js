@@ -711,12 +711,13 @@ window.HazzardPracticeDirectory = (() => {
     let interacted=false;
     const page=element('div',scroller===host?'mcq-page practice-directory':'practice-directory'),results=element('div','directory-results');
     const status=element('p','directory-count');status.setAttribute('role','status');
+    const wait=element('a','directory-wait');wait.hidden=true;
     const weakTopics=element('div','directory-weak');weakTopics.hidden=true;
     const tools=element('div','directory-tools'),start=element('a','directory-start','Start questions');
     tools.append(start);
     const filters=controls(rows,selection,{topics,members,search:true,sittings:true,lists,onChange:()=>{
       interacted=true;clearTimeout(searchTimer);remember();drawTurn++;
-      start.hidden=true;results.replaceChildren();
+      start.hidden=wait.hidden=true;results.replaceChildren();
       searchTimer=setTimeout(draw,selection.term.trim()?120:0);
     }});
     HazzardControls.field(filters.input,()=>{if(searchTimer)draw()});
@@ -724,7 +725,7 @@ window.HazzardPracticeDirectory = (() => {
     filters.input.hidden=!selection.term;
     page.append(filters.form);
     if(timed)page.append(timed.parentElement);
-    page.append(weakTopics,status,results,tools);
+    page.append(weakTopics,status,wait,results,tools);
     status.classList.add('sr-only');
     host.replaceChildren(page);
     // Saved questions keep their sittings folded as before.
@@ -755,7 +756,7 @@ window.HazzardPracticeDirectory = (() => {
       clearTimeout(searchTimer);searchTimer=0;
       const ticket=++drawTurn;
       delete results._groupTurn;
-      start.hidden=true;
+      start.hidden=wait.hidden=true;
       status.textContent='Searching…';
       status.classList.remove('sr-only');status.hidden=false;
       let weak=null,topicPool;
@@ -791,7 +792,15 @@ window.HazzardPracticeDirectory = (() => {
       weakTopics.hidden=!topicList;
       status.hidden=false;
       status.classList.toggle('weak-empty',selection.mode==='weak'&&!matches.length);
-      shown=matches;
+      const {now,waiting}=HazzardMCQ.readingOrder().chapterSet(matches,chapter,selection,answers);
+      shown=now;
+      wait.hidden=!waiting.length;
+      if(waiting.length){
+        const link=new URL(setURL(chapter,selection));
+        link.searchParams.set('waitingPast','1');
+        wait.href=link.href;
+        wait.replaceChildren(element('span','meta','Read today · '+waiting.length+(waiting.length===1?' past question':' past questions')+' tomorrow'),element('span','','Do now'));
+      }
       window.HazzardDebug?.study?.matches(filters.input,matches.length);
       if(timed)timed.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
       count();
@@ -814,6 +823,7 @@ window.HazzardPracticeDirectory = (() => {
     function count(){
       const line=text=>selection.term.trim()?HazzardSearchTerms.resultLine(text):text;
       filters.count(shown.length);
+      if(!shown.length&&!wait.hidden){status.hidden=true;return;}
       if(!shown.length){
         status.classList.remove('sr-only');
         status.textContent=line(selection.saved&&selection.mode==='all'&&!selection.term?'No saved questions. Tap Save on a question to keep it here.':
@@ -830,7 +840,7 @@ window.HazzardPracticeDirectory = (() => {
     }
     function refresh(){
       if(!shown||signal.aborted||status.textContent==='Searching…')return;
-      if(selection.mode!=='all'||selection.saved){
+      if(chapter!=='bank'||selection.mode!=='all'||selection.saved){
         draw({limit:Math.max(PAGE,results.querySelector('.directory-list')?.childElementCount||0),scroll:scroller.scrollTop});
         return;
       }
@@ -846,7 +856,7 @@ window.HazzardPracticeDirectory = (() => {
     signal.addEventListener('abort',()=>clearTimeout(searchTimer));
     page.onclick=event=>{
       const link=event.target.closest('a');
-      if(!link?.matches('.directory-start,.directory-question')||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      if(!link?.matches('.directory-start,.directory-question,.directory-wait')||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
       event.preventDefault();remember();HazzardRouter.go(link.href,{state:{hazzardDirectoryBack:true}});
     };
     remember.ready=draw().then(()=>{

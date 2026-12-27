@@ -276,6 +276,9 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader #headerNote
 .question-menu-filters {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:var(--s2);direction:ltr}
 .question-menu-filters>.meta:empty {display:none}
 .question-search .question-search-heading {flex-wrap:wrap;gap:var(--s2)}
+#mcqViewport .directory-wait:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:6px;min-block-size:var(--tap-min);font:500 var(--type-label)/1.4 var(--ui);color:var(--accent);text-decoration:none}
+.directory-wait span:first-child{color:var(--muted)}
+.directory-wait span:last-child{flex:none;font-weight:600}
 .directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.directory-more{display:inline-flex;align-items:center;}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;border-radius:8px}

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1093",
+      "date": "2026-12-27",
+      "changes": [
+        "After reading, Today and Quick 4 start with practice from that topic. Its past questions wait until the next study day.",
+        "In the Questions tab, tap Do now to use those past questions straight away.",
+        "Backup now includes your searches, question IDs, chosen answers and study steps."
+      ]
+    },
+    {
       "version": "v1092",
       "date": "2026-12-27",
       "changes": [

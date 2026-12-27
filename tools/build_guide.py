@@ -277,7 +277,7 @@ def steps(page, url):
     save=control('#backupNotebook')
     centre(save)
     yield ('Back up your work',
-           'In Settings, open Backup and tap Save file. The file contains your answers, notes and highlights, and a report of your study time. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept. The report stays with the old device.',
+           'In Settings, open Backup and tap Save file. The file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept. The report stays with the old device.',
            228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):
