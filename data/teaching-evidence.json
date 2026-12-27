@@ -623082,24 +623082,6 @@
       "firstSix": "TABLE 101-3 AMERICAN COLLEGE OF RHEUMATOLOGY",
       "sha256": "cd74a330d9b917d1dbf4286aa63a9d11d1850a9a1faf732367710d5e541026ff"
     },
-    "study/101s/sentence/7749033dcd49289459be@7749033dcd49289459be891014ec1bf4f22df916660951d71ced1f5f12c7569b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1611",
-      "firstSix": "TABLE 101-3 AMERICAN COLLEGE OF RHEUMATOLOGY",
-      "sha256": "cd74a330d9b917d1dbf4286aa63a9d11d1850a9a1faf732367710d5e541026ff"
-    },
-    "study/101s/sentence/4187d6b83f3ea47e656b@4187d6b83f3ea47e656bc71368eef4196012c7d68dddb6c13d63b83d08072468": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1611",
-      "firstSix": "TABLE 101-3 AMERICAN COLLEGE OF RHEUMATOLOGY",
-      "sha256": "cd74a330d9b917d1dbf4286aa63a9d11d1850a9a1faf732367710d5e541026ff"
-    },
-    "study/101s/sentence/8d7731920918c564c69d@8d7731920918c564c69db0a7e0329e2c78f82e65ea2c26e8d9c30482f7980509": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1611",
-      "firstSix": "TABLE 101-3 AMERICAN COLLEGE OF RHEUMATOLOGY",
-      "sha256": "cd74a330d9b917d1dbf4286aa63a9d11d1850a9a1faf732367710d5e541026ff"
-    },
     "study/106s/row/26cf3f2b208fc164ca0b@f26eb5915019e8d8e0e41ed21811db3159d15173545502b6ea7bce85491c11e0": {
       "source": "Hazzard 8e",
       "locator": "p. 1706",
@@ -623119,12 +623101,6 @@
       "locator": "p. 2852",
       "firstSix": "The SDAI is calculated by taking",
       "sha256": "de117596b7a05ed094a983a46dff14411dcca2dee44a4edb6cc5476f097dd796"
-    },
-    "study/83s/sentence/c1976391ded3c61f050a@c1976391ded3c61f050a1eb872e3dfab57a51e4c6621cd3af9f7fea31a6d27f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1281",
-      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
-      "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8"
     },
     "study/62s/sentence/86f4d9ca1468ab95d14f@86f4d9ca1468ab95d14f673d11eac8826c206090753b1f9cb4332733e257c800": {
       "source": "guidelines/PMC10069183-Alamowitch-2023-ESO-tenecteplase-AIS-guideline-fulltext.html",
@@ -623526,12 +623502,6 @@
       "firstSix": "In one review of 2106 patients",
       "sha256": "9d314143240c939e3205908c523612f517223fe4e3fc6f34df9ad2266b123f60"
     },
-    "study/83s/sentence/952633097a7591de497d@952633097a7591de497d9405de2ec9b7dd4bf8a31edda77cfb2ab99c5035ea83": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1287",
-      "firstSix": "Epidemiology Renovascular hypertension is a common",
-      "sha256": "0d462bc7ebc215ef9559afc71f0bfe1c4979bc870b6ab2890e6c677e83812c0b"
-    },
     "study/62s/sentence/3abeb25f2faf962f11ff@3abeb25f2faf962f11ff659f16ec75c039a69f407e33bade3d501dfcadf988eb": {
       "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
       "locator": "PDF p. 6",
@@ -623597,12 +623567,6 @@
           "sha256": "36086ddf2ce9ac13399c25a57be57b07b1f19353fc872f7194371c2343912019"
         }
       ]
-    },
-    "study/45s/sentence/6e625c23758b6825f776@6e625c23758b6825f776b1cdf6b465a0c536f7f6b6e5dc7f7952b6cc974be16a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 667",
-      "firstSix": "TABLE 45-1 CARDIAC AND NONCARDIAC CAUSES",
-      "sha256": "25917cab9c680165f58ab0a0dc6f68e785fe1ec86017d07e87ba18d7c8b8f039"
     },
     "study/101s/sentence/5b0cd59236db5c6c9b7b@5b0cd59236db5c6c9b7b9595bfaeb12697cafb87d446a165da9f81217d284c32": {
       "source": "Hazzard 8e",
@@ -623807,12 +623771,6 @@
       "locator": "p. 1620",
       "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
       "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5"
-    },
-    "study/83s/sentence/f3ef7cd5c4b1ee47246d@f3ef7cd5c4b1ee47246d4500e771ce11129e0afbee89e081ed7c373e1290d65c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1282",
-      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
-      "sha256": "4ca5c5ac449d9ac3aa8a1f2e22f69a5019df9b63a135858baa96aa9fbb84f700"
     },
     "study/83s/sentence/621fa4ca8bc453ce1fd5@621fa4ca8bc453ce1fd58e93720e6978d9b6cec077410048ea9a8be0e37d6930": {
       "source": "Harrison 22e",
@@ -624074,12 +624032,6 @@
       "firstSix": "The MCA receiving majority of the",
       "sha256": "dbd7e5c5989a09a352a3c046a013510f495326bb398775e0917dc7cd3f69b3c3"
     },
-    "study/62s/sentence/6f8deaeada843f456f67@6f8deaeada843f456f672842ac65fc4f2fc002b9644ca96f7245192d123038d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 961",
-      "firstSix": "Mitral annular calcification Left ventricular dysfunction",
-      "sha256": "3307eecedd0889ad1ceefd4effe4698712ad1585f00c742498158aae7927eb31"
-    },
     "study/101s/sentence/b2266893ceeeb7547ca1@b2266893ceeeb7547ca1bb715a509372e04b8d2d78cd9d67c661a69a936cc793": {
       "source": "Hazzard 8e",
       "locator": "p. 1613",
@@ -624236,18 +624188,6 @@
       "firstSix": "TABLE 106-3 2012 SHEA SURVEILLANCE DEFINITIONS",
       "sha256": "0d8e32c7385705a0dccd450ac97341c54b47868a386af9b46f1ea35f6b685ec5"
     },
-    "study/83s/sentence/0209fbabfef5a55be7ec@0209fbabfef5a55be7ec7ab59cc33d03487c19ff64af921a697aa2da028dd8ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1290",
-      "firstSix": "Historically the rate of decline could",
-      "sha256": "c00b51538be7519e7d658ae402b3f68868415ca021d09566b29e63b78adcc9f5"
-    },
-    "study/83s/sentence/d5af4aa11ed1d643710b@d5af4aa11ed1d643710b45c54c335e106fc6cc152b16fecd038cb8b9955f6831": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1295",
-      "firstSix": "Dietary supplements and vitamin and mineral",
-      "sha256": "bd1286c6fbc96e54391c9668e5924a2311222fa2653324c9761bb3a87a87d1a5"
-    },
     "study/45s/sentence/a7a05661ba6d0ba1e4b0@a7a05661ba6d0ba1e4b019e0502536e4362bc112e851278634f0ba3583a576d3": {
       "source": "Hazzard 8e",
       "locator": "p. 668",
@@ -624352,12 +624292,6 @@
       "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
       "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
     },
-    "study/27s/row/6e3f789dee5ac652c3d6@1bdd0fda15be5e4f6a583ed8bedbd63b57fe6f587974e1a3490afe7ac533a6da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "Saliba et al J Am Geriatr",
-      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
-    },
     "study/27s/row/e5d160c1ce8778eeb2ce@e5d160c1ce8778eeb2ce03cd9d5fb43e3574e7438a4b8a03f73fbf32d037af35": {
       "source": "Harrison 22e",
       "locator": "p. 2581",
@@ -624426,20 +624360,6 @@
       "firstSix": "The International Myeloma Working Group developed",
       "sha256": "325b9016fedb9d1fdee92137e69722b6f4104d1f8b6ac6855b284c50aa6f3ea9"
     },
-    "study/51s/sentence/886e00be293c2999ee18@886e00be293c2999ee18466b9db4d36b7c36186b97383ccf457210c8722c5fc0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In a phase 3 trial abaloparatide",
-      "sha256": "e92af184f443714f99353303b061c1399e5032069356abf6ed1c2a9a97360a2b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 777",
-          "firstSix": "Like teriparatide the use of abaloparatide",
-          "sha256": "3ebcfdab40bbaae8f85288aa2b37fbd5be4ac2a47bdc4b69b19a8c65bbb8eeae"
-        }
-      ]
-    },
     "study/27s/sentence/899285279a00129b2150@899285279a00129b215023e46d508d854f8f3978fa1ef5d5e9c4b912ac3cee0b": {
       "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
       "locator": "PDF p. 65",
@@ -624463,12 +624383,6 @@
       "locator": "p. 375",
       "firstSix": "Older age 65 years is also",
       "sha256": "22cf51a8d45ecaceb2a13e73c7566209938c6b1590f54edb5914d043c6584ca8"
-    },
-    "study/27s/sentence/b0bd6b05ef612be77e42@b0bd6b05ef612be77e42d6645c23b9dbd68b9f3f5f84d61027861750b4f3a571": {
-      "source": "Hazzard 8e",
-      "locator": "p. 374",
-      "firstSix": "A positive inquiry about falling should",
-      "sha256": "72838dd2ca42cc58566a83be96ff945968cbf3567d88535dd9bae2283d7c5c60"
     },
     "study/95s/sentence/46626e5590b4fba3dd13@46626e5590b4fba3dd1338338ce7b01c2896217b76b2fe4812c4f00de11ac075": {
       "source": "Hazzard 8e",
@@ -624581,12 +624495,6 @@
       "locator": "p. 621",
       "firstSix": "Rolfson et al Age Ageing 2006",
       "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/27s/row/6e3f789dee5ac652c3d6@bd0f521ae390c0fd13ac5faeb6d353a800f92178c5730fad37ca9b696605dbd9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "Saliba et al J Am Geriatr",
-      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
     },
     "study/51s/sentence/1258d00b1638e2f9ed24@1258d00b1638e2f9ed24b6fc9c62bebff629aa10baac8b7d67dfb2750472e8f4": {
       "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
@@ -627766,12 +627674,6 @@
       "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
       "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
     },
-    "study/90s/sentence/4314248646ee7abe7b0e@4314248646ee7abe7b0e4677d5e109ac759f1dcd2cb29f037c18b461eb406d0c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1414",
-      "firstSix": "However a subsequent study found that",
-      "sha256": "ef21a54a52bb1bc7c860508e199dd52a83311ecec29521f7ba28bf9d7e8ca3ea"
-    },
     "study/103s/sentence/f7743bada378dd01bed3@f7743bada378dd01bed3a473042dc7e7b428b6b3016b02bc19ebb2729d891e57": {
       "source": "Hazzard 8e",
       "locator": "p. 1644",
@@ -629126,84 +629028,6 @@
         }
       ]
     },
-    "study/47s/row/d72e002f9c032bcd9c79@0280348b81d5000a901f777a4ed8e6eae0f594a96f3e39c502cc2347f5044f61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1410",
-      "firstSix": "The PCPT and the Reduction by",
-      "sha256": "7608705926b4b773d73cc21ac7f046e71b435f01aaeb946bbbf07bb57e091f80",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1410",
-          "firstSix": "Both of these randomized double-blind placebo-controlled",
-          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
-        }
-      ]
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@0f0ff756dec476212c9ab47aca4e74266dcb25f8213923474e88991a9a6214a8": {
-      "source": "guidelines/EMA-finasteride-dutasteride-referral-page-2025.html",
-      "locator": "section: Background",
-      "firstSix": "Most cases of suicidal ideation were",
-      "sha256": "e1b2dc41d8601209c22232ad99e144ff35f67ef8233475feaefc3b2ad51effe7"
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@35c46fdfaf6ef68433938eb69d7051ae0389933032473d8b9cab2dbc3358c3c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
-      "sha256": "92ee0e0b876473287a928285d0764a1f506e1e9166f6c1f8e638f4f139fc7175",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 713",
-          "firstSix": "conversion of testosterone to 5-alpha-dihydrotestosterone",
-          "sha256": "3d3a87196aee064c7713561f307533768dc106e9a6f83c0dc00391adedbbd924"
-        }
-      ]
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@5b23cc01075ae68d83b00b94a0a5d7479f988a5f677d86987ee52c5e15bc8ecb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1410",
-      "firstSix": "Both the PCPT and REDUCE trials",
-      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@7fd7cbd2210e1766965328a4c95638e2779fd48c9159722d5f2f41127d46eb7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 567",
-      "firstSix": "Sexual dysfunction with finasteride was 8",
-      "sha256": "9775cb274bdb59bd5e4e568d193056c756c83319f9b38cc4bb6186b8a44d50ee"
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@91f6ab75165513d0bfec20b4ed9a4a529a6739d4e6a24564f4f3730da98ce784": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "מהו מנגנון הפעולה שלFinasteride Propecia",
-      "sha256": "91535370c84a0bc863584178837cb7e2325900f0ee6b62b6be61979ed520c0b3",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "חסימת הפוספורילציה שלEstradiol 51",
-          "sha256": "441bf8cb8547f1228922d560ee197eed2908feb396bf7d9f5a6156f6b4895cce"
-        }
-      ]
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@ac0887a6a6830b741810f7b5ccb5f6625c0bcb7b3a9d721fc2d977668854628f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@b76c7b7ade8a680b2cfc6869e4022a7c72ffb648221596a15579f619f2d05c51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 566",
-      "firstSix": "5αRIs decrease prostate volume over 6",
-      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
-    },
-    "study/47s/row/d72e002f9c032bcd9c79@c8b6069604ca00e18e2ffd41203fc4fd5ff2ab74e37f2bb33ae996feec467d09": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
-    },
     "study/58s/row/2c7d49aa1c26fc55ed54@2287f7c5a846e5e61be945e4fa7bfa48d302ce0d735a090c75f722b29f5262fd": {
       "source": "Hazzard 8e",
       "locator": "p. 885",
@@ -629624,30 +629448,6 @@
         }
       ]
     },
-    "study/107s/row/a3de56adefe88c65c924@0c35f5039e2fa61122e88692e56b18e8e591cb367dd2789b63cdd6b2e56ede93": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
-      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2"
-    },
-    "study/107s/row/a3de56adefe88c65c924@130087e48ad1da4db5a5df2cb79496ea588a150cda5bff183dab0e5ac292a089": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The vaccine efficacy VE for the",
-      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
-    },
-    "study/107s/row/a3de56adefe88c65c924@a57deda8f988787b884e1ea53ec849c0c142b93e22f456a94910e7fd08f636bb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The VE against herpes zoster was",
-      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
-    },
-    "study/107s/row/a3de56adefe88c65c924@b31d9b23d79dc7c934c1463ad386206e8a572d0cf04a5e4bad60fb0a6a08d8c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1730",
-      "firstSix": "RZV VE was demonstrated prospectively in",
-      "sha256": "c017921fce4cab1ec6b1f56c0c7e24e02ad643e807294ce4b8e8df0609e7f92d"
-    },
     "study/15s/row/3ef5d51babc5fcf17fdc@13ef053002f98094220edad8014fb061a2caaa0dd3b151b0694a61ef74fb89cf": {
       "source": "Hazzard 8e",
       "locator": "p. 211",
@@ -630016,30 +629816,6 @@
       "firstSix": "Some older PWH may continue to",
       "sha256": "1ae4c8d395ff9580a4c6684e3c2d205452dbf4b15e10304dc11f4685f659adee"
     },
-    "study/107s/row/c85a18006ff7b13919e7@3d6068bcbeaf64f55900d2f38d413dc83ed0f336c714f406111f999af3be26f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The VE against herpes zoster was",
-      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
-    },
-    "study/107s/row/c85a18006ff7b13919e7@90d5eb22a8bedfb5f7b3f9f669c8f62956333cea3260f66f7853d3c01a34b3cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The vaccine efficacy VE for the",
-      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
-    },
-    "study/107s/row/c85a18006ff7b13919e7@b31d9b23d79dc7c934c1463ad386206e8a572d0cf04a5e4bad60fb0a6a08d8c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1730",
-      "firstSix": "RZV VE was demonstrated prospectively in",
-      "sha256": "c017921fce4cab1ec6b1f56c0c7e24e02ad643e807294ce4b8e8df0609e7f92d"
-    },
-    "study/107s/row/c85a18006ff7b13919e7@e5fe5773ed7f15ec569666cf06fbf77ce794c2250b60dc81b1a7b015da99a822": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1729",
-      "firstSix": "RZV VE against HZ was consistently",
-      "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096"
-    },
     "study/107s/sentence/205bdf14841f5ea79fbe@205bdf14841f5ea79fbe0c4d506883e79081521ae5b13ff451a2ef15dcf31b90": {
       "source": "Hazzard 8e",
       "locator": "p. 1721",
@@ -630095,12 +629871,6 @@
       "locator": "p. 1728",
       "firstSix": "Using pooled data from the ZOE-50",
       "sha256": "f5cb722051bcb91412f0490c27e29a741fed4265de339cae483813e6b968287a"
-    },
-    "study/107s/sentence/de3b6c0c9bd885a00650@de3b6c0c9bd885a00650a9a453b707b7f141e208b22143a10667b147e556fdc7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1726",
-      "firstSix": "VZV-induced damage to the cornea and",
-      "sha256": "e962ddb64be2e441677c1f70016e9ab312c3eebec2ac2f4576d2ac0b2e38b347"
     },
     "study/107s/sentence/e0447fc8dbf8f7ca53e4@e0447fc8dbf8f7ca53e4e1d460ec0c29dd6ccad9415296e963831aa0fb648dd2": {
       "source": "Hazzard 8e",
@@ -630211,26 +629981,6 @@
       "locator": "p. 1214",
       "firstSix": "Risk factors for expansion include advanced",
       "sha256": "2f61a9cadff0bd48811eb28db18051631f254c96558799c71fa4895f3a9f9448"
-    },
-    "study/78s/row/c4dbef76498cfdb3a278@c4dbef76498cfdb3a278637c6d2eccff4599501de5af05466d06b6b194221fd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "Independent risk factors for AAA rupture",
-      "sha256": "2c41ebafe709cc2260aac1b7d37b8f23e2902cb897ad1c3e103efb1d576e3455"
-    },
-    "study/78s/row/d40a8a52e317d1cd2b3a@d40a8a52e317d1cd2b3a564398bb0338dccb8e22e8c9f0d8e6ef097df26fc200": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1214",
-      "firstSix": "AAA risk factors include tobacco use",
-      "sha256": "173c4878f0c6e398fb1f48c45ae77c276861b8401b096cc88290b5b4a85c4724",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1215",
-          "firstSix": "history for inherited connective tissue disorders",
-          "sha256": "2d0620d6a9f942ffff94f18be22742a8c7c7d820c3c531567b81881b58c97c1c"
-        }
-      ]
     },
     "study/78s/sentence/07223be7bf40b9593639@07223be7bf40b9593639e8a1ad6a754b5b2323ad0ccfc71b8a90aa6cecf82e7b": {
       "source": "Hazzard 8e",
@@ -630562,12 +630312,6 @@
       "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
       "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
     },
-    "study/15s/sentence/3fffdb5db5f3f84174a4@3fffdb5db5f3f84174a4a80026fdd7e5b8f922b683987bee19959fb0e3082708": {
-      "source": "Hazzard 8e",
-      "locator": "p. 210",
-      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
-      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
-    },
     "study/15s/sentence/43df2e8c5d5a7b37aa7c@43df2e8c5d5a7b37aa7c890e42a9dbca3a66193f4d35aa97b5a59cf958aaffbd": {
       "source": "guidelines/CDC-STEADI-30-Second-Chair-Stand.pdf",
       "locator": "PDF p. 1",
@@ -630673,12 +630417,6 @@
       "locator": "section: Frailty in Emergency Department Patients",
       "firstSix": "It incorporates questions pertaining to pre-morbid",
       "sha256": "4bf52c3f0f550fccf190d26cf781341839f68a49f73d4e48e7d3ccb6de906a41"
-    },
-    "study/15s/sentence/d133128fbcafb81ff7c6@d133128fbcafb81ff7c638880f30090e565f83036089b7af644d6146cbed10b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 210",
-      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
-      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
     },
     "study/15s/sentence/d52f9eee2934da74171f@d52f9eee2934da74171fffd2404739009abb87ec4cf50945305b8f14f7b3780a": {
       "source": "Hazzard 8e",
@@ -630812,12 +630550,6 @@
       "firstSix": "In contrast local causes of edema",
       "sha256": "b478c66312d0750fbc0418edd903cdc52042746da0f09129fabd246af48a06d5"
     },
-    "study/39s/sentence/27418a8d659fe4e97277@27418a8d659fe4e972779526baedca1df8e757858da80310defba6afeaaebed0": {
-      "source": "Harrison 22e",
-      "locator": "p. 350",
-      "firstSix": "The lesions of ODS classically affect",
-      "sha256": "c1487227cde602d4a65ada543411f5a77da0860a57ddff222fd5798afc5e3e69"
-    },
     "study/39s/sentence/38318fcbd9e3c28971b6@38318fcbd9e3c28971b61d482bc129f588f9579a2b2c92fe3a224c9fcd16811a": {
       "source": "Hazzard 8e",
       "locator": "p. 587",
@@ -630912,12 +630644,6 @@
       "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
       "sha256": "7b1931939ae4771e952882c3889c646404808ecb12ac309361fa4c28c5aa9f37"
     },
-    "study/39s/sentence/ad22170e2c38ccea675f@ad22170e2c38ccea675f981185bb0963a18c6af556bd44027997b03cec6ddd72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "Sodium Excess Peripheral and pulmonary edema",
-      "sha256": "ec3afefd47d971451f0c68ae991636f44ed523ffda51238a539458137feffecd"
-    },
     "study/39s/sentence/ae3c5df5513c2ec1a559@ae3c5df5513c2ec1a5594e9e75fe2d69d2ed5d3f56ae25fa5e5cd4d2229ed692": {
       "source": "Harrison 22e",
       "locator": "p. 2381",
@@ -630941,12 +630667,6 @@
       "locator": "p. 582",
       "firstSix": "Moreover a number of individual case",
       "sha256": "71aaf2017a327ca0902bca6093a1ac0efad82cd343d65250d9af3cc2afc631c9"
-    },
-    "study/39s/sentence/d86f65eaa4700ee905c3@d86f65eaa4700ee905c31b4c71dd6ef5995246bc39fbfc28f95955d834ef9274": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "Individuals who have survived early cardiovascular",
-      "sha256": "d06ca74aa7a87492b1c0239a60acf04a417ff9895a9e0a58719fb35ebdaffd71"
     },
     "study/39s/sentence/e323fd51bf91a56e7d98@e323fd51bf91a56e7d982ae6d676b5b2c537b9f9bac7729f056972c254a204e2": {
       "source": "Hazzard 8e",
@@ -631316,12 +631036,6 @@
         }
       ]
     },
-    "study/85s/sentence/2741423de810ae8fde60@2741423de810ae8fde609779298f569a44f7f65511a7bbcf5e47a2780bf3569f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2512",
-      "firstSix": "The first U.S Food and Drug",
-      "sha256": "0e51f12061b8b054bf4e381eb7edc9d03c1ca526b8526d66c9700775079ca7f2"
-    },
     "study/85s/sentence/2a2921f8e34bfb326fea@2a2921f8e34bfb326fea558280a4b1e67961bf27433d40ab1fdd9fb24093a932": {
       "source": "Harrison 22e",
       "locator": "p. 319",
@@ -631587,12 +631301,6 @@
       "locator": "p. 2320",
       "firstSix": "To operationalize updated Sepsis-3 definitions consensus",
       "sha256": "f7649703fe79e86cbce37762e79e439bcadcefba74d87346d8900253c44f1572"
-    },
-    "study/104s/sentence/6eba1a71a3ddf8910604@6eba1a71a3ddf89106041bac0cb28bfb49767f3018b5d41a36e4aa2fe2ad2b7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1671",
-      "firstSix": "In addition gram-negative bacilli usually from",
-      "sha256": "7a5a4de59b0f74ece6b7b430f2c6a407cb574b141195dee2248942c6ae33e892"
     },
     "study/104s/sentence/89977dcd616e15d55bb6@89977dcd616e15d55bb626b5bd92ea020b0ede2d40aaca0148bf0cb2db0d6794": {
       "source": "Harrison 22e",
@@ -632306,12 +632014,6 @@
       "firstSix": "In up to 50 of patients",
       "sha256": "6319cae9bb908a9a2ea44c9dfb18e97ef281bd8d0ec20e13831c78fc5e42c4b6"
     },
-    "study/96s/sentence/af904202956fda63dafd@af904202956fda63dafde362bf3178174140ba4793cd5984c5acfb497b808b7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Alternatively and less commonly used short",
-      "sha256": "8fc9409438a7d6ae8048a3ded6a6480be6ea775066230c87aa2327c41b50f814"
-    },
     "study/96s/sentence/bb8f32fee4ae33ec80c3@bb8f32fee4ae33ec80c3e30d85629ae266a11816868842ee876e68982dbbf6ff": {
       "source": "Hazzard 8e",
       "locator": "p. 1521",
@@ -632323,12 +632025,6 @@
       "locator": "section: 3. Diagnosis",
       "firstSix": "A total score of 0 3",
       "sha256": "6036f674db0124484140df9644b14ae5fd48ed070c40f7cdb9e334a27b4efc2b"
-    },
-    "study/96s/sentence/cc1e9668d3b62fc01755@cc1e9668d3b62fc017550c16c56c8512e6745216e96c466c3dd3fc81689ede7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1521",
-      "firstSix": "cRenal dialysis history of renal transplant",
-      "sha256": "3ea43de036f394fa9c4f30b45b29c96afde9ab8c8ea8d8c063c6123bb1bee3ba"
     },
     "study/96s/sentence/cfc51abe79d9f351a45c@cfc51abe79d9f351a45c7e20e1a16dc828094a946ff719280165b4831617c7ac": {
       "source": "Hazzard 8e",
@@ -632361,12 +632057,6 @@
       "locator": "p. 1521",
       "firstSix": "fAge 65",
       "sha256": "3c01267a7f689e8dfe38c122b6bd5f86fd2bf1fc46bfb29d7f5fca3afc572d81"
-    },
-    "study/96s/sentence/e0f93dcf5a7b133bb3e2@e0f93dcf5a7b133bb3e246f304523e1070b29db67f4800bfb5ffc1e591973f56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1521",
-      "firstSix": "bCirrhosis bilirubin 2 ULN upper limit",
-      "sha256": "a81c14e9a0e7571e1b66b9a675bf6e0a42bb9eb62775c2cde2ffb4a4bc6927d1"
     },
     "study/96s/sentence/e1443dbc4bec5ab9531f@e1443dbc4bec5ab9531f462f65da25a3b77716f74bebc90bee37144694fa8860": {
       "source": "Hazzard 8e",
@@ -632761,12 +632451,6 @@
       "locator": "PDF p. 2",
       "firstSix": "For breast and colorectal cancer 1",
       "sha256": "be741e8671505bec1d07f83b78219bfc01a3a88fcd59fb2f50da4fd26d6c9b1d"
-    },
-    "study/22s/sentence/1951a9c0119c891b444c@1951a9c0119c891b444c5b1dab83c0cad444487aa07409f8d60645170cd7f40e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 303",
-      "firstSix": "The 2019 update retained each of",
-      "sha256": "08fe66f4e0cc22a87ec38b32a98b32d12592a1417986ea952137a5faaa8770e3"
     },
     "study/22s/sentence/271df2eddd5cb94f4f59@271df2eddd5cb94f4f5979fad8673415b42acb5be9abaf4fb6bee2bd8d180357": {
       "source": "Hazzard 8e",
@@ -633560,12 +633244,6 @@
         }
       ]
     },
-    "study/77s/sentence/ebe1c21c5e6d958e49e5@ebe1c21c5e6d958e49e52a949418d2c903b5b5f694451d682e07de0971b0c117": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "LVEF 30 ischemic sinus rhythm LBBB",
-      "sha256": "8c8497a0a7ccd8965d8a7c60acbaf4e86828965865aa674e3eb585f2b10019d5"
-    },
     "study/77s/sentence/f7c1e9f2057d9a4f444c@f7c1e9f2057d9a4f444c6d79ad046d3a13504b7b312e145726a250c342aa0d7e": {
       "source": "Hazzard 8e",
       "locator": "p. 1194",
@@ -634156,12 +633834,6 @@
       "firstSix": "Amoxicillin/clavulanate IV 2 g/6 8 h",
       "sha256": "64a285c80a612a28cdbc94a3e848b1f62df9e15bb52bc85c53a77ab6fa677172"
     },
-    "study/105s/row/8a5cbab8fe28d90e253d@8a5cbab8fe28d90e253ded281fd93bd8a9ed7c702082aa4b68c6765ea83e1e50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1689",
-      "firstSix": "Tobramycin IV 4 7 mg/kg/24 h",
-      "sha256": "caded8daf8cffb86e2b78d6b9fd096a965117b6bed0d71c7d5b4f6bab6ffa06a"
-    },
     "study/105s/row/8ef92c49b9de9d63e397@8ef92c49b9de9d63e39745035afcbe13c29e0675942ed67026afc59a555f84f6": {
       "source": "Hazzard 8e",
       "locator": "p. 1689",
@@ -634461,12 +634133,6 @@
           "sha256": "fd1baa862b65119e0db93d53eb6b73946c2ae2bb0dd7c9eed6333f8a65c301da"
         }
       ]
-    },
-    "study/105s/sentence/b6995ba380c0cf55bb1c@b6995ba380c0cf55bb1c287005a681ef419cf52d8734cfb4566ec50af8639b09": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1682",
-      "firstSix": "Shorr et al proposed a scale",
-      "sha256": "8f7cc55f7d8377e0a455e3edf8bc74f5c614e763fcbadf49bdaa3d8ccb3f23b8"
     },
     "study/105s/sentence/bcfec1faaca796224b5a@bcfec1faaca796224b5adb028c25315c053f87f160a189d3ea4fe929f304f293": {
       "source": "Hazzard 8e",
@@ -635029,20 +634695,6 @@
           "locator": "p. 660",
           "firstSix": "Temazepam 7.5 7.5 30 8.8 Psychomotor",
           "sha256": "7cbaaeaf76cda479388d72c08655e1535fda4203f1b4f800455e07e50dd790a7"
-        }
-      ]
-    },
-    "study/44s/sentence/7a750f9e6d6a53fe7939@7a750f9e6d6a53fe7939609ff42ff2e3f7b8707873fcb3cce1d1346534360478": {
-      "source": "Hazzard 8e",
-      "locator": "p. 647",
-      "firstSix": "There is measurement of airflow with",
-      "sha256": "7945938ac049ad17ef7f4cdb74c3aa1f34da9783ea743e5fe0bad952de32c80b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 647",
-          "firstSix": "Respiratory effort is measured using chest",
-          "sha256": "4d8f5a70a6f0efb76eaf06516487e82924d22b3d0f090c7e388f60be63ba3589"
         }
       ]
     },
