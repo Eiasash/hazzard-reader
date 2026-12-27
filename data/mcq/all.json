@@ -148609,7 +148609,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Discuss coronary stenting for symptom relief. He wants to keep walking but cannot tolerate the antianginal drugs he has tried.**\n\n**A. Maximal-dose antianginal drug titration.** Higher doses of the same drugs bring back the slow pulse and the low pressure that made him stop. Ranolazine spares both and could be added if his QT and his liver are normal, but it is one more drug and not a higher dose.\n**B. Coronary artery bypass grafting.** Left main disease or an ejection fraction below 35% with viable myocardium would favor bypass. His ejection fraction is 52%.\n**C. Percutaneous coronary stent placement.** Revascularization can improve angina when adverse effects limit medical therapy. Focus on whether the procedure could help him walk comfortably.\n**D. Outpatient palliative care referral.** Palliative care can support someone who prioritizes comfort and avoiding procedures. He has not expressed a wish to avoid intervention.\n\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147. Harrison 22e, p. 2102. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 47.",
+    "explanation": "**Discuss coronary stenting for symptom relief. He wants to keep walking but cannot tolerate the antianginal drugs he has tried.**\n\n**A. Maximal-dose antianginal drug titration.** Higher doses of the same drugs bring back the slow pulse and the low pressure that made him stop. Ranolazine spares both and could be added if his QT, liver and kidneys allow it, but it is one more drug and not a higher dose.\n**B. Coronary artery bypass grafting.** Left main disease or an ejection fraction below 35% with viable myocardium would favor bypass. His ejection fraction is 52%.\n**C. Percutaneous coronary stent placement.** Revascularization can improve angina when adverse effects limit medical therapy. Focus on whether the procedure could help him walk comfortably.\n**D. Outpatient palliative care referral.** Palliative care can support someone who prioritizes comfort and avoiding procedures. He has not expressed a wish to avoid intervention.\n\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147. Harrison 22e, p. 2102. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 47. Ranexa (ranolazine), European product information, section 4.3.",
     "ref": "Hazzard 8e, pp. 1138, 1144, 1147",
     "images": [],
     "topic": 17,
@@ -148630,7 +148630,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maximal-dose antianginal drug titration.** Higher doses of the same drugs bring back the slow pulse and the low pressure that made him stop. Ranolazine spares both and could be added if his QT and his liver are normal, but it is one more drug and not a higher dose."
+          "body": ". Maximal-dose antianginal drug titration.** Higher doses of the same drugs bring back the slow pulse and the low pressure that made him stop. Ranolazine spares both and could be added if his QT, liver and kidneys allow it, but it is one more drug and not a higher dose."
         }
       ],
       [
@@ -148680,7 +148680,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147. Harrison 22e, p. 2102. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 47."
+        "text": "\nTrap: Do not assume that maximal-dose drug titration and maximally tolerated treatment mean the same thing. His adverse effects define the practical limit.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147. Harrison 22e, p. 2102. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF p. 47. Ranexa (ranolazine), European product information, section 4.3."
       }
     ],
     "content_changed": true

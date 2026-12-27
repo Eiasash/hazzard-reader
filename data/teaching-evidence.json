@@ -593627,12 +593627,6 @@
       "firstSix": "Obtaining a baseline ECG is also",
       "sha256": "07338b344dc4aa12151b1c7f636a57b92d87d9ba79a59a59375b5f068b5f39fe"
     },
-    "study/74s/row/def46a37d9f24b9bc3e3@d2131e483a5d3efb640e5f9aed66e8e1285c4e5146164d980a12cd328899faa4": {
-      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "atrioventricular conduction disorders 554 and should",
-      "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90"
-    },
     "study/74s/sentence/8e3cbbbea98bba8df31a@8e3cbbbea98bba8df31af239abeb9ee4f7f58889eab62e0cb967a014f63b6be5": {
       "source": "Hazzard 8e",
       "locator": "p. 1136",
@@ -595523,12 +595517,6 @@
       "firstSix": "If the LDL-C goals are not",
       "sha256": "c5e8da41f36969d1a15f8b952ebe85e608c8915e763d956ccf3bc4af83bc750f"
     },
-    "study/74s/row/def46a37d9f24b9bc3e3@c33010c09f13d1b5ba533fb53cc02a180c020c3d3737f8abea4c24edf970c89e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2102",
-      "firstSix": "Ranolazine is contraindicated in patients with",
-      "sha256": "0081e7755016630a4ea1f7288d16b38c7d4dc96190fa0b46d7cce6bb81efce90"
-    },
     "study/74s/sentence/5feb1ccd65fc35c074bf@5feb1ccd65fc35c074bfecac02e70a2c2d939c422f4689b39e4e19f78bb1ae39": {
       "source": "guidelines/ESC-2024-CCS-guideline.pdf",
       "locator": "PDF p. 29",
@@ -596334,6 +596322,58 @@
           "locator": "p. 944",
           "firstSix": "Because patients older than 75 years",
           "sha256": "76459d7600c1ce76cf17a1a77045eac9d3efb40f50ff4260999ec14cde0c6d7c"
+        }
+      ]
+    },
+    "study/74s/row/33da67b69ca9a58629b7@d2131e483a5d3efb640e5f9aed66e8e1285c4e5146164d980a12cd328899faa4": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "atrioventricular conduction disorders 554 and should",
+      "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90"
+    },
+    "study/74s/row/33da67b69ca9a58629b7@9750c20d841a82fdd5ad3002edd4744b55761b4e16a72dc5234c5093c521a38f": {
+      "source": "guidelines/EMA-ranexa-epar-product-information_en.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Renal impairment Careful dose titration is",
+      "sha256": "b0b07294cf4e64655ba86c4b524137af1f6d5d034e3bed7e404e8918e53768e9"
+    },
+    "study/74s/row/33da67b69ca9a58629b7@a7e9b854327a60912c77de4c317da1b746e2ea12ef4f40ec8c673bdce3c559ad": {
+      "source": "guidelines/EMA-ranexa-epar-product-information_en.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Ranexa is contraindicated in patients with",
+      "sha256": "2f70b441b84e461077b169729c597544b1c5151b9f76936c73500fd19abfd144",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2102",
+          "firstSix": "Ranolazine is contraindicated in patients with",
+          "sha256": "0081e7755016630a4ea1f7288d16b38c7d4dc96190fa0b46d7cce6bb81efce90"
+        },
+        {
+          "source": "guidelines/FDA-label-ranolazine-NorthStar-0f8cdb4e-2026-openFDA.json",
+          "locator": "section: use_in_specific_populations",
+          "firstSix": "8.7 Use in Patients with Renal",
+          "sha256": "0d96c965b563514d548b53304ef48eb5603a2c6955ca76fe9a634ed366d1ff4d"
+        }
+      ]
+    },
+    "question/mcq-a319097e2793cc5213edb7ad/option/0@5d2fe93324c9ecd0e77105a9026d5766404b80007fb788d7365e84bbb1e21768": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "atrioventricular conduction disorders 554 and should",
+      "sha256": "271a02cbbb97004317ef73a4d54da1110a290440a8ff4a14b912c59c56152b90",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2102",
+          "firstSix": "Ranolazine is contraindicated in patients with",
+          "sha256": "0081e7755016630a4ea1f7288d16b38c7d4dc96190fa0b46d7cce6bb81efce90"
+        },
+        {
+          "source": "guidelines/EMA-ranexa-epar-product-information_en.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Ranexa is contraindicated in patients with",
+          "sha256": "2f70b441b84e461077b169729c597544b1c5151b9f76936c73500fd19abfd144"
         }
       ]
     }
@@ -616717,7 +616757,7 @@
     },
     "question/mcq-a319097e2793cc5213edb7ad": {
       "issue": "t15-2712/s74/mcq-a319097e2793cc5213edb7ad",
-      "change": "d702f4132d2f2a1bf9dce638b95127457fb23c29e533bb6e31724e195ebbc949"
+      "change": "70892698dc450b635e34f71febfe3d48c2a1c09524bc0524d6bbafdc581f998d"
     },
     "question/mcq-a32b7a0537e12a6509369427": {
       "issue": "parked-unchecked-16.12.2026",
