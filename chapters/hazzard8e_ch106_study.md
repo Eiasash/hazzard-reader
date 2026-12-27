@@ -170,7 +170,7 @@ Send a urine culture first: older adults more often carry multidrug-resistant ba
 
 | The drug | Only the bladder, or beyond it |
 |---|---|
-| **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**.<br>**Beyond it:** never, too little reaches the kidney. |
+| **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Trimethoprim-sulfamethoxazole (TMP-SMX)** | **Bladder, first-line:** 160/800 mg twice a day for **3 days**.<br>**Beyond it:** 160/800 mg twice a day for 7 to 14 days. Without a culture, one injected dose first. |
 | **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug. |
@@ -233,7 +233,7 @@ At home you may start with a fluoroquinolone tablet alone. Before any other empi
 
 **No fluoroquinolone** if she took one in the past 12 months<span class="study-source-link"> (IDSA, 2025)</span>, if resistant bacteria or side effects are likely, or after a tendon rupture<span class="study-source-link"> (ciprofloxacin label, 2025)</span>.
 
-**After an earlier resistant culture**, avoid the drug that the organism resisted. Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier resistant culture<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four equal choices.
+**After an earlier resistant culture**, avoid the drug that the organism resisted. Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier culture that resisted these drugs<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four equal choices.
 
 **Aminoglycosides** are usually avoided, above all in kidney disease or hearing loss, because they can harm both. The risk is very low when they are given for only 48 to 72 hours.
 
@@ -373,8 +373,8 @@ In a study of 25 nursing homes, a program against needless antibiotics for cysti
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bacteria in urine without symptoms | Do not screen and do not treat, even in diabetes, in long-term care (LTC) or with a catheter.<br>The exception is a urologic procedure that injures the mucosa. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2026</span> |
-| Before urologic procedures | Screen if endoscopy will injure the mucosa. Give 1 or 2 doses. Start 30 to 60 minutes before.<br>Exam: nephrostomy change too. Now: only if infection is suspected. | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a>, <a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2023, 2022, 2021</span> |
-| Pyelonephritis with vomiting | Start ceftriaxone or ertapenem into a vein, and admit.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> · <span class="exam-chip">2025</span> |
+| Before urologic procedures | Screen if endoscopy will injure the mucosa. Give 1 or 2 doses. Start 30 to 60 minutes before.<br>Exam: nephrostomy change too. Now: before a nephrostomy is placed, only if infection is suspected. | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a>, <a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2023, 2022, 2021</span> |
+| Pyelonephritis with vomiting | Start ceftriaxone into a vein, and admit. If an earlier culture resisted ceftriaxone or grew multidrug-resistant bacteria, consider a carbapenem such as ertapenem.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a>, <a href="?chapter=104#p1672">Ch. 104, p. 1672</a></span> · <span class="exam-chip">2025</span> |
 | Vague decline or a fall | No urine test for a change in behavior (except delirium), a fall, functional decline or poor appetite.<br>If the patient is stable, antibiotics can wait for up to 1 week. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1705">p. 1705</a></span> |
 | Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
 | Catheter infection (CAUTI): when | The catheter is still in place, or it was removed within the last 48 hours. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> · <span class="exam-chip">2024</span> |
