@@ -958,7 +958,7 @@
     "study-target": [
       "95s",
       "full",
-      "t 8 14 q24 q32"
+      "so only burkitt lymphoma with t 8 14 was credited"
     ]
   },
   "mcq-35d8fb6576d610da5511921e": {
@@ -8471,7 +8471,7 @@
     "study-target": [
       "95s",
       "full",
-      "vte give thromboprophylaxis and cytopenias"
+      "vte give aspirin or an anticoagulant at higher risk"
     ]
   },
   "mcq-94410de3b4439193da686348": {
@@ -8597,7 +8597,7 @@
     "study-target": [
       "95s",
       "full",
-      "monitor every 6 to 12 months"
+      "myeloma damage in iron deficiency look for the bleeding"
     ]
   },
   "mcq-cced8de75504ff464b30e5f6": {
@@ -11249,7 +11249,7 @@
     "study-target": [
       "95s",
       "full",
-      "myelosuppression often worsens at first"
+      "myelosuppression often worsens for several months before a response shows"
     ]
   },
   "mcq-7dffb41e823b5dda19d397ed": {
@@ -11711,7 +11711,7 @@
     "study-target": [
       "95s",
       "full",
-      "an excisional or incisional core lymph node biopsy is preferred"
+      "it may direct the biopsy to the most active node"
     ]
   },
   "mcq-842bf1469714cd818d12049a": {
@@ -12915,7 +12915,7 @@
     "study-target": [
       "95s",
       "full",
-      "denosumab can cause severe hypocalcemia"
+      "but denosumab 120 mg under the skin every 4 weeks"
     ]
   },
   "mcq-f6037bb44c106e74b484397a": {
@@ -13335,7 +13335,7 @@
     "study-target": [
       "95s",
       "full",
-      "imatinib blocks the bcr abl tyrosine kinase produced by"
+      "imatinib blocks the bcr abl tyrosine kinase of chronic myeloid"
     ]
   },
   "mcq-ba7b8c206bebd10cd84cf627": {
@@ -13447,7 +13447,7 @@
     "study-target": [
       "95s",
       "full",
-      "patients with essential thrombocythemia have a jak2 mutation"
+      "a jak2 mutation in about half of patients"
     ]
   },
   "mcq-ef3426028fa6cb667671712a": {
@@ -13643,7 +13643,7 @@
     "study-target": [
       "95s",
       "full",
-      "burning red feet with extreme thrombocytosis and active bleeding"
+      "enough to cause bleeding anagrelide or hydroxyurea may be needed"
     ]
   },
   "mcq-24c295c4297414f101f0dbe1": {
@@ -15099,7 +15099,7 @@
     "study-target": [
       "95s",
       "full",
-      "ibrutinib increases bleeding risk even with normal platelets"
+      "with atrial fibrillation and an anticoagulant consider venetoclax plus obinutuzumab"
     ]
   },
   "mcq-627a25576cfb7fded20f9fec": {
@@ -16009,7 +16009,7 @@
     "study-target": [
       "95s",
       "full",
-      "10 clonal marrow plasma cells or plasmacytoma"
+      "10 clonal marrow plasma cells or biopsy proven plasmacytoma"
     ]
   },
   "pq-5950f8c9c6ee9ed6": {
@@ -22710,6 +22710,55 @@
       "98s",
       "full",
       "more lymphocytes and fibrosis less colloid and smaller follicles"
+    ]
+  },
+  "mcq-bdd5fcf0889facd18a58bee9": {
+    "study-target": [
+      "95s",
+      "full",
+      "discharge him to the hematology clinic he needs no admission"
+    ]
+  },
+  "mcq-7f65ec8a88d55d3dce770791": {
+    "study-target": [
+      "95s",
+      "full",
+      "a vertebral fracture with lytic lesions aredia pamidronate was credited"
+    ]
+  },
+  "mcq-bd9893fe8c4027b4668a863e": {
+    "study-target": [
+      "95s",
+      "full",
+      "serum m protein under 30 g l and under 10"
+    ]
+  },
+  "mcq-834756aabc08598d8f45a7f5": {
+    "study-target": [
+      "95s",
+      "full",
+      "0 8 equivalent to 800"
+    ]
+  },
+  "mcq-d7ef5d7a467c8ade6436f4f5": {
+    "study-target": [
+      "95s",
+      "full",
+      "aiha is the most common autoimmune cytopenia in cll"
+    ]
+  },
+  "mcq-39946414e0773be4fb99f910": {
+    "study-target": [
+      "95s",
+      "full",
+      "serum light chains were credited not total urine protein or"
+    ]
+  },
+  "mcq-c0958b48b6b8fb43106b759b": {
+    "study-target": [
+      "95s",
+      "full",
+      "spleen size b symptoms age and lactate dehydrogenase"
     ]
   }
 }
