@@ -6,14 +6,14 @@ body #desk.page {
 }
 body #desk .dashboard-resume {
   box-sizing:border-box;position:relative;flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
-  gap:0 10px;min-block-size:44px;margin:0;padding:12px var(--home-card-inset);border:1px solid var(--line);
+  gap:0 10px;min-block-size:44px;margin:0;padding:10px var(--home-card-inset);border:1px solid var(--line);
   border-radius:var(--radius);background:var(--surface);color:var(--ink);text-decoration:none
 }
 #desk .dashboard-resume .eyebrow {grid-column:1;margin:0;letter-spacing:0;font:400 var(--type-small)/1.35 var(--ui);color:var(--muted)}
 #desk :is(.dashboard-resume h2,.home-progress-title,#homeRecent h2) {
   color:var(--title);font:700 calc(var(--page-size) + 3px)/1.35 var(--ui)
 }
-#desk .dashboard-resume h2 {grid-column:1/-1;margin:0 0 14px}
+#desk .dashboard-resume h2 {grid-column:1/-1;margin:0 0 8px}
 #desk .dashboard-resume h3 {grid-column:1;margin:0;color:var(--ink);font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
 #desk .dashboard-resume:has(.eyebrow:not([hidden])) .resume-actions {grid-row:2 / span 2}
 #desk .resume-actions {grid-column:2;grid-row:2;display:inline-flex;align-items:center;gap:4px;min-height:32px;font:500 var(--page-size)/var(--menu-row-line) var(--ui);color:var(--accent)}
@@ -38,11 +38,11 @@ body :is(#desk,#statsViewport) .home-coverage {display:flex;align-items:center;g
   :is(#desk,#statsViewport) .home-ring .stats-arc,:is(#desk,#statsViewport) .home-meter i {animation:none;transition:none}
 }
 
-/* Keep the study actions together at the top of Home. */
+/* Home fits one phone screen in Small and Medium text, also on a day with the backup line. */
 body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
-  display:flex;flex-direction:column;justify-content:flex-start;gap:10px;
+  display:flex;flex-direction:column;justify-content:flex-start;gap:9px;
   min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
-  padding-block-end:14px;
+  padding-block-end:9px;
 }
 @media (min-width:900px) {
   body #desk.page {gap:var(--s3)}
@@ -60,8 +60,8 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 #desk .home-help a:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
 #desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 
-#desk #homeRecent {padding-block-start:12px;overflow:hidden}
-#desk #homeRecent h2 {margin:0 var(--home-card-inset) 4px}
+#desk #homeRecent {padding-block-start:8px;overflow:hidden}
+#desk #homeRecent h2 {margin:0 var(--home-card-inset)}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent li:nth-child(even) {background:var(--stripe)}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:44px;font:500 var(--page-size)/var(--menu-row-line) var(--ui);color:var(--title);text-decoration:none}
@@ -70,9 +70,16 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 }
 :is(#desk,#statsViewport) .home-progress-card {flex:none;display:flex;flex-direction:column}
 #statsViewport .home-progress-title {display:none}
-#desk .home-progress-title {margin:4px calc(var(--home-card-inset) - var(--s1)) 10px}
-#desk .home-coverage {gap:6px;padding-inline:4px}
-#desk .home-ring {inline-size:74px;white-space:normal}
+#desk .home-progress-title {margin:0 calc(var(--home-card-inset) - var(--s1)) 4px}
+/* The ring stands beside the bars, and its caption takes one line under both. */
+body #desk .home-coverage {flex-wrap:wrap;gap:4px 10px;padding:2px 7px 4px}
+#desk .home-ring {display:contents}
+#desk .home-ring svg {margin-inline-start:4px}
+#desk .home-bars {order:1}
+#desk .home-ring>span {order:2;flex:1 0 100%;text-align:start;white-space:normal}
+#desk .home-ring>span>small {display:inline}
+#desk .home-ring>span>small::before {content:' · '}
+#desk .home-ring br {display:none}
 #desk .home-bar {gap:2px 4px}
 #desk .home-bar>:is(span:nth-child(2),[id$="Count"]) {white-space:nowrap}
 @media (max-width:359px) {
@@ -87,12 +94,12 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 /* The shell and the live cards use the same rows. Preserve space for Resume
    and the shelf until the notebook supplies real, usable links. */
 html[data-initial-home][data-home-resume] #desk[hidden] .home-priorities {
-  display:block;min-block-size:calc(42px + var(--menu-title-line) + var(--menu-row-line) + 1.35 * var(--type-small));
+  display:block;min-block-size:calc(32px + var(--menu-title-line) + var(--menu-row-line) + 1.35 * var(--type-small));
   background:var(--pale);border-radius:var(--radius)
 }
-html[data-initial-home][data-home-resume=single] #desk[hidden] .home-priorities {min-block-size:calc(42px + var(--menu-title-line) + var(--menu-row-line))}
+html[data-initial-home][data-home-resume=single] #desk[hidden] .home-priorities {min-block-size:calc(32px + var(--menu-title-line) + var(--menu-row-line))}
 html[data-initial-home] #desk[hidden] #homeRecent[hidden] {
-  display:block!important;min-block-size:calc(23px + 1.4 * var(--type-small) + 3 * var(--list-row-height,44px))
+  display:block!important;min-block-size:calc(15px + 1.4 * var(--type-small) + 3 * var(--list-row-height,44px))
 }
 html[data-initial-home] #desk[hidden] #homeRecent[hidden] h2 {visibility:hidden}
 /* Keep Today live while the shelf loads. */

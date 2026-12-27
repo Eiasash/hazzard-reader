@@ -194,7 +194,7 @@ window.HazzardStudyHome = (() => {
     element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
     if(accuracy.enough){
       const count=document.createElement('small');
-      count.append('Past exams',document.createElement('br'),past.clean+' of '+past.answered);
+      count.append('Past exams ',document.createElement('br'),past.clean+' of '+past.answered);
       caption.append(count);
     }
     if(host.id==='stats-overview'){

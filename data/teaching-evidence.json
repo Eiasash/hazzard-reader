@@ -338161,18 +338161,6 @@
       "firstSix": "The majority of neurological recovery occurs",
       "sha256": "05b5d61e92a7ee8b86dcf0f066046e51206655d4f03e221a37110c17bc84651a"
     },
-    "study/55s/row/6c035918d719325f9f1d@1d928f7a0d53d35b3502ba33d53512fae88f2f18ec3e79ed3bf6b5b8d8f1099b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "and stairs 10 items scored 0/5/10/15",
-      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
-    },
-    "study/55s/row/6c035918d719325f9f1d@533eef960517e2da6b625aab1d9f2a0bc65cd271381145b31e6ba3c283ad284b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "and stairs 10 items scored 0/5/10/15",
-      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
-    },
     "study/55s/row/6dab753536c547e9dbc8@1a957a38fc1c4af0e73af6abab89f4ffcce0bf32450b8fbb1ff623f3140c05a7": {
       "source": "Hazzard 8e",
       "locator": "p. 832",
@@ -367498,12 +367486,6 @@
       "firstSix": "Prophylactic antibiotics are recommended for patients",
       "sha256": "02dccdf30e4b0c771a2bbdc3e8339dd2f42838e0f31b3631ffba649ffb8deacc"
     },
-    "study/75s/row/0969cf0ba76bd1b38aee@0969cf0ba76bd1b38aeebd2b7cd458823d91646e4c7da15de27aa8ec724a6ff8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
-      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
-    },
     "study/75s/row/0e2669a0d659082f7dd0@0e2669a0d659082f7dd0998a7ad2048dfb18dfa4c269887d1e6f4a3fd3a1bc54": {
       "source": "Hazzard 8e",
       "locator": "p. 1151",
@@ -367732,12 +367714,6 @@
       "firstSix": "bIn patients at very high thrombotic",
       "sha256": "2e1f2acf0ad8f444d4bd15af44677db78ebfe50c9eaa7a55d00bc6c343db3e11"
     },
-    "study/75s/row/33159848e0e6fb378a37@db8741ce9f70804a61c0c8d83e71bcd9b569058e4a30c68dcd8d876ce7399168": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
-      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
-    },
     "study/75s/row/36799ec2bc80e2b8652d@b005b9646eca0d5869cb1e302db95c6312e8555a7d8f06b08a2af5014bc3fd34": {
       "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
       "locator": "PDF p. 14",
@@ -367948,18 +367924,6 @@
         }
       ]
     },
-    "study/75s/row/944eaf9111cca70f2882@018f56aa14bc7461f6324777955c587d221adb2c6bd8567a1cd6f89bdf48af38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
-      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
-    },
-    "study/75s/row/944eaf9111cca70f2882@bc08ba16c7e0aeaa461771b9266d86972ce812a0ee98120c67debee61223f426": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
-      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
-    },
     "study/75s/row/9de214e496169a766182@20e508d109b4c5166dbc8e2993b153791471eea19c928ea2ba047f5d189d28e6": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
       "locator": "PDF p. 13",
@@ -367991,12 +367955,6 @@
       "locator": "p. 1159",
       "firstSix": "TABLE 75-11 SURGICAL RECOMMENDATIONS FOR MITRAL",
       "sha256": "0b77c950cff957a3e56be18a365776a0a1f46b4d6b29444592a815f0d648900a"
-    },
-    "study/75s/row/a3a344617a477cde8970@a3a344617a477cde8970315a9f9684699686cfb7b081dbd1fd5f461f35b3fc5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
-      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
     },
     "study/75s/row/aa3cdf6dbf13b68d1c74@aa3cdf6dbf13b68d1c7494db2edfb32701ad1ef96bd6d2e258c6c81db109245a": {
       "source": "Hazzard 8e",
@@ -624037,6 +623995,462 @@
       "locator": "PDF p. 4",
       "firstSix": "Sit-to-stand once 1s 0.49 0.34 0.64",
       "sha256": "3c1de02f778f1762148fa6251d502aec5bef0624c48ee1b55d312f5ac89382d8"
+    },
+    "study/75s/row/a4f3d5d4bad59829300d~2@a4f3d5d4bad59829300dc984250d3413e93fd5dda156758acb0226720113b6ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+          "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+        }
+      ]
+    },
+    "study/55s/row/533d66b97a6daada0cce@533d66b97a6daada0ccefdc8c3bea426f460160b90bb7f745877fe0733a6bb20": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "6 Modified Independence One or more",
+      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4"
+    },
+    "study/55s/sentence/b23ba405def3bb44af29@b23ba405def3bb44af294dd1c4c2f5876ce687505bcb66f6ad13e2d637cf025e": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In 1996 Version 5 of the",
+          "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+        }
+      ]
+    },
+    "study/75s/sentence/a8cc07d81c73b6f568a3@d7beaa859c7b78b9bb5d157e9522752104698d2dc6ea4ff09f5334b385c4ea2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "Only 60 of patients presenting with",
+      "sha256": "ddaafadd9424270db7343b4c39249dd36758c4569fde859ce66a097e2ea5c328"
+    },
+    "study/75s/row/220f973d582ce98741af@220f973d582ce98741afc23225ddb8acedc8bc121e4bdce2e6b350eab007ae86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
+    },
+    "study/75s/row/c61171f572f1c033dd2d~2@c61171f572f1c033dd2dc1d2213e754160e48046f8771e8fbd0aa8878a1fb9fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+          "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+        }
+      ]
+    },
+    "study/55s/row/e9e30d55b6fb9ecd2f7f@e9e30d55b6fb9ecd2f7fcb01ef4e1cdae46d5277b0d34d276d92b5c5c115a020": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
+    },
+    "study/75s/sentence/bdcd56f09b43977d5544@bdcd56f09b43977d5544c16f57f0ce8532c8ab64357fd45b02be8308e5535aec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
+    },
+    "study/75s/row/17a640e5c60bcfd4d6ab@2715a61fbd629ab8044045c49e6b77ac829dfe5f920de06f7e9ec067d8eb41e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "TABLE 75-7 ECHOCARDIOGRAPHIC FINDINGS IN MITRAL",
+      "sha256": "0a863da2d6b0feceb4f31166820f7f1d1543e08720acd7de80e529953399d2a1"
+    },
+    "study/55s/sentence/a32e2abf4845431fe439@a32e2abf4845431fe4390203b569172c82800136b371724ecda8c1d56cb3a4d5": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "BOWELS 0 incontinent or needs to",
+          "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+        }
+      ]
+    },
+    "study/75s/sentence/060ea0ebbe9c737e02ab@060ea0ebbe9c737e02ab50703e346c238df28a411d993bc43b3984dfda14440d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Aortic stenosis is classified as mild",
+      "sha256": "6fb41be3089388fba9f0f7fc3a0a5598b2d004f1dcd7954540827f10eedc29b3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1150",
+          "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+          "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+        }
+      ]
+    },
+    "study/75s/sentence/0c40b2c7accb2888fd10@0c40b2c7accb2888fd101d3bbe67c219c72b623823d57a986b818b1f00d3bb25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Aortic stenosis is classified as mild",
+      "sha256": "6fb41be3089388fba9f0f7fc3a0a5598b2d004f1dcd7954540827f10eedc29b3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1150",
+          "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+          "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+        }
+      ]
+    },
+    "study/55s/row/ee4479d1e603a579eae3@ee4479d1e603a579eae3bab4769562ed330ded5db90ae6ba7d694e23d362d61f": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "study/55s/sentence/f1843d69916833f1b0cd@f1843d69916833f1b0cda12846435387ffb2528ba5849934dcbf32f3261f6cf5": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "III 3 PROCEDURES FOR SCORING THE",
+      "sha256": "3605c027357791adc60cf097428676d48596f2a4c496f0374ed3494692ca1e92",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In 1996 Version 5 of the",
+          "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+        }
+      ]
+    },
+    "study/55s/sentence/13ce2a32d9ff3fb53b48@13ce2a32d9ff3fb53b4864d196de9d3105be68fe514dc901f7e11c529c86076b": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/75s/row/a4f3d5d4bad59829300d@a4f3d5d4bad59829300dc984250d3413e93fd5dda156758acb0226720113b6ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+          "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+        }
+      ]
+    },
+    "study/75s/row/3f9db982ab188be15d2c@6c89657fbbcaa4e3abdc3d3d1af716d14c8a851f98811a3c81dc10f96d7b0920": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
+    },
+    "study/75s/row/e602deeb788a0b878155@93ac01eead83103153239bc2552ddea84555eebd39dfa3aedee21f337074ca65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/55s/row/96c96a6304594b36ef5b@96c96a6304594b36ef5b5f5ffa5ab12d2580f1f0973e2558378cd983b64abf2b": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "2 Maximal Assistance The patient expends",
+      "sha256": "a1be737549a1f22a22e83c0ad8d95c9188217fe4b2be04b79b4d2f7323143693"
+    },
+    "study/55s/row/bdbdf0e3b2051c4ae1f9@bdbdf0e3b2051c4ae1f97253ea04491453d2be84d7d687630ed863a3f22ec044": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/75s/row/ed2eee23e92583973e4a@239090bce5e7fce29a370b8ea27ab539daed9a7550e0d99488f7d988ac37ce19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+      "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 50",
+          "firstSix": "Stages of Chronic Primary MR Stage",
+          "sha256": "1a42f98c00e0384fcdef58a7fd7c9e4ed30bedba31ee5708513ec6ddb2cb7861"
+        }
+      ]
+    },
+    "study/55s/row/cc1a3b9a5c0734377720@91fb2d238cb61c66c4b21c3e599c44a947ac26ddf7e6d2aa54cc9b4568e33b2d": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "BOWELS 0 incontinent or needs to",
+          "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+        }
+      ]
+    },
+    "study/55s/row/cc1a3b9a5c0734377720@1d928f7a0d53d35b3502ba33d53512fae88f2f18ec3e79ed3bf6b5b8d8f1099b": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/55s/row/fcafd185cbd848ae531f@fcafd185cbd848ae531f94cff77c616084f812ed1eb53d6bcb0cd0618fa67a41": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7"
+    },
+    "study/55s/row/56d4b50a05668decc53a@6aab60e51ad4d76ab66c83939b745de5e16658e0a49c59f33d32cddf96a5ae9a": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9"
+    },
+    "study/55s/row/56d4b50a05668decc53a@8fc695426a7493ac15d00b205fe397434024acabf537aca1538bf1472d2d17de": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9"
+    },
+    "study/75s/sentence/e814879cc47355872ca3@e814879cc47355872ca3482d4739270d0c404b0667c9fd3ad3b6a940ce0d619e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "TABLE 75-7 ECHOCARDIOGRAPHIC FINDINGS IN MITRAL",
+      "sha256": "0a863da2d6b0feceb4f31166820f7f1d1543e08720acd7de80e529953399d2a1"
+    },
+    "study/55s/row/a8b17395ebd710ac30a7@a8b17395ebd710ac30a78e30b91b479ea95c89d0df14a30a671d3e9fbc1b508e": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "BOWELS 0 incontinent or needs to",
+          "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+        }
+      ]
+    },
+    "study/55s/sentence/dc8b99e7083ba68d107c@dc8b99e7083ba68d107c1b99248c89fc2ef1830753c8db39a12c8410fa776321": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/75s/row/2447f6d789a15f4703a8@0d6c92295a590433ae5e3f1d6f8836ed7bba09251a55c2e9ee11e7dd0a061ea8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "TABLE 75-7 ECHOCARDIOGRAPHIC FINDINGS IN MITRAL",
+      "sha256": "0a863da2d6b0feceb4f31166820f7f1d1543e08720acd7de80e529953399d2a1"
+    },
+    "study/55s/sentence/7a34e67351467586dd52@7a34e67351467586dd52680f550bc1b1042433aa6962f2c099ab492a1fab3bfb": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "III 3 PROCEDURES FOR SCORING THE",
+      "sha256": "3605c027357791adc60cf097428676d48596f2a4c496f0374ed3494692ca1e92",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In 1996 Version 5 of the",
+          "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+        }
+      ]
+    },
+    "study/55s/sentence/c034c4dffe81f705e343@c034c4dffe81f705e3439e9e2086b7a55f50bc3ad7626159ea174a0e4abf5c6b": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/55s/sentence/177e2a4a5a651f883ac6@177e2a4a5a651f883ac6ef20e3423fe6d1077c03bb6637afd205a9c025e11dab": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/75s/sentence/bbabf38862bf02ce69e4@bbabf38862bf02ce69e4290f8990a8ff07b0dab250eed596a10de5fca3c1a30a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
+    },
+    "study/55s/row/06916a16a9861de6cbe2@4f6aa4410dbdee9e6a5fa54ef6aefb2c59c8cf226858a6d2fedc17d6e7c4834b": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/55s/row/06916a16a9861de6cbe2@774817824d1504f565e9086e8935a0d2a7b267f014332f3ea753e4151a41005c": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/55s/row/0f7f7a06f91f6a6338d4@0f7f7a06f91f6a6338d4a9e9fe9c3404362556aa5ea4b4d415a88844a229f40f": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "1 Total Assistance The patient expends",
+      "sha256": "5cf11bef07ca70358ee9d345b2e4f553714b75115c43d393ad3a63f7b6b3c5d4",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "When the assistance of two helpers",
+          "sha256": "d25ee9077a4312938d8ba079a0d00b6aedc56e702cb728ca906c5450c36015cf"
+        }
+      ]
+    },
+    "study/75s/row/c61171f572f1c033dd2d@c61171f572f1c033dd2dc1d2213e754160e48046f8771e8fbd0aa8878a1fb9fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+          "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+        }
+      ]
+    },
+    "study/55s/row/5e593a6694457b30f15a@5e593a6694457b30f15a514693e7e22594bd61e8e85d133b3aa147134b7d8a1f": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/75s/row/fb138cd40f5bb876af0e@fb138cd40f5bb876af0ec003af39fc847a0d57209cfe346c430eaddde21fd05b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+      "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+    },
+    "study/75s/row/3279b23b0e71ad95a4e2@3279b23b0e71ad95a4e2371d43bacf37f8e32a35f4c46a0f5fc2ed1a68928be6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
+    },
+    "study/75s/row/386c725f3e73f33166ec@a7583939e43f7a1c64a814dc11bf2ea0d729ffb0ff453cef3caa7c266bd64f1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "TABLE 75-7 ECHOCARDIOGRAPHIC FINDINGS IN MITRAL",
+      "sha256": "0a863da2d6b0feceb4f31166820f7f1d1543e08720acd7de80e529953399d2a1"
+    },
+    "study/75s/sentence/b997a01da4bfd2373103@0dc848baa657c9ad523a46ce76a9f95e3268327ac1c5c2b8bb1e96e282c3c24c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "When the valve area is reduced",
+      "sha256": "560004bf6a93869452720ad5abfec2ae214ba8e2fe72ced9c24fe9d261a27d55"
+    },
+    "study/75s/row/5aa9e6baf2dbc9eedd45@bd50addf6504d890fbb7edb5825ecdca10cf05d8cfe0603957ec63b4e04496d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/sentence/20b6d0f64a1f49a8147b@20b6d0f64a1f49a8147b4d869e206c91c0118495302e050cef245966ac49da0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+      "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+    },
+    "study/75s/row/dc09789448754e59b3ac@dc09789448754e59b3ac16b1d59c34cc50e4c37d47e7cf7a0e1cf94188e4cafd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+      "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
+    },
+    "study/55s/row/8d8b03c6c82271a9d7a3@8d8b03c6c82271a9d7a37709aee3e15ef31599dd15b160c7e31e4df7c650716b": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "7 Complete Independence The patient safely",
+      "sha256": "fed87c5e1dc3316fa52ac8f0634ce2f5a674f53580a898a75e162d076f0155b2"
+    },
+    "study/75s/row/1b8f10c68230f715e6c6@bc08ba16c7e0aeaa461771b9266d86972ce812a0ee98120c67debee61223f426": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/row/1b8f10c68230f715e6c6@29ac8c164c14a95e818f11a85e790bce6c7f0c53a35a9100536b06a1c4ef38e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/row/1b8f10c68230f715e6c6@018f56aa14bc7461f6324777955c587d221adb2c6bd8567a1cd6f89bdf48af38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/55s/row/9856b86a67fd952f3a97@9856b86a67fd952f3a97f9c0388ba1a81e743c924f52f9b045d753d8d754761f": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/75s/row/71a0966f702cd61b2203@fa5902f1bacc8b0ebb90beb462ae0aeda3246ef6561a5b37951a41a697efc316": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/55s/row/93e0c6bd8cb087c4d0a8@93e0c6bd8cb087c4d0a877ab76d82fe6946bcfbbd669cd372cf4f8ea7985fbb9": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/55s/row/607817b6b4736bd04ae9@607817b6b4736bd04ae917649f81336c1d5ba47b2cadb3d47cf2ed9224ef9bba": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 150",
+      "firstSix": "Cognitive Subscale The last five items",
+      "sha256": "78bb04117c5f41d50b7d2765ae6c754c15b309ff406d55a925a47894a3833dd2",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Functional Independence Measure FIM FIM is",
+          "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+        }
+      ]
+    },
+    "study/55s/row/cc1a3b9a5c0734377720@533eef960517e2da6b625aab1d9f2a0bc65cd271381145b31e6ba3c283ad284b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "and stairs 10 items scored 0/5/10/15",
+      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
+    },
+    "study/55s/sentence/a4ffe9935a31dddf40aa@a4ffe9935a31dddf40aa16b24932f3c1f291d6dffbb2cb04f2d0f4a3bda3475c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
     }
   },
   "corrections": {
@@ -660482,7 +660896,7 @@
     },
     "study/55s": {
       "issue": "unity-2712/55s",
-      "change": "326626172476b52f611fe14f8a3519679062689f5a594da7b824e668457297b4"
+      "change": "68ffda2dc8f437455d15957dd794c6820bf053a9f519b1fbe983731376f16e45"
     },
     "study/56s": {
       "issue": "revision-2612/r10/56s",
@@ -660570,7 +660984,7 @@
     },
     "study/75s": {
       "issue": "t4-2612/s75/75s",
-      "change": "934d110177a4eb429b3163cf604f3d6461642b38c7de8cdf861d79b004612c8e"
+      "change": "c89e8c1ea4683e24ceb4d690f1da164a3bdbf4d74c36f7dcea2a80a1558a6996"
     },
     "study/76s": {
       "issue": "t4-2612/s76/76s",
