@@ -244,7 +244,7 @@ High triglycerides with preserved HDL cholesterol should prompt a review of alco
 |---|---|
 | **Most patients** | A beta-blocker or a calcium channel blocker. Not enough: a beta-blocker with amlodipine. |
 | **A weak ventricle (40% or less)** | A beta-blocker. **No diltiazem and no verapamil.** |
-| **A slow pulse or low blood pressure** | Add ranolazine. **Not** with a long QT, liver disease, diltiazem, verapamil or a macrolide. |
+| **A slow pulse or low blood pressure** | Add ranolazine. **Not** with a creatinine clearance below 30 mL/min (EMA), a long QT, liver disease, diltiazem, verapamil or a macrolide. At 30 to 80 raise the dose with care. |
 | **Weak ventricle, sinus rhythm above 70, no beta-blocker possible** | Ivabradine, never with diltiazem or verapamil |
 
 For the attack itself a short-acting nitrate. A long-acting nitrate can be added, with some hours a day without it. **No nitrate beside sildenafil or a similar drug.**
