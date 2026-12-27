@@ -44996,36 +44996,6 @@
       "firstSix": "Women were at increased risk of",
       "sha256": "5c92f75fe1fcc8c733cf8d6f38699b699fb900dd1b406f2f314536f7cead5811"
     },
-    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/1@68ec0614794f8d5e0393a37e0ef29888c79805dc03fba10364eebb3c3b479d2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1725",
-      "firstSix": "The increase in the likelihood of",
-      "sha256": "2755ce369f440b1a3300d262147b759274cfe41b3e66ecb8c267e5705dd37648"
-    },
-    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/1@dcbe40aa866c5c55b833d682c572efcefa6b109e131fbf161bdb9463a6e66f4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1726",
-      "firstSix": "1726 CHAPTER 107 OTHER VIRUSES HUMAN",
-      "sha256": "7fbdff628cd78ae56c3d1da55165cf5930e278aa92886aae78a984aff377b30a"
-    },
-    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/3@322404c743ac71a89a738be28eb095ec0e72b43a8f3d12a133146f3a18bff37a": {
-      "source": "Harrison 22e",
-      "locator": "p. 463",
-      "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
-      "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
-    },
-    "question/mcq-20ec42c28a8afefb8a0ba9b1/trap@257c3e88d09afb2296ff8ca73b840126cbdb1dc488a2d093a438e006760943ed": {
-      "source": "Harrison 22e",
-      "locator": "p. 463",
-      "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
-      "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
-    },
-    "question/mcq-20ec42c28a8afefb8a0ba9b1/trap@dcb5a5fcb37b9eb7e83dfbfafce807550b23fd847c546f1d7e17a924a4581379": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1725",
-      "firstSix": "Immunocompromised patients at risk for herpes",
-      "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592"
-    },
     "question/mcq-20f6b33ca48a9b1e397a447f/opening@d72264a21df7065e46ba4bee2cdc12952759e08cef6924bc5424ad244a002c81": {
       "source": "Harrison 22e",
       "locator": "p. 3488",
@@ -92864,12 +92834,6 @@
       "firstSix": "The best specimen is vesicle fluid",
       "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
     },
-    "question/mcq-4ca8757426e0f445b1b3a4fe/option/1@58f40d964e84d91598de7249941b0704ebb32822dbf580e60605ec1328c0475a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1727",
-      "firstSix": "Herpes zoster is easily diagnosed when",
-      "sha256": "8e03bc7a6eca7e5865cca16cc2c76a3c9e576383c3498cf6bb16b8db3bb8d9a5"
-    },
     "question/mcq-4ca8757426e0f445b1b3a4fe/option/2@57b34f30353b84856ee46fc316a492b764aab41452600008e8fd989584c2eb23": {
       "source": "Hazzard 8e",
       "locator": "p. 1727",
@@ -102863,12 +102827,6 @@
       "locator": "p. 1728",
       "firstSix": "Therefore corticosteroids may be useful in",
       "sha256": "10c23a43c8038e32d3775621a183e90071f6eb64e68088c92e02c50c98fe8fbe"
-    },
-    "question/mcq-553835c10fe012e56c0d69d2/option/2@fda5607153ae887072ee4bde24369d74528e6178b99f382d527350e7861ef355": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "Corticosteroids are used to treat VZV-induced",
-      "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
     },
     "question/mcq-553835c10fe012e56c0d69d2/option/3@196ad6c042d5a3bd8db1101170383a7e8b28e48182875edf3923253d16fa08c3": {
       "source": "Hazzard 8e",
@@ -298361,12 +298319,6 @@
       "firstSix": "בן85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית",
       "sha256": "37658454a3182e12bcb1973f060daa5ea57686b5c942793d54182e4ae1154e2e"
     },
-    "study/107s/diagram/18aa327d25e9b2b6da90@18aa327d25e9b2b6da90da0efb544b8f2d265f825eac2d77dbf570ad093b0d6f": {
-      "firstSix": "If there is any concern for",
-      "locator": "p. 1720",
-      "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2",
-      "source": "Hazzard 8e"
-    },
     "study/107s/row/0225c63aeb5e7234948b@0c35f5039e2fa61122e88692e56b18e8e591cb367dd2789b63cdd6b2e56ede93": {
       "source": "Hazzard 8e",
       "locator": "p. 1728",
@@ -298583,18 +298535,6 @@
       "firstSix": "Postherpetic neuralgia PHN is pain 90",
       "sha256": "e630313f1dcbdae4176dbc64106bd40cc5c030d0184a6c212772cf0cf965eaa1"
     },
-    "study/107s/row/ac4ae9fe10cf35c93ad2@14114d9244867db9d88c626fd19455da715b9ec64c420a056dc22c36f98357a6": {
-      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Table 5 Dosage Adjustments for Patients",
-      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455"
-    },
-    "study/107s/row/ac4ae9fe10cf35c93ad2@dd38006d53775ad8fc9a3e806f617113370ccc9fb90c5ac95c39162cd2311dfe": {
-      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "Table 5 Dosage Adjustments for Patients",
-      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455"
-    },
     "study/107s/row/e8798c405cbd31971b02@c5074b727dbd48356f87cc4f74a7b578cb916958caf8b5b0a653c45c03b2032a": {
       "source": "Hazzard 8e",
       "locator": "p. 1727",
@@ -298607,12 +298547,6 @@
       "firstSix": "The protease inhibitors are particularly problematic",
       "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027"
     },
-    "study/107s/sentence/06200e7ef9f74a117293@06200e7ef9f74a11729371f7c2ef98cbe0b18ca2be8ae5600598aa5c492f9501": {
-      "source": "Harrison 22e",
-      "locator": "p. 1507",
-      "firstSix": "Patients with osteoporosis diabetes mellitus Varicella-Zoster",
-      "sha256": "9ca9e0f94bf289d3af6858aa07113411f5327052c787247f5942e0c4053438c1"
-    },
     "study/107s/sentence/0a965ace16c69456d303@0a965ace16c69456d303f7d5818015fa39a1cf7ce446988bf0a5654658983856": {
       "source": "Hazzard 8e",
       "locator": "p. 1721",
@@ -298624,18 +298558,6 @@
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/107s/sentence/164869f6ba3e9283cc68@164869f6ba3e9283cc68215031acac18bf5e24d0a890064628a21738dacf6b52": {
-      "source": "Harrison 22e",
-      "locator": "p. 1506",
-      "firstSix": "A rare manifestation of CNS involvement",
-      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
-    },
-    "study/107s/sentence/17ef080d39af5e316830@17ef080d39af5e3168308881830046989b0c05a0c45583a88387fdfd77e8e18c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1507",
-      "firstSix": "In addition to the judicious use",
-      "sha256": "e2ffabda66965c3f03bce2e2ed1ca3614c907e2d40a5c7cce7d0f89a0d9e3c5a"
     },
     "study/107s/sentence/183a54dd26d0ba795a96@183a54dd26d0ba795a96eb6f103cc7792491329e66e7a9bdbd3a590153ae08d1": {
       "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
@@ -298668,12 +298590,6 @@
       "firstSix": "More frequent annual testing is recommended",
       "sha256": "ea142ea95e4f8f6c026fdfe0111d19aa0d3d4ce949eee36b4d588c99f9b679f4"
     },
-    "study/107s/sentence/202a1cc9d03b7c847ab7@202a1cc9d03b7c847ab766dfcea05f193f65f612835e7ce9c89c652527f028d0": {
-      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "אם המנה השנייה ניתנה תוך פחות",
-      "sha256": "a37342a26077c75091df87f95fd289a9aadc01514cc80cc882ecaa382713a9eb"
-    },
     "study/107s/sentence/22fe8a1c71e2c1e5dd5d@22fe8a1c71e2c1e5dd5d16996f05cb9e56dfcd5a83e38204219d6ae85d237fd8": {
       "source": "Hazzard 8e",
       "locator": "p. 1727",
@@ -298698,18 +298614,6 @@
       "firstSix": "Immunocompromised patients at risk for herpes",
       "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592"
     },
-    "study/107s/sentence/3458282c5a8f92cdf440@3458282c5a8f92cdf44048ace3e49664d440d32b2acaef648c81956085425938": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1730",
-      "firstSix": "The ACIP provides no recommendation either",
-      "sha256": "47315ff1d756f4bf36706cab2a026af7a70e7e6da33fb802851984e0add4fb12"
-    },
-    "study/107s/sentence/3ad55528462f35c00736@3ad55528462f35c0073664a0501011cb6f6b291edd3f011fe08071ed7ed5c37e": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Atrial fibrillation heart failure low Dosage",
-      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
-    },
     "study/107s/sentence/3c3560d7201f28511d09@3c3560d7201f28511d0968715f0456f9c585b16cd3e7ab1a6430e09b0c60a3a0": {
       "source": "Hazzard 8e",
       "locator": "p. 1719",
@@ -298721,18 +298625,6 @@
       "locator": "p. 1722",
       "firstSix": "Importantly the Mini-Mental State Examination may",
       "sha256": "dc3375f8cdcf0f2f06eba4aff4fd3fbd8051d7d59b0c76f781fa5b171187f845"
-    },
-    "study/107s/sentence/4151319f00d9ca0c968b@4151319f00d9ca0c968be9025fee5f0ac8b3c2beba6bae025f4c1cdebff62caa": {
-      "source": "Harrison 22e",
-      "locator": "p. 1507",
-      "firstSix": "In addition to the judicious use",
-      "sha256": "e2ffabda66965c3f03bce2e2ed1ca3614c907e2d40a5c7cce7d0f89a0d9e3c5a"
-    },
-    "study/107s/sentence/421879cc7aa03edc9ac8@421879cc7aa03edc9ac8148e1b2def47da705c4570eb302ee16ef42296b5f52c": {
-      "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
-      "locator": "section: DISCUSSION",
-      "firstSix": "Our data show that treatment of",
-      "sha256": "f380ea1eeadfe00b20817bb1b7decef2e1df2cb96a99ee07b1ede41f1134c014"
     },
     "study/107s/sentence/46eaf7e08567d89f02c8@46eaf7e08567d89f02c892214888b2038b6d3b95739804ff539b706d7a2ff6ff": {
       "source": "Hazzard 8e",
@@ -298770,23 +298662,11 @@
       "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2",
       "source": "Hazzard 8e"
     },
-    "study/107s/sentence/66c0db7dccd411be5580@66c0db7dccd411be5580373dbe554adb37ec1b1c2ef471ed86a2e2c9de8ddd79": {
-      "firstSix": "Current information from randomized controlled trials",
-      "locator": "p. 1730",
-      "sha256": "88ed6328b2c97cf57590c2137e6ac569f4e865ca6ae735f6fc668c98026bcecc",
-      "source": "Hazzard 8e"
-    },
     "study/107s/sentence/674db6a29d4c30005e79@674db6a29d4c30005e79521a6de1ac286170c722ce7cab4819007bdaab017c51": {
       "source": "Hazzard 8e",
       "locator": "p. 1723",
       "firstSix": "Indeed people aged 45 to 65",
       "sha256": "065d7199dff2fc9f0bf3bcd57202857f8623c4a37a26f52919db2351e42827d0"
-    },
-    "study/107s/sentence/6c72288a36620d5e6308@6c72288a36620d5e6308bf542ac0c2d4626d7da69f19de2caf0393ede06aae9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "Adjuvant Agents If moderate-to-severe herpes zoster",
-      "sha256": "9a572212fd08c6e79a3951a481fb5b3e3ce53bd6ea1dfdd624d7d61408c360ec"
     },
     "study/107s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
@@ -298823,18 +298703,6 @@
       "locator": "p. 1721",
       "firstSix": "Thus all patients initiating ART should",
       "sha256": "c5b834500d9c1ab3687ce4013ee4b4ece6dca317e46ae60551ac9e2688336529"
-    },
-    "study/107s/sentence/8e9470284a41af450f6a@8e9470284a41af450f6a99319f21612136bc67400f0e44b5da57ff4fc1eefe03": {
-      "firstSix": "RZV VE was demonstrated prospectively in",
-      "locator": "p. 1730",
-      "sha256": "c017921fce4cab1ec6b1f56c0c7e24e02ad643e807294ce4b8e8df0609e7f92d",
-      "source": "Hazzard 8e"
-    },
-    "study/107s/sentence/9c960bce7f0ae3e730fe@9c960bce7f0ae3e730fe8f1431ac01146bb41650381f0dbb5eb74c8d6e730fb2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1722",
-      "firstSix": "The protease inhibitors are particularly problematic",
-      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027"
     },
     "study/107s/sentence/9f41ca91d477ff19c29e@9f41ca91d477ff19c29e1dcd183bbc7664d1d1d5321ad4c8fff9a0bf82bce048": {
       "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
@@ -298908,24 +298776,6 @@
       "firstSix": "מומלץ לדחות את מתן התרכיב עד",
       "sha256": "f4c50bc008ccbd6934b497274c6a1449e5f40c7a28a5a2f9b92582b0e09b0731"
     },
-    "study/107s/sentence/b5b28ace1515a5620fda@b5b28ace1515a5620fdabea040ce63a309c7d738d11bb720227134b8c2660543": {
-      "source": "Harrison 22e",
-      "locator": "p. 1486",
-      "firstSix": "Administer ing IV saline before and",
-      "sha256": "7e7d3723c3dcc6c2c394454a7d09398ef31b8b5d43d55a0c5a90133ec2a59928"
-    },
-    "study/107s/sentence/b5ee527407b42c72b016@b5ee527407b42c72b0163b6b3c04282fea8d2a51e65a7c5e6bc1dc65ab9700d4": {
-      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "REPRIEVE was a multicentre randomized doubleblind",
-      "sha256": "0947a4e1b778b68b36f172e1d31e56139994e4c6bd556f736fefb73ccae337fe"
-    },
-    "study/107s/sentence/b98b85480b249dbb81ae@b98b85480b249dbb81ae0f9f774d110434e34017d274f95f47e9b65f858ce8bb": {
-      "source": "Harrison 22e",
-      "locator": "p. 224",
-      "firstSix": "Ocular symptoms can occur after zoster",
-      "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
-    },
     "study/107s/sentence/b9f6362156c077e276df@b9f6362156c077e276dfa002ce931f186d47f10993a8074871c62c9cc57d5167": {
       "source": "Hazzard 8e",
       "locator": "p. 1729",
@@ -298956,12 +298806,6 @@
       "firstSix": "EPIDEMIOLOGY VZV Transmission VZV is a",
       "sha256": "aa77cf16787aebb695b81a35af07ea5ce3ac82af03513ad60651ae9a6f529c0e"
     },
-    "study/107s/sentence/d4c20058ee5af8ca98bf@d4c20058ee5af8ca98bf905cce7afe9795817b1b8f5b75c4d4e831ea240309b8": {
-      "source": "guidelines/PubMed-40630610-Strezova-2025-ZOE-LTFU-final-analysis-abstract.xml",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "Efficacy of RZV against HZ and",
-      "sha256": "dad1691a9c5c5379ff9de068f694f27398e9494caf03689dd0d75781d20be17f"
-    },
     "study/107s/sentence/d653ffb662908f68c48e@d653ffb662908f68c48ebb9c09f8932d075348f75c2de5f0c923bbb8fafc38cf": {
       "source": "Hazzard 8e",
       "locator": "p. 1722",
@@ -298991,12 +298835,6 @@
       "locator": "p. 1726",
       "firstSix": "The prodrome may be mistaken for",
       "sha256": "141064bd7b3fe9d46cbc376ec53d91cec2afbb86d81b6a4c47a4074dd153fe3b"
-    },
-    "study/107s/sentence/f4fc005a5d085758e06f@f4fc005a5d085758e06f729c6dfdfd167b4d998a28436f5e08749a9a52df9a50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1723",
-      "firstSix": "These harms include decreased medication adherence",
-      "sha256": "235a4177e10ae994cb9c9c1afeb21b1edf8dd140a74676856fac121a00eaf0c3"
     },
     "study/107s/sentence/f63bb6c4fc8c8f80e9dd@f63bb6c4fc8c8f80e9dd3ab638903356b68211b82646928e67ee77c58edebeba": {
       "source": "guidelines/FDA-label-Shingrix-zoster-vaccine-recombinant-adjuvanted-GSK-2026.pdf",
@@ -594034,6 +593872,2802 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/107s/sentence/5d06d2c318dc3ce011aa@5d06d2c318dc3ce011aa038be95731f522b18e8920f4e9699c91a1a980dcfda5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Postherpetic neuralgia PHN is pain 90",
+      "sha256": "e630313f1dcbdae4176dbc64106bd40cc5c030d0184a6c212772cf0cf965eaa1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "A cold wind clothes or bed",
+          "sha256": "1e25b5e84c99fa3201eaf5505a247e974bf884cbe5e2370df8770321ace54179"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "Patients can suffer from a variety",
+          "sha256": "452c4056227954239dc20c16c2aa44e478e93af904339e5ae0b3090700bfd755"
+        }
+      ]
+    },
+    "study/107s/sentence/fbff3125f65a5dfeb75e@fbff3125f65a5dfeb75e4cffded01e732b99daac05c59f20a5ec9a0ca53a9f14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "HIV Testing In most clinical settings",
+      "sha256": "24686458fb941c40ca70c2a629f3f214610bd2aa40976b75b83914645b7283c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "If there is any concern for",
+          "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2"
+        }
+      ]
+    },
+    "study/107s/sentence/0ea138c6eca5f3c8e6ba@0ea138c6eca5f3c8e6ba309f24deac357a395328b5becbcbc2fd10ad1a102e0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Patients with mild pain may be",
+      "sha256": "21d2f6d8887ba78d8ccb139773f4476e3fbbb04275b7b1ea2cbbbe47c3ed036e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Patients with moderate to severe pain",
+          "sha256": "8b8cb35c6538abe29aa0f565df67ead104b44013d1c26079e1caea0be73884f5"
+        },
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].precautions",
+          "firstSix": "Concomitant use of other nephrotoxic drugs",
+          "sha256": "75512305196c2361b96078dc0247b1c7311bad405a799cf3d3dfa0771ac174a0"
+        }
+      ]
+    },
+    "study/107s/row/129c081b43853f5fc848@675d3286af6f2f528a45f63917f8e66a7cc19af07873250fabc7c776af1b3843": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].warnings_and_cautions",
+      "firstSix": "5.1 Acute renal failure May occur",
+      "sha256": "c363ff205efeb12c6a83d146c83c17b1394a586f59fd21acedc8acf83c8c6eb2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Patients with mild pain may be",
+          "sha256": "21d2f6d8887ba78d8ccb139773f4476e3fbbb04275b7b1ea2cbbbe47c3ed036e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "The goal of the treatment of",
+          "sha256": "d1ef82130345db58c6acc5d9d067ba393481538437aee6fe39cfcbe854123f17"
+        }
+      ]
+    },
+    "study/107s/sentence/05ab8fce0b1d7f7b8f7e@05ab8fce0b1d7f7b8f7e514be73395fc2592a50a86ab6c5b7d5e7ef41547ba20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Painful Bell palsy in an older",
+      "sha256": "2c3fddefdfeeff2340b4aaf9132bdd823d26f10297b55dfa56123255cb9cee72"
+    },
+    "study/107s/sentence/d0442b7e063fa5db0619@d0442b7e063fa5db06194f6e094a039d84456991202e283cc9c1c15d38a23542": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "In addition to the judicious use",
+          "sha256": "e2ffabda66965c3f03bce2e2ed1ca3614c907e2d40a5c7cce7d0f89a0d9e3c5a"
+        }
+      ]
+    },
+    "study/107s/sentence/15534452de2bbe2b077d@15534452de2bbe2b077ddea4a303dea9b7e952b13e8c306416590c69541b883a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "If positive a confirmatory immunoassay will",
+      "sha256": "9431b2a6161a5d119d20ff7fa058fb7898fdc43241c783337ba1af7c1d22082b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Rapid screening tests including home kits",
+          "sha256": "c00a80b47cde38dee6d21d2cc754994a97a40741c153b4e374ce37f1e7f50c2e"
+        }
+      ]
+    },
+    "study/107s/sentence/26916d947567f8933137@26916d947567f8933137d6d24eee73970619b18b4ba52431e5b957902ceedb3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "If positive a confirmatory immunoassay will",
+      "sha256": "9431b2a6161a5d119d20ff7fa058fb7898fdc43241c783337ba1af7c1d22082b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Rapid screening tests including home kits",
+          "sha256": "c00a80b47cde38dee6d21d2cc754994a97a40741c153b4e374ce37f1e7f50c2e"
+        }
+      ]
+    },
+    "study/107s/sentence/d6274f5090202a63cd3f@d6274f5090202a63cd3fc06ee69cea2958852895586c62fc16c2ba9a6673cbc5": {
+      "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+      "locator": "section: 4.1. Summary of evidence",
+      "firstSix": "There was good evidence that clinical",
+      "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90"
+    },
+    "study/107s/sentence/aec2496874d309062cbc@aec2496874d309062cbc43c50cb84d4dac7a6544a51ea92609262241830ae22c": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "DOSAGE AND ADMINISTRATION CAUTION RAPID OR",
+      "sha256": "fead5e0a505fb65ccc9ce959415932ea0427129de3ef35223d7efea354ad9394",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "Dosage HERPES SIMPLEX INFECTIONS MUCOSAL AND",
+          "sha256": "497f411160d745bca5fd71eb29ef437c9b92f7a9aefbcb619c87bcee2386c3f4"
+        },
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].precautions",
+          "firstSix": "Abnormal renal function decreased creatinine clearance",
+          "sha256": "c0c7d9cdcd77201cbcfab4868a1f428b15ff2ac49520c216d65d284612e90e02"
+        }
+      ]
+    },
+    "study/107s/sentence/0c5ff906b228c3d191ff@0c5ff906b228c3d191ffba00fd8a28930393038c96a81bf91551806a8ff703e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "All cases of herpes zoster are",
+      "sha256": "45dbed233d8a2e8a890a0fa384696ef4372cd577b3c426be56eb5a34c3cb035f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "An exception to the 72-hour threshold",
+          "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+          "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+        }
+      ]
+    },
+    "study/107s/sentence/ac9b663e29c891577374@ac9b663e29c89157737442079d37101afafabf1efb60571c3705b792ed361dcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Motor paralysis from VZV-induced destruction of",
+      "sha256": "b9c4efdf9a01a6c826abe58f79ca3cd6ab4e4947f2875d5e30095726b06128db"
+    },
+    "study/107s/sentence/89d3ccf4757a344a509e@89d3ccf4757a344a509ee89f8a5fa203bb76df95f6e935e752b186dcc00a4ddc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
+      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Screening for a prior history of",
+          "sha256": "db4bd935325501d11e0e681b0a3f61c844c2ccd6035b9da9b97ec70d574ffc4f"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/107s/sentence/8b187460be1c893ad30b@8b187460be1c893ad30bb7c30d8a03dc3f5dda268e7d68ec797361e1ced869f1": {
+      "source": "guidelines/FDA-label-acyclovir-oral-2026-openFDA.json",
+      "locator": "section: results[1].dosage_and_administration",
+      "firstSix": "Dosage Modification for Renal Impairment Normal",
+      "sha256": "11ffcf3861c4b54e642d36f3d952dbed6ab647e62d7079e3981c2d37ad0e42d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1485",
+          "firstSix": "Famciclovir is excreted by the kidneys",
+          "sha256": "2e14c543668bb47e8bc8adfc527b5866c804402bbe1230be62709c3b9b4c6260"
+        }
+      ]
+    },
+    "study/107s/row/ad238bbcabe3c37e8c72@ad238bbcabe3c37e8c721688fd54e232fd5a10476b79c742455aa4fc42482ac6": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Table 5 Dosage Adjustments for Patients",
+      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+          "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+        }
+      ]
+    },
+    "study/107s/row/b86bdae0514fdd5addec@b86bdae0514fdd5addec09a20bfd0e08a6da6b31212367903bd47d76aad952f1": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Table 5 Dosage Adjustments for Patients",
+      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+          "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+        }
+      ]
+    },
+    "study/107s/row/c0524ad8e345d1db9447@c0524ad8e345d1db944741d44bd1866e0d7d84f2f63e6cc54ca70da98a43b490": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Table 5 Dosage Adjustments for Patients",
+      "sha256": "a72164bf937d7b899e9ec6dbe2e2bc39cbbad3f40c2ddce1154948088f530455",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+          "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+        }
+      ]
+    },
+    "study/107s/sentence/bd2ca1250157cb458ebc@bd2ca1250157cb458ebc168403554f7b584d83068d2b2133c34aa6b4c042b7d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "HIV Testing In most clinical settings",
+      "sha256": "24686458fb941c40ca70c2a629f3f214610bd2aa40976b75b83914645b7283c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "If there is any concern for",
+          "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2"
+        }
+      ]
+    },
+    "study/107s/sentence/50d1c534eab922817733@50d1c534eab922817733ef966eaf2234b8035fa07da1bda4dd44375632de29f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "While some weight gain may be",
+      "sha256": "e694477f82e46d8c7d961d31bd8cc3aad16d316dbbdc9a737d3b36b79ea3135d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "Thus all patients initiating ART should",
+          "sha256": "c5b834500d9c1ab3687ce4013ee4b4ece6dca317e46ae60551ac9e2688336529"
+        }
+      ]
+    },
+    "study/107s/row/f775d18c71a7a68e9449@cfca2e9d3b5f2cca05a3923f7d9d6153f99ef8012b89bb8a4ca8aa59739205c6": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מומלץ לדחות את מתן התרכיב עד",
+      "sha256": "f4c50bc008ccbd6934b497274c6a1449e5f40c7a28a5a2f9b92582b0e09b0731",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Clinical Guidance The Advisory Committee on",
+          "sha256": "0e45ef001f76444e188a99b38166da6b78dcfcb5eb75e0e078ec709a85ac709b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Screening for a prior history of",
+          "sha256": "db4bd935325501d11e0e681b0a3f61c844c2ccd6035b9da9b97ec70d574ffc4f"
+        }
+      ]
+    },
+    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/1@2127d5eb4ef03e69b7b05bbae9f57bb9188f5b8969dd21e6b1671feda0b3999e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "The increase in the likelihood of",
+      "sha256": "2755ce369f440b1a3300d262147b759274cfe41b3e66ecb8c267e5705dd37648"
+    },
+    "study/107s/row/4e5a51d7ba2311f3fdd6@9e340eaf11f1fc9a4f799240a9544bdd61fffc185b88b58a281999cdfe9297ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The effectiveness of antiviral agents has",
+      "sha256": "e819d85e044068f95372a6f999aa2f5ed7dbf08fe6ead904801281d558da6f64",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "An exception to the 72-hour threshold",
+          "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6"
+        }
+      ]
+    },
+    "study/107s/row/9e31d5991bc0b9f2ab82@4999f17c6c622fedd9aaae1de8a964b780d7c8e8414eba3704d6f0786b768ab3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "In severely immunocompromised hosts e.g transplant",
+          "sha256": "3f82ee74f1fcfa55af0d0a75042b39c6277951fdcd33196e15e0023ca58db56a"
+        }
+      ]
+    },
+    "study/107s/sentence/c25bacf92f927971df05@c25bacf92f927971df05340b0e820fe04217f120717e0789fb38fea84030c144": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "There are many antiretrovirals from which",
+      "sha256": "f9a210893f72ae5a4543aeec356700b1e460b53eb42957da20203ebe16ca3a31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "ART is recommended for any patient",
+          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "Older adults appear to adhere more",
+          "sha256": "52d5a704e13094b51b6fc4a828bb7d9810074def1bf4366b5692162037cf4bac"
+        }
+      ]
+    },
+    "study/107s/sentence/2d100f0b8da396de5da5@2d100f0b8da396de5da53bd8f4b69514bbfebe5bb4a752afc84cb04a7a8d1c05": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+      "sha256": "1a79a120f1f08b6c27b5265c4b29b786ab448be4041077a0984a7ea707e0a025"
+    },
+    "study/107s/row/e4ac95715a7be7de684b@bdf7a9e4547215fe9bea2c77edcd7996b021c51c5680d7c3078503adf92aa919": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Conversely more aggressive screening for anal",
+      "sha256": "c1166ceba8f7f5c9a7df46ae893ae458abe1e4f28a18d1714ff1c70d8f9b3f3f",
+      "also": [
+        {
+          "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
+          "locator": "section: METHODS",
+          "firstSix": "Persons living with HIV who were",
+          "sha256": "bb970d0ed8659c40a7a79d5f5ddcad8221f7de6295f2a715609c89e9c6b03553"
+        },
+        {
+          "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "The rate of progression to anal",
+          "sha256": "50fa1d21398c010a95020d1bc7f2c0e747d24129f3fabba1c4983c13a62e691c"
+        }
+      ]
+    },
+    "study/107s/sentence/c7cb20c1605fabe9e2f6@c7cb20c1605fabe9e2f61ffeed417e06c0280e7c1341ff7f675ed2a1f060fa74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Randomized controlled trials indicate that oral",
+      "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+    },
+    "study/107s/sentence/60dc017ee7348d5453f2@60dc017ee7348d5453f22bb350c8d8e00bc4de5303c3e831676887c6c5985947": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "General Care Considerations for the Older",
+      "sha256": "df5310b68dd3b7aa4977d1d1729607bf433f9c760ce69b43c7bb55c2714efd00",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1719",
+          "firstSix": "Unfortunately despite early initiation of ART",
+          "sha256": "8479fa09d18410098d1d718f087797697fe7deecdc3c9738b1d2528b49189aa5"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1563",
+          "firstSix": "This is true for heterosexuals as",
+          "sha256": "62d9013ae2e45c2abd9e9eded0ccfd2ae8821adf920165e2d2bff53fa2bde941"
+        }
+      ]
+    },
+    "question/mcq-20ec42c28a8afefb8a0ba9b1/trap@49353f40bd2e8821e109443d00ea056aed547fe0c2be933914c12bcb256e980f": {
+      "source": "Harrison 22e",
+      "locator": "p. 463",
+      "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+      "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "Immunocompromised patients at risk for herpes",
+          "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592"
+        }
+      ]
+    },
+    "study/107s/sentence/12f0437ed1086c9efb48@12f0437ed1086c9efb489981093f62116111453beaf7ce77d12e743607e4661f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "The nonspecific or asymptomatic presentation of",
+      "sha256": "74b8fa4b521367f72fa3939a604cb776ad3d6f6439ef806fab95e9ae51dc0479",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Notably some older patients may assume",
+          "sha256": "dad0523d93b21cc3eb380866362246d1d4691d90238daef6b2cfc19f4f9c7e48"
+        }
+      ]
+    },
+    "study/107s/sentence/c26afb1613092187fa27@c26afb1613092187fa27017deb1b788094454fd180d6a81762cefa86db813558": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7"
+    },
+    "study/107s/sentence/6b8eb604f93fcf7d15f6@6b8eb604f93fcf7d15f62be81b3f94aa518a44e7de69107733c16901cd23970c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The best specimen is vesicle fluid",
+          "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Lacking vesicle fluid acceptable specimens include",
+          "sha256": "60dd40c68a391f06a3b53724847c42eb9b27e580acb13f5df254640980b50fb3"
+        }
+      ]
+    },
+    "study/107s/row/26dbbebc1537172f6c08@26dbbebc1537172f6c08b235642ac8f34dddd80414f1c282e5c9e0bf2a2984a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "In severely immunocompromised hosts e.g transplant",
+      "sha256": "3f82ee74f1fcfa55af0d0a75042b39c6277951fdcd33196e15e0023ca58db56a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1485",
+          "firstSix": "Intravenous acyclovir is used for herpes",
+          "sha256": "dbf0cdcb49b4c96c3d4d5962ed3217ba8e7ba57e2bebd93b06c57e11f28ea01a"
+        }
+      ]
+    },
+    "study/107s/sentence/f0b698285d12a64e8239@f0b698285d12a64e823989c0884c39b4c35c103ac6f6dc519eebd494525b6396": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "VZV-induced damage to the cornea and",
+      "sha256": "e962ddb64be2e441677c1f70016e9ab312c3eebec2ac2f4576d2ac0b2e38b347",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 224",
+          "firstSix": "Ocular symptoms can occur after zoster",
+          "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "Ophthalmic herpes zoster is also associated",
+          "sha256": "df3f0937731b475fc291ea74f033c06f469933977e6de9759d665d82ed3acb57"
+        }
+      ]
+    },
+    "study/107s/row/42977a7b0cce76f82e6b@42977a7b0cce76f82e6bbd58e42b99487f43789b5c75df486a5ef3b0669f3aef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88"
+    },
+    "study/107s/row/a544da1cd3a119716a5d@b934555025c9778f27fe91eba159531a8d1e7b35f4a613cb94e3512fdf7463f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "For example patients need to live",
+      "sha256": "21b7f0cc1e06087f3347708e2ca084bb40d81d1c50236e82c66db67cdaab7b50",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The authors recommend against screening for",
+          "sha256": "132a0381d0ab87cbed458a00eedb2ec3677f367fc28172eb8db34b13c91d0fc6"
+        }
+      ]
+    },
+    "study/107s/sentence/fe9403b3e4bd9b5d39a0@fe9403b3e4bd9b5d39a009c0c6ed0bd94c33eb405809e6a8b4dc5be01acd85ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "All cases of herpes zoster are",
+      "sha256": "45dbed233d8a2e8a890a0fa384696ef4372cd577b3c426be56eb5a34c3cb035f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "These exposed individuals may then develop",
+          "sha256": "d20266129c4e73669b882884c56e8261ee37560488b849f3fd275104bc12588e"
+        }
+      ]
+    },
+    "study/107s/row/e1b958386dd22b9fdad0@b5fbf82efe9ea0589d9ff96846f954ac8d7e9694c20e29805c0f15f69469bd6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "The protease inhibitors are particularly problematic",
+      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1722",
+          "firstSix": "Interactions with food vitamins and both",
+          "sha256": "3b46f28d911bc833956f82cca9558030ab7116be8e6c56abac2c20e2732035a5"
+        }
+      ]
+    },
+    "study/107s/sentence/da9c7251ad5fc7762349@da9c7251ad5fc77623497445e074506d8399678a8bf57bbb92126a4b0d761958": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "HIV Testing In most clinical settings",
+      "sha256": "24686458fb941c40ca70c2a629f3f214610bd2aa40976b75b83914645b7283c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "If there is any concern for",
+          "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2"
+        }
+      ]
+    },
+    "study/107s/row/cd676708ac02a9c59f19@afc5bec99c772df908f5524d4e42f5b2509591885f2bd35e463c8823b31ffdde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "TABLE 107-1 ANTIVIRAL TREATMENT OF HERPES",
+          "sha256": "56e6c9b52d54fc021c751374fabb311ca7584b66b1c46692c8fcecdcce858122"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 224",
+          "firstSix": "Ocular symptoms can occur after zoster",
+          "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
+        }
+      ]
+    },
+    "study/107s/row/d5ca6082276421c179b4@d5ca6082276421c179b424a43b85d96971f23344b5b552a4072794bb77030c2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "An individual in a monogamous relationship",
+      "sha256": "7d9bae16dcc7b2112bd8f136bb56ee094d60db62dfd93b465c0d8bc9b17bea08"
+    },
+    "study/107s/sentence/296e85964ced0c1e4cb9@296e85964ced0c1e4cb9a98856ca39de5d81eb73a625ca25af51ec29af4a3ce4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "The Centers for Disease Control and",
+      "sha256": "87d181128b3225e4fd100c4fbc6efeb066a8ba74f57c49904a5b7de9ea93af55",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "More frequent annual testing is recommended",
+          "sha256": "ea142ea95e4f8f6c026fdfe0111d19aa0d3d4ce949eee36b4d588c99f9b679f4"
+        }
+      ]
+    },
+    "study/107s/sentence/be4082af1702fba3abe2@be4082af1702fba3abe223a9d4c86960f954fc96cb5bb3a32c81b48383e035c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The best specimen is vesicle fluid",
+          "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Lacking vesicle fluid acceptable specimens include",
+          "sha256": "60dd40c68a391f06a3b53724847c42eb9b27e580acb13f5df254640980b50fb3"
+        }
+      ]
+    },
+    "study/107s/sentence/d08054dea8fb8ede9e18@d08054dea8fb8ede9e18c6a8b623142357d7860b97dc0731db65747ee9db420a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 852",
+          "firstSix": "Hypogammaglobulinemia is very common and affects",
+          "sha256": "69c96d6ec6643edf782b9c534907762964da315207abb08bd64a72d63395780e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "In severely immunocompromised hosts e.g transplant",
+          "sha256": "3f82ee74f1fcfa55af0d0a75042b39c6277951fdcd33196e15e0023ca58db56a"
+        }
+      ]
+    },
+    "study/107s/sentence/4f89c277fa5466651478@4f89c277fa5466651478562647f7d7f1af32b8f625f7a32642d021c1e69696bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Immunocompromised patients at risk for herpes",
+      "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592",
+      "also": [
+        {
+          "source": "guidelines/PubMed-29202939-Kawai-Yawn-2017-zoster-risk-factors-meta-analysis-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Women were at increased risk of",
+          "sha256": "5c92f75fe1fcc8c733cf8d6f38699b699fb900dd1b406f2f314536f7cead5811"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 463",
+          "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+          "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
+        }
+      ]
+    },
+    "study/107s/sentence/49ec1c1916f059bd6680@49ec1c1916f059bd66807d5e048a7c413d79e1bee46d4e1376031174e9192d3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Topical antiviral therapy is not an",
+          "sha256": "ac91bc18b31820bc7989a21e7802471fbb526b11a21611294fcd2a447be81309"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Randomized controlled trials indicate that oral",
+          "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+        }
+      ]
+    },
+    "study/107s/sentence/6493a10bd956b8f62cb0@6493a10bd956b8f62cb0a2025b65a4f2748da80dd0c23799826325042951bbf9": {
+      "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+      "locator": "section: 4.1. Summary of evidence",
+      "firstSix": "There was good evidence that clinical",
+      "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90",
+      "also": [
+        {
+          "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+          "locator": "section: 4.1. Summary of evidence",
+          "firstSix": "Regarding vaccine-targetable risk factors older age",
+          "sha256": "43064629c76b13d0c5b3b9a60f535f365f2f185de001a65edd355d8554f54a69"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The T1 to L2 or V1",
+          "sha256": "f872636f464cebe6f5b6ef662c967774a1e6b1b8694c9ef354732f4ef9a9ae50"
+        }
+      ]
+    },
+    "study/107s/sentence/8feac076844b4162b5e2@8feac076844b4162b5e2672b24992282548d11bb68ef54421daf1ffaceda566f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
+      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Screening for a prior history of",
+          "sha256": "db4bd935325501d11e0e681b0a3f61c844c2ccd6035b9da9b97ec70d574ffc4f"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/107s/sentence/a1a02b9a2642fa511c4d@a1a02b9a2642fa511c4d8b3ef4a62989891a76432cc872929d892e8ed476c324": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "Older adults appear to adhere more",
+      "sha256": "52d5a704e13094b51b6fc4a828bb7d9810074def1bf4366b5692162037cf4bac",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1616",
+          "firstSix": "One excep tion to immediate initiation",
+          "sha256": "39b326b48514b2251cb1cc138901d5d7e855d9acdb7ecfa71f4fd39e28671be1"
+        }
+      ]
+    },
+    "study/107s/row/cd676708ac02a9c59f19@db0a6094d84ea7cdc19fce163274866e967802a24224b74e8ceda1a6cfe422cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "TABLE 107-1 ANTIVIRAL TREATMENT OF HERPES",
+          "sha256": "56e6c9b52d54fc021c751374fabb311ca7584b66b1c46692c8fcecdcce858122"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 224",
+          "firstSix": "Ocular symptoms can occur after zoster",
+          "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
+        }
+      ]
+    },
+    "study/107s/row/cd676708ac02a9c59f19@741f59a06203ddfe12ea8999ad4e099597583eccc9f916b87c3ad8ab5f447c78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "TABLE 107-1 ANTIVIRAL TREATMENT OF HERPES",
+          "sha256": "56e6c9b52d54fc021c751374fabb311ca7584b66b1c46692c8fcecdcce858122"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 224",
+          "firstSix": "Ocular symptoms can occur after zoster",
+          "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
+        }
+      ]
+    },
+    "study/107s/row/356885b399ac00be18d5@dbe235512a3c898ea4a561b5e13e380380e63e2492a68beeb9d87177bb4d1f5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Indeed people aged 45 to 65",
+      "sha256": "065d7199dff2fc9f0bf3bcd57202857f8623c4a37a26f52919db2351e42827d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "This concept of accelerated versus accentuated",
+          "sha256": "35750b2be32d61d859877b917d037394c541b86f13bc0a89da9a786dd8d1270b"
+        }
+      ]
+    },
+    "study/107s/sentence/7a6cfa9748c71d356090@7a6cfa9748c71d356090e32415597e86f60d7fa101fd75ea517264ec2ab5ca53": {
+      "source": "guidelines/FDA-label-acyclovir-oral-2026-openFDA.json",
+      "locator": "section: results[1].dosage_and_administration",
+      "firstSix": "Dosage Modification for Renal Impairment Normal",
+      "sha256": "11ffcf3861c4b54e642d36f3d952dbed6ab647e62d7079e3981c2d37ad0e42d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1485",
+          "firstSix": "Famciclovir is excreted by the kidneys",
+          "sha256": "2e14c543668bb47e8bc8adfc527b5866c804402bbe1230be62709c3b9b4c6260"
+        }
+      ]
+    },
+    "study/107s/sentence/80aec6b0376ad0e49440@80aec6b0376ad0e49440a6b290edb46a200f31e6399eb93ce3ef4d66eaffc3a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Topical antiviral therapy is not an",
+          "sha256": "ac91bc18b31820bc7989a21e7802471fbb526b11a21611294fcd2a447be81309"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Randomized controlled trials indicate that oral",
+          "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+        }
+      ]
+    },
+    "study/107s/row/7deb48caa71b7aea925b@7deb48caa71b7aea925b58238494ce27179fd71554a0b1635ef5010774dc3868": {
+      "source": "guidelines/PMC13650609-EAN-ESCMID-2026-infectious-encephalitis-adults-guideline-EurJNeurol-fulltext.xml",
+      "locator": "section: Treatment",
+      "firstSix": "Recommendation Upon suspicion of encephalitis we",
+      "sha256": "ae957b726adc88586958de8ec3400c720b80cee572dfa32100542440d2b8c90b"
+    },
+    "study/107s/sentence/2dff6f33c45cfee8ed90@2dff6f33c45cfee8ed90bb8ff757ef692cb013790f2280fea4004d4bb3ea8d62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Foscarnt 40 mg/kg IV every 8",
+      "sha256": "34b9569872eceda343af69f19004a32319c9486bada2664a09217ccb45aa8d38",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+          "locator": "section: results[0].warnings_and_cautions",
+          "firstSix": "5.3 Central Nervous System Effects Central",
+          "sha256": "2c39b3fa61df4586e422ec28e2250931aed5c6e33dba7018974646144a45aa3f"
+        },
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].precautions",
+          "firstSix": "Abnormal renal function decreased creatinine clearance",
+          "sha256": "c0c7d9cdcd77201cbcfab4868a1f428b15ff2ac49520c216d65d284612e90e02"
+        }
+      ]
+    },
+    "study/107s/sentence/3f6cb77084cdebe05db9@3f6cb77084cdebe05db9845d1d28b88fd35e5f10f1cf6da2a7773e99c66c641c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "However valacyclovir and famciclovir have superior",
+      "sha256": "bdf7fa11b08b0bde15658597e68118f4b9240c2ae6da80b49048e80e18b95b83",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Valaciclovir and famciclovir are prodrugs which",
+          "sha256": "84585e1aae56a23d4a1432fb79de70b71d2d0a9cd2747c4631f3d36534cc7f7a"
+        }
+      ]
+    },
+    "study/107s/sentence/1d2659df405a37ffcf5f@1d2659df405a37ffcf5f55fa3aff1db544158498b47bc6afe027971db603c9b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "Patients with osteoporosis diabetes mellitus Varicella-Zoster",
+      "sha256": "9ca9e0f94bf289d3af6858aa07113411f5327052c787247f5942e0c4053438c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "These findings the risk of VZV",
+          "sha256": "2942c8ee0a35ab847c0e1377723119f07147875e161589ad45e532171527dcd0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Corticosteroids are used to treat VZV-induced",
+          "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
+        }
+      ]
+    },
+    "study/107s/row/e4ac95715a7be7de684b@d1d0ce8e21271e0a2420cf5502f0256a6807d5cebb726b4f2365bec7a39997f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Conversely more aggressive screening for anal",
+      "sha256": "c1166ceba8f7f5c9a7df46ae893ae458abe1e4f28a18d1714ff1c70d8f9b3f3f",
+      "also": [
+        {
+          "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
+          "locator": "section: METHODS",
+          "firstSix": "Persons living with HIV who were",
+          "sha256": "bb970d0ed8659c40a7a79d5f5ddcad8221f7de6295f2a715609c89e9c6b03553"
+        },
+        {
+          "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "The rate of progression to anal",
+          "sha256": "50fa1d21398c010a95020d1bc7f2c0e747d24129f3fabba1c4983c13a62e691c"
+        }
+      ]
+    },
+    "study/107s/row/0d7f543a83604b661257@daf52afa73b1df6b9e5e98bd9fd8c3be34c502332f07e8dd38b839ef115d2fae": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מחלת חום חדה 38 מעלות צלזיוס",
+      "sha256": "cffbd63e69686b660c19325408694d400072a58b3a50417dfec83e668a4e495e"
+    },
+    "study/107s/sentence/3d7a29405d10cca7c5f5@3d7a29405d10cca7c5f55839a7e35385a6f9f88183663bf5e0a43a893240ffc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "With the earlier manifestation of many",
+      "sha256": "fcf6e3671d0e9b8f909465506ad940d8a892be20a2e1cece8dfdac7b52d4553a"
+    },
+    "study/107s/row/8f6c1ea5dd8ebb7afe4d@498880999ecce88fd056d076574938d1c440e3c996ebc00b831eb5eee565e17d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "Clinical Guidance The Advisory Committee on",
+      "sha256": "0e45ef001f76444e188a99b38166da6b78dcfcb5eb75e0e078ec709a85ac709b",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הערה התרכיב מומלץ לשימוש בבני50 שנה",
+          "sha256": "501f77241558b521ca0963047384dfe905513e061b8c232b7afe579cba763760"
+        }
+      ]
+    },
+    "study/107s/sentence/8893d012cffdc2828bb8@8893d012cffdc2828bb8869912c72849edc699c10cc0088b00b78782466da4a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1719",
+      "firstSix": "Antiretroviral therapy ART has turned HIV",
+      "sha256": "150ff635d5465c3556f10604e477b916e11549bf976be2e5ee279d1feb55655b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "ART is recommended for any patient",
+          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1723",
+          "firstSix": "Older adults should be screened for",
+          "sha256": "4f1a4508306238dd1f868564bc9d9340e0339d599d1902f8c496521083581bb4"
+        }
+      ]
+    },
+    "study/107s/sentence/27ff20ce92b8c5bbad95@27ff20ce92b8c5bbad9589b030c37a40d9a37e369edcfcd42a2f03ca11adad37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Cranial nerve VII and VIII involvement",
+      "sha256": "33fd92d333634d28014d374a4c403ddd8059653eec00bfef289d71594549750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Corticosteroids are used to treat VZV-induced",
+          "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
+        }
+      ]
+    },
+    "study/107s/sentence/ba19852587aa5581a12a@ba19852587aa5581a12ae5176eaa7febf676eded0fe1e62f028520579be3870d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "All cases of herpes zoster are",
+      "sha256": "45dbed233d8a2e8a890a0fa384696ef4372cd577b3c426be56eb5a34c3cb035f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "These exposed individuals may then develop",
+          "sha256": "d20266129c4e73669b882884c56e8261ee37560488b849f3fd275104bc12588e"
+        }
+      ]
+    },
+    "study/107s/sentence/0d3de25033a0697ea80e@0d3de25033a0697ea80e09cda764e9a5722451055812ffa87048b27da97f0d59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "All cases of herpes zoster are",
+      "sha256": "45dbed233d8a2e8a890a0fa384696ef4372cd577b3c426be56eb5a34c3cb035f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "An exception to the 72-hour threshold",
+          "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+          "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+        }
+      ]
+    },
+    "study/107s/sentence/3499751ae48744418f4b@3499751ae48744418f4bb670b1d2b309e57f76a0f4295dc148f659538d7830f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The use of these anticonvulsant agents",
+      "sha256": "b36088bcbc2d576681db8bc565521f34f68a9def0bb0bc149088f9b486a370b6"
+    },
+    "study/107s/row/f775d18c71a7a68e9449@7ce4d007a88ef0c6107a362ca3c04e6d53536705405d7aeb89bf0cb4e2e3c2d7": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מומלץ לדחות את מתן התרכיב עד",
+      "sha256": "f4c50bc008ccbd6934b497274c6a1449e5f40c7a28a5a2f9b92582b0e09b0731",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Clinical Guidance The Advisory Committee on",
+          "sha256": "0e45ef001f76444e188a99b38166da6b78dcfcb5eb75e0e078ec709a85ac709b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Screening for a prior history of",
+          "sha256": "db4bd935325501d11e0e681b0a3f61c844c2ccd6035b9da9b97ec70d574ffc4f"
+        }
+      ]
+    },
+    "study/107s/row/0d7f543a83604b661257@846b69554d4d5d94d13e98a9664eb4cc95d8222f9829d77eca293dd5d63f813f": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מחלת חום חדה 38 מעלות צלזיוס",
+      "sha256": "cffbd63e69686b660c19325408694d400072a58b3a50417dfec83e668a4e495e"
+    },
+    "study/107s/sentence/a7ec22812dd7e1fc60a8@a7ec22812dd7e1fc60a804da01a7acec5c06b6f37214b216f3e65357865844ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "While uptake of pre-exposure prophylaxis PrEP",
+      "sha256": "aeedf82557cfe886e8c0b68fb4093f0544b72cc93bbfd4acff7ae6af9a06cf57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Efficacy is presumed to be similar",
+          "sha256": "0909cf60bb8af660ed835693aa7b6cb9099781b8c561d8a9d113f4b8f0639986"
+        }
+      ]
+    },
+    "study/107s/sentence/4f078c0d00e59f8ab90e@4f078c0d00e59f8ab90e5f9568b382ac8d85975ee42882f0019c53349a06e477": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "The nonspecific or asymptomatic presentation of",
+      "sha256": "74b8fa4b521367f72fa3939a604cb776ad3d6f6439ef806fab95e9ae51dc0479",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Notably some older patients may assume",
+          "sha256": "dad0523d93b21cc3eb380866362246d1d4691d90238daef6b2cfc19f4f9c7e48"
+        }
+      ]
+    },
+    "study/107s/sentence/b91845e6fa4d1d829104@b91845e6fa4d1d8291044923cf7476cb31c7545bc3701f6edb3bcd8fd4642faa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Topical antiviral therapy is not an",
+          "sha256": "ac91bc18b31820bc7989a21e7802471fbb526b11a21611294fcd2a447be81309"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Randomized controlled trials indicate that oral",
+          "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+        }
+      ]
+    },
+    "study/107s/sentence/dd4c5ae890a6e9b52b58@dd4c5ae890a6e9b52b58978905e4fbbdbc886b7fc32e0183445b969b6b710527": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Postherpetic neuralgia PHN is pain 90",
+      "sha256": "e630313f1dcbdae4176dbc64106bd40cc5c030d0184a6c212772cf0cf965eaa1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "A cold wind clothes or bed",
+          "sha256": "1e25b5e84c99fa3201eaf5505a247e974bf884cbe5e2370df8770321ace54179"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "Patients can suffer from a variety",
+          "sha256": "452c4056227954239dc20c16c2aa44e478e93af904339e5ae0b3090700bfd755"
+        }
+      ]
+    },
+    "study/107s/row/a635c48ed87ffdff1780@7de18f6b1044ad50f5ab3ed724c644a8ee3e0c1c4073f59c497964411a4d7b8c": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה ולא ניתן מומלץ לחסן6-12 חודשים",
+      "sha256": "c492626b9f685edbcf1787ca3f81bf609c3416da733525c76fb8cdfe1283b504",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
+          "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
+        }
+      ]
+    },
+    "study/107s/row/4114229a1d395cdff0d8@4114229a1d395cdff0d8569b73ec2a6c88fbc6ef1c2dda49702cdc56c5e9e9ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Randomized controlled trials indicate that oral",
+      "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+    },
+    "study/107s/row/08930c0f09f51bb1edf4@2ec445bf16d779bef6a4121ac335ad60d708bfeac6ed442e836d094a330090a0": {
+      "source": "guidelines/EACS-2024-statin-use-primary-prevention-in-HIV.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Until more data becomes available EACS",
+      "sha256": "91a07635d073647e1d73e27c7f64872a73d809fa4a8a9730863f441783f148c7",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Recommendation Table 6 Recommendations for statin",
+          "sha256": "1a881748384752139d3a79f676fa74cbb213d2af617ff6dd4cef87bc4abcafa6"
+        },
+        {
+          "source": "guidelines/EACS-2024-statin-use-primary-prevention-in-HIV.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Among the three recommended moderate-intensity statins",
+          "sha256": "fce2ab4d31cd6c990723b6b006b80ccf0f03f7b438e735f156c9f786fb50bc40"
+        }
+      ]
+    },
+    "study/107s/sentence/d788c8bab5665b9c71fc@d788c8bab5665b9c71fcd0994fb5f1e35c8f62ca27cea7957bb2d6da73e6ea3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Cranial nerve VII and VIII involvement",
+      "sha256": "33fd92d333634d28014d374a4c403ddd8059653eec00bfef289d71594549750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Corticosteroids are used to treat VZV-induced",
+          "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
+        }
+      ]
+    },
+    "study/107s/sentence/e881b39052b53a1ee961@e881b39052b53a1ee96113f1f226aab3d6839cccd4983f56bc02f18552f1a0b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Evidence supporting herpes simplex includes a",
+      "sha256": "f449a3aff9137bbdce9ce0774b733816967469469f5945ee38552ddc7549be87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The preferred diagnostic test is PCR",
+          "sha256": "330062b3fed1fbd3858bc31760d00f5abe4c1ed06f50fe7873c5a955e6934d7a"
+        }
+      ]
+    },
+    "study/107s/row/e1b958386dd22b9fdad0@873a61a1c1ceeafde2fb3852345de40ffa9f1599d84f45b30eae7c28a13a4f3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "The protease inhibitors are particularly problematic",
+      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1722",
+          "firstSix": "Interactions with food vitamins and both",
+          "sha256": "3b46f28d911bc833956f82cca9558030ab7116be8e6c56abac2c20e2732035a5"
+        }
+      ]
+    },
+    "study/107s/row/60d9c6ec642b61399983@dd375c4344dfd685a37f681d5f6b79a1e74f58c3157e81ffa64cfbd8b8678352": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "After the first dose the second",
+      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "It is not necessary to restart",
+          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
+        }
+      ]
+    },
+    "study/107s/row/50ab3faaebe727a0cbbc@50ab3faaebe727a0cbbc213378f60066b6ecbeaa6ce45e04a99fc255751e8400": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The vaccine efficacy VE for the",
+      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "The VE against herpes zoster was",
+          "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "RZV VE against HZ was consistently",
+          "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096"
+        }
+      ]
+    },
+    "study/107s/sentence/336e4482a21a704e506e@336e4482a21a704e506eb2ba75eaa5fe7d89930b089bfca149919561377512b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "The lifetime incidence of herpes zoster",
+      "sha256": "de010ee5f526c2b8b58c2ba8ec21d4996cc909bb6781c3afb2316f76ff80df80"
+    },
+    "study/107s/row/8f6c1ea5dd8ebb7afe4d@02f9c519138ded49fc8cb9189ec2720888186aa7af1d46a6f7ef63bde448d099": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "Clinical Guidance The Advisory Committee on",
+      "sha256": "0e45ef001f76444e188a99b38166da6b78dcfcb5eb75e0e078ec709a85ac709b",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הערה התרכיב מומלץ לשימוש בבני50 שנה",
+          "sha256": "501f77241558b521ca0963047384dfe905513e061b8c232b7afe579cba763760"
+        }
+      ]
+    },
+    "study/107s/sentence/e07ba98da76a8b425bc0@e07ba98da76a8b425bc0ca7fa534e9f2759b9e708b43280a1376d070208033ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "The atypical rash may be limited",
+      "sha256": "d710f70f4ed1e01bcba73b8a835d87f4a88968e9c6e1d0b3d4ba358a6cef410a"
+    },
+    "study/107s/row/e4ac95715a7be7de684b@1b7b4b6dc83377e94b4dfcaf181ee45781e57b3702cace6fb8b27f4931bce79b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Conversely more aggressive screening for anal",
+      "sha256": "c1166ceba8f7f5c9a7df46ae893ae458abe1e4f28a18d1714ff1c70d8f9b3f3f",
+      "also": [
+        {
+          "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
+          "locator": "section: METHODS",
+          "firstSix": "Persons living with HIV who were",
+          "sha256": "bb970d0ed8659c40a7a79d5f5ddcad8221f7de6295f2a715609c89e9c6b03553"
+        },
+        {
+          "source": "guidelines/PMC9717677-Palefsky-2022-ANCHOR-anal-HSIL-treatment-HIV-NEJM-fulltext.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "The rate of progression to anal",
+          "sha256": "50fa1d21398c010a95020d1bc7f2c0e747d24129f3fabba1c4983c13a62e691c"
+        }
+      ]
+    },
+    "study/107s/sentence/835320915610a845cfa7@835320915610a845cfa7f807181c1ac361f9a55043f7562dcf7367c4eee78164": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "In normal individuals new lesions may",
+      "sha256": "f53cb81d7ef02bc1ec451f1f32454277f7fd0a42aad1c88041d5b7c3d12e14b6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1506",
+          "firstSix": "Lesions continue to form for 1",
+          "sha256": "68f8d576c8ca9f73539b4da890c0178695ce79d34e0d37a76405cdd40cfe1976"
+        }
+      ]
+    },
+    "study/107s/sentence/83013df966575032ba8d@83013df966575032ba8d9855caf8a3f6aa8b7c545217e244b80dd5dbae72c26e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "VZV-induced damage to the cornea and",
+      "sha256": "e962ddb64be2e441677c1f70016e9ab312c3eebec2ac2f4576d2ac0b2e38b347",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 224",
+          "firstSix": "Ocular symptoms can occur after zoster",
+          "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "Ophthalmic herpes zoster is also associated",
+          "sha256": "df3f0937731b475fc291ea74f033c06f469933977e6de9759d665d82ed3acb57"
+        }
+      ]
+    },
+    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/3@c454ecbf2c0349bd8324ce7571ca40f42ced5a5a860015b015e0877f20135514": {
+      "source": "Harrison 22e",
+      "locator": "p. 463",
+      "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+      "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
+    },
+    "study/107s/sentence/2efdb3ecc5ca7c117721@2efdb3ecc5ca7c1177218ab8d341ddf94574722f11a5fa999aef0152153f276a": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "DOSAGE AND ADMINISTRATION CAUTION RAPID OR",
+      "sha256": "fead5e0a505fb65ccc9ce959415932ea0427129de3ef35223d7efea354ad9394",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "Dosage HERPES SIMPLEX INFECTIONS MUCOSAL AND",
+          "sha256": "497f411160d745bca5fd71eb29ef437c9b92f7a9aefbcb619c87bcee2386c3f4"
+        },
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].precautions",
+          "firstSix": "Abnormal renal function decreased creatinine clearance",
+          "sha256": "c0c7d9cdcd77201cbcfab4868a1f428b15ff2ac49520c216d65d284612e90e02"
+        }
+      ]
+    },
+    "study/107s/sentence/a41044e5e045e5603928@a41044e5e045e5603928875835787dbd5d495eb2816de00a12bcf6be93ee0d1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "General Care Considerations for the Older",
+      "sha256": "df5310b68dd3b7aa4977d1d1729607bf433f9c760ce69b43c7bb55c2714efd00",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1719",
+          "firstSix": "Unfortunately despite early initiation of ART",
+          "sha256": "8479fa09d18410098d1d718f087797697fe7deecdc3c9738b1d2528b49189aa5"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1563",
+          "firstSix": "This is true for heterosexuals as",
+          "sha256": "62d9013ae2e45c2abd9e9eded0ccfd2ae8821adf920165e2d2bff53fa2bde941"
+        }
+      ]
+    },
+    "study/107s/sentence/ac1253f9ae142bc22a30@ac1253f9ae142bc22a30519fb8585fcbeb88fbcb676d97a872566e6e0be6cd95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "Increasing age and impaired cellular immunity",
+      "sha256": "18e791844d38770adda878af8e6347803ae745cf79204d8b175e3599401b8b19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "Immunocompromised patients at risk for herpes",
+          "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "1726 CHAPTER 107 OTHER VIRUSES HUMAN",
+          "sha256": "7fbdff628cd78ae56c3d1da55165cf5930e278aa92886aae78a984aff377b30a"
+        }
+      ]
+    },
+    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/1@e9831d85fcc76478ccc1d84f7939957efb06171a94901c902c9abc151b1122cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "1726 CHAPTER 107 OTHER VIRUSES HUMAN",
+      "sha256": "7fbdff628cd78ae56c3d1da55165cf5930e278aa92886aae78a984aff377b30a"
+    },
+    "question/mcq-20ec42c28a8afefb8a0ba9b1/trap@f49a8b0875542d9f9e605e899dbdc4495949d7cd015100cdf97b0ade0d20814a": {
+      "source": "Harrison 22e",
+      "locator": "p. 463",
+      "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+      "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
+    },
+    "study/107s/sentence/954026ce01a04c5544d4@954026ce01a04c5544d4b2b05cb1ad8343e32030060cc0ed5ca3030964d37d72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The use of these anticonvulsant agents",
+      "sha256": "b36088bcbc2d576681db8bc565521f34f68a9def0bb0bc149088f9b486a370b6"
+    },
+    "study/107s/sentence/dd386f82707923dfc0d0@dd386f82707923dfc0d0e547351416fc0e4a2ca9f09fc7f56c4480687e41bf92": {
+      "source": "guidelines/PubMed-40630610-Strezova-2025-ZOE-LTFU-final-analysis-abstract.xml",
+      "locator": "section: FINDINGS",
+      "firstSix": "During ZOE-LTFU VE was 79 8",
+      "sha256": "a1c3fb1fa690d2790265f7adc58b35b10b0b2e8a13018800fac68587a39f2466"
+    },
+    "study/107s/sentence/7021badb8f01a56ca7f0@7021badb8f01a56ca7f0240d825c1c7336a1b3627a7963ff06b2d4ba4e6b2037": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "The prodrome may be mistaken for",
+      "sha256": "141064bd7b3fe9d46cbc376ec53d91cec2afbb86d81b6a4c47a4074dd153fe3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "One diagnostic clue to the presence",
+          "sha256": "e636f47a7d30982bd7e4cb4b8d77f91048602a57b22999ef8a7cc4fb92774800"
+        }
+      ]
+    },
+    "study/107s/sentence/82c90c96f61f07026676@82c90c96f61f07026676e46dddb3a2195b6f47fad3b7b1045099a1e28293da50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Foscarnt 40 mg/kg IV every 8",
+      "sha256": "34b9569872eceda343af69f19004a32319c9486bada2664a09217ccb45aa8d38",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1485",
+          "firstSix": "Acyclovir and valacyclovir-resistant HSV and VZV",
+          "sha256": "acaa987d23ad4457066b72f57b8f1db08c893a8cd8bd880f5cd48f68d9a7a1dc"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1486",
+          "firstSix": "Foscarnet is given intravenously and is",
+          "sha256": "bc7172e1ec36f2793a545471e548c7db43268cc698ba75dd7c7bdd4608fa65dd"
+        }
+      ]
+    },
+    "study/107s/sentence/38cc8bf06c1713fd8376@38cc8bf06c1713fd8376edffb2d0c9670d8e43f47f8e009c058acd16c6211793": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "HIV Testing In most clinical settings",
+      "sha256": "24686458fb941c40ca70c2a629f3f214610bd2aa40976b75b83914645b7283c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "If there is any concern for",
+          "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2"
+        }
+      ]
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/1@1baa32c1bd792b1d1bdbf3cc3b442de928c6f5c1331b5042178530cca0751390": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Herpes zoster is easily diagnosed when",
+      "sha256": "8e03bc7a6eca7e5865cca16cc2c76a3c9e576383c3498cf6bb16b8db3bb8d9a5"
+    },
+    "study/107s/row/60d9c6ec642b61399983@8b542d4b198e3709a15f66a850ce9edc732b7e2159baedc20cbdfb46a0216289": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "After the first dose the second",
+      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "It is not necessary to restart",
+          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
+        }
+      ]
+    },
+    "study/107s/row/713603735fcf5e5e4cf5@713603735fcf5e5e4cf513a884f1b731e1baf30698c5a8d20c24237e1bb05379": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "In addition to routine testing HIV",
+          "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88"
+        }
+      ]
+    },
+    "study/107s/sentence/081b449e51fd5007e74b@081b449e51fd5007e74b47ee6ad1b2084dc2b05f1f5c0d03aad29f26915be84d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Immunocompromised patients at risk for herpes",
+      "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592",
+      "also": [
+        {
+          "source": "guidelines/PubMed-29202939-Kawai-Yawn-2017-zoster-risk-factors-meta-analysis-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Women were at increased risk of",
+          "sha256": "5c92f75fe1fcc8c733cf8d6f38699b699fb900dd1b406f2f314536f7cead5811"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 463",
+          "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+          "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
+        }
+      ]
+    },
+    "study/107s/row/129c081b43853f5fc848@dc43183140b79b36bba728dc0bd46ceb99068e114a1559e385f80a30009593c9": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].warnings_and_cautions",
+      "firstSix": "5.1 Acute renal failure May occur",
+      "sha256": "c363ff205efeb12c6a83d146c83c17b1394a586f59fd21acedc8acf83c8c6eb2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Patients with mild pain may be",
+          "sha256": "21d2f6d8887ba78d8ccb139773f4476e3fbbb04275b7b1ea2cbbbe47c3ed036e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "The goal of the treatment of",
+          "sha256": "d1ef82130345db58c6acc5d9d067ba393481538437aee6fe39cfcbe854123f17"
+        }
+      ]
+    },
+    "study/107s/row/087048f3a9353d9bbb3e@087048f3a9353d9bbb3e17745636808b49ff9256e82f636704352b1150e1c675": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Patients with moderate to severe pain",
+      "sha256": "8b8cb35c6538abe29aa0f565df67ead104b44013d1c26079e1caea0be73884f5"
+    },
+    "study/107s/row/4e5a51d7ba2311f3fdd6@6d9eed354ad5f9a72f0e9523ea2603603423c125be959b375ef62830cca25a56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The effectiveness of antiviral agents has",
+      "sha256": "e819d85e044068f95372a6f999aa2f5ed7dbf08fe6ead904801281d558da6f64",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "An exception to the 72-hour threshold",
+          "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6"
+        }
+      ]
+    },
+    "study/107s/row/553509392a7e59eb524a@553509392a7e59eb524a118b87a566f5f65f259015bc4c6258cfbaa98aae2bb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Finally any patient presenting with debilitating",
+          "sha256": "8c6177ed89bad8f4ded55cb00476ac2820dbe64b6bb7b4f3f8d6f464e9cfb29d"
+        }
+      ]
+    },
+    "study/107s/row/3e0f60c2ccb6e8a96a24@76f3424e69cfc23fe599e891e380e56aacb407c290629e4ca7927e75f7e479ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "In the trial prednisone was administered",
+      "sha256": "2c6fee46a641b71057cdae88ff9bd4dbc53aa22ff41204e896c1805c660314f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "If prescribed corticosteroids should always be",
+          "sha256": "f2e8b1382dbf9f9898d5ddfe419b8171fa4c7cff46d41da0ae5ae20998c37c9e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "This regimen is appropriate only for",
+          "sha256": "e1dbbc6a8ed98b99bf40fffe03a6bdf36004e7b7aa33f875ae7344fd275d71f5"
+        }
+      ]
+    },
+    "study/107s/sentence/4eb839a7bca7e2b578a7@4eb839a7bca7e2b578a7f887eb7072c06e1388e3780ab183e4fe7feebe4c63db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "While some weight gain may be",
+      "sha256": "e694477f82e46d8c7d961d31bd8cc3aad16d316dbbdc9a737d3b36b79ea3135d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "Thus all patients initiating ART should",
+          "sha256": "c5b834500d9c1ab3687ce4013ee4b4ece6dca317e46ae60551ac9e2688336529"
+        }
+      ]
+    },
+    "study/107s/sentence/378dba75f2c591646d22@378dba75f2c591646d2229a1632f683d2af9bf7f42a3fb75c682c3753ec188e2": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "In addition to the judicious use",
+          "sha256": "e2ffabda66965c3f03bce2e2ed1ca3614c907e2d40a5c7cce7d0f89a0d9e3c5a"
+        }
+      ]
+    },
+    "study/107s/sentence/3da32dd16ec43397a81c@3da32dd16ec43397a81ceb74eb003dbe1c0edef755f4300d6921e0b7def630b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "The nonspecific or asymptomatic presentation of",
+      "sha256": "74b8fa4b521367f72fa3939a604cb776ad3d6f6439ef806fab95e9ae51dc0479",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Notably some older patients may assume",
+          "sha256": "dad0523d93b21cc3eb380866362246d1d4691d90238daef6b2cfc19f4f9c7e48"
+        }
+      ]
+    },
+    "study/107s/sentence/e09dd5d6cda88e51f535@e09dd5d6cda88e51f535562fb1d376133a1bc4ed1543b63be1db67a00154f40f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Immunocompromised patients at risk for herpes",
+      "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592",
+      "also": [
+        {
+          "source": "guidelines/PubMed-29202939-Kawai-Yawn-2017-zoster-risk-factors-meta-analysis-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Women were at increased risk of",
+          "sha256": "5c92f75fe1fcc8c733cf8d6f38699b699fb900dd1b406f2f314536f7cead5811"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 463",
+          "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+          "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
+        }
+      ]
+    },
+    "study/107s/sentence/cab19ae9300a6a7d647b@cab19ae9300a6a7d647b65723b550eebcf7cdf43b2efd5bdc455166f4be706a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "An exception to the 72-hour threshold",
+      "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Topical antiviral therapy is not an",
+          "sha256": "ac91bc18b31820bc7989a21e7802471fbb526b11a21611294fcd2a447be81309"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Randomized controlled trials indicate that oral",
+          "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+        }
+      ]
+    },
+    "study/107s/sentence/27b81104130e13a8d67b@27b81104130e13a8d67b7fd04197a666f38bfd1e5119f5ef124be4bec070f504": {
+      "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+      "locator": "section: 4.1. Summary of evidence",
+      "firstSix": "There was good evidence that clinical",
+      "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90",
+      "also": [
+        {
+          "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+          "locator": "section: 4.1. Summary of evidence",
+          "firstSix": "Regarding vaccine-targetable risk factors older age",
+          "sha256": "43064629c76b13d0c5b3b9a60f535f365f2f185de001a65edd355d8554f54a69"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The T1 to L2 or V1",
+          "sha256": "f872636f464cebe6f5b6ef662c967774a1e6b1b8694c9ef354732f4ef9a9ae50"
+        }
+      ]
+    },
+    "study/107s/sentence/c71f557d4ad63ea68579@c71f557d4ad63ea685796febc43cb1a8b0afe8982cea14022113a06675cbe801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1730",
+      "firstSix": "About one in six persons have",
+      "sha256": "dee28e4cd310fdfa4c7bf8a1c8df0044f69df18e80f81d3ce43b3248b93ffb3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1730",
+          "firstSix": "Most symptoms resolve in 1 to",
+          "sha256": "901122311b43e1382a892b6ed20bd9fd9aac75ee9520665387883d2ca69f9654"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "In the RZV group the percentage",
+          "sha256": "cfb167544611e34c9684414283be1f04b708ccf997928bb48db15780f73723c9"
+        }
+      ]
+    },
+    "study/107s/sentence/a6d75ccc75629c5f4f24@a6d75ccc75629c5f4f247c8052e1d86a2ff149611f7622789d0f3f84d856aeb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "There are many antiretrovirals from which",
+      "sha256": "f9a210893f72ae5a4543aeec356700b1e460b53eb42957da20203ebe16ca3a31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "ART is recommended for any patient",
+          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "Older adults appear to adhere more",
+          "sha256": "52d5a704e13094b51b6fc4a828bb7d9810074def1bf4366b5692162037cf4bac"
+        }
+      ]
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/1@0a26eab6e2b1379ea5d3eae7accb75cd63600586c78e0c03d18e38814c6c97e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The lesions themselves are more difficult",
+      "sha256": "765e838ef8247978c8089b1f06bc84e6c0950866f228d699298aed1a2e2aa1b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The diagnosis of herpes zoster may",
+          "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+        }
+      ]
+    },
+    "study/107s/row/fa1e71315ca395fc6d1b@83047a33b07d31ee1cd14972505018f2d97331b350cd5df7327ee2e407196b09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Adjuvant Agents If moderate-to-severe herpes zoster",
+      "sha256": "9a572212fd08c6e79a3951a481fb5b3e3ce53bd6ea1dfdd624d7d61408c360ec",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Avoid exceptions are when transitioning from",
+          "sha256": "1bdafb7e163d6377f071f1935956dd08ed75d8d70d6a281102c262330ee31572"
+        },
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
+        }
+      ]
+    },
+    "study/107s/sentence/d435814258501ad85640@d435814258501ad8564035aa31506b5b6f3c74bb9b329dcbdadde5481707c9a1": {
+      "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+      "locator": "section: 4.1. Summary of evidence",
+      "firstSix": "There was good evidence that clinical",
+      "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90",
+      "also": [
+        {
+          "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+          "locator": "section: 4.1. Summary of evidence",
+          "firstSix": "Regarding vaccine-targetable risk factors older age",
+          "sha256": "43064629c76b13d0c5b3b9a60f535f365f2f185de001a65edd355d8554f54a69"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The T1 to L2 or V1",
+          "sha256": "f872636f464cebe6f5b6ef662c967774a1e6b1b8694c9ef354732f4ef9a9ae50"
+        }
+      ]
+    },
+    "study/107s/row/08930c0f09f51bb1edf4@7cc8e544d97e56372e789906eda6a9dca700a75b9b6248ba5557689e535a5453": {
+      "source": "guidelines/EACS-2024-statin-use-primary-prevention-in-HIV.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Until more data becomes available EACS",
+      "sha256": "91a07635d073647e1d73e27c7f64872a73d809fa4a8a9730863f441783f148c7",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Recommendation Table 6 Recommendations for statin",
+          "sha256": "1a881748384752139d3a79f676fa74cbb213d2af617ff6dd4cef87bc4abcafa6"
+        },
+        {
+          "source": "guidelines/EACS-2024-statin-use-primary-prevention-in-HIV.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Among the three recommended moderate-intensity statins",
+          "sha256": "fce2ab4d31cd6c990723b6b006b80ccf0f03f7b438e735f156c9f786fb50bc40"
+        }
+      ]
+    },
+    "study/107s/sentence/24b91a6539ba59c30d13@24b91a6539ba59c30d13d1862a90c26f9db0945fde8a56f6b3ee6b30da46f165": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "If positive a confirmatory immunoassay will",
+      "sha256": "9431b2a6161a5d119d20ff7fa058fb7898fdc43241c783337ba1af7c1d22082b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Rapid screening tests including home kits",
+          "sha256": "c00a80b47cde38dee6d21d2cc754994a97a40741c153b4e374ce37f1e7f50c2e"
+        }
+      ]
+    },
+    "study/107s/sentence/e04119bfcbd3a1f03cc4@e04119bfcbd3a1f03cc41b81bbb570d64cc28c02e1d4c6bdc04e98fe68da7745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Postherpetic neuralgia PHN is pain 90",
+      "sha256": "e630313f1dcbdae4176dbc64106bd40cc5c030d0184a6c212772cf0cf965eaa1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "A cold wind clothes or bed",
+          "sha256": "1e25b5e84c99fa3201eaf5505a247e974bf884cbe5e2370df8770321ace54179"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "Patients can suffer from a variety",
+          "sha256": "452c4056227954239dc20c16c2aa44e478e93af904339e5ae0b3090700bfd755"
+        }
+      ]
+    },
+    "study/107s/sentence/1f9c694183e1bfd2e23b@1f9c694183e1bfd2e23b1740a58a3c9ff84f08c3491b2756f4f120849456af90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Randomized controlled clinical trials demonstrated that",
+      "sha256": "adbf13a304d90092fcb235521232ecf376c3a8ffefd3eeaaf68825ec98cbce9f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "A randomized controlled trial of antiviral",
+          "sha256": "bee786e40f8a688d51f153d221d5698caf56e39f026be372c9be58e2045686ea"
+        }
+      ]
+    },
+    "study/107s/sentence/51c6f393abe0577f5439@51c6f393abe0577f5439eaf6315fd9c1a6b07de4cac8e112b59e44860ac3b123": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 852",
+          "firstSix": "Hypogammaglobulinemia is very common and affects",
+          "sha256": "69c96d6ec6643edf782b9c534907762964da315207abb08bd64a72d63395780e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "These findings the risk of VZV",
+          "sha256": "2942c8ee0a35ab847c0e1377723119f07147875e161589ad45e532171527dcd0"
+        }
+      ]
+    },
+    "study/107s/sentence/1bfe99118496d36bc262@1bfe99118496d36bc26240b21be840eaed5d699777fae0c5e9409e03d2835003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "Vesicles generally form within 24 hours",
+      "sha256": "7072d4f14e59cc5b27deccffc867cf0213e4dbeaa03239c579917684eeb6d764",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The rash usually heals over in",
+          "sha256": "fa76d219c61f7792fe4b5cac8f5f40be51d27600515a036ec302d088b38eeea1"
+        }
+      ]
+    },
+    "study/107s/sentence/e863034d38de047b5e74@e863034d38de047b5e74b5322b72f9a4a902bf0834225dc79f2c239218010d1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "The prodrome may be mistaken for",
+      "sha256": "141064bd7b3fe9d46cbc376ec53d91cec2afbb86d81b6a4c47a4074dd153fe3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "One diagnostic clue to the presence",
+          "sha256": "e636f47a7d30982bd7e4cb4b8d77f91048602a57b22999ef8a7cc4fb92774800"
+        }
+      ]
+    },
+    "study/107s/sentence/816ab79b899de531b24f@816ab79b899de531b24f2b42a078282893347f923645d847a0375d3f6a6d86a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Patients with mild pain may be",
+      "sha256": "21d2f6d8887ba78d8ccb139773f4476e3fbbb04275b7b1ea2cbbbe47c3ed036e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Patients with moderate to severe pain",
+          "sha256": "8b8cb35c6538abe29aa0f565df67ead104b44013d1c26079e1caea0be73884f5"
+        },
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].precautions",
+          "firstSix": "Concomitant use of other nephrotoxic drugs",
+          "sha256": "75512305196c2361b96078dc0247b1c7311bad405a799cf3d3dfa0771ac174a0"
+        }
+      ]
+    },
+    "study/107s/sentence/cea1e347bf397ed7ca92@cea1e347bf397ed7ca926bf8c6f527b1e08569b955c0c8c62d959062414b697d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The best specimen is vesicle fluid",
+          "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Lacking vesicle fluid acceptable specimens include",
+          "sha256": "60dd40c68a391f06a3b53724847c42eb9b27e580acb13f5df254640980b50fb3"
+        }
+      ]
+    },
+    "study/107s/sentence/4931d7dc0ba4ad374742@4931d7dc0ba4ad3747423e8fd9f669877a74ed2eddcf5d7a96d98b86468d8ff5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The best specimen is vesicle fluid",
+          "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Lacking vesicle fluid acceptable specimens include",
+          "sha256": "60dd40c68a391f06a3b53724847c42eb9b27e580acb13f5df254640980b50fb3"
+        }
+      ]
+    },
+    "study/107s/sentence/2a0e22e8fd7dbe3dbba7@2a0e22e8fd7dbe3dbba746947357e3f20d4d1277eae4a1fde6cb23d94c77114f": {
+      "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+      "locator": "section: 4.1. Summary of evidence",
+      "firstSix": "There was good evidence that clinical",
+      "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90",
+      "also": [
+        {
+          "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+          "locator": "section: 4.1. Summary of evidence",
+          "firstSix": "Regarding vaccine-targetable risk factors older age",
+          "sha256": "43064629c76b13d0c5b3b9a60f535f365f2f185de001a65edd355d8554f54a69"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The T1 to L2 or V1",
+          "sha256": "f872636f464cebe6f5b6ef662c967774a1e6b1b8694c9ef354732f4ef9a9ae50"
+        }
+      ]
+    },
+    "study/107s/sentence/5630f278c952de4bbff4@5630f278c952de4bbff4a0f17b2aeb1e0b0ec5e54362bc6aacab2cadb9a91a48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 852",
+          "firstSix": "Hypogammaglobulinemia is very common and affects",
+          "sha256": "69c96d6ec6643edf782b9c534907762964da315207abb08bd64a72d63395780e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "In severely immunocompromised hosts e.g transplant",
+          "sha256": "3f82ee74f1fcfa55af0d0a75042b39c6277951fdcd33196e15e0023ca58db56a"
+        }
+      ]
+    },
+    "study/107s/row/f3d93d5262fb6fd70243@f3d93d5262fb6fd702438bd15832908ccae9d1ff283c68eb1e46c819e3f3af3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88"
+    },
+    "study/107s/row/a62f9a97734bb0449bc7@a62f9a97734bb0449bc7f62dffac09b41baad8bc8e1318af6a6e55283bedd873": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Famciclovir 500 mg PO every 8",
+      "sha256": "6e23b53862bc85a0d9d5571e18798dae286b4023d8115535f45b96c1ccfd9e52"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/1@ce10a39f630bf3a5e9ef89bde6f62570d62e18f81bccb91314c06b0aeeba3b18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The lesions themselves are more difficult",
+      "sha256": "765e838ef8247978c8089b1f06bc84e6c0950866f228d699298aed1a2e2aa1b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The diagnosis of herpes zoster may",
+          "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+        }
+      ]
+    },
+    "study/107s/sentence/eee65ab400a5f707840b@eee65ab400a5f707840b543c94308c909236f8515eaebffdcd897af575af331e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "The nonspecific or asymptomatic presentation of",
+      "sha256": "74b8fa4b521367f72fa3939a604cb776ad3d6f6439ef806fab95e9ae51dc0479",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Notably some older patients may assume",
+          "sha256": "dad0523d93b21cc3eb380866362246d1d4691d90238daef6b2cfc19f4f9c7e48"
+        }
+      ]
+    },
+    "study/107s/sentence/8592cca061b7054f11dd@8592cca061b7054f11dd975440657c2ac82da3efb25d152fffe88169f382f01b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "Zoster sine herpete is a condition",
+      "sha256": "a6b95581c87cca68d8862855d3a2e0a2d5a4eba52815ed85a81b86c9547bdc81"
+    },
+    "study/107s/sentence/dd5e2bbb6235bf5fbfc8@dd5e2bbb6235bf5fbfc84c303301928af5b111159d091e2891ccfd977889362b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "There are many antiretrovirals from which",
+      "sha256": "f9a210893f72ae5a4543aeec356700b1e460b53eb42957da20203ebe16ca3a31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "ART is recommended for any patient",
+          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "Older adults appear to adhere more",
+          "sha256": "52d5a704e13094b51b6fc4a828bb7d9810074def1bf4366b5692162037cf4bac"
+        }
+      ]
+    },
+    "study/107s/row/3e0f60c2ccb6e8a96a24@9c30d966b6edde75ed351d5cd26ee9d9fb637379c3fcbd35ef3fbf1885ebb0fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "In the trial prednisone was administered",
+      "sha256": "2c6fee46a641b71057cdae88ff9bd4dbc53aa22ff41204e896c1805c660314f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "If prescribed corticosteroids should always be",
+          "sha256": "f2e8b1382dbf9f9898d5ddfe419b8171fa4c7cff46d41da0ae5ae20998c37c9e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "This regimen is appropriate only for",
+          "sha256": "e1dbbc6a8ed98b99bf40fffe03a6bdf36004e7b7aa33f875ae7344fd275d71f5"
+        }
+      ]
+    },
+    "study/107s/row/fa1e71315ca395fc6d1b@fcfb2ee739050e6e57303ec6e254aa807da44027ea1524aaa7e28868efe5f302": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Adjuvant Agents If moderate-to-severe herpes zoster",
+      "sha256": "9a572212fd08c6e79a3951a481fb5b3e3ce53bd6ea1dfdd624d7d61408c360ec",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Avoid exceptions are when transitioning from",
+          "sha256": "1bdafb7e163d6377f071f1935956dd08ed75d8d70d6a281102c262330ee31572"
+        },
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
+        }
+      ]
+    },
+    "study/107s/sentence/5f51b277eea6c426e24c@5f51b277eea6c426e24c85a44f8fb619c576d2ba7deb2e945e10a3c29612bfee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1730",
+      "firstSix": "About one in six persons have",
+      "sha256": "dee28e4cd310fdfa4c7bf8a1c8df0044f69df18e80f81d3ce43b3248b93ffb3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1730",
+          "firstSix": "Most symptoms resolve in 1 to",
+          "sha256": "901122311b43e1382a892b6ed20bd9fd9aac75ee9520665387883d2ca69f9654"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "In the RZV group the percentage",
+          "sha256": "cfb167544611e34c9684414283be1f04b708ccf997928bb48db15780f73723c9"
+        }
+      ]
+    },
+    "study/107s/sentence/34bb370c38188689a3df@34bb370c38188689a3dfdb194351534d7a72842d4e69137bbac9d6993c47b92d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88"
+    },
+    "study/107s/row/2b71a4b8fd22f3468e39@1bb9fc1693d14af47cc0f64e292bfc2f861f884e14ff96be056dbb79ebbd6559": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "PWH have almost a fivefold risk",
+      "sha256": "4d7bc1e562aabcf4481955f6bfd5d16bc95ca23db958845c59256c4f0f10b9e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1722",
+          "firstSix": "Importantly the Mini-Mental State Examination may",
+          "sha256": "dc3375f8cdcf0f2f06eba4aff4fd3fbd8051d7d59b0c76f781fa5b171187f845"
+        }
+      ]
+    },
+    "question/mcq-20ec42c28a8afefb8a0ba9b1/option/3@0a33781ac0d4df144c7be40f44c1e51f4879e6b3d59d3a03888587531c6b9aab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Immunocompromised patients at risk for herpes",
+      "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592"
+    },
+    "study/107s/sentence/d01110a620768dd8b3ae@d01110a620768dd8b3aef335acdc925d7dbdd7f69ba42312d4e3cd81bb5235f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "However valacyclovir and famciclovir have superior",
+      "sha256": "bdf7fa11b08b0bde15658597e68118f4b9240c2ae6da80b49048e80e18b95b83",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Valaciclovir and famciclovir are prodrugs which",
+          "sha256": "84585e1aae56a23d4a1432fb79de70b71d2d0a9cd2747c4631f3d36534cc7f7a"
+        }
+      ]
+    },
+    "study/107s/sentence/8e59b19ccccbbc85140d@8e59b19ccccbbc85140d5163879ea15fb97c5dfaa5ca0704e6131e88c4fa0344": {
+      "source": "Harrison 22e",
+      "locator": "p. 1616",
+      "firstSix": "One excep tion to immediate initiation",
+      "sha256": "39b326b48514b2251cb1cc138901d5d7e855d9acdb7ecfa71f4fd39e28671be1"
+    },
+    "study/107s/sentence/130b7de2256e050b7df1@130b7de2256e050b7df1b9b04e659310448d9d9de8d7ce96e0b99460cdfbca12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "VZV-induced damage to the cornea and",
+      "sha256": "e962ddb64be2e441677c1f70016e9ab312c3eebec2ac2f4576d2ac0b2e38b347",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 224",
+          "firstSix": "Ocular symptoms can occur after zoster",
+          "sha256": "30634d193686dba9f5568ab55596cf23bdb209e9bfafc6593b270dbc0ee558d6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "Ophthalmic herpes zoster is also associated",
+          "sha256": "df3f0937731b475fc291ea74f033c06f469933977e6de9759d665d82ed3acb57"
+        }
+      ]
+    },
+    "study/107s/sentence/fef6468aace7020fb502@fef6468aace7020fb5023d9e38385d2676ab939eb7dd91ff9d210720e152326f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Cranial nerve VII and VIII involvement",
+      "sha256": "33fd92d333634d28014d374a4c403ddd8059653eec00bfef289d71594549750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Corticosteroids are used to treat VZV-induced",
+          "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
+        }
+      ]
+    },
+    "study/107s/sentence/6f9e84b41b59cbd83af7@6f9e84b41b59cbd83af7c373d5781a36a7735dc580cb35a80d892b2bd12f41e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 852",
+          "firstSix": "Hypogammaglobulinemia is very common and affects",
+          "sha256": "69c96d6ec6643edf782b9c534907762964da315207abb08bd64a72d63395780e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "These findings the risk of VZV",
+          "sha256": "2942c8ee0a35ab847c0e1377723119f07147875e161589ad45e532171527dcd0"
+        }
+      ]
+    },
+    "study/107s/sentence/8c6115d3c315c0c481ee@8c6115d3c315c0c481ee48eb3193c3427c1d22faf39c88cca1845d68e9ea7376": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1730",
+      "firstSix": "About one in six persons have",
+      "sha256": "dee28e4cd310fdfa4c7bf8a1c8df0044f69df18e80f81d3ce43b3248b93ffb3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1730",
+          "firstSix": "Most symptoms resolve in 1 to",
+          "sha256": "901122311b43e1382a892b6ed20bd9fd9aac75ee9520665387883d2ca69f9654"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "In the RZV group the percentage",
+          "sha256": "cfb167544611e34c9684414283be1f04b708ccf997928bb48db15780f73723c9"
+        }
+      ]
+    },
+    "study/107s/sentence/7bc7f8a78ee9aa4afd27@7bc7f8a78ee9aa4afd27bda56c2ece16727c4fa5ad2d3718d3ea2b2a8fc455c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "The prodrome may be mistaken for",
+      "sha256": "141064bd7b3fe9d46cbc376ec53d91cec2afbb86d81b6a4c47a4074dd153fe3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "One diagnostic clue to the presence",
+          "sha256": "e636f47a7d30982bd7e4cb4b8d77f91048602a57b22999ef8a7cc4fb92774800"
+        }
+      ]
+    },
+    "study/107s/sentence/bb761883c092a8e96d5f@bb761883c092a8e96d5f39235e7a42a17cc8cddffb21d73fd0d599a6bfe7ec76": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].warnings_and_cautions",
+      "firstSix": "5.1 Acute renal failure May occur",
+      "sha256": "c363ff205efeb12c6a83d146c83c17b1394a586f59fd21acedc8acf83c8c6eb2"
+    },
+    "study/107s/sentence/cd701b3a0ff097a3a867@cd701b3a0ff097a3a8671c7f9b235a2bc13db49080939406a26e266e93e63614": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "The cardinal epidemiological feature of herpes",
+      "sha256": "8e0573a6140d6f5428ad96b257a309b46c0d70c041af45d83dc56a7ee78df7d6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "An exception to the 72-hour threshold",
+          "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The most feared complication of herpes",
+          "sha256": "3eb4ea49b855a006ab0ecdcf6fa84bdd27472d4f2b7d5901724143e43bcf1dae"
+        }
+      ]
+    },
+    "study/107s/sentence/da24cacec0cea4c4f5a6@da24cacec0cea4c4f5a61dd5ec0349c2dfc3363773e7386d1eeeec7e3eb60dc2": {
+      "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+      "locator": "section: 4.1. Summary of evidence",
+      "firstSix": "There was good evidence that clinical",
+      "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90",
+      "also": [
+        {
+          "source": "guidelines/PMC4685754-Forbes-2016-PHN-risk-factors-fulltext.xml",
+          "locator": "section: 4.1. Summary of evidence",
+          "firstSix": "Regarding vaccine-targetable risk factors older age",
+          "sha256": "43064629c76b13d0c5b3b9a60f535f365f2f185de001a65edd355d8554f54a69"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The T1 to L2 or V1",
+          "sha256": "f872636f464cebe6f5b6ef662c967774a1e6b1b8694c9ef354732f4ef9a9ae50"
+        }
+      ]
+    },
+    "study/107s/sentence/71cf4c6452528c11dda2@71cf4c6452528c11dda29c3588e6cb71908ae59d4b97d37f144c4ee213977b49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "Vesicles generally form within 24 hours",
+      "sha256": "7072d4f14e59cc5b27deccffc867cf0213e4dbeaa03239c579917684eeb6d764",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "The rash usually heals over in",
+          "sha256": "fa76d219c61f7792fe4b5cac8f5f40be51d27600515a036ec302d088b38eeea1"
+        }
+      ]
+    },
+    "study/107s/sentence/bb8f5ef4f7f938b8a11d@bb8f5ef4f7f938b8a11dc8f4a629423570b23f7d54a30935f75042d9417df9eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "Clinical Guidance The Advisory Committee on",
+      "sha256": "0e45ef001f76444e188a99b38166da6b78dcfcb5eb75e0e078ec709a85ac709b"
+    },
+    "study/107s/row/a635c48ed87ffdff1780@4b089c5a0811f2ce39dcaa0201108ff2922efb8a6a42ba65a652f47d0ec27271": {
+      "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה ולא ניתן מומלץ לחסן6-12 חודשים",
+      "sha256": "c492626b9f685edbcf1787ca3f81bf609c3416da733525c76fb8cdfe1283b504",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "עבור מטופלים הצפויים לפתח דיכוי חיסוני",
+          "sha256": "43c9b38cc90490fe2b832d81af829a7d2c550fd30fb826fec7f033e06dfc4a93"
+        }
+      ]
+    },
+    "study/107s/row/60d9c6ec642b61399983@2e37316eca15e1a7d9117234d6a547fc3c142d20a0ff7d54794394254784fa08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "After the first dose the second",
+      "sha256": "d43eb11186b3c457cf10ba172559351a3c4efb19281411bcfe4ee15575506bf6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "It is not necessary to restart",
+          "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
+        }
+      ]
+    },
+    "study/107s/sentence/fa89c5a531039e5ea594@fa89c5a531039e5ea594f06f6129116176ef8f9bf2edfd8a64afc406e3eff5d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "General Care Considerations for the Older",
+      "sha256": "df5310b68dd3b7aa4977d1d1729607bf433f9c760ce69b43c7bb55c2714efd00",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1719",
+          "firstSix": "Unfortunately despite early initiation of ART",
+          "sha256": "8479fa09d18410098d1d718f087797697fe7deecdc3c9738b1d2528b49189aa5"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1563",
+          "firstSix": "This is true for heterosexuals as",
+          "sha256": "62d9013ae2e45c2abd9e9eded0ccfd2ae8821adf920165e2d2bff53fa2bde941"
+        }
+      ]
+    },
+    "study/107s/sentence/d0b678651d3f90b5e5ef@d0b678651d3f90b5e5ef8c331d7742261dd866443af8c2f5a817ef85b4b5f941": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Foscarnt 40 mg/kg IV every 8",
+      "sha256": "34b9569872eceda343af69f19004a32319c9486bada2664a09217ccb45aa8d38",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1485",
+          "firstSix": "Acyclovir and valacyclovir-resistant HSV and VZV",
+          "sha256": "acaa987d23ad4457066b72f57b8f1db08c893a8cd8bd880f5cd48f68d9a7a1dc"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1486",
+          "firstSix": "Foscarnet is given intravenously and is",
+          "sha256": "bc7172e1ec36f2793a545471e548c7db43268cc698ba75dd7c7bdd4608fa65dd"
+        }
+      ]
+    },
+    "study/107s/sentence/3e3aa276b619f8ad2b16@3e3aa276b619f8ad2b162451b35ba78f3b4f7795d288d7c0175c804716f4a70c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1721",
+      "firstSix": "After the first 6 to 12",
+      "sha256": "d98a45c321306b8d6deb72989fd1c0cf5810f42448964d7388dc88974684dbeb"
+    },
+    "study/107s/sentence/99e97bb9546029dd41f1@99e97bb9546029dd41f1ef3ebe9561903085fea7d71a6a228455550d5d0525a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "While uptake of pre-exposure prophylaxis PrEP",
+      "sha256": "aeedf82557cfe886e8c0b68fb4093f0544b72cc93bbfd4acff7ae6af9a06cf57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Efficacy is presumed to be similar",
+          "sha256": "0909cf60bb8af660ed835693aa7b6cb9099781b8c561d8a9d113f4b8f0639986"
+        }
+      ]
+    },
+    "study/107s/sentence/7a135a4821bd4e782c81@7a135a4821bd4e782c81e16f2f1f4f47d599c296b8a04c6ab99899d66f926284": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1719",
+      "firstSix": "Antiretroviral therapy ART has turned HIV",
+      "sha256": "150ff635d5465c3556f10604e477b916e11549bf976be2e5ee279d1feb55655b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "ART is recommended for any patient",
+          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1723",
+          "firstSix": "Older adults should be screened for",
+          "sha256": "4f1a4508306238dd1f868564bc9d9340e0339d599d1902f8c496521083581bb4"
+        }
+      ]
+    },
+    "study/107s/row/2b71a4b8fd22f3468e39@e2191a1fdcb354c43501fba064506fceeaec5cf637f3395e3684267f4814dac6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "PWH have almost a fivefold risk",
+      "sha256": "4d7bc1e562aabcf4481955f6bfd5d16bc95ca23db958845c59256c4f0f10b9e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1722",
+          "firstSix": "Importantly the Mini-Mental State Examination may",
+          "sha256": "dc3375f8cdcf0f2f06eba4aff4fd3fbd8051d7d59b0c76f781fa5b171187f845"
+        }
+      ]
+    },
+    "study/107s/row/a544da1cd3a119716a5d@6d599a9ba79094958ba220f343504c0b2f1db08ddef27b612316ae8042b49fa7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "For example patients need to live",
+      "sha256": "21b7f0cc1e06087f3347708e2ca084bb40d81d1c50236e82c66db67cdaab7b50",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "The authors recommend against screening for",
+          "sha256": "132a0381d0ab87cbed458a00eedb2ec3677f367fc28172eb8db34b13c91d0fc6"
+        }
+      ]
+    },
+    "study/107s/sentence/55f5945c23cdb09d2c6e@55f5945c23cdb09d2c6eea7a9a0e622a207f329622d1b9416a7fa952b0165453": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Foscarnt 40 mg/kg IV every 8",
+      "sha256": "34b9569872eceda343af69f19004a32319c9486bada2664a09217ccb45aa8d38",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+          "locator": "section: results[0].warnings_and_cautions",
+          "firstSix": "5.3 Central Nervous System Effects Central",
+          "sha256": "2c39b3fa61df4586e422ec28e2250931aed5c6e33dba7018974646144a45aa3f"
+        },
+        {
+          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+          "locator": "section: results[0].precautions",
+          "firstSix": "Abnormal renal function decreased creatinine clearance",
+          "sha256": "c0c7d9cdcd77201cbcfab4868a1f428b15ff2ac49520c216d65d284612e90e02"
+        }
+      ]
+    },
+    "study/107s/sentence/a4e12e49d2cc16e25ad8@a4e12e49d2cc16e25ad832421886f9fb39eeeb02164e11ca99bf85de8549fd1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "The prodrome may be mistaken for",
+      "sha256": "141064bd7b3fe9d46cbc376ec53d91cec2afbb86d81b6a4c47a4074dd153fe3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "One diagnostic clue to the presence",
+          "sha256": "e636f47a7d30982bd7e4cb4b8d77f91048602a57b22999ef8a7cc4fb92774800"
+        }
+      ]
+    },
+    "study/107s/row/356885b399ac00be18d5@9241209dc743df9d4d49d349dba30bf25c973344c7f75e1584bbe44730d88c8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Indeed people aged 45 to 65",
+      "sha256": "065d7199dff2fc9f0bf3bcd57202857f8623c4a37a26f52919db2351e42827d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1721",
+          "firstSix": "This concept of accelerated versus accentuated",
+          "sha256": "35750b2be32d61d859877b917d037394c541b86f13bc0a89da9a786dd8d1270b"
+        }
+      ]
+    },
+    "study/107s/sentence/33df57cf9fa13fbfb8b0@33df57cf9fa13fbfb8b000b5f9d01dbd69689c28272879a8bede556d4ebc31d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1616",
+      "firstSix": "One excep tion to immediate initiation",
+      "sha256": "39b326b48514b2251cb1cc138901d5d7e855d9acdb7ecfa71f4fd39e28671be1"
+    },
+    "study/107s/row/e9e50a3893c72a87c615@e9e50a3893c72a87c6157b48e7f51ad6d5d2f40c9ba74bd5c4976287371fb461": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88"
+    },
+    "study/107s/sentence/cb932865c3c1f701b1d8@cb932865c3c1f701b1d87471d29814ada9f076bf1ebea5c09a0bf6f4ad02a4ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
+      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Screening for a prior history of",
+          "sha256": "db4bd935325501d11e0e681b0a3f61c844c2ccd6035b9da9b97ec70d574ffc4f"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/107s/row/c2a03d293e7b5bf694ff@c2a03d293e7b5bf694ffb104f09352c91ffead160760da845dc039e2e5a0dfac": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Valacyclovir Tablets Dosage Recommendations for Adults",
+      "sha256": "93eecda1f0a11091f75fb3ac547d8cb960eed3d899b5cd7259be22b46d9459b6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "Two 2-gram doses taken 12 hours",
+          "sha256": "b72c57799d54190dcd907875dcbacbf58c63b1d66213c03cf764dc492f6db4a2"
+        }
+      ]
+    },
+    "study/107s/row/3a360cd5490b2d69c073@3a360cd5490b2d69c0731f54ed4970b6a3b0125e3f9d74baa26649f748d9f7d7": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Valacyclovir Tablets Dosage Recommendations for Adults",
+      "sha256": "93eecda1f0a11091f75fb3ac547d8cb960eed3d899b5cd7259be22b46d9459b6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "Two 2-gram doses taken 12 hours",
+          "sha256": "b72c57799d54190dcd907875dcbacbf58c63b1d66213c03cf764dc492f6db4a2"
+        }
+      ]
+    },
+    "study/107s/row/ced16a553b9b8539f780@ced16a553b9b8539f7804860ef65867a2c9ec5459831d859688605624953b777": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Valacyclovir Tablets Dosage Recommendations for Adults",
+      "sha256": "93eecda1f0a11091f75fb3ac547d8cb960eed3d899b5cd7259be22b46d9459b6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "Two 2-gram doses taken 12 hours",
+          "sha256": "b72c57799d54190dcd907875dcbacbf58c63b1d66213c03cf764dc492f6db4a2"
+        }
+      ]
+    },
+    "study/107s/row/b42098a9a58feeb3e991@b42098a9a58feeb3e991f3bf3c4607bf2714e39aebdad9bbeb9fd17b1829615e": {
+      "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Valacyclovir Tablets Dosage Recommendations for Adults",
+      "sha256": "93eecda1f0a11091f75fb3ac547d8cb960eed3d899b5cd7259be22b46d9459b6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-valacyclovir-tablets-2026-openFDA.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "Two 2-gram doses taken 12 hours",
+          "sha256": "b72c57799d54190dcd907875dcbacbf58c63b1d66213c03cf764dc492f6db4a2"
+        }
+      ]
+    },
+    "study/107s/row/9e31d5991bc0b9f2ab82@acf06ddf5366eeaf88a351a817a7d8941f5188e5ae828fde33560e34603667fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1507",
+          "firstSix": "In severely immunocompromised hosts e.g transplant",
+          "sha256": "3f82ee74f1fcfa55af0d0a75042b39c6277951fdcd33196e15e0023ca58db56a"
+        }
+      ]
+    },
+    "study/107s/sentence/84a4359e6872cbd7ae52@84a4359e6872cbd7ae52c1b7ef59412e6926348bf5dba5f79bf691116ce07d69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+    },
+    "study/107s/sentence/b20a0f7aa5f488b87cc4@b20a0f7aa5f488b87cc4dbb8b052c88d0dd0279f60f1686962855bb5f0cea3e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
+      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2"
+    },
+    "study/107s/sentence/9a1a6c1079c2bd43bdc8@9a1a6c1079c2bd43bdc84b2a87fad08211d2bfbb0b38ed9387ac057fb349d0c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1725",
+      "firstSix": "Immunocompromised patients at risk for herpes",
+      "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592",
+      "also": [
+        {
+          "source": "guidelines/PubMed-29202939-Kawai-Yawn-2017-zoster-risk-factors-meta-analysis-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Women were at increased risk of",
+          "sha256": "5c92f75fe1fcc8c733cf8d6f38699b699fb900dd1b406f2f314536f7cead5811"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 463",
+          "firstSix": "Recombinant human IFN-y which nonspecifically stimulates",
+          "sha256": "8bd6461214dbd6c6541e5a50fabcc70e95e87fa34d44bb0150c3e51d7a90cc0f"
+        }
+      ]
+    },
+    "study/107s/sentence/ea5745a08d861ee9abb8@ea5745a08d861ee9abb8c3efab74b794ba5d019aea22cff7f28504f0c72145be": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "Patients with osteoporosis diabetes mellitus Varicella-Zoster",
+      "sha256": "9ca9e0f94bf289d3af6858aa07113411f5327052c787247f5942e0c4053438c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "These findings the risk of VZV",
+          "sha256": "2942c8ee0a35ab847c0e1377723119f07147875e161589ad45e532171527dcd0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Corticosteroids are used to treat VZV-induced",
+          "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
+        }
+      ]
+    },
+    "study/107s/sentence/9aca8155f97f6fae2fb8@9aca8155f97f6fae2fb8a1e4daeb25aa63e31b3cb7702ceccc44f9ac7d177a97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Evidence supporting herpes simplex includes a",
+      "sha256": "f449a3aff9137bbdce9ce0774b733816967469469f5945ee38552ddc7549be87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The preferred diagnostic test is PCR",
+          "sha256": "330062b3fed1fbd3858bc31760d00f5abe4c1ed06f50fe7873c5a955e6934d7a"
+        }
+      ]
+    },
+    "study/107s/sentence/f61dd76b4d647e5b4162@f61dd76b4d647e5b41626096cbfbcc4503933fdef457244e58b41f9f14d566d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "HIV Testing In most clinical settings",
+      "sha256": "24686458fb941c40ca70c2a629f3f214610bd2aa40976b75b83914645b7283c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "If there is any concern for",
+          "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2"
+        }
+      ]
+    },
+    "study/107s/row/7ea8fc39f82e3d0ba79e@f23a8cd2f043bc7460ca42ada6575dee28e0b649005bf7d5ead85f0ce4d944b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Many PWH in the United States",
+      "sha256": "badfabeffb3c9d3fd4658335e881d27354d85d9b9e0fe3ad152d0e458735f84f"
+    },
+    "study/107s/sentence/0789520abcc13e14324c@0789520abcc13e14324c4025db03f4ccfd49edf2085e39bbf26e80e2215e7bb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "Increasing age and impaired cellular immunity",
+      "sha256": "18e791844d38770adda878af8e6347803ae745cf79204d8b175e3599401b8b19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1725",
+          "firstSix": "Immunocompromised patients at risk for herpes",
+          "sha256": "3b96358459224d3fc0e3149c33f78b3a16e559bc67524d8520604889468fc592"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1726",
+          "firstSix": "1726 CHAPTER 107 OTHER VIRUSES HUMAN",
+          "sha256": "7fbdff628cd78ae56c3d1da55165cf5930e278aa92886aae78a984aff377b30a"
+        }
+      ]
+    },
+    "study/107s/sentence/1ca3e113be4e49f5c2aa@1ca3e113be4e49f5c2aa62beb9fa43838f2e970d22ded7973d515dc8fde1f460": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+      "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+    },
+    "study/107s/row/1673b5c485a8ec094185@1673b5c485a8ec094185dcc6148fa5456a0a7d262e7efc578f36f853f98222c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Safety and Reactogenicity The only contraindication",
+      "sha256": "dad8ec56e6029486d69cbf7bbf265c67ec41369e64d6bc728e207b14707006c9"
+    },
+    "study/107s/sentence/84be845dcd45214b3d14@84be845dcd45214b3d142236d16f0038d7bbaafd858176f6e82aeb05b4904f87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "In normal individuals new lesions may",
+      "sha256": "f53cb81d7ef02bc1ec451f1f32454277f7fd0a42aad1c88041d5b7c3d12e14b6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1506",
+          "firstSix": "Lesions continue to form for 1",
+          "sha256": "68f8d576c8ca9f73539b4da890c0178695ce79d34e0d37a76405cdd40cfe1976"
+        }
+      ]
+    },
+    "study/107s/sentence/53561862c05bc893f088@53561862c05bc893f08843c380fd19d142f141cfa0ffb19c6028132882f142f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "The Centers for Disease Control and",
+      "sha256": "87d181128b3225e4fd100c4fbc6efeb066a8ba74f57c49904a5b7de9ea93af55",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "More frequent annual testing is recommended",
+          "sha256": "ea142ea95e4f8f6c026fdfe0111d19aa0d3d4ce949eee36b4d588c99f9b679f4"
+        }
+      ]
+    },
+    "study/107s/row/7ea8fc39f82e3d0ba79e@36a135b66a6aceca0f2bcc903320e0885dbadddbeba5538ba034623f913158d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "Many PWH in the United States",
+      "sha256": "badfabeffb3c9d3fd4658335e881d27354d85d9b9e0fe3ad152d0e458735f84f"
+    },
+    "study/107s/sentence/60b81fa5a71512ebb51c@60b81fa5a71512ebb51c98d7ce5c1e0aead93c7eb06e45a22d0d9aa1d1762434": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "PREVENTION Recombinant Zoster Vaccine The adjuvanted",
+      "sha256": "2dc88120343a47f92bb2b6a54cd980f67ce8aaea2f23f584802effcd611184e2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1729",
+          "firstSix": "Screening for a prior history of",
+          "sha256": "db4bd935325501d11e0e681b0a3f61c844c2ccd6035b9da9b97ec70d574ffc4f"
+        },
+        {
+          "source": "guidelines/MoH-2026-04-herpes-zoster-vaccines-guide-290-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
+          "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
+        }
+      ]
+    },
+    "study/107s/sentence/d578ebbe1625b03edc83@d578ebbe1625b03edc832682b2ba2192c1fa9ca4ec36976b326687f840cc4ecd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1724",
+      "firstSix": "All cases of herpes zoster are",
+      "sha256": "45dbed233d8a2e8a890a0fa384696ef4372cd577b3c426be56eb5a34c3cb035f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "An exception to the 72-hour threshold",
+          "sha256": "904a70e3018e874a99d880a53b5e0046ad4087874495aa9b10688a5e3b7cc5c6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "Acyclovir 10mg/kg every 8 hours for",
+          "sha256": "bbcc233b837087c95c9d7a761b512fd30506e88e6df55290072e04cd0e0c8652"
+        }
+      ]
+    },
+    "question/mcq-553835c10fe012e56c0d69d2/option/2@d2c6fe016577b9129c41540e0dc8a99f95e5f0887780594943e1017ada67bdad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Cranial nerve VII and VIII involvement",
+      "sha256": "33fd92d333634d28014d374a4c403ddd8059653eec00bfef289d71594549750f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1728",
+          "firstSix": "Corticosteroids are used to treat VZV-induced",
+          "sha256": "88c17f21ee65d28f9fa45f254eb7242550a41d91258427abe29311840bc56205"
+        }
+      ]
+    },
+    "study/107s/sentence/7ba33b05088d50f9c525@7ba33b05088d50f9c525b90a8039bf500c5dfbba46d22e68832dac1440db93f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Evidence supporting herpes simplex includes a",
+      "sha256": "f449a3aff9137bbdce9ce0774b733816967469469f5945ee38552ddc7549be87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1727",
+          "firstSix": "The preferred diagnostic test is PCR",
+          "sha256": "330062b3fed1fbd3858bc31760d00f5abe4c1ed06f50fe7873c5a955e6934d7a"
+        }
+      ]
     }
   },
   "corrections": {
@@ -600274,8 +602908,8 @@
       "change": "e97c4423ad80ec5eecde4ef4918b865e6a354f5e75d2d71f5a3c5d13a6384046"
     },
     "question/mcq-20ec42c28a8afefb8a0ba9b1": {
-      "issue": "explanation-contrast",
-      "change": "dda6dcb9a5809f6387b3c3f15f7d8987b7d00303370c7c12ad603e9fe17c2275"
+      "issue": "t16-2712/s107/mcq-20ec42c28a8afefb8a0ba9b1",
+      "change": "696815329ab10720695e9e894afd2f162cbb1f5ca8eb91fadee97b9872878005"
     },
     "question/mcq-20f6b33ca48a9b1e397a447f": {
       "issue": "explain-2612",
@@ -605074,8 +607708,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-4ca8757426e0f445b1b3a4fe": {
-      "issue": "lost-facts-2612/mcq-4ca8757426e0f445b1b3a4fe",
-      "change": "499f0e204d48e10fcd3aed7e047d2e620386f9dfedb15603e05409f09edc4480"
+      "issue": "t16-2712/s107/mcq-4ca8757426e0f445b1b3a4fe",
+      "change": "756a5dd958468d322e4ae8b0dd341d8ec2ed093fecf60017cf1486b66858586f"
     },
     "question/mcq-4caa65474b9733a526dfd9b6": {
       "issue": "explain-2612",
@@ -606070,8 +608704,8 @@
       "change": "2cdee2b3245c310b3ed1ee0bae2c3131a8821e798fcff2d3aaee30fbed693c24"
     },
     "question/mcq-553835c10fe012e56c0d69d2": {
-      "change": "80deea5a76949a4a236b604ec74e8ee504d8e86e6270ee56624737bdfbb14eb4",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s107/mcq-553835c10fe012e56c0d69d2",
+      "change": "c6d0cbf48b3cb1f73e826e12a1f909be4cb4824e8813f7de3f64a3349b8f6e26"
     },
     "question/mcq-553f6c53fdebd4744b277d01": {
       "issue": "lost-facts-2612/mcq-553f6c53fdebd4744b277d01",
@@ -630274,8 +632908,8 @@
       "change": "82f81770eb5144e6d67078c5149751197a954a85e990422e1de6fb4a938fb002"
     },
     "study/107s": {
-      "issue": "lost-facts-2612/107s",
-      "change": "30a3dc5adf6d3d8cf8c2d9e0427fda5212008af0553ab28e807f795d13e3b6c7"
+      "issue": "t16-2712/s107/107s",
+      "change": "c88071bbeed283c997c1805802f6c90df3e149f2a54e0859b7dbd7ddc190856c"
     },
     "study/108s": {
       "issue": "lost-facts-2612/108s",

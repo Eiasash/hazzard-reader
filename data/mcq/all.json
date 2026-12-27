@@ -231854,7 +231854,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The grouped vesicles on a red base suggest herpes zoster. Systemic lupus erythematosus increases susceptibility to this infection.**\n\n**A. מין זכר.** The higher risk in pooled studies was among women rather than men.\n**B. גזע אסיאתי.** The described demographic association is with White race. Risk also increases with age across populations.\n**C. חולים ב- Systemic Lupus Erythematous.** Systemic lupus erythematosus, like leukemia, lymphoma, transplantation and immunosuppressive drugs, raises zoster risk by impairing cellular immunity.\n**D. טיפול ב- Interferon-Gamma.** This treatment stimulates phagocytes to help prevent infections in chronic granulomatous disease.\n\nTrap: Interferon-gamma affects immunity, but the direction matters. Look for impaired cellular defenses that allow the virus to reactivate.\n\nReference · Hazzard 8e, pp. 1725–1726, Figure 107-2; Harrison 22e, p. 463; Kawai and Yawn, Mayo Clinic Proceedings 2017, Risk Factors for Herpes Zoster, abstract.",
+    "explanation": "**The grouped vesicles on a red base suggest herpes zoster. Systemic lupus erythematosus increases susceptibility to this infection.**\n\n**A. מין זכר.** The higher risk in pooled studies was among women rather than men.\n**B. גזע אסיאתי.** It is seen somewhat more often in White people, and Asian origin is not among the risk factors. Age raises the risk in everybody.\n**C. חולים ב- Systemic Lupus Erythematous.** Systemic lupus erythematosus, like leukemia, lymphoma, transplantation and immunosuppressive drugs, raises zoster risk by impairing cellular immunity.\n**D. טיפול ב- Interferon-Gamma.** Interferon-gamma strengthens the defense: it drives the cells that eat germs and prevents infections in chronic granulomatous disease. The drugs that raise the risk of zoster are those that suppress the immune system.\n\nTrap: It is tempting to choose interferon-gamma, because it is an immune drug. Ask in which direction the drug works: zoster needs a weakened defense.\n\nReference · Hazzard 8e, pp. 1725–1726, Figure 107-2; Harrison 22e, p. 463; Kawai and Yawn, Mayo Clinic Proceedings 2017, Risk Factors for Herpes Zoster, abstract.",
     "ref": "Hazzard 8e · ch. 107 · p. 1725",
     "images": [
       "data/mcq/images/geri_2026_q22.webp"
@@ -231881,7 +231881,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גזע אסיאתי.** The described demographic association is with White race. Risk also increases with age across populations."
+          "body": ". גזע אסיאתי.** It is seen somewhat more often in White people, and Asian origin is not among the risk factors. Age raises the risk in everybody."
         }
       ],
       [
@@ -231895,7 +231895,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול ב- Interferon-Gamma.** This treatment stimulates phagocytes to help prevent infections in chronic granulomatous disease."
+          "body": ". טיפול ב- Interferon-Gamma.** Interferon-gamma strengthens the defense: it drives the cells that eat germs and prevents infections in chronic granulomatous disease. The drugs that raise the risk of zoster are those that suppress the immune system."
         }
       ]
     ],
@@ -231924,7 +231924,7 @@
         ]
       },
       {
-        "text": "\nTrap: Interferon-gamma affects immunity, but the direction matters. Look for impaired cellular defenses that allow the virus to reactivate.\n\nReference · Hazzard 8e, pp. 1725–1726, Figure 107-2; Harrison 22e, p. 463; Kawai and Yawn, Mayo Clinic Proceedings 2017, Risk Factors for Herpes Zoster, abstract."
+        "text": "\nTrap: It is tempting to choose interferon-gamma, because it is an immune drug. Ask in which direction the drug works: zoster needs a weakened defense.\n\nReference · Hazzard 8e, pp. 1725–1726, Figure 107-2; Harrison 22e, p. 463; Kawai and Yawn, Mayo Clinic Proceedings 2017, Risk Factors for Herpes Zoster, abstract."
       }
     ]
   },
@@ -501407,7 +501407,7 @@
     "id": "mcq-553835c10fe012e56c0d69d2",
     "sourceIndex": 6943,
     "kind": "practice",
-    "q": "A 77-year-old woman started an oral antiviral 2 days ago for left-sided herpes zoster. Pain is 6 of 10 despite regular paracetamol. Today her left eyelid does not close fully and the left corner of her mouth droops. Which single drug is the most important addition now?",
+    "q": "A 77-year-old woman started an oral antiviral 2 days ago for herpes zoster of the left ear. Pain is 6 of 10 despite regular paracetamol. Today her left eyelid does not close fully and the left corner of her mouth droops. Which single drug is the most important addition now?",
     "o": [
       "Oxycodone",
       "Pregabalin",
@@ -501419,7 +501419,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Add prednisone for suspected zoster-related facial paralysis. Continue antiviral treatment alongside it.**\n\n**A. Oxycodone.** An opioid can relieve her moderate pain. The new facial weakness calls for treatment aimed at motor recovery.\n**B. Pregabalin.** This can help persistent pain despite initial treatment. Weigh that benefit against sedation, dizziness, ataxia and peripheral edema.\n**C. Prednisone.** A corticosteroid can help facial movement recover. It may also ease the moderate pain that persists despite paracetamol.\n**D. Ibuprofen.** An anti-inflammatory analgesic can help mild pain. It would leave the new facial weakness untreated.\n\nTrap: Oxycodone could address the pain score. The new inability to close her eyelid fully changes the treatment priority.\n\nReference · Hazzard 8e, Ch. 107, p. 1728.",
+    "explanation": "**Add prednisone for suspected zoster-related facial paralysis. Continue antiviral treatment alongside it.**\n\n**A. Oxycodone.** An opioid can relieve her moderate pain. The new facial weakness calls for treatment aimed at motor recovery.\n**B. Pregabalin.** This can help persistent pain despite initial treatment. Weigh that benefit against sedation, dizziness, ataxia and peripheral edema.\n**C. Prednisone.** Zoster of the ear with a new facial palsy is the case in which a corticosteroid is given so that the face moves again. It may also ease the moderate pain that persists despite paracetamol.\n**D. Ibuprofen.** An anti-inflammatory analgesic can help mild pain. It would leave the new facial weakness untreated.\n\nTrap: Oxycodone could address the pain score. The new inability to close her eyelid fully changes the treatment priority.\n\nReference · Hazzard 8e, Ch. 107, p. 1728.",
     "ref": "Hazzard 8e, Ch. 107, p. 1728",
     "images": [],
     "topic": 27,
@@ -501429,11 +501429,10 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 107, p. 1728",
+      "locator": "p. 1727",
       "outcome": "VERIFIED",
-      "release": "exam-2412",
-      "route": "exam-2412",
-      "changedAt": "2026-12-24T09:07:54+00:00"
+      "release": "v1087",
+      "changedAt": "2026-12-27T06:49:04+02:00"
     },
     "optionRationales": [
       [
@@ -501454,7 +501453,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prednisone.** A corticosteroid can help facial movement recover. It may also ease the moderate pain that persists despite paracetamol."
+          "body": ". Prednisone.** Zoster of the ear with a new facial palsy is the case in which a corticosteroid is given so that the face moves again. It may also ease the moderate pain that persists despite paracetamol."
         }
       ],
       [
@@ -778888,7 +778887,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Send lesion crusts for PCR. Chemotherapy and a history of herpes simplex make it important to distinguish the viruses.**\n\n**A. PCR of vesicle fluid.** An intact blister would provide an excellent specimen, but all his lesions have dried.\n**B. Clinical diagnosis without testing.** Pain with a typical dermatomal eruption often suffices when the presentation is straightforward.\n**C. PCR of lesion crusts.** The preferred assay is rapid, sensitive and specific for the suspected virus.\n**D. PCR of cerebrospinal fluid.** His accessible skin lesions provide a specimen without the need for a lumbar puncture.\n\nTrap: When vesicle fluid is no longer available, check the skin again. Even a dry crust can provide material for testing.\n\nReference · Hazzard 8e, Ch. 107, p. 1727.",
+    "explanation": "**Send lesion crusts for PCR. Chemotherapy and a history of herpes simplex make it important to distinguish the viruses.**\n\n**A. PCR of vesicle fluid.** An intact blister would provide an excellent specimen, but all his lesions have dried.\n**B. Clinical diagnosis without testing.** On the buttock zoster and herpes simplex look alike, he has had simplex before, and his immune system is weak. So the look alone does not decide. It would be enough in a patient with a healthy defense and a typical painful band.\n**C. PCR of lesion crusts.** The preferred assay is rapid, sensitive and specific for the suspected virus.\n**D. PCR of cerebrospinal fluid.** His accessible skin lesions provide a specimen without the need for a lumbar puncture.\n\nTrap: When vesicle fluid is no longer available, check the skin again. Even a dry crust can provide material for testing.\n\nReference · Hazzard 8e, Ch. 107, p. 1727.",
     "ref": "Hazzard 8e, Ch. 107, p. 1727",
     "images": [],
     "topic": 27,
@@ -778914,7 +778913,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clinical diagnosis without testing.** Pain with a typical dermatomal eruption often suffices when the presentation is straightforward."
+          "body": ". Clinical diagnosis without testing.** On the buttock zoster and herpes simplex look alike, he has had simplex before, and his immune system is weak. So the look alone does not decide. It would be enough in a patient with a healthy defense and a typical painful band."
         }
       ],
       [
