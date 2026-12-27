@@ -20,6 +20,8 @@ If a drug was started after one high reading and he is stable at goal, consider 
 - A validated measurement device<span class="study-source-link"> (Harrison 22e, p. 2134)</span>
 - Arm supported, cuff at heart level<span class="study-source-link"> (Harrison 22e, p. 2134)</span>
 - No talking during rest or measurement<span class="study-source-link"> (Harrison 22e, p. 2134)</span>
+- An automated office device can take several readings while he sits alone, and give their average.
+- A watch without a cuff is not reliable enough to make the diagnosis or to guide the treatment.
 
 **Blood pressure diagnostic categories by systolic and diastolic thresholds**
 
@@ -35,6 +37,8 @@ When systolic and diastolic fall into different categories, the higher one count
 Hazzard uses these ACC/AHA categories (2017), not adjusted for age. The European guideline starts hypertension at **140/90 mm Hg**<span class="study-source-link"> (ESC, 2024)</span>.
 
 Systolic pressure (SBP) predicts cardiovascular risk more strongly than diastolic pressure, especially after age 50. Isolated diastolic hypertension is rare in older adults, so geriatric hypertension is almost always classified by SBP alone.
+
+The risk is continuous and begins at 115/75 mm Hg. The **pulse pressure** is the systolic minus the diastolic pressure. A wide one shows stiff arteries, and warns of heart disease, stroke and cognitive decline.
 
 ### When clinic and home disagree
 
@@ -56,7 +60,7 @@ Current guidelines also add **urine albumin-to-creatinine ratio (UACR)** to init
 
 Ask about smoking, alcohol, diet and physical activity, and about illnesses that may change the drug or goal, such as dementia, chronic kidney disease (CKD), chronic obstructive pulmonary disease (COPD) and frailty.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1221">Hazzard pp. 1221–1224</a>; Harrison 22e, pp. 2134–2135; Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); Azizi &amp; Juraschek, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard p. 1219</a>; <a href="?chapter=79#p1221">Hazzard pp. 1221–1224</a>; Harrison 22e, pp. 2134–2135; Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); Azizi &amp; Juraschek, 2025</p>
 
 ## The first step: lifestyle, one drug or two
 
@@ -80,6 +84,8 @@ In stage 1, any one of these calls for a drug at once<span class="study-source-l
 - A 10-year cardiovascular risk of 7.5% or more by the PREVENT equations
 
 Without any of them, a drug follows 3 to 6 months of lifestyle change if BP stays at or above 130/80 mm Hg<span class="study-source-link"> (AHA/ACC, 2025)</span>.
+
+**The PREVENT equations** use the sex and the usual heart, metabolic and kidney values. They give the risk of vascular events and heart failure, but only at ages 30 to 79.
 
 ### Stage 2
 
@@ -110,7 +116,7 @@ Older patients are often overweight, sedentary and salt-sensitive, so lifestyle 
 
 In a meta-analysis of 105 trials (few solely in older adults), four lifestyle steps each lowered SBP by an average of **5 mm Hg**. Weight loss, aerobic exercise, sodium restriction, and alcohol reduction each matched one drug.
 
-In one trial, older patients on a single drug ate less salt or lost weight before it was withdrawn. They needed to restart treatment **30%** less often.
+In one trial, older patients on a single drug ate less salt or lost weight before it was withdrawn. On average they took 40 mmol/day less sodium and lost 4 kg. They needed to restart treatment **30%** less often.
 
 Avoid potassium-enriched salt substitutes in patients taking potassium-sparing diuretics such as amiloride. Added potassium is also contraindicated with an ACE inhibitor, an angiotensin receptor blocker (ARB) or an aldosterone blocker such as eplerenone, and in hyperkalemia or advanced kidney disease<span class="study-source-link"> (Harrison 22e, pp. 2142–2143)</span>.
 
@@ -247,6 +253,10 @@ If SBP stays high, DBP around 60 is acceptable cautiously after excluding corona
 
 SPRINT tested a systolic goal below 120 mm Hg in selected high-risk patients. From age 75 it brought 34% fewer cardiovascular events and 33% fewer deaths than a goal below 140. Serious adverse events were not more frequent, but some others were.
 
+From age 75, treating 27 patients for 3.14 years prevents one event, and treating 41 prevents one death.
+
+The gain did not last: at 8.8 years there was no longer a benefit in mortality.
+
 SPRINT excluded patients with:
 
 - Nursing-home residence
@@ -291,6 +301,8 @@ On average, treatment lowers death by **12% to 25%**, stroke by 35%, and MI by 2
 From **age 80**, with SBP of 160 mm Hg or more, treatment lowered death from stroke by 39%, death from any cause by 21% and heart failure by 64%<span class="study-source-link"> (HYVET, 2008)</span>.
 
 In SPRINT the fall in dementia was not statistically significant. A later trial in rural China did lower it, compared with usual care, in people aged 40 or older with uncontrolled hypertension<span class="study-source-link"> (He et al., Nat Med, 2025)</span>.
+
+Mild cognitive impairment did fall in SPRINT, by 19%.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard p. 1223</a>; Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al. NEJM 2008</a>; He et al., Nat Med 2025 (CRHCP)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7faf3ea2990c59570295210c">Asked 1x · 2023</a></p>
@@ -399,6 +411,15 @@ Elevated BP is **not a normal part of aging**. Yet in one long-term cohort, near
 Prevalence reaches **77%** above age 70 in developed and developing countries. In Israel, prevalence above age 65 is 60% in women and 50% in men (Israeli position paper, 2026).
 
 Stiff large arteries give a high systolic pressure and a wide pulse pressure. With age the baroreceptor is less sensitive, which likely explains the falls in pressure on standing and after meals. Up to two-thirds of older hypertensive people may be **salt-sensitive**.
+
+Salt-sensitive means that the mean pressure rises by 5 mm Hg or more on much salt, compared with little salt.
+
+What else pushes the pressure up with age:
+
+- a more active sympathetic system, while the alpha- and beta-receptors answer less
+- blood vessels that make less nitric oxide and open less
+- a kidney that gets rid of less salt, with low renin
+- insulin resistance and fat around the belly
 
 Besides heart disease and stroke, hypertension raises the risk of kidney disease, atrial fibrillation, heart failure and cognitive impairment. At age 65, a pressure lower by 10 mm Hg systolic and 5 mm Hg diastolic goes with up to 25% less myocardial infarction, 40% less stroke, 50% less heart failure and 10% to 20% lower mortality.
 
