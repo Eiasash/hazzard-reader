@@ -205,7 +205,7 @@ High risk is, for example, almost no food for more than 10 days<span class="stud
 **Two definitions of the syndrome are in use**
 
 - **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories.
-- **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of her needs, without another cause and with symptoms.
+- **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of the needs, without another cause and with symptoms.
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="431" data-reader-metadata="exam"></span>
 
