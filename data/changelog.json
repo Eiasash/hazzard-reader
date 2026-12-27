@@ -2,6 +2,19 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1085",
+      "date": "2026-12-27",
+      "changes": [
+        "Israeli law: the page, the past questions and the practice questions give the same rule, and each explanation says why the other choices do not fit this patient. Eleven practice questions are mended.",
+        "Required articles: 96 practice questions have a clearer explanation, and the page gives today's rule beside the one the exam credited.",
+        "Thirteen more topics are matched, so that the page, the past questions and the practice questions give the same rule: Parkinson Disease, Delirium, Behavioral Symptoms of Dementia, Kidney Diseases, Sleep Disorders, Medication Prescribing, Thyroid Diseases, Heart Failure, Chronic Obstructive Pulmonary Disease, Cerebrovascular Disease, Valvular Heart Disease, Bacterial Pneumonia and Tuberculosis, Hip Fractures. One practice question on Incontinence has a clearer stem.",
+        "Ten Summaries are rewritten in the order you meet the patient: Hypertension, Infection and Antimicrobials, Polymyalgia and Giant Cell Arteritis, Emergency Department Care, Nonpain Symptoms, Nutrition, Homeostasis, Hematologic Malignancies, Coagulation Disorders, Gastrointestinal Malignancies.",
+        "Falls: a new first part says what to do when he has just fallen, also when he takes an anticoagulant.",
+        "Rehabilitation: a line under the stroke part says which artery M1 and M2 really are.",
+        "Two practice questions are mended: the driver with Alzheimer disease who got lost stops driving until he is assessed, and the woman with possible dementia with Lewy bodies does not act out her dreams."
+      ]
+    },
+    {
       "version": "v1084",
       "date": "2026-12-27",
       "changes": [

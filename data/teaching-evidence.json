@@ -126605,12 +126605,6 @@
       "firstSix": "Instruct patients to avoid or minimize",
       "sha256": "752b0475a36561745ae34351af196f97db08640cd53d98bac8ab1a89bf0eacdc"
     },
-    "question/mcq-69719194c4e703036dab54f6/opening@e04b937d222a061244237fa70906c378559f858715811043f54dd4726723dfaa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 868",
-      "firstSix": "Even when patients do acknowledge their",
-      "sha256": "404b34dbeda06c613b1a9ebaa805ba31bff01fcec385b77a74c080e46a280ffc"
-    },
     "question/mcq-69719194c4e703036dab54f6/option/0@65ad718acb326a191f9aba516b44370f4a6600104f9a8bf13a720a1c4f59b2c2": {
       "source": "Hazzard 8e",
       "locator": "p. 868",
@@ -179946,12 +179940,6 @@
       "locator": "p. 1303",
       "firstSix": "Fever leukocytosis and rebound tenderness often",
       "sha256": "9a020d10973df1ec2f248db3877978b5d3092fbea42a5721e23dbc1959b37376"
-    },
-    "question/mcq-98debcd301b2d91929e937da/option/1@547af524c5beb4b98298dd0ea9c9c964a7262e5182551b055217e4ea8fab57c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1362",
-      "firstSix": "It presents with abdominal distension and",
-      "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
     },
     "question/mcq-98debcd301b2d91929e937da/option/1@7c9a615bf1408b9df504abb84b0395168e44030ff4f61c2ab7b9ead2b7985ee2": {
       "source": "Hazzard 8e",
@@ -353278,20 +353266,6 @@
       "firstSix": "There is no theoretical basis for",
       "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
     },
-    "study/59s/sentence/33a5125513eadfa40cba@33a5125513eadfa40cba5bff01bc1678513036b3fbf81b9e0eaf7730479ee814": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "בבדיקתMRI מוח צפויים שינויים איסכמיים כרוניים",
-      "sha256": "a20f4a4d4866a146a28278568eeefd755162b4e4e53566273381dd3d61ed0591",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3448",
-          "firstSix": "The pathophysiologic basis of the disease",
-          "sha256": "37e34f07897483365081b76f3a8190c6124d3970a8512562c2badf2ba0cbad5d"
-        }
-      ]
-    },
     "study/59s/sentence/344c79fad60cc79a5668@344c79fad60cc79a5668b4813e14e3d81aa1c43a04abbd0e0893f06ad92d65c5": {
       "source": "Hazzard 8e",
       "locator": "p. 897",
@@ -354289,20 +354263,6 @@
       "locator": "PDF p. 6",
       "firstSix": "Although evidence of efficacy is lacking",
       "sha256": "0bfcaecf2e5ae6297a0ad47ac438ffe79b26e78c4dfb36f009a8199a1676b2a2"
-    },
-    "study/59s/sentence/9ef49f3e8d389e0c043a@9ef49f3e8d389e0c043a061dc29d730fee2d49eed0656ab4edccd0aede7e4d93": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "בנוזל ספינלי צפויה עליה באמילויד בטא",
-      "sha256": "5ce3a7de8b5a34f6a1dc3f6154818d97c2750ac1e9bda36ec6c3cf4accb75b2b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3477",
-          "firstSix": "Routine spinal fluid examination is generally",
-          "sha256": "23fa24d91c3abc36b69b267cd00b36f634764ac3bd457a534699423dde8f6f5c"
-        }
-      ]
     },
     "study/59s/sentence/9efa0e39354c25b1245f@9efa0e39354c25b1245f3710184f58e5c01af8ca6c170585aa5d37f43b31b424": {
       "source": "Hazzard 8e",
@@ -456343,12 +456303,6 @@
       "firstSix": "While prior childbirths either via vaginal",
       "sha256": "4765de0e4cfe2577f7abab37c2f0bb40845159779f8758e2924e416deba28c91"
     },
-    "question/mcq-8e209a121eb90b127a3a3025/trap@ab76b8853681fef4618215f297fc358295f91fe601d1fe028d88a47be4df55f9": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
     "question/mcq-a77459f28aa5bea68b87e0b9/trap@994a2ffbe504481249ae2ee90ba7876284b24c7987c482b2d35a8d2c867ebb7c": {
       "source": "Hazzard 8e",
       "locator": "p. 700",
@@ -456500,12 +456454,6 @@
           "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
         }
       ]
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/opening@dc440121c5bb7638f4fdd557b70cda742706a9bae6ed2239fd474fb87d27c98b": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
     },
     "question/mcq-a77459f28aa5bea68b87e0b9/trap@f7a73fa80214f906a0cb6d76bd9051f35b2f7ec9284d0a49cf038fd83c7d0b70": {
       "source": "Hazzard 8e",
@@ -473335,20 +473283,6 @@
         }
       ]
     },
-    "question/mcq-0f5980839fdcf9136b86fb63/option/0@b02bcd472261093327223df29e22519ee3b31b431bd9f040d2b927040f980428": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 984",
-          "firstSix": "In the revised schema core features",
-          "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
-        }
-      ]
-    },
     "question/mcq-cd96f9e234e81cf6b90a0ca6/option/2@51d94ba5289b7ea3568478a957b1bef964ba3f2f744cb02bedfceaf5f4dcc8af": {
       "source": "Hazzard 8e",
       "locator": "p. 991",
@@ -481001,26 +480935,6 @@
         }
       ]
     },
-    "question/mcq-e8ba38432f0a33923c977eb3/option/1@66712ba63a4a1e852bd1bb228e2717053269d7571de51a726508f5b1674fa314": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 18",
-      "firstSix": "א20 רפואי לאחר בכל אחד מאלה",
-      "sha256": "116f824de62af276459874a8a339fb8423c17751e2d9b8a6436afe8d37a5e430",
-      "also": [
-        {
-          "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-          "locator": "PDF p. 19",
-          "firstSix": "חלה על המטפל או על המוסד",
-          "sha256": "7928bd7550ee8ffff2a81b563a25a182d2d0e2c8ef7a4a5f2381a083776b32fd"
-        },
-        {
-          "source": "required-reading/9Procedurefortreatingelderly.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "תימסר הודעה לשרותי רווחה בתאום עם",
-          "sha256": "2e881d79d62ce8659a001a55dca9b3146c4f29179710ea7139a78651982db6e1"
-        }
-      ]
-    },
     "question/mcq-6e0a38035542e644273558de/option/1@95f0fa98e5bd15672a4c32b8f6aaf59d2f5e3ad9e7a9bae1aaac50df9ecae651": {
       "source": "law/shnaton-2024.pdf",
       "locator": "p. 35",
@@ -481225,12 +481139,6 @@
         }
       ]
     },
-    "question/mcq-30ca809d5327e7a3f40fa96f/option/2@7ea70937b410941c0a425e4250a9ccd12831fbf6c6add2588fc80138c2c200cc": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
     "question/mcq-265a3f4cda33cedc748cb1e7/trap@9871856a657a561c321a2cfb2d91c9abbc586a2fe8bd756dd40a2d8f70895244": {
       "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
       "locator": "PDF p. 13",
@@ -481300,20 +481208,6 @@
           "locator": "PDF p. 274",
           "firstSix": "בסוף שנת2022 שהו1.8 מבני65 במוסד לטיפול",
           "sha256": "de3bf45f1201a4125e702d99b97bdc7d546dda4288dbf2f1ecedad09a4cdb84e"
-        }
-      ]
-    },
-    "question/mcq-c94fa29e4b2ba5f1c341cbc1/current-practice@f6836b872790e1834cef7fc5e084cc89ac2c83ed1a1bd6e5e89f74f5b676d342": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 51",
-      "firstSix": "כלומר אוכלוסיית בני65 עצמה הזדקנה אף",
-      "sha256": "a81aa752a41a3b7547eaab6c040c98fcd15356e75029fc5f63e45e3a618972f9",
-      "also": [
-        {
-          "source": "guidelines/Brookdale-2018-Elderly-65plus-in-Israel-Facts-and-Figures-Hebrew.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "בשיעור הפריון7 נרשמה מגמה הפוכה עלייה",
-          "sha256": "8cfdf4a2b6e1f7bd68fb5b29a8e0f43f5daa5039616f6ddcfbd140a73c322f94"
         }
       ]
     },
@@ -481573,12 +481467,6 @@
       "firstSix": "על אף האמור בסעיף קטן א",
       "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
     },
-    "question/mcq-09467962fb342d44fd6b55fc/option/2@14284e6521982a0a9728f190f01ac6e6f7fa6642a43427af9cce22d0a30bb02b": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
-      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
-    },
     "question/mcq-347194b95c71c6d4fcbb34f4/option/3@d2b0c6079b6433807bc0b4a043418541b4efe6a9a459cc9ffd79896df50fc82d": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 16",
@@ -481776,12 +481664,6 @@
       "locator": "PDF p. 10",
       "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
       "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
-    },
-    "question/mcq-ab246d8a80dcfd2a5a047994/option/1@b56fea93f273ac95e74bfb21edb0502e06439329f605cc423775ce4c5710fb1b": {
-      "source": "law/ng-0-2-1.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "o פצע בדרגה 3 כיב שטחי",
-      "sha256": "3725c8a782871571cad7834115de9300aed6f472261f13481d98ac36f74dfa60"
     },
     "question/mcq-92187e5ab10d4fe7ecd14771/option/2@58c6c617b8dbe38269a5872c2553848271c34d4d987f510b1d73e19065d65ff3": {
       "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
@@ -482289,12 +482171,6 @@
       "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
       "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
     },
-    "question/mcq-34851c7f12c60ea021445215/option/0@0c0d0c5cbdff92a16c3bdcf679627494da27ead09a016c996b36400f70613f9f": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
-      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
     "question/mcq-ab246d8a80dcfd2a5a047994/option/1@2b3da406dc584712d9a8ed4157d5cb6bd5acad2f04266f7f15f9289fc6cada36": {
       "source": "law/ng-0-2-1.pdf",
       "locator": "PDF p. 3",
@@ -482570,12 +482446,6 @@
           "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4"
         }
       ]
-    },
-    "question/mcq-b68a3e95e9873facb2f5f6cc/option/3@ae5b47969f28c387fc91e618d3a3dcd76ac064748304251c94b2d8d5cf637ae2": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Jהטיפול J Jהשיקומי Jיינתן Jבפועל Jרק",
-      "sha256": "ea7070552ee52aaeadedada15bfdf89945787a98528ef8d3e4d3c2b3e0240539"
     },
     "question/mcq-ecd64ab60c729ac9474151bc/current-practice@2a6a8c80a226ed46a774b26ac78fb171ed815610dc3db7b8299fcfc1ad5544b4": {
       "source": "required-reading/7Temporarydecision.pdf",
@@ -482900,12 +482770,6 @@
       "locator": "PDF p. 32",
       "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
       "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
-    },
-    "question/mcq-f6c1d45922e1027bb5ab4324/option/0@b2e894f8b7f2923eff0e8a41b9f2bb966166c97b060600d8a562929d6c12e6aa": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Jהטיפול J Jהשיקומי Jיינתן Jבפועל Jרק",
-      "sha256": "ea7070552ee52aaeadedada15bfdf89945787a98528ef8d3e4d3c2b3e0240539"
     },
     "question/mcq-ab246d8a80dcfd2a5a047994/option/0@00fc8f7ca967c4d54668824b13b13a860dcdb8f56b6fd8c0457907432a8ffba4": {
       "source": "law/ng-0-2-1.pdf",
@@ -546909,20 +546773,6 @@
         }
       ]
     },
-    "study/58s/row/ecc089dfa89d765ad5a0@5432d539700b38e2713e2e50f46b0e03f384028b84f1940329f861a3b782ee59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 885",
-      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
-      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 887",
-          "firstSix": "LP if unexplained fever",
-          "sha256": "79ab5cc112fb108a7b37e0297a7b709b2a6f4a07c3b3a451d248200224bae092"
-        }
-      ]
-    },
     "question/mcq-84045a58c6dbb9d528a8b641/option/3@28e797f10f76b8c2d0f60acf07e51463e031578d3d06d34a190e2c9cb89d69f5": {
       "source": "Hazzard 8e",
       "locator": "p. 888",
@@ -547646,12 +547496,6 @@
       "locator": "PDF p. 15",
       "firstSix": "2010 1.7.4 If a person with",
       "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37"
-    },
-    "study/58s/row/ecc089dfa89d765ad5a0@0ddf1e2b0ab5baa583c2a8039de4300a0690bc0080d84424b316a24e99ab056e": {
-      "source": "Harrison 22e",
-      "locator": "p. 989",
-      "firstSix": "Antibiotics should be administered before imaging",
-      "sha256": "4f450650d3f582c216d429e6181cd2341889d567f425224634fc48ae08303675"
     },
     "study/58s/row/65900c130d3b889731c0@1a7dbbbce553d5ac2039884be8ad392f618a1da3cabd9ee7f33d29bb22444e7e": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -549176,20 +549020,6 @@
       "locator": "p. 883",
       "firstSix": "TABLE 58-2 MEDICATIONS ASSOCIATED WITH INDUCING",
       "sha256": "02da3851af7ec63df422baaad27b0ce5b8060b890c6c061f28dd26d1d9430630"
-    },
-    "study/58s/row/ecc089dfa89d765ad5a0@eae052f970971667ff5ae68f3ba579da13cd75d93f93af1230325568f30a21d6": {
-      "source": "guidelines/NICE-NG240-2024-meningitis-recommendations.html",
-      "locator": "section: 1.4.11",
-      "firstSix": "Treat and stabilise any of the",
-      "sha256": "c43693c7da607855e078385e0b0743e2a54124ff152dd337ae2f4501fe1d6ae3",
-      "also": [
-        {
-          "source": "guidelines/PMC12283145-severe-bleeding-anticoagulation-2025-fulltext.xml",
-          "locator": "section: Warfarin",
-          "firstSix": "Urgent warfarin reversal involves restoring the",
-          "sha256": "c93cd6780285812f41f3777cbad23bfe2ee882ca26c016bd6045aadaf2f3163b"
-        }
-      ]
     },
     "question/mcq-bee7c1523d9a4643959ac4bc/option/2@0ea9b11df436088ec6be21286b0ba9a6c603588b32c8ec2eeaa4268dc6766f06": {
       "source": "Hazzard 8e",
@@ -577950,6 +577780,174 @@
           "sha256": "ad75fd55fd3e4d9b4e7b7b603101566ea7f03ff6d9091518e2731d9dd3fdc9bd"
         }
       ]
+    },
+    "question/mcq-98debcd301b2d91929e937da/option/1@5d3b8023864e038e1e186443ab08c35bc12474b0fa7fa0e6f1afcdac16b827f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "It presents with abdominal distension and",
+      "sha256": "67d6e78d7c3fbef5cd27d56282d1ce42f89a60e593e1cbf07c043e7bf0326b8c"
+    },
+    "study/43s/sentence/109da1f62341e28f9ea5@109da1f62341e28f9ea5e71b8b86f3a8c2725947c75f645be1b2970d25c9e2e6": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.13",
+      "firstSix": "For people who have sustained a",
+      "sha256": "1729829a15c75683960b53f708f587bbfa949fc00904f4facfa27acb5df28a3c"
+    },
+    "study/43s/sentence/fbd3136fa365f94abd09@fbd3136fa365f94abd09cccedc8bdb6f1f10877bc468fd1bcc78476c09ec0b26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "On the other hand, certain conditions",
+      "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
+    },
+    "study/55s/sentence/3fa7711d5d4ef426982a@3fa7711d5d4ef426982acb6f2634c1aec7e25375b4bfd429ef8185a248c6b6e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3429",
+      "firstSix": "The proximal MCA (M1 segment) gives",
+      "sha256": "992852906a5744a84da4e9ccb452c7bac721a4213ed8aaeb1a9027036cf406ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3429",
+          "firstSix": "In the sylvian fissure, the MCA",
+          "sha256": "5675ee5cd9c64faa67148c135cfab34e0bccd64517ab948e785dbccf5d2848c7"
+        }
+      ]
+    },
+    "study/55s/sentence/6cd70c0ea2f40470625d@6cd70c0ea2f40470625d34858c8c5611363507ea3aca7544d8f32cd7b993d9e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3429",
+      "firstSix": "The proximal MCA (M1 segment) gives",
+      "sha256": "992852906a5744a84da4e9ccb452c7bac721a4213ed8aaeb1a9027036cf406ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3429",
+          "firstSix": "In the sylvian fissure, the MCA",
+          "sha256": "5675ee5cd9c64faa67148c135cfab34e0bccd64517ab948e785dbccf5d2848c7"
+        }
+      ]
+    },
+    "study/55s/sentence/e971306bfa91b5f0f1c1@e971306bfa91b5f0f1c12f9a5d1893472d7da1f1102ab5faf56396371d8ce85b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "When the stem of the MCA",
+      "sha256": "653dae90e94236c1b1c1809c3717f8d0866778ba71c68aa13ea06833592f01a6"
+    },
+    "study/59s/sentence/18148fc67475ddf437c5@18148fc67475ddf437c5cb33dfe645a4bbb39523a32f2e591748ee12e29ac7a1": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בבדיקתMRI מוח צפויים שינויים איסכמיים כרוניים",
+      "sha256": "a20f4a4d4866a146a28278568eeefd755162b4e4e53566273381dd3d61ed0591",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3448",
+          "firstSix": "The pathophysiologic basis of the disease",
+          "sha256": "37e34f07897483365081b76f3a8190c6124d3970a8512562c2badf2ba0cbad5d"
+        }
+      ]
+    },
+    "study/59s/sentence/5ab59d6430d9601068b3@5ab59d6430d9601068b35c3d9c878fa4ca73d1c4f2db4af9b7ebfa7f066844b0": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בנוזל ספינלי צפויה עליה באמילויד בטא",
+      "sha256": "5ce3a7de8b5a34f6a1dc3f6154818d97c2750ac1e9bda36ec6c3cf4accb75b2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3477",
+          "firstSix": "Routine spinal fluid examination is generally",
+          "sha256": "23fa24d91c3abc36b69b267cd00b36f634764ac3bd457a534699423dde8f6f5c"
+        }
+      ]
+    },
+    "study/59s/sentence/dac31ecdbf48705a873d@dac31ecdbf48705a873d69d910d0464edafb544df2646c1dab199147d4c535c8": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בנוזל ספינלי צפויה עליה באמילויד בטא",
+      "sha256": "5ce3a7de8b5a34f6a1dc3f6154818d97c2750ac1e9bda36ec6c3cf4accb75b2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3477",
+          "firstSix": "Routine spinal fluid examination is generally",
+          "sha256": "23fa24d91c3abc36b69b267cd00b36f634764ac3bd457a534699423dde8f6f5c"
+        }
+      ]
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/0@36b1bb901938698ba749b052d6f06b7b51bec17f542b233253e984f5e34b8455": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 ■ MCKEITH CRITERIA FOR",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "In the revised schema, core features",
+          "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
+        }
+      ]
+    },
+    "question/mcq-69719194c4e703036dab54f6/opening@04294393579d6dcd883b29e7419ec9f978bd18d3dd16d5a40eaf383d4750f955": {
+      "source": "Hazzard 8e",
+      "locator": "p. 868",
+      "firstSix": "Again, providing the patient's caregivers with",
+      "sha256": "5e57df78e94c678c0b5aa90eb149bb1d6d3ed68c1c89f32f519b088ce8d81251"
+    },
+    "question/mcq-69719194c4e703036dab54f6/opening@682969a0d9da5115f01ac0b2c7ef2de1ce074bfe9dfdcfd23cf992eed581e852": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 868",
+          "firstSix": "Even when patients do acknowledge their",
+          "sha256": "404b34dbeda06c613b1a9ebaa805ba31bff01fcec385b77a74c080e46a280ffc"
+        }
+      ]
+    },
+    "study/58s/row/408befcda3f02f94cf64@0ddf1e2b0ab5baa583c2a8039de4300a0690bc0080d84424b316a24e99ab056e": {
+      "source": "Harrison 22e",
+      "locator": "p. 989",
+      "firstSix": "Antibiotics should be administered before imaging",
+      "sha256": "4f450650d3f582c216d429e6181cd2341889d567f425224634fc48ae08303675"
+    },
+    "study/58s/row/408befcda3f02f94cf64@5432d539700b38e2713e2e50f46b0e03f384028b84f1940329f861a3b782ee59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "Lumbar puncture with cerebrospinal fluid examination",
+      "sha256": "1680ef2a0cb801b0d9c80b1e272b721ce9e33fe67fc96efe2c2984a7c0aad6ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 887",
+          "firstSix": "LP if unexplained fever",
+          "sha256": "79ab5cc112fb108a7b37e0297a7b709b2a6f4a07c3b3a451d248200224bae092"
+        }
+      ]
+    },
+    "study/58s/row/408befcda3f02f94cf64@d077bb2491ec045ca6c8d68137798e3b883beed1a16a191c5c1d95807f75e971": {
+      "source": "guidelines/NICE-NG240-2024-meningitis-recommendations.html",
+      "locator": "section: 1.4.11",
+      "firstSix": "Treat and stabilise any of the",
+      "sha256": "c43693c7da607855e078385e0b0743e2a54124ff152dd337ae2f4501fe1d6ae3",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG240-2024-meningitis-recommendations.html",
+          "locator": "section: 1.4.9",
+          "firstSix": "Perform the lumbar puncture before starting",
+          "sha256": "e710c0744cc9f6142a6dda0f60de709af94dbdc60708128928df6326612933be"
+        },
+        {
+          "source": "guidelines/PMC12283145-severe-bleeding-anticoagulation-2025-fulltext.xml",
+          "locator": "section: Warfarin",
+          "firstSix": "Urgent warfarin reversal involves restoring the",
+          "sha256": "c93cd6780285812f41f3777cbad23bfe2ee882ca26c016bd6045aadaf2f3163b"
+        }
+      ]
     }
   },
   "corrections": {
@@ -580603,7 +580601,7 @@
     },
     "question/mcq-00328cccff9f7e5739ad1743": {
       "issue": "law-2612/st98/mcq-00328cccff9f7e5739ad1743",
-      "change": "d070ab51bf18490215cb02f8eea0d167d7d2922a033209b60918383beccec8d6"
+      "change": "f1967f8848cc9cc834250b39fdb6ae82954e89b7bcd40ae9753ccca55a6cf204"
     },
     "question/mcq-0033764316dfbbfec8fafcb2": {
       "issue": "lost-facts-2612/mcq-0033764316dfbbfec8fafcb2",
@@ -580798,7 +580796,7 @@
       "change": "c13dc4fcfa04f0242221fce2433fd933379e48560faee61c659893ebf53a1c42"
     },
     "question/mcq-01cdc59c55369cf2a42ea5c5": {
-      "issue": "t1-2612/s47b/mcq-01cdc59c55369cf2a42ea5c5",
+      "issue": "t1-2612/s47/mcq-01cdc59c55369cf2a42ea5c5",
       "change": "069079159e1e3ccf6026b5976721b241fbb3907fd17d94e517088fcc3b39cf5b"
     },
     "question/mcq-01e5bcbd23cbdd830e31b724": {
@@ -581651,7 +581649,7 @@
     },
     "question/mcq-09467962fb342d44fd6b55fc": {
       "issue": "law-2612/slaw3/mcq-09467962fb342d44fd6b55fc",
-      "change": "9e28c9136f4af783dd8c6dc5dddf3ce7d89d279f663ab59e2b74a28eda772ef7"
+      "change": "c99d7ce96a32193033dce7ba8bec80e38ba55a484a8583ba0eee987bf7e1c86e"
     },
     "question/mcq-0947b48e79a07efcdf863ce7": {
       "issue": "leftovers-2412/mcq-0947b48e79a07efcdf863ce7",
@@ -582143,7 +582141,7 @@
     },
     "question/mcq-0d89a920015148db0dbaa4e4": {
       "issue": "t4-2612/s76/mcq-0d89a920015148db0dbaa4e4",
-      "change": "63a876fc4132b7856e646efb06bf34d90485afaac4ab284ab25eff9613b2a5c2"
+      "change": "d64d023021d610a6d83ff0923bb88aceb6dbf2e3615746929b5527674fa4c7e3"
     },
     "question/mcq-0d90e2fabfce03a264839cb0": {
       "issue": "explanation-contrast",
@@ -582327,7 +582325,7 @@
     },
     "question/mcq-0f5980839fdcf9136b86fb63": {
       "issue": "t2-2612/s63/mcq-0f5980839fdcf9136b86fb63",
-      "change": "5b69dcbbb9023205af3e22b76de282327f2c037c48a79e6655f44b4c640695f5"
+      "change": "3531aa402ad7cca45d02da6062cb21ad8547cc230946dcd1299ef857cb54ba88"
     },
     "question/mcq-0f5bf3163ae7ca048878ab63": {
       "issue": "explanation-contrast",
@@ -582934,7 +582932,7 @@
       "change": "4132f8cd3903f784ad2064a5858dd51be3ba3889fd2bcadbaedad4173fe7f1fd"
     },
     "question/mcq-1491a19270cfe5e385a4c663": {
-      "issue": "law-2612/slaw3/mcq-1491a19270cfe5e385a4c663",
+      "issue": "law-2612/slaw2/mcq-1491a19270cfe5e385a4c663",
       "change": "1afc51c0980a29c5cb28f1ec25b47aacc36ca98e02d188b13ba05c2e13b40898"
     },
     "question/mcq-14a74b272deb47e84ad4ed44": {
@@ -583234,7 +583232,7 @@
       "change": "85f7276efb5afdafbb9320a53ec2ef040bb99540b1b9f1bebdff25286a671198"
     },
     "question/mcq-180704b480f1812b1672abc2": {
-      "issue": "law-2612/slaw3/mcq-180704b480f1812b1672abc2",
+      "issue": "law-2612/slaw2/mcq-180704b480f1812b1672abc2",
       "change": "3af5c745cdf24f2c49e6f476a2e52bff6de1dc45ece05dc6eb2c36d00c5f3468"
     },
     "question/mcq-18092a3abbfdda5f808f7057": {
@@ -583587,7 +583585,7 @@
     },
     "question/mcq-1bb58ede597bcaa0792a5057": {
       "issue": "t4-2612/s62/mcq-1bb58ede597bcaa0792a5057",
-      "change": "94bf62a3ac4b394e5d1e0b4fbf896844102eb3b16bed7a7414ef784af990aef6"
+      "change": "1643080734cca638f33c0aae4e6acbb0a88ac61cae81a58a02e298281e80b0be"
     },
     "question/mcq-1bbe7663ed422d20fc60e429": {
       "issue": "LW002",
@@ -584107,7 +584105,7 @@
     },
     "question/mcq-1ff278efd95ccc0352e8fb76": {
       "issue": "law-2612/slaw3/mcq-1ff278efd95ccc0352e8fb76",
-      "change": "003c7b2c48d19a098ca9e754e2294ead5fae27aa80354874aebc4a01d3ec2afa"
+      "change": "b248a040b26afbaca3d7468f39e002bb425b9c4e3e7441bbaffb0a6f5316445e"
     },
     "question/mcq-200f8271168f1ad2caf96ecd": {
       "issue": "parked-unchecked-16.12.2026",
@@ -584614,7 +584612,7 @@
       "change": "9f8d8c387dd40bf51a9f742c1ef6dcfc5513bfd1cd8e226f1ee3565f93821038"
     },
     "question/mcq-2420c29631c2ef60e0dcfac5": {
-      "issue": "law-2612/slaw3/mcq-2420c29631c2ef60e0dcfac5",
+      "issue": "law-2612/slaw2/mcq-2420c29631c2ef60e0dcfac5",
       "change": "16f639c68b6e29f8058ed2a20ad5db58af199c6e57d75e45f250921a5e1d60e7"
     },
     "question/mcq-2423d6b9a2333827a32b768a": {
@@ -584818,7 +584816,7 @@
       "change": "ee6b7e1fa40e25a7172f06e35ce49382112555d8deda6ab11f911a9d347c6249"
     },
     "question/mcq-265a3f4cda33cedc748cb1e7": {
-      "issue": "law-2612/slaw3/mcq-265a3f4cda33cedc748cb1e7",
+      "issue": "law-2612/slaw2/mcq-265a3f4cda33cedc748cb1e7",
       "change": "853065d313e6d8d4adc88138d69b188f1600c4f1636b16b0a6cc43c05d5c8ef1"
     },
     "question/mcq-266010b4282eb26c3746598a": {
@@ -585439,7 +585437,7 @@
     },
     "question/mcq-2c223c2f36036e7414b416d7": {
       "issue": "law-2612/slaw3/mcq-2c223c2f36036e7414b416d7",
-      "change": "d27724317a10a1e326ee996800af0ebbd6e89ae83cfa271e451e154666579ece"
+      "change": "4603b02726abbb41d7695cb8db496eac054106a7a75a5dbcc8bad8d87a40ee29"
     },
     "question/mcq-2c22c80a233016c4f24d036a": {
       "issue": "approved-surplus-mcq-2c22c80a233016c4f24d036a",
@@ -585819,7 +585817,7 @@
     },
     "question/mcq-2f6b9ac1952da0a7c857e26d": {
       "issue": "past-2612/starticles/mcq-2f6b9ac1952da0a7c857e26d",
-      "change": "bdee872c4f8c98cfab848fe8b8c8f49269e3a9ac66a8d941d49cedb04525b845"
+      "change": "9abacc9af43c166228f4fc8efa302bfcb5ac8b09e5e8e4808fa8e61677534c89"
     },
     "question/mcq-2f6ffa80d86c448b2da1f9bf": {
       "change": "f50c47494c6d79dc3ef49d84c0a82af9a47e8dfbf9692c2681ab6412a12c13c8",
@@ -585951,7 +585949,7 @@
     },
     "question/mcq-30ca809d5327e7a3f40fa96f": {
       "issue": "law-2612/slaw3/mcq-30ca809d5327e7a3f40fa96f",
-      "change": "baa0bcde9172c8eb6169a06614667f9ae1eb87f38f937ec0cb5e0e7dbc6972bd"
+      "change": "1687cb24bd9661ae10a97ec1524c3f607d140d17348af5e36dd7d750bdf55bbb"
     },
     "question/mcq-30d222e604f14f9fad784550": {
       "issue": "parked-unchecked-16.12.2026",
@@ -586342,7 +586340,7 @@
       "change": "7dd67c3577b9f509879f73c7fe60cd2d94e7b0fcaf2f69368c87a98478b838f8"
     },
     "question/mcq-3452f8f6cfd764cc9e8162f6": {
-      "issue": "t1-2612/s47b/mcq-3452f8f6cfd764cc9e8162f6",
+      "issue": "t1-2612/s47/mcq-3452f8f6cfd764cc9e8162f6",
       "change": "83375cd1bd73b4fd5816cdd0e44a7f7c3927137d4ad3967a71475d02bee842a2"
     },
     "question/mcq-34555027cbb77fa331778a7c": {
@@ -586374,12 +586372,12 @@
       "change": "371c8f1d941825d6827231fcfe6988841694be43de2542f2a27b0c44b2209c44"
     },
     "question/mcq-347194b95c71c6d4fcbb34f4": {
-      "issue": "law-2612/slaw3/mcq-347194b95c71c6d4fcbb34f4",
+      "issue": "law-2612/slaw2/mcq-347194b95c71c6d4fcbb34f4",
       "change": "5dd0cb78e8f92be0ebd32b96e98fce9aff7115ae606a0da4e066c6206e1b4319"
     },
     "question/mcq-34851c7f12c60ea021445215": {
       "issue": "law-2612/slaw3/mcq-34851c7f12c60ea021445215",
-      "change": "3917a4fa48ff40a96559f303d789d01700aad4d88b9fa71349c2465f0afcfb4c"
+      "change": "280e4fec066cdbbdd013bec2717f78b7d3cd5c43003e0fee15b5753fddb3c237"
     },
     "question/mcq-348866d453c07503db9bd9e7": {
       "issue": "explanation-contrast",
@@ -587695,7 +587693,7 @@
     },
     "question/mcq-41376431596728325bddf7b8": {
       "issue": "past-2612/st61/mcq-41376431596728325bddf7b8",
-      "change": "47714a54adb5766595cc61326ecdf3ca3a54b4de4b1c7607c37df5c6afdb7de2"
+      "change": "f91b55d3d6d74b84b20258276c5474eca96f07a8d2168d8640bf36fac9cb8095"
     },
     "question/mcq-413d3e0dbdfd7b412154d731": {
       "issue": "explanation-contrast",
@@ -587838,7 +587836,7 @@
       "change": "bdfe21984af57cd4aa17d7e229253423a57d8b7cdbdf90f5a0b964a52df68343"
     },
     "question/mcq-426f4be5da0b79e0f434eeba": {
-      "issue": "t1-2612/s47b/mcq-426f4be5da0b79e0f434eeba",
+      "issue": "t1-2612/s47/mcq-426f4be5da0b79e0f434eeba",
       "change": "ace33ee7dff60c18fe4bff1db844b068a18a740418b07ab452d614156685f462"
     },
     "question/mcq-4271c5ffacb53f38c3b5f4a0": {
@@ -588374,7 +588372,7 @@
       "change": "f5d2a04abaadc82877b83a7c2f1cbe5b1cf52f8f3f7e58390a7ec5171cab2ba3"
     },
     "question/mcq-46770db589a259ce0b35d4b0": {
-      "issue": "law-2612/slaw3/mcq-46770db589a259ce0b35d4b0",
+      "issue": "law-2612/slaw2/mcq-46770db589a259ce0b35d4b0",
       "change": "7be368a635490cb0591f5da494e65ffd8200758b31c3e807d4c70f286bd04998"
     },
     "question/mcq-4698b9059adfd46dcf54bd26": {
@@ -589207,7 +589205,7 @@
     },
     "question/mcq-4ea763ce281881b338490628": {
       "issue": "t4-2612/s75/mcq-4ea763ce281881b338490628",
-      "change": "c45efd1241757b3bff6626cabde8734cdefedff5f7536b02b4ac2350ff55bb54"
+      "change": "81bfedb4fa05d293e2511875b954f45d6f9b11ea079a6fecd47c859bcf8d281e"
     },
     "question/mcq-4eab4fd317b760c7aca0785e": {
       "issue": "explanation-contrast",
@@ -589266,7 +589264,7 @@
       "change": "ecdf394f6f2f219969971c5ba0c6f0db97e25b595d8bf36efdd9b60b2eebccd7"
     },
     "question/mcq-4f69e7c2f0d4c3517a8f1e6b": {
-      "issue": "law-2612/slaw3/mcq-4f69e7c2f0d4c3517a8f1e6b",
+      "issue": "law-2612/slaw2/mcq-4f69e7c2f0d4c3517a8f1e6b",
       "change": "de4f7c1bf0cc4348a16025d68c0dac630d5cfcd2b23102c44b66ee56d20df079"
     },
     "question/mcq-4f72edde12c83ecaea816428": {
@@ -589674,7 +589672,7 @@
       "change": "a1caf9feed62b2b78e0e2cc57884ac135685e5dbad85948bc7bf33ec7dcbaff3"
     },
     "question/mcq-53129c84f608ac807da5bc14": {
-      "issue": "law-2612/slaw3/mcq-53129c84f608ac807da5bc14",
+      "issue": "law-2612/slaw2/mcq-53129c84f608ac807da5bc14",
       "change": "4077c22d1408af92be8f191315ad04adc2e5f952aaabfe145d0ce6b7fe5e9e97"
     },
     "question/mcq-5316c5d3bae989b166a7a544": {
@@ -590343,7 +590341,7 @@
     },
     "question/mcq-584efd4ae05bbe5c48d0409f": {
       "issue": "law-2612/slaw3/mcq-584efd4ae05bbe5c48d0409f",
-      "change": "8916264dcd8c34e486fcfee79a08849b3010f6ac80249a34d92a19f42656047c"
+      "change": "092a676dc886b8ae67cff8f8545fd4f089376a214e4f4f0928f4e2793ba924f7"
     },
     "question/mcq-585dce5f558f15f19ec19ad6": {
       "issue": "parked-unchecked-16.12.2026",
@@ -590415,7 +590413,7 @@
     },
     "question/mcq-58f7e2764b4e6b0cc59969a0": {
       "issue": "law-2612/st98/mcq-58f7e2764b4e6b0cc59969a0",
-      "change": "e3afd174e4a9fc74014a398dc620f5e38fae0cbd4669cb2512dfb473d450d392"
+      "change": "6f9646ea070383bab47486742a89fe4ba0363efcde26bb0d12d390043f0dcc41"
     },
     "question/mcq-5909d72ba09fd82ecc293248": {
       "issue": "parked-unchecked-16.12.2026",
@@ -590587,7 +590585,7 @@
     },
     "question/mcq-5ad0bdc999886ea23dd577f8": {
       "issue": "law-2612/slaw3/mcq-5ad0bdc999886ea23dd577f8",
-      "change": "6080f13c4cd91a10dc4888e0a8df30e1b1606299d18dc65cd06ab3979e4c06e8"
+      "change": "1b8065d15e93e09bcd773f00b7320bbbea32bf7b83daa6cea637dbeb6b505c86"
     },
     "question/mcq-5adaca1e9fbc2bcc6b2f9a64": {
       "change": "8eb7c7675e96a795d9cf1664acd65c52a8c0554b205c1e3a93188e63724a8467",
@@ -590638,7 +590636,7 @@
       "change": "385f0e1611c91deee9f5217a93335e634931c445c853048fcea806fde17ead69"
     },
     "question/mcq-5b275bc867b8a347d10f1fe4": {
-      "issue": "t1-2612/s47b/mcq-5b275bc867b8a347d10f1fe4",
+      "issue": "t1-2612/s47/mcq-5b275bc867b8a347d10f1fe4",
       "change": "be3823ce2ecf455bb47d17417f7e0388220b7b33614425b2b86593ee08e7b3dc"
     },
     "question/mcq-5b2ba402fe98c73372ba1cd2": {
@@ -591342,7 +591340,7 @@
       "change": "80b53e2f727acf2894a9bf884886be26abaecbde6c680af9f29f8e2f33358ece"
     },
     "question/mcq-61c8511a2a9924fa6177eb13": {
-      "issue": "t1-2612/s47b/mcq-61c8511a2a9924fa6177eb13",
+      "issue": "t1-2612/s47/mcq-61c8511a2a9924fa6177eb13",
       "change": "54638caf0625b1d1e12b6ed03556ad9348d9ca4a4849e54befd1d42ea1506faf"
     },
     "question/mcq-61d765bd35176cb394ea1d4c": {
@@ -591511,7 +591509,7 @@
     },
     "question/mcq-632ba530eb4611e16d60adfe": {
       "issue": "law-2612/slaw3/mcq-632ba530eb4611e16d60adfe",
-      "change": "26580e3958b88b7a9de7ffba7e6cd01ad59236fdc7251927460f28d08ef8893f"
+      "change": "53d6c31f48ae458fdd1dfbc68960a2c93bbc2694384e2b9505206d6981862cce"
     },
     "question/mcq-6334045bcaf8296d2a9bfc3f": {
       "issue": "rewrite-17/continuity-and-home-care",
@@ -591610,7 +591608,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-64017e896e68192670a11fe2": {
-      "issue": "law-2612/slaw3/mcq-64017e896e68192670a11fe2",
+      "issue": "law-2612/slaw2/mcq-64017e896e68192670a11fe2",
       "change": "c89cbea0b9c7f48b0f6166e2e7b485510cf748fdef373f29adea261fd47390cf"
     },
     "question/mcq-64093ba091c33962019fbf0d": {
@@ -592163,7 +592161,7 @@
     },
     "question/mcq-69719194c4e703036dab54f6": {
       "issue": "t2-2612/s57/mcq-69719194c4e703036dab54f6",
-      "change": "f7bc29f31869d8b5f1e7e88654c7e1ec56101d90d5df6b18a15ba72862bcf6e5"
+      "change": "99293bc6e79004b1df12985aed19a848138d883e3623cfe841bfa2c68206b0d3"
     },
     "question/mcq-697f53771064687e448aa41a": {
       "change": "d605c83e9724e2ee6fccb15844f408de36f87e2a73fefd17c3cfef5e7f0b9982",
@@ -592394,7 +592392,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6bdf0a9ecbc4429ad722fe0c": {
-      "issue": "law-2612/slaw3/mcq-6bdf0a9ecbc4429ad722fe0c",
+      "issue": "law-2612/slaw2/mcq-6bdf0a9ecbc4429ad722fe0c",
       "change": "16de44446e337c55591eb0f7af9c1bd9296e510b7527da506df06fefd48a6171"
     },
     "question/mcq-6be0a8f68c679f087329fc61": {
@@ -592634,7 +592632,7 @@
       "change": "45d08785e70022df1161632326ba306d33681f6b189110f2d1f9490e3774aa70"
     },
     "question/mcq-6e0a38035542e644273558de": {
-      "issue": "law-2612/slaw3/mcq-6e0a38035542e644273558de",
+      "issue": "law-2612/slaw2/mcq-6e0a38035542e644273558de",
       "change": "f2e4f795487a12168623c1c3c2e62c748126abe82dae167d2b8812a73a6ae6ab"
     },
     "question/mcq-6e143cb30a2a136307230c2d": {
@@ -592790,7 +592788,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6f21fad051c4bdf45e220b18": {
-      "issue": "law-2612/slaw3/mcq-6f21fad051c4bdf45e220b18",
+      "issue": "law-2612/slaw2/mcq-6f21fad051c4bdf45e220b18",
       "change": "8b5834b7f288c1ce62cd7801c358bf926bd6f7e9ceabf61b0078bfef9d1bcf3d"
     },
     "question/mcq-6f26d4d5add36217683324a6": {
@@ -592847,7 +592845,7 @@
     },
     "question/mcq-6f77bd6676cba9c546ea44c7": {
       "issue": "law-2612/slaw3/mcq-6f77bd6676cba9c546ea44c7",
-      "change": "a3d6fd9fadea237e980a5e7437f7d4a3743122ad255121a1174e9e50d28f19b0"
+      "change": "8145d7ee2f21413d32fd5424c42da8317c43aecf82ff79cecf36ed3c954322a4"
     },
     "question/mcq-6f8298b7188075aee7c42d7b": {
       "change": "191773da5331683e899079904feadb8fa22391c5ad8e3573e2e54d59eb571cf7",
@@ -593370,7 +593368,7 @@
       "change": "72be2804b94de519eb9e9f7ac99b2d0826d1c0943c064cb35285ca76c0fb5129"
     },
     "question/mcq-7425037b62dd263eb00a7790": {
-      "issue": "law-2612/slaw3/mcq-7425037b62dd263eb00a7790",
+      "issue": "law-2612/slaw2/mcq-7425037b62dd263eb00a7790",
       "change": "23211f3ca6c0a2521e37dd796d0b04a8eba5f1f7b8e0cd0183efc90bba10b252"
     },
     "question/mcq-7429de155600329a3c637350": {
@@ -593387,7 +593385,7 @@
     },
     "question/mcq-74628953771900ca63df669a": {
       "issue": "past-2612/starticles/mcq-74628953771900ca63df669a",
-      "change": "25c7046ece6653b7bad0ff92af39c97b0701880db642e7c7004e4e6b65246785"
+      "change": "8bd08faf162d69e100f823040734f6bc0b456d11b6aed317f69f9dbb4be350e0"
     },
     "question/mcq-74b185472004547706f2ca4d": {
       "issue": "explanation-contrast",
@@ -594190,7 +594188,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-7bd5c333fb742a1192c41f33": {
-      "issue": "law-2612/slaw3/mcq-7bd5c333fb742a1192c41f33",
+      "issue": "law-2612/slaw2/mcq-7bd5c333fb742a1192c41f33",
       "change": "93dd89cac23696c06f579e7e4b4a027e64f52d9b19f18210ad1b6ce036a9c6b3"
     },
     "question/mcq-7bd72047163aac5d9879301c": {
@@ -594226,7 +594224,7 @@
       "change": "1d0ce3a12b5c6df29eb73357dbe463a9cde75822f996996593222bd9d740f0b8"
     },
     "question/mcq-7c2dad0adf8d1917ff506524": {
-      "issue": "t1-2612/s47b/mcq-7c2dad0adf8d1917ff506524",
+      "issue": "t1-2612/s47/mcq-7c2dad0adf8d1917ff506524",
       "change": "6a8d923d810b08473d13b8b2b50e8941106018dcf40f6513cde3f91ee84f2805"
     },
     "question/mcq-7c30267a9c9e3b7125ff3690": {
@@ -594250,7 +594248,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-7c7246cbe128d6b450a2a858": {
-      "issue": "t1-2612/s47b/mcq-7c7246cbe128d6b450a2a858",
+      "issue": "t1-2612/s47/mcq-7c7246cbe128d6b450a2a858",
       "change": "176bc841f79384a3548af16a32fdf5e74894d215c5bf778f2bfa7d876f91444c"
     },
     "question/mcq-7c772cf687bd9546bc0448a3": {
@@ -594610,7 +594608,7 @@
       "change": "0e3e17636e21020882fe1341ba22e7926000faa983f2487aece161b3d36f3b03"
     },
     "question/mcq-7fdc07afc2be6fd590641b66": {
-      "issue": "t1-2612/s47b/mcq-7fdc07afc2be6fd590641b66",
+      "issue": "t1-2612/s47/mcq-7fdc07afc2be6fd590641b66",
       "change": "1ea8273625df311aef4939f2ebc63c10b404c0e66d2685853e80c01be4303b2e"
     },
     "question/mcq-7ff5e87e900c75388d3c70d9": {
@@ -595935,7 +595933,7 @@
     },
     "question/mcq-8ceb825522dee040d6bc0a79": {
       "issue": "law-2612/slaw3/mcq-8ceb825522dee040d6bc0a79",
-      "change": "92619ae9f3377cfbe205ad322715f300a3ecd56c33cbeb9b75d9526c4e98c77d"
+      "change": "c323b000f26e321b7908101706f630720d761f25f36b84d96d38f92a2cb272d8"
     },
     "question/mcq-8cee10b8506b4b71e789a92f": {
       "issue": "C30",
@@ -596075,7 +596073,7 @@
     },
     "question/mcq-8e209a121eb90b127a3a3025": {
       "issue": "t1-2612/s47b/mcq-8e209a121eb90b127a3a3025",
-      "change": "e3aa025cdcd921a83012031c476facfb6cb7675f6cae63cdcf7cd9be1eb421a0"
+      "change": "680a19946ceb884a52bb3189f6e52f79fd936acd5edbb03937f58f1992f7135d"
     },
     "question/mcq-8e246efc229d1fc7fcf4b861": {
       "change": "354f80181ad0132855df63bb4ec8c7f974d434e92f8f5654a124b64dfae09030",
@@ -596174,7 +596172,7 @@
       "change": "06558c5802007ef68aede20e8e6bf9e72d5dda0b817267d27232b4306daec42f"
     },
     "question/mcq-8ef998b3c87a0ca6df11d3e1": {
-      "issue": "t1-2612/s47b/mcq-8ef998b3c87a0ca6df11d3e1",
+      "issue": "t1-2612/s47/mcq-8ef998b3c87a0ca6df11d3e1",
       "change": "a972d58f8eb1eb60bf38ef167c26e670f6904613373c8f7332c2923c9a2d529e"
     },
     "question/mcq-8f17dcaf82076af1d15cd089": {
@@ -596427,7 +596425,7 @@
     },
     "question/mcq-914ae4da60a23fa3609f9656": {
       "issue": "law-2612/slaw3/mcq-914ae4da60a23fa3609f9656",
-      "change": "6a8b677c03f0ff838ad0685e5c7902502794a6f514f822f99abeadc0d57227a7"
+      "change": "c10e3a811cde4d618a2291488cdd618627dc16da3deb909fc2a021be7d973558"
     },
     "question/mcq-914b9824d5bc55319d1431a0": {
       "issue": "parked-unchecked-16.12.2026",
@@ -596454,7 +596452,7 @@
       "change": "0a12937dee3cadc22db7d45e0b3cb64114fc61a2b55d06ff89f83258fd98b6f1"
     },
     "question/mcq-91774f31cea353009ae41738": {
-      "issue": "t1-2612/s47b/mcq-91774f31cea353009ae41738",
+      "issue": "t1-2612/s47/mcq-91774f31cea353009ae41738",
       "change": "7682bab7952aac658a5abcaf2b6e585aff21213e2b3bba87b514a1f2630b7b1f"
     },
     "question/mcq-917cb670b6d0ac659bd96143": {
@@ -596502,7 +596500,7 @@
       "change": "7da4140b0f299cf6ab67383ec58ffaa9b55a4c2293f4d1848fb0ead1cafeea0a"
     },
     "question/mcq-92187e5ab10d4fe7ecd14771": {
-      "issue": "law-2612/slaw3/mcq-92187e5ab10d4fe7ecd14771",
+      "issue": "law-2612/slaw2/mcq-92187e5ab10d4fe7ecd14771",
       "change": "12e3ef6a312193e58503233b3ec76f6c23189fd3fda184388341a90d926975d4"
     },
     "question/mcq-923d2ebf3ddbd5998c170229": {
@@ -596614,7 +596612,7 @@
       "change": "038bcc7ed7c1125b56b406c2d1dcfbc95a173b2561e0f5e851e92d8367a3af10"
     },
     "question/mcq-93174381fd654b82b0cca672": {
-      "issue": "t1-2612/s47b/mcq-93174381fd654b82b0cca672",
+      "issue": "t1-2612/s47/mcq-93174381fd654b82b0cca672",
       "change": "1e57206d5d988d6ba570792e4a15c7730e5b1d7a1bcdb626365f045f9d9e978b"
     },
     "question/mcq-931ef31dad6f26ea675e52e5": {
@@ -596662,7 +596660,7 @@
       "change": "29f2e80e637a733f313295b41c0e75c2951bc14d3be8442941fe4d95632b0e98"
     },
     "question/mcq-9356163afe4cd0cf36ad01a6": {
-      "issue": "law-2612/slaw3/mcq-9356163afe4cd0cf36ad01a6",
+      "issue": "law-2612/slaw2/mcq-9356163afe4cd0cf36ad01a6",
       "change": "1bf9a70006017a769975f1bb1e9c1504819e2d1e6380ce66a8602b2964be558d"
     },
     "question/mcq-9362dd733db7c14016870170": {
@@ -597131,7 +597129,7 @@
     },
     "question/mcq-971cda5e21170c33b0d0b53a": {
       "issue": "law-2612/slaw3/mcq-971cda5e21170c33b0d0b53a",
-      "change": "d45e17cb7c659386014e65eb2591c4c2f0be58950180352cfc1465fb0868c226"
+      "change": "5c10d844a613ab1d942269fe37fb96a249fc181c5d849c88de9913d205474130"
     },
     "question/mcq-9724ab48ce97d30511553d4f": {
       "change": "ac49a3078564b268d499c7227f4f9efc888cfa7942292601550b57adcd8e92ef",
@@ -597263,7 +597261,7 @@
     },
     "question/mcq-984f0179b0c73b772c9fc507": {
       "issue": "law-2612/slaw3/mcq-984f0179b0c73b772c9fc507",
-      "change": "8497fa61a313a680cb77f268b2e86bae4c770c763bfce69da56fb324bef65601"
+      "change": "8005258f8922baf5c0d5e16657bda95c64a77f688d48e327ea8f529515ad2db8"
     },
     "question/mcq-9853121ad146bcdb877b2b19": {
       "issue": "t6-2712/s44/mcq-9853121ad146bcdb877b2b19",
@@ -597303,7 +597301,7 @@
     },
     "question/mcq-98debcd301b2d91929e937da": {
       "issue": "lost-facts-2612/mcq-98debcd301b2d91929e937da",
-      "change": "0c9935260b3a17bcc35997b368590656cd31709b6cb3599bc0f1340e5e357652"
+      "change": "2657b62852a8547c1ff3fed619151346b57dc534615e173a8d94961273d40a18"
     },
     "question/mcq-98df5d0ab5206ceb23dbbfd6": {
       "issue": "approved-surplus-mcq-98df5d0ab5206ceb23dbbfd6",
@@ -598419,7 +598417,7 @@
     },
     "question/mcq-a3f6b4f5ff5afb2040a43458": {
       "issue": "law-2612/slaw3/mcq-a3f6b4f5ff5afb2040a43458",
-      "change": "fbbd943c2dbf1332036a8dd9f4e00b445263e63e00e3f2d8abc347ba95de4272"
+      "change": "7ba94ca3e39168d90b1ec1e877f82fa9ee326b6583672d429b0f606a3c5980e7"
     },
     "question/mcq-a3fc0f589913a9a6bc022cc6": {
       "issue": "law-2612/slaw3/mcq-a3fc0f589913a9a6bc022cc6",
@@ -598642,7 +598640,7 @@
       "change": "6a1dbd12a08b8322f86d470e84a0442db98091b792a9d4de7ca716b8b1580a57"
     },
     "question/mcq-a5af01dd00d786e51c85ce5b": {
-      "issue": "law-2612/slaw3/mcq-a5af01dd00d786e51c85ce5b",
+      "issue": "law-2612/slaw2/mcq-a5af01dd00d786e51c85ce5b",
       "change": "c90c56a223540022e5b3b84d3d499e91a46eb8afdc7d58c4b53c2004224c53e8"
     },
     "question/mcq-a5b5ae007163272b7919d999": {
@@ -598826,7 +598824,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-a77459f28aa5bea68b87e0b9": {
-      "issue": "t1-2612/s47b/mcq-a77459f28aa5bea68b87e0b9",
+      "issue": "t1-2612/s47/mcq-a77459f28aa5bea68b87e0b9",
       "change": "a0052b23d8e7cad0c59dd897d1621d6804cb1d5a963d3a8aa17cd9c117ce713f"
     },
     "question/mcq-a77905de6832eacd158d1d89": {
@@ -599211,7 +599209,7 @@
     },
     "question/mcq-ab246d8a80dcfd2a5a047994": {
       "issue": "law-2612/slaw3/mcq-ab246d8a80dcfd2a5a047994",
-      "change": "a0f3f4f909ac56e313c8bc2a08a5a2d29e604c746db6a3d5d9738fa5af053c0a"
+      "change": "94a11a5d53f844507b1431e23e127df1cf1b6b00c3c27e805677548626deef88"
     },
     "question/mcq-ab31ff6965b36712559c3147": {
       "issue": "explanation-contrast",
@@ -599750,7 +599748,7 @@
       "change": "54e79ef100d3aa817acc0aec348a7be4300679076a411601407baf3cdb49f7c6"
     },
     "question/mcq-b057a2ce63d661c48b469edf": {
-      "issue": "law-2612/slaw3/mcq-b057a2ce63d661c48b469edf",
+      "issue": "law-2612/slaw2/mcq-b057a2ce63d661c48b469edf",
       "change": "a6c0e05a6433ca95dbecb4dfa64d6d1a0b3a7658ba03098ee17ac76f958b7a5d"
     },
     "question/mcq-b05da4df5691426eedd44d74": {
@@ -600226,7 +600224,7 @@
       "change": "e053766a3526c00780016022c88fc475a28edf201b1420a48213e8dd989bca26"
     },
     "question/mcq-b548e0a478043a7ca7d21e89": {
-      "issue": "law-2612/slaw3/mcq-b548e0a478043a7ca7d21e89",
+      "issue": "law-2612/slaw2/mcq-b548e0a478043a7ca7d21e89",
       "change": "4bf61c5dc736f5a6da3c766d681c000deee16f91d7629dd21fb677c162af60f3"
     },
     "question/mcq-b553d313d7e492f4d6447c08": {
@@ -600351,7 +600349,7 @@
     },
     "question/mcq-b68a3e95e9873facb2f5f6cc": {
       "issue": "law-2612/slaw3/mcq-b68a3e95e9873facb2f5f6cc",
-      "change": "10ae9f1d427caf4ddba890ea73b3f900f670a753dda9308743c3ab28a69f7cb0"
+      "change": "a24c6e5d8b4567d2dda3a1a74de4ea33bf0d29b17d1f3a728454f66ae6e4c5c9"
     },
     "question/mcq-b6931bbcf22032132037ce77": {
       "issue": "lost-facts-2612/mcq-b6931bbcf22032132037ce77",
@@ -600591,7 +600589,7 @@
     },
     "question/mcq-b86f079ee3d8171ba49a9a0f": {
       "issue": "law-2612/slaw3/mcq-b86f079ee3d8171ba49a9a0f",
-      "change": "ced28a34a255b84274e0c6e36962e9cbf3cbd2a8889e46313ecb59e064f69e54"
+      "change": "1a0ce48e3a5b188fe7a50e861a18ac9d3d17514ecff21a10a012d992e2991d6a"
     },
     "question/mcq-b873bb5b1df46aca06bbca1b": {
       "issue": "weakfix-batch03-weak-rewrites-mcq-b873bb5b1df46aca06bbca1b",
@@ -600794,7 +600792,7 @@
       "change": "831fbefee77ca4832cecda406f22919759ba03061d31d4ef60afe29c2e4f74f3"
     },
     "question/mcq-ba59a9ce44a01ad7c2566471": {
-      "issue": "law-2612/slaw3/mcq-ba59a9ce44a01ad7c2566471",
+      "issue": "law-2612/slaw2/mcq-ba59a9ce44a01ad7c2566471",
       "change": "d99bb9dc307c05675216aabd48945566a438cd40d5781a6b5f617d872143c05a"
     },
     "question/mcq-ba5ea5f9914ded295291e8be": {
@@ -601954,7 +601952,7 @@
       "change": "f5ecf5e63fde0c9af95d84599d28938cbd8917be6d09124c5a75193edff99323"
     },
     "question/mcq-c5345b7ff1fe72dfb2afcbb8": {
-      "issue": "t1-2612/s47b/mcq-c5345b7ff1fe72dfb2afcbb8",
+      "issue": "t1-2612/s47/mcq-c5345b7ff1fe72dfb2afcbb8",
       "change": "c06fce03f0cb68a30633e56420d1041526cd4dc687d8aef430a958c45fa84f78"
     },
     "question/mcq-c5381e8148eef525ce5f1ed3": {
@@ -602006,7 +602004,7 @@
       "change": "10b3863da15dd07309f1b57d5b6ccf325229a8b8de48fc6750979f6e99a6136b"
     },
     "question/mcq-c5e270ceb54bf301674f278f": {
-      "issue": "t1-2612/s47b/mcq-c5e270ceb54bf301674f278f",
+      "issue": "t1-2612/s47/mcq-c5e270ceb54bf301674f278f",
       "change": "ceb8bfca146657c612c1cea49376267d4096e33d6fd97d5159fbf33601a8b778"
     },
     "question/mcq-c622f6dc6695bd6f14ccb4fc": {
@@ -602038,7 +602036,7 @@
       "change": "a3c7d9af306675e94c03db5d76cbfebfa9547c43686c3f00d18f6946efc8545a"
     },
     "question/mcq-c67df43fb4f95364375f911d": {
-      "issue": "law-2612/slaw3/mcq-c67df43fb4f95364375f911d",
+      "issue": "law-2612/slaw2/mcq-c67df43fb4f95364375f911d",
       "change": "6483530a62f017a13db4d9be95232ce4b3d48124e9d78ded4f9ba43ba85e964a"
     },
     "question/mcq-c6818d990da1a7ac4b1db4da": {
@@ -602299,7 +602297,7 @@
     },
     "question/mcq-c94fa29e4b2ba5f1c341cbc1": {
       "issue": "law-2612/slaw3/mcq-c94fa29e4b2ba5f1c341cbc1",
-      "change": "a66ff873c2453394e72f7f37a4458fbfe31e868674465e5158ec9a5c8b65e539"
+      "change": "5c7c62fe071fd4180767332d3995f3a1c74a2b704bc68aed57b915e824d895e2"
     },
     "question/mcq-c958701b2b861c1d800d03b3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -602326,7 +602324,7 @@
       "change": "9852e6af7f2fc945c5692203d9725d0605b4cde54c4a0ea3fab102e51de262dd"
     },
     "question/mcq-c96af8d727732c9078673e23": {
-      "issue": "law-2612/slaw3/mcq-c96af8d727732c9078673e23",
+      "issue": "law-2612/slaw2/mcq-c96af8d727732c9078673e23",
       "change": "1964f0e3bf2c77c1585843c0cb14451c4ec6163e523163569aa8edf9ab3c855f"
     },
     "question/mcq-c97d4d9e4b8d84832ba06d5f": {
@@ -602891,7 +602889,7 @@
     },
     "question/mcq-cf0914b0d0e81052b340de08": {
       "issue": "past-2612/st61/mcq-cf0914b0d0e81052b340de08",
-      "change": "a00fb7e12222046d34cbe2a43e644c816cfe8a32c87f6c3d1b0ffca1312970bb"
+      "change": "4cfcad1f9b9717dac18a190aae8402767dfd5bdb958a8c3b7515375cdbae3d7b"
     },
     "question/mcq-cf0cee3237240c0b37d81772": {
       "change": "8b4f2869de56d2b117a7293c7ee3dfe07f6b1abd55b13f969a7b144c99b210a2",
@@ -602931,7 +602929,7 @@
     },
     "question/mcq-cf6506f76469521598e40957": {
       "issue": "law-2612/st58/mcq-cf6506f76469521598e40957",
-      "change": "746257b74e423f51b3f48f6a30f02b5b19ae5a3add35314d50cc455f6425448e"
+      "change": "a1ce1e532c477d9a3f8c3f1fa33b8f0cabf1236026dc64c8d196a0b89cfbf28b"
     },
     "question/mcq-cf67b52b58b0d4f5ae2cbdcd": {
       "issue": "explanation-contrast",
@@ -603035,7 +603033,7 @@
     },
     "question/mcq-d06e285df0048bcdb6e98522": {
       "issue": "law-2612/slaw3/mcq-d06e285df0048bcdb6e98522",
-      "change": "d3419bcbd9669f9162dbeebba1219775455c6cb676bb6e6c0be9a562fec037d4"
+      "change": "9cccb7f2292cc1637ebf87ea57ce0d6a412df58365ac87274efa38dbe2823477"
     },
     "question/mcq-d06f97294cbb4a8d9c842656": {
       "change": "8ab32245727dc4a170b451092c50de741fe3f83b208a255375e8438a4fbbdb5d",
@@ -603314,7 +603312,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-d332a08b6fe7baa4d221260c": {
-      "issue": "t1-2612/s47b/mcq-d332a08b6fe7baa4d221260c",
+      "issue": "t1-2612/s47/mcq-d332a08b6fe7baa4d221260c",
       "change": "0645525171708075a6e1ed2e5fd5f522c8b7aecdd394122fef16cd356102a119"
     },
     "question/mcq-d3390289fc2a7b07d4824f8f": {
@@ -603475,7 +603473,7 @@
     },
     "question/mcq-d4fd47aa770b9e610bf17b41": {
       "issue": "law-2612/slaw3/mcq-d4fd47aa770b9e610bf17b41",
-      "change": "4f17393261ef2e4258c93fd626fccd7ff03c0e3b297df7839ee63048260fd6cc"
+      "change": "d204c85d18ddd6ff9a3d5583615ec1b72c569ef6b7e59389d6fb627e54aa58e2"
     },
     "question/mcq-d4ffcaf62406056cf53956ea": {
       "change": "75b4751563f34edbab5492ee7b300c9d8acac7d6e56c8fd8e2950d0d3e7f2880",
@@ -604282,7 +604280,7 @@
       "change": "6c15032da160ddf224c529d8dfc78bfe989e0dcfd0a21cf3eea4b5b3469dc6a9"
     },
     "question/mcq-dc794bb08255721e56f05ae8": {
-      "issue": "law-2612/slaw3/mcq-dc794bb08255721e56f05ae8",
+      "issue": "law-2612/slaw2/mcq-dc794bb08255721e56f05ae8",
       "change": "02c01db893cbd4b4811b4f87ed7d0e0863f4e56848e64e6f936e3c685225735f"
     },
     "question/mcq-dc7ff82449b55e43a32f82c6": {
@@ -604483,7 +604481,7 @@
     },
     "question/mcq-de625b9e324bfea06a586c39": {
       "issue": "law-2612/slaw3/mcq-de625b9e324bfea06a586c39",
-      "change": "47b6acb61d8869616699b9c51146be9bcc2a61e75c0cd7f7a855bcb07cf11d8a"
+      "change": "91b1bd0f0879a96f623696d8f0fb02b047cae5a66c5ce006628b277e50711934"
     },
     "question/mcq-de87d685678f645658f5ba36": {
       "change": "d4ba2a9311153e1ac7798195e1f39325820ee7907408b216e53fcc6cd1057657",
@@ -604911,7 +604909,7 @@
     },
     "question/mcq-e287134451d352d667a7ec85": {
       "issue": "law-2612/slaw3/mcq-e287134451d352d667a7ec85",
-      "change": "326ea674230e5cbec1914b728f6fa7b959ef958e44b20fa35272ca64dafe2290"
+      "change": "5bf37c8826dec0dd278b056d636268ddb867385251b804804711717b8b2ba302"
     },
     "question/mcq-e2894e41e944457a17c7db83": {
       "issue": "review-B7-mcq-e2894e41e944457a17c7db83",
@@ -604954,7 +604952,7 @@
       "change": "1a416554d6288db75f1fdd5ddf72b806b0d69b9f0d01dfabb1153fa3f7badd0e"
     },
     "question/mcq-e2d127b4b2b341b7154a9425": {
-      "issue": "t1-2612/s47b/mcq-e2d127b4b2b341b7154a9425",
+      "issue": "t1-2612/s47/mcq-e2d127b4b2b341b7154a9425",
       "change": "0441721a411deca0eb54ef6a7d41e640623dc9a3bdfd66e96e7b5adaac03321f"
     },
     "question/mcq-e2e71d69cd20be7479a1343f": {
@@ -605335,7 +605333,7 @@
     },
     "question/mcq-e5e171a0f9f64094a50ab544": {
       "issue": "law-2612/slaw3/mcq-e5e171a0f9f64094a50ab544",
-      "change": "dfd7672c572615cb3fec1d444321b10ad4d1851c29f68593448ea64bd5b163c1"
+      "change": "7154af5b5ea94969c2865786cfc843513bdf10dbcd492a7135de4a846e436f1e"
     },
     "question/mcq-e5e7997b7d4c88362701d121": {
       "issue": "fixleft-fixleft-b02-rows101-200-mcq-e5e7997b7d4c88362701d121",
@@ -605490,12 +605488,12 @@
       "change": "833c1dcb2eb8ea794f9344e30ef6e4d9972392a5b81de963349f430e0dd2b6a1"
     },
     "question/mcq-e726ffefaa45d63c3554e902": {
-      "issue": "t1-2612/s47b/mcq-e726ffefaa45d63c3554e902",
+      "issue": "t1-2612/s47/mcq-e726ffefaa45d63c3554e902",
       "change": "5b0f5256a230b071c47dcbb006a9e7ae5532b59338387ac7b895f3a712193a00"
     },
     "question/mcq-e72e8a76b8db84bd613defc5": {
       "issue": "law-2612/slaw3/mcq-e72e8a76b8db84bd613defc5",
-      "change": "5bb88f60411331d7f8a638291139cf5813072cc72eab0fc2cbcf9db5083ed718"
+      "change": "926c3addeb94ca8f04d0ed986ee51347b28ca2c8dc6047a95b0e7274f53ed53d"
     },
     "question/mcq-e730a75437c9411562ba98b7": {
       "change": "7a91c4adb197eae1961774cb1ab5dbf24f88d4ad110a90c388379e7b8ac88505",
@@ -605663,7 +605661,7 @@
     },
     "question/mcq-e8ba38432f0a33923c977eb3": {
       "issue": "law-2612/slaw3/mcq-e8ba38432f0a33923c977eb3",
-      "change": "22d949f036d8c181ae55e3d11e7e8c01fda2986bd239050f51f175fdfa1dae1b"
+      "change": "c32ca9992dddca962e00f6e589974a5f9c03ac11b5a7f31c816796bb8c7d9c1b"
     },
     "question/mcq-e8d6e1413fe1fe7c3a39c5c2": {
       "issue": "explanation-contrast",
@@ -605739,7 +605737,7 @@
     },
     "question/mcq-e9726c2e2313e5408517930a": {
       "issue": "law-2612/slaw3/mcq-e9726c2e2313e5408517930a",
-      "change": "2ee2e553e9e733c69e5baa209288e2eb4f1e237f25179b5c749b8124082d415f"
+      "change": "e99007841f8eb756996e883d6fcbb5740509b1c04d335bcf480f6575345271b1"
     },
     "question/mcq-e97870cba9cf243bb175d2cc": {
       "issue": "lost-facts-2612/mcq-e97870cba9cf243bb175d2cc",
@@ -606142,7 +606140,7 @@
       "change": "0caaa82302d8f73b5cb45267c5969e7a689faf7d2e1b319dfb1b9578751c0f20"
     },
     "question/mcq-ecd64ab60c729ac9474151bc": {
-      "issue": "law-2612/slaw3/mcq-ecd64ab60c729ac9474151bc",
+      "issue": "law-2612/slaw2/mcq-ecd64ab60c729ac9474151bc",
       "change": "4094f2fa4719bf1e79725e64f1df7b1321546b73c9f080dd66429fbac79b2e90"
     },
     "question/mcq-ece2bd90f12d03c630b999f9": {
@@ -606291,7 +606289,7 @@
     },
     "question/mcq-ee13d190418352c77ef0e6d3": {
       "issue": "past-2612/st61/mcq-ee13d190418352c77ef0e6d3",
-      "change": "0b2449c0ec0dec3ca977e5644fede2c9fa96e145f865960bc14ce4d36a775bd7"
+      "change": "1ffb453c5d3658317750c167dee5879396461061dc22c560157fbe47057e5967"
     },
     "question/mcq-ee14c2f3ea08767bd504318c": {
       "change": "4d151d80ff2f16a50f577642b7aeeb742859d78b528aec0837f36c35ce99a1f4",
@@ -607239,7 +607237,7 @@
     },
     "question/mcq-f6c1d45922e1027bb5ab4324": {
       "issue": "law-2612/slaw3/mcq-f6c1d45922e1027bb5ab4324",
-      "change": "44c4c04bda45981fc449def380c880c2503d847aed6e2bb211d152d660c94246"
+      "change": "2198af7f415882b9763092c396fdc52d7c643cfb1069af3bfbcfba11f4e4a274"
     },
     "question/mcq-f6c27f096eef8b73ab7c7e44": {
       "issue": "past-2612/st60/mcq-f6c27f096eef8b73ab7c7e44",
@@ -607538,7 +607536,7 @@
       "change": "9e66776c214b4ca60d4cc0956d336ab18b05b192989d436bc3610d1ec0f97495"
     },
     "question/mcq-f9e01c5c473afd5df4957617": {
-      "issue": "t1-2612/s47b/mcq-f9e01c5c473afd5df4957617",
+      "issue": "t1-2612/s47/mcq-f9e01c5c473afd5df4957617",
       "change": "21b457fa6b01a4d25ebee4b3bf6828427d19a01472052a1e5993cb774189c319"
     },
     "question/mcq-f9e69ba839597c6b7706aa53": {
@@ -607670,7 +607668,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-fb612354b8ab97a21a687655": {
-      "issue": "law-2612/slaw3/mcq-fb612354b8ab97a21a687655",
+      "issue": "law-2612/slaw2/mcq-fb612354b8ab97a21a687655",
       "change": "6315bee2c4c76250f1973d6d00211f1b28eb4107f76683b5c4d35819c8b462e2"
     },
     "question/mcq-fb7008659f533ecc9b813801": {
@@ -607955,7 +607953,7 @@
     },
     "question/mcq-fe925c2381f6948c27cbe169": {
       "issue": "law-2612/slaw3/mcq-fe925c2381f6948c27cbe169",
-      "change": "3731710f1b5729375161b17cbb2fdcc87bd5b0cce60f8605a76817da7a5475b5"
+      "change": "60543af39017721aab7e5c9a4df4b8130d54486d7142ae38d86b766a7e0a5a1a"
     },
     "question/mcq-fea4794b24a24e9a14a8025d": {
       "issue": "weakfix-batch07-classes-mcq-fea4794b24a24e9a14a8025d",
@@ -614343,7 +614341,7 @@
     },
     "study/43s": {
       "issue": "summary2-2612/s43/43s",
-      "change": "ad82ff99b784d8320e832586f3486e3100794ebb382631caa2b03e3712e349cb"
+      "change": "7b5f7fcafab5841df8f876052fabbd0de9c7c1eed9d6956e9b0eb2f67eef3a50"
     },
     "study/44s": {
       "issue": "t6-2712/s44/44s",
@@ -614358,7 +614356,7 @@
       "change": "7bb102694575d0502ef1e819e58c42514bb9dc0a1f907565b0b0ede0cdd299b7"
     },
     "study/47s": {
-      "issue": "t1-2612/s47b/47s",
+      "issue": "t1-2612/s47/47s",
       "change": "690c8c3d7d7d23dc0d80e5ff179338b58128a43ecf83923aa511ba7c7d10eccb"
     },
     "study/48s": {
@@ -614407,11 +614405,11 @@
     },
     "study/58s": {
       "issue": "law-2612/st58/58s",
-      "change": "e9e2bca739df71804456d39f9850544f81f33df3df6d3f6761001670dbf29e14"
+      "change": "1f2238aa61aa5c974c71c9ebcd2cdd41f8b67490d16f169cd80fbe2d62fc00a2"
     },
     "study/59s": {
       "issue": "past-2612/starticlesb/59s",
-      "change": "4166000fbd117058c2570ddd5b4e509187b461d00bc5e533549a8a74809bc5a1"
+      "change": "78a0cdc2d163252a5cf4144adaad24629ba8c595248493ebea8a41c75d179326"
     },
     "study/5s": {
       "issue": "revision-2612/r11/5s",

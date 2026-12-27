@@ -25873,7 +25873,7 @@
       }
     ],
     "sourceChecked": {
-      "release": "v1083",
+      "release": "v1085",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
       "locator": "Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3",
@@ -29568,7 +29568,7 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 24",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -34808,7 +34808,7 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 18",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -70896,7 +70896,7 @@
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
       "locator": "PDF p. 8",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -82538,7 +82538,7 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 10",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -96241,7 +96241,7 @@
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
       "locator": "PDF p. 69",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -114578,7 +114578,7 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "topic61-2612",
+      "release": "v1085",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
       "locator": "Hazzard 8e, ch. 61, pp. 947–948, Howell et al., J Clin Sleep Med 2023, PMC10071384, secondary sleep behavior disorder, recommendations 5–7 and Discussion, Kalbe et al., J Neurol 2024, PMC11561078.",
@@ -129076,7 +129076,7 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 10",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -133264,7 +133264,7 @@
       "source": "required-reading/4Recommendations.pdf",
       "locator": "PDF p. 6",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "content_changed": true
@@ -140556,7 +140556,7 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 9",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -222876,7 +222876,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Acute colonic pseudo-obstruction fits the marked distension after hip surgery. The radiograph shows a dilated colon.**\n\n**A. Diverticular Disease.** Diverticulitis more often causes localized lower abdominal pain. Fever and rebound tenderness would support inflammation.\n**B. Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. On the X-ray the cecum measures 10 cm or more. Exclude mechanical obstruction before settling on this diagnosis.\n**C. Sigmoid Volvulus.** A twisted sigmoid typically forms a dominant loop resembling a bent inner tube. The distribution here is less typical of that pattern.\n**D. Stercoral Perforation.** A hard fecal mass can cause pressure necrosis and perforation. No impaction or peritoneal irritation is reported.\n\nTrap: Sigmoid volvulus can also distend the abdomen. The pattern on the film and recent orthopedic surgery together favor pseudo-obstruction.\n\nReference · Hazzard 8e, pp. 1303, 1310; ch. 87, pp. 1362–1363; Harrison 22e, pp. 2487, 2493.",
+    "explanation": "**Acute colonic pseudo-obstruction fits the marked distension after hip surgery. The radiograph shows a dilated colon.**\n\n**A. Diverticular Disease.** Diverticulitis more often causes localized lower abdominal pain. Fever and rebound tenderness would support inflammation.\n**B. Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. In this condition the cecum measures 10 cm or more on X-ray. Exclude mechanical obstruction before settling on this diagnosis.\n**C. Sigmoid Volvulus.** A twisted sigmoid typically forms a dominant loop resembling a bent inner tube. The distribution here is less typical of that pattern.\n**D. Stercoral Perforation.** A hard fecal mass can cause pressure necrosis and perforation. No impaction or peritoneal irritation is reported.\n\nTrap: Sigmoid volvulus can also distend the abdomen. The pattern on the film and recent orthopedic surgery together favor pseudo-obstruction.\n\nReference · Hazzard 8e, pp. 1303, 1310; ch. 87, pp. 1362–1363; Harrison 22e, pp. 2487, 2493.",
     "ref": "Hazzard 8e · p. 1361-1362",
     "images": [
       "data/mcq/images/6eaad80ca7b183b5cd24.png"
@@ -222911,7 +222911,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. On the X-ray the cecum measures 10 cm or more. Exclude mechanical obstruction before settling on this diagnosis."
+          "body": ". Acute colonic pseudo-obstruction (Ogilvie syndrome).** Major surgery can be followed by marked colonic dilation without a physical blockage. In this condition the cecum measures 10 cm or more on X-ray. Exclude mechanical obstruction before settling on this diagnosis."
         }
       ],
       [
@@ -514007,7 +514007,7 @@
       "source": "Reuben et al.",
       "locator": "Reuben et al., Dementia Prevention and Treatment, JAMA Internal Medicine 2024, Treatment of Behavioral and Psychological Complications, PDF p. 6, AGS Beers Criteria 2023, Tables 3 to 5, and FDA memantine labeling, sections 2 and 12",
       "outcome": "VERIFIED",
-      "release": "articles-2612",
+      "release": "v1085",
       "route": "practice-cover",
       "changedAt": "2026-12-27T00:30:00+02:00"
     },
@@ -520745,7 +520745,7 @@
       "source": "American Diabetes Association",
       "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, and Glycemic Goals and Hypoglycemia, Diabetes Care 2027, section 6.",
       "outcome": "VERIFIED",
-      "release": "articles-2612",
+      "release": "v1085",
       "route": "practice-cover",
       "changedAt": "2026-12-27T00:30:00+02:00"
     },
@@ -549596,7 +549596,7 @@
     "id": "mcq-0f5980839fdcf9136b86fb63",
     "sourceIndex": 7443,
     "kind": "practice",
-    "q": "A 78-year-old woman has progressive dementia with early visuospatial and attentional deficits and fairly good recall. She has had no hallucinations, her alertness is steady and her tone and gait are normal. Low-dose risperidone caused severe rigidity. Dopamine transporter imaging shows low uptake in the basal ganglia. Which diagnosis do the criteria support?",
+    "q": "A 78-year-old woman has progressive dementia with early visuospatial and attentional deficits and fairly good recall. She has had no hallucinations and does not act out her dreams, her alertness is steady and her tone and gait are normal. Low-dose risperidone caused severe rigidity. Dopamine transporter imaging shows low uptake in the basal ganglia. Which diagnosis do the criteria support?",
     "o": [
       "Probable dementia with Lewy bodies",
       "Possible dementia with Lewy bodies",
@@ -549608,7 +549608,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Possible dementia with Lewy bodies fits best. The abnormal scan and severe drug reaction are suggestive, but neither counts as a core feature.**\n\n**A. Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations or spontaneous parkinsonism, and no acting out of dreams is described. Rigidity after risperidone does not count as spontaneous.\n**B. Possible dementia with Lewy bodies.** Low dopamine transporter uptake and severe neuroleptic sensitivity support the diagnosis. Without a core feature the classification remains possible.\n**C. Parkinson disease dementia.** In Parkinson disease dementia the cognitive decline arises in well-established Parkinson disease, typically years after the motor signs, whereas her tone and gait are normal.\n**D. Alzheimer disease.** Early executive and more severe visuospatial dysfunction is the profile of dementia with Lewy bodies. Episodic memory is typically better than in Alzheimer disease, as her fairly good recall shows.\n\nTrap: Before calling the disease probable, look for a core clinical feature. Adding up suggestive findings alone cannot establish that category.\n\nKey note: Hazzard prints the 2005 criteria, in which both findings are suggestive, whereas the 2017 criteria call the scan an indicative biomarker and severe sensitivity to antipsychotics a supportive feature. Acting out dreams has been a core feature since 2017, so ask about it. Without any core feature the disease stays possible by both.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Clinical features and Biomarkers.",
+    "explanation": "**Possible dementia with Lewy bodies fits best. The abnormal scan and severe drug reaction are suggestive, but neither counts as a core feature.**\n\n**A. Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations, spontaneous parkinsonism or acting out of dreams. Rigidity after risperidone does not count as spontaneous.\n**B. Possible dementia with Lewy bodies.** Low dopamine transporter uptake and severe neuroleptic sensitivity support the diagnosis. Without a core feature the classification remains possible.\n**C. Parkinson disease dementia.** In Parkinson disease dementia the cognitive decline arises in well-established Parkinson disease, typically years after the motor signs, whereas her tone and gait are normal.\n**D. Alzheimer disease.** Early executive and more severe visuospatial dysfunction is the profile of dementia with Lewy bodies. Episodic memory is typically better than in Alzheimer disease, as her fairly good recall shows.\n\nTrap: Before calling the disease probable, look for a core clinical feature. Adding up suggestive findings alone cannot establish that category.\n\nKey note: Hazzard prints the 2005 criteria, in which both findings are suggestive, whereas the 2017 criteria call the scan an indicative biomarker and severe sensitivity to antipsychotics a supportive feature. Acting out dreams has been a core feature since 2017, so ask about it. Without any core feature the disease stays possible by both.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Clinical features and Biomarkers.",
     "ref": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3",
     "images": [],
     "topic": 6,
@@ -549621,7 +549621,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations or spontaneous parkinsonism, and no acting out of dreams is described. Rigidity after risperidone does not count as spontaneous."
+          "body": ". Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations, spontaneous parkinsonism or acting out of dreams. Rigidity after risperidone does not count as spontaneous."
         }
       ],
       [
@@ -549676,12 +549676,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v968",
+      "release": "v1085",
       "route": "parked-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-23T23:17:51+00:00"
+      "changedAt": "2026-12-27T01:25:00+00:00"
     }
   },
   {
@@ -552387,7 +552387,7 @@
       "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
       "locator": "section: SUMMARY OF RECOMMENDATIONS",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T01:09:28+02:00"
     },
     "optionRationales": [
@@ -589963,7 +589963,7 @@
       "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
       "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "optionRationales": [
@@ -591342,7 +591342,7 @@
       "source": "AUA/SUFU idiopathic overactive bladder guideline 2024",
       "locator": "AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34 and Hazzard 8e, Ch. 47, pp. 713, 714",
       "outcome": "VERIFIED",
-      "release": "topic-47b",
+      "release": "v1085",
       "route": "t1-2612",
       "changedAt": "2026-12-26T22:12:00+00:00"
     },
@@ -703524,7 +703524,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 75, pp. 1161–1162",
       "outcome": "VERIFIED",
-      "release": "v1082",
+      "release": "v1085",
       "route": "meaning",
       "changedAt": "2026-12-27T00:59:39+02:00"
     },
@@ -710184,7 +710184,7 @@
       "source": "guidelines/Israel-official-wikisource-guardianship-procedure-regs-20261226.html",
       "locator": "section: תקנות סדרי דין וביצוע",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "content_changed": true
@@ -713020,7 +713020,7 @@
     "q": "A 78-year-old man with early Alzheimer disease lives with his daughter and is independent in basic activities of daily living. He admits that he forgets names but says that his driving is as good as ever. Last week he got lost on the way to his usual store. What is the most appropriate advice now?",
     "o": [
       "Explain the risk and let him decide",
-      "Teach his daughter to limit his driving",
+      "Have him stop driving until he is assessed",
       "Limit him to familiar routes",
       "Repeat cognitive testing before advising on driving"
     ],
@@ -713029,10 +713029,10 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Teach his daughter to limit his driving because he does not appreciate the danger of getting lost.**\n\n**A. Explain the risk and let him decide.** Recognizing his forgetfulness does not mean he understands the effect on driving safety.\n**B. Teach his daughter to limit his driving.** Involving the caregiver helps the family put safety advice into practice despite his limited insight.\n**C. Limit him to familiar routes.** The recent episode occurred on just such a route, showing the limits of this plan.\n**D. Repeat cognitive testing before advising on driving.** A documented navigation problem calls for safety advice now without waiting for repeat testing.\n\nTrap: Familiar routes offer no safeguard when he has already lost his way to his usual store.\n\nCurrent practice: In Israel (2023), when thinking is actually impaired and you doubt his fitness to drive, report him to the Medical Institute for Road Safety. Advise him to stop driving until it examines him, and document it.\n\nReference · Hazzard 8e, Ch. 57, pp. 868–869. Ministry of Health circular 6/2023, reporting fitness to drive, PDF pp. 3–4.",
+    "explanation": "**He should stop driving until he has been assessed, because he does not appreciate the danger. Involve his daughter, who can help him keep to it.**\n\n**A. Explain the risk and let him decide.** Recognizing his forgetfulness does not mean he understands the effect on driving safety.\n**B. Have him stop driving until he is assessed.** Involving the caregiver helps the family put safety advice into practice despite his limited insight.\n**C. Limit him to familiar routes.** The recent episode occurred on just such a route, showing the limits of this plan.\n**D. Repeat cognitive testing before advising on driving.** A documented navigation problem calls for safety advice now without waiting for repeat testing.\n\nTrap: Familiar routes offer no safeguard when he has already lost his way to his usual store.\n\nCurrent practice: In Israel (2023), when thinking is actually impaired and you doubt his fitness to drive, report him to the Medical Institute for Road Safety. Advise him to stop driving until it examines him, and document it.\n\nReference · Hazzard 8e, Ch. 57, pp. 868–869. Ministry of Health circular 6/2023, reporting fitness to drive, PDF pp. 3–4.",
     "explanationParts": [
       {
-        "text": "**Teach his daughter to limit his driving because he does not appreciate the danger of getting lost.**\n"
+        "text": "**He should stop driving until he has been assessed, because he does not appreciate the danger. Involve his daughter, who can help him keep to it.**\n"
       },
       {
         "options": [
@@ -713070,7 +713070,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Teach his daughter to limit his driving.** Involving the caregiver helps the family put safety advice into practice despite his limited insight."
+          "body": ". Have him stop driving until he is assessed.** Involving the caregiver helps the family put safety advice into practice despite his limited insight."
         }
       ],
       [
@@ -713100,9 +713100,9 @@
       "locator": "Hazzard 8e, Ch. 57, pp. 868–869",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision",
-      "release": "v963",
+      "release": "v1085",
       "route": "closeout",
-      "changedAt": "2026-12-22T21:52:01+00:00"
+      "changedAt": "2026-12-27T01:25:00+00:00"
     },
     "content_changed": true
   },
@@ -714206,7 +714206,7 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision",
       "changedAt": "2026-12-27T00:40:00+02:00",
-      "release": "topic61-2612"
+      "release": "v1085"
     },
     "content_changed": true
   },
@@ -735158,7 +735158,7 @@
       "locator": "Hazzard 8e, Ch. 61, pp. 940–941. Höglinger et al., Neurol Res Pract 2024, Imaging diagnostics and Bruno et al., Neurol Clin Pract 2024, History, Neurologic Examination, and Brain MRI.",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision",
-      "release": "topic61-2612",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:40:00+02:00"
     },
     "he": {
@@ -738945,7 +738945,7 @@
       "source": "required-reading/2MedicalDirectorCircular.pdf",
       "locator": "PDF p. 4",
       "outcome": "VERIFIED",
-      "release": "v1081",
+      "release": "v1085",
       "changedAt": "2026-12-27T00:34:49+02:00"
     },
     "content_changed": true
@@ -745592,7 +745592,7 @@
       "source": "Hazzard 8e",
       "locator": "p. 1556",
       "outcome": "VERIFIED",
-      "release": "v1083",
+      "release": "v1085",
       "changedAt": "2026-12-27T01:52:46+02:00"
     },
     "optionRationales": [
@@ -751559,7 +751559,7 @@
       "source": "Hazzard 8e",
       "locator": "p. 1551",
       "outcome": "VERIFIED",
-      "release": "v1083",
+      "release": "v1085",
       "changedAt": "2026-12-27T01:52:46+02:00"
     },
     "optionRationales": [
@@ -770674,7 +770674,7 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 76, p. 1169; Ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "release": "v1082",
+      "release": "v1085",
       "changedAt": "2026-12-27T01:03:51+02:00"
     },
     "optionRationales": [
