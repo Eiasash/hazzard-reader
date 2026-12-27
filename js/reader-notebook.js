@@ -744,7 +744,7 @@ window.HazzardCreateNotebook=reader=>{
   function rememberSearch(){
     if(!active())return;
     const query=search.value.trim();
-    if(query)HazzardScreenResume.set('notebook',{...inputState(),surface:HazzardScreenResume.captureSurface(pane)});
+    if(query)HazzardScreenResume.set('notebook',{...inputState(),at:Date.now(),surface:HazzardScreenResume.captureSurface(pane)});
     else if(HazzardScreenResume.get('notebook')?.notebookQuery)HazzardScreenResume.set('notebook',null);
   }
   function paintControls(){
