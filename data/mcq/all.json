@@ -11616,7 +11616,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**More body fat increases the volume of distribution of lipid-soluble drugs such as clonazepam. Its effects may therefore last longer in later life.**\n\n**A. עקב עליה בספיגה התחלת הפעילות מהירה יותר בקשישים.** Aging has little effect on drug absorption. It does not explain a faster onset of action.\n**B. עקב עליה באחוז השומן בגוף זמן הפינוי של התרופה מהגוף ארוך יותר.** Older adults generally have less lean tissue and more fat. A lipid-soluble medicine can distribute into that larger fat compartment.\n**C. עקב ירידה בפינוי הכלייתי יש צורך להפחית מינון בקשישים.** Reduced kidney clearance matters most for drugs excreted by the kidneys. It does not explain the change in distribution here.\n**D. בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** Aging tends to reduce hepatic oxidative metabolism. It does not generally increase production of active metabolites.\n\nTrap: A drug can take the same time to start working yet wear off later. Separate absorption from the processes that determine duration.\n\nReference · Hazzard 8e, ch. 22, pp. 302–303; Hazzard 8e, p. 320; Harrison 22e, p. 3660.",
+    "explanation": "**More body fat increases the volume of distribution of lipid-soluble drugs such as clonazepam. Its effects may therefore last longer in later life.**\n\n**A. עקב עליה בספיגה התחלת הפעילות מהירה יותר בקשישים.** Aging has little effect on drug absorption. It does not explain a faster onset of action.\n**B. עקב עליה באחוז השומן בגוף זמן הפינוי של התרופה מהגוף ארוך יותר.** Older adults generally have less lean tissue and more fat. A lipid-soluble medicine can distribute into that larger fat compartment.\n**C. עקב ירידה בפינוי הכלייתי יש צורך להפחית מינון בקשישים.** The liver breaks clonazepam down, and less than 2% leaves unchanged in the urine, so the kidneys do not explain its longer effect. Its metabolites do leave through the kidneys, so be cautious when kidney function is impaired.\n**D. בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** The liver breaks down many drugs more slowly with age, which does not mean more active metabolites. Active metabolites that prolong sedation are known from diazepam.\n\nTrap: It is tempting to blame the kidneys, because so many drugs need a lower dose in old age. But clonazepam lasts longer because it is fat-soluble and older people have more body fat.\n\nReference · Hazzard 8e, ch. 22, pp. 302–303; Hazzard 8e, p. 320; Harrison 22e, p. 3660; clonazepam prescribing information (Klonopin 2025), Clinical pharmacology and Geriatric use; Ratner et al., Hepatology Communications 2024, PMC10805424, Treatment of alcohol withdrawal.",
     "ref": "Hazzard 7e · p. 349",
     "images": [],
     "topic": 8,
@@ -11648,14 +11648,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". עקב ירידה בפינוי הכלייתי יש צורך להפחית מינון בקשישים.** Reduced kidney clearance matters most for drugs excreted by the kidneys. It does not explain the change in distribution here."
+          "body": ". עקב ירידה בפינוי הכלייתי יש צורך להפחית מינון בקשישים.** The liver breaks clonazepam down, and less than 2% leaves unchanged in the urine, so the kidneys do not explain its longer effect. Its metabolites do leave through the kidneys, so be cautious when kidney function is impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** Aging tends to reduce hepatic oxidative metabolism. It does not generally increase production of active metabolites."
+          "body": ". בקשישים יש סיכון מוגבר להיווצרות מטבוליטים פעילים עם פינוי איטי.** The liver breaks down many drugs more slowly with age, which does not mean more active metabolites. Active metabolites that prolong sedation are known from diazepam."
         }
       ]
     ],
@@ -11684,7 +11684,7 @@
         ]
       },
       {
-        "text": "\nTrap: A drug can take the same time to start working yet wear off later. Separate absorption from the processes that determine duration.\n\nReference · Hazzard 8e, ch. 22, pp. 302–303; Hazzard 8e, p. 320; Harrison 22e, p. 3660."
+        "text": "\nTrap: It is tempting to blame the kidneys, because so many drugs need a lower dose in old age. But clonazepam lasts longer because it is fat-soluble and older people have more body fat.\n\nReference · Hazzard 8e, ch. 22, pp. 302–303; Hazzard 8e, p. 320; Harrison 22e, p. 3660; clonazepam prescribing information (Klonopin 2025), Clinical pharmacology and Geriatric use; Ratner et al., Hepatology Communications 2024, PMC10805424, Treatment of alcohol withdrawal."
       }
     ]
   },
@@ -85936,7 +85936,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce the nightly glargine dose because he has repeated overnight hypoglycemia. Readings below 54 mg/dL require attention even when he can treat himself.**\n\n**A. Add a bedtime snack.** A snack can prevent one low night but treats the effect of a dose that is too high. More food is the answer after recovery from a low reading, when ongoing insulin activity may bring the glucose down again.\n**B. Continue both doses unchanged.** An average of 7.8% cannot justify recurrent readings below 54 mg/dL, even when he treats them himself. Unchanged doses would fit if he had no low readings, since 7.5% to 8% is a reasonable target with moderate comorbidity and a life expectancy below 10 years.\n**C. Reduce the glargine dose.** Of his drugs, only the insulin poses a significant risk of hypoglycemia, so metformin can stay. In older adults with type 2 diabetes, insulin should be deintensified if possible, and his repeated low readings make it necessary, so its dose comes down.\n**D. Replace metformin with a sulfonylurea.** Every sulfonylurea should be avoided when hypoglycemia is a concern, as it is here. Without that concern it remains an option for a patient who has neither renal insufficiency nor significant liver disease.\n\nTrap: Adding a bedtime snack would leave the medication regimen unchanged despite recurrent clinically significant hypoglycemia.\n\nReference · Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, pp. 1576 and 1579, and ADA Standards of Care 2027, section 6, Table 6.5 and Hypoglycemia Treatment, and section 13, recommendation 13.14a and Table 13.3.",
+    "explanation": "**Reduce the nightly glargine dose because he has repeated overnight hypoglycemia. Readings below 54 mg/dL require attention even when he can treat himself.**\n\n**A. Add a bedtime snack.** A snack can prevent one low night but treats the effect of a dose that is too high. More food is the answer after recovery from a low reading, when ongoing insulin activity may bring the glucose down again.\n**B. Continue both doses unchanged.** An average of 7.8% cannot justify recurrent readings below 54 mg/dL, even when he treats them himself. Unchanged doses would fit if he had no low readings, since 7.5% to 8% is a reasonable target with moderate comorbidity and a life expectancy below 10 years.\n**C. Reduce the glargine dose.** Of his drugs, only the insulin poses a significant risk of hypoglycemia, so metformin can stay. In older adults with type 2 diabetes, insulin should be deintensified if possible, and his repeated low readings make it necessary, so its dose comes down.\n**D. Replace metformin with a sulfonylurea.** Every sulfonylurea should be avoided when hypoglycemia is a concern, as it is here. Even without that concern, the Beers list avoids sulfonylureas in older adults as a first or second treatment, unless safer drugs are out of reach. They are also not for patients with renal insufficiency or significant liver disease.\n\nTrap: Adding a bedtime snack would leave the medication regimen unchanged despite recurrent clinically significant hypoglycemia.\n\nReference · Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, pp. 1576 and 1579, and ADA Standards of Care 2027, section 6, Table 6.5 and Hypoglycemia Treatment, and section 13, recommendation 13.14a and Table 13.3, and AGS Beers Criteria 2023, Table 2.",
     "ref": "Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, pp. 1576 and 1579, and ADA Standards of Care 2027, section 6, Table 6.5 and Hypoglycemia Treatment, and section 13, recommendation 13.14a and Table 13.3",
     "images": [],
     "topic": 22,
@@ -85979,7 +85979,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace metformin with a sulfonylurea.** Every sulfonylurea should be avoided when hypoglycemia is a concern, as it is here. Without that concern it remains an option for a patient who has neither renal insufficiency nor significant liver disease."
+          "body": ". Replace metformin with a sulfonylurea.** Every sulfonylurea should be avoided when hypoglycemia is a concern, as it is here. Even without that concern, the Beers list avoids sulfonylureas in older adults as a first or second treatment, unless safer drugs are out of reach. They are also not for patients with renal insufficiency or significant liver disease."
         }
       ]
     ],
@@ -86008,7 +86008,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding a bedtime snack would leave the medication regimen unchanged despite recurrent clinically significant hypoglycemia.\n\nReference · Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, pp. 1576 and 1579, and ADA Standards of Care 2027, section 6, Table 6.5 and Hypoglycemia Treatment, and section 13, recommendation 13.14a and Table 13.3."
+        "text": "\nTrap: Adding a bedtime snack would leave the medication regimen unchanged despite recurrent clinically significant hypoglycemia.\n\nReference · Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, pp. 1576 and 1579, and ADA Standards of Care 2027, section 6, Table 6.5 and Hypoglycemia Treatment, and section 13, recommendation 13.14a and Table 13.3, and AGS Beers Criteria 2023, Table 2."
       }
     ],
     "content_changed": true
@@ -136669,7 +136669,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect levetiracetam accumulation. The creatinine rise after diarrhea suggests that his kidneys now clear less of the same daily dose.**\n\n**A. Levetiracetam accumulation.** Review the dose against his current renal function and check for volume depletion after diarrhea.\n**B. Focal impaired-awareness seizures.** Focal seizures can cause brief episodes of unresponsiveness or speech arrest. His presentation is a more sustained change in alertness and gait.\n**C. Chronic subdural hematoma.** Even a minor head injury can precede a chronic subdural hematoma. Ask about recent falls since no injury history is provided.\n**D. Alzheimer disease.** Alzheimer disease develops insidiously over months or years. New sleepiness over weeks during renal deterioration suggests another process.\n\nTrap: Before interpreting new symptoms as breakthrough seizures, reassess drug clearance. A previously stable dose may now be excessive.\n\nReference · Hazzard 8e, ch. 22, pp. 303, 315, ch. 59, p. 895, ch. 63, p. 994. Keppra prescribing information, sections 2.5, 5.3 and 12.3.",
+    "explanation": "**Suspect levetiracetam accumulation. The creatinine rise after diarrhea suggests that his kidneys now clear less of the same daily dose.**\n\n**A. Levetiracetam accumulation.** Review the dose against his current renal function and check for volume depletion after diarrhea.\n**B. Focal impaired-awareness seizures.** Focal seizures can cause brief episodes of unresponsiveness or speech arrest. His presentation is a more sustained change in alertness and gait.\n**C. Chronic subdural hematoma.** A subdural hematoma can follow even a minor knock and cloud the mind just as slowly, so ask about falls. Here no fall, headache or weakness is told, and the jump in creatinine on an unchanged dose explains both the sleepiness and the unsteady gait.\n**D. Alzheimer disease.** Alzheimer disease develops insidiously over months or years. New sleepiness over weeks during renal deterioration suggests another process.\n\nTrap: Before interpreting new symptoms as breakthrough seizures, reassess drug clearance. A previously stable dose may now be excessive.\n\nReference · Hazzard 8e, ch. 22, pp. 303, 315, ch. 59, p. 895, ch. 63, p. 994. Keppra prescribing information, sections 2.5, 5.3, 5.7 and 12.3.",
     "ref": "Hazzard 8e, Ch. 22, pp. 303, 315 and Keppra prescribing information, sections 2.5, 5.3 and 12.3",
     "images": [],
     "topic": 8,
@@ -136705,7 +136705,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Chronic subdural hematoma.** Even a minor head injury can precede a chronic subdural hematoma. Ask about recent falls since no injury history is provided."
+          "body": ". Chronic subdural hematoma.** A subdural hematoma can follow even a minor knock and cloud the mind just as slowly, so ask about falls. Here no fall, headache or weakness is told, and the jump in creatinine on an unchanged dose explains both the sleepiness and the unsteady gait."
         }
       ],
       [
@@ -136741,7 +136741,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before interpreting new symptoms as breakthrough seizures, reassess drug clearance. A previously stable dose may now be excessive.\n\nReference · Hazzard 8e, ch. 22, pp. 303, 315, ch. 59, p. 895, ch. 63, p. 994. Keppra prescribing information, sections 2.5, 5.3 and 12.3."
+        "text": "\nTrap: Before interpreting new symptoms as breakthrough seizures, reassess drug clearance. A previously stable dose may now be excessive.\n\nReference · Hazzard 8e, ch. 22, pp. 303, 315, ch. 59, p. 895, ch. 63, p. 994. Keppra prescribing information, sections 2.5, 5.3, 5.7 and 12.3."
       }
     ],
     "content_changed": true
@@ -189595,7 +189595,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Adding fesoterodine for leakage caused by donepezil is a prescribing cascade. The credited etodolac sequence is less secure because the classic gout example involves hydrochlorothiazide.**\n\n**A. טיפול במצב פסיכוטי על ידי HAPOERIDOL -> הופעת סימנים אקסטרא-פירמידלים -> החלפת הטיפול ב- QUETHIAPINE (סרוקוול).** Replacing haloperidol with an agent carrying less potent dopamine blockade addresses drug-induced parkinsonism directly instead of starting an antiparkinsonian drug. It would be a cascade if anti-Parkinson therapy were started for parkinsonism caused by the antipsychotic.\n**B. טיפול בכאב גב על ידי טיפול ב- ETODOLAC ( אטופן) -> הופעת גאוט -> טיפול ב- ALLOPURINOL.** This sequence received credit on appeal. A gout treatment following hydrochlorothiazide is a recognized cascade, whereas etodolac followed by allopurinol is not the documented pairing.\n**C. טיפול ב- DONEPEZIL לדמנציה -> הופעת אי שליטה על שתן -> התחלת טיפול ב- FESOTERODINE ( טוביאז).** Cholinesterase inhibitors can precipitate urge incontinence via autonomic effects, leading clinicians to mistake a reversible drug reaction for dementia progression. Adding an anticholinergic risks urinary retention and postural hypotension while countering cognitive benefits.\n**D. טיפול בבחילות על ידי METOCHLOPRAMIDE ( פראמין) -> הופעת פרקינסוניזם -> הפסקת התרופה.** Metoclopramide blocks dopamine and can induce parkinsonism indistinguishable from Parkinson disease in older adults. Here the drug is stopped and nothing is added, whereas in a cascade an additional drug is prescribed for the side effect.\n\nTrap: After metoclopramide causes parkinsonism, stopping it addresses the cause, whereas a cascade would start if the symptoms were mistaken for a new disease.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Adding fesoterodine for urinary urgency caused by donepezil is a prescribing cascade. Hazzard pairs anti-gout therapy with hydrochlorothiazide and pairs NSAIDs with antihypertensives.\n\nReference · Hazzard 8e, Ch. 22, pp. 304–306.",
+    "explanation": "**In a prescribing cascade a side effect is taken for a new disease and another drug is added to treat it. Donepezil, then leakage of urine, then fesoterodine is a recognized example.**\n\n**A. טיפול במצב פסיכוטי על ידי HAPOERIDOL -> הופעת סימנים אקסטרא-פירמידלים -> החלפת הטיפול ב- QUETHIAPINE (סרוקוול).** Replacing haloperidol with an agent carrying less potent dopamine blockade addresses drug-induced parkinsonism directly instead of starting an antiparkinsonian drug. It would be a cascade if anti-Parkinson therapy were started for parkinsonism caused by the antipsychotic.\n**B. טיפול בכאב גב על ידי טיפול ב- ETODOLAC ( אטופן) -> הופעת גאוט -> טיפול ב- ALLOPURINOL.** Etodolac, gout and allopurinol have the form of a cascade, but the recognized pair is hydrochlorothiazide and gout. From an anti-inflammatory drug such as etodolac, expect higher blood pressure and then another antihypertensive.\n**C. טיפול ב- DONEPEZIL לדמנציה -> הופעת אי שליטה על שתן -> התחלת טיפול ב- FESOTERODINE ( טוביאז).** Cholinesterase inhibitors can precipitate urge incontinence via autonomic effects, leading clinicians to mistake a reversible drug reaction for dementia progression. Adding an anticholinergic risks urinary retention and postural hypotension while countering cognitive benefits.\n**D. טיפול בבחילות על ידי METOCHLOPRAMIDE ( פראמין) -> הופעת פרקינסוניזם -> הפסקת התרופה.** Metoclopramide blocks dopamine and can induce parkinsonism indistinguishable from Parkinson disease in older adults. Here the drug is stopped and nothing is added, whereas in a cascade an additional drug is prescribed for the side effect.\n\nTrap: After metoclopramide causes parkinsonism, stopping it addresses the cause, whereas a cascade would start if the symptoms were mistaken for a new disease.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Adding fesoterodine for urinary urgency caused by donepezil is a prescribing cascade. Hazzard pairs anti-gout therapy with hydrochlorothiazide and pairs NSAIDs with antihypertensives.\n\nReference · Hazzard 8e, Ch. 22, pp. 304–306.",
     "ref": "Hazzard 7e · p. 352",
     "images": [],
     "topic": 8,
@@ -189624,7 +189624,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול בכאב גב על ידי טיפול ב- ETODOLAC ( אטופן) -> הופעת גאוט -> טיפול ב- ALLOPURINOL.** This sequence received credit on appeal. A gout treatment following hydrochlorothiazide is a recognized cascade, whereas etodolac followed by allopurinol is not the documented pairing."
+          "body": ". טיפול בכאב גב על ידי טיפול ב- ETODOLAC ( אטופן) -> הופעת גאוט -> טיפול ב- ALLOPURINOL.** Etodolac, gout and allopurinol have the form of a cascade, but the recognized pair is hydrochlorothiazide and gout. From an anti-inflammatory drug such as etodolac, expect higher blood pressure and then another antihypertensive."
         }
       ],
       [
@@ -189644,7 +189644,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Adding fesoterodine for leakage caused by donepezil is a prescribing cascade. The credited etodolac sequence is less secure because the classic gout example involves hydrochlorothiazide.**\n"
+        "text": "**In a prescribing cascade a side effect is taken for a new disease and another drug is added to treat it. Donepezil, then leakage of urine, then fesoterodine is a recognized example.**\n"
       },
       {
         "options": [
@@ -189687,7 +189687,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Avoid scheduled PPIs beyond eight weeks unless ongoing treatment is justified by high risk or a continuing indication. Prolonged use increases the risk of fractures and Clostridioides difficile infection.**\n\n**A. Amiodarone כקו שני לטיפול בפרפור עליות.** The wording specifies second-line rhythm control, a setting where amiodarone can still be considered.\n**B. Proton-pump inhibitors בשימוש ליותר מ- 8 שבועות, פרט למטופלים בסיכון גבוה.** Without a clear high-risk indication (such as oral corticosteroids, chronic NSAID use, erosive esophagitis, or Barrett esophagitis), prolonged use beyond 8 weeks increases Clostridioides difficile infection, bone loss, and fractures.\n**C. Lactulose ( לבולק) לטיפול בעצירות בנשים בלבד.** Oral mineral oil is the laxative listed for avoidance because of aspiration risk, whereas lactulose is not restricted and has no sex-based limit.\n**D. תרופות ממשפחת ה- Sulfonylureas רק בחולים עם CCT>30.** Avoidance covers the long-acting sulfonylureas chlorpropamide, glimepiride and glyburide because of prolonged hypoglycemia, with no creatinine clearance limit attached. A limit of 30 mL/min belongs to other drugs, such as spironolactone, which is avoided below it because potassium increases.\n\nTrap: Amiodarone carries considerable toxicity, but the restriction in atrial fibrillation concerns first-line use, and even that is accepted in heart failure or marked left ventricular hypertrophy.\n\nReference · AGS Beers Criteria 2019, Table 2, PDF pp. 6–8; Table 6, PDF p. 16.",
+    "explanation": "**Avoid scheduled PPIs beyond eight weeks unless ongoing treatment is justified by high risk or a continuing indication. Prolonged use increases the risk of fractures and Clostridioides difficile infection.**\n\n**A. Amiodarone כקו שני לטיפול בפרפור עליות.** The wording specifies second-line rhythm control, a setting where amiodarone can still be considered.\n**B. Proton-pump inhibitors בשימוש ליותר מ- 8 שבועות, פרט למטופלים בסיכון גבוה.** Without a clear high-risk indication (such as oral corticosteroids, chronic NSAID use, erosive esophagitis, or Barrett esophagitis), prolonged use beyond 8 weeks increases Clostridioides difficile infection, bone loss, and fractures.\n**C. Lactulose ( לבולק) לטיפול בעצירות בנשים בלבד.** Oral mineral oil is the laxative listed for avoidance because of aspiration risk, whereas lactulose is not restricted and has no sex-based limit.\n**D. תרופות ממשפחת ה- Sulfonylureas רק בחולים עם CCT>30.** Avoidance covers the long-acting sulfonylureas chlorpropamide, glimepiride and glyburide because of prolonged hypoglycemia, with no creatinine clearance limit attached. A limit of 30 mL/min belongs to other drugs, such as spironolactone, which is avoided below it because potassium increases.\n\nTrap: Amiodarone carries considerable toxicity, but the restriction in atrial fibrillation concerns first-line use, and even that is accepted in heart failure or marked left ventricular hypertrophy.\n\nCurrent practice: The 2023 list goes further on sulfonylureas: avoid all of them as first or second treatment, unless safer drugs are out of reach. If one is needed, choose a short-acting one such as glipizide.\n\nReference · AGS Beers Criteria 2019, Table 2, PDF pp. 6–8; Table 6, PDF p. 16; AGS Beers Criteria 2023, Table 2.",
     "ref": "2019 AGS Beers Criteria",
     "images": [],
     "topic": 8,
@@ -189754,7 +189754,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amiodarone carries considerable toxicity, but the restriction in atrial fibrillation concerns first-line use, and even that is accepted in heart failure or marked left ventricular hypertrophy.\n\nReference · AGS Beers Criteria 2019, Table 2, PDF pp. 6–8; Table 6, PDF p. 16."
+        "text": "\nTrap: Amiodarone carries considerable toxicity, but the restriction in atrial fibrillation concerns first-line use, and even that is accepted in heart failure or marked left ventricular hypertrophy.\n\nCurrent practice: The 2023 list goes further on sulfonylureas: avoid all of them as first or second treatment, unless safer drugs are out of reach. If one is needed, choose a short-acting one such as glipizide.\n\nReference · AGS Beers Criteria 2019, Table 2, PDF pp. 6–8; Table 6, PDF p. 16; AGS Beers Criteria 2023, Table 2."
       }
     ]
   },
@@ -230811,7 +230811,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Review clonazepam first. Taking it three times daily puts her at risk of falls and delirium even though she is alert today.**\n\n**A. Venlafaxine.** Venlafaxine can increase the risk of falls. Previous falls or fractures would make it a higher priority, and neither is reported.\n**B. Mirtazapine.** Mirtazapine can lower serum sodium, especially around a dose change. A low sodium result would make this a more pressing concern.\n**C. Quetiapine.** Check why she takes quetiapine, which can be appropriate as an adjunct in major depression. Even without dementia, an unnecessary antipsychotic deserves review.\n**D. Clonazepam.** Older adults are especially sensitive to benzodiazepines. If she has taken clonazepam for more than 4 weeks, taper it to avoid withdrawal.\n\nTrap: Quetiapine raises particular concern in dementia. A normal cognitive examination today does not protect her from a benzodiazepine-related fall.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 4 and STOPP/START version 3, section D.",
+    "explanation": "**Review clonazepam first. Taking it three times daily puts her at risk of falls and delirium even though she is alert today.**\n\n**A. Venlafaxine.** Venlafaxine can increase the risk of falls. Previous falls or fractures would make it a higher priority, and neither is reported.\n**B. Mirtazapine.** Mirtazapine can lower serum sodium, especially around a dose change. A low sodium result would make this a more pressing concern.\n**C. Quetiapine.** Quetiapine is on the avoid list too, but it has an accepted use as an add-on in major depression. It would come first if she had dementia, or if nobody could say why she takes it.\n**D. Clonazepam.** Older adults are especially sensitive to benzodiazepines. If she has taken clonazepam for more than 4 weeks, taper it to avoid withdrawal.\n\nTrap: It is tempting to leave clonazepam alone because she is alert and oriented today. But sensitivity to benzodiazepines rises with age, and the harm includes falls and fractures, not only confusion.\n\nKey note: The Beers criteria tell older adults to avoid clonazepam and quetiapine alike and do not rank them. The key puts clonazepam first, whereas quetiapine still needs its reason checked at the same visit.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 4 and STOPP/START version 3, section D.",
     "ref": "Beers Criteria; Hazzard 8e · ch. 11 p. 169; ch. 22 p. 319",
     "images": [],
     "topic": 8,
@@ -230844,7 +230844,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Quetiapine.** Check why she takes quetiapine, which can be appropriate as an adjunct in major depression. Even without dementia, an unnecessary antipsychotic deserves review."
+          "body": ". Quetiapine.** Quetiapine is on the avoid list too, but it has an accepted use as an add-on in major depression. It would come first if she had dementia, or if nobody could say why she takes it."
         }
       ],
       [
@@ -230880,7 +230880,7 @@
         ]
       },
       {
-        "text": "\nTrap: Quetiapine raises particular concern in dementia. A normal cognitive examination today does not protect her from a benzodiazepine-related fall.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 4 and STOPP/START version 3, section D."
+        "text": "\nTrap: It is tempting to leave clonazepam alone because she is alert and oriented today. But sensitivity to benzodiazepines rises with age, and the harm includes falls and fractures, not only confusion.\n\nKey note: The Beers criteria tell older adults to avoid clonazepam and quetiapine alike and do not rank them. The key puts clonazepam first, whereas quetiapine still needs its reason checked at the same visit.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 4 and STOPP/START version 3, section D."
       }
     ]
   },
@@ -237116,7 +237116,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Reassess the need for digoxin and consider stopping it because he remains in sinus rhythm without heart failure symptoms. Declining kidney function raises his risk of toxicity.**\n\n**A. המשך טיפול ב- DIGOXIN במינון מופחת.** Dose reduction helps when the patient still needs digoxin. Stable sinus rhythm without heart failure symptoms calls the indication into question.\n**B. הערכה מחודשת של האינדיקציה ל- DIGOXIN ושקילת הפסקה הדרגתית.** Some stable patients can stop digoxin safely. Verify the original indication and follow symptoms and rhythm if treatment is withdrawn.\n**C. החלפת DIGOXIN בחוסם בטא למניעת הישנות פרפור פרוזדורים.** A beta blocker can control a rapid ventricular rate during atrial fibrillation. His stable sinus rhythm does not call for automatic substitution.\n**D. הפסקת DIGOXIN רק אם יופיעו סימני טוקסיות.** Renal impairment increases concern about digoxin toxicity. Reassess before symptoms develop rather than waiting for harm.\n\nTrap: A reduced dose may limit toxicity, but it cannot restore a missing indication. Recheck the need for digoxin before adjusting for kidney function.\n\nReference · Hazzard 8e, ch. 22, pp. 312–313; Hazzard 8e, pp. 1182, 1201.",
+    "explanation": "**Reassess the need for digoxin and consider stopping it because he remains in sinus rhythm without heart failure symptoms. Declining kidney function raises his risk of toxicity.**\n\n**A. המשך טיפול ב- DIGOXIN במינון מופחת.** Dose reduction helps when the patient still needs digoxin. Stable sinus rhythm without heart failure symptoms calls the indication into question.\n**B. הערכה מחודשת של האינדיקציה ל- DIGOXIN ושקילת הפסקה הדרגתית.** In a small study, nursing home residents in sinus rhythm, with a normal ejection fraction and no heart failure, were clinically stable 2 months after digoxin was stopped. So check the ejection fraction first: with impaired systolic function, stopping can harm. After stopping, follow symptoms and rhythm.\n**C. החלפת DIGOXIN בחוסם בטא למניעת הישנות פרפור פרוזדורים.** A beta blocker can control a rapid ventricular rate during atrial fibrillation. His stable sinus rhythm does not call for automatic substitution.\n**D. הפסקת DIGOXIN רק אם יופיעו סימני טוקסיות.** Renal impairment increases concern about digoxin toxicity. Reassess before symptoms develop rather than waiting for harm.\n\nTrap: A reduced dose may limit toxicity, but it cannot restore a missing indication. Recheck the need for digoxin before adjusting for kidney function.\n\nReference · Hazzard 8e, ch. 22, pp. 312–313; Hazzard 8e, pp. 1182, 1201.",
     "ref": "Hazzard 8e · p. 312-313",
     "images": [],
     "topic": 8,
@@ -237141,7 +237141,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הערכה מחודשת של האינדיקציה ל- DIGOXIN ושקילת הפסקה הדרגתית.** Some stable patients can stop digoxin safely. Verify the original indication and follow symptoms and rhythm if treatment is withdrawn."
+          "body": ". הערכה מחודשת של האינדיקציה ל- DIGOXIN ושקילת הפסקה הדרגתית.** In a small study, nursing home residents in sinus rhythm, with a normal ejection fraction and no heart failure, were clinically stable 2 months after digoxin was stopped. So check the ejection fraction first: with impaired systolic function, stopping can harm. After stopping, follow symptoms and rhythm."
         }
       ],
       [
@@ -692892,7 +692892,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce the thiazide dose. A lower dose can often preserve blood pressure control while reducing metabolic adverse effects.**\n\n**A. Screen for cost-related medication underuse.** Ask about cost if she skips doses or leaves prescriptions unfilled. Neither problem is described.\n**B. Compare records with external medication lists.** Comparing lists detects omissions, duplication and dosing errors. It does not correct an excessive prescribed dose.\n**C. Lower the antihypertensive to a low dose.** Her blood pressure is already at goal and the metabolic changes suggest harm from the higher dose.\n**D. Halve the bedtime sedative-hypnotic dose.** Review zolpidem separately for next-morning impairment. For immediate-release tablets the geriatric label recommends 5 mg for both women and men.\n\nTrap: Do not simply halve a bedtime sedative based on sex. The extended-release zolpidem dose for older adults is 6.25 mg for either sex.\n\nReference · Hazzard 8e, Ch. 22, p. 311. Ambien and Ambien CR prescribing information, section 2.2.",
+    "explanation": "**Reduce the thiazide dose. A lower dose can often preserve blood pressure control while reducing metabolic adverse effects.**\n\n**A. Screen for cost-related medication underuse.** Ask about cost if she skips doses or leaves prescriptions unfilled. Neither problem is described.\n**B. Compare records with external medication lists.** Comparing lists detects omissions, duplication and dosing errors. It does not correct an excessive prescribed dose.\n**C. Lower the antihypertensive to a low dose.** Her blood pressure is already at goal and the metabolic changes suggest harm from the higher dose.\n**D. Halve the bedtime sedative-hypnotic dose.** Halving zolpidem would not touch the metabolic changes, which fit the high thiazide dose. Review it separately: it can leave her drowsy the next morning, and the Beers list avoids it in older adults. If she stays on it, the immediate-release label dose is 5 mg for both women and men.\n\nTrap: Do not simply halve a bedtime sedative based on sex. The extended-release zolpidem dose for older adults is 6.25 mg for either sex.\n\nReference · Hazzard 8e, Ch. 22, p. 311. Ambien and Ambien CR prescribing information, section 2.2. AGS Beers Criteria 2023, Table 2.",
     "explanationParts": [
       {
         "text": "**Reduce the thiazide dose. A lower dose can often preserve blood pressure control while reducing metabolic adverse effects.**\n"
@@ -692918,7 +692918,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not simply halve a bedtime sedative based on sex. The extended-release zolpidem dose for older adults is 6.25 mg for either sex.\n\nReference · Hazzard 8e, Ch. 22, p. 311. Ambien and Ambien CR prescribing information, section 2.2."
+        "text": "\nTrap: Do not simply halve a bedtime sedative based on sex. The extended-release zolpidem dose for older adults is 6.25 mg for either sex.\n\nReference · Hazzard 8e, Ch. 22, p. 311. Ambien and Ambien CR prescribing information, section 2.2. AGS Beers Criteria 2023, Table 2."
       }
     ],
     "optionRationales": [
@@ -692947,7 +692947,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Halve the bedtime sedative-hypnotic dose.** Review zolpidem separately for next-morning impairment. For immediate-release tablets the geriatric label recommends 5 mg for both women and men."
+          "body": ". Halve the bedtime sedative-hypnotic dose.** Halving zolpidem would not touch the metabolic changes, which fit the high thiazide dose. Review it separately: it can leave her drowsy the next morning, and the Beers list avoids it in older adults. If she stays on it, the immediate-release label dose is 5 mg for both women and men."
         }
       ]
     ],
