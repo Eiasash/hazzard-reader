@@ -577796,19 +577796,19 @@
     "study/43s/sentence/fbd3136fa365f94abd09@fbd3136fa365f94abd09cccedc8bdb6f1f10877bc468fd1bcc78476c09ec0b26": {
       "source": "Hazzard 8e",
       "locator": "p. 634",
-      "firstSix": "On the other hand, certain conditions",
+      "firstSix": "On the other hand certain conditions",
       "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
     },
     "study/55s/sentence/3fa7711d5d4ef426982a@3fa7711d5d4ef426982acb6f2634c1aec7e25375b4bfd429ef8185a248c6b6e5": {
       "source": "Harrison 22e",
       "locator": "p. 3429",
-      "firstSix": "The proximal MCA (M1 segment) gives",
+      "firstSix": "The proximal MCA M1 segment gives",
       "sha256": "992852906a5744a84da4e9ccb452c7bac721a4213ed8aaeb1a9027036cf406ed",
       "also": [
         {
           "source": "Harrison 22e",
           "locator": "p. 3429",
-          "firstSix": "In the sylvian fissure, the MCA",
+          "firstSix": "In the sylvian fissure the MCA",
           "sha256": "5675ee5cd9c64faa67148c135cfab34e0bccd64517ab948e785dbccf5d2848c7"
         }
       ]
@@ -577816,13 +577816,13 @@
     "study/55s/sentence/6cd70c0ea2f40470625d@6cd70c0ea2f40470625d34858c8c5611363507ea3aca7544d8f32cd7b993d9e7": {
       "source": "Harrison 22e",
       "locator": "p. 3429",
-      "firstSix": "The proximal MCA (M1 segment) gives",
+      "firstSix": "The proximal MCA M1 segment gives",
       "sha256": "992852906a5744a84da4e9ccb452c7bac721a4213ed8aaeb1a9027036cf406ed",
       "also": [
         {
           "source": "Harrison 22e",
           "locator": "p. 3429",
-          "firstSix": "In the sylvian fissure, the MCA",
+          "firstSix": "In the sylvian fissure the MCA",
           "sha256": "5675ee5cd9c64faa67148c135cfab34e0bccd64517ab948e785dbccf5d2848c7"
         }
       ]
@@ -577878,13 +577878,13 @@
     "question/mcq-0f5980839fdcf9136b86fb63/option/0@36b1bb901938698ba749b052d6f06b7b51bec17f542b233253e984f5e34b8455": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
-      "firstSix": "TABLE 63-3 ■ MCKEITH CRITERIA FOR",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
       "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
       "also": [
         {
           "source": "Hazzard 8e",
           "locator": "p. 984",
-          "firstSix": "In the revised schema, core features",
+          "firstSix": "In the revised schema core features",
           "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
         }
       ]
@@ -577892,7 +577892,7 @@
     "question/mcq-69719194c4e703036dab54f6/opening@04294393579d6dcd883b29e7419ec9f978bd18d3dd16d5a40eaf383d4750f955": {
       "source": "Hazzard 8e",
       "locator": "p. 868",
-      "firstSix": "Again, providing the patient's caregivers with",
+      "firstSix": "Again providing the patient's caregivers with",
       "sha256": "5e57df78e94c678c0b5aa90eb149bb1d6d3ed68c1c89f32f519b088ce8d81251"
     },
     "question/mcq-69719194c4e703036dab54f6/opening@682969a0d9da5115f01ac0b2c7ef2de1ce074bfe9dfdcfd23cf992eed581e852": {
