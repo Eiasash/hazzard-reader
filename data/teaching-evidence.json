@@ -20687,12 +20687,6 @@
       "firstSix": "In a kyphoplasty an inflated bone",
       "sha256": "45f8d99a3d963bbea123d097911a98a9d7c17e534811d947fa2739509f7b64a1"
     },
-    "question/mcq-094e0babd0a33aa268c74793/option/2@acc976574d6aaaba3a79eadf9b611d03401aba69e773682cb1e758aa4d3a1007": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "In a study of patients who",
-      "sha256": "9cfd458be739c401f6d93fe158ec3e056ed481a6b764c2c64d8b2cb97410e054"
-    },
     "question/mcq-094e0babd0a33aa268c74793/option/3@3349621771b12263e4a36838e96b88f1fd1ab7aa4565684b00e3597b2a909b7c": {
       "source": "Hazzard 8e",
       "locator": "p. 1638",
@@ -42837,18 +42831,6 @@
       "firstSix": "Encephalitis due to underlying autoimmune or",
       "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
     },
-    "question/mcq-1dbdcd14969d75c22327d1d7/opening@2d9a5a0f6ed5d48273518ff0d61d9ef0c73599fe264add87aa333ee0673bbc30": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "The clinician must be aware that",
-      "sha256": "e877d01dcefcabec6345c575bf7fef38c1c1591a4cebe6b54c9a8ae4b1c44d0b"
-    },
-    "question/mcq-1dbdcd14969d75c22327d1d7/opening@69fe0fc92693da1f52da85373e5a343ed0e72909fd1569a5834f0558be1b35e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "At times the initial x-ray is",
-      "sha256": "549813fa0834c8c449f8df9b3484d0537cd4d37b8ac6cd29d8b2822c9b59c156"
-    },
     "question/mcq-1dbdcd14969d75c22327d1d7/option/2@0d50223835796cb98ca6b89822c588835c0792e4db9bb5dcddd5ed06ec40b2fa": {
       "source": "Hazzard 8e",
       "locator": "p. 1636",
@@ -42861,29 +42843,11 @@
       "firstSix": "In one study of MRIs of",
       "sha256": "b20a090f987f926001b9f79f2e6474bd0f6fd61eb70fe372de1ccd9fd3b1b434"
     },
-    "question/mcq-1dbdcd14969d75c22327d1d7/option/3@70f571e9776568bdc0a6ec8be6299d2b0b12ff7bd6cb4f768df39d3134e08b37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "At times the initial x-ray is",
-      "sha256": "549813fa0834c8c449f8df9b3484d0537cd4d37b8ac6cd29d8b2822c9b59c156"
-    },
     "question/mcq-1dbdcd14969d75c22327d1d7/option/3@d99448bf04222cd83d06f1112c57de35518687032036a7afe71b7202998b9d49": {
       "source": "Hazzard 8e",
       "locator": "p. 1631",
       "firstSix": "Pain and muscle spasm if present",
       "sha256": "edbcd140591ef373baa881529d97e2fe24ab8fe6d1cc9b2f93685aba2f9d75cb"
-    },
-    "question/mcq-1dbdcd14969d75c22327d1d7/trap@6e7ccd2cb04b1b63202fb2c5db5177f2cdaac3083d017731d11155b37b9e43d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "The clinician must be aware that",
-      "sha256": "e877d01dcefcabec6345c575bf7fef38c1c1591a4cebe6b54c9a8ae4b1c44d0b"
-    },
-    "question/mcq-1dbdcd14969d75c22327d1d7/trap@9c8d1ce63d6294cd082bcfb14cbc8275bbb165f85d133b502b09881e5dcda4c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
-      "sha256": "36a84fefbb0a44c0edf4127502f767b3658d6a5bf30626a0ccc8dbd4588a6a72"
     },
     "question/mcq-1dc5838a8ecef7d6ae5a1598/opening@79a7260e2ac373db2d104b9bf5ca160f690ada55f7b571b53550531858391fdc": {
       "source": "Hazzard 8e",
@@ -115568,35 +115532,17 @@
       "firstSix": "A meta-analysis showed a higher risk",
       "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
     },
-    "question/mcq-5b3c5045c946b0fc76f2d3a4/opening@a5ec982479bf22a57ef715f836e019a72c959e98a320de7c79cdb61162c1ae3c": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "In patients admitted to hospital salmon",
-      "sha256": "6797d4c7260d7d6dd259a06d4f69131615d91f97d2c53f68954cedf0eff5fbfd"
-    },
     "question/mcq-5b3c5045c946b0fc76f2d3a4/option/0@f6277dc000d09cc32156fe7c091bf2507f4aeb1aa3a05fd2c512b080bf4c81c3": {
       "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
       "locator": "PDF p. 44",
       "firstSix": "In patients admitted to hospital salmon",
       "sha256": "6797d4c7260d7d6dd259a06d4f69131615d91f97d2c53f68954cedf0eff5fbfd"
     },
-    "question/mcq-5b3c5045c946b0fc76f2d3a4/option/1@27ecef53564e90f93bbae83eb07ee13ad8e8167c2416fa016244c87b3d19e799": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Most experts in this field suggest",
-      "sha256": "9c0a2b7aedd4622aa5b398a244885e6f7fd1b3cf323784eda94d02b289395d27"
-    },
     "question/mcq-5b3c5045c946b0fc76f2d3a4/option/1@7d65428cc36b26b92d8723ace5c0edced447596073345088689b04182d48042a": {
       "source": "Hazzard 8e",
       "locator": "p. 1066",
       "firstSix": "Contraindications to VP and KP include",
       "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
-    },
-    "question/mcq-5b3c5045c946b0fc76f2d3a4/option/2@15c8a163eb3f5369a694d1c44dc051e1fe137220985ad7b7c6ae584abb66e85a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "For patients with chronic neuropathic pain",
-      "sha256": "05c398ad00d73eff1d5f2e4c35d557069286cdf922c64328a631fb4458b2f68a"
     },
     "question/mcq-5b3c5045c946b0fc76f2d3a4/option/3@8c726bc938ac9e446e439e1dc91f2f1462188b4779fb58b5b2172141644c4cfe": {
       "source": "Hazzard 8e",
@@ -140232,18 +140178,6 @@
       "locator": "p. 1634",
       "firstSix": "A complete examination of the passive",
       "sha256": "acfbb2c07be6e76c02cbaa9ddeea8ccea9c47ee8f27604f296cc9a9418eb057a"
-    },
-    "question/mcq-6f8298b7188075aee7c42d7b/option/1@4f8c6b3ed04950a32df6b1fdcaaa781634f39f70801ca62c949c35fb11bea98f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1634",
-      "firstSix": "A woman with sacral and buttock",
-      "sha256": "077bba9bb8ed086d0d5e61972c989c9700ed3945d55da631d9b913dac76639cb"
-    },
-    "question/mcq-6f8298b7188075aee7c42d7b/option/1@ccd568be20d36f6012db564d8a9c9c47b37279322693a23dea0afcc1d99f35aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1634",
-      "firstSix": "A woman with sacral and buttock",
-      "sha256": "077bba9bb8ed086d0d5e61972c989c9700ed3945d55da631d9b913dac76639cb"
     },
     "question/mcq-6f8298b7188075aee7c42d7b/option/2@2d4aa06a7bb19e9d9bcdf6f04d46a94f7275efbc7275b14dadcf9693a624e708": {
       "source": "Hazzard 8e",
@@ -170999,12 +170933,6 @@
       "sha256": "8219b5b3c1bae61666ddf26a38592b99bdf75553782ab6a882c6db7ac4e8915e",
       "source": "Hazzard 8e"
     },
-    "question/mcq-8a514bfc5ba51ab24031b86b/option/1@37c69d49db4ea9efc6fc33c703b5f524403d26ad621edfaa1830c34e58836bdf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "These symptoms are usually worse with",
-      "sha256": "a39432d1c36849f3c7688bbefccc479a08c1dc2af5ac137120c2ddff3468744b"
-    },
     "question/mcq-8a514bfc5ba51ab24031b86b/option/2@186d8a58c868294fa4e5cf896c4190fa8d9b1632118db083067c0f790119f7a4": {
       "source": "Hazzard 8e",
       "locator": "p. 1632",
@@ -174335,18 +174263,6 @@
       "locator": "p. 1639",
       "firstSix": "Stabilization may be achieved by isometric",
       "sha256": "1007ed7cef88b461e5dae1417ca547a6b09331ee8ff8e9b273e961ca4d9c6768"
-    },
-    "question/mcq-8d48627f5278a9439bcc6d4f/option/2@28ae23b171717b9f8f36ec95ef48de91fae05e546040d3ae9eebc658386243fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Adjunctive pain therapy with such agents",
-      "sha256": "de9ec3a40b9e50eaa4166663961856bdd3ec667100038372e2ddaaed4f732c38"
-    },
-    "question/mcq-8d48627f5278a9439bcc6d4f/option/2@70dadfdc8d2d75b2aca61fdd6c57e58810e08f34d33ad736d9d078f17a690897": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Adjunctive pain therapy with such agents",
-      "sha256": "de9ec3a40b9e50eaa4166663961856bdd3ec667100038372e2ddaaed4f732c38"
     },
     "question/mcq-8d48627f5278a9439bcc6d4f/option/3@4b37600df480f20e708336ec21ca24962ac51ca24973eed7029f8b1e44f4f9bd": {
       "source": "Hazzard 8e",
@@ -183923,66 +183839,6 @@
       "locator": "p. 616",
       "firstSix": "This effort has demonstrated unequivocally that",
       "sha256": "e0d7db60f899dc3276f5166f4e2129e6e05b61eefc45329131a9a40c79140354"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/opening@63d6375b6f4208a5d375a7dcd661c1c1aa0ad471d02b4a188673823a674c8c5e": {
-      "source": "subspecialty/2020_key.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "59ד",
-      "sha256": "3d1bfd48fbf2702725626179bc8a2ab5994b2d3f9d86977ef045d07a0467d7b7"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/opening@b930141514f4b861dbcbe222d736906cb34d7fdb5dfd5975561b23a65da10adf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Lying supine flexion or squatting helps",
-      "sha256": "f7294ec0a57617c6ca4019756e68aec9fbd9b59a39550ea1aa70a6a3f0b31d80"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/option/0@0df77fea590e123503b6ac0c5b70e29d5f4852d7026beb86b25028c7758fe305": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Positions that extend the spine standing",
-      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/option/1@b72fd7be57001adf14012016e8eed6b8f9c276aef16eac07403567f3115407ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Positions that extend the spine standing",
-      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/option/1@f8b9cfa0a97a4cad7f5f3e1ba0016b1e926370dd175b0aefe77f3cf11199bdde": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Positions that extend the spine standing",
-      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/option/2@29d484073e6b2c1fff76c606f2e81d1d08e2d44e5392cc0115615ad70e2a7758": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Any movement including rolling in bed",
-      "sha256": "0c99faa58fde6fe4278763f7322a7fa11a8aecbe46f73817ba5c351753edc332"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/option/3@79c08668411c14a5ad9b9f94f20ac195d10ac7aea4738d687ff99a361715865a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Lying supine flexion or squatting helps",
-      "sha256": "f7294ec0a57617c6ca4019756e68aec9fbd9b59a39550ea1aa70a6a3f0b31d80"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/option/3@95c0d0114dc059d68e563b6aa1be0f7f846a7a05d02813d83fcedf355d7c3783": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Lying supine flexion or squatting helps",
-      "sha256": "f7294ec0a57617c6ca4019756e68aec9fbd9b59a39550ea1aa70a6a3f0b31d80"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/trap@200a91d8b40a2b0156a4d8ecaa212be556472376fc7df9246c84f3dfe081d666": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Flexion of the lumbar spine decreases",
-      "sha256": "31f2a4c90dfb2ce6c83c96f1a5c39dcfe5fc0a8a690c2a79c30321a55731743c"
-    },
-    "question/mcq-9512d5398ddbd032e93d9aa1/trap@976085a820146633caa7e19176dbbd98df8b1d316bb5dcdcd963c4708f4768cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "Flexion of the lumbar spine decreases",
-      "sha256": "31f2a4c90dfb2ce6c83c96f1a5c39dcfe5fc0a8a690c2a79c30321a55731743c"
     },
     "question/mcq-951c823a478f4026c20d4bad/opening@acf3a617985c454763d0a68de37618040a19668fc5ff6f17e0421ddc75a98a71": {
       "source": "Hazzard 8e",
@@ -200767,18 +200623,6 @@
       "locator": "p. 1636",
       "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
       "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
-    },
-    "question/mcq-a41da8d2368fbd84594bf843/option/0@b542f6842d1cd132376923dea53d3d66c2eb3e0783091807250a07d7834236ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
-      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
-    },
-    "question/mcq-a41da8d2368fbd84594bf843/option/0@cdc1096e420fcad4055540af179471e8389bab6c81261dfa905278ab0fb51b37": {
-      "source": "Harrison 22e",
-      "locator": "p. 3563",
-      "firstSix": "Risk factors include an impaired immune",
-      "sha256": "1ae40d725fb1fcda87bd53f55bcf7872ef680e477229533cf3e60df44a0989fe"
     },
     "question/mcq-a41da8d2368fbd84594bf843/option/2@12985d44980a662ce36b699abb6db7ffb8cba8cc635d3eb7efdf0cd0e93e57bb": {
       "source": "Hazzard 8e",
@@ -228565,23 +228409,11 @@
       "firstSix": "Most experts in this field suggest",
       "sha256": "9c0a2b7aedd4622aa5b398a244885e6f7fd1b3cf323784eda94d02b289395d27"
     },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@094c79214f063b64ba1d0dd11ad6068d68d11b9cea929dcca334149ed93ae188": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Surgery should be considered only if",
-      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
-    },
     "question/mcq-bc0d371199bfb320dbc9d7d5/option/3@07c504b76e3037cb591e8608a4c6a7131cfc8a7b4cd27a42bdf68a922f195924": {
       "source": "Hazzard 8e",
       "locator": "p. 1640",
       "firstSix": "Epidural steroids may be helpful in",
       "sha256": "958b0faef3ae5e0fd84e3dace75bbaa34fb9afd8e10e3af940342d9bd9648821"
-    },
-    "question/mcq-bc0d371199bfb320dbc9d7d5/trap@9f3d78d479ccb2d57342810e8e1076760344fa4f3dee87211150ea6d2bb132f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Surgery should be considered only if",
-      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
     },
     "question/mcq-bc165c69b81b3e3d1737f866/opening@2b2fad600076f8fa9473c84a0c7537e232a70dbbdcf26add9aac0f51307fe36e": {
       "source": "Hazzard 8e",
@@ -233356,18 +233188,6 @@
       "locator": "p. 1631",
       "firstSix": "The clinician must be alert to",
       "sha256": "91303d80b2474aa0f3e7ccbfb06c05bce7d80c22dca233b7b3f7a6af7bb57440"
-    },
-    "question/mcq-c035044fc152ae0d4df537c1/option/1@398dc79fcfc352857a86acf369c0e72c833a8ec7dac3c8d37b5ca118e156c744": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
-      "sha256": "39979c313decd843df7927a8003ea47a8a36329afa33cd815773ecb5e728ba18"
-    },
-    "question/mcq-c035044fc152ae0d4df537c1/option/1@4ce4f39099b30d1434dc43ebfdfe18687952fb442675e5c9fd8d37047fe891be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1630",
-      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
-      "sha256": "39979c313decd843df7927a8003ea47a8a36329afa33cd815773ecb5e728ba18"
     },
     "question/mcq-c035044fc152ae0d4df537c1/option/2@4e4f2083014dc1b848a0b5bdfa007ea9c0359c23582e41b6e343908432258a02": {
       "source": "Hazzard 8e",
@@ -282137,18 +281957,6 @@
       "locator": "p. 1631",
       "firstSix": "Height loss and kyphosis should heighten",
       "sha256": "22a919add6e421d4041220fb822172a7e1365722dc4a1f9cad3739365418163f"
-    },
-    "question/mcq-ebab75ef46efa1ab0af51a43/option/0@6d300ffa3f5b534388ea7967f8243ce6a64de4c0f45ea2a48c290a06cf8f08a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "Those that occur slowly especially in",
-      "sha256": "33f08856b1aef6e4ccd46aec1f83b2e84eaccfd46bf049a85599741e8675fee8"
-    },
-    "question/mcq-ebab75ef46efa1ab0af51a43/option/1@340714e850fa59c1f623ca2ebd3a67ebe7c5867eb1bb03647de65265cdf825d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
     },
     "question/mcq-ebab75ef46efa1ab0af51a43/option/2@267738dbf709838d4dec66f4ec9a96c4a60e6a6a1f3bcc628dab8d9260f8edfc": {
       "source": "Hazzard 8e",
@@ -522287,12 +522095,6 @@
       "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
       "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
     },
-    "study/102s/sentence/3d7b5888ed62bd0ea135@3d7b5888ed62bd0ea135663d6b9dad296661d59c991764465685aaa4500f86ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Surgery should be considered only if",
-      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
-    },
     "study/102s/row/303c777432466a827928@cef5e64418de06dd4708a25d46497d17cc5f098f1351ebf369b7352642ac8e9f": {
       "source": "Harrison 22e",
       "locator": "p. 2883",
@@ -522854,6 +522656,546 @@
           "locator": "p. 1630",
           "firstSix": "Tumors usually present with a gradual",
           "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95"
+        }
+      ]
+    },
+    "question/mcq-1dbdcd14969d75c22327d1d7/option/3@68a88b3d96357e7407e7c584cc36bfbab652c8df0314f9fd91cc0a8906012538": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "At times the initial x-ray is",
+      "sha256": "549813fa0834c8c449f8df9b3484d0537cd4d37b8ac6cd29d8b2822c9b59c156",
+      "also": [
+        {
+          "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
+          "locator": "section: 4.3. MRI Scans",
+          "firstSix": "Bone marrow edema is indicative of",
+          "sha256": "c8e7a7dcdf3b6bf1be643650cb1304d32feae0a8872097981ded01e0fc5aafdc"
+        }
+      ]
+    },
+    "question/mcq-6f8298b7188075aee7c42d7b/option/1@981b1b59625235c9fe13d45d9e315bc2a2b8d8fd06e55ef324790d3ce55dcd16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "Patients with osteoporotic sacral fractures will",
+      "sha256": "e033e82009077e41fff36c8e44bafec859f4e7fc1f521eca2f3574f6660dd92c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "Associated neurologic sequelae are rare however",
+          "sha256": "9cf04c0fb8714ad7070ebe6cfc75912252c74e9960ae4bab50398ddbb62bee74"
+        }
+      ]
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@bab15d314f058e99e07a8f48c6afc85f29708fa3e72830382c23a0ef92d6e614": {
+      "source": "Harrison 22e",
+      "locator": "p. 128",
+      "firstSix": "Lumbar nerve root decompression is indicated",
+      "sha256": "1845ea92c13d2886ceb51c44e83d6fd31f6ae737df11e8f77fbfb81d290188ae"
+    },
+    "question/mcq-c035044fc152ae0d4df537c1/option/1@d726213c58fb53fa58f523d376544fb25d65c208ccc8493d2e8ac8539adc9508": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Vertebral column tumors cause bone remodeling",
+      "sha256": "dadc65c4fd0177d02f8582b5e943baa065340cd31549c3528eaec4ce5869babf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1630",
+          "firstSix": "However acute onset of pain that",
+          "sha256": "2284eb586fec478939559fd2b1829f0dff962a325d22b417b126677e78937ce9"
+        }
+      ]
+    },
+    "question/mcq-5b3c5045c946b0fc76f2d3a4/option/2@d04832121844f369f9df2fc66025384cae99ef82ee0079e9507efe4764950924": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Avoid Moderate Strong History of falls",
+      "sha256": "1356664bd29ab132e9b6e769a2c9b3bfe6b45c001023363ce204004d7effa859",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "If one of the drugs must",
+          "sha256": "ad2e88c8f5a827a912fcd6c153b952bff6b7a89b1c2c6b93fba449a471d5d40a"
+        }
+      ]
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/3@c6c4429ebb7e7a7622733bf07a74910bb405dfd88cc9d494a6566f2554a2fedf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lying supine flexion or squatting helps",
+      "sha256": "f7294ec0a57617c6ca4019756e68aec9fbd9b59a39550ea1aa70a6a3f0b31d80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1632",
+          "firstSix": "Positions that extend the spine standing",
+          "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+        }
+      ]
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/trap@b81099d94f6af825ddbb084c379473c8921e6043628c5eb51660b7ced3c4e193": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lumbar facet joint osteophytes can lead",
+      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1632",
+          "firstSix": "Flexion of the lumbar spine decreases",
+          "sha256": "31f2a4c90dfb2ce6c83c96f1a5c39dcfe5fc0a8a690c2a79c30321a55731743c"
+        }
+      ]
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/trap@38625948a2bf7ba365c359393fbdd10596223a1aad5e56cabf6b33ccc88a1386": {
+      "source": "Harrison 22e",
+      "locator": "p. 128",
+      "firstSix": "Lumbar nerve root decompression is indicated",
+      "sha256": "1845ea92c13d2886ceb51c44e83d6fd31f6ae737df11e8f77fbfb81d290188ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1640",
+          "firstSix": "Epidural steroids may be helpful in",
+          "sha256": "958b0faef3ae5e0fd84e3dace75bbaa34fb9afd8e10e3af940342d9bd9648821"
+        }
+      ]
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/opening@e0dbaf15b99ccff9e786c1670ee720debd35e890b7c7b31e5bd082bf26ee3958": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "59ד",
+      "sha256": "3d1bfd48fbf2702725626179bc8a2ab5994b2d3f9d86977ef045d07a0467d7b7"
+    },
+    "study/102s/sentence/f04a08b0b733c98af8db@f04a08b0b733c98af8db420ef549a6a01791e6175235df2984443909dd211a82": {
+      "source": "Harrison 22e",
+      "locator": "p. 128",
+      "firstSix": "Lumbar nerve root decompression is indicated",
+      "sha256": "1845ea92c13d2886ceb51c44e83d6fd31f6ae737df11e8f77fbfb81d290188ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1640",
+          "firstSix": "Surgery should be considered only if",
+          "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
+        }
+      ]
+    },
+    "question/mcq-a41da8d2368fbd84594bf843/option/0@284c017b3f72de8e686ab738e6c0d3c8b34e45dcd5473d8010adfd9b888fde08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3563",
+          "firstSix": "Risk factors include an impaired immune",
+          "sha256": "1ae40d725fb1fcda87bd53f55bcf7872ef680e477229533cf3e60df44a0989fe"
+        }
+      ]
+    },
+    "question/mcq-5b3c5045c946b0fc76f2d3a4/option/2@5ed343ac13190f75c5c98289d518b6ea192ab7a7104f3dd42ebc2618f49cb3cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "For patients with chronic neuropathic pain",
+      "sha256": "05c398ad00d73eff1d5f2e4c35d557069286cdf922c64328a631fb4458b2f68a"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/key-note@9054c50fffa0eea1e09603b1f1f591cfc0d8bd5fc0ec95907179911e4c01bc7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lying supine flexion or squatting helps",
+      "sha256": "f7294ec0a57617c6ca4019756e68aec9fbd9b59a39550ea1aa70a6a3f0b31d80"
+    },
+    "question/mcq-5b3c5045c946b0fc76f2d3a4/opening@e80bdf05fbace8585ec2424b1af6088c5213e0c91f4a3e33b16da0ab5bfbeb4a": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In patients admitted to hospital salmon",
+      "sha256": "6797d4c7260d7d6dd259a06d4f69131615d91f97d2c53f68954cedf0eff5fbfd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1638",
+          "firstSix": "Opioids when necessary should be used",
+          "sha256": "564c281027bd2e378560b2a18ee2e08728028ecf34825b9bc63b9a3de4334afd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1066",
+          "firstSix": "Contraindications to VP and KP include",
+          "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
+        }
+      ]
+    },
+    "question/mcq-ebab75ef46efa1ab0af51a43/option/0@bdefb02c429d88e818d146483a1be8c9ace22eb61038efd4f285ceaceafa36e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Height loss and kyphosis should heighten",
+      "sha256": "22a919add6e421d4041220fb822172a7e1365722dc4a1f9cad3739365418163f"
+    },
+    "question/mcq-ebab75ef46efa1ab0af51a43/option/1@95dbb7386b39ce3e0a92eedcbb13f902e3ba1c7c60bbd5ffcf2086e15c629d9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Height loss and kyphosis should heighten",
+      "sha256": "22a919add6e421d4041220fb822172a7e1365722dc4a1f9cad3739365418163f"
+    },
+    "question/mcq-c035044fc152ae0d4df537c1/option/1@48358f40b0b4ced0bdebe10025d49617134a027a0895b72287e9fc0fdcb083df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "The clinician must be alert to",
+      "sha256": "91303d80b2474aa0f3e7ccbfb06c05bce7d80c22dca233b7b3f7a6af7bb57440"
+    },
+    "question/mcq-ebab75ef46efa1ab0af51a43/option/1@46add74be8a5c8ed5700b2d349507814046ca5f49bf262b1a3759ed93ffeb7f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "The condition should be distinguished from",
+      "sha256": "3436c75de48aa7f25400b1c0b94c434db226ba50ea3c7524e5d9ef2735755b21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1633",
+          "firstSix": "Spinal involvement is characterized by the",
+          "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+        }
+      ]
+    },
+    "question/mcq-5b3c5045c946b0fc76f2d3a4/opening@e8e9d98fede946a17287ef3357edd0bdecda8a308dec477141925495ff372eef": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In patients admitted to hospital salmon",
+      "sha256": "6797d4c7260d7d6dd259a06d4f69131615d91f97d2c53f68954cedf0eff5fbfd"
+    },
+    "question/mcq-ebab75ef46efa1ab0af51a43/option/0@113cd787b5806970b54c0a462eefa675b1d226c49b301b9386b41d1f9caaa7f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Those that occur slowly especially in",
+      "sha256": "33f08856b1aef6e4ccd46aec1f83b2e84eaccfd46bf049a85599741e8675fee8"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/trap@7beaa64f1d1f83e41a643cb2cb5d33f9eb48ea60222d7770ceeecebc77eff068": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Rarely do lower extremity symptoms follow",
+      "sha256": "1806d45674efd3242e6bd5f769b9e169808dfb4895afb294027de240394f62a0"
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/trap@40dce710fc3001ae984005ae8c40e5a55e17de2e9737db381af7e8761a579769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Surgery should be considered only if",
+      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63"
+    },
+    "question/mcq-1dbdcd14969d75c22327d1d7/trap@9507ec16760d9c859db35a7f7fea58c47394d68449d9bb86ce33cadae4c51980": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "In one study of MRIs of",
+      "sha256": "b20a090f987f926001b9f79f2e6474bd0f6fd61eb70fe372de1ccd9fd3b1b434"
+    },
+    "question/mcq-8d48627f5278a9439bcc6d4f/option/2@bc4dde51958cc9aa66727c9d92f1c9d77cc57e1008c92c9a6810e1f8f858b77a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Adjunctive pain therapy with such agents",
+      "sha256": "de9ec3a40b9e50eaa4166663961856bdd3ec667100038372e2ddaaed4f732c38",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Central nervous system Antidepressants with strong",
+          "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Despite their efficacy at low doses",
+          "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+        }
+      ]
+    },
+    "question/mcq-c035044fc152ae0d4df537c1/option/1@bb05d996863277e94319d310591f2ddaf83206cc20220eeb59181c553e394c01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1630",
+          "firstSix": "Tumors usually present with a gradual",
+          "sha256": "d2006507460f9809b5765aa8958a41d858252d54bcf85b0e975a53e33f9f2a95"
+        }
+      ]
+    },
+    "question/mcq-094e0babd0a33aa268c74793/option/2@157a1c652567a8703d5e0f2949c9bfb5157e8765b82225468625e83489af0999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "In a kyphoplasty an inflated bone",
+      "sha256": "45f8d99a3d963bbea123d097911a98a9d7c17e534811d947fa2739509f7b64a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1638",
+          "firstSix": "Current evidence supporting use of these",
+          "sha256": "27b0dd86bb2c5d3aa6ca89b462727f0653d5e5161195bdfaf69e4016984fc823"
+        }
+      ]
+    },
+    "question/mcq-8a514bfc5ba51ab24031b86b/option/1@9a518c4e9ddafe56015d087a851087109dfa8535ecd4fe335c382144eabd3ad2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2172",
+      "firstSix": "The most typical symptom is intermittent",
+      "sha256": "bba069e985a9c7062a76933b4601caa2e816d1c776bf4c39108cd57c29b6b6e8"
+    },
+    "question/mcq-1dbdcd14969d75c22327d1d7/opening@0ecd0484e2c92742c28b1b1cb101577157074826d88b7919dc81d5bb7e2228b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1630",
+      "firstSix": "TABLE 102-1 DIFFERENTIAL DIAGNOSES FOR BACK",
+      "sha256": "36a84fefbb0a44c0edf4127502f767b3658d6a5bf30626a0ccc8dbd4588a6a72"
+    },
+    "question/mcq-8a514bfc5ba51ab24031b86b/option/2@23e327ececfc55e843bc4f4b03dcf134fb8067123a1b156a61e692df77968d0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 130",
+      "firstSix": "Besides neck pain cervical radiculopathy is",
+      "sha256": "64b44364fb44cb9e762f4db2a43accb2800af21edf9b98870bf7c415c6da49a4"
+    },
+    "question/mcq-8d48627f5278a9439bcc6d4f/option/2@9d7035bd866afcf5f90886a6ae8223068995a94ef7203b2a4e4c944262dc9d82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Adjunctive pain therapy with such agents",
+      "sha256": "de9ec3a40b9e50eaa4166663961856bdd3ec667100038372e2ddaaed4f732c38",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1640",
+          "firstSix": "Pain that occurs only with movement",
+          "sha256": "f3b051a013cf90f45df0541c6bd71aaced9d148440b5764c96c8223b572fc0fd"
+        }
+      ]
+    },
+    "question/mcq-5b3c5045c946b0fc76f2d3a4/option/0@d71b6daf570e56db38d99dd951a468ca7e7905bfea38fd760da923646a151f86": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In patients admitted to hospital salmon",
+      "sha256": "6797d4c7260d7d6dd259a06d4f69131615d91f97d2c53f68954cedf0eff5fbfd"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/0@d13527c9104ca144fe2b1bf030fedd779ea104c0b4a39dcf85f25fb6d72fe1d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "TABLE 102-4 CHARACTERISTICS OF MECHANICAL LOW",
+      "sha256": "bcd09c57bd8715605cd48e1878532066e7d2ca3114c2f2d2103d7240f337ec80"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/2@38efb6a7486d21a9b86bcf3b269ec7cdfd08e41da3d26366f97de33093dcc49d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "Severe pain in any position which",
+      "sha256": "a6d2aa69fd94a1fc961a45cb6a2a299e73c7939ce2fef51ca5b8575b9bd631c3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "Any movement including rolling in bed",
+          "sha256": "0c99faa58fde6fe4278763f7322a7fa11a8aecbe46f73817ba5c351753edc332"
+        }
+      ]
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/2@8b73c1d17ab6b9fe35eea9f2d525fb69a2ce1fa43205a25b0567e809189747c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lumbar spinal stenosis should not produce",
+      "sha256": "4031fb3a47663fa55765b9fc9f19b77b449de82d4be142915897d072270bb163"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/0@d9d065026047492278bafcad20c6b1a704d0a9dad4d20dc69e1264e71c54b606": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lumbar spinal stenosis should not produce",
+      "sha256": "4031fb3a47663fa55765b9fc9f19b77b449de82d4be142915897d072270bb163",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1632",
+          "firstSix": "Positions that extend the spine standing",
+          "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+        }
+      ]
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/opening@261c024683dd352ed57e643dcb08a4fd29c9fe864cadecae5257329ab57fa948": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lumbar spinal stenosis should not produce",
+      "sha256": "4031fb3a47663fa55765b9fc9f19b77b449de82d4be142915897d072270bb163",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Lumbar facet joint osteophytes can lead",
+          "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+        }
+      ]
+    },
+    "question/mcq-1dbdcd14969d75c22327d1d7/trap@607d6ce7c8ecea8f14c54a759a1d58632a14dbfb93e9dc8f910777d31789c59e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "The clinician must be aware that",
+      "sha256": "e877d01dcefcabec6345c575bf7fef38c1c1591a4cebe6b54c9a8ae4b1c44d0b",
+      "also": [
+        {
+          "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
+          "locator": "section: 4.3. MRI Scans",
+          "firstSix": "MRI's high sensitivity to edema allows",
+          "sha256": "2e5710d99d6df35a29ca5acdef795aecf99ef4283e06e55382a5b7943de5a97b"
+        }
+      ]
+    },
+    "question/mcq-8a514bfc5ba51ab24031b86b/option/1@fe33c76cbc6c4341d582292047b83d5815a4928ea869e2cbf09222d9fa6ecfab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Positions that extend the spine standing",
+      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Lumbar facet joint osteophytes can lead",
+          "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+        }
+      ]
+    },
+    "question/mcq-094e0babd0a33aa268c74793/current-practice@7231f54e037595bd05b9373f92d4878808bd3180cb4ff040d12b0688aeb1817b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "The pain score was significantly decreased",
+      "sha256": "d05d05b9bd210f0801d06fb5b4e2082de1882eb11fb525637ff3183661e4a398"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/key-note@66e5be018058471042a401a79e1201371f3f1ba045e93db52e61923c0f557eda": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "59ד",
+      "sha256": "3d1bfd48fbf2702725626179bc8a2ab5994b2d3f9d86977ef045d07a0467d7b7"
+    },
+    "question/mcq-094e0babd0a33aa268c74793/option/2@f23834e159861ccfadf2529317c4409604c1eac1625260aa08faa75e986312c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "In a study of patients who",
+      "sha256": "9cfd458be739c401f6d93fe158ec3e056ed481a6b764c2c64d8b2cb97410e054"
+    },
+    "question/mcq-a41da8d2368fbd84594bf843/option/0@f826b61109e0949524c60ec3d079bde75200c6bd0fb29a37bededec57a704551": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "A sacral insufficiency fracture should be",
+      "sha256": "556c85806388688af965a71ee0cdf721087389a29dccaca738b710e097eb835f"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/3@53d53f3116bfc31be25bc7dc087099ad0b2a6cee0b70440e14d1155d56f0defb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lumbar spinal stenosis should not produce",
+      "sha256": "4031fb3a47663fa55765b9fc9f19b77b449de82d4be142915897d072270bb163",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Lumbar facet joint osteophytes can lead",
+          "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+        }
+      ]
+    },
+    "question/mcq-094e0babd0a33aa268c74793/current-practice@197e5d9ef07c09d717e1610aac2d322c357944670a7dd70d9f4781926c613dc8": {
+      "source": "guidelines/PubMed-30677181-Ebeling-2019-ASBMR-vertebral-augmentation-abstract.txt",
+      "locator": "section: USA.",
+      "firstSix": "Routine use of vertebral augmentation is",
+      "sha256": "f536e21b953413d69025118c93b0d69fbc6f96b95956f15070696c8df8e5c3d4"
+    },
+    "question/mcq-094e0babd0a33aa268c74793/current-practice@f42ce07d7e704239ce6ef468b42cecf8c47226e27efa4d4cbe2279f45b7ba160": {
+      "source": "guidelines/PubMed-30677181-Ebeling-2019-ASBMR-vertebral-augmentation-abstract.txt",
+      "locator": "section: USA.",
+      "firstSix": "For patients with acutely painful VF",
+      "sha256": "35b0d4d976521b3b5754f5eb181f2d55d6e52492a0e95baf6ede4c1040472440",
+      "also": [
+        {
+          "source": "guidelines/PubMed-30677181-Ebeling-2019-ASBMR-vertebral-augmentation-abstract.txt",
+          "locator": "section: USA.",
+          "firstSix": "There is also insufficient evidence to",
+          "sha256": "7cad70c76d712d6e3468fb3282c7fcae91c6e8bfb21072dd7ff61156ac85d62a"
+        }
+      ]
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/1@51298a8eb2b7f284afd0a5f78720848ee338ee11d3699cb4bf41ba2b23d030db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Positions that extend the spine standing",
+      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/1@940705c77f748d4b0c545c3e508f1d10315bff4356cc34bb06983bd4786ac54b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lumbar facet joint osteophytes can lead",
+      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+    },
+    "question/mcq-a41da8d2368fbd84594bf843/option/0@202354de45aa5a72f92fc9b672b8591f2c927206b3b1d37c28cbd67594d122e8": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "15ב",
+      "sha256": "354a34e6599e719fd1d906a267bec0e030ceaa7286fbdd7cec4d348a24a581fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1636",
+          "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+          "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+        }
+      ]
+    },
+    "question/mcq-1dbdcd14969d75c22327d1d7/opening@ccb3a21de29338ef1ab695e4eccd68ca9bcea45acce7b7793f9f17b3a42cc85d": {
+      "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
+      "locator": "section: 4.3. MRI Scans",
+      "firstSix": "MRI's high sensitivity to edema allows",
+      "sha256": "2e5710d99d6df35a29ca5acdef795aecf99ef4283e06e55382a5b7943de5a97b",
+      "also": [
+        {
+          "source": "guidelines/PMC11508230-2024-radiological-diagnosis-vertebral-compression-fractures.xml",
+          "locator": "section: 4.4. Nuclear Medicine",
+          "firstSix": "In VCFs bone scans can reveal",
+          "sha256": "ac604fef004b47420604f3b9e2d05928e40597196ecfb49d42325f17d8b33189"
+        }
+      ]
+    },
+    "question/mcq-6f8298b7188075aee7c42d7b/option/1@63524561c5d46c77e2d8d5365363b0ebcd4d5b9241e5ae81c5205927b33c5410": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1634",
+      "firstSix": "A woman with sacral and buttock",
+      "sha256": "077bba9bb8ed086d0d5e61972c989c9700ed3945d55da631d9b913dac76639cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1631",
+          "firstSix": "The application of pressure to the",
+          "sha256": "6be00a5c69b01a306ad80f81535bfbf51889d82001c8c453191e71796ad88323"
+        }
+      ]
+    },
+    "question/mcq-bc0d371199bfb320dbc9d7d5/option/2@3580fa9874ec2abab8e1bfd0ac42df3ba8ce0caa4f5a4e0965e0ce16ef807cc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Surgery should be considered only if",
+      "sha256": "accb46d8878bae12ba11869b7c7234bbd94a4df3750c4ae789a4537664fc1f63",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 128",
+          "firstSix": "Lumbar nerve root decompression is indicated",
+          "sha256": "1845ea92c13d2886ceb51c44e83d6fd31f6ae737df11e8f77fbfb81d290188ae"
+        }
+      ]
+    },
+    "question/mcq-5b3c5045c946b0fc76f2d3a4/option/1@7887812f595df303b567522c5b99f082f3cc86f2db01616648bfda67f69300db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "Most experts in this field suggest",
+      "sha256": "9c0a2b7aedd4622aa5b398a244885e6f7fd1b3cf323784eda94d02b289395d27",
+      "also": [
+        {
+          "source": "guidelines/PubMed-30677181-Ebeling-2019-ASBMR-vertebral-augmentation-abstract.txt",
+          "locator": "section: USA.",
+          "firstSix": "Routine use of vertebral augmentation is",
+          "sha256": "f536e21b953413d69025118c93b0d69fbc6f96b95956f15070696c8df8e5c3d4"
         }
       ]
     }
@@ -526564,8 +526906,8 @@
       "change": "6b2d2a0e2058ce0a9997ea4a15266d246ec633d4e33704ddb070a833ceeda933"
     },
     "question/mcq-094e0babd0a33aa268c74793": {
-      "change": "015d3c20ba7436f8c6bdefdbe21c54d9395bfd038746be755d15eebb0c400f7d",
-      "issue": "explanation-contrast"
+      "issue": "t11-2712/s102/mcq-094e0babd0a33aa268c74793",
+      "change": "1fbbb9f48d65afb4c047355f39785da5665d40e70b808fa238abdfd359092e8a"
     },
     "question/mcq-09535b884d302be802aece78": {
       "issue": "explanation-contrast",
@@ -528692,8 +529034,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-1dbdcd14969d75c22327d1d7": {
-      "issue": "explanation-contrast",
-      "change": "a576db752f54da410999989191d084d36c959021b7e5bfcb68ca98b6edb3778e"
+      "issue": "t11-2712/s102/mcq-1dbdcd14969d75c22327d1d7",
+      "change": "9dc941ac389e75c13fd3748be83ac613d7efeecea7c5397a6165de824b5b7158"
     },
     "question/mcq-1dc5838a8ecef7d6ae5a1598": {
       "issue": "explanation-contrast",
@@ -535560,8 +535902,8 @@
       "change": "38e0851ef5367bd1602216c1f85805ef671348920f0b4edd5355a76acf6e2c20"
     },
     "question/mcq-5b3c5045c946b0fc76f2d3a4": {
-      "change": "ceff4a0092de54b4178d960af464db652701a19701a68f34f89f7603838bd5c5",
-      "issue": "explanation-contrast"
+      "issue": "t11-2712/s102/mcq-5b3c5045c946b0fc76f2d3a4",
+      "change": "c194375fb53512656b16c5a0305ed99e309e2d1a8ff70c1d02bce2feac072ed0"
     },
     "question/mcq-5b3d02f7a411a9e6864e2e44": {
       "issue": "parked-unchecked-16.12.2026",
@@ -537756,8 +538098,8 @@
       "change": "0b78e6898a36f7136b1afa1890b34c69c294dac2862c5d72c3c0160759d91a9f"
     },
     "question/mcq-6f8298b7188075aee7c42d7b": {
-      "change": "191773da5331683e899079904feadb8fa22391c5ad8e3573e2e54d59eb571cf7",
-      "issue": "explanation-contrast"
+      "issue": "t11-2712/s102/mcq-6f8298b7188075aee7c42d7b",
+      "change": "b2ef6fe99086df52f81705eeebfd90370d46c356500f8d2e2de25c80e61ce8ac"
     },
     "question/mcq-6f8426ae4684b83a52880f44": {
       "issue": "explanation-contrast",
@@ -540540,8 +540882,8 @@
       "change": "bfbdf099213e3b428a461215f68b597c2c62a0449db4bbca095d7c3e00dc1d9c"
     },
     "question/mcq-8a514bfc5ba51ab24031b86b": {
-      "issue": "official-explanation",
-      "change": "e2fdb29defa0817fe622e310a71116b7eceb02297ff79d4d15d28df2e6f8e589"
+      "issue": "t11-2712/s102/mcq-8a514bfc5ba51ab24031b86b",
+      "change": "13f466a5645f07c28035fdb7a446c8fa15876db4bd92796719300d600191d4ad"
     },
     "question/mcq-8a5c84ea858a449d8ec7bf6c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -540872,8 +541214,8 @@
       "change": "d5b14b9f2af08fb165df5e0f48b79ea390b32fd05eb3f31c9855ae659bd15d65"
     },
     "question/mcq-8d48627f5278a9439bcc6d4f": {
-      "issue": "explanation-contrast",
-      "change": "abfa6f7ff88d49da2c468f1ef71553e13803563522feff4af25fecb66c8ca9f2"
+      "issue": "t11-2712/s102/mcq-8d48627f5278a9439bcc6d4f",
+      "change": "ba48dc4e458b7a4083aa17e4c8f2fe26d45c4836df9fae6bba2e4294e7c809cc"
     },
     "question/mcq-8d529758d2ad6a0a3973de85": {
       "issue": "explanation-contrast",
@@ -541776,8 +542118,8 @@
       "change": "f312366192843748064feead6693a5842945a27eee5ded1d4bd5900b64346ee1"
     },
     "question/mcq-9512d5398ddbd032e93d9aa1": {
-      "issue": "explanation-contrast",
-      "change": "4b5df27405881429ae9e20c76e4370bd6fd175a4461653f1d60a9de6f8dfc895"
+      "issue": "t11-2712/s102/mcq-9512d5398ddbd032e93d9aa1",
+      "change": "3fcbcadd2116564e90edf5481fefc8a5f52d4568bb247287c8e1812609757435"
     },
     "question/mcq-951c823a478f4026c20d4bad": {
       "issue": "explanation-contrast",
@@ -543360,8 +543702,8 @@
       "change": "63acf87daf266aa5cc5cd6ff71f59bfb2f4cb4cbe4a0bee7e7f8347e0338a9c0"
     },
     "question/mcq-a41da8d2368fbd84594bf843": {
-      "issue": "explanation-contrast",
-      "change": "dd1c342938e18c041c161f0827cf356f8b71ee6a3320072eac3009a4b11ba31d"
+      "issue": "t11-2712/s102/mcq-a41da8d2368fbd84594bf843",
+      "change": "4836f38dda8b8aa28be70de21e975231ece7e920da7c58f6a6b3bad7d4dbc269"
     },
     "question/mcq-a42ac982e83380e4b9345aeb": {
       "issue": "parked-unchecked-16.12.2026",
@@ -545860,8 +546202,8 @@
       "change": "a559d3fe05e5d19b210fd3331f1aa60c3061e80a32b04cdf1e3e918d4bfb1669"
     },
     "question/mcq-bc0d371199bfb320dbc9d7d5": {
-      "change": "56780c8596a9bfbed9acf55e0a9b677dc8625f5706fa9c990ea25ea3d422c07f",
-      "issue": "explanation-contrast"
+      "issue": "t11-2712/s102/mcq-bc0d371199bfb320dbc9d7d5",
+      "change": "131224062dc81b4150320b8c8d504583082f0fe6cef65722202993b35c306fe7"
     },
     "question/mcq-bc165c69b81b3e3d1737f866": {
       "issue": "explanation-contrast",
@@ -546328,8 +546670,8 @@
       "change": "5944ed913d96e5e550c948e93712d046389ba3f7f7435c5a6adc2dcf061bb1cd"
     },
     "question/mcq-c035044fc152ae0d4df537c1": {
-      "change": "356d8571a7566c2a6f162c96b2cd6026a53352e041643ae119099a3f9c2a95c7",
-      "issue": "explanation-contrast"
+      "issue": "t11-2712/s102/mcq-c035044fc152ae0d4df537c1",
+      "change": "f3fa4bd9f6635a28e67c64a718451821f2f8604e3be2dad7ae4cd7a2b85c4d79"
     },
     "question/mcq-c03b21422191034ebf49396f": {
       "issue": "explanation-contrast",
@@ -550908,8 +551250,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ebab75ef46efa1ab0af51a43": {
-      "change": "8384c97762006d41a4050e96c6c16fba57dd9f04bfa57ccd5380464cf21f18d7",
-      "issue": "explanation-contrast"
+      "issue": "t11-2712/s102/mcq-ebab75ef46efa1ab0af51a43",
+      "change": "3d61d4ea55b7ad5752fb379821e623f6b0720b46f059b122fe74fd076f6e3d98"
     },
     "question/mcq-ebb48fc2c1941aee8ce92d21": {
       "issue": "t1-2612/s43/mcq-ebb48fc2c1941aee8ce92d21",
@@ -559076,7 +559418,7 @@
       "change": "200ee7e004d9ba55c03081c9d177db5f367e69ffd2a578694edde0a973dfe35b"
     },
     "study/102s": {
-      "issue": "law-2612/s102/102s",
+      "issue": "t11-2712/s102/102s",
       "change": "e426384ef57914dbf3634334b930ad04afed7a635c0a32fc93ffa08dd4c96b12"
     },
     "study/103s": {
