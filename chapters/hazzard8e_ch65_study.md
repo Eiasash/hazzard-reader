@@ -8,6 +8,20 @@ Late-life depression is **not normal aging**. The patient may deny low mood: **l
 
 The **total** of the Patient Health Questionnaire-9 (PHQ-9) shows the severity, the **count of symptoms** the provisional diagnosis.
 
+Each of the nine items asks about the last 2 weeks and gets 0 (not at all), 1 (several days), 2 (more than half the days) or 3 (nearly every day):
+
+1. little interest or pleasure
+2. low mood or hopelessness
+3. trouble sleeping, or sleeping too much
+4. tiredness
+5. poor appetite or overeating
+6. feeling bad about himself, or a failure
+7. trouble concentrating
+8. slowed down, or restless
+9. thoughts of being better off dead or of hurting himself
+
+A last question asks how much these problems disturb his daily life.
+
 - **Severity bands:** 0–4 minimal, 5–9 mild, 10–14 moderate, 15–19 moderately severe, 20–27 severe.
 - **10 or more:** suspect major depression and examine him. The form also shows whether treatment helps.
 - **Counting symptoms on the PHQ-9:** items 1 to 8 count when present on **more than half the days** of the last 2 weeks. Item 9 (self-harm) counts if present at all, so check it whatever the total. Function must be impaired (item 10).
@@ -28,7 +42,7 @@ Shaded answers count.
 ![Figure 65-2: Patient Health Questionnaire-9 (PHQ-9) form (p. 1010)](hazzard8e_ch65_figure65-2a_p1010.webp)
 
 - Screen with the **PHQ-2**: **3 or more** should prompt the full **PHQ-9**.
-- The 15-item Geriatric Depression Scale (GDS) does not emphasize physical symptoms.
+- The 15-item Geriatric Depression Scale (GDS) does not emphasize physical symptoms. It takes 5 to 10 minutes, and the patient can fill it out himself.
 - In cognitive impairment, ask the caregiver to complete the **Cornell Scale for Depression in Dementia**. A score of 6 or more is positive.
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1010">Hazzard pp. 1010–1012</a>, <a href="?chapter=65#p1015">1015</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>; Ham's 8e, p. 224; PHQ-9 and PHQ-2 instruction manual (Pfizer)</p>
@@ -83,6 +97,18 @@ Before an antidepressant, ask about any past **mania**. In bipolar depression st
 - alcohol or other substances
 - uncontrolled pain, above all in older men: treat it
 - several physical illnesses
+- a recent loss, or the wish to join the person who died
+- suicide in the family, or abuse in the past
+- recent discharge from a psychiatric hospital
+- agitation, anxiety, impulsivity, or feeling a burden to others
+
+What protects him:
+
+- reasons for living
+- responsibility for others, or living with them
+- good support: its quality decides whether others can help
+- fear of dying, or a belief that suicide is wrong
+- the ability to solve problems and decide
 
 **Exam:** Insomnia and caring for a dependent husband were both accepted. Diabetes was not.
 
@@ -125,7 +151,9 @@ Cognitive behavioral therapy (CBT), interpersonal therapy and group reminiscence
 
 **Now:** Group exercise is a first-line option below a PHQ-9 of 16, after guided self-help<span class="study-source-link"> (NICE, 2022)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard pp. 1008–1009</a>, <a href="?chapter=65#p1011">1011–1012</a>, <a href="?chapter=65#p1014">1014–1015</a>; <a href="?chapter=60#p925">Ch. 60 p. 925</a>; NICE depression in adults guideline NG222, 2022</p>
+How much: supervised exercise of low to moderate intensity, 30 to 40 minutes, 3 to 4 times a week, for at least 9 weeks<span class="study-source-link"> (CANMAT, 2024)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard pp. 1008–1009</a>, <a href="?chapter=65#p1011">1011–1012</a>, <a href="?chapter=65#p1014">1014–1015</a>; <a href="?chapter=60#p925">Ch. 60 p. 925</a>; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-853f055b351088b453cad3a1">Asked 4x · 2026, 2025, 2024</a></p>
 
 ## Which drug, and which one not for him
@@ -166,13 +194,17 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 4. If he cannot bear it, change to another class.
 5. If two adequate trials failed, adding aripiprazole helps more than switching to bupropion.
 
+**Lithium** can be added to the antidepressant too. From age 65 a level of 0.4 to 0.6 mmol/L is advised. Do not give it below a creatinine clearance of 30 mL/min. From 30 to 89 mL/min start with a lower dose.
+
+Measure the level 12 hours after a dose: 1 week after the start and after each change, then weekly until it is stable. In older people go on every 3 months. Check weight, kidneys, thyroid and calcium before the start and at least every 6 months.
+
 **Response:** the score has fallen by at least 50%. **Remission:** a PHQ-9 of 4 or less<span class="study-source-link"> (CANMAT, 2024)</span>. Still treat what is left, such as poor sleep.
 
 Start low, go slow: fewer side effects, more personal attention, better adherence. If a small dose works, keep it.
 
 Psychotherapy: change the type if there is no gain after 1 or 2 months.
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1014">Hazzard pp. 1014–1015</a>; Harrison 22e, p. 3666; NICE depression in adults guideline NG222, 2022; Lenze et al., N Engl J Med 2023;388:1067</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1014">Hazzard pp. 1014–1015</a>; Harrison 22e, p. 3666; NICE depression in adults guideline NG222, 2022; Lenze et al., N Engl J Med 2023;388:1067; lithium carbonate label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-efa1a6064be7ba2a539f8ad4,mcq-a699e7fd3c5f532783da5870">Asked 2x · 2022, 2020</a></p>
 
 ## ECT: when, and what to tell him
@@ -202,6 +234,8 @@ Taper most SSRIs, SNRIs and mirtazapine over **2 to 4 weeks**, and tricyclics ov
 | Signs | Dizziness, shock-like sensations, vivid dreams, insomnia, sweating, low mood | His earlier depression returns |
 | Action | Mild: reassure<br>Severe: consider the previous higher dose, then a slower taper | Consider long-term treatment |
 
+Withdrawal can also bring chills, flu-like signs, an upset stomach and numbness.
+
 **Paroxetine** and **venlafaxine** cause withdrawal more often. **Exam:** dry mouth and urinary retention were not withdrawal signs.
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
@@ -227,7 +261,7 @@ In a **nursing home**, offer choices, meaningful activity and company, and reduc
 
 ## How common it is, and what old age brings
 
-About **5%** of older adults have major depression, fewer than in other age groups.
+About **5%** of older adults have major depression, fewer than in other age groups. It goes with disability, cognitive impairment, harder control of his other diseases and pain, and higher mortality. Poor health deepens the depression in return.
 
 Living alone by choice is no problem in itself. **Isolation** is few contacts, **loneliness** is a feeling. If chronic depression limits his personal and social life, consider regular contact with a **trained volunteer**, added to his drug or psychotherapy<span class="study-source-link"> (NICE, 2022)</span>.
 
@@ -262,7 +296,7 @@ Erikson: midlife sets generativity against stagnation (care). Later life sets eg
 | Prolonged grief | It develops in 9% to 25% of older bereaved people.<br>Hazzard: 6 or 12 months after the death. Now at least 12 months (DSM-5-TR) or 6 months (ICD-11).<br>The exam's risk factor was female sex. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>; DSM-5-TR; ICD-11</span> · <span class="exam-chip">2022</span> |
 | Depression in cancer | It affects 17% to 25% of patients.<br>It is strongly related to pain. | <span class="study-source-link"><a href="?chapter=88#p1392">Ch. 88, p. 1392</a></span> · <span class="exam-chip">2021</span> |
 | How to taper an antidepressant | SSRI, serotonin-norepinephrine reuptake inhibitor or mirtazapine: 2 to 4 weeks. Tricyclic: several months.<br>Now: stepwise, over weeks or months.<br>Withdrawal despite a long taper: consider fluoxetine 20 mg once. | <span class="study-source-link"><a href="?chapter=65#p1016">p. 1016</a></span> |
-| When to use a suicide checklist | PHQ-9 item 9 of 1 or more.<br>Montgomery-Asberg scale item 10 of 3 or more.<br>Quick Inventory self-report item 12 of 1 or more. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> |
+| When to use a suicide checklist | PHQ-9 item 9 of 1 or more.<br>Montgomery-Asberg scale item 10 of 3 or more.<br>Quick Inventory self-report item 12 of 1 or more.<br>These are the suicide items of the three scales. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> |
 | Cornell Scale in dementia | A score of 6 or more has a sensitivity of 93% and a specificity of 97% for depression. | <span class="study-source-link"><a href="?chapter=8#p123">Ch. 8, p. 123</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate); American Psychiatric Association (2026), What Is Electroconvulsive Therapy (ECT)? (typical course 2–3 times/wk, 6–12 treatments; Hazzard p. 1014 prints "three to six treatments per week for 2 to 4 weeks")</p>
