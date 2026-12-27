@@ -36,13 +36,15 @@ Swollen small joints of both hands still fit RA.
 
 RF becomes more common after 60, reaching 30% by age 90. Tuberculosis and hepatitis give low titers, not high ones.
 
-In early arthritis a positive anti-CCP makes later RA more likely, even with negative RF.
+In early arthritis a positive anti-CCP makes later RA more likely, even with negative RF. In one small study 65% of patients with late-onset RA had it, and nobody with polymyalgia rheumatica.
 
 HLA-B27 helps in inflammatory back pain, not in swollen hands and knees. A red, swollen joint needs a work-up.
 
 Send a blood count, liver and kidney tests, RF, anti-CCP, ESR and CRP. Follow the disease with **ESR or CRP**, not with either antibody. If RF is very high, think of cryoglobulinemia.
 
 Early films show soft-tissue swelling, thin bone around the joint and erosions where cartilage ends. Early in RA, bone marrow edema on MRI can predict later erosions even when plain films are normal. Do not repeat MRI routinely.
+
+Erosions only in the first and second knuckle joints (MCP) point elsewhere: calcium pyrophosphate crystals, hyperparathyroidism or hemochromatosis.
 
 ## Is it rheumatoid arthritis: a swollen joint first, then the points
 
@@ -108,9 +110,15 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **On rituximab** give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>.
 
+**COVID-19 vaccine, in the book.** Hydroxychloroquine goes on unchanged. If the disease allows, hold methotrexate, mycophenolate, JAK inhibitors, belimumab and subcutaneous abatacept for 1 to 2 weeks after each dose. Give the vaccine 2 to 4 weeks before the next rituximab.
+
 **A dirty wound after rituximab.** Within 24 weeks give tetanus immunoglobulin. Later, a [booster](?chapter=16s&focus=full) if the last was 5 or more years ago<span class="study-source-link"> (CDC, 2026)</span>.
 
 ## Which drug, and what else she has
+
+**Disease activity** is measured with a score. The SDAI adds the tender and the swollen joints (28 are examined), the rating of the patient and of the doctor (0 to 10 each) and the CRP in mg/dL. Below 3.3 is remission. The CDAI and the DAS28 are used in the same way.
+
+The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor function or erosions on the film. An early biologic has helped these patients.
 
 1. **First drug.** In moderate or high activity give methotrexate alone, 10 to 25 mg **once a week**, with daily folic acid, also with mild, stable lung disease, nodules, or a fatty liver without fibrosis or abnormal liver tests. **Exam:** no steroid, not even short term. **Now:** ideally with a short steroid course<span class="study-source-link"> (EULAR, 2025)</span>.<br>In low activity, prefer hydroxychloroquine, then sulfasalazine, methotrexate, leflunomide.
 2. **The tablets do too little, upset her stomach or are hard to swallow.** Inject methotrexate under the skin.
@@ -127,6 +135,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 | Serious infection within 12 months | If not at target, add a conventional drug; with sulfa allergy, hydroxychloroquine. No biologic, JAK inhibitor, or new or higher steroid dose. |
 | Nontuberculous mycobacteria in the lung | If not at target, add a conventional drug; if a biologic is needed, prefer abatacept. Lowest possible steroid dose. |
 | Lymphoma, even treated | In lymphoproliferative disorders, prefer rituximab. |
+| Rheumatoid vasculitis or interstitial lung disease | Rituximab may help, also after another biologic has failed. |
 
 **What to watch**
 
@@ -139,6 +148,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 - **Rituximab** (against CD20): infection, hepatitis B, weak vaccine response, rarely a brain infection (PML). Consider *Pneumocystis* prophylaxis.
 - **JAK inhibitors:** infection, zoster, perforation; more clots, heart disease and cancer than with TNF inhibitors.
 - **Abatacept:** infection. Some glucose meters read falsely high.
+- **Anakinra** (blocks the IL-1 receptor), injected daily: the skin often reacts where it is injected.
 
 **Steroid.** No high dose for long. In active disease the book also allows a low dose for under 3 months. Compared with no steroid, 5 mg a day goes with 30% more serious infection after 3 months and 100% more after 3 years.
 
@@ -169,9 +179,18 @@ A: neck bent forward, wide gap between atlas and dens. B: knuckle erosions. C: a
 
 **Lungs.** Dry cough and growing breathlessness need high-resolution CT. In RA, symmetric ground-glass opacities with fine reticulation and traction bronchiectasis favor nonspecific interstitial pneumonia. Honeycombing at the edges and bases means usual interstitial pneumonia. The outlook is poor, but better than in idiopathic pulmonary fibrosis.
 
+Less often there are granulomas, mostly in the upper lobes, bronchiolitis obliterans, or Caplan syndrome: nodules together with pneumoconiosis after silica.
+
 Pleuritis and pericarditis occur in 20% to 30%, usually without symptoms.
 
 **Blood.** **Felty syndrome** is long-standing erosive RA with a large spleen and low neutrophils. If neutropenia and splenomegaly appear early in RA with a persistent lymphocyte clone, consider T-cell large granular lymphocyte leukemia. Mild to moderate anemia is very common; first exclude an NSAID or methotrexate.
+
+What he can still do gives the functional class:
+
+- **Class I:** self-care, work and leisure, all without limits.
+- **Class II:** self-care and work, but he is limited in leisure.
+- **Class III:** self-care, but he is limited in work and leisure.
+- **Class IV:** he is limited in self-care too.
 
 **Function.** Class IV (limited in self-care) was reported to have the survival of multivessel coronary disease. Another disease, such as a stroke, may be the reason for the limitation: treat swollen joints, not the class.
 
@@ -204,9 +223,13 @@ ECG complexes that change in height from beat to beat (electrical alternans) mea
 
 **Exam:** low blood counts, serositis and interstitial pneumonitis may be more common than in the young. As many men as women is late-onset rheumatoid arthritis, not lupus (2023).
 
+In late-onset lupus 28% have Raynaud phenomenon and 24% glomerulonephritis. The brain is involved in 25%, and the peripheral nerves also in 25%.
+
 **[Drugs](?chapter=22s&focus=full) with the strongest link**
 
 - **Hydralazine:** under 20% of patients. The risk is highest above **200 mg/day** or **100 g in all**, but it may start within weeks.
+- **Procainamide:** one-third of patients after more than a year. After 2 years almost all have a positive ANA.
+- **Interferon-α:** up to 19% get some autoimmune disease.
 - **Heart, blood pressure:** procainamide, quinidine, methyldopa. Atenolol's link is weaker.
 - **Epilepsy, psychosis:** carbamazepine, phenytoin, chlorpromazine.
 - **Infection, joints:** isoniazid, minocycline, sulfasalazine, penicillamine.
@@ -217,6 +240,21 @@ ECG complexes that change in height from beat to beat (electrical alternans) mea
 
 The classification criteria need an ANA of at least 1:80 and **10 points** (only the highest item per domain). They were not tested in late-onset lupus.
 
+**What gives points in lupus**
+
+| Where | What counts |
+|---|---|
+| **Fever** | Above 38.3 °C |
+| **Blood** | Hemolytic anemia, low white cells or low platelets |
+| **Brain** | Seizures or psychosis |
+| **Skin, mouth** | Acute, subacute or discoid lupus. Ulcers in the mouth or nose, often painless. |
+| **Pleura, pericardium** | Effusion, or acute pericarditis |
+| **Joints** | Arthritis of small joints without erosions |
+| **Kidney** | Protein above 0.5 g/day, or lupus nephritis on biopsy |
+| **Antibodies** | Anti-double-stranded DNA, anti-Smith or antiphospholipid. Low C3 or C4 counts too. |
+
+An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the most: with a positive ANA it is enough alone.
+
 **Treatment**
 
 - **Everyone:** hydroxychloroquine, 5 mg/kg of real body weight daily<span class="study-source-link"> (EULAR, 2024)</span>. If the retina forbids it, quinacrine.
@@ -226,6 +264,8 @@ The classification criteria need an ANA of at least 1:80 and **10 points** (only
 - **Kidney disease:** no NSAID.
 
 > Current practice (not the book): Exam: for lupus nephritis, cyclophosphamide; mycophenolate, azathioprine or rituximab if it or high-dose steroids are not tolerated. Now: a steroid with mycophenolate or low-dose intravenous cyclophosphamide; consider adding belimumab or a calcineurin inhibitor. <span class="study-source-link">— EULAR, 2024</span>
+
+**Belimumab** is an antibody against BAFF, a factor that stimulates B lymphocytes. **Anifrolumab** blocks the interferon pathway. Either may be added to control lupus and to get off the steroid<span class="study-source-link"> (EULAR, 2024)</span>.
 
 ## Dry eyes and dry mouth: Sjögren syndrome
 
@@ -249,6 +289,8 @@ Test **anti-Ro** if dryness began before the anticholinergic drug, or the paroti
 - **Schirmer test:** less than 5 mm wet after 5 minutes.
 - **Lip biopsy:** more than 1 focus (a group of at least 50 lymphocytes) in 4 mm². The 2016 criteria also count exactly 1 focus and exactly 5 mm.
 - **Points,** with symptoms or signs: anti-Ro 3, biopsy 3, abnormal tears, saliva or eye staining 1 each. At least **4** are needed<span class="study-source-link"> (ACR/EULAR, 2016)</span>.
+- **Abnormal** means saliva of 0.1 mL a minute or less, without stimulation. For the eye it means a staining score of 5 or more, or a van Bijsterveld score of 4 or more.
+- **Normal** is at least 1.5 mL of saliva in 15 minutes.
 
 A swollen parotid may be a **tumor**: biopsy it, not the lip.
 
@@ -257,6 +299,18 @@ If all antibodies are negative, measure IgG4 for **IgG4-related disease**. It is
 ### Outside the glands
 
 About 60% are affected, most often in the joints, **without erosions**. Lungs, nerves, thyroid (13% to 45%) and kidneys (about 10%) may suffer too, and vitamin B12 may be low.
+
+**Sjögren syndrome outside the glands**
+
+| Where | What |
+|---|---|
+| **Skin** | Dry skin, nose and vagina. Raynaud phenomenon, vasculitis. |
+| **Lungs** | Dry airways, interstitial pneumonitis, pleuritis, pulmonary hypertension |
+| **Gut, liver** | Trouble swallowing, atrophic gastritis, malabsorption, pancreatitis, hepatitis, primary biliary cholangitis |
+| **Kidneys** | Interstitial nephritis, glomerulonephritis, distal renal tubular acidosis, stones |
+| **Blood** | Anemia, cryoglobulinemia |
+| **Nerves, muscle** | Sensory and trigeminal neuralgia, mononeuritis multiplex, seizures, myelitis, aseptic meningitis, dementia, myositis |
+| **Endocrine** | Autoimmune thyroid disease |
 
 If alkaline phosphatase stays high, test antimitochondrial antibodies for **primary biliary cholangitis**.
 
@@ -280,6 +334,8 @@ Diffuse large B-cell lymphoma is the most common lymphoma in rheumatoid arthriti
 
 Rheumatoid arthritis raises the risk 2 to 4 times, more with high disease activity or Felty syndrome<span class="study-source-link"> (Harrison 22e)</span>. Lymphoma on methotrexate usually disappears when the drug is stopped.
 
+About 50% of the lymphomas on methotrexate carry the Epstein-Barr virus. Azathioprine and cyclosporine double the risk of lymphoma in RA. In lupus, cyclophosphamide raises the risk of bladder cancer and lymphoma.
+
 ### Arthritis from a cancer
 
 It may be mistaken for rheumatoid arthritis for months or years. Search only when a symptom or finding suggests a tumor, such as worsening back pain at night with fever or weight loss.
@@ -297,9 +353,13 @@ It may be mistaken for rheumatoid arthritis for months or years. Search only whe
 | **Weak thighs and reflexes, dry mouth** | <a href="?chapter=H459s&amp;focus=full">Lambert-Eaton syndrome</a>: small-cell **lung**. |
 | **One or a few large joints** | Metastasis of **lung** or **breast**. |
 
+**POEMS syndrome** points to myeloma or another plasma cell disease. It is polyneuropathy, large organs, endocrine disease, a monoclonal protein and skin changes.
+
 ### Myositis
 
 **Dermatomyositis** raises the risk of cancer 4 to 5 times. Polymyositis doubles it, above all 1 to 5 years after the diagnosis.
+
+The usual cancers with myositis are breast, lung, gynecologic and gastrointestinal.
 
 Older age, vasculitis of the fingers and a **normal creatine kinase** are possible warnings. An overlap syndrome adds no further risk. For single antibodies see <a href="?chapter=100s&amp;focus=full">Myopathies</a>.
 
@@ -309,9 +369,11 @@ Older age, vasculitis of the fingers and a **normal creatine kinase** are possib
 
 Aromatase inhibitors cause joint pain in up to half of women. Chemotherapy without adequate prophylaxis can bring on gout.
 
+Taxanes can cause muscle and joint pain and a rash like cutaneous lupus. Bleomycin can cause Raynaud phenomenon and a skin disease like scleroderma.
+
 ## How common it is, and why
 
-Rheumatoid arthritis (RA) affects about 0.8% of people in Western countries and begins most often in the sixth to eighth decades. T cells inflame the synovium, and the pannus erodes bone.
+Rheumatoid arthritis (RA) affects about 0.8% of people in Western countries and begins most often in the sixth to eighth decades. About 5% of women older than 55 have it. T cells inflame the synovium, and the pannus erodes bone.
 
 Smoking is a strong risk factor. Smoking cessation is associated with lower RA activity and may delay seropositive RA. Gum disease may play a part. After parvovirus B19 and some other viruses a similar arthritis passes by itself.
 
