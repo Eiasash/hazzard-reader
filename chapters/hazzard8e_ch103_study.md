@@ -29,6 +29,11 @@ Take a full history, examine the patient and review the medications. If no cause
 
 To remember: **seven and five, or four and nine**. Many painful places need fewer symptoms, and few painful places need more.
 
+**The 19 areas of the index:**
+
+- once each: neck, upper back, lower back, chest, abdomen
+- right and left: jaw, shoulder, upper arm, lower arm, hip or buttock, upper leg, lower leg
+
 Fibromyalgia is **not a diagnosis of exclusion**. It rests on a careful history, and since 2016 it is valid beside any other diagnosis.
 
 The gold standard is clinical evaluation by a specialist, and Hazzard's authors advise against making the diagnosis with a screening tool. The self-report form of the criteria is valid for research, not for the diagnosis of an individual patient<span class="study-source-link"> (Wolfe, 2016)</span>.
@@ -36,6 +41,10 @@ The gold standard is clinical evaluation by a specialist, and Hazzard's authors 
 ### Who gets it
 
 About 2% of people worldwide have fibromyalgia, about 4% of women and under 1% of men<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. By the 1990 criteria it is most frequent at ages 60 to 79. The ratio of women to men is about 3 to 1 in the population and about 8 to 1 in the clinic<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
+
+The number depends on the criteria: 1.7% by those of 1990 and 5.4% by the form of 2011. That form also finds more men: from age 60 there are 3.4 women to 1 man.
+
+**What else these patients have:** stiffness in 75%, and low back pain or chronic whiplash in 20% to 30%.
 
 Ask about depressed mood and loss of pleasure<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. Of these patients 30% report current depression, and over 50% have had it in the past.
 
@@ -72,6 +81,10 @@ In one large epidemiologic study, better restorative sleep correlated with resol
 **So swollen joints on examination point to another disease**, even in a patient with known fibromyalgia. When you suspect rheumatoid arthritis (RA) or systemic lupus erythematosus (SLE), refer promptly to a rheumatologist. A negative rheumatoid factor does not exclude RA, because patients may be seronegative.
 
 Fibromyalgia can also come on top of a joint disease: it may coexist in 17% of patients with osteoarthritis, 21% with RA and 37% with SLE. Suspect it there when the pain goes beyond what the arthritis can explain, or when fatigue, unrefreshing sleep or tenderness on examination develops<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
+
+**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, SLE and RA.
+
+**Other pain that often overlaps:** jaw joint disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
 
 **Which other disease causes the pain**
 
@@ -183,7 +196,11 @@ Do not combine pregabalin or gabapentin with an opioid: severe sedation, respira
 
 A patient may need several drugs together, but this raises the risk of severe side effects. In older adults avoid three or more drugs that act on the brain, because of falls and fractures<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
+**The QTc on a tricyclic:** a rise of more than 10 ms is of growing concern, and of more than 20 ms of definite concern. Desipramine and nortriptyline have fewer side effects than the others, but fewer studies.
+
 Rigorous data do not support supplements, herbal medicines or vitamins, and medical cannabis rests on clinical experience and uncontrolled studies.
+
+Hormones have no routine place: growth hormone, thyroid hormone, dehydroepiandrosterone (DHEA) or calcitonin. Low-dose naltrexone helped only in small uncontrolled studies.
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653–1654</a>, <a href="?chapter=60#p929">Ch. 60 p. 929</a>; Harrison 22e, p. 2965; AGS Beers Criteria, 2023; Cymbalta label (FDA), 2023; Savella label (FDA), 2025; Effexor XR label (FDA), 2023; Lyrica label (FDA), 2025; Neurontin label (FDA), 2022; Neurontin label (UK), 2026; cyclobenzaprine label (FDA), 2026; tramadol label (FDA), 2025; citalopram label (Israel), 2021; MHRA, 2011; Chiew and Isbister, serotonin toxicity, 2025</p>
 
@@ -230,6 +247,8 @@ First check that the drug was prescribed, that the dose is enough and that he ta
 
 Myofascial pain syndrome (MPS) comes from a muscle and its fascia. Taut bands in the muscle may hold tender nodules, the **trigger points**. The pain may be acute or chronic and is often regional, unlike the widespread pain of fibromyalgia.
 
+In one study 95.5% of people over 60 with chronic low back pain had it.
+
 **MPS can arise in any region, so it belongs in the differential diagnosis of every regional pain.** It can cause burning and paresthesias, and it can mimic radiculopathy, sciatica or trochanteric bursitis.
 
 MPS can occur alone or alongside temporomandibular joint dysfunction, visceral pain syndromes, radiculopathy, and fibromyalgia. When a patient with fibromyalgia also has trigger points, treat them too.
@@ -271,6 +290,13 @@ Under sustained pressure the pain may also spread beyond the trigger point.
 - Press with about **4 kg** over the piriformis, the tensor fasciae latae and the iliotibial band. Do the same over the paralumbar muscles.
 - Examine the gluteus medius with the patient prone or side-lying.
 
+**Is it the hip joint itself?** Hip pain fits osteoarthritis of the hip when it comes with either of these:
+
+- The hip turns inward less than 15 degrees and bends less than 115 degrees.
+- The hip turns inward more than 15 degrees but this hurts, and its morning stiffness lasts under 60 minutes.
+
+The original criteria also count his age and the ESR: see “Book quirks”.
+
 An **active** trigger point hurts by itself. A **latent** one hurts only when it is pressed, and may lie on the side opposite the pain, where the muscles compensate.
 
 Pressure may make the patient cry out, grimace or pull away (the jump sign). A needle or snapping palpation may make the taut band contract briefly (the local twitch response).
@@ -283,11 +309,11 @@ Needling, surface EMG, thermography and ultrasound all have drawbacks, and none 
 
 | Think of | The patient has | What helps you |
 | --- | --- | --- |
-| Cervicogenic headache, which can look like migraine | Headache on one side with neck pain, moderate to severe | It does not pulsate.<br>Neck extension, also with rotation to the painful side, or pressure on the neck triggers it. |
+| Cervicogenic headache, which can look like migraine | Headache on one side with neck pain, moderate to severe<br>Light, noise, nausea, vomiting or dizziness may come with it | It does not pulsate.<br>Neck extension, also with rotation to the painful side, or pressure on the neck triggers it. |
 | Piriformis, which can imitate sciatica | Buttock pain, which may involve the low back and posterior thigh | When its taut bands entrap the sciatic nerve, this is piriformis syndrome.<br>The leg is sometimes rotated outward. |
 | Gluteus minimus, which can imitate sciatica | Hip pain on walking, often a limp, and trouble rising from a chair | Pressing the trigger point may cause a thigh jerk. |
-| Tensor fasciae latae, which can be confused with trochanteric bursitis | Hip and lateral thigh pain, sometimes down to the knee | Hip extension and adduction may be restricted.<br>Consider L4 radiculopathy and meralgia paresthetica too. |
-| Upper trapezius (“tension neckache”) | Pain up the side of the neck to the mastoid, sometimes to the jaw angle, temple or orbit | Turning the head fully to the opposite side often hurts. |
+| Tensor fasciae latae, which can be confused with trochanteric bursitis | Hip and lateral thigh pain, sometimes down to the knee | Hip extension and adduction may be restricted.<br>Sitting, fast walking and lying on that side are hard.<br>Consider L4 radiculopathy and meralgia paresthetica too. |
+| Upper trapezius (“tension neckache”) | Pain up the side of the neck to the mastoid, sometimes to the jaw angle, temple or orbit | Turning the head fully to the opposite side often hurts.<br>The middle part burns beside the spine (C7 to T3) or aches on the shoulder. The lower part hurts high in the neck, at the mastoid or above the scapula. |
 | Levator scapulae | Pain at the angle of the neck, the medial border of the scapula or the back of the shoulder | Neck movement is restricted, and bending or turning to the opposite side hurts.<br>A prolonged abnormal position and neck rotation often set it off. |
 | Paraspinal muscles | Pain beside the thoracic spine, to the scapula, sometimes to the front of the lower chest<br>Pain beside the lumbar spine, to the buttocks or lower abdomen | Sudden overload or a vertebral compression fracture may set it off.<br>It often goes with axial spondylosis, even without clear radiculopathy. |
 | MPS on top of the neuralgia | Pain that stays after herpes zoster | Guarding the area for a long time may create contraction knots.<br>Both the nerve and the muscle may need treatment. |
@@ -354,9 +380,20 @@ For acupuncture, laser, ultrasound and transcutaneous electrical nerve stimulati
 - **2016:** adds generalized pain in at least 4 of 5 regions and drops the exclusion of other disorders. The authors suggest that this reduces misdiagnosis of regional pain syndromes.
 - **2019 (AAPT):** pain in at least 6 of 9 regions, with moderate to severe sleep problems or fatigue. Both the pain and the fatigue or sleep problem must last at least 3 months.
 
+The 9 regions are the head, each arm, each leg, the chest, the abdomen, the upper back, and the lower back with the buttocks.
+
 **The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Painful stimuli that repeat hurt more and more (windup), and the body's own inhibition of pain is weaker.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1648">1648</a></p>
+**What may set it off:** an injury or acute pain, an infection (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis) or stress. **Who is prone to it:** women, people with a trauma early in life, and those with pain or mood disorders in the family. Brothers and sisters of a patient get it 14 times as often.
+
+**Myofascial pain has four explanations:**
+
+- **Integrated:** an injury or overuse leaves the muscle without energy, so it stays contracted.
+- **Neurogenic:** no injury. Another disease, such as irritable bowel or osteoarthritis, irritates the nerves.
+- **Cinderella:** in light work that goes on and on, the small fibers start first and rest last.
+- **Shift:** the fibers of the posture muscles take turns, and their time to rest gets too short.
+
+<p class="section-sources">Sources: <a href="?chapter=103#p1654">Hazzard p. 1654</a>, <a href="?chapter=103#p1656">1656</a>, <a href="?chapter=103#p1657">1657</a>; <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1648">1648</a></p>
 
 ## Book quirks
 
