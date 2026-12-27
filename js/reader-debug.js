@@ -505,9 +505,24 @@
     let at=performance.now(),wall=Date.now(),last=at,writeAt=at,studyTime=0;
     let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
     const searches=new Map();
-    // Reading recency is transient. Only counts by chapter, topic and hour
-    // survive, never an ordered list of pages or of individual attempts.
+    // Keep one expiring eligibility cutoff per chapter across reloads.
+    // Overwrite it on rereading. No visit history or cutoff goes into the file.
     const studied=new Map();
+    function readNow(ch){
+      const until=Math.floor(Date.now()/minute)+60;
+      studied.set(ch,until);
+      (data.recentStudy||={})[ch]=until;
+    }
+    function updateCutoffs(db,batch){
+      const now=Math.floor(Date.now()/minute);
+      for(const [ch,until] of Object.entries(batch?.recentStudy||{})){
+        const map=db.recentStudy||={};
+        map[ch]=Math.max(map[ch]||0,until);
+      }
+      for(const [ch,until] of Object.entries(db.recentStudy||{})){
+        if(until<=now||until>now+60)delete db.recentStudy[ch];
+      }
+    }
     let previousSearch,exposureWrite;
     let frameAttempts=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
@@ -613,7 +628,7 @@
       sitting+=ms;
       if(meta.read&&!meta.read.endsWith('/Questions')){
         if(!visit.studied&&visit.ms+ms>=readyToRead){
-          studied.set(meta.read.split('/')[0],Date.now());
+          readNow(meta.read.split('/')[0]);
           step('read',meta.read,heading());visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
           part.i[7]+=visit.ms;
         }
@@ -738,11 +753,11 @@
       if(result==='right'||result==='wrong')inc(o,result);
       if(review)inc(o,'reviews');
       else if(result&&chapter(q)&&!includeStudyDetails){
-        const last=studied.get(chapter(q)),tab=questionTab(q);
-        if(q.kind==='past'&&last&&Date.now()>=last&&Date.now()-last<60*minute){
+        const until=studied.get(chapter(q)),now=Math.floor(Date.now()/minute),tab=questionTab(q);
+        if(q.kind==='past'&&until>now&&until<=now+60){
           inc(tab,'justRead');
           inc(bucket(row(),'justRead',topic(q)||'unknown'),cal.hour+'-'+result);
-        }else inc(tab,(last==null?'before':'after')+(result==='right'?'Right':'Wrong'));
+        }else inc(tab,(until==null?'before':'after')+(result==='right'?'Right':'Wrong'));
       }
     }
     let focus=[],lastVisible;
@@ -961,6 +976,7 @@
         if(db.receipts?.includes(batch.receipt))return db;
         db.receipts=[...(db.receipts||[]).slice(-31),batch.receipt];
       }
+      updateCutoffs(db,batch);
       const get=d=>db.days[d]||={d};
       for(const r of Object.values(batch.days))merge(get(r.d),r);
       for(const {d,start,stop,i} of batch.sits){
@@ -1048,6 +1064,10 @@
     H.usage('merge',rows=>{
       const db=fold(rows)||{days:{},omitted:0};
       if(pending)add(db,pending,cal.d);
+      else updateCutoffs(db);
+      for(const [ch,until] of Object.entries(db.recentStudy||{})){
+        if(!studied.has(ch))studied.set(ch,until);
+      }
       for(const r of Object.values(db.days))for(const [place,reading] of Object.entries(r.r||{})){
         const ch=place.split('/')[0];
         if(reading.studied&&!studied.has(ch))studied.set(ch,0);
