@@ -11238,7 +11238,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Ask her about constipation every day as part of comfort care. If she starts an opioid, prescribe a regular laxative from the outset.**\n\n**A. טיפול תוך ורידי ב- FUSID IV אינו מוגדר כטיפול פליאטיבי.** Intravenous furosemide can relieve breathlessness from congestion. Bowel edema can make oral absorption unreliable, so intravenous treatment can serve a palliative goal.\n**B. יש צורך בתישאול יומי לגבי קיום של עצירות.** Older people should be asked routinely about constipation, so a daily question fits a plan built on comfort. If she is given an opioid, a bowel stimulant or other laxative must routinely be started with it, because constipation is an expected side effect.\n**C. טיפול ב- MORPHINE כטיפול הבחירה לכאבים.** Her cardiorenal syndrome makes automatic selection of morphine unsafe. Seek specialist advice before prescribing a strong opioid in moderate to severe renal impairment.\n**D. מעקב יומי של תפקודי כליה ואלקטרוליטים יעזור בבניית תכנית הטיפול.** Routine daily blood draws may add burden without improving comfort. Targeted electrolyte checks can help if results would change diuretic treatment.\n\nTrap: Declining dialysis does not mean declining every intervention. Ask whether a test or treatment would change how she feels.\n\nReference · Hazzard 8e, ch. 69, pp. 1071, 1074–1075; ch. 76, p. 1182; ch. 87, p. 1353; NICE NG31, Care of dying adults in the last days of life (2015), recommendation 1.1.4; NICE CG140, Palliative care for adults: strong opioids for pain relief, recommendations 1.1.5 and 1.1.7.",
+    "explanation": "**Ask her about constipation every day as part of comfort care. If she starts an opioid, prescribe a regular laxative from the outset.**\n\n**A. טיפול תוך ורידי ב- FUSID IV אינו מוגדר כטיפול פליאטיבי.** Intravenous furosemide can relieve breathlessness from congestion. Bowel edema can make oral absorption unreliable, so intravenous treatment can serve a palliative goal.\n**B. יש צורך בתישאול יומי לגבי קיום של עצירות.** Older people should be asked routinely about constipation, so a daily question fits a plan built on comfort. If she is given an opioid, a bowel stimulant or other laxative must routinely be started with it, because constipation is an expected side effect.\n**C. טיפול ב- MORPHINE כטיפול הבחירה לכאבים.** Morphine's metabolites build up when the kidneys fail and can cause myoclonus and pain from a light touch. Hydromorphone suits poor kidney function better. Seek specialist advice before any strong opioid when renal impairment is moderate to severe.\n**D. מעקב יומי של תפקודי כליה ואלקטרוליטים יעזור בבניית תכנית הטיפול.** Routine daily blood draws may add burden without improving comfort. Targeted electrolyte checks can help if results would change diuretic treatment.\n\nTrap: Declining dialysis does not mean declining every intervention. Ask whether a test or treatment would change how she feels.\n\nReference · Hazzard 8e, ch. 69, pp. 1071, 1074–1075; ch. 76, p. 1182; ch. 87, p. 1353; Ham's 8e, ch. 32; NICE NG31, Care of dying adults in the last days of life (2015), recommendation 1.1.4; NICE CG140, Palliative care for adults: strong opioids for pain relief, recommendations 1.1.5 and 1.1.7.",
     "ref": "Hazzard 7e · p. 864-865",
     "images": [],
     "topic": 28,
@@ -11275,7 +11275,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- MORPHINE כטיפול הבחירה לכאבים.** Her cardiorenal syndrome makes automatic selection of morphine unsafe. Seek specialist advice before prescribing a strong opioid in moderate to severe renal impairment."
+          "body": ". טיפול ב- MORPHINE כטיפול הבחירה לכאבים.** Morphine's metabolites build up when the kidneys fail and can cause myoclonus and pain from a light touch. Hydromorphone suits poor kidney function better. Seek specialist advice before any strong opioid when renal impairment is moderate to severe."
         }
       ],
       [
@@ -11311,7 +11311,7 @@
         ]
       },
       {
-        "text": "\nTrap: Declining dialysis does not mean declining every intervention. Ask whether a test or treatment would change how she feels.\n\nReference · Hazzard 8e, ch. 69, pp. 1071, 1074–1075; ch. 76, p. 1182; ch. 87, p. 1353; NICE NG31, Care of dying adults in the last days of life (2015), recommendation 1.1.4; NICE CG140, Palliative care for adults: strong opioids for pain relief, recommendations 1.1.5 and 1.1.7."
+        "text": "\nTrap: Declining dialysis does not mean declining every intervention. Ask whether a test or treatment would change how she feels.\n\nReference · Hazzard 8e, ch. 69, pp. 1071, 1074–1075; ch. 76, p. 1182; ch. 87, p. 1353; Ham's 8e, ch. 32; NICE NG31, Care of dying adults in the last days of life (2015), recommendation 1.1.4; NICE CG140, Palliative care for adults: strong opioids for pain relief, recommendations 1.1.5 and 1.1.7."
       }
     ]
   },
@@ -11331,7 +11331,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Noninvasive ventilation can relieve breathlessness in advanced cancer and reduce the morphine needed. Offer a trial if he can tolerate the mask.**\n\n**A. מתן חמצן רק אם הסטורציה פחות מ- 90%.** His saturation of 92% does not measure how breathless he feels. Oxygen offers more relief in hypoxemia than when oxygenation is adequate.\n**B. OXYCODONE היא תרופת הבחירה לקוצר נשימה.** An opioid can help when breathlessness persists despite treating the cause. Oxycodone is one option alongside morphine and hydromorphone.\n**C. טכניקת הרפיה מועילה רק במידה וטיפול תרופתי נכשל.** Offer relaxation techniques alongside medication from the start. There is no need to wait for drugs to fail.\n**D. הנשמה לא פולשנית יכולה לעזור בהקלת הסימפטומים.** Patients with advanced cancer reported greater relief with noninvasive ventilation than with oxygen alone. Check whether the mask itself causes distress.\n\nTrap: Many studies of refractory breathlessness used morphine. Evidence that some patients benefit from opioids does not establish oxycodone as the preferred drug.\n\nReference · Hazzard 8e, Ch. 69, pp. 1073–1074. Harrison 22e, ch. 13, p. 83, Table 13-6.",
+    "explanation": "**Noninvasive ventilation can relieve breathlessness in advanced cancer and reduce the morphine needed. Offer a trial if he can tolerate the mask.**\n\n**A. מתן חמצן רק אם הסטורציה פחות מ- 90%.** The word \"only\" makes this wrong, because a number alone does not decide. His saturation of 92% does not measure how breathless he feels. Oxygen still offers more relief in hypoxemia than when oxygenation is adequate.\n**B. OXYCODONE היא תרופת הבחירה לקוצר נשימה.** An opioid can help when breathlessness persists despite treating the cause. Oxycodone is one option alongside morphine and hydromorphone.\n**C. טכניקת הרפיה מועילה רק במידה וטיפול תרופתי נכשל.** Offer relaxation techniques alongside medication from the start. There is no need to wait for drugs to fail.\n**D. הנשמה לא פולשנית יכולה לעזור בהקלת הסימפטומים.** Patients with advanced cancer reported greater relief with noninvasive ventilation than with oxygen alone. Check whether the mask itself causes distress.\n\nTrap: Many studies of refractory breathlessness used morphine. Evidence that some patients benefit from opioids does not establish oxycodone as the preferred drug.\n\nCurrent practice: In 2026 a palliative guideline comes close to the limit the exam rejects: oxygen for breathlessness at a saturation of 90% or less on room air, and not routinely above it. The number alone does not decide. At 92% start with moving air, such as a fan toward the face.\n\nReference · Hazzard 8e, Ch. 69, pp. 1073–1074; Harrison 22e, ch. 13, p. 83, Table 13-6; Li et al., medication guideline for end-of-life palliative care, 2026, recommendations 15 and 16.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -11355,7 +11355,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מתן חמצן רק אם הסטורציה פחות מ- 90%.** His saturation of 92% does not measure how breathless he feels. Oxygen offers more relief in hypoxemia than when oxygenation is adequate."
+          "body": ". מתן חמצן רק אם הסטורציה פחות מ- 90%.** The word \"only\" makes this wrong, because a number alone does not decide. His saturation of 92% does not measure how breathless he feels. Oxygen still offers more relief in hypoxemia than when oxygenation is adequate."
         }
       ],
       [
@@ -11405,7 +11405,7 @@
         ]
       },
       {
-        "text": "\nTrap: Many studies of refractory breathlessness used morphine. Evidence that some patients benefit from opioids does not establish oxycodone as the preferred drug.\n\nReference · Hazzard 8e, Ch. 69, pp. 1073–1074. Harrison 22e, ch. 13, p. 83, Table 13-6."
+        "text": "\nTrap: Many studies of refractory breathlessness used morphine. Evidence that some patients benefit from opioids does not establish oxycodone as the preferred drug.\n\nCurrent practice: In 2026 a palliative guideline comes close to the limit the exam rejects: oxygen for breathlessness at a saturation of 90% or less on room air, and not routinely above it. The number alone does not decide. At 92% start with moving air, such as a fan toward the face.\n\nReference · Hazzard 8e, Ch. 69, pp. 1073–1074; Harrison 22e, ch. 13, p. 83, Table 13-6; Li et al., medication guideline for end-of-life palliative care, 2026, recommendations 15 and 16."
       }
     ]
   },
@@ -25060,7 +25060,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Try bilevel positive airway pressure to help clear carbon dioxide. It may ease her breathlessness while limiting additional morphine that would make conversation difficult.**\n\n**A. Higher conventional oxygen flow.** Additional oxygen treats persistent hypoxemia, whereas oxygen saturation has already reached 95%.\n**B. Bilevel positive airway pressure.** The carbon dioxide pressure of 61 mm Hg identifies hypercapnia, where pressure support can relieve distress even after oxygenation improves.\n**C. Further opioid titration.** Refractory breathlessness can respond to opioids, but additional sedation conflicts with her wish to converse.\n**D. Adjunctive benzodiazepine therapy.** Prominent anxiety despite opioid treatment could warrant an adjunct, whereas her immediate problem is carbon dioxide retention.\n\nTrap: Higher oxygen flow can seem appropriate for persistent distress, but her hypercapnia calls for help with ventilation.\n\nReference · Hazzard 8e, ch. 69, p. 1074, management of shortness of breath, and Li et al., Journal of Evidence-Based Medicine 2026, recommendations 13, 16 and 17.",
+    "explanation": "**Try bilevel positive airway pressure to help clear carbon dioxide. It may ease her breathlessness while limiting additional morphine that would make conversation difficult.**\n\n**A. Higher conventional oxygen flow.** More oxygen treats hypoxemia, and her saturation is already 95%. In some patients with a high carbon dioxide, extra oxygen raises it a little further.\n**B. Bilevel positive airway pressure.** The carbon dioxide pressure of 61 mm Hg identifies hypercapnia, where pressure support can relieve distress even after oxygenation improves.\n**C. Further opioid titration.** Refractory breathlessness can respond to opioids. She is already drowsy on morphine and wants to converse, and a very high carbon dioxide calls for extra caution with any opioid.\n**D. Adjunctive benzodiazepine therapy.** Marked anxiety despite an opioid could warrant a benzodiazepine, but her problem is carbon dioxide retention. Together with morphine it can depress her breathing further.\n\nTrap: Higher oxygen flow can seem appropriate for persistent distress, but her hypercapnia calls for help with ventilation.\n\nReference · Hazzard 8e, ch. 69, p. 1074; Harrison 22e, p. 2259; Li et al., Journal of Evidence-Based Medicine 2026, recommendations 13, 16 and 17.",
     "ref": "Hazzard 8e, ch. 69, p. 1074, management of shortness of breath, and Li et al., Journal of Evidence-Based Medicine 2026, recommendations 13, 16 and 17",
     "images": [],
     "topic": 28,
@@ -25081,7 +25081,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher conventional oxygen flow.** Additional oxygen treats persistent hypoxemia, whereas oxygen saturation has already reached 95%."
+          "body": ". Higher conventional oxygen flow.** More oxygen treats hypoxemia, and her saturation is already 95%. In some patients with a high carbon dioxide, extra oxygen raises it a little further."
         }
       ],
       [
@@ -25095,14 +25095,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Further opioid titration.** Refractory breathlessness can respond to opioids, but additional sedation conflicts with her wish to converse."
+          "body": ". Further opioid titration.** Refractory breathlessness can respond to opioids. She is already drowsy on morphine and wants to converse, and a very high carbon dioxide calls for extra caution with any opioid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Adjunctive benzodiazepine therapy.** Prominent anxiety despite opioid treatment could warrant an adjunct, whereas her immediate problem is carbon dioxide retention."
+          "body": ". Adjunctive benzodiazepine therapy.** Marked anxiety despite an opioid could warrant a benzodiazepine, but her problem is carbon dioxide retention. Together with morphine it can depress her breathing further."
         }
       ]
     ],
@@ -25131,7 +25131,7 @@
         ]
       },
       {
-        "text": "\nTrap: Higher oxygen flow can seem appropriate for persistent distress, but her hypercapnia calls for help with ventilation.\n\nReference · Hazzard 8e, ch. 69, p. 1074, management of shortness of breath, and Li et al., Journal of Evidence-Based Medicine 2026, recommendations 13, 16 and 17."
+        "text": "\nTrap: Higher oxygen flow can seem appropriate for persistent distress, but her hypercapnia calls for help with ventilation.\n\nReference · Hazzard 8e, ch. 69, p. 1074; Harrison 22e, p. 2259; Li et al., Journal of Evidence-Based Medicine 2026, recommendations 13, 16 and 17."
       }
     ],
     "content_changed": true
@@ -39382,7 +39382,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Give a loop diuretic first because new crackles, raised neck veins and weight gain point to pulmonary congestion.**\n\n**A. Repeat pleural drainage.** His symptom rating is the best measure of relief. Drainage would be worth repeating if the benefit outweighed the burden, but pain accompanied radiographic improvement without symptom relief.\n**B. Begin regular oral morphine.** Breathlessness at rest despite optimal disease treatment would support a diagnosis of refractory dyspnea. An opioid trial would then be an option.\n**C. Prescribe continuous oxygen.** Hypoxemia would strengthen the case for oxygen, but at 96% saturation there is little reason to expect extra relief over air.\n**D. Give a loop diuretic.** Weight gain, raised venous pressure and new crackles point to pulmonary congestion despite the competing explanation of the effusion.\n\nTrap: Pleural drainage treats a visible abnormality, but the first procedure was burdensome and failed to improve his breathing.\n\nReference · Hazzard 8e, ch. 69, pp. 1073–1074, evaluation and management of dyspnea. Harrison 22e, Ch. 13, p. 83, Dyspnea.",
+    "explanation": "**Give a loop diuretic first because new crackles, raised neck veins and weight gain point to pulmonary congestion.**\n\n**A. Repeat pleural drainage.** His symptom rating is the best measure of relief. Drainage would be worth repeating if the benefit outweighed the burden, but pain accompanied radiographic improvement without symptom relief.\n**B. Begin regular oral morphine.** Breathlessness at rest despite optimal disease treatment would support a diagnosis of refractory dyspnea. An opioid trial would then be an option.\n**C. Prescribe continuous oxygen.** Hypoxemia would strengthen the case for oxygen, but at 96% saturation there is little reason to expect extra relief over air.\n**D. Give a loop diuretic.** Weight gain, raised neck veins and new crackles point to pulmonary congestion, although the effusion is there too. Look at the medication change as well: a nonsteroidal anti-inflammatory drug (NSAID), for example, often makes heart failure worse.\n\nTrap: Pleural drainage treats a visible abnormality, but the first procedure was burdensome and failed to improve his breathing.\n\nReference · Hazzard 8e, ch. 69, pp. 1073–1074, evaluation and management of dyspnea. Harrison 22e, Ch. 13, p. 83, Dyspnea.",
     "ref": "Hazzard 8e, ch. 69, pp. 1073–1074, evaluation and management of dyspnea. Harrison 22e, Ch. 13, p. 83, Dyspnea",
     "images": [],
     "topic": 28,
@@ -39424,7 +39424,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give a loop diuretic.** Weight gain, raised venous pressure and new crackles point to pulmonary congestion despite the competing explanation of the effusion."
+          "body": ". Give a loop diuretic.** Weight gain, raised neck veins and new crackles point to pulmonary congestion, although the effusion is there too. Look at the medication change as well: a nonsteroidal anti-inflammatory drug (NSAID), for example, often makes heart failure worse."
         }
       ]
     ],
@@ -144769,7 +144769,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Offer oxygen while he walks. His saturation falls into the severe range during exertion despite a normal seated reading.**\n\n**A. Give continuous oxygen at home.** Long-term oxygen for at least 15 hours daily addresses severe chronic resting hypoxemia, whereas his resting saturation is 95%.\n**B. Prescribe regular oral morphine.** Refractory dyspnea with preserved renal function could favor morphine, but his low clearance increases the risk of neurotoxic metabolite accumulation.\n**C. Begin noninvasive pressure support.** Noninvasive ventilation may help when carbon dioxide retention complicates dyspnea, which isolated exertional oxygen desaturation does not establish.\n**D. Prescribe oxygen during ambulation.** His walking saturation of 86% meets the exertional threshold of 88% or less on room air. Ambulatory oxygen is an option in pulmonary fibrosis.\n\nTrap: Continuous oxygen addresses hypoxemia at rest, but his documented deficit is limited to exertion.\n\nReference · Hazzard 8e, ch. 69, pp. 1073–1074, and Jacobs et al., American Journal of Respiratory and Critical Care Medicine 2020, home oxygen guideline, questions 4–5, and Li et al., Journal of Evidence-Based Medicine 2026, recommendation 17.",
+    "explanation": "**Offer oxygen while he walks. His saturation falls into the severe range during exertion despite a normal seated reading.**\n\n**A. Give continuous oxygen at home.** Oxygen for most of the day treats severe hypoxemia at rest, whereas his resting saturation is 95%.\n**B. Prescribe regular oral morphine.** Refractory dyspnea with preserved renal function could favor morphine, but his low clearance increases the risk of neurotoxic metabolite accumulation.\n**C. Begin noninvasive pressure support.** Noninvasive ventilation may help when carbon dioxide retention complicates dyspnea, which isolated exertional oxygen desaturation does not establish.\n**D. Prescribe oxygen during ambulation.** His walking saturation of 86% meets the exertional threshold of 88% or less on room air. Ambulatory oxygen is an option in pulmonary fibrosis.\n\nTrap: Continuous oxygen addresses hypoxemia at rest, but his documented deficit is limited to exertion.\n\nReference · Hazzard 8e, ch. 69, pp. 1073–1074; Jacobs et al., American Journal of Respiratory and Critical Care Medicine 2020, home oxygen guideline, questions 4–5; Li et al., Journal of Evidence-Based Medicine 2026, recommendation 17.",
     "ref": "Hazzard 8e, ch. 69, pp. 1073–1074, and Jacobs et al., American Journal of Respiratory and Critical Care Medicine 2020, home oxygen guideline, questions 4–5, and Li et al., Journal of Evidence-Based Medicine 2026, recommendation 17",
     "images": [],
     "topic": 28,
@@ -144790,7 +144790,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give continuous oxygen at home.** Long-term oxygen for at least 15 hours daily addresses severe chronic resting hypoxemia, whereas his resting saturation is 95%."
+          "body": ". Give continuous oxygen at home.** Oxygen for most of the day treats severe hypoxemia at rest, whereas his resting saturation is 95%."
         }
       ],
       [
@@ -144840,7 +144840,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuous oxygen addresses hypoxemia at rest, but his documented deficit is limited to exertion.\n\nReference · Hazzard 8e, ch. 69, pp. 1073–1074, and Jacobs et al., American Journal of Respiratory and Critical Care Medicine 2020, home oxygen guideline, questions 4–5, and Li et al., Journal of Evidence-Based Medicine 2026, recommendation 17."
+        "text": "\nTrap: Continuous oxygen addresses hypoxemia at rest, but his documented deficit is limited to exertion.\n\nReference · Hazzard 8e, ch. 69, pp. 1073–1074; Jacobs et al., American Journal of Respiratory and Critical Care Medicine 2020, home oxygen guideline, questions 4–5; Li et al., Journal of Evidence-Based Medicine 2026, recommendation 17."
       }
     ],
     "content_changed": true
@@ -194332,7 +194332,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Long-term oxygen can improve quality of life and prolong survival in chronic obstructive pulmonary disease with severe resting hypoxemia. Breathlessness alone does not establish that indication.**\n\n**A. במחקר שהשווה מתן אויר לעומת חמצן דרך משקפים ( nasal cannula) לחולים עם סטורציה תקינה, נמצא יתרון משמעותי למתן חמצן.** In a study of patients who were not hypoxic, air and oxygen by nasal cannula did not differ in relief of breathlessness. More benefit from oxygen was noted in two studies of cancer patients who were hypoxic.\n**B. טיפול בהנשמה לא פולשנית מסוג BiPAP אינו מומלץ לחולי COPD בדרגה מתקדמת.** Selected patients can benefit from noninvasive ventilation even with advanced disease. Check whether the patient can protect the airway and tolerate the mask.\n**C. טיפול בחמצן לחולי COPD עם ירידה בריווי חמצן משפר איכות חיים ומאריך חיים.** The survival benefit described here is for patients with severe resting hypoxemia at 60 mm Hg or less who use oxygen for more than 16 hours daily.\n**D. בחולים אונקולוגים לא נמצא יתרון בשיפור איכות חיים בטיפול בהנשמה לא פולשנית.** In advanced cancer, noninvasive ventilation gave greater relief of breathlessness than oxygen alone and reduced morphine requirements. Mask discomfort limited treatment for some.\n\nTrap: Ask whether oxygen is being offered to correct hypoxemia or solely to ease breathlessness. With normal oxygenation, air through a nasal cannula may give similar relief.\n\nKey note: The prescribing table instead uses a resting oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. At 56 to 59 mm Hg or 89% saturation, look for edema, hematocrit of at least 55% or P pulmonale on the electrocardiogram.\n\nReference · Hazzard 8e, pp. 1074, 1256, 1257, Table 81-11 and American Thoracic Society home oxygen guideline 2020, Summary of Recommendations.",
+    "explanation": "**Long-term oxygen can improve quality of life and prolong survival in chronic obstructive pulmonary disease with severe resting hypoxemia. Breathlessness alone does not establish that indication.**\n\n**A. במחקר שהשווה מתן אויר לעומת חמצן דרך משקפים ( nasal cannula) לחולים עם סטורציה תקינה, נמצא יתרון משמעותי למתן חמצן.** In a study of patients who were not hypoxic, air and oxygen by nasal cannula did not differ in relief of breathlessness. More benefit from oxygen was noted in two studies of cancer patients who were hypoxic.\n**B. טיפול בהנשמה לא פולשנית מסוג BiPAP אינו מומלץ לחולי COPD בדרגה מתקדמת.** Selected patients can benefit from noninvasive ventilation even with advanced disease. Check whether the patient can protect the airway and tolerate the mask.\n**C. טיפול בחמצן לחולי COPD עם ירידה בריווי חמצן משפר איכות חיים ומאריך חיים.** The survival benefit described here is for patients with severe resting hypoxemia at 60 mm Hg or less who use oxygen for more than 16 hours daily.\n**D. בחולים אונקולוגים לא נמצא יתרון בשיפור איכות חיים בטיפול בהנשמה לא פולשנית.** In advanced cancer, noninvasive ventilation gave greater relief of breathlessness than oxygen alone and reduced morphine requirements. Mask discomfort limited treatment for some.\n\nTrap: Ask whether oxygen is being offered to correct hypoxemia or solely to ease breathlessness. With normal oxygenation, air through a nasal cannula may give similar relief.\n\nKey note: Hazzard's prescribing table instead uses a resting oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. At most 59 mm Hg or 89% is enough with heart failure, cor pulmonale, pulmonary hypertension or a hematocrit above 55%.\n\nReference · Hazzard 8e, pp. 1074, 1256, 1257, Table 81-11.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -194404,7 +194404,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask whether oxygen is being offered to correct hypoxemia or solely to ease breathlessness. With normal oxygenation, air through a nasal cannula may give similar relief.\n\nKey note: The prescribing table instead uses a resting oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. At 56 to 59 mm Hg or 89% saturation, look for edema, hematocrit of at least 55% or P pulmonale on the electrocardiogram.\n\nReference · Hazzard 8e, pp. 1074, 1256, 1257, Table 81-11 and American Thoracic Society home oxygen guideline 2020, Summary of Recommendations."
+        "text": "\nTrap: Ask whether oxygen is being offered to correct hypoxemia or solely to ease breathlessness. With normal oxygenation, air through a nasal cannula may give similar relief.\n\nKey note: Hazzard's prescribing table instead uses a resting oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. At most 59 mm Hg or 89% is enough with heart failure, cor pulmonale, pulmonary hypertension or a hematocrit above 55%.\n\nReference · Hazzard 8e, pp. 1074, 1256, 1257, Table 81-11."
       }
     ]
   },
