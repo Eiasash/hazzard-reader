@@ -191066,7 +191066,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The arrows show beat-to-beat changes in the height of low-voltage complexes. The rub, chest pain and joint pain after starting hydralazine point to drug-induced lupus with pericarditis.**\n\nThis electrical alternans suggests an accompanying pericardial effusion.\n\n**A. DERMATOMYOSITIS.** Classic dermatomyositis presents with symmetric proximal muscle weakness, elevated muscle enzymes, and characteristic cutaneous findings, none of which appear here.\n**B. SYSTEMIC LUPUS ERYTHEMATOSIS.** In lupus arthralgias are more common than arthritis and pericarditis is common, which fits her joint pains, chest pain and pericardial rub. Hydralazine, started a month ago, is the link: more than 90% of patients with hydralazine-induced lupus have antihistone antibodies.\n**C. POLYMIALGIA RHEUMATICA.** Ask about prolonged morning stiffness around both shoulders and hips when considering this diagnosis.\n**D. FELTY SYNDROME.** Felty syndrome combines chronic erosive rheumatoid arthritis with splenomegaly and neutropenia, all of which are absent here.\n\nTrap: Polymyalgia rheumatica fits shoulder girdle stiffness better than a new pericardial rub after a medication change.\n\nReference · Hazzard 8e, Ch. 100, p. 1592; Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10; Ch. 103, pp. 1650–1651, Table 103-5. June 2022 subspecialty image booklet, tracing 6. Harrison 22e, pp. 1874–1875, 2081.",
+    "explanation": "**Joint pain and a pericardial rub a month after starting hydralazine point to drug-induced lupus with pericarditis. The arrows show electrical alternans, complexes changing height from beat to beat: pericardial fluid, possibly tamponade, so she needs a prompt echocardiogram.**\n\n**A. DERMATOMYOSITIS.** Classic dermatomyositis presents with symmetric proximal muscle weakness, elevated muscle enzymes, and characteristic cutaneous findings, none of which appear here.\n**B. SYSTEMIC LUPUS ERYTHEMATOSIS.** In lupus arthralgias are more common than arthritis and pericarditis is common, which fits her joint pains, chest pain and pericardial rub. Hydralazine, started a month ago, is the likely cause, so it should be stopped. Antihistone antibodies support this: more than 90% of patients with hydralazine-induced lupus have them.\n**C. POLYMIALGIA RHEUMATICA.** Polymyalgia rheumatica brings symmetric pain and stiffness of the neck, shoulders and hips, with long morning stiffness. Her pain sits in one wrist and one shoulder, and her chest pain with a rub needs another explanation.\n**D. FELTY SYNDROME.** Felty syndrome combines chronic erosive rheumatoid arthritis with splenomegaly and neutropenia, all of which are absent here.\n\nTrap: It is tempting to call a painful shoulder at 69 polymyalgia rheumatica. But joint pain with a pericardial rub that begins after a new drug points to lupus from that drug.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592, 1601; Ch. 101, pp. 1613, 1625; Ch. 103, p. 1650. June 2022 subspecialty image booklet, tracing 6. Harrison 22e, pp. 1874–1875, 2081–2082, 2835.",
     "ref": "GRS — Rheumatology + Heart Failure",
     "images": [
       "data/mcq/images/a741abc09513ed08a0bc.png"
@@ -191092,14 +191092,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". SYSTEMIC LUPUS ERYTHEMATOSIS.** In lupus arthralgias are more common than arthritis and pericarditis is common, which fits her joint pains, chest pain and pericardial rub. Hydralazine, started a month ago, is the link: more than 90% of patients with hydralazine-induced lupus have antihistone antibodies."
+          "body": ". SYSTEMIC LUPUS ERYTHEMATOSIS.** In lupus arthralgias are more common than arthritis and pericarditis is common, which fits her joint pains, chest pain and pericardial rub. Hydralazine, started a month ago, is the likely cause, so it should be stopped. Antihistone antibodies support this: more than 90% of patients with hydralazine-induced lupus have them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". POLYMIALGIA RHEUMATICA.** Ask about prolonged morning stiffness around both shoulders and hips when considering this diagnosis."
+          "body": ". POLYMIALGIA RHEUMATICA.** Polymyalgia rheumatica brings symmetric pain and stiffness of the neck, shoulders and hips, with long morning stiffness. Her pain sits in one wrist and one shoulder, and her chest pain with a rub needs another explanation."
         }
       ],
       [
@@ -191112,7 +191112,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The arrows show beat-to-beat changes in the height of low-voltage complexes. The rub, chest pain and joint pain after starting hydralazine point to drug-induced lupus with pericarditis.**\n\nThis electrical alternans suggests an accompanying pericardial effusion.\n"
+        "text": "**Joint pain and a pericardial rub a month after starting hydralazine point to drug-induced lupus with pericarditis. The arrows show electrical alternans, complexes changing height from beat to beat: pericardial fluid, possibly tamponade, so she needs a prompt echocardiogram.**\n"
       },
       {
         "options": [
@@ -191135,7 +191135,7 @@
         ]
       },
       {
-        "text": "\nTrap: Polymyalgia rheumatica fits shoulder girdle stiffness better than a new pericardial rub after a medication change.\n\nReference · Hazzard 8e, Ch. 100, p. 1592; Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10; Ch. 103, pp. 1650–1651, Table 103-5. June 2022 subspecialty image booklet, tracing 6. Harrison 22e, pp. 1874–1875, 2081."
+        "text": "\nTrap: It is tempting to call a painful shoulder at 69 polymyalgia rheumatica. But joint pain with a pericardial rub that begins after a new drug points to lupus from that drug.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592, 1601; Ch. 101, pp. 1613, 1625; Ch. 103, p. 1650. June 2022 subspecialty image booklet, tracing 6. Harrison 22e, pp. 1874–1875, 2081–2082, 2835."
       }
     ]
   },
@@ -209850,7 +209850,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Screen for latent tuberculosis before blocking tumor necrosis factor. The Mantoux skin test addresses the risk of reactivation.**\n\n**A. אקו לב.** Heart failure can worsen during treatment. An echocardiogram evaluates that concern but cannot detect latent infection.\n**B. תפקודי נשימה.** Lung function tests help assess restrictive lung disease. They do not identify latent tuberculosis.\n**C. תפקודי קרישה.** Clotting tests assess hemostasis. They do not address the infection risk of this treatment.\n**D. בדיקת מנטו.** Use a tuberculin skin test or an interferon-gamma release assay, together with chest radiography.\n\nTrap: Do not confuse chest radiography with lung function testing. Imaging complements the infection screen.\n\nReference · Hazzard 8e, ch. 101, p. 1617; Hazzard 8e, p. 1175; Harrison 22e, pp. 928, 2840, 2886.",
+    "explanation": "**Screen for latent tuberculosis before blocking tumor necrosis factor. The Mantoux skin test addresses the risk of reactivation.**\n\n**A. אקו לב.** An echocardiogram cannot show latent tuberculosis, the infection that these drugs can reactivate. It fits a patient with signs of heart failure, because in class III or IV another drug is chosen.\n**B. תפקודי נשימה.** Lung function tests do not look for infection. They fit a patient with rheumatoid arthritis, a dry cough and growing breathlessness, when interstitial lung disease is suspected.\n**C. תפקודי קרישה.** The main danger of anti-TNF drugs in older patients is infection, and clotting tests do not show it. Clotting tests are the first screen when a clotting factor deficiency is suspected.\n**D. בדיקת מנטו.** Use a tuberculin skin test or an interferon-gamma release assay, together with chest radiography. If the test is positive, rule out active disease, then treat the latent tuberculosis for at least 1 month before the first dose.\n\nTrap: It is tempting to order an echocardiogram, because anti-TNF drugs can worsen heart failure. But nothing here suggests heart failure, and the test for latent tuberculosis is done before the drug is started.\n\nReference · Hazzard 8e, ch. 101, pp. 1614, 1616, 1617; Harrison 22e, pp. 928, 2840, 2851, 2886; Israeli Ministry of Health, guidance on tests for latent tuberculosis, item 6.3.",
     "ref": "Hazzard 8e · p. 1617",
     "images": [],
     "topic": 54,
@@ -209877,28 +209877,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אקו לב.** Heart failure can worsen during treatment. An echocardiogram evaluates that concern but cannot detect latent infection."
+          "body": ". אקו לב.** An echocardiogram cannot show latent tuberculosis, the infection that these drugs can reactivate. It fits a patient with signs of heart failure, because in class III or IV another drug is chosen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תפקודי נשימה.** Lung function tests help assess restrictive lung disease. They do not identify latent tuberculosis."
+          "body": ". תפקודי נשימה.** Lung function tests do not look for infection. They fit a patient with rheumatoid arthritis, a dry cough and growing breathlessness, when interstitial lung disease is suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תפקודי קרישה.** Clotting tests assess hemostasis. They do not address the infection risk of this treatment."
+          "body": ". תפקודי קרישה.** The main danger of anti-TNF drugs in older patients is infection, and clotting tests do not show it. Clotting tests are the first screen when a clotting factor deficiency is suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בדיקת מנטו.** Use a tuberculin skin test or an interferon-gamma release assay, together with chest radiography."
+          "body": ". בדיקת מנטו.** Use a tuberculin skin test or an interferon-gamma release assay, together with chest radiography. If the test is positive, rule out active disease, then treat the latent tuberculosis for at least 1 month before the first dose."
         }
       ]
     ],
@@ -209927,7 +209927,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not confuse chest radiography with lung function testing. Imaging complements the infection screen.\n\nReference · Hazzard 8e, ch. 101, p. 1617; Hazzard 8e, p. 1175; Harrison 22e, pp. 928, 2840, 2886."
+        "text": "\nTrap: It is tempting to order an echocardiogram, because anti-TNF drugs can worsen heart failure. But nothing here suggests heart failure, and the test for latent tuberculosis is done before the drug is started.\n\nReference · Hazzard 8e, ch. 101, pp. 1614, 1616, 1617; Harrison 22e, pp. 928, 2840, 2851, 2886; Israeli Ministry of Health, guidance on tests for latent tuberculosis, item 6.3."
       }
     ]
   },
@@ -210770,7 +210770,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**A positive rheumatoid factor predicts more severe disease whether rheumatoid arthritis starts early or late in life.**\n\n**A. בשתי המחלות היארעות גבוהה יותר בנשים לעומת גברים.** Late-onset rheumatoid arthritis affects men and women about equally. The usual female predominance is less apparent.\n**B. בשתי המחלות אם RHEUMATOID FACTOR (RF) חיובי המחלה תהיה קשה יותר.** Seropositive patients have more erosions, worse functional outcomes and higher mortality at either age of onset.\n**C. בשתי המחלות ברוב החולים RF שלילי.** Rheumatoid factor is present in many patients. A negative result is not the usual finding in both groups.\n**D. בשתי המחלות יש שכיחות גבוהה של RHEUMATOID NODULES.** Rheumatoid nodules are often absent in older-onset disease. Frequent nodules are not a shared feature.\n\nTrap: Separate how often rheumatoid factor is detectable from what a positive result means. Its prognostic significance persists across age groups.\n\nReference · Hazzard 8e, ch. 101, pp. 1608, 1610, Table 101-2; Harrison 22e, pp. 2840, 2847.",
+    "explanation": "**A positive rheumatoid factor predicts more severe disease whether rheumatoid arthritis starts early or late in life.**\n\n**A. בשתי המחלות היארעות גבוהה יותר בנשים לעומת גברים.** Rheumatoid arthritis that starts after 60 affects men and women about equally. Two to three women for each man is the ratio of rheumatoid arthritis in general.\n**B. בשתי המחלות אם RHEUMATOID FACTOR (RF) חיובי המחלה תהיה קשה יותר.** Seropositive patients have more erosions, worse functional outcomes and higher mortality at either age of onset.\n**C. בשתי המחלות ברוב החולים RF שלילי.** Most patients are positive: rheumatoid factor is found in about 75% of patients with rheumatoid arthritis. Earlier reports of fewer positive tests in late-onset disease were not confirmed by newer studies.\n**D. בשתי המחלות יש שכיחות גבוהה של RHEUMATOID NODULES.** Absence of nodules is typical of rheumatoid arthritis that starts after 60. In rheumatoid arthritis in general, up to 40% of White patients with a positive rheumatoid factor have them.\n\nTrap: It is tempting to remember late-onset rheumatoid arthritis as the seronegative, milder form. But an older patient with a positive rheumatoid factor also has more erosions, worse function and higher mortality.\n\nReference · Hazzard 8e, ch. 101, pp. 1608, 1610, 1613, Table 101-2; Harrison 22e, p. 2847.",
     "ref": "Hazzard 8e · p. 1610 · Table 101-2",
     "images": [],
     "topic": 54,
@@ -210789,7 +210789,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בשתי המחלות היארעות גבוהה יותר בנשים לעומת גברים.** Late-onset rheumatoid arthritis affects men and women about equally. The usual female predominance is less apparent."
+          "body": ". בשתי המחלות היארעות גבוהה יותר בנשים לעומת גברים.** Rheumatoid arthritis that starts after 60 affects men and women about equally. Two to three women for each man is the ratio of rheumatoid arthritis in general."
         }
       ],
       [
@@ -210803,14 +210803,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בשתי המחלות ברוב החולים RF שלילי.** Rheumatoid factor is present in many patients. A negative result is not the usual finding in both groups."
+          "body": ". בשתי המחלות ברוב החולים RF שלילי.** Most patients are positive: rheumatoid factor is found in about 75% of patients with rheumatoid arthritis. Earlier reports of fewer positive tests in late-onset disease were not confirmed by newer studies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בשתי המחלות יש שכיחות גבוהה של RHEUMATOID NODULES.** Rheumatoid nodules are often absent in older-onset disease. Frequent nodules are not a shared feature."
+          "body": ". בשתי המחלות יש שכיחות גבוהה של RHEUMATOID NODULES.** Absence of nodules is typical of rheumatoid arthritis that starts after 60. In rheumatoid arthritis in general, up to 40% of White patients with a positive rheumatoid factor have them."
         }
       ]
     ],
@@ -210839,7 +210839,7 @@
         ]
       },
       {
-        "text": "\nTrap: Separate how often rheumatoid factor is detectable from what a positive result means. Its prognostic significance persists across age groups.\n\nReference · Hazzard 8e, ch. 101, pp. 1608, 1610, Table 101-2; Harrison 22e, pp. 2840, 2847."
+        "text": "\nTrap: It is tempting to remember late-onset rheumatoid arthritis as the seronegative, milder form. But an older patient with a positive rheumatoid factor also has more erosions, worse function and higher mortality.\n\nReference · Hazzard 8e, ch. 101, pp. 1608, 1610, 1613, Table 101-2; Harrison 22e, p. 2847."
       }
     ]
   },
@@ -219423,7 +219423,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**The woman with persistent synovitis in both hands best fits rheumatoid arthritis. Small-joint involvement, positive rheumatoid factor, raised C-reactive protein and months of symptoms all contribute.**\n\n**A. בן 77, סינוביטיס בברך מזה חודשיים, שקיעת דם מוחשת, RF שלילי.** Isolated knee synovitis earns no joint points. Calcium pyrophosphate arthritis commonly affects the knee.\n**B. בת 72, כאבים בכתפיים ובברכיים מזה חודש, שקיעת דם מוחשת, RF חיובי.** A positive rheumatoid factor and shoulder pain do not establish synovitis. Confirm definite joint swelling before applying the criteria.\n**C. בת 84, סינוביטיס במפרקי הידיים דו צדדית מזה חצי שנה, CRP מוגבר, RF חיובי.** Bilateral small-joint hand synovitis meets the entry criterion and contributes at least 2 points toward the score of 6 or more needed for classification. Positive rheumatoid factor, raised C-reactive protein, and symptoms lasting longer than 6 weeks supply the remaining points.\n**D. בן 85, כאבים בכתפיים ובגב מזה שנה, שקיעת דם תקינה, RF חיובי.** Back and shoulder pain without swelling may be noninflammatory. There is no definite synovitis to justify classification.\n\nTrap: Rheumatoid factor becomes less specific with age. It is especially easy to overinterpret a positive result in an older patient with joint pain alone.\n\nReference · Hazzard 8e, pp. 1607–1608, Table 101-1, and Harrison 22e, pp. 2938, 2960. ACR/EULAR 2010 rheumatoid arthritis classification criteria, scoring table.",
+    "explanation": "**Count points only for a swollen joint that no other disease explains better; 6 or more mean rheumatoid arthritis. The 84-year-old with synovitis in both hands, a raised CRP and a positive rheumatoid factor reaches at least 6.**\n\n**A. בן 77, סינוביטיס בברך מזה חודשיים, שקיעת דם מוחשת, RF שלילי.** One swollen knee gives 0 joint points. With a raised sedimentation rate and two months of symptoms he has 2 of the 6 points. Think of calcium pyrophosphate crystals, which affect the knee most often.\n**B. בת 72, כאבים בכתפיים ובברכיים מזה חודש, שקיעת דם מוחשת, RF חיובי.** Shoulder and knee pain without a swollen joint does not enter the criteria, whatever the rheumatoid factor. Aching in both shoulders with a raised sedimentation rate after 50 suggests polymyalgia rheumatica, although rheumatoid factor is usually negative there. Antibodies to cyclic citrullinated peptide help to tell the two apart.\n**C. בת 84, סינוביטיס במפרקי הידיים דו צדדית מזה חצי שנה, CRP מוגבר, RF חיובי.** Bilateral small-joint hand synovitis meets the entry criterion and contributes at least 2 points toward the score of 6 or more needed for classification. Positive rheumatoid factor, raised C-reactive protein, and symptoms lasting longer than 6 weeks supply the remaining points.\n**D. בן 85, כאבים בכתפיים ובגב מזה שנה, שקיעת דם תקינה, RF חיובי.** Back and shoulder pain without swelling may be noninflammatory. There is no definite synovitis to justify classification.\n\nTrap: It is tempting to let a positive rheumatoid factor explain painful shoulders. But the factor becomes more common after 60 and reaches 30% by age 90, and pain alone is not synovitis.\n\nReference · Hazzard 8e, ch. 101, pp. 1607–1608, 1610, 1611, Table 101-1; ch. 100, pp. 1601, 1602, Table 100-3; Harrison 22e, pp. 2938, 2960. ACR/EULAR 2010 rheumatoid arthritis classification criteria, scoring table.",
     "ref": "Hazzard 8e · p. 1608 · Table 101-1",
     "images": [],
     "topic": 54,
@@ -219442,14 +219442,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 77, סינוביטיס בברך מזה חודשיים, שקיעת דם מוחשת, RF שלילי.** Isolated knee synovitis earns no joint points. Calcium pyrophosphate arthritis commonly affects the knee."
+          "body": ". בן 77, סינוביטיס בברך מזה חודשיים, שקיעת דם מוחשת, RF שלילי.** One swollen knee gives 0 joint points. With a raised sedimentation rate and two months of symptoms he has 2 of the 6 points. Think of calcium pyrophosphate crystals, which affect the knee most often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בת 72, כאבים בכתפיים ובברכיים מזה חודש, שקיעת דם מוחשת, RF חיובי.** A positive rheumatoid factor and shoulder pain do not establish synovitis. Confirm definite joint swelling before applying the criteria."
+          "body": ". בת 72, כאבים בכתפיים ובברכיים מזה חודש, שקיעת דם מוחשת, RF חיובי.** Shoulder and knee pain without a swollen joint does not enter the criteria, whatever the rheumatoid factor. Aching in both shoulders with a raised sedimentation rate after 50 suggests polymyalgia rheumatica, although rheumatoid factor is usually negative there. Antibodies to cyclic citrullinated peptide help to tell the two apart."
         }
       ],
       [
@@ -219469,7 +219469,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The woman with persistent synovitis in both hands best fits rheumatoid arthritis. Small-joint involvement, positive rheumatoid factor, raised C-reactive protein and months of symptoms all contribute.**\n"
+        "text": "**Count points only for a swollen joint that no other disease explains better; 6 or more mean rheumatoid arthritis. The 84-year-old with synovitis in both hands, a raised CRP and a positive rheumatoid factor reaches at least 6.**\n"
       },
       {
         "options": [
@@ -219492,7 +219492,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rheumatoid factor becomes less specific with age. It is especially easy to overinterpret a positive result in an older patient with joint pain alone.\n\nReference · Hazzard 8e, pp. 1607–1608, Table 101-1, and Harrison 22e, pp. 2938, 2960. ACR/EULAR 2010 rheumatoid arthritis classification criteria, scoring table."
+        "text": "\nTrap: It is tempting to let a positive rheumatoid factor explain painful shoulders. But the factor becomes more common after 60 and reaches 30% by age 90, and pain alone is not synovitis.\n\nReference · Hazzard 8e, ch. 101, pp. 1607–1608, 1610, 1611, Table 101-1; ch. 100, pp. 1601, 1602, Table 100-3; Harrison 22e, pp. 2938, 2960. ACR/EULAR 2010 rheumatoid arthritis classification criteria, scoring table."
       }
     ]
   },
@@ -222314,7 +222314,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Give the influenza vaccine. If arthritis activity permits, holding methotrexate for two weeks afterward may improve the response.**\n\n**A. הפסקה זמנית של Methotrexate לשבועיים.** The pause follows vaccination. It is a short interruption to improve the immune response.\n**B. המשך הטיפול ב- Methotrexate ללא שינוי.** If interruption would put arthritis control at risk, vaccination can proceed while methotrexate continues.\n**C. הורדה זמנית של מינון Methotrexate ל- 10 מ\"ג למשך חודש.** Halving the weekly dose for a month is a different regimen from the studied two-week pause.\n**D. החלפת הטיפול ל- Leflunomide (Arava).** Leflunomide is an alternative for treating the arthritis. Vaccination does not require switching her maintenance drug.\n\nTrap: Dose reduction and temporary interruption are different strategies. The evidence concerns a short pause after vaccination.\n\nKey note: The key accepts א, ב. An answer was added on appeal. If disease activity allows, pausing methotrexate for two weeks after influenza vaccination can improve the immune response. A patient who cannot pause it should still receive the vaccine.\n\nReference · Hazzard 8e, ch. 101, p. 1619; Harrison 22e, pp. 2849, 2853.",
+    "explanation": "**If the arthritis allows, stopping methotrexate for 2 weeks after the influenza vaccine may improve the response. If it does not, she gets the vaccine and goes on with methotrexate.**\n\n**A. הפסקה זמנית של Methotrexate לשבועיים.** The pause follows vaccination. It is a short interruption to improve the immune response.\n**B. המשך הטיפול ב- Methotrexate ללא שינוי.** If interruption would put arthritis control at risk, vaccination can proceed while methotrexate continues.\n**C. הורדה זמנית של מינון Methotrexate ל- 10 מ\"ג למשך חודש.** Half the dose for a month is not the step that was tested: methotrexate was stopped for 2 weeks after the vaccine. The dose is lowered when the kidneys weaken, and below an eGFR of 30 methotrexate is not given.\n**D. החלפת הטיפול ל- Leflunomide (Arava).** Leflunomide works about as well as methotrexate, so it can serve a patient who does not tolerate methotrexate, unless the liver is the reason. She takes methotrexate already, and a vaccine asks for a short pause at most, not for another drug.\n\nTrap: It is tempting to halve the dose as a middle way between a flare and a weak vaccine. But a full pause of 2 weeks after the vaccine did not significantly increase disease activity.\n\nKey note: The key accepts א, ב. An answer was added on appeal. If disease activity allows, pausing methotrexate for two weeks after influenza vaccination can improve the immune response. A patient who cannot pause it should still receive the vaccine.\n\nReference · Hazzard 8e, ch. 101, pp. 1614, 1615, 1619; Harrison 22e, p. 2849; Bass et al., 2022 American College of Rheumatology vaccination guideline, Methotrexate; STOPP version 3, 2023, PDF p. 6.",
     "ref": "Hazzard 8e · p. 1619",
     "images": [],
     "topic": 54,
@@ -222354,20 +222354,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הורדה זמנית של מינון Methotrexate ל- 10 מ\"ג למשך חודש.** Halving the weekly dose for a month is a different regimen from the studied two-week pause."
+          "body": ". הורדה זמנית של מינון Methotrexate ל- 10 מ\"ג למשך חודש.** Half the dose for a month is not the step that was tested: methotrexate was stopped for 2 weeks after the vaccine. The dose is lowered when the kidneys weaken, and below an eGFR of 30 methotrexate is not given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". החלפת הטיפול ל- Leflunomide (Arava).** Leflunomide is an alternative for treating the arthritis. Vaccination does not require switching her maintenance drug."
+          "body": ". החלפת הטיפול ל- Leflunomide (Arava).** Leflunomide works about as well as methotrexate, so it can serve a patient who does not tolerate methotrexate, unless the liver is the reason. She takes methotrexate already, and a vaccine asks for a short pause at most, not for another drug."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Give the influenza vaccine. If arthritis activity permits, holding methotrexate for two weeks afterward may improve the response.**\n"
+        "text": "**If the arthritis allows, stopping methotrexate for 2 weeks after the influenza vaccine may improve the response. If it does not, she gets the vaccine and goes on with methotrexate.**\n"
       },
       {
         "options": [
@@ -222390,7 +222390,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dose reduction and temporary interruption are different strategies. The evidence concerns a short pause after vaccination.\n\nKey note: The key accepts א, ב. An answer was added on appeal. If disease activity allows, pausing methotrexate for two weeks after influenza vaccination can improve the immune response. A patient who cannot pause it should still receive the vaccine.\n\nReference · Hazzard 8e, ch. 101, p. 1619; Harrison 22e, pp. 2849, 2853."
+        "text": "\nTrap: It is tempting to halve the dose as a middle way between a flare and a weak vaccine. But a full pause of 2 weeks after the vaccine did not significantly increase disease activity.\n\nKey note: The key accepts א, ב. An answer was added on appeal. If disease activity allows, pausing methotrexate for two weeks after influenza vaccination can improve the immune response. A patient who cannot pause it should still receive the vaccine.\n\nReference · Hazzard 8e, ch. 101, pp. 1614, 1615, 1619; Harrison 22e, p. 2849; Bass et al., 2022 American College of Rheumatology vaccination guideline, Methotrexate; STOPP version 3, 2023, PDF p. 6."
       }
     ]
   },
@@ -293846,13 +293846,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Absence of rheumatoid nodules fits late-onset rheumatoid arthritis. A sudden onset with involvement of a few large proximal joints is also typical.**\n\n**A. היעדר Rheumatoid Nodules.** Nodules may be absent, and rheumatoid factor is often negative in this presentation.\n**B. הופעה איטית במשך שנים.** An abrupt illness with fever or night sweats can occur in older patients.\n**C. מעורבות של פרקים קטנים, בעיקר בכפות הידיים.** Look beyond the small hand joints, particularly at the shoulders and other large joints.\n**D. מעורבות של עד 3 פרקים.** Late-onset disease typically affects two to six joints.\n\nTrap: Prominent shoulder and hip symptoms can resemble polymyalgia rheumatica. Atypical joint distribution should not rule out rheumatoid arthritis.\n\nReference · Hazzard 8e, ch. 101, pp. 1607, 1610, 1622, Table 101-2; Harrison 22e, pp. 2839, 2847.",
+    "explanation": "**Absence of rheumatoid nodules fits late-onset rheumatoid arthritis. A sudden onset with involvement of a few large proximal joints is also typical.**\n\n**A. היעדר Rheumatoid Nodules.** Absence of nodules is typical of rheumatoid arthritis that starts after 60. Rheumatoid factor does not tell late-onset from younger-onset disease: newer studies did not confirm that it is less often positive when the disease starts late.\n**B. הופעה איטית במשך שנים.** An abrupt illness with fever or night sweats can occur in older patients.\n**C. מעורבות של פרקים קטנים, בעיקר בכפות הידיים.** Look beyond the small hand joints, particularly at the shoulders and other large joints.\n**D. מעורבות של עד 3 פרקים.** Late-onset disease typically affects two to six joints.\n\nTrap: Prominent shoulder and hip symptoms can resemble polymyalgia rheumatica. Atypical joint distribution should not rule out rheumatoid arthritis.\n\nReference · Hazzard 8e, ch. 101, pp. 1607, 1610, 1622, Table 101-2; Harrison 22e, pp. 2839, 2847.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". היעדר Rheumatoid Nodules.** Nodules may be absent, and rheumatoid factor is often negative in this presentation."
+          "body": ". היעדר Rheumatoid Nodules.** Absence of nodules is typical of rheumatoid arthritis that starts after 60. Rheumatoid factor does not tell late-onset from younger-onset disease: newer studies did not confirm that it is less often positive when the disease starts late."
         }
       ],
       [
@@ -502622,7 +502622,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Antibodies against infliximab increase the risk of an infusion reaction. New antinuclear antibodies can remain clinically silent.**\n\n**A. His findings favor drug-induced lupus.** A new compatible rash would raise concern for clinical lupus, whereas he feels well and has a normal examination.\n**B. His infusion reaction risk has risen.** The drug-specific antibodies increase the chance of a reaction even with well-controlled arthritis.\n**C. His arthritis warrants a class switch.** A switch could follow recurrent synovitis despite therapy, but disease control persists between doses.\n**D. He meets the time criterion for tapering.** Dose reduction is considered after at least 6 months at target. His 3 months fall short even before weighing the risk of relapse.\n\nTrap: Drug-induced lupus requires compatible clinical findings, and antibodies to infliximab predict a different problem.\n\nReference · Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab.",
+    "explanation": "**Antibodies against infliximab increase the risk of an infusion reaction. New antinuclear antibodies can remain clinically silent.**\n\n**A. His findings favor drug-induced lupus.** A new compatible rash would raise concern for clinical lupus, whereas he feels well and has a normal examination.\n**B. His infusion reaction risk has risen.** The drug-specific antibodies increase the chance of a reaction even with well-controlled arthritis.\n**C. His arthritis warrants a class switch.** A switch could follow recurrent synovitis despite therapy, but disease control persists between doses.\n**D. He meets the time criterion for tapering.** Tapering comes up only after at least 6 months at target, and even then keeping all drugs at the current dose is preferred. His 3 months fall short.\n\nTrap: Drug-induced lupus requires compatible clinical findings, and antibodies to infliximab predict a different problem.\n\nReference · Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab.",
     "ref": "Hazzard 8e, ch. 101, pp. 1615–1616, Table 101-5 and p. 1625. Harrison 22e, ch. 337, p. 2566, antibodies to infliximab",
     "images": [],
     "topic": 54,
@@ -502664,7 +502664,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". He meets the time criterion for tapering.** Dose reduction is considered after at least 6 months at target. His 3 months fall short even before weighing the risk of relapse."
+          "body": ". He meets the time criterion for tapering.** Tapering comes up only after at least 6 months at target, and even then keeping all drugs at the current dose is preferred. His 3 months fall short."
         }
       ]
     ],
@@ -658571,7 +658571,7 @@
     "id": "mcq-0d4c83f971ce207b3fea21cc",
     "sourceIndex": 41158,
     "kind": "practice",
-    "q": "A 79-year-old woman has had 6 weeks of aching and morning stiffness around both shoulders and hips. Shoulder movement is painful, and the sedimentation rate is markedly raised. Antibodies to cyclic citrullinated peptide are strongly positive. What is the most likely diagnosis?",
+    "q": "A 79-year-old woman has had 6 weeks of aching and morning stiffness around both shoulders and hips. Both shoulders are swollen and painful to move, and the sedimentation rate is markedly raised. Antibodies to cyclic citrullinated peptide are strongly positive. What is the most likely diagnosis?",
     "o": [
       "Polymyalgia rheumatica",
       "Late-onset spondyloarthropathy",
@@ -658583,7 +658583,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Late-onset rheumatoid arthritis can begin with proximal girdle symptoms that resemble polymyalgia rheumatica. A positive antibody to cyclic citrullinated peptide favors arthritis.**\n\n**A. Polymyalgia rheumatica.** Her girdle symptoms and raised ESR fit, but the antibody result argues against it. It would be the leading diagnosis if that test were negative.\n**B. Late-onset spondyloarthropathy.** This can mimic rheumatoid disease in older adults, but nothing in her presentation favors it over an arthritis supported by her antibody result.\n**C. Late-onset rheumatoid arthritis.** Older patients often present with shoulder and other large-joint involvement, and her strongly positive antibody separates this picture from polymyalgia rheumatica.\n**D. Crystal-induced arthritis.** This is a common mimic at older ages and would be favored by evidence of crystals in an affected joint. Her findings instead include a strongly positive antibody.\n\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised ESR, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "explanation": "**Late-onset rheumatoid arthritis can begin with proximal girdle symptoms that resemble polymyalgia rheumatica. A positive antibody to cyclic citrullinated peptide favors arthritis.**\n\n**A. Polymyalgia rheumatica.** Her girdle symptoms and raised ESR fit, but the antibody result argues against it. It would be the leading diagnosis if that test were negative.\n**B. Late-onset spondyloarthropathy.** This can mimic rheumatoid disease in older adults, but nothing in her presentation favors it over an arthritis supported by her antibody result.\n**C. Late-onset rheumatoid arthritis.** Older patients often present with shoulder and other large-joint involvement, and her strongly positive antibody separates this picture from polymyalgia rheumatica. Both shoulders are swollen, so the points count: 1 for two large joints, 3 for the antibody, 1 for the sedimentation rate and 1 for six weeks make 6.\n**D. Crystal-induced arthritis.** This is a common mimic at older ages and would be favored by evidence of crystals in an affected joint. Her findings instead include a strongly positive antibody.\n\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised ESR, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1608, 1610–1611; Harrison 22e, p. 2847.",
     "ref": "Hazzard 8e, Ch. 101, pp. 1610–1611",
     "images": [],
     "topic": 54,
@@ -658593,9 +658593,10 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 101, pp. 1610–1611",
+      "locator": "Ch. 101, pp. 1608, 1610–1611",
       "outcome": "VERIFIED",
-      "release": "v878"
+      "release": "v1085",
+      "changedAt": "2026-12-27T03:22:16+02:00"
     },
     "optionRationales": [
       [
@@ -658616,7 +658617,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Late-onset rheumatoid arthritis.** Older patients often present with shoulder and other large-joint involvement, and her strongly positive antibody separates this picture from polymyalgia rheumatica."
+          "body": ". Late-onset rheumatoid arthritis.** Older patients often present with shoulder and other large-joint involvement, and her strongly positive antibody separates this picture from polymyalgia rheumatica. Both shoulders are swollen, so the points count: 1 for two large joints, 3 for the antibody, 1 for the sedimentation rate and 1 for six weeks make 6."
         }
       ],
       [
@@ -658652,9 +658653,10 @@
         ]
       },
       {
-        "text": "\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised ESR, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611"
+        "text": "\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised ESR, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1608, 1610–1611; Harrison 22e, p. 2847."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-bf70d46e7c292c348cdc16c5",
@@ -674988,7 +674990,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Her antibodies to cyclic citrullinated peptide increase the likelihood of later rheumatoid arthritis. She does not yet meet classification criteria.**\n\n**A. Her pattern of onset makes remission within a year more likely.** The more favorable pattern starts abruptly with systemic features such as fever and night sweats.\n**B. Her negative rheumatoid factor makes erosive disease less likely.** These antibodies also signal risk of erosions, even if the first films look normal.\n**C. Her present findings are enough to classify rheumatoid arthritis.** She scores 2 for small joints, 2 for low-positive antibodies, 1 for inflammation and 0 for the 5-week duration. Definite disease requires at least 6 of 10 points.\n**D. Her serology makes later rheumatoid arthritis more likely.** Unlike rheumatoid factor, these antibodies do not become more common simply with aging.\n\nTrap: A negative rheumatoid factor cannot cancel the other antibody result. Normal early radiographs do not predict a nonerosive course.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607–1608, 1610. Aletaha et al., 2010 classification criteria, PMID 20699241.",
+    "explanation": "**Her antibodies to cyclic citrullinated peptide increase the likelihood of later rheumatoid arthritis. She does not yet meet classification criteria.**\n\n**A. Her pattern of onset makes remission within a year more likely.** The more favorable pattern starts abruptly with systemic features such as fever and night sweats.\n**B. Her negative rheumatoid factor makes erosive disease less likely.** A positive rheumatoid factor does go with more erosions, but her negative one does not protect her. Her antibodies to cyclic citrullinated peptide are positive, and they mark erosive disease even while the first films look normal.\n**C. Her present findings are enough to classify rheumatoid arthritis.** She scores 2 for small joints, 2 for low-positive antibodies, 1 for inflammation and 0 for the 5-week duration. Definite disease requires at least 6 of 10 points.\n**D. Her serology makes later rheumatoid arthritis more likely.** Unlike rheumatoid factor, these antibodies do not become more common simply with aging.\n\nTrap: A negative rheumatoid factor cannot cancel the other antibody result. Normal early radiographs do not predict a nonerosive course.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607–1608, 1610. Aletaha et al., 2010 classification criteria, PMID 20699241.",
     "ref": "Hazzard 8e, Ch. 101, pp. 1607, 1608, 1610",
     "images": [],
     "topic": 54,
@@ -675016,7 +675018,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her negative rheumatoid factor makes erosive disease less likely.** These antibodies also signal risk of erosions, even if the first films look normal."
+          "body": ". Her negative rheumatoid factor makes erosive disease less likely.** A positive rheumatoid factor does go with more erosions, but her negative one does not protect her. Her antibodies to cyclic citrullinated peptide are positive, and they mark erosive disease even while the first films look normal."
         }
       ],
       [
@@ -777964,7 +777966,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Measure serum immunoglobulin G4 (IgG4). Tumor-like parotid enlargement with dry eyes, dry mouth and negative autoantibodies suggests IgG4-related disease.**\n\n**A. Human immunodeficiency virus serology.** Viral infections can enlarge the parotids. His longstanding dryness and negative autoimmune tests suggest another cause.\n**B. Parotid sialography.** Sialography would document salivary involvement without explaining why both glands are enlarged.\n**C. Serum IgG4 level.** Serum IgG4 is elevated in 60% to 70% of affected patients, so a normal value cannot exclude the disease.\n**D. Schirmer test.** This test measures tear production. It cannot explain the striking parotid swelling.\n\nTrap: The Schirmer test can confirm reduced tearing. He needs a test directed at the cause of the dryness and gland enlargement.\n\nReference · Hazzard 8e, Ch. 101, p. 1622.",
+    "explanation": "**Measure serum immunoglobulin G4 (IgG4). Tumor-like parotid enlargement with dry eyes, dry mouth and negative autoantibodies suggests IgG4-related disease.**\n\n**A. Human immunodeficiency virus serology.** Human immunodeficiency virus can also bring dryness and swollen parotids without anti-Ro or anti-La antibodies, but mostly in young men. At 69, tumor-like swelling of both glands points first to IgG4-related disease, although the virus test also belongs to the work-up.\n**B. Parotid sialography.** Sialography would document salivary involvement without explaining why both glands are enlarged.\n**C. Serum IgG4 level.** Serum IgG4 is elevated in 60% to 70% of affected patients, so a normal value cannot exclude the disease.\n**D. Schirmer test.** This test measures tear production. It cannot explain the striking parotid swelling.\n\nTrap: The Schirmer test can confirm reduced tearing. He needs a test directed at the cause of the dryness and gland enlargement.\n\nReference · Hazzard 8e, Ch. 101, p. 1622; Harrison 22e, p. 2878, Table 373-3.",
     "ref": "Hazzard 8e, Ch. 101, p. 1622",
     "images": [],
     "topic": 54,
@@ -777983,7 +777985,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Human immunodeficiency virus serology.** Viral infections can enlarge the parotids. His longstanding dryness and negative autoimmune tests suggest another cause."
+          "body": ". Human immunodeficiency virus serology.** Human immunodeficiency virus can also bring dryness and swollen parotids without anti-Ro or anti-La antibodies, but mostly in young men. At 69, tumor-like swelling of both glands points first to IgG4-related disease, although the virus test also belongs to the work-up."
         }
       ],
       [
@@ -778033,7 +778035,7 @@
         ]
       },
       {
-        "text": "\nTrap: The Schirmer test can confirm reduced tearing. He needs a test directed at the cause of the dryness and gland enlargement.\n\nReference · Hazzard 8e, Ch. 101, p. 1622."
+        "text": "\nTrap: The Schirmer test can confirm reduced tearing. He needs a test directed at the cause of the dryness and gland enlargement.\n\nReference · Hazzard 8e, Ch. 101, p. 1622; Harrison 22e, p. 2878, Table 373-3."
       }
     ]
   },
@@ -781797,7 +781799,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Methotrexate monotherapy is preferred for previously untreated rheumatoid arthritis with high disease activity. Mild stable lung disease does not by itself displace that choice.**\n\n**A. Methotrexate alone.** She needs initial treatment for highly active arthritis, and the mild stable pulmonary findings still allow methotrexate.\n**B. Hydroxychloroquine alone.** Hydroxychloroquine is a preferred initial option for low activity, whereas her joint disease is highly active.\n**C. Methotrexate with a biologic.** A biologic can be added after an inadequate response to maximally tolerated methotrexate, which she has yet to try.\n**D. Sulfasalazine alone.** Sulfasalazine can take precedence over methotrexate in low-activity disease, but that preference does not extend to her extensive synovitis.\n\nTrap: Hydroxychloroquine alone is a preferred initial option for low disease activity, unlike her extensive active synovitis.\n\nReference · Hazzard 8e, Ch. 101, p. 1616.",
+    "explanation": "**Methotrexate monotherapy is preferred for previously untreated rheumatoid arthritis with high disease activity. Mild stable lung disease does not by itself displace that choice.**\n\n**A. Methotrexate alone.** She needs initial treatment for highly active arthritis, and the mild stable pulmonary findings still allow methotrexate.\n**B. Hydroxychloroquine alone.** Hydroxychloroquine is a preferred initial option for low activity, whereas her joint disease is highly active.\n**C. Methotrexate with a biologic.** A biologic can be added after an inadequate response to maximally tolerated methotrexate, which she has yet to try.\n**D. Sulfasalazine alone.** Sulfasalazine can take precedence over methotrexate in low-activity disease, but that preference does not extend to her extensive synovitis.\n\nTrap: Hydroxychloroquine alone is a preferred initial option for low disease activity, unlike her extensive active synovitis.\n\nCurrent practice: Methotrexate is still the first drug, and the European League Against Rheumatism (EULAR, 2025) ideally adds a short course of glucocorticoids at the start. A biologic is still added only after an insufficient response, at 3 to 6 months.\n\nReference · Hazzard 8e, Ch. 101, p. 1616. Smolen et al., EULAR recommendations for rheumatoid arthritis, 2025 update, Results.",
     "ref": "Hazzard 8e, Ch. 101, p. 1616",
     "images": [],
     "topic": 54,
@@ -781867,7 +781869,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydroxychloroquine alone is a preferred initial option for low disease activity, unlike her extensive active synovitis.\n\nReference · Hazzard 8e, Ch. 101, p. 1616."
+        "text": "\nTrap: Hydroxychloroquine alone is a preferred initial option for low disease activity, unlike her extensive active synovitis.\n\nCurrent practice: Methotrexate is still the first drug, and the European League Against Rheumatism (EULAR, 2025) ideally adds a short course of glucocorticoids at the start. A biologic is still added only after an insufficient response, at 3 to 6 months.\n\nReference · Hazzard 8e, Ch. 101, p. 1616. Smolen et al., EULAR recommendations for rheumatoid arthritis, 2025 update, Results."
       }
     ],
     "he": {
@@ -813912,7 +813914,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Look for symptoms involving the lungs or pleura. These are particularly common when procainamide causes lupus.**\n\n**A. Renal involvement.** Renal involvement points to idiopathic lupus, because it is less frequent in lupus caused by procainamide or hydralazine.\n**B. Immune cytopenias.** Immune cytopenias are uncommon in drug-induced lupus. They fit late-onset idiopathic lupus better.\n**C. Neuropsychiatric manifestations.** Neuropsychiatric manifestations are less frequent in lupus caused by procainamide or hydralazine than in idiopathic lupus. Seizures or psychosis are the neuropsychiatric findings that count toward classifying systemic lupus erythematosus.\n**D. Pleuropulmonary complaints.** Compared with idiopathic lupus, kidney, skin and neuropsychiatric manifestations are less frequent with this drug.\n\nTrap: Immune cytopenias count toward classifying systemic lupus. That does not mean they are common in the drug-induced form.\n\nReference · Hazzard 8e, Ch. 101, pp. 1620-1621, 1625.",
+    "explanation": "**Look for symptoms involving the lungs or pleura. These are particularly common when procainamide causes lupus.**\n\n**A. Renal involvement.** Renal involvement points to idiopathic lupus, because it is less frequent in lupus caused by procainamide or hydralazine.\n**B. Immune cytopenias.** Immune cytopenias are uncommon in drug-induced lupus. They fit late-onset idiopathic lupus better.\n**C. Neuropsychiatric manifestations.** Neuropsychiatric manifestations are less frequent in lupus caused by procainamide or hydralazine than in idiopathic lupus. Delirium, psychosis and seizures are the neuropsychiatric findings that count toward classifying systemic lupus erythematosus.\n**D. Pleuropulmonary complaints.** Compared with idiopathic lupus, kidney, skin and neuropsychiatric manifestations are less frequent with this drug.\n\nTrap: Immune cytopenias count toward classifying systemic lupus. That does not mean they are common in the drug-induced form.\n\nReference · Hazzard 8e, Ch. 101, pp. 1620-1621, 1625; Aringer et al., 2019 EULAR/ACR classification criteria for systemic lupus erythematosus.",
     "ref": "Hazzard 8e, Ch. 101, pp. 1620-1621, 1625",
     "images": [],
     "topic": 54,
@@ -813945,7 +813947,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neuropsychiatric manifestations.** Neuropsychiatric manifestations are less frequent in lupus caused by procainamide or hydralazine than in idiopathic lupus. Seizures or psychosis are the neuropsychiatric findings that count toward classifying systemic lupus erythematosus."
+          "body": ". Neuropsychiatric manifestations.** Neuropsychiatric manifestations are less frequent in lupus caused by procainamide or hydralazine than in idiopathic lupus. Delirium, psychosis and seizures are the neuropsychiatric findings that count toward classifying systemic lupus erythematosus."
         }
       ],
       [
@@ -813981,7 +813983,7 @@
         ]
       },
       {
-        "text": "\nTrap: Immune cytopenias count toward classifying systemic lupus. That does not mean they are common in the drug-induced form.\n\nReference · Hazzard 8e, Ch. 101, pp. 1620-1621, 1625."
+        "text": "\nTrap: Immune cytopenias count toward classifying systemic lupus. That does not mean they are common in the drug-induced form.\n\nReference · Hazzard 8e, Ch. 101, pp. 1620-1621, 1625; Aringer et al., 2019 EULAR/ACR classification criteria for systemic lupus erythematosus."
       }
     ],
     "examForm": "fact"
