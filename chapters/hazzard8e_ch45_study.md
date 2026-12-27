@@ -139,7 +139,7 @@ Autonomic failure comes with Parkinson disease, Lewy body dementia, multiple sys
 
 **Exam:** sleeping with the head raised **30 to 45 degrees** can help. Wrong choices: avoiding cold, salt, coffee or smoking.
 
-**Now:** it works only with the whole bed tilted at least 12 degrees, judged impractical, poorly tolerated and unsafe<span class="study-source-link"> (AHA, 2024)</span>.
+**Now:** the American Heart Association asks for the whole bed tilted at least 12 degrees, and judges that impractical, poorly tolerated and unsafe<span class="study-source-link"> (AHA, 2024)</span>. The European guideline still advises a tilt of more than 10 degrees<span class="study-source-link"> (ESC, 2018)</span>.
 
 - **Fluids and salt:** keep him well hydrated and increase salt, unless heart failure or supine hypertension prevents it. In severe OH, 500 mL of water drunk quickly may raise the standing pressure<span class="study-source-link"> (small studies; AHA, 2024)</span>.
 - **Compression:** use an abdominal binder or waist-high stockings. A binder raises the standing pressure without raising the supine pressure<span class="study-source-link"> (AHA, 2024)</span>. Thigh-high stockings do little<span class="study-source-link"> (Wieling, 2022)</span>.
@@ -230,7 +230,7 @@ About **10%** of patients who come to the emergency department with syncope have
 | --- | --- | --- |
 | Abnormal ECG | Prolonged QT interval<br>Fascicular block<br>Sinus pauses or repetitive sinoatrial block<br>Persistent bradycardia or slow atrial fibrillation, below 40 beats/min<br>Ventricular arrhythmia<br>Brugada pattern | Consider admission |
 | Heart disease | Acute coronary syndrome<br>Heart failure or new dyspnea<br>Valve disease or an undiagnosed murmur<br>Family history of sudden death | Consider admission |
-| Dangerous circumstances | Syncope during exertion<br>Syncope while supine or sitting<br>Palpitations with the event | Admit |
+| Dangerous circumstances | Syncope during exertion<br>Syncope while supine or sitting, without a reflex trigger<br>Palpitations with the event | Admit |
 | Unstable patient | Vital signs that stay abnormal<br>Volume depletion<br>Gastrointestinal bleeding<br>Acute change in hematocrit to below 30% | Consider admission |
 | Implanted cardiac device | It does not work properly | Consider admission. Have any device interrogated promptly. |
 | Patient who needs watching | Syncope recurs<br>Nobody can observe him<br>He cannot call for help | Observe in hospital for at least 24 hours |
@@ -455,7 +455,7 @@ Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it i
 |---|---|---|
 | Orthostatic hypotension | On standing, systolic pressure falls by at least 20 mmHg or diastolic by at least 10.<br>Measure twice over 5 minutes lying down, then at 1 and 3 minutes standing. | <span class="study-source-link"><a href="?chapter=45#p667">p. 667</a>, <a href="?chapter=45#p672">p. 672</a></span> · <span class="exam-chip">2024</span> |
 | Postprandial hypotension | The systolic pressure falls by 20 mmHg or more within 2 hours of starting a meal.<br>It is found in 50% of older adults with unexplained syncope. | <span class="study-source-link"><a href="?chapter=45#p668">p. 668</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Sleeping with the head raised | Exam: 30° to 45° may help in orthostatic hypotension.<br>Now: only a bed tilt of at least 12 degrees works, judged impractical and unsafe. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> · <span class="exam-chip">2024</span> |
+| Sleeping with the head raised | Exam: 30° to 45° may help in orthostatic hypotension.<br>Now: the whole bed must be tilted. The American Heart Association (2024) judges that impractical and unsafe, the European guideline (2018) still advises it. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> · <span class="exam-chip">2024</span> |
 | How long the vertigo lasts | Under 1 minute: benign positional vertigo.<br>20 to 120 minutes: TIA or migraine.<br>120 minutes to 2 days: Ménière disease or recurrent vestibulopathy.<br>Now: Ménière 20 minutes to 12 hours, vestibular migraine 5 minutes to 72 hours. | <span class="study-source-link"><a href="?chapter=45#p670">p. 670</a></span> · <span class="exam-chip">2021</span> |
 | When to admit after syncope | Long QT, Brugada pattern, ventricular arrhythmia or a lasting rate below 40 a minute.<br>An acute hematocrit fall to below 30%. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
 | Syncope: whom to observe in the hospital | At least 24 hours if it recurs, nobody can watch the patient, or the patient cannot call for help. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |

@@ -496,7 +496,7 @@ Ask about toxins and herbal remedies.
 Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or any of these findings:
 
 - Acute kidney injury (AKI) or progressive CKD
-- Severe albuminuria that persists (A3, above 300 mg/g)
+- Severe albuminuria that persists (A3, above 300 mg/g). Now: above 700 mg/g, or from 300 with blood in the urine<span class="study-source-link"> (KDIGO, 2024)</span>
 - Urinary red-cell casts, even before 3 months prove CKD: acute glomerulonephritis may need treatment on another timeline<span class="study-source-link"> (KDIGO, 2024)</span>
 - Refractory hypertension or persistent potassium abnormalities
 - Recurrent stones or hereditary kidney disease

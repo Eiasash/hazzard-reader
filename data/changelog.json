@@ -2,6 +2,19 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1087",
+      "date": "2026-12-27",
+      "changes": [
+        "Syncope and Dizziness, Infection and Antimicrobials, Perioperative Care, Cardiac Arrhythmias, Sarcopenia, Osteoporosis, the Aging Cardiovascular System, and Aging of the Kidney are matched: the page, the past questions and the practice questions give the same rule.",
+        "The Aging Cardiovascular System has a new Summary. It asks one thing of every finding: is it age or disease?",
+        "Osteoporosis: who may pause a bisphosphonate and who must go on, which drug a weak kidney forbids, and when prednisone needs a bone drug from the first day.",
+        "High potassium has its steps in order now: calcium only when the ECG has changed, insulin with salbutamol beside it, then the binder or dialysis, and which tablets to stop until he is well.",
+        "A delta wave turns the usual drugs around: no verapamil and no beta-blocker. The page and its questions say it.",
+        "Against another C. difficile infection vancomycin is no longer given with every antibiotic (AGA, 2026). The practice question on it has a new answer.",
+        "A dying patient without capacity in Israel: the law does not name pneumonia, and an Israeli study reads it as included."
+      ]
+    },
+    {
       "version": "v1086",
       "date": "2026-12-27",
       "changes": [

@@ -5132,7 +5132,7 @@
       },
       {
         "title": "Perioperative anticoagulation",
-        "mnemonic": "A direct anticoagulant needs no heparin bridge. Warfarin needs one only for a recent clot or a mechanical valve.",
+        "mnemonic": "A direct anticoagulant needs no heparin bridge. Warfarin needs one only for a recent clot or stroke, or for a mechanical valve that is mitral or has another risk.",
         "page": "380",
         "groups": [
           {
@@ -8913,7 +8913,7 @@
             "title": "",
             "items": [
               "Dizzy on getting up, with a pressure that falls on standing: first review the drugs. Asked in 2024.",
-              "Sleeping with the head raised can help in orthostatic hypotension. Asked in 2024.",
+              "Exam: sleeping with the head raised 30 to 45 degrees can help in orthostatic hypotension. Asked in 2024. Now: the whole bed must be tilted. The American Heart Association (2024) judges that impractical and unsafe, the European guideline (2018) still advises it.",
               "Glasses for walking should not be bifocals."
             ]
           }
@@ -23081,7 +23081,7 @@
             "items": [
               "Autoimmune disease is commoner than in the young. The commonest single cause is temporal arteritis or polymyalgia rheumatica. Asked in 2021. Again in 2026.",
               "Deep vein thrombosis is one cause of fever of unknown origin. Asked in 2024.",
-              "Trap: when giant cell arteritis is suspected, start the steroid at once, before the biopsy."
+              "Trap: when giant cell arteritis is suspected, start the steroid at once, before the biopsy. Fever with a high ESR alone is not enough: rule out infection and lymphoma first."
             ]
           }
         ],
