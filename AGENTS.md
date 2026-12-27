@@ -1,6 +1,6 @@
 # Reader contributors
 
-Use [CLAUDE.md](CLAUDE.md) for site behaviour, implementation owners, data protection, verification and release procedure. Resolve a conflict against the current assignment and the actual code before editing.
+Use [CLAUDE.md](CLAUDE.md) for site behaviour, implementation owners, data protection, verification and release procedure. Its part on saved data, offline use and the study log is [docs/STORAGE_AND_OFFLINE.md](docs/STORAGE_AND_OFFLINE.md). Resolve a conflict against the current assignment and the actual code before editing.
 
 For question authoring and explanations, follow [the question standard](docs/QUESTION_STANDARD.md).
 
