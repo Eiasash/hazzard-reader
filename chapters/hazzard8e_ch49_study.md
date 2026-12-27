@@ -37,9 +37,11 @@ Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing h
 
 | What you measure | The test | What a low result means |
 |---|---|---|
-| **Strength, first** | **Handgrip.** If his hand hurts, or the grip is normal but he rises with difficulty, five chair rises: more than 15 s is low. | Sarcopenia is probable. Start treatment and look for the cause. |
+| **Strength, first** | **Handgrip.** If his hand hurts, five chair rises: more than 15 s is low. | Sarcopenia is probable. Start treatment and look for the cause. |
 | **Mass, second** | **DXA** or **bioimpedance (BIA)**: limb muscle below 7.0 kg/m² in men and 5.5 kg/m² in women | Sarcopenia is confirmed. |
-| **Performance, last** | **SPPB** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or a walk of 400 m that takes 6 min or that he cannot finish | Sarcopenia is severe. |
+| **Performance, last** | **SPPB** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or 400 m in 6 min or more | Sarcopenia is severe. |
+
+**A normal grip, but he rises with difficulty?** Time five chair rises too, because weak legs can hide behind a good hand. A walk of 400 m that he cannot finish counts as low as well.
 
 Without the correction for height, the limits of limb muscle are 20 kg in men and 15 kg in women.
 
@@ -73,7 +75,7 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 | What you find | What it is | What to know |
 |---|---|---|
 | **Good grip and gait, but he eats little** | **Malnutrition** | Low mass with normal function points to malnutrition first. |
-| **Weak grip too** | **Sarcopenia** | A slow gait as well makes it severe. If he is also malnourished, the malnutrition has usually caused it. |
+| **Weak grip too** | **Sarcopenia** | A slow gait as well makes it severe. If he is malnourished too, that has usually caused it. |
 | **Severe weight loss in cancer, HIV or end-stage organ failure** | **Cachexia** | Inflammation breaks the muscle down. The treatment of sarcopenia does not help. |
 | **3 of 5: weight loss, weak grip, slow gait, exhaustion, little activity** | **Frailty** | 1 or 2 of them is prefrail. It can come without muscle disease. |
 
