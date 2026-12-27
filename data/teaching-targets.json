@@ -11338,7 +11338,7 @@
     "study-target": [
       "15s",
       "full",
-      "a 4at score of 4 or higher indicates possible delirium"
+      "an acute change alone reaches 4 even when he is alert"
     ]
   },
   "mcq-e38a159784baf82abc35df47": {
@@ -22883,6 +22883,41 @@
       "100s",
       "full",
       "exam repeating a negative biopsy is advised"
+    ]
+  },
+  "mcq-65c8bffe42c22e000a778db8": {
+    "study-target": [
+      "15s",
+      "full",
+      "four answers were accepted so none is a safe exception"
+    ]
+  },
+  "mcq-c040b7a76725684cad927088": {
+    "study-target": [
+      "15s",
+      "full",
+      "cognitive and functional decline and post hospital depression"
+    ]
+  },
+  "mcq-b345342fb42d42167d25ca2b": {
+    "study-target": [
+      "15s",
+      "full",
+      "patient name is not an amt4 item"
+    ]
+  },
+  "mcq-e3a98b6ee3b58c73a12e6ed4": {
+    "study-target": [
+      "15s",
+      "full",
+      "about orientation not about function health or drug treatment"
+    ]
+  },
+  "mcq-be0342d1614ce894a9a67d87": {
+    "study-target": [
+      "15s",
+      "full",
+      "amt4 is not part of screening for depression or suicide"
     ]
   }
 }

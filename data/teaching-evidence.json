@@ -305988,18 +305988,6 @@
       "firstSix": "Using a RASS 1 or 1",
       "sha256": "c1fb4d1b5c253c94410877330533f17d313863fe3cd2665f99506dee5d192fa9"
     },
-    "study/15s/row/0fd1a827a4dab5d675f9@067600b65064fde4b49bf2dd2a22b9ee7eefd24194c68a89911a9badbcfe6b39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 880",
-      "firstSix": "The CAM algorithm relies on the",
-      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
-    },
-    "study/15s/row/0fd1a827a4dab5d675f9@c8ad3c493856716da1409db02ce86ed9502c144244d4c3906b7002f25d657ad3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 880",
-      "firstSix": "The CAM algorithm relies on the",
-      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
-    },
     "study/15s/row/5da32eb652a5bad40d91@674845f024ba6fd4f83947f31a3787ec30525cc8529d475edfa09d7454329340": {
       "source": "Hazzard 8e",
       "locator": "p. 212",
@@ -306059,18 +306047,6 @@
       "locator": "p. 217",
       "firstSix": "While early constructs of frailty failed",
       "sha256": "596bae9018773041044ab7d66d70fcc58b8b73490b280c99dc669e7f717e2a79"
-    },
-    "study/15s/row/886b5132b5965f558a02@bb0461e3c3fb489ce209ba9b7efd0fe177385319bf4dfcc1d0d963e0ab72c342": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "study/15s/row/886b5132b5965f558a02@f47fbbdac5df0070edce8e6a527407a9db41feba5df05bcc599e029724331d83": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
     },
     "study/15s/row/9dde7f09328735d1bb85@098cb1c20079bab79e2c9e91065a055d070d44571d78b31ef6222dceb5142f6e": {
       "source": "Hazzard 8e",
@@ -306150,35 +306126,11 @@
       "firstSix": "6 Do you take more than",
       "sha256": "0e10cbcdc6abbc8f8952d76285a1c4b099e9c2fb5e483f3fb827b8f6e0ddf2d3"
     },
-    "study/15s/row/d394a37d3c189c9115c4@43d731ee80eab5c37c811108bffdf8984862aa2e4df63309ccef0d9c6c6a079e": {
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
-      "locator": "PDF p. 137",
-      "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
-      "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85"
-    },
-    "study/15s/row/d394a37d3c189c9115c4@f0e97670c75079954ffb49e97b140b2255e0da34a17cc5602f0aa73e8b60ee1a": {
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
-      "locator": "PDF p. 137",
-      "firstSix": "22.2 מהביקורים של בני65 היו ביקורים",
-      "sha256": "9b164af7dcb975edd9c94c4d85c210297b5c4e7ae1a2d9970abec070c4372104"
-    },
     "study/15s/row/e4cd2e54fec11d1a9ec6@17b169243479c117e4d87a2e1f58d631585a4c09cd909dcdc88e0d108e4a9294": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 10",
       "firstSix": "שיעור הביקורים במיון בקרב בני85 גבוה",
       "sha256": "c7aea48b4d61b58b4e785d1bebef4917f8be8c842ab0345e44acb50671cfe84a"
-    },
-    "study/15s/row/fbf48a0b405165666fdd@724c92c7bb6210fb150cb79cb64da490038fda57429ada50d7762211e6eb6bd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "Normal fully alert but not agitated",
-      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d"
-    },
-    "study/15s/row/fbf48a0b405165666fdd@99af56bfc701b18856e3ca4e92c5b41b61b4e70a9db1902105ba46e07653d308": {
-      "source": "Hazzard 8e",
-      "locator": "p. 212",
-      "firstSix": "Any error is considered high-risk for",
-      "sha256": "abaaba6135728fa01a44728856420581b9c1d9282a8cace3ab907297a584df43"
     },
     "study/15s/sentence/079932313c5c8b2d6a90@079932313c5c8b2d6a90195ac5d86b96a7932091c15cfe9944a11c166da0ef5c": {
       "source": "subspecialty/2026_paper.pdf",
@@ -306191,12 +306143,6 @@
       "locator": "PDF p. 5",
       "firstSix": "In older adults with an eventual",
       "sha256": "4a514e2168c7f4c8d416e9314f503e7b69e22a0203a2ae9ca73993b09d0b0fa1"
-    },
-    "study/15s/sentence/10b4a7c5785223dd4b1a@10b4a7c5785223dd4b1a12291f4d6c925a304a5d09ea9a6917187c4b2db0ee20": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Option 2b could occur simultaneously with",
-      "sha256": "524433b7fa37b66c46f1fc097ba4bd861e55e9a7884f98aa44fefae58e0369fe"
     },
     "study/15s/sentence/123f08f0fc73f263324f@123f08f0fc73f263324f6926576e970f8ce93d90d19a535483af868cedde69bd": {
       "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
@@ -306215,12 +306161,6 @@
       "locator": "PDF p. 6",
       "firstSix": "Many of the classic signs or",
       "sha256": "12942351bbd09a1b85cf0622c45514f2efada8ca0dbd4bc464b1d1f0e01cc536"
-    },
-    "study/15s/sentence/1eb5d416ef0723a2b46d@1eb5d416ef0723a2b46d998639b60e4fface0a7b2e3b3959602b40a00c6fe483": {
-      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
-      "locator": "section: 1.7.4",
-      "firstSix": "If a person with delirium is",
-      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83"
     },
     "study/15s/sentence/2feba7b1e7aaddceea7e@2feba7b1e7aaddceea7e60df6751a3b1246a7e579a2251249a6783ea6af0ffad": {
       "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
@@ -306264,12 +306204,6 @@
       "firstSix": "70 Abdominal pain with associated back",
       "sha256": "7abd3250a9fd0f4c32f1704ebd3747eed0ab9e6488061a7c388bb195d042f54c"
     },
-    "study/15s/sentence/4e8c19b902af9c729ce5@4e8c19b902af9c729ce591428a43a7d797ace6299d515f7df3e0dfaff0d96ac2": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
-    },
     "study/15s/sentence/53b14aa829bad9262ebf@53b14aa829bad9262ebfdc6f3ae4dbdd37406d9d736123907869b9ca9fb586a4": {
       "source": "Hazzard 8e",
       "locator": "p. 217",
@@ -306293,12 +306227,6 @@
       "locator": "p. 209",
       "firstSix": "Hypoactive delirium is more common than",
       "sha256": "d8390897375242c255146f522cce739a296cb4450d3dcd29f7f6e6a1b1ef4483"
-    },
-    "study/15s/sentence/65bb2af6da976fd43b3d@65bb2af6da976fd43b3d294f0d81299ac865627e7c040bc5d0eb87f2d3a84f4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Option 1 proposed by Heeren et",
-      "sha256": "2463f227b80ab5acc0d66176d2fe2d601b9ef972e5bdd2d61019e1287381854c"
     },
     "study/15s/sentence/693f182b81a8a08a77c8@693f182b81a8a08a77c806cc3ba18878f53fde3e70075c1993ef5c1dd2d923ea": {
       "source": "Hazzard 8e",
@@ -306342,12 +306270,6 @@
       "firstSix": "TABLE 15-1 GERIATRIC EMERGENCY DEPARTMENT INFRASTRUCTURE",
       "sha256": "8e5de4373daa7d1cb99c3764766afccf08a7efb602582110225825869efd3812"
     },
-    "study/15s/sentence/7c81eeaf71cc2d47ecec@7c81eeaf71cc2d47ecec1a2688cf6135c4640b9cb798ca65fffa78d6bc9ffc23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Option 1 proposed by Heeren et",
-      "sha256": "2463f227b80ab5acc0d66176d2fe2d601b9ef972e5bdd2d61019e1287381854c"
-    },
     "study/15s/sentence/8be1e364c08f259a6863@8be1e364c08f259a68637677fcae180184893ec53a9d4c9119b89868b9c6a4c5": {
       "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
       "locator": "PDF p. 6",
@@ -306377,12 +306299,6 @@
       "locator": "p. 218",
       "firstSix": "The observation unit can serve as",
       "sha256": "296db7b45df19f3a346933902b300574fd89805f8656a611687e6d195b685f88"
-    },
-    "study/15s/sentence/9d355e1a289ab3a64955@9d355e1a289ab3a64955d6a0d20df348a0ab296a1ea220a0302303583e81ffc6": {
-      "source": "guidelines/PMC12448428-AGS-2025-Alternatives-to-Beers-Criteria-medications-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "The list includes pharmacologic alternatives to",
-      "sha256": "9fd587a05ef9773bedba4633c8d71c2d3876aa5e47fde919e52ca1c7fcd87717"
     },
     "study/15s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
@@ -306420,18 +306336,6 @@
       "firstSix": "Hypoactive delirium is more common than",
       "sha256": "d8390897375242c255146f522cce739a296cb4450d3dcd29f7f6e6a1b1ef4483"
     },
-    "study/15s/sentence/b5a10fd7cd2bdffa5235@b5a10fd7cd2bdffa52357da233f58b32113c071f6592dc8601cd8554e08cef1a": {
-      "source": "guidelines/PubMed-32828327-Platts-Mills-2020-ED-Senior-AID-validation-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The ED Senior AID tool had",
-      "sha256": "badac1a952f4c76a3fc4b79ed2a32a2b844a46657fa61c936e745cb1f0dbf119"
-    },
-    "study/15s/sentence/b5b781a8f9668a54c98c@b5b781a8f9668a54c98c6076d4499bd4647bba32d5dd8d7e146e386a7d4402de": {
-      "firstSix": "None of these instruments significantly increased",
-      "locator": "section: RESULTS",
-      "sha256": "1d91837dba1c188f3f18a09bf6dbc6f2dad5343e51ec5dac24f2f2f4102d4e53",
-      "source": "guidelines/PubMed-25565487-Carpenter-2015-ED-vulnerability-instruments-meta-analysis-abstract.txt"
-    },
     "study/15s/sentence/b98349ad6e59ff8125c1@b98349ad6e59ff8125c1c7a8971f4950459229ce9e3ed7f7bfd26d0decf1062d": {
       "source": "Hazzard 8e",
       "locator": "p. 209",
@@ -306467,18 +306371,6 @@
       "locator": "PDF p. 23",
       "firstSix": "לא ניתן להשליםCAM חסר מידע ולכן",
       "sha256": "2b04cee10ee72bc1703aaee02f73dbc830b07c04f197d268db9ff28e66774e76"
-    },
-    "study/15s/sentence/ceca2eac29880fcedb16@ceca2eac29880fcedb1636abe17403de3750e6d4ee82e918292d8f433e6c1307": {
-      "source": "Harrison 22e",
-      "locator": "p. 3564",
-      "firstSix": "A preexisting stenotic spinal canal is",
-      "sha256": "171358b471281d004226295b974ec09edc1a7c52d5a9b6a3e20f7a3cb1edb96e"
-    },
-    "study/15s/sentence/cfd9a8cbac89c13959c3@cfd9a8cbac89c13959c3edb3644549471ec8e3b85195e762ed7a76b9a2455353": {
-      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
-      "locator": "section: 1.7.4",
-      "firstSix": "If a person with delirium is",
-      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83"
     },
     "study/15s/sentence/d04ac5267c720667d157@d04ac5267c720667d157f3ec70ba3989ca7f2210e77b2494222171c6b3e29922": {
       "source": "Hazzard 8e",
@@ -306539,18 +306431,6 @@
       "locator": "p. 218",
       "firstSix": "The Enhancing Quality of Provider Practices",
       "sha256": "1d47602e496bff327b8c906642ecfe0242340862e94fb57cc532d467ac0f90e0"
-    },
-    "study/15s/sentence/f5d5720bc595fd2a3b0a@f5d5720bc595fd2a3b0abed360ee4f1997adcc91cb1055ff8542beb983735665": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Alternatively Option 2a would adapt prior",
-      "sha256": "e9c6ae4b58d8fa7fa0407316e6a1cf6abe3171153ea2d7ee44a6002eb6bf2253"
-    },
-    "study/15s/sentence/f8a3897167519c52d61c@f8a3897167519c52d61c861852225d2cd0fe0e1b7d9d0c0145c49dfaca4903fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "The focused practitioner model can include",
-      "sha256": "4b67925016972d2df000841ee016e138792c2831d067cc63a9ce838098428b25"
     },
     "study/15s/sentence/fa050faed4ecc5ec896e@70fd16a87f58fe04d2baa73ca17ac522bff6c968cf663f9b51d3dfac6c293cac": {
       "source": "Hazzard 8e",
@@ -455645,6 +455525,1922 @@
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
     },
+    "study/15s/sentence/52514ef1fd7a94f91234@52514ef1fd7a94f91234d6295c256f0c4221d01f92367002094b8e1dbfa40116": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "If 1 or More Errors Delirium",
+      "sha256": "b3aa1359d0868e48cb227754b48c0c5ab10500994e822a27ccc074998de06e84"
+    },
+    "study/15s/row/8c6199aab091ca8c6046@4151df3942b20664fb182dd3de483866cc7d55b8f3513c6141b0b2c1976a4715": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "22.2 מהביקורים של בני65 היו ביקורים",
+      "sha256": "9b164af7dcb975edd9c94c4d85c210297b5c4e7ae1a2d9970abec070c4372104",
+      "also": [
+        {
+          "source": "law/shnaton-2024.pdf",
+          "locator": "PDF p. 166",
+          "firstSix": "ביקורים חוזרים למחלקה דחופה באחד מבתי",
+          "sha256": "8f1c58e8aadf5884ef6b5b0d6f073fa366b8b500e063f094aa8522c217b4ac1e"
+        }
+      ]
+    },
+    "study/15s/sentence/1cb8d851785f0a603519@1cb8d851785f0a603519eed1044a21df11369fc756f4614c4db1437198c8366d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "However another academic ED protocol that",
+      "sha256": "06f565e907e61ee6034045bae022f5a94c681db99e977e1c8538e7024af0de6c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32854965-Goldberg-2020-GAPcare-ED-fall-prevention-RCT-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Compared with usual care participants n",
+          "sha256": "23e2a4d75def39fa6f21844c35437f95cc9c768973b684b52f6b7bb3e8a7cb55"
+        },
+        {
+          "source": "guidelines/PubMed-32854965-Goldberg-2020-GAPcare-ED-fall-prevention-RCT-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Intervention participants received a brief tailored",
+          "sha256": "c1a674c89293c8275f06e2bf2f49c0a35256bb5ce16962956f3852fa32006bdd"
+        }
+      ]
+    },
+    "study/15s/sentence/263731f5ef45d9b23d1b@263731f5ef45d9b23d1bf5ac965bf822d938086afb68852a9f718a80117fba00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 152",
+      "firstSix": "The four elements of making a",
+      "sha256": "6aec1ad4b46dd355a8563bf307f59c51b5b27e00d9690fddaffe297d9ca8c0a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 152",
+          "firstSix": "First the individual must be able",
+          "sha256": "9b750207b57b19ddf47df50719a5aa1123f69d2f836d70870215e96e23641dcf"
+        }
+      ]
+    },
+    "study/15s/sentence/e0ed4f1676f94830680a@e0ed4f1676f94830680a2e3b73cfacffa230192972ffb91802ab2dda0d000dd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "Apart from these protocols ED clinicians",
+      "sha256": "0e9ef034662fca5e909cc40c5dc4bf2b0cb3733e6120175dc78814ad2cae6fe4"
+    },
+    "study/15s/sentence/6568c53f969f65c7cda5@6568c53f969f65c7cda5582163a5619d264d8cb2122ca32383191645ae342d53": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "For example consider a patient who",
+      "sha256": "881622d7c8bf98f120eed4c2c71c53e37037a689c48df38bccfa2e780f4fc93d",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "This allows the first three levels",
+          "sha256": "22438f68188cfce727f53d7459fb8227217cb50f0aecaaf50058c704682974a9"
+        },
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "It's all about the baseline If",
+          "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
+        }
+      ]
+    },
+    "study/15s/sentence/ff8588dbdcf99ac51970@ff8588dbdcf99ac5197029cca409d35ff6daffc3608d64c5aa84c1cd48fbd2e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Positive screen if one or both",
+      "sha256": "2f57ca38c3af3d5b180b041545957aeecaa90f2be29979d1b171a06741c3204e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 884",
+          "firstSix": "Ultra-Brief CAM UB-CAM 2-step protocol The",
+          "sha256": "f2c22f093074696c3f4a1ca402f5d4991882f3b9799f167ec02e3fdfcf54845f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 884",
+          "firstSix": "3-Minute Diagnostic Confusion Assessment Method 3D-CAM",
+          "sha256": "44e64c87a7e1f2f135a2068b6460c5cb64136d8c08d76e1651816fefdc8b5523"
+        }
+      ]
+    },
+    "study/15s/sentence/58b3aac1887a83003fdb@58b3aac1887a83003fdbed24adba92bcc03f9a6e9c109963d340c01d1b90f5b9": {
+      "source": "guidelines/PubMed-23916018-Han-2013-bCAM-DTS-AnnEmergMed-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "A research assistant and physician performed",
+      "sha256": "55a2a51997b50e3d642604b80aa84beeab588525e538a72a78c36c209d61ac7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 884",
+          "firstSix": "If positive follow with bCAM",
+          "sha256": "e76ac82330fb22b2c1e2d7f83c7e311a34564045393793b10d3912930ee70396"
+        }
+      ]
+    },
+    "study/15s/sentence/a0785a3db196cdca0105@a0785a3db196cdca0105aa4d5e0c801cc517de86e97ded69a7138af590099e9f": {
+      "source": "guidelines/PubMed-23916018-Han-2013-bCAM-DTS-AnnEmergMed-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "As the complement the bCAM had",
+      "sha256": "1c6a6b2b1fe41066a788251b59539fffd7d4907a8899b202c5d21439653fe85b"
+    },
+    "study/15s/sentence/11b08d4029af71842c82@11b08d4029af71842c82d01c63c498a7155f6bbec1d838f6620bd9747c325618": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן75 דייר בית אבות מאושפז במחלקה",
+      "sha256": "7f32197bb2bb6517bc9826d18d57323bf22ebba86328c3d525483ba1f4edf219"
+    },
+    "study/15s/sentence/1812dd580b8161153eb2@1812dd580b8161153eb2a757660a0c744e5f1d70a98f3e4b11c40ff07a99efb6": {
+      "source": "guidelines/ADA-2027-S6-glycemic-goals-hypoglycemia-crises.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "People taking acarbose should treat hypoglycemia",
+      "sha256": "0a4823036646c4ce0ee2c15f1842e090f644f031d3bba400ba3fb5cf38bb2373",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S6-glycemic-goals-hypoglycemia-crises.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Instructions pro vided with these products",
+          "sha256": "0db19a357ae70d52b27937b383bc6d2be0cc1c21ff1175080eb2aa81ae0bf054"
+        },
+        {
+          "source": "guidelines/ADA-2027-S6-glycemic-goals-hypoglycemia-crises.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Glucagon Glucagon is indicated for the",
+          "sha256": "c4a285e57c2a7b44465cbb91ccc88f448a57474b7e7aa6c11389a15225191453"
+        }
+      ]
+    },
+    "study/15s/sentence/5f857c96082ae9ecd4ef@5f857c96082ae9ecd4efa412fd03648b5b4b8a82cb1cc39f108bdcbf72403910": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "First these screening tools are not",
+      "sha256": "6b10d45f81aad9322830d0d45e1aa16966603f76bcda01c5b8ea5122323dd31e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 213",
+          "firstSix": "Does the patient understand the discharge",
+          "sha256": "db3e5f2f505133d988e14abb21a89e61f3340b1a46bb03377d68a5d20e246b78"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 213",
+          "firstSix": "Will the patient remember those factors",
+          "sha256": "df290dc77c2465f9b9088f8c59e4dfc5d12c745ceeb457429354d6d19483841f"
+        }
+      ]
+    },
+    "study/15s/sentence/e9121df79423f646a180@e9121df79423f646a180f2655ea33c8cbb05e02ac3d3d25af9847e36b6ca0809": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1027",
+      "firstSix": "After assessment for contributing medical conditions",
+      "sha256": "ed8706ef35035ff9993c384fe2d22490dfb6affa78fc9d1b8fd2c2af04f288a2"
+    },
+    "study/15s/sentence/f9c062113905fb6236de@f9c062113905fb6236de82a23cb19b18037d504e4711148eba80239b50a1f350": {
+      "source": "guidelines/4AT-English-test-sheet-v1.2-the4AT.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "A score of 1-3 suggests cognitive",
+      "sha256": "4188fab63e75f26143178dcd8b50395a446de82e9779e59829913dd464514aff",
+      "also": [
+        {
+          "source": "guidelines/4AT-English-test-sheet-v1.2-the4AT.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Item 4 requires information from one",
+          "sha256": "e4e1d796b30c05ca91bbb77d22dcd7c4a194d5fb8b949440e91192fb97b38c70"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "No 0 Yes 4 4 or",
+          "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+        }
+      ]
+    },
+    "study/15s/sentence/43aa921be23f1fc2a34d@43aa921be23f1fc2a34deec321242f63b93d4c1167b37e132cbcd43682b265c0": {
+      "source": "guidelines/4AT-English-test-sheet-v1.2-the4AT.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "A score of 1-3 suggests cognitive",
+      "sha256": "4188fab63e75f26143178dcd8b50395a446de82e9779e59829913dd464514aff",
+      "also": [
+        {
+          "source": "guidelines/4AT-English-test-sheet-v1.2-the4AT.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Item 4 requires information from one",
+          "sha256": "e4e1d796b30c05ca91bbb77d22dcd7c4a194d5fb8b949440e91192fb97b38c70"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 883",
+          "firstSix": "Determining the acuity of onset requires",
+          "sha256": "e28d4e3280ba756c2664b3a55d2758255cfeff6168bcf9a8bb0f83c3e5510bd7"
+        }
+      ]
+    },
+    "study/15s/row/8670826e43216b0cbf77@724c92c7bb6210fb150cb79cb64da490038fda57429ada50d7762211e6eb6bd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Normal fully alert but not agitated",
+      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d"
+    },
+    "study/15s/row/89979f8b029923129488@89979f8b02992312948845a63a2fea103797ca21d0cef2768e11c292fd0314ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Any error is considered high-risk for",
+      "sha256": "abaaba6135728fa01a44728856420581b9c1d9282a8cace3ab907297a584df43",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 213",
+          "firstSix": "In addition whereas AMT-4 O3DY and",
+          "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+        }
+      ]
+    },
+    "study/15s/sentence/c9e8a0f8b74c3c917182@c9e8a0f8b74c3c917182211bc2016d50e336afd3ca640df4cb5ad0d0eb03b10f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No mistakes 0 1 mistake 1",
+      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Initial cognitive assessment Abbreviated Mental Test-4",
+          "sha256": "fb9bfad39937b17fafa4aab3111c219549b3443cd7c5324e6d87665c27a6d464"
+        }
+      ]
+    },
+    "study/15s/sentence/1b3617843afede9f9a29@1b3617843afede9f9a296481e2e6a80bdcc0f4b6a018ec18459b6944b1347e63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "No 0 Yes 4 4 or",
+          "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+        }
+      ]
+    },
+    "study/15s/sentence/f6a8cef2c8c360fe058b@f6a8cef2c8c360fe058b661856668b30af8d7f93047a25ad0d55b3e1f74eee27": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "based on the results of this",
+      "sha256": "c179836ba531f70c8e9b1207c1afc36438bc08c7b21daea015380a607c1e9620",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "within 24 hours of admission assess",
+          "sha256": "2c30dcedb337a7498c0a9bfffb155f4627c15d6922cfff6c40ac98fac442c328"
+        }
+      ]
+    },
+    "study/15s/sentence/0bca50fbafd0bd2a19d3@0bca50fbafd0bd2a19d3f18b58582b5256c65f5994f08532febccd9cdb87e082": {
+      "source": "guidelines/PubMed-28181639-Boye-2017-IMPROveFALL-AgeAgeing-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "In this population of complex multimorbid",
+      "sha256": "79ea1e65f0ff71c05ed7f5d72406a2eb06502453fc9ddc1c94b622b5acad0ca8",
+      "also": [
+        {
+          "source": "guidelines/PubMed-28181639-Boye-2017-IMPROveFALL-AgeAgeing-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Our intervention did not have a",
+          "sha256": "cff8e55adf676100b0cbd6b65af38ce0c0cb4d591091d2407016ce167e0f940c"
+        },
+        {
+          "source": "guidelines/PubMed-28181639-Boye-2017-IMPROveFALL-AgeAgeing-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "During 12 months follow-up 91 34",
+          "sha256": "a3aac86ec1234364df8fe0b002ed92c3008cce2095ea68bccb3ef7a05f23e464"
+        }
+      ]
+    },
+    "study/15s/sentence/03a4415d7ef387525faa@03a4415d7ef387525faad0683cd82584ed4b3dbd10511a4cb652da5b76f9e482": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "When delirium is excluded as the",
+      "sha256": "58633e5cf4d7b5aceba6ddd33175dc41b7ebd493a73f8520645d8f50cc25c8a4"
+    },
+    "study/15s/sentence/49d5c87b6bf64a09900e@49d5c87b6bf64a09900e2fe8b7145f6e4fb65c51d298b2bc3de7ea87764de919": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Normal fully alert but not agitated",
+      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "While awaiting research to harmonize dissimilar",
+          "sha256": "ddc3cd03651bde52780322243157e17671150cd1c020025b7014608b9f9ea4a6"
+        }
+      ]
+    },
+    "study/15s/sentence/78567b9abf9149a39a85@78567b9abf9149a39a858e4c577d9ff11d0fdae72ef39ad79976f2d6faf2a945": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "97א ב ג ד",
+      "sha256": "5292d5c3823752cd487c569a018061e3b799d09a038338ac7b6b71e2f977ed38"
+    },
+    "study/15s/sentence/8ae9083029ba87c86424@8ae9083029ba87c86424e96d7f2e8606a64592131fd7d2ab31fbe4fe2038df3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "Months of the year backward Achieves",
+          "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+        }
+      ]
+    },
+    "study/15s/sentence/4a2591acccd827cb2543@4a2591acccd827cb2543012ff996a9db88b49202d0aea4df4c49234193929cd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "The observation unit can serve as",
+      "sha256": "296db7b45df19f3a346933902b300574fd89805f8656a611687e6d195b685f88"
+    },
+    "study/15s/row/8670826e43216b0cbf77@ece21d49906a04c47cd3800bac71068f6cd6f1467fb1b60c14657607afc449e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Any error is considered high-risk for",
+      "sha256": "abaaba6135728fa01a44728856420581b9c1d9282a8cace3ab907297a584df43"
+    },
+    "study/15s/sentence/f5def42c9f09a059f742@f5def42c9f09a059f74267b6e1cd649d2b8149d8bbde3ec55011cffe01312ebc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Many instruments exist to quantify such",
+      "sha256": "eba07685a0dd665a3268eacc8f6bf7b57fe3692df7170bf3db29374c4b9821de"
+    },
+    "study/15s/sentence/50043ab27dc0b7d5a8ae@50043ab27dc0b7d5a8aeb6f856796d3400c88a3b8d375b1a77f49d89f205d964": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן75 דייר בית אבות מאושפז במחלקה",
+      "sha256": "7f32197bb2bb6517bc9826d18d57323bf22ebba86328c3d525483ba1f4edf219"
+    },
+    "study/15s/sentence/b5fcf388a52c88b398d7@b5fcf388a52c88b398d71ccc19c95c70301916282bd9c2d07503e9f542711b4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Use of antipsychotics should be avoided",
+      "sha256": "a37677edd14190eaf8d5e3707e7d95dfd687681bca986b1e211747dd60d32941",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Take into account the Medicines and",
+          "sha256": "a82d9b9b796107e90ff409dea487f8a45912807a0ced602af03aa2bfade687ae"
+        }
+      ]
+    },
+    "study/15s/sentence/2566db590dec80b0e2ff@2566db590dec80b0e2ff068fcefca09fe29a159210879da8cd0a47e70b9dc0af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/row/c1074335c640ba1295b2@c1074335c640ba1295b2c77ddc94c3e76a6be0c280127a0e422280c868c6559c": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.2.2",
+      "firstSix": "Dizziness ask about the presence and",
+      "sha256": "48c1c52e4bcb3cabbd1ec51aaf2425eb134febdd2e968ac66af4f02d4e02adf3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "Providers should inquire about the precipitating",
+          "sha256": "5c0ff54e17076e42f64e8b09231fea8a526e3cfe2ecef31a1c8ae5adfb0dc41d"
+        }
+      ]
+    },
+    "study/15s/sentence/185933fafed64643efe2@185933fafed64643efe2a801bbcc25ddccc04411255f5e46786b79a29cf442b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "study/15s/row/7c58dea2fd1eada7ed17@7c58dea2fd1eada7ed17763c62e36b80f113712986c8bc8f86268684bae9a100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "A score of 2 is considered",
+      "sha256": "8cf283d82746b2590832011689d6906cda94af79dc01ae8b0d676aa5dc2f096c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "Remember a Yes response indicates that",
+          "sha256": "d6ee1d4bb670bf38eb1dd527637ba7bda4f50530fb93c1e8520fcd5aa602720e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 213",
+          "firstSix": "In addition whereas AMT-4 O3DY and",
+          "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+        }
+      ]
+    },
+    "study/15s/sentence/f5e87509ad843a327d86@f5e87509ad843a327d86c881f6aec202c6b0b0417172208a7d0aa14e6b5d0399": {
+      "source": "Hazzard 8e",
+      "locator": "p. 209",
+      "firstSix": "TABLE 15-1 GERIATRIC EMERGENCY DEPARTMENT INFRASTRUCTURE",
+      "sha256": "8e5de4373daa7d1cb99c3764766afccf08a7efb602582110225825869efd3812"
+    },
+    "study/15s/row/64b8460309d46d296b39@7c9c6db3b8885505d5a4d1ebc227b56144067ab158a328aaf20cb9868150b2c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "study/15s/sentence/51ba4046b0587911d95d@51ba4046b0587911d95d304de6e7aa4eccb7a8be453395830134e973a37336e4": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2010 1.7.4 If a person with",
+      "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37"
+    },
+    "study/15s/sentence/cfa8b11112f824ab23cf@cfa8b11112f824ab23cf92d7731312578d059a1366564a81aedcd263f49a351e": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: Level of Care Considerations",
+      "firstSix": "Although BZD tapering can typically be",
+      "sha256": "bd2e3c724b4b5e3abffb18f23f097ba7469b4ba0a7025c2fe152ccbc49298c92"
+    },
+    "study/15s/sentence/4c5d3ae1ea361c40af65@4c5d3ae1ea361c40af65febb2a1c9977a17d81349d50bff69d36aee14acd6e3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Any error is considered high-risk for",
+      "sha256": "abaaba6135728fa01a44728856420581b9c1d9282a8cace3ab907297a584df43"
+    },
+    "study/15s/row/64b8460309d46d296b39@3b2bc9c87b4a8998c6935e620b146481c4b7bfe92daf1ea433f3913663f27015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 883",
+      "firstSix": "Although not cardinal elements other frequently",
+      "sha256": "8036e290493e24881882e3243cda5637817fbffb908c2b2b0eca4abcf66222ab"
+    },
+    "study/15s/sentence/df8467636e31b38206db@df8467636e31b38206db966ca9762127de4b884fd45cda8835b25d68850bd140": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "While diurnal lighting and frequent reorientation",
+      "sha256": "086d877d4d84aefdec335b654ee08879487282d71519ede5e17fe32df9b1c831"
+    },
+    "study/15s/sentence/0fbdbccbc4ffe50379b9@0fbdbccbc4ffe50379b96aa5004e0172301abf84ec2a713af236c3ebd3693271": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "לא ניתן להשליםCAM חסר מידע ולכן",
+      "sha256": "2b04cee10ee72bc1703aaee02f73dbc830b07c04f197d268db9ff28e66774e76",
+      "also": [
+        {
+          "source": "subspecialty/2024a_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "75ג",
+          "sha256": "df321b06ede858f60d3f1ccde378703eb776d7badc24dbfcbc4a130c66403e1f"
+        }
+      ]
+    },
+    "study/15s/sentence/24b0e3b4854f6e48d4a3@24b0e3b4854f6e48d4a317f15c576f9cc5a6564969a746e3cab568617ff6a7e1": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "בן94 נבדק במחלקה לרפואה דחופה ושוחרר",
+      "sha256": "0cff4100646015463a6c518fe95c4cddfdaf00b6e99f3d1d3aa5ecfb774b340b",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "טיפול ביותר מ 5 תרופות ד",
+          "sha256": "581e2560748b06f1c4a669aceeae2b27abc84802b20beb63b09bbbacb6c5927f"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "מטופל שנזקק לטיפול של עובד זר",
+          "sha256": "59d840fd53be4f88d62cc7c90d9f2df314b2b4e3f4819f9b1651d52b1f5898ef"
+        }
+      ]
+    },
+    "study/15s/sentence/a365cf8ab854c39d5c5a@a365cf8ab854c39d5c5ad40dcd749bdb099bdc5d2056fc2041efb4fa7b85b9c1": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "שאלות על התמצאות ב",
+      "sha256": "c1dd746ee65f3b2e801ebfbb28c720850b2fb6237faf9c69dd7c2b7f5644fab6",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "איזה מסוגי ה שאלות הבאות נשאלות",
+          "sha256": "a57ffea7ea9f25bf4977ed7cced13e6966fd9a730d7d3d1a13c44fa2256846de"
+        },
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "18א",
+          "sha256": "c0addd8f0c02b08c9ccbd3f0a3519adbc79538aff0b57a94f41a1ed702b49609"
+        }
+      ]
+    },
+    "study/15s/sentence/909f593b7ea56d7f4c2a@909f593b7ea56d7f4c2a1989057438dfb4c4d64b1229e85a9830ec3cfc8032e3": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "סקר דיכאון ואובדנות באשפוז 99",
+      "sha256": "2260ecb077665b9f93862e133f380fcb4411860a7f7ae87636dacb1ec40cc2f2",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "לא מומלץ טיפול מניעתי השאלות הבאות",
+          "sha256": "a6b6631caae6cfff5d989aa500bef030c3447a12187570b7b0dd3caae2915e21"
+        },
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "98ד",
+          "sha256": "9a55beec7e2f288a4b051fc512061e9f0ea4ba5885a799a4159d3413b326674d"
+        }
+      ]
+    },
+    "study/15s/sentence/982e661d35c21ac3ad76@982e661d35c21ac3ad76c2efb956bbe751a6fe0da2f2fdff22ae5d3418ff1d11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Part of the problem is that",
+      "sha256": "1320ea1f614223c0514a4a42b66bf700ba9c2dd4af823d76f7f8d85087ce9c15"
+    },
+    "study/15s/sentence/2ec9012a09391cee5ae6@2ec9012a09391cee5ae697563e5d0d7d424dbfaf15750526a2b2240a6aaa8dc7": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1.7 Treating delirium Initial management 1.7.1",
+      "sha256": "407ec7b2f314a2fd5374ee528d65dde22664a63d70cb52e9f27aea66239afcbd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "Accurately identifying and treating the cause",
+          "sha256": "de2f4fb9b8beb6da1c693e86d3668c8342e5de0808fc2f30d60575ae09cd3ed2"
+        }
+      ]
+    },
+    "study/15s/sentence/323557bfbc2c422be359@323557bfbc2c422be3599d1bf6b541f802c6adc99147fa130578c2b3f078e041": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "A targeted history focusing on baseline",
+      "sha256": "aec75e8e11458060146caef3412f6e692dc70538ae7014935be7c54bb98ec570",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 885",
+          "firstSix": "Delirium is a clinical diagnosis relying",
+          "sha256": "75873aa69ac2a5946eb040e88c072be736b235ce016737b1242e5956d442de39"
+        }
+      ]
+    },
+    "study/15s/sentence/f9c26ed75c1a21f2ed77@f9c26ed75c1a21f2ed7705b8b9de5e8b8ba080b824b6d63b0036850ff3342706": {
+      "source": "Hazzard 8e",
+      "locator": "p. 209",
+      "firstSix": "TABLE 15-1 GERIATRIC EMERGENCY DEPARTMENT INFRASTRUCTURE",
+      "sha256": "8e5de4373daa7d1cb99c3764766afccf08a7efb602582110225825869efd3812",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 152",
+          "firstSix": "That information must have been presented",
+          "sha256": "e52f592af0c8440def44da12637db3597a1f5bf3b7c8cbc6b10c522d32bb70f3"
+        }
+      ]
+    },
+    "study/15s/sentence/65a3cddde351fea0c85d@65a3cddde351fea0c85df024b03773da8e05dbad48e2a0bc47b2ab83ad6325b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 208",
+      "firstSix": "Geriatric-focused continuing medical education appropriate staffing",
+      "sha256": "c9561045c8e5d0d09baec669dbae707184e543c5c30330d3edba0ec73c3a97e1"
+    },
+    "study/15s/sentence/31bfebd43a1877229b35@31bfebd43a1877229b35fe715b8475dc9c686102c175b99568ef3ed38c8bbc83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "The focused practitioner model can include",
+      "sha256": "4b67925016972d2df000841ee016e138792c2831d067cc63a9ce838098428b25",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Researchers continue efforts to derive more",
+          "sha256": "387838ffc4af9b028f7f25e37dcef1b0959a6b165d377eb0c4e1f85d82dcc4d5"
+        }
+      ]
+    },
+    "study/15s/sentence/ad17a48f04d1c1f36fd0@ad17a48f04d1c1f36fd0784f806fcfbf4780fc564b24eb2226fe6b7ed4d8557c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "In addition many older adults are",
+      "sha256": "073e6938e3f5557b5909c00cacef686b585de0875435330802a9b456e702b846"
+    },
+    "study/15s/sentence/2bf9d27dacb7cf6e32f0@2bf9d27dacb7cf6e32f0f0f3f2a8d28fa4865697cdf307bd787068a769858e3e": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: The Tapering Process",
+      "firstSix": "The CGC noted that clinicians should",
+      "sha256": "f6d4ceb1e1825e6e15b224aa56dd8929c0d43b12117d85a96e14659cbce48835"
+    },
+    "study/15s/row/0af9a1f6b838ae47eb32@0af9a1f6b838ae47eb32389719aef3718890faee0176c2e3bdaf2bef94726f04": {
+      "source": "guidelines/CDC-STEADI-30-Second-Chair-Stand.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Patient Date Time AM PM Chair",
+      "sha256": "9a591110f3a3d6b253b5086fdf4b9f7b7109d2191157c78976b128535fad4d64"
+    },
+    "study/15s/sentence/887edaa90d1d5fdf69a2@887edaa90d1d5fdf69a251b032861870050ff7d708b73780b2935e47836be1ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "3 Repeats questions stories or statements",
+      "sha256": "d45b9a6ade9eaf1136e501a8f2c03abf9c2b952600630b4a9b4a7d03ecccbe4f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "8 Consistent problems with thinking and/or",
+          "sha256": "8054a6d4b851ebdc47b931f0f0566b5acbd2b64b273b4f7c994c1b532d0ab326"
+        }
+      ]
+    },
+    "study/15s/sentence/dfb4f8a7a53f2950e14d@dfb4f8a7a53f2950e14d60b088d7b580ceb4a4e5847295f4b5a249e81a139a60": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בן75 דייר בית אבות מאושפז במחלקה",
+      "sha256": "7f32197bb2bb6517bc9826d18d57323bf22ebba86328c3d525483ba1f4edf219"
+    },
+    "study/15s/sentence/2a9914b036f21b2e1f46@2a9914b036f21b2e1f46b446887c6a5c1233a04530458ad549b8bf29bce45032": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No mistakes 0 1 mistake 1",
+      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "Months of the year backward Achieves",
+          "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+        }
+      ]
+    },
+    "study/15s/sentence/94336e71d7ad66181c3b@94336e71d7ad66181c3bb5d35b1fa74806ff5c13236c10a6eb3487ec51fe7e6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Hearing loss may mimic cognitive dysfunction",
+      "sha256": "489c5eb386cb71a5551d7bd198a249e54b08e97854b3eaaac93c1d525409ced3"
+    },
+    "study/15s/row/c60467bbf28978793dc6@c60467bbf28978793dc61357b37a097aa993381987f584a2cf15c2dabd560cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Elder abuse questions Judgment of patient's",
+      "sha256": "4a75e2c176e5bd3862e7924791885f1aea050cf27926165208c20ad50547af48",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Bruising in unusual location multiple bruises",
+          "sha256": "304f3e88a6e2d9aaf198ed8372468004b1783ea6ec0fc5a45f2f90651daf377d"
+        },
+        {
+          "source": "guidelines/PMC6774613-Platts-Mills-2018-ED-Senior-AID-tool-fulltext.xml",
+          "locator": "section: Physical examination",
+          "firstSix": "Components for all patients receiving a",
+          "sha256": "08748b12f256128883c44a69d7dfe2e0dd700eba5e7079df747d41cecaa1276d"
+        }
+      ]
+    },
+    "study/15s/sentence/cdd9ac151826e4637b63@cdd9ac151826e4637b63e3c94b3e674b375acfac95b6b80479863ee596d7fe6d": {
+      "source": "guidelines/PubMed-32854965-Goldberg-2020-GAPcare-ED-fall-prevention-RCT-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Intervention participants experienced half the rate",
+      "sha256": "d8769b6a0c0a99f2fa4f8cfbebfbb593524a6cc69fb5c0a01e515ec965b16be2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32854965-Goldberg-2020-GAPcare-ED-fall-prevention-RCT-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "There was no difference in fall-related",
+          "sha256": "4992efe4a75efb032332794a09298ca721e997fdca8f136684c62f8ac2dc5d1d"
+        }
+      ]
+    },
+    "study/15s/sentence/1fda7cdc854e00d5255b@1fda7cdc854e00d5255bd5c2f7d671f1b5b31c87915a91b4754b4658743e5a51": {
+      "source": "Harrison 22e",
+      "locator": "p. 3564",
+      "firstSix": "A preexisting stenotic spinal canal is",
+      "sha256": "171358b471281d004226295b974ec09edc1a7c52d5a9b6a3e20f7a3cb1edb96e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3564",
+          "firstSix": "Acute Spondylytic Myelopathy Of particular concern",
+          "sha256": "5347a12307e9dd197b6ad0e24a4ff618819d6682efd29875f739de7ed47e5ba2"
+        }
+      ]
+    },
+    "study/15s/sentence/c05d4552ef0fe514e5f2@c05d4552ef0fe514e5f26561734bac71e774b531991a8382292f829f1e8b424d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "When delirium is excluded as the",
+      "sha256": "58633e5cf4d7b5aceba6ddd33175dc41b7ebd493a73f8520645d8f50cc25c8a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "While eight dementia screening instruments have",
+          "sha256": "b0c71c0e23a8561f6b7fab662d38c339ed94e426af9132619fc9b199f5f2b2e5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "When features concerning for dementia are",
+          "sha256": "a600b6f2ba94e9ac505c17e04b6a9968bb1ba94b5b94ab15fe82499bef5040d2"
+        }
+      ]
+    },
+    "study/15s/sentence/1621ecafd8a30e3b59b0@1621ecafd8a30e3b59b009ae8d193e0c6e0a93043b87ea84436ec01eee8a9c8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 152",
+      "firstSix": "Beginning and ending a discussion by",
+      "sha256": "fb96eb7a62b5c4d93904aa8fb0fffac82a78952cb85f336a4464d61b12d53b76",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 152",
+          "firstSix": "First the individual must be able",
+          "sha256": "9b750207b57b19ddf47df50719a5aa1123f69d2f836d70870215e96e23641dcf"
+        }
+      ]
+    },
+    "study/15s/sentence/a95dde06cd79745c674b@a95dde06cd79745c674b767a664449ed56e7382d083e23ce55884baef832458b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 152",
+      "firstSix": "That information must have been presented",
+      "sha256": "e52f592af0c8440def44da12637db3597a1f5bf3b7c8cbc6b10c522d32bb70f3"
+    },
+    "study/15s/sentence/a75aa904b918cee2de27@a75aa904b918cee2de27fd5f163b3a0789af665b8c7d77ed640275ff6a9a403a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Like the CAM algorithm a score",
+      "sha256": "9ef073598f4bc077d48c9eceadee074644a0e0a306144fa458f9fb05fdc59436",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "0 Alert calm no issues all",
+          "sha256": "ba7a032b02baeb655221e4dae18e3c2cfffada898d3abd8b49f9cc37e7784389"
+        }
+      ]
+    },
+    "study/15s/sentence/b98821d374231bfd5407@b98821d374231bfd54076e3c0c2519b752286a57c3619c3d34a2d608ba0e4979": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "Because of the potentially life-threatening nature",
+      "sha256": "5fac32924551ca01a38e253979afde1ef1671537759c30c22cdf5a86564516d6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 885",
+          "firstSix": "Brain imaging such as CT or",
+          "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c"
+        }
+      ]
+    },
+    "study/15s/sentence/71b08b3816cf806685ff@71b08b3816cf806685fffbcc9cd874c567d1599e52747286e9e1f0add9daab44": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: The Tapering Process",
+      "firstSix": "Clinicians should proactively consider smaller dose",
+      "sha256": "32345e706b0438b1554e15afca88d0f5ab6d50eebad71ab712173d7366c0acd3",
+      "also": [
+        {
+          "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+          "locator": "section: The Tapering Process",
+          "firstSix": "If patients experience challenging symptoms the",
+          "sha256": "a2cec280e48732efcf915d65b6220611a8d529e02f6127c0915cec13281b12f6"
+        }
+      ]
+    },
+    "study/15s/row/c29ef006f460dd16590c@c29ef006f460dd16590c90c7a0b355b3da2191ff6561a8abae8e8eca90aefd8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 215",
+      "firstSix": "These factors include A impaired reflexes",
+      "sha256": "6891f30844b9834da6fc51cddc8ddffc5a3a1413725a890a34775dc49dc1fd57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 215",
+          "firstSix": "Figure 15-5B depicts intrinsic and extrinsic",
+          "sha256": "65ad859c9f80c5a71ed418254fc33537fff3e030d3c15ad466a327de2ffb6818"
+        }
+      ]
+    },
+    "study/15s/sentence/b66a03ea07e703f8ece3@b66a03ea07e703f8ece3f619326f4a121989dfeb0b9a119a4ab2eeaba84f3419": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 169",
+      "firstSix": "מאפיינים בריאותיים של בני65 167 לוח2.24",
+      "sha256": "5a59668d6bbe01fc507fa8eb6a1dab2d055a2a63f3e8fd79aa2e95b369d25224",
+      "also": [
+        {
+          "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+          "locator": "PDF p. 170",
+          "firstSix": "168 בני65 בישר אל 2024 לוח2.25",
+          "sha256": "5085901b9f1762090c65ed7f338b0b38c9d4df85701cb9a1c19277754dec219a"
+        }
+      ]
+    },
+    "study/15s/sentence/9e3d45ec5a58f814a8c1@9e3d45ec5a58f814a8c100f2c91a26fdf2828b7e3fecc22aee81f2f8e6d97b3b": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "It's all about the baseline If",
+      "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
+    },
+    "study/15s/sentence/29c374004cf891bb1983@29c374004cf891bb1983ca0270363b8f6768a81a9d11f6b4e1c851ecf6448548": {
+      "source": "guidelines/PubMed-32640131-Bhasin-2020-NEJM-STRIDE-multifactorial-serious-fall-injuries-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "A multifactorial intervention administered by nurses",
+      "sha256": "e91495f957920536c6b97848c2080e4e948a5b1df05885af411fd4e6a0f42050",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32640131-Bhasin-2020-NEJM-STRIDE-multifactorial-serious-fall-injuries-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "The participants were community-dwelling adults 70",
+          "sha256": "08ec8157d5f991ec0b17948dd0a7cede85363f7b20e04a6e4a7b26fff010d23f"
+        },
+        {
+          "source": "guidelines/PubMed-32640131-Bhasin-2020-NEJM-STRIDE-multifactorial-serious-fall-injuries-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "A total of 86 primary care",
+          "sha256": "b4a82efd95aa7f79bc30c936af5a8c93d48800fd2fb521cc603aec63b4ea317f"
+        }
+      ]
+    },
+    "study/15s/row/a02598453176bc91626e@a02598453176bc91626e0a33c39f11aafb3c15a454faa0f10b8e1f55c3f549e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 215",
+      "firstSix": "These factors include A osteoporosis fractures",
+      "sha256": "69c50305c26255e2fbd363d0a487aea49c9699be5471719cb11c44cbf5f266b0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 215",
+          "firstSix": "Figure 15-5C illustrates the physiological pharmacological",
+          "sha256": "b68589ee66ef58d53f21f010c6809ecdfceeaf258c65acc5f490aedecd073388"
+        }
+      ]
+    },
+    "study/15s/sentence/751305fdba6ef8c8cf3a@751305fdba6ef8c8cf3ae7f11742a89ea5bb2a7a53bacde2f9d70be1ccf1222a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 724",
+      "firstSix": "TABLE 48-3 CLINICAL MANIFESTATIONS OF POTENTIAL",
+      "sha256": "822722378232166270be26cb03e3510e2a1df6d88bb9ee2cf19372f23d504a97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Evidence of dehydration",
+          "sha256": "b8b5c5e1ac56b3d50df9514c31c71fe1959a9dde337f10f50110b68c8c88ef65"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Evidence of poor control of medical",
+          "sha256": "c94eeb7549d231267c4fab8f5ee6210687e79df96700b3c76e087e48c40f1e06"
+        }
+      ]
+    },
+    "study/15s/sentence/910fb44ecebb8b17aab6@910fb44ecebb8b17aab64ad0aa6b01885d4d4356a84d63705c634b5dd6302c74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No mistakes 0 1 mistake 1",
+      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "No 0 Yes 4 4 or",
+          "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+        }
+      ]
+    },
+    "study/15s/sentence/4f96a20768287eb22c8f@4f96a20768287eb22c8f2f45fae3d5258b4e2ea6f9b7c7edd03cc3f9ed2a18c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "The observation unit can serve as",
+      "sha256": "296db7b45df19f3a346933902b300574fd89805f8656a611687e6d195b685f88"
+    },
+    "study/15s/row/4256ff284d0f047d892a@4256ff284d0f047d892a2ee5b9d1e39352b4c043e73e2fcab11c3bedba2cab33": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.2.2",
+      "firstSix": "Cardiovascular examination including a lying and",
+      "sha256": "5680c235caff572aae068453618c4b0b79c69e0b6a33877ff0f2a5f347f8def7",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG136-hypertension-in-adults-recommendations.html",
+          "locator": "section: 1.1.5",
+          "firstSix": "In people with symptoms of postural",
+          "sha256": "4fe11a8f625f5b430c454ce9112a65ab5cb609020be21c6dae382acd79002552"
+        }
+      ]
+    },
+    "study/15s/sentence/9090ec1467ec9e9fd165@9090ec1467ec9e9fd16580231f668006be55d8af1f6d3051dd8ed5d0dcc586a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "Apart from these protocols ED clinicians",
+      "sha256": "0e9ef034662fca5e909cc40c5dc4bf2b0cb3733e6120175dc78814ad2cae6fe4"
+    },
+    "study/15s/sentence/a57cb1d0eeb3bb74411c@a57cb1d0eeb3bb74411c6443b48fe4209387453733381e2451f4f72bda0d8d41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "try to identify the precipitant s",
+      "sha256": "23d48ad9b9a24d74895f088c404b9cc311a015baee1e094329e8663a28833d18"
+    },
+    "study/15s/sentence/66a9ba82e3e0f1d04ee3@66a9ba82e3e0f1d04ee3bdf37662804edd0a6c846a7702228fc1f0fd5de3ca97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/68874f28de0ac2cbb1f9@68874f28de0ac2cbb1f9749dffafe8375edaf66fbb97c26c352c424b71c7634a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Normal fully alert but not agitated",
+      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d"
+    },
+    "study/15s/sentence/2ef15c0fab2d6dae8b7e@2ef15c0fab2d6dae8b7e047137d30fbd826b99850cfaa6a50ba31370c836840a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "If 1 Error or If Patient",
+      "sha256": "536bd94020b6f7599d1cd29e9bbcc837f384ca51d9cb919ca245cafeb22511e8"
+    },
+    "study/15s/sentence/abc3d3c6c2f4f0644e17@abc3d3c6c2f4f0644e1703ad0fb6e74a2c3580a3b44a4393335619666f3393d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Many instruments exist to quantify such",
+      "sha256": "eba07685a0dd665a3268eacc8f6bf7b57fe3692df7170bf3db29374c4b9821de",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "VULNERABILITY AND FRAILTY As the proportion",
+          "sha256": "595a786cf5b203fdc0942ccb42687cf931db7b5108568c3be4b9379724f89674"
+        },
+        {
+          "source": "guidelines/PubMed-25565487-Carpenter-2015-ED-vulnerability-instruments-meta-analysis-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "Existing instruments designed to risk stratify",
+          "sha256": "3f092ceba93791504b9729244b28a65edc51dc74bd0fe75103da4a4078c8b9b8"
+        }
+      ]
+    },
+    "study/15s/sentence/7d56aa1a7c30cf4ddfc5@7d56aa1a7c30cf4ddfc56aef9a9db7f120502b341eca11286830dab4702c271b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "Evaluation for Delirium Including delirium in",
+      "sha256": "9eff895a288b466e1f763b21325a04c9765aca5b953fde748ea7223f0612eba3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1026",
+          "firstSix": "The clinical hallmark of delirium is",
+          "sha256": "879d6059c8a1879c94614d64edc67ac18a2f760e179d3e922e3b1fe6fbe20f45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 886",
+          "firstSix": "Because of the potentially life-threatening nature",
+          "sha256": "5fac32924551ca01a38e253979afde1ef1671537759c30c22cdf5a86564516d6"
+        }
+      ]
+    },
+    "study/15s/sentence/8828652fae45994b7483@8828652fae45994b7483566f9c7b262e8a4f3694ced240ecc8e0922923539376": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.6.9",
+      "firstSix": "Do MRI in addition to CT",
+      "sha256": "234bffecd3aaf70635629e81f873f093d221446e60348955e0e6d2055ed04c14",
+      "also": [
+        {
+          "source": "guidelines/PMC11140935-WSES-trauma-older-adults-fulltext.xml",
+          "locator": "section: Primary evaluation/assessment",
+          "firstSix": "In summary there should be a",
+          "sha256": "7fca62ea967b06f7bfc6d25838ab6edadfee30e31a50e9dd7230484a9216e97f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3564",
+          "firstSix": "A preexisting stenotic spinal canal is",
+          "sha256": "171358b471281d004226295b974ec09edc1a7c52d5a9b6a3e20f7a3cb1edb96e"
+        }
+      ]
+    },
+    "study/15s/sentence/a1099cf1fe53fb542eb7@a1099cf1fe53fb542eb7f6e95f6aeaa6e168f1bc80492cedb46c81def0a6dc1b": {
+      "source": "guidelines/PubMed-28181639-Boye-2017-IMPROveFALL-AgeAgeing-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "During 12 months follow-up 91 34",
+      "sha256": "a3aac86ec1234364df8fe0b002ed92c3008cce2095ea68bccb3ef7a05f23e464"
+    },
+    "study/15s/row/8c6199aab091ca8c6046@43d731ee80eab5c37c811108bffdf8984862aa2e4df63309ccef0d9c6c6a079e": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
+      "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85"
+    },
+    "study/15s/sentence/65b12ce4d1461b454112@65b12ce4d1461b454112cc0d30badfe6437e790d5df9234e6ab10a1f1c61a9af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Has anyone close to you threatened",
+      "sha256": "61d3c402514bfefc522cf07eeadd2bb6bc3a206ae847baf319d3398fa32a2a77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Has anyone tried to force you",
+          "sha256": "0b8baaa73c68ad641ad0078eb41647267edd234156dab2e0a49a2c1e05d2a58c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Has anyone close to you tried",
+          "sha256": "68058c1913a3159f045d0432417cba9983bc32ea6e5b31e84e70e0424cd2f7ab"
+        }
+      ]
+    },
+    "study/15s/row/348ef7291305ce39d8d9@348ef7291305ce39d8d9052c0766f8b53b1466561a8aaa1152f35501c95cc4bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Correct Incorrect A single incorrect response",
+      "sha256": "156c71956bab727700f03ed985a1098eb5366bdce6c6a28eafbebf7a32ab3081",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "Correct Incorrect 3 Spell world backward",
+          "sha256": "7c2a737eefbee765b9ed5192f0e176dcee4b4239fbfff2fa11ce3925d0602228"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 213",
+          "firstSix": "In addition whereas AMT-4 O3DY and",
+          "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+        }
+      ]
+    },
+    "study/15s/sentence/ab240aee35cc4a577db5@ab240aee35cc4a577db539a2824ccb375ae4fb8e4b509800e795e9466301bd08": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
+      "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85"
+    },
+    "study/15s/sentence/3a05394e6efb4bcdafb2@3a05394e6efb4bcdafb243780c4a8446be67b3302ec5c7af79ae4ce6f9d26aaf": {
+      "source": "guidelines/PubMed-25565487-Carpenter-2015-ED-vulnerability-instruments-meta-analysis-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "None of these instruments significantly increased",
+      "sha256": "1d91837dba1c188f3f18a09bf6dbc6f2dad5343e51ec5dac24f2f2f4102d4e53",
+      "also": [
+        {
+          "source": "guidelines/PubMed-25565487-Carpenter-2015-ED-vulnerability-instruments-meta-analysis-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Three instruments were evaluated in the",
+          "sha256": "a3cc922b8f4037e5c43e28509663ec814929980409dfa1704f1e9187e703abe9"
+        }
+      ]
+    },
+    "study/15s/row/49b29377728c45e35f82@49b29377728c45e35f825d90b87acbabdbf628897c5311795a55c20a0e754976": {
+      "source": "Hazzard 8e",
+      "locator": "p. 215",
+      "firstSix": "These risk factors include A disequilibrium",
+      "sha256": "baf2149b0ae6573ca1a055f8d7d9fe69bb2253d40f7df1a0320e8bdbc199b77c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 215",
+          "firstSix": "Some of these factors are evidence-based",
+          "sha256": "457ada9957646aad89ab16bd5123d912abbbd0eacdf3f3b1a475bf013c4a3d2f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 215",
+          "firstSix": "Figure 15-5A depicts the older adult",
+          "sha256": "fc0e3f6f259af7fde6ea492fc4cc642f75c46d4a4467d23ee7e1f37ae065965b"
+        }
+      ]
+    },
+    "study/15s/row/3bb1e3274bf3a1ef130a@3bb1e3274bf3a1ef130a64feb2a482af223cf96909408d19272261a55ac17c55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 215",
+      "firstSix": "These risk factors include A disequilibrium",
+      "sha256": "baf2149b0ae6573ca1a055f8d7d9fe69bb2253d40f7df1a0320e8bdbc199b77c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 215",
+          "firstSix": "Some of these factors are evidence-based",
+          "sha256": "457ada9957646aad89ab16bd5123d912abbbd0eacdf3f3b1a475bf013c4a3d2f"
+        }
+      ]
+    },
+    "study/15s/sentence/8541393a15b765c573b6@8541393a15b765c573b60b925c8f67223035f4a79ca901cfbb44fde3e6ab8ff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Have you needed help with bathing",
+      "sha256": "8d9b8d9157e94bc9a4c624dcf23c422893975dd6b42a0f2bfbb9a78b6d1f3bdf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Has anyone close to you called",
+          "sha256": "390acddb9387fa6578047cf9b946ab48cb29a20937a0de28fec94c788e015ca0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Has anyone told you that you",
+          "sha256": "c5dd0a5fd7a93ba57bc24eea7a5893dd39433ade16f395673dc8e80a228d0016"
+        }
+      ]
+    },
+    "study/15s/sentence/b2d1006914fe2b741b6b@b2d1006914fe2b741b6bcc1f42934e5da036445a8c79220f99e0ad6fbee1249d": {
+      "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "With each additional rib fracture mortality",
+      "sha256": "6bd537b253532bf37261a38f70f94c56f230a96ebb4028706583ac563dbf26a8",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Answer A Upward of 90 of",
+          "sha256": "ffb237216037c954a95198e58bd402b9974a83bb7c5e159b6d5d34ccb08b8fac"
+        },
+        {
+          "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "The seriousness of rib fractures in",
+          "sha256": "beba2415c0771957226c055e6830236b48706adb8ac22d5546c882eada2c238a"
+        }
+      ]
+    },
+    "study/15s/sentence/0eeeaa767af826f7665b@0eeeaa767af826f7665b97d0a6df54f22b0339e2fc05e36fc1ef66bd4b3131c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "Initial cognitive assessment Abbreviated Mental Test-4",
+      "sha256": "fb9bfad39937b17fafa4aab3111c219549b3443cd7c5324e6d87665c27a6d464",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Emergency department ED Senior Aid Tool",
+          "sha256": "c4a764540628c90dec2b885e42d63634ca908f8daf6acfaeae9444473e7a9e7f"
+        }
+      ]
+    },
+    "study/15s/sentence/468af08a4c5d3b27352b@468af08a4c5d3b27352bbfe09019e1e6c5210b12e9e289b21f7858d95411db6b": {
+      "source": "guidelines/PubMed-32828327-Platts-Mills-2020-ED-Senior-AID-validation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The ED Senior AID tool had",
+      "sha256": "badac1a952f4c76a3fc4b79ed2a32a2b844a46657fa61c936e745cb1f0dbf119"
+    },
+    "study/15s/sentence/53843060bea825f7e3de@53843060bea825f7e3dea6b57ac9a4e07edb0840a9560b0cec9dbaace0983773": {
+      "source": "Hazzard 8e",
+      "locator": "p. 217",
+      "firstSix": "The short time frame prescriptions commonly",
+      "sha256": "a84fc2ee5941a83e42af8ed32396f02e2512bd6bdb7676219e94f52ee6f24268"
+    },
+    "study/15s/sentence/d1908ad58cdd13ae9ff5@d1908ad58cdd13ae9ff5cea6b9328bd66ed729738a05a3368a5cce72cf2307b3": {
+      "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Studies have shown that in older",
+      "sha256": "78a6d77ad33a8da9c8b42e968f404240483f7a20866c96c78a8f4093bef45ce8",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "For example patients who report running",
+          "sha256": "2b0e7d660afdd6bb24d23d2bd4421a0edea3299ed2d798a8476fea397fc4a340"
+        },
+        {
+          "source": "hams/Hams8e-ch29-Emergency-Care.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "57 For PCPs with access to",
+          "sha256": "4a4580f279d2c175d8f9c7d8e49bc547c46c638d489bf2d95d304b0eadf48ec5"
+        }
+      ]
+    },
+    "study/15s/sentence/fea7d4b479a0dd5b1d39@fea7d4b479a0dd5b1d3903e4e9c8cac1f36694347c8eb4aca1ae5a83308c3e6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Can you name the months backward",
+      "sha256": "f9db1a02a6057d9fc447b11bebfa07c873b45399a2900fcba11c08f2984cb681"
+    },
+    "study/15s/sentence/8e0a8f7dd43a3e57b1da@8e0a8f7dd43a3e57b1da13abda6ead1d3be4af73895e0dfdb87d102a08e1d918": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Like the CAM algorithm a score",
+      "sha256": "9ef073598f4bc077d48c9eceadee074644a0e0a306144fa458f9fb05fdc59436",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 884",
+          "firstSix": "Assesses 2 features of delirium altered",
+          "sha256": "9fda39a5a427a5e76c5c10f3d5d0e05b50a058b00541ba8c9f96fbbe13656a19"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "Score other than 0 Delirium",
+          "sha256": "a9b004cded8c28bd9797901a84fe2f1d50ae2208a234b06b2982555e04ca4ff6"
+        }
+      ]
+    },
+    "study/15s/sentence/cffbf3c99510a25ab96f@cffbf3c99510a25ab96f2c63f3f9994ebff0268a637a98ede5d05238cba7ee28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "Will a stone sink in water",
+      "sha256": "264ac13c47c119bf5473499eb4e60b5a6681ea58da0d91e11f8bc88d8ae6379f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 210",
+          "firstSix": "Can you use a hammer to",
+          "sha256": "c27318182b0a3b1fd3d98442f8eee12df14a107f3ff5e574354d2d950ab60520"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 210",
+          "firstSix": "Hold up 2 fingers demonstrate with",
+          "sha256": "062fb79d1dc8ab950f6a756586021cea8612020809ca52fa71df4a279de7a161"
+        }
+      ]
+    },
+    "study/15s/sentence/4bf2ca4e03ecefd3b184@4bf2ca4e03ecefd3b184e1e2a37571b4ed024447459daa43466acadfb7beb637": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "In these circumstances ED clinicians should",
+      "sha256": "7bf5cb253b0c8f7e586eafe967fb1126e4920badc4e742fa2f4e5d1f44be3cc3"
+    },
+    "study/15s/sentence/5d674195bf7b16e262df@5d674195bf7b16e262dff61ebbe97b04cc732e78ec324feca49e97de0745bd94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 217",
+      "firstSix": "However Beers Criteria generally apply to",
+      "sha256": "c2aa20b62a9f8ff3e77a9ec9f62ecff50945334d7a252c723993e710007d7635"
+    },
+    "study/15s/sentence/f48b404868ab8a189989@f48b404868ab8a18998991957670021a26139376569bf7ab6272061d6158c36a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 217",
+      "firstSix": "While early constructs of frailty failed",
+      "sha256": "596bae9018773041044ab7d66d70fcc58b8b73490b280c99dc669e7f717e2a79"
+    },
+    "study/15s/sentence/8f80027018d5098f1be8@8f80027018d5098f1be81a94dd32fe02ca68d8efb34674581d0af5c1fcc87e42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "study/15s/sentence/3795c33dfcd3152d5895@3795c33dfcd3152d5895e0dec533c5e0c81e820140590a0b70f6c9de35a27492": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Ultra-Brief CAM UB-CAM 2-step protocol The",
+      "sha256": "f2c22f093074696c3f4a1ca402f5d4991882f3b9799f167ec02e3fdfcf54845f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 884",
+          "firstSix": "Question 1 Please tell me the",
+          "sha256": "4fee6bd54bfaf5b73f3b7a89bf088132788eb90f13f153770d7ccd52d2b89b5b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 884",
+          "firstSix": "Question 2 Please tell me the",
+          "sha256": "1342f9bb49557c5d06d662874dfb0fc07c3f5a68e960c697d18da7995729a3bc"
+        }
+      ]
+    },
+    "study/15s/sentence/6686f10d572dabd97361@7085f8365f517958f5db8549a1d36c9e5a7dad85bc28455f1bb6f6a767c05d82": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "CAM חיובי צבר3 נקודות ומתאים לאבחנת",
+      "sha256": "56a276373b56170e898027fb44140b5f0c94229b473ea4337d4581fead72db37",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "4AT שלילי צבר3 נקודות ואינו מתאים",
+          "sha256": "daff194d6fa940d93cb9d658aed35cb00eb1e9aaefc339cf38fec2a790b21740"
+        },
+        {
+          "source": "subspecialty/2024a_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "75ג",
+          "sha256": "df321b06ede858f60d3f1ccde378703eb776d7badc24dbfcbc4a130c66403e1f"
+        }
+      ]
+    },
+    "study/15s/sentence/25682ed59cbbac8d74ea@25682ed59cbbac8d74ea4dbd6afe8b206287c0cf0f106b4262e6417e4bd17671": {
+      "source": "Hazzard 8e",
+      "locator": "p. 209",
+      "firstSix": "Hypoactive delirium is more common than",
+      "sha256": "d8390897375242c255146f522cce739a296cb4450d3dcd29f7f6e6a1b1ef4483",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 207",
+          "firstSix": "Elder abuse is a hidden epidemic",
+          "sha256": "a278c04c20c22e16a0d335eaa2992f332a9c0a1d129f26a07a01466d4aeb54eb"
+        }
+      ]
+    },
+    "study/15s/sentence/7adc6874725e760b9774@7adc6874725e760b97745e2aae09901bbcedc77e65f11d07da3488616705719d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 209",
+      "firstSix": "ED Presentation ED Diagnostic Evaluation ED",
+      "sha256": "9356a09be8e6b58c6ac03c553ea0a8dce4157a61858e756e50335616da8f8f3e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 208",
+          "firstSix": "B Geriatric emergency care model",
+          "sha256": "44a8d4cde5e09fdf82e8dca54ed75ff93522d5107a661abf893c6d52f931bf9f"
+        }
+      ]
+    },
+    "study/15s/sentence/4cbbe6736dc8e525b214@4cbbe6736dc8e525b2142aed3e897c4d6b6442cd7ce6efaa6559c6b403302124": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1027",
+      "firstSix": "Because psychosis is a common symptom",
+      "sha256": "6cf84ec5923a31bf0427d55827d78147be24aa9a79c668bca7a3752ba04df037",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1027",
+          "firstSix": "After assessment for contributing medical conditions",
+          "sha256": "ed8706ef35035ff9993c384fe2d22490dfb6affa78fc9d1b8fd2c2af04f288a2"
+        }
+      ]
+    },
+    "study/15s/sentence/edd938dc5beef532cca8@edd938dc5beef532cca8c7202fd9f01835d22fc12a8b8b908e499a50718fe0c1": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "CFS Guidance Document Version 2020-Apr-06 1",
+      "sha256": "e103a6449963eed3c568660b7fff35d30082df509861e0ce2a1d053ba7ebe8f0",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32336486-Kaeppeli-2020-CFS-ED-30day-mortality-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Frailty was defined as a Clinical",
+          "sha256": "23eb6f968509f7f3526ed7342f942266bb47c32613db8457df65a8f3a1975ed5"
+        }
+      ]
+    },
+    "study/15s/sentence/579f77bbe18392d5518c@579f77bbe18392d5518ca092c58228e696118b9f96ff796eb26470392b5bd6ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 214",
+      "firstSix": "If yes is this person always",
+      "sha256": "714a60e7095462bdb46754aced19bc6e59f51f0f2ccac6a4b899d3cdf85e9504",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Have you needed help with bathing",
+          "sha256": "8d9b8d9157e94bc9a4c624dcf23c422893975dd6b42a0f2bfbb9a78b6d1f3bdf"
+        },
+        {
+          "source": "guidelines/PMC6774613-Platts-Mills-2018-ED-Senior-AID-tool-fulltext.xml",
+          "locator": "section: Results",
+          "firstSix": "Based on the content of specific",
+          "sha256": "b9175bd0aafb0e432854b12db6e09bd78ac627f93271b8aa906e3332b42de242"
+        }
+      ]
+    },
+    "study/15s/sentence/f8a0b77a636a2bdd993d@f8a0b77a636a2bdd993d0bfaa669e0e85a0e85f49204301025dc1a37523eb672": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Whether recognized or not ED patients",
+      "sha256": "9f5299ca5b2743a4192eb8239ad450ffe6bd5306c272c46b9d1492f61dac4423"
+    },
+    "study/15s/sentence/5e7771b7b91b63d9e608@5e7771b7b91b63d9e6087969831994c6e3f5634f4d84698e37e67634c4bbec98": {
+      "source": "guidelines/PubMed-32854965-Goldberg-2020-GAPcare-ED-fall-prevention-RCT-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Of 284 study-eligible participants 110 noninstitutionalized",
+      "sha256": "eacf41b3fba2e7f171ef46a32faa30a409b4ddc7088b5bec2d4404679dfdd62c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32854965-Goldberg-2020-GAPcare-ED-fall-prevention-RCT-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Compared with usual care participants n",
+          "sha256": "23e2a4d75def39fa6f21844c35437f95cc9c768973b684b52f6b7bb3e8a7cb55"
+        }
+      ]
+    },
+    "study/15s/sentence/929550cab61613c6cc74@929550cab61613c6cc742c1e68aa5a651e19639d346360edccbca5c4039fcee4": {
+      "source": "guidelines/PubMed-29318583-Hwang-2018-TCN-hospital-use-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "After accounting for observed selection bias",
+      "sha256": "818bab44f215b63e3af5b87a40a7300fa8efe62e49567e1988c31ca4130f1432",
+      "also": [
+        {
+          "source": "guidelines/PubMed-29318583-Hwang-2018-TCN-hospital-use-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Participants with TCN contact had greater",
+          "sha256": "adf3afaeb75c8b7f70a9d945efe3fdd414be21ad12f7e8a6a740393ea10ca57d"
+        }
+      ]
+    },
+    "study/15s/sentence/ad4ece99b1a37656e120@ad4ece99b1a37656e1207b1425aaec0570c540c3df8765592eb71b602944c18c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3564",
+      "firstSix": "A preexisting stenotic spinal canal is",
+      "sha256": "171358b471281d004226295b974ec09edc1a7c52d5a9b6a3e20f7a3cb1edb96e"
+    },
+    "study/15s/sentence/d69b92b5724f3f066c83@d69b92b5724f3f066c83cf0a59b38174943b45414a573a5e1b5913d704714593": {
+      "source": "guidelines/McGill-CanSMART-2022-ISAR-Manual-v2-Identification-of-Seniors-At-Risk.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "6 Do you take more than",
+      "sha256": "0e10cbcdc6abbc8f8952d76285a1c4b099e9c2fb5e483f3fb827b8f6e0ddf2d3",
+      "also": [
+        {
+          "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+          "locator": "section: Frailty in Emergency Department Patients",
+          "firstSix": "Two or more risk factors or",
+          "sha256": "d43be11897e810fd88b8c14ed0aa628b5be0b6287c14b04f6221dd30fa3d6774"
+        },
+        {
+          "source": "guidelines/McGill-CanSMART-2022-ISAR-Manual-v2-Identification-of-Seniors-At-Risk.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Positive test is 2 or more",
+          "sha256": "0d9109dae0f7ac00ed9886f5c3c68a3a0b4e7478f07186f3d57c0d28c7d89be1"
+        }
+      ]
+    },
+    "study/15s/sentence/9c701a4447a6d7fa176e@9c701a4447a6d7fa176ee9c3f245329e1642d8517048452012d7b195f2202655": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No mistakes 0 1 mistake 1",
+      "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
+    },
+    "study/15s/row/fe2aa1c4ea49af059ed2@fe2aa1c4ea49af059ed25b3bfdc04f3057ed177cb87ee66aab36f15412a0d7b9": {
+      "source": "guidelines/CDC-STEADI-2017-Assessment-Timed-Up-and-Go-TUG.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "ASSESSMENT Timed Up Go TUG Purpose",
+      "sha256": "4fae61729d53b80816203009aaea5381cbab29a7d262948387022ac301603662",
+      "also": [
+        {
+          "source": "guidelines/CDC-STEADI-2017-Assessment-Timed-Up-and-Go-TUG.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Turn",
+          "sha256": "0b83f6da0f593ef3e9bd861fdf17e3c39f7939a39acb3e40c0e5676e6ffe68b4"
+        },
+        {
+          "source": "guidelines/CDC-STEADI-2017-Assessment-Timed-Up-and-Go-TUG.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Sit down again",
+          "sha256": "871c151221a905b836bde0813a91104910da90d2352a17a6ff80ca86cca9c4d1"
+        }
+      ]
+    },
+    "study/15s/row/37f033b8dc3c6156a424@37f033b8dc3c6156a424a32c9c0a748371948e4fd87a11de4c05c37bd0dd1d11": {
+      "source": "guidelines/CDC-STEADI-4-Stage-Balance.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "ASSESSMENT The 4-Stage Balance Test Purpose",
+      "sha256": "c1050c0b749ce8c9822bdcda545f03578dea2658f23f2f2b53f08d86107af4e8"
+    },
+    "study/15s/sentence/641ce2e50fc6e74059ad@641ce2e50fc6e74059ad10eea2d17ab28f25895c07d6e68b396b0f3ebfdcef6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
+    },
+    "study/15s/sentence/37415fe0c6bac46e4129@37415fe0c6bac46e4129d08accb2f82244a2095e0988e5281162bb0209777113": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Second even if ED teams incorporate",
+      "sha256": "9564cca3af8acddeba766f65ed7ef31dc50d5118d27726649fe5d80d6776dd2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 212",
+          "firstSix": "proactively communicate about delirium concerns and",
+          "sha256": "a77433c36a7bb67b4663102267e695aa198760fa55bccae3c12a87a3cfcd00b6"
+        }
+      ]
+    },
+    "study/15s/sentence/bd920b9cfefefb52dd10@bd920b9cfefefb52dd10c4837df423216f9b8db1308d8782f0c1246665883814": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "In these circumstances ED clinicians should",
+      "sha256": "7bf5cb253b0c8f7e586eafe967fb1126e4920badc4e742fa2f4e5d1f44be3cc3"
+    },
+    "study/15s/sentence/ebcc4505501431d4aaa6@ebcc4505501431d4aaa62bc0ab16a29e2493dca1f531337e8a661942a79f02f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 212",
+      "firstSix": "Any error is considered high-risk for",
+      "sha256": "abaaba6135728fa01a44728856420581b9c1d9282a8cace3ab907297a584df43",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "No mistakes 0 1 mistake 1",
+          "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 214",
+          "firstSix": "Initial cognitive assessment Abbreviated Mental Test-4",
+          "sha256": "fb9bfad39937b17fafa4aab3111c219549b3443cd7c5324e6d87665c27a6d464"
+        }
+      ]
+    },
+    "study/15s/row/ba2db35b163eeff40b4b@ba2db35b163eeff40b4b1529fb97baa5c3957206a6914709836b120f383338e5": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 171",
+      "firstSix": "מאפיינים בריאותיים של בני65 169 לוח",
+      "sha256": "d878b2854f5ee7a2dcd6afbe703a4d04f0ca98fa1e3d85101b17f115ff70ba16",
+      "also": [
+        {
+          "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+          "locator": "PDF p. 138",
+          "firstSix": "המחלקות שבהן משך השהייה של בני65",
+          "sha256": "c93d6de0858d9dfa7fd5fae85991efc9d7cdf6623d6643de6ad57d271a2d34e6"
+        }
+      ]
+    },
+    "study/15s/sentence/77db3ad2daea9d102e50@77db3ad2daea9d102e50358ddfde80271479d03c17a6857feab33866c07104d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Pragmatic and unanswered barriers exist to",
+      "sha256": "57bb45bada3f98ac3c6a3c771e2f100c310c09dca00be9e61a80505701eb10af"
+    },
+    "study/15s/sentence/03fd0bfda4cde0badcf2@03fd0bfda4cde0badcf296c76dee899f61833b56f1926552deeba3e7d4e7b6f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 217",
+      "firstSix": "Whether the Clinical Frailty Scale can",
+      "sha256": "0534f869e3fe3d84b2d68c31301693a7e0e8e08c1b496bf8296ef97ae47fd574"
+    },
+    "study/15s/sentence/9b312bc56697138b480b@9b312bc56697138b480b16282643096a945ebc1c74b803abe46795ef6933b981": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.2.2",
+      "firstSix": "Include the following assessments and examinations",
+      "sha256": "76e7ce60e5421844a21b1942e0b86d714dbc8c2ee6141aa4978b99a9eda3727b"
+    },
+    "study/15s/row/17c2f11b6ae4beefdff2@17c2f11b6ae4beefdff203f891b4557fa4168834fcd7516192ec028876de6e37": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 138",
+      "firstSix": "התפלגות האשפוזים של בני65 במחלקות האשפוז",
+      "sha256": "c698409aab1dbd809ca67211ab75e903b84eca887a01abb43fcba9a76691d674",
+      "also": [
+        {
+          "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+          "locator": "PDF p. 170",
+          "firstSix": "168 בני65 בישר אל 2024 לוח2.25",
+          "sha256": "5085901b9f1762090c65ed7f338b0b38c9d4df85701cb9a1c19277754dec219a"
+        }
+      ]
+    },
+    "study/15s/row/af22827edbe4d4ce2269@af22827edbe4d4ce22697b620472949545e301a31d3eb370319237904cf3acae": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "c7f222dc85dd4c4eb8d0543baeca4fb6cdc8b09df0a6610a3f9e28d23eb8aae6"
+    },
+    "study/15s/row/ef2156eb27fd70e681a9@ef2156eb27fd70e681a9003b6f0359e7ab945c238898aa612c28d15d2227675c": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 137",
+      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
+      "sha256": "a40061b8bc18f822312de9e4088194f7da902198291a37d11a157aed0c385842"
+    },
+    "study/15s/sentence/5e34eae8e0c855a17fc7@5e34eae8e0c855a17fc78aee67c085db910ac40b447fac68e8e0f4c7f1780bb9": {
+      "source": "guidelines/McGill-CanSMART-2022-ISAR-Manual-v2-Identification-of-Seniors-At-Risk.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "3 Have you been hospitalized for",
+      "sha256": "fbe201a446feff6e4657b0e49f6a24923766ab74a0d299a30c70c027546a3c6c"
+    },
+    "study/15s/sentence/74fd2e753c4e2cd9afca@74fd2e753c4e2cd9afcadf0a6667fc47ef068c8a782d50e2f3c3907fc666d4c8": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "27 The BRIGHT requests the patient",
+      "sha256": "aa1abd73769f916012b4932c08dc49b36c7ab73813cf86ca2ed03ff1ab6fc5d6"
+    },
+    "study/15s/sentence/67c103dca427ba42efc5@67c103dca427ba42efc5eb0c1f0958d71fab5dd7399aabc2e56717334cf98dda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/f6ae56fe1ca4d342230e@f6ae56fe1ca4d342230ea2b3da4931c841ff1220c494f5748931cff979ce7ae4": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Five risk screening tools were identified",
+      "sha256": "014c2e78871f003a3a59d3d222070f7243a4ac54563fa2eb9a0c9f624a99f0e6"
+    },
+    "study/15s/sentence/20a436331106c66769b2@20a436331106c66769b2b7536898e7a10321a74631553905ad3a0fe251f08554": {
+      "source": "guidelines/McGill-CanSMART-2022-ISAR-Manual-v2-Identification-of-Seniors-At-Risk.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "ISAR Manual V2 Page 7 of",
+      "sha256": "54b2edc80a9044dbd662225cb049e2faf6a4000c8856f5c2fa541ea6d0ed9745",
+      "also": [
+        {
+          "source": "guidelines/McGill-CanSMART-2022-ISAR-Manual-v2-Identification-of-Seniors-At-Risk.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "2 Since the illness or injury",
+          "sha256": "76078c975c2712fa93436fd995dd3367104cb9e4549dcf782d2762162a74247b"
+        }
+      ]
+    },
+    "study/15s/sentence/d753e875787042aab71f@d753e875787042aab71ff8d9483dc1afdded74c03b89e7161b5daac544992fcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/7a66d66b74f317a6a37b@7a66d66b74f317a6a37bf9e3e7c6f269a4191236093452f0c023fcc45cf6902e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/b825c6819dd78ae579f6@b825c6819dd78ae579f63308d8b692bc29fec4b49129c788a27971189c3d3774": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Five risk screening tools were identified",
+      "sha256": "014c2e78871f003a3a59d3d222070f7243a4ac54563fa2eb9a0c9f624a99f0e6"
+    },
+    "study/15s/sentence/4fe6e45c0efbc3aa6f15@4fe6e45c0efbc3aa6f15952912ad2af4b7c29992eb8008ddf8c63a42da324c3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/11377b0d83ef410630fd@11377b0d83ef410630fdef7d24af4199f3639b126d49535546c670958e5c7ad0": {
+      "source": "guidelines/PubMed-10522957-McCusker-1999-ISAR-screening-tool-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The proposed screening tool ISAR comprises",
+      "sha256": "0fa1e7c5feacf5a8a2cf0fd4b1980936affa4b98c6483905c6a0031b400175de"
+    },
+    "study/15s/sentence/d389e9a0bc1591288e63@d389e9a0bc1591288e6323c3add016e25f4bcd9b79589409e38aae671e05c09e": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Five risk screening tools were identified",
+      "sha256": "014c2e78871f003a3a59d3d222070f7243a4ac54563fa2eb9a0c9f624a99f0e6"
+    },
+    "study/15s/sentence/db19931e9dd64a845983@db19931e9dd64a84598342907d2086b510f12892e99814609c0f8559aa935cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/35243cb25551d7f0675c@35243cb25551d7f0675ca347b88fbe8e45aaf9fbb92dab82937b3472e2abaa66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 210",
+      "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
+      "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/2758472a66b6ecbd15ea@2758472a66b6ecbd15ead01b43ff50c04211d9744a9a812ce9c27e2978d6865a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "Across four Veteran's Affairs hospitals EQUiPPED",
+      "sha256": "42fa9f2e8d630fb059848a88d3115be6b0f2e9d42cb3aea45808d939a52f1c35",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 218",
+          "firstSix": "The Enhancing Quality of Provider Practices",
+          "sha256": "1d47602e496bff327b8c906642ecfe0242340862e94fb57cc532d467ac0f90e0"
+        }
+      ]
+    },
+    "study/15s/sentence/bef4d9e4f81c6b5fd765@bef4d9e4f81c6b5fd7653b16936d0149da6091f1cb6ef0e4fa459b8b3e2dd5d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Normal fully alert but not agitated",
+      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "While awaiting research to harmonize dissimilar",
+          "sha256": "ddc3cd03651bde52780322243157e17671150cd1c020025b7014608b9f9ea4a6"
+        }
+      ]
+    },
+    "study/15s/row/0be3fbf6c450de29b26b@bb0461e3c3fb489ce209ba9b7efd0fe177385319bf4dfcc1d0d963e0ab72c342": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "study/15s/sentence/97941a0cb2d33afb4f2f@97941a0cb2d33afb4f2f7f4508c5e32d4fcdbfa411bd6842670cba8c3bd1cbc9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "העובד על הוראה זו דינו מאסר",
+      "sha256": "74ba57e65694d5bf0a778d44347bfd26154a1172b7ddf86de5629b14b51d2268",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+          "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298"
+        }
+      ]
+    },
+    "study/15s/sentence/a36b6a8e5029a27cafcc@a36b6a8e5029a27cafccbf2e7f33773636878fad90900a6fc4d901aebdbd01f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "study/15s/sentence/c98796f4feb209cc0c3b@c98796f4feb209cc0c3b41e606faba588988f887ed22df3be45053106126e395": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "No mistakes 0 1 mistake 1",
+          "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
+        }
+      ]
+    },
+    "study/15s/sentence/e2b4ae1dfe8471bc537f@e2b4ae1dfe8471bc537f8109799d446f04bac56d80c22027f4bb6ceb88a7a683": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "המטופל נראה רזה ומוזנח",
+      "sha256": "4b9d8070cd16575efa822c8b3607112c6bbfe1a68363b38c9c5564ed6b0c3983",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "בן88 הסובל מדמנציה וסוכרת הובא למחלקה",
+          "sha256": "3a0e86164af75f050d54cb493fbd6a1af5a9ad4234003094932acf593a28ae1d"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
+          "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
+        }
+      ]
+    },
+    "study/15s/sentence/58ff017acbba16e295ee@58ff017acbba16e295eee86a1f82058c6635feb94d4d358dbb2d4831a6d62a7a": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "הוא הגיע בליווי בנו שהוא אפוטרופוס",
+      "sha256": "8caa63a20f9c8dd8bdb45f6e23339a2b636db7b4ef67dbe8d4a426cd1760f7c3",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "הומלץ על אש פוז במחלקה פנימית",
+          "sha256": "d1d73b9d12349b39df2d951cac03c2f049752ea1b47a633c6c452d4dab92be3d"
+        }
+      ]
+    },
+    "study/15s/sentence/5a5650da9f8b77afd2a3@5a5650da9f8b77afd2a3a2663a7b98c7c398c5cc4d5e1729677c1a7d8bb545c2": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2010 1.7.4 If a person with",
+      "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Start at the lowest clinically appropriate",
+          "sha256": "8bf686df5159b3a9eb9c5365546e99b9a81f17efc2b0a057818cdc36780d30fd"
+        }
+      ]
+    },
+    "study/15s/sentence/9a74297ac0bfa014dd0f@9a74297ac0bfa014dd0f74d25080bd39032844b732d037cb3875c150907f1930": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "study/15s/sentence/9ba423b1c76d372cbf70@9ba423b1c76d372cbf705be9f210295f1c9e461d800fb2e99006bb4686be5e22": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "study/15s/sentence/2d4475ae538b8d0ac91d@2d4475ae538b8d0ac91d6f13e39da326f7eacfe163f1a774bc608fa1dd0824f0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "היה פקיד סעד סבור כי שלומו",
+      "sha256": "0d37f791ecb76714d5456c8e7e2833505d285f64d8a092eacca6ee0ea9d5a37e"
+    },
+    "study/15s/sentence/9b901dbb152e507c8a10@9b901dbb152e507c8a100d034ef41c7e8c7df408773720953eae0fbf21c3ed34": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "כיוון שהבן הוא אפוטרופוס עליו לחתום",
+      "sha256": "aa03f362deda88e162cec5aea750566c3e8fc7251e824108d25c9520396c912e",
+      "also": [
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "28ב",
+          "sha256": "0fddd2ea11d680cfb473a781bfe43ddc983ed144e118dc0746257215479bf9bc"
+        }
+      ]
+    },
+    "study/15s/sentence/2a2b64db7b27c53d59bb@2a2b64db7b27c53d59bbe52e0a4c0e82ba098b65938c56b2499b0e539fa71893": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+      "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298"
+    },
+    "study/15s/sentence/a59b802ac916ce21e98d@a59b802ac916ce21e98d3fc79e10910229c224c112cd20523a9e3bf4b8f0b27c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "study/15s/sentence/67a8d4972f24a132cf3a@67a8d4972f24a132cf3a37f1abf8c514d93bac3e1f08ae683ed06685ec8b7f79": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "אם בבדיקה גופנית יסודית אין סימני",
+      "sha256": "87168efa7ae4114b43b1ec31ad8e2f1659d8e309318482c464fa91b5a7bee05a",
+      "also": [
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "28ב",
+          "sha256": "0fddd2ea11d680cfb473a781bfe43ddc983ed144e118dc0746257215479bf9bc"
+        }
+      ]
+    },
+    "study/15s/sentence/54f667986e4d450f356f@54f667986e4d450f356f9ced982df363e6e7e779125bf16548f385264cc66283": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Start at the lowest clinically appropriate",
+      "sha256": "8bf686df5159b3a9eb9c5365546e99b9a81f17efc2b0a057818cdc36780d30fd",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "2010 1.7.4 If a person with",
+          "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37"
+        }
+      ]
+    },
+    "study/15s/row/0be3fbf6c450de29b26b@7fcbed4dccc15e0678362ebef3a6ab26d1b4b4a2136aa0476d944a062a5ffcb0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+          "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298"
+        }
+      ]
+    },
+    "study/15s/sentence/1dbf964f562ab9c9149e@1dbf964f562ab9c9149eba32076c4bbc694b6161353b6736669bf34143564ab4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+      "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "הורה או מי שעליו האחריות לצרכי",
+          "sha256": "dbaf9767a3ea1003a96a706f3328d37f360e126ef072473c8c9ca44e6d62ab75"
+        }
+      ]
+    },
+    "study/15s/sentence/3f915d917cf14f7882cb@3f915d917cf14f7882cba40937c59f41e31681a4a7fc22156d067b81d563f520": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הורה או מי שעליו האחריות לצרכי",
+      "sha256": "dbaf9767a3ea1003a96a706f3328d37f360e126ef072473c8c9ca44e6d62ab75",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בן משפחה של קטין או של",
+          "sha256": "6d747d64b88e27c0c431b425cc4d77662f8377efb5bfff10dc3224fe9c82c1aa"
+        },
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "מי שהקטין או חסר הישע מתגורר",
+          "sha256": "1536bf23bd1030a06af2812dee1c0d43d4aa455844200abee44cf65b25bda311"
+        }
+      ]
+    },
+    "study/15s/sentence/f8860947cb95b556f04d@f8860947cb95b556f04da48ca420e5602558b0b7f8551db62475656ac4594e92": {
+      "source": "law-sources-2026/mk20_2012.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "חובת הדיווח גוברת על כל הוראה",
+      "sha256": "689048e39a934c9af6c5db3b0fa7ea84033ef034dde2f5e433e4bb3652fc8b04"
+    },
+    "study/15s/sentence/b1f3aa6c20474b85288d@b1f3aa6c20474b85288dd40da6f085531e4cf4337f30155d4de0000332382804": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "1 Drowsy not alert but awake",
+      "sha256": "76d1fc9232c1496b1f9d8721aeb044118a38bee23fbf00f1bcaf8bc0cf1716c9"
+    },
+    "study/15s/sentence/d2c12ffb2fc11a407c9f@d2c12ffb2fc11a407c9f99bac8e0c6f651bcad9285c4df2e0e4665ddb81e5127": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "2 Light sedation briefly awakens with",
+      "sha256": "6386009b9c50a2e21e065681db4e96cb0194ae3c1430d5bc671ef1f8e761e96a"
+    },
     "study/100s/sentence/34cba2cf992eb77bc5da@34cba2cf992eb77bc5da8fd942b4bd96fc429883a637c1a016ecc507947ddd6b": {
       "source": "Hazzard 8e",
       "locator": "p. 1602",
@@ -602600,8 +604396,8 @@
       "change": "48cdbdf59e121f563cf9dd493fbef6b494ee5c00c5b25e1b8bbab188827922a7"
     },
     "study/15s": {
-      "issue": "revision-2612/r6/15s",
-      "change": "ab6453630e1391b7389e3805b48fd54115029c3d4b814708966ed43b5f768511"
+      "issue": "t2-2612/s15/15s",
+      "change": "e505f19a687b660e9c0315cc7306532195d844bef08d8f994fca27a07c99bef3"
     },
     "study/16s": {
       "issue": "lost-facts-2612/16s",
