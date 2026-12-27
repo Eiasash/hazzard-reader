@@ -324509,12 +324509,6 @@
       "firstSix": "Tai chi Group exercise involving practiced",
       "sha256": "757945c2f69219da4b932d404e409d025a7962c38c1ee1b7d92cb84b7bf9860b"
     },
-    "study/43s/sentence/88990d31999d8d99f29a@88990d31999d8d99f29a75b251f6fa5cbaa4df7d304d0a8c883626ca7e725781": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
-    },
     "study/43s/sentence/89e7ffba8e52d0b720fa@89e7ffba8e52d0b720faf4b8bdc2b42813fb4bb7ca5168f295318f74cdfebec8": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -325040,12 +325034,6 @@
       "locator": "p. 641",
       "firstSix": "Multifactorial Fall Prevention Strategies Multifactorial interventions",
       "sha256": "3fe215b868dede5b69042ecc50dcd43e351806014f9b326535fcc147d7c23af9"
-    },
-    "study/43s/sentence/e9443d4dd4d0766a658a@e9443d4dd4d0766a658a802d459db8bdfd9afcdb5ed8e1c2a06e1310947ff68d": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
     },
     "study/43s/sentence/ea04ddffea7e8e7f3a29@ea04ddffea7e8e7f3a2962fb4fa09f25fed2260e68d0e906ab19239334c80dd8": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
@@ -594065,6 +594053,12 @@
       "firstSix": "Best practice guidelines recommend the Timed",
       "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
     },
+    "study/43s/sentence/3854527b8c28380480da@3854527b8c28380480dab5cc5c15bd9d44d714a8dc6a77c72e22e62902d78960": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
     "study/43s/sentence/42944bf2318e91c7d9ab@42944bf2318e91c7d9abbb722061ec8768ac95af7fb4c73db340d34762b56e3a": {
       "source": "Hazzard 8e",
       "locator": "p. 636",
@@ -594098,6 +594092,18 @@
           "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
         }
       ]
+    },
+    "study/43s/sentence/81611c233a2619a4554a@81611c233a2619a4554afe25439809cf97689a36b0c7c564fcf5fd15138a0dbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/43s/sentence/c0816dea0b199fc14a97@c0816dea0b199fc14a97307ca9349a21c5e5643e6c735e8d5134057eccc20343": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
     },
     "study/43s/sentence/dae3e6a9f9c293316619@dae3e6a9f9c2933166192c0daa084c30b8f6a212de58c22dce3c4b456232cf28": {
       "source": "Hazzard 8e",
@@ -630815,7 +630821,7 @@
     },
     "study/43s": {
       "issue": "unity-2712/43s",
-      "change": "6ac9a9198496b7abc90eb664d7652c22a5c3156c0d1b49b3d45f585262c3fa67"
+      "change": "f1f87bdd2d6f1bd0e4d88361397d0a50b965d3c954bb0a244e6b860ac639a3ca"
     },
     "study/44s": {
       "issue": "t6-2712/s44/44s",

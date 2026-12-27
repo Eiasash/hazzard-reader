@@ -8408,11 +8408,11 @@
             "items": [
               "The Timed Up and Go is a simple first screen with limited predictive value. Asked in 2026.",
               "Note the time and also how well the patient walks.",
-              "Trap: the 15 seconds are not from Hazzard. They come from the World Falls Guidelines."
+              "Trap: If asked when to assess gait and balance, use more than 12 seconds. If asked who will fall in the community, no time predicts it reliably. The World Falls Guidelines use more than 15 seconds to flag higher risk."
             ]
           }
         ],
-        "source": "Hazzard 8e, p637; World Falls Guidelines 2022",
+        "source": "Hazzard 8e, pp121, 637; World Falls Guidelines 2022",
         "tested": [
           {
             "sitting": "2026-Jun",
