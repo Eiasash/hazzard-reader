@@ -369,7 +369,7 @@ Independence is preserved at both stages. The test result separates them: still 
 | --- | --- |
 | **0: gene only** | Down syndrome or autosomal dominant AD,<br>no symptoms, biomarkers still normal |
 | **1: silent** | Normal cognitive tests,<br>no recent decline or new symptoms |
-| **2: subtle decline** | Change from baseline within the past 1 to 3 years, lasting at least 6 months,<br>normal cognitive tests,<br>fully independent, with no or minimal effect on daily life |
+| **2: subtle (transitional) decline** | Change from baseline within the past 1 to 3 years, lasting at least 6 months,<br>normal cognitive tests,<br>fully independent, with no or minimal effect on daily life |
 | **3: about mild cognitive impairment** | Impaired cognitive tests and decline from baseline,<br>still independent, though complex tasks may take longer |
 | **4: mild dementia** | Mild impairment in instrumental activities,<br>independent in basic activities |
 | **5: moderate dementia** | Needs help with basic activities |
@@ -485,10 +485,10 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 
 | Agitation | Consider | Caution |
 | --- | --- | --- |
-| Mild to moderate | Citalopram | At 30 mg/day, worse cognition and longer QT; stop if QTc stays above 500 ms<br>Mirtazapine: no effect, possibly more deaths |
+| Mild to moderate | Citalopram | At most 20 mg once daily above age 60.<br>At 30 mg/day, worse cognition and longer QT; stop if QTc stays above 500 ms<br>Mirtazapine: no effect, possibly more deaths |
 | At night | Trazodone first, or an orexin antagonist for insomnia | Avoid benzodiazepines |
-| Moderate to severe, everyone safe | An atypical antipsychotic such as olanzapine, risperidone, aripiprazole or brexpiprazole | Raises mortality and fall injuries.<br>Lowest dose; try withdrawal after several months of control<br>Lewy body dementia: other drugs first |
-| Antipsychotics fail | Carbamazepine or gabapentin; prazosin is the alternative | Valproate: mostly no benefit.<br>Low-dose lithium: no effect |
+| Moderate to severe, everyone safe | An atypical antipsychotic such as olanzapine, risperidone, aripiprazole or brexpiprazole | Raises mortality and fall injuries.<br>Lowest dose; try withdrawal after several months of control<br>Lewy body dementia: other drugs first.<br>Beers is stricter: only if nondrug care failed or is impossible and he threatens substantial harm |
+| Antipsychotics fail | Carbamazepine or gabapentin; prazosin is the alternative | Prazosin: not after syncope from orthostatic hypotension.<br>Valproate: mostly no benefit.<br>Low-dose lithium: no effect |
 | Immediate danger | Intramuscular olanzapine or aripiprazole | If they fail or harm: electroconvulsive therapy (evidence: case series, chart reviews) |
 
 The 2024 review calls trazodone, carbamazepine and valproate ineffective for agitation. Its potential first drug, if behavioral approaches fail and symptoms are dangerous, is short-term risperidone; the evidence for atypical antipsychotics is modest.
@@ -529,8 +529,8 @@ An amyloid PET result below about **30 centiloids** was negative in the trial. A
 
 **During treatment**
 
-- Amyloid-related imaging abnormalities include edema, bleeding and superficial siderosis. About 70% are silent. Edema: 12.6%, against 1.7% on placebo; 32.6% with two ε4 copies.
-- Monitor most closely during the first five months, but investigate new headache, confusion, seizures or focal signs with an emergency brain MRI throughout treatment.
+- Amyloid-related imaging abnormalities include edema, bleeding and superficial siderosis. In the lecanemab trial 78% of the edema was silent. Edema: 12.6%, against 1.7% on placebo; 32.6% with two ε4 copies.
+- Monitor most closely during the first 14 weeks on lecanemab and the first 24 weeks on donanemab, but investigate new headache, confusion, seizures or focal signs with an emergency brain MRI throughout treatment.
 - Edema can mimic a stroke: consider it before thrombolysis. Avoid thrombolysis unless life is immediately threatened without an alternative.
 - Chills and aches during treatment suggest an infusion reaction. Consider **paracetamol** before subsequent infusions.
 
@@ -712,7 +712,7 @@ In midlife, treat high blood pressure and LDL cholesterol. At any age, correct h
 
 **Exam:** Hearing loss, 8.2% of dementia cases (2020).
 
-**Now:** High LDL cholesterol and untreated vision loss joined the list (2024). Hearing loss and high LDL lead, 7% each. LDL counts above 116 mg/dL (3 mmol/L) before 65.
+**Now:** High LDL cholesterol and untreated vision loss joined the list (2024). Hearing loss and high LDL lead, 7% each. In one large study LDL above 116 mg/dL (3 mmol/L) went with more dementia. In another the link was stronger before 65.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7c85e40d5ccc8aaa1481c211"><span>December 2021 Q24</span> How can hearing care help?</a></p>
 
@@ -764,9 +764,11 @@ Health and function set the goals. Prefer drugs that do not cause hypoglycemia.
 |---|---|---|
 | **Healthy**<br>Few, stable illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
 | **Complex**<br>At least three treated illnesses, or mild to moderate cognitive impairment | Below 8.0%<br>Below 130/80 | 90–150 |
-| **Very complex**<br>Long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
+| **Very complex**<br>Long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence in at least 2 basic activities | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1b9947447ef263b529e44bd0"><span>2020 Q62</span> Which targets earned credit?</a></p>
+
+**In Israel, from age 80:** aim for a systolic pressure around 140 mm Hg, or 130 to 139 if tolerated, with caution when the diastolic is below 60 (2026).
 
 **Exam:** HbA1c below 7.5%, fasting glucose up to 150 mg/dL, blood pressure 140/80. The real 2020 healthy goals, fasting 90–130 and pressure below 140/90, earned no credit: 150 was the bedtime limit.
 
@@ -778,7 +780,7 @@ Health and function set the goals. Prefer drugs that do not cause hypoglycemia.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-56a18f5157de81e337b3769d"><span>June 2022 Q28</span> Goals in advanced dementia?</a></p>
 
-**Exam:** fasting 100–180 mg/dL, HbA1c below 8.5% in advanced dementia (2020).
+**Exam:** fasting 100–180 mg/dL, HbA1c below 8.5% in advanced dementia (2020 Standards; credited again in June 2025).
 
 **Now:** do not rely on HbA1c (2027). Avoid hypoglycemia and symptomatic hyperglycemia.
 
@@ -793,6 +795,8 @@ Consider insulin for symptoms of hyperglycemia, HbA1c above 10% or glucose of at
 **Exam:** sitagliptin.
 
 **Replace small mealtime doses with a suitable noninsulin agent** in type 2 diabetes, when each dose is at most 10 units. For premixed insulin, give only morning basal insulin, 70% of the total dose.
+
+**Now:** with heart or kidney disease a GLP-1 drug is preferred. Sitagliptin lowers neither risk and suits a patient who does not tolerate one (2027).
 
 <details class="reading-extra reading-guide"><summary>When HbA1c misleads, and acute illness</summary>
 
@@ -839,7 +843,9 @@ Feed by hand for comfort and contact with caregivers. Tube feeding is not recomm
 
 Antibiotic use was associated with longer survival but more discomfort. Survival averaged **273 days** longer, by any route. No randomized trials.
 
-**In Israel**, the law requires antibiotics and feeding, even artificial, until the last two weeks of life, then still fluids, unless contraindicated.
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must still get routine treatment of intercurrent illnesses, antibiotics included. He must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. His earlier wish does not cancel this.
+
+In the terminal stage (at most two weeks to live), if he suffers significantly and did not want his life prolonged, only fluids are still owed, unless they cause suffering or harm.
 
 <details class="reading-extra reading-guide"><summary>When should a resident go to hospital?</summary>
 
@@ -863,7 +869,7 @@ The site of the break, its displacement and the patient's condition choose the o
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> Displaced femoral neck fracture?</a></p>
 
-**Joint replacement** is usually preferred in older adults (from 65): displacement risks avascular necrosis and nonunion. Aim for surgery within 48 hours of injury and mobilize early.
+**Joint replacement** is usually preferred in older adults (the trials were from age 65, the article's figure starts above 60): displacement risks avascular necrosis and nonunion. Aim for surgery within 48 hours of injury and mobilize early.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3939c33f45491551d8ea87"><span>December 2021 Q58</span> Total or half replacement?</a></p>
 
@@ -893,7 +899,7 @@ Against fixation, replacement means fewer reoperations (relative risk 0.23) but 
 
 Sicker patients were also more likely to wait.
 
-**Start a bisphosphonate** promptly, whatever the bone density. Zoledronic acid within 90 days of repair lowered deaths: 9.6%, placebo 13.3% (median 1.9 years).
+**Start a bisphosphonate** promptly, whatever the bone density. Give a zoledronic acid infusion at least 2 weeks after the repair, with enough vitamin D and calcium. Within 90 days of repair it lowered deaths: 9.6%, placebo 13.3% (median 1.9 years).
 
 **After home therapy**, he may continue rehabilitation in an outpatient clinic if he can travel and still has goals<span class="study-source-link"> (Hazzard p. 800)</span>.
 
@@ -1143,7 +1149,7 @@ With a mechanical valve the patient stays on warfarin, even with atrial fibrilla
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a48ff09dba8d7490a501c290"><span>September 2024 Q70</span> No symptoms: next echo?</a></p>
 
-**Severe stenosis: at least every six months.** Look for early symptoms and a falling ejection fraction.
+**Severe stenosis: at least every six months** in Europe (2025), every 6 to 12 in America (2020). Look for early symptoms and a falling ejection fraction.
 
 <p class="section-sources">Sources: ESC/EACTS 2025 PDF pp. 32, 36, 37, 57, 62, 63 · ACC/AHA 2020 PDF pp. 12, 71, 72, 75</p>
 

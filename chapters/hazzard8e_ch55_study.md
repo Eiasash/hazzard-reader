@@ -280,6 +280,8 @@ Unlike ACA stroke, MCA occlusion affects the contralateral face and arm more tha
 
 Superior division (M1) infarction causes contralateral sensorimotor hemiparesis with expressive (Broca) aphasia on the left or visuospatial perceptual disorders on the right, whereas inferior division (M2) infarction produces superior quadrantanopsia or homonymous hemianopsia with Wernicke aphasia on the left or left visual neglect on the right<span class="study-source-link"> (Handbook Ch. 1, p. 7)</span>.
 
+**The labels M1 and M2 above are the handbook's.** Elsewhere M1 is the trunk before it divides, and both divisions are M2<span class="study-source-link"> (Harrison 22e, p. 3429)</span>. A report of an M1 occlusion therefore means the trunk, and the whole territory is at risk.
+
 **Posterior cerebral artery (PCA)** trunks arise as terminal branches of the basilar artery in 70% of people, from one basilar and the opposite carotid in 20% to 25%, and directly from the carotid system in 5% to 10%.
 
 Cortical PCA occlusion causes contralateral homonymous hemianopsia, with dominant lesions causing alexia without agraphia, memory loss and color anomia, and nondominant lesions causing topographic disorientation and prosopagnosia, the failure to recognize faces.

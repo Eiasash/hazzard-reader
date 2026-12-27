@@ -179,6 +179,8 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 | Infective endocarditis, aortic arch dissection, or a tumor within the brain tissue | Always |
 | Blood pressure above **185/110 mm Hg** | Only if it stays there despite intravenous labetalol or nicardipine |
 
+**Now** bleeding from the gut in the last 21 days is a relative contraindication: weigh it for each patient, together with a gastroenterologist<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+
 **Age above 80 does not bar it**, nor does an earlier stroke with diabetes. Between 3 and 4.5 hours, weigh risk and benefit.
 
 #### Later than 4.5 hours, or on waking
@@ -393,7 +395,9 @@ Give both for **21 days**, then continue with one<span class="study-source-link"
 
 After a stroke or TIA from atrial fibrillation, **anticoagulate for life** unless there is a contraindication<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
 
-For an older patient with adequate kidney function, a direct oral anticoagulant (DOAC) is preferred to warfarin<span class="study-source-link"> (Ham's 8e, p. 622)</span>. Adjust its dose to his weight and kidney function. With warfarin, the INR goal is **2 to 3**.
+In nonvalvular atrial fibrillation, for an older patient with adequate kidney function, a direct oral anticoagulant (DOAC) is preferred to warfarin<span class="study-source-link"> (Ham's 8e, p. 622)</span>. Adjust its dose to his weight and kidney function. With warfarin, the INR goal is **2 to 3**.
+
+With a mechanical heart valve, or with moderate to severe rheumatic mitral stenosis, he needs **warfarin, not a DOAC**<span class="study-source-link"> (Ham's 8e, p. 184)</span>. The INR for each valve is under [Valvular Heart Disease](?chapter=75s&focus=full).
 
 In nonvalvular atrial fibrillation, DOACs cause **less bleeding in the brain** than warfarin, but more major bleeding elsewhere, mainly from the gut.
 

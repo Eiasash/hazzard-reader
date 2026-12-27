@@ -346,7 +346,7 @@ Never give ICS alone in COPD. A patient who also has asthma always needs an ICS<
 **Now:** symptoms and flares choose the first inhaler<span class="study-source-link"> (GOLD, 2027)</span>:
 
 - **Group A** (fewer symptoms, no flares): LAMA.
-- **Group B** (higher symptoms, no flares): LABA+LAMA. Higher symptoms: he walks slower than his peers or stops for breath, or scores 10 or more on the COPD Assessment Test (CAT).
+- **Group B** (higher symptoms, no flares): LABA+LAMA. Higher symptoms: he walks slower than his peers or stops for breath, or scores 10 or more on the COPD Assessment Test (CAT, now called CAAT).
 - **Group E** (moderate or severe flare in the prior year): LABA+LAMA. Consider LABA+LAMA+ICS at once if blood eosinophils are 300 cells/µL or more.
 
 ### When to stop the inhaled steroid
@@ -534,7 +534,7 @@ Emphysema destroys alveoli. The small airways lose the tissue that holds them op
 | What aging does to the lung | FEV1 falls about 30 mL a year, and FEV1/FVC falls.<br>Carbon dioxide stays normal, even during exercise. | <span class="study-source-link">p. 1237, p. 1238</span> · <span class="exam-chip">2023</span> |
 | Oxygen pressure in normal aging | Resting PaO2 falls from 100 mmHg in young adults to 89 mmHg at 65 and older. | <span class="study-source-link"><a href="?chapter=81#p1238">p. 1238</a></span> |
 | Severity grades by FEV1 | GOLD: 80% or more mild, 50% to 79% moderate, below 50% severe.<br>Full GOLD: below 30% is very severe.<br>GLI: a Z-score below –2.55 is severe. | <span class="study-source-link">[<a href="?chapter=81#p1244">p. 1244</a>]</span> |
-| First inhalers by GOLD group | A (few symptoms): a long-acting muscarinic antagonist (LAMA).<br>B (slower than his peers, or a CAAT score of 10 or more) and E: add a long-acting β2-agonist (LABA).<br>E had a moderate or severe flare in the last year. At eosinophils of 300 cells/µL or more, consider an inhaled steroid too. | <span class="study-source-link">GOLD 2027</span> |
+| First inhalers by GOLD group | A (few symptoms): a long-acting muscarinic antagonist (LAMA).<br>B (slower than his peers, or a CAT score of 10 or more) and E: add a long-acting β2-agonist (LABA).<br>E had a moderate or severe flare in the last year. At eosinophils of 300 cells/µL or more, consider an inhaled steroid too. | <span class="study-source-link">GOLD 2027</span> |
 | New LAMA or LABA | Watch the heart closely for the first 30 days. | <span class="study-source-link"><a href="?chapter=81#p1253">p. 1253</a></span> |
 | Adding and stopping inhaled steroids | Add for flares despite a LABA and a LAMA, above all at blood eosinophils of 300 cells/µL or more.<br>Book: consider stopping below 300, especially below 100, or after more than 1 year without flares.<br>Now, in triple therapy, only if wrongly started, useless or harmful. | <span class="study-source-link"><a href="?chapter=81#p1253">p. 1253</a>, <a href="?chapter=81#p1254">p. 1254</a></span> |
 | Oxygen for sleep or exertion | Asleep: PaO2 55 mmHg or less, or SpO2 88% or less, for more than 5 minutes.<br>On exertion: the same values, if oxygen improves them and also breathlessness or exercise capacity. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> |
