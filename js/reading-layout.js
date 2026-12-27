@@ -592,6 +592,7 @@ window.HazzardReading = (() => {
     if(!copy?.dataset.readingArranged)return;
     if(copy.dataset.summaryMode===value)return;
     copy.dataset.summaryMode=value;
+    HazzardTables.placeRevisionTable(copy,want);
     dispatchEvent(new Event('hazzard-summary-mode'));
   }
   function finish(copy,{next,nextId,readButton}){

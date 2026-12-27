@@ -1893,6 +1893,18 @@ function summaryProjection(copy,partner,book,number,order){
   wrap.append(grid);partner.wrap.after(wrap);order.push(grid);installGrid(wrap,grid);
   return grid;
 }
+// The Revision table and its Summary are one set of cells and marks.
+// Keep the printed version available in the viewer under the same record.
+const sharedRevisionTable=new WeakMap();
+function placeRevisionTable(copy,quick){
+  const pair=sharedRevisionTable.get(copy);
+  if(!pair)return;
+  const {wrap,summarySlot,revisionSlot}=pair;
+  const slot=quick?revisionSlot:summarySlot;
+  if(wrap.previousSibling!==slot)slot.after(wrap);
+  wrap.toggleAttribute('data-reading-full-only',!quick);
+  wrap.toggleAttribute('data-reading-quick-only',quick);
+}
 function linkSummaryTables(copy,mounted,book,order){
   const pairs=copy._readingMaterial?.pairs||{};
   const key=text=>text.normalize('NFKC').replace(/\s*\(Tables?\s+[\d\w, .–—-]+\)\s*$/i,'').trim().replace(/\s+/g,' ').toLowerCase();
@@ -1917,8 +1929,31 @@ function linkSummaryTables(copy,mounted,book,order){
     }
   }
   for(const duplicate of printed.filter(quick)){
-    const original=full.get(duplicate.number);
-    if(!original||duplicate.wrap.querySelector('[data-marked]')||duplicate.number.startsWith('figure-'))continue;
+    if(duplicate.wrap.matches('[data-marked],[data-mark-key]')||
+        duplicate.wrap.querySelector('[data-marked],[data-mark-key]')||duplicate.number.startsWith('figure-'))continue;
+    let original=full.get(duplicate.number);
+    // The Falls hook already gives the exceptions. In Diabetes use the
+    // labelled goal table, with the full printed data one tap away.
+    if(duplicate.number==='43-1')original=duplicate;
+    if(duplicate.number==='99-6'){
+      const goal=typed.find(item=>key(item.wrap.getAttribute('aria-label')||'')==='health group and hba1c goal');
+      if(goal){
+        const summarySlot=document.createComment('Summary'),revisionSlot=document.createComment('Revision');
+        // The caption came from its own Summary paragraph. It now
+        // follows the frame's visibility in either view.
+        goal.wrap.querySelector('.reading-table-subject')?.removeAttribute('data-reading-full-only');
+        goal.wrap.before(summarySlot);
+        duplicate.wrap.before(revisionSlot);
+        sharedRevisionTable.set(copy,{wrap:goal.wrap,summarySlot,revisionSlot});
+        placeRevisionTable(copy,copy.dataset.summaryMode==='quick');
+        const versions={summary:goal.grid,book:duplicate.grid};
+        tableVersions.set(goal.grid,versions);tableVersions.set(duplicate.grid,versions);
+        duplicate.wrap.hidden=true;
+        duplicate.wrap._pairedControl=goal.wrap.querySelector('.open-table');
+        continue;
+      }
+    }
+    if(!original)continue;
     const control=visualAction(labelFor(duplicate.number),'reading-book-table',()=>showTable(original.grid));
     control.dataset.readerMetadata='table';control.dataset.readingQuickOnly='';
     duplicate.wrap.before(control);
@@ -2073,7 +2108,7 @@ function combineComparisons(root){
   first.querySelector('.reading-more-rows')?.remove();
   previewRows(first,table);
 }
-window.HazzardTables={combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
+window.HazzardTables={placeRevisionTable,combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
   mount:mountTables,keyNumbers:keyNumberTable,mountFigure,revealRow,
   question(root,q){
     const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
