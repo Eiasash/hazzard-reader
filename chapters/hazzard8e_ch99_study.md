@@ -166,7 +166,14 @@ Check **vitamin B12** every year after more than 4 years of metformin<span class
 
 ### SGLT2 inhibitors
 
-**Usual dose, once a day:** empagliflozin 10 to 25 mg, dapagliflozin 5 to 10 mg. Canagliflozin 100 to 300 mg, ertugliflozin 5 to 15 mg.
+**Usual dose, once a day:**
+
+- Empagliflozin 10 to 25 mg
+- Dapagliflozin 5 to 10 mg
+- Canagliflozin 100 to 300 mg
+- Ertugliflozin 5 to 15 mg
+
+**What harm they can do**
 
 | The harm | What to know |
 |---|---|
@@ -186,7 +193,11 @@ A possible bladder cancer signal was seen with dapagliflozin<span class="study-s
 
 Liraglutide, semaglutide and dulaglutide reduce cardiovascular events and may slow CKD, with no dose change in kidney disease. Avoid exenatide and lixisenatide below an eGFR of 30.
 
-**Usual subcutaneous dose:** liraglutide 0.6 to 1.8 mg once a day. Semaglutide 0.25 to 1 mg once a week, or 3 to 14 mg a day as a tablet. Dulaglutide 0.75 mg once a week. Trials went up to 4.5 mg.
+**Usual subcutaneous dose:**
+
+- **Liraglutide:** 0.6 to 1.8 mg once a day
+- **Semaglutide:** 0.25 to 1 mg once a week, or 3 to 14 mg a day as a tablet
+- **Dulaglutide:** 0.75 mg once a week. Trials went up to 4.5 mg.
 
 In type 2 diabetes at high cardiovascular risk, semaglutide reduced cardiovascular events. The same trial found more retinopathy complications with semaglutide<span class="study-source-link"> (SUSTAIN-6 and Harrison 22e, p. 3213)</span>.
 

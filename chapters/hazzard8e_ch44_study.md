@@ -133,7 +133,12 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 - Lemborexant 17 to 19 hours
 - Mirtazapine 31 to 39 hours in older adults
 
-If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>. The others start low: eszopiclone 1 mg (up to 2), zaleplon 5 mg (up to 10), temazepam 7.5 mg (up to 30).
+**If he stays on one of these, the doses for him:**
+
+- **Zolpidem:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>
+- **Eszopiclone:** 1 mg, up to 2
+- **Zaleplon:** 5 mg, up to 10
+- **Temazepam:** 7.5 mg, up to 30
 
 ### Not for sleep
 
@@ -336,7 +341,12 @@ Other clues:
 
 ![Figure 44-2: Obstructive sleep apnea shows continued respiratory effort, whereas central sleep apnea lacks effort (p. 645)](hazzard8e_ch44_figure44-2.webp)
 
-The apnea-hypopnea index (AHI) counts events of at least 10 seconds per hour of sleep. **Above 15**, or **above 5** with significant symptoms or related illness, is sleep apnea. **Above 30** is severe. An apnea is a full stop of the airflow, a hypopnea a partial one. By grade, 5 to 14 is **mild** and 15 to 29 is **moderate**.
+The apnea-hypopnea index (AHI) counts events of at least 10 seconds per hour of sleep. An apnea is a full stop of the airflow, a hypopnea a partial one.
+
+- **Sleep apnea:** above 15, or above 5 with significant symptoms or related illness
+- **Mild:** 5 to 14
+- **Moderate:** 15 to 29
+- **Severe:** above 30
 
 **A night in the sleep laboratory** records brain waves, eye movements and muscle tone, so it shows the sleep stage. It also records the airflow and the effort of chest and abdomen. Most home tests record only airflow, effort and oxygen.
 

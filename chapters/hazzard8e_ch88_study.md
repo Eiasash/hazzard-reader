@@ -362,10 +362,18 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 **At home, with antibiotics by mouth, only when all of this holds:**
 
 - The neutropenia will last 7 days or less, and the MASCC score is above 21.
-- **MASCC** gives at most 26 points, and more is safer: few symptoms (5), no low blood pressure (5), no COPD (4), a solid tumor or no earlier fungal infection (4), no dehydration (3), falling ill at home (3) and age below 60 (2).
 - ECOG 0 or 1, temperature below 39 °C, no dehydration, no COPD, no diabetes.
 - He is fully conscious, takes his tablets, and had no fluoroquinolone as prevention.
 - He is not alone, answers the phone, is seen every day, and a cancer center is within 1 hour.
+
+**The MASCC score: at most 26 points, and more is safer**
+
+| Points | The patient has |
+|---|---|
+| **5 each** | Few symptoms<br>No low blood pressure |
+| **4 each** | No COPD<br>A solid tumor, or no earlier fungal infection |
+| **3 each** | No dehydration<br>Fell ill at home |
+| **2** | Age below 60 |
 
 **Danger signs**
 

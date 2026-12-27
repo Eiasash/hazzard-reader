@@ -17,7 +17,14 @@ Heart disease causes **25% to 30%** of all deaths around surgery. Count one poin
 - **Diabetes treated with insulin**
 - **Creatinine above 2.0 mg/dL**
 
-With 3 points or more the risk of a major cardiac event is about 11%. With no point it is 0.4%, with 1 point 0.9% and with 2 points 7%. Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
+**Risk of a major cardiac event:**
+
+- **0 points:** 0.4%
+- **1 point:** 0.9%
+- **2 points:** 7%
+- **3 or more:** about 11%
+
+Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
 
 **Exam:** a stroke 5 years ago raises his risk of a cardiac event after surgery, also when the ejection fraction is normal.
 

@@ -521,8 +521,26 @@ One abnormal creatinine or urine albumin does not prove that the disease is chro
 
 ### Stages
 
-- **By eGFR:** G1 is 90 or more, G2 60 to 89, G3a 45 to 59, G3b 30 to 44, G4 15 to 29, and G5, kidney failure, below 15 mL/min/1.73 m². A healthy young adult has about 125 mL/min/1.73 m².
-- **By ACR:** A1 is below 30 mg/g (3 mg/mmol), A2 30 to 300, and A3 above 300 mg/g (30 mg/mmol).
+**By eGFR, in mL/min/1.73 m²**
+
+| Stage | eGFR |
+|---|---|
+| **G1** | 90 or more |
+| **G2** | 60 to 89 |
+| **G3a** | 45 to 59 |
+| **G3b** | 30 to 44 |
+| **G4** | 15 to 29 |
+| **G5** | Below 15: kidney failure |
+
+A healthy young adult has about 125 mL/min/1.73 m².
+
+**By albumin in the urine (ACR)**
+
+| Stage | mg/g | mg/mmol |
+|---|---|---|
+| **A1** | Below 30 | Below 3 |
+| **A2** | 30 to 300 | 3 to 30 |
+| **A3** | Above 300 | Above 30 |
 
 ![Figure 83-1: Prognosis of chronic kidney disease by GFR and albuminuria category (p. 1279)](hazzard8e_ch83_figure83-1.webp)
 

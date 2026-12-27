@@ -181,9 +181,17 @@ In the exam answer by the book. In your clinic order by the Israeli column.
 
 The book says **above** 5.5 cm and above 5 cm, the newer American guideline **from** 5.5 cm and from 5.0 cm.
 
-**Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst. In a year at most 1.5% burst at 4.0 to 4.9 cm, **1% to 11% at 5.0 to 5.9 cm,** 11% to 22% at 6.0 to 6.9 cm and 30% above 7 cm.
+**Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst.
 
-Below 4 cm at most 0.5% burst in a year.
+**How many burst in a year**
+
+| Diameter | Burst |
+|---|---|
+| Below 4 cm | 0% to 0.5% |
+| 4.0 to 4.9 cm | 0.5% to 1.5% |
+| **5.0 to 5.9 cm** | **1% to 11%** |
+| 6.0 to 6.9 cm | 11% to 22% |
+| Above 7 cm | 30% |
 
 **What makes an aneurysm form, grow and burst**
 

@@ -66,13 +66,15 @@ The leukemia and the spread are each a reason for the intravenous route. Prednis
 | **Acyclovir, intravenous** | Above 50 | 10 mg/kg every 8 hours |
 | **Acyclovir, intravenous** | 25 to 50 | 10 mg/kg every 12 hours |
 | **Acyclovir, intravenous** | 10 to 25 | 10 mg/kg every 24 hours, below 10 half of it |
-| Oral acyclovir | >25 / 10–25 / <10 | 800 mg every 4 h (5×/day) / every 8 h / every 12 h |
+| **Acyclovir, by mouth** | Above 25 | 800 mg 5 times a day |
+| **Acyclovir, by mouth** | 10 to 25 | 800 mg every 8 hours |
+| **Acyclovir, by mouth** | Below 10 | 800 mg every 12 hours |
 | **Valacyclovir** | 50 or more | 1 g every 8 hours |
 | **Valacyclovir** | 30 to 49 | 1 g every 12 hours |
 | **Valacyclovir** | 10 to 29 | 1 g every 24 hours |
 | **Valacyclovir** | Below 10 | 500 mg every 24 hours |
 
-**Acyclovir tablets of 800 mg:** 5 times a day above 25, every 8 hours at 10 to 25, every 12 hours below 10. Famciclovir also needs a lower dose in renal impairment: look it up.
+Famciclovir also needs a lower dose in renal impairment: look it up.
 
 **Intravenous acyclovir** runs over 1 hour, never as a bolus, with enough fluid by mouth or infusion. In obesity dose it by the ideal weight.
 
