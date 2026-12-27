@@ -79,6 +79,10 @@ ABBREVIATION = re.compile(r"\b[A-Z]{3,7}\b")
 # Units, technical notation, and words often set in uppercase in English. Roman numerals (factor VII, stage III)
 # and GOLD, the lung report every ward calls by that name, need no words in brackets.
 NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE III VII VIII XII XIII GOLD".split())
+# The ward's own short forms that no official paper happens to print. Refused bare, they made 58 explanations say
+# electrocardiogram (Eias, 27.12.2026: the word doctors say).
+NOT_ABBREVIATIONS |= set("ABG ABI ABPM AIDS ALS ARB CBC CEA CHF CJD CML CMV CRC DEXA EBV ECG ERCP ESBL EUS FRAX GCA GLP HCC HIV IBD "
+                         "IBS ICU ILD IPF ITP LBBB LMWH MNA NIV OSA TTP TURP VRE VZV".split())
 # Short forms the official papers print bare in stems and choices (MMSE, COPD, CRP, CSF, CURB...). A practice stem or
 # choice may use them bare too, as the board does; scan() fills this from the bank's official items (Eias, 20.12.2026).
 # An explanation uses them bare as well, and every short form its own question prints: a doctor reads TSH, not thyrotropin.
@@ -524,7 +528,7 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("forbidden-source")
 
     letters, reasons, body, section_order = [], [], [], []
-    blocks_at, traps, notes, updates = [], [], [], []
+    blocks_at, traps, notes, updates, under = [], [], [], [], []
     # Only byte-identical official choice quotations are exempt. Keeping the rest
     # of the same line ensures a US claim after the header is still checked.
     authored = []
@@ -557,6 +561,10 @@ def explanation_rules(q, reference=None, *, revision=True):
             section_order.append(4)
         elif REFERENCE.match(line):
             section_order.append(5)
+        elif section_order and section_order[-1] in (3, 4):
+            # A second line of the Key note or Current practice above it, drawn in the same box.
+            under.append(i)
+            section_order.append(section_order[-1])
         else:
             body.append(line)
             section_order.append(0)
@@ -568,9 +576,9 @@ def explanation_rules(q, reference=None, *, revision=True):
     for reason in reasons:
         if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
             bad.add("capital")
-        # Three short sentences read more easily than two glued into one.
+        # Three or four short sentences read more easily than two glued into one.
         count = sentence_count(reason)
-        if not (1 <= count <= 2 or count == 3 and len(reason.split()) <= 60) or not re.search(r"""[.!?]['"’”)]*$""", reason):
+        if not (1 <= count <= 2 or 3 <= count <= 4 and len(reason.split()) <= 60) or not re.search(r"""[.!?]['"’”)]*$""", reason):
             bad.add("sentences")
     if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
         bad.add("block-spacing")
@@ -590,11 +598,16 @@ def explanation_rules(q, reference=None, *, revision=True):
     if revision and any(any(prefix in line for prefix in KEY_NOTE) and not line.startswith(KEY_NOTE)
                         for line in lines):
         bad.add("key-note")
+    def whole(i):
+        """A labelled line together with the lines that go on under it."""
+        after = next((j for j in range(i + 1, len(lines)) if lines[j].strip() and j not in under), len(lines))
+        return " ".join(line.strip() for line in lines[i:after] if line.strip())
+
     multiple = len(q["accepted"]) > 1
     if multiple and len(notes) != 1:
         bad.add("key-note")
     for i in notes:
-        note = lines[i].partition(":")[2].strip()
+        note = whole(i).partition(":")[2].strip()
         valid = multiple_credit(q, note, he) if multiple else (not revision or states_conflict(note))
         if not note or not lines[i].startswith(KEY_NOTE[he]) or not valid:
             bad.add("key-note")
@@ -602,7 +615,7 @@ def explanation_rules(q, reference=None, *, revision=True):
                 "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
             bad.add("key-note")
     for i in updates:
-        if not re.search(r"\b(?:19|20)\d{2}\b", lines[i]):
+        if not re.search(r"\b(?:19|20)\d{2}\b", whole(i)):
             bad.add("current-practice")
 
     prose = "\n".join(body)
@@ -613,7 +626,7 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("language-yearbook" if q.get("sourceType") == "Yearbook" else "language-he" if he else "language-en")
     if SOURCE_TALK.search(prose) or (revision and body_attribution(prose, ref)):
         bad.add("source-talk")
-    if LETTER_TALK.search(prose + "\n" + "\n".join(lines[i] for i in notes + updates)):
+    if LETTER_TALK.search(prose + "\n" + "\n".join(lines[i] for i in notes + updates + under)):
         bad.add("fixed-letter")
     if US.search(all_text):
         bad.add("us")
