@@ -2723,7 +2723,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**New visible blood in the urine localizes the problem to the urinary tract. With fever in a resident without a catheter, this meets minimum criteria for starting antibiotics.**\n\n**A. מאקרוהמטוריה.** Fever with new gross hematuria meets the minimum criteria for starting antibiotics in a resident without a catheter, because hematuria localizes the infection to the urinary tract.\n**B. אירוע של אורוספסיס ב-3 חודשים הקודמים.** A prior urinary infection increases the risk of another. A new or worsening urinary symptom is needed to link the current fever to that source.\n**C. אצירת שתן.** Retention can cause urinary stasis. By itself it is not among the new urinary findings that qualify with fever.\n**D. עכירות של השתן.** Cloudiness alone cannot establish infection because hydration, diet and medicines can change urine appearance.\n\nTrap: Previous urosepsis raises concern about recurrence. It cannot tell you where today’s fever comes from.\n\nKey note: The key accepts א, ג, ד. The published key gives credit for multiple answers. With fever in a resident without a catheter, new gross hematuria is a localizing sign. Cloudy urine and retention alone do not meet the same minimum criteria. Hazzard states that a change in urine character is not sufficient to indicate a urinary tract infection. Hazzard also notes that a high postvoid residual has not consistently been shown to raise the risk of symptomatic urinary tract infection in long-term care residents.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4.",
+    "explanation": "**New visible blood in the urine localizes the problem to the urinary tract. With fever in a resident without a catheter, this meets minimum criteria for starting antibiotics.**\n\n**A. מאקרוהמטוריה.** With 38.2 °C she has a fever, which means at least 37.8 °C or 1.3 °C above her baseline. New visible blood beside it points to the urinary tract. Blood alone, without a fever, would not be enough for an antibiotic.\n**B. אירוע של אורוספסיס ב-3 חודשים הקודמים.** A prior urinary infection increases the risk of another. A new or worsening urinary symptom is needed to link the current fever to that source.\n**C. אצירת שתן.** Retention can cause urinary stasis. By itself it is not among the new urinary findings that qualify with fever.\n**D. עכירות של השתן.** Cloudiness alone cannot establish infection because hydration, diet and medicines can change urine appearance.\n\nTrap: Previous urosepsis raises concern about recurrence. It cannot tell you where today’s fever comes from.\n\nKey note: The key accepts א, ג, ד. The published key gives credit for multiple answers. Hazzard, however, supports only the visible blood. A high residual volume does not reliably predict infection, and cloudy urine may come from mild dehydration, diet or medicines.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4.",
     "ref": "Hazzard 7e · p. 1977",
     "images": [],
     "topic": 27,
@@ -2754,7 +2754,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מאקרוהמטוריה.** Fever with new gross hematuria meets the minimum criteria for starting antibiotics in a resident without a catheter, because hematuria localizes the infection to the urinary tract."
+          "body": ". מאקרוהמטוריה.** With 38.2 °C she has a fever, which means at least 37.8 °C or 1.3 °C above her baseline. New visible blood beside it points to the urinary tract. Blood alone, without a fever, would not be enough for an antibiotic."
         }
       ],
       [
@@ -2804,7 +2804,7 @@
         ]
       },
       {
-        "text": "\nTrap: Previous urosepsis raises concern about recurrence. It cannot tell you where today’s fever comes from.\n\nKey note: The key accepts א, ג, ד. The published key gives credit for multiple answers. With fever in a resident without a catheter, new gross hematuria is a localizing sign. Cloudy urine and retention alone do not meet the same minimum criteria. Hazzard states that a change in urine character is not sufficient to indicate a urinary tract infection. Hazzard also notes that a high postvoid residual has not consistently been shown to raise the risk of symptomatic urinary tract infection in long-term care residents.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4."
+        "text": "\nTrap: Previous urosepsis raises concern about recurrence. It cannot tell you where today’s fever comes from.\n\nKey note: The key accepts א, ג, ד. The published key gives credit for multiple answers. Hazzard, however, supports only the visible blood. A high residual volume does not reliably predict infection, and cloudy urine may come from mild dehydration, diet or medicines.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4."
       }
     ]
   },
@@ -4462,7 +4462,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Choose five days of nitrofurantoin for presumed simple cystitis. Check that her creatinine clearance is at least 30 mL/min.**\n\n**A. CIPROFLOXACIN למשך 7 ימים.** Ciprofloxacin is a poor initial choice for simple cystitis given risks including hypoglycemia and tendon rupture.\n**B. NITROFURANTOIN ( מקרודנטין) למשך 5 ימים.** Check the formulation before prescribing. The 100 mg twice-daily regimen for five days specifically uses nitrofurantoin monohydrate with macrocrystals.\n**C. TRIMETOPRIM/SULPHAMETHOXAZOLE ( רספרים) 7 ימים.** The usual simple cystitis course of trimethoprim-sulfamethoxazole lasts three days. Avoid it if local resistance exceeds 20%.\n**D. PHOSPHOMYCIN ( מונורול) למשך 3 ימים.** Oral fosfomycin is an alternative as a single 3 g dose, not a course over several days.\n\nTrap: Before extending trimethoprim-sulfamethoxazole to seven days based on diabetes alone, look for poor glycemic control or established diabetic complications.\n\nReference · Hazzard 8e, ch. 106, pp. 1708–1710, Table 106-6.",
+    "explanation": "**This is simple cystitis: she has only burning, and her diabetes is well controlled. The first-line courses are nitrofurantoin for 5 days or trimethoprim-sulfamethoxazole for 3 days.**\n\n**A. CIPROFLOXACIN למשך 7 ימים.** Ciprofloxacin is second-line for cystitis because of resistance and side effects such as low blood sugar and tendon rupture. Even then 3 days are enough. Five to 7 days fit infection beyond the bladder, with fever or flank pain.\n**B. NITROFURANTOIN ( מקרודנטין) למשך 5 ימים.** Five days of nitrofurantoin are enough for cystitis, provided her creatinine clearance is at least 30 mL/min. The dose of 100 mg twice a day belongs to monohydrate with macrocrystals. Macrocrystals alone (Macrodantin) are given as 50 mg four times a day.\n**C. TRIMETOPRIM/SULPHAMETHOXAZOLE ( רספרים) 7 ימים.** The drug is right, but for cystitis it is given for 3 days. Seven days or more fit infection beyond the bladder. Without a culture, avoid it where local resistance exceeds 20%.\n**D. PHOSPHOMYCIN ( מונורול) למשך 3 ימים.** Fosfomycin is one dose of 3 g, not 3 days. It is kept for resistant bacteria, or for when the first-line drugs cannot be used.\n\nTrap: It is tempting to give 7 days because she has diabetes. Poorly controlled diabetes or its complications would be a reason, but her HbA1c is 7.4.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1708–1710, 1712, Tables 106-6 and 106-7; Nitrofurantoin macrocrystals, prescribing information (2024), section 2.",
     "ref": "Hazzard 7e · p. 1981 · Table 127-6",
     "images": [],
     "topic": 27,
@@ -4486,34 +4486,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CIPROFLOXACIN למשך 7 ימים.** Ciprofloxacin is a poor initial choice for simple cystitis given risks including hypoglycemia and tendon rupture."
+          "body": ". CIPROFLOXACIN למשך 7 ימים.** Ciprofloxacin is second-line for cystitis because of resistance and side effects such as low blood sugar and tendon rupture. Even then 3 days are enough. Five to 7 days fit infection beyond the bladder, with fever or flank pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". NITROFURANTOIN ( מקרודנטין) למשך 5 ימים.** Check the formulation before prescribing. The 100 mg twice-daily regimen for five days specifically uses nitrofurantoin monohydrate with macrocrystals."
+          "body": ". NITROFURANTOIN ( מקרודנטין) למשך 5 ימים.** Five days of nitrofurantoin are enough for cystitis, provided her creatinine clearance is at least 30 mL/min. The dose of 100 mg twice a day belongs to monohydrate with macrocrystals. Macrocrystals alone (Macrodantin) are given as 50 mg four times a day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". TRIMETOPRIM/SULPHAMETHOXAZOLE ( רספרים) 7 ימים.** The usual simple cystitis course of trimethoprim-sulfamethoxazole lasts three days. Avoid it if local resistance exceeds 20%."
+          "body": ". TRIMETOPRIM/SULPHAMETHOXAZOLE ( רספרים) 7 ימים.** The drug is right, but for cystitis it is given for 3 days. Seven days or more fit infection beyond the bladder. Without a culture, avoid it where local resistance exceeds 20%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". PHOSPHOMYCIN ( מונורול) למשך 3 ימים.** Oral fosfomycin is an alternative as a single 3 g dose, not a course over several days."
+          "body": ". PHOSPHOMYCIN ( מונורול) למשך 3 ימים.** Fosfomycin is one dose of 3 g, not 3 days. It is kept for resistant bacteria, or for when the first-line drugs cannot be used."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Choose five days of nitrofurantoin for presumed simple cystitis. Check that her creatinine clearance is at least 30 mL/min.**\n"
+        "text": "**This is simple cystitis: she has only burning, and her diabetes is well controlled. The first-line courses are nitrofurantoin for 5 days or trimethoprim-sulfamethoxazole for 3 days.**\n"
       },
       {
         "options": [
@@ -4536,7 +4536,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before extending trimethoprim-sulfamethoxazole to seven days based on diabetes alone, look for poor glycemic control or established diabetic complications.\n\nReference · Hazzard 8e, ch. 106, pp. 1708–1710, Table 106-6."
+        "text": "\nTrap: It is tempting to give 7 days because she has diabetes. Poorly controlled diabetes or its complications would be a reason, but her HbA1c is 7.4.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1708–1710, 1712, Tables 106-6 and 106-7; Nitrofurantoin macrocrystals, prescribing information (2024), section 2."
       }
     ]
   },
@@ -9792,7 +9792,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Exam: culture before elective nephrostomy exchange because it was treated as invasive urinary instrumentation. Now: current nephrostomy guidance reserves urine cultures for suspected infection.**\n\n**A. בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** Screening for asymptomatic bacteriuria is indicated before endoscopic urologic procedures expected to injure the mucosa. Whether trauma is expected matters.\n**B. בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** A chronic bladder catheter is almost always colonized. Routine exchange without symptoms does not by itself justify a culture.\n**C. בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** With nonspecific symptoms and a negative dipstick, investigate other causes of fever. Positive nitrites or leukocyte esterase would support further urine testing.\n**D. בת 78, חודש לאחר טיפול אנטיביוטי עקב צמיחת E. COLI בשתן.** After treatment, assess symptom resolution without a routine test of cure. New urinary symptoms would justify reassessment.\n\nTrap: A positive culture from a long-term catheter is easy to obtain. Decide what clinical question the culture would answer before ordering it.\n\nKey note: The key credits the planned nephrostomy exchange, whereas the current procedural standards do not advise routine culture in an asymptomatic patient.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1704, 1707–1708, 1710; Ryan et al., CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange, Cardiovasc Intervent Radiol 2026;49:464–479.",
+    "explanation": "**Without symptoms, urine is cultured only before an invasive urologic procedure, and here the planned nephrostomy exchange counts as one. A bladder catheter change, a negative dipstick and a finished treatment are no reason for a culture.**\n\n**A. בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** He has no symptoms, so the culture does not look for an illness. It shows which bacteria he carries, so that one or two antibiotic doses can be aimed at them before the procedure.\n**B. בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Almost every chronic catheter carries bacteria, so a planned change without symptoms needs no culture. With a new fever or flank tenderness he would need one, taken from the new catheter.\n**C. בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** With nonspecific symptoms and a negative dipstick, investigate other causes of fever. Positive nitrites or leukocyte esterase would support further urine testing.\n**D. בת 78, חודש לאחר טיפול אנטיביוטי עקב צמיחת E. COLI בשתן.** After treatment, assess symptom resolution without a routine test of cure. New urinary symptoms would justify reassessment.\n\nTrap: It is tempting to treat the bladder catheter like the nephrostomy, because both are tubes that are exchanged. But an uncomplicated change of a bladder catheter does not injure the mucosa, and bacteria in his urine are expected.\n\nKey note: Hazzard recommends a culture before endoscopic procedures that injure the mucosa, whereas the key extends the rule to a nephrostomy exchange.\n\nCurrent practice: Before a nephrostomy is placed, urinalysis is routine, and a culture is only for suspected infection (CIRSE, 2026).\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1704, 1706–1708; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section XIII; Ryan et al., CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange, Cardiovasc Intervent Radiol 2026;49:464–479.",
     "ref": "Hazzard 7e · p. 1974-1978",
     "images": [],
     "topic": 27,
@@ -9816,14 +9816,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** Screening for asymptomatic bacteriuria is indicated before endoscopic urologic procedures expected to injure the mucosa. Whether trauma is expected matters."
+          "body": ". בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** He has no symptoms, so the culture does not look for an illness. It shows which bacteria he carries, so that one or two antibiotic doses can be aimed at them before the procedure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** A chronic bladder catheter is almost always colonized. Routine exchange without symptoms does not by itself justify a culture."
+          "body": ". בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Almost every chronic catheter carries bacteria, so a planned change without symptoms needs no culture. With a new fever or flank tenderness he would need one, taken from the new catheter."
         }
       ],
       [
@@ -9843,7 +9843,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Exam: culture before elective nephrostomy exchange because it was treated as invasive urinary instrumentation. Now: current nephrostomy guidance reserves urine cultures for suspected infection.**\n"
+        "text": "**Without symptoms, urine is cultured only before an invasive urologic procedure, and here the planned nephrostomy exchange counts as one. A bladder catheter change, a negative dipstick and a finished treatment are no reason for a culture.**\n"
       },
       {
         "options": [
@@ -9866,7 +9866,7 @@
         ]
       },
       {
-        "text": "\nTrap: A positive culture from a long-term catheter is easy to obtain. Decide what clinical question the culture would answer before ordering it.\n\nKey note: The key credits the planned nephrostomy exchange, whereas the current procedural standards do not advise routine culture in an asymptomatic patient.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1704, 1707–1708, 1710; Ryan et al., CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange, Cardiovasc Intervent Radiol 2026;49:464–479."
+        "text": "\nTrap: It is tempting to treat the bladder catheter like the nephrostomy, because both are tubes that are exchanged. But an uncomplicated change of a bladder catheter does not injure the mucosa, and bacteria in his urine are expected.\n\nKey note: Hazzard recommends a culture before endoscopic procedures that injure the mucosa, whereas the key extends the rule to a nephrostomy exchange.\n\nCurrent practice: Before a nephrostomy is placed, urinalysis is routine, and a culture is only for suspected infection (CIRSE, 2026).\n\nReference · Hazzard 8e, Ch. 106, pp. 1702–1704, 1706–1708; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section XIII; Ryan et al., CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange, Cardiovasc Intervent Radiol 2026;49:464–479."
       }
     ],
     "sourceOptionOrder": true
@@ -14334,7 +14334,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Suspect nitrofurantoin lung toxicity. Progressive breathlessness, low oxygen saturation and fine crackles developed during long-term urinary infection prophylaxis.**\n\n**A. AMLODIPINE.** Amlodipine commonly causes peripheral edema. That does not explain this pattern of lung injury during antibiotic prophylaxis.\n**B. METFORMIN.** Gastrointestinal symptoms are more typical of metformin. It is not the preventive antibiotic in her history.\n**C. SPIRONOLACTONE.** With spironolactone, look for elevated potassium and worsening renal function.\n**D. NITOFURANTOIN.** Prolonged exposure to nitrofurantoin can injure the lungs, liver and peripheral nerves.\n\nTrap: Amlodipine can explain swollen ankles, but the overlooked clue is prolonged exposure to a preventive antibiotic.\n\nReference · Hazzard 8e, ch. 106, p. 1708, ch. 22, p. 304, ch. 76, p. 1181, ch. 79, p. 1226, and ch. 99, pp. 1576-1577.",
+    "explanation": "**Suspect nitrofurantoin lung toxicity. Progressive breathlessness, low oxygen saturation and fine crackles developed during long-term urinary infection prophylaxis.**\n\n**A. AMLODIPINE.** Amlodipine commonly causes peripheral edema. That does not explain this pattern of lung injury during antibiotic prophylaxis.\n**B. METFORMIN.** Metformin mostly upsets the stomach and the bowel, and its rare danger is lactic acidosis. Neither explains low saturation with fine crackles in both lungs.\n**C. SPIRONOLACTONE.** Spironolactone can raise the potassium and worsen the kidney function, so both are checked in the first weeks. It does not explain low saturation with fine crackles.\n**D. NITOFURANTOIN.** During months of nitrofurantoin the lungs can become inflamed or scarred, and breathlessness grows slowly. Stop the drug, and do not use it for long-term prevention. Long use can also harm the liver and the peripheral nerves.\n\nTrap: It is tempting to blame her heart failure, which also gives breathlessness and crackles. But crackles in an older patient can come from the lung itself, and months of preventive nitrofurantoin can injure it.\n\nReference · Hazzard 8e, ch. 106, p. 1708, ch. 76, pp. 1173, 1181, ch. 79, p. 1226, and ch. 99, p. 1576; Nitrofurantoin macrocrystals, prescribing information (2024), sections 5.2 and 6.",
     "ref": "Hazzard 7e · p. 1270",
     "images": [],
     "topic": 8,
@@ -14364,21 +14364,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". METFORMIN.** Gastrointestinal symptoms are more typical of metformin. It is not the preventive antibiotic in her history."
+          "body": ". METFORMIN.** Metformin mostly upsets the stomach and the bowel, and its rare danger is lactic acidosis. Neither explains low saturation with fine crackles in both lungs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". SPIRONOLACTONE.** With spironolactone, look for elevated potassium and worsening renal function."
+          "body": ". SPIRONOLACTONE.** Spironolactone can raise the potassium and worsen the kidney function, so both are checked in the first weeks. It does not explain low saturation with fine crackles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". NITOFURANTOIN.** Prolonged exposure to nitrofurantoin can injure the lungs, liver and peripheral nerves."
+          "body": ". NITOFURANTOIN.** During months of nitrofurantoin the lungs can become inflamed or scarred, and breathlessness grows slowly. Stop the drug, and do not use it for long-term prevention. Long use can also harm the liver and the peripheral nerves."
         }
       ]
     ],
@@ -14407,7 +14407,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amlodipine can explain swollen ankles, but the overlooked clue is prolonged exposure to a preventive antibiotic.\n\nReference · Hazzard 8e, ch. 106, p. 1708, ch. 22, p. 304, ch. 76, p. 1181, ch. 79, p. 1226, and ch. 99, pp. 1576-1577."
+        "text": "\nTrap: It is tempting to blame her heart failure, which also gives breathlessness and crackles. But crackles in an older patient can come from the lung itself, and months of preventive nitrofurantoin can injure it.\n\nReference · Hazzard 8e, ch. 106, p. 1708, ch. 76, pp. 1173, 1181, ch. 79, p. 1226, and ch. 99, p. 1576; Nitrofurantoin macrocrystals, prescribing information (2024), sections 5.2 and 6."
       }
     ]
   },
@@ -104233,7 +104233,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The older exam teaching found too little evidence for methenamine. A later trial supports methenamine hippurate for women with recurrent cystitis who want to avoid daily antibiotics.**\n\n**A. Daily trimethoprim.** Daily trimethoprim can prevent recurrent cystitis. Her previous antibiotic-associated colitis makes long-term antibiotic exposure a concern.\n**B. Cranberry capsules.** These can help some women with recurrent infections. Benefit is less clear in older adults and she has continued to have recurrences during prophylaxis.\n**C. Methenamine hippurate.** Methenamine met the trial’s prespecified margin for noninferiority to daily antibiotics. She needs prevention between episodes rather than treatment of an active infection.\n**D. Local estradiol cream.** Vaginal estrogen is an option after menopause, but she already uses this approach consistently and needs another preventive strategy.\n\nTrap: Daily trimethoprim addresses recurrence, but her previous colitis gives her a reason to avoid prolonged antibiotic exposure.\n\nKey note: Hazzard describes insufficient evidence for methenamine. In contrast, the later randomized trial supports its use as an alternative to daily antibiotics for women with recurrent infections.\n\nReference · Hazzard 8e, pp. 1713–1714, Harding et al., BMJ 2022, ALTAR, Conclusion and Williams et al., Cochrane Database of Systematic Reviews 2023, Authors' conclusions.",
+    "explanation": "**Estrogen and cranberry have not stopped her infections, and Clostridioides difficile after an antibiotic speaks against a daily one. Methenamine hippurate might prevent as many infections as a daily antibiotic.**\n\n**A. Daily trimethoprim.** Daily trimethoprim can prevent recurrent cystitis. Her previous antibiotic-associated colitis makes long-term antibiotic exposure a concern.\n**B. Cranberry capsules.** These can help some women with recurrent infections. Benefit is less clear in older adults and she has continued to have recurrences during prophylaxis.\n**C. Methenamine hippurate.** Methenamine met the trial’s prespecified margin for noninferiority to daily antibiotics. She needs prevention between episodes rather than treatment of an active infection.\n**D. Local estradiol cream.** Vaginal estrogen is an option after menopause, but she already uses this approach consistently and needs another preventive strategy.\n\nTrap: Daily trimethoprim addresses recurrence, but her previous colitis gives her a reason to avoid prolonged antibiotic exposure.\n\nKey note: Hazzard describes insufficient evidence for methenamine. In contrast, the later randomized trial supports its use as an alternative to daily antibiotics for women with recurrent infections.\n\nReference · Hazzard 8e, pp. 1713–1714, Harrison 22e, p. 1095, Harding et al., BMJ 2022, ALTAR, Conclusion and Williams et al., Cochrane Database of Systematic Reviews 2023, Authors' conclusions.",
     "ref": "Hazzard 8e, pp. 1713–1714, Harding et al., BMJ 2022, ALTAR, Conclusion and Williams et al., Cochrane Database of Systematic Reviews 2023, Authors' conclusions",
     "images": [],
     "topic": 27,
@@ -104282,7 +104282,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The older exam teaching found too little evidence for methenamine. A later trial supports methenamine hippurate for women with recurrent cystitis who want to avoid daily antibiotics.**\n"
+        "text": "**Estrogen and cranberry have not stopped her infections, and Clostridioides difficile after an antibiotic speaks against a daily one. Methenamine hippurate might prevent as many infections as a daily antibiotic.**\n"
       },
       {
         "options": [
@@ -104305,7 +104305,7 @@
         ]
       },
       {
-        "text": "\nTrap: Daily trimethoprim addresses recurrence, but her previous colitis gives her a reason to avoid prolonged antibiotic exposure.\n\nKey note: Hazzard describes insufficient evidence for methenamine. In contrast, the later randomized trial supports its use as an alternative to daily antibiotics for women with recurrent infections.\n\nReference · Hazzard 8e, pp. 1713–1714, Harding et al., BMJ 2022, ALTAR, Conclusion and Williams et al., Cochrane Database of Systematic Reviews 2023, Authors' conclusions."
+        "text": "\nTrap: Daily trimethoprim addresses recurrence, but her previous colitis gives her a reason to avoid prolonged antibiotic exposure.\n\nKey note: Hazzard describes insufficient evidence for methenamine. In contrast, the later randomized trial supports its use as an alternative to daily antibiotics for women with recurrent infections.\n\nReference · Hazzard 8e, pp. 1713–1714, Harrison 22e, p. 1095, Harding et al., BMJ 2022, ALTAR, Conclusion and Williams et al., Cochrane Database of Systematic Reviews 2023, Authors' conclusions."
       }
     ],
     "content_changed": true
@@ -160915,7 +160915,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Use standard perioperative prophylaxis for artificial urinary sphincter implantation. His unchanged leakage and positive culture do not justify a separate course for bacteriuria.**\n\n**A. Culture-directed prophylaxis.** Treatment directed at urinary bacteria fits an endoscopic procedure that breaches mucosa, whereas implantation is managed under the device recommendation.\n**B. A week of cystitis treatment.** Seven days can treat symptomatic cystitis in a man, but his chronic leakage has not changed and he feels well.\n**C. Standard surgical prophylaxis.** Preventing infection at implantation is a surgical indication independent of the urine culture.\n**D. Long-term suppressive therapy.** This is reserved for selected patients with repeated symptomatic or invasive infection, which a positive preoperative result does not establish.\n\nTrap: Culture-directed prophylaxis could miss the organisms that matter at implantation. Device infections often involve skin flora.\n\nReference · Hazzard 8e, pp. 1703, 1711, 1713, Table 106-2 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, sections XIII–XIV.",
+    "explanation": "**Use standard perioperative prophylaxis for artificial urinary sphincter implantation. His unchanged leakage and positive culture do not justify a separate course for bacteriuria.**\n\n**A. Culture-directed prophylaxis.** Antibiotics aimed at the urine bacteria fit an endoscopic procedure that injures the mucosa. Before a sphincter is implanted, bacteria without symptoms are neither looked for nor treated.\n**B. A week of cystitis treatment.** Seven days can treat symptomatic cystitis in a man, but his chronic leakage has not changed and he feels well.\n**C. Standard surgical prophylaxis.** Preventing infection at implantation is a surgical indication independent of the urine culture.\n**D. Long-term suppressive therapy.** This is reserved for selected patients with repeated symptomatic or invasive infection, which a positive preoperative result does not establish.\n\nTrap: It is tempting to aim the prophylaxis at the Escherichia coli that grew. But infections of such a device usually come from skin bacteria, not from those of the urine.\n\nReference · Hazzard 8e, pp. 1703, 1711, 1713, Table 106-2 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, sections XIII–XIV.",
     "ref": "Hazzard 8e, pp. 1703, 1711, 1713, Table 106-2 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, sections XIII–XIV",
     "images": [],
     "topic": 27,
@@ -160937,7 +160937,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Culture-directed prophylaxis.** Treatment directed at urinary bacteria fits an endoscopic procedure that breaches mucosa, whereas implantation is managed under the device recommendation."
+          "body": ". Culture-directed prophylaxis.** Antibiotics aimed at the urine bacteria fit an endoscopic procedure that injures the mucosa. Before a sphincter is implanted, bacteria without symptoms are neither looked for nor treated."
         }
       ],
       [
@@ -160987,7 +160987,7 @@
         ]
       },
       {
-        "text": "\nTrap: Culture-directed prophylaxis could miss the organisms that matter at implantation. Device infections often involve skin flora.\n\nReference · Hazzard 8e, pp. 1703, 1711, 1713, Table 106-2 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, sections XIII–XIV."
+        "text": "\nTrap: It is tempting to aim the prophylaxis at the Escherichia coli that grew. But infections of such a device usually come from skin bacteria, not from those of the urine.\n\nReference · Hazzard 8e, pp. 1703, 1711, 1713, Table 106-2 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, sections XIII–XIV."
       }
     ],
     "content_changed": true
@@ -179948,7 +179948,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect blocked catheter drainage. Almost no urine reaches the bag despite a full bladder, and acute retention can precipitate delirium.**\n\n**A. Blocked catheter drainage.** Examine the drainage system for obstruction. Catheter replacement may be needed to relieve retention.\n**B. Catheter-associated infection.** White cells and bacteria commonly accompany long-term catheter use even without infection.\n**C. Intravascular volume depletion.** Low output from dehydration would leave the bladder nearly empty on ultrasound, whereas hers holds 640 mL.\n**D. Acute cerebrovascular event.** A new focal deficit would raise concern for stroke, whereas she has inattention alone with no new focal signs.\n\nTrap: Before treating catheter-associated infection on the basis of delirium, check the bladder directly. A catheter in place does not guarantee emptying.\n\nReference · Hazzard 8e, pp. 715–716, 885, 1705–1707, Table 106-4 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V.",
+    "explanation": "**Suspect blocked catheter drainage. Almost no urine reaches the bag despite a full bladder, and acute retention can precipitate delirium.**\n\n**A. Blocked catheter drainage.** Examine the drainage system for obstruction. Catheter replacement may be needed to relieve retention.\n**B. Catheter-associated infection.** New delirium in a patient with a catheter can point to infection, but only after retention is ruled out, and her bladder holds 640 mL. White cells and bacteria are expected with a long-term catheter even without infection.\n**C. Intravascular volume depletion.** Low output from dehydration would leave the bladder nearly empty on ultrasound, whereas hers holds 640 mL.\n**D. Acute cerebrovascular event.** A new focal deficit would raise concern for stroke, whereas she has inattention alone with no new focal signs.\n\nTrap: Before treating catheter-associated infection on the basis of delirium, check the bladder directly. A catheter in place does not guarantee emptying.\n\nReference · Hazzard 8e, pp. 715–716, 885, 1705–1707, Table 106-4 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V.",
     "ref": "Hazzard 8e, pp. 715–716, 885, 1705–1707, Table 106-4 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V",
     "images": [],
     "topic": 27,
@@ -179977,7 +179977,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Catheter-associated infection.** White cells and bacteria commonly accompany long-term catheter use even without infection."
+          "body": ". Catheter-associated infection.** New delirium in a patient with a catheter can point to infection, but only after retention is ruled out, and her bladder holds 640 mL. White cells and bacteria are expected with a long-term catheter even without infection."
         }
       ],
       [
@@ -193712,7 +193712,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A urine culture before cystoscopy is indicated here if treatment of the suspected mass is expected to injure the mucosa. A purely diagnostic cystoscopy does not by itself meet that condition.**\n\n**A. לצורך זיהוי חיידק למקרה של צורך בטיפול אנטיביוטי בעתיד.** She has no urinary symptoms to justify a culture for a future infection. If symptoms develop, a culture at that time can guide treatment.\n**B. לצורך טיפול בזיהום בדרכי השתן בחולת סוכרת.** Diabetes does not justify screening for asymptomatic bacteriuria. New dysuria or frequency would raise a different question about symptomatic infection.\n**C. אם החולה מועמדת לציסטוסקופיה.** The cystoscopy choice assumes an intervention that breaches the bladder lining. A preprocedure culture then guides a short course of one or two antibiotic doses.\n**D. אם החולה מועמדת להכנסת קתטר.** Routine catheter insertion does not meet the criterion for an endoscopic procedure with mucosal trauma. New unexplained fever or rigors in a catheterized patient would warrant assessing for infection.\n\nTrap: Positive nitrites and leukocytes may suggest treating a diabetic patient, but diabetes and an abnormal dipstick alone are not reasons to culture an asymptomatic woman.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1707–1708, Table 106-2.",
+    "explanation": "**She has no urinary symptom, so bacteria in her urine need neither a culture nor treatment. The exception is cystoscopy that takes tissue from the suspected mass, because it injures the mucosa.**\n\n**A. לצורך זיהוי חיידק למקרה של צורך בטיפול אנטיביוטי בעתיד.** She has no urinary symptoms to justify a culture for a future infection. If symptoms develop, a culture at that time can guide treatment.\n**B. לצורך טיפול בזיהום בדרכי השתן בחולת סוכרת.** Diabetes does not justify screening for asymptomatic bacteriuria. New dysuria or frequency would raise a different question about symptomatic infection.\n**C. אם החולה מועמדת לציסטוסקופיה.** Taking tissue from a bladder mass injures the mucosa, and with bacteria in the urine this can end in sepsis. The culture chooses the one or two antibiotic doses given before the procedure. Cystoscopy only to look needs no culture.\n**D. אם החולה מועמדת להכנסת קתטר.** Routine catheter insertion does not meet the criterion for an endoscopic procedure with mucosal trauma. New unexplained fever or rigors in a catheterized patient would warrant assessing for infection.\n\nTrap: Positive nitrites and leukocytes may suggest treating a diabetic patient, but diabetes and an abnormal dipstick alone are not reasons to culture an asymptomatic woman.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1707–1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section XIII.",
     "ref": "Hazzard 7e · p. 1974",
     "images": [],
     "topic": 27,
@@ -193749,7 +193749,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אם החולה מועמדת לציסטוסקופיה.** The cystoscopy choice assumes an intervention that breaches the bladder lining. A preprocedure culture then guides a short course of one or two antibiotic doses."
+          "body": ". אם החולה מועמדת לציסטוסקופיה.** Taking tissue from a bladder mass injures the mucosa, and with bacteria in the urine this can end in sepsis. The culture chooses the one or two antibiotic doses given before the procedure. Cystoscopy only to look needs no culture."
         }
       ],
       [
@@ -193762,7 +193762,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A urine culture before cystoscopy is indicated here if treatment of the suspected mass is expected to injure the mucosa. A purely diagnostic cystoscopy does not by itself meet that condition.**\n"
+        "text": "**She has no urinary symptom, so bacteria in her urine need neither a culture nor treatment. The exception is cystoscopy that takes tissue from the suspected mass, because it injures the mucosa.**\n"
       },
       {
         "options": [
@@ -193785,7 +193785,7 @@
         ]
       },
       {
-        "text": "\nTrap: Positive nitrites and leukocytes may suggest treating a diabetic patient, but diabetes and an abnormal dipstick alone are not reasons to culture an asymptomatic woman.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1707–1708, Table 106-2."
+        "text": "\nTrap: Positive nitrites and leukocytes may suggest treating a diabetic patient, but diabetes and an abnormal dipstick alone are not reasons to culture an asymptomatic woman.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1707–1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section XIII."
       }
     ]
   },
@@ -201595,7 +201595,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Obtain a urine culture before a urologic procedure expected to injure the mucosa. Use the result to select the antibiotic.**\n\n**A. מטופל עם פגיעה בעמוד השדרה.** Screening for and treating asymptomatic bacteriuria are not recommended in patients with spinal cord injury. A urine culture would be right if fever, altered mental status or leukocytosis appeared with no alternate diagnosis.\n**B. דייר במוסד סיעודי.** Screening for and treating asymptomatic bacteriuria are not recommended in long-term care residents without urinary symptoms. The same resident would be screened before transurethral resection of the prostate or another urologic procedure associated with mucosal trauma.\n**C. מטופל מושתל כליה לאחר שנה מההשתלה.** A kidney transplant a year ago is outside the early period of uncertainty about screening for asymptomatic bacteriuria.\n**D. מטופל לקראת פרוצדורה פולשנית אורולוגית.** Screening for and treating asymptomatic bacteriuria are recommended for patients who will undergo an endoscopic urologic procedure associated with mucosal trauma. A short course based on urine culture is started 30 to 60 minutes before the procedure.\n\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Harrison 22e, pp. 1089, 1091–1092.",
+    "explanation": "**Obtain a urine culture before a urologic procedure expected to injure the mucosa. Use the result to select the antibiotic.**\n\n**A. מטופל עם פגיעה בעמוד השדרה.** Screening for and treating asymptomatic bacteriuria are not recommended in patients with spinal cord injury. A urine culture would be right if fever, altered mental status or leukocytosis appeared with no alternate diagnosis.\n**B. דייר במוסד סיעודי.** Screening for and treating asymptomatic bacteriuria are not recommended in long-term care residents without urinary symptoms. The same resident would be screened before transurethral resection of the prostate or another urologic procedure associated with mucosal trauma.\n**C. מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. From one month after it, a kidney recipient without symptoms gets no culture and no antibiotic. Within the first month the evidence is insufficient either way.\n**D. מטופל לקראת פרוצדורה פולשנית אורולוגית.** Screening for and treating asymptomatic bacteriuria are recommended for patients who will undergo an endoscopic urologic procedure associated with mucosal trauma. A short course based on urine culture is started 30 to 60 minutes before the procedure.\n\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Harrison 22e, pp. 1089, 1091–1092.",
     "ref": "Hazzard 8e · p. 1702-1703 · Table 106-2",
     "images": [],
     "topic": 27,
@@ -201627,7 +201627,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מטופל מושתל כליה לאחר שנה מההשתלה.** A kidney transplant a year ago is outside the early period of uncertainty about screening for asymptomatic bacteriuria."
+          "body": ". מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. From one month after it, a kidney recipient without symptoms gets no culture and no antibiotic. Within the first month the evidence is insufficient either way."
         }
       ],
       [
@@ -201663,7 +201663,7 @@
         ]
       },
       {
-        "text": "\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Harrison 22e, pp. 1089, 1091–1092."
+        "text": "\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Harrison 22e, pp. 1089, 1091–1092."
       }
     ]
   },
@@ -207291,7 +207291,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**The catheterized woman with delirium and suprapubic tenderness has the strongest clinical evidence of infection. Confirm with urine culture and assess other causes of delirium.**\n\n**A. בן 76, חום, צמרמורת, רגישות סופרא-פובית ופנרוז.** A Penrose drain is not a urinary catheter. His urinary findings require evaluation but would not establish catheter association.\n**B. בת 73, רגישות במותן, צריבה במתן שתן, קתטר הוצא לפני שבוע.** Dysuria and flank tenderness fit urinary infection. Removal a week ago falls outside the 48-hour window.\n**C. בן 80, נשא קתטר שתן קבוע, צמיחה של E.COLI בתרבית שתן בכמות של 10⁵.** Bacterial growth is common with a chronic catheter. Without compatible symptoms, a positive culture alone is insufficient.\n**D. בת 84, דליריום, נשאית קתטר שתן קבוע, רגישות סופרא-פובית ושתן מוגלתי.** Suprapubic tenderness localizes the problem to the urinary tract in someone who still has a catheter.\n\nTrap: The choice with a high colony count supplies the laboratory finding alone. The symptomatic patient needs a properly collected specimen to complete the diagnosis.\n\nReference · Hazzard 8e, ch. 106, pp. 1700, 1707–1708, Table 106-5.",
+    "explanation": "**Catheter-associated infection has three parts: a urinary catheter now or within the last 48 hours, a new sign that fits, and a culture with enough bacteria. Only she has the first two.**\n\n**A. בן 76, חום, צמרמורת, רגישות סופרא-פובית ופנרוז.** His Penrose is a surgical drain. Only a urethral, suprapubic or intermittent urinary catheter counts. With one, his fever, rigors and suprapubic tenderness would fit.\n**B. בת 73, רגישות במותן, צריבה במתן שתן, קתטר הוצא לפני שבוע.** Burning and flank tenderness fit a urinary infection, but her catheter came out a week ago. The infection would be called catheter-associated if the signs had come within 48 hours of removal.\n**C. בן 80, נשא קתטר שתן קבוע, צמיחה של E.COLI בתרבית שתן בכמות של 10⁵.** His growth is high enough, but he has no symptom. Almost everyone with a chronic catheter has bacteria in the urine, so this is colonization and gets no antibiotic.\n**D. בת 84, דליריום, נשאית קתטר שתן קבוע, רגישות סופרא-פובית ושתן מוגלתי.** The tenderness points to the bladder, and delirium counts when nothing else explains it. A culture with at least 10³ colony-forming units/mL completes the diagnosis. Pus in the urine proves nothing by itself, because almost every chronic catheter has it.\n\nTrap: It is tempting to choose the man whose culture grew E.COLI, because only his case gives a number. But growth without a sign is colonization, however high the count.\n\nReference · Hazzard 8e, ch. 106, pp. 1699–1700, 1703, 1707–1708, Table 106-5.",
     "ref": "Hazzard 8e · p. 1700",
     "images": [],
     "topic": 27,
@@ -207309,34 +207309,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בן 76, חום, צמרמורת, רגישות סופרא-פובית ופנרוז.** A Penrose drain is not a urinary catheter. His urinary findings require evaluation but would not establish catheter association."
+          "body": ". בן 76, חום, צמרמורת, רגישות סופרא-פובית ופנרוז.** His Penrose is a surgical drain. Only a urethral, suprapubic or intermittent urinary catheter counts. With one, his fever, rigors and suprapubic tenderness would fit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בת 73, רגישות במותן, צריבה במתן שתן, קתטר הוצא לפני שבוע.** Dysuria and flank tenderness fit urinary infection. Removal a week ago falls outside the 48-hour window."
+          "body": ". בת 73, רגישות במותן, צריבה במתן שתן, קתטר הוצא לפני שבוע.** Burning and flank tenderness fit a urinary infection, but her catheter came out a week ago. The infection would be called catheter-associated if the signs had come within 48 hours of removal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בן 80, נשא קתטר שתן קבוע, צמיחה של E.COLI בתרבית שתן בכמות של 10⁵.** Bacterial growth is common with a chronic catheter. Without compatible symptoms, a positive culture alone is insufficient."
+          "body": ". בן 80, נשא קתטר שתן קבוע, צמיחה של E.COLI בתרבית שתן בכמות של 10⁵.** His growth is high enough, but he has no symptom. Almost everyone with a chronic catheter has bacteria in the urine, so this is colonization and gets no antibiotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בת 84, דליריום, נשאית קתטר שתן קבוע, רגישות סופרא-פובית ושתן מוגלתי.** Suprapubic tenderness localizes the problem to the urinary tract in someone who still has a catheter."
+          "body": ". בת 84, דליריום, נשאית קתטר שתן קבוע, רגישות סופרא-פובית ושתן מוגלתי.** The tenderness points to the bladder, and delirium counts when nothing else explains it. A culture with at least 10³ colony-forming units/mL completes the diagnosis. Pus in the urine proves nothing by itself, because almost every chronic catheter has it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The catheterized woman with delirium and suprapubic tenderness has the strongest clinical evidence of infection. Confirm with urine culture and assess other causes of delirium.**\n"
+        "text": "**Catheter-associated infection has three parts: a urinary catheter now or within the last 48 hours, a new sign that fits, and a culture with enough bacteria. Only she has the first two.**\n"
       },
       {
         "options": [
@@ -207359,7 +207359,7 @@
         ]
       },
       {
-        "text": "\nTrap: The choice with a high colony count supplies the laboratory finding alone. The symptomatic patient needs a properly collected specimen to complete the diagnosis.\n\nReference · Hazzard 8e, ch. 106, pp. 1700, 1707–1708, Table 106-5."
+        "text": "\nTrap: It is tempting to choose the man whose culture grew E.COLI, because only his case gives a number. But growth without a sign is colonization, however high the count.\n\nReference · Hazzard 8e, ch. 106, pp. 1699–1700, 1703, 1707–1708, Table 106-5."
       }
     ],
     "sourceOptionOrder": true
@@ -270577,7 +270577,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Investigate bloodstream spread from the infected wound. Fever and Staphylococcus aureus in urine without a catheter raise concern for bacteremia.**\n\n**A. He has bloodstream dissemination.** An infected wound preceding systemic symptoms raises concern for bacteremia seeding the urinary tract. White cells in urine do not establish where the infection began.\n**B. His infection began in the bladder.** New dysuria or suprapubic discomfort would support a bladder origin. Chronic pad use does not establish it.\n**C. He has an ascending kidney infection.** Flank pain or costovertebral tenderness would favor this route, but the organism and preceding wound point to a possible focus outside the urinary tract.\n**D. The urinary finding is incidental.** An otherwise well patient can have both bacteria and pyuria without symptoms. Fever and chills make dismissal of possible invasive disease unsafe.\n\nTrap: Avoid calling the culture incidental simply because he voids independently. Assess the wound and systemic illness together.\n\nReference · Hazzard 8e, pp. 1699–1702 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V.",
+    "explanation": "**Investigate bloodstream spread from the infected wound. Fever and Staphylococcus aureus in urine without a catheter raise concern for bacteremia.**\n\n**A. He has bloodstream dissemination.** An infected wound preceding systemic symptoms raises concern for bacteremia seeding the urinary tract. White cells in urine do not establish where the infection began.\n**B. His infection began in the bladder.** New dysuria or suprapubic discomfort would support a bladder origin. Chronic pad use does not establish it.\n**C. He has an ascending kidney infection.** Flank pain or costovertebral tenderness would favor this route, but the organism and preceding wound point to a possible focus outside the urinary tract.\n**D. The urinary finding is incidental.** An otherwise well patient can have both bacteria and pyuria without symptoms. Fever and chills make dismissal of possible invasive disease unsafe.\n\nTrap: It is tempting to dismiss the growth, because he has no new urinary symptom. But Staphylococcus aureus in the urine of a patient without a catheter may have come from the blood, and he has fever and chills.\n\nReference · Hazzard 8e, pp. 1699–1702 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V.",
     "ref": "Hazzard 8e, pp. 1699–1702 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V",
     "images": [],
     "topic": 27,
@@ -270650,7 +270650,7 @@
         ]
       },
       {
-        "text": "\nTrap: Avoid calling the culture incidental simply because he voids independently. Assess the wound and systemic illness together.\n\nReference · Hazzard 8e, pp. 1699–1702 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V."
+        "text": "\nTrap: It is tempting to dismiss the growth, because he has no new urinary symptom. But Staphylococcus aureus in the urine of a patient without a catheter may have come from the blood, and he has fever and chills.\n\nReference · Hazzard 8e, pp. 1699–1702 and Infectious Diseases Society of America asymptomatic bacteriuria guideline 2019, section V."
       }
     ],
     "content_changed": true
@@ -270671,7 +270671,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Trimethoprim–sulfamethoxazole increases the risk of hypoglycemia with a sulfonylurea. Confusion and sweating call for immediate glucose measurement.**\n\n**A. International normalized ratio.** Check the INR closely during antibiotic treatment because warfarin also interacts.\n**B. Serum creatinine level.** Renal function matters when adjusting antimicrobial doses, but a change in clearance alone would not identify the cause of this acute episode.\n**C. Repeat urine culture.** Persistent urinary symptoms or new systemic illness would raise concern for treatment failure, whereas delirium during symptomatic improvement needs investigation for another cause.\n**D. Capillary glucose level.** Glipizide can cause hypoglycemia, particularly with this antibiotic. Confusion can reflect impaired brain function as glucose falls.\n\nTrap: The antibiotic interacts with both long-term drugs. Monitoring the INR detects the warfarin effect but cannot reveal what glipizide is doing.\n\nReference · Hazzard 8e, pp. 1579, 1583, 1703, 1709, 1711, Table 106-6, American Diabetes Association, Diabetes Care 2027, section 6, Hypoglycemia, and warfarin prescribing information 2026, section 7.",
+    "explanation": "**Trimethoprim–sulfamethoxazole increases the risk of hypoglycemia with a sulfonylurea. Confusion and sweating call for immediate glucose measurement.**\n\n**A. International normalized ratio.** This antibiotic also raises the INR with warfarin, so his INR needs close checks and signs of bleeding are looked for. But sweating and confusion on glipizide suggest low sugar first, and the INR cannot show that.\n**B. Serum creatinine level.** Renal function matters when adjusting antimicrobial doses, but a change in clearance alone would not identify the cause of this acute episode.\n**C. Repeat urine culture.** Persistent urinary symptoms or new systemic illness would raise concern for treatment failure, whereas delirium during symptomatic improvement needs investigation for another cause.\n**D. Capillary glucose level.** Glipizide can cause hypoglycemia, particularly with this antibiotic. Confusion can reflect impaired brain function as glucose falls.\n\nTrap: The antibiotic interacts with both long-term drugs. Monitoring the INR detects the warfarin effect but cannot reveal what glipizide is doing.\n\nReference · Hazzard 8e, pp. 1579, 1583, 1703, 1709, 1711, Table 106-6, American Diabetes Association, Diabetes Care 2027, section 6, Hypoglycemia, and warfarin prescribing information 2026, section 7.",
     "ref": "Hazzard 8e, pp. 1579, 1583, 1703, 1709, 1711, Table 106-6, American Diabetes Association, Diabetes Care 2027, section 6, Hypoglycemia, and warfarin prescribing information 2026, section 7",
     "images": [],
     "topic": 27,
@@ -270686,7 +270686,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". International normalized ratio.** Check the INR closely during antibiotic treatment because warfarin also interacts."
+          "body": ". International normalized ratio.** This antibiotic also raises the INR with warfarin, so his INR needs close checks and signs of bleeding are looked for. But sweating and confusion on glipizide suggest low sugar first, and the INR cannot show that."
         }
       ],
       [
@@ -270955,7 +270955,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Continue nitrofurantoin. Urinary excretion can turn the urine brown, and the discoloration is isolated while her symptoms are resolving.**\n\n**A. Order a urinary tract ultrasound.** One red cell per high-power field does not support urinary bleeding as the explanation for this color.\n**B. Treat for pyelonephritis.** New fever, vomiting or flank pain would suggest extension beyond the bladder, whereas she feels well as urinary symptoms resolve.\n**C. Stop nitrofurantoin and check liver enzymes.** Investigate a hepatic cause if there is evidence of conjugated bilirubin in urine or other signs of liver disease.\n**D. Continue nitrofurantoin.** A new brown color during otherwise successful treatment fits urinary excretion of nitrofurantoin.\n\nTrap: Before treating for pyelonephritis, reassess symptoms rather than judging efficacy by urine color. Her dysuria has resolved.\n\nReference · Hazzard 8e, pp. 1700, 1703, 1705, 1708, Harrison 22e, pp. 320, 342, 1095 and nitrofurantoin prescribing information 2024, sections 5.3 and 12.3.",
+    "explanation": "**Continue nitrofurantoin. Urinary excretion can turn the urine brown, and the discoloration is isolated while her symptoms are resolving.**\n\n**A. Order a urinary tract ultrasound.** One red cell per high-power field does not support urinary bleeding as the explanation for this color.\n**B. Treat for pyelonephritis.** New fever, vomiting or flank pain would suggest extension beyond the bladder, whereas she feels well as urinary symptoms resolve.\n**C. Stop nitrofurantoin and check liver enzymes.** Signs of hepatitis would be a reason to stop the drug and test the liver, and then bilirubin darkens the urine. She feels well on day 3, and nitrofurantoin itself can turn urine brown.\n**D. Continue nitrofurantoin.** A new brown color during otherwise successful treatment fits urinary excretion of nitrofurantoin.\n\nTrap: Before treating for pyelonephritis, reassess symptoms rather than judging efficacy by urine color. Her dysuria has resolved.\n\nReference · Hazzard 8e, pp. 1700, 1703, 1705, 1708, Harrison 22e, pp. 320, 342, 1095 and nitrofurantoin prescribing information 2024, sections 5.3 and 12.3.",
     "ref": "Hazzard 8e, pp. 1700, 1703, 1705, 1708, Harrison 22e, pp. 320, 342, 1095 and nitrofurantoin prescribing information 2024, sections 5.3 and 12.3",
     "images": [],
     "topic": 27,
@@ -270993,7 +270993,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop nitrofurantoin and check liver enzymes.** Investigate a hepatic cause if there is evidence of conjugated bilirubin in urine or other signs of liver disease."
+          "body": ". Stop nitrofurantoin and check liver enzymes.** Signs of hepatitis would be a reason to stop the drug and test the liver, and then bilirubin darkens the urine. She feels well on day 3, and nitrofurantoin itself can turn urine brown."
         }
       ],
       [
@@ -634987,7 +634987,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Use a single oral dose of fosfomycin 3 g for this bladder infection given her low clearance and warfarin use.**\n\n**A. Nitrofurantoin.** Her clearance of 24 mL/min is too low for this otherwise useful bladder antibiotic.\n**B. Trimethoprim–sulfamethoxazole.** This combination can increase the anticoagulant effect of warfarin and raise bleeding risk.\n**C. Ciprofloxacin.** Reserve this broader drug when suitable narrower options for bladder infection are unavailable.\n**D. Fosfomycin.** This alternative suits a localized infection when renal function and drug interactions limit first choices.\n\nTrap: Nitrofurantoin is a usual first choice for cystitis, but avoid it when creatinine clearance is below 30 mL/min.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1708–1709.",
+    "explanation": "**Use a single oral dose of fosfomycin 3 g for this bladder infection given her low clearance and warfarin use.**\n\n**A. Nitrofurantoin.** Her clearance of 24 mL/min is too low for this otherwise useful bladder antibiotic.\n**B. Trimethoprim–sulfamethoxazole.** This combination can increase the anticoagulant effect of warfarin and raise bleeding risk.\n**C. Ciprofloxacin.** Ciprofloxacin is second-line for cystitis because of resistance and serious side effects. In her it could also raise the international normalized ratio (INR), and at a clearance below 30 mL/min the dose usually has to be lower. Keep it for when nothing else fits.\n**D. Fosfomycin.** This alternative suits a localized infection when renal function and drug interactions limit first choices.\n\nTrap: It is tempting to take the other first-line drug once nitrofurantoin is ruled out. But trimethoprim-sulfamethoxazole raises the INR of a patient on warfarin, and at her clearance the dose has to be lower too.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1708–1709; AGS Beers Criteria 2023, Table 6, PDF p. 21; Ciprofloxacin tablets prescribing information (2025), section 7.",
     "ref": "Hazzard 8e, Ch. 106, pp. 1701, 1708–1709",
     "images": [],
     "topic": 27,
@@ -635020,7 +635020,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ciprofloxacin.** Reserve this broader drug when suitable narrower options for bladder infection are unavailable."
+          "body": ". Ciprofloxacin.** Ciprofloxacin is second-line for cystitis because of resistance and serious side effects. In her it could also raise the international normalized ratio (INR), and at a clearance below 30 mL/min the dose usually has to be lower. Keep it for when nothing else fits."
         }
       ],
       [
@@ -635056,7 +635056,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nitrofurantoin is a usual first choice for cystitis, but avoid it when creatinine clearance is below 30 mL/min.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1708–1709."
+        "text": "\nTrap: It is tempting to take the other first-line drug once nitrofurantoin is ruled out. But trimethoprim-sulfamethoxazole raises the INR of a patient on warfarin, and at her clearance the dose has to be lower too.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1708–1709; AGS Beers Criteria 2023, Table 6, PDF p. 21; Ciprofloxacin tablets prescribing information (2025), section 7."
       }
     ]
   },
@@ -669524,7 +669524,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Give a long-acting parenteral antibiotic first, then oral ciprofloxacin. Her fever and flank pain suggest infection beyond the bladder, and local resistance affects the first dose.**\n\n**A. Long-acting parenteral dose, then oral ciprofloxacin.** When local fluoroquinolone resistance exceeds 10%, give initial parenteral coverage. The local rate here is 15%.\n**B. Oral ciprofloxacin starting with the first dose.** Starting with oral ciprofloxacin alone leaves her exposed to local resistance. Its adverse effects also matter when choosing an empirical regimen.\n**C. Oral trimethoprim–sulfamethoxazole starting with the first dose.** Her earlier isolate resisted this drug, and its empirical use in complicated infection also calls for an initial parenteral dose. It could be considered once the culture and susceptibility result shows that the present organism is susceptible.\n**D. Long-acting parenteral dose, then oral trimethoprim–sulfamethoxazole.** The parenteral first dose makes sense, but her previous isolate resisted this oral drug. Check the current susceptibility result before switching to it.\n\nTrap: The 20% resistance limit applies to empirical trimethoprim–sulfamethoxazole in simple cystitis. It does not justify starting oral ciprofloxacin alone for a febrile infection.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1708–1709.",
+    "explanation": "**Give a long-acting parenteral antibiotic first, then oral ciprofloxacin. Her fever and flank pain suggest infection beyond the bladder, and local resistance affects the first dose.**\n\n**A. Long-acting parenteral dose, then oral ciprofloxacin.** When local fluoroquinolone resistance exceeds 10%, give initial parenteral coverage. The local rate here is 15%.\n**B. Oral ciprofloxacin starting with the first dose.** A fluoroquinolone is the only tablet that may be started alone before the culture is back. Even that holds only where local resistance is not above 10%. Here it is 15%, so the injected dose comes first.\n**C. Oral trimethoprim–sulfamethoxazole starting with the first dose.** Her earlier isolate resisted this drug, and its empirical use in complicated infection also calls for an initial parenteral dose. It could be considered once the culture and susceptibility result shows that the present organism is susceptible.\n**D. Long-acting parenteral dose, then oral trimethoprim–sulfamethoxazole.** The parenteral first dose makes sense, but her previous isolate resisted this oral drug. Check the current susceptibility result before switching to it.\n\nTrap: The 20% resistance limit applies to empirical trimethoprim–sulfamethoxazole in simple cystitis. It does not justify starting oral ciprofloxacin alone for a febrile infection.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1708–1709, 1711.",
     "ref": "Hazzard 8e, Ch. 106, pp. 1700, 1708–1709",
     "images": [],
     "topic": 27,
@@ -669550,7 +669550,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral ciprofloxacin starting with the first dose.** Starting with oral ciprofloxacin alone leaves her exposed to local resistance. Its adverse effects also matter when choosing an empirical regimen."
+          "body": ". Oral ciprofloxacin starting with the first dose.** A fluoroquinolone is the only tablet that may be started alone before the culture is back. Even that holds only where local resistance is not above 10%. Here it is 15%, so the injected dose comes first."
         }
       ],
       [
@@ -669593,7 +669593,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 20% resistance limit applies to empirical trimethoprim–sulfamethoxazole in simple cystitis. It does not justify starting oral ciprofloxacin alone for a febrile infection.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1708–1709."
+        "text": "\nTrap: The 20% resistance limit applies to empirical trimethoprim–sulfamethoxazole in simple cystitis. It does not justify starting oral ciprofloxacin alone for a febrile infection.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1708–1709, 1711."
       }
     ]
   },
@@ -694887,7 +694887,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**New bladder symptoms with pyuria and significant bacteriuria indicate cystitis. In urine obtained by in-and-out catheterization, growth of at least 100 colony-forming units/mL is significant, so her count qualifies.**\n\n**A. She has acute simple bacterial cystitis.** Frequency and suprapubic pain are new and accompanied by pyuria. Her catheter specimen also shows significant growth of Escherichia coli.\n**B. She has infection extending beyond the bladder.** Her symptoms point to the bladder, and her temperature is 36.8 °C. Fever, flank pain or costovertebral angle tenderness would instead suggest spread beyond it.\n**C. She has asymptomatic bacterial colonization.** Asymptomatic bacteriuria requires the absence of genitourinary signs or symptoms, and she has two new ones. This label would fit the same laboratory results in a resident without them.\n**D. She has pyuria without significant bacteriuria.** Her growth is significant for the way this specimen was collected. This statement would fit the same count in a voided specimen, which needs at least 100,000 colony-forming units/mL.\n\nTrap: Before diagnosing pyuria without significant bacteriuria, check the collection method. The bacterial count means something different in a catheter specimen.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699, 1700, 1704.",
+    "explanation": "**New bladder symptoms with pyuria and significant bacteriuria indicate cystitis. In urine obtained by in-and-out catheterization, growth of at least 100 colony-forming units/mL is significant, so her count qualifies.**\n\n**A. She has acute simple bacterial cystitis.** Frequency and suprapubic pain are new and accompanied by pyuria. Her catheter specimen also shows significant growth of Escherichia coli.\n**B. She has infection extending beyond the bladder.** Her symptoms point to the bladder, and her temperature is 36.8 °C. Fever, flank pain or costovertebral angle tenderness would instead suggest spread beyond it.\n**C. She has asymptomatic bacterial colonization.** Asymptomatic bacteriuria requires the absence of genitourinary signs or symptoms, and she has two new ones. This label would fit the same laboratory results in a resident without them.\n**D. She has pyuria without significant bacteriuria.** Her growth is significant for the way this specimen was collected. The same 1,000 would be too few in a voided sample, which needs at least 10⁵ colony-forming units/mL.\n\nTrap: Before diagnosing pyuria without significant bacteriuria, check the collection method. The bacterial count means something different in a catheter specimen.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699, 1700, 1704.",
     "ref": "Hazzard 8e, Ch. 106, pp. 1699, 1700, 1704",
     "images": [],
     "topic": 27,
@@ -694927,7 +694927,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". She has pyuria without significant bacteriuria.** Her growth is significant for the way this specimen was collected. This statement would fit the same count in a voided specimen, which needs at least 100,000 colony-forming units/mL."
+          "body": ". She has pyuria without significant bacteriuria.** Her growth is significant for the way this specimen was collected. The same 1,000 would be too few in a voided sample, which needs at least 10⁵ colony-forming units/mL."
         }
       ]
     ],
@@ -694976,7 +694976,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The culture most likely represents bladder colonization. His cough and focal crackles provide another explanation for the fever.**\n\n**A. Catheter-associated urinary infection.** Even 100,000 organisms per mL cannot establish symptomatic infection without compatible clinical findings.\n**B. Bladder colonization.** Both pyuria and bacteriuria are common during long-term catheter use even without urinary infection.\n**C. Seeding of the urine from the bloodstream.** Staphylococcus aureus in urine would raise greater concern about spread from the bloodstream.\n**D. Contamination during sample collection.** Mixed skin organisms would suggest contamination more strongly than a single recognized urinary organism.\n\nTrap: Replacing the catheter improves sampling. It cannot determine whether the urinary bacteria caused his fever.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702, 1707",
+    "explanation": "**The culture most likely represents bladder colonization. His cough and focal crackles provide another explanation for the fever.**\n\n**A. Catheter-associated urinary infection.** Fever in a patient with a catheter counts for urinary infection only when nothing else explains it, and his cough and crackles do. Without them, the fever with this growth would be enough for the diagnosis.\n**B. Bladder colonization.** Both pyuria and bacteriuria are common during long-term catheter use even without urinary infection.\n**C. Seeding of the urine from the bloodstream.** Staphylococcus aureus in urine would raise greater concern about spread from the bloodstream.\n**D. Contamination during sample collection.** Mixed skin organisms would suggest contamination more strongly than a single recognized urinary organism.\n\nTrap: Replacing the catheter improves sampling. It cannot determine whether the urinary bacteria caused his fever.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702, 1707",
     "ref": "Hazzard 8e, Ch. 106, pp. 1702, 1707",
     "images": [],
     "topic": 27,
@@ -694995,7 +694995,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Catheter-associated urinary infection.** Even 100,000 organisms per mL cannot establish symptomatic infection without compatible clinical findings."
+          "body": ". Catheter-associated urinary infection.** Fever in a patient with a catheter counts for urinary infection only when nothing else explains it, and his cough and crackles do. Without them, the fever with this growth would be enough for the diagnosis."
         }
       ],
       [
@@ -779965,7 +779965,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When symptomatic catheter-associated infection is suspected and drainage remains necessary, replace the long-standing catheter and culture urine from its replacement.**\n\n**A. Remove it and collect a midstream specimen.** Voided urine is suitable after catheter removal, but his repeated retention argues against leaving him without drainage.\n**B. Sample the existing catheter through its port.** Free drainage does not exclude colonization of a chronic catheter. His symptoms warrant a culture from a newly placed catheter.\n**C. Exchange it and sample the replacement.** Rigors without another focus support treating a possible urinary infection. Recurrent retention makes continued drainage necessary, so the specimen should come from a fresh catheter.\n**D. Remove it and use in-and-out catheterization.** Intermittent sampling can help when incontinence prevents clean collection, but his problem is recurrent retention requiring ongoing drainage.\n\nTrap: Sampling the existing catheter seems reasonable because it drains well, but a suspected infection is itself a reason to exchange it.\n\nReference · Hazzard 8e, Ch. 106, pp. 1706, 1707, 1714.",
+    "explanation": "**When symptomatic catheter-associated infection is suspected and drainage remains necessary, replace the long-standing catheter and culture urine from its replacement.**\n\n**A. Remove it and collect a midstream specimen.** Voided urine is suitable after catheter removal, but his repeated retention argues against leaving him without drainage.\n**B. Sample the existing catheter through its port.** A catheter that has been in for over 2 weeks is replaced before the culture, and his has been in for 3 weeks. However freely it drains, a sample from it shows the bacteria on the catheter wall, not those of the bladder.\n**C. Exchange it and sample the replacement.** Rigors without another focus support treating a possible urinary infection. Recurrent retention makes continued drainage necessary, so the specimen should come from a fresh catheter.\n**D. Remove it and use in-and-out catheterization.** Intermittent sampling can help when incontinence prevents clean collection, but his problem is recurrent retention requiring ongoing drainage.\n\nTrap: Sampling the existing catheter seems reasonable because it drains well, but a suspected infection is itself a reason to exchange it.\n\nReference · Hazzard 8e, Ch. 106, pp. 1704, 1706, 1707, 1714; Harrison 22e, p. 1094.",
     "ref": "Hazzard 8e, Ch. 106, pp. 1706, 1707, 1714",
     "images": [],
     "topic": 27,
@@ -779992,7 +779992,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sample the existing catheter through its port.** Free drainage does not exclude colonization of a chronic catheter. His symptoms warrant a culture from a newly placed catheter."
+          "body": ". Sample the existing catheter through its port.** A catheter that has been in for over 2 weeks is replaced before the culture, and his has been in for 3 weeks. However freely it drains, a sample from it shows the bacteria on the catheter wall, not those of the bladder."
         }
       ],
       [
@@ -780035,7 +780035,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sampling the existing catheter seems reasonable because it drains well, but a suspected infection is itself a reason to exchange it.\n\nReference · Hazzard 8e, Ch. 106, pp. 1706, 1707, 1714."
+        "text": "\nTrap: Sampling the existing catheter seems reasonable because it drains well, but a suspected infection is itself a reason to exchange it.\n\nReference · Hazzard 8e, Ch. 106, pp. 1704, 1706, 1707, 1714; Harrison 22e, p. 1094."
       }
     ]
   },
@@ -815838,7 +815838,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Choose trimethoprim-sulfamethoxazole. It meets both requirements for simple cystitis, a short course and first-line status.**\n\n**A. Trimethoprim-sulfamethoxazole.** Give it twice daily for 3 days. Avoid empirical use when local resistance exceeds 20%.\n**B. Nitrofurantoin.** It is also first-line for acute simple cystitis, but its course is 5 days. It remains a good option for older adults with a creatinine clearance of at least 30 mL/min.\n**C. Ciprofloxacin.** The duration also fits, but resistance and potentially serious adverse effects make fluoroquinolones a second-line choice for simple cystitis.\n**D. Fosfomycin.** It is first-line for acute simple cystitis but is given as a single oral dose, and it is generally reserved for highly resistant pathogens.\n\nTrap: Nitrofurantoin has the same first-line status and twice-daily schedule. Its course lasts longer.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708-1709.",
+    "explanation": "**Two drugs are first-line for simple cystitis, each with its own number of days: trimethoprim-sulfamethoxazole for 3 days and nitrofurantoin for 5 days.**\n\n**A. Trimethoprim-sulfamethoxazole.** Give it twice daily for 3 days. Avoid empirical use when local resistance exceeds 20%.\n**B. Nitrofurantoin.** It is also first-line for acute simple cystitis, but its course is 5 days. It remains a good option for older adults with a creatinine clearance of at least 30 mL/min.\n**C. Ciprofloxacin.** The duration also fits, but resistance and potentially serious adverse effects make fluoroquinolones a second-line choice for simple cystitis.\n**D. Fosfomycin.** Fosfomycin is one dose of 3 g, not a course of 3 days. It is kept for resistant bacteria, or for when the first-line drugs cannot be used.\n\nTrap: It is tempting to give both first-line drugs for the same 3 days, because both are taken twice a day. Nitrofurantoin needs 5.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708-1709.",
     "ref": "Hazzard 8e, Ch. 106, pp. 1708-1709",
     "images": [],
     "topic": 27,
@@ -815878,13 +815878,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fosfomycin.** It is first-line for acute simple cystitis but is given as a single oral dose, and it is generally reserved for highly resistant pathogens."
+          "body": ". Fosfomycin.** Fosfomycin is one dose of 3 g, not a course of 3 days. It is kept for resistant bacteria, or for when the first-line drugs cannot be used."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Choose trimethoprim-sulfamethoxazole. It meets both requirements for simple cystitis, a short course and first-line status.**\n"
+        "text": "**Two drugs are first-line for simple cystitis, each with its own number of days: trimethoprim-sulfamethoxazole for 3 days and nitrofurantoin for 5 days.**\n"
       },
       {
         "options": [
@@ -815907,7 +815907,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nitrofurantoin has the same first-line status and twice-daily schedule. Its course lasts longer.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708-1709."
+        "text": "\nTrap: It is tempting to give both first-line drugs for the same 3 days, because both are taken twice a day. Nitrofurantoin needs 5.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708-1709."
       }
     ],
     "examForm": "fact"
