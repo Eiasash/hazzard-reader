@@ -112,7 +112,9 @@ Diurnal lighting and frequent reorientation seem sensible, but are untested in t
 
 After admission, give at-risk patients a tailored multicomponent prevention package<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>.
 
-Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. Start with the lowest dose, raise it with care, and stop after a short time, usually 1 week or less. Avoid it in Parkinson disease and Lewy body dementia. Before the first dose take an ECG and correct the electrolytes<span class="study-source-link"> (MHRA, 2021)</span>.
+Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. Start with the lowest dose, raise it with care, and stop after a short time, usually 1 week or less.
+
+**Avoid it in Parkinson disease and Lewy body dementia.** Before the first dose take an ECG and correct the electrolytes<span class="study-source-link"> (MHRA, 2021)</span>.
 
 Evidence does not settle whether an older ED patient with delirium needs a **routine** head CT<span class="study-source-link"> (Geriatric ED Guidelines, 2026)</span>. But strongly consider one when he is hard to rouse, above all after a fall, with an anticoagulant or with a new focal deficit<span class="study-source-link"> (Lee et al., 2023)</span>.
 
