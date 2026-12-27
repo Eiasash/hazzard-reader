@@ -843,7 +843,7 @@ Feed by hand for comfort and contact with caregivers. Tube feeding is not recomm
 
 Antibiotic use was associated with longer survival but more discomfort. Survival averaged **273 days** longer, by any route. No randomized trials.
 
-**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must still get routine treatment of intercurrent illnesses, antibiotics included. He must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. His earlier wish does not cancel this.
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must still get routine treatment of intercurrent illnesses, antibiotics included. The law does not name pneumonia. An Israeli study reads pneumonia in advanced dementia as included<span class="study-source-link"> (Harpaz, 2024)</span>. He must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. His earlier wish does not cancel this.
 
 In the terminal stage (at most two weeks to live), if he suffers significantly and did not want his life prolonged, only fluids are still owed, unless they cause suffering or harm.
 
