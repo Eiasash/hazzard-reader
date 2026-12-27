@@ -68,9 +68,9 @@ Fewer than 5% of adenomatous polyps become cancer, but timely removal can lower 
 
 Consider screening mainly when the patient has more than **10 years** to live. Stool blood tests take that long to prevent one death among 1,000 people. Stopping may be reasonable with less than the **5 to 10 years** a polyp takes to become cancer. Judge this from illness and function, not from age alone.
 
-The US Preventive Services Task Force (USPSTF) advises an individual decision at ages 76 to 85 and no screening from 86.
+The US Preventive Services Task Force (USPSTF) advises an individual decision at ages 76 to 85 and no screening from 86. In these years the one who was never screened gains most.
 
-**In Israel**, a stool blood test is done yearly from age **50 to 75**, with colonoscopy if positive<span class="study-source-link"> (Ministry of Health)</span>. At average risk, most societies now start at **45**; this chapter prints 50<span class="study-source-link"> (Harrison 22e, p. 656; Hazzard, p. 1439)</span>.
+**In Israel**, a stool blood test is done yearly from age **50 to 75**, with colonoscopy if positive<span class="study-source-link"> (Ministry of Health)</span>. With a family history the family doctor sets how often. At average risk, most societies now start at **45**; this chapter prints 50<span class="study-source-link"> (Harrison 22e, p. 656; Hazzard, p. 1439)</span>.
 
 More: [Prevention and Screening](?chapter=11s&focus=full).
 
@@ -90,7 +90,7 @@ At least **12 lymph nodes** must be examined: they show the stage, which decides
 | The situation | Give | Why |
 | :--- | :--- | :--- |
 | **Positive nodes (stage III)** | A fluoropyrimidine (fluorouracil or capecitabine), in old age too. | It is standard treatment. |
-| **Negative nodes (stage II)** | Consider chemotherapy at high risk, for example obstruction, perforation or growth into a neighboring organ. | Even then it is not proven to help. |
+| **Negative nodes (stage II)** | Consider chemotherapy at high risk, for example obstruction, perforation or growth into a neighboring organ.<br>**MSI-high:** no fluoropyrimidine alone. | Even then it is not proven to help, and in an MSI-high tumor a fluoropyrimidine alone helps less. |
 | **Fit, few other diseases** | In stage III, oxaliplatin **may be considered** on top. It is an option, not a must. | In pooled trials it brought older adults no gain in survival, and it adds toxicity. One registry hinted at a small gain from age 75. |
 | **Neuropathy or falls** | **Caution with oxaliplatin.** In stage III, fluorouracil with leucovorin alone for 6 months. | Oxaliplatin can damage the nerves, which may increase falls and limit function. |
 
@@ -100,7 +100,7 @@ Older adults gain as much from chemotherapy as younger ones, but from age 75 the
 
 ### Rectal cancer
 
-Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. A patient operated on first, whose nodes prove positive, still gets chemoradiation afterwards.
+Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. A patient operated on first, whose nodes prove positive, still gets chemoradiation afterwards. Today NICE offers him chemotherapy alone, capecitabine with oxaliplatin for 3 months<span class="study-source-link"> (NICE NG151)</span>.
 
 > Current practice (not the book): Exam: resect rectal cancer, with chemoradiation before or after surgery if T3–T4 or node-positive. Now: in stage II or III, consider treatment before surgery; a mismatch-repair-deficient (MSI-high) tumor can be treated for cure with a programmed death-1 (PD-1) inhibitor, without surgery. <span class="study-source-link">— Harrison 22e, pp. 657–658, 2025</span>
 
@@ -110,7 +110,7 @@ In average-risk stage II or III disease, preoperative fluoropyrimidine with oxal
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Regular CT is of uncertain value; if done, it is once or twice a year for the first 3 years.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e, pp. 657–658; André et al., Lancet Oncol 2020 (IDEA)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e, pp. 657–658; André et al., Lancet Oncol 2020 (IDEA); SEOM adjuvant colon cancer guideline, 2023; NICE colorectal cancer guideline (NG151)</p>
 
 ## Colorectal cancer that has spread
 
@@ -124,7 +124,7 @@ Primary-tumor resection in stage IV disease is indicated for:
 - uncontrollable bleeding
 - potentially curable oligometastatic disease
 
-When obstruction or bleeding threatens life, operate before giving chemotherapy.
+When obstruction or bleeding threatens life, deal with it before chemotherapy. For a block on the left side in a patient who cannot be cured, consider a **stent** instead of an operation<span class="study-source-link"> (NICE NG151)</span>.
 
 Deaths around surgery for advanced disease may reach 21% at ages 70 to 79 and 38% in the eighties. Mortality has since fallen.
 
@@ -141,6 +141,7 @@ Test every colorectal tumor for mismatch repair. If it is defective (high micros
 | **MSI-high or mismatch-repair-deficient** | Pembrolizumab first, instead of chemotherapy. | Median time without progression was 16.5 months against 8.2.<br>Severe side effects: 22% against 66%. |
 | ***KRAS* codon 12 or 13 mutated** | Fluorouracil-based chemotherapy. Bevacizumab can be added, in old age too. | **Not** cetuximab or panitumumab (anti-EGFR antibodies). |
 | ***RAS* and *BRAF* not mutated, left-sided** | Cetuximab or panitumumab with the first chemotherapy, if mismatch repair is intact. | A severe acne-like rash early on predicts a better response and longer survival. |
+| ***RAS* not mutated, right-sided** | Chemotherapy with bevacizumab. | Cetuximab and panitumumab hardly work on the right side. |
 | ***BRAF* V600E mutated** | Encorafenib with cetuximab<span class="study-source-link"> (ASCO, 2023)</span>. | After progression on an earlier line. |
 | **HER2 3+, third line** | Consider trastuzumab deruxtecan. | Its trial excluded patients with **interstitial lung disease**, because of toxicity. |
 
@@ -158,11 +159,24 @@ Test every colorectal tumor for mismatch repair. If it is defective (high micros
 | **Irinotecan alone** | Over 70, more severe neutropenia and diarrhea. |
 | **Bevacizumab** | It may cause arterial clots (infarction, stroke). At 65 or older the risk was **7.1%**, against 2.3% with chemotherapy alone, and **17.9%** after an earlier clot.<br>After an infarction or stroke, keep it for carefully selected patients. |
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 654, 658; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026</p>
+**Before bevacizumab** ask about a recent operation and a bleed. It can cause bleeding, a hole in the bowel, high blood pressure and poor wound healing.
 
-## Pancreatic cancer: tissue first, then surgery, drugs and relief
+**Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less. With warfarin check the INR more often, because patients have bled to death.
 
-Older adults less often receive biopsy confirmation, risking misdiagnosis and inaccurate prognosis. So get **tissue** before you call a pancreatic mass incurable, by biopsy under endoscopic ultrasound<span class="study-source-link"> (Harrison 22e, p. 674)</span>.
+### What cannot wait during treatment
+
+- **Fever with low neutrophils:** antibiotics within 1 hour.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours.
+- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug; most patients need a steroid.
+- **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
+
+## Pancreatic cancer: surgery, drugs and relief
+
+Older adults less often receive biopsy confirmation, risking misdiagnosis and inaccurate prognosis. So get **tissue** before you call a pancreatic mass incurable, by biopsy under endoscopic ultrasound<span class="study-source-link"> (Harrison 22e, p. 674)</span>. It is also needed before chemotherapy.
+
+**A fit patient whose tumor can be resected** can go to surgery first, without draining the jaundice<span class="study-source-link"> (NICE NG85)</span>.
 
 Almost **10%** of patients carry an inherited variant that may raise the risk, so many oncologists offer genetic testing (*BRCA* included), whatever the age or family history.
 
@@ -170,7 +184,7 @@ Almost **10%** of patients carry an inherited variant that may raise the risk, s
 
 Resection is the only potentially curative therapy. In selected patients **over 70**, 6% died and 45% had major complications, as in younger patients. Five-year survival was slightly lower (21% against 29%), possibly from other diseases.
 
-After resection, gemcitabine with capecitabine, or modified FOLFIRINOX (folinic acid, fluorouracil, irinotecan and oxaliplatin), lengthens survival more than gemcitabine alone.
+After resection, gemcitabine with capecitabine, or modified FOLFIRINOX (folinic acid, fluorouracil, irinotecan and oxaliplatin), lengthens survival more than gemcitabine alone. If he cannot bear a combination, gemcitabine alone is still an option<span class="study-source-link"> (NICE NG85)</span>.
 
 > Current practice (not the book): Exam: chemotherapy before surgery is a potential option in borderline resectable or locally advanced pancreatic cancer. Now: it is the standard approach. <span class="study-source-link">— Harrison 22e, p. 674, 2025</span>
 
@@ -207,9 +221,9 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 
 ## Liver cancer: what can be done in old age
 
-In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5-year survival and complication rates to younger patients after transarterial chemoembolization (**TACE**).
+In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5-year survival and complication rates to younger patients after transarterial chemoembolization (**TACE**). They were selected patients, and not every series agrees.
 
-- **Surgery:** in **selected** older adults, survival after resection is about as long as in younger ones.
+- **Surgery:** in **selected** older adults, survival after resection is about as long as in younger ones. In one series of frailer old patients more died, 8% against 2%.
 - **Targeted tablets** (sorafenib) are for advanced disease. **Exam:** “better than surgery or TACE” was wrong.
 - **Ablation or embolization** is a reasonable alternative to resection.
 
@@ -217,10 +231,10 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 
 | Stage | What it is | Treatment |
 |---|---|---|
-| **Early (0–A)** | One tumor, or up to 3 nodules of 3 cm or less, without symptoms | Resection, transplantation, or ablation |
+| **Early (0–A)** | One tumor, or up to 3 nodules of 3 cm or less, without symptoms | **Child–Pugh A without portal hypertension:** resection.<br>**Otherwise:** ablation, or transplantation if he is fit for it. |
 | **Intermediate (B)** | Several nodules, only in the liver, without symptoms | TACE, if liver function is preserved |
 | **Advanced (C)** | Cancer symptoms, vascular invasion, or spread | Systemic therapy |
-| **End stage (D)** | Child–Pugh C or severe symptoms | Best supportive care |
+| **End stage (D)** | Child–Pugh C without a chance of transplantation, or severe symptoms | Best supportive care |
 
 ### Small tumor in a frail patient
 
@@ -236,15 +250,15 @@ Hand–foot syndrome appears more common in older adults on sorafenib, and hyper
 
 Regorafenib, cabozantinib and nivolumab showed benefit after **sorafenib**. So did ramucirumab, if alpha-fetoprotein exceeds 400 ng/mL<span class="study-source-link"> (Harrison 22e, p. 664)</span>.
 
-> Current practice (not the book): Exam: sorafenib or lenvatinib first for advanced HCC. Now: a **combination** first, atezolizumab–bevacizumab or durvalumab–tremelimumab; sorafenib or lenvatinib only when immunotherapy is contraindicated. <span class="study-source-link">— AASLD, 2023; Harrison 22e, p. 664, 2025</span>
+> Current practice (not the book): Exam: sorafenib or lenvatinib first for advanced HCC. Now: with Child–Pugh A a **combination** first, atezolizumab–bevacizumab or durvalumab–tremelimumab; sorafenib or lenvatinib only when immunotherapy is contraindicated. <span class="study-source-link">— AASLD, 2023; Harrison 22e, p. 664, 2025</span>
 
-Before atezolizumab–bevacizumab, look for varices by endoscopy and band large ones. Carvedilol may be considered instead<span class="study-source-link"> (AASLD, 2023)</span>.
+Before atezolizumab–bevacizumab, look for varices by endoscopy and band large ones. Carvedilol may be considered instead. **After a bleed in the last 6 months, or with varices at high risk of bleeding,** treat them adequately first, or choose durvalumab–tremelimumab<span class="study-source-link"> (AASLD, 2023)</span>.
 
-AASLD advises against systemic therapy before or after resection or ablation. Harrison still recommends atezolizumab–bevacizumab afterwards at high risk of recurrence<span class="study-source-link"> (AASLD, 2025; Harrison 22e, p. 663)</span>.
+**After resection or ablation** give no systemic drugs outside a trial<span class="study-source-link"> (AASLD, 2025)</span>. Harrison still recommends atezolizumab–bevacizumab at high risk of recurrence<span class="study-source-link"> (p. 663)</span>, but its early gain was gone in the longer follow-up<span class="study-source-link"> (IMbrave050, 2026)</span>.
 
 More: [cirrhosis surveillance](?chapter=86s&focus=full).
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF); Yopp et al., J Hepatol 2026 (IMbrave050)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-20e54ddaf7f4529fefdbae47">Asked 1x · 2024</a></p>
 
 ## Esophageal cancer: which type, which risk
@@ -262,13 +276,13 @@ Trouble swallowing in a patient who drinks and smokes points to squamous cell ca
 
 ### Treatment
 
-Most studies, not all, suggest that age does not limit surgery. Older patients have more heart and lung complications, without clear effect on mortality.
+Most studies, not all, suggest that age does not limit surgery. Older patients have more heart and lung complications, without clear effect on mortality. But in one center patients in their eighties had a more than threefold higher mortality than those of 50 to 79. Chemoradiation is then an alternative.
 
 > Current practice (not the book): Exam: chemoradiation before surgery for locally advanced esophageal cancer. Now: FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel) before surgery may be chosen for adenocarcinoma; chemoradiation for squamous cancer, where it can be the whole treatment, or when FLOT is not tolerated. <span class="study-source-link">— Harrison 22e, p. 644, 2025</span>
 
-A single drug, such as capecitabine, may palliate **metastatic** disease, particularly with poor function or serious comorbidity.
+A single drug, such as capecitabine, may palliate **metastatic** disease, particularly with poor function or serious comorbidity. If the tumor blocks his swallowing, a stent opens the way.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644–645</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edac86c45eaf0d742915980">Asked 1x · 2021</a></p>
 
 ## Anal cancer, and the pelvic bones after it
@@ -287,9 +301,11 @@ Risk factors include human papillomavirus (HPV), receptive anal intercourse, smo
 
 ### Stomach
 
-Gastrectomy remains the only curative therapy. When the cancer has spread:
+Gastrectomy remains the only curative therapy, except for a very early tumor (2 cm or less, not deep, no nodes), which may be removed through the endoscope.
 
-- In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months).
+When the cancer has spread:
+
+- In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months). Measure the ejection fraction before the first dose and every 3 months. Pembrolizumab may be added<span class="study-source-link"> (Harrison 22e, p. 649)</span>.
 - In HER2-negative disease, nivolumab can be added to first-line chemotherapy, above all when the PD-L1 combined positive score is **above 5**<span class="study-source-link"> (Harrison 22e, p. 649)</span>.
 - **Ramucirumab**, alone or with paclitaxel, comes only after progression on platinum and a fluoropyrimidine.
 
@@ -303,7 +319,7 @@ Resection is the only potentially curative treatment; adjuvant options include 6
 
 > Current practice (not the book): Exam: in advanced biliary tract cancer, a single drug such as gemcitabine appears better for older adults than a combination. Now: gemcitabine–cisplatin plus durvalumab or pembrolizumab for fit patients. <span class="study-source-link">— Harrison 22e, pp. 668–669, 2025</span>
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a>, <a href="?chapter=92#p1450">1450–1451</a>; Harrison 22e, pp. 649, 668–669</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a>, <a href="?chapter=92#p1450">1450–1451</a>; Harrison 22e, pp. 647, 649, 668–669; Herceptin (trastuzumab) label (FDA)</p>
 
 ## How common these cancers are, and the outlook
 
@@ -326,9 +342,9 @@ At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. F
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Colorectal cancer after prostate radiation | Curative radiation for localized prostate cancer raises the risk in the irradiated bowel by 70%. | <span class="study-source-link"><a href="?chapter=92#p1437">p. 1437</a></span> · <span class="exam-chip">2026</span> |
+| Colorectal cancer after prostate radiation | Curative radiation for localized prostate cancer raises the risk in the irradiated bowel by 70%. | <span class="study-source-link"><a href="?chapter=92#p1438">p. 1438</a></span> · <span class="exam-chip">2026</span> |
 | Barrett esophagus and adenocarcinoma | Chronic reflux leads to adenocarcinoma through Barrett esophagus. Squamous cancer comes from alcohol and tobacco.<br>About 0.4% to 0.5% a year progress. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
-| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a>, Harrison 22e, p. 658</span> |
+| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. The one who was never screened gains most. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a>, Harrison 22e, p. 658</span> |
 | Colorectal screening in Israel | Fecal occult blood test once a year from 50 to 75. Colonoscopy if positive. | <span class="study-source-link">MoH, 2026</span> |
 | Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications.<br>Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
 | Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |

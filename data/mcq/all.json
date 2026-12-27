@@ -645824,7 +645824,7 @@
     "id": "mcq-a16544bf760410b57422e1a9",
     "sourceIndex": 41082,
     "kind": "practice",
-    "q": "A 79-year-old man has newly diagnosed esophageal adenocarcinoma with several liver metastases. He now spends most of the day in bed or a chair and needs help dressing. He wants anticancer treatment. Which plan is most appropriate?",
+    "q": "A 79-year-old man has newly diagnosed esophageal adenocarcinoma with several liver metastases. He now spends most of the day in bed or a chair and needs help dressing. He swallows soft food and tablets. He wants anticancer treatment. Which plan is most appropriate?",
     "o": [
       "Oral capecitabine as a single agent",
       "Weekly docetaxel with infusional fluorouracil",
@@ -645848,7 +645848,8 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 92, pp. 1449–1450",
       "outcome": "VERIFIED",
-      "release": "v871"
+      "release": "v1087",
+      "changedAt": "2026-12-27T05:57:35+02:00"
     },
     "optionRationales": [
       [
@@ -645907,7 +645908,8 @@
       {
         "text": "\nTrap: Weekly docetaxel with fluorouracil has been studied after age 70, but age alone does not establish fitness for combination therapy.\n\nReference · Hazzard 8e, Ch. 92, pp. 1449–1450."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1d9f3a2db4825bc573f1228f",
