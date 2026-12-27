@@ -593999,13 +593999,29 @@
       "source": "Hazzard 8e",
       "locator": "p. 1278",
       "firstSix": "Nephrologist referral should be considered under",
-      "sha256": "7c5955dd6a74a0ae47b6b7a1328d60b2d91dd1f2a4acc22264d310a8ccf9ee02"
+      "sha256": "7c5955dd6a74a0ae47b6b7a1328d60b2d91dd1f2a4acc22264d310a8ccf9ee02",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1279",
+          "firstSix": "Normal or high GFR categories mL/min/1.73",
+          "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
+        }
+      ]
     },
     "study/83s/sentence/f28c359271d545e26845@f28c359271d545e26845ace0be45483c0f87a02d258876ade978f5fd38487423": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
       "locator": "PDF p. 51",
       "firstSix": "A consistent finding of ACR 700",
-      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641"
+      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 51",
+          "firstSix": "Consistent finding of significant albuminuria ACR",
+          "sha256": "97ffafd218b060b4948bfdc207a480102d6cf6bf7aacd9381abc36a9b4ef81cc"
+        }
+      ]
     },
     "study/articles/sentence/1b56a7975d3da4cfce0a@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
