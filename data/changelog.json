@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1092",
+      "date": "2026-12-27",
+      "changes": [
+        "How to use this site shows today’s screens: Read the summary after an answer, Exam beside Now on a page, numbered highlights, and a search by a brand or a number."
+      ]
+    },
+    {
       "version": "v1091",
       "date": "2026-12-27",
       "changes": [
