@@ -63,7 +63,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   }
   & .nb-line {display:block;white-space:pre-line}
   & .nb-selection {font-weight:700;background:var(--nb-ink);color:var(--hl-ink)}
-  & [data-colour=green] .nb-selection {background:none;color:inherit;text-decoration:underline 2px var(--nb-ink)}
+  & .nb-selection[data-ink=green] {background:none;color:inherit;text-decoration:underline 2px var(--nb-ink)}
   & .nb-typed-note,& .nb-source {display:block;font:500 var(--type-control)/1.45 var(--ui)}
   & .nb-typed-note {color:var(--accent);white-space:pre-line;margin-top:4px}
   & .nb-source {color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--ui);margin-block-end:5px}

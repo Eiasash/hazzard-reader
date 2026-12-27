@@ -41,7 +41,7 @@ window.HazzardCreateNotebook=reader=>{
       runs.push({block,offset,end:index.s.length,join,foot:node.parentElement.closest('sup')&&/^[a-z]$/i.test(node.data.trim())});
       last=block;
     }
-    return index.notebookRuns={runs,lookup};
+    return index.notebookRuns={runs,lookup,sentences:new Map()};
   }
   function sentenceRange(text,a,b){
     const chunks=HazzardHighlighter.sentences(text);
@@ -50,7 +50,7 @@ window.HazzardCreateNotebook=reader=>{
   }
   function passage(index,start,end){
     if(!index||start<0||end<=start||!index.nodes[start]||!index.nodes[end-1])return null;
-    const {runs,lookup}=boundaries(index);
+    const {runs,lookup,sentences}=boundaries(index);
     let from=lookup.get(index.nodes[start]),to=lookup.get(index.nodes[end-1]);
     if(from==null||to==null)return null;
     while(from&&!runs[from].join)from--;
@@ -69,7 +69,11 @@ window.HazzardCreateNotebook=reader=>{
     }
     if(!(b>a))return null;
     const [l,r]=sentenceRange(text,a,b);
-    return {left:text.slice(l,a),quote:text.slice(a,b),right:text.slice(b,r),
+    // Compare positions in the same source, never equal words in two
+    // different paragraphs. The token holds no reference to the chapter DOM.
+    const key=[from,to,l,r].join(':');
+    if(!sentences.has(key))sentences.set(key,{});
+    return {sentence:sentences.get(key),start,left:text.slice(l,a),quote:text.slice(a,b),right:text.slice(b,r),
       footnotes:footnotes.map(i=>i-a)};
   }
   // A verified move can point to a sentence whose wording has changed. Keep
@@ -492,7 +496,50 @@ window.HazzardCreateNotebook=reader=>{
     };
     return button;
   }
-  function row(r){
+  function markInk(m){
+    return m.colour==='green'?'var(--wrong)':'var(--hl-'+m.colour+')';
+  }
+  // Use only the visible rows of this view, so changing a filter or
+  // deleting the first selection gives the next one the full sentence.
+  function sentenceGroups(records){
+    const groups=new Map(),display=new Map();
+    for(const record of records){
+      const key=record.context?.sentence;
+      if(!key||record.unplaced)continue;
+      if(!groups.has(key))groups.set(key,[]);
+      groups.get(key).push(record);
+    }
+    for(const peers of groups.values()){
+      if(peers.length<2)continue;
+      const pieces=peers.slice().sort((a,b)=>a.context.left.length-b.context.left.length);
+      const text=peers[0].context.left+peers[0].context.quote+peers[0].context.right;
+      let end=0;
+      const safe=pieces.every(({context:c})=>{
+        if(c.left.length<end||c.left+c.quote+c.right!==text)return false;
+        end=c.left.length+c.quote.length;return true;
+      });
+      if(!safe)continue;
+      for(const r of peers)display.set(r,r===peers[0]?pieces:[]);
+    }
+    return display;
+  }
+  function quoted(record,context,primary,marked){
+    const run=el('span',primary?'nb-quote-text':'');
+    const original=context.quote;
+    let offset=0;
+    for(const at of context.footnotes||[]){
+      run.append(original.slice(offset,at),el('sup','',original[at]));
+      offset=at+1;
+    }
+    run.append(original.slice(offset));
+    if(marked){
+      run.classList.add('nb-selection');
+      run.dataset.ink=record.item.colour;
+      if(markColours.includes(record.item.colour))run.style.setProperty('--nb-ink',markInk(record.item));
+    }
+    return run;
+  }
+  function row(r,peers){
     const m=r.item,highlight=r.kind==='reading'||r.kind==='answer';
     const li=el('li'),body=el('div','nb-item'),link=el('a','nb-link');
     li.dataset.notebookView=r.ch;
@@ -501,7 +548,7 @@ window.HazzardCreateNotebook=reader=>{
     if(highlight){
       body.classList.add('nb-highlight');
       body.dataset.colour=m.colour;
-      if(markColours.includes(m.colour))body.style.setProperty('--nb-ink',m.colour==='green'?'var(--wrong)':'var(--hl-'+m.colour+')');
+      if(markColours.includes(m.colour))body.style.setProperty('--nb-ink',markInk(m));
       if(markColours.includes(m.colour))body.title=colourLabel(m.colour);
     }
     const href=destination(r);
@@ -518,19 +565,22 @@ window.HazzardCreateNotebook=reader=>{
     const line=el('span','nb-line');line.dir='auto';
     if(highlight){
       const short=!/\s/u.test(m.text.trim());
-      const context=order==='recent'&&!short?{quote:m.text}:r.context||savedContext(m,[m]);
-      if(short)line.classList.add('nb-fragment');
-      const original=r.unplaced?m.text:context.quote||m.text;
-      const quote=el('span','nb-quote-text');
-      let offset=0;
-      for(const at of context.footnotes||[]){
-        quote.append(original.slice(offset,at),el('sup','',original[at]));
-        offset=at+1;
-      }
-      quote.append(original.slice(offset));
-      if(compact(context.left)||compact(context.right))quote.classList.add('nb-selection');
       if(m.number)line.append(el('bdi','nb-number',m.number+'. '));
-      line.append(context.left||'',quote,context.right||'');
+      if(peers?.length){
+        line.classList.add('nb-fragment');
+        const c=r.context,text=c.left+c.quote+c.right;
+        let end=0;
+        for(const peer of peers){
+          const piece=peer.context;
+          line.append(text.slice(end,piece.left.length),quoted(peer,piece,peer===r,true));
+          end=piece.left.length+piece.quote.length;
+        }
+        line.append(text.slice(end));
+      }else{
+        const context=peers||r.unplaced||order==='recent'&&!short?{quote:m.text}:r.context||savedContext(m,[m]);
+        if(short)line.classList.add('nb-fragment');
+        line.append(context.left||'',quoted(r,context,true,compact(context.left)||compact(context.right)),context.right||'');
+      }
     }else{
       line.append(el('span','nb-quote-text',clean(r.title)));
     }
@@ -549,11 +599,13 @@ window.HazzardCreateNotebook=reader=>{
   }
   function appendRows(parent,records){
     const list=el('ul','nb-list');
-    for(const record of records)list.append(row(record));
+    const display=sentenceGroups(records);
+    for(const record of records)list.append(row(record,display.get(record)));
     parent.append(list);
   }
   // Both orders use the same chapter/view/section sequence. Stable ties and
   // undated marks therefore retain the order of the book, even across views.
+  const sourcePosition=r=>r.start??r.context?.start??r.item.at??0;
   function chapterSections(records){
     const buckets=new Map(),older=[];
     for(const r of records){
@@ -572,7 +624,7 @@ window.HazzardCreateNotebook=reader=>{
       const sections=[...parts.values()];
       const offset=s=>Math.min(...s.items.map(r=>r.start??Infinity));
       if(view!=='Questions')sections.sort((a,b)=>offset(a)-offset(b));
-      for(const s of sections)s.items.sort((x,y)=>x.item.number&&y.item.number?Number(x.item.number)-Number(y.item.number):(x.start??0)-(y.start??0));
+      for(const s of sections)s.items.sort((a,b)=>sourcePosition(a)-sourcePosition(b));
       groups.push({view,sections});
     }
     return {groups,older};
@@ -609,8 +661,9 @@ window.HazzardCreateNotebook=reader=>{
   // the chapter wrappers have no box and the rows share one reading order.
   function recentRows(box,records,ranks){
     const {groups,older}=chapterSections(records),list=el('ul','nb-list');
+    const display=sentenceGroups(records.slice().sort((a,b)=>ranks.get(a).position-ranks.get(b).position));
     const append=r=>{
-      const li=row(r);
+      const li=row(r,display.get(r));
       const {position,chapterHeading}=ranks.get(r);
       li.style.order=position;
       if(r.unplaced){
@@ -665,9 +718,10 @@ window.HazzardCreateNotebook=reader=>{
       if(!ranks)box.append(el('p','nb-loading','Opening…'));
       ready=prepare(model,records).then(()=>{
         if(turn!==drawId||!box.isConnected)return;
-        if(ranks)recentRows(box,records,ranks);
-        else fillChapter(box,records,opened,searching);
-        if(history.state?.notebookRow)restoreNotebookRow();
+        if(!ranks){
+          fillChapter(box,records,opened,searching);
+          if(history.state?.notebookRow)restoreNotebookRow();
+        }
       }).catch(error=>{
         ready=null;
         if(turn!==drawId||!box.isConnected)return;
@@ -699,28 +753,30 @@ window.HazzardCreateNotebook=reader=>{
     syncBookmark();
   }
   function recentOrder(views){
-    // Use creation time, never a later change of colour, number or note.
-    const records=views.flatMap(view=>{
+    // Find list boundaries in reading order before sorting by recency.
+    // A restarted number begins a different list, even under the same heading.
+    const entries=[],series=new Map();
+    for(const view of views){
       const {groups,older}=chapterSections(view.records);
-      return [...groups.flatMap(({sections})=>sections.flatMap(section=>section.items)),...older];
-    });
-    const date=({item})=>Number.isFinite(item.at)&&item.at>0?item.at:0;
-    records.sort((a,b)=>date(b)-date(a));
-    // Numbered marks in one section keep their sequence at the most recent
-    // position of the run. Unnumbered marks retain creation-time order.
-    const runs=new Map();
-    for(const record of records){
-      if(!record.item.number||record.unplaced)continue;
-      const key=[record.ch,record.qid||record.heading||''].join(' ');
-      if(!runs.has(key))runs.set(key,[]);
-      runs.get(key).push(record);
+      for(const group of groups)for(const section of group.sections){
+        let run=[];
+        for(const r of section.items){
+          entries.push(r);
+          if(!r.item.number)continue;
+          if(run.length&&Number(r.item.number)<=Number(run.at(-1).item.number))run=[];
+          run.push(r);series.set(r,run);
+        }
+      }
+      entries.push(...older);
     }
-    for(const run of runs.values()){
-      if(run.length<2)continue;
-      const members=new Set(run),at=records.findIndex(r=>members.has(r));
-      const ordered=run.slice().sort((a,b)=>Number(a.item.number)-Number(b.item.number));
-      records.splice(at,0,...ordered);
-      for(let i=records.length-1;i>=at+ordered.length;i--)if(members.has(records[i]))records.splice(i,1);
+    const date=({item})=>Number.isFinite(item.at)&&item.at>0?item.at:0;
+    entries.sort((a,b)=>date(b)-date(a));
+    // A complete list takes the place of its newest mark.
+    const records=[],placed=new Set();
+    for(const r of entries){
+      const run=series.get(r);
+      if(!run)records.push(r);
+      else if(!placed.has(run)){placed.add(run);records.push(...run);}
     }
     return new Map(records.map((record,position)=>[record,{
       position,chapterHeading:position===0||record.group!==records[position-1].group
@@ -790,6 +846,11 @@ window.HazzardCreateNotebook=reader=>{
     try{
       await Promise.all(boxes.map(b=>b.fill()));
       if(turn!==drawId)return;
+      if(ranks){
+        // Resolving marks supplied the actual paragraph and sentence offsets.
+        const ready=recentOrder(visible);
+        boxes.forEach(({box},i)=>recentRows(box,visible[i].records,ready));
+      }
       HazzardScreenResume.restoreSurface(pane,ranks?{scrollTop:surface.scrollTop}:surface);
       restoreNotebookRow();
       viewport();

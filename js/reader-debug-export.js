@@ -527,7 +527,11 @@
       for(const item of items){
         const td=tr.insertCell();
         if(items.length===1)td.colSpan=3;
-        td.textContent=item;
+        if(Array.isArray(item)){
+          for(const text of item){
+            const line=document.createElement('div');line.textContent=text;td.append(line);
+          }
+        }else td.textContent=item;
       }
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
@@ -554,7 +558,7 @@
     if(usage?.recordedSince)row('Recording began',usage.recordedSince.split('-').reverse().join('.'));
     if(result?.firstByHour){
       const hours=entries(result.firstByHour).sort(([a],[b])=>+a-+b);
-      if(hours.length)row('First tries by hour',hours.map(([h,x])=>h+':00 · '+x.right+'/'+(x.right+x.wrong)).join('  '));
+      if(hours.length)row('First tries by hour',hours.map(([h,x])=>h+':00 · '+x.right+'/'+(x.right+x.wrong)));
     }
     if(result?.justRead)row('Past questions just read',result.justRead+' first tries shown separately');
     for(const item of usage?.lastSeven?.byTopic.filter(r=>r.open).slice(0,3)||[]){

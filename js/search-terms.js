@@ -482,7 +482,11 @@ window.HazzardSearchTerms = (() => {
     const label=best.entry.displayName;
     const certain=best.score>=1000;
     // Never display a misspelt word as an alias of the suggested medicine.
-    return {id:best.entry.id,label:certain&&normalize(label)!==normalize(name)?label+' ('+name+')':label,guessed:!certain};
+    const printed=(best.entry.aliases||[]).find(alias=>normalize(alias)===normalize(name));
+    // Registration names often come in capitals. Preserve mixed case and
+    // short abbreviations, and use the registered spelling for the brand.
+    const alias=printed?.replace(/\b[A-Z]{4,}\b/g,word=>word[0]+word.slice(1).toLowerCase())||name;
+    return {id:best.entry.id,label:certain&&normalize(label)!==normalize(name)?label+' ('+alias+')':label,guessed:!certain};
   }
 
   // A term to find in a text: as whole words; with the rest of its word when it is a beginning; a listed Hebrew name also
