@@ -1009,10 +1009,14 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       // Review prose sometimes names a choice in a sentence instead of supplying separate option rows.
       // Keep the original sequence and highlight region. A comparison mentioning two choices has no single key.
       const proseOnly=!q.optionRationales&&order.every((n,i)=>n===i);
+      // The opening states the decision in bold; the reasons that follow it stand in short paragraphs, with their own
+      // emphasis (docs/QUESTION_STANDARD.md, Opening and option explanations). A printed review question stays as printed.
+      const reasons=!!lead&&!/^pq-/.test(q.id||'')&&lead.matches?.('strong,b')&&concept.textContent.trim().length>[...concept.querySelectorAll('.answer-lead')].map(p=>p.textContent).join('').trim().length;
+      concept.classList.toggle('with-reasons',reasons);
       const breaks=[];let start=0;
       for(const [i,{index,segment}] of sentences.entries()){
         const named=proseOnly&&segment.match(/^(?:Option|Choice) ([A-J])\b/u);
-        if(!i||(!named&&i-start<3))continue;
+        if(!i||(!named&&i-start<(reasons?2:3)))continue;
         start=i;
         const single=named&&!/\b(?:option|choice)s?\s+[A-J]\b/iu.test(segment.slice(named[0].length));
         breaks.push({index,named:single?named:null});

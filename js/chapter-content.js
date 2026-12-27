@@ -284,7 +284,7 @@ function layOutReadableBlocks(root,{book=false}={}){
   const selector='p,li,.cell-value,.cell-line,.mcq-option-rationale,.study-current-practice,.mistake-trap,.reader-guidance,.table-shared-text';
   const excluded='[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former,.source-aside,.mcq-stem,.mcq-options,.chapter-sources,.reading-sources,.read-exam-source,summary,figure,.study-source-note,.meta';
   for(const block of root.querySelectorAll(selector)){
-    if(block.closest(excluded)||block.textContent.length<35||block.querySelector('img,svg'))continue;
+    if(block.closest(excluded)||block.textContent.length<35||[...block.querySelectorAll('img,svg')].some(icon=>!icon.closest('.trap-label')))continue;
     const pieces=[],walker=proseWalker(block);let text='';
     while(walker.nextNode()){
       const node=walker.currentNode;if(node.parentElement.closest('[data-reader-metadata],[hidden],.reading-source-former,.reading-tested-former,.source-aside'))continue;
@@ -314,10 +314,12 @@ function layOutReadableBlocks(root,{book=false}={}){
         if(at&&!edges.has(at)&&text.slice(0,at).trim()&&safe(at)){edges.add(at);cuts.set(at,'paragraph');}
       }
     }
+    // The reason of a choice and the Exam trap are read one thought at a time.
+    const answer=!!block.closest('.mcq-explanation')&&block.matches('.mcq-option-rationale,.mistake-trap');
     const bounds=[...edges].sort((a,b)=>a-b),lines=readableLineCount(block);
     for(let i=1;i<bounds.length;i++){
       const start=bounds[i-1],end=bounds[i];
-      for(const at of readableCuts(text.slice(start,end),lines,book?12:8,book,at=>safe(start+at)))if(!cuts.has(start+at))cuts.set(start+at,'paragraph');
+      for(const at of readableCuts(text.slice(start,end),lines,book?12:answer?4:8,book,at=>safe(start+at)))if(!cuts.has(start+at))cuts.set(start+at,'paragraph');
     }
     for(const [at,kind] of [...cuts].sort((a,b)=>b[0]-a[0]))insertReadableBreak(block,pieces,at,kind);
   }
