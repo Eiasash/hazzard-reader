@@ -60,7 +60,7 @@ In **hospitalized patients**, admissions for rheumatic issues reflect acute infl
 | **Tendon rupture / tendinitis** | Quinolones, glucocorticoids, statins, isotretinoin, aromatase inhibitors |
 | **Osteonecrosis / atypical fractures; osteopenia** | Osteonecrosis/atypical fractures: glucocorticoids, alcohol, radiation, bisphosphonates. Osteopenia: glucocorticoids, chronic heparin, phenytoin, aromatase inhibitors, antiandrogens, thiazolidinediones |
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Aspirin</strong> triggers <strong>gout</strong>, not systemic or subacute lupus. <strong>ACE inhibitors</strong> appear under both systemic and subacute drug-induced lupus, whereas <strong>proton pump inhibitors</strong> and <strong>HCTZ</strong> are listed specifically under drug-induced subacute lupus (Table 382-2, p. 2940).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Aspirin</strong> triggers <strong>gout</strong>, not systemic or subacute lupus. <strong>ACE inhibitors</strong> appear under both systemic and subacute drug-induced lupus, whereas <strong>proton pump inhibitors</strong> and <strong>HCTZ</strong> are listed under drug-induced subacute lupus<span class="study-source-link"> (Table 382-2, p. 2940)</span>. The lupus chapter links both of them, and NSAIDs, to systemic drug-induced lupus as well<span class="study-source-link"> (Harrison 22e, p. 2835)</span>.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 382, pp. 2940–2941; Table 382-2.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a71b7ae51235fd1aa80e4961">Asked 1x · 2024</a></p>
