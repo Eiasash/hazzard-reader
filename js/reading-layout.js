@@ -1606,37 +1606,6 @@ window.HazzardReading = (() => {
     edge.after(note);
     if(originalParent?.matches('p,.note')&&!clean(originalParent.innerText)&&!originalParent.querySelector('[id],[data-marked]'))originalParent.hidden=true;
   }
-  // List short excerpts only when the whole group is present verbatim
-  // in its own paragraph. The registered sentences below never move.
-  function readingLists(copy){
-    const groups=copy._readingMaterial?.excerpts?.[copy.dataset.chapterId];
-    if(!groups)return;
-    for(const paragraph of copy.querySelectorAll('p')){
-      if(paragraph.closest('table,li,[data-reader-metadata],.reading-excerpts')||
-          paragraph.previousElementSibling?.matches('.reading-excerpts'))continue;
-      let prose=paragraph;
-      if(paragraph.querySelector('[data-reader-metadata]')){
-        prose=paragraph.cloneNode(true);
-        for(const extra of prose.querySelectorAll('[data-reader-metadata]'))extra.remove();
-      }
-      const source=clean(prose.textContent);
-      for(const [opening,heading,rows] of groups){
-        if(!source.includes(opening)||!source.includes(heading)||!rows.flat().every(part=>source.includes(part)))continue;
-        const box=meta('div','reading-excerpts'),list=document.createElement('ol');
-        box.dir=paragraph.dir||'ltr';
-        if(paragraph.hasAttribute('data-reading-full-only'))box.dataset.readingFullOnly='';
-        if(heading)box.append(meta('strong','',heading[0].toUpperCase()+heading.slice(1)));
-        for(const [label,...parts] of rows){
-          const item=document.createElement('li');
-          const title=label[0].toUpperCase()+label.slice(1);
-          if(parts.length)item.append(meta('strong','',title),' · '+parts.join(', '));
-          else item.textContent=title;
-          list.append(item);
-        }
-        box.append(list);paragraph.before(box);break;
-      }
-    }
-  }
   async function compose(copy,ch){
     openReadingSections(copy);
     applyDoseCorrections(copy);
@@ -1656,7 +1625,6 @@ window.HazzardReading = (() => {
     const book=copy.hasAttribute('data-reading-book');
     const source=copy.querySelector(':scope > .chapter-sources');
     if(book){bookNotes(copy);placeBookMedia(copy,ch);placeOpenCorrections(copy,ch);}
-    readingLists(copy);
     for(const grid of copy.querySelectorAll('.reading-definition-grid')){
       const block=grid.closest('.reading-table-frame');
       let head=block.previousElementSibling;
