@@ -231,10 +231,12 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 
 | Stage | What it is | Treatment |
 |---|---|---|
-| **Early (0–A)** | One tumor, or up to 3 nodules of 3 cm or less, without symptoms | **Child–Pugh A without portal hypertension:** resection.<br>**Otherwise:** ablation, or transplantation if he is fit for it. |
+| **Early (0–A)** | One tumor, or up to 3 nodules of 3 cm or less, without symptoms | Resection, transplantation, or ablation |
 | **Intermediate (B)** | Several nodules, only in the liver, without symptoms | TACE, if liver function is preserved |
 | **Advanced (C)** | Cancer symptoms, vascular invasion, or spread | Systemic therapy |
-| **End stage (D)** | Child–Pugh C without a chance of transplantation, or severe symptoms | Best supportive care |
+| **End stage (D)** | Child–Pugh C or severe symptoms | Best supportive care |
+
+**In an early tumor the liver decides:** resection only with Child–Pugh A and no portal hypertension. Otherwise ablation, or transplantation if he is fit for it, also with Child–Pugh C.
 
 ### Small tumor in a frail patient
 
@@ -352,7 +354,7 @@ At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. F
 | Adjuvant chemotherapy for colon cancer | Stage III, if oxaliplatin is given: for most, 3 months of it with capecitabine is enough.<br>In older adults it added no survival, and its neuropathy may increase falls. | <span class="study-source-link"><a href="?chapter=92#p1441">p. 1441</a>, André et al., 2020</span> |
 | Bevacizumab and arterial clots | At 65 or older: 7.1% versus 2.3%.<br>With a prior thrombosis: 17.9%. | <span class="study-source-link"><a href="?chapter=92#p1444">p. 1444</a></span> |
 | Olaparib in pancreatic cancer | Metastatic, germline BRCA, controlled by at least 16 weeks of platinum: 300 mg twice daily. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
-| Anal chemoradiation | Women aged 65 or older can face a threefold risk of pelvic fracture. | <span class="study-source-link"><a href="?chapter=92#p1450">p. 1450</a></span> |
+| Anal chemoradiation | Women aged 65 or older can face a threefold risk of pelvic fracture. | <span class="study-source-link"><a href="?chapter=92#p1451">p. 1451</a></span> |
 | Age at colorectal cancer diagnosis | Median 68 in men and 72 in women.<br>Nearly one-third are 80 or older. | <span class="study-source-link"><a href="?chapter=92#p1435">p. 1435</a></span> · <span class="exam-chip">2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a>; Harrison 22e p. 642 (Barrett progression); André et al. NEJM 2020; Kawaguchi et al. JCO 2025</p>
