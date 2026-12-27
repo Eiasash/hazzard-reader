@@ -19519,7 +19519,7 @@
             "items": [
               "Hormone receptor-positive: endocrine first, an aromatase inhibitor plus a CDK4/6 inhibitor, unless there is a visceral crisis. Bisphosphonate or denosumab for bone.",
               "Chemotherapy is for endocrine-refractory or triple-negative disease, or a visceral crisis. Do not withhold it for age alone.",
-              "Sequential single agents work as well as combinations. Methotrexate, carboplatin and cisplatin need renal dosing."
+              "Outside a visceral crisis, single agents in sequence work as well as combinations. Methotrexate, carboplatin and cisplatin need renal dosing."
             ]
           }
         ],
@@ -19583,7 +19583,7 @@
             "title": "",
             "items": [
               "Preventive tamoxifen or aromatase inhibitors halve the incidence without a survival gain. They are only for high-risk women with years ahead.",
-              "History and exam find over 75% of metastases. Yearly mammogram. No routine labs, tumor markers or scans."
+              "History and exam find over 75% of metastases. Mammogram every 1 to 2 years, while life expectancy is at least 5 to 10 years. No routine labs, tumor markers or scans."
             ]
           }
         ],
@@ -20733,7 +20733,7 @@
           {
             "title": "",
             "items": [
-              "Symptomatic anemia with a raised creatinine is renal anemia: advise erythropoietin. Asked in 2024.",
+              "Symptomatic anemia with normal-sized cells, a high ferritin and a raised creatinine: the exam answer is renal anemia and erythropoietin. First make sure that the kidney disease is chronic. Asked in 2024.",
               "Stable chronic kidney disease with mild anemia needs no drug treatment at this stage. Asked in 2022.",
               "Transfusion treats acute symptomatic anemia best, but individualize it."
             ]
