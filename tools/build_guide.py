@@ -176,15 +176,12 @@ def steps(page, url):
 
     go('?chapter=bank&q=mcq-811bbe2e4f19b983c1f44c2d')
     page.locator('.mcq-explanation').wait_for()
-    source=page.locator('.answer-sources').last
-    if not source.evaluate('e=>e.open'):
-        source.locator('summary').click()
-    ref=source.locator('a.mcq-ref-page').last
-    ref.wait_for()
-    centre(source)
-    yield ('Check it in the book',
-           'Open Sources under the explanation and tap the page. The sentence that gives the answer is marked. Back to question brings you back.',
-           (58,119), [ref])
+    link=page.locator('.answer-study-link:visible').last
+    link.wait_for()
+    centre(link)
+    yield ('Read more about the answer',
+           'Under the explanation, tap Read the summary. It opens the page at the sentence that answers the question. Back to question brings you back. For the book itself, open Sources just below and tap the page.',
+           (60,300), [link])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
     control('#mcqViewport [data-review-later]').wait_for()
@@ -217,13 +214,13 @@ def steps(page, url):
            'Revision is the short version for the days before the exam. Summary explains the chapter. Book is the full text, page by page. Questions holds everything the exams asked about it. Sections, at the bottom, lists the headings.',
            310, [(page.locator('#chapterHeader .chapter-switch a',has_text='Summary').first,'above')])
 
-    go('?chapter=75s&focus=full')
-    practice=control('#copy .study-current-practice')
-    practice.wait_for()
-    centre(practice)
+    go('?chapter=105s&focus=full')
+    now=page.locator('#copy p:visible',has_text='Take blood cultures only in hospital').locator('strong,b').first
+    now.wait_for()
+    centre(now)
     yield ('What has changed since the book',
-           'The exam asks what the book says. Where practice has moved on, a yellow box gives both: the answer for the exam, and what is done now.',
-           (70,150), [(practice.locator('.hook-heading').first,'above-right')])
+           'The exam asks what the book says. Where practice has moved on, the page gives both. Exam is the answer for the paper. Now is what is done today.',
+           (120,100), [(now,'above')])
 
     go('?chapter=58s&focus=revision')
     frame=control('#study-key-numbers .reading-table-frame')
@@ -268,7 +265,7 @@ def steps(page, url):
     page.locator('#chapterResults .search-source').first.wait_for()
     page.wait_for_function("()=>{const status=document.querySelector('#chapterSearchStatus');return status.textContent.includes('matches')&&!status.textContent.includes('Searching')}")
     yield ('Search',
-           'In Chapters, search in Hebrew or English. Try a symptom with a condition, such as hallucinations in Parkinson disease. Or compare two, such as delirium vs dementia. You can also use CAM or a medicine brand such as Clexane. Tap a result to open the passage.',
+           'In Chapters, search in Hebrew or English. Try a symptom with a condition, such as hallucinations in Parkinson disease. Or compare two, such as delirium vs dementia. You can also use CAM, a medicine brand such as Clexane, or a number such as ferritin 75. Tap a result to open the passage.',
            420, [control('#chapterSearch')])
 
     go('?practice=1')
@@ -280,7 +277,7 @@ def steps(page, url):
     save=control('#backupNotebook')
     centre(save)
     yield ('Back up your work',
-           'In Settings, open Backup and tap Save file. The file contains your answers, notes, highlights and diagnostics. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept. Diagnostics stay on the original device when you restore.',
+           'In Settings, open Backup and tap Save file. The file contains your answers, notes and highlights, and a report of your study time. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept. The report stays with the old device.',
            228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):
