@@ -59,7 +59,7 @@ window.HazzardSimulation = (() => {
     if(attempted.size)HazzardMCQ.gradesSaved(answers,()=>{
       const byId=new Map(list?.map(q=>[q.id,q]));
       return {kind:'paper',grades:(s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id)))
-        .map(({id,entry})=>[byId.get(HazzardMCQ.currentId(id)),entry[2],entry[1]])};
+        .map(({id,entry})=>[byId.get(HazzardMCQ.currentId(id)),entry,s.answers[id]])};
     });
     return v;
   }

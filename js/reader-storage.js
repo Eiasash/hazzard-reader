@@ -1224,6 +1224,8 @@ window.HazzardStorage = (() => {
     gradeBases=previous.slice(-GRADE_HISTORY);
     invalidateStudyValues();
     status.restored+=written.length;
+    const count=raw=>Object.values(JSON.parse(raw).items).reduce((n,list)=>n+list.filter(e=>e[4]==='answer'&&!e[5]).length,0);
+    status.answersRecovered=Math.max(0,count(after[1])-count(local[1]));
   }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row

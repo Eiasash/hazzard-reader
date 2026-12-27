@@ -960,7 +960,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           for(const [id,state] of Object.entries(grades))answers.set(id,state);
           if(Object.keys(grades).length)HazzardMCQ.gradesSaved(grades,()=>({kind:'test',grades:Object.entries(attempts.items).map(([id,[entry]])=>{
             const q=byId.get(id);
-            return [q,entry[2],entry[1]];
+            return [q,entry,grades[id]?.selected];
           })}));
           dispatchEvent(new Event('hazzard-review-change'));
         }
@@ -2220,8 +2220,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(isCorrect)todayMisses.delete(q.id);else todayMisses.set(q.id,at);
           persistTodaySession();
         }
-        if(log?.entry.length===10)window.HazzardDebug?.study?.trackAttempt(q.id,eventId);
-        HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null});
+        if(log)window.HazzardDebug?.study?.trackAttempt(q.id,eventId,nextState.selected);
+        HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null,outcome:isCorrect?'right':'wrong'});
         const y=host.scrollTop;render('answer');host.scrollTop=y;
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
       }

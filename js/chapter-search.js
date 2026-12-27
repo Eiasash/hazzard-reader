@@ -699,7 +699,7 @@ async function searchChapters(groups,trial){
   const result=only?'Only: '+HazzardSearchTerms.isolate(only)+' · '+count:
     layout?HazzardSearchTerms.countFor(count,layout):!whole.length&&rows.length?'No exact matches - showing partial matches':count;
   status.textContent=chapterOnly?result:HazzardSearchTerms.resultLine(result,problems);
-  window.HazzardDebug?.study?.matches(input,rows.length|| (problems.length?null:0));
+  window.HazzardDebug?.study?.matches(input,rows.length|| (problems.length?null:0),!whole.length||!!only);
   return true;
 }
 // The reader is about to type: the shared search terms and the medicines' names are read beside the first letters.

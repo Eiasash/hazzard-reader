@@ -14,8 +14,7 @@
   const keep=(list,item,max=30)=>{list.push(item);if(list.length>max)list.shift();return item};
   const stamp=()=>new Date().toISOString();
   function usageObserver(u){
-    // These observers may fail independently of the study action. A render supplies
-    // a live question reference. Neither that nor its token enters a day row.
+    // Recording remains independent of the study action. Only the user's manual file includes this activity.
     const safe=fn=>(...args)=>{try{return fn(...args)}catch{}};
     const one=selector=>document.querySelector(selector);
     const byId=id=>document.getElementById(id);
@@ -59,7 +58,10 @@
       const bottom=Math.min(innerHeight,host.getBoundingClientRect().bottom,
         one('#appTabs')?.getBoundingClientRect().top||innerHeight,
         view.read?innerHeight:host.querySelector(':scope>.mcq-actions')?.getBoundingClientRect().top||innerHeight);
-      if(view.phase==='explanation')u.exposure(r.height>0&&r.top<bottom&&r.bottom>0);
+      if(view.phase==='explanation'){
+        const strip=host.querySelector('.answer-strip')||one('.answer-strip');
+        u.exposure(!!strip?.getClientRects().length||r.height>0&&r.top<bottom&&r.bottom>0);
+      }
       if(r.height>0&&r.top<bottom&&r.bottom>0)u.quarter(Math.min(4,Math.ceil(4*(bottom-r.top)/r.height)));
     });
     // Read geometry only once a scroll settles, never inside the scroll event.
@@ -69,6 +71,9 @@
     }
     function screen(name,meta={}){
       view=meta;u.screen(name,meta);
+      exposed.disconnect();
+      const root=one(meta.read?'#copy':'#mcqViewport');
+      if(root&&(meta.read||meta.q))for(const el of root.querySelectorAll(selector))if(!visibleControls.has(el))exposed.observe(el);
       scroll();
     }
     const inspect=safe(()=>{
@@ -123,6 +128,16 @@
       }
       screen(routes[route]||kinds[k]||'Unknown');
     });
+    const selector='.answer-sources>summary,details:not(.answer-sources)>summary,.reading-more-rows button';
+    const visibleControls=new WeakSet();
+    function revealKey(el){
+      return el.closest('.answer-sources')?'Sources':el.closest('.reading-more-rows')?'Rows':'Fold';
+    }
+    const exposed=new IntersectionObserver(entries=>{
+      for(const hit of entries)if(hit.isIntersecting&&!document.hidden&&!visibleControls.has(hit.target)){
+        visibleControls.add(hit.target);u.disclosure(revealKey(hit.target),'shown');
+      }
+    });
     function refresh(){
       if(painting)return;
       painting=requestAnimationFrame(()=>{painting=0;inspect()});
@@ -136,10 +151,12 @@
       const detail=make();
       if(detail.kind==='paper'||detail.kind==='test'){
         const totals=new Map();
-        for(const [q,first,result] of detail.grades){
-          const key=source(q?.kind||'past',q?.source==='harrison-rq'),t=totals.get(key)||[0,0,0];
-          if(q)u.gradedTopic(q,!first?null:result==='c'?'right':result==='w'?'wrong':null);
-          t[0]++;
+        for(const [q,entry,choice] of detail.grades){
+          const [,result,first,token]=entry;
+          if(q)u.step('answer',q.id,token,choice,first,result);
+          const key=source(q?.kind||'past',q?.source==='harrison-rq'),t=totals.get(key)||[0,0,0,0,0];
+          if(q)u.gradedTopic(q,result==='c'?'right':result==='w'?'wrong':null,!first);
+          t[0]++;if(result==='c')t[3]++;else if(result==='w')t[4]++;
           if(first&&result==='c')t[1]++;
           if(first&&result==='w')t[2]++;
           totals.set(key,t);
@@ -165,12 +182,14 @@
     function hit(el){
       const box=boxes.find(b=>el.matches(b[2]))?.[1];
       if(!box)return;
-      if(search?.box===box)commit(false);
-      u.hit(box);
+      if(search?.box===box)commit(search.empty===true);
+      const url=el.href?new URL(el.href,location.href):null;
+      const chapter=url?.searchParams.get('chapter')||el.closest('.drug-entry')?.id;
+      u.hit(box,chapter||box);
     }
-    function matches(input,count){
+    function matches(input,count,partial=false){
       if(!search||search.input!==input)return;
-      search.empty=count===null?null:count===0;
+      search.empty=count===null?null:partial||count===0;
       if(search.waited)commit();
     }
     function typed({target:input,isTrusted}){
@@ -181,7 +200,7 @@
       if(search)clearTimeout(search.timer);
       const length=input.value.length;
       if(!length){if(search)commit();refresh();return;}
-      if(!search){u.startSearch(box);refresh();}
+      if(!search){u.startSearch(box,input.value);refresh();}
       search={input,box,length,text:input.value};
       search.timer=setTimeout(safe(()=>{
         search.waited=true;
@@ -206,8 +225,7 @@
       if(action==='add')u.count('mark');
       if(action==='note'&&view.read)u.count('note');
       if(action==='bookmark'&&view.read)u.count('bookmark');
-      const words=action==='add'?item?.text?.match(/\S+/gu)?.length:null;
-      u.mark({h:section(node),...place,c:item?.colour,words,[action]:1});
+      u.mark({h:section(node),...place,c:item?.colour,[action]:1});
     }
     // Undo, an erase stroke and a merge report after the old DOM ranges have
     // disappeared. Remember only their printed location in this page, never
@@ -275,6 +293,7 @@
     function note(item,id){mark('note',item,null,markPlace(id))}
     function tap(el,name){
       if(!el)return;
+      if(el.matches(selector)&&(!el.matches('summary')||!el.parentElement.open))u.disclosure(revealKey(el),'opened');
       // Capture pre-existing marks too, before the reader deletes or edits one.
       if(view.read&&el.id==='markDelete')markPlace(one('#highlightEditor select')?.value);
       if(el.matches('summary')&&!el.parentElement.open){
@@ -318,7 +337,7 @@
     document.addEventListener('close',e=>{if(e.target.matches('dialog:not(#panel)'))refresh()},true);
     document.addEventListener('visibilitychange',safe(()=>{if(document.hidden)commit();else refresh()}));
     addEventListener('popstate',refresh);
-    addEventListener('hazzard-answers-saved',safe(({detail})=>{if(detail&&Object.hasOwn(detail,'first'))u.answer(detail.first)}));
+    addEventListener('hazzard-answers-saved',safe(({detail})=>{if(detail&&Object.hasOwn(detail,'first'))u.answer(detail.first,detail.outcome)}));
     addEventListener('hazzard-flashcards-change',refresh);
     addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
     return {refresh,answerClock:safe(u.answerClock),trackAttempt:safe(u.trackAttempt),tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
@@ -482,19 +501,37 @@
     let at=performance.now(),wall=Date.now(),last=at,writeAt=at,studyTime=0;
     let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
     const searches=new Map();
-    // Only this live view knows the attempt ID. Usage receives totals only.
+    // Only the owner's manual file carries study history. Never put identifiers or
+    // search strings into the error log, error frames or update receipts.
     let frameAttempts=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
-    let sitting=0,taps=0,started=false,graded=null,answeredAt=-Infinity;
+    let sitting=0,taps=0,started=false,answeredAt=-Infinity;
     function answerClock(q){
       tick();
       if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
-    function trackAttempt(id,token){attempt={id,token,opened:false,ms:0};watching=false;}
+    const step=(event,...fields)=>{
+      const path=row().path||=[];
+      if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
+      path.push([Date.now(),event,...fields]);
+    };
+    let newAnswer;
+    function trackAttempt(id,token,choice){newAnswer={id,token,choice};}
+    function resumeAttempt(id,token){
+      const list=window.HazzardMCQ?.historyItems()?.[id];
+      const prior=list?.findLast(e=>!e[5]&&e[4]==='answer'&&(!token||e[3]===token));
+      return prior?.length===10?{id,token:prior[3],ms:(prior[7]||0)*1000,opened:prior[9]===1}:null;
+    }
     function saveExposure(){
       if(!attempt)return;
-      window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,Math.round(attempt.ms/1000),attempt.opened);
+      const seconds=Math.round(attempt.ms/1000);
+      // A closing page can lose the async notebook write. Its final reading
+      // stays in the same usage transaction as the visit, with the same clock.
+      if(attempt.last===seconds&&attempt.sent===attempt.opened)return;
+      attempt.last=seconds;attempt.sent=attempt.opened;
+      step('reason',attempt.id,attempt.token,seconds,attempt.opened);
+      window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,seconds,attempt.opened);
     }
     function firstStudy(delay=sitting){
       if(!part||started)return;
@@ -540,16 +577,10 @@
         if(title)inc(bucket(reading(),'h',title),'exit');
       }
       if(arrival&&arrival.name===name)closeArrival();
-      if(meta.phase&&visit.ms<=3000)inc(o,'b');
+      if((meta.read&&!meta.read.endsWith('/Questions')||meta.q)&&visit.ms<=3000)inc(o,'b');
       from=name;visit=null;
     }
     function endPhase(){
-      if(meta.phase==='explanation'&&meta.kind&&phaseTime>0){
-        const q=questions();
-        bump(q,'e',phaseTime);
-        if(graded)bump(q,graded==='right'?'er':'ew',phaseTime);
-        if(depth)inc(q.p||={},depth);
-      }
       if(meta.phase==='explanation'){
         saveExposure();attempt=null;watching=false;
       }
@@ -558,9 +589,12 @@
     function charge(ms){
       if(ms<=0||!visit||!part)return;
       inc(screenRow(),'t',ms);
+      inc(row().time||={},meta.q?'questions':meta.read&&!meta.read.endsWith('/Questions')?'reading':'around',ms);
+      if(!online)inc(row(),'offline',ms);
       if(meta.read){
         inc(reading(),'t',ms);
-        for(const {title,share} of focus)inc(bucket(reading(),'h',title),'t',ms*share);
+        const sectionMs=Math.min(ms,Math.max(0,last+20000-at));
+        for(const {title,share} of focus)if(sectionMs)inc(bucket(reading(),'h',title),'t',sectionMs*share);
       }else if(meta.q){
         inc(questionTab(meta.q),'t',ms);
         inc(subject(meta.q),meta.phase==='explanation'?'e':'t',ms);
@@ -568,7 +602,7 @@
       sitting+=ms;
       if(meta.read&&!meta.read.endsWith('/Questions')){
         if(!visit.studied&&visit.ms+ms>=readyToRead){
-          visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
+          step('read',meta.read,heading());visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
           part.i[7]+=visit.ms;
         }
         if(visit.studied)part.i[7]+=ms;
@@ -577,9 +611,19 @@
       if(arrival&&studyTime+ms-arrival.at>=readyToRead){inc(bucket(row(),'landings',arrival.kind),'stayed');arrival=null;}
       visit.ms+=ms;studyTime+=ms;phaseTime+=ms;part.i[1]+=ms;
     }
+    let online=navigator.onLine,checkpoint;
+    const attention=()=>meta.q||table?3*minute:minute;
+    function schedule(){
+      if(checkpoint||!active||document.hidden||at-last>=attention())return;
+      checkpoint=setTimeout(()=>{
+        checkpoint=null;
+        if(!active||document.hidden)return;
+        tick();saveExposure();flush();schedule();
+      },10000);
+    }
     function tick(input=false){
       const now=performance.now(),stamp=Date.now(),elapsed=now-at;
-      const ms=active?Math.max(0,Math.min(elapsed,last+minute-at)):0;
+      const ms=active?Math.max(0,Math.min(elapsed,last+attention()-at)):0;
       // A changed clock must never extend a visit. Split real activity at the Jerusalem study-day boundary.
       if(Math.floor(stamp/minute)!==Math.floor(wall/minute)){
         const next=date(stamp);
@@ -594,7 +638,8 @@
       }
       wall=stamp;at=now;
       if(input)last=now;
-      if(active&&now-last<minute){
+      if(active&&now-last<attention()){
+        schedule();
         start();
         if(part)part.stop=stamp;
       }
@@ -622,23 +667,29 @@
         leave();
       }
       if(meta.read!==info.read)resetSections();
+      if(info.read&&meta.read!==info.read){
+        const query=new URLSearchParams(location.search);
+        if(query.has('studyQ')||query.has('examBack'))step('destination',info.read);
+      }
       if(meta.phase==='explanation'&&info.phase!=='explanation')watching=false;
       if(info.q&&info.token!==meta.token&&active){
         inc(subject(info.q),'n');
         const tab=questionTab(info.q);inc(tab,'n');
         if(info.total>0)tab.p=Math.max(tab.p||0,Math.ceil(4*(info.position+1)/info.total));
       }
-      if(meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind)endPhase();
-      if(info.token!==meta.token)graded=null;
+      const changed=meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind;
+      if(changed)endPhase();
+      if(changed||next!==name)step(info.phase||'screen',next,info.q?.id||'',info.read||'');
       name=next;meta=info;
       // List hides the explanation. Resume the same grade only while that
       // question frame is still alive, without counting time in the sheet.
       if(info.phase==='explanation'&&info.token){
         if(!attempt)attempt=frameAttempts.get(info.token);
-        if(info.event&&attempt?.token!==info.event)trackAttempt(info.q.id,info.event);
+        if(!attempt||info.event&&attempt.token!==info.event)attempt=resumeAttempt(info.q.id,info.event);
+        if(changed)watching=true;
         if(attempt)frameAttempts.set(info.token,attempt);
       }
-      if(at-last<minute)start();
+      if(at-last<attention())start();
     }
     function chosenNow(){
       tick();
@@ -646,12 +697,14 @@
         bump(questions(),'a',phaseTime);chosen=true;
       }
     }
-    function grades(kind,source,n,right,wrong){
+    function grades(kind,source,n,firstRight,firstWrong,right,wrong){
       tick();
       if(!kind||!n)return;
       const q=questions(kind,source);
       firstStudy();if(part)part.i[2]+=n;
       inc(q,'n',n);
+      if(firstRight)inc(q,'firstRight',firstRight);
+      if(firstWrong)inc(q,'firstWrong',firstWrong);
       if(right)inc(q,'right',right);
       if(wrong)inc(q,'wrong',wrong);
     }
@@ -675,12 +728,29 @@
     }
     let focus=[],lastVisible;
     function resetSections(){focus=[];lastVisible=null}
+    const sequences=new Map();
+    function numberRuns(){
+      if(!meta.read)return;
+      const runs=new Map();
+      for(const mark of document.querySelectorAll('#copy [data-mark-key][data-point]')){
+        const p=mark.closest('p,li,td,th');if(p)incRun(p);
+      }
+      function incRun(p){runs.set(p,(runs.get(p)||0)+1);}
+      for(const [p,n] of runs){
+        if(n<3)continue;
+        const place=window.HazzardSections?.headingFor(p)||'Opening';
+        const unit=p.dataset.unit||p.querySelector('[data-unit]')?.dataset.unit;
+        const key=meta.read+'|'+place+'|'+(unit||'');
+        if(sequences.get(key)===n)continue;
+        sequences.set(key,n);step('list',meta.read,place,n,unit);
+      }
+    }
     function sections(){
       if(!meta.read||!active)return;
       const view=window.HazzardSections?.visible();
       if(!view||!view.rows.length)return;
       const {rows,top,bottom}=view;
-      tick();
+      tick();numberRuns();
       const first=Math.max(0,rows.findLastIndex(r=>r.top<=top));
       let end=first;
       const visible=[];
@@ -702,12 +772,12 @@
       focus=visible.map(r=>({title:r.title,share:r.height/height}));
       lastVisible={rows,first,end};
     }
-    function mark({ch,tab,h,topic:tag,c,add,remove,words,note,bookmark}){
+    function mark({ch,tab,h,topic:tag,c,add,remove,note,bookmark}){
       const [id,mode]=meta.read?.split('/')||[];
       const place={ch:ch||id||chapter(meta.q),tab:tab||mode||(meta.q?'Questions':null),
         h:h||focus[0]?.title||null,topic:tag??topic(meta.q),
-        c:['yellow','blue','pink','green','purple'].includes(c)?c:null};
-      const values={add,remove,words,note,bookmark};
+        c:c==='green'?'underline':['yellow','blue','pink','purple'].includes(c)?c:null};
+      const values={add,remove,note,bookmark};
       const list=row().marks||=[];
       let entry=list.find(r=>Object.keys(place).every(k=>place[k]===r[k]));
       if(!entry){entry=place;list.push(entry)}
@@ -716,7 +786,7 @@
     function opened(ch,type,title){
       const list=row().opened||=[];
       ch=ch||meta.read?.split('/')[0]||chapter(meta.q);
-      title=title||null;
+      title=title||(type==='figure'&&meta.q?'Question '+meta.q.id:null);
       const entry=list.find(r=>r.ch===ch&&r.title===title&&r.type===type);
       if(entry)entry.n++;else list.push({ch,type,title,n:1});
       if(type==='table')tableOpen(ch,title);
@@ -763,10 +833,18 @@
     const track={
       answerClock,trackAttempt,mark,opened,sections,gradedTopic,chapter,headingFor:node=>window.HazzardSections?.headingFor(node),
       screen,chosen:chosenNow,grades,
-      answer(outcome){
-        chosenNow();graded=outcome;answeredAt=performance.now();
-        gradedTopic(meta.q,outcome,meta.review);
-        grades(meta.kind,meta.source,1,Number(outcome==='right'),Number(outcome==='wrong'));
+      step,
+      disclosure(key,act){inc(bucket(row(),'disclosures',key),act);},
+      answer(first,outcome=first){
+        chosenNow();answeredAt=performance.now();
+        if(newAnswer){
+          const {id,token,choice}=newAnswer;
+          step('answer',id,token,choice,Number(!!first),outcome==='right'?'c':'w');
+          if(meta.token&&id===meta.q?.id)frameAttempts.set(meta.token,{id,token,ms:0,opened:false});
+          newAnswer=null;
+        }
+        gradedTopic(meta.q,outcome,!first);
+        grades(meta.kind,meta.source,1,Number(first==='right'),Number(first==='wrong'),Number(outcome==='right'),Number(outcome==='wrong'));
       },
       count(key,n=1){
         if(meta.kind)inc(questions(),key,n);
@@ -779,16 +857,23 @@
         if(meta.phase==='explanation'){watching=true;depth=Math.max(depth,n);}
         if(meta.read){const r=reading();r.p=Math.max(r.p||0,n)}
       },
-      startSearch(box){
+      startSearch(box,text){
         tick();lookedAgain();
-        if(searches.get(box)?.done||!searches.has(box))searches.set(box,{start:studyTime});
+        const prev=searches.get(box);
+        const continuation=prev?.text&&!prev.hit&&studyTime-prev.start<minute&&text.trim().startsWith(prev.text);
+        searches.set(box,continuation?{...prev,done:false}:{start:studyTime,key:Date.now()});
       },
       search(box,letters,empty,text){
         tick();
         const s=searches.get(box)||{start:studyTime};
         if(s.done)return;
         const x=bucket(row(),'x',box);
-        inc(x,'n');inc(x,'l',letters);
+        if(s.text){
+          if(s.empty)inc(x,'miss',-1);
+          if(s.empty===null)inc(x,'unknown',-1);
+        }else inc(x,'n');
+        s.text=text.trim().slice(0,300);s.empty=empty;
+        step('search',s.key||Date.now(),box,s.text,empty);
         if(empty===true){
           inc(x,'miss');
           // One word typed with pauses is one search.
@@ -799,11 +884,11 @@
         if(empty===null)inc(x,'unknown');
         s.done=true;searches.set(box,s);
       },
-      hit(box){
+      hit(box,destination){
         tick();
         const s=searches.get(box);if(!s?.done||s.hit)return;
         const x=bucket(row(),'x',box);
-        arrive('search');arrival.pending=true;
+        step('result',s.key,String(destination).slice(0,80));arrive('search');arrival.pending=true;
         inc(x,'hit');inc(x,'t',studyTime-s.start);s.hit=true;
       },
       end(step){if(name)inc(bucket(row(),'end',name),step)}
@@ -814,6 +899,17 @@
     function merge(to,delta,group){
       for(const [k,v] of Object.entries(delta)){
         if(!group&&k==='d')continue;
+        if(!group&&k==='path'){
+          if(!to.d.startsWith('W')){
+            const path=to.path||=[];
+            for(const event of v){
+              if(event[1]==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===event[3])path.pop();
+              path.push(event);
+            }
+            if(path.length>5000){inc(to,'omittedSteps',path.length-5000);path.splice(0,path.length-5000);}
+          }
+          continue;
+        }
         if(!group&&(k==='marks'||k==='opened'||k==='tables')){
           const list=to[k]||=[];
           const fields=k==='marks'?['ch','tab','h','topic','c']:k==='tables'?['ch','title','view','layout']:['ch','type','title'];
@@ -857,6 +953,10 @@
         }
       }
       if(batch.lost)db.lost=[...(db.lost||[]),...batch.lost].slice(-50);
+      for(const version of batch.takes||[])if(!db.takes?.includes(version)){
+        db.takes=[...(db.takes||[]).slice(-99),version];
+        inc(get(today).u||={},'take');
+      }
       if(batch.update)db.update=batch.update;
       if(db.update&&batch.returned&&batch.returned.version!==db.update.version){
         const dt=batch.returned.at-db.update.at;
@@ -923,20 +1023,47 @@
       // An idle reader can continue in place without changing route.
       // The first interaction is on that visible page.
       if(returnTo)returned(name,meta);
-      if(at-writeAt>=minute)flush();
+      if(at-writeAt>=10000){saveExposure();flush();}
     }
+    for(const event of ['offline','online'])addEventListener(event,()=>{
+      tick();online=navigator.onLine;step(event);
+    });
     function pause(){
       if(!active)return;
+      clearTimeout(checkpoint);checkpoint=null;
       tick();watchingTap?.stop();active=false;
     }
     function hide(){
+      running(false);
       pause();leave();saveExposure();watching=false;flush();
     }
     function resume(){
       if(document.hidden||active||!document.hasFocus())return;
-      tick(true);active=true;start();channel?.postMessage('active');
+      tick(true);active=true;running(true);start();schedule();channel?.postMessage('active');
       requestAnimationFrame(()=>{window.HazzardDebug?.study?.refresh();window.HazzardDebug?.study?.scroll();});
     }
+    // This records an interruption, not a diagnosis of its cause. A background
+    // close or a normal update ends the visit before the next launch.
+    let firstLaunch=true;
+    const runId=crypto.randomUUID();
+    function running(on){
+      if(!matchMedia('(display-mode: standalone)').matches)return;
+      const start=firstLaunch;firstLaunch=false;
+      let interrupted=false;
+      H.usage('merge',rows=>{
+        const db=fold(rows)||{days:{},omitted:0};
+        interrupted=start&&!!db.foreground;
+        if(on)db.foreground=runId;
+        else if(db.foreground===runId)delete db.foreground;
+        return db;
+      }).then(async()=>{
+        if(!interrupted)return;
+        if(document.readyState!=='complete')await new Promise(done=>addEventListener('load',done,{once:true}));
+        await window.HazzardStorage?.ready;
+        step('restart',window.HazzardStorage?.status?.answersRecovered||0);
+      }).catch(()=>{});
+    }
+    if(!document.hidden)running(true);
     addEventListener('blur',pause);
     addEventListener('focus',resume);
     addEventListener('pagehide',hide);
@@ -962,6 +1089,42 @@
         reset();channel?.postMessage('clear');return true;
       }catch{return false}
     }
+    // Restore dated counters only on an unused reader. Never bring another
+    // phone's error log, installation state or performance samples across.
+    async function importUsage(usage){
+      const incoming=usage?.days;
+      if(!Array.isArray(incoming)||!incoming.length||incoming.length>144||JSON.stringify(usage).length>524288)return false;
+      const forbidden=new Set(['__proto__','constructor','prototype']);
+      function safe(item,depth=0){
+        if(depth>12)return false;
+        if(typeof item==='number')return Number.isSafeInteger(item)||Number.isFinite(item)&&Math.abs(item)<1e12;
+        if(typeof item!=='object'||item===null)return typeof item!=='string'||item.length<=512;
+        return Object.keys(item).every(key=>!forbidden.has(key)&&safe(item[key],depth+1));
+      }
+      const rows={};
+      for(const r of structuredClone(incoming)){
+        if(!/^W?\d{4}-\d\d-\d\d$/.test(r?.d)||!safe(r)||Object.hasOwn(rows,r.d))return false;
+        if((r.i||[]).some(i=>!Array.isArray(i)||!Array.isArray(i[3]))||(r.path||[]).some(x=>!Array.isArray(x)||typeof x[1]!=='string'))return false;
+        for(const group of [r.s,r.r,r.x,r.topics])for(const o of Object.values(group||{})){
+          for(const k of ['t','z','e'])if(typeof o[k]==='number')o[k]*=1000;
+          for(const h of Object.values(o.h||{}))if(typeof h.t==='number')h.t*=1000;
+        }
+        for(const o of Object.values(r.s||{})){delete o.m;delete o.h;}
+        for(const i of r.i||[]){i[1]*=1000;if(i[7]!=null)i[7]*=1000;}
+        rows[r.d]=r;
+      }
+      let used=false;
+      await H.usage('merge',stored=>{
+        const db=fold(stored)||{days:{},omitted:0};
+        if(Object.values(db.days).some(d=>d.marks?.length||Object.keys(d.r||{}).length||d.i?.some(i=>i[2])))return db;
+        for(const [d,r] of Object.entries(rows)){
+          const here=db.days[d];db.days[d]=here?merge(r,here)||r:r;
+        }
+        used=true;
+        return db;
+      });
+      return used;
+    }
     function describe(r){
       for(const o of Object.values(r.s||{})){
         o.t=seconds(o.t||0);
@@ -985,7 +1148,7 @@
     async function report(){
       try{
         tick();
-        const snapshot=structuredClone(data);
+        saveExposure();const snapshot=structuredClone(data);
         const db=add(fold(await H.usage('read')),snapshot,cal.d);
         const latest=db.tail&&db.days[db.tail.d]?.i?.at(-1);
         if(latest&&wall-db.tail.stop>=0&&wall-db.tail.stop<gap)latest[6]='open';
@@ -1008,7 +1171,7 @@
     const target=owners.join(',');
     let closingAt=-Infinity,clicked,clickedAt=-Infinity,backAt=-Infinity,headerAt=-Infinity,tapAt,waiting;
     function back(now){
-      if(now-backAt<=3000)fault('back twice');
+      step('back',name);if(now-backAt<=3000)fault('back twice');
       backAt=now;
     }
     addEventListener('popstate',e=>{
@@ -1041,7 +1204,9 @@
       if(label==='sections'||label==='jump to section')lookedAgain();
       if(el?.matches('a[href]')&&el.closest('.mcq-question,.sim-page')&&el.origin===location.origin&&
         /^(?:H?\d{1,3}s?|laws?|articles)$/.test(new URLSearchParams(el.search).get('chapter'))){
-        if(attempt)attempt.opened=true;
+        const to=new URL(el.href).searchParams.get('chapter');
+        if(attempt&&(/^(?:H?\d+s|laws|articles)$/.test(to)))attempt.opened=true;
+        step('link',meta.q?.id||'',to);
         arrive('answer link');arrival.pending=true;
       }else if(label==='jump to section'){arrive('Sections');arrival.pending=true;}
       else if(label==='reading link'||label==='reading chapter'||label==='page link'){arrive('reading link');arrival.pending=true;}
@@ -1061,7 +1226,9 @@
       clicked=el;clickedAt=tapAt=at;
       if(el.id==='navBack')back(headerAt=at);
       if(el.id==='readerUpdateButton'){
-        inc(row().u||={},'take');
+        const version=offer||window.HazzardRelease?.version;
+        if(!version||data.takes?.includes(version))return;
+        (data.takes||=[]).push(version);
         data.update={at:wall,screen:name,version:window.HazzardRelease?.version};
       }
     }
@@ -1074,6 +1241,7 @@
       if(!data.returned&&r.cold)data.returned={at:Date.now(),screen:name,version:window.HazzardRelease?.version};
       if(waiting.start==null)return;
       const ms=r.start+r.settledMs-waiting.start;
+      if(!waiting.sample&&ms>=0&&ms<minute){waiting.sample=true;step('open',name,Math.round(ms));}
       if(ms<=1000||ms>=minute)return;
       const o=screenRow();
       if(!waiting.logged){
@@ -1109,7 +1277,7 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,clear,tap,activity,fault,route,settled,offered};
+    return {track,report,clear,importUsage,tap,activity,fault,route,settled,offered};
   }
   const usage=usageClock();
   const remember=type=>keep(events,{at:stamp(),type,...context()});
@@ -1190,7 +1358,9 @@
   const failed=[];
   function failedFetch(url,status){
     keep(failed,{at:stamp(),...where,path:H.pathOnly(url),status});
-    if(!navigator.onLine)usage.fault('missing offline file');
+    if(!navigator.onLine){
+      usage.fault('missing offline file');usage.track.step('offline failure',H.pathOnly(url));
+    }
   }
 
   observe('resource',e=>{if(e.initiatorType!=='fetch'&&e.responseStatus>=400)failedFetch(e.name,e.responseStatus)});
@@ -1215,7 +1385,7 @@
   addEventListener('unhandledrejection',e=>H.error('unhandled rejection',e.reason));
   // Preparing an export needs the storage and cache readers only when Settings opens it.
   window.HazzardDebug={
-    begin,expectScroll,recent,usage:usage.report,clearUsage:usage.clear,offer:usage.offered,
+    begin,expectScroll,recent,usage:usage.report,clearUsage:usage.clear,importUsage:usage.importUsage,offer:usage.offered,
     failure:type=>usage.fault('error '+type),
     report:()=>({progress,performance:{...timing,...recent(),failedFetches:failed.slice()}}),
     clearSamples(){
