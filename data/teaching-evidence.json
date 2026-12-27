@@ -624194,12 +624194,6 @@
         }
       ]
     },
-    "study/55s/row/cc1a3b9a5c0734377720@533eef960517e2da6b625aab1d9f2a0bc65cd271381145b31e6ba3c283ad284b": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "This index has 10 items feeding",
-      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
-    },
     "study/55s/row/cc1a3b9a5c0734377720@91fb2d238cb61c66c4b21c3e599c44a947ac26ddf7e6d2aa54cc9b4568e33b2d": {
       "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
       "locator": "PDF p. 10",
@@ -624390,12 +624384,6 @@
       "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
       "sha256": "dee18aef7e91a6104ea043833a50e4293c2ed0d7e35d430a9ee2f492c9e4736a"
     },
-    "study/55s/sentence/a4ffe9935a31dddf40aa@a4ffe9935a31dddf40aa16b24932f3c1f291d6dffbb2cb04f2d0f4a3bda3475c": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "18 Functional Independence Measure Items Motor",
-      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
-    },
     "study/55s/row/8d8b03c6c82271a9d7a3@8d8b03c6c82271a9d7a37709aee3e15ef31599dd15b160c7e31e4df7c650716b": {
       "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
       "locator": "PDF p. 47",
@@ -624439,10 +624427,30 @@
       "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
     },
     "study/55s/row/607817b6b4736bd04ae9@607817b6b4736bd04ae917649f81336c1d5ba47b2cadb3d47cf2ed9224ef9bba": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "18 Functional Independence Measure Items Motor",
-      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 150",
+      "firstSix": "Cognitive Subscale The last five items",
+      "sha256": "78bb04117c5f41d50b7d2765ae6c754c15b309ff406d55a925a47894a3833dd2",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Functional Independence Measure FIM FIM is",
+          "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+        }
+      ]
+    },
+    "study/55s/row/cc1a3b9a5c0734377720@533eef960517e2da6b625aab1d9f2a0bc65cd271381145b31e6ba3c283ad284b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "and stairs 10 items scored 0/5/10/15",
+      "sha256": "77150d9de3278e18b2bdf29901c77fc79aa9c4b361925467c085eab6e08b031b"
+    },
+    "study/55s/sentence/a4ffe9935a31dddf40aa@a4ffe9935a31dddf40aa16b24932f3c1f291d6dffbb2cb04f2d0f4a3bda3475c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
     }
   },
   "corrections": {
