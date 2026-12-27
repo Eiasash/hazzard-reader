@@ -17,9 +17,13 @@ Heart disease causes **25% to 30%** of all deaths around surgery. Count one poin
 - **Diabetes treated with insulin**
 - **Creatinine above 2.0 mg/dL**
 
-With 3 points or more the risk of a major cardiac event is about 11%. Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
+With 3 points or more the risk of a major cardiac event is about 11%. With no point it is 0.4%, with 1 point 0.9% and with 2 points 7%. Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
 
 **Exam:** a stroke 5 years ago raises his risk of a cardiac event after surgery, also when the ejection fraction is normal.
+
+Above age 65 the risk of a new stroke around the operation is higher too.
+
+**METs** measure what he can do. Four METs are climbing a flight of stairs, walking up a hill, or fast walking on the level.
 
 **Go, test or wait**
 
@@ -36,7 +40,7 @@ Do not open a coronary artery only to make the operation safer. An ejection frac
 
 **Now:** in heart disease or above age 65, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard p. 375</a>; <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77f06f1660813e299868c240,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-c69b8e39936a3e480b518b24">Asked 4x · 2023, 2022, 2021, 2020</a></p>
 
 ## Which drugs to stop, and when
@@ -135,6 +139,10 @@ No routine spirometry or chest X-ray before surgery. They may help in COPD or as
 | **Mood** | Depression, anxiety, PTSD | A longer stay. Depression brings delirium, PTSD a wild awakening. |
 | **Alcohol, sedatives, opioids** | He takes more than the file says. | Complications |
 
+After a recent fall look for its cause: a risky drug, poor sight or hearing, weak muscles, poor cognition, low mood, or a danger at home.
+
+The **Mini-Cog** is three words to recall and a clock to draw: [the short cognitive tests](?chapter=59s&focus=full).
+
 **He drinks every day and has had a withdrawal seizure:** admit him for withdrawal before the planned operation. A taper at home is not safe for him<span class="study-source-link"> (NICE CG100)</span>.
 
 Weigh every patient, also the obese one, and ask what he eats: in hospital 86% are malnourished or close to it. The **Mini Nutritional Assessment** (MNA) goes deeper.
@@ -145,9 +153,31 @@ Weigh every patient, also the obese one, and ask what he eats: in hospital 86% a
 
 The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 30 or more deficits. By Fried, 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, exhaustion, slow walk, little activity. A frailty score makes the surgical scores (ASA, STS, EuroSCORE II) better.
 
+**What each frailty scale counts**
+
+| Scale | What it counts, and when he is frail |
+|---|---|
+| **Clinical Frailty Scale** | 1 is very fit. At 5 he needs help with tasks such as shopping, at 6 also with washing or dressing, at 7 with all of them.<br>[All the steps](?chapter=42s&focus=full) |
+| **FRAIL** | 1 point each: fatigue, he cannot climb one flight of stairs or walk one block, more than 5 illnesses, more than 5% weight loss.<br>3 or more is frail, 1 or 2 is prefrail. |
+| **Edmonton** | 0 to 17 points in 9 domains, such as cognition, mood, medicines, nutrition and continence.<br>Higher is more frail. |
+| **Risk Analysis Index** | 14 questions: sex, age, cancer, other illnesses, where he lives, daily tasks |
+
+**The ASA class: how ill he is before the operation**
+
+| Class | The patient |
+|---|---|
+| **1** | Healthy |
+| **2** | A mild systemic disease |
+| **3** | A severe systemic disease |
+| **4** | A severe disease that threatens his life all the time |
+| **5** | He is not expected to survive without the operation. |
+| **6** | Brain-dead, an organ donor |
+
+STS and EuroSCORE II estimate the risk of dying in a heart operation.
+
 **Past 80, one complication changes everything:** after a big operation 26% of those with a complication die within 30 days, and 4% of those without.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; NICE CG100.</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p121">Ch. 8 p. 121</a>, <a href="?chapter=42#p622">Ch. 42 p. 622</a>, <a href="?chapter=75#p1152">Ch. 75 p. 1152</a>; <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; NICE CG100.; Harrison 22e, p. 2581</p>
 
 ## After the operation
 
@@ -174,6 +204,8 @@ The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 3
 
 Give an antipsychotic only when he endangers himself or others and this has failed, at the lowest dose for the shortest time. It does not shorten the delirium. A short-acting benzodiazepine is only for alcohol withdrawal. No chlorpromazine and no thioridazine.
 
+The antipsychotics in the book are risperidone, haloperidol, olanzapine and quetiapine.
+
 **Fast-track pathways** with few opioids, early extubation and quick return to function are safe in old patients too.
 
 **Spinal or general anesthesia?** The overall result is the same, and delirium is not rarer with the spinal. But there are fewer pneumonias. In intensive care dexmedetomidine is better than propofol when delirium is the worry.
@@ -183,7 +215,11 @@ Give an antipsychotic only when he endangers himself or others and this has fail
 - **Exam:** without known coronary disease look for it only when there are signs. It is mostly a clot in a coronary artery, so consider opening it.
 - **Now:** after a big operation measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, low pressure and a fast heart. Angiography is for ST elevation, or when a plaque has probably torn.
 
+Such damage to the heart is found after about 20% of operations. About 10% of these patients die within 30 days.
+
 **Atrial fibrillation** comes in about 25%. First look for infection, low pressure, low oxygen, low potassium and low magnesium. No drug to prevent it as a routine, except the beta-blocker he already takes. For a sustained ventricular tachycardia call the cardiologist.
+
+Many ventricular extra beats or short runs are common: more than one-third of high-risk patients have them.
 
 **Blood, exam:** transfuse for symptoms, and possibly below 7 g/dL.
 
@@ -232,11 +268,13 @@ Old patients die most often after an **emergency** operation, because the diseas
 
 Ask the surgeon what the result will be, and speak openly about a possible stoma. After orthopedic surgery patients with good support at home do better at 6 months.
 
+Against fear and pain the book advises exercise as far as he can, deep breathing, music, massage and cognitive behavioral techniques.
+
 **Anesthesia itself is safe.** His own risk factors predict death within 7 days better than the length of the anesthesia.
 
 **The five Ms** put it in order: what **matters** most, **mind**, **mobility**, **medication**, and **multimorbidity** (heart, lungs, nutrition, support). A geriatrician and the surgeon should share the care from the day the operation is planned.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard p. 371</a>, <a href="?chapter=27#p376">pp. 376–378</a>; <a href="?chapter=27#book-table-27-4">Table 27-4</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard p. 374</a>; <a href="?chapter=27#p371">Hazzard p. 371</a>, <a href="?chapter=27#p376">pp. 376–378</a>; <a href="?chapter=27#book-table-27-4">Table 27-4</a>.</p>
 
 ## Book quirks
 

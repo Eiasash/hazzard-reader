@@ -23,7 +23,7 @@ Then ask: is a disease behind it, which drug, for how long, and what happens whe
 
 **Exam:** a healthy woman of 75 has osteoporosis on the scan: **alendronate 70 mg once a week**. Calcium 3,000 mg and vitamin D 500 units a day are both wrong doses.
 
-**The T-score** compares her bone with the bone of young women. It is normal at −1.0 or higher. Severe osteoporosis is −2.5 or lower **and** a fragility fracture. One point lower about doubles the risk of a fracture.
+**The T-score** compares her bone with the bone of young women. It is normal at −1.0 or higher. Between −1.0 and −2.5 it is called osteopenia, and at −2.5 or lower osteoporosis. Severe osteoporosis is −2.5 or lower **and** a fragility fracture. One point lower about doubles the risk of a fracture.
 
 **The Z-score** compares her with people of her own age. At −2.0 or lower look for a disease behind it.
 
@@ -32,6 +32,8 @@ Then ask: is a disease behind it, which drug, for how long, and what happens whe
 Broken fingers, toes, face and skull do not count as fragility fractures.
 
 **Look for silent vertebral fractures:** height loss, a round back, and the distance from the back of the head to the wall. From 4 cm of height loss take a picture of the spine<span class="study-source-link"> (UK guideline, 2024)</span>.
+
+These fractures bring pain, a round back and lost height. In time they limit washing, dressing and walking, and also the lungs and the bowel.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–760</a>, <a href="?chapter=51#p768">768</a>, <a href="?chapter=51#p771">771–772</a>; <a href="?chapter=51#book-table-51-1">Table 51-1</a>; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024; Harrison 22e, p. 3298.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3bde7ff46a9992e97fc59c24,mcq-d445375f0e6d51ddd11cf38f">Asked 2x · 2023, 2020</a></p>
@@ -51,10 +53,23 @@ After a fracture 20% break a bone again within the first year. Half do so within
 - Weight below 57.6 kg, smoking, more than 2 drinks a day, little calcium
 - Prednisone for more than 3 months, sedatives, drugs against seizures
 - Falls, poor sight, dementia, frailty, little movement
+- She needs her arms to stand up from a chair
+
+**FRAX** gives the risk of a fracture in the next 10 years: for the hip alone, and for hip, spine, wrist and upper arm together. It asks for:
+
+- age, sex, weight and height
+- an earlier fracture, and a hip fracture in a parent
+- smoking, and 3 or more drinks a day
+- prednisone, rheumatoid arthritis, and other diseases that take bone
+- the density of the femoral neck, if it was measured
 
 **FRAX leaves out falls**, so a patient who falls often is in more danger than it says. **Garvan** counts them, and gives the risk for 5 and for 10 years. The newer FRAXplus counts them too<span class="study-source-link"> (UK guideline, 2024)</span>.
 
+FRAX counts prednisone as 2.5 to 7.5 mg a day. Above 7.5 mg raise the risk of a major fracture by 15% and of a hip fracture by 20%<span class="study-source-link"> (UK guideline, 2024)</span>.
+
 **Watch her walk**, because most of these bones break in a fall. She falls easily when she walks slower than 0.8 m/s, needs more than 14 seconds for Timed Up and Go, or cannot hold a semi-tandem stand for 10 seconds. The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">walking tests by purpose</a>.
+
+The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, walking across a room, getting up from a chair, climbing 10 steps, and falls in the last year.
 
 **A SARC-F of 4 or more** points to sarcopenia. Then treat bone and muscle together: training against resistance, protein 1 to 1.5 g/kg/day and creatine. More: <a href="?chapter=49s&amp;focus=full">Sarcopenia</a>.
 
@@ -72,7 +87,7 @@ In Israel the health basket covers DXA every **5 years** over age 60, and every 
 
 **Turnover markers in the blood** do not find osteoporosis. They tell you from 6 weeks on whether she takes her drug. With an antiresorptive they fall, the resorption markers first and the formation markers months later. With teriparatide they rise.
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a>; <a href="?chapter=51#book-table-51-4">Table 51-4</a>; <a href="?chapter=51#book-figure-51-7">Fig. 51-7</a>; Harrison 22e, p. 3292; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a>; <a href="?chapter=51#book-table-51-4">Table 51-4</a>; <a href="?chapter=51#book-figure-51-7">Fig. 51-7</a>; Harrison 22e, p. 3292; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024.; Harrison 22e, p. 3297</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f61f4503b91e103bbd6d96d0">Asked 1x · 2022</a></p>
 
 ## Is a disease behind it
@@ -138,6 +153,15 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 | **Romosozumab** | 210 mg under the skin once a month. It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows. At most 12 months. Not after an infarction or a stroke. |
 | **Raloxifene** | 60 mg by mouth every day. It protects only the vertebra (30% to 55% fewer fractures). It can cause clots in the leg. |
 | **Ibandronate** | 150 mg by mouth once a month, or 3 mg into a vein every 3 months. It protects only the vertebra, by about half. |
+
+**Abaloparatide** builds bone too: 80 mcg under the skin every day, at most 2 years. Vertebral fractures fall by 86%, others by 43%.
+
+What she may feel from each drug:
+
+- **Bisphosphonate:** uncommonly an inflamed eye
+- **Denosumab:** uncommonly a low calcium, cellulitis or a rash
+- **Teriparatide:** leg cramps, nausea and dizziness are common
+- **Raloxifene:** uncommonly leg cramps
 
 **Exam:** teriparatide stops after 2 years, because of the fear of osteosarcoma. Raloxifene is not proved for the hip, denosumab does not stay in the bone, and a dead jaw after zoledronic acid is rare.
 
@@ -233,6 +257,8 @@ First ask what she can still do and how long she may live. But a hip fracture ta
 | **Osteoclast** | It takes bone away. RANKL switches it on, and osteoprotegerin catches RANKL. | Bisphosphonates stop the cell. **Denosumab** catches RANKL. |
 | **Osteoblast** | It builds bone. | **Teriparatide** in daily pulses makes it build. PTH that is high all day takes bone away. |
 | **Osteocyte** | It feels the load. Its **sclerostin** is the brake on building, and exercise releases the brake. | **Romosozumab** blocks sclerostin. |
+
+One round of taking bone away and building it again lasts 6 to 9 months. The taking away alone lasts about 30 days in cortical bone. In trabecular bone it lasts about 43 days.
 
 **After menopause** (age 51 to 75) estrogen is missing and bone is taken away fast, 3% to 5% a year. **In old age** (over 60, women and men) too few osteoblasts are left, turnover is slow, and fat fills the marrow.
 
