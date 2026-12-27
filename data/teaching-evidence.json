@@ -19667,18 +19667,6 @@
       "firstSix": "PEA can result from pulmonary emboli",
       "sha256": "663d18ee519cc686298003e7a8965326ff011517201033f066ae7532bbba4818"
     },
-    "question/mcq-089f5e7bee6ff0439beb7058/opening@13134bdddc300e0876db4f2ab3ed6e6faf027d58e5638bd624e5f6e18537b519": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Short-term discontinuation of methotrexate for 2",
-      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
-    },
-    "question/mcq-089f5e7bee6ff0439beb7058/opening@b6a1f343a04108fa29bc447e7b4575fed7bd5443be44f9eb03b37a592511a06e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Influenza and pneumococcal vaccines should be",
-      "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c"
-    },
     "question/mcq-089f5e7bee6ff0439beb7058/option/0@695b27f807dabba4566d93a7b05420510a271145631ee815783169c026d50eef": {
       "source": "Hazzard 8e",
       "locator": "p. 1619",
@@ -19696,36 +19684,6 @@
       "locator": "p. 1619",
       "firstSix": "Influenza and pneumococcal vaccines should be",
       "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c"
-    },
-    "question/mcq-089f5e7bee6ff0439beb7058/option/2@b42f5202ea765447a9cdd30c6c599658738dc4668533c5f71c23161eadad0336": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Short-term discontinuation of methotrexate for 2",
-      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
-    },
-    "question/mcq-089f5e7bee6ff0439beb7058/option/3@1a4741754c865e7d32ecfbda6c64c9a349bc6eef60ce924aeaeea35a0638ca56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Influenza and pneumococcal vaccines should be",
-      "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c"
-    },
-    "question/mcq-089f5e7bee6ff0439beb7058/option/3@4dfba271a226dde04d3896ee272f2d8620c953ea88b4eaad249afe7f427b964d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2849",
-      "firstSix": "The clinical efficacy of leflunomide an",
-      "sha256": "f9d9a73b64241b5be8f84f5528a06f31445e87805cada854187d397ee807f359"
-    },
-    "question/mcq-089f5e7bee6ff0439beb7058/trap@994a1044fd90afb1ed1c98cb89fdd02351d6f3cc331bd6d4d85a13b3cf934688": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Short-term discontinuation of methotrexate for 2",
-      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
-    },
-    "question/mcq-089f5e7bee6ff0439beb7058/trap@aca0731976b38677eb240cad3a6ab17c9a4182012cbf1ed7a6f24abb2fab1912": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Short-term discontinuation of methotrexate for 2",
-      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
     },
     "question/mcq-08a2199111120e72eddbfce6/opening@5a3ab8a8ad63b8f23c54faf486053649d28e15f3ad10a2ac11a388268f9a5063": {
       "source": "Hazzard 8e",
@@ -43701,55 +43659,7 @@
       "firstSix": "As tuberculosis is usually caused by",
       "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
     },
-    "question/mcq-1e0a386f06ead1859e01f5c4/option/0@46eb256e981fb3644e06393c0060c494a94ed5a02ddf32b74d9696a1555b391a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2886",
-      "firstSix": "TNFi adverse effects include development of",
-      "sha256": "229d915c281bd6886d05a80518fd89e3aa0f8025356a145920a4756fb5c295f1"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/option/0@afe9f5d01510834c6b23afea895937719f4ec74caab18803adc4be43c0b9d61e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2886",
-      "firstSix": "TNFi adverse effects include development of",
-      "sha256": "229d915c281bd6886d05a80518fd89e3aa0f8025356a145920a4756fb5c295f1"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/option/1@0d55a2a75eeb582f14fef7a85f92a5bc5a5c1b5e1a8b83d47c3452cf6e052fb1": {
-      "source": "Harrison 22e",
-      "locator": "p. 2840",
-      "firstSix": "In both cases pulmonary function testing",
-      "sha256": "eab1845a4314260b154f011cf8e0ac92fe2d32ef0f4744b66e7e28ebd1bcc496"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/option/1@220f722e525bccdf2320b5c452391e17b662fd7fbfafce12fe5fb2db7a9b0330": {
-      "source": "Harrison 22e",
-      "locator": "p. 2840",
-      "firstSix": "In both cases pulmonary function testing",
-      "sha256": "eab1845a4314260b154f011cf8e0ac92fe2d32ef0f4744b66e7e28ebd1bcc496"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/option/2@302abf6e133a60ea8d20348eee7982c7f8ad6651b3602cd56dcfa441969c7124": {
-      "source": "Harrison 22e",
-      "locator": "p. 928",
-      "firstSix": "The two most commonly used tests",
-      "sha256": "25645aa28cf510b938908fd0b73f5988797cf11904043238c8009a5578bcfbfd"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/option/2@f70ac122987134b54553effaa815572f9241e16be816b372c905c72cb7231677": {
-      "source": "Harrison 22e",
-      "locator": "p. 928",
-      "firstSix": "The two most commonly used tests",
-      "sha256": "25645aa28cf510b938908fd0b73f5988797cf11904043238c8009a5578bcfbfd"
-    },
     "question/mcq-1e0a386f06ead1859e01f5c4/option/3@50d9c3d06de6991ef86d91378766c546b0beb44cae7c395ad340db88d5a377ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1617",
-      "firstSix": "As tuberculosis is usually caused by",
-      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/trap@83354ede2524c53a7cd197d2afb7c446db8b256bfe7970b2e413f603a7239b5d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1617",
-      "firstSix": "As tuberculosis is usually caused by",
-      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
-    },
-    "question/mcq-1e0a386f06ead1859e01f5c4/trap@9c468173e7a9799e630b86ba8dd5b6e4f9eed1d2d10f72f049b934a5fc839ef5": {
       "source": "Hazzard 8e",
       "locator": "p. 1617",
       "firstSix": "As tuberculosis is usually caused by",
@@ -69394,42 +69304,6 @@
       "firstSix": "However patients with CKD exposed to",
       "sha256": "113321dfde2f5f0c1cc0054491c3730351d3459a8a0ad1cd93b1fc8332d0a4f4"
     },
-    "question/mcq-345208681a53f5565b36e6b5/opening@5a9beaa81559b329249ea786aa99e15a30808e3afdd62ebcbbdf82496c6f2632": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
-      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/opening@7b14f3b6db782041d102ce28187c7ecbf23d46a730c5e5fac76243a3596fc972": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "involvement of large joints 3 10",
-      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/option/0@23873ccd3837beeb89c00c1eb1ca0fa49c5b4c4a0076219d3da66766dc01723c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2960",
-      "firstSix": "The knee is the joint most",
-      "sha256": "695a1695b7abf09c5faa8b8387291b54635e7a22d98f896b624f9db8a2f16c72"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/option/0@ce9ceafea5ea13620ec60346344726bf733a030944805bb8c081b7da962420bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "SCORE A Joint involvement 1 large",
-      "sha256": "070b482a5c3f5fae7d0a5dbf611696374406160c12b13320c450a4a47ac6760f"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/option/1@957c65bb960fcc8b471c6f6a368fca5b475b7233a9e88302d487e8162732ee6f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
-      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/option/1@b2fdc01569f15d7a1b9fa25daf251f515269497ff353e0f2d8a31e528459bdf6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
-      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
-    },
     "question/mcq-345208681a53f5565b36e6b5/option/2@3e38133a3259fbb31143afc3bd352004d50b9c8feb907bc9a8850e57eab6062c": {
       "firstSix": "involvement of large joints 3 10",
       "locator": "p. 1608",
@@ -69453,18 +69327,6 @@
       "locator": "p. 1608",
       "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
       "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/trap@71591b03ceb9abc6f05ba71a82d4b59a5835bf3c1cd90913442f70351b446a85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "Unlike classical RF the incidence of",
-      "sha256": "5b5d220e8f88dbcc3c2d3a56af55388b521c53f494d919c20069173baac21364"
-    },
-    "question/mcq-345208681a53f5565b36e6b5/trap@e4ee0a69493c9f76b127dd0b26504c435fd9caaf0e1e1e6b1745fe04f14c1dfc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "Unlike classical RF the incidence of",
-      "sha256": "5b5d220e8f88dbcc3c2d3a56af55388b521c53f494d919c20069173baac21364"
     },
     "question/mcq-3452f8f6cfd764cc9e8162f6/opening@278031ac049de824e4846224aa10eb1560f531ac69e53cca40e48696a1b07f8f": {
       "source": "Hazzard 8e",
@@ -81213,12 +81075,6 @@
       "locator": "p. 1625",
       "firstSix": "Pleuropulmonary complaints are particularly common in",
       "sha256": "d88f1b072183e3ad16139b2a2f3a4c0b155693758bea0de6c0fb391f31c18a61"
-    },
-    "question/mcq-3eca612455045072cb43e410/option/2@19c2b723433744078a66987b15208a97b207ded3f1bbc2dfa5ca088ecda3ef62": {
-      "firstSix": "TABLE 101-7 2019 EULAR/ACR CLASSIFICATION CRITERIA",
-      "locator": "p. 1620",
-      "sha256": "28188153a26913202120ca853160f95526d73af78c6280ddbcd868651b6cf5c5",
-      "source": "Hazzard 8e"
     },
     "question/mcq-3eca612455045072cb43e410/option/2@ce5bfdd87bbb9b8e54b17ef475ec3617d6d8100708c35b64d25b9c26a60e9bd4": {
       "source": "Hazzard 8e",
@@ -108814,18 +108670,6 @@
       "firstSix": "Therefore chronic respiratory alkalosis is the",
       "sha256": "85af2aefc23ada8236a742522e8aa27d227a4cc1758ad43f298db8640b4e8569"
     },
-    "question/mcq-55806966640834d88ff96fbd/opening@66e0282022018148197a47363ef11703aaa8d6f9626b64f7386fa35152741052": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "pital ee EE m fe fff",
-      "sha256": "cddcb7a1f0d7fb102bb0e868a076253e94ca7ec0bf896684b418c77cd2d13835"
-    },
-    "question/mcq-55806966640834d88ff96fbd/opening@a8159d297528813624dacd9b3010a23dfe8360879e8dfb79793c94c1c51bb80e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1625",
-      "firstSix": "Procainamide procainamide-induced lupus PIL and hydralazine",
-      "sha256": "a5859e865b00f24eee98c166ebfd73db4abe5284c4f1a82efbdbc1425d007ecf"
-    },
     "question/mcq-55806966640834d88ff96fbd/option/0@f358012ee4b622921f062daeb28da9017b927d9a91ca72c7f35dcd7d59f358e3": {
       "firstSix": "Dermatomyositis DM Polymyositis PM Immune-Mediated Necrotizing",
       "locator": "p. 1592",
@@ -108838,35 +108682,11 @@
       "sha256": "6afd344ce88320cb760153e12205097645a64eb4c0deffa2d6426a168b911298",
       "source": "Hazzard 8e"
     },
-    "question/mcq-55806966640834d88ff96fbd/option/1@d1f474fb41d6f7222686c590b9b402d3057a775091086185e2340f9e03f8c784": {
-      "firstSix": "More than 90 of patients with",
-      "locator": "p. 1625",
-      "sha256": "3badd9627ee1232f40394c43675c72391ca1d094e9d377968f1b09b87a8a973d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-55806966640834d88ff96fbd/option/2@6048322e4ae8ede7145dc6e3ce27871d7c4fa9461b6ccdd2aa476c9c4672d902": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1651",
-      "firstSix": "Polymyalgia rheumatica May be prolonged lasting",
-      "sha256": "c66279999db7cd5f0c451af4639627fc4f740db69d8d355b120b19d5f3b0c6ae"
-    },
     "question/mcq-55806966640834d88ff96fbd/option/3@cffd4419b11476f665fb577d33b00efc1ae5a02bf79589f085f36f440b27124f": {
       "firstSix": "Felty syndrome RA with splenomegaly and",
       "locator": "p. 1613",
       "sha256": "a7c190575060c36842a2ed8e35fb5bafcc50d76a8fc2bf2486627b9ef45f23b4",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-55806966640834d88ff96fbd/teaching/09f31c7ba0cdae492619@09f31c7ba0cdae4926191f6fd330cb5cbc8c95eed14f17174742032a1f31c7bb": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Total electrical alternans P-QRS-T with sinus",
-      "sha256": "38a824e3c499122d296e2331521402e58f520e340ce29540a6d11047a0a98c67"
-    },
-    "question/mcq-55806966640834d88ff96fbd/trap@edad8e17483f31be6fd0cc6ee4211c4be9630208d78786c76b498629d12052da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1651",
-      "firstSix": "Polymyalgia rheumatica May be prolonged lasting",
-      "sha256": "c66279999db7cd5f0c451af4639627fc4f740db69d8d355b120b19d5f3b0c6ae"
     },
     "question/mcq-558754bdd0a7904a5c8cdd50/opening@257faf8341012a76cae2a50ad70628e92f6df4ca7ec3aaaa577c4c9be66e9de0": {
       "firstSix": "אפוטרופוס אפוטרופוס לגוף בעל כשרות מי",
@@ -119985,12 +119805,6 @@
       "sha256": "e63d09c8edcc120d6eedb4c91daf9148be2b6269011e20494c32421b9986def7"
     },
     "question/mcq-5e98e5b4f20aeaa91b485dcd/opening@c78766616fc50e3a2dc5bb9c320971a9b0cb55df4b114c2a3e9db1a35246550d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
-      "sha256": "e63d09c8edcc120d6eedb4c91daf9148be2b6269011e20494c32421b9986def7"
-    },
-    "question/mcq-5e98e5b4f20aeaa91b485dcd/option/0@19c789e432e3338cc153202551d99a8fd1e590b69ef0d2f5b5d3dc1be18446ab": {
       "source": "Hazzard 8e",
       "locator": "p. 1610",
       "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
@@ -143720,18 +143534,6 @@
       "locator": "p. 1622",
       "firstSix": "This disease should be considered in",
       "sha256": "dab9fc78129cd6a572537660882d02743017c76ffdfc3742da5c8f2ee6507176"
-    },
-    "question/mcq-72becbbac8fad71fc6ce7dd8/option/0@3da8ff47242dc0feedc7f4dc0c3901df9baea55ff31b368fbc4f50f0546ca450": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1622",
-      "firstSix": "The differential diagnosis of unilateral or",
-      "sha256": "8a5f25c6a2de0aecb3336fccf1c15c409a506820c35c6887ebb38f6d404053e6"
-    },
-    "question/mcq-72becbbac8fad71fc6ce7dd8/option/0@d2adb802bd207d2cc3ed5fe326348b2b0a1a3ea066b62f6a7ee351dfcb6ddca6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1622",
-      "firstSix": "The differential diagnosis of unilateral or",
-      "sha256": "8a5f25c6a2de0aecb3336fccf1c15c409a506820c35c6887ebb38f6d404053e6"
     },
     "question/mcq-72becbbac8fad71fc6ce7dd8/option/1@6aefbda75d9d2301f34331ef319fb3e4ebd3647507cfd65ad007bc1e514a3c66": {
       "source": "Hazzard 8e",
@@ -249513,59 +249315,11 @@
       "firstSix": "As in younger patients patients with",
       "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
     },
-    "question/mcq-cfab57b8fd5040313f58e263/option/0@9b0b4dad1f177d732de2220846cafe304c8c317601aafab2c9f9fea3c8514e24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "Unlike in their younger counterparts LORA",
-      "sha256": "8eecd2dca0cefb21aa56d22f57079dc2ff9b4278cc75f75caa3f015994eb2ad3"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/option/0@f29467d7972d450542e19a7f31ccb53e4994f7fff6927a9381fd092ac8c88ba9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "Unlike in their younger counterparts LORA",
-      "sha256": "8eecd2dca0cefb21aa56d22f57079dc2ff9b4278cc75f75caa3f015994eb2ad3"
-    },
     "question/mcq-cfab57b8fd5040313f58e263/option/1@fe082ad729c4e7941a8b0aff0ef8ec43ccb1f1c86318693c24c059ca63f05761": {
       "source": "Hazzard 8e",
       "locator": "p. 1610",
       "firstSix": "As in younger patients patients with",
       "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/option/2@850c5918c183ae71f67b3c604707d0dc58996abc6867d1a0ab77656ceaeeeda0": {
-      "source": "Harrison 22e",
-      "locator": "p. 2847",
-      "firstSix": "Serum IgM RF has been found",
-      "sha256": "aa2f49988a5a78734d83cfeacf9361ba8294bfe0c0c191bb9dda369e943806b8"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/option/2@925146fcb00665a27b5317b666b81e0ea58b6d9eac375b508c2ce7ee52e33280": {
-      "source": "Harrison 22e",
-      "locator": "p. 2847",
-      "firstSix": "Serum IgM RF has been found",
-      "sha256": "aa2f49988a5a78734d83cfeacf9361ba8294bfe0c0c191bb9dda369e943806b8"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/option/3@7a37ecfafece56352e2089d33d37d5968174b81d47d5b0073e097a3e40ecfe45": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
-      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/option/3@8f602c7e5b05baa6ddb4214eb39db698091f9d74be3a0c26f101c2864c6cc4b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
-      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/trap@a3d526031e87d0adaf2c64c55f18b0bbd4fb6a8997d13c6395a41e33c10a635d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "As in younger patients patients with",
-      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
-    },
-    "question/mcq-cfab57b8fd5040313f58e263/trap@df3358fc1f37e37b5d91ad1c6e1e95557f681a9f1dbb8edee30d7d5c66d7f11e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "Earlier reports suggest a lower frequency",
-      "sha256": "46526aee83505ba3b1c93baa7a78fbc96f9d331009fa850b7e6be1959643a570"
     },
     "question/mcq-cfb4d4ccf28e4432c382f7ae/opening@086c2646c693d89aa1a062f68e9338bff836f156b4c9602d27f42e75ffb7f4e0": {
       "source": "Hazzard 8e",
@@ -273232,12 +272986,6 @@
       "locator": "p. 1610",
       "firstSix": "They have a more explosive disease",
       "sha256": "7e12c06e5e2127d0a3c3e50926ee5afef8d0734f0d3f5502a8abca6c23ea8154"
-    },
-    "question/mcq-e4a4dd9660e8aa3cd623b420/option/1@ae7c64c651a20bbfeba9e807a0575882649dbe8ec5ef4429934c793116c4a5f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1608",
-      "firstSix": "Furthermore the presence of these antibodies",
-      "sha256": "3bf0b07ffc4e1081aae2370f5ca1a44ffb281b5d6ffe9cca67b19d2fd903229b"
     },
     "question/mcq-e4a4dd9660e8aa3cd623b420/option/2@a1a864837ad326268dc32f4c872d2cbf7970249741777d7515252f240694dc9c": {
       "source": "guidelines/PubMed-20699241-Aletaha-2010-ACR-EULAR-classification-RA-abstract.xml",
@@ -298752,18 +298500,6 @@
       "firstSix": "If patients have inadequate response to",
       "sha256": "34cbf0cbb05efed6a637b47564f388aef9f5c88622a9c5396a13545b14a6fcd9"
     },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/3@6dbcbae541ca279f14fa52208665fe684949ca5b4da164ea8236a7ea95378df4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1616",
-      "firstSix": "Continuation of all DMARDs at current",
-      "sha256": "e861456f4bdf358e0ddae44f4b3a95704a39ee8d0746311eb4fe1bb13934e358"
-    },
-    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/3@e8448ed3b12834a7fdc3e6e21b15eef676d4102239ad262dcf9575e533a263d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1616",
-      "firstSix": "Switching to a different class of",
-      "sha256": "a46992918d973e4695c34a42f8217c26fd8ba0b3e3e87199e329c40aa91cb1c6"
-    },
     "question/mcq-fa0581d6f44912ccf4d1f0f5/trap@caa2aca69a0fcf289308f1acab3819e97d37cfa5615490299fa2ab49af84c3e8": {
       "source": "Hazzard 8e",
       "locator": "p. 1625",
@@ -304734,36 +304470,6 @@
       "firstSix": "The risk for developing HIL is",
       "sha256": "1583932a44be2fb0463a1e4cb4d4760fec1e3648a05d207c4e13bf1fbaf24580"
     },
-    "study/101s/row/37422beacabef50cd757@a659ef1227b525abd238bd56e78272ac53fd781672b4370463822b20b12c0789": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1612",
-      "firstSix": "Older patients with RA for more",
-      "sha256": "7f124f16ae14e08c32116da76e009ead49d874a4043e584a374515e7cfc5f81a"
-    },
-    "study/101s/row/37422beacabef50cd757@d620e32d4c0273b56bc6685e450cff1fd6b96351d24bfb9addb28dd85a20c31a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1612",
-      "firstSix": "This is an important consideration before",
-      "sha256": "160499e0d3f736436dd66e6b858534e92bcbae4574d9d73498290650dd589e70"
-    },
-    "study/101s/row/3d8b00ac688770dd6606@8e82cc190cccf9664d582ec734bd189093e32ecacf1f87d55917056b168a7e0a": {
-      "firstSix": "TABLE 101-5 2021 ACR GUIDELINES FOR",
-      "locator": "p. 1616",
-      "sha256": "aa656d1fb70daeb00f6a1d4f6a99a55c66771a5ae896b84c8f4e12004d692b96",
-      "source": "Hazzard 8e"
-    },
-    "study/101s/row/3d8b00ac688770dd6606@d8f71d61e3e9e46a7bb12b0a3f3f003d7b3c18ff4a80c7460c5af95396e74878": {
-      "firstSix": "Continuation of rituximab for patients at",
-      "locator": "p. 1616",
-      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
-      "source": "Hazzard 8e"
-    },
-    "study/101s/row/3d8b00ac688770dd6606@e9a6bf4b6305ea482c7f1cfdd608b63ca5e281ea33b0c2fc67479cdc675fddf6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "Anti-TNF agents should be avoided in",
-      "sha256": "edc6e270c18f729b7da42ad04797babb7320ad242ece3cbd1125f695e5cb1249"
-    },
     "study/101s/row/446f876d4d50654806ef@4c3be7f8f99015972e53a67b10ab25d74b80c21e282e641bfa4249d30094950a": {
       "source": "Hazzard 8e",
       "locator": "p. 1608",
@@ -304884,24 +304590,6 @@
       "firstSix": "As in younger patients patients with",
       "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
     },
-    "study/101s/row/ad8fc9e8296c34931602@0176681724d8ae4789bd8b1bec91faa6b27863cff8bb9ff6af16236c280d50f8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "If positive treatment for LTBI is",
-      "sha256": "3485490a64a90470c3dc784e7193477cb6edf974ada3ff5984c26666b4d87d99"
-    },
-    "study/101s/row/ad8fc9e8296c34931602@7c2e1ba55a9fdd0e81a186f2bebb5e8b39b1eba289ab932b371c8f71db63cf85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1617",
-      "firstSix": "As tuberculosis is usually caused by",
-      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
-    },
-    "study/101s/row/ad8fc9e8296c34931602@effd12e812908cfeb5141fe1e44978b1eeb714e7bee501723d9a2def89327047": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1609",
-      "firstSix": "1994 33 8 735 739",
-      "sha256": "763292f678d9945bf5038fbea11b529cb2910a8047639fdd8237775295c02746"
-    },
     "study/101s/row/b0d48c267f63a5d9dd8f@23c6aa81f3c7020bdcb560e196dc62f850ae3e7905e6734d675f4aaaae35aa35": {
       "source": "Hazzard 8e",
       "locator": "p. 1622",
@@ -304913,24 +304601,6 @@
       "locator": "p. 1622",
       "firstSix": "The test is considered positive when",
       "sha256": "97fe776d3e2db766e5d4a9f8c0385fcb90e21f187e3fd74d802d53b5d7b9bc46"
-    },
-    "study/101s/row/b137daabf1e9084f7dbf@387834754b563f89c67402a9872a62f282d9ad8d99515ca95b99ce4fb541b087": {
-      "source": "Harrison 22e",
-      "locator": "p. 2833",
-      "firstSix": "Current recommendations are for dosing up",
-      "sha256": "d5942c51c16bf431fffb33deba99858ac9bca206b325599360d5868c5f62def2"
-    },
-    "study/101s/row/b137daabf1e9084f7dbf@c19a0e12c9bbe135c5059b8dcf75e7c2349c58af9b3544ff947b32fc965e0dc5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1614",
-      "firstSix": "Half-life of 14 days chelate with",
-      "sha256": "e2607b1c38772e3cfead76fc5110bf5fcb877fe03c11d6f8fc6621721ee6e896"
-    },
-    "study/101s/row/b137daabf1e9084f7dbf@fab5ec20dbfd670b9801d42cb54149d9a962abbec6a52ff0b2e966d7f99b953c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1614",
-      "firstSix": "Half-life of 14 days chelate with",
-      "sha256": "e2607b1c38772e3cfead76fc5110bf5fcb877fe03c11d6f8fc6621721ee6e896"
     },
     "study/101s/row/bf3a6b31c5287b2aee78@49c3fb8c13849a21bcab34d920924f7c99200386d85e24169a59dfa1f0380ac3": {
       "source": "guidelines/PMC6827566-2019-EULAR-ACR-SLE-classification.json",
@@ -305004,29 +304674,11 @@
       "firstSix": "Late-onset lupus LOL is defined as",
       "sha256": "1b8aaa681a38e1b78c795b24d938b997e6f0938c8ad75b3b0b782dde96d9bfa9"
     },
-    "study/101s/row/d56050f56eb057facf5e@34298b6ce6bf9128987d36ecbc5bd834152ce377d14754c9734c71a01b9aa098": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1618",
-      "firstSix": "Older RA patients in Canada mean",
-      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759"
-    },
-    "study/101s/row/d56050f56eb057facf5e@41d163f2e857ac828a928e003dbf051e3905b50bbfb1c9fd3d477bfd18ef693a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1618",
-      "firstSix": "Low-dose glucocorticoid may be considered for",
-      "sha256": "2f1cb813a349ec3f86415ba6538684a7d1a8a8870b7f8806779cfabc359a3680"
-    },
     "study/101s/row/eaa6ef56e4691a517352@932a34938e52a48c25f6f11843ec49d004810cacce27b2868ee087d3aa7da326": {
       "source": "Hazzard 8e",
       "locator": "p. 1619",
       "firstSix": "Short-term discontinuation of methotrexate for 2",
       "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
-    },
-    "study/101s/sentence/00109081c9cdb8022ee4@00109081c9cdb8022ee4cf270f2b8983888e6d26d1ce94cf40159505ca30d76c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1612",
-      "firstSix": "Older patients with RA for more",
-      "sha256": "7f124f16ae14e08c32116da76e009ead49d874a4043e584a374515e7cfc5f81a"
     },
     "study/101s/sentence/0bba3eaccb23746315d5@0bba3eaccb23746315d50af1f8566870c77192e3a049a75917e82bd75d0a862a": {
       "source": "Hazzard 8e",
@@ -305321,12 +304973,6 @@
       "locator": "PDF p. 18",
       "firstSix": "בשתי המחלות אםRHEUMATOID FACTOR RF חיובי",
       "sha256": "ccd7a528302b9c81d85920cbc37c59af18f49715337dd8b7062b4e84deb5f800"
-    },
-    "study/101s/sentence/ef3a00177ad4a0c65247@ef3a00177ad4a0c65247517c2a27ac1751b78d623c899eba489187276ecb1868": {
-      "source": "Harrison 22e",
-      "locator": "p. 2886",
-      "firstSix": "JAKis have a higher risk of",
-      "sha256": "71e57955d12d13dbc495357cbd5c70fc6494b6120794251831d536a4f34c4fb0"
     },
     "study/101s/sentence/f1c2eea7b8a704b9a7b1@f1c2eea7b8a704b9a7b10e37a75b32e3b4b359099621f5244bbddadd12867564": {
       "source": "Hazzard 8e",
@@ -521485,12 +521131,6 @@
         }
       ]
     },
-    "study/101s/sentence/b2b708a1bda1d216c4b8@b2b708a1bda1d216c4b88a6d5f781565a9f323937e0e0f63751cd3b4d79d8513": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "If positive treatment for LTBI is",
-      "sha256": "3485490a64a90470c3dc784e7193477cb6edf974ada3ff5984c26666b4d87d99"
-    },
     "study/101s/sentence/f504128de38b93395b96@f504128de38b93395b96d41ecdd5a4dcfe6594fdd57d25eec5b99c3d4c6e8499": {
       "source": "Hazzard 8e",
       "locator": "p. 1616",
@@ -522156,20 +521796,6 @@
       "locator": "section: RESULTS",
       "firstSix": "If the first bDMARD or JAKi",
       "sha256": "fb7f96e9136c02730f270585647288de7ba7576d1895b57d8c0bbcba11f6c043"
-    },
-    "study/101s/sentence/75e7d0ce84c7112201b9@75e7d0ce84c7112201b965bf2b318d0e376437fddeb2ff1470538fb2d2a0a702": {
-      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
-      "locator": "section: SCREENING",
-      "firstSix": "Annual screening with OCT and FAF",
-      "sha256": "8eaffdf97212fb31096a51035c82e7a1bf6aefeb656ae02f57b4275ede0b8d99",
-      "also": [
-        {
-          "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
-          "locator": "section: SCREENING",
-          "firstSix": "A baseline screening examination including fundus",
-          "sha256": "3a554ca0a67fa4ba3b80b59053aeed9bcbe7e3b3e4ee4f338132a57a0a7a9657"
-        }
-      ]
     },
     "study/101s/sentence/74d149abbd186f3cd24a@74d149abbd186f3cd24ab5ca5050a9a1d473c6b2723fc70c6a0b860de36af630": {
       "source": "guidelines/PubMed-41826212-Smolen-2026-EULAR-2025-RA-recommendations-abstract.xml",
@@ -523294,6 +522920,752 @@
       "locator": "section: Rituximab",
       "firstSix": "For patients with RMD receiving rituximab",
       "sha256": "404e3882a7fd2b0bca439a6467844c03cb3694fc4be83fae82aaa6c55b645535"
+    },
+    "study/101s/row/bc576f774cc4b2ce4159@6e3f9ff133b287c100658c1801b643f69725bcf0c6023ce19cfde6c92bb8eaa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1618",
+      "firstSix": "Older RA patients in Canada mean",
+      "sha256": "7465d0a46cc853573ab8a240bb0bf4fe3a3cd315d3d9efe3dc44a6a28e88d759"
+    },
+    "question/mcq-e382fa30650b4449c55eab84/current-practice@357371d1cb523befb3a739223ddb89762d1fba8e286eb801330c30c79f116852": {
+      "source": "guidelines/PubMed-41826212-Smolen-2026-EULAR-2025-RA-recommendations-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Initially MTX ideally in combination with",
+      "sha256": "61a3b4ff418872e4632c2c95c8c1b227235afe8f417c2e27c9b96c1a1897a390"
+    },
+    "question/mcq-e4a4dd9660e8aa3cd623b420/option/1@5b97984a568e92b7703a47b3923f2d0bce085316c2d53c33edc5ba5c272e0685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-5e98e5b4f20aeaa91b485dcd/option/0@75ac44134494f207c1b787f818ae29ba2055db4aaa89fe7f6468b532316dbcb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb"
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/option/3@75ac44134494f207c1b787f818ae29ba2055db4aaa89fe7f6468b532316dbcb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/option/1@dcac69585d7a73ad0cd993ff0b825e19c7ab0a6a6f5ad517072cc84041fcec0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1602",
+      "firstSix": "TABLE 100-3 PROVISIONAL CLASSIFICATION CRITERIA FOR",
+      "sha256": "c74b4aed4f49c0d4a74143ff0f95904aad3b52fe7be5165434b0465703a21f5e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "Rheumatoid factor and antinuclear antibody testing",
+          "sha256": "618d77d8909e3c1401474f0d6989878f330ada6b43caa1c51c7fb5808f57dec0"
+        }
+      ]
+    },
+    "study/101s/sentence/f27a8b730515daca0282@f27a8b730515daca02820cd8f0e7449f97066b0665b82b246c43a6b03654b79b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "This is an important consideration before",
+      "sha256": "160499e0d3f736436dd66e6b858534e92bcbae4574d9d73498290650dd589e70",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1612",
+          "firstSix": "Older patients with RA for more",
+          "sha256": "7f124f16ae14e08c32116da76e009ead49d874a4043e584a374515e7cfc5f81a"
+        }
+      ]
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/0@b1820bf14ccb77156f69f503c412d2470e1a9fad730aabef14921d7fd4145097": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "As tuberculosis is usually caused by",
+      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/option/1@81fbe9b79225c0e59ea06c5645fa0ef9efb313d11bbc5ca0ac08b13ed27e22ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Anti-CCP antibody measurement may be useful",
+      "sha256": "455cda5dc46fb8e53bbd0bb79c9bfad01ea460efa3022cab2f1801a823ecba6a"
+    },
+    "question/mcq-55806966640834d88ff96fbd/option/1@6a5b96d53da4824bfea46ef9fe143a440adbbf43cb4ba367c48813a3aa166ff9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "More than 90 of patients with",
+      "sha256": "3badd9627ee1232f40394c43675c72391ca1d094e9d377968f1b09b87a8a973d"
+    },
+    "study/101s/row/1954f51c08154d6a817c@387834754b563f89c67402a9872a62f282d9ad8d99515ca95b99ce4fb541b087": {
+      "source": "Harrison 22e",
+      "locator": "p. 2833",
+      "firstSix": "Current recommendations are for dosing up",
+      "sha256": "d5942c51c16bf431fffb33deba99858ac9bca206b325599360d5868c5f62def2"
+    },
+    "study/101s/row/b17be86dffb6fb40cfae@e7b28ec967e93d7cb9083d9a12d83e41e1a29bad310da5f98e8c64dfaf7be1f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Switching to a different class of",
+      "sha256": "a46992918d973e4695c34a42f8217c26fd8ba0b3e3e87199e329c40aa91cb1c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1616",
+          "firstSix": "Continuation of all DMARDs at current",
+          "sha256": "e861456f4bdf358e0ddae44f4b3a95704a39ee8d0746311eb4fe1bb13934e358"
+        }
+      ]
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/option/0@28cf5717a61b778fa929e643f912356c5c8d0ff6e7ba7d91e3f9465f5f27e29f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2878",
+      "firstSix": "Testing for chronic viral infections hepatitis",
+      "sha256": "dc1361f1df5c09a727f0d968151744c8d3bc1faa73c7e10ca38f910f861e9e04",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1622",
+          "firstSix": "This heterogeneous collection of disorders shares",
+          "sha256": "dd879c5a5039d93b623bc020e9dc03d57db7ba8dc421255fd3fd51fee5ff2602"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1622",
+          "firstSix": "This disease should be considered in",
+          "sha256": "dab9fc78129cd6a572537660882d02743017c76ffdfc3742da5c8f2ee6507176"
+        }
+      ]
+    },
+    "study/101s/row/84fd9b8435df2b545349@a659ef1227b525abd238bd56e78272ac53fd781672b4370463822b20b12c0789": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "Older patients with RA for more",
+      "sha256": "7f124f16ae14e08c32116da76e009ead49d874a4043e584a374515e7cfc5f81a"
+    },
+    "study/101s/row/ab54eb65ef226841135b@7c2e1ba55a9fdd0e81a186f2bebb5e8b39b1eba289ab932b371c8f71db63cf85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "As tuberculosis is usually caused by",
+      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
+    },
+    "study/101s/row/84fd9b8435df2b545349@d40197fdd3e30d7d70f6418dce811481dfe0372a5bc556eb9760b519c648b57a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1612",
+      "firstSix": "This is an important consideration before",
+      "sha256": "160499e0d3f736436dd66e6b858534e92bcbae4574d9d73498290650dd589e70"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/2@157aaec905651e995942f4ee547e1b33403375a38cc8d20ae1c6fdc532641d03": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "0 involvement 2-10 large joints 1",
+      "sha256": "2ab655be8441dbe28d9749e2c35cf0f69302ee831e2a968e0e230cc07fe02460",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1608",
+          "firstSix": "involvement of large joints 3 10",
+          "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+        }
+      ]
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/trap@542e7d6e686e2980ea69696ad143c87a3e5f3d6d3d57813ed453a39a00150f35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Short-term discontinuation of methotrexate for 2",
+      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/trap@4efae8336293f29760a32e7fdeb3993ce35f42e3beef2feb0c57b1e9647ec100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-55806966640834d88ff96fbd/trap@f140ff9955e7d5079f580fd48630d6527c98a13a621e1364533de950649f09c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Symptoms may include fever rash arthralgia",
+      "sha256": "825b9b4df98711ecfb16d042b4478fa7d60db2a0ec032ca3f3513cdddfbf196c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2835",
+          "firstSix": "Diagnosis can be difficult as DIL",
+          "sha256": "1ceec277879d58ef26b257ee76108c33d0491cc61ff98e8ba3db56c5a63072ec"
+        }
+      ]
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/trap@f4aabc5f73f3ddc436efcd38a57defd0ab771e13a9aa88d05bd60be340d9a36a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "As tuberculosis is usually caused by",
+      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/trap@05a1de40ba77924420b8ad02223bb54f79617b8c2827b45171299ca2b4220455": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1608",
+          "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+          "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+        }
+      ]
+    },
+    "study/101s/row/1954f51c08154d6a817c@c19a0e12c9bbe135c5059b8dcf75e7c2349c58af9b3544ff947b32fc965e0dc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1614",
+      "firstSix": "Half-life of 14 days chelate with",
+      "sha256": "e2607b1c38772e3cfead76fc5110bf5fcb877fe03c11d6f8fc6621721ee6e896"
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/2@d5c37d2b9bb09b1b2b1d77ebe21d64a39190e985e4b275c01f0434d272ab1891": {
+      "source": "Harrison 22e",
+      "locator": "p. 928",
+      "firstSix": "The two most commonly used tests",
+      "sha256": "25645aa28cf510b938908fd0b73f5988797cf11904043238c8009a5578bcfbfd"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/opening@9e58193a18057eacc828b383b8bb5486a1f26e40f676eb36cd518dc04a2b7740": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1608",
+          "firstSix": "involvement of large joints 3 10",
+          "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+        }
+      ]
+    },
+    "question/mcq-3eca612455045072cb43e410/option/2@31d90b0a55179976ebb270a0a6c76f12d3562639e8bd400f84962e248e693949": {
+      "source": "guidelines/PMC6827566-2019-EULAR-ACR-SLE-classification.json",
+      "locator": "section: References",
+      "firstSix": "ISN/RPS International Society of Nephrology/Renal Pathology",
+      "sha256": "ce3fd0aa0bea1264712b923d1c37a47537561127171260e45a87a1a259ee16f0"
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/option/2@4a852ffd2b594ff7ebd7f8be2edde17e85d371ffc9a8bf13f2d0e9424e789089": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "Earlier reports suggest a lower frequency",
+      "sha256": "46526aee83505ba3b1c93baa7a78fbc96f9d331009fa850b7e6be1959643a570",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1610",
+          "firstSix": "However this has not been confirmed",
+          "sha256": "125da4f75cb2dcd52fd929022caf7d51a3d49fe21a8143ede892e62fd8118c0e"
+        }
+      ]
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/option/2@99ff1f73bcef10af1de005cf778801074a6cb5ef92b98d96d5adf2632539e8f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Short-term discontinuation of methotrexate for 2",
+      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
+    },
+    "question/mcq-e4a4dd9660e8aa3cd623b420/option/1@3fcf4103aa5a074b8f74fcb0adce15c5674e4122d7e243d96ee17719c7205b35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "Furthermore the presence of these antibodies",
+      "sha256": "3bf0b07ffc4e1081aae2370f5ca1a44ffb281b5d6ffe9cca67b19d2fd903229b"
+    },
+    "question/mcq-55806966640834d88ff96fbd/option/2@b3bc0cc71ca44e974891c6bb86bf9b9073d2301bfa65944bf6a24d073e9b3aed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Clinical features and diagnostic criteria An",
+      "sha256": "7fe972d1ae0af3f5e6df205cf54f4bd0e03a79c95ba97c4598e1bcd524c5d0e6"
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/3@66762c87c527d96968e4d5cfb89d14ab5520b6bc31a7db03e9e48969bcae2830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Switching to a different class of",
+      "sha256": "a46992918d973e4695c34a42f8217c26fd8ba0b3e3e87199e329c40aa91cb1c6"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/option/0@e54500c5e608a8601eb262d6c50efcf1aa6ea94156c68b6c7d7d4d6ba852a345": {
+      "source": "Harrison 22e",
+      "locator": "p. 2878",
+      "firstSix": "TABLE 373-3 Differential Diagnosis of Sjögren's",
+      "sha256": "068115ea69997e990e2dacd49a61d487a3549da318910d3a705ac27484f148b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1622",
+          "firstSix": "The differential diagnosis of unilateral or",
+          "sha256": "8a5f25c6a2de0aecb3336fccf1c15c409a506820c35c6887ebb38f6d404053e6"
+        }
+      ]
+    },
+    "question/mcq-55806966640834d88ff96fbd/option/1@7889dfd1ebf42f8e735ceb042c5ddd3dbd280b033f51898bb6a45564a8d135fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "DIL tends to be less severe",
+      "sha256": "3e3ee084b8cbe074fbf75572fa429010f51052abef3e3145699c4890ab917979",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1625",
+          "firstSix": "Procainamide procainamide-induced lupus PIL and hydralazine",
+          "sha256": "a5859e865b00f24eee98c166ebfd73db4abe5284c4f1a82efbdbc1425d007ecf"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2835",
+          "firstSix": "Diagnosis can be difficult as DIL",
+          "sha256": "1ceec277879d58ef26b257ee76108c33d0491cc61ff98e8ba3db56c5a63072ec"
+        }
+      ]
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/opening@2472e87158707ecdca980c642cfdd1e842d5127ae0090a0062cfc857319e9f64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Influenza and pneumococcal vaccines should be",
+      "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c",
+      "also": [
+        {
+          "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+          "locator": "section: Methotrexate",
+          "firstSix": "Non-rheumatology providers e.g general pediatricians and",
+          "sha256": "b472a27a28ca037e8d262f8169806e40b350fbb6e587bb28516d956f66bd36ee"
+        }
+      ]
+    },
+    "study/101s/row/ab54eb65ef226841135b@770cd06cfca71b412660a2da07314af90d384a262d638bb65abb8a91bfb7f9ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "If positive treatment for LTBI is",
+      "sha256": "3485490a64a90470c3dc784e7193477cb6edf974ada3ff5984c26666b4d87d99",
+      "also": [
+        {
+          "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "שימוש ב IGRA כבדיקת קו ראשון",
+          "sha256": "233f8bd4a175275d7dac807bce13c208527b84bce68ee88c8d806dd133b7e6ec"
+        }
+      ]
+    },
+    "study/101s/sentence/1cbe3927994796d5e5b1@1cbe3927994796d5e5b155c0ac186b53bed50e94fc85bce50872e7c667b2c045": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "If positive treatment for LTBI is",
+      "sha256": "3485490a64a90470c3dc784e7193477cb6edf974ada3ff5984c26666b4d87d99",
+      "also": [
+        {
+          "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "שימוש ב IGRA כבדיקת קו ראשון",
+          "sha256": "233f8bd4a175275d7dac807bce13c208527b84bce68ee88c8d806dd133b7e6ec"
+        }
+      ]
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/opening@668cc8a80f6a6b2a99c75e571579045a9d5c69b5e63540735772d910a38d05ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Short-term discontinuation of methotrexate for 2",
+      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d",
+      "also": [
+        {
+          "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+          "locator": "section: Methotrexate",
+          "firstSix": "For patients with RMD holding methotrexate",
+          "sha256": "4acf0989a8489e4e454c55fd4468611879d67d00f672c492deefab9dd2b4ead8"
+        }
+      ]
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/3@85b713ddf96c6069e8736a5b07529e92da0d00fe96dd3abc49c4fb84a3be09ee": {
+      "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "שימוש ב IGRA כבדיקת קו ראשון",
+      "sha256": "233f8bd4a175275d7dac807bce13c208527b84bce68ee88c8d806dd133b7e6ec",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2851",
+          "firstSix": "If positive treatment for LTBI is",
+          "sha256": "3485490a64a90470c3dc784e7193477cb6edf974ada3ff5984c26666b4d87d99"
+        }
+      ]
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/option/3@8b659644c6f72f7d705c4ffc4fc3521bef0e22ec44aa125edb0d8f91710b8831": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1613",
+      "firstSix": "Rheumatoid nodules are the most characteristic",
+      "sha256": "2e3b0d9187e7d595f08d4152b347cef5aaefd3c2e7af05ba3e46bfc5e4480eec"
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/0@98d8803dc2ebfb69aff1b17b91b274221ec607a2bc9f78462e73976777e8889e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Addition of non-TNF inhibitor bDMARD or",
+      "sha256": "9e233fbf34a162536c0dc42015ef259ce330e289465709b8f8e4158690a6830c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1614",
+          "firstSix": "May exacerbate NYHA class III/IV heart",
+          "sha256": "6132b7a5d03ca94d0c5229f1d4d67edb0e776129a4969e32b5f6dcdd69f8a89f"
+        }
+      ]
+    },
+    "question/mcq-55806966640834d88ff96fbd/trap@faf9c86240152ec9b345266329e0ace5d64bb44eb7a3a0e586674c1810e4ad9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Shoulder pain 75 90 is more",
+      "sha256": "e28519ea051701c2000f14ea8b880d6b3483e20ce9fcb3cee1f518d52c9d24c2"
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/trap@bb02fc494ca80848374ce825dc8f3024a6b2f8d8c1b54117b1d64ce372ecc104": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Short-term discontinuation of methotrexate for 2",
+      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/trap@33b8f81c2ca3538177dc7a8413c5ac76b3147b7d019bc1fde7f879450d1d0ef6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/trap@ade7ca1197aefd1629463479426bfc96ec99a4012055f30253fc9d6240e00c14": {
+      "source": "Harrison 22e",
+      "locator": "p. 2886",
+      "firstSix": "TNFi adverse effects include development of",
+      "sha256": "229d915c281bd6886d05a80518fd89e3aa0f8025356a145920a4756fb5c295f1"
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/trap@5ed66023cf62592f18cc25ccfe4dda9f71c07bc4bba1f70daf2414d4fed45ecd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "Earlier reports suggest a lower frequency",
+      "sha256": "46526aee83505ba3b1c93baa7a78fbc96f9d331009fa850b7e6be1959643a570"
+    },
+    "question/mcq-55806966640834d88ff96fbd/opening@7c55fd29cb66d5942c63d6f6b1d3748d2e08cef0da524953875d44ce2c8ffdda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Procainamide procainamide-induced lupus PIL and hydralazine",
+      "sha256": "a5859e865b00f24eee98c166ebfd73db4abe5284c4f1a82efbdbc1425d007ecf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2835",
+          "firstSix": "Symptoms may include fever rash arthralgia",
+          "sha256": "825b9b4df98711ecfb16d042b4478fa7d60db2a0ec032ca3f3513cdddfbf196c"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2835",
+          "firstSix": "Diagnosis can be difficult as DIL",
+          "sha256": "1ceec277879d58ef26b257ee76108c33d0491cc61ff98e8ba3db56c5a63072ec"
+        }
+      ]
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/option/3@8d97bc5eb3149fe43a781a5ac53447203f2b92850dec7eda5c3c2ae11adb83e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2849",
+      "firstSix": "The clinical efficacy of leflunomide an",
+      "sha256": "f9d9a73b64241b5be8f84f5528a06f31445e87805cada854187d397ee807f359",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1614",
+          "firstSix": "Side effects diarrhea reversible alopecia elevated",
+          "sha256": "ed70fe3af0b15afcd92100da3c6cd9c0b844dcb8a7c4962b57117aa99857f487"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1615",
+          "firstSix": "Great caution and dose adjustment are",
+          "sha256": "c360f159b58f11e2eff9fffb4335ecce9f139f0d99943b3f5050f21998e76c79"
+        }
+      ]
+    },
+    "study/101s/row/1954f51c08154d6a817c@fab5ec20dbfd670b9801d42cb54149d9a962abbec6a52ff0b2e966d7f99b953c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1614",
+      "firstSix": "Half-life of 14 days chelate with",
+      "sha256": "e2607b1c38772e3cfead76fc5110bf5fcb877fe03c11d6f8fc6621721ee6e896"
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/1@7b15560146a25b6562521952438331ed422faeeb257dd51ed00db99895bd2ff6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In both cases pulmonary function testing",
+      "sha256": "eab1845a4314260b154f011cf8e0ac92fe2d32ef0f4744b66e7e28ebd1bcc496"
+    },
+    "question/mcq-e382fa30650b4449c55eab84/current-practice@14329c9c437ea742207c18d6f3012fd0076902786956028ed642c229f7d694e3": {
+      "source": "guidelines/PubMed-41826212-Smolen-2026-EULAR-2025-RA-recommendations-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Initially MTX ideally in combination with",
+      "sha256": "61a3b4ff418872e4632c2c95c8c1b227235afe8f417c2e27c9b96c1a1897a390"
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/option/2@e1a61b4f6b6c16b497ad13a14261a21b2b4982115fcbf3f8276a8eb99c22adf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Serum IgM RF has been found",
+      "sha256": "aa2f49988a5a78734d83cfeacf9361ba8294bfe0c0c191bb9dda369e943806b8"
+    },
+    "study/101s/row/b17be86dffb6fb40cfae@e9a6bf4b6305ea482c7f1cfdd608b63ca5e281ea33b0c2fc67479cdc675fddf6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Anti-TNF agents should be avoided in",
+      "sha256": "edc6e270c18f729b7da42ad04797babb7320ad242ece3cbd1125f695e5cb1249"
+    },
+    "study/101s/sentence/7d7d2bd27c2e9e9bb849@7d7d2bd27c2e9e9bb849a9202b2f11f914177b46c6194ca2ff10947bd99e2801": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: SCREENING",
+      "firstSix": "A baseline screening examination including fundus",
+      "sha256": "3a554ca0a67fa4ba3b80b59053aeed9bcbe7e3b3e4ee4f338132a57a0a7a9657",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+          "locator": "section: SCREENING",
+          "firstSix": "Annual screening with OCT and FAF",
+          "sha256": "8eaffdf97212fb31096a51035c82e7a1bf6aefeb656ae02f57b4275ede0b8d99"
+        }
+      ]
+    },
+    "study/101s/row/1954f51c08154d6a817c@154d0ce6cdbcb2104c8ec2b0bc85c37805caf76810c902eeaab78da9f29da455": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: SCREENING",
+      "firstSix": "A baseline screening examination including fundus",
+      "sha256": "3a554ca0a67fa4ba3b80b59053aeed9bcbe7e3b3e4ee4f338132a57a0a7a9657"
+    },
+    "study/101s/row/b17be86dffb6fb40cfae@82ba44f3d18d1639cdcac113d776922fa7dc1a2ba059d5bc95365cfe451636ef": {
+      "source": "guidelines/PubMed-41826212-Smolen-2026-EULAR-2025-RA-recommendations-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "With sustained remission DMARDs may be",
+      "sha256": "9867a88da2bac75a049cc22261bb343d19efe06d254b06ab79be8dac17f50bbe"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/option/0@8d1e32ab711e883f185382722e529dd50f5890cc1f0fbc623bfe3a747d2c892b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "SCORE A Joint involvement 1 large",
+      "sha256": "070b482a5c3f5fae7d0a5dbf611696374406160c12b13320c450a4a47ac6760f"
+    },
+    "question/mcq-55806966640834d88ff96fbd/option/2@7d9f17f411b54daf2c823968ed4bd9f7cb4185f39d87dce6926a1e1c6dbd2d59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Clinical features and diagnostic criteria An",
+      "sha256": "7fe972d1ae0af3f5e6df205cf54f4bd0e03a79c95ba97c4598e1bcd524c5d0e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1601",
+          "firstSix": "Other associated symptoms include prolonged morning",
+          "sha256": "f892e5d94b48e4ca27ed66d1933c7d4f9a727866d8b19d1b1c54f3540644c8f9"
+        }
+      ]
+    },
+    "study/101s/row/bc576f774cc4b2ce4159@41d163f2e857ac828a928e003dbf051e3905b50bbfb1c9fd3d477bfd18ef693a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1618",
+      "firstSix": "Low-dose glucocorticoid may be considered for",
+      "sha256": "2f1cb813a349ec3f86415ba6538684a7d1a8a8870b7f8806779cfabc359a3680"
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/option/0@d457644a55738fe68c9ff8d97171e7cf0bde8f5be4fa88e2aa3e173a8e3cf10c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1610",
+          "firstSix": "Unlike in their younger counterparts LORA",
+          "sha256": "8eecd2dca0cefb21aa56d22f57079dc2ff9b4278cc75f75caa3f015994eb2ad3"
+        }
+      ]
+    },
+    "question/mcq-5e98e5b4f20aeaa91b485dcd/option/0@ce299b9333ba8ff3c6a286c5dd93a751cde734d629f84f9297e06356aa7d7389": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "Earlier reports suggest a lower frequency",
+      "sha256": "46526aee83505ba3b1c93baa7a78fbc96f9d331009fa850b7e6be1959643a570",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1610",
+          "firstSix": "However this has not been confirmed",
+          "sha256": "125da4f75cb2dcd52fd929022caf7d51a3d49fe21a8143ede892e62fd8118c0e"
+        }
+      ]
+    },
+    "study/101s/row/ab54eb65ef226841135b@effd12e812908cfeb5141fe1e44978b1eeb714e7bee501723d9a2def89327047": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "1994 33 8 735 739",
+      "sha256": "763292f678d9945bf5038fbea11b529cb2910a8047639fdd8237775295c02746"
+    },
+    "study/101s/row/b17be86dffb6fb40cfae@c13cf6413d323af60a19303b560b7fe47917d80af97250d1aa61468882d7c16c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Dose reduction recommended over discontinuation",
+      "sha256": "fd02361b704d7e80be360eb49b3b8f97dc2ccdb6a0a8d37ad377e0d3d0f47a41"
+    },
+    "study/101s/row/b17be86dffb6fb40cfae@d8f71d61e3e9e46a7bb12b0a3f3f003d7b3c18ff4a80c7460c5af95396e74878": {
+      "firstSix": "Continuation of rituximab for patients at",
+      "locator": "p. 1616",
+      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/option/3@8d7d4b6e3e41dd6771124206652ce2a1391c0548c6140d67a42cae172cc2fee2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Short-term discontinuation of methotrexate for 2",
+      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/option/1@af905da0b05c1beacf56b5bd6564f3f579bcb7ab71efaa49780334df875dfbb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "study/101s/sentence/020cfc3dcea670e48b07@020cfc3dcea670e48b0762fb61363c5ebde535d262df8be8471b731ffb488fbf": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: RISK FACTORS",
+      "firstSix": "Beyond dose and duration concurrent renal",
+      "sha256": "8645553d12c5fef854cef5419a0334b4447af03d014bc5df3e4c8982369be459",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+          "locator": "section: SCREENING",
+          "firstSix": "Annual screening with OCT and FAF",
+          "sha256": "8eaffdf97212fb31096a51035c82e7a1bf6aefeb656ae02f57b4275ede0b8d99"
+        }
+      ]
+    },
+    "study/101s/row/b17be86dffb6fb40cfae@6f2835c778cf8a65f095df10f314b1e56a5392913959dd42b3de811386b5b3f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Gradual discontinuation recommended over abrupt discontinuation",
+      "sha256": "95cabdc6dc1e5de6198b6061e205a4ef6441a2ad60a1c79ba651f9b4ca4b7556",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1616",
+          "firstSix": "Dose reduction recommended over discontinuation",
+          "sha256": "fd02361b704d7e80be360eb49b3b8f97dc2ccdb6a0a8d37ad377e0d3d0f47a41"
+        }
+      ]
+    },
+    "question/mcq-fa0581d6f44912ccf4d1f0f5/option/3@e670052854c6fcd4fb3197bee3c6dbdef2193b60d136197d2189a66f59d7c782": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Switching to a different class of",
+      "sha256": "a46992918d973e4695c34a42f8217c26fd8ba0b3e3e87199e329c40aa91cb1c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1616",
+          "firstSix": "Continuation of all DMARDs at current",
+          "sha256": "e861456f4bdf358e0ddae44f4b3a95704a39ee8d0746311eb4fe1bb13934e358"
+        }
+      ]
+    },
+    "question/mcq-345208681a53f5565b36e6b5/opening@bf3db792741290c73ef793c04895d3d3ff66eb99cd59115def6d7132d1705df5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "question/mcq-55806966640834d88ff96fbd/opening@c1473e9772b3b22f08913dda5047f827e044a3e49bf739dbf3f826f1ca37e935": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Total electrical alternans P-QRS-T with sinus",
+      "sha256": "771a5d4ca455115882b7deb494ea931410cb4f7444c3fd8fc66f8bcd65ce03ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2081",
+          "firstSix": "Reductions in amplitude of the QRS",
+          "sha256": "86e7ed7f3d2ad93153b6aa651674896ff018e553450de51c7c484afe0d98ce25"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2082",
+          "firstSix": "Diagnosis Because immediate treatment of cardiac",
+          "sha256": "4d3eebe11904c5724f97e972f942c6c679bb8972bc247a4cbb03e93bad80917f"
+        }
+      ]
+    },
+    "question/mcq-089f5e7bee6ff0439beb7058/option/2@c3fab2de43520667fa966274745a547ff6b6939c695a57337ff8f3360470c870": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1615",
+      "firstSix": "Great caution and dose adjustment are",
+      "sha256": "c360f159b58f11e2eff9fffb4335ecce9f139f0d99943b3f5050f21998e76c79",
+      "also": [
+        {
+          "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Methotrexate if eGFR 30 ml/min/1.73m2 increased",
+          "sha256": "86818edbd229b6a78618a76aa3a8c5d5d92920a900edccdfc2e189f9532748cc"
+        }
+      ]
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/2@56a4fd42d9c30c329ebe12ad791ea952964a04be3a4cab8e70706639d277f920": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "The most important risk associated with",
+      "sha256": "4d9859bc37e7c24df8711d3a60e7c43e52854216cc8f32a1466cb471abbe4b3e"
+    },
+    "question/mcq-1e0a386f06ead1859e01f5c4/option/1@f858b605c94cd12bb67d419bb04c4b9412642c7a01fbfc3f8945fcd8c307873c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "ILD may also occur in patients",
+      "sha256": "4a15531f93b54426956004044750b22e822dfe45f232b1bd56bb20530746c1ea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2840",
+          "firstSix": "In both cases pulmonary function testing",
+          "sha256": "eab1845a4314260b154f011cf8e0ac92fe2d32ef0f4744b66e7e28ebd1bcc496"
+        }
+      ]
+    },
+    "question/mcq-345208681a53f5565b36e6b5/option/0@78d01caf92156061147a5b3620d30ce85b027a1f4a16766bc021861ca203dd27": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "The knee is the joint most",
+      "sha256": "695a1695b7abf09c5faa8b8387291b54635e7a22d98f896b624f9db8a2f16c72"
+    },
+    "study/101s/sentence/a25bccff2194aaaad7bc@a25bccff2194aaaad7bcb568560854a101b0e4dc2d77c13a652e7308433bbfa1": {
+      "source": "guidelines/PubMed-41826212-Smolen-2026-EULAR-2025-RA-recommendations-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Initially MTX ideally in combination with",
+      "sha256": "61a3b4ff418872e4632c2c95c8c1b227235afe8f417c2e27c9b96c1a1897a390",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2886",
+          "firstSix": "JAKis have a higher risk of",
+          "sha256": "71e57955d12d13dbc495357cbd5c70fc6494b6120794251831d536a4f34c4fb0"
+        }
+      ]
+    },
+    "question/mcq-cfab57b8fd5040313f58e263/option/0@4edea2602d268b9b7d289f2f80dcfc0a6095153d7af6d6fe5a02d3afdbc26144": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "Overall women are affected by the",
+      "sha256": "38e78a2611817864f59781274259286f19f00d5e6516b1543fe25b61baaf7ea6"
+    },
+    "question/mcq-345208681a53f5565b36e6b5/option/0@86c3a34e10d45e1cf8a3c83f589eb05fde8dfe5f4fa62dd4549f5b7c0aa89506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "involvement of large joints 3 10",
+      "sha256": "fccdc942af53e055e6241665f2cd479cbee927846f75346d13b42d880be160a1"
+    },
+    "study/101s/row/1954f51c08154d6a817c@76b9236bf5d35e481dc91ddc2d533472d646176dc86414afc10a99ca9256f0b1": {
+      "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+      "locator": "section: SCREENING",
+      "firstSix": "Annual screening with OCT and FAF",
+      "sha256": "8eaffdf97212fb31096a51035c82e7a1bf6aefeb656ae02f57b4275ede0b8d99",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41232611-AAO-2025-hydroxychloroquine-retinopathy-abstract.xml",
+          "locator": "section: RISK FACTORS",
+          "firstSix": "Beyond dose and duration concurrent renal",
+          "sha256": "8645553d12c5fef854cef5419a0334b4447af03d014bc5df3e4c8982369be459"
+        }
+      ]
     }
   },
   "corrections": {
@@ -526910,8 +527282,8 @@
       "change": "e5f756b81e4e466f345e45cbaa08bfa426e12e7934e16e50ae289a56343296f6"
     },
     "question/mcq-089f5e7bee6ff0439beb7058": {
-      "issue": "explanation-contrast",
-      "change": "8274ebce398a5ad802f7663c3735ea2e0daac5c0c2c4576d9624ec5fbccf4ae3"
+      "issue": "t8-2712/s101/mcq-089f5e7bee6ff0439beb7058",
+      "change": "4901ed133c3c08874f1e6b2b1659567fdc0a2d5a9867bdbe41f48a1699ca8d3f"
     },
     "question/mcq-08a2199111120e72eddbfce6": {
       "change": "4faede832e5e39accc676badfef047df6f72cb56202b4e5a703edf3bfe01aa41",
@@ -527458,8 +527830,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-0d4c83f971ce207b3fea21cc": {
-      "issue": "lost-facts-2612/mcq-0d4c83f971ce207b3fea21cc",
-      "change": "d7fd6335d65292c138ca542f8a47852f12160bff4d184684571b8234370087f0"
+      "issue": "t8-2712/s101/mcq-0d4c83f971ce207b3fea21cc",
+      "change": "ce53e46e9a9b95d6721f7b64512a7d8996dc5d115759320369d50b4fb0c9318c"
     },
     "question/mcq-0d5e43e05179dc192d804f19": {
       "issue": "explain-2612",
@@ -529214,8 +529586,8 @@
       "change": "8488f3deb18ec79da2d58fabe90c0e01e9865b8d80fc4e373d5f8ffafbff074b"
     },
     "question/mcq-1e0a386f06ead1859e01f5c4": {
-      "issue": "explanation-contrast",
-      "change": "34c92ceda9663f8abf8e106a1b52761aa0fbf5088a3df1b359ebf44ba9803ff8"
+      "issue": "t8-2712/s101/mcq-1e0a386f06ead1859e01f5c4",
+      "change": "7579e54eb5c3253dc91202eee4a679033630b0f290166152b6bef433db60e24b"
     },
     "question/mcq-1e0e68d8661ceead80e58999": {
       "issue": "weakfix-batch02-mcq-1e0e68d8661ceead80e58999",
@@ -531682,8 +532054,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-345208681a53f5565b36e6b5": {
-      "issue": "explanation-contrast",
-      "change": "7dd67c3577b9f509879f73c7fe60cd2d94e7b0fcaf2f69368c87a98478b838f8"
+      "issue": "t8-2712/s101/mcq-345208681a53f5565b36e6b5",
+      "change": "150853d95e1a3ecf888f3cee4cd63e6a8733c5b6304b183413c854db1ba8fc7e"
     },
     "question/mcq-3452f8f6cfd764cc9e8162f6": {
       "issue": "t1-2612/s47/mcq-3452f8f6cfd764cc9e8162f6",
@@ -532778,8 +533150,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-3eca612455045072cb43e410": {
-      "change": "dbbbd62e98487868caabf4d451892224a88f214975b8eca93ac09a550f8e975d",
-      "issue": "explanation-contrast"
+      "issue": "t8-2712/s101/mcq-3eca612455045072cb43e410",
+      "change": "32f13c0193233306c42d8f617119bb1add8581720422046548e766b374f81ce8"
     },
     "question/mcq-3ecaf0a02669e15854ee5d94": {
       "change": "c195d8ad87052f82d63005bc6a7ece32f155b7dcf9b9d71aabd61d1e9b03ca71",
@@ -535358,8 +535730,8 @@
       "change": "19fc3aa8db14941c094dd4f4336b28bf3a9570b1b5b9232b5f98097c52836fa8"
     },
     "question/mcq-55806966640834d88ff96fbd": {
-      "issue": "C43",
-      "change": "aba85fb585520a7b5be79a4af7407b6bea5d8daefbe75e58a326983c6968b1f1"
+      "issue": "t8-2712/s101/mcq-55806966640834d88ff96fbd",
+      "change": "f9503f5a337847d466509f8c3ea10f575a578acdeaaffe713326356452ecd8dd"
     },
     "question/mcq-55865337b496f04c652ddeb9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -536394,8 +536766,8 @@
       "change": "177d13ccfc56241c32dfb5dac173c7523476158f33aa82970304d9bbd6584550"
     },
     "question/mcq-5e98e5b4f20aeaa91b485dcd": {
-      "issue": "C40",
-      "change": "cdd4a859a64d957a9cb4535eb21e27a30f93741dff7f1f5729b17f2badb4ff61"
+      "issue": "t8-2712/s101/mcq-5e98e5b4f20aeaa91b485dcd",
+      "change": "2276a2bb20f72fb35a0faee6a49b4b4809be0545f75ab9f1aa672056617afaab"
     },
     "question/mcq-5e9efcb8d96b8433064aa7f3": {
       "issue": "arguable1223/mcq-5e9efcb8d96b8433064aa7f3",
@@ -538538,8 +538910,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-72becbbac8fad71fc6ce7dd8": {
-      "change": "bd471ae2432a968bff7d94eebd6c5997cc2e5dd0994ba80fdee727ed8db9cb74",
-      "issue": "explanation-contrast"
+      "issue": "t8-2712/s101/mcq-72becbbac8fad71fc6ce7dd8",
+      "change": "aa946de82c8dd8d4a670af01a8c70ec906e25d7087c6f460d928254f2b550f4a"
     },
     "question/mcq-72d1c2e051e8228f0ee8098c": {
       "change": "ddf13831306b943ac6f5d6e9ab6d3c08520c5d38431296baa92cd6a459707b76",
@@ -548306,8 +548678,8 @@
       "change": "d8943c37271641ddca6bf01ae232c84efbf361daf225176a7449d3eb6b32b33f"
     },
     "question/mcq-cfab57b8fd5040313f58e263": {
-      "issue": "explanation-contrast",
-      "change": "62a626dd699bd6519b0e7cfbb26d329c03f02bcccec379741115a55e413c3bba"
+      "issue": "t8-2712/s101/mcq-cfab57b8fd5040313f58e263",
+      "change": "62bfe014c46ce65b5cdd7d31a27edf70a082f637076aea002e000f5a18c60066"
     },
     "question/mcq-cfb4d4ccf28e4432c382f7ae": {
       "change": "8f7023206974e46c12fe45f14fcdf1147bf0d28737fcc2ad3340f16139063e3e",
@@ -550382,8 +550754,8 @@
       "change": "f550e3bb80675b64fb6286ccd1ef27351bef2d54fd8cfa7652389acf820b8400"
     },
     "question/mcq-e382fa30650b4449c55eab84": {
-      "issue": "explanation-contrast",
-      "change": "2cc0e2c2cc1f3f09098c60a3370e8178a4d09435408ded4de18b407c5cb724f0"
+      "issue": "t8-2712/s101/mcq-e382fa30650b4449c55eab84",
+      "change": "dee64de9c196de0027e634a3e2283bff1851b64e21e16e3d3aa2e9c182e03193"
     },
     "question/mcq-e385dcfe68447dc51fe4abd7": {
       "issue": "lost-facts-2612/mcq-e385dcfe68447dc51fe4abd7",
@@ -550510,8 +550882,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-e4a4dd9660e8aa3cd623b420": {
-      "change": "1c3d92b3c4325eb1fffe28ac9f3b1497199e786833ca34b49360f585bcb269ae",
-      "issue": "explanation-contrast"
+      "issue": "t8-2712/s101/mcq-e4a4dd9660e8aa3cd623b420",
+      "change": "55b18fb6038fdddd143d0141c1cb82438ca6776aede88b9f18e35b6f97f7d2cc"
     },
     "question/mcq-e4aa55656625577ab9c40267": {
       "issue": "approved-surplus-mcq-e4aa55656625577ab9c40267",
@@ -552898,8 +553270,8 @@
       "change": "4e93cfb959e6a20c3360f329d6c10a3d282a3ad0285f623f0791abd0c0bdac2f"
     },
     "question/mcq-fa0581d6f44912ccf4d1f0f5": {
-      "change": "b7608f047d5bcc25e1335ae1a1a08a47937d0d560b9558acb56d87a1db962588",
-      "issue": "explanation-contrast"
+      "issue": "t8-2712/s101/mcq-fa0581d6f44912ccf4d1f0f5",
+      "change": "2285aa398d9d49f4d942f65b1c90711eff1e4ebb5e4f10a5f562bebc8f57e630"
     },
     "question/mcq-fa12d74c7ad0a688dc6e7762": {
       "change": "3a9a913393cdde6d28585d8c9a78ae3d269eb3dbff5c1c2a47d0990f3bc046ce",
@@ -559510,8 +559882,8 @@
       "change": "8776b6a4ab76871b71671f79134bae14e55e43d8ab3b344f4a82bf97db586dc7"
     },
     "study/101s": {
-      "issue": "law-2612/s101/101s",
-      "change": "4db4b44332ca86e8ebfcfde797d47f04283ef71e60d20b26b501b09e2a064a34"
+      "issue": "t8-2712/s101/101s",
+      "change": "a281c94785871eb6c27d2c49e6f2eac901f26c600b4d43087836e42bab60aa7f"
     },
     "study/102s": {
       "issue": "lost-facts-2612/102s",
