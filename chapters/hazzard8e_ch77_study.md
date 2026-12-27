@@ -42,7 +42,7 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 
 ## Which anticoagulant, and how much
 
-**A DOAC before warfarin**, because it bleeds less into the brain. **Apixaban before rivaroxaban**, because it bleeds less at all<span class="study-source-link"> (Beers, 2023)</span>. A patient who is stable on warfarin (more than 70% of the time in range) can stay on it. If the INR does not stay in range, change to a DOAC.
+**A DOAC before warfarin**, because it bleeds less into the brain. **Apixaban before rivaroxaban**, because it bleeds less overall<span class="study-source-link"> (Beers, 2023)</span>. A patient who is stable on warfarin (more than 70% of the time in range) can stay on it. If the INR does not stay in range, change to a DOAC.
 
 **The dose in atrial fibrillation**
 
@@ -50,8 +50,8 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 |---|---|
 | **Apixaban** | **5 mg twice a day.** 2.5 mg twice a day when **2 of 3** are true: age 80 or more, 60 kg or less, creatinine 1.5 mg/dL or more. Israel: 2.5 mg also at a creatinine clearance of 15 to 29 mL/min. |
 | **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It bleeds more from the gut. |
-| **Edoxaban** | 60 mg a day. 30 mg at a clearance of 15 to 50 mL/min, at 60 kg or less, or with a strong P-glycoprotein inhibitor. It protects less above 95 mL/min. |
-| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It bleeds more from the gut. |
+| **Edoxaban** | 60 mg a day. 30 mg at a clearance of 15 to 50 mL/min, at 60 kg or less, or with dronedarone, cyclosporine, erythromycin or ketoconazole. It protects less above 95 mL/min. |
+| **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30, and never with dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth. It bleeds more from the gut. |
 | **Warfarin** | An INR of 2 to 3 for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
 
 **On dialysis, or below 15 mL/min,** give no dabigatran, rivaroxaban or edoxaban.
@@ -60,11 +60,15 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 
 **Now:** in Israel apixaban is not recommended there, and not on dialysis<span class="study-source-link"> (apixaban guide of the Ministry of Health, 2026)</span>.
 
-**Before you start, and later:** weight, creatinine, liver, memory and his other drugs. Check the kidneys **once a year**, and every 6 months when they are weak. Below 50,000 platelets decide case by case. Severe cirrhosis (Child-Pugh C) forbids every DOAC. With full-dose dabigatran or rivaroxaban give a proton pump inhibitor.
+**Before you start, and later:** weight, creatinine, liver, memory and his other drugs. Check the kidneys **once a year**, and every 6 months when they are weak. On dabigatran check them at once when he has diarrhea or drinks too little. Below 50,000 platelets decide case by case. Severe cirrhosis (Child-Pugh C) forbids every DOAC. With full-dose dabigatran or rivaroxaban give a proton pump inhibitor.
 
 **Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory. Without bleeding, hold it at an INR of 3.5 to 10 until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
 **A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, or andexanet where you have it. A long aPTT without anti-Xa activity means dabigatran.
+
+**After a bleed from the gut** he may start again once the cause is treated and the benefit is weighed anew.
+
+**A pacemaker is put in or changed while he takes warfarin:** at a stroke risk of 5% a year or more go on with warfarin. Stopping it for a heparin bridge brings more bleeding into the pocket.
 
 **He cannot take an anticoagulant for long:** close the left atrial appendage (**Watchman**). Then warfarin for 45 days, aspirin with clopidogrel for 6 months, and aspirin for life. A surgeon can close it during a heart operation.
 
@@ -79,7 +83,7 @@ In stable coronary disease, more than 1 year after a stent or bypass, the antico
 
 ## Slow the heart, or bring back the sinus rhythm
 
-**Slow it** when the old patient has few or no symptoms. Rhythm drugs went with more deaths above age 70. **Bring back the sinus rhythm** when AF gives him symptoms.
+**Slow it** when the old patient has few or no symptoms. Rhythm drugs went with more deaths above age 70. **Bring back the sinus rhythm** when AF gives him symptoms. If you are not sure that they come from AF, bring it back once and see whether he feels better.
 
 **Now:** the sinus rhythm is also offered in the first year after the diagnosis<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
@@ -197,7 +201,7 @@ A block that gets worse on exercise lies below the node.
 | **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then a beta-blocker or diltiazem into a vein. In old age it is mostly AV nodal reentry. |
 | **SVT, unstable, or adenosine fails** | Cardiovert at once. |
 | **With pre-excitation (delta wave)** | Ibutilide or procainamide into a vein. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone. |
-| **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95% |
+| **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart. |
 | **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%. |
 | **Torsades de pointes** | Magnesium 1 to 2 g into a vein. Stop the drug that prolongs the QT, and put the potassium right. |
 | **Extra beats, short runs without symptoms** | Look for coronary disease and a weak ventricle. In a healthy heart they are harmless. |
