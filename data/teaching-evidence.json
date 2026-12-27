@@ -20399,12 +20399,6 @@
       "firstSix": "A normal forward digit span is",
       "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
     },
-    "question/mcq-09886a43017d5796064860e1/option/3@c05e54be471283151f1aa5ad56976ae1fd64295dd0dfebe06055f14e7a9c8f16": {
-      "source": "Hazzard 8e",
-      "locator": "p. 139",
-      "firstSix": "Confusional states such as delirium are",
-      "sha256": "a1fc984dcf522dca5aae35c790c33510df0a7cc157244fc84a779f345ea35b66"
-    },
     "question/mcq-09886a43017d5796064860e1/trap@9160493d944052615bdded16947e0a78cb9fe2f8e08006f2a2d59741920694f5": {
       "source": "Hazzard 8e",
       "locator": "p. 139",
@@ -181399,12 +181393,6 @@
       "firstSix": "After a few blinks the patient",
       "sha256": "21b2eb0d5d7ea9910622de8a490110b88351eb6ff0c5f796ed1005e0e2823615"
     },
-    "question/mcq-9be201906630b05a6d53eb9b/option/1@36aab4757b20690402bb687f20d3330245911c464878562c04a6edd1c7a83ddf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 147",
-      "firstSix": "The grasp reflex involuntary gripping of",
-      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485"
-    },
     "question/mcq-9be201906630b05a6d53eb9b/option/2@2f89e81458d370f3ac3fd95057873baca2e024d66a5499cbabd2aa673ad051ba": {
       "source": "Hazzard 8e",
       "locator": "p. 147",
@@ -230255,18 +230243,6 @@
       "firstSix": "The palmomental reflex ipsilateral contraction of",
       "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
     },
-    "question/mcq-c9d51b9f2f9b51f0a157938b/trap@4cf87c96c4dda9760769fb88fd7d75b5dae9bc3aaa87798789f63c22d9f6ef7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 147",
-      "firstSix": "The grasp reflex involuntary gripping of",
-      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485"
-    },
-    "question/mcq-c9d51b9f2f9b51f0a157938b/trap@c1fc3a8766e48d06a95e4ae0f9dc3beb884134322691d531c6111dac4e6ec0f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 147",
-      "firstSix": "The palmomental reflex ipsilateral contraction of",
-      "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
-    },
     "question/mcq-c9d739e83acf9ba260ecbaa8/key-note@20151d44f1779f249d7250a301de13f8e40f3baeb0653c46e678be1963f3403f": {
       "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
       "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
@@ -278153,24 +278129,6 @@
       "firstSix": "Distal weakness is most indicative of",
       "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8"
     },
-    "question/mcq-f63ee6f470a294e257ad3c07/option/2@766cdd28dfcc2350755a8b38068008a1c46e12158da539c47e208721c17bd56e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 147",
-      "firstSix": "Lateralized hyperactive reflexes in conjunction with",
-      "sha256": "a1a4e15032477df0a7699f0f114cae114a9589fab4c8d24990032588521b5596"
-    },
-    "question/mcq-f63ee6f470a294e257ad3c07/option/3@53445c06a7807c6f7ffa8f372ae41db5f6571ef7bf88393e7f57ab6f582f8738": {
-      "source": "Hazzard 8e",
-      "locator": "p. 146",
-      "firstSix": "Distal weakness is most indicative of",
-      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8"
-    },
-    "question/mcq-f63ee6f470a294e257ad3c07/option/3@9c39552eae7bc9bded46ac4bacdb08fac752100df137fadd3e235c99d6cd5c1c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 146",
-      "firstSix": "The loss of pain sensation due",
-      "sha256": "088fca475a732d57c30ce2ce45f9f5aa4e1c75ddf74343949a2f598ca2ebff44"
-    },
     "question/mcq-f63ee6f470a294e257ad3c07/trap@19305ea38dc9178a7008e0dc4ba0aeef2e9262359705b1d4637ceacb5ec03d10": {
       "source": "Hazzard 8e",
       "locator": "p. 146",
@@ -283878,24 +283836,6 @@
       "locator": "p. 141",
       "firstSix": "A normal digit span in reverse",
       "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090"
-    },
-    "question/mcq-fbb65e87d527581315d89dd7/option/2@8c650b03badd5cc6c39a891307b979d51ad5a46d71b0d3b9bd3549fc7d33e3ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 139",
-      "firstSix": "Patients having difficulty with recall may",
-      "sha256": "1fc6cc4c16ee518ecdae751d1c480d3c7b58f9453140edd916fb62d350af8d79"
-    },
-    "question/mcq-fbb65e87d527581315d89dd7/option/2@955b18378dd959e5e234fe7835c6500b19ac034cab04ab818a99724357b8ca35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 139",
-      "firstSix": "After a delay recall of fewer",
-      "sha256": "5014bc81944e053adda3fb14eb63d99f4963b25a37a95119229c5a65cd7adb9a"
-    },
-    "question/mcq-fbb65e87d527581315d89dd7/option/3@b28376d84aa9cd9205cca5363571004f6ea5a036ebcdd70bf87fa78fe92703d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 139",
-      "firstSix": "The easiest commands are one-step orders",
-      "sha256": "9cc6afaf054c5311485063a44e682944cdac5a171251fb0c3cb9b170d8e05428"
     },
     "question/mcq-fbb65e87d527581315d89dd7/trap@4e748cd77a8e7aeb377c5c60ebe0c681baf10b787766adb79c50f7474b6e6de7": {
       "source": "Hazzard 8e",
@@ -411331,12 +411271,6 @@
       "firstSix": "Lateralized hyperactive reflexes in conjunction with",
       "sha256": "a1a4e15032477df0a7699f0f114cae114a9589fab4c8d24990032588521b5596"
     },
-    "study/9s/sentence/205fa067ef7b5624ebcb@205fa067ef7b5624ebcb2363a9540566c3ddeb3c55c98f64df8a26a42a847c8b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "Symptoms of delirium are often worse",
-      "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
-    },
     "study/9s/sentence/22e25ddab9e43258ee10@22e25ddab9e43258ee107ce235a8a3a5f4a1eae923ece3f2f91240a097138320": {
       "source": "Hazzard 8e",
       "locator": "p. 135",
@@ -411348,12 +411282,6 @@
       "locator": "p. 147",
       "firstSix": "The grasp reflex involuntary gripping of",
       "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485"
-    },
-    "study/9s/sentence/256904f2a9efab9132a9@256904f2a9efab9132a90df6bb6da3bab55754966928f8c13d3ea2a348c228c3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
     },
     "study/9s/sentence/257fc37ed105ea227443@257fc37ed105ea227443f5c3144a57ebab83e121a611ab40e745b6abed6f1ed9": {
       "source": "Hazzard 8e",
@@ -411439,12 +411367,6 @@
       "firstSix": "Nonfluent aphasias feature reduced verbal output",
       "sha256": "c3e229b10bd8b5b1cd9af852bba70a92308490b2d76f332803deb0362cebd1b0"
     },
-    "study/9s/sentence/558697eb33f81818ff09@558697eb33f81818ff0993c8ab5dcd20a034efb203e9149605bf6d5b74d644b0": {
-      "source": "Harrison 22e",
-      "locator": "p. 3509",
-      "firstSix": "Beta blockers and primidone are the",
-      "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753"
-    },
     "study/9s/sentence/55a04beb4c73405b58c4@55a04beb4c73405b58c4adef4e8d7a9cc0d3ac1061df9e97bba5fceb74219770": {
       "source": "Hazzard 8e",
       "locator": "p. 147",
@@ -411457,12 +411379,6 @@
       "firstSix": "Intention tremor syndromes consist of intention",
       "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
     },
-    "study/9s/sentence/6590b9ba9a426f7f9195@6590b9ba9a426f7f9195c7f53b18a1c789f0990ae61b61a4413242904eedfef3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 138",
-      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
-      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
-    },
     "study/9s/sentence/66d0e22285114d68feda@66d0e22285114d68feda40ef7cdceb2440592929276064614780737aa093f90e": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
@@ -411474,12 +411390,6 @@
       "locator": "section: אבחון ירידה קוגניטיבית ודמנציה",
       "firstSix": "אם אתם מרגישים שיש לכם ירידה",
       "sha256": "5bcc3847ac2466be74e90da8a902c63050d869d9a8957ec7c274a99a5c2ad9bf"
-    },
-    "study/9s/sentence/68e1809dc19879502432@68e1809dc19879502432d7b7696c8b2707d74c82f02c94fcbc8f438a8966edc5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 144",
-      "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
-      "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
     },
     "study/9s/sentence/6ae17bcf21a60c989309@6ae17bcf21a60c9893095b8d1bedb4a1e0d868c21bbac951a75579d594a4aec5": {
       "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
@@ -411552,12 +411462,6 @@
       "locator": "p. 141",
       "firstSix": "Well-formed visual hallucinations children furry animals",
       "sha256": "4e5c1d49c8c2b693b6d8804dfcd66d0f9a214a08bda00d948bf4064868c2c6b5"
-    },
-    "study/9s/sentence/8811fa640f1a2d2c7946@8811fa640f1a2d2c79469f4fc6dd43aad5afc92a6e4878fd3c422f0319cfbcfb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 134",
-      "firstSix": "This can also be seen in",
-      "sha256": "2bd6fd2fb16f25a02f949eaba5454346af047090ad7684a8219771ed47c2fa25"
     },
     "study/9s/sentence/8d70c5ab1b4de4d61aeb@8d70c5ab1b4de4d61aeb5095fc17a362264150e306943f4902e48bb6f73c2913": {
       "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
@@ -411643,12 +411547,6 @@
       "firstSix": "In dementia with Lewy bodies patients",
       "sha256": "99217ee5f2ea1a31a66c982b0bca8536e0ed0481bbdb5bf50b424cc05e99a2e8"
     },
-    "study/9s/sentence/ba8ab8cf5c85f229b2fa@ba8ab8cf5c85f229b2fa2ee6dca282b52b681cd1842c2470eb0aac29224bc731": {
-      "source": "Hazzard 8e",
-      "locator": "p. 146",
-      "firstSix": "Patients are asked to stick their",
-      "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e"
-    },
     "study/9s/sentence/bb7c216e1732c6275f4b@bb7c216e1732c6275f4bd316fda0cc1ff4df06f162b89f5feb17956c2d1bea4d": {
       "source": "Hazzard 8e",
       "locator": "p. 141",
@@ -411672,12 +411570,6 @@
       "locator": "p. 141",
       "firstSix": "Word list generation Word list generation",
       "sha256": "368c51c1426d2144cab2ba601ac58b9e1240208caefe636e68ba0152435099c0"
-    },
-    "study/9s/sentence/c42ffe1480c9aad80439@c42ffe1480c9aad80439d1fc87e58cf434514ba8d9af5385d8494f40f745df9b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 138",
-      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
-      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
     },
     "study/9s/sentence/c4ce27425bc8e0d4d8f6@c4ce27425bc8e0d4d8f67898dd3acf70416f830eb6f5b4b6bcb134bf660c31df": {
       "source": "Hazzard 8e",
@@ -411780,12 +411672,6 @@
       "locator": "p. 148",
       "firstSix": "Altered cognitive function in the setting",
       "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
-    },
-    "study/9s/sentence/e3e4e383133f2d2bd9d2@e3e4e383133f2d2bd9d2a40fbdd6090097cf8d7afaf19ee52d00214e253f7b59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 138",
-      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
-      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
     },
     "study/9s/sentence/e7087b17b1c9719774a3@e7087b17b1c9719774a390283a677440467e14952fd864fcfd3acb9a13ed07ed": {
       "source": "Hazzard 8e",
@@ -594034,6 +593920,3734 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/9s/row/567b29071d5eeb288adc@324f6b8291547019a310609597d0982862275f62cc946ffea7873841dee70ef0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "The patient should be within 1",
+      "sha256": "f387ad74b1758ed52e85c09bc8b2a2f1d8ee6a9eefa322cc996eb8c432c31c2b"
+    },
+    "study/9s/row/d5e452153cbd753d904e@ad3f7fb896b2e23f22a71d5ce10fdea2c44a894e2dd63131a8438cf95a57debd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "After a delay recall of fewer",
+      "sha256": "5014bc81944e053adda3fb14eb63d99f4963b25a37a95119229c5a65cd7adb9a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "When told to remember items patients",
+          "sha256": "a11198353c0b36ca81f3b6b6f5ff8111985989ad97458e6e87fcf3ba572d3c61"
+        }
+      ]
+    },
+    "study/9s/sentence/969bf7469dce68193bc6@969bf7469dce68193bc6bc27ea4bb9f2e42734bed9c02327b3fd4aab174e03ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The grasp reflex involuntary gripping of",
+      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The sucking reflex sucking movements of",
+          "sha256": "1dfd00f4faca9f293bded22038ec7ef117da698095784b5f7e9ea9f942a3f5bf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The palmomental reflex ipsilateral contraction of",
+          "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
+        }
+      ]
+    },
+    "study/9s/sentence/b7d9fb69f8cb358d55e1@b7d9fb69f8cb358d55e1bfa80b4a03036edee316568ab477b5ff376e778b424f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 133",
+      "firstSix": "To distinguish neurologic dysfunction related to",
+      "sha256": "a4014f3eac8988e2b558ca0d6f0e56e77c601175abd100c691ca69248cb4163f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "An extensor plantar response Babinski sign",
+          "sha256": "945bca9850d4ae3dbfb60fd5dc8fdaf18cb8f4e43e34c07da2118face557ffa7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "In aging mild generalized weakness may",
+          "sha256": "1267b7255dbdf379968123be02b2649d377e37d46304488213ff17ebb36744df"
+        }
+      ]
+    },
+    "question/mcq-f63ee6f470a294e257ad3c07/option/3@e5c16c6d9601e2777b93873033ee2471e34f3c005de36caee71040de630c799f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "If a discrepancy is observed between",
+      "sha256": "2428225d7b62baaeb8a096e6f1fa4a592f6de04040a984299b5eb276027a0384"
+    },
+    "study/9s/sentence/7637640fb3c714e5bd22@7637640fb3c714e5bd2231ef1452b0cba75c70096f8ca1407cc9a9e9c3c3dd66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 135",
+      "firstSix": "Level of consciousness An accurate assessment",
+      "sha256": "272000ed288309788a428143f43ca878281e864098136e419b0577569c94f68a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 135",
+          "firstSix": "Altered levels of consciousness can directly",
+          "sha256": "87e5e1a6997f71a98261aada28358a56bb2b543b9f3a7a34f053399d1be9352b"
+        }
+      ]
+    },
+    "study/9s/sentence/08fb4d620fd0f4b3be40@08fb4d620fd0f4b3be405b0778e85a29238206a0ec060b7dfafb85300dacf8a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-6 TYPES OF NYSTAGMUS AND",
+      "sha256": "8100c1e37d69f9c4a3642c96139866fa43b27926aaa80709e907bf65a651ed21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-6 TYPES OF NYSTAGMUS AND",
+          "sha256": "8100c1e37d69f9c4a3642c96139866fa43b27926aaa80709e907bf65a651ed21"
+        }
+      ]
+    },
+    "study/9s/sentence/67dd681ff1fe6745b23f@67dd681ff1fe6745b23f09fa875c80d19dc317778316585da8507dd75dbe6ecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "The new onset of disturbances in",
+      "sha256": "30dfdee07345dab14061759a0f87f5d2d6bfa2511dd38f673524c87f3cad3b95"
+    },
+    "question/mcq-9be201906630b05a6d53eb9b/option/1@49d455c33f52f55cb47d9cad452b1192a34e6b850c1c297bc8658d0eda0374fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The grasp reflex involuntary gripping of",
+      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485"
+    },
+    "study/9s/row/9b5bb4e76bc392e17910@6da23852e0d3bcc61b308d3604dcbd8b580ed14e2b99f088d1baa83c5b42dc56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/d12c3694e166f11dafb5@d12c3694e166f11dafb58bc25421525997119414e29fd52e56a7526ce7256f90": {
+      "source": "Harrison 22e",
+      "locator": "p. 3509",
+      "firstSix": "The drug is contraindicated in patients",
+      "sha256": "d42b9d855b20e9412e3df80c7f8906527b3f280c36d6370df14f8717ce7ef2e2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "Beta blockers and primidone are the",
+          "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "E TREATMENT Many cases are mild",
+          "sha256": "d5f9bbd7f6b6aa90616c50cd3331bbe4afa15905af276f568688305811447a83"
+        }
+      ]
+    },
+    "study/9s/sentence/429d239f2841bbfc3509@429d239f2841bbfc3509779c5bf5c05440aca78f51a3979f10c021af7c385eed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "A pronator drift is seen with",
+      "sha256": "cfc37c1ee6c43ee151dec9a4fb7a9073e685537caa889fec77d467d8ea1dad46",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "When testing strength the examiner should",
+          "sha256": "eef15c763ba720c2ca8ab02a71c5092f86988ecaa445fd686c0096608db96add"
+        }
+      ]
+    },
+    "study/9s/sentence/b4827db6704af440cd1b@b4827db6704af440cd1bd29f187b482e59fac508b1e0d98302075f242f2ae0f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 145",
+      "firstSix": "Nontonal tinnitus is more objective because",
+      "sha256": "bde2b506ff34fe4032db24b5a90af29b8ceae777dc6f55ac73968f9ad2d54ef3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "TABLE 9-9 DIFFERENTIAL DIAGNOSIS OF TINNITUS",
+          "sha256": "c7b82e9fc7bad8245a15e06930db53b100c2a2ab00e63556980030f1d5674879"
+        }
+      ]
+    },
+    "question/mcq-f63ee6f470a294e257ad3c07/option/2@39f383efa864c0603cca53991df751d9ebbb4656eac5749e333cdc2c7324273b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "If a discrepancy is observed between",
+      "sha256": "2428225d7b62baaeb8a096e6f1fa4a592f6de04040a984299b5eb276027a0384"
+    },
+    "study/9s/sentence/fbc36c1e83b6e7e37fec@fbc36c1e83b6e7e37fec1613f85deb44ef39c1e37bd446033cecb548bf18acac": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Intrapontine lesions that paralyze the face",
+      "sha256": "cc06de8e3b9db9527514c390ee1be63dad822516009fe0cd0a2fbfb8650a641e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
+          "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
+        }
+      ]
+    },
+    "question/mcq-fbb65e87d527581315d89dd7/option/2@1341c025bec8f28a2aa8de32acf27d094269e671d3f19eebe2101e50e8cb1e15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "After a delay recall of fewer",
+      "sha256": "5014bc81944e053adda3fb14eb63d99f4963b25a37a95119229c5a65cd7adb9a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "When told to remember items patients",
+          "sha256": "a11198353c0b36ca81f3b6b6f5ff8111985989ad97458e6e87fcf3ba572d3c61"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Prompting and clues will not aide",
+          "sha256": "9e5ddf846727166f1f68bcfd8814381e90ef6588f674cb0a69c7f5b5d861ef7b"
+        }
+      ]
+    },
+    "study/9s/sentence/763e6b654402c2d50e5f@763e6b654402c2d50e5f61171957783a3e978b695c3dc6d551cb0fa26ef40fe1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Patients are asked to stick their",
+      "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "Hoarseness aphonia and dysphagia occur with",
+          "sha256": "7d6c79904ca0d9c856cb12f60e36908ea5530559571277c93a7dddf5758c5ea7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 168",
+          "firstSix": "In disorders of the neuromuscular junction",
+          "sha256": "941b80f33c3c16d952b8fab75bec47215e8c824ba0d8d2401d343e33df830538"
+        }
+      ]
+    },
+    "study/9s/row/da2848cc17aa622370a3@cdeb58d64db4ea9c60c4542e39f5c0ad530b51b00d72de645c78f1258234ed86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/row/917fd2f1078ad924c8c4@9f94b40b71d100cebe7dc9f47bd28e89318b157d5ca3222b50f7cf55ce3f5b1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/1da937dd08a5cf5f4db0@61e58e7a4dfe9089a66ac45da3bb1cf2b0a087c7e11de93c752333b2fd83d6a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Confusional states such as delirium are",
+          "sha256": "a1fc984dcf522dca5aae35c790c33510df0a7cc157244fc84a779f345ea35b66"
+        }
+      ]
+    },
+    "study/9s/sentence/a0cb6254f8b6401970dd@a0cb6254f8b6401970ddb1785a3a645db8d52265ae24598aeeff3d712a16d93a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "For example Alzheimer disease patients have",
+      "sha256": "99cb40742f0742acf66d5a390c6a3d05f487255a98f873327970f17f8a9dd1b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Lesions of the right parietal lobe",
+          "sha256": "f42324de45670045c56e8fe49d9fcc45a396a54aa329d03d43c66bf5cbb61f91"
+        }
+      ]
+    },
+    "study/9s/sentence/13a5d05b0935eae40351@13a5d05b0935eae4035139c67ba83a34671c11a653c839ec7ffbaacbf68bce0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Essential tremors often improve after drinking",
+      "sha256": "4f5be6222b14b423b90082815669be1d348659021e427371de4191a585af074f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "Beta blockers and primidone are the",
+          "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753"
+        }
+      ]
+    },
+    "study/9s/sentence/f593fba9e04ac022739b@f593fba9e04ac022739bae04cc02147c17c1fa208b7425899da59a4d18626ac8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "The symptoms and signs vary but",
+      "sha256": "eec4f04b5495c32c0a8e245f2de43fc4cbf2bfa605977edaf1b4063d4649eb87",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "A central lesion cannot always be",
+          "sha256": "be24acfdb0af46b0fbd170c6a714e999dade0809c39c6f2da2c10051a1d2b597"
+        }
+      ]
+    },
+    "study/9s/row/44f18f59a02f23c8d779@22aa5e5d935965c0baa3161396ad12b4ecfc04f0ca11f6b833b518303d2fb0ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/929b36d5cdeecb3c113d@20f899e8feb7d9fc2842d98c139882df5e1fb1903ba5faea9aa38564885da71e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Normal individuals can name approximately 18",
+      "sha256": "775ffcc03f9f900c7fe2218f55c751c94ff68b995f4c5dca0e35c86c614703dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Word list generation deficits occur with",
+          "sha256": "4b66fe16457b0f7e30a8cdcf4e6e68922e44948ffc2cbb728b3654e600f10ea7"
+        }
+      ]
+    },
+    "study/9s/row/759ac1e741bd24fc2fca@759ac1e741bd24fc2fca409eeeca85d7bde3d281a1d649928e9349c9ed7f726f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Ankle reflexes may be absent in",
+      "sha256": "d9e80c100cd42d8a730bcf80791c1bf14eff9773afb10ac497310291fbbb691a"
+    },
+    "study/9s/sentence/07ccf3924a8d572608b5@07ccf3924a8d572608b5c893bc25a38806010058ca8348ce0b2354038f9337b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Endorsement of two or more items",
+      "sha256": "05019aad37a094773d6d0c9471e6eb7a568cdb3c4a97d7f431e1794c5bf372a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "The AD8 was developed in a",
+          "sha256": "f91e4f8b9101b0f1086dc044557b28cfe21c4b7b4383d7994d77b7e404b5694a"
+        }
+      ]
+    },
+    "study/9s/sentence/9019385cef2aa1e2cd13@9019385cef2aa1e2cd13ee338700b1677931d5b1d87db01e519cb8537d94895f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Repetition is impaired in Wernicke Broca",
+          "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+        }
+      ]
+    },
+    "study/9s/sentence/ce0b33d3df52adda70f6@ce0b33d3df52adda70f65f52a849828e5f271a3d62f7018f2d073b3b13e1a1da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Altered cognitive function in the setting",
+          "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
+        }
+      ]
+    },
+    "study/9s/row/5444b53c5c3cbff3af92@19ccae414b38e2b6b581cf19e79834118a226959e7491fe00add7af428212e8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/bc6b4166105b7d9b4c73@bc6b4166105b7d9b4c73a21106968a373ac57ba50872b436e8e153d396aa33af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "In older adults it is important",
+      "sha256": "745d4df7a9028f277bb67370784468431c5e1ce9543b641f56f57939b9d4e7c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Adequate vision and object recognition must",
+          "sha256": "964a84a14ae41fe53557cba2b83d1884242c5282794df1526eac6fd4ac97bb8d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "Longitudinal evaluation of older adults has",
+          "sha256": "bc4ce9d58e3422077c85147fbfe5b297883274996b05c7a84e30b460261f1837"
+        }
+      ]
+    },
+    "study/9s/row/ca5349740e8ce49417fd@ca5349740e8ce49417fd139e8ad1d88e4a99d14ab5f710bcd16b08c516856577": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "In nerve deafness air conduction is",
+      "sha256": "090b552194031e41a523d5c1ee76aaec80d32408af8714b34959ad4fdb97f517",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "If the patient has conduction deafness",
+          "sha256": "bbd02a3c46d836246b4e347981eca84bcd3cf842a8c7dca1813b6f6f9fec2293"
+        }
+      ]
+    },
+    "study/9s/sentence/79a5d0a732b2b5cbb441@79a5d0a732b2b5cbb441a2073194acea440a60694532fcb5219520dc45561bc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
+      "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
+    },
+    "study/9s/row/cd968424956651b6c4be@cd968424956651b6c4be1ef6b80ccc9f2152ee391fb411beb507aca49498cc92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/0da98561d255c80e58f0@0da98561d255c80e58f0499bfabfbee85a268c8d72c6f373ddd3f2d8cd59186b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Repetition is impaired in Wernicke Broca",
+          "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+        }
+      ]
+    },
+    "study/9s/row/851c43734262f9dbd38d@851c43734262f9dbd38d05a8c045dd6fc2edcfad8f20e66afb1ec9106fd3721e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/row/47553cadead7acee42b4@47553cadead7acee42b41ccd5e2901c49d4cdfb76742b525ef80ae1b8ab3feab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "question/mcq-09886a43017d5796064860e1/option/3@6611e3b090f167accf720a936549e59492993d18141305da5409001327bec76a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4"
+    },
+    "question/mcq-f63ee6f470a294e257ad3c07/option/2@817fd771ea2f59e7973f69ac9da39b9af4006563b939d5819bde0098407413b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Lateralized hyperactive reflexes in conjunction with",
+      "sha256": "a1a4e15032477df0a7699f0f114cae114a9589fab4c8d24990032588521b5596"
+    },
+    "study/9s/row/00bf9bf3a6d47ef324a3@959b42ea7ffbb4856ac7a9fca98453c4eea86f1d088e50bb69a6983a50234e3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/c06071c4eee192e1b582@87118f547919ece5d13de98cf91e6e0b93bfc94be1c12cbf2e5edc257b540a85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Well-formed visual hallucinations children furry animals",
+      "sha256": "4e5c1d49c8c2b693b6d8804dfcd66d0f9a214a08bda00d948bf4064868c2c6b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "In dementia with Lewy bodies patients",
+          "sha256": "99217ee5f2ea1a31a66c982b0bca8536e0ed0481bbdb5bf50b424cc05e99a2e8"
+        }
+      ]
+    },
+    "study/9s/row/5543dc6cf6010b9db4bb@7948bd473502786f18dd91a7c8e8c6510b806fdfcb18a80aff438bca8e124b73": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Upon attempted closure of the lids",
+      "sha256": "48f0a1e09b82f3e9e4523c452a8fd55ec6d184b30a5cb11eed73d7df79fcc1ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The eyelid is usually not severely",
+          "sha256": "d04cc980baa79c5fd72ec38ec5e6f08044b1a48668aded034648b4ae708826b7"
+        }
+      ]
+    },
+    "study/9s/sentence/e186311c1abd614166a5@e186311c1abd614166a5794f66fd81cbdfced8f317640b32ea2d417b3fe7db42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Common types of delusions encountered involve",
+      "sha256": "b28e53d2ea9b5aca9c46505d0357628889bf42980b34b49c6eb16f143029b9ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Theme-specific delusions such as the Capgras",
+          "sha256": "0ecd56ec1c94ea7c116844a60bc73485cf911e4dd4d61e3b356e52499c3a16a2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Delusions are common in a number",
+          "sha256": "ca4a658a565007146b52464ef694b1f88cb252225cbd28e279db32a6dcad2e46"
+        }
+      ]
+    },
+    "study/9s/row/49af20d433c60262172c@2f2a99db2fc4ec0fc628522a54198dd9ae8f7ee4eba5d8668a5e3ad7bc6c6470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/ba6e89a9dfbf727c6e81@ba6e89a9dfbf727c6e81e082244dff41925196cf5fe63c247c56e6687bf3a89f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "Tumors of the middle fossa and",
+      "sha256": "64e3b43df576045d9e89621bcbeb7e4947ea1d3a58ed52d39195db9939060157"
+    },
+    "study/9s/sentence/00be92c1fa1d0898cef0@00be92c1fa1d0898cef052088a508e2ccc3cce8a296e2b29a02930af2b04d984": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Altered cognitive function in the setting",
+          "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
+        }
+      ]
+    },
+    "study/9s/sentence/8b25340cae3a2e69f2f8@8b25340cae3a2e69f2f84bcb8cd335ff285dbe8e813f8fa811252da1f706876f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Altered cognitive function in the setting",
+          "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
+        }
+      ]
+    },
+    "study/9s/sentence/5a1232dbffd9050173ea@5a1232dbffd9050173ea47aa3332ef1db377abb089340cad14d2bb9a4d16aea7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Delirium on the other hand causes",
+          "sha256": "0db99a6d8af0a901e99f58b850c4e7b26ee155f1f3dbcb374e2ead5e1bfe5136"
+        }
+      ]
+    },
+    "study/9s/sentence/d6f18275ee9ca2e33275@d6f18275ee9ca2e33275d45a36643bf57b23900178785d9c4c9f9479629c450c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Depression is the most frequent mood",
+      "sha256": "623019e719f7a5759473edcd1a91ed862774e3518e1138233fe20f12cd21ae1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+          "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Euphoria is most common with frontal",
+          "sha256": "6f5c75c5bfd84a38662879c768d1eecf91cc25fd8fbd954a97f6e81f2459c579"
+        }
+      ]
+    },
+    "study/9s/row/50653e3b5ff95a2eca9c@f8efdb186c33bdfb81efeacb9feb465e3edc6ce94712a1c4a5802c4b42b00650": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "A normal digit span in reverse",
+      "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Digit span backward is a test",
+          "sha256": "1d921354c4a0fbf6403ea715d0300305e9a721fab22bb7debd9540f5e386266d"
+        }
+      ]
+    },
+    "study/9s/row/1da937dd08a5cf5f4db0@0971ce199a12c26ecf7d165afaeb9202a646702aabf93b0bd198002cd8b64e40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "question/mcq-f63ee6f470a294e257ad3c07/option/3@58f2b992000265442b08521fc09b4c08042350ce27b8557f7642865d2406344c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Distal weakness is most indicative of",
+      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "The loss of pain sensation due",
+          "sha256": "088fca475a732d57c30ce2ce45f9f5aa4e1c75ddf74343949a2f598ca2ebff44"
+        }
+      ]
+    },
+    "study/9s/sentence/4441640e291cd80c292f@4441640e291cd80c292fabab6c9cf248ee7341034ead8a5a06cfbb8fe4465979": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "For example Alzheimer disease patients have",
+      "sha256": "99cb40742f0742acf66d5a390c6a3d05f487255a98f873327970f17f8a9dd1b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Lesions of the right parietal lobe",
+          "sha256": "f42324de45670045c56e8fe49d9fcc45a396a54aa329d03d43c66bf5cbb61f91"
+        }
+      ]
+    },
+    "study/9s/sentence/567fe7d1c2757fff3a3b@567fe7d1c2757fff3a3ba048e4f33f3f7125e22d4a2d72acad5a14b9c06d6bd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Prompting and clues will not aide",
+      "sha256": "9e5ddf846727166f1f68bcfd8814381e90ef6588f674cb0a69c7f5b5d861ef7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Amnestic deficits are thought to be",
+          "sha256": "f1bad6116c9f7eaf2c19bbbaf6f6da9d454d27c3d927111a63ede1b595275dbd"
+        }
+      ]
+    },
+    "study/9s/row/bf05fdf980ea5128b0be@c97cc08fa348ef7b18f138353d9177062364a9994dc13f9e1c40067be1dd90d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "Pupillary size is typically smaller with",
+      "sha256": "8d8849cb008c590a421f0695b61cac096d26c5ffef96fb55addd966ad23ab269",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Up to a 1-mm difference in",
+          "sha256": "38be424449274f85be46617fb08e0bf06d15512f578e259f190bfdc6bb818ed5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The clinician should be concerned when",
+          "sha256": "8d907e89419e00483c16309c5d77ad49966e4713d5b8e50f6e99c41763980dc2"
+        }
+      ]
+    },
+    "study/9s/row/e4412c4e0320ff8b5648@5e6249f6da01441c4c2089d42695d0d6cb510f6df5ec3279b81b07669ead6f61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "The hands should be of different",
+          "sha256": "a05603bf01b0f65d19214f3c95210a5a1d5e26413e954f8465fc2fbcd8ed6c5f"
+        }
+      ]
+    },
+    "study/9s/sentence/f2c51a5d55abccf06e51@f2c51a5d55abccf06e51c98bc1652eaa36cf19b3ae41b8f6c0fd5ca5268cf895": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "Decreased hearing for high-pitched sounds and",
+      "sha256": "58615c91b0110536857c6fdc0749e633e7f0f63c10a7cd16962e691ec5867bff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Cranial Nerve Examination Cranial nerve I",
+          "sha256": "ecf2d168905f7f5945fc3792d2fda368cb8951c5dd0c015970cd0dcfa8715191"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Olfaction may be impaired following head",
+          "sha256": "2f7ce024f42e632497d93564309ca001edc0b282faea0d1f836c3edeeb7ab8c1"
+        }
+      ]
+    },
+    "study/9s/sentence/8c8524847f4280548b93@8c8524847f4280548b93055fb23d39d2f8b38a77f8caa0ff301a1ef441476473": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Depression is the most frequent mood",
+      "sha256": "623019e719f7a5759473edcd1a91ed862774e3518e1138233fe20f12cd21ae1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+          "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Euphoria is most common with frontal",
+          "sha256": "6f5c75c5bfd84a38662879c768d1eecf91cc25fd8fbd954a97f6e81f2459c579"
+        }
+      ]
+    },
+    "study/9s/sentence/c30f092aae98f92c1dbe@c30f092aae98f92c1dbe73fa692b93a94d9ea32c5a41818b1ac0725cff8c7a04": {
+      "source": "Harrison 22e",
+      "locator": "p. 202",
+      "firstSix": "The features of nonfluent ante rior",
+      "sha256": "52eeba4080fd816350bb09e493c665fe18bcd5ad2a4c92454add229ec5c9f4d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 202",
+          "firstSix": "The lesion site disconnects the intact",
+          "sha256": "c483e703e311272144129c8bd9af6e6ecd5cfbe17a0060268903a97b9cb075df"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Repetition is impaired in Wernicke Broca",
+          "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+        }
+      ]
+    },
+    "study/9s/sentence/a73edf6dc00b2f769bd7@a73edf6dc00b2f769bd78519458fbd4255c20c2259f08fad058dd811dc046c90": {
+      "source": "Harrison 22e",
+      "locator": "p. 3381",
+      "firstSix": "Muscle strength is traditionally graded using",
+      "sha256": "65f0ed471f108db08ab56ef821a0e90f8fdb147cfbf5f5a04de67689374b74d2"
+    },
+    "study/9s/sentence/058d657d4f0afb4cedad@058d657d4f0afb4cedad5c4da872496682648a637b7a8be40683f7bbd95d7918": {
+      "source": "Harrison 22e",
+      "locator": "p. 187",
+      "firstSix": "Several syndromes that affect alertness are",
+      "sha256": "714d7e1f5756334bea817d51a01a2b8d7cbd6eab968e457d813e59245e4dbf51",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Intellectual function however is not impaired",
+          "sha256": "710188d5d007de65ec77ea33e617230e844f9e1f36042b55f7ef44c95e1c08cd"
+        }
+      ]
+    },
+    "study/9s/sentence/e3772f14273c9da77768@e3772f14273c9da77768108ca92f52f5bc6dc7e17ceb61d3dfb69061cc85e95b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Hallucinations and delusions occur together in",
+          "sha256": "ef75dc68d4190304dd76aa4e938f50ed0643a18b618fa5a09d03026ab50101f4"
+        }
+      ]
+    },
+    "study/9s/sentence/7df851ea4c74920d6292@7df851ea4c74920d629289477a30d35161e3038184961ad929ad5c4b07262028": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "The corneal reflex is mediated by",
+      "sha256": "60a7ba557ff0e98d0b2ed9c79659d271f14d90e429747fea7a21c72530077853",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Cranial nerve XII hypoglossal The hypoglossal",
+          "sha256": "efc08a3bebe1c268af25cb57b006057bc8d95c5e91fd0b5c2de5121176b61741"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Cranial nerve XI accessory nerve The",
+          "sha256": "60f3f187d4d822c325f55b5f9ebc082eec8c662d36f14bfaa878779bdbad93fd"
+        }
+      ]
+    },
+    "study/9s/sentence/9fe2f44893d5e4adddcd@9fe2f44893d5e4adddcd32d9f2b8f0159d952fd7a29ea2766f67f81b3a3d63a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Essential tremors often improve after drinking",
+      "sha256": "4f5be6222b14b423b90082815669be1d348659021e427371de4191a585af074f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "Beta blockers and primidone are the",
+          "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753"
+        }
+      ]
+    },
+    "study/9s/sentence/c9aaddfb541208221e75@c9aaddfb541208221e75750b6db990acf999887db3c4059bc4b896098007cc5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Comprehension is abnormal in most fluent",
+          "sha256": "c0f8c537abe4df2744fcffb5edafa0f6a2e5d661235a4f76496bdc04bcc3fc82"
+        }
+      ]
+    },
+    "study/9s/sentence/3ec7d4585dacaf189fc1@3ec7d4585dacaf189fc118970bea694227d1da3c47165dbd1e24029eef2323fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "In peripheral lesions such as Bell",
+      "sha256": "4ac1be289e007d3a35645d7770cf6fa648eaad7462fbc11df4c729f29a890f21"
+    },
+    "study/9s/sentence/46c2840d5bbe2f6633aa@46c2840d5bbe2f6633aa1e05c1d25061cd20b2e7b8c2566a1a21d57594cdcf65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/sentence/19c595ac03cf9ea57053@19c595ac03cf9ea570531fc419764756eac1bda74a096b702a05cc463faef775": {
+      "source": "Harrison 22e",
+      "locator": "p. 3380",
+      "firstSix": "Abstract thought can be tested by",
+      "sha256": "182a6377cb292b70e7ddbb913e054c3bad62580926a4ed401d56ad4c56f6c59e"
+    },
+    "study/9s/sentence/c2d7a37c4d875bde51a8@c2d7a37c4d875bde51a8486d59fb519f086a505d34b371dc59c30adb3910dfe1": {
+      "source": "Harrison 22e",
+      "locator": "p. 187",
+      "firstSix": "The usual cause is an infarction",
+      "sha256": "84b0b8ebe058da3dd0b0358a8b4c6df30e5c74bcbcb85dc84f612e5449685937"
+    },
+    "study/9s/sentence/3cd42a259d9a2086cbf0@3cd42a259d9a2086cbf07d2cbc6503c3c79518e92050c0fdee775c16d80973cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/sentence/745d7e1b4da72aa0d6a9@745d7e1b4da72aa0d6a9cd58efd6a47984215dab6729ceae0e772963c7eb1d54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The grasp reflex involuntary gripping of",
+      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The sucking reflex sucking movements of",
+          "sha256": "1dfd00f4faca9f293bded22038ec7ef117da698095784b5f7e9ea9f942a3f5bf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The palmomental reflex ipsilateral contraction of",
+          "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
+        }
+      ]
+    },
+    "study/9s/sentence/65ce413f918098abadc1@65ce413f918098abadc11c8fe39a1d07ead6b80f0fb0e705f5b17d6b54908784": {
+      "source": "Hazzard 8e",
+      "locator": "p. 133",
+      "firstSix": "The neurologic examination should be performed",
+      "sha256": "6213ba63150cded7ab5532f39d05ea47aab9d3c861a7dfebc5bb5878f17a6042"
+    },
+    "study/9s/row/bf05fdf980ea5128b0be@2f6175e809d5898d05814ee32a6e27cb62f73e9d02b7188bdbeebda0a7180f16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "Pupillary size is typically smaller with",
+      "sha256": "8d8849cb008c590a421f0695b61cac096d26c5ffef96fb55addd966ad23ab269",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Up to a 1-mm difference in",
+          "sha256": "38be424449274f85be46617fb08e0bf06d15512f578e259f190bfdc6bb818ed5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The clinician should be concerned when",
+          "sha256": "8d907e89419e00483c16309c5d77ad49966e4713d5b8e50f6e99c41763980dc2"
+        }
+      ]
+    },
+    "study/9s/sentence/2206917eff982c10101a@2206917eff982c10101abdf5df993bd12cb691f3b7467d701d4f3c6af00e9b82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Neurovascular Assessment Examination of the vascular",
+      "sha256": "9c27b7a04838a1a06c7d39a1a3905952cfe639cb9d8027e2a53a4b7ce499bdfc"
+    },
+    "study/9s/sentence/edbb38c3ac68039ac557@edbb38c3ac68039ac55771d6402571170dd02389c1d7951b2e8fcb6b2133c7f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
+      "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
+    },
+    "study/9s/sentence/2753719117b8a42a94cd@2753719117b8a42a94cde322b93bd46b3ef1fafa569a78224e7c87d9c2fd0875": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "In patients in which a Babinski",
+      "sha256": "9cc7ee1d1e7d89da27c75a2a697969beb989106f153a7cb822512fc77950d54e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "A positive sign is obtained when",
+          "sha256": "212500e0d7699d962680a311d0891eb33b5d9615af6125f685f20a7318d218f8"
+        }
+      ]
+    },
+    "study/9s/row/145b6956858616b7909f@145b6956858616b7909fac6ab4bd85de7321dfed4dd59ac7b6ae68d378a311b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3380",
+      "firstSix": "Look in particular for differences in",
+      "sha256": "195fab281cda44db5bceccb3f9fb847a60495d926e69ae92e32c090e8d3f9738"
+    },
+    "study/9s/row/e117188e71f7d6ec368a@a235def0e18518220987fa706288fd9f1e4d6d04c65d3abb9c8e0ad767613c36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "These changes make it more difficult",
+      "sha256": "5c00e201ce37d543795bb78b1e67ab1c22628713c23c49f27382f432f5561418",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "In normal aging posture becomes more",
+          "sha256": "01dfa7f49896605dafc3ce22d7bd56b61ae5717ea391767e5205f696bb079dc7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "Instead polypharmacy drug-drug interactions and adverse",
+          "sha256": "cdad4f74cd53a0275efe860bce3e35f35982b75d8b1f33e618f0afac8329eeee"
+        }
+      ]
+    },
+    "study/9s/sentence/5125a00a0d87f1ef5bdb@5125a00a0d87f1ef5bdbd380a626d90d21e4f13d278dd6851bc867909a1d85f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3509",
+      "firstSix": "Beta blockers and primidone are the",
+      "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "The drug is contraindicated in patients",
+          "sha256": "d42b9d855b20e9412e3df80c7f8906527b3f280c36d6370df14f8717ce7ef2e2"
+        }
+      ]
+    },
+    "study/9s/row/21c29fb08c3836747ca9@cbf20073df36076e94feb648651e2c73ea3e1e87521a8928ef509ae47935bf30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/e4412c4e0320ff8b5648@96dee8034ae30ac1fb7ed21e72ed8501871522ce03852bb69b44294e672ee02d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with executive dysfunction may draw",
+      "sha256": "8f16d127a866562c2eaeeb8d70165b56a68735563f78c881316cb8202a30f249",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "The hands should be of different",
+          "sha256": "a05603bf01b0f65d19214f3c95210a5a1d5e26413e954f8465fc2fbcd8ed6c5f"
+        }
+      ]
+    },
+    "study/9s/row/d2e716575c230c45e11d@007e9a9867f2b4601496712bfaf86cb3542a7bcb5ab3f0f9f12fa1f8a13ca94a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Distal weakness is most indicative of",
+      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "The loss of pain sensation due",
+          "sha256": "088fca475a732d57c30ce2ce45f9f5aa4e1c75ddf74343949a2f598ca2ebff44"
+        }
+      ]
+    },
+    "study/9s/row/a67ce6ae50976f8642e6@b355d99808dee248007b9492c279ac2a87a061a01f43b2294371b33727e2a685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/951ac0c45f8b0bf8a942@951ac0c45f8b0bf8a942f7f44d51fbc56c7f36e12ee6c686a4d8a47297166013": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Olfaction may be impaired following head",
+      "sha256": "2f7ce024f42e632497d93564309ca001edc0b282faea0d1f836c3edeeb7ab8c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "When testing it is important to",
+          "sha256": "2a9ba587add49b65f73fe73d1ed97538cab82cb2f44dc5349cbd5e166a86e2a9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Ideally the patient should close their",
+          "sha256": "daee79611a3610d59c11797f8fb1d16df2da554498c994b336818972171875d9"
+        }
+      ]
+    },
+    "study/9s/sentence/f289eb924af61e40e982@f289eb924af61e40e982d72eba3aaf686f89eb18f1b6bfce6f94dae4fd39f529": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Deficits imply dysfunction in the contralateral",
+      "sha256": "af3b001e5e3a1fadb849042a46c706351a7d3022c78ffeec288210fd35b2035e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "In the presence of prominent sensory",
+          "sha256": "d62a5ca89df897ad91aca9d3334f510959026b5f7728f1389ae6f11c9da7b207"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3613",
+          "firstSix": "MONONEUROPATHIES/PLEXOPATHIES RADICULOPATHIES PATTERN 3 TABLE 457-2",
+          "sha256": "f080dec8401e1f990b7db4a5ad7ba53082dadf8465d77de33583ff8e8e7858e0"
+        }
+      ]
+    },
+    "study/9s/sentence/3e6f742e55a8e8fabfe9@3e6f742e55a8e8fabfe90593a72fcf830d1092ebf0003147baa34d9e032cef95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Altered cognitive function in the setting",
+          "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
+        }
+      ]
+    },
+    "study/9s/sentence/53572d9d241e21c27911@53572d9d241e21c2791179a38a3f9844d4e11d488a4314018bc947d1698fcc63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/00fd79d1e855bd989736@00fd79d1e855bd989736737679b628192e5dce0cc8c5f4659d330527dded11ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "In Gerstmann syndrome agraphia acalculia right-left",
+      "sha256": "e3314d200f581bebe2967a5992ef47ea2716ebb3eb99d4baf1352e7793243c65",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 138",
+          "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+          "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+        }
+      ]
+    },
+    "study/9s/row/21c29fb08c3836747ca9@08dd27bc1c5756f7f76edfcd7f307fbdfc0600679df2b9d620937155e9a24015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/4e622b1d8f08a0d34a00@08dd27bc1c5756f7f76edfcd7f307fbdfc0600679df2b9d620937155e9a24015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/5add580d512e8cec4bb6@08dd27bc1c5756f7f76edfcd7f307fbdfc0600679df2b9d620937155e9a24015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/7dec99ccf3aefd764403@08dd27bc1c5756f7f76edfcd7f307fbdfc0600679df2b9d620937155e9a24015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/e75bd55bf0ccde812816@08dd27bc1c5756f7f76edfcd7f307fbdfc0600679df2b9d620937155e9a24015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/cbde42a3172c3d0170b1@cbde42a3172c3d0170b13692d1e133ac058e0553eabc5d6af53bb5e90e868dbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "For example the clinician could ask",
+      "sha256": "9f97d0fb6f0d1462f52b6bf4c94506cf886b727e14bae251a6b19933b29e1c7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "This is particularly useful in patients",
+          "sha256": "e907c41c35a68b253a30b8dbb885e6fa116272a5f1bb5304c2ec26f2377b73b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Gegenhalten refers to the active resistance",
+          "sha256": "530b3afeaee2f75c5a32b7cd2f7376d22b9c35c6140c5f23c763ac24a9ba7977"
+        }
+      ]
+    },
+    "study/9s/sentence/f568b71d4049557ee92c@f568b71d4049557ee92c42f04ba59df5a51db8d9df3359c9d01de6612d245d88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Patients with executive dysfunction manifest perseveration",
+      "sha256": "cf9c3fbee171bc8dbaa372175add2458b4d8bf6230e5906ea63353f739806050"
+    },
+    "study/9s/sentence/480831cf0635032fc62a@480831cf0635032fc62a2f25bae02d66a79b468f9a7d4b9a96cacd9b834f125f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Psychogenic memory loss may include variable",
+      "sha256": "63c272a3d336bff155b2472a722ff420008e16e143bc5ced8aa9daa1fd89ded7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Amnestic syndromes such as dementias usually",
+          "sha256": "4a7c95611e6eb40adecb85e857b33b83bc3520bd3f088de860532d1c6fbb97d2"
+        }
+      ]
+    },
+    "study/9s/row/ce5a95652a0b8501fb14@ec31f2f56cbbc2da2dc1fc0ef3ba36408f545164ddfd4282b74a93323569278c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Associated features include disruption of sleep-wake",
+      "sha256": "4110cf914037a908d94355fcabeaeb77bc110a75794935e08d67ecab05a1aa5b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        }
+      ]
+    },
+    "study/9s/sentence/ae1d03ae288459e1e0d8@ae1d03ae288459e1e0d862fc14dc70d819cb8b04b26454c67638d9a065a072ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 192",
+      "firstSix": "Hypotension hypoglycemia hypercalce mia hypoxia hypercapnia",
+      "sha256": "89d8466789ffe1fd89467bba340b213375b1b473a6ec672a8d2eabb51e74cca8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Hyperarousal states on the other hand",
+          "sha256": "ae0d42106ac1b4f409dc86c458769fa9a338a89c320cca129a07051b282d852d"
+        }
+      ]
+    },
+    "study/9s/sentence/9983cba2d829adfe929d@9983cba2d829adfe929d3b0f6543e42a55c3f7777c12e9e2d538fd0a1dcb7e3a": {
+      "source": "Harrison 22e",
+      "locator": "p. 192",
+      "firstSix": "Hypotension hypoglycemia hypercalce mia hypoxia hypercapnia",
+      "sha256": "89d8466789ffe1fd89467bba340b213375b1b473a6ec672a8d2eabb51e74cca8"
+    },
+    "study/9s/sentence/e83427f4359131d9feda@e83427f4359131d9fedab23682faed9a8d4ce61d33f4d8304e429dd21489aca4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Hallucinations and delusions occur together in",
+          "sha256": "ef75dc68d4190304dd76aa4e938f50ed0643a18b618fa5a09d03026ab50101f4"
+        }
+      ]
+    },
+    "study/9s/row/239f7567cbdf6152c2b2@4ab35fb7d3637d21ea53f7711a280970c4642807fd81bdce760fba093cb72dd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Hallucinations and delusions occur together in",
+          "sha256": "ef75dc68d4190304dd76aa4e938f50ed0643a18b618fa5a09d03026ab50101f4"
+        }
+      ]
+    },
+    "study/9s/row/ab1f9479a14e78d501ac@73238404299331dd366669624235fa9ec52df4fdabd9c0ddfd089716a03ade47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Akinetic mutism is characterized by absent",
+      "sha256": "e74a2969582789c379bf67002285ecdcf835bc622a9b2c0a727e32ec26e1ece2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Akinetic mutism may be seen with",
+          "sha256": "462cf93ff8eeafd9ae906e28ef6f98cd039a20504c4e27000164eecd633d2014"
+        }
+      ]
+    },
+    "study/9s/row/bf05fdf980ea5128b0be@df6ab6ba00ea40f034ab1737ca72feed038b94f318255f37f0378ad61af55ab0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "Pupillary size is typically smaller with",
+      "sha256": "8d8849cb008c590a421f0695b61cac096d26c5ffef96fb55addd966ad23ab269",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Up to a 1-mm difference in",
+          "sha256": "38be424449274f85be46617fb08e0bf06d15512f578e259f190bfdc6bb818ed5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The clinician should be concerned when",
+          "sha256": "8d907e89419e00483c16309c5d77ad49966e4713d5b8e50f6e99c41763980dc2"
+        }
+      ]
+    },
+    "study/9s/sentence/747955d1f0709daf4f67@747955d1f0709daf4f6736ea18c6ccc0bb1419ccc0cc65ef20b6ce31fc3f0411": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/9021e960af8ba35ef8f3@9021e960af8ba35ef8f39551b9922f84a7f504439265edb0ebdf26a2219a1d1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Patients with executive dysfunction manifest perseveration",
+      "sha256": "cf9c3fbee171bc8dbaa372175add2458b4d8bf6230e5906ea63353f739806050"
+    },
+    "study/9s/row/da2848cc17aa622370a3@8bdf79c15e532068ae2d75c50c99b60ee6e049493e5b599d5dea57b3522b8646": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/row/022dcd8a3d281226c7a6@de077131166bda3547fc58b6df6facf8fabe1c4f1fc48dc050f12ee2f19bbf65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "question/mcq-fbb65e87d527581315d89dd7/option/3@cc4c25177ec19571c44b758f98e7ac81757fcd25d3ce7c8e28825e535c4c040f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "study/9s/sentence/c045e81244583eb09432@c045e81244583eb09432c606217d8daa5eaaa9542462786c6e9888fe254e6eb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/4084a1e1e2ff15790abd@4084a1e1e2ff15790abda1fcc2387006dc359b4bc0b560dc1d1a4f5e0fddcbbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Patients with unilateral neglect may fail",
+      "sha256": "095679414c9845483918facf48d5b7cb0aaa6a1a168f4eb1c5841b0f521a294f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "After testing each eye individually both",
+          "sha256": "f250f7ba4306ab6210ee0dbc6bb73e4a23d7257cb948131fe9c42e945c090740"
+        }
+      ]
+    },
+    "study/9s/row/f5380df53a55a55c9aea@906726e3641ea7a262fbfcf4cc72fc13d0f025005b606d450e06974edea109e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Akinetic mutism should be distinguished from",
+      "sha256": "b9634746f4da034aaf04c8337ba19a3988ca6d378a22f41efc1554cbdecfebb9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "A vegetative state can occur after",
+          "sha256": "3475e24b098f388c8ebbba3d5f8a68dd5dcae9900bc5001299e8974027121591"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 187",
+          "firstSix": "In the vegetative state the eyelids",
+          "sha256": "7265974c99df5049a511443890a187ecc7761b9d00f136572337acd0083adfba"
+        }
+      ]
+    },
+    "study/9s/row/4101c3fa5d1a4e2d06dd@096ca962489342cee8b8fadc07a900e1290ad66f46606a61fceb98df07d5dc53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "While it may take longer to",
+      "sha256": "4888eb4ec072e57381e8053640817cd21c6ef94f0b81ead31d64078b28725c80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "This is one reason why delayed",
+          "sha256": "274dbb8d12fa77120b960f7ea0911fc4a6f8e0840dba3be9e7bcba8c7d61568d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Subtle changes in memory that do",
+          "sha256": "e2d70c446d733de27f3ffef56dd9f7f10a18d8ed6204f0f845e6baa031cf8392"
+        }
+      ]
+    },
+    "study/9s/row/00bf9bf3a6d47ef324a3@b5bff7b32b0889b7a3752b64ee1e8dcfac6ff03e68483188d753870950949724": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/4ffe828d285a186ff238@b5bff7b32b0889b7a3752b64ee1e8dcfac6ff03e68483188d753870950949724": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/e29a466494fd49220def@e29a466494fd49220defda5527baebb82a56140754b5f8bb9e88e4cabd581c2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "In peripheral lesions such as Bell",
+      "sha256": "4ac1be289e007d3a35645d7770cf6fa648eaad7462fbc11df4c729f29a890f21"
+    },
+    "study/9s/sentence/c70b4ab6cd667ec6f3b1@c70b4ab6cd667ec6f3b1e5556a46190705f97affd27ab07e033509aa39c2959a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/sentence/28a92f384de6e136627f@28a92f384de6e136627f499ce914b967b03ea8e27c757a9b4e70752941bd2055": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "For example the clinician could ask",
+      "sha256": "9f97d0fb6f0d1462f52b6bf4c94506cf886b727e14bae251a6b19933b29e1c7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "This is particularly useful in patients",
+          "sha256": "e907c41c35a68b253a30b8dbb885e6fa116272a5f1bb5304c2ec26f2377b73b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Gegenhalten refers to the active resistance",
+          "sha256": "530b3afeaee2f75c5a32b7cd2f7376d22b9c35c6140c5f23c763ac24a9ba7977"
+        }
+      ]
+    },
+    "question/mcq-09886a43017d5796064860e1/option/3@4eda0d11a7e18cb58c7ef170432ceb78279fe5c0567a67643aa34c3b2c7f66a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4"
+    },
+    "study/9s/row/917fd2f1078ad924c8c4@63711651c7cdfdae0f4b101bc41fdfdd859a048764962c4f305ea457ed453166": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/037e65f90c59afdda19e@57cf47f402e4e2719148d4c8fd285c5fa91030a25d319d5f089000a3e0886230": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Locked-in syndrome occurs with bilateral pontine",
+      "sha256": "00c675ebf6da31e5941d7cd2591c7df438b20493724e7bb734887f1d54e735fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Intellectual function however is not impaired",
+          "sha256": "710188d5d007de65ec77ea33e617230e844f9e1f36042b55f7ef44c95e1c08cd"
+        }
+      ]
+    },
+    "study/9s/sentence/d7e9ed56514473285526@d7e9ed565144732855267b3aa9b645740c2db5528c13da04c94ecbeb9a7dd7b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Labile mood is seen in mood",
+      "sha256": "f2393ec51e30baac273ba058e7cb840d7d293d23ee53b2c66d259f127facabc9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "It also may occur in frontotemporal",
+          "sha256": "4047d57b96b556802f61878316ee1a3d460384f04fafef1b0b3b37687979d3a6"
+        }
+      ]
+    },
+    "study/9s/row/c06071c4eee192e1b582@d3b90d37ec666f0aaab26d653bc44175acf42a8bfef673c6f06a3a2ae6a4acd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Well-formed visual hallucinations children furry animals",
+      "sha256": "4e5c1d49c8c2b693b6d8804dfcd66d0f9a214a08bda00d948bf4064868c2c6b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "In dementia with Lewy bodies patients",
+          "sha256": "99217ee5f2ea1a31a66c982b0bca8536e0ed0481bbdb5bf50b424cc05e99a2e8"
+        }
+      ]
+    },
+    "study/9s/sentence/81ef08f0a6ab46f91149@81ef08f0a6ab46f91149cca1706c0d5209297e8119336c4fc9d21ce215e6f38d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Patients are asked to stick their",
+      "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "Hoarseness aphonia and dysphagia occur with",
+          "sha256": "7d6c79904ca0d9c856cb12f60e36908ea5530559571277c93a7dddf5758c5ea7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 168",
+          "firstSix": "In disorders of the neuromuscular junction",
+          "sha256": "941b80f33c3c16d952b8fab75bec47215e8c824ba0d8d2401d343e33df830538"
+        }
+      ]
+    },
+    "study/9s/sentence/715bae0d22a787d3d3aa@715bae0d22a787d3d3aa9cd3b230b672e1a9e1a706ba83c72cf90a4995dffab0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The Romberg sign is performed to",
+      "sha256": "7464f47736648068b6f976924d117756c1b8edd576a5a7757611d9224a753f1b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+          "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+        }
+      ]
+    },
+    "study/9s/sentence/494bc9ed24da3d9afccd@494bc9ed24da3d9afccd818e3b174f6a92cf8d8cce68aa579c07f54052336258": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Essential tremors often improve after drinking",
+      "sha256": "4f5be6222b14b423b90082815669be1d348659021e427371de4191a585af074f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "Beta blockers and primidone are the",
+          "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753"
+        }
+      ]
+    },
+    "study/9s/sentence/8070bbfe9cc6849dd8db@8070bbfe9cc6849dd8db9fdb751c4ab6a6209d26c56556a84c7a993f712e4095": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Prompting and clues will not aide",
+      "sha256": "9e5ddf846727166f1f68bcfd8814381e90ef6588f674cb0a69c7f5b5d861ef7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Amnestic deficits are thought to be",
+          "sha256": "f1bad6116c9f7eaf2c19bbbaf6f6da9d454d27c3d927111a63ede1b595275dbd"
+        }
+      ]
+    },
+    "study/9s/sentence/0bf713682232d2f574db@0bf713682232d2f574dbae993f776390a851acfc4963dda92bdee8f489aceb34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Patients are asked to stick their",
+      "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "Hoarseness aphonia and dysphagia occur with",
+          "sha256": "7d6c79904ca0d9c856cb12f60e36908ea5530559571277c93a7dddf5758c5ea7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 168",
+          "firstSix": "In disorders of the neuromuscular junction",
+          "sha256": "941b80f33c3c16d952b8fab75bec47215e8c824ba0d8d2401d343e33df830538"
+        }
+      ]
+    },
+    "study/9s/sentence/52286cad1b2963197b8e@52286cad1b2963197b8e98736ece45e998ead41dc01aafa3a8146c4f1b330756": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "TABLE 24-1 Features of Peripheral and",
+      "sha256": "2259687e89501910817c7d94ca9b50ec76234d27c449fd722e42b439723a5676",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "Nystagmus that changes direction with gaze",
+          "sha256": "12722ae65d84071da25099d4a3b809bffcd4e4f8f0f9b85f6b03ae453547f58f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "In central lesions nystagmus is vertical",
+          "sha256": "b04d24e1244b598537f8e37d5e14834f9e797dac5956458d4e6387f59f9ebc52"
+        }
+      ]
+    },
+    "study/9s/sentence/83d83462239bf6adb0a9@83d83462239bf6adb0a9181d485950eecf071695764ed61abbcbbbd7644fff88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 145",
+      "firstSix": "Nontonal tinnitus is more objective because",
+      "sha256": "bde2b506ff34fe4032db24b5a90af29b8ceae777dc6f55ac73968f9ad2d54ef3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "TABLE 9-9 DIFFERENTIAL DIAGNOSIS OF TINNITUS",
+          "sha256": "c7b82e9fc7bad8245a15e06930db53b100c2a2ab00e63556980030f1d5674879"
+        }
+      ]
+    },
+    "study/9s/sentence/cde90ade532246a0cafb@cde90ade532246a0cafb82e12318bbd5008a43244b81f4621c8e7c75d04b93a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "When the cornea on one side",
+      "sha256": "fbbc4878d3ff3ffd357be9541ecbd754ebe675063a213677b9b79428585b2be1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The corneal reflex is mediated by",
+          "sha256": "60a7ba557ff0e98d0b2ed9c79659d271f14d90e429747fea7a21c72530077853"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "In peripheral lesions such as Bell",
+          "sha256": "4ac1be289e007d3a35645d7770cf6fa648eaad7462fbc11df4c729f29a890f21"
+        }
+      ]
+    },
+    "study/9s/sentence/226015ee9de3dce3cccb@226015ee9de3dce3cccb4dab5d37e21176b34d74a0509736944ff92b765669d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Intrapontine lesions that paralyze the face",
+      "sha256": "cc06de8e3b9db9527514c390ee1be63dad822516009fe0cd0a2fbfb8650a641e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
+          "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
+        }
+      ]
+    },
+    "study/9s/sentence/f7470ae269f283ee7163@f7470ae269f283ee716338a4b9efe06d1fafec13cf6159cb26bc7942ecb4ceae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Homonymous field deficits reflect disruption of",
+      "sha256": "b8db7a1d57035be99bc3e40c7baf3d0d149a0916a1943604a01f3911d3a53334",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 222",
+          "firstSix": "More symmetric compression of the optic",
+          "sha256": "91acfe7a81230a9babe5b4dfed80dbe7c46f4b5554cd1cef17bd5483c6b60a5b"
+        }
+      ]
+    },
+    "study/9s/sentence/e4ec49f7da9491b7cf18@e4ec49f7da9491b7cf18897f2d1d1c41b0657dfa9c482ee7948222225c5fde84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "In patients in which a Babinski",
+      "sha256": "9cc7ee1d1e7d89da27c75a2a697969beb989106f153a7cb822512fc77950d54e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "A positive sign is obtained when",
+          "sha256": "212500e0d7699d962680a311d0891eb33b5d9615af6125f685f20a7318d218f8"
+        }
+      ]
+    },
+    "study/9s/sentence/be1b25f720c28a4648b5@be1b25f720c28a4648b5d2aa8c6f005545356150ae524e26709973b86bd28216": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Deficits imply dysfunction in the contralateral",
+      "sha256": "af3b001e5e3a1fadb849042a46c706351a7d3022c78ffeec288210fd35b2035e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "In the presence of prominent sensory",
+          "sha256": "d62a5ca89df897ad91aca9d3334f510959026b5f7728f1389ae6f11c9da7b207"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3613",
+          "firstSix": "MONONEUROPATHIES/PLEXOPATHIES RADICULOPATHIES PATTERN 3 TABLE 457-2",
+          "sha256": "f080dec8401e1f990b7db4a5ad7ba53082dadf8465d77de33583ff8e8e7858e0"
+        }
+      ]
+    },
+    "study/9s/row/782f04ee5a76f7a24f15@ac78009d8f9bd4539e4ccc02260a6e8be192491c8320687c212c6100002ceaf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
+          "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 235",
+          "firstSix": "Aberrant regeneration is common when the",
+          "sha256": "0c617fae6a38763a231b99b072c1cc78683fb3a4b3a374146b011ff23970d8fa"
+        }
+      ]
+    },
+    "study/9s/sentence/e41247ecdbc8fe22c6b8@e41247ecdbc8fe22c6b88be282dbaaf7bb1776d110653079df6f815aea7a8143": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "For example Alzheimer disease patients have",
+      "sha256": "99cb40742f0742acf66d5a390c6a3d05f487255a98f873327970f17f8a9dd1b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Lesions of the right parietal lobe",
+          "sha256": "f42324de45670045c56e8fe49d9fcc45a396a54aa329d03d43c66bf5cbb61f91"
+        }
+      ]
+    },
+    "study/9s/sentence/d507c81570688f251380@d507c81570688f2513807c642ebfd9411ea3ea3bd3be793980c6a6cf02cd7cf5": {
+      "source": "Harrison 22e",
+      "locator": "p. 202",
+      "firstSix": "The features of nonfluent ante rior",
+      "sha256": "52eeba4080fd816350bb09e493c665fe18bcd5ad2a4c92454add229ec5c9f4d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 202",
+          "firstSix": "The lesion site disconnects the intact",
+          "sha256": "c483e703e311272144129c8bd9af6e6ecd5cfbe17a0060268903a97b9cb075df"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Repetition is impaired in Wernicke Broca",
+          "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+        }
+      ]
+    },
+    "study/9s/sentence/d44a9fa6cc29a62efa83@d44a9fa6cc29a62efa8397f93e980b5c069baf2825f373c378a35e8c2faf33d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Psychogenic memory loss may include variable",
+      "sha256": "63c272a3d336bff155b2472a722ff420008e16e143bc5ced8aa9daa1fd89ded7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Amnestic syndromes such as dementias usually",
+          "sha256": "4a7c95611e6eb40adecb85e857b33b83bc3520bd3f088de860532d1c6fbb97d2"
+        }
+      ]
+    },
+    "study/9s/sentence/877f4bd366f1c10207a1@877f4bd366f1c10207a1218af579f925e36e64f2098688f525ac621f4532b7c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "TABLE 24-1 Features of Peripheral and",
+      "sha256": "2259687e89501910817c7d94ca9b50ec76234d27c449fd722e42b439723a5676",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "Nystagmus that changes direction with gaze",
+          "sha256": "12722ae65d84071da25099d4a3b809bffcd4e4f8f0f9b85f6b03ae453547f58f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "In central lesions nystagmus is vertical",
+          "sha256": "b04d24e1244b598537f8e37d5e14834f9e797dac5956458d4e6387f59f9ebc52"
+        }
+      ]
+    },
+    "study/9s/sentence/97d60d126432c1183b81@97d60d126432c1183b818b5321392946523f2c834ac57e52036143414f3ee2a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Altered cognitive function in the setting",
+          "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
+        }
+      ]
+    },
+    "study/9s/sentence/010f564ff5ab561cf27c@010f564ff5ab561cf27c236e0a538b82e7960988f092df455850da3b3723026e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Reflexes are initially hyperactive in cervical",
+      "sha256": "2ae175f6a44a7c1988d41495104575463a6d48a8433ecb403f723ebd387cf7bf"
+    },
+    "study/9s/sentence/a72037f270a8e29d494f@a72037f270a8e29d494f2361d373b359d97ec7e902b37620e1dfba590da7c7c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Common types of delusions encountered involve",
+      "sha256": "b28e53d2ea9b5aca9c46505d0357628889bf42980b34b49c6eb16f143029b9ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Theme-specific delusions such as the Capgras",
+          "sha256": "0ecd56ec1c94ea7c116844a60bc73485cf911e4dd4d61e3b356e52499c3a16a2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Delusions are common in a number",
+          "sha256": "ca4a658a565007146b52464ef694b1f88cb252225cbd28e279db32a6dcad2e46"
+        }
+      ]
+    },
+    "study/9s/sentence/9e61f82ab385832f272b@9e61f82ab385832f272b9fc362c653c93dabe310f3017568e079fe2c1bb84e0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Muscle tone is decreased in muscle",
+      "sha256": "fc720446b50122eadc519342afcf64f89ac36cc8020c148811fc1bb29e73125d"
+    },
+    "question/mcq-9be201906630b05a6d53eb9b/option/1@48c5f65f7c900c47a99100c76eecb80734107a4e02d00261137b3649db70a312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Patients with Parkinson disease and other",
+      "sha256": "f549c6a877e7fd4d2c07df8a0418dd68e0844ad28975af70bc07cf737cdfad6d"
+    },
+    "study/9s/sentence/957ce2451a9c9c427fc9@957ce2451a9c9c427fc9e8966bc44fd56ae0ef1e538329dc7df19f6f60f83ccd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "For example Alzheimer disease patients have",
+      "sha256": "99cb40742f0742acf66d5a390c6a3d05f487255a98f873327970f17f8a9dd1b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Lesions of the right parietal lobe",
+          "sha256": "f42324de45670045c56e8fe49d9fcc45a396a54aa329d03d43c66bf5cbb61f91"
+        }
+      ]
+    },
+    "study/9s/sentence/ed1699aca3c0eab6e4c2@ed1699aca3c0eab6e4c20af17930366ea04ae77f07e8f6b4096ff7179ce1a448": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Comprehension is abnormal in most fluent",
+          "sha256": "c0f8c537abe4df2744fcffb5edafa0f6a2e5d661235a4f76496bdc04bcc3fc82"
+        }
+      ]
+    },
+    "question/mcq-c9d51b9f2f9b51f0a157938b/trap@8c51eda0e526068a866d1f272bfd62aff0460016475cac1a2248b25115587cb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The palmomental reflex ipsilateral contraction of",
+      "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
+    },
+    "question/mcq-c9d51b9f2f9b51f0a157938b/trap@8b042f27d54f1c5b7efd0942f246c72e7452a61013d355d14463701856d2c1c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The palmomental reflex ipsilateral contraction of",
+      "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
+    },
+    "study/9s/row/5444b53c5c3cbff3af92@00b6ab82739092a6262b63173a2d6c368cdef7880c9b3ba9a6100d01023e9afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/3141f1c28ee2af78eae3@3141f1c28ee2af78eae317ab38d10797069ee7ebc1cda58f7f2a4430acfbd211": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Primary progressive aphasia is a disorder",
+      "sha256": "0604cd41a149ba579abe1c571c251a17185713898c7843c260b659fa3d26ec5b"
+    },
+    "study/9s/sentence/b47278b35b1e8210097b@b47278b35b1e8210097b2f60027aa46af1e01879c6733fd5d910f87fa9092edc": {
+      "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Meperidine causes miosis even in total",
+      "sha256": "4e1c2a5e108bcd39d92dedec60f6f64189795f50e9375ce75143b4f311499dfd",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "Marked mydriasis rather than miosis may",
+          "sha256": "b2e72ffef6369137bf6dca41a663e14c6d7d987561d5e8ac652ad939f5b1bbfb"
+        }
+      ]
+    },
+    "study/9s/sentence/eb725960e9f688563cb7@eb725960e9f688563cb7aedcf8e034db6249a92ee1300295d97000788f8d2489": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Reflexes are initially hyperactive in cervical",
+      "sha256": "2ae175f6a44a7c1988d41495104575463a6d48a8433ecb403f723ebd387cf7bf"
+    },
+    "study/9s/row/f25d9d27fa9e6abb765b@f25d9d27fa9e6abb765bbe23193d20f7c58b47a8558ea01a6c1d27c9f58e009a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/sentence/5598912c6d9925a8a62e@5598912c6d9925a8a62e786ca3533e101b2d7b42346864c9868e1e282fde4cdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Depression is the most frequent mood",
+      "sha256": "623019e719f7a5759473edcd1a91ed862774e3518e1138233fe20f12cd21ae1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+          "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Euphoria is most common with frontal",
+          "sha256": "6f5c75c5bfd84a38662879c768d1eecf91cc25fd8fbd954a97f6e81f2459c579"
+        }
+      ]
+    },
+    "study/9s/sentence/fd9a7489078e41a85802@fd9a7489078e41a85802e30efe1c25ccdc3993ebb74383219a851c399fb707fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "Decreased hearing for high-pitched sounds and",
+      "sha256": "58615c91b0110536857c6fdc0749e633e7f0f63c10a7cd16962e691ec5867bff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Cranial Nerve Examination Cranial nerve I",
+          "sha256": "ecf2d168905f7f5945fc3792d2fda368cb8951c5dd0c015970cd0dcfa8715191"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Olfaction may be impaired following head",
+          "sha256": "2f7ce024f42e632497d93564309ca001edc0b282faea0d1f836c3edeeb7ab8c1"
+        }
+      ]
+    },
+    "study/9s/row/5add580d512e8cec4bb6@36453c5771aeb61ba42f5537a69f6f8d800f56011d5c3ae75e543e7ed79ab4b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/e75bd55bf0ccde812816@f1cd454adb53dbc20e8be29c08630443005af7e89bfdc40fbc9eac5fdf966d6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/b754dd0c62713bca1eac@b754dd0c62713bca1eacdd6d2f716842fbdfb4c649b4d7ac8036f3e17957c5e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Primary progressive aphasia is a disorder",
+      "sha256": "0604cd41a149ba579abe1c571c251a17185713898c7843c260b659fa3d26ec5b"
+    },
+    "study/9s/sentence/2b8ba6c037477f6defdb@2b8ba6c037477f6defdb0a8cebfddbbad3ca7b7b32835cf5490d9b65793951ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "These criteria are based on A",
+      "sha256": "de4b8076da8157a4a06d1c3c32fb1b6cbae2e1dec5216e081ef7a58b702a7fd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Altered cognitive function in the setting",
+          "sha256": "29ed9ac000f03a36782e9762dfa525f5d91d565a4e1cc8e75090e9998c1f8a10"
+        }
+      ]
+    },
+    "study/9s/sentence/70e88184a678d4a6bb04@70e88184a678d4a6bb046f1a5527afcd20b7bb4c24883e5c0783269925df7d20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "The symptoms and signs vary but",
+      "sha256": "eec4f04b5495c32c0a8e245f2de43fc4cbf2bfa605977edaf1b4063d4649eb87",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "A central lesion cannot always be",
+          "sha256": "be24acfdb0af46b0fbd170c6a714e999dade0809c39c6f2da2c10051a1d2b597"
+        }
+      ]
+    },
+    "study/9s/row/93e4cb1764899d8b4fb6@93e4cb1764899d8b4fb691eac083435de501dd741825b649c69822b40031820e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Mild muscular wasting without associated weakness",
+      "sha256": "bb5bc46fce47aed0223ea8812941075a53b00acaad24a64a7d8b01cdb7259c89",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "In aging mild generalized weakness may",
+          "sha256": "1267b7255dbdf379968123be02b2649d377e37d46304488213ff17ebb36744df"
+        }
+      ]
+    },
+    "study/9s/sentence/7308d4f38f4d153efce9@7308d4f38f4d153efce93469723d0d51563ffc7776c83c0b4427782a14b67226": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Locked-in syndrome occurs with bilateral pontine",
+      "sha256": "00c675ebf6da31e5941d7cd2591c7df438b20493724e7bb734887f1d54e735fc"
+    },
+    "study/9s/sentence/c784621a0fcecdbfb3da@c784621a0fcecdbfb3da841ccc95eeeca0fd2631b5fd9845919cb906e5a7f492": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "The symptoms and signs vary but",
+      "sha256": "eec4f04b5495c32c0a8e245f2de43fc4cbf2bfa605977edaf1b4063d4649eb87",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "A central lesion cannot always be",
+          "sha256": "be24acfdb0af46b0fbd170c6a714e999dade0809c39c6f2da2c10051a1d2b597"
+        }
+      ]
+    },
+    "study/9s/row/4a77a06bc77d7f65548a@4a77a06bc77d7f65548a3427e040778b30b8a9f092b976e3b1549fb4fdba462e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Orbitofrontal dysfunction may be characterized by",
+      "sha256": "ff2fd845c2bcfb12eccf6bde862a0bd5aea8ba12ffe936ea8ad5b30bfe443b79"
+    },
+    "study/9s/row/451e87462426f9cb3bcd@451e87462426f9cb3bcd3017dd0c1ced2f1533612b945aba5ffe1b9e31cc0d15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Apathy lack of motivation energy emotional",
+      "sha256": "d41f9ab7424cec6b9396ec71b8214d6fddd421a6f28bf7a071fd1712424c9ecd"
+    },
+    "study/9s/sentence/d3869432a7e78ee1648b@d3869432a7e78ee1648b01c8e67bec2545cec57727072aaba7116e537a03bc98": {
+      "source": "Harrison 22e",
+      "locator": "p. 208",
+      "firstSix": "E CLINICAL EXAMINATION The emergence of",
+      "sha256": "85ff095a853472904c3056c4d7919572d9a9a1f8842c78df1e0c24ca981031fe"
+    },
+    "study/9s/row/241125d50f3f3165f694@241125d50f3f3165f694063d1f980c8c55ff034e550e89298bc6b36f6cd31e13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Individuals with dorsolateral frontal lobe dysfunction",
+      "sha256": "53aab5a46de2046c9fb3d08a9f4eb54143fc3be5f92dd7fdaa5fc5822cbc7798"
+    },
+    "question/mcq-fbb65e87d527581315d89dd7/option/2@a25aae6da05e3a761335685ba2b87bddb215b99167d9e673bf642e67fccd4fe6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "After a delay recall of fewer",
+      "sha256": "5014bc81944e053adda3fb14eb63d99f4963b25a37a95119229c5a65cd7adb9a"
+    },
+    "study/9s/sentence/fd162cf921d7b13e7548@fd162cf921d7b13e75489b4d035fb1f44e51f08e2f7b605714c662a0e236a915": {
+      "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Meperidine causes miosis even in total",
+      "sha256": "4e1c2a5e108bcd39d92dedec60f6f64189795f50e9375ce75143b4f311499dfd",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "Marked mydriasis rather than miosis may",
+          "sha256": "b2e72ffef6369137bf6dca41a663e14c6d7d987561d5e8ac652ad939f5b1bbfb"
+        }
+      ]
+    },
+    "study/9s/sentence/1899d29cceb6c066bb45@1899d29cceb6c066bb45b4b2dee816dec2f493af6e7110371bee08bc43f83d15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Endorsement of two or more items",
+      "sha256": "05019aad37a094773d6d0c9471e6eb7a568cdb3c4a97d7f431e1794c5bf372a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "The AD8 was developed in a",
+          "sha256": "f91e4f8b9101b0f1086dc044557b28cfe21c4b7b4383d7994d77b7e404b5694a"
+        }
+      ]
+    },
+    "study/9s/row/07e3f539b1eb077f9c7d@07e3f539b1eb077f9c7dfa0f4d5507dcc5f7bef32933597513d5711b6f35f40e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "In conduction deafness vibrations are best",
+      "sha256": "00950c0d410c0cae05e6f0592e1b0a92fea7c653ae6d5dfe67040b65d98bf450",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "In nerve deafness the sound is",
+          "sha256": "b79859ed7288e45f5b966ef87e2e707b9a64b3c062e70d7a8f407ef4809200bb"
+        }
+      ]
+    },
+    "study/9s/sentence/cc445275acddcbd953ce@cc445275acddcbd953ce9c8fa0dd61a73971e4a77549a63d2f7547a99be1b8b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "Isolated abducens palsies may be a",
+      "sha256": "28a839809e0203f8d7b978abb486d9289e38aa503ca67c3f86241eb89f46e6af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Homonymous field deficits reflect disruption of",
+          "sha256": "b8db7a1d57035be99bc3e40c7baf3d0d149a0916a1943604a01f3911d3a53334"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 222",
+          "firstSix": "More symmetric compression of the optic",
+          "sha256": "91acfe7a81230a9babe5b4dfed80dbe7c46f4b5554cd1cef17bd5483c6b60a5b"
+        }
+      ]
+    },
+    "study/9s/row/782f04ee5a76f7a24f15@990e7dab3285e95e3ceecfb587290d1da975b746499518813d08e7b08ea75d55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
+          "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 235",
+          "firstSix": "Aberrant regeneration is common when the",
+          "sha256": "0c617fae6a38763a231b99b072c1cc78683fb3a4b3a374146b011ff23970d8fa"
+        }
+      ]
+    },
+    "study/9s/row/10b560a383aa6b894852@10b560a383aa6b894852b1368010b1c2caf88b5721d74c2cbaf924af1eba811c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 221",
+          "firstSix": "The triad of miosis with ipsilateral",
+          "sha256": "2fdb6b9c6f8b46ef33f44a519d83a98c9e793fb18b191a8a1901a876eeb89fda"
+        }
+      ]
+    },
+    "study/9s/row/9cea23a1e15904f257a6@694139529b5da8d28e41fed4ff1cc15ef22f0de243e2eb97208b246b8dd7304c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/dbfd4ab40d390fc44742@dbfd4ab40d390fc44742a29f66a16e8501d61806ab69230f217662b32ef18e61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "One or two steps of retropulsion",
+      "sha256": "ce752e4bd6ed091d81c63ab35b4c04529c8dfda69edd572eeace79c4f45b8958"
+    },
+    "study/9s/row/b51e10322740857ecd18@8015224458563537ff331339f6f558cb25beb073276f5c154702f33c2773ca08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Muscle Stretch Reflexes Decreased muscle stretch",
+      "sha256": "177d8c3dc978af4b22a03d8ae54ec5aa2fcab6eaae709b2312974be352491025",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "The loss of pain sensation due",
+          "sha256": "088fca475a732d57c30ce2ce45f9f5aa4e1c75ddf74343949a2f598ca2ebff44"
+        }
+      ]
+    },
+    "study/9s/sentence/dd4c676ec032231c839d@dd4c676ec032231c839d57ddcd486138f22c37878caf398e5b327336806f2ebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Patients with unilateral neglect may fail",
+      "sha256": "095679414c9845483918facf48d5b7cb0aaa6a1a168f4eb1c5841b0f521a294f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "After testing each eye individually both",
+          "sha256": "f250f7ba4306ab6210ee0dbc6bb73e4a23d7257cb948131fe9c42e945c090740"
+        }
+      ]
+    },
+    "study/9s/row/f964f2bb9e6e97a65949@cb013d04b41a6db30ba96af1c4b89d927c95a5144cbb695e39bd4b02c725750e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Lateralized hyperactive reflexes in conjunction with",
+      "sha256": "a1a4e15032477df0a7699f0f114cae114a9589fab4c8d24990032588521b5596"
+    },
+    "study/9s/sentence/2689b186b82089c3bb71@2689b186b82089c3bb71b4a7523048ad78a4dc481f0de022aea100e7b39b0eb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "Meperidine causes miosis even in total",
+          "sha256": "4e1c2a5e108bcd39d92dedec60f6f64189795f50e9375ce75143b4f311499dfd"
+        }
+      ]
+    },
+    "study/9s/sentence/61fbe58a2a7526cd61da@61fbe58a2a7526cd61da880e7bfc57193dd240e070b0b7b71dd349cff8cbd7ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "In older adults it is important",
+      "sha256": "745d4df7a9028f277bb67370784468431c5e1ce9543b641f56f57939b9d4e7c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Adequate vision and object recognition must",
+          "sha256": "964a84a14ae41fe53557cba2b83d1884242c5282794df1526eac6fd4ac97bb8d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "Longitudinal evaluation of older adults has",
+          "sha256": "bc4ce9d58e3422077c85147fbfe5b297883274996b05c7a84e30b460261f1837"
+        }
+      ]
+    },
+    "study/9s/row/037e65f90c59afdda19e@d59d0fef5ecb9bebd6047f74156848fe88d32f17064460d7c458a0bec2448dc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Locked-in syndrome occurs with bilateral pontine",
+      "sha256": "00c675ebf6da31e5941d7cd2591c7df438b20493724e7bb734887f1d54e735fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Intellectual function however is not impaired",
+          "sha256": "710188d5d007de65ec77ea33e617230e844f9e1f36042b55f7ef44c95e1c08cd"
+        }
+      ]
+    },
+    "study/9s/row/239f7567cbdf6152c2b2@7245acea6b3f2907d4e576dbe9d51d7acf171e425f710b01d9358e2ea1e448b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Hallucinations and delusions occur together in",
+          "sha256": "ef75dc68d4190304dd76aa4e938f50ed0643a18b618fa5a09d03026ab50101f4"
+        }
+      ]
+    },
+    "study/9s/sentence/80d866d1bb67d7b7ba07@80d866d1bb67d7b7ba074f4d71b7ce1b47be7668cb42303914b7d4d027615543": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-6 TYPES OF NYSTAGMUS AND",
+      "sha256": "8100c1e37d69f9c4a3642c96139866fa43b27926aaa80709e907bf65a651ed21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-6 TYPES OF NYSTAGMUS AND",
+          "sha256": "8100c1e37d69f9c4a3642c96139866fa43b27926aaa80709e907bf65a651ed21"
+        }
+      ]
+    },
+    "question/mcq-fbb65e87d527581315d89dd7/option/3@e81e2e99f0ef6e785b7708aaf0cb649a36eee0adff207585fe39d5782e45411d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "The easiest commands are one-step orders",
+      "sha256": "9cc6afaf054c5311485063a44e682944cdac5a171251fb0c3cb9b170d8e05428"
+    },
+    "study/9s/sentence/6cd9134fbd68adc9cdd8@6cd9134fbd68adc9cdd8dd1996045f5778666ae752ed75d94e5c39e427dc92bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "One or two steps of retropulsion",
+      "sha256": "ce752e4bd6ed091d81c63ab35b4c04529c8dfda69edd572eeace79c4f45b8958"
+    },
+    "study/9s/row/44f18f59a02f23c8d779@0ecbdcd10b97f1af45144bf33427f1eba0102fdf94ea7cf653fc72aee9ae3efe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/0514c90a894d389d064d@0514c90a894d389d064dbce665114303860a04420b98b7edd3be1b0d0fea5cd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3381",
+      "firstSix": "Muscle strength is traditionally graded using",
+      "sha256": "65f0ed471f108db08ab56ef821a0e90f8fdb147cfbf5f5a04de67689374b74d2"
+    },
+    "study/9s/sentence/01ab0fbdd2fc88e52172@01ab0fbdd2fc88e5217213055cea8f0ec75a49330e4e8b8821e7e967a9cdbe93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-6 TYPES OF NYSTAGMUS AND",
+      "sha256": "8100c1e37d69f9c4a3642c96139866fa43b27926aaa80709e907bf65a651ed21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 144",
+          "firstSix": "TABLE 9-6 TYPES OF NYSTAGMUS AND",
+          "sha256": "8100c1e37d69f9c4a3642c96139866fa43b27926aaa80709e907bf65a651ed21"
+        }
+      ]
+    },
+    "study/9s/sentence/d83c032020626d373aa4@d83c032020626d373aa442dac2ebc19af8a906d0c2ba7ac9e67082f06a1db87a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "For example the clinician could ask",
+      "sha256": "9f97d0fb6f0d1462f52b6bf4c94506cf886b727e14bae251a6b19933b29e1c7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "This is particularly useful in patients",
+          "sha256": "e907c41c35a68b253a30b8dbb885e6fa116272a5f1bb5304c2ec26f2377b73b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Gegenhalten refers to the active resistance",
+          "sha256": "530b3afeaee2f75c5a32b7cd2f7376d22b9c35c6140c5f23c763ac24a9ba7977"
+        }
+      ]
+    },
+    "study/9s/row/31219d5d8b5b288d9025@da9b98e59fbdc490ecdc85a8988a5dc0227a8ca1db1ce0fbe2c7ef3a2049c4a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with frontal lobe disorders have",
+      "sha256": "bec08de1ac5d7703b6e29b9cbaa886757034d482b4af7aebd45946c2e3036f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "These tests are heavily influenced by",
+          "sha256": "1e899b4a574389801868e196b4c70aaf3cf410a8308c0b19f9c54631cdbe3f4b"
+        }
+      ]
+    },
+    "study/9s/row/3adf15ae15d015302f18@a14506188d778ffbd93f0b6f3f4a53c63ca650e71aa4ccbf42f404c4c0bd1c1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Distal weakness is most indicative of",
+      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8"
+    },
+    "study/9s/sentence/8b298aa7165678fc62d3@8b298aa7165678fc62d3eb51c0bd55115c0c78ec78280f22f604387f8a7c0438": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Patients with unilateral neglect may fail",
+      "sha256": "095679414c9845483918facf48d5b7cb0aaa6a1a168f4eb1c5841b0f521a294f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "After testing each eye individually both",
+          "sha256": "f250f7ba4306ab6210ee0dbc6bb73e4a23d7257cb948131fe9c42e945c090740"
+        }
+      ]
+    },
+    "study/9s/row/8c1d3ec7e45d249e7880@8c1d3ec7e45d249e78804784ea402fe87f61b8edd885edec26594b0f4cb2d88c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/fce4ac8b1cb2784b5e1a@fce4ac8b1cb2784b5e1aca654dc07d00480431e1bd574922f62e37c61f3cc139": {
+      "source": "Hazzard 8e",
+      "locator": "p. 133",
+      "firstSix": "To distinguish neurologic dysfunction related to",
+      "sha256": "a4014f3eac8988e2b558ca0d6f0e56e77c601175abd100c691ca69248cb4163f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "An extensor plantar response Babinski sign",
+          "sha256": "945bca9850d4ae3dbfb60fd5dc8fdaf18cb8f4e43e34c07da2118face557ffa7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "In aging mild generalized weakness may",
+          "sha256": "1267b7255dbdf379968123be02b2649d377e37d46304488213ff17ebb36744df"
+        }
+      ]
+    },
+    "study/9s/sentence/e001dbf7458e25568e52@e001dbf7458e25568e52360ea9c41443acb53c5ca66a8444d9df17700031a32a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Perturbed speech prosody loss of melody",
+      "sha256": "a6454e7fe28d32120cd167c58babfe67717fc63be2b391532ffc6a4c1aaba5ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Aphasic agraphias accompany aphasic syndromes and",
+          "sha256": "605952f5f01411ad9c0f54ea55d13f2359dd02596fc21eaef6e9e7658da3234e"
+        }
+      ]
+    },
+    "study/9s/row/79a9cb60ed8ac60612cb@f3a2011bb58782d6cf155c0a8ef3c2299937a0959d9b1ad5acb0214e57b5e72a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/45fb50d6f9ec343d92bb@45fb50d6f9ec343d92bb0df1b011ed31050b22094d5a5b7ecd9552e44368a231": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/sentence/3cd2bdc89a256cb09cfc@3cd2bdc89a256cb09cfc9ca96430a685f742acae3c7348a7012ef8b6bd626583": {
+      "source": "Harrison 22e",
+      "locator": "p. 187",
+      "firstSix": "Several syndromes that affect alertness are",
+      "sha256": "714d7e1f5756334bea817d51a01a2b8d7cbd6eab968e457d813e59245e4dbf51",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Intellectual function however is not impaired",
+          "sha256": "710188d5d007de65ec77ea33e617230e844f9e1f36042b55f7ef44c95e1c08cd"
+        }
+      ]
+    },
+    "study/9s/row/1311781413ea27ac3e6e@03b8c81cfceca4e7ded5b05e019a08b75d7e649d87395038afe694ed313bff08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Tactile hallucinations are most commonly associated",
+      "sha256": "6a194a0a6d74e261cd0c0c97096e0464c850d04074b5767748a3184692eb11c1"
+    },
+    "study/9s/sentence/1af9109e02b7dd16df8b@1af9109e02b7dd16df8b1f9e2ccdcd2c4b7a6fb5272c1810abbbbbba18bd9e41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Perturbed speech prosody loss of melody",
+      "sha256": "a6454e7fe28d32120cd167c58babfe67717fc63be2b391532ffc6a4c1aaba5ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Aphasic agraphias accompany aphasic syndromes and",
+          "sha256": "605952f5f01411ad9c0f54ea55d13f2359dd02596fc21eaef6e9e7658da3234e"
+        }
+      ]
+    },
+    "study/9s/row/1adb40cb813dab88a196@27a0e49c8edb3b763ec7e706dadc42bf800178c2d878b87e1b9391f0348aa538": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "The mild impairment in position sense",
+      "sha256": "eb339da0c6ca2b6035af0f2583e13e54fe879ba7b3bfbec38ed2c41ac20953ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/row/084ba55bbfc60f41fcb6@546b7f371f029fb1b8b987cce91fd1f4b9ec9ca3a2dbd3c1577fff10ff85db2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "An extensor plantar response Babinski sign",
+      "sha256": "945bca9850d4ae3dbfb60fd5dc8fdaf18cb8f4e43e34c07da2118face557ffa7"
+    },
+    "study/9s/row/4ffe828d285a186ff238@e8f826b9ae9ee9708302ccc2a3ad6d68ae9959945b9eb8935d59463833a14ddb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/c2996b8303e4b40b0456@c2996b8303e4b40b0456628cac11848c3e7cc680b25cf86c64cc53709f9b047b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Gustatory or olfactory hallucinations are most",
+      "sha256": "728b24cfea6b5817acf0002a5115c90c10325cd9d73f60156f33fcc4b73d567a"
+    },
+    "study/9s/sentence/83e982307f2edb4b96f8@83e982307f2edb4b96f82a7bbba5e5bf261c343aaacbe5f46fe4939b8d0c897f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "A pronator drift is seen with",
+      "sha256": "cfc37c1ee6c43ee151dec9a4fb7a9073e685537caa889fec77d467d8ea1dad46",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "When testing strength the examiner should",
+          "sha256": "eef15c763ba720c2ca8ab02a71c5092f86988ecaa445fd686c0096608db96add"
+        }
+      ]
+    },
+    "study/9s/sentence/ff9172313f5e421ee892@ff9172313f5e421ee89210488bc518e366dcfe4888f0babf6d92ec2dbf66f405": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Olfaction may be impaired following head",
+      "sha256": "2f7ce024f42e632497d93564309ca001edc0b282faea0d1f836c3edeeb7ab8c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "When testing it is important to",
+          "sha256": "2a9ba587add49b65f73fe73d1ed97538cab82cb2f44dc5349cbd5e166a86e2a9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Ideally the patient should close their",
+          "sha256": "daee79611a3610d59c11797f8fb1d16df2da554498c994b336818972171875d9"
+        }
+      ]
+    },
+    "study/9s/row/7dec99ccf3aefd764403@10b85a4bb7d87f3522586ec68340e64b0ffccc857d81b1829dfc01a80880fd7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/7dec99ccf3aefd764403@005b87aeb293e85c0eaa8408db7b56eeebfb2cf6754ae1a7d1991d3cea43c74c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/9df9bcf26342f1f3f26e@9df9bcf26342f1f3f26ea1029b475ae1ff2fb76af681ea0ad563671d6421b9dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "If a discrepancy is observed between",
+      "sha256": "2428225d7b62baaeb8a096e6f1fa4a592f6de04040a984299b5eb276027a0384"
+    },
+    "study/9s/sentence/8bd0de5c56a80cd0b33d@8bd0de5c56a80cd0b33d02f15f82a9ba7c80872a96059c65328e446123312838": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Muscle tone is decreased in muscle",
+      "sha256": "fc720446b50122eadc519342afcf64f89ac36cc8020c148811fc1bb29e73125d"
+    },
+    "study/9s/sentence/89027a727c93d90eb346@89027a727c93d90eb346ca21a07d1144bd0e94b9a02890b9bd2bbfa5ffba6156": {
+      "source": "Harrison 22e",
+      "locator": "p. 202",
+      "firstSix": "The features of nonfluent ante rior",
+      "sha256": "52eeba4080fd816350bb09e493c665fe18bcd5ad2a4c92454add229ec5c9f4d7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 202",
+          "firstSix": "The lesion site disconnects the intact",
+          "sha256": "c483e703e311272144129c8bd9af6e6ecd5cfbe17a0060268903a97b9cb075df"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Repetition is impaired in Wernicke Broca",
+          "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+        }
+      ]
+    },
+    "study/9s/sentence/1cde22024fefa7792153@1cde22024fefa7792153bd9e093cbf2cc68e22df8ef1285520db2e08e2fb492c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The Romberg sign is performed to",
+      "sha256": "7464f47736648068b6f976924d117756c1b8edd576a5a7757611d9224a753f1b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+          "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+        }
+      ]
+    },
+    "study/9s/row/a48968e6bc7848d918f9@eef03b789b254ce60b9993b4aba1d57833b1b2c87b351171bf1102d96b073f7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Muscle Stretch Reflexes Decreased muscle stretch",
+      "sha256": "177d8c3dc978af4b22a03d8ae54ec5aa2fcab6eaae709b2312974be352491025",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Reflexes are initially hyperactive in cervical",
+          "sha256": "2ae175f6a44a7c1988d41495104575463a6d48a8433ecb403f723ebd387cf7bf"
+        }
+      ]
+    },
+    "study/9s/sentence/8239916a886d5bf4ccd5@8239916a886d5bf4ccd52d6cfc83ddb96ac13ef665c6eea9c5f427dbc01fa987": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "In peripheral lesions such as Bell",
+      "sha256": "4ac1be289e007d3a35645d7770cf6fa648eaad7462fbc11df4c729f29a890f21"
+    },
+    "study/9s/row/79a9cb60ed8ac60612cb@3f15e30e7ee612f954b07386ead0508981d3acb60370598deacaa63da463dc68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/c0897bb1997871aad697@c0897bb1997871aad6972c8eea6196469f5a277678e33e30011ea803bea2c0b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "Meperidine causes miosis even in total",
+          "sha256": "4e1c2a5e108bcd39d92dedec60f6f64189795f50e9375ce75143b4f311499dfd"
+        }
+      ]
+    },
+    "study/9s/sentence/a5cd5f91b3b7401529fd@a5cd5f91b3b7401529fdc26c4a119aa0fa0584bb1f4c2f54d5fca682538eeaf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "When unilateral cerebellar dysfunction is present",
+      "sha256": "c6ec71c90c68805ae3ab3e7f46b9cbfd7f798a6a5358d77222e67b930801d78f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Dysdiadochokinesis occurs when the patient is",
+          "sha256": "54533bd44e0202fc090ada0552f75eacaab0c18ed0d3608b1e478610b57cb4cc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Cerebellar lesions can also affect muscle",
+          "sha256": "d5bb4c6c636cdc3e23dce1f55268c7581b83d9696fc30b95941fdef1e727d851"
+        }
+      ]
+    },
+    "study/9s/sentence/ea6638d66555a815404d@ea6638d66555a815404df0e31c51893c48da4a27a8c08810726f3b6ffe2c555f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "When the cornea on one side",
+      "sha256": "fbbc4878d3ff3ffd357be9541ecbd754ebe675063a213677b9b79428585b2be1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The corneal reflex is mediated by",
+          "sha256": "60a7ba557ff0e98d0b2ed9c79659d271f14d90e429747fea7a21c72530077853"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "In peripheral lesions such as Bell",
+          "sha256": "4ac1be289e007d3a35645d7770cf6fa648eaad7462fbc11df4c729f29a890f21"
+        }
+      ]
+    },
+    "study/9s/sentence/ba399702eb3caa46b1d5@ba399702eb3caa46b1d5b652cb52f4d422a7edaccd6bdf5425c492b82c628af9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3380",
+      "firstSix": "Look in particular for differences in",
+      "sha256": "195fab281cda44db5bceccb3f9fb847a60495d926e69ae92e32c090e8d3f9738"
+    },
+    "study/9s/sentence/b67ce704b68fc7184f14@b67ce704b68fc7184f1450bfbe9ef6d1cc022222672a7dde227e052a7d689450": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Aphasias are generally characterized as nonfluent",
+      "sha256": "b79a940205c4e0fc7c90119d599bec89fecca8d59bed48b7c0f9b1518b39f177",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The grasp reflex involuntary gripping of",
+          "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485"
+        }
+      ]
+    },
+    "study/9s/row/5543dc6cf6010b9db4bb@5ca26bd5eeb7d9fd71fa11c7c9aae01980ad7a2cc961aa8d18b738d738da9ac3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Upon attempted closure of the lids",
+      "sha256": "48f0a1e09b82f3e9e4523c452a8fd55ec6d184b30a5cb11eed73d7df79fcc1ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The eyelid is usually not severely",
+          "sha256": "d04cc980baa79c5fd72ec38ec5e6f08044b1a48668aded034648b4ae708826b7"
+        }
+      ]
+    },
+    "study/9s/sentence/65f1f40bdc1f9d4c8443@65f1f40bdc1f9d4c84439f2f6cf7b9da2811f1f74a2fb7d2638f2ac496dc0749": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The Romberg sign is performed to",
+      "sha256": "7464f47736648068b6f976924d117756c1b8edd576a5a7757611d9224a753f1b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+          "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+        }
+      ]
+    },
+    "study/9s/row/a67ce6ae50976f8642e6@61049554ed9aa83c85a27384e6e311b33c1821fdd4f3262595b80eb6a626f6c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/5635682b7de13e4cec2a@5635682b7de13e4cec2a24270b1761e9f243c31e8fa2cee47f40f946c12a3d62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "In patients in which a Babinski",
+      "sha256": "9cc7ee1d1e7d89da27c75a2a697969beb989106f153a7cb822512fc77950d54e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "A positive sign is obtained when",
+          "sha256": "212500e0d7699d962680a311d0891eb33b5d9615af6125f685f20a7318d218f8"
+        }
+      ]
+    },
+    "study/9s/sentence/4f5a967bbe639249e4bf@4f5a967bbe639249e4bf390c4608d14faa70d41baeb146ea0ed9f7de8263eddf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "In older adults hyperarousal states are",
+      "sha256": "086cc824dc09e86bb30aecfdad80f4ce796becfdc8ed45dc044405ecdd2dc63b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Other causes include tumors both primary",
+          "sha256": "c885c04ae080503f2fd476ad234b062c3ad04e6ecdf1a578426e4e253f57e7da"
+        }
+      ]
+    },
+    "study/9s/sentence/2d9d39cb3e6f036e3f90@2d9d39cb3e6f036e3f90c527b2f6730b540bcad3bc5dbbda7b6d308df7ee4034": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "When unilateral cerebellar dysfunction is present",
+      "sha256": "c6ec71c90c68805ae3ab3e7f46b9cbfd7f798a6a5358d77222e67b930801d78f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Dysdiadochokinesis occurs when the patient is",
+          "sha256": "54533bd44e0202fc090ada0552f75eacaab0c18ed0d3608b1e478610b57cb4cc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Cerebellar lesions can also affect muscle",
+          "sha256": "d5bb4c6c636cdc3e23dce1f55268c7581b83d9696fc30b95941fdef1e727d851"
+        }
+      ]
+    },
+    "study/9s/sentence/1ae022595d85a2bc01ce@1ae022595d85a2bc01ce325c3fdae5fff440b429d114a7ad5792cbf02d483f79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The grasp reflex involuntary gripping of",
+      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The sucking reflex sucking movements of",
+          "sha256": "1dfd00f4faca9f293bded22038ec7ef117da698095784b5f7e9ea9f942a3f5bf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The palmomental reflex ipsilateral contraction of",
+          "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
+        }
+      ]
+    },
+    "study/9s/sentence/554680703a6a911683c4@554680703a6a911683c4e72408f91561c7ec78d6a6860bd9ede6eee323ed62da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/sentence/a5d17d393e9739c53146@a5d17d393e9739c53146f17dcf85a16f35e8cf275ed6752235d6840049eb0ff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Homonymous field deficits reflect disruption of",
+      "sha256": "b8db7a1d57035be99bc3e40c7baf3d0d149a0916a1943604a01f3911d3a53334",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 222",
+          "firstSix": "More symmetric compression of the optic",
+          "sha256": "91acfe7a81230a9babe5b4dfed80dbe7c46f4b5554cd1cef17bd5483c6b60a5b"
+        }
+      ]
+    },
+    "study/9s/sentence/2d48e1bf2c1f2cece5c3@2d48e1bf2c1f2cece5c393dc01daaa6a6cbcee80d6f27e0858f45c346d2453ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "The grasp reflex involuntary gripping of",
+      "sha256": "218e62290e8c5fe50ae8a469a1d402ca98a335da0c6e8206cf4071f98b557485",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The sucking reflex sucking movements of",
+          "sha256": "1dfd00f4faca9f293bded22038ec7ef117da698095784b5f7e9ea9f942a3f5bf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The palmomental reflex ipsilateral contraction of",
+          "sha256": "54976e7ddbd797ece714b3c421d5b6137d65b826ac924a78c431269dab079781"
+        }
+      ]
+    },
+    "study/9s/sentence/939abb0831c7acf3ae98@939abb0831c7acf3ae98a7bf2b29ef1cf479ef5568f44a3aa97218a04a9df1de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "The corneal reflex is mediated by",
+      "sha256": "60a7ba557ff0e98d0b2ed9c79659d271f14d90e429747fea7a21c72530077853",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Cranial nerve XII hypoglossal The hypoglossal",
+          "sha256": "efc08a3bebe1c268af25cb57b006057bc8d95c5e91fd0b5c2de5121176b61741"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Cranial nerve XI accessory nerve The",
+          "sha256": "60f3f187d4d822c325f55b5f9ebc082eec8c662d36f14bfaa878779bdbad93fd"
+        }
+      ]
+    },
+    "study/9s/sentence/fba999cf7ceb019aa494@fba999cf7ceb019aa49469d2689bc4010004b39d15a2c532b509b35d9e05bc9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Patients are asked to stick their",
+      "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e"
+    },
+    "study/9s/sentence/4188860dce0df3ff3612@4188860dce0df3ff3612faebc04b2d7c6747c2d89a5cb338f33da97dd6b9dc67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Patients are asked to stick their",
+      "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "Hoarseness aphonia and dysphagia occur with",
+          "sha256": "7d6c79904ca0d9c856cb12f60e36908ea5530559571277c93a7dddf5758c5ea7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 168",
+          "firstSix": "In disorders of the neuromuscular junction",
+          "sha256": "941b80f33c3c16d952b8fab75bec47215e8c824ba0d8d2401d343e33df830538"
+        }
+      ]
+    },
+    "study/9s/sentence/6a83b1ea9cc032e829bb@6a83b1ea9cc032e829bb17d0b53d5a494b3cba82be5a8adeb8a2ff5439ed87cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "Use of a 512-Hz tuning fork",
+      "sha256": "12c01dfcd0d961b88ff71965113d2c4a382007d7f11c9a91bcce636ab81c6e9f"
+    },
+    "study/9s/row/d5e452153cbd753d904e@d22345cfc9f30a86a5f4cedca88feda6d0ed851842bef4c02ea680fd4aad186d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "After a delay recall of fewer",
+      "sha256": "5014bc81944e053adda3fb14eb63d99f4963b25a37a95119229c5a65cd7adb9a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "When told to remember items patients",
+          "sha256": "a11198353c0b36ca81f3b6b6f5ff8111985989ad97458e6e87fcf3ba572d3c61"
+        }
+      ]
+    },
+    "study/9s/sentence/6330bc9b31848c7e0b5a@6330bc9b31848c7e0b5a6b92f5d0756cdd85e3650a22d68df12ec6146346f19b": {
+      "source": "Harrison 22e",
+      "locator": "p. 191",
+      "firstSix": "Metabolic disturbances anoxia hyponatremia hypernatremia hypercalcemia",
+      "sha256": "9431649e52d73621d92032f89cdd5d003878645586aab51c46d3d46bb76877c2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "pulmonary insufficiencies meningoencephalitis increased intracranial pressure",
+          "sha256": "da0fe427d612e52633bb40355a0d17b5318fc6df44e10bda66cbc8b9159cc21d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Drug interactions are more common in",
+          "sha256": "0fb7ae1adb7732ae1e75581fbad97faded057932ec4911657ac5813d5e9bf306"
+        }
+      ]
+    },
+    "study/9s/sentence/f0d5fd278f0ebc832e02@f0d5fd278f0ebc832e020bb2aa3a5f9de9182a4cb7085577e2195ae002f210a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Prompting and clues will not aide",
+      "sha256": "9e5ddf846727166f1f68bcfd8814381e90ef6588f674cb0a69c7f5b5d861ef7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "Amnestic deficits are thought to be",
+          "sha256": "f1bad6116c9f7eaf2c19bbbaf6f6da9d454d27c3d927111a63ede1b595275dbd"
+        }
+      ]
+    },
+    "study/9s/sentence/2d5aebdf8b3897db4e9e@2d5aebdf8b3897db4e9ee29a78becaf067f1fa4ea3c54446a7365a5d5eeec8eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "In older adults hyperarousal states are",
+      "sha256": "086cc824dc09e86bb30aecfdad80f4ce796becfdc8ed45dc044405ecdd2dc63b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 136",
+          "firstSix": "Other causes include tumors both primary",
+          "sha256": "c885c04ae080503f2fd476ad234b062c3ad04e6ecdf1a578426e4e253f57e7da"
+        }
+      ]
+    },
+    "study/9s/sentence/e61eb642b1d0a86c63e5@e61eb642b1d0a86c63e5061da4a66944556e19fbc4395fdfb90d25011bfa8fd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Common types of delusions encountered involve",
+      "sha256": "b28e53d2ea9b5aca9c46505d0357628889bf42980b34b49c6eb16f143029b9ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Theme-specific delusions such as the Capgras",
+          "sha256": "0ecd56ec1c94ea7c116844a60bc73485cf911e4dd4d61e3b356e52499c3a16a2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Delusions are common in a number",
+          "sha256": "ca4a658a565007146b52464ef694b1f88cb252225cbd28e279db32a6dcad2e46"
+        }
+      ]
+    },
+    "study/9s/row/4101c3fa5d1a4e2d06dd@c5eb13044141431e5be434c9c8fd5545533fd2502e76f8292311cac1099d280d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "While it may take longer to",
+      "sha256": "4888eb4ec072e57381e8053640817cd21c6ef94f0b81ead31d64078b28725c80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "This is one reason why delayed",
+          "sha256": "274dbb8d12fa77120b960f7ea0911fc4a6f8e0840dba3be9e7bcba8c7d61568d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Subtle changes in memory that do",
+          "sha256": "e2d70c446d733de27f3ffef56dd9f7f10a18d8ed6204f0f845e6baa031cf8392"
+        }
+      ]
+    },
+    "study/9s/sentence/7dff9604ca1997eafe6a@7dff9604ca1997eafe6a8558cdf989a9a42148dc1d377bcbfedfe6839390fe23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Orbitofrontal dysfunction may be characterized by",
+      "sha256": "ff2fd845c2bcfb12eccf6bde862a0bd5aea8ba12ffe936ea8ad5b30bfe443b79"
+    },
+    "study/9s/sentence/e3de25189d922ee4d5c2@e3de25189d922ee4d5c22aac6724e1c7cb671226d04ae40ec159e7ca529ec536": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Deficits imply dysfunction in the contralateral",
+      "sha256": "af3b001e5e3a1fadb849042a46c706351a7d3022c78ffeec288210fd35b2035e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "In the presence of prominent sensory",
+          "sha256": "d62a5ca89df897ad91aca9d3334f510959026b5f7728f1389ae6f11c9da7b207"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3613",
+          "firstSix": "MONONEUROPATHIES/PLEXOPATHIES RADICULOPATHIES PATTERN 3 TABLE 457-2",
+          "sha256": "f080dec8401e1f990b7db4a5ad7ba53082dadf8465d77de33583ff8e8e7858e0"
+        }
+      ]
+    },
+    "study/9s/sentence/6a1d165c284fc8bd22d9@6a1d165c284fc8bd22d9f1e3ed8af798b47d6eab20da8d96b8dbe66b6e7be57c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "When the cornea on one side",
+      "sha256": "fbbc4878d3ff3ffd357be9541ecbd754ebe675063a213677b9b79428585b2be1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The corneal reflex is mediated by",
+          "sha256": "60a7ba557ff0e98d0b2ed9c79659d271f14d90e429747fea7a21c72530077853"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "In peripheral lesions such as Bell",
+          "sha256": "4ac1be289e007d3a35645d7770cf6fa648eaad7462fbc11df4c729f29a890f21"
+        }
+      ]
+    },
+    "study/9s/row/4ffe828d285a186ff238@b7dd97a94666d4287eaa3f8d01aff52dc7d9c62c0a8f47f96bddd46740a8f4d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/5add580d512e8cec4bb6@f6087516df1350a38f55575d961401fb29aa4a5d064ccce15a3173b395735a3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/5560c30c923430cc4730@5560c30c923430cc47303957173bb70eff23a9854d96fc5284ced0e4f25d0765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Endorsement of two or more items",
+      "sha256": "05019aad37a094773d6d0c9471e6eb7a568cdb3c4a97d7f431e1794c5bf372a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "The AD8 was developed in a",
+          "sha256": "f91e4f8b9101b0f1086dc044557b28cfe21c4b7b4383d7994d77b7e404b5694a"
+        }
+      ]
+    },
+    "study/9s/sentence/e0e36bd9834bf39672eb@e0e36bd9834bf39672ebf4670bbd9d050174f93b90ed3c029b1acd4828788a00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 133",
+      "firstSix": "To distinguish neurologic dysfunction related to",
+      "sha256": "a4014f3eac8988e2b558ca0d6f0e56e77c601175abd100c691ca69248cb4163f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "An extensor plantar response Babinski sign",
+          "sha256": "945bca9850d4ae3dbfb60fd5dc8fdaf18cb8f4e43e34c07da2118face557ffa7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "In aging mild generalized weakness may",
+          "sha256": "1267b7255dbdf379968123be02b2649d377e37d46304488213ff17ebb36744df"
+        }
+      ]
+    },
+    "study/9s/row/929b36d5cdeecb3c113d@f67311ed22efc406dd83a2bb19bb3c0893c6168fad20f86baca82f4b0facf3a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Normal individuals can name approximately 18",
+      "sha256": "775ffcc03f9f900c7fe2218f55c751c94ff68b995f4c5dca0e35c86c614703dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Word list generation deficits occur with",
+          "sha256": "4b66fe16457b0f7e30a8cdcf4e6e68922e44948ffc2cbb728b3654e600f10ea7"
+        }
+      ]
+    },
+    "study/9s/row/50653e3b5ff95a2eca9c@ea9940dbae2648d522377dfa41a749a45b1e929ac4a3976599e768d7882a85f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "A normal digit span in reverse",
+      "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Digit span backward is a test",
+          "sha256": "1d921354c4a0fbf6403ea715d0300305e9a721fab22bb7debd9540f5e386266d"
+        }
+      ]
+    },
+    "study/9s/row/1da937dd08a5cf5f4db0@f9082b0777f8ed13bc32840764b4aee995f3c1a2dedb7879ae377f46f91ff989": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "study/9s/row/1663755b2809097fb644@1663755b2809097fb6445447dbaff2563897af9aa5355ccc7ddeac5825a3e89e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Less well-formed visual hallucinations occur in",
+      "sha256": "c1b6fcf4c4831817350e48e29d9f6cfe640187060bbf5d2ad39445b7a9ee4770"
+    },
+    "study/9s/sentence/9fbf30e8069a39be103b@9fbf30e8069a39be103bc6e1d9820cc069f1124b831ea98629afaa8739548fe8": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "TABLE 24-1 Features of Peripheral and",
+      "sha256": "2259687e89501910817c7d94ca9b50ec76234d27c449fd722e42b439723a5676",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "Nystagmus that changes direction with gaze",
+          "sha256": "12722ae65d84071da25099d4a3b809bffcd4e4f8f0f9b85f6b03ae453547f58f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "In central lesions nystagmus is vertical",
+          "sha256": "b04d24e1244b598537f8e37d5e14834f9e797dac5956458d4e6387f59f9ebc52"
+        }
+      ]
+    },
+    "study/9s/row/19532a0a58c4938786c5@19532a0a58c4938786c54d8c660932fb8c543003b684661f05f6980aaa4954a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "As vibration sensation becomes impaired in",
+      "sha256": "620301d6d37a22ef377f377550de2403913bf4c2a06d6cd7a14a128ffcc02a1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Causes of pathologic decreased vibratory sensation",
+          "sha256": "a80cd41e20de7d83f4208e40f4f89b3b6e29d5f8dbefa5bafc25da4be81e1d4e"
+        }
+      ]
+    },
+    "study/9s/row/e117188e71f7d6ec368a@6702f8c37fe9f8e3113c9455bb44edd139e17c92ea8d430b336475a511974dca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "These changes make it more difficult",
+      "sha256": "5c00e201ce37d543795bb78b1e67ab1c22628713c23c49f27382f432f5561418",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "In normal aging posture becomes more",
+          "sha256": "01dfa7f49896605dafc3ce22d7bd56b61ae5717ea391767e5205f696bb079dc7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "Instead polypharmacy drug-drug interactions and adverse",
+          "sha256": "cdad4f74cd53a0275efe860bce3e35f35982b75d8b1f33e618f0afac8329eeee"
+        }
+      ]
+    },
+    "study/9s/row/e75bd55bf0ccde812816@a89b944075e924e93189f87f7cc1e03849157ca8c2551a31164fe0e7eac5b416": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/sentence/a88d8a70f0942cf04440@a88d8a70f0942cf04440a1fa52b28019387aa222aac612cc4818dce679dc793d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "If a discrepancy is observed between",
+      "sha256": "2428225d7b62baaeb8a096e6f1fa4a592f6de04040a984299b5eb276027a0384"
+    },
+    "study/9s/row/4e622b1d8f08a0d34a00@7be917e684ee5877d2ff4f7367543805d9b0b639f1f1089c69617512b7fbc9a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/c7204588430a06dbad1e@c7204588430a06dbad1ecb4a08512cdda38236997cd94561bc8130ecf366e235": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Taste sensa tion may be lost",
+      "sha256": "c15d34da5a5c3f51b1644fca1384aca4bf19c5bcb4be68598a8ae735e6640f8a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3380",
+          "firstSix": "Look in particular for differences in",
+          "sha256": "195fab281cda44db5bceccb3f9fb847a60495d926e69ae92e32c090e8d3f9738"
+        }
+      ]
+    },
+    "study/9s/row/31219d5d8b5b288d9025@52e82b335304c34ee597d1e772e9cc4bfc970a9849dadbb2ead2ea7f4639280e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with frontal lobe disorders have",
+      "sha256": "bec08de1ac5d7703b6e29b9cbaa886757034d482b4af7aebd45946c2e3036f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "These tests are heavily influenced by",
+          "sha256": "1e899b4a574389801868e196b4c70aaf3cf410a8308c0b19f9c54631cdbe3f4b"
+        }
+      ]
+    },
+    "study/9s/row/9d86cbe02537ff867194@9d86cbe02537ff867194458be800f8fe17e0bc07ee5d89c0200e8f7d4fc36c6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 145",
+      "firstSix": "is characterized by loss of high-pitched",
+      "sha256": "679887a3de53bae5871544dd6168be88e4a093baa89b38d985555041995570b9"
+    },
+    "study/9s/sentence/f0b0352addf05b11edb7@f0b0352addf05b11edb770cc98baac099a975fed041ef5037f65c197f78b2c45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "An extensor plantar response Babinski sign",
+      "sha256": "945bca9850d4ae3dbfb60fd5dc8fdaf18cb8f4e43e34c07da2118face557ffa7"
+    },
+    "study/9s/row/567b29071d5eeb288adc@cd61bf0cc67fc2233111c91167e2abb3c652200bfe22059a166475d37366b7a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "The patient should be within 1",
+      "sha256": "f387ad74b1758ed52e85c09bc8b2a2f1d8ee6a9eefa322cc996eb8c432c31c2b"
+    },
+    "study/9s/sentence/e485085840ca6761593c@e485085840ca6761593c158c9f1ded34904eacb827368db4d4d0014d859fbdfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/599be1211737a40eb459@599be1211737a40eb459d5052785f38620a5def431d56bf78256d372736ff02a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/row/9b5bb4e76bc392e17910@a8aeba4bbd1112dc43c106b5c3e4e08961f5c35bd5138aeea724e38d68852fed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/49b1f3aa016117280d42@49b1f3aa016117280d428df6f6f811799bd9b09df9c0b6e2835bd5078c838662": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "If a discrepancy is observed between",
+      "sha256": "2428225d7b62baaeb8a096e6f1fa4a592f6de04040a984299b5eb276027a0384"
+    },
+    "study/9s/sentence/e48f8789ba09ecb84e92@e48f8789ba09ecb84e925807989290644468d1e16b555e35714a7ceeaaacb1a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Distal weakness is most indicative of",
+      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8"
+    },
+    "study/9s/sentence/16ab84c1cc085a5a424d@16ab84c1cc085a5a424d8e70dc649073879fa85ccce551d85f36f4fc3dd0091a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c"
+    },
+    "study/9s/sentence/a7d736d66f0644741e3e@a7d736d66f0644741e3e9d32c7272e0247f575eae3f8b9788cba29f58963858c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Patients with executive dysfunction manifest perseveration",
+      "sha256": "cf9c3fbee171bc8dbaa372175add2458b4d8bf6230e5906ea63353f739806050"
+    },
+    "study/9s/sentence/29bbae8cca29c3c629b6@29bbae8cca29c3c629b6d5220d3ad603fc48c4ddb1dabaf518c943e86e1638d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3509",
+      "firstSix": "The drug is contraindicated in patients",
+      "sha256": "d42b9d855b20e9412e3df80c7f8906527b3f280c36d6370df14f8717ce7ef2e2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "Beta blockers and primidone are the",
+          "sha256": "b8568a864e3f68d8415b71acdd2032413379eb791be1b8b1dbad75a6adc21753"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3509",
+          "firstSix": "E TREATMENT Many cases are mild",
+          "sha256": "d5f9bbd7f6b6aa90616c50cd3331bbe4afa15905af276f568688305811447a83"
+        }
+      ]
+    },
+    "study/9s/row/020f218c2688ccd8b90b@020f218c2688ccd8b90bbbca5a5acce4a7165d894d606539d0d26db89692522a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/5e4e800fd024e874ab67@5e4e800fd024e874ab67bf999b0a9d652c2d9a842e442684aef118fad69ef6d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 135",
+      "firstSix": "Level of consciousness An accurate assessment",
+      "sha256": "272000ed288309788a428143f43ca878281e864098136e419b0577569c94f68a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 135",
+          "firstSix": "Altered levels of consciousness can directly",
+          "sha256": "87e5e1a6997f71a98261aada28358a56bb2b543b9f3a7a34f053399d1be9352b"
+        }
+      ]
+    },
+    "study/9s/sentence/a0758a1d0db7175f81e8@a0758a1d0db7175f81e8c3b4749d049895b074aa1859d07e70d8a2ece36031b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "Repetition is impaired in Wernicke Broca",
+          "sha256": "c95bca506562e2538a6e6694d6707220d8a18ec4b780b710b16bb97cedaa72a5"
+        }
+      ]
+    },
+    "study/9s/row/1311781413ea27ac3e6e@03b88e20c8d152723626fbae3ba5019e4132303e982a6f12540a847b3949c9ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Tactile hallucinations are most commonly associated",
+      "sha256": "6a194a0a6d74e261cd0c0c97096e0464c850d04074b5767748a3184692eb11c1"
+    },
+    "study/9s/row/b51e10322740857ecd18@a87f0793e51336e8e9d30f2519c9b1ac78501279bb379371cb2032dda864ea95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Muscle Stretch Reflexes Decreased muscle stretch",
+      "sha256": "177d8c3dc978af4b22a03d8ae54ec5aa2fcab6eaae709b2312974be352491025",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "The loss of pain sensation due",
+          "sha256": "088fca475a732d57c30ce2ce45f9f5aa4e1c75ddf74343949a2f598ca2ebff44"
+        }
+      ]
+    },
+    "study/9s/row/31219d5d8b5b288d9025@29a80b8b67e170a26d2ee48c3ddcc8de60e07f31afe44ce5d0d2f5d36e00173b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with frontal lobe disorders have",
+      "sha256": "bec08de1ac5d7703b6e29b9cbaa886757034d482b4af7aebd45946c2e3036f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "These tests are heavily influenced by",
+          "sha256": "1e899b4a574389801868e196b4c70aaf3cf410a8308c0b19f9c54631cdbe3f4b"
+        }
+      ]
+    },
+    "study/9s/row/ab1f9479a14e78d501ac@73c8159b5d4c8df4fc6260645c72a4b2c3e7bfc8f8205123f67cc8c4d09710db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Akinetic mutism is characterized by absent",
+      "sha256": "e74a2969582789c379bf67002285ecdcf835bc622a9b2c0a727e32ec26e1ece2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Akinetic mutism may be seen with",
+          "sha256": "462cf93ff8eeafd9ae906e28ef6f98cd039a20504c4e27000164eecd633d2014"
+        }
+      ]
+    },
+    "study/9s/row/49af20d433c60262172c@f0c1314e0afd9a5fdf9d78e8681def36455b95a2bd0fb21b50a524991578d5d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/1da937dd08a5cf5f4db0@46171210cffe71e5a4036e252ad5248a76c294d4387644f17e2f0e0c3be3547f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "A normal forward digit span is",
+      "sha256": "4d94710052767693ddc719814489f59143247c43d3e081f0d05491a8c16d4f6a"
+    },
+    "study/9s/row/917fd2f1078ad924c8c4@910206de79f3f3922d88a2287de1263086bef22ae91f3560080cee24d1cb732c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/239f7567cbdf6152c2b2@ee1a44bc5a5a1b48eaae398031a42c3caa42c96fc5e01d5e8ed49252914d9afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Hallucinations and delusions occur together in",
+          "sha256": "ef75dc68d4190304dd76aa4e938f50ed0643a18b618fa5a09d03026ab50101f4"
+        }
+      ]
+    },
+    "study/9s/row/ce5a95652a0b8501fb14@46d6a5d527533a0e3f9836075acbb2d2b2f8baef6c68ffa99c1c4219a3e08fde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Associated features include disruption of sleep-wake",
+      "sha256": "4110cf914037a908d94355fcabeaeb77bc110a75794935e08d67ecab05a1aa5b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Symptoms of delirium are often worse",
+          "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+        }
+      ]
+    },
+    "study/9s/row/c06071c4eee192e1b582@178db217cd701dfa3aea99a54140ef87f75db749ab348dcdfd9390bf6734f200": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Well-formed visual hallucinations children furry animals",
+      "sha256": "4e5c1d49c8c2b693b6d8804dfcd66d0f9a214a08bda00d948bf4064868c2c6b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "In dementia with Lewy bodies patients",
+          "sha256": "99217ee5f2ea1a31a66c982b0bca8536e0ed0481bbdb5bf50b424cc05e99a2e8"
+        }
+      ]
+    },
+    "study/9s/row/9b5bb4e76bc392e17910@5ca629f324e3b3b1832601d37716edd1be69492af3e92eaed5e45bb0d4527725": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/row/50653e3b5ff95a2eca9c@888f345285362be59ed949a4a8d6a2bfe641db802652c7ba889fa329325d49e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "A normal digit span in reverse",
+      "sha256": "0f1875dd9353438fc15556cc6ed1dda42b714be3162b8f1bec00d0079bf51090",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Digit span backward is a test",
+          "sha256": "1d921354c4a0fbf6403ea715d0300305e9a721fab22bb7debd9540f5e386266d"
+        }
+      ]
+    },
+    "study/9s/row/4101c3fa5d1a4e2d06dd@b79172d94f2db5114b2c13c4b666b4dacd0405e339055072001f784385882d2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "While it may take longer to",
+      "sha256": "4888eb4ec072e57381e8053640817cd21c6ef94f0b81ead31d64078b28725c80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "This is one reason why delayed",
+          "sha256": "274dbb8d12fa77120b960f7ea0911fc4a6f8e0840dba3be9e7bcba8c7d61568d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "Subtle changes in memory that do",
+          "sha256": "e2d70c446d733de27f3ffef56dd9f7f10a18d8ed6204f0f845e6baa031cf8392"
+        }
+      ]
+    },
+    "study/9s/row/e117188e71f7d6ec368a@7aa7f89a261eda282506972fe3ec63f06c8fe1c24f421cb50f0bfb04e917ba4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "These changes make it more difficult",
+      "sha256": "5c00e201ce37d543795bb78b1e67ab1c22628713c23c49f27382f432f5561418",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "In normal aging posture becomes more",
+          "sha256": "01dfa7f49896605dafc3ce22d7bd56b61ae5717ea391767e5205f696bb079dc7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 134",
+          "firstSix": "Instead polypharmacy drug-drug interactions and adverse",
+          "sha256": "cdad4f74cd53a0275efe860bce3e35f35982b75d8b1f33e618f0afac8329eeee"
+        }
+      ]
+    },
+    "study/9s/row/1adb40cb813dab88a196@c8d0b8919a2e31601ce8b7702870a419c98296ca8dc9ac4858394c162983a138": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "The mild impairment in position sense",
+      "sha256": "eb339da0c6ca2b6035af0f2583e13e54fe879ba7b3bfbec38ed2c41ac20953ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/row/31219d5d8b5b288d9025@049b06d36df3d0f19f5457d1d62f9e99fef8215f5b37bb8c7be09a402aee4f98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 140",
+      "firstSix": "Patients with frontal lobe disorders have",
+      "sha256": "bec08de1ac5d7703b6e29b9cbaa886757034d482b4af7aebd45946c2e3036f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "These tests are heavily influenced by",
+          "sha256": "1e899b4a574389801868e196b4c70aaf3cf410a8308c0b19f9c54631cdbe3f4b"
+        }
+      ]
+    },
+    "study/9s/row/084ba55bbfc60f41fcb6@a32fa02d080394ac6df40bbd8b4c88d81ba958da2fe049d64ca4bcb3edc1eae1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "An extensor plantar response Babinski sign",
+      "sha256": "945bca9850d4ae3dbfb60fd5dc8fdaf18cb8f4e43e34c07da2118face557ffa7"
+    },
+    "study/9s/row/037e65f90c59afdda19e@10d242d2834d2691021ef970afee2ed7c7f5bf5e9660740274cceeffa8296d97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Locked-in syndrome occurs with bilateral pontine",
+      "sha256": "00c675ebf6da31e5941d7cd2591c7df438b20493724e7bb734887f1d54e735fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "Intellectual function however is not impaired",
+          "sha256": "710188d5d007de65ec77ea33e617230e844f9e1f36042b55f7ef44c95e1c08cd"
+        }
+      ]
+    },
+    "study/9s/row/00bf9bf3a6d47ef324a3@0f5341f81bbc1e3b585ddca37f885898c948719d9742e7aae5524cf350188a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/3adf15ae15d015302f18@80e8ec7a4e6ed9d58a4231e71b65616662c2af695f130143ba0fbfdbce50e4d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Distal weakness is most indicative of",
+      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8"
+    },
+    "study/9s/row/022dcd8a3d281226c7a6@bd2c70c247107e55f01fa9d8e78fac4f461d7def2569b661610ec6d783038b71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/5543dc6cf6010b9db4bb@72fae2433adb3fc3d0735fda696d30f5bf48537211ed2627ddba0627bb07df18": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Upon attempted closure of the lids",
+      "sha256": "48f0a1e09b82f3e9e4523c452a8fd55ec6d184b30a5cb11eed73d7df79fcc1ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The eyelid is usually not severely",
+          "sha256": "d04cc980baa79c5fd72ec38ec5e6f08044b1a48668aded034648b4ae708826b7"
+        }
+      ]
+    },
+    "study/9s/row/da2848cc17aa622370a3@c194232af3a49414e862184febd880244adbdd9589f52bdcdfbf38b5d866d355": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "If the problem is due to",
+          "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
+        }
+      ]
+    },
+    "study/9s/row/a67ce6ae50976f8642e6@e42bbafad9fbddca4483ff22cfa6c04568611317d9c56388967ca0a104d04f6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/bf05fdf980ea5128b0be@01c51db2de013b02bd79f462284714fba5007a7905f36526fd204d612989ece6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "Pupillary size is typically smaller with",
+      "sha256": "8d8849cb008c590a421f0695b61cac096d26c5ffef96fb55addd966ad23ab269",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 142",
+          "firstSix": "Up to a 1-mm difference in",
+          "sha256": "38be424449274f85be46617fb08e0bf06d15512f578e259f190bfdc6bb818ed5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 143",
+          "firstSix": "The clinician should be concerned when",
+          "sha256": "8d907e89419e00483c16309c5d77ad49966e4713d5b8e50f6e99c41763980dc2"
+        }
+      ]
+    },
+    "study/9s/row/79a9cb60ed8ac60612cb@f15ff72a93fd726f96d0fee495609d4f1ff6a571705b43f62c591cacc365f523": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/5444b53c5c3cbff3af92@8b821fbbe4921ef394aba414ba1780fc1daa6a7356bd95c348d1c329e3ac5f6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/row/d2e716575c230c45e11d@84842b03c6b2129af660a8fd50a8c4f423ab5ea0a591ff0137759d76a2014fb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Distal weakness is most indicative of",
+      "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "The loss of pain sensation due",
+          "sha256": "088fca475a732d57c30ce2ce45f9f5aa4e1c75ddf74343949a2f598ca2ebff44"
+        }
+      ]
+    },
+    "study/9s/row/929b36d5cdeecb3c113d@a2262666e1706be2cb8b9807bfc8e0b20da49a2221ba5df651a1ef07f9695a02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Normal individuals can name approximately 18",
+      "sha256": "775ffcc03f9f900c7fe2218f55c751c94ff68b995f4c5dca0e35c86c614703dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 141",
+          "firstSix": "Word list generation deficits occur with",
+          "sha256": "4b66fe16457b0f7e30a8cdcf4e6e68922e44948ffc2cbb728b3654e600f10ea7"
+        }
+      ]
+    },
+    "study/9s/row/9cea23a1e15904f257a6@e3da4cce8dd7599ca63766abddad94240d7d81a869971101fad05692a0994780": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/row/f964f2bb9e6e97a65949@ac18c47d4eaa1816321dc8238989940feb5e6a11e35cd953ab6915cb1f5c3668": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Lateralized hyperactive reflexes in conjunction with",
+      "sha256": "a1a4e15032477df0a7699f0f114cae114a9589fab4c8d24990032588521b5596"
+    },
+    "study/9s/row/a48968e6bc7848d918f9@0db92321af9650b2dabfbf75b6862516e67826e17fa757f90cada05a62e557af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Muscle Stretch Reflexes Decreased muscle stretch",
+      "sha256": "177d8c3dc978af4b22a03d8ae54ec5aa2fcab6eaae709b2312974be352491025",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "Reflexes are initially hyperactive in cervical",
+          "sha256": "2ae175f6a44a7c1988d41495104575463a6d48a8433ecb403f723ebd387cf7bf"
+        }
+      ]
+    },
+    "study/9s/row/21c29fb08c3836747ca9@1373b9a21ab14eabc77816fabd66158845bc6f6699136b9e1c621d597dc5de5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/4e622b1d8f08a0d34a00@5c5933ba88506c83a3a9e21667401d7a43329d84ea45f63dd5edd06d0e2c13d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/9s/row/f5380df53a55a55c9aea@79cb3f4c89b9c99a65f55508f56d04d3eeb22450cbb3c59608ff98a676eec28b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "Akinetic mutism should be distinguished from",
+      "sha256": "b9634746f4da034aaf04c8337ba19a3988ca6d378a22f41efc1554cbdecfebb9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 137",
+          "firstSix": "A vegetative state can occur after",
+          "sha256": "3475e24b098f388c8ebbba3d5f8a68dd5dcae9900bc5001299e8974027121591"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 187",
+          "firstSix": "In the vegetative state the eyelids",
+          "sha256": "7265974c99df5049a511443890a187ecc7761b9d00f136572337acd0083adfba"
+        }
+      ]
     }
   },
   "corrections": {
@@ -597786,8 +601400,8 @@
       "change": "925ba31c587c801940094027be6f552c4371f2914fda836b2aaf5ffaafe9f6b7"
     },
     "question/mcq-09886a43017d5796064860e1": {
-      "change": "9170211e33d24ac142e1925b511cc8989d5000122c38ccc7d18dafea87989a74",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s9/mcq-09886a43017d5796064860e1",
+      "change": "2eabda942a540e7787c4dadf1824758c23b8cdcabafba5e1135a64cf24a230b6"
     },
     "question/mcq-099021fc47a1b34486d645da": {
       "issue": "polypharmacy-over-coverage-mcq-099021fc47a1b34486d645da",
@@ -613690,8 +617304,8 @@
       "change": "04d509c9ce100d4238f68150ff6cba92c42e7ff08c2cdd0b728cdc3cd477fad6"
     },
     "question/mcq-9be201906630b05a6d53eb9b": {
-      "change": "e3dfb69f57decc3ef561debfa8487b2df1258aa5724ec4c62abc7180a5bce066",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s9/mcq-9be201906630b05a6d53eb9b",
+      "change": "7cbae9b1d222ad4a7c2a6ffb10fb14e33a56bcbcd9e2cf5d198039f0f3d1538c"
     },
     "question/mcq-9bece3a01754406090529f16": {
       "issue": "parked-unchecked-16.12.2026",
@@ -618450,8 +622064,8 @@
       "change": "c9e2c63b470a48979632a507ec4dedcfab9bfec666b430bbbefebfdb4510891a"
     },
     "question/mcq-c9d51b9f2f9b51f0a157938b": {
-      "issue": "official-explanation",
-      "change": "5e0a10706388ab390aaa399e6a1795dde7871259cc4350ae6ef4b2c06d173058"
+      "issue": "t16-2712/s9/mcq-c9d51b9f2f9b51f0a157938b",
+      "change": "c04be77236ffae66d4c5e49730da966048dea77997102a7e42776fc4eb66f29f"
     },
     "question/mcq-c9d739e83acf9ba260ecbaa8": {
       "issue": "explanation-contrast",
@@ -623242,8 +626856,8 @@
       "change": "77f79c1fc0c6d2aae4fef1c86eaa028c644c51c7937803f7ebed575f969cacc2"
     },
     "question/mcq-f63ee6f470a294e257ad3c07": {
-      "change": "7f55566b769835672356dc293f343edfdba4aad998b343c42e6c0a1ddfd89bda",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s9/mcq-f63ee6f470a294e257ad3c07",
+      "change": "a713bf9ff28769b684cfe6e7001d4c9bc1e6816d144f4f9a91b9164192c20078"
     },
     "question/mcq-f64678686f8db7af0ce8e2b2": {
       "issue": "lane-A/over-coverage-later",
@@ -623786,8 +627400,8 @@
       "change": "ff72e6d69b0e2e54055411e6dcb20e2be1bc6f6ef96ef9f0310a59266ae9d514"
     },
     "question/mcq-fbb65e87d527581315d89dd7": {
-      "change": "4516970b4efc8572a8e15bfe9da35e87510708a88c257373b036e6d4fb2d6b7e",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s9/mcq-fbb65e87d527581315d89dd7",
+      "change": "cd66227ed54c8c20774495d523a840398f65624fa3ab2e82960ec92efca41609"
     },
     "question/mcq-fbd2add4a2d6a88a84c05e5a": {
       "change": "67177ec50af5774a0ab545e0dc283c69cddad534467dfc25780384d9492cd514",
@@ -630674,8 +634288,8 @@
       "change": "b42797fb21ba8da02fd95d87e991191ec34ef845cd78c7c3f34a412b08695eaf"
     },
     "study/9s": {
-      "issue": "lost-facts-2612/9s",
-      "change": "7c496e1cfcf5ff9520ff9299ad5ec25c3104875341fe622c5381aa989145c33f"
+      "issue": "t16-2712/s9/9s",
+      "change": "9b2945995540e0b044f11f786f17f4ebec6995bf9740f057b50642fb137f3ac1"
     },
     "study/H102s": {
       "issue": "r2-pg7#94",
