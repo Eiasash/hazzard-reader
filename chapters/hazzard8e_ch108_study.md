@@ -130,12 +130,33 @@ Old people catch influenza no more often than the young. But they are admitted f
 
 | Patient group | Regimen & window | Dosing & key precautions |
 | :--- | :--- | :--- |
-| **High-risk symptomatic outpatient** (including ≥65 years) | Oral **nirmatrelvir–ritonavir** (≤5 days) | **300 mg/100 mg** twice daily × 5 d;<br>**150/100 mg** twice daily if estimated glomerular filtration rate (eGFR) 30 to <60 mL/min;<br>**300/100 mg** once day 1 then **150/100 mg** once daily days 2–5 if eGFR <30 mL/min (after dialysis).<br>Check drug interactions: **cytochrome P450 3A (CYP3A)** inhibitor |
+| **At home, at high risk,** and that is everybody from age 65 | **Nirmatrelvir–ritonavir** by mouth, within 5 days of the first symptom | Look at his kidneys and at his drug list (below). |
 | **High-risk symptomatic outpatient** (alternative) | IV **remdesivir** (≤7 days) | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
 | **High-risk outpatient** (last-line) | Oral **molnupiravir** | Reserve only when nirmatrelvir–ritonavir and remdesivir are unavailable or unsuitable |
 | **In hospital, on low-flow oxygen** | **Remdesivir** and low-dose **dexamethasone** | Remdesivir 200 mg on day 1, then 100 mg a day for 4 more days, up to 10 days in all if he does not improve.<br>He needs more and more oxygen, and the inflammatory markers are high: add **baricitinib** or **tocilizumab**. |
 
-**Look at his drug list before nirmatrelvir–ritonavir.** Beside it statins, colchicine, tacrolimus and many others rise to a dangerous level. A statin is no reason to withhold it: stop the statin for these days. If he cannot do without the other drug, give remdesivir.
+**Nirmatrelvir–ritonavir by his kidneys, for 5 days**
+
+| eGFR (mL/min) | The dose |
+| --- | --- |
+| **60 or more** | 300 mg and 100 mg, twice a day |
+| **30 to 59** | 150 mg and 100 mg, twice a day |
+| **Below 30, also on dialysis** | On day 1 300 mg and 100 mg once. On days 2 to 5 150 mg and 100 mg once a day, after the dialysis. |
+
+**Nirmatrelvir–ritonavir and his other drugs**
+
+| He takes | What to do |
+| --- | --- |
+| **Amiodarone** | **Forbidden together.** Give remdesivir. |
+| **Rivaroxaban** | **Avoid:** he may bleed. |
+| **Clopidogrel, ticagrelor** | **Avoid.** Clopidogrel works less beside it. |
+| **Tamsulosin, salmeterol** | Avoid |
+| **Simvastatin** | Stop it 12 hours before, and until 5 days after the treatment. |
+| **Atorvastatin** | Consider stopping it for the 5 days of treatment. |
+| **Colchicine** | Forbidden when the kidneys or the liver are weak |
+| **Apixaban, warfarin, digoxin** | Look up the apixaban dose, follow the INR and the digoxin level. |
+
+These are the ones an old patient often takes. The full list is longer, so check every drug.
 
 **Tocilizumab** comes only on top of a steroid and oxygen. Do not start it with platelets below 50,000/µL, neutrophils below 1,000/µL, or an ALT or AST above 10 times the upper limit. A test for latent tuberculosis is not needed first.
 
@@ -149,7 +170,7 @@ Old people catch influenza no more often than the young. But they are admitted f
 
 **Distance has a price.** Before the pandemic isolation, loneliness and living alone went with a 26% to 32% higher risk of death, about as much as smoking. In dementia the loss may weigh most.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1738">Hazzard pp. 1738–1740</a>; Harrison 22e, pp. 1488–1489, 1541–1542; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; tocilizumab prescribing information.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1738">Hazzard pp. 1738–1740</a>; Harrison 22e, pp. 1488–1489, 1541–1542; nirmatrelvir–ritonavir prescribing information, February 2026; remdesivir prescribing information 2026; tocilizumab prescribing information.</p>
 
 ## He has RSV
 
