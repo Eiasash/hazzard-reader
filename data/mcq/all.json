@@ -205867,7 +205867,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**After a stent the stress test needs imaging, so stress echocardiography suits him. His symptoms are the reason to test; the 2 years after a stent only rule out routine tests.**\n\n**A. CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** Bad knees alone do not ask for coronary computed tomography: a drug can stress the heart when he cannot walk.\n**B. אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Three years is beyond the two-year interval after stenting in which routine retesting is discouraged. Imaging can help localize ischemia.\n**C. מבחן מאמץ, בבן 70 עם קוצב לב.** A paced rhythm can make the exercise electrocardiogram uninterpretable. Add stress imaging in that situation.\n**D. מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** After a bypass, as after a stent, the test needs imaging, and this one has none. Without new symptoms he would need no test at all: four years are still inside the five without routine tests.\n\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: Coronary CT angiography or stress imaging is the first test in suspected coronary disease (ESC, 2024). So today CT would be accepted for the man with bad knees too, unless his arteries are full of calcium or his kidneys are very weak.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29.",
+    "explanation": "**The exam credits stress echocardiography because a stress test after a stent needs imaging. Test for changed symptoms and avoid routine retesting within 2 years of a stent or 5 years of a bypass.**\n\n**A. CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** If knee pain prevents exercise, use a drug to stress the heart during imaging. Knee disease alone does not make coronary CT the preferred test.\n**B. אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Imaging shows where the ischemia is and how much muscle it involves. Three years since the stent is not by itself a reason to test.\n**C. מבחן מאמץ, בבן 70 עם קוצב לב.** A paced rhythm can make the exercise electrocardiogram uninterpretable. Add stress imaging in that situation.\n**D. מבחן מאמץ, בבן 72 שעבר ניתוח מעקפים לפני 4 שנים.** After a bypass, as after a stent, the test needs imaging, and this one has none. Without new symptoms he would need no test at all: four years are still inside the five without routine tests.\n\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: For a patient without known coronary disease, the ESC (2024) recommends coronary CT angiography when the likelihood of obstructive disease is low or moderate (over 5% to 50%). It could suit the man with knee disease. Avoid it with extensive coronary calcification or an eGFR below 30 mL/min/1.73 m².\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29.",
     "ref": "Hazzard 8e · p. 1138-1139 · Figure 74-5",
     "images": [],
     "topic": 17,
@@ -205885,14 +205885,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** Bad knees alone do not ask for coronary computed tomography: a drug can stress the heart when he cannot walk."
+          "body": ". CT Angio קרדיאלי, בבן 70 עם שינויים ניווניים קשים בברכיים.** If knee pain prevents exercise, use a drug to stress the heart during imaging. Knee disease alone does not make coronary CT the preferred test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Three years is beyond the two-year interval after stenting in which routine retesting is discouraged. Imaging can help localize ischemia."
+          "body": ". אקו לב במאמץ, בבן 72 שעבר צנתור כלילי והכנסת סטנט לפני 3 שנים.** Imaging shows where the ischemia is and how much muscle it involves. Three years since the stent is not by itself a reason to test."
         }
       ],
       [
@@ -205912,7 +205912,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**After a stent the stress test needs imaging, so stress echocardiography suits him. His symptoms are the reason to test; the 2 years after a stent only rule out routine tests.**\n"
+        "text": "**The exam credits stress echocardiography because a stress test after a stent needs imaging. Test for changed symptoms and avoid routine retesting within 2 years of a stent or 5 years of a bypass.**\n"
       },
       {
         "options": [
@@ -205935,7 +205935,7 @@
         ]
       },
       {
-        "text": "\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: Coronary CT angiography or stress imaging is the first test in suspected coronary disease (ESC, 2024). So today CT would be accepted for the man with bad knees too, unless his arteries are full of calcium or his kidneys are very weak.\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29."
+        "text": "\nTrap: A history of bypass is not an indication for scheduled stress testing. First establish whether symptoms have changed.\n\nCurrent practice: For a patient without known coronary disease, the ESC (2024) recommends coronary CT angiography when the likelihood of obstructive disease is low or moderate (over 5% to 50%). It could suit the man with knee disease. Avoid it with extensive coronary calcification or an eGFR below 30 mL/min/1.73 m².\n\nReference · Hazzard 8e, pp. 1137–1139, Figure 74-5. European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 27, 29."
       }
     ]
   },
@@ -209760,7 +209760,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Guillain-Barré syndrome fits progressive leg weakness beginning two weeks after diarrhea. Campylobacter is a recognized trigger.**\n\n**A. נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy. The preceding diarrheal illness is itself an important clue.\n**B. GUILLAIN-BARRE SYNDROME.** It usually comes 1 to 3 weeks after an infection of the airways or the gut. Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis.\n**C. MYASTHENIA GRAVIS.** Myasthenia often affects the eyelids and eye movements early. Painful legs do not fit its usual pattern of weakness.\n**D. נוירופטיה על רקע סוכרת.** Typical diabetic neuropathy begins distally with gradual sensory loss. That differs from rapidly worsening weakness after infection.\n\nTrap: Diabetes can also cause painful proximal weakness. That pattern often begins in the hip or thigh on one side.\n\nReference · Harrison 22e, Ch. 458, pp. 3617–3619, 3621; Harrison 22e, pp. 1093, 3596, 3604, 3626. European Academy of Neurology and Peripheral Nerve Society guideline, 2023, PMID 37814552.",
+    "explanation": "**Guillain-Barré syndrome fits progressive leg weakness beginning two weeks after diarrhea. Campylobacter is a recognized trigger.**\n\n**A. נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy, but progressive weakness two weeks after Campylobacter diarrhea points to Guillain-Barré syndrome.\n**B. GUILLAIN-BARRE SYNDROME.** It usually comes 1 to 3 weeks after an infection of the airways or the gut. Check tendon reflexes. Rapidly progressive weakness with absent reflexes would support this diagnosis.\n**C. MYASTHENIA GRAVIS.** Myasthenia often affects the eyelids and eye movements early. Painful legs do not fit its usual pattern of weakness.\n**D. נוירופטיה על רקע סוכרת.** Typical diabetic neuropathy begins distally with gradual sensory loss. That differs from rapidly worsening weakness after infection.\n\nTrap: Diabetes can also cause painful proximal weakness. That pattern often begins in the hip or thigh on one side.\n\nReference · Harrison 22e, Ch. 458, pp. 3617–3619, 3621; Harrison 22e, pp. 1093, 3596, 3604, 3626. European Academy of Neurology and Peripheral Nerve Society guideline, 2023, PMID 37814552.",
     "ref": "Harrison · ch. 447 · pp. 3501-3502",
     "images": [],
     "topic": 56,
@@ -209778,7 +209778,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy. The preceding diarrheal illness is itself an important clue."
+          "body": ". נוירופטיה הנגרמה על יד טיפול אנטיביוטי.** Ciprofloxacin can rarely cause neuropathy, but progressive weakness two weeks after Campylobacter diarrhea points to Guillain-Barré syndrome."
         }
       ],
       [

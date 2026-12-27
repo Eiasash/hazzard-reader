@@ -47900,18 +47900,6 @@
       "firstSix": "Culture and seroepidemiologic techniques show that",
       "sha256": "cc708a4b63770b71d3a0ac82dfe728d17f2acbadc8fe337300426b81f3a44cdf"
     },
-    "question/mcq-23789e6a7328c5cff1a43570/option/0@8bd62af0b26f318a27124fa6b05e77813707f031bf0b976c0fcc50bdb5e7d5f1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1093",
-      "firstSix": "The two main concerns about using",
-      "sha256": "0cc18f1bfd2659e4ba55c9334a70965fcea0984b01173c0642afffb062d62637"
-    },
-    "question/mcq-23789e6a7328c5cff1a43570/option/0@bd4b8feb3381452d2cf9cb0fc1af76d68a9ee682b9fd4770ec24c38006d40cc7": {
-      "source": "Harrison 22e",
-      "locator": "p. 1093",
-      "firstSix": "The two main concerns about using",
-      "sha256": "0cc18f1bfd2659e4ba55c9334a70965fcea0984b01173c0642afffb062d62637"
-    },
     "question/mcq-23789e6a7328c5cff1a43570/option/1@2aabf765f942af0f55bd34fac39ae6eef0b1538dca0b57dfa7d86581a3b8d67c": {
       "source": "Harrison 22e",
       "locator": "p. 3617",
@@ -189386,18 +189374,6 @@
       "firstSix": "Rasburicase is known to cause ex",
       "sha256": "046da2828c9cf51e28f1a91c6696ed3ffc87a6f7c00282f2a52e8849087584f7"
     },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/1@242a4133b8d981b56b3ef5a98292912a6bd194566aafeff76bf85494a72b932d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "While these modalities significantly add to",
-      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/1@2d8120efefe268867dcddee4aaad88630c94912fdfbfb27c9e2c068c6d99db96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Guidelines advise against repeat testing within",
-      "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
-    },
     "question/mcq-a4e3d6ba430e0534aff9d3e6/option/2@95bd0560219fad1010acdf72dbc19fd4a0d5adb0fe83f4d3787f56b51db9d951": {
       "source": "Hazzard 8e",
       "locator": "p. 1138",
@@ -330141,72 +330117,6 @@
         }
       ]
     },
-    "study/47s/row/89ffe9406829e91047f2@0f0ff756dec476212c9ab47aca4e74266dcb25f8213923474e88991a9a6214a8": {
-      "source": "guidelines/EMA-finasteride-dutasteride-referral-page-2025.html",
-      "locator": "section: Background",
-      "firstSix": "Most cases of suicidal ideation were",
-      "sha256": "e1b2dc41d8601209c22232ad99e144ff35f67ef8233475feaefc3b2ad51effe7"
-    },
-    "study/47s/row/89ffe9406829e91047f2@35c46fdfaf6ef68433938eb69d7051ae0389933032473d8b9cab2dbc3358c3c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
-      "sha256": "92ee0e0b876473287a928285d0764a1f506e1e9166f6c1f8e638f4f139fc7175",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 713",
-          "firstSix": "conversion of testosterone to 5-alpha-dihydrotestosterone",
-          "sha256": "3d3a87196aee064c7713561f307533768dc106e9a6f83c0dc00391adedbbd924"
-        }
-      ]
-    },
-    "study/47s/row/89ffe9406829e91047f2@8f6f8d3d2c1b1eb555b0976515b70ecc47207e1ba8e4c8cbc1340826303475a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 713",
-          "firstSix": "Dutasteride 0.5 mg daily Inhibits type",
-          "sha256": "ed2f8e15ebe972b9ee659e9b3424f1d0f908d2d47efb4a6ee778c4e9f26a4436"
-        }
-      ]
-    },
-    "study/47s/row/89ffe9406829e91047f2@91f6ab75165513d0bfec20b4ed9a4a529a6739d4e6a24564f4f3730da98ce784": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "מהו מנגנון הפעולה שלFinasteride Propecia",
-      "sha256": "91535370c84a0bc863584178837cb7e2325900f0ee6b62b6be61979ed520c0b3",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "חסימת הפוספורילציה שלEstradiol 51",
-          "sha256": "441bf8cb8547f1228922d560ee197eed2908feb396bf7d9f5a6156f6b4895cce"
-        }
-      ]
-    },
-    "study/47s/row/89ffe9406829e91047f2@ac0887a6a6830b741810f7b5ccb5f6625c0bcb7b3a9d721fc2d977668854628f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
-    },
-    "study/47s/row/89ffe9406829e91047f2@b76c7b7ade8a680b2cfc6869e4022a7c72ffb648221596a15579f619f2d05c51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 566",
-      "firstSix": "5αRIs decrease prostate volume over 6",
-      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
-    },
-    "study/47s/row/89ffe9406829e91047f2@c8b6069604ca00e18e2ffd41203fc4fd5ff2ab74e37f2bb33ae996feec467d09": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
-    },
     "study/47s/row/8a91f85bba6de304ccef@8a91f85bba6de304ccef2ba4a682860cb50e840d39340832de705c68d594639e": {
       "source": "Hazzard 8e",
       "locator": "p. 1577",
@@ -376213,30 +376123,6 @@
       "locator": "p. 1214",
       "firstSix": "AAA is defined by increase in",
       "sha256": "efd45309c103764e3eecf7febb6f4a774ab19185f6ecf1eb5120a0cf30374559"
-    },
-    "study/78s/row/c64cc8d13b6a44918087@2e50fe0e19bd3b5b06a1aa730e8823e3caa608d2f724d4097534bb9ee0d5fd8c": {
-      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
-      "locator": "PDF p. 45",
-      "firstSix": "Class Level References ToE I A",
-      "sha256": "90abd6d93d2d27da7b8f0767550d80b403b39311931299892da946f7fba31626"
-    },
-    "study/78s/row/c64cc8d13b6a44918087@31f63488f18bbb000f5207b9f9f926ebaaf618828ef28b62955ac095631d6217": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Generally medical management is advised for",
-      "sha256": "d707a3d255121c3c6f220935751a2e81f18562a61721ad995901e5ae1fb37aa9"
-    },
-    "study/78s/row/c64cc8d13b6a44918087@54fadf168bbe5cadf5761f26ee8a7f6e3c160b28310bd1445c05485ae2d6becf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "The benefit of operative carotid treatment",
-      "sha256": "f17c50b5ddf32c66feed2cf9b93613bfc440cbd8930dd6c2a5ce1d713cfad131"
-    },
-    "study/78s/row/c64cc8d13b6a44918087@68694eb5225b2c7097a8d82d4bac375505feda5ab117ab4a28fd808b8ec4a9c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Generally medical management is advised for",
-      "sha256": "d707a3d255121c3c6f220935751a2e81f18562a61721ad995901e5ae1fb37aa9"
     },
     "study/78s/row/c8b7aea5ac4cc9e726fd@76e95b3e01461b46b40ffab1895eed94542903c3f6ca8ede61799e96d61c63f0": {
       "source": "Hazzard 8e",
@@ -589428,26 +589314,6 @@
         }
       ]
     },
-    "study/90s/row/39952bd499c19e58847b@ff4121b298a8ff7a983158530d83d4b4fca5cb4c61bbd17de7e1a366e78f6128": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "Age 70 No PSA screening with",
-      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1411",
-          "firstSix": "The National Comprehensive Cancer Network NCCN",
-          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
-        },
-        {
-          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-          "locator": "PDF p. 33",
-          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
-          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
-        }
-      ]
-    },
     "study/90s/row/8519d33ed118f9282e38@abe7b50f4cab784dfadf2c1284572fe84edf398941767d0068a665c7aeb8360d": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
@@ -590294,12 +590160,6 @@
         }
       ]
     },
-    "study/90s/sentence/8ef9907f825c625911f6@8ef9907f825c625911f603208f7df288fbccc586926df1193fe75f1f9d43bb2c": {
-      "source": "guidelines/PubMed-30288918-Pinsky-2019-PLCO-prostate-extended-follow-up-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The median follow-up for mortality was",
-      "sha256": "db3bbef8cb30df345e30bb8283569166e9fcf4312e00b18a28d5719269232fda"
-    },
     "question/mcq-b21d9ff736b7e48f4a4f96aa/current-practice@18dbd38e7af8eee84909a612fbc3238579cf75ca7100d92c6c1ded4881e1dd1f": {
       "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
       "locator": "PDF p. 135",
@@ -590589,26 +590449,6 @@
           "locator": "p. 1062",
           "firstSix": "Inhibition of COX-1 is associated with",
           "sha256": "11cd9ffdc2f0a5e59eaf0458675682adb24876e2d265f71d45fe3c98c5a4c99f"
-        }
-      ]
-    },
-    "study/90s/sentence/2ccfe1d7cdaebd0317dc@2ccfe1d7cdaebd0317dcef898866a6ddfd54983677fd155a285812a98bff4ccf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1410",
-      "firstSix": "To date many promising agents have",
-      "sha256": "eb24f9e352c354f700c021a137a594bb89f595d562776fd2271a7690c31d896b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1411",
-          "firstSix": "With additional follow-up in 2011 the",
-          "sha256": "896514209c11d517f07f78872ccd7da73eb06ed9a53962bb468ecca51e984add"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1410",
-          "firstSix": "However both trials also found an",
-          "sha256": "b7b48378b1e69d1227372297d36b90515e72a168a1f86fa6be976f651a1bd413"
         }
       ]
     },
@@ -591486,26 +591326,6 @@
         }
       ]
     },
-    "study/90s/row/39952bd499c19e58847b@039167d48de3e6b456610de6de79538a14ffc556da7206e1f107c226d4fb5294": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "Age 70 No PSA screening with",
-      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1411",
-          "firstSix": "The National Comprehensive Cancer Network NCCN",
-          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
-        },
-        {
-          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-          "locator": "PDF p. 33",
-          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
-          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
-        }
-      ]
-    },
     "study/90s/sentence/06026b9208af5c74d8d3@06026b9208af5c74d8d30bc0c3f46ab4386c9b9766db4f55003c88bace991fa5": {
       "source": "Hazzard 8e",
       "locator": "p. 1413",
@@ -591827,26 +591647,6 @@
           "locator": "p. 1417",
           "firstSix": "Less common side effects are LFT",
           "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
-    },
-    "study/90s/row/39952bd499c19e58847b@a405f1702d107039359db72b2e7b4b015a4abb5e33a4d31bd8dc7d318c757253": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1411",
-      "firstSix": "Age 70 No PSA screening with",
-      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1411",
-          "firstSix": "The National Comprehensive Cancer Network NCCN",
-          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
-        },
-        {
-          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
-          "locator": "PDF p. 33",
-          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
-          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
         }
       ]
     },
@@ -592752,26 +592552,6 @@
         }
       ]
     },
-    "study/107s/sentence/8893d012cffdc2828bb8@8893d012cffdc2828bb8869912c72849edc699c10cc0088b00b78782466da4a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1719",
-      "firstSix": "Antiretroviral therapy ART has turned HIV",
-      "sha256": "150ff635d5465c3556f10604e477b916e11549bf976be2e5ee279d1feb55655b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1720",
-          "firstSix": "ART is recommended for any patient",
-          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1723",
-          "firstSix": "Older adults should be screened for",
-          "sha256": "4f1a4508306238dd1f868564bc9d9340e0339d599d1902f8c496521083581bb4"
-        }
-      ]
-    },
     "study/107s/sentence/27ff20ce92b8c5bbad95@27ff20ce92b8c5bbad9589b030c37a40d9a37e369edcfcd42a2f03ca11adad37": {
       "source": "Hazzard 8e",
       "locator": "p. 1727",
@@ -593013,26 +592793,6 @@
           "locator": "p. 1729",
           "firstSix": "It is not necessary to restart",
           "sha256": "54f3354b692c5ceb6bf31d51b00b8734964db86747c9ef87aad938d67c2b5a90"
-        }
-      ]
-    },
-    "study/107s/row/50ab3faaebe727a0cbbc@50ab3faaebe727a0cbbc213378f60066b6ecbeaa6ce45e04a99fc255751e8400": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1728",
-      "firstSix": "The vaccine efficacy VE for the",
-      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1728",
-          "firstSix": "The VE against herpes zoster was",
-          "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1729",
-          "firstSix": "RZV VE against HZ was consistently",
-          "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096"
         }
       ]
     },
@@ -594020,26 +593780,6 @@
         }
       ]
     },
-    "study/107s/sentence/8c6115d3c315c0c481ee@8c6115d3c315c0c481ee48eb3193c3427c1d22faf39c88cca1845d68e9ea7376": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1730",
-      "firstSix": "About one in six persons have",
-      "sha256": "dee28e4cd310fdfa4c7bf8a1c8df0044f69df18e80f81d3ce43b3248b93ffb3d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1730",
-          "firstSix": "Most symptoms resolve in 1 to",
-          "sha256": "901122311b43e1382a892b6ed20bd9fd9aac75ee9520665387883d2ca69f9654"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1729",
-          "firstSix": "In the RZV group the percentage",
-          "sha256": "cfb167544611e34c9684414283be1f04b708ccf997928bb48db15780f73723c9"
-        }
-      ]
-    },
     "study/107s/sentence/7bc7f8a78ee9aa4afd27@7bc7f8a78ee9aa4afd27bda56c2ece16727c4fa5ad2d3718d3ea2b2a8fc455c1": {
       "source": "Hazzard 8e",
       "locator": "p. 1726",
@@ -594205,26 +593945,6 @@
           "locator": "p. 1720",
           "firstSix": "Efficacy is presumed to be similar",
           "sha256": "0909cf60bb8af660ed835693aa7b6cb9099781b8c561d8a9d113f4b8f0639986"
-        }
-      ]
-    },
-    "study/107s/sentence/7a135a4821bd4e782c81@7a135a4821bd4e782c81e16f2f1f4f47d599c296b8a04c6ab99899d66f926284": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1719",
-      "firstSix": "Antiretroviral therapy ART has turned HIV",
-      "sha256": "150ff635d5465c3556f10604e477b916e11549bf976be2e5ee279d1feb55655b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1720",
-          "firstSix": "ART is recommended for any patient",
-          "sha256": "eaf5a3179cd4f4a5b17d913a550af70dca7761c931076b91712cb5e643f9656c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1723",
-          "firstSix": "Older adults should be screened for",
-          "sha256": "4f1a4508306238dd1f868564bc9d9340e0339d599d1902f8c496521083581bb4"
         }
       ]
     },
@@ -594768,26 +594488,6 @@
         }
       ]
     },
-    "study/11s/sentence/fc0032ef8e2afe26dae2@fc0032ef8e2afe26dae21ddda7a2b028cc4ded1f58b0a21aaeea4cfaa2e1cf68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 157",
-      "firstSix": "Cancer screening should be primarily considered",
-      "sha256": "138816bb5de8b3805339a18732786eb38e8271adbfa858a1b2dc4be3c8fb6c2a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 157",
-          "firstSix": "Treatments for many asymptomatic chronic medical",
-          "sha256": "8b132b45f4e8193fcaaf728c06278fa6d50650452670244a5aaa04e480101de6"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 158",
-          "firstSix": "The risks associated with immunizations healthy",
-          "sha256": "9cd75e386b935be0e17819a6b107f034cd8ae6bb1e952ff30a3c216b6b6cf0d2"
-        }
-      ]
-    },
     "study/11s/sentence/8b3fd20c4f9ec53de8b4@8b3fd20c4f9ec53de8b4e42c6a981fb769f5a009d63c7d8768679e44b271e8a2": {
       "source": "Hazzard 8e",
       "locator": "p. 165",
@@ -594967,26 +594667,6 @@
           "locator": "p. 158",
           "firstSix": "The risks associated with immunizations healthy",
           "sha256": "9cd75e386b935be0e17819a6b107f034cd8ae6bb1e952ff30a3c216b6b6cf0d2"
-        }
-      ]
-    },
-    "study/11s/row/63043634e8635ae1bd52@09e29605d0d4e528c29e485d2b8632c2fd6122835bb98a910086254ba7f72007": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The authors do not recommend routine",
-      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 164",
-          "firstSix": "The USPSTF and American Cancer Society",
-          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-        },
-        {
-          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
         }
       ]
     },
@@ -595489,20 +595169,6 @@
       "locator": "PDF p. 3",
       "firstSix": "בני18 ומעלה הנמצאים בסיכון לשלבקת חוגרת",
       "sha256": "4ca3953ce464ffca6493fa7a91997bc0556cca610b5515e463e09c7a3f8016a3"
-    },
-    "study/11s/row/d84bdfdb97840881ffb0@d930ee48787bd1502b0ee50b4e8fa58215361c1816d596627537dc259107b98d": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
-      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
-      "also": [
-        {
-          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
-          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
-        }
-      ]
     },
     "question/mcq-b12477251a8488577c30c601/trap@14f070b8ea57bec24e5b5d5f3bb219521e430481f5515ef91147ed57325f6355": {
       "source": "Hazzard 8e",
@@ -596220,26 +595886,6 @@
         }
       ]
     },
-    "study/11s/row/63043634e8635ae1bd52@2f2ecc1805a45fdbd9f4561a128671b860ea27cfdc99d4307dcca5c44d231373": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The authors do not recommend routine",
-      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 164",
-          "firstSix": "The USPSTF and American Cancer Society",
-          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-        },
-        {
-          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
-        }
-      ]
-    },
     "study/11s/sentence/a8939b45efb819355e1b@a8939b45efb819355e1beecd96675beebaeafd79e9242d79f940e955644ebaf8": {
       "source": "Hazzard 8e",
       "locator": "p. 161",
@@ -596379,40 +596025,6 @@
           "locator": "PDF p. 7",
           "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
           "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
-        }
-      ]
-    },
-    "study/11s/row/63043634e8635ae1bd52@4485d464f2d034a04192d0a062182087e2a96051e9bafd07340e1f7e8bc094da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The authors do not recommend routine",
-      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 164",
-          "firstSix": "The USPSTF and American Cancer Society",
-          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-        },
-        {
-          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
-        }
-      ]
-    },
-    "study/11s/row/d84bdfdb97840881ffb0@663ebed697cbcaf8e7699ecf8c887508d10ea244dad27a45e77dd0666b6d3f46": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
-      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
-      "also": [
-        {
-          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
-          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
         }
       ]
     },
@@ -597046,26 +596658,6 @@
         }
       ]
     },
-    "study/11s/sentence/343f8b6b8b41cd14cc9b@343f8b6b8b41cd14cc9be511acc3f30872a1ed74b80087373d5f1c6e8dc0bd2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 165",
-      "firstSix": "The two-dose recombinant zoster vaccination RZV",
-      "sha256": "063534fc5a70f7665dadc8704f9ba923104cab63b576fbe9c0b3219ed3bdb213",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 61",
-          "firstSix": "This last trial also found an",
-          "sha256": "bc8cfc10d3661962eb7c99df12a3e65d11e8c0911ac76dbb905f6c81001a2844"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 165",
-          "firstSix": "In comparison the one-dose live zoster",
-          "sha256": "4e5eeaaf4ca36f4b1cc5e947093d7e016c13b79b23b6d9735478cc12499765c6"
-        }
-      ]
-    },
     "study/11s/row/a92e4bb1e7369320ff2b@1a9b7ec49c53116d859e04b8da6d3a368d85e7f2827e6d6a2711a04eeeb9987c": {
       "source": "Hazzard 8e",
       "locator": "p. 167",
@@ -597091,26 +596683,6 @@
           "locator": "p. 168",
           "firstSix": "Dependent drinkers should be referred to",
           "sha256": "b5159c806e37cde5d2dcb45d91440a5dee5b32c653a7b9eb4eade95f21ca083c"
-        }
-      ]
-    },
-    "study/11s/row/63043634e8635ae1bd52@3568b82129edb26792ce681ac52875a2d0dd261726a4f12af58d2b1f1c61fab2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 164",
-      "firstSix": "The authors do not recommend routine",
-      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 164",
-          "firstSix": "The USPSTF and American Cancer Society",
-          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
-        },
-        {
-          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
-          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
         }
       ]
     },
@@ -597301,26 +596873,6 @@
           "locator": "p. 1213",
           "firstSix": "Intervention is recommended in symptomatic patients",
           "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d"
-        }
-      ]
-    },
-    "study/78s/row/ff47b8f9b0670c93125f@cc0f6795b45fcdc031d82575358523da8c45c1fa41d363fd71cd7e0c1b592032": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Intervention is recommended in symptomatic patients",
-      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1214",
-          "firstSix": "A patient with a life expectancy",
-          "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
-        },
-        {
-          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
-          "locator": "PDF p. 45",
-          "firstSix": "Class Level References ToE IIb A",
-          "sha256": "68e9af34bf73283839ed8ff14e03074ac21ff5666d703fb04d8cd903d67ae230"
         }
       ]
     },
@@ -597790,46 +597342,6 @@
         }
       ]
     },
-    "study/78s/sentence/5d0476bb8224c669a376@5d0476bb8224c669a376cf6d745d75edddbb693fcf8b1007f8171b5908452065": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Screening is not recommended for patients",
-      "sha256": "7251320e68d8dba1ff9b6043ce4f6b92c34247d25487e3163d33de77e9fcb0f9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1213",
-          "firstSix": "It is generally agreed upon that",
-          "sha256": "387b8411448ffc333b1a4d7d944a57988e83de37d4bef83343c5db53614fd6ff"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1213",
-          "firstSix": "In contrast a patient with clear",
-          "sha256": "8a7724c44ddbe0bfafac0e16b895013d17f481ba5117b9f2f7b3414e0471bb25"
-        }
-      ]
-    },
-    "study/78s/sentence/3ab7bc64c6d5e388a653@3ab7bc64c6d5e388a653485648115cac818ea43186eb94e442988a03563dedb5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Screening is not recommended for patients",
-      "sha256": "7251320e68d8dba1ff9b6043ce4f6b92c34247d25487e3163d33de77e9fcb0f9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1213",
-          "firstSix": "It is generally agreed upon that",
-          "sha256": "387b8411448ffc333b1a4d7d944a57988e83de37d4bef83343c5db53614fd6ff"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1213",
-          "firstSix": "In contrast a patient with clear",
-          "sha256": "8a7724c44ddbe0bfafac0e16b895013d17f481ba5117b9f2f7b3414e0471bb25"
-        }
-      ]
-    },
     "study/78s/sentence/0246d3d6e70194d9855e@0246d3d6e70194d9855e469735f31bb4f48422ef80828c30b93cbd64cf7a9b43": {
       "source": "Hazzard 8e",
       "locator": "p. 1213",
@@ -598070,26 +597582,6 @@
         }
       ]
     },
-    "study/78s/sentence/5689ea5b43679c06744a@5689ea5b43679c06744a9b0cd8898f98cc61a3154a7c5e2e2e9a22b7e4548fc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1211",
-      "firstSix": "Cilostazol has the most data supporting",
-      "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2174",
-          "firstSix": "Cilostazol a phosphodiesterase-3 inhibitor with vasodilator",
-          "sha256": "a4aa624dbf2094fa471c0af43a149c31ed21053d7bc40e0b9f4f576f20373d6e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1211",
-          "firstSix": "Management Lifestyle modification The most important",
-          "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82"
-        }
-      ]
-    },
     "study/78s/sentence/0e28b351c831f80fdfaf@0e28b351c831f80fdfaf0807e14ebe7ec2d5e27dd0cdab31023e5496b385f40b": {
       "source": "Hazzard 8e",
       "locator": "p. 1211",
@@ -598161,20 +597653,6 @@
       "locator": "section: DIAGNOSTIC TESTING FOR PAD",
       "firstSix": "The resting ABI should be reported",
       "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
-    },
-    "study/78s/sentence/316c91f8c570dc001444@316c91f8c570dc001444b5a384e8ed59dd0437b88218b45d74fb8753e75ff0ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Intervention is recommended in symptomatic patients",
-      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1213",
-          "firstSix": "The need to ensure long-term survival",
-          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
-        }
-      ]
     },
     "study/78s/row/d96fae4f6358aca70cce@836519e830f6c32689139a80637410c4d443267927d5c77bfaf54ee9b14ccce6": {
       "source": "Hazzard 8e",
@@ -598587,20 +598065,6 @@
           "locator": "section: ANEURYSMS",
           "firstSix": "In men with an AAA of",
           "sha256": "9c7f43f47485c7ad08529f4805d8980c41aae4bc7c9412858f429e502c3ebc66"
-        }
-      ]
-    },
-    "study/78s/row/ff47b8f9b0670c93125f@65a99c737f07340244cc1ec7e65bb50ece3475c4d15a0945e617fedd2f4369c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Intervention is recommended in symptomatic patients",
-      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
-      "also": [
-        {
-          "source": "guidelines/PubMed-41269206-Brott-2026-CREST2.xml",
-          "locator": "section: CONCLUSIONS",
-          "firstSix": "Among patients with high-grade stenosis without",
-          "sha256": "bc0feb24bfe98f36fb8ef2a91d6f62815d507d0ba2908a707b8cd01e25c5857c"
         }
       ]
     },
@@ -599441,20 +598905,6 @@
       "locator": "p. 1217",
       "firstSix": "With regards to ulcer healing 90",
       "sha256": "f41c0daa226c7a35d18a9e0a5d6b8bc31a324bff9f19b6e6ab9329b7a480df3e"
-    },
-    "study/78s/sentence/73e75909e5ca0f0a4752@73e75909e5ca0f0a4752b496b5dcb6837716cf67300c2c5a4ef53b98e28a52e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Intervention is recommended in symptomatic patients",
-      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1213",
-          "firstSix": "The need to ensure long-term survival",
-          "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
-        }
-      ]
     },
     "study/78s/sentence/53a9893b7e4ee27702c6@53a9893b7e4ee27702c6b62ed9420b01cdb458a0d39b573f055bd8e0b82223bb": {
       "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
@@ -613908,12 +613358,6 @@
       "firstSix": "For patients who experience a second",
       "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
     },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@e4118abaab72007586d54bba1c5ecef02e93a6bb311b3156434bb329acef14c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1139",
-      "firstSix": "Yes MPI or echo w exercise",
-      "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0"
-    },
     "study/74s/sentence/c5045ba0049a4004e41d@c5045ba0049a4004e41dd74507394b2ef0aae1241cb8fb351fbed59be5c765b8": {
       "source": "Hazzard 8e",
       "locator": "p. 1139",
@@ -614149,12 +613593,6 @@
           "sha256": "471f25dd733ccb797a6cabca1c46b8c46a78000fd8a4eb3f2baa41172e8c440e"
         }
       ]
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/0@11f4b67eef7cffe1d8ced1fc7c287e6c7f9250335b36bb37931d913575b4ff06": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Alternatively for patients who cannot exercise",
-      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
     },
     "study/74s/sentence/0bf51bf2a36bd39439a1@0bf51bf2a36bd39439a1737d12a75fadf26e81f6caa5af5720855fba6d16c8b3": {
       "source": "Harrison 22e",
@@ -614433,12 +613871,6 @@
           "sha256": "2f9a1e89c34eb33103ffa641fb09ef931365815487e87a947f72e325e547062a"
         }
       ]
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@0cfe202dc1f5a65564f1dbde8dc0f12e5a919d4de8de5f42cd79187350720b85": {
-      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "Exercise ECG testing has a lower",
-      "sha256": "3d2c8a8960e58dd43b1cfe19be9263a422ee5d18dc21b58fdcdc5fdf7b9042a2"
     },
     "study/74s/sentence/7f2cccf82a06715eb094@7f2cccf82a06715eb09487b671897332895bc2e50ca1b1cc039231d572738b60": {
       "source": "Hazzard 8e",
@@ -615003,20 +614435,6 @@
           "locator": "PDF p. 6",
           "firstSix": "Severe CKD eGFR 30 mL/min/1.73 m2",
           "sha256": "ecd8b73ab4f64d2521358adc9cec64dfc65719a166e148314a5e5b98f8fc0529"
-        }
-      ]
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@bd0937e17ca4d3c965800952990541de112ea56b565af1b8eee9149ec51753dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "There is no need to repeat",
-      "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1138",
-          "firstSix": "Guidelines advise against repeat testing within",
-          "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
         }
       ]
     },
@@ -615725,20 +615143,6 @@
           "locator": "p. 1142",
           "firstSix": "Time to benefit is an important",
           "sha256": "8c7ff6b83dbad7563011833b59e90da039768fc6ea4c49560c9acfe0f0c94617"
-        }
-      ]
-    },
-    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@10a56994505dacafb78f12f9a06f84a984afd2015f537e82ba4bfa1bbd6fde3f": {
-      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "Exercise ECG testing has a lower",
-      "sha256": "3d2c8a8960e58dd43b1cfe19be9263a422ee5d18dc21b58fdcdc5fdf7b9042a2",
-      "also": [
-        {
-          "source": "guidelines/ESC-2024-CCS-guideline.pdf",
-          "locator": "PDF p. 29",
-          "firstSix": "Compromised image quality especially in obese",
-          "sha256": "0299cd397ca27950516151c97c077949ca33976f7463c2831a35f022f14f344d"
         }
       ]
     },
@@ -620244,12 +619648,6 @@
       "firstSix": "שלב א בגריאטריה28/5/2024 100 שאלות מסלול",
       "sha256": "13c70920186648cc9b684caecef58fc49038f351772b27ef2a1b05c495303443"
     },
-    "study/52s/sentence/6caf326250e8dafa2d61@6caf326250e8dafa2d616c89e97c5715a1120fef95f6ce5eeea44db68afa7c60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "The FDA has reduced the maximum",
-      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
-    },
     "study/52s/sentence/290517f0bbe3682221f7@290517f0bbe3682221f755a92366654b4cb7c50bced96efd5c0767c41817ebb8": {
       "source": "Hazzard 8e",
       "locator": "p. 789",
@@ -621535,18 +620933,6 @@
           "locator": "PDF p. 3",
           "firstSix": "The standing patient should have 20",
           "sha256": "52c082e4eb44db993c331711fe75a7624e8afbaacc24ea5d79eb62a05c78a7da"
-        }
-      ]
-    },
-    "study/52s/sentence/ba5d47e4776aa32681fa@ba5d47e4776aa32681fac766a03812a5d004cce784269d1a39213cb025e9a64c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "The maximum total daily dose of",
-      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
-      "conversions": [
-        {
-          "from": "4000 mg",
-          "to": "4 g"
         }
       ]
     },
@@ -623354,6 +622740,26 @@
       "firstSix": "6.4.5.b.3 Salvage re-irradiation 6.4.5.b.3.a Salvage brachytherapy",
       "sha256": "b103ed2db558926fa55dd7d2e93479c24c6b9cbe3f45e5059786d7611b8d53d4"
     },
+    "question/mcq-23789e6a7328c5cff1a43570/option/0@dd547eb0f7178dbcfcc348c7d7189f2f54ee8da8d88373fdbcfe36aec039e7e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1093",
+      "firstSix": "The two main concerns about using",
+      "sha256": "77012d713750f1cf32a60d0eb3226ab9f3827d70967e92dc82ee1a6119e23db3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3617",
+          "firstSix": "Antecedent Events Approximately 70 of cases",
+          "sha256": "dba2945a783e86ccde3a9e2860bf3b9634b7ddfdab9b0b8d214a7f63b1b14208"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3617",
+          "firstSix": "Culture and seroepidemiologic techniques show that",
+          "sha256": "cc708a4b63770b71d3a0ac82dfe728d17f2acbadc8fe337300426b81f3a44cdf"
+        }
+      ]
+    },
     "question/mcq-526291ef04bcef123eab45db/key-note@640a27b72b6941bbf069c8c028effd59f095b07a52bc8103967a7b96f8a23396": {
       "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
       "locator": "PDF p. 4",
@@ -623445,6 +622851,100 @@
       "locator": "p. 1636",
       "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
       "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@9bc036456e990c294bced976b963f99a86246761bc39b0454f9cfc33d40194df": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Compromised image quality especially in obese",
+      "sha256": "0299cd397ca27950516151c97c077949ca33976f7463c2831a35f022f14f344d"
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@cb4c3ccc1b1df5e27b8ef9d061d1280357f24a3c1e2cbef54faeb08a71328dd1": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Compromised image quality especially in obese",
+      "sha256": "0299cd397ca27950516151c97c077949ca33976f7463c2831a35f022f14f344d"
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/current-practice@e88a4503dc59fa18b44792684d092edcd62bdb2a123c10ed6e337904dcbfde6f": {
+      "source": "guidelines/ESC-2024-CCS-guideline.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Compromised image quality especially in obese",
+      "sha256": "0299cd397ca27950516151c97c077949ca33976f7463c2831a35f022f14f344d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Alternatively for patients who cannot exercise",
+          "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@17a7a16ae76b03aac47184ecb1ff8ea902d06d809318ddcb434e2635ce32f6bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "There is no need to repeat",
+      "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Guidelines advise against repeat testing within",
+          "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/opening@73e536173e93b2b22a57a4f745207592b7df6832f2577dee15ccfdc3962d2e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1139",
+      "firstSix": "No Pharm stress Previous coronary revascularization",
+      "sha256": "5c8c6ac93de0fe7859765f6b0b765efb7fefbff1563b717583e4351b64f6f8f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1139",
+          "firstSix": "Yes MPI or echo w exercise",
+          "sha256": "b708176459e0f5a42d822e8a9b563ceae58d9ba37736b41ad3dc79e14765b5a0"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/0@26bc3ee1dca648d835bf1c885be7a4e4d7f52c2474a509186a00e16455151a9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Alternatively for patients who cannot exercise",
+      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Thus the choice of diagnostic test",
+          "sha256": "7ef8892dffa57daa78b3537ac7e22d780fc5dd417fbd738e15be71989f7b36e9"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/0@ebb40ed13e53d9e9f5e8ab474224ff8a02cbff0a24d956bd2233d169fbb5afef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Alternatively for patients who cannot exercise",
+      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/1@3274895782c2be23ef1e5ebf92dce4be577eb5b2d26218374dcb1ed4a4318bf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "There is no need to repeat",
+      "sha256": "a5b5574a44eeffae4a2742d3ad1b42443f056e71b23ece79a9dba767405dc5f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1138",
+          "firstSix": "Guidelines advise against repeat testing within",
+          "sha256": "4c8a8b97b788e13cba0ae65c0984e181f0adf0797f48a070b563b830d60c7509"
+        }
+      ]
+    },
+    "question/mcq-a4e3d6ba430e0534aff9d3e6/option/1@61e6ca6fdb468ed063de8342e6f911497c396af529ebdfc729d209d95d87250c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "While these modalities significantly add to",
+      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
     },
     "study/104s/sentence/381eea2cf452974a2316@381eea2cf452974a231663fd84f7b5b0989b750b27aa8cbb99e63da1679ef2a7": {
       "source": "Hazzard 8e",
@@ -623601,6 +623101,166 @@
       "locator": "section: Recommendations (Abridged)",
       "firstSix": "Remarks There is insufficient evidence to",
       "sha256": "baa65456968e896aafad22da4a6a184bb22b745641b5053f7135403f10ee54df"
+    },
+    "study/107s/row/4828b8605a0a55cd5186@3d6068bcbeaf64f55900d2f38d413dc83ed0f336c714f406111f999af3be26f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The VE against herpes zoster was",
+      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2"
+    },
+    "study/107s/row/4828b8605a0a55cd5186@90d5eb22a8bedfb5f7b3f9f669c8f62956333cea3260f66f7853d3c01a34b3cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The vaccine efficacy VE for the",
+      "sha256": "ba3110dda60de39fcf8790b53d39da514873fae1a7701f3c31fe269480790529"
+    },
+    "study/107s/row/4828b8605a0a55cd5186@e5fe5773ed7f15ec569666cf06fbf77ce794c2250b60dc81b1a7b015da99a822": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1729",
+      "firstSix": "RZV VE against HZ was consistently",
+      "sha256": "edc7b8dd79df0fbd5b8cf7fcc9495439fb0e79d35f0d2b9c402042a9a08f0096"
+    },
+    "study/107s/sentence/1b77dbbdf1d4d545604e@1b77dbbdf1d4d545604e34cfa081d31c1e662e310c5fecbf51b95c52627ef382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "Notably some older patients may assume",
+      "sha256": "dad0523d93b21cc3eb380866362246d1d4691d90238daef6b2cfc19f4f9c7e48",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Annual wellness visits or hospitalizations are",
+          "sha256": "40840f1e43f805dc3372f23ec72e24e6ef4b0920e06ae9a64715dbd0847d3d0f"
+        }
+      ]
+    },
+    "study/107s/sentence/6ec203bae028564d3ddd@6ec203bae028564d3dddac847036800e8c9aae57f72d8c21457d3a2201c1f090": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1720",
+      "firstSix": "In addition to routine testing HIV",
+      "sha256": "aa9c0ee85b66220cef31dc97c4a4d8d22d033b423d78b14f9fe757ab8c140b88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1720",
+          "firstSix": "Indeed some HIV programs have instituted",
+          "sha256": "746655d71088532e3c9912e3f5e7d2c22eee67429abb0900ae3eb888c87e45b6"
+        }
+      ]
+    },
+    "study/107s/sentence/f185a51ff3adfcdd68bb@f185a51ff3adfcdd68bb39ee3b6a29fff2c744623420a017855ade70ef866ce2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1719",
+      "firstSix": "In the United States and Europe",
+      "sha256": "42ebcfe900cf9114636ca08d594de1eb1cd3df4b88416f57f784305286c80168"
+    },
+    "study/107s/sentence/f385fd8e8d46f3dd133e@f385fd8e8d46f3dd133ea87280ce19eb1195a6481addd2a76616bfea4c0af0ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1730",
+      "firstSix": "Reactions to the first dose do",
+      "sha256": "038f2636ccbe378d3bf5a72cb5c0f7b97fe6d65a705fb3840f346ddb312fd772"
+    },
+    "study/11s/row/3f31294e3f41bc0e30a7@d930ee48787bd1502b0ee50b4e8fa58215361c1816d596627537dc259107b98d": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "study/11s/row/3f31294e3f41bc0e30a7@f6b3612ce37ad373c60b63ad8d66ee74b4c6a0600dc0e528e390b86267eec80f": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+          "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e"
+        }
+      ]
+    },
+    "study/11s/row/6216b27395394c153d6a@3568b82129edb26792ce681ac52875a2d0dd261726a4f12af58d2b1f1c61fab2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 164",
+      "firstSix": "The authors do not recommend routine",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 164",
+          "firstSix": "The USPSTF and American Cancer Society",
+          "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32"
+        },
+        {
+          "source": "guidelines/MoH-ICDC-2024-prostate-cancer-Israel-report-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "כעת ההחלטה לעבורPSA כבדיקת סינון בניגוד",
+          "sha256": "0ed9771c33c271dc845683b19bca7b561bbb8c1af5a73ad72e5c491b4433674e"
+        }
+      ]
+    },
+    "study/11s/row/6216b27395394c153d6a@96796a5574d0c9e28c8895560d2a618fce467148491e6bb1616d5a17193962da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4"
+    },
+    "study/11s/row/6216b27395394c153d6a@a9d381918995d8aa7e2ffe11cde683f23d813f207d823f380746b626aa1bfb25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 162",
+      "firstSix": "for PSA screening in men 55",
+      "sha256": "f7635c0718533017032392fdf1e143c5c4f26c2b5f958819584776deeb51c715",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "USPSTF 2018 Age 55 69 individualized",
+          "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4"
+        }
+      ]
+    },
+    "study/11s/sentence/7e29b6c731ea203ac1a5@7e29b6c731ea203ac1a550fef37d6a649abb4ffbd6ef4eb074a09c4553d2050b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 157",
+      "firstSix": "Some preventive interventions such as influenza",
+      "sha256": "3508fac001d8be0b2bb73cdd6c1521a43d4df83759c91d9920b5d7eb71f76c57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "Current national guidelines suggest at least",
+          "sha256": "bacab8406373bbebeb99d42184eb3370c93ce065428541f19ef247c85af784b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 168",
+          "firstSix": "Studies have shown that individuals at",
+          "sha256": "8f68b7716a0880b398674561371cb74f6ff4887e2c909e252f3ec2b52e5ca8b5"
+        }
+      ]
+    },
+    "study/11s/sentence/9feb27fc9d3c5571c288@9feb27fc9d3c5571c288c27e52b5e3d08b878e666432ef077f5677ea1e586c00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "The VE against herpes zoster was",
+      "sha256": "697a8a15c8144bc8eaf8b72c2a3f6220877076db6eba3d0dfd10fa79a5add6b2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 61",
+          "firstSix": "This last trial also found an",
+          "sha256": "bc8cfc10d3661962eb7c99df12a3e65d11e8c0911ac76dbb905f6c81001a2844"
+        }
+      ]
     },
     "study/43s/row/af0427757ea10b7c0317@2ef0af5ceb4ffc7ea83d1bd77de48e1eb0291bf8bc3f893099f08547e1f30e9e": {
       "source": "Hazzard 8e",
@@ -623798,6 +623458,154 @@
         }
       ]
     },
+    "study/47s/row/09d8f42f5222b0f53d1f@0280348b81d5000a901f777a4ed8e6eae0f594a96f3e39c502cc2347f5044f61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "The PCPT and the Reduction by",
+      "sha256": "7608705926b4b773d73cc21ac7f046e71b435f01aaeb946bbbf07bb57e091f80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "Both of these randomized double-blind placebo-controlled",
+          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
+        }
+      ]
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@0f0ff756dec476212c9ab47aca4e74266dcb25f8213923474e88991a9a6214a8": {
+      "source": "guidelines/EMA-finasteride-dutasteride-referral-page-2025.html",
+      "locator": "section: Background",
+      "firstSix": "Most cases of suicidal ideation were",
+      "sha256": "e1b2dc41d8601209c22232ad99e144ff35f67ef8233475feaefc3b2ad51effe7"
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@35c46fdfaf6ef68433938eb69d7051ae0389933032473d8b9cab2dbc3358c3c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
+      "sha256": "92ee0e0b876473287a928285d0764a1f506e1e9166f6c1f8e638f4f139fc7175",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 713",
+          "firstSix": "conversion of testosterone to 5-alpha-dihydrotestosterone",
+          "sha256": "3d3a87196aee064c7713561f307533768dc106e9a6f83c0dc00391adedbbd924"
+        }
+      ]
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@5b23cc01075ae68d83b00b94a0a5d7479f988a5f677d86987ee52c5e15bc8ecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both the PCPT and REDUCE trials",
+      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@91f6ab75165513d0bfec20b4ed9a4a529a6739d4e6a24564f4f3730da98ce784": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "מהו מנגנון הפעולה שלFinasteride Propecia",
+      "sha256": "91535370c84a0bc863584178837cb7e2325900f0ee6b62b6be61979ed520c0b3",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "חסימת הפוספורילציה שלEstradiol 51",
+          "sha256": "441bf8cb8547f1228922d560ee197eed2908feb396bf7d9f5a6156f6b4895cce"
+        }
+      ]
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@ac0887a6a6830b741810f7b5ccb5f6625c0bcb7b3a9d721fc2d977668854628f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@b76c7b7ade8a680b2cfc6869e4022a7c72ffb648221596a15579f619f2d05c51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5αRIs decrease prostate volume over 6",
+      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
+    },
+    "study/47s/row/09d8f42f5222b0f53d1f@c8b6069604ca00e18e2ffd41203fc4fd5ff2ab74e37f2bb33ae996feec467d09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "study/52s/row/dec5eaa7f2d46b331429@390d58002299d0227c652d252aeee970d771d445fea4946a5406bd786e3c453f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Using either a COX-2 selective inhibitor",
+      "sha256": "0f45c5471ddc4a9cc83f53acebdf08b1f4d40c46a441c9c9fca32d54f7ee4507",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "COX-2 selective inhibitors A COX-2 inhibitor",
+          "sha256": "14911530b72c478242ca007a9d98bf5d1e446ba8a4105199210d1268af711af7"
+        }
+      ]
+    },
+    "study/52s/row/dec5eaa7f2d46b331429@4987001b2018b161cfbc9eef31b46213ec2baa6a5b426cf2e3e3e7adae243de4": {
+      "source": "hams/Hams8e-ch40-Arthritis-and-Related-Disorders.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "First-line pharmacotherapy is a trial of",
+      "sha256": "0fafdad73d7f754285a609ba905e32350e3a0c71e761d66307f3bdf1543ade20"
+    },
+    "study/52s/row/dec5eaa7f2d46b331429@4ac857293056b368f35f2a472e20f5dcab56d0c3531008d1e5c0fac38f646db8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "The FDA has reduced the maximum",
+      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
+    },
+    "study/52s/row/dec5eaa7f2d46b331429@9353daf61bb5d184a7ed1ccab21f7a3b1bef39d844dab9af0ba0db66cba0fa0d": {
+      "source": "hams/Hams8e-ch40-Arthritis-and-Related-Disorders.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "If duration of use 2 weeks",
+      "sha256": "886446c5c98a3fe3f91386ff50778546a9e8a70a2b8985d3507e15f2311278c3"
+    },
+    "study/52s/row/dec5eaa7f2d46b331429@cdb82a962ac053972442e948c7a3c098680f779d83cb08e13489eae5dc6c7e9b": {
+      "source": "hams/Hams8e-ch40-Arthritis-and-Related-Disorders.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Treatment method Evidence Recommendation level a",
+      "sha256": "bd5b6845af039c0c2804762b7489184d5810741d176d4431461dfdaa4d72988b"
+    },
+    "study/52s/row/e09af770eb2912255645@535449a2d2e1b7124263068c1d598c871090a4b68c44d83c6d3d54af58480d65": {
+      "source": "hams/Hams8e-ch40-Arthritis-and-Related-Disorders.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Treatment method Evidence Recommendation level a",
+      "sha256": "bd5b6845af039c0c2804762b7489184d5810741d176d4431461dfdaa4d72988b"
+    },
+    "study/52s/row/e09af770eb2912255645@8262924aac77d9d3ad4e86156a0ea7ec71b7cd122eb81a99c7b7b164b9a2f3c7": {
+      "source": "hams/Hams8e-ch40-Arthritis-and-Related-Disorders.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Treatment method Evidence Recommendation level a",
+      "sha256": "bd5b6845af039c0c2804762b7489184d5810741d176d4431461dfdaa4d72988b"
+    },
+    "study/52s/row/e09af770eb2912255645@9cb29baa4dfb4129d1613cd8f1e3b92683d9730bc4cf3b3cb5ea9ca199d5e02e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "The FDA has reduced the maximum",
+      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
+    },
+    "study/52s/sentence/2985f6b02f8cb38e3dc6@2985f6b02f8cb38e3dc6f89ea44f248e8651a1f9dbb7d8bd74edadcaa8e74284": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "acetaminophen Norco 2.5 10 mg every",
+      "sha256": "79a8cc8920f32b6f22fb93476adb948416b9eef791e6f71a16ccf9dc23101487",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "The maximum total daily dose of",
+          "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0"
+        }
+      ]
+    },
+    "study/52s/sentence/b1bdfbba760dd033b6ad@b1bdfbba760dd033b6ade7eb61c3fe379632f1d890bb8cbe48c1a11be8104851": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "The FDA has reduced the maximum",
+      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
+    },
     "study/55s/sentence/b2368f13853b3f5bf8a8@b2368f13853b3f5bf8a8234dfda133ed3f79e62613ceafa8c05ed0e9bc62f4fc": {
       "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
       "locator": "PDF p. 83",
@@ -623935,6 +623743,200 @@
           "sha256": "3194e9e2430ef8c64e8a35094b380910b7bf70c5bd900b7a111b9b45f33dbbfc"
         }
       ]
+    },
+    "study/78s/row/176a4fec131b948bf5c3@2f2b99e12a695ed4c7a3d9f414776299c3b0171bf52576fe859a9966b2098a8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d"
+    },
+    "study/78s/row/176a4fec131b948bf5c3@65a99c737f07340244cc1ec7e65bb50ece3475c4d15a0945e617fedd2f4369c1": {
+      "source": "guidelines/PubMed-41269206-Brott-2026-NEJM-CREST2-asymptomatic-carotid-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Among patients with high-grade stenosis without",
+      "sha256": "bc0feb24bfe98f36fb8ef2a91d6f62815d507d0ba2908a707b8cd01e25c5857c"
+    },
+    "study/78s/row/176a4fec131b948bf5c3@9f4bc0e4e8267c65dc22bfbaa9500de904e1ab0896ad45af078aa7e592f40ce9": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Recommendation 46 Unchanged For patients with",
+      "sha256": "0044a605999be9fe9bbe46b3652e70ba80d26287cd92dc0a26ec61fb76b26941"
+    },
+    "study/78s/row/176a4fec131b948bf5c3@b322af519a1195d1c3fb3709ca670d8a9c60c830b42659f34b16b8b78e32c830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE IIb A",
+          "sha256": "68e9af34bf73283839ed8ff14e03074ac21ff5666d703fb04d8cd903d67ae230"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Recommendation 46 Unchanged For patients with",
+          "sha256": "0044a605999be9fe9bbe46b3652e70ba80d26287cd92dc0a26ec61fb76b26941"
+        }
+      ]
+    },
+    "study/78s/row/463c5b69d96e1370a093@01e7a80b293cc20a9947d9e38d940570b6b7f414f0ec491cc031df5c9d0e25a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Generally medical management is advised for",
+      "sha256": "d707a3d255121c3c6f220935751a2e81f18562a61721ad995901e5ae1fb37aa9"
+    },
+    "study/78s/row/463c5b69d96e1370a093@114c85bc86e65d1c64d18b9089be825e06bd5f18247463a2bc4a77dd3c70e9eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "In symptomatic patients with 50 to",
+      "sha256": "5bd574a3d84bf5170f3881970de472e7e4e5013b6b4115366c34006cd1ede002"
+    },
+    "study/78s/row/463c5b69d96e1370a093@50060683c541590f4c1ef648e2989eebddf5d176d16690d29277a07444261ab5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Intervention is recommended in symptomatic patients",
+      "sha256": "2420d8ea44f7d2c120d71a6e006ac459656447f06cf64fb3af63f3b36ea5b01d",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE IIb A",
+          "sha256": "68e9af34bf73283839ed8ff14e03074ac21ff5666d703fb04d8cd903d67ae230"
+        },
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Recommendation 46 Unchanged For patients with",
+          "sha256": "0044a605999be9fe9bbe46b3652e70ba80d26287cd92dc0a26ec61fb76b26941"
+        }
+      ]
+    },
+    "study/78s/row/463c5b69d96e1370a093@54fadf168bbe5cadf5761f26ee8a7f6e3c160b28310bd1445c05485ae2d6becf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "The benefit of operative carotid treatment",
+      "sha256": "f17c50b5ddf32c66feed2cf9b93613bfc440cbd8930dd6c2a5ce1d713cfad131"
+    },
+    "study/78s/row/463c5b69d96e1370a093@9f4bc0e4e8267c65dc22bfbaa9500de904e1ab0896ad45af078aa7e592f40ce9": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Recommendation 46 Unchanged For patients with",
+      "sha256": "0044a605999be9fe9bbe46b3652e70ba80d26287cd92dc0a26ec61fb76b26941"
+    },
+    "study/78s/sentence/4b4d3f1cbda49d5ef1f2@4b4d3f1cbda49d5ef1f22647e935e7fc5a0b9cc6d73f230d74a1b469e61c54b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Management Lifestyle modification The most important",
+      "sha256": "da986ac056aa0d96c1b4f2bf8c15fb74cba9a725e510387779617e7f3d2cff82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1211",
+          "firstSix": "Cilostazol has the most data supporting",
+          "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96"
+        }
+      ]
+    },
+    "study/78s/sentence/cb276ff6751fe3eed3a0@cb276ff6751fe3eed3a0d316115a417beb11da87f6e82c200ae14960fa9370d3": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 73",
+      "firstSix": "Class Level References III C Consensus",
+      "sha256": "3ccc3d9ed03551a57f13130517b0e8a7506cd08fcd8de5c17c7222eacf21b5d4"
+    },
+    "study/78s/sentence/e61452f9d7263e9d9a76@e61452f9d7263e9d9a76c6b0b48203ee07e4836445a6ea6482e0433990179633": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Multiple noninvasive imaging studies can assess",
+      "sha256": "c2330f7060633f50b2a0131ba2c47f9a35d65929b790a1c8611f23831a8c37c5",
+      "also": [
+        {
+          "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+          "locator": "PDF p. 45",
+          "firstSix": "Class Level References ToE IIb A",
+          "sha256": "68e9af34bf73283839ed8ff14e03074ac21ff5666d703fb04d8cd903d67ae230"
+        }
+      ]
+    },
+    "study/78s/sentence/edc13aee29b2d3f61a86@edc13aee29b2d3f61a865df6aa6b21baa88127d12a4bb3189d76229e548a6f0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "The need to ensure long-term survival",
+      "sha256": "33ca0c153a44c77329958e9b22905a59fbc82ca5fb787a5f05b8b552f14688ee"
+    },
+    "study/78s/sentence/f4a8e07683110809aefb@f4a8e07683110809aefb9b107acfdceb78202b40418b4c4f9c6b52e96102c1a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1213",
+      "firstSix": "Screening is not recommended for patients",
+      "sha256": "7251320e68d8dba1ff9b6043ce4f6b92c34247d25487e3163d33de77e9fcb0f9"
+    },
+    "study/90s/row/59e93839f2ea61a0f35d@323e126fa5a05f710abf3f32bc60ec9b113fa56f2e475b446b9392e6d6917305": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "TABLE 90-1 PSA SCREENING RECOMMENDATIONS IN",
+      "sha256": "fa48cf34b04e5c4850a0c3641f0ef0f26968053226931a167786b8a0f2449d35"
+    },
+    "study/90s/row/59e93839f2ea61a0f35d@34cdc78f82d8e9753468615fcc0278d41c969c51ce582220550be41b8eee791d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "Age 70 No PSA screening with",
+          "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d"
+        }
+      ]
+    },
+    "study/90s/row/59e93839f2ea61a0f35d@4429be1fb9cd1e664a8d6877e69fbe27a652f17b33845af1acde8594fb0c51ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "USPSTF 2018 Age 55 69 individualized",
+      "sha256": "d1dfe03b6084bb15ce79148b55ea2ef31df3c18a9810133d9ee50994091a92a4"
+    },
+    "study/90s/row/59e93839f2ea61a0f35d@a405f1702d107039359db72b2e7b4b015a4abb5e33a4d31bd8dc7d318c757253": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "Age 70 No PSA screening with",
+      "sha256": "27d81570ea06ae5111bc8f89b9f88a065032f2a56f7d9c4aaef3227f8747fa8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1411",
+          "firstSix": "The National Comprehensive Cancer Network NCCN",
+          "sha256": "d3cb437f738b532bc6955511bff0ea3d82c27ac29373f27bf88a6edadec21ce8"
+        },
+        {
+          "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "33 PROSTATE CANCER LIMITED UPDATE MARCH",
+          "sha256": "0464d10283cde7a2bc0a98563990774214f1dcf50cb7fc518ba8aefac2ddf707"
+        }
+      ]
+    },
+    "study/90s/sentence/219c8cf25eecedc242ae@219c8cf25eecedc242aeb554be7a02007d3b28c64d5fda027a715f513d63442f": {
+      "source": "guidelines/PubMed-30288918-Pinsky-2019-PLCO-prostate-extended-follow-up-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The median follow-up for mortality was",
+      "sha256": "db3bbef8cb30df345e30bb8283569166e9fcf4312e00b18a28d5719269232fda",
+      "also": [
+        {
+          "source": "guidelines/PubMed-30288918-Pinsky-2019-PLCO-prostate-extended-follow-up-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "There were 333 intervention and 352",
+          "sha256": "7088e99333ed689ba75f7cb02fa6ef0b4207a4a0724fc770e5a4141b8209df8e"
+        }
+      ]
+    },
+    "study/90s/sentence/97f3ad2fba6005b6fa2b@97f3ad2fba6005b6fa2b21ba77bdf5d3225a0495888a34f3573cdd44e2630c62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both the PCPT and REDUCE trials",
+      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
     },
     "study/99s/sentence/086b1fed316e14236634@086b1fed316e14236634f461e6e20c04aa965b8e22d6deb5c517176d558f7195": {
       "source": "Hazzard 8e",
@@ -630583,8 +630585,8 @@
       "change": "79a9805a7286120dfcb16dd80e3772ccbd57b067be0db4684c53a559f600d2cb"
     },
     "question/mcq-23789e6a7328c5cff1a43570": {
-      "issue": "lost-facts-2612/mcq-23789e6a7328c5cff1a43570",
-      "change": "044288ba2291739a9175dbe7a771cba3d56563e19e4e6974285381d7c1dc2455"
+      "issue": "unity-2712/mcq-23789e6a7328c5cff1a43570",
+      "change": "92bb773c35aaa1694e3f61c561372b0509ee07358d44e43e76b436a451766069"
     },
     "question/mcq-2378f82a36ba2d62b759b7b5": {
       "change": "64e22a2887cc78044c23232940c2d117b720867884bd43cd6ccf843692c5632e",
@@ -644643,8 +644645,8 @@
       "change": "603aebdbd1a42c63bd115fe579888e64d41462989e6ea1ebf5639c275fb63b5b"
     },
     "question/mcq-a4e3d6ba430e0534aff9d3e6": {
-      "issue": "t15-2712/s74/mcq-a4e3d6ba430e0534aff9d3e6",
-      "change": "12ce5b2d47e9ba7feb6caf204f2aae978261bcf32d901617edbf0ed7b53956fb"
+      "issue": "unity-2712/mcq-a4e3d6ba430e0534aff9d3e6",
+      "change": "b2f63cb9e69d64edd38224c714f50dbb011218f1927b970700df85f83e84ae58"
     },
     "question/mcq-a4f15d730720d308efa7a40e": {
       "issue": "explanation-contrast",
@@ -660275,8 +660277,8 @@
       "change": "04f056f133ee941cc4d545edf317f939130872717394341c52d274b06ff998f3"
     },
     "study/107s": {
-      "issue": "t16-2712/s107/107s",
-      "change": "c88071bbeed283c997c1805802f6c90df3e149f2a54e0859b7dbd7ddc190856c"
+      "issue": "unity-2712/107s",
+      "change": "908721de4acf9ae9e80d85569233345378e53dd8776beb618f40b87ccad11f40"
     },
     "study/108s": {
       "issue": "t16-2712/s108/108s",
@@ -660287,8 +660289,8 @@
       "change": "4646216a34f186f110ca3165b2d178e2350cb5135b72532d370b433ef7cace48"
     },
     "study/11s": {
-      "issue": "t16-2712/s11/11s",
-      "change": "e0093443cd9c5710b868785debcb9a7924ad095489fedb5992ae382419c810de"
+      "issue": "unity-2712/11s",
+      "change": "d568892a9e97cfa277bdafa8dc7c17ef33f8b47ccfe7f4db0dd9aaba6cda64c2"
     },
     "study/12s": {
       "issue": "lost-facts-2612/12s",
@@ -660443,8 +660445,8 @@
       "change": "7bb102694575d0502ef1e819e58c42514bb9dc0a1f907565b0b0ede0cdd299b7"
     },
     "study/47s": {
-      "issue": "t1-2612/s47/47s",
-      "change": "690c8c3d7d7d23dc0d80e5ff179338b58128a43ecf83923aa511ba7c7d10eccb"
+      "issue": "unity-2712/47s",
+      "change": "37783f4e5e2007c4f9c61805ef673cbae2f9e85d28cf2f5375ebf4e357252a57"
     },
     "study/48s": {
       "issue": "revision-2612/r13/48s",
@@ -660467,8 +660469,8 @@
       "change": "890450b85781e07c5e4c73e46bddc507c8d3624785ad58a71c1a1d30ea33b0e0"
     },
     "study/52s": {
-      "issue": "t12-2712/s52/52s",
-      "change": "818a639133963681f6b62f0119318c40edbcc6c7115617287587ccde28640991"
+      "issue": "unity-2712/52s",
+      "change": "2bacdff6d048a0c320945ddaf5831f35481cda22936296b338d1ebc8591b2393"
     },
     "study/53s": {
       "issue": "t3-2612/s53/53s",
@@ -660579,8 +660581,8 @@
       "change": "ec11624595ac62003202bf279b255d5e8c934e89a92d96c6b080b9d7ad4d6cf7"
     },
     "study/78s": {
-      "issue": "t16-2712/s78/78s",
-      "change": "c54906dd1de0bcaa93dea934f02bba9a32fac6d153036dcfbee17d5fcdbc6a7e"
+      "issue": "unity-2712/78s",
+      "change": "e4208e89ba725a73a49d81883b9400fe62d38742a652bb135a9675d08980a85e"
     },
     "study/79s": {
       "issue": "t13-2712/s79/79s",
@@ -660635,8 +660637,8 @@
       "change": "b45e6eed68f56d6c78265e95910077176871db86aa1f9c0ece22b763b9b21b05"
     },
     "study/90s": {
-      "issue": "t16-2712/s90/90s",
-      "change": "8a604988b936feb5eedcb5f805783dcc04e57645bb1090039a94375b98678878"
+      "issue": "unity-2712/90s",
+      "change": "beec1ae7cc0722664cdd33e3f004689570117c3022fb2ead3f45448d71bce5e8"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",

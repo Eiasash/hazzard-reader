@@ -8336,7 +8336,7 @@
     "study-target": [
       "78s",
       "full",
-      "before a coronary bypass"
+      "before coronary bypass consider carotid duplex if he is over 70"
     ]
   },
   "mcq-e2cbf8f48ee04b221662a825": {
@@ -17295,8 +17295,8 @@
   "mcq-e2f476b23df1d76c68961d12": {
     "study-target": [
       "107s",
-      "revision",
-      "all of these make lasting pain more likely except one"
+      "full",
+      "the place on the chest intercostal nerve no"
     ]
   },
   "mcq-79f5aabcf9100a6621351cea": {
@@ -24219,7 +24219,7 @@
     "study-target": [
       "78s",
       "full",
-      "operate within 14 days of the symptoms"
+      "after a tia or a nondisabling stroke aim for endarterectomy within 14 days"
     ]
   },
   "mcq-7b7a470a6281026e784dd2dd": {
@@ -24268,7 +24268,7 @@
     "study-target": [
       "78s",
       "full",
-      "if he has not he gets drugs only"
+      "hazzard looks for about 5 years of expected survival when weighing a carotid procedure"
     ]
   },
   "mcq-932bba73465f214a3238ea0f": {
@@ -27677,6 +27677,14 @@
       "full",
       "give a drug when the density is low",
       "broke a wrist"
+    ]
+  },
+  "mcq-ccd2711cf256f7a096138cdb": {
+    "study-target": [
+      "96s",
+      "full",
+      "ultrasound again in 1 week",
+      "likely"
     ]
   }
 }
