@@ -16781,7 +16781,7 @@
       },
       {
         "title": "Secondary hypertension workup",
-        "mnemonic": "A sudden diastolic rise points to the renal arteries.",
+        "mnemonic": "Mainly diastolic pressure, above all a sudden one, points to the renal arteries.",
         "page": "1222–1223",
         "groups": [
           {
@@ -16882,7 +16882,7 @@
             "items": [
               "At 68 with pressures around 135/85: weight loss, exercise and a low-salt diet, without drugs. Asked in 2023.",
               "Weight loss, aerobic exercise, and lower sodium or alcohol each roughly equal one drug (few trials were solely in older adults).",
-              "In the TONE trial, losing 4 kg and 40 mmol/day sodium cut drug restart 30%."
+              "In the TONE trial, losing 4 kg or 40 mmol/day sodium cut drug restart 30%."
             ]
           }
         ],
@@ -16938,7 +16938,7 @@
           {
             "title": "",
             "items": [
-              "After a myocardial infarction, the drug to choose is an ACE inhibitor. Asked in 2022.",
+              "After a myocardial infarction, the credited drug is an ACE inhibitor. Asked in 2022.",
               "Thiazides cut systolic pressure best and improve bone density. Low potassium, high uric acid and impaired glucose tolerance are uncommon at low doses.",
               "Hazzard prefers longer-acting chlorthalidone. A later trial found no fewer events than with hydrochlorothiazide, and more hypokalemia."
             ]
@@ -17010,7 +17010,7 @@
       },
       {
         "title": "Israeli hypertension guidelines",
-        "mnemonic": "Go by function, not by age: the independent old are treated like the young old.",
+        "mnemonic": "Go by function, not only by age: the independent old are treated like the young old.",
         "groups": [
           {
             "title": "",
