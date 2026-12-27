@@ -29,7 +29,9 @@
 
 **Examine every old patient,** whatever he came for: up to 60% have a neurologic symptom or sign.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p140">140</a>, <a href="?chapter=9#p142">142–148</a>; <a href="?chapter=9#book-table-9-1">Table 9-1</a>.</p>
+**A sudden, worst headache with a stiff neck** may be a subarachnoid hemorrhage or a reversible cerebral vasoconstriction. A long-standing headache with no red flag is probably benign.
+
+<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard p. 135</a>; <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p140">140</a>, <a href="?chapter=9#p142">142–148</a>; <a href="?chapter=9#book-table-9-1">Table 9-1</a>.</p>
 
 ## Is he awake
 
@@ -50,11 +52,16 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 **Delirium or dementia? Ask when it began.** Delirium starts suddenly and goes up and down. He cannot pay attention, and it is often worse at night. In dementia he is clear and still cannot remember. More: <a href="?chapter=58s&amp;focus=full">Delirium</a>.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
+Up to 20% of patients in hospital get a delirium. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
+
+<p class="section-sources">Sources: <a href="?chapter=9#p149">Hazzard p. 149</a>; <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
 
 ## He does not speak, or speaks wrongly
 
 **Ask three things: does his speech flow, does he understand, can he repeat a sentence?** You need all three. Beside Broca aphasia, repetition tells you the transcortical motor one, flow tells you conduction aphasia, and understanding tells you global aphasia.
+
+- **It flows (fluent):** normal or much speech that says little. He puts wrong sounds or wrong words (paraphasias) and is hardly aware of it.
+- **It does not flow (nonfluent):** few words, with effort, and without grammar. He knows it and is frustrated. He may still swear fluently and sing songs he knows well.
 
 **Exam:** after a stroke in the left watershed zone she understands and repeats long sentences exactly, but hardly starts to speak herself. That is **transcortical motor aphasia**. In Broca aphasia she could not repeat.
 
@@ -93,7 +100,11 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 **He cannot write, calculate, name his fingers or tell right from left,** and has no aphasia: Gerstmann syndrome, from the left angular gyrus.
 
-**Language is lost slowly over years, without a stroke:** primary progressive aphasia. More: <a href="?chapter=57s&amp;focus=full">Cognitive Changes</a>.
+**To test his understanding,** go from one simple command to a hard question: "If a lion is killed by a tiger, which animal is dead?"
+
+**Visual agnosia:** he cannot name or recognize what he sees.
+
+**Language is lost slowly over years, without a stroke:** primary progressive aphasia. In the nonfluent kind grammar and names go, from the left frontal lobe. In semantic dementia he loses what words, objects and people mean, from the left temporal lobe. More: <a href="?chapter=57s&amp;focus=full">Cognitive Changes</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137–140</a>; <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 187, 202.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6885558109e8e77f5cee7a87,mcq-2784f21c9ce37ffb19273f5d,mcq-f8e2b002ef51e8ed9620074a,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9">Asked 5x · 2026, 2024, 2023, 2022</a></p>
@@ -120,6 +131,8 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 **Ask the family.** On the AD8 they answer 8 questions about change. **Two changes are enough** for formal testing, even if he names enough animals. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia.
 
+The Quick Dementia Rating System (QDRS) and the IQCODE also ask the family.
+
 **Cognitive screening tools, administration times, and key biases**
 
 | Screening tool | Time | Key features and biases |
@@ -130,7 +143,11 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 A MoCA score of 26 or more is normal, and 18–25 is mild impairment<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. In Israel, a person who notices cognitive decline should start with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p139">Hazzard pp. 139–141</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 3380; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026).</p>
+The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairment. Highly educated patients may pass it although they are ill.
+
+**Two more short tests.** The Memory Impairment Screen takes 4 minutes and tests only memory. The GPCOG takes 2 to 5 minutes with the patient and 1 to 3 with the family. How well each one finds dementia: [cognitive tests side by side](?chapter=8s&focus=full).
+
+<p class="section-sources">Sources: <a href="?chapter=9#p139">Hazzard pp. 139–141</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 3380; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026).; Stroke Rehabilitation Clinician Handbook, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-969d468917902ea022b54f50">Asked 1x · 2026</a></p>
 
 ## He sees things that are not there
@@ -148,7 +165,11 @@ A MoCA score of 26 or more is normal, and 18–25 is mild impairment<span class=
 | Taste or smell | A seizure, a tumor of the inner temporal lobe, or a psychiatric disease |
 | Something touches or crawls on the skin. | A drug, withdrawal, or a psychiatric disease |
 
+Epilepsy, narcolepsy and migraine can bring visions too.
+
 Before reassuring a patient with suspected Charles Bonnet syndrome, consider delirium, neurodegenerative disease, drug effects and focal brain lesions<span class="study-source-link"> (Dinarvand et al., 2026)</span>. Then explain the condition, treat reversible visual impairment and offer vision rehabilitation; drugs are only for exceptional, severe distress after specialist assessment<span class="study-source-link"> (Dinarvand et al., 2026)</span>.
+
+Of all eye patients 10.2% have a Charles Bonnet syndrome.
 
 **Common delusions:** somebody follows him or steals from him, the spouse is unfaithful, strangers live in the house. In the Capgras syndrome he believes that a double has taken the place of somebody he knows. They are common in Alzheimer disease and in dementia with Lewy bodies.
 
@@ -156,7 +177,7 @@ Before reassuring a patient with suspected Charles Bonnet syndrome, consider del
 
 **Does he know that he is ill?** In Alzheimer disease mostly not. In vascular dementia and with Lewy bodies he is often worried himself. After damage to the right parietal lobe he denies that his left side is weak.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148</a>; Dinarvand et al., Diseases 2026. More: <a href="?chapter=61s&amp;focus=full">Parkinson Disease</a> on the criteria of dementia with Lewy bodies.</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148</a>; Dinarvand et al., Diseases 2026. More: <a href="?chapter=61s&amp;focus=full">Parkinson Disease</a> on the criteria of dementia with Lewy bodies.; Christoph et al., Charles Bonnet meta-analysis, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b636980ea067e5dc8b2d57c5">Asked 1x · 2025</a></p>
 
 ## His character has changed
@@ -175,7 +196,11 @@ Before reassuring a patient with suspected Charles Bonnet syndrome, consider del
 
 **Depression** is the most frequent mood disorder in old age. Look for a cause: a stroke, Parkinson disease, a slow thyroid, and drugs such as beta-blockers, reserpine and clonidine. Euphoria is rarer and points to the frontal lobe or to mania.
 
+Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives and their withdrawal, epilepsy, multiple sclerosis, Alzheimer disease, frontotemporal dementia and dementia with Lewy bodies.
+
 **His mood swings within minutes between anger, tears and joy:** pseudobulbar palsy, frontotemporal dementia or bipolar disorder.
+
+**Neglected clothes** fit dementia, delirium, frontal lobe disease, schizophrenia or a depression with psychosis. **Loud, showy ones** fit mania or frontal lobe disease.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>, <a href="?chapter=9#p142">142</a>; <a href="?chapter=9#book-table-9-2">Table 9-2</a>.</p>
 
@@ -195,6 +220,8 @@ Before reassuring a patient with suspected Charles Bonnet syndrome, consider del
 
 **Bell palsy** is the one without a known cause. First exclude zoster (look into the ear), Lyme disease (it can take both sides), Guillain-Barré syndrome, sarcoidosis, a tumor and a head injury.
 
+Pregnancy, acute intermittent porphyria and lead poisoning are on the book's list too. Bell palsy is worst within 48 hours.
+
 Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Use artificial tears and night eyelid taping to protect the cornea. Trials show no added benefit from antivirals, but give one if vesicles appear in the ear canal or palate.
 
 **A smooth forehead does not clear the brain when anything else is wrong.** If that eye does not turn out, or an arm or leg is weak or numb, think of a stroke in the pons.
@@ -202,6 +229,10 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 **The corneal reflex tests two nerves.** Touch the ill side: if neither eye blinks, he does not feel it (trigeminal nerve). If only one eye never closes, whichever side you touch, that facial nerve is weak.
 
 **Deaf in one ear, unsteady, and a weak corneal reflex on the same side:** a tumor in the cerebellopontine angle.
+
+**How well does he see?** Let him read a Snellen chart, or a near card at reading distance (14 inches), with his glasses on. Without them, a pinhole partly corrects the error.
+
+**Then the fields:** test each eye alone, with your fingers from the side. After that move your fingers on both sides at once: who neglects one side misses it only then.
 
 **The pupils**
 
@@ -211,12 +242,20 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 | **One is large, does not react,** and the lid hangs | **Pressure on the third nerve,** for example from an aneurysm. Image him now. |
 | **Light in one eye moves no pupil, light in the other moves both** | The optic nerve of the first eye |
 | **Small, they answer to near but not to light** | Syphilis (Argyll Robertson) |
-| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs |
-| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure |
+| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
+| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also antihistamines, LSD, and Parinaud syndrome (a lesion of the dorsal midbrain) |
 
 **Exam:** the book lists meperidine (pethidine) with the drugs that make the pupils large. **Now:** its label says small. Large pupils in an overdose may mean that he lacks oxygen<span class="study-source-link"> (Demerol label)</span>.
 
 **One eye does not turn out:** a sixth nerve palsy alone can mean pressure in the skull. **The same half is gone in both eyes,** for example the left half in each (homonymous): the lesion is behind the optic chiasm. If the outer half is gone in each eye, something presses on the chiasm itself.
+
+**Three nerves move the eye:**
+
+- the sixth (abducens) turns it out: the lateral rectus
+- the fourth (trochlear) moves the superior oblique
+- the third (oculomotor) moves all the others
+
+**A hanging lid** can also come from a muscle: myasthenia gravis, oculopharyngeal or myotonic dystrophy, polymyositis, a slow thyroid. Diabetes and vasculitis can cause it too.
 
 **Nystagmus types and their typical localization or causes**
 
@@ -249,6 +288,11 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **The tongue points to its weak side.** If it is also thin and twitches, the nerve on that side is ill. **Hoarse and choking:** the vagus nerve. A weaker gag reflex alone is age.
 
+**Short stabs of pain:**
+
+- in the face, set off by a touch: trigeminal neuralgia
+- in the throat or tonsils, set off by hot or cold food: glossopharyngeal neuralgia
+
 <p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; <a href="?chapter=9#book-table-9-5">Table 9-5</a>, <a href="?chapter=9#book-table-9-6">Table 9-6</a>, <a href="?chapter=9#book-table-9-10">Table 9-10</a>; Harrison 22e, pp. 168, 3380, 3554–3555; Demerol prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2424f3d42a504ae0a13087cd,mcq-ff32d387904a513e1d0cd5a1">Asked 2x · 2024</a></p>
 
@@ -257,6 +301,10 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 **Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
 
 With asthma or a slow pulse she gets **primidone** instead. A mild tremor needs no drug.
+
+About half of the patients have relatives with it.
+
+**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
 
 **When does it shake**
 
@@ -313,6 +361,8 @@ With asthma or a slow pulse she gets **primidone** instead. A mild tremor needs 
 
 **A mild weakness** shows when he holds both arms out with the palms up: the weak one turns and sinks. Test single muscles, such as the thumb, not the grip.
 
+**Two kinds of stiffness.** Spastic muscles resist more when you move them fast: a lesion of the pyramidal tract. Rigid ones resist the same at every angle, like a cogwheel: Parkinson disease.
+
 **Hidden stiffness:** turn his wrist while he "washes a window" with the other hand. Resistance that appears now is the rigidity of Parkinson disease. **He fights every movement** (gegenhalten): advanced brain disease.
 
 **Weak only when you look** (Hoover test): he cannot press the weak heel down when asked. When he lifts the other leg against your hand, it presses down by itself. That is a functional weakness.
@@ -347,6 +397,8 @@ With asthma or a slow pulse she gets **primidone** instead. A mild tremor needs 
 
 **The Romberg test asks the same:** he stands with open eyes and falls when he closes them. The feeling of position is lost, from the nerves or from the back of the spinal cord. If he falls with open eyes too, think of the cerebellum.
 
+Test vibration with the 128 Hz fork. Vibration and position run in thick fibers and the back of the spinal cord, pain and temperature in thin fibers.
+
 **What you see, and what it is**
 
 | His gait | Think of |
@@ -358,19 +410,25 @@ With asthma or a slow pulse she gets **primidone** instead. A mild tremor needs 
 | The feet are nailed to the floor. He also has dementia and loses urine. | **Normal pressure hydrocephalus** |
 | Slow and careful, with a face of pain | A painful joint |
 | Bent forward, with pain in the back | Lumbar stenosis |
-| He pushes himself up with his arms, from the chair and on the stairs. | Muscle disease, myasthenia gravis |
+| He pushes himself up with his arms, from the chair and on the stairs. This is the Gowers sign. | Muscle disease, myasthenia gravis |
 
 **He lurches wildly but does not fall:** psychosis or malingering (astasia-abasia).
 
 **Pull him backwards by the shoulders,** and stand ready to catch him. One or two steps back are normal.
 
+Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
+
 **The cerebellum** misses the target, and quick turns of the hand become irregular. The muscles are soft and the speech is slurred.
+
+The words for it are **dysmetria** (he misses the target) and **dysdiadochokinesia** (irregular quick turns).
 
 **He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
 
+Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
+
 **Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p146">Hazzard pp. 146–148</a>; <a href="?chapter=9#book-table-9-12">Table 9-12</a>; Harrison 22e, p. 3613.</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>; <a href="?chapter=9#p146">Hazzard pp. 146–148</a>; <a href="?chapter=9#book-table-9-12">Table 9-12</a>; Harrison 22e, p. 3613.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
 
 ## Book quirks

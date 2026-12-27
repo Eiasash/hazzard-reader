@@ -286674,26 +286674,6 @@
         }
       ]
     },
-    "study/103s/row/0e6039bf649ddb84da8b@de8c6f6a43feb621862e28162a70c9c7d3d20bbd80ef023a00e5367e92b0cc72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1659",
-      "firstSix": "MTrPs that occur in the upper",
-      "sha256": "1c228bafd7013f08055eedf382bff9963e1ab28e7548f53f55d7778de4fc4702",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1659",
-          "firstSix": "Sometimes this pain may radiate to",
-          "sha256": "cfb9ab2b6b0ac59308f3f9742bbea87b87b94657db07b7e4ce65fd2ec2ab9929"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1659",
-          "firstSix": "Patients with trapezius MPS typically do",
-          "sha256": "2ae9062f985e85aa9875dd2ed5272a3879211f4363d2908280f5cf4d5f8f97da"
-        }
-      ]
-    },
     "study/103s/row/0e684a974b50b589823c@069ebde3ad365eb2684f012efe617e4791627713afc3fc33e1eacf12a4b1aa30": {
       "source": "Hazzard 8e",
       "locator": "p. 1659",
@@ -287682,32 +287662,6 @@
       "firstSix": "Sleep hygiene education may be helpful",
       "sha256": "7a930cc8dd5013f18d272ea279a10a51108c5815e29d92c5b928632c81a12df4"
     },
-    "study/103s/row/b8824c3286f0e50900b0@a8bc573bb32e2a80bbd38f8cb1264002cd09f5c9b3ef50838b5d4b2d1c42f881": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1658",
-      "firstSix": "Typically cervicogenic headaches are unilateral in",
-      "sha256": "87a7c480c6d2c20d066d64ceb03cc054e2d4f17ef6f14319c4b50aa733aa6d3f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1658",
-          "firstSix": "While cervicogenic headaches lack the pulsating",
-          "sha256": "cfbcdf9668d2da2590988ff80e1e2a5bfec462ec858c79928c8178a907c50f63"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1658",
-          "firstSix": "Cervicogenic Headache Cervicogenic headaches are characterized",
-          "sha256": "23c3a84e5d3bfadec8ab43121e36699177e96903952c81a89c5e32a083bd98ad"
-        }
-      ]
-    },
-    "study/103s/row/b8824c3286f0e50900b0@e200e2e1ade9973a7a6e470b6e74ab53009544b4a3c825d55d8554a9700909e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1658",
-      "firstSix": "Triggers include specific neck postures and",
-      "sha256": "40852f87d18ee7bdcb369cf24ad45a70c076babc264d1c6f29e6465f9be151e4"
-    },
     "study/103s/row/b8990f68230f2dc79f29@1588842962d64630b59b0b1cda9e342334a96459d8bf3d38aaeda1bed1f410cf": {
       "source": "Hazzard 8e",
       "locator": "p. 1645",
@@ -288009,32 +287963,6 @@
       "locator": "p. 1646",
       "firstSix": "Pain 11/18 tender points on exam",
       "sha256": "5d22cc1ce2a3f8ea5e2df8955e0aa75c570432e13ed551fa55ec69b4f31e61de"
-    },
-    "study/103s/row/f61c6764fd7cd022eb87@4e9253f33e23b3b4b8d085de5e3983edef7987afefee2a8af26ff845f942b080": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1661",
-      "firstSix": "Other disorders that should be considered",
-      "sha256": "9cc2851ef0e2ed2f052c82105b6e7f99bcb4515f6638a1d9cf2b33eb5967d987"
-    },
-    "study/103s/row/f61c6764fd7cd022eb87@50774b08ebe9e1be221b9c3202709dbab766edd9c74bbe42edb5941a91085aaa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1661",
-      "firstSix": "Patients with TFL MPS experience pain",
-      "sha256": "adb9c3c0996e888dda82f72b5a5f83aa071566dda92a6fde3e38d56c311209ef",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1661",
-          "firstSix": "The pattern of pain radiation is",
-          "sha256": "42e574b97335fe6b7499860fec246af0040ac0bea9a5814001ae940871f107e4"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1661",
-          "firstSix": "Physical examination may reveal restricted hip",
-          "sha256": "6c41044fa54cd76639725f7ac5026997ceaf36284606a6abf18d5a7826828a6c"
-        }
-      ]
     },
     "study/103s/sentence/005a29dd483e2b6b19f4@005a29dd483e2b6b19f4cd4511ffb92795d1f411c4529720a1dc9d2f27346543": {
       "source": "Hazzard 8e",
@@ -588256,26 +588184,6 @@
         }
       ]
     },
-    "study/90s/row/a6ff9c89f3b1ee40a26b@801a1f44b7f6df0c03d2ce64982a47229f1ca5c946ce38591bb0872e3aaf5299": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
-    },
     "study/90s/row/8519d33ed118f9282e38@abe7b50f4cab784dfadf2c1284572fe84edf398941767d0068a665c7aeb8360d": {
       "source": "Hazzard 8e",
       "locator": "p. 1414",
@@ -588333,26 +588241,6 @@
           "locator": "section: RESULTS",
           "firstSix": "Among these studies patients with active",
           "sha256": "0fbf2cc17888cc5f1ac4be9e38bff9d7941fcec75ae62c7c1e7c56e58d3564db"
-        }
-      ]
-    },
-    "study/90s/row/a6ff9c89f3b1ee40a26b@bd98a64474fa5f09167f995e7dea2a3546bafb65f3707efb0b78d4064b15c39a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
         }
       ]
     },
@@ -589226,26 +589114,6 @@
       "firstSix": "Orchiectomy surgical castration is an underused",
       "sha256": "9872c9ad7496b58e0b648d74d936a05e6c918d583c2bf89bd334b48de89080c8"
     },
-    "study/90s/row/a6ff9c89f3b1ee40a26b@6ca40cc0e1cdff987bd01cfc1c37d4235dfb490159a9ce883729fdbf0b480a5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
-    },
     "study/90s/row/7fc59d7191eb832265fd@7fc59d7191eb832265fd8f73fcdf4956d4c922788f38fa54f8a835048e68dcc4": {
       "source": "Hazzard 8e",
       "locator": "p. 1417",
@@ -589815,20 +589683,6 @@
       "locator": "p. 1417",
       "firstSix": "Seizures were observed in approximately 1",
       "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-    },
-    "study/90s/row/bbd368e717ec1febda54@bbd368e717ec1febda547bc070681dd83b073b9234fd8f8119515513f2b7419e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Sipuleucel-T Sipuleucel-T was the first active",
-      "sha256": "c9ac2af75d4864243f6673abb05f94e2e23f30659a7c7ce36c81106655432006",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1418",
-          "firstSix": "However no PSA decline was observed",
-          "sha256": "7253c2f689b540151fae7b232eb09bbdb7d3d309a6c080d02dc816e7a0d804a1"
-        }
-      ]
     },
     "study/90s/sentence/d29589e495bbf537c565@d29589e495bbf537c5658ca8d92d84f5a90a6f0f0d9af98f722a2f0895eae95c": {
       "source": "Hazzard 8e",
@@ -590591,26 +590445,6 @@
       "locator": "p. 1414",
       "firstSix": "Watchful Waiting The concept of observation",
       "sha256": "bf1b332c489a071449d1acb4b6b79623541b5343fcf6423399a31a0c7c9807ef"
-    },
-    "study/90s/row/a6ff9c89f3b1ee40a26b@33387ddbf3978d8c6bbbfa3cf4d353c0d5024009acc4f993f60f7aa6063d6c4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Its ability to inhibit androgen synthesis",
-      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Seizures were observed in approximately 1",
-          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1417",
-          "firstSix": "Less common side effects are LFT",
-          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
-        }
-      ]
     },
     "study/107s/sentence/5d06d2c318dc3ce011aa@5d06d2c318dc3ce011aa038be95731f522b18e8920f4e9699c91a1a980dcfda5": {
       "source": "Hazzard 8e",
@@ -601038,18 +600872,6 @@
         }
       ]
     },
-    "study/9s/row/851c43734262f9dbd38d@851c43734262f9dbd38d05a8c045dd6fc2edcfad8f20e66afb1ec9106fd3721e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
-    },
-    "study/9s/row/47553cadead7acee42b4@47553cadead7acee42b41ccd5e2901c49d4cdfb76742b525ef80ae1b8ab3feab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
-    },
     "question/mcq-09886a43017d5796064860e1/option/3@6611e3b090f167accf720a936549e59492993d18141305da5409001327bec76a": {
       "source": "Hazzard 8e",
       "locator": "p. 879",
@@ -601907,12 +601729,6 @@
           "sha256": "12629ebe46907519f620abf71e3101b92bb14737846ca779cb5dce7cac450213"
         }
       ]
-    },
-    "study/9s/row/022dcd8a3d281226c7a6@de077131166bda3547fc58b6df6facf8fabe1c4f1fc48dc050f12ee2f19bbf65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
-      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
     },
     "question/mcq-fbb65e87d527581315d89dd7/option/3@cc4c25177ec19571c44b758f98e7ac81757fcd25d3ce7c8e28825e535c4c040f": {
       "source": "Hazzard 8e",
@@ -604171,12 +603987,6 @@
       "locator": "p. 146",
       "firstSix": "Distal weakness is most indicative of",
       "sha256": "5beec64c03dd0796dfcbf666a5731539cf0a9ade89885104e49809bb03ce9ae8"
-    },
-    "study/9s/row/022dcd8a3d281226c7a6@bd2c70c247107e55f01fa9d8e78fac4f461d7def2569b661610ec6d783038b71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
-      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
     },
     "study/9s/row/5543dc6cf6010b9db4bb@72fae2433adb3fc3d0735fda696d30f5bf48537211ed2627ddba0627bb07df18": {
       "source": "Harrison 22e",
@@ -632301,6 +632111,1500 @@
           "locator": "section: information_for_patients",
           "firstSix": "17.5 Neuromuscular Toxicity Patients should be",
           "sha256": "4a2b6c409f69133a2449f4303d4b56b1a6ff2a8fd19456ab944754dffd67fd7c"
+        }
+      ]
+    },
+    "study/11s/sentence/cc6b75bcc399d8a8435d@cc6b75bcc399d8a8435d39682b3c6337f9c5de8e4f83b0d6249c895b9f513d02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Older adults can be counseled on",
+      "sha256": "90b502defb96c007317e348da568bfbd86cb26acdd2812914d0ffbaf4b1bd79c"
+    },
+    "study/9s/sentence/f6ef00676a0c9705ab19@f6ef00676a0c9705ab191d942c8a010260f6cd5e776ca034fb55efe1bba52cf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
+      "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
+    },
+    "study/9s/sentence/d2e7522f9654e39f95be@d2e7522f9654e39f95bef662eb83d51a5de3362f633bf72386b886494fb3a2fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 135",
+      "firstSix": "For instance a thunderclap severe headache",
+      "sha256": "d427cb37ad198e36e3ea161ef4f0f5cd96ee317aa6c472da1155cfd618639d59"
+    },
+    "study/11s/sentence/992742a83f3ebcf368f0@992742a83f3ebcf368f0a7665439ceb3b6690afdada94a4a4ecb457812c25bbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Patient Health Questionnaire 2-item or 9-item",
+      "sha256": "fe92e1e20d99350ec7774f73e1044917337873b4ebcd5f6a0a8ad8351dcf9aaf"
+    },
+    "study/90s/sentence/cdae2556a2bc14ad7246@cdae2556a2bc14ad7246bc1393b9e75e717b2df431ffa1844e3eaf6e56739279": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "PSA velocity prior to diagnosis may",
+      "sha256": "e985f52a812d36ed589eef738bde2ad823bad3b7a51a5ee64de67a7d7eb0cd4b"
+    },
+    "study/9s/sentence/0131f197bd6cf3fcc52b@0131f197bd6cf3fcc52bd72e4aa85816c94c4e15731d3e107137f8a37eab6c5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 135",
+      "firstSix": "For instance a thunderclap severe headache",
+      "sha256": "d427cb37ad198e36e3ea161ef4f0f5cd96ee317aa6c472da1155cfd618639d59"
+    },
+    "study/90s/row/50a8d6bba88c3efbd38e@801a1f44b7f6df0c03d2ce64982a47229f1ca5c946ce38591bb0872e3aaf5299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/9s/sentence/9746b300db6747aefeca@9746b300db6747aefeca076dcd5449a138515f8ce3eda606d971e58eb8ce206d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3509",
+      "firstSix": "Approximately 50 of ET patients have",
+      "sha256": "eeb29dc9c026e6d11e0bf1e5fd3ac0eb1934b21924d7255e8149ff3fdc702640"
+    },
+    "study/90s/sentence/ac973b0c14f9dd16cd89@ac973b0c14f9dd16cd893a65ccc0f0cf0c04ee13cdcffa1025ef6a159b314668": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "More than half of prostate cancer",
+      "sha256": "5a102d2b0df907794b41999c8b7c1de005ba3579576e927fffd796cf9edffb95"
+    },
+    "study/11s/sentence/73646200aa765c4aee1d@73646200aa765c4aee1d8a871a8d229e6c4902bfcca637ac06ff75c1dee5dbba": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Postherpetic neuralgia commonly defined as persistent",
+      "sha256": "0a94dc3c3a4c009a45949cf2572f7c2165db262d7d3f1892c954f06d681a264b"
+    },
+    "study/90s/sentence/5018b93b642f04703ae3@5018b93b642f04703ae37405b336dc9c8b5961e0ab6e81c3dd671148b9b9800c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients whose PSA levels do not",
+      "sha256": "7c081036d939d0bf6c0f935c99771cc8a2deccf94fef8433da73f417323269b5"
+    },
+    "study/9s/sentence/cebf54a6aa5c7343338f@cebf54a6aa5c7343338fc945111b667c0a7bbccbf0c0ca591ddab18edde09014": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "After testing each eye individually both",
+      "sha256": "f250f7ba4306ab6210ee0dbc6bb73e4a23d7257cb948131fe9c42e945c090740"
+    },
+    "study/90s/sentence/f77e4bed2597ee2d8a4b@f77e4bed2597ee2d8a4b0250fdbf29fc48cd686e6d750721efe18df613c4fada": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "In biopsy-naïve patients the addition of",
+      "sha256": "3d3ec1b7b6e2ab1bf398c15e735ff1a00f6398110ba825303c161d667207ea57"
+    },
+    "study/90s/row/385db6c6f0b73b8e097b@7621ac565f9717077c176337ad190b43edb5c96653f9cd8766a305389b253dc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "TABLE 90-2 GUIDELINES FOR STAGING IMAGING",
+      "sha256": "cd27445a6a05b3917165f5f373367578256866d9be13ec1bd8d81b5781c55dae"
+    },
+    "study/90s/sentence/ad00b960d3e04496e980@ad00b960d3e04496e98084b8551fdbdbdabe613753c9106add4313665fa2b667": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Almost 50 of patients with biopsy",
+      "sha256": "d95386a7c9fa1319344cd35fea07228067308ba3edae3fae0c1bb63b77ec20c3"
+    },
+    "study/90s/row/50a8d6bba88c3efbd38e@bd98a64474fa5f09167f995e7dea2a3546bafb65f3707efb0b78d4064b15c39a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/103s/sentence/5a459f3c4c574ac1b6e1@5a459f3c4c574ac1b6e14c6c57646b8333ee854771829a98e2bb2509ec0d2b5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1654",
+      "firstSix": "The neurogenic hypothesis accounts for the",
+      "sha256": "e64d8063a73a797ef2fcbba5dafe59ae8ade48318808c9bf2c0c2bdc01b2b674"
+    },
+    "study/11s/sentence/1864a31fe8c5c0307d6a@1864a31fe8c5c0307d6a04a6dabbbc912de9ca009f3a1b4dca65880ba9b912cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Current national guidelines suggest at least",
+      "sha256": "bacab8406373bbebeb99d42184eb3370c93ce065428541f19ef247c85af784b7"
+    },
+    "study/11s/sentence/065aa2ad6daf8da0119c@065aa2ad6daf8da0119c4672eea43fa5b01fff95d0f7cbd5d77f0dcd59c59639": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Strategies suggested to enhance self-efficacy such",
+      "sha256": "df53c98cb74eeaa45f7d98c3ff042c66c7100939722c5ba2ebeb83bb2de8ce7a"
+    },
+    "study/11s/sentence/6906562bd7584f4d0a3e@6906562bd7584f4d0a3e21963a9a5c327b3d0c809334f7c0c39fea534bb212b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Social connection Abbreviated Berkman-Syme social network",
+      "sha256": "28b43ec4ae213d96d23eba42e2b57a21e6e3ac50dd14bf9ea94a76fcd198e645"
+    },
+    "study/11s/sentence/253f4308f512a2f53745@253f4308f512a2f537455476a47691873d9a3f2c8f429517fe24a2933791d970": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Potential harms False positives are common",
+      "sha256": "0bd172c398424d426e4b33e3e430e4a14dd7ebd48ac9e4bd5c19c11deb1f40e8"
+    },
+    "study/11s/sentence/717223dcbc937c1f35a2@717223dcbc937c1f35a2d78ccca5a60ab8de09f9ae7c7b92c613b3ba5fb4260f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP also recommends pneumococcal vaccination",
+      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657"
+    },
+    "study/9s/sentence/340e688085c35ec79b7a@340e688085c35ec79b7a92b820000fc06e05e95ed407e06d41968a63768befea": {
+      "source": "Harrison 22e",
+      "locator": "p. 3554",
+      "firstSix": "Clinical Manifestations The onset of Bell's",
+      "sha256": "1fe81432745cd49b665560815582b74f5ac3601407236eddfd9ab039ce1672bf"
+    },
+    "study/11s/sentence/e743d6b2f6bc65a60d77@e743d6b2f6bc65a60d779791be05b987dcff6ec225d6266d743e4f59e98cfa42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Cervical Cancer Time-to-benefit for cervical cancer",
+      "sha256": "2ce836456d857c147c94b272423784b95e660bead1fbd8336e9ced578147f7c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "In contrast screening with cervical cytology",
+          "sha256": "95da350dfb36c87bd9ec366a1e4d7d4ef4c0e1af85475b5e7ffda628a5c22697"
+        }
+      ]
+    },
+    "study/90s/sentence/d535eb249e53f9745bab@d535eb249e53f9745bab495c7d87d2cf79d4afc05baebf9afb5c7a759fc8272f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "The free-to-total PSA ratio stratifies the",
+      "sha256": "96dd3d7a378d7c631375c7edcad770bd1d025730066d880b64cb0ccf908873e4"
+    },
+    "study/11s/sentence/61b2b51327eb027578cb@61b2b51327eb027578cb3a725d6ad4a55cbe17b75c92a30c668ad6dd80ddbd7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "A pooled meta-analysis of trials demonstrated",
+      "sha256": "7ffacf5d99d3d8befc9f163751320b945b81633b3aa17ee1d1f1e45fe6aa6c93"
+    },
+    "study/9s/row/a0f040021f49eee19e04@a0f040021f49eee19e04dd9f6e294822930fad19db0faac19df00a4533ff91b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/row/617e28196302b0788e63@617e28196302b0788e634a8d53f0d0f010116e8ebd9394996d864cf921ad29d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
+      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
+    },
+    "study/9s/sentence/5adb50dc4b44f0ab4f51@5adb50dc4b44f0ab4f51d664519d78cbce21cc67f8739ae359f198a1557e0342": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/103s/sentence/de78bb7ec4b6dd6a23bd@de78bb7ec4b6dd6a23bdde7a8abc7d851ae39bcaef21b4940664ad19438236b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1648",
+      "firstSix": "Diminished endogenous pain inhibition also contributes",
+      "sha256": "f4087b51184b50107b996f8e4a7e1c6d26d99c3b7480c2f5133d0ba7a731d991"
+    },
+    "study/90s/row/df0d6c5141ca1521e4a4@df0d6c5141ca1521e4a4616467d528f25c6cfee2c768b757b0c70d1f2bbd8262": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
+      "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
+    },
+    "study/11s/sentence/5bb2f7aece694b1ebb8c@5bb2f7aece694b1ebb8c6b7bdd12ed8451ad0acac278f34c1409e18169a027cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "One study estimated the rates of",
+      "sha256": "8f2aec991e46a0930d057f01afb0ae04b1b462a5722842559b4bd81a19811a97"
+    },
+    "study/103s/row/4b5a71056f77790fd278@9a396918097bf655ea2442a0c429c25ff4d8d055f82f249b0181fe47af277f0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1658",
+      "firstSix": "Typically cervicogenic headaches are unilateral in",
+      "sha256": "87a7c480c6d2c20d066d64ceb03cc054e2d4f17ef6f14319c4b50aa733aa6d3f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1658",
+          "firstSix": "While cervicogenic headaches lack the pulsating",
+          "sha256": "cfbcdf9668d2da2590988ff80e1e2a5bfec462ec858c79928c8178a907c50f63"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1658",
+          "firstSix": "Cervicogenic Headache Cervicogenic headaches are characterized",
+          "sha256": "23c3a84e5d3bfadec8ab43121e36699177e96903952c81a89c5e32a083bd98ad"
+        }
+      ]
+    },
+    "study/11s/sentence/2a7164756796f870d35a@2a7164756796f870d35a1f0b001ae6b196e0aadeacef75b4c81331ca607183ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Recommendations Guidelines recommend cervical cancer screening",
+      "sha256": "beff774f8d7bea9fa13a13f8d98c29a72c3ed260ec543c1835611ab81c75e852"
+    },
+    "study/103s/sentence/da4ab79dd192927780d8@da4ab79dd192927780d84aec986b60cc890b1daa9284f948c6939926c5a8c8b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1657",
+      "firstSix": "These are by-products of tissue distress",
+      "sha256": "75382d9440e68aece40019144d43d10c1ecec6d19402878017fc77fd895c528c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1656",
+          "firstSix": "Other hypotheses that emphasize dysfunctional recruitment",
+          "sha256": "c35febb02e565407870abd5d4b4e7a490577aafeb582404b7cef8929d668d58a"
+        }
+      ]
+    },
+    "study/103s/row/ad4c2bb5cf8e6a42a416@4e9253f33e23b3b4b8d085de5e3983edef7987afefee2a8af26ff845f942b080": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1661",
+      "firstSix": "Other disorders that should be considered",
+      "sha256": "9cc2851ef0e2ed2f052c82105b6e7f99bcb4515f6638a1d9cf2b33eb5967d987"
+    },
+    "study/103s/sentence/dd34fe29a99f3301d7b9@dd34fe29a99f3301d7b94dd4f3ab81143232e0ad4a64c4bcae425174171fdf8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "Secondary tricyclic amines desipramine and nortriptyline",
+      "sha256": "bdcc5218c65487eed44d7deb42143d28104ac22533c46023dc8ee402c43e3d71"
+    },
+    "study/9s/sentence/769db9d1c2bf6df11ebb@769db9d1c2bf6df11ebbe9f4fd1174ec1846bdf21e1b829909bc79a17569438f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-7 CAUSES OF PTOSIS IN",
+      "sha256": "b02047d4af7133507eca4626d7b3d3ff14d6ef439473e49b15760aff27cda2ed"
+    },
+    "study/90s/row/50a8d6bba88c3efbd38e@7e075c0eb4ab16bc2f27879c736f8ae7273d36647b5561f58f6e5f13bbaa3037": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530"
+    },
+    "study/9s/sentence/9cef974f926836ebdcd6@9cef974f926836ebdcd6a4286b4c7996a0a4f0592801dd5eb9a2cdc0b3841152": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Hallucinations occur with ocular and structural",
+      "sha256": "c6c2b77b01f76e9780a6490a287ba1e8ec377e4324239edf259d6c279910a29c"
+    },
+    "study/90s/row/abc628667f7456478b48@abc628667f7456478b48b1554f14f8255c73e295f3dd207b6b4c6f5b677f5dd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 701",
+      "firstSix": "Antiandrogens Nonsteroidal first-generation antiandrogens such bicalutamide",
+      "sha256": "20294a0548464cb33f02541db66592575c514504e52d360483d98caf8cc02e46",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
+          "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
+        }
+      ]
+    },
+    "study/90s/sentence/c3849c0f41b431d5e88a@c3849c0f41b431d5e88a649b8f4bb58cf1f32c24db447470c21bd1ace7abd4de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Data have shown that outcomes are",
+      "sha256": "768326fe1f5e83657d9a60f59a9cc1acbab2c993b388f66c75834c3c2401b1d9"
+    },
+    "study/90s/sentence/e6f5af934e12ecedc5ad@e6f5af934e12ecedc5ad0976e2537c46e84115851ce8a0a52c6ffb1a7581e80b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Additional factors such as diet obesity",
+      "sha256": "58d50d16565ff0befb298493f1f0cc9e8cf074befb74b42b6b5e889da204f7f2"
+    },
+    "study/90s/sentence/f945041e6209fb557735@f945041e6209fb557735142a237aba273e1bdd6b4612bb7ced0707ebac8063f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Prostate cancer is generally a disease",
+      "sha256": "17557d8b04c0c1fe1b1241dff2035fc687af4fff3621141fcf5e7b4d20581512"
+    },
+    "study/11s/sentence/eb8f8f75db0e7f730b8b@eb8f8f75db0e7f730b8b8cee275b3837d867f0ab8a274da26a031baee24fab78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 119",
+      "firstSix": "Patients fail the screening if they",
+      "sha256": "3d56ea9098bd5d8ff624b131d90194c67fb02570dd4541b59d19c1a98c56ceff"
+    },
+    "study/11s/sentence/b93e4cba19e42dc81184@b93e4cba19e42dc81184f71dfbecedfd43428704a74df39bf0de3c38d43081dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Self-efficacy or confidence in one's ability",
+      "sha256": "2f1ae0b4bceeef831a50c195e07b2e772b06e162e39fa1293a2bd5fefb6ab305"
+    },
+    "study/9s/sentence/d5214d0fc69a19abb2ac@d5214d0fc69a19abb2acc481bd6f98c6878f83333e3b06bc7975d7c923f465e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "may appear frustrated or depressed because",
+      "sha256": "e768f39681c03952c2fd49095bfb23b8da1ee4cdcf507303b1cc2c3739459b97"
+    },
+    "study/11s/sentence/13ddc741087352e99e78@13ddc741087352e99e7820fa473cf033bee89a837961a0f339260e9ca742a2be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "The CDC American College of Sports",
+      "sha256": "a2f0e9d7194560be22f8d315887fb81b3e6c35ddc5af9cce9d28a8e934e870de"
+    },
+    "study/9s/sentence/cc62b38c8bbeefe279f6@cc62b38c8bbeefe279f6a9f40a01c90bbc2bcee521104fe9944a0e30b6fc77f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Interestingly nonfluent aphasic patients may have",
+      "sha256": "faa2a63cf4eac5f8fbb59e7eee03fc1449d5d04ca17cb5207adbd736a6a1195f"
+    },
+    "study/9s/row/b589b45ddc47494a6f4d@de077131166bda3547fc58b6df6facf8fabe1c4f1fc48dc050f12ee2f19bbf65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/e9e7e09c856260149b37@e9e7e09c856260149b3757254c2c28a073c0d176cea822fde6efbc196f147ac5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Phonemic paraphasias substitution of one phoneme",
+      "sha256": "003468f3380b285ee0b1ae12f6a083f350ab78e94ddb338aeca677c9a88d75a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 139",
+          "firstSix": "The patient often displays little insight",
+          "sha256": "e3a31a81f5fd6f6609974f6ce4a5e741a75d5e9aeda661f4b1816e00271702e8"
+        }
+      ]
+    },
+    "study/9s/sentence/9dfc949a345724729c61@9dfc949a345724729c6122b68222918d6f73834eec40f666f85a94f185257dcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Ceiling effect highly educated impaired subjects",
+      "sha256": "7e2c81c25baa8f4517ec163aee5a9a6c465fadb9d94652de9c6c64ed06e043b4"
+    },
+    "study/103s/sentence/6e87f87b8ae242c69cb1@6e87f87b8ae242c69cb19507bdcd487dd69646cb6b94be7e351394c0f2cd2a98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "American College of Rheumatology clinical criteria",
+      "sha256": "ead93affa02692e1b909ca027d9a48df25f8c37fae0085f449a4c4cd25b19b6a"
+    },
+    "study/90s/sentence/9418c3863628648fce75@9418c3863628648fce7518e7053465f46b23c9b9331d0c91c66544963fe2c2f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Adjuvant hormonal therapy as noted earlier",
+      "sha256": "dcbd6de04c33c3367af0efab16e24b24c60ead0b8f7a70fa2ec0b7ab75f511b7"
+    },
+    "study/103s/sentence/34d79e305d39d3c7de87@34d79e305d39d3c7de87eda8ab7c66a198e464bfdb0ae936b5ef2edd469bdc39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1649",
+      "firstSix": "Randomized growth hormone studies demonstrate some",
+      "sha256": "4c15075a9588480f51f7cda538461a1e2fe545b18f820b158320f22a8bcfb78a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1649",
+          "firstSix": "Several other hormonal supplements including thyroid",
+          "sha256": "ea21f6505059626c175bcf0e46d088b8a40aed1d9d44174c23d4b7484d3fee93"
+        }
+      ]
+    },
+    "study/90s/sentence/651fede987bf1ed71d9e@651fede987bf1ed71d9eb1f66845bc050136c1c7551849600b5326db8a5c9799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The duration of response to first-line",
+      "sha256": "f1e4379d57125e39f3f8430a50bd26467ffd287319f707fc5658f4187a0ab549"
+    },
+    "study/90s/sentence/4daa1c77d33b98b24dd3@4daa1c77d33b98b24dd34f6d1f718acd255595fd076818739d8a36fd903daa8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients at high risk of recurrence",
+      "sha256": "1f2a9df5f6aaf4ecaf261b2d12d52bf482e803b46bc9ed94d4ddab00fcaacc1b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1415",
+          "firstSix": "Patients at low risk of recurrence",
+          "sha256": "eb769aeaefdf7d4b5a83e6c3277bcf0287d21f1e9509e846b136d2b0e63062cc"
+        }
+      ]
+    },
+    "study/9s/sentence/0deb2f633bfbb2d48635@0deb2f633bfbb2d48635cb524576881f1312aa32cb583fd82006703ab8feb6df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Visual acuity can be evaluated with",
+      "sha256": "581329d9eb0994d819528f0a7b08288b5836d564c68633589ac61a48d2c3a3d0"
+    },
+    "study/9s/sentence/47b0a8eca5a4d45dd56e@47b0a8eca5a4d45dd56e8118bb67eb81a9ab49c7966a61f83616a04799f19301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "TABLE 8-4 COMMONLY USED COGNITIVE SCREENS",
+      "sha256": "1c0c88ea4d3c347360742a2e7e9073683b3a616f2a7683dc9432f4318d71b7f2"
+    },
+    "study/90s/sentence/656435359c9fd19f7f56@656435359c9fd19f7f56a8553077c3085bc9314a2e7af4613e39d84e7b82055a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients whose PSA levels do not",
+      "sha256": "7c081036d939d0bf6c0f935c99771cc8a2deccf94fef8433da73f417323269b5"
+    },
+    "study/11s/sentence/54ebf85c8fe2fa981697@54ebf85c8fe2fa98169748e933ee88759b5f7967f684b9a3d37cfddbdd0734ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Guaiac-based fecal occult blood testing has",
+      "sha256": "4d05ec9b668ad15374f269c331c98a695c150b8caf76c4c78a1947094cef22c8"
+    },
+    "study/103s/sentence/fcb9cc9eac6c1f5a7353@fcb9cc9eac6c1f5a735386078d7da19c1b0291ffbcf27f70600c754a23f4ca05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1654",
+      "firstSix": "MPS is prevalent in older adults",
+      "sha256": "986c399b042b58372223fb38ac57afa0d260e5d748aa980ec8af263d07015038"
+    },
+    "study/90s/sentence/b398eb00649c5f248907@b398eb00649c5f248907ec809915fcfbe8fe4437f361e57b55a57e5119a7d90b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "In one trial radium-223 improved median",
+      "sha256": "b9e190487d7e8dfff0a45cdbd0cf6c282d7f9251af17e7f655ed4f64152a4d4d"
+    },
+    "study/9s/sentence/671e1c4a0a50fdb5e5f7@671e1c4a0a50fdb5e5f71fca1dd9bb8e0e4ca299ad38a0e55fd923bd90791ab9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
+      "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
+    },
+    "study/90s/sentence/534dab79b53dcdc87f55@534dab79b53dcdc87f558c8d084e92936008a90e921ab6aecad5c87f5be64c43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "The score is then reported on",
+      "sha256": "6950f12d30213d51e141126c6bb193551a1304f866a06b3d747d96e71b1775cd"
+    },
+    "study/90s/sentence/2572c491736872f9b149@2572c491736872f9b1494cc545621fd36ac4f2c9995de4f5746e43075acc8afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "Patients with low-risk prostate cancer are",
+      "sha256": "9cc725885439b73d59142b61a0771672bee52bd29a029c3735b3203bb8f195c4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1414",
+          "firstSix": "Higher doses of 75 to 80",
+          "sha256": "b031c369c612d87131ccdedfb4c5ffe58b61a6a4982180133208e149bd88dfd0"
+        }
+      ]
+    },
+    "study/90s/sentence/218661113689a581cf83@218661113689a581cf837c980e64260d0a84937fb4a5c1d2f0750932f1197223": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Approximately 10 of all prostate cancer",
+      "sha256": "52d85b659e29b5c39d1f13b5197431c4ff56b1f5b89699a08788820a3876a88f"
+    },
+    "study/9s/sentence/5cfeff320b3eb212889a@5cfeff320b3eb212889a2dffac4fb2d58b8d0be50923afc042c73c85b626a468": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Progressive nonfluent aphasia involves primarily unilateral",
+      "sha256": "3f6946d36f4c0c6d745236b3bea773d0f08128d613c1ba7fe2e38d50f4f4eada"
+    },
+    "study/103s/sentence/6f927e223351a4c60d0d@6f927e223351a4c60d0d1c3fe79cba493ea2233bc5d31cdd06aebd1b6b991283": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1654",
+      "firstSix": "According to the integrated hypothesis MPS",
+      "sha256": "2db2f55ae595b986e84db338af0544a62a71ca4e05a4fc0648e9497fe80c9fc7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1657",
+          "firstSix": "TABLE 103-8 THEORIES OF MTRP PATHOGENESIS",
+          "sha256": "816b46a70b8e57299851957f81cb8da56a324bc39e16097cb6092d8b78deb866"
+        }
+      ]
+    },
+    "study/103s/sentence/f98820fce647a7ede8de@f98820fce647a7ede8de3c9a43c4993a6aea230c918544f1edca9d26246876c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "American College of Rheumatology clinical criteria",
+      "sha256": "ead93affa02692e1b909ca027d9a48df25f8c37fae0085f449a4c4cd25b19b6a"
+    },
+    "study/9s/sentence/4c49bcb1f77bda53b448@4c49bcb1f77bda53b448b8a6ba3c2dd13fe5f924841b280ba1543c85b1e4861e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Nonfluent aphasias feature reduced verbal output",
+      "sha256": "c3e229b10bd8b5b1cd9af852bba70a92308490b2d76f332803deb0362cebd1b0"
+    },
+    "study/9s/sentence/62a8c3798aaff6f4419c@62a8c3798aaff6f4419c24263d9a0c66dd15940e0aedaec1c6f3ccada09b18d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Fluent aphasias are characterized by normal",
+      "sha256": "df6f7aed770a6d90292d6527fd3f98a6a1c752b44987cc70fa71b87dc4b646ca"
+    },
+    "study/11s/sentence/52591627440ad409b410@52591627440ad409b41044918100092ee17c60545b94993d4488fa065b8a8fba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Loneliness has been independently linked to",
+      "sha256": "508466476283d1b347ca523bed11842bf189857a8823d5ae55e9399615b2643e"
+    },
+    "study/90s/sentence/43d03e5e320b2e0bfd1a@43d03e5e320b2e0bfd1a7eda3a700ee3e90014c25b2fe59275c822f95d190946": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "EPIDEMIOLOGY AND RISK FACTORS Prostate cancer",
+      "sha256": "717307b1b65536ce63c05303eea8001e22f1144357cda6abf89b635f3eb1a047"
+    },
+    "study/90s/row/73911b32e3e88f7066d5@73911b32e3e88f7066d53c612259a42c7ee94f5349c4ab92acbafe8ded0181df": {
+      "source": "Harrison 22e",
+      "locator": "p. 701",
+      "firstSix": "GnRH agonists such as leuprolide acetate",
+      "sha256": "17709728db177af376f1132d238d149c625a039306fddd06206d1ea579179091",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1416",
+          "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
+          "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
+        }
+      ]
+    },
+    "study/90s/row/3970497a4bb8c2198027@ea41cdced9dcc76dccaf5ffdccb9b42a44e07ef06105d46df284f74f713ebc47": {
+      "source": "Harrison 22e",
+      "locator": "p. 701",
+      "firstSix": "Increases in testosterone do not occur",
+      "sha256": "5318510746ab778c6caf1c13f5876fe3f60a120fd5baee85ded5f9ae7ad9e129"
+    },
+    "study/9s/sentence/064019fd9b137f5dae10@064019fd9b137f5dae107716bb25f552ee59f71382b723012aef5cfda804a0f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Visual acuity can be evaluated with",
+      "sha256": "581329d9eb0994d819528f0a7b08288b5836d564c68633589ac61a48d2c3a3d0"
+    },
+    "study/90s/row/50a8d6bba88c3efbd38e@6ca40cc0e1cdff987bd01cfc1c37d4235dfb490159a9ce883729fdbf0b480a5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
+        }
+      ]
+    },
+    "study/11s/sentence/555eb923865a05ef3a1b@555eb923865a05ef3a1b2189de12abad2a4bfebb4c428ad1aff4d0db6e992dc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "Loneliness is the emotional distress that",
+      "sha256": "b4f6ee7743ea49a81911e446c69e9b0298ff4704419d09e07728f9c76069f02c"
+    },
+    "study/9s/sentence/a8e3d11d1990b6f32194@a8e3d11d1990b6f321946c401fea080d664f25abe1c26f187eee5acf42b7224a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 149",
+      "firstSix": "TABLE 9-14 EXAMPLES OF MEDICATIONS CAUSING",
+      "sha256": "cf40f4722a4483cddb4e7f2277f05866bfda7734544eef582cc13a9ea7c98b07"
+    },
+    "study/11s/sentence/d82c30b86b37ce239814@d82c30b86b37ce239814fa94cf0940d5429097844da18795085137916e2f502b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 169",
+      "firstSix": "Weight management leading to a slow",
+      "sha256": "9cde14deb2735a5ef826cccb0274e7a9d4715d8297aa317c264d1667252d3a24"
+    },
+    "study/9s/sentence/0e50bae6f4e37014d233@0e50bae6f4e37014d2337d94dfcf14241dd954a3053fc358154fc974ef78037d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Wearing excessive makeup or flamboyant grooming",
+      "sha256": "897f4f1cf56fdc38acecc09366651a77758a59b12efb2223401c52527220a1c3"
+    },
+    "study/103s/sentence/01e2868deca9126e842d@01e2868deca9126e842d8fa29d73759b8cfb11af5c4b41bc94956aa2d67adc69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1649",
+      "firstSix": "In a few small uncontrolled studies",
+      "sha256": "d3eb7e14ac65a7179f1b6a678b43e94b4a673498a792368bf3d9bfe78c892de4"
+    },
+    "study/90s/sentence/8a6a638e931bf4d30a78@8a6a638e931bf4d30a78a33498e5f72a14592277b9d88865bb2551f72f3dd2e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Multiparametric magnetic resonance imaging mpMRI is",
+      "sha256": "38c4ff4d788283c2ccd36bc8ba5cfc48eaea1ba7f2faf17591e71f6d201940c5"
+    },
+    "study/11s/sentence/d289bb5328c79e67388c@d289bb5328c79e67388c53385857d0c8cc8afdaf63e10ffd5e25b10f80e5dd53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "A brief two-item screening inquiry the",
+      "sha256": "56bc044c7b6c703a00cbfb60f0b8dbd8eca430921983e01ccfc953b51082af2c"
+    },
+    "study/90s/sentence/2748ec10db12657dedb4@2748ec10db12657dedb4eaf71a434b4b183a5cc50a59925a7bb0287d0f0f06bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "PRESENTATION/SCREENING Most men who present with",
+      "sha256": "1299573027ef543c37fc4fb9f8d64925d34fc247cdfda46ace710ba65e39e48d"
+    },
+    "study/90s/sentence/2f0ee63ca2a3299f17ad@2f0ee63ca2a3299f17ad4c3ebca6b2d4b1dbced7d893c7962afb64d056f04bef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Seventyseven percent of recurrences occur within",
+      "sha256": "ecc7f383a76cbe3c05817a70095eadb323e915884fc14db881bd596de5763618"
+    },
+    "study/103s/sentence/572b924759b4745a1adb@572b924759b4745a1adbade04a343709d7f17173df38cec506f819d205441027": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1644",
+      "firstSix": "Patients with fibromyalgia are estimated to",
+      "sha256": "9d4e12074712e62a533468869aae72bf1b47af0e940197a42cca0e9e13adaf2b"
+    },
+    "study/103s/sentence/75a5dc70fc866ef3f06b@75a5dc70fc866ef3f06b1d7fd17c0523a83285d37e5a4f72026ba6bccc6c806c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1654",
+      "firstSix": "Several hypotheses have prevailed in providing",
+      "sha256": "089c7d67a7e709ce1ccecceaa1d0b60979a5c8f97d870edc97bfcce6d9b7f805",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1656",
+          "firstSix": "Other hypotheses that emphasize dysfunctional recruitment",
+          "sha256": "c35febb02e565407870abd5d4b4e7a490577aafeb582404b7cef8929d668d58a"
+        }
+      ]
+    },
+    "study/103s/row/4b5a71056f77790fd278@e200e2e1ade9973a7a6e470b6e74ab53009544b4a3c825d55d8554a9700909e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1658",
+      "firstSix": "Triggers include specific neck postures and",
+      "sha256": "40852f87d18ee7bdcb369cf24ad45a70c076babc264d1c6f29e6465f9be151e4"
+    },
+    "study/9s/sentence/7c78f9671e7e917227d4@7c78f9671e7e917227d4b92c151bd898a43a5a0f08db211bf50c47a86d292de0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "A disheveled appearance may indicate dementia",
+      "sha256": "e9e9cde13c3e042f40c151aaf32ff984379eb5211648ff1b301fa7c3b5aab924"
+    },
+    "study/103s/sentence/a256c842093306240675@a256c84209330624067592150a458271b365d604a46fb9d7df6beffb3247141d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1654",
+      "firstSix": "The neurogenic hypothesis accounts for the",
+      "sha256": "e64d8063a73a797ef2fcbba5dafe59ae8ade48318808c9bf2c0c2bdc01b2b674"
+    },
+    "study/90s/row/6bf1b550b0915039f159@6bf1b550b0915039f15907a731a3c6de58008ca414a6d2d5c353b9d93c463bdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
+      "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
+    },
+    "study/90s/row/3970497a4bb8c2198027@80b865c65778adc1cfa390b7120cf01f2f6855689b0aed1c1aa9e071c4a75d39": {
+      "source": "Harrison 22e",
+      "locator": "p. 701",
+      "firstSix": "Increases in testosterone do not occur",
+      "sha256": "5318510746ab778c6caf1c13f5876fe3f60a120fd5baee85ded5f9ae7ad9e129"
+    },
+    "study/11s/sentence/aa87472aaa60caa0cddb@aa87472aaa60caa0cddb9c9cd44da2cc8f70551b448be10c5dd60f3fa9a3acc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Specifically for 1000 persons screened 4",
+      "sha256": "83e05ff7682055cfc817bd6fd669d37a350ccea58a524de3ed0e3ecfc2807480",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "Potential benefits The National Lung Screening",
+          "sha256": "0346444da89310b9448357c338a0bc9ce28c64a1872b9300104803564b926c4b"
+        }
+      ]
+    },
+    "study/11s/sentence/c6112a44ea480a6bd509@c6112a44ea480a6bd5098ac027a4497017d58569b9d36521aa573d14d19d42c2": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Findings",
+      "firstSix": "In this analysis of 6 randomized",
+      "sha256": "90cdbc2596b254d0ec678c7145846aedffa8db71e2562c4d7fe59fcbe6848862"
+    },
+    "study/9s/sentence/eed899a096881bddefce@eed899a096881bddefcefe46d2a60761de6ce0d0d84eb268d7bab2f424038f6a": {
+      "source": "guidelines/PubMed-40049460-Christoph-2025-BrainResBull-Charles-Bonnet-prevalence-meta-analysis-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The collective prevalence of CBS in",
+      "sha256": "eb4411823ba9387fb25bd9f8459dcc49522c89481a908ff53fd7c6cd7aef45fa",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40049460-Christoph-2025-BrainResBull-Charles-Bonnet-prevalence-meta-analysis-abstract.txt",
+          "locator": "section: OBJECTIVES",
+          "firstSix": "This meta-analysis aims to comprehensively assess",
+          "sha256": "7dc2358f5628b864041cf6bf046c62163e99286950932f02a4557c142f6919c0"
+        }
+      ]
+    },
+    "study/9s/sentence/703e1b6d76a2db99fc81@703e1b6d76a2db99fc817a22a352c6efa3bcb742e88ba543ec04689b4495b45a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "TABLE 9-2 POSSIBLE CAUSES OF DEPRESSION",
+      "sha256": "a5086ec0c674e7f0207395b387926aae20f4d14e173b77120790efc45cc9241e"
+    },
+    "study/103s/sentence/e000e16ce5179dba2b60@e000e16ce5179dba2b60b48ede0f311a49f12288140197982d40446812844864": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "TABLE 103-2 FIBROMYALGIA-ASSOCIATED SYMPTOMS AND DISORDERS",
+      "sha256": "716ff0cf9f3845a62dad7b433a8acd1927ee3be956e61d1cff758ca283ff9241"
+    },
+    "study/90s/sentence/b5792d15c64866b5c083@b5792d15c64866b5c0839fd2d1cf0695402443c1fabc9131109941eeae3f2725": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "5.2.3 Prostate-specific antigen density Prostate-specific antigen",
+      "sha256": "3486287519a30d6776b4dd001bd4248d4e694797411f2a511b461635c935e2c8"
+    },
+    "study/9s/sentence/5a290d040b515bae4807@5a290d040b515bae4807b3cb8d8d67b3923819d0f595cc1df5dc456e30d71665": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Patients with Parkinson disease may display",
+      "sha256": "4cc810c223455bee4272446ce6931ce7065b96a55d62babf778c48469ae9a5b8"
+    },
+    "study/9s/sentence/5cc7d6204a66f138d3f0@5cc7d6204a66f138d3f052ceb3f7a41fd2a3020b2d2c3851e4e3f7d7ace2c511": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
+      "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
+    },
+    "study/9s/sentence/7157e6f2b9cba8d6682d@7157e6f2b9cba8d6682d429a438997f7ccec83846387a8d35a6ac9b48f16ea2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 136",
+      "firstSix": "Patients with Parkinson disease may display",
+      "sha256": "4cc810c223455bee4272446ce6931ce7065b96a55d62babf778c48469ae9a5b8"
+    },
+    "study/90s/sentence/49b5740351f419a43798@49b5740351f419a43798c22457fa68562ba6048b4d4de85b4c7569b8f8057968": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Several factors predict long-term response to",
+      "sha256": "61f3a73fac3d3bfae02425b4a4e76626e067c947631b2e7be3af4a51dd90838a"
+    },
+    "study/9s/sentence/ae3bdef84ce4c8c1bfdd@ae3bdef84ce4c8c1bfdd78538fbdd6cd98209096ffc69c31b7535393e3d4fa6c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3381",
+      "firstSix": "Increased tone may be evident as",
+      "sha256": "b0a64e3e37f474eb6b230ec75e43e115193d73972390993c14c620379bd6ffd9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Cogwheel rigidity of Parkinson disease is",
+          "sha256": "1ff12503952fbf3fe9af45e63e00a904b4b77ce83414bd22dfffff39cbe8abce"
+        }
+      ]
+    },
+    "study/90s/sentence/5875511cf8f288bd6fab@5875511cf8f288bd6fab7dfa72cdf03e22731e61f6e199b8dcf9dfe5e8572b57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Rucaparib is approved for patients with",
+      "sha256": "7a2feac0896d20f2ce8e2648ac8632f31f7494afc0ecb9df9d6c572a4f51aa34"
+    },
+    "study/103s/sentence/98ae580ddcf42705e9df@98ae580ddcf42705e9dfdef4bf5ebdd268f26e22c5ceee3d1499d19be3cd8dc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1656",
+      "firstSix": "Other hypotheses that emphasize dysfunctional recruitment",
+      "sha256": "c35febb02e565407870abd5d4b4e7a490577aafeb582404b7cef8929d668d58a"
+    },
+    "study/9s/sentence/9cd2084265db956dc451@9cd2084265db956dc451a35abad70d34b21eedebfcb9e5ef44284b027a22b14a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "Tic douloureux trigeminal neuralgia is a",
+      "sha256": "90f945e8c0c817a1a5ba28305ebfdf2cdcdf33e3d3617a7aa7c8909ce3b693cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 145",
+          "firstSix": "Glossopharyngeal neuralgia is a rare paroxysmal",
+          "sha256": "1cdd7be046d69563aa22e3e072802010485e47e16ba4cd4abfcb6a800974ec34"
+        }
+      ]
+    },
+    "study/90s/row/325e0b0b86c9275a146a@325e0b0b86c9275a146afbe0a849544b55510ecf67dc58c6e27ad4d10a043c71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Sipuleucel-T Sipuleucel-T was the first active",
+      "sha256": "c9ac2af75d4864243f6673abb05f94e2e23f30659a7c7ce36c81106655432006",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "However no PSA decline was observed",
+          "sha256": "7253c2f689b540151fae7b232eb09bbdb7d3d309a6c080d02dc816e7a0d804a1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1418",
+          "firstSix": "One sipuleucel-T trial demonstrated a 4.1-month",
+          "sha256": "e08f364577561a64e7b784b38bbc3c99e79587ab734ffba8f557318b4362c03e"
+        }
+      ]
+    },
+    "study/103s/row/ad4c2bb5cf8e6a42a416@70b160b9e878f02987c9055fe66458de6c607feae917f7619098cabf6d22635e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1661",
+      "firstSix": "Patients may also complain of poor",
+      "sha256": "345c2213007f375f7a9fd0154fc4d3c83fdcc365531d3995fee3fac92a0e4fc9"
+    },
+    "study/11s/sentence/efa96f4735f58cf13e6d@efa96f4735f58cf13e6d95bc856a87b33f640b25b29037fc337a363ab6fe5fab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 167",
+      "firstSix": "There are several pathways by which",
+      "sha256": "b4439c43605f9d1d332f886e2ecb6b8d31342c92142c3522ac219752a7763af6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 167",
+          "firstSix": "Social relationships may influence health via",
+          "sha256": "69dccf13b8cb623b7e903cef70c15b7837de5b23d9733688b11c9be5b36036be"
+        }
+      ]
+    },
+    "study/9s/sentence/6342396ba88788e91876@6342396ba88788e91876acdd1728b63470fecaca30fec7fb8603dfb2c032c2af": {
+      "source": "Harrison 22e",
+      "locator": "p. 3381",
+      "firstSix": "Increased tone may be evident as",
+      "sha256": "b0a64e3e37f474eb6b230ec75e43e115193d73972390993c14c620379bd6ffd9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Increased muscle tone is encountered in",
+          "sha256": "285f3e6734f8c2da72595814916a3a21e52ed208e3723416708d6cf26be05ef0"
+        }
+      ]
+    },
+    "study/90s/sentence/d3e448902f194f97e644@d3e448902f194f97e644655e14f808af81adace8e1d2aec2f2effb1539fc8bda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "The maximum duration of response is",
+      "sha256": "f0aebf4841f79f1edb0386661d5c5028279e838fb47f3c63c6f6425309a3ef03"
+    },
+    "study/90s/row/6c7c23731166e311bae4@6c7c23731166e311bae46407b6ffde4ac035c7d2e3d09a22a68898d9ff07e087": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "PROSTATE CANCER STAGING The TNM tumor",
+      "sha256": "d35cdc3c3d4fe27c673ad8ad0b375fc57b19b09d59356c3e3322769a4332edf4"
+    },
+    "study/90s/row/430e22d1a480d67d537f@037995dfedb8551fa1f50251f1d43a8d69d899a3f43b3021e6e60daf30045cbd": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "PROSTATE CANCER STAGING The TNM tumor",
+      "sha256": "d35cdc3c3d4fe27c673ad8ad0b375fc57b19b09d59356c3e3322769a4332edf4"
+    },
+    "study/90s/row/430e22d1a480d67d537f@01a5cb9dce3a3f45806aae3e7c7a9f1d3c8c86eb4ab8616441b56a228a6b5311": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "T2a Tumor involves half of one",
+      "sha256": "70ea64fef50df8a360628c04bf8ec0c3e90f3f65c5672b4a752851626e39f393"
+    },
+    "study/90s/row/b241fcb3cbaa16f6c3ee@38f1f50a41abdd09aea3b02f86538b1761b22143ac5f196b16e0324323fe91ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "T2a Tumor involves half of one",
+      "sha256": "70ea64fef50df8a360628c04bf8ec0c3e90f3f65c5672b4a752851626e39f393"
+    },
+    "study/90s/row/b241fcb3cbaa16f6c3ee@868cf0e09c90437d6e99d7bd698b96f1c4e209b038befc36236e9a7870053622": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "T2a Tumor involves half of one",
+      "sha256": "70ea64fef50df8a360628c04bf8ec0c3e90f3f65c5672b4a752851626e39f393"
+    },
+    "study/90s/row/76babe86daca09e66ab2@76babe86daca09e66ab2aaf5f01ecaa32a4458403a1d714d0d6082061e4439ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "T2a Tumor involves half of one",
+      "sha256": "70ea64fef50df8a360628c04bf8ec0c3e90f3f65c5672b4a752851626e39f393"
+    },
+    "study/11s/sentence/eb3a4e4e69f71f89faed@eb3a4e4e69f71f89faed8ec8c7cc8ed4766fbd2be602fbb57eb46c0041d36b56": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Summary of Findings",
+      "firstSix": "Overall the most common solicited adverse",
+      "sha256": "b162e2d8dbd26399314c518beda36c352cfcc1b85a11086c731f083afa7587e8"
+    },
+    "study/103s/row/ad4c2bb5cf8e6a42a416@50774b08ebe9e1be221b9c3202709dbab766edd9c74bbe42edb5941a91085aaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1661",
+      "firstSix": "Patients with TFL MPS experience pain",
+      "sha256": "adb9c3c0996e888dda82f72b5a5f83aa071566dda92a6fde3e38d56c311209ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1661",
+          "firstSix": "The pattern of pain radiation is",
+          "sha256": "42e574b97335fe6b7499860fec246af0040ac0bea9a5814001ae940871f107e4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1661",
+          "firstSix": "Physical examination may reveal restricted hip",
+          "sha256": "6c41044fa54cd76639725f7ac5026997ceaf36284606a6abf18d5a7826828a6c"
+        }
+      ]
+    },
+    "study/9s/sentence/29cfa264a821efcac7d3@29cfa264a821efcac7d3362db58e9cbfa5acab90b837f2ab879cde7f1c5d3e9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Vibration Vibration is carried by large",
+      "sha256": "94c7fa8f0b2e0f035cdb0aebaeda8ff6e4168b87d9396ba818b79cdace48f1c1"
+    },
+    "study/103s/sentence/341feabaffa47a91c340@341feabaffa47a91c3408a027d1b7103e0246b9eb2cf11c493deac130caec467": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1644",
+      "firstSix": "When using the 2011 survey the",
+      "sha256": "bbaaa90d373c4e5dda7f5b6367b2b52342a513e3a4d630db860a83b6a46995a2"
+    },
+    "study/11s/sentence/34ccb2b53bf57cdc8cf2@34ccb2b53bf57cdc8cf24e07d30f23abecc4bcb851f1d386a4652fe21839566e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 159",
+      "firstSix": "These mortality risk calculators have been",
+      "sha256": "37b5e1b8e178105a1e00c69d0bfd97ecbd634ee95ee48ecdde32b0535c54e4f3"
+    },
+    "study/103s/sentence/a172a5a2a25c799d0425@a172a5a2a25c799d0425e689b2263e66d5d613a65c029beab60b24456e9888e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1645",
+      "firstSix": "Widespread pain index 0 19 points",
+      "sha256": "5a61fa84f2f6677d412af29216999b27dcb53c4bca4cb917b08037a36f8e1684"
+    },
+    "study/103s/sentence/624180b9d810df2aefee@624180b9d810df2aefeec8f33c18d3aa26d157c0f793d53c3c8c62f56fc79cd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1646",
+      "firstSix": "Pain 11/18 tender points on exam",
+      "sha256": "f936cd5436c03088efc41d6da1d61d924cb5406389df644ee51b5e18a6df27f2"
+    },
+    "study/11s/sentence/7580281dc325cc317ced@7580281dc325cc317ced50fea01d215fd3f34171aab9349081b227e4c2e0d887": {
+      "source": "Hazzard 8e",
+      "locator": "p. 166",
+      "firstSix": "Social connection Abbreviated Berkman-Syme social network",
+      "sha256": "28b43ec4ae213d96d23eba42e2b57a21e6e3ac50dd14bf9ea94a76fcd198e645"
+    },
+    "study/9s/sentence/275986683991812bff07@275986683991812bff0762eb131a1a211392f347f0e01666c32ac36e3219fc4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Proprietary unless administered from memory test",
+      "sha256": "b9c4192ee8a50390ee4e37bc92c09c3078c039fca9c6504b3f3c07c63fd1f8a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 122",
+          "firstSix": "2 5",
+          "sha256": "b31ff886780aad302cde38e146e25199aa127b67c229612e1c764fae92e1a254"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 122",
+          "firstSix": "1 3 96 62",
+          "sha256": "540dd69db61a7b61aac181e45b4b011359bc589da418f5eac5dab6a26e5ade75"
+        }
+      ]
+    },
+    "study/11s/sentence/e898cab0e0c884b6881f@e898cab0e0c884b6881fca786daec990cf7a20c337de74cdb67b634515bfc39a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 119",
+      "firstSix": "There are several screening questionaries for",
+      "sha256": "a2bedcbe68637353d960406e9463bc988ccadda7ccabbb905e10c51ceb040ffd"
+    },
+    "study/9s/sentence/d85e306df98311a6bb5c@d85e306df98311a6bb5cbee0cd050df657a7b42e7e026f4fbb6625310f657cfb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "The test yields a total score",
+      "sha256": "bbc91161582d6a9f80a56f7a87ff4856d9285e6faeb30c853d8ba025526ea795"
+    },
+    "study/9s/sentence/6bc8d2d6c6dc61d134a5@6bc8d2d6c6dc61d134a528c2b3a329bf03c2244bb3f6407371085d97eb121cad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Insensitive to mild cognitive impairment Memory",
+      "sha256": "41db5d561514526ff80af0c74ae054c2329bd7391ba8511edbfd1f5834e41006",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 122",
+          "firstSix": "Does not test executive function or",
+          "sha256": "9c2a2e8aec4739eb1a07349837f9c3f62e0ead6de62310a54267e049046182c7"
+        }
+      ]
+    },
+    "study/103s/sentence/7a161406b96d733957f6@7a161406b96d733957f679fe76588ce2b8b81d5b898ca110a928d235a86662fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1647",
+      "firstSix": "According to FDA guidelines for QTc",
+      "sha256": "4d35dd4b49211f9608f46d34bdd990229a046a88ea41c197259d0b76d53bdc3e"
+    },
+    "study/9s/sentence/fffa7243d2115992f2da@fffa7243d2115992f2daa709f08d4c8623a234b1a25f3bf16ee3374d8dd2c4e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 141",
+      "firstSix": "Baseline cognitive abilities can be assessed",
+      "sha256": "8e91c35aaa3c71b45017013f33349f92572d5197d0eb6371f520de811d92932c"
+    },
+    "study/90s/sentence/d84f9c7f32ad7239d39c@d84f9c7f32ad7239d39c8f9b2acae6b324fa3537f7f28b98b291d6016a0e0662": {
+      "source": "Harrison 22e",
+      "locator": "p. 698",
+      "firstSix": "PROSTATE CANCER STAGING The TNM tumor",
+      "sha256": "d35cdc3c3d4fe27c673ad8ad0b375fc57b19b09d59356c3e3322769a4332edf4"
+    },
+    "study/90s/sentence/effe77114b97317f4526@effe77114b97317f45261d16697a18be0a6981dca5647f12e5d10afe92b0920f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "In general six to 12 cores",
+      "sha256": "568ce4af45b7ce5fa752936de0f4b292a7bf2a8b7190c1c360f43a175a87654b"
+    },
+    "study/90s/sentence/5dfea076f0fd5decd24a@5dfea076f0fd5decd24ab2e700972642d422bd2499885d53020ebe945bcc9e1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "The pathologist assigns a numerical value",
+      "sha256": "99da227f43867af8755bc819e5ea997c7a8c651390a7b86b906dafdf4064c0b2"
+    },
+    "study/90s/sentence/7ab143d2a79fadba7e6b@7ab143d2a79fadba7e6b4e9cb794a73f54b3b1071b29c1d0f9db9dd2c9fd6c55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Several germline mutations such as BRCA1/2",
+      "sha256": "646f216c86cf3665839cb52234e6b89f76963b6083ee0fd317c70fb37e0463e6"
+    },
+    "study/103s/sentence/9e83a27f3e4ac415d3d1@9e83a27f3e4ac415d3d1b9c6aba2e8ecbfe53909ac115b1868ba8c5d771aec24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "Internal hip rotation 15 hip flexion",
+      "sha256": "482681516288fd38aef692e8790f4db2d03959515b17a028cdf33ceb68659402"
+    },
+    "study/103s/sentence/34884092b3f39304f538@34884092b3f39304f53848cae5befb59b6900a9ef8f8134dbd7f17911912abe1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "Internal hip rotation 15 and painful",
+      "sha256": "abfb25e733ac1853de97b81efbe236a30ebb9226857cb9cb624eccf79c0c6f33"
+    },
+    "study/90s/sentence/e4a8c34b6b804d2af716@e4a8c34b6b804d2af7162fcaeced5f0c876886004645c1702aef5168faed5a64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "TABLE 90-3 COMMONLY USED HORMONAL THERAPY",
+      "sha256": "aea5a632d8c3af081e62e8d0116f4b470fc77b8d10aaf49c6727c043b524f03f"
+    },
+    "study/103s/row/5d872f900ca4cde31cfd@a3fc6c235918daf5d9acf3f7b161e50da1db4b2e24a77843b0a437d258ebe6d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1659",
+      "firstSix": "MTrPs of the lower fibers of",
+      "sha256": "8053120496dc1f404fec1fcec6cea9284d42f12ee76ae3c7689cff2c52052aad"
+    },
+    "study/103s/row/5d872f900ca4cde31cfd@ba7efffa31cfeab1846cf5c127000683e47398caec5086605644377029d59905": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1659",
+      "firstSix": "MTrPs of the middle fibers of",
+      "sha256": "7eae609a983a8949e0e36b78f2e9b4ecc948e687bbf3e1e204970d4f8a08257c"
+    },
+    "study/103s/sentence/fa6c3cdce417c05e62a2@fa6c3cdce417c05e62a2d07a1eef9a702505402f2f5bd1dc13a008b59ff52b31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1644",
+      "firstSix": "EPIDEMIOLOGY Estimates of fibromyalgia prevalence vary",
+      "sha256": "fd43b4206df3664646ebc3b3957db8cc1d6af25fa14d064ae89ebe4dd352f518"
+    },
+    "study/103s/sentence/882c3c31285475498d4c@e2f171e3a3ae791bef261dd47755e8b2aa266beffe1d47aa3222ddc7d281c503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1660",
+      "firstSix": "American College of Rheumatology clinical criteria",
+      "sha256": "ead93affa02692e1b909ca027d9a48df25f8c37fae0085f449a4c4cd25b19b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1660",
+          "firstSix": "Internal hip rotation 15 and painful",
+          "sha256": "abfb25e733ac1853de97b81efbe236a30ebb9226857cb9cb624eccf79c0c6f33"
+        }
+      ]
+    },
+    "study/90s/sentence/b3e158f8ef895b536a59@b3e158f8ef895b536a59cfde4152e65c2b51fb855dedcf97b06efe1580142ae8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "The pathologist assigns a numerical value",
+      "sha256": "99da227f43867af8755bc819e5ea997c7a8c651390a7b86b906dafdf4064c0b2"
+    },
+    "study/11s/sentence/40dc3d972c819a6880a0@40dc3d972c819a6880a0980eba7a8ec36389dccc9da7c00af37553f823703ae0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Guaiac-based fecal occult blood testing has",
+      "sha256": "4d05ec9b668ad15374f269c331c98a695c150b8caf76c4c78a1947094cef22c8"
+    },
+    "study/11s/sentence/482c0cc85c53160127cd@482c0cc85c53160127cd193cb94c0a8cd0d78f983d3dcd33c09b3d4e91039ee9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The risk of Guillain-Barre syndrome after",
+      "sha256": "aa5c1bdc626302d2b871760866a4aa1e89906d9b0054e939d84a952874da5121"
+    },
+    "study/11s/sentence/412c4f591d69123d086b@412c4f591d69123d086bb32dc6edfc898c2068a1598ee3f20253aa91b92135d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 119",
+      "firstSix": "Another alternative is the whispered voice",
+      "sha256": "d124ef90ffebe29dd037d0e15f8f9aae5c70903dba2eedd4366e23a32cd6cd4f"
+    },
+    "study/9s/sentence/92f17801e581f1d8bf9b@92f17801e581f1d8bf9b54efa98ed9aecb910b8c0438eec20de3805546ea025c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "TABLE 9-11 ELEMENTS OF ATAXIA AND",
+      "sha256": "ee0c56b8d9544a9d165250b1a5c7ed91f1f8d412f78958886ce60adfdbe8fe18"
+    },
+    "study/9s/sentence/be70b5d841878d7353fe@be70b5d841878d7353fe2f6e39e10cee0a1fedc6fe8ede89fb400e2797a34b89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "Visual fields are tested at the",
+      "sha256": "ecce15288c40e56a147026f18ea603c370b38e3f5ac345b12414007e9c698207"
+    },
+    "study/9s/row/b589b45ddc47494a6f4d@327177af486977cb6ed485122a1b8ead74665bc7e642409518011668caf93176": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/9s/sentence/26e2da432b7084827492@26e2da432b708482749233cb4e9bf5d6be6a5293b08a6a302a5a1f72003f2903": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "The trochlear nerve innervates the superior",
+      "sha256": "30a66247bea9d23aa1e4cc06766c173f029c7071ea835b4fa7dccfa0f085c82a"
+    },
+    "study/9s/sentence/b5dfe72ef76d2ef86e6c@2f0756e4f3ffbc11662e86013eb7c2809786dbb4e66b5903e634ac9e80d0746e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Finally more complex questions such as",
+      "sha256": "552a91519f0323675b2796cce09eb72d2585bd6ea66cf0b003cc1e598eee0821",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 140",
+          "firstSix": "killed by a tiger which animal",
+          "sha256": "797c75aeb2a3c0a75d9f3fddf5988534e259697c9b3c74862f35caf85ee9e392"
+        }
+      ]
+    },
+    "study/90s/sentence/70fd9ff1c6d0d3d359a2@70fd9ff1c6d0d3d359a29ad2aaa50cee617aa409639d30a5ca629badb4a972d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1411",
+      "firstSix": "Patients rarely have urinary symptoms as",
+      "sha256": "3631578cf70a86738663325f626e3ce93d22384a9ae6a78760551eb09b40c54e"
+    },
+    "study/9s/sentence/2ebda617479dd4a97859@2ebda617479dd4a97859c1b1716e704f2dfa81907b46a8639e00ae60233dc31e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3381",
+      "firstSix": "Increased tone may be evident as",
+      "sha256": "b0a64e3e37f474eb6b230ec75e43e115193d73972390993c14c620379bd6ffd9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Increased muscle tone is encountered in",
+          "sha256": "285f3e6734f8c2da72595814916a3a21e52ed208e3723416708d6cf26be05ef0"
+        }
+      ]
+    },
+    "study/9s/sentence/a6f0f848740df14b21ca@a6f0f848740df14b21ca3c96ab7081643936bb6ad9a6921658d629a97c5a5597": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Insensitive to mild cognitive impairment Memory",
+      "sha256": "41db5d561514526ff80af0c74ae054c2329bd7391ba8511edbfd1f5834e41006",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 122",
+          "firstSix": "Does not test executive function or",
+          "sha256": "9c2a2e8aec4739eb1a07349837f9c3f62e0ead6de62310a54267e049046182c7"
+        }
+      ]
+    },
+    "study/9s/sentence/db1caf0811ae6a1baccc@db1caf0811ae6a1bacccaff1cc20903d9887ec84d35c7437b8dc1b8de2d770b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Higher Cortical Function Cortical sensory modalities",
+      "sha256": "596a9437aee7627672a5e1f2d605c9c0ea1d95d61df2098ce0d65babd5aa303e"
+    },
+    "study/9s/sentence/6f22cff24f701b44c6aa@6f22cff24f701b44c6aab0b33b4c6332ef6aa10c3274e65c78f350656fdc2fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "Symptoms of delirium are often worse",
+      "sha256": "6d81107ddfa5714c6fc57e42b92441c303ade72b269f5f18dc214c47bc7d4cae"
+    },
+    "study/90s/sentence/e41ea513c1c526200796@e41ea513c1c526200796fdc8a639bcbf9ad9f671cf1728008e795175c3b6c355": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "BRCA1/2 germline mutations are present in",
+      "sha256": "e2eec6207a6d072caf5d7319c0983e4c244e44e6c057b266b897e99e48410710"
+    },
+    "study/103s/row/5d872f900ca4cde31cfd@de8c6f6a43feb621862e28162a70c9c7d3d20bbd80ef023a00e5367e92b0cc72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1659",
+      "firstSix": "MTrPs that occur in the upper",
+      "sha256": "1c228bafd7013f08055eedf382bff9963e1ab28e7548f53f55d7778de4fc4702",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1659",
+          "firstSix": "Sometimes this pain may radiate to",
+          "sha256": "cfb9ab2b6b0ac59308f3f9742bbea87b87b94657db07b7e4ce65fd2ec2ab9929"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1659",
+          "firstSix": "Patients with trapezius MPS typically do",
+          "sha256": "2ae9062f985e85aa9875dd2ed5272a3879211f4363d2908280f5cf4d5f8f97da"
+        }
+      ]
+    },
+    "study/90s/row/385db6c6f0b73b8e097b@fda7b9be448bc89361e03376d6f8ebbf35ae39b2749e48000897c7136b55475d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1413",
+      "firstSix": "TABLE 90-2 GUIDELINES FOR STAGING IMAGING",
+      "sha256": "cd27445a6a05b3917165f5f373367578256866d9be13ec1bd8d81b5781c55dae"
+    },
+    "study/9s/sentence/1b3b3856fd8b6ae7dcfc@1b3b3856fd8b6ae7dcfc4c1e57a5a66711966195d555af3711b0eeac74f542c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 147",
+      "firstSix": "Vibration Vibration is carried by large",
+      "sha256": "94c7fa8f0b2e0f035cdb0aebaeda8ff6e4168b87d9396ba818b79cdace48f1c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 146",
+          "firstSix": "Pain and temperature Pain and temperature",
+          "sha256": "763a46bc4af92ccbf6585fbf97f1ba77fc13e65aecc11f5f819da4d265f2abf7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 147",
+          "firstSix": "The Romberg sign is performed to",
+          "sha256": "7464f47736648068b6f976924d117756c1b8edd576a5a7757611d9224a753f1b"
+        }
+      ]
+    },
+    "study/9s/sentence/4c026ca14292ff1e87be@4c026ca14292ff1e87be4b2af9e44b9e697c39edf1aadc010f26242901ac44a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
+      "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
+    },
+    "study/90s/sentence/4314248646ee7abe7b0e@4314248646ee7abe7b0e4677d5e109ac759f1dcd2cb29f037c18b461eb406d0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "However a subsequent study found that",
+      "sha256": "ef21a54a52bb1bc7c860508e199dd52a83311ecec29521f7ba28bf9d7e8ca3ea"
+    },
+    "study/103s/sentence/f7743bada378dd01bed3@f7743bada378dd01bed3a473042dc7e7b428b6b3016b02bc19ebb2729d891e57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1644",
+      "firstSix": "In addition to pain 75 of",
+      "sha256": "812488c26d075caa8cef2270f79e76c8c173e491b2aab92d9994d75e20da8c93",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1644",
+          "firstSix": "Low back pain and chronic whiplash",
+          "sha256": "b045666312c33e30e4d1b83d22ae4d3fd8f4401eb30ca16f343baecc88fab8c8"
+        }
+      ]
+    },
+    "study/103s/sentence/7d44975c31bf8326ac86@7d44975c31bf8326ac8670e936f915685dbac3d404ae68773e6bee12b883aa6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1644",
+      "firstSix": "Potential environmental triggers include acute pain",
+      "sha256": "b9ce9d593c990c78a51bf77f0974401b6ac20705f6192304c2b53ab260489d22"
+    },
+    "study/103s/sentence/ce1f3f1adfddd7dad914@ce1f3f1adfddd7dad914e3c174def8a674813648bff773305e5d36444bd413f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1644",
+      "firstSix": "Studies also suggest a central pain-prone",
+      "sha256": "0e6101d399c109dcd94318b3c7dd376c483033cacf1aeff197b340c0307c37f9"
+    },
+    "study/11s/sentence/54556ed5032bb6bfd9da@54556ed5032bb6bfd9dae198955c6defd62d2ab1b741f975af10d3fa97476738": {
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For the ultra-brief measures PHQ-2 and",
+      "sha256": "caf6f10e161aa008339153b75c907e19e91700b878bc1385f099559178845144",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Two items scored 0 to 3",
+          "sha256": "ae8ec51103ee902f5998c1c264f508a41e1ff6f2b6b3f7a6b469075b8b7450dd"
+        }
+      ]
+    },
+    "study/90s/sentence/eeb42c7db4d68ea6124c@eeb42c7db4d68ea6124cee92e16564df46facd2442312e07903a713d5f436e7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "The prospective Identification of Men With",
+      "sha256": "435de53ad424c8f69799fcc5c62dc4f92f1b30e607f2ff7dbcec1b0a0af529a3"
+    },
+    "study/11s/sentence/acf9955f317f1ab0297f@acf9955f317f1ab0297fe8e3cb452683a104a710faebc6ef4bc14a76e9ef0792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "Zoster Vaccination Reactivation of herpes zoster",
+      "sha256": "62c5d3c4053c6388723fbef7131addf1949f47003b78440ca53556ba5ef99eaa"
+    },
+    "study/9s/sentence/1314e65907bd8b3f04ec@1314e65907bd8b3f04ec9683f5198c789c256022d07b46d75f7e3e2491104924": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "If they do not have their",
+      "sha256": "9c2ec131a1a267b181cdcef645f08f1def79211c82ff84cbdaf8432f6a510c60"
+    },
+    "study/11s/sentence/1f7d2292393728dbbae2@1f7d2292393728dbbae252bfc0d66463dcc4efa4bf09dab617a9212bfc1130bb": {
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml",
+      "locator": "section: Summary of Findings",
+      "firstSix": "The efficacy for the prevention of",
+      "sha256": "ee7f1045b62e388e8ba26d23ecf2b8387529d109c5dfbd19b37754720116ad7d"
+    },
+    "study/90s/sentence/127210e42b6e7a93977c@127210e42b6e7a93977c74b1dd7e1ed1fa9dbf86d64d1656ec941e2cc0d76278": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients at high risk of recurrence",
+      "sha256": "1f2a9df5f6aaf4ecaf261b2d12d52bf482e803b46bc9ed94d4ddab00fcaacc1b"
+    },
+    "study/9s/sentence/0eaebe20e53194a89ece@0eaebe20e53194a89ece366ec0f0ab4510b386b375c578dc4655b5abca16ea39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 143",
+      "firstSix": "Tic douloureux trigeminal neuralgia is a",
+      "sha256": "90f945e8c0c817a1a5ba28305ebfdf2cdcdf33e3d3617a7aa7c8909ce3b693cc"
+    },
+    "study/9s/sentence/11270157a6ce22333a32@11270157a6ce22333a321c40bbb0027f455793f0b10a0d5efb74fc202f6c2cf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 145",
+      "firstSix": "Glossopharyngeal neuralgia is a rare paroxysmal",
+      "sha256": "1cdd7be046d69563aa22e3e072802010485e47e16ba4cd4abfcb6a800974ec34"
+    },
+    "study/90s/sentence/e23e91e3cb919bced35a@e23e91e3cb919bced35a94d1d2a753e48e665594cfa4ac949a1fa8313f2108d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "The Health Professionals Follow-Up Study HPFS",
+      "sha256": "a22322b258103d259835afd90a3da108dd2fd6dbab1caef4384654b763cb052a"
+    },
+    "study/90s/sentence/9139c3d42eb02588a0a9@9139c3d42eb02588a0a9049c60189a488f7d7d77f7f6d2f2d45aa05787371f27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients at low risk of recurrence",
+      "sha256": "eb769aeaefdf7d4b5a83e6c3277bcf0287d21f1e9509e846b136d2b0e63062cc"
+    },
+    "study/90s/sentence/c2bfdeba07e5368051e8@c2bfdeba07e5368051e84847c6afc6a601f95629afa34e7739a97ce3d551fe9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "Multiple epidemiologic case-control and cohort studies",
+      "sha256": "f29d36cf6f352c4c31f63e913995dca8c3ad6ccd1e5764ad0ef1a034ce4de417",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "One meta-analysis of 11 studies on",
+          "sha256": "d03483dc8af9edb17e0453d3e7196b4fcefb707a4f95746b5b2a91b802673cd2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "Population studies have suggested an increased",
+          "sha256": "a04e62beb564854582ff515ba0e7fc0016119974c8ef4a8b7b275b44c309033b"
+        }
+      ]
+    },
+    "study/90s/sentence/1d6fa7c3f26dcd2853c6@1d6fa7c3f26dcd2853c6d5251cffe0bea8cfa8f1ce6007860f8a5ec551f45f00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Although it seems intuitive that testosterone",
+      "sha256": "7fa52b0de66f7ee4b4edbb4d2b01d075ea9b106706916bf8d2241d7911b79b35",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "There are currently no strong data",
+          "sha256": "70bb12b43adaab61bae7fa3a879edaa5e7d476bc5ff9544fdbc0eb56d3de8121"
+        }
+      ]
+    },
+    "study/90s/sentence/790d533ea365f8970ea6@790d533ea365f8970ea600253c72aa4d8a0bff02a1d03f3ebe04c44254bea7f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1409",
+      "firstSix": "There is no consistent association between",
+      "sha256": "b7c02c5c7c0c3b830af4fbd50768777cfcbfe0eafb5000be7eb34e7d3dcba644",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1409",
+          "firstSix": "However there are associations between obesity",
+          "sha256": "10bc99c1c4750f52e8a753595b71a674363e306c06327d245f746341f808a88d"
+        }
+      ]
+    },
+    "study/103s/sentence/8f3cb229ca5fe6fd460a@8f3cb229ca5fe6fd460a06d1895d3b10c6e875754d6f1e833a0c44c33cec874c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1645",
+      "firstSix": "Widespread pain index 0 19 points",
+      "sha256": "5a61fa84f2f6677d412af29216999b27dcb53c4bca4cb917b08037a36f8e1684"
+    },
+    "study/103s/sentence/3305802df7271981e145@3305802df7271981e14577da2f7216927a5014db0b075c91112815d023389d32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1645",
+      "firstSix": "Widespread pain index 0 19 points",
+      "sha256": "5a61fa84f2f6677d412af29216999b27dcb53c4bca4cb917b08037a36f8e1684"
+    },
+    "study/9s/sentence/f9f889560706c7070afc@f9f889560706c7070afcacf68178680965b215d040228c3f846487d6e0b4cbb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "The trochlear nerve innervates the superior",
+      "sha256": "30a66247bea9d23aa1e4cc06766c173f029c7071ea835b4fa7dccfa0f085c82a"
+    },
+    "study/9s/sentence/63937b57bb537aee78da@63937b57bb537aee78da275e5269f7d0aed7a3ff7b264016c53654601b85ea19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "The trochlear nerve innervates the superior",
+      "sha256": "30a66247bea9d23aa1e4cc06766c173f029c7071ea835b4fa7dccfa0f085c82a"
+    },
+    "study/9s/sentence/2824479e7ade7b7e6168@2824479e7ade7b7e616839235391fb5f631dce6b6244719d7faac91dccdbb67b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 142",
+      "firstSix": "The trochlear nerve innervates the superior",
+      "sha256": "30a66247bea9d23aa1e4cc06766c173f029c7071ea835b4fa7dccfa0f085c82a"
+    },
+    "study/11s/sentence/0bd5fa38204b08b0fe3b@0bd5fa38204b08b0fe3b4c31b0fc0b2a07a42193f8681aa5566200d03f8389fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "One study estimated the rates of",
+      "sha256": "8f2aec991e46a0930d057f01afb0ae04b1b462a5722842559b4bd81a19811a97"
+    },
+    "study/11s/sentence/2a4ef50243896a1117c8@2a4ef50243896a1117c82922b539b992d5ee4b01ba1e0a41851496c190838430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "One study estimated the rates of",
+      "sha256": "8f2aec991e46a0930d057f01afb0ae04b1b462a5722842559b4bd81a19811a97"
+    },
+    "study/11s/sentence/2ce65de05dd40fe476b9@2ce65de05dd40fe476b91d62318e7cbb84fd3c4a4517779d6719470b2ab00e45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "One study estimated the rates of",
+      "sha256": "8f2aec991e46a0930d057f01afb0ae04b1b462a5722842559b4bd81a19811a97"
+    },
+    "study/9s/row/b589b45ddc47494a6f4d@bd2c70c247107e55f01fa9d8e78fac4f461d7def2569b661610ec6d783038b71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "study/90s/row/50a8d6bba88c3efbd38e@33387ddbf3978d8c6bbbfa3cf4d353c0d5024009acc4f993f60f7aa6063d6c4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Its ability to inhibit androgen synthesis",
+      "sha256": "1a2dbe12b8c2d824ef5d31dd10a6a204572ca6ae19e9d8e94b61a88a99388530",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Seizures were observed in approximately 1",
+          "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1417",
+          "firstSix": "Less common side effects are LFT",
+          "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
         }
       ]
     }
@@ -668527,8 +669831,8 @@
       "change": "e426384ef57914dbf3634334b930ad04afed7a635c0a32fc93ffa08dd4c96b12"
     },
     "study/103s": {
-      "issue": "summary2-2612/s103/103s",
-      "change": "c8cb34a78a444e48529edc5515819f92ea31e4de91f1b11990e5698e6fa53aab"
+      "issue": "back1-2712/b1f/103s",
+      "change": "09894152591a508aaefa69b890773fe92eeeb48a2b4bb5ebca40d60e851cfb93"
     },
     "study/104s": {
       "issue": "unity-2712/104s",
@@ -668903,8 +670207,8 @@
       "change": "b45e6eed68f56d6c78265e95910077176871db86aa1f9c0ece22b763b9b21b05"
     },
     "study/90s": {
-      "issue": "unity-2712/90s",
-      "change": "beec1ae7cc0722664cdd33e3f004689570117c3022fb2ead3f45448d71bce5e8"
+      "issue": "back1-2712/b1f/90s",
+      "change": "4f456b75e61420400dbbdad3c9edc3cc1d0386fb195589a63643ab4bff829eb8"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",
@@ -668943,8 +670247,8 @@
       "change": "da35884a5b74d16f5ec80e7aa1150d16a6949a5ed76a043a67b07c28224daf69"
     },
     "study/9s": {
-      "issue": "t16-2712/s9/9s",
-      "change": "9b2945995540e0b044f11f786f17f4ebec6995bf9740f057b50642fb137f3ac1"
+      "issue": "back1-2712/b1f/9s",
+      "change": "793b844cee2beebb3de432defa0cac03eb614857574e111c6eaa7b23ac5b2d08"
     },
     "study/H102s": {
       "issue": "r2-pg7#94",
