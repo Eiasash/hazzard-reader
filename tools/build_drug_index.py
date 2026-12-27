@@ -866,14 +866,24 @@ def study_hooks(chapter, aids):
 # The locator format is [chapter, source type, row name, first words,
 # last words, display heading]. Null last words select the entire block.
 # Null heading keeps the row name, @ the column name, + keeps both.
+# A seventh value names the row by its second cell, where a table groups
+# its rows by the first column.
 # Always take the text from the actual page. A revised or ambiguous
 # source must not silently attach the old regimen to a different row.
 def study_words(text):
     return ''.join(ch.lower() if ch.isalpha() or ch.isdecimal() else ' ' for ch in text).split()
 
 
+def distinctive(records, chapter, words):
+    # The link opens the first place that holds these five words.
+    page=records.setdefault(('words',chapter),
+        [' '.join(['',*study_words(body),'']) for (ch,_),lines in list(records.items()) if ch==chapter for _,body,_ in lines])
+    windows=[' '.join(words[i:i+5]) for i in range(max(1,len(words)-4))]
+    return next((w for w in windows if sum(f' {w} ' in line for line in page)==1),windows[0])
+
+
 def selected_line(records, locator):
-    chapter,kind,row,first,last,label=locator
+    chapter,kind,row,first,last,label,*shown=locator
     matches=[]
     for heading,body,context in records[chapter,kind]:
         if row and not heading.startswith(row):
@@ -899,12 +909,12 @@ def selected_line(records, locator):
         if kind=='row' and len(words)>7:
             words=words[-7:]
         line={'chapter':chapter,'focus':'revision' if rev else 'full','text':text,
-              'cue':' '.join(words[:5])}
+              'cue':distinctive(records,chapter,words) if not row else ' '.join(words[:5])}
         if name:line['label']=name
         if kind=='key' and re.fullmatch(r'20\d\d(?:,\s*20\d\d)*',context):
             line['years']=context
         if kind in ('row','key') and row:
-            line['row']=' '.join(study_words(row)[:5])
+            line['row']=' '.join(study_words(shown[0] if shown else row)[:5])
         matches.append(line)
     if matches and all(row==matches[0] for row in matches):
         return matches[0]
