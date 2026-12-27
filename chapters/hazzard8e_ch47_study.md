@@ -32,7 +32,7 @@ When a drug causes retention, **stop that drug first** if feasible. An alpha blo
 - **Bacteria without symptoms**, with or without pyuria, in a nursing home resident with stable chronic leakage: no culture, no antibiotic, only follow. Exceptions: new or acutely worse leakage, and a urologic procedure that injures the mucosa<span class="study-source-link"> (IDSA, 2019)</span>.
 - **Atrophic vaginitis and urethritis:** patchy erythema, friable mucosa, inflamed urethral caruncle.
 - **Excess urine:** high glucose or **high calcium, not low**. In the diary large voids suggest polyuria.
-- **Excess urine at night** (nocturnal polyuria, a third or more of the 24-hour urine): heart failure or **venous insufficiency with edema, not arterial disease**. Treat the edema.
+- **Excess urine at night** (nocturnal polyuria, a third or more of the 24-hour urine): heart failure or **venous insufficiency with edema, not arterial disease**. Treat the edema. Compression stockings, raised legs and less salt help.
 - **Sleep apnea** also adds urine at night: treat it. Desmopressin is only for nocturnal polyuria without a treatable cause, never in older patients with low sodium (<a href="?chapter=38s&amp;focus=full">Benign Prostate Disorders</a>).
 
 ### Impacted stool
@@ -62,9 +62,11 @@ A small stress leak that does not bother her may need no treatment.
 
 An **overactive bladder** can be dry: urgency, sometimes frequency and nocturia. It is treated like urgency incontinence.
 
-In cord lesions **above the sacral level**, such as multiple sclerosis, the sphincter can tighten as the bladder contracts.
+In cord lesions **above the sacral level**, such as multiple sclerosis, the sphincter can tighten as the bladder contracts. This is **detrusor-sphincter dyssynergia**. It leads to retention and is treated like overflow.
 
-In nursing homes the commonest combination is **urgency with functional**: a sudden urge plus impaired mobility or cognition.
+In nursing homes the commonest combination is **urgency with functional**: a sudden urge plus impaired mobility or cognition. Among older women it is urgency with stress.
+
+With functional leakage the bladder is often overactive as well. Only a trial of treatment may show which of the two matters more.
 
 A small wet patch just after a void, when the bladder seems empty, is urine left in the urethra. Teach him to milk it out<span class="study-source-link"> (NICE CG97)</span>.
 
@@ -75,7 +77,13 @@ A small wet patch just after a void, when the bladder seems empty, is urine left
 
 Every patient gets a **urinalysis**, and symptoms of obstruction call for the **residual by ultrasound**.
 
+- **Ask** how often, how much and when it leaks, whether voiding is hard, about the drugs and, at night, about sleep.
+- **Examine** the abdomen, rectum, genitals and lumbosacral nerves, and look at mobility and mental status.
+- **After a sudden start** add a urine culture, glucose or calcium when they fit.
+
 In women the 3IQ questionnaire helps to tell stress from urge<span class="study-source-link"> (Brown, 2006)</span>.
+
+It has three questions about the last 3 months: did you leak, was it with effort, with an urge or with neither, and which of these most often. The last answer names the type.
 
 **Only selected patients need urodynamics or cystoscopy.** Cystoscopy is for hematuria, urethral stricture, bladder cancer or suspected radiation injury.
 
@@ -84,6 +92,8 @@ In women the 3IQ questionnaire helps to tell stress from urge<span class="study-
 Measure it in diabetic neuropathy or other neurologic disease, with trouble in voiding, after an earlier retention, or with anticholinergic drugs.
 
 It counts only **within a few minutes** of a spontaneous void. A later scan is not accurate.
+
+**Acute retention** is a painful bladder that can be felt, and no urine passes. In **chronic retention** it does not hurt, and it can still be felt after he has voided. The hand finds only a large bladder, about 500 mL or more.
 
 <span id="pvr-purpose"></span>**What does the postvoid residual (PVR) decide?**
 
@@ -110,6 +120,7 @@ To a urologist or gynecologist, also for:
 - a cystocele that descends the whole vagina on coughing
 - gross enlargement of the prostate, or a hard or asymmetric lobe
 - symptoms that still bother after a good trial of treatment
+- a 14-French straight catheter that passes with difficulty or not at all
 
 Before stress surgery in a woman, do urodynamics for an unclear type, mixed leakage with mainly urge, difficult voiding, anterior or apical prolapse, or earlier stress surgery<span class="study-source-link"> (NICE NG123)</span>.
 
@@ -117,7 +128,7 @@ Before stress surgery in a woman, do urodynamics for an unclear type, mixed leak
 
 For everyone, cut back on caffeine and alcohol, and treat constipation. In women, losing **5% to 10%** of body weight reduces the leaks.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard pp. 704–705</a>, <a href="?chapter=47#p707">707–709</a>, <a href="?chapter=38#p565">Ch. 38 p. 565</a>; NICE guideline NG123 (urinary incontinence in women), 2019; European Association of Urology, male lower urinary tract symptoms, 2026; Brown et al., 3IQ questionnaire, 2006; Wang et al., radiation-induced bladder injury guideline, 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard pp. 704–705</a>, <a href="?chapter=47#p707">707–709</a>, <a href="?chapter=38#p565">Ch. 38 p. 565</a>; NICE guideline NG123 (urinary incontinence in women), 2019; European Association of Urology, male lower urinary tract symptoms, 2026; Brown et al., 3IQ questionnaire, 2006; Wang et al., radiation-induced bladder injury guideline, 2024; <a href="?chapter=47#p703">Hazzard p. 703</a>; <a href="?chapter=8#p120">Ch. 8 p. 120</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b5f1873a64c120ce3892039">Asked 1x · 2023</a></p>
 
 ## The man with a large prostate: which drug, and when to operate
@@ -147,6 +158,8 @@ Surgery is also considered for:
 - a bladder stone (not a kidney stone), or visible bleeding that resists treatment<span class="study-source-link"> (EAU, 2026)</span>
 
 No single residual volume decides.
+
+Obstructive symptoms, such as a weak stream, often respond to surgery better than irritative ones, such as urgency.
 
 ### An overactive but weak bladder
 
@@ -195,7 +208,10 @@ After prostatectomy, leakage often resolves in the first year. Until it is clear
 **When exercises are not enough**
 
 - Pseudoephedrine tightens the urethra, but is contraindicated in hypertension and cardiovascular disease. Duloxetine is only second-line, for those who prefer a drug to surgery.
+- Doses: pseudoephedrine 30 to 60 mg TID, duloxetine 30 to 60 mg a day.
 - In women the synthetic mid-urethral sling gives the best subjective results. Men get an artificial sphincter or a sling.
+- A fascial sling and the Burch operation also have high rates of early success. Collagen injected beside the urethra is an outpatient alternative.
+- A penile clamp is for a man after prostatectomy who does not want surgery or cannot have it. He must be able to take it off every 2 hours.
 - In prolapse a <a href="?chapter=36s&amp;focus=full#pessaries">pessary</a> may help.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p702">Hazzard pp. 702</a>, <a href="?chapter=47#p709">709–710</a>, <a href="?chapter=47#p712">712–714</a>, <a href="?chapter=47#p716">716</a>; NICE guideline NG123 (urinary incontinence in women), 2019; AUA/GURS/SUFU guideline on incontinence after prostate treatment, 2024</p>
@@ -203,9 +219,9 @@ After prostatectomy, leakage often resolves in the first year. Until it is clear
 
 ## Sudden urge: train the bladder, then a drug
 
-Start with **bladder training** for at least 6 weeks<span class="study-source-link"> (NICE, women, 2019)</span>: a diary, pelvic floor exercises and ways to hold back the urge. It needs motivation and intact cognition, and works as well as drugs.
+Start with **bladder training** for at least 6 weeks<span class="study-source-link"> (NICE, women, 2019)</span>: a diary, pelvic floor exercises and ways to hold back the urge. It needs motivation and intact cognition, and works as well as drugs. About three-fourths of patients report improvement.
 
-If that is not enough, consider a drug and go on training. If the drug does little in **2 to 4 weeks** or is not tolerated, change to another.
+If that is not enough, consider a drug and go on training. If the drug does little in **2 to 4 weeks** or is not tolerated, change to another. In most studies drugs cut the number of leaks by **60% to 70%** in selected older adults.
 
 A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually tried first<span class="study-source-link"> (AUA/SUFU, 2024)</span>. The others are antimuscarinics.
 
@@ -219,14 +235,22 @@ A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually
 | **Oxybutynin patch** | 3.9 mg **a day**, changed twice a week. | Less dry mouth. |
 | **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime.<br>Label: for age alone, only if it is poorly tolerated. | Empty stomach, more than 1 hour before a meal. |
 | **Solifenacin** | 5 to 10 mg a day. | Lower dose in severe kidney disease or reduced liver function. |
+| **Tolterodine** | 1 to 2 mg twice a day.<br>Extended release: 4 mg a day. | Lower dose in severe kidney disease or reduced liver function.<br>Extended release: less dry mouth. |
+| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day.<br>Darifenacin 7.5 to 15 mg a day. | The same side effects.<br>Darifenacin: lower dose in reduced liver function. |
 
 Hazzard's drug table gives the doses of tolterodine, fesoterodine and darifenacin<span class="study-source-link"> (<a href="?chapter=47#p712">p. 712</a>)</span>.
 
 Hazzard uses neither beta-3 agonist in uncontrolled hypertension.
 
+**Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
+
+Mirabegron also slows the breakdown of drugs that need CYP2D6. Take care with flecainide, propafenone and tricyclics such as imipramine<span class="study-source-link"> (EMA label)</span>.
+
 Any bladder relaxant can, rarely, cause retention, above all in an obstructed man, in diabetes or with a weak bladder. Measure the residual in these patients, and watch for retention.
 
 **Antimuscarinics** cause dry mouth, constipation, blurred vision and delirium. Observational studies link them, by dose and duration, to **50% higher odds of dementia**. Their labels forbid them in **uncontrolled narrow-angle glaucoma**. Once it is treated, they need extreme caution and an ophthalmologist's advice<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
+
+Take care with an antimuscarinic also in severe gastroesophageal reflux.
 
 > Current practice (not the book): Exam: in dementia a bladder antimuscarinic may be given if the patient is followed for delirium; now: avoid it in dementia or chronic cognitive impairment. <span class="study-source-link">— STOPP/START version 3, 2023; AGS Beers Criteria, 2023</span>
 
@@ -246,7 +270,7 @@ Before the toxin, measure the residual, and take care above 100 to 200 mL<span c
 
 When a procedure works, stop the tablets<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p709">Hazzard pp. 709–715</a>, <a href="?chapter=36#p534">Ch. 36 p. 534</a>; AUA/SUFU overactive bladder guideline, 2024; NICE guideline NG123 (urinary incontinence in women), 2019; AGS Beers Criteria, 2023; STOPP/START version 3, 2023; Betmiga (mirabegron) EU product information (European Medicines Agency); Gemtesa (vibegron) label (FDA), 2025; labels of solifenacin (UK, 2022), the oxybutynin patch (FDA, 2024) and trospium (FDA, 2025); Botox (onabotulinumtoxinA) label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p709">Hazzard pp. 709–715</a>, <a href="?chapter=36#p534">Ch. 36 p. 534</a>; AUA/SUFU overactive bladder guideline, 2024; NICE guideline NG123 (urinary incontinence in women), 2019; AGS Beers Criteria, 2023; STOPP/START version 3, 2023; Betmiga (mirabegron) EU product information (European Medicines Agency); Gemtesa (vibegron) label (FDA), 2025; labels of solifenacin (UK, 2022), the oxybutynin patch (FDA, 2024) and trospium (FDA, 2025); Botox (onabotulinumtoxinA) label (FDA), 2026; Harrison 22e, pp. 663, 2633</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f9e01c5c473afd5df4957617">Asked 1x · 2021</a></p>
 
 ## Catheters: which one, and how to avoid infection
@@ -332,7 +356,7 @@ Stroke and Parkinson disease can take away the brain's brake on voiding and caus
 
 - The residual **rises**.
 - The functional capacity **falls**, perhaps because of involuntary contractions.
-- **Involuntary contractions** are found in **40% to 75%** of older patients with incontinence; the exam accepts "most".
+- **Involuntary contractions** are found in **40% to 75%** of older patients with incontinence; the exam accepts "most". They are also found in 5% to 10% of older women without leaks and in up to one-third of older men with few or no symptoms.
 - In women, the closing pressure of the urethra falls.
 
 Earlier births, vaginal or cesarean, are linked to incontinence in women, less so after age 65. Obesity, weak muscles and hysterectomy also predispose to it.
@@ -341,6 +365,8 @@ Earlier births, vaginal or cesarean, are linked to incontinence in women, less s
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7fdc07afc2be6fd590641b66,mcq-a77459f28aa5bea68b87e0b9,mcq-30f0309dc8329f9569c19e59,mcq-44ea7b7d5de2b617e3e9bfed">Asked 4x · 2025, 2023, 2022</a></p>
 
 ## Leakage of stool
+
+Of older patients in institutions who often leak urine, **30% to 50%** also leak stool at times. Besides impacted stool, the causes are too many laxatives, dementia, stroke, spinal cord disease and damage to the anal sphincter.
 
 **When it is not impacted stool**
 
@@ -360,7 +386,7 @@ In end-stage dementia, scheduled weekly enemas, alternating with constipating dr
 
 ## How common it is, and what it does to the patient
 
-In the community about **35% of older women** and **22% of older men** leak urine, in nursing homes nearly **60%**. Leakage raises the risk of falls. Ask: many are embarrassed and unaware of treatment.
+In the community about **35% of older women** and **22% of older men** leak urine, in nursing homes nearly **60%**. Leakage raises the risk of falls. Ask: many are embarrassed and unaware of treatment. It happens every day in about 12% of the women and 5% of the men.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699</a>, <a href="?chapter=43#p634">Ch. 43 p. 634</a></p>
 
