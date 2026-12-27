@@ -2,308 +2,234 @@
 
 # Osteoarthritis
 
-Osteoarthritis (OA) is the most common joint disease of older age—a failed repair of the whole joint diagnosed clinically from activity-related pain, brief morning stiffness, and examination findings rather than from radiographs alone. Management pairs joint-specific nonpharmacologic care with comorbidity-aware topical, oral, and intra-articular analgesia, reserving surgery for persistent pain and functional loss after conservative therapy fails.
+**Pain when he uses the joint, stiffness of 30 minutes at most in the morning, and hard bone at the joint: that is osteoarthritis (OA).** From the age of 45 it needs no X-ray and no blood test.
 
-## Epidemiology, causes, and predisposing factors
+Treat in this order: **exercise and less weight, then a gel** on the knee or the hand, then a tablet that his stomach, kidneys and heart allow, then an **injection** into the joint. If he still cannot live with it, he gets a new joint. No drug stops the disease.
 
-Symptomatic **osteoarthritis (OA)** affects roughly 240 million people worldwide and leads mobility limitation in older adults. Lifetime risk of symptomatic knee OA is 1 in 2. Hip or knee OA carries 20% excess mortality, partly from inactivity. OA also tracks with cardiovascular disease, diabetes mellitus, and depression.
+## Is it osteoarthritis
 
-**Age** is the strongest overall OA risk factor, and radiographic changes far outpace symptoms.
+**The pain** comes with use and eases with rest. At first it is sharp and comes and goes. Later it is a constant ache, in the end also at rest and at night.
 
-Women develop hand, hip, and knee OA more often than men, particularly after menopause. Hip OA is more common in people of European descent than in Asian or African populations.
+**The stiffness** in the morning is gone within 30 minutes. It comes back for a short time after long sitting. The joint may lock or give way. The examination can be completely normal.
 
-In one study, symptomatic foot OA affected 17% of adults over age 50 and caused disability in 9.5%.
+**When it is something else**
 
-**Osteoarthritis prevalence and radiographic patterns by joint site**
+| What you find | Think of |
+|---|---|
+| **Stiff for more than an hour, better with use, a joint that stays swollen** | **Rheumatoid arthritis**, also when the fingers have hard nodes as well. Order its blood tests. |
+| **More than 2 knuckles at the base of the fingers (MCP)** | Another arthritis. In the second and third knuckle of both hands test ferritin and iron saturation for **hemochromatosis**. |
+| **A hot joint that swelled suddenly** | Infection, gout or pseudogout. Take fluid now: cell count, Gram stain, culture and crystals. |
+| **Sudden calf pain after a fullness behind the knee** | A Baker cyst that burst. A clot looks the same, so look at the veins with ultrasound. |
+| **Pain at the wrist on the thumb side** | De Quervain tendon disease, when it hurts to close the fist over the thumb and bend it to the little finger |
+| **Pain just below the knee on the inner side, or at the side of the hip** | Bursitis: pes anserine or trochanteric |
 
-| Site | Symptomatic prevalence | Age / radiographic pattern |
-| --- | --- | --- |
-| Hand | 13%–26% of adults | Thumb-base radiographs: 5.8% men, 7.3% women at age 50; 33% men, 39% women at age 80 |
-| Knee | 10%–14% of adults | Lifetime symptomatic risk 1 in 2 |
-| Hip | ~10% at age ≥45 years | More common in European ancestry |
-| Foot | 17% at age >50 years (one study) | Disabling in 9.5% of adults >50 years |
+**Joint by joint**
 
-```chart
-type: bar
-title: Pooled radiographic thumb-base osteoarthritis prevalence by age and sex (%)
-Men at age 50 | 5.8% | p. 779
-Women at age 50 | 7.3% | p. 779
-Men at age 80 | 33% | p. 779
-Women at age 80 | 39% | p. 779
-```
+| The joint | What he tells you | What you find |
+|---|---|---|
+| **Knee** | Pain on the stairs. The knee gives way and he falls. | It crackles and is tender. Cool fluid, Baker cyst. Late bow legs or knock knees. |
+| **Hip** | Pain in the groin, sometimes only in the knee. Shoes are hard to put on. | **Turning the hip inward** is limited early and hurts. He limps. |
+| **Hand** | Gripping, pinching and lifting hurt. | **Heberden nodes** at the end joints (DIP), **Bouchard nodes** at the middle joints (PIP), a square thumb base (CMC) |
+| **Foot** | Walking hurts, mostly at the base of the big toe. | The big toe bends up less. |
 
-**Obesity** is the strongest modifiable risk factor. Going from obese to normal weight would cut estimated knee OA incidence by 21% in men and 33% in women. Obesity is also associated with higher hand and foot OA risk.
+**Which joint hurts?** Move each one. When the knee moves without pain and turning the hip inward brings the pain, the hip is ill, even if he points to the knee. The X-ray cannot tell you: many old people have the changes and no pain.
 
-Links between obesity and hip OA are less consistent. Single-leg stance places 3 to 6 times body weight across the knee. High levels of leptin, an adipokine, are also associated with worse OA pain whichever joint is affected.
+**The neck and the back:** in the neck it gives pain, clumsy hands and pain down the arm. Large bony spurs there may press on the cord, rarely: stiff legs and a bad gait. In the low back it narrows the canal: his legs hurt in walking and feel better when he bends forward. More: [Back Pain and Spinal Stenosis](?chapter=102s).
 
-**Occupational loading** in farmers and construction laborers raises knee and hip OA risk, especially alongside overweight. Squatting or kneeling over 30 minutes daily, or climbing over 10 flights daily, increases radiographic knee OA. Recreational walking and jogging do not appear to increase knee OA risk in older adults. In contrast, high-impact sports predispose specific joints, likely through joint injury.
+**Exam:** knee pain with activity, stiffness for half an hour and a crackling knee. The X-ray that confirms it shows a **narrow space between femur and tibia, and osteophytes**. Hard bone under the cartilage (sclerosis) and cysts belong to it too. Thick cortex with coarse trabeculae is Paget disease.
 
-**Sports exposures and structural factors predisposing to osteoarthritis**
+You need the X-ray only when the picture is unclear or to see how bad it is. In the knee mostly the inner side is narrow. It misses early disease. MRI is not needed.
 
-| Exposure or structural factor | Predisposed OA joint |
-| --- | --- |
-| Contact football; soccer; ice hockey | Knees, feet, ankles (football); knees, hips, ankles (soccer); knee (hockey) |
-| Baseball; boxing | Shoulders and elbows (baseball); carpometacarpal joints (boxing) |
-| Prior dislocation, femoroacetabular impingement, dysplasia, cam deformity | Hip (dysplasia or cam deformity: especially ages 55–65 and <50 years) |
-| Ligament/meniscal injury, meniscectomy, varus alignment, quadriceps weakness | Knee (tibiofemoral and patellofemoral; worse with obesity) |
-| Prior foot or ankle injury; leg-length inequality, taller knee height, shorter index-to-ring finger | Foot (injury); radiographic knee (anatomic variants) |
+![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and fluid in the joint](hazzard8e_ch52_figure52-1.webp)
 
-**Genetic factors** may account for nearly 60%–65% of hip or hand OA versus at most 30% of knee OA. Genome-wide association studies (GWAS) have identified 90 significant loci, each with a small individual effect. Implicated genes include:
-- Type II collagen (*COL2A1*)
-- Interleukins (*IL-1A*, *IL-1B*, *IL-1RN*, *IL-4R*, *IL-17A*, *IL-17F*, *IL-6*)
-- Hormone receptors, asporin, and hip shape genes
+**Erosive osteoarthritis** is the inflamed form of the end and middle finger joints. The X-ray shows erosions in the center of the joint, like the wings of a gull.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard p. 779–780</a>; Harrison 22e p. 2951–2952</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
+![Figure 52-2: Hand X-ray with narrow end joints of the fingers and possible central erosions](hazzard8e_ch52_figure52-2.webp)
 
-## Classification and pathophysiology
+**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
-OA is divided into **primary (idiopathic)** and secondary forms (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Primary OA typically targets the hands, knees, hips, spine, and feet. Only a minority have mild, intermittent swelling or redness. Erosive OA adds inflammatory erosions at distal interphalangeal (DIP) and proximal interphalangeal (PIP) joints.
+**Fluid from the joint:** fewer than 2,000 white cells per mm³ and no crystals fit osteoarthritis. More cells mean inflammation or infection. **Crystals do not exclude an infection:** gout with chills and a very high count needs a culture, drainage and antibiotics into a vein at once.
 
-**Nodal generalized OA** usually occurs in middle-aged women with a family history. It pairs DIP, PIP, and first carpometacarpal (CMC) finger involvement with a predisposition to knee, hip, and spine OA.
-
-**Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Both primary hyperparathyroidism and hyperthyroidism can cause secondary osteoporosis <a class="study-source-link" href="?chapter=51#p769">(Ch. 51, Table 51-3, p. 769)</a>, but only hyperparathyroidism can cause secondary OA. Smoking does not cause secondary OA.
-
-**Causes of secondary osteoarthritis by disease category**
-
-| Category | Causes of secondary OA |
-| --- | --- |
-| Anatomical | Bone dysplasia, congenital hip dislocation |
-| Metabolic or endocrine | Diabetes mellitus, hemochromatosis, acromegaly, hyperparathyroidism, ochronosis |
-| Crystal deposition | Gout, pseudogout |
-| Inflammatory arthritis | Rheumatoid arthritis (RA), systemic lupus erythematosus (SLE), seronegative spondyloarthropathy, juvenile idiopathic arthritis |
-| Trauma or infection | Fracture, joint surgery, septic arthritis |
-| Other | Avascular necrosis, neuropathic (Charcot) joints |
-
-The **American College of Rheumatology (ACR)** classification criteria are designed for research rather than bedside diagnosis. They combine features such as age over 50 years, joint pain, and morning stiffness under 30 minutes. Other features include:
-- Crepitus and bony enlargement
-- Normal inflammatory tests and negative rheumatoid factor (RF)
-- Non-inflammatory synovial fluid and osteophytes
-
-**Pathophysiology** reflects failed joint repair from mechanical trauma, chronic inflammation, metabolic stress, oxidative injury, and chondrocyte senescence. Superficial cartilage fibrillation with glycosaminoglycan loss progresses to subchondral fissures, fragmentation, and denuded bone. Subchondral bone may thicken, possibly from healing microfractures, and form cyst-like cavities, while marginal osteophytes are often considered the hallmark. Unlike normal aging, the synovium becomes inflamed and hypertrophic.
-
-**Key molecular mediators in osteoarthritis pathophysiology**
-
-| Mediator / pathway | Role in OA pathophysiology |
-| --- | --- |
-| Matrix metalloproteinases (MMPs) | Collagenases, stromelysins, and gelatinases from chondrocytes and synovium overwhelm MMP inhibitors |
-| Interleukin-1 (IL-1) | Elevated levels and sensitivity suppress type II collagen synthesis and induce proteases |
-| Insulin-like growth factor-1 (IGF-1) & transforming growth factor β (TGF-β) | Anabolic growth factors fall in serum and synovial fluid |
-| Calcium pyrophosphate dihydrate (CPPD) & basic calcium phosphate crystals | Induce synovial inflammation (broader pathogenic role remains unclear) |
-| Nuclear receptor erythroid 2-related factors 1 and 2 (NRF1 and NRF2) | Decreased antioxidant regulation permits reactive oxygen species (ROS) damage |
-| Nitric oxide & complement | Complement activation and nitric oxide (which activates MMPs) amplify tissue injury |
-
-<p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard p. 780–781</a> (<a href="?chapter=51#p769">Ch 51 p. 769</a>).</p>
-
-## Clinical presentation
-
-Symptomatic OA causes **joint pain that worsens with activity** or weight-bearing and eases with rest. Early pain is sharp and intermittent, later becoming constant and aching, and eventually occurring at rest or night.
-
-Morning stiffness clears within 30 minutes, whereas inactivity causes brief "gelling" plus occasional locking or instability. Morning stiffness over 1 hour, pain easing with activity, or persistent swelling instead suggests inflammatory arthritis like RA.
-
-Physical examination may be **completely normal**. Classic findings include joint-line tenderness, bony enlargement, and intermittent cool effusions without warmth. Crepitus feels like a crackling or grating sensation on motion.
-
-Loss of range of motion (ROM), contractures, deformity, and laxity emerge later. Always confirm which movement reproduces pain before blaming an incidental radiograph.
-
-**Osteoarthritis symptoms and exam findings by joint**
-
-| Joint or region | Typical symptoms | Examination findings |
-| --- | --- | --- |
-| Knee | Medial, lateral, or diffuse pain; stair/walking difficulty; instability and falls | Active-motion crepitus, bony tenderness, cool effusion, popliteal (Baker) cyst, late varus ("bow-legged") or valgus ("knock-kneed") deformity |
-| Hip | Anterior hip or groin pain (less often lateral or referred to knee); trouble crossing legs or putting on shoes | Groin pain on passive or active ROM, early limited internal rotation or extension, antalgic gait |
-| Hand | DIP, PIP, and first CMC pain limiting gripping, pinching, and lifting | Joint tenderness, squaring of first CMC joint, Heberden nodes (DIP), Bouchard nodes (PIP) |
-| Foot | Disabling walking pain raising fall risk (most often first metatarsophalangeal [MTP], then second cuneometatarsal [CMT] and talonavicular [TN] joints) | Pain on walking and palpation, reduced first MTP and ankle dorsiflexion, hallux valgus, first interphalangeal hyperextension |
-| Cervical spine | Neck pain, occipital headache, shoulder or radicular arm pain, impaired hand dexterity | Rare canal compression from large osteophytes causing lower-extremity spasticity and gait disturbance |
-| Lumbar spine | Low back pain worsening on ipsilateral bending; neurogenic claudication (leg pain, tingling, weakness) from facet osteophyte canal stenosis | Pain relieved by flexing forward (walking uphill, leaning on a shopping cart) and worsened by extending backward (walking downhill) |
-
-<p class="section-sources">Sources: <a href="?chapter=52#p781">Hazzard p. 781–782</a> (<a href="?chapter=102#p1632">Ch 102 p. 1632</a>).</p>
-
-## Evaluation
-
-OA is diagnosed **clinically** from history and examination, for example activity-related joint pain from age 45 with no morning stiffness or at most 30 minutes of it<span class="study-source-link"> (NICE, 2022)</span>; radiographs are unnecessary unless assessing severity or clarifying atypical presentations.
-
-First exclude referred pain, inflammatory or crystal arthritis, and periarticular bursitis such as trochanteric or pes anserine bursitis. Radiographic OA is common in asymptomatic older adults and correlates poorly with symptoms.
-
-Classic radiographic signs are joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts, and altered bone contours.
-
-**Characteristic osteoarthritis radiographic findings by joint**
-
-| Joint | Characteristic radiographic findings |
-| --- | --- |
-| Knee | Medial tibiofemoral and/or patellofemoral narrowing (lateral less common) with marginal femoral, tibial, and patellar osteophytes (<a href="?chapter=52#book-figure-52-1">Figure 52-1</a>) |
-| Hip | Superior, axial, or medial joint-space narrowing, femoral or acetabular osteophytes, and subchondral sclerosis |
-| Hand | Asymmetric, nonuniform narrowing at first CMC, DIP, and PIP joints;<br>>2 metacarpophalangeal (MCP) joints suggests another arthritis.<br>Erosive OA shows central erosions and "gull-wing" deformity (<a href="?chapter=52#book-figure-52-2">Figure 52-2</a>) |
-| Spine | Disc-space narrowing, vertebral osteophytes, sclerosis, and cysts (<a href="?chapter=52#book-figure-52-3">Figure 52-3</a>); neural foraminal narrowing is best seen on computed tomography (CT) |
-| Foot | Graded on standing dorsoplantar and lateral radiographs using a foot-specific atlas |
-
-Figure 52-1 (p. 783): knee x-ray with severe narrowing of the lateral compartment, genu valgus and a joint effusion.
-
-![Figure 52-1: Knee x-ray with severe lateral compartment narrowing, genu valgus, and joint effusion (p. 783)](hazzard8e_ch52_figure52-1.webp)
-
-Figure 52-2 (p. 783): hand x-ray with narrowed finger joints and possible central erosions that suggest erosive osteoarthritis.
-
-![Figure 52-2: Hand x-ray with narrowed DIP and PIP joints and possible central erosions (p. 783)](hazzard8e_ch52_figure52-2.webp)
-
-Plain radiographs miss early OA and compress three-dimensional joints into two dimensions, so multiple views are needed. **Magnetic resonance imaging (MRI)** detects preradiographic cartilage loss, synovitis, and meniscal tears in research. However, MRI is unnecessary for clinical diagnosis.
-
-### Laboratory tests and synovial fluid
-Blood tests cannot diagnose OA and serve only to exclude mimics such as RA, gout, or infection. **Do not routinely order** erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), antinuclear antibodies (ANA), or RF. Reserve these tests for suspected inflammatory or autoimmune disease.
-
-ESR rises with age, and low-titer RF or ANA occur in healthy older adults. Check serum uric acid only when gout is suspected.
-
-Arthrocentesis may help in presumed OA; aspirate any acute, warm, or atypical effusion, because OA effusions are typically cool. Typical OA synovial fluid has **fewer than 2,000 white blood cells (WBC)/mm³** (2.0 × 10⁹/L) and no crystals.
-
-Counts above 2,000 WBC/mm³ (such as 45,000/mm³) suggest inflammatory or infectious arthritis. These effusions require Gram stain, culture, and crystal search under polarized light. Crystals point to gout or pseudogout but do not exclude coexisting infection. Serum hyaluronan and C-telopeptide of type II collagen (CTX-II) remain investigational.
-
-**Algorithm — clinical diagnosis and effusion workup in suspected osteoarthritis (pp. 781–783)**
-
-```flow
-Activity-related joint pain with morning stiffness 30 minutes or less (p. 781) -> Examine for joint-line tenderness, crepitus, or bony enlargement (p. 782)
-Are atypical features, stiffness over 1 hour, or an inflammatory effusion present (p. 781)?
-yes: Perform arthrocentesis (OA shows under 2,000 WBC/mm3 and no crystals) and targeted labs or radiographs to exclude mimics (p. 783)
-no: Diagnose OA clinically without routine MRI or inflammatory blood tests and start multimodal care (p. 783)
-```
-
-<p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a></p>
+<p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard pp. 780–783</a>, <a href="?chapter=101#p1611">1611</a>; NICE NG226, 2022; Harrison 22e, pp. 1055, 1057, 2159, 2161, 2945–2946, 2953, 2966, 2973, 2974, 3313.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
 
-## Management: physical, psychosocial, and mind-body approaches
+## Who gets it
 
-Management aims to reduce pain, improve function, and optimize quality of life using individualized, multimodal joint care. <a href="?chapter=52#book-figure-52-4">Figure 52-4</a> and <a href="?chapter=52#book-figure-52-5">Figure 52-5</a> show the 2019 **American College of Rheumatology/Arthritis Foundation (ACR/AF)** joint-by-joint recommendations.
+**Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. High blood pressure, an overactive thyroid and smoking do not cause it.
 
-### Exercise, self-management, and weight loss
-**Self-management programs** use group, individual, or phone sessions to lower pain and clinic visits. They teach pacing, exercise, weight loss, and joint unloading. Aerobic exercise (walking, cycling, swimming, tai chi) and resistance strengthening reduce pain and disability equally. Both modalities benefit knee and hip OA.
+**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. In life one person in two gets a painful knee from it.
 
-**Quadriceps strengthening** particularly aids knee OA, and balance training improves postural stability. Combining strengthening and neuromuscular physical therapy improves symptoms in two-thirds of patients with advanced knee OA. However, strenuous stair climbing, heavy lifting, and running require caution.
+**It also comes from**
 
-In **advanced OA**, rehabilitation starts with stretching and isometrics like chair leg extensions, wall sits, and hip extensions. First MTP OA also benefits from sesamoid mobilization and hallux plantar flexor strengthening. Patients then progress to isotonic strengthening (squats, wall slides, leg presses) and aerobic exercise. Water-based exercise is low impact and particularly helps severe OA with marked deconditioning.
+- An old injury of the joint, a meniscus that was taken out, or a hip that was once dislocated
+- Bow legs and a weak thigh muscle
+- Kneeling or squatting for more than 30 minutes a day, or more than 10 flights of stairs
+- The family, most of all for the hand and the hip
+- Being a woman after menopause
 
-**Weight loss** improves pain, stiffness, and disability in overweight or obese patients with knee or hip OA. Guidelines recommend weight loss for knee and hip OA, not hand OA (Figure 52-4). Structured programs build steady dietary and activity habits with ongoing support, avoiding fad diets and rebound weight gain.
+**Walking and jogging for pleasure do not seem to raise the risk of getting it in the knee.**
 
-A realistic initial goal is losing more than 5% of body weight within 20 weeks. Any loss helps, and 10% is likely better than 5%<span class="study-source-link"> (NICE, 2022)</span>.
+**A disease behind it** (secondary osteoarthritis), for example rheumatoid arthritis, lupus, gout and pseudogout, a fracture or infection of the joint, diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**, dead bone (avascular necrosis), a joint without feeling (Charcot), or a hip that was badly formed from birth.
 
-In knee OA with obesity, a glucagon-like peptide-1 (GLP-1) receptor agonist can be added to diet and exercise<span class="study-source-link"> (ACR, 2026)</span>.
+**The nodal form** usually comes in middle-aged women with a family history: the fingers and the thumb base first, and a tendency to knee, hip and spine.
 
-### Mind-body therapies, thermal modalities, and assistive devices
-**Tai chi** combines slow movement, breathing, and relaxation and may boost balance and lower fall risk in knee/hip OA. Acupuncture offers brief, controversial analgesia mainly for knee OA, and NICE advises against it<span class="study-source-link"> (NICE, 2022)</span>. Heat packs, warm water, ice, or paraffin baths for stiff hands relieve hand, knee, and hip OA temporarily. Cap each thermal application at 20-minute intervals.
+Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he moves less.
 
-| Intervention | 2019 ACR/AF recommendation | Joint-specific notes |
-| --- | --- | --- |
-| Self-management; exercise | Strongly recommended | All 3 joints (hand, knee, hip) |
-| Weight loss; tai chi; cane | Strongly recommended | Knee and hip only |
-| Tibiofemoral brace; first CMC orthosis | Strongly recommended | Knee (brace); hand thumb base (orthosis) |
-| Balance training; heat/cold; acupuncture; cognitive behavioral therapy (CBT) | Conditionally recommended | Balance (knee/hip); heat/cold, acupuncture, CBT (all 3) |
-| Yoga; radiofrequency ablation (RFA); kinesiotaping; patellofemoral brace | Conditionally recommended | Yoga and RFA (knee); kinesiotaping (hand/knee); patellofemoral brace (knee) |
-| Transcutaneous electrical nerve stimulation (TENS) | Strongly recommended against | Knee and hip |
-| Wedged insoles; massage; manual therapy; modified shoes; pulsed vibration; iontophoresis | Conditionally recommended against | Wedged insoles/shoes/manual/massage (knee/hip); pulsed vibration (knee); iontophoresis (hand) |
+<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–780</a>; <a href="?chapter=52#book-table-52-1">Table 52-1</a>; Harrison 22e, pp. 2951–2952.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
 
-**Braces, orthoses, and canes** unload joints and can lower fall risk. A tibiofemoral brace stabilizes varus or valgus knee instability better than a neoprene sleeve; without instability or abnormal loading, do not brace routinely<span class="study-source-link"> (NICE, 2022)</span>. Medial patellar taping helps selected patients.
+## First without drugs
 
-For first MTP OA, a rocker sole or stiffening insert reduces pain. An occupational therapist (OT) fits hand orthoses and adaptive tools. Hold a cane opposite the painful limb at greater trochanter height with 15°–20° elbow flexion. A walker provides additional support when needed. First CMC orthoses, tibiofemoral braces, and tai chi are still recommended, but now conditionally<span class="study-source-link"> (ACR, 2026)</span>.
+**Exam, on treatment without drugs:** a **knee brace** steadies the knee and prevents falls. The **cane goes in the hand opposite** the bad leg. Ice is for 20 minutes at most. Any loss of weight helps, not only more than 10%.
 
-> Current practice (not the book): Exam: massage is conditionally recommended against for knee and hip osteoarthritis. Now: massage is conditionally recommended for both. <span class="study-source-link">— ACR, 2026</span>
+**What helps which joint**
 
-Figure 52-4<span class="study-source-link"> (p. 785; ACR/AF, 2019)</span>: the recommended treatments for hand, knee and hip osteoarthritis, strong and conditional; later changes are in the text above and in the Current practice lines.
+| What | For whom | How |
+|---|---|---|
+| **Exercise** | Knee, hip, hand | Walking, cycling or strength help knee and hip equally. For the knee train the thigh. The hand has its own exercises. |
+| **Less weight** | Knee and hip, when he is too heavy. **Not the hand.** | More than 5% within 20 weeks. 10% is better. |
+| **Cane** | Knee and hip | The handle stands at the wrist of the hanging arm, the height of the greater trochanter. |
+| **Knee brace** | A knee that gives way to the side | Better than an elastic sleeve. A stable knee needs none. |
+| **Thumb splint** | Pain at the thumb base | Stiff or neoprene |
+| **Heat or cold** | Knee, hip and **hand** | At most 20 minutes each time. Paraffin bath for the hand. |
+| **Tai chi** | Knee and hip | It may improve balance and prevent falls. |
+| **Rocker sole** | Base of the big toe | It takes the pressure off. |
 
-![Figure 52-4: Treatment options recommended for the management of OA of the hand, knee, and hip (p. 785)](hazzard8e_ch52_figure52-4.webp)
+**Exam:** which of these helps the **hand**: heat or cold does. Weight loss, tai chi and electrical stimulation of the nerves (TENS) are not treatments for the hand.
 
-**How to read Figure 52-4**
+**The cane:** his elbow bends 15 to 20 degrees when he walks with it, and 20 to 30 degrees when he stands. When it bends more, the cane is too long. When both legs are bad or he needs more support, take a walker.
 
-- **Darker green** is strongly recommended, **pale** is conditionally recommended; the bar covers the joints it applies to, and the order has no ranking.
-- **Knee braces:** tibiofemoral (TF) is strongly, patellofemoral (PF) conditionally recommended. **Hand orthoses:** strong for the first carpometacarpal (CMC) joint, conditional for other hand joints.
-- **I-A** intra-articular, **RFA** radiofrequency ablation.
+**A bad joint and a weak patient:** start with stretching and with strength work in which the joint does not move, such as wall sits. Then come squats and the leg press, then walking or cycling. **In water** he trains best when he is very weak.
 
-Figure 52-5<span class="study-source-link"> (p. 786; ACR/AF, 2019)</span>: treatments the guideline advises against for hand, knee and hip osteoarthritis; later changes are in the Current practice lines.
+**It is worth it:** with strength and balance training two of three patients with a far advanced knee get better.
 
-![Figure 52-5: Treatment options recommended against for the management of OA of the hand, knee, and hip (p. 786)](hazzard8e_ch52_figure52-5.webp)
+**Once he has it in the knee or hip,** he is careful with stairs, heavy weights and running.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard p. 784–787</a></p>
+**Teach him** to pace himself and to spare the joint. Groups and regular phone calls ease the pain and save visits to the doctor.
+
+**He cannot close buttons or cook?** The occupational therapist finds zipper pulls, thick handles and kitchen tools for him.
+
+**Obesity and a bad knee:** a GLP-1 drug can be added to diet and exercise<span class="study-source-link"> (ACR, 2026)</span>.
+
+**Also possible:** yoga or radiofrequency ablation for the knee, and cognitive behavioral therapy when the pain rules his life. Brace, thumb splint and tai chi stay on the list today, but as weaker advice<span class="study-source-link"> (ACR, 2026)</span>.
+
+**It does not help:** TENS and wedged insoles. Acupuncture gives short relief at best, mostly in the knee. Today the British guideline (NICE, 2022) is against it, and the American one (ACR, 2026) gives a weak yes.
+
+**Exam:** the guideline is against massage for the knee and the hip.
+
+**Now:** massage can be offered for both<span class="study-source-link"> (ACR, 2026)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard pp. 784–787</a> with <a href="?chapter=52#p785">Figure 52-4</a> and <a href="?chapter=52#p786">Figure 52-5</a>; NICE NG226, 2022; ACR, 2026; Mobility Assistive Device Use in Older Adults, 2021, p. 739.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-06ed2999f88c1ab0c78b66e4">Asked 2x · 2025, 2022</a></p>
 
-## Management: topical, oral, and intra-articular therapies
+## Which drug
 
-**Topical nonsteroidal anti-inflammatory drugs (NSAIDs)**, like over-the-counter diclofenac 1% gel, are first-line for hand, knee, and foot OA. Plasma exposure is roughly one-tenth of oral dosing, limiting gastrointestinal (GI) and renal risk.
+**Choose by the patient**
 
-However, deep hip joints limit topical NSAID efficacy, and the diclofenac gel label allows no more than 2 body areas at once and still warns of stomach bleeding, heart attack, and stroke<span class="study-source-link"> (FDA label, 2025)</span>.
+| The patient | What to give |
+|---|---|
+| **Knee, hand or foot** | **Diclofenac gel first.** 4 times a day, every day. It needs up to 7 days. The hip lies too deep for it. |
+| **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
+| **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**. |
+| **eGFR below 30, or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The gel can stay, with care. For one bad knee or hip a steroid injection. |
+| **An infarction or a stroke** | NSAID tablets raise the risk, diclofenac most of all. The gel first, then duloxetine. |
+| **Allergic to aspirin or an NSAID** | Also no diclofenac gel. For the knee capsaicin 0.03%. |
+| **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
+| **Diabetes that burns in the feet as well** | Duloxetine treats both. |
 
-Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better tolerated. Capsaicin also helps foot OA, whereas hand efficacy is not well demonstrated (with high eye-contamination risk) and hip benefit is lacking. Salicylate rubefacients have scant data and can cause local burning, stinging, or erythema.
+**Exam:** a **proton pump inhibitor** helps to protect from bleeding in the gut. It does not protect the kidneys or the heart. NSAIDs hold back salt and water, so the blood pressure may rise and heart failure gets worse.
 
-**Acetaminophen** gives little or no relief over placebo in some analyses. For osteoarthritis, Chapter 52 gives **3 g/day** with liver monitoring during prolonged treatment. Its attribution to the FDA is incorrect.
+**After you start a tablet,** look at the creatinine, the blood pressure and the ankles. Creatinine that rises within days means less blood into the kidney, most of all beside an ACE inhibitor. Stop the NSAID.
 
-The general adult ceiling is **4 g in 24 hours** across all products (Table 68-6, p. 1061; Israeli Acamol leaflet, 2025). Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism. NICE reserves paracetamol for occasional short-term use when other drugs are unsuitable or ineffective.
+**No NSAID works better than another.** Start with the lowest dose. After a few weeks raise it, or change the drug.
 
-**Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents.
+**For the heart** naproxen, or celecoxib below 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day.
 
-Start a low-cost short-acting drug like ibuprofen at the lowest dose, titrate slowly up to the maximum dose after a few weeks if needed, or switch to another agent (such as meloxicam or naproxen for dosing convenience).
+**Names that mislead:** meloxicam is selective for the book and an ordinary NSAID for Beers, so give a proton pump inhibitor with it. The book calls sulindac and nabumetone milder for the kidney; below an eGFR of 30 they are forbidden as well<span class="study-source-link"> (Beers, 2023)</span>.
 
-**NSAID organ risks, drug distinctions, and mitigation strategies**
+**The gel is safer, not free of risk.** Only about a tenth reaches the blood, so it suits a patient with a weak heart, kidney or stomach. Put it on at most 2 areas of the body at once. Its label still warns of stomach bleeding, heart attack and stroke.
 
-| Organ system | Key risks and drug distinctions | Mitigation and contraindications |
-| --- | --- | --- |
-| Upper GI | Peptic ulcers and bleeding rise with age, glucocorticoids, anticoagulants, and duration | Add a proton-pump inhibitor (PPI) or choose celecoxib (note: Hazzard calls meloxicam COX-2 selective, whereas American Geriatrics Society [AGS] Beers groups it with nonselective NSAIDs) |
-| Renal and heart failure | Sodium/water retention worsens heart failure, raises blood pressure, and blunts angiotensin-converting enzyme (ACE) inhibitors | Avoid systemic NSAIDs in chronic kidney disease (CKD) stage IV–V (estimated glomerular filtration rate [eGFR] <30 mL/min/1.73 m²) and symptomatic heart failure |
-| Cardiovascular and aspirin | Elevated myocardial infarction and stroke risk (especially diclofenac; naproxen and celecoxib ≤200 mg/day are safer); ibuprofen may blunt low-dose aspirin | Use COX-2 agents cautiously in cardiovascular risk; PPIs and COX-2 selectivity do not prevent renal or cardiovascular injury |
+**Paracetamol** helps little. Use it for a short time, or when he may take neither gel nor tablet. When he takes it for long, check the liver.
 
-The kidney and heart failure limits also cover celecoxib and the sulindac, nabumetone, and nonacetylated salicylates that the book calls possibly less nephrotoxic<span class="study-source-link"> (AGS Beers, 2023)</span>.
+**Exam:** at most 3 g/day of paracetamol in osteoarthritis. The ceiling for any pain is 4 g a day. Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
 
-### Opioids, duloxetine, and intra-articular therapies
-**Tramadol** is a weak μ-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake. Hazzard reserves it for NSAID contraindications, failure of other treatments, or poor surgical candidates, noting nausea, dizziness, dependence, mortality risk, and less constipation than stronger opioids.
+**Count every product:** cold remedies and combination tablets hold it too. Nausea and very high liver enzymes then mean an overdose. Stop all of it and call the poison center at once.
 
-Stronger opioids (oxycodone, hydrocodone, morphine) are last-resort options causing confusion, falls, and urinary retention.
+**Duloxetine comes before tramadol:** 30 mg a day for 1 week, then 60 mg. Not below an eGFR of 30, not in chronic liver disease, and not together with tramadol.
 
-Tramadol also risks seizures at therapeutic doses, serotonin syndrome, and syndrome of inappropriate antidiuretic hormone secretion (SIADH); below a creatinine clearance of 30 mL/min, reduce the immediate-release dose and avoid extended release<span class="study-source-link"> (AGS Beers, 2023)</span>.
+**Avoid duloxetine after falls or a fracture,** unless nothing safer is left. Take care with epilepsy and beside an SSRI. Measure the blood pressure.
 
-> Current practice (not the book): Exam: tramadol when NSAIDs are contraindicated or other treatments fail, stronger opioids last. Now: opioids are advised against; a weak one only infrequently and short term, when all other drugs are unsuitable or fail. <span class="study-source-link">— ACR, 2026; NICE, 2022</span>
+**Exam:** the harm of tramadol to know is a **higher risk of death**. It also lowers the threshold for seizures, even at the usual dose. It constipates and slows the breath less than other opioids.
 
-**Duloxetine**, a serotonin-norepinephrine reuptake inhibitor (SNRI), provides moderate knee OA relief alone or with NSAIDs, limited by tolerability; other SNRIs, tricyclic antidepressants, pregabalin, and gabapentin are advised against for OA<span class="study-source-link"> (ACR, 2026)</span>. Glucosamine and chondroitin match placebo in low-bias trials; Figures 52-4 and 52-5 conflict on hand chondroitin, but both supplements are now strongly advised against for hand, knee, and hip<span class="study-source-link"> (ACR, 2026)</span>.
+**Tramadol can lower the sodium,** mostly in the first week. Doses with weak kidneys: [Pain](?chapter=68s).
 
-No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisphosphonates, tumor necrosis factor (TNF) inhibitors, and IL-1 blockers all failed in trials. Investigational targets include inducible nitric oxide synthase (iNOS), MMP, aggrecanase, and cathepsin K. Doxycycline, Wnt, and fibroblast growth factor 18 (FGF-18) are also under study.
+**Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol at once.
 
-> Current practice (not the book): Exam: methotrexate is strongly recommended against for hand, knee and hip osteoarthritis. Now: it is conditionally recommended for erosive hand osteoarthritis, but not for knee or hip. <span class="study-source-link">— ACR, 2026</span>
+**Exam:** tramadol when NSAIDs are forbidden or the rest failed. A stronger opioid such as oxycodone only when everything else failed, for example when he cannot or will not have the operation: the lowest dose for the shortest time.
 
-### Intra-articular injections
-**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided, preferably by ultrasound<span class="study-source-link"> (ACR, 2026)</span>. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
+**Now:** the guidelines are against opioids in osteoarthritis<span class="study-source-link"> (ACR, 2026; NICE, 2022)</span>. A weak one only now and then, for a short time, when every other drug is forbidden or failed.
 
-**Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort, and current guidelines advise against it for knee, hip, and hand<span class="study-source-link"> (ACR, 2026; NICE, 2022)</span>.
+**Opioids in old people** bring confusion, falls, constipation and a bladder that does not empty.
 
-Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
+**These do not help:** glucosamine and chondroitin, tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers. Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes.
 
-> Current practice (not the book): Exam: no more than 3 glucocorticoid injections within 6 months. Now: usually no more than 3–4 a year in the same joint. <span class="study-source-link">— EULAR, 2021</span>
+**Exam:** no methotrexate for osteoarthritis.
 
-**Algorithm — comorbidity-guided pharmacologic escalation in osteoarthritis (pp. 787–789)**
+**Now:** it can be tried in the erosive form of the hand<span class="study-source-link"> (ACR, 2026)</span>.
 
-```flow
-Combine core exercise, weight loss, and assistive devices with topical NSAIDs first-line for hand, knee, or foot OA (p. 787)
-Are symptoms persistent, polyarticular, or involving the hip without CKD stage IV-V (eGFR under 30) or major GI or cardiovascular contraindications (p. 788)?
-yes: Try an oral NSAID at the lowest dose, and watch the kidneys, the blood pressure and the heart. If the stomach is at risk, add a PPI or use a COX-2 inhibitor
-no: For one or a few painful knees or hips, inject a glucocorticoid into the joint, at most 3 times in 6 months. Other options are a short course of acetaminophen, up to 3 g/day, or duloxetine
-Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
-```
+<p class="section-sources">Sources: <a href="?chapter=52#p787">Hazzard pp. 787–788</a>, <a href="?chapter=68#p1061">1061–1062</a>, <a href="?chapter=76#p1173">1173</a>; Harrison 22e, p. 2955; Beers, 2023; ACR, 2026; NICE NG226, 2022; labels of diclofenac gel, duloxetine and tramadol.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-38f357fdf35289d175b07a3e">Asked 2x · 2024</a></p>
 
-<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1061">Ch 68 pp. 1061–1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); Harrison 22e p. 2955; OARSI (2019). <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226 (2022)</a>; <a href="https://doi.org/10.1136/annrheumdis-2021-220266">EULAR on joint injections (2021)</a>; <a href="https://registries.health.gov.il/Medicines/020%2016%2020534%2000">Israel Ministry of Health registry, Acamol leaflet (2025)</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e">Asked 3x · 2024</a></p>
+## The injection into the joint
 
-## Surgical interventions and prevention
+**Exam:** an old woman with an eGFR of 28 hardly leaves the house, mostly because of one knee. Physiotherapy hardly helped. **A steroid injection into the knee eases the pain for up to 2 months.** An NSAID is forbidden at this eGFR, also as an injection into the muscle. Washing out the joint does not help.
 
-Consider surgery when **significant pain and disability persist** despite maximal nonpharmacologic and pharmacologic therapy. Candidates must be medically fit for the operation. Shared decision-making aligns expectations, satisfaction, and functional goals.
+**It suits** one or a few joints that still hurt although he takes tablets, best the knee and the hip. The hip is injected under ultrasound.
 
-**Osteoarthritis surgical procedures, indications, outcomes, and risks**
+**Exam:** at most 3 injections within 6 months.
 
-| Procedure | Primary indication | Outcomes and key risks |
-| --- | --- | --- |
-| Arthroscopic debridement and lavage | Loose bodies, meniscal tears, impinging osteophytes | In most studies no better than placebo or sham surgery; Osteoarthritis Research Society International (OARSI) and NICE advise against |
-| High tibial osteotomy | Unilateral knee OA with varus malalignment | Shifts load laterally and delays arthroplasty; ~25% failure at 10 years |
-| Total joint replacement | Severe, refractory hip or knee OA (mean knee age mid-60s) | Peak gain at 3–6 months, plateau at 9–12 months;<br>implants typically last ≥15 years;<br>20%–30% dissatisfied; nearly 100% hip vs ~80% knee pain elimination (~1%/year loosening/infection);<br>higher revision with diabetes, obesity, or age <65 |
-| Unicompartmental knee arthroplasty | Localized medial knee OA | Smaller incision, faster recovery, fewer deep-vein thrombosis (DVT) and infections, but shorter lifespan and higher revision rate |
-| Arthrodesis (joint fusion) | Severe wrist, ankle, or first MTP OA; salvage after failed knee replacement | Trades joint motion for stability and pain relief |
-| Hand procedures | Refractory thumb-base (first CMC), PIP, or DIP OA | Trapeziectomy preferred for first CMC (complex procedures raise complex regional pain syndrome and infection risk);<br>silicone arthroplasty for PIP except second PIP (arthrodesis);<br>arthrodesis for DIP |
+**Now:** at most 3 to 4 a year in one joint<span class="study-source-link"> (EULAR, 2021)</span>.
 
-**Advanced age, obesity, and comorbidities** may temper gains and raise complications, yet should not block surgical referral, and neither should smoking or sex<span class="study-source-link"> (NICE, 2022)</span>. Instead, these factors inform shared decision-making alongside expected benefits and recovery demands.
+**Before a new joint** leave 3 months between the last injection and the operation, because of infection. An anticoagulant does not forbid the injection, unless he bleeds very easily.
 
-**No therapy currently prevents** structural progression of OA, although biomarker research targets preclinical intervention. Theoretical prevention focuses on normal body mass index (BMI), avoiding repetitive joint strain, and correcting malalignment. Regular aerobic activity, such as walking, also supports joint health. Aim for at least 150 minutes/week of moderate-intensity or 75 minutes/week of vigorous-intensity exercise.
+**Do not inject** hyaluronic acid, platelet-rich plasma or stem cells. Botulinum toxin and sugar (prolotherapy) are not advised for the knee and the hip either. The book leaves hyaluronic acid as a last try when all else failed.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard p. 789–790</a>; Harrison 22e p. 2956; OARSI (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p788">Hazzard pp. 788–789</a>; ACR, 2026; EULAR on joint injections, 2021; Beers, 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
+
+## When to operate
+
+**Send him to the surgeon** when pain and disability stay although everything was tried. Age, weight, smoking and other diseases are no reason not to send him<span class="study-source-link"> (NICE, 2022)</span>. He must be fit for the operation and want it.
+
+**Which operation**
+
+| The operation | For whom | What to know |
+|---|---|---|
+| **New knee or hip** | The whole joint is worn. | Best after 3 to 6 months. Lasts 15 years or more. 20% to 30% are not satisfied. |
+| **Half a knee** | Only the inner side is worn. | Faster recovery, fewer clots and infections, but **more second operations**, and harder ones |
+| **Cutting the tibia (osteotomy)** | One bow-legged knee | It delays the new joint. 25% fail within 10 years. |
+| **Fusion** | Wrist, ankle, big toe, or a new knee that failed | It is stiff, but free of pain. |
+| **Thumb base** | Splint and drugs failed. | Take out the trapezium bone (trapeziectomy). Bigger operations are no better and do more harm. |
+| **Finger joints** | Splint and drugs failed. | Middle joints (PIP): silicone, but fuse the index finger. End joints (DIP): fuse. |
+
+**Will the pain go?** In almost all patients with a new hip, but only in about 80% with a new knee. About 1% of the joints fail each year, loose or infected.
+
+**A new knee that does not straighten,** even when you help: long and gentle stretching. More: [Rehabilitation](?chapter=55s).
+
+**No arthroscopy for the pain:** cleaning and washing the knee works no better than a sham operation.
+
+A second operation is more common after a new joint with diabetes, with obesity and in younger patients.
+
+<p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard pp. 789–790</a>, <a href="?chapter=55#p825">825</a>; Harrison 22e, p. 2956; NICE NG226, 2022.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
+
+## Why the joint fails
+
+It is a failed repair of the whole joint, not simple wear. **First the surface of the cartilage frays** (fibrillation). Then the cracks go down to the bone, pieces break off, and in the end the bone lies bare. The bone below gets thicker and forms cysts, spurs (osteophytes) grow at the edges, and the lining is inflamed.
+
+No drug stops this. A normal weight, no overload of the joint and regular walking are the best that is known. Aim for 150 minutes of moderate exercise a week, or 75 minutes of hard exercise.
+
+<p class="section-sources">Sources: <a href="?chapter=52#p781">Hazzard pp. 781</a>, <a href="?chapter=52#p790">790</a>.</p>
 
 ## Book quirks
 

@@ -18737,18 +18737,6 @@
       "firstSix": "If using opioid medications for acute",
       "sha256": "8c47234668dedd860a8f867ae639a1ce7281cc696a0425ebd2e4354128f9b3fe"
     },
-    "question/mcq-08422871dc127dcc0309a5da/trap@123359ccc05ac7b1bc61c14c2d10233ec2e578b00a944446db44b4fef913db4c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3690",
-      "firstSix": "Opioids generally do not produce seizures",
-      "sha256": "3de9c7a6d775b01e7cf825eb8ec0075351c78e6df81a0d6cef1857f236e97cf2"
-    },
-    "question/mcq-08422871dc127dcc0309a5da/trap@38ee9cd63ed800016f8e8335740ce9be3c4dc13a2311215f9144ba216897dcbf": {
-      "source": "Harrison 22e",
-      "locator": "p. 3690",
-      "firstSix": "Opioids generally do not produce seizures",
-      "sha256": "3de9c7a6d775b01e7cf825eb8ec0075351c78e6df81a0d6cef1857f236e97cf2"
-    },
     "question/mcq-0843216d1d80b289ce4c2fe0/opening@313d524647d90aff03b1da078da457a6e4850780288618d565f9e4b0e9d12770": {
       "source": "Hazzard 8e",
       "locator": "p. 673",
@@ -72086,18 +72074,6 @@
       "firstSix": "Using either a COX-2 selective inhibitor",
       "sha256": "0f45c5471ddc4a9cc83f53acebdf08b1f4d40c46a441c9c9fca32d54f7ee4507"
     },
-    "question/mcq-38f357fdf35289d175b07a3e/option/0@440a7e82458447e308a120af5d75e3e51fa3a3a5e2fce90601259e2020f610e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "They can effectively relieve painful OA",
-      "sha256": "1040d27b5a0de21eb4716c125d2b43e5fda787a7d8845021fdd087390b4f4ea8"
-    },
-    "question/mcq-38f357fdf35289d175b07a3e/option/0@9401fd901d62f0e249f4a63492e5037522e24032db31b077ea6c6a53535d7534": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Prescribing these medications to patients with",
-      "sha256": "71dd4228161128b2d1d079a7bfa57b37b9001b00d9d89485d2affb9e41db76ce"
-    },
     "question/mcq-38f357fdf35289d175b07a3e/option/2@8a1b3698ecc7833b50cf5f282dcf7f006e853dc6939e381a3326665f2bf5f08b": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 6",
@@ -72111,12 +72087,6 @@
       "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
     },
     "question/mcq-38f357fdf35289d175b07a3e/option/3@9bb3ebdcd0cd2ba05ac764cb95397245d72dec17274d452d19dfe9a9564aef15": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1173",
-      "firstSix": "Nonsteroidal anti-inflammatory drugs NSAIDs are one",
-      "sha256": "f1f804423db79fd029e6cd44493e67c7b1e32e5151d26b3faf99c8ae66175190"
-    },
-    "question/mcq-38f357fdf35289d175b07a3e/option/3@caf48a9c1450939a48e2d2f5776fa0707341c23765bd214f1ee8fc05e74a3feb": {
       "source": "Hazzard 8e",
       "locator": "p. 1173",
       "firstSix": "Nonsteroidal anti-inflammatory drugs NSAIDs are one",
@@ -81474,59 +81444,17 @@
       "firstSix": "In geriatric patients greater than or",
       "sha256": "e9ddca140f07615c0e072ee6bd534aed9c16e51ca40d86e51cba4d46359bf64a"
     },
-    "question/mcq-428fd709c8a5b99849616566/opening@aa2a5db08afafaeed6c9055ea3d957bdbe848ab238588c0d5fc0fdb1c62108f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 785",
-      "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
-      "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
-    },
-    "question/mcq-428fd709c8a5b99849616566/option/0@1ec28a333a83e31c65426b96f68e0320d8b6dcd077199e5f78942d9d18897594": {
-      "source": "Hazzard 8e",
-      "locator": "p. 785",
-      "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
-      "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
-    },
-    "question/mcq-428fd709c8a5b99849616566/option/0@cd4d6ab59bf3d7d5a8defc02e3d18bf75ce8ada319673d415146f4fdcb56e0d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 785",
-      "firstSix": "Exercise Strongly recommended Conditionally recommended Hand",
-      "sha256": "2a27ca5ebbf758e9a57cb596bc9332e9764f5d30140973064d70702f1c31145d"
-    },
     "question/mcq-428fd709c8a5b99849616566/option/1@8a9f8338fbf705208fbf3303c370c73566396df5209567dccaaa8a770556d81f": {
       "source": "Hazzard 8e",
       "locator": "p. 785",
       "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
       "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
     },
-    "question/mcq-428fd709c8a5b99849616566/option/2@40e42d595704b590fd4f45c8318044470cd3d2c7b1ec067810798e6bac8d8ef1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 785",
-      "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
-      "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
-    },
-    "question/mcq-428fd709c8a5b99849616566/option/2@8defb4a7f3b11f045b7d43b8f8dedff96d74c3619c7b42acf5ed317d4e59c06c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 786",
-      "firstSix": "Hand orthoses may benefit patients with",
-      "sha256": "5917659fbad7bbda9bd0267fd3b3ed3632d6ffba202ca580ab1781cffb712cfe"
-    },
-    "question/mcq-428fd709c8a5b99849616566/option/3@29c1d5f1b2236bc676aca9ce254747df485448dbce72c728877e430695cef17e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 785",
-      "firstSix": "Exercise Strongly recommended Conditionally recommended Hand",
-      "sha256": "2a27ca5ebbf758e9a57cb596bc9332e9764f5d30140973064d70702f1c31145d"
-    },
     "question/mcq-428fd709c8a5b99849616566/option/3@5629b50a8a92cb26c10877287e656c0728746eb424879a4ac176564633484b09": {
       "source": "Hazzard 8e",
       "locator": "p. 786",
       "firstSix": "In contrast the efficacy of acupuncture",
       "sha256": "8857446b74b81e67a449fa9f9a2c96a8947a578591cca01853e7cf52ad077414"
-    },
-    "question/mcq-428fd709c8a5b99849616566/trap@c06abc439da32d4b7040329cf7c0d6b2593636466eb3813046e28b2ade0133c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 785",
-      "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
-      "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
     },
     "question/mcq-42975f36d3ae5968e8c461bb/opening@348a2c6a686736e4f335b57179ce5349dd554a69388b79fe7443c7395ec5e3e4": {
       "source": "Harrison 22e",
@@ -117721,30 +117649,6 @@
       "locator": "p. 787",
       "firstSix": "Topical NSAIDs Topical NSAIDs such as",
       "sha256": "95703e1533638c35ac9c233486301573e215732967506b13ffd6d4df903f263b"
-    },
-    "question/mcq-62ae06de1c449ded9bcc6fc1/option/1@7e288111d18c24f2f73efe6c1744205795e1462d982c2f16291b3c261e59737d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "At the very least OA should",
-      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
-    },
-    "question/mcq-62ae06de1c449ded9bcc6fc1/option/1@bedbebad15d0006983eb4feb4c2004898a0ecc45c05a2c383c4538aa0d04aae5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "At the very least OA should",
-      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
-    },
-    "question/mcq-62ae06de1c449ded9bcc6fc1/option/2@56643db501a4b777f0fa52848f5b863510037d492d14f1975a7aaa8e1ab3fe53": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "At the very least OA should",
-      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
-    },
-    "question/mcq-62ae06de1c449ded9bcc6fc1/option/2@76a3b826e3324dbc01935d306db28358919aed5fe2988f64ffa901cb63a10630": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "At the very least OA should",
-      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
     },
     "question/mcq-62ae06de1c449ded9bcc6fc1/option/3@1e7ff8fd2c664896282eb9a064ba7718c03298a4085b44e27d9c44ca7d597b21": {
       "source": "Hazzard 8e",
@@ -205592,12 +205496,6 @@
       "firstSix": "Braces and taping A tibiofemoral knee",
       "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
     },
-    "question/mcq-b2df2334a0b1e4a0c9bda0d1/option/0@2a7a5f87c2abc6fce83812888858bbc83db3d94e2dd285a4324caf13b93349da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 786",
-      "firstSix": "Braces and taping A tibiofemoral knee",
-      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
-    },
     "question/mcq-b2df2334a0b1e4a0c9bda0d1/option/1@f40d8c8788a4b37a7f41107d78bef46906e6e33fdfc6fd9ff5cbf53640debf84": {
       "source": "Hazzard 8e",
       "locator": "p. 786",
@@ -218772,18 +218670,6 @@
       "locator": "p. 787",
       "firstSix": "Cold or cryotherapy can be administered",
       "sha256": "c890ae769515dd5beb8f4030f9348ccad24613d0a8092f4f26f00201547107fd"
-    },
-    "question/mcq-be42dc9ffed6104e5fdedf88/trap@39ffb7e90bafc3bbbc172653430c12f06785bca933d3646124c71d2625523c9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "Patients should also be instructed to",
-      "sha256": "5264ae3232d33c7957d6a00cfeaf53ca7cfed20d829b733fe133509df0b64941"
-    },
-    "question/mcq-be42dc9ffed6104e5fdedf88/trap@54d76ecb0efaf717138942c1bc007c6fe59815225fb78ee3640abc62e19b1167": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Transcutaneous electrical nerve stimulation TENS a",
-      "sha256": "03dab1130336b4f4559f7d03912ddc36118e3cff22da325163468d2ac44a3ef1"
     },
     "question/mcq-be56fc9b9d7e01d096299431/opening@d1ef2cdb4d5cc674e445209c5f7404a4a5588cd2f9931aab161e788c320f523b": {
       "source": "Harrison 22e",
@@ -249588,18 +249474,6 @@
       "firstSix": "Other options The use of serotonin",
       "sha256": "c01534f05f71fb83cae09b2c1428e726b5145f4faaa1cb3869bf1f81f0ddd6d2"
     },
-    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@c9a4cb72b891630761f2d0ec0bd718db7019bef702e9d302a34f4b5d3c371567": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Like other narcotic agents it can",
-      "sha256": "177c942c9811b8cce2daeff92c9b702721ae57c317d57ae9a2fcd54250f90d6c"
-    },
-    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@d7b586fe8a4871c37937df93f9e3d9b74959978e30184d97f2617a8cb761cd4e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "It can relieve pain in patients",
-      "sha256": "63daaa1aa33a7c82f4c9a811e45b1df2444bc4b19a3a93eb2579cdec3754b99c"
-    },
     "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/3@0804c2b0b2bfec4af3f3133554ad4dc11c5a38f6715f002e2911d35b2028c00b": {
       "source": "Hazzard 8e",
       "locator": "p. 788",
@@ -252089,12 +251963,6 @@
       "locator": "p. 789",
       "firstSix": "Benefits may be short-lived however and",
       "sha256": "5262db54498bfb877ae3011e5a646345093badc40e9b6e9452e1bcc4beb996d4"
-    },
-    "question/mcq-df7cdf261f46a089b090d1a5/option/2@45610d128d50cb4ea0b0b1460f5c3beda48eb5971c2d5edca9783c75653e783e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 789",
-      "firstSix": "Arthroscopic debridement or joint lavage alone",
-      "sha256": "23495c66cbe2fb69dac011bf7d87a014b4f0f60fd519c9043ba0faf4b02675d8"
     },
     "question/mcq-df7cdf261f46a089b090d1a5/option/3@56a131eaeac6ce25a7db029fb73af576749b00b5209f9f4f8ee71b03fed484fc": {
       "source": "Hazzard 8e",
@@ -282006,12 +281874,6 @@
       "locator": "section: HEPATIC ENCEPHALOPATHY",
       "firstSix": "Precipitating factors include gastrointestinal bleeding uremia",
       "sha256": "515fa423ad38ed6317b032124ff54c3a2eb5fc6131b2c27c32fe0dd929c84fcd"
-    },
-    "question/mcq-f9e892b5075dd7e34fcffd08/opening@8d6e21c12cc0a86478c041dd9a6e659cb2e9c741686d43f401e88d0ae98eaccc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "More potent narcotic medicines such as",
-      "sha256": "4843aa77a7bd875d1cbe6ffa65c7667a38315d65a18fc45e842d81bdc8aabeda"
     },
     "question/mcq-f9e892b5075dd7e34fcffd08/opening@9db8179b01e91c79f3048b762942fb6a06e51c868d1c49c04724389f3602d283": {
       "source": "Hazzard 8e",
@@ -338747,30 +338609,6 @@
       "firstSix": "However usually 2 years between tests",
       "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
     },
-    "study/52s/diagram/2f43546b11d99d973916@211b1359bc2c4e97bbd7fcc2bc3a0377fc5316d7f9e2e04e7f0beddecba7e2e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "Initially the medication should be started",
-      "sha256": "fa61fe821ed0a9e1c0e8d3da5414c1c1a419db2e56c62f330833e303d4235e19"
-    },
-    "study/52s/diagram/2f43546b11d99d973916@d8ff6ba5eae217bf6fb15fc26c2429bec29a6dfd6d69d4aa60671d2eee228098": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Using either a COX-2 selective inhibitor",
-      "sha256": "0f45c5471ddc4a9cc83f53acebdf08b1f4d40c46a441c9c9fca32d54f7ee4507"
-    },
-    "study/52s/diagram/a3fd8847bb875f037c81@40f374254237b07f2bd51bd9f86dd50fc2d1e81423c709736c69ffc60b9713eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "The FDA has reduced the maximum",
-      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
-    },
-    "study/52s/diagram/a3fd8847bb875f037c81@df6aafcb72a82f037f43b4a6eb31912c4d072dd1ceafd5280bb9b92cf3411833": {
-      "source": "Hazzard 8e",
-      "locator": "p. 789",
-      "firstSix": "More than three injections within a",
-      "sha256": "e76368c4cd470d6ba9e577d2868441d0fe1a163d7dc4eca1606354d8f759659c"
-    },
     "study/52s/row/1b17691884c8a97db1fa@c21314559f9d37985a06033cb70990a30871273cbeffb1c37a953d53cec36b9b": {
       "source": "Hazzard 8e",
       "locator": "p. 786",
@@ -338951,12 +338789,6 @@
       "firstSix": "Involvement of more than two metacarpophalangeal",
       "sha256": "4469e9b1cbe16138d02bfa2d0efcf2b8cdf3a3a965860d7dcab93cfd86bbe286"
     },
-    "study/52s/sentence/018b80dab1d3c6f9a3d4@018b80dab1d3c6f9a3d464e23077f7d4f736e9d3d06eff2e9adf5192fd6288f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 784",
-      "firstSix": "There are nonpharmacologic pharmacologic and surgical",
-      "sha256": "8be717f13176b289ff4d45eb7256a4bf428bec64f5e2dc990a7342a3e8477ecc"
-    },
     "study/52s/sentence/028e6361ec8b0c8a135d@028e6361ec8b0c8a135d9e7495fba2ebfda05c40b94eaa8358d32eec4c7f4356": {
       "source": "Hazzard 8e",
       "locator": "p. 779",
@@ -338969,29 +338801,11 @@
       "firstSix": "Among older adults recreational walking jogging",
       "sha256": "003926d60b8bcd10d8abc8e2199e56a7914a6f129e90d179ff41db11ffad5ab2"
     },
-    "study/52s/sentence/0716b98a8e86d55b3d96@0716b98a8e86d55b3d96694517b614f36e7f664eb0f07a6415033f138fd10fc4": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.3.11",
-      "firstSix": "Do not routinely offer insoles braces",
-      "sha256": "f1898ed8b0e3bfd261afa65b4e49e9001389e439ab6a27ba712e55e975e3546e"
-    },
     "study/52s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/52s/sentence/10f3907e55953fef1c9b@10f3907e55953fef1c9bb0e18a4e6bf9427b6cc6cbfffff3667e51d89832e19c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "Initially the medication should be started",
-      "sha256": "fa61fe821ed0a9e1c0e8d3da5414c1c1a419db2e56c62f330833e303d4235e19"
-    },
-    "study/52s/sentence/11b334ae49de3011b847@11b334ae49de3011b847556807a50430f2086352b803af749aaa172206dd6177": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.1.1",
-      "firstSix": "Diagnose osteoarthritis clinically without imaging in",
-      "sha256": "2808e3796c2b973f7f1ffe6789702527220a758908d5220a75f16a791464289b"
     },
     "study/52s/sentence/15c82a8fd853510cc779@15c82a8fd853510cc779911c58856e22d4ab26be58842a2e12e7703584c634f7": {
       "source": "Hazzard 8e",
@@ -339005,29 +338819,11 @@
       "firstSix": "חימום או קירור מקומי 2",
       "sha256": "8edab46be6a570c353534a4a7df39f5b74ba864edbd88d817bfe4dab9ffbc148"
     },
-    "study/52s/sentence/18ba6e2d973af25872c0@18ba6e2d973af25872c0d9d479c8ced68cc557bcd98a2eba36369314634635c5": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Strong Low In people with hip",
-      "sha256": "f2166b2f1ca2a99bb035d6708ccbcfefd47c7b038bdd9e590f6ffa53883d9733"
-    },
-    "study/52s/sentence/19d22cb09bd3064743fa@19d22cb09bd3064743fa5af8975bf8cf17df13eedb41fe90a2eb8a6c6f45534a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 784",
-      "firstSix": "Mobilization of the sesamoid apparatus and",
-      "sha256": "5ab49d05f594e0084de979a81bd2f94f8a3bbb3be36032653f6161cef6d766d8"
-    },
     "study/52s/sentence/1f83d984943812e16509@1f83d984943812e16509d1f47c2026ee0b244dad9fcff73ae4b8a5cba05fc26d": {
       "source": "Hazzard 8e",
       "locator": "p. 779",
       "firstSix": "Overall there is a 1 in",
       "sha256": "87fb47251cb33538b4efd1cf2f925e95363e2e595295539a4c9db9d4a26d9dab"
-    },
-    "study/52s/sentence/24c9b6f0b8ed94b5a4bf@24c9b6f0b8ed94b5a4bf17d4609855523a7ae9da89941e3c05244614d6874903": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "a NSAIDs include Non-selective diclofenac diflunisal",
-      "sha256": "d2a6678aad060dba94ad43ec5082de8d20b0526dd376d1217e8efec67d7367dc"
     },
     "study/52s/sentence/269671324dfad3cb2505@269671324dfad3cb250560d70c76618e8a9227cebe6e4a1834a31e0742f65f75": {
       "source": "Hazzard 8e",
@@ -339065,41 +338861,11 @@
       "firstSix": "These criteria only apply to patients",
       "sha256": "595a1768efa9c469fe3408393c7b3322144d36d1e3bc67e786df58afc3a1f6de"
     },
-    "study/52s/sentence/3d0fc16a1c94af517be1@3d0fc16a1c94af517be1a140d202abce559cf26f7cf110275118097f0cb40cc6": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.6.3",
-      "firstSix": "Do not exclude people with osteoarthritis",
-      "sha256": "aca66a68908f620c48171460d35c843cc852baa05c04bf0840b5956c260ce1d9"
-    },
-    "study/52s/sentence/4fa215f7b8501675d91c@4fa215f7b8501675d91c198c018c96207a478b80d10acb7e90d94debfabf294d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "It can relieve pain in patients",
-      "sha256": "63daaa1aa33a7c82f4c9a811e45b1df2444bc4b19a3a93eb2579cdec3754b99c"
-    },
-    "study/52s/sentence/5455d209123c31090345@5455d209123c3109034523bd645a1db7c7988fb6d296998992a1327f182effc4": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.3.8",
-      "firstSix": "Do not offer acupuncture or dry",
-      "sha256": "e678c139c54b0c4fb08d8682ab531f2dcde08374e6a2fe3bb9b1bc631ad78f37"
-    },
     "study/52s/sentence/5908eef8df834407d96e@5908eef8df834407d96eda011e7d8cf7b921d307eb26996fcb64dae4eb920266": {
       "source": "subspecialty/2024a_paper.pdf",
       "locator": "PDF p. 5",
       "firstSix": "טיפול בחוסמי משאבות פרוטונים PPI תורם",
       "sha256": "6eba15912e18278d3399c131f329504f1116b4eaacde88531e9a84961ffe9c22"
-    },
-    "study/52s/sentence/5a5276f7dae09cdf1bc5@5a5276f7dae09cdf1bc5a3fddd742a523b652c480b5ec4d4f993d82ef4f35466": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Moderate In people with knee",
-      "sha256": "1a1b6ddd2f3cfec2c9aaa810a9c004598e01268d6f75b7ec08e5fe05815acf24"
-    },
-    "study/52s/sentence/5bfe32fa3e5a0dd0fbea@5bfe32fa3e5a0dd0fbea48eb57955ad6ad33182b1f9605b0bc97389a5ccf34f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 780",
-      "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
-      "sha256": "b2b337172b0a691fb1c239760f770b8e24c4265b65f8caf5829d52ff20e0900f"
     },
     "study/52s/sentence/5d565bdef00c7f2e549d@5d565bdef00c7f2e549d1e0b00cf63ecc70ec68bbe36df39557820d0f513253f": {
       "source": "Hazzard 8e",
@@ -339113,23 +338879,11 @@
       "firstSix": "While a few uncontrolled studies have",
       "sha256": "3928e07ad1c00cadca33852f5ff1f1846199ca366e2c8455fb76a11611473a45"
     },
-    "study/52s/sentence/727495809030c92ebe4d@727495809030c92ebe4d42234730659644fc36ce69fbe6c89ae199edcc3cd238": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Moderate In people with erosive",
-      "sha256": "407c17f28af1188a988a38305b35c0ac59f734f409727cfba4f40dc7d80c54cd"
-    },
     "study/52s/sentence/729c713913f8c8185a6e@729c713913f8c8185a6e55490e06895d15d01821026a05a87b293f6eef6349c3": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 16",
       "firstSix": "אוסטיאוארתריטיסDegenerative Arthritis ג",
       "sha256": "bdc1eaec3f321cc49530e0fd66a0b4ef69fcd2c947869560c9e54f5b80f1bbf2"
-    },
-    "study/52s/sentence/75ee40084889b55b8ae7@75ee40084889b55b8ae76dc0cd236003b72055ab37388012b09f3d1c30e71b4b": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
     },
     "study/52s/sentence/77d68d84a5be39702da0@77d68d84a5be39702da0c8b812778f56e93a7c5655f596db59718a70b03b9ad0": {
       "source": "subspecialty/2022_paper.pdf",
@@ -339137,41 +338891,11 @@
       "firstSix": "שימוש בסד ברךknee brace מייצב את",
       "sha256": "549642e7c1e86c40f60cc65c574c32f39c8e2e360a2d8636e59ab3635212444c"
     },
-    "study/52s/sentence/7c8ac1e46873b0fc1555@7c8ac1e46873b0fc1555574c6b07b3e84da63b50171b2c70fac0dc1393667009": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
     "study/52s/sentence/7f2a25636fa7092a0268@7f2a25636fa7092a02680bfac50c97bc3e50a181ccebffe43a8b8307bc9a46a2": {
       "source": "Hazzard 8e",
       "locator": "p. 787",
       "firstSix": "Similar to capsaicin topical NSAIDs are",
       "sha256": "0428fd8e13c2aa2352468814642f563bd8d575abb26d7ffa4a5e095d583c45b1"
-    },
-    "study/52s/sentence/7fe20bf3d2f45689da38@7fe20bf3d2f45689da381890cc1ad656818f7f8d5ceac34de96376f4de56fde4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 784",
-      "firstSix": "There are nonpharmacologic pharmacologic and surgical",
-      "sha256": "8be717f13176b289ff4d45eb7256a4bf428bec64f5e2dc990a7342a3e8477ecc"
-    },
-    "study/52s/sentence/858f58823687af483105@858f58823687af483105601880245fbe0127ca4c37a7e26b7aae0388d04d5d0b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "At this time efficacy in treating",
-      "sha256": "7fd99672d446634b2ad7042ddfe3ab99367762cda8c56325985c400ca2e0254b"
-    },
-    "study/52s/sentence/8ad5a09d382fa32df8be@8ad5a09d382fa32df8bed8e2c7ca2ed3d3b8c8fa78234fb7e5e0681fa978a1ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "Rubefacients containing salicylates eg trolamine salicylate",
-      "sha256": "62f6a8ad9ba9a7a1205068ab5e43696fc1af050b74eafdc4c057052cbc5967f6"
-    },
-    "study/52s/sentence/9155ef5d0452772274f3@9155ef5d0452772274f337b86d1353c549b4b03d61797ac2f0fa6c63f9924a55": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "2 dependent on type of brace",
-      "sha256": "6a48577248fec6d497b6cf81d7cc0be17cf017776f906981ff3a557b0727f128"
     },
     "study/52s/sentence/95a021a982ef0f1a9829@95a021a982ef0f1a982932def7dddadbf564a4d8a17eb916101a858c06bfb4b5": {
       "source": "subspecialty/2024b_paper.pdf",
@@ -339209,12 +338933,6 @@
       "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
       "sha256": "b2b337172b0a691fb1c239760f770b8e24c4265b65f8caf5829d52ff20e0900f"
     },
-    "study/52s/sentence/ac1f007505b15b1c96c8@ac1f007505b15b1c96c8be7f7364452ff1e48da63ece6193796dde99b8ed6a88": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Strong Low In people who have",
-      "sha256": "01c8c583384179d0e40e53bc175b26f033a9460a998a9d385260355ee3cc0994"
-    },
     "study/52s/sentence/ae15f6b0740ba2bea2d3@ae15f6b0740ba2bea2d323e4717a1ed563b2269b5d5b9fcadb727012127c762b": {
       "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
       "locator": "section: warnings",
@@ -339244,12 +338962,6 @@
       "locator": "p. 781",
       "firstSix": "Patients may also complain of morning",
       "sha256": "a0583a3a299de25b9ffd8677795ce29855d366d898cdd8fdaa4964f5eb13c8a8"
-    },
-    "study/52s/sentence/b984640f57c478da83b8@b984640f57c478da83b856733a8f17ab8d40dc2a747a1c85bce728d1bab58b28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 786",
-      "firstSix": "With foot OA footwear known as",
-      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
     },
     "study/52s/sentence/bba1e1995ca58af621b7@bba1e1995ca58af621b786381f96c44b76211d9338e6aba679a533b771a9288e": {
       "source": "Hazzard 8e",
@@ -339299,41 +339011,11 @@
       "firstSix": "Varus alignment or knee extensor muscle",
       "sha256": "36bee68bb4bddc85d67aa8f8b5a955088dddb04b9c200243885ba9337da61e15"
     },
-    "study/52s/sentence/ca539cef69d561e409b9@ca539cef69d561e409b9911a5ba96183f2532bfa64b63d2eca3bea0058c57360": {
-      "source": "Hazzard 8e",
-      "locator": "p. 789",
-      "firstSix": "More than three injections within a",
-      "sha256": "e76368c4cd470d6ba9e577d2868441d0fe1a163d7dc4eca1606354d8f759659c"
-    },
-    "study/52s/sentence/ce0a8cd9fe19936cf983@ce0a8cd9fe19936cf9837a6ac636ffb2e55332808ccbd5da517d72031080c3cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 786",
-      "firstSix": "With foot OA footwear known as",
-      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
-    },
-    "study/52s/sentence/cf84012f835312d50439@cf84012f835312d50439b060cd32cb4151d06bb22733159693afc32ac3cd1dc0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 786",
-      "firstSix": "With foot OA footwear known as",
-      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
-    },
     "study/52s/sentence/d0b733efb2c359f1b45a@d0b733efb2c359f1b45a6f164d6988afe1167340f206ce584e26a46b8484be33": {
       "source": "Hazzard 8e",
       "locator": "p. 782",
       "firstSix": "Prominent bony enlargements of the DIP",
       "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
-    },
-    "study/52s/sentence/d0c9d1541e150befc544@d0c9d1541e150befc544e25e9b7657174fd29a3068a8f33ee67e52c02f6eb5a5": {
-      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
-      "locator": "section: warnings",
-      "firstSix": "right before or after heart surgery",
-      "sha256": "8f4ce35ce03a85b30fbfb3453b2ce33a5b6fd5e896189c9f357d78175bf9e38e"
-    },
-    "study/52s/sentence/d8b8bd9028193ea65420@d8b8bd9028193ea654200f88293b081fce0eb1e6079bcf39d66ab910b6cfe9fe": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Low In people with knee",
-      "sha256": "2c5c79352da38d396acef6c892ef38db1d39475321c82febca7d5d86a261eb32"
     },
     "study/52s/sentence/e5626e7f0247e2735446@e5626e7f0247e273544699b7c888077e93b00d330123c19723be4e3af2088da6": {
       "source": "subspecialty/2020_paper.pdf",
@@ -339353,29 +339035,11 @@
       "firstSix": "In the case of the first",
       "sha256": "1b1a45ab9cc60e8f2019fe0d8eb2e8456bb9c1a3b7e6c604dee4907dc71c5c4f"
     },
-    "study/52s/sentence/eaf172b9ae20a6a668b4@eaf172b9ae20a6a668b4eb60620bdb1ce5811c3f9fe4eb54008a6d9e40d929dc": {
-      "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "We found two RCT in knee",
-      "sha256": "28abfccc4dd72eb8aac9601b857843cd1705741ffff64389317d8d96324d3622"
-    },
     "study/52s/sentence/f1afce82ae7685fbae8a@f1afce82ae7685fbae8a2e8f382b0ddf9877ccc7c8a1514861beb0addf934f50": {
       "source": "Hazzard 8e",
       "locator": "p. 786",
       "firstSix": "With foot OA footwear known as",
       "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
-    },
-    "study/52s/sentence/f43575ead8a64403cc98@f43575ead8a64403cc98e08d2d1d43ce6c70d29cbfec444098bdd0ece9404f68": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.3.5",
-      "firstSix": "For people with osteoarthritis who are",
-      "sha256": "17ea8d2cdba0653428931798004e050caaa1ca37ced80511ad6df962fd4dac72"
-    },
-    "study/52s/sentence/f450b7e985c1ca01573c@f450b7e985c1ca01573ce2167c5b3b1debbafa1422acb087a278ba5210c00ed5": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Conditional Low In people with knee",
-      "sha256": "632e408c6a3ab1368c06c34d11f022ea685df49b2a3f889e94c56eaadde2a4f9"
     },
     "study/53s/row/012236a15c36883f3986@3c6416b6c2563efa6eec5ef036ef1e616e6f1d860f45b302225e863bb908af64": {
       "source": "Hazzard 8e",
@@ -587589,6 +587253,2584 @@
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     },
+    "study/52s/row/3d7dd1491ed4ae3e7397@40212ed8069e7d37e100ce8f33b81f764d59f19b43b24e990deda0196b059c01": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.3.5",
+      "firstSix": "For people with osteoarthritis who are",
+      "sha256": "17ea8d2cdba0653428931798004e050caaa1ca37ced80511ad6df962fd4dac72"
+    },
+    "study/52s/row/b91c554a681bc9b78274@ae8722cccddc7c0c44d3b522283356bec6720e5c4dcf68580b6bc0f529bc2b09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Patients who undergo surgery often attain",
+      "sha256": "dd628b1b6768bcd9d138dbfad0fe6f2d0a76e8212fa8d091de8e6e831fc20e40"
+    },
+    "study/52s/row/bdc2dbe2047fa8bcd919@3b7e476c5df89845e8bac6ec76c454d402700eddc90191f363f31c5aba885d05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Although the overall failure rate at",
+      "sha256": "38d30b15a1721e32176a4661e8e48aacb04b2b0f641ae390a9a2e12cf86373b4"
+    },
+    "study/52s/row/9b4f24c5d11a84a66b52@7cbd0266038cf4cf9de105c381e99b7092e30439f8a80dce91f8d0583d2792ed": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Daily Per Dose For your arthritis",
+      "sha256": "a465785331078a660d9f0a59e6fc4baeb3c62ddc47407e3f9e8856041923b91f"
+    },
+    "study/52s/sentence/93ca8b09d4ee1804add3@93ca8b09d4ee1804add3b6633de74ec5b61b8757af945ea86c235e3278a932d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "For patients with advanced OA mobilization",
+      "sha256": "77f9ee3e1f061c7c3445fcc91e8f2e813ce038bec8f47f7a6b3139b92e274952",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 784",
+          "firstSix": "Isometric exercises for older adults include",
+          "sha256": "67ca952d8ef1a12ecdc70efa3d114da1d233f05393cc04d8074ec79b79a8d81e"
+        }
+      ]
+    },
+    "study/52s/row/d518ebece6a4d1d93010@71419cca7b8237329f4851943bee4add9c5315cd1b5305c26696fed58183be86": {
+      "source": "Harrison 22e",
+      "locator": "p. 2159",
+      "firstSix": "TABLE 290-3 Differential Diagnosis of DVT",
+      "sha256": "0139c8c3a7cdd5fec8ee806571410ea046db99dc8c28d67b46d6cc182afecde5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2161",
+          "firstSix": "CONTRAST PHLEBOGRAPHY Venous ultrasonography has virtually",
+          "sha256": "50bc14e5ec367ab9136bf3db9031f51b6e419b91264c3df87a3e8f796d957856"
+        }
+      ]
+    },
+    "study/52s/sentence/1221ff96eea47072e4e8@1221ff96eea47072e4e897564714983934d098655cbdb0150bdce3087840be6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
+      "sha256": "2e5a8077b73064335cecb5b03908c7be810aa4ce0ef72ed3b61a17f059d99950"
+    },
+    "study/52s/row/affa4bd43753f4efc750@e2236bb77f6332c89fca7820c4d07acab4ab7d0072869143c01800854842a669": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Laboratory Studies Laboratory tests are unhelpful",
+      "sha256": "609bee2f326b55ebf2cb8183edae78c8bec6f45c71a5333fd1e1b5eb4987e8f4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1055",
+          "firstSix": "Since acute bacterial infection can destroy",
+          "sha256": "e827b6431daed6a4ea8f98a0663734919363d58a16220e02b0864f66d651cc5f"
+        }
+      ]
+    },
+    "study/52s/sentence/6aeaf8f2cb3bf5823d1e@6aeaf8f2cb3bf5823d1e4ee69d6a58509112f0f763b85ded0ba9d2092d53ba9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "The most effective and safe approach",
+      "sha256": "0bfce0a9ad4f7d01c35204b4f15c673ee232f8b64de8b1212d3f8f2ad0d4d870"
+    },
+    "study/52s/sentence/d0faaa402c143c02deef@d0faaa402c143c02deeffe01115902faf11e3e8e521248896029b4fe9cdf1b8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "Patients need to be educated on",
+      "sha256": "51276c7c5e0d7b83ec52728aa4be7dcfd636e830c7ece1712f4625f9a059fae1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 790",
+          "firstSix": "Therefore avoidance of repetitive movements and",
+          "sha256": "9719ecd0eb454fbe221004390d3e6372841e16c7cea0b1b0f0c7ceb3238f57f3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 790",
+          "firstSix": "The Physical Activity Guidelines for Americans",
+          "sha256": "df0fc1231581f1a45ae986bcb2cfc4f02794f5fe567ea66ef7798a49d330c4f3"
+        }
+      ]
+    },
+    "study/52s/sentence/ffefdba6c9b1afe7de31@ffefdba6c9b1afe7de3170628d591b9895819ab3758878b0fb400e326e776ab2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2945",
+      "firstSix": "Positive ANAs are found in 5",
+      "sha256": "6e9774c2e4a5e2bfaec74f1bafeb44c69f99fa978b6583e5820c31b3a2027464",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2945",
+          "firstSix": "Although 4-5 of a healthy population",
+          "sha256": "b87fee4edde5223f76ab75e4cb10e3d438ea43be966293c256ffc7390a946ac6"
+        }
+      ]
+    },
+    "question/mcq-428fd709c8a5b99849616566/opening@6b9f4c2f23841bda8769969a0de9c0aae5643d969ef456786391eaea6369861c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Enlargement of the first CMC joint",
+      "sha256": "a7111f47079299fa3d1ec00c6703800811f9e5180d6bdfa2f0e67bf9d38730a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 786",
+          "firstSix": "Hand orthoses may benefit patients with",
+          "sha256": "5917659fbad7bbda9bd0267fd3b3ed3632d6ffba202ca580ab1781cffb712cfe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 785",
+          "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
+          "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
+        }
+      ]
+    },
+    "study/52s/sentence/2026c0fe16dbd42cf183@2026c0fe16dbd42cf183771b8486b84bfca8550f6551131e93b9488eff4521ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "The risk of revision is higher",
+      "sha256": "826b81ff0b6d495aafa724bec8b6794984cdc10ee8bf491ac28a21c6de510e02"
+    },
+    "question/mcq-428fd709c8a5b99849616566/option/2@fb4fd104226eadc20b84482096a205621e5ad549ad2b9cfd9bc3883e8a2d3ccd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Hand orthoses may benefit patients with",
+      "sha256": "5917659fbad7bbda9bd0267fd3b3ed3632d6ffba202ca580ab1781cffb712cfe"
+    },
+    "study/52s/row/6c56b0c05c867bc96e2c@e1e0571fe072bd33e05fbbd58a3d4cce7a2d5f75b61c31a846622d36d45ac555": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.3.11",
+      "firstSix": "Do not routinely offer insoles braces",
+      "sha256": "f1898ed8b0e3bfd261afa65b4e49e9001389e439ab6a27ba712e55e975e3546e"
+    },
+    "study/52s/sentence/258f3fc6157e7fc5a16d@258f3fc6157e7fc5a16df273950748ffe8277f2a34ab020c51d13bc505ff6958": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Benefits may be short-lived however and",
+      "sha256": "5262db54498bfb877ae3011e5a646345093badc40e9b6e9452e1bcc4beb996d4"
+    },
+    "study/52s/sentence/3fb2c4994a041d636783@3fb2c4994a041d636783b7b4ccc23516d53f7866d9b8b40d0c4caf5acd2283e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "More potent narcotic medicines such as",
+      "sha256": "4843aa77a7bd875d1cbe6ffa65c7667a38315d65a18fc45e842d81bdc8aabeda",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Those who are unwilling or unable",
+          "sha256": "eb3f5990c892be4abee8dd938550e0683d13888b818b1bea7e6552607c6b5e1a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "If narcotic medicines are to be",
+          "sha256": "e5a8222371766261e30629d00ebd69536d5221ca370110a9f76b8d5959e52f27"
+        }
+      ]
+    },
+    "question/mcq-b2df2334a0b1e4a0c9bda0d1/option/0@814badcf02c30a15466ed9bfe243ef8f269d111f10059ac3f77aa213ba44f17f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Braces and taping A tibiofemoral knee",
+      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+    },
+    "study/52s/sentence/661c4f1cc8a0bfb636e9@661c4f1cc8a0bfb636e9196c5d953d8e46056b93f08d78d1016a26d2f46cd872": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "Do not routinely offer paracetamol or",
+      "sha256": "d217f6162bbbcbb607b39fb97533876612b2a8a7d929003d1d5d39c0f84c3577"
+    },
+    "study/52s/sentence/29626c7ce11aeb104662@29626c7ce11aeb104662dcb5a84ac8a60b5ee9b10c2c7dec3f1d2466d02195a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2956",
+      "firstSix": "Currently failure rates from loosening or",
+      "sha256": "9f4d11c1f9df4e210afc7d46ca051348c0d8aacbf07fbf1f7b260d5c51b55084"
+    },
+    "question/mcq-428fd709c8a5b99849616566/option/3@a7e882f18bbe2df34a2a0e692a78276a714cc132d69f83ad8bd968ce65660085": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Clinical trials have demonstrated that it",
+      "sha256": "e96a5a5d7e9dbcf29ff0db659d6679bcab2529fc465a0b7040f3773df062f5de"
+    },
+    "study/52s/sentence/a7e882f18bbe2df34a2a@a7e882f18bbe2df34a2a0e692a78276a714cc132d69f83ad8bd968ce65660085": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Clinical trials have demonstrated that it",
+      "sha256": "e96a5a5d7e9dbcf29ff0db659d6679bcab2529fc465a0b7040f3773df062f5de"
+    },
+    "study/52s/sentence/94f2ba608a9d6f66a11e@94f2ba608a9d6f66a11e42e4c18c7f51b42d7dd3388bd7db5647ddb0e6721848": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Initially the medication should be started",
+      "sha256": "fa61fe821ed0a9e1c0e8d3da5414c1c1a419db2e56c62f330833e303d4235e19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Switching to a different NSAID is",
+          "sha256": "5c445f02fa62521038f31e980c6d3e73e241280d24211ac329cb85e633d9966b"
+        }
+      ]
+    },
+    "study/52s/sentence/8327f73506ccea1f356e@8327f73506ccea1f356e2aed8187c953132132cddc04ba3394494a704f5c4d83": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "There are other common side effects",
+      "sha256": "a1f42abbd5e4ec1730822399560d52cf9e675e3d15fd6886269956db003b634e"
+    },
+    "study/52s/sentence/028e6361ec8b0c8a135d~2@028e6361ec8b0c8a135d9e7495fba2ebfda05c40b94eaa8358d32eec4c7f4356": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "EPIDEMIOLOGY CAUSES AND PREDISPOSING FACTORS Age",
+      "sha256": "23029605d68b9ac5c87087a771d9eecb4068a31ac5d3169969009588d728e3f2"
+    },
+    "study/52s/sentence/fc5f2b3629e39ee2af4c@fc5f2b3629e39ee2af4c2c35c0f58993654b60f2eb9ff6ac664fa99ee1ce0a66": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.6.3",
+      "firstSix": "Do not exclude people with osteoarthritis",
+      "sha256": "aca66a68908f620c48171460d35c843cc852baa05c04bf0840b5956c260ce1d9"
+    },
+    "study/52s/sentence/6c2a10984aca1b701aac@6c2a10984aca1b701aaccda1024e89e90f50b0fd9483971cf249abf8d3fd895f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "The Physical Activity Guidelines for Americans",
+      "sha256": "df0fc1231581f1a45ae986bcb2cfc4f02794f5fe567ea66ef7798a49d330c4f3"
+    },
+    "study/52s/row/96469d570b77429a1a2a@cd61120b0aaeff9a5861358fa51c24718bbaa0b7c9fb6cdb22f821c560a8670a": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Warnings For external use only Allergy",
+      "sha256": "bd485b24ae5f08765217eaae5f68965d90b35997902cc6d0407747409877136e"
+    },
+    "study/52s/sentence/1f7359c6fb13582712c7@1f7359c6fb13582712c71e6bde5897533f8642c6718e309d966ed1a68211e84a": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conditional Very low In people with",
+      "sha256": "6df88c73a46d157658d33a761955ac898743a9a37bd12bca7a66777820e5a8b2",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Moderate for knee/hip very low",
+          "sha256": "55eff1bd10061b49139de30937837024f0ff73c9621a53575b7c18d973f13712"
+        },
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Very low In people with",
+          "sha256": "f2b5bd6f041e3acefaf38d2c35a73f6cd454d9f48cf3703a942463726857c679"
+        }
+      ]
+    },
+    "study/52s/sentence/bed614fc4dc110f25b5b@bed614fc4dc110f25b5bc7f77f4a36344226ce385b438f6fbcc4d870bad17f91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+        }
+      ]
+    },
+    "study/52s/row/cdfe8cff97d0e4fa3717@5f12fc1084d17c16d0594607be697c97e0a80833405a1db4542507f06f45aac5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid short-term scheduled use in combination",
+      "sha256": "12bfe3fcc8d95134afb60b4f64ec2e267bcc1f3e71e006444840d573f2018af2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Using either a COX-2 selective inhibitor",
+          "sha256": "0f45c5471ddc4a9cc83f53acebdf08b1f4d40c46a441c9c9fca32d54f7ee4507"
+        }
+      ]
+    },
+    "study/52s/sentence/580fde8e95dbeb21d979@580fde8e95dbeb21d979d9cbd6d7c7b710181814394337a97286e3c152c16585": {
+      "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Finally although diabetes predisposes to native",
+      "sha256": "7baf5a68bdf921bed6ede7fbb7da023e923d3c6303e19a2f0640d0ad45dd3747"
+    },
+    "study/52s/row/69be9656e620d3821653@b2e63eed13ed578f9391caa2020a216a11640d304cd74cbd37150dc7480782ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Patients with cardiovascular disease are also",
+      "sha256": "b7a26303fde90e561da2335c7c4928c24e724a55d6a72cc866dfe5bc8c6e42dc"
+    },
+    "study/52s/sentence/81d1520ef5eb7401a47e@81d1520ef5eb7401a47ea62f2009231c7a4fb9fe6400b6fd554944fbede7eda6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Ligamentous or meniscal damage in the",
+      "sha256": "eb4842e190c582eb8a6561da043c8be4bbff64b41f9fb9cd7f8ad1434448fd66",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 780",
+          "firstSix": "Hip dislocation and femoral acetabular impingement",
+          "sha256": "ce62216592882dfe7db0b0d382d7046ee864a798ccba2dd74339f27aa3feceb9"
+        }
+      ]
+    },
+    "study/52s/row/cdfe8cff97d0e4fa3717@2dc36563f432780d499d62c75498af53b00c51237b54b7ab631d598cd411be65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Thus they may be particularly useful",
+      "sha256": "39501bda81f50935b1bad1a7c6a507bc691d69e3d024f38d701e61b60f80a51c",
+      "also": [
+        {
+          "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Finally although diabetes predisposes to native",
+          "sha256": "7baf5a68bdf921bed6ede7fbb7da023e923d3c6303e19a2f0640d0ad45dd3747"
+        }
+      ]
+    },
+    "study/52s/sentence/57dd8a1bc9d5bf3d4e3d@57dd8a1bc9d5bf3d4e3d9d1bae6c297c3934d72424c17b643b715b7e741d59fb": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.3.5",
+      "firstSix": "For people with osteoarthritis who are",
+      "sha256": "17ea8d2cdba0653428931798004e050caaa1ca37ced80511ad6df962fd4dac72"
+    },
+    "study/52s/sentence/898829bae0fecb1e34a9@898829bae0fecb1e34a95a71cd5bc321c73b353d1b689ee012ee1928426288dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Early in the disease patients may",
+      "sha256": "02bdd2c68a3b04c93a215c0afd02e7984ab7575e217a3c8f1a3e6d4f5a0e181e"
+    },
+    "study/52s/sentence/1f9f3fb68d43f443fd87@1f9f3fb68d43f443fd876f25272ff1c5b9623810dcba5f596e4e58060745f9f1": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
+      "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Antidepressants selected classes evidence for risk",
+          "sha256": "20b95036e420108ba89c156724b8bbaf537bee57ae42d4f656404c5b4fc85b6d"
+        }
+      ]
+    },
+    "study/52s/sentence/4e8db0fb09b0c26bcfd3@4e8db0fb09b0c26bcfd38d2f0a35b1a738ac817dc079461e3724820d1ffef7e2": {
+      "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "IAT may be performed at least",
+      "sha256": "052d7e85b19b0085245652adcf57164bebc5b85762a14517c8ac787f93966e6e",
+      "also": [
+        {
+          "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "The rate of prosthetic infections 3",
+          "sha256": "ece524417174f86f6b8a0dab6d299369eed4053dcb7775b7b219cf9d508fcc8c"
+        }
+      ]
+    },
+    "study/52s/sentence/e274956a98112fc42ffa@e274956a98112fc42ffaa97cbdf5dd3a580e49c2ab50cff4eb0e1bfb3baf56f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Key Clinical Points Women are more",
+      "sha256": "077343a47d8e21653c2dacdce0c7b3a95036d1ffeb30d793e3a894e5ab2b32a4"
+    },
+    "study/52s/row/e497c47388fa9a2bbc1c@640fa6d0a623ec9dc3b0638844da09e3bdf3296a3b378456862839c30f806460": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "More complicated surgical techniques have not",
+      "sha256": "6cc1ccff04cce587d9cf2634625f79ff7a85ebf8fb6590033d7496eb210ced5a"
+    },
+    "study/52s/sentence/a3810583d3fd269c26db@a3810583d3fd269c26db69a1df940e66446870414960987755e79b75f58aa7e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
+      "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
+    },
+    "study/52s/sentence/1ee2602f1778b1be9996@1ee2602f1778b1be999629395e9fafc0e4d3c8283d6e8197537a19810a042621": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Conditional Moderate for knee/hip very low",
+      "sha256": "b50859348bc523ebc15d020af298a8e2286bd19309387349f8390b64fcbbb390",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Conditional Moderate In people with knee",
+          "sha256": "88fb1de58095b026a3b917e577ccd49f894a10fa20439f097beaca4747de0f2e"
+        }
+      ]
+    },
+    "study/52s/sentence/1c62c554db88bdf529fa@1c62c554db88bdf529fa20d1b1fc95a4ac507b8ce5de7b5478592451d187cfe5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Varus alignment or knee extensor muscle",
+      "sha256": "36bee68bb4bddc85d67aa8f8b5a955088dddb04b9c200243885ba9337da61e15"
+    },
+    "study/52s/sentence/0171b92c365e226b3827@0171b92c365e226b382772b10ae172f1dba0b376fb065f59122e55324e42cbbf": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Conditional Low In people with knee",
+      "sha256": "efdab04b4ad88170afb51d7756fe02e4ec981a4b0935eda5ccde8b7fd94a9a02",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "2 dependent on type of brace",
+          "sha256": "6a48577248fec6d497b6cf81d7cc0be17cf017776f906981ff3a557b0727f128"
+        },
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Low In people with knee",
+          "sha256": "242b5c63f6fa3726d44f87326b09eb951070896e1fd793b133464fd6d6f11ed6"
+        }
+      ]
+    },
+    "question/mcq-428fd709c8a5b99849616566/trap@aa03481d9cf7b8c8d2b70cc02d704a4f0a9603b638f49d8b0243fe03c26f4133": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Hand orthoses may benefit patients with",
+      "sha256": "5917659fbad7bbda9bd0267fd3b3ed3632d6ffba202ca580ab1781cffb712cfe"
+    },
+    "question/mcq-be42dc9ffed6104e5fdedf88/trap@f329a88b89e90abf9c4f6b018e0f794cce84c1f7ed6c2eadd018454f7bbd474a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Weight loss All existing guidelines highly",
+      "sha256": "1a99ca2593293f16104a16553f1b98c793772c6b50df2001c3761f450e737ab3"
+    },
+    "study/52s/row/516a290feb0a72d79e4a@516a290feb0a72d79e4afbaad6ae05291acbbae3b48f0884424365807486a54a": {
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The top of the cane handle",
+      "sha256": "2269b0cd82820aeff606b73178d71ec2f30ea4f0faa36e38456d61b305589b97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "It should be properly fitted to",
+          "sha256": "c878d2c1aa157d4dff79ea20f02aca77af907f01861f7a5dfb46222bd40d137c"
+        }
+      ]
+    },
+    "study/52s/sentence/1b030e0af7b02e8c9d3b@1b030e0af7b02e8c9d3b6d89674661006d073c15eee1c5ba587dfb9b882e63b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "At this time efficacy in treating",
+      "sha256": "7fd99672d446634b2ad7042ddfe3ab99367762cda8c56325985c400ca2e0254b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Topical capsaicin can be considered as",
+          "sha256": "e7b11d64cd967d6a753756942877d309e1f02543fae99ed9b9e1ac43fdab78e9"
+        }
+      ]
+    },
+    "study/52s/sentence/5854fa6fc9466fbfe071@5854fa6fc9466fbfe071325332076357cc8951484b35a49faf793728f96d0203": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "There is no strong evidence that",
+      "sha256": "db3bb4c0f5ad33f1c531bf3f77a93f5c2caa9e4e23fca015d94ea197e5e4ad05"
+    },
+    "study/52s/sentence/9329d37dc1e3c4c30496@9329d37dc1e3c4c30496c6ec9fe0aea5dc267dc92dd0a7703155b8de73e7ab11": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Serotonin syndrome symptoms may include mental",
+      "sha256": "107ed5ebf9a2046db823165047a5ec14510a99caeea78a51f20ad3b925f6aff1",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.9 Serotonin Syndrome Risk Cases of",
+          "sha256": "d50b2ffed21389dc49e0c696a085f5ae274708888385c908c600d3bb478e2e46"
+        }
+      ]
+    },
+    "question/mcq-f9e892b5075dd7e34fcffd08/opening@88259775ab985897fb6c7ca8873eac68a033e5bcaa393133fafb6eb07f5392d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "More potent narcotic medicines such as",
+      "sha256": "4843aa77a7bd875d1cbe6ffa65c7667a38315d65a18fc45e842d81bdc8aabeda",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Those who are unwilling or unable",
+          "sha256": "eb3f5990c892be4abee8dd938550e0683d13888b818b1bea7e6552607c6b5e1a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "If narcotic medicines are to be",
+          "sha256": "e5a8222371766261e30629d00ebd69536d5221ca370110a9f76b8d5959e52f27"
+        }
+      ]
+    },
+    "study/52s/row/4e113f3f0f738f7f5d10@a5c9141929bee9ccc74ea373433e38f2b66af5ed78d77841696a40b52ea1cef6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "There may also be effusion without",
+      "sha256": "1dfc61ece251ca9f4dde287d2859ab18c41cc57c07f73da1ba463d9d41b25bb9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "The joint fluid may migrate into",
+          "sha256": "3463493b52c43af315bdaf5c8b8f30eb14c3df0ba092e404c8803172a21293a6"
+        }
+      ]
+    },
+    "study/52s/sentence/6f9ff99ebef16746c678@6f9ff99ebef16746c6789c06d8626f4fa308249c755ee3f524975d1e61777d17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Given the availability of acetaminophen as",
+      "sha256": "c353481b486c95eebd134856fafd83af24e12ffe5a994bf6b0e4a254592f0103"
+    },
+    "study/52s/sentence/a909a31d09a1f1e601c4@a909a31d09a1f1e601c4c9ff494528c7cedff81107ff4621e88f45757dcb3b72": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "There are other common side effects",
+      "sha256": "a1f42abbd5e4ec1730822399560d52cf9e675e3d15fd6886269956db003b634e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1280",
+          "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
+          "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
+        }
+      ]
+    },
+    "question/mcq-62ae06de1c449ded9bcc6fc1/option/2@5f15a23bc5d0aa07934ab85649ba70239fc8afb20ef35baebbdaee87699dd7a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Pain tends to worsen with increased",
+      "sha256": "f23cdb41025d9eedb0671fb98fd704300ac79a41ae037e5b0fbedcbc2306674c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "Uric acid level may be ordered",
+          "sha256": "80e135f01957a75c64cdca5e8e7d22dfdda71e9cb0a4ec612cac0aa93b8152a3"
+        }
+      ]
+    },
+    "study/52s/sentence/91e9f75317a30afcc58d@91e9f75317a30afcc58d6a4470e919d063cda73faeeb0e4157a850bca6d789dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "The synovial fluid should be examined",
+      "sha256": "1a3c66c9b3583bc94a84b6fa85d84569a5feaefb9037e07edf5a01c61b305c8d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1057",
+          "firstSix": "TREATMENT Nongonococcal Bacterial Arthritis Prompt administration",
+          "sha256": "8551bedf5b2b3ac680e2321b7ca2eee5b308b51291327c00c48582e8810e5b0d"
+        }
+      ]
+    },
+    "study/52s/row/bdc2dbe2047fa8bcd919@072d9bb58416a1c5d9aa3c43e9ad0f0a81896e3e358b43bfa91f1011d61b8dc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "It is appropriate for unilateral knee",
+      "sha256": "0ad1a860fb610218c8ba289c3f04c44a7a27add5328890343b145f84476de5da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "Although the overall failure rate at",
+          "sha256": "38d30b15a1721e32176a4661e8e48aacb04b2b0f641ae390a9a2e12cf86373b4"
+        }
+      ]
+    },
+    "study/52s/row/89821fb9410534be0780@89821fb9410534be078094acc0752381b1e66b7add25d5475105427afe722b85": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 In people with knee hip",
+      "sha256": "2d4b8bdc188e560f47612717d5cd167171a9f0454a5a80ce644a027800f9f21d",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Diabetic peripheral neuropathic pain DPNP in",
+          "sha256": "2ec8a2154bcbdae30783ce39b0d836bd1ce6e4b792666f14dc64cd099bec07e4"
+        }
+      ]
+    },
+    "study/52s/sentence/d5e6a74b6881df69f29c@d5e6a74b6881df69f29c92805d0b366a9b25e10db2e62a2829c75bcd8e305c39": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Conditional Low In people with knee",
+      "sha256": "2c5c79352da38d396acef6c892ef38db1d39475321c82febca7d5d86a261eb32",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Conditional Low In people with knee",
+          "sha256": "03367f44280e000d18315a5fa11903b825f68b9b0c3beb3b19d3f40128d47aa1"
+        },
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Strong Low In people with knee",
+          "sha256": "ff94899ef903d18ecd3af99cc096a27a3919324c8c20e140943e74c91e6ffa01"
+        }
+      ]
+    },
+    "study/52s/sentence/2a8ba26d3b0fb45850c8@2a8ba26d3b0fb45850c8de31b783b4d55d185219c89bf9a31350eba577152331": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/52s/sentence/32ee1625209e7a9ca2b5@32ee1625209e7a9ca2b5fc64537bb729f5a4b3e91b0d5432c2aee89c2e7ad95e": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Begin treatment at 30 mg once",
+      "sha256": "53035169d25dbef1a69564cd18d4e5c794e06eb24f35888bc9b6c42bff606f3a",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "3 In people with knee hip",
+          "sha256": "2d4b8bdc188e560f47612717d5cd167171a9f0454a5a80ce644a027800f9f21d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "It can relieve pain in patients",
+          "sha256": "63daaa1aa33a7c82f4c9a811e45b1df2444bc4b19a3a93eb2579cdec3754b99c"
+        }
+      ]
+    },
+    "study/52s/row/6cd607e6e3d4910af0b2@323626efe2f005d6c8cea1fb3f633128f85bc39ed134fb24023ed52d7ab26b01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "Similarly arthrodesis is the best approach",
+      "sha256": "5803edc9cb7bc6ca931e7ff37bd42ad6498bf08bc3ff84096fe5c6cb929872fc"
+    },
+    "study/52s/row/d4686e1ab602dd9f4baa@d4686e1ab602dd9f4baaa63ba1bd6a944f663797b727df0f36e2cbc07fd2269e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Serotonergic drugs include selective serotonin reuptake",
+          "sha256": "2264d940b50fab7954a506cb299c03f838e9551b32c3647ce3ff4621591b5d38"
+        }
+      ]
+    },
+    "study/52s/sentence/35116cde60f252bb7543@35116cde60f252bb75437fdbba372ebd82e35145a22da83f4689f4b39b7a1753": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Erosive OA is a variant that",
+      "sha256": "5dcdf57c726d1f7dbf9b753157f6f814edebb238c7bf39a63b548f696d752bb3"
+    },
+    "study/52s/sentence/dfb1ab8720939183fd4d@dfb1ab8720939183fd4d06d06f07da54553729d76833dec33d51fc58a896b9f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Braces and taping A tibiofemoral knee",
+      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+    },
+    "study/52s/sentence/69727c67b72e5090e1b5@69727c67b72e5090e1b585962a2f0ccbb311dc28f5676f5ad5d14b6aa172959f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Using either a COX-2 selective inhibitor",
+      "sha256": "0f45c5471ddc4a9cc83f53acebdf08b1f4d40c46a441c9c9fca32d54f7ee4507"
+    },
+    "study/52s/sentence/49217876a92be5d229c3@49217876a92be5d229c3948700cde63a4f72a89b3ec4a5624f2c9f9b83369098": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
+    },
+    "study/52s/sentence/d2afae97554cc22357c3@d2afae97554cc22357c3b2d075c316a9fab52eaf54f86cf0e97b974cb128bcf2": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "שלב א בגריאטריה28/5/2024 100 שאלות מסלול",
+      "sha256": "13c70920186648cc9b684caecef58fc49038f351772b27ef2a1b05c495303443"
+    },
+    "study/52s/sentence/6caf326250e8dafa2d61@6caf326250e8dafa2d616c89e97c5715a1120fef95f6ce5eeea44db68afa7c60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "The FDA has reduced the maximum",
+      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
+    },
+    "study/52s/sentence/290517f0bbe3682221f7@290517f0bbe3682221f755a92366654b4cb7c50bced96efd5c0767c41817ebb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "More than three injections within a",
+      "sha256": "e76368c4cd470d6ba9e577d2868441d0fe1a163d7dc4eca1606354d8f759659c"
+    },
+    "study/52s/sentence/4fbad43085a3a73b684d@4fbad43085a3a73b684daee92e6d2d7b0c1bacff9964a6c84192394d8c243bcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Patients may also complain of morning",
+      "sha256": "a0583a3a299de25b9ffd8677795ce29855d366d898cdd8fdaa4964f5eb13c8a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "In knee OA there is often",
+          "sha256": "3a67d8f9d740bdac297e2ab9af612ce772f6222b2674a1fcd01036c229f80b5e"
+        }
+      ]
+    },
+    "study/52s/sentence/5e5df5c2b3f13451b4ac@5e5df5c2b3f13451b4ac23a80a22c04b69456f48da6772dcacd26fd442b0fac9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "With foot OA footwear known as",
+      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
+    },
+    "study/52s/sentence/78ac9b196bb22fa22083@78ac9b196bb22fa22083d83f3af57f8ccad966573461a2774aa73d501307fc96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "With foot OA footwear known as",
+      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
+    },
+    "study/52s/sentence/e352993182cfa3392e15@e352993182cfa3392e159f22539a6ba32db8325fa413065e843400a91fc858f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Like other narcotic agents it can",
+      "sha256": "177c942c9811b8cce2daeff92c9b702721ae57c317d57ae9a2fcd54250f90d6c"
+    },
+    "study/52s/sentence/f7b4ed46fcd49bdfd5d6@f7b4ed46fcd49bdfd5d697824a85ed1c59199dee9b551e3989ebab80169dd57b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "It can relieve pain in patients",
+      "sha256": "63daaa1aa33a7c82f4c9a811e45b1df2444bc4b19a3a93eb2579cdec3754b99c"
+    },
+    "study/52s/sentence/6f6fe706212b519ae195@6f6fe706212b519ae195c1f7b8c3541da628cbb4448ad95945d9a89c080ded8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "All patients with hand knee and",
+      "sha256": "a6f7e581d0e6ffaace085b0504d47d5a2195ddb57d14f61b9e694724d7cf867a"
+    },
+    "study/52s/row/b9cb94bc3295b922f804@d50298575a7f1d4d8f27ad5bdc5edeea0f870bd70c729a2f8e3a50cc710a5418": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Good practice statement Ungraded In people",
+      "sha256": "28a954eb1f111da76d35771b1bdaaf45a9026dd0d9740933ea6ddc2c85a29e9a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 784",
+          "firstSix": "In general there is no significant",
+          "sha256": "2d017ba49ad5028612440c30f1c39a549e7823e47dc0bfff73b024c142ff77ca"
+        }
+      ]
+    },
+    "study/52s/sentence/03e3106a572c6bbb1c75@03e3106a572c6bbb1c75f751e5ead32f89266e78e9efe41007f2894eccc54b13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Knee x-ray anteroposterior view showing severe",
+      "sha256": "546d8ae2398186d60970aad6ae91c27b95cd1678075c7a575a53a09c9075f412",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "FIGURE 52-1",
+          "sha256": "1a97c66cd7ad5e172642de79a734e2935cf09e49e11b1da9376e74fe16378756"
+        }
+      ]
+    },
+    "study/52s/sentence/ac897a8308da050e5d21@ac897a8308da050e5d2156cfa2aa170b45a7d35b5e4212cef6723195b6305085": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "FIGURE 52-2",
+          "sha256": "e98aef78a1e90f605c3727a1236719a61d20405e0a39083e6a629ecc2ecd18cc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "There are possible central erosions of",
+          "sha256": "fe56d55e66e766176acf109860942b82b098a6c74f861819479e102e97ad33b0"
+        }
+      ]
+    },
+    "study/52s/row/6cd607e6e3d4910af0b2@adc1bd1898ce0f25bf974ae78850c6095f763538e1c33c59aff685e1db8bde4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "The procedure of choice for OA",
+      "sha256": "83e49b5aac8253fe1ec96a65e4c0af00c0ac1488bc25a2efadf23b9d0fdc98d2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 790",
+          "firstSix": "Hand surgeries Surgery is considered when",
+          "sha256": "5213c6f3ba7e761e41d21e259e4dd6b6962ace0e30adfe907083bae1de9460f7"
+        }
+      ]
+    },
+    "study/52s/sentence/035ee6fc042ed322271e@035ee6fc042ed322271ebe67890ab4290cd362ffac20531c40c0db77bef12aca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "In the earliest stage of OA",
+      "sha256": "3eb28fb68bde261aadb91a04c7596f9690eb86a790ee020439e1cad7f3f9b89d"
+    },
+    "study/52s/sentence/4f973cd45b70a1e9a554@453d38e1cf78ccb5617ff88d34c6d22f35cf71c9f9f8aed8a1f8c9ae0db56a67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Synovial fluid findings in OA often",
+      "sha256": "410674ab868b37ef76dfdebb1b3f395db7812b96655ad8e10f3287a680f42f00",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "Under polarized microscopy there should be",
+          "sha256": "de2eb735c61cd2fea186a0771fcfe471cdd67856d6bd71512282ade3c18fdc51"
+        }
+      ]
+    },
+    "study/52s/row/9e0d86137bc88632fb3f@d7d66a0fcfee8c57a485333c9ae938cda5b2c304f1c274f3c78e87870c5a6d6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "In foot OA the first metatarsophalangeal",
+      "sha256": "cfd745f46fe26dde29463a7df15354cc9ab8b6562fa415fb78fcf1eb02e26391",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "such disabling foot pain with ambulation",
+          "sha256": "f1975dba58725e7f858a710e78e1838b1b7af17c3857431dae233510f89d5fe9"
+        }
+      ]
+    },
+    "question/mcq-f9e892b5075dd7e34fcffd08/current-practice@f6ace7aeeec5ff3a3ab58adfcd1b518fc319833382b2d6ddc24660fc46e9eafa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "More potent narcotic medicines such as",
+      "sha256": "4843aa77a7bd875d1cbe6ffa65c7667a38315d65a18fc45e842d81bdc8aabeda",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Those who are unwilling or unable",
+          "sha256": "eb3f5990c892be4abee8dd938550e0683d13888b818b1bea7e6552607c6b5e1a"
+        }
+      ]
+    },
+    "study/52s/row/76c24ab0484f4d51c88a@f1fd144812438abab7a4121ec8e2271eeb05afb8a02cb1773f926c8e1305b863": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "They are particularly efficacious in patients",
+      "sha256": "0f4266c0d9cf36ba3e365923ad608694a182fae4b7b9e228e5fab3d024c56d76"
+    },
+    "study/52s/sentence/30551b33c48467146c4b@30551b33c48467146c4b9f894eb1b6ef59523d634fa7723ffb12c677daefd69b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "Naproxen is a safe NSAID from",
+      "sha256": "7af2a08ceee8f5cf7f033d4b6699274c2197fa86ae3844b499d7040866112983",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2955",
+          "firstSix": "The American Heart Association has identified",
+          "sha256": "c89f6ef09a1dc555b110207867ddefe0caccb377d3f0fce6d3736feb97cdc069"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+          "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
+        }
+      ]
+    },
+    "study/52s/row/96469d570b77429a1a2a@5bc6e310e982f81a8c4d53eac9386570bc63980e65841feafb3aae80ded4269b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Both 0.03 and 0.08 topical capsaicin",
+      "sha256": "e879ae65c8e0d872376c967c5dbf4c232def47d3545d7ccb9716dba747e1e408"
+    },
+    "study/52s/row/b9cb94bc3295b922f804@87e08b20a5664b027aab6c8948e988b32a55a0ef4264a3e751c354a13daa040e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Quadriceps muscle strengthening can be particularly",
+      "sha256": "1c65c7a5755948563d97bdbc2475b865c7d53905b831dcf741cabd0632da36da"
+    },
+    "question/mcq-df7cdf261f46a089b090d1a5/option/0@6dd1c327a34a9b6505d6f592b9248ea347e76938835213083dc391bd628183c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f"
+    },
+    "study/52s/sentence/2585d5fcdef19116868a@2585d5fcdef19116868a7511f3da56c7d7807fdc66622ed6d63b48c2a1bd8c99": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.1.1",
+      "firstSix": "Diagnose osteoarthritis clinically without imaging in",
+      "sha256": "2808e3796c2b973f7f1ffe6789702527220a758908d5220a75f16a791464289b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Although conventional radiography can demonstrate the",
+          "sha256": "8375e87ab67948bfee51fdec3870bbc9f585f5d9814153441c083d8f36924f3f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "Laboratory Studies Laboratory tests are unhelpful",
+          "sha256": "609bee2f326b55ebf2cb8183edae78c8bec6f45c71a5333fd1e1b5eb4987e8f4"
+        }
+      ]
+    },
+    "study/52s/row/12077282a9ba5f272289@12077282a9ba5f2722899280fcc40875ea21a552fee138c084e9a131624fe842": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "Joint fusion Joint fusion surgery also",
+      "sha256": "849f94643d17bf33ee0017e3a46d37ec1c216b561be08c7bace78be4011563ea",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 790",
+          "firstSix": "It may also be used as",
+          "sha256": "4c1af7bd14a7acb33f5e6a68a4875c44f0c752f2801cb2c2451c258d322ffc78"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 790",
+          "firstSix": "While a fused joint loses flexibility",
+          "sha256": "5b4c6ef0092e9f0b442e842522ce4031e23a24c8c0ee6efd6fd0462f22472171"
+        }
+      ]
+    },
+    "study/52s/sentence/7775676aad2bebd91b65@7775676aad2bebd91b654ce25580b5aa316ad83d07283b9a64e9ee4c59d8287f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Such information may be taught through",
+      "sha256": "38cd05dc580adfecdf59db3203a85ec35119dd9dbb0f6098582c6e5d90837d6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 784",
+          "firstSix": "Participants in these programs report reduction",
+          "sha256": "ee18b82ff0b05ba84887bfe34b8460562c7003f864742ad21182a9bd5bde96bd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 784",
+          "firstSix": "These programs may also increase patient",
+          "sha256": "7c2cc15453d03378e3d947cf1428a1b4e8578c122e9082dee765f8ceb7c0d853"
+        }
+      ]
+    },
+    "study/52s/row/8482e6e93f2c0b990b44@bdb0cb75ee621ce0cee988c99c80fc9ddda7f0c7d724b3382545160d39aa683a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Postsurgical complications such as deep vein",
+      "sha256": "d29475e43e06e6f81dc9c422501e73174bc23a4b2a66f64bcf084d35e3d47367",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "It may be considered in patients",
+          "sha256": "00706dc632dca59c52aa54e975e2be06b12e2ecc518fd3a6e65d3c8a07bb76b5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "However unicompartmental knee arthroplasty may make",
+          "sha256": "18df1f2d371cf9f55e5e0acc190e0856374b347c3bbfd1208105fcca98e0fb97"
+        }
+      ]
+    },
+    "study/52s/row/c3cc44bb7997df1be2bb@bf7eb4d2f8a561a5df0afbffa19a19dbcd0234043d885120fd632210599dca59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Gripping pinching holding or lifting objects",
+      "sha256": "effe40b524519b8c31272ba0c96c7c2dead3b7640e1881b1e2e65bd1d7968ff7"
+    },
+    "study/52s/sentence/abc65407fd0c43025d57@abc65407fd0c43025d575e59095a80984d7b7fb2470d491c35d6572cc15d6e21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic features of OA include joint",
+      "sha256": "c6744c59c5fd1c8ba9550358a5231777bcad70cedd8245831894df8cffd6518d"
+    },
+    "study/52s/sentence/7fad96dc303c5b53541e@7fad96dc303c5b53541eed6096549e54ebb9a17d93cb8e264a20d0bbdeb420ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Assistive devices such as zipper pulls",
+      "sha256": "7b048579923fca0a78758f5befb6a06b56d94cbde88e5ce45b085f30560fa5e8"
+    },
+    "study/52s/row/df8cb3807d7ca32ad94b@3d98d87d55a252cf9c46713391f2e7f5506400cbeba86c1a429a19e0fd4a13dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Hip OA patients may also develop",
+      "sha256": "a326eff5e2a3e077b79010620f572abfa1ffa657f072d925d98a32f2a178ce2c"
+    },
+    "study/52s/sentence/bbaab598e6e408a24e51@bbaab598e6e408a24e51efb182c898813e389560497b215a7bc1e7b0653e4fad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Patients must also be healthy enough",
+      "sha256": "c73f68207de64bed7ff8049cc3443e6b446ce85b9081327b69afbd0c48fa6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "Shared decision making has been shown",
+          "sha256": "0b732ecdf947e067f6f2524e347f1ae992189fcbafd7ae616d5e6a04d3e01464"
+        }
+      ]
+    },
+    "study/52s/row/5c86575181bd70fee550@067be6a1be61bfeecdcd1817ba8a97d7ff2f0067bbd7483b2882fb85a07a7db1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "All patients with hand knee and",
+      "sha256": "a6f7e581d0e6ffaace085b0504d47d5a2195ddb57d14f61b9e694724d7cf867a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Patients should be instructed that heat",
+          "sha256": "42690b7a6965e965917b001643a7a1a0d1ce0a71e533482310a8b1319e4ef833"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Patients should also be instructed to",
+          "sha256": "5264ae3232d33c7957d6a00cfeaf53ca7cfed20d829b733fe133509df0b64941"
+        }
+      ]
+    },
+    "question/mcq-428fd709c8a5b99849616566/opening@9746ed4e198cc32b89400a924a49b1c788ecaff46646ed1e3f3a8b2f20278243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Enlargement of the first CMC joint",
+      "sha256": "a7111f47079299fa3d1ec00c6703800811f9e5180d6bdfa2f0e67bf9d38730a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 786",
+          "firstSix": "Hand orthoses may benefit patients with",
+          "sha256": "5917659fbad7bbda9bd0267fd3b3ed3632d6ffba202ca580ab1781cffb712cfe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 785",
+          "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
+          "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
+        }
+      ]
+    },
+    "question/mcq-62ae06de1c449ded9bcc6fc1/option/1@9860b0f8b3c4643c7b545246d57641733e965e305640ae15e738150d39f33472": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Patients may also complain of morning",
+      "sha256": "a0583a3a299de25b9ffd8677795ce29855d366d898cdd8fdaa4964f5eb13c8a8"
+    },
+    "study/52s/sentence/37525ca802c041098f66@37525ca802c041098f66a725391033a9822e5703ccdda8c5bfd1566481081d51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
+      "sha256": "2e5a8077b73064335cecb5b03908c7be810aa4ce0ef72ed3b61a17f059d99950"
+    },
+    "study/52s/row/df8cb3807d7ca32ad94b@506a1f45430df550220366b21c64d38d4b5eb31204652c9f951cd74ce297cf0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Hip OA patients may complain of",
+      "sha256": "4d3d95a973fd8a215bf9d2513ee0b1cc5b588841de9670943e09b8b2d7fea808",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 781",
+          "firstSix": "Less commonly their pain may also",
+          "sha256": "3a60a86529e8582fb4f570021df4c1157a3436741995cb5855f97ff1bf040d5b"
+        }
+      ]
+    },
+    "study/52s/sentence/7ad0174d2fb9c1fea9d0@7ad0174d2fb9c1fea9d0edbf6d397fd41b65b951f78b78156ce6f3430a3b245b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "Patients should be reminded to take",
+      "sha256": "a9cd46fdc71af395a6b897de012080229012a31058ca94b4cfd9048703dd3c3e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Finally concomitant use of low-dose aspirin",
+          "sha256": "f293219783cdb01fa8b4ab768d58a29cb1bc5e8745b7d66863beaf5c384c2981"
+        }
+      ]
+    },
+    "study/52s/sentence/70d96e59e9d9f7443d17@70d96e59e9d9f7443d178e0560a5445ea6d123ca26a67d95ff6077bc0b7102bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Patients should also be instructed to",
+      "sha256": "5264ae3232d33c7957d6a00cfeaf53ca7cfed20d829b733fe133509df0b64941"
+    },
+    "study/52s/sentence/f7e150edcdac237a9e0f@f7e150edcdac237a9e0f1a27030ce9947804f565396740c0d31cccf23488d57a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Surgical Interventions Surgical intervention should be",
+      "sha256": "12104ae47772ba131f3328a81135b567a08b51bdd0b208804947329529df43ca"
+    },
+    "study/52s/sentence/7763139c28b8484f41fb@7763139c28b8484f41fbb27d1ffe16109056490a075a7e9a9047c51ddb4f2b20": {
+      "source": "Harrison 22e",
+      "locator": "p. 2956",
+      "firstSix": "These are highly efficacious operations that",
+      "sha256": "d493dcc036a4c7081e0ea2b1adea2129b485cb71d5e5ae454e45dc9eafb57f48"
+    },
+    "study/52s/sentence/3d094b390df00309166a@3d094b390df00309166a8abf90cc908d6673b7f7c3da7a5b80ea369b3278e5d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Overall there is a 1 in",
+      "sha256": "87fb47251cb33538b4efd1cf2f925e95363e2e595295539a4c9db9d4a26d9dab"
+    },
+    "question/mcq-df7cdf261f46a089b090d1a5/option/2@cb3a0b3b735f16bb9850569e2a418ee7a398b68a090e51cb3156f9dfd98192fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "While a few uncontrolled studies have",
+      "sha256": "3928e07ad1c00cadca33852f5ff1f1846199ca366e2c8455fb76a11611473a45"
+    },
+    "study/52s/row/d2426cc2e7fd57b2aacd@4a53db51e653d116ab0e78d4b0423fafd3dbee8df5d6d0a281545c2252d095b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "This risk increases with older age",
+      "sha256": "008a43167c36eb5666edb321346698e7d323d316e7eb336c1a76876936c22ce2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Using either a COX-2 selective inhibitor",
+          "sha256": "0f45c5471ddc4a9cc83f53acebdf08b1f4d40c46a441c9c9fca32d54f7ee4507"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2955",
+          "firstSix": "Patients at high risk include those",
+          "sha256": "8469f4ca3e1efbbba58fcbf2c4d0399bee59468a24f89f96abfa81a73d6da604"
+        }
+      ]
+    },
+    "study/52s/sentence/2fd8fd759f6b35072bf9@2fd8fd759f6b35072bf94e1b08350b0c889a15d6ed7504b4e57ee3ce1ca3efbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic findings specific to knee OA",
+      "sha256": "07937e4dd5c2690a6a8dbbc72b2b19c8fde87a5a1d841818eaa4d8d42f63f00f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Lateral joint space narrowing may also",
+          "sha256": "faa2a746d919a7cf44f35ec6eae597543db5adce7c75a437e7e247c58158886d"
+        }
+      ]
+    },
+    "study/52s/sentence/dc085ab79f3ebc81963d@dc085ab79f3ebc81963d33365cdc6f09f2a431ad26bb234bf407b1360832ca63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lumbar facet joint osteophytes can lead",
+      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+    },
+    "study/52s/row/bdeb517fb149ad0b388f@504febd5d16bce9a492908cc1b24b7bf6b82a80377ab16dbbc6def6eb4a82768": {
+      "source": "Harrison 22e",
+      "locator": "p. 2966",
+      "firstSix": "However dominant radiographic and clinical findings",
+      "sha256": "a58b6c0e06e2efdf2579455cb1a38bf264d99a2fd3b3bdfc2eb217dfc7d681a5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2966",
+          "firstSix": "The second and third metacarpophalangeal joints",
+          "sha256": "2d42265289f7bc11d557cc576d5fcc930c58d4892f50237b712a13430f7de6d1"
+        }
+      ]
+    },
+    "study/52s/sentence/730b7d78a1b7b42afcfd@730b7d78a1b7b42afcfd5c7fcf830e0c5db09e36c62046f9502b061ace2a1a61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "It is particularly beneficial for those",
+      "sha256": "43671bc6c7a491e15c910d4c12dcbc0e73774952d80e101fc8d7089040e623c1"
+    },
+    "study/52s/sentence/653370dc7768933a4223@653370dc7768933a422340d66e2223700ef87c7a402553dc0638398b1c6f89fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Ligamentous or meniscal damage in the",
+      "sha256": "eb4842e190c582eb8a6561da043c8be4bbff64b41f9fb9cd7f8ad1434448fd66"
+    },
+    "study/52s/sentence/6e0ca814b91b96f928e4@6e0ca814b91b96f928e40eecad26bfdaf494428de7c6f6b5a902d4934245f4b9": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.10 Increased Risk of Seizures Seizures",
+      "sha256": "86a877e420c73f3a1cd3c8162bf31be2fad561eec10f0735ac4d5fb8aa1725a9"
+    },
+    "question/mcq-428fd709c8a5b99849616566/option/0@178e5def36f2a88c5634458d7a92b79cfb5db6411b892830a1c4c22925cbe4c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Hand orthoses may benefit patients with",
+      "sha256": "5917659fbad7bbda9bd0267fd3b3ed3632d6ffba202ca580ab1781cffb712cfe"
+    },
+    "study/52s/sentence/44264eebf6863582ed50@44264eebf6863582ed50a8bbfbc3e9bed46b886858c0d7cb5ff307b6ad62823d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Joint stiffness may also occur after",
+      "sha256": "f2f0c04733df2fc566df9a81d4f9dbbf74aba73bf76130af675367053b464b3c"
+    },
+    "study/52s/sentence/be072ae60969a4a03452@be072ae60969a4a034528241eb285dc0cbd622c9bf0daf3ce6741e40c56b1720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "However respiratory depression and constipation are",
+      "sha256": "77958463e09946eefa586f4bbdff040cea448947678b63353f38640da96cf863"
+    },
+    "study/52s/sentence/a05d6a80fb423a349261@a05d6a80fb423a34926151df2efeeba4a0369379526b12294836429fe243c333": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conditional Very low In people with",
+      "sha256": "6e845c17158c6b9ebeab6985762b2d57748f08c2533c14415de8551a1fbddd27",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Low In people with knee",
+          "sha256": "d7a2b87f179a94803577d109f658a27eb8b1629955a4cff706de2e482ecbbf46"
+        }
+      ]
+    },
+    "study/52s/sentence/8416641911448faa54f0@8416641911448faa54f0907d7492701adfd9f0018d52b55e1d69a06daeecce25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Patients with cardiovascular disease are also",
+          "sha256": "b7a26303fde90e561da2335c7c4928c24e724a55d6a72cc866dfe5bc8c6e42dc"
+        }
+      ]
+    },
+    "study/52s/sentence/f8b365f72c64c497a9e3@f8b365f72c64c497a9e3b41303fde2fef9c000c659ae879e88d83bcf5cc36b54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Pathophysiology OA can be thought of",
+      "sha256": "78270860ed750b1d5539ea4725fa053916e956977e2e70b07c6786ba64dc5515"
+    },
+    "question/mcq-428fd709c8a5b99849616566/trap@0d9efcf355b4ac51ef4611e360469d5ea21bd92efc27182318f2ae7a9dd6e90a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "All patients with hand knee and",
+      "sha256": "a6f7e581d0e6ffaace085b0504d47d5a2195ddb57d14f61b9e694724d7cf867a"
+    },
+    "question/mcq-be42dc9ffed6104e5fdedf88/trap@e17c6b48e1499a62feae98a03c69a49c685b5aa7744299fc4cead377b9637e61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Obesity is also associated with having",
+      "sha256": "c23cb63c7bea4c05bf9215652de709930bbe7c15520b2516b6a49cd536816b4a"
+    },
+    "study/52s/sentence/63fe89830cab2ed135e1@63fe89830cab2ed135e13cd80a4924e89d76f8af3c68101bb1d6186d4b9d4584": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Indeed a physical therapy regimen that",
+      "sha256": "a5abbfae6885f2684eff967423bf6e92792290e64da16e56834756b7aa162aa9"
+    },
+    "study/52s/sentence/a3273638087d51a1e582@a3273638087d51a1e582d830c12120a1223d6c92465c26019c4a054a3d780316": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "It is important to remember that",
+      "sha256": "283a68b0851ef16cd38abc5ab11f7c4006e534e7fb6e15ecb8e0002098ba27ef"
+    },
+    "study/52s/row/9b4f24c5d11a84a66b52@69fe0b9be254f4b5ca227fc2a181449e6a5fe8513768e4af309ad7292ac62a39": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Uses for the temporary relief of",
+      "sha256": "a7c68ce8f49aec09fc29d2e631dcf02d89c701221061be4b165f5409a18e0fff"
+    },
+    "study/52s/sentence/cbe220eef7c7e0dc2318@cbe220eef7c7e0dc2318bf7e850751d546b7d424d75e88a55b614faed52a1635": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "They can be most beneficial to",
+      "sha256": "9e9b61b51abbb1acd3b9af4d95ffcdd6a70176762ef54a7191ed2aceba65cfed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "be bothersome despite oral pharmacologic therapies",
+          "sha256": "db6dc998eefd55d899aef4446c4153db583a21c388db3005efd0bce367a3a995"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "They are particularly efficacious in patients",
+          "sha256": "0f4266c0d9cf36ba3e365923ad608694a182fae4b7b9e228e5fab3d024c56d76"
+        }
+      ]
+    },
+    "study/52s/sentence/e5a8deb14fc737e619a7@e5a8deb14fc737e619a7214331f92d1ee6539a555bb9968f10be94fc04251cbc": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Liver damage may occur if you",
+      "sha256": "07cd43807b3c11951f16d718623b701e054ff9a3a26093ad33df0f0aec31548b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+          "locator": "section: warnings",
+          "firstSix": "The chance is small but higher",
+          "sha256": "7b7caf88c0ff1f7dbedfa2f6d3498fd6badaebe2912b1d313b8e0cd584fb8bc7"
+        }
+      ]
+    },
+    "study/52s/sentence/90295ff6290429a42751@90295ff6290429a42751e90beb596d0e6ad2693ff0d458db546b9d996d8519c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "In knee OA there is often",
+      "sha256": "3a67d8f9d740bdac297e2ab9af612ce772f6222b2674a1fcd01036c229f80b5e"
+    },
+    "study/52s/row/6c56b0c05c867bc96e2c@50b1c892aa1c4e64db951315afa2284a16d6f33dab45ae0aa1967b846163fac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "A brace tends to be more",
+      "sha256": "a29ea113444fbdd986d290ac28d571e398fe13b458a634ba0474162a80ad07ec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 786",
+          "firstSix": "Braces and taping A tibiofemoral knee",
+          "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+        }
+      ]
+    },
+    "study/52s/row/4e113f3f0f738f7f5d10@113b32b096ada49759998d40a7274dcb1aa707c40b8b793bed419beb74c988db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "They may have difficulty climbing the",
+      "sha256": "0769a1418d757a8a9829c85e429350dba489d9d7a560ff622596781f21c87be0"
+    },
+    "study/52s/row/9b4f24c5d11a84a66b52@ab28616f1668599ae47e796adbc51aa2f80e4f41ae9a926ca1c5e7f170c9bb01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Topical NSAIDs Topical NSAIDs such as",
+      "sha256": "95703e1533638c35ac9c233486301573e215732967506b13ffd6d4df903f263b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "They are also recommended as first-line",
+          "sha256": "2eb6c42fe4e066d0b322b141c277c2aa595a04da2d5256bf376087f1d0365d10"
+        }
+      ]
+    },
+    "study/52s/sentence/d4742c8c346e0e34d21c@d4742c8c346e0e34d21c9bfb077cc32a4cf5ced57c59b487715bf619eb2c2303": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Specific occupational activities such as more",
+      "sha256": "610391af7be8a1785db0143f326f6accb6c5e4321a191bbc35633b416b33d929"
+    },
+    "study/52s/sentence/24080702e810e770ccb3@24080702e810e770ccb39e04d6a95ae0e19577455346c70b5d4101a3962cbcb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Rarely large osteophytes may compromise the",
+      "sha256": "851c4fcab37d1c3c12c4cd8e355af7aa165de489787f39e3245d584f48ac4c79"
+    },
+    "study/52s/row/b91c554a681bc9b78274@7da3b3db8c34617808f16bf4f84b4e3c8fbdecdb0975229b71e71f71ad0bafd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "With current advances implants typically last",
+      "sha256": "eb507eba0c22e3281a1d6c8dc470afc443d1308da6945840d70ded94ecfb9b95"
+    },
+    "study/52s/row/4e113f3f0f738f7f5d10@76faf09348aa6b6d95fa33bd2764a52db68a7cc6f68097b76a3d1104f2fd32cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Knee varus bow-legged or valgus knock-kneed",
+      "sha256": "4e09f6400f8294df217dfcfc55c75a3439c05e7ec9b86d157f1ec0a42e630bf1"
+    },
+    "study/52s/sentence/bd99fb02c24d861065e5@bd99fb02c24d861065e537c4cb4ed2db9fb0797188bcf0c0f5a2fe3ff69b0186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "As the disease progresses the pain",
+      "sha256": "40960acee9d7a76e0446c758441c7dfa161c6d922a1668b5f2b1bf36b138cc2c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 781",
+          "firstSix": "Late in the disease pain may",
+          "sha256": "2d0524bd884633e14750495ea01cd855817b676dab288b811883b971b5f3c642"
+        }
+      ]
+    },
+    "study/52s/row/3d7dd1491ed4ae3e7397@47ddc13ec56e8155c5f4d6994341817e900d0701178e60ce0c45b09013142a48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Weight loss All existing guidelines highly",
+      "sha256": "1a99ca2593293f16104a16553f1b98c793772c6b50df2001c3761f450e737ab3"
+    },
+    "study/52s/sentence/c91cad18b31ff2f02539@c91cad18b31ff2f02539b8f22a2f56b27a212034b5dfce4a9c23b970a1ec210b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "It is important to remember that",
+      "sha256": "2bff048915b3174404622690c6cbc717c515d920cec09d3e069358a9b2cd4e2b"
+    },
+    "study/52s/sentence/2f324232cf0217816383@2f324232cf021781638361d606fa44e6e6500a36922ec00fc75037bcdcb810a5": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Blood Pressure Increases Monitor blood pressure",
+      "sha256": "e076791cb52c36c3de9040993d4240e7e0ec955fa028dc669486b6fa15dad2ba"
+    },
+    "study/52s/sentence/86996b59616221ee2990@86996b59616221ee2990a1bdedd947d09657c6d79265ac99fdd57deb309e2cfe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Uric acid level may be ordered",
+      "sha256": "80e135f01957a75c64cdca5e8e7d22dfdda71e9cb0a4ec612cac0aa93b8152a3"
+    },
+    "study/52s/sentence/ff35a2a6169bfb6e2cc4@ff35a2a6169bfb6e2cc44c740787090913fa5e56f91b3e1f905b27feb8325afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Counts that are greater than 2000",
+      "sha256": "4f10b6114795555de22ee2aae016d5a884e0b8c4432479ec55e987f8bce3dd12"
+    },
+    "study/52s/row/bdeb517fb149ad0b388f@02d1c3e077c05ef811e5d5a685a804b2069e0e7ba4a49c47c0b7262c18d72425": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Involvement of more than two metacarpophalangeal",
+      "sha256": "4469e9b1cbe16138d02bfa2d0efcf2b8cdf3a3a965860d7dcab93cfd86bbe286"
+    },
+    "study/52s/sentence/4630aa3f87e51a84f046@4630aa3f87e51a84f046781f65b8982e67e73b1929eddf8945e488bf53ed2be5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lumbar facet joint osteophytes can lead",
+      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+    },
+    "study/52s/sentence/369afcf94b33037a3fef@369afcf94b33037a3fef4633e5743e2c049c6f1aa00cb5246ee5a09794f99367": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "The most effective and safe approach",
+      "sha256": "0bfce0a9ad4f7d01c35204b4f15c673ee232f8b64de8b1212d3f8f2ad0d4d870"
+    },
+    "study/52s/sentence/fc797dcd4cf1868e2ccb@fc797dcd4cf1868e2ccb2a5baff0264a3a2b80c1e4052c967e11fb2d41c0453d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "In hip OA there may be",
+      "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
+    },
+    "study/52s/sentence/2481f45e7d75177ba9b2@2481f45e7d75177ba9b2d49e6249a5839f237222bb3ac970c108eb69cad727a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Nonsteroidal anti-inflammatory drugs NSAIDs are one",
+      "sha256": "f1f804423db79fd029e6cd44493e67c7b1e32e5151d26b3faf99c8ae66175190",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2955",
+          "firstSix": "Blood pressure may increase modestly in",
+          "sha256": "23cd410632f8e41d494e077bb24500c9486ff2d69ddbbc091e18f75ecc52e06c"
+        }
+      ]
+    },
+    "study/52s/sentence/cdb4a425a9c14b679c3c@cdb4a425a9c14b679c3cca8910a8ccee81f8998c80e7a332cdbbe72c27437161": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "COX-2 selective inhibitors A COX-2 inhibitor",
+      "sha256": "14911530b72c478242ca007a9d98bf5d1e446ba8a4105199210d1268af711af7",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Moderate Strong Pain medications Non-COX-2-selective NSAIDs",
+          "sha256": "ee49344b3807f038d3b3ef1bd60b658ddafca5c3712b1eaffd966fcdb768b153"
+        }
+      ]
+    },
+    "study/52s/sentence/ba7f2320024380fcd449@ba7f2320024380fcd44965d7f2391742bb0065b53ade527945be72f8526104c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "Naproxen is a safe NSAID from",
+      "sha256": "7af2a08ceee8f5cf7f033d4b6699274c2197fa86ae3844b499d7040866112983"
+    },
+    "study/52s/sentence/cf2b9cae474b8c619e84@cf2b9cae474b8c619e8411d95d58dd4af45ee88e39619310fbe18ff2b89d38fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "While acetaminophen is considered relatively safe",
+      "sha256": "ea10ece0418c9959a1d6734279a8c647b4f2d3268595d719ac944e7d59646f51"
+    },
+    "study/52s/row/b91c554a681bc9b78274@4a77181869fdb07b30e86bfad15fb5f0f4e021d2c0b3bf2679cbbf25e5c563c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Maximal improvements are usually observed in",
+      "sha256": "1e94d03d33c9dfd235d105e1f91540ef1b0bf25e97642b801815e1f9301cd58a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "Joint replacement Joint replacement surgery is",
+          "sha256": "d60b4a6300b65301d069472b5937e6cecd34d5c523c704be7fa0ddab48e174af"
+        }
+      ]
+    },
+    "question/mcq-f9e892b5075dd7e34fcffd08/current-practice@84b6a5f031bbf9d72360e1f20fa9fca195e95433cf53896366c5ca95944ff073": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Do not offer glucosamine or strong",
+      "sha256": "c43d91e0eaf121a8aec3426bc059cbe0414866a09dbd020b1775b0b4142b597a",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Conditional Very low In people with",
+          "sha256": "185f154aacff13386733ff55942c164146ccd9cb2eb7a3cd91530afd6d3b621c"
+        }
+      ]
+    },
+    "study/52s/sentence/176c813947072b2868c4@176c813947072b2868c4a96f1b92cb2bf32246fbee7ef2bee2b33c8808beef26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "There is no strong evidence that",
+      "sha256": "db3bb4c0f5ad33f1c531bf3f77a93f5c2caa9e4e23fca015d94ea197e5e4ad05"
+    },
+    "study/52s/sentence/f2f9d5a95cda0a5331e9@f2f9d5a95cda0a5331e9daef0522cddef185a8dbda88388201989c1d4c32d797": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "While a few uncontrolled studies have",
+      "sha256": "3928e07ad1c00cadca33852f5ff1f1846199ca366e2c8455fb76a11611473a45"
+    },
+    "study/52s/sentence/83ed71393bc84f37fbaf@83ed71393bc84f37fbafa42713530922f5b56def0cb95ea9621a9849f71702ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "PREVENTION There are currently no therapies",
+      "sha256": "ee10809eca92cb69e1981092557484b4384ab1908fe565c00e30ede2af9b7e28"
+    },
+    "study/52s/sentence/07491364b77b07c0d007@07491364b77b07c0d0073fadef027c1a0236aa4518c9ad851a3f65872f7b99a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "PREVENTION There are currently no therapies",
+      "sha256": "ee10809eca92cb69e1981092557484b4384ab1908fe565c00e30ede2af9b7e28"
+    },
+    "study/52s/sentence/12507b44451802f500ea@12507b44451802f500ea9d67abcbc61b8881f51d49f873536f3413eee81d27a7": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Avoid use in patients with severe",
+      "sha256": "ed7029aae026aeccbd36c2a6df44f8f4d0ebc97c56edbdf450161f8528d84f96",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "2.7 Dosage in Patients with Hepatic",
+          "sha256": "c9ceed571c79a4d9eb91fb71ee50edc6d39dcdf1390939257b9d9d880c46a7c9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "Avoid in patients with other serotonergic",
+          "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+        }
+      ]
+    },
+    "study/52s/row/3d7dd1491ed4ae3e7397@7499a519e68baab82c3ad3e07e04976eb7cd49a9db993e1370ce524cf25b156a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Weight loss All existing guidelines highly",
+      "sha256": "1a99ca2593293f16104a16553f1b98c793772c6b50df2001c3761f450e737ab3"
+    },
+    "study/52s/sentence/a1dba21765147fc29cf0@a1dba21765147fc29cf0b0c87ec2dba5839228e818f53ba63c967a6bafee7eb0": {
+      "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "We found two RCT in knee",
+      "sha256": "28abfccc4dd72eb8aac9601b857843cd1705741ffff64389317d8d96324d3622"
+    },
+    "study/52s/sentence/0d4b359c74166812d9b9@0d4b359c74166812d9b9df5ded767f9db06533dc6e96e8a427c4be9bde63e31f": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Conditional Moderate In people with erosive",
+      "sha256": "407c17f28af1188a988a38305b35c0ac59f734f409727cfba4f40dc7d80c54cd"
+    },
+    "study/52s/sentence/ea44321543069e347e24@ea44321543069e347e24c25befd57d23f49f705ddb3c2d1392396fdcdd6acdce": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conditional Low In people with knee",
+      "sha256": "632e408c6a3ab1368c06c34d11f022ea685df49b2a3f889e94c56eaadde2a4f9"
+    },
+    "study/52s/sentence/565a3bdec6a236aca2af@565a3bdec6a236aca2af7535274a9563ebf8d5d604206a4a430faa9d0046fc12": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Conditional Very low In people with",
+      "sha256": "185f154aacff13386733ff55942c164146ccd9cb2eb7a3cd91530afd6d3b621c",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+          "locator": "section: 1.4.6",
+          "firstSix": "Do not offer glucosamine or strong",
+          "sha256": "c43d91e0eaf121a8aec3426bc059cbe0414866a09dbd020b1775b0b4142b597a"
+        }
+      ]
+    },
+    "study/52s/sentence/3ddf522267f99b585176@3ddf522267f99b5851767acfc8d6e7979d41a2ac68835314dbe6d52790e1535c": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Strong Low In people who have",
+      "sha256": "01c8c583384179d0e40e53bc175b26f033a9460a998a9d385260355ee3cc0994"
+    },
+    "study/52s/sentence/3308e0bd249bd3464330@3308e0bd249bd3464330cd8007c32e654ee00f2ce7a39cb894e97eeaa04ae668": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Those with knee or hip OA",
+      "sha256": "c6bfe7f1e5d7b700de54378de34c8e3ae649d4568ff62ae54f6443048c2a7392"
+    },
+    "study/52s/sentence/e32fdea8f46761633479@e32fdea8f467616334794be4faf21106ad3995b536aa2410f807412cd3236090": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "Topical NSAIDs absorbed through the skin",
+      "sha256": "b93f288dea19da998e14f66986595b7936c28733c0a984cfa1d02cd625081490",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Thus they may be particularly useful",
+          "sha256": "39501bda81f50935b1bad1a7c6a507bc691d69e3d024f38d701e61b60f80a51c"
+        }
+      ]
+    },
+    "study/52s/sentence/3518f38cc916f1aaf929@3518f38cc916f1aaf92904fa4cd80792bf41424cd94032b5a21ac8baedd19cbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Narcotic agents are poorly tolerated in",
+      "sha256": "c9edc8448a221518c3d7449151f8438bb7af87502cbcb14a1a499d6d7f69eb3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "The risk of falls may also",
+          "sha256": "4253f0e2df4e0b743791b1e9a964bc3ad41fd93af81232cbe98d0b771b59826f"
+        }
+      ]
+    },
+    "study/52s/row/7deaa295ec1cdcab8e72@484bd37f51720a21d0075c50785030445dafd6be3ab883f7d0acffd52eabc94b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Inflammatory markers such as erythrocyte sedimentation",
+      "sha256": "9dbe9d54c7d725da6bb8774c0cd8cc8c7213516d477d8a456c5eb8610f05611f"
+    },
+    "study/52s/sentence/e50a39974bd8fa1f0949@e50a39974bd8fa1f0949ca2962f9ce6002ba2058a695fcc359d725085fe6327f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Those with hip or knee OA",
+      "sha256": "e1108898f521a7d8d885dcef676c306b75ec8b987b6c815d0715ac21fe838393"
+    },
+    "study/52s/row/9aaa066730d119b5c9e8@9aaa066730d119b5c9e8ae25a0fe197afdf1788fd59a734dc2c04868dc4562c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "A positive Finkelstein test can be",
+      "sha256": "fe6dbb0080ae8b46395ea34a3146058d9e6ec4719cc100c9a24b25fce5446fda"
+    },
+    "study/52s/row/faf1e6ecc08f3a889a4f@faf1e6ecc08f3a889a4f797d4eae7d4d7e8fdaeb8dd1cbc8921404f2071845e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2953",
+      "firstSix": "Anserine bursitis medial and distal to",
+      "sha256": "dbea864d4f791155648f2d6faef722603e57779a03bf96d0147f1b4a911ce4a3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2973",
+          "firstSix": "Patients experience pain over the lateral",
+          "sha256": "4f9f84e269dd0b07055d40b30ccee23a3c9eb46733471b268b12b35bf5d7478e"
+        }
+      ]
+    },
+    "study/52s/sentence/3fb3213be71298010164@3fb3213be712980101643fd5eb6e6df7210339ecd750d35d4154f3e1143f2aec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Pain tends to worsen with increased",
+      "sha256": "f23cdb41025d9eedb0671fb98fd704300ac79a41ae037e5b0fbedcbc2306674c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 781",
+          "firstSix": "Patients may also complain of morning",
+          "sha256": "a0583a3a299de25b9ffd8677795ce29855d366d898cdd8fdaa4964f5eb13c8a8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Typically they have joint-line tenderness crepitus",
+          "sha256": "50cdc07ddec3fa08335889e5a67ade42e92483ebeef5bf91a15262c0a7e992e8"
+        }
+      ]
+    },
+    "study/52s/sentence/9b7e8860361cef89465e@9b7e8860361cef89465e8cdc51aa94198e8f059b001858fbe07107333894967a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "Acetaminophen Nonsteroidal Anti-Inflammatory Drugs NSAIDs and",
+      "sha256": "e6fba8ac161ff4d698b53d48376119f4b0b1503980828e8ac1e9294204848e70"
+    },
+    "study/52s/row/5c86575181bd70fee550@43a13fa07231f36b19a433fb4f102e52e21b0bc199b04d286c976dbd5db527e0": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conditional Low In people with hand",
+      "sha256": "e5822060776c0c612852e732104030fe344ce4dc6cbe86dcad841c0f4a4275dd"
+    },
+    "study/52s/sentence/a9a1f2e80960602452de@a9a1f2e80960602452dea74156fbb4634945f81b01f38b907bd07e0fdc575139": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "קיבלה קורס פיזיותרפיה עם שיפור מינימלי",
+      "sha256": "5dbcc0f8189fdf44f7e47cf40b148e831cd38102f831e69fe8f50abaef7efa70"
+    },
+    "study/52s/sentence/2b66eb1463c38a061366@2b66eb1463c38a061366705fb71612994ade10408778532f1fb9a8d8999f2d71": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "right before or after heart surgery",
+      "sha256": "8f4ce35ce03a85b30fbfb3453b2ce33a5b6fd5e896189c9f357d78175bf9e38e"
+    },
+    "study/52s/row/a29d7e788b79b65e2c20@a29d7e788b79b65e2c20a4c834698cbe3b688f76dfc95a52366ed1c7691e2c47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "With foot OA footwear known as",
+      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
+    },
+    "study/52s/sentence/5c9e52e970d103a120dd@5c9e52e970d103a120dd051381bd87b06cfae7f0d01d6592241fc0efe02b22a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Surgical Interventions Surgical intervention should be",
+      "sha256": "12104ae47772ba131f3328a81135b567a08b51bdd0b208804947329529df43ca"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/1@ac5de4559213d2f74ee13a2b138c9bcdfc26d5375e30a10e6b3adb439ecfadbb": {
+      "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "IAT may be performed at least",
+      "sha256": "052d7e85b19b0085245652adcf57164bebc5b85762a14517c8ac787f93966e6e",
+      "also": [
+        {
+          "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "The rate of prosthetic infections 3",
+          "sha256": "ece524417174f86f6b8a0dab6d299369eed4053dcb7775b7b219cf9d508fcc8c"
+        }
+      ]
+    },
+    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@8820ada6cac8daa528c08d79a7056a49f3d0060e825482afaa915c33641cdd29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Like other narcotic agents it can",
+      "sha256": "177c942c9811b8cce2daeff92c9b702721ae57c317d57ae9a2fcd54250f90d6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "It has shown moderate efficacy in",
+          "sha256": "cb40c50081329409b8779979e3ec483ef5d3db801e25bc6fcd964192c9766256"
+        }
+      ]
+    },
+    "study/52s/row/df8cb3807d7ca32ad94b@c06884d4d8dbf8d764dd3e899b90f5ee1ba20ba129abab137f2f523d4227e8ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "They may have difficulty crossing their",
+      "sha256": "67d031b7830cf9e3e17b5915456df1610f3d9ca2fec179aaa0e25f918e7a6f04"
+    },
+    "question/mcq-428fd709c8a5b99849616566/current-practice@221ee07d74713b487e383efa726da973ecf686831c2c8976f999d592e55cd12a": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 dependent on type of brace",
+      "sha256": "6a48577248fec6d497b6cf81d7cc0be17cf017776f906981ff3a557b0727f128",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Low In people with hand",
+          "sha256": "e5822060776c0c612852e732104030fe344ce4dc6cbe86dcad841c0f4a4275dd"
+        },
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Low In people with knee",
+          "sha256": "23dfd84cf7442cc76e903eec67f57b1b31130efb62d3f5e083adef3610119efe"
+        }
+      ]
+    },
+    "question/mcq-62ae06de1c449ded9bcc6fc1/option/2@7301073685a27feceeb9ee0ddedffe32791a6b10ca449c1c56ca626374ba9490": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Only a minority of OA patients",
+      "sha256": "2bae2e5077cb97ab5d7e1a9db8cf4ea48d5b155500e48153e746dc9d67f43729"
+    },
+    "study/52s/sentence/092cb626bd34e6114886@092cb626bd34e611488664b732dd010be473a4ce585f04812afdbbdfe22b75e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Initially the medication should be started",
+      "sha256": "fa61fe821ed0a9e1c0e8d3da5414c1c1a419db2e56c62f330833e303d4235e19"
+    },
+    "study/52s/row/7deaa295ec1cdcab8e72@73f93a57ba150d746d5f8712cc84c1da204523505b946ee03d80dfd2689e5a0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "In contrast joint stiffness lasting more",
+      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1611",
+          "firstSix": "Rheumatic diseases that can mimic LORA",
+          "sha256": "a5ea477d4a8ca4b2b588199af5cbaeb5827300e1087904668a34cc9021dc3dab"
+        }
+      ]
+    },
+    "question/mcq-62ae06de1c449ded9bcc6fc1/option/1@78e69e863497db0250c5468da53987925e9efe484a0a33e6d467776df9825630": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "In contrast joint stiffness lasting more",
+      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Involvement of more than two metacarpophalangeal",
+          "sha256": "4469e9b1cbe16138d02bfa2d0efcf2b8cdf3a3a965860d7dcab93cfd86bbe286"
+        }
+      ]
+    },
+    "study/52s/sentence/734700a981899c4bd9f3@734700a981899c4bd9f348b2d7449939854575527304fc9302de11ac57a20a83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "While acetaminophen is considered relatively safe",
+      "sha256": "ea10ece0418c9959a1d6734279a8c647b4f2d3268595d719ac944e7d59646f51"
+    },
+    "study/52s/sentence/629566b759e1ebffa8c3@629566b759e1ebffa8c391acdb1e118c8c8297367d395dd658e9c8cebcef6054": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "There are other common side effects",
+      "sha256": "a1f42abbd5e4ec1730822399560d52cf9e675e3d15fd6886269956db003b634e"
+    },
+    "study/52s/sentence/74d9a8be15b664469e08@74d9a8be15b664469e08b8aa886adab46adbe257c70e384749c6d937a1116ef5": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue tramadol hydrochloride tablets if serotonin",
+      "sha256": "ddb4b96333ba6490f7e01f8e9272aac1f9a4de65a1041b0e57564abde66d6b65"
+    },
+    "study/52s/row/d518ebece6a4d1d93010@b223fe62edfb42bf7291c9e854ba907af351bae380a8ec78e3890e64ef7aa578": {
+      "source": "Harrison 22e",
+      "locator": "p. 2159",
+      "firstSix": "Sudden severe calf discomfort suggests a",
+      "sha256": "c3790caa309ae425616cdd53889a8a5d213ab1922e1b14e271001aad9702df68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "The joint fluid may migrate into",
+          "sha256": "3463493b52c43af315bdaf5c8b8f30eb14c3df0ba092e404c8803172a21293a6"
+        }
+      ]
+    },
+    "study/52s/row/9a0459044034258c72b4@9a0459044034258c72b4147733493dc7af80e4515d4259cb0993cb7801331d6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "It may be beneficial in improving",
+      "sha256": "9c920118dce08a6133bb53888fcb40ce7378b8aa41729e07255be6875b304f8b"
+    },
+    "study/52s/sentence/790be8f9a967bf204c15@790be8f9a967bf204c15677e2546df28fe006851b1f204b73cdfebc7c20c3f3e": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "CYMBALTA should be prescribed with care",
+      "sha256": "7963f884d060b6012b18dffd4f469717ed01015912316ae3038488ca459c878d",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Serotonin Syndrome Increased risk when co-administered",
+          "sha256": "558b9276524d9af366f641f273f1802391c3e38fc76b3e19d3c8d46337616e21"
+        }
+      ]
+    },
+    "study/52s/row/affa4bd43753f4efc750@8e06ac0778291c7c35546bd51965f5be8d372388b4c20ec3984a2d6cf0295054": {
+      "source": "Harrison 22e",
+      "locator": "p. 1055",
+      "firstSix": "Since acute bacterial infection can destroy",
+      "sha256": "e827b6431daed6a4ea8f98a0663734919363d58a16220e02b0864f66d651cc5f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2946",
+          "firstSix": "Plain x-rays are most appropriate and",
+          "sha256": "68a0a697398581222510011d49765834f09ce4ae77a193ca4d73d920dd9e8e1f"
+        }
+      ]
+    },
+    "study/52s/sentence/4d838625e5df0015fdfb@4d838625e5df0015fdfbcb0688555ff97ddecead1a253d2adb5c1e710c1daa2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Physical Psychosocial and Mind-Body Approaches Self-efficacy",
+      "sha256": "8cee22940d31e8fbaf02ae79a4aad29564f90946bfb8f9ffefc12a4303472a1b"
+    },
+    "study/52s/sentence/766f8ef78be9962d4878@766f8ef78be9962d487800fd2b3dced96a7cf4ba444bdd14be4913f590872e5b": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "לאור גיל המטופלתESR היא בדיקה פחות",
+      "sha256": "ce055f16c9c42885da57779dcd9f938d206c1c74feb4844fb2fc8480e9806db3"
+    },
+    "study/52s/sentence/9733d692e83516addcb3@9733d692e83516addcb30403a582df3e9e68a04b525413a463504be472fbbe88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic findings suggestive of OA are",
+      "sha256": "cfb9fc521913158a96415e5c16d0195c59c4147805dc9df286a13be698953725"
+    },
+    "study/52s/sentence/16fdf348c47d047a59ba@16fdf348c47d047a59ba62ec09da35c616560bccbeb65cde21d8a071c65a0dba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Hand x-rays of those with erosive",
+      "sha256": "081f6f5fd647a126579f11fa41597cf1b0099125bc15db7dccb0f88fa60aa1ff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "There are possible central erosions of",
+          "sha256": "fe56d55e66e766176acf109860942b82b098a6c74f861819479e102e97ad33b0"
+        }
+      ]
+    },
+    "study/52s/sentence/d3b7f208b4de236e1032@d3b7f208b4de236e10329c5bf5ef9ec5c82ffa8b4b7369b516096e15a139c51f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Radiographic findings specific to knee OA",
+      "sha256": "07937e4dd5c2690a6a8dbbc72b2b19c8fde87a5a1d841818eaa4d8d42f63f00f"
+    },
+    "question/mcq-38f357fdf35289d175b07a3e/option/3@c8eb9185561f96ad10a7083946b3caa31faff86b632cf856dbf2371cdd57f149": {
+      "source": "Harrison 22e",
+      "locator": "p. 2955",
+      "firstSix": "Blood pressure may increase modestly in",
+      "sha256": "23cd410632f8e41d494e077bb24500c9486ff2d69ddbbc091e18f75ecc52e06c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1173",
+          "firstSix": "Nonsteroidal anti-inflammatory drugs NSAIDs are one",
+          "sha256": "f1f804423db79fd029e6cd44493e67c7b1e32e5151d26b3faf99c8ae66175190"
+        }
+      ]
+    },
+    "study/52s/sentence/99454b764c0e404bca11@99454b764c0e404bca11adc6763d6ce124f239bad6ffbe3fcef30df28c5c3b0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Besides cartilage degradation subchondral bone may",
+      "sha256": "f61c9737d4272876c71ec5bd5e15d1a543fbde5d3010700a9d422b264d0af1f7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 781",
+          "firstSix": "Osteophytes or bony projections that form",
+          "sha256": "32342999d79fa7fefe10c36083d9823546c0ed84fa2ccc0aa68accce503e61d6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 781",
+          "firstSix": "Cyst-like bone cavities may form in",
+          "sha256": "c9bf09037936e4c5303ee1f28d318cbd25e703cfeead99566ebf7cd9c1f7ba3e"
+        }
+      ]
+    },
+    "study/52s/sentence/63c888f859a089db9a7d@63c888f859a089db9a7d51013da41e81c47c03eb940649082af69f078dd3e9a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Nonacetylated salicylates sulindac and nabumetone may",
+      "sha256": "7844ccc2f687908f254572e2ba357bc16aec7bb60da9ffc951bfe76ba590fc39",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "a NSAIDs include Non-selective diclofenac diflunisal",
+          "sha256": "d2a6678aad060dba94ad43ec5082de8d20b0526dd376d1217e8efec67d7367dc"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+        }
+      ]
+    },
+    "study/52s/sentence/64c14af3acc8f08c0eb6@64c14af3acc8f08c0eb64261386e08edf2548de828db26d68c4f11a457972a40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Although the ACR/AF and OARSI OA",
+      "sha256": "bd02a94b3f94746f5c3642730ab51c78c9011cb011f41fc89f40d6c6aec6d6d6"
+    },
+    "study/52s/sentence/4c27f94adcb4b56f3ec0@4c27f94adcb4b56f3ec03d13b907a8fd8da6c9f5bdf909586ff6cad6b348a20a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Patients should be instructed to use",
+      "sha256": "2b1c9520ce871598d58e3d6b44ecbbbe3727ea710d888ab0e3224f68eb0568f5"
+    },
+    "study/52s/sentence/5d24d3ec758be84b0bcd@5d24d3ec758be84b0bcdea337a0bde9effe7753c917f176ee408aad7d40cebad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "The final bend to the elbow",
+      "sha256": "a2ab554e6abddfca8b66fd4b0017a5754611c42beffbd4746866f9659f5f3634",
+      "also": [
+        {
+          "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "The standing patient should have 20",
+          "sha256": "52c082e4eb44db993c331711fe75a7624e8afbaacc24ea5d79eb62a05c78a7da"
+        }
+      ]
+    },
+    "study/52s/sentence/ba5d47e4776aa32681fa@ba5d47e4776aa32681fac766a03812a5d004cce784269d1a39213cb025e9a64c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "The maximum total daily dose of",
+      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
+      "conversions": [
+        {
+          "from": "4000 mg",
+          "to": "4 g"
+        }
+      ]
+    },
+    "question/mcq-428fd709c8a5b99849616566/current-practice@b6059ab92be82005dd6b7a97026523f36a19dbcb214dd11d4651fb2a4eeb54db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 785",
+      "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
+      "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
+    },
+    "study/52s/sentence/356a046c83fdf3613d9f@356a046c83fdf3613d9f10485b0e1afc6ca4cab6335bc790e40fc5e9b8283574": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Other symptoms of spinal stenosis include",
+      "sha256": "31b0ab100627ab519353e4208d153a336bc8c3b2a16ee7e90e698c3e1a46f69f"
+    },
+    "study/52s/sentence/6aaddb192a615432c702@6aaddb192a615432c70277f0e3221e50dd6ee14eee40e8ebdb3200375d003808": {
+      "source": "Harrison 22e",
+      "locator": "p. 2951",
+      "firstSix": "a Nearly 60-65 of OA in",
+      "sha256": "84c5b4154d87228329efa2857a12bccb7cf28a56cfad932b69f0ddf22be770b1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2951",
+          "firstSix": "However heritability of knee OA is",
+          "sha256": "82cc440ab478617b96fcc9cbabbb96866265d81b0c610f86117e472bd4b02856"
+        }
+      ]
+    },
+    "study/52s/row/76c24ab0484f4d51c88a@079560a739c98f16f59cc75e6279a4773bd3de7d8a0608ebdc19762c7f81a8f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Topical NSAIDs have a high safety",
+      "sha256": "2c327a1cae0ac04656e28c3ab54a3d2ad6931b9b83a2a0acb0bc5cef3636455d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Thus they may be particularly useful",
+          "sha256": "39501bda81f50935b1bad1a7c6a507bc691d69e3d024f38d701e61b60f80a51c"
+        }
+      ]
+    },
+    "study/52s/row/69be9656e620d3821653@d0994077b2e83f01d56057cbc2e5782dfff6a7754c75a1dd40fa2ef6aee9035a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Thus they may be particularly useful",
+      "sha256": "39501bda81f50935b1bad1a7c6a507bc691d69e3d024f38d701e61b60f80a51c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "It has shown moderate efficacy in",
+          "sha256": "cb40c50081329409b8779979e3ec483ef5d3db801e25bc6fcd964192c9766256"
+        }
+      ]
+    },
+    "study/52s/sentence/40cd35886cde3235bdd2@40cd35886cde3235bdd2cc7fd69c9307dcd9f7965e7383400df9417ba744ae0a": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Warnings For external use only Allergy",
+      "sha256": "bd485b24ae5f08765217eaae5f68965d90b35997902cc6d0407747409877136e"
+    },
+    "study/52s/row/b9cb94bc3295b922f804@44aed8e325337c80aa06e1f704ec8a1269d0ad048a7a8198576ff3549df8287d": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Strong Moderate In people with hand",
+      "sha256": "d4f12446e2a8c2a0c52e61d980f3531afebf4f544a2c57186742d0759de34228"
+    },
+    "study/52s/sentence/d4ea05c75e9bd49a762e@d4ea05c75e9bd49a762e84ef46744d653f391b903bb590f028a8caa624cb9a76": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Strong Low In people with hip",
+      "sha256": "f2166b2f1ca2a99bb035d6708ccbcfefd47c7b038bdd9e590f6ffa53883d9733"
+    },
+    "study/52s/row/9b4f24c5d11a84a66b52@7823a1f0b912c9b5690ef337e4361bc60f40e657f54e4dc703c816aebdc3f5f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Similar to capsaicin topical NSAIDs are",
+      "sha256": "0428fd8e13c2aa2352468814642f563bd8d575abb26d7ffa4a5e095d583c45b1"
+    },
+    "study/52s/row/d2426cc2e7fd57b2aacd@2710d61204412c206bca0e33cdbdbe929c31dc1fdd67699059a41598f42c076c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "They are recommended as first-line oral",
+      "sha256": "3f4cfc92a3f69409aa55e34ef01f9ec197046e8c59f50152a0859c3af5db9938",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+          "locator": "section: 1.4.1",
+          "firstSix": "If pharmacological treatments are needed to",
+          "sha256": "b42f9a5edff6bad0a2721f9635edff6b6eafff6acab6793791fd17eae5381e68"
+        }
+      ]
+    },
+    "study/52s/sentence/74e103b9d3604d16458f@74e103b9d3604d16458fed4994015441d861c33b83d7c60c7fa6935aeb05efc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Other patients may report joint locking",
+      "sha256": "36bfb5477f5d76407d255f2af98aaa2a9cfecbc39d7c5805e7949f7ccd8a8c3e"
+    },
+    "study/52s/row/4e113f3f0f738f7f5d10@09f05470ba8a373de1ddbc99d164d8b02dfe94151f36e010cfe8ce41025c5a28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "With laxity in the knee joint",
+      "sha256": "87133701a977f0053467357c31987c2b45cc1aeee98d2fcca3ec88c8eda27b5f"
+    },
+    "question/mcq-08422871dc127dcc0309a5da/trap@f22b6392f4baded0a6c97f1e998753101496fbbe14b042cffa01b87879ab6d13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+    },
+    "study/52s/sentence/7a73e0556b8e78d89b06@7a73e0556b8e78d89b062797bc45f444af8522feb1a99cee1a932f9243af2dce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Cervical spine OA typically causes neck",
+      "sha256": "02d2404d4ac7142770bac45c0b205e3fcafb0a3ec4ab31dbf5e5ce45f54a536f"
+    },
+    "study/52s/sentence/08f9225f7cbf2b905c07@08f9225f7cbf2b905c0737e07dfe9e90242630c0109017d33d27bef07f31a04f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Nodal generalized OA is characterized by",
+      "sha256": "c35ff3fb90592e38f78e5df1cd8c7f520800394f49b3e35f8d2f6c44151605e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 780",
+          "firstSix": "It commonly affects middle-aged women with",
+          "sha256": "c285278d60e36b1b921baa72a557acf30d5bba488a7a33a4b9f13b2f5165ced7"
+        }
+      ]
+    },
+    "study/52s/sentence/948971b7b02f745a5c14@948971b7b02f745a5c14b66ba8e77cae071fb80507e377ca566186b4c0b0ea6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Assistive devices such as zipper pulls",
+      "sha256": "7b048579923fca0a78758f5befb6a06b56d94cbde88e5ce45b085f30560fa5e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Occupational therapists are likely to be",
+          "sha256": "8515c4054e48464f2b5ba23716d3d2ff918ed7d112c81145b2958094a5f901c5"
+        }
+      ]
+    },
+    "study/52s/sentence/d21c623b13f2025d2e97@d21c623b13f2025d2e97fab2aab27d367ddb3427c7d42e4c66a1781eaf31703e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Pain tends to worsen with increased",
+      "sha256": "f23cdb41025d9eedb0671fb98fd704300ac79a41ae037e5b0fbedcbc2306674c"
+    },
+    "study/52s/sentence/ff0f7eec4bd85f20f175@ff0f7eec4bd85f20f175ba09017e3ecfca9cadd8857b823176f5fc7dd541dee0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Obesity is also associated with having",
+      "sha256": "c23cb63c7bea4c05bf9215652de709930bbe7c15520b2516b6a49cd536816b4a"
+    },
+    "question/mcq-38f357fdf35289d175b07a3e/option/0@9179da172941e2c4bd1e6e24fd1f113297edd322a6ffb048913e5fc70377d60a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Prescribing these medications to patients with",
+      "sha256": "71dd4228161128b2d1d079a7bfa57b37b9001b00d9d89485d2affb9e41db76ce"
+    },
+    "study/52s/sentence/4fba32289666e7acfa82@4fba32289666e7acfa826a1c602ee6da8933689b94d2cf3fa27317fc11be09d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Patients may also complain of morning",
+      "sha256": "a0583a3a299de25b9ffd8677795ce29855d366d898cdd8fdaa4964f5eb13c8a8"
+    },
+    "study/52s/sentence/947fe274f3b715aaf358@947fe274f3b715aaf358e6594ae2e5fd92430c627528c5572b26626a4e3b56c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "The exercise regimen may then progress",
+      "sha256": "22b43fee91a07d1c7ec378d96f0a6537ffbdee5121a6083a14d8ff5b97cddf66",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 784",
+          "firstSix": "Beneficial isotonic exercises include squats wall",
+          "sha256": "888b557f63334f1f1c9e7a2464dffab1630cc8ed1365c381aee928bf0663ffdd"
+        }
+      ]
+    },
+    "study/52s/sentence/94201b2064828711305f@94201b2064828711305f9716f789517c944cb6f5bba498ecf8f442b40bd5ee7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Eventually the fibrillation extends to the",
+      "sha256": "8defad99fa74b8cce6084cf7ea247fb02c1b62e8cf16fc57a945e912d2d53978"
+    },
+    "study/52s/sentence/5f94fa89dc27b27e5ffc@5f94fa89dc27b27e5ffc3d2a9d645ffe4eb5e82568cfcabb822778a19ac54bcc": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Strong Moderate In people with knee",
+      "sha256": "317c482ae5a26eab04cfd27af9f6c1db00110927d58a26d5b2f567a08f6285f7",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Conditional Moderate In people with knee",
+          "sha256": "1a1b6ddd2f3cfec2c9aaa810a9c004598e01268d6f75b7ec08e5fe05815acf24"
+        },
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Strong Moderate In people with knee",
+          "sha256": "dcb1f17daa8e907642718b78a735e3a28109f344ccded8f87111ec000bf572fa"
+        }
+      ]
+    },
+    "study/52s/sentence/727d3916d70666d76f74@727d3916d70666d76f74176931e693cc3398cc90dcbaf573d7b0f42543419264": {
+      "source": "Harrison 22e",
+      "locator": "p. 3313",
+      "firstSix": "Radiographic findings typical of Paget's disease",
+      "sha256": "8551c2ae01b717cf63b4316e6cd8e31d510e6e1f7902752cda91b7e0b581dbc0"
+    },
+    "study/52s/row/e497c47388fa9a2bbc1c@c80122c82a426a2ac687455827f94c5e08af7f265c2f92e32a8307e691055efc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "In the case of the first",
+      "sha256": "1b1a45ab9cc60e8f2019fe0d8eb2e8456bb9c1a3b7e6c604dee4907dc71c5c4f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 790",
+          "firstSix": "Hand surgeries Surgery is considered when",
+          "sha256": "5213c6f3ba7e761e41d21e259e4dd6b6962ace0e30adfe907083bae1de9460f7"
+        }
+      ]
+    },
+    "study/52s/row/4a1ec31ba8abf3506142@4a1ec31ba8abf3506142cf697a046931a6d5f81c97a6d7eb9668eadebdda94bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 785",
+      "firstSix": "Hand orthosis recommendations first carpometacarpal CMC",
+      "sha256": "67e32c700af2e4440ec82464ca806c693fe3e1e89b8d0b76e87336dc7645323f"
+    },
+    "study/52s/sentence/731181f66a87e9ba922a@731181f66a87e9ba922ad4b07daf67ebf7d1515ab84e599f3a1ec6d2189229c0": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.3.8",
+      "firstSix": "Do not offer acupuncture or dry",
+      "sha256": "e678c139c54b0c4fb08d8682ab531f2dcde08374e6a2fe3bb9b1bc631ad78f37",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Conditional Low In people with knee",
+          "sha256": "23dfd84cf7442cc76e903eec67f57b1b31130efb62d3f5e083adef3610119efe"
+        }
+      ]
+    },
+    "study/52s/sentence/b3f32b83fd7f7da0e942@b3f32b83fd7f7da0e94255154f3a2134fc8ac9021f2d16dda7f3ce8cd96fbf30": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Most cases of hyponatremia occurred in",
+      "sha256": "775301892deb7f64fd35b6c12cdac420490b1e82137671a1455219bd8eb734d6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.20 Hyponatremia Hyponatremia serum sodium 135",
+          "sha256": "270ae7047dec97df966693db2ba6055e59164cf94fe134f344c4da2ffeb11399"
+        }
+      ]
+    },
+    "question/mcq-08422871dc127dcc0309a5da/trap@4af84734f97c2dc2c7a317aba9f93ce5b9b48a9233e1349daa3faf441e75b066": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.10 Increased Risk of Seizures Seizures",
+      "sha256": "86a877e420c73f3a1cd3c8162bf31be2fad561eec10f0735ac4d5fb8aa1725a9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Spontaneous postmarketing reports indicate that seizure",
+          "sha256": "80f8722d9f7a04e4d6df4fa33e1a6c02e587f4c57f2c15a0f5797965c1d5a945"
+        }
+      ]
+    },
+    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@f05094162fa51855b21a74c89fdb154a8e5a6e1a3263ccbf437581e95a790cf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "It can relieve pain in patients",
+      "sha256": "63daaa1aa33a7c82f4c9a811e45b1df2444bc4b19a3a93eb2579cdec3754b99c"
+    },
+    "question/mcq-dd5f3e1bbbe6c1c6197785b2/option/2@4aee0753128a1c2026a00bb8e2f8ec5930bf77cb38b3adfdea1a804a71533e74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+    },
+    "study/52s/sentence/90e2904fc18a011efabf@90e2904fc18a011efabfafaeea7b899d1e904773b913c49c941241299394296c": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.4.1",
+      "firstSix": "If pharmacological treatments are needed to",
+      "sha256": "b42f9a5edff6bad0a2721f9635edff6b6eafff6acab6793791fd17eae5381e68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "Topical NSAIDs Topical NSAIDs such as",
+          "sha256": "95703e1533638c35ac9c233486301573e215732967506b13ffd6d4df903f263b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "They can be most beneficial to",
+          "sha256": "9e9b61b51abbb1acd3b9af4d95ffcdd6a70176762ef54a7191ed2aceba65cfed"
+        }
+      ]
+    },
+    "study/52s/sentence/e9c06fb05cee171074ae@e9c06fb05cee171074ae140e80b1da670b10f0c85759d8bbbd7b85211596bb8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Acetaminophen use may still play a",
+      "sha256": "9ac70e16bbd6feaf069162a3a955ca11b8dfb0f0c0e4e4124420a58000a2eea0"
+    },
+    "study/52s/sentence/1994afa854e336616c66@1994afa854e336616c66c935739ce882bb126bb3bad75d0b1f272acf172cc7d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Among older adults recreational walking jogging",
+      "sha256": "003926d60b8bcd10d8abc8e2199e56a7914a6f129e90d179ff41db11ffad5ab2"
+    },
+    "question/mcq-428fd709c8a5b99849616566/option/0@6c2b4dd20deb72b34bf3388669a5d27dd01f66be8832d6f969f3f456590c3ff0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Heat and cold therapy Thermal modalities",
+      "sha256": "819166aca0130e67d9f0f28e31e2492db721ac8aba33269e1eaa49f2d7ea904a"
+    },
+    "study/52s/sentence/f648fa5e70abe8d3d288@f648fa5e70abe8d3d288381e38b3a5d7c333a7d33b2e64774334406983e62ba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Arthroscopic debridement or joint lavage alone",
+      "sha256": "23495c66cbe2fb69dac011bf7d87a014b4f0f60fd519c9043ba0faf4b02675d8"
+    },
+    "study/52s/sentence/8f89768aca513979c7c7@8f89768aca513979c7c717c91e6d62dc08381eb98d247c9d6ef421b6a5494b37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Obesity Obesity is the strongest modifiable",
+      "sha256": "e4477d3e20cd310668c82aa7c5dc7a0c00dfd276b3ee3b755ba7093591934055",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2952",
+          "firstSix": "E LOADING FACTORS Obesity Three to",
+          "sha256": "da837245c22007891729e13e5030bf99f21fc58be637e9272d5b6767d146f815"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2952",
+          "firstSix": "Not only is obesity a risk",
+          "sha256": "ea32959ac2773f7b2137b7850a8caf95ff63aafa93952c1486706b005a7a4974"
+        }
+      ]
+    },
+    "study/52s/sentence/3c3cf764387e89fb80d8@3c3cf764387e89fb80d82687408833837ad7d202ee8472beb876efd9955fe01f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 785",
+      "firstSix": "Exercise Strongly recommended Conditionally recommended Hand",
+      "sha256": "2a27ca5ebbf758e9a57cb596bc9332e9764f5d30140973064d70702f1c31145d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 786",
+          "firstSix": "It may be beneficial in improving",
+          "sha256": "9c920118dce08a6133bb53888fcb40ce7378b8aa41729e07255be6875b304f8b"
+        }
+      ]
+    },
+    "study/52s/sentence/abea187315c0226616fd@abea187315c0226616fd376b5fd48ae035570919415fe735ce6b8a7219beb5c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 785",
+      "firstSix": "Exercise Strongly recommended Conditionally recommended Hand",
+      "sha256": "2a27ca5ebbf758e9a57cb596bc9332e9764f5d30140973064d70702f1c31145d"
+    },
+    "question/mcq-38f357fdf35289d175b07a3e/option/0@cb830d0988a6cd41243663fc1431285bf04230f911f6ba83b85569557dc41d12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "They can effectively relieve painful OA",
+      "sha256": "1040d27b5a0de21eb4716c125d2b43e5fda787a7d8845021fdd087390b4f4ea8"
+    },
+    "study/52s/sentence/0e49d2c4c7bdd6bde4a5@0e49d2c4c7bdd6bde4a519a75e08b93487a9e33b4316791454789b7dfa905ca9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "When disability is more severe or",
+      "sha256": "882c4bc767a0d02be5c6f58430337ef7c06449ec76fa6a0cb8dba4bbeb20cfe7"
+    },
+    "question/mcq-df7cdf261f46a089b090d1a5/option/2@dcc2f9c5724c6d1e377e677369c42baaa47aea4bb86029fccf4695b7089806a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Joint replacement Joint replacement surgery is",
+      "sha256": "d60b4a6300b65301d069472b5937e6cecd34d5c523c704be7fa0ddab48e174af"
+    },
+    "study/52s/sentence/efb1fc62189cfb55f5d9@efb1fc62189cfb55f5d9845c57013fc38b130e8fdee038b590a23442be1eed32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Regular monitoring for hepatotoxicity is recommended",
+      "sha256": "6c6db869d2930d1efb0f78077d6f7a3c66c6cb87f0fc2bd5261bd24e4f099896"
+    },
+    "study/52s/sentence/6647d7df1e83656cc516@6647d7df1e83656cc51601ad5eb4cda0a4a75e27cc9ecd50bf68942abbb45948": {
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The standing patient should have 20",
+      "sha256": "52c082e4eb44db993c331711fe75a7624e8afbaacc24ea5d79eb62a05c78a7da"
+    },
+    "study/52s/sentence/7a61517a9bc39cdb1c01@7a61517a9bc39cdb1c011dbe9e8b344e19a14de93828d2c851780ae5c8b1e558": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "At the very least OA should",
+      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
+    },
+    "study/52s/sentence/a859046d9385b1895d13@a859046d9385b1895d13ed6c9969cf9a8d09ac0a154395d5375b99f75b4864d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Less commonly their pain may also",
+      "sha256": "3a60a86529e8582fb4f570021df4c1157a3436741995cb5855f97ff1bf040d5b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "In hip OA there may be",
+          "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
+        }
+      ]
+    },
+    "study/52s/sentence/85f30a795a4a0b31f5fa@85f30a795a4a0b31f5fa06d97ac05b9474b512ecc5065b20c37dd856d9cb9023": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "Less commonly their pain may also",
+      "sha256": "3a60a86529e8582fb4f570021df4c1157a3436741995cb5855f97ff1bf040d5b"
+    },
+    "study/52s/sentence/3102fcf1ab3e693946fd@3102fcf1ab3e693946fd7e4a492e4c6bd830bcd8eefa6a334521127bf70909e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Surgical Interventions Surgical intervention should be",
+      "sha256": "12104ae47772ba131f3328a81135b567a08b51bdd0b208804947329529df43ca"
+    },
+    "study/52s/sentence/1ad98d874afe5ddf9698@1ad98d874afe5ddf96986bed75057c3a47d5fd05eeb29f34fcfcef2f53bd9809": {
+      "source": "Harrison 22e",
+      "locator": "p. 2956",
+      "firstSix": "These are highly efficacious operations that",
+      "sha256": "d493dcc036a4c7081e0ea2b1adea2129b485cb71d5e5ae454e45dc9eafb57f48"
+    },
+    "study/52s/sentence/7d736259baa6cef60be0@7d736259baa6cef60be09a355b0697f2a394c90a1a1e4947c9d9c795ca915bf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Although conventional radiography can demonstrate the",
+      "sha256": "8375e87ab67948bfee51fdec3870bbc9f585f5d9814153441c083d8f36924f3f"
+    },
+    "study/52s/row/76c24ab0484f4d51c88a@5990d67c32067d24484fbf75a4ac5d746752c47998367994ac2a91e21c52f16d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+          "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Patients with chronic kidney disease CKD",
+          "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f"
+        }
+      ]
+    },
+    "study/52s/row/b91c554a681bc9b78274@fd3ee1bd57353e66e78f60bda26b83e7efb53fab61cab8cce2e3c5e6aee6446b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Maximal improvements are usually observed in",
+      "sha256": "1e94d03d33c9dfd235d105e1f91540ef1b0bf25e97642b801815e1f9301cd58a"
+    },
+    "study/52s/row/8482e6e93f2c0b990b44@e9450e2ecee4a4bd4d8086c3871714d6c47fda5a4c2ffdfd0713593f62806a57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "The rehabilitation process also tends to",
+      "sha256": "e141dbea46cef8be2f1f472d3adeedbd857f08bb5dc3919e4607404d0862e9c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "Postsurgical complications such as deep vein",
+          "sha256": "d29475e43e06e6f81dc9c422501e73174bc23a4b2a66f64bcf084d35e3d47367"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 789",
+          "firstSix": "However unicompartmental knee arthroplasty may make",
+          "sha256": "18df1f2d371cf9f55e5e0acc190e0856374b347c3bbfd1208105fcca98e0fb97"
+        }
+      ]
+    },
+    "study/52s/row/c3cc44bb7997df1be2bb@cb1f083f0ef306f710015964c74b15c167bf9a555e852428c975716f3a2cd152": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "Enlargement of the first CMC joint",
+          "sha256": "a7111f47079299fa3d1ec00c6703800811f9e5180d6bdfa2f0e67bf9d38730a2"
+        }
+      ]
+    },
+    "study/52s/row/4e113f3f0f738f7f5d10@92bc60996edbf2265f039e2e278b20ce644a3b7c0d0c4a588e7ab22db5d2caf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "In knee OA there is often",
+      "sha256": "3a67d8f9d740bdac297e2ab9af612ce772f6222b2674a1fcd01036c229f80b5e"
+    },
+    "study/52s/row/6cd607e6e3d4910af0b2@4d957bed2ebef8077044a4328fac39aa925f713ab5c5e307b249db6e5e02f8ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "The procedure of choice for OA",
+      "sha256": "83e49b5aac8253fe1ec96a65e4c0af00c0ac1488bc25a2efadf23b9d0fdc98d2"
+    },
+    "study/52s/row/3d7dd1491ed4ae3e7397@b300f04289226deb85eb46423d8014b1f7c34a34279ff253d9a2bad643e86ae8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "A realistic goal is weight loss",
+      "sha256": "3695f8e79bcd3bba5d4014080f0298d8e05125657d0b0ec4a9ed66f11dc6e2f0"
+    },
+    "study/52s/row/e497c47388fa9a2bbc1c@c5aad038e332c833467d7110910471b23866000bfdb4c884b4b7dc6376378fc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 790",
+      "firstSix": "In the case of the first",
+      "sha256": "1b1a45ab9cc60e8f2019fe0d8eb2e8456bb9c1a3b7e6c604dee4907dc71c5c4f"
+    },
+    "study/52s/row/9e0d86137bc88632fb3f@2b416fda5d95a84fd3c6833a60e2053b4a69d17ed9a331ec178975eb521dc599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "For first MTP joint OA specifically",
+      "sha256": "9147f6ad5f2a0ae1ee64e52274bb4a8eed42cb4a02e5580c5900439f405ff060"
+    },
+    "study/52s/row/df8cb3807d7ca32ad94b@1603b961259fb2cf4bc0c68bdd29b6aff7a5964708ac4f1e69a3f3766b8d84fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "The range of motion in the",
+      "sha256": "fd1cb97255731cc5933ca053fad0a374103b1208d7ccbbf45e8d240e6e097bad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 782",
+          "firstSix": "In hip OA there may be",
+          "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
+        }
+      ]
+    },
     "study/95s/sentence/e734df4f47bfd8236a31@e734df4f47bfd8236a316825706053f924af3f7e7efac8d441040ac867e96c6b": {
       "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
       "locator": "PDF p. 7",
@@ -598094,8 +600336,8 @@
       "change": "9a7787530969ba6675ee877acf674ceddcae974b5fa6ef8f0c15d4fe50a6b5ca"
     },
     "question/mcq-08422871dc127dcc0309a5da": {
-      "issue": "explanation-contrast",
-      "change": "5074db2ec95c219fe47acebf45bff1b9c86a159905cc9777d9bbf8d6a5a66068"
+      "issue": "t12-2712/s52/mcq-08422871dc127dcc0309a5da",
+      "change": "090d2a4386280759bf2e39eb3736121de1073cf1363a4b50aabb2a6cead9e39e"
     },
     "question/mcq-0843216d1d80b289ce4c2fe0": {
       "change": "ef745854cf7f003f31398e2b64b80ee51cf2cb98fea64c080ed2a1a09e4a4b6d",
@@ -601262,8 +603504,8 @@
       "change": "6d6961a11ac09a26c85af86154c9a560a862ac1882b795044258e551ccb09953"
     },
     "question/mcq-254179300c957a87a5de164a": {
-      "change": "52a2fea614ab0ab6db3563366dd39fb04cfceb5138014e60a9c125a363ab40ab",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s52/mcq-254179300c957a87a5de164a",
+      "change": "67064376d9b95e0492491ceb9289a873e23de59612ac41795320c4d54fdb8ee9"
     },
     "question/mcq-255b040d4f4fb9b781b9da4e": {
       "issue": "retired-twin/mcq-255b040d4f4fb9b781b9da4e",
@@ -603474,8 +605716,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-38f357fdf35289d175b07a3e": {
-      "issue": "explanation-contrast",
-      "change": "08f15248b3711db791fc74dd2329463cf415799a622a3311ab2f362d4268d4c7"
+      "issue": "t12-2712/s52/mcq-38f357fdf35289d175b07a3e",
+      "change": "1e72401d1e390a34a03a3fcd861e5f63a52946de4dddaf5d7fcabf24bee9cacc"
     },
     "question/mcq-39050283680c77548f117011": {
       "issue": "official-explanation",
@@ -604426,8 +606668,8 @@
       "issue": "CL023"
     },
     "question/mcq-428fd709c8a5b99849616566": {
-      "change": "06a3032eb27a3ddc8e760ae2b3af1c921d165af8e1c5c5384819cd422f22f6ab",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s52/mcq-428fd709c8a5b99849616566",
+      "change": "6de870a091d2425fb8ef449ae9850eff1f67431532313257ba4d6b1f6cfe871d"
     },
     "question/mcq-4293bc4cf7ea2b3fc5d2e92f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -608006,8 +610248,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-62ae06de1c449ded9bcc6fc1": {
-      "issue": "explanation-contrast",
-      "change": "22f762ed6f75876dc475a54cc9fb6e9cdacc9d545218221e15670e3bb75cfa95"
+      "issue": "t12-2712/s52/mcq-62ae06de1c449ded9bcc6fc1",
+      "change": "0a6564ad11e8f031fa55b30d8b3262ef48f086a0f5ab484ad10caea676056a62"
     },
     "question/mcq-62bbbd5fdcb02ef58384ada4": {
       "issue": "explanation-contrast",
@@ -616554,8 +618796,8 @@
       "change": "95712816d6be12657c503b13075be63f58adc1266aa4b2963ced97f60b0cdc15"
     },
     "question/mcq-b2df2334a0b1e4a0c9bda0d1": {
-      "issue": "lost-facts-2612/mcq-b2df2334a0b1e4a0c9bda0d1",
-      "change": "c442fbaeb3b7dd1b31a8e22c15e30bfd7a6756197fc860bd5346e71bfa1b723d"
+      "issue": "t12-2712/s52/mcq-b2df2334a0b1e4a0c9bda0d1",
+      "change": "5e1f64f152442ccbb467d5ef382c3494af9b1a92731d5e1059d08a063bdb35b3"
     },
     "question/mcq-b2e0cd4e02dcb2bc030eed72": {
       "issue": "C30",
@@ -617806,8 +620048,8 @@
       "change": "9012f1ceff6f3eb60c3d0b064694a33c5b0064a9dc268244e56a25cfedcb70a9"
     },
     "question/mcq-be42dc9ffed6104e5fdedf88": {
-      "issue": "official-explanation",
-      "change": "60eaebccb3858b603f1b8bbf761cc0d3b62e21612d3186c9ac23922004775aea"
+      "issue": "t12-2712/s52/mcq-be42dc9ffed6104e5fdedf88",
+      "change": "d179f17c3ec0875c60b7a0b50d3b7164919e482c80ee7d44e9603d209d0e3d7d"
     },
     "question/mcq-be56fc9b9d7e01d096299431": {
       "issue": "explanation-contrast",
@@ -620938,8 +623180,8 @@
       "change": "da5718c2e941076e36ed9fad615d25c03af9f1b82d79493219f564029e5989a7"
     },
     "question/mcq-dd5f3e1bbbe6c1c6197785b2": {
-      "issue": "lost-facts-2612/mcq-dd5f3e1bbbe6c1c6197785b2",
-      "change": "6cc42cfcec6ca93b11071621b0bcf9e5e2626c69a3a7b2afc936a71d8cfd0861"
+      "issue": "t12-2712/s52/mcq-dd5f3e1bbbe6c1c6197785b2",
+      "change": "721b19027bc3c78d58c0a1b0a3a875a51a72d2c9c39a23b389e66c4149638697"
     },
     "question/mcq-dd7035749e1f915370d21c76": {
       "change": "50ef40e02da8c31d8384e4e97466d0718eeaea8816fe8362eff1fcd2242b9442",
@@ -621170,8 +623412,8 @@
       "change": "39395d55891d383b51ed22caac7f6cc2998f27284a57622d6d69ff47223a8ab9"
     },
     "question/mcq-df7cdf261f46a089b090d1a5": {
-      "issue": "lost-facts-2612/mcq-df7cdf261f46a089b090d1a5",
-      "change": "80bf40d0e0fee4c48123e3988a6556bc29f8053a1fff11445a8e51ff107b9bde"
+      "issue": "t12-2712/s52/mcq-df7cdf261f46a089b090d1a5",
+      "change": "3aa0a8a3e22012f6c6e8f1d8717c7bf0a4bb392d93e34346872c7507f710bb24"
     },
     "question/mcq-df864c4d41ddbefcf7948016": {
       "issue": "parked-unchecked-16.12.2026",
@@ -624110,8 +626352,8 @@
       "change": "1c2148d2fec8a47c71c368720dbe374372af62b0754e7aa694550b800113f4b3"
     },
     "question/mcq-f9e892b5075dd7e34fcffd08": {
-      "issue": "lost-facts-2612/mcq-f9e892b5075dd7e34fcffd08",
-      "change": "b17f279f1217441c2831d9dfffbf4d6a8e5698da2654791334e30ff4a213a438"
+      "issue": "t12-2712/s52/mcq-f9e892b5075dd7e34fcffd08",
+      "change": "925d6faf0f5d1ce8e48218efc468167ba4339e42b803488b0393fd79f461d69f"
     },
     "question/mcq-f9e9b8fc1da8581521eb0168": {
       "issue": "past-2612/st61/mcq-f9e9b8fc1da8581521eb0168",
@@ -630946,8 +633188,8 @@
       "change": "890450b85781e07c5e4c73e46bddc507c8d3624785ad58a71c1a1d30ea33b0e0"
     },
     "study/52s": {
-      "issue": "revision-2612/r6/52s",
-      "change": "192ddfbd04ad5b4340ff9fb99b810be52fb0c991c9cbc9ca425c7f7e00f683fd"
+      "issue": "t12-2712/s52/52s",
+      "change": "818a639133963681f6b62f0119318c40edbcc6c7115617287587ccde28640991"
     },
     "study/53s": {
       "issue": "t3-2612/s53/53s",
