@@ -603,8 +603,8 @@
     const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
     for(const item of usage?.lastSeven?.byTopic.filter(r=>r.open).slice(0,3)||[]){
       const {right=0,wrong=0}=item.first||{},tries=right+wrong;
-      row(item.topic,[item.open+' still wrong · '+(item.asked||0)+' past questions',
-        ...(tries?['First tries in 7 days: '+right+' of '+tries+' right']:[]),'Last studied '+item.lastSeen.split('-').reverse().join('.')]);
+      row(item.topic,[item.open+' still wrong',...(tries?[right+' of '+tries+' right this week']:[]),
+        (item.asked||0)+' past questions','Last studied '+item.lastSeen.split('-').reverse().join('.')]);
     }
     show(table.previousElementSibling);
     row('Answers',result?.answers??week?.answers??'Unknown');
