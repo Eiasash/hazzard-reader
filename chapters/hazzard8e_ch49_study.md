@@ -105,6 +105,8 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 **How heavy:** 60% to 80% of the most he can lift once. Then raise the load step by step.
 
+**Strong enough but too slow?** Then train **power**: he lifts the load as fast as he can and lowers it under control. Check his joints first<span class="study-source-link"> (ICFSR, 2025)</span>.
+
 **Exam:** a man of 93 walked with a walker, and after a week in hospital he lies in bed. Physiotherapy can still build his muscle. The hospital stay and the bed rest are themselves causes of sarcopenia.
 
 **Protein: 1.0 to 1.2 g/kg a day** for a healthy old person, and for sarcopenia without another disease. That equals 70 to 84 g/day for a 70-kg adult. The old 0.8 g/kg is too little.
@@ -113,15 +115,15 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 | The patient | Protein a day |
 |---|---|
-| **Acute or chronic disease** | Up to 1.5 g/kg |
-| **Injury, severe stress or sepsis** | 1.2 to 1.4 g/kg after an injury, 1.4 to 1.8 g/kg in severe stress or sepsis |
+| **Another disease** | Up to 1.5 g/kg |
+| **In hospital: acute illness, major surgery or trauma** | At least 1.5 g/kg, unless the kidney or liver forbids it. The book's table estimates less after an injury (1.2 to 1.4) and up to 1.8 in sepsis. |
 | **Kidney disease, stages 3 to 5, no dialysis** | **Exam:** 0.5 to 0.6 g/kg in stages 4 and 5. **Now:** 0.8 g/kg, and more when he is frail or sarcopenic. Not above 1.3 g/kg if the kidney disease may progress. |
 
 All targets in one place: <a href="?chapter=30s&amp;focus=full#protein-purpose">Which protein target applies?</a>
 
 **How he gets there:** normal food first, with a dietitian, because most old people eat too little protein. If that is not enough, add a complete high-protein supplement, not protein alone. An extra portion right after exercise seems best, because old muscle then takes it up most. Training costs energy, so he needs more carbohydrate and fat too.
 
-<p class="section-sources">Sources: <a href="?chapter=49#p737">Hazzard pp. 737–738</a>; <a href="?chapter=55#p832">Ch. 55, p. 832</a>; <a href="?chapter=30#p425">Ch. 30, p. 425</a>; <a href="?chapter=83#p1280">Ch. 83, p. 1280</a>; ICFSR, 2018; TRAVERSE, 2023; KDIGO, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p737">Hazzard pp. 737–738</a>; <a href="?chapter=55#p832">Ch. 55, p. 832</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=83#p1280">Ch. 83, p. 1280</a>; ICFSR, 2018 and 2025; TRAVERSE, 2023; KDIGO, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8a56f26a86525647deb9581,mcq-54abfb3201d262c46e1c4f83,mcq-31782ec7576d24363ccf2c35">Asked 3x · 2024, 2020</a></p>
 
 ## The cause, and whether he gets better
