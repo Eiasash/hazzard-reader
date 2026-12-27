@@ -720,7 +720,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Amlodipine is a suitable first-line treatment for her persistent systolic hypertension. Repeated high readings despite lifestyle measures justify medication.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** Preserved independence does not remove cardiovascular risk. Lowering blood pressure reduces strokes and other events.\n**B. הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** A thiazide can improve bone mineral density. Low sodium is a more relevant concern.\n**C. טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Doxazosin can lower standing pressure. Used alone, this class also led to more heart failure admissions than a diuretic.\n**D. טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting calcium channel blockers of this type have demonstrated benefit in older adults with hypertension.\n\nTrap: The June 2025 version asked whether a single drug would suffice for persistent hypertension and credited the likely need for combination therapy.\n\nReference · Hazzard 8e, Ch. 79, pp. 1223-1226, Table 79-4. June 2025 subspecialty paper, Q53, PDF p. 16 and final key p. 2.",
+    "explanation": "**Amlodipine is a suitable first-line treatment for her persistent systolic hypertension. Repeated high readings despite lifestyle measures justify medication.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** At about 165/90 mm Hg she needs a drug whatever her risk: the American limit is 140/90 mm Hg, the Israeli one from age 80 a systolic of 140 to 160 mm Hg, by frailty and illness. Lifestyle alone first would suit a low risk at 130 to 139 mm Hg.\n**B. הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** A thiazide can improve bone mineral density. Low sodium is a more relevant concern.\n**C. טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Doxazosin alone lowers the standing pressure and led to more admissions for heart failure than a diuretic. As the only drug it is for men whose prostate symptoms it may relieve.\n**D. טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting calcium channel blockers of this type have demonstrated benefit in older adults with hypertension.\n\nTrap: It is tempting to see a fragile bone as a reason against any diuretic. But a thiazide improves bone mineral density, so osteoporosis speaks for it and not against it.\n\nReference · Hazzard 8e, Ch. 79, pp. 1223–1226, Table 79-4; Giacona and Vongpatanasin, Current Cardiology Reports 2026, When to Start Medication and How Low to Aim; Israeli Medical Association, hypertension in the older population, September 2026 position paper, p. 8.",
     "ref": "Hazzard 7e · p. 1231",
     "images": [],
     "topic": 19,
@@ -738,7 +738,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** Preserved independence does not remove cardiovascular risk. Lowering blood pressure reduces strokes and other events."
+          "body": ". המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** At about 165/90 mm Hg she needs a drug whatever her risk: the American limit is 140/90 mm Hg, the Israeli one from age 80 a systolic of 140 to 160 mm Hg, by frailty and illness. Lifestyle alone first would suit a low risk at 130 to 139 mm Hg."
         }
       ],
       [
@@ -752,7 +752,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Doxazosin can lower standing pressure. Used alone, this class also led to more heart failure admissions than a diuretic."
+          "body": ". טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Doxazosin alone lowers the standing pressure and led to more admissions for heart failure than a diuretic. As the only drug it is for men whose prostate symptoms it may relieve."
         }
       ],
       [
@@ -788,7 +788,7 @@
         ]
       },
       {
-        "text": "\nTrap: The June 2025 version asked whether a single drug would suffice for persistent hypertension and credited the likely need for combination therapy.\n\nReference · Hazzard 8e, Ch. 79, pp. 1223-1226, Table 79-4. June 2025 subspecialty paper, Q53, PDF p. 16 and final key p. 2."
+        "text": "\nTrap: It is tempting to see a fragile bone as a reason against any diuretic. But a thiazide improves bone mineral density, so osteoporosis speaks for it and not against it.\n\nReference · Hazzard 8e, Ch. 79, pp. 1223–1226, Table 79-4; Giacona and Vongpatanasin, Current Cardiology Reports 2026, When to Start Medication and How Low to Aim; Israeli Medical Association, hypertension in the older population, September 2026 position paper, p. 8."
       }
     ]
   },
@@ -156493,7 +156493,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Choose low-dose lisinopril. His hypertension coexists with heart failure and a reduced ejection fraction.**\n\n**A. Low-dose lisinopril.** Angiotensin-converting enzyme inhibitors suit hypertension when heart failure coexists and add no central nervous system or metabolic effects; treatment starts at half the usual dose.\n**B. Low-dose chlorthalidone.** Chlorthalidone can be appropriate after lifestyle changes alone have failed. It could aggravate the urinary frequency that already disturbs his sleep.\n**C. Low-dose doxazosin.** Doxazosin could ease the weak stream. Left ventricular dysfunction argues against using it to treat his hypertension.\n**D. Low-dose amlodipine.** Amlodipine can reduce blood pressure. Lisinopril also addresses his reduced ejection fraction heart failure.\n\nTrap: Before choosing doxazosin for both pressure and urinary symptoms, check ventricular function. His ejection fraction is only 30%.\n\nReference · Hazzard 8e, pp. 1225–1226, Table 79-4.",
+    "explanation": "**Choose low-dose lisinopril. His hypertension coexists with heart failure and a reduced ejection fraction.**\n\n**A. Low-dose lisinopril.** Angiotensin-converting enzyme inhibitors suit hypertension when heart failure coexists and add no central nervous system or metabolic effects; treatment starts at half the usual dose.\n**B. Low-dose chlorthalidone.** Chlorthalidone can be appropriate after lifestyle changes alone have failed. It could aggravate the urinary frequency that already disturbs his sleep.\n**C. Low-dose doxazosin.** Doxazosin could ease the weak stream. Left ventricular dysfunction argues against using it to treat his hypertension.\n**D. Low-dose amlodipine.** Amlodipine lowers the pressure, but calcium channel blockers are not recommended with a reduced ejection fraction, and his is 30%. Lisinopril treats both the pressure and the weak heart.\n\nTrap: Before choosing doxazosin for both pressure and urinary symptoms, check ventricular function. His ejection fraction is only 30%.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226, Table 79-4; Ch. 76, p. 1183.",
     "ref": "Hazzard 8e, pp. 1225–1226, Table 79-4",
     "images": [],
     "topic": 19,
@@ -156535,7 +156535,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-dose amlodipine.** Amlodipine can reduce blood pressure. Lisinopril also addresses his reduced ejection fraction heart failure."
+          "body": ". Low-dose amlodipine.** Amlodipine lowers the pressure, but calcium channel blockers are not recommended with a reduced ejection fraction, and his is 30%. Lisinopril treats both the pressure and the weak heart."
         }
       ]
     ],
@@ -156564,7 +156564,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing doxazosin for both pressure and urinary symptoms, check ventricular function. His ejection fraction is only 30%.\n\nReference · Hazzard 8e, pp. 1225–1226, Table 79-4."
+        "text": "\nTrap: Before choosing doxazosin for both pressure and urinary symptoms, check ventricular function. His ejection fraction is only 30%.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226, Table 79-4; Ch. 76, p. 1183."
       }
     ],
     "content_changed": true
@@ -192616,7 +192616,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**An angiotensin-converting enzyme inhibitor lowers blood pressure and can improve survival after a myocardial infarction. The benefit is particularly relevant with impaired ventricular function.**\n\n**A. סוכרת- BETA BLOCKERS.** Diabetes alone does not favor a beta-blocker. A previous myocardial infarction would provide a separate reason to choose one.\n**B. אי ספיקת כליות כרונית - DIURETICS.** A loop diuretic can relieve fluid overload in kidney disease. Drugs blocking the renin-angiotensin system may also slow kidney decline.\n**C. אי ספיקת לב- CALCIUM CHANNEL BLOCKERS.** Calcium channel blockers are not routine treatment for heart failure with reduced ejection fraction. Selected long-acting drugs may help persistent angina.\n**D. מצב לאחר אוטם שריר הלב- ANGIOTENSIN COVERTIN ENZYME INHIBITORS.** Angiotensin-converting enzyme inhibitors lower blood pressure and improve survival after myocardial infarction, particularly with depressed ventricular function, heart failure, or anterior infarction.\n\nTrap: A diuretic may improve congestion, but that is only part of treating chronic kidney disease. Check whether proteinuria also needs treatment.\n\nReference · Hazzard 8e, Ch. 74, p. 1143; Ch. 79, p. 1226; Ch. 83, p. 1279; Ch. 76, pp. 1183, 1187; Harrison 22e, pp. 2389, 2392.",
+    "explanation": "**An angiotensin-converting enzyme inhibitor lowers blood pressure and can improve survival after a myocardial infarction. The benefit is particularly relevant with impaired ventricular function.**\n\n**A. סוכרת- BETA BLOCKERS.** Diabetes alone does not favor a beta-blocker. A previous myocardial infarction would provide a separate reason to choose one.\n**B. אי ספיקת כליות כרונית - DIURETICS.** A loop diuretic can relieve fluid overload in kidney disease. Drugs blocking the renin-angiotensin system may also slow kidney decline.\n**C. אי ספיקת לב- CALCIUM CHANNEL BLOCKERS.** Verapamil, diltiazem and nifedipine are contraindicated in heart failure with reduced ejection fraction, because they were linked to worse outcomes. Another long-acting one, such as amlodipine, is reasonable only for angina that a beta-blocker and nitrates do not control.\n**D. מצב לאחר אוטם שריר הלב- ANGIOTENSIN COVERTIN ENZYME INHIBITORS.** Angiotensin-converting enzyme inhibitors lower blood pressure and improve survival after myocardial infarction, particularly with depressed ventricular function, heart failure, or anterior infarction.\n\nTrap: A diuretic may improve congestion, but that is only part of treating chronic kidney disease. Check whether proteinuria also needs treatment.\n\nReference · Hazzard 8e, Ch. 74, p. 1143; Ch. 79, p. 1226; Ch. 83, p. 1279; Ch. 76, pp. 1183, 1187; Harrison 22e, pp. 2389, 2392.",
     "ref": "GRS — Hypertension — Table 1",
     "images": [],
     "topic": 19,
@@ -192647,7 +192647,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אי ספיקת לב- CALCIUM CHANNEL BLOCKERS.** Calcium channel blockers are not routine treatment for heart failure with reduced ejection fraction. Selected long-acting drugs may help persistent angina."
+          "body": ". אי ספיקת לב- CALCIUM CHANNEL BLOCKERS.** Verapamil, diltiazem and nifedipine are contraindicated in heart failure with reduced ejection fraction, because they were linked to worse outcomes. Another long-acting one, such as amlodipine, is reasonable only for angina that a beta-blocker and nitrates do not control."
         }
       ],
       [
@@ -236749,7 +236749,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Clonidine acts on the brain and can cause sedation, a slow pulse and a fall in standing blood pressure, so it is avoided as first-line treatment for hypertension in older adults.**\n\n**A. Lisinopril.** Lisinopril lowers pressure but lacks the central sedating effect that makes clonidine a poor first choice.\n**B. Hydrochlorothiazide.** Check sodium and volume status in someone taking a thiazide. The drug is not generally excluded from initial blood pressure treatment because of age alone.\n**C. Clonidine.** A slow pulse or fall in standing pressure could explain his near-syncope. Avoid clonidine as first-line therapy for hypertension in older adults.\n**D. כל התרופות במידה שווה.** Several antihypertensives can cause postural symptoms. Clonidine adds central nervous system effects and a risk of bradycardia.\n\nTrap: Hydrochlorothiazide would be an important suspect if sodium were low. In this case, look for a centrally acting drug that can cause bradycardia and postural hypotension.\n\nReference · Hazzard 8e, ch. 79, pp. 1223, 1225; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2 (PDF p. 7), Table 4 (PDF p. 17), Table 5 (PDF p. 19).",
+    "explanation": "**Clonidine acts on the brain and can cause sedation, a slow pulse and a fall in standing blood pressure, so it is avoided as first-line treatment for hypertension in older adults.**\n\n**A. Lisinopril.** Lisinopril lowers pressure but lacks the central sedating effect that makes clonidine a poor first choice.\n**B. Hydrochlorothiazide.** Check sodium and volume status in someone taking a thiazide. The drug is not generally excluded from initial blood pressure treatment because of age alone.\n**C. Clonidine.** A slow pulse or fall in standing pressure could explain his near-syncope. Avoid clonidine as first-line therapy for hypertension in older adults. He already takes it, so lower the dose step by step: a sudden stop can bring on a hypertensive crisis.\n**D. כל התרופות במידה שווה.** Several antihypertensives can cause postural symptoms. Clonidine adds central nervous system effects and a risk of bradycardia.\n\nTrap: Hydrochlorothiazide would be an important suspect if sodium were low. In this case, look for a centrally acting drug that can cause bradycardia and postural hypotension.\n\nReference · Hazzard 8e, ch. 79, pp. 1223, 1225; Harrison 22e, p. 2145; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2 (PDF p. 7), Table 4 (PDF p. 17), Table 5 (PDF p. 19).",
     "ref": "Beers Criteria",
     "images": [],
     "topic": 8,
@@ -236780,7 +236780,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clonidine.** A slow pulse or fall in standing pressure could explain his near-syncope. Avoid clonidine as first-line therapy for hypertension in older adults."
+          "body": ". Clonidine.** A slow pulse or fall in standing pressure could explain his near-syncope. Avoid clonidine as first-line therapy for hypertension in older adults. He already takes it, so lower the dose step by step: a sudden stop can bring on a hypertensive crisis."
         }
       ],
       [
@@ -236816,7 +236816,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydrochlorothiazide would be an important suspect if sodium were low. In this case, look for a centrally acting drug that can cause bradycardia and postural hypotension.\n\nReference · Hazzard 8e, ch. 79, pp. 1223, 1225; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2 (PDF p. 7), Table 4 (PDF p. 17), Table 5 (PDF p. 19)."
+        "text": "\nTrap: Hydrochlorothiazide would be an important suspect if sodium were low. In this case, look for a centrally acting drug that can cause bradycardia and postural hypotension.\n\nReference · Hazzard 8e, ch. 79, pp. 1223, 1225; Harrison 22e, p. 2145; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2 (PDF p. 7), Table 4 (PDF p. 17), Table 5 (PDF p. 19)."
       }
     ]
   },
@@ -243630,7 +243630,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Repeated pressures near 165/90 mm Hg despite lifestyle changes make combination treatment likely. Stage 2 hypertension often needs two drugs from the outset.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך ולכן אינה זקוקה לטיפול להורדת לחץ דם.** Lower-risk patients without diabetes and systolic pressure of 130 to 139 mmHg can try lifestyle changes first. Her pressure remains substantially higher despite those measures.\n**B. בגילה היעד להורדת לחץ הדם הסיסטולי הינו מתחת ל- 120 mmHg.** The goal for ambulatory, community-living older adults is a systolic pressure of 130 mm Hg; 120 mm Hg is considered only for some at high risk.\n**C. אוסטאופורוזיס הינו התוויית נגד לטיפול ב-Hydrochlorothiazide.** Thiazides may improve bone mineral density, so osteoporosis is no barrier. A low sodium level would raise concern.\n**D. ככל הנראה תזדקק לשתי תרופות להורדת לחץ הדם.** A thiazide-type diuretic and a complementary agent such as an angiotensin-converting enzyme inhibitor are a common initial combination for this degree of hypertension.\n\nTrap: The 2020 version of this hypertension case credited amlodipine as the first drug for a woman with osteoporosis.\n\nReference · Hazzard 8e, pp. 1220–1221, 1223–1226, Tables 79-1, 79-3 and 79-4. 2020 subspecialty paper, Q1, PDF p. 1 and final key p. 1.",
+    "explanation": "**Repeated pressures near 165/90 mm Hg despite lifestyle changes make combination treatment likely. Stage 2 hypertension often needs two drugs from the outset.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך ולכן אינה זקוקה לטיפול להורדת לחץ דם.** Lower-risk patients without diabetes and systolic pressure of 130 to 139 mmHg can try lifestyle changes first. Her pressure remains substantially higher despite those measures.\n**B. בגילה היעד להורדת לחץ הדם הסיסטולי הינו מתחת ל- 120 mmHg.** The goal for ambulatory, community-living older adults is a systolic pressure of 130 mm Hg; 120 mm Hg is considered only for some at high risk.\n**C. אוסטאופורוזיס הינו התוויית נגד לטיפול ב-Hydrochlorothiazide.** Thiazides may improve bone mineral density, so osteoporosis is no barrier. A low sodium level would raise concern.\n**D. ככל הנראה תזדקק לשתי תרופות להורדת לחץ הדם.** A thiazide-type diuretic and a complementary agent such as an angiotensin-converting enzyme inhibitor are a common initial combination for this degree of hypertension.\n\nTrap: It is tempting to wait, because she is independent and her risk looks low. But from 140/90 mm Hg a drug is given whatever the risk, and at 165/90 one drug will almost certainly not be enough.\n\nReference · Hazzard 8e, pp. 1220–1221, 1223–1226, Tables 79-1, 79-3 and 79-4; Giacona and Vongpatanasin, Current Cardiology Reports 2026, When to Start Medication and How Low to Aim.",
     "ref": "Hazzard 8e · p. 1223-1225",
     "images": [],
     "topic": 19,
@@ -243698,7 +243698,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 2020 version of this hypertension case credited amlodipine as the first drug for a woman with osteoporosis.\n\nReference · Hazzard 8e, pp. 1220–1221, 1223–1226, Tables 79-1, 79-3 and 79-4. 2020 subspecialty paper, Q1, PDF p. 1 and final key p. 1."
+        "text": "\nTrap: It is tempting to wait, because she is independent and her risk looks low. But from 140/90 mm Hg a drug is given whatever the risk, and at 165/90 one drug will almost certainly not be enough.\n\nReference · Hazzard 8e, pp. 1220–1221, 1223–1226, Tables 79-1, 79-3 and 79-4; Giacona and Vongpatanasin, Current Cardiology Reports 2026, When to Start Medication and How Low to Aim."
       }
     ]
   },
@@ -737419,7 +737419,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Start low-dose lisinopril alongside her lifestyle measures. A systolic average of 136 mm Hg is in stage 1, and diabetes changes the treatment decision.**\n\n**A. Lifestyle measures, with review in six months.** The six-month lifestyle trial at systolic levels of 130 to 139 mm Hg is for patients without diabetes.\n**B. Lisinopril at a low dose, started now.** Diabetes removes the waiting period, and this class is recommended when type 2 diabetes coexists. Treatment begins at half the usual dose.\n**C. Twenty-four-hour monitoring, then a decision.** This helps when office readings may be misleading. Nine readings on three visits already establish the diagnosis.\n**D. Bisoprolol at a low dose, started now.** Beta blockers are not an initial choice in older patients without a compelling reason. Type 2 diabetes counts against them.\n\nTrap: Before choosing lifestyle measures alone for a modest elevation, check the risk profile. Her diabetes changes the threshold for starting medication.\n\nReference · Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226.",
+    "explanation": "**Start low-dose lisinopril alongside her lifestyle measures. A systolic average of 136 mm Hg is in stage 1, and diabetes changes the treatment decision.**\n\n**A. Lifestyle measures, with review in six months.** The six-month lifestyle trial at systolic levels of 130 to 139 mm Hg is for patients without diabetes.\n**B. Lisinopril at a low dose, started now.** Diabetes removes the waiting period, and this class is recommended when type 2 diabetes coexists. Treatment begins at half the usual dose.\n**C. Twenty-four-hour monitoring, then a decision.** This helps when office readings may be misleading. Nine readings on three visits already establish the diagnosis.\n**D. Bisoprolol at a low dose, started now.** Beta blockers are not an initial choice in older patients without a compelling reason. Type 2 diabetes counts against them.\n\nTrap: Before choosing lifestyle measures alone for a modest elevation, check the risk profile. Her diabetes changes the threshold for starting medication.\n\nKey note: Hazzard and the American guideline start a drug at 130 to 139 mm Hg in diabetes. But the Israeli paper starts at 140/90 mm Hg at age 65 to 79.\n\nReference · Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226; Giacona and Vongpatanasin, Current Cardiology Reports 2026, When to Start Medication and How Low to Aim; Israeli Medical Association, hypertension in the older population, September 2026 position paper, p. 3.",
     "ref": "Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226",
     "images": [],
     "topic": 19,
@@ -737488,7 +737488,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing lifestyle measures alone for a modest elevation, check the risk profile. Her diabetes changes the threshold for starting medication.\n\nReference · Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226."
+        "text": "\nTrap: Before choosing lifestyle measures alone for a modest elevation, check the risk profile. Her diabetes changes the threshold for starting medication.\n\nKey note: Hazzard and the American guideline start a drug at 130 to 139 mm Hg in diabetes. But the Israeli paper starts at 140/90 mm Hg at age 65 to 79.\n\nReference · Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226; Giacona and Vongpatanasin, Current Cardiology Reports 2026, When to Start Medication and How Low to Aim; Israeli Medical Association, hypertension in the older population, September 2026 position paper, p. 3."
       }
     ]
   },
@@ -762837,7 +762837,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**His validated home readings confirm hypertension. The systolic pressure remains high away from the clinic.**\n\n**A. His clinic average is enough to confirm hypertension.** Confirmation using office measurements alone requires at least nine readings across three visits.\n**B. His raised pressure is confined to the clinic setting.** At home his systolic average of 148 mm Hg still exceeds 140 mm Hg. The increase extends beyond the office.\n**C. His diagnosis awaits two further clinic visits.** Home measurements or 24-hour ambulatory monitoring can replace additional office visits.\n**D. His home record is enough to confirm hypertension.** Two weeks of readings with a validated cuff show that the raised pressure persists outside the clinic. Systolic pressure classifies almost all older patients, so the diastolic value of 76 mm Hg does not reverse this.\n\nTrap: Counting clinic visits makes sense when office measurements are the only evidence. He also has two weeks of home readings.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222.",
+    "explanation": "**His validated home readings confirm hypertension. The systolic pressure remains high away from the clinic.**\n\n**A. His clinic average is enough to confirm hypertension.** Confirmation using office measurements alone requires at least nine readings across three visits.\n**B. His raised pressure is confined to the clinic setting.** At home his average of 148 mm Hg is still too high, because the American limit is 130/80 mm Hg at home too. A pressure confined to the clinic would show normal readings at home.\n**C. His diagnosis awaits two further clinic visits.** Home measurements or 24-hour ambulatory monitoring can replace additional office visits.\n**D. His home record is enough to confirm hypertension.** Two weeks of readings with a validated cuff show that the raised pressure persists outside the clinic. Systolic pressure classifies almost all older patients, so the diastolic value of 76 mm Hg does not reverse this.\n\nTrap: Counting clinic visits makes sense when office measurements are the only evidence. He also has two weeks of home readings.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222; Harrison 22e, p. 2135.",
     "ref": "Hazzard 8e, Ch. 79, pp. 1221–1222",
     "images": [],
     "topic": 19,
@@ -762863,7 +762863,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His raised pressure is confined to the clinic setting.** At home his systolic average of 148 mm Hg still exceeds 140 mm Hg. The increase extends beyond the office."
+          "body": ". His raised pressure is confined to the clinic setting.** At home his average of 148 mm Hg is still too high, because the American limit is 130/80 mm Hg at home too. A pressure confined to the clinic would show normal readings at home."
         }
       ],
       [
@@ -762906,7 +762906,7 @@
         ]
       },
       {
-        "text": "\nTrap: Counting clinic visits makes sense when office measurements are the only evidence. He also has two weeks of home readings.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222."
+        "text": "\nTrap: Counting clinic visits makes sense when office measurements are the only evidence. He also has two weeks of home readings.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222; Harrison 22e, p. 2135."
       }
     ]
   },

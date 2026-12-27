@@ -106006,18 +106006,6 @@
       "firstSix": "While the thiazide diuretic chlorthalidone alone",
       "sha256": "c30a26b0bbccba777223346e9f51a9c08cd1a413fd5262cb68dbf2ee0166e9c4"
     },
-    "question/mcq-58097bd742d304c155cd4494/option/2@699b851e85bb4fd42385db6cca4370bface463cc9509c62f9204702abd24c152": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1183",
-      "firstSix": "However in patients with heart failure",
-      "sha256": "fc9f59495c6ee3c483968cadc37e7783d104acaf45c841295ea257864eefeb2b"
-    },
-    "question/mcq-58097bd742d304c155cd4494/option/2@cf9f580cbfc98b647d8440060edb7d50b544855e9bf18f745d556bfaba3313e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1183",
-      "firstSix": "Thus there are no approved indications",
-      "sha256": "3e90c62b4a86ca46b08375fbbe6073bad5e35a0aa6b8622d26580fbfdb7650d5"
-    },
     "question/mcq-58097bd742d304c155cd4494/option/3@6597ff22b4b770e7f1cb1c8552d881cb4aaedb45ee248064c9b376ba24e0e3de": {
       "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
       "locator": "p. 1143",
@@ -106275,18 +106263,6 @@
       "locator": "p. 1226",
       "firstSix": "Left ventricular dysfunction ACE angiotensin-converting enzyme",
       "sha256": "78960b30bcde128b626ea5beede9354b6b76021c4c41315c43d95bf888bfc36b"
-    },
-    "question/mcq-587a66507712957a38af1bdc/option/3@01c1d5260ce8430207f355088c9c07d9d9c0f70221e4638da59740f7689eafcc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "They are also often used owing",
-      "sha256": "f97edff7f565c39e5ed2d5e465288965bbd1ddf778e1b7c81187395b69f45f6c"
-    },
-    "question/mcq-587a66507712957a38af1bdc/option/3@64a2eecb4ca4cd04acb120376a17d3abe46b6f45b65852a700a44eb8194b26fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "They are also often used owing",
-      "sha256": "f97edff7f565c39e5ed2d5e465288965bbd1ddf778e1b7c81187395b69f45f6c"
     },
     "question/mcq-587a66507712957a38af1bdc/trap@41432fe17b7798fd7aa4a83858978a9cb03b8b764a73bab08b10dd4064c5728b": {
       "source": "Hazzard 8e",
@@ -214551,12 +214527,6 @@
       "firstSix": "Most often one of these two",
       "sha256": "0a6e2d8588ea61b6d08335949c671199d338d12245d2ebc30f4f754afd0de0a6"
     },
-    "question/mcq-ba95508abaa2e8c6c5b63ba6/trap@d32836ed76d833899c115bf4781c056201e41c9188a06aa861bd89277f9cfba4": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
     "question/mcq-ba9fe38a66dcebe83bf5bca3/opening@e271c6656e2b0d8eae92381663fba21f912aad2db9ca1130a2d8ab9411276362": {
       "source": "Hazzard 8e",
       "locator": "p. 992",
@@ -219096,18 +219066,6 @@
       "locator": "p. 1222",
       "firstSix": "The diagnosis of hypertension should be",
       "sha256": "d7a929c3ab80304d9a82886c9f8187adbe558a6ccaa691c11ed5ccf25677d36b"
-    },
-    "question/mcq-be95dfee622dacbd9d0513f5/option/1@4b23d5fd1fc9a4c708d8151c0275288ae8838573aeeded300137f8df575aa724": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "or 80 89 mm Hg Stage",
-      "sha256": "1e04b381d15e757e937042199a2bcb70588f92f424aa60592e08226f8892a56b"
-    },
-    "question/mcq-be95dfee622dacbd9d0513f5/option/1@bbd6a839789f79a2e5877f9a69c30fefac7b341f044a8e2abc054fa05963a0e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "or 80 89 mm Hg Stage",
-      "sha256": "1e04b381d15e757e937042199a2bcb70588f92f424aa60592e08226f8892a56b"
     },
     "question/mcq-be95dfee622dacbd9d0513f5/option/2@0e00874d038d70edcdbaa6221af535adb460153fc079e249e80db9f3c2f7894e": {
       "source": "Hazzard 8e",
@@ -246849,18 +246807,6 @@
       "firstSix": "The longer-acting agents in the dihydropyridine",
       "sha256": "a675b48c34313fb480a74d54aba738e06649e70b54d01956c874bb4eb76beece"
     },
-    "question/mcq-dac12cb3fa30972172b47803/option/0@7430790bed238a4519d56317e30a16c34a0f8d7311d7071e69fa9dce6f6174d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Active treatment leads on average to",
-      "sha256": "6a0c2e522bd9fea59c49e0852e7dc2fef5d4b5b618af1f44247b9477279eb933"
-    },
-    "question/mcq-dac12cb3fa30972172b47803/option/0@ba02afb6ee1f92e9f5d628b8e3aa5b8273321288473be6a7bddd4d0631de716a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Active treatment leads on average to",
-      "sha256": "6a0c2e522bd9fea59c49e0852e7dc2fef5d4b5b618af1f44247b9477279eb933"
-    },
     "question/mcq-dac12cb3fa30972172b47803/option/1@bd7a1daae05a374d6a3b5048dc2851bbf1294ba431469854da84ab74862734f4": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
@@ -246873,29 +246819,11 @@
       "firstSix": "Hyponatremia",
       "sha256": "25706deef971d1fff54e5c251e9294fc14e9c4c01c2100192a836b5b915c0a1a"
     },
-    "question/mcq-dac12cb3fa30972172b47803/option/2@70f28554e6c0e4b14d7cce7652f517080b6f9ef7900d5d3d331ba3730088b228": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "In addition to their predilection to",
-      "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932"
-    },
-    "question/mcq-dac12cb3fa30972172b47803/option/2@9690875e191b2e59abd42000bfef50e897e2e7ab38a2b80b5865ce55e14f7ba5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "In addition to their predilection to",
-      "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932"
-    },
     "question/mcq-dac12cb3fa30972172b47803/option/3@a379967209affbb63fc5ee22357a0b13d981ff57f60ae344ee38185254fd42e9": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
       "firstSix": "The longer-acting agents in the dihydropyridine",
       "sha256": "a675b48c34313fb480a74d54aba738e06649e70b54d01956c874bb4eb76beece"
-    },
-    "question/mcq-dac12cb3fa30972172b47803/trap@f0230d229a066476d2e8158feab475d85bdecafbb3257a19e08f412ca749a034": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
     "question/mcq-dac49a0a832949e5496bfde8/opening@11875e75356c80656e2d2d2f8719886b1b91b3f70544f53ace50676b8c5b70fe": {
       "source": "Hazzard 8e",
@@ -380419,12 +380347,6 @@
       "locator": "p. 1225",
       "firstSix": "Patients who present with stage 2",
       "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
-    },
-    "study/79s/sentence/2635bf0be31c4a76995d@2635bf0be31c4a76995d7a034e9219a68c6ebcdfa0165e034fe3e1ad94c22070": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: BP Classification, Confirmation, and Measurement",
-      "firstSix": "The 2017 BP categories remain unchanged",
-      "sha256": "cac2b55a5d8a5e8ccbaf763a9d60593c44f2c5a099d968269b29ce9c26e946c0"
     },
     "study/79s/sentence/2897d09e878e881b3d4d@2897d09e878e881b3d4d6f1169a1148609214272457f6f9dca463da6a4e16c3a": {
       "source": "Hazzard 8e",
@@ -516957,20 +516879,6 @@
       "firstSix": "In this analysis findings suggest that",
       "sha256": "96c1cbf631ea7458f0b56be4a97c6f03e545f4e36eadc68583dde08dbc04c493"
     },
-    "study/79s/row/84e8406350c0ebb1a60b@84e8406350c0ebb1a60bc75a7b554c1e1a1c5cd440af7ce5899c4a468cffe5ba": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "Adults with BP of 130 139/80",
-      "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "optimal medication eg an ACE inhibitor",
-          "sha256": "59043ec9f118341ed6394f17754a10e73633a3b6754adb3f0e397af98dfef033"
-        }
-      ]
-    },
     "study/79s/row/098debeecb2081f219b3@b16d622a9b37958371ba72d88944f110f87ce5fcd2b8e7970455350c083827d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1224",
@@ -517770,20 +517678,6 @@
       "locator": "p. 1226",
       "firstSix": "Improve bone mineral density",
       "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
-    },
-    "study/79s/sentence/a82cc167cbb085b43498@a82cc167cbb085b4349843c2cb3aca36798b4590880e1840db1181fa005b4282": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "Likewise the BP control is defined",
-      "sha256": "c431e2c9a3898477b1fd9493c8e2e38243cae1a09d091a4e8114d5c47cdb4dc6",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "שנה79 65 גיל ממ כ 135",
-          "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
-        }
-      ]
     },
     "study/79s/sentence/294ba799e97385fbcd2b@294ba799e97385fbcd2bd01f70724a56071868ada7ac13f1a687754a37dbeead": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
@@ -587951,6 +587845,234 @@
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     },
+    "question/mcq-be95dfee622dacbd9d0513f5/option/1@a7c4da8750f1ab123ca40eaaf9a788c8bd3e4e925b72e065b9bb07f01d9454c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "Fourth some individuals may have in-office",
+      "sha256": "fa7aff1452413b19540b9e52f761d70d0e90f810aa7d935276b64b4a145076b8"
+    },
+    "question/mcq-587a66507712957a38af1bdc/option/3@aa2302d50205b0e5479ccaac7a446f6e71c7ab608f71293ac04b66d75bea57a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Thus there are no approved indications",
+      "sha256": "3e90c62b4a86ca46b08375fbbe6073bad5e35a0aa6b8622d26580fbfdb7650d5"
+    },
+    "question/mcq-58097bd742d304c155cd4494/option/2@ebd4176865664254c8109dfd8ff420e9c94a029dd387c547f4b578b9d270e86d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "However in patients with heart failure",
+      "sha256": "fc9f59495c6ee3c483968cadc37e7783d104acaf45c841295ea257864eefeb2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1183",
+          "firstSix": "The third-generation calcium channel blockers amlodipine",
+          "sha256": "89401a1ddd77fa2c9cff7e99a56800d003476d9c0b6bbfd053eb71899a9b1d85"
+        }
+      ]
+    },
+    "question/mcq-dac12cb3fa30972172b47803/option/2@b4d25f2db1a518ba1904dcfad77a2cca5cf4a131272d7a0dec56cd9b41a7f0e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Based on these observations α1-receptor antagonist",
+      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106"
+    },
+    "question/mcq-dac12cb3fa30972172b47803/option/0@0dca5caf83db1c22eaedef72d90ff9e9196319ecc80e88e6f4fd00a55ffe64c8": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: When to Start Medication and How Low to Aim",
+      "firstSix": "All adults with an average BP",
+      "sha256": "9e2808a691e6f3c6f6dc38bdd2b1ab69e1d64fc98ea30a8a45efe5ce5bab3587",
+      "also": [
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+          "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+        }
+      ]
+    },
+    "question/mcq-be95dfee622dacbd9d0513f5/option/1@f22d46031edfc5b602004f65ce6ce5a9aad5ccba33224baf3430e1903d4f3cda": {
+      "source": "Harrison 22e",
+      "locator": "p. 2135",
+      "firstSix": "The BP for recognition of hypertension",
+      "sha256": "5691d3a14149de9a68a1e61960344efd266478d8eb8761a1dc8d31ba585fdb34"
+    },
+    "question/mcq-dac12cb3fa30972172b47803/trap@b4fe2a800d74e2340893b72c530a4ebd3badc53e5a8bd6eb53515f224d599e11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Improve bone mineral density",
+      "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
+    },
+    "question/mcq-ba95508abaa2e8c6c5b63ba6/trap@1f13196e30ba7ef8f66ad5a6349967df0b41cc441a98bdfcab5086380129a442": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: When to Start Medication and How Low to Aim",
+      "firstSix": "All adults with an average BP",
+      "sha256": "9e2808a691e6f3c6f6dc38bdd2b1ab69e1d64fc98ea30a8a45efe5ce5bab3587",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1225",
+          "firstSix": "Patients who present with stage 2",
+          "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
+        }
+      ]
+    },
+    "question/mcq-8b3048d4d124d3f690df5bda/key-note@ac353e8e13a9ae7cc18b692f80115b2ca813445759b47ac64a366360acb9af66": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שנה79 65 גיל ממ כ 135",
+      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/sentence/8003855971248e215f29@8003855971248e215f29971ed8184c088d0d58116ecb60989ff3dbea8b208e69": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אין להמליץ גם על הפחתת מלח",
+      "sha256": "ca18f9dc4c4441dd82cc01bb65b0570bffcded14f8f7f19e9ff9ca86404b0c26"
+    },
+    "question/mcq-dac12cb3fa30972172b47803/option/2@43da07baebe9fec4384f1150eb9b6eaaf8c946a1e9a6e474553ad56cb2cb6956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "In addition to their predilection to",
+      "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932"
+    },
+    "question/mcq-8b3048d4d124d3f690df5bda/key-note@3839574daba9f84770955528cc44a8644d7f8fd8aa2b51143db1bbcf1408186b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1224",
+      "firstSix": "For patients with stage 1 hypertension",
+      "sha256": "af8a70fe4682162c4ee69903a9623c8a79d2710841e64989a463f3d95338c652",
+      "also": [
+        {
+          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+          "locator": "section: When to Start Medication and How Low to Aim",
+          "firstSix": "Adults with BP of 130 139/80",
+          "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5"
+        }
+      ]
+    },
+    "question/mcq-1003c2e78dcf195a31c9d5a2/option/2@47165ebac905d51755c3fbebaaae5188f545ee77e977dc8c89101caab8cf96d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2145",
+      "firstSix": "6 20 Infrequently used due to",
+      "sha256": "ea90ca4eedc1b0bf901cda06b0d52c864b4b55988c5c2d2fcbe6068596b8f181"
+    },
+    "study/79s/row/ffb380c2084fa495a75e@32bb63a05ecd1e6b18fab43caa6b8e2d0263291f494bfb94be93404405f242c7": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שנה79 65 גיל ממ כ 135",
+      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/sentence/79ff4d623c0da4fd0804@79ff4d623c0da4fd08049d34241b5aa0823a66fe753d08297d94460e9d0e866a": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מבחינת ירידה במשקל בגיל זה אין",
+      "sha256": "aa0eaeb7825abc6f651296f5fbcfd8af26fc50e9624b6c0720816795f24a6621",
+      "also": [
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+          "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+        }
+      ]
+    },
+    "study/79s/sentence/2ca5786fe6942bf5ee60@2ca5786fe6942bf5ee6023bca57c3ae8369c6f0c660bc45729717664934362b1": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מבחינת ירידה במשקל בגיל זה אין",
+      "sha256": "aa0eaeb7825abc6f651296f5fbcfd8af26fc50e9624b6c0720816795f24a6621",
+      "also": [
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "אין להמליץ גם על הפחתת מלח",
+          "sha256": "ca18f9dc4c4441dd82cc01bb65b0570bffcded14f8f7f19e9ff9ca86404b0c26"
+        },
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+          "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+        }
+      ]
+    },
+    "question/mcq-dac12cb3fa30972172b47803/trap@63292ca2b25963e4ed6c28e33a223a7f689aa13ccadf80beda4efa329ccd40d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Improve bone mineral density",
+      "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
+    },
+    "question/mcq-ba95508abaa2e8c6c5b63ba6/trap@db034de8a0d3a4a6c44fd986df108fd80028a8e15464ca4a466dd05e5c1cec25": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: When to Start Medication and How Low to Aim",
+      "firstSix": "All adults with an average BP",
+      "sha256": "9e2808a691e6f3c6f6dc38bdd2b1ab69e1d64fc98ea30a8a45efe5ce5bab3587"
+    },
+    "question/mcq-dac12cb3fa30972172b47803/option/0@9e0532876747b06e31982b04188e7e5cde74a3feead697eb4a9a13c885f00740": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: When to Start Medication and How Low to Aim",
+      "firstSix": "Lower-risk adults should initially receive a",
+      "sha256": "af00f043088936b5e53aa73201a3e41fa565026c31fc4d2346e4677f657913b2",
+      "also": [
+        {
+          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+          "locator": "section: When to Start Medication and How Low to Aim",
+          "firstSix": "Adults with BP of 130 139/80",
+          "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5"
+        }
+      ]
+    },
+    "question/mcq-587a66507712957a38af1bdc/option/3@c8592adba3fac641c834ded6ffa93a0c33f621ab06373f33fa388db63583eb2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1225",
+      "firstSix": "They are also often used owing",
+      "sha256": "f97edff7f565c39e5ed2d5e465288965bbd1ddf778e1b7c81187395b69f45f6c"
+    },
+    "study/79s/sentence/012bd67b0fedd23b3b04@012bd67b0fedd23b3b04a2c58a95bbefaf23f8e8c99bb40754a84b327ffd355e": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ממ כ60מ גם בגיל זה יש",
+      "sha256": "57f81ad9b4f5e7927b9dfb5f2cd4e2aabb4d7bd0645d010ff3c2e40bb992f304"
+    },
+    "study/79s/row/ffb380c2084fa495a75e@84e8406350c0ebb1a60bc75a7b554c1e1a1c5cd440af7ce5899c4a468cffe5ba": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: When to Start Medication and How Low to Aim",
+      "firstSix": "Adults with BP of 130 139/80",
+      "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1225",
+          "firstSix": "optimal medication eg an ACE inhibitor",
+          "sha256": "59043ec9f118341ed6394f17754a10e73633a3b6754adb3f0e397af98dfef033"
+        }
+      ]
+    },
+    "study/79s/sentence/9d9b1ef61c8cc612dfc9@9d9b1ef61c8cc612dfc96c299d94546eebbb222c28203294ed5eac0e2e41c435": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "or 80 89 mm Hg Stage",
+      "sha256": "1e04b381d15e757e937042199a2bcb70588f92f424aa60592e08226f8892a56b"
+    },
+    "study/79s/sentence/ced4281bf98e7d3b7ad5@ced4281bf98e7d3b7ad506fb21ea9bc4c60840373e16bb1017d2ff1ad5783b91": {
+      "source": "Harrison 22e",
+      "locator": "p. 2135",
+      "firstSix": "The BP for recognition of hypertension",
+      "sha256": "5691d3a14149de9a68a1e61960344efd266478d8eb8761a1dc8d31ba585fdb34",
+      "also": [
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "שנה79 65 גיל ממ כ 135",
+          "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+        }
+      ]
+    },
+    "question/mcq-58097bd742d304c155cd4494/option/2@bf19273eea469e5e65d26ac5eeede73a8a9c96875694ebb8e4cbe8c4b5b6cead": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Calcium channel blockers Non-dihydropyridine calcium channel",
+      "sha256": "854bfa9e83082d1fd68960f6b9d257972d648e39bb5224f8fb6676b95064f005"
+    },
     "study/39s/row/66eaa68454ac5532d00d@efbdf6e308b252eda32239365cb6d53beced2a7248967dd72501d59bebe54b96": {
       "source": "Hazzard 8e",
       "locator": "p. 584",
@@ -598594,8 +598716,8 @@
       "change": "25a0fe8a5e3b83983747c674a79142af2df4dd5b2a21e2592b9699e270f288a7"
     },
     "question/mcq-1003c2e78dcf195a31c9d5a2": {
-      "issue": "official-explanation",
-      "change": "6c90ac1a04835bdb7a8d1a3ecd37788683aa743c203a728fd53291bb29e314b8"
+      "issue": "t13-2712/s79/mcq-1003c2e78dcf195a31c9d5a2",
+      "change": "2ea05ca3d5cc4a37a55b90f4c70d000a86e15817974c59ebd9ded739609a8564"
     },
     "question/mcq-100775ed9eb4405b96c26b09": {
       "issue": "parked-unchecked-16.12.2026",
@@ -606546,8 +606668,8 @@
       "change": "6dbed5571b6a3ad46009143e9947858149eb3c9d9292b80c605db80a266f695f"
     },
     "question/mcq-58097bd742d304c155cd4494": {
-      "issue": "explanation-contrast",
-      "change": "6cb57fb6816c33ca9bf31529e19f92cdfeb3695d94d47ffca61dab8c9a5568ed"
+      "issue": "t13-2712/s79/mcq-58097bd742d304c155cd4494",
+      "change": "d87e783e5a4afbf43f891917817ebe61026bec5a3df20240855e99694f40d251"
     },
     "question/mcq-581409cd4ae0e2b23e476d23": {
       "issue": "explanation-contrast",
@@ -606578,8 +606700,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-587a66507712957a38af1bdc": {
-      "change": "e9e95b0889fb421d4882b5f430cabe7ea6ef6aa492e4913848e548969ad93cc4",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s79/mcq-587a66507712957a38af1bdc",
+      "change": "dbb4b873c731e1017150146e528a35686b64100b99cd69b83e14ec660f1487f1"
     },
     "question/mcq-587ea0f15fd5ced158e9e738": {
       "issue": "explanation-contrast",
@@ -611958,8 +612080,8 @@
       "change": "5583c2bbc016276c0fe3b01cd4ab89f44809fc78f8e30a12f6d47ea8ba5f6c83"
     },
     "question/mcq-8b3048d4d124d3f690df5bda": {
-      "change": "f51a2c9fddaacb67e6d8b3d9c0e420fa7000decb644aa5fa8311df3bf4e7d855",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s79/mcq-8b3048d4d124d3f690df5bda",
+      "change": "6a086787063fb07a974dce9d96b69881935ec89764985aa524e903983ddb89ed"
     },
     "question/mcq-8b31c7bde6558b07e5d75caa": {
       "issue": "weakfix-batch02-mcq-8b31c7bde6558b07e5d75caa",
@@ -617066,8 +617188,8 @@
       "change": "bad1d465f7673fc7da8ab0ae970693a8884435a3539936c69886fb85a2fd563d"
     },
     "question/mcq-ba95508abaa2e8c6c5b63ba6": {
-      "issue": "explanation-contrast",
-      "change": "613b50d275ae9be4af6a1ccbe29361c7828a42f3edf1f27bb28429a9ee1de7fa"
+      "issue": "t13-2712/s79/mcq-ba95508abaa2e8c6c5b63ba6",
+      "change": "12b284d0d5e7d987c9ee411a79879e669be6cc228a12df577d4942c349769377"
     },
     "question/mcq-ba9fe38a66dcebe83bf5bca3": {
       "issue": "explanation-contrast",
@@ -617494,8 +617616,8 @@
       "change": "9777e4608c784a3b6ee8fb2a2266219dd56f01bfff108c6ace415359464e9825"
     },
     "question/mcq-be95dfee622dacbd9d0513f5": {
-      "change": "8f853cfaeb63e853d3452cd7bbf679321969a4488bd4391b91ffb886b8a358b5",
-      "issue": "explanation-contrast"
+      "issue": "t13-2712/s79/mcq-be95dfee622dacbd9d0513f5",
+      "change": "6e7dd8680f488b55152fb47b1babc924fbd5e5a69dddf4b5f1f56c4f068f776f"
     },
     "question/mcq-be965697744aaf8473030eec": {
       "issue": "explanation-contrast",
@@ -620310,8 +620432,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-dac12cb3fa30972172b47803": {
-      "issue": "C40",
-      "change": "29d606e37a83b419785d3114522e956ebbce02a72a19fed633e5ea38ded1e4b1"
+      "issue": "t13-2712/s79/mcq-dac12cb3fa30972172b47803",
+      "change": "e4893d7916af1718f32ac9673ff115a920e495a4056e5f4eb4fc163088ac5014"
     },
     "question/mcq-dac49a0a832949e5496bfde8": {
       "issue": "past-2612/st61/mcq-dac49a0a832949e5496bfde8",
@@ -630722,8 +630844,8 @@
       "change": "aaef6da6e0ce151ef9e595aa551c98a38c0d76e9b86f27f9a77708be4b091c4c"
     },
     "study/79s": {
-      "issue": "t2-2612/s79/79s",
-      "change": "da88a4f95d428331c838d1943e0a96b8b704a98f87229bf7ea7581608e7d19fd"
+      "issue": "t13-2712/s79/79s",
+      "change": "72e480d46a36125c07070bf7e302de700dd9a5353201eeb3bf710e3f548fbf43"
     },
     "study/7s": {
       "issue": "lost-facts-2612/7s",

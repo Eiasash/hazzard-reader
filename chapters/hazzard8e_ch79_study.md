@@ -40,7 +40,7 @@ Systolic pressure (SBP) predicts cardiovascular risk more strongly than diastoli
 
 - Markedly higher office than home readings suggest **white-coat hypertension**. Check it with careful home readings on a calibrated device, or with 24-hour monitoring.
 - Normal clinic readings can hide high blood pressure at home. Suspect it especially with a clinic pressure just below the limit and organ damage, such as left ventricular hypertrophy or proteinuria. Consider combination treatment if home readings confirm **masked hypertension**, in addition to lifestyle change<span class="study-source-link"> (Harrison 22e, p. 2135)</span>.
-- The limit at home: **130/80** mm Hg by the American rule<span class="study-source-link"> (Harrison 22e, p. 2135)</span>, **135/85** in the Israeli paper<span class="study-source-link"> (Israeli position paper, 2026, p. 3)</span>.
+- The limit at home: **130/80** mm Hg by the American rule<span class="study-source-link"> (Harrison 22e, p. 2135)</span>, **135/85** in the Israeli paper, as the start of treatment at age 65 to 79<span class="study-source-link"> (Israeli position paper, 2026, p. 3)</span>.
 
 ### What to check at the start
 
@@ -65,7 +65,7 @@ Ask about smoking, alcohol, diet and physical activity, and about illnesses that
 | The pressure | The patient has | First step |
 | --- | --- | --- |
 | Stage 1, low risk | 130–139 or 80–89 mm Hg, and none of the five features listed below | Lifestyle change for **6 months**.<br>If SBP is still not below 130 mm Hg, consider a low-dose thiazide-type drug, typically chlorthalidone. |
-| Stage 1 with diabetes | 130–139 or 80–89 mm Hg and type 2 diabetes | A drug now, such as an ACE inhibitor. |
+| Stage 1 with diabetes | 130–139 or 80–89 mm Hg and type 2 diabetes | A drug now, such as an ACE inhibitor.<br>In Israel only from 140/90 at age 65 to 79<span class="study-source-link"> (Israeli position paper, 2026, p. 3)</span>. |
 | Stage 2 | 140 mm Hg or more systolic, or 90 or more diastolic | **Two drugs** from the outset. |
 | Stage 2, very old or frail | Age 80 or older, or frailty | **One drug**, raised slowly<span class="study-source-link"> (Israeli position paper, 2026)</span>. |
 
@@ -105,6 +105,8 @@ The papers asked one case at two ages: an independent woman with osteoporosis, a
 For **stage 1 hypertension (SBP 130–139 mm Hg) without diabetes**, the 6 months are spent on weight loss, exercise and less salt.
 
 Older patients are often overweight, sedentary and salt-sensitive, so lifestyle change should work especially well. It continues when drugs are added.
+
+**In Israel, from age 80:** do not advise weight loss, except in excellent condition or morbid obesity, because muscle is lost with it. Do not advise less salt unless the intake is extreme, because without salt he may eat less. Moderate exercise stays<span class="study-source-link"> (Israeli position paper, 2026, p. 4)</span>.
 
 In a meta-analysis of 105 trials (few solely in older adults), four lifestyle steps each lowered SBP by an average of **5 mm Hg**. Weight loss, aerobic exercise, sodium restriction, and alcohol reduction each matched one drug.
 
