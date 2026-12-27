@@ -28045,7 +28045,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A loss confined to 4000 Hz in one ear is the audiogram fingerprint of noise trauma, because the cochlear site damaged matches the frequency of the exposure.**\n\n**A. Metabolic failure of the cochlea.** A fall in the endocochlear potential affects the entire cochlea and all frequencies, giving a flat audiogram; it would be right if both ears were depressed at every frequency.\n**B. Aminoglycoside injury to the cochlea.** Aminoglycosides destroy hair cells from base to apex, giving an initial high-frequency loss resembling presbycusis rather than a dip at one frequency; it would be right if both ears showed a high-frequency loss after the drug.\n**C. Age-related decline of the cochlea.** Sensorineural presbycusis begins at the base and gives an audiogram abnormal only at the high frequencies, in both ears; it would be right if both ears fell away across the high frequencies.\n**D. Noise-induced injury to the cochlea.** Noise damage relates to the frequency of the exposure and creates a notch, and a unilateral deficit of 45 dB at 4000 Hz with a normal other ear is the fingerprint in hunters and shooters.\n\nTrap: Age-related decline of the cochlea tempts at 69, and the gentamicin history tempts toward aminoglycoside injury, but both give a loss across the high frequencies rather than a notch at one frequency in one ear.\n\nReference · Hazzard 8e, pp. 490, 495–496, Figure 34-5",
+    "explanation": "**A loss confined to 4000 Hz in one ear is the audiogram fingerprint of noise trauma, because the cochlear site damaged matches the frequency of the exposure.**\n\n**A. Metabolic failure of the cochlea.** A fall in the endocochlear potential affects the entire cochlea and all frequencies, giving a flat audiogram; it would be right if both ears were depressed at every frequency.\n**B. Aminoglycoside injury to the cochlea.** Aminoglycosides destroy hair cells from base to apex, giving an initial high-frequency loss resembling presbycusis rather than a dip at one frequency; it would be right if both ears showed a high-frequency loss after the drug.\n**C. Age-related decline of the cochlea.** Sensorineural presbycusis begins at the base and gives an audiogram abnormal only at the high frequencies, in both ears; it would be right if both ears fell away across the high frequencies.\n**D. Noise-induced injury to the cochlea.** Noise damage relates to the frequency of the exposure and creates a notch, and a unilateral deficit of 45 dB at 4000 Hz with a normal other ear is the fingerprint in hunters and shooters.\n\nTrap: It is tempting to blame his age or the old gentamicin. But both take away the whole range of high tones, and he has a notch at one frequency in one ear.\n\nReference · Hazzard 8e, pp. 490, 495–496, Figure 34-5",
     "ref": "Hazzard 8e, pp. 490, 495–496, Figure 34-5",
     "images": [],
     "topic": 37,
@@ -28109,7 +28109,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age-related decline of the cochlea tempts at 69, and the gentamicin history tempts toward aminoglycoside injury, but both give a loss across the high frequencies rather than a notch at one frequency in one ear.\n\nReference · Hazzard 8e, pp. 490, 495–496, Figure 34-5"
+        "text": "\nTrap: It is tempting to blame his age or the old gentamicin. But both take away the whole range of high tones, and he has a notch at one frequency in one ear.\n\nReference · Hazzard 8e, pp. 490, 495–496, Figure 34-5"
       }
     ],
     "sourceChecked": {
@@ -29739,7 +29739,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A result called normal for age does not mean a hearing aid is unnecessary. His loss at 4000 to 8000 hertz blurs consonants in background noise, and aids fitted to his audiogram are the current rehabilitation.**\n\n**A. Reassurance and a yearly repeat audiogram.** His thresholds of 35 to 40 decibels exceed the 25 decibel cut-off for hearing loss, and \"normal for age\" does not mean aids are unnecessary or not useful. Reassurance would fit if his thresholds stayed below 25 decibels.\n**B. Auditory brain stem response testing.** This passive test suits infants or incapacitated individuals, but he has a reliable behavioral audiogram and sentence scores. It would be right only if he could not take part in behavioral testing.\n**C. Hearing aids fitted to the audiogram.** Loss at high frequencies costs discrimination of f, k, s, t and th sounds, and high frequencies are essential for understanding speech in background noise, which is his complaint. Aids tailored to the audiogram clearly increase hearing ability and speech discrimination, and hair cells cannot regenerate.\n**D. Referral for cochlear implant evaluation.** Implants are for candidates scoring below 60% on sentences, in quiet or in noise, in the poorer ear, and his 90% is well above that. It would be right if his poorer-ear sentence score fell below 60%.\n\nTrap: Reassurance and a yearly repeat audiogram tempts because the audiologist calls the result normal for age, but that statement does not mean a hearing aid is unnecessary, and his missed words at noisy dinners show the benefit.\n\nReference · Hazzard 8e, pp. 493, 495, 499",
+    "explanation": "**A result called normal for age does not mean a hearing aid is unnecessary. His loss at 4000 to 8000 hertz blurs consonants in background noise, and aids fitted to his audiogram are the current rehabilitation.**\n\n**A. Reassurance and a yearly repeat audiogram.** His thresholds of 35 to 40 decibels exceed the 25 decibel cut-off for hearing loss, and \"normal for age\" does not mean aids are unnecessary or not useful. Reassurance would fit if his thresholds stayed below 25 decibels.\n**B. Auditory brain stem response testing.** This passive test suits infants or incapacitated individuals, but he has a reliable behavioral audiogram and sentence scores. It would be right only if he could not take part in behavioral testing.\n**C. Hearing aids fitted to the audiogram.** Without the high tones he loses the sounds f, k, s, t and th, and with them words in a noisy room. Aids fitted to his audiogram clearly improve hearing and the understanding of speech.\n**D. Referral for cochlear implant evaluation.** Implants are for candidates scoring below 60% on sentences, in quiet or in noise, in the poorer ear, and his 90% is well above that. It would be right if his poorer-ear sentence score fell below 60%.\n\nTrap: It is tempting to reassure him, because the audiologist calls the result normal for age. But that does not mean that a hearing aid is unnecessary, and he misses words at noisy dinners.\n\nReference · Hazzard 8e, pp. 493, 495, 496, 499",
     "ref": "Hazzard 8e, pp. 493, 495, 499",
     "images": [],
     "topic": 37,
@@ -29766,7 +29766,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hearing aids fitted to the audiogram.** Loss at high frequencies costs discrimination of f, k, s, t and th sounds, and high frequencies are essential for understanding speech in background noise, which is his complaint. Aids tailored to the audiogram clearly increase hearing ability and speech discrimination, and hair cells cannot regenerate."
+          "body": ". Hearing aids fitted to the audiogram.** Without the high tones he loses the sounds f, k, s, t and th, and with them words in a noisy room. Aids fitted to his audiogram clearly improve hearing and the understanding of speech."
         }
       ],
       [
@@ -29802,7 +29802,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reassurance and a yearly repeat audiogram tempts because the audiologist calls the result normal for age, but that statement does not mean a hearing aid is unnecessary, and his missed words at noisy dinners show the benefit.\n\nReference · Hazzard 8e, pp. 493, 495, 499"
+        "text": "\nTrap: It is tempting to reassure him, because the audiologist calls the result normal for age. But that does not mean that a hearing aid is unnecessary, and he misses words at noisy dinners.\n\nReference · Hazzard 8e, pp. 493, 495, 496, 499"
       }
     ],
     "content_changed": true,
@@ -55125,7 +55125,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Add low-dose vaginal estrogen for the dry, thin mucosa. Graded dilators address the narrowed opening that still makes penetration painful.**\n\n**A. Vaginal estrogen and graded dilators.** Local estrogen treats dyspareunia from her thin, dry mucosa. Graded dilation addresses the narrowed introitus in a woman resuming intercourse after a long hiatus.\n**B. Vaginal estrogen and pelvic physical therapy.** Pelvic therapy can help when muscle tension contributes to pain. Her levators relax fully and are nontender.\n**C. Oral estrogen and graded dilators.** She is well past age 65 and has never used systemic hormone therapy. Local estrogen is preferred for her isolated atrophic symptoms.\n**D. Oral estrogen and pelvic physical therapy.** Systemic estrogen is most effective for vasomotor symptoms of menopause, but its use alone increased the risk of stroke. Physical therapy would fit if vaginismus were present, but her levator muscles relax fully and the narrowed introitus is left without dilation.\n\nTrap: Pelvic physical therapy could help with vaginismus. The narrowing here persists despite full muscle relaxation.\n\nReference · Hazzard 8e, Ch. 35, pp. 513, 522, 523; Ch. 36, pp. 534, 540.",
+    "explanation": "**Add low-dose vaginal estrogen for the dry, thin mucosa. Graded dilators address the narrowed opening that still makes penetration painful.**\n\n**A. Vaginal estrogen and graded dilators.** Local estrogen treats dyspareunia from her thin, dry mucosa. Graded dilation addresses the narrowed introitus in a woman resuming intercourse after a long hiatus.\n**B. Vaginal estrogen and pelvic physical therapy.** Pelvic therapy can help when muscle tension contributes to pain. Her levators relax fully and are nontender.\n**C. Oral estrogen and graded dilators.** At 78 a first start of estrogen by mouth would add a risk of stroke. For dryness of the vagina alone, low-dose local estrogen is preferred.\n**D. Oral estrogen and pelvic physical therapy.** Systemic estrogen is most effective for vasomotor symptoms of menopause, but its use alone increased the risk of stroke. Physical therapy would fit if vaginismus were present, but her levator muscles relax fully and the narrowed introitus is left without dilation.\n\nTrap: Pelvic physical therapy could help with vaginismus. The narrowing here persists despite full muscle relaxation.\n\nReference · Hazzard 8e, Ch. 35, pp. 513, 522, 523; Ch. 36, pp. 534, 540.",
     "ref": "Hazzard 8e, Ch. 35, pp. 513, 522, 523; Ch. 36, pp. 534, 540",
     "images": [],
     "topic": 89,
@@ -55162,7 +55162,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral estrogen and graded dilators.** She is well past age 65 and has never used systemic hormone therapy. Local estrogen is preferred for her isolated atrophic symptoms."
+          "body": ". Oral estrogen and graded dilators.** At 78 a first start of estrogen by mouth would add a risk of stroke. For dryness of the vagina alone, low-dose local estrogen is preferred."
         }
       ],
       [
@@ -194070,7 +194070,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Start oral vancomycin for symptomatic Clostridioides difficile infection. Fidaxomicin is another effective option with fewer recurrences.**\n\n**A. הפסקת הטיפול האנטיביוטי שגרם למחלה יספיק ברוב החולים במצב יציב וניתן לעקוב ללא טיפול.** Stop cefuroxime if clinically feasible. Earlier studies found that only 15% to 23% responded to withdrawal alone.\n**B. מומלץ להתחיל טיפול ב- VANCOMYCIN פומי.** His diarrhea, abdominal pain and positive toxin test warrant treatment. Oral vancomycin 125 mg four times daily for 10 days is an appropriate regimen.\n**C. מומלץ להתחיל טיפול ב- METRONIDAZOLE ( פלג'יל) תוך ורידי.** Intravenous metronidazole is an adjunct to enteral vancomycin in fulminant infection. It should not be used alone here.\n**D. מומלץ להתחיל טיפול ב- VANCOMYCIN פומי יחד עם METRONIDAZOLE ( פלג'יל) תוך ורידי.** Hypotension, shock or ileus would favor combination treatment. He is hemodynamically stable without evidence of those complications.\n\nTrap: A stable examination can make observation seem reasonable. Patients can deteriorate rapidly despite an initially mild presentation.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2.",
+    "explanation": "**A symptomatic Clostridioides difficile infection is treated with oral vancomycin, also when the patient looks well. Stopping cefuroxime alone helps only a minority.**\n\n**A. הפסקת הטיפול האנטיביוטי שגרם למחלה יספיק ברוב החולים במצב יציב וניתן לעקוב ללא טיפול.** Stop cefuroxime if clinically feasible. Earlier studies found that only 15% to 23% responded to withdrawal alone.\n**B. מומלץ להתחיל טיפול ב- VANCOMYCIN פומי.** His diarrhea, abdominal pain and positive toxin test warrant treatment. Oral vancomycin 125 mg four times daily for 10 days is an appropriate regimen.\n**C. מומלץ להתחיל טיפול ב- METRONIDAZOLE ( פלג'יל) תוך ורידי.** Intravenous metronidazole is an adjunct to enteral vancomycin in fulminant infection. It should not be used alone here.\n**D. מומלץ להתחיל טיפול ב- VANCOMYCIN פומי יחד עם METRONIDAZOLE ( פלג'יל) תוך ורידי.** Hypotension, shock or ileus would favor combination treatment. He is hemodynamically stable without evidence of those complications.\n\nTrap: A stable examination can make observation seem reasonable. Patients can deteriorate rapidly despite an initially mild presentation.\n\nCurrent practice: Without shock, ileus or megacolon, fidaxomicin 200 mg twice daily for 10 days now comes first, because the infection returns less often (American Gastroenterological Association, 2026). Oral vancomycin stays an accepted alternative.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2. Fischer et al., American Gastroenterological Association, 2026, Best Practice Advice 3 and 4.",
     "ref": "Harrison · p. 967",
     "images": [],
     "topic": 27,
@@ -194115,7 +194115,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Start oral vancomycin for symptomatic Clostridioides difficile infection. Fidaxomicin is another effective option with fewer recurrences.**\n"
+        "text": "**A symptomatic Clostridioides difficile infection is treated with oral vancomycin, also when the patient looks well. Stopping cefuroxime alone helps only a minority.**\n"
       },
       {
         "options": [
@@ -194138,7 +194138,7 @@
         ]
       },
       {
-        "text": "\nTrap: A stable examination can make observation seem reasonable. Patients can deteriorate rapidly despite an initially mild presentation.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2."
+        "text": "\nTrap: A stable examination can make observation seem reasonable. Patients can deteriorate rapidly despite an initially mild presentation.\n\nCurrent practice: Without shock, ileus or megacolon, fidaxomicin 200 mg twice daily for 10 days now comes first, because the infection returns less often (American Gastroenterological Association, 2026). Oral vancomycin stays an accepted alternative.\n\nReference · Hazzard 8e, ch. 104, pp. 1672, 1675, Table 104-1; Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2. Fischer et al., American Gastroenterological Association, 2026, Best Practice Advice 3 and 4."
       }
     ]
   },
@@ -203612,7 +203612,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Start intravenous immunoglobulin promptly for progressive paralysis with respiratory failure. The strongest evidence is for treatment within 2 weeks of weakness onset.**\n\n**A. עירוי פלסמה.** Plasma exchange removes and replaces the patient’s plasma. Infusing plasma alone omits the therapeutic removal step.\n**B. קורטיקוסטרואידים.** Oral corticosteroids can delay recovery in Guillain-Barré syndrome. They can help in chronic inflammatory demyelinating polyneuropathy.\n**C. IVIG.** Give intravenous immunoglobulin 0.4 g/kg daily for 5 days. Plasma exchange is equally effective.\n**D. CYCLOPHOSPHAMIDE.** Cyclophosphamide has no established benefit for this acute syndrome. It may be considered in refractory chronic inflammatory demyelinating polyneuropathy.\n\nTrap: The word plasma can be misleading. The effective procedure exchanges 12 to 15 L over four or five sessions, rather than simply giving an infusion.\n\nReference · Harrison 22e, ch. 458, pp. 3620–3622. EAN/PNS guideline on Guillain-Barré syndrome, Eur J Neurol 2023, PDF pp. 2, 14–15, 17–18.",
+    "explanation": "**Start intravenous immunoglobulin promptly for progressive paralysis with respiratory failure. The strongest evidence is for treatment within 2 weeks of weakness onset.**\n\n**A. עירוי פלסמה.** Plasma exchange removes and replaces the patient’s plasma. Infusing plasma alone omits the therapeutic removal step.\n**B. קורטיקוסטרואידים.** Oral corticosteroids can delay recovery in Guillain-Barré syndrome. They can help in chronic inflammatory demyelinating polyneuropathy.\n**C. IVIG.** Give intravenous immunoglobulin 0.4 g/kg daily for 5 days. Plasma exchange is equally effective.\n**D. CYCLOPHOSPHAMIDE.** Cyclophosphamide has no established benefit for this acute syndrome. It may be considered in refractory chronic inflammatory demyelinating polyneuropathy.\n\nTrap: It is tempting to pick the plasma infusion, because plasma exchange works as well as immunoglobulin. But each of 4 to 6 exchanges replaces 40 to 50 mL/kg of his plasma, while an infusion only adds plasma.\n\nReference · Harrison 22e, ch. 458, pp. 3620–3622. EAN/PNS guideline on Guillain-Barré syndrome, Eur J Neurol 2023, PDF pp. 2, 14–15, 17–18.",
     "ref": "Harrison · p. 3504",
     "images": [],
     "topic": 56,
@@ -203679,7 +203679,7 @@
         ]
       },
       {
-        "text": "\nTrap: The word plasma can be misleading. The effective procedure exchanges 12 to 15 L over four or five sessions, rather than simply giving an infusion.\n\nReference · Harrison 22e, ch. 458, pp. 3620–3622. EAN/PNS guideline on Guillain-Barré syndrome, Eur J Neurol 2023, PDF pp. 2, 14–15, 17–18."
+        "text": "\nTrap: It is tempting to pick the plasma infusion, because plasma exchange works as well as immunoglobulin. But each of 4 to 6 exchanges replaces 40 to 50 mL/kg of his plasma, while an infusion only adds plasma.\n\nReference · Harrison 22e, ch. 458, pp. 3620–3622. EAN/PNS guideline on Guillain-Barré syndrome, Eur J Neurol 2023, PDF pp. 2, 14–15, 17–18."
       }
     ]
   },
@@ -207179,7 +207179,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Early seizures occur more often after hemorrhagic than ischemic stroke. Alzheimer disease also increases seizure risk in older adults.**\n\n**A. פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** The difference applies to acute seizures occurring within the first 24 hours of stroke.\n**B. דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease is among the degenerative brain disorders that predispose older adults to seizures.\n**C. פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Late seizures can follow either type of stroke. They typically emerge months to years later.\n**D. היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** High potassium threatens cardiac conduction and can cause weakness or paralysis. Seizures are not the characteristic presentation.\n\nTrap: Do not carry the early hemorrhagic stroke comparison forward to chronic seizures. Timing changes the interpretation.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Hemorrhagic stroke carries a higher rate of early seizures, and degenerative brain disease such as Alzheimer disease is also a recognized cause in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359.",
+    "explanation": "**Early seizures occur more often after hemorrhagic than ischemic stroke. Alzheimer disease also increases seizure risk in older adults.**\n\n**A. פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** The difference applies to acute seizures occurring within the first 24 hours of stroke.\n**B. דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease is among the degenerative brain disorders that predispose older adults to seizures.\n**C. פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Chronic seizures appear months to years after a stroke and follow all forms of it, so they are no mark of ischemic stroke. In the first 24 hours seizures are more common after a hemorrhagic stroke.\n**D. היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** High potassium threatens the heart and can paralyze the muscles, but seizures are not its typical picture. After a seizure look instead for low sodium and for disorders of glucose, calcium or magnesium.\n\nTrap: Do not carry the early hemorrhagic stroke comparison forward to chronic seizures. Timing changes the interpretation.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Hemorrhagic stroke carries a higher rate of early seizures, and degenerative brain disease such as Alzheimer disease is also a recognized cause in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and p. 3417; Ch. 56, pp. 350, 359.",
     "ref": "Harrison · ch. 425 · pp. 3310 · Harrison 425-4",
     "images": [],
     "topic": 79,
@@ -207220,14 +207220,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Late seizures can follow either type of stroke. They typically emerge months to years later."
+          "body": ". פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Chronic seizures appear months to years after a stroke and follow all forms of it, so they are no mark of ischemic stroke. In the first 24 hours seizures are more common after a hemorrhagic stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** High potassium threatens cardiac conduction and can cause weakness or paralysis. Seizures are not the characteristic presentation."
+          "body": ". היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** High potassium threatens the heart and can paralyze the muscles, but seizures are not its typical picture. After a seizure look instead for low sodium and for disorders of glucose, calcium or magnesium."
         }
       ]
     ],
@@ -207256,7 +207256,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not carry the early hemorrhagic stroke comparison forward to chronic seizures. Timing changes the interpretation.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Hemorrhagic stroke carries a higher rate of early seizures, and degenerative brain disease such as Alzheimer disease is also a recognized cause in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359."
+        "text": "\nTrap: Do not carry the early hemorrhagic stroke comparison forward to chronic seizures. Timing changes the interpretation.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Hemorrhagic stroke carries a higher rate of early seizures, and degenerative brain disease such as Alzheimer disease is also a recognized cause in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and p. 3417; Ch. 56, pp. 350, 359."
       }
     ],
     "sourceOptionOrder": true
@@ -217839,7 +217839,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**The ophthalmic division of the trigeminal nerve carries the sensory signal from the cornea. Touching either cornea normally makes both eyes close.**\n\n**A. פגיעה בעצב V (TRIGEMINAL ) תגרום להפרעה ב- CORNEAL REFLEX.** Loss of sensation on the affected side of the face can accompany a reduced corneal reflex. The affected nerve carries the stimulus that triggers the blink.\n**B. פגיעה בעצב IX (GLOSSOPHARYNGEAL ) תגרום לאטרופיה ופסיקולציות בלשון.** Tongue wasting and fasciculations suggest a hypoglossal lesion. A glossopharyngeal lesion can affect palatal movement and the uvula.\n**C. פגיעה בעצב XII (HYPOGLOSSAL ) תפגע בתנועות של שריר הטרפזיוס.** Test the spinal accessory nerve by asking the patient to shrug against resistance. Test the hypoglossal nerve by examining the tongue.\n**D. פגיעה בעצב VII (FACIAL ) תפגע בתנועות הראש לצדדים.** The facial nerve moves the muscles of facial expression. Turning the head against resistance tests the sternocleidomastoid and the spinal accessory nerve.\n\nTrap: The facial nerve closes the eyelids. The trigeminal nerve detects the touch that starts the reflex.\n\nReference · Hazzard 8e, pp. 143, 145–146; Harrison 22e, Ch. 433, p. 3380.",
+    "explanation": "**Damage to the trigeminal nerve weakens the corneal reflex, because its ophthalmic division feels the touch on the cornea. Touching either cornea normally makes both eyes close.**\n\n**A. פגיעה בעצב V (TRIGEMINAL ) תגרום להפרעה ב- CORNEAL REFLEX.** Loss of sensation on the affected side of the face can accompany a reduced corneal reflex. The affected nerve carries the stimulus that triggers the blink.\n**B. פגיעה בעצב IX (GLOSSOPHARYNGEAL ) תגרום לאטרופיה ופסיקולציות בלשון.** Tongue wasting and fasciculations suggest a hypoglossal lesion. A glossopharyngeal lesion can affect palatal movement and the uvula.\n**C. פגיעה בעצב XII (HYPOGLOSSAL ) תפגע בתנועות של שריר הטרפזיוס.** Test the spinal accessory nerve by asking the patient to shrug against resistance. Test the hypoglossal nerve by examining the tongue.\n**D. פגיעה בעצב VII (FACIAL ) תפגע בתנועות הראש לצדדים.** The facial nerve moves the muscles of facial expression. Turning the head against resistance tests the sternocleidomastoid and the spinal accessory nerve.\n\nTrap: It is tempting to give the corneal reflex to the facial nerve, because that nerve closes the eyelids. But the trigeminal nerve feels the touch that starts the blink.\n\nReference · Hazzard 8e, pp. 143, 145–146; Harrison 22e, Ch. 433, p. 3380.",
     "ref": "Harrison · ch. 422 · p. 3280",
     "images": [],
     "topic": 78,
@@ -217883,7 +217883,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The ophthalmic division of the trigeminal nerve carries the sensory signal from the cornea. Touching either cornea normally makes both eyes close.**\n"
+        "text": "**Damage to the trigeminal nerve weakens the corneal reflex, because its ophthalmic division feels the touch on the cornea. Touching either cornea normally makes both eyes close.**\n"
       },
       {
         "options": [
@@ -217906,7 +217906,7 @@
         ]
       },
       {
-        "text": "\nTrap: The facial nerve closes the eyelids. The trigeminal nerve detects the touch that starts the reflex.\n\nReference · Hazzard 8e, pp. 143, 145–146; Harrison 22e, Ch. 433, p. 3380."
+        "text": "\nTrap: It is tempting to give the corneal reflex to the facial nerve, because that nerve closes the eyelids. But the trigeminal nerve feels the touch that starts the blink.\n\nReference · Hazzard 8e, pp. 143, 145–146; Harrison 22e, Ch. 433, p. 3380."
       }
     ]
   },
@@ -244454,7 +244454,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**The right arm moves against gravity but cannot resist the examiner, which gives grade 3. Only one pair has that arm grade, and its leg grade assumes no detectable muscle contraction.**\n\n**A. רגל 0/5 יד 5/5.** Grade 5 means normal strength against resistance. His arm cannot overcome even partial resistance.\n**B. רגל 1/5 יד 4/5.** Grade 4 requires the arm to overcome some resistance. The proposed leg grade could fit a flicker of contraction, but the question does not report one.\n**C. רגל 0/5 יד 3/5.** Grade 3 fits the arm because he can lift it against gravity alone. Grade 0 in the leg is correct only if no contraction can be felt or seen.\n**D. רגל 1/5 יד 2/5.** Grade 2 means the arm moves only when gravity is eliminated. He can already lift his arm against gravity, regardless of the leg finding.\n\nTrap: A motionless leg can still have a grade 1 contraction, which makes the pair with arm grade 4 plausible at first. The arm rules it out because he cannot overcome any resistance.\n\nReference · Hazzard 8e, p. 146; Harrison 22e, Ch. 433, p. 3381.",
+    "explanation": "**The right arm moves against gravity but cannot resist the examiner, which gives grade 3. Only one pair has that arm grade, and its leg grade assumes no detectable muscle contraction.**\n\n**A. רגל 0/5 יד 5/5.** Grade 5 means normal strength against resistance. His arm cannot overcome even partial resistance.\n**B. רגל 1/5 יד 4/5.** Grade 4 requires the arm to overcome some resistance. The proposed leg grade could fit a flicker of contraction, but the question does not report one.\n**C. רגל 0/5 יד 3/5.** The arm lifts against gravity but not against the hand of the examiner, which is grade 3. In the leg no movement at all was obtained and no flicker is described, which is grade 0.\n**D. רגל 1/5 יד 2/5.** Grade 2 means the arm moves only when gravity is eliminated. He can already lift his arm against gravity, regardless of the leg finding.\n\nTrap: A motionless leg can still have a grade 1 contraction, which makes the pair with arm grade 4 plausible at first. The arm rules it out because he cannot overcome any resistance.\n\nReference · Hazzard 8e, p. 146; Harrison 22e, Ch. 433, p. 3381.",
     "ref": "Harrison · ch. 422 · p. 3280",
     "images": [],
     "topic": 78,
@@ -244485,7 +244485,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". רגל 0/5 יד 3/5.** Grade 3 fits the arm because he can lift it against gravity alone. Grade 0 in the leg is correct only if no contraction can be felt or seen."
+          "body": ". רגל 0/5 יד 3/5.** The arm lifts against gravity but not against the hand of the examiner, which is grade 3. In the leg no movement at all was obtained and no flicker is described, which is grade 0."
         }
       ],
       [
@@ -301461,7 +301461,7 @@
       2
     ],
     "t": "Harrison 22e",
-    "explanation": "**Add intravenous metronidazole alongside enteral and rectal vancomycin. Hypotension with ileus indicates fulminant colitis.**\n\n**A. Switch to oral fidaxomicin.** A nonfulminant recurrence after recovery would favor fidaxomicin, whereas the current course is complicated by ileus.\n**B. Add oral rifaximin.** Rifaximin can follow vancomycin for multiple recurrences, whereas she is deteriorating during acute treatment.\n**C. Add intravenous metronidazole.** Ileus can prevent adequate delivery of oral treatment to the colon, supporting an intravenous adjunct.\n**D. Add intravenous tigecycline.** This has limited experience as an alternative in fulminant disease, whereas the standard metronidazole combination remains available.\n\nTrap: Do not wait for a trial of oral fidaxomicin before requesting urgent surgical assessment. Colectomy can be lifesaving if medical therapy fails.\n\nReference · Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2 and Fulminant Infection.",
+    "explanation": "**Add intravenous metronidazole alongside enteral and rectal vancomycin. Hypotension with ileus indicates fulminant colitis.**\n\n**A. Switch to oral fidaxomicin.** A nonfulminant recurrence after recovery would favor fidaxomicin, whereas the current course is complicated by ileus.\n**B. Add oral rifaximin.** Rifaximin can follow vancomycin for multiple recurrences, whereas she is deteriorating during acute treatment.\n**C. Add intravenous metronidazole.** Ileus keeps oral vancomycin from reaching the colon, so metronidazole 500 mg goes into a vein every 8 hours. Raise the vancomycin to 500 mg every 6 hours by mouth or tube, and give the same dose into the rectum.\n**D. Add intravenous tigecycline.** This has limited experience as an alternative in fulminant disease, whereas the standard metronidazole combination remains available.\n\nTrap: Do not wait for a trial of oral fidaxomicin before requesting urgent surgical assessment. Colectomy can be lifesaving if medical therapy fails.\n\nReference · Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2 and Fulminant Infection. Fischer et al., AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 10, PDF p. 2.",
     "ref": "Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2 and Fulminant Infection",
     "images": [],
     "topic": 27,
@@ -301497,7 +301497,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add intravenous metronidazole.** Ileus can prevent adequate delivery of oral treatment to the colon, supporting an intravenous adjunct."
+          "body": ". Add intravenous metronidazole.** Ileus keeps oral vancomycin from reaching the colon, so metronidazole 500 mg goes into a vein every 8 hours. Raise the vancomycin to 500 mg every 6 hours by mouth or tube, and give the same dose into the rectum."
         }
       ],
       [
@@ -301533,7 +301533,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not wait for a trial of oral fidaxomicin before requesting urgent surgical assessment. Colectomy can be lifesaving if medical therapy fails.\n\nReference · Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2 and Fulminant Infection."
+        "text": "\nTrap: Do not wait for a trial of oral fidaxomicin before requesting urgent surgical assessment. Colectomy can be lifesaving if medical therapy fails.\n\nReference · Harrison 22e, Ch. 139, pp. 1084–1085, Table 139-2 and Fulminant Infection. Fischer et al., AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 10, PDF p. 2."
       }
     ],
     "content_changed": true
@@ -673702,7 +673702,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**Reduce lamotrigine because adding valproic acid increases its concentration at the same dose.**\n\n**A. Raise the lamotrigine dose.** An enzyme inducer could lower lamotrigine levels and require an increase, whereas valproate raises them.\n**B. Stop the lamotrigine.** There is no reported rash or other toxicity requiring complete withdrawal of lamotrigine.\n**C. Keep the lamotrigine dose.** An unchanged dose risks higher exposure after valproic acid is introduced.\n**D. Lower the lamotrigine dose.** The longer half-life with valproic acid allows a lower daily lamotrigine dose.\n\nTrap: Before deciding to keep the lamotrigine dose unchanged, check how valproic acid affects its half-life.\n\nReference · Harrison 22e, Ch. 436, p. 3422.",
+    "explanation": "**Reduce lamotrigine because adding valproic acid increases its concentration at the same dose.**\n\n**A. Raise the lamotrigine dose.** An enzyme inducer could lower lamotrigine levels and require an increase, whereas valproate raises them.\n**B. Stop the lamotrigine.** There is no reported rash or other toxicity requiring complete withdrawal of lamotrigine.\n**C. Keep the lamotrigine dose.** At the same dose valproic acid raises the lamotrigine level. What must be avoided is a skin rash that can go as far as Stevens-Johnson syndrome.\n**D. Lower the lamotrigine dose.** The longer half-life with valproic acid allows a lower daily lamotrigine dose.\n\nTrap: It is tempting to keep the dose, because the two drugs treat different seizures. But valproic acid slows the breakdown of lamotrigine and makes its half-life much longer.\n\nReference · Harrison 22e, Ch. 436, pp. 3422–3423.",
     "ref": "Harrison 22e, Ch. 436, p. 3422",
     "images": [],
     "topic": 79,
@@ -673738,7 +673738,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep the lamotrigine dose.** An unchanged dose risks higher exposure after valproic acid is introduced."
+          "body": ". Keep the lamotrigine dose.** At the same dose valproic acid raises the lamotrigine level. What must be avoided is a skin rash that can go as far as Stevens-Johnson syndrome."
         }
       ],
       [
@@ -673774,7 +673774,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before deciding to keep the lamotrigine dose unchanged, check how valproic acid affects its half-life.\n\nReference · Harrison 22e, Ch. 436, p. 3422."
+        "text": "\nTrap: It is tempting to keep the dose, because the two drugs treat different seizures. But valproic acid slows the breakdown of lamotrigine and makes its half-life much longer.\n\nReference · Harrison 22e, Ch. 436, pp. 3422–3423."
       }
     ]
   },
@@ -711211,7 +711211,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Preservation of upper abdominal reflexes with loss of lower abdominal reflexes localizes an upper motor neuron lesion to the lower thoracic spinal cord between T9 and T12.**\n\n**A. Lower cervical spinal cord.** A cervical lesion would sit above both abdominal reflex levels. The upper reflex remains intact.\n**B. Lower thoracic spinal cord.** The upper abdominal response tests T9 and the lower response tests T12.\n**C. Upper lumbar spinal cord.** The cremasteric reflex assesses the upper lumbar cord at L1 and L2.\n**D. Lower sacral spinal cord.** Extensor plantar responses indicate an upper motor neuron lesion above S1.\n\nTrap: Brisk knees alone cannot pinpoint a cervical lesion. Use the change in reflexes across the abdomen.\n\nReference · Harrison 22e, Ch. 433, p. 3381.",
+    "explanation": "**Preservation of upper abdominal reflexes with loss of lower abdominal reflexes localizes an upper motor neuron lesion to the lower thoracic spinal cord between T9 and T12.**\n\n**A. Lower cervical spinal cord.** A cervical lesion would sit above both abdominal reflex levels. The upper reflex remains intact.\n**B. Lower thoracic spinal cord.** The upper abdominal response tests T9 and the lower response tests T12.\n**C. Upper lumbar spinal cord.** A lesion in the upper lumbar cord lies below T12, so both abdominal reflexes would stay. It would take away the cremasteric reflex, which tests L1 and L2.\n**D. Lower sacral spinal cord.** Extensor plantar responses indicate an upper motor neuron lesion above S1.\n\nTrap: Brisk knees alone cannot pinpoint a cervical lesion. Use the change in reflexes across the abdomen.\n\nReference · Harrison 22e, Ch. 433, p. 3381.",
     "explanationParts": [
       {
         "text": "**Preservation of upper abdominal reflexes with loss of lower abdominal reflexes localizes an upper motor neuron lesion to the lower thoracic spinal cord between T9 and T12.**\n"
@@ -711259,7 +711259,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Upper lumbar spinal cord.** The cremasteric reflex assesses the upper lumbar cord at L1 and L2."
+          "body": ". Upper lumbar spinal cord.** A lesion in the upper lumbar cord lies below T12, so both abdominal reflexes would stay. It would take away the cremasteric reflex, which tests L1 and L2."
         }
       ],
       [
@@ -750094,7 +750094,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**Iron-deficiency anemia is generally not treated with blood, but hemodynamic instability is an exception. Her new fast pulse and low blood pressure call for red cell transfusion.**\n\n**A. Intravenous iron infusion.** This route suits intolerance of tablets and hemoglobin below 8 g/dL, but her circulation is now unstable and calls for blood. It would be the choice if her pulse and blood pressure had stayed at their earlier values.\n**B. Oral iron tablets.** Tablets are a first choice for mild to moderate anemia, but hers is severe, unstable and accompanied by previous intolerance. They would suit a stable woman with milder anemia who tolerated them.\n**C. Red cell transfusion.** Her pulse has risen from 78 to 118 and her blood pressure has fallen from 136/74 to 88/52, which shows hemodynamic instability. Her exhausted iron stores will still need replacement as well.\n**D. Erythropoietin injections.** Lack of erythropoietin is important in kidney-related anemia, but her ferritin of 8 ng/mL shows depleted iron stores. These injections would become a consideration for a stable patient whose anemia persisted despite replete stores.\n\nTrap: Intravenous iron infusion is tempting after intolerance of tablets with hemoglobin below 8 g/dL, but the sharp change in pulse and blood pressure makes transfusion the priority.\n\nReference · Harrison 22e, Ch. 102, pp. 764–768",
+    "explanation": "**Iron-deficiency anemia is generally not treated with blood, but hemodynamic instability is an exception. Her new fast pulse and low blood pressure call for red cell transfusion.**\n\n**A. Intravenous iron infusion.** This route suits intolerance of tablets and hemoglobin below 8 g/dL, but her circulation is now unstable and calls for blood. It would be the choice if her pulse and blood pressure had stayed at their earlier values.\n**B. Oral iron tablets.** Tablets are a first choice for mild to moderate anemia, but hers is severe, unstable and accompanied by previous intolerance. They would suit a stable woman with milder anemia who tolerated them.\n**C. Red cell transfusion.** Her pulse has risen from 78 to 118 and her blood pressure has fallen from 136/74 to 88/52, which shows hemodynamic instability. Look for bleeding at the same time, above all from the gut. Her exhausted iron stores will still need replacement as well.\n**D. Erythropoietin injections.** Lack of erythropoietin is important in kidney-related anemia, but her ferritin of 8 ng/mL shows depleted iron stores. These injections would become a consideration for a stable patient whose anemia persisted despite replete stores.\n\nTrap: Intravenous iron infusion is tempting after intolerance of tablets with hemoglobin below 8 g/dL, but the sharp change in pulse and blood pressure makes transfusion the priority.\n\nReference · Harrison 22e, Ch. 102, pp. 764–768",
     "ref": "Harrison 22e, Ch. 102, pp. 764–768",
     "images": [],
     "topic": 25,
@@ -750129,7 +750129,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Red cell transfusion.** Her pulse has risen from 78 to 118 and her blood pressure has fallen from 136/74 to 88/52, which shows hemodynamic instability. Her exhausted iron stores will still need replacement as well."
+          "body": ". Red cell transfusion.** Her pulse has risen from 78 to 118 and her blood pressure has fallen from 136/74 to 88/52, which shows hemodynamic instability. Look for bleeding at the same time, above all from the gut. Her exhausted iron stores will still need replacement as well."
         }
       ],
       [
@@ -752546,7 +752546,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**When inflammation is present, ferritin below 100 ng/mL with low transferrin saturation points to depleted iron stores, because inflammation itself pushes ferritin up.**\n\n**A. Infection is locking iron inside his well-filled stores.** Raised hepcidin does trap iron in macrophages, but adequate stores would be expected to give a high ferritin, typically above 100 ng/mL, and his is 62 ng/mL. This would be right with a clearly raised ferritin and the same low saturation.\n**B. Infection is leaving his marrow with enough usable iron.** His transferrin saturation of 13% is below the 15 to 20% range under which red cell production becomes iron restricted. A normal saturation would be needed for this statement to fit.\n**C. Infection is masking a depletion of his iron stores.** Ferritin is an acute phase reactant, so his value of 62 ng/mL with a raised CRP and a transferrin saturation of 13% indicates depleted stores although it exceeds 30 ng/mL.\n**D. Infection aside, his ferritin meets the usual deficiency limit.** The usual single-test limit for iron deficiency is a ferritin below 30 ng/mL, and his 62 ng/mL is above it. This would be right with a ferritin under that limit, where the shortage would be evident without allowing for inflammation.\n\nTrap: Infection is locking iron inside his well-filled stores is tempting because inflammation raises hepcidin and lowers circulating iron, but his ferritin of 62 ng/mL is below the 100 ng/mL threshold used in inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 765–768.",
+    "explanation": "**When inflammation is present, ferritin below 100 ng/mL with low transferrin saturation points to depleted iron stores, because inflammation itself pushes ferritin up.**\n\n**A. Infection is locking iron inside his well-filled stores.** Raised hepcidin does trap iron in macrophages, but adequate stores would be expected to give a high ferritin, typically above 100 ng/mL, and his is 62 ng/mL. This would be right with a clearly raised ferritin and the same low saturation.\n**B. Infection is leaving his marrow with enough usable iron.** His transferrin saturation of 13% is below the 15 to 20% range under which red cell production becomes iron restricted. A normal saturation would be needed for this statement to fit.\n**C. Infection is masking a depletion of his iron stores.** Ferritin is an acute phase reactant, so his value of 62 ng/mL with a raised CRP and a transferrin saturation of 13% indicates depleted stores although it exceeds 30 ng/mL.\n**D. Infection aside, his ferritin meets the usual deficiency limit.** The usual single-test limit for iron deficiency is a ferritin below 30 ng/mL, and his 62 ng/mL is above it. This would be right with a ferritin under that limit, where the shortage would be evident without allowing for inflammation.\n\nTrap: It is tempting to blame the infection alone, because inflammation raises hepcidin and lowers the iron in the blood. But his ferritin of 62 ng/mL is below 100 ng/mL, the limit that is used in inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 765–768.",
     "ref": "Harrison 22e, Ch. 102, pp. 765–768",
     "images": [],
     "topic": 25,
@@ -752617,7 +752617,7 @@
         ]
       },
       {
-        "text": "\nTrap: Infection is locking iron inside his well-filled stores is tempting because inflammation raises hepcidin and lowers circulating iron, but his ferritin of 62 ng/mL is below the 100 ng/mL threshold used in inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 765–768."
+        "text": "\nTrap: It is tempting to blame the infection alone, because inflammation raises hepcidin and lowers the iron in the blood. But his ferritin of 62 ng/mL is below 100 ng/mL, the limit that is used in inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 765–768."
       }
     ],
     "content_changed": true
@@ -752638,7 +752638,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**Oral iron is given to restore hemoglobin and refill iron stores. After 3 months, her hemoglobin of 12.6 g/dL and ferritin of 150 ng/mL show that both aims have been met.**\n\n**A. Continue the tablets for three more months.** Further treatment would serve to replenish stores, but her ferritin of 150 ng/mL shows that this has been achieved; it would suit her if ferritin were still below 30 ng/mL.\n**B. Replace the tablets with an iron infusion.** An infusion suits intolerance, malabsorption or severe anemia needing rapid correction, but she has responded to tablets without side effects and now has adequate stores.\n**C. Continue the tablets as long-term prevention.** Her stores are full and the cause of blood loss has been removed; longer treatment would be a consideration if a source of bleeding persisted.\n**D. Stop the iron tablets at this visit.** Her hemoglobin has recovered, her ferritin is well above the level of 30 ng/mL that indicates deficiency, and the drug that caused the bleeding has been withdrawn.\n\nTrap: Continue the tablets for three more months is tempting because treatment goes on after hemoglobin recovers in order to refill stores, but her ferritin of 150 ng/mL shows that they are already refilled.\n\nReference · Harrison 22e, Ch. 102, pp. 765–766.",
+    "explanation": "**Oral iron is given to restore hemoglobin and refill iron stores. After 3 months, her hemoglobin of 12.6 g/dL and ferritin of 150 ng/mL show that both aims have been met.**\n\n**A. Continue the tablets for three more months.** Further treatment would serve to replenish stores, but her ferritin of 150 ng/mL shows that this has been achieved; it would suit her if ferritin were still below 30 ng/mL.\n**B. Replace the tablets with an iron infusion.** An infusion suits intolerance, malabsorption or severe anemia needing rapid correction, but she has responded to tablets without side effects and now has adequate stores.\n**C. Continue the tablets as long-term prevention.** Her stores are full and the cause of blood loss has been removed; longer treatment would be a consideration if a source of bleeding persisted.\n**D. Stop the iron tablets at this visit.** Her hemoglobin has recovered, her ferritin is well above the level of 30 ng/mL that indicates deficiency, and the drug that caused the bleeding has been withdrawn.\n\nTrap: It is tempting to go on for three more months, because the tablets are continued after the hemoglobin recovers in order to refill the stores. But her ferritin of 150 ng/mL shows that they are already full.\n\nReference · Harrison 22e, Ch. 102, pp. 765–766.",
     "ref": "Harrison 22e, Ch. 102, pp. 765–766",
     "images": [],
     "topic": 25,
@@ -752710,7 +752710,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continue the tablets for three more months is tempting because treatment goes on after hemoglobin recovers in order to refill stores, but her ferritin of 150 ng/mL shows that they are already refilled.\n\nReference · Harrison 22e, Ch. 102, pp. 765–766."
+        "text": "\nTrap: It is tempting to go on for three more months, because the tablets are continued after the hemoglobin recovers in order to refill the stores. But her ferritin of 150 ng/mL shows that they are already full.\n\nReference · Harrison 22e, Ch. 102, pp. 765–766."
       }
     ],
     "content_changed": true
@@ -757654,7 +757654,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Her iron is being swallowed with cereal and tea, which reduce its absorption. Correct this before judging that oral treatment has failed.**\n\n**A. Give the tablet between meals with orange juice.** Phytates in her cereal and tannin in her tea reduce absorption of inorganic iron, whereas the ascorbic acid in the juice enhances it.\n**B. Repeat the endoscopy to seek renewed bleeding.** Her ulcer has healed and her hemoglobin has held steady. Renewed bleeding would become the concern if black stools or a falling hemoglobin appeared.\n**C. Replace the tablets with intravenous iron.** Her porridge and tea give a correctable reason for the poor response, so oral iron has not yet had a fair trial. An infusion would be reasonable if hemoglobin stayed flat despite tablets taken away from these inhibitors.\n**D. Look for an inflammatory block on iron release.** Her ferritin of 9 ng/mL shows exhausted stores, whereas inflammation holds iron in stores and raises ferritin. That search would fit a poor response with low transferrin saturation and high ferritin.\n\nTrap: Replace the tablets with intravenous iron is tempting after 6 weeks without a rise, but her tablets have so far been taken with foods that hinder absorption.\n\nReference · Harrison 22e, Ch. 102, pp. 763–765",
+    "explanation": "**Her iron is being swallowed with cereal and tea, which reduce its absorption. Correct this before judging that oral treatment has failed.**\n\n**A. Give the tablet between meals with orange juice.** Phytates in her cereal and tannin in her tea reduce absorption of inorganic iron, whereas the ascorbic acid in the juice enhances it.\n**B. Repeat the endoscopy to seek renewed bleeding.** Her ulcer has healed and her hemoglobin has held steady. Renewed bleeding would become the concern if black stools or a falling hemoglobin appeared.\n**C. Replace the tablets with intravenous iron.** Her porridge and tea give a correctable reason for the poor response, so oral iron has not yet had a fair trial. An infusion would be reasonable if hemoglobin stayed flat despite tablets taken away from these inhibitors.\n**D. Look for an inflammatory block on iron release.** Her ferritin of 9 ng/mL shows exhausted stores, whereas inflammation holds iron in stores and raises ferritin. That search would fit a poor response with low transferrin saturation and high ferritin.\n\nTrap: It is tempting to change to iron into the vein, because hemoglobin has not risen in 6 weeks. But she takes every tablet with cereal and tea, which reduce the absorption, so the tablets have not had a fair trial.\n\nReference · Harrison 22e, Ch. 102, pp. 763–765",
     "ref": "Harrison 22e, Ch. 102, pp. 763–765",
     "images": [],
     "topic": 25,
@@ -757725,7 +757725,7 @@
         ]
       },
       {
-        "text": "\nTrap: Replace the tablets with intravenous iron is tempting after 6 weeks without a rise, but her tablets have so far been taken with foods that hinder absorption.\n\nReference · Harrison 22e, Ch. 102, pp. 763–765"
+        "text": "\nTrap: It is tempting to change to iron into the vein, because hemoglobin has not risen in 6 weeks. But she takes every tablet with cereal and tea, which reduce the absorption, so the tablets have not had a fair trial.\n\nReference · Harrison 22e, Ch. 102, pp. 763–765"
       }
     ],
     "content_changed": true
@@ -759486,7 +759486,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Iron deficiency is the most common treatable cause of restless legs syndrome, and a ferritin below 30 ng/mL establishes it, so replacing iron comes first.**\n\n**A. Pregabalin capsules at bedtime.** Pregabalin, an alpha-2-delta calcium channel ligand, is used for symptomatic treatment of restless legs syndrome, but treatment starts by addressing an underlying cause such as his iron deficiency. It would be reasonable if his symptoms persisted after iron repletion and he also had pain, neuropathy or anxiety, since it is sedating and analgesic.\n**B. Iron tablets each morning.** His ferritin of 18 ng/mL shows iron deficiency despite a normal hemoglobin and red cell size, and this can produce restless legs. The cause of the deficiency also needs investigation, since in men malignancy and other sources of bleeding must be ruled out.\n**C. Vitamin B12 tablets each morning.** His results show a shortage of iron, and none of them shows a lack of this vitamin. It would be the choice if testing showed such a lack.\n**D. Pramipexole tablets each evening.** Pramipexole, a dopamine agonist, treats the symptoms without correcting his iron deficiency, and about 25 percent of patients taking dopamine agonists develop augmentation, a worsening in which symptoms start earlier in the day. It would be reasonable if his symptoms stayed intrusive after iron repletion.\n\nTrap: Pregabalin capsules at bedtime is tempting because his blood count is normal, but his ferritin of 18 ng/mL shows iron deficiency that should be treated.\n\nReference · Harrison 22e, Ch. 102, pp. 764, 765 and Ch. 33, p. 217.",
+    "explanation": "**In restless legs syndrome iron comes first when ferritin is below 75 ng/mL, because iron deficiency is its most common treatable cause. His ferritin is 18 ng/mL.**\n\n**A. Pregabalin capsules at bedtime.** Pregabalin eases the legs and leaves the missing iron as it is. Pregabalin would come next if the legs stayed restless after the iron, above all with pain, neuropathy or anxiety.\n**B. Iron tablets each morning.** His ferritin of 18 ng/mL shows iron deficiency even by the usual limit of 30 ng/mL, although hemoglobin and red cell size are normal. The cause of the deficiency also needs investigation, since in men malignancy and other sources of bleeding must be ruled out.\n**C. Vitamin B12 tablets each morning.** His results show a shortage of iron, and none of them shows a lack of this vitamin. It would be the choice if testing showed such a lack.\n**D. Pramipexole tablets each evening.** Pramipexole eases the legs and leaves the missing iron as it is. On long-acting dopamine agonists 2% to 15% of patients a year develop augmentation, in which the symptoms begin earlier in the day. Pramipexole may still help for a short time, for example on a long flight.\n\nTrap: It is tempting to go straight to a drug for the legs, because his blood count is normal. But his ferritin of 18 ng/mL shows iron deficiency, and that is treated first.\n\nCurrent practice: Since 2025 the American guideline suggests against dopamine agonists as standard treatment, because of augmentation, and recommends gabapentin or pregabalin (American Academy of Sleep Medicine).\n\nReference · Harrison 22e, Ch. 102, pp. 764, 765 and Ch. 33, p. 217; Hazzard 8e, p. 652. Winkelman et al., American Academy of Sleep Medicine guideline, 2025.",
     "ref": "Harrison 22e, Ch. 102, pp. 764, 765 and Ch. 33, p. 217",
     "images": [],
     "topic": 25,
@@ -759507,14 +759507,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pregabalin capsules at bedtime.** Pregabalin, an alpha-2-delta calcium channel ligand, is used for symptomatic treatment of restless legs syndrome, but treatment starts by addressing an underlying cause such as his iron deficiency. It would be reasonable if his symptoms persisted after iron repletion and he also had pain, neuropathy or anxiety, since it is sedating and analgesic."
+          "body": ". Pregabalin capsules at bedtime.** Pregabalin eases the legs and leaves the missing iron as it is. Pregabalin would come next if the legs stayed restless after the iron, above all with pain, neuropathy or anxiety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Iron tablets each morning.** His ferritin of 18 ng/mL shows iron deficiency despite a normal hemoglobin and red cell size, and this can produce restless legs. The cause of the deficiency also needs investigation, since in men malignancy and other sources of bleeding must be ruled out."
+          "body": ". Iron tablets each morning.** His ferritin of 18 ng/mL shows iron deficiency even by the usual limit of 30 ng/mL, although hemoglobin and red cell size are normal. The cause of the deficiency also needs investigation, since in men malignancy and other sources of bleeding must be ruled out."
         }
       ],
       [
@@ -759528,13 +759528,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pramipexole tablets each evening.** Pramipexole, a dopamine agonist, treats the symptoms without correcting his iron deficiency, and about 25 percent of patients taking dopamine agonists develop augmentation, a worsening in which symptoms start earlier in the day. It would be reasonable if his symptoms stayed intrusive after iron repletion."
+          "body": ". Pramipexole tablets each evening.** Pramipexole eases the legs and leaves the missing iron as it is. On long-acting dopamine agonists 2% to 15% of patients a year develop augmentation, in which the symptoms begin earlier in the day. Pramipexole may still help for a short time, for example on a long flight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Iron deficiency is the most common treatable cause of restless legs syndrome, and a ferritin below 30 ng/mL establishes it, so replacing iron comes first.**\n"
+        "text": "**In restless legs syndrome iron comes first when ferritin is below 75 ng/mL, because iron deficiency is its most common treatable cause. His ferritin is 18 ng/mL.**\n"
       },
       {
         "options": [
@@ -759557,7 +759557,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pregabalin capsules at bedtime is tempting because his blood count is normal, but his ferritin of 18 ng/mL shows iron deficiency that should be treated.\n\nReference · Harrison 22e, Ch. 102, pp. 764, 765 and Ch. 33, p. 217."
+        "text": "\nTrap: It is tempting to go straight to a drug for the legs, because his blood count is normal. But his ferritin of 18 ng/mL shows iron deficiency, and that is treated first.\n\nCurrent practice: Since 2025 the American guideline suggests against dopamine agonists as standard treatment, because of augmentation, and recommends gabapentin or pregabalin (American Academy of Sleep Medicine).\n\nReference · Harrison 22e, Ch. 102, pp. 764, 765 and Ch. 33, p. 217; Hazzard 8e, p. 652. Winkelman et al., American Academy of Sleep Medicine guideline, 2025."
       }
     ],
     "content_changed": true
