@@ -162297,18 +162297,6 @@
       "firstSix": "Table 5 Recommended Dose Modification for",
       "sha256": "40231fe340ed22a65901d3c1e8c8e98b9257b2c476a1cf40d25f050938171ad2"
     },
-    "question/mcq-8a50015ab683e2a21bbddcff/option/2@6a9904ce73c27108d4265c8a51d552e7714f91f9853419a80ff2ab52e501cb6a": {
-      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Absolute Neutrophil counts ANC Neutropenia during",
-      "sha256": "00f43c7d3d518b9eef3074c18b51e1200876c22b151b534d3965c691e3d385ef"
-    },
-    "question/mcq-8a50015ab683e2a21bbddcff/option/2@9a3afa8db1dfb202ee16a142fe518a02acbe647596ec14160e752dd539385cb2": {
-      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Dose Adjustments for Hematologic Toxicities During",
-      "sha256": "629a6ed146a4047c921ef0175a8ee6c90c397868ca3be1e2b5a1746bc07458bf"
-    },
     "question/mcq-8a50015ab683e2a21bbddcff/option/3@1830e5b95f28ab7bf9afa55320f02cbebdd0a78967eb579d8dec16ad59b4f39a": {
       "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -177706,18 +177694,6 @@
       "locator": "p. 1486",
       "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
       "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
-    },
-    "question/mcq-97171d93d8cfd415385915c3/opening@e5052e75c721d9991a61d656ef01732dba6ebba033e1bc333439dacce3e0c2ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1486",
-      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
-      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
-    },
-    "question/mcq-97171d93d8cfd415385915c3/opening@e7efe78900bf105d8d52f9071266a614624e47fbd63739fd918b19c6cb9ac27f": {
-      "source": "guidelines/PubMed-39038479-DellaPorta-2024-COMMANDS-luspatercept-MDS-abstract.xml",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "Luspatercept represents a new standard of",
-      "sha256": "a6fdd7cd13a94953ba6a856e34eecbb6cd3de7a4de8abdc209b9ae19a7147f83"
     },
     "question/mcq-97171d93d8cfd415385915c3/option/0@c21abae73d31e83bd5925b19b40e46f2f86ec38f6dcd0ca0330ae3f4dd71c06b": {
       "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
@@ -197243,12 +197219,6 @@
       "firstSix": "Dose Adjustments for Hematologic Toxicities During",
       "sha256": "1c182d419d9a4405d482503e4a3019a55458a8f61eba3c465573b5fa86e1b498"
     },
-    "question/mcq-aa45a3d63852a3beb7e8b0b9/option/1@c01e551fa085afad021427994a2e7085bd2099697b27ad425927a90ef0c80afe": {
-      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Dose Adjustments for Hematologic Toxicities During",
-      "sha256": "1c182d419d9a4405d482503e4a3019a55458a8f61eba3c465573b5fa86e1b498"
-    },
     "question/mcq-aa45a3d63852a3beb7e8b0b9/option/2@fa623f4fd4594fb246e6712e329f20f38f74166c4af11e9b324b2e928ead540f": {
       "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -209949,23 +209919,11 @@
       "firstSix": "In men whose total T is",
       "sha256": "77ad41c3db7f693e8d9bc875ca5166682b19e4e389f0a090beeeb2ecf03cbd95"
     },
-    "question/mcq-b612eae4644525da0c60efed/opening@6c70a9d22925fd6195fa5d29aeed804682ea5bde1bd92f84ff2c1072902719c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1492",
-      "firstSix": "The subset of patients presenting with",
-      "sha256": "d6888aa45fba1779ea972a52f7930a99eca5c6ac4510af9d1266c3876072d849"
-    },
     "question/mcq-b612eae4644525da0c60efed/option/0@d1c65203e0e87ce1d89b947f5ac551fa07876e008a37d3a94e1db49372f487e4": {
       "source": "Hazzard 8e",
       "locator": "p. 1491",
       "firstSix": "Therapy for B-cell CLL is not",
       "sha256": "db44a5b4fb159bcd389893d9cbc2e4814fbda4dcd65918c2a636d36cb8716bf7"
-    },
-    "question/mcq-b612eae4644525da0c60efed/option/1@077c667df9a615aa7924a6b6dc9078963dec1ced9b12a0099066752267b0a562": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1492",
-      "firstSix": "The subset of patients presenting with",
-      "sha256": "d6888aa45fba1779ea972a52f7930a99eca5c6ac4510af9d1266c3876072d849"
     },
     "question/mcq-b612eae4644525da0c60efed/option/2@e97762ec5077c0e816f7e56434f3ed86672a27f592c71bfd8498c3f68b2fb193": {
       "source": "Hazzard 8e",
@@ -218646,12 +218604,6 @@
       "locator": "p. 1502",
       "firstSix": "TABLE 95-14 PLASMA CELL DISORDERS DIAGNOSTIC",
       "sha256": "2575372795ea7e4e24856881a84376189b0334d9902b2cee8bf35fcd02c8aa84"
-    },
-    "question/mcq-bd9893fe8c4027b4668a863e/option/1@a256e57a3fe7c43d1be220d93e7d97f141becc92d9e1c905e213760c1f8e4df1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
-      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472"
     },
     "question/mcq-bd9893fe8c4027b4668a863e/option/2@cbffca12eca0b47d4f3aaa38aaa5f0ba29068fee336f8f8d49df51a17d947770": {
       "firstSix": "Multiple Myeloma Definition Multiple myeloma is",
@@ -239878,29 +239830,11 @@
       "firstSix": "In previously untreated patients who were",
       "sha256": "5f2f1715aab98c6535d7f3e2954abd86677d5d9a3eb35e61f7a703e5c8407fcc"
     },
-    "question/mcq-d33e4de1fa7e53a02bcdebd4/option/1@471ce31b3816d9a1f62901e9f145489d4c906baf91624be21410a572374eeaea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1488",
-      "firstSix": "In general intensive induction chemotherapy inclusive",
-      "sha256": "ccdbba78b4bc95f611e0cdd134a9c446e9c520a4c0d881a7e2428b1362fe2105"
-    },
     "question/mcq-d33e4de1fa7e53a02bcdebd4/option/2@db44eeb008ca791473d21bfb9edde8577c66a767cc41ecfeb83c1d8290bd0291": {
       "source": "Hazzard 8e",
       "locator": "p. 1488",
       "firstSix": "Single-agent DNA hypomethylating agents eg azacitidine",
       "sha256": "2bd52ee5fd0d67b7e77f2f29de41d6aa024340e0b32e34e748126f636a7febde"
-    },
-    "question/mcq-d33e4de1fa7e53a02bcdebd4/option/3@7ba9732bade9141eaaa303b9fbe59409a67bd380f2bca45f6a57437ee5bf6691": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1489",
-      "firstSix": "Curative treatment includes induction with ATRA",
-      "sha256": "1ee4d6e1bad284ad5cf4349241eae4be5384b87d1453857c56253258d238c3de"
-    },
-    "question/mcq-d33e4de1fa7e53a02bcdebd4/trap@ce93e0f5aefb1eda42024c5d329ca464adf416c6a940d4c71b6304114f8a390c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1489",
-      "firstSix": "Curative treatment includes induction with ATRA",
-      "sha256": "1ee4d6e1bad284ad5cf4349241eae4be5384b87d1453857c56253258d238c3de"
     },
     "question/mcq-d36a24c3b9e02d84571b3ca0/opening@773a7561aedfa151bc3e928a10a68897409c9dcfb319b67cebba0c7f950993e1": {
       "source": "Hazzard 8e",
@@ -405565,12 +405499,6 @@
       "firstSix": "Asymptomatic patients with low burden of",
       "sha256": "c78bc8796139ad90d9836b774383b3b6c64c5fecacb4a980860d5d8a937cf86b"
     },
-    "study/95s/sentence/2f3f67bf6ccd1bfd424f@2f3f67bf6ccd1bfd424faf3e3b3f3ffc1792fd13095c3544b138048ba0e092b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1503",
-      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
-      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472"
-    },
     "study/95s/sentence/365c92fe7d4860ef9af3@365c92fe7d4860ef9af367945f3ebad16b4e58f0463c8a34bf8531db5e6c703d": {
       "source": "Harrison 22e",
       "locator": "p. 558",
@@ -532769,20 +532697,6 @@
       "firstSix": "Azacitidine is usually administered subcutaneously daily",
       "sha256": "334a8901d6dddbac71a4dfdaeff36a56d7c3ed37fed12df714bc4d72ce3d6fc1"
     },
-    "study/95s/sentence/eabc887ccea504680f07@eabc887ccea504680f07655f857a4c0db7bf4564db8fd511bf6e145ab377758d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1488",
-      "firstSix": "In the registration trial which defined",
-      "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1489",
-          "firstSix": "clearance 30 45 mL/min pulmonary disease",
-          "sha256": "b91d857c93ac7de70f99c9594d9156d006811682fb7407a0d3bd3b2012893b93"
-        }
-      ]
-    },
     "study/95s/sentence/e9eec9927546a02acf11@e9eec9927546a02acf11ec2c4c9a1be7b0d471350ac3fddc57aa50a8781ae297": {
       "source": "Harrison 22e",
       "locator": "p. 889",
@@ -533733,20 +533647,6 @@
         }
       ]
     },
-    "study/95s/sentence/7acffb0a6a8177e7a58d@7acffb0a6a8177e7a58d7d73b895c3a039060748716caff0d08269d8f44f8a57": {
-      "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Recommendation 1 for hospitalized adult patients",
-      "sha256": "4aa60a5d329bdf647de2b9ec48906991f1b50b3c6e3a118f7eabf9df7938e08c",
-      "also": [
-        {
-          "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "Recommendation 2 for hospitalized adult patients",
-          "sha256": "659ed4bd399e2ab10b8cfd384bfa368277b0970a8d2e6633c36ae0bdfe1f5784"
-        }
-      ]
-    },
     "study/95s/sentence/145eae942195eafcda87@145eae942195eafcda87ecf411b23375f6b6e55663e7f06be4af111597b0b787": {
       "source": "Harrison 22e",
       "locator": "p. 853",
@@ -534338,20 +534238,6 @@
           "locator": "p. 1504",
           "firstSix": "Patients who have developed cord compression",
           "sha256": "69a0c63c757b15d9123e6ecd9169f5c0e7fb9b2158e8d57c7d7414b3f8d6e4f0"
-        }
-      ]
-    },
-    "study/95s/sentence/1fa96a875a5bd304feda@1fa96a875a5bd304fedadf7d518ac1a68ce122e8ec9b04984b491d84407720fd": {
-      "source": "Harrison 22e",
-      "locator": "p. 898",
-      "firstSix": "The best therapy for those who",
-      "sha256": "5f67cf1c8e20f4f0838a598e20feb86f2765d069f46ff9a79572633d91113ab1",
-      "also": [
-        {
-          "source": "guidelines/EMA-Darzalex-daratumumab-EPAR-product-information.pdf",
-          "locator": "PDF p. 34",
-          "firstSix": "Light chain AL amyloidosis DARZALEX is",
-          "sha256": "e216e88ee46bb337d169f9bc653f53839d5060186a0ef85a329a71b472f05d43"
         }
       ]
     },
@@ -535305,26 +535191,6 @@
       "firstSix": "The initial decision regarding the feasibility",
       "sha256": "6f6dbb55d9acb243b398fa9aaadea5fda1f66f813e16789b135a543890c24f83"
     },
-    "study/95s/row/7052dd54e4c7ebb2aaf5@1b2a6041446b952a57f0536890d916b8bff128b8b70d2d697b9ad3aedf78b0e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1488",
-      "firstSix": "Recently the addition of the BCL-2",
-      "sha256": "59a2df59ed2318225865782e7d64fae6e7a14fe86229f8b3a9f3f1eaa17f2de0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1488",
-          "firstSix": "In the registration trial which defined",
-          "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18"
-        },
-        {
-          "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt",
-          "locator": "section: METHODS",
-          "firstSix": "We randomly assigned previously untreated patients",
-          "sha256": "9406e8325027f58e6a6c8268f239dcbeb778f3602e069510707597a33eb9e67c"
-        }
-      ]
-    },
     "study/95s/sentence/809ddc8836f6c74804d5@809ddc8836f6c74804d5c038140160f17eb64a9bdb4276fd798559d1a39a9d19": {
       "source": "Hazzard 8e",
       "locator": "p. 1492",
@@ -535394,34 +535260,6 @@
       "locator": "p. 558",
       "firstSix": "If there is curative potential even",
       "sha256": "a0b837df6c5df28fd31d0e96d26fb15524d05d7e7eff2e8682830bce882f33ed"
-    },
-    "study/95s/sentence/206818d3d7b08d10525f@206818d3d7b08d10525fbbade1cdefd0e938651955fd81d701434e05c75dafcc": {
-      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Reduce VELCADE to 1 mg/m 2",
-      "sha256": "d0c9b4de77e8d64eded4e9ea46aa0f23aad42bb0a7968295cee1012642679743",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "When toxicity resolves reinitiate with a",
-          "sha256": "6d722b0d45d47c262c401e19fdeba19689a0747b8f09f1454adc9ca45136f8a8"
-        }
-      ]
-    },
-    "study/95s/sentence/ca398231100c59397682@ca398231100c59397682f0f1adec5c203ef5b9ba65888aec40bd1cf32a6e6546": {
-      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 5 Recommended Dose Modification for",
-      "sha256": "40231fe340ed22a65901d3c1e8c8e98b9257b2c476a1cf40d25f050938171ad2",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "Reduce VELCADE to 1 mg/m 2",
-          "sha256": "d0c9b4de77e8d64eded4e9ea46aa0f23aad42bb0a7968295cee1012642679743"
-        }
-      ]
     },
     "study/95s/sentence/d837cab84678999ec324@d837cab84678999ec324f6b957e7ee6cfd814f8d0d3504b843e280452c2a2f99": {
       "source": "Harrison 22e",
@@ -535614,20 +535452,6 @@
       "locator": "p. 823",
       "firstSix": "Approximately 50 of ET patients express",
       "sha256": "0e12f47f167572154174ec49c81219b8bb60f9705dba7e68086b40e72288eba6"
-    },
-    "study/95s/row/7052dd54e4c7ebb2aaf5@3759f1f3b991636f4335265b4d3400169d1b9fb93de9070c4fc2908a73953d32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1488",
-      "firstSix": "Recently the addition of the BCL-2",
-      "sha256": "59a2df59ed2318225865782e7d64fae6e7a14fe86229f8b3a9f3f1eaa17f2de0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1489",
-          "firstSix": "Side effects of cytopenias and infections",
-          "sha256": "8cfe5622ac7db921d555c18ffefa900a8f11cdf1d8ffc04e7ad1ed71b987ed58"
-        }
-      ]
     },
     "study/95s/row/cb77defd784509d7ea32@776c973b8a202031b96024503b63a610ee141d7611c75855cb07aabcaba90800": {
       "source": "Harrison 22e",
@@ -590238,6 +590062,260 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/95s/sentence/e734df4f47bfd8236a31@e734df4f47bfd8236a316825706053f924af3f7e7efac8d441040ac867e96c6b": {
+      "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "To modify symptoms of anemia such",
+      "sha256": "6f7035431d0943e75469c322a35f352d238e7465b078b30365ba45a89aca946a",
+      "also": [
+        {
+          "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "There are gaps in the evidence",
+          "sha256": "b2647cada629f19684f5a2bf52607f1cf8af1341c599d7fc72ed3c90f2c9bc85"
+        }
+      ]
+    },
+    "study/95s/sentence/bbbdf2175a75abcf01e4@bbbdf2175a75abcf01e48f96ae8c8ce9dc32ab9ba0d7030ad2e28b4476260ad8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In the registration trial which defined",
+      "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "clearance 30 45 mL/min pulmonary disease",
+          "sha256": "b91d857c93ac7de70f99c9594d9156d006811682fb7407a0d3bd3b2012893b93"
+        }
+      ]
+    },
+    "question/mcq-d33e4de1fa7e53a02bcdebd4/trap@b270c9d3adc1f09ad897fdb8fe822c5c2fd9d720e8d106e03a020bc3902b5907": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In the registration trial which defined",
+      "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18"
+    },
+    "question/mcq-d33e4de1fa7e53a02bcdebd4/option/1@cf800497a91812cdd1f399049f9c95de8d1e5b7f04462e0a0ce7933327139eca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "The anthracyclines are associated with a",
+      "sha256": "dec37d3dcdbe2f2b89ac94f7ee59ece497b2d9e9a48424ad9579c9be8dc7736a"
+    },
+    "question/mcq-bd9893fe8c4027b4668a863e/option/1@3cca3e18218a3dc5a9f36b9063c4ab70714576840f1cf983e6e4592a19b652c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
+      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1503",
+          "firstSix": "End-organ damage related to the paraprotein",
+          "sha256": "f06a331fef82ed9e1ba427ee250058fa6e67e0e8dad2cc4396e8fa836de34b4f"
+        }
+      ]
+    },
+    "question/mcq-b612eae4644525da0c60efed/opening@987688ba4b146f41deda8f98be4636ec09b82b851d8d42ebfa47ba0197f3418e": {
+      "source": "Harrison 22e",
+      "locator": "p. 853",
+      "firstSix": "While administra tion of prophylactic intravenous",
+      "sha256": "18efd22c9e2076e074ffb2fa00a72781056777db84378f4963c6fcbbb9b9592b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1492",
+          "firstSix": "The subset of patients presenting with",
+          "sha256": "d6888aa45fba1779ea972a52f7930a99eca5c6ac4510af9d1266c3876072d849"
+        }
+      ]
+    },
+    "question/mcq-aa45a3d63852a3beb7e8b0b9/option/1@48ee9ac952b83c69c6537cfa7f8e52562c9d82259d40a71c6657815378eedced": {
+      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dose Adjustments for Hematologic Toxicities During",
+      "sha256": "1c182d419d9a4405d482503e4a3019a55458a8f61eba3c465573b5fa86e1b498"
+    },
+    "question/mcq-97171d93d8cfd415385915c3/opening@f4c73209461aa6da0145760f99ac9e0b5688318553ae64d761db5ebe102b8dd9": {
+      "source": "guidelines/PubMed-39038479-DellaPorta-2024-COMMANDS-luspatercept-MDS-abstract.xml",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "Luspatercept represents a new standard of",
+      "sha256": "a6fdd7cd13a94953ba6a856e34eecbb6cd3de7a4de8abdc209b9ae19a7147f83"
+    },
+    "question/mcq-8a50015ab683e2a21bbddcff/option/2@60985d329089a66318e1f15d0c079694344faf817b32747e9c049a14e97075e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "The main toxicities of bortezomib are",
+      "sha256": "873b5001fec9693c4bcaa350f0e78aa55ed30a2210000113891937276cc49a67"
+    },
+    "question/mcq-d33e4de1fa7e53a02bcdebd4/option/3@9cbf8003a0d498605d76f0e8b2a2158e9826389a4a3da73555ae822ca09ecea0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Curative treatment includes induction with ATRA",
+      "sha256": "1ee4d6e1bad284ad5cf4349241eae4be5384b87d1453857c56253258d238c3de"
+    },
+    "study/95s/sentence/f71987023855a394f76a@f71987023855a394f76a3fa5435a1a6a72aff46569d4f6b7ff516c8fddccd7d6": {
+      "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Recommendation 2 for hospitalized adult patients",
+      "sha256": "659ed4bd399e2ab10b8cfd384bfa368277b0970a8d2e6633c36ae0bdfe1f5784",
+      "also": [
+        {
+          "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "In accordance with the restrictive strategy",
+          "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
+        }
+      ]
+    },
+    "question/mcq-d33e4de1fa7e53a02bcdebd4/trap@f0fd3ff5c4f131167ae6f3bf5356420941243bec93e6ac14280a6d6d94d031f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In general intensive induction chemotherapy inclusive",
+      "sha256": "ccdbba78b4bc95f611e0cdd134a9c446e9c520a4c0d881a7e2428b1362fe2105"
+    },
+    "question/mcq-8a50015ab683e2a21bbddcff/option/2@c43c74649cf2edce9f4f049424569b87e9815367a106843675ab3f86f30d08cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "Dose must be adjusted for renal",
+      "sha256": "ab022f7d47ed04f3baf12fe77014b5b0bdb9b7cbe3170be10d590a575e15383f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Table 1 Dose Adjustments for Hematologic",
+          "sha256": "ae4a57cd3925fc88b2409c45f4baa2a58a12a64e324affe157780b7c08e88ad8"
+        }
+      ]
+    },
+    "study/95s/sentence/4e86ad3ffc23d5cb6c06@4e86ad3ffc23d5cb6c06e57f487d51a2435a09c95e71d57fbaef949b7239236f": {
+      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 5 Recommended Dose Modification for",
+      "sha256": "40231fe340ed22a65901d3c1e8c8e98b9257b2c476a1cf40d25f050938171ad2",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Reduce VELCADE to 1 mg/m 2",
+          "sha256": "d0c9b4de77e8d64eded4e9ea46aa0f23aad42bb0a7968295cee1012642679743"
+        }
+      ]
+    },
+    "study/95s/sentence/61724bc1f72eaa82d69f@61724bc1f72eaa82d69fdb68d8067ec5686d4572af607ad2608342e67b85a983": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1503",
+      "firstSix": "30 g/L with bone marrow plasma",
+      "sha256": "a91d3c5fd0ba8c865c31d2e5e56037fc41b034f15de94f649853a5c20f261a53",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1502",
+          "firstSix": "TABLE 95-14 PLASMA CELL DISORDERS DIAGNOSTIC",
+          "sha256": "2575372795ea7e4e24856881a84376189b0334d9902b2cee8bf35fcd02c8aa84"
+        }
+      ]
+    },
+    "study/95s/sentence/342b0f6bdb7a0903f240@342b0f6bdb7a0903f240ab271cec3be7544c3502ed8b720dfb87ed74df64ef1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 898",
+      "firstSix": "The best therapy for those who",
+      "sha256": "5f67cf1c8e20f4f0838a598e20feb86f2765d069f46ff9a79572633d91113ab1"
+    },
+    "study/95s/sentence/25678100db44d872d66b@25678100db44d872d66b5cabc095c9e079aa543eb6d90ce5f419917771babadd": {
+      "source": "Harrison 22e",
+      "locator": "p. 898",
+      "firstSix": "High-risk patients represent 15 20 of",
+      "sha256": "1ffc0186dd6b9e3f95274d7bf72657388cff6be3ff968fdb13b8ec24aa674de6"
+    },
+    "question/mcq-b612eae4644525da0c60efed/option/1@575f65c823aec06f67ab656189762e8a45a1db9f7644a9c7e14b1c31fa133f17": {
+      "source": "Harrison 22e",
+      "locator": "p. 853",
+      "firstSix": "While administra tion of prophylactic intravenous",
+      "sha256": "18efd22c9e2076e074ffb2fa00a72781056777db84378f4963c6fcbbb9b9592b"
+    },
+    "question/mcq-aa45a3d63852a3beb7e8b0b9/option/1@3bcf4fd220f681534c484918ed881f376aa55b45dbd8c91d0147bd630edf6ac6": {
+      "source": "guidelines/FDA-label-Revlimid-lenalidomide-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dose Adjustments for Hematologic Toxicities During",
+      "sha256": "1c182d419d9a4405d482503e4a3019a55458a8f61eba3c465573b5fa86e1b498"
+    },
+    "study/95s/sentence/e260a9e9fdc048467d1e@e260a9e9fdc048467d1e2702849428423b8c23ba807bfb8010e9026b18926553": {
+      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Reduce VELCADE to 1 mg/m 2",
+      "sha256": "d0c9b4de77e8d64eded4e9ea46aa0f23aad42bb0a7968295cee1012642679743"
+    },
+    "question/mcq-b612eae4644525da0c60efed/option/1@c9f89d518a81b9fd012b64dc33a56ab4d80ec62ff40398a42c40f8a38b8f741c": {
+      "source": "Harrison 22e",
+      "locator": "p. 853",
+      "firstSix": "While administra tion of prophylactic intravenous",
+      "sha256": "18efd22c9e2076e074ffb2fa00a72781056777db84378f4963c6fcbbb9b9592b"
+    },
+    "question/mcq-97171d93d8cfd415385915c3/opening@2d8ab23155e349658847ce262ccff6803fc69a615c05fbe39aa71ee1b97177d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
+    },
+    "study/95s/sentence/caa7f9d26159d7d9c8bb@caa7f9d26159d7d9c8bbccf3bbd9ec22d86e8b0cbd6cdbbf0174bfdd4f90ee34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In the registration trial which defined",
+      "sha256": "07b32f114d7a1c31b891b3bcccb707b0e721563ab2a42f97d91d313726bcdd18"
+    },
+    "question/mcq-d33e4de1fa7e53a02bcdebd4/option/1@f0b3942ee11fb4c4d71a1f201d4c3fca16dfbdf4486e6df9400ffd6a808d3862": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "In general intensive induction chemotherapy inclusive",
+      "sha256": "ccdbba78b4bc95f611e0cdd134a9c446e9c520a4c0d881a7e2428b1362fe2105"
+    },
+    "question/mcq-d33e4de1fa7e53a02bcdebd4/option/3@10c739db443d8404cf316c86710c41c10424c2afbdda64bd088428bd8c7f8d73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1487",
+      "firstSix": "For example the core binding factor",
+      "sha256": "c09fb88cf33fe5d0d332f5dce3b3ae3aa1c1ac6940c83a76df04a985d51a9420",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "A unique clinical feature of APL",
+          "sha256": "34a1ff5575f04f023a5218c1eedfd847d2d1c61ddb6a957ee1367091881ed90f"
+        }
+      ]
+    },
+    "study/95s/row/fec7f04ef470d4fc660e@518b73ee5e02419cc3d9abeda385c600299b4d83b59f3d7dcbebaced2e6e7069": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Recently the addition of the BCL-2",
+      "sha256": "59a2df59ed2318225865782e7d64fae6e7a14fe86229f8b3a9f3f1eaa17f2de0"
+    },
+    "study/95s/sentence/f651e8b335d4ca58289b@f651e8b335d4ca58289b04254aa47abef92d0ec2723841a1f9676b0245a0b475": {
+      "source": "Harrison 22e",
+      "locator": "p. 898",
+      "firstSix": "Transplant ineligible patients in whom bortezomib",
+      "sha256": "5983092c78773007db6dccfb06dae36ab55a01701b69beafefcc71a29a514046"
+    },
+    "study/95s/sentence/feb5d9911b1768668036@feb5d9911b1768668036b37288099555ac97a00a47caf9bb3e4bea8b68fdbd9d": {
+      "source": "guidelines/FDA-label-Velcade-bortezomib-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "When toxicity resolves reinitiate with a",
+      "sha256": "6d722b0d45d47c262c401e19fdeba19689a0747b8f09f1454adc9ca45136f8a8"
+    },
+    "study/95s/row/fec7f04ef470d4fc660e@3759f1f3b991636f4335265b4d3400169d1b9fb93de9070c4fc2908a73953d32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1488",
+      "firstSix": "Recently the addition of the BCL-2",
+      "sha256": "59a2df59ed2318225865782e7d64fae6e7a14fe86229f8b3a9f3f1eaa17f2de0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1489",
+          "firstSix": "Side effects of cytopenias and infections",
+          "sha256": "8cfe5622ac7db921d555c18ffefa900a8f11cdf1d8ffc04e7ad1ed71b987ed58"
+        }
+      ]
     }
   },
   "corrections": {
@@ -607918,8 +607996,8 @@
       "change": "11c473343c2593d8ce3cd1e11256020bac77480b0475cf56ad7a53951ee2909a"
     },
     "question/mcq-8a50015ab683e2a21bbddcff": {
-      "issue": "lost-facts-2612/mcq-8a50015ab683e2a21bbddcff",
-      "change": "bfbdf099213e3b428a461215f68b597c2c62a0449db4bbca095d7c3e00dc1d9c"
+      "issue": "t15-2712/s95/mcq-8a50015ab683e2a21bbddcff",
+      "change": "b5dda7b5431a98082fbcee67a66b6847afb6a03531f159c56ec77e4ab8add52d"
     },
     "question/mcq-8a514bfc5ba51ab24031b86b": {
       "issue": "t11-2712/s102/mcq-8a514bfc5ba51ab24031b86b",
@@ -609410,8 +609488,8 @@
       "change": "02bc08a34163a8d7d8b27cd9c2b306b08366654a1893f637dcba19e188ed74c8"
     },
     "question/mcq-97171d93d8cfd415385915c3": {
-      "issue": "C30",
-      "change": "2c6292ea5a248b64c1aad1165322582efa60c8238fe735c28c6e427032441d12"
+      "issue": "t15-2712/s95/mcq-97171d93d8cfd415385915c3",
+      "change": "a7e5066abbc04edb533555b8f071df8b2346256385829f6c19015859bc1c25dc"
     },
     "question/mcq-97172bb8c8b5a1c13361eeb3": {
       "change": "23e1c9694d87e7ca74af9201d3e7ec2acd0e7f0f4a17d6955bea1685ed3f05d4",
@@ -611406,8 +611484,8 @@
       "change": "1147b460ce1da5189278e62664b0d2a558e369cbcf6b64a1fbd62b9303663b29"
     },
     "question/mcq-aa45a3d63852a3beb7e8b0b9": {
-      "issue": "explanation-contrast",
-      "change": "a551206af54c9b4ec834b440077c0470e002cbbffb117bea8b236e4f233fcd3a"
+      "issue": "t15-2712/s95/mcq-aa45a3d63852a3beb7e8b0b9",
+      "change": "75049f4d3baffbce76388d72a7990ad3f969a1914f295552165d0378b445b61e"
     },
     "question/mcq-aa49c3e5aa4681724ac21c8f": {
       "issue": "review-B7-mcq-aa49c3e5aa4681724ac21c8f",
@@ -612590,8 +612668,8 @@
       "change": "b638d80fca61c847171403b29801c7b219a449cf61535aa27c84b17234debee8"
     },
     "question/mcq-b612eae4644525da0c60efed": {
-      "change": "201c3d2be7d96f2a1c77546762ebf02ea32e1a055568be439e0b1003da683e7d",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s95/mcq-b612eae4644525da0c60efed",
+      "change": "0ac3d4e2e03aa592691ceb95f1717fda99bdf6a92fc96b437b2e8981c54e819d"
     },
     "question/mcq-b636980ea067e5dc8b2d57c5": {
       "issue": "official-explanation",
@@ -613446,8 +613524,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-bd9893fe8c4027b4668a863e": {
-      "issue": "lost-facts-2612/mcq-bd9893fe8c4027b4668a863e",
-      "change": "a25433627aaca314f9b79d21b5a28f0efeb3a5659e981a4139c94a78c9e39db8"
+      "issue": "t15-2712/s95/mcq-bd9893fe8c4027b4668a863e",
+      "change": "cae07e27ad8bdf8bb260245422a7f7dbac81589b80d4697cbbd95d7071f48d8c"
     },
     "question/mcq-bd9a5d23d9acf71f81ebb3c7": {
       "issue": "explanation-contrast",
@@ -615614,8 +615692,8 @@
       "change": "f1626e1b90e582c4e5bbf0ccc7468ad89563919cb8627b91cfab591d1e8d878e"
     },
     "question/mcq-d33e4de1fa7e53a02bcdebd4": {
-      "issue": "explanation-contrast",
-      "change": "78f2bcb4e27fca81793026b6897b766ff6fe622c462eec8fe60618dc3b23ac61"
+      "issue": "t15-2712/s95/mcq-d33e4de1fa7e53a02bcdebd4",
+      "change": "1e0e6dfd826ca1822f9dd9a17418d94a32b8c2fec1f24e82c9097ca5a9571523"
     },
     "question/mcq-d36a24c3b9e02d84571b3ca0": {
       "change": "745229d7f772fd3606c74d1cfe4530f49b5df3f59a8773a5d14408002ba83727",
@@ -626858,8 +626936,8 @@
       "change": "00c16aa7cf9cf4db2fe04f54f828eaa317582f40288dd083ce174c6c7b820991"
     },
     "study/95s": {
-      "issue": "t1-2612/s95/95s",
-      "change": "8a4ce89ec60be4d3fa465e0e7a1f65c8f64652ff3cc8544119fe2fa2c912f0c6"
+      "issue": "t15-2712/s95/95s",
+      "change": "3a16beb5497acc1d7da51212360f1ece2e8453fb44b827ce2f93f64b21d02bc4"
     },
     "study/96s": {
       "issue": "t1-2612/s96/96s",
