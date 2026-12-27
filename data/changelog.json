@@ -2,6 +2,19 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1098",
+      "date": "2026-12-27",
+      "changes": [
+        "Facts that the last rewriting had cut are back on 15 of the most asked chapters, from Dementia, Delirium and Frailty to Pain, Depression and Hip Fractures. More chapters follow.",
+        "Scores and grades now say what they consist of and what each level means, where the page uses them.",
+        "Required articles: severe aortic stenosis and valve leaks are defined again, and a short key explains grades such as I/B and 2a/B-NR.",
+        "Israeli law: the part on FIM and Barthel first says what each scale consists of.",
+        "A page you open again shows its title and tabs above the line where you stopped.",
+        "In an English explanation a Hebrew choice reads from the right, with its letter on the right.",
+        "The study log keeps every tap in its order, and a restored notebook brings its log with it."
+      ]
+    },
+    {
       "version": "v1097",
       "date": "2026-12-27",
       "changes": [

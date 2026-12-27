@@ -331703,26 +331703,6 @@
         }
       ]
     },
-    "study/47s/sentence/969e9037383d714d50ff@969e9037383d714d50ff2eec799d93930a758c63f1f3c84062c8bea695368f55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Fesoterodine Toviaz 4 8 mg qd",
-      "sha256": "0658759cf20f0c4a86be40b2df8c5df7bb57ce278da038ccabd885c2720d6de9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 712",
-          "firstSix": "Darifenacin Enablex 7.5 15 mg qd",
-          "sha256": "cd7280d8dc86b3d2f5636c5a1e2e2092c9d278e3b39dcb75e71c513118e29d46"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 712",
-          "firstSix": "Tolterodine Detrol LA 4 mg qd",
-          "sha256": "cbf248e4a0b5d19d27fb191472583476dc798462105dad932b8d2210186d4ec9"
-        }
-      ]
-    },
     "study/47s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
@@ -434302,12 +434282,6 @@
       "firstSix": "TheIWGdiscouragestheuseofbiomarkerinvestigationincognitively normal individuals with or without",
       "sha256": "588d3b6e7ad0370df50f3bec4929a594b5dc2d108eaab853d0d7dea57e2e7eac"
     },
-    "study/articles/sentence/1518ce0e8c21b76ff5e7@1518ce0e8c21b76ff5e778c64b776dcf19cab8ccadd41f0de3fe08d366535662": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Table 7 Clinical and echocardiographic criteria",
-      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
-    },
     "study/articles/sentence/17292bb622dd4178b31f@17292bb622dd4178b31fc56ccad42ff615338f8ec11ee9492bee5ad9e089f9ec": {
       "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
       "locator": "PDF p. 9",
@@ -440453,12 +440427,6 @@
           "sha256": "3199268b47bdc76be9f411add62497d151181daac4989b3c14456d04703f7576"
         }
       ]
-    },
-    "study/laws/sentence/741470fa3cca8ddfa019@741470fa3cca8ddfa019fcd7ac177371ef42a628ff2361e4948d4d47b344743c": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "In 1996 Version 5 of the",
-      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
     },
     "study/laws/sentence/74ed1033bf2fe15baccd@74ed1033bf2fe15baccd6042999866faa0abf2ead22b9d62494fb89fc2ca781e": {
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
@@ -479284,20 +479252,6 @@
         }
       ]
     },
-    "study/articles/sentence/66d2229c55955323f67f@66d2229c55955323f67fbadd11b138816d0f32cfb3a19144cd4728ff88be6336": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: TREATMENT EFFECTS",
-      "firstSix": "231 The underlying AD pathophysiologic process",
-      "sha256": "880c8f83def17b86650db425f0aa40084bc5521358502a8e226f0186a977abd1",
-      "also": [
-        {
-          "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-          "locator": "section: TREATMENT EFFECTS",
-          "firstSix": "Therefore the staging schemes outlined earlier",
-          "sha256": "60dd643ecb9a422eaacb263f93d5717fb2b5efa5865c86a6dab543609a62d924"
-        }
-      ]
-    },
     "study/articles/sentence/742d59e5d0f40e6a8c2b@742d59e5d0f40e6a8c2b6b4be55a43dbc48e5055f2ae704b3476cbdb7bf2b74c": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -482931,12 +482885,6 @@
       "locator": "PDF p. 37",
       "firstSix": "Asymptomatic patients with severe AS should",
       "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
-    },
-    "study/articles/sentence/9fb65026b406590bd447@9fb65026b406590bd447d1556c11d05285e7bc5453c15994727cb32e58f66020": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
-      "locator": "section: References",
-      "firstSix": "The patient must be at or",
-      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
     },
     "study/articles/sentence/4e1ccc6c98536a3996c0@dcfc124bccba409840a83a5a97cd46ea5835cf6a3cc3e3c3adb1a441d916c268": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
@@ -627208,30 +627156,6 @@
       "firstSix": "Relative contraindications include anticoagulant therapy and",
       "sha256": "69e69da2f787df3b93ebc1be7da8ec73d42846817c82a0e8bf09fa2b28fb0070"
     },
-    "study/46s/sentence/0307500e8f00f4e7dea6@0307500e8f00f4e7dea6c53d37b82680ab5edce743aa29bad533575fa287548d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Cleansing Lavage The use of low-pressure",
-      "sha256": "595ff535ee34de53cd5554f1072b99f4a3c516a4d060910e47bb7990a21a5088",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 693",
-          "firstSix": "Several methods can be used to",
-          "sha256": "d8dced73c45d1cb2bf67fcb4a68bcd39f2c43d8a2a0ad00f7013b1b69d1acd4a"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "4 psi",
-          "to": "28 kPa"
-        },
-        {
-          "from": "15 psi",
-          "to": "103 kPa"
-        }
-      ]
-    },
     "study/59s/sentence/4b5d38ff2ae814c5f910@4b5d38ff2ae814c5f910697e88abdb6d09be2b21a9004ba25df918d5fbba8902": {
       "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
       "locator": "section: indications_and_usage",
@@ -628319,6 +628243,20 @@
       "locator": "p. 1154",
       "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
       "sha256": "bd4bb8b05852341990738c509bb2f5d55e581b7ad41e1bb34f407aa59d337f3d"
+    },
+    "study/46s/sentence/f2423766aadb8760f6c2@f2423766aadb8760f6c28d6d4eb8c54a2caa2404c417a89c20adc8fa48f9b725": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Cleansing Lavage The use of low-pressure",
+      "sha256": "595ff535ee34de53cd5554f1072b99f4a3c516a4d060910e47bb7990a21a5088",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Several methods can be used to",
+          "sha256": "d8dced73c45d1cb2bf67fcb4a68bcd39f2c43d8a2a0ad00f7013b1b69d1acd4a"
+        }
+      ]
     }
   },
   "corrections": {
@@ -664728,7 +664666,7 @@
     },
     "study/47s": {
       "issue": "unity-2712/47s",
-      "change": "37783f4e5e2007c4f9c61805ef673cbae2f9e85d28cf2f5375ebf4e357252a57"
+      "change": "47c0976e659e9250592feaf844b2621d0d233c972dd7dfbc301c028b43fbb97b"
     },
     "study/48s": {
       "issue": "revision-2612/r13/48s",
