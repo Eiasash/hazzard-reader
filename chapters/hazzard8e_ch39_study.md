@@ -48,7 +48,7 @@ In chronic hyponatremia stay below 6–8 mmol/L in the first 24 hours, then belo
 
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
-**If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with 5% dextrose by vein, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
+**If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with dextrose in water by vein, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
 
 ### Is it real
 
@@ -206,7 +206,7 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 
 ## Too hot: is it heatstroke
 
-**Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C. Moist skin does not exclude it: after heat, a temperature this high with a disturbed brain is enough to start cooling<span class="study-source-link"> (Harrison 22e, pp. 3774–3775)</span>.
+**Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C as the limit. Moist skin does not exclude it: after heat, a temperature this high with a disturbed brain is enough to start cooling<span class="study-source-link"> (Harrison 22e, pp. 3774–3775)</span>.
 
 **Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with a fast pulse and a pressure that falls on standing. The core temperature is generally below 40.5°C and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
 
