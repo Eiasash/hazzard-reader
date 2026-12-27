@@ -624391,8 +624391,8 @@
     "study/81s/sentence/d46ff874c4fe6e6af15d@d46ff874c4fe6e6af15df8c7055af94eeb4da42733027f87f1ca711a99eeb6ff": {
       "source": "Hazzard 8e",
       "locator": "p. 1263",
-      "firstSix": "Fatigue/weakness 68 Dietary counseling food fortification",
-      "sha256": "281554003f3a25702b3cc8f91cb24091039faa34c70110535b0ff4ab1058c8c1"
+      "firstSix": "Anorexia 67 Dietary counseling food fortification",
+      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
     },
     "study/81s/sentence/d88e55031e3feca22298@d88e55031e3feca22298329800280180960dc94fc237faf70473770274dbbbf2": {
       "source": "Hazzard 8e",
@@ -624997,6 +624997,150 @@
       "locator": "p. 1360",
       "firstSix": "Pelvic dyssynergia affects 60 of people",
       "sha256": "14d70d8537e7ab3d7684ecd3092663bf2e4e547ea7173ee730558898fa0da003"
+    },
+    "study/105s/sentence/17265a75b645d2d222e9@17265a75b645d2d222e98152a235a83c746dee6a7e54f8b5c10f3de4ad57a7e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "In some studies the incidence of",
+      "sha256": "d055556287f500fd4175accd4da51a64756d2b905463e8c2ec6666cd933e5656"
+    },
+    "study/105s/sentence/ec37d0baa122071708fe@ec37d0baa122071708fe4a01929cfc50f2710a8c319bccf232021acab613e0b4": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Two or more risk factors or",
+      "sha256": "d43be11897e810fd88b8c14ed0aa628b5be0b6287c14b04f6221dd30fa3d6774"
+    },
+    "study/43s/sentence/14a07a99e88bdc3b705b@14a07a99e88bdc3b705bb6a25f5ab33e05e523be6cd93abb59bc9071bef24306": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The Short Physical Performance Battery SPPB",
+      "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d"
+    },
+    "study/43s/sentence/174dad94422b793a4311@174dad94422b793a43118a5dd52be0c303ee01af76d16756502bfa3335046d98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "4AT 2-min instrument for general practice",
+      "sha256": "70ff8e0f3941649db1b4894147c7a5a6cc129a6aa9e092ea59ccee370bcc356b"
+    },
+    "study/44s/sentence/382e69dd20ede5c56439@382e69dd20ede5c56439877628791fd3148a495113dac5164e25ea1be5f3fc9b": {
+      "source": "guidelines/NICE-NG202-COPD-OSAHS-overlap-syndrome-recommendations.html",
+      "locator": "section: 3.5.1",
+      "firstSix": "Consider continuous positive airway pressure CPAP",
+      "sha256": "391b9f58311d9cd497ab7ae632287cf59bf04770427bc57dd1162f4a99b1b18c"
+    },
+    "study/44s/sentence/42652ce129eb6fad8a09@42652ce129eb6fad8a0926f65597cca938e6093f5e471098ee9ff7a80cec79c1": {
+      "source": "guidelines/NICE-NG202-COPD-OSAHS-overlap-syndrome-recommendations.html",
+      "locator": "section: 3.2.2",
+      "firstSix": "Within the sleep service prioritise people",
+      "sha256": "523568ad87c229bc8a335bb37b8b1437985d670cd4fb0506521a87738518bae1"
+    },
+    "study/44s/sentence/8eb6b19a065d3a7cbf15@8eb6b19a065d3a7cbf1564ed2fbc71c57c7dd22bf6b1bbd79358a5396dfb6113": {
+      "source": "guidelines/NICE-NG202-COPD-OSAHS-overlap-syndrome-recommendations.html",
+      "locator": "section: 3.1.1",
+      "firstSix": "Take a sleep history and assess",
+      "sha256": "9a26ebfcf21623ad9da09898647ac5be3f60c18369011b9a6d41cc37a660e262"
+    },
+    "study/81s/sentence/31b7fd657ec54eaec963@31b7fd657ec54eaec9638d8fc9cc66166de1025c6f3bc9fb3d9810c702e4cacf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "Treatment barriers Medication nonadherence is reported",
+      "sha256": "676154a5941f1940a07cbe2c9f2cf7422be34f241f9133318342387ac64368df",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1255",
+          "firstSix": "Nonadherence is associated with more frequent",
+          "sha256": "415809ff8cff64407dd75b964bc7f88510f800ecac33e06124c2767effb323c6"
+        }
+      ]
+    },
+    "study/81s/sentence/3cab17373344ff31b714@3cab17373344ff31b714a6c1f46a24c0dcb4d8f5cddd2712c5aabbf1f884a1d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "The causes of nonadherence include cognitive",
+      "sha256": "af896e02daf719e9969629c04cfd9501a74cfea899f68d5f9259fe7e8f7ca171"
+    },
+    "study/81s/sentence/44ad4af548b5339a6b72@44ad4af548b5339a6b72065850c54ea66f3a123b5d729818ad342f7e1d9cc95f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "The causes of nonadherence include cognitive",
+      "sha256": "af896e02daf719e9969629c04cfd9501a74cfea899f68d5f9259fe7e8f7ca171"
+    },
+    "study/81s/sentence/51929db3fd0a928fdeaf@51929db3fd0a928fdeafbdd8c3eecc37654b60f681e9c7489ea289b65844e3f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1259",
+      "firstSix": "COPD exacerbations also increase the risk",
+      "sha256": "6d13a2e3d2e027071e1d90ac48c1890dcd978d85aca31bccddfbec0969d2cd5f"
+    },
+    "study/81s/sentence/9f82f7b375f4aa1bd7d5@9f82f7b375f4aa1bd7d50abe0f760c4ca5a8f0208aa68555489c39dd7c7aeeaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "The causes of nonadherence include cognitive",
+      "sha256": "af896e02daf719e9969629c04cfd9501a74cfea899f68d5f9259fe7e8f7ca171"
+    },
+    "study/81s/sentence/cb6dad7a36ea2feb5854@cb6dad7a36ea2feb58541b7ab3d1b9ae22d4611d1a9a0a6a52569fa168f2578c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "The causes of nonadherence include cognitive",
+      "sha256": "af896e02daf719e9969629c04cfd9501a74cfea899f68d5f9259fe7e8f7ca171"
+    },
+    "study/81s/sentence/cd61a8f723028b5dcc43@cd61a8f723028b5dcc436ab0b9dcafec94b917cf860d45d14ced254db8edbba4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "The causes of nonadherence include cognitive",
+      "sha256": "af896e02daf719e9969629c04cfd9501a74cfea899f68d5f9259fe7e8f7ca171"
+    },
+    "study/87s/sentence/0c74d0cbb1748e4ff25e@0c74d0cbb1748e4ff25ea13ffc3b296b9464425769f821dc90cb9114afb4dbe5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1355",
+      "firstSix": "Patients unable to report symptoms owing",
+      "sha256": "f8ad8a58d8fdb891b4ea2c0c02697669cb2ebea39e73b4c229fd2bdf60a54236"
+    },
+    "study/87s/sentence/545c91e71ebb64b8161c@545c91e71ebb64b8161cf97ee90d3e6714db3581acb0b10c99725d357b3e6784": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1355",
+      "firstSix": "TABLE 87-2 PRACTICE GUIDANCE BASED ON",
+      "sha256": "3065245131d87593204871880ba8609e690335c3dcbab303ab140cf0d8b88901"
+    },
+    "study/87s/sentence/6c270a619088d613e81c@6c270a619088d613e81c2eab62aeaf94b1d7646fc375e3ac93e3fec7588c4060": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1355",
+      "firstSix": "TABLE 87-2 PRACTICE GUIDANCE BASED ON",
+      "sha256": "3065245131d87593204871880ba8609e690335c3dcbab303ab140cf0d8b88901",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1355",
+          "firstSix": "Men and women in their eighth",
+          "sha256": "27e8af9268530717d7391de138f11f2bda24f1411342448736a544e488b5a95e"
+        }
+      ]
+    },
+    "study/87s/sentence/aae4b4f91831aa74ac93@aae4b4f91831aa74ac9325aa7c44e34d65f3d9757c88e3624180e9befb0a885e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1355",
+      "firstSix": "Periodic objective assessment for constipation in",
+      "sha256": "cb5b1efba752dea5b9710bb865808921635d0a14ca50c4096e62b272de4636d2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1355",
+          "firstSix": "Such an assessment should occur at",
+          "sha256": "b4178b19fb397b06d286daccdcc72e4fee76bb79af9b441bd25d4034609f8beb"
+        }
+      ]
+    },
+    "study/87s/sentence/b954da966958beb18677@b954da966958beb1867744ccbd00551f4401412dc22b4d6d126453b89baed398": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1370",
+      "firstSix": "Other examples of natural laxatives are",
+      "sha256": "90bfd60482b8ff73a69533e51a4069bbfa9b8635e265d5b4cbf0ccd803b01f62"
+    },
+    "study/87s/sentence/d0e4a66fc2c459f904d0@d0e4a66fc2c459f904d06b77e235350a9256f15eee0f5cab60f7893a4ef4eef7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "A survey of patients admitted to",
+      "sha256": "3aa398822ef0749097dcdaa6d8c7336d8334bc46aa23f6bb9311893a010fb379"
     },
     "study/42s/row/2514cf10750af1b3c5b7@2c8adb487825e397108ab23fe05895a70c51a32def8d1a98e8153201de1559c5": {
       "source": "Hazzard 8e",
@@ -672135,7 +672279,7 @@
       "change": "b0c7839f3da69cc8fddfc038c8ad526fd3852cf8136a0f506fe87fa865f82947"
     },
     "study/105s": {
-      "issue": "back2-2712/b/105s",
+      "issue": "back2-2712/i/105s",
       "change": "39da0a5a2447b934b96c9b2044d2a64a14afc3bf046300564e431ddf78c4d08e"
     },
     "study/106s": {
@@ -672295,11 +672439,11 @@
       "change": "dd81875d5ebf168aace36be8405dd36980550b83f04b4f5549306fe641fc1618"
     },
     "study/43s": {
-      "issue": "back2-2712/b/43s",
+      "issue": "back2-2712/i/43s",
       "change": "5069c0d276d1f4448ef09ff47d5cd834c248f28388f9b92db38d349310ba21b1"
     },
     "study/44s": {
-      "issue": "back2-2712/b/44s",
+      "issue": "back2-2712/i/44s",
       "change": "c6b1b5b3b215b38d8505ec198f6c5cd246ea78a4b92bf6b3ad93618204f4aa9b"
     },
     "study/45s": {
@@ -672463,7 +672607,7 @@
       "change": "3b0cab452618d9bc7451dc130db3783d5c00a92f35389cf3f55556e3d7cbe985"
     },
     "study/81s": {
-      "issue": "back2-2712/b/81s",
+      "issue": "back2-2712/i/81s",
       "change": "edf47561b642f6148e21f7013fdc1642c69be939e0158facb1d14f1dd3e72382"
     },
     "study/82s": {
@@ -672487,7 +672631,7 @@
       "change": "96c4cdd8d5cbc9ece130895cb71e314b7a4b65bbdfeb273a7f425aa9333512f1"
     },
     "study/87s": {
-      "issue": "back2-2712/b/87s",
+      "issue": "back2-2712/i/87s",
       "change": "819e008ec564631035b5c506a978d62b9ac8126a2b0c8606a3032d7a253f8a4a"
     },
     "study/88s": {

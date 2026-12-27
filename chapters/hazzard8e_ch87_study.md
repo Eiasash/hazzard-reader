@@ -19,6 +19,8 @@ Loperamide is not for hard or infrequent stool<span class="study-source-link"> (
 - **It is empty, but loose stool leaks.** Consider too high a laxative dose (lower it), a side effect of another drug, or undiagnosed bowel disease.
 - **The patient cannot report.** Much stool in the rectum or a loaded colon on the film is enough for the diagnosis.
 
+**How often:** in a British survey, fecal impaction was a primary reason for 27% of the admissions to acute geriatric wards.
+
 In the frail, an impaction may show as:
 
 - Anorexia, vomiting or abdominal pain
@@ -297,7 +299,9 @@ The book gives bisacodyl 5 to 10 mg by mouth up to 3 times a week. The guideline
 
 Do not give an older patient phenolphthalein, castor oil, soapsuds enemas or magnesium citrate, which can promote pseudo-obstruction.
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard pp. 1372–1377</a>; Ham's 8e, p. 205; AGA/ACG chronic idiopathic constipation guideline, 2023; AGS Beers Criteria, 2023; Metamucil label (FDA), 2026; Dulcolax label (FDA), 2026; Fleet label (FDA), 2026</p>
+**Ask about aloe vera and rhubarb:** these natural laxatives contain stimulant anthraquinones, like senna.
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard pp. 1372–1377</a>; Ham's 8e, p. 205; AGA/ACG chronic idiopathic constipation guideline, 2023; AGS Beers Criteria, 2023; Metamucil label (FDA), 2026; Dulcolax label (FDA), 2026; Fleet label (FDA), 2026; <a href="?chapter=87#p1370">Hazzard p. 1370</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a7ce378a3066d828eaecb394,mcq-0b0784b75b4373eb612a632d,mcq-0b3a1e91eb40ee076419243b,mcq-9ae66d685bd288df1e1dae42">Asked 4x · 2024, 2023, 2021</a></p>
 
 ## The plan for this patient
@@ -363,6 +367,11 @@ Diet and laxatives come first, with a suppository where needed. If they fail, a 
 ## What to ask, and when to test further
 
 ### What to ask
+
+**Whom to ask**
+
+- **From age 65:** ask every patient about constipation, and from the seventies on ask regularly.
+- **In a nursing home:** an objective assessment every month, at least every 3 months. It matters most in residents who cannot report symptoms because of cognitive or communication problems.
 
 Ask about straining, hard stool and incomplete emptying, not only how often he goes. **More than half** of older people at home who complain go every day. Two or fewer stools a week tend to mean slow transit.
 

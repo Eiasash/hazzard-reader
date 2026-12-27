@@ -319,6 +319,8 @@ Other clues:
 - Witnessed gasping during sleep and daytime fatigue despite adequate sleep suggest obstructive apnea even at normal weight.
 - Insomnia, confusion at night, or poor mood or thinking by day.
 - In **stable heart failure**, waking breathless can be hard to tell from sleep apnea, so order a sleep study.
+- In **COPD**, think of sleep apnea too (**overlap syndrome**): when he has its features, or signs of nocturnal hypoventilation, such as morning headache, peripheral edema, a saturation below 94% on room air or unexplained polycythemia.
+- With the overlap syndrome, severe hypercapnia, a saturation below 94% or acute ventilatory failure are among the reasons for a rapid assessment. Treatment of both: [COPD](?chapter=81s&focus=full).
 - With **an opioid** and any sleep complaint, think of central apnea and look at the dose.
 - A crowded throat, or a neck above 43 cm in men or 41 cm in women. Neck and BMI predict less reliably with age.
 - Sleepiness by day. The **Epworth Sleepiness Scale** measures it: he rates from 0 to 3 how easily he would doze when he reads, watches TV or sits in a car. **Above 10** is too sleepy. It does not show whether the cause is apnea.
