@@ -4,6 +4,16 @@
 
 Falls signal interacting deficits across mobility, sensation, cognition, medicines, and the environment. Effective care starts with **reconstructing the fall** and assessing gait, vision, and medications. Prevention then matches proven interventions to specific risk factors and care settings.
 
+## He has just fallen: what now
+
+After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury. If you suspect an injury of the cervical spine at this age, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
+
+He takes an anticoagulant, or an antiplatelet drug other than aspirin alone: **consider a head CT** within the same times even when none of these signs is present<span class="study-source-link"> (NICE NG232, 2023)</span>.
+
+Lying on the floor for **more than an hour** is associated with dehydration, kidney failure, pneumonia and skin damage. A patient who could not get up after a fall should practice rising from the floor, one movement at a time<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
+
+<p class="section-sources">Sources: NICE guideline NG232 (head injury, 2023); World Falls Guidelines, Age Ageing 2022</p>
+
 ## Why did he fall: the strong risk factors
 
 The table grades each risk factor by the strength of the evidence from prospective cohort studies. Strong means consistently found in high-quality studies.
