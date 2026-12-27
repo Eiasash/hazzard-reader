@@ -26,6 +26,8 @@ Curative radiation for localized prostate cancer increases irradiated-bowel canc
 
 Regular aspirin appears to lower the risk (relative risk **0.56–0.68**). Trials conflict and it has side effects, so preventive use is an individual decision<span class="study-source-link"> (Harrison 22e, p. 655)</span>.
 
+Estrogen after menopause lowered the risk by about 30%, but it raises the risk of heart disease, breast cancer and clots. So it is not given for this. Statins taken for at least 5 years halved the risk.
+
 Most older patients have no clearly defined risk factor beyond age, and most hereditary cases are found before 65. Other risk factors are animal fat, obesity, inflammatory bowel disease, *Streptococcus bovis* bacteremia and tobacco<span class="study-source-link"> (Harrison 22e, p. 653)</span>.
 
 **Colon cancer in old age, compared with younger patients**
@@ -52,17 +54,29 @@ Right-colon cancers typically ulcerate and bleed slowly, causing hypochromic, mi
 | Test | What it gives | Limit or harm |
 |---|---|---|
 | **Colonoscopy** | **50%** lower cancer incidence.<br>One colonoscopy finds about 25% more advanced lesions than one stool blood test with sigmoidoscopy. | More perforation and bleeding than sigmoidoscopy |
-| **Flexible sigmoidoscopy** | **35%** lower cancer death at 70 or older | Misses right-sided tumors |
+| **Flexible sigmoidoscopy** | **35%** lower cancer death at 70 or older<br>20% fewer cancers | Misses right-sided tumors |
 | **CT colonography** | In expert centers, sensitivity comparable to colonoscopy for polyps of **6 mm** or more | Bowel preparation, gas and a risk of perforation.<br>A polyp above 6 mm still needs colonoscopy. |
-| **Stool blood test (FOBT)** | **15%–20%** lower colon-cancer death | Many false positives |
+| **Stool blood test (FOBT)** | **15%–20%** lower colon-cancer death | Many false positives<br>The false-positive rate is 86% to 98%. |
 | **Immunochemical stool test (FIT)** | Finds 73.8% of cancers, whatever the age<span class="study-source-link"> (USPSTF, 2021; the book prints FIT and stool DNA swapped)</span>. | A positive result needs colonoscopy |
 | **Stool DNA test** | Finds 92.3% of cancers | Not recommended at **85 or older** |
+| **Blood test (methylated septin 9)** | A test without stool or endoscopy | Not recommended: false positives rise with age. |
+
+CT colonography finds 82% to 92% of adenomas of 1 cm or larger.
 
 CT colonography may reveal incidental findings outside the colon, of uncertain significance, that must still be worked up (about 5% to 37%)<span class="study-source-link"> (Harrison 22e, p. 518)</span>.
 
 **Exam:** this was right; “worse than colonoscopy for small lesions” was wrong.
 
 Fewer than 5% of adenomatous polyps become cancer, but timely removal can lower the risk of sporadic cancer by 50% to 90%.
+
+About one person in two has such a polyp by age 70. From age 75 advanced tumors and cancer are twice as frequent as between 50 and 75.
+
+**How often, in the book, at average risk:**
+
+- colonoscopy every 10 years
+- sigmoidoscopy, CT colonography or a barium enema every 5 years
+
+Per 10,000 colonoscopies there are 3 to 5 perforations and 16 serious bleeds, against 0.2 and 0.5 with sigmoidoscopy.
 
 ### When to stop
 
@@ -81,7 +95,18 @@ More: [Prevention and Screening](?chapter=11s&focus=full).
 
 Perioperative mortality rises gradually with age and then steeply after 80. Mortality is lower in **high-volume hospitals**, most clearly over age 80 (4.6% against 7.3%). So it may be better to send the very oldest there.
 
+**Laparoscopic or open?** The outcome is the same, with a little less pain and one day less in hospital. Older adults had fewer complications with it (17.6% against 37.3%).
+
 At least **12 lymph nodes** must be examined: they show the stage, which decides about chemotherapy.
+
+**The stages of colorectal cancer**
+
+| Stage | The tumor | Alive after 5 years |
+|---|---|---|
+| **I** | Not through the muscle layer, no nodes (T1, T2) | More than 90% |
+| **II** | Through the muscle layer, no nodes (T3, T4) | 70% to 85% |
+| **III** | Nodes: N1 is 1 to 3 of them, N2 is 4 or more | N1: 50% to 70%<br>N2: 25% to 60% |
+| **IV** | Spread to liver, lung or bone | Less than 5% |
 
 ### Chemotherapy after colon surgery
 
@@ -110,7 +135,7 @@ In average-risk stage II or III disease, preoperative fluoropyrimidine with oxal
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Regular CT is of uncertain value; if done, it is once or twice a year for the first 3 years.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e, pp. 657–658; André et al., Lancet Oncol 2020 (IDEA); SEOM adjuvant colon cancer guideline, 2023; NICE colorectal cancer guideline (NG151)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e, pp. 657–658; André et al., Lancet Oncol 2020 (IDEA); SEOM adjuvant colon cancer guideline, 2023; NICE colorectal cancer guideline (NG151); Harrison 22e, p. 656</p>
 
 ## Colorectal cancer that has spread
 
@@ -128,11 +153,15 @@ When obstruction or bleeding threatens life, deal with it before chemotherapy. F
 
 Deaths around surgery for advanced disease may reach 21% at ages 70 to 79 and 38% in the eighties. Mortality has since fallen.
 
+In frail and older patients one trial (FOCUS2) started every drug at 80% of the usual dose. Median survival was 10 to 12 months.
+
 A few metastases may be removed for cure in old age too. In one center patients of 70 or older did as well after liver resection as younger ones (5-year survival 35%).
 
 ### Which drug for which tumor
 
 Test every colorectal tumor for mismatch repair. If it is defective (high microsatellite instability, MSI-high), offer germline testing too<span class="study-source-link"> (Harrison 22e, p. 654)</span>.
+
+The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation in one of them is Lynch syndrome, about 3% of all colorectal cancers. MSI-high often goes with longer survival and a BRAF mutation with shorter, at every age.
 
 **Drugs by tumor marker**
 
@@ -170,7 +199,7 @@ Test every colorectal tumor for mismatch repair. If it is defective (high micros
 - **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug; most patients need a steroid.
 - **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
 
 ## Pancreatic cancer: surgery, drugs and relief
 
@@ -186,6 +215,8 @@ Resection is the only potentially curative therapy. In selected patients **over 
 
 After resection, gemcitabine with capecitabine, or modified FOLFIRINOX (folinic acid, fluorouracil, irinotecan and oxaliplatin), lengthens survival more than gemcitabine alone. If he cannot bear a combination, gemcitabine alone is still an option<span class="study-source-link"> (NICE NG85)</span>.
 
+Median survival was 54.4 months with modified FOLFIRINOX against 35.0 with gemcitabine. In another trial it was 28.0 months with gemcitabine and capecitabine against 25.5.
+
 > Current practice (not the book): Exam: chemotherapy before surgery is a potential option in borderline resectable or locally advanced pancreatic cancer. Now: it is the standard approach. <span class="study-source-link">— Harrison 22e, p. 674, 2025</span>
 
 ### Metastatic disease
@@ -195,8 +226,8 @@ After resection, gemcitabine with capecitabine, or modified FOLFIRINOX (folinic 
 | Regimen | For whom | What it does |
 |---|---|---|
 | **FOLFIRINOX** | Fit for intensive chemotherapy | Median survival is 11.1 months, against 6.8 with gemcitabine alone.<br>It can cause **febrile neutropenia**, **diarrhea** and neuropathy. |
-| **Gemcitabine with nab-paclitaxel** | Alternative to FOLFIRINOX | Survival is longer than with gemcitabine alone.<br>It can cause neuropathy and low counts. |
-| **Gemcitabine alone** | Not fit for more | It can raise liver enzymes. Febrile neutropenia belongs to FOLFIRINOX.<br>Rarely it causes **hemolytic uremic syndrome**: anemia with schistocytes, low platelets and kidney failure. |
+| **Gemcitabine with nab-paclitaxel** | Alternative to FOLFIRINOX | Survival is longer than with gemcitabine alone. The median was 8.5 against 6.7 months.<br>It can cause neuropathy and low counts. |
+| **Gemcitabine alone** | Not fit for more | It can raise liver enzymes. Febrile neutropenia belongs to FOLFIRINOX.<br>Rarely it causes **hemolytic uremic syndrome**: anemia with schistocytes, low platelets and kidney failure.<br>Median survival is 5 to 7 months. |
 | **Maintenance olaparib** | Germline *BRCA* mutation, not progressed after at least **16 weeks** of first-line platinum | 300 mg twice daily delays progression. Survival is not significantly longer. |
 
 From age 65, adding erlotinib to gemcitabine gave no survival advantage.
@@ -204,6 +235,8 @@ From age 65, adding erlotinib to gemcitabine gave no survival advantage.
 **Exam:** “doxorubicin (Adriamycin) combinations prolong survival” was wrong.
 
 ### Relief of symptoms
+
+Up to 80% of patients lose weight and appetite.
 
 **What helps**
 
@@ -238,9 +271,11 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 
 **In an early tumor the liver decides:** resection only with Child–Pugh A and no portal hypertension. Otherwise ablation, or transplantation if he is fit for it, also with Child–Pugh C.
 
+**The Child–Pugh score** adds up bilirubin, albumin, clotting (INR), ascites and encephalopathy: high is bad. Class A is 5 or 6 points, B is 7 to 9 and C is 10 to 15. The points for each: [Child-Pugh](?chapter=H347s&focus=full).
+
 ### Small tumor in a frail patient
 
-**Ablation** is reasonable and aims at cure in early disease. An abnormal **G8** frailty score predicts complications after liver surgery.
+**Ablation** is reasonable and aims at cure in early disease. An abnormal **G8** frailty score predicts complications after liver surgery. The G8 is a short interview with up to 17 points, and 14 or less is abnormal.
 
 With up to 3 nodules of 3 cm or less, surgery was not superior to radiofrequency ablation in patients under 80<span class="study-source-link"> (SURF trial, 2025)</span>.
 
@@ -260,7 +295,7 @@ Before atezolizumab–bevacizumab, look for varices by endoscopy and band large 
 
 More: [cirrhosis surveillance](?chapter=86s&focus=full).
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF); Yopp et al., J Hepatol 2026 (IMbrave050)</p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1389">Ch. 88 p. 1389</a>; <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF); Yopp et al., J Hepatol 2026 (IMbrave050); Harrison 22e, p. 2633; Harrison 22e, p. 2633; Hazzard p. 1389</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-20e54ddaf7f4529fefdbae47">Asked 1x · 2024</a></p>
 
 ## Esophageal cancer: which type, which risk
@@ -280,11 +315,13 @@ Trouble swallowing in a patient who drinks and smokes points to squamous cell ca
 
 Most studies, not all, suggest that age does not limit surgery. Older patients have more heart and lung complications, without clear effect on mortality. But in one center patients in their eighties had a more than threefold higher mortality than those of 50 to 79. Chemoradiation is then an alternative.
 
+After chemoradiation and a complete resection, tumor may still be found in the specimen. Then nivolumab afterwards improves the outcome.
+
 > Current practice (not the book): Exam: chemoradiation before surgery for locally advanced esophageal cancer. Now: FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel) before surgery may be chosen for adenocarcinoma; chemoradiation for squamous cancer, where it can be the whole treatment, or when FLOT is not tolerated. <span class="study-source-link">— Harrison 22e, p. 644, 2025</span>
 
 A single drug, such as capecitabine, may palliate **metastatic** disease, particularly with poor function or serious comorbidity. If the tumor blocks his swallowing, a stent opens the way.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644–645</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644–645; Harrison 22e, p. 644</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edac86c45eaf0d742915980">Asked 1x · 2021</a></p>
 
 ## Anal cancer, and the pelvic bones after it
@@ -295,7 +332,7 @@ Metastatic disease may respond well to carboplatin with paclitaxel<span class="s
 
 In women aged 65 or older this radiation can raise the risk of **pelvic fracture** threefold. After chemoradiation, older women need regular bone density tests and a bisphosphonate ([Osteoporosis](?chapter=51s&focus=full)).
 
-Risk factors include human papillomavirus (HPV), receptive anal intercourse, smoking, and HIV or other immunosuppression.
+Risk factors include human papillomavirus (HPV), receptive anal intercourse, smoking, and HIV or other immunosuppression. Female sex, genital warts and many sexual partners raise the risk too.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1451">Hazzard p. 1451</a>; Harrison 22e, p. 659</p>
 
@@ -304,6 +341,8 @@ Risk factors include human papillomavirus (HPV), receptive anal intercourse, smo
 ### Stomach
 
 Gastrectomy remains the only curative therapy, except for a very early tumor (2 cm or less, not deep, no nodes), which may be removed through the endoscope.
+
+At 80 or older complications were as frequent as at 60 to 69 (23.2%). But twice as many needed rehabilitation after it.
 
 When the cancer has spread:
 
@@ -319,6 +358,8 @@ In advanced disease, age did not predict survival. A pooled analysis found more 
 
 Resection is the only potentially curative treatment; adjuvant options include 6 months of capecitabine. ERCP is well tolerated even at **90 or older**.
 
+In advanced bile duct cancer that was already treated, test the tumor: pemigatinib is for an FGFR2 fusion and ivosidenib for an IDH1 mutation.
+
 > Current practice (not the book): Exam: in advanced biliary tract cancer, a single drug such as gemcitabine appears better for older adults than a combination. Now: gemcitabine–cisplatin plus durvalumab or pembrolizumab for fit patients. <span class="study-source-link">— Harrison 22e, pp. 668–669, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a>, <a href="?chapter=92#p1450">1450–1451</a>; Harrison 22e, pp. 647, 649, 668–669; Herceptin (trastuzumab) label (FDA)</p>
@@ -327,9 +368,11 @@ Resection is the only potentially curative treatment; adjuvant options include 6
 
 In colorectal cancer, median age at diagnosis is **68 years** in men and 72 in women, and nearly one-third are 80 or older.
 
+The median age is 68 for stomach and esophageal cancer and 70 for pancreatic cancer.
+
 At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. Functional limits and isolation almost certainly contribute. In localized disease, heart failure, COPD and diabetes cause part of the deaths. With noncancer deaths excluded, older adults’ overall survival is not significantly shorter.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard p. 1435</a>, <a href="?chapter=92#p1437">1437–1438</a></p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard p. 1445</a>, <a href="?chapter=92#p1446">1446</a>, <a href="?chapter=92#p1449">1449</a>; <a href="?chapter=92#p1435">Hazzard p. 1435</a>, <a href="?chapter=92#p1437">1437–1438</a></p>
 
 ## Book quirks
 

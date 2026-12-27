@@ -503296,12 +503296,6 @@
         }
       ]
     },
-    "study/92s/row/ecf06d1a6a40c119889d@3998876726a17b526c87e6126589b39d297d819736fcebffcfd4228565a99856": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "The side effects of FOLFIRINOX include",
-      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
-    },
     "study/92s/sentence/f5fe8ee3a4c6fb116b1a@f5fe8ee3a4c6fb116b1ab1e377a1db16686f9c5388da9e73f1180bb671c20c0b": {
       "source": "Harrison 22e",
       "locator": "p. 653",
@@ -503321,20 +503315,6 @@
       "locator": "p. 1445",
       "firstSix": "However the probability of 5-year survival",
       "sha256": "76a77efee182bd556d4a5ed4aa767935e1248a2366203b003e74f53314e19cc0"
-    },
-    "study/92s/row/c5b99031d1b1ba2acfa0@c5b99031d1b1ba2acfa0df0c114395cffed0de986bc2634a83720a0d62b91aa5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1439",
-      "firstSix": "Sigmoidoscopy is associated with a 20",
-      "sha256": "722477335e6ad6ce00423d0205decba3199d7c1355c7f52a8c1b7d80866855ed",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1439",
-          "firstSix": "While sigmoidoscopy offers lower risk of",
-          "sha256": "0e980f02fc5e5ce54f480ab595bf3728d7ed49ff71ddcaf5d98af55cc12625d8"
-        }
-      ]
     },
     "study/92s/row/79001b30205c0527b272@908dafaa4b9e3c66b37c2a8d2c81a63abbf798b4f546c73bceffb42e56ac3503": {
       "source": "Hazzard 8e",
@@ -503375,34 +503355,6 @@
       "locator": "p. 1435",
       "firstSix": "Many older persons however have additional",
       "sha256": "5285d83f3c382854851f0905e56aee8e522ac2bf68994a249337aa58dcfb69ca"
-    },
-    "study/92s/row/ecf06d1a6a40c119889d@5cd7023666f28989f50fe2912e826a2f95105b0fbd75bf18425f48e229037915": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
-      "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1445",
-          "firstSix": "The side effects of FOLFIRINOX include",
-          "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
-        }
-      ]
-    },
-    "study/92s/row/e8ff61498d147b5c1a94@ba715ac80d634a23b3dee8087ba0fc7afd6f02ffd0bc3af06a277e2ffb46bb61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1446",
-      "firstSix": "An alternative to FOLFIRINOX for metastatic",
-      "sha256": "a2c3354e86752271dc25ce29662063076ac5bbcf3f9ff2a4dc002251f565e54a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1446",
-          "firstSix": "Median OS was 8.5 months in",
-          "sha256": "d30d01f1bcbb4752c98da1b4e8545bb4edd8d57e4037949d4275f64e0c9f3f3f"
-        }
-      ]
     },
     "study/92s/row/866b0c14b5e15452c676@12b95971699d015a85055f360f44a95395ffd0e5eaae5cbdb4f4f6e40269b286": {
       "source": "Hazzard 8e",
@@ -503669,12 +503621,6 @@
       "locator": "p. 1445",
       "firstSix": "The side effects of FOLFIRINOX include",
       "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
-    },
-    "study/92s/row/e8ff61498d147b5c1a94@5bffeb6c1dec796116e3a045ed554426735a5e286080683ad0aa3db25cee49ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1446",
-      "firstSix": "The added toxicity of nab-paclitaxel includes",
-      "sha256": "a4177a399d938aa0fbb859b48fb3562c0b705563a98069cdeb7b90afba52303e"
     },
     "study/92s/row/d97e4b06ce892c1a6cf6@c29b1b5cdc8b9a5de82610d7a6a178af028438c13c44e680ae625ed7ec749a93": {
       "source": "Harrison 22e",
@@ -504030,26 +503976,6 @@
         }
       ]
     },
-    "study/92s/row/ecf06d1a6a40c119889d@6250d878c3aab6282714650af2298cecdfbc22ecb8285cd30ca9cb6cabf16eb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "The side effects of FOLFIRINOX include",
-      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 595",
-          "firstSix": "HUS is characterized by microangiopathic hemolytic",
-          "sha256": "be9f6f19cab3236c342eaf1ddbf009f0d30003ca7dad3b39717c5d1aa0b7cae7"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2381",
-          "firstSix": "Other laboratory findings of thrombotic microangi",
-          "sha256": "6a5a04fbe2c3e140e1b7552eb45ff67e3d5cc33e3d6a97fe7fcf76727a45deb8"
-        }
-      ]
-    },
     "study/92s/sentence/e997ca1ccb1dfb23cc2c@e997ca1ccb1dfb23cc2c6724292f687a6e611a1e455388fb8c9917aa15609098": {
       "source": "Hazzard 8e",
       "locator": "p. 1449",
@@ -504213,20 +504139,6 @@
           "locator": "p. 1439",
           "firstSix": "Despite better sensitivity stool DNA testing",
           "sha256": "2e12be59d6fcd3c46d1af569be593fc8b480c1550ae84e4ff9d08cec39505d2e"
-        }
-      ]
-    },
-    "study/92s/row/1361ca2607800cd2e2ee@1361ca2607800cd2e2ee6b6d77db15a2e2d9d87241d80e15c495fef8f137180a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1439",
-      "firstSix": "Randomized trials have demonstrated that routine",
-      "sha256": "063f57a616a686e4dd997b92840e1799ddc0a5ccc0fe9f37cab36de36d3fff72",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1439",
-          "firstSix": "However false-positive rates are high with",
-          "sha256": "7cd63ddc65cf6b78e9dff58238b03ed8b12811240ec848b6127c65e83e2b9cf4"
         }
       ]
     },
@@ -507230,26 +507142,6 @@
       "firstSix": "Hyponatremia Epidemiology Hyponatremia is the most",
       "sha256": "6d5c99f27ede3524799055419772cf955c0d89f4bd28e6ef284eb3dbb44c1843"
     },
-    "study/30s/row/1f7a9b9297d996e781ce@389f884ba4e2e1d1aa53235aa658b3f4e936423202fc60691eb7aecf6fb69776": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "סיכון מוגבר לאי שליטה על שתן",
-      "sha256": "685c7a5c8be0b2bdaf110612b82054d2f03a02ab8d06374707dbebdc33cf24ad"
-    },
-    "study/30s/row/63c71e9544cbd99d147f@63c71e9544cbd99d147fe893e4dea76cc1ef840df046d43cebfb2208b9502eed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 434",
-          "firstSix": "Liver abnormalities that can occur with",
-          "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
-        }
-      ]
-    },
     "study/30s/sentence/e53cae911ba23674c2d4@e53cae911ba23674c2d4c4fdd68f8cd04db5fb64fbad9d1fc48830520f6f4b53": {
       "source": "Hazzard 8e",
       "locator": "p. 435",
@@ -507343,12 +507235,6 @@
       "locator": "p. 428",
       "firstSix": "As the greatest mortality impact was",
       "sha256": "8a9a8f0c00aa3259d6e401fa6e4b9742a0df0afcd583097899473d470a663618"
-    },
-    "study/30s/row/1f7a9b9297d996e781ce@11f8424b83e3077416dc2f908a2f6132ea1f545fe01a9d06c5b8d0f189cef970": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Normal weight is considered to be",
-      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
     },
     "study/30s/row/ae9f5ac1ac8c1d91280e@fad65dc7c096829fe2f87e10cea664e4038f4fb76207b0f3b0619582a38c278e": {
       "source": "Hazzard 8e",
@@ -508037,12 +507923,6 @@
       "locator": "p. 407",
       "firstSix": "However nutrition alone has never been",
       "sha256": "f081a151b8d8ddde11e17225d2d70c5c5515968926efd51ac07ab90bbfbaa09a"
-    },
-    "study/30s/row/1f7a9b9297d996e781ce@21b8086d37ad8ef8789f68adea466d9eee58e1925dc7790b73ac05d92e277e36": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Normal weight is considered to be",
-      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
     },
     "study/30s/sentence/7ac24f29b3bf057c9d5a@7ac24f29b3bf057c9d5ab70212d111dec207d7ee56fa116524d304f42b565209": {
       "source": "Hazzard 8e",
@@ -515760,12 +515640,6 @@
       "firstSix": "Chronic alcohol use may lead to",
       "sha256": "6e99b5b901afd5c6d8e22612f61f190f6e352eb9c33f501ac222b3b5e16c0e37"
     },
-    "study/100s/row/ff041ebd4ff717add67d@081b78a6570a53d18d0e8455127b7fe92783f2c81f05b28bed300c0a0496b627": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "Therefore colchicine dose should always be",
-      "sha256": "75c5aa965b2a198a3246c045f5b808ed2b21732286641a2fcddc272af9678051"
-    },
     "study/100s/sentence/691fc3b265f91c29151b@691fc3b265f91c29151be2504f83313a04ae0013943148b99977c83644dc9cd1": {
       "source": "Hazzard 8e",
       "locator": "p. 1594",
@@ -516084,12 +515958,6 @@
         }
       ]
     },
-    "study/100s/row/3ffc1dac931e0249df31@2fd2852a93b630b789a597b8134a963e8c5c844098c71d1546df096dd23acdb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "The predominant inflammatory infiltrate is seen",
-      "sha256": "9701230efca16e5ff808d24a86f81cb2ae7b04b5527ad9f1f209f8efb1d651e9"
-    },
     "study/100s/sentence/7d99765c639175f6b53b@7d99765c639175f6b53b5e406531de7bf3c0a9451f1f39a334dae605f50f4eef": {
       "source": "Hazzard 8e",
       "locator": "p. 1600",
@@ -516215,12 +516083,6 @@
           "sha256": "b9802cec4af1d42511c4418ebf918d70521f68a09d4b22ee4eba7fcd3be6fd76"
         }
       ]
-    },
-    "study/100s/row/ff041ebd4ff717add67d@03a0066fa60b316f54e1528815bd088eb880e9aa4d9a4c3597f84bfb94358eea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "Patients present with proximal muscle weakness",
-      "sha256": "1dde050b55a7b7f89f4ebe63443a60bc71ec9beea5f3e4376d6c724fcebec113"
     },
     "study/100s/row/ec4b327c1d6b451b1890@ec4b327c1d6b451b1890ae0e9a8c81f5c62cf8d2783497fccb2588ac71b39065": {
       "source": "Hazzard 8e",
@@ -517022,12 +516884,6 @@
       "firstSix": "Most patients have recovered by 6",
       "sha256": "c8852c9eab34d1b881e740007b3954e6bf58e7d4c261f035660c7b2cb19a3025"
     },
-    "study/100s/row/3ffc1dac931e0249df31@c6b18876e7a5bbc5741ee75f5e25d1c076a38be3b284a28dec289862cb793cb8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1593",
-      "firstSix": "The muscle biopsy specimens from patients",
-      "sha256": "22f1524a3edaed850823b69ec2b49f26e7879afe9d9bb701ee02f1713ef7294c"
-    },
     "study/100s/sentence/e8938439521f63bb7490@e8938439521f63bb74900b41b4447eb316ca70b1c0f9817179cc63ab8959d33c": {
       "source": "Harrison 22e",
       "locator": "p. 2916",
@@ -517559,12 +517415,6 @@
       "locator": "p. 1599",
       "firstSix": "Oculopharyngeal dystrophy is also inherited through",
       "sha256": "367b5615f585a80bb4594c61347c95b09188379dd8f46a1819f0b1474a13a7b1"
-    },
-    "study/100s/row/ff041ebd4ff717add67d@d3965f26212d6bde67a51cc1a30b86c0dcfa26a1bf5a2ede3d02071026dd8410": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "Renal insufficiency is a major risk",
-      "sha256": "bece8551c364a9bde80928cbf6603d15acafc6d31f7dc43cea45c0e378f6aca2"
     },
     "study/100s/sentence/de48fdcc5d2de1c5eb1c@de48fdcc5d2de1c5eb1c5e096d3c50342868f61658ff50a898c07289c8362577": {
       "source": "Hazzard 8e",
@@ -518112,26 +517962,6 @@
       "firstSix": "The tibialis anterior is frequently involved",
       "sha256": "abfbd49a1f6b7a9e9d1d49e290a6d6e3bbb964a25bc908614c65320d74cb999b"
     },
-    "study/100s/row/ff041ebd4ff717add67d@24fff8a19b932958c4c269ab33e3fe3735aac1728083a79eaf58c9e3f8af8fa3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3609",
-      "firstSix": "TABLE 457-8 Toxic Neuropathies DRUG MECHANISM",
-      "sha256": "ec4251cd5bd42273e031772e60eb56f646cc05887da107c77d7e38caf32655d2",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3610",
-          "firstSix": "E COLCHICINE Colchicine can also cause",
-          "sha256": "01c95a253985ca682099ec6a01f001adee1729cab249e8ff2063f53ba15e2707"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1598",
-          "firstSix": "Renal insufficiency is a major risk",
-          "sha256": "bece8551c364a9bde80928cbf6603d15acafc6d31f7dc43cea45c0e378f6aca2"
-        }
-      ]
-    },
     "study/100s/sentence/7678b8ae393bdd0f625b@7678b8ae393bdd0f625b12565af5077baf8f4598ca31ac29534791502c4ce2f5": {
       "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -518383,20 +518213,6 @@
       "locator": "p. 1597",
       "firstSix": "This proximal myopathy from amyloid is",
       "sha256": "f3478fee9ce953a733ec361d845590a6467f314fe8c36720e84a768e66f20636"
-    },
-    "study/100s/row/ff041ebd4ff717add67d@b809ff82b0ecdc167fb0d664174abc7efd7186ec469a0ab5f89b3a83237fdf32": {
-      "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
-      "locator": "section: information_for_patients",
-      "firstSix": "Patients developing any of these signs",
-      "sha256": "4626fa2d7867bcde5ec90e78f0692aa9c7f0e0a14f15bd923ca3eedf3886c76f",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
-          "locator": "section: information_for_patients",
-          "firstSix": "17.5 Neuromuscular Toxicity Patients should be",
-          "sha256": "4a2b6c409f69133a2449f4303d4b56b1a6ff2a8fd19456ab944754dffd67fd7c"
-        }
-      ]
     },
     "study/100s/row/c782d394742b5c0537ad@f0491e23954ac9b5c910e38e3b239f292c5bf6e5032c5253ee76c56e208aa070": {
       "source": "Hazzard 8e",
@@ -624451,6 +624267,1500 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/100s/row/ce35554a6b1fbbce0a0a@ce35554a6b1fbbce0a0a2bbb67e2da4a354f3d300fe45229225cfbc412841215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/100s/row/6cd8f93b863b538b3e00@6cd8f93b863b538b3e00baf08c140955f4ac449f504bac0f86774b3e961ba086": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/100s/row/55f98abe17d0aa324b87@55f98abe17d0aa324b87a1eba0c524b54bd9044b4940a1155fd63c910c309fc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/100s/row/5dc8356544318e625dc8@5dc8356544318e625dc80fbeea7ce803d04b0959e73f270a66b309b399c9d33d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/100s/row/9fe337d37a87d080b3f5@9fe337d37a87d080b3f5b744e0ba3eebcf253a1a8534ea7984cdaccf988893d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/100s/row/3afebc34c16d73161f1e@3afebc34c16d73161f1ecb09eef48f222d08acbb128f2de9342c2ecf97072ffb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/100s/sentence/79fb36e66079d0d9f0d8@79fb36e66079d0d9f0d8a37bfb5196e521683845788d5c89e3163652bfe58529": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "A recently described autoantibody against cytosolic",
+      "sha256": "49803d97942ec59a47d15f31fc20004123e1cc49b73634491e5ed1cf1a645aba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1595",
+          "firstSix": "While not a diagnostic test early",
+          "sha256": "9d5b554a77b916b50e1e1a04e39d14a65820a390383ff13a6fc71d746bcecc9b"
+        }
+      ]
+    },
+    "study/30s/sentence/3f6c649a75ab010795fb@3f6c649a75ab010795fbac3a9864427e9a2265cc89ef42abe81abaaacb034f9f": {
+      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
+      "locator": "section: FINDINGS/RECOMMENDATIONS",
+      "firstSix": "The authors propose that RS diagnostic",
+      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
+    },
+    "study/30s/sentence/4c672d7e35cbac6db3af@4c672d7e35cbac6db3afbca7716a652efc573323a60fc29468c26cb829ade340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "As all feeding products consist of",
+      "sha256": "40de8d3dba6776cc98098e90f2e37283ac2061a1ad67eec40e79ca2a6a39013c"
+    },
+    "study/30s/sentence/cda6c56c5d483bba95ad@cda6c56c5d483bba95ad4cc889125176751a6417f8acc598b873c741f42569d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 407",
+      "firstSix": "Studies conducted within the Warsaw Ghetto",
+      "sha256": "ae8cf20aa3279a1463972479d26fd84a8cf9cbed136d16ad62238110a5568e40"
+    },
+    "study/100s/sentence/627d0b616f33e8768c0f@627d0b616f33e8768c0f4b1e31db038f9901b7b8ca41869f3fd49a800ab4f29d": {
+      "source": "Harrison 22e",
+      "locator": "p. 25",
+      "firstSix": "The likelihood ratio for a positive",
+      "sha256": "6370082cfae8b98264206085f48800e23c90ca40dc204fd86c40fa84c69d8cab"
+    },
+    "study/100s/sentence/209ec0a0d8f023123dc2@209ec0a0d8f023123dc2d10cf401de5a79a0555ac5c4ed30b19024c57ef4bff0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "A swollen nodular or erythematous scalp",
+      "sha256": "1fc572bdfe6573c305786fd99c6383bccb1da230e762ab9832fce0453c0d37f0"
+    },
+    "study/79s/sentence/35d749681984b74e4b32@35d749681984b74e4b32e8435d8ef1c4fe57811669728d7be528a1fad468f9b4": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: What’s new in the 2025 Guidelines",
+      "firstSix": "Cuffless devices including smartwatches should not",
+      "sha256": "3df0c2107ede25ae2af034787a128f71c8598772448409426bafc856373f7f05"
+    },
+    "study/79s/sentence/9dff957fea555cdb65cb@9dff957fea555cdb65cb2668abe03c980772ef96521dc17b152e6daa4832ea8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1219",
+      "firstSix": "SBP and pulse pressure both closely",
+      "sha256": "d8ecf0f44d6e4b702b3f4c1fc0d4ef921181473d53e97b77a7aff723e3daafeb"
+    },
+    "study/30s/row/e93f03f56937af9f8cfe@2ecb77eb44658dd8bc90c673953a4299bb71b0a94d9aa9a8c08bd7e994e6575f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin A retinol 900 μg males",
+      "sha256": "7b074278a5317a36227de65fceb5277b702ed77d505fb088b6e0310396703836"
+    },
+    "study/92s/sentence/cf9734baa21dd316550d@cf9734baa21dd316550df0501fa55ade8dae5872b38c89b20f1d34fcbe63684e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Screening of CRC Approximately one in",
+      "sha256": "f5d051bcec13bdffb050bfa36538026a74e2b31fb97f9f7378a2110f54944dcd"
+    },
+    "study/100s/sentence/8f18f8c861e1f13d0e4c@8f18f8c861e1f13d0e4ca4b4fffc4391db7f3d915b718fe65ef782d7ce3c3ba4": {
+      "source": "Harrison 22e",
+      "locator": "p. 25",
+      "firstSix": "A very high likelihood ratio positive",
+      "sha256": "1558efbac205094c57948730f09f62eb36ac8fe8d2dc6666e1ba09eaa86aef03"
+    },
+    "study/30s/row/4bd9094c74ed6af1ad5e@0e8a52c1b25c07aa000a7bf7ba7c35ac1b650efef69a20782ec164052e5c9476": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/100s/sentence/1d6e6477e18ea766984d@1d6e6477e18ea766984d8288544af5345413e6da60b168dec3fbccf7033cc18a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1589",
+      "firstSix": "Candidate conditions are typically categorized as",
+      "sha256": "1f284b94ac8a7c383fd5144ab58e1af0fd36620d6524c50479ded93775a86239"
+    },
+    "study/100s/sentence/713dc0d3633c38b5876e@713dc0d3633c38b5876e73176e2f67aee60ac0089adbf20e7724522870a82cb2": {
+      "source": "guidelines/PubMed-36198179-ProDERM-2022-IVIG-dermatomyositis-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "At 16 weeks 79 of the",
+      "sha256": "824fa2a2325fbb6f23469dbbbe4476df069a0cfc36055a4e822dba0ebaa6f037"
+    },
+    "study/30s/sentence/c1d68a232b6903a48b52@c1d68a232b6903a48b52cefea9d25e9f5bbc463878c497b32fe088778d2c244f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 409",
+      "firstSix": "However after age 70 the risk",
+      "sha256": "5832b602ad91f05936434de230c00feba70b902c17370b3f3561aadca77c25f1"
+    },
+    "study/30s/sentence/4348ddffa7c7621003d8@4348ddffa7c7621003d8c7ce78bea36a86a25d7199e1869eda8c0036ce3b8904": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "In support of early intervention when",
+      "sha256": "d7b7789bdb05f0515261085121627d7a4cf308fa16ae27f8d5f189feb2a9c438"
+    },
+    "study/30s/sentence/84ab01368431ef50f2f8@84ab01368431ef50f2f802bb8321a8d429533d097f77691ff0a28ac5d6e37c97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Prevalence estimates in selected populations over",
+      "sha256": "0dc708cc76a5c9087cd049d11451bf462d5f321a39882b35d14f4d18166cbbe8"
+    },
+    "study/92s/sentence/7c003798e6c837cb81a4@7c003798e6c837cb81a488a553930c1dda5ed1e1934c1bafbd2514093d46559e": {
+      "source": "Harrison 22e",
+      "locator": "p. 644",
+      "firstSix": "The CheckMate 577 trial demonstrated that",
+      "sha256": "5df4f05c9cba8f9f95f4466baba4a1f637dadc643add071a156f335112ab848d"
+    },
+    "study/69s/sentence/ada046476ec9b39b341c@ada046476ec9b39b341c4cf997d18f822831b132b0fc3bd96adb1d72799880d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "In this cohort the most common",
+      "sha256": "cecccd5c95a4c02fa125c2d0570c3a96cf44c88fd4c403943343378e491129bb"
+    },
+    "study/100s/sentence/27ca5da75f99c2408ab7@27ca5da75f99c2408ab7c52539240212db866014d4ec4c1468e645bce7bda21c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1599",
+      "firstSix": "Ipilimumab an anti-CTLA-4 antibody is approved",
+      "sha256": "d4cb2e373f5111f6b2646d6acbd7d4be42f842c8f14e327d94cc93025ea20838"
+    },
+    "study/100s/sentence/e06c63a28490a4e9cb96@e06c63a28490a4e9cb96d87d6b94f4f7a9adb68a74c27da7f75175c63f0895ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1599",
+      "firstSix": "Nivolumab pembrolizumab cemiplimab and dostarlimab all",
+      "sha256": "497713bb75ca3897567b183a6682b6a185849876e49f015cbd55ac65ee72a6c2"
+    },
+    "study/100s/sentence/82598c540751d9a93d8f@82598c540751d9a93d8f4c94eb4eddcb3db04f85fb864130acc2b96a979ba842": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1590",
+      "firstSix": "Laboratory Markers Routine laboratory measurements of",
+      "sha256": "908d8e64418c26635425d2a6b2d3063117c7a3dadf16234eba6e8d227ea99288"
+    },
+    "study/30s/row/4bd9094c74ed6af1ad5e@a894ae7e03685a5ad4292facc0ddadcb67ac4a4b22a33e81cf255d1d6f8c03df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/row/44cebc96c143e04a9bec@44cebc96c143e04a9bec96ece771ab9b20c1d1c1a1975781ba9593840e0cb268": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Box 1 Criteria for determining people",
+      "sha256": "714c98823c072fcd3ab63f95038f64f6ea84625198d4ddcf5a0f4cf7dfbbdcd1",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+          "locator": "section: 1.4.6",
+          "firstSix": "Or patient has 2 or more",
+          "sha256": "4fe19c5abfa4dd88f95261e6d8954fc976351c0858b9c6b49c6676dc1e825322"
+        }
+      ]
+    },
+    "study/100s/row/5e0ca18a4e755caf9692@081b78a6570a53d18d0e8455127b7fe92783f2c81f05b28bed300c0a0496b627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "Therefore colchicine dose should always be",
+      "sha256": "75c5aa965b2a198a3246c045f5b808ed2b21732286641a2fcddc272af9678051"
+    },
+    "study/69s/sentence/9d60917e1ff81859623e@9d60917e1ff81859623e21513beae6d459964d40573f5dc38ecb6a97e3403fa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "The prevalence of dyspnea in community-dwelling",
+      "sha256": "aa642e6b40067a145cc3281fe5c63df0ceee2d57dd60ffd5ab6971ab2db16767"
+    },
+    "study/69s/sentence/9fc8be4af0ca281cbe88@9fc8be4af0ca281cbe8874b59d14599046cd53b791f6a505c2f64ad8ecc08d64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Finally concomitant use of low-dose aspirin",
+      "sha256": "f293219783cdb01fa8b4ab768d58a29cb1bc5e8745b7d66863beaf5c384c2981"
+    },
+    "study/79s/sentence/34f4f642882a36155350@34f4f642882a36155350ffb6c71da20609e4ab4c73410fc8aa9e3d3ead9cbbf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "These devices can record unattended BP",
+      "sha256": "0ea3c081ba93359d759f1971fa76da20f9b72669a0665eca4dac0bb02c3fa5bf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1222",
+          "firstSix": "Second with respect to the appropriate",
+          "sha256": "ea1f0e22cb0e55785b32843c5a5b707e4ebea753d382c25a295f27220d0cfc31"
+        }
+      ]
+    },
+    "study/92s/sentence/525865aeea613e96a646@525865aeea613e96a64697ef24b80fc889cf0235506ac52215bb1500e1b91aa1": {
+      "source": "Harrison 22e",
+      "locator": "p. 654",
+      "firstSix": "Lynch syndrome is due to a",
+      "sha256": "a85c311bb292ecc410b1411acfd6dc15ece47d276e34e8c43d965d0ee963e3f4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 654",
+          "firstSix": "Lynch Syndrome Lynch syndrome previously known",
+          "sha256": "aa1d6f1a12f0326ef5d43827d4bb7a2f2d20ec88817571cbc9aa2d6a4ec48a3e"
+        }
+      ]
+    },
+    "study/30s/sentence/a83fdd14cdb32bc9b424@a83fdd14cdb32bc9b424e23a40a986cc13c09a430dd7434279e2feecd33717c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Harris-Benedict RMR women 655 9.5 wt",
+      "sha256": "b3b0b98e0035af3c60ee1fc9925cb4bd5e0d4d75920f438c73eaff026c916828",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "Schofield RMR women wt kg 9.1",
+          "sha256": "bc395809c13b9183b69cb830e0ee7db97c5d71633b703f0b38a8dbf5818808ad"
+        }
+      ]
+    },
+    "study/100s/row/39aff7fb52789b19b39e@39aff7fb52789b19b39ef2a4a56e74d2e014bc68a3509172ec8822e78f4fdf40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "associated DM 30 juvenile DM CAM",
+      "sha256": "e402ba9d2c99ad9bbee1d73f29405288218bc1abc43952eae4fee4e829f7f5e7"
+    },
+    "study/100s/row/3ca072089e2c9730308c@3ca072089e2c9730308c5275a37d01205608c6c6c9bdd0e1a856109d531d7013": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "associated DM 30 juvenile DM CAM",
+      "sha256": "e402ba9d2c99ad9bbee1d73f29405288218bc1abc43952eae4fee4e829f7f5e7"
+    },
+    "study/100s/sentence/8d88440683298435dd97@8d88440683298435dd9781bd30f5db3db7ca628853abf5f5180781c7a0d16503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "In approximately 25 of patients nonerosive",
+      "sha256": "b5d92e484db1bb3498161aa65cc5f949b3077ff72e486edd2475cb8681e00774"
+    },
+    "study/92s/sentence/11e2f6d38ab5068d8549@11e2f6d38ab5068d8549e1739f73546abaf5d6833b26e09df69c31541b0ef72a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "In a retrospective case control study",
+      "sha256": "49b932a04ee98c57465a53738e3f4af0e702fcaa19477a1586c00d9cfc3fedda"
+    },
+    "study/30s/sentence/5ee2bd5fea1ccb71acb1~2@5ee2bd5fea1ccb71acb1910c9a9788a2b326a9c20bf145b304c0e9d0b07dbd8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "To prevent ketosis at least 50",
+      "sha256": "d92b0e714fd627a82fadc3f956baed9f6d0c2ae9d473a3907e5141bd2f43aebb"
+    },
+    "study/100s/sentence/39aa373f585105bc7ee8@39aa373f585105bc7ee84ba60cf370d645c955be0c68d92a7cffd8cad2361e6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Examination reveals signs related to affected",
+      "sha256": "78d6bd58adc9a2495cb4e11c683b65e7a715816802107aad7a51ce7ec07fff67"
+    },
+    "study/30s/row/2e89c009049a6468a013@d26437cae8bc18eef026916af72ef284f83c30b8bb312b31ee035fe95a0354e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin B12 cobalamin 2.4 μg b",
+      "sha256": "3170f5863acea9f417a1c504d515289c6b35a044d26f0bd97d8d016207d50afa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 418",
+          "firstSix": "bTolerable upper limit not yet determined",
+          "sha256": "6f51918e03a5cc94ba3dc5b5c46e82236f7f55d113ddf23885aa53af67f0b431"
+        }
+      ]
+    },
+    "study/30s/row/86df39e9f94e488f2a07@86df39e9f94e488f2a078f8a15986a27f16b5a34e384aef211e0789d01ee25ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin B6 pyridoxine 1.7 mg males",
+      "sha256": "5c02f796bc582202e6d9496c1234761e4cb5049d1f1ccd39d13ba95c4b42fe0d"
+    },
+    "study/69s/sentence/a132b72187eb1d738b90@a132b72187eb1d738b90c53c049008da96557e77ab3c49240574f66fd11b4569": {
+      "source": "Harrison 22e",
+      "locator": "p. 2276",
+      "firstSix": "In patients with severe but stable",
+      "sha256": "bf27e03d3c2522f4df05a4d6f6241aebbb17842978906575bed9644d009ac837"
+    },
+    "study/92s/row/fc01056b060c9e0401fd@fc01056b060c9e0401fd2bde6432bd0b4cf1447e19a00fabfe14a424d6ebca52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Blood testing for methylated septin 9",
+      "sha256": "1032940e5bb98d6f0695cc7ed14c1918453409e5bc42f3d445fad91bc9e43b35"
+    },
+    "study/30s/row/f1365d604f5cd14ee7e3@f1365d604f5cd14ee7e3e1811799076a2b8dc293473d18e39a3783d9dcd22d49": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Box 1 Criteria for determining people",
+      "sha256": "714c98823c072fcd3ab63f95038f64f6ea84625198d4ddcf5a0f4cf7dfbbdcd1",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+          "locator": "section: 1.4.6",
+          "firstSix": "Or patient has 2 or more",
+          "sha256": "4fe19c5abfa4dd88f95261e6d8954fc976351c0858b9c6b49c6676dc1e825322"
+        }
+      ]
+    },
+    "study/69s/sentence/6eb37ef75663ead4085b@6eb37ef75663ead4085b62b91aa32e56a27ac149ccc54fc11b5ed3b17b2a4395": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "For example in the National Hospice",
+      "sha256": "053a77ff865f376d47123cfb0d0965eb7705da8cd73ef548233ea2a2a45d6ef4"
+    },
+    "study/30s/sentence/8d53e52d6f32c54a622a@8d53e52d6f32c54a622a8aabafc7c6195540035dfa77038da65e5b6cef0117b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Causes are likely multifactorial and include",
+      "sha256": "868f307248f9b8c3ca617f25c83c2f13ebca5b4144d08b8b434288ef8711ebd7"
+    },
+    "study/69s/sentence/7f9006a261b5d9669add@7f9006a261b5d9669add98e89035b46225e3bc48212b1e92d7f63b883645ad1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "One screening tool developed from a",
+      "sha256": "75dd78f69cd5742532e8683d5015d2e9e67eb184ffbae7c322919f28fd8a1daf"
+    },
+    "study/92s/sentence/9707f87927aec5280523@9707f87927aec52805236d979fbf84eb48fdadf94e11cb60e9789ccf72a2d90a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "While length of hospital stay did",
+      "sha256": "648974e98ae2d2e3d4aed2a635c886a95904f3e3741f115cbccc055aa4c2a2f3"
+    },
+    "study/30s/row/5ca6fa9c4716aa1fa09e@5ca6fa9c4716aa1fa09ea554de8fd890dae1b66f2f825f4b71e5626c1f9ee97b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin C ascorbic acid 90 mg",
+      "sha256": "d7e4d2a8aaa47f8385500e7b12f48d0e1be7541b6b63ad3c1ad5d75c96495e33",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 418",
+          "firstSix": "for smokers 2000 mg",
+          "sha256": "fd0b21ab847fd4978c5dc4cfdbefb2a69c2af27fdf3021d04fb844cf26e96b07"
+        }
+      ]
+    },
+    "study/100s/row/fa9fb379cf9ae6cd0c13@2fd2852a93b630b789a597b8134a963e8c5c844098c71d1546df096dd23acdb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "The predominant inflammatory infiltrate is seen",
+      "sha256": "9701230efca16e5ff808d24a86f81cb2ae7b04b5527ad9f1f209f8efb1d651e9"
+    },
+    "study/92s/sentence/c91fcabf89611329cefd@c91fcabf89611329cefda3bdf44182280abd191d23d57c07f6bac1b46ff399e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Colonography has sensitivity of 82 to",
+      "sha256": "470552fe60cfbf3061832b68f9a132f9b7223b4b32e7438da98135a30c5532c6"
+    },
+    "study/30s/sentence/968138555c76d6d8587b@968138555c76d6d8587b5b4a8f1042f34ba12ed16a024fbf0e5c277ed79eda90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Cachexia is a complex metabolic syndrome",
+      "sha256": "b7ab7cee50b3d31f22473028a03dc4d02ed1d93c0bd12a924340cfc34cedc6fe"
+    },
+    "study/30s/sentence/ff336ad1edc0445c69a1@ff336ad1edc0445c69a1f7342b1f4869ea619ef8b7b689f0edd70860f3eedc37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Since protein requirements represent approximately 15",
+      "sha256": "f6cf246955735e99bc93c64ad334f72ba5a38eba0700873fb2143cdead03c979"
+    },
+    "study/30s/row/9ca244d0c9aa5870c220@64697cf3975b3d7a699792e337826c5036360ec1492871b77aaf7a00bcd791b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "Liver abnormalities that can occur with",
+      "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
+    },
+    "study/92s/sentence/54fb3aa5cbefc743eb05@54fb3aa5cbefc743eb05053b0660611621c6196ae5bd7c86eee322274ea5d706": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "classification with a scoring system of",
+      "sha256": "b209768a3ee6286548b7f30bbc34b2dd432af60e0045c0530fbbf3ca9c815b92"
+    },
+    "study/30s/row/4e997ae3255d1f597149@4fffe717b2676878810d1a25f55ed52a7cf616cbd4bc17bc558ca661f56d333f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3188",
+      "firstSix": "Obesity 35.0 39.9 II Very high",
+      "sha256": "22291d423a992b4694c3eb8f9a0da2151af6a6a6bff01f9f073a83617a99bb25"
+    },
+    "study/100s/row/5e0ca18a4e755caf9692@03a0066fa60b316f54e1528815bd088eb880e9aa4d9a4c3597f84bfb94358eea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "Patients present with proximal muscle weakness",
+      "sha256": "1dde050b55a7b7f89f4ebe63443a60bc71ec9beea5f3e4376d6c724fcebec113"
+    },
+    "study/100s/sentence/2ad4fa488cd75f04e96a@2ad4fa488cd75f04e96aba73c31ec964b23a092aff26741b5f2009bb66ab8be8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Muscle wasting leads to increased urinary",
+      "sha256": "45da621b9902e21a43e762b0e1ea5d2dc4aa4b1d9cc8bf212c5947339d0e7820"
+    },
+    "study/30s/row/863ea3ab88b3ba84907a@863ea3ab88b3ba84907afcf52ba42ee849903ee01c85c566fcd158427ae0b663": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin E 15 mg 22 IU",
+      "sha256": "71527c32a245fb83e5e17230fc73a2d823c10c2ed381af59752494cfa4e8f0c7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 418",
+          "firstSix": "vitamin E 1000 mg 1500 IU",
+          "sha256": "51590d81b2840e169744018b273e30865e9824ff2191ba6db18deecb1fffc7ff"
+        }
+      ]
+    },
+    "study/30s/sentence/9e53ebf8c4045af71486@9e53ebf8c4045af71486ab67eeb990493a9bd4e1363de81b1472f6bff841a884": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Pathophysiology PEM may occur as a",
+      "sha256": "d399f18dede0a2663256f8ee53cfe04158b87900c89c962d9b06a1a0883b2f41"
+    },
+    "study/92s/sentence/f10b980a052ed47ee32e@f10b980a052ed47ee32e294db125cfd52faceba1bc13ae9e485aa15ed27e0112": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "In at least two prospective cohort",
+      "sha256": "bece55c34c234cba7e424098e2e50692939e500fc14c5c1d886053c84ac59a56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "Estrogen supplementation however has been associated",
+          "sha256": "92fe12e37a58725c5bc16ad63917727784b4a3ddc177bbafd7fd4342afbb4a0d"
+        }
+      ]
+    },
+    "study/30s/row/9ca244d0c9aa5870c220@91f3a2a81bf0adcf2315caa0f358edf0edc45f33cc7b7ff8dcc430db0d12a8d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "EN even in small amounts may",
+      "sha256": "bd09d14fbe654331651964742bae0c117412f8537f74419dde18c2835e880cda"
+    },
+    "study/30s/row/4e997ae3255d1f597149@389f884ba4e2e1d1aa53235aa658b3f4e936423202fc60691eb7aecf6fb69776": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "סיכון מוגבר לאי שליטה על שתן",
+      "sha256": "685c7a5c8be0b2bdaf110612b82054d2f03a02ab8d06374707dbebdc33cf24ad"
+    },
+    "study/30s/sentence/79d26004eb15ed56ea7e@79d26004eb15ed56ea7ecbc39d330f5763d117476acc6cf529728d4c19316088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "The lower fracture risk is related",
+      "sha256": "5306984dab830ec0702b4953ecaca319ae3f779120c6180f7196498b9cbe10da"
+    },
+    "study/100s/sentence/131f29217ebd59d26ffb@131f29217ebd59d26ffb7829fa06e251cd4954d2ea596e7d86302a72779a89b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "These include weight loss or anorexia",
+      "sha256": "e0c011af43eebe2ff1a1f2ae14d38497eb0d3a11e3357c49ac621d389f1cd448"
+    },
+    "study/30s/row/9ca244d0c9aa5870c220@63c71e9544cbd99d147fe893e4dea76cc1ef840df046d43cebfb2208b9502eed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 434",
+          "firstSix": "Liver abnormalities that can occur with",
+          "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
+        }
+      ]
+    },
+    "study/92s/row/f9cfd85c3b0d5023165d@3998876726a17b526c87e6126589b39d297d819736fcebffcfd4228565a99856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "study/92s/sentence/dbdb10f177d7e9477945@dbdb10f177d7e9477945fb12eb7ff6fa993b63daf6725ad0c33bfed0ae841ca5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "Increased risk of anal cancer has",
+      "sha256": "8c3ec36035dbab7dbfa744bd9808b74eeeb6e3c6f74b4a9a3f23ac5bbf3c818c"
+    },
+    "study/69s/sentence/9686d468a167aafc161c@9686d468a167aafc161c6b4f68ec214290f2a5136afca5c66aec13f5950d352e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "These results may be in part",
+      "sha256": "8f84113ec85aa134ed0a3ec77bb91ee502168186f5fd8b28a6fe90024bd609f8"
+    },
+    "study/30s/sentence/e29e439c61a3ab07a285@e29e439c61a3ab07a285949f932efd4777f84547140710f616a66b7d4a9d73fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "There is no evidence that routine",
+      "sha256": "19385ec96d35867ff038b7124f0d56c369e47dbcd542c4778cd5a6bed10ddefe"
+    },
+    "study/92s/row/ad79b08e0463bf5a6650@ad79b08e0463bf5a66502c136fd0794f36d93975f1c161255d0c908a70ee6e81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Sigmoidoscopy is associated with a 20",
+      "sha256": "722477335e6ad6ce00423d0205decba3199d7c1355c7f52a8c1b7d80866855ed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "While sigmoidoscopy offers lower risk of",
+          "sha256": "0e980f02fc5e5ce54f480ab595bf3728d7ed49ff71ddcaf5d98af55cc12625d8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "Although colonoscopy appears to be particularly",
+          "sha256": "1e066172f1285813d2d50dedfc2c857b3828583c9c64780b2b798970e0dfd461"
+        }
+      ]
+    },
+    "study/30s/row/0376e0b6934da8b7b19b@b25a4175ad322e469bba7312780710bf2c92970075d1e430a31df5be472a5ce0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Folic acid folate 400 μg 1000",
+      "sha256": "a7515437811d23c0bf4c34baf670777be889f071df69c7f40165e534577c359a"
+    },
+    "study/69s/sentence/6b7eb88c12aca06d7a51@6b7eb88c12aca06d7a51b305737efa1c4f0f90446666d8183cb3210379a589db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "The Memorial Symptom Assessment Scale MSAS",
+      "sha256": "35dfcce2f832f628cd7e3826a686f37a05a42da985cb87b94ec4ba9b8f5413ae"
+    },
+    "study/30s/row/4e997ae3255d1f597149@11f8424b83e3077416dc2f908a2f6132ea1f545fe01a9d06c5b8d0f189cef970": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/92s/sentence/75fc3b7751aea9bb7c20@75fc3b7751aea9bb7c20816f9061edf81aa62ac1d84a031b49e504ae59e1168e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Odds of neoplastic transformation from adenoma",
+      "sha256": "de51e577af23693cc13bcde7e638a11a1fccbeef54ed0a738275de09366abe90"
+    },
+    "study/79s/sentence/8523be4a041e7a3a1250@8523be4a041e7a3a12507422b54977636a29569001e8d9171c7c15457238f954": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "In the group of older subjects",
+      "sha256": "de6731524a918dea2456391478338ad21c51820ab0809b2fdf060e323ef3b899"
+    },
+    "study/92s/row/f9cfd85c3b0d5023165d@5cd7023666f28989f50fe2912e826a2f95105b0fbd75bf18425f48e229037915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
+      "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "The side effects of FOLFIRINOX include",
+          "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+        }
+      ]
+    },
+    "study/92s/row/2a3a63f1881183598bf0@ba715ac80d634a23b3dee8087ba0fc7afd6f02ffd0bc3af06a277e2ffb46bb61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "An alternative to FOLFIRINOX for metastatic",
+      "sha256": "a2c3354e86752271dc25ce29662063076ac5bbcf3f9ff2a4dc002251f565e54a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "Median OS was 8.5 months in",
+          "sha256": "d30d01f1bcbb4752c98da1b4e8545bb4edd8d57e4037949d4275f64e0c9f3f3f"
+        }
+      ]
+    },
+    "study/100s/sentence/5540314e47ddfcec504b@5540314e47ddfcec504b36cb3cf9a853b8e1995908b0b4ace0bb9ad9c5fb995f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Giant Cell Arteritis GCA is a",
+      "sha256": "00832c309e11e07adb6c9516602108b15103a31c2abdfadfcdaff0464dce2f05"
+    },
+    "study/92s/sentence/3ad374f43e5365e1c1f3@3ad374f43e5365e1c1f372263c42fe336e423b26414ab0e3bb0ab1b3c62760f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Guidelines from the American Cancer Society",
+      "sha256": "0d0075fb0f1a17ce29ed2ad23c8f247cd0fd24624005378d97f6ecf1e84a472e"
+    },
+    "study/92s/row/67ba075984c4bce884e1@67ba075984c4bce884e14dcb49dd10b5647c4d5025f903e98fd22b8867b2fc79": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Superficial lesions that do not involve",
+      "sha256": "16d247fa1ee54ac5889fb94b01f24c118aa4b6ea139dbe1f1dfb55cd5ea535ee",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "Staging of colorectal cancer Stage at",
+          "sha256": "7d88ea36d8977a27eff7c1ebfe5b52d1835474f9db55ef692619d12e835ab3bb"
+        }
+      ]
+    },
+    "study/92s/row/d74879abf71f8cd334e0@d74879abf71f8cd334e055e4f61a04e36d4e5d4c4cefb0aaf8ab8db503fe1211": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Superficial lesions that do not involve",
+      "sha256": "16d247fa1ee54ac5889fb94b01f24c118aa4b6ea139dbe1f1dfb55cd5ea535ee",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "Staging of colorectal cancer Stage at",
+          "sha256": "7d88ea36d8977a27eff7c1ebfe5b52d1835474f9db55ef692619d12e835ab3bb"
+        }
+      ]
+    },
+    "study/92s/row/13f0e37fbf8a880a45cd@13f0e37fbf8a880a45cd9cb1eb6e3d8a939533d8822369c5f3eb1c22d441225e": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Superficial lesions that do not involve",
+      "sha256": "16d247fa1ee54ac5889fb94b01f24c118aa4b6ea139dbe1f1dfb55cd5ea535ee",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "Staging of colorectal cancer Stage at",
+          "sha256": "7d88ea36d8977a27eff7c1ebfe5b52d1835474f9db55ef692619d12e835ab3bb"
+        }
+      ]
+    },
+    "study/92s/row/f56491c70b19209ef26b@f56491c70b19209ef26b86eb15cf1f47c95eeb66602ecb73e95f481dd8a66937": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Superficial lesions that do not involve",
+      "sha256": "16d247fa1ee54ac5889fb94b01f24c118aa4b6ea139dbe1f1dfb55cd5ea535ee",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 657",
+          "firstSix": "Staging of colorectal cancer Stage at",
+          "sha256": "7d88ea36d8977a27eff7c1ebfe5b52d1835474f9db55ef692619d12e835ab3bb"
+        }
+      ]
+    },
+    "study/30s/sentence/206a074fe1cf8007a693@206a074fe1cf8007a6939b1b948b32d01115a8a3b67cde6774a0f10297d99168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Chronic obstructive pulmonary disease Prevalence estimates",
+      "sha256": "212f5c8616ab1002b03fc542ab85e7feecb44b0bcc20acc1169e6f4f28042c94"
+    },
+    "study/30s/sentence/99aaf3f5eef5298a3005@99aaf3f5eef5298a3005d43c456ac9e03f999f61f4e041ebac03fd1035486c08": {
+      "source": "guidelines/PubMed-37952131-Lincoff-2023-SELECT-semaglutide-CV-outcomes-obesity-NEJM-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A primary cardiovascular end-point event occurred",
+      "sha256": "e96b4b80d83de47c004d7f974116e8894840bd882e99cac4dc5364c2307dd1a8"
+    },
+    "study/92s/sentence/c79321e579c08b0cd7d9@c79321e579c08b0cd7d9ace8035620e57615176080273d00da94eb1d6f63d058": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1451",
+      "firstSix": "For example studies in adults with",
+      "sha256": "c0130bdcd3db3d5da75f923adbb4a9cf8f9ef94fd7795faaed90e6d847b982b9"
+    },
+    "study/92s/sentence/d1431669031cc5dd47f4@d1431669031cc5dd47f477250450251b2d3ca382b86d697b68f41e1813c94420": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "With over 700 adults enrolled the",
+      "sha256": "b71ab65d07333e8111b0a24e5437d855eface5f2188bfbffe96cceea96e9b1dd"
+    },
+    "study/92s/sentence/e09072b74f87673faf6f@e09072b74f87673faf6f4fdc6d8f918acec81dce7fd4b68e52e23b1ea2afb2af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "A total of 459 adults were",
+      "sha256": "fac789286a6bcb335207d389f038e5a17e1fd5db672531c8580a95adf9e7cdd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1443",
+          "firstSix": "The FOCUS2 trial investigated reduced-dose chemotherapy",
+          "sha256": "7700c6ee3372e9d908767421089ffa3d4bdf4a67a1be11ea1703ba3d4de9ad5b"
+        }
+      ]
+    },
+    "study/30s/sentence/c0623d8d1ddc2da13fb7@c0623d8d1ddc2da13fb73a718438012b97517e28b0e8cb169e7aa9ff978f11fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Two basic approaches to advancing TF",
+      "sha256": "f345a51bc84a06b297f78c7de3af6ee90329bd7081c1b0e693fde80086262bf7"
+    },
+    "study/100s/sentence/5de56459c018f34b880d@5de56459c018f34b880de39ec88df90643fd42854e92dd5f085f9be923199b66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Scalp artery tenderness 27 is a",
+      "sha256": "e910f795607450738a75524f36667d4d2d8bc30f04f7420865de33a042c60c5b"
+    },
+    "study/30s/sentence/5a30ee05e302aedb53f1@5a30ee05e302aedb53f108e6d35b17e247c05be886fd36e1627af1d0f8ccd5e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "This is particularly important in severe",
+      "sha256": "5346ccea4117c238390d2987175108c67893a8c2c6d27f262fc456485fa412da"
+    },
+    "study/100s/sentence/ac81d1738685779e86e7@ac81d1738685779e86e75366a8a0397f8c39e6fd3127a67c7b22b14d7a6b7c80": {
+      "source": "Harrison 22e",
+      "locator": "p. 2903",
+      "firstSix": "However patients are at risk of",
+      "sha256": "50c213a6ed6c1c32c5f8571254804e473240f6fdf84dd3d789098e4d5572be67"
+    },
+    "study/100s/sentence/6fdb94366317f1b31fce@6fdb94366317f1b31fceb9a85e35e23f2011b1b4f90723bfe9a7e79e6a9810af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1599",
+      "firstSix": "Extramuscular features include sensorineural hearing loss",
+      "sha256": "0e091ed5e45cc1446a1650516c62eca137a20073791b193067e086e1ccb6186c"
+    },
+    "study/69s/sentence/b3369c3e4a40ba959b2b@b3369c3e4a40ba959b2ba6eff82a78b61fb75b5382e3e554c53ba5e7897da14a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "Among 754 older adults in their",
+      "sha256": "37eb55e49bffd5ed323333a953fda714cbf046f55f2e3c2ca7d2f9b5f65ce761"
+    },
+    "study/100s/sentence/9acc4ecc5593dd4c8829@9acc4ecc5593dd4c8829bbdd2fa8ee7d0348601b24eb6bc11dffa5b5d216b30e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Normochromic normocytic anemia during active disease",
+      "sha256": "9b25b917b8581df5277c07c9a90ab493005204890331d1b08fac2625d12fd865"
+    },
+    "study/100s/sentence/74113b442cf82ae6a7bc@74113b442cf82ae6a7bc2a974e11b9fd630218fd1e031b5394e476f53a475941": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1589",
+      "firstSix": "Candidate conditions are typically categorized as",
+      "sha256": "1f284b94ac8a7c383fd5144ab58e1af0fd36620d6524c50479ded93775a86239"
+    },
+    "study/92s/row/2a3a63f1881183598bf0@5bffeb6c1dec796116e3a045ed554426735a5e286080683ad0aa3db25cee49ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The added toxicity of nab-paclitaxel includes",
+      "sha256": "a4177a399d938aa0fbb859b48fb3562c0b705563a98069cdeb7b90afba52303e"
+    },
+    "study/100s/sentence/384e03e74fa7c6feec02@384e03e74fa7c6feec02015e8ec931eee8a2d5a144b100d05f5138c9b6df2564": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Giant Cell Arteritis GCA is a",
+      "sha256": "00832c309e11e07adb6c9516602108b15103a31c2abdfadfcdaff0464dce2f05"
+    },
+    "study/69s/sentence/e359e2762d9ec7e80dda@e359e2762d9ec7e80dda65b1fcfe895c4218e2e51cc5a72ef5c2ba7cb68ed51f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "CPAP delivers a constant positive pressure",
+      "sha256": "c25447bdab1844d2ebcebe684ef28d73cf5eeb5e18e8a2c6e8062d4bde4b73b6"
+    },
+    "study/30s/sentence/c46bfe9a5521293a5ac0@c46bfe9a5521293a5ac04dd6d1338e29b8c76af21c75b81540e91fcf71d3005e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Cachexia is a complex metabolic syndrome",
+      "sha256": "b7ab7cee50b3d31f22473028a03dc4d02ed1d93c0bd12a924340cfc34cedc6fe"
+    },
+    "study/30s/sentence/36127943fbea30174c6d@36127943fbea30174c6d1d35bea5c14a401f4024152a0061976c469c4f83491a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Isotonic standard formulas with caloric densities",
+      "sha256": "4f26cf2c72c58b65e18e6f633f907d4219cff4c00fabca1cc62455152cc2ea8c"
+    },
+    "study/30s/sentence/43659ff0ec1327cd1d22@43659ff0ec1327cd1d22f94f3d21c511dc004bdd83bdac37412440c2924d4b6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Higher caloric density formulas 1.5 2.0",
+      "sha256": "5ad5b85b1b499c1c46c83ed216703386c9502ea941d84a76d64e9d36a3d8247b"
+    },
+    "study/30s/row/302ff410686e852b2a8d@9a2768e2c719bedd80b175fd96f1a18695d6f178d4ee64d8f5d2970d89262d92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin K 120 μg males 90",
+      "sha256": "ee1aa8aca2ea38fc3d5b0c3d0cea578fcab1d03a654d9620ea6ed96cffda0cda",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 418",
+          "firstSix": "bTolerable upper limit not yet determined",
+          "sha256": "6f51918e03a5cc94ba3dc5b5c46e82236f7f55d113ddf23885aa53af67f0b431"
+        }
+      ]
+    },
+    "study/30s/sentence/68874927a0a75983d290@68874927a0a75983d2901088da1bb5e0effdccbb41b10ac5a3753485b7c38554": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Ketosis can also contribute to anorexia",
+      "sha256": "279579d429963420430e4b85d28819449ded28feb1218e84dec243c05f408722",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 416",
+          "firstSix": "When carbohydrates are totally excluded from",
+          "sha256": "e816d2757d46572150b7a370cdb7e4ee00c751c766e391e8604bb0923b2eab05"
+        }
+      ]
+    },
+    "study/69s/row/49016db96bbb7f988f3e@49016db96bbb7f988f3e4aed6561f3b51457e5f4fa4f5d6ab8dcc23e8e70a00a": {
+      "source": "guidelines/PubMed-38754041-Bower-2024-ASCO-SIO-cancer-fatigue-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Clinicians should not recommend L-carnitine antidepressants",
+      "sha256": "dd6dd1cff541c064bd9161d8a1f2d1820d0a6a7ebfa87d6d7f0b0c932ad2f04b"
+    },
+    "study/92s/sentence/c6815219bf00a1e133ba@c6815219bf00a1e133ba06ea0af8c8472fba3d9f529aa3aa6aac01efe760377e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Randomized studies indicate that adults undergoing",
+      "sha256": "a2cf1cb1afb5f0844bfd145dc4f646ed13d832a2535d0d69def36fc3cf3c5cb1"
+    },
+    "study/92s/sentence/42519fe830fb21c89f2f@42519fe830fb21c89f2f1e124d52dcd98e7285ad650188c7b4d1b379ff93fafc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1452",
+      "firstSix": "For example microsatellite instability high status",
+      "sha256": "8dbf2bfd077f13fb4434a6e71563e7ea0baa130d894d326f13d52a3b902d6237"
+    },
+    "study/92s/row/f9cfd85c3b0d5023165d@a14b026e6a5fe9733ac0ff937027c5cd17ba4d4aa2d6f4ba8a0dd50ee7d2a8cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Adults treated with gemcitabine have a",
+      "sha256": "4796c5de25f928b0e70df65584b8ae130232d2df17a72ad44efbf68f2725cbdc"
+    },
+    "study/92s/sentence/e97595181d75769b5b49@e97595181d75769b5b49b78df2fd370a88d5fbbb3dc0fdf57c78aae759bd3f8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "Median survival for the groups ranged",
+      "sha256": "08857d8bfe7ca90be67b00cf5a60cd15cd70710620068bdb63f49d9aac2847e5"
+    },
+    "study/92s/sentence/9d0e959a811b3be4f141@9d0e959a811b3be4f1412c74f623d37d33d0bdcca4257b28285dc0df85730d81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "In 2018 a study published in",
+      "sha256": "0f72612323f7ba16b8819d90c0ca0b10a6c4b919659a24a864757a21227dba94"
+    },
+    "study/69s/sentence/be5fd82590becc6be620@be5fd82590becc6be62059fff07d6c25b4708fe944194ec277773d91548cbcb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "The Memorial Symptom Assessment Scale MSAS",
+      "sha256": "35dfcce2f832f628cd7e3826a686f37a05a42da985cb87b94ec4ba9b8f5413ae"
+    },
+    "study/79s/sentence/518578861187c357eeb1@518578861187c357eeb1eb5ec92508a40a1a37dc945d4623384fe07211d14c94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Although the 17 reduction in adjudicated",
+      "sha256": "3679dba29dcc54d6197b965eeb817f83331ef6d842d9fd726d9ff481d8f70bf4"
+    },
+    "study/30s/sentence/37f4f211e82d3e1c00a4@37f4f211e82d3e1c00a49073cb76707e349f83f58e4979e373782b9c86a0d137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "In one study over 20 of",
+      "sha256": "90f116716b9f08c3b2eefb620c312bbb1f0778afe018d16b374b2c82c11b86b8"
+    },
+    "study/30s/sentence/4ed46f3541d77e3bd8ca@4ed46f3541d77e3bd8cacd7274d99ae1338779e62edfea6a5bd57cec3f12a826": {
+      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
+      "locator": "section: FINDINGS/RECOMMENDATIONS",
+      "firstSix": "The authors propose that RS diagnostic",
+      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
+    },
+    "study/30s/sentence/2e55ebbe3ec40b7144ed@2e55ebbe3ec40b7144edf8fd9c9b3b4bd965b27329ce67e4d331e311845a3b39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Then multiply RMR by adjustment factor",
+      "sha256": "29bebbfc66a91b167b1e4eb52d2a3ac2356cad32fff815460274949484c41f49"
+    },
+    "study/100s/row/fa9fb379cf9ae6cd0c13@c6b18876e7a5bbc5741ee75f5e25d1c076a38be3b284a28dec289862cb793cb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1593",
+      "firstSix": "The muscle biopsy specimens from patients",
+      "sha256": "22f1524a3edaed850823b69ec2b49f26e7879afe9d9bb701ee02f1713ef7294c"
+    },
+    "study/100s/sentence/f5c786159a5887fa07e2@f5c786159a5887fa07e241d82af7393c87006cf9a62b7d9f6bdcadf2fcde1441": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1589",
+      "firstSix": "Candidate conditions are typically categorized as",
+      "sha256": "1f284b94ac8a7c383fd5144ab58e1af0fd36620d6524c50479ded93775a86239"
+    },
+    "study/30s/sentence/43580f31ca0ad94f0c26@43580f31ca0ad94f0c266b95ddcc50764bfc9d343ddea0de5c637ac10c5763d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 408",
+      "firstSix": "As reviewed in detail in Chapter",
+      "sha256": "375ba8ba0bf892086cafd7fc4755deeb731d743fdaadabbfe70c1b2f35feaf44",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 408",
+          "firstSix": "The loss of LBM consists predominantly",
+          "sha256": "cb9fbba9499c8f4b5025740b878a3ab3955734b1c03defe0050792235671675a"
+        }
+      ]
+    },
+    "study/100s/row/fa9fb379cf9ae6cd0c13@3ff155024491e0cfe4106f1a33975fb30a353be8c3a31e651ddd9dc13e69f479": {
+      "source": "Harrison 22e",
+      "locator": "p. 2911",
+      "firstSix": "Immunohistochemical staining for myxovirus resistance protein",
+      "sha256": "64e1cf588dfe0505da4d3bc277baba4f079aad5d476147b0b17c0565d0cb8854"
+    },
+    "study/30s/row/4e997ae3255d1f597149@21b8086d37ad8ef8789f68adea466d9eee58e1925dc7790b73ac05d92e277e36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/30s/sentence/e9ae50c4ff7912f3b137@e9ae50c4ff7912f3b1370904bc7dcafc0a19f8fa6adbc8602132a05fcc663665": {
+      "source": "Harrison 22e",
+      "locator": "p. 3188",
+      "firstSix": "Obesity 30.0 34.9 I High",
+      "sha256": "139f208c32248a0ab9dde18632ffaa342225e35d50a1217560eef957c1617f85",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3188",
+          "firstSix": "Obesity 35.0 39.9 II Very high",
+          "sha256": "22291d423a992b4694c3eb8f9a0da2151af6a6a6bff01f9f073a83617a99bb25"
+        }
+      ]
+    },
+    "study/100s/sentence/9006eaf8a4a4aa01b8ea@9006eaf8a4a4aa01b8eafaff5aa00a30dd653442c1e421aa9268c3590cc0d286": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "RNP 7SLRNA 5 10 Acute-onset necrotizing",
+      "sha256": "d2df2d67ed45db10da737d31a0f02d51028a3c9c7d1ed003bd6820c83f397f45",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1594",
+          "firstSix": "The prevalence of anti-HMGCR-positive IMNM ranges",
+          "sha256": "9600d012416edfc7fc0ffe279e5aedfed236f32d28ea2c14f8c9a4dccccfa145"
+        }
+      ]
+    },
+    "study/92s/sentence/9059f3e3ea47dcc3b786@9059f3e3ea47dcc3b786ba7af753f33e15c20fffc6d1539031479307c98f18d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Older adults had less overall morbidity",
+      "sha256": "1edbf8bd40f917fcd5e742c1b7b94f7ef82dfdd89638a5b3bb265681245a1334"
+    },
+    "study/79s/sentence/83522630a6faf670712b@83522630a6faf670712b4c7617090de7fd31a2997a4bc7d600c627aeb4d204f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1224",
+      "firstSix": "In this study the intervention led",
+      "sha256": "eb06523b05ca930bef46b9e68caa3f1d353584f8174ed17b86020b388220d850"
+    },
+    "study/30s/sentence/29a7a47a27a3a8500970@29a7a47a27a3a850097054a6baf43dd21a3acf4a98272df5a8b8a13a502ac229": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Two basic approaches to advancing TF",
+      "sha256": "f345a51bc84a06b297f78c7de3af6ee90329bd7081c1b0e693fde80086262bf7"
+    },
+    "study/100s/sentence/82084b6885e0932f91ae@82084b6885e0932f91ae7d695aff31304b10a85341bab13797be84bff36b6b14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "Despite a similar distribution of most",
+      "sha256": "a721252429f0056b991bd9fa6054de25c5df51af9b759927030a22dac4400d08"
+    },
+    "study/30s/row/7da6cacc03b3f689e91b@7da6cacc03b3f689e91bf868551da5f9123060ec0807d5a5dd2ba44d53e65178": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Box 1 Criteria for determining people",
+      "sha256": "714c98823c072fcd3ab63f95038f64f6ea84625198d4ddcf5a0f4cf7dfbbdcd1",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+          "locator": "section: 1.4.6",
+          "firstSix": "Or patient has 2 or more",
+          "sha256": "4fe19c5abfa4dd88f95261e6d8954fc976351c0858b9c6b49c6676dc1e825322"
+        }
+      ]
+    },
+    "study/100s/sentence/4a36a32cd69116b0c236@4a36a32cd69116b0c23648d8f0fc32cae816900f8ab1deb173a4b7ed3d006e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1600",
+      "firstSix": "Lifetime risk is 2.4 for women",
+      "sha256": "62b0d42ef46efadef95392723152425d89063215457b72157375c510dcbc69b8"
+    },
+    "study/92s/sentence/c4a94bb6e37086433421@c4a94bb6e37086433421b5b4cab06307aa663ff46ea78470ad2ff4e2a1cb9665": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Although colonoscopy appears to be particularly",
+      "sha256": "1e066172f1285813d2d50dedfc2c857b3828583c9c64780b2b798970e0dfd461"
+    },
+    "study/100s/sentence/2baa43da62f82ed70dde@2baa43da62f82ed70dde9ecb6d8e5d305df1f5d98f5e566ffec01c3b824e64e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "The most prevalent symptoms include headache",
+      "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec"
+    },
+    "study/92s/row/f9cfd85c3b0d5023165d@6250d878c3aab6282714650af2298cecdfbc22ecb8285cd30ca9cb6cabf16eb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 595",
+          "firstSix": "HUS is characterized by microangiopathic hemolytic",
+          "sha256": "be9f6f19cab3236c342eaf1ddbf009f0d30003ca7dad3b39717c5d1aa0b7cae7"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2381",
+          "firstSix": "Other laboratory findings of thrombotic microangi",
+          "sha256": "6a5a04fbe2c3e140e1b7552eb45ff67e3d5cc33e3d6a97fe7fcf76727a45deb8"
+        }
+      ]
+    },
+    "study/100s/row/5e0ca18a4e755caf9692@d3965f26212d6bde67a51cc1a30b86c0dcfa26a1bf5a2ede3d02071026dd8410": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "Renal insufficiency is a major risk",
+      "sha256": "bece8551c364a9bde80928cbf6603d15acafc6d31f7dc43cea45c0e378f6aca2"
+    },
+    "study/79s/sentence/f5fd25637f22cd07da20@f5fd25637f22cd07da20525c25a62f5c0a5f1a070e1c6be437d3cd127aeb3ec5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Salt sensitivity is operationally defined as",
+      "sha256": "041737fe2e85831e2d162c338f1afe8c4ae119803e820d90174332de897efc40"
+    },
+    "study/30s/row/94ff7a277f1864c5f49a@fc774e79f2ba412c2d113b80a7cf9feb602b62900d6c9dbccefa1dc98bb3164b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Selenium 55 μg 400 μg aThe",
+      "sha256": "9037ca5c59c4a4821e141c2a107979b28a6226edeffe4431214180fd077740b9"
+    },
+    "study/92s/sentence/bfdb0718f8265975877a@bfdb0718f8265975877a098ab9e49fa4e12b23d4506a0c5434328eae52fbaf52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "Estrogen supplementation however has been associated",
+      "sha256": "92fe12e37a58725c5bc16ad63917727784b4a3ddc177bbafd7fd4342afbb4a0d"
+    },
+    "study/30s/sentence/4c21676726cd7cdfddd7@4c21676726cd7cdfddd77b1bd8ebb14493939153081d8785f00c5ec6417b8d70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Pathophysiology PEM may occur as a",
+      "sha256": "d399f18dede0a2663256f8ee53cfe04158b87900c89c962d9b06a1a0883b2f41"
+    },
+    "study/92s/sentence/976dfd3e5c8a6f569ac6@976dfd3e5c8a6f569ac665758c6bce03b81eaaf672b41f4f6e99b1ea9d47e633": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "As compared to individuals who did",
+      "sha256": "5a763c43cdda310e05951c0df4b11ad25531b37d686e8b3499e87f6b7405fec6"
+    },
+    "study/92s/row/b3577e1aed45b130e39b@b3577e1aed45b130e39b0d9e0fd04185091d6206b9c1133f4477327a49071775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Randomized trials have demonstrated that routine",
+      "sha256": "063f57a616a686e4dd997b92840e1799ddc0a5ccc0fe9f37cab36de36d3fff72",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "However false-positive rates are high with",
+          "sha256": "7cd63ddc65cf6b78e9dff58238b03ed8b12811240ec848b6127c65e83e2b9cf4"
+        }
+      ]
+    },
+    "study/69s/sentence/1ce9088761add03f97b4@1ce9088761add03f97b4357f59a8f85cfe453a52014c8c6f2178f720e175e2bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "The Brief Fatigue Inventory a nine-item",
+      "sha256": "a5f0b1bd9f2ba567a7d728cb13ac696b6b3ee13a49f0f1ea6474b9608a53e629"
+    },
+    "study/92s/sentence/473f71dfcffa8b29825f@473f71dfcffa8b29825fd858f84eaf7b77646d159555ea841c34bb201261cc7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/100s/sentence/1aea95a3fa8ab7a4ff06@1aea95a3fa8ab7a4ff06fec6d191fb38ef577b904401628481b70f1026e93003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "The Westergren ESR is greater than",
+      "sha256": "361723b7b9c8e64d13b8df223f027b310aed5ea2dc20aba76c89cb6d5d1c5544"
+    },
+    "study/92s/sentence/7df513a4e817010de124@7df513a4e817010de12452ad397182e441a9c3e0f6e15540a5bad632a9a5237d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "TABLE 88-2 COMPARISONS OF VARIOUS SCREENING",
+      "sha256": "43444ee7454478c738f9326594917dcc78ef1b24b3ff933b8fa6aeccfd2cd37e"
+    },
+    "study/30s/sentence/6295a5f928ae00a8e1ac@6295a5f928ae00a8e1ac8b650fa92740dfbd37359440e9538daf793fa46c13dc": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.2.6",
+      "firstSix": "Screening should assess body mass index",
+      "sha256": "474e1ec1ec97f4d230540f3b566c527c31af71d770f0ff1d46672085826431a5",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+          "locator": "section: 1.2.6",
+          "firstSix": "The Malnutrition Universal Screening Tool MUST",
+          "sha256": "ff49887149ef666f3a2a55085c6efc0acf8f533c85b4cabfe446bf56c21bf443"
+        }
+      ]
+    },
+    "study/79s/sentence/9903be02c3e844a03d38@9903be02c3e844a03d389e210420517255df3b8c76c457824acc64acac3bf9d8": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: PREVENT Replaces the Pooled Cohort Equations",
+      "firstSix": "The equations are sex-specific and race-free",
+      "sha256": "2a718f3a478d337426f9712b71acb3c0b59498834c4eaf1a4aea2ad6000703a2"
+    },
+    "study/100s/row/5e0ca18a4e755caf9692@50a00c675734f060123b3c9b5753d79d925661d502b1a7bd95c799def23af3b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "Patients present with proximal muscle weakness",
+      "sha256": "1dde050b55a7b7f89f4ebe63443a60bc71ec9beea5f3e4376d6c724fcebec113"
+    },
+    "study/100s/sentence/4da6d3d06955d0b9a521@4da6d3d06955d0b9a5214a1730e60a4a8065db348f80fdc56eaa766389cc2986": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
+    },
+    "study/30s/sentence/43b29fe9fb46aac53086@43b29fe9fb46aac530866ebfa7693f6f4b7fa04cac7149ae582b1e114f04cc1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Pathophysiology PEM may occur as a",
+      "sha256": "d399f18dede0a2663256f8ee53cfe04158b87900c89c962d9b06a1a0883b2f41"
+    },
+    "study/30s/sentence/bfd9edaed11cb63de9a9@bfd9edaed11cb63de9a96f8efb709cc783a25ca625e9419a41ed9f2d54cefbcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "NUTRIENT REQUIREMENTS TO MAINTAIN HEALTH Energy",
+      "sha256": "775c53b8b91428387b621326d6a9adeaf4b8a53cc3e8f7daad8a9d0ab960271e"
+    },
+    "study/79s/sentence/a4cab66ae0e8eaf11cba@a4cab66ae0e8eaf11cba4392fde0a52424373afbf779cf4888b32a9bc58950ae": {
+      "source": "guidelines/PubMed-39819096-SPRINT-MIND-2025-Neurology-extended-followup-and-36223105-Jaeger-2022-JAMACardiol-SPRINT-longer-term-mortality-abstracts.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "However at the median IQR total",
+      "sha256": "567d189ef8a58da11f6737ee85cc07c5f0d6d91bd276b7520ca63c08fa62545f"
+    },
+    "study/100s/sentence/c3366a4bdd069a82b2f5@c3366a4bdd069a82b2f552fa21623fb819b98a3cddeb3514f993233f0a21414d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 146",
+      "firstSix": "Strength Strength is graded as 0",
+      "sha256": "2fbaba70b63380c421e9a872b4670cc9ebbd9b7cbeff5df1d96586ab6df5dd88"
+    },
+    "study/92s/sentence/6c071091ce5514662ad1@6c071091ce5514662ad1ded53acb09a71bdfd474a1a5f1d550fd06ae5af522fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The median age at diagnosis is",
+      "sha256": "10d86c0861a8de2b8ed33f48731f43774007f4258c035edd675f795570c3d9f2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1449",
+          "firstSix": "Median age of diagnosis is 68",
+          "sha256": "6b420bdae93ef63f0645fd8db47d6c755b70c8616d513e28c94350701360f288"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "The median age at presentation is",
+          "sha256": "42b69fa85e0dff68ddd16d37fdbd568d32639db9756f7620a308a2ea1a2e72c7"
+        }
+      ]
+    },
+    "study/92s/row/2a3a63f1881183598bf0@ff7b6afda7bf70fe796d2555475f9ef880705be5bccfc82adf4de6b9a3c21fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Median OS was 8.5 months in",
+      "sha256": "d30d01f1bcbb4752c98da1b4e8545bb4edd8d57e4037949d4275f64e0c9f3f3f"
+    },
+    "study/92s/sentence/b90bb6c5d8856c53fcf6@b90bb6c5d8856c53fcf6abffc3ef10edaf7bad12a33cbfaec324deaf15bf91d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 654",
+      "firstSix": "The MMR genes are MLH1 Chr",
+      "sha256": "f4afd204d83ac66f709f982c95f0453f24daae9aeb1461796ef26b3685609ea8"
+    },
+    "study/100s/sentence/ec585356367eee7632c0@ec585356367eee7632c093acc932be5e22877615a093eb3a2416e231dd1e09fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1599",
+      "firstSix": "Nivolumab pembrolizumab cemiplimab and dostarlimab all",
+      "sha256": "497713bb75ca3897567b183a6682b6a185849876e49f015cbd55ac65ee72a6c2"
+    },
+    "study/100s/sentence/a9e3c83a493a232ee511@a9e3c83a493a232ee51160d61ec1d30dceed6439a0007bd35b27a00da7b176d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "There was a statistically higher frequency",
+      "sha256": "9b235536410446d50c540aa6d1af1d9fa362887b81a5b28b5ceedc068d2361aa"
+    },
+    "study/30s/sentence/58fc965634bb2e6dece5@58fc965634bb2e6dece542b3a6c75a8a1de5baab55d4b486635f1e34a34b5071": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Two basic approaches to advancing TF",
+      "sha256": "f345a51bc84a06b297f78c7de3af6ee90329bd7081c1b0e693fde80086262bf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "The American Society for Parenteral and",
+          "sha256": "b5723f08572bd9fef35e8d2deabd80d7bc5a77f6ba20425e1a3d69f14ae5fe00"
+        }
+      ]
+    },
+    "study/30s/sentence/426c02da33053636b060@426c02da33053636b060b08411f20a894bfaf63b2f7a125a6e4c5421422a1f86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "TABLE 30-5 ADULT DIETARY REFERENCE INTAKES",
+      "sha256": "d646e1d7092055b32f03aa2d7a6600ea0f32c23e6432185209afcd1bb75229f8"
+    },
+    "study/92s/sentence/f70d2614c23e712931aa@f70d2614c23e712931aae68cc7f77ecdd90670d46ddb041d22c5aef0712c9173": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Randomized studies indicate that adults undergoing",
+      "sha256": "a2cf1cb1afb5f0844bfd145dc4f646ed13d832a2535d0d69def36fc3cf3c5cb1"
+    },
+    "study/100s/sentence/45473be5ef9d584fa577@45473be5ef9d584fa57713aa2dc5f4213b0f11a3a4e68f38ef3d523200bbf7b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "A normo to hypochromic anemia may",
+      "sha256": "592dc3140f188a90d6a855c44519abf5ea2dd171758bc9174eff77c768b1bdee",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1604",
+          "firstSix": "A mild hepatic transaminitis and/or an",
+          "sha256": "463a93aae81c2395a70602339be5c24371f8d5a15e8d49b1eaff2e007f56ce98"
+        }
+      ]
+    },
+    "study/92s/sentence/d5ddbe96ac9cb5758715@d5ddbe96ac9cb5758715cbe2f00e2cfac92687fb0d9704208d504a7dce3db8de": {
+      "source": "Harrison 22e",
+      "locator": "p. 2633",
+      "firstSix": "UNITS 1 2 3 Serum bilirubin",
+      "sha256": "8a082971e869a9c9020ac85059af4cc6522c37192f0f44262198092cd3cecc9d"
+    },
+    "study/79s/sentence/2a7d3461e111614dc6ab@2a7d3461e111614dc6ab3b37b8d9e6bb6a049287ef1abcaf168927595d9b1daf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "The age-related increase in arterial stiffness",
+      "sha256": "6228b75c41b51912d371f2ada0b9339ca99e678a09011542c50b76e1e2dd653f"
+    },
+    "study/79s/sentence/7b85c7e65544cec68411@7b85c7e65544cec684112ae7949e65ff90a9fca0d19d3dc9bff0c9944290588c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "These definitions incorporate evidence that the",
+      "sha256": "06cfb12de8fae4e8f96f249793fafe3bf830dc42581a7564a7e474decf038c7d"
+    },
+    "study/30s/sentence/f3ecbb2bad72941ee9cd@f3ecbb2bad72941ee9cd116174f14764394b765243d58dcfd8bb169622103575": {
+      "source": "hams/Hams8e-ch31-Malnutrition-and-Feeding-Problems.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "The MNA-SF developed from the full",
+      "sha256": "f0b8d788fb1f6347a742d86c9d7812d9dc7349ba7dd4533c33f3cb857c01c938"
+    },
+    "study/92s/sentence/2236d67fdcc6a62f48f0@2236d67fdcc6a62f48f047f8a1171b307be5a7be5f14c4dd3ded88d20383ceb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 656",
+      "firstSix": "Superficial lesions that do not involve",
+      "sha256": "16d247fa1ee54ac5889fb94b01f24c118aa4b6ea139dbe1f1dfb55cd5ea535ee"
+    },
+    "study/92s/sentence/7fb070b4735aca9fa4f7@7fb070b4735aca9fa4f7d162b7f8019270fa689a522729b32c6b7c64b86da9b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 644",
+      "firstSix": "The CheckMate 577 trial demonstrated that",
+      "sha256": "5df4f05c9cba8f9f95f4466baba4a1f637dadc643add071a156f335112ab848d"
+    },
+    "study/79s/sentence/ac33f79c22aaee5d9806@ac33f79c22aaee5d980633c94cb5877e7713006c1d0ec25da1e7919d34a5779e": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: PREVENT Replaces the Pooled Cohort Equations",
+      "firstSix": "PREVENT was developed and externally validated",
+      "sha256": "e991fe4a730f8a4d88f09dd2903456a1779c3cc81697849848303c6d4f316838"
+    },
+    "study/100s/sentence/536f59c4918d354d4fbc@536f59c4918d354d4fbc3ffd3906b0af5d5a8a58ff49053502b33498f2d9c469": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "A data-driven assessment of these patient",
+      "sha256": "304ab45867fe982c23bcc4b21bd1b98d640dcd1d3076d89c61a90581ab7caaca"
+    },
+    "study/100s/row/5e0ca18a4e755caf9692@24fff8a19b932958c4c269ab33e3fe3735aac1728083a79eaf58c9e3f8af8fa3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3609",
+      "firstSix": "TABLE 457-8 Toxic Neuropathies DRUG MECHANISM",
+      "sha256": "ec4251cd5bd42273e031772e60eb56f646cc05887da107c77d7e38caf32655d2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3610",
+          "firstSix": "E COLCHICINE Colchicine can also cause",
+          "sha256": "01c95a253985ca682099ec6a01f001adee1729cab249e8ff2063f53ba15e2707"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1598",
+          "firstSix": "Renal insufficiency is a major risk",
+          "sha256": "bece8551c364a9bde80928cbf6603d15acafc6d31f7dc43cea45c0e378f6aca2"
+        }
+      ]
+    },
+    "study/30s/sentence/8db65ecdbef32c0d3090@8db65ecdbef32c0d30908502b0de00c02f06e90250f84553cd08e1a2e8248398": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/69s/sentence/0e6244f30fcddc8a4069@0e6244f30fcddc8a4069657a8e6c751af1fe087ca1a2092d47455951044f008f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "The Memorial Symptom Assessment Scale MSAS",
+      "sha256": "35dfcce2f832f628cd7e3826a686f37a05a42da985cb87b94ec4ba9b8f5413ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1072",
+          "firstSix": "One screening tool developed from a",
+          "sha256": "75dd78f69cd5742532e8683d5015d2e9e67eb184ffbae7c322919f28fd8a1daf"
+        }
+      ]
+    },
+    "study/30s/sentence/b2904cf1c32d6951a7ca@b2904cf1c32d6951a7ca4ea73a0ba0c6d465dde52fbece83398b92f66c99b6fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "Pathophysiology PEM may occur as a",
+      "sha256": "d399f18dede0a2663256f8ee53cfe04158b87900c89c962d9b06a1a0883b2f41"
+    },
+    "study/100s/sentence/a63406d255252cea6ef5@a63406d255252cea6ef595e817512671668e2e5078a803340225b42235a175f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Muscle wasting leads to increased urinary",
+      "sha256": "45da621b9902e21a43e762b0e1ea5d2dc4aa4b1d9cc8bf212c5947339d0e7820"
+    },
+    "study/100s/sentence/50c6e25c99c4b668af1f@50c6e25c99c4b668af1fae9702ce1eadaaee2cecfd54e92cd2f149382441ab72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Steroidresponsive dorsal hand pitting edema occurs",
+      "sha256": "1a4d6421c45cc2180e5229e36466db95051559c578cc312540f6d67eb07e5537"
+    },
+    "study/92s/sentence/36bdc3c9232d71023e3d@36bdc3c9232d71023e3d3c123ee9c7471aef2ea1ea2ed88812c9911ba5c6385e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Cachexia anorexia and weight loss occur",
+      "sha256": "7529cc94ea7088acef9cba8532b5390e0f3261ccf743b687cf672c59291de236"
+    },
+    "study/100s/sentence/756fc6d37c5989397c58@756fc6d37c5989397c58d53a265948d174249ed73d8858343384ef3d04ae3dc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "The prevalence of neuromuscular symptoms in",
+      "sha256": "e9b0c450be6bfc404b0c43017ef241c8575cae4a87fd744937c2d96c94062ea8"
+    },
+    "study/100s/sentence/a2eba2eb57ef1c53c6c7@a2eba2eb57ef1c53c6c763705f52c39202722106645fd72b8159b94b9b29ca8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1600",
+      "firstSix": "Those affected are predominately older women",
+      "sha256": "867fe53cd0d4d3bbaf456097fd91f9b94220af925a5b1e56f00b2c4cd36b18b9"
+    },
+    "study/30s/sentence/74150610214deba65bbb@74150610214deba65bbbd1433cca81b0b65bfd27e098ecb07c4791c77e67ae56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/row/3a5d2e2601870c90acbe@3a5d2e2601870c90acbe05644b77eaf722f8f10f5bfcc56e3a8e130d21c543f9": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Box 1 Criteria for determining people",
+      "sha256": "714c98823c072fcd3ab63f95038f64f6ea84625198d4ddcf5a0f4cf7dfbbdcd1",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+          "locator": "section: 1.4.6",
+          "firstSix": "Or patient has 2 or more",
+          "sha256": "4fe19c5abfa4dd88f95261e6d8954fc976351c0858b9c6b49c6676dc1e825322"
+        }
+      ]
+    },
+    "study/30s/sentence/16699b79c83abaf2cc7a@16699b79c83abaf2cc7a2a4fdc36ec8b0a520b2be387a39ad333dfc228ecd53a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 408",
+      "firstSix": "Weight increases steadily on average from",
+      "sha256": "0ab24c4218460fbce994b9fef70243b4d9e5c60e512c88b7fc94652641fde14f"
+    },
+    "study/79s/sentence/0ce6072885adca8e5317@0ce6072885adca8e5317e0b8dee2f82f19646cd893070f03c180c070d281157b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "TABLE 79-2 AGE-RELATED PHYSIOLOGIC CHANGES THAT",
+      "sha256": "c108104d060bcd5374be991a9dddb2ab46957279ed3c0ab52a37d5c11a9ff431"
+    },
+    "study/30s/sentence/fd5bdce42e382d1cf32b@fd5bdce42e382d1cf32b72a4f6cf20dab08d8a960e767cab5c1e20a5dee1fa17": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Box 1 Criteria for determining people",
+      "sha256": "714c98823c072fcd3ab63f95038f64f6ea84625198d4ddcf5a0f4cf7dfbbdcd1"
+    },
+    "study/30s/sentence/fb314f1ddfe1bdf0ddc7@fb314f1ddfe1bdf0ddc746d3a108b04eeb223eeef5c426cc12a8a4071ced1093": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "There is no evidence that routine",
+      "sha256": "19385ec96d35867ff038b7124f0d56c369e47dbcd542c4778cd5a6bed10ddefe"
+    },
+    "study/79s/sentence/b2cb1868886314d41af2@b2cb1868886314d41af2b9bceafdc56f5de90062ed3f13c1894bc5d3ca64f6fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Decreased ability to excrete sodium load",
+      "sha256": "e38b4a6fd0dd56e63c76be155466821e92f40a8cfd8074e49a96467f3aa31ee7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Low plasma renin activity",
+          "sha256": "9cb159bf80a7db5e6c06ea952bc5c6b7dfe382583b715d60f00b2586209f3530"
+        }
+      ]
+    },
+    "study/79s/sentence/629042be6d866d7279b2@629042be6d866d7279b26a94f71bcecec59ae4ed8b22e99f83910cac2fe9ae46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Increased sympathetic nervous system activity",
+      "sha256": "ad79f3b7ab6d0bf15f0b2912fae53228c0686c3b234669bceb6c807dabc183b3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Decreased α and β-adrenergic receptor responsiveness",
+          "sha256": "1b2dba57e36a0c98f5ee52aa221e80a02966205a697afafa4bb4851465785a74"
+        }
+      ]
+    },
+    "study/79s/sentence/db04eeecd01ff6673b04@db04eeecd01ff6673b0408ba077f51b50039c3393b2b1e1055673dda5ca025b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Endothelial dysfunction demonstrated by a decrease",
+      "sha256": "6fada15669192abd45c367d740362428233d3298a7a99c2d71a70bbb1115a1da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Impaired nitric oxide mediated vasodilation is",
+          "sha256": "30efcd0d4c644b1681904b87bcdc6a586225e14e0b125ad2baa756b37e5b6980"
+        }
+      ]
+    },
+    "study/92s/sentence/c8eb9011f5d62f887580@c8eb9011f5d62f887580c4c55cd0288fe6accd10e26277e8a79b6ec949398f32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Guidelines from the American Cancer Society",
+      "sha256": "0d0075fb0f1a17ce29ed2ad23c8f247cd0fd24624005378d97f6ecf1e84a472e"
+    },
+    "study/79s/sentence/5a51395b907f57021223@5a51395b907f57021223aab854ca2cc76f8deb5ab76501aeb443b2d6c4b433ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1221",
+      "firstSix": "Resistance to insulin's effect on carbohydrate",
+      "sha256": "ee4d8ceaf39b1b39c8afdee49bcbb108be2d2806a3afe6f07bb0c17cd2893130",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1221",
+          "firstSix": "Central adiposity experience little difficulty maintaining",
+          "sha256": "2701645035122e9833efcccc5aa33c5d9ccd79c82628339dca55cd34d569dc78"
+        }
+      ]
+    },
+    "study/92s/sentence/5ccafffba334f8e41b28@5ccafffba334f8e41b28cbc3a987fcf94eee0d736fb214632ccb3869d4538c73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Guidelines from the American Cancer Society",
+      "sha256": "0d0075fb0f1a17ce29ed2ad23c8f247cd0fd24624005378d97f6ecf1e84a472e"
+    },
+    "study/100s/row/5e0ca18a4e755caf9692@b809ff82b0ecdc167fb0d664174abc7efd7186ec469a0ab5f89b3a83237fdf32": {
+      "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
+      "locator": "section: information_for_patients",
+      "firstSix": "Patients developing any of these signs",
+      "sha256": "4626fa2d7867bcde5ec90e78f0692aa9c7f0e0a14f15bd923ca3eedf3886c76f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Colcrys-colchicine-openFDA.json",
+          "locator": "section: information_for_patients",
+          "firstSix": "17.5 Neuromuscular Toxicity Patients should be",
+          "sha256": "4a2b6c409f69133a2449f4303d4b56b1a6ff2a8fd19456ab944754dffd67fd7c"
+        }
+      ]
     }
   },
   "corrections": {
@@ -660663,8 +661973,8 @@
       "issue": "Harrison-review-originals-2412"
     },
     "study/100s": {
-      "issue": "t14-2712/s100/100s",
-      "change": "bf20261ffb79b9e9e435c908bd29515d96989485a6165a52d70a3dd4dd8406c7"
+      "issue": "back1-2712/b1e/100s",
+      "change": "4f21ad1c91f38c57eb62be78e84a1fc51d8b1d0343de1c75d43d2e982cc20350"
     },
     "study/101s": {
       "issue": "t8-2712/s101/101s",
@@ -660787,8 +662097,8 @@
       "change": "e74584b9dc4c2f61a35d09d159795ad9c0bb7f54491ad6288ae8411f600cc2d7"
     },
     "study/30s": {
-      "issue": "t12-2712/s30/30s",
-      "change": "940d04ec901d32c74c5b33fda1f29ce577793ceb916932d07794621b42173c67"
+      "issue": "back1-2712/b1e/30s",
+      "change": "c7d30e68bea3acbe1434bb9aaf145c0466d1d35697c8aca1ae099f2ca3e7b346"
     },
     "study/31s": {
       "issue": "revision-2612/r10/31s",
@@ -661059,8 +662369,8 @@
       "change": "4325e8c194749c83a8f692acf78c21243d50844a8e29e3073df641fa45bf2c96"
     },
     "study/92s": {
-      "issue": "t14-2712/s92/92s",
-      "change": "32032a8d6833755dff14ab77467fd657a1b29f787ef7193ab4e966827e2a6b09"
+      "issue": "back1-2712/b1e/92s",
+      "change": "add9e2c5688e98b85c48b1dd230bb07328ec00922035f5172fb91cf1eb96ea7a"
     },
     "study/93s": {
       "issue": "lost-facts-2612/93s",
