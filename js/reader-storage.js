@@ -1165,7 +1165,13 @@ window.HazzardStorage = (() => {
     const row=await transaction('readonly',store=>store.get(gradeId));
     if(!row||!Array.isArray(row.previous)||!Array.isArray(row.after)||row.after.length!==gradeKeys.length)return;
     const {after,previous}=row,local=gradeBytes();
-    if(matchesGrades(after,local)||!local.every((raw,i)=>validRaw(gradeKeys[i],raw)&&validRaw(gradeKeys[i],after[i])))return;
+    if(!local.every((raw,i)=>validRaw(gradeKeys[i],raw)&&validRaw(gradeKeys[i],after[i])))return;
+    // A reload or an update keeps the browser, which may not have written the
+    // answers before it to disk yet. Their chain goes on with the next answer.
+    if(after[0]===local[0]&&after[2]===local[2]&&sameGrades(after[1],local[1])){
+      if(row.digest===await hash([after,previous])&&!graded){graded=local;gradeBases=previous.slice(-GRADE_HISTORY);}
+      return;
+    }
     // A clear, restore or newer grade must win. Recheck after the async hash
     // so a concurrent tab cannot be overwritten during startup.
     if(local[1]===after[1]||JSON.parse(local[2]).batchAt>JSON.parse(after[2]).batchAt||
