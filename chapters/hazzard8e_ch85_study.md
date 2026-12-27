@@ -270,7 +270,7 @@ In intensive care a PPI prevents stress ulcers in patients at high risk: on a ve
 - **A PPI into the vein:** 80 mg, then 8 mg/h. It spares some endoscopic treatments, but does not change the outcome.
 - **Endoscopy.** Erythromycin 250 mg into the vein 30 to 90 minutes before gives a better view<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Look at the ECG first: not with a long QT<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 - **After endoscopic treatment, or when a clot was left,** go on with the PPI into the vein for **72 hours.** Then by mouth twice a day until two weeks after the endoscopy<span class="study-source-link"> (ACG, 2021)</span>.
-- **By mouth does as well, in a high dose:** after the first 80 mg 40 mg two to four times a day for 3 days. After a flat spot or a clean base the standard dose is enough<span class="study-source-link"> (Harrison 22e, p. 317)</span>.
+- **By mouth does as well, in a high dose:** first 80 mg into the vein, then 40 mg by mouth two to four times a day for 3 days. After a flat spot or a clean base the standard dose is enough<span class="study-source-link"> (Harrison 22e, p. 317)</span>.
 - **Endoscopic treatment and a PPI together** mean fewer new bleeds and operations, but not fewer deaths.
 - **He bleeds again:** a second endoscopy. Only when this fails, the radiologist or the surgeon. No routine second look.
 - **Treat the cause,** or he bleeds again: stop the NSAID, and test every ulcer for H. pylori. A negative test during the bleed does not count. Repeat it later.
