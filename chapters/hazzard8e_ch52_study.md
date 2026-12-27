@@ -57,7 +57,7 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 
 **Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. High blood pressure, an overactive thyroid and smoking do not cause it.
 
-**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. In life one person in two gets a painful knee from it.
+**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. Over a lifetime one person in two gets a painful knee from osteoarthritis.
 
 **It also comes from**
 
