@@ -1333,7 +1333,7 @@ function layoutGrid(table){
       if((col>0||variableHeadingTables.has(number)||number==='57-3')&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-unit],[data-marked]')){
         cell.dataset.emptyDetail='';
       }
-      if(hebrew&&/^[\d.,%–−\-\s]*\d%?\.$/.test(text))cell.dataset.numberCell='';
+      if(hebrew&&/^[\d.,%–−\-]*\d%?\.$/.test(text))cell.dataset.numberCell='';
       cellList(cell);
       for(const hr of cell.querySelectorAll('hr'))hr.hidden=true;
       const heading=cell.querySelector(':scope > strong:only-child');

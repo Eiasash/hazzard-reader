@@ -190697,7 +190697,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Choose the woman recovering from stroke who can follow simple commands. Once medically stable, she can start rehabilitation with goals adapted to her cognitive impairment.**\n\n**A. בת 77 שגרה עם בעלה, עצמאית טרם האשפוז. אושפזה עם שבר פרטרוכנטרי שתוקן ניתוחית לפני חמישה ימים. אובחנה הבוקר עם זיהום במפרק המנותח. מבצעת הוראות פשוטות במיטה, נראית עייפה.** Pain, fatigue and protective muscle contraction from the newly infected joint may limit training.\n**B. בן 82, אלמן וגר בגפו. טרם האשפוז נזקק לעזרה בניקיון הבית והכנת אוכל. סובל מממאירות ערמונית. אושפז בשל שבר בפמור, שבעקבותיו אובחנו גרורות מפושטות לשלד. שיתוף פעולה חלקי בביקור, רושם שכאוב מאד.** He has severe pain and widespread skeletal metastases. Assess fracture risk before loading the limb or prescribing resistance exercises.\n**C. בת 84 שגרה עם הבת. טרם האשפוז נזקקה לעזרה בלבוש פלג גוף תחתון ועזרה ברחצה. אושפזה בתמונה של שבץ איסכמי עם פלגיה מלאה מימין. באנמנזה והערכת ריפוי בעיסוק רושם לירידה קוגניטיבית עם MMSE של 23/30. בהערכה לשיקום היא מבצעת הוראות פשוטות, אך מתקשה עם הוראות מורכבות.** Stroke rehabilitation can start as early as 24 to 48 hours once medically stable. Use simple instructions and adapt goals to her abilities.\n**D. בן 75 גר עם אשתו, ברקע ירידה קוגניטיבית קלה ביותר. עצמאי בתפקוד. אושפז לצורך ניתוח אלקטיבי לכריתת מעי בשל גידול שבוצע לפני שבוע. מאז הניתוח אירועים לסירוגין שבהם לא מתמצא ולא מזהה את בני המשפחה ונראה מבולבל. בשאר הזמן הוא מדבר לעניין. בהערכה לשיקום – התמצאות לקויה, קשב ירוד.** Fluctuating confusion and poor attention after surgery suggest delirium, which can prevent learning. Participation may improve as it clears.\n\nTrap: Independence before the hip fracture helps estimate eventual recovery. Decide when to start by assessing what she can safely do during the acute illness.\n\nReference · Hazzard 8e, pp. 820, 821, 831, Tables 55-2 and 55-3.",
+    "explanation": "**Choose the woman recovering from stroke who can follow simple commands. Once medically stable, she can start rehabilitation with goals adapted to her cognitive impairment.**\n\n**A. בת 77 שגרה עם בעלה, עצמאית טרם האשפוז. אושפזה עם שבר פרטרוכנטרי שתוקן ניתוחית לפני חמישה ימים. אובחנה הבוקר עם זיהום במפרק המנותח. מבצעת הוראות פשוטות במיטה, נראית עייפה.** The joint infection found this morning comes first. Pain, fatigue and muscle spasm from it would limit her training.\n**B. בן 82, אלמן וגר בגפו. טרם האשפוז נזקק לעזרה בניקיון הבית והכנת אוכל. סובל מממאירות ערמונית. אושפז בשל שבר בפמור, שבעקבותיו אובחנו גרורות מפושטות לשלד. שיתוף פעולה חלקי בביקור, רושם שכאוב מאד.** Bone metastases are a reason to wait, because standing on the limb or exercising against resistance could break the bone. His severe pain also stands in the way.\n**C. בת 84 שגרה עם הבת. טרם האשפוז נזקקה לעזרה בלבוש פלג גוף תחתון ועזרה ברחצה. אושפזה בתמונה של שבץ איסכמי עם פלגיה מלאה מימין. באנמנזה והערכת ריפוי בעיסוק רושם לירידה קוגניטיבית עם MMSE של 23/30. בהערכה לשיקום היא מבצעת הוראות פשוטות, אך מתקשה עם הוראות מורכבות.** Stroke rehabilitation can start as early as 24 to 48 hours once medically stable. Use simple instructions and adapt goals to her abilities.\n**D. בן 75 גר עם אשתו, ברקע ירידה קוגניטיבית קלה ביותר. עצמאי בתפקוד. אושפז לצורך ניתוח אלקטיבי לכריתת מעי בשל גידול שבוצע לפני שבוע. מאז הניתוח אירועים לסירוגין שבהם לא מתמצא ולא מזהה את בני המשפחה ונראה מבולבל. בשאר הזמן הוא מדבר לעניין. בהערכה לשיקום – התמצאות לקויה, קשב ירוד.** Fluctuating confusion and poor attention after surgery suggest delirium, which can prevent learning. Participation may improve as it clears.\n\nTrap: Independence before the hip fracture helps estimate eventual recovery. Decide when to start by assessing what she can safely do during the acute illness.\n\nReference · Hazzard 8e, pp. 820, 821, 831, Tables 55-2 and 55-3.",
     "ref": "Hazzard 7e · p. 427",
     "images": [],
     "topic": 36,
@@ -190715,14 +190715,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בת 77 שגרה עם בעלה, עצמאית טרם האשפוז. אושפזה עם שבר פרטרוכנטרי שתוקן ניתוחית לפני חמישה ימים. אובחנה הבוקר עם זיהום במפרק המנותח. מבצעת הוראות פשוטות במיטה, נראית עייפה.** Pain, fatigue and protective muscle contraction from the newly infected joint may limit training."
+          "body": ". בת 77 שגרה עם בעלה, עצמאית טרם האשפוז. אושפזה עם שבר פרטרוכנטרי שתוקן ניתוחית לפני חמישה ימים. אובחנה הבוקר עם זיהום במפרק המנותח. מבצעת הוראות פשוטות במיטה, נראית עייפה.** The joint infection found this morning comes first. Pain, fatigue and muscle spasm from it would limit her training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בן 82, אלמן וגר בגפו. טרם האשפוז נזקק לעזרה בניקיון הבית והכנת אוכל. סובל מממאירות ערמונית. אושפז בשל שבר בפמור, שבעקבותיו אובחנו גרורות מפושטות לשלד. שיתוף פעולה חלקי בביקור, רושם שכאוב מאד.** He has severe pain and widespread skeletal metastases. Assess fracture risk before loading the limb or prescribing resistance exercises."
+          "body": ". בן 82, אלמן וגר בגפו. טרם האשפוז נזקק לעזרה בניקיון הבית והכנת אוכל. סובל מממאירות ערמונית. אושפז בשל שבר בפמור, שבעקבותיו אובחנו גרורות מפושטות לשלד. שיתוף פעולה חלקי בביקור, רושם שכאוב מאד.** Bone metastases are a reason to wait, because standing on the limb or exercising against resistance could break the bone. His severe pain also stands in the way."
         }
       ],
       [
@@ -667110,7 +667110,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Switch to subcutaneous immunoglobulin because treatment improved walking but intravenous infusions cause severe headaches and access difficulties.**\n\n**A. Extend intravenous immunoglobulin dosing intervals.** Longer intervals help a stable responder who can still tolerate intravenous infusions.\n**B. Transition to subcutaneous immunoglobulin therapy.** The subcutaneous route continues effective treatment without repeatedly searching for a usable vein.\n**C. Switch to high-dose oral prednisone therapy.** Switching to long-term prednisone would introduce steroid toxicity despite a good immunoglobulin response.\n**D. Add an oral immunosuppressive medication.** Reserve additional immunosuppression for patients who fail to respond to established treatments.\n\nTrap: Extending intravenous dosing intervals leaves her exposed to the same infusion problems at every visit.\n\nReference · Harrison 22e, Ch. 458, p. 3622.",
+    "explanation": "**Switch to subcutaneous immunoglobulin because treatment improved walking but intravenous infusions cause severe headaches and access difficulties.**\n\n**A. Extend intravenous immunoglobulin dosing intervals.** Longer intervals help a stable responder who can still tolerate intravenous infusions.\n**B. Transition to subcutaneous immunoglobulin therapy.** Headaches from the infusions and poor venous access are both reasons to change to the subcutaneous route. In controlled studies it works better than placebo. The dose is divided into two or three injections a week, and the monthly total stays the same or slightly higher.\n**C. Switch to high-dose oral prednisone therapy.** Switching to long-term prednisone would introduce steroid toxicity despite a good immunoglobulin response.\n**D. Add an oral immunosuppressive medication.** Reserve additional immunosuppression for patients who fail to respond to established treatments.\n\nTrap: Extending intravenous dosing intervals leaves her exposed to the same infusion problems at every visit.\n\nReference · Harrison 22e, Ch. 458, p. 3622.",
     "explanationParts": [
       {
         "text": "**Switch to subcutaneous immunoglobulin because treatment improved walking but intravenous infusions cause severe headaches and access difficulties.**\n"
@@ -667151,7 +667151,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transition to subcutaneous immunoglobulin therapy.** The subcutaneous route continues effective treatment without repeatedly searching for a usable vein."
+          "body": ". Transition to subcutaneous immunoglobulin therapy.** Headaches from the infusions and poor venous access are both reasons to change to the subcutaneous route. In controlled studies it works better than placebo. The dose is divided into two or three injections a week, and the monthly total stays the same or slightly higher."
         }
       ],
       [
@@ -689816,8 +689816,8 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Include piperacillin-tazobactam for Pseudomonas coverage. His sputum grew Pseudomonas aeruginosa within the past year.**\n\n**A. His arrival from home supports ceftriaxone with azithromycin.** The usual community regimen lacks reliable coverage for his previous respiratory isolate.\n**B. His previous culture supports using piperacillin-tazobactam.** Use an antipseudomonal beta-lactam in place of ceftriaxone in the empirical regimen.\n**C. His new confusion supports adding ampicillin to ceftriaxone.** Ampicillin adds Listeria coverage for suspected meningitis. His identified infection is pneumonia.\n**D. His hospital stay supports adding vancomycin to ceftriaxone.** Vancomycin adds coverage for methicillin-resistant Staphylococcus aureus, a different organism from his prior isolate.\n\nTrap: Before choosing ceftriaxone and azithromycin based on where he lives, check which organism grew during his previous admission.\n\nReference · Harrison 22e, Ch. 315, p. 2321",
-    "ref": "Harrison 22e, Ch. 315, p. 2321",
+    "explanation": "**Start piperacillin-tazobactam. Pseudomonas grew in his sputum within the last year, so the treatment must cover it now.**\n\n**A. His arrival from home supports ceftriaxone with azithromycin.** This is the usual treatment for pneumonia from the community. It does not cover the Pseudomonas that grew in his sputum.\n**B. His previous culture supports using piperacillin-tazobactam.** An earlier culture from the airways counts for a year, and his is eleven months old. Piperacillin-tazobactam then takes the place of ceftriaxone.\n**C. His new confusion supports adding ampicillin to ceftriaxone.** Ampicillin adds Listeria coverage for suspected meningitis. His identified infection is pneumonia.\n**D. His hospital stay supports adding vancomycin to ceftriaxone.** A hospital stay with intravenous antibiotics counts only within 90 days, and his was eleven months ago. Vancomycin would fit if his sputum had grown methicillin-resistant Staphylococcus aureus in the last year.\n\nTrap: It is tempting to apply the 90-day limit to the old culture too. But that limit is for a hospital stay with intravenous antibiotics, and a culture from the airways counts for a year.\n\nReference · Harrison 22e, Ch. 315, p. 2321. Metlay et al., ATS/IDSA guideline on community-acquired pneumonia 2019, PMC6812437.",
+    "ref": "Harrison 22e, Ch. 315, p. 2321 and Metlay et al., ATS/IDSA guideline on community-acquired pneumonia 2019, PMC6812437",
     "images": [],
     "topic": 27,
     "law": false,
@@ -689835,14 +689835,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His arrival from home supports ceftriaxone with azithromycin.** The usual community regimen lacks reliable coverage for his previous respiratory isolate."
+          "body": ". His arrival from home supports ceftriaxone with azithromycin.** This is the usual treatment for pneumonia from the community. It does not cover the Pseudomonas that grew in his sputum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His previous culture supports using piperacillin-tazobactam.** Use an antipseudomonal beta-lactam in place of ceftriaxone in the empirical regimen."
+          "body": ". His previous culture supports using piperacillin-tazobactam.** An earlier culture from the airways counts for a year, and his is eleven months old. Piperacillin-tazobactam then takes the place of ceftriaxone."
         }
       ],
       [
@@ -689856,13 +689856,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His hospital stay supports adding vancomycin to ceftriaxone.** Vancomycin adds coverage for methicillin-resistant Staphylococcus aureus, a different organism from his prior isolate."
+          "body": ". His hospital stay supports adding vancomycin to ceftriaxone.** A hospital stay with intravenous antibiotics counts only within 90 days, and his was eleven months ago. Vancomycin would fit if his sputum had grown methicillin-resistant Staphylococcus aureus in the last year."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Include piperacillin-tazobactam for Pseudomonas coverage. His sputum grew Pseudomonas aeruginosa within the past year.**\n"
+        "text": "**Start piperacillin-tazobactam. Pseudomonas grew in his sputum within the last year, so the treatment must cover it now.**\n"
       },
       {
         "options": [
@@ -689885,7 +689885,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing ceftriaxone and azithromycin based on where he lives, check which organism grew during his previous admission.\n\nReference · Harrison 22e, Ch. 315, p. 2321"
+        "text": "\nTrap: It is tempting to apply the 90-day limit to the old culture too. But that limit is for a hospital stay with intravenous antibiotics, and a culture from the airways counts for a year.\n\nReference · Harrison 22e, Ch. 315, p. 2321. Metlay et al., ATS/IDSA guideline on community-acquired pneumonia 2019, PMC6812437."
       }
     ],
     "he": {
