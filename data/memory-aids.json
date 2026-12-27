@@ -5661,8 +5661,8 @@
           {
             "title": "",
             "items": [
-              "With a low-normal BMI, ask about recent weight loss and check the albumin. Asked in 2024.",
-              "A single body mass index hides recent loss, so ask the usual weight.",
+              "At a low BMI, ask about recent weight loss. The exam also credited albumin. Asked in 2024.",
+              "Now: albumin does not diagnose malnutrition. From age 70 a BMI below 22 is low.",
               "Inpatients who ate under half their needs had sevenfold mortality. Measure the intake daily."
             ]
           }
@@ -5798,7 +5798,7 @@
             "title": "",
             "items": [
               "With the first tube feeds, phosphate shifts into the cells. Potassium falls and glucose rises too. Asked in 2020. Again in 2023.",
-              "Start low and advance gradually. Check weight, glucose and electrolytes daily until stable, and give thiamine.",
+              "At risk, give thiamine before the first feed. Start low and advance gradually. Check weight, glucose and electrolytes daily until stable.",
               "Insulin drives phosphate, potassium, and magnesium into cells during early feeding, while sodium and water retention can bring on heart failure."
             ]
           }
@@ -5850,7 +5850,7 @@
           {
             "title": "",
             "items": [
-              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay, but nasal tube feeds do not improve survival.",
+              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay. Keep a nasal tube for those who still eat poorly.",
               "In chronic obstructive pulmonary disease, 20% to 70% are malnourished. Oral support improves strength and lung function."
             ]
           }
