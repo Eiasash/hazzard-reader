@@ -61360,7 +61360,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Choose six months of fluorouracil and leucovorin alone. Nodal involvement favors adjuvant therapy, but worsening neuropathy could increase his already substantial fall risk.**\n\n**A. Fluorouracil and leucovorin alone for 6 months.** Cancer in regional nodes indicates stage 3 disease for which fluorouracil-based treatment is appropriate after resection.\n**B. Observation with colonoscopy and carcinoembryonic antigen tests.** Observation is more plausible after complete resection of node-negative disease. Two nodes here contain tumor.\n**C. Fluorouracil, leucovorin and oxaliplatin for 6 months.** In a subgroup aged 70 or older, adding oxaliplatin did not show a survival benefit and added toxicity.\n**D. Three months of oxaliplatin-based chemotherapy.** Shorter oxaliplatin courses showed similar overall survival in pooled data, but still expose him to a neurotoxic drug.\n\nTrap: Do not default to six months of oxaliplatin because nodes are involved. More extensive nodal disease or a locally invasive primary may shift that balance.\n\nReference · Hazzard 8e, pp. 1440–1442.",
+    "explanation": "**Choose six months of fluorouracil and leucovorin alone. Nodal involvement favors adjuvant therapy, but worsening neuropathy could increase his already substantial fall risk.**\n\n**A. Fluorouracil and leucovorin alone for 6 months.** Cancer in regional nodes indicates stage 3 disease for which fluorouracil-based treatment is appropriate after resection.\n**B. Observation with colonoscopy and carcinoembryonic antigen tests.** Observation is more plausible after complete resection of node-negative disease. Two nodes here contain tumor.\n**C. Fluorouracil, leucovorin and oxaliplatin for 6 months.** In a subgroup aged 70 or older, adding oxaliplatin did not show a survival benefit and added toxicity.\n**D. Three months of oxaliplatin-based chemotherapy.** Shorter oxaliplatin courses showed similar overall survival in pooled data, but still expose him to a neurotoxic drug.\n\nTrap: It is tempting to add oxaliplatin because nodes are involved. The nodes call for fluorouracil. His numb feet and his falls speak against oxaliplatin, also for only three months.\n\nReference · Hazzard 8e, pp. 1440–1442.",
     "ref": "Hazzard 8e, pp. 1440–1442",
     "images": [],
     "topic": 26,
@@ -61431,7 +61431,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not default to six months of oxaliplatin because nodes are involved. More extensive nodal disease or a locally invasive primary may shift that balance.\n\nReference · Hazzard 8e, pp. 1440–1442."
+        "text": "\nTrap: It is tempting to add oxaliplatin because nodes are involved. The nodes call for fluorouracil. His numb feet and his falls speak against oxaliplatin, also for only three months.\n\nReference · Hazzard 8e, pp. 1440–1442."
       }
     ],
     "content_changed": true
@@ -171938,7 +171938,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Resect the obstructing sigmoid tumor first and then treat the metastatic disease with chemotherapy.**\n\n**A. Give chemotherapy first, keeping the primary cancer in place.** Chemotherapy can come first when the primary tumor is neither obstructing nor bleeding uncontrollably and surgery cannot cure the disease.\n**B. Resect the primary cancer and liver metastases together.** Multiple metastases involve both liver lobes. Surgery with curative intent suits selected patients with limited spread.\n**C. Resect the primary cancer, then give chemotherapy.** Vomiting, distension and dilation above the tumor signal obstruction despite the distant spread.\n**D. Provide comfort-focused care without cancer-directed surgery.** Age alone does not rule out surgery to relieve his bowel obstruction.\n\nTrap: Starting chemotherapy while keeping the primary tumor in place could leave the bowel obstructed during treatment.\n\nReference · Hazzard 8e, p. 1442",
+    "explanation": "**Resect the obstructing sigmoid tumor first and then treat the metastatic disease with chemotherapy.**\n\n**A. Give chemotherapy first, keeping the primary cancer in place.** Chemotherapy can come first when the primary tumor is neither obstructing nor bleeding uncontrollably and surgery cannot cure the disease.\n**B. Resect the primary cancer and liver metastases together.** Multiple metastases involve both liver lobes. Surgery with curative intent suits selected patients with limited spread.\n**C. Resect the primary cancer, then give chemotherapy.** Vomiting, distension and dilation above the tumor signal obstruction despite the distant spread.\n**D. Provide comfort-focused care without cancer-directed surgery.** Age alone does not rule out surgery to relieve his bowel obstruction.\n\nTrap: Starting chemotherapy while keeping the primary tumor in place could leave the bowel obstructed during treatment.\n\nCurrent practice: When cure is not possible, consider a stent for an acute block of the left colon instead of an operation (NICE NG151, 2025).\n\nReference · Hazzard 8e, p. 1442. NICE colorectal cancer guideline NG151, recommendation 1.3.1.",
     "ref": "Hazzard 8e, p. 1442",
     "images": [],
     "topic": 26,
@@ -172009,7 +172009,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting chemotherapy while keeping the primary tumor in place could leave the bowel obstructed during treatment.\n\nReference · Hazzard 8e, p. 1442"
+        "text": "\nTrap: Starting chemotherapy while keeping the primary tumor in place could leave the bowel obstructed during treatment.\n\nCurrent practice: When cure is not possible, consider a stent for an acute block of the left colon instead of an operation (NICE NG151, 2025).\n\nReference · Hazzard 8e, p. 1442. NICE colorectal cancer guideline NG151, recommendation 1.3.1."
       }
     ],
     "content_changed": true
@@ -198309,7 +198309,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**When pain from pancreatic cancer persists despite analgesia, consider a celiac plexus block for relief.**\n\n**A. בגיל 75 ומעלה הסיכון הניתוחי עולה על התועלת.** Selected older adults can undergo pancreatic resection safely. Comorbidity can affect subsequent survival.\n**B. במחלה לא נתיחה שילובי כימותרפיה המכילים ADRIAMYCIN הראו יתרון הישרדותי על משלבים אחרים.** The combinations that prolong survival are FOLFIRINOX and gemcitabine with albumin-bound paclitaxel, not those with doxorubicin.\n**C. טיפול כימותרפי ב-GEMCITABINE בקשישים כרוך בסיכון גבוה ל- FEBRILE NEUTROPENIA.** Febrile neutropenia is a side effect of FOLFIRINOX, whereas gemcitabine, the standard for patients unfit for intensive first-line therapy, causes liver enzyme rises and rarely hemolytic uremic syndrome.\n**D. לכאב עמיד ניתן לשקול CELIAC PLEXUS BLOCK.** Celiac plexus neurolysis is used for pain control rather than to treat the pancreatic tumor itself.\n\nTrap: Rejecting surgery on age alone could deny a fit patient the only potentially curative treatment. Assess operative fitness individually.\n\nReference · Hazzard 8e, pp. 1445–1446, 1497.",
+    "explanation": "**When pain from pancreatic cancer persists despite analgesia, consider a celiac plexus block for relief.**\n\n**A. בגיל 75 ומעלה הסיכון הניתוחי עולה על התועלת.** There is no age limit. The operation is risky, but in selected patients above 70 not more than in younger ones: 6% died and 45% had major complications. It is also the only treatment that can cure him.\n**B. במחלה לא נתיחה שילובי כימותרפיה המכילים ADRIAMYCIN הראו יתרון הישרדותי על משלבים אחרים.** The combinations that prolong survival are FOLFIRINOX and gemcitabine with albumin-bound paclitaxel, not those with doxorubicin.\n**C. טיפול כימותרפי ב-GEMCITABINE בקשישים כרוך בסיכון גבוה ל- FEBRILE NEUTROPENIA.** Febrile neutropenia is a side effect of FOLFIRINOX, whereas gemcitabine, the standard for patients unfit for intensive first-line therapy, causes liver enzyme rises and rarely hemolytic uremic syndrome.\n**D. לכאב עמיד ניתן לשקול CELIAC PLEXUS BLOCK.** Celiac plexus neurolysis is used for pain control rather than to treat the pancreatic tumor itself.\n\nTrap: Rejecting surgery on age alone could deny a fit patient the only potentially curative treatment. Assess operative fitness individually.\n\nReference · Hazzard 8e, pp. 1445–1446, 1497.",
     "ref": "Hazzard 8e · p. 1445-1446",
     "images": [],
     "topic": 26,
@@ -198327,7 +198327,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בגיל 75 ומעלה הסיכון הניתוחי עולה על התועלת.** Selected older adults can undergo pancreatic resection safely. Comorbidity can affect subsequent survival."
+          "body": ". בגיל 75 ומעלה הסיכון הניתוחי עולה על התועלת.** There is no age limit. The operation is risky, but in selected patients above 70 not more than in younger ones: 6% died and 45% had major complications. It is also the only treatment that can cure him."
         }
       ],
       [
@@ -209483,7 +209483,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Older adults receiving transarterial chemoembolization for liver cancer had complication rates similar to those of younger patients. Her age alone should not rule out treatment.**\n\n**A. ניתוח לא הוכח כמשפר פרוגנוזה בקשישים.** Selected older adults tolerate liver resection. Age alone does not establish that surgery offers no benefit.\n**B. הסיכונים של transarterial chemoembolization דומים בצעירים ובמבוגרים.** Patients aged 75 or older had similar complication rates and five-year survival to younger patients.\n**C. טיפול ב- tyrosine kinase inhibitors בקשישים עדיף על ניתוח או transarterial chemoembolization.** Systemic treatment has a role in advanced disease. It does not automatically take priority over local treatment in an older patient.\n**D. עקב סיכון מוגבר בכל הטיפולים המוצעים כדאי להתמקד בטיפול פליאטיבי בלבד.** When surgery poses too much risk, ablation or embolization can still be options.\n\nTrap: Do not choose palliation from age alone. Assess frailty because it helps predict postoperative complications.\n\nReference · Hazzard 8e, p. 1448; Harrison 22e, p. 663.",
+    "explanation": "**Older adults receiving transarterial chemoembolization for liver cancer had complication rates similar to those of younger patients. Her age alone should not rule out treatment.**\n\n**A. ניתוח לא הוכח כמשפר פרוגנוזה בקשישים.** After resection, patients aged 70 or older lived about as long as younger ones: 52 against 47 months. But these were patients selected for surgery, and a poor liver rules it out.\n**B. הסיכונים של transarterial chemoembolization דומים בצעירים ובמבוגרים.** Patients aged 75 or older had similar complication rates and five-year survival to younger patients.\n**C. טיפול ב- tyrosine kinase inhibitors בקשישים עדיף על ניתוח או transarterial chemoembolization.** Systemic treatment has a role in advanced disease. It does not automatically take priority over local treatment in an older patient.\n**D. עקב סיכון מוגבר בכל הטיפולים המוצעים כדאי להתמקד בטיפול פליאטיבי בלבד.** When surgery poses too much risk, ablation or embolization can still be options.\n\nTrap: Do not choose palliation from age alone. Assess frailty because it helps predict postoperative complications.\n\nReference · Hazzard 8e, p. 1448; Harrison 22e, pp. 663–664.",
     "ref": "Hazzard 8e · p. 1448-1449",
     "images": [],
     "topic": 26,
@@ -209509,7 +209509,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ניתוח לא הוכח כמשפר פרוגנוזה בקשישים.** Selected older adults tolerate liver resection. Age alone does not establish that surgery offers no benefit."
+          "body": ". ניתוח לא הוכח כמשפר פרוגנוזה בקשישים.** After resection, patients aged 70 or older lived about as long as younger ones: 52 against 47 months. But these were patients selected for surgery, and a poor liver rules it out."
         }
       ],
       [
@@ -209559,7 +209559,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not choose palliation from age alone. Assess frailty because it helps predict postoperative complications.\n\nReference · Hazzard 8e, p. 1448; Harrison 22e, p. 663."
+        "text": "\nTrap: Do not choose palliation from age alone. Assess frailty because it helps predict postoperative complications.\n\nReference · Hazzard 8e, p. 1448; Harrison 22e, pp. 663–664."
       }
     ]
   },
@@ -230618,7 +230618,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Pelvic radiotherapy for localized prostate cancer increases later colorectal cancer risk. The excess occurs in bowel exposed to radiation.**\n\n**A. גברים לאחר הקרנה מקומית לממאירות ערמונית.** Curative radiation for localized prostate cancer is a colorectal cancer risk factor specific to men, and it is the only exposure offered here that marks a higher-risk group.\n**B. נשים עם מחלת לב איסכמית תחת טיפול קבוע ב-ASPIRIN.** Regular aspirin use appears to confer a significant reduction in colorectal cancer risk, with a relative risk of 0.56 to 0.68. This group would be the answer if the question asked who is at reduced risk.\n**C. גברים עם מחלת ריאות חסימתית כרונית לא מאוזנת.** Chronic lung disease may affect survival after cancer develops. It is not the specific colorectal cancer risk associated with pelvic irradiation.\n**D. נשים לאחר ניתוחים קיסריים חוזרים.** Prior pelvic surgery alone does not carry the radiation exposure that distinguishes the men treated for prostate cancer.\n\nTrap: The risk depends on which bowel segments lay in the radiation field, and a history of pelvic surgery tells you nothing about that exposure.\n\nReference · Hazzard 8e, p. 1438; Hazzard 8e, p. 701; Harrison 22e, p. 2255.",
+    "explanation": "**Pelvic radiotherapy for localized prostate cancer increases later colorectal cancer risk. The excess occurs in bowel exposed to radiation.**\n\n**A. גברים לאחר הקרנה מקומית לממאירות ערמונית.** Curative radiation for localized prostate cancer is a colorectal cancer risk factor specific to men, and it is the only exposure offered here that marks a higher-risk group.\n**B. נשים עם מחלת לב איסכמית תחת טיפול קבוע ב-ASPIRIN.** Aspirin has side effects, but bowel cancer is not one of them. With regular use the risk appears lower: relative risk 0.56 to 0.68.\n**C. גברים עם מחלת ריאות חסימתית כרונית לא מאוזנת.** Chronic lung disease hints at years of smoking, and tobacco does stand on the list of risk factors. But the question names his lung disease, and that is not on the list.\n**D. נשים לאחר ניתוחים קיסריים חוזרים.** Prior pelvic surgery alone does not carry the radiation exposure that distinguishes the men treated for prostate cancer.\n\nTrap: It is tempting to look for the sickest patient. Look for the exposure instead: only these men had radiation that passed through the bowel.\n\nReference · Hazzard 8e, p. 1438; Harrison 22e, pp. 653, 655.",
     "ref": "Hazzard 8e · p. 1438",
     "images": [],
     "topic": 26,
@@ -230643,14 +230643,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". נשים עם מחלת לב איסכמית תחת טיפול קבוע ב-ASPIRIN.** Regular aspirin use appears to confer a significant reduction in colorectal cancer risk, with a relative risk of 0.56 to 0.68. This group would be the answer if the question asked who is at reduced risk."
+          "body": ". נשים עם מחלת לב איסכמית תחת טיפול קבוע ב-ASPIRIN.** Aspirin has side effects, but bowel cancer is not one of them. With regular use the risk appears lower: relative risk 0.56 to 0.68."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". גברים עם מחלת ריאות חסימתית כרונית לא מאוזנת.** Chronic lung disease may affect survival after cancer develops. It is not the specific colorectal cancer risk associated with pelvic irradiation."
+          "body": ". גברים עם מחלת ריאות חסימתית כרונית לא מאוזנת.** Chronic lung disease hints at years of smoking, and tobacco does stand on the list of risk factors. But the question names his lung disease, and that is not on the list."
         }
       ],
       [
@@ -230686,7 +230686,7 @@
         ]
       },
       {
-        "text": "\nTrap: The risk depends on which bowel segments lay in the radiation field, and a history of pelvic surgery tells you nothing about that exposure.\n\nReference · Hazzard 8e, p. 1438; Hazzard 8e, p. 701; Harrison 22e, p. 2255."
+        "text": "\nTrap: It is tempting to look for the sickest patient. Look for the exposure instead: only these men had radiation that passed through the bowel.\n\nReference · Hazzard 8e, p. 1438; Harrison 22e, pp. 653, 655."
       }
     ]
   },
@@ -265993,7 +265993,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Add bevacizumab to fluorouracil-based chemotherapy. His Kras mutation rules out antibodies against the epidermal growth factor receptor.**\n\n**A. Add cetuximab.** This antibody targets the receptor whose treatment benefit is lost with his mutation.\n**B. Add regorafenib.** This drug was studied after progression on previous treatment, whereas he is starting therapy.\n**C. Add bevacizumab.** It can improve the effect of fluorouracil combined with irinotecan or oxaliplatin even in older adults.\n**D. Add pembrolizumab.** First-line checkpoint therapy fits deficient mismatch repair or high microsatellite instability, neither of which is shown.\n\nTrap: A Kras mutation at codon 12 or 13 rules out cetuximab rather than identifying a target for it.\n\nReference · Hazzard 8e, p. 1444.",
+    "explanation": "**Add bevacizumab to fluorouracil-based chemotherapy. His Kras mutation rules out antibodies against the epidermal growth factor receptor.**\n\n**A. Add cetuximab.** This antibody targets the receptor whose treatment benefit is lost with his mutation.\n**B. Add regorafenib.** This drug was studied after progression on previous treatment, whereas he is starting therapy.\n**C. Add bevacizumab.** It can improve the effect of fluorouracil combined with irinotecan or oxaliplatin even in older adults. A recent bleed or operation, or an earlier infarction or stroke, would speak against it.\n**D. Add pembrolizumab.** First-line checkpoint therapy fits deficient mismatch repair or high microsatellite instability, neither of which is shown.\n\nTrap: A Kras mutation at codon 12 or 13 rules out cetuximab rather than identifying a target for it.\n\nReference · Hazzard 8e, p. 1444; Harrison 22e, p. 560.",
     "ref": "Hazzard 8e, p. 1444",
     "images": [],
     "topic": 26,
@@ -266022,7 +266022,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add bevacizumab.** It can improve the effect of fluorouracil combined with irinotecan or oxaliplatin even in older adults."
+          "body": ". Add bevacizumab.** It can improve the effect of fluorouracil combined with irinotecan or oxaliplatin even in older adults. A recent bleed or operation, or an earlier infarction or stroke, would speak against it."
         }
       ],
       [
@@ -266058,7 +266058,7 @@
         ]
       },
       {
-        "text": "\nTrap: A Kras mutation at codon 12 or 13 rules out cetuximab rather than identifying a target for it.\n\nReference · Hazzard 8e, p. 1444."
+        "text": "\nTrap: A Kras mutation at codon 12 or 13 rules out cetuximab rather than identifying a target for it.\n\nReference · Hazzard 8e, p. 1444; Harrison 22e, p. 560."
       }
     ],
     "sourceChecked": {
@@ -645658,7 +645658,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Recommend postoperative chemoradiation because lymph nodes contain rectal cancer and she had no preoperative treatment.**\n\n**A. Fluorouracil and leucovorin chemotherapy.** Chemotherapy alone omits the radiation that reduces local recurrence in node-positive rectal disease.\n**B. Surveillance with colonoscopy and tumor markers.** Follow-up detects recurrence but does not replace indicated treatment after this node-positive resection.\n**C. Oxaliplatin added to fluorouracil and leucovorin.** Intensifying systemic treatment still leaves out the local radiation component she needs.\n**D. Radiation therapy combined with chemotherapy.** Her age alone should not prevent referral for combined treatment after recovery from surgery.\n\nTrap: Surveillance alone overlooks nodal spread even though the tumor has not penetrated the muscle wall.\n\nReference · Hazzard 8e, Ch. 92, pp. 1440–1442.",
+    "explanation": "**Recommend postoperative chemoradiation because lymph nodes contain rectal cancer and she had no preoperative treatment.**\n\n**A. Fluorouracil and leucovorin chemotherapy.** Chemotherapy alone omits the radiation that reduces local recurrence in node-positive rectal disease.\n**B. Surveillance with colonoscopy and tumor markers.** Follow-up detects recurrence but does not replace indicated treatment after this node-positive resection.\n**C. Oxaliplatin added to fluorouracil and leucovorin.** By the exam's book, a stronger drug treatment still leaves out the radiation that lowers local recurrence.\n**D. Radiation therapy combined with chemotherapy.** Her age alone should not prevent referral for combined treatment after recovery from surgery.\n\nTrap: Surveillance alone overlooks nodal spread even though the tumor has not penetrated the muscle wall.\n\nCurrent practice: For stage 3 rectal cancer without treatment before surgery, NICE offers chemotherapy alone: capecitabine with oxaliplatin for 3 months, or FOLFOX, or a single fluoropyrimidine (NICE NG151, 2025).\n\nReference · Hazzard 8e, Ch. 92, pp. 1440–1442. NICE colorectal cancer guideline NG151, recommendation 1.3.15.",
     "ref": "Hazzard 8e, Ch. 92, pp. 1440–1442",
     "images": [],
     "topic": 26,
@@ -645691,7 +645691,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oxaliplatin added to fluorouracil and leucovorin.** Intensifying systemic treatment still leaves out the local radiation component she needs."
+          "body": ". Oxaliplatin added to fluorouracil and leucovorin.** By the exam's book, a stronger drug treatment still leaves out the radiation that lowers local recurrence."
         }
       ],
       [
@@ -645727,7 +645727,7 @@
         ]
       },
       {
-        "text": "\nTrap: Surveillance alone overlooks nodal spread even though the tumor has not penetrated the muscle wall.\n\nReference · Hazzard 8e, Ch. 92, pp. 1440–1442."
+        "text": "\nTrap: Surveillance alone overlooks nodal spread even though the tumor has not penetrated the muscle wall.\n\nCurrent practice: For stage 3 rectal cancer without treatment before surgery, NICE offers chemotherapy alone: capecitabine with oxaliplatin for 3 months, or FOLFOX, or a single fluoropyrimidine (NICE NG151, 2025).\n\nReference · Hazzard 8e, Ch. 92, pp. 1440–1442. NICE colorectal cancer guideline NG151, recommendation 1.3.15."
       }
     ]
   },
@@ -645836,7 +645836,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**If chemotherapy is pursued for palliation, single-agent capecitabine fits his limited function better than combination treatment.**\n\n**A. Oral capecitabine as a single agent.** A single oral drug can palliate metastatic esophageal cancer while avoiding the burden of combination therapy.\n**B. Weekly docetaxel with infusional fluorouracil.** Combination treatment carries a greater burden for someone who already needs help dressing.\n**C. Chemoradiotherapy followed by esophagectomy.** This curative strategy is for selected resectable tumors without the extensive distant spread present here.\n**D. Definitive chemoradiotherapy to the esophagus.** Definitive local therapy would not treat the multiple metastases in his liver.\n\nTrap: Weekly docetaxel with fluorouracil has been studied after age 70, but age alone does not establish fitness for combination therapy.\n\nReference · Hazzard 8e, Ch. 92, pp. 1449–1450.",
+    "explanation": "**If chemotherapy is pursued for palliation, single-agent capecitabine fits his limited function better than combination treatment.**\n\n**A. Oral capecitabine as a single agent.** A single oral drug can palliate metastatic esophageal cancer and spares him the burden of a combination. He can still swallow tablets. If the tumor blocked his swallowing, a stent could open the way.\n**B. Weekly docetaxel with infusional fluorouracil.** Combination treatment carries a greater burden for someone who already needs help dressing.\n**C. Chemoradiotherapy followed by esophagectomy.** This curative strategy is for selected resectable tumors without the extensive distant spread present here.\n**D. Definitive chemoradiotherapy to the esophagus.** Definitive local therapy would not treat the multiple metastases in his liver.\n\nTrap: Weekly docetaxel with fluorouracil has been studied after age 70, but age alone does not establish fitness for combination therapy.\n\nReference · Hazzard 8e, Ch. 92, pp. 1449–1450; Harrison 22e, p. 645.",
     "ref": "Hazzard 8e, Ch. 92, pp. 1449–1450",
     "images": [],
     "topic": 26,
@@ -645856,7 +645856,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral capecitabine as a single agent.** A single oral drug can palliate metastatic esophageal cancer while avoiding the burden of combination therapy."
+          "body": ". Oral capecitabine as a single agent.** A single oral drug can palliate metastatic esophageal cancer and spares him the burden of a combination. He can still swallow tablets. If the tumor blocked his swallowing, a stent could open the way."
         }
       ],
       [
@@ -645906,7 +645906,7 @@
         ]
       },
       {
-        "text": "\nTrap: Weekly docetaxel with fluorouracil has been studied after age 70, but age alone does not establish fitness for combination therapy.\n\nReference · Hazzard 8e, Ch. 92, pp. 1449–1450."
+        "text": "\nTrap: Weekly docetaxel with fluorouracil has been studied after age 70, but age alone does not establish fitness for combination therapy.\n\nReference · Hazzard 8e, Ch. 92, pp. 1449–1450; Harrison 22e, p. 645."
       }
     ],
     "content_changed": true
@@ -746035,7 +746035,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Among these drugs, favor lenvatinib. Sorafenib appears to cause more hand-foot symptoms in older adults and could make walking even harder for him.**\n\n**A. Sorafenib.** There is a survival benefit in inoperable disease with preserved liver function. His painful soles make the risk of hand-foot syndrome particularly important.\n**B. Lenvatinib.** Survival in trial participants aged 65 or older was similar to that in younger adults. Watch his blood pressure because hypertension was more frequent with this drug.\n**C. Regorafenib.** This is a second-line agent for people in whom sorafenib is no longer effective. He has not yet received any anticancer drug.\n**D. Nivolumab.** The evidence for this drug alone involved people already treated with sorafenib. He has yet to start systemic therapy.\n\nTrap: Sorafenib may worsen his foot pain. If hypertension were the main concern, the balance between these drugs could change.\n\nReference · Hazzard 8e, Ch. 92, pp. 1448–1449.",
+    "explanation": "**Among these drugs, favor lenvatinib. Sorafenib appears to cause more hand-foot symptoms in older adults and could make walking even harder for him.**\n\n**A. Sorafenib.** There is a survival benefit in inoperable disease with preserved liver function. His painful soles make the risk of hand-foot syndrome particularly important.\n**B. Lenvatinib.** Survival in trial participants aged 65 or older was similar to that in younger adults. Watch his blood pressure because hypertension was more frequent with this drug.\n**C. Regorafenib.** This is a second-line agent for people in whom sorafenib is no longer effective. He has not yet received any anticancer drug.\n**D. Nivolumab.** The evidence for this drug alone involved people already treated with sorafenib. He has yet to start systemic therapy.\n\nTrap: Sorafenib may worsen his foot pain. If hypertension were the main concern, the balance between these drugs could change.\n\nCurrent practice: A combination with immunotherapy comes first: atezolizumab with bevacizumab, or durvalumab with tremelimumab. Sorafenib or lenvatinib is for patients who cannot have immunotherapy (Harrison, 2025).\n\nReference · Hazzard 8e, Ch. 92, pp. 1448–1449; Harrison 22e, p. 664.",
     "ref": "Hazzard 8e, Ch. 92, pp. 1448–1449",
     "images": [],
     "topic": 26,
@@ -746104,7 +746104,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sorafenib may worsen his foot pain. If hypertension were the main concern, the balance between these drugs could change.\n\nReference · Hazzard 8e, Ch. 92, pp. 1448–1449."
+        "text": "\nTrap: Sorafenib may worsen his foot pain. If hypertension were the main concern, the balance between these drugs could change.\n\nCurrent practice: A combination with immunotherapy comes first: atezolizumab with bevacizumab, or durvalumab with tremelimumab. Sorafenib or lenvatinib is for patients who cannot have immunotherapy (Harrison, 2025).\n\nReference · Hazzard 8e, Ch. 92, pp. 1448–1449; Harrison 22e, p. 664."
       }
     ]
   },
@@ -746763,7 +746763,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Add trastuzumab to chemotherapy. The tumor overexpresses human epidermal growth factor receptor 2 (HER2), identifying a target for treatment.**\n\n**A. Chemotherapy with trastuzumab.** Adding the antibody increased median survival from 11.1 to 13.8 months in the trial.\n**B. Single-agent chemotherapy.** Less intensive treatment may suit a frail patient, but age alone does not establish frailty.\n**C. Platinum-based combination chemotherapy.** A fit older patient may tolerate a platinum combination, but this plan omits targeted therapy. Dose platinum carefully because renal clearance declines with age.\n**D. Chemotherapy with ramucirumab.** Pairing this antibody with paclitaxel fits progression after platinum and fluoropyrimidine therapy. She has not yet started treatment.\n\nTrap: Before selecting single-agent therapy solely on age, assess function and goals. She manages independently and wants active treatment.\n\nReference · Hazzard 8e, Ch. 92, pp. 1447–1448.",
+    "explanation": "**Add trastuzumab to chemotherapy. The tumor overexpresses human epidermal growth factor receptor 2 (HER2), identifying a target for treatment.**\n\n**A. Chemotherapy with trastuzumab.** Adding the antibody increased median survival from 11.1 to 13.8 months in the trial. It can weaken the heart: measure her ejection fraction before the first dose and every 3 months.\n**B. Single-agent chemotherapy.** Less intensive treatment may suit a frail patient, but age alone does not establish frailty.\n**C. Platinum-based combination chemotherapy.** A fit older patient may tolerate a platinum combination, but this plan omits targeted therapy. Dose platinum carefully because renal clearance declines with age.\n**D. Chemotherapy with ramucirumab.** Pairing this antibody with paclitaxel fits progression after platinum and fluoropyrimidine therapy. She has not yet started treatment.\n\nTrap: Before selecting single-agent therapy solely on age, assess function and goals. She manages independently and wants active treatment.\n\nReference · Hazzard 8e, Ch. 92, pp. 1447–1448. Herceptin prescribing information, section 5.",
     "ref": "Hazzard 8e, Ch. 92, pp. 1447–1448",
     "images": [],
     "topic": 26,
@@ -746782,7 +746782,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chemotherapy with trastuzumab.** Adding the antibody increased median survival from 11.1 to 13.8 months in the trial."
+          "body": ". Chemotherapy with trastuzumab.** Adding the antibody increased median survival from 11.1 to 13.8 months in the trial. It can weaken the heart: measure her ejection fraction before the first dose and every 3 months."
         }
       ],
       [
@@ -746832,7 +746832,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before selecting single-agent therapy solely on age, assess function and goals. She manages independently and wants active treatment.\n\nReference · Hazzard 8e, Ch. 92, pp. 1447–1448."
+        "text": "\nTrap: Before selecting single-agent therapy solely on age, assess function and goals. She manages independently and wants active treatment.\n\nReference · Hazzard 8e, Ch. 92, pp. 1447–1448. Herceptin prescribing information, section 5."
       }
     ]
   },
@@ -748620,7 +748620,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain tissue before assigning an incurable prognosis because a pancreatic mass can be misclassified in an older adult.**\n\n**A. Referral to hospice alone.** A frail patient who is open to treatment still deserves an accurate diagnosis.\n**B. Reduced-dose gemcitabine.** Systemic chemotherapy requires an established diagnosis and an assessment of treatment tolerance.\n**C. Repeat imaging in three months.** Waiting would delay diagnosis of a lesion that has not yet been identified.\n**D. Endoscopic ultrasound-guided biopsy.** The biopsy can establish the diagnosis and help determine whether treatment could benefit her.\n\nTrap: Referral to hospice alone assumes an incurable cancer before tissue has established what the pancreatic mass is.\n\nReference · Hazzard 8e, Ch. 92, p. 1445.",
+    "explanation": "**Obtain tissue before assigning an incurable prognosis because a pancreatic mass can be misclassified in an older adult.**\n\n**A. Referral to hospice alone.** A frail patient who is open to treatment still deserves an accurate diagnosis.\n**B. Reduced-dose gemcitabine.** Systemic chemotherapy requires an established diagnosis and an assessment of treatment tolerance.\n**C. Repeat imaging in three months.** Waiting would delay diagnosis of a lesion that has not yet been identified.\n**D. Endoscopic ultrasound-guided biopsy.** A mass in the pancreas is sometimes a lymphoma or the spread of a kidney or breast cancer. Only tissue shows what it is, and whether treatment could help her.\n\nTrap: Referral to hospice alone assumes an incurable cancer before tissue has established what the pancreatic mass is.\n\nReference · Hazzard 8e, Ch. 92, p. 1445; Harrison 22e, p. 672.",
     "ref": "Hazzard 8e, Ch. 92, p. 1445",
     "images": [],
     "topic": 26,
@@ -748663,7 +748663,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Endoscopic ultrasound-guided biopsy.** The biopsy can establish the diagnosis and help determine whether treatment could benefit her."
+          "body": ". Endoscopic ultrasound-guided biopsy.** A mass in the pancreas is sometimes a lymphoma or the spread of a kidney or breast cancer. Only tissue shows what it is, and whether treatment could help her."
         }
       ]
     ],
@@ -748692,7 +748692,7 @@
         ]
       },
       {
-        "text": "\nTrap: Referral to hospice alone assumes an incurable cancer before tissue has established what the pancreatic mass is.\n\nReference · Hazzard 8e, Ch. 92, p. 1445."
+        "text": "\nTrap: Referral to hospice alone assumes an incurable cancer before tissue has established what the pancreatic mass is.\n\nReference · Hazzard 8e, Ch. 92, p. 1445; Harrison 22e, p. 672."
       }
     ],
     "content_changed": true,
@@ -776713,7 +776713,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Offer local ablation for this small solitary liver tumor because frailty raises the risk of surgery.**\n\n**A. Liver resection.** An abnormal G8 frailty screen independently predicted postoperative complications in older adults. Resection would suit a fit patient whose geriatric assessment supports surgery.\n**B. Local tumor ablation.** A local treatment can still aim for cure while avoiding surgical resection.\n**C. Sorafenib.** The tumor remains confined to the liver and is amenable to a local procedure.\n**D. Supportive care alone.** Frailty should influence the choice of treatment without ruling out a potentially curative approach.\n\nTrap: Liver resection remains possible with preserved liver function, but his abnormal geriatric screen predicts postoperative complications.\n\nReference · Hazzard 8e, Ch. 92, p. 1448.",
+    "explanation": "**Offer local ablation for this small solitary liver tumor because frailty raises the risk of surgery.**\n\n**A. Liver resection.** An abnormal G8 frailty screen independently predicted postoperative complications in older adults. Resection would suit a fit patient with Child-Pugh A and no portal hypertension.\n**B. Local tumor ablation.** A local treatment can still aim for cure while avoiding surgical resection.\n**C. Sorafenib.** The tumor remains confined to the liver and is amenable to a local procedure.\n**D. Supportive care alone.** Frailty should influence the choice of treatment without ruling out a potentially curative approach.\n\nTrap: Liver resection remains possible with preserved liver function, but his abnormal geriatric screen predicts postoperative complications.\n\nReference · Hazzard 8e, Ch. 92, p. 1448; Harrison 22e, p. 664.",
     "ref": "Hazzard 8e, Ch. 92, p. 1448",
     "images": [],
     "topic": 26,
@@ -776732,7 +776732,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Liver resection.** An abnormal G8 frailty screen independently predicted postoperative complications in older adults. Resection would suit a fit patient whose geriatric assessment supports surgery."
+          "body": ". Liver resection.** An abnormal G8 frailty screen independently predicted postoperative complications in older adults. Resection would suit a fit patient with Child-Pugh A and no portal hypertension."
         }
       ],
       [
@@ -776782,7 +776782,7 @@
         ]
       },
       {
-        "text": "\nTrap: Liver resection remains possible with preserved liver function, but his abnormal geriatric screen predicts postoperative complications.\n\nReference · Hazzard 8e, Ch. 92, p. 1448."
+        "text": "\nTrap: Liver resection remains possible with preserved liver function, but his abnormal geriatric screen predicts postoperative complications.\n\nReference · Hazzard 8e, Ch. 92, p. 1448; Harrison 22e, p. 664."
       }
     ]
   },

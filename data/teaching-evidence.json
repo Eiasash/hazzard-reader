@@ -44930,18 +44930,6 @@
       "firstSix": "Similarly transarterial chemoembolization increased survival at",
       "sha256": "97743423e4ab129b4e9f07736d70178fae01a99bb6a10cc22cd7d1cacc6d96d1"
     },
-    "question/mcq-20e54ddaf7f4529fefdbae47/option/0@6d508914d3e8bc97611263fc24b6414398fe5b3c788841fe7bdfa82635ecc6ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1448",
-      "firstSix": "Surgery and chemoembolization in the geriatric",
-      "sha256": "311de02ba6ff0f413cce6c5949373bc46fa625759f8cc2876972bd5f595770ec"
-    },
-    "question/mcq-20e54ddaf7f4529fefdbae47/option/0@fc6e9eb32001946637e59663b98c8a08859c0fda5999b4ca8dadfeffddcb5042": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1448",
-      "firstSix": "Surgery and chemoembolization in the geriatric",
-      "sha256": "311de02ba6ff0f413cce6c5949373bc46fa625759f8cc2876972bd5f595770ec"
-    },
     "question/mcq-20e54ddaf7f4529fefdbae47/option/1@b2cba54c34f656daab6d2f4004b812106f1aa5477c986006afd21864637f2040": {
       "source": "Hazzard 8e",
       "locator": "p. 1448",
@@ -48411,12 +48399,6 @@
       "sha256": "d1298c40ce0b11e80d1341f5be3deda948f5607441fc3f01be8859a19bf6646b"
     },
     "question/mcq-238b03b09b10d79ebd87db86/option/0@68a07705a582dee8ee4b81358c4ff54d7e7a78c728bbddbcfdee205e5c245da2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1448",
-      "firstSix": "One measure of frailty G8 was",
-      "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0"
-    },
-    "question/mcq-238b03b09b10d79ebd87db86/option/0@8f1cd63af7a640dedf3a530a9c8e92e4c9f160e04d45822860f88e4795a5a9b9": {
       "source": "Hazzard 8e",
       "locator": "p. 1448",
       "firstSix": "One measure of frailty G8 was",
@@ -62067,12 +62049,6 @@
       "locator": "p. 1442",
       "firstSix": "Postoperative surveillance localized CRC There is",
       "sha256": "6e9dad50224f17d8c149ba574cd76764400a177e3eaa2ff16c98f9a20219e309"
-    },
-    "question/mcq-307c43903329f4f7aa8f8adf/option/2@ed1843ea5b2e10a6ae7d308c3d4c0ee07e66017cbf4d2f5489a9fe02d0257d1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1442",
-      "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
-      "sha256": "7e593a39b0c6e57017468bc36a62f307b35aeb0df24d4525fffb803cc581b52f"
     },
     "question/mcq-307c43903329f4f7aa8f8adf/option/3@5156a88715bcd5e4d75e48c56ce6d435b33d97258767a5ad8297e7aaa9c4ed2f": {
       "source": "Hazzard 8e",
@@ -153857,12 +153833,6 @@
       "firstSix": "Thus a disproportionate number of older",
       "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c"
     },
-    "question/mcq-83010c78f9703e8d636b79f7/option/3@60b5927349229412686cce1c3cc2801d9a929bcc64fb2e06cdf5c9c23db930fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "Thus a disproportionate number of older",
-      "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c"
-    },
     "question/mcq-83010c78f9703e8d636b79f7/trap@46b49586900acc47b64eec278e816148f77a169867b675b6163be5098c57595d": {
       "source": "Hazzard 8e",
       "locator": "p. 1445",
@@ -187578,12 +187548,6 @@
       "firstSix": "Treatment Advanced Esophageal Cancer Single agents",
       "sha256": "98cb4bd610f695779b972cbb18bd4b525298183bb86708f8a45d8dd5b0d7fa04"
     },
-    "question/mcq-a16544bf760410b57422e1a9/option/0@d93d0829d21ca67c11863108e0eff2c6913f9c698da8272f6fd7b85e0faa5eef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1450",
-      "firstSix": "Treatment Advanced Esophageal Cancer Single agents",
-      "sha256": "98cb4bd610f695779b972cbb18bd4b525298183bb86708f8a45d8dd5b0d7fa04"
-    },
     "question/mcq-a16544bf760410b57422e1a9/option/1@0d61f03f7d6fb6eb8f4edee8a7066478e3f3e7d5c3e9980544f661c4496ae1dd": {
       "source": "Hazzard 8e",
       "locator": "p. 1450",
@@ -208826,18 +208790,6 @@
       "locator": "p. 1441",
       "firstSix": "The analysis established similar 5-year overall",
       "sha256": "9c3e70af94e66532b005dc0c17e80b5290b10f099044bec05f7c0a967005c8a9"
-    },
-    "question/mcq-b5b4c869758c63dd0712bd5a/trap@145bf182be362a292b0c9977eae204b047384943cb7384edb030946e785a404d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1441",
-      "firstSix": "Many oncologists recommend continuing 6-month IV-based",
-      "sha256": "10219a0b23b13c182718227aa51ef0a21d56d67da7c09d1f2e213edc171d8f58"
-    },
-    "question/mcq-b5b4c869758c63dd0712bd5a/trap@1bae3a6466a04385d099754cb4c7902708a13880be54563a4eea1c35f9176856": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1441",
-      "firstSix": "Many oncologists recommend continuing 6-month IV-based",
-      "sha256": "10219a0b23b13c182718227aa51ef0a21d56d67da7c09d1f2e213edc171d8f58"
     },
     "question/mcq-b5b99a3479fad89725e0ec1e/opening@15214d76074b87feeea4df8188b6881c8a0370fbd0647f2eeec32efdf1467fde": {
       "source": "Hazzard 8e",
@@ -257964,41 +257916,11 @@
       "sha256": "b8ce4d5219ae9187695c7850a162d414f503158fdc8111836a7b46e5cbe4da95",
       "source": "Hazzard 8e"
     },
-    "question/mcq-e43d0fa9a584161a9b6e8a68/option/1@0cc7d8f8cde6c810816473413fd6c2df0ad8dd7a37cb8d60c9da7dedf467fabb": {
-      "firstSix": "Of these aspirin has been the",
-      "locator": "p. 1438",
-      "sha256": "4e4e47174335bb850103699756da89b8cb2354a1367dd77bb13ca72ebaaafb20",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e43d0fa9a584161a9b6e8a68/option/1@4a716eb44228d43689c00a3058e38e0fe6ab639cca1452ed71f2976c99b27a49": {
-      "firstSix": "Of these aspirin has been the",
-      "locator": "p. 1438",
-      "sha256": "4e4e47174335bb850103699756da89b8cb2354a1367dd77bb13ca72ebaaafb20",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e43d0fa9a584161a9b6e8a68/option/2@7966787e4d459d4cb45a131a347d21f92f23bd093f714ba5fc46321bca72109c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2255",
-      "firstSix": "Smokers with COPD are at high",
-      "sha256": "827d6783400b15d1b3fbe5e31fe5f11380c77f572ab9584124cbc6f6bb4cfffa"
-    },
-    "question/mcq-e43d0fa9a584161a9b6e8a68/option/2@c6c59eb30f66af4df112f96fb03e9552d9ebaa7bff3923e4fb32db22c6ef21ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1438",
-      "firstSix": "In one study of 29 733",
-      "sha256": "eac94ce7b287b564263a34bfa56d679ea4bede95c39996ea49c0eaff662ee7d1"
-    },
     "question/mcq-e43d0fa9a584161a9b6e8a68/option/3@7171fc42687547774dcad13c751bc1519a7e843c320a736c30b4fa7bbb840751": {
       "source": "Hazzard 8e",
       "locator": "p. 1438",
       "firstSix": "There is one risk factor specific",
       "sha256": "b8ce4d5219ae9187695c7850a162d414f503158fdc8111836a7b46e5cbe4da95"
-    },
-    "question/mcq-e43d0fa9a584161a9b6e8a68/trap@1f58454c30f8c425784371891c41ad46c7c49617c97e8c978741c25305a23823": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1438",
-      "firstSix": "These men have a 70 increased",
-      "sha256": "2f7911a33a70f960585fb7d72ce5c41326fdfe2ba4e582e6f5dbbcab71fc5dc6"
     },
     "question/mcq-e445579e30c9966d2042ad19/opening@8d43a3abbbd238673a7497930c12781c5fff405d8a0c37a7c85d5573c99dd348": {
       "source": "Hazzard 8e",
@@ -281914,18 +281836,6 @@
       "locator": "p. 1446",
       "firstSix": "For pain management celiac plexus neurolysis",
       "sha256": "02aba6c37e3202f63e8a16568f04a9d52e8c22816cbaf59f5a6af0a3e2d135de"
-    },
-    "question/mcq-f9a24fcda06002dc5dd9baca/option/0@5bcfb1125d7e42a137abdf65fef1af0a585c75226d94eef272a6d98273ce7367": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "Ample evidence suggests that surgical resection",
-      "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
-    },
-    "question/mcq-f9a24fcda06002dc5dd9baca/option/0@d426866454aaeb37c69075f25a3f2400a4376222fd93b9b86fe860387e5501c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "However the probability of 5-year survival",
-      "sha256": "76a77efee182bd556d4a5ed4aa767935e1248a2366203b003e74f53314e19cc0"
     },
     "question/mcq-f9a24fcda06002dc5dd9baca/option/1@933ef79792e511f651286a094fbbc41eea3e257eec3f9984421b2cf549588466": {
       "source": "Hazzard 8e",
@@ -401351,24 +401261,6 @@
       "firstSix": "Nearly onethird of cases diagnosed occur",
       "sha256": "8167b9703e7e6b5fe0e7dd857923fc027bc654b19f60f688836f5da91590ca4a"
     },
-    "study/92s/row/d29ee9a0592f4171bdd2@27ed4f54f00372c8e928803c91ba2b87ae7e46f7f002a9adfee70abd537dd51f": {
-      "firstSix": "The US Preventive Services Task Force",
-      "locator": "p. 1439",
-      "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
-      "source": "Hazzard 8e"
-    },
-    "study/92s/row/d29ee9a0592f4171bdd2@59c08e6adacfe93eccc2a7eb71aa155e548164b3dec73f46bc81632521cadbef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1440",
-      "firstSix": "It may be reasonable to discontinue",
-      "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
-    },
-    "study/92s/row/d29ee9a0592f4171bdd2@a64cbbd851522e3ef20e9197d2a1949aa79ca2526d7e38bb40861809f8c8a227": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1440",
-      "firstSix": "It may be reasonable to discontinue",
-      "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
-    },
     "study/92s/row/e2d813e7e67f58b5ce38@c335b4e7bfa9f747c249ed4dcb32944fef118dc26e748cb62c5a2c61eb16735b": {
       "source": "Hazzard 8e",
       "locator": "p. 1440",
@@ -401789,12 +401681,6 @@
       "locator": "p. 1447",
       "firstSix": "Further FLOT was associated with increased",
       "sha256": "5cdea8ada933f6ded1847f524eec882fa339c7b306a5d3875e7a5f800b0a4c21"
-    },
-    "study/92s/sentence/b2c5793a42980a16d646@b2c5793a42980a16d6464ca825e43fe0dbc396fd057a943a5ac1d30b443a83cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1445",
-      "firstSix": "Thus a disproportionate number of older",
-      "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c"
     },
     "study/92s/sentence/b4554901d97ac6b026d8@b4554901d97ac6b026d8348cba76f0a731fb11abe17b579180b314e0759d2f35": {
       "source": "Hazzard 8e",
@@ -508485,12 +508371,6 @@
       "firstSix": "Treatment Advanced Esophageal Cancer Single agents",
       "sha256": "98cb4bd610f695779b972cbb18bd4b525298183bb86708f8a45d8dd5b0d7fa04"
     },
-    "study/92s/sentence/6ebf529740518669351b@6ebf529740518669351b3097263565b3b37d95a5235504275a13d5ca84d03c92": {
-      "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html",
-      "locator": "section: Guidance statement",
-      "firstSix": "AASLD advises against the use of",
-      "sha256": "99c3a6a6b53695636bfd92730812e8a5296093d05b772ca633272b9b58cf4437"
-    },
     "study/92s/sentence/1c5e7caa71d9696ceba7@1c5e7caa71d9696ceba76faf611c47fa3d9d5cc4a0995fc3bd6ea966d107d1df": {
       "source": "Hazzard 8e",
       "locator": "p. 1448",
@@ -509067,12 +508947,6 @@
         }
       ]
     },
-    "study/92s/sentence/603411a84bca518a0ca3@603411a84bca518a0ca38206a6c9227437b541c2c646bf9d383259cb9e3501c3": {
-      "source": "Harrison 22e",
-      "locator": "p. 663",
-      "firstSix": "Adjuvant therapy with atezolizumab plus bevacizumab",
-      "sha256": "addfefc7e88f674791ed1f0bb0be2aa1779040069e302dafca6e72af459d0702"
-    },
     "study/92s/sentence/f7d221f7ed09a893525c@f7d221f7ed09a893525c06ddc331dfe9f7ab6cfcba74052bdbbd84a7553d23aa": {
       "source": "guidelines/PMC12803700-ASCO-geriatric-oncology-2023-fulltext.xml",
       "locator": "section: Abstract",
@@ -509497,20 +509371,6 @@
       "firstSix": "Extrapolating from subgroup and retrospective analyses",
       "sha256": "10bd578e48b22915c7d09d318fe0332e3382283c5e6b3d006ad202972f989329"
     },
-    "study/92s/row/69bd9d1982ec1ad2293c@d636c360b680e2e2e7c68d7a495534b9f32fe4533c2811de70b47c0b3e5c6738": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1440",
-      "firstSix": "However stage II cancers with high-risk",
-      "sha256": "185a322d4a7a07dac46d899ada262f1d94a71da960fb5b67af18b109aa7db55f",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 657",
-          "firstSix": "Patients with high-risk stage II and",
-          "sha256": "c75607607ed55ca103ba9a39d9df040fa4a62c7e2e4a10ead03efbc9da54c32a"
-        }
-      ]
-    },
     "study/92s/row/cd4322b8086ee7609b9a@75366c9ad8e399161b3cef204ffaf96f8818a8563ca31b10b90a000a98130c18": {
       "source": "Hazzard 8e",
       "locator": "p. 1441",
@@ -509542,20 +509402,6 @@
           "locator": "p. 644",
           "firstSix": "While the cytotoxic chemotherapy regimens used",
           "sha256": "74a99e92e98d128e66db4da876ce3c78cee31496cf8244859cbcccf584638e55"
-        }
-      ]
-    },
-    "study/92s/sentence/eed84f1a4428f006096f@eed84f1a4428f006096fdbcadcfdfc113bd7cd0cc4b543ca491514691906ab1a": {
-      "source": "Harrison 22e",
-      "locator": "p. 664",
-      "firstSix": "First-line therapy for advanced HCC includes",
-      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 664",
-          "firstSix": "In patients with contraindications for immunotherapies",
-          "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
         }
       ]
     },
@@ -510047,20 +509893,6 @@
       "firstSix": "Adjuvant therapy localized colon cancer Since",
       "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
     },
-    "study/92s/sentence/d70c53e459e7be04473d@d70c53e459e7be04473d50192d6e4eb3709e2e5109bb485bfd679de0ca168568": {
-      "source": "Harrison 22e",
-      "locator": "p. 658",
-      "firstSix": "The detection of metastases should not",
-      "sha256": "aeba1d02be99d3d9a069d9120899aaa38b51e4bc983a2b6c989f8fe17190b338",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1442",
-          "firstSix": "Advanced CRC Surgery advanced CRC Removal",
-          "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
-        }
-      ]
-    },
     "study/92s/sentence/7691e98404b7eb7e5ba3@7691e98404b7eb7e5ba3a8fa280b24fa0f2c68456af65efe45a4052d19a576f6": {
       "source": "Harrison 22e",
       "locator": "p. 649",
@@ -510144,12 +509976,6 @@
       "locator": "section: RECOMMENDATIONS",
       "firstSix": "Encorafenib plus cetuximab is recommended for",
       "sha256": "71f3c1adc3c3634c1191d74d4fc0375f0f4227fb070be21b6a46b9fd7eae562c"
-    },
-    "study/92s/row/69bd9d1982ec1ad2293c@e759e0e5367c53c64ac27d74b8bca370c781fd48066fd7cc7dd38d310c485885": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1440",
-      "firstSix": "A benefit for postoperative chemotherapy has",
-      "sha256": "ab12d0db9596c490ed1a3b0590f976334dfd4de7c72e72ae7226d58f8f4f0498"
     },
     "study/92s/row/a6a545a3caefb149ec50@d6bed21b6ea09da5e3734483ccf3ecdd8756caa9fc9d4e4fc413b295510d79f9": {
       "source": "Hazzard 8e",
@@ -594034,6 +593860,742 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "question/mcq-f1f0bd47bd20ae24a96a6fa3/current-practice@f9ec4074e4d6f56d0b9573d6ffef6dc85a1ffdc28819b6e4cb0ceb7ec30dbeda": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "First-line therapy for advanced HCC includes",
+      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "In patients with contraindications for immunotherapies",
+          "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
+        }
+      ]
+    },
+    "study/92s/sentence/d11b934edbcf96a1881b@d11b934edbcf96a1881bbb8dde1bf66a824b9c569e70c9f5b59c12fe400b597c": {
+      "source": "guidelines/NICE-NG85-pancreatic-cancer-recommendations.html",
+      "locator": "section: 1.7.1",
+      "firstSix": "Offer resectional surgery rather than preoperative",
+      "sha256": "cb86647c8262b6f7b80bdff0ceb1b579f84fe0ee0db400eeaaddaa7332b2f2d2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 674",
+          "firstSix": "A standard approach for resect able",
+          "sha256": "7a1457399d224c40fa497c0b95f9cc440bb3fd8ff293bbc985704eff4c87ed4c"
+        }
+      ]
+    },
+    "question/mcq-83010c78f9703e8d636b79f7/option/3@bfa8eff0f9a7971bf9e39227baf6dd5406ce34012e53a6ceeb7a89051df5ee4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 672",
+      "firstSix": "Occasionally metastases to the pancreas occur",
+      "sha256": "37027089412d1a920f1bff872ee1826ed04a773ac98d10c4ecb125e3cb73d1a6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Thus a disproportionate number of older",
+          "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c"
+        }
+      ]
+    },
+    "question/mcq-22606525c0561b696fa074df/option/2@8d1cea1faf3a2c772e49ca4c194b628af014e93d99d80d712b65b0630be2cf3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Bevacizumab has a number of side",
+      "sha256": "54bcb55473ed249de73db0d463bf7856fc5d3a6d2397fdf471483abdac470201",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1444",
+          "firstSix": "This risk increased further to 17.9",
+          "sha256": "f6766638ae587fcd586e5948f197d5c59cbee3b6f6b1c83f45954b3c1521b857"
+        }
+      ]
+    },
+    "study/92s/row/a037a6ec8c42c4f99618@a64cbbd851522e3ef20e9197d2a1949aa79ca2526d7e38bb40861809f8c8a227": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "It may be reasonable to discontinue",
+      "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
+    },
+    "question/mcq-a16544bf760410b57422e1a9/option/0@1dc4b3e4ee9aabd5d4292a21dfed90b521696df54c4d69d0419d87582c599b2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1450",
+      "firstSix": "Treatment Advanced Esophageal Cancer Single agents",
+      "sha256": "98cb4bd610f695779b972cbb18bd4b525298183bb86708f8a45d8dd5b0d7fa04"
+    },
+    "study/92s/sentence/bbc6f2a6bb8ae59b733c@bbc6f2a6bb8ae59b733c63a723b28d347cae6a142fc9994b920efcd60b064a3b": {
+      "source": "guidelines/PMC10663390-Singal-2023-AASLD-HCC-practice-guidance-fulltext.xml",
+      "locator": "section: First line",
+      "firstSix": "Carvedilol may be considered as an",
+      "sha256": "88862a87a6021c2dea10188b1ce145ae39e49a64c11cc016d422c2f227f24f09"
+    },
+    "study/92s/sentence/4d0efa41d1d3fade9db3@4d0efa41d1d3fade9db3818e964e3c52352299e9ad154a8cbd65d12cec568ae0": {
+      "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html",
+      "locator": "section: Guidance statement",
+      "firstSix": "AASLD advises against the use of",
+      "sha256": "99c3a6a6b53695636bfd92730812e8a5296093d05b772ca633272b9b58cf4437",
+      "also": [
+        {
+          "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "Neo adjuvant therapies should be considered",
+          "sha256": "607c3fc64647e163b35999d897352aa094287b157f13e605732bcdeb0e70fd34"
+        }
+      ]
+    },
+    "question/mcq-20e54ddaf7f4529fefdbae47/option/0@39b1a25f46904a35307aab62da444b09df845b1a7dd507040c9201e7c222cc70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "In a retrospective multicenter study by",
+      "sha256": "dd74305fbb22e573381bc1de6ede0d2250d9a4c5cc319f18a36ea67c6f61d2de"
+    },
+    "question/mcq-e43d0fa9a584161a9b6e8a68/option/1@533c4c44adbe119744d917fba0c73a3ffb89a4f6a655ad7b98fc44116bfb7f63": {
+      "source": "Harrison 22e",
+      "locator": "p. 655",
+      "firstSix": "However given the potential side effects",
+      "sha256": "c4bf525d8f2457b5d3dd2891f4e51a8d310ff781ce4d9a0588ce9803891cd506",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "Of these aspirin has been the",
+          "sha256": "4e4e47174335bb850103699756da89b8cb2354a1367dd77bb13ca72ebaaafb20"
+        }
+      ]
+    },
+    "study/92s/sentence/4bed3851a43d3cce9c7a@4bed3851a43d3cce9c7a17848c45cf1c01c584699becddc1602c7ddfca7b091a": {
+      "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.7 Dosage Modification For Renal Impairment",
+      "sha256": "0d98ed436761c69e7fab21ccbfce7e69a6b6a25335fec1b0f41a4e2de4de787f"
+    },
+    "study/92s/sentence/87df52ed589313502fbf@87df52ed589313502fbf7e58c72be3d22d066b1b5679cc8b4d66f74576cecd06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Thus a disproportionate number of older",
+      "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 674",
+          "firstSix": "If surgery is under consideration as",
+          "sha256": "4001410ef71d10a61c1fd8797d787d9f4384d0ba1e7e46d0a9a136eb131a9b71"
+        }
+      ]
+    },
+    "study/92s/sentence/3e384523410c83f9762a@3e384523410c83f9762ae6d5d556f3a4149d70df30acab045be079903353949a": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Bevacizumab has a number of side",
+      "sha256": "54bcb55473ed249de73db0d463bf7856fc5d3a6d2397fdf471483abdac470201",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Side effects of bevacizumab include hypertension",
+          "sha256": "9b9173f56d0ae75aa6f26fa0f5be89b219850ae314f2e1b6acec47ec4cab72e5"
+        }
+      ]
+    },
+    "study/92s/sentence/37bd0b54f6ea28f70cdf@37bd0b54f6ea28f70cdf5bdaba3237521536d7c6cf73367432d0d05d153e0bb7": {
+      "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Prior to initiating capecitabine test patients",
+      "sha256": "beca3a0363643603a1c7ef4dca0db0205798a04d45453b78da50ecc722dab65c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.11 8.1 8.3 5.1 Serious Adverse",
+          "sha256": "59a2f5c81b83e82cd7416f3c5f4a2727daeda74470a8f2a06bd0ea02b536e01a"
+        }
+      ]
+    },
+    "study/92s/sentence/4469164c01ef3c6da28f@4469164c01ef3c6da28f681054003a5170dbf445eea2d225e99ede940ac5fed6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "In a separate study at the",
+      "sha256": "624893864dceaadf39174dab92b3901335069d64d57ad23da4b90db6102c2c95"
+    },
+    "question/mcq-e43d0fa9a584161a9b6e8a68/option/2@e3b9212c8e0deb5ea4a88aca5a69fe16c86d593b2cb43827614c27a4e2931e58": {
+      "source": "Harrison 22e",
+      "locator": "p. 653",
+      "firstSix": "TABLE 86-1 Risk Factors for the",
+      "sha256": "5a84d82542d4b0ae9161362b143c191478f936f126e8aad3f9800bc0c75afeda"
+    },
+    "question/mcq-20e54ddaf7f4529fefdbae47/option/0@6bccbbb4ea75b1ec12fdf14e1284c712f8bd8b7f93687393f703d3b5d3597699": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Surgery and chemoembolization in the geriatric",
+      "sha256": "311de02ba6ff0f413cce6c5949373bc46fa625759f8cc2876972bd5f595770ec",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "Macrovascular invasion extrahepatic involvement and liver",
+          "sha256": "79da42340f140ca9f11ba774012571954e0cfe7192e9a8616dc7009057371fc3"
+        }
+      ]
+    },
+    "question/mcq-307c43903329f4f7aa8f8adf/option/2@783b9d5c90b8e1a39a3cfdb772f92cb2a5348197ae0b64b3a4b5d0cdab4ee697": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
+      "sha256": "7e593a39b0c6e57017468bc36a62f307b35aeb0df24d4525fffb803cc581b52f"
+    },
+    "study/92s/sentence/8ee3bc35307ca693a2a4@8ee3bc35307ca693a2a42a2ec64761321c74cbd904b2245838313d413e06aebd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1450",
+      "firstSix": "Sixteen adults achieved a clinical remission",
+      "sha256": "ef3f8c84ba26e5a5bd0929e15c65b65459378b31b06b8700163b79a991943323"
+    },
+    "question/mcq-e43d0fa9a584161a9b6e8a68/option/2@107724469f9fb9a3a42cc13997f9aaa53a508b768be58d691057228416d3ccd8": {
+      "source": "Harrison 22e",
+      "locator": "p. 653",
+      "firstSix": "TABLE 86-1 Risk Factors for the",
+      "sha256": "5a84d82542d4b0ae9161362b143c191478f936f126e8aad3f9800bc0c75afeda"
+    },
+    "study/92s/sentence/8b044398f71086935a11@8b044398f71086935a111324a8818175cabcd364f942b0946631e8e59faf6087": {
+      "source": "guidelines/FDA-label-Keytruda-pembrolizumab-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Immune-Mediated Colitis KEYTRUDA QLEX can cause",
+      "sha256": "c9350d0a2744cca7b84e4d7555dce3078fe0f4f4f7a111f4ecf26b2b2a9e882f"
+    },
+    "study/92s/sentence/643c27b86f1e26cae500@643c27b86f1e26cae5008de075e4557f0438cc3f455c7030b3892303ef632146": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "Ideally anti biotics should be given",
+      "sha256": "1835739ea38b9cf7347da950eac7697fc11e22bbf35315a3d8efcff5fd8d5d78"
+    },
+    "study/92s/sentence/c204d61009b82137b397@c204d61009b82137b3979ca090f188e889fb71014ab6d251f6235dd1aa7181c3": {
+      "source": "guidelines/NICE-NG151-colorectal-cancer-recommendations.html",
+      "locator": "section: 1.3.1",
+      "firstSix": "Consider stenting for people presenting with",
+      "sha256": "1215f420276f0d3f23653bcfd4c2ab2e780ab5ae52f548eab7ed807d88150f0b"
+    },
+    "study/92s/sentence/8a38ec95247616add950@8a38ec95247616add950ecd20f529ecd32a073206eb369ef0783f549873f8361": {
+      "source": "guidelines/NICE-NG151-colorectal-cancer-recommendations.html",
+      "locator": "section: 1.3.1",
+      "firstSix": "Consider stenting for people presenting with",
+      "sha256": "1215f420276f0d3f23653bcfd4c2ab2e780ab5ae52f548eab7ed807d88150f0b"
+    },
+    "question/mcq-307c43903329f4f7aa8f8adf/current-practice@db04ac9b6f5d3ee89c8eec13dcbc865a0ee046cbb370c3e032ae23514ad00b7c": {
+      "source": "guidelines/NICE-NG151-colorectal-cancer-recommendations.html",
+      "locator": "section: 1.3.15",
+      "firstSix": "For people with stage 3 rectal",
+      "sha256": "a30658db622f9f20a24f114b93b680cba249aa9655f4decb0d6e627aeb63a98a"
+    },
+    "study/92s/sentence/fc2f83b80d5d65c78316@fc2f83b80d5d65c78316626c1d2597969addcf16142efd38362a73ae9fba8671": {
+      "source": "Harrison 22e",
+      "locator": "p. 647",
+      "firstSix": "For selected very-early-stage gastric cancers primary",
+      "sha256": "0a7000025f0f3839169159008d1411ec0448855278467672733c8231c1bbd5c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1446",
+          "firstSix": "Treatment Localized Gastric Cancer Gastrectomy is",
+          "sha256": "6f2c013a93b0b8b20c08957f1a46046667427f72e962855e25bb2c800c72709b"
+        }
+      ]
+    },
+    "study/92s/sentence/de1e9e7e1e20d02ace30@de1e9e7e1e20d02ace30d9ac387049a1b536c49f42d608348c17735341ef0054": {
+      "source": "Harrison 22e",
+      "locator": "p. 663",
+      "firstSix": "Adjuvant therapy with atezolizumab plus bevacizumab",
+      "sha256": "addfefc7e88f674791ed1f0bb0be2aa1779040069e302dafca6e72af459d0702",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41580093-Yopp-2026-IMbrave050-updated-adjuvant-atezolizumab-bevacizumab-JHepatol-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "In this updated analysis the initial",
+          "sha256": "3deb6e4b369018d03ba5bf69f4d47c2d47e77165b9ad602c4d1973cfd921a3a3"
+        }
+      ]
+    },
+    "question/mcq-a16544bf760410b57422e1a9/option/0@f263f49eab76d6a2585b0b6a15bde1015b053c1142755e0fe25bfa3d247e79a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 645",
+      "firstSix": "Supportive measures to improve nutrition and",
+      "sha256": "d0c0d62f0b5439d1c256192d42d1f1ec0bb9697e19123a4ededab6cb15cc43b5"
+    },
+    "question/mcq-b5b4c869758c63dd0712bd5a/trap@f3e410e26c07fb810f234061603fa6d59f525a8bcc3afa4fab21f24e5ad94c85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+          "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+        }
+      ]
+    },
+    "study/92s/sentence/1bdd4339c12b6bfa0746@1bdd4339c12b6bfa0746f3812813a440313e7dece5000766c2df71cb7d8d09e3": {
+      "source": "guidelines/NICE-NG85-pancreatic-cancer-recommendations.html",
+      "locator": "section: 1.8.7",
+      "firstSix": "Consider adjuvant gemcitabine for people who",
+      "sha256": "5509cd24997c476c71c9b0aec9eff7d5576868ea25d4e8c44f5930835fab36e1"
+    },
+    "question/mcq-a16544bf760410b57422e1a9/option/0@6899a2b9711004f06fa2983883b67a86137adbf67309aadb863d63019fa54790": {
+      "source": "Harrison 22e",
+      "locator": "p. 645",
+      "firstSix": "Supportive measures to improve nutrition and",
+      "sha256": "d0c0d62f0b5439d1c256192d42d1f1ec0bb9697e19123a4ededab6cb15cc43b5"
+    },
+    "study/92s/sentence/6d1986e3cb2c56239f5e@6d1986e3cb2c56239f5e82cffb9c1dba0819e71a2472bb618a07f4d0020477c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 645",
+      "firstSix": "Supportive measures to improve nutrition and",
+      "sha256": "d0c0d62f0b5439d1c256192d42d1f1ec0bb9697e19123a4ededab6cb15cc43b5"
+    },
+    "study/92s/sentence/0e70d8cf17613fc7cef3@0e70d8cf17613fc7cef34bd11d991d1742abbecb219cfbb137733d6f9a94c5e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "Cost-effectiveness approaches report a benefit for",
+      "sha256": "0f0d88805607e090468bad4fa564e36cf728dedbb82f80ce8204fadc1bf938f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "Liver Transplantation Liver transplantation is the",
+          "sha256": "1c14f34c40af5dca3c0a1c31271c8f33976a4954784ff27628feb119fe28c77b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "Macrovascular invasion extrahepatic involvement and liver",
+          "sha256": "79da42340f140ca9f11ba774012571954e0cfe7192e9a8616dc7009057371fc3"
+        }
+      ]
+    },
+    "study/92s/sentence/873aea54115b04b15561@873aea54115b04b155610b95fd2ef5fdf6ebe422798610db084881af2bea7193": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "In a smaller study of less",
+      "sha256": "35c800ac0ce5cf78bb78fef420bee15c0529f991d58a536b5349a23dd1da06be"
+    },
+    "study/92s/sentence/9f06764e95074bfa5bb8@9f06764e95074bfa5bb8cc106bbcb6fffd033d0aebfb31a8ab699d130620bfd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Notably colorectal screening may have a",
+      "sha256": "f64e2a71552dde4bd3e8e71d59e79a22953d011ade08fd78cd1a7744b008ad0a"
+    },
+    "study/92s/sentence/f613fbe8548e1c72cfd9@f613fbe8548e1c72cfd98a18d578a404e28d0d5cbad9136ee42388e57adecff8": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Bevacizumab has a number of side",
+      "sha256": "54bcb55473ed249de73db0d463bf7856fc5d3a6d2397fdf471483abdac470201",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "Side effects of bevacizumab include hypertension",
+          "sha256": "9b9173f56d0ae75aa6f26fa0f5be89b219850ae314f2e1b6acec47ec4cab72e5"
+        }
+      ]
+    },
+    "question/mcq-0176c89f15fb01e5942dadf9/option/0@73d4dd5b42326146fc47e83bc4be84bdfd034a79ba4e7aea23526b043c1df516": {
+      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The following schedule is recommended Baseline",
+      "sha256": "326f4d31378eeeb61b1a68818fdfae80e85f3ba3632b550bf6e27da7fc1638c0"
+    },
+    "study/92s/sentence/93f5bd42f023f13e90f5@93f5bd42f023f13e90f50214943f6a5e60c6484504d7b45f7f1d499d77180d0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2320",
+      "firstSix": "Examples include but are not limited",
+      "sha256": "37dea0b91aa1dab211ee03bb8607fca1bbd5fb5326afe92aeed78cd11fa110c7"
+    },
+    "study/92s/sentence/20c87a7980fc34709444@20c87a7980fc347094440453fe911ba0b5f5315295b74d24873eb364874de7a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 674",
+      "firstSix": "If surgery is under consideration as",
+      "sha256": "4001410ef71d10a61c1fd8797d787d9f4384d0ba1e7e46d0a9a136eb131a9b71"
+    },
+    "question/mcq-f9a24fcda06002dc5dd9baca/option/0@4d17166cad0eea80b48d8cb4e69899f7451b513effae23a971e3ea4a7fc7f4c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Surgical resection represents the only potentially",
+      "sha256": "765dcf72acb170f0f42571300235734bb21a561ce0e38300b4ceb2cf6516a633"
+    },
+    "question/mcq-b5b4c869758c63dd0712bd5a/trap@7ee517240ff7486ed4dc6bec6c1436656413422e9af679c824200904ab390bce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+          "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+        }
+      ]
+    },
+    "question/mcq-e43d0fa9a584161a9b6e8a68/trap@a782dc037501d7404136a546bcf5bc229f56b1d5c60f1f9685effbb17e022966": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "There is one risk factor specific",
+      "sha256": "b8ce4d5219ae9187695c7850a162d414f503158fdc8111836a7b46e5cbe4da95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "These men have a 70 increased",
+          "sha256": "2f7911a33a70f960585fb7d72ce5c41326fdfe2ba4e582e6f5dbbcab71fc5dc6"
+        }
+      ]
+    },
+    "study/92s/sentence/ea54fd354dcc9043ab43@ea54fd354dcc9043ab4346c884650d740a3d4f7df35b49f8cc109c02006ae945": {
+      "source": "Harrison 22e",
+      "locator": "p. 674",
+      "firstSix": "E IMPORTANT IMMEDIATE CONSIDERATIONS IN PATIENT",
+      "sha256": "37242384da1d8a55ee84d747462b9f2d2d0b9116aad95883282fefe015487c84"
+    },
+    "study/92s/sentence/db96d653560b5c32c2e9@db96d653560b5c32c2e9b247cd02e921a0ded6871e6bae9fa7ddbd0c781d03a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 562",
+      "firstSix": "Common alkylator cystitis cardiac high dose",
+      "sha256": "ed4ac5c9c60a2694084fb8ffeece70a99d4fe07fb4b6d4834a6ce4bede8db0d6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 564",
+          "firstSix": "Irinotecan causes a delayed 48-72 h",
+          "sha256": "0720cabd54fcabac1ea72981e9af297643db0ff33d0ad0d776b46d23363c2c65"
+        }
+      ]
+    },
+    "question/mcq-e43d0fa9a584161a9b6e8a68/trap@54de4589b2f653c0eb4408f6d703cd0d9069e41fb74a83892a513b3da7c13765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1438",
+      "firstSix": "There is one risk factor specific",
+      "sha256": "b8ce4d5219ae9187695c7850a162d414f503158fdc8111836a7b46e5cbe4da95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "These men have a 70 increased",
+          "sha256": "2f7911a33a70f960585fb7d72ce5c41326fdfe2ba4e582e6f5dbbcab71fc5dc6"
+        }
+      ]
+    },
+    "study/92s/row/3438cfda38cb7b65e0c9@cc16e359482082d57c2384bda39ed77d1b78065e2288e6ee6aa7a29fb3504680": {
+      "source": "guidelines/PMC11467085-SEOM-GEMCAD-TTD-adjuvant-colon-cancer-2023-fulltext.xml",
+      "locator": "section: Adjuvant treatment in stage II",
+      "firstSix": "Individualize according to age and comorbilities",
+      "sha256": "bd12e504031c91fb9a19de0765a2f6634b978e293365d792f61b9f1f2d7177f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For adults with stage II tumors",
+          "sha256": "620f20669aab728cdc7860223abc2501aebd12bd75c7ec2f6aa30dd43529b6b8"
+        }
+      ]
+    },
+    "study/92s/sentence/56df55dd8807de8a5bae@56df55dd8807de8a5bae2c1c63fc053afba0a99656118d8132c39c7e3e62aa1a": {
+      "source": "guidelines/FDA-label-Herceptin-trastuzumab-Genentech-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "The following schedule is recommended Baseline",
+      "sha256": "326f4d31378eeeb61b1a68818fdfae80e85f3ba3632b550bf6e27da7fc1638c0"
+    },
+    "study/92s/row/3438cfda38cb7b65e0c9@d636c360b680e2e2e7c68d7a495534b9f32fe4533c2811de70b47c0b3e5c6738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "For adults with stage II tumors",
+      "sha256": "620f20669aab728cdc7860223abc2501aebd12bd75c7ec2f6aa30dd43529b6b8",
+      "also": [
+        {
+          "source": "guidelines/PMC11467085-SEOM-GEMCAD-TTD-adjuvant-colon-cancer-2023-fulltext.xml",
+          "locator": "section: Adjuvant treatment in stage II",
+          "firstSix": "Individualize according to age and comorbilities",
+          "sha256": "bd12e504031c91fb9a19de0765a2f6634b978e293365d792f61b9f1f2d7177f3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1440",
+          "firstSix": "Adjuvant therapy localized colon cancer Since",
+          "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
+        }
+      ]
+    },
+    "study/92s/sentence/5901d36e9e1d162b53ef@5901d36e9e1d162b53efb19463ff66b91de07f13efcf1dbe06ddc7c470247d6e": {
+      "source": "guidelines/PMC10663390-Singal-2023-AASLD-HCC-practice-guidance-fulltext.xml",
+      "locator": "section: First line",
+      "firstSix": "Patients with advanced HCC who have",
+      "sha256": "0f18ce850442121d0c34f19f22be23da0f8cb8d7d5fc40f40487656c1dec5f5a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "In patients with contraindications for immunotherapies",
+          "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
+        }
+      ]
+    },
+    "question/mcq-83010c78f9703e8d636b79f7/option/3@8aac6ea45cc0d319423232095209872447cd870fe8bb5458943f3c19875ebd1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 672",
+      "firstSix": "Occasionally metastases to the pancreas occur",
+      "sha256": "37027089412d1a920f1bff872ee1826ed04a773ac98d10c4ecb125e3cb73d1a6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Thus a disproportionate number of older",
+          "sha256": "ac9769c0f7ede0b08a136dee3b9b90f459b4beb115229d1505e49d4d0753a55c"
+        }
+      ]
+    },
+    "study/92s/sentence/c22257a874988f9f86ce@c22257a874988f9f86ced36faaa9e5a2d8aa125f9721d8911d0bde2b009750ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "Liver Transplantation Liver transplantation is the",
+      "sha256": "1c14f34c40af5dca3c0a1c31271c8f33976a4954784ff27628feb119fe28c77b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "Macrovascular invasion extrahepatic involvement and liver",
+          "sha256": "79da42340f140ca9f11ba774012571954e0cfe7192e9a8616dc7009057371fc3"
+        }
+      ]
+    },
+    "study/92s/sentence/0b3a4914f9c0ef0172be@0b3a4914f9c0ef0172beb64ead2dabf046503ffffd22b458085956df48512cb1": {
+      "source": "Harrison 22e",
+      "locator": "p. 649",
+      "firstSix": "Those whose tumors have overex pressed",
+      "sha256": "b936c3793272135096f58665d4e44f499757790d9e2fe8871e61369854ed44bb"
+    },
+    "study/92s/row/1603fbab20d72b9369cc@4a4095778bd7c1bccc321ca05b5765188de4903ffbcafcc75deb5410c62c5d97": {
+      "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In the first-line setting pembrolizumab is",
+      "sha256": "ed6938e6d26744eb7bf8e47564fa7562f79694f13c5ae8b6bf5056846e60cae3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 658",
+          "firstSix": "The effect of cetuximab and panitumumab",
+          "sha256": "208a62a2567070b6cc30209dbc6bee00ad4d7746ba3e09d1d583ad2306552735"
+        }
+      ]
+    },
+    "question/mcq-238b03b09b10d79ebd87db86/option/0@a4bc16332fca3812cf41052f1009de2b397132d19fa35b24d2b497042653376c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "One measure of frailty G8 was",
+      "sha256": "d868ead855a0225d6402103af2caea2f01540437bc2c2bd9e24352329de2d5d0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "Cost-effectiveness approaches report a benefit for",
+          "sha256": "0f0d88805607e090468bad4fa564e36cf728dedbb82f80ce8204fadc1bf938f1"
+        }
+      ]
+    },
+    "question/mcq-f1f0bd47bd20ae24a96a6fa3/current-practice@377d169e4d7d3471d73808c20dc77f369d6b1b5e23c85309190818723ae76267": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "First-line therapy for advanced HCC includes",
+      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 664",
+          "firstSix": "In patients with contraindications for immunotherapies",
+          "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66"
+        }
+      ]
+    },
+    "study/92s/sentence/ae269ed4e7767a35b470@ae269ed4e7767a35b470fffc05b197b67542cf76946ef0a3ae3c069a6020c5fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 655",
+      "firstSix": "However prospective trials using aspirin to",
+      "sha256": "9597b8a9ed6ce627becbe8dd4beba7ba5bf697b81fdd1097b296d38ae638688d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 655",
+          "firstSix": "However given the potential side effects",
+          "sha256": "c4bf525d8f2457b5d3dd2891f4e51a8d310ff781ce4d9a0588ce9803891cd506"
+        }
+      ]
+    },
+    "question/mcq-b5b4c869758c63dd0712bd5a/trap@5489464624049ec4942a7f61f2f3958bc07667b38b31ec2fcfa744489ee30c83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1441",
+          "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+          "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+        }
+      ]
+    },
+    "study/92s/row/a037a6ec8c42c4f99618@de7912ad4da8fb3dc34f52fdc3c889871499d65ed65aa4c51bea82b28c618cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Notably colorectal screening may have a",
+      "sha256": "f64e2a71552dde4bd3e8e71d59e79a22953d011ade08fd78cd1a7744b008ad0a"
+    },
+    "question/mcq-f9a24fcda06002dc5dd9baca/option/0@73a3cf85d38cefa7579b7d4ae9426f6a26320c00e606fbd27c32b8cbd642dab6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Similarly the operative mortality in 138",
+      "sha256": "028b0cb73e3acd92bd88cbc900034d8b0b205adc17fd261136e965b7fbb0e543",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "These results are virtually identical to",
+          "sha256": "03bfd056fbf8ceaa08066541a691e356af6d4a3c3e040f1b77a96e5ed142edd7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Ample evidence suggests that surgical resection",
+          "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
+        }
+      ]
+    },
+    "question/mcq-f9a24fcda06002dc5dd9baca/option/0@1b1406f605d369f8bdc65dde92f034c006b7b627b2f3b10bc54eb60a478e7818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Similarly the operative mortality in 138",
+      "sha256": "028b0cb73e3acd92bd88cbc900034d8b0b205adc17fd261136e965b7fbb0e543",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "These results are virtually identical to",
+          "sha256": "03bfd056fbf8ceaa08066541a691e356af6d4a3c3e040f1b77a96e5ed142edd7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1445",
+          "firstSix": "Ample evidence suggests that surgical resection",
+          "sha256": "bf87eaf1ccf3baaa6cdaf5a7fb861a495c439710d7e72715b3c70ca0b04485cf"
+        }
+      ]
+    },
+    "study/92s/sentence/05d4e7a8297baa1875ad@05d4e7a8297baa1875adb77f1546515c659208af88917c21b2e13e24599c6d38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Surgery and chemoembolization in the geriatric",
+      "sha256": "311de02ba6ff0f413cce6c5949373bc46fa625759f8cc2876972bd5f595770ec"
+    },
+    "study/92s/sentence/2453724e253a916ac847@2453724e253a916ac8477339ceeebd65a349adfa51059034834d83414c9ccb21": {
+      "source": "guidelines/NICE-NG151-colorectal-cancer-recommendations.html",
+      "locator": "section: 1.3.15",
+      "firstSix": "For people with stage 3 rectal",
+      "sha256": "a30658db622f9f20a24f114b93b680cba249aa9655f4decb0d6e627aeb63a98a"
+    },
+    "study/92s/row/a037a6ec8c42c4f99618@27ed4f54f00372c8e928803c91ba2b87ae7e46f7f002a9adfee70abd537dd51f": {
+      "firstSix": "The US Preventive Services Task Force",
+      "locator": "p. 1439",
+      "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
+      "source": "Hazzard 8e"
+    },
+    "study/92s/row/a037a6ec8c42c4f99618@59c08e6adacfe93eccc2a7eb71aa155e548164b3dec73f46bc81632521cadbef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "It may be reasonable to discontinue",
+      "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807"
+    },
+    "question/mcq-2dd76207e83e7e217c487c55/current-practice@6d98e4dfa38743a3cec4b25db43104177dafc210c27f947e5a11c586f8896437": {
+      "source": "guidelines/NICE-NG151-colorectal-cancer-recommendations.html",
+      "locator": "section: 1.3.1",
+      "firstSix": "Consider stenting for people presenting with",
+      "sha256": "1215f420276f0d3f23653bcfd4c2ab2e780ab5ae52f548eab7ed807d88150f0b"
+    },
+    "study/92s/sentence/569d3566ebadce7b1ead@569d3566ebadce7b1ead356caedba2e98a7ad51eca8f1d0234d06cdf814bc4a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Advanced CRC Surgery advanced CRC Removal",
+      "sha256": "781f2d1256c5955711d4dcfc5933ce6e8fbc7959f7457673af13739c02f42fa9"
+    },
+    "study/92s/sentence/9215431383c23f637fa4@9215431383c23f637fa4c5e8e32a5b1ade9521986d74383683e89627443ab246": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html",
+      "locator": "section: מתי בודקים",
+      "firstSix": "אם יש היסטוריה משפחתית של סרטן",
+      "sha256": "1b63c2c485bbb1958bc70d110a7dc97ee5d72c0738597b37d60ec0372bc3ee99"
+    },
+    "question/mcq-e43d0fa9a584161a9b6e8a68/option/1@050af8bb553445956098f1beaad35361f9555e5717ac2ceeaf597e67061ecc9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 655",
+      "firstSix": "However given the potential side effects",
+      "sha256": "c4bf525d8f2457b5d3dd2891f4e51a8d310ff781ce4d9a0588ce9803891cd506",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1438",
+          "firstSix": "Of these aspirin has been the",
+          "sha256": "4e4e47174335bb850103699756da89b8cb2354a1367dd77bb13ca72ebaaafb20"
+        }
+      ]
+    },
+    "study/92s/sentence/bd9130a60fa74d97238a@bd9130a60fa74d97238a882abdc6e4fce9d02398148629d66a121b6c81e77a04": {
+      "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Monitor INR more frequently and adjust",
+      "sha256": "0b0a80088a8ce24282c197001e20f3a3d442599f745e1c7cf63620713a1f634f",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-capecitabine-tablets-2026-3e7d6317-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.2 Increased Risk of Bleeding With",
+          "sha256": "075badd1d041e16642bf403f55c5b1f11b308022934c26c18c2b52e0d4606d0f"
+        }
+      ]
+    },
+    "study/92s/sentence/608f6071ba4b6f64adaf@608f6071ba4b6f64adaf7eec77011ae72648fb0c2c43f4aafae014ac63050054": {
+      "source": "guidelines/FDA-label-Keytruda-pembrolizumab-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Grade 3 or 4 Permanently discontinue",
+      "sha256": "bf51520a02fc45d2bfaefb3ce96243618cb148fa1d675fd835d1ca9b4d73cd21",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Keytruda-pembrolizumab-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Systemic corticosteroids were required in 69",
+          "sha256": "5afb61a000958efd22e495797bddde1c0b8b79eff0826ce4b4808895ea2d2560"
+        }
+      ]
+    },
+    "study/92s/row/1603fbab20d72b9369cc@07b37c1c0809c7aab595e7f104f0779c5914c578baeea90b00ebad6d78366c64": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "The effect of cetuximab and panitumumab",
+      "sha256": "208a62a2567070b6cc30209dbc6bee00ad4d7746ba3e09d1d583ad2306552735"
+    },
+    "study/92s/row/3438cfda38cb7b65e0c9@91a795b443031bb7cb41660cf2d80e6ee58e0ae7baea356425298e8a69cd3eae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "A benefit for postoperative chemotherapy has",
+      "sha256": "ab12d0db9596c490ed1a3b0590f976334dfd4de7c72e72ae7226d58f8f4f0498",
+      "also": [
+        {
+          "source": "guidelines/PMC11467085-SEOM-GEMCAD-TTD-adjuvant-colon-cancer-2023-fulltext.xml",
+          "locator": "section: Adjuvant treatment in stage II",
+          "firstSix": "The presence of MSI-H/dMMR in localized",
+          "sha256": "45a3e246eb88f6c1da5f194bc69c048d0c173b3da4aa1252edd5534b966daaa0"
+        }
+      ]
     }
   },
   "corrections": {
@@ -596842,8 +597404,8 @@
       "change": "17d5247b251954baacd7670c239d053aa6b711e580b6c4854e54b2375c8e8262"
     },
     "question/mcq-0176c89f15fb01e5942dadf9": {
-      "issue": "explanation-contrast",
-      "change": "44d154b32fe782aca4301870f4ccb07456502e13d8e4bfd5f7dbd8174f6f195d"
+      "issue": "t14-2712/s92/mcq-0176c89f15fb01e5942dadf9",
+      "change": "a27b1a11b6c1d9559816c26a722f3568e9bd1df89b2210173a10111b32fedf6c"
     },
     "question/mcq-018b194a17841693760716bc": {
       "issue": "lane-A/over-coverage-later",
@@ -600270,8 +600832,8 @@
       "change": "df461a4eb89ea4c9e6d8380afe9d2ae88dbcbd77632a9d2c19b79edb2eb11779"
     },
     "question/mcq-20e54ddaf7f4529fefdbae47": {
-      "issue": "explanation-contrast",
-      "change": "e97c4423ad80ec5eecde4ef4918b865e6a354f5e75d2d71f5a3c5d13a6384046"
+      "issue": "t14-2712/s92/mcq-20e54ddaf7f4529fefdbae47",
+      "change": "e7a7089a5110599de6c6a3a985c6ad39aac60ba26c959cd4837bf690720e46d1"
     },
     "question/mcq-20ec42c28a8afefb8a0ba9b1": {
       "issue": "explanation-contrast",
@@ -600430,8 +600992,8 @@
       "change": "f222fb0c05e3f0730b1cef94c37cb5e6c9c6feb71d1ef7cfbb49e2c444c6a6c6"
     },
     "question/mcq-22606525c0561b696fa074df": {
-      "change": "19ca1a5e80061a39a6ee785804b22d809aaed651015a08f03a76578000d48fcc",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s92/mcq-22606525c0561b696fa074df",
+      "change": "a50f1be947bf7ef7ae3b084a6ba120b4cb01a7a5452850f398cc7862013f99c0"
     },
     "question/mcq-226c3793f8f70ff09afa3891": {
       "issue": "lost-facts-2612/mcq-226c3793f8f70ff09afa3891",
@@ -600594,8 +601156,8 @@
       "change": "52e0650862637a5e543e90a3471375ad82b5a42daaaa3efe9b879b046a44a5a7"
     },
     "question/mcq-238b03b09b10d79ebd87db86": {
-      "change": "7d267b1611e50ef5715032decbcaebb53cbb257d15c9e304a1f71f134b0e6ac1",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s92/mcq-238b03b09b10d79ebd87db86",
+      "change": "1427da9629268c25b0da41b58b5836306b78ac9e5fcba55fbda827d9f0626f80"
     },
     "question/mcq-2393582b6c9f358e6953550a": {
       "issue": "lane-A/over-coverage-infections",
@@ -601742,8 +602304,8 @@
       "change": "5cc30a68ad0c1fdb63dbdff24f4c15008d12448358bdfa14fb75f86486358c26"
     },
     "question/mcq-2dd76207e83e7e217c487c55": {
-      "issue": "explanation-contrast",
-      "change": "ae5cc74a37b87cc792e3748b46988e33fb8a45d7c755f5d2914030ef8d881582"
+      "issue": "t14-2712/s92/mcq-2dd76207e83e7e217c487c55",
+      "change": "169ae731065516b765625625353ae334430d18fa3931e393d67b073bfd938994"
     },
     "question/mcq-2ddf244121a0e429e52030d9": {
       "issue": "explanation-contrast",
@@ -602006,8 +602568,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-307c43903329f4f7aa8f8adf": {
-      "change": "2f153e3842b042e36e872898a0f9fb88e15b9153aea2fcf9fa64a3028b01252b",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s92/mcq-307c43903329f4f7aa8f8adf",
+      "change": "06c9921f1d3b63d678d26eb0ad4afe3b15609b472e42293f56676d77dbda2b53"
     },
     "question/mcq-309791f6e1ae2a2c0f4b3252": {
       "issue": "law-2612/st58/mcq-309791f6e1ae2a2c0f4b3252",
@@ -611022,8 +611584,8 @@
       "change": "227bd3ebbea2eeb591a47b82d4e8faf81e2f68dd4f50530e7df45cd80dc5de00"
     },
     "question/mcq-83010c78f9703e8d636b79f7": {
-      "issue": "explanation-contrast",
-      "change": "89abc677a9ea12713a68a3ec66751ebabb7ed0b2f8e320a7aa61d50fc083a531"
+      "issue": "t14-2712/s92/mcq-83010c78f9703e8d636b79f7",
+      "change": "dbcb9d394e9cf72b805b5d9176e5e47aa321dc8b1e0bc6bd68eab12c385a014e"
     },
     "question/mcq-830ce0266dd0bff1510f9e28": {
       "change": "375f4418cc7122678bb95c5b7ea899e95a815df8c20d6751d2f78ca6ca923291",
@@ -614294,8 +614856,8 @@
       "issue": "C30"
     },
     "question/mcq-a16544bf760410b57422e1a9": {
-      "change": "bfba9f6dab557c35d16de01b395158053a1a11f3789dee6de610e9bf71c2b3e9",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s92/mcq-a16544bf760410b57422e1a9",
+      "change": "2be6c865141e9355290f7323ca1d4493255ed1dbb0aa86ed2ebdc77e090d5261"
     },
     "question/mcq-a178299a90e8aaf7e236df88": {
       "issue": "lost-facts-2612/mcq-a178299a90e8aaf7e236df88",
@@ -616354,8 +616916,8 @@
       "change": "325d5ea84794584a7a75d711cf01d3f655191553df40a8309a6c4b406ce6bb49"
     },
     "question/mcq-b5b4c869758c63dd0712bd5a": {
-      "issue": "explanation-contrast",
-      "change": "56ae70263ec69cbbfdb227c205a5722fe6ed34bdf2a9bc11451a63938fc4354b"
+      "issue": "t14-2712/s92/mcq-b5b4c869758c63dd0712bd5a",
+      "change": "17861770b6527e03bb9eb8536165a7e74fb4ead976934938fe9ead68c2fabb92"
     },
     "question/mcq-b5b99a3479fad89725e0ec1e": {
       "issue": "explanation-contrast",
@@ -621206,8 +621768,8 @@
       "change": "e8306547213c0d26c1d6b994af8f824addeec170ce00e471b3add91418138950"
     },
     "question/mcq-e43d0fa9a584161a9b6e8a68": {
-      "issue": "official-explanation",
-      "change": "3bb0543944f42d684cfaf22670785e9b3bcdc282f272e38b68db19d1313efaf7"
+      "issue": "t14-2712/s92/mcq-e43d0fa9a584161a9b6e8a68",
+      "change": "1f4a31a9b8b79779de14e06a5a695c5521704489d4cd0af620ad88c4e0fa3307"
     },
     "question/mcq-e445579e30c9966d2042ad19": {
       "issue": "explanation-contrast",
@@ -622818,8 +623380,8 @@
       "change": "9e083d60f33862334c768bb499d811ff1b932d5f263c36a145f91696a16ff858"
     },
     "question/mcq-f1f0bd47bd20ae24a96a6fa3": {
-      "change": "761e58b9f775739cca1e4abf7049c706a421b1bafe7de0be705f2a4e6f266981",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s92/mcq-f1f0bd47bd20ae24a96a6fa3",
+      "change": "05bbfd927c3f6abcdef7fdaa2dfd52226817f6f72c83c9cced25ba4b198abb6d"
     },
     "question/mcq-f205bd52357a402645e95004": {
       "issue": "explanation-contrast",
@@ -623602,8 +624164,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-f9a24fcda06002dc5dd9baca": {
-      "issue": "lost-facts-2612/mcq-f9a24fcda06002dc5dd9baca",
-      "change": "d4b7ec736659ac3d4a3bcf4081aeeab8ddbe70e04285fd25a1d69a596f7856a5"
+      "issue": "t14-2712/s92/mcq-f9a24fcda06002dc5dd9baca",
+      "change": "8df997a1b082043c91c24392702fd1c8210495ba1d3d633e7392e340a232eb0d"
     },
     "question/mcq-f9ba9afb333c543a046254b9": {
       "issue": "explanation-contrast",
@@ -630642,8 +631204,8 @@
       "change": "4325e8c194749c83a8f692acf78c21243d50844a8e29e3073df641fa45bf2c96"
     },
     "study/92s": {
-      "issue": "t5-2712/s92/92s",
-      "change": "a9561455352ec1c1d9d51535c1f093e47184450e23a54e850a6c2244bfdc3624"
+      "issue": "t14-2712/s92/92s",
+      "change": "32032a8d6833755dff14ab77467fd657a1b29f787ef7193ab4e966827e2a6b09"
     },
     "study/93s": {
       "issue": "lost-facts-2612/93s",
