@@ -1352,7 +1352,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Polymyalgia rheumatica affects women about twice as often as men. Her age and sex fit the typical population.**\n\n**A. התסמונת שכיחה יותר אצל נשים ביחס של 2:1.** The female-to-male ratio is about 2 to 1, consistent with this description.\n**B. 70% מחולי PMR הם בגיל מעל 60.** Around 90% of affected patients are older than 60. The proposed proportion is too low.\n**C. כאבים בחגורת אגן יותר שכיחים מאשר כאבים בחגורת כתפיים.** Shoulder pain is more frequent than hip pain. Either girdle can be involved.\n**D. ב- 40% מהחולים יש ארטריטיס ארוזיבי של מפרקי כפות הידיים.** Hand and wrist arthritis can occur, but the typical pattern is mild, symmetric and nonerosive.\n\nTrap: Shoulder pain can restrict active movement enough to look like weakness. Test strength separately because true weakness is unusual.\n\nReference · Hazzard 8e, ch. 100, pp. 1600–1602; Harrison 22e, p. 2844.",
+    "explanation": "**Polymyalgia rheumatica affects women about twice as often as men. Her age and sex fit the typical population.**\n\n**A. התסמונת שכיחה יותר אצל נשים ביחס של 2:1.** The female-to-male ratio is about 2 to 1, consistent with this description.\n**B. 70% מחולי PMR הם בגיל מעל 60.** Around 90% of affected patients are older than 60. The proposed proportion is too low.\n**C. כאבים בחגורת אגן יותר שכיחים מאשר כאבים בחגורת כתפיים.** Shoulder pain is more frequent than hip pain. Either girdle can be involved.\n**D. ב- 40% מהחולים יש ארטריטיס ארוזיבי של מפרקי כפות הידיים.** Hand and wrist arthritis can occur, but the typical pattern is mild, symmetric and nonerosive.\n\nTrap: It is tempting to accept the arthritis of the hands, because about a third of the patients have one. But it is mild and leaves no erosions.\n\nReference · Hazzard 8e, ch. 100, pp. 1600–1602; Harrison 22e, p. 2844.",
     "ref": "Hazzard 7e · p. 1849-1851",
     "images": [],
     "topic": 54,
@@ -1425,7 +1425,7 @@
         ]
       },
       {
-        "text": "\nTrap: Shoulder pain can restrict active movement enough to look like weakness. Test strength separately because true weakness is unusual.\n\nReference · Hazzard 8e, ch. 100, pp. 1600–1602; Harrison 22e, p. 2844."
+        "text": "\nTrap: It is tempting to accept the arthritis of the hands, because about a third of the patients have one. But it is mild and leaves no erosions.\n\nReference · Hazzard 8e, ch. 100, pp. 1600–1602; Harrison 22e, p. 2844."
       }
     ]
   },
@@ -121258,7 +121258,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Gradually taper prednisone with reconditioning if her arthritis is controlled and she no longer needs steroids. Confirm that both conditions are met before tapering.**\n\n**A. Replete vitamin D.** Bone tenderness with evidence of osteomalacia would support vitamin D treatment. The history instead points toward glucocorticoid exposure.\n**B. Taper the steroid.** The hip girdle pattern and normal muscle enzyme level fit steroid myopathy. Reduce the dose gradually once arthritis control permits.\n**C. Start thyroid replacement.** Biochemical hypothyroidism could account for proximal weakness even with normal creatine kinase. Her thyroid studies are normal.\n**D. Pause lipid therapy.** New muscle aching or elevated creatine kinase would increase concern for statin toxicity. Her painless proximal pattern favors a different drug effect.\n\nTrap: A normal creatine kinase does not exclude a reaction to lipid therapy. The distribution and absence of muscle pain help distinguish the cause.\n\nReference · Hazzard 8e, Ch. 100, pp. 1596, 1597, 1598 and European Society of Endocrinology and Endocrine Society joint guideline on glucocorticoid-induced adrenal insufficiency 2024, recommendation 2.2.",
+    "explanation": "**Weak hips with a normal creatine kinase after eight months of prednisone point to steroid myopathy. Her arthritis is in remission, so taper prednisone gradually and add exercise.**\n\n**A. Replete vitamin D.** Bone tenderness with evidence of osteomalacia would support vitamin D treatment. The history instead points toward glucocorticoid exposure.\n**B. Taper the steroid.** The hip girdle pattern and normal muscle enzyme level fit steroid myopathy. Taper more slowly when the dose nears 4 to 6 mg, because her adrenals may be asleep.\n**C. Start thyroid replacement.** Biochemical hypothyroidism could account for proximal weakness even with normal creatine kinase. Her thyroid studies are normal.\n**D. Pause lipid therapy.** New muscle aching or elevated creatine kinase would increase concern for statin toxicity. Her painless proximal pattern favors a different drug effect.\n\nTrap: A normal creatine kinase does not exclude a reaction to lipid therapy. The distribution and absence of muscle pain help distinguish the cause.\n\nReference · Hazzard 8e, Ch. 100, pp. 1596, 1597, 1598 and European Society of Endocrinology and Endocrine Society joint guideline on glucocorticoid-induced adrenal insufficiency 2024, recommendation 2.2.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1596, 1597, 1598 and European Society of Endocrinology and Endocrine Society joint guideline on glucocorticoid-induced adrenal insufficiency 2024, recommendation 2.2",
     "images": [],
     "topic": 56,
@@ -121287,7 +121287,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Taper the steroid.** The hip girdle pattern and normal muscle enzyme level fit steroid myopathy. Reduce the dose gradually once arthritis control permits."
+          "body": ". Taper the steroid.** The hip girdle pattern and normal muscle enzyme level fit steroid myopathy. Taper more slowly when the dose nears 4 to 6 mg, because her adrenals may be asleep."
         }
       ],
       [
@@ -121307,7 +121307,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Gradually taper prednisone with reconditioning if her arthritis is controlled and she no longer needs steroids. Confirm that both conditions are met before tapering.**\n"
+        "text": "**Weak hips with a normal creatine kinase after eight months of prednisone point to steroid myopathy. Her arthritis is in remission, so taper prednisone gradually and add exercise.**\n"
       },
       {
         "options": [
@@ -182435,7 +182435,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A negative antinuclear antibody result fits polymyalgia rheumatica. The abnormal muscle study is unusual and warrants evaluation for another cause.**\n\n**A. rheumatoid factor חיובי.** A positive rheumatoid factor prompts consideration of late-onset rheumatoid arthritis. It does not support the proposed diagnosis.\n**B. ANA שלילי.** Antinuclear antibody testing is negative in polymyalgia rheumatica and fits the clinical diagnosis alongside elevated acute-phase reactants.\n**C. ב- EMG סימנים אופייניים של inflammatory myopathy.** Electromyography only rarely shows inflammatory muscle changes in polymyalgia rheumatica. Check for primary muscle disease if weakness is prominent.\n**D. אנמיה מיקרוציטית.** The usual inflammatory anemia is normocytic. His marked microcytosis should prompt a search for another cause, including chronic blood loss.\n\nTrap: Shoulder pain can suggest muscle inflammation. In polymyalgia rheumatica, creatine kinase is usually normal.\n\nReference · Hazzard 8e, Ch. 100, p. 1601; Hazzard 8e, p. 1312.",
+    "explanation": "**A negative antinuclear antibody result fits polymyalgia rheumatica. The abnormal muscle study is unusual and warrants evaluation for another cause.**\n\n**A. rheumatoid factor חיובי.** A positive rheumatoid factor prompts consideration of late-onset rheumatoid arthritis. It does not support the proposed diagnosis.\n**B. ANA שלילי.** Antinuclear antibody testing is negative in polymyalgia rheumatica and fits the clinical diagnosis alongside elevated acute-phase reactants.\n**C. ב- EMG סימנים אופייניים של inflammatory myopathy.** Electromyography only rarely shows inflammatory muscle changes in polymyalgia rheumatica. Check for primary muscle disease if weakness is prominent.\n**D. אנמיה מיקרוציטית.** The usual inflammatory anemia is normocytic. His marked microcytosis should prompt a search for another cause, including chronic blood loss.\n\nTrap: It is tempting to choose the most abnormal result. But the positive rheumatoid factor, the low MCV and the EMG each ask for another diagnosis. Only the negative ANA fits.\n\nReference · Hazzard 8e, Ch. 100, p. 1601; Hazzard 8e, p. 1312.",
     "ref": "Hazzard 7e · p. 1849-1850",
     "images": [],
     "topic": 54,
@@ -182508,7 +182508,7 @@
         ]
       },
       {
-        "text": "\nTrap: Shoulder pain can suggest muscle inflammation. In polymyalgia rheumatica, creatine kinase is usually normal.\n\nReference · Hazzard 8e, Ch. 100, p. 1601; Hazzard 8e, p. 1312."
+        "text": "\nTrap: It is tempting to choose the most abnormal result. But the positive rheumatoid factor, the low MCV and the EMG each ask for another diagnosis. Only the negative ANA fits.\n\nReference · Hazzard 8e, Ch. 100, p. 1601; Hazzard 8e, p. 1312."
       }
     ]
   },
@@ -199253,7 +199253,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**The rash over her knuckles and raised CPK suggest dermatomyositis. Expect myopathic changes in proximal muscles on EMG.**\n\n**A. בבדיקת אימונוגלובולינים כמותית – IgE גבוה.** The antibodies that mark dermatomyositis are myositis-specific autoantibodies such as anti-Mi-2, not a raised IgE level. A raised serum IgE level is among the immune abnormalities that atopic dermatitis may show.\n**B. בביופסיית שריר – תסנין פולימורפונוקלארי סביב כלי הדם.** Neutrophils infiltrating vessel walls and surrounding tissue would suggest acute polyarteritis nodosa instead.\n**C. ב- EMG - שינויים מיופתים בשרירים פרוקסימלים.** Motor unit potentials become shorter with myopathy. They may also be small and polyphasic. Her colon cancer fits too: about 15% of adults with dermatomyositis have a cancer or will get one, above all those over 40.\n**D. עליה ב- C3 ו- C4 בדם.** The complement change in dermatomyositis lies in the muscle, where the earliest abnormality is membrane attack complex deposited around small blood vessels, rather than a rise in blood C3 and C4. Increased levels of complement have been reported in giant cell arteritis.\n\nTrap: The rash is over the joints, but the proposed biopsy samples muscle, so look for damage at the edges of muscle bundles.\n\nReference · Hazzard 8e, pp. 1590–1593, Table 100-2; Harrison 22e, pp. 383, 2901–2902.",
+    "explanation": "**The rash over her knuckles and raised CPK suggest dermatomyositis. Expect myopathic changes in proximal muscles on EMG.**\n\n**A. בבדיקת אימונוגלובולינים כמותית – IgE גבוה.** The antibodies that mark dermatomyositis are myositis-specific autoantibodies such as anti-Mi-2, not a raised IgE level. A raised serum IgE level is among the immune abnormalities that atopic dermatitis may show.\n**B. בביופסיית שריר – תסנין פולימורפונוקלארי סביב כלי הדם.** Neutrophils infiltrating vessel walls and surrounding tissue would suggest acute polyarteritis nodosa instead.\n**C. ב- EMG - שינויים מיופתים בשרירים פרוקסימלים.** Motor unit potentials become shorter with myopathy. They may also be small and polyphasic. Her colon cancer fits too: about 15% of adults with dermatomyositis have a cancer or will get one, above all those over 40.\n**D. עליה ב- C3 ו- C4 בדם.** The complement change in dermatomyositis lies in the muscle, where the earliest abnormality is membrane attack complex deposited around small blood vessels, rather than a rise in blood C3 and C4. Increased levels of complement have been reported in giant cell arteritis.\n\nTrap: It is tempting to choose the biopsy, because cells do lie around the vessels. But in dermatomyositis these are mainly lymphocytes and macrophages, not polymorphonuclear cells.\n\nReference · Hazzard 8e, pp. 1590–1593, Table 100-2; Harrison 22e, pp. 383, 2901–2902.",
     "ref": "Hazzard 8e · p. 1592-1593",
     "images": [
       "data/mcq/images/2023-jun-q29-ima.png"
@@ -199323,7 +199323,7 @@
         ]
       },
       {
-        "text": "\nTrap: The rash is over the joints, but the proposed biopsy samples muscle, so look for damage at the edges of muscle bundles.\n\nReference · Hazzard 8e, pp. 1590–1593, Table 100-2; Harrison 22e, pp. 383, 2901–2902."
+        "text": "\nTrap: It is tempting to choose the biopsy, because cells do lie around the vessels. But in dermatomyositis these are mainly lymphocytes and macrophages, not polymorphonuclear cells.\n\nReference · Hazzard 8e, pp. 1590–1593, Table 100-2; Harrison 22e, pp. 383, 2901–2902."
       }
     ]
   },
@@ -503447,7 +503447,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain cardiac MRI now. Rising troponin and new heart block suggest myocarditis accompanying checkpoint inhibitor myositis.**\n\n**A. Cardiac magnetic resonance imaging.** The new conduction block and troponin rise suggest myocardial involvement. MRI can reveal it even with preserved systolic function.\n**B. Repeat echocardiography.** Echocardiography helps assess ventricular function, but the ejection fraction can remain normal in early myocarditis.\n**C. Repetitive nerve stimulation.** A decrement would support coexisting myasthenia, but that test would not explain the new conduction block and troponin rise.\n**D. Respiratory pressure testing.** Diaphragm involvement can cause breathlessness in myositis. Pressure testing assesses breathing muscle weakness rather than the abnormal cardiac findings.\n\nTrap: Repeat echocardiography may still show normal systolic function despite myocardial inflammation.\n\nReference · Hazzard 8e, ch. 100, pp. 1593 and 1599. Harrison 22e, pp. 2015 and 2917, checkpoint inhibitor myocarditis and myositis.",
+    "explanation": "**Obtain cardiac MRI now. Rising troponin and new heart block suggest myocarditis accompanying checkpoint inhibitor myositis.**\n\n**A. Cardiac magnetic resonance imaging.** MRI can show the inflamed heart muscle even when the ejection fraction is still normal. Treatment does not wait for it: admit him, stop pembrolizumab and start high-dose methylprednisolone.\n**B. Repeat echocardiography.** Echocardiography helps assess ventricular function, but the ejection fraction can remain normal in early myocarditis.\n**C. Repetitive nerve stimulation.** A decrement would support coexisting myasthenia, but that test would not explain the new conduction block and troponin rise.\n**D. Respiratory pressure testing.** His neck is weak, so his breathing has to be measured today as well. But the new block and the rising troponin come from the heart, and pressure testing does not explain them.\n\nTrap: Repeat echocardiography may still show normal systolic function despite myocardial inflammation.\n\nReference · Hazzard 8e, ch. 100, pp. 1593 and 1599. Harrison 22e, pp. 2015 and 2917, checkpoint inhibitor myocarditis and myositis. Society for Immunotherapy of Cancer guideline 2021, PMC8237720, Myocarditis and General panel recommendations.",
     "ref": "Hazzard 8e, ch. 100, pp. 1593 and 1599. Harrison 22e, pp. 2015 and 2917, checkpoint inhibitor myocarditis and myositis",
     "images": [],
     "topic": 54,
@@ -503469,7 +503469,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiac magnetic resonance imaging.** The new conduction block and troponin rise suggest myocardial involvement. MRI can reveal it even with preserved systolic function."
+          "body": ". Cardiac magnetic resonance imaging.** MRI can show the inflamed heart muscle even when the ejection fraction is still normal. Treatment does not wait for it: admit him, stop pembrolizumab and start high-dose methylprednisolone."
         }
       ],
       [
@@ -503490,7 +503490,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Respiratory pressure testing.** Diaphragm involvement can cause breathlessness in myositis. Pressure testing assesses breathing muscle weakness rather than the abnormal cardiac findings."
+          "body": ". Respiratory pressure testing.** His neck is weak, so his breathing has to be measured today as well. But the new block and the rising troponin come from the heart, and pressure testing does not explain them."
         }
       ]
     ],
@@ -503519,7 +503519,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeat echocardiography may still show normal systolic function despite myocardial inflammation.\n\nReference · Hazzard 8e, ch. 100, pp. 1593 and 1599. Harrison 22e, pp. 2015 and 2917, checkpoint inhibitor myocarditis and myositis."
+        "text": "\nTrap: Repeat echocardiography may still show normal systolic function despite myocardial inflammation.\n\nReference · Hazzard 8e, ch. 100, pp. 1593 and 1599. Harrison 22e, pp. 2015 and 2917, checkpoint inhibitor myocarditis and myositis. Society for Immunotherapy of Cancer guideline 2021, PMC8237720, Myocarditis and General panel recommendations."
       }
     ],
     "content_changed": true
@@ -654578,7 +654578,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Image the aortic arch and its branches because arm claudication and unequal pressures suggest large-vessel giant cell arteritis. A negative temporal biopsy does not exclude it.**\n\n**A. Biopsy of the temporal artery on the other side.** Repeat biopsy can be considered in selected cases but would not assess the symptomatic vessels directly.\n**B. Doppler ultrasonography of both temporal arteries.** A temporal artery study cannot locate the obstruction producing the right arm symptoms.\n**C. Computed tomography angiography of the aortic arch.** Angiography can show narrowing or occlusion of the proximal branch supplying the affected arm.\n**D. Biopsy of an occipital artery in the posterior scalp.** Another scalp vessel would not address the marked pressure difference between her arms.\n\nTrap: Biopsy of the opposite temporal artery has limited additional yield after careful review of the first specimen.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605",
+    "explanation": "**Image the aortic arch and its branches because arm claudication and unequal pressures suggest large-vessel giant cell arteritis. A negative temporal biopsy does not exclude it.**\n\n**A. Biopsy of the temporal artery on the other side.** Repeat biopsy can be considered in selected cases but would not assess the symptomatic vessels directly.\n**B. Doppler ultrasonography of both temporal arteries.** A temporal artery study cannot locate the obstruction producing the right arm symptoms.\n**C. Computed tomography angiography of the aortic arch.** Angiography can show narrowing or occlusion of the branch that supplies the painful arm. Prednisone does not wait for the scan: her new headache already makes arteritis likely, and sight is at risk.\n**D. Biopsy of an occipital artery in the posterior scalp.** Another scalp vessel would not address the marked pressure difference between her arms.\n\nTrap: Biopsy of the opposite temporal artery has limited additional yield after careful review of the first specimen.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605",
     "ref": "Hazzard 8e, Ch. 100, pp. 1604–1605",
     "images": [],
     "topic": 54,
@@ -654611,7 +654611,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Computed tomography angiography of the aortic arch.** Angiography can show narrowing or occlusion of the proximal branch supplying the affected arm."
+          "body": ". Computed tomography angiography of the aortic arch.** Angiography can show narrowing or occlusion of the branch that supplies the painful arm. Prednisone does not wait for the scan: her new headache already makes arteritis likely, and sight is at risk."
         }
       ],
       [
@@ -655476,7 +655476,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Increase prednisone for the flare and add methotrexate to limit further steroid exposure. The new diabetes and vertebral fracture make that especially important.**\n\n**A. Raise prednisone and add methotrexate.** Prednisone can be increased without necessarily returning to the starting dose. Trials support methotrexate in polymyalgia rheumatica when steroid toxicity is a concern.\n**B. Raise prednisone, then resume tapering.** This is the usual handling of a flare and would be a sound plan without added concern about relapse or glucocorticoid harm. Her new diabetes and fracture favor adding a steroid-sparing drug now.\n**C. Raise prednisone and arrange temporal artery biopsy.** Biopsy referral is needed when symptoms of giant cell arteritis appear, such as new headache or jaw pain with chewing. Her complaint is shoulder and hip stiffness, which fits a flare of polymyalgia.\n**D. Keep the prednisone dose and recheck the sedimentation rate.** Symptoms, more than the ESR alone, are the main guide to dosing. Holding the dose could suit a rise in that test while she felt well, but her stiffness now limits dressing.\n\nTrap: Simply raising prednisone and resuming the taper could relieve her stiffness. It would leave the problem of accumulating steroid harm unaddressed.\n\nReference · Hazzard 8e, Ch. 100, pp. 1602–1603",
+    "explanation": "**Increase prednisone for the flare and add methotrexate to limit further steroid exposure. The new diabetes and vertebral fracture make that especially important.**\n\n**A. Raise prednisone and add methotrexate.** Prednisone can be increased without necessarily returning to the starting dose. Trials support methotrexate in polymyalgia rheumatica when steroid toxicity is a concern.\n**B. Raise prednisone, then resume tapering.** This is the usual handling of a flare and would be a sound plan without added concern about relapse or glucocorticoid harm. Her new diabetes and fracture favor adding a steroid-sparing drug now.\n**C. Raise prednisone and arrange temporal artery biopsy.** Biopsy referral is needed when symptoms of giant cell arteritis appear, such as new headache or jaw pain with chewing. Her complaint is shoulder and hip stiffness, which fits a flare of polymyalgia.\n**D. Keep the prednisone dose and recheck the sedimentation rate.** Symptoms, more than the ESR alone, are the main guide to dosing. Holding the dose could suit a rise in that test while she felt well, but her stiffness now limits dressing.\n\nTrap: Simply raising prednisone and resuming the taper could relieve her stiffness. It would leave the problem of accumulating steroid harm unaddressed.\n\nCurrent practice: In selected patients who relapse, consider adding an interleukin-6 receptor inhibitor, preferably sarilumab. Methotrexate may be used instead (EULAR, 2025).\n\nReference · Hazzard 8e, Ch. 100, pp. 1602–1603. EULAR recommendations for polymyalgia rheumatica and large vessel vasculitis 2025.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1602–1603",
     "images": [],
     "topic": 54,
@@ -655545,7 +655545,7 @@
         ]
       },
       {
-        "text": "\nTrap: Simply raising prednisone and resuming the taper could relieve her stiffness. It would leave the problem of accumulating steroid harm unaddressed.\n\nReference · Hazzard 8e, Ch. 100, pp. 1602–1603"
+        "text": "\nTrap: Simply raising prednisone and resuming the taper could relieve her stiffness. It would leave the problem of accumulating steroid harm unaddressed.\n\nCurrent practice: In selected patients who relapse, consider adding an interleukin-6 receptor inhibitor, preferably sarilumab. Methotrexate may be used instead (EULAR, 2025).\n\nReference · Hazzard 8e, Ch. 100, pp. 1602–1603. EULAR recommendations for polymyalgia rheumatica and large vessel vasculitis 2025."
       }
     ]
   },
@@ -674710,7 +674710,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Measure maximal inspiratory and expiratory pressures. A newly weak cough with nighttime breathlessness suggests respiratory muscle involvement in dermatomyositis.**\n\n**A. Magnetic resonance imaging of the myocardium.** Cardiac imaging can detect early myocardial disease despite a normal echocardiogram. It would leave her weakening cough unexplained.\n**B. Ambulatory monitoring of the heart rhythm.** Inflammatory myopathy can cause arrhythmia, so monitoring would suit night breathlessness with new palpitations. A rhythm disturbance is a poor explanation for her feeble cough.\n**C. Maximal inspiratory and expiratory pressures.** These pressures assess the strength of the muscles she needs to breathe and cough.\n**D. Videofluoroscopic assessment of swallowing.** Dysphagia occurs in inflammatory myopathy, and this study would be appropriate if she coughed or choked during meals. It does not measure the strength of her breathing muscles.\n\nTrap: A normal echocardiogram can miss early disease of the myocardium. The clue to which muscles need testing is her weak cough.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1593.",
+    "explanation": "**Measure maximal inspiratory and expiratory pressures. A newly weak cough with nighttime breathlessness suggests respiratory muscle involvement in dermatomyositis.**\n\n**A. Magnetic resonance imaging of the myocardium.** Cardiac imaging can detect early myocardial disease despite a normal echocardiogram. It would leave her weakening cough unexplained.\n**B. Ambulatory monitoring of the heart rhythm.** Inflammatory myopathy can cause arrhythmia, so monitoring would suit night breathlessness with new palpitations. A rhythm disturbance is a poor explanation for her feeble cough.\n**C. Maximal inspiratory and expiratory pressures.** These pressures show how strong the muscles are with which she breathes and coughs. If they are low, check the carbon dioxide in her arterial blood. From 45 mmHg she underventilates and may need a mask ventilator.\n**D. Videofluoroscopic assessment of swallowing.** Dysphagia occurs in inflammatory myopathy, and this study would be appropriate if she coughed or choked during meals. It does not measure the strength of her breathing muscles.\n\nTrap: A normal echocardiogram can miss early disease of the myocardium. The clue to which muscles need testing is her weak cough.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1593. Harrison 22e, pp. 2274–2275.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1592–1593",
     "images": [],
     "topic": 54,
@@ -674743,7 +674743,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Maximal inspiratory and expiratory pressures.** These pressures assess the strength of the muscles she needs to breathe and cough."
+          "body": ". Maximal inspiratory and expiratory pressures.** These pressures show how strong the muscles are with which she breathes and coughs. If they are low, check the carbon dioxide in her arterial blood. From 45 mmHg she underventilates and may need a mask ventilator."
         }
       ],
       [
@@ -674779,7 +674779,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal echocardiogram can miss early disease of the myocardium. The clue to which muscles need testing is her weak cough.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1593."
+        "text": "\nTrap: A normal echocardiogram can miss early disease of the myocardium. The clue to which muscles need testing is her weak cough.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1593. Harrison 22e, pp. 2274–2275."
       }
     ]
   },
@@ -674799,7 +674799,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Relapse below 4 mg twice, with relief on returning to that dose, favors persistent polymyalgia. Weigh continued symptom relief against steroid toxicity.**\n\n**A. Her course suggests persistent polymyalgia and favors a low maintenance dose of prednisone.** Some patients require ongoing prednisone at 5 mg a day or less to control symptoms.\n**B. Her course suggests a different illness and favors a new search for the diagnosis.** Most stop steroids by 2 years. Longer treatment is needed in 10% to 30% of patients.\n**C. Her course suggests arteritis and favors a temporal artery biopsy.** Persistent inflammation or failure to improve on low-dose treatment would raise concern for arteritis.\n**D. Her course suggests resolved polymyalgia and favors a taper of prednisone to discontinuation.** Consider tapering again when the lower dose no longer brings back shoulder pain.\n\nTrap: A normal ESR alone cannot justify tapering to discontinuation when symptoms recur.\n\nReference · Hazzard 8e, Ch. 100, p. 1602.",
+    "explanation": "**Relapse below 4 mg twice, with relief on returning to that dose, favors persistent polymyalgia. Weigh continued symptom relief against steroid toxicity.**\n\n**A. Her course suggests persistent polymyalgia and favors a low maintenance dose of prednisone.** Some patients require ongoing prednisone at 5 mg a day or less to control symptoms. After so many months the aching can also come from the adrenals. Check a morning cortisol before the next taper.\n**B. Her course suggests a different illness and favors a new search for the diagnosis.** Most stop steroids by 2 years. Longer treatment is needed in 10% to 30% of patients.\n**C. Her course suggests arteritis and favors a temporal artery biopsy.** Persistent inflammation or failure to improve on low-dose treatment would raise concern for arteritis.\n**D. Her course suggests resolved polymyalgia and favors a taper of prednisone to discontinuation.** Consider tapering again when the lower dose no longer brings back shoulder pain.\n\nTrap: A normal ESR alone cannot justify tapering to discontinuation when symptoms recur.\n\nReference · Hazzard 8e, Ch. 100, p. 1602. EULAR recommendations for polymyalgia rheumatica and large vessel vasculitis 2025. European Society of Endocrinology and Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency 2024.",
     "ref": "Hazzard 8e, Ch. 100, p. 1602",
     "images": [],
     "topic": 54,
@@ -674821,7 +674821,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her course suggests persistent polymyalgia and favors a low maintenance dose of prednisone.** Some patients require ongoing prednisone at 5 mg a day or less to control symptoms."
+          "body": ". Her course suggests persistent polymyalgia and favors a low maintenance dose of prednisone.** Some patients require ongoing prednisone at 5 mg a day or less to control symptoms. After so many months the aching can also come from the adrenals. Check a morning cortisol before the next taper."
         }
       ],
       [
@@ -674871,7 +674871,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal ESR alone cannot justify tapering to discontinuation when symptoms recur.\n\nReference · Hazzard 8e, Ch. 100, p. 1602."
+        "text": "\nTrap: A normal ESR alone cannot justify tapering to discontinuation when symptoms recur.\n\nReference · Hazzard 8e, Ch. 100, p. 1602. EULAR recommendations for polymyalgia rheumatica and large vessel vasculitis 2025. European Society of Endocrinology and Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency 2024."
       }
     ],
     "content_changed": true,
@@ -675171,7 +675171,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Continue the initial prednisone dose. Her age, new headache, tender temporal artery and ESR of 86 mm per hour strongly support giant cell arteritis despite negative histology.**\n\n**A. Keep this dose and biopsy the opposite temporal artery.** An opposite-side biopsy rarely adds confirmation. Consider it if substantial uncertainty persists, especially with predominantly systemic symptoms.\n**B. Keep this dose until symptoms and blood markers settle.** She meets the older classification threshold of at least three of five criteria despite negative histology. Continue for 4 to 8 weeks until symptoms and inflammatory markers settle, then taper slowly over months.\n**C. Stop prednisone and investigate for a different illness.** Stopping treatment despite strong clinical suspicion could expose her to sudden visual loss.\n**D. Start tapering the dose now and monitor blood markers.** Three days is too early to assume the vascular inflammation is controlled.\n\nTrap: Before another temporal artery biopsy, check that the original tissue has been re-examined. That step is already complete here.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604, 1605.",
+    "explanation": "**Continue the initial prednisone dose. Her age, new headache, tender temporal artery and ESR of 86 mm per hour strongly support giant cell arteritis despite negative histology.**\n\n**A. Keep this dose and biopsy the opposite temporal artery.** An official question advises repeating a negative biopsy, and that helps when the diagnosis remains in doubt. Her specimen was long and read twice, and her picture is clear, so the other side would rarely add anything.\n**B. Keep this dose until symptoms and blood markers settle.** She meets the older classification threshold of at least three of five criteria despite negative histology. Continue for 4 to 8 weeks until symptoms and inflammatory markers settle, then taper slowly over months.\n**C. Stop prednisone and investigate for a different illness.** Stopping treatment despite strong clinical suspicion could expose her to sudden visual loss.\n**D. Start tapering the dose now and monitor blood markers.** Three days is too early to assume the vascular inflammation is controlled.\n\nTrap: Before another temporal artery biopsy, check that the original tissue has been re-examined. That step is already complete here.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604, 1605.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1604, 1605",
     "images": [],
     "topic": 54,
@@ -675190,7 +675190,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep this dose and biopsy the opposite temporal artery.** An opposite-side biopsy rarely adds confirmation. Consider it if substantial uncertainty persists, especially with predominantly systemic symptoms."
+          "body": ". Keep this dose and biopsy the opposite temporal artery.** An official question advises repeating a negative biopsy, and that helps when the diagnosis remains in doubt. Her specimen was long and read twice, and her picture is clear, so the other side would rarely add anything."
         }
       ],
       [
@@ -755085,7 +755085,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Increase prednisone for suspected recurrent giant cell arteritis. Jaw pain brought on by chewing and relieved by rest matters more than the normal ESR.**\n\n**A. Hold the present dose and recheck blood tests.** The ESR is an imperfect guide that is read together with symptoms. Another normal result would not cancel her exertional jaw pain.\n**B. Give intravenous pulses of 1000 mg daily.** This dosing is suggested for active visual symptoms, whereas her complaint concerns chewing. New double vision or transient loss of sight would make it the choice.\n**C. Continue weaning and treat the jaw joint.** Jaw claudication has a positive likelihood ratio of 6.9 for this arteritis, so blaming the joint would miss a flare. A joint plan would need a complaint without this exertional pattern.\n**D. Increase the daily dose and wean again later.** Her claudication marks a flare during tapering, which calls for a temporary dose increase and then another attempt at weaning. Early tocilizumab is also advised for patients who relapse.\n\nTrap: Waiting to recheck blood tests could delay treatment of a relapse. Her jaw claudication has returned during the taper.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605",
+    "explanation": "**Increase prednisone for suspected recurrent giant cell arteritis. Jaw pain brought on by chewing and relieved by rest matters more than the normal ESR.**\n\n**A. Hold the present dose and recheck blood tests.** The ESR is an imperfect guide that is read together with symptoms. Another normal result would not cancel her exertional jaw pain.\n**B. Give intravenous pulses of 1000 mg daily.** This dosing is suggested for active visual symptoms, whereas her complaint concerns chewing. New double vision or transient loss of sight would make it the choice.\n**C. Continue weaning and treat the jaw joint.** Jaw claudication has a positive likelihood ratio of 6.9 for this arteritis, so blaming the joint would miss a flare. A joint plan would need a complaint without this exertional pattern.\n**D. Increase the daily dose and wean again later.** Pain on chewing comes from ischemia, so treat this relapse like new disease: 40 to 60 mg of prednisone a day, then wean again. Early tocilizumab is also advised for patients who relapse.\n\nTrap: Waiting to recheck blood tests could delay treatment of a relapse. Her jaw claudication has returned during the taper.\n\nReference · Hazzard 8e, Ch. 100, pp. 1603–1606. EULAR recommendations for polymyalgia rheumatica and large vessel vasculitis 2025.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1604–1605",
     "images": [],
     "topic": 54,
@@ -755125,7 +755125,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase the daily dose and wean again later.** Her claudication marks a flare during tapering, which calls for a temporary dose increase and then another attempt at weaning. Early tocilizumab is also advised for patients who relapse."
+          "body": ". Increase the daily dose and wean again later.** Pain on chewing comes from ischemia, so treat this relapse like new disease: 40 to 60 mg of prednisone a day, then wean again. Early tocilizumab is also advised for patients who relapse."
         }
       ]
     ],
@@ -755154,7 +755154,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting to recheck blood tests could delay treatment of a relapse. Her jaw claudication has returned during the taper.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605"
+        "text": "\nTrap: Waiting to recheck blood tests could delay treatment of a relapse. Her jaw claudication has returned during the taper.\n\nReference · Hazzard 8e, Ch. 100, pp. 1603–1606. EULAR recommendations for polymyalgia rheumatica and large vessel vasculitis 2025."
       }
     ]
   },
@@ -767372,7 +767372,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect acute alcoholic myopathy with rhabdomyolysis. Assess urgently for kidney injury while providing supportive care.**\n\n**A. Start oral prednisone today.** Systemic corticosteroids are the initial treatment of choice for a confirmed idiopathic inflammatory myopathy without a toxic trigger. His illness began during a binge, which makes early corticosteroid use inappropriate.\n**B. Defer corticosteroids and follow creatine kinase over one week.** Creatine kinase may fall rapidly over days to a week with supportive care. Defer early steroids while following the response.\n**C. Start oral prednisone with methotrexate today.** Immunosuppressant therapy, sometimes aggressive, suits statin-exposed patients with immune-mediated necrotizing myopathy. His binge points instead to a disorder that is first managed conservatively.\n**D. Defer corticosteroids until anti-hydroxymethylglutaryl reductase antibodies are reported.** This antibody is sought when myopathy progresses despite stopping a statin. It may also appear after toxic muscle damage without statin exposure, so it would not settle his case.\n\nTrap: Before starting prednisone for an inflammatory biopsy, check when the weakness began. Alcohol intoxication can produce both muscle necrosis and inflammation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction.",
+    "explanation": "**This is acute alcoholic myopathy with rhabdomyolysis. Fluids into the vein protect his kidneys; early steroids have no place.**\n\n**A. Start oral prednisone today.** Systemic corticosteroids are the initial treatment of choice for a confirmed idiopathic inflammatory myopathy without a toxic trigger. His illness began during a binge, which makes early corticosteroid use inappropriate.\n**B. Defer corticosteroids and follow creatine kinase over one week.** Creatine kinase may fall rapidly over days to a week with supportive care, without steroids. Check creatinine and potassium at once and again, because damaged muscle releases potassium.\n**C. Start oral prednisone with methotrexate today.** Immunosuppressant therapy, sometimes aggressive, suits statin-exposed patients with immune-mediated necrotizing myopathy. His binge points instead to a disorder that is first managed conservatively.\n**D. Defer corticosteroids until anti-hydroxymethylglutaryl reductase antibodies are reported.** This antibody is sought when myopathy progresses despite stopping a statin. It may also appear after toxic muscle damage without statin exposure, so it would not settle his case.\n\nTrap: Before starting prednisone for an inflammatory biopsy, check when the weakness began. Alcohol intoxication can produce both muscle necrosis and inflammation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598. Harrison 22e, pp. 2382, 2384.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1594–1598",
     "images": [],
     "topic": 54,
@@ -767399,7 +767399,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer corticosteroids and follow creatine kinase over one week.** Creatine kinase may fall rapidly over days to a week with supportive care. Defer early steroids while following the response."
+          "body": ". Defer corticosteroids and follow creatine kinase over one week.** Creatine kinase may fall rapidly over days to a week with supportive care, without steroids. Check creatinine and potassium at once and again, because damaged muscle releases potassium."
         }
       ],
       [
@@ -767419,7 +767419,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Suspect acute alcoholic myopathy with rhabdomyolysis. Assess urgently for kidney injury while providing supportive care.**\n"
+        "text": "**This is acute alcoholic myopathy with rhabdomyolysis. Fluids into the vein protect his kidneys; early steroids have no place.**\n"
       },
       {
         "options": [
@@ -767442,7 +767442,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before starting prednisone for an inflammatory biopsy, check when the weakness began. Alcohol intoxication can produce both muscle necrosis and inflammation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598. Rhabdomyolysis in older adults, 2024, PMC10782688, Introduction."
+        "text": "\nTrap: Before starting prednisone for an inflammatory biopsy, check when the weakness began. Alcohol intoxication can produce both muscle necrosis and inflammation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598. Harrison 22e, pp. 2382, 2384."
       }
     ],
     "content_changed": true
