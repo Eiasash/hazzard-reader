@@ -16732,7 +16732,7 @@
             "title": "",
             "items": [
               "The threshold dropped from 140 to 130 mmHg without age adjustment, though the European guidelines keep 140/90.",
-              "Trap: normal and elevated need both numbers under the cut-off. Stages 1 and 2 need either number above it, so the higher category wins."
+              "Trap: normal and elevated need both numbers under the cut-off. Stages 1 and 2 need either number at the cut-off or above it, so the higher category wins."
             ]
           }
         ],
@@ -16882,7 +16882,8 @@
             "items": [
               "At 68 with pressures around 135/85: weight loss, exercise and a low-salt diet, without drugs. Asked in 2023.",
               "Weight loss, aerobic exercise, and lower sodium or alcohol each roughly equal one drug (few trials were solely in older adults).",
-              "In the TONE trial, losing 4 kg or 40 mmol/day sodium cut drug restart 30%."
+              "In the TONE trial, losing 4 kg or 40 mmol/day sodium cut drug restart 30%.",
+              "In Israel, from age 80: no weight loss unless he is in excellent condition or morbidly obese, and no salt cut unless the intake is extreme."
             ]
           }
         ],
