@@ -28,7 +28,7 @@
 
 **What the tests promise:** in Europe 742 men had to be invited to save one from dying of this cancer in 13 years **(exam),** and 456 in 23 years. In America nobody was saved after 16.9 years. The men do not live longer altogether.
 
-**No pill prevents it.** Vitamin E even brings more cancers. Finasteride and dutasteride bring fewer cancers, but more dangerous ones.
+**No pill prevents it.** Vitamin E even brings more cancers. Finasteride and dutasteride bring fewer cancers. They may raise the risk of more serious ones, so they are not approved for prevention.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1412</a>, <a href="?chapter=90#book-table-90-1">Table 90-1</a>; EAU, 2026; AUA, 2023; ERSPC (N Engl J Med 2025); PLCO (Pinsky 2019); Harrison 22e, p. 695; Ministry of Health, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b6010174acb8db2434926ba0">Asked 1x · 2020</a></p>
@@ -115,9 +115,9 @@ Doses of radiation today: 76 to 78 Gy, or shorter with 60 Gy in 20 or 70 Gy in 2
 
 **Now look how fast it doubles.** In 3 months or less, the cancer may kill him: talk about hormones now. When it rises slowly, 1 to 3 years after an operation, radiation can still cure 20% to 25%. Back within 6 months means that it had probably spread before.
 
-**After radiation he is not radiated again:** hormones, watching, or in a few selected men an operation. **Which scan:** PSMA PET/CT, when the result will change what you do.
+**The cancer is back after radiation:** hormones or watching, and for a few selected men an operation. Today seeds can also be an option for a few, when a biopsy proves that it came back in the prostate<span class="study-source-link"> (EAU, 2026)</span>. **Which scan:** PSMA PET/CT, when the result will change what you do.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard pp. 1415–1416</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard pp. 1415–1416</a>; EAU, 2026.</p>
 
 ## It has spread to the bones
 

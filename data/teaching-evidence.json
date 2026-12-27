@@ -589762,12 +589762,6 @@
       "firstSix": "Permanently discontinue XTANDI in patients who",
       "sha256": "5c6acb9a389cec069ff732bc3985f5b24e6437de07903c5a4015aa758fcde0ba"
     },
-    "study/90s/sentence/bc99f16469d8dfabc810@bc99f16469d8dfabc8105beeb014d259e440c32a48af078bbfa4bff0a992509a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1416",
-      "firstSix": "Patients who recur immediately after definitive",
-      "sha256": "eb8c5b9ba8cdfef863c4f2faea3b3138763a04f1bba9c1009c2bd5337beb7c43"
-    },
     "study/90s/row/4d6e49962fd1a46cfbcd@cf98f844c65b3919725096be7ab44ba0f9085c993f2efd02b50f70e31b6a23aa": {
       "source": "Hazzard 8e",
       "locator": "p. 1413",
@@ -590247,26 +590241,6 @@
           "locator": "p. 1413",
           "firstSix": "2 or 3 intermediate risk factor",
           "sha256": "4b17592caf7cf7d2973bb05cbf806590265b56133f4045a123f30f561c0a45df"
-        }
-      ]
-    },
-    "study/90s/sentence/0d99ffce4aef051ddac0@0d99ffce4aef051ddac01075f4e8141ddc2015ae3ff9ce0b8c414ba0eee1834b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1410",
-      "firstSix": "To date many promising agents have",
-      "sha256": "eb24f9e352c354f700c021a137a594bb89f595d562776fd2271a7690c31d896b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1411",
-          "firstSix": "With additional follow-up in 2011 the",
-          "sha256": "896514209c11d517f07f78872ccd7da73eb06ed9a53962bb468ecca51e984add"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1410",
-          "firstSix": "However both trials also found an",
-          "sha256": "b7b48378b1e69d1227372297d36b90515e72a168a1f86fa6be976f651a1bd413"
         }
       ]
     },
@@ -623643,6 +623617,30 @@
       "locator": "section: results[0].dosage_and_administration",
       "firstSix": "Obese Patients Obese patients should be",
       "sha256": "57c5b49565de87a656bfd6e3c186f9c15abfabe4b8fb396401cfed5443b9f586"
+    },
+    "study/90s/sentence/3d9dc8cec11a7efb4246@3d9dc8cec11a7efb42468aa38f6de4fbc264b990aa97441365adc45903cd7f23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both the PCPT and REDUCE trials",
+      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
+    },
+    "study/90s/sentence/48af5cad8e66aacfedec@48af5cad8e66aacfedecb0f3b85e28047bc56496654cf27b90d484fed9a69cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both of these randomized double-blind placebo-controlled",
+      "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
+    },
+    "study/90s/sentence/67a5e5e4cd68b0939845@67a5e5e4cd68b09398456dbb50f07ed648d5a4fc2649241f30961acccaed4f0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients who recur immediately after definitive",
+      "sha256": "eb8c5b9ba8cdfef863c4f2faea3b3138763a04f1bba9c1009c2bd5337beb7c43"
+    },
+    "study/90s/sentence/91906b226fa6f773ab01@91906b226fa6f773ab011eccd9ca8186b20d5754685bc47539d878e3ed3ea498": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 114",
+      "firstSix": "6.4.5.b.3 Salvage re-irradiation 6.4.5.b.3.a Salvage brachytherapy",
+      "sha256": "b103ed2db558926fa55dd7d2e93479c24c6b9cbe3f45e5059786d7611b8d53d4"
     }
   },
   "corrections": {
@@ -660244,7 +660242,7 @@
     },
     "study/90s": {
       "issue": "t16-2712/s90/90s",
-      "change": "822056e42ae63acdebc542c7bdc0b1f11e87a354213b52be5c43a8f30e37777a"
+      "change": "8a604988b936feb5eedcb5f805783dcc04e57645bb1090039a94375b98678878"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",
