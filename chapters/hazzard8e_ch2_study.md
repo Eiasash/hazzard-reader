@@ -223,7 +223,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | Long-term care benefit after 85 | The exam: over half receive it.<br>Now 75.2%: women 79.4%, men 68.4%. | <span class="exam-chip">2022</span> |
 | Life expectancy at birth | Women outlive men by about 4 years. Now 85.9 against 81.4.<br>Monaco leads with 86.4 years. Israel: 82.4 years, place 29. | <span class="exam-chip">2025, 2023</span> |
 | Trouble walking after 75 | More than 30% find walking or stairs very hard. Now 37.4%. | <span class="exam-chip">2023</span> |
-| How older people live | In long-term care: 5.9% of those 85 and older. Of all from 65, 1.7%.<br>As a couple with children 12%, as a single parent 5%.<br>Alone 24%: women 32%, men 14%. | <span class="exam-chip">2020</span> |
+| How older people live | In long-term care: 5.9% of those 85 and older. Of all from 65, 1.7%.<br>As a couple with children 12%, as a single parent 5%.<br>Alone 24%: women 32%, men 14%.<br>As a couple without children 48.9%, the most common form. | <span class="exam-chip">2020</span> |
 | People 80 and older among the old | The exam: 26% of those 65 and older, rising to 34% by 2035. | <span class="exam-chip">2020</span> |
 | Social services | The exam answer: about 30% of older people are registered with social services departments.<br>Now 16.3%. Since 2019, people with the care benefit are not registered automatically. | <span class="exam-chip">2020</span> |
 | Leading cause of death | Cancer, ahead of heart disease, at 65 and older. | <span class="study-source-link">Statistical Yearbook, 2025</span> |
