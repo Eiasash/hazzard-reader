@@ -13,7 +13,7 @@ Heart disease causes **25% to 30%** of all deaths around surgery. Count one poin
 - **A big operation:** in the chest, in the abdomen, or on a large vessel (not the carotid)
 - **Ischemic heart disease**
 - **Heart failure**
-- **An earlier stroke**
+- **An earlier stroke or TIA**
 - **Diabetes treated with insulin**
 - **Creatinine above 2.0 mg/dL**
 
@@ -58,7 +58,16 @@ If a beta-blocker is newly needed, start it more than 7 days before. No clonidin
 
 **Warfarin needs no stop** for a cataract, a simple tooth extraction or a skin biopsy.
 
-**Bridge with heparin (LMWH) only at a high risk of clots:** a mechanical valve, or an operation that cannot wait after a fresh clot. Atrial fibrillation alone needs none. Stop LMWH 24 hours before, and think of it again 24 to 48 hours after.
+**Bridge warfarin with heparin (LMWH) only at a high risk of clots:**
+
+- **A mechanical mitral valve**
+- **A mechanical aortic valve with another risk,** such as atrial fibrillation or earlier strokes
+- **Atrial fibrillation with a stroke or TIA in the last 3 months**
+- **A fresh clot,** when the operation cannot wait
+
+A mechanical aortic valve without other risks needs no bridge. Neither does atrial fibrillation without a recent stroke or TIA.
+
+**LMWH:** stop it 24 hours before. Book: think of it again 24 to 48 hours after, by the bleeding risk. Now: after an operation with a high bleeding risk a full dose waits 48 to 72 hours<span class="study-source-link"> (ASRA, 2026)</span>.
 
 **After a clot in the leg or lung** put off an elective operation for at least **3 months**.
 
@@ -70,14 +79,16 @@ If his INR is usually above 3.0, it takes longer to fall. **The INR is still too
 |---|---|
 | **A balloon only** | 14 days |
 | **A bare-metal stent** | 30 days |
-| **A drug-eluting stent, stable disease** | 6 months. 3 months if the operation cannot wait. |
+| **A drug-eluting stent, stable disease** | 6 months |
 | **A drug-eluting stent for an acute coronary syndrome** | 12 months |
+
+**The operation cannot wait that long:** it may be considered from 3 months after a drug-eluting stent, if waiting is the greater danger.
 
 A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly blocks platelet P2Y12 receptors, and enoxaparin cannot substitute for it against stent thrombosis.
 
 **Exam:** a stent 2 years ago and a planned knee replacement: to stop clopidogrel 5 to 7 days before or to go on with it were both accepted.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard p. 380</a>; Harrison 22e, pp. 944, 952–953, 3908–3909; PAUSE, 2019; CHEST, 2022; AHA/ACC, 2024 and 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard p. 380</a>; <a href="?chapter=75#p1162">Ch. 75, p. 1162</a>; Harrison 22e, pp. 944, 952–953, 3908–3909; PAUSE, 2019; CHEST, 2022; AHA/ACC, 2023, 2024 and 2026; ASRA, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-14024c36301bd94117cfdcb6,mcq-0bc3f87851eec6c1dbe14f6a">Asked 2x · 2024, 2022</a></p>
 
 ## What the old body cannot bear
@@ -101,11 +112,13 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 
 No routine spirometry or chest X-ray before surgery. They may help in COPD or asthma. A stroke makes aspiration more likely too.
 
-**Kidneys:** the creatinine can look normal in a man with little muscle. Low pressure, dehydration, contrast and toxic drugs lead to tubular necrosis, the most common kidney damage after surgery.
+**Kidneys:** the creatinine can look normal in a man with little muscle. When a drug dose depends on it, estimate from creatinine and cystatin C together<span class="study-source-link"> (KDIGO, 2024)</span>. Low pressure, dehydration, contrast and toxic drugs lead to tubular necrosis, the most common kidney damage after surgery.
 
 **Glucose:** aim for 100 to 180 mg/dL. Treat a higher value with short-acting insulin. A tighter aim only brings hypoglycemia.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–376</a>; <a href="?chapter=27#book-table-27-3">Table 27-3</a>; Harrison 22e, p. 3909.</p>
+**180 or above twice within 24 hours on the ward:** correction doses alone are not enough. When he eats little or nothing, give basal insulin with corrections. When he eats well, add insulin at meals. Check him again within 1 month after he goes home<span class="study-source-link"> (ADA, 2027)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–376</a>; <a href="?chapter=27#book-table-27-3">Table 27-3</a>; Harrison 22e, p. 3909; KDIGO, 2024; ADA, 2027.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-f065ded45c3214b7bc02b061">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## How frail is he
@@ -122,6 +135,8 @@ No routine spirometry or chest X-ray before surgery. They may help in COPD or as
 | **Mood** | Depression, anxiety, PTSD | A longer stay. Depression brings delirium, PTSD a wild awakening. |
 | **Alcohol, sedatives, opioids** | He takes more than the file says. | Complications |
 
+**He drinks every day and has had a withdrawal seizure:** admit him for withdrawal before the planned operation. A taper at home is not safe for him<span class="study-source-link"> (NICE CG100)</span>.
+
 Weigh every patient, also the obese one, and ask what he eats: in hospital 86% are malnourished or close to it. The **Mini Nutritional Assessment** (MNA) goes deeper.
 
 **Four quick questions:** can he get out of bed or a chair, wash and dress, cook, and shop? One "no" means a full look at his daily tasks.
@@ -132,7 +147,7 @@ The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 3
 
 **Past 80, one complication changes everything:** after a big operation 26% of those with a complication die within 30 days, and 4% of those without.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; NICE CG100.</p>
 
 ## After the operation
 
@@ -141,11 +156,19 @@ The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 3
 | Look at | What to do |
 |---|---|
 | **Pain** | Ask him, and give fixed doses of several kinds of drug, not "as needed". Pain is often undertreated. |
-| **Catheter** | **Out by the next morning.** Longer than 48 hours only when retention cannot be managed otherwise. Try intermittent catheters first. |
+| **Catheter** | **Out by the next morning.** In retention try intermittent catheters first. Longer than 48 hours only with a reason from the list below. |
 | **Tubes and antibiotics** | End them as soon as you can. They bring infection, also with C. difficile. |
 | **Bed** | Get him up early, with physiotherapy and breathing exercises: fewer clots, pneumonias, pressure injuries and falls in pressure. |
-| **Food** | Early, with his dentures in |
+| **Food** | Early, with his dentures in. If mouth and tube together give less than half of his needs after 3 to 4 days, add feeding into a vein<span class="study-source-link"> (ESPEN, 2025)</span>. |
 | **Eyes and ears** | Glasses, hearing aids, a clock, and his family beside him |
+
+**What keeps a catheter in longer than 48 hours**<span class="study-source-link"> (CDC)</span>:
+
+- retention that cannot be managed otherwise
+- urine on an open sacral wound
+- strict long bed rest, as with an unstable spine or a broken pelvis
+- exact urine output in a critically ill patient
+- comfort at the end of life
 
 **Delirium** comes in 10% to 15% after general surgery, 30% after heart surgery and up to 50% after a hip fracture. It comes and goes, so ask the nurses and the family. First family visits, orientation, sleep and no tubes that bind him.
 
@@ -170,7 +193,7 @@ Give an antipsychotic only when he endangers himself or others and this has fail
 
 **Memory:** a week after an abdominal or orthopedic operation 26% of people over 60 think worse. Age, more anesthetic and complications raise the risk. After heart surgery small emboli to the brain are the likely cause. In coronary bypass the operation without the pump helps only at first. Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month decline as **perioperative neurocognitive disorders (PND)**.
 
-<p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard p. 376</a>, <a href="?chapter=27#p378">pp. 378–380</a>; <a href="?chapter=58#p889">Ch. 58, p. 889</a>; Harrison 22e, pp. 2974–2975, 3908; AGS, 2015; SCCM, 2025; AHA/ACC, 2026; AABB, 2023.</p>
+<p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard p. 376</a>, <a href="?chapter=27#p378">pp. 378–380</a>; <a href="?chapter=58#p889">Ch. 58, p. 889</a>; Harrison 22e, pp. 2974–2975, 3908; AGS, 2015; SCCM, 2025; AHA/ACC, 2026; AABB, 2023; CDC; ESPEN, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf">Asked 1x · 2026</a></p>
 
 ## Clots: the Padua score
@@ -228,7 +251,7 @@ Ask the surgeon what the result will be, and speak openly about a possible stoma
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer with weak kidneys. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Revised Cardiac Risk Index | 1 point each: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes.<br>And creatinine above 2.0 mg/dL. | <span class="study-source-link">Harrison 22e, p. 3905</span> · <span class="exam-chip">2021</span> |
 | Stress test before surgery | None at low risk, or if stable at 4 metabolic equivalents or more.<br>Elevated risk, poor or unknown capacity: consider drug stress imaging if it would change care. | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
 | Clopidogrel before surgery | After coronary stenting: stop 5 to 7 days before, or continue in selected patients.<br>Keep aspirin unless bleeding would be catastrophic. | <span class="study-source-link"><a href="?chapter=27#ch27-clopidogrel">AHA/ACC guideline</a></span> · <span class="exam-chip">2022</span> |
@@ -237,8 +260,8 @@ Ask the surgeon what the result will be, and speak openly about a possible stoma
 | Padua score for clots | For medical inpatients: 4 or more is high risk.<br>3 points each: earlier venous thromboembolism, immobility 3 days or more, thrombophilia, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Padua: 2 points or 1 point | 2 points: trauma or surgery in the last month.<br>1 point: age 70 or more, heart or lung failure, infarction or stroke, infection or rheumatic disease, obesity, hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Surgery after a vein clot | After deep vein thrombosis or pulmonary embolism, put off elective surgery for at least 3 months. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
-| Stopping warfarin | With an INR goal of 2.0 to 3.0, hold four doses, so that the INR falls below 1.5. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
-| Heparin bridge for warfarin | If surgery after a clot cannot wait, bridge while the INR is below 2.0.<br>Stop low-molecular-weight heparin 24 hours before. Consider it again 24 to 48 hours after. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Stopping warfarin | With an INR goal of 2.0 to 3.0, hold four doses, so that the INR falls below 1.5.<br>Now: stop 5 days before. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
+| Heparin bridge for warfarin | Bridge while the INR is below 2.0: a mechanical mitral valve, an aortic one with another risk, atrial fibrillation with a stroke or TIA in the last 3 months, or surgery that cannot wait after a clot.<br>Stop low-molecular-weight heparin 24 hours before. Consider it again 24 to 48 hours after.<br>Now: a full dose waits 48 to 72 hours when the bleeding risk is high. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Reversing warfarin | Vitamin K, 1 mg intravenously or 2.5 mg by mouth, works within 24 hours.<br>Urgent: the exam gives fresh frozen plasma. Now four-factor prothrombin complex concentrate. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
 | Fried frailty | 3 or more of 5: weight loss, weak grip, exhaustion, slow walking, low activity. | <span class="study-source-link"><a href="?chapter=27#p372">p. 372</a>], [<a href="?chapter=42#p619">pp. 619–621</a></span> |
 | Weight and function before surgery | Loss of more than 10% in 6 months or 5% in 1 month calls for a full nutritional assessment.<br>Dependence in one daily activity: 75% greater odds of death. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p374">p. 374</a></span> |
