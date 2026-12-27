@@ -410547,24 +410547,6 @@
       "firstSix": "As a result these bleeding risk",
       "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
     },
-    "study/96s/row/0bb334081f2a43c7120d@21d13bb32a292755d5e70e267f5ae7a5295c469b756171bca1f8c5b53a26f71c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "The clinically significant aPL are immunoglobulin",
-      "sha256": "5785e2249234cce661015986882f5bbc81210cb4c32775bc0d432b3412058d88"
-    },
-    "study/96s/row/0bb334081f2a43c7120d@3c4c3dc367d39a33b6853c5eac5b7969df29ce1b9c3d436fd4281bc0ec49b701": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "As the clinical significance of aPL",
-      "sha256": "82bd4393b649ac7d92d4808b7fc0b4c77cbf5e134d8a16aeabc67fb26658e268"
-    },
-    "study/96s/row/0bb334081f2a43c7120d@8ec6e79872b0fe0d45ab52fe1b394fdde7068135054fe1b6ef202a1b43aa501b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "As such guidelines recommend that an",
-      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
-    },
     "study/96s/row/1cd2990b7a477befede6@2856a106139f318b9d4e9aa06c721ad9c15b2650312ca8bd9cbed656265e48b0": {
       "source": "Hazzard 8e",
       "locator": "p. 1514",
@@ -410583,48 +410565,6 @@
       "firstSix": "The diagnosis of HIT can be",
       "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
     },
-    "study/96s/row/28e5e70e55e2088be288@1f23ec3fff3eee32cde75dbc4aa068cfee7ad7f6b9dc8559a0170fabbbdc61d0": {
-      "firstSix": "Parenteral administration of 10 mg of",
-      "locator": "p. 935",
-      "sha256": "d69609921d19f261099ca4a1b3e582bc4161c96586b2a8ecef5b513dce58aed4",
-      "source": "Harrison 22e"
-    },
-    "study/96s/row/28e5e70e55e2088be288@933a16ad7b61c46babf0aea4518e573425b2e6c06747dc810aba5e0aaa985eb3": {
-      "firstSix": "Treatment with vitamin K should be",
-      "locator": "p. 952",
-      "sha256": "6a1bb212edd3ac7cea8e5cf8e83398da8eb887c9dcc564290878fe598a21b958",
-      "source": "Harrison 22e"
-    },
-    "study/96s/row/28e5e70e55e2088be288@b5155e7a127e5382707d9b91517711a3aa627e89b60e0db0a8d897cc817baef9": {
-      "firstSix": "Patients with an increased INR associated",
-      "locator": "p. 952",
-      "sha256": "90476d9b7275f4b1701062f847e96a5afa6751bcfa80384cdffe30f406812f95",
-      "source": "Harrison 22e"
-    },
-    "study/96s/row/28e5e70e55e2088be288@dceccaa61290c5ceb33b8039299fa52ea47839f1b2150725f59e92a7bfb83614": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "The anticoagulant effect of warfarin can",
-      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
-    },
-    "study/96s/row/2bda2a306773829a9918@2bda2a306773829a9918180aa9db1756f7f47fbd0859fd8ce49801c1b6e6a7f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
-    },
-    "study/96s/row/2dd4bc549c5ebabc1233@9eb299d735fc29a09f87177371d15c4f999bdf8d383f32d05fe5060d8d429e6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1509",
-      "firstSix": "The TF-FVIIa complex also known as",
-      "sha256": "c48a4081b5cd7ce10a2583a5c55d81c843b6b9bf7fecc39aa736f07d1ceb17d2"
-    },
-    "study/96s/row/2dd4bc549c5ebabc1233@d073a3021d9cb8b2d8878ad5f3a438c43edc1e12bc0fbc879a06f46fcf8b52c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1509",
-      "firstSix": "Activated factor X FXa converts a",
-      "sha256": "c7e16d50bd7dab26d622ddfe2c085bc941e2766eb93f823ca8ebdf52aab70205"
-    },
     "study/96s/row/3d9bcd2e49c7d52d75cd@4a5504ef20228877e3bde701f8766aa79131f8560177157be2f115dababe81da": {
       "source": "Harrison 22e",
       "locator": "p. 953",
@@ -410636,72 +410576,6 @@
       "locator": "p. 953",
       "firstSix": "For secondary VTE prevention after 6",
       "sha256": "4fad4715060df1efcce119960a5f3b69b9a37e728517f548d0ddd62137b0e4a2"
-    },
-    "study/96s/row/3fe610bf40858bb05d43@2bc5a5c7f59b35ab83da0006e910829608ea3cc5558089f20a2428e43284a8fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
-    },
-    "study/96s/row/3fe610bf40858bb05d43@5332af02a332571c4c46bc08c826f79c9fa277b5fa3b813a9abd5b4bdedc6243": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
-    },
-    "study/96s/row/3fe610bf40858bb05d43@7ac15f46d19c5ba8e83599724756afccf059028278bd53dd2e7dfa2007db3ac8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Both dabigatran and edoxaban require an",
-      "sha256": "2937d6cb583907bbc1a539f675e26869d1ec64069bf5c9f5bc706ac02e597fe9"
-    },
-    "study/96s/row/540b2d76dae435be15c3@0a333672dc72b01ab22d6065b15e2a8f9f51f6d77aafbbffd4fa585c78f83d28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "Patients with malignancy have a four",
-      "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
-    },
-    "study/96s/row/540b2d76dae435be15c3@8386644306803dafdf6591d846e535f9555595b22b7060b64dca3460f811be29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "In addition many anticancer therapies are",
-      "sha256": "2842006284e33f68bcf74afd4bf70e96828cd12008eee7d1642bd6994388fa24"
-    },
-    "study/96s/row/540b2d76dae435be15c3@e6bafa47cbd0fd336d26b2e12b2db7ff39c7f87d35ad1bb985d39e5ef24db401": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1516",
-      "firstSix": "Patients with malignancy have a four",
-      "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
-    },
-    "study/96s/row/6205cc72dfde585c9de7@6205cc72dfde585c9de7b2d095e1211459ab2e83ede4a94210628a92e3cf1e6a": {
-      "source": "Harrison 22e",
-      "locator": "p. 954",
-      "firstSix": "If andexanet is unavailable the results",
-      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000"
-    },
-    "study/96s/row/797345ebc819551d80cd@dba2c5e6add473582527fbec1e492bea1b8abd0290df33b7e674e03b076a5b25": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "The age-adjusted threshold is equal to",
-      "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
-    },
-    "study/96s/row/8d81d5d131f7a71e36c9@be3972b61bf0671aaedc0022147f3cb01843eadb9c92771c232ea9223b03039f": {
-      "source": "Harrison 22e",
-      "locator": "p. 948",
-      "firstSix": "Typically HIT occurs 5-14 days after",
-      "sha256": "9dc62ee17f9e3b69ac298324c419d25269d7532cab56a6da0fd78fb5c77d1c90"
-    },
-    "study/96s/row/8d81d5d131f7a71e36c9@bee8b8dffb0cde7ce81b9e4e30a95173260df235b7021f92fc344e2f17d0adbe": {
-      "source": "Harrison 22e",
-      "locator": "p. 948",
-      "firstSix": "Heparin should be stopped in patients",
-      "sha256": "43d30b3e1dd582204e12711848a752cb7592539b629204eede27cdaffe7ebf41"
-    },
-    "study/96s/row/91f910063684fb126ced@91f910063684fb126ced73890c954d9f59881908c3934e2d74d14b3e0095d443": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
     },
     "study/96s/row/949bc6f3c641480de9ba@1468988275f8426cc8cc9b2fe1c7f81f5224f17fb337741fda15e91602b0409a": {
       "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
@@ -410727,95 +410601,11 @@
       "firstSix": "Expert consensus recommends a therapeutic heparin",
       "sha256": "5325a922ada01fc612c1c07e1271b085013ccd79bd28794bee692fad0065896e"
     },
-    "study/96s/row/a0fcb49a1b569a5291a5@16719c2af6d6f1d5401ae27402842cfde312c2adfe12779249beb87191b4eaf7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Both dabigatran and edoxaban require an",
-      "sha256": "2937d6cb583907bbc1a539f675e26869d1ec64069bf5c9f5bc706ac02e597fe9"
-    },
-    "study/96s/row/a0fcb49a1b569a5291a5@bb0eabdd4b9dc6d70c02bdc7e30a910b52e8a6aaf8b27e27ac9816abc3e8bb7c": {
-      "source": "Harrison 22e",
-      "locator": "p. 953",
-      "firstSix": "Dabigatran is given at a dose",
-      "sha256": "bd043d3cf21b3dd4eb036cc10526e21cf1be6215b118ce242cd264035d7d607f"
-    },
-    "study/96s/row/a0fcb49a1b569a5291a5@ca674c70be3918f3de1eedd1521be4a3710290c99dc0b98e08ccdee1582a4d64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Edoxaban 60 mg daily AFTER 5",
-      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563"
-    },
-    "study/96s/row/a85b8dee7365bd89e4f4@71a5cf778218e743456bce9c84926b4722110f5412372b041ba292f952cf564e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "Heart rate 100 beats/min 1.5 Immobilization",
-      "sha256": "5d86b2062ebbed38d897d81249436b17202235ef61389f2f7c4ffc26bd73c570"
-    },
-    "study/96s/row/a85b8dee7365bd89e4f4@947cbf61190dd487f8c2470d85f30467ba063227c9a9f669c58855319bb73060": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "Signs or symptoms of DVT 3.0",
-      "sha256": "e71fb30fb49cd93b4a1ca11044eabd96520bbc0f0186b9b58e37eacf9cfbeaa2"
-    },
-    "study/96s/row/a85b8dee7365bd89e4f4@f98a60994f7facaee28602614894117e0ef4d7ba82f40e15fddc9c85c211c8f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "Hemoptysis 1.0",
-      "sha256": "3c8a8225a50a1ef9de8ba365fe92131aa616e59ab5355af20460924b9f5ab22e"
-    },
     "study/96s/row/b21ce15ad7873e05f9ed@b21ce15ad7873e05f9ed9337a63be258940c4660380d7d5802dee074dc2c313f": {
       "source": "Hazzard 8e",
       "locator": "p. 1512",
       "firstSix": "In older adults the most common",
       "sha256": "e58f7720fba375a8611011286ce7fb3843655166e7d58f55f88bde8e1bae73b6"
-    },
-    "study/96s/row/b2a07479e786a2d8dbfc@112893ada470a5ea3a9cb629827dde8d327ab987bab9387417586237a13f5156": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "Recent surgery and/or trauma 2",
-      "sha256": "f03558377a5537b93fe505abb26c3eda0a8b7e03bdee8f46d4a023ed1ad54450"
-    },
-    "study/96s/row/b2a07479e786a2d8dbfc@b4e7c0662990783b9458170e01abf63de8b0016f54f68482c6ba173e084efa87": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "Known thrombophilic disorder 3",
-      "sha256": "557be90edd468dfd0c522278090209e06b9773db60a32a0748f17613d0494da4"
-    },
-    "study/96s/row/b2a07479e786a2d8dbfc@e306f3b2f46b698440c0d73f20d1446f59c6b4ef857d8cd585a7148615475de5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "A cumulative score greater than or",
-      "sha256": "703a1f789e65842b4fc5c99c0824daa3cf1e3dce6b23b0780065bb046b8e757b"
-    },
-    "study/96s/row/b5a5926d2fee7048df11@3aacae9da7335cdb4c0d903a959511c9f8b0092ea9847f81552b15cfd1af128b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1513",
-      "firstSix": "Similarly the median age at diagnosis",
-      "sha256": "14122dcdaa41eb4246af6ace207f9825e8846b87903fb2966b4a0d14a3d42422"
-    },
-    "study/96s/row/b5a5926d2fee7048df11@426b6444f66f420ca6c0d5ef89714044d1f4afb9ad770abc83cf09a69710492f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1513",
-      "firstSix": "TABLE 96-3 COMMON CAUSES OF THROMBOCYTOPENIA",
-      "sha256": "5d8127a864c51f2816f5af857f64f830399ac5398dc2604486adf29374a41986"
-    },
-    "study/96s/row/b5a5926d2fee7048df11@b807bf99543ac1d204f18d8289aac78d7886c682503bed9d8b80b3bc3d57afca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1513",
-      "firstSix": "For example vitamin B12 and folate",
-      "sha256": "4b4e54ce5fc0641a736d2a217c95d28dbb42263355d890d36ff872971f0d02de"
-    },
-    "study/96s/row/b5d8caa0db6c86d00bbd@5957928bf91488baeed7f9aad74d1e021b0b619088977c6f965d98cfc02df44c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Dabigatran 150 mg BID AFTER 5",
-      "sha256": "7454a60739a6dda961d2c21a579fef76b34285946569c5807b35d834b4788546"
-    },
-    "study/96s/row/b5d8caa0db6c86d00bbd@db4f0265f730eba570055185a50d89378784bb0475c1268c90b770b03c6b80df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Dabigatran 150 mg BID AFTER 5",
-      "sha256": "7454a60739a6dda961d2c21a579fef76b34285946569c5807b35d834b4788546"
     },
     "study/96s/row/c19ffebc24f530fb4717@4887f27d76452994f1ae4d4f7b04f66ba62891b54aabdf99df7131df96bc5561": {
       "source": "Hazzard 8e",
@@ -410840,36 +410630,6 @@
       "locator": "p. 1512",
       "firstSix": "The use of subcutaneous heparin for",
       "sha256": "d166b031307cf0dd05a8126b7431be18aadb384232a3bc369afa091bd8114668"
-    },
-    "study/96s/row/c305cc9032eb0d50f6e9@371e7f712cb03929b613e94fa4f3977929bfdded390727482d7b01600edf7385": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1509",
-      "firstSix": "The efficiency of both the intrinsic",
-      "sha256": "e5fa10e93dfd25e44ad15caaca00d1add9514d65f872418ac45532e9f340f09f"
-    },
-    "study/96s/row/c305cc9032eb0d50f6e9@c591197acd98ce4e2329b8457536657aba6fd63a64ec79cf63fbc4f2f98d93d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1509",
-      "firstSix": "Thrombin then converts fibrinogen to fibrin",
-      "sha256": "5fadd4517a4aa20969e3b3db0ade3dc08a6cd4b51d1555dfc85badf903fe0f09"
-    },
-    "study/96s/row/c6018788f39b634d3a18@222b67dd57f9838b7fb3ec7eaa52afee3ffb7dd0da28606916900307fae71b24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1510",
-      "firstSix": "TFPI inhibits the extrinsic tenase complex",
-      "sha256": "56cc26cadbbcbf2d8b0a1f39188603d6935c512d24023f63d94607bb947c8677"
-    },
-    "study/96s/row/c6018788f39b634d3a18@4fe6a5d5d9a9748f8d33c795f5988aa31160bde211077eeae7a4f5be8214979b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1510",
-      "firstSix": "AT binds and inactivates thrombin as",
-      "sha256": "83dddd927e949b6bf0948e622cc6baaaf0b016ab928dd9124458ff5e171db045"
-    },
-    "study/96s/row/c6018788f39b634d3a18@d9acfc7dc22efe0ec118fb374867c55278461d53dd3f66e84162e1e6d0f472a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1510",
-      "firstSix": "Activated protein C in complex with",
-      "sha256": "9aff365a83ee918bf612a802cfdb2cd821c746c1dedae7df182ec7fdebd356ac"
     },
     "study/96s/row/d334224cf0e74c62049f@e2fadfc670452653ff4148d7cb59ac5c9c64616f5b28dc41955ab352384b2240": {
       "source": "Hazzard 8e",
@@ -410925,24 +410685,6 @@
       "firstSix": "Immune thrombocytopenia ITP is an autoimmune",
       "sha256": "c76a8f808196a2b6619438610af5408902c8e98bdbada2bbec221e90178d0bfe"
     },
-    "study/96s/row/eafd8fd0376de13df6de@2dd37b656aeaa1f457e912a15322101f762def178e633c69f89dcc70d5523e53": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Apixaban 10 mg BID for 7",
-      "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
-    },
-    "study/96s/row/eafd8fd0376de13df6de@7ac15f46d19c5ba8e83599724756afccf059028278bd53dd2e7dfa2007db3ac8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Both dabigatran and edoxaban require an",
-      "sha256": "2937d6cb583907bbc1a539f675e26869d1ec64069bf5c9f5bc706ac02e597fe9"
-    },
-    "study/96s/row/eafd8fd0376de13df6de@f7090e89ca558842415450730132e7b1652092d0fc3415de78ad09ba9e2639b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Apixaban 10 mg BID for 7",
-      "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
-    },
     "study/96s/row/ecaebed4fd9efa3ba711@3b1c30f6613f9a7eb3acdb9d940d0ff27b1bce339d8b7ccf198faaf6d3a89a0b": {
       "source": "Harrison 22e",
       "locator": "p. 953",
@@ -410961,42 +410703,6 @@
       "firstSix": "Rivaroxaban 15 mg BID for 21",
       "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
     },
-    "study/96s/row/f3b4d2dc123136bf8720@f3b4d2dc123136bf8720303b863b05c3675a632e96160585e265a48a1c2c18ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
-    },
-    "study/96s/row/fd7127265ff4635ed215@4dff0aa7253897e0db2bda97d5d648893f8c4cecbe2b4f253344103855d7f0ac": {
-      "firstSix": "Reduce SAVAYSA dose to 30 mg",
-      "locator": "section: dosage_and_administration",
-      "sha256": "d5108cc59abc0e173ce1d402a61ee1256b0377e121a351ea13b50b325c87c324",
-      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json"
-    },
-    "study/96s/row/fd7127265ff4635ed215@5f8cdb051b587e80df60539cd32363b3310325e940ada40b80729132278ba72c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Edoxaban 60 mg daily AFTER 5",
-      "sha256": "29f7ec3505192cda520001698d18166a019f23ab0cada8c5c78e3a8b55ab1fa3"
-    },
-    "study/96s/row/fd7127265ff4635ed215@8e3d820b665aa4b01f17a459f6334632e9e496b75edb158909c016bc5502fed4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Edoxaban 60 mg daily AFTER 5",
-      "sha256": "29f7ec3505192cda520001698d18166a019f23ab0cada8c5c78e3a8b55ab1fa3"
-    },
-    "study/96s/sentence/00871d3711cbd674e384@00871d3711cbd674e384f73d683e8ba3894394c918d02f3ba9605608a1390a75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "A cumulative score greater than or",
-      "sha256": "703a1f789e65842b4fc5c99c0824daa3cf1e3dce6b23b0780065bb046b8e757b"
-    },
-    "study/96s/sentence/00e426c93046a4dd41ad@00e426c93046a4dd41ad38283920da029f56be8809eafd1e0e61828c567265a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1521",
-      "firstSix": "VTE without identifiable risk factors ie",
-      "sha256": "39547b1c3ffc33651f1bb74bd3d68449bd9d8f67afd5c78062057c01034f4ef9"
-    },
     "study/96s/sentence/0839fd59c4fe3135257d@0839fd59c4fe3135257d6ad13523dab11db4e229106be879ace184a35ad77bf8": {
       "source": "Hazzard 8e",
       "locator": "p. 1513",
@@ -411009,47 +410715,17 @@
       "firstSix": "טרומבוציטופניה בשנה האחרונה סביבmL 6 100",
       "sha256": "abb493dd2fdddd0e1f1e6a196fedb60cf628e7142ea83f954f723286ef203a3a"
     },
-    "study/96s/sentence/11c649a38c542d8d65e5@11c649a38c542d8d65e59e4b6202271dd0261d3d9322ce01bd00264c72f70a5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Thrombolytic therapy Given the high mortality",
-      "sha256": "7cc3d338aa0deddd4ec48686599cf8b1f93c81e609d5b9b337cfcc0b721a68a4"
-    },
-    "study/96s/sentence/12caf0061041af51b64c@12caf0061041af51b64c309c0754c22eea05d2ed95ced7ceecdd06ff2bb72d1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "Although the increased use of CTPA",
-      "sha256": "268ccf1fef9e71b36328f2fa442bf32e3040e9f23baad7c1594ec10297dc7f6e"
-    },
     "study/96s/sentence/13c234bfd5ed8985025f@13c234bfd5ed8985025fddb28cde86ca6ad66794c1d1d9a6f7b04f9aa5c2d006": {
       "source": "subspecialty/2021_paper.pdf",
       "locator": "PDF p. 26",
       "firstSix": "בת78 שבועיים לאחר ניתוח עקב שבר",
       "sha256": "af64ce038087f492867e4cac4c9ffb79cd8cd8e94569f79c160588acca4d6476"
     },
-    "study/96s/sentence/16697547134342dc7c3f@16697547134342dc7c3f83305120a97462d1676743c8bdc28281db3df6a0817c": {
-      "source": "Harrison 22e",
-      "locator": "p. 947",
-      "firstSix": "Heparin therapy in patients who exhibit",
-      "sha256": "36d8362aa7df4ebc888e29eca9da029445f2773080915a8b61af79a33d74bd2e"
-    },
     "study/96s/sentence/1dc2ccba742deb7737ce@1dc2ccba742deb7737ce4dd1c20f292514b87c8aae1166934e8706442674c742": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
       "firstSix": "The most commonly inherited thrombophilia is",
       "sha256": "6cf3f136637c7c028116cac1ef260ba744561a9f312da7e324837586633a3ba7"
-    },
-    "study/96s/sentence/24a6e3be19884cab6f7c@24a6e3be19884cab6f7c7c7b56313265c02a4ed8af753382b7a81851218702de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "To minimize the number of unnecessary",
-      "sha256": "7130a6653f6f50f151ae1890b20403700f736cfd2537717aaf4ccb4f849be4c0"
-    },
-    "study/96s/sentence/24fd013b47081ba4fe60@24fd013b47081ba4fe60bc7c5b5f708c1266f7a25cac50c827187578a8bf5fdc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1515",
-      "firstSix": "These include nitrates calcium channel blockers",
-      "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326"
     },
     "study/96s/sentence/2cdd3f6fddc2671ee24f@2cdd3f6fddc2671ee24f96940d090e9bea7dd33e768a7289e52c37b7faa7512e": {
       "source": "Harrison 22e",
@@ -411074,18 +410750,6 @@
       "locator": "p. 1520",
       "firstSix": "Additionally as age greater than 75",
       "sha256": "3d4d5579df41e09b7a6587ff87390ec2707d3c683663e94827b0818ddb01546e"
-    },
-    "study/96s/sentence/313c324a9b84199bc0df@313c324a9b84199bc0dfa21932f0a7bf7e36f99515bef7a258ed635ab7982f0b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2163",
-      "firstSix": "Cancer and Venous Thromboembolism For patients",
-      "sha256": "f222c6aa0c7f40a57be09b98776fd9b2e3c848d093112e23295e696c7da088fc"
-    },
-    "study/96s/sentence/32b9aee7e570c3dda4a4@32b9aee7e570c3dda4a4047f89e0bad6d8d697d637c1df290c1184f39ef4366d": {
-      "source": "Harrison 22e",
-      "locator": "p. 936",
-      "firstSix": "The use of activated bypass products",
-      "sha256": "0c85716f34cb51670fab87e3f746ef4ef4f60ca4ea24fec9242b9d5d86f9b71e"
     },
     "study/96s/sentence/399eacc053828c03b86c@399eacc053828c03b86c27d1c1773d3d3de39055e5b51772b92a2a93885a4c9b": {
       "source": "Hazzard 8e",
@@ -411117,18 +410781,6 @@
       "firstSix": "In hospitalized patients heparin-induced thrombocytopenia HIT",
       "sha256": "b34c4e4aa162bf352118d04a07bd1b35b5a2095635d4a0d0d4312da97e9181c5"
     },
-    "study/96s/sentence/45f76cc64840baaab8b2@45f76cc64840baaab8b27dc9d24a0622d5ed325a3892f8b7e9e25833501f5f26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
-    },
-    "study/96s/sentence/46b8034287933dfaad8c@46b8034287933dfaad8c6cf96a3ecbdac4eade4235c35cb726f732c0e415bfc6": {
-      "source": "Harrison 22e",
-      "locator": "p. 931",
-      "firstSix": "The results are expressed in Bethesda",
-      "sha256": "2d056b87345f1c73c4a677d07d0c8e229181d66fa10214bf5189e7c5eb251ac8"
-    },
     "study/96s/sentence/4a5ee2ed430cc9c422c0@4a5ee2ed430cc9c422c0577f1a89173bf492e168a0f30709e0344c8726d36506": {
       "source": "Hazzard 8e",
       "locator": "p. 1519",
@@ -411140,18 +410792,6 @@
       "locator": "p. 1510",
       "firstSix": "Endogenous anticoagulants including antithrombin AT protein",
       "sha256": "1502d4edc5c34ee93c477d6f4b69f47c523950c74ae978dbf7fd4a606f4e2290"
-    },
-    "study/96s/sentence/4c1f6282983b46178697@4c1f6282983b46178697f2b422ede9ca0b7a980d2d13fdefaa4a69082e7ebbbe": {
-      "source": "Harrison 22e",
-      "locator": "p. 923",
-      "firstSix": "The thrombocytope nia typically occurs after",
-      "sha256": "78266a0603c16e93d3cb6c8ec8b2bab7e203e63fb6c694680138447d5225caa8"
-    },
-    "study/96s/sentence/4ce25183a1c054d1adb6@4ce25183a1c054d1adb6a55e9da491ad36e81f0ca0c61998cb4cdd7ec5a73860": {
-      "source": "Harrison 22e",
-      "locator": "p. 2446",
-      "firstSix": "For most individuals with APLS warfarin",
-      "sha256": "3252aecf9ccc0c5b0211596ca139a764d54bc52c19503fc18937c4e2e538ee73"
     },
     "study/96s/sentence/4d68127b27d26f3964f7@4d68127b27d26f3964f73230e0b3fafbcd662049d6a4bc4bb95b4579b78e0405": {
       "source": "Hazzard 8e",
@@ -411179,12 +410819,6 @@
       "firstSix": "Thrombotic events In the ANNEXA-I study",
       "sha256": "6a515f71303530f86fa0f8085572c2b748525a1b8de1b2489fefe8c9c4acdd31"
     },
-    "study/96s/sentence/56e4b3a4d3779b3e5067@56e4b3a4d3779b3e50672827aa434ae589f6937e77ffb58534a44565fb3b242b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "Andexanet alfa a modified human factor",
-      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd"
-    },
     "study/96s/sentence/5bd2f5e969b5f82a7fae@5bd2f5e969b5f82a7faee02b5a423cfb05d27441635558c47082ac10f68fe7cd": {
       "source": "Hazzard 8e",
       "locator": "p. 1515",
@@ -411196,12 +410830,6 @@
       "locator": "PDF p. 9",
       "firstSix": "בן 71 יממה לאחר ניתוח עקב",
       "sha256": "08d0321ebe1c182cbe836e8cbdbbece75172930db48cb699a5a0edf87d2929d1"
-    },
-    "study/96s/sentence/6153e4a9c400b5e2abbe@6153e4a9c400b5e2abbe8e6a92aaaff5f5bbb21a70747ae8bb7ea235853601cd": {
-      "source": "guidelines/PubMed-31380891-Douketis-2019-JAMAIM-PAUSE-DOAC-perioperative-abstract.txt",
-      "locator": "section: CONCLUSIONS AND RELEVANCE",
-      "firstSix": "In this study patients with AF",
-      "sha256": "309d708d9ae8e1374dece7143697cfb1e813c75e3ffb5bf723e56626cf1e4149"
     },
     "study/96s/sentence/625617187a8db92c05a5@625617187a8db92c05a5ee2ec785c938c309c4f1d439c484b043b190d32d50a9": {
       "source": "Hazzard 8e",
@@ -411251,12 +410879,6 @@
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/96s/sentence/80f17c1392d5fe2160ed@80f17c1392d5fe2160ed4ad800a87e919f1d21622da4cea24d67435a9287a949": {
-      "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Consider lower initial and maintenance doses",
-      "sha256": "bac0d393dcbbfa054978e81f6356dad7c2f400981c3292544c430d4c43a6a058"
-    },
     "study/96s/sentence/814704f17478c707c2f2@814704f17478c707c2f2eef74d4be65ff916d102b89ecd9081cfadb21192990a": {
       "source": "Hazzard 8e",
       "locator": "p. 1514",
@@ -411287,12 +410909,6 @@
       "firstSix": "An age-adjusted d-dimer threshold has been",
       "sha256": "4ceb3c956110d95365ab2acb027b74cae1beaf49e300d8f5e50dd3110591c2a1"
     },
-    "study/96s/sentence/887cd6d575cf09b0bd6f@887cd6d575cf09b0bd6f83e2bf7854dc2a81cc967cb5942b67a459ea1a974128": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1512",
-      "firstSix": "It is predominantly a disease of",
-      "sha256": "f6d65c6a7deffbdab2a49e9dd11e469d6af19357438c639f5b1cbf97ebd09947"
-    },
     "study/96s/sentence/8b1194698c3bd3a0ec3d@8b1194698c3bd3a0ec3da39cba38c1a8e4577c8c2506002dac81406b64f76383": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
@@ -411304,12 +410920,6 @@
       "locator": "p. 1512",
       "firstSix": "The PT assay measures the function",
       "sha256": "07c4ee4ed4f672f29d6aeb898d3ddd0b0202365155ad29a4934c07a776a0217c"
-    },
-    "study/96s/sentence/8c51f22f097aa1cc75e5@8c51f22f097aa1cc75e5075bf5354509a3a747e346f09b829116721698dadfc1": {
-      "source": "Harrison 22e",
-      "locator": "p. 437",
-      "firstSix": "Platelet clumping visible on the smear",
-      "sha256": "1e0650197a8b48f6ce5e58dc2d1a162984b34225ba4f0faeefd1ac6c8354c328"
     },
     "study/96s/sentence/8dd92cf12e29b7925cc4@8dd92cf12e29b7925cc40168c00b9e56864b535ddd769e3db47763c8370b9bae": {
       "source": "Hazzard 8e",
@@ -411335,12 +410945,6 @@
       "firstSix": "Hormone replacement therapy to treat postmenopausal",
       "sha256": "6fb6058a7db88629a480759435141b5c570983bfe237f97b0d75e2c71f2303c1"
     },
-    "study/96s/sentence/954f4fd11a04fe12b797@954f4fd11a04fe12b797e8bcb4fa13b40bea64370966d89c094c89da8a5a3e72": {
-      "source": "Harrison 22e",
-      "locator": "p. 2446",
-      "firstSix": "One can consider DOACs in a",
-      "sha256": "b4ea7615448fb14c05e47fa5caac6887276691244a3e50b99372d6a87888b5c0"
-    },
     "study/96s/sentence/95b5b09eff39628c0bd2@95b5b09eff39628c0bd260fe715f1fb276df3875e10f5aa2cee1992560fa1b76": {
       "source": "Hazzard 8e",
       "locator": "p. 1522",
@@ -411352,12 +410956,6 @@
       "locator": "p. 1514",
       "firstSix": "The diagnosis of HIT can be",
       "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
-    },
-    "study/96s/sentence/9ab9da4e5a55007252a3@9ab9da4e5a55007252a303a983ab550c8e07c3f6419e45ced0e920e6bfce34a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1521",
-      "firstSix": "In the ATTRACT trial the addition",
-      "sha256": "42cba9e29e83523ca280e0ad7c676a5e41b199107d12e25e9a2598d78668619a"
     },
     "study/96s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
@@ -411389,29 +410987,11 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/96s/sentence/a2c6e8ac687c57e26bad@a2c6e8ac687c57e26bad6ed541575c809d5bf23bc655279af4baa7c247d7845c": {
-      "source": "guidelines/PubMed-41490105-Righini-2026-ADJUST-DVT-abstract.xml",
-      "locator": "section: CONCLUSIONS AND RELEVANCE",
-      "firstSix": "The age-adjusted D-dimer cutoff may safely",
-      "sha256": "ba3d1d43301f1274903b64dcc3952694a749dcc9676056069eb8d1c246dee97c"
-    },
     "study/96s/sentence/a89a3ae74ddea787831a@a89a3ae74ddea787831af0b1d54944c0415aa4f65b6749b14a2a5d237fe489a2": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
       "firstSix": "Patients with malignancy have a four",
       "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
-    },
-    "study/96s/sentence/a8e0e2ef6c7f2c368d3f@a8e0e2ef6c7f2c368d3ffdd2858e260ecd95bcb60a6117282cbf7e3311e060b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1512",
-      "firstSix": "Acquired hemophilia A AHA is a",
-      "sha256": "be5c9b1f48c012419dc4d4e8ee30ff0e016f3794c24e5d6cd812e96a28ccef3a"
-    },
-    "study/96s/sentence/ae8211446fb8af604179@ae8211446fb8af60417952de2ccf59cb912045a53a336601f16c12670cdb67db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "Although the increased use of CTPA",
-      "sha256": "268ccf1fef9e71b36328f2fa442bf32e3040e9f23baad7c1594ec10297dc7f6e"
     },
     "study/96s/sentence/af7149d59b1f4aa8789c@af7149d59b1f4aa8789c934a221d67b854689410671a94a6ff0b4ef48acc426e": {
       "source": "Hazzard 8e",
@@ -411425,35 +411005,11 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/96s/sentence/b107ae744bd93c330af9@b107ae744bd93c330af900cb6b3228e0f330c61b4543e3059b7bf9d057421532": {
-      "source": "Harrison 22e",
-      "locator": "p. 953",
-      "firstSix": "For secondary VTE prevention after 6",
-      "sha256": "4fad4715060df1efcce119960a5f3b69b9a37e728517f548d0ddd62137b0e4a2"
-    },
-    "study/96s/sentence/b1c2ddf9242aa58f407d@b1c2ddf9242aa58f407d017877dc412f1980f68022e3b005cac024008ffbbcc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1512",
-      "firstSix": "Older adults presenting with an acute",
-      "sha256": "d989a55cf3194fbdea54d4a9c9dfbe4d8a7ab5f668f10f33476780eb14c1e64a"
-    },
     "study/96s/sentence/b225244550e9d614a375@b225244550e9d614a3758bb85efa73fa3a1e335ac42634908bfceb02dda98724": {
       "firstSix": "Both dabigatran and edoxaban require an",
       "locator": "p. 1520",
       "sha256": "2937d6cb583907bbc1a539f675e26869d1ec64069bf5c9f5bc706ac02e597fe9",
       "source": "Hazzard 8e"
-    },
-    "study/96s/sentence/b362122cb9c4600cb724@b362122cb9c4600cb724851d0cdf674d435951e8d5fe17e4748901e8af69fdfd": {
-      "source": "Harrison 22e",
-      "locator": "p. 2839",
-      "firstSix": "Following the first thrombotic event APS",
-      "sha256": "08439145a43d87dddf738a97272c80c9d15fd3ef77dc4b7a5522d507b276eadb"
-    },
-    "study/96s/sentence/b37927dad40b89b454e6@b37927dad40b89b454e61bea00bb20b825e4f5fe0eb04dd8f2c822e42dd318b3": {
-      "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Routine use of loading doses is",
-      "sha256": "eab1eb11dae2acc67b546a0fad233c55ed9fedf970ebca1456b3f77eb690ff86"
     },
     "study/96s/sentence/b4d3f55751486feacec3@b4d3f55751486feacec318997599d833efcc3f7a605ba6dcf2d4317c5c7c48fd": {
       "source": "Hazzard 8e",
@@ -411461,59 +411017,11 @@
       "firstSix": "TABLE 96-6 WELLS PE MODEL A",
       "sha256": "59a43f4d183d45806c215bdb85ba293210fd6bcb399935a4a267f832b6ac9a86"
     },
-    "study/96s/sentence/b71dd621ad66d3dbf554@b71dd621ad66d3dbf5546cf0139d6c2cf90fd8d8830186ee43ee60268d0f544c": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "Skin Necrosis A rare complication of",
-      "sha256": "7e8f94bd081f3585efe3e9890894afc29065a14dbf6b1be97a9e807d56e8d9a6"
-    },
-    "study/96s/sentence/ba7ed21d6181fb816b9a@ba7ed21d6181fb816b9a5b0b45bd6f1d839d2f7aa11c2ad0fcb3ff6bc2a3035f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2160",
-      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
-      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
-    },
-    "study/96s/sentence/c101c045c20554055d96@c101c045c20554055d969e9d84ee5e7e2019e52fc18c837cf115e2c1260419e1": {
-      "source": "Harrison 22e",
-      "locator": "p. 936",
-      "firstSix": "Treatment of acquired inhibitors of coagulation",
-      "sha256": "38607ffa8d02eea7793c026ab6a5561a50af25f99b1466ba21a1a8410fb76f8b"
-    },
-    "study/96s/sentence/c126dfe27309cde46e0f@c126dfe27309cde46e0f8b0aa65af1b631e3185cc207ff89d3c08fffdb799b13": {
-      "source": "guidelines/PubMed-33570602-Lyman-2021-ASH-cancer-VTE-guideline-abstract.xml",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "Conditional recommendations include using thromboprophylaxis in",
-      "sha256": "06135a3c8f11ee226513dfd85a10adb61d04e90720cd217281427433a356b6c4"
-    },
     "study/96s/sentence/c99e1bf6debcb6ee6182@c99e1bf6debcb6ee61820048440344f518e324fd66533250952474c25cce6d25": {
       "source": "subspecialty/2025_paper.pdf",
       "locator": "PDF p. 29",
       "firstSix": "טיפול תרופתי ב ESCITALOPRAM CIPRALEX 100",
       "sha256": "27f17a3c5b092ea643a66a013d32e9f2d3b3d3ed08a582e85372af9d88ef24af"
-    },
-    "study/96s/sentence/d7371509646479ed7e49@d7371509646479ed7e49d6660e7d7fd4ad38230b2f16b90634b8e3ee927baa5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
-    },
-    "study/96s/sentence/da4e253c1b4e18838f72@da4e253c1b4e18838f7224ddcc6164a99e23301f9d97199fcf0a4eb4c0db2dca": {
-      "source": "Harrison 22e",
-      "locator": "p. 948",
-      "firstSix": "TABLE 123-4 Management of Heparin-Induced Thrombocytopenia",
-      "sha256": "0a8427045f91c07dda275f6df3fbe3fcc3d8066f0a497ac8e5c408732ae3a83e"
-    },
-    "study/96s/sentence/e46028d5c660d8954832@e46028d5c660d8954832d3b7538022d5538ec5584296c45b24a8539fdd564c85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1517",
-      "firstSix": "Due to chronic venous occlusion from",
-      "sha256": "3a7c7b5289c753e47fc3221b619d91f84aeb76969514b7a96bb879c178d21cdf"
-    },
-    "study/96s/sentence/eabf9b5cbbcbdd3eeb6d@eabf9b5cbbcbdd3eeb6dd7f525f76d0e17731332bd084d3e0da692a1e271c490": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "For example a patient with high",
-      "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
     },
     "study/96s/sentence/f3ccf33919e8c51edad4@f3ccf33919e8c51edad47cbd520e31666cacad64cf6527161365c7ce0ae54712": {
       "source": "subspecialty/2022_paper.pdf",
@@ -456760,6 +456268,2858 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "study/96s/row/c0b33cc6541083de6d41@1fd53b194f90b9a912fc63bd174ee6792157eed243695aaa33e86d3fbd9b71e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Hemoptysis 1.0",
+      "sha256": "3c8a8225a50a1ef9de8ba365fe92131aa616e59ab5355af20460924b9f5ab22e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Active cancer 1.0 Total points aTotal",
+          "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b"
+        }
+      ]
+    },
+    "study/96s/row/c0b33cc6541083de6d41@d1cb1b6e383b84115e260ba054cabc503b84d8140e94ca9e8df424f4f06a73cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Heart rate 100 beats/min 1.5 Immobilization",
+      "sha256": "5d86b2062ebbed38d897d81249436b17202235ef61389f2f7c4ffc26bd73c570"
+    },
+    "study/96s/row/c51f87da0e9275a48383@112893ada470a5ea3a9cb629827dde8d327ab987bab9387417586237a13f5156": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Recent surgery and/or trauma 2",
+      "sha256": "f03558377a5537b93fe505abb26c3eda0a8b7e03bdee8f46d4a023ed1ad54450"
+    },
+    "study/96s/row/c51f87da0e9275a48383@247f1578f4b307a62f3753501aad2e613125c5421439067c53cb44f2e6c4d085": {
+      "source": "guidelines/PMC9005505-Lavon-2022-SciRep-Padua-score-Israeli-nonsurgical-inpatients-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Nevertheless several studies have reported that",
+      "sha256": "591a9ff40ee9437af8e815a6e6fad4dd52ec04bd94e1581c898543546fd0dc4e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "TABLE 96-10 MODEL FOR DETERMINING A",
+          "sha256": "a5a0aff309ca7cde1a7f62e7fd199ce4dcefe53e82b6e2e01c739072d4086d55"
+        }
+      ]
+    },
+    "study/96s/sentence/6e25adf6f1d1ac2c00a5@6e25adf6f1d1ac2c00a52b66fe42c6926da0aa228e7dc111e76c8853fa8a8d17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Risk of bleeding on anticoagulation is",
+      "sha256": "f571460c6bed51cad6e24d7bdf2129b9e736bf2a92be1b92c5f3789b9c6b0bb1"
+    },
+    "study/96s/sentence/3a084c30ce910d9b093a@3a084c30ce910d9b093aa934a74df804444bfdb98bdac4e45f556b1978218781": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Imaging Chest Radiography The diagnostic utility",
+      "sha256": "5bd1648d5f86d4fa51765c051dd5d71295f65ac851cdff94bcdc0d6f973fa926"
+    },
+    "study/96s/sentence/3ab7b2d7f3ddb6830948@3ab7b2d7f3ddb68309482f8427241ec6c44335225bab62fb360059500fe92f44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In general VTE provoked by a",
+      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69"
+    },
+    "study/96s/sentence/4fa4afa6c6fa7adcdf95@4fa4afa6c6fa7adcdf95d3c2e904a330b74e015e497dde4e29076c2662f9f080": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Proximal leg DVT typically results in",
+      "sha256": "ba62d50ffc60807878585beb1f981a7d7945a895a08d572e30b3e7c4949d0b8e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "For the deep veins involvement of",
+          "sha256": "42bae101106f4c0d549a912e859866da334209749319388c8c4721c60c942076"
+        }
+      ]
+    },
+    "study/96s/sentence/706004991c69840aa8ee@706004991c69840aa8eea43b582defb020a1f4414a4d44fb85919c04b4a51766": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "When a nonheparin anticoagulant is being",
+      "sha256": "551ce1e5c295ff8f21d1a5d0257b1a4ab1ffcaa7832f74944fa6a8c858764a48"
+    },
+    "study/96s/sentence/5dfc9b5d0d9b8544fec5@5dfc9b5d0d9b8544fec54cc0f69638087edb48f3f2cece817729ab6e09ac289a": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "Typically HIT occurs 5 14 days",
+      "sha256": "2c707b0817204ce02b427b16d1aca71ef18fcb808c84fb39ba243c582be1c41f",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "ירידה בטסיות48 שעות לאחר התחלת טיפול",
+          "sha256": "defa4a1907f6c6fec8aeb651aed2dd079546343f0216a2b1d6148cd9c6dedfd1"
+        }
+      ]
+    },
+    "study/96s/sentence/1eb12248544fe7a1b603@1eb12248544fe7a1b603f98d89b02e37775d5daaa09f293919a2c3501b4be800": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "study/96s/sentence/6e8ab09b614375682d18@6e8ab09b614375682d1862e9e0caa5ec3a1f5e0b8290d08f9e35e06fef2845e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "When the VTE risk is high",
+      "sha256": "e3454ba7f61a199a6e2571a69100618351fd9168fdef97469c10acf4bca98455",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "The choice of pharmacologic and/or mechanical",
+          "sha256": "0c7277572aec05feeb35112bfc960d3ec0aaedc0d2e50dc55898eb1a17a43708"
+        }
+      ]
+    },
+    "study/96s/sentence/5bb3057262b9bcda609b@5bb3057262b9bcda609b8a4c4647811e5180efdfc7377c2680a81e54c9d0b530": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "TABLE 96-2 PATTERNS AND EVALUATION OF",
+      "sha256": "001f6512eeb8cc4bec93688b8803571408b182460845bdaa519e73ff8af98705"
+    },
+    "study/96s/sentence/0ba3111059b95060a076@0ba3111059b95060a0765c9fc97a6042b7c358cb9301dbcd92fb39960a080360": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+      "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Age 70 y 1",
+          "sha256": "894cc0e52ec141e05b6c2fe865ba52071b2d35b477ca90454fa922be2a579296"
+        }
+      ]
+    },
+    "study/96s/sentence/e9037acddc45f5b99641@e9037acddc45f5b99641ceabeae7d1fed5336251158df32d412c41106fd37e89": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "בן89 סיעודי ומרותק למיטה מזה שנה",
+      "sha256": "31e0bebd983c3bcccbacc7a9a03ed3b33b6cecbb8930f92ca8f7e46a287ee668",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Immobilization 3 d 3",
+          "sha256": "f18846d26598b05507f993d428cf303d6aeda3e46f0ce2a22c261256ad1c6270"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Age 70 y 1",
+          "sha256": "894cc0e52ec141e05b6c2fe865ba52071b2d35b477ca90454fa922be2a579296"
+        }
+      ]
+    },
+    "study/96s/sentence/242a5b382797cd5a0072@242a5b382797cd5a0072bb8f3f6b4a7376d15ea2e972825ddd4343db36e55fe3": {
+      "source": "guidelines/PMC9152960-2022-treatment-drug-induced-immune-thrombocytopenias-fulltext.json",
+      "locator": "section: Diagnosis of drug-induced immune thrombocytopenia",
+      "firstSix": "Five clinical criteria have been proposed",
+      "sha256": "f82babd305852e418b58edd672684d7c1e84fc433d9e0a01e0d1b70f082afcc6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "The thrombocytopenia typically occurs after a",
+          "sha256": "2a61d724f33ddae839902d25752fd96c23453af8de0e38279991ada8013abe05"
+        }
+      ]
+    },
+    "study/96s/sentence/9e149ea81b109bb00693@9e149ea81b109bb0069359a147ce17439f9cc2fbe9e93a012a67335960c8ffad": {
+      "source": "Harrison 22e",
+      "locator": "p. 924",
+      "firstSix": "If anemia is present direct antiglobulin",
+      "sha256": "d22e8db9767b1da87fa9f648aea4e0924a53eb70841cfb25537c04c093376870",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 924",
+          "firstSix": "In DIC although thrombocytopenia and microangiopathy",
+          "sha256": "9902b9a5af4f7e56d986e9b3b9a309727924193f6803dd1cbb05936acfac681a"
+        }
+      ]
+    },
+    "study/96s/sentence/eefbf5904c92c5f89e45@eefbf5904c92c5f89e4535ef6696261d4d77a8dea76ed8026aa0778367b3c45a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "PE can range from asymptomatic to",
+      "sha256": "00c1e9fcba23e50fa10519738029604e100feb12a72992fb639b6062b0c60a7d"
+    },
+    "study/96s/sentence/d7b95b1fc30b171f913c@d7b95b1fc30b171f913c627cf0d7122a583ee8b6585f368ee90ffdd38c124d6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa"
+    },
+    "study/96s/sentence/c93b68a0808c5284e415@c93b68a0808c5284e415c2ec6f13febf0b62985adb53234725de887fdc0a7629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "The age-adjusted threshold is equal to",
+      "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "The use of an age-adjusted d-dimer",
+          "sha256": "98a740f1e707bea256effd655e4d24a6f242857d88cb37712f95777ee8ed2693"
+        }
+      ]
+    },
+    "study/96s/sentence/8fde345743665f631aa9@8fde345743665f631aa9c4578871843935a6d90832450588fbbe0acb7dc873d8": {
+      "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Routine use of loading doses is",
+      "sha256": "eab1eb11dae2acc67b546a0fad233c55ed9fedf970ebca1456b3f77eb690ff86"
+    },
+    "study/96s/sentence/0c8e2d823af3b7c945a0@0c8e2d823af3b7c945a0cee6edc1a57e68b112495d60fd062bb23b1b5101b34a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Symptoms of acute superficial venous thrombosis",
+      "sha256": "b0c3d74f5fdacc973f16c2ef9bc6239f08c609c84c16899968a421fa2124b990"
+    },
+    "study/96s/sentence/bf04fc0eb8e5a45a5839@bf04fc0eb8e5a45a5839f35f21b105f8898deb5f3842f6e780b39a812cd5bd02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Acquired hemophilia A AHA is a",
+      "sha256": "be5c9b1f48c012419dc4d4e8ee30ff0e016f3794c24e5d6cd812e96a28ccef3a"
+    },
+    "study/96s/row/4f8333c29586e4e92ed6@4f8333c29586e4e92ed6aeaa02f08b7399e06a3dd3cc41fd2176ada2b7f582f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "INFERIOR VENA CAVA FILTERS The two",
+      "sha256": "4cdca3aed4cf9644bf6b98e3b3ef640a6b90c560e0ea5590242b609022924467",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2163",
+          "firstSix": "In most situations place a retriev",
+          "sha256": "d3ed26be3a7d725def4217789620f8150c21dc27316a316906573e1c738c89e1"
+        }
+      ]
+    },
+    "study/96s/sentence/d5fff910b3ec7cc78e9f@d5fff910b3ec7cc78e9f70cdb466400304d9fc0743dd8f9a61579c01e529b04f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "TABLE 96-5 WELLS DVT MODEL A",
+      "sha256": "7eafeebf556c70477e373290222b7f052d64d8c48cfb32dffed357461ae9b282"
+    },
+    "study/96s/sentence/f4a1f9d6a590356e0220@f4a1f9d6a590356e02203a53c20ad5e50a457a0a30f08059ef16b1fd1be37234": {
+      "source": "Harrison 22e",
+      "locator": "p. 953",
+      "firstSix": "For secondary VTE prevention after 6",
+      "sha256": "4fad4715060df1efcce119960a5f3b69b9a37e728517f548d0ddd62137b0e4a2"
+    },
+    "study/96s/sentence/ad76fa7a851249c167c6@ad76fa7a851249c167c61854d079b631c0074ac38f902f088f6766519fd389ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "Extended oral anticoagulation without an end",
+      "sha256": "7cc76d95c23faf503f6765b6475eb1c7541e7b8c16acd6ef9f50f694360312f6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2163",
+          "firstSix": "A persistent risk factor c",
+          "sha256": "199f34c6a587ed18301b6cae7067f555ada111da7b2d3de455943c4b7148964e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2163",
+          "firstSix": "A minor transient or reversible risk",
+          "sha256": "d3ef7a17b9370bf68a10081bffce0ed1b8584e044cdf6a867bbf8fabc36cc86f"
+        }
+      ]
+    },
+    "study/96s/sentence/367425de7be8c5c56232@367425de7be8c5c56232ba4eaccb767e26f9fab60e745cc49f54bfd8f0742b92": {
+      "source": "Harrison 22e",
+      "locator": "p. 2839",
+      "firstSix": "Following the first thrombotic event APS",
+      "sha256": "08439145a43d87dddf738a97272c80c9d15fd3ef77dc4b7a5522d507b276eadb"
+    },
+    "study/96s/sentence/028f771dc859d3b49f82@028f771dc859d3b49f82b6e16ddf1c586be7199fda37ad62170feb6754b7e940": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "There is strong evidence that graduated",
+      "sha256": "69c2e49ca5817c573a41be4837ab4e408dcbb2b52eaeee5809f7a08431dd48e7",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+          "locator": "section: 1.4.2",
+          "firstSix": "Do not offer anti-embolism stockings for",
+          "sha256": "b39e4e7d46024b8c081cb5e37657364570c279350d24ed2ecd176be996ebc6d0"
+        }
+      ]
+    },
+    "study/96s/sentence/d38658d55291b79269da@d38658d55291b79269da009eea82e596b28e1639983377fb451d299bc63dbaf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2839",
+      "firstSix": "For patients with arte rial thrombosis",
+      "sha256": "dd9de99cca5aeaa7fefefc2873a9b3ff67f81991801f976e3861a4aa46ae8a7c"
+    },
+    "study/96s/sentence/d40c4f5b7f6e11c86f11@d40c4f5b7f6e11c86f113e9f57cd3815693b51c2b96adbf5e2dc4ae630b6b9b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Mechanical prophylaxis relies on intermittent pneumatic",
+      "sha256": "3c0142317a7c305db54a725155887993b18952387b1984fa6e0efcf08d8d295c"
+    },
+    "study/96s/sentence/c4188049fb70850c4883@c4188049fb70850c4883b9fc77b71392812f45df737a06b9d705c061efd42374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Although there is no test that",
+      "sha256": "7041c6e46a3c10a6fbba40fffb95147be9b80b69f5858b941e17276b3daf0d4a"
+    },
+    "study/96s/sentence/0f23845a4cc763a5bcc0@0f23845a4cc763a5bcc07712c0adfe089da7b02e4cc7d9577733689b321cade8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "TABLE 290-6 Risk of Recurrent Venous",
+      "sha256": "34b5331b2a667255a95c0b908aa09096297734611be32a5c7ceeea2d2e13984d"
+    },
+    "study/96s/sentence/5e35ec48ad81bb144ad8@5e35ec48ad81bb144ad8a7bb5c7ca0738c11e58c3bbce78ad6bb6eb3e3f4c8ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "TABLE 290-6 Risk of Recurrent Venous",
+      "sha256": "34b5331b2a667255a95c0b908aa09096297734611be32a5c7ceeea2d2e13984d"
+    },
+    "study/96s/sentence/01d7abffa22694bbbeb2@01d7abffa22694bbbeb27caa8630a0245895cbdd16d2644bfdd18cd423082730": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "Plasma levels of PAI-1 the major",
+      "sha256": "8d7fc50ba2622430a758d8bbd67b04784f9f9c0226f50ffbd61fa8efb5d7ee84",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1511",
+          "firstSix": "Age-related increases of plasmin-antiplasmin complex and",
+          "sha256": "c437089c6023a1000c3c8f85c91d502e9b3bb739ea808f640f5f18fc721a2b01"
+        }
+      ]
+    },
+    "study/96s/sentence/2f2bdd076b110ad2b3dc~2@2f2bdd076b110ad2b3dcd21cd0ededbc600e65b1c765f62235c505a3a1f9795a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Additionally as age greater than 75",
+      "sha256": "3d4d5579df41e09b7a6587ff87390ec2707d3c683663e94827b0818ddb01546e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1521",
+          "firstSix": "therapy in general thrombolytics currently have",
+          "sha256": "1e0a53d24bb4987980df9535e78230816da64e5dbc1779dbe2037ebb3683bbdb"
+        }
+      ]
+    },
+    "study/96s/row/7245ca2dd53770681543@0167e05960e4104469dac08ff34959785da6a4ad11517e92ab9468a27db1bb3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "The use of an age-adjusted d-dimer",
+      "sha256": "98a740f1e707bea256effd655e4d24a6f242857d88cb37712f95777ee8ed2693",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "The age-adjusted threshold is equal to",
+          "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
+        }
+      ]
+    },
+    "study/96s/sentence/d4b39df35d144c831d68@d4b39df35d144c831d68d82bb0e494de0330bf402f29f4f322b526b5b53c4c08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1510",
+      "firstSix": "In addition and while still incompletely",
+      "sha256": "a562d989d322c2f8e6385353897fe11b9b443c09f478fd50a34f03f301a300f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1510",
+          "firstSix": "While these age-related changes are not",
+          "sha256": "0e5f91fe44a39d62024b77f1567516a2019fe8266ca4e7db1f0d9379c89d6d7f"
+        }
+      ]
+    },
+    "study/96s/sentence/b680d82313f65e842eec@b680d82313f65e842eeca265f957b1a2d5d5984e3b56bda4ff88211ffc161186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Patients with upper extremity DVT can",
+      "sha256": "778ddfe6e4d6e815d5ea3c0acdea5aa124a7883f01be4c99a38837b681c1a680"
+    },
+    "study/96s/sentence/fe7632aa17e8eb002dba@fe7632aa17e8eb002dba61baa9633205dfced28261a567cb6ca6965e0e933bcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "The Virchow's triad of vascular endothelial",
+      "sha256": "3dc17a097c2a3887cd9e030859cb7268cd16b625d7ed9798af3aae91463f9603",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Epidemiology and Pathophysiology Incidence of VTE",
+          "sha256": "9c6e45362dbc6569b21b039a03d78ee7ff2a5e20392f855c858f72dc991d9328"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Notably the incidence rises with age",
+          "sha256": "1b9160e77a221f8eac778dd52d06330a2d9915d56699499ad1c5fcf8e0671ba7"
+        }
+      ]
+    },
+    "study/96s/sentence/63e46440c2314389c131@63e46440c2314389c1310dca53e903763dc3a6335c9d121e8d534abcc0a89e72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Treatment of Venous Thromboembolism Home treatment",
+      "sha256": "9142df1701e4d8a67c30d04149b50c01e7fe8bf163d7f7f5223c92b9b36f583d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Similarly patients with newly diagnosed PE",
+          "sha256": "aaaf12110bfbf2e8cbcd40d99984cfdffcf613823d22eb739cf8350e966df83d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "The Pulmonary Embolism Severity Index PESI",
+          "sha256": "6449b264a282ea735eb55b1a95b1d7b857d2b5d7d246c3bf5169015e5a367070"
+        }
+      ]
+    },
+    "study/96s/sentence/bbc588c7c1b7703196ae@bbc588c7c1b7703196ae4edce52848a3127584141b8d37341df99679abd19bb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "VTE without identifiable risk factors ie",
+      "sha256": "39547b1c3ffc33651f1bb74bd3d68449bd9d8f67afd5c78062057c01034f4ef9"
+    },
+    "study/96s/sentence/211fa2688aac57393068@211fa2688aac5739306800556f22dea3bb0371e92ff3688db0378c0ce01ccf9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Antibodies targeting platelet factor 4 increase",
+      "sha256": "8a4e5f9fe2a9ac7e0b15e3a756d2dc24cb81763d033b0fb1c747636739251107",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "It results from antibody formation to",
+          "sha256": "f353a0cfab0dfd082d51c718e5493ebb01c3a3e3f09e4d65e34ff6f3905e9601"
+        }
+      ]
+    },
+    "study/96s/sentence/bd6258af5ab94e7cadfd@bd6258af5ab94e7cadfd1d3c861aebab1eeccde7bfc9e6ac1146eaab4780e297": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Reversal Agents for Anticoagulants Heparin and",
+      "sha256": "033a62a9e13cb557ee44833def8e2a4b2247b3e7cc23325eca70e6aee4ee87ae"
+    },
+    "study/96s/row/db8938450518b91d50f9@db8938450518b91d50f9ea619e96c5acc4fac9c4ff0d5fbdb8e880d1235d372b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "Warfarin not DOACs is the standard",
+      "sha256": "e1c346c45cb79a14c2143383b850477ee371f16cc2469ac5d0dd0140b2338dd8"
+    },
+    "study/96s/sentence/4e657fc8a13db3c22222@4e657fc8a13db3c22222fb5f7568bb280e9899da68ea004d9dd66fd4aadcc4cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1510",
+      "firstSix": "Endogenous anticoagulants including antithrombin AT protein",
+      "sha256": "1502d4edc5c34ee93c477d6f4b69f47c523950c74ae978dbf7fd4a606f4e2290",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1510",
+          "firstSix": "tPA converts plasminogen to plasmin which",
+          "sha256": "a4f16ef7256e5ca023ff82dfc512511fc8c7c53c76c083f29c26ea53cda60b65"
+        }
+      ]
+    },
+    "study/96s/row/77c2aab88015ce8e3412@96e02fe49286346dc5a24c2d5c90183aaf62aad6078081a7772e27841122110b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Apixaban 10 mg BID for 7",
+      "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
+    },
+    "study/96s/sentence/05cbce37687e9dff9d88@05cbce37687e9dff9d883230f19dca12feb1f88bd19bac335e1777f68c8125e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 950",
+      "firstSix": "ARGATROBAN A univalent inhibitor that targets",
+      "sha256": "46d7746af94f247896e03d4bbd8d675bd028240af6dd69113911669a3ba8d340",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 950",
+          "firstSix": "In such patients argatroban is most",
+          "sha256": "74c7832a3b8fb7d57162ac64acfd2f1704229cb10ad42dd6bc1aa71266e535f3"
+        }
+      ]
+    },
+    "study/96s/sentence/3e0b455fb0bc034bc126@3e0b455fb0bc034bc126245a3809e53504bcf0adcd45ea4b3dc0eae8198c563d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "To assess for the possibility of",
+      "sha256": "95e5b8bbc9450302797cdf905c3d8def2486849d805f6a5eb19fbbbfa6ee3b02"
+    },
+    "study/96s/sentence/9cc86a6a56eeca7f050a@9cc86a6a56eeca7f050a0a3d801333cd0984b2973408b647b8d7e96a9e996da6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "Patients should be asked about the",
+      "sha256": "66e3a2710c8d44962f236a9043cc121f2604c8ececc03407423f948533a62d4c",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "מדווח על אירוע חד פעמי של",
+          "sha256": "0dbcd4695cc74fa87b37e36ac50f280c643d05eb34672665c9e25c9a34038ce3"
+        }
+      ]
+    },
+    "study/96s/sentence/e6399f8b6cccd76bcf79@e6399f8b6cccd76bcf792169eae885fab1feb41cc2c34eb991eb41d7995aba0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Traditional antiplatelet agents including aspirin nonsteroidal",
+      "sha256": "10350ed2352fbe4ff10e956b8a79c270142627b74998866b35c733e4fd44ff83"
+    },
+    "study/96s/sentence/5aa1928e7747a282ac51@07cbe32c5b39b35cd161f9aade1d1bde8284bea99ede6753badcf713cf6acc9d": {
+      "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+      "locator": "section: Treatment Decision",
+      "firstSix": "When platelet counts are 20 to",
+      "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385"
+    },
+    "study/96s/row/6490e87cdd797d5a9fe8@969e1d12ae570a7671d4fc382b308a0291db7517b721c277ee28d5b8826b055e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Edoxaban 60 mg daily AFTER 5",
+      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Reduce SAVAYSA dose to 30 mg",
+          "sha256": "d5108cc59abc0e173ce1d402a61ee1256b0377e121a351ea13b50b325c87c324"
+        }
+      ]
+    },
+    "study/96s/sentence/1f570b9c9e6bdb8fa2cd@1f570b9c9e6bdb8fa2cdc310d6fbbe4314fe3b868ed56258e1c87ba66994d2c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "The presence of other family members",
+      "sha256": "a70fc0a1e03b972525175fd8fc6d622df992dd83410da3de61065d529893907d"
+    },
+    "study/96s/sentence/0e669bae7437c3f2a1d0@0e669bae7437c3f2a1d069b7f15bbe723a65a0df5557d63f556c0b9ba81d56e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 936",
+      "firstSix": "In con trast to congenital hemophilia",
+      "sha256": "4904aaab6487a7a446402b63836d63a7a67715ef0901a2749699bd95ec44747b"
+    },
+    "study/96s/sentence/0c431204a6aef7260eef@0c431204a6aef7260eef921a99e0e81b6032d64c9e1129b3bee2c8ece07dd296": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "A bone marrow examination is not",
+      "sha256": "bddbf3cfbc2de2c4529d7cf7e06301fce01ee61e8825f7a5d9cfc3d8ea817620"
+    },
+    "study/96s/sentence/81a16c0c42034124c35a@81a16c0c42034124c35add31b5ea96ba3da0e09e6f219bae500bcbca68cc3f83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The PT assay measures the function",
+      "sha256": "07c4ee4ed4f672f29d6aeb898d3ddd0b0202365155ad29a4934c07a776a0217c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1512",
+          "firstSix": "The aPTT measures components of the",
+          "sha256": "cb290ffbd67b69b776b1f2a44c2f3503b321db73836d9d460ea41c438e6e5d27"
+        }
+      ]
+    },
+    "study/96s/sentence/8d9d72bf43390af4fefd@8d9d72bf43390af4fefd9c4083d42b466d5c414719711523386e3eafe581e7c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "study/96s/sentence/92b02cd33c2d533cf9ad@92b02cd33c2d533cf9ad1e77e509028904b82752b71346111dd79988cfe6c204": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "study/96s/sentence/d1885f7bc062adb652e2@d1885f7bc062adb652e211ab8949879116ecadd30f7e41fc58a6d66bacece87f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
+    "study/96s/sentence/aaf8789ec26b246dea39@aaf8789ec26b246dea39531756f94f5c1e605bdf0faf2ce530138f3c1eb6b08e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Entire leg swollen 1 Calf swelling",
+      "sha256": "0251f58b87720e0b29b2c5c86523a714aa793f5523adeaf3290914a2ef3a2a28"
+    },
+    "study/96s/sentence/d62f45373e350c235336@d62f45373e350c2353365401ef95a30b215b307938fe55b5933f74c60e445146": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "סימנים חיוניים חום38 דופק95 לחץ דם",
+      "sha256": "db3679b141dc5308ce71004e94e059efaeaee7e72e73715c350e92ee7e7f3b5e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Heart rate 100 beats/min 1.5",
+          "sha256": "56c41f26c9b5bb4004cf06ec7de88836a1e0c9e6bd77554ea371901b3722acde"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Active cancer 1.0 Total points aTotal",
+          "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b"
+        }
+      ]
+    },
+    "study/96s/row/fccd8f747b6b8db87e93@e68111462b517593894172650b3034528e19c7e489ceea227475ec95423d85e4": {
+      "source": "guidelines/PubMed-33570602-Lyman-2021-ASH-cancer-VTE-guideline-abstract.xml",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Conditional recommendations include using thromboprophylaxis in",
+      "sha256": "06135a3c8f11ee226513dfd85a10adb61d04e90720cd217281427433a356b6c4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2163",
+          "firstSix": "Cancer and Venous Thromboembolism For patients",
+          "sha256": "f222c6aa0c7f40a57be09b98776fd9b2e3c848d093112e23295e696c7da088fc"
+        }
+      ]
+    },
+    "study/96s/sentence/fc7d29233fd81db49a43@fc7d29233fd81db49a4370f1fd0779f80e3e303f251758ee678fa20eceaee40c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Patients with malignancy have a four",
+      "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
+    },
+    "study/96s/sentence/f686efb676db8aa6faa1@f686efb676db8aa6faa1cc6ebc6ca732ce39ce823d395623259555ad838e4958": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "Benefits of whole-leg CUS are the",
+      "sha256": "c134e15ec810af9d4a9f0fa5ebf7bebf7b9b773ab803858de196fd781be17eb0"
+    },
+    "study/96s/sentence/147d3d034a26a00b8aca@147d3d034a26a00b8aca36e28054ca2d44f6731da9176145de641efa99d96cbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "Older adults with an acquired coagulation",
+      "sha256": "fae8ced7327333e37b496744cbc4b71f0526ae1de0a9bc0a7c271e01992323f8"
+    },
+    "study/96s/sentence/da8a2fef46c179a717b2@da8a2fef46c179a717b2e7f5be0eccd39b2589aa4f9e3a3eb2ce25c9ea90fbb3": {
+      "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Consider lower initial and maintenance doses",
+      "sha256": "bac0d393dcbbfa054978e81f6356dad7c2f400981c3292544c430d4c43a6a058"
+    },
+    "study/96s/sentence/ea4736965a6b14814037@ea4736965a6b14814037005e103349de36368569edfb5797d571ab83ffb7b610": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "study/96s/row/c477d08463207a859ec2@3e94cdafa627882a3a3c7895cec08c6880ee5aee20703af39c46541f26fca68c": {
+      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
+      "sha256": "0870c85aa07b9ed9045da5a9af98bf5af5b7da84e100a3e6571a76544c1fe6f8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1520",
+          "firstSix": "Apixaban 10 mg BID for 7",
+          "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
+        },
+        {
+          "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+          "locator": "section: use_in_specific_populations",
+          "firstSix": "Prophylaxis of Deep Vein Thrombosis Following",
+          "sha256": "23b6c29edc857c6338abdab04d66ec0016e51f3ee817075350592dc636ac9242"
+        }
+      ]
+    },
+    "study/96s/sentence/d6ab9eb04f2831d820c1@d6ab9eb04f2831d820c1dff0def8d22e0d2c37be35c85d359fc88f1521eada83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Andexanet alfa a modified human factor",
+      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd"
+    },
+    "study/96s/sentence/f612ea226657ef743163@f612ea226657ef743163eb508b82c44911a5fec94fac3beac86d4ea572b88274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In general VTE provoked by a",
+      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1521",
+          "firstSix": "As such extended anticoagulant therapy 3",
+          "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+        }
+      ]
+    },
+    "study/96s/row/2f65681f44f47d36603e@ab6f3cf7f4e82f3346071b811133ae0cda1a6e92cf9983a2be4aa9a0bad8f582": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+    },
+    "study/96s/row/2f65681f44f47d36603e@3570c32577071f11b3424bef98ea9e373284472512c7b6d574129586825f3e00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+    },
+    "study/96s/row/b4266acf81ec8e7d0e26@16719c2af6d6f1d5401ae27402842cfde312c2adfe12779249beb87191b4eaf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Both dabigatran and edoxaban require an",
+      "sha256": "2937d6cb583907bbc1a539f675e26869d1ec64069bf5c9f5bc706ac02e597fe9"
+    },
+    "study/96s/row/1ebd2757b9e22f5e0077@80e614fd73621c1b1687dd95b22f1b0ed9c333cd83d5c1f80eed8bc58c0d8721": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Dabigatran 150 mg BID AFTER 5",
+      "sha256": "7454a60739a6dda961d2c21a579fef76b34285946569c5807b35d834b4788546"
+    },
+    "study/96s/row/ecba31a288640fef0199@ecba31a288640fef0199f43a44def9149719a50993460595039da09ff9e971e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "It was approved by the Food",
+      "sha256": "68f2406e49ded1a4f8cebc109b945e038d03e406d961fbadd33faa3c6e79b41d"
+    },
+    "study/96s/row/b4266acf81ec8e7d0e26@bb0eabdd4b9dc6d70c02bdc7e30a910b52e8a6aaf8b27e27ac9816abc3e8bb7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 953",
+      "firstSix": "Dabigatran is given at a dose",
+      "sha256": "bd043d3cf21b3dd4eb036cc10526e21cf1be6215b118ce242cd264035d7d607f"
+    },
+    "study/96s/row/f803d1b02a8e035ac187@f803d1b02a8e035ac1874b32c47010c14cb3f1ecf859df3328ddc2cf57896bac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "TABLE 96-3 COMMON CAUSES OF THROMBOCYTOPENIA",
+      "sha256": "8e6a061df6a6dc14e5cddb5b9b9a3208fa6802c1946f8c67f51c35b29dabc0a2"
+    },
+    "study/96s/row/ae7e511ba99ec820f4a6@ae7e511ba99ec820f4a6c43c36ce97747799ff438985776bd84d071f01f5b691": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Dilutional thrombocytopenia may be seen in",
+      "sha256": "4c99309e936a624c848445cb7646ed2b69611febd4dda0988af2329f5bd182fb"
+    },
+    "study/96s/sentence/e798c3e24808f45d2ca1@e798c3e24808f45d2ca157a418d6b1e5f995956323a326bedd0f45082e0f21c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "As the clinical significance of aPL",
+      "sha256": "82bd4393b649ac7d92d4808b7fc0b4c77cbf5e134d8a16aeabc67fb26658e268"
+    },
+    "study/96s/sentence/f17eec1bb8adad85d829@f17eec1bb8adad85d829a36f9ad9cbe4c7540e2e8df35231bd970d10565645b8": {
+      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Quality of evidence Very low Strength",
+      "sha256": "e7344becf66a6b2b53a96cd942298c5288af2cdbce2e5c4c452236a1e16a1a48"
+    },
+    "study/96s/sentence/5723015b335e44a41882@5723015b335e44a418829d8af391d9a479baaf87f43a96bd6c94bdc8c099ad34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "TABLE 96-7 DOAC DOSING FOR MANAGEMENT",
+      "sha256": "017792638438681bc5e81aa153cc5b54647674c1589d59a15fad224f30820093"
+    },
+    "study/96s/sentence/0bccacfc9fa29fa0ed82@0bccacfc9fa29fa0ed8271d95cc1a861e7e66940abe1bf892d2d3d2d52865ee9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "This includes drug-induced thrombocytopenia which is",
+      "sha256": "9f1e8cd5a3ef655e0954d4cdc64c33171cf4c422bc77aeeded6a40496735503d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1514",
+          "firstSix": "While the timing severity and duration",
+          "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
+        }
+      ]
+    },
+    "study/96s/sentence/f05db497e315a579ea55@f05db497e315a579ea550dcdff2cf9de91aae31c6c4f0b12a2132345e04f0f45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "For example plasma fibrinogen levels which",
+      "sha256": "151a57d701d76f1a9356c22dfadff8f3d622a830c4e7cb50f649a075f66d3a4a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1511",
+          "firstSix": "Similarly vWF levels increase approximately 10",
+          "sha256": "376ad557f4958c07aebc909d91fff5769413c3133672789b1c1d392c2c42de54"
+        }
+      ]
+    },
+    "study/96s/sentence/7fa41253b2b65522a98d@7fa41253b2b65522a98d6b584932eb144aa4cf00d7a9d052e7037b968b866095": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "study/96s/row/6490e87cdd797d5a9fe8@305d2f3440003b78897a483cdad0ac4819a97f397e73ea457a1d99ae3834a626": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Edoxaban 60 mg daily AFTER 5",
+      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Reduce SAVAYSA dose to 30 mg",
+          "sha256": "d5108cc59abc0e173ce1d402a61ee1256b0377e121a351ea13b50b325c87c324"
+        }
+      ]
+    },
+    "study/96s/row/b4266acf81ec8e7d0e26@0ebebe01c1bfd2777810c20ac4fc4b3899a33cbe43f0e7e16b8fc57dfd19164c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Edoxaban 60 mg daily AFTER 5",
+      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Reduce SAVAYSA dose to 30 mg",
+          "sha256": "d5108cc59abc0e173ce1d402a61ee1256b0377e121a351ea13b50b325c87c324"
+        }
+      ]
+    },
+    "study/96s/sentence/d8410397cc26520a570c@d8410397cc26520a570c1bcd3a90f5551f391d497e11a842f0ad99574cb1bea6": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "בן 71 יממה לאחר ניתוח עקב",
+      "sha256": "08d0321ebe1c182cbe836e8cbdbbece75172930db48cb699a5a0edf87d2929d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "previous 6 mo 3 Previous deep",
+          "sha256": "2220cfa700f2fb282622cf41d861068e7dddff0141a887b3241ad539926efe5f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Recent surgery and/or trauma 2",
+          "sha256": "f03558377a5537b93fe505abb26c3eda0a8b7e03bdee8f46d4a023ed1ad54450"
+        }
+      ]
+    },
+    "study/96s/sentence/d83ecd7bf752436c951b@d83ecd7bf752436c951b7bbd82e6ece4f5bd91fc145875195c470209aa973ce8": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "בתשובת מיפוי של סבירות גבוהה הסיכון",
+      "sha256": "7908e4e221528a284c1083fa6e769454f88d8a6423afe5730f038f55fac31207"
+    },
+    "study/96s/sentence/d121d06ad5f49ad60e96@d121d06ad5f49ad60e96013d47e27d8d260726807a00c8423f669b21df0fe34e": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "בת78 שבועיים לאחר ניתוח עקב שבר",
+      "sha256": "af64ce038087f492867e4cac4c9ffb79cd8cd8e94569f79c160588acca4d6476",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "סימנים חיוניים דופק120 לחץ דם130/78 סטורציה94",
+          "sha256": "5e74a84abfa4e7eed0757b8ee1d9ec6a2b168a15bba2976d54a542b5b18f317b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Heart rate 100 beats/min 1.5 Immobilization",
+          "sha256": "5d86b2062ebbed38d897d81249436b17202235ef61389f2f7c4ffc26bd73c570"
+        }
+      ]
+    },
+    "study/96s/sentence/9ae3f93a103ad052aa07@9ae3f93a103ad052aa07ecb216b83472cae4323a757ceee45fc7598efd6d91c7": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "בן82 ללא מחלות רקע משמעותיות עבר",
+      "sha256": "80054079928a47e87a7b7d5bba02ec2cd06ee82ceab56066a3eb55f91a348dfa",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "בבדיקות המעבדה מדד ויחידות החולה ערכים",
+          "sha256": "9d182e54f005eaaed3b7d1d3e9703de842475fa318393e7e745f7eae6264a35e"
+        },
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "חסר של פקטור קרישהXI ד",
+          "sha256": "93ff7f6b218ccc4b1be2f01e2cb903d196190f6aa1e39f623f536016cfd15166"
+        }
+      ]
+    },
+    "study/96s/sentence/2f5d3d52a01c06981fc8@2f5d3d52a01c06981fc8b1d1ca0627570ebbee9e3c255d25f9852ad26af5722c": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "טיפול תרופתי ב ESCITALOPRAM CIPRALEX 100",
+      "sha256": "27f17a3c5b092ea643a66a013d32e9f2d3b3d3ed08a582e85372af9d88ef24af",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "סרטן לבלב ד",
+          "sha256": "f9d96761de17f66053d3ae0324be01586fc66d06a09eadba7556f057b430f8ad"
+        },
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "99ד",
+          "sha256": "165b3c0b5afce457598fee67784448f9127adf14476544c77efc0b7a069d9bdf"
+        }
+      ]
+    },
+    "study/96s/sentence/6a728b0a0e2e2e066f3d@6a728b0a0e2e2e066f3d4d76f7ebcfb77d4916551c03104766d223052481ebfc": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "מה האבחנה של המטופל שממנו נלקח",
+      "sha256": "7cf61518fb5801068e6ef0c4db86e613442e7a52635dd940308a820b9869a5cb",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "THROMBOCYTOSIS ד",
+          "sha256": "5fb54b60c950214a3072cca14077606b27a899b57409ce8712cf7307dcd3f17a"
+        },
+        {
+          "source": "basic/2023/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "138ג",
+          "sha256": "022887f48e7555cf53ba49598e8acaf089c5c7bb22eb890ef5dafda4cfb9ed7c"
+        }
+      ]
+    },
+    "study/96s/sentence/5507ca4795c92ec29798@5507ca4795c92ec297982a9a91c264641148d46b99c42d5c06e9446cb7d9afa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "A bone marrow examination is not",
+      "sha256": "bddbf3cfbc2de2c4529d7cf7e06301fce01ee61e8825f7a5d9cfc3d8ea817620",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 924",
+          "firstSix": "Bone marrow examination can be reserved",
+          "sha256": "78493af243abcb697fedef6fcbfbf8fad35900e07bda40b4fd8f4fe7f7c60811"
+        }
+      ]
+    },
+    "study/96s/sentence/9f734669ccc7a32cc8ff@9f734669ccc7a32cc8ffd792f7bea5e8789e25fb1287e89d2618ffec48be8ba4": {
+      "source": "guidelines/PMC9152960-2022-treatment-drug-induced-immune-thrombocytopenias-fulltext.json",
+      "locator": "section: Diagnosis of drug-induced immune thrombocytopenia",
+      "firstSix": "Five clinical criteria have been proposed",
+      "sha256": "f82babd305852e418b58edd672684d7c1e84fc433d9e0a01e0d1b70f082afcc6"
+    },
+    "study/96s/sentence/607cce9d19341bb5a85f@607cce9d19341bb5a85fd17f3d0455da46ffde14c38eefabcb67aa27f0ad824a": {
+      "source": "Harrison 22e",
+      "locator": "p. 932",
+      "firstSix": "However it is highly prevalent among",
+      "sha256": "c144a0d109453562e4040791451a2985636790f8e4e7b93d273e04b967f38639"
+    },
+    "study/96s/row/7331020e19c36c04fb3f@7331020e19c36c04fb3f69896293670756469898546766aed7b32a6d70e4700c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/sentence/4ed8b5bc0f35304ef1c0@4ed8b5bc0f35304ef1c021e22f2d800bd5f105e7de318c8b78f9f655d371b0a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 949",
+      "firstSix": "Because fondaparinux is cleared unchanged via",
+      "sha256": "4096230e01ae81f483c1285ae0b19db29e5a1e7228440c9e91946fa270718ee5"
+    },
+    "study/96s/row/fccd8f747b6b8db87e93@afb956652feb6badee9f3ad6ac7627cd0f1f078819568b04d050c7c0d902bd41": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "Cancer and Venous Thromboembolism For patients",
+      "sha256": "f222c6aa0c7f40a57be09b98776fd9b2e3c848d093112e23295e696c7da088fc"
+    },
+    "study/96s/sentence/a6c3eeaddb9e414eed40@a6c3eeaddb9e414eed40d2f1c0ac82f491b5130311f2e51bc9ef6034d0a9a17b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "study/96s/sentence/10ef3da33f0220c8ca70@76f34bfe250249fd4244ccf94c318490a459cd93b656684499ef6e3a8416e1cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "The use of an age-adjusted d-dimer",
+      "sha256": "98a740f1e707bea256effd655e4d24a6f242857d88cb37712f95777ee8ed2693",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "The age-adjusted threshold is equal to",
+          "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Depending on the type of d-dimer",
+          "sha256": "e8ac2e72205c82f4a286dea65deaad70058492e6fc9593efb341b3aa9b31f54a"
+        }
+      ]
+    },
+    "study/96s/sentence/b3467f11aa4bba0bf042@b3467f11aa4bba0bf0427790d778df011643cce032db3a0144021f996b712221": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Intravenous administration typically begins with a",
+      "sha256": "09b13f03c3a41f56be67a072a6f75de1d65c8dc0686115ed21d0305d43c4168b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1520",
+          "firstSix": "Close laboratory monitoring every 6 hours",
+          "sha256": "323167844cb20c2b1c77460cab608439081fd3e9eaf93f1066a335fc20e4ea82"
+        }
+      ]
+    },
+    "study/96s/sentence/5eb5a980779bf8ef92a7@5eb5a980779bf8ef92a73b92a5fe6ee35d63590c74c7920363c6d40cae0a7421": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In patients with acute HITT or",
+      "sha256": "328c36093242ba3b88d0c70b4493210c0ab52d4e487ce734140049c28d222b3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 948",
+          "firstSix": "Do not give platelet transfusions",
+          "sha256": "9d01bf964c52c41d6bd15a027017b96a662da95c3124449d0cb6ba01447c8fd3"
+        }
+      ]
+    },
+    "study/96s/sentence/5570d7c950d5c2eb28ae@5570d7c950d5c2eb28ae8e150447e43126456d6a7b26ebb0b9f7a1d962bff2be": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "Do not give warfarin until the",
+      "sha256": "679393b9755bab7270055ecc54db770aff4ae4828af657b2d70e8e414188c054",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "Introduction of warfarin alone in the",
+          "sha256": "870584022794d4cc7915eabde74d9ffa11d19ed3a4108b080d611336388013bc"
+        }
+      ]
+    },
+    "study/96s/sentence/77d5dfe49331e06acd6e@77d5dfe49331e06acd6e0cf9e0e194d3f3f414e5facc5830a3c0e8dd89740727": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "A thorough medication history including the",
+      "sha256": "0897625dff6de8de76d06764b59923b6a15b8cbdb2f4cdf3e21e46e898148ef0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1511",
+          "firstSix": "Patients may need to be asked",
+          "sha256": "74ab9d335b7f3319cc69a1dd2426b394c12bf773caee6f40cf184ffa79c20eb7"
+        }
+      ]
+    },
+    "study/96s/sentence/25a66c42cd7a7e945f5c@25a66c42cd7a7e945f5c8f5e7667944b7a186d54baadbf0703ddcb893f741a07": {
+      "source": "Harrison 22e",
+      "locator": "p. 947",
+      "firstSix": "With this test therapeutic heparin levels",
+      "sha256": "a0f230d2eb7087082235b6560fab12ea07227a1f839ab3262b20d010cc80eccd"
+    },
+    "study/96s/sentence/0e43e134a8ad1bb494e6@0e43e134a8ad1bb494e616283f4e618430209ca2096d7073189a6597e2a8ceca": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "2 Heparin-induced thrombocytopenia HIT is not",
+      "sha256": "3cc0189c76d4f1bee8b8a5a93da3c6a952e47338131bdd9932c423f826cc8971",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 948",
+          "firstSix": "TABLE 123-3 Features of Heparin-Induced Thrombocytopenia",
+          "sha256": "24095d7456352917523dd5f17ba2d4c966d1b401475a3fb564b6f18cf9884226"
+        }
+      ]
+    },
+    "study/96s/sentence/f064b825f806346e480b@f064b825f806346e480b5ddc8ab6790291dae5ff4b8182fd8dc062a0f989b221": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "For example a patient with high",
+      "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
+    },
+    "study/96s/row/10f0c742c9e7c79f860e@0902d59aa8e7b31a358dbcb103fda0c4cc60bf29a49cab1a557f9e4ede6c525f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Polycythemia from dehydration chronic hypoxemia or",
+      "sha256": "81fbfa6155a27359bbb5bf465023761a9dea1461b72f9a3f73e380b0831cbe66",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "Myeloproliferative neoplasms including polycythemia vera and",
+          "sha256": "b948a242d0cfd2ec9f882b3a5663dc614cabf2f4bae87fdb4b1d4619dd7f0b55"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 819",
+          "firstSix": "E CLINICAL FEATURES Although PV is",
+          "sha256": "7f16a85dbd97a05675bf97040b5a6cbe8aac1e1c98d6e3ca6abfeb3e6526ed4d"
+        }
+      ]
+    },
+    "study/96s/sentence/20ac772ee50602c9dd8d@20ac772ee50602c9dd8d7f89e92258ccd47c06b9a85d1ada5c91d3b4358b0a9e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2161",
+      "firstSix": "The diagnosis of PE is very",
+      "sha256": "3863157a39b984f004447e0dc8ed4a517d4ce61935bdb8817a810fc1472d61e4"
+    },
+    "study/96s/sentence/0a86a1a406b1b90e95d6@0a86a1a406b1b90e95d68edc862d254f6bf147075f255b11d70c7f0f214edb96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "For example plasma fibrinogen levels which",
+      "sha256": "151a57d701d76f1a9356c22dfadff8f3d622a830c4e7cb50f649a075f66d3a4a"
+    },
+    "study/96s/sentence/1a76b110481f2e84cfd8@1a76b110481f2e84cfd812d9e8c54a4a4b9eccda78917c2004c0966c70cea121": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Hormone replacement therapy to treat postmenopausal",
+      "sha256": "6fb6058a7db88629a480759435141b5c570983bfe237f97b0d75e2c71f2303c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1390",
+          "firstSix": "The well-known higher risk of thromboembolic",
+          "sha256": "e4ca855ed91805f4b06d943ee3de5fcdc746372a4308a5544cd4c8fa8b600666"
+        }
+      ]
+    },
+    "study/96s/sentence/397853085d2d05d8afc1@397853085d2d05d8afc1702a4f2c876ec869c834e3d0cd3eac9ed5a1f05570b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 947",
+      "firstSix": "It is useful to measure anti-factor",
+      "sha256": "22a529e61ef77782032d7bff290199293787b3fab717c3200f36526ed47e4497",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 947",
+          "firstSix": "Heparin therapy in patients who exhibit",
+          "sha256": "36d8362aa7df4ebc888e29eca9da029445f2773080915a8b61af79a33d74bd2e"
+        }
+      ]
+    },
+    "study/96s/sentence/f5a106f805066e9fcc8c@f5a106f805066e9fcc8c81ce348147cdd0cb9482c02cc5a60ad621bff1216528": {
+      "source": "guidelines/PMC10770234-2023-primary-immune-thrombocytopenia-diagnosis-fulltext.json",
+      "locator": "section: Diagnostic procedure (Fig. 1)",
+      "firstSix": "While pseudothrombocytopenia is considered to occur",
+      "sha256": "83a3ccf68650f408d4ccc041c5970aaea9096418debc93f4b8ea7077ca2b838f",
+      "also": [
+        {
+          "source": "guidelines/PMC10770234-2023-primary-immune-thrombocytopenia-diagnosis-fulltext.json",
+          "locator": "section: Diagnostic procedure (Fig. 1)",
+          "firstSix": "When possible assessing platelet count immediately",
+          "sha256": "25260e83aa19cd9183c33a10bd2598765356406950b00efe02b39187ce818591"
+        }
+      ]
+    },
+    "study/96s/sentence/1f87d86ad2d3071189ad@1f87d86ad2d3071189ad1dd85fb2de0045848e8fb0ac43b31e37b271b194e762": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Additional known risk factors include recent",
+      "sha256": "bed54e316d19c684a338901d2cd0a29966997b56217335745e6ca3b0621ebcd7"
+    },
+    "study/96s/row/81f898ec2d9f7576f346@81f898ec2d9f7576f3466001b89162a3e06ecc0ad4bacd39c47bae8e579291a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "The thrombocytopenia caused by the platelet",
+          "sha256": "bc0df4a2f447c62dc27447ee5441f27c4a78b8f29bd16d9e356ad71ed319cc38"
+        }
+      ]
+    },
+    "study/96s/row/03972993e24feefa0af2@03972993e24feefa0af218430119f5641a00bb2e6884f5f086816fb557f1d3a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "בן79 מתחיל טיפול אנטיביוטי ב Trimethoprim-Sulfamethoxazole",
+          "sha256": "71630c2ebbb37d391478e5e0af6f08c7fedfd75b285ec9e19479a04abb507c9b"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "5 ימים לאחר מכן נצפתה ירידה",
+          "sha256": "fcf850d1fdd1c918e1babfdf3ec97c0fba67b5b2df1eb697b805ae25dc910cdb"
+        }
+      ]
+    },
+    "study/96s/row/c477d08463207a859ec2@cdbf42c92235a347f3823013fc8fca7bab1ab0af2400304234ae19d856430d93": {
+      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
+      "sha256": "0870c85aa07b9ed9045da5a9af98bf5af5b7da84e100a3e6571a76544c1fe6f8"
+    },
+    "study/96s/sentence/c877ae286f292fc165a1@c877ae286f292fc165a14ba2b0dbf4789a354e463e6c4802d48ca8ca210d4d8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2446",
+      "firstSix": "One can consider DOACs in a",
+      "sha256": "b4ea7615448fb14c05e47fa5caac6887276691244a3e50b99372d6a87888b5c0"
+    },
+    "study/96s/sentence/c93566ae70f408ad70ae@c93566ae70f408ad70ae05fc218d5ac868aa8ca3523fdb898112325f72de5b0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Thrombolytic therapy Given the high mortality",
+      "sha256": "7cc3d338aa0deddd4ec48686599cf8b1f93c81e609d5b9b337cfcc0b721a68a4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2162",
+          "firstSix": "Risk stratify Normotension plus normal RV",
+          "sha256": "aa576d85644228c9e7587ad473686fb020901f1562448c7b90c905f7abc99045"
+        }
+      ]
+    },
+    "study/96s/sentence/72b37cb37856411a7e19@72b37cb37856411a7e1924d24a0d785b545a3f83620efefac84bcbac625d3ed2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "A cumulative score greater than or",
+      "sha256": "703a1f789e65842b4fc5c99c0824daa3cf1e3dce6b23b0780065bb046b8e757b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "For example in medical patients the",
+          "sha256": "d047e88858a0ba9288df7511a0a2ebd10bf7681640bbfb30c67f76da937dd0d3"
+        }
+      ]
+    },
+    "study/96s/sentence/1ae4e5c2a9ad4dcae955@e5ecb95e402cfa75b2a220a692fac5f47a86fa2d2a53b46a6ec9a5ecfeeb6160": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Immune thrombocytopenia ITP is an autoimmune",
+      "sha256": "c76a8f808196a2b6619438610af5408902c8e98bdbada2bbec221e90178d0bfe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1514",
+          "firstSix": "Primary ITP is diagnosed in the",
+          "sha256": "97bdee79ad50987a754de3d189fcac3b4275a1fc27ebb085e03b5310e4c5418f"
+        }
+      ]
+    },
+    "study/96s/sentence/6562a62a9fc883a77b86@6562a62a9fc883a77b86b43dd24f0645fd7d1ddc5ee1155ea1a7ee133c6b5f15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However V/Q lung scanning remains clinically",
+      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+          "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+        }
+      ]
+    },
+    "study/96s/sentence/a07a65b607e52cf788e4@a07a65b607e52cf788e4129b855f64340259a5d1a6050bcdee472cb7bc3e483e": {
+      "source": "Harrison 22e",
+      "locator": "p. 475",
+      "firstSix": "In acquired neutralizing factor antibodies notably",
+      "sha256": "f6958009327fae6f33b932f8911dd0417176033417fe9479445f4bf2e88558da",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 475",
+          "firstSix": "In this assay normal plasma and",
+          "sha256": "66fc1391d1c6eac217d6b7cc3ab000cf11257a5bd06dfa3c7c25e1d793a00766"
+        }
+      ]
+    },
+    "study/96s/row/dda3596314bf191b4d55@dda3596314bf191b4d558d6694134d571767154c638523100945cd4f892a1bc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "TABLE 96-3 COMMON CAUSES OF THROMBOCYTOPENIA",
+      "sha256": "8e6a061df6a6dc14e5cddb5b9b9a3208fa6802c1946f8c67f51c35b29dabc0a2"
+    },
+    "study/96s/sentence/9cf505edbf4a74d70e5e@9cf505edbf4a74d70e5e66888b8ef7a651895d335b6823a9e77849077c59302c": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "When a nonheparin anticoagulant is being",
+      "sha256": "551ce1e5c295ff8f21d1a5d0257b1a4ab1ffcaa7832f74944fa6a8c858764a48"
+    },
+    "study/96s/sentence/4f0e765b65682a150ca3@4f0e765b65682a150ca39c2dc2418046e22d6281e7bc1197bbd203884dbd417d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Additional benefits of CTPA over other",
+      "sha256": "a58e64ca395ecc42ede6f16c3aafd8c2503155dcd19c01a116dee80cc0a246ee"
+    },
+    "study/96s/sentence/57eb285837806661f3fb@57eb285837806661f3fb7be95908b744a668390583f330d2e6eb0be10c5c556b": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "Typically HIT occurs 5 14 days",
+      "sha256": "2c707b0817204ce02b427b16d1aca71ef18fcb808c84fb39ba243c582be1c41f"
+    },
+    "study/96s/sentence/b8c42220e37164b91f9e@b8c42220e37164b91f9e05e60d7658aed83c31cd1474ba59d5632f0734c69d5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "A number of other medications commonly",
+      "sha256": "8aba2e11cd8fb07b2a531584fbeb91bfe4ed59a1fbb21c798dc9eeaefebc06e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "These include nitrates calcium channel blockers",
+          "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326"
+        }
+      ]
+    },
+    "study/96s/sentence/2731960387b1a44f4071@2731960387b1a44f4071c67937388f016002954fc04c9fb01543eed355a2bc63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Chronic liver disease may cause abnormalities",
+      "sha256": "260360244dee553431e8927758b9ef9d7669c7c604f97fc0983a7d17266f3f3a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Similarly acute and chronic kidney disease",
+          "sha256": "5a7ee77b572c06f56dc84d153b1af2733bf01e131dec8c0b32310508feb327cd"
+        }
+      ]
+    },
+    "study/96s/sentence/540218f194d06f4aa6b2@540218f194d06f4aa6b23e436f31a57a75e36979a3ff31c7e850ea3e55dbce74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "TABLE 96-5 WELLS DVT MODEL A",
+      "sha256": "7eafeebf556c70477e373290222b7f052d64d8c48cfb32dffed357461ae9b282"
+    },
+    "study/96s/sentence/8b76e842951d281f56c0@8b76e842951d281f56c0647b4d46e7f08f97e3827ab5d2d805a629d3760c4292": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Less commonly occurring risk factors include",
+      "sha256": "59dca0c7ea107f06aeeb84aa2ebf546d1599b8c71469f8d04ad2d9697c17e3f3"
+    },
+    "study/96s/row/2f65681f44f47d36603e@fd909e331297ef5247376e1be4d583e59089869c8b052b681ff9b5685e3d0cb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Outpatients with a low clinical probability",
+          "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2159",
+          "firstSix": "However patients with a high clinical",
+          "sha256": "d0375048113f23b18bc18f0455d4663cdf0ff30e0e6070d6e29e8457562e32a1"
+        }
+      ]
+    },
+    "study/96s/row/e0be93554495e11c0f87@7bb0a5ad1e8d2a1ff8b1f72a289ddf42527be236535dbc2260efe191622eed3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "History of DVT 1 Alternative diagnosis",
+      "sha256": "54cfb661342fb7050d09fa0e61e8957ec5aa14cb7844c6562d04015c02ea1b8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Active cancer 1.0 Total points aTotal",
+          "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b"
+        }
+      ]
+    },
+    "study/96s/sentence/dedbe365f7e320342fe6@dedbe365f7e320342fe663be3cd243f93795bcd8133ee82d743a968d421619ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Additional signs and symptoms include hemoptysis",
+      "sha256": "20b7cc4392a6ee91dd76c4e0de8bc2cbe2cc3714adf788d670d3bc27beba3060"
+    },
+    "study/96s/sentence/998eaafe5fd3b2cfa29a@998eaafe5fd3b2cfa29af6c96b53c1fc3b00e3fe33eb5ce7326e7b0ec2d0bf6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 925",
+      "firstSix": "In patients presenting with new thrombocytopenia",
+      "sha256": "a5f689e7ef531b4d820e294b65a7bd1da182e12dedec40fa8e4f52bb68012775",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 924",
+          "firstSix": "THROMBOTIC THROMBOCYTOPENIC PURPURA AND HEMOLYTIC-UREMIC SYNDROME",
+          "sha256": "8208b016a9290d0c11189b17f64c4037ba4c163c243fe519805452c5620e301e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 925",
+          "firstSix": "TREATMENT Thrombotic Thrombocytopenic Purpura TTP is",
+          "sha256": "c8853549bad8d0dd6ea2f860d9b2253b55d25cb242f318ba0bf754c211aa0666"
+        }
+      ]
+    },
+    "study/96s/sentence/a87e39fc8ee221246677@a87e39fc8ee2212466775266682bbca5131fd0bef43851825b23aa17872d293e": {
+      "source": "Harrison 22e",
+      "locator": "p. 924",
+      "firstSix": "THROMBOTIC THROMBOCYTOPENIC PURPURA AND HEMOLYTIC-UREMIC SYNDROME",
+      "sha256": "8208b016a9290d0c11189b17f64c4037ba4c163c243fe519805452c5620e301e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 924",
+          "firstSix": "The PT and aPTT are characteristically",
+          "sha256": "a3c7c0adc3c8e679de92c2628562c0baa494b97188b722bc9703989dbee8942e"
+        },
+        {
+          "source": "guidelines/PMC10770234-2023-primary-immune-thrombocytopenia-diagnosis-fulltext.json",
+          "locator": "section: Diagnostic procedure (Fig. 1)",
+          "firstSix": "When a Coombs test is negative",
+          "sha256": "c4eb8f1a5caf11b9595708d32b5506aecf2b1b980043a28cb06673f270f036a6"
+        }
+      ]
+    },
+    "study/96s/sentence/ae496c17a726a5e6cee4@ae496c17a726a5e6cee4e04f8cd413c2fb19e170d15a67eb4d2cbc1ce949bd22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "For example a patient with high",
+      "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
+    },
+    "study/96s/row/f47005e93ae58e5ba699@85c2bec2f026a527a59cba3fd31906fc9a89ace31da1342045080ab402de61f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 949",
+      "firstSix": "LMWH is cleared almost exclusively by",
+      "sha256": "6f6063f7c4d1ac0cddcd801bdf1b3e617f03e87db657c341eb0daef0be4eb97c"
+    },
+    "study/96s/sentence/a9b2497b5dc28ce0ecc3@a9b2497b5dc28ce0ecc343acfe651e8ce703a5156e846dfb8cdb5d73eeafdcd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Acute and chronic infections including hepatitis",
+      "sha256": "b843d2d2b32baeb01891631097ad86be731663c4231f99b94f5318f61c16a9f1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Finally secondary ITP can also be",
+          "sha256": "90f2e3a77a2f79bdd39a5aa94ea51ab17df6008e29b5c41e00a5a8923b3d996f"
+        }
+      ]
+    },
+    "study/96s/sentence/a1f873a2e01583715341@a1f873a2e015837153411b8165d668f00a9b2225f75c7cc14385ee780a369b49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "It is a valuable alternative test",
+      "sha256": "63e6a53ad094be0fd1160edec6153090d8405ed11dc9fd10a2388772d27a31fb"
+    },
+    "study/96s/row/76856efda85f4090f010@76856efda85f4090f0104fc416d9e76bfacdda6f1833489f8f3ce22095de82fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1219",
+          "firstSix": "In addition linezolid may cause significant",
+          "sha256": "070b4f77575c27818786251be443e1ac1fdf040590eb3c8e6025e13bd7c15ae8"
+        }
+      ]
+    },
+    "study/96s/sentence/4c0855eca263d130f322@4c0855eca263d130f322ee58e11b68afca3ffca8609b80000a9188d53ad42db4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Older adults presenting with an acute",
+      "sha256": "d989a55cf3194fbdea54d4a9c9dfbe4d8a7ab5f668f10f33476780eb14c1e64a"
+    },
+    "study/96s/row/10f0c742c9e7c79f860e@c9021ecef2d636b0c33ed6cefd9d391708e9eb56eff9a23b6775d43d6e1e62df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Myeloproliferative neoplasms including polycythemia vera and",
+      "sha256": "b948a242d0cfd2ec9f882b3a5663dc614cabf2f4bae87fdb4b1d4619dd7f0b55",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "These patients especially those who have",
+          "sha256": "4cb26d69ba41a2d05139072dea0e2dfdc37954e9667f239699295619cafae643"
+        }
+      ]
+    },
+    "study/96s/row/04eba4539c56bbd7d1f4@bff052f099a7669dd32241a3fca8036951f38e6e1e390f072df45c2c7c0ade51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "A low clinical probability DVT unlikely",
+      "sha256": "dab1cdda02a0842ccb79b4250254167c8ea371db692e7e6514554a17507ed522",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Laboratory testing Similar to its role",
+          "sha256": "a6f70202315c6d20e5b182a147c648a6479d0ea8947791c20bd380e065a73217"
+        }
+      ]
+    },
+    "study/96s/sentence/972ecf81105cddd1a164@972ecf81105cddd1a16495c4f22a3022b897856b201c6d88da73f7258441ee84": {
+      "source": "Harrison 22e",
+      "locator": "p. 2446",
+      "firstSix": "One can consider DOACs in a",
+      "sha256": "b4ea7615448fb14c05e47fa5caac6887276691244a3e50b99372d6a87888b5c0"
+    },
+    "study/96s/sentence/05ebcf6c38b5ff826b1a@05ebcf6c38b5ff826b1ac29a41e0d75c050f7e8c38cc87995cd55944586170e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "A number of other medications commonly",
+      "sha256": "8aba2e11cd8fb07b2a531584fbeb91bfe4ed59a1fbb21c798dc9eeaefebc06e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "These include nitrates calcium channel blockers",
+          "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326"
+        }
+      ]
+    },
+    "study/96s/row/f47005e93ae58e5ba699@d0d12a8d7cfa08afdf5d2528f54271c850e1092992a373898b949b909397fced": {
+      "source": "Harrison 22e",
+      "locator": "p. 949",
+      "firstSix": "Because fondaparinux is cleared unchanged via",
+      "sha256": "4096230e01ae81f483c1285ae0b19db29e5a1e7228440c9e91946fa270718ee5"
+    },
+    "study/96s/sentence/61007d1a65e6eb93b7b1@61007d1a65e6eb93b7b1dea26d9ce6a2731323de1cae3929f5db6044e1757dbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Unfortunately the majority of patients presenting",
+      "sha256": "417b9426ddf7d7060ba7da7c5707dc98ea838fd868aabb6c330d99e46a7f7551"
+    },
+    "study/96s/row/b4266acf81ec8e7d0e26@0612563a864607a1ec85dbb2e615a228955b29c788c229653e3320fc2a1a2523": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Edoxaban 60 mg daily AFTER 5",
+      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563"
+    },
+    "study/96s/sentence/d9f8db311acf1edb493d@d9f8db311acf1edb493d3fc391459a89c79f01f4f6a8618857d7c12c0906443b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "For example a patient with high",
+      "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
+    },
+    "study/96s/sentence/b441beea366be4e4a9ae@b441beea366be4e4a9ae4d0c45365308d0756a13d48ab24f031be835ea3e7cb4": {
+      "source": "guidelines/PubMed-41490105-Righini-2026-ADJUST-DVT-abstract.xml",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "The age-adjusted D-dimer cutoff may safely",
+      "sha256": "ba3d1d43301f1274903b64dcc3952694a749dcc9676056069eb8d1c246dee97c",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41490105-Righini-2026-ADJUST-DVT-abstract.xml",
+          "locator": "section: IMPORTANCE",
+          "firstSix": "The age-adjusted D-dimer cutoff age 10",
+          "sha256": "83381d31eb3550b8046d86782f0c89ca7d6925f8ac43436a297f7826e32b8b20"
+        },
+        {
+          "source": "guidelines/PubMed-41490105-Righini-2026-ADJUST-DVT-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "Among the 2169 patients with a",
+          "sha256": "87d375001038f26265c2e4ac06f12e1af1b8178b135f50f4d179a1892d826d12"
+        }
+      ]
+    },
+    "study/96s/sentence/8af16607e1342e3562a2@8af16607e1342e3562a225dea5692524e443ebdaf6693e440cc22452521c7aca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Given the potential sideeffects of corticosteroids",
+      "sha256": "f233bf4522991dff47257b87fd268164b391866344879561a1fe04256f015b47"
+    },
+    "study/96s/sentence/4fff07244305f30cdcf1@4fff07244305f30cdcf13ae35f0b9f88487cdf65024b4e2b34c541ed2b5861cb": {
+      "source": "basic/2026/questions.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "חום לסירוגין מזה חצי שנה ד",
+      "sha256": "468c040abb348c874fae8860afa49ecaa12acb2019fdf86e2939e12f94464281",
+      "also": [
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "סיפור משפחתי של אב שנפטר מהתקף",
+          "sha256": "10a5d98acc3ecef324a15381b4c0da21a95884500018aa4519cb084770be41bf"
+        },
+        {
+          "source": "basic/2026/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "107ב",
+          "sha256": "8d4dd2a502a8b6202e12c24833fcfbf6d93a360b083b3dd7d002c287829f0206"
+        }
+      ]
+    },
+    "study/96s/sentence/7f810aa0dd393da9dea5@7f810aa0dd393da9dea58df475e2d8b4eee38052db3ff49f4dc8d6fd861261f8": {
+      "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+      "locator": "section: Treatment Decision",
+      "firstSix": "In patients with immune thrombocytopenia ITP",
+      "sha256": "d14ecae5baef44632e38600ef6b234fcc2613303846fe1526f590aa111117a35",
+      "also": [
+        {
+          "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+          "locator": "section: Treatment Decision",
+          "firstSix": "When platelet counts are 20 to",
+          "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385"
+        }
+      ]
+    },
+    "study/96s/sentence/f0acb9ac4a2be25a15e0@f0acb9ac4a2be25a15e0b958f193506b19853754649b80343b131a564578b137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "However clinical assessment alone cannot accurately",
+      "sha256": "036d87d745929d0c8a2d23cd06de8eddf1052fe23cb53f5a2235a8cf15d77f1d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1517",
+          "firstSix": "The integration of clinical prediction models",
+          "sha256": "165dc2e5d3069646ff8fd56153240031193528ebfba356cb02285b34187ec5d7"
+        }
+      ]
+    },
+    "study/96s/sentence/dac7758ac3dcfde45f27@dac7758ac3dcfde45f2755a87d10a43184014d05b27f7f097e3bc3f66bf98e39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Both dabigatran and edoxaban require an",
+      "sha256": "2937d6cb583907bbc1a539f675e26869d1ec64069bf5c9f5bc706ac02e597fe9"
+    },
+    "study/96s/sentence/af1f20490c3f39bf45bb@af1f20490c3f39bf45bb8dd7178707c55b32725cab00103571d289d761a00976": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However older patients with multiple comorbidities",
+      "sha256": "cad61e5041fdcfe15287fe79c4ed4de59ceb3aab119ba804e81e0a83547479d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Socioeconomic factors such as limited financial",
+          "sha256": "34c9d860e6f0b856bb11decddd4e69849772b0fadc7f599beb0a86d46c2cdd48"
+        }
+      ]
+    },
+    "study/96s/sentence/3574955487b548a656a1@3574955487b548a656a11662ffe023be3b836576bd5378f0f3e94df8ec590bfb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "The most commonly inherited thrombophilia is",
+      "sha256": "6cf3f136637c7c028116cac1ef260ba744561a9f312da7e324837586633a3ba7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "Acquired thrombophilias in older adults include",
+          "sha256": "92df1a59177b3d9f3cebfea532d5e90afe2eeaf391eb02f27d2d84a3ce54034c"
+        }
+      ]
+    },
+    "study/96s/sentence/2da25c7f9f24461116ff@2da25c7f9f24461116fff0169836c1467c0b588b27a4fcc7ab6790358c52066c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Pharmacologic agents are generally more effective",
+      "sha256": "0ef03098cd10f1951fd5ae1ce9a130758ab778cbcf2c0ceaf8914def32a66c46"
+    },
+    "study/96s/sentence/b8a54c383e0f9554e5cd@b8a54c383e0f9554e5cda2cf8045f4e025c00dfa3a8c1d35f01eb95043d73939": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1511",
+      "firstSix": "Plasma levels of PAI-1 the major",
+      "sha256": "8d7fc50ba2622430a758d8bbd67b04784f9f9c0226f50ffbd61fa8efb5d7ee84"
+    },
+    "study/96s/sentence/82a2067a818124796279@82a2067a818124796279683acf6270ad931eb7ff13cbb405605b36ae05d3b03c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The PT assay measures the function",
+      "sha256": "07c4ee4ed4f672f29d6aeb898d3ddd0b0202365155ad29a4934c07a776a0217c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1512",
+          "firstSix": "The aPTT measures components of the",
+          "sha256": "cb290ffbd67b69b776b1f2a44c2f3503b321db73836d9d460ea41c438e6e5d27"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 474",
+          "firstSix": "HMWK PK FXII FXI FIX FVIII",
+          "sha256": "29e1600a7080554b890efdfacaa5dc878c807e0f0b3d66ca5a7b81a2b2079d3f"
+        }
+      ]
+    },
+    "study/96s/row/c51f87da0e9275a48383@e306f3b2f46b698440c0d73f20d1446f59c6b4ef857d8cd585a7148615475de5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "A cumulative score greater than or",
+      "sha256": "703a1f789e65842b4fc5c99c0824daa3cf1e3dce6b23b0780065bb046b8e757b"
+    },
+    "study/96s/sentence/891135fc102f2bf32093@891135fc102f2bf32093d39db5d067802b110846a4a8c83453ae1e9b22184f1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Common symptoms of AF include palpitations",
+      "sha256": "507719ef57449a292a53f6dd355cf13ce9958122b21e7dce6f78b71e0a9c8246",
+      "also": [
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "תחושת פלפיטציות לסירוגין בחצי שנה האחרונה",
+          "sha256": "30d70d6ecb33414c46bb49827942df6ba7742320ae6ece8517bd76d7d92dda28"
+        }
+      ]
+    },
+    "study/96s/sentence/6efff2e6867fc469b129@6efff2e6867fc469b1298148781dd24cebe1e6cd0a86c1906fd7a0d6b421c131": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Pitting edema greater in the symptomatic",
+      "sha256": "541eddc45bd57e70f7dc75b040ac48611d5e847a452cdd29e2b7b0871c635e3b"
+    },
+    "study/96s/row/be83f62b24d5a85c66f9@238c7bec31c42ff52f5a9e85a7dc1d8e133bc0246b4564d539ef42328014b76a": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "Prothrombin complex concentrate nor malizes the",
+      "sha256": "83e80b660ea693d7881d50cab161eb11d213d7347fce5d5012c61656c4961660"
+    },
+    "study/96s/sentence/e8b11e6f2af6838fb5e6@e8b11e6f2af6838fb5e6640663185b06e01a3770d54f889b55953a42beaf5c86": {
+      "source": "Harrison 22e",
+      "locator": "p. 437",
+      "firstSix": "The platelets are usually 1 2",
+      "sha256": "fb1215d8a0d292527779f94c42c18175c2ec9c2abb3d990097a1e5bcffb9bedd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 921",
+          "firstSix": "Platelets are physiologically very active but",
+          "sha256": "5fac2d042046f3755b23a3e8a351ee8fd045639795dc6632cb6e26dfe4db1a59"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 437",
+          "firstSix": "There is usually 1 platelet for",
+          "sha256": "36b701853d437c645e4c24cb19ff7644b216d61dbdc33bfbaf7009b7c138ffc4"
+        }
+      ]
+    },
+    "study/96s/sentence/e34c2de33fe8575ad8d4@e34c2de33fe8575ad8d4c9ccf01b3c418091970eef3cec49266683804714ea50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Spurious thrombocytopenia is due to exogenous",
+      "sha256": "1853e9a83de5f7a5f6d950002d4ad974a14efb94069c920af826b60d2586ab40"
+    },
+    "study/96s/sentence/4943071033e0549bed7a@4943071033e0549bed7ac0a15dc5c047446f700923df033ceb4ffd3b8dace656": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1509",
+      "firstSix": "Following activation by collagen laminin microfibrils",
+      "sha256": "0c5f4d6080a80de592659d3851bcf1db477f726ddf25d8cee4dfae6b53a5d42e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1509",
+          "firstSix": "This leads to enhanced platelet adhesion",
+          "sha256": "4a2971540de5a814f02285459c33552d7823ec7c8ff4834f3e9fb97905be5122"
+        }
+      ]
+    },
+    "study/96s/sentence/7f080a0e1429c8f2620c@7f080a0e1429c8f2620c94be17cc9befa3c7e1b8a3c4f99f38f64b05faa5bec8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Abnormal Platelet Function in Older Adults",
+      "sha256": "dff66b0bf587329624900f692bb3422a112a9f8810aebe6a8005764bf8412b48",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Chronic liver disease may cause abnormalities",
+          "sha256": "260360244dee553431e8927758b9ef9d7669c7c604f97fc0983a7d17266f3f3a"
+        }
+      ]
+    },
+    "study/96s/sentence/bcd5c401ec8293513fed@bcd5c401ec8293513fedda757a76d92133a9bec63e6b5d9b2b1512fee2e17d6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "study/96s/row/f47005e93ae58e5ba699@e5d13cd032c402587179bd7c3026358ea1cef629c48190aed35f5f76615eb4a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "UFH use is declining for VTE",
+      "sha256": "8f4cd7d036ac488402860d38e27534d46c129037d4bae1489363e9480552442e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 947",
+          "firstSix": "Because of its dose-dependent clearance mechanism",
+          "sha256": "a5a3aeb3eba9c867a428f91ce079f6f4995220f516b65bdd18683ab6676f804a"
+        }
+      ]
+    },
+    "study/96s/row/04eba4539c56bbd7d1f4@d8ed158871a6124070a5d848ffa6acd3f7c82e2918c69216153906ee8c80e707": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Outpatients with a low clinical probability",
+      "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+          "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+        }
+      ]
+    },
+    "study/96s/row/04eba4539c56bbd7d1f4@fc3df971207dcd8d5bb973f9dc86cb9ec869a7ee8618fd7abb98fc5bb363d49e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "A positive d-dimer result in patients",
+      "sha256": "1df9f4f52e01f96be1362cd1a5e62f6c838e1592dfd583ee8a311ee10ddb366b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1518",
+          "firstSix": "Imaging Compression Ultrasonography Noninvasive imaging with",
+          "sha256": "5663acc23fe43447d7985b0a85e341eb29b8bcc09ae6330ab526e342293d8617"
+        }
+      ]
+    },
+    "study/96s/sentence/e298558f46c3f7694fbe@e298558f46c3f7694fbe634c5fbc62681fc2a5082f430fe1bee05c28723a5991": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Post-thrombotic syndrome PTS is the most",
+      "sha256": "9556e8b4b024a4b724a7ddadc2ab94a15a89d9aaa59786503b2854e60e87fa4e"
+    },
+    "study/96s/row/181fd38fd958cf0f3502@181fd38fd958cf0f3502498d88b6f17c59331f0b4a2ac037ba5fd5519fea9462": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Inherited proteins C and S and",
+      "sha256": "3dbc43f0bc3b6e9bd4aae2ed63eba546115fafd281eb198c658e2359dfedee79"
+    },
+    "study/96s/sentence/cf1f55aa33e0b64f8e75@cf1f55aa33e0b64f8e75763636452d2204a3338fef9df40b99491dca3fff2b8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "TABLE 96-4 MEDICATIONS IMPLICATED AS DEFINITE",
+      "sha256": "812ec7e8e1038a94680f2779eb6c84d47a27b4b8b6c0a98fb3990571355ee78f"
+    },
+    "study/96s/sentence/29b504aee84c2e436bd2@29b504aee84c2e436bd252a0493782adeae70511e760ef0309636ccc497e8e4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "Skin Necrosis A rare complication of",
+      "sha256": "7e8f94bd081f3585efe3e9890894afc29065a14dbf6b1be97a9e807d56e8d9a6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 952",
+          "firstSix": "Warfarin-induced skin necrosis is seen in",
+          "sha256": "f9d32a53305bddaf004ceb9d82a681178a8bd34b2ef2cd823e52230586501062"
+        }
+      ]
+    },
+    "study/96s/sentence/a7e690f549ae28bee059@a7e690f549ae28bee0591addcff30274c3d4bc306ed2e475bd3f3be6ac18d45f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Additional known risk factors include recent",
+      "sha256": "bed54e316d19c684a338901d2cd0a29966997b56217335745e6ca3b0621ebcd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Major orthopedic procedures such as elective",
+          "sha256": "259e9860be4cf879acf1310202add9bd9a32d125e577f93265b2af968c009742"
+        }
+      ]
+    },
+    "study/96s/sentence/cc50039873ccccf530e2@cc50039873ccccf530e23bd8d00282ec952cf812c324ed2b620a7f656f83cf40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "TABLE 96-5 WELLS DVT MODEL A",
+      "sha256": "7eafeebf556c70477e373290222b7f052d64d8c48cfb32dffed357461ae9b282"
+    },
+    "study/96s/sentence/42a0c94931c8a150662e@42a0c94931c8a150662e2b4d80e954e1a947bbff8419206f39de7d1df8a098ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 936",
+      "firstSix": "The use of recombinant porcine FVIII",
+      "sha256": "ae745325ddbbc19f93d2f2d09a7f027038d40ffea676f311aacb59145db1054f"
+    },
+    "study/96s/sentence/6e51737d5e15ba3175ca@6e51737d5e15ba3175ca1b8fb86add5067e4f68154bf96947d12b2eb95e95e66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "The decision to continue long-term anticoagulant",
+      "sha256": "e3cb8c8c3d62b6bc44ffde51790206e3ec220543b8cc72349cb6cc1c816725a7"
+    },
+    "study/96s/sentence/82f389510a2f391b877f@82f389510a2f391b877f80c967562ac6cbb6b95fdc73621d3512dbc112782d89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Also as d-dimer levels increase with",
+      "sha256": "922f9f48da404e9b03a79e7623f1be4d6d536997caaaf8b5d5d2bf5f9ca52732",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "The use of an age-adjusted d-dimer",
+          "sha256": "98a740f1e707bea256effd655e4d24a6f242857d88cb37712f95777ee8ed2693"
+        }
+      ]
+    },
+    "study/96s/row/616b74ba96383b71799e@49615b6b686790817cd64001658e75ca5b7f1a66d4752f9e7b301bbd76c279f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Rivaroxaban 15 mg BID for 21",
+      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2 DOSAGE AND ADMINISTRATION Nonvalvular Atrial",
+          "sha256": "9a17d9c6a5a3b24ecf51cb666c14dad30d3d38a5930614b949c4aede08f4a203"
+        }
+      ]
+    },
+    "study/96s/sentence/29094a03f70fa4438ff4@29094a03f70fa4438ff48b3b2f41b0ef7ab98da6ddad59de18aa0185d2bfa969": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Abnormal Platelet Function in Older Adults",
+      "sha256": "dff66b0bf587329624900f692bb3422a112a9f8810aebe6a8005764bf8412b48",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "A number of other medications commonly",
+          "sha256": "8aba2e11cd8fb07b2a531584fbeb91bfe4ed59a1fbb21c798dc9eeaefebc06e1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "These include nitrates calcium channel blockers",
+          "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326"
+        }
+      ]
+    },
+    "study/96s/row/fd5c19d1670679fa8522@fd5c19d1670679fa85224357255a86d1e20e0a0c8ee7ca1dbaa53d9fd456623a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "TABLE 96-3 COMMON CAUSES OF THROMBOCYTOPENIA",
+      "sha256": "8e6a061df6a6dc14e5cddb5b9b9a3208fa6802c1946f8c67f51c35b29dabc0a2"
+    },
+    "study/96s/sentence/7ac8e4f680e59e1753c7@7ac8e4f680e59e1753c76a7e7c737bdc458775e54b7512334e382d58b05b03dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2160",
+      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
+      "sha256": "cf41cc265ae1015e70a050902860df1071edca7a39023c1648ffa3cdcc848aa3"
+    },
+    "study/96s/sentence/9324b9dbec7f1d48baa7@9324b9dbec7f1d48baa76764462c4a46ea010a703568cab7fde5773dc372e0b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "The thrombocytopenia typically occurs after a",
+      "sha256": "2a61d724f33ddae839902d25752fd96c23453af8de0e38279991ada8013abe05",
+      "also": [
+        {
+          "source": "guidelines/PMC9152960-2022-treatment-drug-induced-immune-thrombocytopenias-fulltext.json",
+          "locator": "section: Clinical features of drug-induced immune thrombocytopenia",
+          "firstSix": "Thrombocytopenia usually occurs approximately 5-10 days",
+          "sha256": "1d16ef7977f44f9e9ef00a155ee68e0b77545e06a37df6e9529836781677f5e6"
+        }
+      ]
+    },
+    "study/96s/sentence/a32f402b25dca9aba475@a32f402b25dca9aba4753952c95bdf91c702e3b26acacd16c5ca1794361c34b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 932",
+      "firstSix": "Clinically spontaneous bleeding is rare but",
+      "sha256": "dfd739bbd604d10da89ad7deef55aebf212be5cb3f69c8797b993b2feac3b76d"
+    },
+    "study/96s/sentence/1c0d23467fd20c6ec1d3@1c0d23467fd20c6ec1d32954696cf48a305c08d47f132833fb2844400274ec5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "TREATMENT Heparin-Induced Thrombocytopenia Early recognition is",
+      "sha256": "07637e76e7e5fb893c9c26ea9dca0c3cea4a1c264025ccfafed4ae16bd59fa02"
+    },
+    "study/96s/sentence/4fadf0a789e9471b296b@4fadf0a789e9471b296bfb9fba2f9bd82c43a9ba7a900fea13cb8c8c077ff4fd": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In patients with acute HITT or",
+      "sha256": "328c36093242ba3b88d0c70b4493210c0ab52d4e487ce734140049c28d222b3b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 948",
+          "firstSix": "Do not give warfarin until the",
+          "sha256": "679393b9755bab7270055ecc54db770aff4ae4828af657b2d70e8e414188c054"
+        }
+      ]
+    },
+    "study/96s/sentence/2e4633fbf0c0a9085a9a@2e4633fbf0c0a9085a9aef7d8fc31fa831d4c1f825c269e644b8045083307a5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "study/96s/sentence/ffa130174f205123d01d@ffa130174f205123d01dbfa8cc6024bdb87fbedde359e9f6a73639166128a7a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Older adults presenting with an acute",
+      "sha256": "d989a55cf3194fbdea54d4a9c9dfbe4d8a7ab5f668f10f33476780eb14c1e64a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 936",
+          "firstSix": "The diagnosis is based on the",
+          "sha256": "b90bfc6bd4f302141a6b35c5766e7794ace36b9887c308c576b03f205b0b11f8"
+        }
+      ]
+    },
+    "study/96s/sentence/8a0a6d36f248956cd3a5@8a0a6d36f248956cd3a53e6a54afbfb6f71c1c171bef8c15170f4e1d39d654e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "The clinically significant aPL are immunoglobulin",
+      "sha256": "5785e2249234cce661015986882f5bbc81210cb4c32775bc0d432b3412058d88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "As such guidelines recommend that an",
+          "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "aPL titers at the time of",
+          "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+        }
+      ]
+    },
+    "study/96s/sentence/b59e873c750cb09ed231@b59e873c750cb09ed231b780889d6d143e0c8c5ed63894e13f8f36d601f7f77e": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "Enzyme-linked assays are sensitive but can",
+      "sha256": "6fe2e49e6797240a4a1a7fb249f47af8e92725b742af29cb1dae720294eb0036",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "Because many patients develop antibodies but",
+          "sha256": "ec9b0349d25a2aad8b306aef9855210019f899aefbb2e6edef300d0082f1b4df"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 948",
+          "firstSix": "The diagnosis of HIT is established",
+          "sha256": "37ff5118c606345207b91c740ff8b08bdfc9b3fdf5f15244e3d9d660b56c3db2"
+        }
+      ]
+    },
+    "study/96s/sentence/6fe73520bb1cbff46164@6fe73520bb1cbff46164ec0af380ccaf369375dae8158b16613b68cddabbb7f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "The HAS-BLED score is probably the",
+      "sha256": "7a7c48ff8787375d06c0a8513eabb975f54b86354a53d973452747c9aa0836e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1521",
+          "firstSix": "Evaluation of HAS-BLED in the VTE",
+          "sha256": "a31016f0b6f2acd3db2a6ad10cd75279f7952a115dbde7bca002378328da995a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1521",
+          "firstSix": "As a result these bleeding risk",
+          "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+        }
+      ]
+    },
+    "study/96s/sentence/4e77e786528c5bf5e2e8@4e77e786528c5bf5e2e8c5fb5ea81365728e2b8d540d3f96e1ccfb68daf4d1b9": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "ברוב הנבדקים עם תסחיף תהיה סבירות",
+      "sha256": "4a87a780031e20898883db84424decd8020c0108c5f83511e033f6ec31c686db"
+    },
+    "study/96s/sentence/59f044b7125d187109bb@59f044b7125d187109bb9723bc3f65b4c4ab845c39249d32cd1d74723efa6bfa": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "It results from antibody formation to",
+      "sha256": "f353a0cfab0dfd082d51c718e5493ebb01c3a3e3f09e4d65e34ff6f3905e9601",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "בדיקת דם חיובית לanti IIb/IIIa antibodies",
+          "sha256": "e8e25a36288fbc83241ca408c4b8ca69a9f8a150198a843f3e5ffb1441e09e4f"
+        }
+      ]
+    },
+    "study/96s/sentence/0c88f30a2dabd740a239@0c88f30a2dabd740a239037846921631649fd87543a2c6721a478aae215f95b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 936",
+      "firstSix": "The use of activated bypass products",
+      "sha256": "0c85716f34cb51670fab87e3f746ef4ef4f60ca4ea24fec9242b9d5d86f9b71e"
+    },
+    "study/96s/sentence/c40711ba486b4587d525@c40711ba486b4587d52519cec03979dfef310b338cda4517b7db8697cfbdf8d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Factor XI deficiency has a more",
+      "sha256": "83f95b895bbb94131ab2e189d740b828968f85063d5481dcc2a6b567095a773f"
+    },
+    "study/96s/sentence/a00902823b4a862fa905@a00902823b4a862fa9057c39e97e40a5e2d1c51226a0f6eb602a836dd11f6807": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Antibodies targeting platelet factor 4 increase",
+      "sha256": "8a4e5f9fe2a9ac7e0b15e3a756d2dc24cb81763d033b0fb1c747636739251107",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 948",
+          "firstSix": "TABLE 123-3 Features of Heparin-Induced Thrombocytopenia",
+          "sha256": "24095d7456352917523dd5f17ba2d4c966d1b401475a3fb564b6f18cf9884226"
+        },
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "ממצא שלDVT חדש ד",
+          "sha256": "1bad9071a49478ee575af0167e0331fac62601562342dfea3166dd1160f41ab6"
+        }
+      ]
+    },
+    "study/96s/sentence/02a4cb0b767ef87c47ca@02a4cb0b767ef87c47ca57db8b3d1d98a9b1cc2e441e8781e130fb50e8d475b0": {
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Clinically suspected DVT 3 points Alternative",
+      "sha256": "643302d6ed769f0cf7d6e68ee22afed761d0de549b848964d0e3736615bf5551"
+    },
+    "study/96s/sentence/1a0742b785abc4369646@1a0742b785abc436964615fb4efeece5c720c4c3fcca4c3332263fd1393d73c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 953",
+      "firstSix": "Idarucizumab is licensed for dabigatran reversal",
+      "sha256": "de88c9c77ec0f5c89d5eabf71d79ddb3e53195ce6416379cfeb6166021fc061f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 953",
+          "firstSix": "Andexanet alfa is available for reversal",
+          "sha256": "9d7fefbb047afef33f3f493a6974d4635a56080720f84c9c8a8f3f1c198fc4ce"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 953",
+          "firstSix": "If 24 h have elapsed since",
+          "sha256": "906e372d2e78dc4d54f339e3a98bb17e138922fa8cfc4639abb403a2e6b1a550"
+        }
+      ]
+    },
+    "study/96s/sentence/929274d382f1e5d6171a@929274d382f1e5d6171add99d62952225cf134e41fa4cef13226106d783cf5fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "TABLE 123-3 Features of Heparin-Induced Thrombocytopenia",
+      "sha256": "24095d7456352917523dd5f17ba2d4c966d1b401475a3fb564b6f18cf9884226"
+    },
+    "study/96s/sentence/866dbe7b0cf8ac98cc5b@866dbe7b0cf8ac98cc5b97af091f9fd36977a06eb7baac75d3b079f883b7c08e": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "The most specific diagnostic test for",
+      "sha256": "f8a2b068a1c5109956450cc9f5edc4e305615170b48a2d4c9d7a1e65ccfe6987"
+    },
+    "study/96s/sentence/a1851a1a2959cd3fa92d@a1851a1a2959cd3fa92d1b8c1374972cf7518c14898ecea09a60fdf92d676fd0": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "TREATMENT Heparin-Induced Thrombocytopenia Early recognition is",
+      "sha256": "07637e76e7e5fb893c9c26ea9dca0c3cea4a1c264025ccfafed4ae16bd59fa02"
+    },
+    "study/96s/sentence/43d4b2638477a786c531@43d4b2638477a786c5315c0e329fc6f040fab202328c8380608e894d0d8cc2e3": {
+      "source": "guidelines/PubMed-41490105-Righini-2026-ADJUST-DVT-abstract.xml",
+      "locator": "section: INTERVENTIONS",
+      "firstSix": "Patients were assessed by a sequential",
+      "sha256": "59ea038f529230b87df30deff6e6d16a8b598686105fdf59fb13b256fb85e601"
+    },
+    "study/96s/sentence/2641f7b66c149031eb20@2641f7b66c149031eb20360cb4349dd0110a343d45aa180b81990a7031754dae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "A simplified two-point CUS involves only",
+      "sha256": "e2fc74374e9922c0fa52baff6b70cea2e1ca775f6f8ca302895e194ed362ef1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1518",
+          "firstSix": "If the d-dimer result is negative",
+          "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+        }
+      ]
+    },
+    "study/96s/sentence/d23a1e6e55f31875c71b@d23a1e6e55f31875c71beb3de9a6dd2db580e1ab221a2b2d2645122dad5a6847": {
+      "source": "Harrison 22e",
+      "locator": "p. 784",
+      "firstSix": "The MCV is usually 100 fL",
+      "sha256": "6c29b642c356e9de0096fca31ef495392477f7a115dfe71512fc55925f18e9ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 443",
+          "firstSix": "In chronic lymphoid leukemia the small",
+          "sha256": "3db5d259c4303180c99a7218e9be08f74ddb3d56bc4c719faf9ac7e9e472eb77"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 828",
+          "firstSix": "In AML blasts the cytoplasm often",
+          "sha256": "2a0ffee708d4e09716403884c59c4dd18ea56c4d6591069f7d64dbd5a4c23945"
+        }
+      ]
+    },
+    "study/96s/sentence/f37171426a66d7de659f@f37171426a66d7de659fdb9c95838da1c7be0a528621da242d33548b433a7ce7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Causes of a prolonged PT with",
+      "sha256": "77571fa998d26c911d283bc63f81d6efc4bd6940f10584864183b015d87462e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1513",
+          "firstSix": "TABLE 96-2 PATTERNS AND EVALUATION OF",
+          "sha256": "001f6512eeb8cc4bec93688b8803571408b182460845bdaa519e73ff8af98705"
+        },
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "DIC Disseminated Intravascular Coagulation ג",
+          "sha256": "65c148551507130be636dfe3dc09e5a84ec718e96b36f3cb7e83a9cee49385c1"
+        }
+      ]
+    },
+    "study/96s/sentence/061cf6b7e510e03fb00c@061cf6b7e510e03fb00c914228fdfbab250b85499f70261aedae23c715dd989f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In general VTE provoked by a",
+      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69"
+    },
+    "study/96s/sentence/0ee42b9d250da54f5c2d@0ee42b9d250da54f5c2d8c2f394a8ccd5937da0ed918072c9afd5f5b72b2f4e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Mechanical prophylaxis relies on intermittent pneumatic",
+      "sha256": "3c0142317a7c305db54a725155887993b18952387b1984fa6e0efcf08d8d295c"
+    },
+    "study/96s/sentence/31dabb254ef8fbb9004d@31dabb254ef8fbb9004da879c0a47fe170093487ff700751a04fbe460c4dac95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Unfortunately the majority of patients presenting",
+      "sha256": "417b9426ddf7d7060ba7da7c5707dc98ea838fd868aabb6c330d99e46a7f7551"
+    },
+    "study/96s/sentence/291eb640b8af17e2191f@291eb640b8af17e2191f501c2a56e2562bf7aad88983b6300b5a2c90c5a960e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 475",
+      "firstSix": "In acquired neutralizing factor antibodies notably",
+      "sha256": "f6958009327fae6f33b932f8911dd0417176033417fe9479445f4bf2e88558da",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 936",
+          "firstSix": "Bleeding episodes occur commonly in soft",
+          "sha256": "c49f9cca9c2f169bf45bdda0b9b4f4379429f1f0a529bbce3a6742011815ff9d"
+        }
+      ]
+    },
+    "study/96s/sentence/1bc8734c57fd90e843b9@1c511225cbe275ed70db32e20d0beb751ecd62b3177e9db5069ea702cd4479e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2838",
+      "firstSix": "DIAGNOSIS AND DIFFERENTIAL DIAGNOSIS The diagnosis",
+      "sha256": "dcfd8ad9bd906c12c944454a50705457dd09be0bfcf6ccd2d70d1d19b361930b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2838",
+          "firstSix": "Thrombocytopenia otherwise unexplained lowest platelet count",
+          "sha256": "b2d79aa5502d047f5013ab696b3ac2380bc4c5a7e48e5fee108b258848d53b38"
+        }
+      ]
+    },
+    "study/96s/sentence/b96b5064968b582f020d@b96b5064968b582f020d8ec5ec83d53926fdb0d4cb3a86b4f400cfbb0b181cc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1509",
+      "firstSix": "The primary event for initiation of",
+      "sha256": "22676019bc0ea14980c0aaf88f1beab5cde941196f50dac4468fb128dda1ae71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1509",
+          "firstSix": "The small amount of thrombin generated",
+          "sha256": "bd092272432850503bf2d39ed6c044d7423d4924b7027bdd85322d973539b2c9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1509",
+          "firstSix": "Thrombin then converts fibrinogen to fibrin",
+          "sha256": "5fadd4517a4aa20969e3b3db0ade3dc08a6cd4b51d1555dfc85badf903fe0f09"
+        }
+      ]
+    },
+    "study/96s/sentence/62517bf3e40d6193f504@62517bf3e40d6193f504967211dc1af47d9c9953d539983924c7ca34bd6da845": {
+      "source": "Harrison 22e",
+      "locator": "p. 437",
+      "firstSix": "Using an oil immersion lens that",
+      "sha256": "54ca5ade623002aaf0c5b4cacba101b290d1388a8aaa601c6047a5d674b5fc5b"
+    },
+    "study/96s/sentence/86e8fbd2fcd95fff46f2@86e8fbd2fcd95fff46f269ece878970e1cd770273951d1697f22626c0b9e94ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+    },
+    "study/96s/row/accb7a1a6a6da9e7f25e@accb7a1a6a6da9e7f25e6976db57aa45bb2202a39e49d530c37807c98e5ea1ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Reversal Agents for Anticoagulants Heparin and",
+      "sha256": "033a62a9e13cb557ee44833def8e2a4b2247b3e7cc23325eca70e6aee4ee87ae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 948",
+          "firstSix": "Protamine sulfate a mixture of basic",
+          "sha256": "4b1b21ab42494dc823686312b039b569e8ac5798c87bf13b0b6eb65f28d6637a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 949",
+          "firstSix": "Although protamine sulfate can be used",
+          "sha256": "445ed9ec0b8d2550da41104500ab8b107b5ec380ec4eafff2a33b15db1019b71"
+        }
+      ]
+    },
+    "study/96s/row/2f65681f44f47d36603e@55a4b6d180ece72880f52a61c85d84f0d0080b79929d12019809d98519f471eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "probability DVT likely should initially undergo",
+      "sha256": "9fb315b57011123114ce0721caf7c3ba879c5c86a2aa5b2a7fe9315ad97441dd"
+    },
+    "study/96s/row/04eba4539c56bbd7d1f4@a7bd87270404b907af99537920ff2f8cdae2ca349c47ecc4d12f8d04db4c8e85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "A low clinical probability DVT unlikely",
+      "sha256": "dab1cdda02a0842ccb79b4250254167c8ea371db692e7e6514554a17507ed522",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1517",
+          "firstSix": "A positive d-dimer result in patients",
+          "sha256": "1df9f4f52e01f96be1362cd1a5e62f6c838e1592dfd583ee8a311ee10ddb366b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Laboratory testing Similar to its role",
+          "sha256": "a6f70202315c6d20e5b182a147c648a6479d0ea8947791c20bd380e065a73217"
+        }
+      ]
+    },
+    "study/96s/sentence/02384a3a6aa755c7b3a4@02384a3a6aa755c7b3a4d9f00f3d91747172c1b8ab0ccf452d0ee7b757dbc035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "study/96s/sentence/55a3c39276b103c457d1@55a3c39276b103c457d1666fa67bdd2c63e887b380f159ae8dfdc875fac1f215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "The deep intramuscular calf veins are",
+      "sha256": "9236b3fb8d221c74ceb7caf15039f3be1cec9cff3b194a04a64b546c880d020b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1516",
+          "firstSix": "When confined to the calf veins",
+          "sha256": "7db611e75712e43697324c8ae1ce4b92de30db7a356d3dbfd12d6b5ec95f7618"
+        }
+      ]
+    },
+    "study/96s/row/be83f62b24d5a85c66f9@16d7786afa3818b8c5d6a44773a353f219378f67cb8a603842880b8282d132d4": {
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For emergencies and major hemorrhage 4-factor",
+      "sha256": "da4858671b13d596f5e857c7f33223969469dab4c277a707c132dae16989ad0c"
+    },
+    "study/96s/sentence/640734f6080bfd34f5f8@640734f6080bfd34f5f8ec31a7a34804ab366a2cfa7232fd2d4676472000429b": {
+      "source": "Harrison 22e",
+      "locator": "p. 936",
+      "firstSix": "In contrast to inhibitors in patients",
+      "sha256": "908c7e65ff4cca3bf8e40838f9f74d0471f38a4f372b3429d823561814f1e3cb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 936",
+          "firstSix": "Treatment of acquired inhibitors of coagulation",
+          "sha256": "38607ffa8d02eea7793c026ab6a5561a50af25f99b1466ba21a1a8410fb76f8b"
+        }
+      ]
+    },
+    "study/96s/row/be83f62b24d5a85c66f9@790b998607232f12f9f8d6302e1da53d7f4fa93f054394f0a0f027bc7097adc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
+    },
+    "study/96s/sentence/7261ceb82bd46c076526@7261ceb82bd46c076526123dbd7119921f9ebf8d9bcbe2b25966f392acca8045": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1520",
+          "firstSix": "Warfarin's narrow therapeutic window INR 2.0",
+          "sha256": "ddfc20fb302d22a23f0a873fc447be7202cc555e3f28d0fbca6f06056136e113"
+        }
+      ]
+    },
+    "study/96s/row/be83f62b24d5a85c66f9@1a92f8306d8833a4fa1e17da74a3b97aabe0479ff816c70ecce740ef230460a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 952",
+          "firstSix": "Patients with an increased INR associated",
+          "sha256": "90476d9b7275f4b1701062f847e96a5afa6751bcfa80384cdffe30f406812f95"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 952",
+          "firstSix": "Treatment with vitamin K should be",
+          "sha256": "6a1bb212edd3ac7cea8e5cf8e83398da8eb887c9dcc564290878fe598a21b958"
+        }
+      ]
+    },
+    "study/96s/sentence/8a21d8497be227d4d030@8a21d8497be227d4d030c8707b6d9a73572f7b61df5e7c500dbf7484d56cfd97": {
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "One must weigh the risks of",
+      "sha256": "e1468325ba123d63df329e2e8b8db6a8935488dfa1d4d89cdba3e024aee218b5",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch18-Anticoagulation.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "See Fig 18.1 for details",
+          "sha256": "a2b4b1ef389d6a90d7531f78812b7eca0f4cae994c8b3bab5ec132ff97c13e00"
+        }
+      ]
+    },
+    "study/96s/row/c0b33cc6541083de6d41@ebb7cf02ba15819275f7e1533b401bed9ac9afc02cbcf9542f024ea4c143ab3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Alternative diagnosis is less likely than",
+      "sha256": "f119bfb2c286d87f47f95c78051c09be86f7df1ccc6431e469badb21068ab07e"
+    },
+    "study/96s/sentence/f409497cf484f560e5df@f409497cf484f560e5df1188d68f6e2bb131885304809e595bc7859a71e2471c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "TABLE 96-5 WELLS DVT MODEL A",
+      "sha256": "7eafeebf556c70477e373290222b7f052d64d8c48cfb32dffed357461ae9b282"
+    },
+    "study/96s/sentence/9b1e02e7ed26bc055023@9b1e02e7ed26bc055023cdd51b464635452b275552acb437dbf9a7a4ad8e81d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Additional known risk factors include recent",
+      "sha256": "bed54e316d19c684a338901d2cd0a29966997b56217335745e6ca3b0621ebcd7"
+    },
+    "study/96s/sentence/61d6ee108b0a4c302d8b@61d6ee108b0a4c302d8b38257f9c05127432eb82cefa9cc54de1196e0b697f3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "Diagnostic management of outpatients with suspected",
+      "sha256": "6793cfac9333135d4cf7af0b6019f854bfca29fb5713ad30d675090f41bdf360",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Outpatients with low clinical probability PE",
+          "sha256": "2e41b09bbf891d290f2ed6bc079a5d76fa8404261dab766a9c182dd534876f2f"
+        }
+      ]
+    },
+    "study/96s/sentence/fc0f68c1d25e1baba1a0@fc0f68c1d25e1baba1a0b47233f326c72b592f474520dd85559c857708c63a20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "General screening tests include a platelet",
+      "sha256": "3f0051ab0d48d87e5abeb3e8d935f1c120a583e379f3f7f45b28cb5d4c108a70"
+    },
+    "study/96s/sentence/719143308a08f6b8fe73@719143308a08f6b8fe73337fd710c339d01a6eefa88427a73e8123274cc692fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "UFH use is declining for VTE",
+      "sha256": "8f4cd7d036ac488402860d38e27534d46c129037d4bae1489363e9480552442e"
+    },
+    "study/96s/sentence/36c90c89036bdec37e6f@36c90c89036bdec37e6f9058ddb5b69fd985ded93c750467abac4387a9a57d8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "Benefits of whole-leg CUS are the",
+      "sha256": "c134e15ec810af9d4a9f0fa5ebf7bebf7b9b773ab803858de196fd781be17eb0"
+    },
+    "study/96s/sentence/893aad234c725ce30c98@893aad234c725ce30c98a776ab06100559648fb1140923bad61acd728c7700b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "Broadly the causes of thrombocytopenia in",
+      "sha256": "09585bbd7c967c5a7c6a094c419ab40f397bd06d00be060fb17a675a22a45f63"
+    },
+    "study/96s/sentence/d35a5b49ebbd797a251e@d35a5b49ebbd797a251e1f1faef65b9055b53921065190ee5d2a8b899f891166": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "The role of thrombolytics for patients",
+      "sha256": "fed58c993fff834e8a9b109353adbb5c81bdd7ee53d372df50be7bac74205ff9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1520",
+          "firstSix": "The PEITHO study found a reduction",
+          "sha256": "c8bd90f26aa9f8b164ea3e8fb8678fea1fee14c05f0dad2b83ae7266b2f86a12"
+        }
+      ]
+    },
+    "study/96s/sentence/9af67eafdbf51675f7a6@9af67eafdbf51675f7a6fe8c5f5fa33405146495981c67ecbce2a498ee25c71e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1510",
+      "firstSix": "BLEEDING DISORDERS Epidemiology and Pathophysiology The",
+      "sha256": "de5bf8ed5f749ca1617c04f704468df3f8e52bebb2945eafa848397182bd411e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1509",
+          "firstSix": "Aging is associated with an increased",
+          "sha256": "2a0f71ce8df41e52cf497e273873d62dc46fa5df090945a49387eee7e46a4347"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "VENOUS THROMBOEMBOLISM Background Deep vein thrombosis",
+          "sha256": "3f7935c51ff688c2770ff723f44397479f57715fc9ab2557359f3fef7694d3ad"
+        }
+      ]
+    },
+    "study/96s/sentence/c039db64d0ef0139eff8@c039db64d0ef0139eff88d6e50aed6f0a26a748c5399f05b11510592d8c97327": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Additional known risk factors include recent",
+      "sha256": "bed54e316d19c684a338901d2cd0a29966997b56217335745e6ca3b0621ebcd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1515",
+          "firstSix": "Impaired mobility malignancy and medical comorbidities",
+          "sha256": "5f665fa69683c4406597b399660d4566a689825f733781030450f55bb50ca4ee"
+        }
+      ]
+    },
+    "study/96s/sentence/db550cda52fdcebf24a2@db550cda52fdcebf24a201090013bc9fc7adaf3ecb70e3802b72e5cd86309690": {
+      "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+      "locator": "section: Treatment Decision",
+      "firstSix": "When platelet counts are 20 to",
+      "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385"
+    },
+    "study/96s/sentence/2c3f1b585783a887bad2@2c3f1b585783a887bad2bb8a9946e644d8e31cd6cc4a7808551766d2e50fe27b": {
+      "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+      "locator": "section: Treatment Decision",
+      "firstSix": "When platelet counts are 20 to",
+      "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385",
+      "also": [
+        {
+          "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+          "locator": "section: Treatment Decision",
+          "firstSix": "When the patient is taking drugs",
+          "sha256": "2062af26a9352534499ea0f327da3ef7798f5f4e28e3edf712cbd8a4fa39aafa"
+        }
+      ]
+    },
+    "study/96s/sentence/a7d4a51cd389d7a78b0b@a7d4a51cd389d7a78b0b6b388aaca7c520c6ec6521a3e312bdd1d87f45379fea": {
+      "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+      "locator": "section: Treatment Decision",
+      "firstSix": "When platelet counts are 20 to",
+      "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385"
+    },
+    "study/96s/sentence/62ee37dce08af8d3d3bd@62ee37dce08af8d3d3bd9ca84aaf6662a5223cb216fef04de3447575c6bebcf3": {
+      "source": "guidelines/PMC9885884-2023-immune-thrombocytopenia-older-adults-fulltext.json",
+      "locator": "section: Treatment Decision",
+      "firstSix": "When platelet counts are 20 to",
+      "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385"
+    },
+    "study/96s/row/6490e87cdd797d5a9fe8@d8595e6988636b631e85368f39cabacea852d11dc067ac72e19eca4b8de1f38e": {
+      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Reduce SAVAYSA dose to 30 mg",
+      "sha256": "d5108cc59abc0e173ce1d402a61ee1256b0377e121a351ea13b50b325c87c324",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1520",
+          "firstSix": "Edoxaban 60 mg daily AFTER 5",
+          "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563"
+        }
+      ]
+    },
+    "study/96s/row/1ebd2757b9e22f5e0077@5957928bf91488baeed7f9aad74d1e021b0b619088977c6f965d98cfc02df44c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Dabigatran 150 mg BID AFTER 5",
+      "sha256": "7454a60739a6dda961d2c21a579fef76b34285946569c5807b35d834b4788546"
+    },
+    "study/96s/row/616b74ba96383b71799e@4f1d653c1c768d14849914c58cf72fde8486900cfc6f36c0437bd003ecea4c57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Rivaroxaban 15 mg BID for 21",
+      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
+    },
+    "study/96s/row/04eba4539c56bbd7d1f4@79b6274ade147ed83ddf61611624d6ff65354d68e88b173bde9608a7d172bf4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2159",
+      "firstSix": "Patients with a low likelihood of",
+      "sha256": "7381ebc49252d75dcf28bc2f1ae18073f0f252442ba3fe1de6d4292e734b424a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Laboratory testing Similar to its role",
+          "sha256": "a6f70202315c6d20e5b182a147c648a6479d0ea8947791c20bd380e065a73217"
+        }
+      ]
+    },
+    "study/96s/row/77c2aab88015ce8e3412@d7f7b468c6aeb9167d466d244ce43f465944465e3199e5c800645544c724236d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Apixaban 10 mg BID for 7",
+      "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
+    },
+    "study/96s/row/2f65681f44f47d36603e@125cc81ee8a5361fa48a30cf2eeffffe647a85e0b3cbf6cd6145550b8ca81be2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2159",
+      "firstSix": "However patients with a high clinical",
+      "sha256": "d0375048113f23b18bc18f0455d4663cdf0ff30e0e6070d6e29e8457562e32a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Outpatients with a low clinical probability",
+          "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+          "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+        }
+      ]
+    },
+    "study/96s/sentence/2b6b057342f681f0e0bf@2b6b057342f681f0e0bfeade738952a26ec2224ec9b5996112bb988828164f86": {
+      "source": "guidelines/PMC9005505-Lavon-2022-SciRep-Padua-score-Israeli-nonsurgical-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Overall 14 0.27 VTE events were",
+      "sha256": "df0562bedb2c861c1e96f6031939ee356877aefd66650bfbc97e4c818c72bfce",
+      "also": [
+        {
+          "source": "guidelines/PMC9005505-Lavon-2022-SciRep-Padua-score-Israeli-nonsurgical-inpatients-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "PPS was not found to be",
+          "sha256": "439bf5b1790c001a47c9f6569809bd2a4d4e6cff058853a44f84fe069e404a53"
+        },
+        {
+          "source": "guidelines/PMC9005505-Lavon-2022-SciRep-Padua-score-Israeli-nonsurgical-inpatients-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "A single center large-scale historic cohort",
+          "sha256": "505a653b9fa73a5449d2a5d8a877bf745eb1bc0d8ddf426f73dd1fdac52e14f7"
+        }
+      ]
+    },
+    "study/96s/sentence/e821aa7191f73be48cec@e821aa7191f73be48cec8535b7663b56e7b2a0643636244d9578a447e2c2dc36": {
+      "source": "guidelines/PMC9005505-Lavon-2022-SciRep-Padua-score-Israeli-nonsurgical-inpatients-fulltext.xml",
+      "locator": "section: Discussion",
+      "firstSix": "Until confirmed better and efficient assessment",
+      "sha256": "3bf6ac4e0c2e0e15fb80795d9dd7abc869aba72af2dcbcb8f5538a73247aecb5"
+    },
+    "study/96s/sentence/01bae795511d4cf7517c@80c3e2311faeff1080eda88abd08fa62bd0eaa93304937017ebea374ae812830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Although bleeding risk scoring systems to",
+      "sha256": "c305df7400b5c620f15422d4b357e33f30ec9e6cf03665c380218b17e6cd89ca"
+    },
+    "study/96s/sentence/2048f80abb2f977e3926@2048f80abb2f977e392696c0076fad138359af00869261e7f7fff17dc68ad556": {
+      "source": "basic/2026/questions.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "בן65 ללא מחלות רקע ידועות פעיל",
+      "sha256": "604ed978849a1d94da05727966d2110ab31308b7c410f349e0be249af7228edf",
+      "also": [
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "מתאשפז עם אירוע מוחי איסכמי השני",
+          "sha256": "9653fbea22fbeb01c19e66c85838847c5e192802fac733c0292904fb768c625d"
+        },
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "טרומבוציטופניה בשנה האחרונה סביבmL 6 100",
+          "sha256": "abb493dd2fdddd0e1f1e6a196fedb60cf628e7142ea83f954f723286ef203a3a"
+        }
+      ]
+    },
+    "study/96s/sentence/8456074f9016f636093e@26a92ec4c8de32ee228afd52c646cf4aa97ecaa711ab76d08c1126ee0603733c": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "A platelet count 100 000/μL or",
+      "sha256": "7637b3a6a9f3bb08156b8c76a3872f7a23a19553b6ef9126473b76e0834188b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "1 The thrombocytopenia is not usually",
+          "sha256": "2ba3a13f18d43acc05bc637a09632cb0223a1de0e40d0393e1aa97edbeb3bb1c"
+        }
+      ]
+    },
+    "study/96s/sentence/cfc5342b351a1df41b76@ff4da2ec310c7873c4e3a99a7b5dd0682c334cc67d048890c8a49f61d537f5c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "1 The thrombocytopenia is not usually",
+      "sha256": "2ba3a13f18d43acc05bc637a09632cb0223a1de0e40d0393e1aa97edbeb3bb1c"
+    },
+    "study/96s/sentence/c4f3f02f21067edc6512@c4f3f02f21067edc6512b445bf80cd535f5b8d11a6d0179d1294d433ca313eb7": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Remarks The choice of agent may",
+      "sha256": "966fe87e5ece124850e0d85956f937590828cb55c3e5d8ef18539d2e9da48962"
+    },
+    "study/96s/sentence/de2bd59976901dbb955b@de2bd59976901dbb955bd6cbf6ac74b294ee864920cc04861642291c0581c23e": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 In patients with at least",
+      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1205",
+          "firstSix": "Apixaban reduced the rate of stroke",
+          "sha256": "9e831c283d83e3b23add3553307a414c05db3939189a0c75dc21b4a1e386297e"
+        }
+      ]
+    },
+    "study/96s/sentence/8b7a4611679bee9c64c8@8b7a4611679bee9c64c89d6916ea6a5307c1cd2affbaad08ea919bc4c00aa568": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Remarks The choice of agent may",
+      "sha256": "966fe87e5ece124850e0d85956f937590828cb55c3e5d8ef18539d2e9da48962",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "However HIT remains a clinical diagnosis",
+          "sha256": "e900127bdc8355cb162499793c766703fab9fac43c494f243dd3a9a21331f0e0"
+        }
+      ]
+    },
+    "study/96s/sentence/53465d62ea8b406bc076@53465d62ea8b406bc076b4f0ad2c76999eece709bff71d924f80b4dbac71e0c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such a baseline assessment of",
+      "sha256": "3d4112e14228a32b0b06013c0ea54a7aec551a247f73ee293ec4505a05ccab33"
+    },
+    "study/96s/sentence/d5ee503ca8ca9b1bfb25@d5ee503ca8ca9b1bfb25a0c0778db0f7bf960cb91b90e4f321e01cecf62f08b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Chronic thromboembolic pulmonary hypertension CTEPH is",
+      "sha256": "6df9062f5a8f635f44684235b487d37ab72fb88cf1c9282b3c6ace15cabcec6b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1517",
+          "firstSix": "CTEPH is characterized by chronically occluded",
+          "sha256": "e144e939433355484eef05c8e9528d99b7b12d9cb184f0c3b1ff963aa2b9e8b1"
+        }
+      ]
+    },
+    "study/96s/sentence/746cd260c1fba9897214@746cd260c1fba98972148b0fa767bc8c183b73ccf3409d51f33dd38146d2a7fb": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.4.3",
+      "firstSix": "Consider intermittent pneumatic compression for VTE",
+      "sha256": "e12c953bd2d58c714c812ee73c6f999111d5432c1f4146507b28f3234324188a"
+    },
+    "study/96s/sentence/1d768822c601034edbcb@1d768822c601034edbcb32344b528fbcd6cb813e31ba809b6a509f1c1ff1c128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Although there are no dedicated randomized",
+      "sha256": "2a59c65d9ded55c411a03703fd2ce521e3e4db04cead04e63979340c109fab69"
+    },
+    "study/96s/row/acbfee6d3a6a1cab6ea1@be3972b61bf0671aaedc0022147f3cb01843eadb9c92771c232ea9223b03039f": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "Typically HIT occurs 5-14 days after",
+      "sha256": "9dc62ee17f9e3b69ac298324c419d25269d7532cab56a6da0fd78fb5c77d1c90"
+    },
+    "study/96s/sentence/93820cd3f2969707b894@93820cd3f2969707b8946ea88612c573a6b8dd96c14047048c5f34934a2a8d87": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 Treatment of DVT and PE",
+      "sha256": "234800092bf4b97be2970c45599e148ce92410e55c66c26e51ced3ba965db336"
+    },
+    "study/96s/row/37ff56600fd76e978c8b@6dc2994ca6e72bbe3e7b757d3652fb198402484c619b92e0329d922249f12aeb": {
+      "source": "Harrison 22e",
+      "locator": "p. 954",
+      "firstSix": "If andexanet is unavailable the results",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000"
+    },
+    "study/96s/sentence/68ea1dd26ee7b4deecab@68ea1dd26ee7b4deecabe8ac1cb8925700e3b2df8082b330ba4d83ec5541570f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "Terminology such as provoked versus unprovoked",
+      "sha256": "de9639967e92ef5ac7724dd7d280f127b21a22bf6797049553dbf7b60abc7b55"
+    },
+    "study/96s/row/37ff56600fd76e978c8b@86103138d47b46b3962e1994349888e884fe8f5d52eb8f8dbc3efef40bdbf6e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Andexanet alfa a modified human factor",
+      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Given the uncertainty of its clinical",
+          "sha256": "bf38a24fb1604dba07fb45523c51650b63cc70ac6aa7076dee974257575666b0"
+        }
+      ]
+    },
+    "study/96s/sentence/03996b168fe8a0fdf1fe@03996b168fe8a0fdf1fef739aeba221c6c280cb00ccc1ddb577a47d0bee240a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "The 4Ts are recommended to be",
+      "sha256": "bfb662faa7461513c48a7382b0aa7d41f604a9a6308e1a5a554e13ed9ba7b66c"
+    },
+    "study/96s/row/acbfee6d3a6a1cab6ea1@87ed321949dfe0cf09cb428e0592337a47b8985508f84e7bf4d1e4970ff69dab": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Remarks The choice of agent may",
+      "sha256": "966fe87e5ece124850e0d85956f937590828cb55c3e5d8ef18539d2e9da48962",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "However HIT remains a clinical diagnosis",
+          "sha256": "e900127bdc8355cb162499793c766703fab9fac43c494f243dd3a9a21331f0e0"
+        }
+      ]
+    },
+    "study/96s/sentence/ac91bc294f315312d0f6@ac91bc294f315312d0f681b3fab0274397215f898e5559d692112996ef017810": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When using intermittent pneumatic compression for",
+      "sha256": "40397569ac662ea6ee0565d15f48bfdf385f9caeec7e9574cf9f5f7e0fd32241"
+    },
+    "study/96s/row/37ff56600fd76e978c8b@39ed91fc89836b9bb0f3bb4c99a509988f16e8f512fdb10ac41f1bfa96171b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Andexanet alfa a modified human factor",
+      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd"
     },
     "study/95s/sentence/eec29baf37bf6afbe302@eec29baf37bf6afbe302b997372707a16ac0525b10e37d33d5d3e0354bebf3f2": {
       "source": "Harrison 22e",
@@ -595164,8 +597524,8 @@
       "change": "8a4ce89ec60be4d3fa465e0e7a1f65c8f64652ff3cc8544119fe2fa2c912f0c6"
     },
     "study/96s": {
-      "issue": "lost-facts-2612/96s",
-      "change": "434f77c2b06c8325edfc27091fd15cf90744fce5f6f84a3d73871fb32e9d7078"
+      "issue": "t1-2612/s96/96s",
+      "change": "c8a33370dd5ab5c5b859d56c9c7f56525b12714473888914fc65f6d17a6c5b7f"
     },
     "study/97s": {
       "issue": "lost-facts-2612/97s",

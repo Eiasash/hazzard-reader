@@ -342,9 +342,9 @@
       "ongoing treatment or within previous 6 mo"
     ],
     "study-target": [
-      "27s",
+      "96s",
       "full",
-      "a patient of 71 one day after an operation for colon cancer"
+      "3 for cancer 2 for surgery and 1 for age"
     ]
   },
   "mcq-15ddfa8d760efc194c98842e": {
@@ -3869,7 +3869,7 @@
     "study-target": [
       "96s",
       "full",
-      "wells score clinical variables and points for"
+      "and hemoptysis 1 make 4 the highest score"
     ]
   },
   "mcq-d4b7c6cbda3fa63a7b531e1f": {
@@ -12789,7 +12789,7 @@
     "study-target": [
       "96s",
       "full",
-      "apixaban fxa inhibitor"
+      "belongs to atrial fibrillation with at least two of these"
     ]
   },
   "mcq-4f1c8a27b39e60d5a2c71e84": {
@@ -13398,7 +13398,7 @@
     "study-target": [
       "96s",
       "full",
-      "high clinical suspicion plus a high probability scan gives 96"
+      "high probability scan the risk of pe is above 90"
     ]
   },
   "mcq-d6c56dd7544c3a3d32fba186": {
@@ -13937,7 +13937,7 @@
     "study-target": [
       "96s",
       "full",
-      "systemic thrombolysis is reserved for acute pe with hemodynamic compromise"
+      "systemic thrombolysis may be warranted on top of the anticoagulant"
     ]
   },
   "mcq-564293c8424f3e4a7d71d994": {
@@ -14175,7 +14175,7 @@
     "study-target": [
       "96s",
       "full",
-      "cannot tolerate anticoagulation an inferior vena cava"
+      "if it rules out an anticoagulant an inferior vena cava filter"
     ]
   },
   "mcq-8ad2077dc4525b18e9e85325": {
@@ -22759,6 +22759,34 @@
       "95s",
       "full",
       "spleen size b symptoms age and lactate dehydrogenase"
+    ]
+  },
+  "mcq-367e30a2ed9b80657da3ed48": {
+    "study-target": [
+      "96s",
+      "full",
+      "the finding that fits is a new deep vein thrombosis"
+    ]
+  },
+  "mcq-b80e76fc9d76538fb9789ac7": {
+    "study-target": [
+      "96s",
+      "full",
+      "long aptt but normal pt and platelets is factor xi"
+    ]
+  },
+  "mcq-531c47b20663cad65778d880": {
+    "study-target": [
+      "96s",
+      "full",
+      "the ssri escitalopram does not raise the risk"
+    ]
+  },
+  "mcq-3906ed2ba944bc31f884ba0c": {
+    "study-target": [
+      "96s",
+      "full",
+      "immune recall anamnestic response"
     ]
   }
 }
