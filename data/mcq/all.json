@@ -190,7 +190,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Haloperidol is a reasonable next antiemetic for advanced cancer. Her nausea persists despite ondansetron and metoclopramide.**\n\n**A. Haloperidol.** Haloperidol belongs to a different drug class from the antiemetics already tried. It is an established option for nausea in advanced cancer.\n**B. Escitalopram.** Escitalopram treats depression and may itself cause nausea. It would not target her current symptom.\n**C. Amantadine.** Amantadine can help levodopa-induced involuntary movements in Parkinson disease. It has no role in treating her cancer-related nausea.\n**D. Lactulose.** A bowel regimen is routinely needed with opioids, but she passes gas and has no constipation, so a laxative does not treat this nausea.\n\nTrap: Lactulose may come to mind because she takes an opioid. She denies constipation, so increasing laxatives would miss the symptom she needs relieved.\n\nReference · Hazzard 8e, pp. 930, 944, 946, 1263, 1391–1392, Table 81-14; Harrison 22e, p. 575; Multinational Association of Supportive Care in Cancer, antiemetics in advanced cancer updated guideline, 2021.",
+    "explanation": "**Haloperidol is a reasonable next antiemetic for advanced cancer. Her nausea persists despite ondansetron and metoclopramide.**\n\n**A. Haloperidol.** Haloperidol is itself a first-line drug for nausea in advanced cancer, and she has not had it yet. Haloperidol belongs to a different drug class from the antiemetics already tried. Stop metoclopramide before the first dose, because the two together bring more movement disorders.\n**B. Escitalopram.** Escitalopram treats depression and may itself cause nausea. It would not target her current symptom.\n**C. Amantadine.** Amantadine can help levodopa-induced involuntary movements in Parkinson disease. It has no role in treating her cancer-related nausea.\n**D. Lactulose.** A bowel regimen is routinely needed with opioids, but she passes gas and has no constipation, so a laxative does not treat this nausea.\n\nTrap: Lactulose may come to mind because she takes an opioid. She denies constipation, so increasing laxatives would miss the symptom she needs relieved.\n\nReference · Hazzard 8e, pp. 930, 944, 946, 1263, 1391–1392, Table 81-14; Harrison 22e, p. 575; Multinational Association of Supportive Care in Cancer, antiemetics in advanced cancer updated guideline, 2021; metoclopramide prescribing information (FDA), section 7.",
     "ref": "Hazzard 8e · p. 1263,1391",
     "images": [],
     "topic": 28,
@@ -208,7 +208,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Haloperidol.** Haloperidol belongs to a different drug class from the antiemetics already tried. It is an established option for nausea in advanced cancer."
+          "body": ". Haloperidol.** Haloperidol is itself a first-line drug for nausea in advanced cancer, and she has not had it yet. Haloperidol belongs to a different drug class from the antiemetics already tried. Stop metoclopramide before the first dose, because the two together bring more movement disorders."
         }
       ],
       [
@@ -258,7 +258,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lactulose may come to mind because she takes an opioid. She denies constipation, so increasing laxatives would miss the symptom she needs relieved.\n\nReference · Hazzard 8e, pp. 930, 944, 946, 1263, 1391–1392, Table 81-14; Harrison 22e, p. 575; Multinational Association of Supportive Care in Cancer, antiemetics in advanced cancer updated guideline, 2021."
+        "text": "\nTrap: Lactulose may come to mind because she takes an opioid. She denies constipation, so increasing laxatives would miss the symptom she needs relieved.\n\nReference · Hazzard 8e, pp. 930, 944, 946, 1263, 1391–1392, Table 81-14; Harrison 22e, p. 575; Multinational Association of Supportive Care in Cancer, antiemetics in advanced cancer updated guideline, 2021; metoclopramide prescribing information (FDA), section 7."
       }
     ]
   },
@@ -241415,7 +241415,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**If he is depressed, mirtazapine can help mood and appetite. Also look for treatable reasons he eats so little, including oral candidiasis, nausea, pain and constipation.**\n\n**A. טיפול פליאטיבי משפר את איכות החיים של המטופל, אבל לא את ההישרדות הכללית.** Early palliative care can improve survival as well as quality of life. In a metastatic lung cancer trial, median survival was 11.6 months with early palliative care versus 8.9 with usual care.\n**B. לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** There are drugs for it: antidepressants, corticosteroids, modafinil and methylphenidate. Fatigue may also have a treatable cause, such as anemia requiring iron replacement. Exercise can also reduce cancer-related fatigue.\n**C. הטיפול בבחילות ניתן רק במידה ויש סימפטומים ולא כטיפול מונע.** Give preventive antiemetics before chemotherapy likely to cause nausea. The need during radiotherapy depends on the area treated.\n**D. אם למטופל יש דיכאון סביר לתת טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is generally a second-line antidepressant in older adults. Here its potential benefits for appetite and sleep make it a reasonable choice if depression is present.\n\nTrap: Fatigue and poor intake during chemotherapy have several possible causes. Check for depression before choosing mirtazapine for these symptoms.\n\nReference · Hazzard 8e, chapter 88, pp. 1391–1392; chapter 91, p. 1432.",
+    "explanation": "**If he is depressed, mirtazapine can help mood and appetite. Also look for treatable reasons he eats so little, including oral candidiasis, nausea, pain and constipation.**\n\n**A. טיפול פליאטיבי משפר את איכות החיים של המטופל, אבל לא את ההישרדות הכללית.** Early palliative care can improve survival as well as quality of life. In a metastatic lung cancer trial, median survival was 11.6 months with early palliative care versus 8.9 with usual care.\n**B. לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** There are drugs for it: antidepressants, corticosteroids, modafinil and methylphenidate. Fatigue may also have a treatable cause, such as anemia requiring iron replacement. Exercise can also reduce cancer-related fatigue.\n**C. הטיפול בבחילות ניתן רק במידה ויש סימפטומים ולא כטיפול מונע.** Give preventive antiemetics before chemotherapy likely to cause nausea. The need during radiotherapy depends on the area treated.\n**D. אם למטופל יש דיכאון סביר לתת טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is generally a second-line antidepressant in older adults. Here its potential benefits for appetite and sleep make it a reasonable choice if depression is present.\n\nTrap: Fatigue and poor intake during chemotherapy have several possible causes. Check for depression before choosing mirtazapine for these symptoms.\n\nCurrent practice: Since 2024 the guideline advises against antidepressants and modafinil for fatigue alone, and against methylphenidate as a routine. Exercise and cognitive behavioral therapy come first, and corticosteroids may be offered at the end of life.\n\nReference · Hazzard 8e, chapter 88, pp. 1391–1392; chapter 91, p. 1432; ASCO and Society for Integrative Oncology, cancer fatigue guideline, 2024.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 28,
@@ -241483,7 +241483,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fatigue and poor intake during chemotherapy have several possible causes. Check for depression before choosing mirtazapine for these symptoms.\n\nReference · Hazzard 8e, chapter 88, pp. 1391–1392; chapter 91, p. 1432."
+        "text": "\nTrap: Fatigue and poor intake during chemotherapy have several possible causes. Check for depression before choosing mirtazapine for these symptoms.\n\nCurrent practice: Since 2024 the guideline advises against antidepressants and modafinil for fatigue alone, and against methylphenidate as a routine. Exercise and cognitive behavioral therapy come first, and corticosteroids may be offered at the end of life.\n\nReference · Hazzard 8e, chapter 88, pp. 1391–1392; chapter 91, p. 1432; ASCO and Society for Integrative Oncology, cancer fatigue guideline, 2024."
       }
     ]
   },
