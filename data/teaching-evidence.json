@@ -592292,26 +592292,6 @@
       "firstSix": "There was good evidence that clinical",
       "sha256": "5a121f0cb15c3a472c61e5b5a2e7cd4b082a44ca827116c7aa6700f52ef43f90"
     },
-    "study/107s/sentence/aec2496874d309062cbc@aec2496874d309062cbc43c50cb84d4dac7a6544a51ea92609262241830ae22c": {
-      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "DOSAGE AND ADMINISTRATION CAUTION RAPID OR",
-      "sha256": "fead5e0a505fb65ccc9ce959415932ea0427129de3ef35223d7efea354ad9394",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
-          "locator": "section: results[0].dosage_and_administration",
-          "firstSix": "Dosage HERPES SIMPLEX INFECTIONS MUCOSAL AND",
-          "sha256": "497f411160d745bca5fd71eb29ef437c9b92f7a9aefbcb619c87bcee2386c3f4"
-        },
-        {
-          "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
-          "locator": "section: results[0].precautions",
-          "firstSix": "Abnormal renal function decreased creatinine clearance",
-          "sha256": "c0c7d9cdcd77201cbcfab4868a1f428b15ff2ac49520c216d65d284612e90e02"
-        }
-      ]
-    },
     "study/107s/sentence/0c5ff906b228c3d191ff@0c5ff906b228c3d191ffba00fd8a28930393038c96a81bf91551806a8ff703e7": {
       "source": "Hazzard 8e",
       "locator": "p. 1724",
@@ -623657,6 +623637,12 @@
       "locator": "p. 779",
       "firstSix": "Overall there is a 1 in",
       "sha256": "87fb47251cb33538b4efd1cf2f925e95363e2e595295539a4c9db9d4a26d9dab"
+    },
+    "study/107s/sentence/7a525a50fac559ccfcd5@7a525a50fac559ccfcd5c19419c859effe814e4d988c7be73b5e11fc19e3e797": {
+      "source": "guidelines/FDA-label-acyclovir-sodium-injection-2025-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "Obese Patients Obese patients should be",
+      "sha256": "57c5b49565de87a656bfd6e3c186f9c15abfabe4b8fb396401cfed5443b9f586"
     }
   },
   "corrections": {
@@ -634502,7 +634488,7 @@
     },
     "question/mcq-4adf25ce6341971ebdd52dc8": {
       "issue": "t17-2712/s1/mcq-4adf25ce6341971ebdd52dc8",
-      "change": "44987c2c749d0601b52667accd2322d620af855360a91e5127890ec92119425e"
+      "change": "d951539f033077c6f32fb8f887519159c83926c87892dd33a6c107e4b071a11d"
     },
     "question/mcq-4afc412b33ecf3fcbf96a26a": {
       "issue": "explanation-contrast",
@@ -635694,7 +635680,7 @@
     },
     "question/mcq-553835c10fe012e56c0d69d2": {
       "issue": "t16-2712/s107/mcq-553835c10fe012e56c0d69d2",
-      "change": "c6d0cbf48b3cb1f73e826e12a1f909be4cb4824e8813f7de3f64a3349b8f6e26"
+      "change": "c9b655af4e1256f2b0de7ad66e01af2a2178c48513d6e1083f0e35d17add16f0"
     },
     "question/mcq-553f6c53fdebd4744b277d01": {
       "issue": "lost-facts-2612/mcq-553f6c53fdebd4744b277d01",
@@ -637918,7 +637904,7 @@
     },
     "question/mcq-6a1ca8af3c883eeb6adee2aa": {
       "issue": "t17-2712/s2/mcq-6a1ca8af3c883eeb6adee2aa",
-      "change": "2876652ae41adadb361f4512edc9faf1994b2e41d9e2a45b28ea94250bdfd255"
+      "change": "c14e55f14428f3efc2a5ef800110d1d3676cdac326ccd7a194d88de44d8d2f13"
     },
     "question/mcq-6a205296668bc7389e516f17": {
       "change": "8af238a008c1bdcebbd705fb6a9228f1dfbb1a62c767350fa76954c7d4be1a0f",
@@ -645274,7 +645260,7 @@
     },
     "question/mcq-aea8e8560da00e1606d6e0b1": {
       "issue": "t17-2712/s1/mcq-aea8e8560da00e1606d6e0b1",
-      "change": "cfcc15ab60927bf3dfe51f57329554625c2dcedbbab06f8a9158d02df788cf3d"
+      "change": "b59a7142688cf85d5e44af700705c15f84011efcc7ac4c2d81fe69673f7849ba"
     },
     "question/mcq-aeac31ca62252849619140d3": {
       "issue": "explanation-contrast",
@@ -645590,7 +645576,7 @@
     },
     "question/mcq-b21d9ff736b7e48f4a4f96aa": {
       "issue": "t16-2712/s90/mcq-b21d9ff736b7e48f4a4f96aa",
-      "change": "ca583cbda8da79d06b82fafa06512ca67a25cd02eb75ef4d216354de38c5942b"
+      "change": "6386d0ae09b432e5e3a303455f55d306bf68c3f5b7c37fa71e7fecb63b506dcf"
     },
     "question/mcq-b22221675230b287d40a29a9": {
       "issue": "explanation-contrast",
@@ -647182,7 +647168,7 @@
     },
     "question/mcq-c097a4ee0e4ce1d2692e5bb9": {
       "issue": "t16-2712/s78/mcq-c097a4ee0e4ce1d2692e5bb9",
-      "change": "ea232d17047f9a500c2c618f0f1fb2a9ffb1c9a1b2d0d81251b097c9b4b2d81f"
+      "change": "08961b445a31111f04f9cfb940c8a5e5c72a0e5278336434983fb7bdee4ea35d"
     },
     "question/mcq-c09945af9c96bebb1f738a78": {
       "issue": "parked-unchecked-16.12.2026",
