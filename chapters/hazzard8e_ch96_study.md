@@ -248,7 +248,7 @@ Only about 20% of patients examined for DVT have one, so score first.
 |---|---|---|
 | **"Likely" begins at** | **2 or more** | **Over 4**<br>(exactly 4 is unlikely) |
 | **Unlikely** | D-dimer first.<br>Negative: ruled out.<br>Positive: ultrasound. | D-dimer first.<br>Negative: ruled out.<br>Positive: CT angiography. |
-| **Likely** | Ultrasound first, even if D-dimer is negative.<br>Ultrasound negative: measure D-dimer.<br>D-dimer negative: essentially ruled out.<br>D-dimer positive: ultrasound again in 1 week. | Straight to CT angiography. |
+| **Likely** | Ultrasound first, even if D-dimer is negative.<br>Ultrasound negative: measure D-dimer.<br>D-dimer negative: essentially ruled out.<br>D-dimer positive: ultrasound again in 1 week. | Straight to CT angiography.<br>If it cannot be done at once, start the anticoagulant first, unless the bleeding risk forbids it<span class="study-source-link"> (NICE, 2023)</span>. |
 
 **In a patient already in hospital** the scores were not validated, and D-dimer is often high from the illness itself. It rarely helps.
 
@@ -299,7 +299,7 @@ In severe kidney failure or contrast allergy, or to spare a young woman's chest 
 
 **Exam:** After a high-probability scan the risk of PE is above 90%. That most patients with PE have such a scan was a wrong choice.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1516">Hazzard pp. 1516–1519</a>; Harrison 22e, pp. 2159–2161; Righini et al., JAMA, 2026 (ADJUST-DVT); Ham's 8e, p. 610</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1516">Hazzard pp. 1516–1519</a>; Harrison 22e, pp. 2159–2161; Righini et al., JAMA, 2026 (ADJUST-DVT); NICE guideline NG158 (venous thromboembolic diseases), 2023; Ham's 8e, p. 610</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d45a5cf2195ae867feb692a3,mcq-d6748657de083968f8b92b3a">Asked 2x · 2022, 2021</a></p>
 
 ## Treating the clot: which drug, which dose, how long
