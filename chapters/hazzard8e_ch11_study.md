@@ -103,7 +103,7 @@ Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At le
 
 **Exam:** a very old man enters a nursing ward, and nobody knows whether he ever had a pneumococcal vaccine. **When in doubt, you may give it again.** He is not too old for it, and he need not have had pneumonia.
 
-Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a chronic lung disease.
+Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a chronic lung disease. These are examples, not the whole list.
 
 **Exam:** an old man with COPD. Beside the influenza vaccine he gets **both** pneumococcal vaccines, PCV13 and Pneumovax, **once** each. Not every 5 years, and no vaccine against Haemophilus.
 

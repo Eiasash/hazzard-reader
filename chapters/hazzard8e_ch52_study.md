@@ -80,6 +80,8 @@ If obese people came down to a normal weight, there would be 21% less osteoarthr
 
 **Walking and jogging for pleasure do not seem to raise the risk of getting it in the knee.**
 
+**Congenital hip dysplasia or a cam deformity** raises the risk of hip osteoarthritis, above all at 55 to 65 and before 50.
+
 **A disease behind it** (secondary osteoarthritis), for example rheumatoid arthritis, lupus, gout and pseudogout, a fracture or infection of the joint, diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**, dead bone (avascular necrosis), a joint without feeling (Charcot), or a hip that was badly formed from birth.
 
 Rarer causes are bone dysplasia, a seronegative spondyloarthropathy, juvenile arthritis and ochronosis.

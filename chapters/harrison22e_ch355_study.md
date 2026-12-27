@@ -108,6 +108,8 @@ Identify the cause even when the complications look similar. Specific treatment 
 
 - **Mild:** restricting sodium to 2 g daily may be enough. Do not routinely restrict fluid.
 - **Moderate:** start spironolactone 100 mg daily. Add furosemide 40 mg daily, especially with peripheral edema. After checking sodium intake, titrate if needed to maximum daily doses of 400 mg and 160 mg, respectively.
+- **Weight loss on diuretics:** at most 0.5 kg a day, and 1 kg a day with peripheral edema.
+- **Fluid restriction** to 1–1.5 L/day only with hypervolemia and sodium below 125 mmol/L.
 - **Refractory ascites** persists despite verified sodium restriction and maximal diuretic therapy. Consider repeated large-volume paracentesis or TIPS. TIPS controls ascites but increases encephalopathy and has no proven survival benefit here.
 - **Removing 5 L or more:** give IV 25% albumin at 6 to 8 g/L of ascites removed to prevent circulatory dysfunction.
 - **Avoid NSAIDs and aminoglycosides.** Use ACE inhibitors or ARBs cautiously and monitor kidney function.
@@ -137,7 +139,7 @@ Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>IV albumin in cirrhosis</strong></summary><div class="memory-hook-body"><ul><li><strong>Paracentesis of 5 L or more:</strong> IV 25% albumin at 6 to 8 g/L removed to prevent circulatory dysfunction.</li><li><strong>SBP:</strong> 1.5 g/kg on day 1 and 1 g/kg on day 3. Harrison gives a third-generation cephalosporin for 5 days.</li><li><strong>Harrison’s HRS-AKI challenge:</strong> stop diuretics and give 1 g/kg daily for 48 hours. Current consensus does not require this challenge routinely.</li></ul></div></details>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 355, pp. 2715–2716; Figs. 355-4, 355-5.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 355, pp. 2715–2716; Figs. 355-4, 355-5.; British Society of Gastroenterology ascites guideline, 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-aaf51ceb70488796bdcb790d,mcq-ec84dec372f58abc0a8594d6,mcq-f7153b9addb77b1c5fd37ae0,mcq-3f128545fc43247949026d44">Asked 4x · 2026, 2025, 2024</a></p>
 
 ## Hepatic encephalopathy and acute-on-chronic liver failure

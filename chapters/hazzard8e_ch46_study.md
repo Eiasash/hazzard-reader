@@ -212,7 +212,7 @@ If he will not stay off his wound, consider a better mattress or an overlay, and
 
 ### Turning
 
-Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress. In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference.
+Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress. In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference. New pressure injuries occurred in 2.5%, 0.6% and 3.1%.
 
 Tilt them **30°** to the side, with the upper leg in front of the lower one and a pillow between the legs. In obesity 40° may be needed<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
 

@@ -18,6 +18,8 @@ In an older patient with painful joints, look first for a joint that is truly **
 
 Swollen small joints of both hands still fit RA.
 
+The incidence of RA rises with age and peaks in the sixth to eighth decade.
+
 **The same at both ages:** a positive RF means worse disease, more erosions, poorer function and higher mortality. Most patients are RF-positive at either age: newer studies did not confirm the “often negative” of Table 101-2.
 
 **The benign form:** up to a third start explosively, like an infection, with fever and night sweats. Most are in remission within 1 year, with or without treatment. Do not promise this when RF is high.
@@ -254,6 +256,8 @@ The classification criteria need an ANA of at least 1:80 and **10 points** (only
 | **Antibodies** | Anti-double-stranded DNA, anti-Smith or antiphospholipid. Low C3 or C4 counts too. |
 
 An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the most: with a positive ANA it is enough alone.
+
+The original criteria also count delirium and nonscarring alopecia.
 
 **Treatment**
 

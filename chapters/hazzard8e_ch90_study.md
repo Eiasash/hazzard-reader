@@ -199,7 +199,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 **Taking out the testicles** does the same in one short operation. It is used too little.
 
-**How long the hormones work:** typically 18 to 24 months.
+**How long the hormones work:** typically 18 to 24 months. When they are started for a biochemical relapse alone, the response can last much longer.
 
 **Pausing the hormones** when the PSA is very low does not shorten his life and can be easier for him. With one of the newer drugs beside them this is not proven.
 

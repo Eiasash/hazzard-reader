@@ -631067,8 +631067,8 @@
     "study/30s/sentence/9e53ebf8c4045af71486@9e53ebf8c4045af71486ab67eeb990493a9bd4e1363de81b1472f6bff841a884": {
       "source": "Hazzard 8e",
       "locator": "p. 424",
-      "firstSix": "Pathophysiology PEM may occur as a",
-      "sha256": "d399f18dede0a2663256f8ee53cfe04158b87900c89c962d9b06a1a0883b2f41"
+      "firstSix": "In the former primary caloric deficiency",
+      "sha256": "2160b19d04700a03e67fccf1cafdcc2f52b8c02f9d10013bf954afd4fb2781e7"
     },
     "study/92s/sentence/f10b980a052ed47ee32e@f10b980a052ed47ee32e294db125cfd52faceba1bc13ae9e485aa15ed27e0112": {
       "source": "Hazzard 8e",
@@ -631399,8 +631399,8 @@
     "study/30s/sentence/c46bfe9a5521293a5ac0@c46bfe9a5521293a5ac04dd6d1338e29b8c76af21c75b81540e91fcf71d3005e": {
       "source": "Hazzard 8e",
       "locator": "p. 424",
-      "firstSix": "Cachexia is a complex metabolic syndrome",
-      "sha256": "b7ab7cee50b3d31f22473028a03dc4d02ed1d93c0bd12a924340cfc34cedc6fe"
+      "firstSix": "Although cachexia is usually associated with",
+      "sha256": "94ab34a55d1831c35d643a44b7ef6165e94dbc57eb58f56ab8b55e12dd597b4e"
     },
     "study/30s/sentence/36127943fbea30174c6d@36127943fbea30174c6d1d35bea5c14a401f4024152a0061976c469c4f83491a": {
       "source": "Hazzard 8e",
@@ -631759,8 +631759,8 @@
     "study/30s/sentence/43b29fe9fb46aac53086@43b29fe9fb46aac530866ebfa7693f6f4b7fa04cac7149ae582b1e114f04cc1b": {
       "source": "Hazzard 8e",
       "locator": "p. 424",
-      "firstSix": "Pathophysiology PEM may occur as a",
-      "sha256": "d399f18dede0a2663256f8ee53cfe04158b87900c89c962d9b06a1a0883b2f41"
+      "firstSix": "In the former primary caloric deficiency",
+      "sha256": "2160b19d04700a03e67fccf1cafdcc2f52b8c02f9d10013bf954afd4fb2781e7"
     },
     "study/30s/sentence/bfd9edaed11cb63de9a9@bfd9edaed11cb63de9a96f8efb709cc783a25ca625e9419a41ed9f2d54cefbcc": {
       "source": "Hazzard 8e",
@@ -633607,6 +633607,538 @@
           "sha256": "edb6bb039997efeff3f3b15c149a2b1b2e9d4b2b6f409874f350aa8604ddf6b5"
         }
       ]
+    },
+    "study/61s/sentence/8fa203907b912f925176@8fa203907b912f9251767385ad671aa2907412824d052e9222e162299e6eeb25": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Invasive therapies",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "study/61s/sentence/1dae3f1769275730ee68@1dae3f1769275730ee68e1999b322d21632de2c85effdd45ce7f8dc40c8f82d5": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Invasive therapies",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "study/61s/sentence/ce35b964fa171a1bf45b@ce35b964fa171a1bf45b451f4a1947c87d20edbdb3644b36d252fb2eeabfe479": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Invasive therapies",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "study/53s/sentence/8833bbce30290e55fb58@8833bbce30290e55fb589433fc37c71901a3c32a28c9f58d676796ceb9cf53c7": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "For example to score walk any",
+      "sha256": "29134173d1dc57081bd91dbe5677b1e9e712fa0f7e6c22ae23253432c8b34c79"
+    },
+    "study/65s/sentence/a4a3e7cd32a94464d25c@a4a3e7cd32a94464d25cca4cbf65d6543f178587a4e91310ff31b28b3a696e75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "While not a replacement for more",
+      "sha256": "e1eb05a943e2474b29269e17f8a7db5fb6d5fb9c58aa0c1a2acae1266df238c5"
+    },
+    "study/65s/sentence/216071d93fb05c1a261d@216071d93fb05c1a261d07bd06c243ef3ae3ca7d77609b61f8aadc97599c2985": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "In basic terms Act refers to",
+      "sha256": "69f33143987cee38a163d0d6dda47c72a7465fd7247a24a446892dc94dfa99ba"
+    },
+    "study/65s/sentence/7f1978b34150738b0800@7f1978b34150738b080060f53c369e5abb99b43553e0741b83a6a141aa835014": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1012",
+      "firstSix": "Elicit and discuss patient preferences for",
+      "sha256": "d4860c6566d8a680f981cbe709f6b1ec51f721e0ba5e568eb62438093169f5d7"
+    },
+    "study/86s/sentence/e5a12e45418f7a0c5821@e5a12e45418f7a0c5821ab7f52092ef064f383422396430a70d546f85cc645c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "First-line therapy for advanced HCC includes",
+      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9"
+    },
+    "study/65s/sentence/8277455cc0c7e9e571b4@8277455cc0c7e9e571b415f8aa6c881f5cc34f83ca6429a9c16edabc172a3733": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "Belong refers to doing something with",
+      "sha256": "3d7de6f8b2ece91c10a47a87965ed90b6e5ce4fe4c855859f25e5f89d9f23385"
+    },
+    "study/59s/sentence/9f5a20ebedd6f7ef7282@9f5a20ebedd6f7ef728219b66da489a5c01de7660a355ba8a0b319316fc9bf1a": {
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "8.6 Lower Weight Individuals In the",
+      "sha256": "1c7aa11a2dd91da7303a83bac5a4e40ca025086fbd0f653aa767ba0149e273c5"
+    },
+    "study/H286s/sentence/7a3b0b081c2b41fa67ca@7a3b0b081c2b41fa67cab6d1ea0e39aa5d16da5f72ebcc590642a9dc821987e2": {
+      "source": "guidelines/FDA-label-Effient-prasugrel-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Consider lowering the maintenance dose to",
+      "sha256": "e5d14f4acbe689d1f056e90a4d329c1f6b081f33c43221a859d3e2924fce76fb"
+    },
+    "study/63s/sentence/691cf0c76dd7ffa3904d@691cf0c76dd7ffa3904db296963fe2df4a34e84343ea622fb409d5e4bda43abf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "The tumors that most often metastasize",
+      "sha256": "2713f7c0694f1a0950a91b10072efe580cc6e460fa3d5b3e827f38acd950e503"
+    },
+    "study/59s/sentence/a0c917298cf5731da391@a0c917298cf5731da391fb1be521c88ef99646d8e21432099d0f34e2947272cb": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Resolution on MRI occurred in 52",
+      "sha256": "a749978dcc1011b9c97ee8fb8516bbd5673f65c0afbc10af2a1d18775daec081"
+    },
+    "study/65s/sentence/e34d09a99fd897bf7f41@e34d09a99fd897bf7f41f86ea982d1c3e8e868db9435c724b5541a025b37b541": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "Commit refers to doing something meaningful",
+      "sha256": "038f8624b41df4945a325d1eeb2bed578253291f0e1760ade008b050d8f179b6"
+    },
+    "study/52s/sentence/09da79c05339cab34095@09da79c05339cab34095c6bab715b18e4531071929049a987d682d320b8bd635": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Similarly congenital hip dysplasia or cam",
+      "sha256": "ba1412a3b46aa65088724009496b56ce231fc3784c9837b99a1349bfd25f965e"
+    },
+    "study/61s/sentence/105d554163614abafe86@105d554163614abafe869106cd38a923ffa21acff85d08e60461a1109fb26f08": {
+      "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
+      "locator": "section: Invasive therapies",
+      "firstSix": "Consideration for invasive procedures should be",
+      "sha256": "d04a44d3f599d1c22b14408edca9829d9db906a9860e237317af4431ef53ea74"
+    },
+    "study/95s/sentence/54aadc1940ad33c2f0ba@54aadc1940ad33c2f0ba2efb094c7fb598f275775f60e6d398414200b4af73f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1496",
+      "firstSix": "TABLE 95-11 VARIOUS PROGNOSTIC SCORES FOR",
+      "sha256": "5ecec2e2ce1ed273f366bd84806d3399eeed4e5762a1eccf01b0c6691f39eb5f"
+    },
+    "study/86s/sentence/687c80a4ed41395097fb@687c80a4ed41395097fb6c94a531eeabc69ef776f87022a32095aae9fde04e66": {
+      "source": "guidelines/PMC8212181-2021-pancreatic-exocrine-insufficiency-UK-guidelines.xml",
+      "locator": "section: Results",
+      "firstSix": "Studies support the use of at",
+      "sha256": "9f08bbaea15465742a378f5915300bae7e044d2c7d2ca25f67f4f78c17593632"
+    },
+    "study/33s/sentence/7248aca798252b674ebd@7248aca798252b674ebd2554bdfcaf055c09eeee04233469a28d75da1e0043a3": {
+      "source": "guidelines/PubMed-37865470-Heier-2023-OAKS-DERBY-pegcetacoplan-GA-Lancet-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In OAKS pegcetacoplan monthly and pegcetacoplan",
+      "sha256": "11ea6ad9a64e663af31a2c51849afcba36fcc6def2fd3137384f1b75819ddfd6",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37865470-Heier-2023-OAKS-DERBY-pegcetacoplan-GA-Lancet-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "There were no differences in key",
+          "sha256": "8ae155d3670615de7c64b8aeb25fb9143e1c700d1707268017b59ffc7878b203"
+        }
+      ]
+    },
+    "study/86s/sentence/39e8aedbedfc68d1d4c2@39e8aedbedfc68d1d4c2f20bb9ea31890a37e7b0f0ed44cb383bfb854a9481f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "First-line therapy for advanced HCC includes",
+      "sha256": "e2a51d7cac84df712bcd373e04206d89f662dd0b7b07d9b9c97a69d2640250d9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 665",
+          "firstSix": "Child-Pugh A ECOG 0-1 High risk",
+          "sha256": "f6aa67d3c96b2ff6a09a8608931cdd2e34d67df371e055f3fbc25f3563c4ecf9"
+        }
+      ]
+    },
+    "study/H355s/sentence/7a7d20d63ea9ab281d53@7a7d20d63ea9ab281d53614f6b298eae17059cf528c6470137737a4292391f03": {
+      "source": "guidelines/PMC7788190-Aithal-2021-BSG-ascites-cirrhosis-guideline-Gut-fulltext.xml",
+      "locator": "section: Executive summary of recommendations",
+      "firstSix": "Fluid restriction to 1 1.5 L/day",
+      "sha256": "9ba8544b9513d72ecc014b1f79b12ac8737c294de29ca40fe436a1bc6dff9bd5"
+    },
+    "study/53s/sentence/7955ef68835b23793169@7955ef68835b237931690289f7ff003d4acd1b4e9e6e155c364dd6cb313266e8": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "For example to score walk any",
+      "sha256": "29134173d1dc57081bd91dbe5677b1e9e712fa0f7e6c22ae23253432c8b34c79",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 80",
+          "firstSix": "Does Patient walk a minimum of",
+          "sha256": "0836ff7dbbde8db8edca65e595ab712271c237a31b668f104b889f95c916c495"
+        },
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 83",
+          "firstSix": "III 45 LOCOMOTION STAIRS Locomotion Stairs",
+          "sha256": "8205b8728402052c1a73063a7705ee95a4d83842c0a7a84bd69624444d103960"
+        }
+      ]
+    },
+    "study/86s/sentence/ef5cff9eee190ef090a7@ef5cff9eee190ef090a71a4d0856f3bc8500ba6bcece654254e8dc8ad0702a82": {
+      "source": "Harrison 22e",
+      "locator": "p. 665",
+      "firstSix": "Yes No Autoimmune disorder Prior liver",
+      "sha256": "af2351e337e211e0f05ce9f4d943bd6b29e475430dc2855f72e0921759ae4e8a"
+    },
+    "study/86s/sentence/75ba4e18910798b8ffab@75ba4e18910798b8ffab64615fc0e052a77d575e1f0b1da55e3b68cdb77bdabc": {
+      "source": "Harrison 22e",
+      "locator": "p. 664",
+      "firstSix": "In patients with contraindications for immunotherapies",
+      "sha256": "e0d074e3f55ec134c4c079e67a96acc21a643f5e93b1a45afedce0a1bd69fe66",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 665",
+          "firstSix": "Yes No Autoimmune disorder Prior liver",
+          "sha256": "af2351e337e211e0f05ce9f4d943bd6b29e475430dc2855f72e0921759ae4e8a"
+        }
+      ]
+    },
+    "study/65s/sentence/208460b3911c1b70afd3@208460b3911c1b70afd38704519cc46939be611bfebbcdaea6e4a5d31cd33d4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "In the largest treatment trial of",
+      "sha256": "52133412e991234c6b8d7d22d937a97202ac7e08bbc8bf2616ea31e9a8c0db50"
+    },
+    "study/65s/sentence/da82e90b54befda9f4f0@da82e90b54befda9f4f0e7af28e24e2bc54ac22a86602de38a2d5ca805be0397": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1009",
+      "firstSix": "An alternative simpler model that was",
+      "sha256": "c806d46f6fe7e2d1b4666bfde9126b4abce2b1693c00b969715d9940e2542a53"
+    },
+    "study/H286s/sentence/c6c7e5f5d7be7ce133f6@c6c7e5f5d7be7ce133f6f0924528c9e65567f6b7b0a0513e88014f6d1eba3d8c": {
+      "source": "guidelines/FDA-label-Effient-prasugrel-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Do not use Effient in patients",
+      "sha256": "51af0b09d81f91488508c8d750be4bd489a32f6ad01056473627fb7e4cefcd8a"
+    },
+    "study/H438s/sentence/168b9506360adf16e661@168b9506360adf16e661bc3074be46d7feaf50a87504e0d70a588d24e2f6fa21": {
+      "source": "guidelines/ACC-AHA-2026-Blumenthal-dyslipidemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Secondary ASCVD Prevention N/A COR 2a",
+      "sha256": "efd6baa8ac4ff59c6f69585a48fe06d7353da0559d7cf119ea816d144c4956b1"
+    },
+    "study/59s/sentence/566f87541167868063ee@566f87541167868063eeec4d955e232ac4e8f4eca0e990e1a7d71d531dddcb7c": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Table 5 ARIA MRI Classification Criteria",
+      "sha256": "878ff9511120e2f6480450041ff39e246950266f6dfadaea4d3f748673b8d88e"
+    },
+    "study/59s/sentence/fad9ab771ab45296b411@fad9ab771ab45296b4119676ecf5f2eb723d9de8005bc87a220723be99301c1c": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Table 5 ARIA MRI Classification Criteria",
+      "sha256": "878ff9511120e2f6480450041ff39e246950266f6dfadaea4d3f748673b8d88e"
+    },
+    "study/59s/sentence/9160f069cdeaa7962aa7@9160f069cdeaa7962aa799588a4d8d1eb80ffba73c2010b02f2e7b15e12356e4": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "ARIA-H microhemorrhage 4 new incident microhemorrhages",
+      "sha256": "637d62e46b27b50fae33e50ca40c4305f009a0a07238a3d5d078461f91e832d0"
+    },
+    "study/46s/sentence/5654d4d2b01238bfdf30@5654d4d2b01238bfdf30a62d6c1683586210f8cecf154784f20f66b914d001ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "in PI incidence between the turning",
+      "sha256": "2be0df553a0a59f62474049a44d6ecfe3e3a45223db95b71d5c1439b403ac2bd"
+    },
+    "study/68s/sentence/fa88583dc7e758771e12@fa88583dc7e758771e122d10dc3cde9bab6ab282f7a0b115ddee54996ec2ee41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "Chronic pain tends to be more",
+      "sha256": "e89e2a21d348851175ce741324a2159b88559a2decfb59ceb7104346fb8504e2"
+    },
+    "study/50s/sentence/965fabcc40887d731cd6@965fabcc40887d731cd69066e520b231ac09b012e2ede3a8f85a772ceb0b06b8": {
+      "source": "guidelines/Delbaere-2010-AgeAgeing-FES-I-comprehensive-longitudinal-validation-author-manuscript-Ghent.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The area under the curve for",
+      "sha256": "f5783c794db8a8bcab04d4a006e1249b0f8a3f7f60fa4e7c61d2c1a42d242fdd"
+    },
+    "study/50s/sentence/276c7805f84fdd80ea65@276c7805f84fdd80ea65dc62771a57cc3ab2415f1549c491a7fe2049cc805d97": {
+      "source": "guidelines/Delbaere-2010-AgeAgeing-FES-I-comprehensive-longitudinal-validation-author-manuscript-Ghent.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The area under the curve for",
+      "sha256": "f5783c794db8a8bcab04d4a006e1249b0f8a3f7f60fa4e7c61d2c1a42d242fdd"
+    },
+    "study/98s/sentence/c71effeb4b14ed0cb29e@c71effeb4b14ed0cb29e20783d1e0c5571fc61ddf42068bd1fd3dbd6e9c85a4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "Only 0.04 of T4 and 0.4",
+      "sha256": "ec090a6cec5e273dde0b5434a7434d1ffcbce44526b35983fae47e9a10040984"
+    },
+    "study/61s/sentence/bcc1786b04778c5733c1@bcc1786b04778c5733c15d24cfa0e3d99ae6bfe77ff2b1d7fc9c7a95fdd176f3": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "For patients who are untreated or",
+      "sha256": "4c93cf251965aca6c3ba569b7a6fc1e91f0e98989c3e2992147ed3a1f00e9e64",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Because mild parkinsonism and tremor may",
+          "sha256": "b7331aa4470fb88c3f1e9ee6466be07935ecde2133e790ad824c83da69ef0875"
+        }
+      ]
+    },
+    "study/63s/sentence/d24afdb012b7e3f7328f@d24afdb012b7e3f7328f2eae5ef84b27c7b4cd91d5ff3728359a79d5fc102c45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "The reported mean onset of disease",
+      "sha256": "4540fc545d6376d9dd8b8b0d687dcc3f3de71f99be33c949c4a474ff9695e333"
+    },
+    "study/95s/sentence/10ec6ce8f19dda81bb9e@10ec6ce8f19dda81bb9ee8ab3f1b366cdcd5415583581abcd45419a789a131b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "Instructively Tucci and colleagues demonstrated that",
+      "sha256": "e6fa5303f002ec50223399e91f7c7caf616da8ea05ab3e731f138474107bb1c0"
+    },
+    "study/31s/sentence/c1d6dced0a7195bdd917@c1d6dced0a7195bdd917f85a6269dc10337df5e6746918fa50cd6e4eb8c62f4a": {
+      "source": "guidelines/PMC9896940-Vaezi-2020-ACG-achalasia-guideline-fulltext.xml",
+      "locator": "section: INITIAL TREATMENT OPTIONS",
+      "firstSix": "All patients considered for PD must",
+      "sha256": "96f3440d490f3eb44d1feef1e4c8248d8adf587045cfde26744e2d2270e50fa5"
+    },
+    "study/H286s/sentence/fb2d54b5bc2f8cc502ea@fb2d54b5bc2f8cc502eae0efb680d4d2f233b58cea44c1b8f80d835d08e9a1bd": {
+      "source": "guidelines/FDA-label-Effient-prasugrel-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "In patients 75 years of age",
+      "sha256": "26bc8453ceb30fab90e1ca1b7e15ae5a7bb385dec0bc5f95cbf77cf11e67bee8"
+    },
+    "study/59s/sentence/9a91cb65df690a10b646@9a91cb65df690a10b646cd48bd0efc5603790d883a0fa28819fdac70bbfd04a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Midlife obesity RR 1.60 95 CI",
+      "sha256": "e4404560980646e85bb3b493baabbc9acf91e71c36759d398ac7b17e66dde03e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "Findings of a meta-analysis involving over",
+          "sha256": "18dfb8c1824f770cbf9403719a66479bb42055fe83542967026430a386d6b457"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 897",
+          "firstSix": "In a meta-analysis of 13 cohort",
+          "sha256": "a26c5464537629b02a0c6f53a7dd561f30fb8e1f068ff3ea1e00052b66e6e7b2"
+        }
+      ]
+    },
+    "study/59s/sentence/3086cf263f29b04cec9f@3086cf263f29b04cec9f228dccaf8fdcb45390a3bad69e949754a0574d583e0e": {
+      "source": "guidelines/FDA-label-rivastigmine-capsules-Alembic-2022-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "If dosing is interrupted for more",
+      "sha256": "bf8841ec5416aa6adf97042cff49f7e400e0dced6fb890151f3c6c60d995a850"
+    },
+    "study/59s/sentence/3e57ef7252a43c5c316f@3e57ef7252a43c5c316f5d750b4bc9dea9c0ec1e522350c8b40f4a8723951314": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Table 5 ARIA MRI Classification Criteria",
+      "sha256": "878ff9511120e2f6480450041ff39e246950266f6dfadaea4d3f748673b8d88e"
+    },
+    "study/59s/sentence/81072b7d24a0f0ac9e66@81072b7d24a0f0ac9e6650a95bfdb3449f768090efe212cdc7adf5c2ac5cda7b": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Table 5 ARIA MRI Classification Criteria",
+      "sha256": "878ff9511120e2f6480450041ff39e246950266f6dfadaea4d3f748673b8d88e"
+    },
+    "study/98s/sentence/2d4cf8f1a82949a1ba2c@2d4cf8f1a82949a1ba2ce92bc2f6011649c58532cdbb2b9dfa5c3b77fa33a158": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Multitargeted kinase inhibitors are available for",
+      "sha256": "01448a909452c3a0227e285a5bdfcb291143c800458c9a210ac79e18ce35f82e"
+    },
+    "study/86s/sentence/06280fa6863cafaecb08@06280fa6863cafaecb08094bed06169ecd3883ef7c3a3a6d41e9b2a90d88485b": {
+      "source": "guidelines/PMC8212181-2021-pancreatic-exocrine-insufficiency-UK-guidelines.xml",
+      "locator": "section: Results",
+      "firstSix": "Studies support the use of at",
+      "sha256": "9f08bbaea15465742a378f5915300bae7e044d2c7d2ca25f67f4f78c17593632"
+    },
+    "study/59s/sentence/5dde78cd2312d76bfd02@5dde78cd2312d76bfd021fad2bea62b49eb5329e70b1ffb82fd9d64efbd88f91": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 3 Dosing Recommendations for Patients",
+      "sha256": "7db47ebf122d48591391e117cacd7e35155ed0156162525d24a4e14462fb5949",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "3 Suspend until MRI demonstrates radiographic",
+          "sha256": "d6cc00009727e8ec39c3ac39c94db2fcce46fedfa77bc91fbd299f6bc49f5a71"
+        }
+      ]
+    },
+    "study/59s/sentence/588653c154fd1b299293@588653c154fd1b299293861580f554c402cb43fbe8147f101f794f09f4e50f5c": {
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "All possible microbleeds mimics should be",
+      "sha256": "f21bdccd333f3ed646ddddfdca54f2bc39242b0bc6770cc0e0a7647ce3c3e5c8"
+    },
+    "study/62s/sentence/588653c154fd1b299293@588653c154fd1b299293861580f554c402cb43fbe8147f101f794f09f4e50f5c": {
+      "source": "guidelines/PMC9508052-MRI-dementia-imaging-Italian-consensus-2022-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "All possible microbleeds mimics should be",
+      "sha256": "f21bdccd333f3ed646ddddfdca54f2bc39242b0bc6770cc0e0a7647ce3c3e5c8"
+    },
+    "study/33s/sentence/8ddb9060fd4dfd1eafca@8ddb9060fd4dfd1eafca6aa0d26f063311316fa11b0aac56dacd0a0955e97672": {
+      "source": "guidelines/PubMed-38461841-Lanzetta-2024-PULSAR-aflibercept-8mg-Lancet-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Adults with nAMD were randomised 1",
+      "sha256": "9c533f32cae14b9475dbcbf3aa78cc7aa6b5576a079e34f146af0329fa5b5aa2"
+    },
+    "study/101s/sentence/822facd75604ad43ff83@822facd75604ad43ff8352dccea3f2db398a78b533765e05bdd22f04320af6ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "The incidence of RA also increases",
+      "sha256": "ede1bdc87a3f6b4e255568467ed163410b48316ea241304c5b87011a8a8bd396"
+    },
+    "study/98s/sentence/3ff59f264044bb8b844d@3ff59f264044bb8b844df520ac99add45f8354ab1276cf68842baa3a80fd2e47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Thyroid Cancer The incidence of thyroid",
+      "sha256": "e36363bc23c54b624281fc5c90b175938b5952dcc2bbdc2937897d5fa611ab38"
+    },
+    "study/59s/sentence/53620970763d79438bae@53620970763d79438baec90a933bd3631246e797aa4132c2ba096c3c8778d61c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 899",
+      "firstSix": "These new guidelines took into account",
+      "sha256": "de7739fc57bb5647e2d50c0d261bcc263b62fcf0ccdefa1262f0d90da15b1469"
+    },
+    "study/101s/sentence/6490fd6d88f5bf9e7039@6490fd6d88f5bf9e70392bd64a9af1c1ba0668e7c9260b033dad44976c5ba3cf": {
+      "source": "guidelines/PMC6827566-2019-EULAR-ACR-SLE-classification.json",
+      "locator": "section: References",
+      "firstSix": "Delirium Characterized by 1 change in",
+      "sha256": "a207a50c5043ac5ed9b94eb9268b0be57c79725e525636090792e27f7ba6a3a0",
+      "also": [
+        {
+          "source": "guidelines/PMC6827566-2019-EULAR-ACR-SLE-classification.json",
+          "locator": "section: References",
+          "firstSix": "Non-scarring alopecia Non-scarring alopecia observed by",
+          "sha256": "03f16c31a61857de3088d17cd17445cac79d92c6d4e3d0d36d5e65c816a4def9"
+        }
+      ]
+    },
+    "study/53s/sentence/228535f8db044ec36d45@228535f8db044ec36d452121e428d36bef19e1be9b5f4f5cba35915354218431": {
+      "source": "guidelines/PubMed-23912859-Grigoryan-2014-JOrthopTrauma-orthogeriatric-care-models-meta-analysis-abstract.txt",
+      "locator": "section: DATA SYNTHESIS",
+      "firstSix": "The overall meta-analysis found that orthogeriatric",
+      "sha256": "702b30a1ba82f2e4f8cb5d800a1e4a3cbc8c08fa4abd461257fe70d307e2b8c8"
+    },
+    "study/98s/sentence/21ac2a636790a332b291@21ac2a636790a332b291d47de1c91bd2d194bed1ee0a351cc730c819644d9f10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "Only 0.04 of T4 and 0.4",
+      "sha256": "ec090a6cec5e273dde0b5434a7434d1ffcbce44526b35983fae47e9a10040984"
+    },
+    "study/59s/sentence/fb1b41d514e659db0813@fb1b41d514e659db08132181d3de45ca54dc16c85078f0bea98c54e948e8276b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 899",
+      "firstSix": "For reporting these ABC scores are",
+      "sha256": "a9d13ef4d483a633769bb4ba74dbd2ca44c5c17b6dddc63e1f67f91ee04800e2"
+    },
+    "study/33s/sentence/7b99883f3b498485a078@7b99883f3b498485a078e04ae316dc90ce886ce2f4b39088c6ce510d051ea406": {
+      "source": "guidelines/PubMed-38461841-Lanzetta-2024-PULSAR-aflibercept-8mg-Lancet-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Adults with nAMD were randomised 1",
+      "sha256": "9c533f32cae14b9475dbcbf3aa78cc7aa6b5576a079e34f146af0329fa5b5aa2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-35085502-Heier-2022-TENAYA-LUCERNE-faricimab-Lancet-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Treatment-naive patients with nAMD aged 50",
+          "sha256": "e9e99f9bdb357c8e887ea78b8db33c730744eb5d4fd540d890fd69d4f57da3db"
+        }
+      ]
+    },
+    "study/53s/sentence/3e9de545a06991f061b5@3e9de545a06991f061b53a623e566e704250c352f18deac0969ef483ff350454": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "5 Exception Household Locomotion The patient",
+      "sha256": "cc685f41754883c7b89227fe957ba3d7ab428da72a13da15aace0474692ddb01",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 80",
+          "firstSix": "Does Patient walk less than 50",
+          "sha256": "d5c9ca3c3bf4317db976caf949ca3f7fff1dd7b1380b631f2cd778dd62b84cdc"
+        },
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 83",
+          "firstSix": "5 Exception Household Ambulation The patient",
+          "sha256": "533daabb782f38286d4b1d322b5f2f5ef6fbd3024a8d966b2cdff049c0df59f8"
+        }
+      ]
+    },
+    "study/11s/sentence/a683d899da623f1a6c6c@a683d899da623f1a6c6ce997c4c08e5cb09b9ecaf3d109b6ae9571e85f692ccf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The ACIP also recommends pneumococcal vaccination",
+      "sha256": "e88749601c88afae1c19bb5a2060eaa55193e27385b55e6351741fb8ff8f9657"
+    },
+    "study/84s/sentence/d669f5fdd398b42714d0@d669f5fdd398b42714d0a8828c059b53589a5ae76d5f7957537cdcbaab063bc0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2557",
+      "firstSix": "Toxic megacolon is defined as a",
+      "sha256": "8b29e67524d482a537e898cc0244cb5c0b7119ccf527d32169eab37477aca158"
+    },
+    "study/H355s/sentence/58cb830b5347eae0b4bd@58cb830b5347eae0b4bdcb6329f8ca9188aea4731cb0240e923af2514539ee9f": {
+      "source": "guidelines/PMC7788190-Aithal-2021-BSG-ascites-cirrhosis-guideline-Gut-fulltext.xml",
+      "locator": "section: Diuretics",
+      "firstSix": "Although maximal daily recommended doses of",
+      "sha256": "9b3dc74a01aedd891cf6a382b76f2799f36d77605f1d561cbd6752fc6c9a190a"
+    },
+    "study/33s/sentence/68cbf8cf8f127778f421@68cbf8cf8f127778f42114fa362b096c441dda3caad99bcca0788a218d4055a3": {
+      "source": "guidelines/PubMed-35085502-Heier-2022-TENAYA-LUCERNE-faricimab-Lancet-abstract.txt",
+      "locator": "section: BACKGROUND",
+      "firstSix": "Faricimab is a bispecific antibody that",
+      "sha256": "579e42f953b0cfe08c3f0e7594ea622b32089fed9246fceb84f1548c7d8eb3ed"
+    },
+    "study/61s/sentence/b7c54bfd8a3db00ad65d@b7c54bfd8a3db00ad65dc41511c73df45681f9374dc71f6edd0bc8cf15f42165": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "For patients who are untreated or",
+      "sha256": "4c93cf251965aca6c3ba569b7a6fc1e91f0e98989c3e2992147ed3a1f00e9e64",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Because mild parkinsonism and tremor may",
+          "sha256": "b7331aa4470fb88c3f1e9ee6466be07935ecde2133e790ad824c83da69ef0875"
+        }
+      ]
+    },
+    "study/90s/sentence/08df44ba554257774942@08df44ba554257774942a48c60959126cc23ed874e78f64099e44aef89790ed8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The duration of response to first-line",
+      "sha256": "f1e4379d57125e39f3f8430a50bd26467ffd287319f707fc5658f4187a0ab549"
+    },
+    "study/98s/sentence/b70031f015917935e720@b70031f015917935e720b732d1683f43f80e19dea36d089269dc10c6f645638a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1545",
+      "firstSix": "T4 is the major hormone secreted",
+      "sha256": "a2c2bd81a30df6c1cbe9600989d78f195575e3f77dc99501dc425c70e6ff00e7"
+    },
+    "study/59s/sentence/b5cb6bb1e2abc8502e48@b5cb6bb1e2abc8502e4804d9448ea955d3d90ae9bf1c208d54304cef179e6ef0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Findings of a meta-analysis involving over",
+      "sha256": "18dfb8c1824f770cbf9403719a66479bb42055fe83542967026430a386d6b457"
+    },
+    "study/59s/sentence/e910161f3486efb3a19f@e910161f3486efb3a19f7ed6e6c4f9e23d8e618b2a77ac1d9521ac8029bbc376": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "In a meta-analysis of 13 cohort",
+      "sha256": "a26c5464537629b02a0c6f53a7dd561f30fb8e1f068ff3ea1e00052b66e6e7b2"
+    },
+    "study/59s/sentence/aef5ed31a9932d8b91a4@aef5ed31a9932d8b91a4739dadb26f0b9c63a98cda93cf8290d298ba65ca5462": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Midlife obesity RR 1.60 95 CI",
+      "sha256": "e4404560980646e85bb3b493baabbc9acf91e71c36759d398ac7b17e66dde03e"
+    },
+    "study/59s/sentence/03b61c3749df26984686@03b61c3749df2698468611304ad0d0da9cc5084d1a0ba654299bad4fb53163d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Midlife obesity RR 1.60 95 CI",
+      "sha256": "e4404560980646e85bb3b493baabbc9acf91e71c36759d398ac7b17e66dde03e"
     }
   },
   "corrections": {

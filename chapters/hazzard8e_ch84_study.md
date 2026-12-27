@@ -244,6 +244,8 @@ Branched crypts and basal plasma cells favor chronic ulcerative colitis over acu
 
 Flexible sigmoidoscopy with biopsy usually suffices for diagnosis (<a href="?chapter=84#book-figure-84-4">Figure 84-4</a>), whereas complete colonoscopy waits until inflammation resolves. **Toxic megacolon** is more common in older adults. Suspect it when diarrhea paradoxically improves alongside abdominal distention, tympany, fever, and leukocytosis. Diagnose it by plain radiograph or CT, and never attempt colonoscopy due to perforation risk.
 
+**Toxic megacolon on imaging:** the transverse or right colon is wider than 6 cm, with loss of haustration.
+
 ### Drugs and their limits in older adults
 
 Medical therapy follows the same principles across ages, tailored for toxicity (<a href="?chapter=84#book-table-84-10">Table 84-10</a>). Topical aminosalicylates treat distal UC, though distal disease in older patients can be refractory to topical therapy and may require oral therapy.
@@ -292,7 +294,7 @@ No fixed upper age stops IBD surveillance, which continues until life expectancy
 
 With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repeat every year<span class="study-source-link"> (BSG, 2025)</span>, preferably with chromoendoscopy<span class="study-source-link"> (Harrison 22e, p. 2570, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025; Harrison 22e, p. 2557</p>
 
 ## Small bowel ischemia
 
