@@ -20,6 +20,8 @@
 
 Fewer than half of the patients with narrow leg arteries tell this classic story, and often the three come together. So measure.
 
+**How often:** 15% to 20% of people above 70 have narrow leg arteries. Half of the patients feel nothing, 40% have claudication, and in 10% the leg is in danger.
+
 **The ankle-brachial index (ABI):** the higher pressure at the ankle divided by the higher pressure of the two arms.
 
 **How to read the ABI**
@@ -93,6 +95,8 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 **First ask: did it make symptoms?** Symptoms are a weak or numb arm or leg on the other side, trouble with speech, or a short blindness of the eye on the same side, in the last 6 months, with a narrowing of at least 50%.
 
+**How often:** 20% to 30% of the ischemic strokes come from a narrow carotid. From age 80 a moderate narrowing without symptoms is found in 7.5%, a severe one in 3.1%.
+
 **Vertigo, double vision, unsteadiness, nausea and general weakness usually do not come from the carotid.**
 
 **Exam:** a frail woman of 78 after a transient ischemic attack has a stenosis of 50%. **Drugs for sure.** An operation is possible, and **how long she is likely to live** decides about it. A stent was the only wrong answer.
@@ -116,7 +120,7 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 **Why within 14 days:** in studies 11% to 25% had a stroke within 14 days after a transient ischemic attack from a carotid stenosis.
 
-**Life expectancy:** Hazzard looks for about 5 years of expected survival when weighing a carotid procedure, because the benefit takes time.
+**Life expectancy:** Hazzard looks for about 5 years of expected survival when weighing a carotid procedure, because the benefit takes time. Of old Americans who got a stent 27.9% were dead after 4 years when they had no symptoms, and 36.3% when they had.
 
 **The drugs, for every patient:** an antiplatelet drug and a statin also with a normal cholesterol, a systolic pressure below 120 by the book, a good glucose, and no smoking. The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg for non-diabetic patients aged ≥65.
 
@@ -150,6 +154,8 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 **It is an aneurysm from about 3 cm.** The hand feels most of the large ones and misses most of the small ones, so ultrasound decides.
 
+The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. An aneurysm grows by 0.1 to 0.4 cm a year on average.
+
 **Whom to screen, once, with ultrasound**
 
 | | The book | In Israel |
@@ -175,6 +181,16 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 **Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst. In a year at most 1.5% burst at 4.0 to 4.9 cm, **1% to 11% at 5.0 to 5.9 cm,** 11% to 22% at 6.0 to 6.9 cm and 30% above 7 cm.
 
+Below 4 cm at most 0.5% burst in a year.
+
+**What makes an aneurysm form, grow and burst**
+
+| It | More likely with |
+| --- | --- |
+| Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, high cholesterol, high blood pressure, Marfan or Ehlers-Danlos syndrome |
+| Grows | High age, severe heart disease, an earlier stroke, smoking |
+| Bursts | Female sex, a large size at the start, a low FEV1, smoking now, high blood pressure |
+
 **With a small aneurysm he goes on** walking, swimming and cycling: effort does not burst it. He stops smoking, and his blood pressure goes below 130/80. A beta-blocker or doxycycline does not slow it down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
 
 **The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit or renal arteries that are involved.
@@ -188,6 +204,16 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 ## Swollen legs with brown skin
 
 **Exam:** brown stains (hemosiderin) on both lower legs. The test is a **venous ultrasound (duplex)**.
+
+**How often:** 21.2% of men and 12.0% of women above 50 have weak leg veins (chronic venous insufficiency).
+
+**The letters on the report (CEAP)**
+
+- **C0:** nothing to see or feel
+- **C1:** spider veins. **C2:** varicose veins
+- **C3:** edema
+- **C4:** the skin has changed: brown, eczema, or hard and white
+- **C5:** an ulcer that healed. **C6:** an open ulcer
 
 **It is the veins** when the legs are heavy and swollen in the evening and thin in the morning, the skin above the ankle is brown and hard, and the foot itself is not swollen. Ask about an old clot in the leg. Think of heart failure and of a chair in which he also sleeps.
 
