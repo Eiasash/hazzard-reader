@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1088",
+      "date": "2026-12-27",
+      "changes": [
+        "After a question, Read the summary stays in view. A page in Sources can take you straight to the relevant comparison in the Book.",
+        "Search by a medicine, its Israeli name, a dose or a symptom. The row name stays beside the result.",
+        "Practice separates missed questions from unanswered ones. Notebook shows highlight colours, note markers and the sentence around a short mark.",
+        "Use Backup to save your notebook and study report together. Diagnostics shows how you spent your study time."
+      ]
+    },
+    {
       "version": "v1087",
       "date": "2026-12-27",
       "changes": [

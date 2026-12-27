@@ -301,7 +301,7 @@ function layOutReadableBlocks(root,{book=false}={}){
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
       for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
     }
-    if(!book&&block.dir==='rtl'&&block.matches('p')&&text.length>240){
+    if(!book&&block.dir==='rtl'&&block.matches('.study-page p')&&text.length>240){
       for(const {node,start} of pieces){
         if(!start||edges.has(start)||!node.parentElement.closest('strong')||!/[.;:]\s+$/u.test(text.slice(0,start))||!safe(start))continue;
         edges.add(start);cuts.set(start,'paragraph');
