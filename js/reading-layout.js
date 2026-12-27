@@ -1651,7 +1651,8 @@ window.HazzardReading = (() => {
     }
     if(!copy.matches('[data-reading-arranged],[data-reading-book]')){
       readingBoxes(copy);
-      if(ch==='articles'||/^H\d+s$/.test(ch))placePractice(copy,ch,[],await chapterPractice(ch));
+      // The page never waits for the list of questions, and opens without it when that list cannot be loaded.
+      if(ch==='articles'||/^H\d+s$/.test(ch))chapterPractice(ch).then(ids=>placePractice(copy,ch,[],ids)).catch(()=>{});
       return;
     }
     const book=copy.hasAttribute('data-reading-book');
@@ -1714,7 +1715,8 @@ window.HazzardReading = (() => {
     flush();
     const pastIds=[...chapter?.keys()||[]];
     // A chapter with no past question shows the button only if it has questions of its own.
-    placePractice(copy,ch,pastIds,pastIds.length?pastIds:await chapterPractice(ch));
+    if(pastIds.length)placePractice(copy,ch,pastIds,pastIds);
+    else chapterPractice(ch).then(ids=>placePractice(copy,ch,[],ids)).catch(()=>{});
     for(const footer of copy.querySelectorAll('.reading-section-footer')){
       if(!footer.querySelector('a.reading-asked'))footer.hidden=true;
     }
