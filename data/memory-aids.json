@@ -8379,7 +8379,7 @@
             "items": [
               "The visual loss that matters most is reduced contrast sensitivity. Asked in 2023.",
               "A wide base with the eyes on the feet means diabetic neuropathy. Asked in 2021.",
-              "Trap: community fallers have weak knees. In care homes the ankles are weak as well."
+              "Trap: it is easy to check only the knees. Weak knee extension matters in the community. In a care home, check ankle dorsiflexion too."
             ]
           }
         ],
@@ -8430,8 +8430,8 @@
           {
             "title": "",
             "items": [
-              "Seventeen seconds for eight steps on the Alternate Step Test predict future falls. Asked in 2024.",
-              "Among the tests offered, the Timed Up and Go is the validated one for falls. Asked in 2023."
+              "More than 10 seconds for eight steps on the Alternate Step Test means impaired performance. Asked in 2024.",
+              "The Timed Up and Go is a validated screen for who needs a gait assessment. Its time alone predicts falls poorly. Asked in 2023."
             ]
           }
         ],
@@ -21675,13 +21675,13 @@
     "99s": [
       {
         "title": "Diabetes diagnosis and screening",
-        "mnemonic": "Age does not move the gauge: the cutoffs stay. If two tests disagree, repeat the high one.",
+        "mnemonic": "Diabetes at any age: HbA1c at least 6.5%, fasting glucose at least 126 mg/dL or glucose at least 200 mg/dL two hours after a glucose load. If two tests disagree, repeat the high one.",
         "groups": [
           {
             "title": "",
             "items": [
-              "An A1C of 6.2% with a random glucose of 184 mg/dL: prediabetes, but diabetes is not excluded, so test further. Asked in 2021.",
-              "A1C reads falsely low when red cells die early, as with blood loss, hemolysis or severe kidney disease. Test glucose instead.",
+              "An HbA1c of 6.2% with a random glucose of 184 mg/dL: prediabetes, but diabetes is not excluded, so test further. Asked in 2021.",
+              "HbA1c reads falsely low when red cells die early, as with blood loss, hemolysis or severe kidney disease. Test glucose instead.",
               "Fasting glucose misses isolated post-load hyperglycemia: add a 2-hour test in prediabetes."
             ]
           }
@@ -21703,7 +21703,7 @@
         ]
       },
       {
-        "title": "Diabetes aging and prevention",
+        "title": "Why exercise matters after 60",
         "mnemonic": "With age, sugar clears slowly after a glucose load. After 60, lifestyle beats metformin.",
         "groups": [
           {
@@ -21782,14 +21782,14 @@
       },
       {
         "title": "Individualized glycemic goals",
-        "mnemonic": "Health sets the A1C ceiling. Drugs that cause lows also need a floor.",
+        "mnemonic": "Health sets the HbA1c ceiling. Drugs that cause lows also need a floor.",
         "groups": [
           {
             "title": "",
             "items": [
-              "In advanced dementia with full dependence, the A1C goal is below 8.5%. Asked in 2022. Again in 2025.",
-              "For a dependent nursing home resident with dementia an A1C of 8.1% is good enough: go on with the same treatment. Asked in 2026.",
-              "An A1C of 8.5% is an average glucose of about 200 mg/dL. Above it come glycosuria, dehydration, hyperglycemic crisis and poor wound healing."
+              "In advanced dementia with full dependence, the HbA1c goal is below 8.5%. Asked in 2022. Again in 2025.",
+              "For a dependent nursing home resident with dementia an HbA1c of 8.1% is good enough: go on with the same treatment. Asked in 2026.",
+              "An HbA1c of 8.5% is an average glucose of about 200 mg/dL. Above it come glycosuria, dehydration, hyperglycemic crisis and poor wound healing."
             ]
           }
         ],
@@ -21864,13 +21864,13 @@
         ]
       },
       {
-        "title": "Monitoring exercise and nutrition",
+        "title": "Checking glucose and protecting nutrition",
         "mnemonic": "Do not starve the frail. Before the glucose meter, check hands, eyes and mind.",
         "groups": [
           {
             "title": "",
             "items": [
-              "The risk of death is lowest with an A1C between 6% and 9%. At goal, check it at least twice a year.",
+              "The risk of death is lowest with an HbA1c between 6% and 9%. At goal, check it at least twice a year.",
               "Do not restrict calories in a frail, catabolic or ill older patient.",
               "Before home glucose testing, check hand arthritis, vision and cognition."
             ]
@@ -21991,7 +21991,7 @@
         ]
       },
       {
-        "title": "Israeli community hypoglycemia care",
+        "title": "Treating a low and follow-up in the community",
         "mnemonic": "Fifteen grams of sugar, then test again after fifteen minutes.",
         "groups": [
           {

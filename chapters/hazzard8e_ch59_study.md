@@ -53,6 +53,12 @@ In a specialty clinic, FDG-PET helps to tell frontotemporal dementia from Alzhei
 
 After a sudden change, or with a carotid bruit, prefer MRI and add carotid ultrasound or MRA. Consider EEG for suspected seizures or Creutzfeldt-Jakob disease.
 
+### At diagnosis, with the family
+
+- Ask whom the patient wants involved and what you may share.
+- Explain the diagnosis, what may change and whom to contact for help. Give it in writing too<span class="study-source-link"> (NICE NG97, 1.1.6–8)</span>.
+- **In Israel**, discuss an [enduring power of attorney](?chapter=laws&focus=full) while he can still understand and sign it. He chooses who can act for him later<span class="study-source-link"> (Ministry of Justice, 2026)</span>.
+
 ### Delirium and depression
 
 **Delirium** may last weeks to months after an illness. Do not diagnose dementia while it is resolving: ask about his earlier level and **retest after recovery**. Dementia is a risk factor for delirium, so a delirium may suggest an underlying dementia.
@@ -146,6 +152,10 @@ Outside research, do not test people with normal cognition. Blood tests are for 
 
 ## Which drug, for whom, and what to promise
 
+**How severe is Alzheimer disease?** The MMSE ranges used by NICE were **21 to 26** for mild, **10 to 20** for moderate and **below 10** for severe disease<span class="study-source-link"> (NICE TA217, final scope)</span>.
+
+If language or a disability makes the score unreliable, do not let it decide treatment on its own<span class="study-source-link"> (NICE NG97, 1.5.8)</span>.
+
 Who gets a cholinesterase inhibitor:
 
 - **Alzheimer dementia:** yes. If severe, use donepezil or the rivastigmine patch.
@@ -166,7 +176,7 @@ Evidence on ginkgo conflicts. Use caution with anticoagulants.
 | **Rivastigmine patch** | 4.6, 9.5, 13.3 mg/24 h<br>(a new patch every 24 h) | 4<br>(4 to 6 before the 9.5 patch in mild to moderate disease) |
 | **Memantine** | 5 mg once daily, rising to 10 mg twice daily | 1 |
 
-**Exam:** Raise the dose about every **2 months**.
+**Cholinesterase inhibitors:** the text suggests raising the dose about every **2 months**. The table gives the minimum wait for each drug, for example **4 to 6 weeks** for donepezil.
 
 - **Donepezil 23 mg:** in moderate to severe disease, after 3 months on 10 mg, if strongly indicated. Never split, crush or chew it.
 - **Galantamine:** with meals. At most **16 mg** a day at creatinine clearance 9 to 59 mL/min. Avoid it below 9. From tablets to extended release, give the same daily dose: last tablet in the evening, capsule the next morning.
@@ -192,7 +202,7 @@ Memantine is for moderate-to-severe Alzheimer disease. Studies found better resu
 |---|---|---|
 | **Gut upset** | Cholinesterase inhibitors: nausea, anorexia, diarrhea.<br>Oral rivastigmine: also dyspepsia. | Give it with food. |
 | **Disturbed sleep** | Cholinesterase inhibitors | A morning dose may help. |
-| **Urinary urgency** | Cholinesterase inhibitors | Avoid anticholinergics, which may cause retention. |
+| **Urinary urgency** | Cholinesterase inhibitors | If urgency began on the drug, consider reducing or stopping it.<br>A bladder antimuscarinic can cause retention and counter the benefit to cognition. |
 
 Headache is among the adverse effects listed for memantine, with dizziness, confusion and constipation.
 

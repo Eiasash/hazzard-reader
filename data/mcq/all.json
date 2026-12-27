@@ -201582,7 +201582,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Obtain a urine culture before a urologic procedure expected to injure the mucosa. Use the result to select the antibiotic.**\n\n**A. מטופל עם פגיעה בעמוד השדרה.** Screening for and treating asymptomatic bacteriuria are not recommended in patients with spinal cord injury. A urine culture would be right if fever, altered mental status or leukocytosis appeared with no alternate diagnosis.\n**B. דייר במוסד סיעודי.** Screening for and treating asymptomatic bacteriuria are not recommended in long-term care residents without urinary symptoms. The same resident would be screened before transurethral resection of the prostate or another urologic procedure associated with mucosal trauma.\n**C. מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. From one month after it, a kidney recipient without symptoms gets no culture and no antibiotic. Within the first month the evidence is insufficient either way.\n**D. מטופל לקראת פרוצדורה פולשנית אורולוגית.** Screening for and treating asymptomatic bacteriuria are recommended for patients who will undergo an endoscopic urologic procedure associated with mucosal trauma. A short course based on urine culture is started 30 to 60 minutes before the procedure.\n\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Harrison 22e, pp. 1089, 1091–1092.",
+    "explanation": "**Obtain a urine culture before a urologic procedure expected to injure the mucosa. Use the result to select the antibiotic.**\n\n**A. מטופל עם פגיעה בעמוד השדרה.** Screening for and treating asymptomatic bacteriuria are not recommended in patients with spinal cord injury. A urine culture would be right if fever, altered mental status or leukocytosis appeared with no alternate diagnosis.\n**B. דייר במוסד סיעודי.** Screening for and treating asymptomatic bacteriuria are not recommended in long-term care residents without urinary symptoms. The same resident would be screened before transurethral resection of the prostate or another urologic procedure associated with mucosal trauma.\n**C. מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. More than a month after a kidney transplant, do not screen or treat a recipient without symptoms. Within the first month the evidence is insufficient either way.\n**D. מטופל לקראת פרוצדורה פולשנית אורולוגית.** Screening for and treating asymptomatic bacteriuria are recommended for patients who will undergo an endoscopic urologic procedure associated with mucosal trauma. A short course based on urine culture is started 30 to 60 minutes before the procedure.\n\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nKey note: The IDSA guideline advises against routine screening more than a month after transplant. By contrast, the Israeli hospital circular lists kidney recipients as an exception without a time limit. It does not require routine cultures.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Israeli Ministry of Health circular 39/2014, sections 2.7.2 and 2.7.3; Harrison 22e, pp. 1089, 1091–1092.",
     "ref": "Hazzard 8e · p. 1702-1703 · Table 106-2",
     "images": [],
     "topic": 27,
@@ -201614,7 +201614,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. From one month after it, a kidney recipient without symptoms gets no culture and no antibiotic. Within the first month the evidence is insufficient either way."
+          "body": ". מטופל מושתל כליה לאחר שנה מההשתלה.** His transplant was a year ago. More than a month after a kidney transplant, do not screen or treat a recipient without symptoms. Within the first month the evidence is insufficient either way."
         }
       ],
       [
@@ -201650,7 +201650,7 @@
         ]
       },
       {
-        "text": "\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Harrison 22e, pp. 1089, 1091–1092."
+        "text": "\nTrap: A positive culture in a well kidney transplant recipient can lead to unnecessary antibiotics that may increase subsequent infection risk.\n\nKey note: The IDSA guideline advises against routine screening more than a month after transplant. By contrast, the Israeli hospital circular lists kidney recipients as an exception without a time limit. It does not require routine cultures.\n\nReference · Hazzard 8e, ch. 106, pp. 1702–1703, 1708, Table 106-2; Infectious Diseases Society of America, Asymptomatic Bacteriuria 2019, section VII; Israeli Ministry of Health circular 39/2014, sections 2.7.2 and 2.7.3; Harrison 22e, pp. 1089, 1091–1092."
       }
     ]
   },
@@ -293938,7 +293938,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Back pain that worsens at night warrants prompt evaluation for a serious cause. A gradually progressive course with night pain raises particular concern for a spinal tumor.**\n\n**A. כאב שמחמיר בתנועה.** Pain provoked by bending or changing position usually suggests a mechanical cause. Abrupt severe pain even when rolling over in bed can suggest a compression fracture.\n**B. גיל ‏< 70.** Age above 70 is the warning sign, not below it. Above 50 even a milder trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis.\n**C. כאב שמחמיר בלילה.** Pain persisting at rest or worsening at night raises concern for spinal infection or malignancy. Ordinary mechanical pain often eases with rest.\n**D. כאב שנמשך יותר משבועיים.** Many acute episodes resolve within six weeks. Persistence beyond six weeks is the duration warning, so two weeks alone does not qualify.\n\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4.",
+    "explanation": "**Back pain that worsens at night warrants prompt evaluation for a serious cause. A gradually progressive course with night pain raises particular concern for a spinal tumor.**\n\n**A. כאב שמחמיר בתנועה.** Pain provoked by bending or changing position usually suggests a mechanical cause. Abrupt severe pain even when rolling over in bed can suggest a compression fracture.\n**B. גיל ‏< 70.** The exam uses age over 70 as a red flag in itself. After age 50 even minor trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis.\n**C. כאב שמחמיר בלילה.** Pain persisting at rest or worsening at night raises concern for spinal infection or malignancy. Ordinary mechanical pain often eases with rest.\n**D. כאב שנמשך יותר משבועיים.** Many acute episodes resolve within six weeks. Persistence beyond six weeks is the duration warning, so two weeks alone does not qualify.\n\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nCurrent practice: Harrison (2025) lists age over 50 as a warning for a tumor, fracture or aortic aneurysm. The choice “under 70” includes younger adults who meet neither age threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4.",
     "optionRationales": [
       [
         {
@@ -293951,7 +293951,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גיל ‏< 70.** Age above 70 is the warning sign, not below it. Above 50 even a milder trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis."
+          "body": ". גיל ‏< 70.** The exam uses age over 70 as a red flag in itself. After age 50 even minor trauma counts. At the younger extreme, age 18 or younger raises concern for a congenital defect, tumor, spondylolysis or spondylolisthesis."
         }
       ],
       [
@@ -293994,7 +293994,7 @@
         ]
       },
       {
-        "text": "\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4."
+        "text": "\nTrap: Two weeks can feel prolonged, but pain that worsens at night already warrants assessment without waiting for a duration threshold.\n\nCurrent practice: Harrison (2025) lists age over 50 as a warning for a tumor, fracture or aortic aneurysm. The choice “under 70” includes younger adults who meet neither age threshold.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1634, 1636, Tables 102-5, 102-7. Harrison 22e, Ch. 18, p. 126, Table 18-4."
       }
     ]
   },

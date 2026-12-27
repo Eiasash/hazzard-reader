@@ -145285,18 +145285,6 @@
       "firstSix": "TABLE 18-4 Red Flag Symptoms and",
       "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
     },
-    "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/option/1@5d77eaed7d2b6437a0e17f4b41fb6e4a4dabcdc31dfbb4c7c5238ba36a46448c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
-      "sha256": "16263c72eadb4e342f9b36ce6f125ce694b635cea65a05c3fe565f3f8822a0de"
-    },
-    "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/option/1@86710ec7b6a18f3a25508db8e73ab35a3d1f8bd95427589802c9a48ba02e5342": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
-      "sha256": "16263c72eadb4e342f9b36ce6f125ce694b635cea65a05c3fe565f3f8822a0de"
-    },
     "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/option/2@4a839a4bc2c534a7ef75b8bfbfe03e9c13e406a33bde2470e221c224feb71eb5": {
       "source": "Harrison 22e",
       "locator": "p. 126",
@@ -298907,12 +298895,6 @@
       "firstSix": "remains low 10 Not appropriate for",
       "sha256": "97100d882517df8e8e03d1f1b0c52ad61df1cc4061fa0892a6ef064ea8e344c1"
     },
-    "study/106s/row/387234d3e4444d53a738@e575465597a088461829c485c92cb5f0c7558ba896d8516d9f5973b6818d15be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Screening for or treatment of ASB",
-      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
-    },
     "study/106s/row/44ee6248106a41177a76@61eff174f9a9232778d911900792506275d707d24a836f229edae81618376fdf": {
       "source": "Hazzard 8e",
       "locator": "p. 1701",
@@ -324717,26 +324699,6 @@
       "firstSix": "A significant increase in outside falls",
       "sha256": "8783dc3cdeb3547e82211082ca66543e3efd8920268042b80592ba309d8d36ff"
     },
-    "study/43s/row/94b66447fd43d949c101@13879b71789ffdb6cba9fe1966b9dcf432df7465066837eb3edc4fe98eb63186": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A test time 12 sec to",
-      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 637",
-          "firstSix": "The Sit to Stand Test The",
-          "sha256": "a09e6496c740da78a181a25c211a939267fdd4176baf892d15800865511710d8"
-        }
-      ]
-    },
-    "study/43s/row/94b66447fd43d949c101@f403298d4c551c1b5b54b6c1fc06240ef2bc9cbc3df2d9db42a40a74447b8b69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "A test time 10 sec to",
-      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
-    },
     "study/43s/row/970ca189534462406cf0@1eddc2e0fc5cd00596258140183192ec30686e3c13d807415105a59eab99f9ca": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 14",
@@ -325049,32 +325011,6 @@
       "firstSix": "In addition to these more traditional",
       "sha256": "60c11d53d5e56cb4ec54f12bf0614d765b65e537883abcab8fc6358715a578ef"
     },
-    "study/43s/row/fed547f6d431b93192a5@957dc21a516c24c61f7ba57ebcb33d7d073df6537eb048584730c9e384d3379d": {
-      "source": "guidelines/PubMed-42764178-Swarnalatha-2026-Cochrane-multifactorial-falls-community-update-abstract.txt",
-      "locator": "section: SYNTHESIS OF RESULTS",
-      "firstSix": "Multifactorial interventions versus falls advice or",
-      "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
-    },
-    "study/43s/row/fed547f6d431b93192a5@cb4f582c364550f9645467b2d5851b1f98a642e285efc2b326acaeb7888837a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "Common strategies in multifactorial prevention programs",
-      "sha256": "6bcc2ede00961105573f0a8e9241623c33b383722a71a78832a6923012756fb5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 641",
-          "firstSix": "Multifactorial Fall Prevention Strategies Multifactorial interventions",
-          "sha256": "3fe215b868dede5b69042ecc50dcd43e351806014f9b326535fcc147d7c23af9"
-        },
-        {
-          "source": "guidelines/PubMed-42764178-Swarnalatha-2026-Cochrane-multifactorial-falls-community-update-abstract.txt",
-          "locator": "section: SYNTHESIS OF RESULTS",
-          "firstSix": "Multifactorial interventions versus falls advice or",
-          "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
-        }
-      ]
-    },
     "study/43s/sentence/0025240a53b15c5cb334@0025240a53b15c5cb334a071a596bc164a9ebe6eb40f1d2c96548039bc6ae694": {
       "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
       "locator": "PDF p. 6",
@@ -325142,12 +325078,6 @@
           "sha256": "ff0da18435cba924c7570fbab536f52036133691bb6d3c8682f2517dd67e7f95"
         }
       ]
-    },
-    "study/43s/sentence/08169a30b404068efd91@08169a30b404068efd91158d46d4c064b1ab3fd7fd9ce6db7014f0aa95b21ea0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Similarly in RACFs knee extension and",
-      "sha256": "9f45ccd6ae6bb97b6b4b15bbe666f1a94a841ea1d0ea6252174c041936de0d25"
     },
     "study/43s/sentence/0993d0c817a3b8a07517@0993d0c817a3b8a0751740c77bdd8d88cff1801a403aec31ec5cf36c1fb002c1": {
       "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
@@ -325585,12 +325515,6 @@
         }
       ]
     },
-    "study/43s/sentence/677ee96d8befc1e46e32@677ee96d8befc1e46e32e73de06d38ce00ab76f54aa56540ca8bb33bfa6bcf00": {
-      "source": "Hazzard 8e",
-      "locator": "p. 636",
-      "firstSix": "Similarly in RACFs knee extension and",
-      "sha256": "9f45ccd6ae6bb97b6b4b15bbe666f1a94a841ea1d0ea6252174c041936de0d25"
-    },
     "study/43s/sentence/67a6cf5b7469c0a7bb30@67a6cf5b7469c0a7bb306febb16c4176079df987dacee9e49cb3529c94ce9d95": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Cardiovascular assessment",
@@ -325804,12 +325728,6 @@
       "locator": "p. 638",
       "firstSix": "In addition to these more traditional",
       "sha256": "60c11d53d5e56cb4ec54f12bf0614d765b65e537883abcab8fc6358715a578ef"
-    },
-    "study/43s/sentence/836134b06d291ba64771@836134b06d291ba647712abc4e8f2869eb02f7c124516320b2313ebe1009933a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "TABLE 43-2 EXAMPLES OF VALIDATED FALL-RISK",
-      "sha256": "c2e055fc77f5e9455c207f4bb5432968988156ca09e1bcbebe580ce799ab1fed"
     },
     "study/43s/sentence/83ed686635dc31be1042@83ed686635dc31be1042fc7748a0ca89ab797922e51a83443a51eac9af06f3ef": {
       "source": "Hazzard 8e",
@@ -326448,12 +326366,6 @@
           "sha256": "49df1a508e6afd23592b7750890c46cfacb242b45ad33872e5f801d289bcfa12"
         }
       ]
-    },
-    "study/43s/sentence/fad9946ba004a489c1ea@fad9946ba004a489c1ea2e81f9b7eb695693f94c1368f291b25787766c960d51": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "זמן ביצוע Alternate Step Test מתוזמן",
-      "sha256": "5257f2ee99dbbbbc0a422439a27edadc12f34cb39d68bb8b2f74cc7562bd1398"
     },
     "study/43s/sentence/fcf5f65b69e6361807be@fcf5f65b69e6361807be30c7836ec11cb5f21ea8c2a60c40ecf0bb587b5a9a49": {
       "source": "subspecialty/2025_paper.pdf",
@@ -344283,12 +344195,6 @@
       "firstSix": "TABLE 55-3 FACTORS THAT MAY INFLUENCE",
       "sha256": "11c4f7a013c766d8bd31746ca8935aeefcbf7e9a8eadc4f1eac848d64ab12271"
     },
-    "study/55s/sentence/710bc179835cef7166d3@710bc179835cef7166d3f948fd37187b0fa3204711c78448a1b0ea90ed6dd8b5": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "This exception allows the clinician to",
-      "sha256": "1b9e9225aef0ad0af104c8baf1b7a3a6ae2d6590bb4ac9c5b6c654d84556ace4"
-    },
     "study/55s/sentence/713344d9714f6d8fbe9d@713344d9714f6d8fbe9dd9223cc132f162842b902dd1db0c975d1bb4f7aa0062": {
       "source": "Hazzard 8e",
       "locator": "p. 822",
@@ -344964,12 +344870,6 @@
       "locator": "p. 825",
       "firstSix": "Vital signs and blood glucose levels",
       "sha256": "1719e9b97756397f88bae378beb6e677021a02c612a9bbf78bc67fea3171cca5"
-    },
-    "study/55s/sentence/b351a684fd7b66305df5@b351a684fd7b66305df5210d7bd5bc7fb837b64c4b44edd6c1a086141ca729f5": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 83",
-      "firstSix": "5 Exception Household Ambulation The patient",
-      "sha256": "533daabb782f38286d4b1d322b5f2f5ef6fbd3024a8d966b2cdff049c0df59f8"
     },
     "study/55s/sentence/b3f9824f2e21ea57239a@b3f9824f2e21ea57239a692831677e9f250c30b7112fed35081364dc78d92c33": {
       "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
@@ -349822,26 +349722,6 @@
       "sha256": "0dab1ad392ba35e8604b862082515daa9dddd4731eeedffffe421c82250c66b5",
       "source": "Hazzard 8e"
     },
-    "study/59s/row/568a46480097a17345c4@568a46480097a17345c4c551876232ca85ddddaad122de7054fb844605772687": {
-      "source": "Hazzard 8e",
-      "locator": "p. 703",
-      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
-      "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 306",
-          "firstSix": "In addition the use of anticholinergic",
-          "sha256": "f8e423f5c3be7136ec5eeaf19bf6c016d4dbfc55236dceceeac5f2db6c72f810"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 3",
-          "firstSix": "H2-receptor antagonists Low All others Moderate",
-          "sha256": "919022130ea3f848baf8130835230aacff6e4697b5bed29a4473a06baf9fa3ae"
-        }
-      ]
-    },
     "study/59s/row/5964c2b29611251caa09@5964c2b29611251caa0984e8412bf834f615daea5b4a2114e5b53b2f61f9df77": {
       "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
       "locator": "PDF p. 5",
@@ -352605,12 +352485,6 @@
       "locator": "p. 906",
       "firstSix": "Testing for PSEN1 PSEN2 or APP",
       "sha256": "b6b74d2193f6c3bad4dded6bcd818a769c02006540f4840d1f39e8ff293ee32b"
-    },
-    "study/59s/sentence/ed86cae7bbe2e05932fa@ed86cae7bbe2e05932fa87b19e6e2c979e897a7b105aeba6b2abd3baac14ec16": {
-      "source": "Hazzard 8e",
-      "locator": "p. 911",
-      "firstSix": "It is recommended that patients are",
-      "sha256": "e50791ea5d4ed25e6c7b8cb0d084605305e728ceb5cd9c30360b5cea4ae0788e"
     },
     "study/59s/sentence/edca610a090a5b09f125@edca610a090a5b09f125c7def2f703d709b38b7f6363f84e09206cb0404b4b69": {
       "source": "required-reading/10Redefiningtheobligation.pdf",
@@ -409419,12 +409293,6 @@
       "firstSix": "As CVD prevention with statins especially",
       "sha256": "4d5ec4a55877f9ae236e5f67e45ce3aa3434f835f63f0438513657e685ad3921"
     },
-    "study/99s/sentence/0ee253fcaddd16c2db55@0ee253fcaddd16c2db55fcbe0af404c14a97cc570647e7530d953c145ef84095": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1574",
-      "firstSix": "Older patients with diabetes have lower",
-      "sha256": "bfb23d9df2822a076a3d2169b1c4f61cbfc78de927eb9aefe4b1c42457a15957"
-    },
     "study/99s/sentence/10396f29baefe3b1a1bc@10396f29baefe3b1a1bc2f512d56be6639135119ef9364e6a82f77458d89baba": {
       "source": "guidelines/MoH-me-health-2026-nutrition-and-diabetes-older-adults-page-26.11.2026-Hebrew.html",
       "locator": "section: מניעה וטיפול בהיפוגליקמיה (ירידה ברמת הסוכר בדם)",
@@ -409588,12 +409456,6 @@
       "locator": "PDF p. 15",
       "firstSix": "Shorter dura tions minimum 75 min/week",
       "sha256": "ec89973e864f0a4c777701ab73a6b0a924520c057d376bda1ebc8ca52f61766d"
-    },
-    "study/99s/sentence/1dce83c908a7864eab57@1dce83c908a7864eab579a44e200cadd6120008c95945c682c357942430f6f79": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
     },
     "study/99s/sentence/1de1a7935be95ac3e5c4@1de1a7935be95ac3e5c4c1e0ffc630af8d62e7e780294fb5573dc1c37848999d": {
       "source": "subspecialty/2023_paper.pdf",
@@ -410363,12 +410225,6 @@
         }
       ]
     },
-    "study/99s/sentence/51d5eef3dd72d8d1ab93@51d5eef3dd72d8d1ab93e8b5af80cc22a1eba69d8849266ae1a6a7ac01b40e24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1582",
-      "firstSix": "Doses can be adjusted in 2",
-      "sha256": "b8cab6840a148abfd1edf2fcec4045faaff89fa2462ed4bed9f8eb5dee73e7c7"
-    },
     "study/99s/sentence/521e9edaf244918075b1@521e9edaf244918075b10977ae1cbfa83eb985e7d9c4449bbde015a4d5b5cd8b": {
       "source": "Hazzard 8e",
       "locator": "p. 1568",
@@ -410388,12 +410244,6 @@
           "sha256": "9fb38d3ed388171946b126566cb02cf789d2dcee794be976cd710629dfe6df24"
         }
       ]
-    },
-    "study/99s/sentence/52ddacdab6c768cbe7b8@52ddacdab6c768cbe7b874aff8ce51aa51abacb269b9c630ea88e1c9e9f0ad94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "dHbA1C of 8.5 correlates with an",
-      "sha256": "d0c56188275944fec3801e43f27db74bc047ee639fd55a8749b2dd541b68d15d"
     },
     "study/99s/sentence/53059c802e1185974c34@53059c802e1185974c34f9ab2d61ea56dba23942061cd29dc8372c7b80b7ba35": {
       "source": "Hazzard 8e",
@@ -410508,12 +410358,6 @@
       "locator": "p. 1567",
       "firstSix": "An elevated serum creatinine is a",
       "sha256": "0dda2ee8e9c0f6a0a924fbca02849b8dd5966b6f85362db5d6ae522e120f7f4b"
-    },
-    "study/99s/sentence/5b0cfab538e34d05fd4d@5b0cfab538e34d05fd4d1dad052d0bac369143af559dde38654288433609f43f": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "זקוקה לעזרה בפעילויות יו מ.יומיות HbA1c",
-      "sha256": "3b72e0538d18ac8c3b5a24297b53ab446ae5d5f80667f799b8d2bd17f8cbf9d4"
     },
     "study/99s/sentence/5b424245982d907717dd@5b424245982d907717dd4a06122846763d3de428d3475018e3655a47673c9182": {
       "source": "Hazzard 8e",
@@ -410704,12 +410548,6 @@
           "sha256": "0092093d527d68a5073ce305b556ee058e928998e810c293115cc357b7fa3148"
         }
       ]
-    },
-    "study/99s/sentence/6f01b7cc4a01523ae7b2@6f01b7cc4a01523ae7b22d8f0b3d2a893f50537409c90ad53be25992ac69e944": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1560",
-      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
-      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d"
     },
     "study/99s/sentence/6f0439f98d6e448b034c@6f0439f98d6e448b034c2e0299d84597bb778633e744c49fcb4d748d5ac5eaaa": {
       "source": "basic/2026/questions.pdf",
@@ -410992,26 +410830,6 @@
           "locator": "PDF p. 15",
           "firstSix": "Hypoglycemia Treatment Healthcare professionals should counsel",
           "sha256": "e8374321990d43fa987ad01b6be976799ac127b8203a3ea9c15a8739b98bc6dd"
-        }
-      ]
-    },
-    "study/99s/sentence/808dcb547b98af441480@808dcb547b98af4414807e2b1415c7b8f93ff4cbc11aad8e0b880624414fe2cc": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "גלוקוז בצום עד130 איזון לחצי דם",
-      "sha256": "dd7510d664a68952cd51fd6aae80587d32f054fccaa6467efe689edab1954743",
-      "also": [
-        {
-          "source": "subspecialty/2020_key.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "62א",
-          "sha256": "2506c260650bfecb50a6ff08361f891045c6e026fc076754bb3b1bdc5f81104b"
-        },
-        {
-          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "See Fig 9.1 for general recommendations",
-          "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
         }
       ]
     },
@@ -411605,12 +411423,6 @@
         }
       ]
     },
-    "study/99s/sentence/abcab4a63816d5918cc1@abcab4a63816d5918cc13695e939ccf6a7ff8cab46bee8215d71873d1f2d70ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1561",
-      "firstSix": "On the other hand the A1C",
-      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22"
-    },
     "study/99s/sentence/ac1304f5b65110c5494d@ac1304f5b65110c5494df8488b3c607d14fbe0ffbc1b959c35619ab3f0eb7a6a": {
       "source": "Harrison 22e",
       "locator": "p. 3251",
@@ -411694,20 +411506,6 @@
       "locator": "PDF p. 1",
       "firstSix": "B 13.2 Screen at least annually",
       "sha256": "f1ceec3aefbbae361ad291f2b92e002a17d245f7ab174ccffb23d0d2f60fb34e"
-    },
-    "study/99s/sentence/b4737dc9a60abd627335@b4737dc9a60abd6273358e45f4b4def46df014f673926e2e50bca764a276caa5": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "בת77 פנתה לבדיקה שגרתית מדובר בפנייה",
-      "sha256": "bfceb0801068f92269bad88a2a8641f8ead7f825d8c6123327fe079cefeb123b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1561",
-          "firstSix": "IPH is sometimes used for individuals",
-          "sha256": "801b31d6b384bf717dbb989a77c35de6e4ce618f47702db2bff3f8cd0a7c11f1"
-        }
-      ]
     },
     "study/99s/sentence/b492b756e8e0af464a15@b492b756e8e0af464a156c0fc0440287fc374cc582452f7bf5bf1da89771c9b7": {
       "source": "guidelines/PMC8935395-ADA-2022-Standards-section13-Older-Adults-fulltext.html",
@@ -412156,12 +411954,6 @@
       "locator": "p. 1574",
       "firstSix": "Given the high prevalence of CHD",
       "sha256": "e425b1a367959cd55ec5477d9d889f34b8a12e8e5a4610120296a3387b0d73b5"
-    },
-    "study/99s/sentence/d272af07da104fff4bab@d272af07da104fff4babc267713e1256c9b2ea49838fc2681e1ef7d1dfe2c7ad": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 21",
-      "firstSix": "ערך המוגלובין מסוכרר פחות מ 8.5",
-      "sha256": "37d98ea7020b62299fca66b953aec493c153c87a86fdd04e48764bdd66a02578"
     },
     "study/99s/sentence/d2a34d1bd955cc2a21f3@d2a34d1bd955cc2a21f323d6b7177a35bb4a0efcd8d2ea3beddc4e4d5a6f151e": {
       "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
@@ -497571,20 +497363,6 @@
       "firstSix": "Screening for or treatment of ASB",
       "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
     },
-    "study/106s/sentence/45d13cbdc4d2d74c3184@45d13cbdc4d2d74c31849beb857de0c4e91d806846c9519cfc51c5b340f40a47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Screening for or treatment of ASB",
-      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
-      "also": [
-        {
-          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-          "locator": "section: Recommendations (Abridged)",
-          "firstSix": "Remarks There is insufficient evidence to",
-          "sha256": "baa65456968e896aafad22da4a6a184bb22b745641b5053f7135403f10ee54df"
-        }
-      ]
-    },
     "study/106s/sentence/150e800c830274fdbf3e@150e800c830274fdbf3e064774b85745ec424dbdd4dfae4a17327108839ae3b2": {
       "source": "Hazzard 8e",
       "locator": "p. 1703",
@@ -498476,20 +498254,6 @@
       "locator": "p. 1708",
       "firstSix": "Fosfomycin 3 g as a single",
       "sha256": "560b6a9ac9ad7231e0a8085b35bbbadbb12ba25c6d117f8695705ed8959bcc23"
-    },
-    "question/mcq-526291ef04bcef123eab45db/option/2@63b96a255f2272002ed526aebad9191b54874826f250164e9e3c02f8aa7852bb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Screening for or treatment of ASB",
-      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
-      "also": [
-        {
-          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-          "locator": "section: Recommendations (Abridged)",
-          "firstSix": "In renal transplant recipients who have",
-          "sha256": "5ffb9a59afe43ac3167bf3595e79168306f3453ccb1eb390045e8ff757f416e5"
-        }
-      ]
     },
     "study/106s/row/736e63fa0e40602c8a4d@a35956c5a61e09cad3a4d111a9b8bc15db8409886b99a9da353e34a20a1a0d4a": {
       "source": "Hazzard 8e",
@@ -590238,6 +590002,528 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-526291ef04bcef123eab45db/key-note@640a27b72b6941bbf069c8c028effd59f095b07a52bc8103967a7b96f8a23396": {
+      "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אמצעים שיש להימנע מהם 2.7.1",
+      "sha256": "baa61710976fc045218d3e408a94ee610d29c2e6010a2049aa3f8760d65cc00e",
+      "also": [
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בדיקות לאבחון של בקטריוריה אסימפטומטית ASB",
+          "sha256": "1d42d7257a7fc1f018a0611f2ca2199f7f63c0f4ef5191826862573a582ba167"
+        },
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "טיפול ב בקטריוריה אסימפטומטית למעט במצבים",
+          "sha256": "27ebdace1860eba22a7ea00971a8790962f6c28d71fa2f55492640d1167c24d1"
+        }
+      ]
+    },
+    "question/mcq-526291ef04bcef123eab45db/key-note@eb32750b05c7495d191c2dfa9e5e8d396d91aef1850f8645332961851edc57ae": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In renal transplant recipients who have",
+      "sha256": "5ffb9a59afe43ac3167bf3595e79168306f3453ccb1eb390045e8ff757f416e5"
+    },
+    "question/mcq-526291ef04bcef123eab45db/key-note@ec6d23be6c15a2f024e2d2cf4c6a3137405d05fbc2b9107b31d58200ed308eee": {
+      "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אמצעים שיש להימנע מהם 2.7.1",
+      "sha256": "baa61710976fc045218d3e408a94ee610d29c2e6010a2049aa3f8760d65cc00e",
+      "also": [
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בדיקות לאבחון של בקטריוריה אסימפטומטית ASB",
+          "sha256": "1d42d7257a7fc1f018a0611f2ca2199f7f63c0f4ef5191826862573a582ba167"
+        },
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "טיפול ב בקטריוריה אסימפטומטית למעט במצבים",
+          "sha256": "27ebdace1860eba22a7ea00971a8790962f6c28d71fa2f55492640d1167c24d1"
+        }
+      ]
+    },
+    "question/mcq-526291ef04bcef123eab45db/option/2@95380fdb446d8df1195ab5e81ef9a80944611ab0de4e4c94f48638403c97e40e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "In renal transplant recipients who have",
+          "sha256": "5ffb9a59afe43ac3167bf3595e79168306f3453ccb1eb390045e8ff757f416e5"
+        }
+      ]
+    },
+    "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/current-practice@edeb1757f49e17d9db7062e2039f64048f102e30ec760a546e774686f82f045f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 126",
+          "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+          "sha256": "d878fbae8640a579224e04112285b18e268bb56bef2b5dd3fd675225dd860046"
+        }
+      ]
+    },
+    "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/current-practice@f705962ea11ce48bda3118e9ffacb55a8967a12cb61e98560f57d03f2a9edf28": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "d878fbae8640a579224e04112285b18e268bb56bef2b5dd3fd675225dd860046"
+    },
+    "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/option/1@05c12e52568a621856b8214bfe9ab12084dbcbec043e4d3f86267bd54057bed7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+    },
+    "question/mcq-79bfe3e8ec7ff4a5fc6fbe82/option/1@4448390f8b979ceae343e08538e6752a2b00815cd0cc0aa78331467007caf22f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+    },
+    "study/106s/row/f3a9ac4ae35c5be2d2d9@20a381532b05d70f69c357b18880646337026d6a798d61e54ccd6d6af47487a2": {
+      "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בדיקות לאבחון של בקטריוריה אסימפטומטית ASB",
+      "sha256": "1d42d7257a7fc1f018a0611f2ca2199f7f63c0f4ef5191826862573a582ba167",
+      "also": [
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "טיפול ב בקטריוריה אסימפטומטית למעט במצבים",
+          "sha256": "27ebdace1860eba22a7ea00971a8790962f6c28d71fa2f55492640d1167c24d1"
+        }
+      ]
+    },
+    "study/106s/row/f3a9ac4ae35c5be2d2d9@35d786552f55698597d349da10ae1eb23c08f11d1f154cff3df257ca69ec6a3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "In renal transplant recipients who have",
+          "sha256": "5ffb9a59afe43ac3167bf3595e79168306f3453ccb1eb390045e8ff757f416e5"
+        }
+      ]
+    },
+    "study/106s/sentence/c50a47fd716521a186bd@c50a47fd716521a186bd102a4877aa4a90792ef0a142a7c5a6e207dd3cd55564": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "In renal transplant recipients who have",
+          "sha256": "5ffb9a59afe43ac3167bf3595e79168306f3453ccb1eb390045e8ff757f416e5"
+        }
+      ]
+    },
+    "study/106s/sentence/ddbb6ecf4470a8a9a2a5@ddbb6ecf4470a8a9a2a55602e7f69aee4d726c67f09e341ee1177ed95972d8e3": {
+      "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אמצעים שיש להימנע מהם 2.7.1",
+      "sha256": "baa61710976fc045218d3e408a94ee610d29c2e6010a2049aa3f8760d65cc00e",
+      "also": [
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בדיקות לאבחון של בקטריוריה אסימפטומטית ASB",
+          "sha256": "1d42d7257a7fc1f018a0611f2ca2199f7f63c0f4ef5191826862573a582ba167"
+        },
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "טיפול ב בקטריוריה אסימפטומטית למעט במצבים",
+          "sha256": "27ebdace1860eba22a7ea00971a8790962f6c28d71fa2f55492640d1167c24d1"
+        }
+      ]
+    },
+    "study/106s/sentence/ec6d23be6c15a2f024e2@ec6d23be6c15a2f024e2d2cf4c6a3137405d05fbc2b9107b31d58200ed308eee": {
+      "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אמצעים שיש להימנע מהם 2.7.1",
+      "sha256": "baa61710976fc045218d3e408a94ee610d29c2e6010a2049aa3f8760d65cc00e",
+      "also": [
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בדיקות לאבחון של בקטריוריה אסימפטומטית ASB",
+          "sha256": "1d42d7257a7fc1f018a0611f2ca2199f7f63c0f4ef5191826862573a582ba167"
+        },
+        {
+          "source": "guidelines/MoH-2014-mr39-2014-urinary-infection.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "טיפול ב בקטריוריה אסימפטומטית למעט במצבים",
+          "sha256": "27ebdace1860eba22a7ea00971a8790962f6c28d71fa2f55492640d1167c24d1"
+        }
+      ]
+    },
+    "study/106s/sentence/f2174c47fa9bd4616e95@f2174c47fa9bd4616e9552177fd21a5f6e2cb298d6f83b6812015cc2f167cab5": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Remarks There is insufficient evidence to",
+      "sha256": "baa65456968e896aafad22da4a6a184bb22b745641b5053f7135403f10ee54df"
+    },
+    "study/43s/row/af0427757ea10b7c0317@2ef0af5ceb4ffc7ea83d1bd77de48e1eb0291bf8bc3f893099f08547e1f30e9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Multifactorial Fall Prevention Strategies Multifactorial interventions",
+      "sha256": "3fe215b868dede5b69042ecc50dcd43e351806014f9b326535fcc147d7c23af9"
+    },
+    "study/43s/row/af0427757ea10b7c0317@bddc99b7eaf90e1d85ca27a2e420351eef17cf02375b412e73ab0798d5863e6b": {
+      "source": "guidelines/PubMed-42764178-Swarnalatha-2026-Cochrane-multifactorial-falls-community-update-abstract.txt",
+      "locator": "section: SYNTHESIS OF RESULTS",
+      "firstSix": "Multifactorial interventions versus falls advice or",
+      "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
+    },
+    "study/43s/row/af0427757ea10b7c0317@cc6f26cbdb1508a5d92cd5634bde496c3dd3841975f0882f675f0ab676d0c1e0": {
+      "source": "guidelines/PubMed-42764178-Swarnalatha-2026-Cochrane-multifactorial-falls-community-update-abstract.txt",
+      "locator": "section: SYNTHESIS OF RESULTS",
+      "firstSix": "Multifactorial interventions versus falls advice or",
+      "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
+    },
+    "study/43s/row/df8b102bbc61662105b7@13879b71789ffdb6cba9fe1966b9dcf432df7465066837eb3edc4fe98eb63186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Sit to Stand Test The",
+      "sha256": "a09e6496c740da78a181a25c211a939267fdd4176baf892d15800865511710d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 12 sec to",
+          "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92"
+        }
+      ]
+    },
+    "study/43s/row/df8b102bbc61662105b7@cb30c2af5070ca8388baab0cbac49d28f97307f121a8bcd72179c6d7ebdfd5ea": {
+      "source": "guidelines/Tiedemann-2008-AgeAgeing-eight-mobility-tests-falls-fulltext.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Sit-to-stand once 1s 0.49 0.34 0.64",
+      "sha256": "3c1de02f778f1762148fa6251d502aec5bef0624c48ee1b55d312f5ac89382d8"
+    },
+    "study/43s/row/df8b102bbc61662105b7@f403298d4c551c1b5b54b6c1fc06240ef2bc9cbc3df2d9db42a40a74447b8b69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Alternate Step Test The Alternate",
+      "sha256": "dd6d40bf74f2f98766b4d8f329411a4e40f5114831ac15027c87f6e898e77899",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 10 sec to",
+          "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
+        }
+      ]
+    },
+    "study/43s/sentence/0cc4c33e8eff741e147d@0cc4c33e8eff741e147d84ece701a07a55defbaeeac2cf6ada168376c56284a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Best practice guidelines recommend the Timed",
+      "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
+    },
+    "study/43s/sentence/42944bf2318e91c7d9ab@42944bf2318e91c7d9abbb722061ec8768ac95af7fb4c73db340d34762b56e3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Similarly in RACFs knee extension and",
+      "sha256": "9f45ccd6ae6bb97b6b4b15bbe666f1a94a841ea1d0ea6252174c041936de0d25"
+    },
+    "study/43s/sentence/54c9214a5bb0644d50cf@54c9214a5bb0644d50cf896b91ad6cb599e892e9c3c797efd49b9bdc83d4cae2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Decreased lower limb muscle strength also",
+      "sha256": "1a1ccd685980e2a1ee7c72344cf50902f2577ec9caa4f13596bfc28d9158db19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 636",
+          "firstSix": "Similarly in RACFs knee extension and",
+          "sha256": "9f45ccd6ae6bb97b6b4b15bbe666f1a94a841ea1d0ea6252174c041936de0d25"
+        }
+      ]
+    },
+    "study/43s/sentence/614d38f3cdab4348892f@614d38f3cdab4348892f535c0d31ed832f47a3b91d0fdd9b63f856300c86bc2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Alternate Step Test The Alternate",
+      "sha256": "dd6d40bf74f2f98766b4d8f329411a4e40f5114831ac15027c87f6e898e77899",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 10 sec to",
+          "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
+        }
+      ]
+    },
+    "study/43s/sentence/dae3e6a9f9c293316619@dae3e6a9f9c2933166192c0daa084c30b8f6a212de58c22dce3c4b456232cf28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "study/43s/sentence/f1c7acbf1265b7e1711a@f1c7acbf1265b7e1711a834a352f857f6f579ec4251f8d2dabd516c437247e77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Decreased lower limb muscle strength also",
+      "sha256": "1a1ccd685980e2a1ee7c72344cf50902f2577ec9caa4f13596bfc28d9158db19"
+    },
+    "study/55s/sentence/b2368f13853b3f5bf8a8@b2368f13853b3f5bf8a8234dfda133ed3f79e62613ceafa8c05ed0e9bc62f4fc": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 83",
+      "firstSix": "5 Exception Household Ambulation The patient",
+      "sha256": "533daabb782f38286d4b1d322b5f2f5ef6fbd3024a8d966b2cdff049c0df59f8"
+    },
+    "study/59s/row/1df9d9385363010c42c6@2c4aa08195ea24334e2881b5fde2e08e0a574cffc60babb8af43ee624b1a8347": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "In addition the use of anticholinergic",
+      "sha256": "f8e423f5c3be7136ec5eeaf19bf6c016d4dbfc55236dceceeac5f2db6c72f810"
+    },
+    "study/59s/row/1df9d9385363010c42c6@5963549debd1c7bbc3b11136c482a45e4864181fba746c150991b2a07bf3bec7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Through their effects on the autonomic",
+      "sha256": "9d7db6599f3a21114800b10cbd9389c2184cd2dbac58167d6e9969ebdc8f642e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 306",
+          "firstSix": "Consider potential alternatives a dose reduction",
+          "sha256": "85e92746d959623c863150dc854c2af9244d012b4c7ef90025a58a066bdc0295"
+        }
+      ]
+    },
+    "study/59s/sentence/54405d9406817ee4209f@54405d9406817ee4209f45714072166bbdce384b1b34300f3254051c0b8d0c78": {
+      "source": "guidelines/Israel-official-moj-enduring-poa-service-page-20261226.html",
+      "locator": "section: מה זה ייפוי כוח מתמשך ולמה הוא חשוב?",
+      "firstSix": "זהו מסמך שבו אתם הממנים בוחרים",
+      "sha256": "a67c313e8a5f21773d1fc5a53bd117eab1f0021aff0b738a47502e3c16701e2a"
+    },
+    "study/59s/sentence/5c4a1c298f1be841e762@5c4a1c298f1be841e762fdbf36a808e0a756af929d266689a8fbe92c634f74f6": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "1.1.6 At diagnosis offer the person",
+      "sha256": "2ee3b769ec8fab3d3ad131bbafecf64bb9cb32670f96ac26e9dd9b7339aba23c",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "what their dementia subtype is and",
+          "sha256": "88e1328d5b295dc59ffe48e9bea865e5385307eee58cfd202f2b7533b96b78c3"
+        },
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "how the following groups can help",
+          "sha256": "6e065878d9e2742c73a18b7b0d89f2f9863c193abeced6534ef40040178fe5b3"
+        }
+      ]
+    },
+    "study/59s/sentence/5cd1c23a118424f666a3@5cd1c23a118424f666a3e219abcfb70c981864b3a05441eab566d8a39b39044d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "It is recommended that patients are",
+      "sha256": "e50791ea5d4ed25e6c7b8cb0d084605305e728ceb5cd9c30360b5cea4ae0788e"
+    },
+    "study/59s/sentence/7d57875376c433df5850@7d57875376c433df58509e8027748bcc9c6f2792780ea8bcda599c273f899568": {
+      "source": "guidelines/NICE-TA217-Alzheimer-final-scope.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "MMSE score for example denotes the",
+      "sha256": "d263815dbe82c1ef1f2ea2c8f2d3fbe7e4e4bbff8eb967d8a20c74c77f4e7c85"
+    },
+    "study/59s/sentence/7d847b901c825b7dba8a@7d847b901c825b7dba8a3f7f48bd93ba7ecb4c14135a542b311b95cf9f131213": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Begin at 5 mg once daily",
+      "sha256": "618ab95c51d6a76d1120d08d1599183da35df806aae19c999976554378982dc6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "It is recommended that patients are",
+          "sha256": "e50791ea5d4ed25e6c7b8cb0d084605305e728ceb5cd9c30360b5cea4ae0788e"
+        }
+      ]
+    },
+    "study/59s/sentence/857e7b76c8100dc5761a@857e7b76c8100dc5761abbbde191ea0f861495cc2e254a79c3c2e555ac24fb31": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "1.1.6 At diagnosis offer the person",
+      "sha256": "2ee3b769ec8fab3d3ad131bbafecf64bb9cb32670f96ac26e9dd9b7339aba23c"
+    },
+    "study/59s/sentence/9c23cbdfc0420ffa088a@9c23cbdfc0420ffa088a228c1acfcb516af02d256aeba1b1ffd1c116d6664aa6": {
+      "source": "guidelines/Israel-official-moj-enduring-poa-service-page-20261226.html",
+      "locator": "section: מה זה ייפוי כוח מתמשך ולמה הוא חשוב?",
+      "firstSix": "ניתן לחתום על ייפוי כוח כל",
+      "sha256": "b5700546c32b886cb8db037f1779c679365aad0f703a68f57977e98bcc96c74e",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Advance care planning 1.1.12 Offer early",
+          "sha256": "c8812ca0cb7531dccb91023383a44b994b92a62712fcb019d2059756e0bcd1fe"
+        }
+      ]
+    },
+    "study/59s/sentence/a22fbbd4174b0637ac54@a22fbbd4174b0637ac547b72577c46613d6042565defde939838a2bc01c7a111": {
+      "source": "guidelines/NICE-TA217-Alzheimer-final-scope.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "MMSE score for example denotes the",
+      "sha256": "d263815dbe82c1ef1f2ea2c8f2d3fbe7e4e4bbff8eb967d8a20c74c77f4e7c85"
+    },
+    "study/59s/sentence/b00b8c6635745ca621e3@b00b8c6635745ca621e30ae9f2752e78c21b5f7b26cf14ffe78ae42b9cce05bc": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "1.5.8 When assessing the severity of",
+      "sha256": "eb428a3059d312de72838dc6d6587d8defb5d620972552d0ed00b24287ce4b49",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "if the cognition score is not",
+          "sha256": "dc967aa114ed5b0f9895abeba7080b081c1c3ece029ee337c7893331b2bfb0af"
+        },
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "if it is not possible to",
+          "sha256": "e881d0f548f6e2bc8cedde573ff79672913937c3880cdd9508561c169ce4a447"
+        }
+      ]
+    },
+    "study/59s/sentence/c1dd598d5645e44bc136@c1dd598d5645e44bc13643e3623248664240233ea5052877a2781811d533d51b": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "for their consent for services to",
+      "sha256": "28c6dd062e37a58b861de99809ac20f16cae067f98ced77556fb0ee0b55bd99e",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "which people they would like services",
+          "sha256": "3194e9e2430ef8c64e8a35094b380910b7bf70c5bd900b7a111b9b45f33dbbfc"
+        }
+      ]
+    },
+    "study/99s/sentence/086b1fed316e14236634@086b1fed316e14236634f461e6e20c04aa965b8e22d6deb5c517176d558f7195": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1582",
+      "firstSix": "Doses can be adjusted in 2",
+      "sha256": "b8cab6840a148abfd1edf2fcec4045faaff89fa2462ed4bed9f8eb5dee73e7c7"
+    },
+    "study/99s/sentence/1e7342bff3f1c714c0fb@1e7342bff3f1c714c0fbfa2d3ceb13981d77412be913dbeec0d43cda14b64466": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/3f42e9df276b0cd0e4c6@3f42e9df276b0cd0e4c6e28ea03f2e07c6ab34127d326f4ddf92ff20f87355b5": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "study/99s/sentence/5f86506a9df59e89babd~2@5f86506a9df59e89babdc672b75f9cec04ecf229d084f2e04fc0d594b5b19fb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "dHbA1C of 8.5 correlates with an",
+      "sha256": "d0c56188275944fec3801e43f27db74bc047ee639fd55a8749b2dd541b68d15d"
+    },
+    "study/99s/sentence/61ca18e0d96b910d4f61@61ca18e0d96b910d4f61dab4d608057bc88c83be7469e9232c00f392bbbc2ee7": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "62א",
+      "sha256": "2506c260650bfecb50a6ff08361f891045c6e026fc076754bb3b1bdc5f81104b"
+    },
+    "study/99s/sentence/71e40f4628f8f5022254@71e40f4628f8f50222543e541215886962a4c6abdc9c0ecb95cfa0c8f72c9e77": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "זקוקה לעזרה בפעילויות יו מ.יומיות HbA1c",
+      "sha256": "3b72e0538d18ac8c3b5a24297b53ab446ae5d5f80667f799b8d2bd17f8cbf9d4"
+    },
+    "study/99s/sentence/789e525090c5e3880678@789e525090c5e3880678d896215b943c05fbe30a261bcd58101c4b1246db7979": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "Older patients with diabetes have lower",
+      "sha256": "bfb23d9df2822a076a3d2169b1c4f61cbfc78de927eb9aefe4b1c42457a15957"
+    },
+    "study/99s/sentence/933eaef76e0a732d12d3@933eaef76e0a732d12d35a6558e37aed91db2c2b5d72088171ca1d9a80176274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1582",
+      "firstSix": "Doses can be adjusted in 2",
+      "sha256": "b8cab6840a148abfd1edf2fcec4045faaff89fa2462ed4bed9f8eb5dee73e7c7"
+    },
+    "study/99s/sentence/ad72205af98d4e977e36@ad72205af98d4e977e360ef3e24c12189b17c8a9e11eb36ce1f80dae8d30ffcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "On the other hand the A1C",
+      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22"
+    },
+    "study/99s/sentence/b5319cb1ea3790a7b3f9@b5319cb1ea3790a7b3f9026c4ec921e3a23c5f93dd541b4b9d0794a0d118b587": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "בת77 פנתה לבדיקה שגרתית מדובר בפנייה",
+      "sha256": "bfceb0801068f92269bad88a2a8641f8ead7f825d8c6123327fe079cefeb123b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1561",
+          "firstSix": "IPH is sometimes used for individuals",
+          "sha256": "801b31d6b384bf717dbb989a77c35de6e4ce618f47702db2bff3f8cd0a7c11f1"
+        }
+      ]
+    },
+    "study/99s/sentence/c194d21fb18e175c06b0@c194d21fb18e175c06b0a502514ac3195f38eb89d7ce170af8cebb4d60d91045": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "ערך המוגלובין מסוכרר פחות מ 8.5",
+      "sha256": "37d98ea7020b62299fca66b953aec493c153c87a86fdd04e48764bdd66a02578"
+    },
+    "study/99s/sentence/ca23810c6cdbeb916606@ca23810c6cdbeb916606d21a55315642437e9c193c194334ec75fbb0b8480195": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "study/99s/sentence/df05024d24e8d43861bd@df05024d24e8d43861bd0d00a153c6776fa02ec304e73af1e53919dbdcc82f70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1582",
+      "firstSix": "Doses can be adjusted in 2",
+      "sha256": "b8cab6840a148abfd1edf2fcec4045faaff89fa2462ed4bed9f8eb5dee73e7c7"
+    },
+    "study/99s/sentence/eae33276a6661afe46c0@eae33276a6661afe46c05ea9e125f69ec8fc45050c435f16e66da48f6d8cc7a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1560",
+      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
+      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1561",
+          "firstSix": "If a patient has discordant results",
+          "sha256": "d4b7fbb3f75f84c169235ca46cc5d8fe3a6f9101874ba9c6c86bb645a00a5803"
+        }
+      ]
     }
   },
   "corrections": {
@@ -601906,8 +602192,8 @@
       "change": "35b95fd595f394b801c39738f9e17581b6e164f8b55caf6c8d5b2bf5319c25da"
     },
     "question/mcq-526291ef04bcef123eab45db": {
-      "issue": "t10-2712/s106/mcq-526291ef04bcef123eab45db",
-      "change": "08ba00a990f3df506d5d043f77bf7f9c4e99ed160978f8aee28989de128f2e56"
+      "issue": "unity-2712/mcq-526291ef04bcef123eab45db",
+      "change": "aa17d86afcacea7901360ad22d01402d9fa487a630d61d9e1859edd0b4d7b6d5"
     },
     "question/mcq-526c1e85ff749433993a01d9": {
       "change": "34cb99b792b9067c459aa63d39a00c4ea455b942aa00975ddeb5b973a8c684f6",
@@ -606266,8 +606552,8 @@
       "change": "66a75523d2c4faf4296d8bba113c6883eab046ea04dbc0e52243456e1cee3ae4"
     },
     "question/mcq-79bfe3e8ec7ff4a5fc6fbe82": {
-      "issue": "lost-facts-2612/mcq-79bfe3e8ec7ff4a5fc6fbe82",
-      "change": "57c601f59104dbe46ae757539e12580b9ebe71f66cdd7ed8bc0b345d8c78222c"
+      "issue": "unity-2712/mcq-79bfe3e8ec7ff4a5fc6fbe82",
+      "change": "c9aee6b8f81e5675173c170d77635e7a5aeb559b0a5d91bacbb144c20895ed9a"
     },
     "question/mcq-79c4a3e5807a8620122a7df5": {
       "change": "8ebec375dde97e9b05c709f2a772dfb9526f245a8aef3c1966d184865f3858ef",
@@ -626474,8 +626760,8 @@
       "change": "d7cf21fe984cd0030c042f5b35528159a20eed57beab3fcb48068a2ccb47057c"
     },
     "study/106s": {
-      "issue": "t10-2712/s106/106s",
-      "change": "82f81770eb5144e6d67078c5149751197a954a85e990422e1de6fb4a938fb002"
+      "issue": "unity-2712/106s",
+      "change": "04f056f133ee941cc4d545edf317f939130872717394341c52d274b06ff998f3"
     },
     "study/107s": {
       "issue": "lost-facts-2612/107s",
@@ -626630,8 +626916,8 @@
       "change": "6e29ab67d56962485cbad8480052b04e2a197aa89c37af46156a395d47e34460"
     },
     "study/43s": {
-      "issue": "summary2-2612/s43/43s",
-      "change": "7b5f7fcafab5841df8f876052fabbd0de9c7c1eed9d6956e9b0eb2f67eef3a50"
+      "issue": "unity-2712/43s",
+      "change": "6ac9a9198496b7abc90eb664d7652c22a5c3156c0d1b49b3d45f585262c3fa67"
     },
     "study/44s": {
       "issue": "t6-2712/s44/44s",
@@ -626682,8 +626968,8 @@
       "change": "b5d72939363f187bdac257a98316418505b77dd4b809e1b0b0367fcfc3a465b1"
     },
     "study/55s": {
-      "issue": "t4-2612/s55/55s",
-      "change": "1f70ec22ce01500e9311831d23a4df0d629de61a8c4856bd390699311139e057"
+      "issue": "unity-2712/55s",
+      "change": "326626172476b52f611fe14f8a3519679062689f5a594da7b824e668457297b4"
     },
     "study/56s": {
       "issue": "revision-2612/r10/56s",
@@ -626698,8 +626984,8 @@
       "change": "1f2238aa61aa5c974c71c9ebcd2cdd41f8b67490d16f169cd80fbe2d62fc00a2"
     },
     "study/59s": {
-      "issue": "past-2612/starticlesb/59s",
-      "change": "78a0cdc2d163252a5cf4144adaad24629ba8c595248493ebea8a41c75d179326"
+      "issue": "unity-2712/59s",
+      "change": "0a28979e7840aa5a544308a62534cee4fe7bbad8134eb7a83d1771124511615c"
     },
     "study/5s": {
       "issue": "revision-2612/r11/5s",
@@ -626874,8 +627160,8 @@
       "change": "ebc17616aac29725cff84e7caac1c72d1cfaed74a388c89d15adafe3c76c460d"
     },
     "study/99s": {
-      "issue": "summary2-2612/s99/99s",
-      "change": "b42797fb21ba8da02fd95d87e991191ec34ef845cd78c7c3f34a412b08695eaf"
+      "issue": "unity-2712/99s",
+      "change": "45a05d3637cdeff867fd6654279627cce198cb3908e0be39185e1e6bad59e362"
     },
     "study/9s": {
       "issue": "lost-facts-2612/9s",
