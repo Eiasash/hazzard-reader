@@ -590238,6 +590238,12 @@
           "sha256": "c93cd6780285812f41f3777cbad23bfe2ee882ca26c016bd6045aadaf2f3163b"
         }
       ]
+    },
+    "study/101s/sentence/73b713068393dda16288@73b713068393dda1628801bde48e97988cf56b7fc5bd7e1954f6fba920e52f28": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "involvement 1 large joint shoulder elbow",
+      "sha256": "fded980ef83c2e51ce1baeb7b6c944cfdc01444d6bd0095ec7c431eafc06c7e6"
     }
   },
   "corrections": {
@@ -594403,7 +594409,7 @@
     },
     "question/mcq-0d4c83f971ce207b3fea21cc": {
       "issue": "t8-2712/s101/mcq-0d4c83f971ce207b3fea21cc",
-      "change": "ce53e46e9a9b95d6721f7b64512a7d8996dc5d115759320369d50b4fb0c9318c"
+      "change": "1d4a3ee52c30284381cc940dce13706c17094f3af29477a4cc0009d847337b5a"
     },
     "question/mcq-0d5e43e05179dc192d804f19": {
       "issue": "explain-2612",
@@ -626455,7 +626461,7 @@
     },
     "study/101s": {
       "issue": "t8-2712/s101/101s",
-      "change": "a281c94785871eb6c27d2c49e6f2eac901f26c600b4d43087836e42bab60aa7f"
+      "change": "65969121ea8d101c15faf58ed88caa66d787df2a2635be35a36ff58dce875b75"
     },
     "study/102s": {
       "issue": "t11-2712/s102/102s",
