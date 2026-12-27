@@ -81,6 +81,19 @@ Acting on the findings can make severe toxicity rarer:
 
 All along, go back to the goals of the patient and the caregiver.
 
+**What has aged in the patient, and what it matters for**
+
+| What has aged | It matters for |
+|---|---|
+| **Heart and lungs:** lower cardiac output and oxygen uptake at maximal effort, less elasticity | Surgery. Cardiotoxic and pulmonary toxic drugs |
+| **Skin:** impaired wound healing | Surgery |
+| **Brain:** lower weight and blood flow | Communication with the patient. Neurotoxic drugs |
+| **Taste, smell and saliva:** reduced | Nutrition. Radiation |
+| **Bone marrow:** weaker response under stress | Chemotherapy and radiation |
+| **Immune system:** weaker response | Infection |
+| **Body composition:** less lean mass, more fat | Distribution of drugs |
+| **Liver and kidneys:** a smaller liver with less blood flow, a lower GFR | Hepatic metabolism and renal excretion of drugs |
+
 **In Israel**, the assessment is in the health basket. Reasons to refer include recurrent falls, a new unexplained decline in function, six or more regular drugs and repeated admissions<span class="study-source-link"> (Ministry of Health, 2023)</span>.
 
 ### If surgery is planned
@@ -269,6 +282,8 @@ ADT causes anemia, not polycythemia. It is **not a cure**, although measurable d
 
 ### Breast cancer
 
+About 70% to 80% of the breast tumors in older patients are **ER-positive**. So tamoxifen and aromatase inhibitors are used widely.
+
 Tamoxifen increases thromboembolism and stroke risk. Use caution in patients with severe venous insufficiency, hypertension, or atrial fibrillation.
 
 The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the risk of osteoporosis and fractures. Assess her fracture risk, and recommend exercise, calcium and vitamin D.
@@ -323,6 +338,8 @@ In an immunocompromised patient, white plaques that scrape off, with painful swa
 ## Chemotherapy: the dose, and what to watch
 
 Dose drugs like methotrexate, bleomycin, cisplatin and ifosfamide by **creatinine clearance**, not creatinine alone, because older adults have less muscle.
+
+**Oral cancer drugs** are absorbed adequately in old age, although the stomach empties more slowly. But check whether he also takes an H2 blocker, an antacid or a proton pump inhibitor.
 
 **Targeted tablets**, such as tyrosine kinase inhibitors, may clash with his other drugs, because both go through cytochrome P450. Check the whole list.
 
@@ -386,11 +403,21 @@ Checkpoint inhibitors can harm almost any organ. Severe events are no more frequ
 
 Age is the single most important risk factor for developing cancer. According to the Israeli Ministry of Health (MoH), about **60%** of cancers occur after age 65 (MoH, "Cancer in older women and men" page, 09.10.2024).
 
+**Seven possible reasons why cancer is more common with age**
+
+- **Longer exposure** to carcinogens: a cancer needs many steps, and these take time.
+- **Susceptibility:** aging cells may react more to carcinogens, but the data contradict each other.
+- **DNA repair** works less well in old cells.
+- **Oncogenes** may become more active, and **tumor-suppressor genes** less.
+- **Telomeres,** the ends of the chromosomes, lose about 1% a year from age 30. This may lead to genetic instability.
+- **Senescent cells** no longer divide, but they cause inflammation around them, and this can promote a tumor.
+- **Immune surveillance** is weaker. In humans the evidence is mostly circumstantial.
+
 **Five-year survival** declines with age for most cancers, possibly because of other diseases and poorer tolerance of treatment.
 
 Frailty and heart disease are described in some survivors, mostly of childhood cancer. Caregiver burden goes with more deaths and admissions of the patient.
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381</a>, <a href="?chapter=88#p1393">1393</a></p>
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381</a>, <a href="?chapter=88#p1393">1393</a>; <a href="?chapter=88#p1383">Hazzard pp. 1383</a>, <a href="?chapter=88#p1384">1384</a></p>
 
 ## Book quirks
 
