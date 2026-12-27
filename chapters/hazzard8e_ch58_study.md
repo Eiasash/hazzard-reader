@@ -177,7 +177,7 @@ Simultaneously confirm delirium, look for its causes, rule out the life-threaten
 | **Bone metastases** | Calcium | They can cause hypercalcemia.<br>**Exam:** stopping a stable fentanyl patch was wrong. |
 | **Heart or lung disease** | ECG, chest radiograph or arterial blood gas | Either may hide behind delirium. |
 | **A clue to rarer causes** | Thyroid tests, B12, cortisol, ammonia<br>Drug levels, toxicology, syphilis serology | Not routine. |
-| **Fever with suspected meningitis or encephalitis** | Lumbar puncture | Hazzard's flowchart adds unexplained fever.<br>If he needs a brain scan first, take blood cultures and give antibiotics before it.<br>On warfarin, first give vitamin K and prothrombin complex. |
+| **Fever with suspected meningitis or encephalitis** | Lumbar puncture | Hazzard's flowchart adds unexplained fever.<br>If he needs a brain scan first, take blood cultures and give antibiotics before it.<br>On warfarin, start the antibiotics without waiting, and give vitamin K and prothrombin complex before the puncture. |
 | **A new focal sign or head trauma** | Brain CT or MRI | Suspect a stroke or subdural hematoma. Tremor and asterixis can be the delirium itself. Image also when no other cause is found. |
 | **Suspected nonconvulsive seizures** | EEG | Lip smacking raises the suspicion. |
 
