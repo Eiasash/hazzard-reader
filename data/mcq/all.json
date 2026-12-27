@@ -7932,7 +7932,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Renal vascular resistance rises with age. Average renal blood flow falls by about 10% per decade.**\n\n**A. פרוטאינוריה כביטוי לפגיעה טובולרית.** Proteinuria is a pathologic finding and warrants evaluation even in an older adult.\n**B. עלייה בהתנגדות של כלי הדם בכליות וירידה בזרימת הדם לכליות.** Resistance increases in the small vessels both entering and leaving each glomerulus.\n**C. הופעה של המטוריה על רקע סוכרת ויתר לחץ דם השכיחים יותר בגיל זקנה.** Blood in the urine needs evaluation. Common age-associated illnesses do not make hematuria physiologic.\n**D. אובדן מסת הכליות בעיקר ב MEDULLA עם שימור יחסי של ה-CORTEX.** The cortex loses most of the kidney volume while the medulla is relatively preserved.\n\nTrap: Keep the quantity straight. The approximate 10% decline per decade describes average renal blood flow, not the rate of kidney shrinkage.\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, 1271; Hazzard 8e, pp. 1278, 1284, 1287.",
+    "explanation": "**Renal vascular resistance rises with age. Average renal blood flow falls by about 10% per decade.**\n\n**A. פרוטאינוריה כביטוי לפגיעה טובולרית.** Proteinuria is a pathologic finding and warrants evaluation even in an older adult.\n**B. עלייה בהתנגדות של כלי הדם בכליות וירידה בזרימת הדם לכליות.** Resistance increases in the small vessels both entering and leaving each glomerulus.\n**C. הופעה של המטוריה על רקע סוכרת ויתר לחץ דם השכיחים יותר בגיל זקנה.** Blood in the urine needs evaluation. Common age-associated illnesses do not make hematuria physiologic.\n**D. אובדן מסת הכליות בעיקר ב MEDULLA עם שימור יחסי של ה-CORTEX.** The cortex loses most of the kidney volume while the medulla is relatively preserved.\n\nTrap: It is tempting to remember only that one part of the kidney is spared, and to choose the loss of the medulla. It is the other way round: the cortex shrinks and the medulla is spared.\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, 1271; Hazzard 8e, pp. 1278, 1284, 1287.",
     "ref": "Hazzard 7e · p. 1276-1277",
     "images": [],
     "topic": 73,
@@ -8009,7 +8009,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keep the quantity straight. The approximate 10% decline per decade describes average renal blood flow, not the rate of kidney shrinkage.\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, 1271; Hazzard 8e, pp. 1278, 1284, 1287."
+        "text": "\nTrap: It is tempting to remember only that one part of the kidney is spared, and to choose the loss of the medulla. It is the other way round: the cortex shrinks and the medulla is spared.\n\nReference · Hazzard 8e, ch. 82, pp. 1268–1269, 1271; Hazzard 8e, pp. 1278, 1284, 1287."
       }
     ]
   },
@@ -159789,7 +159789,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**For knee osteoarthritis, a topical anti-inflammatory is preferred to an oral one. Lisinopril and kidney disease increase concern about impaired filtration with systemic treatment.**\n\n**A. Naproxen tablets.** Oral anti-inflammatory treatment comes into consideration if topical options fail or are unsuitable. Concomitant lisinopril increases concern about renal hypoperfusion.\n**B. Capsaicin cream.** Capsaicin has a conditional recommendation for knee pain. Topical anti-inflammatory treatment has stronger support when both are suitable.\n**C. Diclofenac gel.** An accessible knee joint is an appropriate site for first-line topical anti-inflammatory treatment alongside exercise.\n**D. Paracetamol tablets.** Occasional use can be considered when other options are unsuitable. Evidence of benefit in osteoarthritis is weak.\n\nTrap: Naproxen tablets may relieve pain, but topical therapy remains untried and his kidney disease increases the importance of renal toxicity.\n\nReference · Hazzard 8e, Ch. 82, p. 1275 and Ch. 83, p. 1280. NICE NG226, recommendations 1.4.1–1.4.5. American College of Rheumatology, Osteoarthritis Recommendations 2026, p. 2.",
+    "explanation": "**For knee osteoarthritis, a topical anti-inflammatory is preferred to an oral one. Lisinopril and kidney disease increase concern about impaired filtration with systemic treatment.**\n\n**A. Naproxen tablets.** Naproxen by mouth lowers the blood flow through the kidney, above all beside lisinopril, so with stage 3b disease he should not get it, even if the gel fails. It would be considered after a failed gel in a patient with healthy kidneys and no such drug.\n**B. Capsaicin cream.** Capsaicin has a conditional recommendation for knee pain. Topical anti-inflammatory treatment has stronger support when both are suitable.\n**C. Diclofenac gel.** An accessible knee joint is an appropriate site for first-line topical anti-inflammatory treatment alongside exercise.\n**D. Paracetamol tablets.** Occasional use can be considered when other options are unsuitable. Evidence of benefit in osteoarthritis is weak.\n\nTrap: Naproxen tablets may relieve pain, but topical therapy remains untried and his kidney disease increases the importance of renal toxicity.\n\nReference · Hazzard 8e, Ch. 82, p. 1275 and Ch. 83, p. 1280. NICE NG226, recommendations 1.4.1–1.4.5. American College of Rheumatology, Osteoarthritis Recommendations 2026, p. 2.",
     "ref": "Hazzard 8e, Ch. 82, p. 1275 and Ch. 83, p. 1280. NICE NG226, recommendations 1.4.1–1.4.5. American College of Rheumatology, Osteoarthritis Recommendations 2026, p. 2",
     "images": [],
     "topic": 24,
@@ -159811,7 +159811,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Naproxen tablets.** Oral anti-inflammatory treatment comes into consideration if topical options fail or are unsuitable. Concomitant lisinopril increases concern about renal hypoperfusion."
+          "body": ". Naproxen tablets.** Naproxen by mouth lowers the blood flow through the kidney, above all beside lisinopril, so with stage 3b disease he should not get it, even if the gel fails. It would be considered after a failed gel in a patient with healthy kidneys and no such drug."
         }
       ],
       [
@@ -193421,7 +193421,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Kidney function declines with age in most people. About 30% have no measurable decline, so the closest estimate for those who lose function is two thirds.**\n\n**A. יש עליה בהתנגדות של עורקי ה- afferent וירידה בהתנגדות של עורקי ה- efferent.** Resistance rises in both the afferent and efferent arterioles. It does not fall on the efferent side.\n**B. בכ-2/3 מהאוכלוסייה נצפית ירידה בתפקודי כליה עם הגיל.** Longitudinal healthy-aging data confirm that while 30% maintain stable function and 5% to 10% have accelerated loss, most adults lose renal plasma flow and filtration steadily after age 40.\n**C. עקב נפרוסקלרוזיס יש עליה במסת הכליות עם הגיל.** Renal mass in humans starts to decline after the fourth decade and continues to decline for the rest of life. Enlarged kidneys can be seen in polycystic kidney disease, infiltrative processes, amyloidosis, and diabetic and human immunodeficiency virus (HIV) nephropathy.\n**D. פרוטינוריה עד 200 מ\"ג/24 שעות נחשבת לתקינה בבני 70 ומעלה.** Age alone does not make this level of proteinuria normal. Investigate the cause rather than attributing it to aging.\n\nTrap: Nephrosclerosis might suggest a larger kidney, but renal mass usually declines with age.\n\nReference · Hazzard 8e, pp. 1268–1271, 1275, 1278.",
+    "explanation": "**Kidney function declines with age in most people. About 30% have no measurable decline, so the closest estimate for those who lose function is two thirds.**\n\n**A. יש עליה בהתנגדות של עורקי ה- afferent וירידה בהתנגדות של עורקי ה- efferent.** With age the resistance rises in both the afferent and the efferent arterioles. It falls on the efferent side under an angiotensin-converting enzyme (ACE) inhibitor, not with age.\n**B. בכ-2/3 מהאוכלוסייה נצפית ירידה בתפקודי כליה עם הגיל.** Longitudinal healthy-aging data confirm that while 30% maintain stable function and 5% to 10% have accelerated loss, most adults lose renal plasma flow and filtration steadily after age 40.\n**C. עקב נפרוסקלרוזיס יש עליה במסת הכליות עם הגיל.** Renal mass in humans starts to decline after the fourth decade and continues to decline for the rest of life. Enlarged kidneys can be seen in polycystic kidney disease, infiltrative processes, amyloidosis, and diabetic and human immunodeficiency virus (HIV) nephropathy.\n**D. פרוטינוריה עד 200 מ\"ג/24 שעות נחשבת לתקינה בבני 70 ומעלה.** Normal is below 150 mg a day, and the limit does not rise with age. At 200 mg a day look for the disease behind it.\n\nTrap: Nephrosclerosis might suggest a larger kidney, but renal mass usually declines with age.\n\nReference · Hazzard 8e, pp. 1268–1271, 1275, 1278. Harrison 22e, p. 2414.",
     "ref": "Hazzard 7e · p. 1283-1284",
     "images": [],
     "topic": 73,
@@ -193443,7 +193443,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". יש עליה בהתנגדות של עורקי ה- afferent וירידה בהתנגדות של עורקי ה- efferent.** Resistance rises in both the afferent and efferent arterioles. It does not fall on the efferent side."
+          "body": ". יש עליה בהתנגדות של עורקי ה- afferent וירידה בהתנגדות של עורקי ה- efferent.** With age the resistance rises in both the afferent and the efferent arterioles. It falls on the efferent side under an angiotensin-converting enzyme (ACE) inhibitor, not with age."
         }
       ],
       [
@@ -193464,7 +193464,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פרוטינוריה עד 200 מ\"ג/24 שעות נחשבת לתקינה בבני 70 ומעלה.** Age alone does not make this level of proteinuria normal. Investigate the cause rather than attributing it to aging."
+          "body": ". פרוטינוריה עד 200 מ\"ג/24 שעות נחשבת לתקינה בבני 70 ומעלה.** Normal is below 150 mg a day, and the limit does not rise with age. At 200 mg a day look for the disease behind it."
         }
       ]
     ],
@@ -193493,7 +193493,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nephrosclerosis might suggest a larger kidney, but renal mass usually declines with age.\n\nReference · Hazzard 8e, pp. 1268–1271, 1275, 1278."
+        "text": "\nTrap: Nephrosclerosis might suggest a larger kidney, but renal mass usually declines with age.\n\nReference · Hazzard 8e, pp. 1268–1271, 1275, 1278. Harrison 22e, p. 2414."
       }
     ]
   },
@@ -526426,7 +526426,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Repeat intravenous calcium gluconate now. The wide complexes have returned while potassium remains dangerously high, so protect her heart again before dialysis.**\n\n**A. Insulin with glucose.** Insulin starts shifting potassium within 15 minutes but does not provide immediate membrane stabilization.\n**B. Calcium gluconate.** The recurrent widening calls for renewed protection of the heart. Give 30 mL of the 10% preparation over 10 minutes.\n**C. Nebulized salbutamol.** At potassium of 6.5 mmol/L or higher, nebulized salbutamol can help shift potassium into cells. It cannot replace the immediate cardiac protection of calcium.\n**D. Sodium zirconium cyclosilicate.** This binder promotes potassium removal in severe hyperkalemia but cannot restore myocardial protection immediately.\n\nTrap: Insulin with glucose seems attractive because potassium remains dangerously high, but recurrent widening requires faster protection.\n\nReference · Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a.",
+    "explanation": "**Repeat intravenous calcium gluconate now. The wide complexes have returned while potassium remains dangerously high, so protect her heart again before dialysis.**\n\n**A. Insulin with glucose.** Insulin starts shifting potassium within 15 minutes but does not provide immediate membrane stabilization.\n**B. Calcium gluconate.** The recurrent widening calls for renewed protection of the heart. Calcium works at once but not for long, and it leaves the potassium high, so the complexes can widen again.\n**C. Nebulized salbutamol.** At potassium of 6.5 mmol/L or higher, nebulized salbutamol can help shift potassium into cells. It cannot replace the immediate cardiac protection of calcium.\n**D. Sodium zirconium cyclosilicate.** This binder promotes potassium removal in severe hyperkalemia but cannot restore myocardial protection immediately.\n\nTrap: Insulin with glucose seems attractive because potassium remains dangerously high, but recurrent widening requires faster protection.\n\nCurrent practice: Give 30 mL of 10% calcium gluconate over 10 minutes (UK Kidney Association, 2026). The older way is 10 mL over 2 to 3 minutes, given again as long as the ECG does not improve or the changes come back.\n\nReference · Hazzard 8e, p. 1271; Harrison 22e, p. 361 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a.",
     "ref": "Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a",
     "images": [],
     "topic": 69,
@@ -526455,7 +526455,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Calcium gluconate.** The recurrent widening calls for renewed protection of the heart. Give 30 mL of the 10% preparation over 10 minutes."
+          "body": ". Calcium gluconate.** The recurrent widening calls for renewed protection of the heart. Calcium works at once but not for long, and it leaves the potassium high, so the complexes can widen again."
         }
       ],
       [
@@ -526498,7 +526498,7 @@
         ]
       },
       {
-        "text": "\nTrap: Insulin with glucose seems attractive because potassium remains dangerously high, but recurrent widening requires faster protection.\n\nReference · Hazzard 8e, p. 1271 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a."
+        "text": "\nTrap: Insulin with glucose seems attractive because potassium remains dangerously high, but recurrent widening requires faster protection.\n\nCurrent practice: Give 30 mL of 10% calcium gluconate over 10 minutes (UK Kidney Association, 2026). The older way is 10 mL over 2 to 3 minutes, given again as long as the ECG does not improve or the changes come back.\n\nReference · Hazzard 8e, p. 1271; Harrison 22e, p. 361 and UK Kidney Association, Management of Hyperkalaemia in Adults, July 2026, pp. 14–15, 84, guidelines 16.2a–16.4.1 and 16.6.1a."
       }
     ],
     "content_changed": true
@@ -547867,7 +547867,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Stop terazosin first because his standing pressure is already low enough to cause dizziness. Reassess for kidney-protective treatment once his pressure recovers.**\n\n**A. Start losartan.** Losartan slows progression of albuminuric kidney disease. It would be right today if his blood pressure were normal and he were not dizzy.\n**B. Start finerenone.** Finerenone is added to a renin-angiotensin blocker when albuminuria persists. It would fit if he already took losartan at full dose.\n**C. Stop terazosin.** Peripheral alpha-1 blockers carry a high risk of orthostatic hypotension. Replace terazosin for his prostate symptoms, and start losartan once blood pressure has recovered.\n**D. Stop metformin.** Metformin is stopped when the eGFR falls below 30. His is 52.\n\nTrap: Losartan is appropriate for his albuminuria when tolerated. Check whether the symptomatic hypotension resolves before starting it.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1275 and Ch. 43, p. 634, AGS Beers Criteria 2023, Table 2, and Kidney Disease: Improving Global Outcomes chronic kidney disease guideline 2024, recommendations 3.6.1 to 3.6.4 and practice points 3.6.5 and 3.6.6.",
+    "explanation": "**Stop terazosin first because his standing pressure is already low enough to cause dizziness. Reassess for kidney-protective treatment once his pressure recovers.**\n\n**A. Start losartan.** Losartan slows progression of albuminuric kidney disease. It would be right today if his blood pressure were normal and he were not dizzy.\n**B. Start finerenone.** Finerenone is added to a renin-angiotensin blocker when albuminuria persists. It would fit later: once he stands without dizziness, takes the highest dose of losartan he tolerates and still loses albumin with a normal potassium.\n**C. Stop terazosin.** Peripheral alpha-1 blockers carry a high risk of orthostatic hypotension. Replace terazosin for his prostate symptoms, and start losartan once blood pressure has recovered.\n**D. Stop metformin.** Metformin is stopped when the eGFR falls below 30. His is 52.\n\nTrap: Losartan is appropriate for his albuminuria when tolerated. Check whether the symptomatic hypotension resolves before starting it.\n\nReference · Hazzard 8e, Ch. 82, pp. 1269, 1275 and Ch. 43, p. 634, AGS Beers Criteria 2023, Table 2, and Kidney Disease: Improving Global Outcomes chronic kidney disease guideline 2024, recommendations 3.6.1 to 3.6.4 and practice points 3.6.5 and 3.6.6.",
     "ref": "Hazzard 8e, Ch. 82, pp. 1269, 1275 and Ch. 43, p. 634, AGS Beers Criteria 2023, Table 2, and Kidney Disease: Improving Global Outcomes chronic kidney disease guideline 2024, recommendations 3.6.1 to 3.6.4 and practice points 3.6.5 and 3.6.6",
     "images": [],
     "topic": 19,
@@ -547896,7 +547896,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start finerenone.** Finerenone is added to a renin-angiotensin blocker when albuminuria persists. It would fit if he already took losartan at full dose."
+          "body": ". Start finerenone.** Finerenone is added to a renin-angiotensin blocker when albuminuria persists. It would fit later: once he stands without dizziness, takes the highest dose of losartan he tolerates and still loses albumin with a normal potassium."
         }
       ],
       [
@@ -711478,7 +711478,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Investigate the confirmed proteinuria. Aging can account for some filtration loss but does not explain new protein in the urine.**\n\n**A. Continue routine annual clinic monitoring.** After the fourth decade many adults lose about 10% of filtration per decade, even with stable creatinine.\n**B. Measure a serum cystatin C level.** A better filtration estimate would still leave the cause of his proteinuria unanswered.\n**C. Perform a complete renal workup.** Persistent protein loss is evidence of kidney damage even when filtration remains relatively well preserved.\n**D. Adjust renally cleared medication doses.** Review doses against kidney function, but dose adjustment does not investigate the new abnormality.\n\nTrap: Annual monitoring can miss kidney decline if you rely only on creatinine. Falling muscle mass can keep that value stable.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268–1269.",
+    "explanation": "**Investigate the confirmed proteinuria. Aging can account for some filtration loss but does not explain new protein in the urine.**\n\n**A. Continue routine annual clinic monitoring.** Yearly visits would fit his slow loss of filtration, which age alone can bring. They would leave new protein in his urine without a cause.\n**B. Measure a serum cystatin C level.** A better filtration estimate would still leave the cause of his proteinuria unanswered.\n**C. Perform a complete renal workup.** Persistent protein loss is evidence of kidney damage even when filtration remains relatively well preserved.\n**D. Adjust renally cleared medication doses.** Review doses against kidney function, but dose adjustment does not investigate the new abnormality.\n\nTrap: It is tempting to call all of it age, because his creatinine is stable and his filtration fell slowly. Protein in the urine is not a part of normal aging.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268–1269.",
     "explanationParts": [
       {
         "text": "**Investigate the confirmed proteinuria. Aging can account for some filtration loss but does not explain new protein in the urine.**\n"
@@ -711504,7 +711504,7 @@
         ]
       },
       {
-        "text": "\nTrap: Annual monitoring can miss kidney decline if you rely only on creatinine. Falling muscle mass can keep that value stable.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268–1269."
+        "text": "\nTrap: It is tempting to call all of it age, because his creatinine is stable and his filtration fell slowly. Protein in the urine is not a part of normal aging.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268–1269."
       }
     ],
     "optionRationales": [
@@ -711512,7 +711512,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue routine annual clinic monitoring.** After the fourth decade many adults lose about 10% of filtration per decade, even with stable creatinine."
+          "body": ". Continue routine annual clinic monitoring.** Yearly visits would fit his slow loss of filtration, which age alone can bring. They would leave new protein in his urine without a cause."
         }
       ],
       [
@@ -711571,7 +711571,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Intensify blood pressure treatment because systolic pressure remains high despite therapy. Aim below 120 mm Hg if tolerated using standardized office measurements.**\n\n**A. Maintain current regimen with routine visits.** Confirm the pressure using standardized technique before applying an intensive target to routine readings.\n**B. Start a dietary protein restriction plan.** Protein restriction aimed at uremic symptoms does not address the clear pressure elevation.\n**C. Intensify blood pressure lowering drug therapy.** A less intensive target may suit frailty, symptomatic postural hypotension or high fall risk.\n**D. Switch to an angiotensin receptor blocker.** Changing between these drug classes alone is insufficient if blood pressure remains uncontrolled.\n\nTrap: Maintaining the current regimen leaves blood pressure uncontrolled despite a kidney-protective drug.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97.",
+    "explanation": "**Intensify blood pressure treatment because systolic pressure remains high despite therapy. Aim below 120 mm Hg if tolerated using standardized office measurements.**\n\n**A. Maintain current regimen with routine visits.** Her average of 146 at home and in the clinic is far above the target of 120. Her angiotensin-converting enzyme inhibitor protects the kidney little while the pressure stays high, so routine visits are not enough. They would fit once the pressure is at its target.\n**B. Start a dietary protein restriction plan.** Protein restriction aimed at uremic symptoms does not address the clear pressure elevation.\n**C. Intensify blood pressure lowering drug therapy.** Her lipids and glucose are at goal, so the pressure is what is left to treat. In frailty, frequent falls or dizziness on standing the target would be less strict.\n**D. Switch to an angiotensin receptor blocker.** Changing between these drug classes alone is insufficient if blood pressure remains uncontrolled.\n\nTrap: It is tempting to switch to an angiotensin receptor blocker, because that class protects the kidney. She already has that kind of protection, and neither class helps much until the pressure comes down.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97.",
     "explanationParts": [
       {
         "text": "**Intensify blood pressure treatment because systolic pressure remains high despite therapy. Aim below 120 mm Hg if tolerated using standardized office measurements.**\n"
@@ -711597,7 +711597,7 @@
         ]
       },
       {
-        "text": "\nTrap: Maintaining the current regimen leaves blood pressure uncontrolled despite a kidney-protective drug.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97."
+        "text": "\nTrap: It is tempting to switch to an angiotensin receptor blocker, because that class protects the kidney. She already has that kind of protection, and neither class helps much until the pressure comes down.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97."
       }
     ],
     "optionRationales": [
@@ -711605,7 +711605,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maintain current regimen with routine visits.** Confirm the pressure using standardized technique before applying an intensive target to routine readings."
+          "body": ". Maintain current regimen with routine visits.** Her average of 146 at home and in the clinic is far above the target of 120. Her angiotensin-converting enzyme inhibitor protects the kidney little while the pressure stays high, so routine visits are not enough. They would fit once the pressure is at its target."
         }
       ],
       [
@@ -711619,7 +711619,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intensify blood pressure lowering drug therapy.** A less intensive target may suit frailty, symptomatic postural hypotension or high fall risk."
+          "body": ". Intensify blood pressure lowering drug therapy.** Her lipids and glucose are at goal, so the pressure is what is left to treat. In frailty, frequent falls or dizziness on standing the target would be less strict."
         }
       ],
       [
@@ -807849,7 +807849,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Podocytes are postmitotic, so they cannot multiply as the glomerular tuft enlarges with age. They become a progressively smaller share of the tuft's cells.**\n\n**A. Mesangial cells.** These cells may contribute to sclerosis, which is different from being unable to divide.\n**B. Podocytes.** Podocytes cannot divide, so they have to cover a larger filtration area. They may then detach and leave bare basement membrane, which triggers sclerosis.\n**C. Glomerular endothelial cells.** The endothelial cell population increases along with mesangial cells as the tuft expands.\n**D. Proximal tubular cells.** These cells enlarge in remaining nephrons but are outside the glomerular tuft.\n\nTrap: Mesangial cells can increase in number even as the glomerular tuft enlarges.\n\nReference · Hazzard 8e, Ch. 82, p. 1272; Harrison 22e, p. 342.",
+    "explanation": "**Podocytes are postmitotic, so they cannot multiply as the glomerular tuft enlarges with age. They become a progressively smaller share of the tuft's cells.**\n\n**A. Mesangial cells.** Mesangial cells do multiply with age. Their expansion appears to be a benign part of aging and not the start of the scar.\n**B. Podocytes.** Podocytes cannot divide, so they have to cover a larger filtration area. They may then detach and leave bare basement membrane, which triggers sclerosis.\n**C. Glomerular endothelial cells.** The endothelial cell population increases along with mesangial cells as the tuft expands.\n**D. Proximal tubular cells.** These cells enlarge in remaining nephrons but are outside the glomerular tuft.\n\nTrap: It is tempting to choose the mesangial cells, because an expanded mesangium is what an old glomerulus shows. It expands because these cells multiply, which is just what the podocytes cannot do.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1272; Harrison 22e, p. 342.",
     "ref": "Hazzard 8e, Ch. 82, p. 1272; Harrison 22e, p. 342",
     "images": [],
     "topic": 73,
@@ -807868,7 +807868,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mesangial cells.** These cells may contribute to sclerosis, which is different from being unable to divide."
+          "body": ". Mesangial cells.** Mesangial cells do multiply with age. Their expansion appears to be a benign part of aging and not the start of the scar."
         }
       ],
       [
@@ -807918,7 +807918,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mesangial cells can increase in number even as the glomerular tuft enlarges.\n\nReference · Hazzard 8e, Ch. 82, p. 1272; Harrison 22e, p. 342."
+        "text": "\nTrap: It is tempting to choose the mesangial cells, because an expanded mesangium is what an old glomerulus shows. It expands because these cells multiply, which is just what the podocytes cannot do.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1272; Harrison 22e, p. 342."
       }
     ],
     "examForm": "fact"

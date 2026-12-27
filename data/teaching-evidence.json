@@ -10855,12 +10855,6 @@
       "firstSix": "They are not able to multiply",
       "sha256": "3b22d45b0dbad6cdfcc96536e15e616e5c1400f838827c798244b197e5cf167c"
     },
-    "question/mcq-0125d35f346669aaa64dd3a7/option/0@c85690a60ea544eb5bebdcefefdee1aa0f05dd11b6995a4f48a002869dcbdc73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1272",
-      "firstSix": "Some authors have suggested a role",
-      "sha256": "b5ebbef2fa20df2fb520ab7b617c2958982b77acab5b5c9d43ebacd5b99d561e"
-    },
     "question/mcq-0125d35f346669aaa64dd3a7/option/1@8957f5213e77b1eb7506e9e4298cdaf1e824aea9725b807aa14356874e8c89e5": {
       "source": "Hazzard 8e",
       "locator": "p. 1272",
@@ -10884,12 +10878,6 @@
       "locator": "p. 1272",
       "firstSix": "Tubular hypertrophy then occurs in the",
       "sha256": "287c65026eee4f28d3fdd40d6f6dbe330f96e4a2e476b5974d679325692a6783"
-    },
-    "question/mcq-0125d35f346669aaa64dd3a7/trap@2b43d5fe5c427edf22eb46ac01b729414ea242cee1cb295e34efe3d616b7b240": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1272",
-      "firstSix": "Concomitant with this expansion is an",
-      "sha256": "119ff99de78db91268584614b8f0fe38912a97f4c33e804f0005414d0da11858"
     },
     "question/mcq-012bda18e1e71dec747ff90c/opening@917ea38e97e69030a0d70a3557ec7530e527fa962e4a0db2a753a915516d63e6": {
       "source": "Harrison 22e",
@@ -19181,12 +19169,6 @@
       "firstSix": "Proteinuria is always a pathological finding",
       "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
     },
-    "question/mcq-08a345b951688b4d0c0e443c/option/0@f49f0e61bef1b17e2e5d1f54644a203112028b18a1b65e9631430cec26ff6515": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "The bulk of the population loses",
-      "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
-    },
     "question/mcq-08a345b951688b4d0c0e443c/option/1@f9acd96b1e597b19af0ade46c29721baa1f6c10540618a6f88da91a801ddfba4": {
       "source": "Hazzard 8e",
       "locator": "p. 1268",
@@ -19204,18 +19186,6 @@
       "locator": "p. 1268",
       "firstSix": "As can be seen in Figure",
       "sha256": "b94b28314a0e8dae379d3b23d0f9cc2544f22a7f278f1b05be78cc9d1f3037b5"
-    },
-    "question/mcq-08a345b951688b4d0c0e443c/trap@364a67aa10e229b062e3b48310a4d55d61279bec912d5219fffcc0d4f9feec2d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "The bulk of the population loses",
-      "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
-    },
-    "question/mcq-08a345b951688b4d0c0e443c/trap@40b7b97897af17cf278bb298a2d7205c8b5f8746d79cb0b9488f7090df833d4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "The bulk of the population loses",
-      "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
     },
     "question/mcq-08a3eb4c63a260ac3e76715e/opening@1dadbb4a579cad5932c63aac7d78b486289611b7030957dc357d54d913afb571": {
       "source": "Hazzard 8e",
@@ -93992,31 +93962,13 @@
       "firstSix": "3.4 Blood pressure control The Work",
       "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
     },
-    "question/mcq-4d64a9635b7f73540456f382/option/0@1f0f354404c13a66ca0869eb4f351e00158d738a6903fcad76220abf5a6f61eb": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 97",
-      "firstSix": "The SPRINT trial excluded people with",
-      "sha256": "09993b06f7de6ab599ad92e29645cc9e57d8c299fe4c264409f41a36d9c4e0f0"
-    },
     "question/mcq-4d64a9635b7f73540456f382/option/1@5c69294b08f2d4cf5de2f11294704b78c3ec7b1c6af02dc4fc0b159ac2e57490": {
       "source": "Hazzard 8e",
       "locator": "p. 1274",
       "firstSix": "There is evidence to support protein",
       "sha256": "61dcab553c32361d60c06af77473140a49757e29e38e3101b7ce8fe94e96364a"
     },
-    "question/mcq-4d64a9635b7f73540456f382/option/2@3d1ec87e370eeb606367842c64f546fa5dcf77f2bda9ed03d379a53c5d74e69f": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 97",
-      "firstSix": "Practice Point 3.4.1 Consider less intensive",
-      "sha256": "a9ecd52500e83dec13331fba88870be40516b32960c793be3e7f3f990e5a80e5"
-    },
     "question/mcq-4d64a9635b7f73540456f382/option/3@37049d5976f766724a9e22660f1da1565953512e57171f1acb856b79df236e14": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1275",
-      "firstSix": "However it should be kept in",
-      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
-    },
-    "question/mcq-4d64a9635b7f73540456f382/trap@0534cd2554f942cc053400da1a9e3b1f2f05c906742e00158cab7b0d6a7d5e6e": {
       "source": "Hazzard 8e",
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
@@ -114330,18 +114282,6 @@
       "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
       "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
     },
-    "question/mcq-5edf09276d366849ee179944/option/0@caa5efd5765e975ab4bb9374cb34e2ec5d7b57f1a498295de7ea9f7a1f76a77d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1280",
-      "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
-      "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
-    },
-    "question/mcq-5edf09276d366849ee179944/option/0@e7d67af2d2d050145c5bda7f1effcc93d37743e69fb03eeaabd3083751c3871a": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.4.4",
-      "firstSix": "If topical medicines are ineffective or",
-      "sha256": "63ec20b487c3831b3b876bf7d5fa370a82034310ee2ec7cb7127a89262e3f954"
-    },
     "question/mcq-5edf09276d366849ee179944/option/1@dd116720c4e266208616da6609a50373681ff32235cf99a5a4ed31a7567cdf5b": {
       "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
       "locator": "PDF p. 2",
@@ -120080,18 +120020,6 @@
       "firstSix": "Approximately 30 of the population shows",
       "sha256": "c09ef32e6c12b70fb5878457e81a73e929efca57451eaef74f65ab947af80491"
     },
-    "question/mcq-644ec3dbed6cc9d59591d245/option/0@2ccded38dbbbcffa798f40a13319834b4d8fa4575b833c2b9fb1922cc118349d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "This is accompanied by increasing resistance",
-      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9"
-    },
-    "question/mcq-644ec3dbed6cc9d59591d245/option/0@807cd95dc2974e4e5a8eb79d54a6bf22f1f9e17d29887dc54db5d2b4bb8a3557": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "This is accompanied by increasing resistance",
-      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9"
-    },
     "question/mcq-644ec3dbed6cc9d59591d245/option/1@46041f5e9c6f5d18f452d6ce597c1e5456cfb9d4e3a577eacde31f3a8a8243c5": {
       "firstSix": "Between 5 and 10 of the",
       "locator": "p. 1268",
@@ -120109,18 +120037,6 @@
       "locator": "p. 1271",
       "sha256": "94714e43dad0ee8be8312639a64c6190dbb03310f074b2508a16e763bf5fd31b",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-644ec3dbed6cc9d59591d245/option/3@98142c9669151dfe79989203b72fd32ac33ff9ec8f91e41f78f1bcfb69ff08e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "Proteinuria is always a pathological finding",
-      "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
-    },
-    "question/mcq-644ec3dbed6cc9d59591d245/option/3@a274b78067450043d2a5c0ce41e2827abfabe7c05182b181c612d964cddff312": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "Proteinuria is always a pathological finding",
-      "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
     },
     "question/mcq-644ec3dbed6cc9d59591d245/trap@23208f6624db79e01ff5cb334bbea210f492b119593406a4dfe7d00d72e04607": {
       "source": "Hazzard 8e",
@@ -167187,12 +167103,6 @@
       "locator": "PDF p. 14",
       "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
       "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763"
-    },
-    "question/mcq-8e93e177a3ab8b595516b175/option/1@c9eac95cc8945dfe344232a24915741798a1c72e2dacf8fc10c8ff420268444a": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
-      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
     },
     "question/mcq-8e93e177a3ab8b595516b175/option/2@189ff230be12c832be86fc808ba502a9885037dff3200688fdfc02c151361f87": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
@@ -269149,18 +269059,6 @@
       "firstSix": "Most of the decrease in weight",
       "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95"
     },
-    "question/mcq-ed04f987b65bb44e392ebaeb/trap@32babe8eff33e198d28d6d506ae05c4f6bf2432c724daba87f2f8c9f94b65dc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "Renal blood flow Average renal blood",
-      "sha256": "df860c0cb85a2c693630fb41383775f5091ba910a564efea9043ef98d2bff74c"
-    },
-    "question/mcq-ed04f987b65bb44e392ebaeb/trap@ab9cfd3abb64a3f0e2fce9539b27150ba7b161155812aab950cb0a1bd4c4f9a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "Renal blood flow Average renal blood",
-      "sha256": "df860c0cb85a2c693630fb41383775f5091ba910a564efea9043ef98d2bff74c"
-    },
     "question/mcq-ed093188788b9cde66b841a0/opening@7135d1ca40cb88e841b56b8b3fe67410a70b4a99187e411154e0604c055a45de": {
       "source": "Hazzard 8e",
       "locator": "p. 1519",
@@ -273698,12 +273596,6 @@
       "locator": "p. 1275",
       "firstSix": "A regimen should be used that",
       "sha256": "b16266ddc0698f06b60eadf99aac2bfbe40e364b1f255fc016cccfc30af7eaad"
-    },
-    "question/mcq-f0b635142504fee468fc9dcc/option/1@6e8c571f7a325a4a08627b61676a4f38faee1417ae0a47b33749def97d188aee": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Practice Point 3.8.1 Nonsteroidal MRA are",
-      "sha256": "38fb5e8735ba6f24ab527a2788c8608fc0ab71a5dabe318b4e98828094cdf6d9"
     },
     "question/mcq-f0b635142504fee468fc9dcc/option/1@d01bd9c85596dbb8594318a388eec82231342d1bf6e9584d41a63417d4c4045c": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -388289,26 +388181,6 @@
       "firstSix": "For persons whose symptoms are inadequately",
       "sha256": "d30bd90bb6f56a51ed14a5a7e3a0fea99965d355ed738eaedea1e706847201a6"
     },
-    "study/82s/row/0454b22e134892c0c3db@d009b77c8b88289f678748945474139e4c45101b61b4077b2567ef59e2db88ba": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
-      "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1271",
-          "firstSix": "Insulin works fastest within 15 minutes",
-          "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
-        }
-      ]
-    },
-    "study/82s/row/0454b22e134892c0c3db@da89067415d5b140e0050af3388968b598c482719e7d60aa4d85640ffc475299": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 117",
-      "firstSix": "Pierce et al 2015 reported late",
-      "sha256": "cd5d497074f97a73d9a27af590d02a496c0a23e25ef2951bb5ea5385e688766d"
-    },
     "study/82s/row/1cc3cf82ea0a639fc3e5@b18c4684ee4929e19cd61f27ec5438456f463ab3ffe30923478e6ee21c9b86b5": {
       "source": "Hazzard 8e",
       "locator": "p. 1268",
@@ -388365,20 +388237,6 @@
         }
       ]
     },
-    "study/82s/row/43423d09c12634b33398@43423d09c12634b3339851045c6c4e9056e37d115d8c13eba46a264b72ea7bdf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "The three options listed in order",
-      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1271",
-          "firstSix": "Without doubt the least invasive approach",
-          "sha256": "3c7725a3e93306d3f28396b3606a15995543f1d91bcc2cc63d2d2059a94d89f6"
-        }
-      ]
-    },
     "study/82s/row/489854d53ee99aec477c@4886a6cd587c54baaa69cfc8a57bdfabcb6fdc4a33da1d6a0fd64d4814c0e18a": {
       "source": "Hazzard 8e",
       "locator": "p. 1268",
@@ -388416,18 +388274,6 @@
           "sha256": "56af159e92d0204670885fcda6744d6655ab119f7b6b650b352a2a09a5f82bab"
         }
       ]
-    },
-    "study/82s/row/4c720a1f0a05791a7f25@01f45206c2f29e44951dd5704d3893ea723c9490b59cc627e562e291db3065c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1269",
-      "firstSix": "Using cystatin C as a measure",
-      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
-    },
-    "study/82s/row/4c720a1f0a05791a7f25@70d3fe97386ae08ae4e3cae1f631cf21a7b3007a0d4bd3204381a9668cdbd8a5": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Recommendation 1.2.2.1 We recommend using eGFRcr-cys",
-      "sha256": "13a349c45c7f7de1f95f149b1e83b6d9f8872efb953eed131514ba51b48da220"
     },
     "study/82s/row/4d94ab81f16a0cc5c1c8@4d94ab81f16a0cc5c1c85f166c5f19a4940ec34a6743113965d502534703d121": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -388663,24 +388509,6 @@
       "firstSix": "Between 5 and 10 of the",
       "sha256": "1cf9247602d126ec817b3a0ddd279d9e91aa6928ab4dfcc7f4cdafb819ed38b9"
     },
-    "study/82s/row/a279eed854dc3caf1066@2d33224a4f2022f7b62fa15269576c763940f6f72acaaed6142eaaf64f359b68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "The three options listed in order",
-      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3"
-    },
-    "study/82s/row/a279eed854dc3caf1066@8a33e64fa1de4d3423baaed13152a95e14a8d0a954240fc11f3acbce43ffe4a3": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "The recommended dose is 10 units",
-      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908"
-    },
-    "study/82s/row/a279eed854dc3caf1066@b80cc41d86bc6f581f060426151fbd690378f30a0e7db1e6b6ca3609c9a1c6f7": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "The recommended dose is 10 mL",
-      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
-    },
     "study/82s/row/a4d6433ceaa69a6aea2e@a4d6433ceaa69a6aea2e97bd58c3ea8efb0665c9480855f6c7c878e77df92af0": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
       "locator": "PDF p. 22",
@@ -388758,38 +388586,6 @@
       "locator": "p. 1271",
       "firstSix": "Generally a potassium of greater than",
       "sha256": "b97eb6f21761f3fb811a261958a9b6bd12c32c62c2c2d70e61e0ca18862f46ce"
-    },
-    "study/82s/row/b353a0e39ce49af3c8a8@921b945f4a7dbd2564c861d065b0d412c9ee708e9b3cee320523c0c9914291a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1275",
-      "firstSix": "Medications excreted by the kidney should",
-      "sha256": "0c469c0abb7f01444d3261f7e3d03d61ef96623d8630c14681b672ae550adaee"
-    },
-    "study/82s/row/b353a0e39ce49af3c8a8@97f6225080cd5a7cc063583611a7d828c9f5779c888beb2f56f2f73472c12812": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1275",
-      "firstSix": "Great care should be taken to",
-      "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
-    },
-    "study/82s/row/b87de5d6858522b5aff6@656854fbf967a93fb277f22a0f19fdd1b9c85956a7a7a6c229bf6d651fad9375": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "This effect is essentially immediate but",
-      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
-    },
-    "study/82s/row/b87de5d6858522b5aff6@d1dcc93006a8e2aeac5b1c850f45823be8a4efebf44972e9102bbc0b05c2dca5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Intravenous calcium gluconate will stabilize the",
-      "sha256": "6816721873d200b7ed5decad1f2d441b1f5645487b5821ebbd8003e92cd04a5b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1271",
-          "firstSix": "This effect is essentially immediate but",
-          "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
-        }
-      ]
     },
     "study/82s/row/c9fe4831d0dec07933a4@c9fe4831d0dec07933a4750d258e469225be886d4460b3ccf9c53b9dbf032caf": {
       "source": "Hazzard 8e",
@@ -389011,20 +388807,6 @@
       "firstSix": "Although baseline homeostasis of fluids and",
       "sha256": "c4d0c8e60af7cec480133dd00e8ca8caf0af30defc55c89b6c6a4a97204958b7"
     },
-    "study/82s/sentence/08fc223ba60980143cd1@08fc223ba60980143cd143a0fe42b618d5f1d12c328e2684c19dcd0cd845c475": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "1A Guideline 10.1 Sodium Zirconium Cyclosilicate",
-      "sha256": "7a48571187ce93a6dd81dec00180aadd1ad5300cf7660fabc84de45371f6e076",
-      "also": [
-        {
-          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-          "locator": "PDF p. 12",
-          "firstSix": "2C Guideline 9.1 Patiromer for the",
-          "sha256": "b175d467c71fb2972007fd732d755b285a4643931d3c540811b86991219040f2"
-        }
-      ]
-    },
     "study/82s/sentence/09c6aead35c1292ebdfb@09c6aead35c1292ebdfb5468f841dab73b52cc7d8965d2fea8c0ce3ea1092758": {
       "source": "Hazzard 8e",
       "locator": "p. 1273",
@@ -389160,12 +388942,6 @@
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/82s/sentence/20ba1cb46f0561817c1f@20ba1cb46f0561817c1f59de98d0765dc2980b6abfba1aeffd6c9d9d5f3405e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Thus the absence of ECG findings",
-      "sha256": "ad2815a77e969ef0edc945d5c90ad03fab70689becbc1c6a43fc5853438a6007"
     },
     "study/82s/sentence/22b423f2118dd029a97c@22b423f2118dd029a97cc79f30d5a9d265bef8ad7c69cd735baa5c579202ae45": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -389521,26 +389297,6 @@
       "firstSix": "The bulk of the population loses",
       "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
     },
-    "study/82s/sentence/62da9fc855dbe2e3693b@62da9fc855dbe2e3693b61908ea79c8a4e0e65d134a42704e377e7c2daabc36c": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 51",
-      "firstSix": "A consistent finding of ACR 700",
-      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641",
-      "also": [
-        {
-          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-          "locator": "PDF p. 51",
-          "firstSix": "CKD and hypertension refractory to treatment",
-          "sha256": "c7a0bf8b294967b5144848c36c6d3349c7ac180103b8ed3414426d7cc46fba15"
-        },
-        {
-          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-          "locator": "PDF p. 41",
-          "firstSix": "Practice Point 2.2.1 A 5-year kidney",
-          "sha256": "569f1913809e7c516e993253f8ce1731b2103ba979a784fb327402ea14ab820a"
-        }
-      ]
-    },
     "study/82s/sentence/633c1506e06e1ac7ca85@633c1506e06e1ac7ca8552512b401b340c0ab4f59ec6e9b74405373baa2e4f02": {
       "source": "Hazzard 8e",
       "locator": "p. 1271",
@@ -389596,12 +389352,6 @@
           "sha256": "9f79637f6e8f3fcfd05ef7d09b46762c60740567fb64f5c953e28f7624b06c50"
         }
       ]
-    },
-    "study/82s/sentence/70a7e9bf29069b78ab67@70a7e9bf29069b78ab676b5a977390d638f3188afd3058ff5ff768cb8e8e7edd": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Practice Point 3.6.3 Hyperkalemia associated with",
-      "sha256": "d167e5926d8a9dd5d1739ffcac43e1086e48e574ba4520f1374b8b3e7a15ebca"
     },
     "study/82s/sentence/71cacd223e4cc163617a@71cacd223e4cc163617a3ecb6f07ccbc31e9afffc92b0d4f49fed75b2ae21784": {
       "source": "Harrison 22e",
@@ -590238,6 +589988,626 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/82s/row/7b53ac04f47eec5f87af@889f83fc93c7666d5f45793aa34ab3d24c82b887194ed510721c7d3b41f95861": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1C Guideline 18.1 Hyperkalaemia Treatment in",
+      "sha256": "224bfbc481e79fdcceff87ab0d435e03810f79b70e15259828d178e5688c79bc"
+    },
+    "study/82s/sentence/44106301410897a0ab35@44106301410897a0ab35197513a117fb8b2d4e426f015efcb94d9afc838e7120": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "1A We recommend that Sodium Zirconium",
+      "sha256": "52d46a542458cba395d39bdc8ecee1eb48f58772560c63b0313075cabd0d4cdb",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "2C Guideline 9.1 Patiromer for the",
+          "sha256": "b175d467c71fb2972007fd732d755b285a4643931d3c540811b86991219040f2"
+        }
+      ]
+    },
+    "study/82s/sentence/20ec77cb4d37f815d07e@20ec77cb4d37f815d07eab5554b4765c68b0850ca96e367a81f6445a24f7fdef": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "Several studies have documented the impact",
+      "sha256": "b2f88b654d377ddd7b1d5704c872555a85d0cb62b5b415254300193c6dd88eb7",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 67",
+          "firstSix": "Waiting for at least 12 hours",
+          "sha256": "6fbe9aa249c50ab4a7b8bf5a8964bfd27f9bc4fcfa5d8c19dd6eb63d0daf0db1"
+        }
+      ]
+    },
+    "study/82s/sentence/bf24f634d827f9ba7222@bf24f634d827f9ba7222c3b620ba32d91354a0f06d434158d6fd2e1b96bee2c8": {
+      "source": "guidelines/KDIGO-2012-AKI-guideline-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Summary of Recommendation Statements Kidney International",
+      "sha256": "93b806c648d80d97db1d6c1ef714a4603c9fa5c695bc3dcd42094e3e66768c07"
+    },
+    "study/82s/row/0050329e19f0b807a2bb@cef3bab2024cad57da1092abc87e6a1713d0d0e3aa7d130368c7532b25bdd9ec": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "2B Guideline 16.4.1 Hyperkalaemia STEP 2",
+      "sha256": "c64929e48c6e49703d75df63c71c2dedb959c4920f066818f02e0430cf7677dd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "Alb uterol and insulin with glucose",
+          "sha256": "033f7b75981b3ab5619b51b67f5680aa19e8b479c54ae535728d030e143ed377"
+        }
+      ]
+    },
+    "study/82s/row/1afe4de6ed68ace2fb62@f4ac59db157f784e82f875a80331b5cff9fbb73298c6524644d06e8a96aa668d": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Above-knee amputation128 Non-GFR determinants of SCr",
+      "sha256": "ffb955255889fead40b3717c3de27fc87ec6517e2a9f2a0053280ea94c911460"
+    },
+    "study/82s/sentence/2ce1781228a8128cf470@2ce1781228a8128cf470f3163030a8391e51b9a12c07e1ba74d0e3e6bf800073": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "question/mcq-644ec3dbed6cc9d59591d245/option/3@aa17749dcf6423160030a6ffb0d3d407a86e2cafd1ada0d55bcf24f00238dacc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Proteinuria is always a pathological finding",
+      "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
+    },
+    "study/82s/sentence/e2059f33339c20582392@e2059f33339c20582392129670d21b6fa69070684301196ecc262f1ef129173b": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 98",
+      "firstSix": "Give 10 glucose by infusion at",
+      "sha256": "ab48823a4fe120029c46ecb8257fc19a7f14244ac4239bf22032e69839c24391",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3197",
+          "firstSix": "An HbA1c 26.5 48 mmol/mol an",
+          "sha256": "d0684b976eec862f82031e760a0ff74c6c30a230cf4f312e849fbb33f6e17395"
+        }
+      ]
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/option/1@a9c4b3f55873dfef331903e4c2764dca4245d2456e7e4d4e220f43d1504a2d6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "This effect is essentially immediate but",
+      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
+    },
+    "study/82s/sentence/f772c7f70811dc9e0d6f@f772c7f70811dc9e0d6fb0f2989cb534beba8d6c29ed4c9e73f3dd05d23924b4": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "Constipation reduces K excretion by the",
+      "sha256": "735852640fb512305b94cec7e8ff32cb925884d622d0637ed32d6267afe6c501"
+    },
+    "study/82s/row/1afe4de6ed68ace2fb62@01f45206c2f29e44951dd5704d3893ea723c9490b59cc627e562e291db3065c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Using cystatin C as a measure",
+      "sha256": "24606d779a71ea723f88139275856a8e6835dd04e9b1705931c608f19b0c8850"
+    },
+    "study/82s/row/b655eddd68424a8f7fff@2203d6e4787573305a6ad955455da788f7e905a7d1c8439d31f703fd3e909bd4": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Severe hyperkalemia manifested as advanced degrees",
+          "sha256": "68bb8759d4f77f3c6df116d492c63bd596047eb30bded2d80a6acb50d55c6a9e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Intravenous calcium gluconate will stabilize the",
+          "sha256": "6816721873d200b7ed5decad1f2d441b1f5645487b5821ebbd8003e92cd04a5b"
+        }
+      ]
+    },
+    "study/82s/row/3dc26a781292919d9499@65b1d6a3de443c0b9f19ff41cdfee7d7a2d1ea2f1383f145222710cd06fc18cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "For older adults at risk for",
+      "sha256": "5b4c97ee505f95126bfa73eb68eff09734d1c815f0ceed214084be9b81ea74fe",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Safer than oral NSAIDs but still",
+          "sha256": "3587b5ac4294449f3e8c5811ff55440b52ebc4bb23e5b36a5b96b2c8bd934b71"
+        }
+      ]
+    },
+    "study/82s/sentence/299d18bb23e7cec77762@299d18bb23e7cec7776253b875b600354394026f0d43755b9163feee5020bd71": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "In hyperkalemic patients with glucose concentrations",
+      "sha256": "e98984d3f2867c06f1d316e2ce779c21447709793f65e6e86ee943d43d455d01"
+    },
+    "study/82s/sentence/885527b8fbde9452125d@885527b8fbde9452125d3b6c626162f5433910923ab7e4f52ffc1b6dccdfa049": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "1D Guideline 2.7 Cessation of RAASi",
+      "sha256": "269cdc94262d22cc4ef0168c50c18116fc820935a7159b12735df537914c6511"
+    },
+    "study/82s/sentence/89ab3a5c8396df25e6f0@89ab3a5c8396df25e6f04afb1b8bf3adfc9211a8143df38fee6b20e4c2b8b9eb": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "1C Guideline 14.1 Hyperkalaemia ECG We",
+      "sha256": "93aa2188602b1356bfea2fd8728cfd3f464d8e479e45a9f87b9ce5146de91879",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Thus the absence of ECG findings",
+          "sha256": "ad2815a77e969ef0edc945d5c90ad03fab70689becbc1c6a43fc5853438a6007"
+        }
+      ]
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/current-practice@71a23c37267a1895cee2d64e65fdd4a234882deff468a762ef5984a3a4b6fe43": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+    },
+    "study/82s/sentence/344c7bb359c8b04fd871@344c7bb359c8b04fd871fb8130b7bfe2b3907fe30beb735f6ed5aaa024e72cf9": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.4 Continue ACEi or",
+      "sha256": "8ac0b3c6b0f35da038e97d074e338b11c600dbf2a5f5a75341a2b46d01563b80"
+    },
+    "study/82s/sentence/cc75224eb492f29e3be0@cc75224eb492f29e3be0cc06c2190be64bd635e26df3440f47bc2453cec8748b": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
+    },
+    "study/82s/sentence/067ac129602f74ab2228@067ac129602f74ab222835af2956507f7d24029d1d119b4057a81dec49453c95": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "Among medications associated with hyperkalemia heparin",
+      "sha256": "e421344d9622909b4cfc65acd57d7ccb53c8ce0cff187ebcfca2e1a96c2bac2d"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/option/0@62dbf27aadf97f12c0dbfede50523ced64f2df67a2100d8d2deb165bc0d624e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "However it should be kept in",
+      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/option/0@9789b83d6f2b0b68ae3359009bfd937d0bbbf0d8c3dbd9943e7558dd08ecb205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Aggressive measures should be taken to",
+      "sha256": "815f25c5ac3e3333c3726ddcb01f53ceb770589b5debafddc4c7f581b0ecb1e7"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/option/2@72e875323e80bc5d02df177a12983f8353c883f3a8079fa90121b7b46b5d84b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Aggressive measures should be taken to",
+      "sha256": "815f25c5ac3e3333c3726ddcb01f53ceb770589b5debafddc4c7f581b0ecb1e7"
+    },
+    "study/82s/sentence/54d3f25c4c664489ccdc@54d3f25c4c664489ccdcf6a97376d5313c44531d1178a072d31c64e69c4ec167": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
+    },
+    "study/82s/sentence/165e706ae78f9c626915@165e706ae78f9c626915af289a3078973d5f66ac8e91504b2263245e95c3d63e": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "Table 16 Factors causing biological variation",
+      "sha256": "07351afcfa1bcf3926aeb100ab3625ec4cd9069f0bf166f9c6688ffac67c5390"
+    },
+    "study/82s/sentence/882d5a5202eafb5432f2@882d5a5202eafb5432f29c6f464e642e801fa70871d47f45762dcb80ee1ebd54": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "1B Guideline 2.6 Management of hyperkalaemia",
+      "sha256": "c84229558f80aab03fee02f968d41e81378f54f4691ed29632575b6b7cba9563"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/option/2@a9674ceae902dca2c4be43d2d4aa194dab2f9e67dbe97b3829baf1e9fcef6a41": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "Practice Point 3.4.1 Consider less intensive",
+      "sha256": "a9ecd52500e83dec13331fba88870be40516b32960c793be3e7f3f990e5a80e5"
+    },
+    "study/82s/row/0050329e19f0b807a2bb@22639e54c28140acf808f1e33376a33bc06cadb5798b767b54e2c33ca7c79083": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 170",
+      "firstSix": "Cautions and side effects Cautions Consider",
+      "sha256": "b962f58e3c78f25bdc2a5e9d9ad56277b5fda207eea4ecf0a97024c507629aa8",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "UKKA Clinical Practice Guideline Management of",
+          "sha256": "f478d7f6128872d6b713dd22c09f5c1ece248810d24dfc4628811a44935c36d4"
+        }
+      ]
+    },
+    "question/mcq-0125d35f346669aaa64dd3a7/trap@7123b28bf3948326da77207fe3f4d5db6047018ffb590968ee6eb902c5cac7f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "Concomitant with this expansion is an",
+      "sha256": "119ff99de78db91268584614b8f0fe38912a97f4c33e804f0005414d0da11858",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1272",
+          "firstSix": "They are not able to multiply",
+          "sha256": "3b22d45b0dbad6cdfcc96536e15e616e5c1400f838827c798244b197e5cf167c"
+        }
+      ]
+    },
+    "question/mcq-644ec3dbed6cc9d59591d245/option/0@3e1a2a2600a05a8fea80c4cb2c9ec36f4b25af6311ba7ffe7b371dec8e19a765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "ACE inhibition is believed to preserve",
+      "sha256": "b8d6c1a7631c6a843e318e2c7d6b4ddc58f2d3dd950401b3790610804b95466d"
+    },
+    "question/mcq-08a345b951688b4d0c0e443c/trap@06f9bbce65c21b06ca90a19358472afbbb55dbadec4357633c1cb8a330371b6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "The bulk of the population loses",
+      "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
+    },
+    "question/mcq-0125d35f346669aaa64dd3a7/trap@3b7489d1ee63c8e7a411a0e95ec382fce1a40da5d10536c4caa1bdaaeaf5cd56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "The aging kidney is generally characterized",
+      "sha256": "97fd43dadad64439e8fad651f566ed4ec6c3a9582119b7a8ec708e7e331998e9"
+    },
+    "question/mcq-ed04f987b65bb44e392ebaeb/trap@5a8610d31bfbddffca87c6c926b76b6e1df0c259060d6d0f163210c11b029fea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Most of the decrease in weight",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/trap@67d5faa90db6ce72d90ada55f12bc7dc347f15edb0a82583a30dbd52615fbcab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "However it should be kept in",
+      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "question/mcq-ed04f987b65bb44e392ebaeb/trap@c67b142c7d58f6644a6bb96fbce39d9464b913660e569cb280cd1a120bd44c63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Most of the decrease in weight",
+      "sha256": "ec8ed993845494f91013be0f6490e23a6450523fa6f1e9c8ce96301ea057fb95"
+    },
+    "question/mcq-5edf09276d366849ee179944/option/0@7560b751b8508f4a9159d3a47609ba52cbcdb814b206ff8291a3ca67fad62339": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.4.4",
+      "firstSix": "If topical medicines are ineffective or",
+      "sha256": "63ec20b487c3831b3b876bf7d5fa370a82034310ee2ec7cb7127a89262e3f954"
+    },
+    "question/mcq-f0b635142504fee468fc9dcc/option/1@d371c854f3a743976fa9e8b4053b27352ed4057b84793c4bf8a501fcc94f7958": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "3.8 Mineralocorticoid receptor antagonists MRA The",
+      "sha256": "7b03c115adc5397d623822a632b9eb6894dbdd447ee63188e8ee6e66cf5e2d46",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Practice Point 3.6.5 Consider reducing the",
+          "sha256": "9e8b907a759a0430167e8f6a0d67bcd343446a96979fdbd97fabb86e7eab2652"
+        }
+      ]
+    },
+    "study/82s/row/7b53ac04f47eec5f87af@48c76e7d1232879fc2340d0440dd588dea9105179218688e17f4f72ae63dff37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "The three options listed in order",
+      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "2C Guideline 16.6.1a Hyperkalaemia STEP 3",
+          "sha256": "41287dcad91a5f941008c6f1b37de5ce67bb8640af2ba5903a98334ec09a9518"
+        },
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 107",
+          "firstSix": "Administration of SZC in the acute",
+          "sha256": "68adbc4f817db788352a10f56f75dc453bb5115d9b4d4234c36706d55a3e518c"
+        }
+      ]
+    },
+    "study/82s/sentence/5b900d60af7e1334edd9@5b900d60af7e1334edd97634edd8fc443cfbf622ee498f7866959db40cbdc791": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The effect of the infusion starts",
+      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+    },
+    "study/82s/sentence/677a33d80a8cf19adb9a@677a33d80a8cf19adb9a811b44b1b311e6eede25bca3c68b6087abbe41e915a5": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2C Guideline 17.2 Hyperkalaemia STEP 4",
+      "sha256": "71c80b43a59b60721ca39ef2114ce0ea92d2d9cefe8a317d5394e335c3520404"
+    },
+    "question/mcq-0125d35f346669aaa64dd3a7/option/0@46d6843a1465d73fecb657d2760a72a9415253ac5723c4043cc91a3b20f67cde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "Concomitant with this expansion is an",
+      "sha256": "119ff99de78db91268584614b8f0fe38912a97f4c33e804f0005414d0da11858"
+    },
+    "study/82s/sentence/b9602dd4cfa512d0c490@b9602dd4cfa512d0c490efbb107d13dab369920676d355312d35c76bd00172cf": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.3.2 Hyperkalaemia STEP 2",
+      "sha256": "c218894a7a516b62d71b0dc067aefe5a94bdb5cc72e010a15df2321d9bd0c743",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+          "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+        }
+      ]
+    },
+    "question/mcq-5edf09276d366849ee179944/option/0@479d330d0a87ce0f7352e83c8e55c82f19f84c42941979655efec6fe95cfc6ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
+      "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1275",
+          "firstSix": "Great care should be taken to",
+          "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
+        }
+      ]
+    },
+    "question/mcq-644ec3dbed6cc9d59591d245/option/3@76329cddf6a38783a390c0b953b70d7dc7b95fdfd2bdb27a37bec57081f813f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2414",
+      "firstSix": "Normal 8 10 30 150",
+      "sha256": "e0338f5d3e170c4a27f813c51165efbc780378e20fd7904858a48b6166044ed9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1269",
+          "firstSix": "Proteinuria is always a pathological finding",
+          "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
+        }
+      ]
+    },
+    "study/82s/row/b5e68798c16620b9eb96@a97089f2cf95be59b6a6c816044bb68e75222fce5ef3bdd0d45edfdd7ee35a75": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+    },
+    "study/82s/sentence/efab63ee4b5c6f46e859@efab63ee4b5c6f46e8598d54e85b2d7f907f981975549827c3e2dcea11c8b5a8": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 81",
+          "firstSix": "The risk that resident doctors may",
+          "sha256": "4f3804125d1be1aadbac80314071e3a36f7f76817c9ffcf47438292475548a9f"
+        }
+      ]
+    },
+    "study/82s/sentence/5c16200c968f4ea4982e@5c16200c968f4ea4982e8b90f971c9ed1ae8fffa61f1c97e649037baaeb6feaf": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "A consistent finding of ACR 700",
+      "sha256": "c9dc7e2f3285e00210152b58bf5aa338874d17ce50590f4b9e7efb6dc9dab641",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+          "locator": "PDF p. 51",
+          "firstSix": "Consistent finding of significant albuminuria ACR",
+          "sha256": "97ffafd218b060b4948bfdc207a480102d6cf6bf7aacd9381abc36a9b4ef81cc"
+        }
+      ]
+    },
+    "study/82s/sentence/e10ce85479f462d6604b@e10ce85479f462d6604b1b6e77b4d262719ba0f47a3267677a051a3f9a3b877c": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.6.3 Hyperkalemia associated with",
+      "sha256": "d167e5926d8a9dd5d1739ffcac43e1086e48e574ba4520f1374b8b3e7a15ebca"
+    },
+    "study/82s/sentence/cb1f56cf15d3ffb27008@cb1f56cf15d3ffb27008ec92742232884ef049e11fdca164cb2300d81f079f71": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Hypercalcemia potentiates the cardiac toxicity of",
+      "sha256": "47e8cd79f43be1678bf93175e2e23d0122f84b501e87e48d7325ccc12ac7d06f"
+    },
+    "study/82s/sentence/8b98f0a755d90b906ae1@8b98f0a755d90b906ae100207413dbb79d84daea89366739a623b2207fdc9b1a": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.2 It is reasonable",
+      "sha256": "55a2780665510fe9e60faa1ca2ea1c89de2eae8676a56b113175716db86996c8"
+    },
+    "study/82s/row/3dc26a781292919d9499@cfcf9b0ad8e46170cb8e7e71263aeaa260da872cd0b8cafd0e23870140ec3394": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Great care should be taken to",
+      "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
+    },
+    "question/mcq-08a345b951688b4d0c0e443c/trap@56ae373547ca73ea995587cedf01dbf02853aa13757700804e52c3c9ed4b6cf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Proteinuria Despite the significant decline in",
+      "sha256": "79e0844898e24d8c370613b2aa1fe1d13b4dd7478934b5146754c602c56a3567"
+    },
+    "study/82s/sentence/e027a10e0e883ecafb24@e027a10e0e883ecafb24e3648e6928128288b837e9c18151483ef8b6c17f73ef": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "Chapter 5 Optimal models of care",
+      "sha256": "97ea7248670cb926a0816de98a206d54c233d3c39e3d29b39d220b2709449f73"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/trap@8fa71a59d5b0f0a5176129aecc97d278d0a0c72b60e2954685917784c1da78d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "However it should be kept in",
+      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/82s/sentence/84c132076612b2fd6888@84c132076612b2fd6888220b89d6e8f127f56e2226395fda3a0fbb6785bf52c9": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "1.1.3 Evaluation of chronicity Practice Point",
+      "sha256": "a737b11ae7a9535efad68d127aeb7b6b0633e20a84fe7ce145c57bcffba59e98"
+    },
+    "study/82s/sentence/2c20bac8577f2a30f37c@2c20bac8577f2a30f37c62fb8188900da7a91926250b6b66d42e4c38534f2651": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "Nephrologist referral should be considered under",
+      "sha256": "7c5955dd6a74a0ae47b6b7a1328d60b2d91dd1f2a4acc22264d310a8ccf9ee02",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1279",
+          "firstSix": "Normal or high GFR categories mL/min/1.73",
+          "sha256": "3cb5c82a42e85a5d1909a34b92a8bdf213287fa7f1bcbe2fd5f2dae9a0eb8421"
+        }
+      ]
+    },
+    "study/82s/sentence/a232f7b17b3062fa7c6c@a232f7b17b3062fa7c6c45369d6181255d84fd43f00fd02974d04f2d65140cfe": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "CKD and hypertension refractory to treatment",
+      "sha256": "c7a0bf8b294967b5144848c36c6d3349c7ac180103b8ed3414426d7cc46fba15"
+    },
+    "study/82s/sentence/682842808488c40ce8a4@682842808488c40ce8a400dbabe949b1b371712baa7abd46e317e88bb0fd8267": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "A 3 5 5-year risk of",
+      "sha256": "db3b2bd8db5a12dcaf8198e695187d0276687deff64b3db393e2247caba5cac3"
+    },
+    "study/82s/sentence/5f8d313d5e6888ecdc70@5f8d313d5e6888ecdc702f2927993e1e2e7a0e454bd1d3a1a66d0a9ba9fa1205": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "A sustained fall in GFR of",
+      "sha256": "b93e987b1359e046d8ebbba91caf8767933809dbd2cc3b65e433f909ae721b53"
+    },
+    "question/mcq-8e93e177a3ab8b595516b175/current-practice@bf4d8c75528ed1ab2d9e3562e04a3c0abcb7fe33f17c5f79ccd7931d9197db21": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "The effect of the infusion starts",
+          "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+        }
+      ]
+    },
+    "study/82s/sentence/12af0c3ff08b87e4309e@12af0c3ff08b87e4309e0db57189e03887b9d02e3bc6dcfd41a0e287312f4d91": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 51",
+      "firstSix": "Persistent abnormalities of serum potassium",
+      "sha256": "73851be29bd14b17e2682a0cd40a1319c074c8fe3b98573ef96b9e7ed6cc0cbb"
+    },
+    "study/82s/row/b655eddd68424a8f7fff@656854fbf967a93fb277f22a0f19fdd1b9c85956a7a7a6c229bf6d651fad9375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "This effect is essentially immediate but",
+      "sha256": "50c7e2291e78a41ce6b771dbb6fa89b39745ce0ade0c9b69fa988258887b1d37"
+    },
+    "question/mcq-0125d35f346669aaa64dd3a7/option/0@69c4b1f26bcb1058ebc2782287d25acf1c2b21b025e5db9ffa2ecd7181e2d182": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "This suggests that mesangial expansion is",
+      "sha256": "6cd7faa18083ac95fdb701d2959beb42f1904d5f936e99b6cf1c4e1e1feb1f1a"
+    },
+    "study/82s/row/b5e68798c16620b9eb96@8a33e64fa1de4d3423baaed13152a95e14a8d0a954240fc11f3acbce43ffe4a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 units",
+      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908"
+    },
+    "study/82s/row/b5e68798c16620b9eb96@2d33224a4f2022f7b62fa15269576c763940f6f72acaaed6142eaaf64f359b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "The three options listed in order",
+      "sha256": "d80e6fd3041fbb2bc0f7686b2c36c4a473b353e4567c0343b0b19362d05479f3"
+    },
+    "study/82s/row/0050329e19f0b807a2bb@b3001cf0d148147183e7c515fd85e1c465d56c72537061798588d1608f0ee321": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 units",
+      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/option/0@9e4f9500d7266a5568150104b727649aeaecd61e025fa3f91b82a3038e1a49fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Aggressive measures should be taken to",
+      "sha256": "815f25c5ac3e3333c3726ddcb01f53ceb770589b5debafddc4c7f581b0ecb1e7"
+    },
+    "question/mcq-08a345b951688b4d0c0e443c/option/0@4d4508c26ffd40b5112077f2b8d7a64ecebc51ba33ebcdc0c0a6bf19faae5391": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1269",
+      "firstSix": "Proteinuria is always a pathological finding",
+      "sha256": "5c4f0cbad11c144f0dae34b25555814f07207a24e693286273b1c3714d866c86"
+    },
+    "study/82s/row/b5e68798c16620b9eb96@fb351246a30aac4ef19b8505e47a6173ab89d64318e877dc8db139eb9fbc4157": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "The effect of the infusion starts",
+          "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+        },
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+          "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd"
+        }
+      ]
+    },
+    "question/mcq-644ec3dbed6cc9d59591d245/option/0@4321cec4dc109cd52dd8040d00005ff09f1f35a93724f1f6d942ab44a047a483": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "This is accompanied by increasing resistance",
+      "sha256": "da522bd50a0ec86911109402e14fae8a4e5e3d33e54246b7f57c580b6e757ca9"
+    },
+    "question/mcq-08a345b951688b4d0c0e443c/option/0@fd98ec941ba94299e86313617cede8c447bc7009c30eb96d63db14b0004b6e7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "The bulk of the population loses",
+      "sha256": "6e882fd053a183e02d3572a4bccb32a4242f7e29a8ffe7efed5d69f435e16a42"
+    },
+    "study/82s/row/1afe4de6ed68ace2fb62@556bbe349421926cf74aa62e14128ffa17c18970008c477d5a511110ad5a1f10": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 68",
+      "firstSix": "The combination of eGFRcr and eGFRcys",
+      "sha256": "27fcbe46f11592fe09a3d148acf7bdca40576eeeb0ebb545b313d8c7db7cb762"
+    },
+    "study/82s/row/3dc26a781292919d9499@921b945f4a7dbd2564c861d065b0d412c9ee708e9b3cee320523c0c9914291a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "Medications excreted by the kidney should",
+      "sha256": "0c469c0abb7f01444d3261f7e3d03d61ef96623d8630c14681b672ae550adaee"
+    },
+    "study/82s/row/0050329e19f0b807a2bb@fe5aace8ea60ce92b5e00fc1d673908c6df50327179de62127d6ac3a01c5f3c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Insulin works fastest within 15 minutes",
+      "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
     }
   },
   "corrections": {
@@ -593018,8 +593388,8 @@
       "change": "0a94a2550196b86d0d4482947f4b2a4013dcb9da2f55766871069b78bb3cb6c3"
     },
     "question/mcq-0125d35f346669aaa64dd3a7": {
-      "change": "fd6f543986890c3fde6f54f67e7e49fc4070a8e39bffa21c8c6dae5bfa96924d",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s82/mcq-0125d35f346669aaa64dd3a7",
+      "change": "dd69427a90029eacb3fb3e705897e52d43b2165c9f23677d9fb5112918789271"
     },
     "question/mcq-0147c39573ff333a2a38b385": {
       "issue": "explanation-contrast",
@@ -593862,8 +594232,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-08a345b951688b4d0c0e443c": {
-      "change": "8cd4075673c38e7eb41207316aed668b2486e0ce14c623790c5d2f0dafcf61bd",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s82/mcq-08a345b951688b4d0c0e443c",
+      "change": "121df540170e7fd28683c27654defaf6f938be614043066f80e3385bb01c46ff"
     },
     "question/mcq-08a3eb4c63a260ac3e76715e": {
       "change": "e4f801be94e91bc37a54b5ac797e8a17880dd80a1f01e9e21518dc4598791315",
@@ -601338,8 +601708,8 @@
       "change": "6b2bd877335cb33ba19039763e5a3a255a2eeb0bde37d1562dc2f3d5272d4fe0"
     },
     "question/mcq-4d64a9635b7f73540456f382": {
-      "change": "e030e62cab03b8029165e91f9f25ed7a7d867f3a0d1b3941d294231caeddd02b",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s82/mcq-4d64a9635b7f73540456f382",
+      "change": "72eb15fb0fec4c76b63a25c55324654281e0764a3e3aebeb0c10eaf5afb9fd60"
     },
     "question/mcq-4d65090c76e08c93f66e2753": {
       "issue": "explanation-contrast",
@@ -603354,8 +603724,8 @@
       "change": "606a4eb5dedcafd80849ad41853a1516bdd379f7c95dedaa49dd0780caf1180d"
     },
     "question/mcq-5edf09276d366849ee179944": {
-      "issue": "closeout2212/mcq-5edf09276d366849ee179944",
-      "change": "29c0da66238ce503c658a3c09b214e69aa4d9262b8be328960c46f28f7e14297"
+      "issue": "t15-2712/s82/mcq-5edf09276d366849ee179944",
+      "change": "c81f48fe9b26999105bb66d990e2fac0c045a11d8466255ff4e587ae87d3f3f1"
     },
     "question/mcq-5ee6f14e2cfd067882a05ec6": {
       "issue": "t2-2612/s42/mcq-5ee6f14e2cfd067882a05ec6",
@@ -603922,8 +604292,8 @@
       "change": "f697cb649075332120762131dcf229e9cc7aa4e8f5f047d5ea67b94789efc87b"
     },
     "question/mcq-644ec3dbed6cc9d59591d245": {
-      "issue": "lost-facts-2612/mcq-644ec3dbed6cc9d59591d245",
-      "change": "e214667335a13c07232644be7362f91abd304250620415713f7a885caf916176"
+      "issue": "t15-2712/s82/mcq-644ec3dbed6cc9d59591d245",
+      "change": "59a0d0b7e20c3f784f44eda982a219e354dd268834f9eeddbb4d573285bd8614"
     },
     "question/mcq-644f0e046a4e607e878ab117": {
       "issue": "past-2612/st59/mcq-644f0e046a4e607e878ab117",
@@ -608414,8 +608784,8 @@
       "change": "14def1d0e8eca8d08930ba915f1b2e415f5eb83a53f09d47fc1bf9643df3fe7e"
     },
     "question/mcq-8e93e177a3ab8b595516b175": {
-      "change": "75fdc99c358c88c12837fd054f88d6bb5e6e70a215a43eba0bb1ef1cc19af694",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s82/mcq-8e93e177a3ab8b595516b175",
+      "change": "bd7a83a016bf1554f6cb2e6570ae7fe12d36607bc4ce310928e7375b7f2e54e2"
     },
     "question/mcq-8e971c538dcb5e4568a3d16a": {
       "change": "80578dcf58a1df27d4830cb8893f2610d9c148856b80914b76d57c460d701ef3",
@@ -618442,8 +618812,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ed04f987b65bb44e392ebaeb": {
-      "issue": "explanation-contrast",
-      "change": "4d7dd2e38bbe9a41411172006800e48413905f9e72461487d08faf1f12d24a20"
+      "issue": "t15-2712/s82/mcq-ed04f987b65bb44e392ebaeb",
+      "change": "f8ea778dbe6563b3fdf576d7ba84b5bcc1e3a3917381e4c01e5d36ac5751e316"
     },
     "question/mcq-ed05c356047a002a35345669": {
       "issue": "meaning-meaning-b12-mcq-ed05c356047a002a35345669",
@@ -618886,8 +619256,8 @@
       "change": "049c0a04616c26962d45dc67a5e06949c40686a47bbb02f22a1f0e8a6a6fdf39"
     },
     "question/mcq-f0b635142504fee468fc9dcc": {
-      "change": "36fca48d0813672a062fca84621d9c8db0436726f1d12d8c21b3043da9e21699",
-      "issue": "explanation-contrast"
+      "issue": "t15-2712/s82/mcq-f0b635142504fee468fc9dcc",
+      "change": "7249de2474561d7c59de55ccdda75baae0e57081e58dc6a1de5780a13a3c0d31"
     },
     "question/mcq-f0c69a890ab8404b71db0f31": {
       "issue": "approved-surplus-mcq-f0c69a890ab8404b71db0f31",
@@ -626802,8 +627172,8 @@
       "change": "009ef073643f19462aa1b69b60022bec96a79c8990c21233fa4286dbc8235ec8"
     },
     "study/82s": {
-      "issue": "summary-2612/82s",
-      "change": "7282b02c157d533defa4276dec89fb5d03ae6a6b29c83ba145dd14b1ab3b7b85"
+      "issue": "t15-2712/s82/82s",
+      "change": "14dcaebc16af320e6ce45155f7db7bc489a757414ca1d9ee0e90e15d7124e6e3"
     },
     "study/83s": {
       "issue": "t7-2712/s83/83s",
