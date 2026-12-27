@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1094",
+      "date": "2026-12-27",
+      "changes": [
+        "Diagnostics now opens with the three most asked topics you still get wrong.",
+        "Each topic there counts all your first tries of the last 7 days. First tries are also shown by time of day.",
+        "A search whose page you opened and read no longer counts as a search that led nowhere."
+      ]
+    },
+    {
       "version": "v1093",
       "date": "2026-12-27",
       "changes": [

@@ -170,7 +170,7 @@
     index.chapterOf=new Map();index.past=new Set();
     const episodes=index.episodes=new Map(),read=index.read=new Map();
     const chapters=index.byChapter=Object.create(null);
-    const topicFor=key=>chapters[key]||={before:{right:0,wrong:0},after:{right:0,wrong:0},justRead:0,open:0};
+    const topicFor=key=>chapters[key]||={first:{right:0,wrong:0},before:{right:0,wrong:0},after:{right:0,wrong:0},justRead:0,open:0};
     for(const day of index.days)for(const [at,event,key,token] of day.path||[]){
       if(event==='read'){
         const id=key.split('/')[0];
@@ -241,7 +241,7 @@
           }
           if(index.timelineSince&&at>=index.timelineSince)outcome(chapter[last?'after':'before'],e);
           const label=e[1]==='c'?'firstRight':'firstWrong';
-          answer[label]++;topic[label]++;
+          answer[label]++;topic[label]++;outcome(chapter.first,e);
           outcome(by(answer.firstByHour,hour.format(ms)),e);
         }
         if(e[6]==null)answer.unknownAnswerTime++;
@@ -413,12 +413,13 @@
     const slowest=[],questions=[],searches=new Map(),landings=[],missed={},minutes={reading:0,questions:0,around:0,offline:0};
     const reasonTimes={},disclosures={},repeat={},newest=new Map(),numbered=new Map(),interruptions=[];
     let latestSearch,link,opened;
-    let searchesToCheck=0,uncleanExits=0,recoveredAnswers=0;
+    let searchesToCheck=0,uncleanExits=0,recoveredAnswers=0,crossedRight=0;
     const detailed=HazzardDebug.includeStudyDetails;
     for(const r of recent){
       for(const [name,view]of entries(r.f))for(const [key,n]of entries(view))
         if(key==='back twice'||key.startsWith('repeat '))add(repeat,name,n);
       for(const [key,counts]of entries(r.disclosures))merge(disclosures[key]||={},counts);
+      for(const set of values(r.q))crossedRight+=set.crossRight||0;
       if(!detailed){
         uncleanExits+=r.interruptions||0;recoveredAnswers+=r.recovered||0;
         for(const box of values(r.x))searchesToCheck+=box.check??box.miss??0;
@@ -465,9 +466,15 @@
         }
       }
       if(kind==='search'){
-        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000)latestSearch.failed='searched again';
+        // A page that was opened and read answered its search.
+        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000&&!(a-latestSearch.hitAt>=10000))latestSearch.failed='searched again';
         latestSearch={key:a,at,box:b,words:c,...(first?{failed:'no exact match'}:{})};
         searches.set(a,latestSearch);
+      }
+      if(kind==='cross'&&newest.has(a)){
+        const item=newest.get(a),out=new Set(item.crossed);
+        if(c)out.add(b);else out.delete(b);
+        item.crossed=[...out];
       }
       if(kind==='result'&&searches.has(a)){
         opened=searches.get(a);opened.opened=b;opened.hitAt=at;
@@ -490,14 +497,16 @@
         if(Number(sec)<5)add(missed,'all',n);
       }
     }
-    const byTopic=entries(index.byChapter).filter(([,v])=>v.open||v.justRead||v.before.right||v.before.wrong||v.after.right||v.after.wrong)
-      .sort((a,b)=>b[1].asked-a[1].asked).map(([id,v])=>({topic:index.chapters[id]||id,...v}));
+    // Leave out empty counts, so that a row holds only what happened.
+    const held=v=>v&&typeof v==='object'?v.right||v.wrong:v;
+    const byTopic=entries(index.byChapter).filter(([,v])=>v.open||v.justRead||held(v.first)||held(v.before)||held(v.after))
+      .sort((a,b)=>b[1].asked-a[1].asked).map(([id,v])=>({topic:index.chapters[id]||id,...Object.fromEntries(entries(v).filter(([,n])=>held(n)))}));
     const papers=values(readJSON('hazzard-exam-simulation-v1')?.history).filter(r=>Date.parse(HazzardReview.day(r.at))>=windowStart)
       .map(r=>({...(detailed?{at:r.at}:{}),paper:r.sitting,answered:r.answered,right:r.correct,minutes:tenth(r.timeMs/60000)}));
     if(!detailed)papers.sort((a,b)=>String(a.paper).localeCompare(String(b.paper)));
     const extra=detailed?{interruptions,questions,searches:[...searches.values()],landings,searchesToCheck:[...searches.values()].filter(v=>v.failed).length}:
       {uncleanExits,recoveredAnswers,searchesToCheck};
-    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,...extra,numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
+    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,...extra,crossedRight,numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
       slowest:slowest.sort((a,b)=>b.ms-a.ms).slice(0,5),disclosures,papers}};
   }
   async function usageReport(full=true){
@@ -575,7 +584,8 @@
     const week=usage?.summary?.['7d'];
     const seconds=n=>n==null?'unknown':n+' s';
     const duration=n=>n<60?Math.max(1,Math.round(n))+' sec':Math.round(n/60)+' min';
-    const body=document.createElement('tbody');
+    let body=document.createElement('tbody');
+    const show=host=>{host.hidden=!body.rows.length;host.tBodies[0]?.remove();host.append(body);body=document.createElement('tbody');};
     function row(label,...items){
       const tr=body.insertRow(),th=document.createElement('th');
       th.scope='row';th.dir='auto';th.textContent=label;tr.append(th);
@@ -591,6 +601,12 @@
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
     const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
+    for(const item of usage?.lastSeven?.byTopic.filter(r=>r.open).slice(0,3)||[]){
+      const {right=0,wrong=0}=item.first||{},tries=right+wrong;
+      row(item.topic,[item.open+' still wrong · '+(item.asked||0)+' past questions',
+        ...(tries?['First tries in 7 days: '+right+' of '+tries+' right']:[]),'Last studied '+item.lastSeen.split('-').reverse().join('.')]);
+    }
+    show(table.previousElementSibling);
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
     row('Wrong twice or more, still open (all time)',result?.repeatedOpen??'Unknown');
@@ -602,24 +618,26 @@
       row('Study pattern',count+(count===1?' sitting':' sittings')+
         (typical==null?'':(count===1?' of ':', usually ')+duration(typical)));
       if(week.medianQuestionSec!=null||week.medianAfterWrongSec!=null)
-        row('Median time','Question '+seconds(week.medianQuestionSec)+' · After a miss '+seconds(week.medianAfterWrongSec));
+        row('Usual time',seconds(week.medianQuestionSec)+' on a question · '+seconds(week.medianAfterWrongSec)+' on the reason after a miss');
       const m=usage.lastSeven.minutes;
       if(m.reading||m.questions||m.around)row('Recorded minutes',m.reading+' reading · '+m.questions+' questions · '+m.around+' elsewhere');
       row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
-      row('Searches to check',usage.lastSeven.searchesToCheck);
+      if(usage.lastSeven.crossedRight>0)row('Crossed out the right answer',usage.lastSeven.crossedRight);
+      row('Searches that led nowhere',usage.lastSeven.searchesToCheck);
       const again=entries(usage.lastSeven.repeatedTapsOrBack)[0];
       if(again)row('Repeated taps or Back',again[0]+' · '+again[1]);
     }
     if(usage?.recordedSince)row('Recording began',usage.recordedSince.split('-').reverse().join('.'));
     if(result?.firstByHour){
-      const hours=entries(result.firstByHour).sort(([a],[b])=>+a-+b);
-      if(hours.length)row('First tries by hour',hours.map(([h,x])=>h+':00 · '+x.right+'/'+(x.right+x.wrong)));
+      const parts=['Night','Morning','Afternoon','Evening'].map(name=>({name,right:0,tries:0}));
+      for(const [hour,x]of entries(result.firstByHour)){
+        const part=parts[Math.floor(Number(hour)/6)];
+        part.right+=x.right;part.tries+=x.right+x.wrong;
+      }
+      const used=parts.filter(p=>p.tries);
+      if(used.length)row('First tries by time of day',used.map(p=>p.name+' · '+p.right+' of '+p.tries+' right'));
     }
-    if(result?.justRead)row('Past questions just read',result.justRead+' first tries shown separately');
-    for(const item of usage?.lastSeven?.byTopic.filter(r=>r.open).slice(0,3)||[]){
-      const right=item.before.right+item.after.right,attempted=right+item.before.wrong+item.after.wrong;
-      row(item.topic,(attempted?right+'/'+attempted+' right first try · ':'')+item.open+' still wrong · '+item.asked+' past questions · last '+item.lastSeen.split('-').reverse().join('.'));
-    }
+    if(result?.justRead)row('Past questions just read',result.justRead+(result.justRead===1?' first try':' first tries')+', not counted above');
     if(studied.length){
       const header=body.insertRow();
       for(const title of ['Chapter','Min','Questions','Marks']){
@@ -628,7 +646,7 @@
       }
       for(const [name,time,answers,marks] of studied.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
     }
-    table.tBodies[0]?.remove();table.append(body);
+    show(table);
   }
   HazzardDebug.exportReport=async()=>{
     const [report,usage]=await Promise.all([capture(),usageReport()]);
@@ -642,10 +660,11 @@
       <dialog id="clearDebugLog" aria-labelledby="clearDebugQuestion"><p id="clearDebugQuestion">What do you want to clear? Your notebook is kept.</p>
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
+      <table hidden><caption>Still wrong, most asked first</caption></table>
       <table><caption>Last 7 days</caption></table>
       <p>Backup → Save file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order.</p>
       <p role="status"></p>`);
-    const table=section.querySelector('table'),dialog=section.querySelector('dialog');
+    const table=section.querySelector('table:last-of-type'),dialog=section.querySelector('dialog');
     const status=section.querySelector('[role=status]');
     const summary=document.createElement('p');summary.className='meta';
     status.before(summary);
