@@ -26826,18 +26826,6 @@
       "firstSix": "Hence tapering off these medications or",
       "sha256": "b66b48e8177e6b344c7a6b1295161d6ea4954b5a4f28e14cc441a3268c7dcded"
     },
-    "question/mcq-0e047bf953f0e6f426a35fb0/trap@c145ac65fc890f2e202fb6971ca0ab61df3886bb189586568a51aaae0075ea27": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "Well-recognized precipitating factors for RBD symptoms",
-      "sha256": "3b993585ce2047c3a431746f54e116465608097ac45e300fa4211b386bf8e235"
-    },
-    "question/mcq-0e047bf953f0e6f426a35fb0/trap@c25ce7655fdcee7e1d24f78ff544c2ebfedcb847aa35099826f62120c0cedd4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "If falling out of bed has",
-      "sha256": "2742388d63c4268248f22bd13d0341369d9488484f97d4b75978b76bf8c4b3dd"
-    },
     "question/mcq-0e0f6104914f1574748f70fe/current-practice@88b4297b3c77d1b8df1262249750cab65d5c8f639bd289e7620191e0e5af7d15": {
       "firstSix": "2026 ESC Guidelines for the management",
       "locator": "PDF p. 1",
@@ -27952,18 +27940,6 @@
       "locator": "p. 2312",
       "firstSix": "The JVP may be elevated in",
       "sha256": "be256b834f0059fcdf19757fddd38e7718ab89f4b9bb9212edc94e02a4fa2d47"
-    },
-    "question/mcq-0ef836834364188309e0fd07/opening@3531e03dd88867bf6a56291acee1c7ef8cc2ec8e64bba0c40f2d2cae7461f20d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 649",
-      "firstSix": "Many patients who have Cheyne-Stokes respiration",
-      "sha256": "9d4b196efdc71fea02abfb9aeefe9376706421a9df15836681aeed0c79dee1ca"
-    },
-    "question/mcq-0ef836834364188309e0fd07/opening@824787ef2829cbf585328f6f2cc1ff07272345588092f437d2cde9134831b3db": {
-      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "Treatment with adaptive servo-ventilation in patients",
-      "sha256": "7a7b0029c19ce665c552f834d6f9f1bbd87b3089839be86139a22ee7b1fb5a0d"
     },
     "question/mcq-0ef836834364188309e0fd07/option/0@74b02b1a1187b8d71f9d6d9d25dff489c61e18093cb9a5859b19a33237d7b129": {
       "source": "guidelines/PubMed-26323938-Cowie-2015-SERVE-HF-ASV-central-sleep-apnea-heart-failure-abstract.txt",
@@ -92236,18 +92212,6 @@
       "firstSix": "Once an AD patient is medically",
       "sha256": "bd3ca330f82dec0ea6c3f7a1c31f9e2f46ce2194ec85a33cf42ff42b16fcc14c"
     },
-    "question/mcq-476829026c423ba8077e589d/opening@1c571f4292b6f7929fe919c66969134ee323ef6e4630656cc09722bd5bce2e9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Trazodone 25 50 25 150 Reportedly",
-      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3"
-    },
-    "question/mcq-476829026c423ba8077e589d/opening@9c8936412c0b3e810e2d1e2548134cbef726e9fab9546e652735c3a685abd740": {
-      "source": "guidelines/PMC5263087-AASM-2017-insomnia-pharmacologic-guideline-Sateia-fulltext.html",
-      "locator": "section: Trazodone for the Treatment of Chronic Insomnia",
-      "firstSix": "Recommendation 9 We suggest that clinicians",
-      "sha256": "9a7281d85797be18a8aa93824b27a5b32dccc55348316547154dd13df3f14dbc"
-    },
     "question/mcq-476829026c423ba8077e589d/option/0@c4928323a0af8b38c710f81f0fef1d0d1838b8cbae4fce33525c77c57c47fc0b": {
       "source": "Hazzard 8e",
       "locator": "p. 660",
@@ -97782,18 +97746,6 @@
       "firstSix": "Persons who have hearing loss of",
       "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
     },
-    "question/mcq-4c92bbd3cca86626e195a256/opening@05d20b877bd8d23fc8753038407680a047ef61669bdc5c6416deb8bc6d471e1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "Avoiding benzodiazepines is generally preferable in",
-      "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
-    },
-    "question/mcq-4c92bbd3cca86626e195a256/opening@3eb5dc82e54a8c93e7f84dbcb05b1fa35e3f44183a6ec68599ff64b8ab559527": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "Because RBD occurs during REM sleep",
-      "sha256": "0ab5078363ca3db94e3f009f93dc450263a1be668c2c2a32894caa05cb935795"
-    },
     "question/mcq-4c92bbd3cca86626e195a256/option/0@a0bb819bbffbfcefa06cea3d93cf68831fe5be09db38e2666b109226c951c090": {
       "source": "Hazzard 8e",
       "locator": "p. 655",
@@ -97829,30 +97781,6 @@
       "locator": "p. 655",
       "firstSix": "One aspect of these NREM parasomnias",
       "sha256": "3a7ba1c761154b6c5672f3b96ecd807a5fef2117182e659e1bc96cc8837f255e"
-    },
-    "question/mcq-4c92bbd3cca86626e195a256/option/3@78fe0176d54381f83d03273f0af6fbf6c0859d4ba2690e843d2d6d9422f42955": {
-      "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
-      "locator": "section: Zopiclone",
-      "firstSix": "128 Patient assessment Due to its",
-      "sha256": "3f521a3335cbce6adc686031900a86588ebe093c3c4ca6d9060a5e7f1778912f"
-    },
-    "question/mcq-4c92bbd3cca86626e195a256/option/3@8f31d17265137f9c75bb203796652be885ba5232b3308646470631619e65b2bb": {
-      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Z-drugs zolpidem zopiclone zaleplon for insomnia",
-      "sha256": "12e7e1733f5d109d5eed7db4b6f905db83a8e1d920f41ff8d25210beb039623b"
-    },
-    "question/mcq-4c92bbd3cca86626e195a256/trap@6b86319c52473ca0af78161ba6a2da917a7b850897e7ecb7243f7180ada020f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "However in RBD there is REM",
-      "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da"
-    },
-    "question/mcq-4c92bbd3cca86626e195a256/trap@ffda51ad8d0ea8ec5d2a125bd288616d8faaca429792cd064a4c108c1ce4d6b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "However in RBD there is REM",
-      "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da"
     },
     "question/mcq-4c9402d900c63d16aafb3641/opening@4b7516ae8c1736ce555198bb6a4e2929c1ce5cf9fc0d10920f041f1c6f063bff": {
       "source": "Hazzard 8e",
@@ -129926,12 +129854,6 @@
       "firstSix": "Most likely this is due to",
       "sha256": "5914b45f778f7891fb8a8e0032abf6e3ea0b9674877cab00f97f766889c4a0c0"
     },
-    "question/mcq-67281ad28b8b20a5cc1bcee0/option/2@571ce44697fc0a0ff9d4e0f046908a4293622c5a7da4904d768b1a55dc8e1b70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 646",
-      "firstSix": "TABLE 44-1 POTENTIAL AGE-DEPENDENT RISK FACTORS",
-      "sha256": "bccc6e8bb6774b00028aca59c8198c7a7d899f91458c5f6f744982236aad9b4f"
-    },
     "question/mcq-67281ad28b8b20a5cc1bcee0/option/3@80afda930383ac8696f00314b079b90a6e667d669a884e911604366f33458d34": {
       "source": "Hazzard 8e",
       "locator": "p. 646",
@@ -140826,18 +140748,6 @@
       "locator": "p. 663",
       "sha256": "deac03878344c220bbd9f3d2378f803c9ef2ae6000be1ef3b9bcffce3553df45",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-7049069651d5b4f5ebce9c85/option/3@df471b2ab2c437022c812faa3545e7ec3408867c26d2e25bc6209c50416e4411": {
-      "firstSix": "Guidelines only recommend these medications for",
-      "locator": "p. 659",
-      "sha256": "d8735f4a99f9d217749e2389b981f857108c5f9ce97f3c017d3d33ac813c4b1e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7049069651d5b4f5ebce9c85/trap@dfdf1311a4d57430b368a5f07bda18a8f71931f96029d4a97340fb7e6f4c1037": {
-      "source": "Hazzard 8e",
-      "locator": "p. 659",
-      "firstSix": "Concerns remain regarding the risks of",
-      "sha256": "fd7f05b30e072d003ecb6516e5aae5883b66f0ef7e4af1ef5237e3ea24550d16"
     },
     "question/mcq-704a1bc1d1352115cfd1c494/opening@283e69be33fed9080a32a5d8a1de2fefc27d64bfa21dae3b3f946f73b474057d": {
       "source": "Hazzard 8e",
@@ -157085,18 +156995,6 @@
       "firstSix": "Low-dose opiates including methadone can be",
       "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
     },
-    "question/mcq-7d49ade42676d681f447d1c1/option/0@368d00572daa7ab5997e3a8df9fcd320ef2ed791440beec8cde45333c0c67705": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "The risk of augmentation is higher",
-      "sha256": "bac8b77a89167300c1b75df7481c5251df5f3a40d0951aa272c17a8ea94f56cf"
-    },
-    "question/mcq-7d49ade42676d681f447d1c1/option/0@d2ed5938d86c87c552d50a08bbc377c8c9e569f000d9c6ff48a17f25f2f5cac1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "The long-established treatment of choice has",
-      "sha256": "8ff9f456e5a66f1cb8a201b7ac72f5f9650e405c55d22db0ee5345a1824c255d"
-    },
     "question/mcq-7d49ade42676d681f447d1c1/option/1@055204363c7b8677a4aa77516cc46b072c17d99e7f6593888174ce5bb3a7b42f": {
       "source": "Hazzard 8e",
       "locator": "p. 652",
@@ -157108,12 +157006,6 @@
       "locator": "p. 652",
       "firstSix": "Recently more of a role has",
       "sha256": "020950e16934c9bdba5fe20f67274579d8c21dd4f8a121d3e1971b0e7edbc655"
-    },
-    "question/mcq-7d49ade42676d681f447d1c1/option/2@c96c0b5b9a683269f362e3db829d7db1c1b2d9519cffcfcce5928e8e2c478cae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Low-dose opiates including methadone can be",
-      "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
     },
     "question/mcq-7d49ade42676d681f447d1c1/option/2@eda467140001dc47027e25d96445e4bd926a02fd8e6107ac0faeb45ec14ab468": {
       "source": "Hazzard 8e",
@@ -182502,12 +182394,6 @@
       "firstSix": "Older adults taking daily benzodiazepines for",
       "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d"
     },
-    "question/mcq-940e1a2218bb564522f838ea/option/0@90a06913d6fa70e26dbb05cdf16005c93b082e66e017b5698be7c53eb06a75d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 659",
-      "firstSix": "The side effects associated with this",
-      "sha256": "9d735aa5e5464f42a99424945bcf7e6e1872ec40d46b2bdbcadea52a270e4322"
-    },
     "question/mcq-940e1a2218bb564522f838ea/option/1@f6d63c4a3322ca0344e5ec71e9a1d26f3da450ca62eaf21465553a4abe059472": {
       "source": "Hazzard 8e",
       "locator": "p. 660",
@@ -188234,12 +188120,6 @@
       "locator": "p. 649",
       "firstSix": "Many patients who have Cheyne-Stokes respiration",
       "sha256": "9d4b196efdc71fea02abfb9aeefe9376706421a9df15836681aeed0c79dee1ca"
-    },
-    "question/mcq-9853121ad146bcdb877b2b19/option/2@03b6b5eb6c9798f7a0d1145f83db60bddb037121461ff9e092e36d43ff87b56e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 649",
-      "firstSix": "However many patients require more advanced",
-      "sha256": "d16b742bee57c7e46a588d098aacd998e2d599b3bdfe4239987aebde82d775b4"
     },
     "question/mcq-9853121ad146bcdb877b2b19/option/3@75850e19e45c4951e0fdebf90e3ef09913958bf87d240cc5fb9bfbdd32a8c25c": {
       "source": "Hazzard 8e",
@@ -217168,24 +217048,6 @@
       "firstSix": "The muscle biopsy specimens from patients",
       "sha256": "22f1524a3edaed850823b69ec2b49f26e7879afe9d9bb701ee02f1713ef7294c"
     },
-    "question/mcq-b279e83e228404a30ed965fe/current-practice@2d7efce2adbec314e69e5d89b16813c6cb37499002718a110b869d9cd09b4a32": {
-      "firstSix": "The long-established treatment of choice has",
-      "locator": "p. 652",
-      "sha256": "8ff9f456e5a66f1cb8a201b7ac72f5f9650e405c55d22db0ee5345a1824c255d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b279e83e228404a30ed965fe/current-practice@6f6981216a7f2b6bd97059acb8fca2b16eb7eb95ab74fe167fcd3b9d1f10e441": {
-      "firstSix": "2025 American Academy of Sleep Medicine",
-      "locator": "section: Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline",
-      "sha256": "0f64f4a205a54661864d370a925461739f884c7783766a06a8d737d0f71d5925",
-      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html"
-    },
-    "question/mcq-b279e83e228404a30ed965fe/current-practice@e4f459910a415ca7c7c03c3f57d7f7fb2e12cf9e2c33bda5fb9178fbdb5bd5db": {
-      "firstSix": "37 Thus in balancing the risks",
-      "locator": "section: DISCUSSION",
-      "sha256": "5ac779887e4e154a4efc14fcc4fee23bf02592eb828057f76bf3adc560c160b1",
-      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html"
-    },
     "question/mcq-b279e83e228404a30ed965fe/opening@066aaf4889bf9a1dfe02d7e9ec741bbf72d9d39a64767a151a65f580f5b446b9": {
       "source": "Hazzard 8e",
       "locator": "p. 653",
@@ -217215,18 +217077,6 @@
       "locator": "p. 653",
       "firstSix": "A recent randomized controlled trial showed",
       "sha256": "b1f75d4e4404e09d9b6b77fb048c5922cb0b58c4e0430d9e86ea7eb62fabe1a6"
-    },
-    "question/mcq-b279e83e228404a30ed965fe/trap@16b903d4cb576ac70322270558a24a208c355bfcb833a5c6641ef5cb0c774468": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Carbidopalevodopa can be used in patients",
-      "sha256": "a411836586fec496bce705984a925870d390b507afa41c022a88dd08f73d6747"
-    },
-    "question/mcq-b279e83e228404a30ed965fe/trap@28f4802d227fa74a4b2ea429460240abb39d5f82194554186c6350f744cb01e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Low-dose opiates including methadone can be",
-      "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
     },
     "question/mcq-b27e1c8449cf380966edd7c3/opening@7b81e46df62e905dfbd09546a6810c99d71b028ba30505a7169edc301bb882cc": {
       "source": "Harrison 22e",
@@ -223451,18 +223301,6 @@
       "firstSix": "Organ System Therapeutic Category Drug s",
       "sha256": "4fc2daaec6d6293126b19ec4ae48f9e92aa8965b6a38a2b92a5daa1ae1cd30d1"
     },
-    "question/mcq-b7bab775e701c6dacdbdbbcc/trap@bd11274232f2195d69d491db9a6c5603be4144ddd1b24dfffea7afadf19809d7": {
-      "source": "exam-cited/Medications - Beers Criteria 2019 (old, replaced by 2023).pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Organ System Therapeutic Category Drug s",
-      "sha256": "4fc2daaec6d6293126b19ec4ae48f9e92aa8965b6a38a2b92a5daa1ae1cd30d1"
-    },
-    "question/mcq-b7bab775e701c6dacdbdbbcc/trap@d78795ef55f880d3c04e1f998e8c04ba7188839b0b79a97d60f8872817d2d9e4": {
-      "source": "exam-cited/Medications - Beers Criteria 2019 (old, replaced by 2023).pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Organ System Therapeutic Category Drug s",
-      "sha256": "4fc2daaec6d6293126b19ec4ae48f9e92aa8965b6a38a2b92a5daa1ae1cd30d1"
-    },
     "question/mcq-b7c3c720cd165e10e29dc5aa/opening@fadf97aae968f378f9c8c4b5183ccddfec60489a7847c9796765891feebb4119": {
       "source": "Hazzard 8e",
       "locator": "p. 1596",
@@ -229460,12 +229298,6 @@
       "locator": "p. 649",
       "firstSix": "Management The first-line treatment for SDB",
       "sha256": "27a36f934b984a84045bf3df771add5caebbc13a272e758830ed2d1975dbe02f"
-    },
-    "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/0@6cf6fc55430741b6022140d33a3d47a99c805dd73c3e43bd5d564b2bde637b25": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "SDB can be diagnosed when the",
-      "sha256": "2d687b15504e93790efc10349c519f8e6946d586d67fcc65f004e8df252efbb9"
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/1@4faa16abce8d125f9c6fb8c30d6521380fa264b8f40553a4e1b98fe726f582a8": {
       "source": "Hazzard 8e",
@@ -281118,18 +280950,6 @@
       "firstSix": "Insomnia is categorized as chronic if",
       "sha256": "77cb156f7dc0cc9787168cc5e4cdb86ba2a6600cd08efa4c1f4cade183fb5f04"
     },
-    "question/mcq-eaf42bce966a048033565886/trap@a4705acc980b26471456ee7c14f7e0c3965aae30682a5610c864c02429baf213": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "However an ability to sleep when",
-      "sha256": "6480b9f60186baa4bf831e301bb2ddd322bcc49e604672a2f806ac9816a40db2"
-    },
-    "question/mcq-eaf42bce966a048033565886/trap@cbb7af66df5e6d82d9cd261f1eebf3e24aa7fdbc5b0e65d7a135e33a86801ef3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "However an ability to sleep when",
-      "sha256": "6480b9f60186baa4bf831e301bb2ddd322bcc49e604672a2f806ac9816a40db2"
-    },
     "question/mcq-eaf6ac4872ab5d076eb3fd29/opening@a0a059e21807c5e0bbc310cb345c1667601877b3f67e38228996bf8cd36b36a4": {
       "source": "Hazzard 8e",
       "locator": "p. 808",
@@ -286010,35 +285830,11 @@
       "firstSix": "Epidemiology RBD is a male-predominant syndrome",
       "sha256": "f89dbfd52b272b2bbf13cdcf7551561fc86d4df246a3ae3783545a0d9d1e32b2"
     },
-    "question/mcq-eebcff8ec2efad1443c4bb06/option/0@e4aee501ac03e447705702c2676903b95a4a433448399dc7f0aa4a4f491f6b31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "Epidemiology RBD is a male-predominant syndrome",
-      "sha256": "f89dbfd52b272b2bbf13cdcf7551561fc86d4df246a3ae3783545a0d9d1e32b2"
-    },
-    "question/mcq-eebcff8ec2efad1443c4bb06/option/1@4a3d6814f898beb3d0de0c6f1c911405b06c118439f7e8b067fb30482baa7157": {
-      "source": "Hazzard 8e",
-      "locator": "p. 646",
-      "firstSix": "The paradigmatic patient with SDB is",
-      "sha256": "f49d3863939e57a4ec8eb2db7d90d31077ec7a00b91f44c6f92acb660d0dbe75"
-    },
-    "question/mcq-eebcff8ec2efad1443c4bb06/option/1@b7a52c316c004aced7cc35c05ec31fa989839b3dbbc25c01b226b74a7ba8632a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "SDB can cause RBD-like symptoms which",
-      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
-    },
     "question/mcq-eebcff8ec2efad1443c4bb06/option/2@699a8a2257d0033b8af644761b691ecf7b879f9b3d0de94b995bebcabd7436df": {
       "source": "Hazzard 8e",
       "locator": "p. 654",
       "firstSix": "The α-synuclein protein aggregates can be",
       "sha256": "9d52e870fa2a30814e0a6c79165c5ecb0f6212b06e1618d41b92ae3763a11389"
-    },
-    "question/mcq-eebcff8ec2efad1443c4bb06/option/2@b0dc1b912d5e9f057a1f8d778bf135d17a0c69d9fc683ba35d80e9f43f9e00c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "Up to 90 of patients who",
-      "sha256": "7ff7f9243083599eef03634c53eaed4aa4b51a7df4cc8d425260fad96a6127d7"
     },
     "question/mcq-eebcff8ec2efad1443c4bb06/option/2@b58ed796da95130766b4da833e9dd27a26bee7b7abb24d1c374b3e67f730fe93": {
       "source": "Hazzard 8e",
@@ -286057,18 +285853,6 @@
       "locator": "p. 654",
       "firstSix": "However in RBD there is REM",
       "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da"
-    },
-    "question/mcq-eebcff8ec2efad1443c4bb06/trap@aa2d9d750dea53c5976b7f8e0c2c32941071d836b48f53c4e715503b7aaf7002": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "SDB can cause RBD-like symptoms which",
-      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
-    },
-    "question/mcq-eebcff8ec2efad1443c4bb06/trap@f29780e23c0865f66ff7af6d6d4784017d5ca2b76a78aa3ba307abc2ac6fa982": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "SDB can cause RBD-like symptoms which",
-      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
     },
     "question/mcq-eec1bed6f3ff84098e32d95e/opening@55905d2a66f3db7b73402cb951dedc1c6cc5484f46e2e5e43e555d3b9cf00810": {
       "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
@@ -520243,23 +520027,11 @@
       "firstSix": "An AHI greater than 30 is",
       "sha256": "9371a0f3dbee83dcd98b0b58d04c3b0ea63dce1c729f797f3258e8e36e8beef8"
     },
-    "study/44s/row/9d77eb363394eebf41f6@e523cfb93db39161d7d9f2d4ae921a8913b9dc3f5390d6a1bc916bf6646b04c8": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Atrial fibrillation heart failure low Dosage",
-      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
-    },
     "study/44s/sentence/96c8fb42c45ce655a4f9@96c8fb42c45ce655a4f96fc4ac73a1915863ff5a6980cc02c805de492d2705c5": {
       "source": "Hazzard 8e",
       "locator": "p. 657",
       "firstSix": "Wrist actigraphy a device with an",
       "sha256": "e46641bb6ac8bab78b161d2851af805238bf8fb75909d4bf51a6c1a671f83b0e"
-    },
-    "study/44s/row/4317b7f6dd47cc0a43a4@8a53c5bd16c59636d9e2ebd2ea82f72ca66501621de4e9ce1f4e42d936100f94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "If the patient cannot fall asleep",
-      "sha256": "4775024ff4346126b873c11502114fc9d64672b2e29063b999f5bb7447d5e4a0"
     },
     "study/44s/sentence/0b6e6114cf0fa7e8c2cc@0b6e6114cf0fa7e8c2cc28d4d2db10188ab31c5cfaae49fa54d47a21571b75c4": {
       "source": "guidelines/FDA-label-Ambien-CR-zolpidem-2025-openFDA.json",
@@ -520272,34 +520044,6 @@
       "locator": "p. 644",
       "firstSix": "Many experts believe that the age-related",
       "sha256": "9d6831807ca78ab079c4c7566a86230f7ffed40a5130b3fa23b6204f9dfcb5a2"
-    },
-    "study/44s/row/8ad02a9adacbc5b14b10@8ad02a9adacbc5b14b103f777277032b05fd2520b1f2ba2b9389cb5d4945a68b": {
-      "source": "Harrison 22e",
-      "locator": "p. 215",
-      "firstSix": "Alcohol consumed just before bed can",
-      "sha256": "61d848bf89f84caa011a38337f4f4b864bc07938561e3d5139dea15db4de7658",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 661",
-          "firstSix": "Many patients may use alcohol to",
-          "sha256": "ea10867c9d5e1c43c5d623398f1c2ad0ea95f1444c257c063ae2f75eb7dbac02"
-        }
-      ]
-    },
-    "study/44s/row/37967a04a2e7aa0b5443@37967a04a2e7aa0b54439ffea0f49c25d173b98ed72cb536ddc5ee83007de12e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 658",
-      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
-      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 658",
-          "firstSix": "If stimulating medications eg caffeine sympathomimetics",
-          "sha256": "57ef13f4874dfff8172a47c5312b618b75b397826669115123c944cbea388fcb"
-        }
-      ]
     },
     "study/44s/sentence/2d6d5dfca10e81070b07@2d6d5dfca10e81070b07cbfe6768a24489193b6bf06216d45dada83c71d74719": {
       "source": "Hazzard 8e",
@@ -520334,26 +520078,6 @@
       "locator": "p. 663",
       "firstSix": "Limit naps to 1 hour once",
       "sha256": "ae69965589b4770246e849ffad1d253b38d4c9740bdfd7c55475c24d699325cc"
-    },
-    "study/44s/row/79db1cefc3eb40a11a37@3eb21f77bc8bfe6eba8af9f0d0f3901f8a6d14628f2f55b3438ec2b0502505b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Lyrica 600 1200 mg 100 1800",
-      "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "These agents may be particularly useful",
-          "sha256": "a1b45cf72f76c94909559e277ae7d5d015b697d05fb117ae418835fe3c928fa7"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "Recent guidelines on RLS therapy have",
-          "sha256": "ec899b9ba269404589a8f96ef62562d4edad61e37584a1072ece925f96698b96"
-        }
-      ]
     },
     "study/44s/sentence/fb81ed7d0573e851b53c@fb81ed7d0573e851b53cccba726755013e7b27bda2b716f6e2c398cbb85fbe6f": {
       "source": "Hazzard 8e",
@@ -520401,51 +520125,11 @@
       "firstSix": "Also REM instability such as mild",
       "sha256": "fafe15ec2a1ac619125d03680b45713274d6145899b348d1f9298a674e61e6b4"
     },
-    "study/44s/row/ec036a68c75dabd486f5@a559f8ba4f8cb3cf96c72b06ee2b82379816d738d844a2cdadd57e14c3bf844f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "Upper airway surgery for OSA is",
-      "sha256": "439ca906e6902dcab49ca9c27ba4fd2e7b02deb2bff7a757cbe6841c6ec28ce7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 650",
-          "firstSix": "The most common technique is the",
-          "sha256": "ed574822c377be2783ebf10c23d9901469c1730cb16d1e9cda6d3c0fc22fde7f"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 650",
-          "firstSix": "In this approach both the maxilla",
-          "sha256": "c8d36a4ff9960a7d7025880cead4718a4411fd3b2739de458cd6d7836232edb7"
-        }
-      ]
-    },
-    "study/44s/row/a2930c8595f017f0f117@6b20d8c0134029727cfd948af56a5938b08826f7557d972df941d9732f70a768": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "When sleep efficiency has reached 80",
-      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
-    },
     "study/44s/row/87107d980b97353c18bc@c4e52a1128b7c4fa03a4b4b1bc4fb52731658a5b491e97271548b7ddf4ce9974": {
       "source": "Hazzard 8e",
       "locator": "p. 648",
       "firstSix": "However these devices are not validated",
       "sha256": "4d3cbde5e25eb50d818dd9139f6b95bf15c06d7a75ba9bc82f0fc01539a4423d"
-    },
-    "study/44s/row/f6502a4a8d252694dffe@7861510bfff8dd7bce8b14d8868186ee74c48c704afefa3d90f674f2b440c671": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Estimates of augmentation on the long-acting",
-      "sha256": "0894408121987ebff4a138ad556f7ac3cd52bb099609f0110ebe15f1974a88ae",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "The risk of augmentation is higher",
-          "sha256": "bac8b77a89167300c1b75df7481c5251df5f3a40d0951aa272c17a8ea94f56cf"
-        }
-      ]
     },
     "study/44s/sentence/91829745f3a6d2a407a7@91829745f3a6d2a407a7369881a6d667b5c81906562611a7d6acbe5c9ba34fd0": {
       "source": "Hazzard 8e",
@@ -520464,20 +520148,6 @@
           "locator": "p. 650",
           "firstSix": "Other behavioral changes that the patients",
           "sha256": "28a9cbbafe607b6ec3119e151372924bcd8ea94b634ff88b12e33a53104862a5"
-        }
-      ]
-    },
-    "study/44s/row/494baa699218c702523d@2796fceb2b1d4ac8e8ae88a4c0a95d100cf9f5671e10230b34762684f52b2c0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "Avoid caffeine alcohol and cigarettes after",
-      "sha256": "f7222d6d27d3f3f0fa2c06978c8a6108f9f04f4ff78e45fc8f066583aee4d199",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 661",
-          "firstSix": "Patients should be educated about behaviors",
-          "sha256": "cc091e2ea4e4f00672f3a398ed4b160e2c11838f09374a2809c12e4f9c15f61f"
         }
       ]
     },
@@ -520546,20 +520216,6 @@
       "locator": "p. 659",
       "firstSix": "Benzodiazepines do decrease the time to",
       "sha256": "33200af93fc62615cb5a1dad78c0fa4b8632d65d8c2bfdb725914bb41e793bc8"
-    },
-    "study/44s/row/2248cbe6d78773144820@803b8b61799a96dc42046b072f286f56d3fb3b2f3b5c5e17fd082e619f3db4e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Benzodiazepines have a long history of",
-      "sha256": "73debf100abddf8738ef658b08cba65f45a15242bc21a69be09e21eca595da67",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "Lyrica 600 1200 mg 100 1800",
-          "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1"
-        }
-      ]
     },
     "study/44s/row/74fefb2e31e389a7865d@74fefb2e31e389a7865da392a0b9f3833de984b3f525a0f6939081ce40e1fc5f": {
       "source": "Harrison 22e",
@@ -520655,37 +520311,11 @@
         }
       ]
     },
-    "study/44s/row/dd5f2515680fa9ce3a14@b460feaabcc1a39bdf4d282e02d8c45b4dbf57bd6ff9d87df5154134eb2d75fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "DORAs are metabolized by the CYP3A",
-      "sha256": "84f54237babc70936760659cbbf74f13936a1fd7b83efbce0fc4c5b3404a136d"
-    },
     "study/44s/sentence/0fb2c38f0764c6a7b1e9@0fb2c38f0764c6a7b1e96ea4ddc9edb8a2ff3d58430e387cc884aab7713d671e": {
       "source": "Hazzard 8e",
       "locator": "p. 653",
       "firstSix": "These include sleep deprivation caffeine and",
       "sha256": "26b146f3bae5faaebd49f1c53d5fe4bc75d93de94c6121681b0228f0879fd5b3"
-    },
-    "study/44s/row/e56b3ccc5f51f1241f1f@e56b3ccc5f51f1241f1fbe1e17d6a25349eff5375d0ba048d531ec1ada129040": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Ramelteon 8 8 1.5 2.6 in",
-      "sha256": "aef47d5ad0f2217af38a0c4a98b62d688a68cfd708e0bbae255c06343d6703b6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 660",
-          "firstSix": "Ramelteon does not seem to be",
-          "sha256": "2f4e23f4c5d34f6baee2e6a6fa81fd1eef63b74c13c7dec0fca4635dcdeeb751"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 659",
-          "firstSix": "Ramelteon has been shown to reduce",
-          "sha256": "6c3b9a2e31d1b16008b9d8100bd9957827d21b130f337d586ac1a48eb9ce942c"
-        }
-      ]
     },
     "study/44s/sentence/a1ecbc527d9c0c41b56f@a1ecbc527d9c0c41b56f19b5bffcff4c48fd0267661a9d53cbb0dc59d17f629d": {
       "source": "Hazzard 8e",
@@ -520767,46 +520397,6 @@
         }
       ]
     },
-    "study/44s/row/5619ebfd7e6276b94051@0927568c846acccffbce2c47a736897a5a0fea52dc3a59a95913cd5e6d4eb1e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Evening light exposure may be useful",
-      "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 656",
-          "firstSix": "Advanced sleep-wake phase disorder is an",
-          "sha256": "1f1534388d37f2ab76e2e67a3b71b6961f98098ecf7e9c1f4f7fbfa15e34a390"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 657",
-          "firstSix": "Advanced age appears to be a",
-          "sha256": "4afe1bda525e0ded8f8ac7bbd0d7b32753382ceaffb01cc2bcef203310e617e8"
-        }
-      ]
-    },
-    "study/44s/row/d03425abdb55d82ad559@8a69ece8e9b7a9c670867b1a4224eb7dedce3becc2674f99f206546677e3aec0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 656",
-      "firstSix": "Delayed sleep-wake phase disorder is a",
-      "sha256": "3a7016ee8b6b618ab2104b0bc5b565a934fbd91b5ccc170189372a2560c95866",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 657",
-          "firstSix": "Epidemiology Delayed sleep-wake phase disorder is",
-          "sha256": "65b9b9ab97fb1b99e5b314adade9252c2b71a13c314e45bc11c2f74cce0cdfe6"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "Evening light exposure may be useful",
-          "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae"
-        }
-      ]
-    },
     "study/44s/sentence/3b785f78d1e286f7c5aa@3b785f78d1e286f7c5aa60254581f30e7287e5cce12bc9aeae75943614f28548": {
       "source": "Hazzard 8e",
       "locator": "p. 659",
@@ -520818,12 +520408,6 @@
       "locator": "p. 655",
       "firstSix": "The patient should consider sleeping separately",
       "sha256": "d2f0a219fd2546f4f598f2f22508cdb5157f98d63c3a32a7cd2d34345a1d7135"
-    },
-    "study/44s/sentence/5361ff5027a829f8fd32@5361ff5027a829f8fd32cda069722786452da95b8dc4cc9cf46fd946c41ead1f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "Insomnia is categorized as chronic if",
-      "sha256": "77cb156f7dc0cc9787168cc5e4cdb86ba2a6600cd08efa4c1f4cade183fb5f04"
     },
     "study/44s/sentence/9de25d17a51a91972430@9de25d17a51a919724308fe2a760e6f77c1bbf614c0d10461cba8f26db90a6c0": {
       "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
@@ -520890,120 +520474,6 @@
       "locator": "section: OSA: a treatable comorbidity, not a proven AD-prevention intervention",
       "firstSix": "MCI may permit patient-led use with",
       "sha256": "9dc3b92eed2f77a10873eaef84b9719058024c3da8d1a64899cbb7aa3414bf35"
-    },
-    "study/44s/row/efe46b426aaca3426786@dbb5af16f03f99f07f7faf2edaf34a7721fe63a7d278ac330775fd3996657041": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Trazodone 25 50 25 150 Reportedly",
-      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3"
-    },
-    "study/44s/row/1af9f2e2c7e1d48634f5@5612b48fe5e44c3e53943d2676ce09e5da89999be3beb625c283c63b3b8b1f51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "older adults 13 34 in younger",
-      "sha256": "8733da3feeaa013aac1e73737e44e1aa52330771a720511735b3d5cce523c111",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 660",
-          "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
-          "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
-        }
-      ]
-    },
-    "study/44s/sentence/4f4f1147ccb4f18a2497@4f4f1147ccb4f18a249761e59e37ff33bcb27baa4bbf8e513b40414d32892aee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Other important side effects of dopamine",
-      "sha256": "3ed9856c85b96e771f17c93b309ecc40c0ada15720829491d2ea6bcc3c240850",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "Behavioral disinhibition is a potentially dangerous",
-          "sha256": "7ef7fe34f0d6e1883e73082f227a903ce2679306baab557b74815d385846f606"
-        },
-        {
-          "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "5.3 Impulse Control/Compulsive Behaviors Case reports",
-          "sha256": "b9cd882903b39f046fd627d07639b85921ccccb5bd2b540fadf9d33c20eee923"
-        }
-      ]
-    },
-    "study/44s/row/f6502a4a8d252694dffe@a0386abe345be6747c9a4964e51cf09f0555c7e7c2fb1d833f97b87e78195a9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Sinemet 0.25 4 mg 0.125 2",
-      "sha256": "b2be871c6e2d2560e2f2464ca735cc7a68d89ac6b9bdbdc7dd63ca93169a2f2c",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "Parkinson's Disease-Impaired Renal Function 2.2 Creatinine",
-          "sha256": "6baf72d3a927bce2cd4c5ee30e595af743d06afe20c64750f629c302fe6084ac"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "The long-established treatment of choice has",
-          "sha256": "8ff9f456e5a66f1cb8a201b7ac72f5f9650e405c55d22db0ee5345a1824c255d"
-        }
-      ]
-    },
-    "study/44s/row/4cd8cd64df534b72b490@05f25ff453149fd953a6363b9a2f4b7df68a718a512e1cd07ca14fcb3484a6ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "One aspect of these NREM parasomnias",
-      "sha256": "3a7ba1c761154b6c5672f3b96ecd807a5fef2117182e659e1bc96cc8837f255e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 655",
-          "firstSix": "This is a rare but possibly",
-          "sha256": "40b764279403a447b5bc695acac35d9f1d8f2648a8e8183e098d0d4151f6b69d"
-        },
-        {
-          "source": "guidelines/FDA-2019-04-30-complex-sleep-behaviors-hypnotics-warning.html",
-          "locator": "section: Certain Prescription Insomnia Medicines: New Boxed Warning - Due to Risk of Serious Injuries Caused by Sleepwalking, Sleep Driving and Engaging in Other Activities While Not Fully Awake",
-          "firstSix": "RECOMMENDATION If patients experience a complex",
-          "sha256": "c808061e0dfaa891b517572bd5f74170ba3eebcf27e330bb70ce1b502adf0198"
-        }
-      ]
-    },
-    "study/44s/row/ad5474b526ced7202075@19d46e5982f5bf5d6317d48827b8bbce2dbeee2962094fa657568c393e51abee": {
-      "source": "Harrison 22e",
-      "locator": "p. 218",
-      "firstSix": "If awakened during or by the",
-      "sha256": "7d32b7c0df37e79548514eeb0ac646aefd821aa82b7776a8a74bfaff9465b5bc",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "Additionally because RBD is associated with",
-          "sha256": "5777e60b82f112efef861d98ae2b67b7cd21f660d874a59b1330147d4d60616d"
-        }
-      ]
-    },
-    "study/44s/row/dd5f2515680fa9ce3a14@dcb816fa00ae4b721691a2bd8d124842c20ee383eb6040ee86d9cde0e7c302fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Suvorexant 5 10 20 12 Next",
-      "sha256": "d57e6d9a0196e489ec9fa304a00be6b24f9fb7ade211c6345af67442f4c299e0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 660",
-          "firstSix": "Lemborexant 5 5 10 17 19",
-          "sha256": "399b18917b980a72486174a5d0280634c04395b3a78d8a983c3fb9723425628d"
-        },
-        {
-          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Daridorexant 25 50 mg 1 or",
-          "sha256": "b8ea54cbf41ad3805d8ac3fb6b284648871a99800b25117842a80fe2a3cb8102"
-        }
-      ]
     },
     "study/44s/sentence/4ad24d8bcfceb9b1fbef@4ad24d8bcfceb9b1fbef8fb99e067189311d19fb612870063f8cc6f81af49f65": {
       "source": "Hazzard 8e",
@@ -521085,83 +520555,17 @@
         }
       ]
     },
-    "study/44s/row/494baa699218c702523d@26879a462878df07273ab2b142102102b0c889c14704b2845c2621f6c5b9b06b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "Exercise but limit exercise immediately before",
-      "sha256": "456efc5acf2aafb69c4e61d3363cea69392445dc2034a4a14828db858f7067a5"
-    },
-    "study/44s/row/8ba3ae64c39df9f6e7ee@8ba3ae64c39df9f6e7eee3f0e8e2f7c2b6a0c47655344f6113c28b539c81cd9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Cognitive therapy in CBT-I addresses the",
-      "sha256": "5d4e0f3049ec7f468a4d9390ebb652ad631382f52a4e28193759872115ccb982",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "This is essential to be addressed",
-          "sha256": "356d92d3e410fed2873be44599fa3473406840215b1f455bbfe8cfc54ea1b70b"
-        }
-      ]
-    },
     "study/44s/row/bf6bfad2bfe52330ffa0@bf6bfad2bfe52330ffa0528a8c1bc24ed222062e697b9d34f625284d90da810b": {
       "source": "Harrison 22e",
       "locator": "p. 2281",
       "firstSix": "TABLE 308-3 Side Effects of Continuous",
       "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
     },
-    "study/44s/row/494baa699218c702523d@5e3f511c5b070dec4f3922881c1fabe3330f31a582a45be75916acbcbbfa5ea9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "Limit liquids in the evening",
-      "sha256": "e2cdc5f1280fe2cf65f8bd74f9622af57d1b45de9a06c24c6f0f8203880075e9"
-    },
     "study/44s/row/6ba26873d868d1af73d8@e5c96a9d8d383030620603cc9513a64d3cb61202d5d508b29f43997ec2b8cef6": {
       "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
       "locator": "section: DISCUSSION",
       "firstSix": "15 38 This CPG also has",
       "sha256": "9b50541b2de59d075e63817fa7f503c57103b8356c20769c227b4d2ad1728e9b"
-    },
-    "study/44s/row/4317b7f6dd47cc0a43a4@3c4baec502fa48610c5a0d5e31a10836668447a9e4175451da1684b669b512fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "For a regular pattern to develop",
-      "sha256": "1773323a72838cfa0e7a4b7a15b4f197a7cfa023b42bab452807dc16cdb6864f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "Patient must get up at the",
-          "sha256": "b9c196fb5d9116804c47fb5f388b214763dd7e77a713ee188bde61b14a8cee82"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "Daytime napping should be strictly avoided",
-          "sha256": "e4ba45028d2fd690fed09997751e0091ef634dbbb68882d33d0bb89ac5856829"
-        }
-      ]
-    },
-    "study/44s/row/a2930c8595f017f0f117@3c4baec502fa48610c5a0d5e31a10836668447a9e4175451da1684b669b512fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "For a regular pattern to develop",
-      "sha256": "1773323a72838cfa0e7a4b7a15b4f197a7cfa023b42bab452807dc16cdb6864f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "Patient must get up at the",
-          "sha256": "b9c196fb5d9116804c47fb5f388b214763dd7e77a713ee188bde61b14a8cee82"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "Daytime napping should be strictly avoided",
-          "sha256": "e4ba45028d2fd690fed09997751e0091ef634dbbb68882d33d0bb89ac5856829"
-        }
-      ]
     },
     "study/44s/row/3832728d9ef9afe35b3d@e6313e328b02539e6baf366a638d69dac265db8d8a42be3d692eea10898a2c05": {
       "source": "Harrison 22e",
@@ -521188,18 +520592,6 @@
           "sha256": "1a2ec01a3d8fe9b6efc4c4e3ca3ef378a1775d9b153898a151c0dd6a1c5269f1"
         }
       ]
-    },
-    "study/44s/row/9d77eb363394eebf41f6@92897637561b6386ebef11623562cac426f1782fd25f617929f99cfa8c7eb69e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Doxepin 3 3 6 15.3 doxepin",
-      "sha256": "78163c5bc4f28a878acd989d3baf76e9ee02853e8062aee3bd93ab656081c097"
-    },
-    "study/44s/row/1af9f2e2c7e1d48634f5@2488299bf0faf884852633512fdf14671ca14452670eb6f4460b0926d0f11625": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
-      "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
     },
     "study/44s/row/3832728d9ef9afe35b3d@1dc930818ca393245483c89d1879341384b16715b8bbc2a587b3eea530584afc": {
       "source": "Harrison 22e",
@@ -521239,26 +520631,6 @@
       "firstSix": "Older people spend more time awake",
       "sha256": "5500b6a2e5b90a74465f63921a1de9db2179949cbf90206c49d54c14bec9c342"
     },
-    "study/44s/sentence/18c23838c5baa1d82509@18c23838c5baa1d82509b409551d5a791836044b88903da535c96c948ab38073": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Daytime sleepiness may increase early in",
-      "sha256": "da44739fd7f91369d73969f848bf64ab9a8aee7a27c296aba6c9be11b56c68bd",
-      "also": [
-        {
-          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
-          "locator": "section: Clinical Reservations on non-pharmacological approaches to insomnia",
-          "firstSix": "Non-pharmacological insomnia treatments are usually well-tolerated",
-          "sha256": "e0cac92f08a0216aab3ff65d9559d40b240fb99219db1ef985a92e8fa9184623"
-        },
-        {
-          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
-          "locator": "section: Clinical Reservations on non-pharmacological approaches to insomnia",
-          "firstSix": "This technique may be contraindicated to",
-          "sha256": "d3772f095025d0e97d0c4119cf1ffe55039a30e0a6a289cc103ff29b458cfa05"
-        }
-      ]
-    },
     "study/44s/sentence/802dd074fa91afbacb11@802dd074fa91afbacb11676313f15e820cb01e30b27012157a6c6e1973902bf8": {
       "source": "Hazzard 8e",
       "locator": "p. 654",
@@ -521286,12 +520658,6 @@
           "sha256": "4c0ee54c0a851bd30020c173608e90be44463bce246a68a383fabd2397ff4f8d"
         }
       ]
-    },
-    "study/44s/row/5619ebfd7e6276b94051@01b7a747611200627260f721d53eb78f1d88c415ba41f5bf923e463196ba29d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "Patients with advanced sleep-wake phase disorder",
-      "sha256": "991c20cb103a2efaf74754f5171458c0c606a2ce853966e7b0e858b3f3fd77dc"
     },
     "study/44s/row/18d8ec3e64eee5fdf465@18d8ec3e64eee5fdf465352036e794f40a036c9d2814104d74794a09677fd98d": {
       "source": "Hazzard 8e",
@@ -521330,20 +520696,6 @@
           "locator": "p. 646",
           "firstSix": "Clinical Presentation The major symptoms of",
           "sha256": "6d50f223ea0fa75d2e47fa9bb2b6663351a7784e094e2660e10ac245874cb47b"
-        }
-      ]
-    },
-    "study/44s/row/d3a9bae8eb746c0a4a22@2f77143912907ccbf865dbf5971e0d7c913127fbd5ba87a6aec6058973ffdfa5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "The symptom of waking up kicking",
-      "sha256": "f62363ae5379a86b42417600167c86bb1a623133a84c98b4c7c3b6ffc2cb0a66",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "Hypnic jerks are very common and",
-          "sha256": "37235499a797da83f87dcda9ccccf0e3afbca08f2adaf27b86ba151c5e4d50c9"
         }
       ]
     },
@@ -521407,20 +520759,6 @@
       "firstSix": "A single-center retrospective study of RBD",
       "sha256": "33a5ad56f657bb6b4756c7804314deb0fd230ca5765200f8ee7461bf6f9d5850"
     },
-    "study/44s/row/a2930c8595f017f0f117@34503136e7ef9f88ac7a92e5059eacd2ad9aa3abc52f905ff5973fa563607205": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "The amount of time the patient",
-      "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 662",
-          "firstSix": "Sleep-restriction therapy was developed from the",
-          "sha256": "deb840abc0406009169d13e4f09e7a12ae07a906e73322b35646e82c490e3e17"
-        }
-      ]
-    },
     "study/44s/sentence/068e7604d598a1faddc7@068e7604d598a1faddc781bb811d4152cf0ea26fb4c4ba8edbb147086418198a": {
       "source": "Hazzard 8e",
       "locator": "p. 663",
@@ -521446,12 +520784,6 @@
       "locator": "section: Good Practice Statement:",
       "firstSix": "The first step in the management",
       "sha256": "30e7d946d633ab02fae186240411f5bdd3b0900644b4259b04da6f51ce4373ba"
-    },
-    "study/44s/row/d03425abdb55d82ad559@63c1771328c445ef5b5717bd23fbb48bf5d281b737497093ad4632cfe959e58e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "Epidemiology Delayed sleep-wake phase disorder is",
-      "sha256": "65b9b9ab97fb1b99e5b314adade9252c2b71a13c314e45bc11c2f74cce0cdfe6"
     },
     "study/44s/sentence/9aea4da0af0df7d4d712@9aea4da0af0df7d4d7126838b91b91646eb2c94c10b4a32ebbb0c17c3fef1754": {
       "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
@@ -521625,12 +520957,6 @@
       "firstSix": "For this to be considered a",
       "sha256": "7a56b2251d75f78a5b575f03adb10bc2d6ee89e529594a15c7627bd80a4198b9"
     },
-    "study/44s/row/93429bda8e2af44f228c@039d836de6e2a84e80075f628a525c7464973bf74fe96ed5cbd204c59e97f28d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "Irregular sleep-wake rhythm disorder is commonly",
-      "sha256": "b71cf9333b331c994f19b1573caa17a2d36ad04dcc56c51ca182a62dea03e6ff"
-    },
     "study/44s/sentence/0b70a717fa266427536d@0b70a717fa266427536d637daacd3cc7d4ab5d1ab92577cdc553be7797741e71": {
       "source": "subspecialty/2024b_paper.pdf",
       "locator": "PDF p. 9",
@@ -521682,26 +521008,6 @@
           "locator": "p. 643",
           "firstSix": "Whether there are changes in REM",
           "sha256": "cdb66f83c2349a1e2eb6ba66397778adc1ea430304cf6883235542839d50d602"
-        }
-      ]
-    },
-    "study/44s/row/4edcbba1dcb78b149934@c5163e16a799dd427347e26c3bbb3523b2b3d0a7c6ec49646badcf58bfa0220a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 649",
-      "firstSix": "However comparative effectiveness studies suggest equivalence",
-      "sha256": "58032ff57b7b9745b6bf17b4005f52666ff5859df373c1f5cd149af256843b39",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 649",
-          "firstSix": "In general mandibular advancement therapy does",
-          "sha256": "5ee4caa299fba195fb64eec2ea0332a93fe56f437861c0d63f1eb91e127ef233"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2281",
-          "firstSix": "However as some patients are more",
-          "sha256": "bd2a51b557e53d3704d0c90c8fbc8a5b09baedbb88f01953fee5a21fc50e3f7d"
         }
       ]
     },
@@ -521760,20 +521066,6 @@
           "locator": "section: dosage_and_administration",
           "firstSix": "BELSOMRA is not recommended for use",
           "sha256": "a6597c4362ab89ac873f3259fd50e55d4fd3a199bafa2eaf759c6653ae719d65"
-        }
-      ]
-    },
-    "study/44s/row/ec036a68c75dabd486f5@b82a04b1c12c0c461f3153f2e1423137a1a9e8b499ea5e4deb95d3b9bd7628b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 650",
-      "firstSix": "Although this is the most effective",
-      "sha256": "ff0cea8b9d616100e97e9bfbc37796c415713e68f329602678743875b4989325",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 650",
-          "firstSix": "A more aggressive surgical approach is",
-          "sha256": "2caceb6078bae26249038711d49f608aefb326ba8b528cc8e11422e23fff3e9d"
         }
       ]
     },
@@ -521837,32 +521129,6 @@
         }
       ]
     },
-    "study/44s/row/ffac92de45feeefe1c99@932644f75eead9ec87074cf2fe76c254e60d40b563cae85cb5ce42159a52ba44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Presence of PLMS on PSG is",
-      "sha256": "2799f3524f089f1ce8d6ef956b182f798efb46fc50a66d1cf8ba1ae4eaca6566"
-    },
-    "study/44s/row/7c87ed4c876f198d4d17@17f3f6165bef60325dace00849c66759ec12e2f83516f3eaabec1237147a60ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Sinemet 0.25 4 mg 0.125 2",
-      "sha256": "b2be871c6e2d2560e2f2464ca735cc7a68d89ac6b9bdbdc7dd63ca93169a2f2c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "Carbidopalevodopa can be used in patients",
-          "sha256": "a411836586fec496bce705984a925870d390b507afa41c022a88dd08f73d6747"
-        }
-      ]
-    },
-    "study/44s/row/4317b7f6dd47cc0a43a4@279f4719607399df399bb9f658bc574e339d5d07b2cf3fb06f2c2f1478e421ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Patients are instructed to not have",
-      "sha256": "91dd8c02bae1b2f967415bbbc76ea6db69fa764416562e720c7a8c3b7533cb43"
-    },
     "study/44s/row/e17101c37fd6b14dd1c9@e17101c37fd6b14dd1c94c384fc530476016defa00b808da8cd0b708b2ad02d1": {
       "source": "Hazzard 8e",
       "locator": "p. 657",
@@ -521909,59 +521175,11 @@
       "firstSix": "TABLE 44-9 SLEEP HYGIENE RULES FOR",
       "sha256": "436727662f5158184edef6dffded698aa5dc6ab502aaa2c09d9d4ec8ef1b4467"
     },
-    "study/44s/row/efe46b426aaca3426786@117ff14ff50f6fd9992e550c4b60a015307a894f89c0199c1107390935581d5e": {
-      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Signs and symptoms of hyponatremia include",
-      "sha256": "e1e945496f653e4995815acb1c6d862c97f16b896f0b60689528e0f442ce1026",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "5.11 Hyponatremia Hyponatremia may occur as",
-          "sha256": "96b3dbfc18a83edca9772de636bc53feca734fbe1ff0638b129f5146fd377726"
-        }
-      ]
-    },
     "study/44s/sentence/4856f32bb000fbfce06f@4856f32bb000fbfce06ff45df713bf663b3d67e50ed023a805c7998112af20f6": {
       "source": "guidelines/AGS-2025-Alternatives-to-Beers-Criteria-medications-author-manuscript.pdf",
       "locator": "PDF p. 20",
       "firstSix": "Medications which may be safer but",
       "sha256": "26c9dd33eeb23b1a43aabe9f814f23151a19c82ed35ee8e3cb3214b1e50a4d4b"
-    },
-    "study/44s/row/f7c12f7adf31d748c030@fc6e576c69e89129a043834eaa80e3409d4f787d5f383131a98d07cfd439269c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Vicodin 30 60 mg codeine 50",
-      "sha256": "6e759882eb4e986776732c422ac7cfc4dbc529698e4e8b7e3e4c222554da6266",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "Low-dose opiates including methadone can be",
-          "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
-        },
-        {
-          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
-          "locator": "section: Therapy",
-          "firstSix": "In the event of augmentation or",
-          "sha256": "b13a61e1cb2f9e717a44f3f0b123390a6b76b2e50e7d85455f7b8a5d770b5aad"
-        }
-      ]
-    },
-    "study/44s/row/79db1cefc3eb40a11a37@e13e8b2b0aeca5686bfaadf8d63a5a7922f99e82042b56f7fd6daa0bb76226c3": {
-      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "Although there are reports of late-onset",
-      "sha256": "498c6e4da28310525e57da55ebf675c6488043bf234183fb7e9883d6cba90e28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "There may be significant variability in",
-          "sha256": "2dac9ac0bede714e566f043b3a2e97607147f8e20ed66edc15c8b5f7add33d4a"
-        }
-      ]
     },
     "study/44s/row/6ba26873d868d1af73d8@c06e45b06412ef8ae9ad65510b8245d057dfdb217e00c8991447aab997950766": {
       "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
@@ -522021,26 +521239,6 @@
       "firstSix": "Therefore quality and strength may not",
       "sha256": "29f27d270d0f9052a3c7b9befc296925d65eb4350b5e094650ef282ff132490f"
     },
-    "study/44s/row/4edcbba1dcb78b149934@93216f3e0233502fd9f6d3a19a700dd9c96a67e2617c6538ce6935aec831b240": {
-      "source": "Hazzard 8e",
-      "locator": "p. 649",
-      "firstSix": "These devices are generally thought to",
-      "sha256": "6cdc5982f274914f6a869e73b94e07fd6caca4cc22f091f80cd42d8b611836ca",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 649",
-          "firstSix": "One of the major limiting factors",
-          "sha256": "f6b9a85198c2c0758a7036c07df5dc258d94b9413b281024bf94727cdc476398"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 649",
-          "firstSix": "Side effects include temporomandibular joint pain",
-          "sha256": "56cd0356e04bc400e17383791c13240f50f08d63e1f0bd017fd08bcea13dedd6"
-        }
-      ]
-    },
     "study/44s/sentence/74e4312c0edf613305d2@74e4312c0edf613305d26e1cb4b091d85a7b9d6b47e8d5ee14dc841c73067b95": {
       "source": "Hazzard 8e",
       "locator": "p. 653",
@@ -522072,20 +521270,6 @@
       "locator": "p. 663",
       "firstSix": "Most pharmacologic therapies for insomnia are",
       "sha256": "deac03878344c220bbd9f3d2378f803c9ef2ae6000be1ef3b9bcffce3553df45"
-    },
-    "study/44s/row/7c87ed4c876f198d4d17@39834218e1dd3dff22bfd467d272cae6365783cae5e8fda1659d0f5034247c91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Augmentation is much more frequent with",
-      "sha256": "0887c290fd39ad6084211905248e2c72e2cfa0ba75e3c119cd70f414561b2591",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "Estimates of augmentation on the long-acting",
-          "sha256": "0894408121987ebff4a138ad556f7ac3cd52bb099609f0110ebe15f1974a88ae"
-        }
-      ]
     },
     "study/44s/row/9a9b77a5189bf773353d@9a9b77a5189bf773353d8ca9bfac19f051a554b6e2c9dd442d4e7ecb574fcbdf": {
       "source": "Hazzard 8e",
@@ -522165,12 +521349,6 @@
         }
       ]
     },
-    "study/44s/row/494baa699218c702523d@eb8c2dc9279267d445195810ad8cc3083b3fbd72f6c9cb4b43d12cee70a0a441": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "Avoid naps or limit to 1",
-      "sha256": "8189123d46f5a20b467cd1587043c71939d1736be33bc9c19857d7aa308698b3"
-    },
     "study/44s/sentence/fe880414e49f9fd6d836@fe880414e49f9fd6d836761222936ebd39085f181c30cd5bb708f0fc1e46ccf0": {
       "source": "Hazzard 8e",
       "locator": "p. 655",
@@ -522208,26 +521386,6 @@
       "locator": "PDF p. 14",
       "firstSix": "זמן הירדמות ארוך יותר ב",
       "sha256": "bc7497b1727a9109901ddfc43d26c501a071d08d75ce495a5f98b089f228fc6d"
-    },
-    "study/44s/row/f7c12f7adf31d748c030@257018cf2bb1311e4862f4f597a1d35c5810c635bda0a4dc7fbf501a88c6f0d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "The American Geriatric Society recommends avoiding",
-      "sha256": "685d19ff4d48c51a182ee20791539374d4e642af546235e474ea13d4b587cbe7"
-    },
-    "study/44s/row/9d77eb363394eebf41f6@feda03397905537101ae197dc3d420bed6259dd2259603aa0a158d22ab8e60e8": {
-      "source": "guidelines/FDA-label-Silenor-doxepin-openFDA.json",
-      "locator": "section: contraindications",
-      "firstSix": "Glaucoma and Urinary Retention SILENOR is",
-      "sha256": "e26dbac43ae806d732554a64f420d16aeff3dedcc22d42bea92f6da444ff5c3c",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Silenor-doxepin-openFDA.json",
-          "locator": "section: contraindications",
-          "firstSix": "Do not administer SILENOR if patient",
-          "sha256": "c270297c2eab25a14cfb540fc124bacac15014fb67ebe5f703426dc16ad409bd"
-        }
-      ]
     },
     "study/44s/sentence/2560071132f5fc6be37a@2560071132f5fc6be37a054cf364e48c881e8f5c3dffda132121465647c12cd3": {
       "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
@@ -522377,26 +521535,6 @@
         }
       ]
     },
-    "study/44s/row/a06cbe9cc422b181dfba@a06cbe9cc422b181dfba2974f5f0351c2b6610d316a9642c2ad115b29cb7ae0f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 656",
-      "firstSix": "Thus each subsequent day the patient",
-      "sha256": "99b60579130c7d3f23cb391747a67360133e0e84d8e726edfcc2c84f3edd65f3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 656",
-          "firstSix": "Non 24-hour sleep-wake rhythm disorder usually",
-          "sha256": "0493c81f94225bc52efde886fae8a661c341e44c4dd532094e6f67feb19a8ed9"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 657",
-          "firstSix": "This agent is only approved in",
-          "sha256": "f051d86f2c768c76403ad92ac1a4f404fd4084584b66757dc576680a62b39961"
-        }
-      ]
-    },
     "study/44s/sentence/2d17a4b2175132714b48@2d17a4b2175132714b4846d3eb2c44ed4f6bc71e7d7309e73f345fa768981c46": {
       "source": "Hazzard 8e",
       "locator": "p. 657",
@@ -522429,45 +521567,11 @@
         }
       ]
     },
-    "study/44s/row/b34e3582883df431c4d9@b34e3582883df431c4d9d75c920c4dd8265a96b32643cfae05b2f19406a068c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 650",
-      "firstSix": "Since elevated BMI is the most",
-      "sha256": "781c5b11ae3986197b024ed48367332c542b7c32733a02d800ae605e85036624",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 650",
-          "firstSix": "Other behavioral changes that the patients",
-          "sha256": "28a9cbbafe607b6ec3119e151372924bcd8ea94b634ff88b12e33a53104862a5"
-        }
-      ]
-    },
     "study/44s/sentence/2fe964d282b15d255e29@2fe964d282b15d255e298a90d0d39887734c84146177c1614e234cbefb25b509": {
       "source": "Hazzard 8e",
       "locator": "p. 653",
       "firstSix": "Comorbidities Frequently encountered comorbidities of RLS",
       "sha256": "1b56346a8205dbfe3e7c9e233b2d32fafd93e0639fbfa72d62beefb8f0cac6b1"
-    },
-    "study/44s/row/5ba8325ca1be09478fcd@c32a9ec3919ae4bbda1ccfbd7603326812dfbb2a654d969ad1cade3b58e4e755": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "These consist of stereotyped movements that",
-      "sha256": "7d6ead3ea4ec1f19dbe4296f4a5dd5b5a30aac4376a4e52d2b98d4b0c6473bc2",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 651",
-          "firstSix": "PLMS last between 0.5 seconds and",
-          "sha256": "ba921911a3a90e6dc3ce2367a72a15cf30e20f361650102fd0c2baa8cf9e0a4a"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 651",
-          "firstSix": "At least four movements in a",
-          "sha256": "c27750fb992b7f7a6f87d73b186e466a97c334cf397f03472535e2845b704f99"
-        }
-      ]
     },
     "study/44s/sentence/11cb5ee161b180da576a@11cb5ee161b180da576a5e635e91652fa2ee13817c87d59103754160f875c712": {
       "source": "Hazzard 8e",
@@ -522543,12 +521647,6 @@
         }
       ]
     },
-    "study/44s/row/efe46b426aaca3426786@d518d2eca4a4361e563e3f8fe805ebf5924e29ae1a52b8d4f3fe84093fccbdae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "Trazadone has been associated with daytime",
-      "sha256": "06e67faf3be177d1391b1b379a2e2d58ddc7e2951d089643b0903edf333f3ff3"
-    },
     "study/44s/sentence/b16696dab1269873e156@b16696dab1269873e1566325c12fd67d63ff0457352b446fe8e38809a2074607": {
       "source": "Hazzard 8e",
       "locator": "p. 654",
@@ -522588,26 +521686,6 @@
       "locator": "p. 654",
       "firstSix": "Epidemiology RBD is a male-predominant syndrome",
       "sha256": "f89dbfd52b272b2bbf13cdcf7551561fc86d4df246a3ae3783545a0d9d1e32b2"
-    },
-    "study/44s/row/ad5474b526ced7202075@365bb6ad9e1b5378aff8d294f4261bd88210bd287fb84c24a2587d142b147b1a": {
-      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "These dreams frequently involve scenarios such",
-      "sha256": "ba04c649827bf8432ea26a968490f31e66e56f60603e1a8e8f8d0004439d8765",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 655",
-          "firstSix": "If falling out of bed has",
-          "sha256": "2742388d63c4268248f22bd13d0341369d9488484f97d4b75978b76bf8c4b3dd"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 654",
-          "firstSix": "Because RBD occurs during REM sleep",
-          "sha256": "0ab5078363ca3db94e3f009f93dc450263a1be668c2c2a32894caa05cb935795"
-        }
-      ]
     },
     "study/44s/sentence/fe8c570b516ef06ce733@fe8c570b516ef06ce733c8d32c311c5c9f629d7d0ab37d525740fdc298bb6558": {
       "source": "Hazzard 8e",
@@ -522657,24 +521735,6 @@
         }
       ]
     },
-    "study/44s/row/494baa699218c702523d@e5dddb27db98a20965026e01011432f775d531d137a65269a884994ed236b332": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "Keep a regular bedtime-waketime schedule",
-      "sha256": "62cf85b1bfb079d5c0d32f6b8c666c8bfb5cc2ebc8163a9b9c3cbaac8857a7d2"
-    },
-    "study/44s/row/a2930c8595f017f0f117@57ff5a148a19eeda5763f08af6764cb59c18c3b3dd6cb9a9d66e2b0574ead13d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "This procedure should be repeated until",
-      "sha256": "cb4474bbba9765083ac2be5bd2f01db2d422f05f2732ee31b1545ab4d78f5669"
-    },
-    "study/44s/row/4317b7f6dd47cc0a43a4@e906f2bb5a2a0bac0f760d4ca07102055e6f18e5d96383d56bc643dff532c00a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Behavior is repeated until patient can",
-      "sha256": "84075d8b01e85d949ee1048430f536edf4e3e5fd1a8e9a9651df8462bd30b6ba"
-    },
     "study/44s/sentence/597a76cce2953c15e3b7@597a76cce2953c15e3b7d3b058deb0bed31e7aee2c28e32e88b299c41ea7fb3f": {
       "source": "Hazzard 8e",
       "locator": "p. 651",
@@ -522686,26 +521746,6 @@
           "locator": "p. 651",
           "firstSix": "RLS can also affect and may",
           "sha256": "3360cba766ebbc8f67837195189a45dc040ef9a31b4cc083f48325d5696f0c54"
-        }
-      ]
-    },
-    "study/44s/row/ffac92de45feeefe1c99@df59c48df9f0d9fb0242943359c1b4017f93d4623a9ea46a77d687b61d41fd0f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "The other defining features of RLS",
-      "sha256": "bd08e702c78c1fad5f75933da00978080aaa4484dbbca990ebf2d4ae45b46de5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "Evaluation The diagnosis of RLS can",
-          "sha256": "35fd7ffc117ad13a873d8de38a64b2820bf5e9deb2689c63e8c100ef62068025"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "Presence of PLMS on PSG is",
-          "sha256": "2799f3524f089f1ce8d6ef956b182f798efb46fc50a66d1cf8ba1ae4eaca6566"
         }
       ]
     },
@@ -522743,40 +521783,6 @@
         }
       ]
     },
-    "study/44s/row/b4bceb25e8423995c6fd@b4bceb25e8423995c6fd5be9039c80cc42da8c0ce23edcfbf44d3ffbfc7a2fa7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 658",
-      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
-      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 658",
-          "firstSix": "Furthermore sedating medications can lead to",
-          "sha256": "a9fc416be1b3d1e8b0d4fcf5d2b17d298bcd1f40f8c795cd00b45df313617ec7"
-        }
-      ]
-    },
-    "study/44s/row/93429bda8e2af44f228c@a549068ad9ae4b6105e77029d305471b961caded2aa03277890c94aac3bed12b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "Patients will generally sleep for less",
-      "sha256": "dfbe59b41a2dc66b9c42ad263b66c711eae6274c6529f7cf5cdea9923074531b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 656",
-          "firstSix": "Irregular sleep-wake rhythm disorder is characterized",
-          "sha256": "82a570e0bea2f32df3f6c3a8b84b2d514a4c30e2cfca71f7aeb0a13ef673c777"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 657",
-          "firstSix": "Patients with irregular sleep-wake rhythm disorder",
-          "sha256": "8423ef75ec85aee38f2951a9d85268ad504ef30518d87ec3b90f2c47a31dffaa"
-        }
-      ]
-    },
     "study/44s/row/e71ca860fb87b8fdf471@e71ca860fb87b8fdf47167a678a6c3c6b66b695fc541a50f6650557e718188ab": {
       "source": "Hazzard 8e",
       "locator": "p. 653",
@@ -522788,26 +521794,6 @@
           "locator": "p. 655",
           "firstSix": "An attended in-laboratory PSG is the",
           "sha256": "bb524555d37e5a6aab18a8f5bd8e734e661698275d2e05013d525d0a956426f8"
-        }
-      ]
-    },
-    "study/44s/row/b592bdf8db3eb093e14c@fb65b8b8bd3fa56c8266a9f559d2dfdeed145a46ae2981d794cee0b273c7e3a4": {
-      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "PSG should also evaluate for sleep-disordered",
-      "sha256": "4d00bcbe8b209785b7a0731436e95523b177ae2f442354e6473d92e7e985e292",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 646",
-          "firstSix": "The paradigmatic patient with SDB is",
-          "sha256": "f49d3863939e57a4ec8eb2db7d90d31077ec7a00b91f44c6f92acb660d0dbe75"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2277",
-          "firstSix": "The episodes of collapse are typically",
-          "sha256": "43cda8b264831b7d0462538631e042131342b17777791495c2d41570cd098eea"
         }
       ]
     },
@@ -522840,20 +521826,6 @@
           "locator": "p. 657",
           "firstSix": "Sleep logs for 1 to 2",
           "sha256": "09decb3e3ef6e6aef75bede34fd7aaa44966f7bf5417d0c152eb68ebebb9ad2c"
-        }
-      ]
-    },
-    "study/44s/row/36dfb3b3cb2b8a3ee1b5@e118286df319c5236cee5bb0d9bade02e6366169d56f605fe18b3323a5e749a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "The distinguishing features of these conditions",
-      "sha256": "54284c8cc1404d4ab911aa1146b5f7dd6a32d0932b4d3017287cadbc29cb809d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 655",
-          "firstSix": "OTHER PARASOMNIAS Other parasomnias occur in",
-          "sha256": "a1ff443d2d421e002b9f4c39558cd30975819e9d8144b236441afecb5abd8c0f"
         }
       ]
     },
@@ -523045,12 +522017,6 @@
         }
       ]
     },
-    "study/44s/row/2248cbe6d78773144820@6025e5114880ecd9dcccddecffa3bb50f3ae7fee9dbaa2f1956af6cbc12fa4f6": {
-      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
-      "locator": "section: Adults with RLS:",
-      "firstSix": "In adults with RLS the AASM",
-      "sha256": "f764be90f2417402a1179f46007860bac975ddc6c2b5cc2e94219b2cf9fb8ea4"
-    },
     "study/44s/sentence/7c325da9bb448ceab3ce@7c325da9bb448ceab3ceb46571dc08e760c9cc46e617e49fa7fca7114a7f883b": {
       "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
       "locator": "section: Isolated RBD",
@@ -523096,12 +522062,6 @@
           "sha256": "b5080bf00760f3cedac04b3266277ef12c25919c0d0172bb325e11655f628a6c"
         }
       ]
-    },
-    "study/44s/row/683b22a1d9df53bfeef5@683b22a1d9df53bfeef58502c471400a05be104aa1c1462692d6f15266310c86": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Image rehearsal therapy may be helpful",
-      "sha256": "7e9302a3b2f68cc93fc32c43bc69729e050a5edfbb5734ca1ca7498ebcbd85cf"
     },
     "study/44s/row/170844c8e99ae44875ad@66cc7b521e1a98aaf6b57e597b2e50cd273cf2295dd0ba5b3684f139dd4e0dd4": {
       "source": "Hazzard 8e",
@@ -523179,18 +522139,6 @@
         }
       ]
     },
-    "study/44s/row/36dfb3b3cb2b8a3ee1b5@ac6f321aab9ee31d82854bf1d2d717234db5065c091b23e617ceb89e9a8dd97b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "These disorders are much more common",
-      "sha256": "07448545032a48422c1e81c15ababb85a07b07a670ad69cadf9ca11f19632129"
-    },
-    "study/44s/row/f7c12f7adf31d748c030@4541b1652edbd47a490ffa6cfea1ba944798ee4d20ec9869ae7233e4d897bf2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Clearly benzodiazepines and opiates may have",
-      "sha256": "60c18091a17ef5d9c738a0bead571920e63d584d50e586f1b3b2301db2466ff4"
-    },
     "study/44s/row/87107d980b97353c18bc@9cae882a6f2855fdfde86da36e3a0a6099e65ef220ce6a64e3f5c031fbb74a5a": {
       "source": "Hazzard 8e",
       "locator": "p. 647",
@@ -523208,20 +522156,6 @@
           "locator": "p. 648",
           "firstSix": "However these devices are not validated",
           "sha256": "4d3cbde5e25eb50d818dd9139f6b95bf15c06d7a75ba9bc82f0fc01539a4423d"
-        }
-      ]
-    },
-    "study/44s/row/4cd8cd64df534b72b490@19807a39f3008eff499b1af18c82ae09daa7093e37ab41d3fe9ab0ad3a24475f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "This is a rare but possibly",
-      "sha256": "40b764279403a447b5bc695acac35d9f1d8f2648a8e8183e098d0d4151f6b69d",
-      "also": [
-        {
-          "source": "guidelines/FDA-2019-04-30-complex-sleep-behaviors-hypnotics-warning.html",
-          "locator": "section: Certain Prescription Insomnia Medicines: New Boxed Warning - Due to Risk of Serious Injuries Caused by Sleepwalking, Sleep Driving and Engaging in Other Activities While Not Fully Awake",
-          "firstSix": "RECOMMENDATION If patients experience a complex",
-          "sha256": "c808061e0dfaa891b517572bd5f74170ba3eebcf27e330bb70ce1b502adf0198"
         }
       ]
     },
@@ -523277,23 +522211,11 @@
       "firstSix": "Any sort of comorbid SDB disorder",
       "sha256": "1fcd55da834052932541950d335aedb7ed53bba565a293c026ad2289c34ccc37"
     },
-    "study/44s/row/b592bdf8db3eb093e14c@06942d29701d9598fa0c20685e9941324f98d186aab894c7e3288204c7eb233e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "SDB can cause RBD-like symptoms which",
-      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
-    },
     "study/44s/row/30ace037ee4ef5f8ce46@30ace037ee4ef5f8ce465e4360d09205a2971f36d875881bdcde7c930aa1a91b": {
       "source": "Hazzard 8e",
       "locator": "p. 649",
       "firstSix": "However HSAT may be difficult for",
       "sha256": "72846e9c141f4e9d49a8741d8744282a798f3b0c96359c2896c3538e20f8cbde"
-    },
-    "study/44s/row/ec036a68c75dabd486f5@62717ffbf78031c0ab411a1c7b1a634ffde31535f1a6ae125d9e637b8644929b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 650",
-      "firstSix": "This procedure has variable success rates",
-      "sha256": "812348b50bd8837e31aa7e0d797d364e774e198514ee7ac32872cb6340b9fb1a"
     },
     "study/44s/sentence/345adb76fd91640841f6@345adb76fd91640841f6e9e5eea4268092971897a3f79923c2856b260e72b59e": {
       "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
@@ -523306,20 +522228,6 @@
       "locator": "p. 652",
       "firstSix": "PLMS are seen on PSG in",
       "sha256": "e331ab5907e33238f6c69ba5b1fedc1dca3650827f332c8272051add9041ceed"
-    },
-    "study/44s/row/5ba8325ca1be09478fcd@5243d5c475f5f089df04e9f3316a7bedcfbc7309a3979bcccccf2a2e47fc609d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "PLMS are seen on PSG in",
-      "sha256": "e331ab5907e33238f6c69ba5b1fedc1dca3650827f332c8272051add9041ceed",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 652",
-          "firstSix": "The presence of PLMS often does",
-          "sha256": "72055e41becd2c125ce759b5d8991c8091e1a7bf9d6e826326200aaefebbc82f"
-        }
-      ]
     },
     "study/44s/sentence/8751094a2d93f2f9144e@8751094a2d93f2f9144e00596fdc8c4a463c00ca5aa37bd991a09eff362629f1": {
       "source": "Hazzard 8e",
@@ -523338,20 +522246,6 @@
           "locator": "p. 658",
           "firstSix": "This device is particularly helpful when",
           "sha256": "9b5555fe384a277897d599c41a4078d4ddb24f8816c5bb70368f97a5c387e896"
-        }
-      ]
-    },
-    "study/44s/row/9d77eb363394eebf41f6@94bbae6731d8bbcc5fddae26ac6634a7f46d37b006398b452d0446ca928c12ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Doxepin 3 3 6 15.3 doxepin",
-      "sha256": "78163c5bc4f28a878acd989d3baf76e9ee02853e8062aee3bd93ab656081c097",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 661",
-          "firstSix": "The duration of action for doxepin",
-          "sha256": "5808f5e1e4c46413c260999113fec9183c066732fb221be45d199c8962bb2d97"
         }
       ]
     },
@@ -523375,12 +522269,6 @@
         }
       ]
     },
-    "study/44s/row/79db1cefc3eb40a11a37@a1d77b4b9960db50caab312b78bdc04fc952f09a3da154ec899a6c86a314044c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Major adverse effects from these medications",
-      "sha256": "cc3c31515701cfb596a425521c5e5826fa30e42dc4d4d54195b8c5d2d6b44a52"
-    },
     "study/44s/sentence/8e3014996b74397ca386@8e3014996b74397ca386e5bd8e78b8f9ff2a49337e24818a9e4e49e0c25159eb": {
       "source": "Harrison 22e",
       "locator": "p. 2281",
@@ -523392,12 +522280,6 @@
       "locator": "p. 658",
       "firstSix": "A careful sleep history and evaluation",
       "sha256": "8015709bf8b19c95cd2be7868db625284845670785b8859bb9ccc01283fba794"
-    },
-    "study/44s/sentence/e6982d68031a54d62045@e6982d68031a54d62045a09264dc353b97704d9e77f33da68956b2e3b2877c38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "The symptom of waking up kicking",
-      "sha256": "f62363ae5379a86b42417600167c86bb1a623133a84c98b4c7c3b6ffc2cb0a66"
     },
     "study/44s/sentence/6fcb72ac74dd9cefe220@6fcb72ac74dd9cefe22031bfea448cddafa70f7f38443a5576e0e8d91d81d48e": {
       "source": "Hazzard 8e",
@@ -523513,54 +522395,6 @@
         }
       ]
     },
-    "study/44s/row/e27c84505f5fb534d0c5@e27c84505f5fb534d0c55a98c50774e1b4d7df1c89e10c7cd1186f4956647394": {
-      "source": "Hazzard 8e",
-      "locator": "p. 649",
-      "firstSix": "Tongue repositioning/retaining devices can be used",
-      "sha256": "043ab42f472a71f4531caf4f5d3c0225f9f54e2a286d13f0e0c58eeca0ca50c2",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 649",
-          "firstSix": "However these devices have been less",
-          "sha256": "a6857a813b9f76bffffd8b27b4c067afcff092fdb6f5bd0aec87bd805a180072"
-        }
-      ]
-    },
-    "study/44s/row/462900e982d31ad666a7@462900e982d31ad666a7db922e561d6bd9f75b0628ddbcc4f7ab8c64bc2ae415": {
-      "source": "Harrison 22e",
-      "locator": "p. 2282",
-      "firstSix": "Vibrotactile positional therapy devices that emit",
-      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 650",
-          "firstSix": "In particular positional techniques to encourage",
-          "sha256": "61124acab44b81b157e54c73a55b736048129a1ddcddd4ce14962d76ec685222"
-        }
-      ]
-    },
-    "study/44s/sentence/b2b8be03703f6c3a61dc@b2b8be03703f6c3a61dcaa55a487e931e801785da88bd3d9bdf42ef58b42c029": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Zolpidem 5 5 1.5 4.5 3",
-      "sha256": "69348dd42b9b26d1c59996626a3a7616ff476e92120814be64f0b7b1c36d7ec7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 660",
-          "firstSix": "Eszopiclone 1 1 2 6 Reportedly",
-          "sha256": "c2f2521f95c19a6187be35a01ee651901b72431553e8fe31e6a1acf3e5ef1fdc"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 660",
-          "firstSix": "Temazepam 7.5 7.5 30 8.8 Psychomotor",
-          "sha256": "7cbaaeaf76cda479388d72c08655e1535fda4203f1b4f800455e07e50dd790a7"
-        }
-      ]
-    },
     "study/44s/diagram/44b8e72f081cfd7eeb39@44b8e72f081cfd7eeb3965c9e7b49c8b6fa14be56258fe8115c1f3ab7e584f21": {
       "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
       "locator": "PDF p. 13",
@@ -523574,82 +522408,6 @@
           "sha256": "1b6e9d3de5cbdfb2bdfd38a1e41184c6bdb66310a41294a380def6a7208041d9"
         }
       ]
-    },
-    "study/44s/row/ad5474b526ced7202075@3c73053a006a58fabda989f754e081b69371e9e8988d3e1cac5c59a34607daad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "However in RBD there is REM",
-      "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da"
-    },
-    "study/44s/row/5ba8325ca1be09478fcd@56f6d771133e6107905c7c34319b8e6a6cb56b495b0e62d982dea4643756695e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "A PSG is required to define",
-      "sha256": "fe5f52d2970883982daf0646b4b525757a83939146f6fc35d9fbfed33f1277db"
-    },
-    "study/44s/row/93429bda8e2af44f228c@376fbfea084a047f16053f888005c8742419795a7f67e714caea7ccdd8340290": {
-      "source": "Hazzard 8e",
-      "locator": "p. 657",
-      "firstSix": "For irregular sleep-wake rhythm disorder a",
-      "sha256": "68bd3a1df23ff601f2bb7999223ec2ef2a6ff1e6d2a754a1a437d107f49bcc15"
-    },
-    "study/44s/row/dd5f2515680fa9ce3a14@07d9ffd38c31563f4f2bd9c1a26de15664484ffada0586c96158bce40d10cb33": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Suvorexant 5 10 20 12 Next",
-      "sha256": "d57e6d9a0196e489ec9fa304a00be6b24f9fb7ade211c6345af67442f4c299e0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 660",
-          "firstSix": "Lemborexant 5 5 10 17 19",
-          "sha256": "399b18917b980a72486174a5d0280634c04395b3a78d8a983c3fb9723425628d"
-        }
-      ]
-    },
-    "study/44s/row/b592bdf8db3eb093e14c@5f6890a05cb033fea1ac6ab640ba7f647f93ce95d12192b433ed62dd12727e98": {
-      "source": "Hazzard 8e",
-      "locator": "p. 654",
-      "firstSix": "However in RBD there is REM",
-      "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 654",
-          "firstSix": "Normally during REM sleep there is",
-          "sha256": "942331eeb3cddecfe1e09046019d6a0e8f167077878ec9237b305c59b3a8cdb1"
-        }
-      ]
-    },
-    "study/44s/row/d3a9bae8eb746c0a4a22@b9f1d8d0a55a300454b60bfc1e2378729ba9d778f1108e8ed959b18f872633f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Hypnic jerks are very common and",
-      "sha256": "37235499a797da83f87dcda9ccccf0e3afbca08f2adaf27b86ba151c5e4d50c9"
-    },
-    "study/44s/row/d03425abdb55d82ad559@75deed5fc04545af8dd55dd557ee666db8f47de6b05730bd6176c65e3819c53e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 662",
-      "firstSix": "Evening light exposure may be useful",
-      "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae"
-    },
-    "study/44s/row/36dfb3b3cb2b8a3ee1b5@b3b3cef09ecb134400b8d37ba3f1a9e9e9e1adc7c666ac7a61ce7e90d671bf7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "OTHER PARASOMNIAS Other parasomnias occur in",
-      "sha256": "a1ff443d2d421e002b9f4c39558cd30975819e9d8144b236441afecb5abd8c0f"
-    },
-    "study/44s/row/4cd8cd64df534b72b490@ba23d1e21c186c9967ca04c98bc8528392df81c9b1da411932259f4befff35e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "One aspect of these NREM parasomnias",
-      "sha256": "3a7ba1c761154b6c5672f3b96ecd807a5fef2117182e659e1bc96cc8837f255e"
-    },
-    "study/44s/row/ffac92de45feeefe1c99@05ac3bd33ca33caf9198ee35403b8a5302686810f3a287cac3f16e2924d6ea81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Evaluation The diagnosis of RLS can",
-      "sha256": "35fd7ffc117ad13a873d8de38a64b2820bf5e9deb2689c63e8c100ef62068025"
     },
     "study/44s/sentence/2582e49e9fe98ff57c1e@2582e49e9fe98ff57c1e41bf6ed42638e8506fd05a027b68817a2e2a5916f23b": {
       "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
@@ -523879,20 +522637,6 @@
         }
       ]
     },
-    "study/44s/row/63de7088769225ea74e5@75aa000e3be9a7797eaf96b8fa3c6c48b9a148ec2592e16399224fd344f283a1": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "איזו מהתרופות הבאות לא מתאימה להתחלת",
-      "sha256": "846e58704fbd9981feb54e105e96b7dcc1fc0c28ddf60c41e1f5a71851054daa",
-      "also": [
-        {
-          "source": "subspecialty/2024a_paper.pdf",
-          "locator": "PDF p. 29",
-          "firstSix": "MAGNESIUM 95",
-          "sha256": "0bdf25da297888cf46fb2200604e91d02038d4d412182e8e6f6275a0be3e8d4b"
-        }
-      ]
-    },
     "study/44s/sentence/a5058ab21a318d0dccbc@a5058ab21a318d0dccbcaf348ea09ffdcce3499ff96d56a1616907c37aa12720": {
       "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
       "locator": "PDF p. 15",
@@ -523904,20 +522648,6 @@
       "locator": "p. 660",
       "firstSix": "Lemborexant 5 5 10 17 19",
       "sha256": "399b18917b980a72486174a5d0280634c04395b3a78d8a983c3fb9723425628d"
-    },
-    "study/44s/row/63de7088769225ea74e5@7db45ad23e5c1255acaa040f6783c97f209aaf2e2aada7303d82eb191409289d": {
-      "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
-      "locator": "section: Magnesium",
-      "firstSix": "Consequently RLS should not be treated",
-      "sha256": "77ff8eff08e17e47906b82d881296fc207abdfc1f296ef3197955578529d2f33",
-      "also": [
-        {
-          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
-          "locator": "section: Magnesium",
-          "firstSix": "Oral magnesium administration is often anecdotally",
-          "sha256": "a00f6b7e22b8ee9038082955ac58553aa3775a88926f09807a59aa915d86db28"
-        }
-      ]
     },
     "study/44s/sentence/d9e73c3c422bbeeb9698@d9e73c3c422bbeeb96981795bd283a17c4a9914f5ecff41746ef8ac5a3a6b34f": {
       "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
@@ -524008,6 +522738,1520 @@
       "locator": "p. 661",
       "firstSix": "Avoid caffeine alcohol and cigarettes after",
       "sha256": "f7222d6d27d3f3f0fa2c06978c8a6108f9f04f4ff78e45fc8f066583aee4d199"
+    },
+    "study/44s/row/45763d9f3bba1e8b0fd0@e523cfb93db39161d7d9f2d4ae921a8913b9dc3f5390d6a1bc916bf6646b04c8": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
+    },
+    "question/mcq-0ef836834364188309e0fd07/opening@413c95e2da371785b989ace3a48f01f3f0b3b3b48b91c7e3ccbf3fc4888ed4ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Many patients who have Cheyne-Stokes respiration",
+      "sha256": "9d4b196efdc71fea02abfb9aeefe9376706421a9df15836681aeed0c79dee1ca"
+    },
+    "study/44s/row/49a6f5cdaa93bf5c5e7d@7c73916eedcaf7e78e6d756c01e58e2ece8287b3a0f98bbf03d6c28a4f06ba3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "One aspect of these NREM parasomnias",
+      "sha256": "3a7ba1c761154b6c5672f3b96ecd807a5fef2117182e659e1bc96cc8837f255e"
+    },
+    "study/44s/row/1b4afa8d3842fade9c45@8a53c5bd16c59636d9e2ebd2ea82f72ca66501621de4e9ce1f4e42d936100f94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "If the patient cannot fall asleep",
+      "sha256": "4775024ff4346126b873c11502114fc9d64672b2e29063b999f5bb7447d5e4a0"
+    },
+    "question/mcq-940e1a2218bb564522f838ea/option/0@7d200b9b9f73f959e42d8afd972e6a784e855c1009f9a2b19fd5c57196c7caa9": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: Assessing the Potential for Physical Dependence and Withdrawal",
+      "firstSix": "BZD withdrawal symptoms can range from",
+      "sha256": "4dbf76532c5b1bfb39230d5d202f6671b27642be8812c38e97b1296aa920a7b2",
+      "also": [
+        {
+          "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+          "locator": "section: Background",
+          "firstSix": "When BZDs are used regularly abrupt",
+          "sha256": "5c02f0859a9c0c9949196264f491b6eb5ea664886e75828983e38da867c2059b"
+        }
+      ]
+    },
+    "study/44s/sentence/77aba23d7ab432f1bb04@77aba23d7ab432f1bb045a0045ffeee9b9c8483ccfcb51ea4bf1c762183e8d94": {
+      "source": "Harrison 22e",
+      "locator": "p. 215",
+      "firstSix": "Alcohol consumed just before bed can",
+      "sha256": "61d848bf89f84caa011a38337f4f4b864bc07938561e3d5139dea15db4de7658",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 661",
+          "firstSix": "Many patients may use alcohol to",
+          "sha256": "ea10867c9d5e1c43c5d623398f1c2ad0ea95f1444c257c063ae2f75eb7dbac02"
+        }
+      ]
+    },
+    "study/44s/sentence/01dbe172af493820f8a1@01dbe172af493820f8a11b734cbfebc16b5732e7bebcf4654a1177512cbdc8db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 658",
+      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
+      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 658",
+          "firstSix": "If stimulating medications eg caffeine sympathomimetics",
+          "sha256": "57ef13f4874dfff8172a47c5312b618b75b397826669115123c944cbea388fcb"
+        }
+      ]
+    },
+    "study/44s/row/5ce98100229d5ecdcea7@5ce98100229d5ecdcea76fdf267550c83a16d537324b39ae6d5e9f2a4de7a46b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Lyrica 600 1200 mg 100 1800",
+      "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "Recent guidelines on RLS therapy have",
+          "sha256": "ec899b9ba269404589a8f96ef62562d4edad61e37584a1072ece925f96698b96"
+        },
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Although there are reports of late-onset",
+          "sha256": "498c6e4da28310525e57da55ebf675c6488043bf234183fb7e9883d6cba90e28"
+        }
+      ]
+    },
+    "study/44s/row/4531188568c8ce58b3e3@510f2c53fa14514c88803cf2b611d872f4da53f48e269443d549f9fafa004c62": {
+      "source": "Harrison 22e",
+      "locator": "p. 2281",
+      "firstSix": "Upper airway surgery for OSA is",
+      "sha256": "439ca906e6902dcab49ca9c27ba4fd2e7b02deb2bff7a757cbe6841c6ec28ce7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "The most common technique is the",
+          "sha256": "ed574822c377be2783ebf10c23d9901469c1730cb16d1e9cda6d3c0fc22fde7f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "In this approach both the maxilla",
+          "sha256": "c8d36a4ff9960a7d7025880cead4718a4411fd3b2739de458cd6d7836232edb7"
+        }
+      ]
+    },
+    "question/mcq-0ef836834364188309e0fd07/opening@c821644cc7160172b0ace56e7ee6412f1c045d82473925fcbe9a4812187e132e": {
+      "source": "guidelines/PubMed-26323938-Cowie-2015-SERVE-HF-ASV-central-sleep-apnea-heart-failure-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Adaptive servo-ventilation had no significant effect",
+      "sha256": "792ecdc11adf6354ee8ebf83e04dcb561bde43c49a53c4e9826c541108687c9a",
+      "also": [
+        {
+          "source": "guidelines/PubMed-26323938-Cowie-2015-SERVE-HF-ASV-central-sleep-apnea-heart-failure-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "We randomly assigned 1325 patients with",
+          "sha256": "6b58a2cd0b6a1f725820847e01b0c8d9b5bdcb14cdea9a09b6b2c107dadd6ff5"
+        }
+      ]
+    },
+    "study/44s/row/46d25802e32615fb1cd0@46d25802e32615fb1cd0aa6d17d0cdaff83c47bebc85236b51253dd3e4f427a2": {
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
+      "locator": "section: Adults with RLS:",
+      "firstSix": "In adults with RLS the AASM",
+      "sha256": "f764be90f2417402a1179f46007860bac975ddc6c2b5cc2e94219b2cf9fb8ea4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Benzodiazepines have a long history of",
+          "sha256": "73debf100abddf8738ef658b08cba65f45a15242bc21a69be09e21eca595da67"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Lyrica 600 1200 mg 100 1800",
+          "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1"
+        }
+      ]
+    },
+    "question/mcq-9853121ad146bcdb877b2b19/option/2@03ae9d2b34ed9d0c4d474e97e89f90e30d3fa69aed521f8fe36c34e253dd5ba0": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "The AASM suggests using bilevel positive",
+      "sha256": "aed5cc6b0357e0468d589fea5aa3eb6416e6e1f8bd38c0be3f3ae10ade8b4711"
+    },
+    "study/44s/row/7d3f768b0be3a37bad03@9d112153ab3065c9ff7aa8564535199eca462bfa15a6217684414636eeba70e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "For irregular sleep-wake rhythm disorder a",
+      "sha256": "68bd3a1df23ff601f2bb7999223ec2ef2a6ff1e6d2a754a1a437d107f49bcc15"
+    },
+    "question/mcq-0e047bf953f0e6f426a35fb0/trap@9c06815789f7a0cd61681b59562e97d442f787689b0848fd97a6e16299a205d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "Well-recognized precipitating factors for RBD symptoms",
+      "sha256": "3b993585ce2047c3a431746f54e116465608097ac45e300fa4211b386bf8e235"
+    },
+    "question/mcq-b7bab775e701c6dacdbdbbcc/trap@1d734164a43ffc45362a002f0e242f5e262e961fb7fdb891cfdda53d37008c5e": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+      "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08"
+    },
+    "question/mcq-b279e83e228404a30ed965fe/trap@202c9809261945d739360d04c886ad7e4b67db8bb9c8518f336ce5fec00ba4d6": {
+      "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+      "locator": "section: Magnesium",
+      "firstSix": "Consequently RLS should not be treated",
+      "sha256": "77ff8eff08e17e47906b82d881296fc207abdfc1f296ef3197955578529d2f33",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Low-dose opiates including methadone can be",
+          "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "Carbidopalevodopa can be used in patients",
+          "sha256": "a411836586fec496bce705984a925870d390b507afa41c022a88dd08f73d6747"
+        }
+      ]
+    },
+    "question/mcq-eaf42bce966a048033565886/trap@0f7eb4d591473441eeab521a7a92470844761b7dba377014d58a86283d483b42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Insomnia is categorized as chronic if",
+      "sha256": "77cb156f7dc0cc9787168cc5e4cdb86ba2a6600cd08efa4c1f4cade183fb5f04"
+    },
+    "question/mcq-67281ad28b8b20a5cc1bcee0/option/2@936f45fb1421316900ed8f514865dfc518e0798e8fa31ed48734c1e66544b522": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "Most likely this is due to",
+      "sha256": "5914b45f778f7891fb8a8e0032abf6e3ea0b9674877cab00f97f766889c4a0c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 646",
+          "firstSix": "Central events result from a failure",
+          "sha256": "969729c770985ffe9dfa6f48e8e94d88c0aaf271de6763933909b703d9d4e081"
+        }
+      ]
+    },
+    "question/mcq-7049069651d5b4f5ebce9c85/trap@416a18c95661fb15324b649e3e6faa5adc63e2d4c0f036560177efc07ed57fa7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 663",
+      "firstSix": "Furthermore dementia can impact appropriateness of",
+      "sha256": "5395b647b8c7643530f68ee6457b744f8bde7aff7d17625a8348986633f0989d"
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/trap@8c8bcdac3d38922bbdc3179c29b545ebe00bed59d31d5fcfaae7db68b14c6834": {
+      "source": "Hazzard 8e",
+      "locator": "p. 647",
+      "firstSix": "Evaluation Patients suspected of having SDB",
+      "sha256": "b1e2f8636c28da6127dbc95691a54e67fa687f134dd74e46e9c61f41814c1d10"
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/trap@3caf0b487ca308b6a633a4e6a1af016134ee94f8d8f7c0de0816456a9495f1af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 654",
+      "firstSix": "The presence of vivid dream enactment",
+      "sha256": "09cb86a8f543e321943971715a96a03084cf01840001ce7316c00c7478c5c023",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 654",
+          "firstSix": "Because RBD occurs during REM sleep",
+          "sha256": "0ab5078363ca3db94e3f009f93dc450263a1be668c2c2a32894caa05cb935795"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 654",
+          "firstSix": "Other early signs of an α-synucleinopathy",
+          "sha256": "b5080bf00760f3cedac04b3266277ef12c25919c0d0172bb325e11655f628a6c"
+        }
+      ]
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/option/1@deb0aaed6000ee2ec539d20a961cb55dfc90a48d93f5493e7e267ad968bd3e56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "SDB can cause RBD-like symptoms which",
+      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 647",
+          "firstSix": "Evaluation Patients suspected of having SDB",
+          "sha256": "b1e2f8636c28da6127dbc95691a54e67fa687f134dd74e46e9c61f41814c1d10"
+        }
+      ]
+    },
+    "study/44s/row/614e1657e6a1d7cf87ee@b460feaabcc1a39bdf4d282e02d8c45b4dbf57bd6ff9d87df5154134eb2d75fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "DORAs are metabolized by the CYP3A",
+      "sha256": "84f54237babc70936760659cbbf74f13936a1fd7b83efbce0fc4c5b3404a136d"
+    },
+    "study/44s/row/4d38d4b4f5a48a731f16@4d38d4b4f5a48a731f16f7dbb13095ba7b66b08cea84d6ddf773948a0329fbd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Ramelteon 8 8 1.5 2.6 in",
+      "sha256": "aef47d5ad0f2217af38a0c4a98b62d688a68cfd708e0bbae255c06343d6703b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 660",
+          "firstSix": "Ramelteon does not seem to be",
+          "sha256": "2f4e23f4c5d34f6baee2e6a6fa81fd1eef63b74c13c7dec0fca4635dcdeeb751"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 659",
+          "firstSix": "Ramelteon has been shown to reduce",
+          "sha256": "6c3b9a2e31d1b16008b9d8100bd9957827d21b130f337d586ac1a48eb9ce942c"
+        }
+      ]
+    },
+    "study/44s/row/c9c47fdc9999d6264ceb@66043460c90e7019bdfc08f7414ebb0173873753206d20292e894c6cefb62081": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Advanced sleep-wake phase disorder is an",
+      "sha256": "1f1534388d37f2ab76e2e67a3b71b6961f98098ecf7e9c1f4f7fbfa15e34a390",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 657",
+          "firstSix": "Advanced age appears to be a",
+          "sha256": "4afe1bda525e0ded8f8ac7bbd0d7b32753382ceaffb01cc2bcef203310e617e8"
+        }
+      ]
+    },
+    "study/44s/row/1ea7f273dea552c0f9ad@8a69ece8e9b7a9c670867b1a4224eb7dedce3becc2674f99f206546677e3aec0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Delayed sleep-wake phase disorder is a",
+      "sha256": "3a7016ee8b6b618ab2104b0bc5b565a934fbd91b5ccc170189372a2560c95866",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 657",
+          "firstSix": "Epidemiology Delayed sleep-wake phase disorder is",
+          "sha256": "65b9b9ab97fb1b99e5b314adade9252c2b71a13c314e45bc11c2f74cce0cdfe6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Evening light exposure may be useful",
+          "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae"
+        }
+      ]
+    },
+    "study/44s/sentence/aaf41607caf2b9713f48@aaf41607caf2b9713f48bb8c71e3cde34812c88fe0c12ba386ee932706912c16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Insomnia is categorized as chronic if",
+      "sha256": "77cb156f7dc0cc9787168cc5e4cdb86ba2a6600cd08efa4c1f4cade183fb5f04"
+    },
+    "study/44s/row/9edf2ce26fc22be6ee5b@dd2541293613951c9ebf797e80b2ce57e0088f0448901df2654897565e86a00f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Trazodone 25 50 25 150 Reportedly",
+      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3"
+    },
+    "study/44s/row/30ac54446ee084af4d04@859cbff3da1fca8356d801e595ec268d83699129f52458bf9af4ba26f1741d30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
+      "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
+    },
+    "question/mcq-b279e83e228404a30ed965fe/current-practice@8c3db5ce0e6576a82d72f80e9e23615d51eb64b69e66e5427ad6c425af340331": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "The long-established treatment of choice has",
+      "sha256": "8ff9f456e5a66f1cb8a201b7ac72f5f9650e405c55d22db0ee5345a1824c255d"
+    },
+    "study/44s/sentence/abc12155612a17d142cb@abc12155612a17d142cb3d11b5d22a85dbfa3ed5e77ddfabc927b94fc7ef958a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Other important side effects of dopamine",
+      "sha256": "3ed9856c85b96e771f17c93b309ecc40c0ada15720829491d2ea6bcc3c240850"
+    },
+    "study/44s/row/43ee689954f4cefb6b36@43ee689954f4cefb6b367304ec768bcac7c8ace40d5fd39feffafed0cf6dc475": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Sinemet 0.25 4 mg 0.125 2",
+      "sha256": "b2be871c6e2d2560e2f2464ca735cc7a68d89ac6b9bdbdc7dd63ca93169a2f2c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Parkinson's Disease-Impaired Renal Function 2.2 Creatinine",
+          "sha256": "6baf72d3a927bce2cd4c5ee30e595af743d06afe20c64750f629c302fe6084ac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "The long-established treatment of choice has",
+          "sha256": "8ff9f456e5a66f1cb8a201b7ac72f5f9650e405c55d22db0ee5345a1824c255d"
+        }
+      ]
+    },
+    "study/44s/sentence/28beab666759fff8dee6@28beab666759fff8dee61b77f173cee183ef71878c6074ee2af849d4fcec75af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Doxepin 3 3 6 15.3 doxepin",
+      "sha256": "78163c5bc4f28a878acd989d3baf76e9ee02853e8062aee3bd93ab656081c097"
+    },
+    "study/44s/row/d2ee8d8127ff81a3ce2f@dbacba677bed66c62d4efd4791010d606bdd262d66b5a5b6cc3753a3678c7939": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "The distinguishing features of these conditions",
+      "sha256": "54284c8cc1404d4ab911aa1146b5f7dd6a32d0932b4d3017287cadbc29cb809d"
+    },
+    "study/44s/row/58201584a6cca462559a@19d46e5982f5bf5d6317d48827b8bbce2dbeee2962094fa657568c393e51abee": {
+      "source": "Harrison 22e",
+      "locator": "p. 218",
+      "firstSix": "If awakened during or by the",
+      "sha256": "7d32b7c0df37e79548514eeb0ac646aefd821aa82b7776a8a74bfaff9465b5bc",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Additionally because RBD is associated with",
+          "sha256": "5777e60b82f112efef861d98ae2b67b7cd21f660d874a59b1330147d4d60616d"
+        }
+      ]
+    },
+    "study/44s/row/614e1657e6a1d7cf87ee@83193a3461e82ce17dac5c49c975eb6c53ea39289ee1f2451b9ca8b900076a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Suvorexant 5 10 20 12 Next",
+      "sha256": "d57e6d9a0196e489ec9fa304a00be6b24f9fb7ade211c6345af67442f4c299e0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 660",
+          "firstSix": "Lemborexant 5 5 10 17 19",
+          "sha256": "399b18917b980a72486174a5d0280634c04395b3a78d8a983c3fb9723425628d"
+        },
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Daridorexant 25 50 mg 1 or",
+          "sha256": "b8ea54cbf41ad3805d8ac3fb6b284648871a99800b25117842a80fe2a3cb8102"
+        }
+      ]
+    },
+    "study/44s/sentence/85fa78c8f88404e615be@85fa78c8f88404e615be7477507d847916f36718bc6b71c14448cb78a4db4755": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Eszopiclone 1 1 2 6 Reportedly",
+      "sha256": "c2f2521f95c19a6187be35a01ee651901b72431553e8fe31e6a1acf3e5ef1fdc"
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/option/3@3c26c2df43c562258bc2826ec1037768a348355b1f3485391e703a4dc9fe9ce2": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+      "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08",
+      "also": [
+        {
+          "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Z-drugs zolpidem zopiclone zaleplon for insomnia",
+          "sha256": "12e7e1733f5d109d5eed7db4b6f905db83a8e1d920f41ff8d25210beb039623b"
+        }
+      ]
+    },
+    "study/44s/row/c9c47fdc9999d6264ceb@c10033d3bee5585a932c9f9c594cb5f7708f4a7bc019731339ec08cb5486e1b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Evening light exposure may be useful",
+      "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae"
+    },
+    "study/44s/sentence/e577bcc2a79d0f6ce00a@e577bcc2a79d0f6ce00abb4756a610ec8a124ac4ac4a6339ce2a90462c3377e4": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "איזו מהתרופות הבאות לא מתאימה להתחלת",
+      "sha256": "846e58704fbd9981feb54e105e96b7dcc1fc0c28ddf60c41e1f5a71851054daa",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "MAGNESIUM 95",
+          "sha256": "0bdf25da297888cf46fb2200604e91d02038d4d412182e8e6f6275a0be3e8d4b"
+        }
+      ]
+    },
+    "study/44s/sentence/26879a462878df07273a@26879a462878df07273ab2b142102102b0c889c14704b2845c2621f6c5b9b06b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Exercise but limit exercise immediately before",
+      "sha256": "456efc5acf2aafb69c4e61d3363cea69392445dc2034a4a14828db858f7067a5"
+    },
+    "study/44s/row/eab13ae01122a60c9851@eab13ae01122a60c98513bbcacdf4a8f59da8fc4c1e90cbeeedf6cd7bd772a7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Cognitive therapy in CBT-I addresses the",
+      "sha256": "5d4e0f3049ec7f468a4d9390ebb652ad631382f52a4e28193759872115ccb982",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "This is essential to be addressed",
+          "sha256": "356d92d3e410fed2873be44599fa3473406840215b1f455bbfe8cfc54ea1b70b"
+        }
+      ]
+    },
+    "study/44s/sentence/5e3f511c5b070dec4f39@5e3f511c5b070dec4f3922881c1fabe3330f31a582a45be75916acbcbbfa5ea9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Limit liquids in the evening",
+      "sha256": "e2cdc5f1280fe2cf65f8bd74f9622af57d1b45de9a06c24c6f0f8203880075e9"
+    },
+    "study/44s/row/00b28aeda430fa39f74d@3c4baec502fa48610c5a0d5e31a10836668447a9e4175451da1684b669b512fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "For a regular pattern to develop",
+      "sha256": "1773323a72838cfa0e7a4b7a15b4f197a7cfa023b42bab452807dc16cdb6864f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Patient must get up at the",
+          "sha256": "b9c196fb5d9116804c47fb5f388b214763dd7e77a713ee188bde61b14a8cee82"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Daytime napping should be strictly avoided",
+          "sha256": "e4ba45028d2fd690fed09997751e0091ef634dbbb68882d33d0bb89ac5856829"
+        }
+      ]
+    },
+    "study/44s/row/1b4afa8d3842fade9c45@3c4baec502fa48610c5a0d5e31a10836668447a9e4175451da1684b669b512fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "For a regular pattern to develop",
+      "sha256": "1773323a72838cfa0e7a4b7a15b4f197a7cfa023b42bab452807dc16cdb6864f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Patient must get up at the",
+          "sha256": "b9c196fb5d9116804c47fb5f388b214763dd7e77a713ee188bde61b14a8cee82"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Daytime napping should be strictly avoided",
+          "sha256": "e4ba45028d2fd690fed09997751e0091ef634dbbb68882d33d0bb89ac5856829"
+        }
+      ]
+    },
+    "question/mcq-476829026c423ba8077e589d/opening@6582d653356e5207d3be4a1dbd5e799c3eab5c4b3dcf55adb62b92f0402d3373": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Trazodone 25 50 25 150 Reportedly",
+      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3"
+    },
+    "question/mcq-0e047bf953f0e6f426a35fb0/current-practice@5297c943300440884d8204b8c23fb45ac4d409d3d236f3bf33e35064e83911cc": {
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+      "locator": "section: Secondary RBD due to medical condition",
+      "firstSix": "There was insufficient and inconclusive evidence",
+      "sha256": "32c7a2a777f088c041bfcfcfd04f2d52b1ad53acc29d298b88c19022d8c67f5b",
+      "also": [
+        {
+          "source": "guidelines/EMA-Circadin-prolonged-release-melatonin-EPAR-product-information.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "NAME OF THE MEDICINAL PRODUCT Circadin",
+          "sha256": "9c560537ebdbb8f1bc2921c0649fb25b291f018f1f7142d6e3708ae1849bbc28"
+        }
+      ]
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/current-practice@5297c943300440884d8204b8c23fb45ac4d409d3d236f3bf33e35064e83911cc": {
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+      "locator": "section: Secondary RBD due to medical condition",
+      "firstSix": "There was insufficient and inconclusive evidence",
+      "sha256": "32c7a2a777f088c041bfcfcfd04f2d52b1ad53acc29d298b88c19022d8c67f5b",
+      "also": [
+        {
+          "source": "guidelines/EMA-Circadin-prolonged-release-melatonin-EPAR-product-information.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "NAME OF THE MEDICINAL PRODUCT Circadin",
+          "sha256": "9c560537ebdbb8f1bc2921c0649fb25b291f018f1f7142d6e3708ae1849bbc28"
+        }
+      ]
+    },
+    "study/44s/sentence/ba66d9584aa975a78c55@ba66d9584aa975a78c557fe10c42a5d1c2ae90d30b54528d81260be75fa02734": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "These agents may be particularly useful",
+      "sha256": "a1b45cf72f76c94909559e277ae7d5d015b697d05fb117ae418835fe3c928fa7"
+    },
+    "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/0@f90f184c4659b2a051aadc6ab57e6cfb173fec256601ca4868455f0d6b3f346d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "Therefore it is reasonable to withhold",
+      "sha256": "75d8281d48b41919a53de440f1b760dfd9533bbfe5004a3920b19ecd06c229f7"
+    },
+    "question/mcq-7049069651d5b4f5ebce9c85/option/3@67c9099375080957448d358e558fd8b3e0857df951c86d9f1618db67ead49457": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Guidelines only recommend these medications for",
+      "sha256": "d8735f4a99f9d217749e2389b981f857108c5f9ce97f3c017d3d33ac813c4b1e",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+          "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08"
+        }
+      ]
+    },
+    "study/44s/row/30ac54446ee084af4d04@2488299bf0faf884852633512fdf14671ca14452670eb6f4460b0926d0f11625": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
+      "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
+    },
+    "study/44s/sentence/0f8c01d4902fa3809623@0f8c01d4902fa380962385f70c0aa5865f4873601cdfd8b6021ed221339e6c67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "The half-lives of these medications particularly",
+      "sha256": "2a930bd9291e5dadc6af9ea68bd68cf769efb3c2e97e74e25b134fc179d7306d"
+    },
+    "question/mcq-0ef836834364188309e0fd07/key-note@8bc61cb7ff5b887fca9eb4acc0fdcc765db0546388b547f9885316c21946ea76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Therefore ASV is generally not recommended",
+      "sha256": "d2c874e59ec9d6f603db7c5a839df6f3f9836cff8177bc0347e0c10591484426"
+    },
+    "question/mcq-476829026c423ba8077e589d/key-note@d5faab249e62a7e8fe0e192e63ea41568629f004215c1073fcb1a984a0aa1434": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Trazodone 25 50 25 150 Reportedly",
+      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3",
+      "also": [
+        {
+          "source": "guidelines/PMC5263087-AASM-2017-insomnia-pharmacologic-guideline-Sateia-fulltext.html",
+          "locator": "section: Trazodone for the Treatment of Chronic Insomnia",
+          "firstSix": "Recommendation 9 We suggest that clinicians",
+          "sha256": "9a7281d85797be18a8aa93824b27a5b32dccc55348316547154dd13df3f14dbc"
+        }
+      ]
+    },
+    "study/44s/row/49900f97ac7368d21b29@7b123f6f898e1f83636eacd1a0e7e68c93a34fde9b7b4099470913115abc0478": {
+      "source": "Hazzard 8e",
+      "locator": "p. 651",
+      "firstSix": "These consist of stereotyped movements that",
+      "sha256": "7d6ead3ea4ec1f19dbe4296f4a5dd5b5a30aac4376a4e52d2b98d4b0c6473bc2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 651",
+          "firstSix": "PLMS last between 0.5 seconds and",
+          "sha256": "ba921911a3a90e6dc3ce2367a72a15cf30e20f361650102fd0c2baa8cf9e0a4a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 651",
+          "firstSix": "At least four movements in a",
+          "sha256": "c27750fb992b7f7a6f87d73b186e466a97c334cf397f03472535e2845b704f99"
+        }
+      ]
+    },
+    "study/44s/sentence/33d27e8373ac9f68936c@33d27e8373ac9f68936c53c8cb7263bc27ff4c4569a28a849175177ef146590d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 651",
+      "firstSix": "Periodic leg movements in sleep PLMS",
+      "sha256": "5d659270af935414f450e89ad4b72ef6356007d4c07f7182c0c2622c49be1265"
+    },
+    "study/44s/sentence/4ff8ed4f07d53acce88e@4ff8ed4f07d53acce88e154130fbd32c32c5ea641297460c73b3e6bc35b9366e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "By definition the symptoms occur while",
+      "sha256": "48d642e225794666c1892b77092cf8edf6b1b552738fd24e8806bb5552ca4544",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "The symptom of waking up kicking",
+          "sha256": "f62363ae5379a86b42417600167c86bb1a623133a84c98b4c7c3b6ffc2cb0a66"
+        }
+      ]
+    },
+    "study/44s/row/0a9d025976dc2b9a89e4@7046662f028ce967666ccb2e7bdf339731052474ef15a8069d4241fcdc7eaec5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 651",
+      "firstSix": "The other defining features of RLS",
+      "sha256": "bd08e702c78c1fad5f75933da00978080aaa4484dbbca990ebf2d4ae45b46de5"
+    },
+    "study/44s/row/58201584a6cca462559a@0805b113c3113b58dfda176cd5c9f40be5627dcdce05f8506ab456acfd94e951": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "These dreams frequently involve scenarios such",
+      "sha256": "ba04c649827bf8432ea26a968490f31e66e56f60603e1a8e8f8d0004439d8765",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 655",
+          "firstSix": "If falling out of bed has",
+          "sha256": "2742388d63c4268248f22bd13d0341369d9488484f97d4b75978b76bf8c4b3dd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 654",
+          "firstSix": "Because RBD occurs during REM sleep",
+          "sha256": "0ab5078363ca3db94e3f009f93dc450263a1be668c2c2a32894caa05cb935795"
+        }
+      ]
+    },
+    "study/44s/row/ce9f8626c4596592e3f0@e86f144c552e38a031269696847f2cbe999da8db77ae2b044a9ba096e1da5218": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "PSG should also evaluate for sleep-disordered",
+      "sha256": "4d00bcbe8b209785b7a0731436e95523b177ae2f442354e6473d92e7e985e292",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 646",
+          "firstSix": "The paradigmatic patient with SDB is",
+          "sha256": "f49d3863939e57a4ec8eb2db7d90d31077ec7a00b91f44c6f92acb660d0dbe75"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2277",
+          "firstSix": "The episodes of collapse are typically",
+          "sha256": "43cda8b264831b7d0462538631e042131342b17777791495c2d41570cd098eea"
+        }
+      ]
+    },
+    "study/44s/row/c9c47fdc9999d6264ceb@01b7a747611200627260f721d53eb78f1d88c415ba41f5bf923e463196ba29d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Patients with advanced sleep-wake phase disorder",
+      "sha256": "991c20cb103a2efaf74754f5171458c0c606a2ce853966e7b0e858b3f3fd77dc"
+    },
+    "question/mcq-940e1a2218bb564522f838ea/option/0@05bf10fc50941191b51ca2967f76f33dbfdf9824e866f2918a3ba6b8a004cfc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "The side effects associated with this",
+      "sha256": "9d735aa5e5464f42a99424945bcf7e6e1872ec40d46b2bdbcadea52a270e4322"
+    },
+    "study/44s/row/00b28aeda430fa39f74d@6ea4b69e406eabc10d326cc129b7109255567024e17367bd9608ba80362c7e7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "The amount of time the patient",
+      "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
+    },
+    "question/mcq-9853121ad146bcdb877b2b19/option/2@f931fe49eb11e285723dd1df6fb3813cd1e86dec61de9605f6d2594f091ec809": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Many patients who have Cheyne-Stokes respiration",
+      "sha256": "9d4b196efdc71fea02abfb9aeefe9376706421a9df15836681aeed0c79dee1ca",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "The AASM suggests using low-flow oxygen",
+          "sha256": "c086d4abc1554cd6c710540927de4bf17aa0b726bef318d4ad21c2c1fb6800c0"
+        }
+      ]
+    },
+    "study/44s/row/1ea7f273dea552c0f9ad@63c1771328c445ef5b5717bd23fbb48bf5d281b737497093ad4632cfe959e58e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Epidemiology Delayed sleep-wake phase disorder is",
+      "sha256": "65b9b9ab97fb1b99e5b314adade9252c2b71a13c314e45bc11c2f74cce0cdfe6"
+    },
+    "study/44s/sentence/4cef84c94bc406f27621@4cef84c94bc406f27621d1c33e91e986db9d38fed74999df5252933f52b0e52d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "Estimates of augmentation on the long-acting",
+      "sha256": "0894408121987ebff4a138ad556f7ac3cd52bb099609f0110ebe15f1974a88ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "The risk of augmentation is higher",
+          "sha256": "bac8b77a89167300c1b75df7481c5251df5f3a40d0951aa272c17a8ea94f56cf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "Augmentation is much more frequent with",
+          "sha256": "0887c290fd39ad6084211905248e2c72e2cfa0ba75e3c119cd70f414561b2591"
+        }
+      ]
+    },
+    "study/44s/row/7d3f768b0be3a37bad03@039d836de6e2a84e80075f628a525c7464973bf74fe96ed5cbd204c59e97f28d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Irregular sleep-wake rhythm disorder is commonly",
+      "sha256": "b71cf9333b331c994f19b1573caa17a2d36ad04dcc56c51ca182a62dea03e6ff"
+    },
+    "study/44s/sentence/3ce8887f38cbfdddcab3@3ce8887f38cbfdddcab385882b4511fd9fa86f39b9c2681e2b624794ab4cb3ee": {
+      "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+      "locator": "section: Magnesium",
+      "firstSix": "Consequently RLS should not be treated",
+      "sha256": "77ff8eff08e17e47906b82d881296fc207abdfc1f296ef3197955578529d2f33",
+      "also": [
+        {
+          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+          "locator": "section: Magnesium",
+          "firstSix": "Oral magnesium administration is often anecdotally",
+          "sha256": "a00f6b7e22b8ee9038082955ac58553aa3775a88926f09807a59aa915d86db28"
+        }
+      ]
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/trap@e903fb55606ccb9d9e100928db68fd33b18ce100baf93911043905b9ee80704c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "SDB can cause RBD-like symptoms which",
+      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
+    },
+    "question/mcq-7049069651d5b4f5ebce9c85/trap@034ddae33c451a9fd048be290d4e3d7ed3f23555769df1f31a05b2532089e2c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Cognitive behavioral therapy for insomnia CBT-I",
+      "sha256": "4f8bfad9bb360e970f8cf19255fe0d0e686a7ab34f67bde7756d303fe833c8dc"
+    },
+    "question/mcq-b279e83e228404a30ed965fe/trap@4a12e59853c81a53be0f0a9903834ff3cc9857707b9e615a31d2bb3c9bc1c483": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Low-dose opiates including methadone can be",
+      "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "Carbidopalevodopa can be used in patients",
+          "sha256": "a411836586fec496bce705984a925870d390b507afa41c022a88dd08f73d6747"
+        }
+      ]
+    },
+    "question/mcq-eaf42bce966a048033565886/trap@505d502783fb7792c40bcf5cd9a60eb585e0c0383a459030fcc04a80211d489e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Insomnia is categorized as chronic if",
+      "sha256": "77cb156f7dc0cc9787168cc5e4cdb86ba2a6600cd08efa4c1f4cade183fb5f04"
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/trap@d4ac00e40539d3680cea642bedfd844009f345a03b37fd12c9a0f23dc4a0ebaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Guidelines only recommend these medications for",
+      "sha256": "d8735f4a99f9d217749e2389b981f857108c5f9ce97f3c017d3d33ac813c4b1e"
+    },
+    "question/mcq-b7bab775e701c6dacdbdbbcc/trap@401172944bb632ce3ba757673ab9b698b8c32d1dc9edf627868a8945ec15ba09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "These agents likely have similar efficacy",
+      "sha256": "d19e14d6b99373b2341f15ebdae3cbd59b2751cfabcad80fee2c58514eeb1b45"
+    },
+    "question/mcq-0e047bf953f0e6f426a35fb0/trap@851cac86a742467480899eb56754951b3fb2495419a7752164dfd0387e68a661": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "Well-recognized precipitating factors for RBD symptoms",
+      "sha256": "3b993585ce2047c3a431746f54e116465608097ac45e300fa4211b386bf8e235"
+    },
+    "question/mcq-b279e83e228404a30ed965fe/current-practice@14234b73ec815ab48f739d4b413149fbdbaa3f3f980b8e4e3ba8638f7d8bf56c": {
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
+      "locator": "section: DISCUSSION",
+      "firstSix": "37 Thus in balancing the risks",
+      "sha256": "5ac779887e4e154a4efc14fcc4fee23bf02592eb828057f76bf3adc560c160b1"
+    },
+    "study/44s/row/4531188568c8ce58b3e3@b82a04b1c12c0c461f3153f2e1423137a1a9e8b499ea5e4deb95d3b9bd7628b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "Although this is the most effective",
+      "sha256": "ff0cea8b9d616100e97e9bfbc37796c415713e68f329602678743875b4989325",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "A more aggressive surgical approach is",
+          "sha256": "2caceb6078bae26249038711d49f608aefb326ba8b528cc8e11422e23fff3e9d"
+        }
+      ]
+    },
+    "study/44s/row/02235a6aae2d650b25be@75a110b3a4c984827abbc2ea78c6493878def91058783db528c47bc4cbe22feb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Side effects include temporomandibular joint pain",
+      "sha256": "56cd0356e04bc400e17383791c13240f50f08d63e1f0bd017fd08bcea13dedd6"
+    },
+    "study/44s/row/0a9d025976dc2b9a89e4@932644f75eead9ec87074cf2fe76c254e60d40b563cae85cb5ce42159a52ba44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "Presence of PLMS on PSG is",
+      "sha256": "2799f3524f089f1ce8d6ef956b182f798efb46fc50a66d1cf8ba1ae4eaca6566"
+    },
+    "study/44s/sentence/4aa631ffa2052adf7489@4aa631ffa2052adf7489a659fc99ab38c5984b475472dacd43a0caf3346bec51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Lemborexant 5 5 10 17 19",
+      "sha256": "399b18917b980a72486174a5d0280634c04395b3a78d8a983c3fb9723425628d"
+    },
+    "study/44s/row/e0676832c5301e7df537@e0676832c5301e7df53781bed381d9200d654afbcd8e82d47c32868c9e5030fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Sinemet 0.25 4 mg 0.125 2",
+      "sha256": "b2be871c6e2d2560e2f2464ca735cc7a68d89ac6b9bdbdc7dd63ca93169a2f2c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "Carbidopalevodopa can be used in patients",
+          "sha256": "a411836586fec496bce705984a925870d390b507afa41c022a88dd08f73d6747"
+        }
+      ]
+    },
+    "study/44s/row/1b4afa8d3842fade9c45@debcb4468f7adde59f356e07f35758f85fecd785e740e53552b7b0b42f825a52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "If the patient cannot fall asleep",
+      "sha256": "4775024ff4346126b873c11502114fc9d64672b2e29063b999f5bb7447d5e4a0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Patients are instructed to not have",
+          "sha256": "91dd8c02bae1b2f967415bbbc76ea6db69fa764416562e720c7a8c3b7533cb43"
+        }
+      ]
+    },
+    "study/44s/sentence/83d93839df750234b312@83d93839df750234b3129ce758189fbc4f435802a293a7c51e3d0bc0e8fa8b43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Due to next-day effects the longer-acting",
+      "sha256": "64349391a794063211007dfa0ab3180dd6da3bf6809bb9c2c35d5d7deb48deb3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 661",
+          "firstSix": "The long half-life of diphenhydramine may",
+          "sha256": "6e0675a2b8fc34641822a8fa906d904495e8f49d651979093ae81a800f2e6600"
+        }
+      ]
+    },
+    "study/44s/row/9edf2ce26fc22be6ee5b@117ff14ff50f6fd9992e550c4b60a015307a894f89c0199c1107390935581d5e": {
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Signs and symptoms of hyponatremia include",
+      "sha256": "e1e945496f653e4995815acb1c6d862c97f16b896f0b60689528e0f442ce1026",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.11 Hyponatremia Hyponatremia may occur as",
+          "sha256": "96b3dbfc18a83edca9772de636bc53feca734fbe1ff0638b129f5146fd377726"
+        }
+      ]
+    },
+    "question/mcq-7d49ade42676d681f447d1c1/option/2@61fa9d882ea667a404dc321a8cf4b0a9dedcf64118d2a83fb3c7cd26766294b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Low-dose opiates including methadone can be",
+      "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
+    },
+    "study/44s/row/b761c4c0470251696e3d@b761c4c0470251696e3dd8900e5cabfaedde59784dbb0ec28b9ada71a68fd69e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Vicodin 30 60 mg codeine 50",
+      "sha256": "6e759882eb4e986776732c422ac7cfc4dbc529698e4e8b7e3e4c222554da6266",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Low-dose opiates including methadone can be",
+          "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee"
+        },
+        {
+          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+          "locator": "section: Therapy",
+          "firstSix": "In the event of augmentation or",
+          "sha256": "b13a61e1cb2f9e717a44f3f0b123390a6b76b2e50e7d85455f7b8a5d770b5aad"
+        }
+      ]
+    },
+    "question/mcq-0e047bf953f0e6f426a35fb0/option/1@f146e68cc1bf1b76c413334483e9744dd0f3515caa4327cca90ef8f503ccdf23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "Nonpharmacologic therapy The most important intervention",
+      "sha256": "8c5f82406ce768254af06c81959d47fbda1f937240d637c02128314c9f1f16c2",
+      "also": [
+        {
+          "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+          "locator": "section: GOOD PRACTICE STATEMENT",
+          "firstSix": "To reduce the risk of injurious",
+          "sha256": "0d57190ad36d75160f9853154ec262db6f95dcda6b70781a4f2aaaca4f1e7478"
+        }
+      ]
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/opening@5f23cc4a60a0f15177dd09272ee02af84d0df2d26f0f4dd8cb19d448d2181208": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "Avoiding benzodiazepines is generally preferable in",
+      "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
+    },
+    "study/44s/row/02235a6aae2d650b25be@01907f313c9fc40793f9affc56520cf70ff051670c794ec24f5a0b84498e1123": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "However comparative effectiveness studies suggest equivalence",
+      "sha256": "58032ff57b7b9745b6bf17b4005f52666ff5859df373c1f5cd149af256843b39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 649",
+          "firstSix": "In general mandibular advancement therapy does",
+          "sha256": "5ee4caa299fba195fb64eec2ea0332a93fe56f437861c0d63f1eb91e127ef233"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 649",
+          "firstSix": "These devices are generally thought to",
+          "sha256": "6cdc5982f274914f6a869e73b94e07fd6caca4cc22f091f80cd42d8b611836ca"
+        }
+      ]
+    },
+    "study/44s/sentence/79d06cf69815ee27a61e@79d06cf69815ee27a61ec084d5f283aa988dd3e61caf90c3f763797ca79c5215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
+      "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
+    },
+    "question/mcq-476829026c423ba8077e589d/opening@2064904fc93ac1b069455a0efe62c345fa3ae982b999c0ed9a98e81357b50893": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
+      "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
+    },
+    "study/44s/row/1ea7f273dea552c0f9ad@07cd2dfa793209a3127ac9a969588af1406be7b6bc46d2da183a9eb319dbf9ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Evening light exposure may be useful",
+      "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae"
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/opening@dd6f4b92efc3c82ceea889e7ef106448b4f36912e72fe3764d31e585b28783c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 654",
+      "firstSix": "Because RBD occurs during REM sleep",
+      "sha256": "0ab5078363ca3db94e3f009f93dc450263a1be668c2c2a32894caa05cb935795",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 654",
+          "firstSix": "Other early signs of an α-synucleinopathy",
+          "sha256": "b5080bf00760f3cedac04b3266277ef12c25919c0d0172bb325e11655f628a6c"
+        }
+      ]
+    },
+    "study/44s/sentence/6bcbfc5a743676a5bf7d@6bcbfc5a743676a5bf7d2d4a6bfb528369707e294eb4b1a7ecffc396cc10bc2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Avoid caffeine alcohol and cigarettes after",
+      "sha256": "f7222d6d27d3f3f0fa2c06978c8a6108f9f04f4ff78e45fc8f066583aee4d199"
+    },
+    "study/44s/sentence/59808384e600c0c437db@59808384e600c0c437db989e2d00467c9dcabc5366f320173e9a2cd20b2ab0da": {
+      "source": "guidelines/FDA-label-Silenor-doxepin-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Glaucoma and Urinary Retention SILENOR is",
+      "sha256": "e26dbac43ae806d732554a64f420d16aeff3dedcc22d42bea92f6da444ff5c3c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Silenor-doxepin-openFDA.json",
+          "locator": "section: contraindications",
+          "firstSix": "Do not administer SILENOR if patient",
+          "sha256": "c270297c2eab25a14cfb540fc124bacac15014fb67ebe5f703426dc16ad409bd"
+        }
+      ]
+    },
+    "study/44s/sentence/eb8c2dc9279267d44519@eb8c2dc9279267d445195810ad8cc3083b3fbd72f6c9cb4b43d12cee70a0a441": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Avoid naps or limit to 1",
+      "sha256": "8189123d46f5a20b467cd1587043c71939d1736be33bc9c19857d7aa308698b3"
+    },
+    "study/44s/sentence/257018cf2bb1311e4862@257018cf2bb1311e4862f4f597a1d35c5810c635bda0a4dc7fbf501a88c6f0d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "The American Geriatric Society recommends avoiding",
+      "sha256": "685d19ff4d48c51a182ee20791539374d4e642af546235e474ea13d4b587cbe7"
+    },
+    "study/44s/row/fa3ae1b6536cf0488c79@32ce3f2d6714fcc526525de3effc2d8b4b4a0a595f9f90121cf1d7d7f927f6c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "The symptom of waking up kicking",
+      "sha256": "f62363ae5379a86b42417600167c86bb1a623133a84c98b4c7c3b6ffc2cb0a66"
+    },
+    "study/44s/row/819469700eb7f38b3849@7e391c5b5497c2e26e5fa7a001db48768988a71d3aeb30a8829d89cfc49142b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Thus each subsequent day the patient",
+      "sha256": "99b60579130c7d3f23cb391747a67360133e0e84d8e726edfcc2c84f3edd65f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 656",
+          "firstSix": "Non 24-hour sleep-wake rhythm disorder usually",
+          "sha256": "0493c81f94225bc52efde886fae8a661c341e44c4dd532094e6f67feb19a8ed9"
+        }
+      ]
+    },
+    "study/44s/sentence/360e54f7eefdfde945a3@360e54f7eefdfde945a3cd42d04de176babfb4778f75f52121e37a6e7c9ab000": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Low-dose opiates including methadone can be",
+      "sha256": "cbac1e6b3bbb81b45cd7e5f2fb6d1ed6e2237558905978737cb467c17a79bbee",
+      "also": [
+        {
+          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+          "locator": "section: Therapy",
+          "firstSix": "In the event of augmentation or",
+          "sha256": "b13a61e1cb2f9e717a44f3f0b123390a6b76b2e50e7d85455f7b8a5d770b5aad"
+        }
+      ]
+    },
+    "study/44s/row/2b711348a25a304ac919@2b711348a25a304ac91978c38bb10c914d6513ee0d5e2287f45ba282a9cee55e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "Since elevated BMI is the most",
+      "sha256": "781c5b11ae3986197b024ed48367332c542b7c32733a02d800ae605e85036624",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "Other behavioral changes that the patients",
+          "sha256": "28a9cbbafe607b6ec3119e151372924bcd8ea94b634ff88b12e33a53104862a5"
+        }
+      ]
+    },
+    "study/44s/row/9edf2ce26fc22be6ee5b@d518d2eca4a4361e563e3f8fe805ebf5924e29ae1a52b8d4f3fe84093fccbdae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Trazadone has been associated with daytime",
+      "sha256": "06e67faf3be177d1391b1b379a2e2d58ddc7e2951d089643b0903edf333f3ff3"
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/option/0@2771f3ad8e1039ffefc9c4b02045d8e0fdee49ab0b8d2dedead86e9370e0d945": {
+      "source": "Hazzard 8e",
+      "locator": "p. 654",
+      "firstSix": "Epidemiology RBD is a male-predominant syndrome",
+      "sha256": "f89dbfd52b272b2bbf13cdcf7551561fc86d4df246a3ae3783545a0d9d1e32b2"
+    },
+    "question/mcq-67281ad28b8b20a5cc1bcee0/option/2@947694e3289de08ace0b75fa9ac26db650c61f692467380faa5ec5e7aa8d9709": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "TABLE 44-1 POTENTIAL AGE-DEPENDENT RISK FACTORS",
+      "sha256": "bccc6e8bb6774b00028aca59c8198c7a7d899f91458c5f6f744982236aad9b4f"
+    },
+    "study/44s/sentence/e5dddb27db98a2096502@e5dddb27db98a20965026e01011432f775d531d137a65269a884994ed236b332": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Keep a regular bedtime-waketime schedule",
+      "sha256": "62cf85b1bfb079d5c0d32f6b8c666c8bfb5cc2ebc8163a9b9c3cbaac8857a7d2"
+    },
+    "study/44s/sentence/57ff5a148a19eeda5763@57ff5a148a19eeda5763f08af6764cb59c18c3b3dd6cb9a9d66e2b0574ead13d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "This procedure should be repeated until",
+      "sha256": "cb4474bbba9765083ac2be5bd2f01db2d422f05f2732ee31b1545ab4d78f5669"
+    },
+    "study/44s/row/1b4afa8d3842fade9c45@e906f2bb5a2a0bac0f760d4ca07102055e6f18e5d96383d56bc643dff532c00a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Behavior is repeated until patient can",
+      "sha256": "84075d8b01e85d949ee1048430f536edf4e3e5fd1a8e9a9651df8462bd30b6ba"
+    },
+    "question/mcq-7d49ade42676d681f447d1c1/option/0@c8fc7b699354ac2bb2e4322631868024ca2f71d58b531b4cf128ec22e3f150ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "The risk of augmentation is higher",
+      "sha256": "bac8b77a89167300c1b75df7481c5251df5f3a40d0951aa272c17a8ea94f56cf"
+    },
+    "study/44s/sentence/9e03d621141b7198c283@9e03d621141b7198c283e811ed013b5cf83209f22a74c1eb068defb771f38bec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 658",
+      "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
+      "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 658",
+          "firstSix": "Furthermore sedating medications can lead to",
+          "sha256": "a9fc416be1b3d1e8b0d4fcf5d2b17d298bcd1f40f8c795cd00b45df313617ec7"
+        }
+      ]
+    },
+    "study/44s/row/7d3f768b0be3a37bad03@32987f7c57ef004be8e4e53e173ba94f837bf4821b91ef7d70688d1e115703da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Patients will generally sleep for less",
+      "sha256": "dfbe59b41a2dc66b9c42ad263b66c711eae6274c6529f7cf5cdea9923074531b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 656",
+          "firstSix": "Irregular sleep-wake rhythm disorder is characterized",
+          "sha256": "82a570e0bea2f32df3f6c3a8b84b2d514a4c30e2cfca71f7aeb0a13ef673c777"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 657",
+          "firstSix": "Patients with irregular sleep-wake rhythm disorder",
+          "sha256": "8423ef75ec85aee38f2951a9d85268ad504ef30518d87ec3b90f2c47a31dffaa"
+        }
+      ]
+    },
+    "question/mcq-b279e83e228404a30ed965fe/current-practice@62b02bde51e8b091e9a763b42cf3f8fb2c76478efd02e02a52a6d344f7383b95": {
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
+      "locator": "section: DISCUSSION",
+      "firstSix": "15 38 This CPG also has",
+      "sha256": "9b50541b2de59d075e63817fa7f503c57103b8356c20769c227b4d2ad1728e9b"
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/option/1@2718b6ca9767e77ef0ab4894cdc162f925d857a810344a81462d3e62c96f4336": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "SDB can cause RBD-like symptoms which",
+      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
+    },
+    "study/44s/sentence/21e96be7d64fdd54fee1@21e96be7d64fdd54fee1a09de06c3b3e1d35571afdfef32f71c2a287ecd472ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Patients should be educated about behaviors",
+      "sha256": "cc091e2ea4e4f00672f3a398ed4b160e2c11838f09374a2809c12e4f9c15f61f"
+    },
+    "study/44s/sentence/549e1e7a566de4b18cfe@549e1e7a566de4b18cfeddcd03270d98b61bb2326922026d1d4f146412573bb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Daytime sleepiness may increase early in",
+      "sha256": "da44739fd7f91369d73969f848bf64ab9a8aee7a27c296aba6c9be11b56c68bd",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "For older adults gradual adjustments e.g",
+          "sha256": "4b5019033f40d10262282776b26db9449d96130c139067c1d7a876f101162e49"
+        },
+        {
+          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
+          "locator": "section: Clinical Reservations on non-pharmacological approaches to insomnia",
+          "firstSix": "Non-pharmacological insomnia treatments are usually well-tolerated",
+          "sha256": "e0cac92f08a0216aab3ff65d9559d40b240fb99219db1ef985a92e8fa9184623"
+        }
+      ]
+    },
+    "study/44s/sentence/3a06d6f820554f2d3721@3a06d6f820554f2d3721591c12a9112b2683c3041452ffd074125b483dd458c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Suvorexant 5 10 20 12 Next",
+      "sha256": "d57e6d9a0196e489ec9fa304a00be6b24f9fb7ade211c6345af67442f4c299e0"
+    },
+    "study/44s/row/819469700eb7f38b3849@433d870e975812126080f8e821637f369d5113c910374f91c0835447dffefb16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "This agent is only approved in",
+      "sha256": "f051d86f2c768c76403ad92ac1a4f404fd4084584b66757dc576680a62b39961",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 657",
+          "firstSix": "Tasimelteon is a melatonin agonist for",
+          "sha256": "c643fcebfeb227ad40cd6fbbf4cb0180d1816ccf07ed8d5f2bf508b9d4bda56b"
+        }
+      ]
+    },
+    "study/44s/sentence/24a06d06e01ed9967a16@24a06d06e01ed9967a16c3632cc1a2a0e75518cdf8b21e453ae10817ba27ef55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Temazepam 7.5 7.5 30 8.8 Psychomotor",
+      "sha256": "7cbaaeaf76cda479388d72c08655e1535fda4203f1b4f800455e07e50dd790a7"
+    },
+    "question/mcq-0e047bf953f0e6f426a35fb0/current-practice@8ba3a6c5898fc176005d34ef1635c038efdf4cd0b3e506f44d56564ad6ac7c3e": {
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+      "locator": "section: Secondary RBD due to a medical condition",
+      "firstSix": "Dosing of immediate-release melatonin to address",
+      "sha256": "0559c941f3bfbdb68d99adcbe0fae9f9616e7cdc6164f26bea1ce60ffda16a62",
+      "also": [
+        {
+          "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+          "locator": "section: Secondary RBD due to medical condition",
+          "firstSix": "The TF identified 1 randomized controlled",
+          "sha256": "d59925c19b900e20b161e82d16f3b8c682978172b7cbd4c08d44932bc8f4348c"
+        }
+      ]
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/current-practice@8ba3a6c5898fc176005d34ef1635c038efdf4cd0b3e506f44d56564ad6ac7c3e": {
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+      "locator": "section: Secondary RBD due to a medical condition",
+      "firstSix": "Dosing of immediate-release melatonin to address",
+      "sha256": "0559c941f3bfbdb68d99adcbe0fae9f9616e7cdc6164f26bea1ce60ffda16a62",
+      "also": [
+        {
+          "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html",
+          "locator": "section: Secondary RBD due to medical condition",
+          "firstSix": "The TF identified 1 randomized controlled",
+          "sha256": "d59925c19b900e20b161e82d16f3b8c682978172b7cbd4c08d44932bc8f4348c"
+        }
+      ]
+    },
+    "question/mcq-0ef836834364188309e0fd07/key-note@cb811d71f0ccf560b05e570ec7b211a8b65b62b0c4e7f12cf49fb6adce376237": {
+      "source": "guidelines/PubMed-40820608-Badr-2025-AASM-central-sleep-apnea-treatment-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Treatment with adaptive servo-ventilation in patients",
+      "sha256": "7a7b0029c19ce665c552f834d6f9f1bbd87b3089839be86139a22ee7b1fb5a0d",
+      "also": [
+        {
+          "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+          "locator": "PDF p. 68",
+          "firstSix": "The use of adaptive servo-ventilation ASV",
+          "sha256": "c705cfb008f941ff9829c39d73fe75fba8f32ba316d5f0d52beeda03fdefda91"
+        }
+      ]
+    },
+    "study/44s/sentence/f5c131c8cbae04b6a36e@f5c131c8cbae04b6a36e07bc8b6f3997cba10cc316bee101c3605787c1c1c7d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "When sleep efficiency has reached 80",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
+    },
+    "study/44s/row/218a32b1903c5ac0fc5a@218a32b1903c5ac0fc5afbdfd007cbc82362f855551b34702b41abac711dad9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Image rehearsal therapy may be helpful",
+      "sha256": "7e9302a3b2f68cc93fc32c43bc69729e050a5edfbb5734ca1ca7498ebcbd85cf"
+    },
+    "study/44s/sentence/52981b019a404bc454e9@52981b019a404bc454e92a6e86b59de8222f3f45a6c1f67d18a0297db5a286e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Behavioral disinhibition is a potentially dangerous",
+      "sha256": "7ef7fe34f0d6e1883e73082f227a903ce2679306baab557b74815d385846f606",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.3 Impulse Control/Compulsive Behaviors Case reports",
+          "sha256": "b9cd882903b39f046fd627d07639b85921ccccb5bd2b540fadf9d33c20eee923"
+        }
+      ]
+    },
+    "study/44s/sentence/4541b1652edbd47a490f@4541b1652edbd47a490ffa6cfea1ba944798ee4d20ec9869ae7233e4d897bf2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Clearly benzodiazepines and opiates may have",
+      "sha256": "60c18091a17ef5d9c738a0bead571920e63d584d50e586f1b3b2301db2466ff4"
+    },
+    "question/mcq-7d49ade42676d681f447d1c1/option/0@5ebe51f76f0f9febe8ba476f4ced3cc01487038732f49caad4e538c81c2425bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "The long-established treatment of choice has",
+      "sha256": "8ff9f456e5a66f1cb8a201b7ac72f5f9650e405c55d22db0ee5345a1824c255d",
+      "also": [
+        {
+          "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
+          "locator": "section: DISCUSSION",
+          "firstSix": "For example dopamine agonists or levodopa",
+          "sha256": "49fd5cb804d23cc56e74b948f5c239eac9a8e114cc51e3e7cb42719358d10911"
+        },
+        {
+          "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
+          "locator": "section: DISCUSSION",
+          "firstSix": "37 Thus in balancing the risks",
+          "sha256": "5ac779887e4e154a4efc14fcc4fee23bf02592eb828057f76bf3adc560c160b1"
+        }
+      ]
+    },
+    "study/44s/row/ce9f8626c4596592e3f0@06942d29701d9598fa0c20685e9941324f98d186aab894c7e3288204c7eb233e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "SDB can cause RBD-like symptoms which",
+      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2"
+    },
+    "study/44s/row/4531188568c8ce58b3e3@62717ffbf78031c0ab411a1c7b1a634ffde31535f1a6ae125d9e637b8644929b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "This procedure has variable success rates",
+      "sha256": "812348b50bd8837e31aa7e0d797d364e774e198514ee7ac32872cb6340b9fb1a"
+    },
+    "study/44s/row/49900f97ac7368d21b29@5243d5c475f5f089df04e9f3316a7bedcfbc7309a3979bcccccf2a2e47fc609d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "PLMS are seen on PSG in",
+      "sha256": "e331ab5907e33238f6c69ba5b1fedc1dca3650827f332c8272051add9041ceed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 652",
+          "firstSix": "The presence of PLMS often does",
+          "sha256": "72055e41becd2c125ce759b5d8991c8091e1a7bf9d6e826326200aaefebbc82f"
+        }
+      ]
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/option/2@cda96a6bc821b9905c6977baec9bb1ac189e49f7067484206eff2b0180556f69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 654",
+      "firstSix": "Up to 90 of patients who",
+      "sha256": "7ff7f9243083599eef03634c53eaed4aa4b51a7df4cc8d425260fad96a6127d7"
+    },
+    "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/0@1b1fec591365b685746b7a53426ebb7c0ae88a41e86b919b748434b28493653d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "In patients who are sleepy and",
+      "sha256": "5a64a74395b54db6d8315236672fe60f0f84d1bc4fa7210e52e133e0c2074b1b"
+    },
+    "study/44s/row/45763d9f3bba1e8b0fd0@9072f24859b55b8e7c7467eb3e6a045e70b73cb9c864c50a4ed45ffc316e3951": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Doxepin 3 3 6 15.3 doxepin",
+      "sha256": "78163c5bc4f28a878acd989d3baf76e9ee02853e8062aee3bd93ab656081c097",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 661",
+          "firstSix": "The duration of action for doxepin",
+          "sha256": "5808f5e1e4c46413c260999113fec9183c066732fb221be45d199c8962bb2d97"
+        }
+      ]
+    },
+    "study/44s/sentence/a1d77b4b9960db50caab@a1d77b4b9960db50caab312b78bdc04fc952f09a3da154ec899a6c86a314044c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Major adverse effects from these medications",
+      "sha256": "cc3c31515701cfb596a425521c5e5826fa30e42dc4d4d54195b8c5d2d6b44a52"
+    },
+    "question/mcq-eebcff8ec2efad1443c4bb06/option/0@aeab8a89e8c32972d1e25d6d08311b64a98670c2f3715ea71167d5223c20e918": {
+      "source": "Hazzard 8e",
+      "locator": "p. 658",
+      "firstSix": "Insomnia is more prevalent in women",
+      "sha256": "c70a8aafb084c5acd9d586761b65b2847c309ca039aa1faeb46fd5fd298e2d0e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 651",
+          "firstSix": "RLS is 1.5 to 2 times",
+          "sha256": "10f41b85dbd2c005098b1572436e82e53b9d7c051c57b9560006acbc8419545b"
+        }
+      ]
+    },
+    "study/44s/sentence/af3c99b7f4b8a5775cfc@af3c99b7f4b8a5775cfccd0bfdccf2bf78bc87545cbf39e82b418def0c8e8fec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Major adverse effects from these medications",
+      "sha256": "cc3c31515701cfb596a425521c5e5826fa30e42dc4d4d54195b8c5d2d6b44a52"
+    },
+    "study/44s/row/75804d78606b8e3efbaf@75804d78606b8e3efbafa70e03bb4abbf004b8386b257d065aeb56c572454fbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Tongue repositioning/retaining devices can be used",
+      "sha256": "043ab42f472a71f4531caf4f5d3c0225f9f54e2a286d13f0e0c58eeca0ca50c2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 649",
+          "firstSix": "However these devices have been less",
+          "sha256": "a6857a813b9f76bffffd8b27b4c067afcff092fdb6f5bd0aec87bd805a180072"
+        }
+      ]
+    },
+    "study/44s/row/d4e4480d717533b7d6fa@d4e4480d717533b7d6fa77a4176c910596c99b290463a05f2519d6bb9d194db1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "In particular positional techniques to encourage",
+          "sha256": "61124acab44b81b157e54c73a55b736048129a1ddcddd4ce14962d76ec685222"
+        }
+      ]
+    },
+    "study/44s/sentence/608ae8c5ee272f8673eb@608ae8c5ee272f8673eb5492f7c0b1ec5ee2c9071ca9f6843a80a6b889576dba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Zolpidem 5 5 1.5 4.5 3",
+      "sha256": "69348dd42b9b26d1c59996626a3a7616ff476e92120814be64f0b7b1c36d7ec7"
+    },
+    "question/mcq-4c92bbd3cca86626e195a256/option/3@eb3084122e689ce5a910618c39db82cadf5429b3d0bacdf29c3a8162ca0b51e8": {
+      "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
+      "locator": "section: Zopiclone",
+      "firstSix": "128 Patient assessment Due to its",
+      "sha256": "3f521a3335cbce6adc686031900a86588ebe093c3c4ca6d9060a5e7f1778912f"
+    },
+    "study/44s/row/49a6f5cdaa93bf5c5e7d@3c9e6fb78bc6d9c1c288a058b1c3ecf0fb6957b5bb600183f838bf6bdf12cfe5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "This is a rare but possibly",
+      "sha256": "40b764279403a447b5bc695acac35d9f1d8f2648a8e8183e098d0d4151f6b69d"
+    },
+    "study/44s/row/fa3ae1b6536cf0488c79@a9e0f517823034f0086f4cce5a65dd0b6eab01609477ee70e8ea49fbe48afb58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "Hypnic jerks are very common and",
+      "sha256": "37235499a797da83f87dcda9ccccf0e3afbca08f2adaf27b86ba151c5e4d50c9"
+    },
+    "study/44s/row/49900f97ac7368d21b29@e5364f8a0901590d143b6c21be274da62c8eb0a8313a5f998b4a5a91c6a6b646": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "A sleep study with limb electrode",
+      "sha256": "f8c4d8fbfb13bbd417fa85663f0a4ac8a63f36ce8d9561208f89dc51c6bd8894",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 651",
+          "firstSix": "A PSG is required to define",
+          "sha256": "fe5f52d2970883982daf0646b4b525757a83939146f6fc35d9fbfed33f1277db"
+        }
+      ]
+    },
+    "study/44s/row/58201584a6cca462559a@7a86579ea886ecd0006e3d72fa84ebd20580b6adfd4c436f68645aa6b92fe448": {
+      "source": "Hazzard 8e",
+      "locator": "p. 654",
+      "firstSix": "However in RBD there is REM",
+      "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da"
+    },
+    "study/44s/row/0a9d025976dc2b9a89e4@455066592d3e3f070bb85ee9ed83fcedbcbcab6cc610959311fec0264c8fb0a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "Evaluation The diagnosis of RLS can",
+      "sha256": "35fd7ffc117ad13a873d8de38a64b2820bf5e9deb2689c63e8c100ef62068025"
+    },
+    "study/44s/row/ce9f8626c4596592e3f0@3754b741c58946d5e3c27150e08cf71105707f0aac7ca8c46835815e2229ef05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "SDB can cause RBD-like symptoms which",
+      "sha256": "d911eff9ec831f9d3b481b3062e062a3c86ecf7b6f76d5dd3d231e7ba5f1abd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 654",
+          "firstSix": "Normally during REM sleep there is",
+          "sha256": "942331eeb3cddecfe1e09046019d6a0e8f167077878ec9237b305c59b3a8cdb1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 654",
+          "firstSix": "However in RBD there is REM",
+          "sha256": "ec3e66858d309162873894179acbab7b3f8b5c27d37bf0bffe0d8076201507da"
+        }
+      ]
+    },
+    "study/44s/row/d2ee8d8127ff81a3ce2f@a98c37c7bb9194f04fb3b80d324a13d20b04d7c6d78638c5dbb9c7a18da5bd73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 655",
+      "firstSix": "OTHER PARASOMNIAS Other parasomnias occur in",
+      "sha256": "a1ff443d2d421e002b9f4c39558cd30975819e9d8144b236441afecb5abd8c0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 655",
+          "firstSix": "These disorders are much more common",
+          "sha256": "07448545032a48422c1e81c15ababb85a07b07a670ad69cadf9ca11f19632129"
+        }
+      ]
     }
   },
   "corrections": {
@@ -528252,8 +528496,8 @@
       "change": "a567f3a1a76a1f05ad3247eeeb0c277c8efea23bd915a010236f0f327586d864"
     },
     "question/mcq-0e047bf953f0e6f426a35fb0": {
-      "issue": "official-explanation",
-      "change": "48b53012fb473c226bc4797bf46c19b9fe9bad452b3c2ade0ce0c8d61a1f1c1c"
+      "issue": "t6-2712/s44/mcq-0e047bf953f0e6f426a35fb0",
+      "change": "18575eda78a250bf56b064b564f996a60a4e9151fc6a5eaa8e75425c8bc22317"
     },
     "question/mcq-0e0f6104914f1574748f70fe": {
       "issue": "explanation-contrast",
@@ -528340,8 +528584,8 @@
       "change": "acbaf9a4f7226456a1f2fa268cb9211df613ff18b3f957dde57713ecb159bb7c"
     },
     "question/mcq-0ef836834364188309e0fd07": {
-      "issue": "explanation-contrast",
-      "change": "b9543a50e000d44bb349656157bf925843ac7408dc693b69d2e48f40dde7a7ae"
+      "issue": "t6-2712/s44/mcq-0ef836834364188309e0fd07",
+      "change": "d8272b2909ad97d2f10453ba6fda2bc6b6534997d668e912e16c20bc151f8abc"
     },
     "question/mcq-0f0bd1d26b12ae7d6474f644": {
       "issue": "explanation-contrast",
@@ -534504,8 +534748,8 @@
       "change": "d62a23a819c6c601ce0f672ff36d52807b3b12c01d4de7a3f6ab070a61b61e67"
     },
     "question/mcq-476829026c423ba8077e589d": {
-      "change": "29b44db34909d39d26b9bd1f40d397fdb31bccd67f66b439a370350783b9810b",
-      "issue": "explanation-contrast"
+      "issue": "t6-2712/s44/mcq-476829026c423ba8077e589d",
+      "change": "68d8134282614f7a5788f9f0b48b02b950a21d8dfb235f90ba892b43d7e18ab6"
     },
     "question/mcq-47817f6808b9513708d7ab02": {
       "change": "7f2258458a7d3caef61f477c11e9ef3313fd97805f63d2fe5406d22005b7541d",
@@ -535040,8 +535284,8 @@
       "change": "3dd414fd937f42c4967a45ddc0d9593e0e4fa55636fd8d7b7d1626b0d7a933fe"
     },
     "question/mcq-4c92bbd3cca86626e195a256": {
-      "issue": "explanation-contrast",
-      "change": "61ccd46af0064f3362fb7e5b50ace0ab600aaa4d6475252bda76b472607e2da5"
+      "issue": "t6-2712/s44/mcq-4c92bbd3cca86626e195a256",
+      "change": "2efcc91c15e7cfb687e7d480294a80fef561f414d644de84d1da36a1731e7514"
     },
     "question/mcq-4c9402d900c63d16aafb3641": {
       "change": "fab92c275f42f65c6b061033e90fcf81a6098148dc9627306bddb80c2764ecaf",
@@ -537992,8 +538236,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-67281ad28b8b20a5cc1bcee0": {
-      "change": "c9a1bb15b7d909e4c92691420dfd9ea75d4a23404ee9c370caa8353a2ebb3038",
-      "issue": "explanation-contrast"
+      "issue": "t6-2712/s44/mcq-67281ad28b8b20a5cc1bcee0",
+      "change": "e548bfd59384a8f3023872c1c5860b3771dfff523466f1839f7cba027f56ce23"
     },
     "question/mcq-672a2233d40478f8ffec6636": {
       "issue": "lost-facts-2612/mcq-672a2233d40478f8ffec6636",
@@ -538968,8 +539212,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-7049069651d5b4f5ebce9c85": {
-      "issue": "lost-facts-2612/mcq-7049069651d5b4f5ebce9c85",
-      "change": "e6c1375e2c3b90a9ec0e14d26cf2887413bb06a7b34fb4caadd5e023edbab73c"
+      "issue": "t6-2712/s44/mcq-7049069651d5b4f5ebce9c85",
+      "change": "19d25c0328bde85cd081b59e75a55baeda1e864426574e78f6c6884c0fb8e8df"
     },
     "question/mcq-704a1bc1d1352115cfd1c494": {
       "issue": "lost-facts-2612/mcq-704a1bc1d1352115cfd1c494",
@@ -540404,8 +540648,8 @@
       "change": "25165de20f146b0ab3b5f29ebb32c0698083c9aac602315bf02c4287122ada07"
     },
     "question/mcq-7d49ade42676d681f447d1c1": {
-      "issue": "lost-facts-2612/mcq-7d49ade42676d681f447d1c1",
-      "change": "570dce720a992b8a8869b5c1f6e36806539405e20428a9761b75e9afa863828a"
+      "issue": "t6-2712/s44/mcq-7d49ade42676d681f447d1c1",
+      "change": "2f94a7f40ed9f150365217ac8457eafe4f4a191be105935ba120247cbc1dc0aa"
     },
     "question/mcq-7d51b68442cb67468a8f5a03": {
       "issue": "explanation-contrast",
@@ -542804,8 +543048,8 @@
       "change": "c28f8bd84d1742ac8f740e850f0279625414b81f698d5f2cfb15e58ba59c0c94"
     },
     "question/mcq-940e1a2218bb564522f838ea": {
-      "issue": "lost-facts-2612/mcq-940e1a2218bb564522f838ea",
-      "change": "c407672dfa1b1f1343dcf69dcdbde5685905fc80eebf4571bb1f3e453c658da6"
+      "issue": "t6-2712/s44/mcq-940e1a2218bb564522f838ea",
+      "change": "c6fb559cbb2cc1f9ae307c6ebc3549b387b070bc7ddff738b5c9f02bac231c8b"
     },
     "question/mcq-940fd3f38c80a7b8f75ad22a": {
       "issue": "explanation-contrast",
@@ -543324,8 +543568,8 @@
       "change": "72466ce621b97900278ac1337d8ae655a21e155a07022e86701fdae0470c9cf0"
     },
     "question/mcq-9853121ad146bcdb877b2b19": {
-      "change": "94878b49d88953a94a861885cf4c26a0ea1aa59fca1c3f574f4309555edab572",
-      "issue": "explanation-contrast"
+      "issue": "t6-2712/s44/mcq-9853121ad146bcdb877b2b19",
+      "change": "fe33dfeaf68c73cc1e755ef0170044c92e6520444e140379d67d779b2c095d8f"
     },
     "question/mcq-985fc997b31032490b29395b": {
       "issue": "lost-facts-2612/mcq-985fc997b31032490b29395b",
@@ -546000,8 +546244,8 @@
       "change": "d3e94b771f601fcdf7d4598b40a899dc68691792a036e6270b865bfbd0430247"
     },
     "question/mcq-b279e83e228404a30ed965fe": {
-      "issue": "official-explanation",
-      "change": "31d2afa0077ce8d885f675a2f826ff881dbba36a09e85f6e240c21c9a9980839"
+      "issue": "t6-2712/s44/mcq-b279e83e228404a30ed965fe",
+      "change": "bd7f1f43b1e43d21f6186332029776a69c36453b8ab9aa677d8ba7a95347b03d"
     },
     "question/mcq-b27e1c8449cf380966edd7c3": {
       "issue": "explanation-contrast",
@@ -546572,8 +546816,8 @@
       "change": "048d6c37ff374ce2dba294c6dd3713089c6e0522dc1fc4ebbea892bb6933974e"
     },
     "question/mcq-b7bab775e701c6dacdbdbbcc": {
-      "issue": "explanation-contrast",
-      "change": "27ba5df06acf4258511e428deec7e0fddefaded9253ae33f72f3731a74f8eff6"
+      "issue": "t6-2712/s44/mcq-b7bab775e701c6dacdbdbbcc",
+      "change": "7a5ed6c8b59475fb932f9dc183d88bfbc4058304a50d67551626b90ef89a9dd1"
     },
     "question/mcq-b7c3c720cd165e10e29dc5aa": {
       "change": "edbe6d582cee49983a426a94253f88a3260df5dcd03d97ed21eb5b121abb231c",
@@ -547092,8 +547336,8 @@
       "change": "578dfab2f8f81ef9dec6d924f7db320ba049d9865283e41391c2501504b80410"
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6": {
-      "change": "0d4c31dc4e1f77ffe0858dc79c30c89ab6c88ce0f879761fafc4ac9e6068f763",
-      "issue": "explanation-contrast"
+      "issue": "t6-2712/s44/mcq-bcbeeb1e0c00b60d0ecb4bb6",
+      "change": "72146f4e54d7c52e39857bfe8af7ca960d471a3df1bcc728cfd4d6de412d63bd"
     },
     "question/mcq-bcbf4a8f530b0030835c92fc": {
       "issue": "parked-unchecked-16.12.2026",
@@ -551968,8 +552212,8 @@
       "change": "4ca066bab3ea3bdd6433e42846f7f2024d9571908af25ffcfb8845b5e13ac3d9"
     },
     "question/mcq-eaf42bce966a048033565886": {
-      "change": "d7ec4b0070cfa31e8e061b4c3ee052d87d0e06f81c9a5e84f0934daf1594f70f",
-      "issue": "explanation-contrast"
+      "issue": "t6-2712/s44/mcq-eaf42bce966a048033565886",
+      "change": "76e5cbb5858fb653fce17ebeee63b27554cddde25e4d17ecf433c9200afd72b6"
     },
     "question/mcq-eaf6ac4872ab5d076eb3fd29": {
       "issue": "explain-2612",
@@ -552416,8 +552660,8 @@
       "change": "4b80fbbeb24975550a19ea588a29742c2ff3253f795244a6e3b77bdda4beb3fd"
     },
     "question/mcq-eebcff8ec2efad1443c4bb06": {
-      "issue": "lost-facts-2612/mcq-eebcff8ec2efad1443c4bb06",
-      "change": "6cd8451cdb30e381c9b30d559cd9507b4499095bb2dd66b161eda1560e4a4326"
+      "issue": "t6-2712/s44/mcq-eebcff8ec2efad1443c4bb06",
+      "change": "ff9fd707964bb11e26e47c63dcfd6d638cce8aca9ab2c4b335e5a8c750bc9b23"
     },
     "question/mcq-eec1bed6f3ff84098e32d95e": {
       "issue": "explanation-contrast",
@@ -560404,8 +560648,8 @@
       "change": "ad82ff99b784d8320e832586f3486e3100794ebb382631caa2b03e3712e349cb"
     },
     "study/44s": {
-      "issue": "law-2612/s44/44s",
-      "change": "17f375fb584bba1376862f4846e0880e92b67bac51356db59ab92e9e5b927834"
+      "issue": "t6-2712/s44/44s",
+      "change": "7073f1406d1e1ac623686e3d8981980365821d364c6bfbbdd2147c75933217e4"
     },
     "study/45s": {
       "issue": "summary2-2612/s45/45s",
