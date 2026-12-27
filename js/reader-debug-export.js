@@ -11,71 +11,7 @@
   const validVersion=v=>/^v\d+$/.test(v)?v:null;
   const sw=navigator.serviceWorker;
   // Values are counted locally. Never serialize notebook records, arbitrary messages, URL queries or hash fragments.
-  function storageInventory(store){
-    const result=[];
-    for(let i=0;i<store.length;i++){
-      const key=store.key(i);
-      if(!/^(?:(?:stage-a-highlights-v1|hazzard-number-points):(?:H?\d{1,3}s?|laws?|articles|bank|mock)|stage-a-display-v4|hazzard-(?:answer-highlights|explanation-flags|attempt-crossouts|backup-reminder|backup-sent|bookmarks|chapters-sort|cloud-state|debug-log|drills|exam-simulation|failed-error-notes|flashcard-decks|flashcards|generated-flags|last-backup|last-screen|mcq(?:-bad|-flags|-id-aliases|-israeli-system|-log|-papers|-review|-saved|-view)?|missed|mock|place|practice-place|practice-settings|question-cursors|reading-progress|recent-chapters|removals|screen-resume|study-plan|timer|today-line|unplaced-seen|weak-practice|whats-new-seen)-v\d{1,3}(?:-r\d+)?)(?:-unreadable-[0-9-]+)?$/.test(key))continue;
-      const raw=store.getItem(key)||'',record={key,bytes:bytes(raw)};
-      const schema=/-v(\d+)/.exec(key);
-      if(schema)record.keyVersion=Number(schema[1]);
-      if(raw.startsWith('{'))try{
-        const value=JSON.parse(raw);
-        for(const field of ['schema','version'])if(Number.isSafeInteger(value[field]))record[field]=value[field];
-      }catch{record.unreadable=true}
-      result.push(record);
-    }
-    return result.sort((a,b)=>a.key.localeCompare(b.key));
-  }
   function readJSON(key){const raw=HazzardStorage.storedValue(key);return raw===null?null:JSON.parse(raw)}
-  async function counts(){
-    const rows={},invalid=[];
-    const read=key=>{try{return readJSON(key)}catch{invalid.push(key);return null}};
-    function chapter(id){
-      const safe=/^(?:H?\d{1,3}s?|laws?|articles|bank|mock)$/.test(id)?id:'unassigned';
-      return rows[safe]||={plain:0,numbered:0,colours:{},notes:0,bookmarks:0,flags:0,answered:0,due:0};
-    }
-    function mark(row,m){
-      if(!m||m.removed)return;
-      row[m.number?'numbered':'plain']++;
-      if(m.note)row.notes++;
-      const c=['yellow','blue','pink','green','purple'].includes(m.colour)?m.colour:'other';
-      row.colours[c]=(row.colours[c]||0)+1;
-    }
-    for(const key of HazzardStorage.storageKeys()){
-      const match=/^stage-a-highlights-v1:(H?\d+s?|laws?|articles|bank|mock)$/.exec(key);
-      if(!match)continue;
-      const data=read(key), row=chapter(match[1]);
-      [...values(data?.marks),...values(data?.ranges)].forEach(m=>mark(row,m));
-    }
-    for(const b of read('hazzard-bookmarks-v1')||[])chapter(b.chapter).bookmarks++;
-    const lookup=new Map();
-    const qrows=id=>[...(lookup.get(HazzardMCQ.currentId(id))||['unassigned'])].map(chapter);
-    const mapping=await safely(async()=>{
-      const [{catalog,evidence}]=await Promise.all([HazzardStudyHome.reviewContext(),HazzardMCQ.loadAliases()]);
-      for(const [id,questions] of Object.entries(evidence.currentChapters)){
-        for(const question of questions){
-          if(!lookup.has(question))lookup.set(question,new Set());
-          lookup.get(question).add(id);
-        }
-      }
-      const {answers}=HazzardMCQ.readStore();
-      for(const q of catalog)if(HazzardMCQ.answered(q,answers[q.id]))qrows(q.id).forEach(r=>r.answered++);
-      return 'available';
-    });
-    for(const m of values(read('hazzard-answer-highlights-v1')?.items))qrows(m.questionId).forEach(r=>mark(r,m));
-    for(const [id,entry] of Object.entries(read('hazzard-study-plan-v1')?.errors||{}))if(entry?.rule?.trim())qrows(id).forEach(r=>r.notes++);
-    const explanationFlags=values(read(HazzardStorage.explanationFlags.key)?.items).filter(item=>item?.removed===false).length;
-    const flags=new Set();
-    for(const [id,f] of Object.entries(read(HazzardMCQ.BAD_KEY)?.items||{}))if(f.bad)flags.add(id);
-    for(const f of read('hazzard-generated-flags-v1')||[])flags.add(f.id);
-    flags.forEach(id=>qrows(id).forEach(r=>r.flags++));
-    const dueState=await safely(()=>{
-      for(const id of HazzardReview.due())qrows(id).forEach(r=>r.due++);
-      return 'available';
-    });
-    return {chapters:rows,explanationFlags,questionMapping:mapping,dueState,unreadableKeys:invalid};
-  }
   function workerInfo(worker){
     if(!worker)return null;
     return new Promise(resolve=>{
@@ -141,9 +77,8 @@
     const {progress,performance:metrics}=HazzardDebug.report();
     const nav=performance.getEntriesByType('navigation')[0];
     const fields=['redirectEnd','domainLookupEnd','connectEnd','requestStart','responseStart','responseEnd','domInteractive','domContentLoadedEventEnd','loadEventEnd'];
-    const inventory=store=>{try{return storageInventory(window[store])}catch(e){return {unavailable:H.errorType(e)}}};
     return {schema:3,maxBytes:limit,notebookVersion:1,progress,capturedAt:new Date().toISOString(),pageVersion:validVersion(window.HazzardRelease?.version),
-      localStorage:inventory('localStorage'),sessionStorage:inventory('sessionStorage'),device:device(),
+      device:device(),
       performance:{navigationMs:Object.fromEntries(fields.map(k=>[k,round(nav?.[k])])),...metrics}};
   }
   async function capture(){
@@ -154,13 +89,22 @@
     // Old localStorage log entries have no build association. Leave that
     // device data untouched and report only the retained diagnostics database.
     out.records=await safely(H.totals);
-    const [events,history,cache,db,estimate,persisted,chapterCounts]=await Promise.all([
+    const [events,history,cache,db,estimate,persisted]=await Promise.all([
       safely(()=>H.rows('errors')),safely(()=>H.rows('releases')),safely(cacheStats),safely(snapshots),
-      safely(()=>navigator.storage.estimate()),safely(()=>navigator.storage.persisted()),safely(counts)]);
+      safely(()=>navigator.storage.estimate()),safely(()=>navigator.storage.persisted()),]);
     out.errors=Array.isArray(events)?events.sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-200):events;
     out.updateHistory=Array.isArray(history)?history.map(e=>({version:validVersion(e.version),at:numericTime(Date.parse(e.at))})).sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-40):history;
     out.updateTimeline=await safely(H.timeline);
     out.lastUpdateError=await safely(H.lastUpdateError);
+    const resolution=error=>{
+      if(!error||!controlling?.version||!Number.isFinite(Date.parse(error.at)))return;
+      const next=Array.isArray(out.updateHistory)&&out.updateHistory.find(r=>Date.parse(r.at)>Date.parse(error.at)&&
+        Number(r.version?.slice(1))>Number(error.version?.slice(1)||0)&&Number(r.version.slice(1))<=Number(controlling.version.slice(1)));
+      if(next)error.resolution='Solved by '+next.version;
+    };
+    resolution(out.lastUpdateError);
+    if(Array.isArray(out.errors))for(const error of out.errors)
+      if(/download|update|install|offline copy/i.test([error.source,error.operation,error.message].join(' ')))resolution(error);
     out.caches=cache;const progress=window.HazzardOfflineProgress?.();
     if(progress){
       out.offlineProgress={version:validVersion(progress.version),readyToRead:!!progress.readyToRead};
@@ -168,7 +112,7 @@
       for(const k of ['percent','verifiedFiles','totalFiles','verifiedBytes','totalBytes','verifiedBytesPerSecond','etaSeconds'])
         if(Number.isFinite(progress[k]))out.offlineProgress[k]=progress[k];
     }
-    out.indexedDB=db;out.storageEstimate=estimate;out.persisted=persisted;out.counts=chapterCounts;
+    out.indexedDB=db;out.storageEstimate=estimate;out.persisted=persisted;
     out.lastBackupFile=await safely(()=>numericTime(Number(localStorage.getItem('hazzard-last-backup-v1'))));
     out.lastBackupSent=await safely(()=>numericTime(readJSON('hazzard-backup-sent-v1')?.at));
     return out;
@@ -188,12 +132,6 @@
     trim('releases',out.updateHistory,8);
     trim('failed',p.failedFetches,8);
     trim('stalls',p.stalls,5);
-    if(bytes(json)>technicalLimit&&out.counts?.chapters){
-      truncated.chapterBreakdown=Object.keys(out.counts.chapters).length;
-      delete out.counts.chapters;json=JSON.stringify(out);
-    }
-    trim('storage',out.localStorage,20);
-    trim('session',out.sessionStorage,10);
     if(bytes(json)>technicalLimit)json=JSON.stringify({schema:out.schema,maxBytes:limit,capturedAt:out.capturedAt,
       pageVersion:out.pageVersion,omitted:{oversize:true},workers:out.workers,performance:HazzardDebug.recent(),
       errors:Array.isArray(out.errors)?out.errors.slice(-6):[],lastUpdateError:out.lastUpdateError});
@@ -223,8 +161,41 @@
   function attempts(m,index,today){
     const hour=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',hour:'2-digit',hourCycle:'h23'});
     const start=Date.parse(today)-6*86400000,stop=Date.parse(today);
+    index.exposures=new Map();
+    for(const day of index.days)for(const [,type,id,token,sec,opened]of day.path||[]){
+      if(type!=='reason'||!Number.isFinite(sec))continue;
+      const key=id+'|'+token,early=index.exposures.get(key);
+      if(!early||early.sec<=sec)index.exposures.set(key,{sec,opened:!!opened||!!early?.opened});
+    }
+    index.chapterOf=new Map();index.past=new Set();
+    const episodes=index.episodes=new Map(),read=index.read=new Map();
+    const chapters=index.byChapter=Object.create(null);
+    const topicFor=key=>chapters[key]||={before:{right:0,wrong:0},after:{right:0,wrong:0},justRead:0,open:0};
+    for(const day of index.days)for(const [at,event,key,token] of day.path||[]){
+      if(event==='read'){
+        const id=key.split('/')[0];
+        if(!read.has(id))read.set(id,[]);
+        read.get(id).push(at);
+      }else if(event==='answer')episodes.set(key+'|'+token,at);
+    }
+    const recentFirst=new Map(),reasonTimes=index.reasonTimes={};
+    for(const day of index.days){
+      if(Date.parse(day.d)<start)continue;
+      for(const [place,v] of entries(day.r)){
+        if(!place.endsWith('/Questions')||!(v.beforeRight||v.beforeWrong||v.afterRight||v.afterWrong||v.justRead))continue;
+        const chapter=topicFor(place.split('/')[0]);
+        for(const group of ['before','after']){
+          chapter[group].right+=v[group+'Right']||0;
+          chapter[group].wrong+=v[group+'Wrong']||0;
+        }
+        chapter.justRead+=v.justRead||0;
+      }
+      for(const [topic,counts] of entries(day.justRead))for(const [slot,n] of entries(counts)){
+        recentFirst.set(day.d+'|'+topic+'|'+slot,n);
+      }
+    }
     const answer={answers:0,firstRight:0,firstWrong:0,repeatedOpen:0,slowRight:0,unknownAnswerTime:0,
-      firstByHour:{},firstBySittingMinute:{},byTopic:{},afterMiss:{},nextAfterSlowRight:{}};
+      firstByHour:{},byTopic:{},afterMiss:{},nextAfterSlowRight:{}};
     const by=(map,k)=>map[k]||={right:0,wrong:0};
     const outcome=(row,e)=>add(row,e[1]==='c'?'right':'wrong',1);
     const nextResult=(map,name,e)=>{
@@ -238,10 +209,15 @@
       const current=q.kind==='practice'&&first?list.slice(list.indexOf(first)):list;
       const valid=current.filter(e=>e[4]==='answer'&&!e[5]&&e[1]!=='u');
       if(!valid.length)continue;
-      const key=q.topic??'unknown';
+      const key=q.topic??'unknown',ch=String(q.chapter||'').replace(/^ima-harrison-\d+e-ch/,'H');
+      index.chapterOf.set(q.id,ch);if(q.kind==='past')index.past.add(q.id);
+      const chapter=topicFor(ch);
+      const seen=valid.at(-1)[0]*60000;
+      chapter.lastSeen=Math.max(chapter.lastSeen||0,seen);
+      if(stop-Date.parse(HazzardReview.day(seen))<30*86400000)index.opened.add(ch);
       const topic=answer.byTopic[key]||={firstRight:0,firstWrong:0,repeatedOpen:0,afterMiss:{},slowRight:0};
       if(valid.at(-1)[1]==='w'&&!HazzardReview.resolved(m.s.review.value[q.id],m.s.answers.value[q.id])){
-        add(index.openMisses,key,1);
+        add(index.openMisses,key,1);chapter.open++;
         if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;}
       }
       for(const [i,e] of valid.entries()){
@@ -249,11 +225,24 @@
         if(d<start||d>stop)continue;
         answer.answers++;
         const next=valid[i+1];
+        const at=episodes.get(q.id+'|'+e[3])||ms;
+        const last=read.get(ch)?.findLast(time=>time<=at);
+        if(e.length===10&&e[6]!=null)answer.timedSince=Math.min(answer.timedSince??ms,ms);
+        if(e[1]==='w'&&e[7]!=null)add(reasonTimes,e[7],1);
         if(e===first){
+          const slot=HazzardReview.day(ms)+'|'+key+'|'+Number(hour.format(ms))+'-'+(e[1]==='c'?'right':'wrong');
+          if(q.kind==='past'&&recentFirst.get(slot)>0){
+            recentFirst.set(slot,recentFirst.get(slot)-1);add(answer,'justRead',1);
+            continue;
+          }
+          if(q.kind==='past'&&last!=null&&at-last<3600000){
+            chapter.justRead++;add(answer,'justRead',1);
+            continue;
+          }
+          if(index.timelineSince&&at>=index.timelineSince)outcome(chapter[last?'after':'before'],e);
           const label=e[1]==='c'?'firstRight':'firstWrong';
           answer[label]++;topic[label]++;
           outcome(by(answer.firstByHour,hour.format(ms)),e);
-          outcome(by(answer.firstBySittingMinute,e[8]??'unknown'),e);
         }
         if(e[6]==null)answer.unknownAnswerTime++;
         else if(e[1]==='c'&&e[6]>=30){
@@ -261,13 +250,23 @@
           nextResult(answer.nextAfterSlowRight,'all',next);
         }
         if(e[1]!=='w')continue;
-        const exposure=e[7]==null?'unknown':e[7]>=5?'read':'skipped';
-        const passage=e[9]==null?'unknown':e[9]?'opened':'notOpened';
+        const current=index.exposures.get(q.id+'|'+e[3]);
+        const seconds=current?Math.max(current.sec,e[7]??0):e[7];
+        const exposure=seconds==null?'unknown':seconds>=5?'read':'skipped';
+        const passage=current?.opened||e[9]?'opened':!current&&e[9]==null?'unknown':'notOpened';
         for(const map of [answer.afterMiss,topic.afterMiss]){
           const group=map[exposure]||={};
           nextResult(group,passage,next);
         }
       }
+    }
+    if(answer.timedSince)answer.timedSince=HazzardReview.day(answer.timedSince);
+    if(answer.unknownAnswerTime>answer.answers/2){
+      delete answer.afterMiss;delete answer.slowRight;delete answer.nextAfterSlowRight;
+    }
+    for(const [key,row]of entries(answer.byTopic)){
+      if(!row.firstRight&&!row.firstWrong&&!row.repeatedOpen&&!index.openMisses[key])delete answer.byTopic[key];
+      else if(!answer.afterMiss)delete row.afterMiss;
     }
     return answer;
   }
@@ -283,18 +282,30 @@
     const index={chapters,topics:{},openMisses:null};
 
     try{
-      const [{stats}]=await Promise.all([HazzardStudyHome.libraryStats(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
+      const [{stats,examShares}]=await Promise.all([HazzardStudyHome.libraryStats(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
       for(const [key,name] of entries(stats.topics))index.topics[key]=HazzardMCQ.topicName(name);
       const m=HazzardStats.model(stats);
       if(m.ready&&m.s.log.ok){
-        index.openMisses={};
+        const span=days.filter(row=>!row.d.startsWith('W')&&row.d<=today);
+        const recent=span.filter(r=>Date.parse(today)-Date.parse(r.d)<30*86400000);
+        const opened=new Set(recent.flatMap(row=>[...Object.keys(row.r||{}).map(place=>place.split('/')[0]),...(row.marks||[]).map(r=>r.ch)]));
+        Object.assign(index,{opened,days:span,openMisses:{},log:m.s.log.value,timelineSince:span.find(d=>d.path?.length)?.path[0][0]});
         index.outcomes=attempts(m,index,today);
-        if(full){
-          const opened=new Set(days.filter(row=>!row.d.startsWith('W')&&Date.parse(today)-Date.parse(row.d)<30*86400000)
-            .flatMap(row=>Object.keys(row.r||{}).map(place=>place.split('/')[0])));
-          const yieldByChapter={};
-          for(const q of m.questions)if(q.kind==='past'&&!q.t.endsWith('-Basic'))add(yieldByChapter,q.chapter,1);
-          index.highYieldNotOpened30d=entries(yieldByChapter).filter(([id,n])=>n>=10&&!opened.has(id))
+        const weights=examShares||{},papers=m.questions.filter(q=>q.kind==='past'&&q.t.endsWith('-Subspec')).length;
+        for(const [key,times]of index.read){
+          const c=index.byChapter[key];if(c)c.lastSeen=Math.max(c.lastSeen||0,times.at(-1));
+        }
+        for(const [key,val]of entries(index.byChapter)){
+          chapter(key);val.lastSeen=HazzardReview.day(val.lastSeen);val.examShare=weights[key]||0;val.asked=Math.round(val.examShare*papers);
+        }
+        if(full&&recent.length===30){
+          for(const key of HazzardStorage.storageKeys()){
+            if(!key.startsWith('stage-a-highlights-v1:'))continue;
+            const marks=readJSON(key);
+            if([...values(marks?.marks),...values(marks?.ranges)].some(m=>m.at&&Date.parse(today)-Date.parse(HazzardReview.day(m.at))<30*86400000))
+              opened.add(key.split(':')[1].replace(/s$/,''));
+          }
+          index.highYieldNotOpened30d=entries(weights).filter(([id,n])=>Math.round(n*papers)>=10&&!opened.has(id))
             .sort((a,b)=>b[1]-a[1]).map(([id])=>window.HazzardChapterLabel?.(id)||id);
         }
       }
@@ -328,9 +339,10 @@
         x.n+=q.n||0;x.t+=(q.t||0)+(q.e||0);
       }
       for(const mark of row.marks||[]){
-        if(!mark.add||!mark.ch)continue;
-        chapter(mark.ch).marks+=mark.add;
-        if(mark.h)section(mark.ch+'/'+mark.tab,mark.h).marks+=mark.add;
+        if(!mark.ch)continue;
+        const change=(mark.add||0)-(mark.remove||0);
+        chapter(mark.ch).marks+=change;
+        if(mark.h)section(mark.ch+'/'+mark.tab,mark.h).marks+=change;
       }
     }
     for(const key of Object.keys(tabsSec))tabsSec[key]=tenth(tabsSec[key]);
@@ -354,98 +366,180 @@
     return {tabsSec,
       topChapters:popular.slice(0,10).map(([id,c])=>[label(id),tenth(c.t),c.answers,c.marks,c.days.length]),
       topTopicsSec:studied.slice(0,10).map(([id,q])=>[topic(id),tenth(q.t)]),
-      onceChapters:popular.filter(([,c])=>c.n===1).map(([id])=>label(id)),
-      onceTopics:studied.filter(([,q])=>q.n===1).map(([id])=>topic(id)),
-      returnDays:Object.fromEntries(popular.filter(([,c])=>c.days.length>1).map(([id,c])=>[id,c.days.slice(1)])),
-      readSectionsSec:sections('t'),passedSections:sections('skip',s=>s.skip>0&&!s.n&&!s.t),
+      readSectionsSec:sections('t',s=>s.t>=5),
       markedChapters:entries(book).filter(([,c])=>c.marks).sort(order('marks')).slice(0,10).map(([id,c])=>[label(id),c.marks]),
       markedSections:sections('marks'),persistent};
   }
   function period({today,days},length,index){
     const minutesByDay={},stop=Date.parse(today);
     for(let offset=length-1;offset>=0;offset--)minutesByDay[new Date(stop-offset*86400000).toISOString().slice(0,10)]=null;
-    const time={},controls={},wait={},left={},miss={},questions={},explanations={},afterRight={},afterWrong={},duration={};
+    const time={},controls={},wait={},left={},miss={},questions={},duration={};
     let answers=0,sittings=0,seconds=0;
-    const observed=[],opened=new Set(),read=new Set();
-    let checks=0,unknownSittings=0;const untilReadingSec={},tapsToStudy={};
+    const observed=[];
+    let checks=0,unknownSittings=0;
     for(const row of days){
       if(!Object.hasOwn(minutesByDay,row.d))continue;
       observed.push(row);
       for(const [name,s] of entries(row.s)){
-        if(!['Home','Backup','Settings','Diagnostics','What’s new','Chapters','Practice','Guide'].includes(name)){add(time,name,s.t);add(wait,name,s.w);}
+        add(time,name,s.t);add(wait,name,s.w);
       }
       let studied=0;
-      for(const [place,r] of entries(row.r)){
-        const [chapter,tab]=place.split('/');
-        if(tab==='Questions'||chapter==='Medicines')continue;
-        if(r.n)opened.add(chapter);
-        if(r.studied||r.read||!r.observed&&r.t>=5)read.add(chapter);
-      }
       merge(controls,row.c);
       for(const [,elapsed,n,,screen,,end,reading,delay,taps] of row.i||[]){
         if(!n&&!reading){if(reading==null)unknownSittings++;else checks++;continue;}
         studied+=elapsed||0;
-        if(delay!=null)add(untilReadingSec,Math.round(delay),1);
-        if(taps!=null)add(tapsToStudy,taps,1);
         sittings++;answers+=n;
         if(elapsed!=null)add(duration,elapsed,1);
         if(end==='set')add(left,screen,1);
       }
       seconds+=studied;
       if(studied)minutesByDay[row.d]=tenth(studied/60);
-      for(const q of values(row.q)){merge(questions,q.a);merge(explanations,q.e);merge(afterRight,q.er);merge(afterWrong,q.ew)}
+      for(const q of values(row.q))merge(questions,q.a);
       for(const [box,x] of entries(row.x))add(miss,box,x.miss);
     }
     if(!observed.length)return null;
     for(const name of Object.keys(time))time[name]=tenth(time[name]);
     return {study:studySummary(observed,index),checks,unknownSittings,
-      openedWithoutReading:[...opened].filter(id=>!read.has(id)).map(id=>index.chapters[id]||id),
-      firstStudy:{seconds:untilReadingSec,taps:tapsToStudy},minutesByDay,activeSec:tenth(seconds),sittings,medianSittingSec:median(duration),answers,
+      minutesByDay:Object.fromEntries(entries(minutesByDay).filter(([,n])=>n!=null)),activeSec:tenth(seconds),sittings,medianSittingSec:median(duration),answers,
       answersPerSitting:sittings?tenth(answers/sittings):null,
-      medianQuestionSec:median(questions),medianExplanationSec:median(explanations),medianAfterRightSec:median(afterRight),medianAfterWrongSec:median(afterWrong),
+      medianQuestionSec:median(questions),
       topScreensSec:ranked(time,10),topControls:ranked(controls,10),
       unfinishedSets:ranked(left),noResults:ranked(miss),waitsOver1s:ranked(wait)};
   }
-  const legend={
-    outcomes:'Last seven study days. Repeated open misses use the full current-wording log, including removed reviews. Reading means at least 5 visible seconds. Slow means at least 30 seconds before a correct answer. Unknown means no observation. Next grade may still be pending.',
-    landings:'Counts by source, stayed for five active seconds or returned sooner. Resumes compare the last observed section or live question after the break. lookedUp means search or Sections within 20 active seconds of returning.',
-    time:'Jerusalem study days from 04:00, including today. Seconds in view stop after 60 s idle. Null means unknown, absent counts in recorded rows mean zero.',
-    summary:'7d and 30d before file trimming. Ranked lists give names and counts unless marked Sec. Quick exits within 3 s. Controls include zeros across all retained rows.',
-    days:'d date or W + week start. c control counts. f trouble counts by screen and kind. end next steps by result screen.',
-    s:'Screens. n opens, t seconds, m median and h longest visit in seconds, b quick exits, f five most frequent origins, w waits over 1 s, z total wait seconds.',
-    i:'Sittings by start date, 10 min gap. [hour, active seconds, answers, screens visited, last screen, questions left, ending, reading seconds, seconds and taps before study]. Only sittings with reading or answers enter the study median. set means unfinished, open is still in progress.',
-    q:'Set/source. n grades, a seconds to answer, e seconds on explanation, er and ew the same after a right and a wrong first try, p furthest quarter, each as value to count. strip times the reason stood at the edge, stripTap taps on it. right/wrong first tries. Other keys count actions.',
-    study:'Top chapters [title, seconds, answers, new marks, days]. once counts one tab or question open. returnDays excludes the first day. Other lists show names and counts or seconds.',
-    sections:'[chapter/tab, printed heading, seconds or count]. Passed means skipped without a view. Times split by share of visible text.',
-    persistent:'[topic, seconds, open misses]. At least three misses, split at the median time among timed topics. Unseen means no recorded visit.',
-    r:'Chapter/tab. n opens, t seconds, p furthest quarter (1–4), read marked as read. h headings by t seconds, n views, skip times scrolled past.',
-    topics:'Primary topic number. n question opens, t question seconds, e explanation seconds, right and wrong first tries. openMisses at export across all live questions, null if unavailable.',
-    marks:'By ch chapter, tab, h heading, topic and c colour. add or remove highlights, words approximate, note and bookmark additions.',
-    opened:'By ch chapter, type and printed title. n opens.',
-    tables:'By printed title and chapter, tab and active layout. Opens, layout choices, sideways gestures and closes before 5 seconds.',
-    sizes:'New text size by screen. A visit to a reading tab lasting 5 active seconds counts as reading.',
-    waits:'Waits longer than one second by the slowest observed resource kind or display phase.',
-    x:'Search by box. n searches, miss no result, unknown outcome unavailable, hit result opened, t total seconds to open, l letters typed.',
-    searchesWithoutResult:'[day, box, words], the last 50.',
-    u:'Updates. offer offered, take accepted, back seconds to resume by count.',
-    omitted:'localRows dropped for local storage limits. days and weeks left out to fit this file.'
-  };
+  function timeline(days,index,today){
+    const windowStart=Date.parse(today)-6*86400000;
+    const recent=days.filter(d=>Date.parse(d.d)>=windowStart);
+    const events=recent.flatMap(d=>d.path||[]).sort((a,b)=>a[0]-b[0]);
+    const slowest=[],questions=[],searches=new Map(),landings=[],missed={},minutes={reading:0,questions:0,around:0,offline:0};
+    const reasonTimes={},disclosures={},repeat={},newest=new Map(),numbered=new Map(),interruptions=[];
+    let latestSearch,link,opened;
+    let searchesToCheck=0,uncleanExits=0,recoveredAnswers=0;
+    const detailed=HazzardDebug.includeStudyDetails;
+    for(const r of recent){
+      for(const [name,view]of entries(r.f))for(const [key,n]of entries(view))
+        if(key==='back twice'||key.startsWith('repeat '))add(repeat,name,n);
+      for(const [key,counts]of entries(r.disclosures))merge(disclosures[key]||={},counts);
+      if(!detailed){
+        uncleanExits+=r.interruptions||0;recoveredAnswers+=r.recovered||0;
+        for(const box of values(r.x))searchesToCheck+=box.check??box.miss??0;
+        for(const [screen,v] of entries(r.s))if(v.slowestMs)slowest.push({screen,ms:v.slowestMs});
+        for(const [page,reading] of entries(r.r))for(const [section,h] of entries(reading.h)){
+          const key=page+'|'+section;
+          if(h.numbered>(numbered.get(key)?.count||0))numbered.set(key,{page,section,count:h.numbered});
+        }
+      }
+      const times=r.time||{};
+      if(!r.time){
+        for(const [name,view]of entries(r.s)){
+          const category=/ (?:Summary|Book|Revision)$/.test(name)?'reading':
+            /^(?:Today|Next|Quick 4|Full paper|Timed test|Linked questions|Reviews)$/.test(name)?'questions':'around';
+          add(minutes,category,(view.t||0)/60);
+        }
+      }
+      for(const key of ['reading','questions','around'])minutes[key]+=(times[key]||0)/60000;
+      minutes.offline+=(r.offline||0)/60000;
+    }
+    for(const key in minutes)minutes[key]=tenth(minutes[key]);
+    for(const [at,kind,a,b,c,first,grade]of events){
+      if(kind==='open')slowest.push({at,screen:a,ms:b});
+      if(kind==='list')numbered.set(a+'|'+b+'|'+first,{page:a,section:b,unit:first,count:c});
+      if(kind==='restart')interruptions.push({at,endedWithoutClosing:true,recoveredAnswers:a});
+      if(kind==='question'&&b){
+        const pending={at,id:b,outcome:'unanswered'};
+        questions.push(pending);newest.set(b,pending);
+      }
+      if(kind==='answer'){
+        const attempt=index.log?.[a]?.find(e=>e[3]===b&&!e[5]);
+        const item=newest.get(a)||{at,id:a};
+        if(item.outcome!=='unanswered'||!newest.has(a))questions.push(item);
+        newest.delete(a);
+        const ch=String(index.chapterOf?.get(a)||'');
+        const last=index.read?.get(ch)?.findLast(t=>t<=at);
+        const justRead=index.past?.has(a)&&last!=null&&at-last<3600000;
+        const duration=index.exposures?.get(a+'|'+b);
+        Object.assign(item,{answeredAt:at,try:first?'first':'review',choice:c,outcome:grade==='c'?'right':grade==='w'?'wrong':'unknown',
+          answerSec:attempt?.[6],reasonSec:duration?Math.max(duration.sec,attempt?.[7]||0):attempt?.[7],openedSummary:duration?.opened||!!attempt?.[9],...(justRead?{justRead:true}:{})});
+        if(grade==='w'&&item.reasonSec!=null){
+          add(reasonTimes,item.reasonSec,1);
+          if(item.reasonSec<5)add(missed,a,1);
+        }
+      }
+      if(kind==='search'){
+        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000)latestSearch.failed='searched again';
+        latestSearch={key:a,at,box:b,words:c,...(first?{failed:'no exact match'}:{})};
+        searches.set(a,latestSearch);
+      }
+      if(kind==='result'&&searches.has(a)){
+        opened=searches.get(a);opened.opened=b;opened.hitAt=at;
+      }
+      if(kind==='link'){link={at,id:a,chapter:b};landings.push(link);}
+      if(kind==='destination'&&link)link.page=a;
+      if(kind==='read'&&link&&a===link.page)link.section=b;
+      if(['back','screen','question','explanation'].includes(kind)){
+        if(opened&&at-opened.hitAt<10000&&kind==='back')opened.failed='back within 10 seconds';
+        if(link&&at-link.at<10000&&(kind==='back'||kind==='question'||kind==='explanation')&&link.page)link.leftEarly=true;
+        if(kind==='screen'&&c){
+          if(opened&&opened.page&&opened.page.split('/')[0]!==c.split('/')[0]&&at-opened.hitAt<10000)opened.failed='changed chapter';
+          if(opened&&!opened.page)opened.page=c;
+        }
+      }
+    }
+    if(!detailed){
+      for(const [sec,n] of entries(index.reasonTimes)){
+        add(reasonTimes,sec,n);
+        if(Number(sec)<5)add(missed,'all',n);
+      }
+    }
+    const byTopic=entries(index.byChapter).filter(([,v])=>v.open||v.justRead||v.before.right||v.before.wrong||v.after.right||v.after.wrong)
+      .sort((a,b)=>b[1].asked-a[1].asked).map(([id,v])=>({topic:index.chapters[id]||id,...v}));
+    const papers=values(readJSON('hazzard-exam-simulation-v1')?.history).filter(r=>Date.parse(HazzardReview.day(r.at))>=windowStart)
+      .map(r=>({...(detailed?{at:r.at}:{}),paper:r.sitting,answered:r.answered,right:r.correct,minutes:tenth(r.timeMs/60000)}));
+    if(!detailed)papers.sort((a,b)=>String(a.paper).localeCompare(String(b.paper)));
+    const extra=detailed?{interruptions,questions,searches:[...searches.values()],landings,searchesToCheck:[...searches.values()].filter(v=>v.failed).length}:
+      {uncleanExits,recoveredAnswers,searchesToCheck};
+    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,...extra,numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
+      slowest:slowest.sort((a,b)=>b.ms-a.ms).slice(0,5),disclosures,papers}};
+  }
   async function usageReport(full=true){
     const source=await HazzardDebug.usage();
     if(!source)return {schema:1,unavailable:'Usage unknown'};
-    const {today,days,known}=source;
+    const {today,days}=source;
     const index=await studyIndex(days,full,today);
     const summary={'7d':period(source,7,index)};
-    if(!full)return {summary,days,outcomes:index.outcomes};
-    summary['30d']=period(source,30,index);
-    const controls=Object.fromEntries(known.map(name=>[name,0]));
-    for(const day of days)merge(controls,day.c);
-    return {schema:1,today,summary,legend,...index,controls,searchesWithoutResult:source.lost,
+    const span=days.filter(row=>!row.d.startsWith('W')&&row.d<=today);
+    const since=span[0]?.d,recorded=span.length;
+    if(recorded>=30)summary['30d']=period(source,30,index);
+    const details=timeline(span,index,today);
+    if(summary['7d']){
+      const week=summary['7d'];
+      week.medianAfterWrongSec=details.lastSeven.medianWrongReasonSec;
+    }
+    for(const r of days){
+      for(const item of r.marks||[]){delete item.words;if(item.c==='green')item.c='underline';}
+      for(const a of values(r.r)){
+        if(a.h)for(const [name,h] of entries(a.h))if(!(h.t>=5))delete a.h[name];
+      }
+      for(const item of r.i||[])item.length=Math.min(8,item.length);
+      for(const a of values(r.q)){delete a.e;delete a.er;delete a.ew;delete a.p;}
+      if(r.path){
+        const final=new Map();
+        for(const entry of r.path)if(entry[1]==='search')final.set(entry[2],entry);
+        r.path=r.path.filter(entry=>entry[1]!=='open'&&(entry[1]!=='search'||final.get(entry[2])===entry));
+      }
+      for(const v of values(r.s)){delete v.m;delete v.h;}
+      for(const q of values(r.q))delete q.p;
+      for(const [control,n]of entries(r.c))if(!n)delete r.c[control];
+    }
+    const controls={};
+    for(const day of span)merge(controls,day.c);
+    const {topics,log,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
+    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,
       omitted:{localRows:source.omitted||0,days:0,weeks:0},days};
   }
   function serialize(out,usage){
     // Keep the original technical limits, then fill the remaining bytes
     // newest first. Count UTF-8 bytes including separators and omission counts.
+    if(usage.lastSeven)out.performance={slowestOpenings:usage.lastSeven.slowest,failedFetches:out.performance.failedFetches};
     const report=JSON.parse(technicalJSON(out));
     report.usage=usage;
     if(!usage?.days)return JSON.stringify(report);
@@ -467,7 +561,6 @@
   function showWeek(table,usage){
     const week=usage?.summary?.['7d'];
     const seconds=n=>n==null?'unknown':n+' s';
-    const leader=map=>entries(map)[0]?.[0]||'None';
     const duration=n=>n<60?Math.max(1,Math.round(n))+' sec':Math.round(n/60)+' min';
     const body=document.createElement('tbody');
     function row(label,...items){
@@ -476,7 +569,11 @@
       for(const item of items){
         const td=tr.insertCell();
         if(items.length===1)td.colSpan=3;
-        td.textContent=item;
+        if(Array.isArray(item)){
+          for(const text of item){
+            const line=document.createElement('div');line.textContent=text;td.append(line);
+          }
+        }else td.textContent=item;
       }
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
@@ -484,20 +581,32 @@
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
     row('Wrong twice or more, still open (all time)',result?.repeatedOpen??'Unknown');
-    if(!week||!week.sittings)row('Study time',usage?.days?'No study sittings recorded yet':'Unknown');
+    if(!week||!week.sittings)row('Study time',usage?.days?'No study time recorded on this device yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
       row('Study time',duration(week.activeSec)+' in '+days+(days===1?' day':' days'));
       const count=week.sittings,typical=week.medianSittingSec;
       row('Study pattern',count+(count===1?' sitting':' sittings')+
         (typical==null?'':(count===1?' of ':', usually ')+duration(typical)));
-      if(week.medianQuestionSec!=null||week.medianExplanationSec!=null)
-        row('Median time','Question '+seconds(week.medianQuestionSec)+' · Explanation '+seconds(week.medianExplanationSec));
-      row('Most time',leader(week.topScreensSec));
-      row('Searches',sum(week.noResults)+' with no result');
-      row('Waits over 1 s',sum(week.waitsOver1s));
+      if(week.medianQuestionSec!=null||week.medianAfterWrongSec!=null)
+        row('Median time','Question '+seconds(week.medianQuestionSec)+' · After a miss '+seconds(week.medianAfterWrongSec));
+      const m=usage.lastSeven.minutes;
+      if(m.reading||m.questions||m.around)row('Recorded minutes',m.reading+' reading · '+m.questions+' questions · '+m.around+' elsewhere');
+      row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
+      row('Searches to check',usage.lastSeven.searchesToCheck);
+      const again=entries(usage.lastSeven.repeatedTapsOrBack)[0];
+      if(again)row('Repeated taps or Back',again[0]+' · '+again[1]);
     }
-    row('Opened without reading',week?.openedWithoutReading.join(', ')||(usage?.days?'None':'Unknown'));
+    if(usage?.recordedSince)row('Recording began',usage.recordedSince.split('-').reverse().join('.'));
+    if(result?.firstByHour){
+      const hours=entries(result.firstByHour).sort(([a],[b])=>+a-+b);
+      if(hours.length)row('First tries by hour',hours.map(([h,x])=>h+':00 · '+x.right+'/'+(x.right+x.wrong)));
+    }
+    if(result?.justRead)row('Past questions just read',result.justRead+' first tries shown separately');
+    for(const item of usage?.lastSeven?.byTopic.filter(r=>r.open).slice(0,3)||[]){
+      const right=item.before.right+item.after.right,attempted=right+item.before.wrong+item.after.wrong;
+      row(item.topic,(attempted?right+'/'+attempted+' right first try · ':'')+item.open+' still wrong · '+item.asked+' past questions · last '+item.lastSeen.split('-').reverse().join('.'));
+    }
     if(studied.length){
       const header=body.insertRow();
       for(const title of ['Chapter','Min','Questions','Marks']){
@@ -516,16 +625,15 @@
   function start(){
     const section=document.getElementById('readerDebug');if(!section)return;
     section.insertAdjacentHTML('beforeend',`
-      <div class="debug-actions"><button type="button" data-debug="copy">Copy</button><button type="button" data-debug="save">Save file</button><button type="button" data-debug="clear">Clear log</button></div>
+      <div class="debug-actions"><button type="button" data-debug="clear">Clear log</button></div>
       <dialog id="clearDebugLog" aria-labelledby="clearDebugQuestion"><p id="clearDebugQuestion">What do you want to clear? Your notebook is kept.</p>
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
       <table><caption>Last 7 days</caption></table>
-      <p>Save file includes your notes, answers and diagnostics, with the words of your last 50 searches that found nothing. Copy shares only errors and timings.</p>
-      <p role="status"></p>
-      <textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>`);
+      <p>Use Backup → Save file to keep your notebook and study report together.</p>
+      <p role="status"></p>`);
     const table=section.querySelector('table'),dialog=section.querySelector('dialog');
-    const status=section.querySelector('[role=status]'),pre=section.querySelector('pre'),area=section.querySelector('textarea');
+    const status=section.querySelector('[role=status]');
     const summary=document.createElement('p');summary.className='meta';
     status.before(summary);
     function describe(records){
@@ -536,7 +644,7 @@
     HazzardDebug.show=async()=>{
       await H.release(window.HazzardRelease?.version);
       const [records,usage]=await Promise.all([safely(H.totals),safely(()=>usageReport(false))]);
-      showWeek(table,usage);describe(records);pre.textContent=JSON.stringify({records,...basic()},null,2);
+      showWeek(table,usage);describe(records);
     };
     let busy=false;
     section.addEventListener('click',async event=>{
@@ -545,9 +653,7 @@
       try{
         if(action==='clear'){dialog.showModal();return}
         if(action==='cancel')return;
-        area.hidden=true;area.value='';
         if(action==='errors'||action==='all'){
-          pre.textContent='';
           try{
             await H.clear();localStorage.removeItem(KEY);HazzardDebug.clearSamples();
             if(action==='all'&&await HazzardDebug.clearUsage()===false)throw Error();
@@ -555,23 +661,6 @@
           }catch{status.textContent='The log could not be fully cleared. Try again.'}
           describe(await safely(H.totals));showWeek(table,await safely(()=>usageReport(false)));return;
         }
-        if(action==='save'){
-          status.textContent='Preparing backup…';
-          await HazzardDebug.saveNotebook();
-          status.textContent=document.querySelector('#backupStatus')?.textContent||'';
-          return;
-        }
-        status.textContent='Preparing errors and timings…';
-        const report=await capture();
-        // The clipboard is for a support conversation. Omit usage, the backup,
-        // storage keys and the sequence of controls and screens.
-        const {schema,capturedAt,pageVersion,performance}=report;
-        const errors=Array.isArray(report.errors)?report.errors.map(({before,...entry})=>entry):[];
-        const {actions,events,...timings}=performance||{};
-        const json=technicalJSON({schema,capturedAt,pageVersion,performance:timings,errors});
-        pre.textContent=JSON.stringify(JSON.parse(json),null,2);
-        try{await navigator.clipboard.writeText(json);status.textContent='Errors and timings copied.'}
-        catch{area.hidden=false;area.value=json;area.select();status.textContent='Select and copy the errors and timings below.'}
       }catch{status.textContent=HazzardHealth.trouble.diagnostics}finally{busy=false}
     });
   }

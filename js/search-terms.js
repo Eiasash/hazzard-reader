@@ -289,7 +289,15 @@ window.HazzardSearchTerms = (() => {
     ['קלוזפין|קלוזאפין',null,'clozapine'],
     ['קלונזפם|קלונאזפאם|קלונזפאם|קלונאזפם',null,'clonazepam'],
     ['אולנזפין|אולנזאפין',null,'olanzapine'],
-    ['ריספרידון',null,'risperidone']
+    ['ריספרידון',null,'risperidone'],
+    ['ציפרמיל|ציפראמיל',null,'citalopram'],['סימבלטה|סימבלטא',null,'duloxetine'],
+    ['לסיקס|לאסיקס|פוסיד|פורוסמיד',null,'furosemide'],['ארקוקסיה',null,'etoricoxib'],
+    ['גלוקופאז|גלוקופז|גלוקופאג',null,'metformin'],['גנוביה|גאנוביה',null,'sitagliptin'],
+    ['נוזינן|נוזינאן|nozinan','72','levomepromazine'],
+    ['וזיקר|וסיקר',null,'solifenacin'],['דיגוקסין',null,'digoxin'],
+    ['מורפין|מורפיום',null,'morphine'],['מנת',null,'dose*'],
+    ['מי מחליט','law','מי מחליט'],['osteoporosis','51','osteoporosis'],
+    ['hyponatremia','39','hyponatremia'],['seizure',null,'seizure*']
   ].flatMap(([names,chapter,term])=>names.split('|').map(name=>[name,{chapter,term}])));
   // Hyphens and quotation marks vary in Hebrew typing: אי-ספיקת לב, מלר"ד.
   const nameKey=text=>text.toLowerCase().replace(/[-\u05be\u2013]/g,' ').replace(/["'\u05f3\u05f4]/g,'').replace(/\s+/g,' ').trim();
@@ -461,7 +469,8 @@ window.HazzardSearchTerms = (() => {
     return medicineMatch(text,slipped);
   }
   function medicineMatch(text,slipped=false){
-    const wanted=normalize(named(text)?.term||text);
+    const name=text.trim().replace(/^(?:מנת|מינון|dose of)\s+/i,'').replace(/\s+(?:dose|dosage)$/i,'');
+    const wanted=normalize(named(name)?.term||name);
     if(wanted.length<3)return null;
     const packs=(ORDINARY.has(wanted)?strict:brands).get(wanted),near=i=>!wanted.includes(' ')&&[...firsts[i]].some(first=>slip(wanted,first));
     let best=null;
@@ -473,7 +482,11 @@ window.HazzardSearchTerms = (() => {
     const label=best.entry.displayName;
     const certain=best.score>=1000;
     // Never display a misspelt word as an alias of the suggested medicine.
-    return {id:best.entry.id,label:certain&&normalize(label)!==normalize(text)?label+' ('+String(text).trim()+')':label,guessed:!certain};
+    const printed=(best.entry.aliases||[]).find(alias=>normalize(alias)===normalize(name));
+    // Registration names often come in capitals. Preserve mixed case and
+    // short abbreviations, and use the registered spelling for the brand.
+    const alias=printed?.replace(/\b[A-Z]{4,}\b/g,word=>word[0]+word.slice(1).toLowerCase())||name;
+    return {id:best.entry.id,label:certain&&normalize(label)!==normalize(name)?label+' ('+alias+')':label,guessed:!certain};
   }
 
   // A term to find in a text: as whole words; with the rest of its word when it is a beginning; a listed Hebrew name also
@@ -564,6 +577,7 @@ window.HazzardSearchTerms = (() => {
   // attached in front of it; the place then covers the printed word, and a place that prints the name bare comes first.
   function occurrence(lower,text,needle,partial,exactly){
     const find=needle.text;
+    if(partial&&find.length<=3&&HEBREW.test(find))return null;
     let first=null,later=null;
     for(let at=lower.indexOf(find);at>=0;at=lower.indexOf(find,at+find.length)){
       let from=at,end=at+find.length;
@@ -662,10 +676,11 @@ window.HazzardSearchTerms = (() => {
       if(!query.text)return 0;
       if(!source?.text)return Infinity;
       if(source.text===query.text)return 0;
-      if(source.text.includes(query.text))return 1;
+      const includes=word=>HEBREW.test(word)&&word.length<=3?source.words.includes(word):source.text.includes(word);
+      if(plain.every(includes)&&source.text.includes(query.text))return 1;
       let fuzzy=false,renamed=false,padded;
       for(const slot of slots){
-        const missing=slot.words.filter(word=>!source.text.includes(word));
+        const missing=slot.words.filter(word=>!includes(word));
         if(!missing.length)continue;
         if(!alone&&slot.others.some(other=>holds(padded ||= ' '+source.text+' ',other))){renamed=true;continue;}
         if(missing.some(word=>/\d/u.test(word)||!(word.length>=5&&source.words.some(candidate=>oneEdit(word,candidate))||word.length>=4&&run(word,source.words))))return Infinity;

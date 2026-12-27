@@ -254,9 +254,33 @@ function displayMathSigns(root){
     hidden.className='reader-symbol-original';original.before(wrap);hidden.append(original);wrap.append(hidden);
   }
 }
+// An ordered instruction can open with a short action or condition.
+// Keep explicit emphasis, including any dose or warning later in the step.
+function stepLeads(root){
+  if(!root.matches('.study-page'))return;
+  for(const item of root.querySelectorAll('ol > li')){
+    if(item.closest('table,.study-test,[data-reader-metadata],.reading-past-list')||item.querySelector('.step-lead'))continue;
+    const body=item.querySelector(':scope > p:first-child')||item;
+    const walk=proseWalker(body);
+    let node;
+    while((node=walk.nextNode())&&!node.data.trim()){}
+    if(!node||node.parentElement.closest('strong,b,a,button,[data-reader-metadata]'))continue;
+    // A complete phrase, never a word count or the width of the screen.
+    const lead=node.data.match(/^\s*((?:[A-Z][^.!?:,\n]{2,68}?)(?:[.!?:](?=\s|$)|(?=,\s|\s+because\s)))/u);
+    if(!lead||lead[1].trim().split(/\s+/).length<2)continue;
+    // Leave a pure inventory of short findings at normal weight.
+    if(lead[0].length===node.length&&!node.nextSibling&&
+       ![...item.parentElement.children].some(li=>li.querySelector('ul,ol,strong:not(.step-lead)')||
+           /^(?:If|When|After|Before|Ask|Avoid|Check|Give|Take|Stop|Treat|Use|Write)\b/.test(li.textContent.trim())))continue;
+    if(lead[0].length<node.length)node.splitText(lead[0].length);
+    const label=document.createElement('strong');label.className='step-lead';
+    node.before(label);label.append(node);
+  }
+}
 function layOutReadableBlocks(root,{book=false}={}){
   if(!root)return;
   displayMathSigns(root);
+  if(!book)stepLeads(root);
   const selector='p,li,.cell-value,.cell-line,.mcq-option-rationale,.study-current-practice,.mistake-trap,.reader-guidance,.table-shared-text';
   const excluded='[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former,.source-aside,.mcq-stem,.mcq-options,.chapter-sources,.reading-sources,.read-exam-source,summary,figure,.study-source-note,.meta';
   for(const block of root.querySelectorAll(selector)){
@@ -276,6 +300,19 @@ function layOutReadableBlocks(root,{book=false}={}){
     const cuts=new Map(),safe=readableBoundaries(text);
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
       for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
+    }
+    if(!book&&block.dir==='rtl'&&block.matches('.study-page p')&&text.length>240){
+      for(const {node,start} of pieces){
+        if(!start||edges.has(start)||!node.parentElement.closest('strong')||!/[.;:]\s+$/u.test(text.slice(0,start))||!safe(start))continue;
+        edges.add(start);cuts.set(start,'paragraph');
+      }
+    }
+    // Label transitions remain part of their original passage and mark.
+    if(!book&&block.closest('.study-current-practice,.reader-guidance')&&!block.querySelector('p,li,.reader-guidance')){
+      for(const part of text.matchAll(/(?:^|[.!?;]\s+)(?:Exam|Now|In Israel|לבחינה|כיום|בישראל):/giu)){
+        const at=part.index+part[0].search(/[\p{L}]/u);
+        if(at&&!edges.has(at)&&text.slice(0,at).trim()&&safe(at)){edges.add(at);cuts.set(at,'paragraph');}
+      }
     }
     const bounds=[...edges].sort((a,b)=>a-b),lines=readableLineCount(block);
     for(let i=1;i<bounds.length;i++){
@@ -1127,6 +1164,13 @@ function cleanSourceGaps(root){
     if(!isProseNode(source))continue;
     const block=source.closest(selector);
     if(block&&(block===root||root.contains(block)))blocks.add(block);
+  }
+  // A citation in bold or a link may have its brackets in neighbouring
+  // text nodes. Preserve their offsets exactly as for a moved source.
+  for(const item of root.querySelectorAll('strong,b,.answer-sources a[href]')){
+    if(!/^(?:(?:see )?(?:fig(?:ure)?|table)s?\.?\s+\d|(?:p{1,2}\.\s*)?\d)/i.test(item.textContent.trim()))continue;
+    const block=item.closest(selector);
+    if(block&&(root===block||root.contains(block))&&/[(\[]\s+|\s+[,.:;)\]]/.test(block.textContent))blocks.add(block);
   }
   for(const block of blocks)cleanBlock(block,selector);
 }

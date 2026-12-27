@@ -444,17 +444,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const resolved=HazzardEvidence.resolveReferenceTarget(q,ref,bookChapters,practice);
       const reading=HazzardEvidence.questionReading(q,resolved,evidence.studyPassages,harrisonSummaries,ref);
       const proof=HazzardEvidence.companionPassages(q,ref,resolved,bookChapters);
-      const key=[q.o?.[q.c],proof?.query].filter(Boolean).join(' ').slice(0,1400);
-      const withEvidence=href=>{
-        if(!href)return href;
-        const url=new URL(href,location.href);
-        if(url.hash==='#study-target'&&url.searchParams.has('focus'))return href;
-        const page=Number(url.hash.match(/^#(?:exam-)?p(\d+)(?:$|-)/)?.[1]||url.searchParams.get('studyP'));
-        const cue=proof?.locations.find(loc=>loc.page===page)?.cue;
-        if(cue)url.searchParams.set('evidenceCue',cue.slice(0,350));
-        if(key)url.searchParams.set('evidenceKey',key);
-        return url.pathname+url.search+url.hash;
-      };
+      const withEvidence=href=>HazzardEvidence.evidenceLink(href,resolved,proof,q.o?.[q.c]);
       return {...resolved,...reading,readHref:withEvidence(resolved.readHref),refLinkHref:withEvidence(resolved.refLinkHref),
         extraReadLinks:resolved.extraReadLinks.map(link=>({...link,href:withEvidence(link.href)})),
         studyHref:withEvidence(reading.studyHref),sourceChapter:q.chapter,supportOnly:!!practice?.support};
@@ -960,7 +950,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           for(const [id,state] of Object.entries(grades))answers.set(id,state);
           if(Object.keys(grades).length)HazzardMCQ.gradesSaved(grades,()=>({kind:'test',grades:Object.entries(attempts.items).map(([id,[entry]])=>{
             const q=byId.get(id);
-            return [q,entry[2],entry[1]];
+            return [q,entry,grades[id]?.selected];
           })}));
           dispatchEvent(new Event('hazzard-review-change'));
         }
@@ -1180,7 +1170,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
          // Prev inspects the last answer. Each next step has its own named action.
          HazzardSetComplete.mount(content,{title,
-           score:scored.length?(todayMode?'This set · ':'')+result.right+' / '+result.total+' right':'',
+           score:scored.length?(todayMode?'Today, new and review · ':'')+result.right+' / '+result.total+' right':'',
            notes:nextNote,steps,below:leftNote+reading+misses,bar:!!list.length,kind:todayMode?'today-complete':''});
          const missList=content.querySelector('.practice-missed-list');
          if(missList){
@@ -1494,7 +1484,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!chosen.length)return;
       // The device keeps one timed paper. Starting another removes access to the old one.
       const previous=readPaper()?.paper;
-      if(previous&&(previous.finished||testAnswerCount(previous)||Object.keys(previous.crossed||{}).length)&&!window.confirm(previous.finished?
+      if(previous&&!window.confirm(previous.finished?
         'Replace the last test result? Your graded answers will stay in Progress.':
         'Discard the unfinished test and start a new one? Its answers and remaining time will be lost.'))return;
       settings.length=chosen.length;
@@ -2220,8 +2210,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(isCorrect)todayMisses.delete(q.id);else todayMisses.set(q.id,at);
           persistTodaySession();
         }
-        if(log?.entry.length===10)window.HazzardDebug?.study?.trackAttempt(q.id,eventId);
-        HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null});
+        if(log)window.HazzardDebug?.study?.trackAttempt(q.id,eventId,nextState.selected);
+        HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null,outcome:isCorrect?'right':'wrong'});
         const y=host.scrollTop;render('answer');host.scrollTop=y;
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
       }

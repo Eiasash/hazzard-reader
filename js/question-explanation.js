@@ -758,31 +758,19 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     for(const row of fold.querySelectorAll('p')){labelPageOwners(row);HazzardChapterLabel.references(row,sitting);linkRow(row);}
     section.append(fold);
+    HazzardChapterContent.cleanSourceGaps(fold);
   }
 
-  // The Chapter summary line of the Sources fold. A link to the bare top of the law or articles Summary lands on no
-  // passage, so it is not shown (HazzardEvidence.summaryTarget decides the chapter links).
+  // The next study step stays visible even when the supporting citations are folded.
   function summaryPassage(section,href){
-    if(/^\?chapter=(?:laws|articles)&examBack=1$/.test(href||''))href='';
-    if(!section||!href)return;
-    let fold=section.querySelector(':scope > .answer-sources');
-    if(!fold){
-      fold=document.createElement('details');fold.className='answer-sources';
-      fold.dataset.readerMetadata='answer-sources';const label=document.createElement('summary');
-       label.textContent='Sources';fold.append(label);section.append(fold);
-    }
-    let link=fold.querySelector('.answer-study-link');
-    if(!link){
-      // One more line of the Sources list, not a separate link under it.
-      const row=document.createElement('p');row.dir=section.dir||'auto';
-      link=document.createElement('a');link.className='answer-study-link';link.dataset.standaloneLink='1';
-      link.dataset.readerMetadata='summary-passage';link.dir=section.dir;link.lang=section.lang;
-      link.textContent=section.lang==='he'?'לקריאת הסיכום':'Read the summary';row.append(link);fold.append(row);
-    }
-    link.href=href;linkRow(link.parentElement);
+    if(!section||!href||/^\?chapter=(?:laws|articles)&examBack=1$/.test(href))return;
+    const fold=section.querySelector(':scope > .answer-sources');
+    const link=document.createElement('a');
+    link.href=href;link.className='answer-study-link';link.dataset.standaloneLink='1';
+    link.dataset.readerMetadata='summary-passage';link.dir=section.dir;link.lang=section.lang;
+    link.textContent=section.lang==='he'?'לקריאת הסיכום':'Read the summary';
+    section.insertBefore(link,fold);
     if(/[?&]studyQ=/.test(href))for(const card of section.querySelectorAll('.mcq-harrison-study'))card.remove();
-    const sitting=fold.querySelector('.mcq-source-sitting');
-    if(sitting)fold.append(sitting);
   }
   // A Sources row that is one link keeps a 44 px row (css/reader-navigation.css); a link inside a line of text stays inline.
   // The reference paragraph itself is always a line of text.
@@ -824,7 +812,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     line.classList.add('mcq-ref-bar');
     line.querySelector('[data-reader-metadata="ref-links"]')?.remove();
     if(refPara&&row)row.hidden=true;
-    const same=href=>{const url=new URL(href,location.href);url.searchParams.delete('evidenceCue');url.searchParams.delete('evidenceKey');return url.href;};
+    const same=href=>{const url=new URL(href,location.href);HazzardEvidence.clearEvidence(url);return url.href;};
     const proofLinks=[targets.readHref,targets.refLinkHref,...(targets.extraReadLinks||[]).map(link=>link.href)].filter(Boolean);
     for(const link of content.querySelectorAll('a[href]')){
       const proof=proofLinks.find(href=>same(href)===same(link.href));

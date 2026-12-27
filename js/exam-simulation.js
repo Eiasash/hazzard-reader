@@ -10,7 +10,8 @@ window.HazzardSimulation = (() => {
   // the paper was blank unless its original answers are still available.
   const blankSubmission=session=>session&&Object.keys(session.answers).length===0;
   const blankResult=(r,session)=>r.answered===0||r.answered===undefined&&blankSubmission(session);
-  const resultLabel=(r,session)=>blankResult(r,session)?'Submitted blank · 0 answered':'Score '+r.correct+' of '+r.total;
+  const resultLabel=(r,session)=>blankResult(r,session)?'Submitted blank · 0 answered':r.answered!=null&&r.answered<sittingSize(r.sitting)?
+    r.answered+' answered · '+r.correct+' right':'Score '+r.correct+' of '+r.total;
   const currentSession=v=>v.session?.status==='submitted'&&!Object.hasOwn(v.history,v.session.id)?null:v.session;
   function write(v){if(!valid(v))throw Error(HazzardHealth.trouble.examSave);HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
   let bankPromise,checking=false,backgroundError='';
@@ -58,7 +59,7 @@ window.HazzardSimulation = (() => {
     if(attempted.size)HazzardMCQ.gradesSaved(answers,()=>{
       const byId=new Map(list?.map(q=>[q.id,q]));
       return {kind:'paper',grades:(s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id)))
-        .map(({id,entry})=>[byId.get(HazzardMCQ.currentId(id)),entry[2],entry[1]])};
+        .map(({id,entry})=>[byId.get(HazzardMCQ.currentId(id)),entry,s.answers[id]])};
     });
     return v;
   }
@@ -323,23 +324,28 @@ window.HazzardSimulation = (() => {
       return '<section aria-label="Exam sittings">'+rows+'</section>'+historyHTML(v,olderBlanks,true);
     }
     function appealHTML(s){const byId=new Map(all.map(q=>[q.id,q]));return appealIds(s.sitting).map(id=>{const q=byId.get(id),note=appealNote(q,s.sitting);return note?'<p>Q'+q.examNumber+' · '+esc(note)+'</p>':'';}).join('');}
-    function practiceIds(s){
-      const missed=questions(s,all).filter((q,i)=>scored(q,s.sitting)&&!scoreAccepted(q,s.sitting).includes(s.answers[s.ids[i]]));
-      return missed.map(q=>q.id);
+    function outcomes(s){
+      return questions(s,all).map((q,i)=>{
+        const answer=s.answers[s.ids[i]],marked=s.flags.includes(s.ids[i]);
+        const status=answer===undefined?'unanswered':s.status!=='submitted'?'answered':
+          !scored(q,s.sitting)?'unscored':scoreAccepted(q,s.sitting).includes(answer)?'correct':'wrong';
+        return {q,i,status,marked,answered:answer!==undefined};
+      });
     }
+    const practiceIds=s=>outcomes(s).filter(row=>row.status==='wrong').map(row=>row.q.id);
     function chapterResults(s){
        const groups=new Map(),titles=Object.fromEntries(tocChapters.map(c=>[c.chapter,c.title])),blank=blankSubmission(s);
-      for(const [i,q] of questions(s,all).entries()){
+      for(const {i,q,status} of outcomes(s)){
         const counts=scored(q,s.sitting);
         const target=reviewTargetFor(q),key=String(q.chapter||target.readChapter||'other');
         if(!groups.has(key))groups.set(key,{key,title:HazzardMCQ.chapterLabel(q,titles)||'Other questions',correct:0,skipped:0,unanswered:0,total:0,rows:[]});
-        const group=groups.get(key),answer=s.answers[s.ids[i]],right=counts&&scoreAccepted(q,s.sitting).includes(answer),skipped=answer===undefined;
+        const group=groups.get(key),right=status==='correct',skipped=status==='unanswered';
         if(skipped)group.unanswered++;
         if(counts){group.total++;if(right)group.correct++;else if(skipped)group.skipped++;}
-        group.rows.push({q,i,outcome:!counts?'Not scored':skipped?'Unanswered':right?'Correct':'Missed',href:target.readingHref,summary:!!target.studyHref});
+        group.rows.push({q,i,outcome:skipped?'Unanswered':!counts?'Not scored':right?'Correct':'Missed',href:target.readingHref,summary:!!target.studyHref});
       }
       const wrong=g=>g.total-g.correct-g.skipped;
-      const scoreRate=g=>g.total?g.correct/g.total:Infinity;
+      const scoreRate=g=>g.total>g.skipped?g.correct/(g.total-g.skipped):Infinity;
       // Lowest score first, then most missed, then most unanswered (every unanswered row the group lists, scored or not), then title.
       const rows=[...groups.values()].sort((a,b)=>scoreRate(a)-scoreRate(b)||wrong(b)-wrong(a)||b.unanswered-a.unanswered||a.title.localeCompare(b.title));
       const render=g=>{
@@ -352,7 +358,7 @@ window.HazzardSimulation = (() => {
         }).join('');
         const base=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s':g.key==='articles'?'?chapter=articles':'';
         const navigation=base?(g.key==='articles'?'<a href="'+base+'">Summary</a>':'<a href="'+base+'&amp;focus=revision">Revision</a> · <a href="'+base+'&amp;focus=full">Summary</a>'):'';
-         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(navigation?'<div class="sim-chapter-links">'+navigation+'</div>':'')+'<ul>'+entries+'</ul></details>';
+         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(g.total>g.skipped?g.correct+' / '+(g.total-g.skipped):g.unanswered?g.unanswered+' unanswered':'Not scored')+'</span>'+(g.total>g.skipped?'<progress max="'+(g.total-g.skipped)+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(navigation?'<div class="sim-chapter-links">'+navigation+'</div>':'')+'<ul>'+entries+'</ul></details>';
       };
       const first=rows.filter(group=>group.total).slice(0,5),rest=rows.slice(first.length);
        return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
@@ -361,13 +367,15 @@ window.HazzardSimulation = (() => {
     const papersStep={label:'Back to Full past papers',attrs:'data-sim="papers"'};
     function scoreHTML(r,session,notes,steps){
       return HazzardSetComplete.html({screen:'Past exam result',title:label(r.sitting),score:resultLabel(r,session),
-        notes:(blankResult(r,session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
+        notes:(blankResult(r,session)||r.answered!=null&&r.answered<sittingSize(r.sitting)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
     }
     function resultHTML(v,s){
       ensureRefs();
-      const r=v.history[s.id],practice=practiceIds(s),unscored=s.ids.length-r.total;
-      const allAccepted=unscored&&questions(s,all).filter(q=>!scored(q,r.sitting)).every(q=>q.o.every((_,i)=>scoreAccepted(q,r.sitting).includes(i)));
-      return scoreHTML(r,s,(s===archive?'<p class="meta">'+esc(date(r.at))+'</p>':'')+(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
+      const r=v.history[s.id],practice=practiceIds(s),answered=Object.keys(s.answers).length;
+      const unscored=answered-r.correct-practice.length,blank=s.ids.length-answered;
+      const detail=blank?'<p>'+practice.length+' missed · '+unscored+' not scored · '+blank+' not answered</p>':
+        unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored.</p>':'';
+      return scoreHTML(r,s,(s===archive?'<p class="meta">'+esc(date(r.at))+'</p>':'')+detail+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (appealHTML(s)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':''),
         [{label:(blankSubmission(s)?'Review questions':'Review answers')+' ('+s.ids.length+')',attrs:'data-sim="review"'},
           practice.length?{label:'Practise what you missed ('+practice.length+')',attrs:'data-sim="practice-missed"'}:null,
@@ -433,11 +441,7 @@ window.HazzardSimulation = (() => {
           const list=questions(s,all),q=list[s.position],id=s.ids[s.position],choice=s.answers[id],done=s.status==='submitted',feedback=done,isScored=scored(q,s.sitting),accepted=scoreAccepted(q,s.sitting),note=appealNote(q,s.sitting),count=Object.keys(s.answers).length;
           const flaggedSet=new Set(s.flags),flaggedCount=s.ids.filter(qid=>flaggedSet.has(qid)).length,unansweredCount=s.ids.filter(qid=>s.answers[qid]===undefined).length;
           window.HazzardDebug?.study?.shown(host,q,s.position,s.ids.length,choice!==undefined,false,unansweredCount,done&&choice!==undefined?s.logToken:null);
-          const slots=s.ids.map((qid,i)=>{
-            const answer=s.answers[qid],marked=flaggedSet.has(qid);
-            const status=done&&!scored(list[i],s.sitting)?'unscored':answer===undefined?'unanswered':!done?'answered':scoreAccepted(list[i],s.sitting).includes(answer)?'correct':'wrong';
-            return {i,status,marked,answered:answer!==undefined};
-          });
+          const slots=outcomes(s);
           // The paper's blank slots and the reader's lifetime history are
           // different filters. Neither changes what is scored or submitted.
           const menu=slots;
@@ -445,10 +449,10 @@ window.HazzardSimulation = (() => {
             ['unanswered','Unanswered',menu.filter(slot=>!slot.answered).length]];
           if(done)filters.push(['wrong','Missed',menu.filter(slot=>slot.status==='wrong').length]);
           const visibleSlots=menu.filter(slot=>gridFilter==='flagged'?slot.marked:gridFilter==='unanswered'?!slot.answered:gridFilter==='wrong'?slot.status==='wrong':true);
-          const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+({unscored:'not scored',wrong:'missed'}[status]||status)+(marked?', flagged for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
+          const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+({unscored:'not scored',wrong:'missed'}[status]||status)+(marked?', marked for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
           const legend=(done?[['correct','Correct'],['wrong','Missed'],['unanswered','Unanswered'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Unanswered']])
             .map(([state,text])=>'<span><i class="sim-'+state+'" aria-hidden="true"></i>'+text+'</span>').join('')+'<span>'+HazzardIcon('flag')+'Marked</span>';
-          const nextFlagged=jumpButton(slots,s.position,'next-flagged','Next flagged',slot=>slot.marked);
+          const nextFlagged=jumpButton(slots,s.position,'next-flagged','Next marked',slot=>slot.marked);
           const nextWrong=done?jumpButton(slots,s.position,'next-wrong','Next missed',slot=>slot.status==='wrong'):'';
           html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Full past papers')+'</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+
             (done?'':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><div class="sim-tools">'+
@@ -460,8 +464,8 @@ window.HazzardSimulation = (() => {
             HazzardMCQ.optionRowsHTML({q,accepted,pick:choice,shown:feedback,locked:done,crossed:i=>displayedCrossouts[q.id]?.[i],attr:'choice'})+
             (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?(isScored?'<p class="mcq-result'+(isScored&&choice!==undefined?(accepted.includes(choice)?' correct':' wrong'):'')+'" role="status">'+(choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+'</p>':'')+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+HazzardMCQ.explanationSection(q,q.o.map((_,i)=>i))+'<p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'</p>':'')+(done?notes.html(q):'')+
              '<div class="sim-actions"><button type="button" data-sim="prev" '+(s.position===0?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button type="button" data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next question'+HazzardIcon('arrow-right')+'</button></div>'+
-            (exitAttempt===s.id&&!done?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-exit-title"><h2 id="sim-exit-title">Pause this exam?</h2><p>Your answers, flags and remaining time will be saved.</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="keep-exit">Pause and leave</button><button type="button" data-sim="cancel" autofocus>Continue exam</button><button type="button" data-sim="discard-exit">Discard this attempt</button></div></dialog>':'')+
-            (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+unansweredCount+' of '+s.ids.length+' questions unanswered.'+(flaggedCount?' '+flaggedCount+' flagged.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
+            (exitAttempt===s.id&&!done?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-exit-title"><h2 id="sim-exit-title">Pause this exam?</h2><p>Your answers, marks and remaining time will be saved.</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="keep-exit">Pause and leave</button><button type="button" data-sim="cancel" autofocus>Continue exam</button><button type="button" data-sim="discard-exit">Discard this attempt</button></div></dialog>':'')+
+            (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+unansweredCount+' of '+s.ids.length+' questions unanswered.'+(flaggedCount?' '+flaggedCount+' marked.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
         const duration=host.querySelector('[data-sim-start] input[name=duration]');
@@ -556,7 +560,7 @@ window.HazzardSimulation = (() => {
           const value=read(),attempt=value.session;
           if(attempt?.status==='running'&&attempt.id===confirmAttempt&&blankSubmission(attempt)){
             if((attempt.flags.length||Object.keys(attempt.crossed||{}).length)&&
-              !window.confirm('Leave without a result? Your flags and crossed-out choices will be lost.'))return;
+              !window.confirm('Leave without a result? Your marks and crossed-out choices will be lost.'))return;
             busy=true;
             value.at=Math.max(Date.now(),value.at+1,attempt.at+1);
             value.session=null;
@@ -598,7 +602,7 @@ window.HazzardSimulation = (() => {
           if(!attempt||attempt.id!==exitAttempt||attempt.status!=='running'){exitAttempt=null;render();return;}
           busy=true;
           if(action==='discard-exit'){
-            if(!window.confirm('Discard this exam attempt? Its answers, flags and remaining time will be lost.'))return;
+            if(!window.confirm('Discard this exam attempt? Its answers, marks and remaining time will be lost.'))return;
             value.at=Math.max(Date.now(),value.at+1,attempt.at+1);
             value.session=null;
             write(value);

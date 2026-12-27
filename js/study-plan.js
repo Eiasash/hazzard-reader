@@ -89,7 +89,11 @@ window.HazzardPlan = (() => {
     const v = read(), old = v.errors[id] || {tag: '', rule: '', at: 0};
     const next = {tag: old.tag, rule: String(rule).slice(0, 300), at: Math.max(Date.now(), old.at + 1)};
     if (next.rule === old.rule) return v;
-    v.errors[id] = next; return write(v);
+    const before = v.errors[id] || null, initial = HazzardStorage.storedValue(KEY) === null;
+    v.errors[id] = next;
+    const saved = write(v);
+    HazzardStorage.rememberNote(id, before, next, initial);
+    return saved;
   }
   function timer() { return safeRead()?.timer || null; }
   // A paper is identified by a hash of its question ids.

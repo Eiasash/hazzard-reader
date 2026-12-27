@@ -610,6 +610,8 @@ window.HazzardStorage = (() => {
     try{putRaw(key,JSON.stringify(next));}catch(error){throw storageFull(error);}
     unreadable.delete(key);
     if(key===REMOVALS_KEY)applySavedRemovals(next);
+    if(key===HazzardPlan.KEY&&installed&&snapshotsAvailable)
+      transaction('readwrite',store=>store.delete(noteId)).catch(error=>setError('snapshot',snapshotFailure(error),error));
     snapshot();
   }
   function snapshotTime(at){
@@ -1078,7 +1080,7 @@ window.HazzardStorage = (() => {
   // Remove the active key only when its committed copy has the same raw bytes.
   const retiredKeys=new Set(['hazzard-timer-v1','hazzard-timer-v2']),archived={};
   const archivedValues=()=>({...archived});
-  const archiveId='retired-notebook-values',screenId='installed-launch',gradeId='installed-grade',beforeId='before-going-back';
+  const archiveId='retired-notebook-values',screenId='installed-launch',gradeId='installed-grade',noteId='installed-question-note',beforeId='before-going-back';
   // Android can discard a recent localStorage write on a process kill. Keep a
   // separate device-only launch record using the existing durable transaction.
   // It never occupies one of the five snapshots or enters a notebook export.
@@ -1135,6 +1137,37 @@ window.HazzardStorage = (() => {
   function gradeBase([answers,log,review]){
     const {batch,batchAt,...schedule}=JSON.parse(review);
     return hash([answers,grades(log),schedule]);
+  }
+  // Chrome may acknowledge edits before flushing its local storage. Remember
+  // only the question edits, never the timer or exam date sharing their key.
+  // A replay must start at the exact previous note, including its timestamp.
+  function rememberNote(id,before,after,initial){
+    if(!installed||volume||!snapshotsAvailable)return;
+    transaction('readwrite',store=>{
+      const read=store.get(noteId);
+      read.onsuccess=()=>{
+        const changes=initial?[]:read.result?.changes||[];
+        store.put({id:noteId,changes:[...changes.slice(1-GRADE_HISTORY),{id,before,after,initial}]});
+      };
+    }).catch(error=>setError('snapshot',snapshotFailure(error),error));
+  }
+  async function recoverNotes(){
+    if(!installed||volume)return;
+    const row=await transaction('readonly',store=>store.get(noteId));
+    if(!Array.isArray(row?.changes))return;
+    const key=HazzardPlan.KEY,raw=rawValue(key);
+    if(raw===null?!row.changes[0]?.initial:!validRaw(key,raw))return;
+    const plan=raw===null?HazzardPlan.empty():JSON.parse(raw);
+    let changed=false;
+    for(const {id,before,after} of row.changes){
+      if(!HazzardMCQ.questionId(id)||!after||after.at<=(before?.at||0))continue;
+      const previous=plan.errors[id]||null;
+      if(JSON.stringify(previous)!==JSON.stringify(before))continue;
+      plan.errors[id]=after;changed=true;
+    }
+    if(changed&&HazzardPlan.valid(plan)&&raw===rawValue(key)){
+      putRaw(key,JSON.stringify(plan));invalidateStudyValues();status.restored++;
+    }
   }
   let beforeGrade=null,graded=null,gradeBases=[];
   function rememberGradeBase(){
@@ -1193,6 +1226,8 @@ window.HazzardStorage = (() => {
     gradeBases=previous.slice(-GRADE_HISTORY);
     invalidateStudyValues();
     status.restored+=written.length;
+    const count=raw=>Object.values(JSON.parse(raw).items).reduce((n,list)=>n+list.filter(e=>e[4]==='answer'&&!e[5]).length,0);
+    status.answersRecovered=Math.max(0,count(after[1])-count(local[1]));
   }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row
@@ -1419,7 +1454,7 @@ window.HazzardStorage = (() => {
     const storage=capture(),kept={version:1,at:Math.max(now,...prior.map(t=>t+1)),storage,hash:await hash(storage)};
     // The last grade must not be replayed over the older notebook after a restart.
     await transaction('readwrite',store=>{
-      store.add({id:undoPrefix+HazzardReview.date(kept.at)+':'+kept.at,...kept});store.delete(gradeId);
+      store.add({id:undoPrefix+HazzardReview.date(kept.at)+':'+kept.at,...kept});store.delete(gradeId);store.delete(noteId);
     });
     graded=null;gradeBases=[];
     const stays=key=>key==='stage-a-display-v4'||key==='hazzard-last-backup-v1'||retiredKeys.has(key);
@@ -1457,7 +1492,7 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
-      try{await recoverInterruptedGrades();}
+      try{await recoverInterruptedGrades();await recoverNotes();}
       catch(error){setError('recovery',HazzardHealth.trouble.gradeRecovery,error);}
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
@@ -1544,5 +1579,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {beforeExport,together,storageKeys,putRaw,replaceStores,withGradeLog,storedValue,salvage,unreadableKey,get repairNotice(){return repairNotice()},explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
+  return {beforeExport,rememberNote,together,storageKeys,putRaw,replaceStores,withGradeLog,storedValue,salvage,unreadableKey,get repairNotice(){return repairNotice()},explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();

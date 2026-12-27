@@ -300,7 +300,9 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 #mcqViewport .mcq-explanation .mcq-option-explanation+.mcq-option-explanation{border-block-start:1px solid var(--line)}
 #mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0}
 #mcqViewport .mcq-explanation :is(.mcq-option-lead,[data-reader-metadata="option-punctuation"]){font-weight:700}
-#mcqViewport .mcq-explanation .mcq-option-letter:not(:has([data-answer-highlight])){font-size:0;line-height:0}
+/* The circle already carries the option letter. Leave the original run
+   in the passage for the saved selection, with or without a mark. */
+#mcqViewport .mcq-explanation .mcq-option-letter{font-size:0;line-height:0}
 /* A Hebrew choice stands on its own line inside an English paragraph: its full stop would open the line. */
 #mcqViewport .mcq-explanation :is(.mcq-option-lead[dir=rtl]+[data-reader-metadata="option-punctuation"],[data-reader-metadata="option-punctuation"].after-hebrew){font-size:0;line-height:0}
 #mcqViewport .mcq-explanation .mcq-explanation-icon{
@@ -415,3 +417,9 @@ body.statistics-open #readerViewport #statsViewport.bars-hidden{padding-top:0}
 #mcqViewport .mcq-option-rationale {display:block;margin-block-start:6px}
 #mcqViewport .answer-sources a:not([data-standalone-link]),
 #mcqViewport .mcq-source a:not([data-standalone-link]) {display:inline!important;min-height:0!important;min-width:0!important;padding:0!important;margin:0!important;font:inherit}
+
+#mcqViewport .mcq-explanation > .answer-study-link {
+  display:flex;align-items:center;inline-size:fit-content;min-block-size:var(--tap-min,44px);
+  color:var(--accent);font:600 var(--type-body)/1.4 var(--ui);margin-block-start:10px
+}
+#mcqViewport .mcq-explanation:has(.answer-study-link) .answer-sources {margin-block-start:0}

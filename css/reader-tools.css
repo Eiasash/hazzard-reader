@@ -15,9 +15,7 @@
 #readerDebug table :is(th,td) { padding:4px 6px; overflow-wrap:anywhere; }
 #readerDebug table tr > :first-child { inline-size:46%; }
 #readerDebug table :is(th[scope="col"]:not(:first-child),td:not([colspan])) { white-space:nowrap; }
-#readerDebug pre { white-space:pre-wrap; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; font:var(--type-label)/1.5 monospace; }
-#readerDebug textarea { box-sizing:border-box; width:100%; min-height:150px; direction:ltr; font:var(--type-label)/1.5 monospace; color:inherit; background:var(--page,#f8f5ed); }
-#readerDebug button:focus-visible,#readerDebug textarea:focus-visible { outline:2px solid var(--focus,#8a511c); outline-offset:2px; }
+#readerDebug button:focus-visible { outline:2px solid var(--focus,#8a511c); outline-offset:2px; }
 #readerUpdateProgress[role="status"]{cursor:default;pointer-events:none}
 /* The waiting-update action has its own target, separate from Text settings. */
 :is(#readerUpdateButton,#readerUpdateProgress){position:fixed;left:calc(var(--vv-left,0px) + var(--vv-width,100vw) / 2);transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + 6px);z-index:90;width:min(600px,calc(var(--vv-width,100vw) - 24px));min-height:48px;padding:10px 16px;border:2px solid #287aca;border-radius:24px;background:var(--surface);color:var(--ink);font:600 var(--type-label)/1.4 var(--ui);box-shadow:0 2px 12px #0003;cursor:pointer}
@@ -417,3 +415,9 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 :is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}
 
 #tableViewer .table-versions:not([hidden]) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+
+/* The note sign belongs to the final word and never changes the line box. */
+:is(#copy,.mcq-explanation) [data-noted]::after {
+  content:"✎";display:inline;font:700 .78em/0 var(--ui);vertical-align:.32em;
+  margin-inline-start:2px;white-space:nowrap;color:var(--accent);text-decoration:none
+}
