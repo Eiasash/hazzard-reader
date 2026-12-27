@@ -1607,6 +1607,33 @@ window.HazzardReading = (() => {
     edge.after(note);
     if(originalParent?.matches('p,.note')&&!clean(originalParent.innerText)&&!originalParent.querySelector('[id],[data-marked]'))originalParent.hidden=true;
   }
+  // After reading he practises first (Eias, 27.12.2026): up to twenty app-written questions of the page that he has not
+  // answered. Its past-exam questions open here only when none of those is left; each section keeps its own link to them.
+  async function chapterPractice(ch,pastIds=[]){
+    const context=await HazzardStudyHome.reviewContext();
+    const base=String(ch).replace(/s$/,''),key=ch==='laws'?'law':/^\d+$/.test(base)||ch==='articles'?ch.replace(/^(\d+)s$/,'$1'):'ima-harrison-22e-ch'+base.slice(1);
+    const members=HazzardMCQ.chapterMembership(context.catalog,context.evidence,context.law,context.articles).get(key)||new Set();
+    const eligible=HazzardMCQ.servable();
+    const own=context.catalog.filter(q=>q.kind==='practice'&&members.has(q.id)&&eligible(q));
+    const fresh=HazzardMCQ.unanswered(own);
+    return fresh.length?fresh.slice(0,20).map(q=>q.id):pastIds.length?pastIds:own.map(q=>q.id);
+  }
+  function placePractice(copy,ch,pastIds,ids){
+    if(!ids.length||copy.querySelector(':scope > .reading-practice-chapter'))return;
+    const practice=makeLink('Practice this chapter',HazzardMCQ.setURL(ids),'reading-practice-chapter');
+    practice.addEventListener('click',async event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey)return;
+      event.preventDefault();event.stopPropagation();
+      const now=await chapterPractice(ch,pastIds).catch(()=>ids);
+      if(practice.isConnected)HazzardRouter.go(HazzardMCQ.setURL(now));
+    });
+    practice.dataset.standaloneLink='';
+    practice.insertAdjacentHTML('afterbegin',HazzardIcon('play'));
+    practice.insertAdjacentHTML('beforeend',HazzardIcon('forward'));
+    const end=copy.querySelector(':scope > :is([data-reading-extra=hams],.chapter-sources,.chapter-misprints)');
+    if(end)end.before(practice);
+    else copy.append(practice);
+  }
   async function compose(copy,ch){
     openReadingSections(copy);
     applyDoseCorrections(copy);
@@ -1622,7 +1649,11 @@ window.HazzardReading = (() => {
         hidden.hidden=true;part.before(hidden);hidden.append(part);
       }
     }
-    if(!copy.matches('[data-reading-arranged],[data-reading-book]')){readingBoxes(copy);return;}
+    if(!copy.matches('[data-reading-arranged],[data-reading-book]')){
+      readingBoxes(copy);
+      if(ch==='articles'||/^H\d+s$/.test(ch))placePractice(copy,ch,[],await chapterPractice(ch));
+      return;
+    }
     const book=copy.hasAttribute('data-reading-book');
     const source=copy.querySelector(':scope > .chapter-sources');
     if(book){bookNotes(copy);placeBookMedia(copy,ch);placeOpenCorrections(copy,ch);}
@@ -1681,23 +1712,9 @@ window.HazzardReading = (() => {
       last=node;
     }
     flush();
-    let practiceIds=[...chapter?.keys()||[]];
-    if(!practiceIds.length&&/^\d+s?$/.test(ch)){
-      const base=String(ch).replace(/s$/,'');
-      const context=await HazzardStudyHome.reviewContext();
-      const members=HazzardMCQ.chapterMembership(context.catalog,context.evidence,context.law,context.articles).get(base)||new Set();
-      const eligible=HazzardMCQ.servable();
-      practiceIds=context.catalog.filter(q=>q.kind==='practice'&&members.has(q.id)&&eligible(q)).map(q=>q.id);
-    }
-    if(practiceIds.length){
-      const practice=makeLink('Practice this chapter',HazzardMCQ.setURL(practiceIds),'reading-practice-chapter');
-      practice.dataset.standaloneLink='';
-      practice.insertAdjacentHTML('afterbegin',HazzardIcon('play'));
-      practice.insertAdjacentHTML('beforeend',HazzardIcon('forward'));
-      const end=copy.querySelector(':scope > :is([data-reading-extra=hams],.chapter-sources,.chapter-misprints)');
-      if(end)end.before(practice);
-      else copy.append(practice);
-    }
+    const pastIds=[...chapter?.keys()||[]];
+    // A chapter with no past question shows the button only if it has questions of its own.
+    placePractice(copy,ch,pastIds,pastIds.length?pastIds:await chapterPractice(ch));
     for(const footer of copy.querySelectorAll('.reading-section-footer')){
       if(!footer.querySelector('a.reading-asked'))footer.hidden=true;
     }
