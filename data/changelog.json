@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1084",
+      "date": "2026-12-27",
+      "changes": [
+        "If the app crashes shortly after an update or a reload, the answers you gave before it are brought back too."
+      ]
+    },
+    {
       "version": "v1083",
       "date": "2026-12-27",
       "changes": [
