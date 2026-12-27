@@ -73144,35 +73144,11 @@
       "firstSix": "These conversations are appropriate at any",
       "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
     },
-    "question/mcq-3ab95948cc6617916b1b6322/option/0@43b394ab7e413038c7321fa6fb74d84ce3959b1d2fb7c1248c79feb6e3371ac1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1052",
-      "firstSix": "These conversations are appropriate at any",
-      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
-    },
     "question/mcq-3ab95948cc6617916b1b6322/option/1@1bc25bbfb16f676e45c2185659ae0d3820407827911c108af369f40417bbbda0": {
       "source": "Hazzard 8e",
       "locator": "p. 1052",
       "firstSix": "These conversations are appropriate at any",
       "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
-    },
-    "question/mcq-3ab95948cc6617916b1b6322/option/2@cd5699276677eeaa695fc06654383ba912fa818f6f7a5de6d07de357391cf2fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1052",
-      "firstSix": "These conversations are appropriate at any",
-      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
-    },
-    "question/mcq-3ab95948cc6617916b1b6322/option/3@dc3c67d4341cf2b56a8490d29326e266907105e6386607d95550aa191b46ace7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1052",
-      "firstSix": "These conversations are appropriate at any",
-      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
-    },
-    "question/mcq-3ab95948cc6617916b1b6322/trap@07d642ac1be45ad5a98fc5960d812daf2ef7473644f704a6d766ac0b2249227d": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "א8 הנוטה למות אם נוכח כי",
-      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
     },
     "question/mcq-3aba7262732834f847c78921/key-note@6d6c22b471841ef8fa731034a956714ff0ba219a8c5860c205fa0aef843d23aa": {
       "source": "Hazzard 8e",
@@ -161877,12 +161853,6 @@
       "firstSix": "Antibiotic therapy for aspiration pneumonia in",
       "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510"
     },
-    "question/mcq-8b2cfa55422f88f802142d29/opening@fd2d21f4301a41159ef052a49a4239f32b609c3e34102b5e73dbe2d771f0578b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "In addition to using the minimal",
-      "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
-    },
     "question/mcq-8b2cfa55422f88f802142d29/option/0@479e9693fe28365cb8bf8c8d0f88333b3047b669867df7edfdd4ea04d8706ffc": {
       "source": "Hazzard 8e",
       "locator": "p. 1048",
@@ -161896,12 +161866,6 @@
       "sha256": "99ef0487f66b3750730ff82a8679d79dad856c8fcd6be6676199924dc56cc3d7"
     },
     "question/mcq-8b2cfa55422f88f802142d29/option/1@3a221efaec9cc5b2326ec9d80129900133ec7d6b35377a82a05868f4106d7382": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "In addition to using the minimal",
-      "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
-    },
-    "question/mcq-8b2cfa55422f88f802142d29/option/1@cbcffb142f6e04fb4e23936ee3d58282283bfe5d69e079b1bc153384c4828e69": {
       "source": "Hazzard 8e",
       "locator": "p. 1048",
       "firstSix": "In addition to using the minimal",
@@ -161930,18 +161894,6 @@
       "locator": "p. 1048",
       "firstSix": "Interventions such as opioids fans and",
       "sha256": "99ef0487f66b3750730ff82a8679d79dad856c8fcd6be6676199924dc56cc3d7"
-    },
-    "question/mcq-8b2cfa55422f88f802142d29/trap@cca3ff81a301829aa919dbf3d052ed089f7036594d9c29e3a067d3432b1efc72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "In addition to using the minimal",
-      "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
-    },
-    "question/mcq-8b2cfa55422f88f802142d29/trap@e97dada73a169e5e0030587f8decea35e5f54248d31599ac15c3cdfa30c71335": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "In addition to using the minimal",
-      "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
     },
     "question/mcq-8b3048d4d124d3f690df5bda/opening@d6a17b9e7b3252d7aae80f4ac238c505fdf1e85402038c2933565b6bf3cbb87e": {
       "source": "Hazzard 8e",
@@ -162921,24 +162873,6 @@
       "locator": "p. 1048",
       "firstSix": "The majority of feeding tubes in",
       "sha256": "e4a30e21c3d1df6f18decc4500ca0b22d7607e9e8e6731aa3ae8aee006b70b2e"
-    },
-    "question/mcq-8c222fa02919192ba288f9f0/option/0@8b8c171809f43ce72a75297ff07f07acaa475dc858d96c9542cfa4b4902f336a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "Older adults with advanced dementia living",
-      "sha256": "8352e5beddfc3ed0a171acacc0960e2eda12561c66aef56376557cf7b929c124"
-    },
-    "question/mcq-8c222fa02919192ba288f9f0/option/1@41ae6cb25d8f22067ccb73ff1665c36377d6210a05ab06223134a8179d221a5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1094",
-      "firstSix": "In most cases outpatient providers will",
-      "sha256": "ac7179c649f3a58c1eec47c34f2cb5c065ea5790ecf035ba2f03981a6a7ea88c"
-    },
-    "question/mcq-8c222fa02919192ba288f9f0/option/2@7d4b480c2ee94d0a1845529ae7c2a2146dabc89bbe96524cd9c58fea18f85fa9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "Consideration for hospice care in end-stage",
-      "sha256": "388b6964f1b7ca282498e6602b753f2436367080fbf0fd18bbe263f254ccf6a5"
     },
     "question/mcq-8c222fa02919192ba288f9f0/option/3@93f7c96cfcf51e19364a701962deb65fc73a921accba3c69a1cd14c88c6b6cb7": {
       "source": "Hazzard 8e",
@@ -229967,12 +229901,6 @@
       "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
       "source": "Hazzard 8e"
     },
-    "question/mcq-caa086c8705cdeb3606c5536/option/1@b28bcbb0231a719d4e48986efb1baaad56ebf56e6456b232af932eabbbb8ef1d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "For patients with dysphagia several organizations",
-      "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc"
-    },
     "question/mcq-caa086c8705cdeb3606c5536/option/2@6511d3d4131ee68b6d7bdf09e0410d95334748cbb39b8e28e5bcd86e951adcce": {
       "source": "Hazzard 8e",
       "locator": "p. 451",
@@ -229986,12 +229914,6 @@
       "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
     },
     "question/mcq-caa086c8705cdeb3606c5536/option/3@95e944d60d7a7be423b23d00a4d9ec53b37caa522dd6da12278480b600c63748": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "Studies have shown that feeding tubes",
-      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
-    },
-    "question/mcq-caa086c8705cdeb3606c5536/trap@9db023f79ee794a09713a193b4014f5add8dd0418edb744bb69ad4873efd5145": {
       "source": "Hazzard 8e",
       "locator": "p. 1048",
       "firstSix": "Studies have shown that feeding tubes",
@@ -362542,12 +362464,6 @@
       "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
       "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
     },
-    "study/67s/row/cbd0559b3ac104aa8179@da6cb3f30807f8966b73cb6bb443f4602abaeaeed6db0bc4c9bbfdab70d0efb8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1049",
-      "firstSix": "End-stage or severe frailty 4-5 frailty",
-      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5"
-    },
     "study/67s/row/cc883125f50130b55225@610c9219e2dd9549400af276dfd7cd404560ab8443ff08fc73f15cb6b3179af8": {
       "source": "Hazzard 8e",
       "locator": "p. 1377",
@@ -362578,18 +362494,6 @@
       "firstSix": "In adults older than 65 years",
       "sha256": "febd0acb5d228eb7ecdc65d6fc6e467a1240ab1758a01ca26ce3cca16929714a"
     },
-    "study/67s/row/f780b05107e14a91547a@8b35c90f30a873cf0a3669c208251996c747bfa7d5a2658041b35bb84885a322": {
-      "firstSix": "Resting arterial PO2 PaO2 55 mm",
-      "locator": "p. 1256",
-      "sha256": "b36f3ec91eb91880074a3cfea9cfbc29c88661c475744a2b2ab8468042b30d7c",
-      "source": "Hazzard 8e"
-    },
-    "study/67s/row/f780b05107e14a91547a@90fa1165af3391aaf77e9c8b487e1afc2e5836cdd2f7e2b2b9dd1ca1ef7a6dab": {
-      "firstSix": "PaO2 59 mm Hg or SpO2",
-      "locator": "p. 1256",
-      "sha256": "572c45bb768323d592b59418877c780498d1f4063791b6cb2d8080944cd06338",
-      "source": "Hazzard 8e"
-    },
     "study/67s/sentence/03244510e0ecb090fb25@03244510e0ecb090fb25a396d9ffbe6fe08107b7414380c2120319fa3f9810db": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 29",
@@ -362613,12 +362517,6 @@
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/67s/sentence/10925c66a4f5c4ad1dc8@10925c66a4f5c4ad1dc8ccf5e327093304cefed0c1de607d635b0e99e585d9ef": {
-      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "reassess the person at least every",
-      "sha256": "a0911ab8c8c6aa621acc608a12b2152b4f3477285789949e23555eaedf416664"
     },
     "study/67s/sentence/11a6dcf9f51a521c109d@11a6dcf9f51a521c109de51e549e778a2207501bdb9f605fe1607b87804862f9": {
       "source": "Hazzard 8e",
@@ -362866,12 +362764,6 @@
       "firstSix": "Consider non pharmacological measures to manage",
       "sha256": "7ad7112514c9fa95ba738998c7f8826f69dbae2461dffd80206c2073078888ce"
     },
-    "study/67s/sentence/b4262ad7cf3f6717c811@b4262ad7cf3f6717c8110e488539339d0e650bc5501b9c553f79b08a9c8ed77e": {
-      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "ניתן ליישום מוקדם בשלבי המחלה בשילוב",
-      "sha256": "6e89f7b29738c339aea0ab5f140d05654b96ad58a3358b6a313919807a0065fc"
-    },
     "study/67s/sentence/b5141de6fb14b5bd843f@b5141de6fb14b5bd843f53d74cd46d2baca319bdcfe309e502c20aedda96e651": {
       "source": "Hazzard 8e",
       "locator": "p. 1049",
@@ -362896,12 +362788,6 @@
       "firstSix": "Hospice Care Hospice care is a",
       "sha256": "a0e2e76357bb7a57e6bbdd7c101c17a35f96d6404e68a115ed5a9d0ec55b932f"
     },
-    "study/67s/sentence/c68e605e2a8901a7596f@c68e605e2a8901a7596f080f39b93006d05153f4b6fa2b7d3e1876feddc6e46b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "Studies have shown that feeding tubes",
-      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
-    },
     "study/67s/sentence/c6e996a4c59d7758e50b@c6e996a4c59d7758e50b723d944a131dc40039cf8e0d2865cbb8480a8c356912": {
       "source": "Hazzard 8e",
       "locator": "p. 1052",
@@ -362913,12 +362799,6 @@
       "locator": "p. 1050",
       "firstSix": "The key systems factors in disparities",
       "sha256": "20917f22027accac59adb34045d02af7077926e1a5fd31b00360e95d5a325d82"
-    },
-    "study/67s/sentence/c8b89c0cb018d71a5bad@c8b89c0cb018d71a5bade83ce8460f606e72c400043111f3af38b27a773723aa": {
-      "firstSix": "In the case of opioids patients",
-      "locator": "p. 1075",
-      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
-      "source": "Hazzard 8e"
     },
     "study/67s/sentence/cb3f3592f4835c736c43@cb3f3592f4835c736c436a0f28b0190ba4fdfe5662bea1ffa6437d6234edceb4": {
       "source": "Hazzard 8e",
@@ -362979,12 +362859,6 @@
       "locator": "p. 1048",
       "firstSix": "Attempting rehabilitation of the most frail",
       "sha256": "c5f6ce32fb6c8fbbbde9c956896d54fbdd05709149c51b79fe316dbc93b92f8d"
-    },
-    "study/67s/sentence/fb2687e30edfe1501590@fb2687e30edfe150159016fc6604342c715edf171d1300f4efabc68fe8675186": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "In fact feeding tube usage has",
-      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75"
     },
     "study/67s/sentence/fc49b3c45917bdfdb0fa@fc49b3c45917bdfdb0fa853b61eb695828106d82d46369a29e6cd3451b52256b": {
       "source": "subspecialty/2023_paper.pdf",
@@ -590020,6 +589894,2694 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "study/67s/row/af965ec99469b7504585@2754ab187f56fb8032a3c90b0e059d3418ed8adf18b18f9b01e0166d1b6208a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "TABLE 67-2 A CLINICAL MANAGEMENT APPROACH",
+      "sha256": "0c87ebdcbdfb4bb4ba6c6384e12d617515724f0ae131e3804728807079c3185b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Prevent nutritional inadequacy including vitamin D",
+          "sha256": "c4e9f730330a27e8eb5b02dafa3783a6bb859308105e3ce38268155938ff907e"
+        }
+      ]
+    },
+    "study/67s/row/26f5c6b8bbeb36d28be9@e2ed1a2b52f67f54e5d6f609ec6341710c5305451a863bd49a4d1754ba04ed0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "Early stage or frail 3 frailty",
+      "sha256": "1c266955dd42d95971bdac968db652126df3cb0a54ee4f1558e78e4e6877b9e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Prevent nutritional inadequacy nutritional supplementation appears",
+          "sha256": "c2dd05503b281a69e2e32e67fc1e8fd20e8d7c4550915ee30097b83810d398ae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Offer prehabilitation before surgery",
+          "sha256": "97cd6fa100abf1bb2988421893b4cd3008f1b37fdda84a7fc4844f88edf3ae7e"
+        }
+      ]
+    },
+    "study/67s/row/2f8c2a4ebf14246c1e18@c375f13d9d7450c274c7c2252e97eaab98099062ac2dec8450b3e53f66bf79a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Compensate for diminished abilities by modification",
+          "sha256": "36026fb2b0c84babcac9bdc655cc93d833da71dc37b8af7769dad9e94eeae5b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Attempting rehabilitation of the most frail",
+          "sha256": "c5f6ce32fb6c8fbbbde9c956896d54fbdd05709149c51b79fe316dbc93b92f8d"
+        }
+      ]
+    },
+    "study/67s/row/49fad131fd46bfa05cf1@0e2907eb60cbcdd4027e5004e4d55bc78d61401ff7dd882803377bf4e4823d70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        }
+      ]
+    },
+    "study/67s/sentence/5c7d3d2df6cba0b425c0@5c7d3d2df6cba0b425c0c70af103405087fb734282270a28814be7a3a47b687c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1182",
+          "firstSix": "Although there is no data to",
+          "sha256": "d1a7e441702772c6f1cfe70a2c7600d80197611fdff41817db335a8ecc605350"
+        }
+      ]
+    },
+    "study/67s/sentence/1c5e38dac1d1d63903af@1c5e38dac1d1d63903af45079cf8648be098c32797f90e2fc40df361a651f830": {
+      "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+      "locator": "section: 1.5.31",
+      "firstSix": "Consider a trial of medicine to",
+      "sha256": "40ede9a53748edc7087c1429340dcd0189232975c1bb0faa65727d69f5073530",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.33",
+          "firstSix": "Consider changing or stopping medicines if",
+          "sha256": "140bd7242fae5e375035977ecdb6490a5b51e857e1d545d3aac6edaea68aa5e1"
+        },
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.34",
+          "firstSix": "Consider changing or stopping medicines if",
+          "sha256": "400272ee87627aee8a5118173638944db6061702b578fcfccd94f08d7b7a88e3"
+        }
+      ]
+    },
+    "study/67s/sentence/098a650afe96d7015be7@098a650afe96d7015be7fae29a17da28452ba7fcb191932e00a7e0567555809e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "א23 שניתן כדי להקל על כאבו",
+          "sha256": "84f4a8df29ee8432363db930f6adfaaee58c9c8d5092209a3b2b125f2eea46b7"
+        }
+      ]
+    },
+    "study/67s/sentence/11e1582e1cd47d9b7015@11e1582e1cd47d9b7015da472c9355940611a4b01d7db5298f89c251a83c44fd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        },
+        {
+          "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+          "locator": "section: Background",
+          "firstSix": "According to the law physicians in",
+          "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+        }
+      ]
+    },
+    "study/67s/sentence/af1a8eb41273e65386bb@af1a8eb41273e65386bbf52a81019b906b4ebf84777bbbb93b751dfe1f0e3e3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "Informal communities of support are also",
+      "sha256": "4a3a3f800849ff60687344234434cc420fac4a272b6ded187d9d9e94f6ecf209",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "Individuals that may be closer to",
+          "sha256": "c96fc09520fb28607040087dd2fea87103ec67536284ab3c8ea6ff5ab3f66a45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "What gender pronouns do you use",
+          "sha256": "0f8fa7e43bb621e967afb20c67772b91d7cf6bb95ddcfb32d7677877d1c325fd"
+        }
+      ]
+    },
+    "question/mcq-8c222fa02919192ba288f9f0/option/2@dcb63ceedc14baca594f963d8e2fe29afabe1ade91c1f9dd49d09b0996e6ebfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
+    },
+    "study/67s/sentence/45c57b25c5e68c9c59d9@45c57b25c5e68c9c59d917064e7ddace5700043923df7f4da74bb933b4b79850": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "Use of family members as interpreters",
+      "sha256": "1430fbfa0c156d7fb637707acc320b8cbd501481f008a248a3241ef400914dfc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "A trained medical interpreter at bedside",
+          "sha256": "630ceea54be332a5334b067c2d883f9e48f8460e2d9ed2c35c535ed44f78975b"
+        }
+      ]
+    },
+    "study/67s/sentence/8e7dd7c96be53feb37a9@8e7dd7c96be53feb37a9d2960dfbbadce63861c7c154a2ae06d3b2351bb1bbb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The majority of feeding tubes in",
+          "sha256": "e4a30e21c3d1df6f18decc4500ca0b22d7607e9e8e6731aa3ae8aee006b70b2e"
+        }
+      ]
+    },
+    "study/67s/sentence/d46b1ca0866ca2a71afd@d46b1ca0866ca2a71afd005e9bee42f79383f642b9a71b0585139385a8a17ab6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 970",
+      "firstSix": "Some patients may require placement of",
+      "sha256": "39332be62f2d0ac17f82d1fd7a3f4701b2f33b2d46d712fb543becec8fee4a55"
+    },
+    "question/mcq-caa086c8705cdeb3606c5536/option/1@a17319e46d8d694f59a488c5f61022c0a6be39c4c5900a2aed257ca48c23988b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 970",
+      "firstSix": "Some patients may require placement of",
+      "sha256": "39332be62f2d0ac17f82d1fd7a3f4701b2f33b2d46d712fb543becec8fee4a55"
+    },
+    "study/67s/row/8e693674160df3a71517@3caa994cdb3ea01e72da3da41d59671f008390c36c55af6d82518a58b88bb589": {
+      "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "The total dose of morphine during",
+      "sha256": "85948a4efc193d4d56f90604f49c6f41fed2ebf9790db63896a58284791d1961",
+      "also": [
+        {
+          "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Adverse events leading to NIV discontinuation",
+          "sha256": "3ec239e1c5409ec21e0235e94df40623850bde41c54a5fdbc987a302c91dcfda"
+        }
+      ]
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/key-note@82282942d6f2c44bf9eed2ba592f49d04b80d57bb83ce0c8c26e98aa055956e3": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "study/67s/sentence/19304031e1079fd1a6df@19304031e1079fd1a6dfbb8d9209c9d2f9f79e067fec5642843bf8e46dc605db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "As part of the American Board",
+      "sha256": "3b22669ff939f3143a458b8b098bcb41f8a55a409010e37cebd48cafdfc55a6c",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "1.7.3 Only offer antipsychotics for people",
+          "sha256": "fb3a6c53b6daaa8e07add277c734250d210cd5a31e14a102d5d98c1e62a8ffe8"
+        },
+        {
+          "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "reassess the person at least every",
+          "sha256": "a0911ab8c8c6aa621acc608a12b2152b4f3477285789949e23555eaedf416664"
+        }
+      ]
+    },
+    "study/67s/sentence/6b0b34b97b43c504b5d5@6b0b34b97b43c504b5d5f334838207bbd15f8d0cd19020e46680a1d3f0173d94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Recent studies of noninvasive ventilation in",
+      "sha256": "7fe8b4bc3f5502db2f20745ae5be74deba4c41509f0f4842903268e368a30370",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with refractory dyspnea opioids",
+          "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+          "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+        }
+      ]
+    },
+    "study/67s/row/670d45d964380c7da848@0063cb2711392f4882190cc626864abd7253f88b472ca0a1eac89da4ff77c505": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "If comfort is the goal with",
+      "sha256": "aa05d91440436a8cf29aa58aa90ac7fe0b55deb8b0f235bd67e7a53f379558f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Interventions such as opioids fans and",
+          "sha256": "99ef0487f66b3750730ff82a8679d79dad856c8fcd6be6676199924dc56cc3d7"
+        }
+      ]
+    },
+    "study/67s/sentence/049003603581a0859c58@049003603581a0859c58720b69f1084540dd0b6f448e8c6f3047c617f9135818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+      "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In addition to using the minimal",
+          "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
+        }
+      ]
+    },
+    "study/67s/sentence/6e19a1097c1692348e18@6e19a1097c1692348e18330c23330ad15d167b0d6ecf27ab532d408a5e2ff9ab": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "If comfort is the goal with",
+      "sha256": "aa05d91440436a8cf29aa58aa90ac7fe0b55deb8b0f235bd67e7a53f379558f4"
+    },
+    "study/67s/sentence/6cae76cf25031359dd79@6cae76cf25031359dd79d36b0c3caf6fb1419f3a665a8283c941cea50517a32c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1182",
+          "firstSix": "Although there is no data to",
+          "sha256": "d1a7e441702772c6f1cfe70a2c7600d80197611fdff41817db335a8ecc605350"
+        }
+      ]
+    },
+    "study/67s/sentence/c58fd1c4e60c9f6c4821@c58fd1c4e60c9f6c482173624cf320f642ff5ddc8cede11b869ed706724201dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "ASSESSMENT As with pain dyspnea is",
+      "sha256": "aac8e46385889bcfcfc53c15c77c2d289534570c8aa240cdf7a04d74a28e3d69"
+    },
+    "study/67s/sentence/cb10e7f511ce286b4690@cb10e7f511ce286b46908174e2864789fe9947f10f531dd4b9e6becac28b99c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "I'd like to learn about the",
+      "sha256": "0122251785c562a13fea5eaf2913dfa1c21051495cd9e7c5e271d672b1229b52",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1053",
+          "firstSix": "The founder of modern palliative care",
+          "sha256": "aaaa6681053b36f9ba3f09cfe1ee3bde8f76bea3762dd8cc160c1a37a7b1457a"
+        }
+      ]
+    },
+    "study/67s/sentence/6e01c7d6e367801f82d2@6e01c7d6e367801f82d27266fb95d037ef28386e0c6f0f512e77e9b6c7a12a94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "When delivering prognosis it is first",
+      "sha256": "67a97b96580ec99efea50800b620d0ac2c6586a5cc04c1dd84f59cf3f525e524",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "It is also helpful to assess",
+          "sha256": "1ee37623cd2792526233f66d54cb475b1fd5b1949319778d2574a8c55224ec89"
+        }
+      ]
+    },
+    "study/67s/sentence/378665441319ce510acb@378665441319ce510acba69c7cf2f7c87637fcd00f42758eec4c3b050d7941b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "Step 3 Interpreting Prognosis Patients and",
+      "sha256": "b596bded1438b189071d91cbebb415bbae67cab9e9d16977789f6dd816ee785f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "It is also valuable to enquire",
+          "sha256": "1ab56a5f09ab2cf46133991423dddc10351702fdcd3db7128f4e384a988ca941"
+        }
+      ]
+    },
+    "study/67s/sentence/b198cf0acaf9d0aaa811@b198cf0acaf9d0aaa81143e97067c317bd2506bff7f55cc5ba9fb87d9aeb1e2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "Informal communities of support are also",
+      "sha256": "4a3a3f800849ff60687344234434cc420fac4a272b6ded187d9d9e94f6ecf209",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "Individuals that may be closer to",
+          "sha256": "c96fc09520fb28607040087dd2fea87103ec67536284ab3c8ea6ff5ab3f66a45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "What gender pronouns do you use",
+          "sha256": "0f8fa7e43bb621e967afb20c67772b91d7cf6bb95ddcfb32d7677877d1c325fd"
+        }
+      ]
+    },
+    "study/67s/sentence/736e3d46b114e2ef3c02@736e3d46b114e2ef3c02bca0c9c8b698519a1799abcc16d3674f543e49534122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "Informal communities of support are also",
+      "sha256": "4a3a3f800849ff60687344234434cc420fac4a272b6ded187d9d9e94f6ecf209",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "Individuals that may be closer to",
+          "sha256": "c96fc09520fb28607040087dd2fea87103ec67536284ab3c8ea6ff5ab3f66a45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "What gender pronouns do you use",
+          "sha256": "0f8fa7e43bb621e967afb20c67772b91d7cf6bb95ddcfb32d7677877d1c325fd"
+        }
+      ]
+    },
+    "study/67s/sentence/ed49cf1db853441b8534@ed49cf1db853441b85346b92551b5ca0ede812a783544f4e436931660828b8a7": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "50 While morphine is one of",
+      "sha256": "3685b2c21db7672dc1ce917cf2505901c4bfead52b55c3d9cb3a5e17e2008418",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Hydromorphone a semisynthetic opioid that is",
+          "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+        },
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.7",
+          "firstSix": "Seek specialist advice before prescribing strong",
+          "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
+        }
+      ]
+    },
+    "study/67s/sentence/5f2dd836288b2b0b21d5@5f2dd836288b2b0b21d52816ef2935c6491035b0cbdb9c51ab20fa8f82a9bd49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+      "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In addition to using the minimal",
+          "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
+        }
+      ]
+    },
+    "study/67s/sentence/1beea2a0abe7082b333d@1beea2a0abe7082b333d76e9bf2b79b023904d6009aa0e0c1281b27109a20960": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Nonpharmacologic approaches that can be helpful",
+      "sha256": "4e447f95b474f57dd0c0241130f40638ffc22caabae6a5de1ad2757ac6566c1c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Breathing techniques that can reduce the",
+          "sha256": "4bf1d6ae6f433f4056b92b196f3b66f41598b36b8bfe7e71dbd38fda2212fa42"
+        }
+      ]
+    },
+    "study/67s/row/cfdc3959b4216dc9281d@cfdc3959b4216dc9281df83ed800cd1e40d549dd9fdb2d8c8cb976528485003e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "study/67s/row/49fad131fd46bfa05cf1@cf8135f7fcd5c8d97a35ed4734fc1b01474162b34122a76d27da4ddc71b7438a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        }
+      ]
+    },
+    "study/67s/row/670d45d964380c7da848@63f5d9c822aadc48142b469f3458f5c72e1e69f35b98504d3367e43b6a9d7fc7": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "If comfort is the goal with",
+      "sha256": "aa05d91440436a8cf29aa58aa90ac7fe0b55deb8b0f235bd67e7a53f379558f4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Interventions such as opioids fans and",
+          "sha256": "99ef0487f66b3750730ff82a8679d79dad856c8fcd6be6676199924dc56cc3d7"
+        }
+      ]
+    },
+    "study/67s/sentence/76c8e8aca07c0ef7e105@76c8e8aca07c0ef7e105416d08816eddafa4721c2db6e92f609306e26ff28920": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1377",
+          "firstSix": "Treatment Options for Opioid-Induced Constipation Constipation",
+          "sha256": "3c84da9f0dd3bfb3774b3d9e1891600fd041a526930a6d137cc57213a6bcd813"
+        }
+      ]
+    },
+    "study/67s/sentence/56b413060737f350c642@56b413060737f350c642157b194b6498968fd4a92f9fd5e6fb583ef0fd629186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "study/67s/sentence/50656d8a4fc76537c370@50656d8a4fc76537c370ece65088f794f19dbf2d87b7128bdc3d16c676703c27": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.7",
+      "firstSix": "Seek specialist advice before prescribing strong",
+      "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.1.4",
+          "firstSix": "Avoid undertaking investigations that are unlikely",
+          "sha256": "0923341d3b7bbb20a4cb1e27e9af2788e79785038cc5e3b128062eb088c7534f"
+        }
+      ]
+    },
+    "study/67s/sentence/279c4f502b01def6fce8@279c4f502b01def6fce8cef055e764012394c9c8477b9a91bfa71d8630c6fdbc": {
+      "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Despite the fact that fewer patients",
+      "sha256": "2da5a550cec09ebd785e1feac15ec64f32b10ad31dd6f66a86c2042e9d98eff5",
+      "also": [
+        {
+          "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "In addition fewer patients in the",
+          "sha256": "b88e0bb0bee8d953966935a4e379867f04190b6ae16df82434fce8f5dea59b00"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Notably the statistical significance in many",
+          "sha256": "678f3728370aa36ef98bc857362aabb73880991357ed14b99df21bd9be661a66"
+        }
+      ]
+    },
+    "study/67s/sentence/92356d9eb4a1902778b6@92356d9eb4a1902778b6f8c04088829b4160befab1aee48c8bd94710e16a6580": {
+      "source": "Harrison 22e",
+      "locator": "p. 91",
+      "firstSix": "Suction can cause patient and family",
+      "sha256": "dac85be3c729007c73318e9c415c267402f25b15089451e3d0866fa4de65facd"
+    },
+    "study/67s/sentence/333509f03b2ade6cee45@333509f03b2ade6cee45e43e00957c987b96a49943a35979e3f684e04ced19cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "The highest-quality outcomes tend to occur",
+      "sha256": "1fd8ff03706fe44c77335a6de46ff6a2cbb6aaa133a5de0f09d1173c8a9f7f15",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "A major benefit of hospice over",
+          "sha256": "10fda56c6ac0e800253336c1b20e8ede5a33203b0543854787da5d2a8628fb4f"
+        }
+      ]
+    },
+    "study/67s/sentence/3170a9532350e05e9dd8@3170a9532350e05e9dd8c49bf7f04b7180a7f10690bd56d13dfebdae3ecf86be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "While prognostication based on clinician judgment",
+      "sha256": "ea9f48cbbe4e049d97fe8adc4328765b5cc88bb5baab31146e6c3d809497f2e4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "Prognostic indices that incorporate age and",
+          "sha256": "b1446b48d5d384137a99ab8a4e6bdd5f94073fd7a03ad092ee5971774653923d"
+        }
+      ]
+    },
+    "study/67s/sentence/9768cee850d91d84139c@9768cee850d91d84139c49175530fcdbc9b922777a5e9b3fed7056844ac95894": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Weight loss may be secondary to",
+      "sha256": "cf45a78826f1b6cec0090d74af5e20b704f5e67a6dfcb17002a369404b4332c0",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.3 Nausea and Vomiting ARICEPT as",
+          "sha256": "abb57163ff705fde0709ff6f9891d43726981e141e29a2a90ce0e296a114a46a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The addition of nutritional supplements or",
+          "sha256": "f6ef6ee4a637a99430e399887425330265d6a635cae3708d5ca117b53eceb9d3"
+        }
+      ]
+    },
+    "study/67s/row/1a99b342d9449ffdc9a9@d063cef32d7ee3283db8fff574b94a11c2c2b96f5c3442f700d8510c07a8948e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "העקרון המנחה של החוק ה וא",
+          "sha256": "6dc582b8e312b579ae13cee0f7bb9eb8f3d6d064f59d682928fdac16b30cfb58"
+        }
+      ]
+    },
+    "study/67s/row/5fdd1acdeec514721add@8fdf66ba3e917f293fd7300e09eff6084b723f75feec774b3f84728e28a396fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5"
+    },
+    "study/67s/sentence/85b360ead7a4d74f7daa@85b360ead7a4d74f7daa7be8d4964db4032b3791f4f3cddccae6ad0eae882c1f": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Conclusions and Recommendations",
+      "firstSix": "With this presentation the minimal clinical",
+      "sha256": "4cda77c36b1087b130c3cdfdda6b2b08dcbb8ec8f3b491d9d39970b1865aa594"
+    },
+    "study/67s/sentence/b5b17e039bc94f7f5295@b5b17e039bc94f7f52950fe54963f7c410aa16ea77705434aa021fbac3572410": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+        }
+      ]
+    },
+    "study/67s/sentence/87636e79295757f54eb9@87636e79295757f54eb92ef5c09851bf456ed9f5b2418440af942d5e5a1fdb5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Recent studies of noninvasive ventilation in",
+      "sha256": "7fe8b4bc3f5502db2f20745ae5be74deba4c41509f0f4842903268e368a30370",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with refractory dyspnea opioids",
+          "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+          "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+        }
+      ]
+    },
+    "study/67s/sentence/723d5f9c31e8b4d35f67@723d5f9c31e8b4d35f676ac532105b8effd6e83b5be515306d1e6450e3677c56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+      "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In addition to using the minimal",
+          "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
+        }
+      ]
+    },
+    "study/67s/sentence/5475eaa252bc3fe622ba@5475eaa252bc3fe622baf17b6db56c57e70772334d1c212ea6c6a4b8e5993af4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Studies have shown that feeding tubes",
+          "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "For patients with dysphagia several organizations",
+          "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc"
+        }
+      ]
+    },
+    "study/67s/sentence/9bcb40100e0bbdee6faf@9bcb40100e0bbdee6fafe6331ebb70f838cd42a82ce4aa361877d1c3499a9bca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "The landmark Temel study demonstrated the",
+      "sha256": "c03232b4de5b22cef39b2818984e3e9106183bebecbab0d3cef035fc07f31569",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Early palliative care for newly diagnosed",
+          "sha256": "c712a69da4ab9312c326fd14d2073320466149e1a6f6c392a4f5ef6ce1d4d871"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "It is appropriate for any type",
+          "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc"
+        }
+      ]
+    },
+    "study/67s/sentence/81d14b89dc1332ed4a07@81d14b89dc1332ed4a07eb087b8ed7a7b95125f5a1cf5f82acb693bfb965396d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1182",
+          "firstSix": "Although there is no data to",
+          "sha256": "d1a7e441702772c6f1cfe70a2c7600d80197611fdff41817db335a8ecc605350"
+        }
+      ]
+    },
+    "study/67s/sentence/161355d9bf950668f1cf@161355d9bf950668f1cf8b636dee8637df68bd0e64907c699987f8c1d6972540": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The Pain Assessment in Advanced Dementia",
+      "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "For patients with difficulty responding to",
+          "sha256": "a987789ff86481f31452c7ebd8a54f5bd91f03fb7bb7d5446923a4c78d075f14"
+        }
+      ]
+    },
+    "study/67s/sentence/d269ca2d43dd165cf717@d269ca2d43dd165cf7172a072f6468de5081e102f065fd2c1bf1b0623877de15": {
+      "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "Patients dying from dementia have symptoms",
+      "sha256": "e5398d81cbdf7f2545de7a22e9837a4a74fc64a740fa98a9a0a80fe47473de30",
+      "also": [
+        {
+          "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The symptoms most commonly reported in",
+          "sha256": "94d856febceb2fe616d31c03a53d414aa29ccd24151e4f546e5c0ce80658d218"
+        }
+      ]
+    },
+    "study/67s/sentence/24f2c2741a929b6c2242@24f2c2741a929b6c224263cc569b41e710af7128e833e76c93c39da13c96bddb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with COPD and hypoxia",
+      "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In a study of nasal cannula",
+          "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+        }
+      ]
+    },
+    "study/67s/sentence/656450c689cbe0e05130@656450c689cbe0e05130ac250096ac6e58430698b3850d8e08a4ffcc612bc5ab": {
+      "source": "guidelines/NICE-QS79-idiopathic-pulmonary-fibrosis-quality-standard.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "People with idiopathic pulmonary fibrosis at",
+      "sha256": "199723f697960a0db8b163b4bfd71b5afea3e249f543e3249c7df4c912455373"
+    },
+    "study/67s/sentence/f03a86ca15c4aeec89ae@f03a86ca15c4aeec89ae26146bb8588c266cbdce2b9652ae2c9862a470fbe1c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Studies have shown that feeding tubes",
+          "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "For patients with dysphagia several organizations",
+          "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc"
+        }
+      ]
+    },
+    "study/67s/sentence/39a84dca2ff94bf8afef@39a84dca2ff94bf8afef0a54b60b5390ce315b68f0923452d5331045479a9ba9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Weight loss may be secondary to",
+      "sha256": "cf45a78826f1b6cec0090d74af5e20b704f5e67a6dfcb17002a369404b4332c0",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.3 Nausea and Vomiting ARICEPT as",
+          "sha256": "abb57163ff705fde0709ff6f9891d43726981e141e29a2a90ce0e296a114a46a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The addition of nutritional supplements or",
+          "sha256": "f6ef6ee4a637a99430e399887425330265d6a635cae3708d5ca117b53eceb9d3"
+        }
+      ]
+    },
+    "study/67s/sentence/cf0a78d8d795d89248b8@cf0a78d8d795d89248b8b10220058d1965e874f6280a2f6fedb077431ac25f8c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "א23 שניתן כדי להקל על כאבו",
+          "sha256": "84f4a8df29ee8432363db930f6adfaaee58c9c8d5092209a3b2b125f2eea46b7"
+        }
+      ]
+    },
+    "study/67s/sentence/48c16a64971551251df7@48c16a64971551251df776141b3a4200e12e9a79ed232269af058393325724a9": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "study/67s/sentence/63c0ba9fca9779c4c8be@63c0ba9fca9779c4c8bef6bf32d1d1a2096d226a23a87b20357e755048caf82f": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מבחינת הנוחות ואיכות החיים של המטופל",
+      "sha256": "ea8a25b16b8a287b2234ea2dbfb44dcc79c4355d112cb5006c504e11ae20ee02",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "אין להשתמש בזונדה כתחליף קבוע למתן",
+          "sha256": "6def8305b40658aa22c169a5bf063b3cdcef956f8d3640a0a4dec3d44c1bc154"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
+          "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe"
+        }
+      ]
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/option/2@281a3b66a71acfb2340a0bb014b9f63eb8150afb36fda0c807d26f552da36ad2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "These conversations are appropriate at any",
+      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
+    },
+    "study/67s/sentence/0733f1c9269e7446d64a@0733f1c9269e7446d64ac52f2e3762df3c073b20fd0a2564ca59f2f1d3327d5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "One way to do so is",
+      "sha256": "d0ab153682d3909da6e984d154a64bfcf35cfa59c79fdc8c2c4fcd417d236e4c"
+    },
+    "study/67s/sentence/b79108bb96513d99cbd8@b79108bb96513d99cbd80715a42c728a7123a54c516d50cd91e07e96e3f05d25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+          "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510"
+        }
+      ]
+    },
+    "study/67s/row/2f8c2a4ebf14246c1e18@ccd0e42f2631e152bb2f5702bedd852694ea1364348facc5cab817a4cd1562d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Compensate for diminished abilities by modification",
+          "sha256": "36026fb2b0c84babcac9bdc655cc93d833da71dc37b8af7769dad9e94eeae5b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Attempting rehabilitation of the most frail",
+          "sha256": "c5f6ce32fb6c8fbbbde9c956896d54fbdd05709149c51b79fe316dbc93b92f8d"
+        }
+      ]
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/option/1@68961d6b2dc803985f323260504ca38ef527021913460610b075c18332bbb033": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+          "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+        }
+      ]
+    },
+    "study/67s/sentence/aa7102404f4974ff0119@aa7102404f4974ff0119b7462c9ecbc99adc1d84aac3c2ee3e2e946c9526b670": {
+      "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+      "locator": "section: 1.5.6",
+      "firstSix": "Consider using a syringe pump to",
+      "sha256": "9e1e1ebd3dde9db8ef8a881e417aebbc0cecd3422a71eda1c6955c943a698ca0",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.4",
+          "firstSix": "Decide on the most effective route",
+          "sha256": "1449d3c932b621a4b6d3e7c56c2468793bddd57c58f8a7d12cd06804bc1bd256"
+        }
+      ]
+    },
+    "study/67s/sentence/60b4b7425feba073fc33@60b4b7425feba073fc336236f2b08c15399278f86d6531704b8be98534eb699b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "Informal communities of support are also",
+      "sha256": "4a3a3f800849ff60687344234434cc420fac4a272b6ded187d9d9e94f6ecf209",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "Individuals that may be closer to",
+          "sha256": "c96fc09520fb28607040087dd2fea87103ec67536284ab3c8ea6ff5ab3f66a45"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "What gender pronouns do you use",
+          "sha256": "0f8fa7e43bb621e967afb20c67772b91d7cf6bb95ddcfb32d7677877d1c325fd"
+        }
+      ]
+    },
+    "study/67s/sentence/9b5d702fbcb0cb877f6f@9b5d702fbcb0cb877f6fe61133e0847e60a37aeed777dc129dabf7b747e6507d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "also be given to deactivating devices",
+      "sha256": "72f8fef8ee29f6e30edfdd0cb00527f46c884af40c125158955bab23cf06b72d"
+    },
+    "study/67s/sentence/bf5251a69d4c2526dbc8@bf5251a69d4c2526dbc831b43b4c97687588346ca10861ad27b8d9bf7ab9a123": {
+      "source": "Harrison 22e",
+      "locator": "p. 91",
+      "firstSix": "Reassure the family and caregivers that",
+      "sha256": "bfde22289b0895040a5400a15cf0099cf04af4d8fd6122cd3ea565d91102bf76",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 91",
+          "firstSix": "Reposition patient to permit drainage of",
+          "sha256": "21b18dd4e23f94db37b7bb160e345e82590db74e18458bdef5d0180faa37ffc0"
+        }
+      ]
+    },
+    "study/67s/sentence/047490ada06b82ddd6a0@047490ada06b82ddd6a06ce1a93c8a2771aca863a5af2f921b44d1e5bde83e01": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+        }
+      ]
+    },
+    "study/67s/sentence/3243ad6d7ede8107f2e1@3243ad6d7ede8107f2e1b0a029fb9c85d61a642f8201c575dad45368013fcee5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "Step 3 Interpreting Prognosis Patients and",
+      "sha256": "b596bded1438b189071d91cbebb415bbae67cab9e9d16977789f6dd816ee785f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "It is also valuable to enquire",
+          "sha256": "1ab56a5f09ab2cf46133991423dddc10351702fdcd3db7128f4e384a988ca941"
+        }
+      ]
+    },
+    "study/67s/sentence/7b1b8f330d7aead943df@7b1b8f330d7aead943df596cf581e18e9ab7dbeb1305fd2886fedbfc1eb14d41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "Use of family members as interpreters",
+      "sha256": "1430fbfa0c156d7fb637707acc320b8cbd501481f008a248a3241ef400914dfc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "A trained medical interpreter at bedside",
+          "sha256": "630ceea54be332a5334b067c2d883f9e48f8460e2d9ed2c35c535ed44f78975b"
+        }
+      ]
+    },
+    "study/67s/row/f8cd9d3f832ab35a2dc5@02a455148f75f16ba862dca5768380bd554c830666f8aba424d74105dde27fb5": {
+      "source": "guidelines/PMC2914628-Givens-2010-ArchInternMed-survival-comfort-pneumonia-advanced-dementia-fulltext.xml",
+      "locator": "section: COMMENT",
+      "firstSix": "However for these residents providers and",
+      "sha256": "7cf7f82e4b87ec35b742c23d36880cc8e23b7c9df013afb8fc33d8860a85f036"
+    },
+    "study/67s/sentence/c1b566d74b777144ae29@c1b566d74b777144ae29dbfa1597fdf5c0a09d8f0547239db69318a0d2f63d7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "Exploration Explore further if decision regarding",
+      "sha256": "50736749f19be9e0730edddc005ed33ad24dfb5a165659e9551cfc22b00c5afb"
+    },
+    "study/67s/sentence/5bce0d2c5025c3bd0f87@5bce0d2c5025c3bd0f872b1c84b5a6373623eb3df7be54d6876a0f29443ccb72": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "Nevertheless a diagnosis of urinary tract",
+      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+          "locator": "section: Infections",
+          "firstSix": "Nevertheless a diagnosis of urinary tract",
+          "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Findings from a prospective cohort study",
+          "sha256": "b247f4cd42be7d8e2fc0a5e95ab83dcd6105db05ecad78f8e7e02782fc63776b"
+        }
+      ]
+    },
+    "study/67s/sentence/b0b4fb243ca6fddd87cc@b0b4fb243ca6fddd87ccde3e671ac2975e8bed2f8f5ede479f9118d615f695b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice Care Hospice care is a",
+          "sha256": "a0e2e76357bb7a57e6bbdd7c101c17a35f96d6404e68a115ed5a9d0ec55b932f"
+        }
+      ]
+    },
+    "study/67s/row/d6eb48a1d65d684f0edb@d6eb48a1d65d684f0edbccdf09d97f628cc77ad188ab68271a2d8e9318485dc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "For aspiration pneumonia the most aggressive",
+      "sha256": "f461f318f38d9d8fda00e02fbbd8215311321820459f482b6d4e4c7d5789727c"
+    },
+    "study/67s/sentence/2527943178998eec306b@2527943178998eec306b218d6b7db5c93f80789b23f49bda27569821908527b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "TABLE 67-2 A CLINICAL MANAGEMENT APPROACH",
+      "sha256": "0c87ebdcbdfb4bb4ba6c6384e12d617515724f0ae131e3804728807079c3185b"
+    },
+    "study/67s/sentence/d91ab842310c854af01e@d91ab842310c854af01ef239a124f46ef6e735da0ae42db6a03cbd269b6a2bec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "It is also helpful to assess",
+      "sha256": "1ee37623cd2792526233f66d54cb475b1fd5b1949319778d2574a8c55224ec89"
+    },
+    "study/67s/sentence/5143afc32a7abc481984@5143afc32a7abc481984143fd2dc2f43433b0085f79a3470669725310ff32645": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "50 While morphine is one of",
+      "sha256": "3685b2c21db7672dc1ce917cf2505901c4bfead52b55c3d9cb3a5e17e2008418",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Hydromorphone a semisynthetic opioid that is",
+          "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+        },
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.7",
+          "firstSix": "Seek specialist advice before prescribing strong",
+          "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
+        }
+      ]
+    },
+    "study/67s/sentence/84341828da2fbd94d9ce@84341828da2fbd94d9cedcf049f574d22ac71d01fe1ea6ce66f6a0d4ccbd2a71": {
+      "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+      "locator": "section: 1.5.31",
+      "firstSix": "Consider a trial of medicine to",
+      "sha256": "40ede9a53748edc7087c1429340dcd0189232975c1bb0faa65727d69f5073530",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.33",
+          "firstSix": "Consider changing or stopping medicines if",
+          "sha256": "140bd7242fae5e375035977ecdb6490a5b51e857e1d545d3aac6edaea68aa5e1"
+        },
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.34",
+          "firstSix": "Consider changing or stopping medicines if",
+          "sha256": "400272ee87627aee8a5118173638944db6061702b578fcfccd94f08d7b7a88e3"
+        }
+      ]
+    },
+    "study/67s/sentence/1dbbf92881256791b113@1dbbf92881256791b1130d2b65643bd958b96760abb25cacb4052b07668d08d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Notably a cluster randomized trial of",
+          "sha256": "e8661a39d03a3eb06ca243e3cbf9262bbf34b31a6847ad2ce7035f7393333e06"
+        }
+      ]
+    },
+    "study/67s/sentence/b06afd9eb8b41308caf4@b06afd9eb8b41308caf474eb7c2ab09ae42de65a7b9604a488829e2d33e3ed79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "For example it may take many",
+      "sha256": "7886a2eb5eb6b1ea36c8c8cca4d61d8158a6ab9193e7c8ee8efd52a6a5dc3785",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "For frail older adults whose life",
+          "sha256": "4806ecc07b3cbfcb1399eb51c645ef16630cfab004a31ac05f5cad1f83dabaee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "For healthy older people who have",
+          "sha256": "4274dee985030051127fe522b8218ed844a8e313e53569e2e6f880e3ff05290f"
+        }
+      ]
+    },
+    "study/67s/sentence/88a9695d3b5531cbc2c7@88a9695d3b5531cbc2c73e4efdaba0385491d0c340ed7a5ece29278b16fdbdff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "When in doubt a therapeutic trial",
+      "sha256": "3ed6a1aa7fc0365dde094904d8c21ec51cd4f82fb2243522a346a298c6357adb"
+    },
+    "study/67s/sentence/8c09c9a66179db1b23eb@8c09c9a66179db1b23eb925f1ef8953d6d684258401a4302f0b0404daa689ccc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "These conversations are appropriate at any",
+      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
+    },
+    "study/67s/sentence/0baf23957db1df9469cc@0baf23957db1df9469ccc1d2c51aabc534f81b9ea6c138671346f855869d6d1f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        },
+        {
+          "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+          "locator": "section: Background",
+          "firstSix": "According to the law physicians in",
+          "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+        }
+      ]
+    },
+    "study/67s/sentence/73a713545f41528fb709@73a713545f41528fb7098d681120f71fac60b73677732d116ec15a67eee87f23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "For example it may take many",
+      "sha256": "7886a2eb5eb6b1ea36c8c8cca4d61d8158a6ab9193e7c8ee8efd52a6a5dc3785",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "For frail older adults whose life",
+          "sha256": "4806ecc07b3cbfcb1399eb51c645ef16630cfab004a31ac05f5cad1f83dabaee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "For healthy older people who have",
+          "sha256": "4274dee985030051127fe522b8218ed844a8e313e53569e2e6f880e3ff05290f"
+        }
+      ]
+    },
+    "question/mcq-caa086c8705cdeb3606c5536/option/1@76921b85e8d0e566ee26ef598ade65728570c7dfeb5c12945fc1e742dd5db5a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "For patients with dysphagia several organizations",
+      "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Studies have shown that feeding tubes",
+          "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
+        }
+      ]
+    },
+    "question/mcq-caa086c8705cdeb3606c5536/trap@eba85fc600fd8f35e9c9cd4511b208267c89d734bb7d5c493ae22096f97a2299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In fact feeding tube usage has",
+          "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75"
+        }
+      ]
+    },
+    "study/67s/sentence/b355540d6666f25484e2@b355540d6666f25484e291bcf6454914c755471323da3533b518c318db4547c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "For patients with dysphagia several organizations",
+      "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The Pain Assessment in Advanced Dementia",
+          "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In addition to using the minimal",
+          "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
+        }
+      ]
+    },
+    "study/67s/sentence/9fd50d7c879a2de492ac@9fd50d7c879a2de492ac82234b87bfc81a6146f73f9d659e7787ae0a9dbcc292": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "A 2020 meta-analysis of 28 trials",
+      "sha256": "17816d2cbf46128ae9d34bf770b7c9d91ee9bc033288e31227fd28a917fcf939",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Trials to date of palliative care",
+          "sha256": "c321ce024f96221ca1c0cb7902be72f0ee0d27c4668a5baac0749fce5399357e"
+        }
+      ]
+    },
+    "study/67s/sentence/587b5c6c01f49134a7ed@587b5c6c01f49134a7ed2fdb3b4e8c24f6a2e253497a74ea0339942e97d971f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Health care professionals caring for older",
+      "sha256": "3b1add1636e2f62a3272697d83c7bb750263303e8bebe1174c8aee862f6a66a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "ACP should be ongoing as the",
+          "sha256": "68eb25f9c02e30ff0934ac97077fb64c25c2060747505ab3f3415e6055ed8ff0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "There is evidence that ACP increases",
+          "sha256": "61ea9d562059fbcc5a82cfe99e2b4366c9f82b098a0485775364de9630b639a2"
+        }
+      ]
+    },
+    "study/67s/sentence/1546deae5253301e3b55@1546deae5253301e3b5503c22f995fca9ad6f31858d6410cc9a285e1fbdbc6e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "In adults older than 65 years",
+      "sha256": "febd0acb5d228eb7ecdc65d6fc6e467a1240ab1758a01ca26ce3cca16929714a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1053",
+          "firstSix": "The presence of serious conditions such",
+          "sha256": "45979a3d65da1d8b32437a29080c68e92bad2edb045339f25e0717cee55bedef"
+        }
+      ]
+    },
+    "study/67s/sentence/e00602003032bab49d94@e00602003032bab49d94b0c9faa79e76b1215b23a0e9cd31118f10eadbdf311b": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "50 While morphine is one of",
+      "sha256": "3685b2c21db7672dc1ce917cf2505901c4bfead52b55c3d9cb3a5e17e2008418",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Hydromorphone a semisynthetic opioid that is",
+          "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+        },
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.7",
+          "firstSix": "Seek specialist advice before prescribing strong",
+          "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
+        }
+      ]
+    },
+    "study/67s/sentence/9cdbb9509747391c2440@9cdbb9509747391c24405fcae446a1f968e54ddf0233a226ea187f46b7cbffe0": {
+      "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Despite the fact that fewer patients",
+      "sha256": "2da5a550cec09ebd785e1feac15ec64f32b10ad31dd6f66a86c2042e9d98eff5",
+      "also": [
+        {
+          "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "In addition fewer patients in the",
+          "sha256": "b88e0bb0bee8d953966935a4e379867f04190b6ae16df82434fce8f5dea59b00"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Notably the statistical significance in many",
+          "sha256": "678f3728370aa36ef98bc857362aabb73880991357ed14b99df21bd9be661a66"
+        }
+      ]
+    },
+    "study/67s/sentence/bfde382d2ea79ed45290@bfde382d2ea79ed4529057359eee6c64409a80ed22804f7afa4b1babc91f1fc9": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "Nevertheless a diagnosis of urinary tract",
+      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+          "locator": "section: Infections",
+          "firstSix": "Nevertheless a diagnosis of urinary tract",
+          "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Findings from a prospective cohort study",
+          "sha256": "b247f4cd42be7d8e2fc0a5e95ab83dcd6105db05ecad78f8e7e02782fc63776b"
+        }
+      ]
+    },
+    "study/67s/sentence/c37b709fbb2f8234d52b@c37b709fbb2f8234d52b4918b13db3064addfe218fd33a86bad0a5a29403553b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+          "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510"
+        }
+      ]
+    },
+    "study/67s/row/7c6826228c867d14abe2@7c6826228c867d14abe2735f4002a0ddd1b3a0b7ed3165a5e6eaa2e9e6cfccc2": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "המנדט של הועדה הארצית הוא לדון",
+      "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "ב חולה בשלב סופי16 על אף",
+          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+        }
+      ]
+    },
+    "study/67s/sentence/772e3e283950175ca606@772e3e283950175ca606ee9eea25f6f98fbbd1a3eaf6262579aee3bc449625df": {
+      "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "Patients dying from dementia have symptoms",
+      "sha256": "e5398d81cbdf7f2545de7a22e9837a4a74fc64a740fa98a9a0a80fe47473de30",
+      "also": [
+        {
+          "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The symptoms most commonly reported in",
+          "sha256": "94d856febceb2fe616d31c03a53d414aa29ccd24151e4f546e5c0ce80658d218"
+        }
+      ]
+    },
+    "study/67s/sentence/0bf0e489d35d8a090388@0bf0e489d35d8a090388e75b160c7602d787d9e31c76989346caa878bb3f2f03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בכל מקרה אין לפרש את החוק",
+          "sha256": "dcae0574fee8430cd6a552638da63e65caceeb51f29eed10f18ca202350d15ab"
+        }
+      ]
+    },
+    "study/67s/sentence/9ec6a0089b7a6ad0e8ae@9ec6a0089b7a6ad0e8ae6cacbadd2831cc15487485195f11f9d890fe0244706a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "The highest-quality outcomes tend to occur",
+      "sha256": "1fd8ff03706fe44c77335a6de46ff6a2cbb6aaa133a5de0f09d1173c8a9f7f15",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "A major benefit of hospice over",
+          "sha256": "10fda56c6ac0e800253336c1b20e8ede5a33203b0543854787da5d2a8628fb4f"
+        }
+      ]
+    },
+    "study/67s/row/568a5bf60b4e96d98b76@17d61a01dc82de8cf47af425d8b5da37221b1e89f9f6447c6db3e34954cf930d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice care does not aim to",
+          "sha256": "88f1b36fd8e8212ffe8a741c2684985501800535fbde034cc3c1789ae347ee12"
+        }
+      ]
+    },
+    "study/67s/sentence/77966906af0abbb0ed76@77966906af0abbb0ed768c2903996e81c0b58db6a865d577a7622a70cd65bf11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Studies have shown that feeding tubes",
+          "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "For patients with dysphagia several organizations",
+          "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc"
+        }
+      ]
+    },
+    "study/67s/sentence/9837e89a3492fb58a2f8@9837e89a3492fb58a2f8131b1595cef64a5c7a6313f2ec4bc9fe6b6a869f812d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "The landmark Temel study demonstrated the",
+      "sha256": "c03232b4de5b22cef39b2818984e3e9106183bebecbab0d3cef035fc07f31569",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Early palliative care for newly diagnosed",
+          "sha256": "c712a69da4ab9312c326fd14d2073320466149e1a6f6c392a4f5ef6ce1d4d871"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "It is appropriate for any type",
+          "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc"
+        }
+      ]
+    },
+    "study/67s/sentence/c7b50aef790d88c538f8@c7b50aef790d88c538f861e971f994029f60c6be61adf540678bc3bbc0565e23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Health care professionals caring for older",
+      "sha256": "3b1add1636e2f62a3272697d83c7bb750263303e8bebe1174c8aee862f6a66a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "ACP should be ongoing as the",
+          "sha256": "68eb25f9c02e30ff0934ac97077fb64c25c2060747505ab3f3415e6055ed8ff0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "There is evidence that ACP increases",
+          "sha256": "61ea9d562059fbcc5a82cfe99e2b4366c9f82b098a0485775364de9630b639a2"
+        }
+      ]
+    },
+    "study/67s/sentence/900ede0d08143c7b62e2@900ede0d08143c7b62e277954e3b3a13ed4bf35de400ccc208c0711c0b5a4461": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "I'd like to learn about the",
+      "sha256": "0122251785c562a13fea5eaf2913dfa1c21051495cd9e7c5e271d672b1229b52",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1053",
+          "firstSix": "The founder of modern palliative care",
+          "sha256": "aaaa6681053b36f9ba3f09cfe1ee3bde8f76bea3762dd8cc160c1a37a7b1457a"
+        }
+      ]
+    },
+    "study/67s/sentence/445aa1e3f8b871ad557e@445aa1e3f8b871ad557ed3712ff1fea922f1dd20c4f959807dc491491977f5f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Health care professionals caring for older",
+      "sha256": "3b1add1636e2f62a3272697d83c7bb750263303e8bebe1174c8aee862f6a66a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "ACP should be ongoing as the",
+          "sha256": "68eb25f9c02e30ff0934ac97077fb64c25c2060747505ab3f3415e6055ed8ff0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "There is evidence that ACP increases",
+          "sha256": "61ea9d562059fbcc5a82cfe99e2b4366c9f82b098a0485775364de9630b639a2"
+        }
+      ]
+    },
+    "question/mcq-caa086c8705cdeb3606c5536/option/1@35c431c948aa4410e06b4e73c382d49e44b636d4f057152143883cefe884fa5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 970",
+      "firstSix": "Some patients may require placement of",
+      "sha256": "39332be62f2d0ac17f82d1fd7a3f4701b2f33b2d46d712fb543becec8fee4a55"
+    },
+    "study/67s/sentence/761cd0c49be441543084@761cd0c49be441543084102b39576c65e73fd96eb492071bb4d516315db90afd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "This population especially benefits from combined",
+          "sha256": "35fc8edb5e5d130caf0c107b5e67f461806bf5b98fa4beb6adad1c427a620311"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "For patients with difficulty responding to",
+          "sha256": "a987789ff86481f31452c7ebd8a54f5bd91f03fb7bb7d5446923a4c78d075f14"
+        }
+      ]
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/trap@24a9d1ebd6c0b2b882bce75c4aef4d84e5e8a0b824fd79f64f416412dd475bef": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-caa086c8705cdeb3606c5536/trap@d87c816bf1ad89f4e9ed2fdb70d8370f6f55db065f546e91594b7d1c9bda1968": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89"
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/trap@b817036c70eab3862be7e4778fb4b23b2db1420ce44928325f4d3e38cf8ea418": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "study/67s/sentence/f5bfba68ed3e6b78ce1d@f5bfba68ed3e6b78ce1ddceccdc19fea8f8cd2224081d260917d92507c512392": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בכל מקרה אין לפרש את החוק",
+          "sha256": "dcae0574fee8430cd6a552638da63e65caceeb51f29eed10f18ca202350d15ab"
+        }
+      ]
+    },
+    "study/67s/row/8e693674160df3a71517@f48b149f187830ce867b8469d1f4f0ae7e86cf2e44b5c1367904e1fec4e3a9f5": {
+      "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "The total dose of morphine during",
+      "sha256": "85948a4efc193d4d56f90604f49c6f41fed2ebf9790db63896a58284791d1961",
+      "also": [
+        {
+          "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Adverse events leading to NIV discontinuation",
+          "sha256": "3ec239e1c5409ec21e0235e94df40623850bde41c54a5fdbc987a302c91dcfda"
+        }
+      ]
+    },
+    "study/67s/row/af965ec99469b7504585@14faf9c1ee04a55fbbdd97950a175a8b66923a17be5e7984d3f45edd8a1cc9f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "TABLE 67-2 A CLINICAL MANAGEMENT APPROACH",
+      "sha256": "0c87ebdcbdfb4bb4ba6c6384e12d617515724f0ae131e3804728807079c3185b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Prevent nutritional inadequacy including vitamin D",
+          "sha256": "c4e9f730330a27e8eb5b02dafa3783a6bb859308105e3ce38268155938ff907e"
+        }
+      ]
+    },
+    "study/67s/row/1c8be564b37773350a54@8b35c90f30a873cf0a3669c208251996c747bfa7d5a2658041b35bb84885a322": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "Resting arterial PO2 PaO2 55 mm",
+      "sha256": "b36f3ec91eb91880074a3cfea9cfbc29c88661c475744a2b2ab8468042b30d7c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "PaO2 59 mm Hg or SpO2",
+          "sha256": "572c45bb768323d592b59418877c780498d1f4063791b6cb2d8080944cd06338"
+        }
+      ]
+    },
+    "study/67s/sentence/8d3bffee474fda8d2988@8d3bffee474fda8d2988cbdc1b04479678a45d2755c577adbf3f11d042d83910": {
+      "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+      "locator": "section: 1.5.31",
+      "firstSix": "Consider a trial of medicine to",
+      "sha256": "40ede9a53748edc7087c1429340dcd0189232975c1bb0faa65727d69f5073530",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.33",
+          "firstSix": "Consider changing or stopping medicines if",
+          "sha256": "140bd7242fae5e375035977ecdb6490a5b51e857e1d545d3aac6edaea68aa5e1"
+        },
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.5.34",
+          "firstSix": "Consider changing or stopping medicines if",
+          "sha256": "400272ee87627aee8a5118173638944db6061702b578fcfccd94f08d7b7a88e3"
+        }
+      ]
+    },
+    "study/67s/sentence/b2a558190e13d7e19e51@b2a558190e13d7e19e5100e3e1e02e30703f9e7d5604fbf99e72ab2cdc4b688e": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "Nevertheless a diagnosis of urinary tract",
+      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+          "locator": "section: Infections",
+          "firstSix": "Nevertheless a diagnosis of urinary tract",
+          "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Findings from a prospective cohort study",
+          "sha256": "b247f4cd42be7d8e2fc0a5e95ab83dcd6105db05ecad78f8e7e02782fc63776b"
+        }
+      ]
+    },
+    "study/67s/sentence/af3b67174d6e1cad8a53@af3b67174d6e1cad8a537f85888b89f18013ac2e19a3b3b6d5b81eac0e0043de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "To address the challenge of providing",
+      "sha256": "4062ec44564722d1f9e1faa9efd6f5729b00cbca55cf3c057379ee25080e6c14"
+    },
+    "study/67s/sentence/bcbc41482ae390db8781@bcbc41482ae390db87811c195a2bf37b7854b19a83881aa6c3781f76ea550274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The Pain Assessment in Advanced Dementia",
+      "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "For patients with difficulty responding to",
+          "sha256": "a987789ff86481f31452c7ebd8a54f5bd91f03fb7bb7d5446923a4c78d075f14"
+        }
+      ]
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/option/3@584ae719c5cf144ab95b365d357f08e4020c8b6c2ab171c2eaab9986e54b9e35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "A patient with a life expectancy",
+      "sha256": "60f973a883689e2dfef8929e961944c0fc5822599ca0f3cbd8216eafdc1e57b6"
+    },
+    "study/67s/sentence/0c0826922ec1afa9fd22@0c0826922ec1afa9fd220b26b2e0c29632994c480b1cd921fea54f070735496f": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.7",
+      "firstSix": "Seek specialist advice before prescribing strong",
+      "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+          "locator": "section: 1.1.4",
+          "firstSix": "Avoid undertaking investigations that are unlikely",
+          "sha256": "0923341d3b7bbb20a4cb1e27e9af2788e79785038cc5e3b128062eb088c7534f"
+        }
+      ]
+    },
+    "study/67s/sentence/f0bceba1e4ae0a286de3@f0bceba1e4ae0a286de3ca4427c71e8fd65ec80d80a832bca3dfbf89bf2557d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The majority of feeding tubes in",
+          "sha256": "e4a30e21c3d1df6f18decc4500ca0b22d7607e9e8e6731aa3ae8aee006b70b2e"
+        }
+      ]
+    },
+    "study/67s/sentence/665f3cd109f9b5c891ec@665f3cd109f9b5c891ec83f00b5a850eb4cd492f6345ec27f21f656d2580ebd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "Use of empathic statements including naming",
+      "sha256": "da11e005bd523925bba9b428ecbd56deeb12712695254d8eb28e50d0bddd30ad"
+    },
+    "study/67s/sentence/0212f32a4750640ac702@0212f32a4750640ac70219b204caf8f41cd2dada69fdec00c39b6f28d2929c68": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
+      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c"
+    },
+    "study/67s/sentence/be41a1bfd804392950b4@be41a1bfd804392950b428ac8c520708f5dfa483663cacc84c8b20d8c540f7c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Recent studies of noninvasive ventilation in",
+      "sha256": "7fe8b4bc3f5502db2f20745ae5be74deba4c41509f0f4842903268e368a30370",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with refractory dyspnea opioids",
+          "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+          "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+        }
+      ]
+    },
+    "study/67s/sentence/317fbf86729c12e12841@317fbf86729c12e128418fa77868534419515c9eb49886e1574d63df30f7d666": {
+      "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "Patients dying from dementia have symptoms",
+      "sha256": "e5398d81cbdf7f2545de7a22e9837a4a74fc64a740fa98a9a0a80fe47473de30",
+      "also": [
+        {
+          "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The symptoms most commonly reported in",
+          "sha256": "94d856febceb2fe616d31c03a53d414aa29ccd24151e4f546e5c0ce80658d218"
+        }
+      ]
+    },
+    "study/67s/sentence/2ae7538016e50fbc92cf@2ae7538016e50fbc92cfebc9b09c7e6360d7f768597abd848bc2871975c5e720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "A 2020 meta-analysis of 28 trials",
+      "sha256": "17816d2cbf46128ae9d34bf770b7c9d91ee9bc033288e31227fd28a917fcf939",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Trials to date of palliative care",
+          "sha256": "c321ce024f96221ca1c0cb7902be72f0ee0d27c4668a5baac0749fce5399357e"
+        }
+      ]
+    },
+    "study/67s/sentence/57a93b57242145d739c4@57a93b57242145d739c43de655427c3c5855f6dfa4e771e52f9a3c2c33de13d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "When in doubt a therapeutic trial",
+      "sha256": "3ed6a1aa7fc0365dde094904d8c21ec51cd4f82fb2243522a346a298c6357adb"
+    },
+    "study/67s/row/1a99b342d9449ffdc9a9@4dc592eb61614151c2e37dfb3c925561ef115e374f0c8d2e41370ae8b29be8bc": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "העקרון המנחה של החוק ה וא",
+          "sha256": "6dc582b8e312b579ae13cee0f7bb9eb8f3d6d064f59d682928fdac16b30cfb58"
+        }
+      ]
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/key-note@1b5bcc57f38f02de709ae54960f95a0f6c9bac4a2b2afc6b2c959d8b05291499": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "study/67s/sentence/59e6c371d86cbad1a384@59e6c371d86cbad1a3842d1b5c918c45d96d8a91d1072a91dd6be78aec3f706e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "study/67s/sentence/0716f14cf1a22a3870b2@0716f14cf1a22a3870b2e3200bd0f7470f54fd01604a0c4151571b900d13754e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "One way to do so is",
+      "sha256": "d0ab153682d3909da6e984d154a64bfcf35cfa59c79fdc8c2c4fcd417d236e4c"
+    },
+    "study/67s/sentence/de3cec3ffb6b582333c3@de3cec3ffb6b582333c36e55398408d24b1ca7fc27faeb6a7438a07b461fd6e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "study/67s/sentence/c942dcea8f908af88903@c942dcea8f908af8890313b080d86f038419dea6e241e04eae1b5c42f5bbe803": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "א23 שניתן כדי להקל על כאבו",
+          "sha256": "84f4a8df29ee8432363db930f6adfaaee58c9c8d5092209a3b2b125f2eea46b7"
+        }
+      ]
+    },
+    "study/67s/sentence/7062cd8e0181ac717d0b@7062cd8e0181ac717d0bc4cb8cb831ac5c7fe089a85741ab87067eb8789210f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice Care Hospice care is a",
+          "sha256": "a0e2e76357bb7a57e6bbdd7c101c17a35f96d6404e68a115ed5a9d0ec55b932f"
+        }
+      ]
+    },
+    "study/67s/sentence/3297e030a31d870235d9@3297e030a31d870235d9062c96cb0a7b192761873456466f56f1482c2b608690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "The landmark Temel study demonstrated the",
+      "sha256": "c03232b4de5b22cef39b2818984e3e9106183bebecbab0d3cef035fc07f31569",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Early palliative care for newly diagnosed",
+          "sha256": "c712a69da4ab9312c326fd14d2073320466149e1a6f6c392a4f5ef6ce1d4d871"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "It is appropriate for any type",
+          "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc"
+        }
+      ]
+    },
+    "study/67s/sentence/b279103d843552c9f0f2@b279103d843552c9f0f2e4e82d43a36d7c122b1f98b5bdf0409a2c7268972cd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc"
+    },
+    "study/67s/sentence/ddda2999d335d37e6762@ddda2999d335d37e676256013a76405f3422544a6bf0060a17f145a70dd218ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1105",
+      "firstSix": "The American Medical Association the American",
+      "sha256": "214e0566b9eb1ef10d24f4e7b015da607667688e5d00fd8f54671e4854f9943f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1105",
+          "firstSix": "Palliative sedation should be used as",
+          "sha256": "3d51734b6fa23ffb1de2d9df7ee1ea03525305ae597cf66f89fb9f6786e1f2d9"
+        }
+      ]
+    },
+    "study/67s/sentence/8d44e9744b24ecc5672d@8d44e9744b24ecc5672d382332bc5097e6559a8b7b060c3bf622bb3e2417a151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Recent studies of noninvasive ventilation in",
+      "sha256": "7fe8b4bc3f5502db2f20745ae5be74deba4c41509f0f4842903268e368a30370",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with refractory dyspnea opioids",
+          "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+          "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+        }
+      ]
+    },
+    "question/mcq-8c222fa02919192ba288f9f0/option/0@435ffbb258072b483578463e7a37f4241ff0d51f7730e562005c12f201431406": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Older adults with advanced dementia living",
+      "sha256": "8352e5beddfc3ed0a171acacc0960e2eda12561c66aef56376557cf7b929c124"
+    },
+    "study/67s/sentence/cadc17c380c66b75eb98@cadc17c380c66b75eb9897ab2e225421dc43fb403fad804333b2331fef701cda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The Pain Assessment in Advanced Dementia",
+      "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "For patients with difficulty responding to",
+          "sha256": "a987789ff86481f31452c7ebd8a54f5bd91f03fb7bb7d5446923a4c78d075f14"
+        }
+      ]
+    },
+    "study/67s/sentence/43e8bb0874b93992a1ae@43e8bb0874b93992a1aec34d4879a160e85d66b699ef8ed98434d77581e05d97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "As discussed in detail in the",
+      "sha256": "f4c42d3a50756f21efc96dc9d408611217bc23a8c743aa2b6baeee7cc0581615",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Notably a cluster randomized trial of",
+          "sha256": "e8661a39d03a3eb06ca243e3cbf9262bbf34b31a6847ad2ce7035f7393333e06"
+        }
+      ]
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/option/0@0ebdb78f74d5114ebfcd19b7559d18ba05f1f4c32bdfe04b75cf23804fa9ebcb": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "study/67s/sentence/c18f52861db53ef0c01d@c18f52861db53ef0c01dafecaf8be37cecc95e60f7c160261916f5380e2123d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "While prognostication based on clinician judgment",
+      "sha256": "ea9f48cbbe4e049d97fe8adc4328765b5cc88bb5baab31146e6c3d809497f2e4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "Prognostic indices that incorporate age and",
+          "sha256": "b1446b48d5d384137a99ab8a4e6bdd5f94073fd7a03ad092ee5971774653923d"
+        }
+      ]
+    },
+    "study/67s/sentence/9e76848e32bd7b38d0cd@9e76848e32bd7b38d0cd8e64f5126990ce9a1cc2c3c51693ae99a908cca6419f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The majority of feeding tubes in",
+          "sha256": "e4a30e21c3d1df6f18decc4500ca0b22d7607e9e8e6731aa3ae8aee006b70b2e"
+        }
+      ]
+    },
+    "study/67s/row/efe754c94e7a91294d28@efe754c94e7a91294d28e4ab190d00c4a5cbeb7b4db08c1fb51de95d307398c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Likewise in a subset of patients",
+      "sha256": "eccb8ba4d0c6847f23e96319a47219a70be97d80a38b3e212cdeee24798281b7"
+    },
+    "study/67s/row/3836af9be61d7a16ae2c@6d03484fd21d195d5fbc77c34a852277d6e1e388555cc9bbeb7ed56da1087eac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "In addition to palliative care specialists",
+      "sha256": "b60d0b8a21875cf4aa08528d0c379443618d0edabc2c7cc84038760f27f84a88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice also supports family members coping",
+          "sha256": "43c2c6ac596ec9ee37979d1dac721b7a276f51ba5bf7c06fa9a5bb799fc9d44e"
+        }
+      ]
+    },
+    "study/67s/sentence/1762f22c2b3d8b9327a1@1762f22c2b3d8b9327a15e8e5a0ce0ebac33b6f0821b5889cb06185af1ba159f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1377",
+          "firstSix": "Treatment Options for Opioid-Induced Constipation Constipation",
+          "sha256": "3c84da9f0dd3bfb3774b3d9e1891600fd041a526930a6d137cc57213a6bcd813"
+        }
+      ]
+    },
+    "study/67s/sentence/e17fae2e1f31b8e0002c@e17fae2e1f31b8e0002ce387b785830cad921e1fdd404ddc7655b6d0785917d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "I'd like to learn about the",
+      "sha256": "0122251785c562a13fea5eaf2913dfa1c21051495cd9e7c5e271d672b1229b52",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1053",
+          "firstSix": "The founder of modern palliative care",
+          "sha256": "aaaa6681053b36f9ba3f09cfe1ee3bde8f76bea3762dd8cc160c1a37a7b1457a"
+        }
+      ]
+    },
+    "study/67s/sentence/a9ef8d07ece501f87b78@a9ef8d07ece501f87b78d6fd20d3776db8477e715485ecf8e4de303269f7237b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Weight loss may be secondary to",
+      "sha256": "cf45a78826f1b6cec0090d74af5e20b704f5e67a6dfcb17002a369404b4332c0",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.3 Nausea and Vomiting ARICEPT as",
+          "sha256": "abb57163ff705fde0709ff6f9891d43726981e141e29a2a90ce0e296a114a46a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "The addition of nutritional supplements or",
+          "sha256": "f6ef6ee4a637a99430e399887425330265d6a635cae3708d5ca117b53eceb9d3"
+        }
+      ]
+    },
+    "study/67s/row/26f5c6b8bbeb36d28be9@5adc867ecc010bf81c803b6f61785d74971ddbd86854eecc3e4923ceccfbb02b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "Early stage or frail 3 frailty",
+      "sha256": "1c266955dd42d95971bdac968db652126df3cb0a54ee4f1558e78e4e6877b9e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Prevent nutritional inadequacy nutritional supplementation appears",
+          "sha256": "c2dd05503b281a69e2e32e67fc1e8fd20e8d7c4550915ee30097b83810d398ae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Offer prehabilitation before surgery",
+          "sha256": "97cd6fa100abf1bb2988421893b4cd3008f1b37fdda84a7fc4844f88edf3ae7e"
+        }
+      ]
+    },
+    "study/67s/sentence/1ec80efae975f1ab4f97@1ec80efae975f1ab4f97738dc3c210646bad8f4dee73a3e057054b1e45d4aa4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Health care professionals caring for older",
+      "sha256": "3b1add1636e2f62a3272697d83c7bb750263303e8bebe1174c8aee862f6a66a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "ACP should be ongoing as the",
+          "sha256": "68eb25f9c02e30ff0934ac97077fb64c25c2060747505ab3f3415e6055ed8ff0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "There is evidence that ACP increases",
+          "sha256": "61ea9d562059fbcc5a82cfe99e2b4366c9f82b098a0485775364de9630b639a2"
+        }
+      ]
+    },
+    "study/67s/sentence/65e90619cbbc1838d45a@65e90619cbbc1838d45a87d64c622f9dac7fb55b44fe87294ba58551b1dff182": {
+      "source": "Harrison 22e",
+      "locator": "p. 91",
+      "firstSix": "Reassure the family and caregivers that",
+      "sha256": "bfde22289b0895040a5400a15cf0099cf04af4d8fd6122cd3ea565d91102bf76",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 91",
+          "firstSix": "Reposition patient to permit drainage of",
+          "sha256": "21b18dd4e23f94db37b7bb160e345e82590db74e18458bdef5d0180faa37ffc0"
+        }
+      ]
+    },
+    "study/67s/sentence/df774f26352bca4d0d0f@df774f26352bca4d0d0fac4a88a5aa3c1bc3564a3ad70e7ccc7fd484a1873565": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: Infections",
+      "firstSix": "Nevertheless a diagnosis of urinary tract",
+      "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+          "locator": "section: Infections",
+          "firstSix": "Nevertheless a diagnosis of urinary tract",
+          "sha256": "c875fddf42f0a97142ead8e770e7cf05932d412c1910c54986b8c0449c42f985"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Findings from a prospective cohort study",
+          "sha256": "b247f4cd42be7d8e2fc0a5e95ab83dcd6105db05ecad78f8e7e02782fc63776b"
+        }
+      ]
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/opening@421e7d63e6da9b232f77d46e52cfbb3345a49d071c8f976711cebb2a7370c4ec": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "study/67s/sentence/b42e5db51d8ca3d85466@b42e5db51d8ca3d85466d35ca75d2c4a38ecb81cc0a39caa258f7294f30e45db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1105",
+      "firstSix": "The American Medical Association the American",
+      "sha256": "214e0566b9eb1ef10d24f4e7b015da607667688e5d00fd8f54671e4854f9943f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1105",
+          "firstSix": "Palliative sedation should be used as",
+          "sha256": "3d51734b6fa23ffb1de2d9df7ee1ea03525305ae597cf66f89fb9f6786e1f2d9"
+        }
+      ]
+    },
+    "study/67s/sentence/fb83697561655693febc@fb83697561655693febc6fc6adb5205fe8fdb998735990b0b89bdd6c39ca71d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "Exploration Explore further if decision regarding",
+      "sha256": "50736749f19be9e0730edddc005ed33ad24dfb5a165659e9551cfc22b00c5afb"
+    },
+    "study/67s/sentence/4e647a0996bb51c48a01@4e647a0996bb51c48a019169ef9c9a772f49f00d3b2bf22f4a3f71becb1fc8bb": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+    },
+    "study/67s/row/568a5bf60b4e96d98b76@18ab6454a3cfcf6a58b8c16c1891c2cd38f413053e46938826db48a82b0b77ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice care does not aim to",
+          "sha256": "88f1b36fd8e8212ffe8a741c2684985501800535fbde034cc3c1789ae347ee12"
+        }
+      ]
+    },
+    "study/67s/sentence/31320ace69d164b03daa@31320ace69d164b03daa36d8e477e09186893d8d905fde9285cf7fd49d4e374d": {
+      "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Despite the fact that fewer patients",
+      "sha256": "2da5a550cec09ebd785e1feac15ec64f32b10ad31dd6f66a86c2042e9d98eff5",
+      "also": [
+        {
+          "source": "guidelines/PubMed-20818875-Temel-2010-early-palliative-care-metastatic-NSCLC-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "In addition fewer patients in the",
+          "sha256": "b88e0bb0bee8d953966935a4e379867f04190b6ae16df82434fce8f5dea59b00"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "Notably the statistical significance in many",
+          "sha256": "678f3728370aa36ef98bc857362aabb73880991357ed14b99df21bd9be661a66"
+        }
+      ]
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/key-note@67ef5288ff387249261c3718b356f7e05ccabf8f5b4fec00674b9b6b11060ea9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In addition to using the minimal",
+      "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        }
+      ]
+    },
+    "question/mcq-8c222fa02919192ba288f9f0/option/1@8e2fbf25f2ecc75fc862861225cd4d0eb28607a1af942b7fd0db183a400ed606": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "In most cases outpatient providers will",
+      "sha256": "ac7179c649f3a58c1eec47c34f2cb5c065ea5790ecf035ba2f03981a6a7ea88c"
+    },
+    "study/67s/sentence/03a6111112c9c7af698f@03a6111112c9c7af698f160513523d83cbf162dc9110c091b43be65f241c2e9a": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "ההחלטה הרפואית צריכה להתקבל ב שיתוף",
+      "sha256": "c690c9b23c40f94437dd1732094135716681e08f6a269a4fc6ae669a2745a7df"
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/trap@f1799bd39aab5778cc3af8bae90fb2525794e8dcc6dc88352eba56c3a4835320": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1052",
+          "firstSix": "These conversations are appropriate at any",
+          "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
+        }
+      ]
+    },
+    "study/67s/sentence/0852218f9155bf5d2b5a@0852218f9155bf5d2b5a609ba446e237bc9f10fa323e271e92815399ce50367f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        },
+        {
+          "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+          "locator": "section: Background",
+          "firstSix": "According to the law physicians in",
+          "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+        }
+      ]
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/key-note@1b56a7975d3da4cfce0a5a232d43d5d5bd15e5a5cf317f7a907cc1d6a2eabcee": {
+      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
+      "locator": "section: Background",
+      "firstSix": "According to the law physicians in",
+      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "question/mcq-8b2cfa55422f88f802142d29/trap@d7c6596fade1c45deb865327487e77a0235979ac18ee9e672356e392db8db1a7": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        }
+      ]
+    },
+    "study/67s/sentence/f485450b4520e156b828@f485450b4520e156b8283393b18dc36be9337f8b51c191d85bf4e46ac8da3ee6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בכל מקרה אין לפרש את החוק",
+          "sha256": "dcae0574fee8430cd6a552638da63e65caceeb51f29eed10f18ca202350d15ab"
+        }
+      ]
+    },
+    "study/67s/sentence/1c7d42648563041ab703@1c7d42648563041ab703ab7fc336248b78bf06364fb065aec4a8e7f639c5f2d8": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מבחינת הנוחות ואיכות החיים של המטופל",
+      "sha256": "ea8a25b16b8a287b2234ea2dbfb44dcc79c4355d112cb5006c504e11ae20ee02",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "אין להשתמש בזונדה כתחליף קבוע למתן",
+          "sha256": "6def8305b40658aa22c169a5bf063b3cdcef956f8d3640a0a4dec3d44c1bc154"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
+          "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe"
+        }
+      ]
+    },
+    "question/mcq-8c222fa02919192ba288f9f0/option/0@ebafbc7eb0265798c492e89c7078d3e9404f3c415b60ca82ffd7734306c9c524": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The majority of feeding tubes in",
+      "sha256": "e4a30e21c3d1df6f18decc4500ca0b22d7607e9e8e6731aa3ae8aee006b70b2e"
+    },
+    "study/67s/sentence/f854e321321610594051@f854e321321610594051803d3d1796974594ae10e1abee39b321b9be8328b627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Recent studies of noninvasive ventilation in",
+      "sha256": "7fe8b4bc3f5502db2f20745ae5be74deba4c41509f0f4842903268e368a30370",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with refractory dyspnea opioids",
+          "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+          "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+        }
+      ]
+    },
+    "study/67s/sentence/63121faccadc21300d59@63121faccadc21300d598cb5608f244db55e7a881ac25381326bd4b232dd7194": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "ASSESSMENT As with pain dyspnea is",
+      "sha256": "aac8e46385889bcfcfc53c15c77c2d289534570c8aa240cdf7a04d74a28e3d69"
+    },
+    "study/67s/sentence/acefec242d1e9c48fc96@acefec242d1e9c48fc9689598835faf9293cde97ebdccf2196946e1f47edd05a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בכל מקרה אין לפרש את החוק",
+          "sha256": "dcae0574fee8430cd6a552638da63e65caceeb51f29eed10f18ca202350d15ab"
+        }
+      ]
+    },
+    "study/67s/sentence/eb2178683705b3f217ad@eb2178683705b3f217add4cb95db8893b8f0e706a8a7fb98406bbc5610ed1154": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "These conversations are appropriate at any",
+      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/option/0@3dd2dc7998b520845f27a7625b7ef02a073b9b8399c39000401ecf2166da7a63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1052",
+      "firstSix": "These conversations are appropriate at any",
+      "sha256": "52e05c3a7812f7d43198f4b49650dac5a3a002fad5330a807ffac2b9195a55c2"
+    },
+    "study/67s/sentence/90c4e9345db93e66ada8@90c4e9345db93e66ada891a9873a91a43b48bb39c1a14c594ff11ead1e92baa7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "This is despite evidence that effective",
+      "sha256": "7c6e12d2773afda5aa881a28f7681cf4cca3c038573de8f90501134be3c8255b"
+    },
+    "study/67s/sentence/52a538a53ac76cd8c1f9@52a538a53ac76cd8c1f931134ca46463a6f306fa8db8e83603366ce7fe17af7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "Exploration Explore further if decision regarding",
+      "sha256": "50736749f19be9e0730edddc005ed33ad24dfb5a165659e9551cfc22b00c5afb"
+    },
+    "study/67s/row/f8cd9d3f832ab35a2dc5@b656d6e87225707f723ba698593e6b4ed60e43631091adb25a19e3fbe5b6b906": {
+      "source": "guidelines/PMC2914628-Givens-2010-ArchInternMed-survival-comfort-pneumonia-advanced-dementia-fulltext.xml",
+      "locator": "section: COMMENT",
+      "firstSix": "However for these residents providers and",
+      "sha256": "7cf7f82e4b87ec35b742c23d36880cc8e23b7c9df013afb8fc33d8860a85f036"
+    },
+    "study/67s/row/26f5c6b8bbeb36d28be9@83cd82498eff78782da129a735c2546d84c8243bba0eee69d8b7ede208d7ec89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "Early stage or frail 3 frailty",
+      "sha256": "1c266955dd42d95971bdac968db652126df3cb0a54ee4f1558e78e4e6877b9e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Prevent nutritional inadequacy nutritional supplementation appears",
+          "sha256": "c2dd05503b281a69e2e32e67fc1e8fd20e8d7c4550915ee30097b83810d398ae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Offer prehabilitation before surgery",
+          "sha256": "97cd6fa100abf1bb2988421893b4cd3008f1b37fdda84a7fc4844f88edf3ae7e"
+        }
+      ]
+    },
+    "study/67s/sentence/f6b3af62620ecae061f1@f6b3af62620ecae061f12e4adedb0a78136b249c6ad3a3553a68c94b56b5b5c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Most patients were treated with the",
+      "sha256": "c251d104d27fb719fa2aa87d7dee8c303a92d68a74e9a63a057cfeab5df1b954",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Opioids may be tried for nonresponders",
+          "sha256": "cac3d5d61f9e7d643fab8c929e5e9d5250e33de8b3ae017ab00620dbaae1496c"
+        }
+      ]
+    },
+    "study/67s/sentence/b5cef093625ac2b8a4b0@b5cef093625ac2b8a4b094ae3efc3c0933b3dd5cb60093dc04bd8ba911fee6a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Pharmacologic treatment for dyspnea should first",
+      "sha256": "6568c3520fab9f6fbee69f472ee5586fcdaa36fb5b01bf26cf2265dd13816ffc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Treatment may include a β-agonist for",
+          "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c"
+        }
+      ]
+    },
+    "study/67s/sentence/8193612d5d74cdcab092@8193612d5d74cdcab092d60b2137a556bd5462b8345a17e9d3728134499303c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "When in doubt a therapeutic trial",
+      "sha256": "3ed6a1aa7fc0365dde094904d8c21ec51cd4f82fb2243522a346a298c6357adb"
+    },
+    "study/67s/sentence/a1afc4ef57bafe163c48@a1afc4ef57bafe163c488d929d2fb43201e0f1e57a495e04d7ac6f3d20772c25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "In fact feeding tube usage has",
+      "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75"
+    },
+    "question/mcq-3ab95948cc6617916b1b6322/option/2@9d5b2ae76ebaaa89b5c4bd4862207b9c5e323ef5205e8f337caae45f6f8fcf52": {
+      "source": "hams/Hams8e-ch14-Palliative-Care.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "An affir mative answer to the",
+      "sha256": "c0ef965a519118a13406d3f631836ef2c1ac50dedf197b331b789115b0a035cf"
+    },
+    "study/67s/sentence/30979b89a4ecdb259b79@30979b89a4ecdb259b791e3d4819e48e4e1f21182016bb947f82bd5866bfd67b": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "50 While morphine is one of",
+      "sha256": "3685b2c21db7672dc1ce917cf2505901c4bfead52b55c3d9cb3a5e17e2008418",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Hydromorphone a semisynthetic opioid that is",
+          "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+        },
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.7",
+          "firstSix": "Seek specialist advice before prescribing strong",
+          "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
+        }
+      ]
+    },
+    "study/67s/sentence/7db5cac7539e4f47c4b0@7db5cac7539e4f47c4b0b3c4fed4ee43e303c36f215023003f4d3376f4e305d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1047",
+          "firstSix": "This population especially benefits from combined",
+          "sha256": "35fc8edb5e5d130caf0c107b5e67f461806bf5b98fa4beb6adad1c427a620311"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "For patients with difficulty responding to",
+          "sha256": "a987789ff86481f31452c7ebd8a54f5bd91f03fb7bb7d5446923a4c78d075f14"
+        }
+      ]
+    },
+    "study/67s/sentence/4021e24cb099dc18723e@4021e24cb099dc18723e08a8f954e5979d45755036092bab8b9c6385d247ed94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1050",
+      "firstSix": "For example it may take many",
+      "sha256": "7886a2eb5eb6b1ea36c8c8cca4d61d8158a6ab9193e7c8ee8efd52a6a5dc3785",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1050",
+          "firstSix": "For frail older adults whose life",
+          "sha256": "4806ecc07b3cbfcb1399eb51c645ef16630cfab004a31ac05f5cad1f83dabaee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 163",
+          "firstSix": "For healthy older people who have",
+          "sha256": "4274dee985030051127fe522b8218ed844a8e313e53569e2e6f880e3ff05290f"
+        }
+      ]
+    },
+    "study/67s/sentence/85426291ca8a0cba0d71@85426291ca8a0cba0d710a0e8abe16073157d3e8f32839c3f876d0baab45227d": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+    },
+    "study/67s/sentence/07f1fab34153414b39eb@07f1fab34153414b39ebff58d8e7dd34caf54d99051a2fa3438f5dfcbbf46a92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with COPD and hypoxia",
+      "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In a study of nasal cannula",
+          "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+        }
+      ]
+    },
+    "study/67s/row/7456bdf751dc29fa1054@7456bdf751dc29fa10543aae5a6c2f530f121da8a9ad492f396e711fb6a5277b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "It is appropriate for any type",
+      "sha256": "82bed29ff4b6727e6426f88930a9b2cb8e5ff1be5b7695104071a72915c9f5bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice Care Hospice care is a",
+          "sha256": "a0e2e76357bb7a57e6bbdd7c101c17a35f96d6404e68a115ed5a9d0ec55b932f"
+        }
+      ]
+    },
+    "study/67s/row/3836af9be61d7a16ae2c@e53c341be33a6566628ec05d9f02e8c84c49258fa69c806bce4178810ba6c2ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "In addition to palliative care specialists",
+      "sha256": "b60d0b8a21875cf4aa08528d0c379443618d0edabc2c7cc84038760f27f84a88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice also supports family members coping",
+          "sha256": "43c2c6ac596ec9ee37979d1dac721b7a276f51ba5bf7c06fa9a5bb799fc9d44e"
+        }
+      ]
+    },
+    "study/67s/row/1c8be564b37773350a54@fa8e14fb7557ded4e4091283017653cb7d553dcdf92f0cbcaa144eaaa93eab21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "Resting arterial PO2 PaO2 55 mm",
+      "sha256": "b36f3ec91eb91880074a3cfea9cfbc29c88661c475744a2b2ab8468042b30d7c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "PaO2 59 mm Hg or SpO2",
+          "sha256": "572c45bb768323d592b59418877c780498d1f4063791b6cb2d8080944cd06338"
+        }
+      ]
+    },
+    "question/mcq-e7566d2859ab10458ccbf5b7/option/0@c4cbd5bc675b80a72f5b64116b99dc9aae12f705c29a94e06a3c70ce5967a01d": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.7",
+      "firstSix": "Seek specialist advice before prescribing strong",
+      "sha256": "32c2aaee4236d690005631081fc9253412c90c8807477235001e934691f43c10"
+    },
+    "study/67s/sentence/92aa9bf574a3ead707d2@92aa9bf574a3ead707d2eee2dfa6faa9abe71acc4d1008a879d2c8f9532908ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1053",
+      "firstSix": "In adults older than 65 years",
+      "sha256": "febd0acb5d228eb7ecdc65d6fc6e467a1240ab1758a01ca26ce3cca16929714a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1053",
+          "firstSix": "The presence of serious conditions such",
+          "sha256": "45979a3d65da1d8b32437a29080c68e92bad2edb045339f25e0717cee55bedef"
+        }
+      ]
+    },
+    "question/mcq-8c222fa02919192ba288f9f0/option/1@32606ed621c0cfa10091515285bb079eafab53b6e6ea5833c3dec36eb1ac8b2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The majority of feeding tubes in",
+      "sha256": "e4a30e21c3d1df6f18decc4500ca0b22d7607e9e8e6731aa3ae8aee006b70b2e"
+    },
+    "study/67s/sentence/51256d12ea7b15f7b51d@51256d12ea7b15f7b51de782f56059bd574840f72f4a2e79ad9995fee7f30038": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1051",
+      "firstSix": "While prognostication based on clinician judgment",
+      "sha256": "ea9f48cbbe4e049d97fe8adc4328765b5cc88bb5baab31146e6c3d809497f2e4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1051",
+          "firstSix": "Prognostic indices that incorporate age and",
+          "sha256": "b1446b48d5d384137a99ab8a4e6bdd5f94073fd7a03ad092ee5971774653923d"
+        }
+      ]
+    },
+    "study/67s/row/3836af9be61d7a16ae2c@963ba88b50b6ba34fc73f0b204e8fb867cb27062d654e903e543c7fc4be20f38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1045",
+      "firstSix": "In addition to palliative care specialists",
+      "sha256": "b60d0b8a21875cf4aa08528d0c379443618d0edabc2c7cc84038760f27f84a88",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1045",
+          "firstSix": "Hospice also supports family members coping",
+          "sha256": "43c2c6ac596ec9ee37979d1dac721b7a276f51ba5bf7c06fa9a5bb799fc9d44e"
+        }
+      ]
+    },
+    "study/67s/row/2f8c2a4ebf14246c1e18@a0aa963b500cdee0f5f9227be8ec68adcee83db574f48ccbcbbd7711919e518f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Compensate for diminished abilities by modification",
+          "sha256": "36026fb2b0c84babcac9bdc655cc93d833da71dc37b8af7769dad9e94eeae5b7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Attempting rehabilitation of the most frail",
+          "sha256": "c5f6ce32fb6c8fbbbde9c956896d54fbdd05709149c51b79fe316dbc93b92f8d"
+        }
+      ]
+    },
+    "study/67s/row/af965ec99469b7504585@ca35cbd70b06b46fbd186fa1db9efacc1208382f316d98cf4975ec8eb3c1862d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "TABLE 67-2 A CLINICAL MANAGEMENT APPROACH",
+      "sha256": "0c87ebdcbdfb4bb4ba6c6384e12d617515724f0ae131e3804728807079c3185b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1049",
+          "firstSix": "Prevent nutritional inadequacy including vitamin D",
+          "sha256": "c4e9f730330a27e8eb5b02dafa3783a6bb859308105e3ce38268155938ff907e"
+        }
+      ]
+    },
     "study/9s/row/567b29071d5eeb288adc@324f6b8291547019a310609597d0982862275f62cc946ffea7873841dee70ef0": {
       "source": "Hazzard 8e",
       "locator": "p. 140",
@@ -620287,8 +622849,8 @@
       "change": "44e8be767d508260a8c90bc3c2c70e7291883495aab9d128cb7e66569c57f12d"
     },
     "question/mcq-3ab95948cc6617916b1b6322": {
-      "change": "a7d8b35efe687585eb5d6e2e6bde045623faf9dcbb64866a058195a692ee41db",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s67/mcq-3ab95948cc6617916b1b6322",
+      "change": "dd280e281b2ec30ff020e06a5721b34cddd614aa16fbda5ee9f0511a7b280dba"
     },
     "question/mcq-3aba7262732834f847c78921": {
       "issue": "t2-coordinator",
@@ -628943,8 +631505,8 @@
       "change": "c07a6e5dd5d4937fd69a76ed4c415a0259aff5f4e92cf69c8cd24754dc9bd25c"
     },
     "question/mcq-8b2cfa55422f88f802142d29": {
-      "issue": "explanation-contrast",
-      "change": "4610229213d516733e56641defa49a1d021f9a719c85ee8b02a9c114ed0eeb83"
+      "issue": "t16-2712/s67/mcq-8b2cfa55422f88f802142d29",
+      "change": "a9bfc092d2a89546c2da1224d4067eadbb1c48dc526467d0255b5e6bbeaff0ae"
     },
     "question/mcq-8b2e95d188a5ddb36e006c25": {
       "issue": "parked-unchecked-16.12.2026",
@@ -629075,8 +631637,8 @@
       "change": "2ddf86fb6166ecb4cba5bfa7f1a32b93c587b764e1bee00d88e92ff808b67dc1"
     },
     "question/mcq-8c222fa02919192ba288f9f0": {
-      "change": "099db32660b7a85949f4eb40b1d0a47fa79125654b069cb5a4cef3ae75e1c152",
-      "issue": "explanation-contrast"
+      "issue": "t16-2712/s67/mcq-8c222fa02919192ba288f9f0",
+      "change": "916f5cc131ad3ae9bd4e6da1b715bfe5c3bf81f5211d86d39f75a0dc12e77edc"
     },
     "question/mcq-8c27102d094272e10d38f820": {
       "issue": "explanation-contrast",
@@ -635671,8 +638233,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-caa086c8705cdeb3606c5536": {
-      "issue": "official-explanation",
-      "change": "004d326b636c902ee88954dc2e0d12d7cc55b9057c6634692892c47805dcbfc1"
+      "issue": "t16-2712/s67/mcq-caa086c8705cdeb3606c5536",
+      "change": "e2640f5988a9f225be9c3a942caab9a4018e932ee5cfcc7a3030264273009f78"
     },
     "question/mcq-cab17152e55e1a2ecdb3bdb6": {
       "issue": "lost-facts-2612/mcq-cab17152e55e1a2ecdb3bdb6",
@@ -638735,8 +641297,8 @@
       "change": "2e319d699e9c65b300133b0524277e7144855fec1da55bf05298eb3fcee6501e"
     },
     "question/mcq-e7566d2859ab10458ccbf5b7": {
-      "issue": "explanation-contrast",
-      "change": "583a4f2b3ffd911c84e5fa46b3844f8191b153b2c8a9bb4b934140b981cd69cb"
+      "issue": "t16-2712/s67/mcq-e7566d2859ab10458ccbf5b7",
+      "change": "0afc4bbae8237eb92974d5e2a7d38fae8ec6bd57ac16319088a80f8774d4f636"
     },
     "question/mcq-e7593ba5ca512c2f54ca85fe": {
       "change": "6c654b272195a4f980e19aa19d5793ca141bc6d97ec08748dcef25bf6a998874",
@@ -647663,8 +650225,8 @@
       "change": "7be5e003f6edfd98d71f88c3497c3985a9f0bb5b3c2b1a099b9fdc60aaf30b7e"
     },
     "study/67s": {
-      "issue": "lost-facts-2612/67s",
-      "change": "03934f27d27a3a26b5007a07b563824c54b2b80e076fcc7ba83ff1c954168dfd"
+      "issue": "t16-2712/s67/67s",
+      "change": "9829fb30751692d5e5ea1e37095c71029588b1915a34133e04cf7ab3bb7da3f0"
     },
     "study/68s": {
       "issue": "t3-2612/s68/68s",

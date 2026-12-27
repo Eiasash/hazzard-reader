@@ -127097,7 +127097,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Consider a cautious trial of low-dose oral oxycodone for transfer pain persisting despite paracetamol. Her reduced renal function increases the risk of opioid accumulation.**\n\n**A. Add low-dose oral oxycodone.** Paracetamol 1 g every 6 hours already totals 4 g daily. Use an immediate-release opioid for episodic pain, checking comfort, alertness and breathing after doses.\n**B. Add ibuprofen three times daily.** Ibuprofen can cause kidney injury in a patient with severely reduced filtration. The specific avoidance threshold in the geriatric prescribing criteria uses creatinine clearance below 30 mL/min.\n**C. Add duloxetine each morning.** Duloxetine helps chronic musculoskeletal or neuropathic pain over weeks, not the acute pain of a healing fracture.\n**D. Add quetiapine for agitation.** An antipsychotic is reserved for severe distress from psychosis or risk of harm, whereas her distress tracks painful transfers.\n\nTrap: Before treating her cries as agitation with quetiapine, notice when they occur. Pain during movement calls for a stepwise pain assessment and treatment plan.\n\nReference · Hazzard 8e, ch. 67, p. 1048 and ch. 68, pp. 1058, 1060–1062 and 1064. American Geriatrics Society Beers Criteria 2023, Table 6. NICE NG97, recommendations 1.7.3 and 1.8.4–1.8.5.",
+    "explanation": "**Consider a cautious trial of low-dose oral oxycodone for transfer pain persisting despite paracetamol. Her reduced renal function increases the risk of opioid accumulation.**\n\n**A. Add low-dose oral oxycodone.** Paracetamol 1 g every 6 hours already totals 4 g daily. Use an immediate-release opioid for episodic pain, checking comfort, alertness and breathing after doses. With kidneys this weak, ask a specialist before the first dose.\n**B. Add ibuprofen three times daily.** Ibuprofen can cause kidney injury in a patient with severely reduced filtration. The specific avoidance threshold in the geriatric prescribing criteria uses creatinine clearance below 30 mL/min.\n**C. Add duloxetine each morning.** Duloxetine helps chronic musculoskeletal or neuropathic pain over weeks, not the acute pain of a healing fracture.\n**D. Add quetiapine for agitation.** An antipsychotic is reserved for severe distress from psychosis or risk of harm, whereas her distress tracks painful transfers.\n\nTrap: Before treating her cries as agitation with quetiapine, notice when they occur. Pain during movement calls for a stepwise pain assessment and treatment plan.\n\nReference · Hazzard 8e, ch. 67, p. 1048 and ch. 68, pp. 1058, 1060–1062 and 1064. American Geriatrics Society Beers Criteria 2023, Table 6. NICE NG97, recommendations 1.7.3 and 1.8.4–1.8.5. NICE CG140, recommendation 1.1.7.",
     "ref": "Hazzard 8e, Ch. 67, p. 1048 and Hazzard 8e, Ch. 68, pp. 1058 and 1062, AGS Beers Criteria 2023, Table 6, and NICE NG97, Dementia, recommendations 1.8.4 and 1.8.5",
     "images": [],
     "topic": 14,
@@ -127119,7 +127119,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add low-dose oral oxycodone.** Paracetamol 1 g every 6 hours already totals 4 g daily. Use an immediate-release opioid for episodic pain, checking comfort, alertness and breathing after doses."
+          "body": ". Add low-dose oral oxycodone.** Paracetamol 1 g every 6 hours already totals 4 g daily. Use an immediate-release opioid for episodic pain, checking comfort, alertness and breathing after doses. With kidneys this weak, ask a specialist before the first dose."
         }
       ],
       [
@@ -127169,7 +127169,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before treating her cries as agitation with quetiapine, notice when they occur. Pain during movement calls for a stepwise pain assessment and treatment plan.\n\nReference · Hazzard 8e, ch. 67, p. 1048 and ch. 68, pp. 1058, 1060–1062 and 1064. American Geriatrics Society Beers Criteria 2023, Table 6. NICE NG97, recommendations 1.7.3 and 1.8.4–1.8.5."
+        "text": "\nTrap: Before treating her cries as agitation with quetiapine, notice when they occur. Pain during movement calls for a stepwise pain assessment and treatment plan.\n\nReference · Hazzard 8e, ch. 67, p. 1048 and ch. 68, pp. 1058, 1060–1062 and 1064. American Geriatrics Society Beers Criteria 2023, Table 6. NICE NG97, recommendations 1.7.3 and 1.8.4–1.8.5. NICE CG140, recommendation 1.1.7."
       }
     ],
     "content_changed": true
@@ -242297,7 +242297,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**In advanced dementia, tube feeding is associated with new pressure injuries. It does not improve survival or protect against aspiration pneumonia.**\n\n**A. מגבירה את הסיכון להתפתחות פצעי לחץ.** Feeding-tube use in advanced dementia is associated with new pressure ulcers and greater use of pharmacologic and physical restraints, and does not improve pressure-ulcer healing.\n**B. עדיפה על האכלה פומית.** Careful assisted oral feeding is preferred for advanced dementia because a tube has not improved the outcomes families hope for.\n**C. מונעת התפתחות דלקת ריאות מאספירציה.** Aspiration pneumonia still occurs with a tube. The patient can aspirate oral secretions or refluxed gastric contents.\n**D. משפרת איכות חיים ותוחלת חיים.** Neither longer survival nor better quality of life has been established with tube feeding in advanced dementia.\n\nTrap: Better delivery of calories sounds as if it should speed wound healing, but feeding tubes have not improved pressure ulcer healing in advanced dementia.\n\nReference · Hazzard 8e, pp. 430, 451, 970, 1048.",
+    "explanation": "**In advanced dementia, tube feeding is associated with new pressure injuries. It does not improve survival or protect against aspiration pneumonia.**\n\n**A. מגבירה את הסיכון להתפתחות פצעי לחץ.** Feeding-tube use in advanced dementia is associated with new pressure ulcers and greater use of pharmacologic and physical restraints, and does not improve pressure-ulcer healing.\n**B. עדיפה על האכלה פומית.** In advanced dementia careful feeding by hand is preferred, because a tube has improved none of the outcomes that families hope for. A tube would fit a patient whose swallowing can recover, for example after a stroke. It is mostly removed after several months.\n**C. מונעת התפתחות דלקת ריאות מאספירציה.** Aspiration pneumonia still occurs with a tube. The patient can aspirate oral secretions or refluxed gastric contents.\n**D. משפרת איכות חיים ותוחלת חיים.** Neither longer survival nor better quality of life has been established with tube feeding in advanced dementia.\n\nTrap: It is tempting to give the tube because he chokes on his food. In advanced dementia he goes on aspirating with a tube, and more pressure injuries come with it.\n\nReference · Hazzard 8e, pp. 451, 970, 1048.",
     "ref": "Hazzard 8e · p. 1048",
     "images": [],
     "topic": 28,
@@ -242322,7 +242322,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עדיפה על האכלה פומית.** Careful assisted oral feeding is preferred for advanced dementia because a tube has not improved the outcomes families hope for."
+          "body": ". עדיפה על האכלה פומית.** In advanced dementia careful feeding by hand is preferred, because a tube has improved none of the outcomes that families hope for. A tube would fit a patient whose swallowing can recover, for example after a stroke. It is mostly removed after several months."
         }
       ],
       [
@@ -242365,7 +242365,7 @@
         ]
       },
       {
-        "text": "\nTrap: Better delivery of calories sounds as if it should speed wound healing, but feeding tubes have not improved pressure ulcer healing in advanced dementia.\n\nReference · Hazzard 8e, pp. 430, 451, 970, 1048."
+        "text": "\nTrap: It is tempting to give the tube because he chokes on his food. In advanced dementia he goes on aspirating with a tube, and more pressure injuries come with it.\n\nReference · Hazzard 8e, pp. 451, 970, 1048."
       }
     ]
   },
@@ -244541,7 +244541,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**In advanced dementia, antibiotics for aspiration pneumonia have been associated with longer survival without better comfort. Ask which outcome matters most to him.**\n\n**A. טיפול אנטיביוטי משפר הישרדות אך לא נוחות.** Survival benefit was similar across routes, while intravenous treatment in hospital caused the greatest discomfort. Opioids, a fan and paracetamol may help symptoms.\n**B. המטופל מוגדר כנוטה למות אין לתת טיפול אנטיביוטי.** The end-of-life designation alone does not decide treatment. If comfort is the primary goal, he may prefer to avoid burdensome antibiotics.\n**C. יש להפסיק האכלה פומית ולהכניס זונדה למתן אוכל ותרופות.** A feeding tube neither prevents aspiration pneumonia nor prolongs life in advanced dementia. Pneumonia alone is no reason to replace oral feeding with a tube.\n**D. יש להגדיר את המטופל כנוטה למות במצב סופי ולהתחיל סדציה פליאטיבית.** Reserve palliative sedation for severe distress that persists despite appropriate treatment. First address his breathlessness and other symptoms.\n\nTrap: The choice is not automatic just because he is dying. Ask whether the likely benefit of antibiotics matches his goals.\n\nReference · Hazzard 8e, pp. 979, 1048, 1105.",
+    "explanation": "**In advanced dementia, antibiotics for aspiration pneumonia have been associated with longer survival without better comfort. That he is a dying patient is no reason to withhold them.**\n\n**A. טיפול אנטיביוטי משפר הישרדות אך לא נוחות.** Survival benefit was similar across routes, while intravenous treatment in hospital caused the greatest discomfort. Opioids, a fan and paracetamol may help symptoms.\n**B. המטופל מוגדר כנוטה למות אין לתת טיפול אנטיביוטי.** The end-of-life designation alone does not decide treatment. He can no longer decide, and for such a dying patient Israeli law keeps the routine treatment of a new illness.\n**C. יש להפסיק האכלה פומית ולהכניס זונדה למתן אוכל ותרופות.** A feeding tube neither prevents aspiration pneumonia nor prolongs life in advanced dementia. Pneumonia alone is no reason to replace oral feeding with a tube.\n**D. יש להגדיר את המטופל כנוטה למות במצב סופי ולהתחיל סדציה פליאטיבית.** Reserve palliative sedation for severe distress that persists despite appropriate treatment. First address his breathlessness and other symptoms.\n\nTrap: It is tempting to read \"dying patient\" as \"no more treatment\". The law lets you leave out what belongs to his incurable illness, not the treatment of a new one.\n\nKey note: The book lets the goal of comfort decide, but Israeli law differs. The law does not name pneumonia. An Israeli study reads pneumonia in advanced dementia as included (Harpaz, 2024). Only in the final stage (at most two weeks to live) are antibiotics left out, if he suffers significantly and did not want his life prolonged.\n\nReference · Hazzard 8e, pp. 979, 1048, 1105. Israeli Dying Patient Law, 2005, sections 8, 16 and 17. Harpaz 2024, Isr J Health Policy Res.",
     "ref": "Hazzard 8e · p. 1048",
     "images": [],
     "topic": 28,
@@ -244566,7 +244566,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". המטופל מוגדר כנוטה למות אין לתת טיפול אנטיביוטי.** The end-of-life designation alone does not decide treatment. If comfort is the primary goal, he may prefer to avoid burdensome antibiotics."
+          "body": ". המטופל מוגדר כנוטה למות אין לתת טיפול אנטיביוטי.** The end-of-life designation alone does not decide treatment. He can no longer decide, and for such a dying patient Israeli law keeps the routine treatment of a new illness."
         }
       ],
       [
@@ -244586,7 +244586,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In advanced dementia, antibiotics for aspiration pneumonia have been associated with longer survival without better comfort. Ask which outcome matters most to him.**\n"
+        "text": "**In advanced dementia, antibiotics for aspiration pneumonia have been associated with longer survival without better comfort. That he is a dying patient is no reason to withhold them.**\n"
       },
       {
         "options": [
@@ -244609,7 +244609,7 @@
         ]
       },
       {
-        "text": "\nTrap: The choice is not automatic just because he is dying. Ask whether the likely benefit of antibiotics matches his goals.\n\nReference · Hazzard 8e, pp. 979, 1048, 1105."
+        "text": "\nTrap: It is tempting to read \"dying patient\" as \"no more treatment\". The law lets you leave out what belongs to his incurable illness, not the treatment of a new one.\n\nKey note: The book lets the goal of comfort decide, but Israeli law differs. The law does not name pneumonia. An Israeli study reads pneumonia in advanced dementia as included (Harpaz, 2024). Only in the final stage (at most two weeks to live) are antibiotics left out, if he suffers significantly and did not want his life prolonged.\n\nReference · Hazzard 8e, pp. 979, 1048, 1105. Israeli Dying Patient Law, 2005, sections 8, 16 and 17. Harpaz 2024, Isr J Health Policy Res."
       }
     ]
   },
@@ -803030,7 +803030,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A clinician who would not be surprised if the patient died in the next year should consider starting a goals-of-care discussion.**\n\n**A. The next 6 months.** A clinician can begin this discussion earlier than the legal end-of-life threshold.\n**B. The next year.** A negative answer prompts a conversation about priorities rather than certifying a prognosis.\n**C. The next 2 years.** This longer interval is outside the prompt even though discussions can begin at any time.\n**D. The next 5 years.** The question is about near-term mortality rather than a long-range survival estimate.\n\nTrap: The next 6 months is a legal prognosis criterion in Israel for an incurable illness despite treatment.\n\nReference · Hazzard 8e, Ch. 67, p. 1052 and Israeli Dying Patient Act, 2005, section 8(a).",
+    "explanation": "**A clinician who would not be surprised if the patient died in the next year should consider starting a goals-of-care discussion.**\n\n**A. The next 6 months.** Six months is the limit of the Israeli law for a dying patient, not the period of this question. The talk about goals begins earlier.\n**B. The next year.** A negative answer prompts a conversation about priorities rather than certifying a prognosis.\n**C. The next 2 years.** Two years is used for another step: choosing the patients who need written orders on life support. For the talk about goals the question asks about one year.\n**D. The next 5 years.** More than 5 years to live matters for an operation on a narrow carotid artery that makes no symptoms, not for a talk now.\n\nTrap: It is tempting to choose 6 months, because the law on the dying patient uses that limit. The law asks what may be withheld, and this question asks when to begin to talk.\n\nReference · Hazzard 8e, Ch. 67, p. 1052 and Ch. 78, p. 1214. Israeli Dying Patient Act, 2005, section 8(a). Ham's Primary Care Geriatrics 8e, ch. 14.",
     "ref": "Hazzard 8e, Ch. 67, p. 1052; Hazzard 8e, pp. 613, 1214; Israeli Dying Patient Act, 2005, section 8(a)",
     "images": [],
     "topic": 28,
@@ -803049,7 +803049,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The next 6 months.** A clinician can begin this discussion earlier than the legal end-of-life threshold."
+          "body": ". The next 6 months.** Six months is the limit of the Israeli law for a dying patient, not the period of this question. The talk about goals begins earlier."
         }
       ],
       [
@@ -803063,14 +803063,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The next 2 years.** This longer interval is outside the prompt even though discussions can begin at any time."
+          "body": ". The next 2 years.** Two years is used for another step: choosing the patients who need written orders on life support. For the talk about goals the question asks about one year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The next 5 years.** The question is about near-term mortality rather than a long-range survival estimate."
+          "body": ". The next 5 years.** More than 5 years to live matters for an operation on a narrow carotid artery that makes no symptoms, not for a talk now."
         }
       ]
     ],
@@ -803099,7 +803099,7 @@
         ]
       },
       {
-        "text": "\nTrap: The next 6 months is a legal prognosis criterion in Israel for an incurable illness despite treatment.\n\nReference · Hazzard 8e, Ch. 67, p. 1052 and Israeli Dying Patient Act, 2005, section 8(a)."
+        "text": "\nTrap: It is tempting to choose 6 months, because the law on the dying patient uses that limit. The law asks what may be withheld, and this question asks when to begin to talk.\n\nReference · Hazzard 8e, Ch. 67, p. 1052 and Ch. 78, p. 1214. Israeli Dying Patient Act, 2005, section 8(a). Ham's Primary Care Geriatrics 8e, ch. 14."
       }
     ],
     "examForm": "fact"
@@ -820936,7 +820936,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Most feeding tubes in patients with advanced dementia are inserted during an acute hospitalization.**\n\n**A. Nursing homes.** When families understand the prognosis, residents are less likely to undergo burdensome interventions.\n**B. Outpatient clinics.** This is where the team can follow declining intake over months and discuss plans before a crisis.\n**C. Inpatient hospices.** This setting emphasizes comfort and can improve family satisfaction with end-of-life care.\n**D. Acute care hospitals.** An acute admission is the usual occasion for placing a feeding tube in advanced dementia.\n\nTrap: A nursing home resident may be transferred for tube placement. The setting tells you nothing about benefit, and tubes do not prevent aspiration or prolong survival here.\n\nReference · Hazzard 8e, Ch. 67, p. 1048; Hazzard 8e, p. 1094.",
+    "explanation": "**Most feeding tubes in patients with advanced dementia are inserted during an acute hospitalization.**\n\n**A. Nursing homes.** The nursing home is where he lives with the tube, not where it is mostly put in. Residents whose family knows the prognosis get fewer such procedures.\n**B. Outpatient clinics.** The clinic has the time to follow how he eats and to settle the question early. Without that talk the tube comes in hospital, in a crisis.\n**C. Inpatient hospices.** A hospice aims at comfort, and a tube gives none in advanced dementia.\n**D. Acute care hospitals.** An acute admission is the usual occasion for placing a feeding tube in advanced dementia.\n\nTrap: A nursing home resident may be transferred for tube placement. The setting tells you nothing about benefit, and tubes do not prevent aspiration or prolong survival here.\n\nReference · Hazzard 8e, Ch. 67, p. 1048; Hazzard 8e, p. 1094.",
     "ref": "Hazzard 8e, Ch. 67, p. 1048; Hazzard 8e, p. 1094",
     "images": [],
     "topic": 28,
@@ -820955,21 +820955,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nursing homes.** When families understand the prognosis, residents are less likely to undergo burdensome interventions."
+          "body": ". Nursing homes.** The nursing home is where he lives with the tube, not where it is mostly put in. Residents whose family knows the prognosis get fewer such procedures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Outpatient clinics.** This is where the team can follow declining intake over months and discuss plans before a crisis."
+          "body": ". Outpatient clinics.** The clinic has the time to follow how he eats and to settle the question early. Without that talk the tube comes in hospital, in a crisis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inpatient hospices.** This setting emphasizes comfort and can improve family satisfaction with end-of-life care."
+          "body": ". Inpatient hospices.** A hospice aims at comfort, and a tube gives none in advanced dementia."
         }
       ],
       [

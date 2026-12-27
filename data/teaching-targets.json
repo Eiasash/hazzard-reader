@@ -4373,7 +4373,7 @@
     "study-target": [
       "67s",
       "full",
-      "when self report fails score the pain assessment in advanced dementia"
+      "measure his pain with painad"
     ]
   },
   "mcq-e9c9947e6245929787c37f0f": {
@@ -7698,7 +7698,7 @@
     "study-target": [
       "67s",
       "full",
-      "suspected urinary tract infections utis in nursing home advanced dementia"
+      "that alone is no reason for an antibiotic"
     ]
   },
   "mcq-44f98a58fea9fafe083f537b": {
@@ -11659,7 +11659,7 @@
     "study-target": [
       "67s",
       "full",
-      "home modification and caregiver support"
+      "change the home and add help"
     ]
   },
   "mcq-2c9f6e4f0443025595a2c806": {
@@ -11855,7 +11855,7 @@
     "study-target": [
       "67s",
       "full",
-      "clinicians tend to overestimate survival"
+      "doctors say 3 to 5 times more than it turns out"
     ]
   },
   "mcq-33622e2328709e72547c7e01": {
@@ -12142,7 +12142,7 @@
     "study-target": [
       "67s",
       "full",
-      "with most placed during acute hospitalizations"
+      "most tubes are put in during an acute admission"
     ]
   },
   "mcq-911c38c11864dec1faffc555": {
@@ -16391,7 +16391,7 @@
     "study-target": [
       "67s",
       "full",
-      "it supports both patients and families at any stage"
+      "palliative care begins with the diagnosis"
     ]
   },
   "pq-8f8752af9e4dda71": {
@@ -17322,7 +17322,7 @@
     "study-target": [
       "67s",
       "full",
-      "dementia causes progressive disability with physical symptoms comparable to advanced cancer"
+      "not in the burden the physical symptoms are as heavy"
     ]
   },
   "mcq-48a5d49ae2033ae5ac32e7a1": {
@@ -18504,9 +18504,9 @@
   },
   "mcq-caa086c8705cdeb3606c5536": {
     "study-target": [
-      "68s",
+      "67s",
       "full",
-      "a feeding tube does not prolong life"
+      "goes with more pressure injuries"
     ]
   },
   "mcq-372ee0c239b0866b869ae17a": {
@@ -18518,9 +18518,9 @@
   },
   "mcq-8b2cfa55422f88f802142d29": {
     "study-target": [
-      "68s",
+      "67s",
       "full",
-      "go with longer survival not with more comfort"
+      "antibiotics can prolong his life but do not make him more comfortable"
     ]
   },
   "mcq-dd85189b9b4331793e4d5fdc": {
@@ -24079,6 +24079,90 @@
       "9s",
       "full",
       "large frontal lesions both cingulate gyri midbrain"
+    ]
+  },
+  "mcq-4ec2512c26a7775166980a4b": {
+    "study-target": [
+      "67s",
+      "full",
+      "palliative care now can improve his life and lengthen it"
+    ]
+  },
+  "mcq-11f5a319e218a10a4f547462": {
+    "study-target": [
+      "67s",
+      "full",
+      "into the muscle when he cannot swallow"
+    ]
+  },
+  "mcq-9c9604cbc9064e79ada26fe7": {
+    "study-target": [
+      "67s",
+      "full",
+      "if he grimaces each time you turn the hip"
+    ]
+  },
+  "mcq-e7566d2859ab10458ccbf5b7": {
+    "study-target": [
+      "67s",
+      "full",
+      "paracetamol first then a small dose of an opioid"
+    ]
+  },
+  "mcq-183ff6b932f61664945b2564": {
+    "study-target": [
+      "67s",
+      "full",
+      "donepezil brings nausea and diarrhea"
+    ]
+  },
+  "mcq-3ab95948cc6617916b1b6322": {
+    "study-target": [
+      "67s",
+      "full",
+      "would i be surprised if he died in the next year"
+    ]
+  },
+  "mcq-f60675b46fe23330a9170065": {
+    "study-target": [
+      "67s",
+      "full",
+      "he may repeat your words exactly"
+    ]
+  },
+  "mcq-d79e697a99be4c891a2d61d9": {
+    "study-target": [
+      "67s",
+      "full",
+      "he wants resuscitation but never a life on machines"
+    ]
+  },
+  "mcq-b8cb18ee3b16ba3d45ce7e85": {
+    "study-target": [
+      "67s",
+      "full",
+      "change to a continuous infusion under the skin"
+    ]
+  },
+  "mcq-8e03aa83677e26959c3ac715": {
+    "study-target": [
+      "67s",
+      "full",
+      "a drug only when it troubles him"
+    ]
+  },
+  "mcq-dfe37bb79dbb60008ac1ddf5": {
+    "study-target": [
+      "67s",
+      "full",
+      "strength training"
+    ]
+  },
+  "mcq-e445579e30c9966d2042ad19": {
+    "study-target": [
+      "67s",
+      "full",
+      "specialists when the symptoms or the decisions are hard"
     ]
   }
 }
