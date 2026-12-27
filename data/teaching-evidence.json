@@ -623392,6 +623392,102 @@
       "firstSix": "Melena 1 S Pre-Endoscopic Medications PPI",
       "sha256": "13aba45c2f3df2af433725064c9c736255f803fb42cb4165c14cf4d06eb789f6"
     },
+    "study/15s/sentence/5b072c83f65dbe25308e@5b072c83f65dbe25308eb69595f24e802c790886b4a5ce0ba21a00dfe58efea4": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.8",
+      "firstSix": "For people 16 and over who",
+      "sha256": "8a536246f54c79287cf75537975edf8f4608d0f5dbade7b9e26226f539c4d385"
+    },
+    "study/39s/sentence/861456e924fab3392256@861456e924fab33922567d18d17c87e341ea8de7189d7106b543e832ea92a6af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 590",
+      "firstSix": "Other relevant contributing mechanisms include a",
+      "sha256": "6baceeb70578191a232bac9178a3dbac05f77091e5d6fe7805364bc3210bb898"
+    },
+    "study/85s/sentence/023952e40df2ae82b2c2@023952e40df2ae82b2c284dbb55221faa09cfa17d8b4a683812c14fddbb7cb2e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2534",
+      "firstSix": "Malabsorption of vitamin D and calcium",
+      "sha256": "773c220a3876750683bdbfb3e14adc3989403566eaa16a614bd0a382c29e52c6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2534",
+          "firstSix": "The high incidence of these abnormalities",
+          "sha256": "957a06c8f600ffcd721be81d797f012eddfd739868e54cfdb663ebaca61bd83f"
+        }
+      ]
+    },
+    "study/85s/sentence/5aa6b6bfb0dad283f5b7@5aa6b6bfb0dad283f5b7829498f6e3cd8bcebd53c0234b279f86bf7deeb01360": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "Early dumping takes place 15 30",
+      "sha256": "2528716a26c702327ad7d83d7180a3f42fb1e765ebb2de8fc805ea0976e7f4a1"
+    },
+    "study/85s/sentence/76430a1c2cfbc2f6c468@76430a1c2cfbc2f6c468d53f6e47379f4aa9313236ab4de39fa90fe5113f6ef8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "The late phase of dumping typically",
+      "sha256": "f880c24e1778ac1cf1d7aabb73f2430f9b0c166ca559c44ce0a32aa3e5fb7976",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2533",
+          "firstSix": "This component of dumping is thought",
+          "sha256": "f2aaedce80ae816134fa405ea4c00663c74681d38065c2fbcd18c5872730aae3"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2533",
+          "firstSix": "Vasomotor symptoms light-headedness diaphoresis palpitations tachycardia",
+          "sha256": "6eaabcf79d42aa743bca81afde5264abc766f9ec59a195181f1e24202fe40cd8"
+        }
+      ]
+    },
+    "study/85s/sentence/b67403b507626115ce83@b67403b507626115ce8399330d54e52af5443eb3994ee6e447612eea3b505f2f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2534",
+      "firstSix": "Iron-deficiency anemia may be a consequence",
+      "sha256": "7f158197e9a60bed9c8b12b9d61dd070e2af64ec8a54d062583ce1d449f1bf52",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2534",
+          "firstSix": "Decreased serum vitamin B12 levels can",
+          "sha256": "d03cdbacede2ad570c4d45de882774f6bd6e2f581d26f3ee7839686394d8ad30"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2534",
+          "firstSix": "Folate deficiency with concomitant anemia can",
+          "sha256": "2dfc71bbf20f3f588d6e68cee0bc566c9c80e04da3f4a7a72db148462b34368c"
+        }
+      ]
+    },
+    "study/85s/sentence/cb5669349e45bf749eb5@cb5669349e45bf749eb51cae9fb4c47772a116a9864373035c2515593574d85e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Consequently bleeding may be particularly severe",
+      "sha256": "b291b98157545b64d5cdde0791024ff03f674c7a898b837a4a79ddf9d3e88720"
+    },
+    "study/85s/sentence/ce6f0a3e04961719c32a@ce6f0a3e04961719c32a0271478e77600f7a330101efb6d6f0d4c6649420bc77": {
+      "source": "Harrison 22e",
+      "locator": "p. 2534",
+      "firstSix": "Gastric Adenocarcinoma The incidence of adenocarcinoma",
+      "sha256": "e30342e85aa93f5c5d31f6989c55f73bec2de509afc063b0d3ff2f03de85a13c"
+    },
+    "study/85s/sentence/cf67c2c8c688cad2f800@cf67c2c8c688cad2f8005d79a1c5cc3e9b7d9ef3aa005d4ec512bdd1ffc722d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Pathophysiology Pathophysiologic changes in esophageal function",
+      "sha256": "4915822e7679aa96cdfb01427b1c5477dba9876978766f51190f99475b56863f"
+    },
+    "study/85s/sentence/ea1207124250424cdb2d@ea1207124250424cdb2da5472d33adc8ed669c53f6042384f47401ff2370ca4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Indeed the rates of admission for",
+      "sha256": "f2add4e98019fde5edbb67888bf29605684fd41c44f262273b2b9965ff0c9166"
+    },
     "study/104s/sentence/240bf6679260c434f49c@240bf6679260c434f49cd063ce73b992ebd719177685529a35d2bbef0c3d9e33": {
       "source": "Hazzard 8e",
       "locator": "p. 1671",
@@ -675369,7 +675465,7 @@
       "change": "908721de4acf9ae9e80d85569233345378e53dd8776beb618f40b87ccad11f40"
     },
     "study/108s": {
-      "issue": "back2-2712/e/108s",
+      "issue": "back2-2712/l/108s",
       "change": "913cbb44de42926b3f5f83fa382095d10f0d6720d252c6235c47888f46ff3d32"
     },
     "study/10s": {
@@ -675653,7 +675749,7 @@
       "change": "296b313b3fe01207daa4d43c5c78bed109159e8aa2f2a2bc129203fc14249528"
     },
     "study/74s": {
-      "issue": "back2-2712/e/74s",
+      "issue": "back2-2712/l/74s",
       "change": "26c9717062d637f39d2654ee39053b91c7f6db563c920762865ddbd37fa819dc"
     },
     "study/75s": {
@@ -675701,7 +675797,7 @@
       "change": "22bb59192978341cc54f9d783042eb544c83a448f4491421b46a27ec310c8422"
     },
     "study/85s": {
-      "issue": "back2-2712/e/85s",
+      "issue": "back2-2712/l/85s",
       "change": "e7bca718724d6e426cb3d66cbb6e78f699b553135683592af48d135d80b1aaef"
     },
     "study/86s": {
