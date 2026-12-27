@@ -291267,18 +291267,6 @@
       "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
       "sha256": "83c3d2943b8f558aca64159fc225b07a47959e399ecd2e63b8fa40d10945c7ac"
     },
-    "study/105s/row/2840e096cd70bdc6d4c0@df3f1be33db4718d9aa4fe6160016d96069b5bf46c454c0ac358911b9140b936": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1687",
-      "firstSix": "Patients with PSI greater than or",
-      "sha256": "b3a6a5081fdba03f4d799c5baf4a5c0163df69463ac0449d0a63d4a2ae6563c8"
-    },
-    "study/105s/row/2840e096cd70bdc6d4c0@e0badc0bb4c7b544045a35da8b529ecee26b4ddf20b776c00c02f00fdab1e651": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1686",
-      "firstSix": "There are other independent and dynamic",
-      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
-    },
     "study/105s/row/2e07ecf3fe6de35a5f4d@2e07ecf3fe6de35a5f4d3a341afc586bf720ee84f7eb5f990f4a7f7ab73c47bb": {
       "source": "Hazzard 8e",
       "locator": "p. 1680",
@@ -291467,12 +291455,6 @@
       "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
       "sha256": "83c3d2943b8f558aca64159fc225b07a47959e399ecd2e63b8fa40d10945c7ac"
     },
-    "study/105s/row/4a8ad2b1894a1c6e045d@4a8ad2b1894a1c6e045d8cfe7db8ab529426ac331015f9e9c3cf0a697ee679ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1689",
-      "firstSix": "Cefepime IV 2 g/8 h 30",
-      "sha256": "4b8e954bf2ed008c4bf45b6a28aed63edbfde7d2e39f6f97bcbd7b52afa69af9"
-    },
     "study/105s/row/4f1084663449f3edfc68@42ed2c0b8670ef268dfca40bf3efeab985327ba20faa2c9c481be2666775ebaf": {
       "source": "Harrison 22e",
       "locator": "p. 1029",
@@ -291574,18 +291556,6 @@
           "sha256": "b0d3499428336295a8d4d64db2e6cba37c16d0630507163bb6f6683efb856b30"
         }
       ]
-    },
-    "study/105s/row/52e1387b321785cb6149@758e3bdcb9cfb1820d596a5c7572ef49d1c931aa15cde3a06e9cb15b4b42b161": {
-      "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
-      "locator": "p. 1687",
-      "sha256": "6af9964c5fc23b6f731d5157c4e29cbfd976ecca5429efe091924cd2175f2dc9",
-      "source": "Hazzard 8e"
-    },
-    "study/105s/row/52e1387b321785cb6149@da6169d61858dffc392cca19ec98e18b0dbd12e15151d603ec12d42c2b30aecb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1687",
-      "firstSix": "7 points very high risk for",
-      "sha256": "7a2feb9146e45efaa1145457fcf0c8b743eb339b3f6897ca77153f5a8558bb8e"
     },
     "study/105s/row/54dec66260866006649d@54dec66260866006649daa0666dcfcb2d6304f7ed09e39288a5b0cfd9d0f6640": {
       "source": "Hazzard 8e",
@@ -291794,24 +291764,6 @@
       "locator": "section: Recommendations",
       "firstSix": "We endorse the empiric treatment recommendations",
       "sha256": "53ab35c46a4fc88dadb8f2308d9fd084f5bc46381c9820e8a1d87f20969c98db"
-    },
-    "study/105s/row/787532f3cd544eb5bbba@5b617bd418594a6381008289b968057ceabe361cc07ceb2a2e767cf6e1ffb09c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1686",
-      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
-      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
-    },
-    "study/105s/row/787532f3cd544eb5bbba@7218635eae6f6965c18ffc3383246c6ccea20eabc758d7b8458dc482082070ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1686",
-      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
-      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
-    },
-    "study/105s/row/787532f3cd544eb5bbba@d4dfea38afca5c9354dafadf715e7ddd5d724f65081561d8e674bd1c48582b74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1686",
-      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
-      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
     },
     "study/105s/row/79fc8fac5405e34a235e@79fc8fac5405e34a235ec8f9d62d8eeaf95cea34e8177051ba510963268011c1": {
       "source": "Hazzard 8e",
@@ -292137,12 +292089,6 @@
         }
       ]
     },
-    "study/105s/row/9656d00dee14e1f34cb3@9656d00dee14e1f34cb36cc2986a611e9d1e9ff266db7fd06c3ce71a5904d939": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
-      "sha256": "83c3d2943b8f558aca64159fc225b07a47959e399ecd2e63b8fa40d10945c7ac"
-    },
     "study/105s/row/96b254e916ab599b7d6c@96b254e916ab599b7d6c63b4563682bfdd0ecc00425add25b2758500c58fd9fe": {
       "source": "Hazzard 8e",
       "locator": "p. 1680",
@@ -292286,26 +292232,6 @@
       "locator": "PDF p. 5",
       "firstSix": "Recommendation 1 For adult outpatients with",
       "sha256": "8ad8e002633ed77d5daf9d35e09f1972e7bf3b3a7944f3fc0b00b4db03af48e4"
-    },
-    "study/105s/row/b0fea5b71a6b267cb32a@26e8e1638b98ffec190ee224f07f794eb4eed97102cfbed0ee41d7f851b18cbf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1694",
-      "firstSix": "Isoniazid causes hepatotoxicity in up to",
-      "sha256": "271d3556aede8acd122ace7cb5416edef01c8d27fe0859d673e6dddbfdca1662"
-    },
-    "study/105s/row/b0fea5b71a6b267cb32a@3723844273a5f5dcb3eb6e1042fbdc98ccb577a4d47c84d241ae6fba91e56c5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1696",
-      "firstSix": "In general hepatitis attributed to antituberculous",
-      "sha256": "5b254068b8964d07cd75a82d91fb3b952457c13bc009e7d7a189238af4bcddd4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1696",
-          "firstSix": "Among the first-line antituberculous drugs hepatotoxicity",
-          "sha256": "69f7df7b598481fc412c264dc3045a7e485c6e08ecb5085c857465e1b71a5d10"
-        }
-      ]
     },
     "study/105s/row/b5475bbb932ced545482@02d7804f5ef880683a1358c34d3217c7c8ae3b3402ff19def71b9615ae9de74d": {
       "source": "Hazzard 8e",
@@ -292457,12 +292383,6 @@
       "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
       "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
     },
-    "study/105s/row/d54c7fdc442d7a263444@d54c7fdc442d7a263444e7e071f87bf835bb855d73721252181d67c58109c18e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1689",
-      "firstSix": "Levofloxacin IV/PO 500 mg/12 24 h",
-      "sha256": "9172bea0b3c4ea468dd3a7d0d48770c6aaae84f85ff786e88b0acf75658db403"
-    },
     "study/105s/row/d788969ef756c977898c@6063d24d77bbee9cc44406152d3ce7c8278427d26da4b41f695f1d69f840b53d": {
       "source": "Hazzard 8e",
       "locator": "p. 1690",
@@ -292568,12 +292488,6 @@
       "locator": "p. 1687",
       "firstSix": "The criteria that should be met",
       "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612"
-    },
-    "study/105s/row/e8f61f07ef9b6baf7cf7@e8f61f07ef9b6baf7cf7a62cc4a10f3f0b31dd52d62fe1c647e671d91d546af4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1689",
-      "firstSix": "Meropenem IV 1 g/8 h 30",
-      "sha256": "102bab9f63cb3450a31fe3733e62bdf4363514030ffa2f58d020e31e71833b68"
     },
     "study/105s/row/e904c108836c39c69502@e904c108836c39c695024af32a58af445ecb90dcba63bbd4255a73a2b9df1491": {
       "source": "Hazzard 8e",
@@ -295080,12 +294994,6 @@
       "locator": "p. 1689",
       "firstSix": "Ertapenem IV/IM 1 g/24 h 30",
       "sha256": "c959d628858c533722b246cc64de057151cf70989faf88b0657166b01a00c335"
-    },
-    "study/105s/sentence/de500b30ac68c87f5177@de500b30ac68c87f5177139e708bc412314d622a16903a1c708bb20a0da6549a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1682",
-      "firstSix": "Thus when there are at least",
-      "sha256": "5edfd4a3a87c081b9ec9ce241a77d56f51b41d8aeed7ef7f356c6c3e01a16faa"
     },
     "study/105s/sentence/df4a2b3e282b067c5f72@df4a2b3e282b067c5f7266f37f60af373a9852866ffde4902b7c9739a39cffa2": {
       "source": "Hazzard 8e",
@@ -320317,18 +320225,6 @@
         }
       ]
     },
-    "study/43s/row/6379098a8e27acec9041@bc0dd612d654efbf934d272508bca59f9b08284686dbfa0c4369db26b909ff7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Each test is graded from 0",
-      "sha256": "155161f28c4713d1895c50984d78e180d9290ee07f9d9aacd082b9d1ae04b34c"
-    },
-    "study/43s/row/6379098a8e27acec9041@f345ae6fdea33f78d19b5a4f3f1ba2143529472c1fe86d2c45dd056cfb113112": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "The Short Physical Performance Battery The",
-      "sha256": "5fcf529fdfe343fa5f87aef7bab0403cdb649f76ee853e0fd088a594ff30a93e"
-    },
     "study/43s/row/659c46ba902596bcf825@afc24ad01f18c24500e7890c067f8ec1b7d1ff59ba1c9d8eea8442842ffd8641": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -320666,18 +320562,6 @@
       "locator": "PDF p. 7",
       "firstSix": "The Short Physical Performance Battery encompasses",
       "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
-    },
-    "study/43s/row/c83791f1715c61886168@bc0e5cdbd9c316c319b23ef41715dc94dec35b506b1c8a1be6948de2b720d356": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Around 37 to 56 of all",
-      "sha256": "b9821af08734a8d165aacf4ddbd74d854cdb2a5d210d0761225bb65f44c75cc9"
-    },
-    "study/43s/row/c83791f1715c61886168@db0e4d27e9d3a396eda2ac93971d51feb9114aadfb9e19ffca84404ec2b52c59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Falls are the leading cause of",
-      "sha256": "8f7c0ab066bd0b95dc99f949c37388ed8a976f0db3a15d0995a86bd1f9d1f180"
     },
     "study/43s/row/cfbc7a2fc889652a52d0@cfbc7a2fc889652a52d025fff0a1d4010c8f0b9d22b7f8d18934b900ff1ca42a": {
       "source": "Hazzard 8e",
@@ -322424,24 +322308,6 @@
       "locator": "p. 659",
       "firstSix": "Benzodiazepines do decrease the time to",
       "sha256": "33200af93fc62615cb5a1dad78c0fa4b8632d65d8c2bfdb725914bb41e793bc8"
-    },
-    "study/44s/row/c5128a7658083f889f02@17d02f9b21bb1d3c7315749ce772df1c01f58314f7c841f618165a84e7c426f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 644",
-      "firstSix": "SLEEP-DISORDERED BREATHING Definition Sleep-disordered breathing SDB",
-      "sha256": "e296963b3a7a10c4285af50bb5e3f8318e897cc5fe40042981b0d75eac444558"
-    },
-    "study/44s/row/c5128a7658083f889f02@93ad395ab7dc07a4298edad4667b1e9b39b695fa0211bfe64074bc53b118225e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "SDB can be diagnosed when the",
-      "sha256": "2d687b15504e93790efc10349c519f8e6946d586d67fcc65f004e8df252efbb9"
-    },
-    "study/44s/row/c5128a7658083f889f02@d4a58962c41d9d25ddbb0e9a37cde18c94618ae628df759d21cb5b3229c34c60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "An AHI greater than 30 is",
-      "sha256": "9371a0f3dbee83dcd98b0b58d04c3b0ea63dce1c729f797f3258e8e36e8beef8"
     },
     "study/44s/sentence/0051ec7efc8a0db6e2c4@0051ec7efc8a0db6e2c49de5281bb7925e9bfe1d50714a44cf6ab9866e97dffa": {
       "source": "Hazzard 8e",
@@ -378503,50 +378369,6 @@
         }
       ]
     },
-    "study/81s/row/4e468b223c5765bbf272@15c903c396b0b0e739e9f9fd483b881ef265332f771d4527760a109c6545b19b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Current guidelines suggest lung transplantation referral",
-      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
-    },
-    "study/81s/row/4e468b223c5765bbf272@1b8019f472c0d5861d1c5620888d6d43b325ca16522beab458bc61807273a518": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Current guidelines suggest lung transplantation referral",
-      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
-    },
-    "study/81s/row/4e468b223c5765bbf272@1ec01405a6f00d5faab4b06ecb41cfa8a8eeeeec73535cb31d3d47fe44c39c65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Although older than age 65 is",
-      "sha256": "96432e3ad409c579385af077d9c1f88e057c6fa888ff56ed3d46116e790923b1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1259",
-          "firstSix": "absolute contraindication to lung transplantation recent",
-          "sha256": "6a6c446575a8a19ff30689c32742d909fe2842dca4fc83a2c5903969486208ea"
-        }
-      ]
-    },
-    "study/81s/row/4e468b223c5765bbf272@915fb6f6eb2f6d7d7bb5fe96a74e8360d0562454c7fd670c0d48ef20483fb982": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Current guidelines suggest lung transplantation referral",
-      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
-    },
-    "study/81s/row/4e468b223c5765bbf272@d59d15e532c5a91d0d65b57200c596e6bc314097d390a90da26fc2fa99df82a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Current guidelines suggest lung transplantation referral",
-      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
-    },
-    "study/81s/row/4e468b223c5765bbf272@fcdc4216bc4dbbebad28ab050c162db8c7663191db8b2dd9ed3421b46c5a82ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Since median survival following lung transplantation",
-      "sha256": "1408c7ebdc6769f8e32d4b9ea4160f34d2e925339790edb8177e4cd929df5c6c"
-    },
     "study/81s/row/4f623ff810cad3b0b6ad@cd1357c4110968db163b7bb21772481bcdc088b995596f5e30da4ff5ce2f19c8": {
       "source": "guidelines/NICE-NG202-COPD-OSAHS-overlap-syndrome-recommendations.html",
       "locator": "section: 3.5.2",
@@ -378634,36 +378456,6 @@
       "locator": "p. 1256",
       "firstSix": "PaO2 59 mm Hg or SpO2",
       "sha256": "572c45bb768323d592b59418877c780498d1f4063791b6cb2d8080944cd06338"
-    },
-    "study/81s/row/56ba2e951fbd1f407338@2db776aecb206d01f461dce8e8d39a50917bba4ef2363b6ef9e0784bcf14a322": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Those whose FEV1 or diffusing capacity",
-      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
-    },
-    "study/81s/row/56ba2e951fbd1f407338@7b9f237bdb0c04b101c929f0cc0d633850bd8643c92dbe9137e7e9b5a71197c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Those whose FEV1 or diffusing capacity",
-      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
-    },
-    "study/81s/row/56ba2e951fbd1f407338@8b2cec0bfe9b4632baed44753fcd292a93388d7de45c1f7ac9c6eccdb879f4c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Ideal candidates for surgical LVRS are",
-      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
-    },
-    "study/81s/row/56ba2e951fbd1f407338@a31aa25916fbcaa81659d96f6dfaca54fcad7a7bdca9da40845f796229bd15ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Ideal candidates for surgical LVRS are",
-      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
-    },
-    "study/81s/row/56ba2e951fbd1f407338@af552f30a90f2f890a07f81f5ae88ae74eb4e3ad7330ac183f6824772a60c9e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1258",
-      "firstSix": "Ideal candidates for surgical LVRS are",
-      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
     },
     "study/81s/row/582b47591cc3630461eb@582b47591cc3630461ebdaefe4a452d6350a482c2a426690d44865a83a0ccb47": {
       "source": "Hazzard 8e",
@@ -379393,30 +379185,6 @@
         }
       ]
     },
-    "study/81s/row/e37a5321b4b694c73aad@183e658d6d2f3ff83c2c67cac7966f803b871e32c428f94b51a3dd9d595b0c2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1255",
-      "firstSix": "DPIs require a sufficient PIF of",
-      "sha256": "2a260437403291bff9084e07132187728ce50341f721ce8320898e5f28d6f213"
-    },
-    "study/81s/row/e37a5321b4b694c73aad@2e704a758297a8b04e86632d3ef4196e4f3363d7da1294f6012170adb1fa209b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1255",
-      "firstSix": "When performed correctly SMIs can achieve",
-      "sha256": "8019597365969848538eae2fffe9e9bfc1a350e8c10c01ff47be3008a253c03b"
-    },
-    "study/81s/row/e37a5321b4b694c73aad@3184cdb37db16e46d991e43e0bba5717b4f0e64f691fb87baee7d8cd2c4dbf47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1255",
-      "firstSix": "While DPIs result in higher drug",
-      "sha256": "1902e31833d760ca849387aa32f0696581feba8f31684184211cdaa3385f1b9f"
-    },
-    "study/81s/row/e37a5321b4b694c73aad@68e80edce392aed14fe6600f3cc9537c275d028e0d951e4809bfd38ba2929ffb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1255",
-      "firstSix": "In contrast SMI require a gentle",
-      "sha256": "f7126b0ffc833a722ac4b74a94c1f190b229350633b52b6d3450da21e1a3b653"
-    },
     "study/81s/row/e8ae2974468cb85512d9@031037b282bb43ead89e65b1145b859ce7eacaafca9c4067cbeeda314e8b0a9b": {
       "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
       "locator": "PDF p. 107",
@@ -379518,24 +379286,6 @@
           "sha256": "391bb5e987401a37a2adbb60a8757c78377c84d2a9282e02243879f578b4b2bf"
         }
       ]
-    },
-    "study/81s/row/fa55a34911a8a2cb61f3@12bb009d096038a17f3781c66264b12ddaaaa565072e306046f1240a3abe445b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1244",
-      "firstSix": "Yields a COPD prevalence rate of",
-      "sha256": "6825b05241e1eea407fc8728316ab73abf55109997c579692415d868507300b5"
-    },
-    "study/81s/row/fa55a34911a8a2cb61f3@66c7c1120426d68c1cd6064946407be9abd7017519e894008f485322076ac893": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1244",
-      "firstSix": "Yields a COPD prevalence rate of",
-      "sha256": "d9131e8dd807551c17f0da3802fce176333b919e68e4213b651d2fb4d69d9027"
-    },
-    "study/81s/row/fa55a34911a8a2cb61f3@8534a4786ed11e9abe93a3e4b80fd71e8cd72749a69ee7214c9a6f47556ddcb2": {
-      "source": "Harrison 22e",
-      "locator": "p. 2255",
-      "firstSix": "TABLE 303-1 Comparison of GOLD and",
-      "sha256": "28dc45933f2be7d690c9c77ef148704272f319b62145a388f23e50718b833409"
     },
     "study/81s/row/fa97b8c6b795d08c4efe@4f1a57087b19f2a371e9b71b4c2eaa9f43ca86f7f150c60222ab3163ef43780f": {
       "source": "Hazzard 8e",
@@ -388285,30 +388035,6 @@
         }
       ]
     },
-    "study/87s/row/2589baca2cbce7ff0a9e@08993953ef6c9e51e7c79b65b8b69c800c005801f93c3ac11f24d81044ed6258": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1367",
-      "firstSix": "Push far enough approximately 1 inch",
-      "sha256": "3b45631ac6720f6066e5709bb97cba786f8651bf22a81e8e13511040a8fd72e9"
-    },
-    "study/87s/row/2589baca2cbce7ff0a9e@81d184a7326fa20c2716c53f599dd1e6be1682e8af69a85d8941329866df28e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "Tap water enema 500 mL per",
-      "sha256": "0d24718febeefe6793b14920f2bba906b494277b4b7aeb7a1201d261983f48e1"
-    },
-    "study/87s/row/2589baca2cbce7ff0a9e@a0aa6b927cdffa38c6ac6000f73fd3c3304d9b51e9b54dc9c8352c57db3845e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "The onset of action of suppositories",
-      "sha256": "5b3053ce5d9600d85c913c1dd2a9fd7c222c6f8b93a3af7234bc72f194083001"
-    },
-    "study/87s/row/2589baca2cbce7ff0a9e@d3375917ee21a06a02fbdc13f67c8c5a146dd1fe9269c1452ccbc646d5f02c61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "Soapsuds enema 1500 mL per rectum",
-      "sha256": "ae95a55fcbdc8c7be6f1f30d04f97ff248b160de914c5a69c90ce843add8f539"
-    },
     "study/87s/row/258a29bf817380c03044@f463e58b523e70ab8669edd3d35f56282202bf2f1983cf43aa8fb69013675975": {
       "source": "Hazzard 8e",
       "locator": "p. 1359",
@@ -388435,32 +388161,6 @@
       "firstSix": "In cases where toilet access is",
       "sha256": "91d864c06dffc044bd6192282d75e936015f27c490ae09e63e4905d6d4c5c2f9"
     },
-    "study/87s/row/3e283f6103bc92bc610d@4184d322d073b835135f21407a1f2f8eca41b085cf0f1eaed45fc3ca003a46a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Furthermore magnesium levels should be monitored",
-      "sha256": "eb405fd6efe79a4619664fd7a4e93b06eb20171bdceb33381a80523594edaf02"
-    },
-    "study/87s/row/3e283f6103bc92bc610d@4dbab7eb5c4e33d894c0f358a84877824375ee9ab4b490319412998376b6832f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Long-term use of magnesium hydroxide is",
-      "sha256": "ab4e93090c3a5ef11897ef77d321d9b7165cbe1d2809d5a7c60ce1ee63744e3a"
-    },
-    "study/87s/row/3e283f6103bc92bc610d@e9132631cad5120832145c0b703e1030631d24c01830e52f6a707ad952d0f71c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "incontinence 1 3 Fluid osmotically drawn",
-      "sha256": "a25cdd65abd2a26cfc1d82fbd034f431d4c8ae3c8f44560e225cabf40af9b818",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1374",
-          "firstSix": "magnesia 15 30 mL once daily",
-          "sha256": "bb0470535027fd2fd2edbb8d3ad2647230a46a87aebf3c14098a262166b0135f"
-        }
-      ]
-    },
     "study/87s/row/40307878627645b631a7@0804510eeece267f765087a510c4b1e2fa49430ad27997fab898ab77c9fd9d05": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
@@ -388494,38 +388194,6 @@
       "locator": "section: Introduction",
       "firstSix": "Physiologic testing may demonstrate one or",
       "sha256": "d5c09b155db73a870b99f1b731e7bb774fdbb713bb2994254a0f41384e43dcae"
-    },
-    "study/87s/row/40cccee00063983db671@74f57d1bba0a46eba20d0fb34d04694fa939adef97d8e22bac3e843c3e282a70": {
-      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
-      "locator": "section: warnings",
-      "firstSix": "Warnings Dosage warning Using more than",
-      "sha256": "3044b476a8c12d9b49610fc00ed33a9c356ee4b0767e1ed2f964cb9db78238ab"
-    },
-    "study/87s/row/40cccee00063983db671@7bf7fc1e07b14baef66b6aaee41a6ebea41b4b0e55fc5f40a61c69ad7eb4eb8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Regular use of phosphate enemas should",
-      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
-    },
-    "study/87s/row/40cccee00063983db671@9b7b7a69466109546a3435dd54f0f09be2132e551c430d3fe8be7f129f164d45": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "Fleet 1 unit per rectum Accumulated",
-      "sha256": "e3726a5b395769ba81956919d4d458056bfee459a27098a0007997567624ea93"
-    },
-    "study/87s/row/40cccee00063983db671@9e699bf4a805c0e34696e38cd7bcfc71c05542db3ee9d32abbafd9a4f358c4f4": {
-      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
-      "locator": "section: purpose",
-      "firstSix": "Active ingredients in each 118 mL",
-      "sha256": "a82a7868c3297ca3276bafd4a7973a975a832213fca2238ed9ffd103ac9ce717",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1374",
-          "firstSix": "Mechanical trauma 5 15 min Evacuation",
-          "sha256": "506dd5167f0c5828070d8d1102fc188a926fc7ff73dc81fb92b9d0d9e21a92d5"
-        }
-      ]
     },
     "study/87s/row/4290231709f1d30eb7f5@04602a87a109b64ccf05b9aaffd78e006c20355de716bc36c080e7894d39c936": {
       "source": "Hazzard 8e",
@@ -388769,24 +388437,6 @@
       "firstSix": "TABLE 84-14 CONTRAINDICATIONS TO USE OF",
       "sha256": "df923f813631e59a3a49e168024b404031a0c4c630f35b5d8724b2751f290384"
     },
-    "study/87s/row/6206f029735dbac0cd1b@222e8b8e7ca2d6a5ee1eac8c72aa88f992e076c13547c438d247ac3d7217029d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1372",
-      "firstSix": "Level 1 evidence supports the use",
-      "sha256": "48df7bd5bb8ce5b30139726167b18243a64acdb9cadd943ceda72c9c7a35eb20"
-    },
-    "study/87s/row/6206f029735dbac0cd1b@bd755e6f2261a9e168b3f33eef74f2f85b68b43e6f7250e970bf107a9e95dcfa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1372",
-      "firstSix": "Level 2 evidence supports the use",
-      "sha256": "98c0e443def10b06fed787db945710a25596466b55c122466327435f24598b5a"
-    },
-    "study/87s/row/6206f029735dbac0cd1b@c31c265afa9dee80ec6260fd7540f3dadb0a9e93e7567c5209d0b0fcd1e842dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1372",
-      "firstSix": "Availability of published evidence is poor",
-      "sha256": "1687948df7479fe5b9c17ccf453eb918622a372eaeb76857bd034e0c0ef6e25b"
-    },
     "study/87s/row/6332bea2def61975adda@1da1cf1c62e2104391194fc4a07eae8e90a72fc413943071a44a3b65572dfdd5": {
       "source": "Hazzard 8e",
       "locator": "p. 1378",
@@ -388886,24 +388536,6 @@
       "locator": "p. 1359",
       "firstSix": "Intravenous iron does not cause constipation",
       "sha256": "dda237748cbfc8c31b7b8a3cfd71f4f4baa330f25a16617019e651a732d3ab8c"
-    },
-    "study/87s/row/6ad5fba508ba50247903@096024f88b78950148756f59d9e0a1c5fea8d890c1626ad874c23fd8512278db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "trauma 6 8 Stool softened and",
-      "sha256": "aed0b516c750df583f0048ebccf86d51d29adced60a2d04b5e8fc6e33a79dade"
-    },
-    "study/87s/row/6ad5fba508ba50247903@4989066f6c06c0a00ee80cfda2f3168bdec45e35882424d7b9517e178dfd549c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "Mechanical trauma 5 15 min Evacuation",
-      "sha256": "506dd5167f0c5828070d8d1102fc188a926fc7ff73dc81fb92b9d0d9e21a92d5"
-    },
-    "study/87s/row/6ad5fba508ba50247903@c0e5c0859fc4f8db44615343910118d2cbc5605fcfe954cfa75cf842230ce871": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Tap water enemas are the safest",
-      "sha256": "d228cf7ccf389d1382571b50d06460fb3193e82c94af08bf13a27a28b14a5333"
     },
     "study/87s/row/6f5850856f1bc30b267d@0da8584e7edfae63d704317d94fbcf2e2148f53d916b55669b44ac561c062e0f": {
       "source": "Hazzard 8e",
@@ -537020,20 +536652,6 @@
       "firstSix": "The suggestion that dopaminergic agents should",
       "sha256": "64ab5ce0a28f7d3b775fa631deb32096da9f2ce74be6efdb69d01b16d5d37370"
     },
-    "study/44s/row/7745587f6dee53f253a4@0e3c51aaa279e85fe066886bfea05c80ca028ed8e910be6429714cdb55307c55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "Other common causes of CSA include",
-      "sha256": "189a9ee037022a0c27458f55f499e88027b7b9b7551ba348a89472948f40abfa",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 646",
-          "firstSix": "Most likely this is due to",
-          "sha256": "5914b45f778f7891fb8a8e0032abf6e3ea0b9674877cab00f97f766889c4a0c0"
-        }
-      ]
-    },
     "study/44s/sentence/0e123d4b1957675f575d@0e123d4b1957675f575d438daddf16ea38af8776638bab708514e6130bcde153": {
       "source": "Hazzard 8e",
       "locator": "p. 657",
@@ -537447,26 +537065,6 @@
       "locator": "p. 649",
       "firstSix": "Another consideration is that older patients",
       "sha256": "b87dd71313585034976e1497fd125631dafcd723bd9eac942afec2f17ae8eef2"
-    },
-    "study/44s/row/7745587f6dee53f253a4@58af8816a6f5c453cd48dca7c5c0954eb511ef74eabd1c90acea0a67446617e8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2278",
-      "firstSix": "Risk Factors and Prevalence The major",
-      "sha256": "30da03c5cb74c90eafd4d4c8492772062004afb019a144c943ec6a061175836b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2278",
-          "firstSix": "Additional risk factors include mandibular retrognathia",
-          "sha256": "0ad880d413bba7187f92b98cf455626dce53b2f6662dfaeeb4084443abe123b6"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 645",
-          "firstSix": "Heart failure is the most commonly",
-          "sha256": "981d1c32fa0febc7399465818fa6703e7a51e93a59461df78206a632eb4ad788"
-        }
-      ]
     },
     "study/44s/sentence/f10ef70105570cea97d9@f10ef70105570cea97d9d4deb7da963b58216570e6c8d04c5f260248067facf7": {
       "source": "Hazzard 8e",
@@ -537981,26 +537579,6 @@
           "locator": "section: METHODS",
           "firstSix": "We randomly assigned 1325 patients with",
           "sha256": "6b58a2cd0b6a1f725820847e01b0c8d9b5bdcb14cdea9a09b6b2c107dadd6ff5"
-        }
-      ]
-    },
-    "study/44s/row/46d25802e32615fb1cd0@46d25802e32615fb1cd0aa6d17d0cdaff83c47bebc85236b51253dd3e4f427a2": {
-      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
-      "locator": "section: Adults with RLS:",
-      "firstSix": "In adults with RLS the AASM",
-      "sha256": "f764be90f2417402a1179f46007860bac975ddc6c2b5cc2e94219b2cf9fb8ea4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "Benzodiazepines have a long history of",
-          "sha256": "73debf100abddf8738ef658b08cba65f45a15242bc21a69be09e21eca595da67"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 653",
-          "firstSix": "Lyrica 600 1200 mg 100 1800",
-          "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1"
         }
       ]
     },
@@ -539293,12 +538871,6 @@
           "sha256": "61124acab44b81b157e54c73a55b736048129a1ddcddd4ce14962d76ec685222"
         }
       ]
-    },
-    "study/44s/sentence/608ae8c5ee272f8673eb@608ae8c5ee272f8673eb5492f7c0b1ec5ee2c9071ca9f6843a80a6b889576dba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 660",
-      "firstSix": "Zolpidem 5 5 1.5 4.5 3",
-      "sha256": "69348dd42b9b26d1c59996626a3a7616ff476e92120814be64f0b7b1c36d7ec7"
     },
     "question/mcq-4c92bbd3cca86626e195a256/option/3@eb3084122e689ce5a910618c39db82cadf5429b3d0bacdf29c3a8162ca0b51e8": {
       "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
@@ -624451,6 +624023,2198 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/105s/row/0ea40d4ab67469ef11c7@26e8e1638b98ffec190ee224f07f794eb4eed97102cfbed0ee41d7f851b18cbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1694",
+      "firstSix": "Isoniazid causes hepatotoxicity in up to",
+      "sha256": "271d3556aede8acd122ace7cb5416edef01c8d27fe0859d673e6dddbfdca1662"
+    },
+    "study/105s/row/0ea40d4ab67469ef11c7@326f488900cf9da492a6c53a49c24bbbeda9bf242f6b9bce923ff03b01caf999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1694",
+      "firstSix": "Isoniazid causes hepatotoxicity in up to",
+      "sha256": "271d3556aede8acd122ace7cb5416edef01c8d27fe0859d673e6dddbfdca1662"
+    },
+    "study/105s/row/0ea40d4ab67469ef11c7@3723844273a5f5dcb3eb6e1042fbdc98ccb577a4d47c84d241ae6fba91e56c5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1696",
+      "firstSix": "In general hepatitis attributed to antituberculous",
+      "sha256": "5b254068b8964d07cd75a82d91fb3b952457c13bc009e7d7a189238af4bcddd4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1696",
+          "firstSix": "Among the first-line antituberculous drugs hepatotoxicity",
+          "sha256": "69f7df7b598481fc412c264dc3045a7e485c6e08ecb5085c857465e1b71a5d10"
+        }
+      ]
+    },
+    "study/105s/row/1fe1d58e726f4ea2ccf0@1fe1d58e726f4ea2ccf0eacf27e5b50229a2a6389e5c2a6fc6482db1a5968059": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
+      "sha256": "8daf936398862672f527e6b338cf18e5aaaed597386f8a6c0ea9fd34fdcaf81e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1683",
+          "firstSix": "TABLE 105-3 CLINICAL AND EPIDEMIOLOGIC CONDITIONS",
+          "sha256": "83c3d2943b8f558aca64159fc225b07a47959e399ecd2e63b8fa40d10945c7ac"
+        }
+      ]
+    },
+    "study/105s/row/239ec5b9cb6b6b882194@061e9379e8a7d3022a03a9361d436d4792e8d632f11cd06302118b897cb645c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/239ec5b9cb6b6b882194@378f8355764badee954c8c36586c6342d31578d0fcd6e1f8ee552a9f54c14a07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/239ec5b9cb6b6b882194@596e8516134283697fe6a6119e4a5b8103940c2806ecd0877ac3554156a87363": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/239ec5b9cb6b6b882194@5b617bd418594a6381008289b968057ceabe361cc07ceb2a2e767cf6e1ffb09c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/239ec5b9cb6b6b882194@7218635eae6f6965c18ffc3383246c6ccea20eabc758d7b8458dc482082070ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/239ec5b9cb6b6b882194@d4dfea38afca5c9354dafadf715e7ddd5d724f65081561d8e674bd1c48582b74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/2d5fa413247721531dba@a67bd490267fd643f4360955328bc2c4e31a0d69e927cee59b133fe70316b1e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/6cd4f5ba05a5f48ac337@6cd4f5ba05a5f48ac33765b62026eba7a2e0e02210cceb41a91b2ced2eeec3cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/7e20c7c723f303bc7fbc@7e20c7c723f303bc7fbc1d28d789f5b5d6a720a509ad888a29f84dd6de244c38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Amoxicillin/clavulanate IV 2 g/6 8 h",
+      "sha256": "64a285c80a612a28cdbc94a3e848b1f62df9e15bb52bc85c53a77ab6fa677172"
+    },
+    "study/105s/row/8a5cbab8fe28d90e253d@8a5cbab8fe28d90e253ded281fd93bd8a9ed7c702082aa4b68c6765ea83e1e50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Tobramycin IV 4 7 mg/kg/24 h",
+      "sha256": "caded8daf8cffb86e2b78d6b9fd096a965117b6bed0d71c7d5b4f6bab6ffa06a"
+    },
+    "study/105s/row/8ef92c49b9de9d63e397@8ef92c49b9de9d63e39745035afcbe13c29e0675942ed67026afc59a555f84f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Ciprofloxacin IV 400 mg/12 h 30",
+      "sha256": "69affb20ab0e323dcb4f957072abc75a751de12f1d562cdc286131fdad8c5836",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1689",
+          "firstSix": "Ciprofloxacin PO 500 mg/12 h 30",
+          "sha256": "c201063fb7651f9c2c660452b30b45797fa2f0a3729b6ed76741d81e41384f50"
+        }
+      ]
+    },
+    "study/105s/row/9ba0b4f3c5f121bb7795@9ba0b4f3c5f121bb7795ee43be6567eda406163767044b9650846a9737877783": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Cefepime IV 2 g/8 h 30",
+      "sha256": "4b8e954bf2ed008c4bf45b6a28aed63edbfde7d2e39f6f97bcbd7b52afa69af9"
+    },
+    "study/105s/row/9ce1121922c2943386dd@9ce1121922c2943386ddca015660ebacf61cb0585f64082b1a83ee28c791e90d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/a1697087cf8a7ce74afa@2932bab32c28645a008d3e25463917c00f61972bb5078890b48a38e98f94095a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "0 2 points low risk for",
+      "sha256": "b13ffb1bf26d540a8f3c9941d6f35e0af8a47e3c1c3e5b1a4d1c78bd858de7a5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "3 4 points moderate risk for",
+          "sha256": "b891790b1194485d9cde6865bedab3c647bfc2545ff565909a923d54326d15e3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "5 6 points high risk for",
+          "sha256": "39a73f2b0cec5340fe674f63ac695d387891db06735c771f0d3dab5fa5df0df5"
+        }
+      ]
+    },
+    "study/105s/row/a1697087cf8a7ce74afa@758e3bdcb9cfb1820d596a5c7572ef49d1c931aa15cde3a06e9cb15b4b42b161": {
+      "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
+      "locator": "p. 1687",
+      "sha256": "6af9964c5fc23b6f731d5157c4e29cbfd976ecca5429efe091924cd2175f2dc9",
+      "source": "Hazzard 8e"
+    },
+    "study/105s/row/a1697087cf8a7ce74afa@da6169d61858dffc392cca19ec98e18b0dbd12e15151d603ec12d42c2b30aecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "7 points very high risk for",
+      "sha256": "7a2feb9146e45efaa1145457fcf0c8b743eb339b3f6897ca77153f5a8558bb8e"
+    },
+    "study/105s/row/b848ab313edeb3fb6d25@b848ab313edeb3fb6d259fc2328407219e39283d27cb517d0709f186e0c2949e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Amoxicillin/clavulanate PO 2/0.125 g/12 h 30",
+      "sha256": "e64e5bd9159ca265a377a99272c8d0b0efdcd8ceb0d4a5a91cdd62bfd610661e"
+    },
+    "study/105s/row/c9ee5dcdc7ed84e26c75@ab5a0c1c88ab42426f45f59f4a33a890f32e12044692a58f03cc035c5d962657": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "There are other independent and dynamic",
+      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
+    },
+    "study/105s/row/c9ee5dcdc7ed84e26c75@df3f1be33db4718d9aa4fe6160016d96069b5bf46c454c0ac358911b9140b936": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "Patients with PSI greater than or",
+      "sha256": "b3a6a5081fdba03f4d799c5baf4a5c0163df69463ac0449d0a63d4a2ae6563c8"
+    },
+    "study/105s/row/c9ee5dcdc7ed84e26c75@e0badc0bb4c7b544045a35da8b529ecee26b4ddf20b776c00c02f00fdab1e651": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "There are other independent and dynamic",
+      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
+    },
+    "study/105s/row/c9ee5dcdc7ed84e26c75@e623907142fd8f76479750f5db83d1b9888f3c75353ef2fbea994a7430d5538e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "There are other independent and dynamic",
+      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
+    },
+    "study/105s/row/db495a49747aec73afdd@db495a49747aec73afdd9385bb7f191bf1c1e2e7f9e8707dae4f48f22db9410a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/row/e3cf2e1b57e2f1aa451d@e3cf2e1b57e2f1aa451d646126e76605b3c63515cb9a46f91b0319bdd91c6855": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Levofloxacin IV/PO 500 mg/12 24 h",
+      "sha256": "9172bea0b3c4ea468dd3a7d0d48770c6aaae84f85ff786e88b0acf75658db403"
+    },
+    "study/105s/row/e48a9161dcd5bac631ff@e48a9161dcd5bac631ff586d9aa77f698012c4190f16b6294c883d3b46192df2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Meropenem IV 1 g/8 h 30",
+      "sha256": "102bab9f63cb3450a31fe3733e62bdf4363514030ffa2f58d020e31e71833b68"
+    },
+    "study/105s/row/f6532b53616cfb49f44e@f6532b53616cfb49f44e85f60ec0cd06b4402d440f28bde50591780e64d541a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/sentence/1227996f192c39d89303@1227996f192c39d89303dc99fa7fc05778f5bd27a93d9a1afb012675973789cd": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: Frailty in Emergency Department Patients",
+      "firstSix": "Two or more risk factors or",
+      "sha256": "d43be11897e810fd88b8c14ed0aa628b5be0b6287c14b04f6221dd30fa3d6774",
+      "also": [
+        {
+          "source": "guidelines/McGill-CanSMART-2022-ISAR-Manual-v2-Identification-of-Seniors-At-Risk.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Positive test is 2 or more",
+          "sha256": "0d9109dae0f7ac00ed9886f5c3c68a3a0b4e7478f07186f3d57c0d28c7d89be1"
+        }
+      ]
+    },
+    "study/105s/sentence/20aaa7215291983f657f@20aaa7215291983f657f295e7b248e4d588e9cf634d9d5a73447e094570e7625": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1692",
+      "firstSix": "The rupture of a large tuberculous",
+      "sha256": "0807713b3b182fb1908c5cace776b5b0fbc075b26456d7a01b7b5836b022f4a0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1692",
+          "firstSix": "In the prechemotherapy era tuberculous empyema",
+          "sha256": "4275fa15f7c452c5de244cb13f09e550ab9dfa1c0d0e777eb2e54e16baef64f9"
+        }
+      ]
+    },
+    "study/105s/sentence/21887b6ffa46827c9afa@21887b6ffa46827c9afa3e38d4d686fe23820ee88cb54377cbbc6f20afa406db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1681",
+      "firstSix": "overall the most common agent is",
+      "sha256": "fda719c2f21890de3e9eb01992a1a3c6b4fb04119f5a9cc311946275b20d95ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1681",
+          "firstSix": "In a smaller percentage of cases",
+          "sha256": "b6cde36f928603bb7aecf8886ed8580c47896db711b72a25a289d87e415d852a"
+        }
+      ]
+    },
+    "study/105s/sentence/21e5e43a90bbb7c21c1e@21e5e43a90bbb7c21c1e04f0f16526ca591f6632c456e67c7167969e74fd9705": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1680",
+      "firstSix": "The mean length of stay in",
+      "sha256": "946582ebb9cdf45924a77c02b520a71044bb539e63bd5cd14175bfd7e5a3a2c4"
+    },
+    "study/105s/sentence/22190719651f5f5f42d1@22190719651f5f5f42d1c8e54872c3b64dda98eb00effa2faa8e922d36c24171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/sentence/323da686fda2ad123fca@323da686fda2ad123fcadf2858a6515ecf2be35eecdaabdc61ed0741bef90284": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1692",
+      "firstSix": "Infectious foci can leave fibronodular scars",
+      "sha256": "69f59ca424fce173098a142b180069d07dc9b76c441b18ab9c203334b07efc02"
+    },
+    "study/105s/sentence/326f488900cf9da492a6@326f488900cf9da492a6c53a49c24bbbeda9bf242f6b9bce923ff03b01caf999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1694",
+      "firstSix": "Isoniazid causes hepatotoxicity in up to",
+      "sha256": "271d3556aede8acd122ace7cb5416edef01c8d27fe0859d673e6dddbfdca1662"
+    },
+    "study/105s/sentence/378f8355764badee954c@378f8355764badee954c8c36586c6342d31578d0fcd6e1f8ee552a9f54c14a07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-5 PROGNOSTIC SCALES SEVERITY OF",
+      "sha256": "1fc864112470ae2440b3c7d31a8999ca0e95d08ccc752cf99a8861479c7c43e3"
+    },
+    "study/105s/sentence/433a0be2f3a91dc21995@433a0be2f3a91dc2199527e3d0016f643dfedb4b74070a2b4dea9db5a945b8ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "Smear tests for M tuberculosis are",
+      "sha256": "689c95473730238dc1a781f114432920bd244055c84874df445b1ea018526d9a"
+    },
+    "study/105s/sentence/47aa8a5d9bc08f4a91f0@47aa8a5d9bc08f4a91f00e3c66a6abde28fd5c0c5ed23427e235cf4bc12bfe1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "In the United States miliary TB",
+      "sha256": "0e4996e98b7d0c77254e23e21643789261204af625dc34ac19b2015602bf5899"
+    },
+    "study/105s/sentence/482498f7852213a952b9@482498f7852213a952b9b386ad3250cc0d0dbfd2d894999030f92c148e98c619": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1680",
+      "firstSix": "Between 10 and 20 of hospitalized",
+      "sha256": "372740378f4278c8631d2eb280b76d554fcb1558f25817536ca3b7e7441e3df0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1680",
+          "firstSix": "The 30-day readmission rate is approximately",
+          "sha256": "92187af084c2bd58c067968dc70a9313e10152464e0be299f3925d0cb9960c1e"
+        }
+      ]
+    },
+    "study/105s/sentence/5c54da2e9a5b893f6c30@5c54da2e9a5b893f6c309f85dbed7e86983c67a185c8a86747dd502be5094084": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/65b33a961f784bcdd12e@65b33a961f784bcdd12e62ebb3f74f25604d1a288da42ff761c5d3debe419a52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1692",
+      "firstSix": "A Ghon focus with lymph node",
+      "sha256": "4108ed7ae773b73a32dc2d9e9f7f2a016332c30ca828c5d0073533a1e3597706",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1692",
+          "firstSix": "Infectious foci can leave fibronodular scars",
+          "sha256": "69f59ca424fce173098a142b180069d07dc9b76c441b18ab9c203334b07efc02"
+        }
+      ]
+    },
+    "study/105s/sentence/66194371ca23ac8b98fe@66194371ca23ac8b98fe0ceec53e04b4ca19283a85b72d124fac8b4071f1095e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/782f57a657286776beca@782f57a657286776becabac374cc9693c3858a0161a4c32bc9d103906276a407": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1694",
+      "firstSix": "The drugs should be administered on",
+      "sha256": "cca194544fafc02269b04a7d81a20833825e01b8f079fa4f9798a76f4600d7f1"
+    },
+    "study/105s/sentence/788d6c88e14324e64753@788d6c88e14324e64753cbf32e1553976d22e4a1e427fb73a040d3ebead66c8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/7c37bf2bebf2b9bcaf11@7c37bf2bebf2b9bcaf110a0cd7ed8184ddde33a1e45895b66a82fe74a20858c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "0 2 points low risk for",
+      "sha256": "b13ffb1bf26d540a8f3c9941d6f35e0af8a47e3c1c3e5b1a4d1c78bd858de7a5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "3 4 points moderate risk for",
+          "sha256": "b891790b1194485d9cde6865bedab3c647bfc2545ff565909a923d54326d15e3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "5 6 points high risk for",
+          "sha256": "39a73f2b0cec5340fe674f63ac695d387891db06735c771f0d3dab5fa5df0df5"
+        }
+      ]
+    },
+    "study/105s/sentence/8d5756d4903371bc2936@8d5756d4903371bc2936d52737e2833a91e9d9278b32bc3e2bad3d51e4822dc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1692",
+      "firstSix": "Infectious foci can leave fibronodular scars",
+      "sha256": "69f59ca424fce173098a142b180069d07dc9b76c441b18ab9c203334b07efc02"
+    },
+    "study/105s/sentence/9f6809c0093bb6ebb439@9f6809c0093bb6ebb43990d3f8e98d3784f04649ce48c3a67487999d1a60b97a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/a4b194ff18fbf38a8a6b@a4b194ff18fbf38a8a6b5dda2b25241a63e49ec96021d61157f9484651ebb354": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "There are other independent and dynamic",
+      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
+    },
+    "study/105s/sentence/ac299cf687ca1342d49f@1c79690af4ba91485207ead193bbe5207ba6baa18b89a2f51679dd56cba0af1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1687",
+          "firstSix": "b 50 years PaO2 70 mm",
+          "sha256": "fd1baa862b65119e0db93d53eb6b73946c2ae2bb0dd7c9eed6333f8a65c301da"
+        }
+      ]
+    },
+    "study/105s/sentence/b6995ba380c0cf55bb1c@b6995ba380c0cf55bb1c287005a681ef419cf52d8734cfb4566ec50af8639b09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1682",
+      "firstSix": "Shorr et al proposed a scale",
+      "sha256": "8f7cc55f7d8377e0a455e3edf8bc74f5c614e763fcbadf49bdaa3d8ccb3f23b8"
+    },
+    "study/105s/sentence/bcfec1faaca796224b5a@bcfec1faaca796224b5adb028c25315c053f87f160a189d3ea4fe929f304f293": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/c697caae1e36f6230ac0@c697caae1e36f6230ac06ef099845b24794d85d4b75d0d7aaa6e523ea8676c01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1682",
+      "firstSix": "Another study found that patients with",
+      "sha256": "d9d056b235842933a982ae66b6154f985fad2a0c826386aef28b2c2a3d46a46e",
+      "also": [
+        {
+          "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "This index has 10 items feeding",
+          "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1682",
+          "firstSix": "Thus when there are at least",
+          "sha256": "5edfd4a3a87c081b9ec9ce241a77d56f51b41d8aeed7ef7f356c6c3e01a16faa"
+        }
+      ]
+    },
+    "study/105s/sentence/ceda3440ba086e2b08f6@ceda3440ba086e2b08f6ef48c7879176c8110aa0f04dd6bc6158bc4887ab4125": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/d325bcc977886fd0836d@d325bcc977886fd0836d139cbf83718be376b8325104845c64ee66a42e9a3776": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Ceftriaxone IV 1 2 g/12 24",
+      "sha256": "6859652339063d8bf94ef9cf765a9dc384a62d95396cf87a03875d7535d6de97"
+    },
+    "study/105s/sentence/d9ebad4158055cd2bd98@d9ebad4158055cd2bd983953b1ce1e45494a6c3aba874470e43201cdaf36c908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/dc7d09844a9687c22cb9@dc7d09844a9687c22cb9fbfd11c278b622068da7c36f19aec26145a9d40887b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-6 PROGNOSTIC SCALES SMART-COP S",
+      "sha256": "40cb829089d7face3b66d6c6390be2ed2935aa32080c72d1410bf984939b1c9f"
+    },
+    "study/105s/sentence/dccc8fc6b9a42d0323ba@dccc8fc6b9a42d0323ba51e67fa45f343b1fd871a2833c88408344dbb2fd7840": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1694",
+      "firstSix": "The drugs should be administered on",
+      "sha256": "cca194544fafc02269b04a7d81a20833825e01b8f079fa4f9798a76f4600d7f1"
+    },
+    "study/105s/sentence/f65c57847eb45f09de9b@f65c57847eb45f09de9b86acf67758edbeb638c7caa1ef962e6b0a624f64c018": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "There are other independent and dynamic",
+      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
+    },
+    "study/43s/row/935c8c82b59f9eb3f329@5cc91de705d54d91ae002065f4725b11b1a8980fb654e0eab35d09d13b01e300": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The Short Physical Performance Battery SPPB",
+      "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d"
+    },
+    "study/43s/row/935c8c82b59f9eb3f329@8e6034930088521dc141cd68560d421cdee7a64414e450bb320264bcd8dc06ef": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "study/43s/row/935c8c82b59f9eb3f329@bc0dd612d654efbf934d272508bca59f9b08284686dbfa0c4369db26b909ff7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Each test is graded from 0",
+      "sha256": "155161f28c4713d1895c50984d78e180d9290ee07f9d9aacd082b9d1ae04b34c"
+    },
+    "study/43s/row/935c8c82b59f9eb3f329@f345ae6fdea33f78d19b5a4f3f1ba2143529472c1fe86d2c45dd056cfb113112": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Short Physical Performance Battery The",
+      "sha256": "5fcf529fdfe343fa5f87aef7bab0403cdb649f76ee853e0fd088a594ff30a93e"
+    },
+    "study/43s/row/95188f837e7feea566cf@530c32b5e78f04f50fbcd9c199ed52c99b6030cd94b3b3ceefc37024566f16e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Around 37 to 56 of all",
+      "sha256": "b9821af08734a8d165aacf4ddbd74d854cdb2a5d210d0761225bb65f44c75cc9"
+    },
+    "study/43s/row/95188f837e7feea566cf@bc0e5cdbd9c316c319b23ef41715dc94dec35b506b1c8a1be6948de2b720d356": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Around 37 to 56 of all",
+      "sha256": "b9821af08734a8d165aacf4ddbd74d854cdb2a5d210d0761225bb65f44c75cc9"
+    },
+    "study/43s/row/95188f837e7feea566cf@db0e4d27e9d3a396eda2ac93971d51feb9114aadfb9e19ffca84404ec2b52c59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Falls are the leading cause of",
+      "sha256": "8f7c0ab066bd0b95dc99f949c37388ed8a976f0db3a15d0995a86bd1f9d1f180"
+    },
+    "study/43s/sentence/047f3d644a6d2c9f512d@047f3d644a6d2c9f512d7b939f4541f33131524099bd5fd7dd1825b230972f0e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Functional Independence Measure FIM FIM is",
+      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/43s/sentence/11ad309cc9d7d01e0500@11ad309cc9d7d01e0500a5ad380829f189b4b5884688f6954f03b9b2b711079d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/sentence/130c76872c072b8e646c@130c76872c072b8e646cfba2f09d36b5742f90bcb9a11662c4db48dc28ac15d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "In addition frail older adults taking",
+      "sha256": "0de99b3a9928747fa74046da5f2ce92bc80a880cda0caaf58bc47ad816bfb060"
+    },
+    "study/43s/sentence/16c75ee2406b51a61f9b@16c75ee2406b51a61f9b08dcfddf74512ec35b98ea883ea2ef5c4a0bacac93d1": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/43s/sentence/1e58b576fd7e51ba7471@1e58b576fd7e51ba74714583e6c22ab6d5c57a98867876212227b65151dacb9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The Short Physical Performance Battery SPPB",
+      "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d"
+    },
+    "study/43s/sentence/2792b32c2d0d529e20e1@2792b32c2d0d529e20e10213fa33a5d6b7409ae3f9ce801e3715c1a248543f9d": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "The Short Physical Performance Battery The",
+          "sha256": "5fcf529fdfe343fa5f87aef7bab0403cdb649f76ee853e0fd088a594ff30a93e"
+        }
+      ]
+    },
+    "study/43s/sentence/2cbc9fb130e3080adbc2@2cbc9fb130e3080adbc2a85b35b77f19bbeabda353da1cda5934d7ff9b59ae40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The evidence for exercise programs in",
+      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62"
+    },
+    "study/43s/sentence/3324a9c4da4e24cf9b75@3324a9c4da4e24cf9b7554279f198ece1595283748f4d0d387379af3a9328c95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/sentence/4737c58faf287eb375b8@4737c58faf287eb375b8ded66951120ec0601b865f147df02231322e2e7a61f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "4AT 2-min instrument for general practice",
+      "sha256": "70ff8e0f3941649db1b4894147c7a5a6cc129a6aa9e092ea59ccee370bcc356b"
+    },
+    "study/43s/sentence/7cf4fccba0d8906a9606@7cf4fccba0d8906a9606ab07411ad8c9ecaf06c9a1e1850f5df94ebb405c4ede": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "There is strong evidence that long-term",
+      "sha256": "e6d5c1f5a12b890c4be8c9c96f981a2ace53dc103cc88f26559e93be03086407"
+    },
+    "study/43s/sentence/8c26b7260dc47069087d@8c26b7260dc47069087d7de99df0f68957facea6304b2c37354677cbdf3cd62e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Falls are the leading cause of",
+      "sha256": "8f7c0ab066bd0b95dc99f949c37388ed8a976f0db3a15d0995a86bd1f9d1f180",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 633",
+          "firstSix": "Furthermore falls constitute a key predisposing",
+          "sha256": "5c2f353f914f4835f1bfe7b497016b1437759afe624f46458e8404cb53439825"
+        }
+      ]
+    },
+    "study/43s/sentence/8c58578c975567567877@8c58578c9755675678770888d8fe53574589530e749f1787b2c9dbe7bec72f1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "EPIDEMIOLOGY OF FALLS AND FALL RELATED",
+      "sha256": "e06a11c89caffe15e11206208a4bf72b69365533aae3acf4ad4e3ec798fef792"
+    },
+    "study/43s/sentence/93b03149999dc883bf0a@93b03149999dc883bf0aa15d0cb0c5b45ccbb2d5614567cc7384a20032349108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Environmental Factors It has been estimated",
+      "sha256": "76b668a4f787cdedac66f3ba5319a2da042191df6b75bc30411cc8500a04bed9"
+    },
+    "study/43s/sentence/9828e4d52b1f766c5fc0@9828e4d52b1f766c5fc0e62d1adfc5e2c4e1d8f79977bd3f0708e25c24122ff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Around 37 to 56 of all",
+      "sha256": "b9821af08734a8d165aacf4ddbd74d854cdb2a5d210d0761225bb65f44c75cc9"
+    },
+    "study/43s/sentence/9efb05f0c8fb5365cc32@9efb05f0c8fb5365cc32bae388c64ccd47244ea7e0583f355e6da9e074e49a70": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "III 3 PROCEDURES FOR SCORING THE",
+      "sha256": "3605c027357791adc60cf097428676d48596f2a4c496f0374ed3494692ca1e92",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "A score of one 1 indicates",
+          "sha256": "957ef6865701534b5b0b96bc2fe88dc3733cddb473b61779d409a718d50f109b"
+        }
+      ]
+    },
+    "study/43s/sentence/aa7a61b06e3cc2a7dab7@aa7a61b06e3cc2a7dab7d695fcd9c9675f60d7927d0a0a216c520d0143814dae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "In defining BMD criteria for osteoporosis",
+      "sha256": "b2ea49a997e86bd2495b57ee02ea1dcf05b3628bc767a2547f33ee4b61ef6554"
+    },
+    "study/43s/sentence/bde1205ab11f6f4fbc94@bde1205ab11f6f4fbc94d5aab4cbb04dfdbea4fe74ad839abbdc79d2b13c57fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
+    },
+    "study/43s/sentence/d7e3f6f69fd083ed799e@d7e3f6f69fd083ed799e3e7a2ef653cfc0fe86f32404e63c3d6b9599dc71ec61": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "study/43s/sentence/e3e84e16ae249fc3f819@e3e84e16ae249fc3f819411f05cfcbd2be7c4b992c3ca4452052918bd63d039e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Environmental Factors It has been estimated",
+      "sha256": "76b668a4f787cdedac66f3ba5319a2da042191df6b75bc30411cc8500a04bed9"
+    },
+    "study/43s/sentence/e819bb81774cf237a675@e819bb81774cf237a67576a442a1b4324020f57735385c6103b40ade65bac316": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "Older adults tend to walk with",
+      "sha256": "1def68a4f181888460a9bc1de33748582db2407cf68a3f392059471075d097b2"
+    },
+    "study/43s/sentence/ff2e52c2df55810b422d@ff2e52c2df55810b422d89b780274eb096f5e9dd3e84e0cc429cc88ca8252c03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Falls also occur frequently when people",
+      "sha256": "bb352967e8c31cbc515ba1175db8eed07a0caa2042eb4ad9fb4cb1c02ee4c36e"
+    },
+    "study/44s/row/4c7a53fbe9a1a975f076@2f7e6a4564a92f72614d1f79b28b9533e2fb8b56c4482f9e4ef5a09aeb12865d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 653",
+      "firstSix": "Restoril 0.25 2 mg 15 30",
+      "sha256": "8987cfc10d4ce815e13a4a4189eb6b8df09119f581a83d3cf7dafea04d99b5a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Lyrica 600 1200 mg 100 1800",
+          "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1"
+        }
+      ]
+    },
+    "study/44s/row/4c7a53fbe9a1a975f076@46d25802e32615fb1cd0aa6d17d0cdaff83c47bebc85236b51253dd3e4f427a2": {
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
+      "locator": "section: Adults with RLS:",
+      "firstSix": "In adults with RLS the AASM",
+      "sha256": "f764be90f2417402a1179f46007860bac975ddc6c2b5cc2e94219b2cf9fb8ea4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Benzodiazepines have a long history of",
+          "sha256": "73debf100abddf8738ef658b08cba65f45a15242bc21a69be09e21eca595da67"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Lyrica 600 1200 mg 100 1800",
+          "sha256": "3ae1d9bd65e9bdb10c07b6283cf78e5becfdc95f17b1dc8f53f42288d6f83ef1"
+        }
+      ]
+    },
+    "study/44s/row/8a7d7f231135ecf87d92@8a7d7f231135ecf87d9211210ba985d2d91fe97cfa969fe1523f0e2805f8c2ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "Other components of CBT-I may include",
+      "sha256": "5e3631d13db369ee276ec229d8bcd019649605416256bfbb272daa14208b246d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Mindfulness and other relaxation techniques can",
+          "sha256": "c45b6fbb0fbebe54d9b7afc08692fc21cd007fea8c9a3d5f9cf932fab2c48dc2"
+        }
+      ]
+    },
+    "study/44s/row/c544ddabd42786bd84fe@1f32e7423eeb42b83d031c2fccec9232589e936c69c7719fc842bf58945d14cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "EPAP provided through nasal valves which",
+      "sha256": "f2cffd2eb5efcba82deae95112c2c42808a39cb2aec3edf7fbad4cc7370a8fe2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "This therapy is less well validated",
+          "sha256": "955fc24e40912d6d458a09a8ac36177a406e552ab2a37d1952fbb53852c10420"
+        }
+      ]
+    },
+    "study/44s/row/c544ddabd42786bd84fe@23b45b4c6d37704689eae13ef82622d0dc9aa4f0c6e75db3b60a9e230d06c777": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "EPAP provided through nasal valves which",
+      "sha256": "f2cffd2eb5efcba82deae95112c2c42808a39cb2aec3edf7fbad4cc7370a8fe2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "This causes pressure build up that",
+          "sha256": "01bc822b65c6f939454905dfd8546804857d6b8c848618ef07c0720c96c393e1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 650",
+          "firstSix": "This therapy is less well validated",
+          "sha256": "955fc24e40912d6d458a09a8ac36177a406e552ab2a37d1952fbb53852c10420"
+        }
+      ]
+    },
+    "study/44s/row/d0bd340266646f460289@0e3c51aaa279e85fe066886bfea05c80ca028ed8e910be6429714cdb55307c55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 645",
+      "firstSix": "Other common causes of CSA include",
+      "sha256": "189a9ee037022a0c27458f55f499e88027b7b9b7551ba348a89472948f40abfa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 646",
+          "firstSix": "Most likely this is due to",
+          "sha256": "5914b45f778f7891fb8a8e0032abf6e3ea0b9674877cab00f97f766889c4a0c0"
+        }
+      ]
+    },
+    "study/44s/row/d0bd340266646f460289@af5b8aa624a5885c52b0ca8971a0c020dcd0ea08b28f9db5914fd09021223c48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "TABLE 44-1 POTENTIAL AGE-DEPENDENT RISK FACTORS",
+      "sha256": "bccc6e8bb6774b00028aca59c8198c7a7d899f91458c5f6f744982236aad9b4f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2278",
+          "firstSix": "Risk Factors and Prevalence The major",
+          "sha256": "30da03c5cb74c90eafd4d4c8492772062004afb019a144c943ec6a061175836b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2278",
+          "firstSix": "Additional risk factors include mandibular retrognathia",
+          "sha256": "0ad880d413bba7187f92b98cf455626dce53b2f6662dfaeeb4084443abe123b6"
+        }
+      ]
+    },
+    "study/44s/row/d9dbc4307fbc686f6d82@17d02f9b21bb1d3c7315749ce772df1c01f58314f7c841f618165a84e7c426f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 644",
+      "firstSix": "SLEEP-DISORDERED BREATHING Definition Sleep-disordered breathing SDB",
+      "sha256": "e296963b3a7a10c4285af50bb5e3f8318e897cc5fe40042981b0d75eac444558"
+    },
+    "study/44s/row/d9dbc4307fbc686f6d82@93ad395ab7dc07a4298edad4667b1e9b39b695fa0211bfe64074bc53b118225e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 645",
+      "firstSix": "SDB can be diagnosed when the",
+      "sha256": "2d687b15504e93790efc10349c519f8e6946d586d67fcc65f004e8df252efbb9"
+    },
+    "study/44s/row/d9dbc4307fbc686f6d82@9f2d313887394614984faff8148909229e1810d9172c007fbe3d1ec47e97394e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2280",
+      "firstSix": "TABLE 308-2 Obstructive Sleep Apnea/Hypopnea Syndrome",
+      "sha256": "413d7edc8cdba6aa73d2408bc59f7be60d59859b6e09f09e13c066b668ba6c21",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2280",
+          "firstSix": "TABLE 308-2 Obstructive Sleep Apnea/Hypopnea Syndrome",
+          "sha256": "413d7edc8cdba6aa73d2408bc59f7be60d59859b6e09f09e13c066b668ba6c21"
+        }
+      ]
+    },
+    "study/44s/row/d9dbc4307fbc686f6d82@d4a58962c41d9d25ddbb0e9a37cde18c94618ae628df759d21cb5b3229c34c60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 645",
+      "firstSix": "An AHI greater than 30 is",
+      "sha256": "9371a0f3dbee83dcd98b0b58d04c3b0ea63dce1c729f797f3258e8e36e8beef8"
+    },
+    "study/44s/sentence/06677a3d9a757933f671@06677a3d9a757933f671a5e87c0e39cd91f558e3bcbdab62dce616b218d24fdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Likewise the majority of patients with",
+      "sha256": "80492be4ee5ea248669626cf538d2a8f69c9b66b9e76451f06bedcec2cf31304"
+    },
+    "study/44s/sentence/1962491d41aacb5e6828@1962491d41aacb5e6828c20b1ef9b1c5d17874020bf8540f41aac88b1cc614e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Zaleplon 5 5 10 1 reportedly",
+      "sha256": "8be348e552ba9ed17976570dbb5777b5fbbe656d937f636f487e3ac7c321fd2b"
+    },
+    "study/44s/sentence/287acba2296a665dc523@287acba2296a665dc523e672c43c3f9b7b7f9cc776204ffdec81b3e75ab8c181": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "A cohort between 2007 and 2010",
+      "sha256": "5c96348985526ca4dd938e8b9c1630f313f9037aefa185387f197fe125f1479a"
+    },
+    "study/44s/sentence/2b68c9055532ed0416ff@2b68c9055532ed0416ffcb7af11831eec39feb869b6d6db553ca47e1d4f6afcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Estimates are that at the end",
+      "sha256": "a314d63954b1b532ce5a0a60a6f6d055b271a9cb38ad2655ec3fbb690b158065"
+    },
+    "study/44s/sentence/2cea7c3b6d6f5824ebeb@2cea7c3b6d6f5824ebebd888bb5cbfbd96383486e2d6124991f6f73660261157": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "The main advantage of APAP is",
+      "sha256": "34675b78830af5122902e343bfbc8b1210ed9eb11c5950828469c9bca4d61fbe"
+    },
+    "study/44s/sentence/3063e664d778f86a61b3@3063e664d778f86a61b33b1a6d95f263e96e691c4bd3ddef16e1765ccbdb0d31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "However many patients require more advanced",
+      "sha256": "d16b742bee57c7e46a588d098aacd998e2d599b3bdfe4239987aebde82d775b4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 649",
+          "firstSix": "Regardless of the particular mode these",
+          "sha256": "c038fef6546db4963e3b75065b321f9553f1dd4e33f0c80983f3969804880914"
+        }
+      ]
+    },
+    "study/44s/sentence/317c96bf110ab97d83ac@317c96bf110ab97d83acba6b7387fd70d859b44b4f0a4b2defe3077016bae42b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "Mixed events comprise central and obstructive",
+      "sha256": "a92e0cf7a2f59168c1585cd019ce9a3b646e15555f15c56d93ec4b2f22df182d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 647",
+          "firstSix": "As mentioned previously a high percentage",
+          "sha256": "efeb27fdf92e156f38230a30f637a2f5c9270f8d2375d78fcd1bf398e8afb55f"
+        }
+      ]
+    },
+    "study/44s/sentence/3e08e57e717eae586e68@3e08e57e717eae586e68adb5d3e3ce874ac37aae2810cfca0cde4006b165c112": {
+      "source": "Hazzard 8e",
+      "locator": "p. 647",
+      "firstSix": "Most of these tests measure airflow",
+      "sha256": "8c62d6becee2c8d4a7bfc5af645074e2a2f51aae23fa532f64a7597dafb2429a"
+    },
+    "study/44s/sentence/40a8e5f963f202f85d58@40a8e5f963f202f85d5887238b89236f28e513dd57b130c7eecafe78df4bd0c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Factors that may improve CPAP adherence",
+      "sha256": "76c5de8979126fffdb698e761824acab16bb12631cbd6bf344c889d3dedafdea",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 649",
+          "firstSix": "Each of these interventions has small",
+          "sha256": "398b67518328dbdcab20dd116348e46f0c2ebbf66060da5d8337285655888763"
+        }
+      ]
+    },
+    "study/44s/sentence/42bc7d3ca2501224e877@42bc7d3ca2501224e87750187efaf31fe50c6d78570f2f1c7b778fa16d0094c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 658",
+      "firstSix": "Late-life insomnia is often a long-lasting",
+      "sha256": "5368507c641da4688b139d7040192abddf8bcb40b2292b68f143b348fc0552dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 658",
+          "firstSix": "One study showed that a third",
+          "sha256": "75f0212a188aeaf53a142f33d82b4908317706c06cd9820ee42f8580141ac36c"
+        }
+      ]
+    },
+    "study/44s/sentence/4470cc739986007d946c@4470cc739986007d946c35a2f95accae43e8c9bfa1df879b01c8d5c86d97baa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 644",
+      "firstSix": "SLEEP-DISORDERED BREATHING Definition Sleep-disordered breathing SDB",
+      "sha256": "e296963b3a7a10c4285af50bb5e3f8318e897cc5fe40042981b0d75eac444558"
+    },
+    "study/44s/sentence/4d917f3c5ec1f4d482b3@4d917f3c5ec1f4d482b306bca5b1bbd64c4c978580aba96dcaf87c5a321fcc56": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "A score greater than 10 is",
+      "sha256": "781f2ec782b520d3cf5765377f01127b56c2ae3694e6abec0f9e5fe12e8678de"
+    },
+    "study/44s/sentence/57e6ee5c5b563e04c2e8@57e6ee5c5b563e04c2e899e3bfdd8f5aba2c2bc3a123001888b487db6e7d76f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 643",
+      "firstSix": "As sleep progresses from N1 through",
+      "sha256": "320a013a7b4a95ee78a4f88c0a4b70ebc0d38f8d52aa270dbd22a837407d34a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 643",
+          "firstSix": "REM sleep is characterized by having",
+          "sha256": "e533ca898646ff1c8464cfb28e3720e475fd9e0fded8c9fa823ba78072bf3abb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 643",
+          "firstSix": "When people awaken from REM sleep",
+          "sha256": "0e857900810f5b2ac960c5402ace5c0a515b758fe5ee42db21aeb9fbef9e1fbb"
+        }
+      ]
+    },
+    "study/44s/sentence/6a09e7f3f77efc60e1c3@6a09e7f3f77efc60e1c3afbd641b51977a40d37847f56bb51ff0609092e6721b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Benzodiazepines have been linked to increased",
+      "sha256": "3ccc6c80e670223b229dfd95f04f40b375fbc43a182da69d3de2a3d598909a58"
+    },
+    "study/44s/sentence/730afef31e637d3fccfd@730afef31e637d3fccfd312d9ef91d0e65c36c0b4515c7a6b7685c44be154298": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Some of the most commonly used",
+      "sha256": "cdfc1a672e747e1c1fb45ef3c8e9f39b4df406090af0ebb2f636399d5f7770d6"
+    },
+    "study/44s/sentence/794b3ad885f0364739f3@794b3ad885f0364739f3b06c48587bb5fb4649aa47e65f930941def1c60cda2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "CSA is two to three times",
+      "sha256": "f97e126fd90a46a6fe1f0f2f19bd4c6983ce01b67b1b9ea115da8531a0d21908"
+    },
+    "study/44s/sentence/797c41ef2b2139e2a8cd@797c41ef2b2139e2a8cd8729a930a29db9d7c7ad398a902618c805354df89cab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Eszopiclone 1 1 2 6 Reportedly",
+      "sha256": "c2f2521f95c19a6187be35a01ee651901b72431553e8fe31e6a1acf3e5ef1fdc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 660",
+          "firstSix": "Zaleplon 5 5 10 1 reportedly",
+          "sha256": "8be348e552ba9ed17976570dbb5777b5fbbe656d937f636f487e3ac7c321fd2b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 660",
+          "firstSix": "Temazepam 7.5 7.5 30 8.8 Psychomotor",
+          "sha256": "7cbaaeaf76cda479388d72c08655e1535fda4203f1b4f800455e07e50dd790a7"
+        }
+      ]
+    },
+    "study/44s/sentence/7a750f9e6d6a53fe7939@7a750f9e6d6a53fe7939609ff42ff2e3f7b8707873fcb3cce1d1346534360478": {
+      "source": "Hazzard 8e",
+      "locator": "p. 647",
+      "firstSix": "There is measurement of airflow with",
+      "sha256": "7945938ac049ad17ef7f4cdb74c3aa1f34da9783ea743e5fe0bad952de32c80b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 647",
+          "firstSix": "Respiratory effort is measured using chest",
+          "sha256": "4d8f5a70a6f0efb76eaf06516487e82924d22b3d0f090c7e388f60be63ba3589"
+        }
+      ]
+    },
+    "study/44s/sentence/7b951dce1c898f1663a3@7b951dce1c898f1663a33cd24ffd2a933fa08a02bf2d9defd5b375dfcf1a1140": {
+      "source": "Hazzard 8e",
+      "locator": "p. 654",
+      "firstSix": "Other neurologic disorders have been associated",
+      "sha256": "62d8fb13dd44585c98831e71db0dace611be910dac54972090fec00bfab2169a"
+    },
+    "study/44s/sentence/8e4be87055395363772b@8e4be87055395363772b56ebf64c81d8b15098ba46b662934e8cfd0321e095d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "One drawback of these supplements is",
+      "sha256": "6970636e5eda1e7f1008989b71d551b7e09311692422c37185044caebef1eb16",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 661",
+          "firstSix": "Due to lack of solid evidence",
+          "sha256": "6c32d399743480207118d5288b1a859d74042d62df77c7ea361a9608c37b1271"
+        }
+      ]
+    },
+    "study/44s/sentence/9c1fb6b46017b14dc0c9@9c1fb6b46017b14dc0c9464e1094bb5c1ab09f6c38cf5fe8a494d26285f4681c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Damage to the orexin-secreting neurons of",
+      "sha256": "bc788e1be3afae16b59f09590c0458c6319c18ba1bd6c69373909e2c807ee33d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 660",
+          "firstSix": "DORAs decrease sleep drive by blocking",
+          "sha256": "7a0ecf90096836598d62fba00e3bd4b609b30e4b4e4a2afb26abb17968a2dcda"
+        }
+      ]
+    },
+    "study/44s/sentence/9ed5ddf89b31822ac473@9ed5ddf89b31822ac473996b9aec6b3f838802c1c3e8f24737063c89db767c5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 647",
+      "firstSix": "The test involves the use of",
+      "sha256": "8095b7334346d9ee6dfc014e5fff6c6b9ed3d4bacf81115726799b88a93e3f51"
+    },
+    "study/44s/sentence/a82543e202dd1e1b957f@a82543e202dd1e1b957f6d9c00728df3c3a3d670cc9bf0ea96f79d37b8941d88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Zolpidem 5 5 1.5 4.5 3",
+      "sha256": "69348dd42b9b26d1c59996626a3a7616ff476e92120814be64f0b7b1c36d7ec7"
+    },
+    "study/44s/sentence/ac89213d95e75f9d7b0d@ac89213d95e75f9d7b0d75ad122035ec87c9aebe6e63a90026b47df558d78635": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "For example bathing before sleep can",
+      "sha256": "3499f0b1bb4c36e4b636730aacfe3fedd687e539503b1132497b4b31de631ad5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 662",
+          "firstSix": "Studies have shown a beneficial effect",
+          "sha256": "1152ac6a111333dbf963f07a3e37d4c7376c18a95990e70e483b5d568c0e3f47"
+        }
+      ]
+    },
+    "study/44s/sentence/b1990b0ebba6df2e2257@b1990b0ebba6df2e2257d37fd004e619af41115a40d3c4570b2e1e1b01f617c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Ramelteon 8 8 1.5 2.6 in",
+      "sha256": "aef47d5ad0f2217af38a0c4a98b62d688a68cfd708e0bbae255c06343d6703b6"
+    },
+    "study/44s/sentence/ba7cf18b426524fd5ea9@ba7cf18b426524fd5ea9e73ec9be9b6ef20f7cdd920add2e66688900a6a7ed94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 643",
+      "firstSix": "Each sleep period involves a progression",
+      "sha256": "b4cbb4cd68e28ae7d077bf4a9190ba6fc3454c0af55daf1bd9a4116efae25615"
+    },
+    "study/44s/sentence/c3c09c4d17558b657eed@c3c09c4d17558b657eed66544e5a163dbb1e672e8b724e18b7849a740936cc99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 651",
+      "firstSix": "RLS is 1.5 to 2 times",
+      "sha256": "10f41b85dbd2c005098b1572436e82e53b9d7c051c57b9560006acbc8419545b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 651",
+          "firstSix": "The prevalence of RLS is two",
+          "sha256": "6b95f5ad4735616f63420733afa9809c6e5149ba5d7c81f6195c496b7b8b1b9e"
+        }
+      ]
+    },
+    "study/44s/sentence/d8624f0b9f924268bb65@d8624f0b9f924268bb659f43c5190ce11cd94d4097dfee32332392bddf7ede6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "Sleepiness can be assessed with a",
+      "sha256": "2c2aedb418c46d82dac5c0304937f201aa5b61d3a65375322596a6db59f92892"
+    },
+    "study/44s/sentence/d9d7fba8f7086fc6cc6e@d9d7fba8f7086fc6cc6eaf73a6f446a12c142922fcb1783a163aab35794c05ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2280",
+      "firstSix": "TABLE 308-2 Obstructive Sleep Apnea/Hypopnea Syndrome",
+      "sha256": "413d7edc8cdba6aa73d2408bc59f7be60d59859b6e09f09e13c066b668ba6c21",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2280",
+          "firstSix": "TABLE 308-2 Obstructive Sleep Apnea/Hypopnea Syndrome",
+          "sha256": "413d7edc8cdba6aa73d2408bc59f7be60d59859b6e09f09e13c066b668ba6c21"
+        }
+      ]
+    },
+    "study/44s/sentence/dd6e0e009136ed13179a@dd6e0e009136ed13179a2282b91146215048fc2f986860ab7e9e7b282d3f889a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "In general short-acting drugs should be",
+      "sha256": "78c5447b28b07be31de595ef902a40b0b68633dd732980a1e8f0ac6011177586"
+    },
+    "study/44s/sentence/e7559c26ca9d55bd3508@e7559c26ca9d55bd3508e73e7b33d397af4d875b855223ec2019a779cdaeb0e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 646",
+      "firstSix": "Sleepiness can be assessed with a",
+      "sha256": "2c2aedb418c46d82dac5c0304937f201aa5b61d3a65375322596a6db59f92892",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Patients with significant comorbidities those who",
+          "sha256": "005c90f4a6a048f4727b2d7818e56377c90e17b319b08c6cc2ce9dcd66bdbbd6"
+        }
+      ]
+    },
+    "study/44s/sentence/f682e0fe10e2730ddc23@f682e0fe10e2730ddc23a3b3e7f3252fedc803ea13ef1844f3ac434b6a4a72d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 651",
+      "firstSix": "Since PLMS are often seen in",
+      "sha256": "ef317237e77475f70cf6761044741c1de0cddd179852b8dae426de01116ac157"
+    },
+    "study/81s/row/0ba8f490fcce965ca851@2db776aecb206d01f461dce8e8d39a50917bba4ef2363b6ef9e0784bcf14a322": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Those whose FEV1 or diffusing capacity",
+      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
+    },
+    "study/81s/row/0ba8f490fcce965ca851@36f1fcdc5890ddc002f581f8cccaca5748b7c1ed0c2bf7d9bb92b750510a81b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Ideal candidates for surgical LVRS are",
+      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
+    },
+    "study/81s/row/0ba8f490fcce965ca851@7b9f237bdb0c04b101c929f0cc0d633850bd8643c92dbe9137e7e9b5a71197c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Those whose FEV1 or diffusing capacity",
+      "sha256": "cf57e54980d5ed72b7bb67028feba1330c47abd89f35aefbabee331f1179dafa"
+    },
+    "study/81s/row/0ba8f490fcce965ca851@8b2cec0bfe9b4632baed44753fcd292a93388d7de45c1f7ac9c6eccdb879f4c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Ideal candidates for surgical LVRS are",
+      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
+    },
+    "study/81s/row/0ba8f490fcce965ca851@a31aa25916fbcaa81659d96f6dfaca54fcad7a7bdca9da40845f796229bd15ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Ideal candidates for surgical LVRS are",
+      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
+    },
+    "study/81s/row/0ba8f490fcce965ca851@af552f30a90f2f890a07f81f5ae88ae74eb4e3ad7330ac183f6824772a60c9e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Ideal candidates for surgical LVRS are",
+      "sha256": "d95cc0440002892ce94a3cc79821e44812f5f36f3c54055640d338e6a0c12c1e"
+    },
+    "study/81s/row/1507ab009aa247633788@1507ab009aa24763378850d3c1a33d1390544db4eb32e57450df113befd0098a": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "exercise 1 Shortness of breath walking",
+      "sha256": "3dbb039c87d28cdf599cf025dff508f5d693c6efee1404b3c13719e89aa4d70c"
+    },
+    "study/81s/row/724182d427ff6ce534d7@724182d427ff6ce534d7cd1a8032bf0dbdc11cff4ebe156fec01a392ff9893f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "The Modified Medical Research Council Dyspnea",
+      "sha256": "8fecd420e7713494d62196970ca57bc17f6663689a0637c93fca084f3c090828"
+    },
+    "study/81s/row/761f4ac4755fc7e4ad42@183e658d6d2f3ff83c2c67cac7966f803b871e32c428f94b51a3dd9d595b0c2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "DPIs require a sufficient PIF of",
+      "sha256": "2a260437403291bff9084e07132187728ce50341f721ce8320898e5f28d6f213"
+    },
+    "study/81s/row/761f4ac4755fc7e4ad42@2e704a758297a8b04e86632d3ef4196e4f3363d7da1294f6012170adb1fa209b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "When performed correctly SMIs can achieve",
+      "sha256": "8019597365969848538eae2fffe9e9bfc1a350e8c10c01ff47be3008a253c03b"
+    },
+    "study/81s/row/761f4ac4755fc7e4ad42@3184cdb37db16e46d991e43e0bba5717b4f0e64f691fb87baee7d8cd2c4dbf47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "While DPIs result in higher drug",
+      "sha256": "1902e31833d760ca849387aa32f0696581feba8f31684184211cdaa3385f1b9f"
+    },
+    "study/81s/row/761f4ac4755fc7e4ad42@68e80edce392aed14fe6600f3cc9537c275d028e0d951e4809bfd38ba2929ffb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "In contrast SMI require a gentle",
+      "sha256": "f7126b0ffc833a722ac4b74a94c1f190b229350633b52b6d3450da21e1a3b653"
+    },
+    "study/81s/row/761f4ac4755fc7e4ad42@af194dc38748eecfc16a467a91cb69e7e7caf2b83051e01a4093e98907d63223": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "While DPIs result in higher drug",
+      "sha256": "1902e31833d760ca849387aa32f0696581feba8f31684184211cdaa3385f1b9f"
+    },
+    "study/81s/row/9555ad7409d60e59c16f@9555ad7409d60e59c16fc70e9f8c0f606114007639614dc614f4308eb11f3f0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "exercise 1 Shortness of breath walking",
+      "sha256": "3dbb039c87d28cdf599cf025dff508f5d693c6efee1404b3c13719e89aa4d70c"
+    },
+    "study/81s/row/9a0bd9443ba449b28d71@9a0bd9443ba449b28d711b23d31cd972765848fbb0a6ed0034c7015a792e6aed": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "exercise 1 Shortness of breath walking",
+      "sha256": "3dbb039c87d28cdf599cf025dff508f5d693c6efee1404b3c13719e89aa4d70c"
+    },
+    "study/81s/row/a28f772a2c34ab0dfc1d@a28f772a2c34ab0dfc1d24b01c8e59deaccc65d09d5d040a0ae4eb0af4743032": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "exercise 1 Shortness of breath walking",
+      "sha256": "3dbb039c87d28cdf599cf025dff508f5d693c6efee1404b3c13719e89aa4d70c"
+    },
+    "study/81s/row/a8099698297db30a1489@15c903c396b0b0e739e9f9fd483b881ef265332f771d4527760a109c6545b19b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Current guidelines suggest lung transplantation referral",
+      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
+    },
+    "study/81s/row/a8099698297db30a1489@1b8019f472c0d5861d1c5620888d6d43b325ca16522beab458bc61807273a518": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Current guidelines suggest lung transplantation referral",
+      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
+    },
+    "study/81s/row/a8099698297db30a1489@1ec01405a6f00d5faab4b06ecb41cfa8a8eeeeec73535cb31d3d47fe44c39c65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Although older than age 65 is",
+      "sha256": "96432e3ad409c579385af077d9c1f88e057c6fa888ff56ed3d46116e790923b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1259",
+          "firstSix": "absolute contraindication to lung transplantation recent",
+          "sha256": "6a6c446575a8a19ff30689c32742d909fe2842dca4fc83a2c5903969486208ea"
+        }
+      ]
+    },
+    "study/81s/row/a8099698297db30a1489@915fb6f6eb2f6d7d7bb5fe96a74e8360d0562454c7fd670c0d48ef20483fb982": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Current guidelines suggest lung transplantation referral",
+      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
+    },
+    "study/81s/row/a8099698297db30a1489@d59d15e532c5a91d0d65b57200c596e6bc314097d390a90da26fc2fa99df82a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Current guidelines suggest lung transplantation referral",
+      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4"
+    },
+    "study/81s/row/a8099698297db30a1489@e198377853b0ef25ca591b80414e5f8c440d1d6742e8fcd08f5d123ede4fa797": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "They must also lack other contraindications",
+      "sha256": "ea6a37ce8eb9d941c9180897d9fe1506b8d61fcec8c7c4bbaa50fd5236251d6f"
+    },
+    "study/81s/row/a8099698297db30a1489@fcdc4216bc4dbbebad28ab050c162db8c7663191db8b2dd9ed3421b46c5a82ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Since median survival following lung transplantation",
+      "sha256": "1408c7ebdc6769f8e32d4b9ea4160f34d2e925339790edb8177e4cd929df5c6c"
+    },
+    "study/81s/row/f2ce58adc0898538425a@12bb009d096038a17f3781c66264b12ddaaaa565072e306046f1240a3abe445b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "Yields a COPD prevalence rate of",
+      "sha256": "6825b05241e1eea407fc8728316ab73abf55109997c579692415d868507300b5"
+    },
+    "study/81s/row/f2ce58adc0898538425a@3294a45d9682cc6539e8d1e95164306cf3425b39cad8902337a19f1c01bf74c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "An FEV1/FVC Z-score of 1.64 defines",
+      "sha256": "026a6adf603beb63b913cd1739553c3d04e2d128bb2e0ad4911630ecb2bc27b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1244",
+          "firstSix": "An FEV1 Z-score of 1.64 defines",
+          "sha256": "b4d058456f3543bc963ece2ec0b482019a629f33cf3f3085353e490e525415ce"
+        }
+      ]
+    },
+    "study/81s/row/f2ce58adc0898538425a@66c7c1120426d68c1cd6064946407be9abd7017519e894008f485322076ac893": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "Yields a COPD prevalence rate of",
+      "sha256": "d9131e8dd807551c17f0da3802fce176333b919e68e4213b651d2fb4d69d9027"
+    },
+    "study/81s/row/f2ce58adc0898538425a@8534a4786ed11e9abe93a3e4b80fd71e8cd72749a69ee7214c9a6f47556ddcb2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2255",
+      "firstSix": "TABLE 303-1 Comparison of GOLD and",
+      "sha256": "28dc45933f2be7d690c9c77ef148704272f319b62145a388f23e50718b833409"
+    },
+    "study/81s/sentence/0498824901b9ac3ffdd6@0498824901b9ac3ffdd655a648f9d2d366ce1df90e658d376d287a746aac1cc8": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "CRP 10 mg/L if available Moderate",
+      "sha256": "56630ba1b45589d49f794e0427c0694668d49691bcbb2bfd30c4e94f84c0fed1"
+    },
+    "study/81s/sentence/06bc0c25593c33e343f3@06bc0c25593c33e343f3477855b1d552b88fac05e56ea92dd942e3b49ac474ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "Yields a COPD prevalence rate of",
+      "sha256": "b1d8ec9ef820fbbf518b84c02e777c3c041b17ac9c70f2a9e3fc8213689cb914"
+    },
+    "study/81s/sentence/0bfbd1d5c20b2fda9ac1@0bfbd1d5c20b2fda9ac1c0b2b3a98deca8a642dd53d244b9bfeeda477b0e9242": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1261",
+      "firstSix": "While to date there is no",
+      "sha256": "6268b84c50d04be2632e5864954c202d35a1a12a0bad0b99b2b1a2fdfc6d697e"
+    },
+    "study/81s/sentence/0c53ea85823d57118111@0c53ea85823d57118111caa419f97b6d6ed01eaf6f796dce7682b9a417c03a46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Fatigue/weakness 68 Dietary counseling food fortification",
+      "sha256": "281554003f3a25702b3cc8f91cb24091039faa34c70110535b0ff4ab1058c8c1"
+    },
+    "study/81s/sentence/153ba3dbf350f1f57a41@153ba3dbf350f1f57a4148165072a7f4836e2a0744547fb663354e431a5fe529": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Fatigue/weakness 68 Dietary counseling food fortification",
+      "sha256": "281554003f3a25702b3cc8f91cb24091039faa34c70110535b0ff4ab1058c8c1"
+    },
+    "study/81s/sentence/1664a2cbe873e65a341e@1664a2cbe873e65a341e542641b69006b2c2522ced87ef946780d5da5796c019": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1258",
+      "firstSix": "Current guidelines suggest lung transplantation referral",
+      "sha256": "16ea8be61e4fa1631f29f81abe9e682137ebed1c9ee74e620a9707b925e15ae4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1245",
+          "firstSix": "Overall impact and prognosis of COPD",
+          "sha256": "c602b721e63387d69511e7ffcf22ee681151adea9cc937417834ed384630e36a"
+        }
+      ]
+    },
+    "study/81s/sentence/1edc5a3ac25cc009e769@1edc5a3ac25cc009e76985d45a7dabd7a7742ff01ea64575c833d6cd32b1c645": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1241",
+      "firstSix": "Sarcopenia is present in an estimated",
+      "sha256": "52a7c85f359942a3c5c8796ea553e78de4d603f4aea00f2614a6aff666369f03"
+    },
+    "study/81s/sentence/1f428d5b6ecff8833353@1f428d5b6ecff88333532a505d2935ed53a89e61ca349d931d5b0ff21ea4e42c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "While DPIs result in higher drug",
+      "sha256": "1902e31833d760ca849387aa32f0696581feba8f31684184211cdaa3385f1b9f"
+    },
+    "study/81s/sentence/2171d70f425498273926@2171d70f425498273926cef289413cc2b54456770ea01050be17dc65c3ae971f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Anorexia 67 Dietary counseling food fortification",
+      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
+    },
+    "study/81s/sentence/23f337e0bd1b99f31ea5@23f337e0bd1b99f31ea5d4e65e37bd38cb544511811ec5671357e9ca6cf352c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Constipation 44 Bowel regimen increased mobility",
+      "sha256": "d9689fd95dc829eb28350cdb9acba54aa6ee4c372313070e80c9f637beb029d4"
+    },
+    "study/81s/sentence/29babb4532e5f272b376@29babb4532e5f272b376e1c66a1598dcc3cfa4a79e23e73302818ae0e6d787f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "Resting or dynamic hyperinflation FRC TLC",
+      "sha256": "114d3e82e13988e4ea2de560b6657d263f647f96c70b2dbd6bbcd30db011ebcd"
+    },
+    "study/81s/sentence/2f552eb2ad6f610a2b7b@2f552eb2ad6f610a2b7bafd9fbc3b4e87e363a2433d9967b350c2791db94ba24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1248",
+      "firstSix": "Albuterol is an inhaled short-acting β2-agonist",
+      "sha256": "2a14f5ba6eddbff3de5f28c4ddfb95bb028cc99c64fcd8bb60ba5cecce621768"
+    },
+    "study/81s/sentence/357798a07d0e03c364c6@357798a07d0e03c364c614b4c3a32cc869b11afdbdacd404c45ee099302c8e6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Evidence to date suggests those with",
+      "sha256": "abae94763a3d18106f903c6255818e9f8c9ff960cfd7a027b859b8b8685e8fbc"
+    },
+    "study/81s/sentence/3ab1ab85527bea6a14d0@3ab1ab85527bea6a14d0e1e8e13d4ea6f4b49c24bd9d6608784b16c68e5fe44a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Dyspnea 94 Blowing fan/air See Table",
+      "sha256": "ef11833f6f57b650d6e6ebbac32b9a751aade62b6c9888650efaac1dec597298"
+    },
+    "study/81s/sentence/3f0c947f9018286a3d29@3f0c947f9018286a3d2914b52d2e8a047521ef2d5642a053a721eeadca11e6ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Fatigue/weakness 68 Dietary counseling food fortification",
+      "sha256": "281554003f3a25702b3cc8f91cb24091039faa34c70110535b0ff4ab1058c8c1"
+    },
+    "study/81s/sentence/436b16e1af555f350f8a@436b16e1af555f350f8a91076f351de7df10a3c67209b5c5bb1a72a5093bbc51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "The 5 A's algorithm developed by",
+      "sha256": "218cdc822a8288bcf2b0e51334af949c2ef5b761c476d9b5c5b7758a8c3acca0"
+    },
+    "study/81s/sentence/4e24fb2613bdacdd5e9f@4e24fb2613bdacdd5e9f601c5c222695624452a56187a07c89d79176b89d6ec5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "Early studies of oral sustainedrelease morphine",
+      "sha256": "25188a8aa0c0dd632efe7b471b3bc60085f0e6e84b18de8b5aa12d963ecb7759"
+    },
+    "study/81s/sentence/4e8bcc32e9e4c65c5e24@4e8bcc32e9e4c65c5e2400376ad0164a8634ea1d44456e45fe4d2f2f7d940e60": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "The Modified Medical Research Council Dyspnea",
+      "sha256": "8fecd420e7713494d62196970ca57bc17f6663689a0637c93fca084f3c090828"
+    },
+    "study/81s/sentence/4f6896a0985c2e5c43be@4f6896a0985c2e5c43be67abe5d4777fd28376b7447c50e60e4b942b6fa38f5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "While DPIs result in higher drug",
+      "sha256": "1902e31833d760ca849387aa32f0696581feba8f31684184211cdaa3385f1b9f"
+    },
+    "study/81s/sentence/53ced0aa51f8a90db4f9@53ced0aa51f8a90db4f9256a576741cddefcd07dae78ceb48748c2c518a89ab3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1253",
+      "firstSix": "Long-Acting Bronchodilators Long-acting β2-selective adrenffi ergic",
+      "sha256": "d8c7b8a78466b7c9269648f403cefa73ff592e6dd2818cb3ad3b8d40dad87a75"
+    },
+    "study/81s/sentence/5b93695d03b3e8eb009b@5b93695d03b3e8eb009bd065177ea94850176c99bb255b12febcf846b99349eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1259",
+      "firstSix": "It is estimated that the average",
+      "sha256": "94c7144eb09935398f66614c8a41a14f6eef1489cf7e23217d1bcf931fe47a8c"
+    },
+    "study/81s/sentence/651c7748cf0f41d1f7ba@651c7748cf0f41d1f7ba9ce7d902db22a946eb1a91deb1dda4a5b3a9d9514d5f": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "However because use of the mMRC",
+      "sha256": "2c9c4768f864b0fcb65f9039178002c6ee400d0d575bfdb919a42eaecf668bea",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 54",
+          "firstSix": "The equivalent cut-point for the CAATTM",
+          "sha256": "b0639e7e2494e7826de22e129b43f301031ec012f833bb124f1e768e1f6e75dd"
+        }
+      ]
+    },
+    "study/81s/sentence/6d52dc5187152f415348@6d52dc5187152f415348a78cf12adbd7fea7196cea52e5b633f7a2a397f0bba1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Pain 54 Acetaminophen NSAIDs opioids Monitor",
+      "sha256": "ff2ab745e4d383270c409677e51ce72357828d19bc6f1fc5b874a1e7f33d5be8"
+    },
+    "study/81s/sentence/766c6060d560355b43a2@766c6060d560355b43a213064e45c3249cad317c425a271086888ac21476fcba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1237",
+      "firstSix": "Passive smoke exposure particularly during childhood",
+      "sha256": "7ab411ff6f8d5b99bd95f30ffdc5c8eeda9705b13fe1832da098a9bbd204fc55",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1237",
+          "firstSix": "Other COPD risk factors include HIV",
+          "sha256": "ca966e06acbe21cee515fdb2b64adf39bf0726e241ab895fef03ec8516b645e1"
+        }
+      ]
+    },
+    "study/81s/sentence/8aad075b7b63b2555f82@8aad075b7b63b2555f82584cae85983b9e3389cba21924847a5370c4e234a0b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1239",
+      "firstSix": "Emphysema may be centrilobular the typical",
+      "sha256": "28bbdeb2a30687d330b906679c328cabab69a4278f3f9b2f633931ad9189aa77"
+    },
+    "study/81s/sentence/8e73634b5b187430e3de@8e73634b5b187430e3de203d918003557c0ef9b67d3e5d064e360876f0e2afa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "When performed correctly SMIs can achieve",
+      "sha256": "8019597365969848538eae2fffe9e9bfc1a350e8c10c01ff47be3008a253c03b"
+    },
+    "study/81s/sentence/959d1d6c9106f0804829@959d1d6c9106f080482998b5c83c320c6109217b87c2fe30371fe185c1a895cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1239",
+      "firstSix": "Some individuals develop bullae large air-filled",
+      "sha256": "e82e485572a8be8ac263644ff1c5ac445073967b74616e5e0d1e6d804eb39876"
+    },
+    "study/81s/sentence/97b83f2c166b2268465e@97b83f2c166b2268465ecf2853727d3b76f1e808e1aac5e5d891f2f4c57c40ac": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "We propose that the severity of",
+      "sha256": "de9180d719538f531fa0bb025d5816c0995e3e64602182bac512e7f0901d2a0c",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 115",
+          "firstSix": "CRP 10 mg/L if available Moderate",
+          "sha256": "56630ba1b45589d49f794e0427c0694668d49691bcbb2bfd30c4e94f84c0fed1"
+        }
+      ]
+    },
+    "study/81s/sentence/9c46562b251d8a67363e@9c46562b251d8a67363e9b9c35a57450dbd1a4d2de91a4a5400af44e33c5f223": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1253",
+      "firstSix": "Long-Acting Bronchodilators Long-acting β2-selective adrenffi ergic",
+      "sha256": "d8c7b8a78466b7c9269648f403cefa73ff592e6dd2818cb3ad3b8d40dad87a75"
+    },
+    "study/81s/sentence/a5edc25cf9700c274811@a5edc25cf9700c274811fcbae12c00856e324deb725afd02a4adc3b8bd2c6715": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "maximum breathing capacityd Respiratory muscles",
+      "sha256": "1e5f1f9a70e3924f7cc9c917c737946ae9d6bd7e9a84910a139949018f7f4bad"
+    },
+    "study/81s/sentence/a7b31484a320088e3de1@a7b31484a320088e3de1c56fb900195cce6b2e5d7a3aa6fecb8b2d588b15b124": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "In summary these steps include S",
+      "sha256": "a43fbd8db4634b3fefc47690b8cfc3ddc7e2a509abdc1968fb119d63c36f9cef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "K Knowledge Giving knowledge and information",
+          "sha256": "ed549038af9e6b9364b5aef01069a4138d5e8b53240485e315b036435f8abb3b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "S Strategy and summary Creating a",
+          "sha256": "c76e7be5c8c76b867c291bb011dea61245ba5b802152c8cf08257fa383baed66"
+        }
+      ]
+    },
+    "study/81s/sentence/b366ade57f78f74d8727@b366ade57f78f74d8727833a8b22950bbee8fd385e8a7022a653109693e6a277": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "Resting SaO2 92 breathing ambient air",
+      "sha256": "2bd7eae816b8dda7b7d6d4981c4dafe0835a757cfbb633d81f5d38132272ba9f"
+    },
+    "study/81s/sentence/bad876b018ea5c13e57d@bad876b018ea5c13e57d1e7160bf6876496a26771b6441c8865a8a6287dc7e13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1254",
+      "firstSix": "Triple LABA LAMA/ICS further improves lung",
+      "sha256": "39df2699c58a12bab9ebfcf7efa3405ff9d3d1a3df4b02009deb75a76fc0ba27"
+    },
+    "study/81s/sentence/c50f1ee5c2dd9d6668f1@c50f1ee5c2dd9d6668f1c36b158a984eb1f9676c1701b1e5e022cd90ffaad113": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "Heart rate 95 bpm",
+      "sha256": "fc476153e7cd14e11fb7ad524bf5dbba89b9548fc71ede198d2534b7573dd633"
+    },
+    "study/81s/sentence/c64be778677a8b27d363@c64be778677a8b27d3630bbd8191ece2c6874842c88f6eac1ae20418e0e74dbd": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "CRP 10 mg/L if available Moderate",
+      "sha256": "56630ba1b45589d49f794e0427c0694668d49691bcbb2bfd30c4e94f84c0fed1"
+    },
+    "study/81s/sentence/c9dda7e4babb8d1a8b5e@c9dda7e4babb8d1a8b5eb0901d91bc4977216d66cdbed25e2987e80b51a9b56b": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "CRP 10 mg/L if available Moderate",
+      "sha256": "56630ba1b45589d49f794e0427c0694668d49691bcbb2bfd30c4e94f84c0fed1",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 115",
+          "firstSix": "Dyspnea VAS 5",
+          "sha256": "c98f075b0414c687e9846d99dc33960a83b571318b3092fb64efaf418d3344bb"
+        },
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 115",
+          "firstSix": "CRP 10 mg/L if available If",
+          "sha256": "c79d3adca581049220805bc349de04a567e71bb3ddc8048dcc2cbb167c607e5f"
+        }
+      ]
+    },
+    "study/81s/sentence/cd26621fcae0984e9af1@cd26621fcae0984e9af1ddbb7bc9b3cff8d5df9c596bd626d15c9a1e6aecdabc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "The GLI calculated Z-scores account for",
+      "sha256": "6e6e87bca22d31bd74ff5927399080770ea4c5b54e3200e7ddc1fe52f2d24a3d"
+    },
+    "study/81s/sentence/d0ae18ad8fd3cf87956c@3319a6f313404e3608b860467b8e4559621479f574a148250382eed7aee7de56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1247",
+      "firstSix": "nutritional status FEV1 as a measure",
+      "sha256": "f8c3d312f0e9f180301359c387a9e321fa9cee767d413c0f226ff902c3735dc8"
+    },
+    "study/81s/sentence/d46ff874c4fe6e6af15d@d46ff874c4fe6e6af15df8c7055af94eeb4da42733027f87f1ca711a99eeb6ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Fatigue/weakness 68 Dietary counseling food fortification",
+      "sha256": "281554003f3a25702b3cc8f91cb24091039faa34c70110535b0ff4ab1058c8c1"
+    },
+    "study/81s/sentence/d88e55031e3feca22298@d88e55031e3feca22298329800280180960dc94fc237faf70473770274dbbbf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "An FEV1/FVC Z-score of 1.64 defines",
+      "sha256": "026a6adf603beb63b913cd1739553c3d04e2d128bb2e0ad4911630ecb2bc27b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1244",
+          "firstSix": "An FEV1 Z-score of 1.64 defines",
+          "sha256": "b4d058456f3543bc963ece2ec0b482019a629f33cf3f3085353e490e525415ce"
+        }
+      ]
+    },
+    "study/81s/sentence/dad7d731151ccd0f9029@f1c5ec8cc481d28d659b255464d5d9f2f81e8392b626e875c5c78818a02397e8": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "If obtained ABG may show hypoxemia",
+      "sha256": "72701f600de3cc4c1264f17369dc2e3da9ba5ee4f9904e02eaa2811c0cf7d880"
+    },
+    "study/81s/sentence/df54c247098476f5504a@df54c247098476f5504a19e028e42e2a1af10bbe584cd21391c03530cef59d60": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "Dyspnea VAS 5",
+      "sha256": "c98f075b0414c687e9846d99dc33960a83b571318b3092fb64efaf418d3344bb",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 115",
+          "firstSix": "Respiratory rate 24 breaths/min",
+          "sha256": "109af776975ea5a45747a3a5e76e6c57b2fc7122fafc46dd45a122c504b3d788"
+        }
+      ]
+    },
+    "study/81s/sentence/e5f531f6aca545690a3e@e5f531f6aca545690a3eccac0867a83f061da36dc5e9aed3b3752cc1315ab8c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "Hyperinflation FRC unchanged or decreased TLC",
+      "sha256": "8cf733d7230b39f7f796ef33f6dd1c391909ef8a9828c4c170eb9488643a0e18"
+    },
+    "study/81s/sentence/e838980d02ab8dc11604@e838980d02ab8dc11604538d343b66d44a6e3073c443378c84d1cb2d17994013": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Dyspnea 94 Blowing fan/air See Table",
+      "sha256": "ef11833f6f57b650d6e6ebbac32b9a751aade62b6c9888650efaac1dec597298"
+    },
+    "study/81s/sentence/ec53d5331ec074c16aa5@ec53d5331ec074c16aa514e9f18477e44861cded66b86d3aa383e8caa7f26372": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1238",
+      "firstSix": "maximum breathing capacityd",
+      "sha256": "0289585890c2c5298da32c670574df37c4ef3639453079d262af508b61b7f280"
+    },
+    "study/81s/sentence/ed54a9ac3a02f205a66f@ed54a9ac3a02f205a66fca362f1635e882ee8e1262abf4d3e104e83f371791c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1259",
+      "firstSix": "COPD exacerbations also increase the risk",
+      "sha256": "6d13a2e3d2e027071e1d90ac48c1890dcd978d85aca31bccddfbec0969d2cd5f"
+    },
+    "study/81s/sentence/ee5a8a6c75309c7a1bd7@ee5a8a6c75309c7a1bd7efe47c884ed786821a7514107ea5de92a2c2c36e356d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1239",
+      "firstSix": "Bronchiectasis which is present in up",
+      "sha256": "42b21a3da94980f69f369e5d41e85f0077e21937a14eeb14642700697dc6c25f"
+    },
+    "study/81s/sentence/f55ddb4beb6aba60bd27@f55ddb4beb6aba60bd27c13d8157ba8caec611e268c6ba3cb3c248d5380ebaef": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 115",
+      "firstSix": "Dyspnea VAS 5",
+      "sha256": "c98f075b0414c687e9846d99dc33960a83b571318b3092fb64efaf418d3344bb"
+    },
+    "study/81s/sentence/f671fe70c9a2b7ff1ff5@f671fe70c9a2b7ff1ff526eb7938be49a1e9cbbab69a6d0ab53c6a5964d861e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "While DPIs result in higher drug",
+      "sha256": "1902e31833d760ca849387aa32f0696581feba8f31684184211cdaa3385f1b9f"
+    },
+    "study/81s/sentence/f6a97f9b1477296d6fa4@f6a97f9b1477296d6fa4400712c79972a546fdb36319326ab63241050d943113": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1253",
+      "firstSix": "Long-Acting Bronchodilators Long-acting β2-selective adrenffi ergic",
+      "sha256": "d8c7b8a78466b7c9269648f403cefa73ff592e6dd2818cb3ad3b8d40dad87a75"
+    },
+    "study/81s/sentence/f94c10248d73687758fe@f94c10248d73687758feedaf477e55999abe3e58a429b7ddde2f8cd840873870": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Average life expectancy for COPD from",
+      "sha256": "52fbd751a387fb96105fe0abb8d05855e1f01581fc472d901dc1a6b2f7e4ed40"
+    },
+    "study/81s/sentence/fae34588103753177df4@fae34588103753177df4e490890d1fa64d4c162ac213e001e29179acd1419c8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1259",
+      "firstSix": "Those with history of two or",
+      "sha256": "3abbf0d7e0fe7bc89094a9367f6f9b1735da2cac21f2f9a47547653936ba8d74"
+    },
+    "study/81s/sentence/fc104257d1f669efd858@fc104257d1f669efd858da91b42fc7bf98f75be334624cfa9fd320cf3f5a069a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "However up to two-thirds of individuals",
+      "sha256": "b84ab2ac613fe63c08532543e05021a16c319c7953cc96e07f100d9e2b4ab127"
+    },
+    "study/81s/sentence/fdb6652217c60a1db98a@fdb6652217c60a1db98acb9fb95b97f97b39475eb086e8be51b8019c1f029df0": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "The CAATTM/CATTM is an 8-item questionnaire",
+      "sha256": "e7d6bbaa79bf63aeaa0a6d0a0ac57782c77557ae8baa8d7cf1f86adbff4811c2",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 53",
+          "firstSix": "The score ranges from 0 to",
+          "sha256": "61d1e76310e503f243b0d124140c4ed7cbc64a151d4a479548b88136a0bef307"
+        }
+      ]
+    },
+    "study/87s/row/01f2c47a2dcbc971fa41@01f2c47a2dcbc971fa41f0fc8be2bda42ab7c9af5c8c6a5008fa24454d35757a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/148e6940792490695a30@74f57d1bba0a46eba20d0fb34d04694fa939adef97d8e22bac3e843c3e282a70": {
+      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Warnings Dosage warning Using more than",
+      "sha256": "3044b476a8c12d9b49610fc00ed33a9c356ee4b0767e1ed2f964cb9db78238ab"
+    },
+    "study/87s/row/148e6940792490695a30@7bf7fc1e07b14baef66b6aaee41a6ebea41b4b0e55fc5f40a61c69ad7eb4eb8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Regular use of phosphate enemas should",
+      "sha256": "b79f9a62b844359d73060d7afa796e88d977e1d7ab84670b2ff5662c330acfcc"
+    },
+    "study/87s/row/148e6940792490695a30@9b7b7a69466109546a3435dd54f0f09be2132e551c430d3fe8be7f129f164d45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "Fleet 1 unit per rectum Accumulated",
+      "sha256": "e3726a5b395769ba81956919d4d458056bfee459a27098a0007997567624ea93"
+    },
+    "study/87s/row/148e6940792490695a30@9e699bf4a805c0e34696e38cd7bcfc71c05542db3ee9d32abbafd9a4f358c4f4": {
+      "source": "guidelines/FDA-label-Fleet-saline-enema-sodium-phosphate-OTC-openFDA.json",
+      "locator": "section: purpose",
+      "firstSix": "Active ingredients in each 118 mL",
+      "sha256": "a82a7868c3297ca3276bafd4a7973a975a832213fca2238ed9ffd103ac9ce717",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1374",
+          "firstSix": "Mechanical trauma 5 15 min Evacuation",
+          "sha256": "506dd5167f0c5828070d8d1102fc188a926fc7ff73dc81fb92b9d0d9e21a92d5"
+        }
+      ]
+    },
+    "study/87s/row/148e6940792490695a30@d5895ac09f54239df2f9bbbb92e35a8ce64089456c3e842d98c5541a4453f48d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "Mechanical trauma 5 15 min Evacuation",
+      "sha256": "506dd5167f0c5828070d8d1102fc188a926fc7ff73dc81fb92b9d0d9e21a92d5"
+    },
+    "study/87s/row/1f8d2bf6d67e08a49da2@1f8d2bf6d67e08a49da2fa45385a19faa7826b44d40e5a69d4a88f5406c3df1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/3f2726e00443a28ace0f@222e8b8e7ca2d6a5ee1eac8c72aa88f992e076c13547c438d247ac3d7217029d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1372",
+      "firstSix": "Level 1 evidence supports the use",
+      "sha256": "48df7bd5bb8ce5b30139726167b18243a64acdb9cadd943ceda72c9c7a35eb20"
+    },
+    "study/87s/row/3f2726e00443a28ace0f@64729e7b999e087c83ce72dfa6f903f404ff68ffd17d881c7cc5a2c0d5c67255": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Good evidence Level 1 consistent results",
+      "sha256": "d4eb359cb4533027f4a9ac8eeb91d206a1d615fe82a80fc391ee0b6bc84db704",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1354",
+          "firstSix": "Fair evidence Level 2 results show",
+          "sha256": "e50f96855882a3ee4030f910949f1413476c34277207a0c17dd90ea990f67596"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1354",
+          "firstSix": "Poor evidence Level 3 insufficient because",
+          "sha256": "80c68b8d8a7c3cc006e2570c8e19917dce754d62f3ff86286ac7c6d0aafc544c"
+        }
+      ]
+    },
+    "study/87s/row/3f2726e00443a28ace0f@bd755e6f2261a9e168b3f33eef74f2f85b68b43e6f7250e970bf107a9e95dcfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1372",
+      "firstSix": "Level 2 evidence supports the use",
+      "sha256": "98c0e443def10b06fed787db945710a25596466b55c122466327435f24598b5a"
+    },
+    "study/87s/row/3f2726e00443a28ace0f@c31c265afa9dee80ec6260fd7540f3dadb0a9e93e7567c5209d0b0fcd1e842dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1372",
+      "firstSix": "Availability of published evidence is poor",
+      "sha256": "1687948df7479fe5b9c17ccf453eb918622a372eaeb76857bd034e0c0ef6e25b"
+    },
+    "study/87s/row/4e167d3cf393b182da4f@4184d322d073b835135f21407a1f2f8eca41b085cf0f1eaed45fc3ca003a46a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Furthermore magnesium levels should be monitored",
+      "sha256": "eb405fd6efe79a4619664fd7a4e93b06eb20171bdceb33381a80523594edaf02"
+    },
+    "study/87s/row/4e167d3cf393b182da4f@4dbab7eb5c4e33d894c0f358a84877824375ee9ab4b490319412998376b6832f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Long-term use of magnesium hydroxide is",
+      "sha256": "ab4e93090c3a5ef11897ef77d321d9b7165cbe1d2809d5a7c60ce1ee63744e3a"
+    },
+    "study/87s/row/4e167d3cf393b182da4f@e9132631cad5120832145c0b703e1030631d24c01830e52f6a707ad952d0f71c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "incontinence 1 3 Fluid osmotically drawn",
+      "sha256": "a25cdd65abd2a26cfc1d82fbd034f431d4c8ae3c8f44560e225cabf40af9b818",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1374",
+          "firstSix": "magnesia 15 30 mL once daily",
+          "sha256": "bb0470535027fd2fd2edbb8d3ad2647230a46a87aebf3c14098a262166b0135f"
+        }
+      ]
+    },
+    "study/87s/row/4e167d3cf393b182da4f@ff535807b119383fdc04c46570e6f8fd250a7c3788c3073c9bc4a9a60a49ecea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "incontinence 1 3 Fluid osmotically drawn",
+      "sha256": "a25cdd65abd2a26cfc1d82fbd034f431d4c8ae3c8f44560e225cabf40af9b818"
+    },
+    "study/87s/row/547e6ee1e4d91f93be5d@547e6ee1e4d91f93be5d71d9e8524285cd7369b125ca744fd1639289977a2e23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/5c9884d6eb53eebce7d3@5c9884d6eb53eebce7d3d6a37787058269dc03b91002510f83a1a7cc5bc38f2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "b660edcb29752dff008e552657d31089f2011bd2f50db0f2ae0af8b4c3b8339f"
+    },
+    "study/87s/row/6669bc78423e16d930b3@096024f88b78950148756f59d9e0a1c5fea8d890c1626ad874c23fd8512278db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "trauma 6 8 Stool softened and",
+      "sha256": "aed0b516c750df583f0048ebccf86d51d29adced60a2d04b5e8fc6e33a79dade"
+    },
+    "study/87s/row/6669bc78423e16d930b3@4989066f6c06c0a00ee80cfda2f3168bdec45e35882424d7b9517e178dfd549c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "Mechanical trauma 5 15 min Evacuation",
+      "sha256": "506dd5167f0c5828070d8d1102fc188a926fc7ff73dc81fb92b9d0d9e21a92d5"
+    },
+    "study/87s/row/6669bc78423e16d930b3@c0e5c0859fc4f8db44615343910118d2cbc5605fcfe954cfa75cf842230ce871": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Tap water enemas are the safest",
+      "sha256": "d228cf7ccf389d1382571b50d06460fb3193e82c94af08bf13a27a28b14a5333"
+    },
+    "study/87s/row/6669bc78423e16d930b3@d5895ac09f54239df2f9bbbb92e35a8ce64089456c3e842d98c5541a4453f48d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "Mechanical trauma 5 15 min Evacuation",
+      "sha256": "506dd5167f0c5828070d8d1102fc188a926fc7ff73dc81fb92b9d0d9e21a92d5"
+    },
+    "study/87s/row/66d754d7a9b25f01cc22@08993953ef6c9e51e7c79b65b8b69c800c005801f93c3ac11f24d81044ed6258": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1367",
+      "firstSix": "Push far enough approximately 1 inch",
+      "sha256": "3b45631ac6720f6066e5709bb97cba786f8651bf22a81e8e13511040a8fd72e9"
+    },
+    "study/87s/row/66d754d7a9b25f01cc22@81d184a7326fa20c2716c53f599dd1e6be1682e8af69a85d8941329866df28e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "Tap water enema 500 mL per",
+      "sha256": "0d24718febeefe6793b14920f2bba906b494277b4b7aeb7a1201d261983f48e1"
+    },
+    "study/87s/row/66d754d7a9b25f01cc22@a0aa6b927cdffa38c6ac6000f73fd3c3304d9b51e9b54dc9c8352c57db3845e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1377",
+      "firstSix": "The onset of action of suppositories",
+      "sha256": "5b3053ce5d9600d85c913c1dd2a9fd7c222c6f8b93a3af7234bc72f194083001"
+    },
+    "study/87s/row/66d754d7a9b25f01cc22@a7b8ef8e74e6fff55a38928e6dc487d44a46f55063a757f61e216cea5de167ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1367",
+      "firstSix": "Push far enough approximately 1 inch",
+      "sha256": "3b45631ac6720f6066e5709bb97cba786f8651bf22a81e8e13511040a8fd72e9",
+      "conversions": [
+        {
+          "from": "1 inch",
+          "to": "2.5 cm"
+        }
+      ]
+    },
+    "study/87s/row/66d754d7a9b25f01cc22@d3375917ee21a06a02fbdc13f67c8c5a146dd1fe9269c1452ccbc646d5f02c61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1374",
+      "firstSix": "Soapsuds enema 1500 mL per rectum",
+      "sha256": "ae95a55fcbdc8c7be6f1f30d04f97ff248b160de914c5a69c90ce843add8f539"
+    },
+    "study/87s/row/77767e17c58ac95fbe34@77767e17c58ac95fbe3420fb07ddf8fd4c1b9b92c2f893dd9b583054c3b3cb87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/7cfa66f0485551ab4809@7cfa66f0485551ab4809fa14237261a24145bf99dd042396757381c6df16396a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/c0b6f7af680aae618f3a@c0b6f7af680aae618f3ac36d842690b960c3fd1eb646929fe3df0393e8e3fb14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/c3bd9cbebb427037e77f@c3bd9cbebb427037e77fb2a438829b02c92323a0de090105157ff91730e7f31d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/row/e30965d8caebd0087bc1@e30965d8caebd0087bc137008a6cc9904729b189dd960829702824ffc687accb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "b660edcb29752dff008e552657d31089f2011bd2f50db0f2ae0af8b4c3b8339f"
+    },
+    "study/87s/row/f69f74bb57fccade0230@f69f74bb57fccade02307f399010e991064faf585567ef77f85a80aa56cb9343": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "b660edcb29752dff008e552657d31089f2011bd2f50db0f2ae0af8b4c3b8339f"
+    },
+    "study/87s/sentence/01737e7a9f1886f4aa94@01737e7a9f1886f4aa94d03fe6d5520675f5356d9b59217094bc777fe497a846": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/sentence/03dacc533d4c18725ca8@03dacc533d4c18725ca81b3f2ec2bef0f4146a671d3d8d2b4510daa1c685cc49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-3 COMPLICATIONS OF CONSTIPATION IN",
+      "sha256": "4aca83d288f682278907edbd3cdb073476ea563a8899d0773cd0a78504d82e8f"
+    },
+    "study/87s/sentence/18002bb7ddb7b6fc24f5@18002bb7ddb7b6fc24f54a162444570d575c7b38601c17332639b5eaa904b27e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "b660edcb29752dff008e552657d31089f2011bd2f50db0f2ae0af8b4c3b8339f"
+    },
+    "study/87s/sentence/1c87e7b5eb4444b51ab5@1c87e7b5eb4444b51ab5e111c713f60cd63b19adf226ff81e3e0630cafdbaad1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Anorectal Function In normal defecation colonic",
+      "sha256": "345c62791f2f0c2d69298c73dbfc71fe8ccb3a3e92e0b0110fa2654240e1e950"
+    },
+    "study/87s/sentence/1ef52b42dfd39b3e3943@1ef52b42dfd39b3e3943c09a4a8ae3dbaafa910d4da1a46a826440b581c485f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1311",
+      "firstSix": "The most significant complication of acute",
+      "sha256": "435a7433daa87c3805e101986388869892ef9e78abb90291b635b56a4fe44b2b"
+    },
+    "study/87s/sentence/1f0a2a803bdd6d712375@1f0a2a803bdd6d712375e62824a55a9553e7b04d548f593e7cc4c2a59369a05d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Poor evidence Level 3 insufficient because",
+      "sha256": "80c68b8d8a7c3cc006e2570c8e19917dce754d62f3ff86286ac7c6d0aafc544c"
+    },
+    "study/87s/sentence/23f07ef9d41a3fb70415@23f07ef9d41a3fb704154939cb9d832cb52b959551cf27aff1ff9c87b9c0ffaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1377",
+      "firstSix": "Treatment Options for Opioid-Induced Constipation Constipation",
+      "sha256": "3c84da9f0dd3bfb3774b3d9e1891600fd041a526930a6d137cc57213a6bcd813"
+    },
+    "study/87s/sentence/25a3f1bd9fc59f1b2300@25a3f1bd9fc59f1b2300f6889d9110f53ecf7e9535bee77df586dd0cfa963467": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Bristol stool type 1 and 2",
+      "sha256": "d66cfce821bf83c8ecd2ee4958455f466b0b142fe5eaa3cdd28d07946c30f4f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 312",
+          "firstSix": "Hard pellety stools occur with slow",
+          "sha256": "a503fccd843c27bd3491169dc83c911e2d1a286649e9f267c84500626c3f49a7"
+        }
+      ]
+    },
+    "study/87s/sentence/269b524a13251f0517b1@269b524a13251f0517b10f93313d18b2905d27315ee0c9095226806ecaf1289a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1362",
+      "firstSix": "A case-control study found that the",
+      "sha256": "26d9e1b6ceea3ecc251913aa19e7b726f58bf9350fa28b407b061b935ad72b83"
+    },
+    "study/87s/sentence/429a9daf12c2631d1077@429a9daf12c2631d10777de522633f1ab0cfcebcc8e08f905a54aa11a86a3e98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-3 COMPLICATIONS OF CONSTIPATION IN",
+      "sha256": "4aca83d288f682278907edbd3cdb073476ea563a8899d0773cd0a78504d82e8f"
+    },
+    "study/87s/sentence/48431deb196f6d3142e5@48431deb196f6d3142e5baf8d1b56ed9ad23d7de5a8347be86c5d5e817c3d9b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1355",
+      "firstSix": "Of older people reporting constipation in",
+      "sha256": "fd37c0a8279d406ed56222dd64a215661be6afe118c8a03b52a68217fe24b100"
+    },
+    "study/87s/sentence/4a27a19ea80d980381d3@4a27a19ea80d980381d3ec1572a180310637e8363d522a959bda3c52029e7d7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Fair evidence Level 2 results show",
+      "sha256": "e50f96855882a3ee4030f910949f1413476c34277207a0c17dd90ea990f67596"
+    },
+    "study/87s/sentence/652bd299cc03d6eb542d@652bd299cc03d6eb542d0f22d3967a9c02c7770d2cce5bc45342304500cf9734": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1367",
+      "firstSix": "Push far enough approximately 1 inch",
+      "sha256": "3b45631ac6720f6066e5709bb97cba786f8651bf22a81e8e13511040a8fd72e9",
+      "conversions": [
+        {
+          "from": "1 inch",
+          "to": "2.5 cm"
+        }
+      ]
+    },
+    "study/87s/sentence/6740a8e2ed66bb411d49@6740a8e2ed66bb411d498aa5d23d9f926b906cd6df056f331e9ca560fee78041": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1360",
+      "firstSix": "Patients with non Alzheimer dementias Parkinson",
+      "sha256": "618887c8e61bed0e6c84327881bd6a298f823de80568ac22e72e281527fc2ea1"
+    },
+    "study/87s/sentence/6bb3791ac03de1a8d476@6bb3791ac03de1a8d476160d8dcd7cdf741b3fc3d9e2619bf809ae9c4a9a61ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "IBS-C subtype includes more than one-fourth",
+      "sha256": "a82163670ca7dbb80ab33e576707820d20644c178a02ec6de579142c08ef3fcf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 312",
+          "firstSix": "Hard pellety stools occur with slow",
+          "sha256": "a503fccd843c27bd3491169dc83c911e2d1a286649e9f267c84500626c3f49a7"
+        }
+      ]
+    },
+    "study/87s/sentence/702e7d3e10cbe6f4e848@702e7d3e10cbe6f4e848166f897a97c40757da4b155fa9edf7700cf01af62520": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Anorectal Function In normal defecation colonic",
+      "sha256": "345c62791f2f0c2d69298c73dbfc71fe8ccb3a3e92e0b0110fa2654240e1e950"
+    },
+    "study/87s/sentence/760a10871313e1480f8e@760a10871313e1480f8e8258a6bed0087d26a32109b98a32a0a70c5b1795cef3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1368",
+      "firstSix": "A review of 400 colonoscopies in",
+      "sha256": "b54026d0b1fe4d0206672ccf04155d0f13f94df7a3bb6a46b10bb6f7acb1f4ab"
+    },
+    "study/87s/sentence/81210ef5a4c0d9bb667f@81210ef5a4c0d9bb667ff67c260670c680587f47d141c4824d192242b1a0a440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1355",
+      "firstSix": "Only 1 to 7 of both",
+      "sha256": "83d20f44d17724d5d9ced072829b6f77b544e36b29dc0a08c4b41ddbfa7d6345"
+    },
+    "study/87s/sentence/827580c85c5759f5a333@827580c85c5759f5a33384da0b0ff8b335f52be4a896e2689970602b401c6a9a": {
+      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "This includes identification and discontinuation of",
+      "sha256": "07043ebb830393bb7431293f53807a1e1f3e9b5a4f3fdb71944dda8c8278a04b"
+    },
+    "study/87s/sentence/9079f7c3755b811a1ab3@9079f7c3755b811a1ab35da1a652de31d09f0d4a90ba607b73189b22a0e3ec6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Type 1 Separate hard lumps like",
+      "sha256": "d176ae15ffd1af7865275e6d99350e77394275569b6307fe6fafc1e8ff29b239"
+    },
+    "study/87s/sentence/9f1881e9911234deac59@9f1881e9911234deac594d8cc7cbeb2a701059d569ff3623b6f81b7255a21101": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1360",
+      "firstSix": "Diabetes Mellitus A Turkish study of",
+      "sha256": "4bcc483466af3e5b4a1daadd7a87d946494eb4a65f006617e0422b9e721b2eba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1360",
+          "firstSix": "Stroke Constipation affects 60 of those",
+          "sha256": "c03d94fe33cd92ad437e79c2654dbce1aedd5deb63a50b2f310ef1164ce34eb7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1361",
+          "firstSix": "In a questionnaire study in Japan",
+          "sha256": "7f60d4aff8ddf8ebe7d5200bee7313df9f0ab9c469a8136241d919c6b435762e"
+        }
+      ]
+    },
+    "study/87s/sentence/ad852dbc86e740388ea2@ad852dbc86e740388ea28f68bcbaccf39cd5ed70fef3a86a318567fcd1eb3d46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1370",
+      "firstSix": "Abdominal Massage Abdominal massage added to",
+      "sha256": "c76b2f5c1e9bd2043c5430f1a4e29b4eb03132e8b6fd434902fb17cd9c864b99"
+    },
+    "study/87s/sentence/ae3ee5eeea5205fcbcb8@ae3ee5eeea5205fcbcb8d6c19dbdd5996e750d890a54eb80e7bf65ae5c625a2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-3 COMPLICATIONS OF CONSTIPATION IN",
+      "sha256": "4aca83d288f682278907edbd3cdb073476ea563a8899d0773cd0a78504d82e8f"
+    },
+    "study/87s/sentence/b55db7882471ef3922e7@b55db7882471ef3922e7d44d82a5b373170a6d35f1ab384b8cad0d9b511f0d96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1372",
+      "firstSix": "Senna in combination with bulking agents",
+      "sha256": "9cc87b530428d4c655bac69901228bf0781d7860d45ffaf360c5bd1cfb16c53b"
+    },
+    "study/87s/sentence/b5616c3ac5ba5b305125@b5616c3ac5ba5b30512511c43c690c03dfa5e7270e9221cb3e053956d0ce85bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "This is followed promptly by reflex",
+      "sha256": "62a695b0645048a0d883f4389267a99325ac46e5e2b740f61d629d94d0187884"
+    },
+    "study/87s/sentence/c792f12e43cc7a7dc535@c792f12e43cc7a7dc5356454010272cfe3d40d295e0d07890d8456e9a10ca14f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1357",
+      "firstSix": "Anorectal Function In normal defecation colonic",
+      "sha256": "345c62791f2f0c2d69298c73dbfc71fe8ccb3a3e92e0b0110fa2654240e1e950"
+    },
+    "study/87s/sentence/d0811ff7f21b11e5bf7a@d0811ff7f21b11e5bf7a4f59206d09f7dcafaeec4760c9a54b3670577826b0a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-3 COMPLICATIONS OF CONSTIPATION IN",
+      "sha256": "4aca83d288f682278907edbd3cdb073476ea563a8899d0773cd0a78504d82e8f"
+    },
+    "study/87s/sentence/d5c5189d1968edb811ad@d5c5189d1968edb811ad23fe65e54f242943027c78449dd763dd5815d5d3f53d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1311",
+      "firstSix": "The overall prognosis of patients with",
+      "sha256": "302451227800d8bf1872a71438f705f652d7e62e8ac6e6e228bc215f2ceab4b4"
+    },
+    "study/87s/sentence/dc3ff49c1f85826d5671@dc3ff49c1f85826d56711c602a413fa0fc3c864ab5f008aad91993a2f0a41817": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1354",
+      "firstSix": "Good evidence Level 1 consistent results",
+      "sha256": "d4eb359cb4533027f4a9ac8eeb91d206a1d615fe82a80fc391ee0b6bc84db704"
+    },
+    "study/87s/sentence/e96c9251656dc9b69b9a@e96c9251656dc9b69b9a48c7f5af2a2e535de7f69c44bef5c8f1831a3e2b6125": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1360",
+      "firstSix": "Botulinum toxin injected into the puborectalis",
+      "sha256": "f663929209d6f92ecefd9f147d223d3354b73167bf5a236de9d78a37155de006"
+    },
+    "study/87s/sentence/edaed858045e03868f5f@edaed858045e03868f5ffd16da81538912fd20cee0a4bd6e6981ba45bf427e33": {
+      "source": "guidelines/PMC10186802-WSES-2023-sigmoid-volvulus-consensus-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "After colonoscopic detorsion followed by conservative",
+      "sha256": "754aa68fec5f7e9a61636d9c023d6648c487b748719a07d329431cec1ee26fb8"
+    },
+    "study/87s/sentence/f76fb97c7eaae7558597@f76fb97c7eaae7558597feea07ca1aa50b447a0997b1f1c352bfb90924d608a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1358",
+      "firstSix": "Relax EAS decreased sphincter pressure",
+      "sha256": "52a472f9cc52b0a4838f862019acfe41dc7730e6c9da1aefe14c00945f016004",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1358",
+          "firstSix": "Relax puborectalis muscle",
+          "sha256": "732ec77e5264b25e073f9d4d450e1af644f5e44da74834f8fb1596c7ec552395"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1358",
+          "firstSix": "Contract diaphragm abdomen and rectal muscles",
+          "sha256": "0a14bb75c088392e8c6c58fad10bceb6307a9eb0933db90a07fa0ff778c9a84b"
+        }
+      ]
+    },
+    "study/87s/sentence/f7c340ebd5096a18419b@f7c340ebd5096a18419b7fd27215cd155c0f02d1e19cb46781fbcd0595ff1ac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1366",
+      "firstSix": "Continue the massage for approximately 10",
+      "sha256": "1b1752ccea68fd646f1573a6da83457ba5fbcdde07de73dbb3ac71b21e086e24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1366",
+          "firstSix": "Massage your abdomen with firm but",
+          "sha256": "a07b64907b7c500cd2e8d953eefed6bb43540f06e813d2abb9a42217778e6704"
+        }
+      ]
+    },
+    "study/87s/sentence/fdf2cba671ad289dfeda@fdf2cba671ad289dfeda294d9b9f9d7a1c7010776ace63531dbf2c53bd3c18d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1360",
+      "firstSix": "Pelvic dyssynergia affects 60 of people",
+      "sha256": "14d70d8537e7ab3d7684ecd3092663bf2e4e547ea7173ee730558898fa0da003"
     }
   },
   "corrections": {
@@ -660683,8 +662447,8 @@
       "change": "b0c7839f3da69cc8fddfc038c8ad526fd3852cf8136a0f506fe87fa865f82947"
     },
     "study/105s": {
-      "issue": "t3-2612/s105/105s",
-      "change": "d7cf21fe984cd0030c042f5b35528159a20eed57beab3fcb48068a2ccb47057c"
+      "issue": "back2-2712/b/105s",
+      "change": "39da0a5a2447b934b96c9b2044d2a64a14afc3bf046300564e431ddf78c4d08e"
     },
     "study/106s": {
       "issue": "unity-2712/106s",
@@ -660843,12 +662607,12 @@
       "change": "6e29ab67d56962485cbad8480052b04e2a197aa89c37af46156a395d47e34460"
     },
     "study/43s": {
-      "issue": "unity-2712/43s",
-      "change": "21e31e996cad993daecbc2bc41a042bbe27684de2cdca92708e8bfd6bc2bd975"
+      "issue": "back2-2712/b/43s",
+      "change": "5069c0d276d1f4448ef09ff47d5cd834c248f28388f9b92db38d349310ba21b1"
     },
     "study/44s": {
-      "issue": "t6-2712/s44/44s",
-      "change": "7073f1406d1e1ac623686e3d8981980365821d364c6bfbbdd2147c75933217e4"
+      "issue": "back2-2712/b/44s",
+      "change": "c6b1b5b3b215b38d8505ec198f6c5cd246ea78a4b92bf6b3ad93618204f4aa9b"
     },
     "study/45s": {
       "issue": "unity-2712/45s",
@@ -661011,8 +662775,8 @@
       "change": "3b0cab452618d9bc7451dc130db3783d5c00a92f35389cf3f55556e3d7cbe985"
     },
     "study/81s": {
-      "issue": "t3-2612/s81/81s",
-      "change": "009ef073643f19462aa1b69b60022bec96a79c8990c21233fa4286dbc8235ec8"
+      "issue": "back2-2712/b/81s",
+      "change": "edf47561b642f6148e21f7013fdc1642c69be939e0158facb1d14f1dd3e72382"
     },
     "study/82s": {
       "issue": "t15-2712/s82/82s",
@@ -661035,8 +662799,8 @@
       "change": "96c4cdd8d5cbc9ece130895cb71e314b7a4b65bbdfeb273a7f425aa9333512f1"
     },
     "study/87s": {
-      "issue": "t3-2612/s87/87s",
-      "change": "bb3996c98fc74267888c0f088132c7e74d47d9eb13a2bc68e479aa7fe6a924be"
+      "issue": "back2-2712/b/87s",
+      "change": "819e008ec564631035b5c506a978d62b9ac8126a2b0c8606a3032d7a253f8a4a"
     },
     "study/88s": {
       "issue": "t12-2712/s88/88s",

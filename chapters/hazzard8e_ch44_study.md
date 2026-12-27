@@ -6,6 +6,8 @@ Poor sleep in old age goes with illness more than with age. Before any sleeping 
 
 ## "I sleep badly": what is normal, and what is not
 
+Sleep runs in cycles of about **90 minutes**. Each goes from light non-REM sleep (N1, N2) to deep sleep (N3) and then to REM sleep, with vivid dreams and the skeletal muscles without tone.
+
 **Normal in old age**
 
 - It takes **longer to fall asleep**.
@@ -65,6 +67,7 @@ In one model, three Ps feed insomnia. They are predisposing (anxiety), precipita
 | In bed far longer than asleep | **Sleep restriction**<br>Limit time in bed to diary sleep duration plus 15 minutes.<br>Fixed wake time, no naps. |
 | Fears harm from a bad night | **Cognitive therapy**<br>Challenge dysfunctional sleep worries to support adherence. |
 | The same trauma nightmare | **Imagery rehearsal for PTSD nightmares**<br>It may help. |
+| Tense, or worries in bed | **Relaxation, mindfulness and a fixed time by day for worrying**<br>They support the other parts. |
 
 **The next step of sleep restriction:** at 80% to 85% sleep efficiency, he goes to bed 15 minutes earlier. Repeat up to 8 hours, or what he needs.
 
@@ -77,13 +80,14 @@ Sleep restriction can make him sleepier at first, so warn about driving and fall
 - Regular hours.
 - No nap, or one a day of up to 30 minutes.
 - Exercise, not just before bed.
+- A bath before bed, and tai chi, help some patients.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–658</a>, <a href="?chapter=44#p661">661–662</a>; Harrison 22e, p. 215; Ham's 8e, p. 356; AASM insomnia drug guideline (Sateia et al.), 2017; AASM chronic insomnia combination treatment guideline (Buysse et al.), 2026; Brazilian Sleep Association insomnia guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bec9f7bc700b6732cb9a08cd">Asked 1x · 2022</a></p>
 
 ## Sleeping pills: what they give, how to stop one, which one if he must
 
-**Benzodiazepines** shorten sleep onset by about 10 minutes and add 30 to 60 minutes of sleep. They bring confusion, falls, fractures and tolerance, and rebound insomnia and withdrawal when stopped. They calm anxiety; Z-drugs generally do not.
+**Benzodiazepines** shorten sleep onset by about 10 minutes and add 30 to 60 minutes of sleep. They bring confusion, falls, fractures and tolerance, and rebound insomnia and withdrawal when stopped. They calm anxiety; Z-drugs generally do not. In Alzheimer disease they are linked with more pneumonia.
 
 **Exam:** Z-drugs (zolpidem, zaleplon, eszopiclone, zopiclone) **slightly shorten sleep onset** and hardly lengthen sleep (2020). Delirium, falls, fractures and crashes are as with benzodiazepines, so Beers says to avoid them.
 
@@ -113,13 +117,15 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 
 In mild-to-moderate Alzheimer dementia, suvorexant added about half an hour of sleep and shortened the time awake, but patients woke just as often<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
-Suvorexant is contraindicated in narcolepsy and can impair driving. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations.
+Suvorexant is contraindicated in narcolepsy and can impair driving. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
 
 > Current practice (not the book): Exam: suvorexant is the only drug specifically approved for insomnia in Alzheimer dementia. Now: it is approved for insomnia in general, not for dementia specifically. <span class="study-source-link">— Belsomra label, 2025</span>
 
-**Half-life, shortest first.** Long-acting drugs carry over to the next day.
+**Half-life, shortest first.** Long-acting drugs carry over to the next day. A short-acting drug suits the patient who cannot fall asleep, an intermediate-acting one the patient who wakes.
 
-- Zolpidem 3 hours in older adults
+- Zaleplon 1 hour
+- Ramelteon 2.6 hours in older adults
+- Zolpidem 3 hours in older adults (10 in liver cirrhosis)
 - Eszopiclone 6 hours
 - Temazepam 8.8 hours
 - Suvorexant 12 hours
@@ -127,7 +133,7 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 - Lemborexant 17 to 19 hours
 - Mirtazapine 31 to 39 hours in older adults
 
-If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>.
+If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>. The others start low: eszopiclone 1 mg (up to 2), zaleplon 5 mg (up to 10), temazepam 7.5 mg (up to 30).
 
 ### Not for sleep
 
@@ -135,6 +141,7 @@ If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="stud
 - **All benzodiazepines**, above all long-acting flurazepam and quazepam (next-day effects). Beers accepts them for seizures, withdrawal, severe generalized anxiety, anesthesia, and REM sleep behavior disorder, but there melatonin comes first.
 - **Antipsychotics such as quetiapine**, unless a serious psychiatric illness needs them: they raise mortality in dementia. Itraconazole and other strong CYP3A4 inhibitors raise the quetiapine level.
 - **Barbiturates** (dependence, overdose at low doses), **alcohol**, and **kava** (liver damage).
+- **Valerian:** good evidence is missing, and the products are not standardized.
 - **Three or more brain-active drugs** (falls, fractures): antiepileptics, gabapentinoids, antidepressants, antipsychotics, benzodiazepines, Z-drugs, opioids, muscle relaxants.
 
 **Melatonin** (<a href="?chapter=24s&amp;focus=full#sleep-melatonin">for whom and how</a>) may help him fall asleep, but the American panel finds the evidence insufficient, as for trazodone and mirtazapine<span class="study-source-link"> (AGS, 2025)</span>.
@@ -192,7 +199,7 @@ If he stays on zolpidem, give 5 mg, or 6.25 mg extended-release<span class="stud
 
 **Kicks on a sleep study are not yet a disease.** Periodic limb movement disorder (PLMD) needs at least 15 an hour, and disturbed sleep or sleepiness by day that nothing else explains better. Restless legs, REM sleep behavior disorder, narcolepsy and untreated sleep apnea must be excluded first<span class="study-source-link"> (AASM, 2025)</span>, so treat the apnea before counting kicks again.
 
-Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely.
+Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely. So do 70% of patients with REM sleep behavior disorder and 45% to 65% of those with narcolepsy.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–652</a>, <a href="?chapter=44#p654">654–655</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM 2025 RLS/PLMD guideline; FDA warning on complex sleep behaviors, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eebcff8ec2efad1443c4bb06">Asked 1x · 2024</a></p>
@@ -209,7 +216,7 @@ The papers also describe it as “nightmares” at least 90 minutes into the nig
 
 RBD is often the first sign of Parkinson disease, dementia with Lewy bodies or multiple system atrophy (the synucleinopathies). It can come years before the other signs, or after them. Of patients with isolated RBD (no known cause), up to 90% develop one of these diseases over 10 to 15 years in Hazzard, half within 12 years in Harrison.
 
-So do a neurologic examination, and before you explain the risk, find out how much he wants to know. RBD also occurs in narcolepsy, where an SSRI can make it worse.
+So do a neurologic examination, and before you explain the risk, find out how much he wants to know. RBD also occurs in narcolepsy, where an SSRI can make it worse. It is also linked with stroke, multiple sclerosis and normal pressure hydrocephalus, and with Guillain-Barré syndrome, Tourette syndrome and autism.
 
 ### How it is proven
 
@@ -250,6 +257,8 @@ Patients may report only insomnia. Those with dementia or aphasia may pace, mass
 
 RLS is more common in women, in chronic kidney failure, in iron deficiency and with a family history. The evening onset and the relief on moving help to tell it from neuropathy, but the two often stand together. Parkinson disease is another frequent companion.
 
+Women have it 1.5 to 2 times as often as men, and patients with chronic kidney failure two to five times as often as others.
+
 ### First what makes it worse
 
 In every patient, start by removing what makes it worse<span class="study-source-link"> (AASM, 2025)</span>:
@@ -279,7 +288,7 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 | **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> |
 | **Levodopa: only as needed** | Carbidopa/levodopa 25/100 to 25/200 mg, for infrequent symptoms |
 | **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg |
-| **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>. |
+| **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>.<br>Doses: clonazepam 0.25–2 mg, temazepam 15–30 mg. |
 
 **Exam:** magnesium is the drug that does not fit (2024). It is often suggested, as for leg cramps, but it is **not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>.
 
@@ -312,17 +321,22 @@ Other clues:
 - In **stable heart failure**, waking breathless can be hard to tell from sleep apnea, so order a sleep study.
 - With **an opioid** and any sleep complaint, think of central apnea and look at the dose.
 - A crowded throat, or a neck above 43 cm in men or 41 cm in women. Neck and BMI predict less reliably with age.
+- Sleepiness by day. The **Epworth Sleepiness Scale** measures it: he rates from 0 to 3 how easily he would doze when he reads, watches TV or sits in a car. **Above 10** is too sleepy. It does not show whether the cause is apnea.
 
 **Obstructive or central**
 
 | Look at | Obstructive (OSA) | Central |
 | --- | --- | --- |
 | Chest and belly | Effort goes on | No effort |
-| Who | Obesity, male sex, older age, menopause | Heart failure first (breathing waxes and wanes). Stroke, opioids, atrial fibrillation, chronic kidney disease |
+| Who | Obesity, male sex, older age, menopause<br>Low thyroid function | Heart failure first (breathing waxes and wanes). Stroke, opioids, atrial fibrillation, chronic kidney disease |
+
+**Mixed** events have parts of both, and one patient can have both kinds.
 
 ![Figure 44-2: Obstructive sleep apnea shows continued respiratory effort, whereas central sleep apnea lacks effort (p. 645)](hazzard8e_ch44_figure44-2.webp)
 
-The apnea-hypopnea index (AHI) counts events of at least 10 seconds per hour of sleep. **Above 15**, or **above 5** with significant symptoms or related illness, is sleep apnea. **Above 30** is severe.
+The apnea-hypopnea index (AHI) counts events of at least 10 seconds per hour of sleep. **Above 15**, or **above 5** with significant symptoms or related illness, is sleep apnea. **Above 30** is severe. An apnea is a full stop of the airflow, a hypopnea a partial one. By grade, 5 to 14 is **mild** and 15 to 29 is **moderate**.
+
+**A night in the sleep laboratory** records brain waves, eye movements and muscle tone, so it shows the sleep stage. It also records the airflow and the effort of chest and belly. Most home tests record only airflow, effort and oxygen.
 
 Home sleep apnea testing (HSAT) is only for patients with a high pretest probability of OSA and no significant cardiopulmonary disease.
 
@@ -335,7 +349,7 @@ Home sleep apnea testing (HSAT) is only for patients with a high pretest probabi
 | Atrial fibrillation or an alpha-blocker | Avoid peripheral arterial tone home devices. This does not apply to home tests of airflow and effort. |
 | A negative home test, still suspected | It never excludes OSA. It usually cannot tell whether he slept. |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–649</a>, <a href="?chapter=47#p704">Ch. 47 p. 704</a>; Harrison 22e, pp. 2278–2282</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–649</a>, <a href="?chapter=47#p704">Ch. 47 p. 704</a>; Harrison 22e, pp. 2278–2282; Harrison 22e, p. 2280; Ham's 8e, p. 360</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Keep him on CPAP, and what to do if he cannot
@@ -343,6 +357,8 @@ Home sleep apnea testing (HSAT) is only for patients with a high pretest probabi
 CPAP is the first treatment. It improves sleepiness, quality of life and mood, and is well tolerated past age 80. Mild-to-moderate dementia is no contraindication.
 
 CPAP modestly lowers blood pressure in hypertensive patients and supports sinus rhythm after atrial fibrillation cardioversion. Large trials have not shown fewer cardiovascular events, but adherence was poor.
+
+**After a year only 50% to 70% still use it.** An early visit, clear expectations, humidified air and a comfortable mask each help a little. An automatic machine (APAP) finds the right pressure without a night in the laboratory.
 
 A patient with minimal symptoms may decline. A **sleepy driver** must be urged to accept treatment and not to drive while sleepy.
 
@@ -373,6 +389,7 @@ If he cannot tolerate CPAP, modest treatments together may be enough.
 | --- | --- |
 | Mild to moderate, own teeth | **Mandibular advancement device**<br>It removes fewer events but is worn more regularly, so results are probably equal.<br>Jaw joint pain and bite changes occur. |
 | Without teeth | **Tongue-retaining device**<br>Less studied, probably weaker. |
+| Mild, or cannot bear anything else | **Nasal valves (EPAP)**<br>They make breathing out harder, and this holds the airway open. Less well tested. |
 | Worse on his back | **Side sleeping**<br>A vibrating device can prompt the patient to turn onto the side. |
 | Asking for surgery | **Palate surgery (UPPP) or jaw advancement**<br>Surgery is less effective than CPAP. Jaw advancement works best, but many decline it. UPPP results vary. |
 | Overweight | **Weight loss**<br>It is the best prevention. |
@@ -383,7 +400,7 @@ If he cannot tolerate CPAP, modest treatments together may be enough.
 
 ### Central apnea in heart failure
 
-Start with CPAP. If central events go on, oxygen at night may be added.
+Start with CPAP. If central events go on, oxygen at night may be added. Many patients need a machine with two pressures and a back-up rate (bilevel). Patients with obesity-hypoventilation syndrome mostly respond to CPAP alone.
 
 **Exam:** no adaptive servo-ventilation when the ejection fraction is below 45%, because mortality rose. With a preserved ejection fraction it can ease symptoms.
 
@@ -419,9 +436,11 @@ Sundowning may also be a clock disturbance.
 
 ## How common it is, and why it matters
 
-Insomnia affects about **30% to 48%** of people over 65, REM sleep behavior disorder about 2% of those over 60, and restless legs, in this chapter, up to 8% of older adults.
+Insomnia affects about **30% to 48%** of people over 65, REM sleep behavior disorder about 2% of those over 60, and restless legs, in this chapter, up to 8% of older adults. Insomnia often lasts: in one study a third still had it in a severe form after 4 years.
 
 In most studies the risk of obstructive sleep apnea rises until **age 70**, then levels off. Central apnea keeps getting more common. Obstructive apnea is often missed, particularly in women.
+
+Central apnea is two to three times as common at 65 to 90 as at 39 to 64. In middle age, moderate to severe apnea was found in 6% of women and 13% of men.
 
 Broken sleep and falling oxygen in sleep apnea are linked with high blood pressure, diabetes and disease of the coronary and brain arteries.
 
@@ -454,7 +473,7 @@ Poor sleep is linked with cognitive decline, nursing home placement and death. I
 | What hypnotics gain | Z-drugs only slightly shorten the time to fall asleep.<br>Benzodiazepines: about 10 minutes sooner, and 30 to 60 minutes more sleep. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>; Beers, 2023</span> · <span class="exam-chip">2020</span> |
 | Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
 | Blood pressure drug that disturbs sleep | Exam: with insomnia on enalapril, bisoprolol, valsartan and doxazosin, review bisoprolol, the beta-blocker, first. | <span class="study-source-link"><a href="?chapter=44#p658">p. 658</a></span> · <span class="exam-chip">2022</span> |
-| Apnea-hypopnea index | Sleep-disordered breathing (SDB): above 15, or above 5 with significant symptoms or comorbidity.<br>Above 30 is severe. Each event lasts at least 10 seconds. | <span class="study-source-link"><a href="?chapter=44#p644">p. 644</a>, <a href="?chapter=44#p645">p. 645</a></span> |
+| Apnea-hypopnea index | Sleep-disordered breathing (SDB): above 15, or above 5 with significant symptoms or comorbidity.<br>Above 30 is severe. Each event lasts at least 10 seconds.<br>By grade: 5 to 14 is mild, 15 to 29 moderate. | <span class="study-source-link"><a href="?chapter=44#p644">p. 644</a>, <a href="?chapter=44#p645">p. 645</a></span> |
 | Insomnia drugs if CBT-I fails | For a short trial, these may be safer: doxepin 3 or 6 mg, ramelteon 8 mg, or an orexin antagonist. | <span class="study-source-link"><a href="?chapter=44#p660">p. 660</a>, <a href="?chapter=44#p661">p. 661</a></span> |
 | Continuous positive airway pressure (CPAP) | Well tolerated over 80 and in mild to moderate dementia. Cost effective over 65.<br>5 to 20 cm H2O. Only 50% to 70% still adhere at 1 year. | <span class="study-source-link"><a href="?chapter=44#p649">p. 649</a></span> |
 | Central sleep apnea in heart failure | An estimated 50% or more of stable heart failure patients have some form of SDB.<br>Exam: no adaptive servo-ventilation (ASV) if the ejection fraction is below 45%.<br>Now: the American guideline allows it there only in experienced centers with close follow-up; the European one advises against it. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a>, <a href="?chapter=44#p649">p. 649</a></span> |
@@ -463,7 +482,7 @@ Poor sleep is linked with cognitive decline, nursing home placement and death. I
 | Dopamine agonists in restless legs | Ropinirole 0.25 to 4 mg, 2 hours before bed.<br>Pramipexole 0.125 to 0.5 mg.<br>Augmentation: 2% to 15% a year on long-acting agents. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> |
 | Periodic limb movement disorder (PLMD) | At least 15 movements an hour on polysomnography, with disturbed sleep or daytime sleepiness. Exclude RLS, RBD, narcolepsy and untreated sleep apnea.<br>Up to 45% of older adults have the movements, often without symptoms. | <span class="study-source-link"><a href="?chapter=44#p651">p. 651</a>, <a href="?chapter=44#p652">p. 652</a></span> |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Tables 44-6</a>–<a href="?chapter=44#book-table-44-9">44-9</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Tables 44-6</a>–<a href="?chapter=44#book-table-44-9">44-9</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>.; Harrison 22e, p. 2280</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7049069651d5b4f5ebce9c85,mcq-722507b469ee330def4732a6,mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06,mcq-b279e83e228404a30ed965fe,mcq-c6818d990da1a7ac4b1db4da,mcq-bec9f7bc700b6732cb9a08cd,mcq-9263ca029323c02206b33370,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
