@@ -106,7 +106,7 @@ In a later trial in older adults with NSTEMI, a third of them frail, invasive ca
 - The ST elevation has fallen by half or more: angiography within 2 to 24 hours.
 - It has fallen by less than half, the pain goes on, or he is unstable: rescue PCI at once.
 
-**It is forbidden** after an intracranial hemorrhage at any time, after a stroke in the past year, with a pressure above 180 or 110, a suspected aortic dissection or active internal bleeding. With an anticoagulant weigh it carefully<span class="study-source-link"> (Harrison 22e, p. 2120)</span>.
+**Fibrinolysis is forbidden** after an intracranial hemorrhage at any time, after a stroke in the past year, with a pressure above 180 or 110, a suspected aortic dissection or active internal bleeding. With an anticoagulant weigh it carefully<span class="study-source-link"> (Harrison 22e, p. 2120)</span>.
 
 **Drowsy, vomiting or weak on one side after fibrinolysis:** hold the anticoagulant, and CT of the head at once<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
