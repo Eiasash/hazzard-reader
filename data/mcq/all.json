@@ -1171,7 +1171,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**At age 84, a mortality benefit from routine screening mammography has not been established in randomized trials. Women older than 75 were not included.**\n\n**A. אין אינדיקציה לבדיקת ממוגרפיה היות וסרטן שד מאוד נדיר בגיל זה.** Breast cancer still occurs in older women. The evidence gap concerns what screening achieves at her age.\n**B. סרטן שד בגיל מבוגר הוא בעל פרוגנוזה טובה יותר.** Tumors can be less aggressive biologically in older women. That does not guarantee a better prognosis for her.\n**C. אין הוכחה מחקרית ליעילות ממוגרפיה למניעת תמותה בנשים מעל לגיל 75.** A lack of trial evidence above age 75 leaves the mortality benefit uncertain.\n**D. לא ניתן להסביר. הבדיקה אינה בסל הבריאות משיקולים כלכליים בלבד.** The economic argument is incomplete. Models suggest screening can be cost-effective for some older women.\n\nTrap: Ask about the time needed for a mortality benefit. Screening is most likely to help women expected to live more than 10 years.\n\nReference · Hazzard 8e, ch. 11, pp. 160–162, Table 11-1, and ch. 89, pp. 1395–1396; Hazzard 8e, p. 1405.",
+    "explanation": "**At age 84, a mortality benefit from routine screening mammography has not been established in randomized trials. Women older than 75 were not included.**\n\n**A. אין אינדיקציה לבדיקת ממוגרפיה היות וסרטן שד מאוד נדיר בגיל זה.** Rarity is not the reason: breast cancer becomes much more common with age. What is missing at 84 is proof that screening saves lives.\n**B. סרטן שד בגיל מבוגר הוא בעל פרוגנוזה טובה יותר.** Tumors in older women are often less aggressive, yet deaths from breast cancer are not fewer. So a good prognosis cannot be promised to her, and it says nothing about what a mammogram would add.\n**C. אין הוכחה מחקרית ליעילות ממוגרפיה למניעת תמותה בנשים מעל לגיל 75.** No trial included women older than 75. The only one with women of 70 to 74 had few of them, and found no fewer deaths from breast cancer. In Israel the health basket covers a mammogram every 2 years from age 50 to 74.\n**D. לא ניתן להסביר. הבדיקה אינה בסל הבריאות משיקולים כלכליים בלבד.** There is a medical reason to explain, not only a financial one. The benefit above 75 is unproven, and with a mammogram every 2 years 14% to 27% of these women have a false alarm within 10 years.\n\nTrap: It is tempting to reassure her with a better prognosis, because tumors in old age are often less aggressive. But that describes the tumor, not the benefit of a mammogram. Screening is most likely to help women expected to live more than 10 years.\n\nReference · Hazzard 8e, ch. 11, pp. 160–162, Table 11-1, and ch. 89, pp. 1395–1396; Hazzard 8e, p. 1405. Israel Ministry of Health, periodic checkups in older age, mammography, 2026, p. 5.",
     "ref": "Hazzard 7e · p. 1428,1441,1443",
     "images": [],
     "topic": 44,
@@ -1194,28 +1194,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אין אינדיקציה לבדיקת ממוגרפיה היות וסרטן שד מאוד נדיר בגיל זה.** Breast cancer still occurs in older women. The evidence gap concerns what screening achieves at her age."
+          "body": ". אין אינדיקציה לבדיקת ממוגרפיה היות וסרטן שד מאוד נדיר בגיל זה.** Rarity is not the reason: breast cancer becomes much more common with age. What is missing at 84 is proof that screening saves lives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". סרטן שד בגיל מבוגר הוא בעל פרוגנוזה טובה יותר.** Tumors can be less aggressive biologically in older women. That does not guarantee a better prognosis for her."
+          "body": ". סרטן שד בגיל מבוגר הוא בעל פרוגנוזה טובה יותר.** Tumors in older women are often less aggressive, yet deaths from breast cancer are not fewer. So a good prognosis cannot be promised to her, and it says nothing about what a mammogram would add."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אין הוכחה מחקרית ליעילות ממוגרפיה למניעת תמותה בנשים מעל לגיל 75.** A lack of trial evidence above age 75 leaves the mortality benefit uncertain."
+          "body": ". אין הוכחה מחקרית ליעילות ממוגרפיה למניעת תמותה בנשים מעל לגיל 75.** No trial included women older than 75. The only one with women of 70 to 74 had few of them, and found no fewer deaths from breast cancer. In Israel the health basket covers a mammogram every 2 years from age 50 to 74."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לא ניתן להסביר. הבדיקה אינה בסל הבריאות משיקולים כלכליים בלבד.** The economic argument is incomplete. Models suggest screening can be cost-effective for some older women."
+          "body": ". לא ניתן להסביר. הבדיקה אינה בסל הבריאות משיקולים כלכליים בלבד.** There is a medical reason to explain, not only a financial one. The benefit above 75 is unproven, and with a mammogram every 2 years 14% to 27% of these women have a false alarm within 10 years."
         }
       ]
     ],
@@ -1244,7 +1244,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask about the time needed for a mortality benefit. Screening is most likely to help women expected to live more than 10 years.\n\nReference · Hazzard 8e, ch. 11, pp. 160–162, Table 11-1, and ch. 89, pp. 1395–1396; Hazzard 8e, p. 1405."
+        "text": "\nTrap: It is tempting to reassure her with a better prognosis, because tumors in old age are often less aggressive. But that describes the tumor, not the benefit of a mammogram. Screening is most likely to help women expected to live more than 10 years.\n\nReference · Hazzard 8e, ch. 11, pp. 160–162, Table 11-1, and ch. 89, pp. 1395–1396; Hazzard 8e, p. 1405. Israel Ministry of Health, periodic checkups in older age, mammography, 2026, p. 5."
       }
     ]
   },
@@ -55312,7 +55312,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Chest pressure with ST-segment depression is end-organ ischemia, so her transfusion cutoff is 8 g/dL. Her hemoglobin of 7.6 g/dL is below it, so she needs red cells now.**\n\n**A. Start every-other-day oral iron.** Oral iron treats her iron deficiency, but for acute symptomatic anemia the most effective treatment is transfusion. Oral iron would be right if the same 7.6 g/dL came without ischemic symptoms, because it is above the 7 g/dL cutoff for the general population.\n**B. Give intravenous iron sucrose.** Intravenous iron also treats the iron deficiency, but it does not replace transfusion while the anemia is causing ischemia. After the transfusion it would be right if oral iron did not correct the anemia or she could not tolerate it.\n**C. Transfuse packed red cells.** Transfusion is the most effective treatment for acute symptomatic anemia, and new chest pressure at 7.6 g/dL is exactly that. Her iron still has to be replaced afterwards, and oral iron is sufficient in most cases of iron deficiency anemia.\n**D. Start weekly epoetin injections.** Epoetin is used for the anemia of end-stage renal disease and for myelodysplastic syndromes with moderate to severe anemia. Data in other causes of anemia are limited, and hers is iron deficiency from bleeding.\n\nTrap: It is tempting to start iron and hold the transfusion, because 7.6 g/dL is still above the familiar cutoff of 7 g/dL. But 7 g/dL is for the general population, and with symptoms of end-organ ischemia the cutoff is 8 g/dL.\n\nReference · Hazzard 8e, ch. 94, p. 1480.",
+    "explanation": "**Chest pressure with ST-segment depression is end-organ ischemia, so her transfusion cutoff is 8 g/dL. Her hemoglobin of 7.6 g/dL is below it, so she needs red cells now.**\n\n**A. Start every-other-day oral iron.** Oral iron treats her iron deficiency, but for acute symptomatic anemia the most effective treatment is transfusion. Oral iron would be right at the same 7.6 g/dL without ischemic symptoms and without known heart disease, where the cutoff is 7 g/dL. In known cardiovascular disease 8 g/dL may be chosen even without symptoms.\n**B. Give intravenous iron sucrose.** Intravenous iron also treats the iron deficiency, but it does not replace transfusion while the anemia is causing ischemia. After the transfusion it would be right if oral iron did not correct the anemia or she could not tolerate it.\n**C. Transfuse packed red cells.** Transfusion is the most effective treatment for acute symptomatic anemia, and new chest pressure at 7.6 g/dL is exactly that. Her iron still has to be replaced afterwards, and oral iron is sufficient in most cases of iron deficiency anemia.\n**D. Start weekly epoetin injections.** Epoetin is used for the anemia of end-stage renal disease and for myelodysplastic syndromes with moderate to severe anemia. Data in other causes of anemia are limited, and hers is iron deficiency from bleeding.\n\nTrap: It is tempting to start iron and hold the transfusion, because 7.6 g/dL is still above the familiar cutoff of 7 g/dL. But 7 g/dL is for the general population, and with symptoms of end-organ ischemia the cutoff is 8 g/dL.\n\nCurrent practice: In acute myocardial infarction the limit is higher today: transfusion is suggested below 10 g/dL (AABB, 2025). At 7.6 g/dL she needs blood by either limit.\n\nReference · Hazzard 8e, ch. 94, p. 1480. Carson et al., AABB red cell transfusion guideline, JAMA 2023. Pagano et al., AABB guideline on transfusion in acute myocardial infarction, 2025.",
     "ref": "Hazzard 8e, ch. 94, p. 1480",
     "images": [],
     "topic": 25,
@@ -55334,7 +55334,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start every-other-day oral iron.** Oral iron treats her iron deficiency, but for acute symptomatic anemia the most effective treatment is transfusion. Oral iron would be right if the same 7.6 g/dL came without ischemic symptoms, because it is above the 7 g/dL cutoff for the general population."
+          "body": ". Start every-other-day oral iron.** Oral iron treats her iron deficiency, but for acute symptomatic anemia the most effective treatment is transfusion. Oral iron would be right at the same 7.6 g/dL without ischemic symptoms and without known heart disease, where the cutoff is 7 g/dL. In known cardiovascular disease 8 g/dL may be chosen even without symptoms."
         }
       ],
       [
@@ -55384,7 +55384,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to start iron and hold the transfusion, because 7.6 g/dL is still above the familiar cutoff of 7 g/dL. But 7 g/dL is for the general population, and with symptoms of end-organ ischemia the cutoff is 8 g/dL.\n\nReference · Hazzard 8e, ch. 94, p. 1480."
+        "text": "\nTrap: It is tempting to start iron and hold the transfusion, because 7.6 g/dL is still above the familiar cutoff of 7 g/dL. But 7 g/dL is for the general population, and with symptoms of end-organ ischemia the cutoff is 8 g/dL.\n\nCurrent practice: In acute myocardial infarction the limit is higher today: transfusion is suggested below 10 g/dL (AABB, 2025). At 7.6 g/dL she needs blood by either limit.\n\nReference · Hazzard 8e, ch. 94, p. 1480. Carson et al., AABB red cell transfusion guideline, JAMA 2023. Pagano et al., AABB guideline on transfusion in acute myocardial infarction, 2025."
       }
     ],
     "content_changed": true
@@ -62577,7 +62577,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Choose Mohs micrographic surgery. Recurrence at the previous excision site makes this a high-risk basal cell carcinoma despite the modest size on his back.**\n\n**A. Standard excision with 4-mm margins.** The proposed margin is at the narrow end of the usual 4 to 10 mm range and offers less reassurance for a recurrent lesion.\n**B. Electrodesiccation and curettage.** Curettage is better suited to low-risk lesions or patients unable to tolerate an operation.\n**C. Fractionated radiation therapy.** Consider radiation if surgery is contraindicated or would have an unacceptable functional result.\n**D. Mohs micrographic surgery.** Examining the tissue in layers allows assessment of nearly the entire margin while preserving healthy skin.\n\nTrap: Do not let the standard excision margin depend on diameter alone. The trunk threshold above 19 mm is only one way to identify high risk.\n\nReference · Hazzard 8e, pp. 1460–1462, Table 93-2.",
+    "explanation": "**Choose Mohs micrographic surgery. Recurrence at the previous excision site makes this a high-risk basal cell carcinoma despite the modest size on his back.**\n\n**A. Standard excision with 4-mm margins.** Standard excision would suit a new tumor of 12 mm on the back, where size makes it high risk only above 19 mm. His has come back, and a high-risk tumor needs wider or fully checked margins.\n**B. Electrodesiccation and curettage.** Curettage is better suited to low-risk lesions or patients unable to tolerate an operation.\n**C. Fractionated radiation therapy.** Consider radiation if surgery is contraindicated or would have an unacceptable functional result.\n**D. Mohs micrographic surgery.** Examining the tissue in layers allows assessment of nearly the entire margin while preserving healthy skin.\n\nTrap: Do not let the standard excision margin depend on diameter alone. The trunk threshold above 19 mm is only one way to identify high risk.\n\nReference · Hazzard 8e, pp. 1460–1462, Table 93-2.",
     "ref": "Hazzard 8e, pp. 1460–1462, Table 93-2",
     "images": [],
     "topic": 26,
@@ -62599,7 +62599,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Standard excision with 4-mm margins.** The proposed margin is at the narrow end of the usual 4 to 10 mm range and offers less reassurance for a recurrent lesion."
+          "body": ". Standard excision with 4-mm margins.** Standard excision would suit a new tumor of 12 mm on the back, where size makes it high risk only above 19 mm. His has come back, and a high-risk tumor needs wider or fully checked margins."
         }
       ],
       [
@@ -167819,19 +167819,19 @@
     "id": "mcq-4adf25ce6341971ebdd52dc8",
     "sourceIndex": 1937,
     "kind": "practice",
-    "q": "An 80-year-old woman with hormone receptor-positive breast cancer has bone and liver metastases with mild bone pain and has not yet been treated for them. Scans 4 weeks apart show the liver metastases doubling in size. She walks unaided. What is the best next step?",
+    "q": "An 80-year-old woman with hormone receptor-positive breast cancer has bone and liver metastases with mild bone pain and has not yet been treated for them. Scans 4 weeks apart show the liver metastases doubling in size, and her bilirubin has risen to 3.4 mg/dL. She walks unaided. What is the best next step?",
     "o": [
       "Letrozole plus a cyclin-dependent kinase 4/6 inhibitor",
       "Denosumab to lower skeletal-related events",
       "Palliative radiation to the painful bone lesion",
-      "Chemotherapy using one drug at a time"
+      "Systemic chemotherapy"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Liver metastases doubling within weeks favor chemotherapy despite hormone receptor positivity. Give sequential single agents rather than a multidrug combination.**\n\n**A. Letrozole plus a cyclin-dependent kinase 4/6 inhibitor.** Her liver disease is progressing too rapidly for the usual trial of endocrine therapy.\n**B. Denosumab to lower skeletal-related events.** Denosumab reduces skeletal complications but cannot control the growing liver metastases.\n**C. Palliative radiation to the painful bone lesion.** Local radiation can ease bone pain but leaves the more urgent liver disease untreated.\n**D. Chemotherapy using one drug at a time.** One drug at a time generally matches combination chemotherapy in efficacy with less toxicity.\n\nTrap: When considering letrozole, compare the liver scans first because the pace of progression changes the usual initial treatment.\n\nReference · Hazzard 8e, pp. 1403–1405.",
+    "explanation": "**Liver metastases that double in 4 weeks and raise the bilirubin threaten her life. She needs chemotherapy now, although her tumor has hormone receptors.**\n\n**A. Letrozole plus a cyclin-dependent kinase 4/6 inhibitor.** This is the usual first treatment of a hormone receptor-positive tumor, as long as the metastases do not threaten life. Her rising bilirubin says that they do.\n**B. Denosumab to lower skeletal-related events.** Denosumab reduces skeletal complications but cannot control the growing liver metastases.\n**C. Palliative radiation to the painful bone lesion.** Local radiation can ease bone pain but leaves the more urgent liver disease untreated.\n**D. Systemic chemotherapy.** Chemotherapy is kept for visceral metastases that threaten life, as when the liver is about to fail. In most patients one drug after another works as well as a combination, with less toxicity. A combination is reserved for a crisis like hers, in which the tumor must shrink fast.\n\nTrap: It is tempting to start letrozole, because the receptors are positive and she walks unaided. But endocrine therapy comes first only when the metastases do not threaten life.\n\nCurrent practice: Fast growth alone may no longer call for chemotherapy (Harrison, 2025). In fast-growing visceral metastases one trial suggested the same survival with endocrine therapy and a CDK4/6 inhibitor.\n\nReference · Hazzard 8e, pp. 1403–1405; Harrison 22e, p. 640.",
     "ref": "Hazzard 8e, pp. 1403–1405",
     "images": [],
     "topic": 26,
@@ -167840,19 +167840,18 @@
     "chapterTitle": "BREAST DISEASE",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v851",
-      "route": "unpark",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89",
-      "locator": "Hazzard 8e, pp. 1403–1405",
+      "source": "Hazzard 8e and Harrison 22e",
+      "locator": "Hazzard 8e, p. 1403; Harrison 22e, p. 640",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T01:56:07+00:00"
+      "release": "v1087",
+      "changedAt": "2026-12-27T07:11:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Letrozole plus a cyclin-dependent kinase 4/6 inhibitor.** Her liver disease is progressing too rapidly for the usual trial of endocrine therapy."
+          "body": ". Letrozole plus a cyclin-dependent kinase 4/6 inhibitor.** This is the usual first treatment of a hormone receptor-positive tumor, as long as the metastases do not threaten life. Her rising bilirubin says that they do."
         }
       ],
       [
@@ -167873,13 +167872,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chemotherapy using one drug at a time.** One drug at a time generally matches combination chemotherapy in efficacy with less toxicity."
+          "body": ". Systemic chemotherapy.** Chemotherapy is kept for visceral metastases that threaten life, as when the liver is about to fail. In most patients one drug after another works as well as a combination, with less toxicity. A combination is reserved for a crisis like hers, in which the tumor must shrink fast."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Liver metastases doubling within weeks favor chemotherapy despite hormone receptor positivity. Give sequential single agents rather than a multidrug combination.**\n"
+        "text": "**Liver metastases that double in 4 weeks and raise the bilirubin threaten her life. She needs chemotherapy now, although her tumor has hormone receptors.**\n"
       },
       {
         "options": [
@@ -167902,7 +167901,7 @@
         ]
       },
       {
-        "text": "\nTrap: When considering letrozole, compare the liver scans first because the pace of progression changes the usual initial treatment.\n\nReference · Hazzard 8e, pp. 1403–1405."
+        "text": "\nTrap: It is tempting to start letrozole, because the receptors are positive and she walks unaided. But endocrine therapy comes first only when the metastases do not threaten life.\n\nCurrent practice: Fast growth alone may no longer call for chemotherapy (Harrison, 2025). In fast-growing visceral metastases one trial suggested the same survival with endocrine therapy and a CDK4/6 inhibitor.\n\nReference · Hazzard 8e, pp. 1403–1405; Harrison 22e, p. 640."
       }
     ],
     "content_changed": true
@@ -187612,7 +187611,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Postoperative anemia fits the timing after hip fracture fixation. Blood loss can lower hemoglobin while red cell size remains normal.**\n\n**A. אנמיה של Myelodysplastic Syndrome.** Myelodysplastic syndrome often affects other blood cell lines, yet his white cells and platelets are normal. Enlarged red cells would strengthen that diagnosis.\n**B. אנמיה של מחלה כרונית.** He had no known chronic illness before surgery. His serum iron and ferritin are both within their reference ranges.\n**C. אנמיה פוסט ניתוחית.** Blood loss during and after orthopedic surgery fits the isolated fall in hemoglobin better than a new marrow disorder.\n**D. אנמיה של חסר ברזל.** Ferritin below 30 ng/mL supports absolute iron deficiency. His value of 145 ng/mL makes depleted stores less likely.\n\nTrap: Inflammation can leave ferritin normal or high. In this case, interpret it alongside the recent operation and the rest of the blood count.\n\nReference · Hazzard 8e, p. 380; Hazzard 8e, Ch. 53, p. 802; Ch. 94, p. 1480; Harrison 22e, pp. 764–765, 767–768, 807, 815–816, 3883.",
+    "explanation": "**Postoperative anemia fits the timing after hip fracture fixation. Blood loss can lower hemoglobin while red cell size remains normal.**\n\n**A. אנמיה של Myelodysplastic Syndrome.** Myelodysplastic syndrome often affects other blood cell lines, yet his white cells and platelets are normal. Enlarged red cells would strengthen that diagnosis.\n**B. אנמיה של מחלה כרונית.** He had no known chronic illness before surgery. His serum iron and ferritin are both within their reference ranges.\n**C. אנמיה פוסט ניתוחית.** Blood loss during and after orthopedic surgery fits the isolated fall in hemoglobin better than a new marrow disorder.\n**D. אנמיה של חסר ברזל.** Ferritin below 30 ng/mL supports absolute iron deficiency. His value of 145 ng/mL makes depleted stores less likely.\n\nTrap: It is tempting to call it anemia of chronic disease, because his ferritin is near the top of the range. But inflammation lowers the serum iron, and his is normal. The hemoglobin fell after a fracture and an operation.\n\nReference · Hazzard 8e, p. 380; Hazzard 8e, Ch. 53, p. 802; Ch. 94, p. 1480; Harrison 22e, pp. 764–765, 767–768, 807, 815–816, 3883.",
     "ref": "GRS — Hematology",
     "images": [],
     "topic": 25,
@@ -187757,7 +187756,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inflammation can leave ferritin normal or high. In this case, interpret it alongside the recent operation and the rest of the blood count.\n\nReference · Hazzard 8e, p. 380; Hazzard 8e, Ch. 53, p. 802; Ch. 94, p. 1480; Harrison 22e, pp. 764–765, 767–768, 807, 815–816, 3883."
+        "text": "\nTrap: It is tempting to call it anemia of chronic disease, because his ferritin is near the top of the range. But inflammation lowers the serum iron, and his is normal. The hemoglobin fell after a fracture and an operation.\n\nReference · Hazzard 8e, p. 380; Hazzard 8e, Ch. 53, p. 802; Ch. 94, p. 1480; Harrison 22e, pp. 764–765, 767–768, 807, 815–816, 3883."
       }
     ]
   },
@@ -208735,7 +208734,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Exam: Among the choices, normal-sized cells, high ferritin, normal lactate dehydrogenase and raised creatinine favor renal anemia, which can respond to erythropoietin. Now: repeat creatinine after pneumonia before diagnosing chronic kidney disease or starting treatment.**\n\n**A. מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** Inflammation can lower serum iron while raising ferritin, as seen during her pneumonia. True iron deficiency can coexist, so clarify iron status before choosing intravenous iron.\n**B. בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** The history describes aortic stenosis without mentioning a prosthetic valve. Haptoglobin helps investigate hemolysis, but her normal lactate dehydrogenase makes brisk red cell destruction less likely.\n**C. מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** Chronic kidney failure can reduce erythropoietin production, and anemia develops at a GFR of around 35 mL/min. Check prior renal results and other causes of anemia before considering erythropoietin for confirmed chronic renal anemia.\n**D. בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Bone marrow biopsy is appropriate if myelodysplasia is suspected. Here the acute infection and abnormal renal result warrant assessment with a reticulocyte count and iron studies first.\n\nTrap: Low serum iron can suggest intravenous iron, but inflammation also restricts iron availability. Even a high ferritin cannot exclude a coexisting deficiency.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480; Harrison 22e, ch. 102, p. 764, and ch. 105, p. 791, Table 105-2, and p. 801. KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.1.1.2 and 1.1.3.2.",
+    "explanation": "**Exam: Among the choices, normal-sized cells, high ferritin, normal lactate dehydrogenase and raised creatinine favor renal anemia, which can respond to erythropoietin. Now: repeat creatinine after pneumonia before diagnosing chronic kidney disease or starting treatment.**\n\n**A. מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** A ferritin of 648 ng/mL makes empty iron stores unlikely. Her pneumonia keeps the iron locked in the stores, so the serum iron is low. Intravenous iron fits true iron deficiency when tablets fail, and it is usually withheld during pneumonia.\n**B. בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** The history describes aortic stenosis without mentioning a prosthetic valve. Haptoglobin helps investigate hemolysis, but her normal lactate dehydrogenase makes brisk red cell destruction less likely.\n**C. מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** Chronic kidney failure can reduce erythropoietin production, and anemia develops at a GFR of around 35 mL/min. Check prior renal results and other causes of anemia before considering erythropoietin for confirmed chronic renal anemia.\n**D. בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Myelodysplastic syndrome often brings large red cells, and later low white cells and platelets. Her red cells are of normal size, her white cells are normal and her platelets are not low. A marrow biopsy would be right if several counts were falling.\n\nTrap: It is tempting to give intravenous iron, because the serum iron is only 22. But inflammation lowers the serum iron while the ferritin stays high, as hers does.\n\nReference · Hazzard 8e, ch. 83, p. 1294, ch. 94, p. 1480, and ch. 95, p. 1484; Harrison 22e, ch. 102, pp. 764, 767, and ch. 105, p. 791, Table 105-2, and p. 801. KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.1.1.2 and 1.1.3.2. KDIGO 2026 anemia guideline, p. S46.",
     "ref": "Hazzard 8e · p. 1480",
     "images": [],
     "topic": 25,
@@ -208848,7 +208847,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** Inflammation can lower serum iron while raising ferritin, as seen during her pneumonia. True iron deficiency can coexist, so clarify iron status before choosing intravenous iron."
+          "body": ". מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** A ferritin of 648 ng/mL makes empty iron stores unlikely. Her pneumonia keeps the iron locked in the stores, so the serum iron is low. Intravenous iron fits true iron deficiency when tablets fail, and it is usually withheld during pneumonia."
         }
       ],
       [
@@ -208869,7 +208868,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Bone marrow biopsy is appropriate if myelodysplasia is suspected. Here the acute infection and abnormal renal result warrant assessment with a reticulocyte count and iron studies first."
+          "body": ". בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Myelodysplastic syndrome often brings large red cells, and later low white cells and platelets. Her red cells are of normal size, her white cells are normal and her platelets are not low. A marrow biopsy would be right if several counts were falling."
         }
       ]
     ],
@@ -208898,7 +208897,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low serum iron can suggest intravenous iron, but inflammation also restricts iron availability. Even a high ferritin cannot exclude a coexisting deficiency.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480; Harrison 22e, ch. 102, p. 764, and ch. 105, p. 791, Table 105-2, and p. 801. KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.1.1.2 and 1.1.3.2."
+        "text": "\nTrap: It is tempting to give intravenous iron, because the serum iron is only 22. But inflammation lowers the serum iron while the ferritin stays high, as hers does.\n\nReference · Hazzard 8e, ch. 83, p. 1294, ch. 94, p. 1480, and ch. 95, p. 1484; Harrison 22e, ch. 102, pp. 764, 767, and ch. 105, p. 791, Table 105-2, and p. 801. KDIGO 2024 Chronic Kidney Disease guideline, Practice Points 1.1.1.2 and 1.1.3.2. KDIGO 2026 anemia guideline, p. S46."
       }
     ]
   },
@@ -218197,7 +218196,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Alcohol consumption increases breast cancer risk. Moderate to heavy drinking is a recognized risk factor.**\n\n**A. וסת ראשונה בגיל מאוחר.** Earlier onset of menstruation and later menopause are associated with higher risk. A late first period reverses the first association.\n**B. לידות מרובות.** The relevant reproductive history is a first birth after age 30. A large number of births is not the risk factor listed here.\n**C. שתיית אלכוהול.** Alcohol has a recognized association with breast cancer even though evidence for many dietary factors is less clear.\n**D. תת משקל.** Postmenopausal obesity increases breast cancer risk. Low body weight would be a concern when assessing fracture risk.\n\nTrap: The word late can refer to different reproductive events. It raises concern for menopause or a first birth, while an early first period raises risk.\n\nReference · Hazzard 8e, pp. 541, 769, 1396; Harrison 22e, p. 633.",
+    "explanation": "**Alcohol consumption increases breast cancer risk. Moderate to heavy drinking is a recognized risk factor.**\n\n**A. וסת ראשונה בגיל מאוחר.** Earlier onset of menstruation and later menopause are associated with higher risk. A late first period reverses the first association.\n**B. לידות מרובות.** Many births lower the risk: women with five or more children have half the risk of women with none. The birth that raises it is a first one after age 30.\n**C. שתיית אלכוהול.** Alcohol has a recognized association with breast cancer even though evidence for many dietary factors is less clear.\n**D. תת משקל.** Postmenopausal obesity increases breast cancer risk. Low body weight would be a concern when assessing fracture risk.\n\nTrap: The word late can refer to different reproductive events. It raises concern for menopause or a first birth, while an early first period raises risk.\n\nReference · Hazzard 8e, pp. 541, 769, 1396; Harrison 22e, p. 633. National Cancer Institute, Reproductive History and Cancer Risk, 2016.",
     "ref": "Hazzard 8e · p. 1396",
     "images": [],
     "topic": 26,
@@ -218230,7 +218229,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". לידות מרובות.** The relevant reproductive history is a first birth after age 30. A large number of births is not the risk factor listed here."
+          "body": ". לידות מרובות.** Many births lower the risk: women with five or more children have half the risk of women with none. The birth that raises it is a first one after age 30."
         }
       ],
       [
@@ -218273,7 +218272,7 @@
         ]
       },
       {
-        "text": "\nTrap: The word late can refer to different reproductive events. It raises concern for menopause or a first birth, while an early first period raises risk.\n\nReference · Hazzard 8e, pp. 541, 769, 1396; Harrison 22e, p. 633."
+        "text": "\nTrap: The word late can refer to different reproductive events. It raises concern for menopause or a first birth, while an early first period raises risk.\n\nReference · Hazzard 8e, pp. 541, 769, 1396; Harrison 22e, p. 633. National Cancer Institute, Reproductive History and Cancer Risk, 2016."
       }
     ]
   },
@@ -223168,7 +223167,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**The erythrocyte sedimentation rate rises with age, particularly in women. An elevated result alone cannot confirm active joint inflammation in this patient.**\n\n**A. לאור גיל המטופלת ל-Rheumatoid Factor יש ערך מנבא חיובי גבוה ל-Rheumatoid Arthritis.** Rheumatoid factor becomes more common with age. A low positive result can therefore mislead.\n**B. לאור גיל המטופלת ESR היא בדיקה פחות ספציפית ועלולה להיות מוגברת גם ללא מחלת מפרקים פעילה.** At 82 her sedimentation rate can be elevated even in the absence of active arthritis.\n**C. השכיחות של Psoriatic Arthritis עולה עם הגיל ויש לשקול בדיקת HLA B27.** A genetic marker may help when chronic inflammatory back pain suggests a spondyloarthritis. Her symptoms involve the hands and knees.\n**D. כאבי פרקים ושינויים ניווניים במפרקים נפוצים מאוד בגיל זה ואין צורך בבירור נוסף.** Degenerative changes are common, but redness and swelling warrant assessment for inflammatory arthritis.\n\nTrap: A weakly positive rheumatoid factor could be incidental at her age. Look for objective joint inflammation before interpreting antibody results.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 783, and ch. 101, p. 1610; Harrison 22e, p. 2884; Harrison 22e, Ch. 382, p. 2941.",
+    "explanation": "**The erythrocyte sedimentation rate rises with age, particularly in women. An elevated result alone cannot confirm active joint inflammation in this patient.**\n\n**A. לאור גיל המטופלת ל-Rheumatoid Factor יש ערך מנבא חיובי גבוה ל-Rheumatoid Arthritis.** Age makes a positive result less telling, not more: up to 15% of older people have a low positive rheumatoid factor. Antibodies to cyclic citrullinated peptide (CCP) are more specific for rheumatoid arthritis.\n**B. לאור גיל המטופלת ESR היא בדיקה פחות ספציפית ועלולה להיות מוגברת גם ללא מחלת מפרקים פעילה.** At 82 her sedimentation rate can be elevated even in the absence of active arthritis.\n**C. השכיחות של Psoriatic Arthritis עולה עם הגיל ויש לשקול בדיקת HLA B27.** Psoriatic arthritis is thought of mainly below the age of 60, and no psoriasis is described here. HLA B27 would not settle it, because only 20% of patients with psoriatic arthritis carry it. It helps when chronic inflammatory back pain suggests axial spondyloarthritis.\n**D. כאבי פרקים ושינויים ניווניים במפרקים נפוצים מאוד בגיל זה ואין צורך בבירור נוסף.** Degenerative changes are common, but redness and swelling warrant assessment for inflammatory arthritis.\n\nTrap: It is tempting to accept the statement on rheumatoid factor, because age does change this test. But it changes it the other way: more people without the disease test positive.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 783, and ch. 101, p. 1610; Harrison 22e, pp. 2884, 2888; Harrison 22e, Ch. 382, pp. 2940–2941, 2945.",
     "ref": "Harrison · ch. 370 · no page supplied",
     "images": [],
     "topic": 77,
@@ -223186,7 +223185,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לאור גיל המטופלת ל-Rheumatoid Factor יש ערך מנבא חיובי גבוה ל-Rheumatoid Arthritis.** Rheumatoid factor becomes more common with age. A low positive result can therefore mislead."
+          "body": ". לאור גיל המטופלת ל-Rheumatoid Factor יש ערך מנבא חיובי גבוה ל-Rheumatoid Arthritis.** Age makes a positive result less telling, not more: up to 15% of older people have a low positive rheumatoid factor. Antibodies to cyclic citrullinated peptide (CCP) are more specific for rheumatoid arthritis."
         }
       ],
       [
@@ -223200,7 +223199,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". השכיחות של Psoriatic Arthritis עולה עם הגיל ויש לשקול בדיקת HLA B27.** A genetic marker may help when chronic inflammatory back pain suggests a spondyloarthritis. Her symptoms involve the hands and knees."
+          "body": ". השכיחות של Psoriatic Arthritis עולה עם הגיל ויש לשקול בדיקת HLA B27.** Psoriatic arthritis is thought of mainly below the age of 60, and no psoriasis is described here. HLA B27 would not settle it, because only 20% of patients with psoriatic arthritis carry it. It helps when chronic inflammatory back pain suggests axial spondyloarthritis."
         }
       ],
       [
@@ -223236,7 +223235,7 @@
         ]
       },
       {
-        "text": "\nTrap: A weakly positive rheumatoid factor could be incidental at her age. Look for objective joint inflammation before interpreting antibody results.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 783, and ch. 101, p. 1610; Harrison 22e, p. 2884; Harrison 22e, Ch. 382, p. 2941."
+        "text": "\nTrap: It is tempting to accept the statement on rheumatoid factor, because age does change this test. But it changes it the other way: more people without the disease test positive.\n\nReference · Hazzard 8e, ch. 52, pp. 780, 783, and ch. 101, p. 1610; Harrison 22e, pp. 2884, 2888; Harrison 22e, Ch. 382, pp. 2940–2941, 2945."
       }
     ]
   },
@@ -223257,7 +223256,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Aspirin is the clearest exception because it is not specifically named among the triggers. Omeprazole also earned credit, although it can cause subacute cutaneous lupus.**\n\n**A. Omeprazole.** Proton pump inhibitors such as omeprazole can trigger the subacute cutaneous form. Skin involvement and systemic disease are different claims.\n**B. Ramipril.** Ramipril belongs to a class of blood pressure drugs associated with drug-induced lupus.\n**C. Hydrochlorothiazide.** Hydrochlorothiazide is a recognized trigger. It can also aggravate subacute cutaneous lupus.\n**D. Aspirin.** NSAIDs are named as a group among the triggers, but aspirin is not named separately.\n\nTrap: Ramipril belongs to a class also used to reduce protein loss in selected patients with lupus nephritis. A therapeutic role does not exclude a possible drug reaction.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Aspirin is not itself named among the triggers of drug-induced lupus, but NSAIDs are, as are proton pump inhibitors, which are also linked to drug-induced subacute lupus.\n\nReference · Harrison 22e, pp. 414, 2835; Harrison 22e, Ch. 382, p. 2940.",
+    "explanation": "**Of her four drugs, aspirin is the one without a recognized link to drug-induced lupus. Hydrochlorothiazide, several angiotensin-converting enzyme (ACE) inhibitors and proton pump inhibitors are all associated with it.**\n\n**A. Omeprazole.** Omeprazole is a proton pump inhibitor, a class associated with drug-induced lupus. The class can also bring on or worsen the skin form, subacute cutaneous lupus.\n**B. Ramipril.** Ramipril belongs to a class of blood pressure drugs associated with drug-induced lupus.\n**C. Hydrochlorothiazide.** Hydrochlorothiazide is a recognized trigger. It can also aggravate subacute cutaneous lupus.\n**D. Aspirin.** Aspirin is linked to gout, not to lupus. Other nonsteroidal anti-inflammatory drugs are among the drugs associated with drug-induced lupus.\n\nTrap: Ramipril belongs to a class also used to reduce protein loss in selected patients with lupus nephritis. A therapeutic role does not exclude a possible drug reaction.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Aspirin is not itself named among the triggers of drug-induced lupus, but NSAIDs are, as are proton pump inhibitors, which are also linked to drug-induced subacute lupus.\n\nReference · Harrison 22e, pp. 414, 2835; Harrison 22e, Ch. 382, p. 2940.",
     "ref": "Harrison · ch. 370 · p. 2847; Table 370-2 (Q97)",
     "images": [],
     "topic": 54,
@@ -223276,7 +223275,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Omeprazole.** Proton pump inhibitors such as omeprazole can trigger the subacute cutaneous form. Skin involvement and systemic disease are different claims."
+          "body": ". Omeprazole.** Omeprazole is a proton pump inhibitor, a class associated with drug-induced lupus. The class can also bring on or worsen the skin form, subacute cutaneous lupus."
         }
       ],
       [
@@ -223297,13 +223296,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Aspirin.** NSAIDs are named as a group among the triggers, but aspirin is not named separately."
+          "body": ". Aspirin.** Aspirin is linked to gout, not to lupus. Other nonsteroidal anti-inflammatory drugs are among the drugs associated with drug-induced lupus."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aspirin is the clearest exception because it is not specifically named among the triggers. Omeprazole also earned credit, although it can cause subacute cutaneous lupus.**\n"
+        "text": "**Of her four drugs, aspirin is the one without a recognized link to drug-induced lupus. Hydrochlorothiazide, several angiotensin-converting enzyme (ACE) inhibitors and proton pump inhibitors are all associated with it.**\n"
       },
       {
         "options": [
@@ -234696,7 +234695,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Dry mouth and orthostatic hypotension fit Lambert-Eaton myasthenic syndrome (LEMS) alongside his weak proximal muscles and depressed reflexes. Small-cell lung cancer strengthens the association.**\n\n**A. בבדיקת דם נוגדנים נגד רצפטורי אצטילכולין.** Antibodies to acetylcholine receptors would support myasthenia gravis, where the tendon reflexes are usually preserved.\n**B. חזר לאחרונה מטיול למזרח הרחוק עם אכילה בשווקים.** Contaminated food could suggest botulism. Gradual weakness over months with small-cell lung cancer points to a different neuromuscular disorder.\n**C. Exophthalmos ו- TSH נמוך.** Thyrotoxicosis causes proximal myopathy but with hyperreflexia, the opposite of the depressed reflexes found here.\n**D. למטופל יש אורטוסטטיזם ופה יבש.** Autonomic symptoms such as dry mouth and orthostasis, with depressed reflexes, distinguish LEMS from myasthenia gravis and support the diagnosis.\n\nTrap: In someone struggling to rise from a chair, ask about lightheadedness on standing as well as leg weakness.\n\nReference · Harrison 22e, pp. 3627–3628, 3033; Hazzard 8e, p. 1424.",
+    "explanation": "**Dry mouth and orthostatic hypotension fit Lambert-Eaton myasthenic syndrome (LEMS) alongside his weak proximal muscles and depressed reflexes. Small-cell lung cancer strengthens the association.**\n\n**A. בבדיקת דם נוגדנים נגד רצפטורי אצטילכולין.** Antibodies to acetylcholine receptors would support myasthenia gravis, where the tendon reflexes are usually preserved. His reflexes are reduced. In Lambert-Eaton syndrome with this cancer, the antibodies are against the P/Q-type calcium channel.\n**B. חזר לאחרונה מטיול למזרח הרחוק עם אכילה בשווקים.** Contaminated food could suggest botulism. Gradual weakness over months with small-cell lung cancer points to a different neuromuscular disorder.\n**C. Exophthalmos ו- TSH נמוך.** Thyrotoxicosis causes proximal myopathy but with hyperreflexia, the opposite of the depressed reflexes found here.\n**D. למטופל יש אורטוסטטיזם ופה יבש.** Autonomic symptoms such as dry mouth and orthostasis, with depressed reflexes, distinguish LEMS from myasthenia gravis and support the diagnosis.\n\nTrap: It is tempting to think of myasthenia gravis, because it also weakens the proximal muscles. But his reflexes are reduced and he has small-cell lung cancer. Ask about a dry mouth and lightheadedness on standing.\n\nReference · Harrison 22e, pp. 3626–3628, 3033; Hazzard 8e, p. 1424.",
     "ref": "Harrison · ch. 459 · p. 3628",
     "images": [],
     "topic": 56,
@@ -234713,7 +234712,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בבדיקת דם נוגדנים נגד רצפטורי אצטילכולין.** Antibodies to acetylcholine receptors would support myasthenia gravis, where the tendon reflexes are usually preserved."
+          "body": ". בבדיקת דם נוגדנים נגד רצפטורי אצטילכולין.** Antibodies to acetylcholine receptors would support myasthenia gravis, where the tendon reflexes are usually preserved. His reflexes are reduced. In Lambert-Eaton syndrome with this cancer, the antibodies are against the P/Q-type calcium channel."
         }
       ],
       [
@@ -234763,7 +234762,7 @@
         ]
       },
       {
-        "text": "\nTrap: In someone struggling to rise from a chair, ask about lightheadedness on standing as well as leg weakness.\n\nReference · Harrison 22e, pp. 3627–3628, 3033; Hazzard 8e, p. 1424."
+        "text": "\nTrap: It is tempting to think of myasthenia gravis, because it also weakens the proximal muscles. But his reflexes are reduced and he has small-cell lung cancer. Ask about a dry mouth and lightheadedness on standing.\n\nReference · Harrison 22e, pp. 3626–3628, 3033; Hazzard 8e, p. 1424."
       }
     ]
   },
@@ -777055,7 +777054,7 @@
     "id": "mcq-aea8e8560da00e1606d6e0b1",
     "sourceIndex": 45094,
     "kind": "practice",
-    "q": "A healthy 74-year-old woman has a 2-cm estrogen receptor-positive invasive carcinoma and a normal axillary examination. She asks for lumpectomy. At age 35 she received chest radiation for Hodgkin disease. Which local treatment do you advise?",
+    "q": "A healthy 74-year-old woman has a 3.5-cm estrogen receptor-positive invasive carcinoma and a normal axillary examination. She asks for lumpectomy. At age 35 she received chest radiation for Hodgkin disease. Which local treatment do you advise?",
     "o": [
       "Lumpectomy, then breast irradiation and letrozole",
       "Lumpectomy, then letrozole alone",
@@ -777067,7 +777066,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Choose simple mastectomy followed by letrozole for this exam case. The decisive history is therapeutic chest irradiation for Hodgkin disease.**\n\n**A. Lumpectomy, then breast irradiation and letrozole.** She already received radiation to the chest, so another breast course needs specialist review.\n**B. Lumpectomy, then letrozole alone.** Some older women with receptor-positive tumors up to 3 cm can omit radiation after lumpectomy if they take endocrine therapy.\n**C. Letrozole alone, without surgery.** She is healthy enough for surgery. Endocrine therapy alone can suit someone unable to undergo anesthesia.\n**D. Simple mastectomy, then letrozole.** Healthy older women generally tolerate this operation well. Her estrogen receptor status supports endocrine treatment afterwards.\n\nTrap: First decide whether lumpectomy is suitable. Only then ask whether radiation could be omitted afterwards.\n\nKey note: Hazzard treats prior therapeutic chest irradiation as an exclusion. By contrast, the American Society of Breast Surgeons considers prior breast or mantle radiation a relative contraindication, leaving room for individual assessment.\n\nReference · Hazzard 8e, Ch. 89, pp. 1400, 1402–1403. American Society of Breast Surgeons, Resource Guide on Breast Conserving Surgery, 2026, Table 1, p. 2.",
+    "explanation": "**Lumpectomy of a 3.5 cm tumor needs radiation afterwards, and her chest has already been irradiated for Hodgkin disease. Advise simple mastectomy and then letrozole.**\n\n**A. Lumpectomy, then breast irradiation and letrozole.** Lumpectomy with radiation would fit if her chest had not been treated before. Earlier therapeutic radiation to the chest is one of the reasons not to conserve the breast.\n**B. Lumpectomy, then letrozole alone.** Letrozole without radiation after lumpectomy is for older women with a receptor-positive tumor of up to 3 cm. Hers measures 3.5 cm.\n**C. Letrozole alone, without surgery.** She is healthy enough for surgery. Endocrine therapy alone can suit someone unable to undergo anesthesia.\n**D. Simple mastectomy, then letrozole.** Healthy older women generally tolerate this operation well. Radiation after it is generally advised for a tumor above 5 cm or four or more involved nodes; hers is 3.5 cm and her axilla feels normal. Her estrogen receptors support letrozole afterwards.\n\nTrap: It is tempting to grant her the lumpectomy, because many older women can go without radiation after it. But that holds up to 3 cm.\n\nKey note: Hazzard treats prior therapeutic chest irradiation as an exclusion. By contrast, the American Society of Breast Surgeons considers prior breast or mantle radiation a relative contraindication, leaving room for individual assessment.\n\nReference · Hazzard 8e, Ch. 89, pp. 1400, 1402–1403. American Society of Breast Surgeons, Resource Guide on Breast Conserving Surgery, 2026, Table 1, p. 2.",
     "ref": "Hazzard 8e, Ch. 89, pp. 1400, 1402–1403",
     "images": [],
     "topic": 26,
@@ -777079,21 +777078,22 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 89, pp. 1400, 1402–1403",
       "outcome": "VERIFIED",
-      "release": "v939"
+      "release": "v1087",
+      "changedAt": "2026-12-27T07:11:05+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lumpectomy, then breast irradiation and letrozole.** She already received radiation to the chest, so another breast course needs specialist review."
+          "body": ". Lumpectomy, then breast irradiation and letrozole.** Lumpectomy with radiation would fit if her chest had not been treated before. Earlier therapeutic radiation to the chest is one of the reasons not to conserve the breast."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lumpectomy, then letrozole alone.** Some older women with receptor-positive tumors up to 3 cm can omit radiation after lumpectomy if they take endocrine therapy."
+          "body": ". Lumpectomy, then letrozole alone.** Letrozole without radiation after lumpectomy is for older women with a receptor-positive tumor of up to 3 cm. Hers measures 3.5 cm."
         }
       ],
       [
@@ -777107,13 +777107,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Simple mastectomy, then letrozole.** Healthy older women generally tolerate this operation well. Her estrogen receptor status supports endocrine treatment afterwards."
+          "body": ". Simple mastectomy, then letrozole.** Healthy older women generally tolerate this operation well. Radiation after it is generally advised for a tumor above 5 cm or four or more involved nodes; hers is 3.5 cm and her axilla feels normal. Her estrogen receptors support letrozole afterwards."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Choose simple mastectomy followed by letrozole for this exam case. The decisive history is therapeutic chest irradiation for Hodgkin disease.**\n"
+        "text": "**Lumpectomy of a 3.5 cm tumor needs radiation afterwards, and her chest has already been irradiated for Hodgkin disease. Advise simple mastectomy and then letrozole.**\n"
       },
       {
         "options": [
@@ -777136,9 +777136,10 @@
         ]
       },
       {
-        "text": "\nTrap: First decide whether lumpectomy is suitable. Only then ask whether radiation could be omitted afterwards.\n\nKey note: Hazzard treats prior therapeutic chest irradiation as an exclusion. By contrast, the American Society of Breast Surgeons considers prior breast or mantle radiation a relative contraindication, leaving room for individual assessment.\n\nReference · Hazzard 8e, Ch. 89, pp. 1400, 1402–1403. American Society of Breast Surgeons, Resource Guide on Breast Conserving Surgery, 2026, Table 1, p. 2."
+        "text": "\nTrap: It is tempting to grant her the lumpectomy, because many older women can go without radiation after it. But that holds up to 3 cm.\n\nKey note: Hazzard treats prior therapeutic chest irradiation as an exclusion. By contrast, the American Society of Breast Surgeons considers prior breast or mantle radiation a relative contraindication, leaving room for individual assessment.\n\nReference · Hazzard 8e, Ch. 89, pp. 1400, 1402–1403. American Society of Breast Surgeons, Resource Guide on Breast Conserving Surgery, 2026, Table 1, p. 2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-42dfe7e32acf271212d48d0e",
@@ -845393,7 +845394,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The photograph shows a raised, pink, scaly plaque on his leg, favoring cutaneous squamous cell carcinoma.**\n\n**A. Benign seborrheic keratosis.** Benign keratoses can resemble this lesion, but its persistent pink crusted surface warrants evaluation.\n**B. Superficial spreading melanoma.** The dominant feature is surface keratin rather than a pattern of irregular pigmentation.\n**C. Cutaneous squamous cell carcinoma.** A rough pink plaque can develop central crusting or ulceration as it grows.\n**D. Morpheaform basal cell carcinoma.** A pale, poorly defined scar-like plaque would better fit this infiltrative subtype.\n\nTrap: A benign seborrheic keratosis can mimic a malignant lesion, so do not dismiss a persistent crusted plaque on appearance alone.\n\nReference · Hazzard 8e, ch. 93, pp. 1458–1460.",
+    "explanation": "**The photograph shows a raised pink plaque with a small crust on his leg, favoring cutaneous squamous cell carcinoma.**\n\n**A. Benign seborrheic keratosis.** Benign keratoses can resemble this lesion, but its persistent pink crusted surface warrants evaluation.\n**B. Superficial spreading melanoma.** The plaque is pink throughout, without the dark or mottled colors that a melanoma typically shows.\n**C. Cutaneous squamous cell carcinoma.** A rough pink plaque can develop central crusting or ulceration as it grows.\n**D. Morpheaform basal cell carcinoma.** A pale, poorly defined scar-like plaque would better fit this infiltrative subtype.\n\nTrap: A benign seborrheic keratosis can mimic a malignant lesion, so do not dismiss a persistent crusted plaque on appearance alone.\n\nReference · Hazzard 8e, ch. 93, pp. 1458–1460, 1464.",
     "ref": "Hazzard 8e, ch. 93, pp. 1458–1460",
     "images": [
       "data/mcq/images/a23ea910dcbba5fa7a3d.jpg"
@@ -845425,7 +845426,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Superficial spreading melanoma.** The dominant feature is surface keratin rather than a pattern of irregular pigmentation."
+          "body": ". Superficial spreading melanoma.** The plaque is pink throughout, without the dark or mottled colors that a melanoma typically shows."
         }
       ],
       [
@@ -845445,7 +845446,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The photograph shows a raised, pink, scaly plaque on his leg, favoring cutaneous squamous cell carcinoma.**\n"
+        "text": "**The photograph shows a raised pink plaque with a small crust on his leg, favoring cutaneous squamous cell carcinoma.**\n"
       },
       {
         "options": [
@@ -845468,7 +845469,7 @@
         ]
       },
       {
-        "text": "\nTrap: A benign seborrheic keratosis can mimic a malignant lesion, so do not dismiss a persistent crusted plaque on appearance alone.\n\nReference · Hazzard 8e, ch. 93, pp. 1458–1460."
+        "text": "\nTrap: A benign seborrheic keratosis can mimic a malignant lesion, so do not dismiss a persistent crusted plaque on appearance alone.\n\nReference · Hazzard 8e, ch. 93, pp. 1458–1460, 1464."
       }
     ],
     "he": {
