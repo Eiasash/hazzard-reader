@@ -135,7 +135,7 @@ For a dirty or colonized wound Hazzard also lists, for the same 10 to 15 minutes
 
 On a clean, healing wound do not use povidone-iodine, hypochlorite, hydrogen peroxide or acetic acid.
 
-Rinsing at low pressure (28 to 103 kPa), for example with a needle and syringe, lifts slough and fibrin.
+Rinsing at low pressure (4 to 15 psi), for example with a needle and syringe, lifts slough and fibrin.
 
 **Now:** Avoid antiseptics, because they destroy granulation tissue. Tap water will do. No cleanser is proven better<span class="study-source-link"> (Wound Healing Society, 2023)</span>.
 
