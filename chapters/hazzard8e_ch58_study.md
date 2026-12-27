@@ -20,9 +20,13 @@ The DSM-5 criteria:
 - struggles with commands of several steps
 - cannot repeat **5 digits forward or 3 backward**, or fails the months backward
 
+Illusions or hallucinations occur in about **15%** of cases, so a patient without them can still be delirious.
+
 **Hypoactive delirium** is the more common subtype in older adults and carries a **poorer overall prognosis**. The quiet, sleepy patient seems depressed or tired, and is often missed.
 
 Hyperactive delirium brings agitation. Mixed delirium swings between the two.
+
+Some patients show only part of the picture, above all while a delirium is resolving. This partial (subsyndromal) delirium also worsens the long-term outcome.
 
 **Delirium or another diagnosis**
 
@@ -59,7 +63,9 @@ The **Confusion Assessment Method (CAM)** needs **an acute onset with fluctuatio
 
 Disorganized thinking shows as incoherent speech or illogical ideas. The exam's patient believed his ward was a hotel.
 
-The **Ultra-Brief CAM (UB-CAM)** starts with the **UB-2**: the day of the week, then the months backward from December. One mistake leads to the 3-minute diagnostic CAM (3D-CAM).
+The **CAM-ICU** looks for the same four features with tasks that need no speech, so it also works in a ventilated patient.
+
+The **Ultra-Brief CAM (UB-CAM)** starts with the **UB-2**: the day of the week, then the months backward from December. One mistake leads to the 3-minute diagnostic CAM (3D-CAM). The 3D-CAM is a short interview that checks the same four features by the same rule.
 
 **RADAR** is the nurse's screen while giving medicines. It is positive with drowsiness, trouble following instructions or slowed movements<span class="study-source-link"> (Voyer et al., 2015)</span>.
 
@@ -84,7 +90,7 @@ A total of **4 or more** suggests possible delirium, and **1 to 3** possible cog
 
 End-stage dementia itself impairs attention and alertness. Find out what changed from baseline, and how fast.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–886</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a>; NICE Delirium Guideline CG103, 2023; Voyer et al., RADAR validation, 2015</p>
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–886</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a>; NICE Delirium Guideline CG103, 2023; Voyer et al., RADAR validation, 2015; Harrison 22e, p. 2298</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-e0b0fade0816cdb5edd41071,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501">Asked 4x · 2026, 2024</a></p>
 
 ## What brought it on: drugs first
@@ -118,7 +124,7 @@ Look for a drug added or changed recently. Ask about over-the-counter drugs: som
 | Tremor and poor coordination on lithium | **Lithium toxicity**, for example after an NSAID, even close to the usual blood level |
 | Drowsiness on gabapentin or pregabalin | **Check kidney function.** If it has fallen, reduce the dose. With an opioid, breathing can fail. |
 
-The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with sedative-hypnotics and threefold with opioids.
+The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with sedative-hypnotics and threefold with opioids. Any psychoactive drug raises it fourfold, and two or more raise it fivefold.
 
 ### What the patient brings (predisposing)
 
@@ -148,6 +154,7 @@ Major iatrogenic events, such as bleeding from over-anticoagulation, double the 
 Look for these too:
 
 - infection, sometimes without fever or leukocytosis
+- COVID-19, where delirium can come without the typical symptoms
 - fever with low blood pressure and no clear source: broad antibiotics, not the one chosen for an old urine culture
 - new diarrhea during an antibiotic: test for *Clostridioides difficile*
 - myocardial infarction or heart failure, with little pain or dyspnea
@@ -160,9 +167,11 @@ Look for these too:
 - dehydration, major surgery, or more than 10 days in the ICU
 - untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
 
+In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
+
 Confusion from the anesthetic comes right after waking and resolves quickly. Postoperative delirium may appear a week after surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216</p>
+<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216; <a href="?chapter=58#p889">Hazzard pp. 889</a>, <a href="?chapter=58#p890">890</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2300745d4729a76c5c6eaf36,mcq-af7e2902ab0c68c1979a7e51,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 6x · 2023, 2021, 2020</a></p>
 
 ## Which tests
@@ -182,6 +191,8 @@ Simultaneously confirm delirium, look for its causes, rule out the life-threaten
 | **Suspected nonconvulsive seizures** | EEG | Lip smacking raises the suspicion. |
 
 Lumbar puncture, brain imaging and EEG are probably indicated in fewer than 5% to 10% of cases.
+
+The EEG alone does not settle it: it misses **17%** of delirious patients and is falsely positive in **22%** of the others. It serves mainly to find hidden seizures and to tell delirium from a psychiatric illness.
 
 **EEG patterns**
 
@@ -215,6 +226,8 @@ Up to **50%** of cases may be preventable.
 
 These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40%**.
 
+The warm drink, relaxing music and back massage cut the use of sleeping medicines in hospital from 54% to 31%.
+
 **After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as a fast pulse that fluids do not correct.
 
 **Continuous pain** needs analgesia **around the clock** with rescue doses. He may be unable to report pain. **Exam:** for severe breakthrough pain, avoiding opioids was wrong.
@@ -239,6 +252,8 @@ These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40
 **Exam:** fighting only during dressing changes was no reason to start one. Look for pain and treat it<span class="study-source-link"> (NICE, 2023)</span>.
 
 **Before the first dose of haloperidol,** take an ECG and correct the electrolytes. **A long QTc rules it out**<span class="study-source-link"> (MHRA, 2021)</span>. With a long QTc or low potassium avoid quetiapine too. If palpitations come just before a faint, put him on a heart monitor, even after a normal ECG<span class="study-source-link"> (ESC, 2018)</span>.
+
+A QTc is long above **440 ms** in a man or **470 ms** in a woman. Above 500 ms, stop the drug<span class="study-source-link"> (British Heart Rhythm Society, 2019)</span>.
 
 **Haloperidol, step by step**
 
@@ -272,7 +287,7 @@ The choice over propofol holds when light sedation or less delirium matters most
 
 **Exam:** dexmedetomidine and slowly titrated **IV haloperidol** were both accepted for a ventilated patient pulling at his tube.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard pp. 887–889</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>; NICE Delirium Guideline CG103, 2023; AGS Postoperative Delirium Guideline, 2015; SCCM ICU Pain, Agitation and Delirium Guideline (PADIS) update, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard pp. 887–889</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>; NICE Delirium Guideline CG103, 2023; AGS Postoperative Delirium Guideline, 2015; SCCM ICU Pain, Agitation and Delirium Guideline (PADIS) update, 2025; British Heart Rhythm Society, QT prolongation on antipsychotics, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
 
 ## Can he consent
@@ -330,6 +345,14 @@ Of patients admitted to postacute care with delirium, over 50% were still deliri
 
 Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates are highest in ventilated intensive care patients. Up to 70%–85% of cases are unrecognized.
 
+**How often, by place**
+
+- intensive care: 16% to 82%
+- surgical wards: 8% to 58%
+- nursing homes and postacute care: up to 48%
+- emergency department: 8% to 27%
+- end of life: up to 83%
+
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a>, <a href="?chapter=58#p890">890</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8">Asked 1x · 2025</a></p>
 
@@ -343,7 +366,7 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 | What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
@@ -352,7 +375,7 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 | Delirium and dementia | Dementia raises the risk of delirium two- to fivefold.<br>Delirium can speed up existing dementia, and raises the risk of a later dementia. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2026</span> |
 | Mortality with delirium | Intensive care unit: fourfold in the hospital, sixfold at 6 months.<br>Emergency department: sevenfold at 6 months. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2022</span> |
 | Lumbar puncture, brain imaging and EEG | Probably indicated in fewer than 5% to 10% of cases.<br>Lumbar puncture is for fever with suspected meningitis or encephalitis. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2020</span> |
-| Drugs as a cause | Drugs contribute to 30% or more of cases.<br>Anticholinergics raise the risk 5- to 12-fold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Drugs as a cause | Drugs contribute to 30% or more of cases.<br>Anticholinergics raise the risk 5- to 12-fold.<br>Any psychoactive drug raises it fourfold, two or more fivefold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
 | Ultra-Brief CAM (UB-CAM) | Ask for the day of the week and the months backward.<br>A mistake leads to the 3-minute diagnostic CAM. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> |
 | Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
 | Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |

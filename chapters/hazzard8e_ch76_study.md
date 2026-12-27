@@ -31,6 +31,17 @@ So heart failure is missed in some patients, and in others it is blamed for a fi
 
 In a seated patient with leg edema, jugular pulsations above the clavicle point to volume overload<span class="study-source-link"> (Harrison 22e, pp. 1860–1861)</span>.
 
+<span id="nyha-class"></span>**NYHA class: how much heart failure limits him**
+
+| Class | What he can do |
+|---|---|
+| **I** | Ordinary activity causes no symptoms. |
+| **II** | Comfortable at rest. Ordinary activity, such as carrying heavy packages, may cause symptoms. |
+| **III** | Comfortable at rest. Less than ordinary activity, such as getting dressed, causes symptoms. |
+| **IV** | Symptoms at rest, and worse with any activity. |
+
+The class decides on some of the drugs and devices below.
+
 ### Physical signs
 
 The examination may be unremarkable even when the heart performs very poorly. Altered sensorium or Cheyne-Stokes breathing may be the only clue. These signs are **highly specific** for heart failure:
@@ -78,6 +89,13 @@ A patient whose ejection fraction has improved continues the treatment for HFrEF
 ### The stiff ventricle of old age
 
 Healthy aging hardly changes the ejection fraction and cardiac output at rest. The response to stress falls: high catecholamine levels desensitize the beta-adrenergic receptors, so heart rate and contractility rise less.
+
+**Four changes that lower the reserve of the old heart**
+
+- The heart answers less to catecholamines.
+- The large arteries stiffen, so the ventricle pumps against a higher load and systolic pressure rises.
+- The left ventricle relaxes and fills more slowly.
+- The mitochondria make less energy under stress.
 
 Normal aging delays early Doppler mitral inflow (E-wave) and causes left atrial (LA) enlargement. A stronger atrial contraction (A-wave) compensates and supplies **up to 30% to 40%** of LV end-diastolic volume.
 
@@ -135,7 +153,7 @@ Angiography and the stress test are for patients who could undergo revasculariza
 
 Weigh each test against the patient's other diseases, disability and goals. In a frail patient with severe diabetic nephropathy, angiography can lead to dialysis.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds)</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds); <a href="?chapter=76#p1181">Hazzard p. 1181</a>; Harrison 22e, p. 1982</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-551b3101ea16a79edb40dc20,mcq-1464838102c98ff3a34184c7,mcq-b2813530d13478a3f7078dae">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## What set it off
@@ -186,6 +204,7 @@ About **30% to 50%** of older adults with heart failure take at least one drug t
 | **Diltiazem and verapamil** | Weaken contraction | Avoid in reduced ejection fraction. |
 | **Pioglitazone and rosiglitazone** | Retain fluid | Avoid when the ejection fraction is below 50%<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
 | **Corticosteroids, estrogens and minoxidil** | Retain fluid | Check whether he still needs them. |
+| **Clonidine** | May disturb the circulation | Check whether he still needs it. |
 | **Too much beta blocker**, including eye drops such as timolol | Weakens contraction and slows the heart | Do not give it when the resting pulse is below 50. |
 | **Class Ia and Ic antiarrhythmics**: quinidine, procainamide, disopyramide, flecainide, propafenone | Depress the heart muscle | Avoid class Ic in reduced ejection fraction: it may raise mortality<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
 
@@ -200,9 +219,11 @@ Hypertension and coronary heart disease cause **more than 70%** of cases. In old
 
 - **Calcific aortic stenosis** is the valve disease that most often needs an intervention.
 - **Prosthetic valve dysfunction** is possible after any valve repair or replacement.
+- **Mitral regurgitation** comes from a prolapsing valve, a calcified annulus, vegetations, an ischemic papillary muscle or a dilated ventricle.
 - **Infective endocarditis** can be cured with drugs. Suspect it with persistent fever and a prosthetic or diseased valve. Consider it with fever, recent dental work or another procedure, and a new or worse murmur. Absence of fever or a murmur does not exclude it.
 - **Hypertensive hypertrophic cardiomyopathy** affects mostly older women, often with a calcified mitral annulus. Diastolic dysfunction is often severe, and the outflow tract may be obstructed.
 - **Myocarditis** can follow immune checkpoint inhibitors.
+- **Pericardial disease:** an effusion occasionally looks like heart failure. Constrictive pericarditis, for example after tuberculosis or radiation, is a rare cause.
 - **Takotsubo cardiomyopathy** is acute heart failure, usually after physical or psychological stress and mostly in women.
 
 In takotsubo cardiomyopathy no treatment is proven, but nitrates are reasonable for pulmonary edema, and magnesium for arrhythmias related to a prolonged QT interval<span class="study-source-link"> (Harrison 22e, p. 2019)</span>.
@@ -292,6 +313,8 @@ In an older patient, weigh each drug against frailty, cognitive impairment, life
 | Valsartan | 20 to 40 mg twice daily | 160 mg twice daily |
 | Candesartan | 4 to 8 mg daily | 32 mg daily |
 | Losartan | 25 to 50 mg daily | Up to 150 mg daily |
+
+Targets of other ACE inhibitors: quinapril 40 mg twice daily, fosinopril 40 mg daily, trandolapril 4 mg daily.
 
 ### Beta blockers
 
@@ -392,9 +415,13 @@ The patient should avoid more than **2 to 3 g of sodium** and more than **2 L of
 
 The sodium limit rests mainly on expert consensus, and a stricter one can do harm. Aggressive sodium restriction can cause hypovolemia, orthostasis and poorer renal perfusion, and it goes with poor calorie intake. A target below 1,500 mg/day did not reduce deaths or cardiovascular admissions<span class="study-source-link"> (Ezekowitz, Lancet, 2022)</span>.
 
+In postmenopausal women with heart failure the DASH diet and, a little less, the Mediterranean diet went with lower long-term mortality. DASH is rich in potassium, so take care in chronic kidney disease.
+
 A malnourished patient gains from intensive individual dietary counseling after discharge. In one trial, after 6 months of it, 27% had died or been hospitalized for HF at 1 year, against 61% in the comparison group.
 
 ### Follow-up after discharge
+
+In one study, 47% of patients aged 70 or older were back in hospital within 90 days.
 
 Disease management programs lower readmissions and deaths. Ideally, one designated provider coordinates education, daily weights, medication simplification, and social support.
 
@@ -415,7 +442,7 @@ Regular exercise is recommended for most patients. It may significantly improve 
 - **How long:** many start with as little as 2 to 5 minutes of slow walking. Add 1 to 2 minutes a session each week.
 - **How hard:** begin very light, then light. After several weeks, once he walks 20 to 30 minutes comfortably, he may raise the effort to moderate, not beyond.
 
-Judge the effort by how it feels, above all on a beta blocker, which slows the pulse. If he is unduly tired afterwards, it was too much.
+Judge the effort by how it feels, above all on a beta blocker, which slows the pulse. If he is unduly tired afterwards, it was too much. Without such a drug the highest pulse he can reach is about 208 minus 0.7 times his age.
 
 **Exercise waits when the patient has:**
 
@@ -483,7 +510,7 @@ Digoxin is for symptoms that persist on proper doses of other drugs. It cut HF a
 
 **Toxicity can occur at a therapeutic level.** Suspect it with nausea, confusion, visual changes, new arrhythmia or heart block. Hold digoxin and record serial ECGs. If symptoms are mild and the ECG shows no change, a lower dose may be enough. With potassium above **6.5 mmol/L** or a life-threatening arrhythmia, give digoxin antibody fragments at once<span class="study-source-link"> (digoxin consensus, 2023)</span>.
 
-Low potassium or magnesium, impaired kidneys and low body weight raise the risk.
+Low potassium or magnesium, impaired kidneys and low body weight raise the risk. So do chronic lung disease and amyloid heart disease.
 
 ### What to add to a beta blocker
 
@@ -568,7 +595,7 @@ Check the pulse during activity, not only at rest.
 | **Sacubitril/valsartan** | Heart failure admissions and cardiovascular deaths together did not fall significantly. | It may help women and patients with an ejection fraction of 40% to 50%. |
 | **Long-acting nitrate** | Isosorbide mononitrate did not improve quality of life or exercise capacity, and might reduce activity. | Not routinely. With a diuretic, it may relieve congestion, particularly orthopnea. |
 
-Calcium channel blockers have no large trials in HFpEF. They may help in atrial fibrillation, with caution, because they can lower cardiac output.
+Calcium channel blockers have no large trials in HFpEF. They may help in atrial fibrillation, with caution, because they can lower cardiac output. Sildenafil did not improve exercise capacity or clinical status.
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">pp. 1184–1188</a> (<a href="?chapter=76#book-table-76-11">Table 76-11</a>); AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Ahmed et al., Circulation 2006 (digoxin in diastolic heart failure)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-edd8a3bd4e1d30138e1e61de,mcq-84d3d5742962924755e8f0b3">Asked 2x · 2024, 2022</a></p>
@@ -608,6 +635,8 @@ Before each generator change, weigh again whether he still needs the defibrillat
 
 ### The mitral clip
 
+**Secondary** means that the dilated ventricle, not a diseased valve, makes the leak. It is severe at a regurgitant volume of 60 mL a beat, a fraction of 50% or an orifice of 0.40 cm², or more ([Valvular Heart Disease](?chapter=75s&focus=full#mitral-regurgitation-the-valve-or-the-ventricle)).
+
 Secondary mitral regurgitation often depends on the load, and may no longer be significant after diuretics and afterload reduction. So optimize these first, then assess the leak again.
 
 If it is still at least moderate-to-severe and he has symptoms, a multidisciplinary heart team that includes a geriatrician decides on the clip.
@@ -638,7 +667,7 @@ For refractory HFrEF, a left ventricular assist device (LVAD) improves symptoms,
 
 A palliative care consultation on the goals of care is part of the evaluation for an LVAD. Advanced comorbidity or frailty may make a patient unsuitable. Older recipients face higher gastrointestinal bleeding risk. Infection, stroke and pump thrombosis can also occur.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, p. 1999; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, p. 1999; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=76#p1171">Hazzard p. 1171</a>; <a href="?chapter=75#p1158">Ch. 75 p. 1158</a>; Harrison 22e, p. 2054</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-78efef2ee60d19f031350bbc,mcq-61c1dacfc6182349c975f40d,mcq-eb45fa8e6fd33a1b05b2b1d4">Asked 3x · 2025, 2024, 2020</a></p>
 
 ## Prognosis and talking about it
@@ -702,6 +731,7 @@ The signs are distended neck veins, abdominojugular reflux, a right ventricular 
 |---|---|
 | Acute | Right ventricular infarction<br>Massive or submassive pulmonary embolism<br>Severe lung disease, such as pneumonia or ARDS |
 | Chronic | Pulmonary hypertension from chronic lung disease<br>Chronic pulmonary thromboembolic disease<br>Sleep-disordered breathing<br>Primary pulmonary vascular disease<br>Tricuspid or, less often, pulmonic valve disease |
+| Rarely | Atrial septal defect<br>A tumor of the right heart, such as a myxoma<br>Arrhythmogenic right ventricular dysplasia |
 
 Chronic thromboembolic disease can follow a pulmonary embolism, so consider it in a breathless patient who had one. The first embolism may have gone unnoticed<span class="study-source-link"> (Harrison 22e, pp. 2154, 2192)</span>.
 
@@ -746,11 +776,11 @@ Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes af
 | Atrial kick | The atrial contraction gives up to 30% to 40% of the left ventricular end-diastolic volume. | <span class="study-source-link"><a href="?chapter=76#p1169">p. 1169</a></span> · <span class="exam-chip">2024</span> |
 | Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg.<br>Metoprolol succinate 12.5 to 25 mg a day. Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
 | When a beta blocker must wait | Severe decompensated HF, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
-| ACE inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: 10 to 20 mg twice a day, or 50 mg three times a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
+| ACE inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: 10 to 20 mg twice a day, or 50 mg three times a day.<br>Other targets: quinapril 40 mg twice a day, fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms. Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | Angiotensin receptor blockers | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
 | Reduced or preserved | Hazzard: below 45% is reduced (HFrEF), 45% or more is preserved.<br>Now, in the European guideline, below 50% is reduced, and 50% or more is preserved. | <span class="study-source-link"><a href="?chapter=76#p1175">p. 1175</a></span> |
-| Exercise in stable HF | Start with 2 to 5 minutes of slow walking, at least three times a week. Add 1 to 2 minutes a session each week.<br>After an infarction, wait 2 weeks. | <span class="study-source-link"><a href="?chapter=76#p1178">p. 1178</a></span> |
+| Exercise in stable HF | Start with 2 to 5 minutes of slow walking, at least three times a week. Add 1 to 2 minutes a session each week.<br>After an infarction, wait 2 weeks.<br>Highest pulse without a beta blocker: about 208 minus 0.7 times the age. | <span class="study-source-link"><a href="?chapter=76#p1178">p. 1178</a></span> |
 | Causes and harmful drugs | Hypertension and coronary disease cause more than 70% of cases.<br>30% to 50% of patients take a drug that can cause or worsen HF. | <span class="study-source-link"><a href="?chapter=76#p1170">p. 1170</a>, <a href="?chapter=76#p1173">p. 1173</a></span> |
 | How common it is | It doubles with each decade after age 40 and passes 10% after 80. | <span class="study-source-link"><a href="?chapter=76#p1166">p. 1166</a></span> |
 | Transthyretin amyloid, wild type | Diagnosed after age 60.<br>Found in 13% of patients admitted with HFpEF and a wall thicker than 12 mm. | <span class="study-source-link"><a href="?chapter=76#p1171">p. 1171</a></span> |
