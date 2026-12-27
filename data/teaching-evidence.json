@@ -87132,18 +87132,6 @@
       "firstSix": "Secondary tests for low B12 status",
       "sha256": "cdb916098f0d42306c9c7d469ce611d1e0fac48b52d32fba385c723d586dd9be"
     },
-    "question/mcq-46c015418853e66124f7eb1c/option/1@9d5f076178fc323e1ed1a1295e1c642be1e186f4453d71e3c7ef83013c4dbd48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 419",
-      "firstSix": "Secondary tests for low B12 status",
-      "sha256": "cdb916098f0d42306c9c7d469ce611d1e0fac48b52d32fba385c723d586dd9be"
-    },
-    "question/mcq-46c015418853e66124f7eb1c/option/1@cec17470dcef923a5f5a197cba709d9c7989095211348236686e134d6a6da650": {
-      "source": "Hazzard 8e",
-      "locator": "p. 419",
-      "firstSix": "Secondary tests for low B12 status",
-      "sha256": "cdb916098f0d42306c9c7d469ce611d1e0fac48b52d32fba385c723d586dd9be"
-    },
     "question/mcq-46c015418853e66124f7eb1c/option/2@e2befa026f966fb6e47c846105686d414ce353b1f0fde337aad65fcc390a70aa": {
       "source": "Hazzard 8e",
       "locator": "p. 419",
@@ -195707,12 +195695,6 @@
       "firstSix": "TABLE 3Australasian Society of Parenteral and",
       "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3"
     },
-    "question/mcq-a9ae2356d3d02bc98927b82a/opening@53b8e5a8f08f848e603a853218aa6de75acf44aed0c5f28b37ae94439594b1ec": {
-      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
-      "locator": "section: Diagnosis of refeeding syndrome",
-      "firstSix": "TABLE 3Australasian Society of Parenteral and",
-      "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3"
-    },
     "question/mcq-a9ae2356d3d02bc98927b82a/option/0@f88a54d39827e3c8a8915304b90e95b51979bc75f0a03f5058e31f0ac587422f": {
       "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
       "locator": "section: Diagnosis of refeeding syndrome",
@@ -237946,18 +237928,6 @@
       "firstSix": "If initial Gram's stain shows gram-negative",
       "sha256": "99ce3d1ed6df3e2f198be890b569d2b43f04bd99ec52e5f10546b571627efa28"
     },
-    "question/mcq-d21dbe775dc9b856a2dc43af/key-note@73e674a2c980930c2fbb9ff91c01e0f53a7475d3b3647bc88af2d138a33c9e2b": {
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "locator": "PDF p. 2",
-      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-d21dbe775dc9b856a2dc43af/key-note@78c8bb7c2dc2394fa0da5844b43157dcbaa94c18fbcbe1f823fd1fa248470342": {
-      "firstSix": "As the greatest mortality impact was",
-      "locator": "p. 428",
-      "sha256": "8a9a8f0c00aa3259d6e401fa6e4b9742a0df0afcd583097899473d470a663618",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-d21dbe775dc9b856a2dc43af/opening@283516e182d6c937567f923eb8c23d330039348dac200db0c8268ec915fef0b3": {
       "firstSix": "Healthcare professionals should consider enteral tube",
       "locator": "section: 1.7.1",
@@ -262410,18 +262380,6 @@
       "firstSix": "For patients unable to fully meet",
       "sha256": "f1d873e34b9ebc2b7ad39d04b697ca7adbd256c19475d798177c4f2d887c1e59"
     },
-    "question/mcq-e7af1feb5db30015563d7dd4/option/2@27d7dc5f3e8753a8efbd84fd9dc391aa3ac62ff3e5b908203875856456d1f71c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 429",
-      "firstSix": "NUTRITIONAL SUPPORT Enteral Nutrition Enteral nutrition",
-      "sha256": "79d103be27f303811e9d252d1d7fcc0158481e49f6d38cc883bb7cde624cd1c5"
-    },
-    "question/mcq-e7af1feb5db30015563d7dd4/option/2@e2ed6a6516272e248935feb471cb08edd59bc9f250b79e918843b8d05a324ae0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 429",
-      "firstSix": "There is prospective clinical trial evidence",
-      "sha256": "77d7fd7f7e2f40bbb85db5419955044e0fc17d309011c281d2b60050be3ad509"
-    },
     "question/mcq-e7af1feb5db30015563d7dd4/option/3@975cd1ce1318dc5192976d494e29e7d6b46685d62be0aeec5cfd13319b0ad319": {
       "source": "Hazzard 8e",
       "locator": "p. 429",
@@ -273343,18 +273301,6 @@
       "firstSix": "In general older hospitalized patients who",
       "locator": "p. 415",
       "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f1793b202accb3a87f8b4ffe/option/1@28ca445b0e0763bf87645e95c748f77d69b3f81933d27d88e35e21dc0e5115ca": {
-      "firstSix": "Calcium From adolescence onwards both men",
-      "locator": "p. 420",
-      "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f1793b202accb3a87f8b4ffe/option/1@9c49eb909b058fa9b26c85f80c9edb2ba48a194cdbbe3bcd0135330e9bf50d3a": {
-      "firstSix": "Calcium From adolescence onwards both men",
-      "locator": "p. 420",
-      "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4",
       "source": "Hazzard 8e"
     },
     "question/mcq-f1793b202accb3a87f8b4ffe/option/2@eff24b56bb0127cf42d7088b3a8d952970f5835108585bf3716572251de48dd3": {
@@ -314605,30 +314551,6 @@
         }
       ]
     },
-    "study/30s/row/3cf549f25ff3b82a5213@29d8d8800e26abb77f41b4f26a34ea951d9ade33d0fec6060280aa38308ab393": {
-      "source": "Hazzard 8e",
-      "locator": "p. 415",
-      "firstSix": "The latest 2005 version of the",
-      "sha256": "9ea6b514d7a7c9f605a84f132a89b3588264a22b4afdabf6174b48c4aef20987"
-    },
-    "study/30s/row/3cf549f25ff3b82a5213@ccf897e1adef252e5d17fd7e2cd9d83bfdc6f441ac190839f11e4a72e31e7f97": {
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "2 Protein intake in older persons",
-      "sha256": "b02f812218c2ad9a24200dba97758bbece80cf34281df7c4ddd6049241fab832"
-    },
-    "study/30s/row/3cf549f25ff3b82a5213@d632058ad98c525746b29729d12b78bc6d156ef83b3b8b95bf6c02816f673a96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 415",
-      "firstSix": "In general older hospitalized patients who",
-      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
-    },
-    "study/30s/row/3cf549f25ff3b82a5213@e99313dea2e838a7a7bab051880fc8ab2a0f82315f6c536a6bc01b1adc9158c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
-      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
-    },
     "study/30s/row/69a52e6d30f1f52a0562@9e3d053b1adada7623991e1ac74524142a399c5200fee2e08b37cf39c710ebe6": {
       "source": "Hazzard 8e",
       "locator": "p. 419",
@@ -314640,24 +314562,6 @@
       "locator": "p. 420",
       "firstSix": "Vitamin B12 deficiency level 200 pg/mL",
       "sha256": "ccd7f0737c3363c8fb261c25a4f8021a62fa31ebb44e86c109a933662adfde19"
-    },
-    "study/30s/row/779a4bb5c82c4f828563@0fe3467f01a3478d92e73f022a9b6bc962eb3cb94560f399eafcf6ae6021e55b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 423",
-      "firstSix": "In health prealbumin has a half-life",
-      "sha256": "179fae4c8c04b59999ebb8f798a9c67dc29d85fe199b966709fbef8ee1bad8d3"
-    },
-    "study/30s/row/779a4bb5c82c4f828563@2f3821bd92ad1097fe2d92ca2027fbfbe8e1113644660c7a92f882f8d1009fd4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 423",
-      "firstSix": "In response to systemic inflammation liver",
-      "sha256": "273cbaec816ed8c017c34ddf21f502cb96d1bbfdda186c05e059daaae562dfb7"
-    },
-    "study/30s/row/779a4bb5c82c4f828563@773d5c43c66e908a058d6e4f096da7dcfbf06aa0c9d262a367cd20e8dbc14487": {
-      "source": "Hazzard 8e",
-      "locator": "p. 423",
-      "firstSix": "Although in healthy individuals serum albumin",
-      "sha256": "f6fa1df7512d62ff63530aa4e8e14ac2a42857199086be30690bb72a4b188fbb"
     },
     "study/30s/row/bec3fe3723d669190f4c@09d272b161488256614eed3aafd8d68943aa18d5214d8ba8d520e259b96fded0": {
       "source": "Harrison 22e",
@@ -314700,12 +314604,6 @@
       "locator": "p. 408",
       "firstSix": "With advancing age there is a",
       "sha256": "b65da61e98b438f44fc49604a5e9d3e25c99c17b4985245580543eb7060fe2be"
-    },
-    "study/30s/sentence/09b5d67a2e98d140823b@09b5d67a2e98d140823bc524e29ba9f6dfcc45410d4740e7109f7f2cf1222ce4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 422",
-      "firstSix": "A weight loss of 5 or",
-      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
     },
     "study/30s/sentence/0a7cd99cfb2960fc1879@0a7cd99cfb2960fc187935287f35d7b8959c1af0418e62d3646aded13e8f84bf": {
       "source": "Hazzard 8e",
@@ -314923,12 +314821,6 @@
       "firstSix": "Traditionally abdominal obesity is defined as",
       "sha256": "b91fde0107d85ed5d227b7ac45b0a80526a3ad56625bf502e49c9f04ad4dd99d"
     },
-    "study/30s/sentence/6524ac3fe14926c7b107@6524ac3fe14926c7b107442154d552754d972743e9c319f1eeee75b0ec4c0946": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "לברר לגבי ירידה במשקל לאחרונה 92",
-      "sha256": "eda37a1f0ae2820527ce4df846738ef234cf05f1aef7b9c1f7973e3dd8d4132d"
-    },
     "study/30s/sentence/65f3aa31939b23be96cc@65f3aa31939b23be96cc3261882f6cf5282b8a1c43d9c04783177c6255b40437": {
       "source": "Hazzard 8e",
       "locator": "p. 411",
@@ -314946,12 +314838,6 @@
       "locator": "PDF p. 14",
       "firstSix": "היפופוספטמיה משנית לכניסת פוספט לתאים ב",
       "sha256": "2fece51217352fd2ef3b2824390384bbdd5a4c44488d1ca953969892bea1695e"
-    },
-    "study/30s/sentence/69a5b77695b405ee6261@69a5b77695b405ee626161f5f48ec883bb90f53fd2d1801843865f29fa258be6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 415",
-      "firstSix": "In general older hospitalized patients who",
-      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
     },
     "study/30s/sentence/6d5525b36d06a1b8c5e5@6d5525b36d06a1b8c5e50c415dfb0539ed9af3c2d72591872124797ca799e378": {
       "source": "Hazzard 8e",
@@ -315228,12 +315114,6 @@
       "locator": "p. 420",
       "firstSix": "A cup of milk or yogurt",
       "sha256": "6d6dbca195fb7a2c8d4fd665ee774df0f80407aa871fee4d55762956d83f3ab2"
-    },
-    "study/30s/sentence/d4011fca576a4b866bf2@d4011fca576a4b866bf281f646b721e38a327d6302acecab0e6ff19b9cfe527e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 435",
-      "firstSix": "As nasogastric feedings are not well",
-      "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
     },
     "study/30s/sentence/d80871ecb6722b8a2831@d80871ecb6722b8a2831c0b0ac08f9bd8d20a798a9745e1e270842450d95e696": {
       "source": "Hazzard 8e",
@@ -512523,12 +512403,6 @@
       "firstSix": "A weight loss of 5 or",
       "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
     },
-    "study/30s/sentence/7a2ec16dfaaf6b5ae79b@7a2ec16dfaaf6b5ae79b3a2e0460001fb11ef1cba34f4f68c6e8f33d0f1e8dd7": {
-      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
-      "locator": "section: FINDINGS/RECOMMENDATIONS",
-      "firstSix": "The authors propose that RS diagnostic",
-      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
-    },
     "study/30s/sentence/2b4f54c1772bbb528205@2b4f54c1772bbb528205185d763ae54877e8fb2cbb936d8c1eff71779870e4e8": {
       "source": "Hazzard 8e",
       "locator": "p. 420",
@@ -512967,20 +512841,6 @@
       "firstSix": "The protein intake required to maintain",
       "sha256": "80634b63c813e776e873ae41dbcdd9ff519b2cc6324c255e7a5c1979fd1b7a0a"
     },
-    "study/30s/sentence/63092ffe2161d1d79c67@63092ffe2161d1d79c67934a1e42d3e0dc4a46f2fa6884cd91f4d0fb7d11b841": {
-      "source": "Hazzard 8e",
-      "locator": "p. 432",
-      "firstSix": "To minimize these problems monitoring protocols",
-      "sha256": "6b4692c8e6a9d2632e38a013268b1f98f166dc82ff315da289b34f3cb82a7f62",
-      "also": [
-        {
-          "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
-          "locator": "section: 6.3. Micronutrients",
-          "firstSix": "The prophylactic supplementation of high-dose thiamine",
-          "sha256": "84c2790f3552a30964407edb01ff7d87ce1c36a675725754ecd3a20ce821aff9"
-        }
-      ]
-    },
     "study/30s/sentence/15971e87c447b1b5da83@15971e87c447b1b5da83e35f7f7e366be3d7ba111421d421a961d950c7963344": {
       "source": "Hazzard 8e",
       "locator": "p. 433",
@@ -513252,12 +513112,6 @@
       "locator": "p. 429",
       "firstSix": "However specific indications regarding if and",
       "sha256": "337efa0c5471466a801c0f435a845cb8edea13217c5ed5e7163b593bbc6d82a5"
-    },
-    "study/30s/row/0bbd7ef81519be96f545@3d80dd0b38a3864b89af56ae4df2a1a6673be0e74c5b0ee41d742fccb92a95fd": {
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "42 During the first three days",
-      "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
     },
     "study/30s/sentence/3451a6cfe7e791916f21@3451a6cfe7e791916f21faa2312a486e74b236ff3dbe9654dd1e36ce51f58eb5": {
       "source": "Hazzard 8e",
@@ -513564,20 +513418,6 @@
           "locator": "p. 422",
           "firstSix": "Thus voluntary weight loss is the",
           "sha256": "2d0b76e5eb808760d363c1d7c4282f0cd92b829ec4fc9c77f4b32e6c8426f650"
-        }
-      ]
-    },
-    "study/30s/sentence/6f454d43246ab3823d2f@6f454d43246ab3823d2faaa24d047ec9932382bc6db51b1665c74518f074931c": {
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "41 In older patients with malnutrition",
-      "sha256": "fefbc90ff7da14a39911fd6649a2359d72723d4eea659193e9c8c95a9e5e4120",
-      "also": [
-        {
-          "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-          "locator": "PDF p. 15",
-          "firstSix": "42 During the first three days",
-          "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
         }
       ]
     },
@@ -514187,26 +514027,6 @@
       "firstSix": "It is characterized by increased serum",
       "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
     },
-    "study/30s/row/0bbd7ef81519be96f545@3e8292d5329c861ab1c4a09377fd3c083051294ced864378a94c5393114b7c51": {
-      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "It is characterized by increased serum",
-      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 432",
-          "firstSix": "Metabolic abnormalities related to tube feedings",
-          "sha256": "56412b6beb0670a8ad8b68cc5816323fd31fef995d3b7df266648fc8cf40b220"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2626",
-          "firstSix": "Because phosphorus potassium and magnesium deficiencies",
-          "sha256": "b5119124ba7fb0e3837a6d5e20681c472a43ebf41bd82f54f1a0915a98e96ceb"
-        }
-      ]
-    },
     "study/30s/sentence/67d7147b9ca6ccb16975@67d7147b9ca6ccb16975530a5e4035cd950eb5dd32305a72063e2022affebf4d": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 15",
@@ -514350,12 +514170,6 @@
       "locator": "p. 424",
       "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
       "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
-    },
-    "study/30s/row/0bbd7ef81519be96f545@aa0ac06078f1981de5b03f1ddcd38f1e37cf185079246bd992be67806cb94b34": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "היפרגל יקמיה היפוקלמיה והיפופוספטמיה ג",
-      "sha256": "baf89b93a91d87401b7bb5c8241111e89be11db81f79732c4ce4de7ce08d4b7a"
     },
     "study/30s/sentence/cb9d46b670e199df4578@cb9d46b670e199df45783390db8fc440f43ab8f38f86106619790a60d6295030": {
       "source": "Hazzard 8e",
@@ -594034,6 +593848,506 @@
       "locator": "p. 1275",
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "study/30s/sentence/bb4664404e14eeb803cd@bb4664404e14eeb803cdfca93d6ae92002f2868e404182e04ffef58ee4a0a1e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "As nasogastric feedings are not well",
+      "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
+    },
+    "study/30s/sentence/53f9fc74ce72da3978d9@53f9fc74ce72da3978d98a96bd6c9de8134c7847f65c2e644d30a7885e3e4028": {
+      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
+      "locator": "section: FINDINGS/RECOMMENDATIONS",
+      "firstSix": "The authors propose that RS diagnostic",
+      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
+    },
+    "study/30s/row/f0d1a2a743eb2c60021b@82a94c2c4db5bedb437e43972a53601fae3b9c9ed738e44986750cc7a514a898": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/30s/row/f0d1a2a743eb2c60021b@29d8d8800e26abb77f41b4f26a34ea951d9ade33d0fec6060280aa38308ab393": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "The latest 2005 version of the",
+      "sha256": "9ea6b514d7a7c9f605a84f132a89b3588264a22b4afdabf6174b48c4aef20987"
+    },
+    "question/mcq-e7af1feb5db30015563d7dd4/option/2@b3946b89a6686816119ea66226f47e1cf8f6f95a16558100bebd17786629776c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "As nasogastric feedings are not well",
+      "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
+    },
+    "study/30s/sentence/1a54cc2ba7feaeaba688@1a54cc2ba7feaeaba688a79e9199ae35334d19ed8614d110eb3fefa2a4876a9a": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee"
+    },
+    "study/30s/row/1b2658cc931d3a84ca3b@773d5c43c66e908a058d6e4f096da7dcfbf06aa0c9d262a367cd20e8dbc14487": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "Although in healthy individuals serum albumin",
+      "sha256": "f6fa1df7512d62ff63530aa4e8e14ac2a42857199086be30690bb72a4b188fbb"
+    },
+    "study/30s/sentence/01f29c61cd8788aa2350@01f29c61cd8788aa23504ae74ed905c1cd7d008bcee231092b9da9fe27c4e7b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "A careful weight history possibly the",
+      "sha256": "8c9ba38e2ec6a0d4551bf70fc9bc47ba757a1a6ce05a0d849b89562d3eee1c57"
+    },
+    "study/30s/sentence/956289ed5020a23be491@956289ed5020a23be491a41b09200d99a138f1733b7bc174c4602a5e81d21f9f": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee"
+    },
+    "study/30s/sentence/7ff8ae3fa1690574f308@7ff8ae3fa1690574f3085bf2c5527f6d1057bd56286efed4b18ca5a9e5cea873": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee",
+      "also": [
+        {
+          "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+          "locator": "section: 6.3. Micronutrients",
+          "firstSix": "The prophylactic supplementation of high-dose thiamine",
+          "sha256": "84c2790f3552a30964407edb01ff7d87ce1c36a675725754ecd3a20ce821aff9"
+        },
+        {
+          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Thiamin and multivitamin supplementation and regular",
+          "sha256": "c2875ae63592bbdc7b9ceed248e2535ab0f2e2abf9a0f8c23de51041e0d8ff34"
+        }
+      ]
+    },
+    "study/30s/sentence/81c40189ed31d3c22160@81c40189ed31d3c221605bda36500121b2a0cbfac1d62ad57cd2f111da425af3": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee"
+    },
+    "study/30s/row/9923f4daa9af286d0c7f@a66c58765fc19ee43ea4de806bbf85561a52322695f7abdf9fc8c30ed7daffc6": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee"
+    },
+    "study/30s/sentence/d8ab015fb27b1583f4d1@d8ab015fb27b1583f4d1c81b9e7331923f2350218129c45289203280020f8db2": {
+      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+      "locator": "section: Commencement of nutrition support",
+      "firstSix": "3.5.1 For patients at risk of",
+      "sha256": "ddc81d17c22c3d29590f0a253ccb2f220157e151770d4d1853f8594abe97d90f",
+      "also": [
+        {
+          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+          "locator": "section: Commencement of nutrition support",
+          "firstSix": "Patients should reach goal energy requirements",
+          "sha256": "2e88a7f80087f83eea15ba194645d4e3b811def8e40a043473f94c03895f8eb6"
+        }
+      ]
+    },
+    "study/30s/sentence/a9dbce0af816eb2093cc@a9dbce0af816eb2093cce10a0842be182fa3b0ed71ccff491f96dc7dc82955e9": {
+      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+      "locator": "section: Diagnosis of refeeding syndrome",
+      "firstSix": "TABLE 3Australasian Society of Parenteral and",
+      "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3",
+      "also": [
+        {
+          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+          "locator": "section: Diagnosis of refeeding syndrome",
+          "firstSix": "Clinical symptoms Documented signs and symptoms",
+          "sha256": "c2d3e7664e8c4dcff0fef027a58bcc44cd0682af575c5bac0004ce6df9fcb35c"
+        }
+      ]
+    },
+    "study/30s/row/1b2658cc931d3a84ca3b@2f3821bd92ad1097fe2d92ca2027fbfbe8e1113644660c7a92f882f8d1009fd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "In response to systemic inflammation liver",
+      "sha256": "273cbaec816ed8c017c34ddf21f502cb96d1bbfdda186c05e059daaae562dfb7"
+    },
+    "question/mcq-d21dbe775dc9b856a2dc43af/key-note@db3611f42d72b29db7218c8ad817df5e965499acfc52db5b4d39036614097861": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "As the greatest mortality impact was",
+      "sha256": "8a9a8f0c00aa3259d6e401fa6e4b9742a0df0afcd583097899473d470a663618"
+    },
+    "study/30s/sentence/a24cacbafa9ae553a7d8@a24cacbafa9ae553a7d82d4dc84e13299ed89239630773bb5d7bc1386cf4318f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-14 GUIDELINES FOR MONITORING PATIENTS",
+      "sha256": "814bdc2e7322640891ac58db8ebb9269807202302e20e2c94813ffb04828b73c"
+    },
+    "question/mcq-a9ae2356d3d02bc98927b82a/option/0@b146b7fbc4bee55f7931365d1ee3809699a056a847ec11b7afd163b5f5601055": {
+      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+      "locator": "section: Commencement of nutrition support",
+      "firstSix": "In cases of severe electrolyte derangement",
+      "sha256": "e1637a764ab5839b2c7f4ce8d7e20a4f8d353d1e2e4ee392914f80377e42b44f"
+    },
+    "study/30s/sentence/b17d76c91269cff6963f@b17d76c91269cff6963f659012c0dcef69e313634138343c5479f9527b183601": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Particular attention has to be paid",
+      "sha256": "ef1f64ddda5c36068807ad797428d7e6b2090847e4bdb865854f0ae3e6385a76",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "42 During the first three days",
+          "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
+        }
+      ]
+    },
+    "study/30s/row/f0d1a2a743eb2c60021b@e99313dea2e838a7a7bab051880fc8ab2a0f82315f6c536a6bc01b1adc9158c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
+      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
+    },
+    "study/30s/row/9923f4daa9af286d0c7f@3d80dd0b38a3864b89af56ae4df2a1a6673be0e74c5b0ee41d742fccb92a95fd": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "42 During the first three days",
+      "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
+    },
+    "study/30s/sentence/8fb45428c6048d248090@8fb45428c6048d24809070dad4bd10a662841fe674fb02660ab5f9e9d204b03f": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: Low BMI",
+      "firstSix": "The suggested BMI cutoffs are 20",
+      "sha256": "7c9df9e24b5e0a734d316939d1cacd5b46614e51d703e23ff5cb7ec46aaa87f6"
+    },
+    "question/mcq-7b26cdc007e22b5187d35b3b/current-practice@60d0715b00eac0a300567958ba12c5cf2601532ff6c30498b3775af39de7d414": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: Low BMI",
+      "firstSix": "The suggested BMI cutoffs are 20",
+      "sha256": "7c9df9e24b5e0a734d316939d1cacd5b46614e51d703e23ff5cb7ec46aaa87f6",
+      "also": [
+        {
+          "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+          "locator": "section: SEVERITY GRADING",
+          "firstSix": "3 4 5 Phenotypic criteriaa Weight",
+          "sha256": "49cf70c627477ae40be04106d59a263d7d2c030e9480d3834de366367178c0f7"
+        }
+      ]
+    },
+    "question/mcq-f1793b202accb3a87f8b4ffe/option/1@7ee68174186adcc453692768fea41e3d3607f72aa946129d31bf8a80815156a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Calcium From adolescence onwards both men",
+      "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4"
+    },
+    "study/30s/sentence/261405b081622c56eee4@261405b081622c56eee4714014fa331296da535804ca932b491d367051085cef": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.6",
+      "firstSix": "Box 1 Criteria for determining people",
+      "sha256": "714c98823c072fcd3ab63f95038f64f6ea84625198d4ddcf5a0f4cf7dfbbdcd1"
+    },
+    "question/mcq-46c015418853e66124f7eb1c/option/1@3131a73a4c5c9bc64794ed92113d6454139391f4b30446212a9e8d0463f87a96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Homocysteine levels can be elevated in",
+      "sha256": "f8524245826a96538b0a9c13b7f7b84657ca9e800b62e63ceb78d8272afe7d4d"
+    },
+    "study/30s/sentence/ef7ede77cb5668935546@ef7ede77cb5668935546e39edc552a611aba82d93c94acce3064c3e711231cf7": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee",
+      "also": [
+        {
+          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+          "locator": "section: Commencement of nutrition support",
+          "firstSix": "3.5.1 For patients at risk of",
+          "sha256": "ddc81d17c22c3d29590f0a253ccb2f220157e151770d4d1853f8594abe97d90f"
+        }
+      ]
+    },
+    "study/30s/sentence/b053ec775cf5d13a0250@b053ec775cf5d13a02506117a85bcec821910dac18271b5f0fd948de16d56991": {
+      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+      "locator": "section: Commencement of nutrition support",
+      "firstSix": "In cases of severe electrolyte derangement",
+      "sha256": "e1637a764ab5839b2c7f4ce8d7e20a4f8d353d1e2e4ee392914f80377e42b44f"
+    },
+    "question/mcq-7b26cdc007e22b5187d35b3b/current-practice@75367914ce4bcdd4371c8d1ea954dcc3809d57a7969c49f52f2f8771f56dd990": {
+      "source": "Harrison 22e",
+      "locator": "p. 2618",
+      "firstSix": "Serum proteins albumin prealbumin transferrin and",
+      "sha256": "389c369027e813dbf68d7a1a4a9a085ef912ce28f616aef38de18c6b02d21fa5"
+    },
+    "study/30s/sentence/206145ad87dd1b39e8f6@206145ad87dd1b39e8f6abb535a404201b8f069d423be0c7663e271239663a2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/30s/sentence/c410223edb2d88c5a8b3@c410223edb2d88c5a8b3fd1cea9aef9c4dbaf3c5743299613aece46754727c5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "There is prospective clinical trial evidence",
+      "sha256": "77d7fd7f7e2f40bbb85db5419955044e0fc17d309011c281d2b60050be3ad509"
+    },
+    "question/mcq-f1793b202accb3a87f8b4ffe/option/1@232a78d522476552369ef8b4863abaaf13176e66d7cb1a8e16eee80927aa29ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
+    },
+    "question/mcq-e7af1feb5db30015563d7dd4/option/2@66e51e593a754876e6bcbd9674390f77e85f438c2dbb56d8e73feb4e881ea474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "There is prospective clinical trial evidence",
+      "sha256": "77d7fd7f7e2f40bbb85db5419955044e0fc17d309011c281d2b60050be3ad509",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 435",
+          "firstSix": "As nasogastric feedings are not well",
+          "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
+        }
+      ]
+    },
+    "study/30s/sentence/133602133cc8e4a6b3a0@133602133cc8e4a6b3a07dcc81e7b4c95a4b9ca9dc92a2d54e2fa0a509e0f222": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "As nasogastric feedings are not well",
+      "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
+    },
+    "study/30s/sentence/df4a5077b79f88ed40bc@df4a5077b79f88ed40bc97f82b1f6598f3d123adf516269a7f21a49ca32c2f3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "As nasogastric feedings are not well",
+      "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
+    },
+    "question/mcq-46c015418853e66124f7eb1c/option/1@4d1adf7cfe10a8dc843145a7656b485ed6fcd743d6b54f464db6e76fc5fce27c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Homocysteine levels can be elevated in",
+      "sha256": "f8524245826a96538b0a9c13b7f7b84657ca9e800b62e63ceb78d8272afe7d4d"
+    },
+    "study/30s/sentence/8d2d032440e08e96a0ac@8d2d032440e08e96a0ac39fb2ff259ae3d133eaeefbae8948d9cd03d05e846a1": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.4.8",
+      "firstSix": "The prescription for people at high",
+      "sha256": "55772d6c1e9f1455ffe3454f076c6bfad86dbcbb54cc3775336cde221af4c4ee"
+    },
+    "study/30s/sentence/0044381326038e69ab28@0044381326038e69ab28126a214a3c743a22af414d3a4760d94daeb05dbba670": {
+      "source": "Harrison 22e",
+      "locator": "p. 2618",
+      "firstSix": "Serum proteins albumin prealbumin transferrin and",
+      "sha256": "389c369027e813dbf68d7a1a4a9a085ef912ce28f616aef38de18c6b02d21fa5"
+    },
+    "flashcard/ch30-study-5@983bb2c790194478239bb1dafe0a647863b76b9e941fdfaf92abc8b16176afc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2717",
+      "firstSix": "Generally patients with cirrhosis should consume",
+      "sha256": "b753b0eec7d64fb43dd802c16b99bd4f0091b5e3864a63b7335724bb062be892"
+    },
+    "study/30s/sentence/983bb2c790194478239b@983bb2c790194478239bb1dafe0a647863b76b9e941fdfaf92abc8b16176afc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2717",
+      "firstSix": "Generally patients with cirrhosis should consume",
+      "sha256": "b753b0eec7d64fb43dd802c16b99bd4f0091b5e3864a63b7335724bb062be892"
+    },
+    "study/30s/row/f0d1a2a743eb2c60021b@10b70ee61fdf897a1aa660f3363b5750bec4c591cdfd89983f082927dfffdd87": {
+      "source": "Harrison 22e",
+      "locator": "p. 2717",
+      "firstSix": "Generally patients with cirrhosis should consume",
+      "sha256": "b753b0eec7d64fb43dd802c16b99bd4f0091b5e3864a63b7335724bb062be892"
+    },
+    "study/30s/sentence/10a94ed4509150566244@10a94ed4509150566244985e1480a5c8376ec352823a4209cf09753cf6504a3d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2618",
+      "firstSix": "Serum proteins albumin prealbumin transferrin and",
+      "sha256": "389c369027e813dbf68d7a1a4a9a085ef912ce28f616aef38de18c6b02d21fa5"
+    },
+    "study/30s/row/1b2658cc931d3a84ca3b@7031b9f8459c4f52f745a1aa47b5d15f39bdd988e77c8380cf2561666853ba41": {
+      "source": "Harrison 22e",
+      "locator": "p. 2618",
+      "firstSix": "Serum proteins albumin prealbumin transferrin and",
+      "sha256": "389c369027e813dbf68d7a1a4a9a085ef912ce28f616aef38de18c6b02d21fa5"
+    },
+    "study/30s/sentence/4e156a428a062557d556@4e156a428a062557d5568b8fc36e11e539c036e5c9b8cbb4c6d5d16bec58aab7": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5 Older women should be offered",
+      "sha256": "848cbfde908d1599e7c4990620e95c48ee904e065e9659d6343769de1cbf9a37"
+    },
+    "study/30s/row/f0d1a2a743eb2c60021b@ccf897e1adef252e5d17fd7e2cd9d83bfdc6f441ac190839f11e4a72e31e7f97": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "2 Protein intake in older persons",
+      "sha256": "b02f812218c2ad9a24200dba97758bbece80cf34281df7c4ddd6049241fab832"
+    },
+    "study/30s/sentence/1ec4d25c63464c9f2235@1ec4d25c63464c9f2235e08cfd202d8a57c183ba6aab707d81cdc86d1dfb6a7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Nutritional intervention primarily with oral nutritional",
+      "sha256": "a62ad9d8fc053a969d2c09a811473f1c7a8931619cc95e8b47acae34eb77199a"
+    },
+    "study/30s/row/9923f4daa9af286d0c7f@3e8292d5329c861ab1c4a09377fd3c083051294ced864378a94c5393114b7c51": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 432",
+          "firstSix": "Metabolic abnormalities related to tube feedings",
+          "sha256": "56412b6beb0670a8ad8b68cc5816323fd31fef995d3b7df266648fc8cf40b220"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2626",
+          "firstSix": "Because phosphorus potassium and magnesium deficiencies",
+          "sha256": "b5119124ba7fb0e3837a6d5e20681c472a43ebf41bd82f54f1a0915a98e96ceb"
+        }
+      ]
+    },
+    "study/30s/row/1b2658cc931d3a84ca3b@0fe3467f01a3478d92e73f022a9b6bc962eb3cb94560f399eafcf6ae6021e55b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "In health prealbumin has a half-life",
+      "sha256": "179fae4c8c04b59999ebb8f798a9c67dc29d85fe199b966709fbef8ee1bad8d3"
+    },
+    "flashcard/ch30-study-5@5369bb8efdbc82bd132ee0438778fe5154e01a9c117657c9b4173964fb33d9db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 415",
+          "firstSix": "The latest 2005 version of the",
+          "sha256": "9ea6b514d7a7c9f605a84f132a89b3588264a22b4afdabf6174b48c4aef20987"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 415",
+          "firstSix": "However some contend that the recommended",
+          "sha256": "85f739dc44f1321d45324c0b074c856b910d4e90b5fff826f6cf99acb746c38d"
+        }
+      ]
+    },
+    "study/30s/row/9923f4daa9af286d0c7f@aa0ac06078f1981de5b03f1ddcd38f1e37cf185079246bd992be67806cb94b34": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "היפרגל יקמיה היפוקלמיה והיפופוספטמיה ג",
+      "sha256": "baf89b93a91d87401b7bb5c8241111e89be11db81f79732c4ce4de7ce08d4b7a"
+    },
+    "question/mcq-a9ae2356d3d02bc98927b82a/option/0@bf4419f12b3a0fe99404ceffcb1b9317e6968bc3ab1fc419538ea9605a3244a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Because phosphorus potassium and magnesium deficiencies",
+      "sha256": "b5119124ba7fb0e3837a6d5e20681c472a43ebf41bd82f54f1a0915a98e96ceb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2626",
+          "firstSix": "Acute thiamine deficiency encephalopathy is a",
+          "sha256": "ee29e640735dc462621e260984f5e30d0f68da4286406331c42efaccf9ec57cc"
+        }
+      ]
+    },
+    "question/mcq-e7af1feb5db30015563d7dd4/option/2@fb5a0849c5b0382bac9a0f1c8876576d9fa2efcce4ea22492723d84060990a62": {
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html",
+      "locator": "section: 1.7.3",
+      "firstSix": "Enteral tube feeding should be stopped",
+      "sha256": "d4976f214a724e2f362b1d7899b1b7d006988d3f927f33ef09906a5ee06bbadc"
+    },
+    "question/mcq-d21dbe775dc9b856a2dc43af/key-note@0e15c2c36d1d4a14e4175511d966e8ff89765320b3b9bce36ee1b4f5d05f0ad4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 264",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "e8811dc99dc9577eb23232fd3f7eb6e05fc5aa4e342cfe81a037d2d7f8d94ad3"
+    },
+    "question/mcq-a9ae2356d3d02bc98927b82a/opening@e2fe7eee776e9d471f88182e2e4369ea58abcd39335d4371b88d901972a39a1e": {
+      "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+      "locator": "section: Diagnosis of refeeding syndrome",
+      "firstSix": "TABLE 3Australasian Society of Parenteral and",
+      "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3"
+    },
+    "flashcard/ch30-study-5@ad581cf841d7c33780c3fda395b5494cb87bfdd472226a1f13def2f303922c9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/30s/row/f0d1a2a743eb2c60021b@ad581cf841d7c33780c3fda395b5494cb87bfdd472226a1f13def2f303922c9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/30s/sentence/ad581cf841d7c33780c3@ad581cf841d7c33780c3fda395b5494cb87bfdd472226a1f13def2f303922c9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/30s/sentence/90ad2bb4500cf7569269@90ad2bb4500cf756926967ae737e5f6c0d34495d28194cbd8722e056cb7e475d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "Since it is not currently possible",
+      "sha256": "f7ad0be70bf58a77fb0b1df9437cae8fe73ef5d56eccf50bacf5fa8312a33848"
+    },
+    "study/30s/sentence/546b37f78b865169f1e8@546b37f78b865169f1e8177fadd9cc96cdfa7a1f2d2099eb2acb6db63f306608": {
+      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
+      "locator": "section: FINDINGS/RECOMMENDATIONS",
+      "firstSix": "The authors propose that RS diagnostic",
+      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b",
+      "also": [
+        {
+          "source": "guidelines/PMC11973624-2025-AuSPEN-refeeding-syndrome-consensus-fulltext.xml",
+          "locator": "section: Diagnosis of refeeding syndrome",
+          "firstSix": "TABLE 3Australasian Society of Parenteral and",
+          "sha256": "7d4c22adf5eeedbdfa5cbc5c3de0eae30f140898f1a177c182fd1f34808506e3"
+        }
+      ]
+    },
+    "study/30s/sentence/0969dfe171ef9aa077e5@0969dfe171ef9aa077e55c4e9302cd80f7a45b92ba32a3cf137adeb253d532e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "There is prospective clinical trial evidence",
+      "sha256": "77d7fd7f7e2f40bbb85db5419955044e0fc17d309011c281d2b60050be3ad509",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 435",
+          "firstSix": "As nasogastric feedings are not well",
+          "sha256": "c8aafe690755c0f46e6196e02c8168c9800a4a16508d7bfabc3a4dfd04bba4dd"
+        }
+      ]
+    },
+    "question/mcq-7b26cdc007e22b5187d35b3b/current-practice@fc7373ceae21fb8111b29c2c6d052a45dee0cc44406099f690bcc73906892f7f": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: SEVERITY GRADING",
+      "firstSix": "3 4 5 Phenotypic criteriaa Weight",
+      "sha256": "49cf70c627477ae40be04106d59a263d7d2c030e9480d3834de366367178c0f7",
+      "also": [
+        {
+          "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+          "locator": "section: INTRODUCTION",
+          "firstSix": "To confirm a malnutrition diagnosis at",
+          "sha256": "169888883f67bb99625e56bfb577599782657d084e816e392b57784a0a10d7af"
+        },
+        {
+          "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+          "locator": "section: INTRODUCTION",
+          "firstSix": "The three phenotypic criteria are nonvolitional",
+          "sha256": "2dec48a08be484c8bba2270c721ec99b73c00194f1da0acca3f1ca2263cfdacc"
+        }
+      ]
+    },
+    "study/30s/sentence/417ae6b44a31bfad9736@417ae6b44a31bfad97364c0e23631723000b4b6f1d1d5f704eedfa7bf10c52f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Acute thiamine deficiency encephalopathy is a",
+      "sha256": "ee29e640735dc462621e260984f5e30d0f68da4286406331c42efaccf9ec57cc"
     }
   },
   "corrections": {
@@ -610190,8 +610504,8 @@
       "change": "ad7018e3bca7a40d4746c8540cfa9fa7eaca34c9c3b001365c0cfbea05adc693"
     },
     "question/mcq-7b26cdc007e22b5187d35b3b": {
-      "issue": "explanation-contrast",
-      "change": "6eb6e1c14febc2b64ec73732025174e0b5d73469602617a83eb54ac2c4b90faa"
+      "issue": "t12-2712/s30/mcq-7b26cdc007e22b5187d35b3b",
+      "change": "4f5cf1f38de57776e1487463ce8fcd6e6c89b9042095290225adf8291e1ecc59"
     },
     "question/mcq-7b2b812163373e9d00543031": {
       "issue": "explanation-contrast",
@@ -615126,8 +615440,8 @@
       "change": "49c118d8d4d0350377d81edc30015a1127141039aac44cdef14a1fd93c7317ff"
     },
     "question/mcq-a9ae2356d3d02bc98927b82a": {
-      "change": "917361a64a2444a5b41be101cdd01a363635c80ff4af411177fadd0885939794",
-      "issue": "explanation-contrast"
+      "issue": "t12-2712/s30/mcq-a9ae2356d3d02bc98927b82a",
+      "change": "41f9f9871222ef4011582b46f8c6b9817d86a8e735ae997508a262a85dd9c7db"
     },
     "question/mcq-a9b1a33f97201bc13b79f91e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -619306,8 +619620,8 @@
       "change": "ab5fa4582435fa08a8669ab7e6cd58fabb9340ab642729ec914163ad6808abcb"
     },
     "question/mcq-d21dbe775dc9b856a2dc43af": {
-      "issue": "C30",
-      "change": "170b4ef364c2fd0debd26de5c36c755d326eba2ee953b0b9f5b510c36ca95991"
+      "issue": "t12-2712/s30/mcq-d21dbe775dc9b856a2dc43af",
+      "change": "96918c2c88356449169c5115aefad1200cf86ff27b31afa9acd43e667d1e6140"
     },
     "question/mcq-d231028640e60e85e399886e": {
       "issue": "weakfix-batch02-mcq-d231028640e60e85e399886e",
@@ -621658,8 +621972,8 @@
       "change": "218bc9cff9b50af4fffb52cbb65a361c7e28714eaa96967cf8bcb5c597a45317"
     },
     "question/mcq-e7af1feb5db30015563d7dd4": {
-      "issue": "explanation-contrast",
-      "change": "b403465e3dd82f7141bace79742cb00e63bf7605c497365dfebe2cfac1af5f3a"
+      "issue": "t12-2712/s30/mcq-e7af1feb5db30015563d7dd4",
+      "change": "ab23c1fc28977956a569c3f53af7d2e628f4c3630769fe8dbd3752527edc3954"
     },
     "question/mcq-e7b19e4e91bcb638b7e68eac": {
       "change": "c8125cc1157833961a147c91acd9c8730573193c48b86c8772985e49bfd0a0ac",
@@ -622758,8 +623072,8 @@
       "change": "cd4dfa1067d1a9fda75d4be93551040ee2698d41cda4bf53054afbfce2a52b41"
     },
     "question/mcq-f1793b202accb3a87f8b4ffe": {
-      "issue": "review-B7-mcq-f1793b202accb3a87f8b4ffe",
-      "change": "f6de991e614656c433b40ec7ca6733a567d659d5435e725dc66b7e1fc8e8da30"
+      "issue": "t12-2712/s30/mcq-f1793b202accb3a87f8b4ffe",
+      "change": "2de7232f8c1684574cdbae5b265025114df6223ccee7ae35eadfea93341f2704"
     },
     "question/mcq-f17c05d38f7853724068f77c": {
       "change": "3fba23eac6f3b99357858d9c7558844fcc8ba8651a08090b2a9eca698eb932b7",
@@ -630370,8 +630684,8 @@
       "change": "e74584b9dc4c2f61a35d09d159795ad9c0bb7f54491ad6288ae8411f600cc2d7"
     },
     "study/30s": {
-      "issue": "t5-2712/s30/30s",
-      "change": "7a76bf3b7533572d5fc065a4ee3a89c20adf8af0aed6070a8cdc035c80702a5e"
+      "issue": "t12-2712/s30/30s",
+      "change": "940d04ec901d32c74c5b33fda1f29ce577793ceb916932d07794621b42173c67"
     },
     "study/31s": {
       "issue": "revision-2612/r10/31s",
@@ -630976,6 +631290,14 @@
     "question/mcq-f53924935295af3a343850d6": {
       "issue": "t13-2712/s73/mcq-f53924935295af3a343850d6",
       "change": "f22eaed4d6b0017845a33462acb34a244d3b49e099aef974e70114a1eca672dd"
+    },
+    "question/mcq-46c015418853e66124f7eb1c": {
+      "issue": "t12-2712/s30/mcq-46c015418853e66124f7eb1c",
+      "change": "c8dbdbfcb3e82f3538049cfff6d4865b0d5d80b76ab2b218aa76f485a56bdc37"
+    },
+    "flashcard/ch30-study-5": {
+      "issue": "t12-2712/s30/ch30-study-5",
+      "change": "cb647c6b2fcc76738760ad7e47eceaa1222270cdeb19d02ba75853de643f8155"
     }
   }
 }
