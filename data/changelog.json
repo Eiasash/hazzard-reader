@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1100",
+      "date": "2026-12-27",
+      "changes": [
+        "Scores that stood as strings of numbers are small tables or lists now: stroke risk by CHA₂DS₂-VASc, HAS-BLED letter by letter, the Pneumonia Severity Index (how it is built first, then its five classes), kidney stages by eGFR and albumin, fear of falling (FES-I), sleep apnea by AHI, the cardiac risk index before surgery, MASCC in neutropenic fever, and how many aortic aneurysms burst in a year by size.",
+        "Doses stand one under the other: SGLT2 inhibitors, GLP-1 agonists, sleeping pills, and oral acyclovir by creatinine clearance.",
+        "Required articles: the twelve risk factors for dementia are one table, each with its share and its relative risk.",
+        "Colorectal cancer screening, corrected: 2% to 4% of people without symptoms have a positive stool blood test. The 86% to 98% are the positive tests that turn out not to be cancer, not a false-positive rate.",
+        "Israeli law tables: a number keeps its full stop behind it, so .60% no longer reads like a decimal. A laboratory table inside a question no longer slides sideways.",
+        "Notebook: a search you left half an hour ago is cleared, so your newest highlights are not hidden behind it."
+      ]
+    },
+    {
       "version": "v1099",
       "date": "2026-12-27",
       "changes": [
