@@ -592431,7 +592431,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Her Wells score of 6 exceeds 4, so pulmonary embolism is likely. Choose ventilation-perfusion scanning because iodinated contrast caused anaphylaxis.**\n\n**A. Plain chest radiography.** A plain film may suggest an alternative cause without ruling out a pulmonary embolus.\n**B. Computed tomographic angiography.** This study requires the iodinated contrast that previously caused a severe reaction.\n**C. Age-adjusted D-dimer testing.** A negative result can exclude embolism at lower probability but is insufficient at her score.\n**D. Ventilation-perfusion scanning.** Her score of 6 exceeds 4, so imaging is needed, and scanning avoids contrast. It remains clinically useful in older patients with contrast allergy.\n\nTrap: Computed tomographic angiography is usually first-line, but previous contrast anaphylaxis changes the imaging choice.\n\nReference · Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260.",
+    "explanation": "**Her Wells score of 6 exceeds 4, so pulmonary embolism is likely. Choose ventilation-perfusion scanning because iodinated contrast caused anaphylaxis.**\n\n**A. Plain chest radiography.** A plain film may suggest an alternative cause without ruling out a pulmonary embolus.\n**B. Computed tomographic angiography.** This study requires the iodinated contrast that previously caused a severe reaction.\n**C. Age-adjusted D-dimer testing.** A negative result can exclude embolism at lower probability but is insufficient at her score.\n**D. Ventilation-perfusion scanning.** Her score of 6 exceeds 4, so imaging is needed, and this scan avoids contrast. If it cannot be done at once, start the anticoagulant first, unless her bleeding risk forbids it.\n\nTrap: Computed tomographic angiography is usually first-line, but previous contrast anaphylaxis changes the imaging choice.\n\nReference · Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260. NICE guideline NG158, 2023, recommendation 1.1.18.",
     "ref": "Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260",
     "images": [],
     "topic": 80,
@@ -592473,7 +592473,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ventilation-perfusion scanning.** Her score of 6 exceeds 4, so imaging is needed, and scanning avoids contrast. It remains clinically useful in older patients with contrast allergy."
+          "body": ". Ventilation-perfusion scanning.** Her score of 6 exceeds 4, so imaging is needed, and this scan avoids contrast. If it cannot be done at once, start the anticoagulant first, unless her bleeding risk forbids it."
         }
       ]
     ],
@@ -592502,7 +592502,7 @@
         ]
       },
       {
-        "text": "\nTrap: Computed tomographic angiography is usually first-line, but previous contrast anaphylaxis changes the imaging choice.\n\nReference · Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260."
+        "text": "\nTrap: Computed tomographic angiography is usually first-line, but previous contrast anaphylaxis changes the imaging choice.\n\nReference · Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260. NICE guideline NG158, 2023, recommendation 1.1.18."
       }
     ],
     "content_changed": true

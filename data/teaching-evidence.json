@@ -268129,18 +268129,6 @@
       "firstSix": "For example a patient with high",
       "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
     },
-    "question/mcq-ed093188788b9cde66b841a0/option/3@3a6ec9366d8249ca2044aa67577b190f37138b853075b4fc92f9bdb60e7eb1eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "Active cancer 1.0 Total points aTotal",
-      "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b"
-    },
-    "question/mcq-ed093188788b9cde66b841a0/option/3@72d113cf15d15018b8a1d249f951ef5ed96492518d93a929860020cfd2c2aedf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1519",
-      "firstSix": "However V/Q lung scanning remains clinically",
-      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
-    },
     "question/mcq-ed093188788b9cde66b841a0/trap@aed2fc79f56ce0f28479a4b5550fc70be7a4886984054ebbf85ff1066acff31e": {
       "source": "Hazzard 8e",
       "locator": "p. 1519",
@@ -528173,18 +528161,6 @@
         }
       ]
     },
-    "study/96s/row/2f65681f44f47d36603e@ab6f3cf7f4e82f3346071b811133ae0cda1a6e92cf9983a2be4aa9a0bad8f582": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1518",
-      "firstSix": "If the d-dimer result is negative",
-      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
-    },
-    "study/96s/row/2f65681f44f47d36603e@3570c32577071f11b3424bef98ea9e373284472512c7b6d574129586825f3e00": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1518",
-      "firstSix": "If the d-dimer result is negative",
-      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
-    },
     "study/96s/row/b4266acf81ec8e7d0e26@16719c2af6d6f1d5401ae27402842cfde312c2adfe12779249beb87191b4eaf7": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
@@ -528764,26 +528740,6 @@
       "locator": "p. 1515",
       "firstSix": "Less commonly occurring risk factors include",
       "sha256": "59dca0c7ea107f06aeeb84aa2ebf546d1599b8c71469f8d04ad2d9697c17e3f3"
-    },
-    "study/96s/row/2f65681f44f47d36603e@fd909e331297ef5247376e1be4d583e59089869c8b052b681ff9b5685e3d0cb3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1518",
-      "firstSix": "If the d-dimer result is negative",
-      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1519",
-          "firstSix": "Outpatients with a low clinical probability",
-          "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2159",
-          "firstSix": "However patients with a high clinical",
-          "sha256": "d0375048113f23b18bc18f0455d4663cdf0ff30e0e6070d6e29e8457562e32a1"
-        }
-      ]
     },
     "study/96s/row/e0be93554495e11c0f87@7bb0a5ad1e8d2a1ff8b1f72a289ddf42527be236535dbc2260efe191622eed3c": {
       "source": "Hazzard 8e",
@@ -529647,12 +529603,6 @@
         }
       ]
     },
-    "study/96s/row/2f65681f44f47d36603e@55a4b6d180ece72880f52a61c85d84f0d0080b79929d12019809d98519f471eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1518",
-      "firstSix": "probability DVT likely should initially undergo",
-      "sha256": "9fb315b57011123114ce0721caf7c3ba879c5c86a2aa5b2a7fe9315ad97441dd"
-    },
     "study/96s/row/04eba4539c56bbd7d1f4@a7bd87270404b907af99537920ff2f8cdae2ca349c47ecc4d12f8d04db4c8e85": {
       "source": "Hazzard 8e",
       "locator": "p. 1517",
@@ -529934,26 +529884,6 @@
           "locator": "p. 1519",
           "firstSix": "Laboratory testing Similar to its role",
           "sha256": "a6f70202315c6d20e5b182a147c648a6479d0ea8947791c20bd380e065a73217"
-        }
-      ]
-    },
-    "study/96s/row/2f65681f44f47d36603e@125cc81ee8a5361fa48a30cf2eeffffe647a85e0b3cbf6cd6145550b8ca81be2": {
-      "source": "Harrison 22e",
-      "locator": "p. 2159",
-      "firstSix": "However patients with a high clinical",
-      "sha256": "d0375048113f23b18bc18f0455d4663cdf0ff30e0e6070d6e29e8457562e32a1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1519",
-          "firstSix": "Outpatients with a low clinical probability",
-          "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1519",
-          "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
-          "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
         }
       ]
     },
@@ -594432,6 +594362,84 @@
       "locator": "p. 1520",
       "firstSix": "Apixaban 10 mg BID for 7",
       "sha256": "5fb2a84458ab71d39af86cb62733b51c45e551fedef1023da39b0d6513154dc4"
+    },
+    "study/96s/row/cff2d51b8cd76cc74b1c@ab6f3cf7f4e82f3346071b811133ae0cda1a6e92cf9983a2be4aa9a0bad8f582": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+    },
+    "study/96s/row/cff2d51b8cd76cc74b1c@3570c32577071f11b3424bef98ea9e373284472512c7b6d574129586825f3e00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/3@1339ff913794462ac430e0b440a8f536fe22b458bb9a0602572e99b1e0131339": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Active cancer 1.0 Total points aTotal",
+      "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "However V/Q lung scanning remains clinically",
+          "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
+        }
+      ]
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/3@53fb3ec497f3747fddafca7af91f79ef1608bafe5a03446a73db172623b49472": {
+      "source": "guidelines/NICE-NG158-venous-thromboembolism-recommendations.html",
+      "locator": "section: 1.1.18",
+      "firstSix": "If a CTPA V/Q SPECT or",
+      "sha256": "41c294809cfea02cdd8b0905f2a7746791304c7715a5d3675b28a88a2e73dac6"
+    },
+    "study/96s/row/cff2d51b8cd76cc74b1c@567cc93acb6f49f1a3cd3168ffcfbbf67997541d1551e68fc18c60d6b69d8763": {
+      "source": "guidelines/NICE-NG158-venous-thromboembolism-recommendations.html",
+      "locator": "section: 1.1.18",
+      "firstSix": "If a CTPA V/Q SPECT or",
+      "sha256": "41c294809cfea02cdd8b0905f2a7746791304c7715a5d3675b28a88a2e73dac6"
+    },
+    "study/96s/row/cff2d51b8cd76cc74b1c@fd909e331297ef5247376e1be4d583e59089869c8b052b681ff9b5685e3d0cb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1519",
+          "firstSix": "Outpatients with a low clinical probability",
+          "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2159",
+          "firstSix": "However patients with a high clinical",
+          "sha256": "d0375048113f23b18bc18f0455d4663cdf0ff30e0e6070d6e29e8457562e32a1"
+        }
+      ]
+    },
+    "study/96s/row/cff2d51b8cd76cc74b1c@55a4b6d180ece72880f52a61c85d84f0d0080b79929d12019809d98519f471eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "probability DVT likely should initially undergo",
+      "sha256": "9fb315b57011123114ce0721caf7c3ba879c5c86a2aa5b2a7fe9315ad97441dd"
+    },
+    "study/96s/row/cff2d51b8cd76cc74b1c@125cc81ee8a5361fa48a30cf2eeffffe647a85e0b3cbf6cd6145550b8ca81be2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG158-venous-thromboembolism-recommendations.html",
+          "locator": "section: 1.1.18",
+          "firstSix": "For people with a likely PE",
+          "sha256": "d9cf4bda1c86b9174c99cf804522bc6250074589b9d5157fa1ba0fcb8fc524c0"
+        }
+      ]
     }
   },
   "corrections": {
@@ -622644,8 +622652,8 @@
       "change": "5f6d6cdc1f855e30c6a2457966e32debecb630bed7063d48cd45dd32022601f0"
     },
     "question/mcq-ed093188788b9cde66b841a0": {
-      "change": "8dcb6c225e28469a3b61fcd86e05ff6775271dbbd4cc60fd5744ad9a91fcea3a",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s96/mcq-ed093188788b9cde66b841a0",
+      "change": "52b585b073b521317271a3f7a3c6d9ffeabcf91e6a4eb52594d7c3ca3af358c1"
     },
     "question/mcq-ed0985fcb8cad6513cd0a189": {
       "change": "eba30ed7bc3565a0046b0ee59a0b576d65740690f3df1210f5941b796a50049d",
@@ -631057,7 +631065,7 @@
     },
     "study/96s": {
       "issue": "t14-2712/s96/96s",
-      "change": "a4513bc43b8d16c24ad80d0bcf32a4c1cd5bfc27d974574785e2e5734deda283"
+      "change": "6ef3693da917551adfd359af253a315deb7939d94b41a932190785cda5ad6f8f"
     },
     "study/97s": {
       "issue": "t9-2712/s97/97s",
