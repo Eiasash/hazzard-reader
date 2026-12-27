@@ -26,6 +26,8 @@ Large cohort studies show that TBI raises all-cause dementia risk across **all s
 
 Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. They also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, and amyloid angiopathy likewise show no association.
 
+**Exam:** asked what goes with head injury, the paper credited two answers: Alzheimer disease, in spite of these autopsies, and **normal pressure hydrocephalus**. Scars in the meninges after the injury can block the resorption of cerebrospinal fluid<span class="study-source-link"> (Harrison 22e, p. 3483)</span>.
+
 Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**.
 
 TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.

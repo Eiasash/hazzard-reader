@@ -202,6 +202,8 @@ Sublingual nifedipine or isosorbide dinitrate before meals is least effective an
 
 Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**. In hospitalized adults aged 65 or older without stroke or Parkinson disease, evidence is insufficient to recommend routine bedside screening.
 
+**Test him when he is awake and attentive.** An inattentive patient gives the poorest result, and he may aspirate during the test.
+
 Bedside screening risks false negatives and cannot define swallowing pathophysiology or optimal therapy. Because patients rarely volunteer symptoms, ask targeted questions using trigger words: **swallowing**, chewing, moving food, coughing, and choking. Core interdisciplinary teams pair an SLP with a dietitian, social worker, and physician or nurse practitioner. Together they perform examination, education, and advance-directive review.
 
 Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) assess five clinical domains. They span dietary intake, patient-reported symptoms, screening, instrumental scoring, and global severity.

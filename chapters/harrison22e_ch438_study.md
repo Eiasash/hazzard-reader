@@ -63,7 +63,7 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
 **During thrombolysis**
 
 - Place two peripheral IV lines. Avoid arterial and central lines.
-- Check blood pressure frequently with a cuff.
+- Check blood pressure frequently with a cuff. Keep it below **180/105 mm Hg** during thrombolysis and for 24 hours after it (European Stroke Organisation, 2026).
 - Give no other antithrombotic for 24 hours.
 - Avoid urethral catheterization for at least 2 hours.
 
@@ -90,7 +90,7 @@ After a full workup, nearly **30%** of strokes are still unexplained. Look above
 - **Nonvalvular atrial fibrillation** is the most common cause. The average risk of stroke is about **5% a year**. Intermittent fibrillation is as dangerous as chronic, and monitoring finds it in nearly 20% of unexplained strokes. After an unexplained embolic stroke, monitor for at least 30 days.
 - Other sources are a recent transmural infarction of the anterior wall and apex, prosthetic valves, rheumatic heart disease and ischemic cardiomyopathy.
 - Symptoms from several places at once suggest **endocarditis**. A septic infarct can bleed, so anticoagulants and thrombolytics are generally **not** given. The emboli can also form mycotic aneurysms that bleed.
-- Harrison estimates that about 15% of the general population has a **patent foramen ovale (PFO)**. Bubble-contrast echocardiography shows it. Closing a larger PFO lowers recurrent stroke by about 1% a year when no other cause is found.
+- Harrison estimates that about 15% of the general population has a **patent foramen ovale (PFO)**. Bubble-contrast echocardiography shows it. If the bubbles reach the brain but the echocardiogram finds no opening in the heart, think of a **pulmonary arteriovenous malformation**. Closing a larger PFO lowers recurrent stroke by about 1% a year when no other cause is found.
 - **Large-vessel disease:** An embolus from artery to artery is a more common mechanism than local thrombosis. **Carotid atherosclerosis** causes about 10% of ischemic strokes. It is called symptomatic after a stroke or TIA in its territory in the last 6 months. With **intracranial atherosclerosis**, about 15% have another stroke each year.
 - **Dissection** of a carotid or vertebral artery is a common cause under age 60. It is usually painful, and the pain comes hours or days before the stroke. Injury or spinal manipulation can cause it. So can fibromuscular dysplasia, Marfan disease and Ehlers–Danlos type IV. Most dissections heal by themselves. Antiplatelets and anticoagulants prevented stroke equally well, and only 2% had another stroke. An intracranial dissection can cause a subarachnoid hemorrhage.
 - **Small-vessel (lacunar) stroke** accounts for about 20% of strokes. Hypertension and age are the main risk factors. Atherothrombosis or lipohyalinosis can occlude a penetrating artery **30 to 300 μm** wide. The resulting lacunar infarct measures **3 mm to 2 cm** across.
@@ -181,7 +181,7 @@ The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking,
   - **Nonvalvular AF:** prefer a DOAC when the patient is eligible. Choices include apixaban, rivaroxaban, edoxaban and dabigatran. Dietary vitamin K does not determine their effect, and no routine INR testing is needed to titrate the dose.
   - **Apixaban:** the usual dose is 5 mg twice daily. Reduce to 2.5 mg twice daily if **at least two** apply: age 80 or older, weight 60 kg or less, serum creatinine 1.5 mg/dL or higher.
   - In ARISTOTLE, apixaban reduced stroke or systemic embolism compared with warfarin. The annual rate of major bleeding was about 1 percentage point lower.
-  - **Reversal:** idarucizumab reverses dabigatran. Harrison lists andexanet alfa for apixaban and rivaroxaban.
+  - **Reversal:** idarucizumab reverses dabigatran. Harrison lists andexanet alfa for apixaban and rivaroxaban. Now: **four-factor PCC**, because andexanet caused more ischemic strokes and has left the American market (AHA/ASA, 2026).
   - **If anticoagulation is impossible**, adding clopidogrel to aspirin prevented more vascular events than aspirin alone but caused more major bleeding. Left atrial appendage closure is another option.
   - **Mechanical valves require a vitamin K antagonist such as warfarin.** DOACs are unsuitable. In a low-risk patient with a mechanical aortic valve, target INR 2.5 (range 2 to 3). With a mechanical mitral valve or additional risk factors, target INR 3.0 (range 2.5 to 3.5).
   - **Rheumatic mitral valve disease:** Harrison lists warfarin for AF, prior embolism, a left atrial appendage thrombus or a left atrial diameter above 55 mm.
