@@ -100038,12 +100038,6 @@
       "firstSix": "Vasoactive drugs somatostatin or its analogue",
       "sha256": "54eee492b51b1aa2c2ee19b7276d4dcb97b3806effc226e9fe8c4744a77c5387"
     },
-    "question/mcq-53d555f41fa25adae7ebf24b/option/2@34470d7380f387fc903b62e4f14bc2a1eac69ccb927433d8a42e3557f7635838": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1334",
-      "firstSix": "Reduction of portal venous pressure with",
-      "sha256": "d71cd6d5ce94e70259bba8498597542a7a0219a0d7f309a7d518b745a64fc3ee"
-    },
     "question/mcq-53d555f41fa25adae7ebf24b/option/3@e4baa62a0ec840c6b27fbb3b640665d4851d6b981c8efff9a5192f1528dc5b70": {
       "source": "Hazzard 8e",
       "locator": "p. 1333",
@@ -212331,18 +212325,6 @@
       "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
       "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
     },
-    "question/mcq-b9c4a66523aee26652ec01e3/option/1@48e6960e8a6763720edc2cb79dd6bc98a1f1464f64d78143d011661ce69da6a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1329",
-      "firstSix": "A history of upper GI symptoms",
-      "sha256": "7bbd0cc40e5b2bcba24af234c6e50e08eac80d652cc02d37d1351e20349c9994"
-    },
-    "question/mcq-b9c4a66523aee26652ec01e3/option/1@ba25664c038aaa59272bd7feadd8238bd74e28c550da09c3a925ebe2d1bd5356": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1329",
-      "firstSix": "A history of upper GI symptoms",
-      "sha256": "7bbd0cc40e5b2bcba24af234c6e50e08eac80d652cc02d37d1351e20349c9994"
-    },
     "question/mcq-b9c4a66523aee26652ec01e3/option/2@1beebdeb11a9d3c06dc84611b15ee2424f2f65b5a886c4739cfcd5a0841514a9": {
       "source": "Hazzard 8e",
       "locator": "p. 1326",
@@ -212354,12 +212336,6 @@
       "locator": "p. 1326",
       "firstSix": "The injurious gastroduodenal effects of NSAIDs",
       "sha256": "2fb2442256fafaf2455d837f4c5252a5eb1641ca5493e746f568e040791e0447"
-    },
-    "question/mcq-b9c4a66523aee26652ec01e3/option/3@713fba2d49df075211ee514c12b5002be20f284249448307f2279a9defe638a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1316",
-      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
-      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
     },
     "question/mcq-b9c4a66523aee26652ec01e3/trap@23a5c468700e1a2ff8b146665d6b82bb55266ed432f30254386c2bf5156e66a2": {
       "source": "Hazzard 8e",
@@ -388149,78 +388125,6 @@
       "firstSix": "Polymerase chain reaction tests that detect",
       "sha256": "ca7f55d58589c22d0e0f965d98684cf8b7bbf40d407f68c61caf9d01ea76f70a"
     },
-    "study/85s/diagram/3032c47fb2b357ce5af4@27609251d3356389de058a2b03b27b7ac418f7e32514c46c66070880bbbf33a6": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "We suggest that patients admitted to",
-      "sha256": "210b38acaa7eccd3b5974f4e144e79e5612fe0a33e9bfe22605fedaa1136c5b7"
-    },
-    "study/85s/diagram/3032c47fb2b357ce5af4@446261ddfacc17792deeeb21e2a1e6cd4dada0b690f801e1f18e7fe57d86caaa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "In any case endoscopy should not",
-      "sha256": "ef520228567d4c83f94c8bbeb5b36f34e9bf7ceda07935ff1ba8c157f53d311c"
-    },
-    "study/85s/diagram/3032c47fb2b357ce5af4@45e6bf3c49c601d2637221f0359944de5a172e9e37f0619c37a04574265ee31c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Endoscopy performed within 24 to 48",
-      "sha256": "a892622cca4da404d5f385146d8f4436bc0ebac62b45cbd76fae5772cf17dea1"
-    },
-    "study/85s/diagram/413f931f9cc7db299e06@2266693b5a1c77ba29c24c1e1274d476a42c55b9540537e3ca6e0563994421a7": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "We could not reach a recommendation",
-      "sha256": "85eeb9b9fa2908d33f30ae03ee87ba5048ee036afe5ec6afc93175cbd0b0e2b2"
-    },
-    "study/85s/diagram/413f931f9cc7db299e06@91f1b56244c57ffb9957b085506d8cf98c5e5fcf7d58314b59d3ca12dffd9847": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Risk assessment should be performed to",
-      "sha256": "0e9f2f0ea8139c455bcac97d9e35f0fb29fa8ed870a81871519c2829c8a4a062"
-    },
-    "study/85s/diagram/6cea22f574cc8ba1a09f@91190ea0d6f019d6ffa6500dba3126fcbde14a911db8e2bf13544db2360ed741": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "For the general population of patients",
-      "sha256": "fbb477bb453ccd551e915556f31231ad3ae8460ee0db5ed0da91e1191213207b"
-    },
-    "study/85s/diagram/6cea22f574cc8ba1a09f@f3c5fd52f73c146d39d27517a10b94a2886ee203a3c5bb1b523d0b126111410c": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Given a paucity of randomized trial",
-      "sha256": "42baef86b1f08d199664cfaeb63ffa1da8e79061e7f8db3b818d88526dd30471"
-    },
-    "study/85s/diagram/a297f53e57a4073d21a0@784d2e647cc669e6a3a7e7171d6079176219457ae19f0642f58ef250a167ad22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "In older patients with higher hemoglobin",
-      "sha256": "8dbdf3121d349d919cd2377850b60412240f0b769ae3f5c97afca1ed29465ffc"
-    },
-    "study/85s/diagram/a297f53e57a4073d21a0@e9df5f435881335455bbaa4f93e5a3026b8cb39921062fa6bd4a849058e0f8a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Blood transfusions should always be carried",
-      "sha256": "e2710ed2b4763d294d1937c88f0c05386bc03f90a65badf9a7e9c93f46958aa0"
-    },
-    "study/85s/diagram/adbdef96ad71dd7a2043@adbdef96ad71dd7a2043664b1ef44c25a5b1553f16f36342ed247a9c1bebf7c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Management General management Hemodynamic status should",
-      "sha256": "67a02ec0b912d5e760c6bf847635a6d935e59bd1d545903f3c03c0b7a9bcbf44"
-    },
-    "study/85s/diagram/bca9f327981e295af3b8@bca9f327981e295af3b80c67c3364c087b1db9fa49b882b2a4854034dc3eee5d": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "We recommend endoscopic therapy in patients",
-      "sha256": "a13eb56b62f482f375f5801afaf6e674f949b4c0c1569404bda2d86d75ca0c20"
-    },
-    "study/85s/diagram/e4cab554bad3bbd4993d@e4cab554bad3bbd4993dfd28785806c8e08abb12d516012d90687b0bc8f97f69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "After successful endoscopic hemostasis continuous intravenous",
-      "sha256": "8b06fc27f203f289694dc9c5567d2d75610e961549f5787a34760040ebe35fc7"
-    },
     "study/85s/row/1fd702b62a7d347dc8c1@cce43c39e8f04af247a29fc09716eb54e0c5ebb172ce5830ee895e2093bd6eba": {
       "source": "Hazzard 8e",
       "locator": "p. 1317",
@@ -388245,42 +388149,6 @@
       "firstSix": "After endoscopic hemostasis high-dose proton pump",
       "sha256": "c7a6685b73293713faafa2c64efda6fc574fcdfc02879e104e84d4dfbdcb6069"
     },
-    "study/85s/row/2d335a52987a6c96d940@56d8b6ab24c549b7a4510988c1a653ecca05a9455d67fb09c2f85c26fbb06506": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1335",
-      "firstSix": "Score ranges 0 23 0 11",
-      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
-    },
-    "study/85s/row/2d335a52987a6c96d940@ec476d86475b820d276811de18f51bc69ecaae2ad69cf291c52e1eda03d8ad5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1335",
-      "firstSix": "Score ranges 0 23 0 11",
-      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
-    },
-    "study/85s/row/3a34b12402bb48adba7f@138fdea1df98d054d54e3352064940329009b01b714616df0e218242d613aa59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1322",
-      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
-      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
-    },
-    "study/85s/row/3a34b12402bb48adba7f@299645de4520e24e94ff1baa5d358e11fd6a9da04dbf8d15e208072061b6a406": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1322",
-      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
-      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
-    },
-    "study/85s/row/3a34b12402bb48adba7f@37471d2c62bf893987a3c114f82f8ebb0487582ebbcd203342c57adb50998fb0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1329",
-      "firstSix": "NSAID-related PUD Drug Treatment NSAID or",
-      "sha256": "5f3093651a170256295aeafb9a78ca097453e0546628e95640827ed09535c6ac"
-    },
-    "study/85s/row/3a34b12402bb48adba7f@e4d9eedada161a993039e99c13ae0e38af040b425bbdee0789232f8c15dc52f0": {
-      "source": "Harrison 22e",
-      "locator": "p. 317",
-      "firstSix": "Patients with bleeding ulcers unrelated to",
-      "sha256": "6ea20df4a126396f69f842b915754cc43012f5730a245b484dbaa00d6fb662ea"
-    },
     "study/85s/row/430c1c65ee6165cc2822@0905855bd0f2d8011067d21144fa6f950b19f057015e492e476be586ab798571": {
       "source": "Hazzard 8e",
       "locator": "p. 1328",
@@ -388292,24 +388160,6 @@
       "locator": "p. 1328",
       "firstSix": "Management Eradication of H pylori infection",
       "sha256": "d1f5e561d58ecab3f231581a2330e62ba6cf8a454a9dcd1cd8d55bdfa84e182b"
-    },
-    "study/85s/row/6aff9c5508acdf1fb1cf@78f3172a5debbec7301315861147efc83bb8e2e1b07023043eb67dd6e4b756a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TABLE 85-5 TESTING FOR H PYLORI",
-      "sha256": "03f7547ae26a096fbc97a1d21fac3e362d89d1fba6c324d187f7bfbbbb566c1f"
-    },
-    "study/85s/row/6aff9c5508acdf1fb1cf@b6511e759bb7c351d594ebc9646631ba2339fae8eaf2f6b66cc2c17a7dff263a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TABLE 85-5 TESTING FOR H PYLORI",
-      "sha256": "03f7547ae26a096fbc97a1d21fac3e362d89d1fba6c324d187f7bfbbbb566c1f"
-    },
-    "study/85s/row/6aff9c5508acdf1fb1cf@c3e10dee511c601b9973350ded0412c3887bf1765db3b6b26e08ae4b6fc8a8e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TABLE 85-5 TESTING FOR H PYLORI",
-      "sha256": "03f7547ae26a096fbc97a1d21fac3e362d89d1fba6c324d187f7bfbbbb566c1f"
     },
     "study/85s/row/6bfadf9476c11813de9a@60dedcb26b03257d0de4c7d3b0bf9bbec0e4647f636913224870284670463673": {
       "source": "Hazzard 8e",
@@ -388383,41 +388233,11 @@
       "firstSix": "0 0 2 2 0 1",
       "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
     },
-    "study/85s/row/a6bfce21a718ae016ceb@2399f8a46fad864fe84841983c3c99036edc7b98e3b7166f8558f879f540c18d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1323",
-      "firstSix": "is prolonged for a period of",
-      "sha256": "3cdfd77bcc0dc30c661fce41b0c508a257bbb471c130fe79f69d574d940cfc53"
-    },
-    "study/85s/row/a6bfce21a718ae016ceb@2bc35c0ab948f28f9b816a3dac6883e4549e9882c0591824bdd1359e30d418d5": {
-      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "ANTICIPATE 75",
-      "sha256": "985203cff09deb95427cd000a2a8ad3b9eefb7d16ec336a543cedc530522409a"
-    },
-    "study/85s/row/a6bfce21a718ae016ceb@48d19999514a49fa0576164337f9a227a81a82ad77ff06bf147f6db8b8bcf028": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1318",
-      "firstSix": "Possible Grade A Grade B Grade",
-      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515"
-    },
-    "study/85s/row/a6bfce21a718ae016ceb@cc27a22a9f9fc63650ed1e5ccf670606a9a3cedd95052c3c4a2c6966ffc302cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1318",
-      "firstSix": "Possible Grade A Grade B Grade",
-      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515"
-    },
     "study/85s/row/ab05e4baddfa78dd6ba7@632dea41894b2a77a44300aa5abd22db2982e0cccca6a9e0065c12afb5620e70": {
       "source": "Hazzard 8e",
       "locator": "p. 1316",
       "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
       "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
-    },
-    "study/85s/row/bdc1d96131afef160cde@2fdf04ccd30a3a8b328966f3e5b390632ca6fc91c83c007f2ad0267b818ca974": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1320",
-      "firstSix": "Withdrawal of maintenance therapy with PPI",
-      "sha256": "2cc78aec3e26285af19e6408f731f90b380b2c64b45151365bdaaa2ab4c98ae0"
     },
     "study/85s/row/cb28855f79206b103c17@057e8c241d5a90c3b42ad32f624e630841287b17dd03f81d6b0813158012c4df": {
       "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
@@ -388443,24 +388263,6 @@
       "firstSix": "Endoscopy performed within 24 to 48",
       "sha256": "a892622cca4da404d5f385146d8f4436bc0ebac62b45cbd76fae5772cf17dea1"
     },
-    "study/85s/row/dbee94155968334c2f73@12102c3fe4f8ea56dc133820a53a337cf79f35459ebe82eecb9c6d2f1a932e2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TEST PROS LIMITS H pylori stool",
-      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
-    "study/85s/row/dbee94155968334c2f73@6081a4b46b9d9c60b9264a0f8864886135f32a76228158bc45d5f685465be88a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TEST PROS LIMITS H pylori stool",
-      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
-    "study/85s/row/dbee94155968334c2f73@8533288757fcec5699cf882f5558719ddfdd2c15158d526853de51d3c74f4812": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TEST PROS LIMITS H pylori stool",
-      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
     "study/85s/row/ea1b8a4ce9b551cbd602@2d4a58a8595564d1410704eb92ae489104b16180e0742d8ec0d7ada1140ea2a5": {
       "firstSix": "In patients older than 60 years",
       "locator": "p. 1326",
@@ -388472,19 +388274,6 @@
       "locator": "p. 1327",
       "firstSix": "For the same reasons the rapid",
       "sha256": "f259d5169bdaf7a639b745b3cd5a0c9b5f523fa0843273710552484ee6986335"
-    },
-    "study/85s/row/f7ae31e984e54883047a@57bc581be4b97f04e05f8e2a53b48d32cde67578ed1adcf4fa770d9c1d41f3cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1322",
-      "firstSix": "The risk of fracture is higher",
-      "sha256": "5440963324df3211aad162d6f7bc4c2d4544ec33f2566d30844714a9a5f0903f",
-      "continues": true
-    },
-    "study/85s/row/f7ae31e984e54883047a@a0a0243e25a519c27e93cf11aafc7c77650b5089d8b958113106b702e9ea3ac1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1323",
-      "firstSix": "Indeed a meta-analysis of 56 studies",
-      "sha256": "ddcdfa952b8915f50fc594f36f638cc40401c990dcac5f43b3dcb8c908d5aea6"
     },
     "study/85s/sentence/01293225c72e8aa73d1a@01293225c72e8aa73d1acc89287505f62fca49af60227c7ecb6ce3f64b805e31": {
       "source": "Harrison 22e",
@@ -388510,12 +388299,6 @@
       "firstSix": "This intervention could be considered in",
       "sha256": "12cd031bd662c69fb9a9b37eb8ed99b8c40bad2d21f7e49f48e95d2946834eff"
     },
-    "study/85s/sentence/08951202a48dcd718fe7@08951202a48dcd718fe7c3a795f8f20e23c7c06048ae8255b37a20f0894b974c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1327",
-      "firstSix": "20 21 7.5 12 0 5",
-      "sha256": "243dbee5e09756a8250eeb0cd608dfe3c9f043c4347840c784d527ea2a990b15"
-    },
     "study/85s/sentence/0cae1010464d41a996ea@0cae1010464d41a996ea2c13a5a0b8679e97b487db27775822a7562c7ceed411": {
       "source": "Harrison 22e",
       "locator": "p. 2511",
@@ -388533,18 +388316,6 @@
       "locator": "p. 1334",
       "firstSix": "However TIPS placement for control of",
       "sha256": "0570a5f6a06af10f3cc4d42f4dec2e5036ab7910d9797e619d1959133399c659"
-    },
-    "study/85s/sentence/163fd51ed6cca52394f6@163fd51ed6cca52394f681e033793801af1e47301419090a6eaa59c6d9ddab51": {
-      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Since PPIs can result in false-negative",
-      "sha256": "ce052588bacc832be52318c567116b2e967c5baaf0d0e2a77818a9fdfb51866c"
-    },
-    "study/85s/sentence/19d1255217ffdef5d216@19d1255217ffdef5d21637511327d049b9ba11ccba11815927e2c3042c5d079f": {
-      "firstSix": "Older patients with mild or moderate",
-      "locator": "p. 1327",
-      "sha256": "50955b47a0756ddd68c657ff98c1c3672bffd3c000798cf5f9e7e6088e06f745",
-      "source": "Hazzard 8e"
     },
     "study/85s/sentence/1cf483edb6c3a71e7982@1cf483edb6c3a71e7982b4aa8b9c42449313c0c6408178cd40526a98598dffea": {
       "source": "Hazzard 8e",
@@ -388570,23 +388341,11 @@
       "firstSix": "The use of nonselective β-blockers seems",
       "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
     },
-    "study/85s/sentence/240016a1718def981fcb@240016a1718def981fcbb25c2755e6b6b9c7dab100aa8ec4cda626869d512799": {
-      "firstSix": "Thus PPI is the most effective",
-      "locator": "p. 1319",
-      "sha256": "b8a0943a69641180f173c1137383b605eb46e029f80e87e3a2ab1eb196865383",
-      "source": "Hazzard 8e"
-    },
     "study/85s/sentence/2a95d3ab3228babc3c71@2a95d3ab3228babc3c7126ada1791e6fce4413ee585f3bc06546e20473ad41b5": {
       "source": "Harrison 22e",
       "locator": "p. 319",
       "firstSix": "Endoscopy Upper endoscopy should be performed",
       "sha256": "90aff7f4a6d1d05d90a57554723e52fc6018b725bd1878b3f49c59bc27f18a7f"
-    },
-    "study/85s/sentence/2d3322443fdc7369fcb5@2d3322443fdc7369fcb509bcd840274a0f1ede5cdea808fd2d196c839063ee3b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1334",
-      "firstSix": "If given for primary prevention ie",
-      "sha256": "6629145f8327c91281423c535f2c116683a98da498d3a0ede20e1a84cd93d060"
     },
     "study/85s/sentence/33061736c7b75e294c26@33061736c7b75e294c26bd3a522da181d64f9c725f6ddf4c0e273364591b0db0": {
       "source": "Hazzard 8e",
@@ -388594,23 +388353,11 @@
       "firstSix": "Life-threatening peptic ulcer bleeding with all-cause",
       "sha256": "50847c8cf134218cff026210935ff823d084c90eef14e54e4c8e8ba4b4f6de74"
     },
-    "study/85s/sentence/33dcff01c20a4ea20c1e@33dcff01c20a4ea20c1e1a33f074058fedb31bb198103d18731db727be8d24c3": {
-      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 4",
-      "firstSix": "Patients with complicated gastroesophageal reflux disease",
-      "sha256": "b5907ef13ff62db115afbd5e68fa1ee092ead2d5ebd3007d3fef780473071bdc"
-    },
     "study/85s/sentence/344d6afe95c001d8eaa0@344d6afe95c001d8eaa071c040a3014d882ecaa8d6588de80fb65ad6df1722b5": {
       "source": "Hazzard 8e",
       "locator": "p. 1333",
       "firstSix": "Blood transfusions should always be carried",
       "sha256": "e2710ed2b4763d294d1937c88f0c05386bc03f90a65badf9a7e9c93f46958aa0"
-    },
-    "study/85s/sentence/347f89a23fd6b33d8421@347f89a23fd6b33d84218cc9d10a339ddb88117f95991912c91d09325b01612f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2535",
-      "firstSix": "The effect of the PPI on",
-      "sha256": "879989f80b86aa99c02ce9296954b3f504df1cd6e05a6679f8f75a27813fb2e7"
     },
     "study/85s/sentence/35847e6c2f79a175d86c@35847e6c2f79a175d86ca8ec1567c68d0f589ee658402e40d1ca3d70f265afff": {
       "source": "Hazzard 8e",
@@ -388660,26 +388407,6 @@
       "firstSix": "PPIs reduce the bioavailability of many",
       "sha256": "08d6cb32c44353c247e4058be566e0e7e4630ffd056e2291977ebfbe9e949ad2"
     },
-    "study/85s/sentence/46fcac41cc5007950fd9@46fcac41cc5007950fd9f6607aebfdab1168bc20d36b65917315e3f712982258": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1331",
-      "firstSix": "Intravenous bolus of 80 mg of",
-      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
-    },
-    "study/85s/sentence/492266f640ff91bc3b48@492266f640ff91bc3b4811dabd3f1066341e5513bf559588385036cd3eaa0fb3": {
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The maximum recommended treatment period is",
-      "sha256": "a3dd99e28a1aab4ee0a63b5574293e111567ec78cc2d52a41085fe79b087c15b",
-      "also": [
-        {
-          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "In patients with diabetic gastroparesis the",
-          "sha256": "f58a393d7a030367af48a5dedd3686e0d1282e89d4d2dfc7b57a028931b1366e"
-        }
-      ]
-    },
     "study/85s/sentence/49e0293d845894c69d15@49e0293d845894c69d152b138318ea0f6326199c52655f8f8354dfbc4b2b12bd": {
       "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
       "locator": "PDF p. 5",
@@ -388692,23 +388419,11 @@
       "firstSix": "All these findings suggest that in",
       "sha256": "58e8add70c24118870084a456dce220fa4486c581073739b46ad7183cb498063"
     },
-    "study/85s/sentence/4e88bf4192c135ab0280@4e88bf4192c135ab0280dc8003fc9a4ac0653f022482656f2252f5788f8fd609": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1330",
-      "firstSix": "Noninvasive evaluation of gastric function tests",
-      "sha256": "0c87672a3d3e8672192a409e26413561de9994c7569f5767a9dd0e96c02ae8e8"
-    },
     "study/85s/sentence/524fe9d9821b5db8792c@524fe9d9821b5db8792cb0420a67371bdcb632e96a2ced90574cfe0af7677ee3": {
       "source": "Hazzard 8e",
       "locator": "p. 1334",
       "firstSix": "A score of 0 identifies low-risk",
       "sha256": "24c03878f0d22587c87b19ee8e8ede39fb74cf09d56b2346a834a7794c1566b7"
-    },
-    "study/85s/sentence/5301e1b4ae88b4c39a6e@5301e1b4ae88b4c39a6e09fb5c74a4019e1f0db8f73386122a978bac910b979c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1334",
-      "firstSix": "If given for secondary prevention ie",
-      "sha256": "0caa71849cfdf40c103f6f10881cf26dad588822006794f32de431789a02ae42"
     },
     "study/85s/sentence/545c2f0e3e7403b5c7b8@545c2f0e3e7403b5c7b81a174fcfa3b0a7696d903c53dcac79e4bcc21e17ab4e": {
       "source": "Hazzard 8e",
@@ -388721,24 +388436,6 @@
       "locator": "PDF p. 31",
       "firstSix": "MCI נבדל מSubjective cognitive decline SCD",
       "sha256": "0e63e89b3719ec7ff31e37d29fdcc05c00468d90e595c7f469e91476682b8b82"
-    },
-    "study/85s/sentence/555b3d0014516db5cd7e@555b3d0014516db5cd7ee32960a771e096904dd045a149bc99a8171400f996bb": {
-      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Treatment with NSBBs particularly carvedilol is",
-      "sha256": "b41cdfe5beb86517405f69b6057e2698840b2d1389bf153192cbbdf689785626"
-    },
-    "study/85s/sentence/55f4d70385f0c43b5d46@55f4d70385f0c43b5d467d838af08730e78c32b7aeec6b594705d5908e0176a5": {
-      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Carvedilol/cNSBBs should be dose-reduced or discontinued",
-      "sha256": "610cfdc7c946be67663a4bd9546f029cc2a5a184986541c354333969efd9995b"
-    },
-    "study/85s/sentence/58ba20d090880745adb9@58ba20d090880745adb93d1bba0515a882985a40ec9730b1c8fa4a134db177f6": {
-      "firstSix": "Moreover a meta-analysis of 134 trials",
-      "locator": "p. 1319",
-      "sha256": "21c9c90f0a0dfe682e1ee8b46092b06ce5d387fe6ac9edaa0add31393c0c50ab",
-      "source": "Hazzard 8e"
     },
     "study/85s/sentence/5c6c46d0c85df10bc723@5c6c46d0c85df10bc723a194274597c0d453224dc3661285a03755b87753a787": {
       "source": "Hazzard 8e",
@@ -388758,18 +388455,6 @@
       "firstSix": "TABLE 85-1 PATHOPHYSIOLOGIC CHANGES AFFECTING THE",
       "sha256": "511c9d2b08c909b4d123462a1c927bb10022f2eb7b21e5ec7b7d9b2d867bbcde"
     },
-    "study/85s/sentence/6693c475d01430d371c1@6693c475d01430d371c11695046d75d6c7088e5eb0ae1f23e75eb5870156b5c7": {
-      "firstSix": "Relative Risk RR 95 confidence interval",
-      "locator": "p. 1320",
-      "sha256": "87d63a9c40882c6ee1dc8b1f3d5f532b18838cbac10e48623d87f501b3db37a4",
-      "source": "Hazzard 8e"
-    },
-    "study/85s/sentence/66a15aa67b77c64e04ac@66a15aa67b77c64e04ac4a5681d2e7d6a2711ba8eb7274d1a6d822111e475832": {
-      "source": "Harrison 22e",
-      "locator": "p. 317",
-      "firstSix": "Intravenous bolus 80 mg followed by",
-      "sha256": "8f7bd78b4ce0c9d162e84e872fe8756a6abec6b2b18a846f341525a924c6a12d"
-    },
     "study/85s/sentence/676eee3ea9d47d71c80b@676eee3ea9d47d71c80b4ac233cd7f61dd995b41dc2b65995fde19bee162e662": {
       "source": "Hazzard 8e",
       "locator": "p. 1316",
@@ -388788,12 +388473,6 @@
       "firstSix": "H pylori NSAID Hp NSAID Other",
       "sha256": "15f06e252d0fcea91591030a9bbdf5976c1df97a6b7a794b5dd90ce849390d03"
     },
-    "study/85s/sentence/6e5fa949a0058ac37943@6e5fa949a0058ac379436c9eef8572adc9521f8b59456eaa33bf0021c597925d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1316",
-      "firstSix": "Older patients report fewer typical symptoms",
-      "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87"
-    },
     "study/85s/sentence/6ee792c092e359fe52ea@6ee792c092e359fe52eaeacfcbf2c9863f202e6209d826cb84f874f280de5c18": {
       "source": "Harrison 22e",
       "locator": "p. 317",
@@ -388805,12 +388484,6 @@
       "locator": "PDF p. 8",
       "sha256": "ca446147bcbaea9e49661e8de35a5c6962ff0cc9ec0adcec321f025618519ef1",
       "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
-    },
-    "study/85s/sentence/6ff49c53eef668f7dceb@6ff49c53eef668f7dceb7197adc0a6b8c8e77488dfdb9de4123ffbd488b01d4a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2511",
-      "firstSix": "Potassium competitive acid blockers PCABs are",
-      "sha256": "96d069f65c9b4d7bf8f1aabc2c9c159e8eb5ddc644be21abec13255fb1007586"
     },
     "study/85s/sentence/742081ebf5793b21578e@742081ebf5793b21578eb0329202ad64f85314a40fe6089ab2729c8b2b242dff": {
       "source": "Hazzard 8e",
@@ -388824,37 +388497,11 @@
       "firstSix": "ב ת86 ברקע אוסטיאוארטריטיס מחלת לב",
       "sha256": "0430df846ab9fe5736d87348878bb05bc88ce29b5331dc980a5b081e5a7b63d2"
     },
-    "study/85s/sentence/769070495b5dca6843cd@769070495b5dca6843cdfea5179cc344d99d95beefac819554ac5eb8f607136b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2512",
-      "firstSix": "Additional first-line therapies include elimina tion",
-      "sha256": "2a93d149790b1b019981b752cf72bb5af30f69247ecb53160ff61d52a09753cb",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2512",
-          "firstSix": "Histologic confirmation is made with the",
-          "sha256": "efcca70a57481f45b44780302c8edc9c493fe60fa36ffceabd1a54d8b65305db"
-        }
-      ]
-    },
-    "study/85s/sentence/7a323d9a28a4d889934e@7a323d9a28a4d889934efae4c6c5f8b4810f23df425090c8b08592031f1e0688": {
-      "source": "Harrison 22e",
-      "locator": "p. 319",
-      "firstSix": "The promotility agent erythromycin 250 mg",
-      "sha256": "87fbded39d0cafd17dbbc78e6ce7d8f109ffaa9a795d33b39f70f0d1b17ee587"
-    },
     "study/85s/sentence/7ab51bb1fd13bcbe8f06@7ab51bb1fd13bcbe8f06a73b05ac7699578f6b4211d6957075624bb5a7e0d6e3": {
       "source": "Hazzard 8e",
       "locator": "p. 1334",
       "firstSix": "Vasoactive drugs somatostatin or its analogue",
       "sha256": "54eee492b51b1aa2c2ee19b7276d4dcb97b3806effc226e9fe8c4744a77c5387"
-    },
-    "study/85s/sentence/7c2b99aa256838d07cf9@7c2b99aa256838d07cf960e38ea1ec36708442984d79552ff0f0f76f3ab50878": {
-      "firstSix": "Thus PPI is the most effective",
-      "locator": "p. 1319",
-      "sha256": "b8a0943a69641180f173c1137383b605eb46e029f80e87e3a2ab1eb196865383",
-      "source": "Hazzard 8e"
     },
     "study/85s/sentence/7c3f8070dc6ef4320318@7c3f8070dc6ef4320318d7136a750d604fe0cccfb98bfbfaa0a6c4a84b680b77": {
       "source": "Hazzard 8e",
@@ -388867,12 +388514,6 @@
       "locator": "p. 1334",
       "firstSix": "The Glasgow-Blatchford score GBS is a",
       "sha256": "e312ce7a3b0200ea3b8eb14d3262ce688e305768d29eb6a24286e130ee892463"
-    },
-    "study/85s/sentence/80a037d6786fc4968de3@80a037d6786fc4968de3118115cffa3525a808b2a4217ba52187b665b60c4629": {
-      "source": "Hazzard 8e",
-      "locator": "p. 419",
-      "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
-      "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
     },
     "study/85s/sentence/83d00743cf792fed4c5f@83d00743cf792fed4c5f5824d047fc22cea6770537dda37a2924ce156df46854": {
       "source": "Hazzard 8e",
@@ -388904,18 +388545,6 @@
       "firstSix": "If given for secondary prevention ie",
       "sha256": "0caa71849cfdf40c103f6f10881cf26dad588822006794f32de431789a02ae42"
     },
-    "study/85s/sentence/8ced5a71d0b48d14279b@8ced5a71d0b48d14279ba4de0a604b8fdcd37db441c93521bc6b1877c462125a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Endoscopy performed within 24 to 48",
-      "sha256": "a892622cca4da404d5f385146d8f4436bc0ebac62b45cbd76fae5772cf17dea1"
-    },
-    "study/85s/sentence/8e51d09aee9d8a803628@8e51d09aee9d8a803628e9bbe6d6a0aeea925f7ae4a20fdc5c6c371c76f61792": {
-      "source": "Harrison 22e",
-      "locator": "p. 2533",
-      "firstSix": "Ulcers that recur after partial gastric",
-      "sha256": "91734f68c139a814ae99ff5db1f6639e71bf16a925784e96d96f4aa0379705a7"
-    },
     "study/85s/sentence/8fe954b8a6f4fc52f901@8fe954b8a6f4fc52f9017cb4c0f118c94bfe4b071ae46af4e9cc4f2563489551": {
       "source": "Hazzard 8e",
       "locator": "p. 1335",
@@ -388933,12 +388562,6 @@
       "locator": "p. 1334",
       "firstSix": "The Glasgow-Blatchford score GBS is a",
       "sha256": "e312ce7a3b0200ea3b8eb14d3262ce688e305768d29eb6a24286e130ee892463"
-    },
-    "study/85s/sentence/9436bd306f4cd54df972@9436bd306f4cd54df97221740b09ee7aa2a56e6a5069958313eb817ab6d94242": {
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The maximum recommended daily dose is",
-      "sha256": "acb5590f77d03b1c38bd91cb1f6798a8fffa063f5fe7f3e8b83ea0b972c039c4"
     },
     "study/85s/sentence/944139d98c916ca7184b@944139d98c916ca7184b8738e815ddee84c7a8942c9c33267c9aa4dab04e52e9": {
       "source": "Hazzard 8e",
@@ -388976,12 +388599,6 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/85s/sentence/9dd4cf7c86e7ac7d66f6@9dd4cf7c86e7ac7d66f64fcb8c49052c4f7513ca65e2cb85a53b13c58fa1078c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2533",
-      "firstSix": "Patients may experience postprandial abdominal pain",
-      "sha256": "47828481dc4e828db8ee9296b6f7702279266b100d3994c8dcc678bd88d06da9"
-    },
     "study/85s/sentence/9fac804142d4b19135d4@9fac804142d4b19135d49fe3942f6501ea9232ce8757297928eccdae8cbc7a19": {
       "source": "Hazzard 8e",
       "locator": "p. 1333",
@@ -388994,53 +388611,17 @@
       "firstSix": "Indeed long-term PPI therapy has been",
       "sha256": "46aa6c06617f061f40e3611358c2c16b1167d9025889a4b2e7bae48f701b5ff9"
     },
-    "study/85s/sentence/a162b46d3f70023ec9f2@a162b46d3f70023ec9f2188159aac03a1e434f6b3140ad90afadc05c05e013a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1327",
-      "firstSix": "20 21 7.5 12 0 5",
-      "sha256": "243dbee5e09756a8250eeb0cd608dfe3c9f043c4347840c784d527ea2a990b15"
-    },
     "study/85s/sentence/a31f19412af8da0994ff@a31f19412af8da0994ffd125484b92ad6843d9cd0921f23ab19b73809aa64063": {
       "source": "Hazzard 8e",
       "locator": "p. 1328",
       "firstSix": "TABLE 85-5 TESTING FOR H PYLORI",
       "sha256": "03f7547ae26a096fbc97a1d21fac3e362d89d1fba6c324d187f7bfbbbb566c1f"
     },
-    "study/85s/sentence/a71a0ef834438866c6ea@a71a0ef834438866c6ea235857889dd13f634d52b041722fe3d5afab496d9d1c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2535",
-      "firstSix": "Although this type of agent has",
-      "sha256": "c3a3d8e29ac50313001d3e970710b0dc41c6ab0e3ebe28457b379e15245ebbda"
-    },
-    "study/85s/sentence/a8ce02c2111f2c0e6142@a8ce02c2111f2c0e61427d1ad8efe89192916f9b0c00c9b27d4121162b7160b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Pre-endoscopic PPI 80 mg omeprazole or",
-      "sha256": "321f897aff4a78ed2e7de2045ed11896bfb2ca260a091cf3a66309432ba6c0c4"
-    },
-    "study/85s/sentence/a943c1b3baabf9fe5a23@a943c1b3baabf9fe5a2345ae659f0ed95c4de8f96ba68d0d9809ee5d837376f3": {
-      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "After endoscopic hemostasis high-dose proton pump",
-      "sha256": "c7a6685b73293713faafa2c64efda6fc574fcdfc02879e104e84d4dfbdcb6069"
-    },
     "study/85s/sentence/a9bee2e3a84dd87ad47b@a9bee2e3a84dd87ad47b89f7b07806d13c2f9c3a1ce714597ae29716b4ff0076": {
       "source": "Hazzard 8e",
       "locator": "p. 1320",
       "firstSix": "Withdrawal of maintenance therapy with PPI",
       "sha256": "2cc78aec3e26285af19e6408f731f90b380b2c64b45151365bdaaa2ab4c98ae0"
-    },
-    "study/85s/sentence/aa413cf52e76a53871e9@aa413cf52e76a53871e9563bf059ea135bd3309e7f72d69af158d2bb50b3719b": {
-      "source": "Harrison 22e",
-      "locator": "p. 319",
-      "firstSix": "Cirrhotic patients presenting with UGIB should",
-      "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f"
-    },
-    "study/85s/sentence/aad60f80bb0692ad7a2e@aad60f80bb0692ad7a2ec097009a9ef026fb3bb11eeb02985a629f50d544d8d0": {
-      "source": "Harrison 22e",
-      "locator": "p. 954",
-      "firstSix": "If andexanet is unavailable the results",
-      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000"
     },
     "study/85s/sentence/ae970065c43e2fec98f7@ae970065c43e2fec98f73109aed45246ef2f6f6acaf531bb941eb04ba81c25a8": {
       "source": "Hazzard 8e",
@@ -389078,49 +388659,11 @@
       "firstSix": "Variceal bleeding Endoscopic variceal band ligation",
       "sha256": "18457e87ef39651387b7b8e86d7fd0c7d444b8f5db5a80406cd31c882c404cab"
     },
-    "study/85s/sentence/b7804369aa7e75a7a8cb@b7804369aa7e75a7a8cb4c57827ddb918b3f685592986485696168c37c7f19d1": {
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Prolonged treatment with metoclopramide may cause",
-      "sha256": "90d9ec1254371c439ad02b7cac85bc760d4db04b3cabc0c31abff28a1758e1d0",
-      "also": [
-        {
-          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "Pramin_injection-SPC August_2024-02 3 Special populations Elderly",
-          "sha256": "88880698ea074047c534d82fbd95c88ac69bced8cd795d58fd675a5dc20f74ee"
-        },
-        {
-          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "Drowsiness decreased level of consciousness confusion",
-          "sha256": "0cd3f11f040517e6ee92bedfea0a5c5da6e68001677e640cda89e77b99682de5"
-        }
-      ]
-    },
-    "study/85s/sentence/b843145cde00320800d8@b843145cde00320800d8561fe7b426bf414026e0e37454af9fe9690628e12351": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1333",
-      "firstSix": "Blood transfusions should always be carried",
-      "sha256": "e2710ed2b4763d294d1937c88f0c05386bc03f90a65badf9a7e9c93f46958aa0"
-    },
     "study/85s/sentence/b92c4f8e0df625c1d5af@b92c4f8e0df625c1d5af6e1e53e005a80622e219297013fff23550365348c900": {
       "source": "Harrison 22e",
       "locator": "p. 2511",
       "firstSix": "Observational data have also noted guidelines",
       "sha256": "35fc5105c87421e1ff463167a9aa49f475181e8299c098f5e3008c64d3ed5e32"
-    },
-    "study/85s/sentence/b98b4a114eac47b9fa68@b98b4a114eac47b9fa68e62912e3f8d7e4a1d9a7cab86d8b4a05e70137801263": {
-      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "Restrictive transfusion of packed red blood",
-      "sha256": "5c1c863086c2b1d3953a34633e23a5a2ddd43d7e9e2b4ac52c9b0007eb62f065"
-    },
-    "study/85s/sentence/bb68350ccb308efa9c3a@bb68350ccb308efa9c3ab77bb0aa465f452f8b83fbeeaa8cee67c6d9501caf64": {
-      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 3",
-      "firstSix": "Most patients with an indication for",
-      "sha256": "c378144482c41e6857b8cf34972016a0e88947ebc463d3d3b604649bd9459bcc"
     },
     "study/85s/sentence/bc1e28b2eaa8c3aabb43@bc1e28b2eaa8c3aabb439ff15a3ee243078d9d178817be7f05085b352a4ad7fe": {
       "source": "Hazzard 8e",
@@ -389146,24 +388689,6 @@
       "firstSix": "A series of biopsies to exclude",
       "sha256": "22d9cf8a0a4e857071799f41bcef7e1be08b1a9ed502fc3e65032070fc0ce559"
     },
-    "study/85s/sentence/c6443206d67ce0d40e38@c6443206d67ce0d40e38422be0cced97bf7b847068fdceeec0803ae5dc803b64": {
-      "firstSix": "A series of meta-analyses of 34",
-      "locator": "p. 1319",
-      "sha256": "9991705502482b0d3464922e20d831ced17387511ad677cc86d2e03eb4929d72",
-      "source": "Hazzard 8e"
-    },
-    "study/85s/sentence/c646d88889f521ac8a4d@c646d88889f521ac8a4d095867848aaadd708b28fe1872a1733b8352cbfc7252": {
-      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 9",
-      "firstSix": "BEST PRACTICE ADVICE 10 The decision",
-      "sha256": "ffba38071401e08f2955e00af05e13522ffdf0702cdae5739d02cabb56918494"
-    },
-    "study/85s/sentence/c8c143b4510a71bec304@c8c143b4510a71bec3049e2c8595c85ae21d39f0f993be45496a0ccc040088d4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2533",
-      "firstSix": "The cause of this clinical picture",
-      "sha256": "b73d6b0845bb03a9f574d71c31ca387830db5d04e37190db0a5149de589ca4ff"
-    },
     "study/85s/sentence/cb848887126b8fbb93ff@cb848887126b8fbb93ffada1bfe44e67e8d818457176bd3e96f9df89b21b675d": {
       "source": "Hazzard 8e",
       "locator": "p. 1317",
@@ -389182,12 +388707,6 @@
       "firstSix": "UGIB in cirrhotic patients has a",
       "sha256": "43d814e4271b1c493d85d62cd049ea298acdd433165b11661f74bc0ada208ae3"
     },
-    "study/85s/sentence/cd6d1b1323565ef2ca4d@cd6d1b1323565ef2ca4d6003e796b04af7854e32c38db167f34424bda2825a5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1331",
-      "firstSix": "Intravenous bolus of 80 mg of",
-      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
-    },
     "study/85s/sentence/cfa62d219ce858784d41@cfa62d219ce858784d411008e846715acd33b7f94e3faa4506cac9e2dd095f4a": {
       "source": "Hazzard 8e",
       "locator": "p. 1335",
@@ -389199,12 +388718,6 @@
       "locator": "PDF p. 8",
       "firstSix": "In patients with a history of",
       "sha256": "ca446147bcbaea9e49661e8de35a5c6962ff0cc9ec0adcec321f025618519ef1"
-    },
-    "study/85s/sentence/d815c2d8ef72e4300fb7@d815c2d8ef72e4300fb7326d34335f448644aa5a658040afffd6b938277edd65": {
-      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Patients should also avoid bismuth and",
-      "sha256": "61449466224413b252abf3703f99b0261e421aa6bec130b0d8204635b774d062"
     },
     "study/85s/sentence/d9ee3836f10f73b83678@d9ee3836f10f73b836788c48c3d6a0bd8d4815f6364d5eac7ff9a9fadd0b35a4": {
       "source": "Harrison 22e",
@@ -389260,12 +388773,6 @@
       "firstSix": "Endoscopy performed within 24 to 48",
       "sha256": "a892622cca4da404d5f385146d8f4436bc0ebac62b45cbd76fae5772cf17dea1"
     },
-    "study/85s/sentence/e59827b1ee2055c1e363@e59827b1ee2055c1e36380a39d98043ec7fac3dd4e209ba8e70ce4e54a980cf3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1318",
-      "firstSix": "Elevation of the head of the",
-      "sha256": "0594686e342439cf36eaf5287f9a34e96d04f0e6e695a3fb6ae9d66e0c9e5f1c"
-    },
     "study/85s/sentence/e6020e6eacc97ce110e3@e6020e6eacc97ce110e3f3b064496c1eb4357e57df65600e2651af3c0e8f2c05": {
       "source": "Hazzard 8e",
       "locator": "p. 1324",
@@ -389296,12 +388803,6 @@
       "firstSix": "In contrast aspirin should be discontinued",
       "sha256": "60fac8a79e59258ee0080f61cb2f40df9ef5d732bc71f3875493c0707dda5f96"
     },
-    "study/85s/sentence/ea4133d7fd117a114a7d@ea4133d7fd117a114a7df52a27f358955c9cb484d34c00768ead55477df29a5f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2533",
-      "firstSix": "The less common afferent loop syndrome",
-      "sha256": "a58d4051890fd976defd9087914441898d5fa157f06d43e76d8d96a093d9b3a8"
-    },
     "study/85s/sentence/ec69d12afe3cf68947ea@ec69d12afe3cf68947eaa921d2b6cdd845635ca682aaf842b284c5310210dd5d": {
       "source": "Hazzard 8e",
       "locator": "p. 1335",
@@ -389314,23 +388815,11 @@
       "firstSix": "Due to omeprazole and esomeprazole's competitive",
       "sha256": "eccd96a7b15e74b918c95fd68f1d3093ffb0a7d410bf1c578fd034e2b09026d5"
     },
-    "study/85s/sentence/f0b21d3098dd7e1ddbc3@f0b21d3098dd7e1ddbc3586fc2347d62053276844df7561dbcbcd3f2053527d1": {
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "2 4.2 Posology and method of",
-      "sha256": "196f3514d8cb98edf7ab8eefaf594642e7fd212c4fcb5eabd4e49c0f9cc9a545"
-    },
     "study/85s/sentence/f1b934bc9aca3d36c1c5@f1b934bc9aca3d36c1c55d1f76bb0a0921cea4ddae5025cc677e391e65afd9cf": {
       "source": "guidelines/PMC8966740-Abraham-2022-ACG-CAG-antithrombotics-GI-bleeding-guideline-fulltext.xml",
       "locator": "section: GUIDELINE STATEMENTS",
       "firstSix": "This intervention could be considered in",
       "sha256": "12cd031bd662c69fb9a9b37eb8ed99b8c40bad2d21f7e49f48e95d2946834eff"
-    },
-    "study/85s/sentence/f1cfc3fabc4da0d0e8c8@f1cfc3fabc4da0d0e8c833358d3f116e3db98d48a848fa37a104386d6de675de": {
-      "source": "Harrison 22e",
-      "locator": "p. 318",
-      "firstSix": "A guideline suggested PPI prophylaxis in",
-      "sha256": "83819092330395499def550f0c0840999ccfb60c88efd50617cb570450c5c338"
     },
     "study/85s/sentence/f617dfe0548ad65482d7@f617dfe0548ad65482d73805c43223abb86541b93ba4d73f9fa2bcda64823503": {
       "source": "Hazzard 8e",
@@ -389349,12 +388838,6 @@
       "locator": "section: Diagnosis of GERD",
       "firstSix": "RecommendationsFor patients with classic GERD symptoms",
       "sha256": "818af990224e657cf233158030b50ea3665d7f57ea16a644f89ba761a5958605"
-    },
-    "study/85s/sentence/fbc642ecbcf0d5f2d7ed@fbc642ecbcf0d5f2d7ed5f36233b1322fdfa2f0f38b0f74a7003f7312ac36e24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1334",
-      "firstSix": "The Forrest classification is an endoscopy-based",
-      "sha256": "f92dbb9afd6da797a9451033f36495c9b49aba26bc117beec5a399d40fb707ca"
     },
     "study/86s/diagram/02dc88abae47cb47c2a0@49bc42cf1510221e8e9d27e7079f804a6805fd6294aa73bddf3b2188fa297a74": {
       "source": "Hazzard 8e",
@@ -590651,6 +590134,2636 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "study/85s/row/dc7c705416b0f8bf0da2@dc7c705416b0f8bf0da2ecb195c7b5444f976a2f971a3afea48b5abdbdcd1fa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/sentence/238034aaca0fb14a2e46@238034aaca0fb14a2e46bbaf6ac57d1fb18e7411f86244cc3c4e3143bd6a763b": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Since PPIs can result in false-negative",
+      "sha256": "ce052588bacc832be52318c567116b2e967c5baaf0d0e2a77818a9fdfb51866c"
+    },
+    "study/85s/row/eb8b64532715342d0e19@eb8b64532715342d0e1991ca0d6410272004b396528b4bf3e53f8eebdb9a69e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/row/dfd9e0a1da64b1fa9945@dfd9e0a1da64b1fa99451938de2fa1d264d46b871d6c3eac76a474a869671cda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/row/424cd965c34ddfc639b8@424cd965c34ddfc639b8411e17e5dd3f49a7f081754f035051dc843b4f2c14a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/row/579e2265814ed54951e5@579e2265814ed54951e5a41b5e9e19d1a4ea2c69f88654530b34876e1dbad775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/sentence/4fc8065e47f771b4c623@4fc8065e47f771b4c62354e13b8fb2e9a13da781177decbbafc1334049c0bb69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Prevalence of typical symptoms in 840",
+      "sha256": "6f11ce0ad52db2b4a02d16836e421241a3ef9ba2ea28d9a5c94d9729d2b8645a"
+    },
+    "study/85s/sentence/2c7b49214782adb13f9f@2c7b49214782adb13f9ff270e8a8c1357a8b74a6099469bc184dad04012b5d95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
+    },
+    "study/85s/sentence/b0b6e2d10c98e5e49d80@b0b6e2d10c98e5e49d80f4fe1cc1e40a102111a75ecebbc797ea9f1ab471d3ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "Thus PPI is the most effective",
+      "sha256": "b8a0943a69641180f173c1137383b605eb46e029f80e87e3a2ab1eb196865383"
+    },
+    "study/85s/sentence/4e6ff1199ead40c4174b@4e6ff1199ead40c4174b8378fe14913d5aedf8deceb76c3e724548426d45ad02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Pre-endoscopic PPI 80 mg omeprazole or",
+      "sha256": "321f897aff4a78ed2e7de2045ed11896bfb2ca260a091cf3a66309432ba6c0c4"
+    },
+    "study/85s/sentence/803d6837316043beaef9@803d6837316043beaef9142dcf7d0d122a2bb8fd45b02abd51ed466671576440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Meta-analyses of clinical studies demonstrated that",
+      "sha256": "ef4b8c5aa66ee9e9b08809a74026ebdee7c0370c661f1b22883bf12b2177fdee"
+    },
+    "question/mcq-53d555f41fa25adae7ebf24b/option/2@188d841d87cee2112b84323770e3cb2d30087d5c816b5e56144d9dd5ad9a6db9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/row/babf7004ac6ae9dc9660@c6f0350f2a518b6f85c92a99c8fe9edd158874fe657a88b85b69326e3b05f956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Active bleeding reduces specificity but not",
+      "sha256": "7a9b7bfcfffcd88b104902bca8193f944ca1f0843eeb7e69305d999c3267fcf0"
+    },
+    "study/85s/sentence/3781ac98c89d457d5116@3781ac98c89d457d51168e5f30452bda80935c2352a07e2577ed8d6096b1545b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2521",
+      "firstSix": "Moreover enteric-coated or buffered preparations are",
+      "sha256": "f96130b85d7b213c68c8993c6f72848a933b8b0e7d7e0ffa328a368d37ab8045"
+    },
+    "study/85s/sentence/5fffa0e383d8f93d745d@5fffa0e383d8f93d745d8234f58e48785a34f9492364739dbfa781ab43f285d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Early endoscopy is very useful in",
+      "sha256": "0e874192954c4860fa5f439d75288a32f4ed25392dd6ca791aac47838cce7fe3"
+    },
+    "study/85s/sentence/ef37535a8eab63734d47@ef37535a8eab63734d47086145031bb3cc43851125c45b8f28966306320c1071": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "False-negative related to PPIs bismuth antibiotics",
+      "sha256": "76f189bce567840da5a7633fca08de0ec3b7d1ab4f446b43b668079a91f54827"
+    },
+    "study/85s/sentence/f6056d60a8dc0e35b314@f6056d60a8dc0e35b314cab1ad638eb5313eaf7e907bc0d4a11646192fe3523e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "Selected patients at high risk of",
+      "sha256": "e5cea012ba027604dfa14859718e6bf61f7feace3b1fe4c4d7bc440c0c8c98d9",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "pTIPS with polytetrafluoroethylene-covered stents within 72",
+          "sha256": "4db1967a388a8798cc2ef5527eeaf91398a51aca0dd657f05d8ce0005d8e9ba1"
+        }
+      ]
+    },
+    "study/85s/sentence/3f3dad1c1fc0420495ce@3f3dad1c1fc0420495ce5a4fd866d9411783bc932ab847c528d43fb6f21a3388": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "UGIB in patients affected by portal",
+      "sha256": "1666aade7f2c4192442f0fd0c3d598129765981849afa5610f85809b6bd7a81e"
+    },
+    "study/85s/row/2931f09486012238b1e9@2931f09486012238b1e9a7d86e80a35e0d22e24d17fdbd8e995dbbfca8e2da20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240",
+      "also": [
+        {
+          "source": "guidelines/AGA-2022-Targownik-CPU-PPI-deprescribing-fulltext.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "But for others multiple guidance statements",
+          "sha256": "8a572c9eba41ac7cccec53bec499d9532fb27689daf48b3bd2ee2810f51fd9b8"
+        }
+      ]
+    },
+    "study/85s/row/fc8b52de8afe85f3faa3@fc8b52de8afe85f3faa3eabe72f13cfee9a9e2a115b4cc26f917764a47e72017": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
+    },
+    "study/85s/sentence/5ae835409764d85509a5@5ae835409764d85509a518f02e983d3d7ae6727afa80cb206536d6cf6322c1f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240",
+      "also": [
+        {
+          "source": "guidelines/AGA-2022-Targownik-CPU-PPI-deprescribing-fulltext.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "But for others multiple guidance statements",
+          "sha256": "8a572c9eba41ac7cccec53bec499d9532fb27689daf48b3bd2ee2810f51fd9b8"
+        }
+      ]
+    },
+    "study/85s/sentence/7196e2e67859dd7f1b57@7196e2e67859dd7f1b5720926a16133ab82ca1307ff0171de0a085d57a1cac61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240",
+      "also": [
+        {
+          "source": "guidelines/AGA-2022-Targownik-CPU-PPI-deprescribing-fulltext.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "But for others multiple guidance statements",
+          "sha256": "8a572c9eba41ac7cccec53bec499d9532fb27689daf48b3bd2ee2810f51fd9b8"
+        }
+      ]
+    },
+    "study/85s/sentence/a3b83690a70056f34bc2@a3b83690a70056f34bc2f1cd55aa4f9aca3fe0416d32ce86b91b3ee9991c91e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Delayed esophageal transit time of many",
+      "sha256": "6ed97c497000e3daa5094997aa16a8cccc395bee7983a02bcf737f3ab20ea990"
+    },
+    "study/85s/sentence/213b51fcd9a81279c0d2@213b51fcd9a81279c0d2ccfbd9f6e2a96243eafc9aea03892f875240e7d188d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Bleeding usually stops spontaneously and active",
+      "sha256": "7a9b4815ba65dbf55129e8d8d11498dce5ab8c62deceec087a797f2c815ef310"
+    },
+    "study/85s/row/4bb67b7061def62d5624@4bb67b7061def62d5624b94463edef05b7c2d954d426651cc48a70b932536f6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Variceal bleeding Endoscopic variceal band ligation",
+      "sha256": "18457e87ef39651387b7b8e86d7fd0c7d444b8f5db5a80406cd31c882c404cab",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "In suspected variceal bleeding vasoactive drugs",
+          "sha256": "177b325b9afad79562abf303dc04e8e9d80cf350092f9c2da0bf640afaf78683"
+        },
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Proton pump inhibitors PPIs when started",
+          "sha256": "9b41d2141a10d3a3d2f18851bbd7d80f693e62a7472ab642f276aaff965fbb58"
+        }
+      ]
+    },
+    "question/mcq-b9c4a66523aee26652ec01e3/option/3@fa69d2da854cffb3ff69e6fcc1879176f8691afc59ca3719d3524d6388f07758": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Older adults often use drugs that",
+      "sha256": "f45dd402d461acead6510e070d964dc149ed624ce3654a2f94ef5bdab715acbb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1316",
+          "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+          "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+        }
+      ]
+    },
+    "study/85s/sentence/8eca14f4db8d47407ded@8eca14f4db8d47407dedebdfdf30847c83557f267810881d817b24cac4a7386b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "As regards PPI long-term use and",
+      "sha256": "b6b69f32fb3519f8a024b6cedd6578e912848582c7281511a1e72060144501c1"
+    },
+    "study/85s/sentence/0ca8f0eb4c1eff4103f7@0ca8f0eb4c1eff4103f7f89bb8f5a3033b1bb999e9aff2b1e277c237aaa89df5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1326",
+      "firstSix": "In patients older than 60 years",
+      "sha256": "7d76179f2da597373423191bcda6bc55b8407da04218e3efc32b38c7300e0beb"
+    },
+    "study/85s/sentence/03ea8b868d26e4eb136d@03ea8b868d26e4eb136d8dd053d7b51c1c38a2fef9a9ad7eb96273d7d1d67e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1320",
+      "firstSix": "Withdrawal of maintenance therapy with PPI",
+      "sha256": "2cc78aec3e26285af19e6408f731f90b380b2c64b45151365bdaaa2ab4c98ae0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1321",
+          "firstSix": "older than 65 years Figure 85-8",
+          "sha256": "49d1e2eacacd206e8614461381d69312668a846e94edffce9d2eb8406e4ca93e"
+        }
+      ]
+    },
+    "study/85s/sentence/5a03ecc02ad88d33d41a@5a03ecc02ad88d33d41adf22a8ed4519172645db22d2cc2dcb291f59bc26cdeb": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Patients with lower-risk findings flat pigmented",
+      "sha256": "7f726db97dbadeacaf59e9fb58d28067586c6e53110b777e072acd63e0cc4f90"
+    },
+    "study/85s/sentence/f0acaa1408044ccad36e@f0acaa1408044ccad36e784251fe55e03be29516f6675521e5044156dc0055f1": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "In treatment-experienced patientswith persistent H pylori",
+      "sha256": "de69b79b48159a0bf3cdde9b53515b841e74cccbffd2ddc0ddc130a69c581b9b",
+      "also": [
+        {
+          "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Similar to treatment-naive patients when used",
+          "sha256": "8fa77451a7ee0ae85418a45cada04b7904b9f0fc4a8f5140ebfe4de7c11c32e0"
+        }
+      ]
+    },
+    "study/85s/sentence/11a24277419874168f56@11a24277419874168f560ddccef4b9637090b3c9dbb6f79ea75c6cb8e0b19349": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "Older patients with a diagnosis of",
+      "sha256": "e4276edb644f127ede61423e3ec880b3bb2bf669892ae2d11c9c4f4fe2468917"
+    },
+    "study/85s/sentence/ef1329ecb582ef9894f4@ef1329ecb582ef9894f4064eb634a300cb26898c67974df5af99a07c71b62388": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "If given for secondary prevention ie",
+      "sha256": "0caa71849cfdf40c103f6f10881cf26dad588822006794f32de431789a02ae42",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1334",
+          "firstSix": "Long-term daily PPI therapy should also",
+          "sha256": "0666784a2a711922812b3b83b46ce8723553f4670678c55a83025df185412695"
+        }
+      ]
+    },
+    "study/85s/sentence/0b51deb3a9e8315a8862@0b51deb3a9e8315a886265767371e4dd505bfdd270ecf1700d46bbf2977c119d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "After successful endoscopic hemostasis continuous intravenous",
+      "sha256": "8b06fc27f203f289694dc9c5567d2d75610e961549f5787a34760040ebe35fc7"
+    },
+    "study/85s/sentence/5379409568056f503692@5379409568056f503692163ad416db603ff8bd1cfcfe089070a7c3b22db586c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1320",
+      "firstSix": "The step-down approach involves starting with",
+      "sha256": "814a54bbeffb995593745c11954fea4debf20b02cf40396c54f101c1a0db8f93",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1320",
+          "firstSix": "Withdrawal of maintenance therapy with PPI",
+          "sha256": "2cc78aec3e26285af19e6408f731f90b380b2c64b45151365bdaaa2ab4c98ae0"
+        }
+      ]
+    },
+    "study/85s/sentence/3083394e3ca7a812586a@3083394e3ca7a812586aaf1f7eac4720f0a3e634e27d90166ddf64ab2cafeefd": {
+      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 4",
+      "firstSix": "Patients with complicated gastroesophageal reflux disease",
+      "sha256": "b5907ef13ff62db115afbd5e68fa1ee092ead2d5ebd3007d3fef780473071bdc"
+    },
+    "study/85s/sentence/4ea9f76734b682f3b287@4ea9f76734b682f3b287b842f307ef7d727f31bd54ba47a400243f6024d99473": {
+      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 4",
+      "firstSix": "BEST PRACTICE ADVICE 8 Patients who",
+      "sha256": "62db49caeb5f2b73856882bf2a7d6e81674c22e4634da58c4f49220ec375d3ce"
+    },
+    "study/85s/sentence/6cfc88bccd63c2aaf02a@6cfc88bccd63c2aaf02a5f0ac255c4dd1e86fb5be13f8851fb927bb9a7f1b576": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "This leads to free gas within",
+      "sha256": "b04a31fa5a8894900cde1e8d959290e8e3057531f88a656be1bd047fcecf3e20"
+    },
+    "study/85s/sentence/4d39de59a65be486c67c@4d39de59a65be486c67c4923e9bb7fdab02f9e0890a22c03c049061eb0c6282d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "Posttreatment H pylori evaluation Successful eradication",
+      "sha256": "36d70f7dcd76cc548f0af6196d9b781b82ccf298505fc98f4e485439b191c1fa"
+    },
+    "study/85s/sentence/167eef2a2d891b38e1c6@167eef2a2d891b38e1c6a41675d0949a8363cace85b370643bde599600e89a18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+    },
+    "study/85s/row/b0f59862a0dbebb05886@b0f59862a0dbebb058863b0add54fc5abd47746d200db4b1f218fe6791fb4a0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
+    },
+    "study/85s/row/7a0b499eecd1b2fc1868@7a0b499eecd1b2fc18682a571e8c16fbcaab9bb0e0991cabbcbaf13ec2be956c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240",
+      "also": [
+        {
+          "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+          "locator": "section: BEST PRACTICE ADVICE 4",
+          "firstSix": "BEST PRACTICE ADVICE 7 Patients at",
+          "sha256": "28db0da76348958f60ff8de3ec539a3989aa4c3dbc83f1bc30fac7d5600a15c7"
+        }
+      ]
+    },
+    "study/85s/row/e2792b15e0a0e107d579@e2792b15e0a0e107d5795a5dc8197d7a9fef4a31cf3e77ec4ca6b7aace7eae3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
+    },
+    "study/85s/sentence/b1959085d4166ff6d585@b1959085d4166ff6d585065aba8a9484ae43f43a0c59eaf56e9d567cd8d185d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "Ulcers that recur after partial gastric",
+      "sha256": "91734f68c139a814ae99ff5db1f6639e71bf16a925784e96d96f4aa0379705a7"
+    },
+    "study/85s/row/69050cee482e02827baa@69050cee482e02827baa7eab965f6e5feefcd688b970a998d98c7a9e090ccff9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "After successful endoscopic hemostasis continuous intravenous",
+      "sha256": "8b06fc27f203f289694dc9c5567d2d75610e961549f5787a34760040ebe35fc7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 319",
+          "firstSix": "Cirrhotic patients presenting with UGIB should",
+          "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f"
+        }
+      ]
+    },
+    "study/85s/row/c452166770c579dc4abc@661556fe36f2223b0471303e8a91c43f85d1aed71cc15369bf16948bd35ae990": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Since PPIs can result in false-negative",
+      "sha256": "ce052588bacc832be52318c567116b2e967c5baaf0d0e2a77818a9fdfb51866c"
+    },
+    "study/85s/row/8a250d67ee4a64398548@8a250d67ee4a64398548d2ed36c1d9d575380558743362bc58431f4d4ad52d6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "0 0 2 2 0 1",
+      "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
+    },
+    "study/85s/sentence/b0096d810b5e3ebe89ce@b0096d810b5e3ebe89ce2d6b141ce474c6deb21fde0cf4ded0076037b8b73dea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Drugs Short-Term Therapy Antacids and alginic",
+      "sha256": "2e22866a0bc0705a5c81da75d1d216d6e306d58a2e2149b3f8cd0bf945ed32b2"
+    },
+    "study/85s/sentence/8a3dd258cde1e3232491@8a3dd258cde1e323249113f84fd19270d96dcb804f960cb4b8223ed0f3a76f75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "side effects of antacids include salt",
+      "sha256": "4d614608fdd13497287d0b38b1d24c5063927904ed4a854137e1462b51fa04ae"
+    },
+    "study/85s/row/41ebf99bedeaed5de334@41ebf99bedeaed5de334bbe40f812a160e67db7d966963bbd4a808b107ab3394": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Cannot distinguish between active and past",
+      "sha256": "9ad6db0cbee51fa7cfca2ee8521565b8a56f09647b336a7c273890bf4d0a0262"
+    },
+    "study/85s/sentence/530bd9e0ce58afdcc741@530bd9e0ce58afdcc74141845dd5bcb130b67f28e51eff4739dd6b1473198bda": {
+      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 9",
+      "firstSix": "BEST PRACTICE ADVICE 10 The decision",
+      "sha256": "ffba38071401e08f2955e00af05e13522ffdf0702cdae5739d02cabb56918494",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1324",
+          "firstSix": "All these data suggest that older",
+          "sha256": "a4a7cd4649f3ba9e646b9730fca89f56d049ceb5335019d9298e162f475efc05"
+        }
+      ]
+    },
+    "study/85s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/85s/sentence/188991c980a533ddc8a5@188991c980a533ddc8a541de82d2d89dd25afb7934973364e4fc7f2c0c0051ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed the use of antisecretory drugs",
+      "sha256": "8319b92233a0fcc79f9b1bc2cca88bd63f51c22be756574d1ef0ba3aa6e2da02"
+    },
+    "study/85s/sentence/9cf02465fbd3b1cef256@9cf02465fbd3b1cef2565dab5ca62081ef500e290ce0f266593241fd366ddbc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Atypical symptoms also are relatively rare",
+      "sha256": "41ef3f44753bb4adddcd53cfa847d4153525238b96a44b63fbc8b2c6ccb130e7"
+    },
+    "study/85s/sentence/2b3b1c040df97685e97d@2b3b1c040df97685e97d7e6c3b152b725427ce3b4ba18acf57a5ef336fbc5b13": {
+      "source": "guidelines/AGA-2022-Targownik-CPU-PPI-deprescribing-fulltext.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "But for others multiple guidance statements",
+      "sha256": "8a572c9eba41ac7cccec53bec499d9532fb27689daf48b3bd2ee2810f51fd9b8"
+    },
+    "study/85s/row/2a5a1fb9f6cf33667574@2a5a1fb9f6cf3366757483e91a97372fc99c29cdef16814d5ac19a8a31cb3171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Possible Grade A Grade B Grade",
+      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+          "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+        }
+      ]
+    },
+    "study/85s/row/a39e5c5e4a607b9d0780@a39e5c5e4a607b9d07807cbcac6b6ef71079d3cf2f8d89a785e242556b6193dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/3ecbb8ad42f7936eb4b8@3ecbb8ad42f7936eb4b86141c87437b91419d45254f627f6870232c0d10b54cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Consequently H pylori infection should be",
+      "sha256": "d38f498d47be9265cdd79f422e2b0354e89f94d8919d3ab979027dff1eb57a20"
+    },
+    "study/85s/sentence/9d1ad4e21cdbd4f4ee2f@9d1ad4e21cdbd4f4ee2fc823cfacf36f2d17231146d420be0cca49d16aa41298": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: Surgical and Endoscopic Options for GERD",
+      "firstSix": "Conditional recommendation low level of evidence",
+      "sha256": "db96086607a972657b57030c76f9c644be9de6a3bc6006c47414ac254fe4d9bb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1317",
+          "firstSix": "In older patients its major use",
+          "sha256": "08b7ccb485360a5f20f364d12727b6368c97ae27f22ae5f96d790c0d76875226"
+        }
+      ]
+    },
+    "study/85s/sentence/56e90f6753471cc1f536@56e90f6753471cc1f53680dd112682fb9c0411c24d9b6edd93805c7c6201ff97": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: GERD Medical Management",
+      "firstSix": "Conditional recommendation low level of evidence",
+      "sha256": "c86021b890c0cda0b2178b215ea04bf2e504f0d5779369427d85156d09cacff7",
+      "also": [
+        {
+          "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+          "locator": "section: GERD Medical Management",
+          "firstSix": "RecommendationsWe recommend weight loss in overweight",
+          "sha256": "6bc92d3a3c88d726f850b820e6859e12f1a43fbe2ccf54824b56c6d48c37b737"
+        }
+      ]
+    },
+    "study/85s/sentence/ce7fb542cce0f0f923b8@ce7fb542cce0f0f923b815a6251df25be273768f10eb3bb1453f536d98dd4b42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Medications that decrease LES pressure and",
+      "sha256": "a1296a570a8281421344f3d09077ce4778b83bc1322110d0fe711764a62c8cd3"
+    },
+    "study/85s/sentence/641c2de1ed699c45dbbb@641c2de1ed699c45dbbb44ad658c6b75cebd5d300f6311c5e6f49cd2c13606e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2512",
+      "firstSix": "Histologic confirmation is made with the",
+      "sha256": "efcca70a57481f45b44780302c8edc9c493fe60fa36ffceabd1a54d8b65305db"
+    },
+    "study/85s/sentence/b6326f211aa744a6cc05@b6326f211aa744a6cc0592792188a0a8e2f10809e96ce1886fe695f28402b879": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "Patients may experience postprandial abdominal pain",
+      "sha256": "47828481dc4e828db8ee9296b6f7702279266b100d3994c8dcc678bd88d06da9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2533",
+          "firstSix": "The more common of the two",
+          "sha256": "57741b7625b096b8de510b497680409f94aa40b15b445020f3013ca9f49e13a1"
+        }
+      ]
+    },
+    "study/85s/sentence/7fa0a6d87d8c04aacdbd@7fa0a6d87d8c04aacdbdb6fdb0cae786896f7518369f50db1b16bb8703575b50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "A composite serological test using serum",
+      "sha256": "d2bd335bf3f21c4af60f8b00c41b32cbbee83fb441f421023275db76db2f3b70"
+    },
+    "study/85s/row/f18ce164cfaac9cc7d39@f18ce164cfaac9cc7d39d6b85225cbe135eeaa961456d4c79df891fd830a2660": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+    },
+    "study/85s/sentence/a9f72da84c149d52fac1@a9f72da84c149d52fac1a9fbb1f940440ee19134171e8ba67ed74d43f393a62a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "However a meta-analysis found that oral",
+      "sha256": "dda9875b7a50bbeb64876d3abb85b2cb883d724b46193f164b15dea62b4597cf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 317",
+          "firstSix": "Intravenous bolus 80 mg followed by",
+          "sha256": "8f7bd78b4ce0c9d162e84e872fe8756a6abec6b2b18a846f341525a924c6a12d"
+        }
+      ]
+    },
+    "study/85s/row/2227762efbe5497365ad@a0a0243e25a519c27e93cf11aafc7c77650b5089d8b958113106b702e9ea3ac1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed a meta-analysis of 56 studies",
+      "sha256": "ddcdfa952b8915f50fc594f36f638cc40401c990dcac5f43b3dcb8c908d5aea6"
+    },
+    "study/85s/row/ee5e94e9e9269efc8fa5@ee5e94e9e9269efc8fa53199865487afb0ec12a7ddd9dc5e83aa942fd84cefcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed a meta-analysis of 56 studies",
+      "sha256": "ddcdfa952b8915f50fc594f36f638cc40401c990dcac5f43b3dcb8c908d5aea6"
+    },
+    "study/85s/row/7baae0fe0693ac764feb@7baae0fe0693ac764feb42b1d569759787abb956c0b55551c7330fc4375ab59b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Possible Grade A Grade B Grade",
+      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+          "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+        }
+      ]
+    },
+    "study/85s/row/29affe06c8a32b25b4a2@f9433ef414d45cebfb9e54c5e0a44ed8c98840f128050a5e182e2df41b7eb6e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Possible Grade A Grade B Grade",
+      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+          "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+        }
+      ]
+    },
+    "study/85s/sentence/dcea2f7302d7a41bf8e8@dcea2f7302d7a41bf8e8f9c2462b6361ec62c2c18c8ce6680915728a6aa49ffc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "The Glasgow-Blatchford score GBS is a",
+      "sha256": "e312ce7a3b0200ea3b8eb14d3262ce688e305768d29eb6a24286e130ee892463"
+    },
+    "study/85s/sentence/d6ee311831e25d8b0b95@d6ee311831e25d8b0b95ca32b1e227c5dd2b250abdfadaf9854a980828209f19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "Caution is warranted in patients with",
+      "sha256": "d586d181e430e4b8e0ad09e3095d6f1cc998c8b68e2e08af96f46fce4b3fdfde"
+    },
+    "study/85s/sentence/6fff682c894cd370fb53@6fff682c894cd370fb53689148acb132d73c207ebef5ffdbf1dc5e1a4a7ec573": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Despite the paucity of evidence and",
+      "sha256": "1445246f59df694e6806e17baec5bb97d88f6c81a68e2d9a21ac02dbcda85ec3"
+    },
+    "study/85s/sentence/08c3ced202eaf40a83fa@08c3ced202eaf40a83fa52acb2c93a27f3c7a3f4203dc94fc9c1378d49d7318b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Due to omeprazole and esomeprazole's competitive",
+      "sha256": "eccd96a7b15e74b918c95fd68f1d3093ffb0a7d410bf1c578fd034e2b09026d5"
+    },
+    "study/85s/row/977db5d2eefa06e86390@ec476d86475b820d276811de18f51bc69ecaae2ad69cf291c52e1eda03d8ad5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/85s/row/a76f75a7d78e95c53578@a76f75a7d78e95c535784bdeca02164cb84ccd3e32f14cd7f3f243b69e74054a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/row/98492159a7ef4778fa2b@98492159a7ef4778fa2b5df96f1d85aa6f0bdabac2dbc38eb26130a786ea2be6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Possible Grade A Grade B Grade",
+      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+          "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+        }
+      ]
+    },
+    "study/85s/row/29affe06c8a32b25b4a2@2bc35c0ab948f28f9b816a3dac6883e4549e9882c0591824bdd1359e30d418d5": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "ANTICIPATE 75",
+      "sha256": "985203cff09deb95427cd000a2a8ad3b9eefb7d16ec336a543cedc530522409a"
+    },
+    "study/85s/sentence/26b0c2555a90239fde3e@26b0c2555a90239fde3e9f62842e505a5df9305dd489ee43531ad6cdd934fb24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "High-dose dabigatran 150 mg bid rivaroxaban",
+      "sha256": "6969a0b5112dda14d24fe2b44f4f415afa055d2d1a8dc8ca2fad1822944fc8b8"
+    },
+    "study/85s/sentence/24c33afad01bb2e78b54@24c33afad01bb2e78b54e134558a0e76ecd5a3be6ffb5f39299dea39620f8a20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Moreover omeprazole has been associated with",
+      "sha256": "9be1812c384fa18932bafbeb9dae0b3cc0a6f387e0d8de7d8c54dc7176134544"
+    },
+    "study/85s/sentence/50f8e97dd6585cbf7dc5@50f8e97dd6585cbf7dc513a80077d8943a28cff95b25cfed2108f3894855d534": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Older nonresponders should be investigated for",
+      "sha256": "e31353bbc70d4a5e556d6091b10966e777b9e44daceba0d6dad436ad6ca6287a"
+    },
+    "study/85s/sentence/a50f1129afa9bdca43c7@a50f1129afa9bdca43c70dc1a797896cdc3ef11bc02ee29c47f6fbeebbe53654": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "All these data suggest that older",
+      "sha256": "a4a7cd4649f3ba9e646b9730fca89f56d049ceb5335019d9298e162f475efc05"
+    },
+    "study/85s/sentence/5c0c9fcb9a97b14edc85@5c0c9fcb9a97b14edc852578a53e1deae274ab6169d3accd00991ed7f2f7a9bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Older nonresponders should be investigated for",
+      "sha256": "e31353bbc70d4a5e556d6091b10966e777b9e44daceba0d6dad436ad6ca6287a"
+    },
+    "study/85s/sentence/d39f731967a486b449f8@d39f731967a486b449f84e8e9de0388ac8db4f493a84b054311c003e9eac5978": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Drug interactions have also been described",
+      "sha256": "4fd5e06ba75d9bf2b541e6d8d9090b13880014d7413f2194f520cf370aef18fe"
+    },
+    "study/85s/row/23672df1f218dfadc7f6@c83c13a7d28e6f124a41d4e5a0c8abf4445ef8b3c5e6823d42dd45240f7cc777": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Standard doses of PPIs should be",
+      "sha256": "a5b542ead62c1ca3b3c09e6ae075838cd832f7e45738e914c8c0154b9dbf7e41"
+    },
+    "study/85s/sentence/fff79b281f8965c21d2d@fff79b281f8965c21d2d1b3bdf432373ea7cf718c2eaf104ca84a551f2dfe752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "These treatments reduce the rates of",
+      "sha256": "fcac227dc376edc9a3cc9454d327f976b77ecc5a0adfdaf8a8ca71fc1d5012ce"
+    },
+    "study/85s/sentence/92d94576f291757c939f@92d94576f291757c939fa175a9356a64a60293bfdef01d3ad2d543740141f151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Once the diagnosis of AAG has",
+      "sha256": "78aaa0232fa8ce53f3e708ec25ed9458a7d18b644664b3d26663427fb2e73455"
+    },
+    "study/85s/sentence/a027235222590b9d42e1@a027235222590b9d42e14f2b93382634ce684e47eede8079442bb4bac536e58a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Evaluation Since the presentation of GERD",
+      "sha256": "c13416ef83a39932bd41bfd6880713a170ffabebb55840d1d7d7c831deee8560"
+    },
+    "study/85s/sentence/9919fc6e71622ac08ae8@9919fc6e71622ac08ae8d05133b49376d2b7695f5c75de8b493a3d9ace741468": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Following haemodynamic resuscitation patients with suspected",
+      "sha256": "756042e6818642e56baf7684cc45f7ce1289dfeedcb5a3ffb4701f69c0e0124f"
+    },
+    "study/85s/sentence/383902f29201e59930b9@383902f29201e59930b9c99318d2941012f30fb67160c7ee764d6f7eb643af34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Upper GI endoscopy has three main",
+      "sha256": "84955a015db69cbf8af950b72d33b0204a086df08aaafd73616cdd446fd7dd46"
+    },
+    "study/85s/sentence/6dddb7e3dc85c589d0e9@6dddb7e3dc85c589d0e96db7acfd2f8094f139e2fc62790ea318434c03910f0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "The promotility agent erythromycin 250 mg",
+      "sha256": "87fbded39d0cafd17dbbc78e6ce7d8f109ffaa9a795d33b39f70f0d1b17ee587"
+    },
+    "study/85s/sentence/42ea0e438916f80dc9eb@42ea0e438916f80dc9eb63596e44c598b864be9b2765404f7c54df1df2b32634": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "A systematic review and meta-analysis of",
+      "sha256": "097eaebd8c9b12467efa6ff39bf22e572ee117e6cdfec88d164867ac1f1545c6"
+    },
+    "study/85s/row/8bb61e3011a27afb5d00@8bb61e3011a27afb5d00876dd0a580d22c5ca8361f3d821c1ee564458e8c4c4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/row/23672df1f218dfadc7f6@d1897ec75679ec79127259cc802b0e648c87196e48256733d366d13b4a08172f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/9cfc0aba1b4de922dfc3@9cfc0aba1b4de922dfc36cfbee44a4d51f1c976d08cf393957cd236a3ccaf596": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "A series of biopsies to exclude",
+      "sha256": "22d9cf8a0a4e857071799f41bcef7e1be08b1a9ed502fc3e65032070fc0ce559"
+    },
+    "study/85s/sentence/d53090def11bd47fdf62@d53090def11bd47fdf626012c0cd9c592e32981d6a12819ac96b46991d6fde02": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Cirrhotic patients presenting with UGIB should",
+      "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "In suspected variceal bleeding vasoactive drugs",
+          "sha256": "177b325b9afad79562abf303dc04e8e9d80cf350092f9c2da0bf640afaf78683"
+        }
+      ]
+    },
+    "study/85s/sentence/86406c27181b2c115133@86406c27181b2c115133bc8a03ef11ff06ba992f0d961e825e21b113a7210732": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בת80 סובלת מ אוסטאופורוזיסTIA בעבר ו",
+      "sha256": "70c505bcc6ef2fb88d34ab5bdfe17abc96547cf8bc471c78bd6f68b8f330fc56",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "התקבלה למחלקה פנימית עקב שלשול ו",
+          "sha256": "d23e37ccebe9d6ffe494808704a30e3f4d464108523ab4d3b5066c1491bef145"
+        }
+      ]
+    },
+    "study/85s/sentence/34fb7d3860fe90297c23@34fb7d3860fe90297c23f057d51f0709490946227037d1706cfe605c4de2b84c": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "ב ת86 ברקע אוסטיאוארטריטיס מחלת לב",
+      "sha256": "0430df846ab9fe5736d87348878bb05bc88ce29b5331dc980a5b081e5a7b63d2"
+    },
+    "study/85s/sentence/c11db7f5e8fccd9d7a38@c11db7f5e8fccd9d7a384104921607116297884c5952c954bd0614eb5c342882": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Indeed long-term PPI therapy has been",
+      "sha256": "46aa6c06617f061f40e3611358c2c16b1167d9025889a4b2e7bae48f701b5ff9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1287",
+          "firstSix": "Even though virtually any drug can",
+          "sha256": "d3877dc80d78dedaf2da106a03c5a157c44e323b57576adba61a4ac4008d36ad"
+        }
+      ]
+    },
+    "study/85s/sentence/0d186475c394e11ba9de@0d186475c394e11ba9de3e386a7f6c835527747e7fbe04da74f3919d25a358fb": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בחינת שלב א התמחות על גריאטריה",
+      "sha256": "f2ca986fcced9fbe2a80fc62bb0be80a18282ec051ed86041c658049be0861fa"
+    },
+    "study/85s/sentence/e8238c57cd5dc7e9a005@e8238c57cd5dc7e9a005b8290fb6255f166cbd697f1e972f017c301efa8a5c71": {
+      "source": "Harrison 22e",
+      "locator": "p. 2535",
+      "firstSix": "During this period the patient should",
+      "sha256": "6d06c4511f541c92b00105cb13d71fdf5320e540530a0d3ce04957dfd319d39f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2535",
+          "firstSix": "Although this type of agent has",
+          "sha256": "c3a3d8e29ac50313001d3e970710b0dc41c6ab0e3ebe28457b379e15245ebbda"
+        }
+      ]
+    },
+    "study/85s/sentence/5a603a5e7b4965290e60@5a603a5e7b4965290e6087cb08704a753fc610f5472e37482e2133de9d5aa705": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Standard doses of H2RAs or antacids",
+      "sha256": "8695ab3ed0775f238df452f0631a5c7af18c3efc037ab9c3e66aea2e2c065675"
+    },
+    "study/85s/sentence/0b0724bdfd4d7551d089@0b0724bdfd4d7551d089b6f34c6de6f9fd813090fe3518f5fa6632764eff3d94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Since typical heartburn acid regurgitation and",
+      "sha256": "190085f77cfbb480a7ac08be0c130b33c675c00e1681034f5af996f7f9298bd7"
+    },
+    "study/85s/sentence/60fdc17f308fe201f4cc@60fdc17f308fe201f4cc062d4acd41d391375d818a63a0cfb638e1fca1fedff7": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: GERD Medical Management",
+      "firstSix": "Strong recommendation moderate level of evidence",
+      "sha256": "765b294bf29bfc08be32d6f3360cb88449a4337e6c164754790b02b9de90bdd7"
+    },
+    "study/85s/sentence/ff04f40a47c3ea995e9f@ff04f40a47c3ea995e9f671f369ff29dadd77ce72c115a7a2591f4d2f79949e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "A crucial strategy in the prevention",
+      "sha256": "2ac9b7cb07d06cbac4a348beb38ae8116e8d743a46442819ab49d3cc5def9e3d"
+    },
+    "study/85s/sentence/e858c44cef2b00beabe3@e858c44cef2b00beabe3a481d0c1b1107aee74564838d4878902fbc9c4399492": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Restrictive transfusion of packed red blood",
+      "sha256": "5c1c863086c2b1d3953a34633e23a5a2ddd43d7e9e2b4ac52c9b0007eb62f065",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Volume restitution should aim to restore",
+          "sha256": "696abcb06a3651016f28e63e94d576671465a539752c7b57ecda9b6b976f6f6b"
+        }
+      ]
+    },
+    "study/85s/sentence/50804a9bb10aacab952c@50804a9bb10aacab952c5c7b4743aae1c000c1bb6b601157d0c40a0ab499d09f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Management General management Hemodynamic status should",
+      "sha256": "67a02ec0b912d5e760c6bf847635a6d935e59bd1d545903f3c03c0b7a9bcbf44"
+    },
+    "study/85s/sentence/1ea2555244a6debcd716@1ea2555244a6debcd7166c216311818f18752928e62cd835c9b4665c5669163a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Increasing the duration of treatment from",
+      "sha256": "6c8bf9368a76a5ea4b109a6ab3228467d23bdb52e2eafb4b18f2d2179340b9b5"
+    },
+    "study/85s/row/d1f09c6adc1564a0ef33@d1f09c6adc1564a0ef331d4092fc874a06bef92f630e91d79aa0a87063151072": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Indeed long-term PPI therapy has been",
+      "sha256": "46aa6c06617f061f40e3611358c2c16b1167d9025889a4b2e7bae48f701b5ff9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "The risk of fracture is higher",
+          "sha256": "39eea7b755d0fdb6729cc082fccf0b83bb3726acc00de1fb718962a3b2dda6fb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1323",
+          "firstSix": "is prolonged for a period of",
+          "sha256": "3cdfd77bcc0dc30c661fce41b0c508a257bbb471c130fe79f69d574d940cfc53"
+        }
+      ]
+    },
+    "study/85s/row/64fd48d04077d4412211@64fd48d04077d44122114c86c0c892b087fac25b60c222713454b65702300c10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Recommended PPI therapy dosing Half dose",
+      "sha256": "a0ae320b3a99df75d4c303e40ace2f3d6d364dfcc9710ed5da90d5bebbb55f92"
+    },
+    "study/85s/row/996854fbbe1db44554f6@1c90a80f186e4ccbbf00c9ca41cc3443cccdf0b9ade5abf1eafb7df71e2e3e81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "NSAID-related PUD Drug Treatment NSAID or",
+      "sha256": "5f3093651a170256295aeafb9a78ca097453e0546628e95640827ed09535c6ac"
+    },
+    "study/85s/row/e86fdf490576b6f5d9bd@e86fdf490576b6f5d9bdf6d6808f4b64f7f7747024bb6cbe6f849ea9f0c14eac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Standard doses of PPIs should be",
+      "sha256": "a5b542ead62c1ca3b3c09e6ae075838cd832f7e45738e914c8c0154b9dbf7e41"
+    },
+    "study/85s/row/488e6e10fc30615214bb@488e6e10fc30615214bb7c4132b6dbfd0c556d2f4abafd05038bb9c2e3d6d818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Standard doses of PPIs should be",
+      "sha256": "a5b542ead62c1ca3b3c09e6ae075838cd832f7e45738e914c8c0154b9dbf7e41"
+    },
+    "study/85s/row/23672df1f218dfadc7f6@35d91bbd91eb84fd9edc96d4ec4114572172f5964941725f222fab5aa7095255": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Standard doses of PPIs should be",
+      "sha256": "a5b542ead62c1ca3b3c09e6ae075838cd832f7e45738e914c8c0154b9dbf7e41"
+    },
+    "study/85s/sentence/bad86ac535de89fee1a8@bad86ac535de89fee1a8dc1ee91cb1b167d5f5677eb7b21e38b03a43e65642b1": {
+      "source": "guidelines/ACC-AHA-2023-atrial-fibrillation-guideline-Joglar-Circulation-149-e1.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "In patients with AF who develop",
+      "sha256": "20930d64ba29133fd695b728ad5a59c4b49bd8b5ef73dcd18ee2d05d8973cf11"
+    },
+    "study/85s/sentence/8170707b968b8e5ed934@8170707b968b8e5ed93483cb82bc058bcf69c9bbee7b3e353c8c420000d07e3a": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: GERD Medical Management",
+      "firstSix": "Conditional recommendation moderate level of evidence",
+      "sha256": "b3b2223bc05b7a2c154354b35cc5ecf256a449af53e38fdef01a2fd02e08c441"
+    },
+    "study/85s/sentence/f5f40068af3f6120b830@f5f40068af3f6120b8308bab42370e049582384060dc64a61b5aef8b6c94d769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "H pylori associated peptic ulcer disease",
+      "sha256": "895a0953bb04264978fa1995e22d5c88fee8abe42270f8efd6e5d4c3366ec6ee"
+    },
+    "study/85s/sentence/3cfa2d15880a7e8a20a3@3cfa2d15880a7e8a20a3011146c1664bdaf5aba9df9cb1fcafb82147bea807f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "Misoprostol and PPIs are more effective",
+      "sha256": "e9d3be92b407142e79a422b3753766a190a172af2338a12962f0a257a7b127b2"
+    },
+    "study/85s/sentence/5c7a5485bfe50b7b846f@5c7a5485bfe50b7b846f6425356358d66d7c36c476005a3736714fb592565870": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "In addition 26 trials evaluating 4032",
+      "sha256": "20bcf7b055ebd59a55347f31ab0866bc72097914c1a103f22e3ea875ca4810f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1319",
+          "firstSix": "However the effectiveness of prokinetics over",
+          "sha256": "78d43da86f83737117b3c695d44addb3fffc1c18f1fbf8f640ea11c34426b8bf"
+        }
+      ]
+    },
+    "study/85s/sentence/37ec3657b4029eb9de5b@37ec3657b4029eb9de5b1f6ac7065f3fbc10a7d29a993a765b39976dd31066e0": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In patients with moderate to severe",
+      "sha256": "8fa97ccdae86d40a1a50dc598f4184c72c8c70955f1689a15711a222b69f8577",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Renal impairment In patients with end",
+          "sha256": "245004d2d534d02039dfcab0cbd023c8a535570f8d67ccd3c8008f72ab2c7488"
+        }
+      ]
+    },
+    "study/85s/row/2227762efbe5497365ad@57bc581be4b97f04e05f8e2a53b48d32cde67578ed1adcf4fa770d9c1d41f3cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "The risk of fracture is higher",
+      "sha256": "39eea7b755d0fdb6729cc082fccf0b83bb3726acc00de1fb718962a3b2dda6fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1323",
+          "firstSix": "is prolonged for a period of",
+          "sha256": "3cdfd77bcc0dc30c661fce41b0c508a257bbb471c130fe79f69d574d940cfc53"
+        }
+      ]
+    },
+    "study/85s/sentence/a6c4abcc66cda572e921@a6c4abcc66cda572e921b7d1722904dd5815b99203a16e0ba4aee93b343075fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Recurrent bleeding after endoscopic therapy is",
+      "sha256": "d30a1ec779efa69b94256cae39351d9de89db243e616b57879d3cf295520c131"
+    },
+    "study/85s/sentence/800471e9fc8d8f1e1873@800471e9fc8d8f1e1873e59e18217b28fadb3c0f9e30227e6696499d4ab5cf65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "The cause of such a different",
+      "sha256": "1f5cb1a7f10109e8f2c03ebc0015fcab01f676e56926750a7bfbfa8094588a02",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1316",
+          "firstSix": "Moreover 24-hour esophageal pH monitoring and",
+          "sha256": "21f8d60ef16e0dfd5959b30828b452bc0670751b0898bcb03c1a0f7c322e5e42"
+        }
+      ]
+    },
+    "study/85s/sentence/e840110ed1ad6e63e0c4@e840110ed1ad6e63e0c42f98d480825ed52b03d7b06541d2267f15ba070ec4eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "In patients who must resume NSAIDs",
+      "sha256": "aa5a3e11de227c9266220e067482488690291a48258b1185a1468b83644bf31c"
+    },
+    "study/85s/sentence/3848eff312ee88ed2a7c@3848eff312ee88ed2a7c1b325b26fef5a46968be53b067554d450be3bad0295c": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Cirrhotic patients presenting with UGIB should",
+      "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "In suspected variceal bleeding vasoactive drugs",
+          "sha256": "177b325b9afad79562abf303dc04e8e9d80cf350092f9c2da0bf640afaf78683"
+        }
+      ]
+    },
+    "study/85s/sentence/9185e5054034569cc797@9185e5054034569cc7970df37be0eacd1ee5d1aa1991190dc15c15941ef08b1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "complications LoE 3 strong recommendation with",
+          "sha256": "0cb6f6ccccd5e4e425d782db629bdfdb27fffb1ef530b235b3e65954b2d8d580"
+        }
+      ]
+    },
+    "study/85s/sentence/1edb9764d85d44d5be3d@1edb9764d85d44d5be3d759cbb8c771969d17f36d94ced5f798a9dc6a0e896f6": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: Refractory GERD",
+      "firstSix": "Conditional recommendation low level of evidence",
+      "sha256": "91fc428fd225ea0df8c09664905e89381405ab4bafaf5cabedf8b45ded16dfa1"
+    },
+    "study/85s/sentence/6c93d2a5a103805e7fc7@6c93d2a5a103805e7fc765b27eeade7b3282956467ed0d197562b01f6d11453d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In case of NOAC-related UGIB initial",
+      "sha256": "cb5c87de909a0c74d39404b06a44f54d4192a64934075b1254e05255d562c00f"
+    },
+    "study/85s/sentence/dff3345326ab327d7d32@dff3345326ab327d7d32280de42af061ae250eb8356d1e5532f1f3df5721ed96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "In patients with low-dose ASA-associated bleeding",
+      "sha256": "613b4589d3741a23f90425a1cba105fc5ec25eec37e61c49f0b914aae05e470b"
+    },
+    "study/85s/sentence/35d063a14335418c700d@35d063a14335418c700d60aff6935db8a748fef6a91dac43fc1f655b33d7cec2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "In any case these drugs must",
+      "sha256": "1005835f7724219229e43243146d6ceac272f044fc431910a8ce867a1fa995ab"
+    },
+    "study/85s/sentence/525abc6338c081f9114e@525abc6338c081f9114e905b8899a754bd3b63bb0bc0da501768ad563030ce77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Older patients report fewer typical symptoms",
+      "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87"
+    },
+    "study/85s/sentence/d34f80c8088736ea05f6@d34f80c8088736ea05f6ae2b848f061fc0f58b4f052084327ae9680708769566": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Older patients report fewer typical symptoms",
+      "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87"
+    },
+    "study/85s/row/77b7e875f560211e7fa1@77b7e875f560211e7fa1b26713d2d0ebc854196e95fb42687c9fd93c2b4dce7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Noncardiac chest pain 76 56 23",
+      "sha256": "a3d3410db32c4e225efecad4a613983c1455071af1b65d74cf5a824f8a835f3d"
+    },
+    "study/85s/sentence/4e507b601ad811a240af@4e507b601ad811a240afb219edda37e47891786e9be264fbdcd5f7b33af15db1": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "If the patient is haemodynamically unstable",
+      "sha256": "7f317e5df235639f77b3cd1444e09df7b640ffae4184d50121aed569d07299ba"
+    },
+    "study/85s/sentence/b8e073b4f0fbd481181b@b8e073b4f0fbd481181b95edbf588545daab65829ce192925c4543a025cb7a2b": {
+      "source": "guidelines/FDA-label-Protonix-pantoprazole-Wyeth-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Methotrexate Clinical Impact Concomitant use of",
+      "sha256": "fbdf15e60104cd51ad5d90c211bd5f818bd6ce1851977789e6564167a06b94ac"
+    },
+    "study/85s/sentence/11e7718488789d790275@11e7718488789d79027548521ffeb2315e669118757ddb0911f4a71382ae0cd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Older patients report fewer typical symptoms",
+      "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87"
+    },
+    "study/85s/row/a16c6714a667ab6f3671@a16c6714a667ab6f3671382d66d465c0b538233f4d85664615fee14b9a063367": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Sensitivity reduced by acute peptic bleeding",
+      "sha256": "10efe19fedc7594bfda8ff18f4182094db19a9e8160d48f3d3b09982d3969c9d"
+    },
+    "study/85s/sentence/ece27df8aea6d20251b6@ece27df8aea6d20251b632c6f0c59c9d4560215de48cc5c826a3aa83700c5380": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In case of NOAC-related UGIB initial",
+      "sha256": "cb5c87de909a0c74d39404b06a44f54d4192a64934075b1254e05255d562c00f"
+    },
+    "study/85s/sentence/ea0550e5f45e020d33c6@ea0550e5f45e020d33c69e1a1930556d3561d27ae5269057f578df4dbb0c2627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In case of NOAC-related UGIB initial",
+      "sha256": "cb5c87de909a0c74d39404b06a44f54d4192a64934075b1254e05255d562c00f"
+    },
+    "study/85s/sentence/ad7413fd548aa0f750f6@ad7413fd548aa0f750f6d05378ff41090c9d22f8386d96ccf0b2d87e4292e241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Standard doses of PPIs should be",
+      "sha256": "a5b542ead62c1ca3b3c09e6ae075838cd832f7e45738e914c8c0154b9dbf7e41"
+    },
+    "study/85s/sentence/603dd1b19bbc0e632bde@603dd1b19bbc0e632bde1e4f508d92227e08c709dd630cdf18474943a3ef1fdb": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "In patients with ascites and varices",
+      "sha256": "5fde2e790d880915eaaa4b49dedd50b88aa43a4441442d5c6f8d4254235bdd9f"
+    },
+    "study/85s/sentence/defcc5e8ffd13a28ff22@defcc5e8ffd13a28ff2263330b91550ead896b0dcd5eac0250b353ee0d0a1508": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "Lower risk of upper GI damage",
+      "sha256": "ec9ee5d1a7ee8abaaac6b8fc82979ccce471f1f3b02ce7de5fb6c703a78f0637",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "The risk of peptic ulcer and",
+          "sha256": "2fbb6c3793accf69454cd7992f77a7f47a4cbd9d44de6d071a18482d314d44a9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "Furthermore slow-release formulations present an augmented",
+          "sha256": "4dedcfe2fe4f31be3cf66da1ccd9fddd7298b737d5eb140d521ea9d052166a3b"
+        }
+      ]
+    },
+    "study/85s/sentence/bd2771ca2105f8c6fd65@bd2771ca2105f8c6fd6591f8de1e7e581f7497658ec41e1c6f9f0293e43a45c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In severe bleeding additional measures include",
+      "sha256": "772c0db1007cbc836aac9ad020b623095b10519f3d2f7bfd43af371ba497705e"
+    },
+    "study/85s/sentence/8e71c2e1a109651efc46@8e71c2e1a109651efc46228bc3a81010b7bd0248da3ceb3e81d450f99e3b27fd": {
+      "source": "guidelines/ACC-AHA-2023-atrial-fibrillation-guideline-Joglar-Circulation-149-e1.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "Another meta-analysis of 7 observational studies",
+      "sha256": "b3f524e70f4ac75b3f2da7cb77b0e7dc0eb5c7c5882d6ba3b11eac5e322b068d"
+    },
+    "study/85s/sentence/942353e62ea4c5a50aeb@942353e62ea4c5a50aebbebf87052b7f753e7335d45b6fa376d5b3bd583101ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "In patients with noncardiac chest pain",
+      "sha256": "67bcf52f5cf8b675a67bca00705b6fcb3538297683c5ed69409984999c956f43"
+    },
+    "study/85s/sentence/de20d1b04bcf98cb5e7c@de20d1b04bcf98cb5e7cb5d2566f23db42a29f18bf54025f6c215e4bef5d3932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "In hospitalized frail older patients the",
+      "sha256": "ef7dd30eaa5cb1c017ce4d652f944a439ed71927dce7361eccc8dee4557ad4a3"
+    },
+    "study/85s/sentence/69bf51dbdce1ea29fa34@69bf51dbdce1ea29fa34da9d2fee290004a1d2864c1deffdcd60baaa7343dffe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Chronic use of PPIs has been",
+      "sha256": "d88156c7b3e5274879f49f7a8f784fc955bf7ea48b042c0a3d9ecaa80b05a305",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1324",
+          "firstSix": "Moreover in older patients discharged from",
+          "sha256": "89618718b2931c2b164352f7295576851fdfa53a15984b4d98988024ec4f212c"
+        }
+      ]
+    },
+    "study/85s/sentence/802dd0e15ed532e58e4e@802dd0e15ed532e58e4ebb8ddec71be8e5c5bd4395690441b08683a389c794c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 318",
+      "firstSix": "A guideline suggested PPI prophylaxis in",
+      "sha256": "ba9d02d3a0028e61c8a2f91668b7c39b21f9d770ebf579f80a36b3007794df61"
+    },
+    "study/85s/sentence/1de6551202feee12bb68@1de6551202feee12bb68c4f875a5e539dce71645de975ca385eeef36dea15d45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "It is increasingly evident however that",
+      "sha256": "f01fcb0123a811527cfe3e2a0e45814f4e268d1c87c0efd7add3adbac7823279"
+    },
+    "study/85s/sentence/73feb3ab4e13fec769ec@73feb3ab4e13fec769ecb6d2653a0506c3ccc7ed6698947596a2c77bbaae603b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Indeed an UGIB may initially present",
+      "sha256": "e7c2047e95c4bdbc56dc4d55e3826a3444a2fd2330413797cd600b4ca6e21c19"
+    },
+    "study/85s/sentence/c64bf0cec64757a4ea35@c64bf0cec64757a4ea3521285464596e6d1d511273b42a7f61bd052354a8e414": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Results demonstrated no significant differences in",
+      "sha256": "bd9c148a1550a8f98d1836466d0d942f9aab310b4b0fc8946932f7bbfa347f48",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1328",
+          "firstSix": "In older patients a reduction of",
+          "sha256": "e28055db3ad87e16242186e5cf772cfac9d5d42a76c0f8c1f228750776948904"
+        }
+      ]
+    },
+    "study/85s/sentence/b5c7f40eca37e8fb3a58@b5c7f40eca37e8fb3a583bc8519d10099283df93fa3f497e449c83ce72891be9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "PPI C M or T 296",
+      "sha256": "6945c17f863ca573ad7bd6d4485bcdf47b7baeb4d9dd057edf6c689b3e45983b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "PPI Aa C 90 80 83",
+          "sha256": "5c1ae25c729e0f766168bf9a13980697352d64f5ddc789b0fc6a474c21468e31"
+        }
+      ]
+    },
+    "study/85s/sentence/5dae0b779e904faebe75@5dae0b779e904faebe75687ceb9ac1b9f8c8892de44a60cae3ba19f89f991af1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Indeed studies from Canada and the",
+      "sha256": "b4c0f3d19d1e408fa6683e3935b7b1ebd875c810e603ae9ac06a64f7d2ed5e16"
+    },
+    "study/85s/sentence/7ac8791f5d54247eafe3@7ac8791f5d54247eafe33a582b430c0577740ae1308f2ba03d8b9fa594161447": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "A previous study of 946 PPI",
+      "sha256": "332dd024557ce057bb9522a2f570ed01b39c5056f63852700d9d3db8b42e9af8"
+    },
+    "study/85s/sentence/8e0bbe5dcd8d3ad43350@8e0bbe5dcd8d3ad43350b1ca05ae9b9599938bc35656811e2635703b3fc16450": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "the prevalence of AAG from 2.5",
+      "sha256": "da2ae481d1403b5229e1c414e3fec6c17f95c02e868dfc0ee06a708c9971ccee"
+    },
+    "study/85s/sentence/a2127d0e22273d336d51@a2127d0e22273d336d51d0a54a92790cb77914cfe99d5c16f9609f90b9e4a088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Management General management Hemodynamic status should",
+      "sha256": "67a02ec0b912d5e760c6bf847635a6d935e59bd1d545903f3c03c0b7a9bcbf44"
+    },
+    "study/85s/sentence/788060003de2d708ce37@788060003de2d708ce3796ef31da8c4b37247919f81c35ddf265760d08ea8a7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Furthermore surgery for GERD should be",
+      "sha256": "251b47f410d10f972cf5f4f08c4b3acd890344fcd780425c11bc17efb9bbbd1d"
+    },
+    "study/85s/sentence/e5e3a565c0b595d0dd1c@e5e3a565c0b595d0dd1c2f2f89e48a96152f9a46e95584ece5e619b0559839c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1321",
+      "firstSix": "TABLE 85-4 RISK FACTORS FOR RELAPSE",
+      "sha256": "82c156cdbab5ab3af6f252f03619448e49f913cd530bf30a43faed236b3ebd66"
+    },
+    "study/85s/sentence/2ab1a5afb53d6341bf84@2ab1a5afb53d6341bf84a2ace6e4270bd67db68c59dc9e96b824d3ef6fcd167c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Older nonresponders should be investigated for",
+      "sha256": "e31353bbc70d4a5e556d6091b10966e777b9e44daceba0d6dad436ad6ca6287a"
+    },
+    "question/mcq-53d555f41fa25adae7ebf24b/option/2@c31afbc6a2b75db54c13fcb86d040c222aae82f094369ec70012c62d1001533c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "After successful endoscopic hemostasis continuous intravenous",
+      "sha256": "8b06fc27f203f289694dc9c5567d2d75610e961549f5787a34760040ebe35fc7"
+    },
+    "question/mcq-b9c4a66523aee26652ec01e3/option/1@a8b720a935857fd8805f2c145f7997599ed0e68521768824bf7f201bc37ebd30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+    },
+    "study/85s/sentence/632eef166662a5b9ea30@632eef166662a5b9ea306ada5e236ade739664c854ad7aed29043c7492d0b9ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "Thus specialist referral should be made",
+      "sha256": "ea6a27e83b61f1d980d6250797ec360e45fcbd5a2506ad9a7852cc6024f0d1c7"
+    },
+    "study/85s/row/996854fbbe1db44554f6@081899b6e26bd6631aa960eb326b3358bb8c68625a45f96b40b4ec41cb7e0d70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "Healing rates are higher if NSAID",
+      "sha256": "eb5594a9fb1df5b947eb97e1e30e0c351e98315e8cbadaedee9db623d28aa816"
+    },
+    "study/85s/sentence/1dfc1638392400afa3d7@1dfc1638392400afa3d7cd813ddf766c074a5070e877d6d6189adb77e64db627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1326",
+      "firstSix": "Moreover the risk of PUD is",
+      "sha256": "5199b9142e9dfda6dd7adb9f12b81de8092617ba0ac15184c7d945940ca9f304"
+    },
+    "study/85s/sentence/a5658677f65633aa93a7@a5658677f65633aa93a75584a03917de1b93f4a113a79aff3b1fdfa7df87df37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Delayed esophageal transit time of many",
+      "sha256": "6ed97c497000e3daa5094997aa16a8cccc395bee7983a02bcf737f3ab20ea990"
+    },
+    "study/85s/sentence/75e8e0950e424ac012a6@75e8e0950e424ac012a622dbcdefde6ea9e78b05b339794084e38efdbf9dd14d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "There is presently no evidence supporting",
+      "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1323",
+          "firstSix": "Indeed meta-analyses have demonstrated that PPI",
+          "sha256": "ed1f8007de3e4efbaa5794c56b22a0200d21800363e2b76f74a357b9bf327abe"
+        }
+      ]
+    },
+    "study/85s/sentence/630a137c38d2b7adf2ec@630a137c38d2b7adf2ec6e342f6f63772839f9ed6572cd66ca380194ceeb3ea9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "Upper GI endoscopy is safe and",
+      "sha256": "3a0b0e52f68e0ec775ac8033efb4920bfe3b91087dc7b5abe32711f865883419"
+    },
+    "study/85s/sentence/1659cd6d7237bdc5618b@1659cd6d7237bdc5618b169c44f5a58fd3679af2311dc5ec0a41cf44412d55de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "A series of biopsies to exclude",
+      "sha256": "22d9cf8a0a4e857071799f41bcef7e1be08b1a9ed502fc3e65032070fc0ce559"
+    },
+    "study/85s/sentence/1e7a1d2b49c4709ce855@1e7a1d2b49c4709ce8558650aa5df00d586affedf2b948b5f7e49bb34c3ea398": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/85s/sentence/555675682b404bfd87b2@555675682b404bfd87b282f7f11ab948b9074629fb1270859875d83cf14855da": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: Diagnosis of GERD",
+      "firstSix": "Impedance monitoring that enables detection of",
+      "sha256": "cfd8297396c328b4a7ae71c04771e21990f683ff5c8c30252c1a62dc03065cbe"
+    },
+    "study/85s/sentence/3bc379eee95cb225dd33@3bc379eee95cb225dd330a5dfc07558892b5f2f80b458f62dcec4d874b81a028": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Pre-endoscopic PPI 80 mg omeprazole or",
+      "sha256": "321f897aff4a78ed2e7de2045ed11896bfb2ca260a091cf3a66309432ba6c0c4"
+    },
+    "study/85s/sentence/a207182e265743bcd9ce@a207182e265743bcd9cea3b3a17897464d8cacb70a1dc954c51bb11e9aa3ddc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "ARR 36.6 51 37 14 2.3",
+      "sha256": "82bfd0d0b84bf8b9556fa1d88796bd32c54276ce00e14d73dc958484c1e20787"
+    },
+    "study/85s/sentence/3d48b64f5672cd20f207@3d48b64f5672cd20f2073e7c507a71b0a093332edce26a2782b89dcdfdc9cd98": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 4.2 Posology and method of",
+      "sha256": "196f3514d8cb98edf7ab8eefaf594642e7fd212c4fcb5eabd4e49c0f9cc9a545",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The maximum recommended daily dose is",
+          "sha256": "acb5590f77d03b1c38bd91cb1f6798a8fffa063f5fe7f3e8b83ea0b972c039c4"
+        }
+      ]
+    },
+    "study/85s/sentence/5e5e9ed9ec5301ce5511@5e5e9ed9ec5301ce551165888507ca306de1c898bc16d3bd000f7fb1e9467b31": {
+      "source": "Harrison 22e",
+      "locator": "p. 2512",
+      "firstSix": "Additional first-line therapies include elimina tion",
+      "sha256": "2a93d149790b1b019981b752cf72bb5af30f69247ecb53160ff61d52a09753cb"
+    },
+    "study/85s/sentence/43ceee49bde15b389705@43ceee49bde15b389705a3f3da574c4c844f96ee627de91f6b53a7126f2d6d14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "PPIs reduce the bioavailability of many",
+      "sha256": "08d6cb32c44353c247e4058be566e0e7e4630ffd056e2291977ebfbe9e949ad2"
+    },
+    "study/85s/row/f520067d16d880311671@f520067d16d880311671175531b0df990f96bede44cab4e8c32bf2c883599319": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1287",
+      "firstSix": "Even though virtually any drug can",
+      "sha256": "d3877dc80d78dedaf2da106a03c5a157c44e323b57576adba61a4ac4008d36ad"
+    },
+    "study/85s/row/d578243ff35554146378@d578243ff3555414637876ec1f11004820a202e709ff11e9a48b37f3ebe0346d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/row/23672df1f218dfadc7f6@299645de4520e24e94ff1baa5d358e11fd6a9da04dbf8d15e208072061b6a406": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/85d4fd58f2e54a934242@85d4fd58f2e54a934242ecbcf5c36af3b669ae4ce6c1601109b2bc26cf8e61e0": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "In patients with suspected AVB and",
+      "sha256": "9b112f0f251f478ae6040ff0408d9ee78d176e0e36fed50ca65c67ed3af12775"
+    },
+    "study/85s/sentence/93589e6933f9eaf92714@93589e6933f9eaf92714f6e55f56386ca11bfa906f4b30ea07ff2d7b29f92caa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Concomitant autoimmune diseases including thyroiditis and",
+      "sha256": "b2a711bed5f30521fe4986eff0b99063594b075606770ad0aabebb0e12bdffe8"
+    },
+    "study/85s/row/f20e24a0d575ac8ab22f@f20e24a0d575ac8ab22f72dd3e64598bfd594ca24236468e092b410c60d12dc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Possible Grade A Grade B Grade",
+      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+          "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+        }
+      ]
+    },
+    "study/85s/row/29affe06c8a32b25b4a2@77d59bf435d9949ab00d5c9308ee6cd20061aed916c1e93d1d040241e04d1ee1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Possible Grade A Grade B Grade",
+      "sha256": "73c80f75b7e0ac8cebf31bd4cc0fa88ace4846911b90c846c6d670b14453a515"
+    },
+    "study/85s/row/5510c92e99bf7c514281@5510c92e99bf7c514281a28dc7f7939d2c73177a12d4e2b02f5ae0410de1bf2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Thus the FDA has suggested monitoring",
+      "sha256": "3745ff44047340e5cc2ccbaacc3ce1772de72a7536331889261c85942103f5f1"
+    },
+    "study/85s/row/ab270e0c1865cdd3b9e1@ab270e0c1865cdd3b9e19b384db7cf2e51157b955dda87c31c9544100909f575": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Thus it is appropriate to assess",
+      "sha256": "cd09db620b6ea643166e7fa2c576b68c91ba3fbbd04b9f833f3e793320e0b92f"
+    },
+    "study/85s/row/f8c002aba47b20b8e0ea@f8c002aba47b20b8e0eacb17c1ddfcaa87e1a9bcff0e6fd73fba6713f93ba165": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "Similarly PPIs prevent PUD and its",
+          "sha256": "48c260b7521a5dc60177e3faaf2a61c95c2b73454ef1853c2a8265ad5c427e31"
+        }
+      ]
+    },
+    "study/85s/row/977db5d2eefa06e86390@56d8b6ab24c549b7a4510988c1a653ecca05a9455d67fb09c2f85c26fbb06506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/85s/sentence/e3cd205fa852736226c3@e3cd205fa852736226c3d1784ff53d2cf150d05b2a156f97dfe5ab5cc578845d": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Carvedilol/cNSBBs should be dose-reduced or discontinued",
+      "sha256": "610cfdc7c946be67663a4bd9546f029cc2a5a184986541c354333969efd9995b"
+    },
+    "study/85s/row/2227762efbe5497365ad@e03c3132391d67c918ba13d413925c9db9a3f6f5d9fcc2b4e1138c2b206f6f9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Long-term PPI use can be associated",
+      "sha256": "1e1740c05abad07f267b1b10aeafa3bc8cddd023716a2a0b4bc638bb0c6cf81e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1287",
+          "firstSix": "Even though virtually any drug can",
+          "sha256": "d3877dc80d78dedaf2da106a03c5a157c44e323b57576adba61a4ac4008d36ad"
+        }
+      ]
+    },
+    "study/85s/sentence/bd83c3966f2d207ac207@bd83c3966f2d207ac207198df102063080c73d731112d3d03e3496e14d6cd676": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Long-term PPI use can be associated",
+      "sha256": "1e1740c05abad07f267b1b10aeafa3bc8cddd023716a2a0b4bc638bb0c6cf81e"
+    },
+    "study/85s/sentence/b5fbfc10aba1807ce2bf@b5fbfc10aba1807ce2bf27260f88489d29843e960d3db566d2401f6b3a17a9b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "In one US study only 40",
+      "sha256": "614169d84f649bc45c4595114372029ac52c6feb7f6f6517dfbaab726f3ee615"
+    },
+    "study/85s/sentence/3466bb02fa29be197827@3466bb02fa29be197827bad936ef0957bbbdf2dc4b04e19b07e0ae93cebb4f8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "However older patients treated with prokinetic",
+      "sha256": "e7fd5908f01d56cd7eda7b24e4b2b6eabf78a2f9c39def25b0dff5bcaff57c54"
+    },
+    "study/85s/sentence/5b7ec1ea1858348db591@5b7ec1ea1858348db591441bece5bc815f19db8f186bc80921bca144e681c1b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Management Eradication of H pylori infection",
+      "sha256": "d1f5e561d58ecab3f231581a2330e62ba6cf8a454a9dcd1cd8d55bdfa84e182b"
+    },
+    "study/85s/sentence/1d1829e82d37c59605dc@c86aa7e34477505dadf68b655083478ed2eb63b71ffc8b5832fe42c16cc462b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "However misoprostol administered at effective doses",
+      "sha256": "871a6c895fc822e85b880eaa5c8cc1b5f868cc6d16aa305b5bb63b5eeb0ac70b"
+    },
+    "study/85s/sentence/0bed2e5c12118d3e4104@0bed2e5c12118d3e410470681ba3c58bab6a3340f33834f0dbe55414cebe5551": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "UGIB in cirrhotic patients has a",
+      "sha256": "43d814e4271b1c493d85d62cd049ea298acdd433165b11661f74bc0ada208ae3"
+    },
+    "study/85s/sentence/9f9fc298a4c5785f5b11@9f9fc298a4c5785f5b110dcc800d181f38a4ccf493176dbe0ed440d415d468c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2521",
+      "firstSix": "Over 80 of patients with seri",
+      "sha256": "bbab524b6ff379e25978ad2275d91be81ff31b29b7c617b780d733fe974c89a5"
+    },
+    "study/85s/sentence/7307f3dca45e4a07c5ad@7307f3dca45e4a07c5ad67ce3e224075979647a20725bc2486e2907750dd2bba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1326",
+      "firstSix": "The injurious gastroduodenal effects of NSAIDs",
+      "sha256": "2fb2442256fafaf2455d837f4c5252a5eb1641ca5493e746f568e040791e0447"
+    },
+    "study/85s/sentence/84e2c2b15c5cd53eaf41@84e2c2b15c5cd53eaf41e84b2760f771a849c87b118142b83822ab52ffd90f19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "NSAID/aspirin-associated peptic ulcer disease In older",
+      "sha256": "7cd3f0f05e9002ed53d5c51984ba38afed7136164a43c1e88d53009102de9d0c"
+    },
+    "study/85s/sentence/b26fa18232980d52838d@b26fa18232980d52838d5e7e68094098bb04f8992eca47ba2a12228f6280c1f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1326",
+      "firstSix": "Frequently symptomatology includes nausea vomiting weight",
+      "sha256": "88e18128a2adb4b33b7b03314677f9c2e77ca01d7e9b3966b3209ebc80202093",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1326",
+          "firstSix": "Unfortunately the first symptom might be",
+          "sha256": "4b17bb6da273efbb5432e0c9f10c34e79933ee33ac8641e9831971143429d356"
+        }
+      ]
+    },
+    "study/85s/sentence/aee293fb2fd444f9baaa@aee293fb2fd444f9baaac2b829b3513f026e29e236272a4991c481e188e6e8c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Concerning clinical features of AAG nearly",
+      "sha256": "47dfccb17fcf91217c04819beac5d2e57828d8f5c8fed2632bb97061689ac9cc"
+    },
+    "study/85s/sentence/485003905030145f8e62@485003905030145f8e626c3bc5b0813e150edf22eee6f7225b2e01f7b961d720": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "Nevertheless in older subjects around 20",
+      "sha256": "898ee84131fc61d42536f50ed8e04ac2290ebb28e02051dc641ed69cf337cd7f"
+    },
+    "study/85s/sentence/f4b70cbc689047b63520@f4b70cbc689047b63520c9caff2d0a5804361023ac4bf0014cb65a5f8c6755b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "Evaluation Upper GI endoscopy is always",
+      "sha256": "751fbdf87f192bb40436af95c87396b6a2cf0f88906c97e452b0fabfffa25e3f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1315",
+          "firstSix": "Symptoms may not correlate with the",
+          "sha256": "cd518dd8d3a2c6caf0d71b3ca0969bdda16408ba5b0135d0d7b89aa2e9bf5892"
+        }
+      ]
+    },
+    "study/85s/sentence/4c726db0d7b357a6147d@4c726db0d7b357a6147d893e197050c71d35e247a1af8122a99f73fc4ae758f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2511",
+      "firstSix": "Potassium competitive acid blockers PCABs are",
+      "sha256": "3b786f18b05b4ed73218dba8604dc18f40065f005e4fa24272fedf916768056e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2526",
+          "firstSix": "Revaprazan vonoprazan and tegoprazan are agents",
+          "sha256": "1f7e09bcefc53270ffbad91276418a2e29a330c2ec7b96fb1b86609ae57c50ec"
+        }
+      ]
+    },
+    "study/85s/row/1876543a830bd4205289@1876543a830bd42052897eaeeced71c8e87fe6c52be055ec961fb4fdf58089ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "0 0 2 2 0 1",
+      "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
+    },
+    "study/85s/row/98ccf79bd71f8c6802f5@98ccf79bd71f8c6802f50245d89803b748cd379eaacfadc8a3d56573b7744834": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/20b994cc5c69f5197562@20b994cc5c69f5197562d6762578f13f76bab1e2d3ad0b629ba44e02e2a7b063": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Consensus exists in using clarithromycin and",
+      "sha256": "0863555f4af5c6f60d7122b74707156728d54c7ddc07d384b973b4ad4bf24bfc"
+    },
+    "study/85s/sentence/4aefdd5d960c4e2b07de@4aefdd5d960c4e2b07dec4d57611480e1c700d37305c13bfa346ace50e3e64c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In any case endoscopy should not",
+      "sha256": "ef520228567d4c83f94c8bbeb5b36f34e9bf7ceda07935ff1ba8c157f53d311c"
+    },
+    "study/85s/sentence/709d4f8151cdc1ae5b8f@709d4f8151cdc1ae5b8fa08c1a148927e7af509c27832b9dd10c1c4fa4272b73": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: GERD Medical Management",
+      "firstSix": "Strong recommendation moderate level of evidence",
+      "sha256": "aa681122a2567cce573ea7d009450f34b0a04b1963442ccb33031baabf164f0b"
+    },
+    "study/85s/sentence/74e49344f14d2dd500b3@74e49344f14d2dd500b3d085d0e4b2fc040b9aefe642bce3c5a7e1e1be2e563b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Routine second-look endoscopy in which repeated",
+      "sha256": "6c57aab7098ea957b5d41728f8b467e2061e831a578870fcc48b7ae67bdd11ea"
+    },
+    "study/85s/sentence/068cba798605d2d58717@068cba798605d2d58717b02cfe913dda394226f8f8553b5d49587d2b061e3f11": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Parkinson's disease",
+      "sha256": "6fd31830dcd7e02b70d2a9c0430fa1e1b4e1e70f239f58e2a848acd7d310f314",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Combination with levodopa or dopaminergic agonists",
+          "sha256": "fad4aeb102a3623a60db6602dc4aa1abdc3689469f8cbeaa602259b6a5a47b1f"
+        },
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Gastrointestinal haemorrhage mechanical obstruction or gastro-intestinal",
+          "sha256": "bb3fe540df9eb283e84790a54c6300c8e616e5cd0552d39d49c242e1f8ba6d3b"
+        }
+      ]
+    },
+    "study/85s/sentence/9517c253869c82e4132c@9517c253869c82e4132c58d7ee190bf4d6e1e40b40a202b11febcb7fa87092ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed meta-analyses have demonstrated that PPI",
+      "sha256": "ed1f8007de3e4efbaa5794c56b22a0200d21800363e2b76f74a357b9bf327abe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "There is presently no evidence supporting",
+          "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d"
+        }
+      ]
+    },
+    "study/85s/row/2227762efbe5497365ad@1468c57e17de26651dfe80faf3fcb78cf55d0dff1e1a3979b1e15d9d059cc98e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed meta-analyses have demonstrated that PPI",
+      "sha256": "ed1f8007de3e4efbaa5794c56b22a0200d21800363e2b76f74a357b9bf327abe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "There is presently no evidence supporting",
+          "sha256": "1378b0d945ed7d0c35c71ba6e0ca92881cb07597ff2fb2ca8cbd155a6106561d"
+        }
+      ]
+    },
+    "study/85s/row/977db5d2eefa06e86390@e65ddaec0d6e7a04acba21a9fade5d50b2d8002bcc7a672ed2544e08ae3d6d75": {
+      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "We suggest risk assessment in the",
+      "sha256": "a0a2c16f354232b104cb0e876243037105bcce12f88f92288ff9c015987f0f5a"
+    },
+    "study/85s/row/23672df1f218dfadc7f6@e4d9eedada161a993039e99c13ae0e38af040b425bbdee0789232f8c15dc52f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Patients with bleeding ulcers unrelated to",
+      "sha256": "6ea20df4a126396f69f842b915754cc43012f5730a245b484dbaa00d6fb662ea"
+    },
+    "study/85s/sentence/2f51e53bad3d9a9641d7@2f51e53bad3d9a9641d789b653fb87ee0d1752c0292e152e940cb914bf9bee29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Other studies have reported that PPIs",
+      "sha256": "64c5fba2d7085f076f885a761857cdcabc062b6a895a5b9b987da5cab8412a56"
+    },
+    "study/85s/sentence/6e955114cb18d20204b9@6e955114cb18d20204b92d1fede7eb313bae763f6231d075ca15722914c13e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "However TIPS placement for control of",
+      "sha256": "0570a5f6a06af10f3cc4d42f4dec2e5036ab7910d9797e619d1959133399c659"
+    },
+    "study/85s/row/528cb3592a134120f98d@528cb3592a134120f98d45b6a6523c2f5c25d1739faf5abe91abf8d27310b8b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/151cc22db5a371cbcd18@151cc22db5a371cbcd18fa71c777d7d7a351e5e5d01fb0038ec9a63a8db20fae": {
+      "source": "guidelines/PMC8966740-Abraham-2022-ACG-CAG-antithrombotics-GI-bleeding-guideline-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "The following recommendations target patients presenting",
+      "sha256": "c0bee598d2fca410bb8030eaa756b6d64fd76dd6a4d693bebf6830cc7d762f7c"
+    },
+    "study/85s/sentence/3adaa52c67bccc0683bd@3adaa52c67bccc0683bde32de6b1929907af036e72c368131f68c600bbe4ecc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "All these findings suggest that in",
+      "sha256": "58e8add70c24118870084a456dce220fa4486c581073739b46ad7183cb498063"
+    },
+    "study/85s/sentence/e1534f4035938a90af4c@e1534f4035938a90af4caa97c5cb3e3d81a9b7165cd1df7186f9234ad0d69c8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Upper GI endoscopy has three main",
+      "sha256": "84955a015db69cbf8af950b72d33b0204a086df08aaafd73616cdd446fd7dd46"
+    },
+    "study/85s/sentence/44a61aa0f8573476b3d5@44a61aa0f8573476b3d5ff9d9a766e8320b2d23a5df400dbb5709e4f1ca6d6a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 954",
+      "firstSix": "If andexanet is unavailable the results",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "also": [
+        {
+          "source": "guidelines/PMC8966740-Abraham-2022-ACG-CAG-antithrombotics-GI-bleeding-guideline-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "The following recommendations target patients presenting",
+          "sha256": "c0bee598d2fca410bb8030eaa756b6d64fd76dd6a4d693bebf6830cc7d762f7c"
+        }
+      ]
+    },
+    "study/85s/sentence/1ed18bd3f6d610f0e9a5@1ed18bd3f6d610f0e9a524e8022fa543941e99e6b7356fc8894d0cec6f50fbbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "Recurrent bleeding after endoscopic therapy is",
+      "sha256": "d30a1ec779efa69b94256cae39351d9de89db243e616b57879d3cf295520c131"
+    },
+    "study/85s/sentence/1b9b4fbc7c786baedcca@1b9b4fbc7c786baedcca4ce18bf1b6a011e54a3233827070a284b190676886d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Indeed an UGIB may initially present",
+      "sha256": "e7c2047e95c4bdbc56dc4d55e3826a3444a2fd2330413797cd600b4ca6e21c19"
+    },
+    "study/85s/sentence/318b0d9c177c478fbb86@318b0d9c177c478fbb8630bdbb452a80bc2a9d711b2d6489c3c2496a2e4e1e93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Drug interactions have also been described",
+      "sha256": "4fd5e06ba75d9bf2b541e6d8d9090b13880014d7413f2194f520cf370aef18fe"
+    },
+    "study/85s/sentence/81a18296d90a5f6ddc5b@81a18296d90a5f6ddc5bb4cf467a1ddca5c846c2047ceebd0b9190d34f10a0c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/e49f84e6fcb584e79e92@e49f84e6fcb584e79e92c874b1c95859db885b12b5e564d27ee697b63f4cf9ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "The less common afferent loop syndrome",
+      "sha256": "a58d4051890fd976defd9087914441898d5fa157f06d43e76d8d96a093d9b3a8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2533",
+          "firstSix": "The cause of this clinical picture",
+          "sha256": "b73d6b0845bb03a9f574d71c31ca387830db5d04e37190db0a5149de589ca4ff"
+        }
+      ]
+    },
+    "study/85s/row/1d6fc6c2692e879c9aab@1d6fc6c2692e879c9aab6c9deefcc30cb794b7ad37ce3fb11a19be8edc639834": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Noncardiac chest pain 76 56 23",
+      "sha256": "a3d3410db32c4e225efecad4a613983c1455071af1b65d74cf5a824f8a835f3d"
+    },
+    "study/85s/sentence/a65acdca67ed1613cb47@a65acdca67ed1613cb47c473b68834737c95a4bc8803a506f8bdfe5829215b2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Although evidence of safety regarding concomitant",
+      "sha256": "16c8d1d3b78d6bf8a5a949ccb451fb043e90e69c609a43ab14a0681a6d324e79",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Plavix-clopidogrel-Sanofi-2025-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Dexlansoprazole lansoprazole and pantoprazole had less",
+          "sha256": "638ede03462b903a3cd3b172538e940106c77a2904673364dc1e4098d9fe3489"
+        }
+      ]
+    },
+    "study/85s/row/d22c9f8d060873b54eac@d22c9f8d060873b54eac8cbe0bea413cb78333f37356f54be8db9921f28c832c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/1662ad9e6e5578168595@1662ad9e6e557816859536dfe79af0c3222e8c16c8264477711536a22e2b0cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Although this constitutes a frequent endoscopic",
+      "sha256": "59eaf2200e83c32e4366c2118128f73212afcb1cea65d53ec050eeb794661cc6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1322",
+          "firstSix": "A positive association between fundic gland",
+          "sha256": "052fddeef5991e30579a0d0bb641ed9a9117b50f82e8e59117a75e1bdd07bd10"
+        }
+      ]
+    },
+    "question/mcq-b9c4a66523aee26652ec01e3/option/1@33edddd4eccd782b3ceee3096defc3d5d0c752aa9607fe3003363092e439dd45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "A history of upper GI symptoms",
+          "sha256": "7bbd0cc40e5b2bcba24af234c6e50e08eac80d652cc02d37d1351e20349c9994"
+        }
+      ]
+    },
+    "study/85s/sentence/c170b3d3edd8277ec68e@c170b3d3edd8277ec68ec6b4b668d2a399117f200e7c685c1e4e294ca9147e2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Diagnosis of AAG is based on",
+      "sha256": "080bb709dbbd24a4278c984e8b278988089af4994ad37f89c56d1341f3c6d9c3"
+    },
+    "study/85s/row/8497e119a6398537d076@8497e119a6398537d07639915d2c8ac819614ba68c6b8935868dff0153905c01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/6d0e266cf9d58856ddc1@6d0e266cf9d58856ddc18fef1b715b141b6f61dcdfe6b0c64401fbc9b5cc20f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Thus long-term PPI use should be",
+      "sha256": "aea454d2f09ea9a6b88c7692cdbb5be7eec4d6a806a2e4950da026a9a035daad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1316",
+          "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+          "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+        }
+      ]
+    },
+    "study/85s/sentence/ac7e3c21e9af88c24dc1@ac7e3c21e9af88c24dc14362dabdcfb35ec54da3e261c6fd2f8501ce8c149491": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: Diagnosis of GERD",
+      "firstSix": "It is generally recommended to monitor",
+      "sha256": "a7c5aa7188acdc387fe5c8ebc3022008dc66cd1eba03a4a322c4965990868bea"
+    },
+    "study/85s/sentence/c32fed60cb34fb5497dc@c32fed60cb34fb5497dc303a42cab9eb2d8b1f4b1e1c3cac2bb729d81560cff7": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: Refractory GERD",
+      "firstSix": "Conditional recommendation low level of evidence",
+      "sha256": "91fc428fd225ea0df8c09664905e89381405ab4bafaf5cabedf8b45ded16dfa1"
+    },
+    "study/85s/sentence/efda90896b03540fadb3@efda90896b03540fadb359ad9cd9cc817b1c19281c83744eeaebda1cba658ec0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "False-negative related to PPIs bismuth antibiotics",
+      "sha256": "76f189bce567840da5a7633fca08de0ec3b7d1ab4f446b43b668079a91f54827"
+    },
+    "study/85s/row/38c64d93b689e22535e2@38c64d93b689e22535e272e0964bf708af2b10b2710c6fd7b821ef57e683a640": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "In a large population-based study subjects",
+      "sha256": "c88d40586a50e5c94ff4b54a071fb2bc16c60ffa6fbcdfb17b3689a6e8adcdce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1323",
+          "firstSix": "In older patients this susceptibility is",
+          "sha256": "ed8601e6a072772c42260f4cbd492454143d701292927ed8d0a15d3c8d9ffd39"
+        }
+      ]
+    },
+    "study/85s/sentence/315345329531142e1c02@315345329531142e1c025e99cba61548b08f4f8859c1f37747440ea25cddb3cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Since typical heartburn acid regurgitation and",
+      "sha256": "190085f77cfbb480a7ac08be0c130b33c675c00e1681034f5af996f7f9298bd7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1326",
+          "firstSix": "Unfortunately the first symptom might be",
+          "sha256": "4b17bb6da273efbb5432e0c9f10c34e79933ee33ac8641e9831971143429d356"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Indeed an UGIB may initially present",
+          "sha256": "e7c2047e95c4bdbc56dc4d55e3826a3444a2fd2330413797cd600b4ca6e21c19"
+        }
+      ]
+    },
+    "study/85s/sentence/d43cc7905aa297121508@d43cc7905aa29712150815b9ae0110a4564279d6bf9fc9f8ef52d994c5795bd6": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "ב ת86 ברקע אוסטיאוארטריטיס מחלת לב",
+      "sha256": "0430df846ab9fe5736d87348878bb05bc88ce29b5331dc980a5b081e5a7b63d2"
+    },
+    "study/85s/sentence/daf4cbedaeba8d104bb7@daf4cbedaeba8d104bb723f58a00c42c6e1b1bcf3e5a8166d48197b377bb9e5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "NSAID use and H pylori infection",
+      "sha256": "096a0b3cfc5acb5d38f209455263b588cbd261d76508a0cf6c7ce15928ff4dcf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 317",
+          "firstSix": "Prevention of recurrent bleeding focuses on",
+          "sha256": "2d4ad9689568cd59a51ee7d7acbec65e389e03265529fc19583467f8a339dc1d"
+        }
+      ]
+    },
+    "question/mcq-b9c4a66523aee26652ec01e3/option/3@c6d2d404e57d8e4a49257661ff6d5ef6ce7c8f722e396e20c54d19d28bccca0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Medications that decrease LES pressure and",
+      "sha256": "a1296a570a8281421344f3d09077ce4778b83bc1322110d0fe711764a62c8cd3"
+    },
+    "study/85s/sentence/de8bf4f34d52cee0cfd9@de8bf4f34d52cee0cfd9996474d10b15339d85807daf47f95f48491bcfd98ae7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1320",
+      "firstSix": "The step-down approach involves starting with",
+      "sha256": "814a54bbeffb995593745c11954fea4debf20b02cf40396c54f101c1a0db8f93",
+      "also": [
+        {
+          "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+          "locator": "section: BEST PRACTICE ADVICE 3",
+          "firstSix": "Most patients with an indication for",
+          "sha256": "c378144482c41e6857b8cf34972016a0e88947ebc463d3d3b604649bd9459bcc"
+        }
+      ]
+    },
+    "study/85s/sentence/86cb5b43d692310e87d0@86cb5b43d692310e87d0a12beec2df91bd091383b078f5acfc2132c5b477bf60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1326",
+      "firstSix": "The injurious gastroduodenal effects of NSAIDs",
+      "sha256": "2fb2442256fafaf2455d837f4c5252a5eb1641ca5493e746f568e040791e0447"
+    },
+    "study/85s/row/babf7004ac6ae9dc9660@3957cf2a081659403e3777fdfce7446b9806cc5609a4bf976b6969ac7e57b68b": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Since PPIs can result in false-negative",
+      "sha256": "ce052588bacc832be52318c567116b2e967c5baaf0d0e2a77818a9fdfb51866c",
+      "also": [
+        {
+          "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Patients should also avoid bismuth and",
+          "sha256": "61449466224413b252abf3703f99b0261e421aa6bec130b0d8204635b774d062"
+        }
+      ]
+    },
+    "study/85s/sentence/9a7ddbfcf9c17d2197dd@9a7ddbfcf9c17d2197dda2aa5d652c6b01e32d463b9bf0d2851c8ac2e5cc2f49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Indications for surgery are evolving at",
+      "sha256": "ec6631444a8975020c802c6093d267f8c507a8228e352fcc28db1d65ad6e9af5"
+    },
+    "study/85s/sentence/5f9817814c75ee4c502b@5f9817814c75ee4c502b4e973987f0f9192fcf56841ad0f64b346b9eaa4b6e05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "Radiography is contraindicated in the presence",
+      "sha256": "c5be46fb79158382fbfc8f92db829f17ddd54bf9a78870e3fbc5195359993771"
+    },
+    "study/85s/sentence/2e2294cb9d1af071ff48@2e2294cb9d1af071ff480b7f189ea5b6c35ac1149be283c05ba870d3178ce2c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "In contrast the prevalence of nonspecific",
+      "sha256": "359d602c94545e0925c5bd6d4e2bc3b1ad24ac1b3ab5b033741c45e82e0d06d7"
+    },
+    "study/85s/sentence/3234620f28aed68e3277@3234620f28aed68e327708113961a855b2c891bcaa4b2e8e341f7420a83de934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "All these findings suggest that in",
+      "sha256": "58e8add70c24118870084a456dce220fa4486c581073739b46ad7183cb498063"
+    },
+    "study/85s/sentence/df89c5d77dda1934167a@df89c5d77dda1934167a5a2205f184f0f6e4e8d9290842ea8fc65cf859c4ac21": {
+      "source": "guidelines/FDA-label-Plavix-clopidogrel-Sanofi-2025-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "In clinical studies omeprazole was shown",
+      "sha256": "ea451356600ab5b4b0172e89e631098ec6c6927a1b62f135faa3351472f57731"
+    },
+    "study/85s/row/c452166770c579dc4abc@2fdf04ccd30a3a8b328966f3e5b390632ca6fc91c83c007f2ad0267b818ca974": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "Most experts agree that this evaluation",
+      "sha256": "8a49c2e01fe9b606368ab44ce980dee22cba80615b959e729e67a1564cc5fd2d"
+    },
+    "study/85s/sentence/17b795bedbb6b650035c@17b795bedbb6b650035c70500549230bc97a9e1c11132c55febdb7bf30c32dd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Blood urea nitrogen 2",
+      "sha256": "970e90cc780a308670d327f84b6ad171218e1238fca8751a97d2b5d8e3325c57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1334",
+          "firstSix": "The Glasgow-Blatchford score GBS is a",
+          "sha256": "e312ce7a3b0200ea3b8eb14d3262ce688e305768d29eb6a24286e130ee892463"
+        }
+      ]
+    },
+    "study/85s/sentence/16e95135151c03448783@16e95135151c0344878387bec5b26817d56496d856c581ce2de0429bcec1be25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/85s/sentence/dd7e5d53ae140c16b7fe@dd7e5d53ae140c16b7feb250cf59712d8f86f0f062bd7a7b9f5bf4ecdfbb2272": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed a meta-analysis of 56 studies",
+      "sha256": "ddcdfa952b8915f50fc594f36f638cc40401c990dcac5f43b3dcb8c908d5aea6"
+    },
+    "study/85s/sentence/0f4951b896fb0928d193@0f4951b896fb0928d193d8b92d60a200a41bbbbbea5ecca4d60f54ea50cbaaa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Score ranges 0 23 0 11",
+      "sha256": "05f45720b11430ee22c10b091f14332e930335e241ce4e011e4b4a18ca84b274"
+    },
+    "study/85s/sentence/6856a2fd12008d0208d4@6856a2fd12008d0208d403e271a96ec54882f92e7c52f98e4b9a53ebe99bc837": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-1 PATHOPHYSIOLOGIC CHANGES AFFECTING THE",
+      "sha256": "511c9d2b08c909b4d123462a1c927bb10022f2eb7b21e5ec7b7d9b2d867bbcde"
+    },
+    "study/85s/sentence/66943ed26db0d8568104@66943ed26db0d85681040442c82b789f7f10e23f01d7e7af857f796b530c9ff6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In older patients with higher hemoglobin",
+      "sha256": "8dbdf3121d349d919cd2377850b60412240f0b769ae3f5c97afca1ed29465ffc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1333",
+          "firstSix": "Blood transfusions should always be carried",
+          "sha256": "e2710ed2b4763d294d1937c88f0c05386bc03f90a65badf9a7e9c93f46958aa0"
+        }
+      ]
+    },
+    "study/85s/sentence/1cc6b83678c9f0ba5668@1cc6b83678c9f0ba5668bb69fde21fb85706cea63ac8eca21b2b4771890a4714": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "In case of NOAC-related UGIB initial",
+      "sha256": "cb5c87de909a0c74d39404b06a44f54d4192a64934075b1254e05255d562c00f"
+    },
+    "study/85s/sentence/592f6487a9d09a9a3c69@592f6487a9d09a9a3c69fc00ab67f76f7896fce44d6b3ee318427fbcc1397763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Evaluation Since the presentation of GERD",
+      "sha256": "c13416ef83a39932bd41bfd6880713a170ffabebb55840d1d7d7c831deee8560"
+    },
+    "study/85s/sentence/bbce648cf39133fb3c4f@bbce648cf39133fb3c4f7751c50a15969309a5a5206ad8d5d2bac42a7fbf547b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1331",
+      "firstSix": "Intravenous bolus of 80 mg of",
+      "sha256": "8503ae75af4cbadeaf9e44149fb434f6b1cdeb80a024ddaf9d96804c65847240"
+    },
+    "study/85s/sentence/3b97e8886ff8af1b0fcb@3b97e8886ff8af1b0fcb292842ec61424de49e54261ac174a967a69a8400a25e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+    },
+    "study/85s/sentence/a4a3b866358b3eba4232@a4a3b866358b3eba4232bf0dc80e3ccb7afb7e25cd4deee7d88f1f9a040017da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "of H pylori infection and the",
+      "sha256": "55bf257b6d4915ad294c3f62339069552790bdb2fd98ff92da4faf94311d9df2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "NSAID use and H pylori infection",
+          "sha256": "096a0b3cfc5acb5d38f209455263b588cbd261d76508a0cf6c7ce15928ff4dcf"
+        }
+      ]
+    },
+    "study/85s/sentence/82f7d4b0d5e3c77b3c30@82f7d4b0d5e3c77b3c3042c1319353c4db3a0a6052f37d190b0ad130cfc44149": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "PPI TE M BS 95 91",
+      "sha256": "78c0a687d5a75eab7b073e1b0318703c624d2b1f3126f716b869c2e8f57af1dd"
+    },
+    "study/85s/sentence/a2dffcc97626ac3ff2a6@a2dffcc97626ac3ff2a69b695d6aac25d858f3af6cdc1302b2e0cc3374df50a0": {
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Lactulose to prevent or treat overt",
+      "sha256": "3be9949dc8ae10443d3c65afb413d2b0fb158db1fdbda819fb96ffcb62734886"
+    },
+    "study/85s/sentence/99c7f2f1b302700684f3@99c7f2f1b302700684f3775913af52003c245ca952ac955bfcb2eecbfc2e79e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "However when present symptoms tend to",
+      "sha256": "5b7959aeab7a787151903cd0c44aee3dcb3e0a8b13e82e8be8577028743c2dc8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1335",
+          "firstSix": "Importantly PPIs are frequently prescribed in",
+          "sha256": "c79f983aca36a5e759a63b104591e614c97fc5eea382cae1a336e390979e33bf"
+        }
+      ]
+    },
+    "study/85s/sentence/3f8a8b0ea88925ed5b06@3f8a8b0ea88925ed5b061e829ae4da7c28272852cc8176a73a27f90ce3ef992a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1326",
+      "firstSix": "In patients older than 60 years",
+      "sha256": "7d76179f2da597373423191bcda6bc55b8407da04218e3efc32b38c7300e0beb"
+    },
+    "study/85s/sentence/efead41e14c66fbe473b@efead41e14c66fbe473b220756c43ae8762bf8bdc13c83c584a7112253b93f6e": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: GERD Medical Management",
+      "firstSix": "Strong recommendation moderate level of evidence",
+      "sha256": "765b294bf29bfc08be32d6f3360cb88449a4337e6c164754790b02b9de90bdd7"
+    },
+    "study/85s/sentence/8c51d84492c5520c6c2f@8c51d84492c5520c6c2f6d1410580de7aa8dc1b8b3738531ff7654029cd888b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "A history of upper GI symptoms",
+      "sha256": "7bbd0cc40e5b2bcba24af234c6e50e08eac80d652cc02d37d1351e20349c9994",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1329",
+          "firstSix": "Moreover functional and cognitive impairment malnutrition",
+          "sha256": "649312c714974223c02b9e1a95bd150aa9cc16369a69de3fd78487f537ec83c7"
+        }
+      ]
+    },
+    "study/85s/sentence/41fd75652870462a86f6@41fd75652870462a86f605daec594c510a4217ee84def2ccea7cb14a993e5bf9": {
+      "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+      "locator": "section: GERD Medical Management",
+      "firstSix": "Since meals stimulate proton pump activity",
+      "sha256": "fb25c02b5b88d0a1207d85e179b9da2bc47cd62e7f67567a54679d3225900de6",
+      "also": [
+        {
+          "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
+          "locator": "section: GERD Medical Management",
+          "firstSix": "Bedtime dosing is discouraged as this",
+          "sha256": "eed4d8bb58f7d25ab869524994af1de9d9fcd9978d5bbf05f62a7bfa8b8a3ccc"
+        }
+      ]
+    },
+    "study/85s/sentence/188f178ae05e683937cb@188f178ae05e683937cb41a031047125319edb6b9b18b7fdfebea5c7f65cf36e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "Indeed a series of meta-analyses evaluating",
+      "sha256": "a16ca536c6f1e39f5bc83c4475057d12aefaf8a1d31647f9ed9dcbb653163f58"
+    },
+    "study/85s/sentence/c69aa106948413488264@c69aa106948413488264055dce26b0929fb742396fad6083a018ab0a8fe3b95b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1330",
+      "firstSix": "Noninvasive evaluation of gastric function tests",
+      "sha256": "0c87672a3d3e8672192a409e26413561de9994c7569f5767a9dd0e96c02ae8e8"
+    },
+    "study/85s/sentence/3bb965eb9c18b40201ea@3bb965eb9c18b40201ea27f7e61d06b58f0ba0a4badc8e49a2ce71365eb36303": {
+      "source": "guidelines/ACG-2021-Laine-upper-GI-and-ulcer-bleeding-guideline-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "After endoscopic hemostasis high-dose proton pump",
+      "sha256": "c7a6685b73293713faafa2c64efda6fc574fcdfc02879e104e84d4dfbdcb6069"
+    },
+    "study/85s/sentence/0c0fe19c96c6b1fd15a5@0c0fe19c96c6b1fd15a5e6c0a8908939d03c65df400bc51fb712eb4b6b702cb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "Nonpharmacological Although there is clinical and",
+      "sha256": "5275d6dda97de682d39cba092749165fc11942a0931a14c19c9d4c65efc4eda6"
+    },
+    "study/85s/sentence/8c539d48c3e7b6083df4@8c539d48c3e7b6083df424d940d603f242f931083157580a84847670a0de0d00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "Conversely based on meta-analysis of observational",
+      "sha256": "f2c30d9b0019504ceee47be20a0ae10f95e14c6bbbbbf56ad5c3ec470c2c1b19"
+    },
+    "study/85s/sentence/267d50b4fc6c324b27c2@267d50b4fc6c324b27c2f65bc57da9bd42073aa898ee3dbf32651ec18f03006c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "Reduction of portal venous pressure with",
+      "sha256": "d71cd6d5ce94e70259bba8498597542a7a0219a0d7f309a7d518b745a64fc3ee"
+    },
+    "study/85s/sentence/8b4e0c082f05c6b8dc23@8b4e0c082f05c6b8dc23ae99c0d325bc2889eba386468f0844f6f42b078bbc8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
+      "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
+    },
+    "study/85s/sentence/5a56410baefe49cdee09@5a56410baefe49cdee09e68b4a9533cbaaa99bcfb2024c8d5bbb0a334a29dcfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "side effects of antacids include salt",
+      "sha256": "4d614608fdd13497287d0b38b1d24c5063927904ed4a854137e1462b51fa04ae"
+    },
+    "study/85s/sentence/25b7d3d3ca2c7a8bdd23@25b7d3d3ca2c7a8bdd2372da1b36e5e9cc407f78f16e438adf4e8aff7e280006": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Cirrhotic patients presenting with UGIB should",
+      "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f",
+      "also": [
+        {
+          "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "In suspected variceal bleeding vasoactive drugs",
+          "sha256": "177b325b9afad79562abf303dc04e8e9d80cf350092f9c2da0bf640afaf78683"
+        }
+      ]
+    },
+    "study/85s/sentence/5dbf038c7b4711414686@5dbf038c7b4711414686e0ccbdc07513b9065313c85e25297d68074dc1795bbe": {
+      "source": "guidelines/FDA-label-Protonix-pantoprazole-Wyeth-2026-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Intervention A temporary withdrawal of PROTONIX",
+      "sha256": "2fbf7ac5032ace71807215b0c109521669abc3d76c107581d4f0bff614d066ce"
+    },
+    "study/85s/sentence/0d4a590a3114cc4af2c4@0d4a590a3114cc4af2c408d170f77725d0c69eb9e9596c535ae334e8d5d55286": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "AAG has been reported in approximately",
+      "sha256": "051ab93ae5c84915fc02ae454660b02d3befead5c3b894ba4fb57c1555f5ed40"
+    },
+    "study/85s/sentence/e4d93507ee46a29bc173@e4d93507ee46a29bc1731729ad9700e8f29a2e097ca6c560b1829a71234b4fb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1329",
+      "firstSix": "In older high-risk patients however the",
+      "sha256": "34579559d98d06d518095337eed631cace037c3595c33a0ede12aaaf60819f63"
+    },
+    "study/85s/sentence/21c63e79f4748bb5b912@21c63e79f4748bb5b9125a49d711f8a9fe5ce212689cb6375d1d1b3800b6ab2d": {
+      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 4",
+      "firstSix": "BEST PRACTICE ADVICE 8 Patients who",
+      "sha256": "62db49caeb5f2b73856882bf2a7d6e81674c22e4634da58c4f49220ec375d3ce"
+    },
+    "study/85s/sentence/939d84430fe23793572d@939d84430fe23793572db0783408d51c32e4d31cdf649f67efe41109c90ef3a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Although further studies are needed these",
+      "sha256": "50740073a74b2607517334e34ccc5121a00f370a2a96d031524700f0b0df61c2"
+    },
+    "study/85s/sentence/1d892039939be9b082c3@1d892039939be9b082c3e38e9ba06fcd5be94dcb0a4000080b4ca42d92f5191f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2535",
+      "firstSix": "The effect of the PPI on",
+      "sha256": "879989f80b86aa99c02ce9296954b3f504df1cd6e05a6679f8f75a27813fb2e7"
+    },
+    "study/85s/sentence/eff917c8789ef90a6908@eff917c8789ef90a690832464ba07e4f96ef02add3ec46488883cf81ad1b413b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2535",
+      "firstSix": "Clinical situations that should create suspicion",
+      "sha256": "e666757a745aefd6eb49933a90154942578e96cb05cf5e59aee90009932c8630"
+    },
+    "study/85s/sentence/df0410ad76ccaddff744@df0410ad76ccaddff7449199e5a8103586e9ef87ea6356f3e9698639e98488ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Prevention of recurrent bleeding focuses on",
+      "sha256": "2d4ad9689568cd59a51ee7d7acbec65e389e03265529fc19583467f8a339dc1d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 317",
+          "firstSix": "If a bleeding ulcer develops in",
+          "sha256": "379c57a2ac0189b84b7587b917cce50a90644114548c680ab842ba2f66040011"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1334",
+          "firstSix": "Prevention Long-term prevention of recurrent bleeding",
+          "sha256": "e5ebaa41a2c060ef7c3c2027dc57bf414ba825743bacb0a9ff79c05f67465382"
+        }
+      ]
+    },
+    "study/85s/sentence/ee7997cd108bbf02cd68@ee7997cd108bbf02cd6899a98580caf33609228ef4ed59fd654f10fec902df3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Management Eradication of H pylori infection",
+      "sha256": "d1f5e561d58ecab3f231581a2330e62ba6cf8a454a9dcd1cd8d55bdfa84e182b"
+    },
+    "study/85s/row/5026f2e28d6d4c2d558c@5026f2e28d6d4c2d558c2d6c0f082a0cbf47191b76e7b8325d187adea8e1dd0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "0 0 2 2 0 1",
+      "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
+    },
+    "study/85s/sentence/2c66a8aa71c2f0472de1@2c66a8aa71c2f0472de18115f70d3c1ad46df22cd9a6fcff4ac12efeb327972f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "0 0 2 2 0 1",
+      "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1316",
+          "firstSix": "In contrast the prevalence of nonspecific",
+          "sha256": "359d602c94545e0925c5bd6d4e2bc3b1ad24ac1b3ab5b033741c45e82e0d06d7"
+        }
+      ]
+    },
+    "study/85s/sentence/f9d271c380d5ffaaaa55@f9d271c380d5ffaaaa55df8ce0740bcc57043d5a607fb2c94c45cfc92bf3218f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "The barium swallow test is also",
+      "sha256": "bb180e9bbaf2ed3ce245d4db4585459694a3ca3555ed2dccabeb51c105d1a2d0"
+    },
+    "study/85s/sentence/d35e2b4824766f0f34e4@d35e2b4824766f0f34e438bb61585a4c0b3fbd8b2bcf43de648f57c912a16c0c": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "All patients who are treated for",
+      "sha256": "83ba3f7950e5c1749f38da239eb0ad2ad0499058cc148f0716b9312b7e3bf350"
+    },
+    "study/85s/sentence/53a6699bbe551a4e3546@53a6699bbe551a4e3546edf70de7937113c46dfef12c9f9087d1899335539a82": {
+      "source": "Harrison 22e",
+      "locator": "p. 318",
+      "firstSix": "A guideline suggested PPI prophylaxis in",
+      "sha256": "83819092330395499def550f0c0840999ccfb60c88efd50617cb570450c5c338"
+    },
+    "study/85s/sentence/20f4a78a5dee4fd14530@20f4a78a5dee4fd14530fac52710e56c7634cd42f9520747541e42d36923b7c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "However older patients treated with prokinetic",
+      "sha256": "e7fd5908f01d56cd7eda7b24e4b2b6eabf78a2f9c39def25b0dff5bcaff57c54"
+    },
+    "study/85s/sentence/99816fdaddd7f284079c@99816fdaddd7f284079cf3d07b81ad5d344f13b4f044c18ce2102e7ab3a56471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5"
+    },
+    "study/85s/sentence/f4ec70dc380edf781087@f4ec70dc380edf781087171ffd65ac4e93926bc8b95ce2c7c9517b779a009a87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "However the biopsy site needs to",
+      "sha256": "19fa85cb9528a340736d312b1776fc799896e733fda971737149f2bcf7f2535a"
+    },
+    "study/85s/row/22314ae1c0d1c94957f1@22314ae1c0d1c94957f13572a816e546026dd61d3b8090fabe7fa7f4b5af13c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "False-negative related to PPIs bismuth antibiotics",
+      "sha256": "76f189bce567840da5a7633fca08de0ec3b7d1ab4f446b43b668079a91f54827"
+    },
+    "study/85s/sentence/e90fd6959686e849dbfb@e90fd6959686e849dbfbd626abc50418d608d0c27ebfb6470178307693d4b5f6": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The maximum recommended treatment period is",
+      "sha256": "a3dd99e28a1aab4ee0a63b5574293e111567ec78cc2d52a41085fe79b087c15b",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Diabetic gastroparesis adults Use of Pramin",
+          "sha256": "7f5be2c8c79290ba1d72e5fffb33cf627b07b871f0ea8a8d1054849eee042a14"
+        }
+      ]
+    },
+    "study/85s/sentence/43aa28faa28135c944b0@43aa28faa28135c944b0339dc3f5a68baa55c581feb6ec5bd898779836492582": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Variceal hemorrhage can occur when the",
+      "sha256": "a049b3caa873d38eba1fbfe596c131eb87bf13e114a0ce9909f47973dfbb2736",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Features predictive of variceal hemorrhage include",
+          "sha256": "ce292c8e11733463d3fe3c5f5a21b1d2613f525a17e58dd5995cc752a75aefb2"
+        }
+      ]
+    },
+    "study/85s/sentence/595fe4d4aa954dac0d64@595fe4d4aa954dac0d64edb53aa421a5fedac76f9fb8557bcd077cec7f735c74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Concomitant autoimmune diseases including thyroiditis and",
+      "sha256": "b2a711bed5f30521fe4986eff0b99063594b075606770ad0aabebb0e12bdffe8"
+    },
+    "study/85s/row/0d9288d8bd1962d8d6de@0d9288d8bd1962d8d6de123b498da57e1b9edf2ff5f144be653115ed71cd48eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "0 0 2 2 0 1",
+      "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
+    },
+    "study/85s/sentence/bc55266bef2177950a47@bc55266bef2177950a47c20b795a1da518ba32c3d7aa6ed368693521eeab6f09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Drug interactions have also been described",
+      "sha256": "4fd5e06ba75d9bf2b541e6d8d9090b13880014d7413f2194f520cf370aef18fe"
+    },
+    "study/85s/sentence/5da651edc7b6f195bf33@5da651edc7b6f195bf33947d61b048cc7c942e20e355f210af03fc19e1366f4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1327",
+      "firstSix": "For the same reasons the rapid",
+      "sha256": "f259d5169bdaf7a639b745b3cd5a0c9b5f523fa0843273710552484ee6986335"
+    },
+    "study/85s/sentence/5beb240d712b079bbad7@5beb240d712b079bbad783d9ee34e8c969b4752a1edd8f4b27ed2fbe1152cad1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/row/2898a3d5d00be138993c@2898a3d5d00be138993c50ba95ebd80d65f97009f6b74ec380642c379f94f43d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-2 DRUGS THAT MAY INCREASE",
+      "sha256": "93f3c3c9abc327bbe3494cc5f6f207bbcccfa328a7a34888ebef8fab76bbf8a5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 300",
+          "firstSix": "Analgesics cause dyspepsia whereas nitrates calcium",
+          "sha256": "9a1d9666d1bec55eee109ea86cb1e7c4a7a424c99cdeef31826416addc99667c"
+        }
+      ]
+    },
+    "study/85s/row/95e93b3eba0f5894232a@95e93b3eba0f5894232a939cba86aa526c11cda11f0b4689f40516e16c56ebd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1318",
+      "firstSix": "0 0 2 2 0 1",
+      "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
+    },
+    "study/85s/sentence/d1f296e1b868dde6cc6a@d1f296e1b868dde6cc6a47b4a18f8687dea210e3569e2f4150197e81b5255dfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1324",
+      "firstSix": "Pathophysiology and Classification Two main factors",
+      "sha256": "efc3b0dcac317a682806760104cb50d3d5ab29029603bba67396fa0928e789ea"
+    },
+    "study/85s/sentence/eec3211bfdced09e0f59@eec3211bfdced09e0f596f82584952c4995c4bc01d5e2ff3ed44ba757ecc9231": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "UGIB in cirrhotic patients has a",
+      "sha256": "43d814e4271b1c493d85d62cd049ea298acdd433165b11661f74bc0ada208ae3"
+    },
+    "study/85s/sentence/a1704bc260fa58992236@a1704bc260fa58992236c0518d9816cde8575b55b4417824e2b37138b6132004": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "PPI DOSE AND DURATION OF THERAPY",
+      "sha256": "03c82aa0e23e539de8b71edf2b6da98584cb8e1ee5dbb76264aa41faede57927"
+    },
+    "study/85s/sentence/450fdf83ac8d043ab85d@450fdf83ac8d043ab85dbef3df544ae79ec2b44d382c58dc1a81e561524bc518": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed a meta-analysis of 56 studies",
+      "sha256": "ddcdfa952b8915f50fc594f36f638cc40401c990dcac5f43b3dcb8c908d5aea6"
+    },
+    "study/85s/sentence/78637942132b1c4782dd@78637942132b1c4782ddff65a077d1461d410b9a16bf6a142998ee60363fb65c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Although the trigger for this disease",
+      "sha256": "d018911af4af76b40ec9371bbc5775779110edf7b770432b839bc2c6986b08d6"
+    },
+    "study/85s/sentence/66114ece9c4304500c93@66114ece9c4304500c93fe2b265cc8447b440b06f293dde154f88552c5b5d5bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1333",
+      "firstSix": "The use of nonselective β-blockers seems",
+      "sha256": "4fd95fba2b61d5636e671db9df0b7f602d9f1c4a61007d5a2a94e4d0c9b36944"
+    },
+    "study/85s/sentence/f47f1edc44ed92664871@f47f1edc44ed92664871471b0cf8f463813788468c23680c12f52a36c2827e26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Once the diagnosis of AAG has",
+      "sha256": "78aaa0232fa8ce53f3e708ec25ed9458a7d18b644664b3d26663427fb2e73455"
+    },
+    "study/85s/sentence/32a5a51b19eaa3768c59@32a5a51b19eaa3768c59a098746ee37495d823c726493f72ed6286ed1e345ae3": {
+      "source": "guidelines/ACC-AHA-2023-atrial-fibrillation-guideline-Joglar-Circulation-149-e1.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "In patients with AF who develop",
+      "sha256": "20930d64ba29133fd695b728ad5a59c4b49bd8b5ef73dcd18ee2d05d8973cf11"
+    },
+    "study/85s/sentence/92b4d7f27e97f1a39360@92b4d7f27e97f1a39360b8cd67bc8d424391170c03094d1075f2dbc0f50ea8c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Peptic ulcer 31 67",
+      "sha256": "47b2b085b4c95fc995a0560ba4a958358d028f554309435aae705277a1aba221",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Erosive gastritis 7 31",
+          "sha256": "ad2739622ce79cc6f9208c3381f2d2a0ee4a4378f2c3d8338ff2215192063f8b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Variceal bleeding 4 20",
+          "sha256": "457a3bd08307838a945cfcec98907325d12f8c9a4cb592dd8a09d91c8221dc73"
+        }
+      ]
+    },
+    "study/85s/sentence/1a66cef5cb52f54e9870@1a66cef5cb52f54e98708d47690b7315d3468df9f8cd54bb426d89a032d0f58b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "While gastric acid suppression may decrease",
+      "sha256": "34cb9e1224129870acadefc526d8f868e585da695e34e645893929c6353b4b83"
+    },
+    "study/85s/sentence/462f2f9529eccacf5fc8@462f2f9529eccacf5fc8a6ed04f05e3a23f2ce6c6005b91513bfb04e818dac5d": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "מתלוננת על צרבת ממושכת מזה מספר",
+      "sha256": "f789a65d6dd7439d58e0c88921e402f88f65b29073b835ffe08abe3a9aae923b"
+    },
+    "study/85s/sentence/12d0c9cdf2ac67e4eedf@12d0c9cdf2ac67e4eedfced44acbe0e2a23c7d05210d70eca670c7afb2310605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "TABLE 85-5 TESTING FOR H PYLORI",
+      "sha256": "106f164c2f2d9558385a8dce53593e13ce3abbc1c78c880d03e3ae4a40f559d8"
+    },
+    "study/85s/sentence/6c90f9ccc5433085bdea@6c90f9ccc5433085bdeaf4a802846c65d4df0906a81531d20b71d66cdf5582d0": {
+      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 4",
+      "firstSix": "Patients with complicated gastroesophageal reflux disease",
+      "sha256": "b5907ef13ff62db115afbd5e68fa1ee092ead2d5ebd3007d3fef780473071bdc"
+    },
+    "study/85s/sentence/2d427591b73b93797aae@2d427591b73b93797aaeb58a3e78ae8af947c643266cdf3b7c6e49fe34e4a8cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "TABLE 85-1 PATHOPHYSIOLOGIC CHANGES AFFECTING THE",
+      "sha256": "511c9d2b08c909b4d123462a1c927bb10022f2eb7b21e5ec7b7d9b2d867bbcde",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1316",
+          "firstSix": "Older patients have a high prevalence",
+          "sha256": "282fd849ee1bad61e9d7154a456605082a9f242cc2c7f1e11a720d071cb9fd58"
+        }
+      ]
+    },
+    "study/85s/sentence/8b6c6a58ca7b3c66d628@8b6c6a58ca7b3c66d628df7b9d1794a848f89ac6d12e16a2f24dc0ff00df50f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "Prognostic evaluation of the older patient",
+      "sha256": "f8e56dd1643090725f0e077f46b501b60b50aa91b94a1188e19bfb0447510fe9"
+    },
+    "study/85s/sentence/9bbbe2e2ed7fdf15a279@9bbbe2e2ed7fdf15a2790290d282e6d3c042d74d16ed7ea0509d19ffd0a9ebf7": {
+      "source": "guidelines/PubMed-35183361-Targownik-2022-AGA-CPU-PPI-deprescribing-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 4",
+      "firstSix": "BEST PRACTICE ADVICE 5 Patients with",
+      "sha256": "f1909cb746d19ffa0301a6502f7f0f4c288d514224126e4619103c1faa261d8a",
+      "also": [
+        {
+          "source": "guidelines/AGA-2022-Targownik-CPU-PPI-deprescribing-fulltext.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Clearly individuals with hypersecretory states such",
+          "sha256": "3fc27ebe2a1c176021e8f8c1e64026c53e5bd56b89f6e9ecc5bab7c6f1b3eade"
+        }
+      ]
+    },
+    "study/85s/sentence/de36987706c5b22d1fab@de36987706c5b22d1fab8602aafc08967a2a4f9f84dae839c7e25e3de3ba6d78": {
+      "source": "Harrison 22e",
+      "locator": "p. 2531",
+      "firstSix": "In those without CV risk factors",
+      "sha256": "91eef9f0431b9ba1015147eda134b686d77548b08b5396de0ca40bb724c11cc4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2530",
+          "firstSix": "After continued analysis of available data",
+          "sha256": "040662e10b21b5247ead76c6728573d05963650a6432958c056878264ede5765"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2530",
+          "firstSix": "For example concomitant use of warfarin",
+          "sha256": "0bc030fc211da985507ac89a4ae0e0d43c296f7f6caf6f601c2d9e8945253bae"
+        }
+      ]
+    },
+    "study/85s/sentence/0dc4278afa2b6ee24d22@0dc4278afa2b6ee24d2278230abae2b1a10a1d8793d589f50e4fbbe49066677f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1317",
+      "firstSix": "Moreover coupled with videofluoroscopic swallowing studies",
+      "sha256": "f71385b314405937682a2613ae9fc1f0496bda6db274d0b4b496f46cbdb498b6"
+    },
+    "study/85s/sentence/f24a765f938e93d5dedf@f24a765f938e93d5dedf124df0de518c9bcf31f4d208e230ae71149689ed8e2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1319",
+      "firstSix": "Long-Term Maintenance Therapy GERD is a",
+      "sha256": "75fb3e6d0cefc6421c546dec2dd2a19606a16915ee1c02fa0cb6f4a1f81d0080"
+    },
+    "study/85s/sentence/20c43f9614dade2d5694@20c43f9614dade2d569460290657736e4216278cf41298600600bec7ac097d6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1334",
+      "firstSix": "If given for primary prevention ie",
+      "sha256": "6629145f8327c91281423c535f2c116683a98da498d3a0ede20e1a84cd93d060"
+    },
+    "study/85s/sentence/86cdfa3215360d19f964@86cdfa3215360d19f96490270e2b72ebb07cfc7e161404d433c49c012968d9b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "AAG is more common in women",
+      "sha256": "66047836a6ca46dc0bc017f46469bd073c755519d9c1db4877d84453ee756955"
+    },
+    "study/85s/sentence/3e6b918c8e122ca7e180@3e6b918c8e122ca7e1805c34ab21baccffea34433a4b4c92181784dff71be838": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed meta-analyses have demonstrated that PPI",
+      "sha256": "ed1f8007de3e4efbaa5794c56b22a0200d21800363e2b76f74a357b9bf327abe"
+    },
+    "study/85s/sentence/6850c5b376ee415e005c@6850c5b376ee415e005cb22646811f34c7863d912c302a0a7c7b1eb8c3bf1e38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1325",
+      "firstSix": "Treatment of H pylori infection heals",
+      "sha256": "f82a4ea22578d8939ba6de3f2c45112d45faedb50a200468f0b2bb0b82a701dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1325",
+          "firstSix": "Moreover the eradication of H pylori",
+          "sha256": "622be5060272903d6c3336bb550d896a2959919f534219ff0fb1bd2882858bf3"
+        }
+      ]
+    },
+    "study/85s/sentence/2f8ac0efd768b09a3f37@2f8ac0efd768b09a3f376aa63fbb280835d5c34c201e4bd46191d054e43e5a3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2533",
+      "firstSix": "Ulcers that recur after partial gastric",
+      "sha256": "91734f68c139a814ae99ff5db1f6639e71bf16a925784e96d96f4aa0379705a7"
+    },
+    "study/85s/sentence/2dd80cd6d07749bfebd7@2dd80cd6d07749bfebd72199a9de809351dbdf4718b206e80958b5487569128e": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Patients should also avoid bismuth and",
+      "sha256": "61449466224413b252abf3703f99b0261e421aa6bec130b0d8204635b774d062"
+    },
     "study/100s/row/13a95501387d271463c4@41f8d4e1d58b593d329e686f08029c6ff451d4b0aba0f1747063aefee90b44c8": {
       "source": "guidelines/PMC12344504-ACR-VF-2021-GCA-Takayasu-guideline-Maz-ArthritisCareRes-fulltext.xml",
       "locator": "section: Results",
@@ -617244,8 +619357,8 @@
       "change": "ace3b470b514fad9462fdb99926ddc2755cd9d31b1d47ab39f7951fb88885e16"
     },
     "question/mcq-53d555f41fa25adae7ebf24b": {
-      "issue": "explanation-contrast",
-      "change": "6f6e34ce51e1fa4ee4932745dd1dbc57591d51434702b5d5c46ec6a3839ac7b6"
+      "issue": "t15-2712/s85/mcq-53d555f41fa25adae7ebf24b",
+      "change": "cf57cd8535362e1f45ed6cfe1f91ad45a6b5df4083092bb80e0578a0e8b79d3e"
     },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
       "issue": "explanation-contrast",
@@ -628216,8 +630329,8 @@
       "change": "d3401038ebd579e7ce908a6526b9c46b864774435ab67a3ca9a5bc2d5302fdf6"
     },
     "question/mcq-b9c4a66523aee26652ec01e3": {
-      "issue": "explanation-contrast",
-      "change": "62119a14f46a506c3454d2ddec458b5da71faa55d6d1904f47e0b80004623b13"
+      "issue": "t15-2712/s85/mcq-b9c4a66523aee26652ec01e3",
+      "change": "4df8f010ecefc43be535a5bc3d4b95b7e76c9c28b2e8210f472bc00e7aa8f435"
     },
     "question/mcq-b9c95db0546d3c758bd5af5b": {
       "issue": "lane-A/over-coverage-infections",
@@ -642016,8 +644129,8 @@
       "change": "e5dc7adc9cd814103a98be4348a3b00cf2cf99234a37f682e58baf1cd2ff683d"
     },
     "study/85s": {
-      "issue": "lost-facts-2612/85s",
-      "change": "0f0f1b73389275f0cbc835900523deb22842fd29d31f0ce127e2636b171f8350"
+      "issue": "t15-2712/s85/85s",
+      "change": "e2b2ab66447d758cdd773c99a018652be63785c2a57ef1520217b1bafb35fab7"
     },
     "study/86s": {
       "issue": "revision-2612/r9/86s",

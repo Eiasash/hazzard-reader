@@ -212119,7 +212119,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Amlodipine is a calcium channel blocker that can reduce lower esophageal sphincter pressure. Reflux may persist despite acid suppression.**\n\n**A. IBUPROFEN.** Ibuprofen can injure the mucosa directly. This is different from weakening the sphincter.\n**B. PREDNISONE.** Prednisone adds gastrointestinal risk when combined with anti-inflammatory drugs. That does not identify it as a sphincter relaxant.\n**C. ASPIRIN.** Aspirin can damage the stomach and duodenum. Mucosal injury is a separate mechanism.\n**D. AMLODIPINE.** Reduced sphincter tone allows gastric contents to reflux into the esophagus despite continued acid suppression.\n\nTrap: Aspirin and ibuprofen deserve attention in someone with persistent symptoms. First decide whether the question concerns direct injury or the barrier to reflux.\n\nReference · Hazzard 8e, pp. 1316, 1318, 1326, 1329, Tables 85-1 and 85-2.",
+    "explanation": "**Amlodipine is a calcium channel blocker that can reduce lower esophageal sphincter pressure. Reflux may persist despite acid suppression.**\n\n**A. IBUPROFEN.** Ibuprofen can injure the mucosa directly. This is different from weakening the sphincter.\n**B. PREDNISONE.** Prednisone can injure the lining of the esophagus, and beside an anti-inflammatory drug it adds to the risk of an ulcer. It does not weaken the sphincter.\n**C. ASPIRIN.** Aspirin can damage the stomach and duodenum. Mucosal injury is a separate mechanism.\n**D. AMLODIPINE.** A weak sphincter lets the stomach contents up, and a proton pump inhibitor cannot tighten it. So ask whether another drug can treat her blood pressure.\n\nTrap: Aspirin and ibuprofen deserve attention in someone with persistent symptoms. First decide whether the question concerns direct injury or the barrier to reflux.\n\nReference · Hazzard 8e, pp. 1316, 1318, 1326, 1329, Tables 85-1 and 85-2.",
     "ref": "Hazzard 8e · p. 1316 · Table 85-2",
     "images": [],
     "topic": 57,
@@ -212144,7 +212144,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PREDNISONE.** Prednisone adds gastrointestinal risk when combined with anti-inflammatory drugs. That does not identify it as a sphincter relaxant."
+          "body": ". PREDNISONE.** Prednisone can injure the lining of the esophagus, and beside an anti-inflammatory drug it adds to the risk of an ulcer. It does not weaken the sphincter."
         }
       ],
       [
@@ -212158,7 +212158,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". AMLODIPINE.** Reduced sphincter tone allows gastric contents to reflux into the esophagus despite continued acid suppression."
+          "body": ". AMLODIPINE.** A weak sphincter lets the stomach contents up, and a proton pump inhibitor cannot tighten it. So ask whether another drug can treat her blood pressure."
         }
       ]
     ],
@@ -505028,7 +505028,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Use high-dose intravenous pantoprazole for 72 hours after clipping because the ulcer was actively bleeding at endoscopy.**\n\n**A. High-dose pantoprazole is indicated.** A bolus followed by infusion for 72 hours provides intensive acid suppression. Successful clipping of an actively bleeding artery is the indication for this course.\n**B. Continuous octreotide is warranted.** Octreotide is appropriate when a variceal source is suspected, but endoscopy located active bleeding in a duodenal ulcer.\n**C. He needs nonselective beta blockade.** Reducing portal pressure could help chronic bleeding from portal hypertensive gastropathy, whereas the demonstrated source is an arterial ulcer bleed.\n**D. He requires another endoscopy now.** A new clinical hemorrhage would justify repeat intervention, but stable findings after successful hemostasis argue against routine retreatment.\n\nTrap: Before starting octreotide, check what actually bled because the small varices were incidental to the spurting duodenal ulcer.\n\nReference · Hazzard 8e, ch. 85, pp. 1331 and 1333–1334, Figure 85-19. Laine et al., American Journal of Gastroenterology 2021, Upper gastrointestinal and ulcer bleeding, posthemostatic treatment.",
+    "explanation": "**Use high-dose intravenous pantoprazole for 72 hours after clipping because the ulcer was actively bleeding at endoscopy.**\n\n**A. High-dose pantoprazole is indicated.** A bolus followed by infusion for 72 hours provides intensive acid suppression. Successful clipping of an actively bleeding artery is the indication for this course.\n**B. Continuous octreotide is warranted.** Octreotide is appropriate when a variceal source is suspected, but endoscopy located active bleeding in a duodenal ulcer.\n**C. He needs nonselective beta blockade.** A beta-blocker prevents a first bleed from varices, and he may need one later. It does not protect the artery in the ulcer that bled today.\n**D. He requires another endoscopy now.** A new clinical hemorrhage would justify repeat intervention, but stable findings after successful hemostasis argue against routine retreatment.\n\nTrap: Before starting octreotide, check what actually bled because the small varices were incidental to the spurting duodenal ulcer.\n\nReference · Hazzard 8e, ch. 85, pp. 1331 and 1333–1334, Figure 85-19. Laine et al., American Journal of Gastroenterology 2021, Upper gastrointestinal and ulcer bleeding, posthemostatic treatment.",
     "ref": "Hazzard 8e, ch. 85, pp. 1331 and 1333–1334, Figure 85-19. Laine et al., American Journal of Gastroenterology 2021, Upper gastrointestinal and ulcer bleeding, posthemostatic treatment",
     "images": [],
     "topic": 57,
@@ -505063,7 +505063,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". He needs nonselective beta blockade.** Reducing portal pressure could help chronic bleeding from portal hypertensive gastropathy, whereas the demonstrated source is an arterial ulcer bleed."
+          "body": ". He needs nonselective beta blockade.** A beta-blocker prevents a first bleed from varices, and he may need one later. It does not protect the artery in the ulcer that bled today."
         }
       ],
       [
