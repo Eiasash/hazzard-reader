@@ -777,6 +777,8 @@ Without a documented stroke, focal signs without other cause, such as hemiparesi
 
 Memory trouble, if present, is typically in learning or retrieval. In Alzheimer disease it is in storage.
 
+**The [Fazekas score](?chapter=articles#law-card-ima-article-vascog-2-wso-2025)** grades white matter lesions on MRI from 0 to 3: 0 to 1 is generally normal in aging, 2 can be normal over age 70, and 3 carries a risk of cognitive and physical decline.
+
 **At least one of these, on MRI (preferred) or CT**
 
 | The scan shows | What is enough |
@@ -826,7 +828,7 @@ The subtype is ischemic, hemorrhagic or mixed hemorrhagic-ischemic.
 
 The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the World Stroke Organization. They advise against novel imaging, blood or retinal markers for the vascular part.
 
-<p class="section-sources">Sources: Revised diagnostic criteria for vascular cognitive impairment and dementia, the VasCog-2-WSO criteria, <em>JAMA Neurology</em>, 2025, pp. 1103–1109; Hazzard p. 984</p>
+<p class="section-sources">Sources: Revised diagnostic criteria for vascular cognitive impairment and dementia, the VasCog-2-WSO criteria, <em>JAMA Neurology</em>, 2025, pp. 1103–1109; Hazzard p. 984; Italian consensus on MRI in dementia, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6">Asked 2x · 2026</a></p>
 
 ## Book quirks

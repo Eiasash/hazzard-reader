@@ -44,6 +44,7 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 - **Visual hallucinations** come early and are well formed, such as people or animals. About two thirds of patients have such hallucinations or misperceptions. A dementia that begins with taking someone close for an impostor is highly likely DLB.
 - **Acting out dreams** (REM sleep behavior disorder, RBD) occurs in **85%** of cases. It is uncommon in dementias without α-synuclein, such as Alzheimer disease.
 - Spontaneous **parkinsonism** eventually occurs in **up to 70%** by the book, **over 85%** by the 2017 consensus. Drug-induced stiffness does not count.
+- **Onset:** mean age 75 (range 50 to 80), slightly more often in men.
 - **Decline:** the MMSE commonly drops **4 to 5 points** a year, against 3 in Alzheimer disease. Mean survival is **10 years** in autopsy-confirmed cases. In some, death came within 1 to 2 years.
 
 **What counts**
@@ -244,6 +245,7 @@ Causes include tumors (mostly metastases), infection and these:
 - **A cortical hemorrhage:** cerebral amyloid angiopathy. Hypertension usually bleeds deep.
 - **Alzheimer disease:** epilepsy in 10% to 22%, more than in other dementias. It can start in mild disease, with faster decline. In a seizure he may be awake but unresponsive.
 - **Unexplained delirium:** nonconvulsive status or repeated seizures. Obtain an EEG.
+- **Brain metastases** come most often from lung, breast, kidney or colorectal cancer, or from melanoma.
 
 Choose a drug with few interactions, not phenytoin, phenobarbital, carbamazepine or valproic acid:
 

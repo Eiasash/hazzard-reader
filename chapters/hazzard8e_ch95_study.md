@@ -507,7 +507,7 @@ PET-CT stages lymphomas that take up its tracer, and CT the others. If PET shows
 
 ### Fitness before treatment
 
-Do a **comprehensive geriatric assessment**, because performance status alone may misjudge many older patients. In one study of large B-cell lymphoma, frail patients gained nothing from treatment meant to cure.
+Do a **comprehensive geriatric assessment**, because performance status alone may misjudge many older patients. In one study of large B-cell lymphoma, frail patients gained nothing from treatment meant to cure. Overall survival was 84% in fit and 47% in nonfit patients.
 
 **The performance status (ECOG), from 0 to 5**
 
@@ -575,6 +575,8 @@ Other lymphomas have their own score:
 
 - **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
 - **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, low hemoglobin and albumin, many white cells, few lymphocytes
+
+  Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
 
 In the book, chimeric antigen receptor (CAR) T cells come after two or more lines of treatment. Today they are also given when first treatment fails or relapse comes within 12 months<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
 

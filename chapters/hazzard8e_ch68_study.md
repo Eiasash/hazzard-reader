@@ -230,6 +230,8 @@ In Israel, opioids for noncancer pain require a monitoring program that reviews 
 
 Chronic pain affects 25% to 75% of older adults, and more in residential care. It goes with falls, disability and cognitive decline. Poor sleep, low mood, fear of moving, loneliness and poverty all make it worse.
 
+Of older patients with chronic pain, 60% to 70% have it at more than one site, and more than 60% have more than one type of pain.
+
 <p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1057</a>; <a href="?chapter=68#book-table-68-1">Table 68-1</a>; <a href="?chapter=68#book-figure-68-1">Figure 68-1</a>.</p>
 
 ## Book quirks

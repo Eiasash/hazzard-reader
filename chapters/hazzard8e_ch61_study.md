@@ -24,6 +24,8 @@ Let him tap finger and thumb: the taps get smaller or slower. At rest his hand s
 | **Autonomic failure** | Mild to moderate | Severe, and no drug explains it: multiple system atrophy |
 | **Dementia** | More than 1 year after the motor signs | Before them or within 1 year: dementia with Lewy bodies |
 
+**When does "little benefit" count against PD?** Only after at least 600 mg of levodopa a day, and only if the parkinsonism is at least moderate.
+
 **Exam:** the UK Brain Bank criteria count **postural instability** for PD, beside bradykinesia. The Gelb criteria play it down, because atypical parkinsonism has it too, and make the **one-sided start** the key sign.
 
 **MDS criteria (2015):** PD is clinically established with bradykinesia and rest tremor or rigidity, no absolute exclusion, no red flag, and at least **2 of 4 supportive criteria**: a clear response to levodopa, dyskinesia from levodopa, rest tremor of a limb, and lost smell or a denervated heart on a MIBG scan.
@@ -164,6 +166,12 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 A few patients keep raising their levodopa beyond what they need to move, and finish their tablets too soon. This is **dopamine dysregulation**, an addiction to the drug.
 
 **If he is still slow on six or more doses a day**, his stomach may be emptying too slowly. A pump that gives levodopa into the intestine or under the skin keeps the level steady, so he has less "off" time without more dyskinesia. The other way is deep brain stimulation.
+
+**Consider advanced therapy** (a pump or deep brain stimulation) when one of these is true, the 5-2-1 rule:
+
+- 5 or more doses of levodopa a day
+- 2 hours or more "off" a day
+- 1 hour or more of troublesome dyskinesia a day
 
 **Exam:** for disabling peak-dose dyskinesia with good movement, the pump was the answer. A smaller dose and amantadine were not among the choices.
 

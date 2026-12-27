@@ -201,13 +201,19 @@ Survey high-risk hepatitis B carriers even without cirrhosis, but not patients w
 
 **Age alone does not preclude HCC therapy.** Resection, transplantation, radiofrequency ablation (RFA), transarterial chemoembolization (TACE), yttrium-90 radioembolization, and systemic therapy appear to carry morbidity and mortality similar to those in younger patients. Carefully balance tumor control against liver failure in well-selected older adults.
 
+**First-line therapy of advanced HCC** (Child-Pugh A, ECOG 0 or 1):
+
+- Atezolizumab with bevacizumab, or durvalumab with tremelimumab.
+- **High risk of gastrointestinal or esophageal bleeding:** durvalumab with tremelimumab.
+- **Immunotherapy contraindicated** (autoimmune disorder, previous liver transplant): sorafenib or lenvatinib.
+
 ### Cholangiocarcinoma and gallbladder cancer
 
 Cholangiocarcinoma arises de novo or in PSC, presenting on surveillance or with cholangitis and biliary obstruction. Tumors are **hypocellular and encased in desmoid scar**, making diagnosis difficult, and only a minority respond to curative Whipple surgery or to transplantation after radio- and chemotherapy.
 
 Gallbladder cancer occurs mainly in older adults, presents late, and carries a poor prognosis, especially with distant spread. Roughly **80%** of patients have a history of cholelithiasis, and chronic gallstone inflammation is thought to induce metaplasia. Prophylactic cholecystectomy is controversial but may benefit patients with porcelain gallbladder, polyps 1 cm or larger, or a congenital pancreatobiliary duct junction defect.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a></p>
+<p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a>; Harrison 22e, p. 664; Harrison 22e, p. 665</p>
 
 ## Biliary disease
 
@@ -341,7 +347,9 @@ Roughly 85% experience postprandial epigastric pain, while amylase and lipase of
 
 Manage the classic triad of **pain, malabsorption, and diabetes** with pancreatic enzyme replacement, glycemic control, and analgesics. Puestow decompression treats dilated ducts.
 
-<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a>; Harrison 22e, p. 2745</p>
+**Dose of pancreatic enzymes:** start with at least 50&nbsp;000 units of lipase with a meal and 25&nbsp;000 with a snack. Spread them over the whole meal.
+
+<p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a>; Harrison 22e, p. 2745; UK guideline on pancreatic exocrine insufficiency, 2021</p>
 
 ## Pancreatic cancer and pancreatic cysts
 
