@@ -591319,7 +591319,7 @@
     "id": "mcq-8e209a121eb90b127a3a3025",
     "sourceIndex": 12312,
     "kind": "practice",
-    "q": "An 80-year-old woman had sacral neuromodulation after urgency incontinence persisted on solifenacin plus mirabegron. Three months later she uses one pad daily instead of four, has occasional urgency, empties well and is constipated. What should be done with her medication?",
+    "q": "An 80-year-old woman had sacral neuromodulation after urgency incontinence persisted on solifenacin plus mirabegron. Three months later she is dry, has no urgency and empties well, but she is constipated. What should be done with her medication?",
     "o": [
       "Keep solifenacin, stop mirabegron",
       "Stop solifenacin, keep mirabegron",
@@ -591331,7 +591331,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The procedure has worked: she needs one pad a day instead of four. Stop both oral bladder drugs, and start one again only if the benefit is lost.**\n\n**A. Keep solifenacin, stop mirabegron.** Stopping mirabegron alone leaves solifenacin, the drug that can cause her constipation. It would fit a rise in blood pressure on mirabegron in a patient whom the procedure had not helped.\n**B. Stop solifenacin, keep mirabegron.** Solifenacin should stop, but after a good response mirabegron is likely to add no benefit either. Mirabegron would be started again if the benefit of the stimulation were lost.\n**C. Stop both bladder drugs.** After a good response the tablets likely add no benefit, only cost and a risk of side effects. Her constipation is one more reason to stop.\n**D. Continue both bladder drugs.** Two drugs together would fit a patient whom one drug has not helped enough. The procedure has already helped her, and she is constipated.\n\nTrap: It is tempting to keep mirabegron for the occasional urgency that is left. Oral drugs are stopped after a procedure that worked, and one can be started again if the benefit is lost.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714. AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34.",
+    "explanation": "**The procedure has worked: she is dry and has no urgency. Stop both oral bladder drugs, and start one again only if the benefit is lost.**\n\n**A. Keep solifenacin, stop mirabegron.** Stopping mirabegron alone leaves solifenacin, the drug that can cause her constipation. It would fit a rise in blood pressure on mirabegron in a patient whom the procedure had not helped.\n**B. Stop solifenacin, keep mirabegron.** Solifenacin should stop, but after a good response mirabegron is likely to add no benefit either. Mirabegron would be started again if the benefit of the stimulation were lost.\n**C. Stop both bladder drugs.** After a good response the tablets likely add no benefit, only cost and a risk of side effects. Her constipation is one more reason to stop.\n**D. Continue both bladder drugs.** Two drugs together would fit a patient whom one drug has not helped enough. The procedure has already helped her, and she is constipated.\n\nTrap: It is tempting to stop only solifenacin, because of the constipation. Oral drugs are stopped after a procedure that worked, and one can be started again if the benefit is lost.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714. AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34.",
     "ref": "AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34 and Hazzard 8e, Ch. 47, pp. 713, 714",
     "images": [],
     "topic": 11,
@@ -591343,9 +591343,9 @@
       "source": "AUA/SUFU idiopathic overactive bladder guideline 2024",
       "locator": "AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34 and Hazzard 8e, Ch. 47, pp. 713, 714",
       "outcome": "VERIFIED",
-      "release": "topic-47",
+      "release": "topic-47b",
       "route": "t1-2612",
-      "changedAt": "2026-12-26T21:30:00+00:00"
+      "changedAt": "2026-12-26T22:12:00+00:00"
     },
     "optionRationales": [
       [
@@ -591379,7 +591379,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The procedure has worked: she needs one pad a day instead of four. Stop both oral bladder drugs, and start one again only if the benefit is lost.**\n"
+        "text": "**The procedure has worked: she is dry and has no urgency. Stop both oral bladder drugs, and start one again only if the benefit is lost.**\n"
       },
       {
         "options": [
@@ -591402,7 +591402,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to keep mirabegron for the occasional urgency that is left. Oral drugs are stopped after a procedure that worked, and one can be started again if the benefit is lost.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714. AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34."
+        "text": "\nTrap: It is tempting to stop only solifenacin, because of the constipation. Oral drugs are stopped after a procedure that worked, and one can be started again if the benefit is lost.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714. AUA/SUFU idiopathic overactive bladder guideline 2024, Statement 28, PDF pp. 28 and 34."
       }
     ],
     "content_changed": true
