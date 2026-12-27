@@ -51274,12 +51274,6 @@
       "firstSix": "When low muscle mass is not",
       "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0"
     },
-    "question/mcq-26395cd7bc1ac5981b1b7da5/option/0@09a635f767c0b453a62917080b1c636747220c930d11ba271459db1e5352f704": {
-      "source": "Hazzard 8e",
-      "locator": "p. 729",
-      "firstSix": "The concept of sarcopenia has evolved",
-      "sha256": "35a8e439777fdb119baa626e4468830264c74896817f0383574f1d9d398ef6ca"
-    },
     "question/mcq-26395cd7bc1ac5981b1b7da5/option/1@4345367bac8fdc1e96a78f648fff9dcc03893ab18a00d8b79e3cfa69997c82ed": {
       "firstSix": "Cachexia is a term used to",
       "locator": "p. 736",
@@ -51303,12 +51297,6 @@
       "locator": "p. 619",
       "firstSix": "In particular the phenotype of frailty",
       "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
-    "question/mcq-26395cd7bc1ac5981b1b7da5/trap@c4f94532bf401f81b19934c2e451bdc7f76ab0938b22788ccbc867ec571f0f2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
-      "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087"
     },
     "question/mcq-264a1c8fb49bc98c4c0a2673/opening@320932dcef5e50175b8a06ff7d2e6e0f2bffcbe42d41232e4501a1765a9993ad": {
       "source": "Hazzard 8e",
@@ -62986,18 +62974,6 @@
       "firstSix": "Physical Exercise There is compelling evidence",
       "sha256": "c37778fa7741d39347ea641006b6fe4359896bb2de87853018851474920b9486"
     },
-    "question/mcq-31782ec7576d24363ccf2c35/option/0@85641a2999d587ecb93254e0f5c98864e6100c9e5899227541c0c07e91f393e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Protein intake is key to muscle",
-      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
-    },
-    "question/mcq-31782ec7576d24363ccf2c35/option/0@86d3352cd041200c30d556a177774ee5d85815b27258f2c2aeb797e1487ed196": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Protein intake is key to muscle",
-      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
-    },
     "question/mcq-31782ec7576d24363ccf2c35/option/1@b6d4867ab561fc2cf69b5f43ff78ecadc4549e38f864c7b1af789879b64fdf57": {
       "source": "Hazzard 8e",
       "locator": "p. 737",
@@ -63009,12 +62985,6 @@
       "locator": "p. 738",
       "firstSix": "200 300 ng/dL but physical function",
       "sha256": "f291c56921ceb3faf99535698c837e912dbfe68c259a651533b1825dc76d5e95"
-    },
-    "question/mcq-31782ec7576d24363ccf2c35/option/2@06e3299295b4d2d1508b3c0751501093bb6a9961c85beba504cdb3004856f37d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Ideally exercises should be started under",
-      "sha256": "860a394228b7cd248fde3f0905460cd323ae78dabce855bd69cf8dcb97f861c4"
     },
     "question/mcq-31782ec7576d24363ccf2c35/option/2@315038566a02a6b8995fc7e3e50e34715ca37f94ed83553086246a9142d2e23e": {
       "source": "Hazzard 8e",
@@ -64569,12 +64539,6 @@
       "locator": "p. 450",
       "firstSix": "Additional diet modifications include a pureed",
       "sha256": "f37a3bebbb23a4111856a4237b9d7b8210a6bef28df66175f2d69a4e2f51e7c9"
-    },
-    "question/mcq-326dd550869c47d2370c147d/option/3@d009b19ae8ee09d27ae2bc1776d2f07a6941e1b62e4716bb28209b5c88e4ff23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
-      "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
     },
     "question/mcq-326dd550869c47d2370c147d/trap@1a22109b8390c3b6c5c1e487b123095a121d170cf305ece15c862b9235a49a30": {
       "source": "Hazzard 8e",
@@ -82757,12 +82721,6 @@
       "locator": "p. 735",
       "firstSix": "Finding a very low muscle mass",
       "sha256": "bdd49c183277a405b68a651dcc63981289e7e1d6a0e9f9f4e272640a1e399100"
-    },
-    "question/mcq-437446d00c520969f2909fc0/option/1@34c62371fa0989a43b7dd62305b34d27b64af5ea7c2ebfea20c666a2a4fe34f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "However the differential diagnosis is wide",
-      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
     },
     "question/mcq-437446d00c520969f2909fc0/option/1@502082446d67e13f10a38d12d37d52ba3584d29a06e1ce4fad200d7ef2293f53": {
       "source": "Hazzard 8e",
@@ -108176,41 +108134,11 @@
       "firstSix": "Intravenous iron preparations Table 102-4 are",
       "sha256": "cc61e34172c526ce1305026023872eab8e3a59f62f9b29733d0adc8c2b2249e3"
     },
-    "question/mcq-59f85952926fe582c920abfa/opening@00db965a5081a19fa1fbc8146097e47fb3deb475b46744c614d212752bd0e488": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
-      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
-    },
     "question/mcq-59f85952926fe582c920abfa/opening@0a77831fd6a0a9e278e1c7f48e16bfe5442868ad8738f249916edcd3ee05f33b": {
       "source": "Hazzard 8e",
       "locator": "p. 734",
       "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
       "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
-    },
-    "question/mcq-59f85952926fe582c920abfa/option/0@1c8cf1fb7a5a9397164e9ba5690361271978c774a566b8c8d59327592ea8e78c": {
-      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
-      "locator": "p. 734",
-      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-59f85952926fe582c920abfa/option/1@9e48ac2cb1a69ef0a7cc0f7ba518db3c00d1643d73ca20157dc379989e542a44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
-      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
-    },
-    "question/mcq-59f85952926fe582c920abfa/option/2@29b3ffc1b5fcd84fe3629a4e4ab0ac4f3aa761b71e2f7f930d74ba3aff027def": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
-      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
-    },
-    "question/mcq-59f85952926fe582c920abfa/option/2@e20cfe5e32899832c11ae41551a59d1cd08bd1ec1fe14c12f3ead9f0d5e7b7f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "Also the diagnosis of sarcopenia may",
-      "sha256": "724f73a0dfa50d76a570540a089051bb2364eb64bfbf3744e8422b0aafce728e"
     },
     "question/mcq-59f85952926fe582c920abfa/option/3@babb27717cd943fbb8d295fa2be23915761ffaadbbac18d21fd5075fa9bcf21e": {
       "firstSix": "It has the advantage that bone",
@@ -108223,18 +108151,6 @@
       "locator": "p. 734",
       "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-59f85952926fe582c920abfa/trap@41418138558998ad5b42056b67a35a5a33aa58b01e66ca3644f51af8af6e646a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
-      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
-    },
-    "question/mcq-59f85952926fe582c920abfa/trap@45dde482fbd701fc8cdb2037d64706b6c91c1572665d70b50c509786104e81ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
-      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
     },
     "question/mcq-5a042a0d1e27f25f30fa9fba/opening@8b902a15f82e0d212770ba26e7d159d917b02e6ec644eb3142c92a387aba5438": {
       "firstSix": "Patients must have adequate cognitive ability",
@@ -115379,18 +115295,6 @@
       "locator": "p. 1874",
       "firstSix": "Marked QT prolongation sometimes with deep",
       "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-603718e526c636243fd20352/opening@a5b34b1976235b04ee9dcc3ec88ac961804f48cbfd3ed5ddb7fe043331c3f42a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 734",
-      "firstSix": "As mentioned above cellular changes include",
-      "sha256": "2715f974b81f0067795412e8118ddb11310dde46b6178fbc77736e718990188b"
-    },
-    "question/mcq-603718e526c636243fd20352/opening@d59688411963dd90b503e2047a76b87e4dfd16156c7d67f115529f0ea54eb813": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Power training recommendations",
-      "firstSix": "Aging-associated physiological changes such as the",
-      "sha256": "716da9b30df4508c07272c5a445ffd9e2f8d4f29804c410e535d3db96d4f4640"
     },
     "question/mcq-603718e526c636243fd20352/option/0@8340eea737af20c30d532cb0fa5ad75161a30a596265f61c228fe403abf7e5e7": {
       "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
@@ -135958,12 +135862,6 @@
       "sha256": "9def9e5d0a13d3da68ced860db973ff0b73db4a8a18626b531d754eeb8a0f86d"
     },
     "question/mcq-72a136f4a9ba1ace859fd966/option/3@17333ec1b3c4e0a9906c33a322eca6795896d9acaa670f53348fdb99062d335e": {
-      "source": "guidelines/PMC9810134-2022-exercise-bone-metastases-fulltext.xml",
-      "locator": "section: Recommendation 5",
-      "firstSix": "Exercise prescription for resistance exercises that",
-      "sha256": "6e2195caefbcfc67a48f8647913888990b6e6abec37551ffc0475cd65392aa1b"
-    },
-    "question/mcq-72a136f4a9ba1ace859fd966/option/3@ec62730904feefdc7d3dfbe6a365057f641461e4f44b7cd5541782a6135fc46f": {
       "source": "guidelines/PMC9810134-2022-exercise-bone-metastases-fulltext.xml",
       "locator": "section: Recommendation 5",
       "firstSix": "Exercise prescription for resistance exercises that",
@@ -229025,12 +228923,6 @@
       "firstSix": "The minimum clinically significant difference for",
       "sha256": "8d98c08f415b5633c73afa9601bd26ab4d889f71fd0da168f83ca782d574e860"
     },
-    "question/mcq-c872a9469bcbda95553925f2/option/2@880b927319419f062c62817b7e81d0b7ddb5d571c13694e4b2c20675314f2094": {
-      "source": "Hazzard 8e",
-      "locator": "p. 738",
-      "firstSix": "Improvements gait speed over 0.1 m/s",
-      "sha256": "a6964049bc636e536f392cdc8ebe1cf8ed07513d84627494c0d5a48dfa76affe"
-    },
     "question/mcq-c872a9469bcbda95553925f2/option/3@2bc3aa53f55ab175eb929945377bd108847ae95b011f66678a73c39dfd44c167": {
       "source": "Hazzard 8e",
       "locator": "p. 738",
@@ -263652,12 +263544,6 @@
       "firstSix": "For other factors like lack of",
       "sha256": "607790403c6a36273c5440850451378a162f822f6bf06f9aefe43e943b9f110c"
     },
-    "question/mcq-e8a56f26a86525647deb9581/opening@d7bcf7948548c157247c11e74b9eb3ef17802acef451d58bac5398bcd579b5f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Resistance exercise uses weights or elastic",
-      "sha256": "d289b10c990d0e3a095ac2fb9e32847dddfe215bc5a6385e360d89b89aff8468"
-    },
     "question/mcq-e8a56f26a86525647deb9581/option/0@89e7e89d2da7c3f1bf03bd63ac8bf46780f07e6ac27b47e91f7016dae70e73a4": {
       "source": "Hazzard 8e",
       "locator": "p. 737",
@@ -263676,18 +263562,6 @@
       "firstSix": "Resistance exercise uses weights or elastic",
       "sha256": "d289b10c990d0e3a095ac2fb9e32847dddfe215bc5a6385e360d89b89aff8468"
     },
-    "question/mcq-e8a56f26a86525647deb9581/option/2@ddc85a3a48c5c6757095429fe7bc8f1768f6de4fc28cc696ad03cecae53248f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Including resistance exercise is key to",
-      "sha256": "3629ae319a1299d0a4e4ffe91380e0344fce299c4fb58b186c43782d2d9500c4"
-    },
-    "question/mcq-e8a56f26a86525647deb9581/option/2@f4236431224bacad99f3e7b253cfce063e5e8447e807a34e6d871c35fc7de3d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Many trials have shown that resistance",
-      "sha256": "cc34ed3dbd1afc8bfacc0435f9de16634bf8c652fa8880e7fae621d143e26cbf"
-    },
     "question/mcq-e8a56f26a86525647deb9581/option/3@6b89d8a1bc3c03be21ea3d186e0086cb782f782c1b510a52359e5244becca3b0": {
       "source": "Hazzard 8e",
       "locator": "p. 737",
@@ -263699,18 +263573,6 @@
       "locator": "p. 737",
       "firstSix": "Nutrition The evidence about nutrition interventions",
       "sha256": "7258c1356f99c4d48f454c48cd877c3dfaaf2f58ad6f2f4d7db6a9592a11a9cc"
-    },
-    "question/mcq-e8a56f26a86525647deb9581/trap@896a13a8308979d8bde21a2f93746e74790ee7f076cd583264fc04be089923a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Including resistance exercise is key to",
-      "sha256": "3629ae319a1299d0a4e4ffe91380e0344fce299c4fb58b186c43782d2d9500c4"
-    },
-    "question/mcq-e8a56f26a86525647deb9581/trap@a27f88b26243e304619d233a51813dd0db9c4c899348983d7774591fbaad0c73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "However patients should be aware that",
-      "sha256": "c0f53e38588a6a916db6d28da3f27cbf77c7efe21cd46113b627ee587d2969ff"
     },
     "question/mcq-e8ac9bf93227257c4c09bb9e/opening@07fad662cac88f2e1d8bf3067acde8052b11e0100acb975d526c17680a7a0370": {
       "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
@@ -336809,24 +336671,6 @@
       "firstSix": "TARGET ASSESSMENT Genitourinary Rectal bleeding Vaginal",
       "sha256": "39737ef93ced886238e36305278005f76cad61169c2ba36aba0a61cd88b726e1"
     },
-    "study/49s/row/329cfb2c368355a5330d@59aba6f493e973f51e3702f43f02f2b998e4855af13ececa68c876b0bccbe3ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 415",
-      "firstSix": "In general older hospitalized patients who",
-      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
-    },
-    "study/49s/row/329cfb2c368355a5330d@68d341ba21efa6eb0a69709ace2bd594d72ef6df71af09a99d64cedb8244bdcd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Protein intake is key to muscle",
-      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
-    },
-    "study/49s/row/329cfb2c368355a5330d@df1f0e0cf74d3ef053ba15bf173828b405176e081808ccf41831bc9ff24e34a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "Daily protein requirements g/d may overestimate",
-      "sha256": "6902e60691b79cedc6342a1b656c83b46c26875dbccbd663e811458812e5720f"
-    },
     "study/49s/row/3901c4600fa0e9158355@628978a9c772f3d43b85dc74d67372ea9d58340d0e6a91e7484f3f47095bef37": {
       "source": "guidelines/PubMed-16696738-Perera-2006-meaningful-change-gait-speed-SPPB-abstract.txt",
       "locator": "section: CONCLUSION",
@@ -336862,18 +336706,6 @@
       "locator": "p. 737",
       "firstSix": "Pharmacologic Treatments At this time there",
       "sha256": "00831d644aed7e8be1e00db142b0f9cea54b44b7a8173403cf7416ed07ed8212"
-    },
-    "study/49s/row/575098df5420faf8d171@06dade3ed3ac0fb87f44e98e7f468741189ad159925597949587f1b7e310bc9b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "Minimal clinically important difference 9.8 points",
-      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
-    },
-    "study/49s/row/575098df5420faf8d171@1544fdb09d2710883f4ba55c0d0d596d03408efa0948e7e292abb9412cb561cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "Substantial meaningful change is 1.0 point",
-      "sha256": "cce0ee2eb9f394da3ec4c4b282b60a9edb89a078dab1414c09ab2fe4c77a3499"
     },
     "study/49s/row/5d8f96d792fbd6111caa@625a0a6c63612ae1d31112fb1bb9d743178d4aee4ea34e1132aab08325a05a87": {
       "source": "Hazzard 8e",
@@ -469865,12 +469697,6 @@
         }
       ]
     },
-    "study/49s/row/38d3196c5e17641045e0@38d3196c5e17641045e05ee442ea907cb7144d32c744a02d7777583d7e6a66a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 736",
-      "firstSix": "When both low muscle mass and",
-      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
-    },
     "study/49s/row/3f50a540d03432e164f5@002a55b7cafb67478955257abcf2522523389b73a62e6c7c4c774082777efb35": {
       "source": "Hazzard 8e",
       "locator": "p. 730",
@@ -470051,20 +469877,6 @@
       "firstSix": "Of course physical frailty can be",
       "sha256": "2422100e2eb43f2149e3c3dfad88337edd68de3a0380eb3ddc7ce886bedd8f7c"
     },
-    "study/49s/row/a661f582870c95f3561a@a661f582870c95f3561a051dbc89c42d409101ca5ae50ba84720ece9d63a2e78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "Injury/illness 1.2 1.4 g/kg",
-      "sha256": "e74fb6eeaf8b3a341656cbae5dbcfe43c45a9841de1083a481234aeaae09c974",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 425",
-          "firstSix": "Severe stress/sepsis 1.4 1.8 g/kg I",
-          "sha256": "e1f921c2fa262aabd1f41c799871461ff853d2969a1d78ac098a4b5a69b62b19"
-        }
-      ]
-    },
     "study/49s/row/abb25191017950d8a860@391d4de1cff2b3e2bf086df3e62a94dd107314a4fe03c4484c01890ebd0f358a": {
       "source": "Hazzard 8e",
       "locator": "p. 771",
@@ -470084,24 +469896,6 @@
           "sha256": "db3558ddf98aa311fb4679cefb38c272fef0658fb7690808dc4a3f42786469ff"
         }
       ]
-    },
-    "study/49s/row/bb19600ab57df5e03e21@0c3a019b285c792d33553a4cb9373e9c26f56bab43c7358a2c3336d1e19519f3": {
-      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
-      "locator": "section: Recommendation 5: Vitamin D",
-      "firstSix": "If a patient with sarcopenia presents",
-      "sha256": "6f1c3b238e5e66f094241169a2a468e799d93327d7e9156c6210804ce63a84d2"
-    },
-    "study/49s/row/bb19600ab57df5e03e21@41c9f0d0c543b3772dc5c1d1e717cb4a7678abfe880911bf5ba35ec7859f0ca2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "It may be useful in improving",
-      "sha256": "225f16cdf8899d75fe8040c346cd2e91aa7f4874a8ce6d0c67a835ce15728f11"
-    },
-    "study/49s/row/bb19600ab57df5e03e21@70531f7ed2bb515cf82f8e01d7a9b225603d5c90023a57b565b3334047e9ae4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Vitamin D has not been shown",
-      "sha256": "ffa7239df9a012e7a035324606363ce3e92cbf72aa39883bf6ca6ea42d3bf1b1"
     },
     "study/49s/row/c22963a4a4051ed36e4d@a6ff9ef1b165d9ed5b00b0a07d18247d56de08c421b315107615956a2eab1227": {
       "source": "Hazzard 8e",
@@ -470196,20 +469990,6 @@
       "locator": "p. 771",
       "firstSix": "The criteria are 1 difficulty lifting",
       "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
-    },
-    "study/49s/row/ea5ea4e8a2106b37d4d4@ea5ea4e8a2106b37d4d4a4f1c5424ddecc6e68bd7d469de9a3fcff7ce82fca2d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 737",
-      "firstSix": "Protein intake is key to muscle",
-      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 415",
-          "firstSix": "In general older hospitalized patients who",
-          "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
-        }
-      ]
     },
     "study/49s/row/f4aca1cc90930954b99a@655bacf4c1ce7286a5d23d51fe6c4d30762974f2e3304f4542872ad0e035470e": {
       "source": "Hazzard 8e",
@@ -589379,6 +589159,512 @@
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     },
+    "question/mcq-c872a9469bcbda95553925f2/option/2@ff7164231216066e0cd03c7dda9b12283994ce6ea80a139169ca1bdf85900005": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 743",
+          "firstSix": "Substantial meaningful change is 1.0 point",
+          "sha256": "cce0ee2eb9f394da3ec4c4b282b60a9edb89a078dab1414c09ab2fe4c77a3499"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 738",
+          "firstSix": "Improvements gait speed over 0.1 m/s",
+          "sha256": "a6964049bc636e536f392cdc8ebe1cf8ed07513d84627494c0d5a48dfa76affe"
+        }
+      ]
+    },
+    "study/49s/sentence/e3fbcf99335d0d085d92@e3fbcf99335d0d085d92d91991241d1598393a5bd6cf4ec4961000c5fa0228ac": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Practical algorithm: sarcopenia case-finding, diagnosis and severity",
+      "firstSix": "We advise use of grip strength",
+      "sha256": "c092b010a202059e06989747f0d98bcc3c11f9a81f60f6962a9c4e82ce6c8990",
+      "also": [
+        {
+          "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+          "locator": "section: Defining cut-off points for sarcopenia tests",
+          "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+          "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 736",
+          "firstSix": "The sit-to-stand test has also been",
+          "sha256": "abfc24f561033cce1375d7d6e9dd825bb50a0366c7c6e8b615743fedb7030923"
+        }
+      ]
+    },
+    "question/mcq-59f85952926fe582c920abfa/option/0@1ed893c46d5eb227637d82f992a5e989a55200dc0607844f4dcaa748f791f064": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "A score of 4 or greater",
+      "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91"
+    },
+    "study/49s/sentence/cc26019ff3054a61f1e5@cc26019ff3054a61f1e56fde47acc534a8f6f06cc20d28f52ae3c5d23044c496": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "study/49s/row/f8cbe0e6f2154beeab01@82a94c2c4db5bedb437e43972a53601fae3b9c9ed738e44986750cc7a514a898": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "question/mcq-e8a56f26a86525647deb9581/option/2@b6e103eb2181cdd4fd65522d97cae0f31e8bea781aaaa9d981977d438f2fbf41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Many trials have shown that resistance",
+      "sha256": "cc34ed3dbd1afc8bfacc0435f9de16634bf8c652fa8880e7fae621d143e26cbf"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/3@2d684aa625f6bf96ac9bfdcd5744344fae8f2c57d326face5d9b12c949fe1bad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "The amount of vitamin D required",
+      "sha256": "bbae852505f1b700e4c584d0665e4f1e457ca18e47f3ec51138793464ba8ebf7"
+    },
+    "study/49s/row/dac220f9b97f7917a2ca@dac220f9b97f7917a2cae5ff611626610ffcddf4511d147428f1f9d953efb25e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 415",
+          "firstSix": "In general older hospitalized patients who",
+          "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+        }
+      ]
+    },
+    "study/49s/row/0bac4994173909176264@5491a53f10e99fcd55f5f516a8f26ec0ecea4f3cbf020c59e9d168038a421b54": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 743",
+          "firstSix": "Substantial meaningful change is 1.0 point",
+          "sha256": "cce0ee2eb9f394da3ec4c4b282b60a9edb89a078dab1414c09ab2fe4c77a3499"
+        }
+      ]
+    },
+    "study/49s/row/bcd70c65332bbf7033cf@86869aa2155c59903a196ef7caefdf94c56341b13d0e9c3962d91478b2a95eac": {
+      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
+      "locator": "section: Recommendation 5: Vitamin D",
+      "firstSix": "If a patient with sarcopenia presents",
+      "sha256": "6f1c3b238e5e66f094241169a2a468e799d93327d7e9156c6210804ce63a84d2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
+          "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
+        }
+      ]
+    },
+    "question/mcq-26395cd7bc1ac5981b1b7da5/trap@545ebae6f5574059fe6243387fc20666b0759ae536f90b762172218d7496f78d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When low muscle mass is not",
+      "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0"
+    },
+    "question/mcq-e8a56f26a86525647deb9581/trap@ba2076e8fff652b0d2d24e50b7135a695ba14abec06b5a194e941589e93bad16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "However patients should be aware that",
+      "sha256": "c0f53e38588a6a916db6d28da3f27cbf77c7efe21cd46113b627ee587d2969ff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Including resistance exercise is key to",
+          "sha256": "3629ae319a1299d0a4e4ffe91380e0344fce299c4fb58b186c43782d2d9500c4"
+        }
+      ]
+    },
+    "question/mcq-59f85952926fe582c920abfa/trap@c9f3606dd453f27567d8d313b257989ee8fd2bf5633b4db9056dcfed93493ab1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "study/49s/sentence/9fc09b153deb4a242f96@9fc09b153deb4a242f96bd988c4ccb0df9bccce30032374bbb554f98ae32869d": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Power training recommendations",
+      "firstSix": "Bodyweight exercises such as quick standing",
+      "sha256": "6b513a7155395ed3bf37b3aa8768aa9500033073ae4ceee5fb6a9c51df7389ec"
+    },
+    "question/mcq-59f85952926fe582c920abfa/option/0@bbe86ee5890ea65c292f5229d81fa2efa199a6735ee916f5be43cdbd9c45e037": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "question/mcq-59f85952926fe582c920abfa/key-note@e6e2291b8c4f3b9cfff0bf902213ab7c8975f3175be8d8b9c6445ba7484501d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
+      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "The criteria are 1 difficulty lifting",
+          "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+        }
+      ]
+    },
+    "study/49s/sentence/ab28cd28edd70216cdbc@ab28cd28edd70216cdbc3759330bad55537c488043bbf79dc9e0dadf8ef76854": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Power training recommendations",
+      "firstSix": "Triggering the repetition with a verbal",
+      "sha256": "97e068eb99e6d72e21a72bdc746ba692c10bbfdee713b77636cf87f7c411da16",
+      "also": [
+        {
+          "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+          "locator": "section: Power training recommendations",
+          "firstSix": "Power training should include fast concentric",
+          "sha256": "5b66393764e1c104c6c32ebac6c1defda3267f96e0253c288c1abb7ca1670064"
+        }
+      ]
+    },
+    "question/mcq-603718e526c636243fd20352/opening@807c0b6a2b6207718ff489d9f85e017bc9239a2d2e7a2093f3297b6888691806": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Power training recommendations",
+      "firstSix": "Unlike traditional PRT which involves overcoming",
+      "sha256": "4daa9a7d50dab353fe9baf06d300d4e2bf48154fd9cb24a3a8dd0b03f9f4a489",
+      "also": [
+        {
+          "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+          "locator": "section: Power training recommendations",
+          "firstSix": "Aging-associated physiological changes such as the",
+          "sha256": "716da9b30df4508c07272c5a445ffd9e2f8d4f29804c410e535d3db96d4f4640"
+        }
+      ]
+    },
+    "question/mcq-31782ec7576d24363ccf2c35/option/0@02df9cabdd1cd09fec6dc6b68b971a90c220d3ce66c6de2e180ac9dc761dfe1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 415",
+          "firstSix": "In general older hospitalized patients who",
+          "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+        }
+      ]
+    },
+    "study/49s/row/f806a5ac7cb1abf1fb2f@77db6cbf7918cfa615101883fe6227403a4aa263fc70c81baefd2e50934a77d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When both low muscle mass and",
+      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
+    },
+    "study/49s/row/189c7e667778b9488441@ef690562c0040a0150eceda820f96045b4c6cfbf355d775c3e41a534b6444664": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "question/mcq-326dd550869c47d2370c147d/option/3@7040d8ca333842103f86497622281ff9e282c0cba78c4836e0ac2bb5cae719fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "It may be useful in improving",
+      "sha256": "225f16cdf8899d75fe8040c346cd2e91aa7f4874a8ce6d0c67a835ce15728f11",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
+          "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
+        }
+      ]
+    },
+    "question/mcq-e8a56f26a86525647deb9581/opening@f36294e4cae20c7ec0b5c7b6718849deb41fa9bedc12125569385514f9e40932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Physical Exercise There is compelling evidence",
+      "sha256": "c37778fa7741d39347ea641006b6fe4359896bb2de87853018851474920b9486"
+    },
+    "question/mcq-26395cd7bc1ac5981b1b7da5/trap@68c20ab7f003608f6d825661012c957f0d4206d02883da593111f4c7e1ea76c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 729",
+      "firstSix": "The concept of sarcopenia has evolved",
+      "sha256": "35a8e439777fdb119baa626e4468830264c74896817f0383574f1d9d398ef6ca"
+    },
+    "question/mcq-e8a56f26a86525647deb9581/trap@3eef97b2bf24fe5db27a3bfbf8ffbccc3835c49a0f08d512c4e813077e6666e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "However patients should be aware that",
+      "sha256": "c0f53e38588a6a916db6d28da3f27cbf77c7efe21cd46113b627ee587d2969ff"
+    },
+    "question/mcq-59f85952926fe582c920abfa/trap@a776daf7759425d321a40372d220cf648ede6655e5d7b10e62b373acdb2d3257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
+      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
+    },
+    "study/49s/row/bcd70c65332bbf7033cf@1f6c602671f8d684054ba9c32acd479ca4b5bb91f81969fc729b29f72534a73d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "It may be useful in improving",
+      "sha256": "225f16cdf8899d75fe8040c346cd2e91aa7f4874a8ce6d0c67a835ce15728f11",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
+          "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
+        }
+      ]
+    },
+    "question/mcq-59f85952926fe582c920abfa/option/2@70860972cbf64b8f323236cfb4c91e2820e1e65090643d358910ff8cae08935b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 734",
+          "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
+          "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5"
+        }
+      ]
+    },
+    "question/mcq-437446d00c520969f2909fc0/option/1@6d0231882daadea20237b9f093a3edf177690a6cdbc5b375c4628f8540a3ed99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Assessment for distal symmetric polyneuropathy should",
+      "sha256": "39fe7f51f4323fc4c54e6f6120b0439a7c4e32f5b2ae8d1fa2b98216f3a0dd61",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1590",
+          "firstSix": "The distribution of weakness may provide",
+          "sha256": "9beb3a2089e34be5adc70b5aa0f03df6111d9283c4fc668492e5e9ad0502e29e"
+        }
+      ]
+    },
+    "study/49s/row/189c7e667778b9488441@983bb2c790194478239bb1dafe0a647863b76b9e941fdfaf92abc8b16176afc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2717",
+      "firstSix": "Generally patients with cirrhosis should consume",
+      "sha256": "bd85cfb537219d57c34406a0320cf91ac6aed7d239470b697a090e813c770e5a"
+    },
+    "study/49s/row/f8cbe0e6f2154beeab01@10b70ee61fdf897a1aa660f3363b5750bec4c591cdfd89983f082927dfffdd87": {
+      "source": "Harrison 22e",
+      "locator": "p. 2717",
+      "firstSix": "Generally patients with cirrhosis should consume",
+      "sha256": "bd85cfb537219d57c34406a0320cf91ac6aed7d239470b697a090e813c770e5a"
+    },
+    "question/mcq-31782ec7576d24363ccf2c35/option/2@877a2e576d8789b39318f012d7fec62a6d8a18fdf02e185d97a570191b869a0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "In addition prior to the initiation",
+      "sha256": "b70f15ca3c83f19c975f30189097b248b5b66b8a30dad3bcaea69129b17e595a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Ideally exercises should be started under",
+          "sha256": "860a394228b7cd248fde3f0905460cd323ae78dabce855bd69cf8dcb97f861c4"
+        }
+      ]
+    },
+    "question/mcq-72a136f4a9ba1ace859fd966/option/3@3e678969b4732be40aeff6a3c4d5761f39fe17a1c1499055ee3210595fe65b01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients should be made nonweightbearing and",
+      "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
+    },
+    "study/49s/row/f8cbe0e6f2154beeab01@68d341ba21efa6eb0a69709ace2bd594d72ef6df71af09a99d64cedb8244bdcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+    },
+    "question/mcq-e8a56f26a86525647deb9581/opening@27bcc0d3b8e23e48de96047fe39c4c5127bb358c3ac79cfb6f6ced06c0e21c71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Physical Exercise There is compelling evidence",
+      "sha256": "c37778fa7741d39347ea641006b6fe4359896bb2de87853018851474920b9486",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 737",
+          "firstSix": "Resistance exercise uses weights or elastic",
+          "sha256": "d289b10c990d0e3a095ac2fb9e32847dddfe215bc5a6385e360d89b89aff8468"
+        }
+      ]
+    },
+    "study/49s/row/ed02291d61c982c65160@ed02291d61c982c6516015ac8dca0848755385790a078207761e1ebb37175ca7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Severe stress/sepsis 1.4 1.8 g/kg I",
+      "sha256": "e1f921c2fa262aabd1f41c799871461ff853d2969a1d78ac098a4b5a69b62b19"
+    },
+    "study/49s/row/f8cbe0e6f2154beeab01@a8a1c142ec16bcad6560cae7b7ab5e6fbc6f4dcf5c9d75f7eeb620caf3dc5b33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Severe stress/sepsis 1.4 1.8 g/kg I",
+      "sha256": "e1f921c2fa262aabd1f41c799871461ff853d2969a1d78ac098a4b5a69b62b19"
+    },
+    "study/49s/row/0bac4994173909176264@06dade3ed3ac0fb87f44e98e7f468741189ad159925597949587f1b7e310bc9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "question/mcq-603718e526c636243fd20352/opening@4bce6add29527ddf8110b054b4ba16d05372bdb98096451fa701ac5c29fbdb23": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Power training recommendations",
+      "firstSix": "Aging-associated physiological changes such as the",
+      "sha256": "716da9b30df4508c07272c5a445ffd9e2f8d4f29804c410e535d3db96d4f4640"
+    },
+    "study/49s/sentence/13b74a18279ff7044211@13b74a18279ff7044211469947e8acdf135b73a2c1be016e9c7701efa40b421f": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Power training recommendations",
+      "firstSix": "Aging-associated physiological changes such as the",
+      "sha256": "716da9b30df4508c07272c5a445ffd9e2f8d4f29804c410e535d3db96d4f4640"
+    },
+    "question/mcq-72a136f4a9ba1ace859fd966/option/3@8b47c6b61e0af8355cc0e39a4ee0319c86c6b37da534e61e7333f02610f6112f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients should be made nonweightbearing and",
+      "sha256": "e154babd70739ad5df17649879dc77fc23f64ff56995ea3d541e413bb69759e5"
+    },
+    "question/mcq-59f85952926fe582c920abfa/option/1@353df7198f28dc47bc174afd6ed8f858993f9014961d4c896d26dbe383cc65d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lumbar facet joint osteophytes can lead",
+      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
+    },
+    "study/49s/row/189c7e667778b9488441@ad581cf841d7c33780c3fda395b5494cb87bfdd472226a1f13def2f303922c9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/49s/row/f8cbe0e6f2154beeab01@ad581cf841d7c33780c3fda395b5494cb87bfdd472226a1f13def2f303922c9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "question/mcq-26395cd7bc1ac5981b1b7da5/option/0@6ef826a2600f5dff0473fade51d95b71dca013e45279e8fe92f2605e077e3455": {
+      "source": "Hazzard 8e",
+      "locator": "p. 729",
+      "firstSix": "The concept of sarcopenia has evolved",
+      "sha256": "35a8e439777fdb119baa626e4468830264c74896817f0383574f1d9d398ef6ca"
+    },
+    "question/mcq-31782ec7576d24363ccf2c35/option/0@a34b5608dcd2e033af2d45374416685f03ebd2ec3d8f7754f09e28bfdca9c2cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Protein intake is key to muscle",
+      "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
+    },
+    "question/mcq-59f85952926fe582c920abfa/option/2@4c65d33eda38fcae1cd9ff50dbe6ac7c464c6603304df9cee431e83d4d3a8843": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "question/mcq-59f85952926fe582c920abfa/key-note@4743610fc1316d0a6f4a4ff4e3ec693f96ae3a164654d2fc750e8aee905f216c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "TABLE 49-3 COMPONENTS OF THE SARC-F",
+      "sha256": "74fa47914bdf776dc9e086a438b2a978e30d4e66ce88d250ef3e276d632da9d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "The criteria are 1 difficulty lifting",
+          "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+        }
+      ]
+    },
+    "question/mcq-59f85952926fe582c920abfa/opening@2d675f2693a9010d56b49e1d7684c43fa6262a42116c1f827b4adf5d34f9de8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "question/mcq-59f85952926fe582c920abfa/option/1@69e057620fa7e6a875185302656f03f0d012f247a07ec230ed9245718122109d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6"
+    },
+    "study/49s/sentence/c6dd5ee15bb96c63c7ea@c6dd5ee15bb96c63c7ea3a0d74ef02b95743d883b67a875f1c0a50d230fba345": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Power training recommendations",
+      "firstSix": "Aging-associated physiological changes such as the",
+      "sha256": "716da9b30df4508c07272c5a445ffd9e2f8d4f29804c410e535d3db96d4f4640"
+    },
+    "study/49s/sentence/dec5a9d3e45e5e069ded@dec5a9d3e45e5e069ded2a6e0b0a0d0bafa19eba39b53e986caabc117731a59b": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Practical algorithm: sarcopenia case-finding, diagnosis and severity",
+      "firstSix": "We advise use of grip strength",
+      "sha256": "c092b010a202059e06989747f0d98bcc3c11f9a81f60f6962a9c4e82ce6c8990",
+      "also": [
+        {
+          "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+          "locator": "section: Defining cut-off points for sarcopenia tests",
+          "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+          "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 736",
+          "firstSix": "The sit-to-stand test has also been",
+          "sha256": "abfc24f561033cce1375d7d6e9dd825bb50a0366c7c6e8b615743fedb7030923"
+        }
+      ]
+    },
+    "question/mcq-26395cd7bc1ac5981b1b7da5/option/0@67e63262e4dbfaf5c74ea89b765ca42858c1b331daa2dbc2a3ec4ea581dcf7d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "Finding a very low muscle mass",
+      "sha256": "bdd49c183277a405b68a651dcc63981289e7e1d6a0e9f9f4e272640a1e399100"
+    },
+    "study/49s/row/bcd70c65332bbf7033cf@70531f7ed2bb515cf82f8e01d7a9b225603d5c90023a57b565b3334047e9ae4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "Vitamin D has not been shown",
+      "sha256": "ffa7239df9a012e7a035324606363ce3e92cbf72aa39883bf6ca6ea42d3bf1b1"
+    },
+    "question/mcq-e8a56f26a86525647deb9581/option/2@e75e642a50993e83253d0d89845388178115e09c445844e9191582911bc9c58c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 737",
+      "firstSix": "However patients should be aware that",
+      "sha256": "c0f53e38588a6a916db6d28da3f27cbf77c7efe21cd46113b627ee587d2969ff"
+    },
+    "study/49s/row/f806a5ac7cb1abf1fb2f@7fc7184150e37625ec0f1fe06d52e1127a12152040d7081b1e64e7e21d6b5af1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 732",
+      "firstSix": "For the EWGSOP2 low physical performance",
+      "sha256": "760d1b2f1473cc0dcf528f08dcb61cd159333f92189b752852d7754b257e7c51",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 735",
+          "firstSix": "Finding a very low muscle mass",
+          "sha256": "bdd49c183277a405b68a651dcc63981289e7e1d6a0e9f9f4e272640a1e399100"
+        }
+      ]
+    },
     "study/77s/row/9d4a22637ced4e2c8fc4@0304d519bb7722bc53a46dec12f07974c716cd86f74ea7af1381a86a596e64f4": {
       "source": "Hazzard 8e",
       "locator": "p. 1203",
@@ -598244,8 +598530,8 @@
       "change": "961f12ba5b42624883bb64cd3aabc5039367ba98d2bec6cd26f94c901b36276d"
     },
     "question/mcq-26395cd7bc1ac5981b1b7da5": {
-      "issue": "lost-facts-2612/mcq-26395cd7bc1ac5981b1b7da5",
-      "change": "fa30308215fda2e6f6987d5472cde8bedbe594b9c8939d88f7c3ddd6adb70180"
+      "issue": "t14-2712/s49/mcq-26395cd7bc1ac5981b1b7da5",
+      "change": "eed2c271786e62cbee2e2cedd75ee6acce9d3fbc37a53121b997ace7ebda1194"
     },
     "question/mcq-26492f4aaff827305fe130b1": {
       "issue": "parked-unchecked-16.12.2026",
@@ -599432,8 +599718,8 @@
       "change": "3a30b598192bb6fd75defa570b8abdc36e257bf7f86a531a349b54c565353a22"
     },
     "question/mcq-31782ec7576d24363ccf2c35": {
-      "issue": "explanation-contrast",
-      "change": "40cab3ad07bf1616313f277c744ac54945131f514deb898192a3d64d717282f0"
+      "issue": "t14-2712/s49/mcq-31782ec7576d24363ccf2c35",
+      "change": "6b4df7f99356aecae2cadf1dbcf284fd5078c5f354a0c40bf4ddaaec811ebe5e"
     },
     "question/mcq-317abff84486577428639876": {
       "issue": "explanation-contrast",
@@ -599576,8 +599862,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-326dd550869c47d2370c147d": {
-      "issue": "explanation-contrast",
-      "change": "385de804e8d6c8d785a0e809cd63aa7c68cc3674a08c53cf69ef830f5681643a"
+      "issue": "t14-2712/s49/mcq-326dd550869c47d2370c147d",
+      "change": "ca0b8184753c048bef5292e42b7f3cd913445505ea0b56c045108a4045e8d798"
     },
     "question/mcq-328ec4499bc9b0e5eada653c": {
       "issue": "law-2612/slaw3/mcq-328ec4499bc9b0e5eada653c",
@@ -601400,8 +601686,8 @@
       "change": "cb44e59469b9073bc9e5ff685da8602092c4d22fa8c2d092d167c7012f836f77"
     },
     "question/mcq-437446d00c520969f2909fc0": {
-      "change": "d3a3e995610a9c86a83e03755c00706ea23361e1b632656f720ab9e36aeef60d",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s49/mcq-437446d00c520969f2909fc0",
+      "change": "ffe393b6c799c380cb8c7c7a16335a227f953002df73c42fc7c78bc1a6195594"
     },
     "question/mcq-43761011f77f560c94410e12": {
       "change": "df59a9f500bc2f13b7986470cf090fe9948eaa8c6e95b40638356bfc2f215efb",
@@ -603956,8 +604242,8 @@
       "change": "869c9840814d3bfcf5b6f50d11c469e25cdbb88891e88cdfa707a80dd5035b6a"
     },
     "question/mcq-59f85952926fe582c920abfa": {
-      "issue": "explanation-contrast",
-      "change": "20359b2057bccdd2cbe548c085a1b361b6d8c78e99fb07654a1a7c99a4115364"
+      "issue": "t14-2712/s49/mcq-59f85952926fe582c920abfa",
+      "change": "3aba4bdac7478a167bd72aaca800def9e90ddb4924361a4738e50e73c74c90d3"
     },
     "question/mcq-5a042a0d1e27f25f30fa9fba": {
       "issue": "cover-13/clinical-decision-mcq-5a042a0d1e27f25f30fa9fba",
@@ -604624,8 +604910,8 @@
       "change": "52c252df38f27d606d35a160befaff21bacb0db012dabe84a262de8a820a3d74"
     },
     "question/mcq-603718e526c636243fd20352": {
-      "issue": "weakfix-batch08-wording-mcq-603718e526c636243fd20352",
-      "change": "317912b71605b6d0d052602f4de5d7b10b2a4e0fb851e245ba7b596edba6d35d"
+      "issue": "t14-2712/s49/mcq-603718e526c636243fd20352",
+      "change": "14a8869cdb68a810a8cd33150ecdcaa9dae59821f36eb69cf28280bfc1fdd253"
     },
     "question/mcq-6044b79c758751bd5fc2b0a1": {
       "issue": "explanation-contrast",
@@ -606612,8 +606898,8 @@
       "change": "58caa84a01cc0a600a522261330ec85cb5120754a7e7dd7426d19b1d6caefee5"
     },
     "question/mcq-72a136f4a9ba1ace859fd966": {
-      "issue": "explanation-contrast",
-      "change": "693ff6f4d8664dc8024e12f67c0fe1cc5ac4d485bc79046b5a644bc096625201"
+      "issue": "t14-2712/s49/mcq-72a136f4a9ba1ace859fd966",
+      "change": "fcc690cf1caec4a1c1919a8741cc078f52419a96fce53ce13a7314ac3c94a27e"
     },
     "question/mcq-72a20ea0f9b5b51030df010e": {
       "issue": "lost-facts-2612/mcq-72a20ea0f9b5b51030df010e",
@@ -611524,8 +611810,8 @@
       "change": "f2fea00cb44a3dfffc07266e34bf47c32e9e207fdd875eea5cea7a438be86e95"
     },
     "question/mcq-a06a249f42d8488cf43481df": {
-      "issue": "explanation-contrast",
-      "change": "85442eb01731024aff58abd403cbaaf4ee9cabcafee281bad5992c2d52a17ea7"
+      "issue": "t14-2712/s49/mcq-a06a249f42d8488cf43481df",
+      "change": "6d9a0a81fc98ed764a8f9d7c26fe2f0e3b4fb582b4d3e73422753730626396b7"
     },
     "question/mcq-a06aada7d4008649524d7b5e": {
       "issue": "meaning-meaning-b02-mcq-a06aada7d4008649524d7b5e",
@@ -615660,8 +615946,8 @@
       "change": "08c68e23f63489737533e8cdc76c729e0dae22afff3110ce78fd8dce7295dc74"
     },
     "question/mcq-c872a9469bcbda95553925f2": {
-      "change": "1343e2dd89f92b9a5b0432902b402a401edf37c0722d4329a58bb63987c44294",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s49/mcq-c872a9469bcbda95553925f2",
+      "change": "b56b9a3bc91ddeff0b6402e21e1835c9e5bc99169e9eca450e5902354cab50e0"
     },
     "question/mcq-c874b4e951c76fdde7b92ba7": {
       "issue": "explanation-contrast",
@@ -619088,8 +619374,8 @@
       "change": "a2964589229c8c2a14585e18636041d054053a3c52fc05caa216e73b3acadd38"
     },
     "question/mcq-e8a56f26a86525647deb9581": {
-      "issue": "explanation-contrast",
-      "change": "264f57955d94d40a82a7c5cf588bfd6a98bee7722397e3083540fd65af53b3a9"
+      "issue": "t14-2712/s49/mcq-e8a56f26a86525647deb9581",
+      "change": "8d5d16bc08f3a5cfc5fabb45a6005a21fc13f7d2e98f8f591a7eba9879690c8e"
     },
     "question/mcq-e8ac9bf93227257c4c09bb9e": {
       "change": "96503365c9d2f8134aeffd401d9117235000d0df6af8170fc63d5cad357ca676",
@@ -627804,8 +628090,8 @@
       "change": "0aa80ac09d24331ede122b831097fc5e189bac5fff119c8d9ccd39e48be915df"
     },
     "study/49s": {
-      "issue": "summary-2612/49s",
-      "change": "e2afce383977a287599ee2ca21eeb2ce3240edca938b4716a8f1e644aa4cf241"
+      "issue": "t14-2712/s49/49s",
+      "change": "947ae239f7f1abfa748d26f7e5b914adb86b7b265528054d93dcb99805935b76"
     },
     "study/4s": {
       "issue": "lost-facts-2612/4s",

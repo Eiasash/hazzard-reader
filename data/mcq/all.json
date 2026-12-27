@@ -278,7 +278,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Falls are part of the sarcopenia screening questionnaire. The other items ask about strength, walking assistance, rising from a chair and climbing stairs.**\n\n**A. נפילות.** Falls are an area the questionnaire addresses, beside perceived muscle strength, assistance in walking, rising from a chair and climbing stairs.\n**B. ירידה במדרגות.** The questionnaire asks how hard it is to climb stairs, not to walk down them.\n**C. מעברים במיטה.** The transfer item asks about rising from a chair. Difficulty getting out of bed can still prompt a clinical assessment for sarcopenia.\n**D. בדיקת צפיפות עצם.** The questionnaire addresses strength, walking, chair rising, stair climbing and falls, not a scan result. Bone mineral density belongs to dual energy X-ray absorptiometry, which can measure it simultaneously with muscle mass.\n\nTrap: The stairs item asks about climbing. Difficulty descending stairs is a different problem.\n\nReference · Hazzard 8e, ch. 49, pp. 734–735, Table 49-3; Hazzard 8e, p. 782.",
+    "explanation": "**Falls are part of the sarcopenia screening questionnaire. The other items ask about strength, walking assistance, rising from a chair or bed and climbing stairs.**\n\n**A. נפילות.** Falls in the past year are the fifth item. A total of 4 points or more is a positive screen.\n**B. ירידה במדרגות.** The questionnaire asks how hard it is to climb 10 steps, not to walk down them. Symptoms that worsen on walking downstairs and ease on bending forward fit spinal stenosis.\n**C. מעברים במיטה.** The item asks about getting up from a chair or bed. Moving or turning while lying in bed is not one of the five items.\n**D. בדיקת צפיפות עצם.** The questionnaire addresses strength, walking, chair rising, stair climbing and falls, not a scan result. Bone mineral density belongs to dual energy X-ray absorptiometry, which can measure it simultaneously with muscle mass.\n\nTrap: It is tempting to choose the stairs, because one item does ask about them. But that item asks about climbing up, and this choice goes down.\n\nKey note: The key accepts only falls. Hazzard's table of the questionnaire lists rising from a chair only, whereas its osteoporosis chapter adds rising from bed.\n\nReference · Hazzard 8e, ch. 49, pp. 734–735, Table 49-3; ch. 51, p. 771; ch. 52, p. 782.",
     "ref": "Hazzard 8e · p. 734 · Table 49-3",
     "images": [],
     "topic": 47,
@@ -297,21 +297,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". נפילות.** Falls are an area the questionnaire addresses, beside perceived muscle strength, assistance in walking, rising from a chair and climbing stairs."
+          "body": ". נפילות.** Falls in the past year are the fifth item. A total of 4 points or more is a positive screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ירידה במדרגות.** The questionnaire asks how hard it is to climb stairs, not to walk down them."
+          "body": ". ירידה במדרגות.** The questionnaire asks how hard it is to climb 10 steps, not to walk down them. Symptoms that worsen on walking downstairs and ease on bending forward fit spinal stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מעברים במיטה.** The transfer item asks about rising from a chair. Difficulty getting out of bed can still prompt a clinical assessment for sarcopenia."
+          "body": ". מעברים במיטה.** The item asks about getting up from a chair or bed. Moving or turning while lying in bed is not one of the five items."
         }
       ],
       [
@@ -324,7 +324,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Falls are part of the sarcopenia screening questionnaire. The other items ask about strength, walking assistance, rising from a chair and climbing stairs.**\n"
+        "text": "**Falls are part of the sarcopenia screening questionnaire. The other items ask about strength, walking assistance, rising from a chair or bed and climbing stairs.**\n"
       },
       {
         "options": [
@@ -347,7 +347,7 @@
         ]
       },
       {
-        "text": "\nTrap: The stairs item asks about climbing. Difficulty descending stairs is a different problem.\n\nReference · Hazzard 8e, ch. 49, pp. 734–735, Table 49-3; Hazzard 8e, p. 782."
+        "text": "\nTrap: It is tempting to choose the stairs, because one item does ask about them. But that item asks about climbing up, and this choice goes down.\n\nKey note: The key accepts only falls. Hazzard's table of the questionnaire lists rising from a chair only, whereas its osteoporosis chapter adds rising from bed.\n\nReference · Hazzard 8e, ch. 49, pp. 734–735, Table 49-3; ch. 51, p. 771; ch. 52, p. 782."
       }
     ]
   },
@@ -3376,7 +3376,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**He walked with a walker before admission and lost mobility in a week. Resistance training can rebuild both muscle mass and function, even at his age.**\n\n**א. לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** The former target of 0.8 g/kg daily is low for a sick older adult. Healthy older people generally need 1–1.2 g per kg daily, rising to as much as 1.5 g per kg during illness.\n**ב. סטרואידים אנאבולים יכולים לעזור בטיפול בסרקופניה.** Testosterone may increase muscle mass in men with low levels. It has adverse effects and has not reliably improved the function he needs to regain.\n**ג. טיפול פיזיותרפי יכול להעלות את מסת השריר.** Begin resistance work under a physical therapist’s supervision. Exercise both arms and legs at least twice weekly.\n**ד. מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** He needed help at home, but he was still walking. His recent loss of mobility warrants a trial of supervised strengthening.\n\nTrap: It is easy to focus on his protein intake alone. Improving nutrition supports recovery, but resistance work is what trains the weakened muscles.\n\nReference · Hazzard 8e, Ch. 49, pp. 737–738.",
+    "explanation": "**He walked with a walker before admission and lost mobility in a week. Resistance training can rebuild both muscle mass and function, even at his age.**\n\n**א. לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** The former target of 0.8 g/kg daily is too low for him. Healthy older people need 1 to 1.2 g/kg daily, and an older patient in hospital with an acute illness needs at least 1.5 g/kg, unless, for example, kidney failure limits it.\n**ב. סטרואידים אנאבולים יכולים לעזור בטיפול בסרקופניה.** Testosterone may increase muscle mass in men with low levels. It has adverse effects and has not reliably improved the function he needs to regain.\n**ג. טיפול פיזיותרפי יכול להעלות את מסת השריר.** Once his heart failure is stable, he begins resistance work under a physical therapist's supervision. Exercise both arms and legs at least twice weekly.\n**ד. מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** He needed help at home, but he was still walking. His recent loss of mobility warrants a trial of supervised strengthening.\n\nTrap: It is easy to focus on his protein intake alone. Improving nutrition supports recovery, but resistance work is what trains the weakened muscles.\n\nReference · Hazzard 8e, ch. 49, pp. 737–738; ch. 30, p. 415; ch. 55, p. 824.",
     "ref": "Hazzard 7e · p. 1840-1941",
     "images": [],
     "topic": 47,
@@ -3395,7 +3395,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** The former target of 0.8 g/kg daily is low for a sick older adult. Healthy older people generally need 1–1.2 g per kg daily, rising to as much as 1.5 g per kg during illness."
+          "body": ". לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** The former target of 0.8 g/kg daily is too low for him. Healthy older people need 1 to 1.2 g/kg daily, and an older patient in hospital with an acute illness needs at least 1.5 g/kg, unless, for example, kidney failure limits it."
         }
       ],
       [
@@ -3409,7 +3409,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". טיפול פיזיותרפי יכול להעלות את מסת השריר.** Begin resistance work under a physical therapist’s supervision. Exercise both arms and legs at least twice weekly."
+          "body": ". טיפול פיזיותרפי יכול להעלות את מסת השריר.** Once his heart failure is stable, he begins resistance work under a physical therapist's supervision. Exercise both arms and legs at least twice weekly."
         }
       ],
       [
@@ -3445,7 +3445,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is easy to focus on his protein intake alone. Improving nutrition supports recovery, but resistance work is what trains the weakened muscles.\n\nReference · Hazzard 8e, Ch. 49, pp. 737–738."
+        "text": "\nTrap: It is easy to focus on his protein intake alone. Improving nutrition supports recovery, but resistance work is what trains the weakened muscles.\n\nReference · Hazzard 8e, ch. 49, pp. 737–738; ch. 30, p. 415; ch. 55, p. 824."
       }
     ]
   },
@@ -49175,7 +49175,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Aging preferentially affects fast muscle fibers. Training for power addresses the speed of force production that may remain impaired after slow strengthening exercises.**\n\n**A. Endurance conditioning.** Fatigue during sustained activity would make aerobic conditioning a priority. The reported difficulty involves a brief effort.\n**B. Power training.** He can rise against resistance but struggles to do so promptly. Practicing rapid contractions against a suitable load addresses this deficit.\n**C. Static balance practice.** Instability while standing quietly would favor targeted balance work. His difficulty is rising promptly under time pressure.\n**D. Heavier slow resistance.** Failure to overcome the load even with ample time would favor a greater emphasis on maximal strength. He already rises unaided.\n\nTrap: Heavier slow resistance builds strength, but it does not specifically train rapid recruitment during a time-limited transfer.\n\nReference · Hazzard 8e, Ch. 49, pp. 730, 734, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, sections 2.3 and 2.5 through 2.8.",
+    "explanation": "**He needs power training: he is strong enough to stand up, but not fast enough. Slow strength training does not teach the muscle to produce its force quickly.**\n\n**A. Endurance conditioning.** Fatigue during sustained activity would make aerobic conditioning a priority. The reported difficulty involves a brief effort.\n**B. Power training.** He can rise against resistance but struggles to do so promptly. Practicing rapid contractions against a suitable load addresses this deficit.\n**C. Static balance practice.** Instability while standing quietly would favor targeted balance work. His difficulty is rising promptly under time pressure.\n**D. Heavier slow resistance.** Failure to overcome the load even with ample time would favor a greater emphasis on maximal strength. He already rises unaided.\n\nTrap: Heavier slow resistance builds strength, but it does not specifically train rapid recruitment during a time-limited transfer.\n\nReference · Hazzard 8e, Ch. 49, pp. 730, 734, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, sections 2.3 and 2.5 through 2.8.",
     "ref": "Hazzard 8e, Ch. 49, pp. 730, 734, 737 and Izquierdo et al., Global consensus on exercise recommendations for older adults 2025, sections 2.3 and 2.5 through 2.8",
     "images": [],
     "topic": 47,
@@ -49224,7 +49224,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Aging preferentially affects fast muscle fibers. Training for power addresses the speed of force production that may remain impaired after slow strengthening exercises.**\n"
+        "text": "**He needs power training: he is strong enough to stand up, but not fast enough. Slow strength training does not teach the muscle to produce its force quickly.**\n"
       },
       {
         "options": [
@@ -118898,7 +118898,7 @@
     "id": "mcq-a06a249f42d8488cf43481df",
     "sourceIndex": 1414,
     "kind": "practice",
-    "q": "An 84-year-old man with sarcopenia and diabetes begins supervised exercise. Kidney function and vitamin D are normal. Despite 1.5 g/kg of protein daily he loses weight on previously sufficient meals. Appetite remains good, chewing is comfortable and assessment reveals no new illness. Which dietary adjustment fits?",
+    "q": "An 84-year-old man with sarcopenia begins supervised exercise. Kidney function and vitamin D are normal. Despite 1.5 g/kg of protein daily he loses weight on previously sufficient meals. Appetite remains good, chewing is comfortable and assessment reveals no new illness. Which dietary adjustment fits?",
     "o": [
       "Raise nonprotein calories",
       "Add a high-protein supplement",
@@ -118922,12 +118922,12 @@
       47
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-18",
+      "release": "v1087",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
       "locator": "Hazzard 8e, pp. 736–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendations 4–5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-27T04:45:16+02:00"
     },
     "optionRationales": [
       [
@@ -119662,7 +119662,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Add a protein-rich oral supplement. His intake remains below even the 1.0 to 1.2 g/kg daily advised for healthy older adults despite meal changes.**\n\n**A. Oral nutritional supplements.** A protein-rich supplement closes a gap that meal changes have not, supporting the muscle response to his training.\n**B. Additional carbohydrate calories.** Energy enrichment suits weight loss during training, but his weight is stable and the gap is protein.\n**C. Texture modification of meals.** A softer diet suits dysphagia after stroke, but his swallow assessment is normal and texture alone adds no protein.\n**D. Vitamin D supplementation.** Supplementing suits a level below about 50 nmol/L, whereas his 70 nmol/L is sufficient.\n\nTrap: Extra carbohydrate calories can support training, but they do not correct a protein intake of 0.6 g/kg with a stable weight.\n\nReference · Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake.",
+    "explanation": "**Add a protein-rich oral supplement. His intake remains below even the 1.0 to 1.2 g/kg daily advised for healthy older adults despite meal changes.**\n\n**A. Oral nutritional supplements.** A protein-rich supplement closes a gap that meal changes have not, supporting the muscle response to his training.\n**B. Additional carbohydrate calories.** Energy enrichment suits weight loss during training, but his weight is stable and the gap is protein.\n**C. Texture modification of meals.** A softer diet suits dysphagia after stroke, but his swallow assessment is normal and texture alone adds no protein.\n**D. Vitamin D supplementation.** In sarcopenia, vitamin D may help the muscle in a severe deficiency, for example below 30 nmol/L, which he does not have. Against falls and fractures the aim is at least 75 nmol/L, but the gap that holds back his training is protein.\n\nTrap: Extra carbohydrate calories can support training, but they do not correct a protein intake of 0.6 g/kg with a stable weight.\n\nReference · Hazzard 8e, pp. 450, 735–737, 772, 1539 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake.",
     "ref": "Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake",
     "images": [],
     "topic": 3,
@@ -119707,7 +119707,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin D supplementation.** Supplementing suits a level below about 50 nmol/L, whereas his 70 nmol/L is sufficient."
+          "body": ". Vitamin D supplementation.** In sarcopenia, vitamin D may help the muscle in a severe deficiency, for example below 30 nmol/L, which he does not have. Against falls and fractures the aim is at least 75 nmol/L, but the gap that holds back his training is protein."
         }
       ]
     ],
@@ -119736,7 +119736,7 @@
         ]
       },
       {
-        "text": "\nTrap: Extra carbohydrate calories can support training, but they do not correct a protein intake of 0.6 g/kg with a stable weight.\n\nReference · Hazzard 8e, pp. 450, 735–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake."
+        "text": "\nTrap: Extra carbohydrate calories can support training, but they do not correct a protein intake of 0.6 g/kg with a stable weight.\n\nReference · Hazzard 8e, pp. 450, 735–737, 772, 1539 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, Protein supplementation and calorie intake."
       }
     ],
     "content_changed": true
@@ -165674,7 +165674,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Stop weight bearing on the right leg immediately. New pain when loading a femur with metastatic uptake raises concern for an impending pathological fracture.**\n\n**A. Stop the trunk bends.** Lumbar metastases also warrant avoiding stress on the affected area. Stopping trunk bends alone leaves the painful femur loaded.\n**B. Replace walking by slow walking with a cane.** Even slow walking with a cane still loads the femur. Protect the limb completely pending urgent assessment.\n**C. Stop weight bearing on the right leg.** Obtain urgent radiographs of the painful femur. Arrange immediate surgical and radiation oncology assessment.\n**D. Suspend the program.** After urgent assessment, the team can consider exercises that avoid loading the affected sites. The immediate priority is to protect the femur.\n\nTrap: Before suggesting slow walking with a cane, ask when the pain starts. His thigh hurts as soon as he bears weight, even before taking a step.\n\nReference · Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5.",
+    "explanation": "**Stop weight bearing on the right leg immediately. New pain when loading a femur with metastatic uptake raises concern for an impending pathological fracture.**\n\n**A. Stop the trunk bends.** Lumbar metastases also warrant avoiding stress on the affected area. Stopping trunk bends alone leaves the painful femur loaded.\n**B. Replace walking by slow walking with a cane.** Even slow walking with a cane still loads the femur. Protect the limb completely pending urgent assessment.\n**C. Stop weight bearing on the right leg.** Obtain urgent radiographs of the painful femur. Arrange immediate surgical and radiation oncology assessment.\n**D. Suspend the program.** Suspending the program stops his exercises, but he still stands and walks on the painful leg. Only taking all weight off that leg protects the femur. After urgent assessment, the team can consider exercises that avoid loading the affected sites.\n\nTrap: Before suggesting slow walking with a cane, ask when the pain starts. His thigh hurts as soon as he bears weight, even before taking a step.\n\nReference · Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5.",
     "ref": "Hazzard 8e, pp. 737, 824–825, 1416 and Campbell et al., JCO Oncology Practice 2022, Exercise Recommendation for People With Bone Metastases, recommendations 1 and 5",
     "images": [],
     "topic": 3,
@@ -165720,7 +165720,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Suspend the program.** After urgent assessment, the team can consider exercises that avoid loading the affected sites. The immediate priority is to protect the femur."
+          "body": ". Suspend the program.** Suspending the program stops his exercises, but he still stands and walks on the painful leg. Only taking all weight off that leg protects the femur. After urgent assessment, the team can consider exercises that avoid loading the affected sites."
         }
       ]
     ],
@@ -221059,7 +221059,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Resistance training with weights or elastic bands directly targets the loss of muscle strength and power in sarcopenia.**\n\n**A. ויטמין D.** Vitamin D has not shown this effect in sarcopenia generally. Severe vitamin D deficiency is a setting in which replacement may help muscle function.\n**B. תרגול כנגד התנגדות (Resistance).** Repeated movements against resistance train the muscle groups that have become weak.\n**C. תרגול אארובי.** Aerobic exercise can be part of a combined program. Include resistance work to improve muscle function.\n**D. חומצות שומן מסוג אומגה 3.** There is some evidence for omega-3 fatty acids. The evidence for nutritional interventions is less consistent.\n\nTrap: Walking or cycling can improve general fitness. For sarcopenia, make sure the program also loads the muscles against resistance.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
+    "explanation": "**Resistance exercise, with weights or elastic bands, is the treatment proven to work in sarcopenia. It improves both the function and the mass of the muscle.**\n\n**A. ויטמין D.** Vitamin D has not shown this effect in sarcopenia generally. Severe vitamin D deficiency is a setting in which replacement may help muscle function.\n**B. תרגול כנגד התנגדות (Resistance).** Repeated movements against resistance train the muscle groups that have become weak.\n**C. תרגול אארובי.** Walking, swimming, dancing or cycling are good for general health, but alone they have no effect on sarcopenia. Aerobic exercise fits beside resistance exercise, in a combined program.\n**D. חומצות שומן מסוג אומגה 3.** There is some evidence for omega-3 fatty acids. The evidence for nutritional interventions is less consistent.\n\nTrap: It is tempting to choose aerobic exercise, because doctors recommend it widely for healthy aging. But sarcopenia does not respond to it unless the muscles also work against resistance.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
     "ref": "Hazzard 8e · p. 737",
     "images": [],
     "topic": 47,
@@ -221092,7 +221092,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תרגול אארובי.** Aerobic exercise can be part of a combined program. Include resistance work to improve muscle function."
+          "body": ". תרגול אארובי.** Walking, swimming, dancing or cycling are good for general health, but alone they have no effect on sarcopenia. Aerobic exercise fits beside resistance exercise, in a combined program."
         }
       ],
       [
@@ -221105,7 +221105,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Resistance training with weights or elastic bands directly targets the loss of muscle strength and power in sarcopenia.**\n"
+        "text": "**Resistance exercise, with weights or elastic bands, is the treatment proven to work in sarcopenia. It improves both the function and the mass of the muscle.**\n"
       },
       {
         "options": [
@@ -221128,7 +221128,7 @@
         ]
       },
       {
-        "text": "\nTrap: Walking or cycling can improve general fitness. For sarcopenia, make sure the program also loads the muscles against resistance.\n\nReference · Hazzard 8e, ch. 49, p. 737."
+        "text": "\nTrap: It is tempting to choose aerobic exercise, because doctors recommend it widely for healthy aging. But sarcopenia does not respond to it unless the muscles also work against resistance.\n\nReference · Hazzard 8e, ch. 49, p. 737."
       }
     ],
     "sourceOptionOrder": true
@@ -234605,7 +234605,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Low muscle mass with preserved strength and performance points first to malnutrition. His poor intake supports that diagnosis.**\n\n**A. סרקופניה, כי מסת שריר ירודה היא הממצא המרכזי, ותפקוד השריר אינו חלק מהאבחנה.** His preserved strength and physical performance argue against loss of muscle function from sarcopenia.\n**B. קכקסיה, כי ירידה במסת שריר בקשישים מעידה על מחלה קטבולית סמויה.** Cachexia causes severe weight loss and muscle wasting with excess catabolism and inflammation associated with cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure, all absent here.\n**C. תת-תזונה, כי מסת שריר ירודה ללא ירידה בתפקוד השריר מצביעה על תת-תזונה כאבחנה העיקרית.** Global malnutrition criteria combine a phenotypic criterion (reduced muscle mass) with an etiologic criterion (reduced food intake), making malnutrition the main diagnosis when muscle function is preserved.\n**D. שבריריות, כי ירידה במסת שריר וירידה בתיאבון מגדירים את פנוטיפ השבריריות של Fried.** Fried frailty requires at least three of five features. Poor appetite alone does not count, and his grip and walking performance are preserved.\n\nTrap: Before attributing low muscle mass to cachexia, ask about food intake, since his appetite and intake have both fallen.\n\nReference · Hazzard 8e, p. 619; Hazzard 8e, ch. 49, pp. 729, 736.",
+    "explanation": "**Low muscle mass with preserved strength and performance points first to malnutrition. His poor intake supports that diagnosis.**\n\n**A. סרקופניה, כי מסת שריר ירודה היא הממצא המרכזי, ותפקוד השריר אינו חלק מהאבחנה.** The claim in this choice is the old concept: today muscle function is part of the diagnosis, and his grip and gait speed are normal. Very low muscle mass together with a weak grip would make sarcopenia very likely.\n**B. קכקסיה, כי ירידה במסת שריר בקשישים מעידה על מחלה קטבולית סמויה.** Cachexia causes severe weight loss and muscle wasting with excess catabolism and inflammation associated with cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure, all absent here.\n**C. תת-תזונה, כי מסת שריר ירודה ללא ירידה בתפקוד השריר מצביעה על תת-תזונה כאבחנה העיקרית.** Global malnutrition criteria combine a phenotypic criterion (reduced muscle mass) with an etiologic criterion (reduced food intake), making malnutrition the main diagnosis when muscle function is preserved.\n**D. שבריריות, כי ירידה במסת שריר וירידה בתיאבון מגדירים את פנוטיפ השבריריות של Fried.** Fried frailty requires at least three of five features. Poor appetite alone does not count, and his grip and walking performance are preserved.\n\nTrap: It is tempting to call every low muscle mass sarcopenia. But his strength and walking are normal and he eats little, so malnutrition is the main diagnosis.\n\nReference · Hazzard 8e, p. 619; Hazzard 8e, ch. 49, pp. 729, 735–736.",
     "ref": "Hazzard 8e · p. 736",
     "images": [],
     "topic": 9,
@@ -234626,7 +234626,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". סרקופניה, כי מסת שריר ירודה היא הממצא המרכזי, ותפקוד השריר אינו חלק מהאבחנה.** His preserved strength and physical performance argue against loss of muscle function from sarcopenia."
+          "body": ". סרקופניה, כי מסת שריר ירודה היא הממצא המרכזי, ותפקוד השריר אינו חלק מהאבחנה.** The claim in this choice is the old concept: today muscle function is part of the diagnosis, and his grip and gait speed are normal. Very low muscle mass together with a weak grip would make sarcopenia very likely."
         }
       ],
       [
@@ -234676,7 +234676,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before attributing low muscle mass to cachexia, ask about food intake, since his appetite and intake have both fallen.\n\nReference · Hazzard 8e, p. 619; Hazzard 8e, ch. 49, pp. 729, 736."
+        "text": "\nTrap: It is tempting to call every low muscle mass sarcopenia. But his strength and walking are normal and he eats little, so malnutrition is the main diagnosis.\n\nReference · Hazzard 8e, p. 619; Hazzard 8e, ch. 49, pp. 729, 735–736."
       }
     ]
   },
@@ -612521,7 +612521,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Obesity best explains why she needs her arms to rise. She can have normal muscle mass yet lack the strength to lift her full body weight.**\n\n**A. Sarcopenia.** Sarcopenia needs low strength together with low lean mass. Her grip and her lean mass are normal.\n**B. Peripheral neuropathy.** Neurological disorders are a recognized cause of low muscle strength, but her reflexes and vibration sense are intact. It would be right if examination showed a focal neurological deficit.\n**C. Obesity.** Assess strength in relation to the load she must lift. Preserve muscle with enough protein and resistance training during any weight reduction.\n**D. Poor effort.** Low motivation is a recognized alternative cause of low strength, but she gave full effort. It would be right if she stopped each attempt early and declined to continue.\n\nTrap: A difficult chair rise can suggest sarcopenia. Check the measured lean mass and grip strength before attributing the problem to muscle loss.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 735.",
+    "explanation": "**Obesity best explains why she needs her arms to rise. She can have normal muscle mass yet lack the strength to lift her full body weight.**\n\n**A. Sarcopenia.** Sarcopenia needs low strength together with low lean mass. Her grip and her lean mass are normal.\n**B. Peripheral neuropathy.** Neurological disorders are a recognized cause of low muscle strength, but her reflexes and vibration sense are intact. Neuropathy of diabetes would fit if both feet had lost vibration sense and the weakness were distal.\n**C. Obesity.** Assess strength in relation to the load she must lift. Preserve muscle with enough protein and resistance training during any weight reduction.\n**D. Poor effort.** Low motivation is a recognized alternative cause of low strength, but she gave full effort. It would be right if she stopped each attempt early and declined to continue.\n\nTrap: A difficult chair rise can suggest sarcopenia. Check the measured lean mass and grip strength before attributing the problem to muscle loss.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 735; Ch. 99, p. 1567; Ch. 100, p. 1590.",
     "ref": "Hazzard 8e, Ch. 49, pp. 733, 735",
     "images": [],
     "topic": 47,
@@ -612550,7 +612550,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peripheral neuropathy.** Neurological disorders are a recognized cause of low muscle strength, but her reflexes and vibration sense are intact. It would be right if examination showed a focal neurological deficit."
+          "body": ". Peripheral neuropathy.** Neurological disorders are a recognized cause of low muscle strength, but her reflexes and vibration sense are intact. Neuropathy of diabetes would fit if both feet had lost vibration sense and the weakness were distal."
         }
       ],
       [
@@ -612593,7 +612593,7 @@
         ]
       },
       {
-        "text": "\nTrap: A difficult chair rise can suggest sarcopenia. Check the measured lean mass and grip strength before attributing the problem to muscle loss.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 735."
+        "text": "\nTrap: A difficult chair rise can suggest sarcopenia. Check the measured lean mass and grip strength before attributing the problem to muscle loss.\n\nReference · Hazzard 8e, Ch. 49, pp. 733, 735; Ch. 99, p. 1567; Ch. 100, p. 1590."
       }
     ],
     "content_changed": true
@@ -668315,7 +668315,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Measure walking performance with gait speed or the Short Physical Performance Battery. He wants to walk better.**\n\n**A. Repeat body-composition mass scanning.** At testosterone levels below 200 to 300 ng/dL, muscle mass may increase without a matching improvement in walking.\n**B. Serial handgrip dynamometer testing.** Grip strength is easy to measure, but the minimum meaningful change in older patients with sarcopenia remains uncertain.\n**C. Standardized physical performance testing.** A gain of more than 0.1 m/s in gait speed or more than 1 point on the performance battery is clinically meaningful.\n**D. Long-term quality-of-life tracking.** Quality of life and daily activities matter to him but are harder to measure at a routine visit.\n\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, Ch. 49, p. 738.",
+    "explanation": "**Measure walking performance with gait speed or the Short Physical Performance Battery. He wants to walk better.**\n\n**A. Repeat body-composition mass scanning.** At testosterone levels below 200 to 300 ng/dL, muscle mass may increase without a matching improvement in walking.\n**B. Serial handgrip dynamometer testing.** Grip strength is easy to measure, but the minimum meaningful change in older patients with sarcopenia remains uncertain.\n**C. Standardized physical performance testing.** A gain of 0.1 m/s in gait speed, or of 1 point in the performance battery, counts as clinically relevant.\n**D. Long-term quality-of-life tracking.** Quality of life and daily activities matter to him but are harder to measure at a routine visit.\n\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, ch. 49, p. 738; ch. 50, pp. 743–744, Table 50-2.",
     "explanationParts": [
       {
         "text": "**Measure walking performance with gait speed or the Short Physical Performance Battery. He wants to walk better.**\n"
@@ -668341,7 +668341,7 @@
         ]
       },
       {
-        "text": "\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, Ch. 49, p. 738."
+        "text": "\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, ch. 49, p. 738; ch. 50, pp. 743–744, Table 50-2."
       }
     ],
     "optionRationales": [
@@ -668363,7 +668363,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Standardized physical performance testing.** A gain of more than 0.1 m/s in gait speed or more than 1 point on the performance battery is clinically meaningful."
+          "body": ". Standardized physical performance testing.** A gain of 0.1 m/s in gait speed, or of 1 point in the performance battery, counts as clinically relevant."
         }
       ],
       [
