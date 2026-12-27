@@ -37,9 +37,9 @@ Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing h
 
 | What you measure | The test | What a low result means |
 |---|---|---|
-| **Strength, first** | **Handgrip.** If his hand hurts, five chair rises: more than 15 s is low. | Sarcopenia is probable. Start treatment and look for the cause. |
+| **Strength, first** | **Handgrip.** If his hand hurts, or the grip is normal but he rises with difficulty, five chair rises: more than 15 s is low. | Sarcopenia is probable. Start treatment and look for the cause. |
 | **Mass, second** | **DXA** or **bioimpedance (BIA)**: limb muscle below 7.0 kg/m² in men and 5.5 kg/m² in women | Sarcopenia is confirmed. |
-| **Performance, last** | **SPPB** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or 400 m in 6 min or more | Sarcopenia is severe. |
+| **Performance, last** | **SPPB** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or a walk of 400 m that takes 6 min or that he cannot finish | Sarcopenia is severe. |
 
 Without the correction for height, the limits of limb muscle are 20 kg in men and 15 kg in women.
 
@@ -73,7 +73,7 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 | What you find | What it is | What to know |
 |---|---|---|
 | **Good grip and gait, but he eats little** | **Malnutrition** | Low mass with normal function points to malnutrition first. |
-| **Weak grip or slow gait too** | **Sarcopenia** | If he is also malnourished, the malnutrition has usually caused it. |
+| **Weak grip too** | **Sarcopenia** | A slow gait as well makes it severe. If he is also malnourished, the malnutrition has usually caused it. |
 | **Severe weight loss in cancer, HIV or end-stage organ failure** | **Cachexia** | Inflammation breaks the muscle down. The treatment of sarcopenia does not help. |
 | **3 of 5: weight loss, weak grip, slow gait, exhaustion, little activity** | **Frailty** | 1 or 2 of them is prefrail. It can come without muscle disease. |
 
@@ -94,7 +94,7 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 | **Aerobic exercise alone** | No. Walking, swimming, dancing or cycling do not treat it. |
 | **Protein** | It supports the exercise. The proof is weaker. |
 | **Leucine, HMB, omega-3 or creatine** | Some evidence. Leucine and HMB were given inside a complete supplement. |
-| **Vitamin D** | Not proved. It may help in severe deficiency. Below 20 ng/mL the guideline leaves it to you. |
+| **Vitamin D** | Not proved. It may help in severe deficiency, for example below 30 nmol/L (12 ng/mL). Below 50 nmol/L (20 ng/mL) decide by his other needs, such as bone. |
 | **Testosterone** | In men with a low level: more muscle, but hardly better function. More atrial fibrillation, kidney injury and pulmonary embolism. |
 | **Other hormones, pioglitazone, ACE inhibitors** | No. Estrogen with progesterone, DHEA and growth hormone failed. SARMs did not convince. |
 | **Myostatin inhibitors** | Experimental: more muscle, less fat, little gain in function |
@@ -105,7 +105,7 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 **How heavy:** 60% to 80% of the most he can lift once. Then raise the load step by step.
 
-**Strong enough but too slow?** Then train **power**: he lifts the load as fast as he can and lowers it under control. Check his joints first<span class="study-source-link"> (ICFSR, 2025)</span>.
+**Strong enough but too slow?** Then train **power**. Check first for bad hips or knees, orthostatic hypotension and poor balance. He learns the movement slowly for about 2 weeks, then lifts as fast as he can and lowers under control<span class="study-source-link"> (ICFSR, 2025)</span>.
 
 **Exam:** a man of 93 walked with a walker, and after a week in hospital he lies in bed. Physiotherapy can still build his muscle. The hospital stay and the bed rest are themselves causes of sarcopenia.
 
@@ -116,14 +116,15 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 | The patient | Protein a day |
 |---|---|
 | **Another disease** | Up to 1.5 g/kg |
-| **In hospital: acute illness, major surgery or trauma** | At least 1.5 g/kg, unless the kidney or liver forbids it. The book's table estimates less after an injury (1.2 to 1.4) and up to 1.8 in sepsis. |
+| **In hospital: acute illness, major surgery or trauma** | At least 1.5 g/kg. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less. |
+| **Severe stress or sepsis** | Up to 1.8 g/kg |
 | **Kidney disease, stages 3 to 5, no dialysis** | **Exam:** 0.5 to 0.6 g/kg in stages 4 and 5. **Now:** 0.8 g/kg, and more when he is frail or sarcopenic. Not above 1.3 g/kg if the kidney disease may progress. |
 
 All targets in one place: <a href="?chapter=30s&amp;focus=full#protein-purpose">Which protein target applies?</a>
 
 **How he gets there:** normal food first, with a dietitian, because most old people eat too little protein. If that is not enough, add a complete high-protein supplement, not protein alone. An extra portion right after exercise seems best, because old muscle then takes it up most. Training costs energy, so he needs more carbohydrate and fat too.
 
-<p class="section-sources">Sources: <a href="?chapter=49#p737">Hazzard pp. 737–738</a>; <a href="?chapter=55#p832">Ch. 55, p. 832</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=83#p1280">Ch. 83, p. 1280</a>; ICFSR, 2018 and 2025; TRAVERSE, 2023; KDIGO, 2024.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p737">Hazzard pp. 737–738</a>; <a href="?chapter=55#p832">Ch. 55, p. 832</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=83#p1280">Ch. 83, p. 1280</a>; ICFSR, 2018 and 2025; TRAVERSE, 2023; Harrison 22e, p. 2717; KDIGO, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8a56f26a86525647deb9581,mcq-54abfb3201d262c46e1c4f83,mcq-31782ec7576d24363ccf2c35">Asked 3x · 2024, 2020</a></p>
 
 ## The cause, and whether he gets better
@@ -189,8 +190,8 @@ After age 40 he loses about 8% of his muscle per decade. At 70 about 24% is gone
 | Daily protein target | For muscle health in a healthy older adult, aim for 1 to 1.2 g/kg/day rather than the adult allowance of 0.8 g/kg/day. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
 | Low muscle mass with normal function | It points to malnutrition.<br>The Global Leadership Initiative on Malnutrition (GLIM) asks for at least one phenotypic and one etiologic finding. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
 | SARC-F questionnaire | Strength, assistance in walking, rising from a chair, climbing stairs and falls.<br>A score of 4 or more is positive. Specificity is about 95%. | <span class="study-source-link"><a href="?chapter=49#p734">p. 734</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2024</span> |
-| Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more, unless the kidney or liver forbids it.<br>Severe stress or sepsis needs 1.4 to 1.8 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability, 8 or less severe sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: up to 1.8 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 | Gait speed limits | Above 1.2 m/s is desired. Below 1.0 m/s there is a risk of disability.<br>Below 0.6 m/s is slow, below 0.4 very slow. | <span class="study-source-link"><a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
 | A gain that matters | Gait speed up by 0.1 m/s, or SPPB up by 1 point.<br>A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a></span> |
 | Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |

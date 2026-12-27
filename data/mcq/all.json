@@ -118899,7 +118899,7 @@
     "id": "mcq-a06a249f42d8488cf43481df",
     "sourceIndex": 1414,
     "kind": "practice",
-    "q": "An 84-year-old man with sarcopenia and diabetes begins supervised exercise. Kidney function and vitamin D are normal. Despite 1.5 g/kg of protein daily he loses weight on previously sufficient meals. Appetite remains good, chewing is comfortable and assessment reveals no new illness. Which dietary adjustment fits?",
+    "q": "An 84-year-old man with sarcopenia begins supervised exercise. Kidney function and vitamin D are normal. Despite 1.5 g/kg of protein daily he loses weight on previously sufficient meals. Appetite remains good, chewing is comfortable and assessment reveals no new illness. Which dietary adjustment fits?",
     "o": [
       "Raise nonprotein calories",
       "Add a high-protein supplement",
@@ -118923,12 +118923,12 @@
       47
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-18",
+      "release": "v1087",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
       "locator": "Hazzard 8e, pp. 736–737 and Dent et al., International Clinical Practice Guidelines for Sarcopenia 2018, recommendations 4–5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:32:00+00:00"
+      "changedAt": "2026-12-27T04:45:16+02:00"
     },
     "optionRationales": [
       [
