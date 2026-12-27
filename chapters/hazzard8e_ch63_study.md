@@ -41,10 +41,10 @@ If falls, stiffness or autonomic failure came first, see the look-alikes of Park
 In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and executive function often suffer early. Memory is at first better kept than in Alzheimer disease.
 
 - **Fluctuation:** ask about staring spells, daytime sleepiness and incoherent speech. The MMSE can swing by up to **50%** from day to day. Alzheimer disease may fluctuate too, but in advanced stages.
-- **Visual hallucinations** come early and are well formed, such as people or animals. A dementia that begins with taking someone close for an impostor is highly likely DLB.
+- **Visual hallucinations** come early and are well formed, such as people or animals. About two thirds of patients have such hallucinations or misperceptions. A dementia that begins with taking someone close for an impostor is highly likely DLB.
 - **Acting out dreams** (REM sleep behavior disorder, RBD) occurs in **85%** of cases. It is uncommon in dementias without α-synuclein, such as Alzheimer disease.
 - Spontaneous **parkinsonism** eventually occurs in **up to 70%** by the book, **over 85%** by the 2017 consensus. Drug-induced stiffness does not count.
-- **Decline:** the MMSE commonly drops **4 to 5 points** a year, against 3 in Alzheimer disease. Mean survival is **10 years** in autopsy-confirmed cases.
+- **Decline:** the MMSE commonly drops **4 to 5 points** a year, against 3 in Alzheimer disease. Mean survival is **10 years** in autopsy-confirmed cases. In some, death came within 1 to 2 years.
 
 **What counts**
 
@@ -60,6 +60,8 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 
 **Supportive in both:** repeated falls, unexplained syncope, severe autonomic failure such as orthostatic hypotension, systematized delusions, depression, hallucinations of other senses, medial temporal lobes relatively kept, low occipital uptake.
 
+A **MIBG scan** shows the sympathetic nerves of the heart. In DLB they are lost.
+
 - **Probable** DLB is dementia with two core features, or one core and at least one suggestive feature. Two core features are enough, without MRI, PET or sleep study.
 - **Possible** DLB is one core feature alone, or only suggestive features.
 
@@ -67,7 +69,7 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 
 **Exam:** orthostatic hypotension was credited, not slow temporal waves on EEG.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=57#p871">Ch. 57 p. 871</a>; McKeith et al. DLB Consortium fourth consensus report, 2017</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=57#p871">Ch. 57 p. 871</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Harrison 22e, p. 3493</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-11cd4c7df5f06368806ea398">Asked 7x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## What to give in Lewy body dementia, and what never
@@ -120,7 +122,7 @@ In **Parkinson disease** the tremor is at rest, the start is often one-sided, an
 | Falls, often backward. Vertical saccades slow or incomplete. | **Progressive supranuclear palsy (PSP)**<br>Falls are the first sign in 60%. Abnormal eye movements are the **hallmark**. Failing to look **down** is more specific than up. |
 | A stiff, dystonic arm, often on one side. | **Corticobasal degeneration (CBD)**<br>Finger jerks on tapping, cortical sensory loss, sometimes an **alien limb**. Saccades start late but run at normal speed, often horizontal. |
 
-- **MSA:** the tremor is postural, not at rest. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
+- **MSA:** the tremor is postural, not at rest. It begins at a mean age of 54. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
 - **PSP:** the trunk is stiffer than the limbs. He is apathetic and thinks slowly, but memory is usually kept. Early on the vertical gaze palsy spares the oculocephalic (doll's-eye) reflex.
 - **CBD:** apraxia, commonly on both sides (Harrison: asymmetric).
 - **Levodopa** helps about **one-third** in MSA, only early on. In PSP it helps some, for a time, and in CBD a minority.
@@ -139,7 +141,7 @@ Stockings, salt and fluids may help, then **midodrine** or **fludrocortisone**.
 
 ### Care and course
 
-In PSP he is impulsive and lacks insight, so teaching alone may not prevent falls. Dysphagia is common.
+In PSP he is impulsive and lacks insight, so teaching alone may not prevent falls. Dysphagia is common. It affects 46% within the first 5 years.
 
 In CBD clonazepam may help myoclonus, and botulinum toxin occasionally a dystonic limb. Cholinesterase inhibitors have no basis.
 
@@ -150,6 +152,8 @@ Survival is typically **6 to 10 years** in MSA, and in PSP from diagnosis.
 - First exclude causes such as alcohol, phenytoin, lithium and hypothyroidism. Measure vitamins B1, B12 and E.
 - With **subacute cerebellar ataxia**, consider **paraneoplastic** causes.
 - An affected relative, or a start before age 30, speaks against MSA. Consider hereditary ataxia and genetic counseling.
+- Hereditary (spinocerebellar) ataxias are dominant, often from an expanded repeat.
+- Other diseases to consider: mitochondrial disease, Huntington disease, leukodystrophy, Friedreich ataxia, prion disease and the fragile X premutation.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p985">985–986</a>, <a href="?chapter=63#p991">991–993</a>, <a href="?chapter=61#p939">Ch. 61 pp. 939–941</a>; Harrison 22e, pp. 3487–3488, 3492, 3533, 3537, 3547; Wenning et al., MDS diagnostic criteria for MSA, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-300e85c3df241e45f364fa87,mcq-09dd973c12abe37ee635c2e7,mcq-4856c7ff9699788b6989204c">Asked 4x · 2026, 2024, 2023, 2020</a></p>
@@ -199,22 +203,24 @@ Three **primary progressive aphasias**:
 
 **Amyotrophic lateral sclerosis (ALS)** combines **upper and lower motor neuron** signs: wasting and fasciculations with spasticity and brisk reflexes. Sensation, bladder, bowel and, until very late, eye movements are spared.
 
-Progressive lower motor neuron signs in at least two body regions are enough once mimics are excluded<span class="study-source-link"> (Gold Coast criteria, 2022)</span>. A weak, wasted tongue argues against a cervical spine cause, except a foramen magnum lesion.
+Progressive lower motor neuron signs in at least two body regions are enough once mimics are excluded<span class="study-source-link"> (Gold Coast criteria, 2022)</span>. So are upper and lower motor neuron signs together in one region. A weak, wasted tongue argues against a cervical spine cause, except a foramen magnum lesion.
 
 **About 25%**, more often older patients, begin with slurred speech or dysphagia. About **50%** develop frontotemporal symptoms.
 
-Up to **45%** develop **pseudobulbar affect** (uncontrolled laughing or crying). Crying with low mood, guilt and lost interest suggests depression.
+Up to **45%** develop **pseudobulbar affect** (uncontrolled laughing or crying). Where available, dextromethorphan with quinidine is approved for it. Crying with low mood, guilt and lost interest suggests depression.
 
 - **Coughing at meals and weight loss:** assess swallowing, because aspiration can kill. Discuss **gastrostomy** early.
 - **Riluzole** extends survival and delays the need for ventilation.
 - **Tofersen**, intrathecal, is first-line in progressive ALS with a pathogenic *SOD1* mutation. Warn of serious adverse events<span class="study-source-link"> (EAN, 2024)</span>.
 - **Noninvasive ventilation** eases respiratory insufficiency for weeks to months.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>, <a href="?chapter=31#p445">Ch. 31 p. 445</a>, <a href="?chapter=31#p447">447</a>, <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>; Harrison 22e, pp. 3521, 3524; EAN ALS guideline (Van Damme et al.), 2024; Turner, Gold Coast ALS criteria, 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p932">Ch. 60 p. 932</a>; <a href="?chapter=63#p991">Hazzard p. 991</a>, <a href="?chapter=31#p445">Ch. 31 p. 445</a>, <a href="?chapter=31#p447">447</a>, <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>; Harrison 22e, pp. 3521, 3524; EAN ALS guideline (Van Damme et al.), 2024; Turner, Gold Coast ALS criteria, 2022</p>
 
 ## Weeks after a blow to the head
 
 An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsciousness under **30 minutes** and post-traumatic amnesia under **24 hours**.
+
+**The GCS** adds up eye opening (1 to 4), speech (1 to 5) and movement (1 to 6). A total of 9 to 12 is a moderate injury, below 9 a severe one.
 
 **Three causes**
 
@@ -226,7 +232,7 @@ An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsc
 
 Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs urgent reassessment. If confirmed, consider immediate CT. With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
-<p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3572, 3575; NICE NG232 head injury guideline, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3572, 3575; NICE NG232 head injury guideline, 2023; Harrison 22e, p. 3571</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-14a74b272deb47e84ad4ed44">Asked 1x · 2024</a></p>
 
 ## First seizure in old age
@@ -262,7 +268,7 @@ Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**
 - **Alpha-synuclein:** Parkinson disease, Lewy body disease (cortical bodies lack dense core and pale halo), multiple system atrophy.
 
 - ***C9orf72***, a hexanucleotide repeat, is the major familial cause of frontotemporal dementia, ALS or both.
-- Also familial: ***MAPT*** (tau, mean about age 52) and ***GRN*** (progranulin). ***GRN*** usually begins later, sometimes with one hemisphere massively shrunken.
+- Also familial: ***MAPT*** (tau, mean about age 52) and ***GRN*** (progranulin). ***GRN*** usually begins later, sometimes with one hemisphere massively shrunken. *VCP* is rare, with muscle disease and early Paget disease of bone.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard p. 984</a>, <a href="?chapter=63#p986">986–988</a>, <a href="?chapter=63#p990">990–991</a>, <a href="?chapter=63#p993">993</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bdc90ebe3c1c31ceaf06284d">Asked 1x · 2024</a></p>
@@ -294,7 +300,7 @@ Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**
 | Lewy body or Parkinson disease dementia | Dementia more than 1 year after the motor signs is Parkinson disease dementia (PDD).<br>Dementia first, or within 1 year of them, means dementia with Lewy bodies. | <span class="study-source-link"><a href="?chapter=57#p870">Ch. 57 p. 870</a>, <a href="?chapter=61#p939">Ch. 61 p. 939</a></span> |
 | Protein in frontotemporal lobar degeneration (FTLD) | Tau in nearly half of cases, TAR DNA-binding protein 43 in about as many.<br>Pick disease usually has three-repeat tau. Supranuclear palsy has four-repeat tau. | <span class="study-source-link"><a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a></span> · <span class="exam-chip">2024</span> |
 | Postconcussive syndrome | It follows 30% to 80% of brain injuries, and severity of the injury does not directly predict it.<br>Symptoms usually resolve but may persist indefinitely. | <span class="study-source-link"><a href="?chapter=63#p995">p. 995</a></span> · <span class="exam-chip">2024</span> |
-| Concussion, or mild head injury | First Glasgow Coma Scale 13 to 15.<br>Unconsciousness under 30 minutes, amnesia under 24 hours. | <span class="study-source-link"><a href="?chapter=63#p994">p. 994</a></span> |
+| Concussion, or mild head injury | First Glasgow Coma Scale 13 to 15.<br>From 9 to 12 the injury is moderate, below 9 severe.<br>Unconsciousness under 30 minutes, amnesia under 24 hours. | <span class="study-source-link"><a href="?chapter=63#p994">p. 994</a></span> |
 | Amyotrophic lateral sclerosis (ALS) | Upper and lower motor neurons are lost together.<br>Only 50% survive 3 years. Riluzole extends survival. | <span class="study-source-link"><a href="?chapter=63#p991">p. 991</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–995</a></p>

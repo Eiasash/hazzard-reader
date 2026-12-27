@@ -326703,32 +326703,6 @@
         }
       ]
     },
-    "study/46s/row/4f2d3b3ed9f98a336db8@4f2d3b3ed9f98a336db8ccb60a7365a62af42a3345e8b44fa7ebc6b6508ce2c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Waterproof inert Hydrofibers Pads wafers ropes",
-      "sha256": "64aae1e8ebeebb339ffdb356d929b2d16543b61d8164f009fd56ae2e879d7a39",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 694",
-          "firstSix": "Hemostatic properties",
-          "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
-        }
-      ]
-    },
-    "study/46s/row/52b84eb387f4a5bd61ee@1707c1a42221374f4f829edb932f0da43f1a4caca2c68c57ad40f1942a37b0af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Comparative controlled studies evaluating the use",
-      "sha256": "bd6618c38bbbfa73e5f545aab35b206408b8978af10bec0a3db3597f9b3ea640"
-    },
-    "study/46s/row/52b84eb387f4a5bd61ee@6b13abaea683b269f9faebabccc3702108441628fe38468ba9252a40a0a9fe7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Biosurgery is the application of maggots",
-      "sha256": "b3a0b6d11505f64e335be8e54f25f2a663d89e150240858ebfb56928a06f9677"
-    },
     "study/46s/row/5d6b0840e998cb258ceb@227032e279b7bd8577737dfa111b53d1784d2e032949b71c873319c3fd1f223b": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
@@ -326746,26 +326720,6 @@
       "locator": "p. 684",
       "firstSix": "Use of footstools and the foot",
       "sha256": "390dff33d4927e77a8ebad85ae5cc1e0a44ad6137ae45537cfda58fe9252ed36"
-    },
-    "study/46s/row/6e2d0657f0883e37213c@6e2d0657f0883e37213c41c098929b06b6a15e70f422e180d3049dcecec28685": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A PI should be surgically debrided",
-      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 696",
-          "firstSix": "It is the most rapid form",
-          "sha256": "f646b796df87ba9b69273a23c3b2cbc31f9309cc5c91830f9c1c8c2a22b8cf67"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 696",
-          "firstSix": "Debridement of wounds may be done",
-          "sha256": "2fcb1b0c97f04f26b3ca706fc8bd86eee0a4bf72616a4c8b85002343b5f5c194"
-        }
-      ]
     },
     "study/46s/row/70f81d75579013b9eccd@70f81d75579013b9eccdc1dd945e80ea520598469ccd1ade0c5876e89eb50d59": {
       "source": "Hazzard 8e",
@@ -326849,18 +326803,6 @@
       "firstSix": "Color changes do not include purple",
       "sha256": "ca752c03b6fc55631e7440da3600a7eb83c08a36ae53120d2ad932b87017ebbf"
     },
-    "study/46s/row/94848076ac51360b61a3@049aa95f0eb49ce1807a15cd87713820b511278672be89ddf7dc68df8eb01abf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "Improvement rates for stage 3 and",
-      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
-    },
-    "study/46s/row/94848076ac51360b61a3@eda4e088b13819c65a104c52997dd1cce5d6435090b1c1c14937743a1bf6daf0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "Improvement rates for stage 3 and",
-      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
-    },
     "study/46s/row/9865fb54cc143faf2e7b@24d305dff57b963fcbfb5df3d80212e4f329ea194edaf9368ef8263a130ae787": {
       "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
       "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
@@ -326896,52 +326838,6 @@
           "locator": "p. 695",
           "firstSix": "HBOT can also be utilized to",
           "sha256": "0a841683efb061870d3ae0ab1585603b1f6611940270f262bbd06f63339215bf"
-        }
-      ]
-    },
-    "study/46s/row/a0fc4cdc1a7574bc7872@e4732fde4d5603e76ac20ae1e65bab0fb17e35fcd1c73f7ec3ea3f29cdc0f430": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Nanocrystalline silver can be inhibited when",
-      "sha256": "63a1b74781442cb9059cca8cfcd2838c59cfec8073a8b4e2ff37a0357171c001"
-    },
-    "study/46s/row/a0fc4cdc1a7574bc7872@f453c9c77ededa8f71726a597572d6ab7b33a839f06219c02f8e530202e25fd7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Enzymatic debridement involves applying a concentrated",
-      "sha256": "d02c8e088af1805fb9b35960de05413e805fc73e4b43af0cb695e830c48d072b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 696",
-          "firstSix": "The main enzymatic ointment available in",
-          "sha256": "41d4c8e2802d96339fe68894b9c1586c38c4ee231dcc7b28c47c54254d6645a3"
-        },
-        {
-          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "Osmotic Hyperosmotic dressings honey gels help",
-          "sha256": "a3e34fb3940559b8aa6859527bc7b8ff288b3fb32cb79d44025c5663f6d13a43"
-        }
-      ]
-    },
-    "study/46s/row/a0fc4cdc1a7574bc7872@f90086052bea33fd004c2d3ece25b1329cfff0164fa97f2352ddaf42ec7726d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "bed quickly is important and more",
-      "sha256": "aa67ed0f8c5ef259f89804afac59cd4571a8a8254a18d17baa954fa577dc4424",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "Osmotic Hyperosmotic dressings honey gels help",
-          "sha256": "a3e34fb3940559b8aa6859527bc7b8ff288b3fb32cb79d44025c5663f6d13a43"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 696",
-          "firstSix": "It is the most rapid form",
-          "sha256": "f646b796df87ba9b69273a23c3b2cbc31f9309cc5c91830f9c1c8c2a22b8cf67"
         }
       ]
     },
@@ -327123,26 +327019,6 @@
       "firstSix": "These dressings are changed every 3",
       "sha256": "a617c5702c908bc8f9e0623e7cb7342fb180701c6ca2d30fc8ab6bdc47cba338"
     },
-    "study/46s/row/e371300e064f70fbdaaa@a1b986d0ad5cdfe046268348063209b9bb1dd68434e7b035784e0cd9c7e5e927": {
-      "source": "Harrison 22e",
-      "locator": "p. 2181",
-      "firstSix": "Other types of dressings include hydrocolloid",
-      "sha256": "e74d5f4bf7a93451472b0002cdb7ce2218f5a6e246ca541114dc4292857946ab",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 694",
-          "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
-          "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
-        }
-      ]
-    },
-    "study/46s/row/e371300e064f70fbdaaa@fb494c6416d07ca257af89f8e143003e8217876a5e906375bbb2dcbb9a8f9bcd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
-      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
-    },
     "study/46s/row/e4eb8b9f376253c4e994@e4eb8b9f376253c4e994ab43d86f49932d426b6acdb963ee51af8aeca8f31b6b": {
       "source": "guidelines/FlenHealth-Flaminal-FAQ.html",
       "locator": "section: Flaminal ®",
@@ -327160,32 +327036,6 @@
           "locator": "PDF p. 6",
           "firstSix": "absorb fluid and provide a moist",
           "sha256": "d0f8a313955b6bc4cc423f60e9e823753e1e8e978f0036d29b23fde869784262"
-        }
-      ]
-    },
-    "study/46s/row/ed956e4fd711d2bfb2f4@b68cb9e50c16b517554cd1b98782e16ed34c2c46aaef1e8e4156e48100f738d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "May dry out should not be",
-      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
-    },
-    "study/46s/row/ed956e4fd711d2bfb2f4@e6fa3b20ee68ef8aedb500bc8be8c9246eb99f036140b15d47be70dc07c6f494": {
-      "source": "Hazzard 8e",
-      "locator": "p. 694",
-      "firstSix": "Some require wound irrigation for nontraumatic",
-      "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 694",
-          "firstSix": "Hemostatic properties",
-          "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 694",
-          "firstSix": "May dry out should not be",
-          "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
         }
       ]
     },
@@ -327536,26 +327386,6 @@
       "locator": "p. 687",
       "firstSix": "These PI cannot be staged using",
       "sha256": "32f727a30f1c3aef20709c5e897e98868bcbd21d7370411a5be357731d64ccd6"
-    },
-    "study/46s/sentence/25920ec9eb33dc886fd5@25920ec9eb33dc886fd5bfb563e0fdf6e72177ddf6c1e4945b75e5949af456fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Protein calorie malnutrition in which the",
-      "sha256": "7e30d457fc1d1eabc8e4b55a3803f805db633dfee7a6093615b43c95a51b4fec",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 681",
-          "firstSix": "However obesity also creates risk for",
-          "sha256": "2a89ff01e51f095a432aec7b8b10684164bcdec9da2fec9a818ffe4c00ca7788"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 681",
-          "firstSix": "The soft tissue of the severely",
-          "sha256": "99742718437a235ea8bbfe88b05e7122da9db9967621e3a35d06738e0baeb693"
-        }
-      ]
     },
     "study/46s/sentence/25f7aab47c8d9a219fd4@25f7aab47c8d9a219fd4e9c3d9c8a5d5095a5bbb0d76a31cbff31a9eed743fba": {
       "source": "Hazzard 8e",
@@ -345196,18 +345026,6 @@
         }
       ]
     },
-    "study/59s/row/6472dc994f1f4b85eefc@81f9028858242f7f1310cc8e0354677ecf7a9e3a305d4659ce4e46e8e46cfafb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 917",
-      "firstSix": "Sachdev PS Blacker D Blazer DG",
-      "sha256": "bccbdbcac33e9a006662305a2bc8691d512fcfa069044729362fa3f2d7fb3cdb"
-    },
-    "study/59s/row/6472dc994f1f4b85eefc@ae728ee8ee76d624f9756d0548fcb7b4d2249d1c8a9f7b7cefe90afe21eae84e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "An objective cognitive assessment either a",
-      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633"
-    },
     "study/59s/row/64b7a6b770009bf1d372@64b7a6b770009bf1d3729255b09e702b80b511cba7cb86ecc3685a6efa9d2b79": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
       "locator": "section: References",
@@ -345366,26 +345184,6 @@
       "firstSix": "RR for dementia 95 CI Risk",
       "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
     },
-    "study/59s/row/8d0d5fb40e15318ad7c8@8d0d5fb40e15318ad7c8a127d86f865a55fed17b4d3464855d553730b842cf59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 900",
-      "firstSix": "CLINICAL PRESENTATION The most common clinical",
-      "sha256": "05c3bb3e89c580e1f327176e77d5200d6f68321bd4f23ffbb538f329774e31d5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 895",
-          "firstSix": "Insidious onset over months to years",
-          "sha256": "ddb82f507cfd3134d036b600eb81a5601ffbc92b2ba6189555f8f3bc6daa9aa4"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 908",
-          "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-          "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
-        }
-      ]
-    },
     "study/59s/row/8d1deacc08e3193a8e5a@0467a6922d604b5f8101025a537af3aca8bd37089a520771927f08ed738bceac": {
       "firstSix": "In addition there is no high-quality",
       "locator": "PDF p. 5",
@@ -345507,18 +345305,6 @@
       "locator": "section: References",
       "firstSix": "The patient must be at or",
       "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
-    },
-    "study/59s/row/b358e166f3f491fae02c@1c197793b3d7aaf470ddbb3081f871d7e2ef77eba94bb6a987879038dad24799": {
-      "source": "guidelines/NEJM-2023-vanDyck-lecanemab-early-Alzheimer-disease-Clarity-AD-fulltext-AAGP-copy.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "The adjusted least-squares mean change from",
-      "sha256": "86c667e42a372a0a3265f2ad19ecfffc83472b1df5cb58eecae6df9f7a1d7b89"
-    },
-    "study/59s/row/b358e166f3f491fae02c@818f22cbd6fa694b6e0e4968d6c4f7435a5e990d5ad1ebd2cb2d509ad115ee0e": {
-      "source": "guidelines/NEJM-2023-vanDyck-lecanemab-early-Alzheimer-disease-Clarity-AD-fulltext-AAGP-copy.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "In the lecanemab group the incidence",
-      "sha256": "877122c95fb4fe79f92ff0b58164bd4f52369a427f4f8094690641b5eef2e782"
     },
     "study/59s/row/b41dbf8bc670e18b33c5@b41dbf8bc670e18b33c5804abb84e7a16f2c3f0d70bdd5238595cccee20e0e4a": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
@@ -348982,46 +348768,6 @@
       "firstSix": "Psychotropics should be used only after",
       "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
     },
-    "study/60s/row/e887678f466e0537d8cd@388bde6ef3f0779ed4d90cf84ff5b31a1f88bb7fd7333ac6ae33fc3aeaea8766": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "They should be avoided due to",
-      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 931",
-          "firstSix": "The exception is use in emergency",
-          "sha256": "2089343d3923d7a4db05794dbefb98a64cd76de44555fb3f09b4fcf039b058b8"
-        },
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
-          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
-        }
-      ]
-    },
-    "study/60s/row/e887678f466e0537d8cd@ae03694dbda97c933154e4a38239f5602f9ac2e1ef879b9cd62625a5a6438657": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "They should be avoided due to",
-      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 931",
-          "firstSix": "The exception is use in emergency",
-          "sha256": "2089343d3923d7a4db05794dbefb98a64cd76de44555fb3f09b4fcf039b058b8"
-        },
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
-          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
-        }
-      ]
-    },
     "study/60s/row/fea3a4fab04cadc1d21e@2673b8caaf3f173a9ca5adcf95a73bda3b52b329c34fb9c9385f332206ae37c4": {
       "source": "Hazzard 8e",
       "locator": "p. 927",
@@ -350937,40 +350683,6 @@
           "locator": "section: Orthostatic hypotension",
           "firstSix": "Wearing an abdominal compression bandage during",
           "sha256": "e74ad9c38229ce63638d0255a124a31850bffbe0ecd4d111c1bdac52de545f36"
-        }
-      ]
-    },
-    "study/61s/row/aad04bcb17d0a59b9624@9c7bdf9cd03eb9973d710f20230433426ac918dfd4b0652b3219d5a3362e3928": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "Three of the most helpful clues",
-      "sha256": "9558566f27139eab9e7a62f073f4fed1be9e38a5adf745409e48ea48579f5ae8",
-      "also": [
-        {
-          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Clear and dramatic beneficial response to",
-          "sha256": "e2f4c79275e3bd43ab3c54d1538cec2e272fb4c44263b23d4d71068990e6979f"
-        }
-      ]
-    },
-    "study/61s/row/aad04bcb17d0a59b9624@a38a93cf1106ced96f9d35ce22fb41961acd4002d7dbcd83791f3a1c365422f8": {
-      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Mild changes do not qualify",
-      "sha256": "8bd66aee9d4ea93ea6e53c98a7fde517b35dd73c6399a95acaf4ac52e9b754ee"
-    },
-    "study/61s/row/aad04bcb17d0a59b9624@c8d0b578bf1aeb9713ca282f2c2e3d9020cadb99674e804470b01377cf13a9dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "Three of the most helpful clues",
-      "sha256": "9558566f27139eab9e7a62f073f4fed1be9e38a5adf745409e48ea48579f5ae8",
-      "also": [
-        {
-          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Clear and dramatic beneficial response to",
-          "sha256": "e2f4c79275e3bd43ab3c54d1538cec2e272fb4c44263b23d4d71068990e6979f"
         }
       ]
     },
@@ -460130,12 +459842,6 @@
         }
       ]
     },
-    "study/63s/row/3d8508d8fecabd1439f6@bef351ab65757670b2f59108bd500a00a7f950475674749c02fc0315cf884a1c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "and an initial GCS of 13",
-      "sha256": "24d4abdd6eadbe1f90f438dfbdb0223bd3842f429e374a8ce3c780ccb84ccefb"
-    },
     "study/63s/sentence/0d453405be10944953bd@0d453405be10944953bd3106622c594db1dd556d509597263eba2af7c8865235": {
       "source": "Hazzard 8e",
       "locator": "p. 992",
@@ -461047,12 +460753,6 @@
           "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191"
         }
       ]
-    },
-    "study/63s/row/3d8508d8fecabd1439f6@24c36748441ac2e33738ed73cd80511a7cc86514658ba5984da3f2d5372df1a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 994",
-      "firstSix": "Mild TBI synonymous with concussion and",
-      "sha256": "3c55359d297737695b3b2d65e1a75d3fdd5a74e13833ad05f3bae27716917656"
     },
     "study/63s/sentence/a2cd6ac4b33cf0fdff6c@a2cd6ac4b33cf0fdff6c0ff9cdc2a9b565498c1e3651e45a56a1f0b25bb57720": {
       "source": "Hazzard 8e",
@@ -557648,26 +557348,6 @@
         }
       ]
     },
-    "study/61s/row/429e09b4a502a3c2d133@5a50f3a6708b70f0aab6cf3b0c5b47dee3e11ef5dfeb5ab4d36b9968d10a999e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Peak-dose dyskinesias occur when the plasma",
-      "sha256": "2e8bb8fb3faedfc9e75aaedbb16fba786108427a8b43a5cf514e8f3ddc13e20b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 946",
-          "firstSix": "Reducing the individual dosage can resolve",
-          "sha256": "a958c65e7895547c9943192ae046eb441863f52ecf9d446f617972420be1d448"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 946",
-          "firstSix": "However the patient may need to",
-          "sha256": "df247949269b2d48f659d37d4397ff9633a8fb7ffbbd3faba59fce480a97b847"
-        }
-      ]
-    },
     "question/mcq-aab446babb95527aeafccf25/option/3@4b3363106fcc780b548f65dda66e6213e45f3ba86c85f51a2a747b6e76830cf2": {
       "source": "guidelines/PMC11447035-German-2024-Parkinson-withdrawal-guideline-fulltext.xml",
       "locator": "section: The akinetic crisis in Parkinson’s disease",
@@ -561162,12 +560842,6 @@
         }
       ]
     },
-    "study/61s/row/429e09b4a502a3c2d133@555389cbaf8c7573c8fddc357f919da5028cd724210f868f414de905eba0cd86": {
-      "source": "Harrison 22e",
-      "locator": "p. 3501",
-      "firstSix": "They are not troublesome when mild",
-      "sha256": "feb45e9c2808a5000638d2ccbccca72a9a87ba3719f2c1cca2c723a99a6a1d2b"
-    },
     "question/mcq-bcad2ae9ed5d8f6005ec7700/option/1@41cd13cb01a2aacae15f935670985f6e2d1b6eb65174a6dc41414ad2898a9e1f": {
       "source": "Hazzard 8e",
       "locator": "p. 714",
@@ -561563,12 +561237,6 @@
       "locator": "p. 945",
       "firstSix": "Once daily dosing is now possible",
       "sha256": "b8470fc0e00f35999e25d1ce2a27c2adb38dcca3ec26bf42f4bd6171f61a5ac0"
-    },
-    "study/61s/row/429e09b4a502a3c2d133@85cfb4c272dc31a48f1d9712500a03532c079b93e02eb20405c0da1cab26520e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "An alternative approach is to add",
-      "sha256": "b89fed80f33d76c41549e481993173b809caf222cb06a77019ec2a71f8ff0b85"
     },
     "question/mcq-2ae48a5cfa3e3bd8c750803a/option/2@8e1560d2ec8ba87b7ac69a105c5f705a3e565f8268bec8fdcd6ffdb1918737ef": {
       "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html",
@@ -624451,6 +624119,1582 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/46s/sentence/1373de8c74a6e6960ac3@1373de8c74a6e6960ac3bbf218dfef732835b6eb4f22a8229564c8412d5bb58f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Antiseptic cleansing solutions include hypochlorous acid",
+      "sha256": "40e64a5e8e2b90f3d1c52374fb6e86a793180866c5a6c0b63ae1debd9c442c07"
+    },
+    "study/63s/sentence/66651c623ab0605db815@66651c623ab0605db8159adbaf2f1abf6e08c87b9038ea07e75f642fd01f2ef4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3493",
+      "firstSix": "skin deposition of o-synuclein iodine-123-meta-iodobenzylguanidine MIBG",
+      "sha256": "eeb5995183072938b74912ea67e0cab43052c8da7db119922e855fd3e8c4e4ab"
+    },
+    "study/61s/row/e2c24565d84d653bb920@a38a93cf1106ced96f9d35ce22fb41961acd4002d7dbcd83791f3a1c365422f8": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Mild changes do not qualify",
+      "sha256": "8bd66aee9d4ea93ea6e53c98a7fde517b35dd73c6399a95acaf4ac52e9b754ee"
+    },
+    "study/59s/sentence/c6f6ea7e0013e4fde782@c6f6ea7e0013e4fde78277be48b8011892ad5f3905af49dfce8e1a31918f158a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Compared to controls World War II",
+      "sha256": "3415fe6f79f01560b2f162d6ce021ff7ce6fa9363c8ef6547166d0c985b075b1"
+    },
+    "study/60s/sentence/7d9dc0cb0d3fe7f47130@7d9dc0cb0d3fe7f47130632090b90918f09ddb96b686839ad09bbade8f3e2e59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Be mindful that isolated neuropsychiatric disturbances",
+      "sha256": "1ac4dbf174942d2b07e40d3abfc7a98cf4bb2140cb64f800d2628e9fc7e8cc84"
+    },
+    "study/63s/sentence/6973d77d5513dce600f8@6973d77d5513dce600f8e627a08c6cabcdcdc3ba7ccd6807023e7639e42309d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Severity of head injury is defined",
+      "sha256": "570642ad96868044225171439a171a15989068cb4b5f9a0774a0dfd10f67840e"
+    },
+    "study/46s/sentence/fa0cecad437bbdd67056@fa0cecad437bbdd67056743a8a2204b86967b446da3deaad4fb93434ed57b9ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "0ec5a11d9a9f24f3fa4499a097a13005e992f09de3aea9e1cf0a9a12c8583a70"
+    },
+    "study/46s/sentence/79a6f0afa8f969ce9166@79a6f0afa8f969ce91663f42ba7f2b06c17629ee08aa8d31d371d0378d94723a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 679",
+      "firstSix": "About 70 of PIs occur in",
+      "sha256": "43d127c9f8a1604354c9f90b0303f985054b3649467825707967560d8616c1b3"
+    },
+    "study/63s/sentence/41b99db57fee34de9a17@41b99db57fee34de9a17a20d31be0889e535af56c03a3fc5713d4bb64d09af27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "About two-thirds of DLB cases will",
+      "sha256": "33e9a5fb78f9ea206d6b8c3f634752f21f214e5d7d26353d189a8b22e0f9cf0d"
+    },
+    "study/61s/sentence/b853af22d3a856ba7f07@b853af22d3a856ba7f07df2c932fdadd97d556183770da8a5f670a1a267f9efa": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The presence of either olfactory loss",
+      "sha256": "dad68330b394b0bb76b5bbe6733db5e8b29c820871dce58ea6ce3a98197d6e4f"
+    },
+    "study/59s/sentence/738800ff684859fb6d01@738800ff684859fb6d015adba2020f2e95708c23b12686ca1035269e539927e3": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "In patients with advanced dementia the",
+      "sha256": "da37e514b4d4986849f713e391ddd78455ddeaac6af3519101361e1352d90d27"
+    },
+    "study/46s/sentence/98a80084cf065792b91d@98a80084cf065792b91d0c2cf32064ba1eeb30618401b3ef5dd9f2a90886a9b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Thus the long-term outcomes have not",
+      "sha256": "8643603270e942c73d5b43fd7536a1aba13e6bbb917f0a41b60d68bc34d8a5e0"
+    },
+    "study/60s/sentence/d2a762b8d4fd3f997464@d2a762b8d4fd3f997464caae1d2dbdb22307f338d9e1c5f4fea6c1b21fdc25a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Have a plan in place to",
+      "sha256": "a762434879a58ce1691d0193c9308405cbbb955a1984035bb46f7908f997d5b4"
+    },
+    "study/59s/sentence/4812e4fa9a07ecac0f50@4812e4fa9a07ecac0f50c90ab74d80720134acad1363776a113d0e459c04a303": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/59s/sentence/8adb59c625410b9409c2@8adb59c625410b9409c213c5e4357c23a251094a7f42cdceaeebcb7a7147bcda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "Sporadic CAA is observed in 80",
+      "sha256": "8ef589b67ae6dc7e83d2cb44361c7330398276d76d879bf0b707969bb0714087"
+    },
+    "study/59s/sentence/66470456015f8ccd376d@66470456015f8ccd376dfb0ec3663f4c5b35b4bf6020f915fca0818617726ccd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 899",
+      "firstSix": "The generation of Aβ from APP",
+      "sha256": "53fa74207364f9286450917fb97f0d245af291e8327147ca514177f87ed79dd8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 899",
+          "firstSix": "The β-cleavage is the rate-limiting step",
+          "sha256": "0508e2b1698824432f9ee09b28634d150f8f9d83661cd468b4c277127cec35d6"
+        }
+      ]
+    },
+    "study/61s/row/493e1a6cf1935f2a5d10@fb0040244d8730c549b657d0549eb94780ea0fffa85d52cf75b1a0158ae1e34a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Peak-dose dyskinesias occur when the plasma",
+      "sha256": "2e8bb8fb3faedfc9e75aaedbb16fba786108427a8b43a5cf514e8f3ddc13e20b"
+    },
+    "study/46s/row/b1ba24c5c417924f2053@b1ba24c5c417924f20538e71f540881f2b44ea69f2aac51a291460d332626f55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "If anaerobic infection is suspected metronidazole",
+      "sha256": "965a1f83383e0dd6c195e5f2a2911eabb88a26543048fa276a03c261b6e76b5e"
+    },
+    "study/61s/sentence/dbd4102b3fdc0a7654e3@dbd4102b3fdc0a7654e3baff5ccadc3ad5e56f7c8e9d198f9b602e893c35d847": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The presence of either olfactory loss",
+      "sha256": "dad68330b394b0bb76b5bbe6733db5e8b29c820871dce58ea6ce3a98197d6e4f"
+    },
+    "study/46s/sentence/c783d83723150a234fda@c783d83723150a234fda86698aa402431b4a9d69d6c3febcb396a77ea8c3e81c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Of those persons with PI who",
+      "sha256": "b97847c7795a004959353193a2562b8bc4181502931b9390d92212ac2e8a503c"
+    },
+    "study/59s/sentence/be2cf01057da17569c3f@be2cf01057da17569c3f921f8ee6ca3b7c6f852101f694bed655ca242a81b0a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Screening questions such as Does your",
+      "sha256": "4f774a6784bdc16eafa534ec63990db273725b527bc53ae2ab3498ba26dc2834"
+    },
+    "study/60s/sentence/dd41481387cd779456de@dd41481387cd779456de93ab4881663da64f16904ea8861abf97ee871eb106d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 919",
+          "firstSix": "NPS are broadly categorized into four",
+          "sha256": "880a9b5551125c8d092717330a8bfe978740d5c0f390439873a753b4f7d93330"
+        }
+      ]
+    },
+    "study/60s/row/ebeb1f08a989f318aec1@ed6da887740fd18c59e84ecfeab7c53c8d10ac49f4fb3f706982cdfe92ce2342": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/59s/row/5f8c34fc3f6b17857946@987a01178f3438ff0503b9ecb6f05375f9df3e7368fedc38e4f1f55a41e1471d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Worsening of behavior and cognitive symptoms",
+      "sha256": "bf44e521b7a2d40136f573104147c87a3f4122ccc432ddb0779078e7dff54ff8"
+    },
+    "study/60s/sentence/5f6c8468378f91f35f8b@5f6c8468378f91f35f8bbe8d5c7b2d701f94f5c57b2cd9fbb9e31c86464f9555": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 919",
+          "firstSix": "NPS are broadly categorized into four",
+          "sha256": "880a9b5551125c8d092717330a8bfe978740d5c0f390439873a753b4f7d93330"
+        }
+      ]
+    },
+    "study/60s/row/ebeb1f08a989f318aec1@ae03694dbda97c933154e4a38239f5602f9ac2e1ef879b9cd62625a5a6438657": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "They should be avoided due to",
+      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 931",
+          "firstSix": "The exception is use in emergency",
+          "sha256": "2089343d3923d7a4db05794dbefb98a64cd76de44555fb3f09b4fcf039b058b8"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
+          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
+        }
+      ]
+    },
+    "study/59s/row/aea7081b247bdb900553@818f22cbd6fa694b6e0e4968d6c4f7435a5e990d5ad1ebd2cb2d509ad115ee0e": {
+      "source": "guidelines/NEJM-2023-vanDyck-lecanemab-early-Alzheimer-disease-Clarity-AD-fulltext-AAGP-copy.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "In the lecanemab group the incidence",
+      "sha256": "877122c95fb4fe79f92ff0b58164bd4f52369a427f4f8094690641b5eef2e782"
+    },
+    "study/60s/sentence/1d1c5e8f64fd083e2f1b@1d1c5e8f64fd083e2f1bcc373b48b979183dd9a5b7016565fe514825b2683965": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/59s/sentence/b0079b4e8f2cbb8ef459@b0079b4e8f2cbb8ef459cd53b2266f5f885564585f26689a310c5d4a533c87b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 910",
+      "firstSix": "AChEIs increase the levels of the",
+      "sha256": "8e65a898974bbd913d5517b22b32d14ba8577d2a0462538a10390d5d751868c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "Three FDA-approved AChEIs are actively prescribed",
+          "sha256": "61b2b40e3e41da8305b38bea6d8508cc10fa25323618ebebbdc82bdff00e9d85"
+        }
+      ]
+    },
+    "study/46s/sentence/08c0918fdaa74146849f@08c0918fdaa74146849fbb0b146857166d59cba67e90fe5ef38d4c3ee6d2f29d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Surgical complication rates including dehiscence infection",
+      "sha256": "e4c345c92f27dbdc95c582120a6c528d9080b995f9e66256c189eb5d02189b7e"
+    },
+    "study/63s/row/3b13a7ebefaee7a15746@bef351ab65757670b2f59108bd500a00a7f950475674749c02fc0315cf884a1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "and an initial GCS of 13",
+      "sha256": "24d4abdd6eadbe1f90f438dfbdb0223bd3842f429e374a8ce3c780ccb84ccefb"
+    },
+    "study/59s/sentence/ced316ce0b351bf132df@ced316ce0b351bf132df2f1f6e85afee3e1da9a500132fffa348a453261ac78c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Active neurologic disease or a medical",
+      "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
+    },
+    "study/59s/row/becaad9ddfcf9848605a@81f9028858242f7f1310cc8e0354677ecf7a9e3a305d4659ce4e46e8e46cfafb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 917",
+      "firstSix": "Sachdev PS Blacker D Blazer DG",
+      "sha256": "bccbdbcac33e9a006662305a2bc8691d512fcfa069044729362fa3f2d7fb3cdb"
+    },
+    "study/61s/row/493e1a6cf1935f2a5d10@5a50f3a6708b70f0aab6cf3b0c5b47dee3e11ef5dfeb5ab4d36b9968d10a999e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Peak-dose dyskinesias occur when the plasma",
+      "sha256": "2e8bb8fb3faedfc9e75aaedbb16fba786108427a8b43a5cf514e8f3ddc13e20b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 946",
+          "firstSix": "Reducing the individual dosage can resolve",
+          "sha256": "a958c65e7895547c9943192ae046eb441863f52ecf9d446f617972420be1d448"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 946",
+          "firstSix": "However the patient may need to",
+          "sha256": "df247949269b2d48f659d37d4397ff9633a8fb7ffbbd3faba59fce480a97b847"
+        }
+      ]
+    },
+    "study/46s/sentence/c1147e7fa136e1c7c8a6@c1147e7fa136e1c7c8a6c7ea1ffe8ecf1a676faf7e24807e1969c8a7d6d2dab1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Clinicians should be aware that transient",
+      "sha256": "b00e4548c1fcfa3625c9e71cafd2ba0282427e089c053e8d3f74d97e65f134c8"
+    },
+    "study/59s/row/becaad9ddfcf9848605a@ae728ee8ee76d624f9756d0548fcb7b4d2249d1c8a9f7b7cefe90afe21eae84e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "An objective cognitive assessment either a",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633"
+    },
+    "study/46s/sentence/f9c52b565023ba1f3f7f@f9c52b565023ba1f3f7fab0104e5fcba2087126346f9aea4b6c2b5cb23c87259": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Dry skin Use warm water gentle",
+      "sha256": "6449048004718209f484c3af600833eb389a77f6b0fc64272ced73caae4d607d"
+    },
+    "study/46s/row/8e4b49f79bc70b6c3210@a1b986d0ad5cdfe046268348063209b9bb1dd68434e7b035784e0cd9c7e5e927": {
+      "source": "Harrison 22e",
+      "locator": "p. 2181",
+      "firstSix": "Other types of dressings include hydrocolloid",
+      "sha256": "e74d5f4bf7a93451472b0002cdb7ce2218f5a6e246ca541114dc4292857946ab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+          "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+        }
+      ]
+    },
+    "study/60s/sentence/16fe79a1ed7a3a24e11e@16fe79a1ed7a3a24e11ec92246f4bc5746cb6539bb1c8e1786e04f09069023fc": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "Frequency was rated from 1 occasionally",
+      "sha256": "862972c52c8193fe681b1e4f9dcc3232b527fd892dfd6a2ec1c153c4b0ebb0b4"
+    },
+    "study/46s/row/f5a0717ffa0faacbd957@f453c9c77ededa8f71726a597572d6ab7b33a839f06219c02f8e530202e25fd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Enzymatic debridement involves applying a concentrated",
+      "sha256": "d02c8e088af1805fb9b35960de05413e805fc73e4b43af0cb695e830c48d072b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "The main enzymatic ointment available in",
+          "sha256": "41d4c8e2802d96339fe68894b9c1586c38c4ee231dcc7b28c47c54254d6645a3"
+        },
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Osmotic Hyperosmotic dressings honey gels help",
+          "sha256": "a3e34fb3940559b8aa6859527bc7b8ff288b3fb32cb79d44025c5663f6d13a43"
+        }
+      ]
+    },
+    "study/59s/sentence/15d4c58498f1540ea117@15d4c58498f1540ea117f99cf53487030b26ab62b834083970313e658f2c6b04": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "In SPREAD 67 of nursing home",
+      "sha256": "2ea5cf3da4e60238fc4bcbfa78e788bd4395aaf0a16cfc87ed93f00640b37a4c",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+          "locator": "section: Infections",
+          "firstSix": "The misuse of antimicrobials contributes to",
+          "sha256": "7d154d3fef2c0a6124b83884ff37a79e8349672e861979cbbbfb6572b0f1de29"
+        }
+      ]
+    },
+    "study/46s/row/3db49e7f01c96451df37@3db49e7f01c96451df3724826c7a48d92b44a270b6ad49df63215f74c0bd8373": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "study/46s/sentence/9bbea7888fbdb14b053f@9bbea7888fbdb14b053f052928a1ff612e4f9a3d5650eb23f8c8e3762f1c7acf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "The general time frame is to",
+      "sha256": "6cb14632b767210b3bac699b1591ef1c503e7d5a6045ec68112485669aea3405"
+    },
+    "study/63s/row/3b13a7ebefaee7a15746@2d4b1134ae2826cb34ef78ffa779e9cccdf6d6d5f87c37cde13e90983219571f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Severity of head injury is defined",
+      "sha256": "570642ad96868044225171439a171a15989068cb4b5f9a0774a0dfd10f67840e"
+    },
+    "study/46s/row/58c7114c0e821d913c45@16f3fac98b32959495834c27ed05aca752a6c0e9a71913ce93c81da312bf8822": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "When parenteral therapy is indicated many",
+      "sha256": "3160b5a252ae0850674e71551b9e588bf1bc60e32becc17e689bd429f7607f73"
+    },
+    "study/59s/sentence/05ecbd1ccce5ce8bf30b@05ecbd1ccce5ce8bf30baa1a9d02b46b3b0a6ce73b3e27479dd2d74808d94100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The positive corollary to these findings",
+      "sha256": "335cc672197df2bb209eddcf6e7785d322db39ea03322702db1ee0ad6f2b0eb6"
+    },
+    "study/46s/row/8e4b49f79bc70b6c3210@fb494c6416d07ca257af89f8e143003e8217876a5e906375bbb2dcbb9a8f9bcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664"
+    },
+    "study/59s/sentence/9c1cb715ec8a266ad8bf@9c1cb715ec8a266ad8bf076d5292a119f7fb1fd7a0866154e04c3257e297f41f": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "In patients with advanced dementia the",
+      "sha256": "da37e514b4d4986849f713e391ddd78455ddeaac6af3519101361e1352d90d27"
+    },
+    "study/59s/sentence/9a391bff8a23fbbd3e1a@9a391bff8a23fbbd3e1a3e9d5f01347a72e3ea519890ef2866e412ac68f1775e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "Compared to controls World War II",
+      "sha256": "3415fe6f79f01560b2f162d6ce021ff7ce6fa9363c8ef6547166d0c985b075b1"
+    },
+    "study/46s/row/f311651b1c9ebdbef69e@eda4e088b13819c65a104c52997dd1cce5d6435090b1c1c14937743a1bf6daf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Improvement rates for stage 3 and",
+      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
+    },
+    "study/63s/sentence/684a28a672c1b8a3cd4c@684a28a672c1b8a3cd4c9cf8fa452ebd23e103f35985de9eb443a1f0c8fb732e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Many of the SCA genetic mutations",
+      "sha256": "3c4deef3f060410f4b8f09b302fedad8c5ccd48cc535f8a2136f1cd232cb514a"
+    },
+    "study/61s/sentence/0725a27b5a719893a0e5@0725a27b5a719893a0e5edd62b7af498a737078fe8dc150d789bf5951240583f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 936",
+      "firstSix": "Mortality rates in PD are slightly",
+      "sha256": "42789ca730175183d6b1a61f9c1bff39d0b2f50c005d9a47beda950c9ad5738f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 937",
+          "firstSix": "have a higher risk of death",
+          "sha256": "dffe9e85a9fc2d34a0728d49a7d50481377865d5cc3477706e4fb33877b6bac9"
+        }
+      ]
+    },
+    "study/46s/row/58c7114c0e821d913c45@b3422cbf7032fff32c94cb1640d6854e9d09de1306d474489f3c5d2bcbe7888c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Because of the high mortality of",
+      "sha256": "c76719e82d3b8890355c4def00477a46d04ca2c49f0674b47afc2b3ec921cb62"
+    },
+    "study/63s/sentence/edc8a345503b911e6182@edc8a345503b911e6182d7223c07994efa2beed8e79ff08164a4221461528c18": {
+      "source": "Harrison 22e",
+      "locator": "p. 3493",
+      "firstSix": "skin deposition of o-synuclein iodine-123-meta-iodobenzylguanidine MIBG",
+      "sha256": "eeb5995183072938b74912ea67e0cab43052c8da7db119922e855fd3e8c4e4ab"
+    },
+    "study/46s/row/2eac2aab1a622bb8235b@727f294b2b10c516301a9f968c86c90d9f4d3f72164021f7bbc4cf75f0fd4451": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Comparative controlled studies evaluating the use",
+      "sha256": "bd6618c38bbbfa73e5f545aab35b206408b8978af10bec0a3db3597f9b3ea640"
+    },
+    "study/60s/row/ebeb1f08a989f318aec1@388bde6ef3f0779ed4d90cf84ff5b31a1f88bb7fd7333ac6ae33fc3aeaea8766": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "They should be avoided due to",
+      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 931",
+          "firstSix": "The exception is use in emergency",
+          "sha256": "2089343d3923d7a4db05794dbefb98a64cd76de44555fb3f09b4fcf039b058b8"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
+          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
+        }
+      ]
+    },
+    "study/46s/sentence/e122a9ed07446fe871f3@e122a9ed07446fe871f3cde5ca07e81f13e48bc9ce0ee13e9e575052e8e4cb19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "These fairly novel approaches to PI",
+      "sha256": "b56a3329a04cfdfdfe0e235d59108618afac74e45dab381d0a9c21e0328be9bd"
+    },
+    "study/59s/sentence/f95b61260ad42f130254@f95b61260ad42f130254d754132ea85ec76bbf48d12e85cd1f42772fcaf73050": {
+      "source": "guidelines/PubMed-15817019-Nasreddine-2005-MoCA-original-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Using a cutoff score 26 the",
+      "sha256": "3a96766927549cb415b190ab81259cc05e0b41fdd317dd96c2c208f7f7e7e799"
+    },
+    "study/59s/sentence/92edcec58609b6d48b7e@92edcec58609b6d48b7ea12235451ceb3e3fdfa48f75d51165ec4f33eedc6b4a": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "In SPREAD 67 of nursing home",
+      "sha256": "2ea5cf3da4e60238fc4bcbfa78e788bd4395aaf0a16cfc87ed93f00640b37a4c",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+          "locator": "section: Infections",
+          "firstSix": "The misuse of antimicrobials contributes to",
+          "sha256": "7d154d3fef2c0a6124b83884ff37a79e8349672e861979cbbbfb6572b0f1de29"
+        }
+      ]
+    },
+    "study/60s/sentence/a9f90e61c4bc6a41e364@a9f90e61c4bc6a41e3649fde332031f0b1f0cdac21c6ec17f41bc14045391c27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Multiple small studies report modest improvement",
+      "sha256": "ceaf24f1a6d7e985a061a787f4f874d9d52d89c984a84454986711cbe54bd56b"
+    },
+    "study/63s/sentence/fe99d50919ae3b4bab9f@fe99d50919ae3b4bab9f8fc213fe9b18e4b8ac541e6f92ec2fed921d23e88ecf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Cases of rapid progression to death",
+      "sha256": "a63bc45260a5325afc6a8636ca4cefd8fee7555cf4a5b4410012f5e88a6444ea"
+    },
+    "study/60s/sentence/90e28c923705beb5de7e@90e28c923705beb5de7e46d1343697fae93afa1305ecce21848a06fc3630962f": {
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A commonly used scale is the",
+      "sha256": "88506761eb486631437e82d9293512bd8618e55369485b3c173fd3bf7db8f3a1",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "The GDS can be admin istered",
+          "sha256": "104b7e7673202ff09cd9eb53c554c2d48b6eba0b0a3d1dc15c61b2fd4c7716ac"
+        },
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "In mild dementia providers can continue",
+          "sha256": "93857a9f7393a189a3983e9832e896e54d4662000a67deeea2a93e8c0d71a62e"
+        }
+      ]
+    },
+    "study/46s/sentence/8ceb60658e04f5984808@8ceb60658e04f5984808ddfd98ac52ca3a63f25066d408edcb265475b76d8815": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Observations of an entire muscle have",
+      "sha256": "95f0bcd7ed9b4c353e4470c1a64b3f5dc7fca2a18442adaae8f14b54c468090c"
+    },
+    "study/46s/row/f5a0717ffa0faacbd957@e4732fde4d5603e76ac20ae1e65bab0fb17e35fcd1c73f7ec3ea3f29cdc0f430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Nanocrystalline silver can be inhibited when",
+      "sha256": "63a1b74781442cb9059cca8cfcd2838c59cfec8073a8b4e2ff37a0357171c001"
+    },
+    "study/59s/sentence/9a718d4be0864053ce96@9a718d4be0864053ce96fd91fc1fcf834a03a7eeeab5b33f9c0f43ac583bb993": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "The MoCA uses tasks such as",
+      "sha256": "9d3a232c989876a8d33f4e593cf5bf74932f293a51bd2d13641a775e7598487f",
+      "also": [
+        {
+          "source": "guidelines/PMC5963962-MoCA-memory-index-2018-fulltext.xml",
+          "locator": "section: METHODS",
+          "firstSix": "MeasuresThe Montreal Cognitive Assessment5 is a",
+          "sha256": "f4e0a5b1e0315886e620851effb2324b38530cd03a43cedf7878189bc42d6b7d"
+        }
+      ]
+    },
+    "study/63s/sentence/c7289d25a262e9d4bb16@c7289d25a262e9d4bb16fcf3c55f9bf39930e73e197f637576ccec80502ba5c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Increased tone axial more than appendicular",
+      "sha256": "12786f6ea6db12a6ddca28edfa25172b9a732122fda73b59e6fdadd62e0ca2fd"
+    },
+    "study/59s/sentence/3ffebbc1de66161a2b3f@3ffebbc1de66161a2b3f61b6d30e61c91596e1ac8d3c5cb9b988eb1ce3b47546": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "The MMSE consists of 11 simple",
+      "sha256": "3c7723c1fc063dc4373d05a702bd87505728ae70bb9c742c2307f9a318537e44",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 197",
+          "firstSix": "It includes tests of orientation e.g",
+          "sha256": "d295b1867bae6a5cf5891f3765ea0b78e67c7dbc47b9220d2e8801ddf7bace36"
+        }
+      ]
+    },
+    "study/63s/sentence/49d86997104041f0a8f8@49d86997104041f0a8f81cc89cb90fc79ea933576d6e0d7ce64d26e944cb9d97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "The mean age of onset is",
+      "sha256": "c38ce4e5b7f94fab6783902db74f8d218fc1bfeff7e6b78ed9e916bc11f0c699"
+    },
+    "study/59s/sentence/1ca785d4c2320e7b6e22@1ca785d4c2320e7b6e223591eeaab8a597e21678f0c2d0a8b9f7eddf6ce673d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 910",
+      "firstSix": "Clinically 18F FDG PET is available",
+      "sha256": "d8ee84421cc4a2469507fd96f7317301cc4a027f6f303445e5d8887680dea99d"
+    },
+    "study/59s/sentence/7daf750effe36a60ea91@7daf750effe36a60ea9164b2229c526e6dcbb748258c8e941dd8603f4689bacd": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Lacks an evaluation of executive function",
+      "sha256": "59fb9ea2fe5e2a419135cb186b4be10b57925327802312732d0d4ce67cb80f3b"
+    },
+    "study/59s/sentence/20bb92b522b285f9c4f3@20bb92b522b285f9c4f35028e2f23895b89e12c7609763c027b35205a0acc5d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "Sporadic CAA is observed in 80",
+      "sha256": "8ef589b67ae6dc7e83d2cb44361c7330398276d76d879bf0b707969bb0714087"
+    },
+    "study/46s/row/610e257b708471e61daa@e086e2cbfd0f594663078da8f66f1cbb827ab357e0c615b1d2bf2e36ac7c0e3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Nonadherent requires secondary dressing to hold",
+      "sha256": "70e64f074b77f956a7b0aaa1d6c6ab50063456b257284b88eda248de90b0c706"
+    },
+    "study/46s/row/d2b707d3c49dd1431d1a@e086e2cbfd0f594663078da8f66f1cbb827ab357e0c615b1d2bf2e36ac7c0e3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Nonadherent requires secondary dressing to hold",
+      "sha256": "70e64f074b77f956a7b0aaa1d6c6ab50063456b257284b88eda248de90b0c706"
+    },
+    "study/46s/row/8e4b49f79bc70b6c3210@c45a9aaccd98b1ec811103c9b478b280f435eff896b9f42cba12c9abee91b28a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Requires secondary dressing or tape to",
+      "sha256": "d4e6d3e870a0f769f667c7eaa02b9a2006997305b72449efe3eeeb9d896209d6"
+    },
+    "study/59s/sentence/24886197f9720b502065@24886197f9720b502065f05e1dc550f5c0549fc2e026253d5095edab9f680b84": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The primary end point was the",
+      "sha256": "5355cfe77041cd48a5929c8ac5507cc6d90e7f9c8c66161bc7536ccacb0b0d8a"
+    },
+    "study/59s/sentence/1e561a12726949dfea13@1e561a12726949dfea1331b838e902c45330cdc913f1c87bd2968c3bf8b3a99d": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/59s/row/aea7081b247bdb900553@1c197793b3d7aaf470ddbb3081f871d7e2ef77eba94bb6a987879038dad24799": {
+      "source": "guidelines/NEJM-2023-vanDyck-lecanemab-early-Alzheimer-disease-Clarity-AD-fulltext-AAGP-copy.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The adjusted least-squares mean change from",
+      "sha256": "86c667e42a372a0a3265f2ad19ecfffc83472b1df5cb58eecae6df9f7a1d7b89"
+    },
+    "study/61s/row/e2c24565d84d653bb920@c8d0b578bf1aeb9713ca282f2c2e3d9020cadb99674e804470b01377cf13a9dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "Three of the most helpful clues",
+      "sha256": "9558566f27139eab9e7a62f073f4fed1be9e38a5adf745409e48ea48579f5ae8",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Clear and dramatic beneficial response to",
+          "sha256": "e2f4c79275e3bd43ab3c54d1538cec2e272fb4c44263b23d4d71068990e6979f"
+        }
+      ]
+    },
+    "study/59s/sentence/8d0585cefe8e0e0e0ab2@8d0585cefe8e0e0e0ab2ac8fef8e805daf2d3482e6a31942e5b07df41b6edba4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "The test yields a total score",
+      "sha256": "bbc91161582d6a9f80a56f7a87ff4856d9285e6faeb30c853d8ba025526ea795"
+    },
+    "study/46s/row/2168b98a32c36904a348@4f38f32fea8673e34b5fe979cc3638b90eeede89394350e95f5f258ca3436794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "For suspected MRSA clindamycin amoxicillin with",
+      "sha256": "b3cea765e73e6c4871041e6f0d8ce2ec8e34448bcf510af5e032a249c500b464"
+    },
+    "study/46s/row/2eac2aab1a622bb8235b@6b13abaea683b269f9faebabccc3702108441628fe38468ba9252a40a0a9fe7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Biosurgery is the application of maggots",
+      "sha256": "b3a0b6d11505f64e335be8e54f25f2a663d89e150240858ebfb56928a06f9677"
+    },
+    "study/59s/sentence/e2c25cc7c1e329eab90e@e2c25cc7c1e329eab90e54f0dcba95611f4b24125142246bed0dc55828f9165f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "Many patients are not aware of",
+      "sha256": "7db46a420bda74810d0b0a1c43e6d04dfa7c2179a62e441889494485dcbdf3f8"
+    },
+    "study/46s/sentence/8daef14a206f31d98ba7@8daef14a206f31d98ba7f1d2b23f9ea4db45be3f65670a5f4fa81bfedc027d01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Megestrol acetate Megace has never been",
+      "sha256": "74dfaa41cfb9e4f581ac1bc0824876de62a29a3f6eb13eabae6fb3286b83e353"
+    },
+    "study/59s/sentence/72f9f47dba6df54d8ca1@72f9f47dba6df54d8ca107050e2c1231afd047487d75ea53794bfd2f4d3d3c8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Memantine is an uncompetitive N-methyl-D-aspartate NMDA",
+      "sha256": "0a701fae0a8d5490a4f563c926b4e70fa06eccfb3ffe702ec2634fa3cb973a2d"
+    },
+    "study/61s/row/493e1a6cf1935f2a5d10@555389cbaf8c7573c8fddc357f919da5028cd724210f868f414de905eba0cd86": {
+      "source": "Harrison 22e",
+      "locator": "p. 3501",
+      "firstSix": "They are not troublesome when mild",
+      "sha256": "feb45e9c2808a5000638d2ccbccca72a9a87ba3719f2c1cca2c723a99a6a1d2b"
+    },
+    "study/59s/sentence/5c10fd168bc23dc6917a@5c10fd168bc23dc6917a16c46f9c4b1d24820795079079cc6ae297791d9968d6": {
+      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
+      "locator": "section: What are the severity levels for the MoCA?",
+      "firstSix": "The moderate and severe groups were",
+      "sha256": "39aca119241a75f4aeded1c872fa3395dc3af81e9ff61a0a07ab08ca709e9281",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 5 Cognitive impairment.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "The MoCA yields a total score",
+          "sha256": "7ffd381d86e5f92d9d43447ef7b86d6486f353cddf8623fd17d1fd1df7ddcfae"
+        }
+      ]
+    },
+    "study/46s/row/d2b707d3c49dd1431d1a@4f2d3b3ed9f98a336db8ccb60a7365a62af42a3345e8b44fa7ebc6b6508ce2c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Waterproof inert Hydrofibers Pads wafers ropes",
+      "sha256": "64aae1e8ebeebb339ffdb356d929b2d16543b61d8164f009fd56ae2e879d7a39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Hemostatic properties",
+          "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
+        }
+      ]
+    },
+    "study/46s/row/610e257b708471e61daa@e6fa3b20ee68ef8aedb500bc8be8c9246eb99f036140b15d47be70dc07c6f494": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Some require wound irrigation for nontraumatic",
+      "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "Hemostatic properties",
+          "sha256": "f617153e4f36021c2ee22e0cda2827c4117fa5d8f3a16dc7d4cb7032347262a1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 694",
+          "firstSix": "May dry out should not be",
+          "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+        }
+      ]
+    },
+    "study/60s/sentence/d17e1ac31c3eb3cb5aff@d17e1ac31c3eb3cb5aff778e3ab874e706a64c2fb32d64b54ec079c166860db1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 919",
+          "firstSix": "NPS are broadly categorized into four",
+          "sha256": "880a9b5551125c8d092717330a8bfe978740d5c0f390439873a753b4f7d93330"
+        }
+      ]
+    },
+    "study/59s/sentence/a86166bb5f4b7999e10b@a86166bb5f4b7999e10b800c36232238ca51d3e0578e1765f8418763094499f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 894",
+      "firstSix": "Apolipoprotein E Genotype Late-onset AD is",
+      "sha256": "1752e4af4870b3736c4092a4418e09f638d32c18d5a9dcff3b8a34f51413f0cd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 897",
+          "firstSix": "PATHOPHYSIOLOGY Genetics of Alzheimer Disease Based",
+          "sha256": "6918d2c21f9c0ac8f45afd250e31c9d1a2dcb6c2c8e0a96b25ef070516278aa1"
+        }
+      ]
+    },
+    "study/46s/sentence/4a79b31dbde8f55b125a@4a79b31dbde8f55b125a164d419ec299d4c5e78e4cb056e52623d3b928c4b155": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Most infections are polymicrobial with a",
+      "sha256": "7a5855040ad737aef2a7fc1293417114aa31fc0c5e0723ebc6ea3e0043cb4a7d"
+    },
+    "study/61s/sentence/52b5c9cc6d2fc78298bd@52b5c9cc6d2fc78298bd82e0102333dd2490a9d937a8e58eb6d11ccee7605479": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Rapid progression of gait impairment requiring",
+      "sha256": "0ca379b93e51fe403a8e53682a701c79f8e7d6dae28127897f5d3b801a9842ee",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Recurrent 1/y falls because of impaired",
+          "sha256": "6496cd23eb9c4f838d3f235315e624f8bb515b894a69e92fd2429c4f61471126"
+        },
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Early bulbar dysfunction severe dysphonia or",
+          "sha256": "ce6fcba13e39e361c13e4297e3d7df0707e28aa57ac5d59e0b9b00f631e2469a"
+        }
+      ]
+    },
+    "study/46s/row/f5a0717ffa0faacbd957@fc0859dd16de281dcb2824c0970a8a7ebeac08409d41fc453547260a965e33b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Nanocrystalline silver can be inhibited when",
+      "sha256": "63a1b74781442cb9059cca8cfcd2838c59cfec8073a8b4e2ff37a0357171c001"
+    },
+    "study/46s/row/610e257b708471e61daa@b68cb9e50c16b517554cd1b98782e16ed34c2c46aaef1e8e4156e48100f738d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "study/46s/sentence/8ec540a7f5a4969765ea@8ec540a7f5a4969765ea22f97836a7c5246d3e279a5bfd2157be6cfda0cd1bef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Further while recurrence of PI at",
+      "sha256": "7d1c675a1490f595e78d05d195f63465944b5377a45ee1b343579f5cd1cee2cd"
+    },
+    "study/46s/sentence/70ccf2bd8c38f4ca235f@70ccf2bd8c38f4ca235f09395a12b0eb5e6695a78471e47d66c7247e2d179b72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Of those persons with PI who",
+      "sha256": "b97847c7795a004959353193a2562b8bc4181502931b9390d92212ac2e8a503c"
+    },
+    "study/46s/sentence/227a6924042feb69760d@227a6924042feb69760d82db5defaec06587faf2d668deb4ac7808a70c8df01a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "On the other hand clinicians should",
+      "sha256": "6b9dac28115230d84594a6dab0a70cc3f87119f535262513feefc63a273c9979"
+    },
+    "study/59s/sentence/15bf0bf34047c1613c60@15bf0bf34047c1613c601a08ae74f53e457ea91a2f83767005b4c2aff07f8253": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Including asymptomatic radiographic events ARIA ARIA-E",
+      "sha256": "11b6a1efbaca25bc105970b79b34871b9267038afc04fe8b0cb1f1861d67367b"
+    },
+    "study/61s/row/493e1a6cf1935f2a5d10@85cfb4c272dc31a48f1d9712500a03532c079b93e02eb20405c0da1cab26520e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "An alternative approach is to add",
+      "sha256": "b89fed80f33d76c41549e481993173b809caf222cb06a77019ec2a71f8ff0b85"
+    },
+    "study/63s/sentence/3728c678e684c9ef2f4e@3728c678e684c9ef2f4ec3fb7eb12abddaa7dd2e1cfeaf3b588e4813d0f3bb89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 993",
+      "firstSix": "Other neurodegenerative disorders should be considered",
+      "sha256": "37240db3189870ff83881dc29357aa6e2d20fda9dc4136c758db3f8c2c5ee703"
+    },
+    "study/61s/sentence/d93045db3b1988914abd@d93045db3b1988914abd44391526c3fc6021141af8a4f16f6edf0a04022f18b7": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Presence of red flags counterbalanced by",
+      "sha256": "732449ba4ddd2ae9fed928de55370694244db65349f436b49adee2b1b478e288"
+    },
+    "study/61s/sentence/a67037a100e8e4519f20@a67037a100e8e4519f202e4ea03b2fd4550d6e0984f738c86d7416c79ca12e52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 937",
+      "firstSix": "Eukaryotic translation initiating factor 4 gamma",
+      "sha256": "a5bc75899469c14a076a4d142912b90d558ccf397092a47f027f8e5f6e7b93f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3498",
+          "firstSix": "Protein name Parkin OMIM 600116 eal",
+          "sha256": "c10f157b6968aef277cf7339ae7c80a1f498e485ecc27ce580007c16c4f9d801"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3498",
+          "firstSix": "Prominent psychiatric features but much rarer",
+          "sha256": "7d9e0ace6081f3dbbdbdedaa5e45e1f3a457f5db83a133299b9e46544597f52d"
+        }
+      ]
+    },
+    "study/46s/row/f311651b1c9ebdbef69e@f28f02a79986863442ed02d0090800d65df0104d8c7eba522393ab773b1537dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 689",
+          "firstSix": "Each of the three items is",
+          "sha256": "38a502f2469264d53a01ee08b2535272d66899833f49fd3cc7de80ceeb07215e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 689",
+          "firstSix": "The BWAT evaluates 13 wound characteristics",
+          "sha256": "1bbf1f4fad0cdbcb3f6e0e0de63424c4bcd6e84470c2f4f3a428a1adfe7e0014"
+        }
+      ]
+    },
+    "study/59s/sentence/1ba14334c69a9dca5bb1@1ba14334c69a9dca5bb15056d2edacf1b35a599a08b014e0b183fe91fa6c7727": {
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1.2 Parkinson's Disease Dementia EXELON PATCH",
+      "sha256": "588c3c5ad4ff0faef67f17360f676d2165aff8fef1b7bd14f435b8253e97075d"
+    },
+    "study/59s/row/5f8c34fc3f6b17857946@8d0d5fb40e15318ad7c8a127d86f865a55fed17b4d3464855d553730b842cf59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "CLINICAL PRESENTATION The most common clinical",
+      "sha256": "05c3bb3e89c580e1f327176e77d5200d6f68321bd4f23ffbb538f329774e31d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Insidious onset over months to years",
+          "sha256": "ddb82f507cfd3134d036b600eb81a5601ffbc92b2ba6189555f8f3bc6daa9aa4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 908",
+          "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+          "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+        }
+      ]
+    },
+    "study/60s/sentence/978c65533e60300eea87@978c65533e60300eea875d1abfcd4bb9262dcb0bdde130de5fe6dcdc74913e06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 919",
+          "firstSix": "NPS are broadly categorized into four",
+          "sha256": "880a9b5551125c8d092717330a8bfe978740d5c0f390439873a753b4f7d93330"
+        }
+      ]
+    },
+    "study/60s/sentence/fb38e1b5b3f8733aa3bd@fb38e1b5b3f8733aa3bd5446f04669c942d710ca441e5ec933350ae5d168da62": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/61s/sentence/4ad73423e7ccd8252c31@4ad73423e7ccd8252c3130fcfcaa1a47d460adbffd25be1d669284677479dd6d": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Rapid progression of gait impairment requiring",
+      "sha256": "0ca379b93e51fe403a8e53682a701c79f8e7d6dae28127897f5d3b801a9842ee",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Recurrent 1/y falls because of impaired",
+          "sha256": "6496cd23eb9c4f838d3f235315e624f8bb515b894a69e92fd2429c4f61471126"
+        },
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Early bulbar dysfunction severe dysphonia or",
+          "sha256": "ce6fcba13e39e361c13e4297e3d7df0707e28aa57ac5d59e0b9b00f631e2469a"
+        }
+      ]
+    },
+    "study/46s/row/1bbca7e34ffd62d79850@c5b07298b2c020798b18b72621699c121710de5336095294944de59bdbaa48a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Relative contraindications include anticoagulant therapy and",
+      "sha256": "69e69da2f787df3b93ebc1be7da8ec73d42846817c82a0e8bf09fa2b28fb0070"
+    },
+    "study/46s/sentence/0307500e8f00f4e7dea6@0307500e8f00f4e7dea6c53d37b82680ab5edce743aa29bad533575fa287548d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Cleansing Lavage The use of low-pressure",
+      "sha256": "595ff535ee34de53cd5554f1072b99f4a3c516a4d060910e47bb7990a21a5088",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 693",
+          "firstSix": "Several methods can be used to",
+          "sha256": "d8dced73c45d1cb2bf67fcb4a68bcd39f2c43d8a2a0ad00f7013b1b69d1acd4a"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "4 psi",
+          "to": "28 kPa"
+        },
+        {
+          "from": "15 psi",
+          "to": "103 kPa"
+        }
+      ]
+    },
+    "study/59s/sentence/4b5d38ff2ae814c5f910@4b5d38ff2ae814c5f910697e88abdb6d09be2b21a9004ba25df918d5fbba8902": {
+      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1.2 Parkinson's Disease Dementia EXELON PATCH",
+      "sha256": "588c3c5ad4ff0faef67f17360f676d2165aff8fef1b7bd14f435b8253e97075d"
+    },
+    "study/46s/sentence/5aa6a9de692fd0bff1e3@5aa6a9de692fd0bff1e3a51b15825f75e115e9a521964be903ac1ccfd0d74153": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "The mechanical physical forces of shear",
+      "sha256": "554b07ee283ca5f52110d42c01a038622f25d297341fe74e8759c0d6a2d217a2"
+    },
+    "study/63s/sentence/bed5fee31d091e672b53@bed5fee31d091e672b53a311b02e547369438af14679567da3d63a47b84907e0": {
+      "source": "guidelines/PMC9120398-Turner-2022-PractNeurol-Gold-Coast-ALS-criteria-Box1-fulltext.html",
+      "locator": "section: Box 1.",
+      "firstSix": "The Gold Coast criteria for the",
+      "sha256": "32e4a629a7cf818e91da6da70267db7d40270a1900063ea7534ebb5899ce8022"
+    },
+    "study/46s/row/e13533fe1996dcc0448d@e13533fe1996dcc0448db052943c2f41bfe4ba56797df2fafd37864261f3c648": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "For oral therapy for methicillin-sensitive Streptococcus",
+      "sha256": "f15490f664e812c8424ebbca19180579bc232799f7b172db667898cd04abb06e"
+    },
+    "study/46s/row/e8a9b190a4888bc64855@c5ac4a213c8509d403f01bc2b2485be4f0dd787b71316d14b180b4f073917479": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "study/46s/row/1bbca7e34ffd62d79850@6e2d0657f0883e37213c41c098929b06b6a15e70f422e180d3049dcecec28685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "It is the most rapid form",
+          "sha256": "f646b796df87ba9b69273a23c3b2cbc31f9309cc5c91830f9c1c8c2a22b8cf67"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "Debridement of wounds may be done",
+          "sha256": "2fcb1b0c97f04f26b3ca706fc8bd86eee0a4bf72616a4c8b85002343b5f5c194"
+        }
+      ]
+    },
+    "study/59s/row/aea7081b247bdb900553@580e1439987028ea9c9b45b517bf5ccc201a55932e1278af65b6ab0605a7643a": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: clinical_studies",
+      "firstSix": "LEQEMBI treatment met the primary endpoint",
+      "sha256": "b639c22f99f02a8ad37298edcf5131b43a164cec17f5632ffa263c687ffc3a25"
+    },
+    "study/59s/sentence/0b5e3f42768bc76302a8@0b5e3f42768bc76302a86efc976315a83205a6ca23636f09314d3d3598ad04e9": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: clinical_studies",
+      "firstSix": "LEQEMBI treatment met the primary endpoint",
+      "sha256": "b639c22f99f02a8ad37298edcf5131b43a164cec17f5632ffa263c687ffc3a25"
+    },
+    "study/60s/sentence/c56724d2a46354b06e6e@c56724d2a46354b06e6eb50d1da754e089b6487495f809334bdd2aa168e1a758": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "NPS are broadly categorized into four",
+      "sha256": "880a9b5551125c8d092717330a8bfe978740d5c0f390439873a753b4f7d93330",
+      "also": [
+        {
+          "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+          "locator": "section: 2.2. Measures",
+          "firstSix": "The NPI covers 12 symptom domains",
+          "sha256": "9c695c471757a23c2df3785a9daa747cd50720a316a7a8a5e4f2e1a1de056f65"
+        }
+      ]
+    },
+    "study/46s/sentence/d81e82465ddb0e20d2c4@d81e82465ddb0e20d2c4564a843f4bfba791815b31d76cd43b30d1b5d6c79dfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "It is defined as highest systolic",
+      "sha256": "e92378f02f49bf68770b339d59dfe2016e6b7f0f9e7d52bcf00846625c23dede"
+    },
+    "study/46s/sentence/53fc2cc7e70904a3942a@53fc2cc7e70904a3942a221526c5b6d8e780bce088ad645db8ca569cbba1b710": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Each of the three items is",
+      "sha256": "38a502f2469264d53a01ee08b2535272d66899833f49fd3cc7de80ceeb07215e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 689",
+          "firstSix": "The BWAT evaluates 13 wound characteristics",
+          "sha256": "1bbf1f4fad0cdbcb3f6e0e0de63424c4bcd6e84470c2f4f3a428a1adfe7e0014"
+        }
+      ]
+    },
+    "study/59s/sentence/4b95191efbd60cd9984f@4b95191efbd60cd9984fe1b93f6c94e8784063a623e846f144b7cc45f8db2c2d": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "It assesses six domains that patients",
+      "sha256": "a0dbdc60d0f53ac14b4298e87310e99588ca9533fd395c8672ff0101cb94e511"
+    },
+    "study/60s/sentence/efc22aa7d7a02dadf8e2@efc22aa7d7a02dadf8e2b382102148ccfd6c9fb226f2bb7e8b72bd17e4e5de22": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: clinical_studies",
+      "firstSix": "The CMAI is a clinician rated",
+      "sha256": "2fb464694bb47580e2ddb7b12f61c480d9ac1d2033766b3fac85a55c2b711d45"
+    },
+    "study/60s/sentence/21ba30b43a3b6efb4f91@21ba30b43a3b6efb4f910d8ad55136f58321a28905d6386d149d6f7cd8935a7b": {
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "The Cornell Scale for Depression in",
+      "sha256": "73c4152b728cbacdc57c2161dc3a954c9592ca85d07c49c2efe5f8eb7e3fb5f4"
+    },
+    "study/59s/sentence/de29ee9f638f2af0b239@de29ee9f638f2af0b23949f00735c361cc975814fae570bd404e1dd0650b8a5a": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/63s/sentence/6c264c96faa4548839e5@6c264c96faa4548839e5371121874801c1190546a1f4a6a534583e8a3a67a9e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3571",
+      "firstSix": "Spontaneous Oriented 4 5 To speech",
+      "sha256": "1bb77edcd5800dea0ff76c289a4d126693653bb09911421ca47a9dbc0e5b2e42"
+    },
+    "study/59s/sentence/0fc9ef0613c976ae2950@0fc9ef0613c976ae2950e5052e9d65e8031410181fc93a11513f19f2a3a5696b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "Several screens are available for clinical",
+      "sha256": "d8dd6413697de0a6ad699eb8093c1d120f9815bbedfc3df01520f4a65f82e856"
+    },
+    "study/59s/sentence/17655d7d3cb4a40cfa0c@17655d7d3cb4a40cfa0cbb1dafbb3f9e3e5e794e15f0b9657c493d494549fd4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "An objective cognitive assessment either a",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633"
+    },
+    "study/46s/sentence/eb5fcddd7b817089c5f3@eb5fcddd7b817089c5f394f920be3b0da9546f548148e4040e8ecb5455e21cc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 690",
+          "firstSix": "A comparison of total scores measured",
+          "sha256": "a91867f6f2132c83e26567d4241d4433a97c6258573e71ef0b868b00ce0017f0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 689",
+          "firstSix": "Each of the three items is",
+          "sha256": "38a502f2469264d53a01ee08b2535272d66899833f49fd3cc7de80ceeb07215e"
+        }
+      ]
+    },
+    "study/61s/sentence/4a66fa27cbb9c56b804f@4a66fa27cbb9c56b804f3be81a170e3f2df0fcd17b99b77952c0fcffb737843b": {
+      "source": "guidelines/CDC-STEADI-2017-Assessment-Timed-Up-and-Go-TUG.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Begin by having the patient sit",
+      "sha256": "66e563788c9b850e2a63a4dcedddb0ca9211be4b3fd6cc4ea3108f8a5ee321a3"
+    },
+    "study/60s/sentence/9ada725a187289e9c330@9ada725a187289e9c3304c78a947f7fa5188ffa294669926b0068ffed72ce054": {
+      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html",
+      "locator": "section: 2.2. Measures",
+      "firstSix": "Caregiver distress was rated from 0",
+      "sha256": "2ada1d90752f965512ac9c4f95979a346b0b9746dc124a0d3408e99fd21efbac"
+    },
+    "study/59s/row/becaad9ddfcf9848605a@5c60f4d74752915fc06fb5f8a2a831e114068dbb8d3c13f8335d73c700cf4fa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "An objective cognitive assessment either a",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Active neurologic disease or a medical",
+          "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
+        }
+      ]
+    },
+    "study/59s/sentence/57cfdebb887750e9899e@57cfdebb887750e9899e1f1ba46abc771dbc573e01ef377ac7ae8e5c151970e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Informant assessment of changes in patient",
+      "sha256": "3249de84f854929531ecef0d312b9bce05fd1a6422af97f7b36228fd610c71b6"
+    },
+    "study/61s/sentence/2bdb09d22c2e1f49319e@2bdb09d22c2e1f49319ecea77656c5face02c2f69412cc8573938b531c766ca6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 937",
+      "firstSix": "TABLE 61-2 GENETIC FORMS OF PRIMARY",
+      "sha256": "f297ebf1f19d62853944e34d678cfc70c628c6b84386e07759951e837716d915",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 937",
+          "firstSix": "Ubiquitin C-terminal hydrolase-L1 4p14 PARK8 LRRK2",
+          "sha256": "83c9ee65b5579d7de3a703b192b3e2b96a2190ac8b1d7838ca38d48762235637"
+        }
+      ]
+    },
+    "study/61s/sentence/1f51564f31c42465de73@1f51564f31c42465de73f813aa45b64e2946e5b2d1df156457389b4d1f839721": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "A complete absence of progression of",
+      "sha256": "91b5c9187bb510bb5e24855d1574eddb8301bd70ae17ff3db3cf404df73ca09d"
+    },
+    "study/46s/sentence/fe0ca496d76bb87822f0@fe0ca496d76bb87822f07c73ce82151c78c4130c8e82423ea3da6b38aa8d6089": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "These inflammatory changes with tissue edema",
+      "sha256": "598e52242a39ff41bbfc3d7a07fbc86a6d1120a3fc67f8c5e3572851a173cc8f"
+    },
+    "study/60s/sentence/6f98d149ffbc841c19a1@6f98d149ffbc841c19a1ef6b744d2adeeaa52a91e5789c4e9ea869be714bfd88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "In patients with underlying cognitive impairment",
+      "sha256": "1b446585aa9196dafd79d485785f29a85bc84e5fc580f606770da0154e56656c"
+    },
+    "study/46s/row/496f29ecc522229e9db3@496f29ecc522229e9db3ba67f29a14d9cdb4284373e6f906fb1e6568ddf10891": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "study/46s/sentence/c21baa75a95bb2971862@c21baa75a95bb2971862bb6a41470c83d64ada73805c4ee2061bee6a29a2db68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Low-dose topical morphine diamorphine has been",
+      "sha256": "7b357fc0e081d0d6f186ab35c7b4665e1de4ae0a40872c0032efd46474c2ecc4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Pharmacologic strategies for severe wound pain",
+          "sha256": "9bd6c6b3bfddc48eae0a1c0632831106876bc64be6974c6e088723952b598e81"
+        }
+      ]
+    },
+    "study/46s/sentence/673a3183ab666ea82ec6@673a3183ab666ea82ec69348e9a6b52cad960ae4abffcf70e9f277ad38d32c53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Mupirocin is effective against MRSA",
+      "sha256": "72a75fe9c55870cc9c0dc4fe9a09aacab8fd68f822044d13a8047ca27856f985"
+    },
+    "study/61s/sentence/b6bc45cd8b920f7a193e@b6bc45cd8b920f7a193e20e7cb2c76942d786cc8700cc249d3968c973525eada": {
+      "source": "hams/Hams8e-ch53-Parkinson-s-Disease.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "PD may be classified by the",
+      "sha256": "30be583143078ce0478bd0a55d6fdf7e1b24bedd9e21d113b31e1499a0de3736"
+    },
+    "study/61s/sentence/87889d1182cba53692ec@87889d1182cba53692ec6798e23276539fd7fe0940ebcaa7e1d87c09f86569bc": {
+      "source": "guidelines/CDC-STEADI-2017-Assessment-Timed-Up-and-Go-TUG.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Time in Seconds An older adult",
+      "sha256": "75e7405b50b756bcf7d5a4798d2147f450a3c4d841538f05652fb2845aa04bf9"
+    },
+    "study/59s/sentence/057191ae5f2e366ab1d3@057191ae5f2e366ab1d30e8f32478174baf1d78468b221e798b87bd007602e6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Three FDA-approved AChEIs are actively prescribed",
+      "sha256": "61b2b40e3e41da8305b38bea6d8508cc10fa25323618ebebbdc82bdff00e9d85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "Memantine is an uncompetitive N-methyl-D-aspartate NMDA",
+          "sha256": "0a701fae0a8d5490a4f563c926b4e70fa06eccfb3ffe702ec2634fa3cb973a2d"
+        }
+      ]
+    },
+    "study/46s/sentence/44c13a5bf6b975d5253c@44c13a5bf6b975d5253c6e4b66350ad4d05064f77ab50150507bf97ffcb8cd32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "There are several nonvisual methods of",
+      "sha256": "6f5e380cd4c329f868fee7156b507a5dd9f3011e5a5f1e4df5be4649c529a927",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 686",
+          "firstSix": "Of these ultrasound thermography and surface",
+          "sha256": "b864cfaf325a091cfc0640ced4b71528a77939bbf7ce63865d35df606408602d"
+        }
+      ]
+    },
+    "study/63s/row/3b13a7ebefaee7a15746@24c36748441ac2e33738ed73cd80511a7cc86514658ba5984da3f2d5372df1a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Mild TBI synonymous with concussion and",
+      "sha256": "3c55359d297737695b3b2d65e1a75d3fdd5a74e13833ad05f3bae27716917656"
+    },
+    "study/59s/sentence/e5003951416b7559a2dd@70c42cda9c18d0f23d8b5d9737b6f33893b95fcab9f275f4b7518dd34a3a924b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 910",
+      "firstSix": "It is widely recommended to tell",
+      "sha256": "f1b17c63fb7574ff00a8cdebf126cbcd56de5bddfab1fb47ba5d949b30323121"
+    },
+    "study/63s/sentence/6a20caeb9b0a1ea1ccc8@6a20caeb9b0a1ea1ccc83bacd3a62e718535166fe85e67dfc655910b80b1da68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Patients with the VCP mutation develop",
+      "sha256": "f8a881bff28283ddc66ff43feff23976b59d2dd8182053341c53a67ba2e61569"
+    },
+    "study/46s/row/2168b98a32c36904a348@c1ab01e9642464ec970e45dc792c9e7c9fdd6fffeef743bb4b98919776ba108e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Vancomycin may be required for MRSA",
+      "sha256": "2b40f9c25b59cba5dbcabd982c0c0735e0b20e890368fa788c11d5882f55e47c"
+    },
+    "study/59s/sentence/d9cbf0f6770aaae2baef@d9cbf0f6770aaae2baef23320003c8a3fd503f56773c833363a8fa11ecc136aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "study/59s/sentence/b79261420b8969ee22a8@b79261420b8969ee22a810eeeb21a4aa9d01095b97504bcffea797a862d02b08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Whether all older adults should undergo",
+      "sha256": "97b418ad0c2fa271021c1e5b42a135241ff03e68ad152477ad87629ad5332716",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 901",
+          "firstSix": "The US Preventive Services Task Force",
+          "sha256": "22c760cb61a80e47ed7b65ad9f807bcb41d45086312fe55ec1353c5c4cf5e67a"
+        }
+      ]
+    },
+    "study/59s/sentence/082971094f3c1d011d34@082971094f3c1d011d34863362041c67d1ac36e6c91761b1e3a235c032c2ad68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "The Alzheimer's Association recommends use of",
+      "sha256": "2dccdbcb8767d60bbe7224116ba44666a8743c9a61b2d401825bd0573ef54a03"
+    },
+    "study/63s/sentence/b4bcd1882a82138a2380@b4bcd1882a82138a2380ffb996226b670606835af309e0eed2d7420b4be57a47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 932",
+      "firstSix": "Dextromethorphan-quinidine was approved by the US",
+      "sha256": "48d52973a47b29d0982cf786c71051dcef11c030129415dde84aadc77616d941"
+    },
+    "study/46s/sentence/f7d694d2fe27cc473ff7@f7d694d2fe27cc473ff7104297f2c5d02bf22407dc925094892519813cba2f69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Drugs Pharmacologic interventions for PI include",
+      "sha256": "d3b771c2cf4a88ea37fd9dcfa36a6e17b912e386877dd9ce80f5e941a31bde2a"
+    },
+    "study/46s/row/f311651b1c9ebdbef69e@049aa95f0eb49ce1807a15cd87713820b511278672be89ddf7dc68df8eb01abf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Improvement rates for stage 3 and",
+      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
+    },
+    "study/59s/sentence/1ae8367a4762da4f29ea@1ae8367a4762da4f29ea841c963d8f7c928ede5ac79474a6f5d390d350c98fb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "These approaches have produced age-adjusted dementia",
+      "sha256": "0dab1ad392ba35e8604b862082515daa9dddd4731eeedffffe421c82250c66b5"
+    },
+    "study/46s/sentence/7bcd4bdd3059ef40de20@7bcd4bdd3059ef40de20a8b7bfbea00866bd80bb0935322639df186dfad36e5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Yet only 6 of those persons",
+      "sha256": "80e0348774947f0c40763df523832b43129e41165831d643e729215f5ff4984e"
+    },
+    "study/61s/sentence/bc93df0eaffb4e2a7a8e@bc93df0eaffb4e2a7a8e8972d5d4b4b26d24fe28feda0a7b3016bae4558b522a": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Treatment with a dopamine receptor blocker",
+      "sha256": "0a014b10075c45995ac413e203ad2c0584f38f9ac1d14a8f032a47ab6c8f2fbe"
+    },
+    "study/61s/sentence/1da53d859737b05679ea@1da53d859737b05679ea163b1f81f4f2e8eca7188ecc77a422b6c42100ccffe2": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Disproportionate anterocollis dystonic or contractures of",
+      "sha256": "2991f53a995b95e50c235f83f2acdb9cb677f161d7387d89d6050ef330b901a2"
+    },
+    "study/61s/sentence/346efdc9b153da933c17@346efdc9b153da933c1730e52bc837494581572531296b795d3aac86e554983b": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Normal functional neuroimaging of the presynaptic",
+      "sha256": "68ab47aab307f9383a26fc644f80d86474bc1fb450856c91e0c0abfc78d38646"
+    },
+    "study/46s/sentence/0b99fa81d84d4acb12ce@0b99fa81d84d4acb12ce3d816da14a21a380980146eb6bc95fded3681c533a9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Anemia is often suggested as a",
+      "sha256": "a08d38b2e99a43c1110ac74c450965cdbbb4da621a9a539f07f6d43786d1290d"
+    },
+    "study/60s/sentence/71d3cde76621d28ee07f@71d3cde76621d28ee07f927f71ca2cf56f7f2394b71036a9835a243f641c4c48": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/61s/sentence/091c3d17a3859fcaf5ca@091c3d17a3859fcaf5ca18446e7634650d60e497a1b0bab06b62f3c6a4763a76": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Documentation of an alternative condition known",
+      "sha256": "08a59e69ed887898967bf3072350dd038639fc38691baa69b09be0722b631a6a"
+    },
+    "study/61s/sentence/49870dab785c8b3d2698@49870dab785c8b3d2698c89b2c436b8f703fcb66086825d4ca1ee365f7f1f0b4": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Unequivocal cerebellar abnormalities such as cerebellar",
+      "sha256": "7fde9e91e2fa4eec38aab84d354b075765e69fff979abe8e2b6ce3ab2c498216"
+    },
+    "study/61s/sentence/7e3e9889723812c848b9@7e3e9889723812c848b9f7ce9a87387b4e2beed8a2aa29db87e91d21412cde4b": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Unequivocal cortical sensory loss ie graphesthesia",
+      "sha256": "edaf74e6ed5b00bf3d2d43b1d9c1516d9d71d3dae81ac0a2450cc61938f16f56"
+    },
+    "study/61s/sentence/edf83e73ea785eb721c3@edf83e73ea785eb721c3592bda4e1b12436b544ae4a851830032d3e99661b837": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Diagnosis of probable behavioral variant frontotemporal",
+      "sha256": "c0cdccd080889868d412a534ecfa5463102a9b0398f1cd88a578fb1c047a2694"
+    },
+    "study/61s/sentence/379082db66652d781f51@379082db66652d781f5132c0936614c0d6b73b578e9ed8dcf21cac93377bcdab": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Downward vertical supranuclear gaze palsy or",
+      "sha256": "b31f9a33b9222a9eefee82c9481ae346a52eac8d88296f3d87d6eb5f3216e3f0"
+    },
+    "study/46s/sentence/78c4b4339a9ab20ec9bd@78c4b4339a9ab20ec9bdebfe929c4bcf9fcf89372444984c6109bf2f78602443": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Antiseptic cleansing solutions include hypochlorous acid",
+      "sha256": "40e64a5e8e2b90f3d1c52374fb6e86a793180866c5a6c0b63ae1debd9c442c07"
+    },
+    "study/59s/sentence/a4ef304ba42a200bafd7@a4ef304ba42a200bafd78b046e0869af9183f6eee5524aead5dcb3a5ab5f8f3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Impaired language functions",
+      "sha256": "99430191d7bb2cfe41ededec5726c521407bc1013d8da8607166099350c9af52"
+    },
+    "study/59s/sentence/a4bf325881939173551e@a4bf325881939173551ec968ecd7fac139abbebfae18fd88709a8cf5709074ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Impaired ability to acquire and remember",
+      "sha256": "08495d606c568ec4d96a153b7a672ba3f0e0223e1a105a74ef1f0f40b743f464"
+    },
+    "study/59s/sentence/7642a660a03cec2c687a@7642a660a03cec2c687a12bc5eb47f950b2b604d8ecd51caab714bd7901bae16": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Reduce obesity and the linked condition",
+      "sha256": "349f8427fc90b6109e043096d5af7b8a4b8f9b22c1106daae526a55c11e9b558"
+    },
+    "study/46s/sentence/b08d28b99c2d7ee9cf26@b08d28b99c2d7ee9cf262cb2524ef7822ed9dec0830673ec8017e09b834e930e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Nutrition Malnutrition and/or weight loss has",
+      "sha256": "89edae8948c0d964bde1c99f24d9ee96fbf9c5551a1e0f15c9d8e631c8a0e70a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 681",
+          "firstSix": "However obesity also creates risk for",
+          "sha256": "2a89ff01e51f095a432aec7b8b10684164bcdec9da2fec9a818ffe4c00ca7788"
+        }
+      ]
+    },
+    "study/61s/sentence/8cfd4755dd895b3bc54a@8cfd4755dd895b3bc54a0aee961f71f925d5a9f1081b0b7ba371e838dbfc12a7": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Absence of any of the common",
+      "sha256": "6b72127e8cef9fc8078bcab1e99e57d37c086a35829f564664374faa0c6d654a"
+    },
+    "study/61s/sentence/fd069629cb43439e7972@fd069629cb43439e7972082901f0d6687c4e17d82e7d1ce25571045d681eb318": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Absence of observable response to high-dose",
+      "sha256": "dfdb85e0ce0278d90940294f30fb9a72567a5eb5e1699240e5187ceb25c8648c"
+    },
+    "study/61s/sentence/7235d5bb4b952e5904c9@7235d5bb4b952e5904c90dbf999a69edf72fb86810bb6377f5240976a1dd6a8b": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "A complete absence of progression of",
+      "sha256": "91b5c9187bb510bb5e24855d1574eddb8301bd70ae17ff3db3cf404df73ca09d"
+    },
+    "study/59s/sentence/cb7d8938ce05ddb94bcd@cb7d8938ce05ddb94bcd47c59abb7e3ce5b48740b61ecbd2b85afa8c5ee64bb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Changes in personality behavior or comportment",
+      "sha256": "bb64f8921dc160c64053e308aa9447911fa786968b56c9067187fedbfda6f0ec"
+    },
+    "study/59s/sentence/3dc91ab494706801692e@3dc91ab494706801692ec6e2ad220d6526ac74e6793f85163b6e0df0728dceb7": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Sustain midlife and possibly later life",
+      "sha256": "443ba2c70c56fdde5fe34e6aeb1e71ac2bd97b38482703c8693776465c2756f9"
+    },
+    "study/46s/sentence/59a1b6bd90a1d051d221@59a1b6bd90a1d051d221844bb455b4ee325f2a32256b20a97ebbe4f026e868a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Surfactant antimicrobial cleansing solutions for use",
+      "sha256": "02b8b076fa0a4be9687f79c6ff34beac26ee6504f64329db8be3db1446c0971f"
+    },
+    "study/59s/sentence/88633c9fea7220852360@88633c9fea7220852360f20c60c716ca2fcf5defcfaf663366443c1f936d9f6e": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Encourage use of helmets and head",
+      "sha256": "a5a029333f720954eac747086a060feaa775cfe4bf896fbd2bd097963c7f5a9c"
+    },
+    "study/61s/sentence/5c46bda528ab64da968a@5c46bda528ab64da968a49c3355b4e809d2040017a22d591298ef7b630aa7d48": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Otherwise-unexplained pyramidal tract signs defined as",
+      "sha256": "0ef850428e1405554961f73083d74fc940adc4f867a615a4ac697d7b01698136"
+    },
+    "study/59s/sentence/bdf3b86f64ee77a4162e@bdf3b86f64ee77a4162e77e14478988249dbe524ba87fdcb6ea2a6c67620c080": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Impaired reasoning judgment and handling of",
+      "sha256": "dcad8d2eb32b66c962aa36975bfe167277e740b876a4bd5b86be1af81079d7ca"
+    },
+    "study/60s/sentence/14a329d678cf228ac0ee@14a329d678cf228ac0ee9ce8574a163255a6e3959f9c48dbde81ee4a0e83e090": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/60s/sentence/3dc41ee7bd5d03c81780@3dc41ee7bd5d03c81780ce65a9a4b614dbbfc0e9fd136d02aa39224505f5bf26": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/61s/sentence/9e63478ea9985e9f18a1@9e63478ea9985e9f18a129cd09b32ff7806d6a7129dc6185e0c41804cbbbddb1": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Parkinsonian features restricted to the lower",
+      "sha256": "9b67b1c39a46a8e3f5bf79d80d4d355b55898a8fad6e1f2299bf79faa9a321f0"
+    },
+    "study/61s/sentence/cd9937a21dfd2f6b43e0@cd9937a21dfd2f6b43e05727a0b6de16d310be68a29616a7dc1a83177d351068": {
+      "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Inspiratory respiratory dysfunction either diurnal or",
+      "sha256": "283dacf7bff60c4e0f236e34c6df5c2967797a287b80e8b71238618e369d7d87"
+    },
+    "study/59s/sentence/5984d1942f940dafda0b@5984d1942f940dafda0b9a069d390a8c904dc2f979c55652235a855bfba5db5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Impaired visuospatial abilities",
+      "sha256": "c8cb6c152e98a7a54319973aee0057eba583b72029c38358a4b4b2a6801e2276"
+    },
+    "study/60s/sentence/851e7d1a1ae2b56f1cfd@851e7d1a1ae2b56f1cfd9957849dd3fe645d91b81d1966e2061ab94ee7941d66": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "May be appropriate for seizure disorders",
+      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
+    },
+    "study/46s/row/f5a0717ffa0faacbd957@f90086052bea33fd004c2d3ece25b1329cfff0164fa97f2352ddaf42ec7726d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "bed quickly is important and more",
+      "sha256": "aa67ed0f8c5ef259f89804afac59cd4571a8a8254a18d17baa954fa577dc4424",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Osmotic Hyperosmotic dressings honey gels help",
+          "sha256": "a3e34fb3940559b8aa6859527bc7b8ff288b3fb32cb79d44025c5663f6d13a43"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 696",
+          "firstSix": "It is the most rapid form",
+          "sha256": "f646b796df87ba9b69273a23c3b2cbc31f9309cc5c91830f9c1c8c2a22b8cf67"
+        }
+      ]
+    },
+    "study/61s/row/e2c24565d84d653bb920@275a75738f2909544a24273a443d23e17c7ad0963e02c8739e084d4dd8b3e7ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "Three of the most helpful clues",
+      "sha256": "9558566f27139eab9e7a62f073f4fed1be9e38a5adf745409e48ea48579f5ae8",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Clear and dramatic beneficial response to",
+          "sha256": "e2f4c79275e3bd43ab3c54d1538cec2e272fb4c44263b23d4d71068990e6979f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 940",
+          "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+          "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+        }
+      ]
+    },
+    "study/46s/row/2eac2aab1a622bb8235b@1707c1a42221374f4f829edb932f0da43f1a4caca2c68c57ad40f1942a37b0af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Comparative controlled studies evaluating the use",
+      "sha256": "bd6618c38bbbfa73e5f545aab35b206408b8978af10bec0a3db3597f9b3ea640"
+    },
+    "study/59s/sentence/ec575e93b45624aa3b96@ec575e93b45624aa3b969d6a0f3307db4d1700dd59a5890f9da15729fa75f0e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 899",
+      "firstSix": "The generation of Aβ from APP",
+      "sha256": "53fa74207364f9286450917fb97f0d245af291e8327147ca514177f87ed79dd8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 899",
+          "firstSix": "The β-cleavage is the rate-limiting step",
+          "sha256": "0508e2b1698824432f9ee09b28634d150f8f9d83661cd468b4c277127cec35d6"
+        }
+      ]
     }
   },
   "corrections": {
@@ -660855,8 +662099,8 @@
       "change": "4e8a01494f92502a8dd7b8b651086fc66a42dae6753f27f6f16163668718ca6f"
     },
     "study/46s": {
-      "issue": "summary2-2612/s46/46s",
-      "change": "7bb102694575d0502ef1e819e58c42514bb9dc0a1f907565b0b0ede0cdd299b7"
+      "issue": "back1-2712/b1a/46s",
+      "change": "9f50b25cb71e6dfe8a7c476a443db5cd3feb4516e2cff85aa1d7523156693d32"
     },
     "study/47s": {
       "issue": "unity-2712/47s",
@@ -660911,28 +662155,28 @@
       "change": "1f2238aa61aa5c974c71c9ebcd2cdd41f8b67490d16f169cd80fbe2d62fc00a2"
     },
     "study/59s": {
-      "issue": "unity-2712/59s",
-      "change": "0a28979e7840aa5a544308a62534cee4fe7bbad8134eb7a83d1771124511615c"
+      "issue": "back1-2712/b1a/59s",
+      "change": "2f7749148e1fadcb0526a23088d2b1f4fae256e9972137a4c5cfacb1fdab740a"
     },
     "study/5s": {
       "issue": "revision-2612/r11/5s",
       "change": "1cba46aabcabbcd80fbfee5185e3a453c0fe8537e50ebf81184defa5f49284de"
     },
     "study/60s": {
-      "issue": "past-2612/st60/60s",
-      "change": "ae844867bebd2bb7288295bc01757bd99f111ff33ff5466306b0a28d044d00d8"
+      "issue": "back1-2712/b1a/60s",
+      "change": "3662bda6e5c5bc904a2cf9d23d4ac75519d09fd8170d42fedb4e0034bbb1545c"
     },
     "study/61s": {
-      "issue": "past-2612/st61/61s",
-      "change": "bc8b2409f07f9b48ad2e59c0e67be01354805cc7b67e91bdc9f6ec9efe28bdb4"
+      "issue": "back1-2712/b1a/61s",
+      "change": "cdc29336303edf7449faf11f407b393103324c00bf24d46fc2782df6d223d388"
     },
     "study/62s": {
       "issue": "t4-2612/s62/62s",
       "change": "922276dedbd16b53d5647016675a183617711e206bb7222b10d14975adf7dd50"
     },
     "study/63s": {
-      "issue": "t2-2612/s63/63s",
-      "change": "90b85964d3d41d55d87542d2759db585d07734161f3aa970bffb3f5ff7e1d489"
+      "issue": "back1-2712/b1a/63s",
+      "change": "be4d229c13730ccc47f14b4dbb1940b3577cda06450019b7aece9d528adaac21"
     },
     "study/64s": {
       "issue": "revision-2612/r9/64s",

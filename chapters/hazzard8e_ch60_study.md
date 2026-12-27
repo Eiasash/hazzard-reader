@@ -38,11 +38,20 @@ Do **not** treat asymptomatic bacteriuria without urinary or systemic signs (Ham
 
 The caregiver fills in the Neuropsychiatric Inventory-Questionnaire (**NPI-Q**): how severe each of 12 symptoms is, and how much it distresses the caregiver. For agitation without psychosis, the Cohen-Mansfield Agitation Inventory is another choice (APA guideline).
 
+The 12 symptoms of the NPI-Q fall into four groups:
+
+- **Mood and drive:** depression, anxiety, elation, apathy, irritability
+- **Psychosis:** delusions, hallucinations
+- **Basic needs:** sleep at night, appetite and eating
+- **Behavior:** agitation or aggression, disinhibition, motor restlessness
+
+Each symptom he has is rated from 1 (mild) to 3 (severe). The caregiver's distress is rated from 0 to 5. The Cohen-Mansfield inventory asks how often each of 29 agitated behaviors occurs.
+
 If delirium brings dangerous agitation and non-drug measures have failed, a short course of a low-dose antipsychotic can be considered. <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">Haloperidol for dangerous agitation</a> starts at 0.25 mg in a frail patient.
 
 **No haloperidol in Parkinson disease, dementia with Lewy bodies or a known long QT, nor beside another drug that prolongs the QT interval**<span class="study-source-link"> (MHRA, 2021)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard pp. 920–924</a>, <a href="?chapter=60#p926">p. 926</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a>; <a href="?chapter=87#p1363">ch. 87, pp. 1363–1364</a>; psychosis criteria, 2020, and depression criteria of Alzheimer disease; APA antipsychotics-in-dementia guideline, 2016 (Cohen-Mansfield Agitation Inventory); <a href="?chapter=106#p1705">ch. 106, p. 1705</a>; <a href="?chapter=44#p652">ch. 44, p. 652</a>; NICE NG128 on stroke, 2019; MHRA on haloperidol, 2021; Ham's 8e ch. 17 (urinary retention) and ch. 49 (asymptomatic bacteriuria)</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>; <a href="?chapter=60#p920">Hazzard pp. 920–924</a>, <a href="?chapter=60#p926">p. 926</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a>; <a href="?chapter=87#p1363">ch. 87, pp. 1363–1364</a>; psychosis criteria, 2020, and depression criteria of Alzheimer disease; APA antipsychotics-in-dementia guideline, 2016 (Cohen-Mansfield Agitation Inventory); <a href="?chapter=106#p1705">ch. 106, p. 1705</a>; <a href="?chapter=44#p652">ch. 44, p. 652</a>; NICE NG128 on stroke, 2019; MHRA on haloperidol, 2021; Ham's 8e ch. 17 (urinary retention) and ch. 49 (asymptomatic bacteriuria)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9fd00abfaa6396324e34c1d1">Asked 1x · 2024</a></p>
 
 ## Find the trigger first: DICE
@@ -72,6 +81,8 @@ Refusing care, such as bathing, counts as agitation. If it comes only at the sho
 | **Disinhibition** | Change the subject calmly and firmly. |
 
 **Psychotherapy** can help in early dementia, when he is demoralized, depressed or anxious.
+
+In small studies these eased the symptoms a little: music, bright light, reminiscence, pets, aromatherapy, exercise, and physical, occupational or speech therapy.
 
 If it is unclear what he can still do, an occupational therapist can assess him at home. If he drives, consider a driving evaluation.
 
@@ -109,6 +120,8 @@ The AGS Beers Criteria (not Hazzard) accept antipsychotics for **schizophrenia, 
 These rules hold for every drug you give for behavior.
 
 - Choose **the symptom you want to treat**. Explain the risks and get consent, and go over benefit and risk again with him and the caregiver while he takes the drug.
+- A single isolated symptom is unlikely to respond to a drug.
+- Agree in advance what the family does in a crisis after hours.
 - Start with a **low dose** and raise it slowly to the lowest dose that works.
 - Change **one drug at a time**, and go on with non-drug care.
 - You can time the dose to the hard moment, for example half an hour before morning care.
@@ -166,7 +179,7 @@ In dementia, trials found little or no gain over placebo for depression. **Exam:
 
 For **agitation** in Alzheimer disease citalopram helped in one trial.
 
-The Cornell Scale for Depression in Dementia or the Geriatric Depression Scale may help.
+The Cornell Scale for Depression in Dementia or the Geriatric Depression Scale may help. The Cornell Scale uses what the patient and the caregiver tell. In the Geriatric Depression Scale (15 questions) the patient answers for himself, so it fits mild dementia. Their cut-offs: [Major Depression](?chapter=65s&focus=full).
 
 **Antidepressants in older adults**
 
@@ -203,7 +216,7 @@ SSRIs, SNRIs such as venlafaxine, tricyclics and, less often, mirtazapine can al
 
 Every SSRI can cause it, above all beside a second serotonergic drug. Look for agitation, muscle jerks and high fever.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p923">Hazzard p. 923</a>, <a href="?chapter=60#p928">pp. 928–930</a>, <a href="?chapter=88#p1392">p. 1392</a>, <a href="?chapter=68#p1064">p. 1064</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Harrison 22e, pp. 1171, 1868, 1874, 3659, 3660, 3666; Porsteinsson et al., JAMA, 2014 (CitAD); Israeli leaflets of citalopram and escitalopram, 2021; donepezil label, 2021; bupropion label, 2026; Banerjee et al., Lancet, 2021 (SYMBAD); Gheysens et al., 2024 (hyponatremia); escitalopram label; AGS Beers Criteria, 2023 (Table 4, hyponatremia; Table 6, duloxetine kidney cut-off)</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=60#p923">Hazzard p. 923</a>, <a href="?chapter=60#p928">pp. 928–930</a>, <a href="?chapter=88#p1392">p. 1392</a>, <a href="?chapter=68#p1064">p. 1064</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Harrison 22e, pp. 1171, 1868, 1874, 3659, 3660, 3666; Porsteinsson et al., JAMA, 2014 (CitAD); Israeli leaflets of citalopram and escitalopram, 2021; donepezil label, 2021; bupropion label, 2026; Banerjee et al., Lancet, 2021 (SYMBAD); Gheysens et al., 2024 (hyponatremia); escitalopram label; AGS Beers Criteria, 2023 (Table 4, hyponatremia; Table 6, duloxetine kidney cut-off); Ham's 8e, ch. 22</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-45b29368078d5d087a1a0b91,mcq-4641bad3c4f4169ea022ed51,mcq-aa5c10df9c19aad52cd3cfa8,mcq-57825e4b2e4819d0b41d9393,mcq-241d17b10ca8797e300714dc,mcq-e912594a9fb26110b2414061,mcq-77b00818873a0ab6f67a6a08,mcq-1dfbf73e2dc873a06712d01b,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-63bf3798074f1dec36283b45">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Benzodiazepines and sleeping pills
@@ -213,6 +226,14 @@ Avoid a **benzodiazepine** in any older adult, with or without dementia. It rais
 **Taper it**, do not stop it at once. A patient who takes it on 3 days a week or fewer has little risk of withdrawal<span class="study-source-link"> (tapering guideline, 2025)</span>.
 
 Keep it for an emergency with severe agitation and a risk of harm, or for when other drugs have failed. Even then use it sparingly, and choose a short-acting drug. In a patient with several diseases **lorazepam, oxazepam and temazepam** are preferred, because they are cleared by glucuronidation.
+
+By the Beers criteria a benzodiazepine may still be right for:
+
+- seizures
+- REM sleep behavior disorder
+- withdrawal from benzodiazepines or alcohol
+- severe generalized anxiety disorder
+- anesthesia around a procedure
 
 Avoid **Z-drugs** such as zolpidem too. They hardly improve sleep, and they cause delirium, falls and fractures much as benzodiazepines do<span class="study-source-link"> (Beers, 2023)</span>.
 
@@ -268,7 +289,7 @@ Apathy goes with dopamine and noradrenaline, depression with serotonin and norad
 | Paroxetine in older adults | Avoid it. It is anticholinergic and can cause delirium and urinary retention. | <span class="study-source-link">p. 929, p. 930</span> · <span class="exam-chip">2025, 2024</span> |
 | First-line drug for late-life depression | A selective serotonin reuptake inhibitor (SSRI).<br>Sertraline: 25 to 200 mg a day.<br>In dementia: little or no gain over placebo. | <span class="study-source-link"><a href="?chapter=60#p929">p. 929</a></span> · <span class="exam-chip">2026, 2023</span> |
 | Hallucinations with Lewy bodies | Try donepezil. Avoid dopamine blockers.<br>If needed: clozapine or quetiapine; in Parkinson disease also pimavanserin. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2025</span> |
-| Benzodiazepines in dementia | The first drug to reduce, and by a taper: they cloud thinking and lead to delirium and falls.<br>In dementia only for an emergency with a risk of harm, or when other drugs have failed. | <span class="study-source-link"><a href="?chapter=60#p931">p. 931</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
+| Benzodiazepines in dementia | The first drug to reduce, and by a taper: they cloud thinking and lead to delirium and falls.<br>In dementia only for an emergency with a risk of harm, or when other drugs have failed.<br>Beers accepts one for seizures, REM sleep behavior disorder, withdrawal and severe generalized anxiety. | <span class="study-source-link"><a href="?chapter=60#p931">p. 931</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
 | Antidepressants and low sodium | SSRIs, serotonin and norepinephrine reuptake inhibitors, tricyclics and, less often, mirtazapine can cause it.<br>The exam gave bupropion and mirtazapine the lowest risk. | <span class="study-source-link"><a href="?chapter=60#p930">p. 930</a>, AGS Beers 2023</span> · <span class="exam-chip">2024</span> |
 | Lithium toxicity from other drugs | Thiazides, loop diuretics, ACE inhibitors, angiotensin receptor blockers and anti-inflammatory drugs can bring it on.<br>Avoid the pair, or check the lithium level often. | <span class="study-source-link">lithium label, 2026, AGS Beers</span> · <span class="exam-chip">2021</span> |
 | Antipsychotic side effects | Haloperidol can cause seizures.<br>Olanzapine and quetiapine are anticholinergic at higher doses.<br>Risperidone gives movement effects that rise with the dose. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> · <span class="exam-chip">2024, 2022</span> |
