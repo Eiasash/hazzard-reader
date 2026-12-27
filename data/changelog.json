@@ -2,6 +2,21 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1089",
+      "date": "2026-12-27",
+      "changes": [
+        "Prostate Cancer has a new Summary: how long will he live and how dangerous is the tumor, PSA in the exam beside today, what the hormones do to him, and new back pain that cannot wait.",
+        "Prevention and Screening has a new Summary: one table of the years until a treatment helps, and the exam beside Israel for every screen and every vaccine.",
+        "Peripheral Vascular Disease has a new Summary: artery, spine or joint, the ankle-brachial index, the carotid with and without symptoms, and when an aneurysm is repaired.",
+        "HIV and Herpes Zoster has a new Summary that begins with zoster: tablet or vein, what still helps after 72 hours, the pain in safe steps, and HIV in an old person.",
+        "C. difficile: 500 mg of vancomycin only in shock, ileus or megacolon, and now fidaxomicin or a taper at the first recurrence, the same on every page.",
+        "Bleeding in the brain: today a systolic target of 130 to 140, a cerebellar bleed of 15 mL is a reason to operate, and PCC instead of andexanet.",
+        "Gout: with heart disease allopurinol before febuxostat, colchicine in 0.5 mg tablets, and no steroid into a joint before infection is excluded.",
+        "Breast cancer: today fast growth alone may no longer call for chemotherapy. The exam’s answer and today’s stand side by side.",
+        "Restless legs: iron from a ferritin below 75, then gabapentin or pregabalin."
+      ]
+    },
+    {
       "version": "v1088",
       "date": "2026-12-27",
       "changes": [

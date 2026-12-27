@@ -19522,7 +19522,7 @@
             "items": [
               "Hormone receptor-positive: endocrine first, an aromatase inhibitor plus a CDK4/6 inhibitor, unless there is a visceral crisis. Bisphosphonate or denosumab for bone.",
               "Chemotherapy is for endocrine-refractory or triple-negative disease, or a visceral crisis. Do not withhold it for age alone.",
-              "Sequential single agents work as well as combinations. Methotrexate, carboplatin and cisplatin need renal dosing."
+              "Outside a visceral crisis, single agents in sequence work as well as combinations. Methotrexate, carboplatin and cisplatin need renal dosing."
             ]
           }
         ],
@@ -19586,7 +19586,7 @@
             "title": "",
             "items": [
               "Preventive tamoxifen or aromatase inhibitors halve the incidence without a survival gain. They are only for high-risk women with years ahead.",
-              "History and exam find over 75% of metastases. Yearly mammogram. No routine labs, tumor markers or scans."
+              "History and exam find over 75% of metastases. Mammogram every 1 to 2 years, while life expectancy is at least 5 to 10 years. No routine labs, tumor markers or scans."
             ]
           }
         ],
@@ -20736,7 +20736,7 @@
           {
             "title": "",
             "items": [
-              "Symptomatic anemia with a raised creatinine is renal anemia: advise erythropoietin. Asked in 2024.",
+              "Symptomatic anemia with normal-sized cells, a high ferritin and a raised creatinine: the exam answer is renal anemia and erythropoietin. First make sure that the kidney disease is chronic. Asked in 2024.",
               "Stable chronic kidney disease with mild anemia needs no drug treatment at this stage. Asked in 2022.",
               "Transfusion treats acute symptomatic anemia best, but individualize it."
             ]
@@ -23795,7 +23795,7 @@
           {
             "title": "",
             "items": [
-              "Do not wait for CD4 to fall: older adults suppress the virus well but rebuild CD4 slowly.",
+              "Do not wait for CD4 to fall: older adults suppress the virus well but rebuild CD4 slowly. Exception: treat tuberculosis or cryptococcal meningitis first.",
               "Newer regimens bring weight gain, with hypertension, high lipids, diabetes and fatty liver. Advise exercise when therapy starts."
             ]
           }
@@ -23886,7 +23886,7 @@
             "items": [
               "Prodromal pain mimics myocardial infarction, cholecystitis, renal colic or disk disease. Look for hypersensitive skin along a dermatome.",
               "Ramsay Hunt (cranial nerves VII and VIII): facial palsy with ear vesicles. A painful Bell palsy in an older adult suggests zoster.",
-              "Vesicle-fluid PCR when herpes simplex is possible, organs are involved or the host is immunocompromised."
+              "Vesicle-fluid PCR when herpes simplex is possible, organs are involved, or the rash is unusual, above all with weak immunity."
             ]
           }
         ],
@@ -23937,9 +23937,9 @@
           {
             "title": "",
             "items": [
-              "Schedule analgesia: acetaminophen or a nonsteroidal anti-inflammatory drug for mild pain, an opioid such as oxycodone for moderate to severe pain.",
+              "Schedule analgesia: acetaminophen for mild pain, an opioid such as oxycodone for moderate to severe pain. A nonsteroidal drug beside acyclovir can harm the kidneys.",
               "Prednisone and a single epidural block ease acute pain, but neither prevents postherpetic neuralgia (PHN).",
-              "Avoid amitriptyline in older adults (Beers Criteria 2023)."
+              "Avoid amitriptyline and nortriptyline in older adults (Beers Criteria 2023)."
             ]
           }
         ],

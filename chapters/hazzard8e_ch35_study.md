@@ -245,7 +245,7 @@ Use physiologic premenopausal doses, avoid compounded, injectable, or pellet pro
 
 ### Unproven agents and antidepressant-related dysfunction
 
-Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in women. For SSRI-induced sexual dysfunction, data are limited, but dose reduction, switching antidepressants, or adding bupropion may help some women. Use TCAs and anticonvulsants cautiously for vulvovestibulitis because central nervous system (CNS) adverse effects may be exaggerated in older women.
+Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in women. SSRIs can lower a woman's desire and delay her orgasm or take it away (escitalopram label, 2025). For SSRI-induced sexual dysfunction, data are limited, but dose reduction, switching antidepressants, or adding bupropion may help some women. Use TCAs and anticonvulsants cautiously for vulvovestibulitis because central nervous system (CNS) adverse effects may be exaggerated in older women.
 
 <p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p534">Ch 36 pp. 534</a>, <a href="?chapter=36#p536">536</a>; NICE NG23 2024 (vaginal estrogen after breast cancer); ACOG 2021; NAMS 2020; Davis et al. 2019 (Global Consensus on testosterone); FDA labels (ospemifene, prasterone, flibanserin 2025, bremelanotide)</p>
 
