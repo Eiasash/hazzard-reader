@@ -64653,7 +64653,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In the Ecuadorian study, people with the Laron mutation had fewer cancer deaths and less adult-onset diabetes than controls.**\n\n**A. Low cancer mortality and little adult-onset diabetes.** These were the two clinical outcomes reported alongside very low insulin-like growth factor levels.\n**B. A lifespan more than 40% longer than in controls.** Both average and maximal lifespan increased in that experiment with mice, a different population.\n**C. High serum levels of insulin-like growth factors.** The affected people had very low circulating levels of insulin-like growth factors despite the receptor defect.\n**D. Early cataracts and early cognitive decline.** In dwarf mice with reduced growth hormone signaling, cataracts and cognitive decline occurred later.\n\nTrap: The striking lifespan increase was measured in Ames dwarf mice, so it cannot be assigned to humans.\n\nReference · Hazzard 8e, ch. 1, pp. 5, 16, 20; Harrison 22e, p. 2990.",
+    "explanation": "**In the Ecuadorian study, people with the Laron mutation had fewer cancer deaths and less adult-onset diabetes than controls.**\n\n**A. Low cancer mortality and little adult-onset diabetes.** These were the two clinical outcomes reported alongside very low insulin-like growth factor levels.\n**B. A lifespan more than 40% longer than in controls.** That gain was seen in Ames dwarf mice, whose pituitary makes too little growth hormone, not in people.\n**C. High serum levels of insulin-like growth factors.** Growth hormone acts largely through insulin-like growth factor 1. With a defective receptor it cannot raise this factor, so the levels were very low.\n**D. Early cataracts and early cognitive decline.** In dwarf mice with reduced growth hormone signaling, cataracts and cognitive decline occurred later.\n\nTrap: The striking lifespan increase was measured in Ames dwarf mice, so it cannot be assigned to humans.\n\nReference · Hazzard 8e, ch. 1, pp. 5, 16, 20; Harrison 22e, p. 2990.",
     "ref": "Hazzard 8e, ch. 1, pp. 5, 16, 20; Harrison 22e, p. 2990",
     "images": [],
     "topic": 0,
@@ -64673,14 +64673,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A lifespan more than 40% longer than in controls.** Both average and maximal lifespan increased in that experiment with mice, a different population."
+          "body": ". A lifespan more than 40% longer than in controls.** That gain was seen in Ames dwarf mice, whose pituitary makes too little growth hormone, not in people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High serum levels of insulin-like growth factors.** The affected people had very low circulating levels of insulin-like growth factors despite the receptor defect."
+          "body": ". High serum levels of insulin-like growth factors.** Growth hormone acts largely through insulin-like growth factor 1. With a defective receptor it cannot raise this factor, so the levels were very low."
         }
       ],
       [
@@ -196232,7 +196232,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Exam: Oral steroids treat polyarticular gout, but the credited answer combines a short fixed course with tapering. Now: Use either a short course followed by stopping or an initial full dose followed by a taper.**\n\n**A. טיפול בסטרואידים בפוליארטיקולר גאוט ניתן ל-5-10 ימים עם ירידה הדרגתית (tapering).** Glucocorticoids given orally and gradually tapered as the attack resolves can be effective even in polyarticular gout. Systemic therapy can reduce inflammation in multiple joints when injecting each affected joint is impractical.\n**B. טיפול ב- colchicine ניתן במינון 0.5 מ\"ג 4 פעמים ביום ומופחת במקרה של שלשול.** With 0.5 mg tablets, give 1 mg initially and 0.5 mg an hour later, rather than starting four scheduled doses each day.\n**C. febuxostat ( פבוריק) עדיפה על allopurinol בחולה עם מחלת לב איסכמית.** Febuxostat is a long-term urate-lowering drug. It does not replace anti-inflammatory treatment for a flare.\n**D. NSADIS לא סלקטיביים הוכחו כיעילים יותר מ- NSAIDS סלקטיביים בטיפול בגאוט.** Both selective and nonselective anti-inflammatory drugs can control a flare. Gastrointestinal tolerability may guide the choice.\n\nTrap: Waiting for diarrhea before reducing colchicine exposes the patient to high doses, so choose the low-dose regimen from the start.\n\nKey note: The accepted wording combines a 5 to 10 day course with tapering, whereas the 2012 guideline describes two alternatives. One stops after 5 to 10 days. The other tapers for 7 to 10 days after 2 to 5 days at full dose.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960. American College of Rheumatology gout guideline 2012, part II, nonsteroidal anti-inflammatory drugs, colchicine and oral corticosteroids, and 2020, flare management. NICE NG219, recommendations 1.3.1 and 1.5.9, 2022.",
+    "explanation": "**Prednisone by mouth treats a gout flare in several joints. Give a short course and taper it as the attack settles.**\n\n**A. טיפול בסטרואידים בפוליארטיקולר גאוט ניתן ל-5-10 ימים עם ירידה הדרגתית (tapering).** Glucocorticoids given orally and gradually tapered as the attack resolves can be effective even in polyarticular gout. Systemic therapy can reduce inflammation in multiple joints when injecting each affected joint is impractical.\n**B. טיפול ב- colchicine ניתן במינון 0.5 מ\"ג 4 פעמים ביום ומופחת במקרה של שלשול.** With 0.5 mg tablets, give 1 mg initially and 0.5 mg an hour later, rather than starting four scheduled doses each day.\n**C. febuxostat ( פבוריק) עדיפה על allopurinol בחולה עם מחלת לב איסכמית.** In heart disease the preference is the other way round: febuxostat patients had more cardiovascular deaths than allopurinol patients in one study. Febuxostat is for a patient who cannot take allopurinol, or who stays above the target although its dose was raised as far as possible. Neither drug treats the flare itself.\n**D. NSADIS לא סלקטיביים הוכחו כיעילים יותר מ- NSAIDS סלקטיביים בטיפול בגאוט.** Both selective and nonselective anti-inflammatory drugs can control a flare. Gastrointestinal tolerability may guide the choice.\n\nTrap: Waiting for diarrhea before reducing colchicine exposes the patient to high doses, so choose the low-dose regimen from the start.\n\nKey note: The accepted wording combines a 5 to 10 day course with tapering, whereas the 2012 guideline describes two alternatives. One stops after 5 to 10 days. The other tapers for 7 to 10 days after 2 to 5 days at full dose.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960. American College of Rheumatology gout guideline 2012, part II, nonsteroidal anti-inflammatory drugs, colchicine and oral corticosteroids, and 2020, flare management. NICE NG219, recommendations 1.3.1 and 1.5.9, 2022. Febuxostat prescribing information, boxed warning and section 1.",
     "ref": "GRS — Rheumatology",
     "images": [],
     "topic": 77,
@@ -196263,7 +196263,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". febuxostat ( פבוריק) עדיפה על allopurinol בחולה עם מחלת לב איסכמית.** Febuxostat is a long-term urate-lowering drug. It does not replace anti-inflammatory treatment for a flare."
+          "body": ". febuxostat ( פבוריק) עדיפה על allopurinol בחולה עם מחלת לב איסכמית.** In heart disease the preference is the other way round: febuxostat patients had more cardiovascular deaths than allopurinol patients in one study. Febuxostat is for a patient who cannot take allopurinol, or who stays above the target although its dose was raised as far as possible. Neither drug treats the flare itself."
         }
       ],
       [
@@ -196276,7 +196276,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Exam: Oral steroids treat polyarticular gout, but the credited answer combines a short fixed course with tapering. Now: Use either a short course followed by stopping or an initial full dose followed by a taper.**\n"
+        "text": "**Prednisone by mouth treats a gout flare in several joints. Give a short course and taper it as the attack settles.**\n"
       },
       {
         "options": [
@@ -196299,7 +196299,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting for diarrhea before reducing colchicine exposes the patient to high doses, so choose the low-dose regimen from the start.\n\nKey note: The accepted wording combines a 5 to 10 day course with tapering, whereas the 2012 guideline describes two alternatives. One stops after 5 to 10 days. The other tapers for 7 to 10 days after 2 to 5 days at full dose.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960. American College of Rheumatology gout guideline 2012, part II, nonsteroidal anti-inflammatory drugs, colchicine and oral corticosteroids, and 2020, flare management. NICE NG219, recommendations 1.3.1 and 1.5.9, 2022."
+        "text": "\nTrap: Waiting for diarrhea before reducing colchicine exposes the patient to high doses, so choose the low-dose regimen from the start.\n\nKey note: The accepted wording combines a 5 to 10 day course with tapering, whereas the 2012 guideline describes two alternatives. One stops after 5 to 10 days. The other tapers for 7 to 10 days after 2 to 5 days at full dose.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960. American College of Rheumatology gout guideline 2012, part II, nonsteroidal anti-inflammatory drugs, colchicine and oral corticosteroids, and 2020, flare management. NICE NG219, recommendations 1.3.1 and 1.5.9, 2022. Febuxostat prescribing information, boxed warning and section 1."
       }
     ]
   },
@@ -212843,7 +212843,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Left ptosis and double vision with right-sided weakness favor the left midbrain. The left medulla also earned credit because sympathetic injury there can cause partial ptosis.**\n\n**A. MIDBRAIN ימין.** A right oculomotor lesion would cause right eyelid droop. Her left eyelid is affected.\n**B. MIDBRAIN שמאל.** A lesion on the left can involve both the oculomotor fibers and the motor tract in the cerebral peduncle. That explains the left eye signs and right limb weakness together.\n**C. MEDULLA ימין.** A right medullary lesion could interrupt sympathetic fibers to the right eye. The ptosis here is on the left.\n**D. MEDULLA שמאל.** A left lateral medullary lesion can cause partial left ptosis through sympathetic injury. Additional involvement of the descending motor tract above its crossing could explain the right weakness.\n\nTrap: Look for hoarseness or trouble swallowing before favoring a right medullary stroke (ימין). These would support a lateral medullary syndrome.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The midbrain explains both the double vision and the crossed weakness. A medullary explanation also needs involvement of descending motor fibers.\n\nReference · Harrison 22e, Ch. 433, p. 3382, Table 433-1, and Ch. 437, pp. 3431–3434, 3436, Figure 437-11. Weber Syndrome, StatPearls, NBK559158.",
+    "explanation": "**Left ptosis and double vision with right-sided weakness favor the left midbrain. A stroke there injures the third nerve of its own side and weakens the opposite side of the body.**\n\n**A. MIDBRAIN ימין.** A right oculomotor lesion would cause right eyelid droop. Her left eyelid is affected.\n**B. MIDBRAIN שמאל.** A lesion on the left can involve both the oculomotor fibers and the motor tract in the cerebral peduncle. That explains the left eye signs and right limb weakness together.\n**C. MEDULLA ימין.** A right medullary lesion could interrupt sympathetic fibers to the right eye. The ptosis here is on the left.\n**D. MEDULLA שמאל.** A left lateral medullary lesion can cause partial left ptosis through sympathetic injury. Additional involvement of the descending motor tract above its crossing could explain the right weakness.\n\nTrap: It is tempting to place the stroke on the right, because the weakness is on the right. But in the midbrain the motor fibers serve the opposite side of the body. The drooping left eyelid shows the side of the stroke.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The midbrain explains both the double vision and the crossed weakness. A medullary explanation also needs involvement of descending motor fibers.\n\nReference · Harrison 22e, Ch. 433, p. 3382, Table 433-1, and Ch. 437, pp. 3431–3434, 3436, Figure 437-11. Weber Syndrome, StatPearls, NBK559158.",
     "ref": "IMA reference list: X (source not specified); see question paper",
     "images": [],
     "topic": 20,
@@ -212893,7 +212893,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Left ptosis and double vision with right-sided weakness favor the left midbrain. The left medulla also earned credit because sympathetic injury there can cause partial ptosis.**\n"
+        "text": "**Left ptosis and double vision with right-sided weakness favor the left midbrain. A stroke there injures the third nerve of its own side and weakens the opposite side of the body.**\n"
       },
       {
         "options": [
@@ -212916,7 +212916,7 @@
         ]
       },
       {
-        "text": "\nTrap: Look for hoarseness or trouble swallowing before favoring a right medullary stroke (ימין). These would support a lateral medullary syndrome.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The midbrain explains both the double vision and the crossed weakness. A medullary explanation also needs involvement of descending motor fibers.\n\nReference · Harrison 22e, Ch. 433, p. 3382, Table 433-1, and Ch. 437, pp. 3431–3434, 3436, Figure 437-11. Weber Syndrome, StatPearls, NBK559158."
+        "text": "\nTrap: It is tempting to place the stroke on the right, because the weakness is on the right. But in the midbrain the motor fibers serve the opposite side of the body. The drooping left eyelid shows the side of the stroke.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The midbrain explains both the double vision and the crossed weakness. A medullary explanation also needs involvement of descending motor fibers.\n\nReference · Harrison 22e, Ch. 433, p. 3382, Table 433-1, and Ch. 437, pp. 3431–3434, 3436, Figure 437-11. Weber Syndrome, StatPearls, NBK559158."
       }
     ]
   },
@@ -243455,7 +243455,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**A Timed Up and Go of 25 seconds suggests limited community mobility. People who can get around in the community generally finish in under 20 seconds.**\n\n**A. מבחן LONG DISTANCE CORRIDOR WALK תוך 2 דקות מרחק של 300 מ'.** The corridor protocol first records distance and then times a 400 m walk. Covering 300 m in the initial two minutes is not a slow result.\n**B. מבחן SIX MINUTE WALK מרחק 400 מ'.** For community walking, the six-minute benchmark is at least 300 m. This person covered 400 m.\n**C. מבחן TIME GET UP & GO במשך 25 שניות.** The result is slow, but it is still below the range above 30 seconds associated with needing help.\n**D. מבחן SHORT PHYSICAL PEFORMANCE BATTERY ציון של 12.** A Short Physical Performance Battery score below 10 signals disability risk. A score of 12 is at the opposite end.\n\nTrap: Do not compare walking distances without checking the clock. The six-minute walk and the corridor test give the person different amounts of time.\n\nReference · Hazzard 8e, pp. 743–744, 750, Table 50-2.",
+    "explanation": "**A Timed Up and Go of 25 seconds suggests limited community mobility. People who can get around in the community generally finish in under 20 seconds.**\n\n**A. מבחן LONG DISTANCE CORRIDOR WALK תוך 2 דקות מרחק של 300 מ'.** This is fast walking: 300 m in two minutes, when 300 m in six minutes already means walking in the community. The test then times a 400 m walk, and there each extra minute goes with a 52% higher rate of mobility disability.\n**B. מבחן SIX MINUTE WALK מרחק 400 מ'.** For community walking, the six-minute benchmark is at least 300 m. This person covered 400 m.\n**C. מבחן TIME GET UP & GO במשך 25 שניות.** Under 10 seconds is normal, and people who get about in the community need less than 20. At 25 seconds mobility is already limited, although help with walking is expected only above 30.\n**D. מבחן SHORT PHYSICAL PEFORMANCE BATTERY ציון של 12.** A Short Physical Performance Battery score below 10 signals disability risk. A score of 12 is at the opposite end.\n\nTrap: Do not compare walking distances without checking the clock. The six-minute walk and the corridor test give the person different amounts of time.\n\nReference · Hazzard 8e, pp. 743–744, 750, Table 50-2.",
     "ref": "Hazzard 8e · p. 743-744 · Table 50-2",
     "images": [],
     "topic": 4,
@@ -243473,7 +243473,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מבחן LONG DISTANCE CORRIDOR WALK תוך 2 דקות מרחק של 300 מ'.** The corridor protocol first records distance and then times a 400 m walk. Covering 300 m in the initial two minutes is not a slow result."
+          "body": ". מבחן LONG DISTANCE CORRIDOR WALK תוך 2 דקות מרחק של 300 מ'.** This is fast walking: 300 m in two minutes, when 300 m in six minutes already means walking in the community. The test then times a 400 m walk, and there each extra minute goes with a 52% higher rate of mobility disability."
         }
       ],
       [
@@ -243487,7 +243487,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מבחן TIME GET UP & GO במשך 25 שניות.** The result is slow, but it is still below the range above 30 seconds associated with needing help."
+          "body": ". מבחן TIME GET UP & GO במשך 25 שניות.** Under 10 seconds is normal, and people who get about in the community need less than 20. At 25 seconds mobility is already limited, although help with walking is expected only above 30."
         }
       ],
       [
@@ -304462,7 +304462,7 @@
       2
     ],
     "t": "Harrison 22e",
-    "explanation": "**Hoarseness and vertigo with sensory loss over the left face and right leg point to the left lateral medulla.**\n\n**A. Left inferior pons.** A lateral pontine infarct can cause vertigo with contralateral body sensory loss, but hearing loss or facial weakness would fit better than hoarseness.\n**B. Left medial medulla.** This site would link tongue weakness to contralateral limb weakness and impaired position sense, whereas pain sensation is affected across face and body.\n**C. Left lateral medulla.** Involvement of fibers from the ninth and tenth cranial nerves explains the change in voice. Left facial and right leg sensory loss give the side of the lesion.\n**D. Left upper cerebellum.** Superior cerebellar artery occlusion can produce marked ataxia with sensory loss affecting the face and body on the same side, unlike his crossed deficit.\n\nTrap: The inferior pons fits vertigo, but the voice change points to involvement of the lower cranial nerves in the medulla.\n\nReference · Harrison 22e, Ch. 437, pp. 3433–3435, Figures 437-7 and 437-8, and Stroke Rehabilitation Clinician Handbook 2020, Part 1, pp. 17 and 19.",
+    "explanation": "**Hoarseness and vertigo with sensory loss over the left face and right leg point to the left lateral medulla.**\n\n**A. Left inferior pons.** A lateral pontine infarct can cause vertigo with contralateral body sensory loss, but hearing loss or facial weakness would fit better than hoarseness.\n**B. Left medial medulla.** A left medial medullary stroke would weaken the left half of the tongue and the right arm and leg, and dull position sense on the right. He has lost pinprick sensation and is hoarse, which fits the lateral medulla.\n**C. Left lateral medulla.** Involvement of fibers from the ninth and tenth cranial nerves explains the change in voice. Left facial and right leg sensory loss give the side of the lesion.\n**D. Left upper cerebellum.** Superior cerebellar artery occlusion can produce marked ataxia with sensory loss affecting the face and body on the same side, unlike his crossed deficit.\n\nTrap: The inferior pons fits vertigo, but the voice change points to involvement of the lower cranial nerves in the medulla.\n\nReference · Harrison 22e, Ch. 437, pp. 3433–3435, Figures 437-7 and 437-8, and Stroke Rehabilitation Clinician Handbook 2020, Part 1, pp. 17 and 19.",
     "ref": "Harrison 22e, Ch. 437, pp. 3433–3435, Figures 437-7 and 437-8, and Stroke Rehabilitation Clinician Handbook 2020, Part 1, pp. 17 and 19",
     "images": [],
     "topic": 20,
@@ -304490,7 +304490,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left medial medulla.** This site would link tongue weakness to contralateral limb weakness and impaired position sense, whereas pain sensation is affected across face and body."
+          "body": ". Left medial medulla.** A left medial medullary stroke would weaken the left half of the tongue and the right arm and leg, and dull position sense on the right. He has lost pinprick sensation and is hoarse, which fits the lateral medulla."
         }
       ],
       [
@@ -634603,7 +634603,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**After failure of the first xanthine oxidase inhibitor at its highest tolerated dose, switching to another is favored when urate remains above 6 mg/dL and flares are frequent.**\n\n**A. Increase allopurinol.** Some patients tolerate titration beyond 400 mg daily. Repeated intolerance establishes his individual ceiling despite the remaining urate elevation.\n**B. Start pegloticase.** Frequent attacks can justify this treatment after other urate-lowering strategies fail. He has tried only one oral agent.\n**C. Switch to febuxostat.** Febuxostat inhibits the same enzyme as allopurinol. His persistent urate elevation and three attacks despite the maximum tolerated dose support trying the alternative inhibitor.\n**D. Add oral probenecid.** Preserved kidney function makes an add-on uricosuric feasible. After failure of one inhibitor with frequent flares, switching inhibitors is conditionally preferred.\n\nTrap: Adding oral probenecid is feasible with normal renal function, but failure of the first inhibitor favors a switch before combination treatment.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960 and FitzGerald et al., 2020 gout guideline, Table 5, When to consider changing urate-lowering strategy.",
+    "explanation": "**After failure of the first xanthine oxidase inhibitor at its highest tolerated dose, switching to another is favored when urate remains above 6 mg/dL and flares are frequent.**\n\n**A. Increase allopurinol.** Some patients tolerate titration beyond 400 mg daily. Repeated intolerance establishes his individual ceiling despite the remaining urate elevation.\n**B. Start pegloticase.** Frequent attacks can justify this treatment after other urate-lowering strategies fail. He has tried only one oral agent.\n**C. Switch to febuxostat.** Febuxostat inhibits the same enzyme as allopurinol. His persistent urate elevation and three attacks despite the maximum tolerated dose support trying the alternative inhibitor. He has no cardiovascular disease, in which febuxostat brought more cardiovascular deaths than allopurinol in one study.\n**D. Add oral probenecid.** Preserved kidney function makes an add-on uricosuric feasible. After failure of one inhibitor with frequent flares, switching inhibitors is conditionally preferred.\n\nTrap: Adding oral probenecid is feasible with normal renal function, but failure of the first inhibitor favors a switch before combination treatment.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960 and FitzGerald et al., 2020 gout guideline, Table 5, When to consider changing urate-lowering strategy. Febuxostat prescribing information, boxed warning.",
     "ref": "Harrison 22e, Ch. 384, pp. 2959–2960 and FitzGerald et al., 2020 gout guideline, Table 5, When to consider changing urate-lowering strategy",
     "images": [],
     "topic": 77,
@@ -634635,7 +634635,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to febuxostat.** Febuxostat inhibits the same enzyme as allopurinol. His persistent urate elevation and three attacks despite the maximum tolerated dose support trying the alternative inhibitor."
+          "body": ". Switch to febuxostat.** Febuxostat inhibits the same enzyme as allopurinol. His persistent urate elevation and three attacks despite the maximum tolerated dose support trying the alternative inhibitor. He has no cardiovascular disease, in which febuxostat brought more cardiovascular deaths than allopurinol in one study."
         }
       ],
       [
@@ -634671,7 +634671,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding oral probenecid is feasible with normal renal function, but failure of the first inhibitor favors a switch before combination treatment.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960 and FitzGerald et al., 2020 gout guideline, Table 5, When to consider changing urate-lowering strategy."
+        "text": "\nTrap: Adding oral probenecid is feasible with normal renal function, but failure of the first inhibitor favors a switch before combination treatment.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960 and FitzGerald et al., 2020 gout guideline, Table 5, When to consider changing urate-lowering strategy. Febuxostat prescribing information, boxed warning."
       }
     ]
   },
@@ -671252,7 +671252,7 @@
     "id": "mcq-6a1ca8af3c883eeb6adee2aa",
     "sourceIndex": 41680,
     "kind": "practice",
-    "q": "A 79-year-old man has a gout flare with urate crystals in aspirated synovial fluid. The hot, swollen left knee is the only inflamed joint. Nonsteroidal anti-inflammatory drugs and colchicine are contraindicated. He was discharged last week after a hyperosmolar hyperglycemic state during a prednisone course. Which treatment is preferred?",
+    "q": "A 79-year-old man has a gout flare with urate crystals and a negative culture in aspirated synovial fluid. The hot, swollen left knee is the only inflamed joint. Nonsteroidal anti-inflammatory drugs and colchicine are contraindicated. He was discharged last week after a hyperosmolar hyperglycemic state during a prednisone course. Which treatment is preferred?",
     "o": [
       "Injected anakinra",
       "Intramuscular glucocorticoid",
@@ -671264,7 +671264,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**Inject a glucocorticoid into the affected knee. Only one joint needs treatment, and he had severe hyperglycemia during his recent course of prednisone.**\n\n**A. Injected anakinra.** Reserve anakinra for a flare when standard treatments fail or are contraindicated. A joint injection is still available to him.\n**B. Intramuscular glucocorticoid.** Intramuscular treatment can cover several inflamed joints. Here it would expose him to systemic glucocorticoids for a single knee.\n**C. Oral prednisone.** Oral prednisone can treat a flare involving many joints. His recent hyperosmolar state makes another systemic course unattractive.\n**D. Intraarticular glucocorticoid.** A local injection works well for a single joint. Check glucose closely for the first three days, since it can rise even after a joint injection.\n\nTrap: His reaction to prednisone makes the route important. Injecting the knee limits systemic exposure, but it does not remove the risk of hyperglycemia.\n\nReference · Harrison 22e, ch. 384, p. 2959. EULAR recommendations for intra-articular therapies, 2021, recommendation on glucose monitoring.",
+    "explanation": "**Inject a glucocorticoid into the affected knee. Only one joint needs treatment, and he had severe hyperglycemia during his recent course of prednisone.**\n\n**A. Injected anakinra.** Reserve anakinra for a flare when standard treatments fail or are contraindicated. A joint injection is still available to him.\n**B. Intramuscular glucocorticoid.** Intramuscular treatment can cover several inflamed joints. Here it would expose him to systemic glucocorticoids for a single knee.\n**C. Oral prednisone.** Oral prednisone can treat a flare involving many joints. His recent hyperosmolar state makes another systemic course unattractive.\n**D. Intraarticular glucocorticoid.** A local injection works well for a single joint once infection has been excluded, because urate crystals and bacteria can be in the same joint. Check glucose closely for the first three days, since it can rise even after a joint injection.\n\nTrap: His reaction to prednisone makes the route important. Injecting the knee limits systemic exposure, but it does not remove the risk of hyperglycemia.\n\nReference · Harrison 22e, ch. 384, pp. 2958–2959. EULAR recommendations for intra-articular therapies, 2021, recommendation on glucose monitoring.",
     "ref": "Harrison 22e, Ch. 384, p. 2959",
     "images": [],
     "topic": 77,
@@ -671274,12 +671274,10 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 384, p. 2959",
+      "locator": "Harrison 22e, Ch. 384, pp. 2958–2959",
       "outcome": "VERIFIED",
-      "release": "v937",
-      "route": "meaning",
-      "changedAt": "2026-12-20T14:01:57+00:00",
-      "blindTest": "two-step decision"
+      "release": "v1087",
+      "changedAt": "2026-12-27T07:05:29+02:00"
     },
     "optionRationales": [
       [
@@ -671307,7 +671305,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intraarticular glucocorticoid.** A local injection works well for a single joint. Check glucose closely for the first three days, since it can rise even after a joint injection."
+          "body": ". Intraarticular glucocorticoid.** A local injection works well for a single joint once infection has been excluded, because urate crystals and bacteria can be in the same joint. Check glucose closely for the first three days, since it can rise even after a joint injection."
         }
       ]
     ],
@@ -671336,7 +671334,7 @@
         ]
       },
       {
-        "text": "\nTrap: His reaction to prednisone makes the route important. Injecting the knee limits systemic exposure, but it does not remove the risk of hyperglycemia.\n\nReference · Harrison 22e, ch. 384, p. 2959. EULAR recommendations for intra-articular therapies, 2021, recommendation on glucose monitoring."
+        "text": "\nTrap: His reaction to prednisone makes the route important. Injecting the knee limits systemic exposure, but it does not remove the risk of hyperglycemia.\n\nReference · Harrison 22e, ch. 384, pp. 2958–2959. EULAR recommendations for intra-articular therapies, 2021, recommendation on glucose monitoring."
       }
     ],
     "content_changed": true
@@ -685098,7 +685096,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**Shiny red-staining globules without birefringence identify calcium apatite. Lowering serum phosphate may help these deposits dissolve during dialysis.**\n\n**A. Increase dialysis frequency.** More frequent dialysis offers little benefit even for attacks of calcium oxalate arthritis.\n**B. Stop ascorbic acid supplements.** Ascorbic acid contributes to oxalate production rather than the apatite deposits identified here.\n**C. Add a phosphate-lowering agent.** Phosphate reduction can promote resorption of apatite deposits in patients receiving hemodialysis.\n**D. Refer for joint replacement.** Joint replacement addresses severe pain and disability, whereas his wrist swelling is mild.\n\nTrap: Stopping ascorbic acid supplements addresses an oxalate risk, whereas the globules in this sample lack birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2961–2962.",
+    "explanation": "**Shiny red-staining globules without birefringence identify calcium apatite. Lowering serum phosphate may help these deposits dissolve during dialysis.**\n\n**A. Increase dialysis frequency.** More frequent dialysis offers little benefit even for attacks of calcium oxalate arthritis.\n**B. Stop ascorbic acid supplements.** Vitamin C turns into oxalate, so supplements are usually avoided on dialysis and his should stop as well. That will not clear the apatite found in his wrist.\n**C. Add a phosphate-lowering agent.** Phosphate reduction can promote resorption of apatite deposits in patients receiving hemodialysis.\n**D. Refer for joint replacement.** Joint replacement addresses severe pain and disability, whereas his wrist swelling is mild.\n\nTrap: Stopping ascorbic acid supplements addresses an oxalate risk, whereas the globules in this sample lack birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2961–2962.",
     "ref": "Harrison 22e, Ch. 384, pp. 2961–2962",
     "images": [],
     "topic": 77,
@@ -685127,7 +685125,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop ascorbic acid supplements.** Ascorbic acid contributes to oxalate production rather than the apatite deposits identified here."
+          "body": ". Stop ascorbic acid supplements.** Vitamin C turns into oxalate, so supplements are usually avoided on dialysis and his should stop as well. That will not clear the apatite found in his wrist."
         }
       ],
       [
@@ -698838,7 +698836,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cells that lack checkpoint proteins such as p53 keep dividing with critically short telomeres. Genomic instability follows and can lead to neoplastic transformation.**\n\n**A. Permanent cell cycle arrest.** Loss of the checkpoint allows further division instead of arresting cells with critically short telomeres.\n**B. Mitochondrial dysfunction with impaired metabolism.** Metabolic effects of short telomeres do not explain the specific consequence of losing checkpoint control.\n**C. Telomere stabilization by telomerase.** Telomerase can restore chromosome ends, but this patient already has critically shortened telomeres.\n**D. Genomic instability and neoplastic transformation.** Continued division with unstable chromosome ends can produce rearrangements and promote malignant transformation.\n\nTrap: Permanent cell cycle arrest is the expected safeguard when the checkpoint remains intact.\n\nReference · Hazzard 8e, Ch. 1, p. 14.",
+    "explanation": "**Cells that lack checkpoint proteins such as p53 keep dividing with critically short telomeres. Genomic instability follows and can lead to neoplastic transformation.**\n\n**A. Permanent cell cycle arrest.** Loss of the checkpoint allows further division instead of arresting cells with critically short telomeres.\n**B. Mitochondrial dysfunction with impaired metabolism.** Critically short telomeres can also impair mitochondria, in vulnerable tissues such as the liver. Here marrow cells have lost p53, and that leads to fused chromosomes and cancer.\n**C. Telomere stabilization by telomerase.** Telomerase can restore chromosome ends, but this patient already has critically shortened telomeres.\n**D. Genomic instability and neoplastic transformation.** Continued division with unstable chromosome ends can produce rearrangements and promote malignant transformation.\n\nTrap: Permanent cell cycle arrest is the expected safeguard when the checkpoint remains intact.\n\nReference · Hazzard 8e, Ch. 1, p. 14.",
     "ref": "Hazzard 8e, Ch. 1, p. 14",
     "images": [],
     "topic": 0,
@@ -698867,7 +698865,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mitochondrial dysfunction with impaired metabolism.** Metabolic effects of short telomeres do not explain the specific consequence of losing checkpoint control."
+          "body": ". Mitochondrial dysfunction with impaired metabolism.** Critically short telomeres can also impair mitochondria, in vulnerable tissues such as the liver. Here marrow cells have lost p53, and that leads to fused chromosomes and cancer."
         }
       ],
       [
