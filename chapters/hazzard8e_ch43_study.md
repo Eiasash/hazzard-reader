@@ -148,6 +148,8 @@ With a cut-off of 10 seconds for the Alternate Step Test, sensitivity for multip
 
 ### Orthostatic hypotension
 
+**Exam:** among the risk factors for falls it is a **weak** one.
+
 It is a sustained fall in pressure on standing, of at least **20 mm Hg systolic** or at least **10 mm Hg diastolic**. A systolic fall of only 10 mm Hg does not count.
 
 <div hidden data-study-aid="Timed Up and Go" data-reader-metadata="study-aid"></div>
