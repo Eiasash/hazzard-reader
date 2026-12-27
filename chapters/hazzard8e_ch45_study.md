@@ -356,8 +356,8 @@ Non-suppressible vertical nystagmus points to central lesions. Order an **MRI** 
 
 In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>.
 
-- **Head impulse:** he looks at a target while you turn his head quickly by about 20 degrees. If the eyes slip and jump back to the target, the ear on the side of the turn is weak. A normal test in continuous vertigo speaks for a central cause.
-- **Test of skew:** cover one eye and then the other. An eye that jumps up or down shows that the two are not aligned.
+- **Head impulse:** he looks at a target while you turn his head quickly by about 20 degrees. If the eyes slip and jump back to the target, there is a peripheral vestibular lesion on the side of the turn. A normal test in continuous vertigo speaks for a central cause.
+- **Test of skew:** cover one eye and then the other. An eye that jumps up or down shows that the two are not aligned (skew deviation).
 
 Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>. Without nystagmus, assess gait.
 

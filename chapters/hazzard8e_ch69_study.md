@@ -39,7 +39,7 @@ Breathlessness also comes without a known heart or lung disease: in a hospice su
 
 **In a study of patients without hypoxia, air through a nasal cannula eased breathlessness as well as oxygen.**
 
-Fewer than half of the breathless patients with advanced cancer have low oxygen.
+Fewer than half of the dyspneic patients with advanced cancer are hypoxemic.
 
 **Who gains from oxygen**
 

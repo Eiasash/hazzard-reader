@@ -84,7 +84,7 @@ Fibromyalgia can also come on top of a joint disease: it may coexist in 17% of p
 
 **Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, SLE and RA.
 
-**Other pain that often overlaps:** jaw joint disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
+**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
 
 **Which other disease causes the pain**
 
@@ -292,8 +292,8 @@ Under sustained pressure the pain may also spread beyond the trigger point.
 
 **Is it the hip joint itself?** Hip pain fits osteoarthritis of the hip when it comes with either of these:
 
-- The hip turns inward less than 15 degrees and bends less than 115 degrees.
-- The hip turns inward more than 15 degrees but this hurts, and its morning stiffness lasts under 60 minutes.
+- Internal rotation is less than 15 degrees and flexion less than 115 degrees.
+- Internal rotation is more than 15 degrees but painful, and morning stiffness of the hip lasts under 60 minutes.
 
 The original criteria also count his age and the ESR: see “Book quirks”.
 

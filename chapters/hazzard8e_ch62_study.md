@@ -158,11 +158,11 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 Consider thrombolysis when the deficit disables him, the drug can start within **4.5 hours**, and CT shows no hemorrhage and no large infarct, unless the table below bars it.
 
-In the first large trial 12% more patients had a good outcome with the drug. But 6% had a symptomatic bleeding in the brain, and more than half of these died. The earlier it is given, the better the result.
+In the first large trial 12% more patients had a good outcome with the drug. But 6% had a symptomatic intracranial hemorrhage, and more than half of these died. The earlier it is given, the better the result.
 
 **The NIHSS** (National Institutes of Health Stroke Scale) measures how severe the stroke is. It has 11 items, and the points run from 0 to 42: higher is worse. It asks about consciousness, eyes and face, neglect, language, the strength of arms and legs, and sensation.
 
-It takes 6 to 7 minutes. It rates a stroke at the back of the brain too low.
+It takes 6 to 7 minutes. It underestimates a posterior circulation stroke.
 
 A low or improving score changes nothing as long as what remains disables him. If nothing disables him, do not give it: alteplase was no better than aspirin.
 
@@ -199,7 +199,7 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 
 #### Later than 4.5 hours, or on waking
 
-Around the dead core lies the **penumbra**: tissue that can still be saved if the blood returns quickly.
+Around the infarct core lies the **penumbra**: tissue that can still be saved if it is reperfused quickly.
 
 If thrombectomy is not possible, consider thrombolysis when imaging selects him.
 
@@ -298,7 +298,7 @@ In the original score the points start at the cutoff itself: age 60 or older, bl
 
 Determine ischemic mechanism: large-artery, lacunar, cardioembolic, cryptogenic or other. Etiology guides treatment and prevention.
 
-Large-artery disease, lacunes and cryptogenic strokes make up 25% each, emboli from the heart 20% and the uncommon causes 5%.
+Large-artery disease, lacunes and cryptogenic strokes make up 25% each, cardioembolism 20% and the uncommon causes 5%.
 
 **Which mechanism fits the picture**
 
@@ -511,7 +511,7 @@ Recurrent spontaneous lobar hemorrhage in older adults suggests **cerebral amylo
 
 One study suggests that CAA causes about 70% of primary lobar hemorrhages after age 55.
 
-The **Boston criteria 2.0** diagnose CAA from the MRI. They count signs of bleeding (lobar hemorrhage, microbleeds, superficial siderosis) and signs in the white matter (many bright spots, or severe perivascular spaces).
+The **Boston criteria 2.0** diagnose CAA from the MRI. They count signs of bleeding (lobar hemorrhage, microbleeds, superficial siderosis) and signs in the white matter (a multispot pattern of hyperintensities, or severe perivascular spaces).
 
 **The cause of the hemorrhage**
 
@@ -563,7 +563,7 @@ Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologi
 
 > Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, and a large trial found no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL with a moderate to severe deficit, GCS 5 to 14, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours of onset. <span class="study-source-link">— AHA/ASA, 2026</span>
 
-The Glasgow Coma Scale (GCS) runs from 3 to 15, and high is good. At 8 or less, with herniation, hydrocephalus or much blood in the ventricles, the pressure in the skull should be measured and treated.
+The Glasgow Coma Scale (GCS) runs from 3 to 15, and high is good. At 8 or less, or with herniation, hydrocephalus or a significant intraventricular hemorrhage, the intracranial pressure should be monitored and treated.
 
 The book also considers surgery for a deep hemorrhage when a growing mass effect lowers consciousness.
 

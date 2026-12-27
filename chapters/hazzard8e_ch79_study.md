@@ -417,9 +417,9 @@ Salt-sensitive means that the mean pressure rises by 5 mm Hg or more on much sal
 What else pushes the pressure up with age:
 
 - a more active sympathetic system, while the alpha- and beta-receptors answer less
-- blood vessels that make less nitric oxide and open less
-- a kidney that gets rid of less salt, with low renin
-- insulin resistance and fat around the belly
+- endothelial dysfunction: less nitric oxide and less vasodilation
+- reduced renal sodium excretion, with low renin
+- insulin resistance and abdominal obesity
 
 Besides heart disease and stroke, hypertension raises the risk of kidney disease, atrial fibrillation, heart failure and cognitive impairment. At age 65, a pressure lower by 10 mm Hg systolic and 5 mm Hg diastolic goes with up to 25% less myocardial infarction, 40% less stroke, 50% less heart failure and 10% to 20% lower mortality.
 

@@ -101,7 +101,7 @@ A watery stool can make **fecal elastase** falsely low. Consider a repeat test t
 
 The most common single causes of involuntary loss are depression, gastrointestinal disease and cancer.
 
-After age 65 poor nutrition is common: 6% to 15% of outpatients, 12% to 50% of patients in hospital and 25% to 60% in institutions. In COPD 20% to 70% are malnourished. Breathlessness, inflammation and early fullness are among the causes.
+After age 65 poor nutrition is common: 6% to 15% of outpatients, 12% to 50% of patients in hospital and 25% to 60% in institutions. In COPD 20% to 70% are malnourished. Dyspnea, inflammation and early satiety are among the causes.
 
 Cancer that causes weight loss is rarely occult, as careful history, physical examination, and basic tests find most cases. Active surveillance is preferred over extensive undirected testing for the ~25% left unexplained.
 
@@ -538,7 +538,7 @@ Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
 | Low glucose | Prevent it: do not stop or interrupt PN suddenly. |
 | High triglycerides | Lower the fat infusion rate, the frequency of lipids, or both. |
 | High carbon dioxide | Lower total calories and give more of the energy as fat. |
-| Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes.<br>Cholestasis comes later, after 3 weeks or more. Even a little food by the gut may help. |
+| Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes.<br>Cholestasis comes later, after 3 weeks or more. Even a little enteral feeding may help. |
 | Line infection | Hand hygiene and maximal barrier precautions at insertion<br>Single-lumen catheter<br>A line used only for PN<br>Aseptic line care |
 | Fluid overload | Give less volume with more concentrated nutrients. |
 | Acidosis or alkalosis | Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |

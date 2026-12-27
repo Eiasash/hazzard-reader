@@ -364,7 +364,7 @@ Think of light-chain (**AL**) amyloidosis with unexplained:
 
 Congo red staining of a fat-pad aspirate may prove it. If it is negative and the suspicion stands, consider biopsy of the affected organ.
 
-Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma. NT-proBNP, troponin T and FLCs give the stage. With an ill heart and raised markers half die within 6 months. With no high-risk sign half live nearly 8 years.
+Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma. NT-proBNP, troponin T and FLCs give the stage. With cardiac involvement and raised biomarkers half die within 6 months. With no high-risk sign half live nearly 8 years.
 
 Treatment aims at the plasma cell clone. Newly diagnosed patients who cannot have a stem cell transplant generally receive daratumumab with cyclophosphamide, bortezomib, and dexamethasone<span class="study-source-link"> (Harrison 22e, p. 898, 2025; EMA, 2026)</span>.
 
@@ -535,7 +535,7 @@ Do a **comprehensive geriatric assessment**, because performance status alone ma
 | Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
 | Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin | Protects older patients' lungs. |
 
-With R-CHOP 60% to 70% survive. In an old or weak patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
+With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
 
 ### Follicular lymphoma: when watching ends
 
@@ -574,7 +574,7 @@ With an International Prognostic Index of 2 or higher, polatuzumab vedotin may r
 Other lymphomas have their own score:
 
 - **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
-- **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, low hemoglobin and albumin, many white cells, few lymphocytes
+- **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, anemia, low albumin, leukocytosis, lymphopenia
 
   Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
 

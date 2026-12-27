@@ -78,7 +78,7 @@ Between 50 and 69 mammography lowers deaths from breast cancer by 27%.
 
 **Bowel, which test:** a stool test every year, a sigmoidoscopy every 5 years or a colonoscopy every 10 years. No study shows that one is better.
 
-The stool test with guaiac lowered deaths from bowel cancer by 11% to 16% in three European trials. In an American trial it was 22% to 32%, and 53% at ages 70 to 80.
+The guaiac stool test lowered deaths from colorectal cancer by 11% to 16% in three European trials. In an American trial it was 22% to 32%, and 53% at ages 70 to 80.
 
 In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse than one colonoscopy: 0.24% against 0.22% died of bowel cancer within 10 years. More people came, 40 of 100 instead of 32<span class="study-source-link"> (COLONPREV, 2025)</span>.
 
@@ -88,7 +88,7 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 
 **Cervix, when you may stop:** 3 clean smears in a row, or 2 clean smears with a virus test, within 10 years, **the last one within 5 years**. A healthy woman who never had this is still screened after 65.
 
-**Cervix, how often:** a smear every 3 years from 21 to 65. Between 30 and 59 the virus test lowered deaths within 2 to 3 years, the smear within 6 to 7.
+**Cervix, how often:** a Pap smear every 3 years from 21 to 65. Between 30 and 59 the HPV test lowered deaths within 2 to 3 years, the Pap smear within 6 to 7.
 
 **When her earlier smear was normal,** nearly every new abnormal one is a false alarm: of 110 only 1 was true.
 
@@ -138,7 +138,7 @@ Unlike those age-based vaccines, **meningococcal vaccination** in adults depends
 
 - **Zoster, from age 70:** in the two trials combined, the recombinant vaccine prevented 91% of shingles and 89% of postherpetic neuralgia. The old live vaccine prevents 38% and 67%. The arm hurts more after the new one.
 - **Zoster, when he is younger:** it prevents 96.6% at ages 50 to 59 and 97.4% at 60 to 69.
-- **Without it:** 30% get shingles in their lifetime. After age 50 the nerve pain stays in 10% to 13% of them.
+- **Without it:** 30% get shingles in their lifetime. After age 50, 10% to 13% of them get postherpetic neuralgia.
 - **Tell him before:** 78% have pain in the arm, and 45% muscle pain or fatigue.
 - **Influenza, from age 65:** with the high dose 1.4% fell ill, with the usual dose 1.9%. That is 24.2% fewer.
 
