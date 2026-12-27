@@ -31304,18 +31304,6 @@
       "firstSix": "Individual consideration of risk vs benefit",
       "sha256": "1a7133c5ae714dea5c20d024488306b803fed3cf164c89924775e5d3eb30f05b"
     },
-    "question/mcq-128e49cd60a18dd603a134ce/option/0@7ef192f2a0d45df451b467a5ffb04a9f474b43d8a459e36c497ffd22d60032f7": {
-      "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
-      "locator": "section: Page 31 of 57",
-      "firstSix": "Individual consideration of risk vs benefit",
-      "sha256": "1a7133c5ae714dea5c20d024488306b803fed3cf164c89924775e5d3eb30f05b"
-    },
-    "question/mcq-128e49cd60a18dd603a134ce/option/0@b7a1a604e01e9282f74e4978a81e567eddeb89504a7879e2c991c19fcd3f9820": {
-      "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
-      "locator": "section: Page 31 of 57",
-      "firstSix": "Individual consideration of risk vs benefit",
-      "sha256": "1a7133c5ae714dea5c20d024488306b803fed3cf164c89924775e5d3eb30f05b"
-    },
     "question/mcq-128e49cd60a18dd603a134ce/option/1@75a9091afca4efbeb4b06413a79135cb323bc0e523620d36ed7f4abd1ea8a7fe": {
       "source": "Harrison 22e",
       "locator": "p. 3441",
@@ -31327,12 +31315,6 @@
       "locator": "p. 3441",
       "firstSix": "In 2015 the results of six",
       "sha256": "27feb876d5fb405c309441912a4f080e54316b6c354433039adeb1cc13a5bc9c"
-    },
-    "question/mcq-128e49cd60a18dd603a134ce/option/2@3df6ee9aabce63d031d3133996f3069d3f233e10b255c9a65b52be983f9b4125": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Patients with minor stroke nondisabling deficit",
-      "sha256": "5b6147215de5bd3119987496cd5f8b60d4d36928b64af6fb953cb340b45d3c04"
     },
     "question/mcq-128e49cd60a18dd603a134ce/option/2@cb40e2c6c969b8769dbf33ff6c8166fbc5ea3b9ef19593b8c08b54c1aeb0dc2d": {
       "source": "Hazzard 8e",
@@ -31351,18 +31333,6 @@
       "locator": "p. 3441",
       "firstSix": "or hypertonic saline may be used",
       "sha256": "0bc3a3a42c746f3ed86c55e6afc7f2c9645bdebdd2a0f17baeebb27f84041c83"
-    },
-    "question/mcq-128e49cd60a18dd603a134ce/trap@90ed5cc09d0b79f9286cb271956cbdf07491c36b72ed598aa7f603d71b9282e8": {
-      "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
-      "locator": "section: Page 31 of 57",
-      "firstSix": "Recent GI/GU bleeding w/in 21 days",
-      "sha256": "762f17b135eda3855b91dc2b6490e8f78ece909d0fd935b5045d55dc6c9e0629"
-    },
-    "question/mcq-128e49cd60a18dd603a134ce/trap@945a0b3d511e9e81851a546c822472ead5d885cf2f6fccd762fda5db1563e17b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Endovascular mechanical thrombectomy has been studied",
-      "sha256": "decb49dafd96c7d7ddc0c04fc49f02bbbea12f91325a3e8a92cf444dc3e13d4d"
     },
     "question/mcq-129324b33a8f3552d5baaf29/opening@b7c8b40ed659ab84711f439c81cd77e0fd6ebc58998cd5c1ef238d3588ab0757": {
       "source": "Hazzard 8e",
@@ -39862,12 +39832,6 @@
       "locator": "p. 967",
       "firstSix": "The Thrombolysis Guided by Perfusion Imaging",
       "sha256": "a6781248d9a9b037d3812bea805658514e250cf24e78287b70ceb57360e23895"
-    },
-    "question/mcq-1bb58ede597bcaa0792a5057/option/3@c3deeaa9a22351f7afafbfdc262280fb8cf73231dd246b9509009007e6ea7c04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 966",
-      "firstSix": "However updated AHA/ASA guidelines for acute",
-      "sha256": "afd4a6a0d90824135d056af3b60e40060b3ca8721dae0940dd143fd0505b2f8b"
     },
     "question/mcq-1bb58ede597bcaa0792a5057/trap@c30e5e6f52544cde8040c9e6c9da20fc093eeaa976c67aca751862915a055b7d": {
       "source": "Hazzard 8e",
@@ -169094,12 +169058,6 @@
       "firstSix": "The clinical suspicion together with the",
       "sha256": "6fbfec4ece0b74acbaf95ccaa21e241208d7f65fa9a837c3d44b35acdb9ce5e7"
     },
-    "question/mcq-8d4750ef19dee57effe673a4/option/2@6ed440beaafc034128fb36020886bde387e2c046d37de90036bd7310ea4dc1ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1172",
-      "firstSix": "Endocarditis should be strongly suspected in",
-      "sha256": "b6e2b60d10eeb8e28976585d32d259f044431f06449a1d7b94783dde10e8e6aa"
-    },
     "question/mcq-8d4750ef19dee57effe673a4/option/2@a23c6a84eda07e117841757db91a50ecfea801c08987eef57ff6eb4f0c4a66e9": {
       "source": "Hazzard 8e",
       "locator": "p. 1172",
@@ -244070,18 +244028,6 @@
       "firstSix": "Asymmetric white and gray matter hyperintensities",
       "sha256": "eecc29d39a65d6cb4448e16e08d5722bc3b7f66d92126793a098c9d2e8f3ff97"
     },
-    "question/mcq-d1cec195d03328bf15f54677/option/0@69c3b9ec74550efd281d296e8f1a9c4be06304630aaeddc1ed7d5767640efe5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 976",
-      "firstSix": "Usually the metastases are multiple and",
-      "sha256": "c67e1cc07b6ea1542f477ddd7507b619f1607a46b22d90c4594d94507051d9c7"
-    },
-    "question/mcq-d1cec195d03328bf15f54677/option/0@c8d3f8859747486f74fd86b8a729840bda68471af897cad3d795cae639d3d3f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 976",
-      "firstSix": "Usually the metastases are multiple and",
-      "sha256": "c67e1cc07b6ea1542f477ddd7507b619f1607a46b22d90c4594d94507051d9c7"
-    },
     "question/mcq-d1cec195d03328bf15f54677/option/1@4c813fec6999bbfddb97410d6c89067e5594870332d1f22b1ba5a7a4745d68c0": {
       "source": "Hazzard 8e",
       "locator": "p. 976",
@@ -267717,18 +267663,6 @@
       "locator": "p. 976",
       "firstSix": "Lobar Hemorrhages Caused by Metastatic Disease",
       "sha256": "10a5578e3e66f05ffac1b390a3e17c6092271ece2eef5b29a9f1d009c15d78a6"
-    },
-    "question/mcq-e6b1e9f6cadbead54a532673/option/1@25796824ebf99a550f132655185371e5cb68f1b1f03be74600f41e0d7718e040": {
-      "source": "Hazzard 8e",
-      "locator": "p. 976",
-      "firstSix": "A small number of cases are",
-      "sha256": "c26eb16ee293f4023c205b4d04a1f4ad42a96734adf1b2bd403018e58d54d07b"
-    },
-    "question/mcq-e6b1e9f6cadbead54a532673/option/1@7231f3d801f2f6e4341d41d6d082c25d22fa040d3a929019daee07c23bd9521e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 976",
-      "firstSix": "Inflammatory CAA typically presents with cognitive",
-      "sha256": "a24e4796a5ef9763e379e2b4b6d4372a6a7cc11a361dbe4f17eae137494558e2"
     },
     "question/mcq-e6b1e9f6cadbead54a532673/option/2@58da61825f68bab43efb539b2d01679f920eb9374c84b515b6cfa53a0fdfe81a": {
       "source": "Hazzard 8e",
@@ -373365,12 +373299,6 @@
           "sha256": "06f967e9be5cbd7a0bdd209adfce5a895a45c1daeb9e28747c667f0ea0ade2d8"
         }
       ]
-    },
-    "study/62s/sentence/c8f6783ff6605e7e4eea@c8f6783ff6605e7e4eeafbb468a46c9b8164aed1aea6c6f170b373e51af9860b": {
-      "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "Warfarin dabigatran apixaban rivaroxaban and edoxaban",
-      "sha256": "a30f9d7901e5710135bd2c5af397c8c3b892b21213c745d5ad2d6aeae6b1c824"
     },
     "study/62s/sentence/c923c38502599d1a01ce@c923c38502599d1a01ce4a6e1fe57c6f65a950e2b46854b734403b54250ebbea": {
       "source": "Hazzard 8e",
@@ -509548,6 +509476,158 @@
       "firstSix": "Recommendation Table 6 Recommendations for implan",
       "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
     },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/3@6cc2345bb27863de4128aa3b24ac17c4155d52b68d0e1e10164eecbbbbf1b2f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 966",
+      "firstSix": "However updated AHA/ASA guidelines for acute",
+      "sha256": "afd4a6a0d90824135d056af3b60e40060b3ca8721dae0940dd143fd0505b2f8b"
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/trap@8aa23406c5d54c4d9fb106525d590a4d155a2ae89d36298d231b1d5976e38b1d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "Endovascular mechanical thrombectomy has been studied",
+          "sha256": "decb49dafd96c7d7ddc0c04fc49f02bbbea12f91325a3e8a92cf444dc3e13d4d"
+        }
+      ]
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/option/2@8325d49d34dea0edc0b6ad322f26bc8bbf1c62ef07a85482fb42d7c1ca3e6313": {
+      "source": "Hazzard 8e",
+      "locator": "p. 971",
+      "firstSix": "Combining the findings of these two",
+      "sha256": "0515a8885d67caf8acebd6106eb46e0fde780a89c4672582634420d99e17c48c"
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/option/0@9829c17ad8e8c78ad3608543db4ee5be45e58e3cde2ab520cdd505898fe4f609": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "question/mcq-d1cec195d03328bf15f54677/option/0@222999d44913a4ae222c10d73b3582bda7802effde057cef434af32e07ebadd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 976",
+      "firstSix": "But the clinical history of repeated",
+      "sha256": "0ebc1351ba1c3129ca9633faf91f295c8b111ffcfbca4ea2e56d6585626baf63"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/3@3e3f8a4c98d9b2f2a6b298b674c327dfb8e686556df4c3776c2733294b18b3b1": {
+      "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Prior history of ischemic stroke within",
+      "sha256": "bcc253f7fdccaebce26839bafdd7671a033e2d85061c6807b1be095a4570986c"
+    },
+    "question/mcq-fd265aa00a76f0d393b73d2a/current-practice@df74abf15031b016984664a9e68469f30bc0f312aebde66596cbc47149dc49ed": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Clinical and imaging features associated with",
+      "sha256": "3763b95e3b3d9067ac48f97ef39d0ddafb49254b0c8b1daa9cbd26960f97af93"
+    },
+    "study/62s/sentence/1261dc063582de0e9cf8@1261dc063582de0e9cf8885facdbf9e2d40d93038e2fef39d5a0ab55b4d25cc8": {
+      "source": "hams/Hams8e-ch56-Ischemic-Stroke-and-Transient-Ischemic-Attack.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Warfarin dabigatran apixaban rivaroxaban and edoxaban",
+      "sha256": "a30f9d7901e5710135bd2c5af397c8c3b892b21213c745d5ad2d6aeae6b1c824",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 973",
+          "firstSix": "Novel oral anticoagulants NOACs such as",
+          "sha256": "732826d54552308459fceb3d1d17e1efe94ddcfbb758c5ca73db0c31d104bc4d"
+        }
+      ]
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/option/2@95471ed5b744aa7e1e030d33ee9297bab9c52caa54cff767682cd06b0e44ebd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "It is important to recognize however",
+      "sha256": "46f3e791d5413a53cd90b0bbf7bff8b2dd805de0a235bcb4d971ea28a3186fda"
+    },
+    "question/mcq-e6b1e9f6cadbead54a532673/option/1@342a0cfd0004e677586dc56db059d8741c909653e8c32655119418c88f4574ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 976",
+      "firstSix": "A small number of cases are",
+      "sha256": "c26eb16ee293f4023c205b4d04a1f4ad42a96734adf1b2bd403018e58d54d07b"
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/trap@87a100eb553b94836a9aabc5098edc7c20123431113cb41bfa13274db1d21f8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "question/mcq-e6b1e9f6cadbead54a532673/option/1@9e3ba9dea7f641a0f47ac0a05254097cfec3f35a38ccb536ae19794db2792f10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 976",
+      "firstSix": "Inflammatory CAA typically presents with cognitive",
+      "sha256": "a24e4796a5ef9763e379e2b4b6d4372a6a7cc11a361dbe4f17eae137494558e2"
+    },
+    "question/mcq-d1cec195d03328bf15f54677/option/0@dc2260072cfceaa039ab47ac488bdc5ab1cfac8d8032446c7bda9a4730b65152": {
+      "source": "Hazzard 8e",
+      "locator": "p. 976",
+      "firstSix": "Usually the metastases are multiple and",
+      "sha256": "c67e1cc07b6ea1542f477ddd7507b619f1607a46b22d90c4594d94507051d9c7"
+    },
+    "question/mcq-d1cec195d03328bf15f54677/option/0@89ed79d7ecdf432545beeb0c405cf7387f194c2ca4df3c61ceea00626a31552b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 976",
+      "firstSix": "Usually the metastases are multiple and",
+      "sha256": "c67e1cc07b6ea1542f477ddd7507b619f1607a46b22d90c4594d94507051d9c7"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/option/2@ea6f3851a24eddf4909ae351025cf03af40b6fe8252b24f4337796c6e28e9168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Endocarditis should be strongly suspected in",
+      "sha256": "b6e2b60d10eeb8e28976585d32d259f044431f06449a1d7b94783dde10e8e6aa"
+    },
+    "study/62s/sentence/2c8cbd9ba2d904ecd226@2c8cbd9ba2d904ecd226597710436904eda81eadf4048fc5da9aab33e1946549": {
+      "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
+      "locator": "section: Page 31 of 57",
+      "firstSix": "Recent GI/GU bleeding w/in 21 days",
+      "sha256": "762f17b135eda3855b91dc2b6490e8f78ece909d0fd935b5045d55dc6c9e0629",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
+          "locator": "section: Page 31 of 57",
+          "firstSix": "Other Situations Wherein Thrombolysis is Deemed",
+          "sha256": "f223916d1bfa272dcf6da55805345e9e3c8a6ccb7d907574255e691abe19d64f"
+        },
+        {
+          "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
+          "locator": "section: Page 31 of 57",
+          "firstSix": "Individual consideration of risk vs benefit",
+          "sha256": "1a7133c5ae714dea5c20d024488306b803fed3cf164c89924775e5d3eb30f05b"
+        }
+      ]
+    },
+    "study/62s/sentence/c179769e6bf190dbaba6@c179769e6bf190dbaba65c64a90b1a2cab61e3355040239ad745e3fbeefb8a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/option/0@f6a8a71934c04fb4b551e263d5a29e896f7ffd903248fc88f65a36b76b07e25c": {
+      "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
+      "locator": "section: Page 31 of 57",
+      "firstSix": "Other Situations Wherein Thrombolysis is Deemed",
+      "sha256": "f223916d1bfa272dcf6da55805345e9e3c8a6ccb7d907574255e691abe19d64f",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-acute-stroke-GuidelineCentral-1542862-p31.html",
+          "locator": "section: Page 31 of 57",
+          "firstSix": "Individual consideration of risk vs benefit",
+          "sha256": "1a7133c5ae714dea5c20d024488306b803fed3cf164c89924775e5d3eb30f05b"
+        }
+      ]
+    },
+    "study/62s/sentence/6e88cf1276e18653df53@6e88cf1276e18653df537359217f6118d66e6dbb0822967c43af1a484c793dc8": {
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "It is the only medication approved",
+      "sha256": "4f622d0118c78c47007c29d7010b211e0fd9ba1fdc635ff1cbe23fcd19323bb8"
+    },
     "question/mcq-67088690f11bae0070a29f5f/option/0@c762df3bc9422b52693c76391626d0aaa54f16fb5acb98e872876fc952c79a9f": {
       "source": "Hazzard 8e",
       "locator": "p. 801",
@@ -540647,8 +540727,8 @@
       "change": "dc079b0e2853207834aede599bb37e2da77bc78e3b0bbc65b4b3ff5d93c4b013"
     },
     "question/mcq-128e49cd60a18dd603a134ce": {
-      "change": "a98bea1519f0dbe8f65dca2a4607d8605f1e643ecfa659570f85767e95e8824b",
-      "issue": "CL031"
+      "issue": "t4-2612/s62/mcq-128e49cd60a18dd603a134ce",
+      "change": "c5b952ba3ea8c23fabf3c2508922fba5e25a6b3122594fc561ddd78a3b0213a6"
     },
     "question/mcq-129324b33a8f3552d5baaf29": {
       "issue": "past-2612/st61/mcq-129324b33a8f3552d5baaf29",
@@ -541539,8 +541619,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-1bb58ede597bcaa0792a5057": {
-      "issue": "explanation-contrast",
-      "change": "689013c6dbb7349570f74a4d1bae1b1fef520d0eecf26b8efc2d5748daa0ee96"
+      "issue": "t4-2612/s62/mcq-1bb58ede597bcaa0792a5057",
+      "change": "94bf62a3ac4b394e5d1e0b4fbf896844102eb3b16bed7a7414ef784af990aef6"
     },
     "question/mcq-1bbe7663ed422d20fc60e429": {
       "issue": "LW002",
@@ -553911,8 +553991,8 @@
       "change": "023a2bf7f51455eb545df095910049180237e6105502f4eccc0fbca88760f87b"
     },
     "question/mcq-8d4750ef19dee57effe673a4": {
-      "issue": "explain-2612",
-      "change": "a043031131cd12aee9a462de89da54045411b1cdc0cc49a6526a9f48812328d2"
+      "issue": "t4-2612/s62/mcq-8d4750ef19dee57effe673a4",
+      "change": "86b3bf04989195cb5049bca7bb8f113ae24b5d29e57396055f3a36905d331a1c"
     },
     "question/mcq-8d483913bdc5a9afe5b428bb": {
       "issue": "lost-facts-2612/mcq-8d483913bdc5a9afe5b428bb",
@@ -553939,8 +554019,8 @@
       "change": "9b58c2222dfc6bdb2c85ac6dd4bb5f9e8f71903957d0b3c11647e3d7d4350752"
     },
     "question/mcq-8d68857112a4db68a34a3fe7": {
-      "issue": "lost-facts-2612/mcq-8d68857112a4db68a34a3fe7",
-      "change": "b8c2d1d9b6695d374703a9b3207e5bed27191e9d685b9c972bb78ff9510f3b4c"
+      "issue": "t4-2612/s62/mcq-8d68857112a4db68a34a3fe7",
+      "change": "de77f704142377fc580c259acad667813c3408461739e071632b9bd101013f26"
     },
     "question/mcq-8d689239e391af8d6626f20f": {
       "issue": "past-2612/st61/mcq-8d689239e391af8d6626f20f",
@@ -555199,8 +555279,8 @@
       "change": "02e0d7e0f89009b3e4e5f089c9c9a7ca81084ef0a0596857e8da23cdfa7494b0"
     },
     "question/mcq-980d98e974e8fd1912de30f9": {
-      "issue": "explain-2612",
-      "change": "91d7c9e37bf30d567b453b2cfac310ab7910b0bc83c2b0818444ad84e40df6e0"
+      "issue": "t4-2612/s62/mcq-980d98e974e8fd1912de30f9",
+      "change": "542e0b0b8364399bcad1908d1e887bd95696f4dcf649d1a99cb8d915f3e002b5"
     },
     "question/mcq-981017253e3fc7007bec84a7": {
       "issue": "parked-unchecked-16.12.2026",
@@ -561147,8 +561227,8 @@
       "change": "6c9ad027147358e02bbbfa0a225e6186fac00111dafbf596caae49c5309d97a9"
     },
     "question/mcq-d1cec195d03328bf15f54677": {
-      "issue": "explanation-contrast",
-      "change": "fff1cc06337cfe56b021aa8828c04261579a821e0db65a1d7a78b936efcf9ff5"
+      "issue": "t4-2612/s62/mcq-d1cec195d03328bf15f54677",
+      "change": "363ebd5de02d1465cf75e0232d12ae731ce58d884a5a5ccc83324efc0b84854c"
     },
     "question/mcq-d1e785ccbc79adf72719b4d3": {
       "issue": "approved-surplus-mcq-d1e785ccbc79adf72719b4d3",
@@ -562063,8 +562143,8 @@
       "change": "add6ef0d5564cf6a7f9755dffa5e8534a7287be3cfa0d584d0d00e58fa157965"
     },
     "question/mcq-db0a388e9e21a81d861b5752": {
-      "issue": "explain-2612",
-      "change": "843515a757c82f9d360774fbeaf03e4194be8cb30e4c69b921f57f111d57765d"
+      "issue": "t4-2612/s62/mcq-db0a388e9e21a81d861b5752",
+      "change": "bb14be4aea3f854d831b5cb09ada19240c5f64c92b5c69196504d797ecccb865"
     },
     "question/mcq-db0d77e3eba4ee45af9ed027": {
       "issue": "Eias-ruling/retired-arithmetic-not-judgement",
@@ -563379,8 +563459,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-e6b1e9f6cadbead54a532673": {
-      "issue": "lost-facts-2612/mcq-e6b1e9f6cadbead54a532673",
-      "change": "41c5b1fc2c0c3c6d82572cc48a43c3e239596e5826f22295a905d7f35e4c9858"
+      "issue": "t4-2612/s62/mcq-e6b1e9f6cadbead54a532673",
+      "change": "c8bcea343d5a9850eeb6849c7b0e03971ae5bf7ed092a4372baa2c1191ccdc69"
     },
     "question/mcq-e6b32829d8c3b1067f988737": {
       "issue": "explanation-contrast",
@@ -565771,8 +565851,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-fd265aa00a76f0d393b73d2a": {
-      "issue": "official-explanation",
-      "change": "a3c916ea421326ed2f0709d5a699e022b283ac9e72cb1b7d07a942dc70f78305"
+      "issue": "t4-2612/s62/mcq-fd265aa00a76f0d393b73d2a",
+      "change": "c31a41e157cbe6ab6cff221979a299292580388b993200333b67d24ec9e67df7"
     },
     "question/mcq-fd42d172bdbbbb55b8141a92": {
       "issue": "explanation-contrast",
@@ -572379,8 +572459,8 @@
       "change": "bc8b2409f07f9b48ad2e59c0e67be01354805cc7b67e91bdc9f6ec9efe28bdb4"
     },
     "study/62s": {
-      "issue": "summary2-2612/s62/62s",
-      "change": "b0ce74530e867e5062ed7a243e64f344c508e5699330825e2e5ec5be9974f3dc"
+      "issue": "t4-2612/s62/62s",
+      "change": "922276dedbd16b53d5647016675a183617711e206bb7222b10d14975adf7dd50"
     },
     "study/63s": {
       "issue": "t2-2612/s63/63s",
