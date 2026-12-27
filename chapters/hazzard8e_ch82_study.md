@@ -170,10 +170,12 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 | What | The target | Take care |
 |---|---|---|
 | **Blood pressure** | Systolic below 120 mm Hg, with an ACE inhibitor or an ARB. | Never both. Less strict in frailty, falls, orthostatic hypotension or a very short life ahead. |
-| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more. | Go on with it below 20, until dialysis. Pause it when he vomits, eats almost nothing or has an operation: danger of ketoacidosis. |
+| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more. | Go on with it below 20, until dialysis. |
 | **Finerenone** | Type 2 diabetes, eGFR above 25, and albumin above 30 mg/g in spite of the full ACE inhibitor or ARB | Only with a normal potassium |
 | **Protein** | 0.8 g/kg a day in stages 3 to 5. | More in frailty or sarcopenia. Not above 1.3 g/kg if the disease may progress. |
 | **Poisons** | No NSAID by mouth, no aminoglycoside. For a painful knee diclofenac gel is safer than tablets, but take care in severe kidney disease. | Fit the dose and the interval of every drug to the kidney. |
+
+**Pause the SGLT2 inhibitor** when he vomits, eats almost nothing or has an operation: danger of ketoacidosis.
 
 **After starting an ACE inhibitor or an ARB** the creatinine may rise. Go on, unless it rises by more than 30% within 4 weeks<span class="study-source-link"> (KDIGO, 2024)</span>.
 
