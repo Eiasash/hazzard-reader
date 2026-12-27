@@ -74,7 +74,7 @@ In a prepubertal boy with hyperuricemia, consider an X-linked defect. Examples a
 
 | Acute flare agent | Dosing regimen (p. 2959) | Geriatric / comorbidity guidance |
 | :--- | :--- | :--- |
-| **Oral colchicine (low-dose)** | **1.2 mg** at first sign, then **0.6 mg** 1 h later, then subsequent-day dosing by response | As effective and far better tolerated than outdated high-dose regimens. Cleared via **P-glycoprotein (MDR1)** and **CYP3A4**—reduce dose (especially prolonged use) in renal disease, hepatorenal impairment, or with P-gp/CYP3A4 inhibitors (**clarithromycin, tacrolimus**) |
+| **Oral colchicine (low-dose)** | **1.2 mg** at first sign, then **0.6 mg** 1 h later, then subsequent-day dosing by response<br>With 0.5 mg tablets: **1 mg**, then **0.5 mg** 1 h later<span class="study-source-link"> (ACR, 2012)</span> | As effective and far better tolerated than outdated high-dose regimens. Cleared via **P-glycoprotein (MDR1)** and **CYP3A4**—reduce dose (especially prolonged use) in renal disease, hepatorenal impairment, or with P-gp/CYP3A4 inhibitors (**clarithromycin, tacrolimus**) |
 | **Glucocorticoids** | Oral **prednisone 30–50 mg/d**, tapered gradually with resolution; IM injection; or **intraarticular** injection | Option depending on comorbidities (CKD, GI, CV) and concurrent medications; oral/IM therapy is effective even in **polyarticular gout**, while intraarticular injection works well for 1–few joints |
 | **Full-dose NSAIDs** | Indomethacin 25–50 mg tid;<br>naproxen 500 mg bid; ibuprofen 800 mg tid;<br>celecoxib 800 mg then 400 mg at 12 h, then 400 mg bid | Reserve for patients **without complicating comorbidities** (avoid in CKD, GI bleeding risk, or CV disease) |
 | **IL-1β antagonists** | **Anakinra** or **canakinumab** | Useful when colchicine, NSAIDs, and glucocorticoids are contraindicated or fail |
@@ -94,6 +94,8 @@ In a prepubertal boy with hyperuricemia, consider an X-linked defect. Examples a
 - **Before treatment**, Harrison advises testing for HLA-B*5801 in Southeast Asian patients except those of Japanese descent, Pacific Islanders, Native Hawaiians and Black patients. If positive, use an alternative.
 
 **Febuxostat** also inhibits xanthine oxidase. The liver metabolizes it by glucuronidation and oxidation. It can be used in HLA-B*5801 carriers.
+
+**With cardiovascular disease, prefer allopurinol, unless the patient carries HLA-B*5801.** In one study, gout patients with cardiovascular disease had more cardiovascular deaths on febuxostat than on allopurinol<span class="study-source-link"> (US prescribing information, boxed warning)</span>.
 
 > Current practice (not the book): Exam: Harrison describes no dose adjustment in moderate or severe CKD. Now: the US label requires no adjustment in mild or moderate impairment. For creatinine clearance **15 to 29 mL/min**, limit febuxostat to **40 mg once daily**<span class="study-source-link"> (US prescribing information, sections 2.2 and 8.6)</span>.
 
@@ -175,7 +177,7 @@ Without fluid or tissue, chondrocalcinosis on radiographs or ultrasound supports
 | Untreated acute gout flare spontaneous resolution | 1–2 weeks | p. 2958 |
 | Synovial WBC in acute gout | 5000–75,000/μL | p. 2958 · 2025 |
 | Acute flare drop in serum urate (uricosuric IL-6) | ~2 mg/dL | p. 2959 · 2025 |
-| Low-dose acute oral colchicine regimen | 1.2 mg at onset, then 0.6 mg 1 h later | p. 2959 · 2026, 2025, 2024, 2022 |
+| Low-dose acute oral colchicine regimen | 1.2 mg at onset, then 0.6 mg 1 h later<br>With 0.5 mg tablets: 1 mg, then 0.5 mg 1 h later | <span class="study-source-link">p. 2959</span> · 2026, 2025, 2024, 2022 |
 | Oral prednisone initial dose for acute gout | 30–50 mg/d, tapered with resolution | p. 2959 · 2022 |
 | Serum urate during urate-lowering therapy | **Below 6 mg/dL** in general, **below 5 mg/dL** with tophi.<br>The corresponding thresholds are approximately 360 and 300 µmol/L. | <span class="study-source-link">pp. 2945 and 2959</span> |
 | Allopurinol starting dose (standard vs eGFR <30 mL/min) | ≤100 mg/d vs 50 mg/d (max 800 mg/d; mild rash ~2%) | pp. 2959–2960 · 2026, 2024 |

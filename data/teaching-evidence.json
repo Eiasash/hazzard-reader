@@ -26260,18 +26260,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
-    "question/mcq-0e7c860e8f2e9076d408c9f1/option/0@144d9efe9633bd5e583b64600a44600f996f02771e01c76ac20d19dca7b75494": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
-    "question/mcq-0e7c860e8f2e9076d408c9f1/option/0@dae7c919f51f99f8cc36b866febcd9a61d49627059d41d44e128c3c490e05ae4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
     "question/mcq-0e7c860e8f2e9076d408c9f1/option/1@0c9a3ea0a2ffd992611cc33c7083c1d5aecce29ba9de475fce649be11f347c59": {
       "source": "Hazzard 8e",
       "locator": "p. 744",
@@ -26279,12 +26267,6 @@
       "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
     "question/mcq-0e7c860e8f2e9076d408c9f1/option/1@588f7537fcbbce10ac761d5f5e83d77ffc0ffded910fcdc7c4793cfb1c96a421": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
-    "question/mcq-0e7c860e8f2e9076d408c9f1/option/2@e81e0c2922e0320b12b9fb8702c9dd7b6b4a55aa0d312b7372e6592560f4eec2": {
       "source": "Hazzard 8e",
       "locator": "p. 744",
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
@@ -39030,18 +39012,6 @@
       "sha256": "9fe8aa7cd5e7d6e702c1bcc034b113a8bcfa5206016b9aa4d0f5f2c49bd433f5"
     },
     "question/mcq-1beb6d0b3c8c582ec4890d73/option/0@6da8334fd86d58073646fdaa3f8cb810a5057495ca58679927ebea77bde7b9ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 16",
-      "firstSix": "Individuals with a genetic abnormality in",
-      "sha256": "9fe8aa7cd5e7d6e702c1bcc034b113a8bcfa5206016b9aa4d0f5f2c49bd433f5"
-    },
-    "question/mcq-1beb6d0b3c8c582ec4890d73/option/1@31d6c5cf816194fc164bb6c9f161d7a8e62012cd55023dd75e8bac8afc0a8cd1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 5",
-      "firstSix": "In 1996 Bartke and his colleagues",
-      "sha256": "175b496bbf5e8429f9b4e955623eb0e4c5dfd5db6c6cfb9f78a00d0363e39c40"
-    },
-    "question/mcq-1beb6d0b3c8c582ec4890d73/option/2@d03ab1090975e6fb4bde81733f87016b984ae4317101ab9739c897bfa7711d78": {
       "source": "Hazzard 8e",
       "locator": "p. 16",
       "firstSix": "Individuals with a genetic abnormality in",
@@ -92786,18 +92756,6 @@
       "firstSix": "66 בני65 בישראל 2025 לוח1.5 בני65",
       "sha256": "4606259a91bf0d2491014d4caf3c541999e92b935f1a72a9859c0b10af9da373"
     },
-    "question/mcq-4d0d80bd3f778a9252f39413/opening@320dcf24c0d18fd9b76364ddeaaab13784a17be9da24fb3eaf9f4dbab7abd6f7": {
-      "source": "Harrison 22e",
-      "locator": "p. 2959",
-      "firstSix": "Glucocorticoids given orally e.g prednisone 30-50",
-      "sha256": "ec42079e091fa46e6ecd38f2720a5df19d3a097271bbf731d88acac2fda364be"
-    },
-    "question/mcq-4d0d80bd3f778a9252f39413/opening@5af7c23319b3311f0554a74bc9f1d8e2113a04f77abe5d11fa01b3eace2723c8": {
-      "source": "guidelines/PMC3662546-ACR-2012-gout-guideline-part2-acute-gout-ArthritisCareRes-fulltext.xml",
-      "locator": "section: Systemic and intra-articular corticosteroids, and ACTH",
-      "firstSix": "polyarticular joint involvement patient preference or",
-      "sha256": "3340f67600a411b44f47c7f44403a5e7d71e039e7ff75108a02296bc3f4c4170"
-    },
     "question/mcq-4d0d80bd3f778a9252f39413/option/0@60c9fd4eaa22b208e78afabf0dd34c931900d0615a770eb1f3095b0e37b54aee": {
       "firstSix": "Glucocorticoids given orally e.g prednisone 30-50",
       "locator": "p. 2959",
@@ -92809,18 +92767,6 @@
       "locator": "section: Colchicine",
       "firstSix": "For countries where 1.0 mg or",
       "sha256": "7a8f5c4615f6ef6ee4802f979cc862d75b304aed56dcc5d5aa84056da2112b4b"
-    },
-    "question/mcq-4d0d80bd3f778a9252f39413/option/2@8db5eab4650eb5a47b169e96a8dec20ce3ae4bd4c832507879560781d70f7321": {
-      "source": "Harrison 22e",
-      "locator": "p. 2959",
-      "firstSix": "TREATMENT Acute Gout Care Although nonpharmacologic",
-      "sha256": "b2e10e081ae1f3ad8f8efd23f76b0b0f3dcd6918bdc4bb6f48aa6a762334a5d4"
-    },
-    "question/mcq-4d0d80bd3f778a9252f39413/option/2@ef8351345e7e8b93f4501bee42ca512940ab41684373022b5462ec9df632cd6a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2960",
-      "firstSix": "Febuxostat is another xanthine oxidase inhibitor",
-      "sha256": "7d6898cc664213ee6d9a4d67e0a169aa102a1233e2cc4e1e19fee4dcf8725f09"
     },
     "question/mcq-4d0d80bd3f778a9252f39413/option/3@e05eb5a731350c84da3441e7b07a088336a624425ecc42eb0d1045c275f6801e": {
       "source": "Harrison 22e",
@@ -125344,12 +125290,6 @@
       "locator": "section: Diabetic patients, especially those with suboptimal control, should be informed about the risk of transient increased glycaemia following IA glucocorticoid injection and advised about the need to monitor glucose levels particularly from first to third day.",
       "firstSix": "One SR of critically low quality",
       "sha256": "c56bab3c09ab90f8a7cd1d1c2f5666926c0ae6e1f2e54e576ae78ee1aaaa3a1a"
-    },
-    "question/mcq-6a1ca8af3c883eeb6adee2aa/option/3@d83bbb97ff756f20a00545e5059e345ce17498a1a6aeeda58513c0e4e1c45995": {
-      "source": "Harrison 22e",
-      "locator": "p. 2959",
-      "firstSix": "For a single joint or a",
-      "sha256": "4519730d9ef4f5e36ea7ab6c9abebf7cf7b58b4514eae008aa806eeb127c7030"
     },
     "question/mcq-6a1ca8af3c883eeb6adee2aa/trap@458750845a5ec93549101930e35ecd67c48cd180a03818c6379eadcf006dec3a": {
       "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
@@ -191486,12 +191426,6 @@
       "firstSix": "The principal symptoms include 1 ipsilateral",
       "sha256": "3d245ee1b477f239f76cc779472624476913b71a5328719403a491b3c0896ee7"
     },
-    "question/mcq-a6ac8bf36485e45e55879218/option/1@ded4f2c0c4266ee945813b705127dc3a67a60f30fe7d9b85a97b64eb7fb53ed3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3433",
-      "firstSix": "Medial medullary syndrome occlusion of vertebral",
-      "sha256": "454068b0d466aca0f5aedddfd56112ab64153f1494051490b958f8ffe1370988"
-    },
     "question/mcq-a6ac8bf36485e45e55879218/option/2@60fc7f8bdd2a0842655b309a55bb2b36c18683de1ed9c1c15bfcaf676b3319f8": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 17",
@@ -254640,12 +254574,6 @@
       "firstSix": "In contrast in cells that lack",
       "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
     },
-    "question/mcq-e32693157e7baf12d8597d3d/option/1@dbdac48e9ecc1af61ae19c77c8bda5d5c89e9a59c0205c8583ae38c245690b7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 14",
-      "firstSix": "Critically shortened telomeres can also cause",
-      "sha256": "a04f062813daaa05f845dcb75cc5bcf5f6f1017673ee4b22fef20cb4538bd0d9"
-    },
     "question/mcq-e32693157e7baf12d8597d3d/option/2@5b7a0b0d2004c2418cb6ab98a601915f9c88bf4af16f1eb06caaa2baa31b19e2": {
       "source": "Hazzard 8e",
       "locator": "p. 14",
@@ -262876,12 +262804,6 @@
       "firstSix": "Nystagmus diplopia oscillopsia vertigo nausea vomiting",
       "sha256": "5bc17c5d85b4c2f05668476ff8162f69e0f09f9374e5ef297763805e8b1577bd"
     },
-    "question/mcq-e99c30e151c2dfdafec0020e/opening@1638c9454c0de1179b72f03f43252dc06f2354841098862227adece0293f8113": {
-      "source": "Harrison 22e",
-      "locator": "p. 3433",
-      "firstSix": "Nystagmus diplopia oscillopsia vertigo nausea vomiting",
-      "sha256": "5bc17c5d85b4c2f05668476ff8162f69e0f09f9374e5ef297763805e8b1577bd"
-    },
     "question/mcq-e99c30e151c2dfdafec0020e/opening@506954fc5a5582e230248cd9a0d820b1ae97b4e42a1d6fd651a0b8678c387d3c": {
       "source": "Harrison 22e",
       "locator": "p. 3436",
@@ -262919,18 +262841,6 @@
       "sha256": "5bc17c5d85b4c2f05668476ff8162f69e0f09f9374e5ef297763805e8b1577bd"
     },
     "question/mcq-e99c30e151c2dfdafec0020e/option/2@ec9945a314d825f183f0a21305afb8abb820cac8c5d05bdef38040bec2338780": {
-      "source": "Harrison 22e",
-      "locator": "p. 3433",
-      "firstSix": "Nystagmus diplopia oscillopsia vertigo nausea vomiting",
-      "sha256": "5bc17c5d85b4c2f05668476ff8162f69e0f09f9374e5ef297763805e8b1577bd"
-    },
-    "question/mcq-e99c30e151c2dfdafec0020e/trap@ae9f907e2e427769dd493f1ef2e5da21fe8c9b5c62e04a6bdaa2f3de863a18a1": {
-      "source": "Harrison 22e",
-      "locator": "p. 3433",
-      "firstSix": "Nystagmus diplopia oscillopsia vertigo nausea vomiting",
-      "sha256": "5bc17c5d85b4c2f05668476ff8162f69e0f09f9374e5ef297763805e8b1577bd"
-    },
-    "question/mcq-e99c30e151c2dfdafec0020e/trap@f8f3fa8cb192268c93ccee3ae53091f6d98211124a0f78b8e890b5f46eb15fb3": {
       "source": "Harrison 22e",
       "locator": "p. 3433",
       "firstSix": "Nystagmus diplopia oscillopsia vertigo nausea vomiting",
@@ -278686,12 +278596,6 @@
       "locator": "p. 2962",
       "firstSix": "The most easily recognized forms are",
       "sha256": "979ac4de96a6bff98dd748261d5988084011a94275e02791b866f5c798d99c24"
-    },
-    "question/mcq-f86e2c294fb730007912a295/option/1@26e48fb102acfa41458c92abeccfdfaad7d0753ca195fb32e4ca8fe272c8ebd6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2962",
-      "firstSix": "Such supplements and foods high in",
-      "sha256": "bda554d2809d13c75e4de401e4b5dfd5ad7a36fc292c659ab3f3f3f35020becf"
     },
     "question/mcq-f86e2c294fb730007912a295/option/2@5d967a19c7a831375bf112a727cb8f04358ac5fac4b617df392c42280d6678c9": {
       "source": "Harrison 22e",
@@ -588328,6 +588232,242 @@
       "firstSix": "However it should be kept in",
       "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
+    "question/mcq-a6ac8bf36485e45e55879218/option/1@63f2d732851bdd17f841a60a1da7dc36a75c536017b5d8c9c755c5f5ccdbaa1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3433",
+      "firstSix": "Medial medullary syndrome occlusion of vertebral",
+      "sha256": "454068b0d466aca0f5aedddfd56112ab64153f1494051490b958f8ffe1370988"
+    },
+    "question/mcq-6a1ca8af3c883eeb6adee2aa/option/3@5ceaaf9676de0d613f04457b4b4c947c0593e217ca953eccbfcac86c10cea09e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "For a single joint or a",
+      "sha256": "4519730d9ef4f5e36ea7ab6c9abebf7cf7b58b4514eae008aa806eeb127c7030",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2958",
+          "firstSix": "Because bacterial infection can coexist with",
+          "sha256": "d68de255c0147b1c7aad640f9d987ee7bef3b1cbdece68b0e1c4cd2b233e614a"
+        }
+      ]
+    },
+    "question/mcq-e99c30e151c2dfdafec0020e/opening@d335a9118c9a45f8d3a6b298a017eff273d45514b54be0af8cb65b7d471c21b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3431",
+      "firstSix": "A third nerve palsy with contra",
+      "sha256": "fc350cbcc2442832a9e37d5d4dfcc6415f2c76e71548641f4ad81b33c08d5cdc"
+    },
+    "question/mcq-0e7c860e8f2e9076d408c9f1/option/2@380f49f0d390c80bbd71d6cf0e9060974486ff8dd0dbd332b65cd6f9c1ec2b04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "question/mcq-e99c30e151c2dfdafec0020e/trap@18566e879bacecacef92a01514ba79d3d3caa8bc3c7d80dd3ab9879feb8abd86": {
+      "source": "Harrison 22e",
+      "locator": "p. 3431",
+      "firstSix": "A third nerve palsy with contra",
+      "sha256": "fc350cbcc2442832a9e37d5d4dfcc6415f2c76e71548641f4ad81b33c08d5cdc"
+    },
+    "study/H384s/row/e4d46977fb31ef63b208@ae3a426f4bc1770a5e17c8d1a9eb75c0d272260cda63b56ead4fe1f0174f42f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "Colchicine is eliminated from the body",
+      "sha256": "79d79ef500991e4f8f376257aa27507bd6c9288dbae8b9500ca1c4c16a6a3996",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2959",
+          "firstSix": "As such the dose particularly for",
+          "sha256": "abe8902b830cfda709d68fc31c9c068d4a4cb83eab672996fda488221b1b3245"
+        }
+      ]
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/1@8a506f564593e1c21cc7486467b3c80b378e34b7163165fcd5c7159185983fbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "Critically shortened telomeres can also cause",
+      "sha256": "a04f062813daaa05f845dcb75cc5bcf5f6f1017673ee4b22fef20cb4538bd0d9"
+    },
+    "question/mcq-4d0d80bd3f778a9252f39413/option/2@5f563f06a7b96d434ce3d971a07c6970511871633ae21dddaec721c19a82aff8": {
+      "source": "guidelines/FDA-label-Uloric-febuxostat-openFDA-20261215.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "ULORIC is a xanthine oxidase XO",
+      "sha256": "e6d2e0446aac38b10075cc053fc16a285e89c7547d0d5195fb9e8f4ac3ea6da4"
+    },
+    "question/mcq-4d0d80bd3f778a9252f39413/opening@e9a58ccd223faa6b38707be640bdc9a32cae4a9c64c594e48fe6e97fb7577892": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "Glucocorticoids given orally e.g prednisone 30-50",
+      "sha256": "ec42079e091fa46e6ecd38f2720a5df19d3a097271bbf731d88acac2fda364be"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/2@fc73f5acb078407e4270b593dd43a70ca31d012ba27f08766d39576223077702": {
+      "source": "Harrison 22e",
+      "locator": "p. 2990",
+      "firstSix": "Insulin-Like Growth Factors Although GH exerts",
+      "sha256": "2746c0ded20ce691559e82247afbf035693c96f96019b7e75988bc4f5b8172bc"
+    },
+    "question/mcq-a6ac8bf36485e45e55879218/option/1@d067cf2c60588853e043fcab8dc3d0081fb0853063c9b6a9e728a19cb51800f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3433",
+      "firstSix": "The constellation of vertigo numbness of",
+      "sha256": "07f2b51aa518041f3607170e37256b137353ebcf79681df464a054097dba45a7"
+    },
+    "question/mcq-50cb8b7b82be4b2bfcc51691/option/2@fbfe828750f80e7f6ee0873f6d59ed3400cc8aa4257aaff22ea5b56a7e517f75": {
+      "source": "guidelines/FDA-label-Uloric-febuxostat-openFDA-20261215.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Gout patients with established cardiovascular CV",
+      "sha256": "d86d73922e50754d9c5718e0a35415a348c5178f39a1a10c6c64714bd05f9503"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/1@7d59e8f86314367603f652375be8dd8b4697b86537414bc189e4a1054761d4cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In contrast in cells that lack",
+      "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
+    },
+    "question/mcq-4d0d80bd3f778a9252f39413/option/2@a82b55db126126b99a4b7aad641fcbda9b7aa3cff566f731bf7513552502e1c6": {
+      "source": "guidelines/FDA-label-Uloric-febuxostat-openFDA-20261215.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Gout patients with established cardiovascular CV",
+      "sha256": "d86d73922e50754d9c5718e0a35415a348c5178f39a1a10c6c64714bd05f9503"
+    },
+    "study/H384s/sentence/8eb71538e5d9880fb4c4@8eb71538e5d9880fb4c4a71e2b7a4433231007e743f5e59d1695f511cc5e9cdd": {
+      "source": "guidelines/FDA-label-Uloric-febuxostat-openFDA-20261215.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Gout patients with established cardiovascular CV",
+      "sha256": "d86d73922e50754d9c5718e0a35415a348c5178f39a1a10c6c64714bd05f9503"
+    },
+    "question/mcq-e99c30e151c2dfdafec0020e/trap@bc87a5f73f5d46f2a02f045582eb2a8be8c61129aa2f677aae19a06254ae3d06": {
+      "source": "Harrison 22e",
+      "locator": "p. 3431",
+      "firstSix": "A third nerve palsy with contra",
+      "sha256": "fc350cbcc2442832a9e37d5d4dfcc6415f2c76e71548641f4ad81b33c08d5cdc"
+    },
+    "study/H384s/row/113700016e73a494e610@113700016e73a494e61027011de15fcdc504639807857b980303aa83c5a0527d": {
+      "source": "guidelines/PMC3662546-ACR-2012-gout-guideline-part2-acute-gout-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Colchicine",
+      "firstSix": "For countries where 1.0 mg or",
+      "sha256": "7a8f5c4615f6ef6ee4802f979cc862d75b304aed56dcc5d5aa84056da2112b4b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2959",
+          "firstSix": "A low-dose regi men 1.2 mg",
+          "sha256": "ac323fce6c757dc077cccbb50fa18d7d15479b6230c3ff4721ef085ce3701a7c"
+        }
+      ]
+    },
+    "question/mcq-4d0d80bd3f778a9252f39413/option/2@a03ca7d5104f8562f52bbcf8cfd779fbce3eaef5fbc3faa632db606f11b5108b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "TREATMENT Acute Gout Care Although nonpharmacologic",
+      "sha256": "b2e10e081ae1f3ad8f8efd23f76b0b0f3dcd6918bdc4bb6f48aa6a762334a5d4"
+    },
+    "study/H384s/row/e4d46977fb31ef63b208@836e6d4411b701c5ffb5586d978cddbab0cb9600b2d1ab8edc58ec4b1e0b4590": {
+      "source": "guidelines/PMC3662546-ACR-2012-gout-guideline-part2-acute-gout-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Colchicine",
+      "firstSix": "For countries where 1.0 mg or",
+      "sha256": "7a8f5c4615f6ef6ee4802f979cc862d75b304aed56dcc5d5aa84056da2112b4b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2959",
+          "firstSix": "A low-dose regi men 1.2 mg",
+          "sha256": "ac323fce6c757dc077cccbb50fa18d7d15479b6230c3ff4721ef085ce3701a7c"
+        }
+      ]
+    },
+    "question/mcq-4d0d80bd3f778a9252f39413/opening@01a5c15547c663c6f2e31b520c6fd048b96c529bfefe20e812d8ed9a9a9b9a4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "Glucocorticoids given orally e.g prednisone 30-50",
+      "sha256": "ec42079e091fa46e6ecd38f2720a5df19d3a097271bbf731d88acac2fda364be"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/1@e3bf880bd5b56f0ec3259ba4b320a862fb1f487d8139666b2477043a5371ba3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 5",
+      "firstSix": "In 1996 Bartke and his colleagues",
+      "sha256": "175b496bbf5e8429f9b4e955623eb0e4c5dfd5db6c6cfb9f78a00d0363e39c40"
+    },
+    "question/mcq-f86e2c294fb730007912a295/option/1@76c761ea64976d4b56d3d818f50abee4a5b5415789a00acd3a5ef5f2a818d755": {
+      "source": "Harrison 22e",
+      "locator": "p. 2962",
+      "firstSix": "Agents to lower serum phos phate",
+      "sha256": "578453a904394123267a9d7d3d7e17ce1d3678ff9cf5db84ef03fff9140c7305"
+    },
+    "question/mcq-e99c30e151c2dfdafec0020e/trap@727fd5dcad68655b9ce31f0348ce3f1ea3e46077ceb453e69368eb0ec146fcd0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3431",
+      "firstSix": "A third nerve palsy with contra",
+      "sha256": "fc350cbcc2442832a9e37d5d4dfcc6415f2c76e71548641f4ad81b33c08d5cdc"
+    },
+    "question/mcq-0e7c860e8f2e9076d408c9f1/option/0@bb1140d3b3834344d4182e740885340415f9d19499a83c6cfc97af7a7c1faad2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "question/mcq-0e7c860e8f2e9076d408c9f1/option/0@ab47d2e6fba5c2c191d77bedcd3c6c5aeca9164e3e0e7b354fced87b0399a22c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "question/mcq-0e7c860e8f2e9076d408c9f1/option/2@2ecf30eae19ec30968ead156cf258ac01de91993a9861c58c934e1df00e2820f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "question/mcq-f86e2c294fb730007912a295/option/1@fc2b207dfd211e82d2c07b3dd20ad532d2dc2068dcb095468cfd95c038291fa9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2962",
+      "firstSix": "Such supplements and foods high in",
+      "sha256": "bda554d2809d13c75e4de401e4b5dfd5ad7a36fc292c659ab3f3f3f35020becf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2962",
+          "firstSix": "Ascorbic acid is metabolized to oxalate",
+          "sha256": "2362311ff097b205936e2b8e02fcba2e90b83fb02f23d566bdac6cb2f8b9fbc2"
+        }
+      ]
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/2@e26220002e4d2d89eaf4205f3775bbe55a49350a2976a91613d9f2afbda61816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 16",
+      "firstSix": "Individuals with a genetic abnormality in",
+      "sha256": "9fe8aa7cd5e7d6e702c1bcc034b113a8bcfa5206016b9aa4d0f5f2c49bd433f5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2990",
+          "firstSix": "Insulin-Like Growth Factors Although GH exerts",
+          "sha256": "2746c0ded20ce691559e82247afbf035693c96f96019b7e75988bc4f5b8172bc"
+        }
+      ]
+    },
+    "study/H384s/sentence/828c1995636259dbb687@828c1995636259dbb6878d3fb5ad78a4f658379a53aebd743fe6032e26903011": {
+      "source": "guidelines/FDA-label-Uloric-febuxostat-openFDA-20261215.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Gout patients with established cardiovascular CV",
+      "sha256": "d86d73922e50754d9c5718e0a35415a348c5178f39a1a10c6c64714bd05f9503",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Uloric-febuxostat-openFDA-20261215.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "ULORIC is a xanthine oxidase XO",
+          "sha256": "e6d2e0446aac38b10075cc053fc16a285e89c7547d0d5195fb9e8f4ac3ea6da4"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2960",
+          "firstSix": "If patients carry the HLA-B 5801",
+          "sha256": "eecbdc12d53f783ce1452d38a6515f1eff87570efb7c8eeb136ac5fbcabc11dd"
+        }
+      ]
+    },
     "question/mcq-4adf25ce6341971ebdd52dc8/option/3@1d487e7a2acb168f60b36255f7a193af20605da201d22bb2b92d7ffcb5070a79": {
       "source": "Harrison 22e",
       "locator": "p. 640",
@@ -627309,8 +627449,8 @@
       "change": "e2e4b5ffd03e9714ddadadd7e6f80a4c68117d924ab673e4ceee753608c06d0e"
     },
     "question/mcq-0e7c860e8f2e9076d408c9f1": {
-      "issue": "explanation-contrast",
-      "change": "a625cf2b93cb2f6339400ff85003af3ec7f1aded05887cd076158177b1eb1e46"
+      "issue": "t17-2712/s2/mcq-0e7c860e8f2e9076d408c9f1",
+      "change": "cc41a712d3de4d0bd96854f53907c138af9c6ee2572875826124200d469995f2"
     },
     "question/mcq-0e8c0fbe832f044acabf3d06": {
       "issue": "coordinator-28/change-of-indication",
@@ -628669,8 +628809,8 @@
       "change": "018b652a75d0a90769e32374c1609c1b634fe82b0e9db3aa7b5d78faf682d75f"
     },
     "question/mcq-1beb6d0b3c8c582ec4890d73": {
-      "issue": "explanation-contrast",
-      "change": "f70bd7456c66434fe5c9e4c532e23dc65a0085f5a529984b56d83dbc51c421ae"
+      "issue": "t17-2712/s2/mcq-1beb6d0b3c8c582ec4890d73",
+      "change": "1528b8e6c371ab97764f9d1c6fbec2d6fe1fa77cf2622fada432872a86ed1184"
     },
     "question/mcq-1bf1380c0631972e43b35fdc": {
       "issue": "explanation-contrast",
@@ -634085,8 +634225,8 @@
       "change": "e8948f7a3acb22f30186efb6b43ea967ef48812c2c80b7d44d325a0abc643a3d"
     },
     "question/mcq-4d0d80bd3f778a9252f39413": {
-      "issue": "explanation-contrast",
-      "change": "01850a3500fa1b3faa2f1afcbe0fde8efd8541aab791afae84e80c555928ac51"
+      "issue": "t17-2712/s2/mcq-4d0d80bd3f778a9252f39413",
+      "change": "677781a1081e8a859e726619e4c4cbc7778198357e2fa90d51e62fd4cc0480b0"
     },
     "question/mcq-4d16b1ee7bce2c431ad5a892": {
       "issue": "explanation-contrast",
@@ -637273,8 +637413,8 @@
       "change": "9c5c011c455f11f69458227acf7a88ecfccae0c602e4dc3bfa310be1feb3664d"
     },
     "question/mcq-6a1ca8af3c883eeb6adee2aa": {
-      "issue": "explanation-contrast",
-      "change": "127989de00bcef4927f748a428ac29c3b34417bb7f50603186a380ba735edfa2"
+      "issue": "t17-2712/s2/mcq-6a1ca8af3c883eeb6adee2aa",
+      "change": "2876652ae41adadb361f4512edc9faf1994b2e41d9e2a45b28ea94250bdfd255"
     },
     "question/mcq-6a205296668bc7389e516f17": {
       "change": "8af238a008c1bdcebbd705fb6a9228f1dfbb1a62c767350fa76954c7d4be1a0f",
@@ -643805,8 +643945,8 @@
       "change": "edc550ffe1afacc77017be1bbcd8fedb814a9c935d92b3306eaf730f30b3c6a6"
     },
     "question/mcq-a6ac8bf36485e45e55879218": {
-      "issue": "explanation-contrast",
-      "change": "8ee398f121e09c9d12b164f2bfff5cb871453ff43c97959541d09c4d045cddb2"
+      "issue": "t17-2712/s2/mcq-a6ac8bf36485e45e55879218",
+      "change": "ac5b7398544662ad46f42e37db8ab8c0dff9c6cf1022eed010839551284c80f9"
     },
     "question/mcq-a6c338a57828b765465f7cbf": {
       "issue": "explanation-contrast",
@@ -650045,8 +650185,8 @@
       "change": "dd01cfb6f39fec66bd1a42899c97c6772c126711b7e59f65b55ff91e88ffd30a"
     },
     "question/mcq-e32693157e7baf12d8597d3d": {
-      "issue": "explanation-contrast",
-      "change": "fd7ffe38e849c0b0f7d37af41385d243cc5c1ac840b62236a8048ba3a83bb47b"
+      "issue": "t17-2712/s2/mcq-e32693157e7baf12d8597d3d",
+      "change": "13bbece67a3389156ca9b8c626550e602bcbccc9b626f6a9fdc1d581b576f5f0"
     },
     "question/mcq-e330eb4e5f665a79b9e25542": {
       "issue": "t13-2712/s45/mcq-e330eb4e5f665a79b9e25542",
@@ -650833,8 +650973,8 @@
       "change": "7d68041aff4a499f92391c20e85c7fc37344e0384d229ed6f55732e24fa8b43c"
     },
     "question/mcq-e99c30e151c2dfdafec0020e": {
-      "issue": "explanation-contrast",
-      "change": "58a6f203d46e5a87868a29ff8c0416e0ceb3abd416e99105d50ca74f7476eb21"
+      "issue": "t17-2712/s2/mcq-e99c30e151c2dfdafec0020e",
+      "change": "de6956315d0464ded7a88723fb8a3ab6cdc4067aae36f151285aeceda4ef5cca"
     },
     "question/mcq-e99c70e470ddb1d38dea9c3e": {
       "issue": "t4-2612/s46/mcq-e99c70e470ddb1d38dea9c3e",
@@ -652449,8 +652589,8 @@
       "change": "a8520020037f4b5926fc7ac93af053d078497ec24d90e2bf8ce2e23057bf6cbc"
     },
     "question/mcq-f86e2c294fb730007912a295": {
-      "issue": "explanation-contrast",
-      "change": "f64341208036cf5119fe28b104bb0890a809d2d769ef1a3a2ae6c6c9457de7e6"
+      "issue": "t17-2712/s2/mcq-f86e2c294fb730007912a295",
+      "change": "5261e0766938ba5b15667c3c53282e3152afbc42925d108debdd3fd848ed7586"
     },
     "question/mcq-f875adb95b1e6ca850b6426b": {
       "change": "4df70e0b7f75574705f09bb1caf564897056202120ce201df29fd91686de4f42",
@@ -659805,8 +659945,8 @@
       "change": "d09960ec280b75693a5aead0f3f10965370676fbdacfa91670fce91d691fe4c0"
     },
     "study/H384s": {
-      "issue": "U2-H384s",
-      "change": "96cd1bebe7ed8d1b2ec67811d4b585eed4999f5353e983325cdd595cee4c04c3"
+      "issue": "t17-2712/s2/H384s",
+      "change": "c9c815350d7fe94ccf04210fe6d8487367e4b35c878a26e33664f1530ceae87c"
     },
     "study/H387s": {
       "issue": "r2-pg7#87/88",
@@ -659955,6 +660095,10 @@
     "question/mcq-f53924935295af3a343850d6": {
       "issue": "t13-2712/s73/mcq-f53924935295af3a343850d6",
       "change": "f22eaed4d6b0017845a33462acb34a244d3b49e099aef974e70114a1eca672dd"
+    },
+    "question/mcq-50cb8b7b82be4b2bfcc51691": {
+      "issue": "t17-2712/s2/mcq-50cb8b7b82be4b2bfcc51691",
+      "change": "f0beeb139c5058c0cefe71897c46183d8ef51ad44f1d355289b39455d4e797d8"
     },
     "question/mcq-46c015418853e66124f7eb1c": {
       "issue": "t12-2712/s30/mcq-46c015418853e66124f7eb1c",
