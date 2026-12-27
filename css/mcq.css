@@ -289,7 +289,10 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 #mcqViewport .mcq-explanation .mistake-trap>p{margin:0}
 #mcqViewport .mcq-explanation .mcq-trap-prefix:not(:has([data-answer-highlight])){display:none}
 #mcqViewport .mcq-explanation .answer-lead:not(.mcq-key-point *){font-weight:700}
-#mcqViewport .mcq-key-point .answer-brief :is(b,strong){font-weight:400}
+#mcqViewport .mcq-key-point .answer-brief:not(.with-reasons) :is(b,strong){font-weight:400}
+/* The words that decide stand out from the text around them (Eias, 28.12.2026): the heaviest cut and the title colour, dark red in the trap. */
+#mcqViewport .mcq-explanation :is(.with-reasons,.mcq-option-rationale,.mistake-trap) :is(b,strong):not(.trap-label){font-weight:700;color:var(--title)}
+#mcqViewport .mcq-explanation .mistake-trap :is(b,strong):not(.trap-label){color:var(--wrong)}
 #mcqViewport .answer-inline-option{font-weight:700;white-space:nowrap}
 #mcqViewport .answer-inline-option.correct::before{content:"\2713\00a0";color:var(--mcq-right)}
 #mcqViewport .answer-inline-option.wrong::before{content:"\2717\00a0";color:var(--mcq-wrong)}
