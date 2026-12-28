@@ -140,6 +140,8 @@ Then offer multicomponent exercise with **progressive resistance training**, als
 
 Consider protein or calories for weight loss or undernutrition, or with exercise. Give no drug or hormone for frailty, and vitamin D only if deficient.
 
+**In cirrhosis** he needs at least 35 kcal/kg a day, less in obesity. If food without salt keeps him from it, relax the salt restriction.
+
 Prevention lacks strong evidence. Observational studies link physical activity and a Mediterranean-style diet to lower risk.
 
 > Current practice (not the book): Exam: screen everyone aged 70 or older for frailty (a consensus conference, for reasons Hazzard finds weak). Now: offer everyone from 65 opportunistic screening with a short validated tool (strong recommendation, low certainty). Assess whoever screens positive. <span class="study-source-link">— International Conference on Frailty and Sarcopenia Research, 2019</span>

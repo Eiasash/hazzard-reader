@@ -67,6 +67,8 @@ After a fracture 20% break a bone again within the first year. Half do so within
 
 FRAX counts prednisone as 2.5 to 7.5 mg a day. Above 7.5 mg raise the risk of a major fracture by 15% and of a hip fracture by 20%<span class="study-source-link"> (UK guideline, 2024)</span>.
 
+FRAX uses only the hip. When the **spine** is worse, raise the risk of a major fracture by 10% for each point between the two T-scores, rounded<span class="study-source-link"> (UK guideline, 2024)</span>.
+
 **Watch her walk**, because most of these bones break in a fall. She falls easily when she walks slower than 0.8 m/s, needs more than 14 seconds for Timed Up and Go, or cannot hold a semi-tandem stand for 10 seconds. The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">walking tests by purpose</a>.
 
 The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, walking across a room, getting up from a chair, climbing 10 steps, and falls in the last year.

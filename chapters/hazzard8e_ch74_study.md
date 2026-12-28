@@ -157,6 +157,8 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 | **ACE inhibitor** | A weak ventricle, even mildly, heart failure, an anterior infarction, hypertension or diabetes | Potassium and creatinine. If he coughs, an ARB. |
 | **Beta-blocker** | An ejection fraction below 50%, angina or an arrhythmia | A slow pulse, low pressure |
 
+**After a planned stent in stable disease** give aspirin with clopidogrel for up to 6 months, then one of them. With a high risk of bleeding and no high risk of a clot, 1 to 3 months are enough<span class="study-source-link"> (ESC, 2024)</span>.
+
 **After a type 2 infarction** treat the cause, and decide on each of these drugs for itself. After a bleed two antiplatelet drugs would do harm.
 
 **He bleeds easily:** ticagrelor can be changed to clopidogrel after the first month<span class="study-source-link"> (ESC, 2023)</span>.

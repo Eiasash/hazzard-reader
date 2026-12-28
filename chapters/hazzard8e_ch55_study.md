@@ -219,6 +219,8 @@ A rollator can carry portable oxygen. It is used with caution in a patient with 
 
 A wheelchair is for the patient who can no longer walk safely or whose walking endurance is low. Removable arm and foot rests make transfers easier and safer, and fixed foot rests can contribute to falls.
 
+**Transfer from a wheelchair:** if the arms give way, train the elbow extensors (triceps).
+
 A wheelchair given to a patient who can still walk may discourage walking, weaken him and raise the risk of falling. Most power chairs are hard to maneuver inside a home.
 
 In the bathroom, grab bars near the toilet and the shower or tub should be considered for every older adult. A raised toilet seat helps the patient who cannot rise from a low seat, and a bedside commode the one who needs more. A tub bench helps him in and out of the tub, and a shower chair is for the patient who cannot stand for a shower.
