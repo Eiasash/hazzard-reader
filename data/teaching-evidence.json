@@ -545740,12 +545740,6 @@
       "firstSix": "For critically ill patients who are",
       "sha256": "87215838a221ae850c9666caa1d5426130734235c9154f14731f8e6b1f67f1b2"
     },
-    "question/mcq-674fbb1a001c47fd27dfd0eb/trap@911f3e7f16c21ebe25817242d370b34c306768a545fe5eef67203157e667f6be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 432",
-      "firstSix": "They also advise supplemental PN be",
-      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
-    },
     "question/mcq-674fbb1a001c47fd27dfd0eb/trap@a6cfc25bdc604327e2776d9270003744402f2c0f2824998e3742ad1c0610703d": {
       "source": "Hazzard 8e",
       "locator": "p. 432",
@@ -992448,18 +992442,6 @@
       "firstSix": "Risk of arrhythmia increases when these",
       "sha256": "2b358b74505df06af48a1f931964a294f970ec81855b7a6c9e4d0f2708a24e19"
     },
-    "question/mcq-1dfbf73e2dc873a06712d01b/trap@ba0853584760e2b524d9deb59950849f85d806e560d5da3dca1e66b615ac7af9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1969",
-      "firstSix": "Sustained episodes degenerate to VF requiring",
-      "sha256": "a34d6b4010482ac55dd3257c71c7e0035e47f171c4f77939c95f9b50ba4139c9"
-    },
-    "question/mcq-1dfbf73e2dc873a06712d01b/trap@e40c2cdd849628391477c75f84aff1f6e21f3c8373113d2f22f3e5ad3aa0fd81": {
-      "source": "Harrison 22e",
-      "locator": "p. 1969",
-      "firstSix": "Intravenous administration of 1 2 g",
-      "sha256": "a3095d0676169e5757747d4ea3e4154a00b28c43cdfb1f1ee8a3c24aa2dea0bd"
-    },
     "question/mcq-245d1039fd5c5aa9a6f9a295/option/0@ce7ed53f44d50fb46e79338b7d7caf33c5360c2617f6c750b1138f67a23fbccb": {
       "source": "guidelines/ESC-2023-diabetes-CVD-guideline.pdf",
       "locator": "PDF p. 56",
@@ -992749,6 +992731,24 @@
       "locator": "p. 1534",
       "firstSix": "Contraindications to testosterone treatment are active",
       "sha256": "f5ee02c7f726ed3d8ebd73d67cef7a2b3c9dc2d2436cf32894f486c688d98097"
+    },
+    "question/mcq-1dfbf73e2dc873a06712d01b/trap@1a3b75eea0d796d025a44e9621ba984c2c0711549af593d76703baf687a3e15f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1 2 g",
+      "sha256": "a3095d0676169e5757747d4ea3e4154a00b28c43cdfb1f1ee8a3c24aa2dea0bd"
+    },
+    "question/mcq-1dfbf73e2dc873a06712d01b/trap@8b9f1db34aff09c08bf2050d043c82b15453f04b82279c6a85a4c9982355f929": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Escitalopram",
+      "firstSix": "For escitalopram a dose-dependent increase in",
+      "sha256": "79adcd5dff893fd73038adb83056f981bada492b856814857b3159d173e73c58"
+    },
+    "question/mcq-674fbb1a001c47fd27dfd0eb/trap@c6e5abf18eac00afb33fbda7b7a7bbd6e32523fa535aea633c3c7101c719b495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "They also advise supplemental PN be",
+      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
     }
   },
   "corrections": {
@@ -998666,7 +998666,7 @@
     },
     "question/mcq-1dfbf73e2dc873a06712d01b": {
       "issue": "explback/mcq-1dfbf73e2dc873a06712d01b",
-      "change": "6297b51d9c06a57e35191a5a4cd9f3a40bb6baeaa37aedfcc240dab0e0d352f0"
+      "change": "9927f2a25f2f964348faa75f7531b4496b250aabeaf519f1115aa12c5ce73616"
     },
     "question/mcq-1e0a386f06ead1859e01f5c4": {
       "issue": "explback/mcq-1e0a386f06ead1859e01f5c4",
@@ -1006754,7 +1006754,7 @@
     },
     "question/mcq-674fbb1a001c47fd27dfd0eb": {
       "issue": "explback/mcq-674fbb1a001c47fd27dfd0eb",
-      "change": "69d21317b904d73c3914a2cbea37426c4438b3e6108f8d21f832ab25d4c8f479"
+      "change": "0b9123198b52041e55461c58b44975f9640b9cb1c5689b30a851513fd7392eba"
     },
     "question/mcq-676912549721d62d5164a4ea": {
       "issue": "explback/mcq-676912549721d62d5164a4ea",
