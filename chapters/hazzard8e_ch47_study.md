@@ -253,6 +253,8 @@ Any bladder relaxant can, rarely, cause retention, above all in an obstructed ma
 
 Take care with an antimuscarinic also in severe gastroesophageal reflux.
 
+**Avoid an antimuscarinic beside potassium tablets:** the bowel moves slowly, the tablet stays in one place and can cause an ulcer<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
+
 > Current practice (not the book): Exam: in dementia a bladder antimuscarinic may be given if the patient is followed for delirium; now: avoid it in dementia or chronic cognitive impairment. <span class="study-source-link">— STOPP/START version 3, 2023; AGS Beers Criteria, 2023</span>
 
 **Vaginal estrogen** may help urgency and irritative symptoms in atrophic vaginitis. Give 0.5 to 1 g of cream nightly for 1 to 2 weeks, then two or three times a week, or a ring every 3 months. It often needs several months, and no form has proved better than another. **Exam:** a vaginal steroid ointment was a wrong choice.

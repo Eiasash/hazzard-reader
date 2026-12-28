@@ -484,6 +484,8 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <figure><img src="hams8e_ch46_figure-46-14_4ea8c701.webp" alt="Figure 46.14"><figcaption>Eschar illustrating cutaneous necrosis as a secondary change (Ham's 8e, Fig. 46.14, p. 496)</figcaption></figure>
 
+**Nodules that climb from the finger up the arm in a person with a fish tank:** Mycobacterium marinum. Send tissue for mycobacterial culture<span class="study-source-link"> (Harrison p. 1416)</span>.
+
 <p class="section-sources">Sources: Ham's 8e, pp. 485–487, 489–490, 493, 496, 508</p>
 
 ### Benign cutaneous lesions
@@ -556,6 +558,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 - **Morphology and pathophysiology:** Eczema reflects epidermal spongiosis (edema) rather than dermal inflammation. Acute flares produce oozing seropapules or lateral-finger vesicles often misdiagnosed as infection or warts; chronic disease presents as dry scaly patches, **lichenification**, and painful **fissures**.
 - **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**). Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization. <br><br>Combine leg elevation, compression stockings, weight loss, and smoking cessation with acute-phase options such as NSAIDs, anabolic steroid derivatives (**danazol, oxandrolone**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy).
+- **An ulcer in stasis dermatitis:** a semipermeable dressing and compression when the pulses are good. The topical steroid goes on the skin around it, never on the ulcer<span class="study-source-link"> (Harrison p. 385)</span>.
 - **Nummular, contact, and autosensitization dermatitis:**
   - **Nummular (discoid) eczema:** Coin-shaped red scaly plaques on extremities lacking psoriasis's silvery scale and extensor bias; distinguish from "refractory" tinea corporis with a **KOH scraping**. Ask about metal contact (**nickel, cobalt, chromates**—belt buckles, jean studs).
   - **Contact dermatitis:** Well-demarcated geometric or linear rashes (irritant or type IV allergic). Older adults and stasis-dermatitis patients self-medicating show high allergic sensitization to **neomycin** and **fragrance mixes**; eyelid dermatitis stems from eye drops, nail cosmetics, shaving cream, and hair products, while airborne allergens mimic photodistributed rashes. Complete allergen avoidance is essential because **a single exposure can sustain a flare >1 month**; refer for **skin patch testing** (not prick/scratch testing).

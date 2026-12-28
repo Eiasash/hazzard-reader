@@ -99,6 +99,8 @@ Perioperative mortality rises gradually with age and then steeply after 80. Mort
 
 At least **12 lymph nodes** must be examined: they show the stage, which decides about chemotherapy.
 
+**Rectal cancer gone after chemotherapy and radiation** (finger, endoscope and MRI): close surveillance without surgery is possible. 60% to 70% are cured without losing the rectum<span class="study-source-link"> (Harrison p. 658)</span>.
+
 **The stages of colorectal cancer**
 
 | Stage | The tumor | Alive after 5 years |
@@ -259,6 +261,7 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 - **Surgery:** in **selected** older adults, survival after resection is about as long as in younger ones. In one series of frailer old patients more died, 8% against 2%.
 - **Targeted tablets** (sorafenib) are for advanced disease. **Exam:** “better than surgery or TACE” was wrong.
 - **Ablation or embolization** is a reasonable alternative to resection.
+- **When is a biopsy needed?** In cirrhosis, enhancement in the arterial phase with washout is proof enough. Without cirrhosis take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
 
 **Barcelona Clinic Liver Cancer (BCLC) stages**
 

@@ -247,7 +247,11 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 ### Opioid overdose reversal and smoking cessation
 Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
 
+**Pain on a stable daily dose of buprenorphine:** divide the same dose over the day. It relieves pain for a shorter time than it prevents withdrawal<span class="study-source-link"> (CDC, 2022)</span>.
+
 Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services immediately, as intranasal naloxone does not replace emergency medical care<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
+
+**How much naloxone:** only until he breathes well. More brings on sudden withdrawal in a dependent patient<span class="study-source-link"> (Harrison p. 3691)</span>.
 - Daily opioid doses ≥50 morphine milligram equivalents (MME)
 - Concurrent benzodiazepine use
 - Chronic obstructive pulmonary disease (COPD) or obstructive sleep apnea (OSA)

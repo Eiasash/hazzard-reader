@@ -201,6 +201,7 @@ Even mild AKI is associated with longer hospital stays and higher mortality. Sur
 Aim for **mean arterial pressure above 65 mm Hg**. Give fluid **only for intravascular hypovolemia**. Oliguria alone is insufficient reason to give it.
 
 - Choose a crystalloid, either 0.9% saline or a buffered solution, according to the electrolyte pattern. Avoid hydroxyethyl starch.
+- **Sepsis with a traumatic brain injury:** 0.9% saline, not a balanced solution<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>.
 - Albumin has a specific role in liver failure. It can help prevent AKI in patients receiving antibiotics for spontaneous bacterial peritonitis.
 - **Established ATN:** no specific drug has improved outcomes. Low-dose dopamine can cause arrhythmias and bowel ischemia. Loop diuretics may relieve overload, but increasing urine output alone does not improve renal recovery.
 - Trials have also failed to show benefit from atrial natriuretic peptide, endothelin antagonists, erythropoietin, prostaglandin analogues, antioxidants, antibodies against leukocyte adhesion molecules or growth factors.

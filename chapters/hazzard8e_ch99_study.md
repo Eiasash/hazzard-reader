@@ -211,6 +211,8 @@ Harms:
 
 They lower HbA1c modestly, less than metformin does. Urticaria and angioedema are possible.
 
+**New joint pain on a DPP-4 inhibitor** such as sitagliptin: think of the drug, stop it and see whether the pain goes<span class="study-source-link"> (Harrison p. 2940)</span>.
+
 - **Linagliptin** needs no renal adjustment.
 - **Sitagliptin**, 100 mg a day, falls to 50 mg at an eGFR of 30 to below 45, and to 25 mg below 30<span class="study-source-link"> (Januvia prescribing information)</span>.
 - **Saxagliptin** and **alogliptin** also need a lower dose.
@@ -392,6 +394,7 @@ In HHS, **intravenous volume and sodium replacement** is the focus of treatment.
 5. **Dextrose.** In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL. Continue insulin because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
 6. **Bicarbonate.** Consider it only below pH 7.0.
 7. **The trigger.** In HHS, look for infection (mostly urinary or pneumonia), stroke and corticosteroids.
+8. **The end of DKA.** Ketones in the blood are below 0.6 mmol/L, and the venous pH is at least 7.3 or bicarbonate at least 18 mmol/L. The anion gap misleads after much saline. Give long-acting insulin 2 to 4 hours before the infusion stops<span class="study-source-link"> (Harrison p. 3218)</span>.
 
 Monitor glucose closely to avoid hypoglycemia: it can fall precipitously as volume and kidney function recover.
 

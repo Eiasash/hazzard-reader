@@ -344,6 +344,8 @@ About 50% of the lymphomas on methotrexate carry the Epstein-Barr virus. Azathio
 
 It may be mistaken for rheumatoid arthritis for months or years. Search only when a symptom or finding suggests a tumor, such as worsening back pain at night with fever or weight loss.
 
+**Rings that wander over the trunk like the grain of wood** (erythema gyratum repens): look for a hidden cancer<span class="study-source-link"> (Harrison p. 394)</span>.
+
 **Clue and cancer**
 
 | What you see | Think of |
@@ -358,6 +360,8 @@ It may be mistaken for rheumatoid arthritis for months or years. Search only whe
 | **One or a few large joints** | Metastasis of **lung** or **breast**. |
 
 **POEMS syndrome** points to myeloma or another plasma cell disease. It is polyneuropathy, organomegaly, endocrinopathy, a monoclonal protein and skin changes.
+
+**Clubbing with new bone on the hands and feet only,** the long bones normal: Graves disease, treated or untreated (thyroid acropachy)<span class="study-source-link"> (Harrison p. 2971)</span>.
 
 ### Myositis
 

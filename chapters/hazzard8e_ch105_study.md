@@ -356,6 +356,8 @@ Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia doe
 
 **Hospital-acquired or ventilator-associated:** 7 days<span class="study-source-link"> (IDSA/ATS, 2016)</span>.
 
+**Lung abscess after aspiration (foul sputum, a cavity with a fluid level):** ampicillin-sulbactam into the vein, then amoxicillin-clavulanate by mouth once he is stable<span class="study-source-link"> (Harrison p. 1035)</span>.
+
 ### Treatment failure
 
 Failure is no stability after 3 to 4 days, or deterioration, respiratory failure or septic shock within 72 hours. Mortality is fivefold higher.

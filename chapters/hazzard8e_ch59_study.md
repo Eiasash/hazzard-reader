@@ -63,6 +63,8 @@ Interview the patient and an informant separately. Many patients with Alzheimer 
 
 **Blood tests:** B12, folate, TSH, 25-OH vitamin D, CBC, metabolic panel and liver enzymes. After more than 4 years of metformin, check B12 every year. Consider HIV and syphilis tests for atypical symptoms or risk factors, and check thiamine in heavy alcohol use.
 
+**Syphilis tests:** the treponemal test often stays positive after treatment and does not show whether the infection is active. The RPR falls or becomes negative after treatment. A positive treponemal test with a negative RPR in someone treated long ago is an old scar<span class="study-source-link"> (Harrison p. 1433)</span>.
+
 **Imaging:** noncontrast head CT or MRI for all documented impairment. MRI shows lacunes better. In most cases a scan from before the symptoms does not count: image again.
 
 In a specialty clinic, FDG-PET helps to tell frontotemporal dementia from Alzheimer disease. It can also help to tell Lewy body disease from it.

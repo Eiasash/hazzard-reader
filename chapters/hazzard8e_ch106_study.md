@@ -253,6 +253,8 @@ A stable patient with mild to moderate illness and enough support can be treated
 
 **Still febrile after 4 or 5 days of treatment?** Think of an abscess in or around the kidney<span class="study-source-link"> (Harrison p. 1075)</span>.
 
+**Proteus with an alkaline urine:** look for a struvite stone. It shelters the bacteria and has to be removed<span class="study-source-link"> (Harrison p. 1075)</span>.
+
 ### The first drug
 
 With fever and vomiting, start **ceftriaxone** into a vein. Never give nitrofurantoin, oral fosfomycin or pivmecillinam, even when the culture says susceptible and her clearance is good.
