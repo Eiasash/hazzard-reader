@@ -69,6 +69,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         range.setEnd(b.node,end-b.start);
         group.className='mcq-lab-result';
         group.append(range.extractContents());range.insertNode(group);
+        // Cut out of a longer Latin run, the result leaves its space inside that run, where it jumps to the far side ("2.5 BUN=45" read "BUN=452.5").
+        const before=group.previousSibling,space=before?.nodeName==='BDI'&&before.textContent.match(/\s+$/u)?.[0];
+        if(space){let last=before;while(last.lastChild)last=last.lastChild;last.data=last.data.replace(/\s+$/u,'');before.after(space);}
       }
     }
   }
