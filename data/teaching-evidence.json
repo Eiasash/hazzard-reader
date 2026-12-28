@@ -658083,12 +658083,6 @@
         }
       ]
     },
-    "question/mcq-b59555b19a9283b66e9184b2/option/0@42d9f234f046575afc74e659279811b9474e324a51da58fa39122aa2494e9cfa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "LVEF 35 sinus rhythm LBBB QRS",
-      "sha256": "d31284dabda11866288fbcb17a14d2b1d157f8573c91deaa7803a3041e7a409a"
-    },
     "question/mcq-b59555b19a9283b66e9184b2/option/0@989a54cb340577e163c6eacc5336f33342d506b3ebc654bd7695cc9661c4c981": {
       "source": "Hazzard 8e",
       "locator": "p. 1199",
@@ -660024,12 +660018,6 @@
       "locator": "PDF p. 13",
       "sha256": "de61af752624fedfb199096fd67a512d8903920ddee2c7fdd26409f941f3c163",
       "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf"
-    },
-    "question/mcq-3e16fb157e5db87fdbcbab61/opening@557639026d9fd4147cad4322a4d7bd6dcbcbc30a8f32bf87c09a12fc6416796e": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Although FRAX has a limited input",
-      "sha256": "61f2df2b9ca9dc82da0948de3e8024a5a51b42b8188c05bee775ee2159475ca3"
     },
     "question/mcq-3e16fb157e5db87fdbcbab61/opening@e40b65dd5b83bfffba2c155154ff3d8f46b985adff999146f110302414ad8851": {
       "firstSix": "Kanis et al 2011 85 Concurrent",
@@ -788981,23 +788969,23 @@
       "firstSix": "activity 70 mg weekly orally Men",
       "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
     },
-    "study/51s/sentence/045d60615d6343c475eb@045d60615d6343c475eb99a3669eb04f40da183b7d4b1bb304c7cb17c27daad3": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Kanis et al 2011 85 Concurrent",
-      "sha256": "de61af752624fedfb199096fd67a512d8903920ddee2c7fdd26409f941f3c163"
-    },
-    "study/51s/sentence/2b7dd29a013f1981bdac@2b7dd29a013f1981bdaca8dc5ff9ddd7707dc7c7d219b18b44dd6c3233992424": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Kanis et al 2011 85 Concurrent",
-      "sha256": "de61af752624fedfb199096fd67a512d8903920ddee2c7fdd26409f941f3c163"
-    },
     "study/77s/sentence/5d412851b931c753ab13@5d412851b931c753ab13938180a480de0ffbae5adc948f236cfa797731ef24b4": {
       "source": "Hazzard 8e",
       "locator": "p. 1195",
       "firstSix": "The severity of symptoms such as",
       "sha256": "6db7062e3d2f50600e020b66d80d1d99096a0ea3dacc470d655c1add857b4d78"
+    },
+    "question/mcq-3e16fb157e5db87fdbcbab61/opening@8cf4fc59162f6a1cbc79dae2bb068203d9cfddc166f00baa509c79501f8706b3": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Kanis et al 2011 85 Concurrent",
+      "sha256": "de61af752624fedfb199096fd67a512d8903920ddee2c7fdd26409f941f3c163"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/option/0@38d9ac10cc0f19a110788793561fe381ac109a5df887e039a137dd8c00b473df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "LVEF 35 sinus rhythm LBBB QRS",
+      "sha256": "d31284dabda11866288fbcb17a14d2b1d157f8573c91deaa7803a3041e7a409a"
     }
   },
   "corrections": {
