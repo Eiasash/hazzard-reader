@@ -569,6 +569,8 @@ Treat what comes with it:
 
 In symptomatic heart failure with an ejection fraction of at least 45% and a BMI of at least 30 kg/m², consider semaglutide or tirzepatide to reduce weight and improve exercise capacity and quality of life<span class="study-source-link"> (ESC, 2026)</span>.
 
+**Pulmonary hypertension from the left heart:** the wedge pressure is above 15 mmHg. No drug is aimed at this form, so treat the heart failure with a diuretic, a mineralocorticoid antagonist and an SGLT2 inhibitor. After strong diuresis the wedge pressure can look normal<span class="study-source-link"> (Harrison pp. 2191, 2195)</span>.
+
 ### Still breathless without congestion
 
 Check the pulse during activity, not only at rest.

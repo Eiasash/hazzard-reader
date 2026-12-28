@@ -395,7 +395,7 @@ A measured serum osmolality **above 300 mOsm/kg** with normal glucose and urea m
 
 - **He looks well:** encourage him to drink more of the drinks he likes. Oral rehydration solution is not indicated.
 - **He looks unwell:** offer subcutaneous or intravenous fluid as well.
-- **He cannot drink:** consider fluid into a vein.
+- **He cannot drink:** consider IV fluid.
 
 ### Fiber and diet
 
@@ -500,7 +500,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 <p class="section-sources">Sources: <a href="?chapter=30#p418">Hazzard pp. 418</a>, <a href="?chapter=30#p420">420–421</a>, <a href="?chapter=51#p772">Ch. 51 p. 772</a>, <a href="?chapter=90#p1417">Ch. 90 p. 1417</a>, <a href="?chapter=97#p1540">Ch. 97 p. 1540</a>; Harrison 22e, pp. 2100, 2611–2612, 3250, 3262, 3301; AREDS2, 2022</p>
 
-## Feeding by vein
+## Parenteral nutrition
 
 ### The line
 

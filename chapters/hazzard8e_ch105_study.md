@@ -154,7 +154,7 @@ Transfer him for:
 
 ### When comfort is the goal
 
-In advanced dementia with a limited prognosis, antibiotics by vein have no proven clear benefit. For some, it may be right to withhold antibiotics and give palliative care only, without a transfer if the nursing home can give it. In these patients, antibiotics for aspiration pneumonia went with longer life but not with more comfort: see [Palliative Care](?chapter=67s&focus=full).
+In advanced dementia with a limited prognosis, IV antibiotics have no proven clear benefit. For some, it may be right to withhold antibiotics and give palliative care only, without a transfer if the nursing home can give it. In these patients, antibiotics for aspiration pneumonia went with longer life but not with more comfort: see [Palliative Care](?chapter=67s&focus=full).
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1685">Hazzard pp. 1685–1687</a> (<a href="?chapter=105#book-table-105-4">Tables 105-4</a>, <a href="?chapter=105#book-table-105-5">105-5</a>, <a href="?chapter=105#book-table-105-6">105-6</a>, <a href="?chapter=105#book-table-105-7">105-7</a>, <a href="?chapter=105#book-figure-105-2">Figure 105-2</a>), <a href="?chapter=105#p1690">p. 1690</a>, <a href="?chapter=67#p1048">Ch. 67 p. 1048</a>; Harrison 22e, p. 1029; Lim et al., CURB-65 derivation study, <em>Thorax</em> 2003; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026); Goldstein et al., frailty in the emergency department, 2012; ISAR manual, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -171,11 +171,11 @@ With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, wh
 | --- | --- | --- |
 | *Pseudomonas aeruginosa* | Severe COPD with **FEV₁ below 35%** predicted<br>COPD with **more than 4 antibiotic courses** in the last year<br>Bronchiectasis with earlier colonization<br>Feeding by nasogastric tube<br>Admission to intensive care<br>Earlier colonization with *Pseudomonas* | Bronchiectasis by itself is already a reason to suspect it. |
 | ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where it gives 1 point and only in a woman. |
-| MRSA | **Care for bedsores or wounds**<br>Earlier colonization<br>All four together: serious illness, recent hospitalization, earlier antibiotics by vein, living in an institution<br>Superinfection during an influenza epidemic | Suspect it also when infiltrates on both sides have cavities, primarily in severe disease. |
+| MRSA | **Care for bedsores or wounds**<br>Earlier colonization<br>All four together: serious illness, recent hospitalization, earlier IV antibiotics, living in an institution<br>Superinfection during an influenza epidemic | Suspect it also when infiltrates on both sides have cavities, primarily in severe disease. |
 | *Enterobacteriaceae* and anaerobes | Functional dependence<br>Dysphagia, reflux or vomiting<br>Stroke or dementia<br>Poor oral hygiene | Dependence goes with more gram-negative colonization. |
 | *Legionella pneumophila* | Chronic steroid treatment<br>Hematologic cancer<br>Cooling towers or air conditioning<br>Contaminated water<br>Earlier *Legionella* cases in the hospital | A recent hotel stay raises the risk<span class="study-source-link"> (Harrison 22e, p. 1024)</span>. |
 
-The Shorr score for MRSA gives 2 points for recent hospitalization or intensive care, and 1 point each for age below 30 or above 79, earlier antibiotics by vein, dementia, cerebrovascular disease, diabetes in a woman, and a residential care home. A total of **1 or less is low risk**.
+The Shorr score for MRSA gives 2 points for recent hospitalization or intensive care, and 1 point each for age below 30 or above 79, earlier IV antibiotics, dementia, cerebrovascular disease, diabetes in a woman, and a residential care home. A total of **1 or less is low risk**.
 
 **Special situations and their organisms**
 
@@ -232,7 +232,7 @@ Without recent hospitalization, long-term care, hemodialysis or critical illness
 **Now:** HCAP is abandoned. Extra cover for MRSA or *Pseudomonas* needs locally validated risk factors<span class="study-source-link"> (ATS/IDSA, 2019)</span>. The main ones:
 
 - The organism was found in his airways within the last year.
-- In the last 90 days he was in hospital and received antibiotics by vein. Here the extra cover is for severe pneumonia only. Otherwise take cultures and start the standard treatment.
+- In the last 90 days he was in hospital and received IV antibiotics. Here the extra cover is for severe pneumonia only. Otherwise take cultures and start the standard treatment.
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard pp. 1680–1683</a> (<a href="?chapter=105#book-table-105-1">Tables 105-1</a>, <a href="?chapter=105#book-table-105-2">105-2</a>, <a href="?chapter=105#book-table-105-3">105-3</a>), <a href="?chapter=105#p1688">p. 1688</a> (<a href="?chapter=105#book-table-105-10">Table 105-10</a>); Harrison 22e, p. 1024; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016; <a href="?chapter=105#p1689">Hazzard p. 1689</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
@@ -316,9 +316,9 @@ In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate a
 | Meropenem | 1 g every 8 h | 30–50: 1 g every 12 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
 | Imipenem | 1 g every 6–8 h | 30–50: 250–500 mg every 6–8 h<br>Below 30: 250–500 mg every 12 h |
 | Piperacillin-tazobactam | 4/0.5 g every 6–8 h | 20–50: 2/0.25 g every 6 h<br>Below 20: 2/0.25 g every 8 h |
-| Amoxicillin-clavulanate by vein | 2 g every 6–8 h | 30–50: 1 g every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
+| Amoxicillin-clavulanate IV | 2 g every 6–8 h | 30–50: 1 g every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
 | Amoxicillin-clavulanate by mouth | 2/0.125 g every 12 h | 30–50: 500 mg every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
-| Ciprofloxacin | By vein 400 mg every 12 h<br>By mouth 500 mg every 12 h | Below 30, by vein: 200 mg every 12 h<br>Below 30, by mouth: 250 mg every 12 h |
+| Ciprofloxacin | By vein 400 mg every 12 h<br>By mouth 500 mg every 12 h | Below 30, IV: 200 mg every 12 h<br>Below 30, by mouth: 250 mg every 12 h |
 | Amikacin | 15–20 mg/kg every 24 h | 60–80: 9–12 mg/kg every 24 h<br>40–60: 6–9 mg/kg<br>30–40: 4.5–6 mg/kg<br>20–30: 3–4.5 mg/kg<br>10–20: 1.5–3 mg/kg<br>Below 10: 1–1.5 mg/kg |
 | Tobramycin | 4–7 mg/kg every 24 h | 60–80: 4 mg/kg every 24 h<br>40–60: 3.5 mg/kg<br>30–40: 2.5 mg/kg<br>20–30: 2 mg/kg<br>10–20: 1.5 mg/kg |
 
@@ -356,7 +356,7 @@ Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia doe
 
 **Hospital-acquired or ventilator-associated:** 7 days<span class="study-source-link"> (IDSA/ATS, 2016)</span>.
 
-**Lung abscess after aspiration (foul sputum, a cavity with a fluid level):** ampicillin-sulbactam into the vein, then amoxicillin-clavulanate by mouth once he is stable<span class="study-source-link"> (Harrison p. 1035)</span>.
+**Lung abscess after aspiration (foul sputum, a cavity with a fluid level):** ampicillin-sulbactam IV, then amoxicillin-clavulanate by mouth once he is stable<span class="study-source-link"> (Harrison p. 1035)</span>.
 
 ### Treatment failure
 

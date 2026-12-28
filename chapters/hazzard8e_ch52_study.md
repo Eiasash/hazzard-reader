@@ -57,7 +57,7 @@ These criteria serve studies: they classify, they do not make the diagnosis.
 
 **Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
-**Fluid from the joint:** fewer than 2,000 white cells per mm³ and no crystals fit osteoarthritis. More cells mean inflammation or infection. **Crystals do not exclude an infection:** gout with chills and a very high count needs a culture, drainage and antibiotics into a vein at once.
+**Fluid from the joint:** fewer than 2,000 white cells per mm³ and no crystals fit osteoarthritis. More cells mean inflammation or infection. **Crystals do not exclude an infection:** gout with chills and a very high count needs a culture, drainage and IV antibiotics at once.
 
 <p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard pp. 780–783</a>, <a href="?chapter=101#p1611">1611</a>; NICE NG226, 2022; Harrison 22e, pp. 1055, 1057, 2159, 2161, 2945–2946, 2953, 2966, 2973, 2974, 3313.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>

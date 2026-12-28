@@ -82,7 +82,7 @@ A mechanical aortic valve without other risks needs no bridge. Neither does atri
 
 **After a clot in the leg or lung** put off an elective operation for at least **3 months**.
 
-If his INR is usually above 3.0, it takes longer to fall. **The INR is still too high:** vitamin K, 1 mg into a vein or 2.5 mg by mouth, works within 24 hours. When it must be fast, the exam gives fresh frozen plasma. Now it is four-factor prothrombin complex with vitamin K.
+If his INR is usually above 3.0, it takes longer to fall. **The INR is still too high:** vitamin K, 1 mg IV or 2.5 mg by mouth, works within 24 hours. When it must be fast, the exam gives fresh frozen plasma. Now it is four-factor prothrombin complex with vitamin K.
 
 **After a coronary balloon or stent: how long an elective operation waits**
 
@@ -196,7 +196,7 @@ STS and EuroSCORE II estimate the risk of dying in a heart operation.
 | **Catheter** | **Out by the next morning.** In retention try intermittent catheters first. Longer than 48 hours only with a reason from the list below. |
 | **Tubes and antibiotics** | End them as soon as you can. They bring infection, also with C. difficile. |
 | **Bed** | Get him up early, with physiotherapy and breathing exercises: fewer clots, pneumonias, pressure injuries and falls in pressure. |
-| **Food** | Early, with his dentures in. If mouth and tube together give less than half of his needs after 3 to 4 days, add feeding into a vein<span class="study-source-link"> (ESPEN, 2025)</span>. |
+| **Food** | Early, with his dentures in. If mouth and tube together give less than half of his needs after 3 to 4 days, add parenteral nutrition<span class="study-source-link"> (ESPEN, 2025)</span>. |
 | **Eyes and ears** | Glasses, hearing aids, a clock, and his family beside him |
 
 **What keeps a catheter in longer than 48 hours**<span class="study-source-link"> (CDC)</span>:
@@ -230,7 +230,7 @@ Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are c
 
 **Blood, exam:** transfuse for symptoms, and possibly below 7 g/dL.
 
-**Now:** below 8 g/dL in orthopedic surgery or heart disease, and below 7.5 g/dL in heart surgery<span class="study-source-link"> (AABB, 2023)</span>. Iron into a vein before a hip or knee replacement can save a transfusion.
+**Now:** below 8 g/dL in orthopedic surgery or heart disease, and below 7.5 g/dL in heart surgery<span class="study-source-link"> (AABB, 2023)</span>. IV iron before a hip or knee replacement can save a transfusion.
 
 **A painful stiff shoulder months after heart surgery** is **adhesive capsulitis** (frozen shoulder). He can move it neither himself nor when you move it, it hurts at night, and X-ray, ultrasound and MRI show nothing. It is more common in women over 50, after an arm was not used, and with diabetes, lung disease, infarction or thyroid disease. Physiotherapy helps, and most get better in 1 to 3 years.
 

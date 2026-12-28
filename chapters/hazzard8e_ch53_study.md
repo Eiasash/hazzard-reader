@@ -322,7 +322,7 @@ A **fracture liaison service** makes sure of it: one coordinator sees that every
 
 Vitamin D deficiency is very common. Check the level in hospital if it was not measured recently, and **replete vitamin D** before starting a bisphosphonate.
 
-**Zoledronic acid** 5 mg is given into a vein once a year. In its trial it was started within 90 days of the repair, with vitamin D and calcium. Against placebo, new fractures fell by 35% and deaths by 28%<span class="study-source-link"> (Lyles et al., 2007)</span>.
+**Zoledronic acid** 5 mg is given IV once a year. In its trial it was started within 90 days of the repair, with vitamin D and calcium. Against placebo, new fractures fell by 35% and deaths by 28%<span class="study-source-link"> (Lyles et al., 2007)</span>.
 
 Before each infusion correct dehydration and low calcium. Do not give it when creatinine clearance is **below 35 mL/min** or in acute renal impairment<span class="study-source-link"> (Reclast label)</span>.
 

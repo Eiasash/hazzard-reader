@@ -249,7 +249,7 @@ A severe rash and zoster of the eye also make it more likely.
 ### Starting and monitoring antiretroviral therapy
 
 - **Stopping opportunistic-infection prophylaxis:** Once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.
-- **Severe Pneumocystis pneumonia, trimethoprim-sulfamethoxazole not tolerated:** pentamidine into the vein, or clindamycin with primaquine if G6PD is normal<span class="study-source-link"> (Harrison p. 1734)</span>.
+- **Severe Pneumocystis pneumonia, trimethoprim-sulfamethoxazole not tolerated:** pentamidine IV, or clindamycin with primaquine if G6PD is normal<span class="study-source-link"> (Harrison p. 1734)</span>.
 - **Medication-change coordination:** Because polypharmacy amplifies drug-interaction risk in older adults, consult the HIV specialist whenever any change in co-medications is planned.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 552–553</p>

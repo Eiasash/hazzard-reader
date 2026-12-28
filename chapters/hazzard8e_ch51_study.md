@@ -136,7 +136,7 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 **How much more:** the book triples the replacement dose for 3 days at 38.6 °C or more. A patient who already takes more than 10 mg of prednisone a day needs no more.
 
-**Now:** below 10 mg of prednisone she takes 10 mg a day in all, until she is well. In a severe illness, or when the patient vomits, even a patient above 10 mg needs more: hydrocortisone 100 mg into a vein or a muscle, at once<span class="study-source-link"> (European and American endocrine societies, 2024)</span>.
+**Now:** below 10 mg of prednisone she takes 10 mg a day in all, until she is well. In a severe illness, or when the patient vomits, even a patient above 10 mg needs more: hydrocortisone 100 mg IV or IM, at once<span class="study-source-link"> (European and American endocrine societies, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p769">Hazzard p. 769</a>; <a href="?chapter=97#p1532">Ch. 97, p. 1532</a>; ACR, 2022; ECTS, 2024; ESE and Endocrine Society, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0dd3353be9d7e981544cb1cf">Asked 1x · 2026</a></p>
@@ -149,12 +149,12 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 |---|---|
 | **Alendronate** | 70 mg by mouth once a week. She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
 | **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. |
-| **Zoledronic acid** | 5 mg into a vein once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
+| **Zoledronic acid** | 5 mg IV once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
 | **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
 | **Teriparatide** | 20 mcg subcutaneously every day. It builds bone. Vertebral fractures fall by 65%, others by 53%. At most 2 years. Not together with a bisphosphonate. |
 | **Romosozumab** | 210 mg subcutaneously once a month. It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows. At most 12 months. Not after an infarction or a stroke. |
 | **Raloxifene** | 60 mg by mouth every day. It protects only the vertebra (30% to 55% fewer fractures). It can cause clots in the leg. |
-| **Ibandronate** | 150 mg by mouth once a month, or 3 mg into a vein every 3 months. It protects only the vertebra, by about half. |
+| **Ibandronate** | 150 mg by mouth once a month, or 3 mg IV every 3 months. It protects only the vertebra, by about half. |
 
 **Abaloparatide** builds bone too: 80 mcg subcutaneously every day, at most 2 years. Vertebral fractures fall by 86%, others by 43%.
 
@@ -244,7 +244,7 @@ Other adverse effects of each drug:
 
 **Every resident is at high risk**, also the one who does not walk. Give all of them at least 800 units of vitamin D and 1,200 mg/day of calcium. Measure 25(OH)D first, because a frail resident may need much more.
 
-**With a fracture or risk factors add a bisphosphonate**, best into a vein. The fractures become fewer after only 6 months. **Denosumab** is as good, when every injection comes on time. Bone builders come only when bones go on breaking.
+**With a fracture or risk factors add a bisphosphonate**, best IV. The fractures become fewer after only 6 months. **Denosumab** is as good, when every injection comes on time. Bone builders come only when bones go on breaking.
 
 First ask what she can still do and how long she may live. But a hip fracture takes both.
 
@@ -292,7 +292,7 @@ One cycle of bone remodeling, resorption and then formation, lasts 6 to 9 months
 | Denosumab and stopping it | 60 mg subcutaneously every 6 months.<br>Vertebral fractures can come 7 months after the last dose. The effect is gone by 12 months. Switch to another antiresorptive.<br>Below an eGFR of 30 it can drop the calcium severely: first PTH, calcium and vitamin D. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2026, 2022</span> |
 | Atypical femoral fracture (AFF) | Risk rises with use over 5 years and falls quickly after stopping.<br>Thigh pain: image both femurs.<br>3.2 to 50 per 100,000 person-years. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a>, <a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2026</span> |
 | Bisphosphonate drug holiday | May be considered after 3 to 5 years at low or moderate risk. Now: 5 years of tablets or 3 years of infusions.<br>Go on at −2.5 or lower, or after a broken hip or vertebra. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2021</span> |
-| Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg into a vein or a muscle at once, also above 10 mg. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
+| Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg IV or IM at once, also above 10 mg. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
 | Bone loss on glucocorticoids | Usually at 7.5 mg a day or more for over 3 months, mostly in the first 6 months.<br>Now: assess risk from 2.5 mg a day. | <span class="study-source-link"><a href="?chapter=51#p769">p. 769</a></span> · <span class="exam-chip">2026, 2025</span> |
 | Teriparatide | 20 mcg a day, at most 2 years (osteosarcoma in animals). Israel allows 3 years if risk stays high.<br>For a T-score below −3.5, or a fracture with a T-score below −2.5.<br>Then an antiresorptive. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2024</span> |
 | When to seek a secondary cause | Compression fracture, or a Z-score under minus 2.<br>Men have secondary causes more often than women. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a></span> · <span class="exam-chip">2025</span> |

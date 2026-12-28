@@ -50,7 +50,7 @@ In chronic hyponatremia stay below 6–8 mmol/L in the first 24 hours, then belo
 
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
-**If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with dextrose in water by vein, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
+**If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with dextrose in water IV, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
 
 ### Is it real
 
@@ -143,7 +143,7 @@ Two tests suggest depletion, but can mislead:
 
 Suspect it when fatigue and low pressure keep returning and respond to saline, with a relatively high urine sodium. The potassium may be high, but is often normal.
 
-**In shock or collapse do not wait for the tests.** Give hydrocortisone 100 mg by vein or muscle at once, together with saline<span class="study-source-link"> (Endocrine Society, 2016; <a href="?chapter=97s&amp;focus=full">chapter 97</a>)</span>.
+**In shock or collapse do not wait for the tests.** Give hydrocortisone 100 mg IV or IM at once, together with saline<span class="study-source-link"> (Endocrine Society, 2016; <a href="?chapter=97s&amp;focus=full">chapter 97</a>)</span>.
 
 If he is stable and suspicion is high, consider fasting morning cortisol, renin and aldosterone.
 
@@ -291,7 +291,7 @@ In heart failure with kidney disease the advice pulls in two directions: diuresi
 | What homeostenosis means | The range of challenges a person can absorb narrows.<br>Resting values may look normal until stress shows the low reserve. | <span class="study-source-link"><a href="?chapter=39#p575">p. 575</a>, <a href="?chapter=39#p580">p. 580</a></span> · <span class="exam-chip">2026</span> |
 | Hypothermia after a fall | Core temperature below 35 °C.<br>Exam: at age 93 the main factor was weaker shivering. Basal temperature does not change. | <span class="study-source-link"><a href="?chapter=39#p581">p. 581</a>, <a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> · <span class="exam-chip">2025</span> |
 | High sodium with low blood pressure | First 0.9% saline, to restore intravascular volume.<br>Hypotonic fluid follows once the volume status is established. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
-| Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Stable circulation: oral water if under 3 L with a safe swallow, otherwise 5% dextrose in water by vein. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
+| Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Stable circulation: oral water if under 3 L with a safe swallow, otherwise 5% dextrose in water IV. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
 | Low sodium with very dilute urine | Urine osmolality of 100 mOsm/kg or less: antidiuretic hormone (ADH) is suppressed.<br>Think of water excess or low solute intake. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, European hyponatraemia guideline, 2014</span> · <span class="exam-chip">2021</span> |
 | How fast to correct sodium | Low sodium: raise it by no more than 8 mmol/L in the first 24 hours.<br>High sodium: lower it by no more than about 8 to 10 mmol/L in 24 hours. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p588">p. 588</a></span> |
 | Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Now: forced-air blankets above 32°C too if unstable, very old, confused, or cold from an illness.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> |

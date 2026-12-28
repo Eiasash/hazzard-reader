@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | **Artery** | Cramp in the calf or buttock, always after the **same distance** | **Standing still**, within 10 minutes |
 | **Spine** | Calf, back of the thigh or buttock, each time after **another distance** | **Sitting or leaning on a walker.** It takes 15 minutes to hours. |
-| **Joint** | At the hip or knee itself, better and worse through the day | Painkillers |
+| **Joint** | At the hip or knee itself, better and worse through the day | Analgesics |
 
 **The strongest sign of the artery** is pain in the calf that goes away while he stands (likelihood ratio 20, Nadeau 2013).
 

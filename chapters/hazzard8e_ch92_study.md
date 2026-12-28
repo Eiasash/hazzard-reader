@@ -215,7 +215,7 @@ Almost **10%** of patients carry an inherited variant that may raise the risk, s
 
 Resection is the only potentially curative therapy. In selected patients **over 70**, 6% died and 45% had major complications, as in younger patients. Five-year survival was slightly lower (21% against 29%), possibly from other diseases.
 
-After resection, gemcitabine with capecitabine, or modified FOLFIRINOX (folinic acid, fluorouracil, irinotecan and oxaliplatin), lengthens survival more than gemcitabine alone. If he cannot bear a combination, gemcitabine alone is still an option<span class="study-source-link"> (NICE NG85)</span>.
+After resection, gemcitabine with capecitabine, or modified FOLFIRINOX (folinic acid, fluorouracil, irinotecan and oxaliplatin), lengthens survival more than gemcitabine alone. If he cannot tolerate a combination, gemcitabine alone is still an option<span class="study-source-link"> (NICE NG85)</span>.
 
 Median survival was 54.4 months with modified FOLFIRINOX against 35.0 with gemcitabine. In another trial it was 28.0 months with gemcitabine and capecitabine against 25.5.
 
