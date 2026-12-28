@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1119",
+      "date": "2026-12-28",
+      "changes": [
+        "Search now finds about 2,600 words inside tables that it used to miss, on 121 pages. Examples: thermal insulation, pelvicalyceal obstruction.",
+        "When the phone has closed the app in the background, Today and Saved open at the explanation you were reading, not at the next question.",
+        "Timed test: Pause stops the clock at once and shows where you are. Back from the answers returns to the result.",
+        "Past papers: while one paper is open, a line above the list says which one and how to go on.",
+        "Exam date: a short year such as 16/6/28 works, and Save stands beside a date you have typed.",
+        "Backup stays open when you close the file window without choosing a file.",
+        "Marks: a hold on the empty margin no longer marks a word further away. Hold on the word itself, or right beside it.",
+        "The study log records more: the section that held you, the seconds on each part of an explanation, swipes and holds that did nothing, and the room left on the phone."
+      ]
+    },
+    {
       "version": "v1118",
       "date": "2026-12-28",
       "changes": [
