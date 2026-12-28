@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1104",
+      "date": "2026-12-28",
+      "changes": [
+        "162 explanations are written in the new way: the decision and its reason first, when each wrong choice would be right, and a trap that says how the mistake arises and which detail turns the answer.",
+        "They are all 69 of the shortened questions on Israeli law, the 33 on the required articles, and the first 20 each on delirium, pressure injuries and incontinence. The other subjects follow.",
+        "Facts are back in 340 more explanations that the shortening of 26 December had cut.",
+        "Heart rhythm, kidney, bone, knee osteoarthritis, nutrition, clots, blood cancers and muscle disease: for example why a dental checkup should not delay zoledronic acid at a very high fracture risk, and which clots bring the lowest risk of a second one.",
+        "Skin cancer, swallowing, low vision, seizures, gout, liver and bile, the nursing home, headache, back pain, infections and the electrocardiogram: when each wrong choice would be right.",
+        "The name of a choice in the breakdown shows no full stop any more, and Try again is in Hebrew where the explanation is."
+      ]
+    },
+    {
       "version": "v1103",
       "date": "2026-12-28",
       "changes": [
