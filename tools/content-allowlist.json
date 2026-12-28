@@ -32758,6 +32758,11 @@
       "locator": "PDF p. 4",
       "record": "540c5489f1b5c55f039966af1435bbd95ad9c97144dee82a4150b04257498d15"
     },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/1@3b5c0b59be5add19188f76a8846bf06edeb670837814adbeb3b5e29a66cfb4a4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "record": "ab08338e28005f68a76d753eb1bc036cef7033b8d1dccc1d8a56fa9a351c76b2"
+    },
     "question/mcq-b8332cff1974cd8dc3a6c141/option/1@6f19095b78cc3c0e494df74f92c2b23dba85cd726138a07e6b13fe2783be7c4a": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 4",
@@ -32827,6 +32832,11 @@
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 4",
       "record": "985213addc36c74ee6c9c79c0126aaa0cb0810bfa136fda4a4029c777fb20f5d"
+    },
+    "question/mcq-b8332cff1974cd8dc3a6c141/option/2@9cda65670a991983dde3e07f49cb7cc0c4872e70fb8e2a4107a5b3a970a6f0f9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "record": "ab08338e28005f68a76d753eb1bc036cef7033b8d1dccc1d8a56fa9a351c76b2"
     },
     "question/mcq-b8332cff1974cd8dc3a6c141/option/2@f6559f494d9428e47fb88be0c6503347050f929b35f415bcd8045876194cff81": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -32988,12 +32998,22 @@
       "locator": "PDF p. 8",
       "record": "db81ffc936c38b713164584da031122a24a7b9919de540f3711017c48610e591"
     },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/0@b48537da5717daee3c0120688da6cf21b71fa83f52ef498774d83c826a7cb51a": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "44414adbcd3fdc52d99591e7244923a7ac328e34861b80b90e231ff5112d3fc9"
+    },
     "question/mcq-c8b8bd78ba431224f319d57f/option/0@f6edba2eeb42dc21746d62b6e0989cf1c1f6b5feff1bd38289a324affd0b3ab6": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 8",
       "record": "73dfaa4f852ff8b15487f3ede7dff96becbca458a2998c81c0086c6feb691aad"
     },
     "question/mcq-c8b8bd78ba431224f319d57f/option/1@14c8f4df69f3ab62e446654115ad06ad8cb4f003d0a26cfdafb61ef02eaa1e8f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "record": "985213addc36c74ee6c9c79c0126aaa0cb0810bfa136fda4a4029c777fb20f5d"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/1@58f90d14dfce60af4a02caef4dbc36b06932e587f09415d3d63f4222ab24f034": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 4",
       "record": "985213addc36c74ee6c9c79c0126aaa0cb0810bfa136fda4a4029c777fb20f5d"
@@ -33054,6 +33074,11 @@
       "record": "54a60f3de946b72dcb59094a52b86e7c914771dfc5c518d6b106d8305793493d"
     },
     "question/mcq-c8b8bd78ba431224f319d57f/option/3@1da14ab95fd02f0935b0c19baaca177c84fff38d8a0f72719b853447976165c0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "f82df17dd5abee611649efaeda47e4e0ef4e5430b791d2d7da842e07460ad10c"
+    },
+    "question/mcq-c8b8bd78ba431224f319d57f/option/3@1fd520eeb6e433819e1ca5a758bfc7eed262d27659ba3f0435f6b53ef8cce5f6": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 9",
       "record": "f82df17dd5abee611649efaeda47e4e0ef4e5430b791d2d7da842e07460ad10c"
@@ -33173,6 +33198,11 @@
       "locator": "PDF p. 37",
       "record": "068bc726e506e0f229476f3e5e05b9f27b523f2f7a279297b1e879dfc8dd9665"
     },
+    "question/mcq-d2ff40cf73dadddd2214f235/option/1@1f97172880c55198a0fa6a721c399e3f5a1dd5622f38ee240a4d0b1bacdaff86": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
+    },
     "question/mcq-d2ff40cf73dadddd2214f235/option/1@5d8ea36b6d5c6d3449ac3b8edd75c3f2bf39c4e278828f913f4e82b20c2b6789": {
       "source": "law/shnaton-2024.pdf",
       "locator": "p. 35",
@@ -33197,6 +33227,11 @@
       "source": "law/shnaton-2024.pdf",
       "locator": "PDF p. 37",
       "record": "068bc726e506e0f229476f3e5e05b9f27b523f2f7a279297b1e879dfc8dd9665"
+    },
+    "question/mcq-d2ff40cf73dadddd2214f235/option/2@bde74816dd0f8d8ac578ddbce016e96253ba5c1f07a14aebb26004676d683e7a": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
     },
     "question/mcq-d2ff40cf73dadddd2214f235/option/2@ed11a2a827c40b199785ca1a1ea463cb4538a425b8987bdddf604dbaebef071f": {
       "source": "law/shnaton-2024.pdf",
