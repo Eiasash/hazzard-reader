@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1108",
+      "date": "2026-12-28",
+      "changes": [
+        "1310 more explanations are written in the new way, most on diabetes, heart, delirium, dementia, pain, bowel, bladder, kidney, clotting, cancer, frailty and falls, 300 of them on official questions.",
+        "Eight Summary lines are new or clearer: two antiplatelet drugs after a planned stent, nerve pain after falls, salt in cirrhosis, changing a benzodiazepine, training for a crowd and for transfers, spine and hip in FRAX, and when albumin in the urine means a kidney referral."
+      ]
+    },
+    {
       "version": "v1107",
       "date": "2026-12-28",
       "changes": [
