@@ -992738,17 +992738,17 @@
       "firstSix": "Intravenous administration of 1 2 g",
       "sha256": "a3095d0676169e5757747d4ea3e4154a00b28c43cdfb1f1ee8a3c24aa2dea0bd"
     },
-    "question/mcq-1dfbf73e2dc873a06712d01b/trap@8b9f1db34aff09c08bf2050d043c82b15453f04b82279c6a85a4c9982355f929": {
-      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
-      "locator": "section: Escitalopram",
-      "firstSix": "For escitalopram a dose-dependent increase in",
-      "sha256": "79adcd5dff893fd73038adb83056f981bada492b856814857b3159d173e73c58"
-    },
     "question/mcq-674fbb1a001c47fd27dfd0eb/trap@c6e5abf18eac00afb33fbda7b7a7bbd6e32523fa535aea633c3c7101c719b495": {
       "source": "Hazzard 8e",
       "locator": "p. 432",
       "firstSix": "They also advise supplemental PN be",
       "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
+    },
+    "question/mcq-1dfbf73e2dc873a06712d01b/trap@ab99cf4622f1c93dff7bf07e3ece0c7f15b1edb3a96ebc6a31a734fd2d2ba9c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2336",
+      "firstSix": "VT is treated with external shocks",
+      "sha256": "bab7f8a400ba263bfb1a000a85f44e91e254dcc74695ba92f7f65f17ef44c2ec"
     }
   },
   "corrections": {
@@ -998666,7 +998666,7 @@
     },
     "question/mcq-1dfbf73e2dc873a06712d01b": {
       "issue": "explback/mcq-1dfbf73e2dc873a06712d01b",
-      "change": "9927f2a25f2f964348faa75f7531b4496b250aabeaf519f1115aa12c5ce73616"
+      "change": "9c5b0e82ea9719fa317ee35c83ed1313ce9add9cdc6c5c4558684f4dc8da42b8"
     },
     "question/mcq-1e0a386f06ead1859e01f5c4": {
       "issue": "explback/mcq-1e0a386f06ead1859e01f5c4",
