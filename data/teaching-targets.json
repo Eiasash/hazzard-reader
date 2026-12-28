@@ -10128,13 +10128,21 @@
     "study-target": null
   },
   "mcq-0ee51d4a247f848307fd9442": {
-    "study-target": null
+    "study-target": [
+      "H459s",
+      "full",
+      "admit to icu monitor serial fvc"
+    ]
   },
   "mcq-11363786c3352813597d4778": {
     "study-target": null
   },
   "mcq-177ece0dba3f992d3c9c841f": {
-    "study-target": null
+    "study-target": [
+      "H458s",
+      "full",
+      "instead when ivig brings headaches"
+    ]
   },
   "mcq-1f9ab186e79ac4367d27c5e1": {
     "study-target": null
@@ -10155,7 +10163,11 @@
     "study-target": null
   },
   "mcq-35bea8d6efc1b3dbec4b4e08": {
-    "study-target": null
+    "study-target": [
+      "H53s",
+      "full",
+      "lymphocytic predominance"
+    ]
   },
   "mcq-37f36518817008ff4b031e25": {
     "study-target": null
@@ -10230,7 +10242,11 @@
     "study-target": null
   },
   "mcq-739b5fd04a3d1537762ccab5": {
-    "study-target": null
+    "study-target": [
+      "H48s",
+      "full",
+      "limited bbb entry rare dystonias"
+    ]
   },
   "mcq-762f8ff6940059539cb8af8b": {
     "study-target": null
@@ -10239,10 +10255,18 @@
     "study-target": null
   },
   "mcq-7cd47618bcbf8e6c29387839": {
-    "study-target": null
+    "study-target": [
+      "H317s",
+      "full",
+      "tension pneumothorax pulmonary embolism massive acute mi"
+    ]
   },
   "mcq-7cdb3955e20e9c26ca559335": {
-    "study-target": null
+    "study-target": [
+      "H438s",
+      "full",
+      "if the bubbles reach the brain but the echocardiogram finds no opening in the heart"
+    ]
   },
   "mcq-800ebe5dd76f6ad34ff89cd8": {
     "study-target": null
@@ -10281,13 +10305,21 @@
     "study-target": null
   },
   "mcq-9f600f63ad081c464e922c83": {
-    "study-target": null
+    "study-target": [
+      "H382s",
+      "full",
+      "nearly 30 of older adults with shoulder pain"
+    ]
   },
   "mcq-a1f376789d37eb20fc32fd84": {
     "study-target": null
   },
   "mcq-a5cac48fc04ebfcf54a18075": {
-    "study-target": null
+    "study-target": [
+      "H438s",
+      "full",
+      "it still works when ct or mr perfusion shows good collaterals"
+    ]
   },
   "mcq-a5cf0739a062eb249e9d86d9": {
     "study-target": null
@@ -10311,7 +10343,11 @@
     "study-target": null
   },
   "mcq-b7c54db2cd90f0d55e1824fd": {
-    "study-target": null
+    "study-target": [
+      "H332s",
+      "full",
+      "gastroparesis and pseudoobstruction cause similar symptoms"
+    ]
   },
   "mcq-b9cc15601fdf9af591edb682": {
     "study-target": null
@@ -35843,6 +35879,1245 @@
       "H22s",
       "full",
       "the standard initial workup includes abdominal ultrasonography"
+    ]
+  },
+  "mcq-25be8a09e0e5ec5cad8871f3": {
+    "study-target": [
+      "108s",
+      "full",
+      "resistance emerges quickly"
+    ]
+  },
+  "mcq-e9d568ecc9ed6a625e61c6d7": {
+    "study-target": [
+      "94s",
+      "full",
+      "targets rarer causes when tier 1 is nonrevealing"
+    ]
+  },
+  "mcq-007db516006e590c712a89db": {
+    "study-target": [
+      "94s",
+      "full",
+      "in asymptomatic chronic hemolytic anemia"
+    ]
+  },
+  "mcq-4caa65474b9733a526dfd9b6": {
+    "study-target": [
+      "94s",
+      "full",
+      "in men and postmenopausal women look for the cause at once"
+    ]
+  },
+  "mcq-e8482e204c5ed512bec605e9": {
+    "study-target": [
+      "94s",
+      "full",
+      "aabb thresholds are 7 g dl generally"
+    ]
+  },
+  "mcq-38a795de141595e2fc888769": {
+    "study-target": [
+      "94s",
+      "full",
+      "below an egfr of 30 ml min anemia from too little erythropoietin"
+    ]
+  },
+  "mcq-a792bb8ad54498d29487046c": {
+    "study-target": [
+      "94s",
+      "full",
+      "the ima advises avoiding iv iron during active infection"
+    ]
+  },
+  "mcq-cbfe7f3cff9bc361d44a5610": {
+    "study-target": [
+      "94s",
+      "full",
+      "iv iron is effective when oral iron causes intolerance or fails"
+    ]
+  },
+  "mcq-fe3ed1ff87e9893db1784b95": {
+    "study-target": [
+      "94s",
+      "full",
+      "aim for hemoglobin below 11 5 g dl to limit stroke"
+    ]
+  },
+  "mcq-22496d720618843a4687f939": {
+    "study-target": [
+      "94s",
+      "full",
+      "targets rarer causes when tier 1 is nonrevealing"
+    ]
+  },
+  "mcq-33c5824b3569616327dc2ce6": {
+    "study-target": [
+      "50s",
+      "full",
+      "clinicians can challenge reserve directly with dual task testing"
+    ]
+  },
+  "mcq-04e8f1b99aedca7c9b65aee2": {
+    "study-target": [
+      "50s",
+      "full",
+      "if unable prescribe well elder exercise or evaluate recent symptoms"
+    ]
+  },
+  "mcq-075934150905206a93ff7f1d": {
+    "study-target": [
+      "1s",
+      "full",
+      "genetic factors explain only 15 to 20 of human lifespan variation"
+    ]
+  },
+  "mcq-1beb6d0b3c8c582ec4890d73": {
+    "study-target": [
+      "1s",
+      "full",
+      "ecuadorian individuals with laron dwarfism"
+    ]
+  },
+  "mcq-e32693157e7baf12d8597d3d": {
+    "study-target": [
+      "1s",
+      "full",
+      "loss of checkpoint control leads to end to end chromosomal fusions"
+    ]
+  },
+  "mcq-db9b1331baf343ee2354792c": {
+    "study-target": [
+      "1s",
+      "full",
+      "up to 26 longer lifespan in both sexes at the highest dose tested"
+    ]
+  },
+  "mcq-829219ad1a40f8cdd3f1a9f0": {
+    "study-target": [
+      "1s",
+      "full",
+      "patients avoid alzheimer disease hypertension and immune failure"
+    ]
+  },
+  "mcq-a376379ab85d259bddec6181": {
+    "study-target": [
+      "32s",
+      "full",
+      "common drug triggers include furosemide dipeptidyl peptidase 4 inhibitors"
+    ]
+  },
+  "mcq-c22fe3e92df4ec6916d47d2e": {
+    "study-target": [
+      "8s",
+      "full",
+      "coughing sneezing lifting or exercise points to stress only"
+    ]
+  },
+  "mcq-d508d06fd10848c4c580797c": {
+    "study-target": [
+      "8s",
+      "full",
+      "in hospital monitor food intake rather than serum proteins"
+    ]
+  },
+  "mcq-7e509aa6c7021c87d9859fd6": {
+    "study-target": [
+      "8s",
+      "full",
+      "reevaluate and revise treatment plan if progress stalls or goals change"
+    ]
+  },
+  "mcq-2e8fc0eac1e23a8f562d32b3": {
+    "study-target": [
+      "8s",
+      "full",
+      "physical exams and subtle gait signs require in person visits"
+    ]
+  },
+  "mcq-5e73c67331c7ed6f086df2c6": {
+    "study-target": [
+      "8s",
+      "full",
+      "little education bias it tests verbal memory only"
+    ]
+  },
+  "mcq-841c6b989a670f1f58a1b781": {
+    "study-target": [
+      "8s",
+      "full",
+      "a cornell score of 6 or more gives 93 sensitivity"
+    ]
+  },
+  "mcq-6b29551f166fec779e4a82df": {
+    "study-target": [
+      "8s",
+      "full",
+      "it does not test executive function or visuospatial skills"
+    ]
+  },
+  "mcq-87d329c905cb99a4f4653c4b": {
+    "study-target": [
+      "8s",
+      "full",
+      "more than 12 seconds prompts further evaluation"
+    ]
+  },
+  "mcq-2012c2ba106e6203cd6dccdb": {
+    "study-target": [
+      "8s",
+      "full",
+      "perceived task difficulty often precedes dependence"
+    ]
+  },
+  "mcq-5980997a3a7efa47f060050c": {
+    "study-target": [
+      "8s",
+      "full",
+      "losing more than 4 over the previous year prompts further evaluation"
+    ]
+  },
+  "mcq-72d7ac9c79201deba0f69c4c": {
+    "study-target": [
+      "16s",
+      "full",
+      "a persistent weight loss prompts a workup"
+    ]
+  },
+  "mcq-5f0ecdca4ba8002fa385f52f": {
+    "study-target": [
+      "16s",
+      "full",
+      "reconcile medications review high risk drugs"
+    ]
+  },
+  "mcq-464ad7ab0c11c64e93671e57": {
+    "study-target": [
+      "16s",
+      "full",
+      "a stable resident with an acute infection may best be managed on site"
+    ]
+  },
+  "mcq-5d20767208837ba0b373d271": {
+    "study-target": [
+      "16s",
+      "full",
+      "everyday choices also affect residents who retain decision making capacity"
+    ]
+  },
+  "mcq-3dbdc442a9fb69336f679b9b": {
+    "study-target": [
+      "16s",
+      "full",
+      "avoid sliding scale insulin"
+    ]
+  },
+  "mcq-6e6c72ec23c5bcd074c69e05": {
+    "study-target": [
+      "16s",
+      "full",
+      "terminally ill residents need maximum flexibility"
+    ]
+  },
+  "mcq-8784128907bcbe92af269f57": {
+    "study-target": [
+      "36s",
+      "full",
+      "treat it only for bothersome symptoms or before planned vaginal surgery"
+    ]
+  },
+  "mcq-bbdb0a24e246e62ee91f3db8": {
+    "study-target": [
+      "36s",
+      "full",
+      "unmasked stress urinary incontinence once prolapse is reduced"
+    ]
+  },
+  "mcq-55b51d34068bc5f82fc783c9": {
+    "study-target": [
+      "41s",
+      "full",
+      "treatment burden is the negative effect of managing treatments"
+    ]
+  },
+  "mcq-8b37a9d45165857b790d42d1": {
+    "study-target": [
+      "54s",
+      "full",
+      "severe aortic stenosis as and other valvular diseases"
+    ]
+  },
+  "mcq-270d9e24eaa092fb4e8c6184": {
+    "study-target": [
+      "91s",
+      "full",
+      "after resection of egfr mutated disease osimertinib delays recurrence"
+    ]
+  },
+  "mcq-74b185472004547706f2ca4d": {
+    "study-target": [
+      "91s",
+      "full",
+      "consolidation durvalumab 10 mg kg every 2 weeks"
+    ]
+  },
+  "mcq-9ed65ef8b65c612305b3cdd7": {
+    "study-target": [
+      "91s",
+      "full",
+      "ros1 rearrangement 1 2"
+    ]
+  },
+  "mcq-81f6b10f34574870d54e9243": {
+    "study-target": [
+      "79s",
+      "full",
+      "reassess stable patients periodically for step down therapy"
+    ]
+  },
+  "mcq-3ecaf0a02669e15854ee5d94": {
+    "study-target": [
+      "79s",
+      "full",
+      "it improves survival after an infarction with left ventricular dysfunction"
+    ]
+  },
+  "mcq-47df415f454f58a8a330c956": {
+    "study-target": [
+      "79s",
+      "full",
+      "control was lost after a new drug"
+    ]
+  },
+  "mcq-1f51c78057115b1cc454bb4c": {
+    "study-target": [
+      "79s",
+      "full",
+      "ace inhibitor or arb less proteinuria kidney function preserved"
+    ]
+  },
+  "mcq-be95dfee622dacbd9d0513f5": {
+    "study-target": [
+      "79s",
+      "full",
+      "or 24 hour ambulatory or home bp monitoring"
+    ]
+  },
+  "mcq-0b7f5c5fa1fbd8978e021306": {
+    "study-target": [
+      "79s",
+      "full",
+      "systolic pressure sbp predicts cardiovascular risk more strongly than diastolic pressure"
+    ]
+  },
+  "mcq-9cab38c4513933c5c19e0efe": {
+    "study-target": [
+      "79s",
+      "full",
+      "without these symptoms a thiazide type drug is preferred to doxazosin alone"
+    ]
+  },
+  "mcq-8c9797591f63ff3d23bc45b1": {
+    "study-target": [
+      "79s",
+      "full",
+      "aim for about 140 150 70 80 mm hg and check the standing bp"
+    ]
+  },
+  "mcq-6d548d4761aa1cdb6c26d498": {
+    "study-target": [
+      "79s",
+      "full",
+      "above all if it began abruptly"
+    ]
+  },
+  "mcq-0d3ff64837468b8681ddccff": {
+    "study-target": [
+      "89s",
+      "full",
+      "shrinks tumors in 40 to 70 of patients and controls disease for 18 to 24 months"
+    ]
+  },
+  "mcq-a3c9935c6e8734bbc5ea347d": {
+    "study-target": [
+      "89s",
+      "full",
+      "refer affected patients early to patient navigation social work and resource assistance"
+    ]
+  },
+  "mcq-4adf25ce6341971ebdd52dc8": {
+    "study-target": [
+      "89s",
+      "full",
+      "choose chemotherapy first for visceral crisis endocrine refractory disease or triple negative tumors"
+    ]
+  },
+  "mcq-a9c9135114d736ccaceb12e4": {
+    "study-target": [
+      "89s",
+      "full",
+      "yearly even after mammography stops"
+    ]
+  },
+  "mcq-c3019d186092345d41c528df": {
+    "study-target": [
+      "89s",
+      "full",
+      "yearly if taking tamoxifen with an intact uterus"
+    ]
+  },
+  "mcq-ee29ff9bba92fbc02b644316": {
+    "study-target": [
+      "89s",
+      "full",
+      "axillary staging may be omitted at age 70 or older for selected low risk tumors"
+    ]
+  },
+  "mcq-2baaa3acde972ce792dd444a": {
+    "study-target": [
+      "89s",
+      "full",
+      "if adjuvant chemotherapy will not be given axillary dissection is not worth its prognostic yield"
+    ]
+  },
+  "mcq-0ed8e383ed0cf4bb98fd8809": {
+    "study-target": [
+      "89s",
+      "full",
+      "adjuvant chemotherapy improves survival in fit older women"
+    ]
+  },
+  "mcq-3de334fed726bd749b0a47ea": {
+    "study-target": [
+      "89s",
+      "full",
+      "favor primary surgery unless severe frailty or short life expectancy precludes it"
+    ]
+  },
+  "mcq-32daa20d2b8170e6c34a875f": {
+    "study-target": [
+      "103s",
+      "full",
+      "a higher dose causes more adverse reactions with no evidence of more benefit"
+    ]
+  },
+  "mcq-af2fdd9ff0535b0616d65ba1": {
+    "study-target": [
+      "72s",
+      "full",
+      "lowers awareness only as deeply and for as long as needed"
+    ]
+  },
+  "mcq-31e451c64140b7b80d7247dd": {
+    "study-target": [
+      "72s",
+      "full",
+      "ask how much and what kind of information they want or do not want"
+    ]
+  },
+  "mcq-f184486b7b5d4764737ee44c": {
+    "study-target": [
+      "86s",
+      "full",
+      "confirms uncertain cbd stones requires upper endoscopy sedation"
+    ]
+  },
+  "mcq-fc0025120aef5554430c287d": {
+    "study-target": [
+      "86s",
+      "full",
+      "more than 50 of older patients lack fever nausea or vomiting"
+    ]
+  },
+  "mcq-e5bc9c13963cb6aa77faae2f": {
+    "study-target": [
+      "86s",
+      "full",
+      "polyps 1 cm or larger or a congenital pancreatobiliary duct junction defect"
+    ]
+  },
+  "mcq-d52af2e64129eed9fda67855": {
+    "study-target": [
+      "86s",
+      "full",
+      "for cholangitis or biliary obstruction not for routine uncomplicated disease"
+    ]
+  },
+  "mcq-2c468ebb49f79d75b150a1e5": {
+    "study-target": [
+      "86s",
+      "full",
+      "pseudocysts occur in about 10 of cases and are drained"
+    ]
+  },
+  "mcq-bd278cf3dbfc5bd9e04ba74f": {
+    "study-target": [
+      "86s",
+      "full",
+      "liver biopsy is rarely needed in typical cholestatic cases"
+    ]
+  },
+  "mcq-d240a5d4788fbad368f7ca84": {
+    "study-target": [
+      "86s",
+      "full",
+      "yet in older adults without stones or heavy drinking suspect underlying malignancy"
+    ]
+  },
+  "mcq-358f3f7006781ebbd15645d8": {
+    "study-target": [
+      "86s",
+      "full",
+      "low per user risk yet frequent cause from heavy prescribing"
+    ]
+  },
+  "mcq-9c2684a71032f1440e2c3652": {
+    "study-target": [
+      "86s",
+      "full",
+      "budesonide can replace prednisone to reduce systemic toxicity except in cirrhosis"
+    ]
+  },
+  "mcq-c13ea080803d570335fecf9d": {
+    "study-target": [
+      "86s",
+      "full",
+      "especially those with past intravenous or intranasal drug use or blood products received before 1992"
+    ]
+  },
+  "mcq-6e25b4e577a28afb4e4b15c3": {
+    "study-target": [
+      "86s",
+      "full",
+      "remove the gallbladder by laparoscopy early in the same admission"
+    ]
+  },
+  "mcq-108710a411c075b8f3b7c054": {
+    "study-target": [
+      "86s",
+      "full",
+      "ct proven infected necrosis warrants pancreatic penetrating antibiotics like imipenem"
+    ]
+  },
+  "mcq-c817196e778c651e7a31beb2": {
+    "study-target": [
+      "86s",
+      "full",
+      "semiannual every 6 months liver ultrasound plus serum alpha fetoprotein afp"
+    ]
+  },
+  "mcq-bbc3ab7ba98813252e74f1bf": {
+    "study-target": [
+      "86s",
+      "full",
+      "hcv cure in established cirrhosis lowers but does not eliminate hcc risk"
+    ]
+  },
+  "mcq-fb5c75da7fe144119f7eff71": {
+    "study-target": [
+      "33s",
+      "full",
+      "wear sunglasses outdoors remove indoors and wait before walking"
+    ]
+  },
+  "mcq-e3460129cd0ecb53aedeb74f": {
+    "study-target": [
+      "33s",
+      "full",
+      "cloudy media cataract keratoconus floaters worsen glare from glossy floors tables and sunny windows"
+    ]
+  },
+  "mcq-e6f8098d395ff99d1bd7f305": {
+    "study-target": [
+      "33s",
+      "full",
+      "remove busy patterns and mark stair edges and risers with contrasting tape"
+    ]
+  },
+  "mcq-bab3f8613fd50257cd211d2c": {
+    "study-target": [
+      "33s",
+      "full",
+      "print reading depth perception and facial recognition become difficult often causing social withdrawal"
+    ]
+  },
+  "mcq-8dfa707de2e97b3e6d54233d": {
+    "study-target": [
+      "33s",
+      "full",
+      "spectacle mounts free both hands for sustained reading"
+    ]
+  },
+  "mcq-5b13e8a36f37d7675386033a": {
+    "study-target": [
+      "33s",
+      "full",
+      "patients describe sudden bleeding as smoky vision a dropped veil or black and red strings"
+    ]
+  },
+  "mcq-bd49b19d4774e71a74783922": {
+    "study-target": [
+      "33s",
+      "full",
+      "patients risk collisions and a jack in the box startle when passersby appear suddenly"
+    ]
+  },
+  "mcq-99ba2327a9a408faae13d777": {
+    "study-target": [
+      "33s",
+      "full",
+      "short focus for cards or sheet music"
+    ]
+  },
+  "mcq-23473602d9d9c912b573e2cb": {
+    "study-target": [
+      "33s",
+      "full",
+      "for severe hand tremor prefer spectacle mounted devices over handheld aids"
+    ]
+  },
+  "mcq-a77f2ce6d61e523b411e1a86": {
+    "study-target": [
+      "33s",
+      "full",
+      "postchiasmatic injury causes homonymous defects in both hemifields"
+    ]
+  },
+  "mcq-0b52c61d654f02debc281edf": {
+    "study-target": [
+      "33s",
+      "full",
+      "perimetry is essential because patients often remain unaware of missing fields"
+    ]
+  },
+  "mcq-d803cc145b8594deb7c8dde0": {
+    "study-target": [
+      "105s",
+      "full",
+      "no routine anaerobic cover even after suspected aspiration unless abscess or empyema is suspected"
+    ]
+  },
+  "mcq-bbb490eb2074a0141f5a365c": {
+    "study-target": [
+      "H49s",
+      "full",
+      "in patients who are immunocompromised elderly or have mechanical heart valves or recent vascular grafts"
+    ]
+  },
+  "mcq-dc403665e816c76fc7bc6c41": {
+    "study-target": [
+      "74s",
+      "full",
+      "a plaque tears and a clot forms on it"
+    ]
+  },
+  "mcq-8e8f501d8c7bf31f20650dfd": {
+    "study-target": [
+      "H136s",
+      "full",
+      "subacute chronic cases stem from"
+    ]
+  },
+  "mcq-8bd4fe4dc6e88b70b0cf6f59": {
+    "study-target": [
+      "H142s",
+      "full",
+      "dog bites cause most cases worldwide"
+    ]
+  },
+  "mcq-b82eee21df07b55db7c36820": {
+    "study-target": [
+      "78s",
+      "full",
+      "30 to 40 mm hg for an ulcer"
+    ]
+  },
+  "mcq-078864263c1db9af4cdefb21": {
+    "study-target": [
+      "H311s",
+      "full",
+      "intact cough reflexes and off pressors sedatives"
+    ]
+  },
+  "mcq-3c9479c7a0cb9e60b52c92e3": {
+    "study-target": [
+      "79s",
+      "full",
+      "angioedema"
+    ]
+  },
+  "mcq-e625ef24e8194c8bafe3b5fa": {
+    "study-target": [
+      "93s",
+      "full",
+      "sign of leser trélat and pseudo leser trélat"
+    ]
+  },
+  "mcq-8f590ac96994596d2798384f": {
+    "study-target": [
+      "H384s",
+      "full",
+      "toxic epidermal necrolysis can be fatal"
+    ]
+  },
+  "mcq-ab1da6ec4c824476c4b955d5": {
+    "study-target": [
+      "93s",
+      "full",
+      "vasculitis solar purpura from chronic sun damage"
+    ]
+  },
+  "mcq-07336d594a5957206295bc69": {
+    "study-target": [
+      "104s",
+      "full",
+      "metastatic vascular and musculoskeletal seeding"
+    ]
+  },
+  "mcq-117829dd2ba6a05a8c10a8a0": {
+    "study-target": [
+      "104s",
+      "full",
+      "check ritonavir interactions"
+    ]
+  },
+  "mcq-a8d812455a3b0023b85d4869": {
+    "study-target": [
+      "61s",
+      "full",
+      "are common in ashkenazi jews"
+    ]
+  },
+  "mcq-71e0d9e3f1bad84a49a75393": {
+    "study-target": [
+      "61s",
+      "full",
+      "diarrhea and orange urine that does no harm"
+    ]
+  },
+  "mcq-7b70f07311595f68ed7aa9ea": {
+    "study-target": [
+      "31s",
+      "full",
+      "test him when he is awake and attentive"
+    ]
+  },
+  "mcq-5c335f2132c6af1f4c4e5521": {
+    "study-target": [
+      "31s",
+      "full",
+      "amitriptyline causes anticholinergic xerostomia that impairs bolus formation"
+    ]
+  },
+  "mcq-90962a366a2b7bb60142846b": {
+    "study-target": [
+      "31s",
+      "full",
+      "taking pills lying down or with too little water can cause pill esophagitis"
+    ]
+  },
+  "mcq-633cd3eee98ead565d0d0f25": {
+    "study-target": [
+      "31s",
+      "full",
+      "aspiration eliminated most often by honey thick liquids then nectar thick then chin down posture"
+    ]
+  },
+  "mcq-1af78560668dcce3a6adcb18": {
+    "study-target": [
+      "31s",
+      "full",
+      "use cut out cups or straws to prevent backward neck extension"
+    ]
+  },
+  "mcq-109fa96a0d117204c9db7536": {
+    "study-target": [
+      "31s",
+      "full",
+      "free water protocols pair intensive oral care with plain thin water between meals"
+    ]
+  },
+  "mcq-00e8dfdf8adec2ded435f657": {
+    "study-target": [
+      "31s",
+      "full",
+      "screen swallowing on admission before any food drink or oral medicine"
+    ]
+  },
+  "mcq-277116b7402900be3437f4f3": {
+    "study-target": [
+      "31s",
+      "full",
+      "substernal sticking seconds after swallowing"
+    ]
+  },
+  "mcq-b405bff777bf6fa7c48f0506": {
+    "study-target": [
+      "10s",
+      "full",
+      "comparing options and consequences within personal values and explaining a rationale"
+    ]
+  },
+  "mcq-0b812c0afd5b8fbafd89d885": {
+    "study-target": [
+      "14s",
+      "full",
+      "longitudinal home medical visits and on call coverage for frail homebound adults"
+    ]
+  },
+  "mcq-8614eb8a75afb81b95916577": {
+    "study-target": [
+      "18s",
+      "full",
+      "combine patient and caregiver interviews past medical records and community pharmacy"
+    ]
+  },
+  "mcq-0a187a5d060ccb81c0045d39": {
+    "study-target": [
+      "20s",
+      "full",
+      "hospice social workers act as liaisons educators mediators advocates brokers and counselors"
+    ]
+  },
+  "mcq-42a6bbffd62043a7248a99e8": {
+    "study-target": [
+      "23s",
+      "full",
+      "it can wear off before the opioid does so keep watching"
+    ]
+  },
+  "mcq-8a8da145eb1b7323c151d81f": {
+    "study-target": [
+      "25s",
+      "full",
+      "add home case management"
+    ]
+  },
+  "mcq-732f99b5e51e155790d5574d": {
+    "study-target": [
+      "38s",
+      "full",
+      "though selective agents cause less hypotension"
+    ]
+  },
+  "mcq-69e03b307316b91224925641": {
+    "study-target": [
+      "38s",
+      "full",
+      "mobilized leg edema heart failure gabapentin pregabalin"
+    ]
+  },
+  "mcq-ddb202fd1687faf8598be3f6": {
+    "study-target": [
+      "77s",
+      "full",
+      "ibutilide or procainamide into a vein"
+    ]
+  },
+  "mcq-0943384ab421b928d7fb2b1d": {
+    "study-target": [
+      "80s",
+      "full",
+      "low ratio a large rise of fev"
+    ]
+  },
+  "mcq-05c7aa437d98b3f95dab4db0": {
+    "study-target": [
+      "80s",
+      "full",
+      "take the source away"
+    ]
+  },
+  "mcq-28622235db55b8748e16f165": {
+    "study-target": [
+      "80s",
+      "full",
+      "pleural plaques"
+    ]
+  },
+  "mcq-e5ec2f0e8b35495c21df0a05": {
+    "study-target": [
+      "64s",
+      "full",
+      "symptomatic hematomas are usually evacuated via burr holes"
+    ]
+  },
+  "mcq-d158b3d453ec914cde1d144f": {
+    "study-target": [
+      "H30s",
+      "full",
+      "with preserved cardiac activity and artificial respiratory somatic support"
+    ]
+  },
+  "mcq-2fe2599fffb8850de97c2d42": {
+    "study-target": [
+      "H30s",
+      "full",
+      "deep tendon reflexes are spinal cord mediated"
+    ]
+  },
+  "mcq-2784f21c9ce37ffb19273f5d": {
+    "study-target": [
+      "H30s",
+      "full",
+      "frequently misinterpreted as coma"
+    ]
+  },
+  "mcq-a38c34c51c5e040a331dd488": {
+    "study-target": [
+      "H41s",
+      "full",
+      "protect the airway and the nonbleeding lung first"
+    ]
+  },
+  "mcq-91f72ce8dc3f8783fbe035a9": {
+    "study-target": [
+      "H41s",
+      "full",
+      "in a febrile older adult with"
+    ]
+  },
+  "mcq-e4d4cdf5ba8492cf53bbcc39": {
+    "study-target": [
+      "H41s",
+      "full",
+      "june 2026 q110 accepted both bronchoscopy and bronchial artery embolization"
+    ]
+  },
+  "mcq-16698237bb30901d28c0e493": {
+    "study-target": [
+      "H42s",
+      "full",
+      "perfusion of poorly ventilated alveoli"
+    ]
+  },
+  "mcq-f32d9fb1734647649c885c9b": {
+    "study-target": [
+      "H42s",
+      "full",
+      "never associated"
+    ]
+  },
+  "mcq-5e224d34c3d2b7e3865cd3c8": {
+    "study-target": [
+      "H43s",
+      "full",
+      "june 2025 q148 asks which drug is least likely to explain new peripheral edema"
+    ]
+  },
+  "mcq-9a09fc2b9a67a17116383026": {
+    "study-target": [
+      "H49s",
+      "full",
+      "dairy avoidance trial"
+    ]
+  },
+  "mcq-323e92a2126ab3d3f07e4a16": {
+    "study-target": [
+      "H49s",
+      "full",
+      "liquid stool leaking around"
+    ]
+  },
+  "mcq-aaf51ceb70488796bdcb790d": {
+    "study-target": [
+      "H53s",
+      "full",
+      "in hospitalized patients with ascites"
+    ]
+  },
+  "mcq-ad5e40222d6e98cf8f064436": {
+    "study-target": [
+      "H55s",
+      "full",
+      "cleanly separates the two mechanisms"
+    ]
+  },
+  "mcq-ff19c1f7f610de55dfb31dfc": {
+    "study-target": [
+      "H56s",
+      "full",
+      "each 100 mg dl increase in glucose lowers measured sodium by about 1 6 to 2 4 mm"
+    ]
+  },
+  "mcq-354d74ff31d21666ea940f05": {
+    "study-target": [
+      "H56s",
+      "full",
+      "extrarenal loss gastroenteritis diarrhea"
+    ]
+  },
+  "mcq-628243869b61e797288d9b73": {
+    "study-target": [
+      "H57s",
+      "full",
+      "subtract 0 8 mg dl from measured total calcium"
+    ]
+  },
+  "mcq-d633ec797eeffa4731d308c6": {
+    "study-target": [
+      "H57s",
+      "full",
+      "reverses aquaporin 2 mediated dehydration"
+    ]
+  },
+  "mcq-31ec977cb2495b73a5590d00": {
+    "study-target": [
+      "H57s",
+      "full",
+      "constitutive macrophage"
+    ]
+  },
+  "mcq-0ba172a800956db1ad8340e2": {
+    "study-target": [
+      "H58s",
+      "full",
+      "a normal gap with hyperchloremia suggests normal gap metabolic acidosis"
+    ]
+  },
+  "mcq-356a725ed4d5740e9dda54d3": {
+    "study-target": [
+      "H66s",
+      "full",
+      "consider high affinity hemoglobin renal artery stenosis renal cysts and epo producing tumors"
+    ]
+  },
+  "mcq-4ceb1bbc94ee937405d5172a": {
+    "study-target": [
+      "H66s",
+      "full",
+      "testing then help distinguish secondary polycythemia from polycythemia vera"
+    ]
+  },
+  "mcq-169ad641559c80a2d32e67e4": {
+    "study-target": [
+      "H70s",
+      "full",
+      "clear opsonized encapsulated bacteria from blood"
+    ]
+  },
+  "mcq-df3b761306806f04766f9120": {
+    "study-target": [
+      "H79s",
+      "full",
+      "enteric abscesses and bacteremia with"
+    ]
+  },
+  "mcq-29b94bc724f6421fbec55cec": {
+    "study-target": [
+      "H79s",
+      "full",
+      "broad spectrum antipseudomonal monotherapy"
+    ]
+  },
+  "mcq-1dc986e49fd4e512f9a3ad6b": {
+    "study-target": [
+      "H79s",
+      "full",
+      "neutropenic enterocolitis typhlitis"
+    ]
+  },
+  "mcq-b369cd97128201e3adc35ff2": {
+    "study-target": [
+      "H80s",
+      "full",
+      "the thoracic spine accounts for 70 of cases"
+    ]
+  },
+  "mcq-939ad01531aebac54aa5551e": {
+    "study-target": [
+      "H80s",
+      "full",
+      "rapid release from cells can cause fatal ventricular arrhythmias"
+    ]
+  },
+  "mcq-c98a0830e2080f25da25a8b0": {
+    "study-target": [
+      "H80s",
+      "full",
+      "mediastinal nodal metastases cause only a small proportion"
+    ]
+  },
+  "mcq-79201e3cb138819edd15513d": {
+    "study-target": [
+      "H80s",
+      "full",
+      "it worsens with movement coughing sneezing and lying supine"
+    ]
+  },
+  "mcq-dd8a6916acbe8fc57738d783": {
+    "study-target": [
+      "H121s",
+      "full",
+      "rebalanced hemostasis in chronic stable liver disease"
+    ]
+  },
+  "mcq-793367a8fd9c2abcdc069ad6": {
+    "study-target": [
+      "H133s",
+      "full",
+      "definite ie pathologic proof or any of these clinical combinations"
+    ]
+  },
+  "mcq-9bc7ff98319ad08c34d203e7": {
+    "study-target": [
+      "H133s",
+      "full",
+      "from gi polyps colorectal tumors"
+    ]
+  },
+  "mcq-39050283680c77548f117011": {
+    "study-target": [
+      "H133s",
+      "full",
+      "prognosis and prophylaxis"
+    ]
+  },
+  "mcq-869bbb108abf4eef1f067b9f": {
+    "study-target": [
+      "H133s",
+      "full",
+      "antimicrobial therapy and monitoring"
+    ]
+  },
+  "mcq-5d5e6bceb2d9ff0127364f73": {
+    "study-target": [
+      "H136s",
+      "full",
+      "withhold antimicrobial therapy until pathogen identification"
+    ]
+  },
+  "mcq-947bf4251bbb21fa3b518225": {
+    "study-target": [
+      "H142s",
+      "full",
+      "may be false negative in the first 72 h"
+    ]
+  },
+  "mcq-8ba8e74d5c20b2a454883a8e": {
+    "study-target": [
+      "H143s",
+      "full",
+      "to cover hsv encephalitis the leading m"
+    ]
+  },
+  "mcq-9f445759f0fb24592f780558": {
+    "study-target": [
+      "H247s",
+      "full",
+      "when should you suspect tamponade"
+    ]
+  },
+  "mcq-795a696d9c7f471710b9b997": {
+    "study-target": [
+      "H286s",
+      "full",
+      "first 1 to 2 weeks at home"
+    ]
+  },
+  "mcq-7f4e6fbffc0b9d2c1534e39f": {
+    "study-target": [
+      "H286s",
+      "full",
+      "obtain a right sided ecg immediately"
+    ]
+  },
+  "mcq-92fb4b43790e0815a2591e91": {
+    "study-target": [
+      "H286s",
+      "full",
+      "is generally not recommended from age 75"
+    ]
+  },
+  "mcq-1ade57bc957d104c8ae1d092": {
+    "study-target": [
+      "H286s",
+      "full",
+      "a true aneurysm is a scarred"
+    ]
+  },
+  "mcq-c96713ba8e876d7476240659": {
+    "study-target": [
+      "H286s",
+      "full",
+      "aspirin p2y12 beta blocker and acei arb"
+    ]
+  },
+  "mcq-9a0eec1f9659eda83a93a932": {
+    "study-target": [
+      "H311s",
+      "full",
+      "renal creatinine mg dl"
+    ]
+  },
+  "mcq-b0d463488e7bc02505400fdc": {
+    "study-target": [
+      "H317s",
+      "full",
+      "resume cpr immediately for 2 minutes after each shock"
+    ]
+  },
+  "mcq-6106e05466de68c93c2de399": {
+    "study-target": [
+      "H317s",
+      "full",
+      "amiodarone 300 mg repeat 150 mg"
+    ]
+  },
+  "mcq-385de4387a7124400a6ad214": {
+    "study-target": [
+      "H321s",
+      "full",
+      "diagnostic workup sediment renal indices imaging and biopsy"
+    ]
+  },
+  "mcq-1a4e979963aa66178e69cf90": {
+    "study-target": [
+      "H321s",
+      "full",
+      "serum creatinine rises by"
+    ]
+  },
+  "mcq-8ce9b449585f12091a83a5a0": {
+    "study-target": [
+      "H322s",
+      "full",
+      "how secondary hyperparathyroidism begins"
+    ]
+  },
+  "mcq-313c055dd99194f3657961dc": {
+    "study-target": [
+      "H347s",
+      "full",
+      "ana or sma also anti lkm p 2631"
+    ]
+  },
+  "mcq-ef148976c34a2adcb6f4d8f2": {
+    "study-target": [
+      "H355s",
+      "full",
+      "start iv somatostatin or octreotide immediately"
+    ]
+  },
+  "mcq-7b449356dc0715968d32c786": {
+    "study-target": [
+      "H355s",
+      "full",
+      "mrcp is te"
+    ]
+  },
+  "mcq-6532276e55096c3ac357c40b": {
+    "study-target": [
+      "H355s",
+      "full",
+      "mrcp is te"
+    ]
+  },
+  "mcq-81e4d8927f1ecf0631f09377": {
+    "study-target": [
+      "H379s",
+      "full",
+      "asymptomatic stage i hilar lymphadenopat"
     ]
   }
 }
