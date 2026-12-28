@@ -842,7 +842,8 @@ window.HazzardCreateNotebook=reader=>{
     status.hidden=!status.textContent;
     empty.hidden=!!total;
     if(query)window.HazzardDebug?.study?.matches(search,total);
-    if(!total)empty.firstElementChild.textContent=query||(!colours.hidden&&colours.value)?'No matching entries.':
+    const tint=!colours.hidden&&colours.value?' in this colour':'';
+    if(!total)empty.firstElementChild.textContent=query||tint?'No '+(mode==='places'?'saved places':mode)+(query?' match “'+search.value.trim()+'”':'')+tint+'.':
       ({highlights:'Highlight a passage while reading to find it here.',notes:'Notes on highlights and questions appear here.',
         places:'Bookmark a reading spot to find it here.',tables:'Tap the bookmark on a table to save it here.'})[mode];
     notice.hidden=!data.problems.length;notice.textContent=data.problems.join(' ');
