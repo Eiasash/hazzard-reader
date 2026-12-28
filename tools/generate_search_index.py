@@ -60,6 +60,8 @@ def generate():
         HazzardFlashcards.foldRecall(root,id,{});
         if (id === 'laws' || id === 'articles') await HazzardLawCards.decorate(root, '', {});
         smoothPageMarkers(root);
+        // Two lines of one cell have no space between them in the markup. Without one, words stood glued and no search found them.
+        for(const line of root.querySelectorAll('br'))line.before(' ');
          const blocks=searchBlocks(root), ranges=[], kinds={}, tables=new Map();
         let inTest=false, inNumbers=false;
         for(const [i,block] of blocks.entries()){
