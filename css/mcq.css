@@ -285,7 +285,7 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 }
 #mcqViewport .explanation-flag [aria-pressed=true] .ic{fill:currentColor}
 #mcqViewport .explanation-flag [role=alert]{flex-basis:100%;font-size:var(--type-label)}
-#mcqViewport .mcq-explanation .mcq-mixed>p:not(.mistake-trap){margin:0 0 .75em}
+#mcqViewport .mcq-explanation .mcq-mixed>p:not(.mistake-trap,.answer-key-note){margin:0 0 .75em}
 #mcqViewport .mcq-explanation .mistake-trap>p{margin:0}
 #mcqViewport .mcq-explanation .mcq-trap-prefix:not(:has([data-answer-highlight])){display:none}
 #mcqViewport .mcq-explanation .answer-lead:not(.mcq-key-point *){font-weight:700}

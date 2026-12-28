@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1107",
+      "date": "2026-12-28",
+      "changes": [
+        "1405 more explanations are written in the new way: infections, prescribing, back pain, arrhythmias, stroke, endocrine and thyroid disease, normal and impaired cognition, sleep, bones, joints and muscles, kidney, lung and blood diseases, surgery, nutrition and Israeli law.",
+        "Among them are official questions on frailty, depression, falls, behavior in dementia, rehabilitation, pain, constipation, COPD, pneumonia, thyroid, sleep, heart valves, kidney and prescribing.",
+        "On Hebrew questions the key note no longer sticks to the Exam trap."
+      ]
+    },
+    {
       "version": "v1106",
       "date": "2026-12-28",
       "changes": [

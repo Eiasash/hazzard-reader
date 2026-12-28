@@ -169,6 +169,8 @@ During a heart operation the surgeon can treat the AF too (Cox maze).
 
 **First take away the cause:** a drug, ischemia, a disturbed potassium. If he cannot live without the drug, he gets the pacemaker.
 
+Before you order it, lay the symptom beside the ECG strip: a slow pulse or a pause that comes **only in sleep**, with a normal rhythm during the dizziness, does not explain it.
+
 **Sinus node disease** is the most common reason for a pacemaker in old age. The node scars with age. Outside causes are ischemia, infiltrative and connective tissue disease, heart surgery, hormone and muscle disease. The ECG shows a pulse below 60, pauses, or P waves that drop out (sinoatrial exit block). He is dizzy, tired on effort or faints.
 
 **What the ECG shows**

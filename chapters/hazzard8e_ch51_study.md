@@ -145,7 +145,7 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 | The drug | Dose, effect, trap |
 |---|---|
-| **Alendronate** | 70 mg by mouth once a week. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
+| **Alendronate** | 70 mg by mouth once a week. She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
 | **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. |
 | **Zoledronic acid** | 5 mg into a vein once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
 | **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
