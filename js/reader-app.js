@@ -2886,7 +2886,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       }
       $('#findToggle').setAttribute('aria-label','Find questions');
     }else{
-      $('#findToggle').setAttribute('aria-label','Find on this page');
+      if(!medicines)$('#findToggle').setAttribute('aria-label','Find on this page');
       if(!state?.hazzardTabReturn){
           await readingTools.landAtRoute(url,state,back||(revisionFocus&&activeSnap?.summaryMode==='quick'),activeSnap,reload);
       }
