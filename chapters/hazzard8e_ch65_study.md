@@ -204,6 +204,8 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 
 Measure the level 12 hours after a dose: 1 week after the start and after each change, then weekly until it is stable. In older people go on every 3 months. Check weight, kidneys, thyroid and calcium before the start and at least every 6 months.
 
+**Psychotic depression:** an antidepressant together with an antipsychotic, such as olanzapine or quetiapine. The antipsychotic goes on for some months after remission, if he tolerates it<span class="study-source-link"> (NICE, 2022)</span>.
+
 **Response:** the score has fallen by at least 50%. **Remission:** a PHQ-9 of 4 or less<span class="study-source-link"> (CANMAT, 2024)</span>. Still treat what is left, such as poor sleep.
 
 Start low, go slow: fewer side effects, more personal attention, better adherence. If a small dose works, keep it.

@@ -167,7 +167,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **The blood pressure** stays high on 4 drugs.
 - **The potassium** stays abnormal.
 - **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
-- **The albumin** stays above 300 mg/g, by the book. Now: above 700 mg/g, or from 300 with blood in the urine.
+- **The albumin** stays high: above 700 mg/g, or from 300 mg/g with blood in the urine. The book names no number.
 
 **Complications:** hypertension, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
 

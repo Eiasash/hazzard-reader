@@ -30,6 +30,7 @@ In normal grief, self-worth is often preserved, and a longing to be reunited wit
 
 - **Normal grief vs MDE:** normal bereavement preserves self-worth and focuses on longing to reunite; pervasive worthlessness, hopelessness, anhedonia, or active suicidal ideation point to **major depression**.
 - **Prolonged grief disorder (PGD) threshold:** intense, disabling grief persisting **≥12 months** in adults (6 months in children/adolescents), distinct from yet often comorbid with MDD. Exam: persistent grief lasts 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. International criteria require ≥6 months<span class="study-source-link"> (ICD-11)</span>.
+- **Treatment of prolonged grief:** a psychotherapy made for grief, complicated grief treatment, 16 weeks. It worked better than interpersonal psychotherapy. In two studies antidepressants lessened the depression but not the grief<span class="study-source-link"> (Shear, 2013)</span>.
 
 ### Caregiving, loneliness, and pandemic resilience
 
@@ -44,7 +45,7 @@ Loneliness rises in the late 80s compared with ages 60 to 80. Across nine longit
 
 During the coronavirus disease 2019 (COVID-19) pandemic, older adults faced greater physical morbidity, mortality, and isolation. Yet preliminary evidence showed **greater mental health resilience** and fewer negative mental health outcomes than younger age groups.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a>; APA, prolonged grief disorder patient page (DSM-5-TR criteria), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a>; APA, prolonged grief disorder patient page (DSM-5-TR criteria), 2026; Shear et al., Curr Psychiatry Rep, 2013</p>
 
 ## Evaluation tools and recognizing delirium
 

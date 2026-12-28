@@ -65,6 +65,8 @@ When a patient has taken aspirin, valsartan, mirabegron and escitalopram for yea
 
 After a fall avoid opioids too, **except for severe acute pain**, such as a fresh fracture: then the lowest dose that works, for a short time.
 
+**Nerve pain after falls:** when it sits in one place, capsaicin cream avoids tablets that make him drowsy. Below a creatinine clearance of 30 mL/min avoid duloxetine.
+
 After a fall at night, think of urinary urgency and frequency, neuropathy and poor lighting. A fall shortly after standing up suggests orthostatic hypotension<span class="study-source-link"> (Ham's 8e, p. 270)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=43#p634">Hazzard pp. 634–636</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Harrison 22e, p. 180; Kahlaee et al., antihypertensives and falls, 2018; Ham's 8e, p. 270</p>
@@ -210,6 +212,7 @@ Choose the exercise by the movement that fails:
 - **Turning or reaching:** balance exercises in standing, which can be built into daily tasks at home.
 - **Stepping quickly:** training of rapid steps.
 - **Shifting weight:** tai chi, a group exercise of controlled leaning and weight shifts.
+- **Changing pace and direction**, as in a crowd: walking through obstacles under supervision.
 - **Rising from a chair:** chair rises, knee squats and ankle weights, in a home program three times a week.
 
 Walking alone, or strength training without balance exercises, is of uncertain value against falls<span class="study-source-link"> (Cochrane review, 2019)</span>.
@@ -238,6 +241,8 @@ For insomnia, avoid benzodiazepines, z-drugs, or other psychotropics, unless the
 For insomnia, consider treatment without drugs. A patient who cannot fall asleep within about 20 minutes gets out of bed and returns only when able to sleep.
 
 Do not stop a benzodiazepine abruptly in a patient who is likely to be dependent. After a past withdrawal seizure, consider a taper in hospital. A patient who cannot tolerate further cuts can stay on the lower dose<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
+
+**If withdrawal comes during the change to a longer-acting drug**, go back to the first drug and taper that one.
 
 ### Vitamin D and fear of falling
 
