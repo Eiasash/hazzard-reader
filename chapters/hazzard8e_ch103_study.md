@@ -186,7 +186,7 @@ The book's table gives fluoxetine 20 to 80 mg and citalopram 20 to 40 mg a day. 
 
 <span data-practice-ids="mcq-9473f585c05227b480d76ac8" data-reader-metadata="exam"></span>
 
-Tramadol is the only painkiller with trial evidence in fibromyalgia, but Harrison generally discourages it because of its opioid adverse effects.
+Tramadol is the only analgesic with trial evidence in fibromyalgia, but Harrison generally discourages it because of its opioid adverse effects.
 
 It also blocks the reuptake of serotonin. Together with an SSRI or another antidepressant it can cause **serotonin syndrome**: agitation, nausea and, most telling, **clonus**. Stop tramadol at once if you suspect it<span class="study-source-link"> (FDA tramadol label, 2025; Chiew and Isbister, 2025)</span>.
 

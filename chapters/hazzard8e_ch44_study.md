@@ -387,7 +387,7 @@ A patient with minimal symptoms may decline. A **sleepy driver** must be urged t
 | Events go on, mask seals | A titration study can find the right pressure. |
 | No events, still sleepy | Look for poor CPAP use, short sleep, sedating drugs and other sleep disorders. Then modafinil and armodafinil treat residual sleepiness on CPAP. |
 
-### He cannot bear it
+### He cannot tolerate it
 
 **Exam:** a specialist to adjust CPAP and an ENT opinion on surgery were **both credited**, not zopiclone or clonazepam, in severe apnea with CPAP stopped after a week (Basic, 2024).
 
@@ -401,7 +401,7 @@ If he cannot tolerate CPAP, modest treatments together may be enough.
 | --- | --- |
 | Mild to moderate, own teeth | **Mandibular advancement device**<br>It removes fewer events but is worn more regularly, so results are probably equal.<br>Jaw joint pain and bite changes occur. |
 | Without teeth | **Tongue-retaining device**<br>Less studied, probably weaker. |
-| Mild, or cannot bear anything else | **Nasal valves (EPAP)**<br>They make breathing out harder, and this holds the airway open. Less well tested. |
+| Mild, or cannot tolerate anything else | **Nasal valves (EPAP)**<br>They make breathing out harder, and this holds the airway open. Less well tested. |
 | Worse on his back | **Side sleeping**<br>A vibrating device can prompt the patient to turn onto the side. |
 | Asking for surgery | **Palate surgery (UPPP) or jaw advancement**<br>Surgery is less effective than CPAP. Jaw advancement works best, but many decline it. UPPP results vary. |
 | Overweight | **Weight loss**<br>It is the best prevention. |
@@ -481,7 +481,7 @@ Poor sleep is linked with cognitive decline, nursing home placement and death. I
 | Poor sleep with dementia in a home | First: more bright light by day.<br>Nighttime melatonin and acupressure also look promising.<br>Now: no evidence was found that melatonin works for sleep in dementia. | <span class="study-source-link"><a href="?chapter=44#p663">p. 663</a>; Lancet Commission, 2024</span> · <span class="exam-chip">2026</span> |
 | First drugs for restless legs | Alpha-2-delta ligands such as gabapentin are favored.<br>Magnesium is not a treatment for restless legs. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a>; DGN, 2024</span> · <span class="exam-chip">2024</span> |
 | Long-term hypnotic with falls | Taper gradually and add cognitive behavioral therapy for insomnia (CBT-I). Never stop at once. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>, <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; ASAM, 2025</span> · <span class="exam-chip">2020</span> |
-| Iron in restless legs syndrome (RLS) | Exam: a ferritin below 75 mcg/L, usually by mouth.<br>Now: also a transferrin saturation below 20%. Ferritin 75 to 100: by vein only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
+| Iron in restless legs syndrome (RLS) | Exam: a ferritin below 75 mcg/L, usually by mouth.<br>Now: also a transferrin saturation below 20%. Ferritin 75 to 100: IV only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
 | What hypnotics gain | Z-drugs only slightly shorten the time to fall asleep.<br>Benzodiazepines: about 10 minutes sooner, and 30 to 60 minutes more sleep. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>; Beers, 2023</span> · <span class="exam-chip">2020</span> |
 | Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
 | Blood pressure drug that disturbs sleep | Exam: with insomnia on enalapril, bisoprolol, valsartan and doxazosin, review bisoprolol, the beta-blocker, first. | <span class="study-source-link"><a href="?chapter=44#p658">p. 658</a></span> · <span class="exam-chip">2022</span> |

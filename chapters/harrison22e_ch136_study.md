@@ -69,7 +69,7 @@ Acute hematogenous long-bone infection needs **4–6 weeks** of antibiotics (no 
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Purulent drainage soon after hip replacement warrants joint aspiration and surgical assessment even without fever. Antibiotics alone generally suppress infection. In June 2022 Q106, two years had elapsed since surgery. A <strong>three-phase bone scan</strong> is sensitive but poorly specific, especially during the first postoperative year. Metal artifact limits computed tomography. Obtain deep specimens for microbiology. The chapter recommends no routine prophylaxis for dental work (pp. 1066–1067).</p></div>
 
-**Staphylococcus aureus in the blood of a patient with a prosthetic joint, heart valves clear:** 4 to 6 weeks into the vein<span class="study-source-link"> (p. 1202)</span>.
+**Staphylococcus aureus in the blood of a patient with a prosthetic joint, heart valves clear:** 4 to 6 weeks IV<span class="study-source-link"> (p. 1202)</span>.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 136, pp. 1064–1068; Ch. 135, p. 1060 (PJI joint aspiration); Table 136-2; Figs. 136-2–136-4.</p>
 

@@ -198,8 +198,8 @@ Ask whether potassium shifted into cells or was lost through the kidneys or gut.
 **How should you replace potassium?**
 
 - **Estimate the deficit only after excluding redistribution.** A deficit of 100 mmol lowers serum potassium by about 0.27 mM. A fall of about 2 mM suggests a loss of 400 to 800 mmol. Replace gradually over 24 to 48 hours with frequent measurements.
-- **Oral KCl** is first choice. Consider potassium phosphate with hypophosphatemia, or potassium bicarbonate or citrate with metabolic acidosis. Correct magnesium deficiency. Phosphate below 1 mg/dL (0.32 mmol/L) is replaced into a vein.
-- **Which phosphate into the vein:** potassium phosphate as a rule; sodium phosphate when potassium is above 4 mmol/L or the kidneys are impaired<span class="study-source-link"> (Merck Manual)</span>.
+- **Oral KCl** is first choice. Consider potassium phosphate with hypophosphatemia, or potassium bicarbonate or citrate with metabolic acidosis. Correct magnesium deficiency. Phosphate below 1 mg/dL (0.32 mmol/L) is replaced IV.
+- **Which phosphate IV:** potassium phosphate as a rule; sodium phosphate when potassium is above 4 mmol/L or the kidneys are impaired<span class="study-source-link"> (Merck Manual)</span>.
 - **IV KCl** is for patients unable to take it enterally or with severe hypokalemia or complications such as paralysis or arrhythmia. **Use saline, never dextrose.**
 - **Peripheral line:** usually 20 to 40 mmol/L. More concentrated solutions can cause phlebitis.
 - **Severe hypokalemia below 2.5 mmol/L:** in intensive care Harrison describes 10 to 20 mmol/h through a central line with continuous cardiac monitoring. Limit the amount in each bag, for example 20 mmol in 100 mL of saline.

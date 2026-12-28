@@ -49,7 +49,7 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 
 **Israeli law asks for more than the studies.** The studies say that a tube does not help him. The law says that a dying patient who cannot eat enough by mouth still gets food and fluids. It orders no tube for everybody: the doctor weighs whether it harms him.
 
-**Exam, Israeli law:** he is a dying patient because of dementia and eats little. He is still **fed by mouth**, slowly and in small amounts, and gets fluids into a vein when they are needed.
+**Exam, Israeli law:** he is a dying patient because of dementia and eats little. He is still **fed by mouth**, slowly and in small amounts, and gets IV fluids when they are needed.
 
 **Food and fluids in the law, when he can no longer decide**
 
@@ -219,7 +219,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 | **COPD, at rest 88% or less.** 89% or less with heart failure, cor pulmonale, pulmonary hypertension or a hematocrit above 55% | **Long-term oxygen, at least 16 hours a day:** a better and longer life |
 | **Some patients with COPD** | Noninvasive ventilation (BiPAP) can also give a better and longer life. |
 | **Breathless with normal oxygen** | A fan, or air through the nose |
-| **Advanced cancer and failing lungs** | Try noninvasive ventilation. It saves morphine, but some cannot bear the mask. |
+| **Advanced cancer and failing lungs** | Try noninvasive ventilation. It saves morphine, but some cannot tolerate the mask. |
 
 For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo. No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus).
 

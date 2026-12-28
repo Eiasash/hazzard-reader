@@ -434,7 +434,7 @@ Figure 98-5 (p. 1555): what to do after each fine-needle aspiration result of a 
 | --- | --- | --- |
 | **Hypothyroidism prevalence (older adults)** | Overt **1%–2%**; subclinical **~10%** at age ≥65 | Overt **0.2%–5.7%**; subclinical **1.5%–12.5%**; combined hypothyroidism (including subclinical) approaches **24%** at age ≥65 (3× higher in women) |
 | **Levothyroxine, first dose** | **25–50 μg/day** in older people | **12.5–25 μg/day**; an older person rarely needs more than **75–125 μg/day** |
-| **Levothyroxine by vein** | **75%** of the oral dose | **60%–80%** of the oral dose, when he cannot take it by mouth for more than **5 days** after an operation |
+| **IV levothyroxine** | **75%** of the oral dose | **60%–80%** of the oral dose, when he cannot take it by mouth for more than **5 days** after an operation |
 | **Subclinical hyperthyroidism thresholds** | Recommends treating older adults to euthyroidism | Treat all adults with **TSH <0.1**; strongly consider treatment at age **>65** even with mildly low TSH (**0.1** to lower reference limit) given cardiovascular and overall mortality risks |
 
 - **Lipids and mental illness:** Check **lipid levels** (such as LDL cholesterol) in all patients with thyroid hypofunction, and evaluate thyroid function in all patients with **elevated cholesterol** or **late-life mental illness** (especially depression).

@@ -1831,7 +1831,7 @@
     "study-target": [
       "106s",
       "full",
-      "with fever and vomiting start ceftriaxone into a vein"
+      "with fever and vomiting start iv ceftriaxone"
     ]
   },
   "mcq-615da4372f3d7cd89c632fe0": {
@@ -7662,7 +7662,7 @@
     "study-target": [
       "108s",
       "full",
-      "a single dose of peramivir into a vein"
+      "a single dose of peramivir iv"
     ]
   },
   "mcq-21029fed127325963180bbf5": {
@@ -10179,7 +10179,11 @@
     ]
   },
   "mcq-24d08a998044c9ecb0098846": {
-    "study-target": null
+    "study-target": [
+      "H56s",
+      "full",
+      "which phosphate iv"
+    ]
   },
   "mcq-2ae1b9033df5e71f7b00fb24": {
     "study-target": [
@@ -10315,7 +10319,11 @@
     ]
   },
   "mcq-589528e5d50b149f7f22724a": {
-    "study-target": null
+    "study-target": [
+      "H66s",
+      "full",
+      "high hematocrit after a kidney transplant"
+    ]
   },
   "mcq-5bf25fd120bd0d16d52f30ee": {
     "study-target": [
@@ -10388,7 +10396,11 @@
     ]
   },
   "mcq-79b539072570459474887db8": {
-    "study-target": null
+    "study-target": [
+      "H384s",
+      "full",
+      "tapered gradually with resolution"
+    ]
   },
   "mcq-7cd47618bcbf8e6c29387839": {
     "study-target": [
@@ -10426,7 +10438,11 @@
     ]
   },
   "mcq-8859c80a825fd296109f344d": {
-    "study-target": null
+    "study-target": [
+      "H56s",
+      "full",
+      "low sodium in heart failure"
+    ]
   },
   "mcq-886d5fc426e3ee2ff26b15c4": {
     "study-target": [
@@ -10443,7 +10459,11 @@
     ]
   },
   "mcq-8b706f195283426b4fcaf967": {
-    "study-target": null
+    "study-target": [
+      "99s",
+      "full",
+      "new joint pain on a dpp 4 inhibitor such as"
+    ]
   },
   "mcq-8d0120577d89160bd8f97ca1": {
     "study-target": [
@@ -10523,7 +10543,11 @@
     ]
   },
   "mcq-b170c7c985a2833835e9fa7c": {
-    "study-target": null
+    "study-target": [
+      "H136s",
+      "full",
+      "coagulase negative staphylococci in a native spine"
+    ]
   },
   "mcq-b224f713b46ae9b13684b76b": {
     "study-target": [
@@ -10617,7 +10641,11 @@
     ]
   },
   "mcq-d094f298122adae303f1d759": {
-    "study-target": null
+    "study-target": [
+      "H67s",
+      "full",
+      "chronic neutropenia in an infection"
+    ]
   },
   "mcq-d2821e597d6e6d078b9980fb": {
     "study-target": [
@@ -14235,7 +14263,7 @@
     "study-target": [
       "77s",
       "full",
-      "vagal maneuver then adenosine then a beta blocker"
+      "vagal maneuver then adenosine then an iv beta blocker"
     ]
   },
   "mcq-4bb5f890cf3c57ccf346b0d8": {
@@ -14998,7 +15026,7 @@
     "study-target": [
       "77s",
       "full",
-      "magnesium 1 to 2 g into a vein"
+      "magnesium 1 to 2 g iv"
     ]
   },
   "mcq-f6207d68539193ecb96cea35": {
@@ -15516,7 +15544,7 @@
     "study-target": [
       "77s",
       "full",
-      "ibutilide or procainamide into a vein"
+      "ibutilide or procainamide iv"
     ]
   },
   "mcq-c914a5992a307ac5275ded42": {
@@ -15999,7 +16027,7 @@
     "study-target": [
       "106s",
       "full",
-      "with fever and vomiting start ceftriaxone into a vein"
+      "with fever and vomiting start iv ceftriaxone"
     ]
   },
   "pq-27435f4df8cb1043": {
@@ -16090,7 +16118,7 @@
     "study-target": [
       "51s",
       "full",
-      "5 mg into a vein once a year"
+      "5 mg iv once a year"
     ]
   },
   "pq-31d932fb17fbb5e1": {
@@ -18885,14 +18913,16 @@
     "study-target": [
       "105s",
       "full",
-      "below 35 predictedcopd with more than 4 antibiotic courses"
+      "below 35 predicted",
+      "pseudomonas aeruginosa"
     ]
   },
   "mcq-0bb518af51e4c54d65f5c097": {
     "study-target": [
       "105s",
       "full",
-      "diabetescopdcancerheart liver or kidney diseaseremoved spleen"
+      "diabetes",
+      "chronic diseases"
     ]
   },
   "mcq-ffcc81375b777601f194e52e": {
@@ -24931,7 +24961,11 @@
     ]
   },
   "mcq-06a6caa25a2e0ad69c95299b": {
-    "study-target": null
+    "study-target": [
+      "47s",
+      "full",
+      "avoid an antimuscarinic beside potassium tablets"
+    ]
   },
   "mcq-0798a3cfc1e1166c2c6e7d8a": {
     "study-target": [
@@ -26716,7 +26750,7 @@
     "study-target": [
       "65s",
       "full",
-      "if he cannot bear it change to another"
+      "if he cannot tolerate it change to another"
     ]
   },
   "mcq-91774f31cea353009ae41738": {
@@ -26784,7 +26818,7 @@
     "study-target": [
       "101s",
       "full",
-      "negative 0up to and including 3 times the",
+      "up to and including 3 times the limit",
       "rf or anti"
     ]
   },
@@ -27192,7 +27226,7 @@
     "study-target": [
       "65s",
       "full",
-      "if he cannot bear it change to another"
+      "if he cannot tolerate it change to another"
     ]
   },
   "mcq-b695ec0358bd4b7d6e3ff301": {
@@ -27495,7 +27529,7 @@
     "study-target": [
       "44s",
       "full",
-      "sleep apnea that mimics dreamsa sleep study shows",
+      "a sleep study shows that rem sleep keeps its normal paralysis",
       "he snores or"
     ]
   },
@@ -27936,7 +27970,7 @@
     "study-target": [
       "42s",
       "full",
-      "one point each no grip test fatiguecannot climb",
+      "cannot climb one flight of stairs",
       "only a telephone"
     ]
   },
@@ -28063,7 +28097,7 @@
     "study-target": [
       "105s",
       "full",
-      "in advanced dementia with a limited prognosis antibiotics"
+      "in advanced dementia with a limited prognosis iv antibiotics"
     ]
   },
   "mcq-fd72a920f8d1af02df86fb17": {
@@ -30622,7 +30656,7 @@
     "study-target": [
       "106s",
       "full",
-      "with fever and vomiting start ceftriaxone into a vein"
+      "with fever and vomiting start iv ceftriaxone"
     ]
   },
   "mcq-b7b4437f160aeffe8eae6e91": {
@@ -31210,7 +31244,7 @@
     "study-target": [
       "51s",
       "full",
-      "5 mg into a vein once a year"
+      "5 mg iv once a year"
     ]
   },
   "mcq-3e16fb157e5db87fdbcbab61": {
@@ -32141,7 +32175,7 @@
     "study-target": [
       "104s",
       "full",
-      "antibiotics by vein are safe and effective"
+      "iv antibiotics are safe and effective"
     ]
   },
   "mcq-598f144670415c055b49afc1": {
@@ -34276,7 +34310,7 @@
     "study-target": [
       "39s",
       "full",
-      "aldosterone tends to be loweratrial natriuretic peptide higher"
+      "atrial natriuretic peptide higher"
     ]
   },
   "mcq-6dc37103e822b4d01d47ff3d": {
@@ -37027,14 +37061,14 @@
     "study-target": [
       "77s",
       "full",
-      "ibutilide or procainamide into a vein"
+      "ibutilide or procainamide iv"
     ]
   },
   "mcq-0943384ab421b928d7fb2b1d": {
     "study-target": [
       "80s",
       "full",
-      "low ratio a large rise of fev"
+      "low ratio a large rise of fev1 after the bronchodilator"
     ]
   },
   "mcq-05c7aa437d98b3f95dab4db0": {
@@ -37314,7 +37348,7 @@
     "study-target": [
       "H143s",
       "full",
-      "to cover hsv encephalitis the leading m"
+      "to cover hsv encephalitis the leading mimic"
     ]
   },
   "mcq-9f445759f0fb24592f780558": {
@@ -37419,21 +37453,21 @@
     "study-target": [
       "H355s",
       "full",
-      "mrcp is te"
+      "mrcp is test of choice"
     ]
   },
   "mcq-6532276e55096c3ac357c40b": {
     "study-target": [
       "H355s",
       "full",
-      "mrcp is te"
+      "mrcp is test of choice"
     ]
   },
   "mcq-81e4d8927f1ecf0631f09377": {
     "study-target": [
       "H379s",
       "full",
-      "asymptomatic stage i hilar lymphadenopat"
+      "asymptomatic stage i hilar lymphadenopathy"
     ]
   },
   "mcq-eb773079508b1fb91f0f1855": {
@@ -39078,7 +39112,8 @@
     "study-target": [
       "61s",
       "full",
-      "dopamine transporter scan reduced uptake normal"
+      "reduced uptake",
+      "dopamine transporter scan"
     ]
   },
   "mcq-786946bb4f99fad83d6d571c": {
@@ -39169,7 +39204,8 @@
     "study-target": [
       "51s",
       "full",
-      "primary hyperparathyroidism ionized calcium and pth"
+      "ionized calcium and pth",
+      "primary hyperparathyroidism"
     ]
   },
   "mcq-d82e28869794045b5f18c177": {
@@ -39253,7 +39289,7 @@
     "study-target": [
       "60s",
       "full",
-      "mild behavioral impairment new symptoms late in life"
+      "new symptoms late in life that last over 6 months"
     ]
   },
   "mcq-a8ad5c44b61ae88b222a573a": {
@@ -39428,7 +39464,8 @@
     "study-target": [
       "99s",
       "full",
-      "most older adults below 140 90 mm hg"
+      "below 130 80 mm hg",
+      "most older adults"
     ]
   },
   "mcq-c3f17e9e8c26e31e8968fce2": {
@@ -39771,7 +39808,7 @@
     "study-target": [
       "100s",
       "full",
-      "absence of rf or anti ccp 2"
+      "absence of rf or anti ccp"
     ]
   },
   "mcq-3392b5749ad68fa33976edee": {
@@ -39863,6 +39900,181 @@
       "91s",
       "full",
       "causes periostitis and clubbing"
+    ]
+  },
+  "mcq-fd42d172bdbbbb55b8141a92": {
+    "study-target": [
+      "36s",
+      "full",
+      "first episode of genital herpes"
+    ]
+  },
+  "mcq-cfd8331377daeb6bc6c8a624": {
+    "study-target": [
+      "23s",
+      "full",
+      "how much naloxone"
+    ]
+  },
+  "mcq-a0f55cfbfc37629308eebbb8": {
+    "study-target": [
+      "49s",
+      "full",
+      "older adults recover more slowly than young ones"
+    ]
+  },
+  "mcq-a976083c8b94dbf439bef55f": {
+    "study-target": [
+      "23s",
+      "full",
+      "pain on a stable daily dose of buprenorphine"
+    ]
+  },
+  "mcq-81b883a0402de08b40180cef": {
+    "study-target": [
+      "H311s",
+      "full",
+      "ards by pao₂ fio₂"
+    ]
+  },
+  "mcq-c8dc930798804242f62f28ae": {
+    "study-target": [
+      "101s",
+      "full",
+      "clubbing with new bone on the hands and feet"
+    ]
+  },
+  "mcq-678e52de5c7807e4af904ba0": {
+    "study-target": [
+      "91s",
+      "full",
+      "a mass in the anterior mediastinum"
+    ]
+  },
+  "mcq-0769ed1fd2165816ed464427": {
+    "study-target": [
+      "97s",
+      "full",
+      "a woman whose hair thins and whose voice becomes"
+    ]
+  },
+  "mcq-3210a7de6f5b2be90512418e": {
+    "study-target": [
+      "101s",
+      "full",
+      "rings that wander over the trunk like the grain"
+    ]
+  },
+  "mcq-e285a2a30f163b001f076214": {
+    "study-target": [
+      "93s",
+      "full",
+      "an ulcer in stasis dermatitis"
+    ]
+  },
+  "mcq-7ba2a5b5cfd978a8b3a8ffed": {
+    "study-target": [
+      "39s",
+      "full",
+      "when to stop resuscitation in the cold"
+    ]
+  },
+  "mcq-5627762dc44ac0e30e2e43d9": {
+    "study-target": [
+      "97s",
+      "full",
+      "pustules on the trunk"
+    ]
+  },
+  "mcq-43b7fdc01482991f860afcd1": {
+    "study-target": [
+      "H127s",
+      "full",
+      "fever for weeks"
+    ]
+  },
+  "mcq-25768c7be261bc3313b87cb1": {
+    "study-target": [
+      "59s",
+      "full",
+      "the rpr falls or becomes negative after treatment"
+    ]
+  },
+  "mcq-e7e91733dbd52b70653b1b6e": {
+    "study-target": [
+      "H127s",
+      "full",
+      "candida in the blood often settles in the retina"
+    ]
+  },
+  "mcq-9f6620f43d75d85dc5d6b02b": {
+    "study-target": [
+      "85s",
+      "full",
+      "hoarse for more than 2 to 4 weeks"
+    ]
+  },
+  "mcq-2c536d03d71e6aa5c02fd00c": {
+    "study-target": [
+      "89s",
+      "full",
+      "adenocarcinoma in an axillary node"
+    ]
+  },
+  "mcq-9b3e39ba4c58c45d783b5035": {
+    "study-target": [
+      "H79s",
+      "full",
+      "fever comes back when the neutrophils return"
+    ]
+  },
+  "mcq-f6d3918fcb7151179e3f7d23": {
+    "study-target": [
+      "106s",
+      "full",
+      "proteus with an alkaline urine"
+    ]
+  },
+  "mcq-c14ab96cb93ac24055b4cdc7": {
+    "study-target": [
+      "92s",
+      "full",
+      "when is a biopsy needed in cirrhosis"
+    ]
+  },
+  "mcq-9afcf0154e122faf1a6f7b4d": {
+    "study-target": [
+      "92s",
+      "full",
+      "rectal cancer gone after chemotherapy and radiation finger"
+    ]
+  },
+  "mcq-2d84d29a0d46e582c972a77a": {
+    "study-target": [
+      "93s",
+      "full",
+      "nodules that climb from the finger up the arm"
+    ]
+  },
+  "mcq-fe149fc5ec253958c3f1c6f3": {
+    "study-target": [
+      "76s",
+      "full",
+      "pulmonary hypertension from the left heart"
+    ]
+  },
+  "mcq-47198451ad3ba9e3176c882d": {
+    "study-target": [
+      "76s",
+      "full",
+      "pulmonary hypertension from the left heart"
+    ]
+  },
+  "mcq-e53295dd83a4afc3ab0f4d7a": {
+    "study-target": [
+      "106s",
+      "full",
+      "still febrile after 4 or 5 days of treatment"
     ]
   }
 }

@@ -256,12 +256,12 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 | The rhythm | What to do |
 |---|---|
-| **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then a beta-blocker or diltiazem into a vein. In old age it is mostly AV nodal reentry.<br>Atrial tachycardia and a circuit through an extra pathway come next. |
+| **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then an IV beta-blocker or IV diltiazem. In old age it is mostly AV nodal reentry.<br>Atrial tachycardia and a circuit through an extra pathway come next. |
 | **SVT, unstable, or adenosine fails** | Cardiovert at once. |
-| **With pre-excitation (delta wave)** | Ibutilide or procainamide into a vein. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone. |
+| **With pre-excitation (delta wave)** | Ibutilide or procainamide IV. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone. |
 | **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart.<br>Major complications of the ablation: below 2% to 3%. |
 | **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
-| **Torsades de pointes** | Magnesium 1 to 2 g into a vein. Stop the drug that prolongs the QT, and put the potassium right. |
+| **Torsades de pointes** | Magnesium 1 to 2 g IV. Stop the drug that prolongs the QT, and put the potassium right. |
 | **Extra beats, short runs without symptoms** | Look for coronary disease and a weak ventricle. In a healthy heart they are harmless. |
 | **Multifocal atrial tachycardia** | Irregular like AF, but with P waves of **at least three shapes** and a flat line between them. Treat the underlying disease and correct what is disturbed in the blood<span class="study-source-link"> (Harrison p. 1946)</span>. |
 

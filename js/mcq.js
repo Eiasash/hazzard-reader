@@ -1150,8 +1150,20 @@ window.HazzardMCQ = (() => {
   function grade(q,selected,at,previous){
     const value={selected,checked:true,at};
     if(q.wording!=null)value.wording=q.wording;
-    if(previous?.legacyFirst&&!HazzardChanged.rewritten(q,previous))value.legacyFirst=previous.legacyFirst;
+    if(previous&&!HazzardChanged.rewritten(q,previous)){
+      const first=previous.legacyFirst||firstBeforeLog(q,previous);
+      if(first)value.legacyFirst=first;
+    }
     return value;
+  }
+  // The first grade from before the attempt log stays when the question is answered again.
+  function firstBeforeLog(q,previous){
+    const prior=HazzardChanged.priorAnswer(q,previous);
+    if(!prior?.checked)return null;
+    const id=currentId(q.id),entries=rawValue(LOG_KEY,validLog,emptyLog).items[id]||[];
+    if(entries.some(e=>e[4]==='answer'))return null;
+    const credit=legacyCredit(q,prior,HazzardReview.read().items[id],entries);
+    return credit==='u'?null:credit;
   }
   function legacyCredit(q,a,r,entries,changed){
     if(a.legacyFirst)return a.legacyFirst;

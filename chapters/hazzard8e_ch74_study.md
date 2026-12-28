@@ -124,7 +124,7 @@ In a later trial in older adults with NSTEMI, a third of them frail, invasive ca
 | **Clopidogrel** | 300 to 600 mg, then 75 mg a day | Bleeds less than ticagrelor. With fibrinolysis above age 75 start with 75 mg. |
 | **Ticagrelor** | 180 mg, then 90 mg twice a day | Seems safe from 75. **Never after a bleed in the brain.** |
 | **Prasugrel** | 60 mg, then 10 mg a day. Below 60 kg 5 mg. | **Not from 75, and never after a stroke or TIA.** If it must be from 75, 5 mg. |
-| **Enoxaparin** | 1 mg/kg every 12 hours | **Clearance below 30 mL/min: once a day.** Below 15: none.<br>At PCI, when the last dose was more than 8 hours ago: 0.3 mg/kg into a vein. |
+| **Enoxaparin** | 1 mg/kg every 12 hours | **Clearance below 30 mL/min: once a day.** Below 15: none.<br>At PCI, when the last dose was more than 8 hours ago: 0.3 mg/kg IV. |
 | **Heparin** | 70 to 100 U/kg, then by the aPTT, 60 to 80 seconds | He easily gets too much. |
 | **Bivalirudin** | 0.75 mg/kg, then 1.75 mg/kg an hour | Less bleeding. Clearance below 30 mL/min: 1 mg/kg an hour. |
 | **Fondaparinux** | 2.5 mg a day | Not for primary PCI. Clearance below 20 mL/min: avoid. |

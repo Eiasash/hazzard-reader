@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1112",
+      "date": "2026-12-28",
+      "changes": [
+        "699 explanations read better: the reason itself now says for whom a choice is right, instead of \"It would be right with ...\" again and again.",
+        "In 1,100 key points and exam traps more than half was bold. Now only the decision and the few words that decide stand out.",
+        "The ward's word everywhere: IV instead of \"into the vein\", abdomen, organism, ptosis, renal failure, pulmonary edema.",
+        "New on heart failure: pulmonary hypertension that comes from the left heart. 38 more questions open the Summary at the line that answers them; one question is left without a place.",
+        "An official question that was answered long ago keeps its first result when it is answered again: the figure Right first time on Home no longer moves because of it."
+      ]
+    },
+    {
       "version": "v1111",
       "date": "2026-12-28",
       "changes": [

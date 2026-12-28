@@ -82,7 +82,7 @@ The book counts pneumonia within 10 to 14 days after discharge as hospital-acqui
 
 Intravenous vancomycin treats methicillin-resistant *Staphylococcus aureus* (MRSA) pneumonia but is ineffective for CDI. Oral vancomycin is barely absorbed, so it does not treat the lung.
 
-**Now:** A hospital stay alone is no reason for such breadth. With antibiotics by vein in the last 90 days it is one, if the pneumonia is severe<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
+**Now:** A hospital stay alone is no reason for such breadth. With IV antibiotics in the last 90 days it is one, if the pneumonia is severe<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
 Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full). This chapter also allows a respiratory fluoroquinolone alone, at home or in moderate pneumonia on the ward.
 
@@ -111,7 +111,7 @@ After anaphylaxis to ceftazidime, use caution with the structurally related drug
 
 **More than twice-daily dosing** goes with worse adherence.
 
-With adequate support and monitoring, antibiotics by vein are safe and effective **at home** and can often avoid a nursing home. In specific situations a well-absorbed oral drug may avoid long intravenous treatment: consult infectious diseases.
+With adequate support and monitoring, IV antibiotics are safe and effective **at home** and can often avoid a nursing home. In specific situations a well-absorbed oral drug may avoid long intravenous treatment: consult infectious diseases.
 
 Antibiotics can provide **palliative symptom relief** for reversible infections like painful oral or esophageal candidiasis. For thrush, give oral fluconazole without endoscopy first<span class="study-source-link"> (Harrison 22e, pp. 1710, 2513)</span>.
 
@@ -181,14 +181,14 @@ Older adults with *Clostridioides difficile* infection (CDI) are more likely to 
 |---|---|---|
 | **Nonfulminant, not severe** | Acute diarrhea and a positive stool test, without the signs below | Oral vancomycin 125 mg four times daily for 10 days, or fidaxomicin 200 mg twice daily for 10 days, now favored |
 | **Severe** | White blood cell count at least 15,000/µL or creatinine above 1.5 mg/dL | The same drugs and doses: fidaxomicin 200 mg twice daily, or oral vancomycin 125 mg four times daily, for 10 days |
-| **Fulminant** | Hypotension, shock, ileus, or toxic megacolon, in a first episode or in a recurrence | Enteral vancomycin 500 mg every 6 hours (by mouth or tube), plus metronidazole 500 mg into a vein every 8 hours.<br>With ileus, add rectal vancomycin 500 mg every 6 hours. |
+| **Fulminant** | Hypotension, shock, ileus, or toxic megacolon, in a first episode or in a recurrence | Enteral vancomycin 500 mg every 6 hours (by mouth or tube), plus metronidazole 500 mg IV every 8 hours.<br>With ileus, add rectal vancomycin 500 mg every 6 hours. |
 
 > Current practice (not the book): Exam: oral vancomycin first for a nonfulminant episode. Now: fidaxomicin 200 mg twice daily for 10 days first, with oral vancomycin as the acceptable alternative. <span class="study-source-link">— IDSA/SHEA, 2021; AGA, 2026</span>
 
 Fidaxomicin cures as many patients as vancomycin, with fewer relapses.
 
 - **Stop the antibiotic that caused it** when possible, but start the specific treatment too. Stopping alone helped only 15% to 23% of patients, and some patients deteriorate rapidly.
-- **Metronidazole into a vein** is only an addition to vancomycin in fulminant disease, never a treatment alone. Metronidazole tablets are no longer first line.
+- **IV metronidazole** is only an addition to vancomycin in fulminant disease, never a treatment alone. Metronidazole tablets are no longer first line.
 - **No loperamide and no opiates:** they may mask symptoms and may worsen the colitis.
 - **Call the surgeon early** in fulminant disease, because colectomy may be needed.
 
@@ -459,7 +459,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 |---|---|---|
 | Serious infection without fever | Fever means 38 °C or more. It is absent in up to a third of older adults.<br>The usual temperature of frail patients is often below 37 °C. | <span class="study-source-link"><a href="?chapter=104#p1669">p. 1669</a></span> |
 | C. difficile: not fulminant | Exam: oral vancomycin 125 mg four times daily for 10 days.<br>Fidaxomicin cures as well, with fewer relapses.<br>Now fidaxomicin 200 mg twice daily comes first. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2022</span> |
-| Fulminant C. difficile | Hypotension, shock, ileus or toxic megacolon.<br>Enteral vancomycin 500 mg every 6 hours, plus metronidazole 500 mg into a vein every 8 hours. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2020</span> |
+| Fulminant C. difficile | Hypotension, shock, ileus or toxic megacolon.<br>Enteral vancomycin 500 mg every 6 hours, plus metronidazole 500 mg IV every 8 hours. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2020</span> |
 | Preventing a second C. difficile | After recent colitis, oral vancomycin during a later antibiotic lowers the risk from 26% to 4%.<br>Now routine vancomycin prevention is not advised. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a>, AGA, 2026</span> · <span class="exam-chip">2026, 2023</span> |
 | C. difficile in old age | Relapse is much more likely above 65. Treatment still follows severity.<br>Carriers: 20% to 50% in hospital or long-term care. About 15% of carriers develop disease after antibiotics. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2025</span> |
 | Causes of fever of unknown origin | Commonest single cause: temporal arteritis or polymyalgia rheumatica, at 19%.<br>Infections 35%. Inflammatory disorders 28%. Malignancy 19%. No diagnosis is found in 13%. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2026, 2024, 2021</span> |

@@ -227,7 +227,7 @@ Consider HIV and neurosyphilis testing when dementia is of unclear etiology or a
 
 | Think of | The patient has | Do and expect |
 |---|---|---|
-| **Syphilitic dementia** | He may have hallucinations, delusions, personality or mood change, ataxia or strokes.<br>Neurosyphilis can occur at any time, but the **dementia comes late**, generally 5 to 25 years after infection. | Penicillin G by vein, 18 to 24 million units daily for 10 to 14 days.<br>Evidence that thinking improves is limited. Afterwards consider occupational therapy or cognitive rehabilitation. |
+| **Syphilitic dementia** | He may have hallucinations, delusions, personality or mood change, ataxia or strokes.<br>Neurosyphilis can occur at any time, but the **dementia comes late**, generally 5 to 25 years after infection. | Penicillin G IV, 18 to 24 million units daily for 10 to 14 days.<br>Evidence that thinking improves is limited. Afterwards consider occupational therapy or cognitive rehabilitation. |
 | **HIV** | Slowing, inattention, poor planning and learning, hard to tell from early Alzheimer disease. | On antiretroviral therapy, 2% to 3% get dementia, 50% to 60% milder deficits. |
 | **Wernicke encephalopathy** | Acute confusion, nystagmus, ataxia. | **Thiamine at once**, or it worsens rapidly. |
 | **Korsakoff syndrome** | Afterwards, old and new memories are lost far beyond other abilities, often with confabulation.<br>Word meaning is kept, recognition fails. | Older events are recalled best. |

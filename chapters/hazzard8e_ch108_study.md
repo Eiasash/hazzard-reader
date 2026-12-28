@@ -55,7 +55,7 @@ Test at the first symptoms, or from 5 days after the contact.
 | --- | --- |
 | **Almost everybody, also in hospital** | **Oseltamivir**, less when the kidneys are weak |
 | **Asthma or COPD** | Oseltamivir. **Not zanamivir:** the inhaled powder can close the airways. |
-| **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir into a vein**. |
+| **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir IV**. |
 | **A weak immune system, still very ill after 5 days, and the swab still positive** | Go on with oseltamivir. |
 
 **Influenza antiviral dosing, cautions, and renal adjustments**
@@ -248,7 +248,7 @@ Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps 
 | **Metapneumovirus** | Like RSV: wheeze, flares of asthma and COPD, pneumonia in the frail. Half as much severe disease. |
 | **Parainfluenza** | Type 3 is the worst. It comes back all through life. Ribavirin does not help. |
 | **Rhinovirus** | At least half of all colds. It sets off wheeze and asthma. The PCR can stay positive for long, even without symptoms. |
-| **Adenovirus** | Colds, red eyes, pneumonia. It is severe when the immune system is weak. Cidofovir by vein helps then, but it harms the kidneys. |
+| **Adenovirus** | Colds, red eyes, pneumonia. It is severe when the immune system is weak. IV cidofovir helps then, but it harms the kidneys. |
 
 In adults with a healthy immune system they are usually milder than influenza, RSV or COVID-19.
 

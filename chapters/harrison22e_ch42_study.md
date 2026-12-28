@@ -75,7 +75,7 @@ Because **absolute**—not relative—reduced hemoglobin determines cyanosis, **
 3. **Inspect for digital clubbing** (see below).
 4. **Measure PaO₂ and SaO₂**, and if the cause remains obscure, perform **blood spectroscopy** to detect **methemoglobin** (small quantities cause cyanosis) or **sulfhemoglobin** (even smaller quantities suffice) (p. 279).
 
-**Methemoglobin of 40% to 60% with symptoms:** methylene blue into the vein, but ascorbic acid in G6PD deficiency. Stop the drug behind it, such as dapsone or a topical anesthetic<span class="study-source-link"> (p. 780)</span>.
+**Methemoglobin of 40% to 60% with symptoms:** methylene blue IV, but ascorbic acid in G6PD deficiency. Stop the drug behind it, such as dapsone or a topical anesthetic<span class="study-source-link"> (p. 780)</span>.
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Absolute 4 g/dL &amp; the warm-mouth check</strong></summary><div class="memory-hook-body"><ul><li><strong>4 g/dL absolute reduced Hb:</strong> Anemia hides cyanosis (too little total Hb); polycythemia amplifies it at the same SaO₂.</li><li><strong>Mouth blue + stays blue when warmed = Central</strong> (lung, R→L shunt including HHT/cirrhosis, high altitude, metHb/sulfHb). <strong>Mouth pink + clears when warmed = Peripheral</strong> (cold, low CO, Raynaud's, PVD, DVT).</li></ul></div></details>
 

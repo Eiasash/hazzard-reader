@@ -887,7 +887,7 @@
     ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
   ],
   "ertapenem": [
-    ["106s", "key", "Pyelonephritis with vomiting", "Start ceftriaxone into a", "such as ertapenem.", null],
+    ["106s", "key", "Pyelonephritis with vomiting", "Start IV ceftriaxone, and", "such as ertapenem.", null],
     ["106s", "line", "", "Before any other empiric", "ceftriaxone or ertapenem.", null],
     ["105s", "hook", "", "Germs with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
   ],
@@ -1197,7 +1197,7 @@
     ["45s", "hook", "", "After a faint on ibuprofen,", null, null]
   ],
   "ibutilide": [
-    ["77s", "row", "With pre-excitation (delta wave)", "Ibutilide or procainamide into", null, null]
+    ["77s", "row", "With pre-excitation (delta wave)", "Ibutilide or procainamide IV", null, null]
   ],
   "icosapent-ethyl": [
     ["74s", "row", "Icosapent ethyl 2 g twice a day", "Triglycerides of 135 to", null, "+"],
@@ -2729,7 +2729,7 @@
     ["58s", "row", "First-line", "Cardiac toxicity (arrhythmia, heart", null, "@"]
   ],
   "zoledronic-acid": [
-    ["51s", "row", "Zoledronic acid", "5 mg into a", null, "Osteoporosis: dose, effect, trap"],
+    ["51s", "row", "Zoledronic acid", "5 mg IV once", null, "Osteoporosis: dose, effect, trap"],
     ["51s", "line", "", "Renal impairment: no alendronate", "30 or below.", null],
     ["90s", "hook", "", "Zoledronic acid is proven", null, null],
     ["90s", "key", "Bone drugs for metastases", "Zoledronic acid is the only", "in severe renal impairment.", "Advanced prostate cancer · Bone metastases"]
