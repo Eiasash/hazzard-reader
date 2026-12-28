@@ -1940,7 +1940,7 @@ window.HazzardMCQ = (() => {
       box.querySelector('[data-note-preview]').hidden=open||!input.value.trim();
       box.querySelector('[data-note-editor]').hidden=!open;
        if(!open){const label=input.value.trim()?'Noted':'Note';button.lastChild.textContent=label;}
-       box.classList.toggle('note-sheet-open',open);
+       box.classList.toggle('note-sheet-open',open);window.HazzardDebug?.study?.refresh();
          if(open)input.focus({preventScroll:true});
          else{
            const place=notePlace;notePlace=null;input.blur();

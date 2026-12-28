@@ -614,7 +614,6 @@ function showKeptBackupItems(notes){
         if(parent.tagName==='DETAILS')parent.open=true;
       }
     }
-    $('#examDateSave').hidden=section!==settingsParts.get('exam-date');
     refreshHeldCopies();
     HazzardPlan.syncSettings(true);
     const diagnostics=$('#readerDebug');diagnostics.hidden=sectionPage!==diagnostics;

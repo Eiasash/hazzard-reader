@@ -49,6 +49,18 @@
       if(p.get('topics'))return 'topic';
       return p.has('set')?'questions':'linked';
     }
+    // The part of a reason that stands in front of him, by the room it takes on the screen.
+    const pieces=[['.mcq-key-point,.answer-brief','key point'],['.mcq-option-explanation,.mcq-breakdown-title','choices'],
+      ['.mistake-trap','trap'],['.answer-sources,.mcq-ref-bar','sources']];
+    function pieceOf(host,target,strip,bottom){
+      const top=host.getBoundingClientRect().top,seen={};
+      for(const el of target.querySelectorAll('.mcq-mixed>*,.answer-sources')){
+        const box=el.getBoundingClientRect(),high=Math.min(box.bottom,bottom)-Math.max(box.top,top);
+        if(high>0){const at=pieces.find(([s])=>el.matches(s))?.[1]||'more';seen[at]=(seen[at]||0)+high;}
+      }
+      const [at,high]=Object.entries(seen).sort((a,b)=>b[1]-a[1])[0]||[];
+      return high>(bottom-top)/4?at:strip?.getClientRects().length?'strip':'question';
+    }
     let view={},painting,depthTimer;
     const depth=safe(()=>{
       if(document.hidden||!view.read&&view.phase!=='explanation')return;
@@ -64,6 +76,7 @@
       if(view.phase==='explanation'){
         const strip=host.querySelector('.answer-strip')||one('.answer-strip');
         u.exposure(!!strip?.getClientRects().length||r.height>0&&r.top<bottom&&r.bottom>0);
+        u.piece(pieceOf(host,target,strip,bottom));
       }
       if(r.height>0&&r.top<bottom&&r.bottom>0)u.quarter(Math.min(4,Math.ceil(4*(bottom-r.top)/r.height)));
     });
@@ -88,6 +101,7 @@
         return screen('Question list',{kind:k,left:meter?meter.max-meter.value:frame?.left});
       }
       if(one('.question-search:not([hidden])'))return screen('Question search');
+      if(host?.querySelector('.note-sheet-open'))return screen('Question note');
       if(panel==='contents')return screen('Sections');
       if(panel==='notebook'||route==='notebook'){
         const mode=one('#notebookFilters [aria-pressed=true]')?.dataset.notebookMode;
@@ -520,7 +534,7 @@
       const d=window.HazzardReview?.day(ms)||new Date(Date.UTC(+p.year,+p.month-1,+p.day-(+p.hour<4))).toISOString().slice(0,10);
       return {d,hour:+p.hour};
     };
-    const minute=60000,gap=10*minute,day=86400000;
+    const minute=60000,gap=10*minute,day=86400000,DAY_STEPS=12000;
     const seconds=ms=>Math.round(ms/100)/10;
     const inc=(o,key,n=1)=>{o[key]=(o[key]||0)+n};
     const bump=(o,k,ms)=>inc(o[k]||={},Math.round(ms/1000));
@@ -580,7 +594,7 @@
       const path=row().path||=[];
       if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
       path.push([Date.now(),event,...fields]);
-      if(path.length>5000){path.shift();inc(row(),'omittedSteps');}
+      if(path.length>DAY_STEPS){path.shift();inc(row(),'omittedSteps');}
       // An answer, a mark or a flag is written within a second. The ten-second write would lose it when the app closes hard.
       if(kept.has(event)&&!soon)soon=setTimeout(()=>{soon=0;if(active&&!document.hidden){tick();saveExposure();flush();}},800);
     };
@@ -599,7 +613,8 @@
       // The notebook's existing attempt clock owns the per-answer time.
       if(attempt.last===seconds&&attempt.sent===attempt.opened)return;
       attempt.last=seconds;attempt.sent=attempt.opened;
-      step('reason',attempt.id,attempt.token,seconds,attempt.opened);
+      const spent=Object.entries(attempt.pieces||{}).map(([at,ms])=>[at,Math.round(ms/1000)]).filter(([,s])=>s);
+      step('reason',attempt.id,attempt.token,seconds,attempt.opened,spent.map(x=>x.join(' ')).join(', '));
       exposureWrite=window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,seconds,attempt.opened);
     }
     function firstStudy(delay=sitting){
@@ -643,6 +658,7 @@
       }
     }
     function leave(){
+      letGo();
       if(!visit)return;
       const o=screenRow();
       bump(o,'v',visit.ms);
@@ -658,10 +674,22 @@
       if(meta.phase==='explanation'){
         saveExposure();attempt=null;watching=false;
       }else if(meta.phase==='question'&&meta.token)frameTimes.set(meta.token,phaseTime);
-      phaseTime=depth=0;chosen=false;
+      phaseTime=depth=0;chosen=false;piece=null;
+    }
+    // The reading trail: a section that held him for eight seconds or more, when he goes on from it.
+    let piece=null,held={};
+    function hold(ms){
+      const title=meta.read&&!meta.read.endsWith('/Questions')?heading():null;
+      if(held.title!==title||held.read!==meta.read){letGo();held={read:meta.read,title,ms:0};}
+      held.ms+=ms;
+    }
+    function letGo(){
+      if(held.title&&held.ms>=8000)step('held',held.read,held.title,Math.round(held.ms/1000));
+      held={};
     }
     function charge(ms){
       if(ms<=0||!visit||!part)return;
+      hold(ms);
       inc(screenRow(),'t',ms);
       inc(row().time||={},meta.q?'questions':meta.read&&!meta.read.endsWith('/Questions')?'reading':'around',ms);
       if(!online)inc(row(),'offline',ms);
@@ -682,7 +710,10 @@
         }
         if(visit.studied)part.i[7]+=ms;
       }
-      if(meta.phase==='explanation'&&watching&&attempt)attempt.ms+=ms;
+      if(meta.phase==='explanation'&&watching&&attempt){
+        attempt.ms+=ms;
+        if(piece){const spent=attempt.pieces||={};spent[piece]=(spent[piece]||0)+ms;}
+      }
       if(arrival&&studyTime+ms-arrival.at>=10000){inc(bucket(row(),'landings',arrival.kind),'stayed');arrival=null;}
       visit.ms+=ms;studyTime+=ms;phaseTime+=ms;part.i[1]+=ms;
     }
@@ -762,6 +793,10 @@
         if(info.phase==='explanation'&&info.token)frameTimes.delete(info.token);
       }
       if(changed||next!==name)step(info.phase||'screen',next,info.q?.id||'',info.read||'');
+      if(next==='Chapters search'&&next!==name){
+        const old=searches.get('Chapters');
+        if(!old||old.done)step('kept search','Chapters',old?Math.round((Date.now()-old.key)/minute):'');
+      }
       name=next;meta=info;
       // List hides the explanation. Resume the same grade only while that
       // question frame is still alive, without counting time in the sheet.
@@ -864,6 +899,7 @@
       focus=visible.map(r=>({title:r.title,share:r.height/height}));
       lastVisible={rows,first,end};
     }
+    let marked=0;
     function mark({ch,tab,h,topic:tag,c,add,remove,note,bookmark}){
       const [id,mode]=meta.read?.split('/')||[];
       const place={ch:ch||id||chapter(meta.q),tab:tab||mode||(meta.q?'Questions':null),
@@ -874,7 +910,7 @@
       let entry=list.find(r=>Object.keys(place).every(k=>place[k]===r[k]));
       if(!entry){entry=place;list.push(entry)}
       for(const [k,n] of Object.entries(values))if(Number.isSafeInteger(n)&&n>0){
-        inc(entry,k,n);step('mark',k,(place.ch||'')+'/'+(place.tab||''),place.h||'');
+        marked++;inc(entry,k,n);step('mark',k,(place.ch||'')+'/'+(place.tab||''),place.h||'');
       }
     }
     function opened(ch,type,title){
@@ -930,7 +966,7 @@
     const track={
       answerClock,trackAttempt,mark,opened,sections,gradedTopic,chapter,headingFor:node=>window.HazzardSections?.headingFor(node),
       screen,chosen:chosenNow,grades,
-      step,
+      step,marked:()=>marked,
       disclosure(key,act){inc(bucket(row(),'disclosures',key),act);},
       answer(first,outcome=first){
         chosenNow();answeredAt=performance.now();
@@ -950,6 +986,7 @@
       // Once for each answer, not again when the reader looks back.
       strip(key){if(key==='stripTap'||performance.now()-answeredAt<3000)track.count(key);},
       exposure(visible){tick();watching=visible;},
+      piece(at){tick();piece=at;},
       quarter(n){
         if(meta.phase==='explanation'){watching=true;depth=Math.max(depth,n);}
         if(meta.read){const r=reading();r.p=Math.max(r.p||0,n)}
@@ -1010,7 +1047,7 @@
               if(event[1]==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===event[3])path.pop();
               path.push(event);
             }
-            if(path.length>5000){inc(to,'omittedSteps',path.length-5000);path.splice(0,path.length-5000);}
+            if(path.length>DAY_STEPS){inc(to,'omittedSteps',path.length-DAY_STEPS);path.splice(0,path.length-DAY_STEPS);}
           }
           continue;
         }
@@ -1120,6 +1157,8 @@
     // A full phone can throw this database away and leave the notebook. A small marker beside the notebook knows how much
     // log there was, so the next save says that it is gone instead of going on from nothing in silence.
     const markKey='hazzard-usage-mark-v1';
+    let roomDay;
+    try{roomDay=JSON.parse(localStorage.getItem(markKey))?.room;}catch{}
     function merged(work){
       let mark,gone;
       return H.usage('merge',rows=>{
@@ -1130,7 +1169,7 @@
           if(gone?.steps||gone?.days)db.gone=[...(db.gone||[]),{d:gone.d,days:gone.days,steps:gone.steps,found:cal.d}].slice(-5);else gone=null;
         }
         const parts=Object.values(db.days).flatMap(r=>[r,...r.from||[]]);
-        mark={d:cal.d,days:Object.keys(db.days).length,steps:parts.reduce((n,r)=>n+(r.path?.length||0)+(r.omittedSteps||0),0)};
+        mark={d:cal.d,days:Object.keys(db.days).length,steps:parts.reduce((n,r)=>n+(r.path?.length||0)+(r.omittedSteps||0),0),room:roomDay};
         return db;
       }).then(()=>{
         try{localStorage.setItem(markKey,JSON.stringify(mark));}catch{}
@@ -1189,10 +1228,11 @@
       tick();watchingTap?.stop();active=false;
     }
     let away=false,began=false;
-    function hide(){
+    function hide(event){
       running(false);
       pause();leave();saveExposure();watching=false;
-      if(!away){away=true;step('left app');}
+      // A refresh, an update or the guide ends this page while it is still in front of him.
+      if(!away){away=true;step(event?.type==='pagehide'&&!document.hidden?'left page':'left app');}
       flush();
     }
     function resume(){
@@ -1348,12 +1388,16 @@
       'Memory hook','Key numbers','Chapter tabs','Notebook entry','Chapter row','Card actions',
       'Practice set','Settings row','Flashcard','Medicine row','Reader notice','Chapter header','Bottom tabs',
       'Question area','Marking tools','Reading area','Side panel','Home','Chapter list'];
+    // First of all what lies over a page.
+    names.unshift('Back to question','Answer strip','Question note','Highlight menu');
     const owners=['.mcq-choice','.mcq-stem','.mcq-explanation','.mcq-feedback','.mcq-question','.mcq-topic',
       '.mcq-toolbar','.mcq-page','.reading-table-title','.reading-table-frame','.reading-table','.study-block',
       '.memory-hook','.key-numbers','.chapter-switch','.notebook-row','.chapter-row','.card-actions',
       '.practice-card','.settings-row','.flashcard','.drug-row','#readerNotice','#chapterHeader','#appTabs',
       '#mcqViewport','#markBar','#readerScroll','#panel','#desk','#library'];
+    owners.unshift('.exam-return','.answer-strip','.note-sheet-open','#highlightEditor');
     const target=owners.join(',');
+    const placeOf=node=>{const owner=node?.closest?.(target);return names[owners.findIndex(s=>owner?.matches(s))];};
     let closingAt=-Infinity,clicked,clickedAt=-Infinity,backAt=-Infinity,headerAt=-Infinity,tapAt,waiting;
     function back(now){
       step('back',name);if(now-backAt<=3000)fault('back twice');
@@ -1383,6 +1427,14 @@
       observer.observe(el,{attributes:true,childList:true,subtree:true});
       observer.observe(document.body,{subtree:true,attributeFilter:['open','hidden','aria-expanded','aria-current','aria-pressed']});
     }
+    // What a press does to a fold, a switch or a tick, and which printed section a jump goes to.
+    function stateOf(el,label){
+      if(['jump to section','guide section'].includes(label))return el.textContent.replace(/\s+/g,' ').trim().slice(0,80);
+      if(el.matches('summary'))return el.parentElement.open?'close':'open';
+      if(el.matches('input[type=checkbox]'))return el.checked?'on':'off';
+      if(el.hasAttribute('aria-expanded'))return el.getAttribute('aria-expanded')==='true'?'close':'open';
+      if(el.hasAttribute('aria-pressed')&&!el.closest('.choice-chips'))return el.getAttribute('aria-pressed')==='true'?'off':'on';
+    }
     function tap(el,label,node,spot){
       activity();if(!active)return;
       taps++;
@@ -1398,8 +1450,9 @@
       if(label==='font size')inc(bucket(row(),'sizes',name),['small','medium','large'].includes(el.dataset.size)?el.dataset.size:'other');
       if(!el){
         if(node.closest?.('#imageZoom,#tableViewer'))return;
-        const owner=node.closest?.(target);
-        const place=names[owners.findIndex(s=>owner?.matches(s))];
+        // A touch that only stops a moving page was no try at anything.
+        if(rolling()){step('stopped scroll',name);return;}
+        const place=placeOf(node);
         // Do not infer intent or copy text from the page. Keep the closest fixed control name sampled near the tap.
         const [x,y]=spot;
         let near='';
@@ -1419,7 +1472,7 @@
       inc(row().c||={},label);
       // Answers, crossed-out choices and links out of a question have steps of their own.
       if(!['answer','cross out','chapter from answer'].includes(label)){
-        const o=el.dataset,chosen=o.size||o.themeChoice||o.font||(o.ink==='green'?'underline':o.ink)||o.mode||o.notebookMode;
+        const o=el.dataset,chosen=o.size||o.themeChoice||o.font||(o.ink==='green'?'underline':o.ink)||o.mode||o.notebookMode||stateOf(el,label);
         if(o.size||o.themeChoice)requestAnimationFrame(display);
         step('tap',label,...(chosen?[chosen]:[]));
       }
@@ -1434,13 +1487,31 @@
         data.update={at:wall,screen:name,version:window.HazzardRelease?.version};
       }
     }
+    const network=()=>navigator.connection?.type||navigator.connection?.effectiveType||'';
+    navigator.connection?.addEventListener?.('change',()=>{const now=network();if(now!==net){net=now;step('network',now);}});
+    let net=network();
+    // Once a day: what the site takes on this phone, what the browser allows it, and the size of the notebook.
+    function room(){
+      if(roomDay===cal.d||!navigator.storage?.estimate)return;
+      navigator.storage.estimate().then(async({usage,quota})=>{
+        const kept=await navigator.storage.persisted?.();
+        let notebook=0;
+        for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);notebook+=key.length+localStorage.getItem(key).length;}
+        roomDay=cal.d;
+        step('storage',Math.round(usage/1e6),Math.round(quota/1e6),Math.round(notebook/1024),kept?'kept':'can be cleared');
+      }).catch(()=>{});
+    }
     function route(r){
       waiting={r,start:r.cold?0:r.start-tapAt<=1000?tapAt:null,logged:0};
       tapAt=null;clicked=null;
     }
     function settled(r){
       if(!active||!name||waiting?.r!==r)return;
-      if(r.cold&&!began){began=true;step('start',window.HazzardRelease?.version||'',performance.getEntriesByType('navigation')[0]?.type||'');}
+      if(r.cold&&!began){began=true;
+        step('start',window.HazzardRelease?.version||'',performance.getEntriesByType('navigation')[0]?.type||'',
+          document.wasDiscarded?'thrown away by the phone':'',network());
+        (window.requestIdleCallback||setTimeout)(room);
+      }
       if(!data.returned&&r.cold)data.returned={at:Date.now(),screen:name,version:window.HazzardRelease?.version};
       if(waiting.start==null)return;
       const ms=r.start+r.settledMs-waiting.start;
@@ -1483,8 +1554,11 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered};
+    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered,placeOf};
   }
+  // When the page last moved, and whether it still did as the finger came down.
+  let movedAt=-Infinity,wasMoving=false;
+  const rolling=()=>wasMoving;
   const usage=usageClock();
   // The picture toolbar handles a real touch itself and suppresses the native click after a pinch.
   document.addEventListener('touchend',e=>{
@@ -1499,6 +1573,53 @@
     const viewer=e.target.closest?.('#imageZoom .zoom-stage,#tableViewer[data-layout=grid] .table-scroll');
     fingers=viewer&&e.isTrusted?{start:spread(e),kind:viewer.closest('#imageZoom')?'figure':'table'}:null;
   },{passive:true,capture:true});
+  // A swipe that moved nothing although the page could still go that way, and a hold on the text that marked nothing.
+  let finger;
+  const pages='#readerScroll,#mcqViewport,#statsViewport,#panel[open]>[data-pane],#library,#desk';
+  const canGo=(el,up)=>el.scrollHeight>el.clientHeight+2&&/auto|scroll/.test(getComputedStyle(el).overflowY)&&
+    (up?el.scrollTop+el.clientHeight<el.scrollHeight-2:el.scrollTop>2);
+  function blockedSwipe(node,up){
+    for(let el=node;el&&el!==document.body;el=el.parentElement)if(el.scrollHeight>el.clientHeight+2&&/auto|scroll/.test(getComputedStyle(el).overflowY))return canGo(el,up);
+    if(document.querySelector('dialog:modal'))return false;
+    return [...document.querySelectorAll(pages)].some(el=>el.getClientRects().length&&!el.closest('[hidden],[inert]')&&getComputedStyle(el).visibility!=='hidden'&&canGo(el,up));
+  }
+  // How far the finger stood from the words it marks: a thumb that only rests at the edge marks too.
+  function beside(x,y){
+    const c=document.caretPositionFromPoint?.(x,y);
+    if(c?.offsetNode?.nodeType!==3||!c.offsetNode.length)return 0;
+    const at=Math.min(c.offset,c.offsetNode.length-1),range=document.createRange();
+    range.setStart(c.offsetNode,at);range.setEnd(c.offsetNode,at+1);
+    const box=range.getBoundingClientRect();
+    return Math.round(Math.hypot(Math.max(box.left-x,x-box.right,0),Math.max(box.top-y,y-box.bottom,0)));
+  }
+  document.addEventListener('touchstart',e=>{
+    const t=e.touches[0];
+    finger=e.isTrusted&&e.touches.length===1&&!e.target.closest?.('#fastScroll')&&!window.HazzardBusyReading?.()?
+      {x:t.clientX,y:t.clientY,at:performance.now(),node:e.target}:null;
+  },{passive:true,capture:true});
+  document.addEventListener('touchend',e=>{
+    const from=finger;finger=null;
+    if(!from||!e.isTrusted||e.changedTouches.length!==1)return;
+    const t=e.changedTouches[0],dx=t.clientX-from.x,dy=t.clientY-from.y,ms=performance.now()-from.at;
+    const swiped=Math.abs(dy)>=60&&Math.abs(dy)>2*Math.abs(dx)&&ms<1500&&movedAt<from.at&&blockedSwipe(from.node,dy<0);
+    const text=from.node.closest?.('#copy,#cramBody,.mcq-explanation'),gap=ms>=450&&text?beside(from.x,from.y):0;
+    const held=ms>=500&&Math.hypot(dx,dy)<12&&text&&!from.node.closest('a,button,summary,img,svg,input,[role=button]');
+    if(!swiped&&!held&&gap<=16)return;
+    const marks=usage.track.marked(),spot=[Math.round(from.x),Math.round(from.y),innerWidth,innerHeight,usage.placeOf(from.node)||''];
+    // A stroke of the highlighter is neither: wait until a mark, a selection or its menu could show.
+    setTimeout(()=>{
+      if(usage.track.marked()!==marks){if(gap>16)usage.track.step('mark beside',spot[4],gap);}
+      else if((swiped||held)&&!window.HazzardBusyReading?.())usage.fault(swiped?'swipe moved nothing':'hold marked nothing',spot);
+    },900);
+  },{passive:true,capture:true});
+  document.addEventListener('cancel',e=>{if(e.target.matches?.('input[type=file]'))usage.track.step('no file chosen');},true);
+  // From the finger to the next picture, as Chrome measures it. Only a wait he can feel is kept.
+  let slowTouch;
+  observe('event',e=>{
+    if(!e.interactionId||e.duration<300||e.interactionId===slowTouch)return;
+    slowTouch=e.interactionId;
+    usage.track.step('slow touch',/^(?:key|input)/.test(e.name)?'typing':controlFor(e.target)[1]||usage.placeOf(e.target)||'',round(e.duration));
+  });
   document.addEventListener('touchmove',e=>{
     if(!fingers||!e.isTrusted||e.touches.length!==2)return;
     const delta=spread(e)-fingers.start;
@@ -1517,10 +1638,11 @@
     remember('tap');
   },true);
   for(const type of ['pointerdown','wheel','keydown'])addEventListener(type,e=>{
+    if(type==='pointerdown')wasMoving=performance.now()-movedAt<120;
     input++;if(e.isTrusted)usage.activity();
   },{capture:true,passive:true});
   addEventListener('scroll',()=>{
-    usage.activity(true);window.HazzardDebug?.study?.scroll();
+    movedAt=performance.now();usage.activity(true);window.HazzardDebug?.study?.scroll();
   },{capture:true,passive:true});
   addEventListener('popstate',()=>{action='back or forward';remember('history')},true);
   function begin(url){

@@ -97,7 +97,7 @@ body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!im
 
 
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
-  padding-block:calc(var(--active-header-height,48px) + 4px) calc(var(--tabs-height) + 14px);
+  padding-block:calc(var(--active-header-height,48px) + 10px) calc(var(--tabs-height) + 14px);
 }
 #panel [data-pane=practice] .practice-due,
 #desk .practice-due {
@@ -127,6 +127,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel [data-pane=practice] .practice-today {margin-block:0 8px;border:1px solid var(--line);border-radius:var(--radius);background:var(--next);color:var(--title)}
 #panel [data-pane=practice] .practice-today>.practice-due {margin:0;border:0;background:var(--next);color:var(--title)}
 body #panel [data-pane=practice] .practice-today>.today-overdue {margin:0;padding:0 12px;color:inherit;font:400 var(--type-label)/1.35 var(--ui)}
+body #panel [data-pane=practice] .practice-today>.today-overdue:not(:has(a,button)) {padding-block-end:12px}
 body .today-overdue :is(a,button) {display:inline-flex;align-items:center;vertical-align:middle;min-block-size:44px;min-inline-size:44px;padding-inline:4px;text-decoration:underline;text-underline-offset:.16em}
 body .today-overdue button {margin:0;padding-block:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;cursor:pointer}
 body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {color:inherit;font-weight:600}

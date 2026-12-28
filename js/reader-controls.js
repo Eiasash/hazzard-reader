@@ -43,6 +43,24 @@ window.HazzardControls=(()=>{
       if(matchMedia('(pointer: coarse)').matches)input.blur();
     }else if(input.matches?.('.explanation-flag input')||input.type==='number'&&!input.form)input.blur();
   });
+  // A fold opened at the lower edge of the screen shows its first lines: the page moves up just enough.
+  document.addEventListener('click',event=>{
+    const title=event.target.closest?.('summary'),fold=title?.parentElement;
+    if(fold?.tagName!=='DETAILS'||fold.open||event.defaultPrevented)return;
+    fold.addEventListener('toggle',()=>requestAnimationFrame(()=>showFold(fold,title)),{once:true});
+  });
+  function showFold(fold,title){
+    let scroller=fold.parentElement;
+    while(scroller&&!(scroller.scrollHeight>scroller.clientHeight+1&&/auto|scroll/.test(getComputedStyle(scroller).overflowY)))scroller=scroller.parentElement;
+    if(!fold.open||!scroller)return;
+    const style=getComputedStyle(scroller),view=scroller.getBoundingClientRect(),head=title.getBoundingClientRect();
+    const top=view.top+(parseFloat(style.scrollPaddingTop)||0),bottom=view.bottom-(parseFloat(style.scrollPaddingBottom)||0);
+    const tall=fold.getBoundingClientRect().bottom-head.bottom;
+    // Three lines in view are enough to see that it opened.
+    if(bottom-head.bottom>=Math.min(tall,72))return;
+    scroller.scrollBy({top:Math.min(head.bottom+Math.min(tall,(bottom-top)/2)-bottom,head.top-top),
+      behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  }
   function reveal(sheet,current){
     requestAnimationFrame(()=>{
       if(!sheet.open&&!sheet.matches(':popover-open'))return;

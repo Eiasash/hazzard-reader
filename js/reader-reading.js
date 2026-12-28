@@ -1104,7 +1104,10 @@ stopStroke=bindReaderInput({
   begin(event){
     const root=event.target.closest(readingText);
     if(!root||panel.open||host.currentView!=='reader'||!markableChoice(event.target)&&event.target.closest('button,input,textarea,select,'+FOLD_HEADER+',img,svg,a.pg,a[data-standalone-link],[data-reader-metadata]:not([data-reader-metadata="point-label"]):not([data-reader-metadata="cram-panel"])'))return;
-    const word=caretWord(event.clientX,event.clientY),book=root===host.copy;
+    // A thumb resting on the blank margin holds no word: the nearest one must lie within a finger's width.
+    const near=caretWord(event.clientX,event.clientY),spot=near?.getBoundingClientRect(),reach=48;
+    const word=spot&&Math.max(spot.left-event.clientX,event.clientX-spot.right,spot.top-event.clientY,event.clientY-spot.bottom)<=reach?near:null;
+    const book=root===host.copy;
     const marked='[data-range],[data-answer-highlight],[data-marked]';
     let hit=event.target.closest(marked)||word?.startContainer.parentElement.closest(marked);
     const choices=[];

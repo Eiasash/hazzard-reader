@@ -14,7 +14,7 @@ window.HazzardCreateNotebook=reader=>{
   let order='recent';
   // A Hebrew line or title that begins with Latin letters still reads from the right.
   const sideOf=text=>(text.match(/[\u05d0-\u05ea]/gu)||[]).length>(text.match(/[A-Za-z]/g)||[]).length?'rtl':'auto';
-  const modeLabels={highlights:'Highlights',notes:'Notes',places:'Saved places',tables:'Tables'};
+  const modeLabels={highlights:'Highlights',notes:'Notes',places:'Places',tables:'Tables'};
   const compact=s=>String(s||'').replace(/\s+/gu,' ').trim();
   const clean=s=>compact(s).replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+([.,;:])/gu,'$1');
   let model=null,mode='highlights',revision=0,drawId=0,undoTimer,typing,busy=0;
