@@ -21,6 +21,8 @@ Examination alone is unreliable, so confirm with a chest film. Initial radiograp
 
 Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest film<span class="study-source-link"> (ATS, 2025, conditional)</span>.
 
+Tap the fluid beside a pneumonia. **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
+
 CT is usually kept for an atypical film or no response to treatment.
 
 A patient who aspirates stomach contents, for example after vomiting, has **aspiration pneumonitis**. Many patients recover within 24 to 48 hours with supportive treatment, without antibiotics<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
@@ -478,6 +480,7 @@ Isoniazid harms the liver in up to **4% to 5%** of patients over 65. Below 65 it
 - A skin test that turned positive in the last 2 years
 - Signs of old tuberculosis on the film, without active disease
 - An infected patient with HIV or drug immunosuppression
+- A patient with silicosis. The risk of active tuberculosis is higher, so the treatment is longer<span class="study-source-link"> (Harrison p. 2238)</span>.
 - A close contact or other patient at high risk: consider it even with negative tests, unless contraindicated
 - A child under 5 in close contact with a smear-positive patient, whatever the skin test shows. **In Israel**, refer the child to a tuberculosis center to exclude active disease and start treatment<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> (§7.2.1.1)</a>.
 

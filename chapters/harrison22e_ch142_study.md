@@ -64,8 +64,9 @@ Because specific antiviral therapy is life-saving in HSV (and relevant in VZV/CM
   - ***Naegleria fowleri*** (primary amebic meningoencephalitis): warm freshwater exposure; **bacterial-like CSF** (neutrophilic pleocytosis, low glucose) with motile trophozoites on warm fresh CSF wet mount. *Acanthamoeba* and ***Balamuthia mandrillaris*** cause subacute/chronic or acute (including transplant-donor) encephalitis with **~100% mortality** (isolated nitroxoline recoveries).
   - ***Baylisascaris procyonis*** (raccoon pinworm): contaminated dirt ingestion (mainly children) with **eosinophilia**.
   - **Rabies:** Dog bites cause most cases worldwide—classic **furious rabies** (fever, fluctuating consciousness, autonomic hyperactivity, **hydrophobia/aerophobia**) or **paralytic (dumb) rabies** (ascending paralysis). **Bat rabies** presents with focal deficits, myoclonus, seizures, and hallucinations **without typical phobic spasms**. Diagnose by brain or nape-of-neck hair follicle antigen or CSF/saliva/tear PCR (serology negative week 1); almost invariably fatal.
+  - **After the bite:** wash the wound with soap and water. Never vaccinated: immune globulin and vaccine at once, then vaccine on days 3, 7 and 14. Vaccinated before: vaccine alone, on days 0 and 3.
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 142, pp. 1114–1115.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 142, pp. 1114–1115; Ch. 214, pp. 1654–1655.</p>
 
 ## Antiviral therapy, supportive care, and prognosis
 

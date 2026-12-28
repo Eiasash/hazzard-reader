@@ -545,6 +545,7 @@ Besides heart disease and stroke, hypertension raises the risk of kidney disease
 - **Hypertensive emergencies (acute end-organ damage):**
   - **General MAP target:** Lower **MAP by ≤25% in the first hour** (some sources cite 10%–15%), achieve **≤160/110 mm Hg within 6 hours** (or another 10%–15% MAP drop if still elevated), and transition to oral medications over **48–72 hours** to avoid organ hypoperfusion.
   - **Condition-specific targets:** **Aortic dissection** → **SBP 100–120 mm Hg** and **HR <60 bpm** (IV beta-blocker first-line; IV CCB alternative; IV nitroprusside if needed); **acute ischemic stroke** → **<185/110 mm Hg** before IV fibrinolytics (COR I) or mechanical thrombectomy (COR IIa); **acute hemorrhagic stroke** → **SBP ≤140 mm Hg**.
+  - **Dissection of the descending aorta (type B):** treat with drugs while it is stable. A stent graft is for growth, a blocked branch, threatening rupture or pain that goes on<span class="study-source-link"> (Harrison p. 2170)</span>.
   - **Preferred vs avoided IV agents in older adults:** Prefer **clevidipine, nicardipine, labetalol, esmolol, and fenoldopam** for titratability and tolerability; **avoid nitroprusside, hydralazine, and nifedipine** due to side effects and unpredictable responses.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 526–528, 530, 533–534</p>
