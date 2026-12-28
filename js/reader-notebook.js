@@ -483,7 +483,7 @@ window.HazzardCreateNotebook=reader=>{
       if(!active())return;
       HazzardControls.offerUndo(async()=>{
         try{await HazzardStorage.withWriteLock(restore);refresh();}catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.changedEntry));}
-      },name+' removed');
+      },name+' removed','entry');
     };
     const decision=$('#keepFlashcards');
     if(decision.open)decision.addEventListener('close',start,{once:true});else start();

@@ -321,14 +321,15 @@ function placeUndo(){
   if(undoStays){clearMarkUndo();return;}
   if(place===strip)strip.lastElementChild.before(undoToast);else place.append(undoToast);
 }
-function offerMarkUndo(action,message){
+function offerMarkUndo(action,message,kind){
   if(!action)return;
   // Start the Undo window after the flashcard decision closes.
   const decision=$('#keepFlashcards');
   if(decision.open){
-    decision.addEventListener('close',()=>offerMarkUndo(action,message),{once:true});
+    decision.addEventListener('close',()=>offerMarkUndo(action,message,kind),{once:true});
     return;
   }
+  undoToast.dataset.undoFor=['card','entry','flag'].includes(kind)?kind:'mark';
   undoAction=action;undoStays=false;undoToast.hidden=false;placeUndo();
   undoToast.querySelector('[role=status]').textContent=message;
   if(chapterHeader.contains(undoToast))setHeaderHidden(false);

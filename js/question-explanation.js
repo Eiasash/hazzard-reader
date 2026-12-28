@@ -1357,7 +1357,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         if(restore)HazzardControls.offerUndo(async()=>{
           try{await restore();refreshFlags()}
           catch{error.textContent=HazzardHealth.trouble.flagUndo;error.hidden=false}
-        },'Flag removed');
+        },'Flag removed','flag');
       }catch{
         error.textContent=HazzardHealth.trouble.flagSave;
         error.hidden=false;

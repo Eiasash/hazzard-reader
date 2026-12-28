@@ -504,6 +504,8 @@
         }
       }
     }
+    // A selection in an unfinished paper is ungraded, but the slot is no longer blank.
+    for(const item of newest.values())if(item.choices?.length)item.outcome='pending';
     if(!detailed){
       for(const [sec,n] of entries(index.reasonTimes)){
         add(reasonTimes,sec,n);

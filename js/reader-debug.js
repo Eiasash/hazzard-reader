@@ -357,7 +357,7 @@
       }
       hit(el);
       // Android can open List without a dialog toggle event.
-      if(name==='question list'||el.matches('[data-notebook-mode],[data-mode],#findToggle,.sheet-close,[data-flash-grade],[data-flash-next],#flashcardUndoBtn'))refresh();
+      if(name==='question list'||el.matches('[data-notebook-mode],[data-mode],#findToggle,.sheet-close,[data-flash-grade],[data-flash-next],#markUndoToast[data-undo-for=card] button'))refresh();
     }
     document.addEventListener('reader-route-ready',safe(()=>{if(search&&(!search.input.isConnected||search.input.closest('[hidden],[inert]')))commit();inspect()}));
     document.addEventListener('reader-question-navigation',refresh);
@@ -455,13 +455,14 @@
     ...byControl('order',{recent:'recent order',chapter:'group by chapter',number:'chapter order',yield:'exam yield',
       all:'all cards',due:'due cards'}),
     ['[data-flash-grade=again]','card again'],['[data-flash-grade=know]','card known'],['[data-flash-next=new]','more new cards'],
-    ['[data-flash-next]','repeat cards'],['#flashcardReveal','reveal card'],['#flashcardUndoBtn','undo card'],
+    ['[data-flash-next]','repeat cards'],['#flashcardReveal','reveal card'],['#markUndoToast[data-undo-for=card] button','undo card'],
     ['#flashcardContext','card context'],['.flashcard-sources a','card source'],['#dailyMemoryHook button','finish today'],
     ...byControl('notebook-mode',{highlights:'notebook highlights',notes:'notebook notes',places:'saved places',tables:'saved tables'}),
-    ['#notebookColour','filter colour'],['.nb-link','open notebook entry'],['.nb-row-actions','notebook actions'],
-    ['#notebookRowMenu [data-remove]','remove entry'],['#notebookUndo button','undo removal'],['#bookmark','bookmark place'],
+    ['#notebookColour','filter colour'],['.nb-link','open notebook entry'],['.nb-row-actions','remove entry'],
+    ['#markUndoToast[data-undo-for=entry] button','undo removal'],['#bookmark','bookmark place'],
     ['#markMore','more highlight actions'],['#markNoteToggle','highlight note'],['#markDelete','erase highlight'],
     ['#markErase','erase several'],['#pointChip','number highlight'],['#pointRestart','restart numbering'],['[data-ink]','highlight colour'],
+    ['#markUndoToast[data-undo-for=flag] button','undo flag removal'],['#numberHint>button','finish marking'],
     ['#markUndoToast button','undo mark'],['#keepFlashcards [value=keep]','keep card'],['#keepFlashcards [value=remove]','remove card'],
     ['[data-mark-key],[data-answer-highlight],[data-range],[data-marked]','highlight'],
     ['#fastScrollTop','jump to top'],['#fastScrollBottom','jump to end'],['#fastScrollTrack','fast scroll'],
@@ -473,6 +474,8 @@
     ['#chapterRows .chapter-name','open chapter'],['#chapterRows a','chapter questions'],['[data-retry]','retry chapters'],
     ['#chapterResults a','open chapter result'],['[data-search-group]>summary','search group'],
     ...byControl('search-in',{summary:'search summaries',book:'search book',table:'search tables',question:'search questions'}),
+    ['#chapterHeader[data-library=drugs] #findToggle','find medicine'],['.answer-strip button','open key point'],
+    ['.exam-return button','back to question'],['.reading-practice-chapter','practice chapter'],
     ['#findToggle','find'],['#findClose','close find'],['#findPrevious','previous match'],['#findNext','next match'],
     ['#chapterSearch','chapters search'],['#notebookSearch','notebook search'],['#drugSearch','medicines search'],
     ['#findText','page search'],['[data-chapter-question-search]','question search'],['.question-search input','find questions'],
@@ -559,9 +562,21 @@
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
     const kept=new Set(['answer','mark','note','flag','exam result','backup result']);
+    // Only changes are useful. The export's device snapshot describes the end, not the earlier screen.
+    let lastDisplay;
+    function display(){
+      if(!includeStudyDetails||document.hidden||!active)return;
+      const {textSize,theme}=document.documentElement.dataset;
+      const state=[innerWidth,innerHeight,['small','medium','large'].includes(textSize)?textSize:null,
+        ['light','dark'].includes(theme)?theme:null];
+      if(lastDisplay&&state.every((v,i)=>v===lastDisplay[i]))return;
+      lastDisplay=state;
+      step('display',...state);
+    }
     let soon=0;
     const step=(event,...fields)=>{
       if(!includeStudyDetails)return;
+      if(event==='start'||event==='screen'||event==='question'||event==='came back')display();
       const path=row().path||=[];
       if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
       path.push([Date.now(),event,...fields]);
@@ -569,6 +584,8 @@
       // An answer, a mark or a flag is written within a second. The ten-second write would lose it when the app closes hard.
       if(kept.has(event)&&!soon)soon=setTimeout(()=>{soon=0;if(active&&!document.hidden){tick();saveExposure();flush();}},800);
     };
+    addEventListener('resize',()=>{if(active&&lastDisplay&&
+      (innerWidth>innerHeight)!==(lastDisplay[0]>lastDisplay[1]))display();});
     let newAnswer;
     function trackAttempt(id,token,choice){newAnswer={id,token,choice:includeStudyDetails?choice:null};}
     function resumeAttempt(id,token){
@@ -906,6 +923,8 @@
     }
     document.addEventListener('change',event=>{
       const el=event.target;
+      if(active&&el.id==='notebookColour'&&['','yellow','blue','green','pink','purple'].includes(el.value))
+        step('filter','notebook colour',el.value==='green'?'underline':el.value||'all');
       if(meta.read&&el.matches?.('[data-read-toggle]')&&el.checked)inc(reading(),'read');
     });
     const track={
@@ -1289,6 +1308,8 @@
       }catch{return false}
     }
     function describe(r){
+      // A background tab can commit an older batch after a newer tab. Sort only the copy being read.
+      if(r.path)r.path.sort((a,b)=>a[0]-b[0]);
       for(const o of Object.values(r.s||{})){
         o.t=seconds(o.t||0);
         if(o.z)o.z=seconds(o.z);
@@ -1379,7 +1400,17 @@
         if(node.closest?.('#imageZoom,#tableViewer'))return;
         const owner=node.closest?.(target);
         const place=names[owners.findIndex(s=>owner?.matches(s))];
-        fault('miss '+(place&&place!=='Side panel'?place:name||'Reader background'),spot);
+        // Do not infer intent or copy text from the page. Keep the closest fixed control name sampled near the tap.
+        const [x,y]=spot;
+        let near='';
+        for(const r of [10,22,34]){
+          for(const [dx,dy] of [[0,-r],[0,r],[-r,0],[r,0]]){
+            const [button,action]=controlFor(document.elementFromPoint(x+dx,y+dy));
+            if(button){near=action;break;}
+          }
+          if(near)break;
+        }
+        fault('miss '+(place&&place!=='Side panel'?place:name||'Reader background'),[x,y,innerWidth,innerHeight,near]);
         return;
       }
       if(el.matches('.table-close,.zoom-close,.sheet-close,#closePanel,button[value=cancel]')||label.startsWith('close ')){
@@ -1388,7 +1419,8 @@
       inc(row().c||={},label);
       // Answers, crossed-out choices and links out of a question have steps of their own.
       if(!['answer','cross out','chapter from answer'].includes(label)){
-        const o=el.dataset,chosen=o.size||o.themeChoice||o.font||o.ink||o.mode||o.notebookMode;
+        const o=el.dataset,chosen=o.size||o.themeChoice||o.font||(o.ink==='green'?'underline':o.ink)||o.mode||o.notebookMode;
+        if(o.size||o.themeChoice)requestAnimationFrame(display);
         step('tap',label,...(chosen?[chosen]:[]));
       }
       expectChange(el,label);
@@ -1454,6 +1486,25 @@
     return {track,report,adopt,clear,tap,activity,fault,route,settled,offered};
   }
   const usage=usageClock();
+  // The picture toolbar handles a real touch itself and suppresses the native click after a pinch.
+  document.addEventListener('touchend',e=>{
+    if(!e.isTrusted||!e.defaultPrevented||!e.target.closest?.('#imageZoom .zoom-bar button'))return;
+    const [el,label]=controlFor(e.target);
+    if(el)usage.tap(el,label,e.target);
+  },{passive:true});
+  let fingers;
+  const spread=e=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
+  document.addEventListener('touchstart',e=>{
+    if(e.touches.length!==2){fingers=null;return;}
+    const viewer=e.target.closest?.('#imageZoom .zoom-stage,#tableViewer[data-layout=grid] .table-scroll');
+    fingers=viewer&&e.isTrusted?{start:spread(e),kind:viewer.closest('#imageZoom')?'figure':'table'}:null;
+  },{passive:true,capture:true});
+  document.addEventListener('touchmove',e=>{
+    if(!fingers||!e.isTrusted||e.touches.length!==2)return;
+    const delta=spread(e)-fingers.start;
+    if(Math.abs(delta)<12)return;
+    usage.track.step('pinch',fingers.kind,delta>0?'enlarge':'reduce');fingers=null;
+  },{passive:true,capture:true});
   const remember=type=>keep(events,{at:stamp(),type,...context()});
   document.addEventListener('click',e=>{
     const [el,label]=controlFor(e.target);
@@ -1508,7 +1559,7 @@
       if(row!==current||before!==input||!el.isConnected)return;
       const landed=round(el.scrollTop);
       if(Math.abs(landed-wanted)>3){
-        usage.fault('scroll did not land');
+        usage.fault('scroll did not land',[round(wanted),landed]);
         keep(restores,{at:stamp(),...where,place,wanted:round(wanted),landed},12);
       }
     },400));
