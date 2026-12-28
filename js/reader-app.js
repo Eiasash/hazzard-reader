@@ -602,7 +602,7 @@ function displayPane(name,snap=null){
   if(primary){delete chapterHeader.dataset.library;libraryHeader.hidden=true;}
   panel.removeAttribute('role');
   if(modalContents)panel.setAttribute('aria-modal','true');else panel.removeAttribute('aria-modal');
-  document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary||modalContents,modalContents);sectionTitle.textContent=name==='syllabus'?'Required syllabus 2026':pane.dataset.title;
+  document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary||modalContents,modalContents);sectionTitle.textContent=pane.dataset.title;
   if(!panel.open){
     panel.show();
     if(name==='notebook'&&!notebookEmpty.hidden&&notebookEmpty.contains(document.activeElement)){
@@ -1344,8 +1344,8 @@ function blockTextMap(block,figureTitle=false){
   let text='',points=[],node,space=false,line;
   while(node=walker.nextNode()){
    // Two lines of one table cell have no space between them in the page.
-   const own=node.parentElement.closest('.cell-line');
-   if(own!==line&&text&&!space){text+=' ';points.push({node,offset:0});space=true;}
+   const own=node.parentElement.closest('.cell-line'),first=node.previousSibling?node:node.parentElement;
+   if((own!==line||first!==block&&first.previousSibling?.nodeName==='BR')&&text&&!space){text+=' ';points.push({node,offset:0});space=true;}
    line=own;
    for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
   }
@@ -1958,7 +1958,7 @@ if(matchMedia('(pointer: coarse)').matches){
     if(!refreshing&&!indicator.hidden)indicator.hidden=true;
   }
   async function refresh(){
-    refreshing=true;
+    refreshing=true;window.HazzardDebug?.step('pulled to refresh');
     indicator.textContent='Refreshing…';
     indicator.hidden=false;
     try{
@@ -2144,7 +2144,7 @@ addEventListener('hazzard-today-progress',event=>paintTodayProgress(event.detail
 // The test or past paper stopped last opens where it was left, and its clock goes on from there.
 const timeLeftLabel=seconds=>{
   const minutes=Math.floor(seconds/60),hours=Math.floor(minutes/60);
-  return (hours?hours+':'+String(minutes%60).padStart(2,'0'):minutes?minutes+' min':'Under 1 min')+' left';
+  return (hours?hours+' h'+(minutes%60?' '+minutes%60+' min':''):minutes?minutes+' min':'Under 1 min')+' left';
 };
 async function refreshPracticeRows(){
   // Once a day: gone when today's ten are done.
@@ -2669,7 +2669,8 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     return false;
   }
   const priorURL=activeURL;
-  const reload=!priorURL&&performance.getEntriesByType('navigation')[0]?.type==='reload';
+  // An app the phone ended in the background comes back as back_forward: he left nothing, so it opens like a refresh.
+  const reload=!priorURL&&['reload','back_forward'].includes(performance.getEntriesByType('navigation')[0]?.type);
   const activeSnap=snap||state?.hazzardSnapshot||null;
   if(media?.dialog?.open&&url.href!==media.dialogURL)media.dialog.close();
   const requested=url.href;router.canonical(url);

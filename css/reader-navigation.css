@@ -189,7 +189,7 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
  .sim-submit-sheet::backdrop {background:#0006}
  .exam-start-card label {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
  #storageProtectionHelp {display:block;margin-block:6px}
- .home-ring>span>small {display:block;font-size:var(--type-small)}
+ .home-ring>span>small {font-size:inherit}
 #mcqViewport .sim-tools>[data-sim=flag] {font-size:1.25em}
 #mcqViewport .sim-tools>[data-sim=flag][aria-pressed=true] {color:var(--exam)}
 body #mcqViewport .question-counter:not(.mcq-question-toolbar > *),

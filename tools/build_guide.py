@@ -206,7 +206,7 @@ def steps(page, url):
     centre(control('#stats-overview'))
     yield ('See how you are doing',
            'The ring shows how many past exam questions you got right at the first try. The bars show how many you have answered.',
-           (49,435), [control('#stats-overview .home-ring')])
+           (49,435), [control('#stats-overview .home-ring svg')])
 
     go('?chapter=43s&focus=revision')
     page.locator('#chapterHeader .chapter-switch').wait_for()
@@ -277,7 +277,7 @@ def steps(page, url):
     save=control('#backupNotebook')
     centre(save)
     yield ('Back up your work',
-           'In Settings, open Backup and tap Save file. The file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept. The report stays with the old device.',
+           'In Settings, open Backup and tap Save file. The file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept.',
            228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):
@@ -343,6 +343,7 @@ PAGE = '''<!doctype html>
 <link rel="stylesheet" href="css/reader-fonts.css">
 <style>
 *{box-sizing:border-box}
+:root{--app-column:100%;--app-gutter:max(var(--gutter),var(--safe-side));--row-pad-inline:12px;--s1:4px;--s2:8px;--s3:12px}
 body{margin:0;background:var(--page);color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui)}
 main{max-width:500px;margin:0 auto;padding:var(--heading-gap) max(var(--gutter),env(safe-area-inset-right)) calc(3.75rem + env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-left))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}

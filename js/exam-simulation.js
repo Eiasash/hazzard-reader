@@ -321,7 +321,8 @@ window.HazzardSimulation = (() => {
         return (score?.blank?'<div class="sim-blank-row">'+row+removeButton(score.id,score)+'</div>':row)+
           (score&&!active&&!score.stored?'<div data-score-for="'+sitting+'" hidden><p>'+esc(date(score.at))+'</p><button type="button" data-exam-sitting="'+sitting+'" '+(session&&session.status!=='submitted'?'disabled':'')+'>Sit again</button></div>':'');
       }).join('');
-      return '<section aria-label="Exam sittings">'+rows+'</section>'+historyHTML(v,olderBlanks,true);
+      const open=session&&session.status!=='submitted'?'<p class="meta sim-one-open">'+esc(label(session.sitting))+' is open. Finish it, or discard it under Pause, before you start another paper.</p>':'';
+      return open+'<section aria-label="Exam sittings">'+rows+'</section>'+historyHTML(v,olderBlanks,true);
     }
     function appealHTML(s){const byId=new Map(all.map(q=>[q.id,q]));return appealIds(s.sitting).map(id=>{const q=byId.get(id),note=appealNote(q,s.sitting);return note?'<p>Q'+q.examNumber+' · '+esc(note)+'</p>':'';}).join('');}
     function outcomes(s){
@@ -373,9 +374,9 @@ window.HazzardSimulation = (() => {
       ensureRefs();
       const r=v.history[s.id],practice=practiceIds(s),answered=Object.keys(s.answers).length;
       const unscored=answered-r.correct-practice.length,blank=s.ids.length-answered;
-      const detail=blank?'<p>'+practice.length+' missed · '+unscored+' not scored · '+blank+' not answered</p>':
+      const detail=blank?'<p>'+[[practice.length,'missed'],[unscored,'not scored'],[blank,'not answered']].filter(([n])=>n).map(row=>row.join(' ')).join(' · ')+'</p>':
         unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored.</p>':'';
-      return scoreHTML(r,s,(s===archive?'<p class="meta">'+esc(date(r.at))+'</p>':'')+detail+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
+      return scoreHTML(r,s,(s===archive?'<p class="meta">'+esc(date(r.at))+'</p>':'')+detail+'<p class="meta">Time taken: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (appealHTML(s)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':''),
         [{label:(blankSubmission(s)?'Review questions':'Review answers')+' ('+s.ids.length+')',attrs:'data-sim="review"'},
           practice.length?{label:'Practise what you missed ('+practice.length+')',attrs:'data-sim="practice-missed"'}:null,
@@ -465,7 +466,7 @@ window.HazzardSimulation = (() => {
             (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?(isScored?'<p class="mcq-result'+(isScored&&choice!==undefined?(accepted.includes(choice)?' correct':' wrong'):'')+'" role="status">'+(choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+'</p>':'')+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+HazzardMCQ.explanationSection(q,q.o.map((_,i)=>i))+'<p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'</p>':'')+(done?notes.html(q):'')+
              '<div class="sim-actions"><button type="button" data-sim="prev" '+(s.position===0?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button type="button" data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next question'+HazzardIcon('arrow-right')+'</button></div>'+
             (exitAttempt===s.id&&!done?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-exit-title"><h2 id="sim-exit-title">Pause this exam?</h2><p>Your answers, marks and remaining time will be saved.</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="keep-exit">Pause and leave</button><button type="button" data-sim="cancel" autofocus>Continue exam</button><button type="button" data-sim="discard-exit">Discard this attempt</button></div></dialog>':'')+
-            (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+unansweredCount+' of '+s.ids.length+' questions unanswered.'+(flaggedCount?' '+flaggedCount+' marked.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
+            (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+(unansweredCount?unansweredCount+' of '+s.ids.length+' questions not answered.':'All '+s.ids.length+' questions answered.')+(flaggedCount?' '+flaggedCount+' marked.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
         const duration=host.querySelector('[data-sim-start] input[name=duration]');

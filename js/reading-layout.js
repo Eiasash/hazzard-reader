@@ -194,8 +194,9 @@ window.HazzardReading = (() => {
         }
       }else put(sourceLabel(cite),null);
       if(cite.matches('.study-source-cite')&&!/^\s*[([]/.test(cite.textContent)){
-        const following=cite.nextSibling?.textContent||'';
-        if(/^\s*(?:recommend|describ|report|lists?\b|state|suggest|found|advise)/i.test(following))
+        const following=cite.nextSibling?.textContent||'',before=cite.previousSibling?.textContent||'';
+        // Its name goes to the sources. A sentence that it opened keeps a subject, whatever the verb.
+        if(/^\s*(?:recommend|describ|report|lists?\b|state|suggest|found|advise)/i.test(following)||/(?:^|[.!?:]\s+)$/.test(before)&&/^\s+\p{Ll}/u.test(following))
           cite.after(meta('span','reading-attribution',/^Harrison|^Hazzard|^Ham[’']/i.test(cite.textContent)?'The textbook':'The authors'));
       }
       cite.classList.add('reading-source-former');

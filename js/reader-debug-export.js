@@ -538,6 +538,7 @@
       const week=summary['7d'];
       week.medianAfterWrongSec=details.lastSeven.medianWrongReasonSec;
     }
+    let joined=0;
     for(const r of days){
       for(const item of r.marks||[]){delete item.words;if(item.c==='green')item.c='underline';}
       for(const a of values(r.r)){
@@ -548,7 +549,9 @@
       if(r.path){
         const final=new Map();
         for(const entry of r.path)if(entry[1]==='search')final.set(entry[2],entry);
+        const all=r.path.length;
         r.path=r.path.filter(entry=>entry[1]!=='search'||final.get(entry[2])===entry);
+        joined+=all-r.path.length;
       }
       for(const v of values(r.s)){delete v.m;delete v.h;}
       for(const q of values(r.q))delete q.p;
@@ -558,7 +561,7 @@
     for(const day of span)merge(controls,day.c);
     const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
     return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
-      omitted:{localRows:source.omitted||0,days:0,weeks:0},days};
+      omitted:{localRows:source.omitted||0,days:0,weeks:0,joinedSearchSteps:joined},limitBytes:limit,days};
   }
   function serialize(out,usage){
     // Keep the original technical limits, then fill the remaining bytes

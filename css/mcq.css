@@ -118,7 +118,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-explanation strong{font-family:inherit;font-size:inherit;font-style:inherit;line-height:inherit;font-weight:600}
 
 /* Statistics navigation and compact disclosures. */
-.stats-page #stats-overview{margin-top:12px}
 .stats-page #stats-overview a{display:inline-flex;align-items:center;min-height:44px}
 
 /* The reader range marks and toolbar also annotate visible answer keys. */
@@ -183,7 +182,7 @@ body #mcqViewport :is(.mcq-question-toolbar,.review-progress,.mcq-explanation-he
 }
 #mcqViewport :is(.mcq-question-toolbar,.review-progress) .mcq-question-tools>button{justify-content:end}
 body #mcqViewport .review-progress .mcq-question-tools.action-bar{flex-wrap:nowrap;gap:8px}
-body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hidden]){
+body #mcqViewport :is(.mcq-question-toolbar,.review-progress) .mcq-question-tools.action-bar>button:not([hidden]){
   padding:0 2px;gap:5px;font:600 13px/18px var(--ui);justify-content:center
 }
 #mcqViewport :is(.mcq-question-toolbar,.review-progress,.mcq-explanation-head,.mcq-topic-label) .mcq-pill::before{content:none}

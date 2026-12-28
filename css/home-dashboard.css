@@ -17,16 +17,20 @@ body #desk .dashboard-resume {
 #desk .dashboard-resume h3 {grid-column:1;margin:0;color:var(--ink);font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
 #desk .dashboard-resume:has(.eyebrow:not([hidden])) .resume-actions {grid-row:2 / span 2}
 #desk .resume-actions {grid-column:2;grid-row:2;display:inline-flex;align-items:center;gap:4px;min-height:32px;font:500 var(--page-size)/var(--menu-row-line) var(--ui);color:var(--accent)}
-body :is(#desk,#statsViewport) .home-coverage {display:flex;align-items:center;gap:12px;margin:0;padding:7px;min-height:0;color:var(--ink);text-decoration:none;font:400 var(--type-small)/1.35 var(--ui)}
-:is(#desk,#statsViewport) .home-ring {display:grid;flex:0 0 auto;min-width:60px;white-space:nowrap;justify-items:center;gap:2px;font:400 var(--type-small)/1.25 var(--ui);text-align:center}
-:is(#desk,#statsViewport) .home-ring svg {display:block;width:60px;height:60px}
+/* The ring stands beside the bars, and its caption takes one line under both. */
+body :is(#desk,#statsViewport) .home-coverage {display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0;padding:2px 7px 4px;min-height:0;color:var(--ink);text-decoration:none;font:400 var(--type-small)/1.35 var(--ui)}
+:is(#desk,#statsViewport) .home-ring {display:contents}
+:is(#desk,#statsViewport) .home-ring svg {display:block;width:60px;height:60px;margin-inline-start:4px}
+:is(#desk,#statsViewport) .home-ring>span {order:2;flex:1 0 100%}
+:is(#desk,#statsViewport) .home-ring>span>small::before {content:' · '}
+:is(#desk,#statsViewport) .home-ring br {display:none}
 :is(#desk,#statsViewport) .home-ring circle {fill:none;stroke-width:10}
 :is(#desk,#statsViewport) .home-ring .stats-ring {stroke:var(--rule)}
 :is(#desk,#statsViewport) .home-ring .stats-arc {stroke:var(--accent);animation:home-ring-entry .75s ease-out}
 :is(#desk,#statsViewport) .home-ring text {fill:var(--ink);font:600 23px var(--ui)}
-:is(#desk,#statsViewport) .home-bars {flex:1;display:grid;gap:clamp(4px,1.2dvh,12px);min-width:0}
+:is(#desk,#statsViewport) .home-bars {order:1;flex:1;display:grid;gap:clamp(4px,1.2dvh,12px);min-width:0}
 :is(#desk,#statsViewport) .home-bars-title {font:700 var(--small-size)/var(--small-line) var(--ui);color:var(--title)}
-:is(#desk,#statsViewport) .home-bar {display:grid;grid-template-columns:auto minmax(min-content,1fr) auto;gap:1px 6px;align-items:center}
+:is(#desk,#statsViewport) .home-bar {display:grid;grid-template-columns:auto minmax(min-content,1fr) auto;gap:2px 4px;align-items:center}
 :is(#desk,#statsViewport) .home-bar>span {overflow-wrap:normal;word-break:normal}
 :is(#desk,#statsViewport) .home-bar .ic {width:14px;height:14px;color:var(--muted)}
 :is(#desk,#statsViewport) .home-bar [id$="Count"] {font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
@@ -71,20 +75,10 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 :is(#desk,#statsViewport) .home-progress-card {flex:none;display:flex;flex-direction:column}
 #statsViewport .home-progress-title {display:none}
 #desk .home-progress-title {margin:0 calc(var(--home-card-inset) - var(--s1)) 4px}
-/* The ring stands beside the bars, and its caption takes one line under both. */
-body #desk .home-coverage {flex-wrap:wrap;gap:4px 10px;padding:2px 7px 4px}
-#desk .home-ring {display:contents}
-#desk .home-ring svg {margin-inline-start:4px}
-#desk .home-bars {order:1}
-#desk .home-ring>span {order:2;flex:1 0 100%;text-align:start;white-space:normal}
-#desk .home-ring>span>small {display:inline}
-#desk .home-ring>span>small::before {content:' · '}
-#desk .home-ring br {display:none}
-#desk .home-bar {gap:2px 4px}
-#desk .home-bar>:is(span:nth-child(2),[id$="Count"]) {white-space:nowrap}
+:is(#desk,#statsViewport) .home-bar>:is(span:nth-child(2),[id$="Count"]) {white-space:nowrap}
 @media (max-width:359px) {
-  #desk .home-bar {grid-template-columns:auto 1fr}
-  #desk .home-bar [id$="Count"] {grid-column:2}
+  :is(#desk,#statsViewport) .home-bar {grid-template-columns:auto 1fr}
+  :is(#desk,#statsViewport) .home-bar [id$="Count"] {grid-column:2}
 }
 :is(#desk,#statsViewport) .home-meter i {transition:width .6s ease;background:var(--accent)!important}
 @media(prefers-reduced-motion:reduce){:is(#desk,#statsViewport) .home-meter i{transition:none}}
@@ -110,6 +104,7 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #homeScore {display:block;min-width:0;color:inherit;text-decoration:none}
 #homeScore[hidden] {display:none}
 #stats-overview {display:grid;gap:var(--s1);min-width:0}
+#statsViewport>.stats-page {padding-block-start:10px}
 
 #desk #homeRecent li {background:none!important}
 #desk #homeRecent li+li {border-block-start:1px solid var(--line)}

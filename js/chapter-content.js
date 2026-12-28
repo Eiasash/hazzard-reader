@@ -81,7 +81,11 @@ function smoothPageMarkers(copy){
   }
 }
 
- const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
+ // Two lines of one cell have no space between them in the markup. Without one their words stand glued, in a result and to a search.
+ const searchText=node=>{
+  if(node.querySelector?.('br,.cell-line')){node=node.cloneNode(true);for(const line of node.querySelectorAll('br,.cell-line'))line.before(' ');}
+  return node.textContent.replace(/\s+/g,' ').trim();
+ };
  const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'<>≤≥±≈=→←↑↓↔+-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
  // Display only: no space just inside a bracket ("( Rheumatoid arthritis )" shows "(Rheumatoid arthritis)"); the stored
  // text is unchanged. The one rule for question text (rich in js/mcq.js) and Hebrew blocks (isolateMixedText).

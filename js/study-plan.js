@@ -121,9 +121,9 @@ window.HazzardPlan = (() => {
   function inputDate(text){
     const value=text.trim();
     if(!value)return null;
-    const m=value.match(/^(\d{2})(\d{2})(\d{4})$/)||value.match(/^(\d{1,2})[./-](\d{1,2})[./-](\d{4})$/);
+    const m=value.match(/^(\d{2})(\d{2})(\d{4}|\d{2})$/)||value.match(/^(\d{1,2})[./-](\d{1,2})[./-](\d{4}|\d{2})$/);
     if(!m)return undefined;
-    const iso=m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');
+    const iso=(m[3].length===2?'20':'')+m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');
     return dateOK(iso)?iso:undefined;
   }
   function syncSettings(reset = false) {
@@ -132,6 +132,7 @@ window.HazzardPlan = (() => {
     if (reset===true) {
       delete input.dataset.draft;
       input.removeAttribute('aria-invalid');
+      document.getElementById('examDateSave').hidden=!input.form.classList.contains('settings-active-section');
     }
     try { checkReadable(); } catch {
       if (!input.dataset.draft && document.activeElement !== input) input.value = '';
@@ -143,9 +144,9 @@ window.HazzardPlan = (() => {
     if(input.dataset.draft)return;
     note.removeAttribute('role');
     const value = examDate() || '', left = daysLeft();
-    // A valid date may have been entered with dots or digits alone.
+    // A valid date may have been entered with dots, a short year or digits alone. Saving it shows it in full.
     // Background status updates leave both that spelling and an invalid draft intact.
-    if ((reset===true || document.activeElement !== input) && inputDate(input.value)!==(value||null)) input.value = displayDate(value);
+    if (reset===true || document.activeElement !== input && inputDate(input.value)!==(value||null)) input.value = displayDate(value);
     clear.hidden = !value || input.form.classList.contains('settings-active-section');
     note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
     showPace(note, left);
@@ -200,15 +201,17 @@ window.HazzardPlan = (() => {
       syncSettings(true);
       return true;
     }
+    // A typed date is not saved yet: Save stands in the place of Clear until it is.
     input.addEventListener('input',()=>{
       input.dataset.draft='1';
+      document.getElementById('examDateSave').hidden=false;document.getElementById('examDateClear').hidden=true;
     });
     input.addEventListener('change',()=>{
       if(!countdown())persist(inputDate(input.value));
     });
     form.addEventListener('submit',event=>{
       event.preventDefault();
-      if(!countdown()){input.blur();return;}
+      if(!countdown()){if(input.dataset.draft)persist(inputDate(input.value));input.blur();return;}
       if(persist(inputDate(input.value)))HazzardRouter.go('?home=1');
       else input.focus();
     });

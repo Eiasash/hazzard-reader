@@ -412,7 +412,7 @@ async function searchChapters(groups,trial){
    const relevance=row=>row.titleMatch?-1:row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
    const examRank=id=>examYieldRank.get(String(id))??9999;
    // Within a reading view, exact wording precedes spelling suggestions.
-   const compare=(a,b)=>sourceOrder(a)-sourceOrder(b)||
+   const compare=(a,b)=>Number(!!a.extra)-Number(!!b.extra)||sourceOrder(a)-sourceOrder(b)||
        (a.focused&&b.focused?Number(a.source==='Book')-Number(b.source==='Book')||Number(b.view==='Revision')-Number(a.view==='Revision'):0)||Number(!!a.hit.guess)-Number(!!b.hit.guess)||relevance(a)-relevance(b)||Number(!!b.exam)-Number(!!a.exam)||examRank(a.chapter)-examRank(b.chapter)||
        bookOrder(a.chapter,b.chapter)||a.href.localeCompare(b.href);
    // The first matches are listed at once. Until every part is read the line says Searching with the count so far, so a
@@ -544,6 +544,9 @@ async function searchChapters(groups,trial){
       const first=summary&&id!=='articles'?blocks.indexOf('Key numbers'):-1;
       const next=first<0?-1:blocks.findIndex((_,i)=>i>first&&kinds[i]==='heading');
       const viewFor=i=>!summary?'Book':first>=0&&i>=first&&(next<0||i<next)?'Revision':'Summary';
+      // What the page adds from Ham's stands after its own text: the score itself before the two books compared.
+      const hams=summary?blocks.findIndex((text,i)=>kinds[i]==='heading'&&/^From Ham['’]s /.test(text)):-1;
+      const extra=(i,hit)=>hams>=0&&i>hams&&!hit.focused;
       for(const table of tables)for(const i of table.blocks)tableByBlock.set(i,table);
       for(let i=0;i<blocks.length;i++){
         const original=blocks[i];
@@ -570,7 +573,7 @@ async function searchChapters(groups,trial){
         if(found.has(text)||heading&&text===entry.title.replace(/ — Study$/i,''))continue;
         found.add(text);
         const view=viewFor(i);
-        add({...info,focused:hit.focused,text,hit:shownHit,heading,number:table||kind==='number',
+        add({...info,focused:hit.focused,extra:extra(i,hit),text,hit:shownHit,heading,number:table||kind==='number',
           source:table?'Table':question?'Question':view,href:passage(id,view,original,hit)});
       }
       for(const [table,hit] of tableHits){
@@ -579,7 +582,7 @@ async function searchChapters(groups,trial){
         const view=viewFor(hit.index);
         const caption=kinds[hit.index]==='table-title';
         const {text,hit:shownHit}=snippetMatch(blocks[hit.index],hit);
-        add({...info,text,focused:hit.focused,hit:shownHit,rowName:!caption?table.rowNames?.[hit.index]||'':'',
+        add({...info,text,focused:hit.focused,extra:extra(hit.index,hit),hit:shownHit,rowName:!caption?table.rowNames?.[hit.index]||'':'',
           heading:caption,number:true,source:view==='Revision'?view:'Table',
           href:passage(id,view,blocks[hit.index],hit),tableCaption:caption,view});
       }

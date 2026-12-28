@@ -797,14 +797,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+
           '<div class="mock-paper-tools" style="display:flex;flex-wrap:wrap;gap:8px;margin-block:4px"><button class="quiet" data-mcq="paper-score">Back to result</button><button class="quiet" data-mcq="builder">Create a test</button></div>'+statusBanners();
         }
-        const timed=timedRun();if(!timed&&paperConfirm==='leave')paperConfirm=null;
+        const timed=timedRun();
         const marked=history.state?.timedTestMarks?.includes(list[position]?.id)||false;
         return storageAlertHTML()+'<h1 class="practice-sr-title">Timed test</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(position+1)+' of '+list.length+'</span>'+
           (timed?'<span class="exam-countdown">Time left <strong data-mock-clock role="timer" aria-label="Time remaining">'+HazzardPlan.clock(timeLeft())+'</strong></span>':'')+'</div><div class="sim-tools">'+
           (timed?listButton(HazzardIcon('list')+'List'):'')+'<button type="button" data-mcq="end-paper" aria-label="Finish test" aria-expanded="'+(paperConfirm==='end')+'">Finish</button>'+
-          (timed?'<button type="button" data-mcq="leave-ask" data-sim="exit" aria-label="Pause and leave" aria-expanded="'+(paperConfirm==='leave')+'">Pause</button><button type="button" data-mcq="mark-test" aria-pressed="'+marked+'">'+HazzardIcon('flag')+'Mark</button>':'')+'</div></div>'+
+          (timed?'<button type="button" data-mcq="leave-ask" data-sim="exit" aria-label="Pause test">Pause</button><button type="button" data-mcq="mark-test" aria-pressed="'+marked+'">'+HazzardIcon('flag')+'Mark</button>':'')+'</div></div>'+
           (missing?'<p class="meta">'+missing+' saved questions are unavailable.</p>':'')+
-            (paperConfirm?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="test-confirm-title">'+(paperConfirm==='leave'?'<h2 id="test-confirm-title">Pause this test?</h2><p>Your answers and remaining time will be saved.</p><div class="sim-leave-actions"><button class="primary" data-mcq="leave-paper">Pause and leave</button>':'<h2 id="test-confirm-title">Submit test?</h2><p>'+ (list.length-selectedCount)+' unanswered.</p><div class="sim-leave-actions"><button class="primary" data-mcq="finish-paper">Finish test</button>')+'<button data-mcq="keep-paper" autofocus>Continue test</button></div></dialog>':'')+statusBanners();
+            (paperConfirm?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="test-confirm-title"><h2 id="test-confirm-title">Finish test?</h2><p>'+(list.length-selectedCount?(list.length-selectedCount)+' of '+list.length+' questions not answered.':'All '+list.length+' questions answered.')+'</p><div class="sim-leave-actions"><button class="primary" data-mcq="finish-paper">Finish test</button><button data-mcq="keep-paper" autofocus>Continue test</button></div></dialog>':'')+statusBanners();
       }
       if(todayMode){
         const progress=!bonusMode&&loaded&&!priorDay()?publishTodayProgress(items):HazzardMCQ.measure(list,stateFor);
@@ -844,10 +844,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       // its time left; an untimed test's is the time from start to finish.
       const clock=HazzardPlan.timer(),timed=clock&&clock.paperId===HazzardPlan.paperId(paper.ids)&&clock.start>=paper.startedAt-60000;
       const taken=timed?Math.min(clock.limit,((clock.pausedAt||paper.finishedAt)-clock.start)/1000):(paper.finishedAt-paper.startedAt)/1000;
-      const elapsed=paper.startedAt&&paper.finishedAt?'<p>Time taken · '+HazzardPlan.clock(Math.max(0,Math.round(taken)))+'</p>':'';
-       return HazzardSetComplete.html({screen:'Test result',title:'Your score',score:correct+' / '+total,notes:'<p>'+pct+'% correct · '+(missedCount-blank)+' missed · '+blank+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
+      const elapsed=paper.startedAt&&paper.finishedAt?'<p class="meta">Time taken: '+HazzardPlan.clock(Math.max(0,Math.round(taken)))+'</p>':'';
+       return HazzardSetComplete.html({screen:'Test result',title:'Your score',score:correct+' / '+total,notes:'<p>'+pct+'% correct'+(missedCount>blank?' · '+(missedCount-blank)+' missed':'')+(blank?' · '+blank+' not answered':'')+'</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
          missedCount?{label:(blank?'Retry missed or unanswered':'Retry missed')+' ('+missedCount+')',attrs:'data-mcq="retry-missed"'}:null,
-         {label:'Create a test',attrs:'data-mcq="builder"'},HazzardSetComplete.practice()]})+'<section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol class="directory-list"></ol></section>';
+         {label:'Create a test',attrs:'data-mcq="builder"'},HazzardSetComplete.practice()]})+'<section class="result-details"><h2>Score by chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol class="directory-list"></ol></section>';
     }
 
     // What a finished set offers next (after Review mistakes), most useful first. Today's cards and the review queue list their own.
@@ -1074,9 +1074,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       recoveringPlace ||= HazzardStorage.blocked(PLACE_KEY);
       requestAnimationFrame(savePracticePlace);
       // A running timed paper behaves like Exam simulation: exam chrome and the router's leave prompt.
-      // A paused timed test (Pause and leave, or the app left while it ran) shows its paused state until Resume.
+      // A paused timed test (Pause, or the app left while it ran) shows its paused state until Resume, and Back or a tab leaves it freely.
       const pausedTest=mockMode&&!building&&!!paper&&!paper.finished&&timedRun()&&!!HazzardPlan.timer()?.pausedAt;
-      if(mockMode)host.toggleAttribute('data-timed-paper',!building&&timedRun());
+      if(mockMode){
+        host.toggleAttribute('data-timed-paper',!building&&timedRun()&&!pausedTest);
+        host.toggleAttribute('data-paper-answers',!building&&reviewingPaper&&!!paper?.finished);
+      }
       if(mockMode&&building){syncCompanionMetadata(null);if(controller.active)onHeader?.('Create a test',false);renderBuilder();
          if(draft.scroll)host.scrollTop=draft.scroll;
          return;
@@ -1097,8 +1100,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(controller.active)onHeader?.(bankMode?collectionName():mockMode?(paper?.finished?(reviewingPaper?'Test answers':'Test result'):timedRun()?'Timed test':'Untimed test'):null,loaded&&!weakTopic&&!todayMode&&!conceptsMode&&!conceptCardId&&!paper?.finished&&!timedRun()&&searchable);
       if(pausedTest){
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><div class="timed-paused" role="status"><h1>Test paused</h1>'+
-          '<p>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+' · '+HazzardMCQ.measure(list,stateFor).done+' answered · <span data-mock-clock>'+HazzardPlan.clock(timeLeft())+' left</span></p>'+
-          '<p class="meta">The clock stopped when you left. Your answers are saved.</p><button class="primary" type="button" data-mcq="resume-timed">Resume</button></div></div>';
+          '<p>'+(paper.retry?'Retry · ':'')+'Question '+(position+1)+' of '+list.length+' · '+HazzardMCQ.measure(list,stateFor).done+' answered · <span data-mock-clock>'+HazzardPlan.clock(timeLeft())+'</span> left</p>'+
+          '<p class="meta">The clock has stopped. Your answers are saved.</p><div class="practice-result-actions"><button class="primary" type="button" data-mcq="resume-timed">Resume</button><button type="button" data-mcq="leave-paper">Leave the test</button></div></div></div>';
         return;
       }
       const keepQuestion=answerOnly&&q?.id===previousQuestionId;
@@ -1316,8 +1319,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         actions.querySelector('[data-mcq="next"]').disabled=nextDisabled;
         // Leave the stem, images, notes and navigation in place when the
         // selected option and its feedback are the only changed content.
-        for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .answer-strip,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time'))node.remove();
+        for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .answer-strip,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time,:scope > .mcq-review-remove'+(shown?',:scope > .cross-out-hint':'')))node.remove();
         content.querySelector('.mcq-options').insertAdjacentHTML('afterend',answerFeedback);
+        if(todayMode)content.insertAdjacentHTML('beforeend',HazzardMCQ.reviewRemoveLine(q,items));
         if(!topicWaits)content.querySelector('.mcq-topic-label [data-waits]')?.removeAttribute('data-waits');
       }else{
         content.innerHTML=questionBody(q,script,navigator,topicLabel,answerOptions(),
@@ -1897,6 +1901,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     listen(host,'scrollend',()=>{
        if(mockMode&&building&&host.querySelector('.mock-builder')&&host.scrollTop!==draft.scroll)rememberBuilder();
     },{passive:true});
+    function backToScore(){
+      const from=history.state?.mcqReviewFrom,at=history.state?.hazzardTrail;
+      if(from&&at?.sessionId===from.sessionId&&at.index>from.index){history.go(from.index-at.index);return;}
+      reviewingPaper=false;try{HazzardScreenResume.keep({mcqReviewingPaper:false});}catch{}
+      render();host.scrollTop=0;
+    }
+    listen(window,'popstate',()=>{
+      if(!mockMode||!loaded||!controller.active||building||!paper?.finished||new URLSearchParams(location.search).get('run')!=='1')return;
+      reviewingPaper=!!history.state?.mcqReviewingPaper;render();if(reviewingPaper)host.scrollTop=0;
+    });
     // Pause (the button, or the app leaving the screen: lock, app switch, discard, kill) saves the answers and the time
     // left. Full past papers keep their exam clock running.
     function pauseTimed(){
@@ -2049,8 +2063,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         render();host.scrollTop=0;return;
       }
       const list=visible();
-      if(action==='review'){reviewingPaper=true;position=Number(button.dataset.reviewPosition)||0;try{HazzardScreenResume.keep({mcqReviewingPaper:true});}catch{}render();host.scrollTop=0;return;}
-      if(action==='paper-score'){reviewingPaper=false;try{HazzardScreenResume.keep({mcqReviewingPaper:false});}catch{}render();host.scrollTop=0;return;}
+      if(action==='review'){
+        // Its own history entry, as in a past paper: Back from the answers returns to the result, where it was left.
+        HazzardRouter.commitUI(location.href,{...history.state,hazzardSnapshot:null,mcqReviewingPaper:true,mcqReviewFrom:history.state?.hazzardTrail||null},false);
+        reviewingPaper=true;position=Number(button.dataset.reviewPosition)||0;render();host.scrollTop=0;return;
+      }
+      if(action==='paper-score'){backToScore();return;}
       if(action==='retry-missed'){
         const missed=pick('mistakes',{list:list.filter(isScoredMockQuestion),stateOf:stateFor});
         startPaper(missed,paper.track,true);return;
@@ -2084,18 +2102,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         return;
       }
       if(action==='leave-ask'){
-        const next=paperConfirm==='leave'?null:'leave';
-         paperConfirm=next;paperConfirmTrigger=next?'leave-ask':null;render();
-        return;
+        paperConfirm=null;paperConfirmTrigger=null;pauseTimed();render();host.scrollTop=0;return;
       }
       if(action==='resume-timed'){
-        resumeTimed();render();return;
+        delete host.dataset.exitTo;resumeTimed();render();return;
       }
-      if(action==='leave-paper'){
-        pauseTimed();
-        paperConfirm=null;paperConfirmTrigger=null;delete host.dataset.timedPaper;
-        HazzardRouter.go(host.dataset.exitTo||'?practice=1');return;
-      }
+      if(action==='leave-paper'){HazzardRouter.go(host.dataset.exitTo||'?practice=1');return;}
        if(action==='next'||action==='prev'){
          if(weakTopic){
            if(action==='prev'){
@@ -2128,7 +2140,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           }
         }
         if(action==='next'&&position===list.length-1&&mockMode){
-          if(paper.finished&&reviewingPaper){reviewingPaper=false;try{HazzardScreenResume.keep({mcqReviewingPaper:false});}catch{}render();host.scrollTop=0;return;}
+          if(paper.finished&&reviewingPaper){backToScore();return;}
           if(list.some(x=>!stateFor(x).checked)){
              paperConfirm='end';paperConfirmTrigger='next';render();
             return;

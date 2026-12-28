@@ -265,7 +265,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1118" integrity="sha256-bTIC5man10yvcRp8gilgYRYzicXwlc/n6BZvHMoA4ak= sha256-2/jcQTKV9CRSCdA7KleibNjt5B+FTlm5IgetlscFaVY="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1118" integrity="sha256-voZ3Ck95ZPbErg+Jz3yKpz9goA0V/vGBlyFcGhGsrBg= sha256-Z3TUeqoJAF/2Ad4MzIwy06LBymjs3ACVutIyx2E93As="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
