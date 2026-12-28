@@ -67,6 +67,8 @@ After a fracture 20% break a bone again within the first year. Half do so within
 
 FRAX counts prednisone as 2.5 to 7.5 mg a day. Above 7.5 mg raise the risk of a major fracture by 15% and of a hip fracture by 20%<span class="study-source-link"> (UK guideline, 2024)</span>.
 
+FRAX uses only the hip. When the **spine** is worse, raise the risk of a major fracture by 10% for each full point of difference<span class="study-source-link"> (UK guideline, 2024)</span>.
+
 **Watch her walk**, because most of these bones break in a fall. She falls easily when she walks slower than 0.8 m/s, needs more than 14 seconds for Timed Up and Go, or cannot hold a semi-tandem stand for 10 seconds. The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">walking tests by purpose</a>.
 
 The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, walking across a room, getting up from a chair, climbing 10 steps, and falls in the last year.
@@ -145,7 +147,7 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 | The drug | Dose, effect, trap |
 |---|---|
-| **Alendronate** | 70 mg by mouth once a week. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
+| **Alendronate** | 70 mg by mouth once a week. She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
 | **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. |
 | **Zoledronic acid** | 5 mg into a vein once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
 | **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
