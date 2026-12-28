@@ -830570,12 +830570,6 @@
       "firstSix": "A temporal artery biopsy followed by",
       "sha256": "b77135a3793d6b38d9c8f8618c5844ae90da867701b03fd1e7d774c9d1734c15"
     },
-    "question/mcq-7d615199fa1b9e9e431c4259/option/2@c434baad28791a60342adeece8a166687f173bee7dde84a4120d4c3866cfd8c4": {
-      "source": "Harrison 22e",
-      "locator": "p. 115",
-      "firstSix": "E GLAUCOMA Glaucoma may present with",
-      "sha256": "c676ba438d6f719a23825d0786cc92011e911f05fcdbdeaa53694fc39be2d8e9"
-    },
     "question/mcq-7d615199fa1b9e9e431c4259/option/3@c1df20a2ee7d3593adc03695a03cbbef9cf29c352cc2240d7fd70c7c5e54970e": {
       "source": "Harrison 22e",
       "locator": "p. 115",
@@ -920608,12 +920602,6 @@
       "firstSix": "Superficial lesions that do not involve",
       "sha256": "2b6f5cd8e5c753678c6ea3dd27ba3d27716dd117dd9654d8346744ef63e6f226"
     },
-    "question/mcq-0376e747a6acc4e87fb7d8ea/option/0@d8c5ff5ef905028fe11b1ad7d72174400637544f38318085f2f0e56f7da692b7": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Guidance Onset is abrupt and cognitive",
-      "sha256": "763a3bf59893aea6cb6bcf73ac807ab6100896575ed610c28cac4ce61fbe173b"
-    },
     "question/mcq-0376e747a6acc4e87fb7d8ea/option/1@117d38f68a956002fff6f4dfc3fddc698740c145cf8d5fbabde97d316a3b000f": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 4",
@@ -941574,12 +941562,6 @@
       "firstSix": "Pending the availability of diagnostic data",
       "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
     },
-    "question/mcq-b0d89d8a46116a81fe73db67/option/0@61b46adc60b37d4e4e8f0deac4bc5eb4e5a111666857a22bb87ccbe230b860fc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1045",
-      "firstSix": "Pending the availability of diagnostic data",
-      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
-    },
     "question/mcq-b0d89d8a46116a81fe73db67/option/0@840d7d8073ac6e6ef071051380e5f6abbd7534b635c53cd8d06de3405b627349": {
       "source": "Harrison 22e",
       "locator": "p. 1045",
@@ -956885,6 +956867,18 @@
           "sha256": "48709b42fe73f255f3f0a61a2bc70c0626dba6cd37ab76eddc8e7b1143442ef3"
         }
       ]
+    },
+    "question/mcq-7d615199fa1b9e9e431c4259/option/2@78798e18eda2c5b7e600c56cef9b871699316dda2c107dddf9e76aa7a6e8e172": {
+      "source": "Harrison 22e",
+      "locator": "p. 115",
+      "firstSix": "A temporal artery biopsy followed by",
+      "sha256": "b77135a3793d6b38d9c8f8618c5844ae90da867701b03fd1e7d774c9d1734c15"
+    },
+    "question/mcq-b0d89d8a46116a81fe73db67/option/0@0d2e877261d34b0af4788a3259a1d5624d2fc6e533ba7bd9f56343ff40609c04": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Pending the availability of diagnostic data",
+      "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
     }
   },
   "corrections": {
@@ -959882,7 +959876,7 @@
     },
     "question/mcq-0376e747a6acc4e87fb7d8ea": {
       "issue": "explback/mcq-0376e747a6acc4e87fb7d8ea",
-      "change": "278391e9ef2645a642a73fb453dcdd94a353c2eccd7bb572ee7c34aee5259ab4"
+      "change": "947568f424dbde8aeb1ba3d17e1092fa4bb522c79b9aefaac2acd47c01f0025f"
     },
     "question/mcq-038df4be37bfd5a12c01f598": {
       "issue": "explback/mcq-038df4be37bfd5a12c01f598",
@@ -973294,7 +973288,7 @@
     },
     "question/mcq-7d615199fa1b9e9e431c4259": {
       "issue": "explback/mcq-7d615199fa1b9e9e431c4259",
-      "change": "f485d6359351d5d50b917eb226c08e3321892460a578171924203bf5b495423c"
+      "change": "f58ea866aa6e723e32a12ea1d10d12fdbdfc4e6e7dc413fb2507ae8a7eba490f"
     },
     "question/mcq-7d65ccd729c0f8ac8a37e020": {
       "issue": "parked-unchecked-16.12.2026",
@@ -978726,7 +978720,7 @@
     },
     "question/mcq-b0d89d8a46116a81fe73db67": {
       "issue": "explback/mcq-b0d89d8a46116a81fe73db67",
-      "change": "811d0374852727ffcb0926e7d6aac3c02ca309739201d2daf44f4f890c1346f5"
+      "change": "149ce9f5846b2cba09f99eab155979c0d0e8320a9a3019e6e210c72ec64f8e1d"
     },
     "question/mcq-b0d94cb18b71551a1333fa84": {
       "issue": "parked-unchecked-16.12.2026",
