@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1117",
+      "date": "2026-12-28",
+      "changes": [
+        "Corrections in 36 explanations after a second reading against the book and the guidelines: exact limits (from, above, up to), the conditions of a drug, and what comes first in an emergency."
+      ]
+    },
+    {
       "version": "v1116",
       "date": "2026-12-28",
       "changes": [
