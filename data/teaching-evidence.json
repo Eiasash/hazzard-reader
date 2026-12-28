@@ -800800,12 +800800,6 @@
         }
       ]
     },
-    "question/mcq-0483a63db9279ee11472c648/option/3@32fb21cda1becf7870937fb26f3de91bf1a51e1d8b253f96f265157481c2eaee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 915",
-      "firstSix": "Currently there are no established preventive",
-      "sha256": "64e21ab4b4a76719787ce3e6dbd9985ebeb9a3669e817bde394175e56dd7ff1b"
-    },
     "question/mcq-0483a63db9279ee11472c648/option/3@a0217d1066a0a17aa17879b780620fc4d8afc2d6aa2be812f9489c9b555524f0": {
       "source": "Hazzard 8e",
       "locator": "p. 907",
@@ -805055,12 +805049,6 @@
       "locator": "p. 907",
       "firstSix": "MCI patients who have impairment in",
       "sha256": "6835e58859520e1ddc62816cc9056b730751c7b36612f749ceecd9e0ad473126"
-    },
-    "question/mcq-7b58f76782234650b2b31fd8/option/0@12cfa05318edc8309c795a5590dc854a1f738655719f0251d35ad8038cd9fa63": {
-      "source": "Hazzard 8e",
-      "locator": "p. 915",
-      "firstSix": "Currently there are no established preventive",
-      "sha256": "64e21ab4b4a76719787ce3e6dbd9985ebeb9a3669e817bde394175e56dd7ff1b"
     },
     "question/mcq-7b58f76782234650b2b31fd8/option/0@3656adcb9ac102db84209fd36a61b51760e77a5c9b79f12d67b254a17bf36d20": {
       "source": "Hazzard 8e",
@@ -878879,6 +878867,34 @@
           "sha256": "97ffafd218b060b4948bfdc207a480102d6cf6bf7aacd9381abc36a9b4ef81cc"
         }
       ]
+    },
+    "question/mcq-0483a63db9279ee11472c648/option/3@f4a0a969c95fdc9c34d6a0f8530fcc02395d7537821dbbf95a1cb2012d460c96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
+      "also": [
+        {
+          "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
+          "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2"
+        }
+      ]
+    },
+    "question/mcq-7b58f76782234650b2b31fd8/option/0@e343a3b7f0afac2ec188b395aa5f2977591dd6887cf895799c4bc8f39d75e7fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5",
+      "also": [
+        {
+          "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
+          "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2"
+        }
+      ]
     }
   },
   "corrections": {
@@ -882012,7 +882028,7 @@
     },
     "question/mcq-0483a63db9279ee11472c648": {
       "issue": "explback/mcq-0483a63db9279ee11472c648",
-      "change": "476959c7b3c7b99080997fdec302fe06e44fbcc08685d2dae6b052d4a68a21c2"
+      "change": "3cb1c7dc93620a8be9059520ca2c39f24b90f6359097fd68e4d1d4f9e69a5ea6"
     },
     "question/mcq-049b9ddc025b8cdb42f9eb0c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -895064,7 +895080,7 @@
     },
     "question/mcq-7b58f76782234650b2b31fd8": {
       "issue": "explback/mcq-7b58f76782234650b2b31fd8",
-      "change": "028da2cebcc73c47bfb7be119ec0f9127560329023864a635fb683a855289a54"
+      "change": "acf6f944e376032f278dfebe71783d11360162ac8ecd6a56c441df8874b8cea1"
     },
     "question/mcq-7b5d4e08c648664a6211e2d4": {
       "issue": "explback/mcq-7b5d4e08c648664a6211e2d4",
