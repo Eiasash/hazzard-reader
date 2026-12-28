@@ -517,7 +517,7 @@ const settingsParts=new Map([['exam-date',$('.settings-exam-date')]]);
 // Backup is always open on the Settings page; ?tab=settings&panel=backup shows it alone.
 const backupPart=$('[data-pane="backup"]'),settingsBackup=document.createElement('section');
 settingsBackup.className='settings-appearance';settingsBackup.id='settingsBackup';settingsBackup.setAttribute('aria-labelledby','backupHeading');
-settingsBackup.innerHTML='<h2 id="backupHeading">'+HazzardIcon('box')+'<span>Backup</span></h2>';
+settingsBackup.innerHTML='<h2 id="backupHeading">Backup</h2>';
 backupPart.hidden=false;settingsBackup.append(backupPart);settingsPage.append(settingsBackup);
 settingsParts.set('backup',settingsBackup);
 $('#backupSentStatus').insertAdjacentHTML('afterend',HazzardTip('tipBackup','About backups','Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.'));
@@ -525,7 +525,7 @@ $('#backupSentStatus').insertAdjacentHTML('afterend',HazzardTip('tipBackup','Abo
 document.documentElement.classList.add('hide-printed-marks');
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
-offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span>'+HazzardTip('offlineNotebookNote','About the offline copy','The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.')+'</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div>';
+offlineGroup.innerHTML='<h2 id="offlineHeading">Offline'+HazzardTip('offlineNotebookNote','About the offline copy','The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.')+'</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div>';
 const advanced=document.createElement('section');advanced.id='settingsAdvanced';advanced.className='settings-appearance';advanced.setAttribute('aria-labelledby','advancedHeading');
 advanced.innerHTML='<h2 id="advancedHeading">Advanced</h2><a class="settings-row" href="?tab=settings&amp;panel=diagnostics">Diagnostics</a>';
 advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));

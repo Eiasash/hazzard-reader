@@ -110,7 +110,6 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #homeScore {display:block;min-width:0;color:inherit;text-decoration:none}
 #homeScore[hidden] {display:none}
 #stats-overview {display:grid;gap:var(--s1);min-width:0}
-#stats-overview>.meta {padding-inline:var(--s2)}
 
 #desk #homeRecent li {background:none!important}
 #desk #homeRecent li+li {border-block-start:1px solid var(--line)}

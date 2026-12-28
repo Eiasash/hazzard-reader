@@ -72,7 +72,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 .practice-card {
   padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
 }
-#statsViewport .stats-page>#questions {margin-block:var(--s2)}
+#statsViewport .stats-page>#questions {margin-block:var(--s2);padding-block-start:0}
 #statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1)}
 #statsViewport .question-tests a {display:flex;justify-content:center;text-align:start}
 /* The sticky Start row stands on the scroller's lower edge; the page inside keeps its own end space. */
@@ -295,5 +295,5 @@ body #readerViewport .directory-filter-sheet .directory-narrow .directory-topic-
 
 body #statsViewport .topic-performance-row > span {font-weight:400;color:var(--ink)}
 body #statsViewport .question-tests {margin-block-start:0}
-#statsViewport .progress-track-detail,#statsViewport #homeAnsweredToday {display:block;margin-block-start:8px}
+#statsViewport .progress-track-detail,#statsViewport #homeAnsweredToday {display:block;padding-inline:7px;margin-block-start:4px}
 body .directory-filter-sheet h3:has(+.directory-narrow) {margin-block-end:10px}

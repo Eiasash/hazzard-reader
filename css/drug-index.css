@@ -8,6 +8,7 @@
 .drug-entry>summary small{font-size:var(--type-small);grid-column:1/-1;color:var(--muted)}
 .drug-body{padding-block-end:12px;margin-block-end:10px}
 .drug-body ul{list-style:none;padding:0;margin:0}
+.drug-body blockquote.drug-excerpt {margin:4px 0 12px;padding:0}
 .drug-body li{padding:0;margin:0 0 8px}
 .drug-sources q{display:block;font-size:var(--type-label);overflow-wrap:anywhere}
 .drug-index summary:focus-visible,.drug-index a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -79,9 +80,10 @@ body #reader #copy.drug-index .drug-batch>.drug-entry:last-child {margin-block-e
 
 /* The source stays with the instruction when an entry is opened. */
 #copy.drug-index .drug-study-line {
-  padding:6px 0;border-bottom:1px solid var(--rule);color:var(--ink);
+  padding:6px 0;color:var(--ink);
   font:400 var(--type-body)/1.45 var(--ui);
 }
+#copy.drug-index .drug-study-line + .drug-study-line {border-block-start:1px solid var(--rule)}
 #copy.drug-index .drug-study-line p {margin:1px 0 0;font:inherit;color:inherit;white-space:pre-line}
 #copy.drug-index .drug-study-line small {display:block;font:500 var(--type-small)/1.45 var(--ui);color:var(--muted);margin:2px 0 0}
 #copy.drug-index .drug-body .drug-study-line .drug-study-link {

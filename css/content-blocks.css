@@ -147,14 +147,15 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy.reading-copy:not(.drug-index) :is(h2,h3[data-section-heading]):not(summary *, .sr-only) {
   font-size:var(--section-size);line-height:var(--section-line);
 }
-#copy.reading-copy:not(.drug-index) > :is(h2,h3):first-of-type {margin-block-start:0}
+#copy.reading-copy:not(.drug-index) > :is(h2,h3):first-of-type,
+#copy.reading-copy:not(.drug-index) .law-lessons > .law-lesson:first-child > h2:first-child {margin-block-start:0}
 /* Keep a section heading with the first list, table or figure it introduces. */
 #copy.reading-copy :is(h2,h3,h4) + .reading-table-frame:not([hidden]) {margin-block-start:0}
 #copy > h1.chapter-canonical-title:not(:has([data-marked])) {
   position:absolute;inline-size:1px;block-size:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);
 }
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
-#copy.reading-copy :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
+#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
   margin-block:12px var(--prose-gap);padding-inline-start:22px;list-style-position:outside;
 }
 #copy.reading-copy li+li {margin-block-start:5px}
@@ -241,7 +242,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-frame:not([hidden]) {
   display:block;min-inline-size:0;max-inline-size:none;width:auto;
   margin:24px 0 var(--heading-gap);padding:0;border:0;overflow:visible;background:transparent;box-shadow:none;
-  & > .reading-table-title {display:flow-root;margin:0 0 8px;text-align:start}
+  & > .reading-table-title {display:flow-root;margin:0 0 10px;text-align:start}
   & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
     font:700 var(--small-size)/var(--small-line) var(--reading);
@@ -543,7 +544,8 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 }
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-frame:not([hidden]) {
-  & .table-actions {float:inline-end;display:flex;margin:0;margin-inline-start:8px;gap:0}
+  /* Centre the 44px target on the first title line without enlarging its line box. */
+  & .table-actions {float:inline-end;display:flex;gap:0;margin-inline-start:8px;margin-block:calc((var(--small-line) - 44px) / 2)}
   & .table-actions button {
     display:grid;place-items:center;width:44px;min-height:44px;margin:0;padding:0;
     color:var(--blue);border:0;background:none;box-shadow:none;
