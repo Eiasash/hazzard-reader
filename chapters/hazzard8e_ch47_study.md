@@ -95,6 +95,8 @@ It counts only **within a few minutes** of a spontaneous void. A later scan is n
 
 **Acute retention** is a painful bladder that can be felt, and no urine passes. In **chronic retention** it does not hurt, and it can still be felt after he has voided. The hand finds only a large bladder, about 500 mL or more.
 
+**Much urine after the catheter:** replace less than he passes. With low pressure or disturbed electrolytes give more fluid<span class="study-source-link"> (Harrison p. 2457)</span>.
+
 <span id="pvr-purpose"></span>**What does the postvoid residual (PVR) decide?**
 
 - **Emptying:** below 100 mL without straining generally means adequate emptying. Interpret 100 to 200 mL with the symptoms. Above 200 mL is abnormal.

@@ -98,6 +98,7 @@ Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75
   - **Nutrition and glycemic control:** Prefer **early enteral feeding** (permissive underfeeding of nonprotein calories is noninferior) over parenteral nutrition; if supplemental parenteral nutrition is needed, **delay until ICU day 8**. Target **glucose ≤180 mg/dL** (tighter normalization increases hypoglycemia and mortality) (pp. 2297–2298).
   - **Anemia:** Conservative **Hb 7 g/dL** transfusion trigger yields outcomes equivalent to 10 g/dL across general ICU, septic shock, cardiac surgery, and **post–hip surgery** patients while avoiding transfusion-related infection, ARDS, and volume overload (p. 2298).
   - **ICU-acquired weakness & AKI:** Weakness (neuropathy/myopathy) commonly appears after **~1 week**; **very early physical and occupational therapy** during mechanical ventilation improves functional independence at discharge and reduces ventilator days and delirium. AKI is most commonly **ATN**; **low-dose dopamine, fenoldopam, and vasopressin do NOT prevent AKI** (p. 2298).
+  - **After ARDS:** patients usually reach their best lung function within 6 months<span class="study-source-link"> (p. 2304)</span>.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 311, pp. 2296–2298.</p>
 

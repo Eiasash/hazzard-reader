@@ -73,7 +73,17 @@ For medically intractable disabling primary headache, CGRP blockers and **noninv
 - **Outpatient withdrawal:** Use a **1–2 month medication diary**, then taper by **10% every 1–2 weeks** (or stop abruptly if no contraindication); a longer-half-life NSAID (**naproxen 500 mg bid**) helps bridge residual pain without typical overuse risk; initiate a preventive either concurrently or after reduction (pp. 115–116).
 - **Inpatient detoxification** (failed outpatient withdrawal or comorbidities such as diabetes/epilepsy): Withdraw overused analgesics on **day 1**; support with fluids, antiemetics, and **clonidine** for opioid withdrawal; use **IV aspirin 1 g** (daytime) or **IM chlorpromazine** (nighttime, hydrated) for intolerable acute pain. On **days 3–5**, give **IV dihydroergotamine (DHE) q8h for 5 consecutive days** (do not stop early if pain resolves; prevent nausea with ondansetron/granisetron, aprepitant, or domperidone). Alternatives include 7–10 days of IV lidocaine, IV divalproex sodium, or IV **eptinezumab** (p. 116).
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 17, pp. 115–116; Table 17-3.</p>
+**One-sided pain with a red, tearing eye: take a watch.** The length of the attack gives the name and the drug.
+
+| Headache | One attack | How often, and what sets it off | Treatment |
+|---|---|---|---|
+| **SUNCT** | 5 to 240 s | Up to 200 a day. A touch sets it off, and the next one can follow at once. In trigeminal neuralgia there is a pause between them. | Lamotrigine prevents it best. MRI with a view of the pituitary, and pituitary tests. |
+| **Paroxysmal hemicrania** | 2 to 30 minutes | Mostly more than 5 a day | Indomethacin stops it completely |
+| **Cluster headache** | 15 to 180 minutes | From 8 a day to one every other day, often at the same hour. Alcohol can set it off. | Oxygen 100%, 10 to 12 L a minute for 15 to 20 minutes, or sumatriptan by injection or nasal spray. Verapamil prevents it: watch the ECG. |
+
+**Nummular headache** is pain in one fixed round or oval spot of 1 to 6 cm, and touch may feel different there.
+
+<p class="section-sources">Sources: Harrison 22e, Ch. 17, pp. 115–116; Table 17-3; Ch. 441, pp. 3471–3474; Table 441-7.</p>
 
 ## New daily persistent headache (NDPH) and CSF/posttraumatic syndromes
 

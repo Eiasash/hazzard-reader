@@ -10116,7 +10116,11 @@
     ]
   },
   "mcq-063d0efe9801b696a57205d7": {
-    "study-target": null
+    "study-target": [
+      "H355s",
+      "full",
+      "consider a nonportal cause such as cancer or tuberculosis"
+    ]
   },
   "mcq-07626ae72e951aa9d03c0b9f": {
     "study-target": null
@@ -10125,7 +10129,11 @@
     "study-target": null
   },
   "mcq-0b01a3ca636cc7c36fc84de8": {
-    "study-target": null
+    "study-target": [
+      "H247s",
+      "full",
+      "left right arm lead reversal"
+    ]
   },
   "mcq-0ee51d4a247f848307fd9442": {
     "study-target": [
@@ -10135,7 +10143,11 @@
     ]
   },
   "mcq-11363786c3352813597d4778": {
-    "study-target": null
+    "study-target": [
+      "H286s",
+      "full",
+      "harrison gives a potassium target of about 4 5 mmol l"
+    ]
   },
   "mcq-177ece0dba3f992d3c9c841f": {
     "study-target": [
@@ -10145,7 +10157,11 @@
     ]
   },
   "mcq-1f9ab186e79ac4367d27c5e1": {
-    "study-target": null
+    "study-target": [
+      "H69s",
+      "full",
+      "contact factor deficiency needs no perioperative treatment"
+    ]
   },
   "mcq-23be8ad5cc422bfecabc8d3f": {
     "study-target": null
@@ -10157,7 +10173,11 @@
     "study-target": null
   },
   "mcq-2ddf244121a0e429e52030d9": {
-    "study-target": null
+    "study-target": [
+      "H80s",
+      "full",
+      "palliative options include nasogastric decompression a venting gastrostomy or a self expanding metal stent"
+    ]
   },
   "mcq-2fe3db56c0570fb4f1d6ac08": {
     "study-target": null
@@ -10188,37 +10208,73 @@
     "study-target": null
   },
   "mcq-45fe41142507d198b2caa64b": {
-    "study-target": null
+    "study-target": [
+      "H80s",
+      "full",
+      "bronchial artery embolization is first line definitive control"
+    ]
   },
   "mcq-46481bfc66090198e13a93bc": {
-    "study-target": null
+    "study-target": [
+      "H57s",
+      "full",
+      "hungry bone syndrome"
+    ]
   },
   "mcq-4dcbf7e958ffcce56d9ed8a6": {
-    "study-target": null
+    "study-target": [
+      "H247s",
+      "full",
+      "reciprocal st depression in v1 to v3 can be the only clue to an acute occlusion"
+    ]
   },
   "mcq-4e435caa3754d59795a69c77": {
-    "study-target": null
+    "study-target": [
+      "H247s",
+      "full",
+      "earliest sign is t wave tenting"
+    ]
   },
   "mcq-500214570f9ba8a9cde08fc1": {
-    "study-target": null
+    "study-target": [
+      "H18s",
+      "full",
+      "more positive signs predict higher treatment failure"
+    ]
   },
   "mcq-50cb8b7b82be4b2bfcc51691": {
     "study-target": null
   },
   "mcq-557fc216f5b65c38936b54f2": {
-    "study-target": null
+    "study-target": [
+      "H58s",
+      "full",
+      "it is the only simple disorder in which compensation can normalize ph"
+    ]
   },
   "mcq-57b45fa184a50b6e225f454a": {
-    "study-target": null
+    "study-target": [
+      "H321s",
+      "full",
+      "complete anuria early in aki suggests a shorter list"
+    ]
   },
   "mcq-587ea0f15fd5ced158e9e738": {
-    "study-target": null
+    "study-target": [
+      "H58s",
+      "full",
+      "suspect metabolic alkalosis as well as high gap acidosis even with normal ph and bicarbonate"
+    ]
   },
   "mcq-589528e5d50b149f7f22724a": {
     "study-target": null
   },
   "mcq-5bf25fd120bd0d16d52f30ee": {
-    "study-target": null
+    "study-target": [
+      "H80s",
+      "full",
+      "reserve surgery for perforation peritonitis gangrene or uncontrolled gastrointestinal bleeding"
+    ]
   },
   "mcq-5d0fb2bf84933d0645233583": {
     "study-target": null
@@ -10227,19 +10283,35 @@
     "study-target": null
   },
   "mcq-64a0e0c02cde5db9be67d67a": {
-    "study-target": null
+    "study-target": [
+      "H355s",
+      "full",
+      "using actual weight after subtracting estimated edema and ascites"
+    ]
   },
   "mcq-68b564437659656af963d6ca": {
     "study-target": null
   },
   "mcq-68c72350284c0496684eeaa6": {
-    "study-target": null
+    "study-target": [
+      "H80s",
+      "full",
+      "bronchial artery embolization is first line definitive control"
+    ]
   },
   "mcq-6ac6bfe603bd2b45ab78f669": {
-    "study-target": null
+    "study-target": [
+      "H321s",
+      "full",
+      "aim for mean arterial pressure above 65 mm hg"
+    ]
   },
   "mcq-6e7ce7efe5ee0f3d81960211": {
-    "study-target": null
+    "study-target": [
+      "H321s",
+      "full",
+      "they accumulate in the renal cortex and cause tubular necrosis"
+    ]
   },
   "mcq-739b5fd04a3d1537762ccab5": {
     "study-target": [
@@ -10269,37 +10341,69 @@
     ]
   },
   "mcq-800ebe5dd76f6ad34ff89cd8": {
-    "study-target": null
+    "study-target": [
+      "H321s",
+      "full",
+      "diabetic nephropathy hiv nephropathy and infiltrative disease can preserve kidney size"
+    ]
   },
   "mcq-83aaadb86aad04b33709ec8e": {
-    "study-target": null
+    "study-target": [
+      "H321s",
+      "full",
+      "persistent dysfunction beyond 7 days but short of 3 months is called acute kidney disease"
+    ]
   },
   "mcq-86bc705f8d3e16f13d4bd482": {
-    "study-target": null
+    "study-target": [
+      "H80s",
+      "full",
+      "consider an aspergillus cavity during recovery from neutropenia"
+    ]
   },
   "mcq-8859c80a825fd296109f344d": {
     "study-target": null
   },
   "mcq-886d5fc426e3ee2ff26b15c4": {
-    "study-target": null
+    "study-target": [
+      "H247s",
+      "full",
+      "deep t wave inversions in v1 to v4 sometimes also in i and avl"
+    ]
   },
   "mcq-88a12210d9c010b70a4a1bd1": {
-    "study-target": null
+    "study-target": [
+      "H18s",
+      "full",
+      "is indicated for severe or progressive neurologic deficits progressive radiculopathy or severe radicular pain"
+    ]
   },
   "mcq-8b706f195283426b4fcaf967": {
     "study-target": null
   },
   "mcq-8d0120577d89160bd8f97ca1": {
-    "study-target": null
+    "study-target": [
+      "H247s",
+      "full",
+      "prolonged repolarization st depression flattened t waves"
+    ]
   },
   "mcq-8d529758d2ad6a0a3973de85": {
-    "study-target": null
+    "study-target": [
+      "H49s",
+      "full",
+      "empirical therapy for moderate severe febrile diarrhea uses azithromycin"
+    ]
   },
   "mcq-8e1580d46338442ec2a9232f": {
     "study-target": null
   },
   "mcq-8ed93c754dff4ad9238fa032": {
-    "study-target": null
+    "study-target": [
+      "H52s",
+      "full",
+      "pathognomonic segmental strictures"
+    ]
   },
   "mcq-9b2ba4acf9a6cdf19a9ef8a0": {
     "study-target": null
@@ -10325,7 +10429,11 @@
     "study-target": null
   },
   "mcq-adf1fc9244517071f8a51c24": {
-    "study-target": null
+    "study-target": [
+      "H355s",
+      "full",
+      "at most 0 5 kg a day and 1 kg a day with peripheral edema"
+    ]
   },
   "mcq-aea39243b23f9bfd062cf848": {
     "study-target": null
@@ -10337,10 +10445,18 @@
     "study-target": null
   },
   "mcq-b5a084a267e8bfec73ac1179": {
-    "study-target": null
+    "study-target": [
+      "H80s",
+      "full",
+      "roughly half of symptomatic pericardial disease in patients with cancer has a nonmalignant cause"
+    ]
   },
   "mcq-b6950a5f71af67c0f5e2c664": {
-    "study-target": null
+    "study-target": [
+      "H52s",
+      "full",
+      "false negative ultrasound"
+    ]
   },
   "mcq-b7c54db2cd90f0d55e1824fd": {
     "study-target": [
@@ -10371,10 +10487,18 @@
     "study-target": null
   },
   "mcq-c89794a7ebfee98d31947700": {
-    "study-target": null
+    "study-target": [
+      "H49s",
+      "full",
+      "ceases with fasting or withdrawal of solute stool osmotic gap"
+    ]
   },
   "mcq-c9af5c52cf0104e9b13bda58": {
-    "study-target": null
+    "study-target": [
+      "H286s",
+      "full",
+      "mandates urgent transfer for rescue pci"
+    ]
   },
   "mcq-d094f298122adae303f1d759": {
     "study-target": null
@@ -10395,7 +10519,11 @@
     "study-target": null
   },
   "mcq-ec5b6af393f9d441cebb2332": {
-    "study-target": null
+    "study-target": [
+      "H57s",
+      "full",
+      "cleared by reticuloendothelial system"
+    ]
   },
   "mcq-edd2e7f8649beefa6e6fc05a": {
     "study-target": null
@@ -10407,7 +10535,11 @@
     "study-target": null
   },
   "mcq-fb2fd3ec010fb7a98d0941e5": {
-    "study-target": null
+    "study-target": [
+      "H247s",
+      "full",
+      "consider acute pericarditis early repolarization lv hypertrophy or lbbb"
+    ]
   },
   "mcq-078d163729e42db65d9faaea": {
     "study-target": [
@@ -37118,6 +37250,874 @@
       "H379s",
       "full",
       "asymptomatic stage i hilar lymphadenopat"
+    ]
+  },
+  "mcq-eb773079508b1fb91f0f1855": {
+    "study-target": [
+      "H311s",
+      "full",
+      "alveolar hypoventilation"
+    ]
+  },
+  "mcq-de34faa7f4456f3b96a46afe": {
+    "study-target": [
+      "H315s",
+      "full",
+      "norepinephrine is first line even with reduced ejection fraction"
+    ]
+  },
+  "mcq-ed2e9c0c28ef7d36e99d0fe1": {
+    "study-target": [
+      "59s",
+      "full",
+      "one infarct may be enough if it is extensive or strategically placed"
+    ]
+  },
+  "mcq-db6d995c1703fa5c9f0f3157": {
+    "study-target": [
+      "59s",
+      "full",
+      "extensive confluent white matter hyperintensities"
+    ]
+  },
+  "mcq-4dc763883f95f152d5dde1ea": {
+    "study-target": [
+      "59s",
+      "full",
+      "mri shows lacunes better"
+    ]
+  },
+  "mcq-4fd9841991423d9af421b7e7": {
+    "study-target": [
+      "77s",
+      "full",
+      "a fast atrial rhythm stops then a long pause without p waves"
+    ]
+  },
+  "mcq-6cbdb344e153fe666b17ab5e": {
+    "study-target": [
+      "77s",
+      "full",
+      "pr above 200 ms every p followed by a qrs"
+    ]
+  },
+  "mcq-5bb9c588b7e824c3f32fdefe": {
+    "study-target": [
+      "77s",
+      "full",
+      "ablation works in more than 90"
+    ]
+  },
+  "mcq-e730a75437c9411562ba98b7": {
+    "study-target": [
+      "76s",
+      "full",
+      "it improves symptoms and quality of life and perhaps lowers hf admissions"
+    ]
+  },
+  "mcq-541ca554672d9529701f3c65": {
+    "study-target": [
+      "H247s",
+      "full",
+      "consider acute pericarditis early repolarization lv hypertrophy or lbbb"
+    ]
+  },
+  "mcq-de87d685678f645658f5ba36": {
+    "study-target": [
+      "59s",
+      "full",
+      "a previous intracranial hemorrhage more than 4 microbleeds superficial siderosis or vasogenic edema on mri"
+    ]
+  },
+  "mcq-3ed30af8ad834bbc84f3f980": {
+    "study-target": [
+      "61s",
+      "full",
+      "orthostatic hypotension incontinence impotence or cerebellar ataxia"
+    ]
+  },
+  "mcq-95f61ec027f046488147815f": {
+    "study-target": [
+      "60s",
+      "full",
+      "a change over hours to days that fluctuates he cannot keep attention"
+    ]
+  },
+  "mcq-1fd99905bd4ce55d7efd4b79": {
+    "study-target": [
+      "H285s",
+      "full",
+      "bleeding mitigation dapt duration and af pci"
+    ]
+  },
+  "mcq-a9785ff95cd629b3b8a02709": {
+    "study-target": [
+      "78s",
+      "full",
+      "the leg is suddenly painful cold and pale"
+    ]
+  },
+  "mcq-55281d9a845c3589d652473b": {
+    "study-target": [
+      "34s",
+      "full",
+      "panel c shows a unilateral notch from noise exposure"
+    ]
+  },
+  "mcq-63b30df3a4d8c5a2eff5cde9": {
+    "study-target": [
+      "34s",
+      "full",
+      "individually fitted digital hearing aids are the main rehabilitation option"
+    ]
+  },
+  "mcq-5f7d0f91fb93252ece4cd37e": {
+    "study-target": [
+      "34s",
+      "full",
+      "clinical evaluation ent red flags sudden sensorineural hearing loss snhl"
+    ]
+  },
+  "mcq-ce4ac02790d86396214cba3b": {
+    "study-target": [
+      "64s",
+      "full",
+      "traumatic encephalopathy syndrome tes is the research name for the clinical picture"
+    ]
+  },
+  "mcq-757eda5993f1c185ec226e12": {
+    "study-target": [
+      "59s",
+      "full",
+      "5 mg once daily rising to 10 mg twice daily"
+    ]
+  },
+  "mcq-cf67b52b58b0d4f5ae2cbdcd": {
+    "study-target": [
+      "32s",
+      "full",
+      "prompt biopsy of nonhealing lesions"
+    ]
+  },
+  "mcq-8699d51c0c44dcd521243fdc": {
+    "study-target": [
+      "32s",
+      "full",
+      "painful red mucosa smooth bald tongue inflammation under dentures"
+    ]
+  },
+  "mcq-db40ee0abf34c7237ff61ea4": {
+    "study-target": [
+      "32s",
+      "full",
+      "soft white or yellow plaques that wipe off leaving red mucosa"
+    ]
+  },
+  "mcq-b8608adc7ec1a583a2e2dde2": {
+    "study-target": [
+      "32s",
+      "full",
+      "head and neck radiation chemotherapy"
+    ]
+  },
+  "mcq-0122d91a2660bd30819dca8b": {
+    "study-target": [
+      "32s",
+      "full",
+      "salivary glands support seven oral functions"
+    ]
+  },
+  "mcq-1d7c2af18bedc9ae42315752": {
+    "study-target": [
+      "5s",
+      "full",
+      "hormones alone cannot explain these national trends"
+    ]
+  },
+  "mcq-4e7209fa700b6bc5585ce9c3": {
+    "study-target": [
+      "10s",
+      "full",
+      "capacity is task specific and potentially time limited"
+    ]
+  },
+  "mcq-ed1df343a04cfc1858a506b1": {
+    "study-target": [
+      "7s",
+      "full",
+      "some may opt for comfort or function over survival"
+    ]
+  },
+  "mcq-934285f69f76e89efb6e9e06": {
+    "study-target": [
+      "7s",
+      "full",
+      "some may opt for comfort or function over survival"
+    ]
+  },
+  "mcq-d8e73631331c186fe16dd925": {
+    "study-target": [
+      "10s",
+      "full",
+      "frame every assessment narrowly around the concrete decision at hand"
+    ]
+  },
+  "mcq-c0a3483449bee7a06f4c65dd": {
+    "study-target": [
+      "12s",
+      "full",
+      "review necessity affordability and beers or stopp start alerts"
+    ]
+  },
+  "mcq-e293d112f35979c17664478d": {
+    "study-target": [
+      "12s",
+      "full",
+      "they correlate with higher fall risk and should be avoided"
+    ]
+  },
+  "mcq-a550bce1db2fc4eb4d82c201": {
+    "study-target": [
+      "13s",
+      "full",
+      "supervise acutely ill older adults admitted directly from emergency departments or the community"
+    ]
+  },
+  "mcq-79476ca3236e86af5b00e399": {
+    "study-target": [
+      "13s",
+      "full",
+      "resolvable through diagnostic review and rehabilitation"
+    ]
+  },
+  "mcq-6eac524c6139d556577d67f8": {
+    "study-target": [
+      "14s",
+      "full",
+      "mobile idt rounds across medical surgical wards"
+    ]
+  },
+  "mcq-6f02957b95d36b575ea9e289": {
+    "study-target": [
+      "14s",
+      "full",
+      "warm drink relaxation music noise reduction and back massage"
+    ]
+  },
+  "mcq-8fc24ed906ff2d28f5ca68df": {
+    "study-target": [
+      "16s",
+      "full",
+      "high risk for dehydration azotemia hyponatremia and hypokalemia"
+    ]
+  },
+  "mcq-7eb0b7c7e909bca73f1bcf0a": {
+    "study-target": [
+      "16s",
+      "full",
+      "direct meal observation helps distinguish dysphagia or poor dentition from unappealing menus"
+    ]
+  },
+  "mcq-359a58eb343d9ef838466c24": {
+    "study-target": [
+      "16s",
+      "full",
+      "for a dirty or major wound also give tetanus immune globulin"
+    ]
+  },
+  "mcq-bfd83ec38ddd69fe0a224cbc": {
+    "study-target": [
+      "16s",
+      "full",
+      "iatrogenic harms and avoidable hospital transfers"
+    ]
+  },
+  "mcq-d9918949f3e9ed39a2c71970": {
+    "study-target": [
+      "18s",
+      "full",
+      "it rests on three history sources and five sequential steps"
+    ]
+  },
+  "mcq-aa6c57fcd2fef9ded318785f": {
+    "study-target": [
+      "18s",
+      "full",
+      "matching medical acuity rehabilitation potential nursing needs and overnight home support"
+    ]
+  },
+  "mcq-20a1c94987a2ae69e6f88bcc": {
+    "study-target": [
+      "18s",
+      "full",
+      "it rests on three history sources and five sequential steps"
+    ]
+  },
+  "mcq-915e246fbcac9a6b7d47d12c": {
+    "study-target": [
+      "18s",
+      "full",
+      "follow up and tests"
+    ]
+  },
+  "mcq-e4b0d8550c98df03a4de5b37": {
+    "study-target": [
+      "34s",
+      "full",
+      "individually fitted digital hearing aids are the main rehabilitation option"
+    ]
+  },
+  "mcq-7832ea8595c92180939ddf80": {
+    "study-target": [
+      "23s",
+      "full",
+      "never stop it abruptly"
+    ]
+  },
+  "mcq-3a9ea7f29a3dc11843b825f1": {
+    "study-target": [
+      "24s",
+      "full",
+      "they therefore suit geriatric syndromes such as falls"
+    ]
+  },
+  "mcq-f94efdac95db2a17fe28553d": {
+    "study-target": [
+      "24s",
+      "full",
+      "contains aristolochic acid a potent nephrotoxin and human carcinogen"
+    ]
+  },
+  "mcq-0a21c6fe1fb50c9e77e60589": {
+    "study-target": [
+      "28s",
+      "full",
+      "betrays autonomy"
+    ]
+  },
+  "mcq-47d95bf6547bf0d42b1913fa": {
+    "study-target": [
+      "28s",
+      "full",
+      "active metabolite morphine 6 glucuronide accumulates in renal failure"
+    ]
+  },
+  "mcq-e769359658c958fcb6bbae30": {
+    "study-target": [
+      "28s",
+      "full",
+      "target map well above 65 mm hg"
+    ]
+  },
+  "mcq-a1945be3f57cc331206d0138": {
+    "study-target": [
+      "59s",
+      "full",
+      "require another person to take responsibility"
+    ]
+  },
+  "mcq-00c0751f44dc1245aa5cad4c": {
+    "study-target": [
+      "28s",
+      "full",
+      "even minimal residual blockade weakens pharyngeal muscles"
+    ]
+  },
+  "mcq-14bca1fd9a9d71b56245d719": {
+    "study-target": [
+      "36s",
+      "full",
+      "biopsy a persistent or atypical lesion"
+    ]
+  },
+  "mcq-12df540a119a5b87ab4e690d": {
+    "study-target": [
+      "36s",
+      "full",
+      "psoriasis lichen simplex chronicus"
+    ]
+  },
+  "mcq-6143f2d33aafbc5f48dcbe45": {
+    "study-target": [
+      "36s",
+      "full",
+      "tied to erosive lichen planus"
+    ]
+  },
+  "mcq-4d44c60955944868d2ba25e7": {
+    "study-target": [
+      "36s",
+      "full",
+      "dermal homogenization or sclerosis"
+    ]
+  },
+  "mcq-d6b4bb88d21cf2e2129180eb": {
+    "study-target": [
+      "36s",
+      "full",
+      "antibiotics diabetes immunosuppression and estrogen restore candidiasis risk"
+    ]
+  },
+  "mcq-d59a9955e7025542643b2159": {
+    "study-target": [
+      "36s",
+      "full",
+      "nightly for 2 weeks to remodel mucosa before continuing twice weekly indefinitely"
+    ]
+  },
+  "mcq-b22221675230b287d40a29a9": {
+    "study-target": [
+      "36s",
+      "full",
+      "regular moisturizers coital lubricants"
+    ]
+  },
+  "mcq-b975360f46b8bec87f69614e": {
+    "study-target": [
+      "36s",
+      "full",
+      "cin 2 or 3 within the past 25 years"
+    ]
+  },
+  "mcq-5e8fdc7b0a711207cdfdfb0f": {
+    "study-target": [
+      "37s",
+      "full",
+      "age diabetes duration autonomic neuropathy and complications predict ed"
+    ]
+  },
+  "mcq-eb37d809845cd0eca69dc309": {
+    "study-target": [
+      "37s",
+      "full",
+      "hyperthyroidism premature ejaculation"
+    ]
+  },
+  "mcq-6c849f696e8a01b757528312": {
+    "study-target": [
+      "37s",
+      "full",
+      "oxygen therapy may improve erectile function in some hypoxemic men"
+    ]
+  },
+  "mcq-37766d153852fa3d12cb4d11": {
+    "study-target": [
+      "37s",
+      "full",
+      "strictly contraindicated with nitrates"
+    ]
+  },
+  "mcq-6e2f45da87be7cb81e1d5332": {
+    "study-target": [
+      "37s",
+      "full",
+      "which may appear in exacerbations resolve in remission and recur at relapse"
+    ]
+  },
+  "mcq-89a51acb496938c2982c62c4": {
+    "study-target": [
+      "37s",
+      "full",
+      "checking reversible systemic and medication causes before prescribing direct therapy"
+    ]
+  },
+  "mcq-a914460692189469abae8fce": {
+    "study-target": [
+      "37s",
+      "full",
+      "strictly to men with confirmed symptomatic hypogonadism"
+    ]
+  },
+  "mcq-91c67fa287c0724b8c8c181e": {
+    "study-target": [
+      "38s",
+      "full",
+      "european guidelines use a prostate volume cutoff above 40 ml"
+    ]
+  },
+  "mcq-547576d656fb8d8bea550882": {
+    "study-target": [
+      "38s",
+      "full",
+      "pressure flow assesses outlet function during voiding"
+    ]
+  },
+  "mcq-572354876b00f8cddc2fdaba": {
+    "study-target": [
+      "38s",
+      "full",
+      "daily tadalafil 5 mg treats luts and erectile dysfunction ed together"
+    ]
+  },
+  "mcq-cd622a8eb755e967e6603da4": {
+    "study-target": [
+      "38s",
+      "full",
+      "consider renal ultrasound for new renal impairment"
+    ]
+  },
+  "mcq-5508470dff13ec7409c790ee": {
+    "study-target": [
+      "38s",
+      "full",
+      "relaxes smooth muscle without shrinking gland or preventing aur"
+    ]
+  },
+  "mcq-eae281c89576c5ca69f8fb40": {
+    "study-target": [
+      "51s",
+      "full",
+      "from 4 cm of height loss take a picture of the spine"
+    ]
+  },
+  "mcq-ef7ef05db46ea9b5640e1705": {
+    "study-target": [
+      "54s",
+      "full",
+      "in osteoporosis combine progressive resistance balance and back extensor exercises"
+    ]
+  },
+  "mcq-9f43ae2434e2d8bbe6bef613": {
+    "study-target": [
+      "54s",
+      "full",
+      "progressively narrower stances"
+    ]
+  },
+  "mcq-3768240064f33676df07868d": {
+    "study-target": [
+      "54s",
+      "full",
+      "insulin sensitivity stays improved for"
+    ]
+  },
+  "mcq-8eb8a18021db101dfe15cbd9": {
+    "study-target": [
+      "54s",
+      "full",
+      "modifications for frailty and adherence"
+    ]
+  },
+  "mcq-6ac81ad456229f54ada964e7": {
+    "study-target": [
+      "54s",
+      "full",
+      "any resistance training was associated with 21 lower mortality"
+    ]
+  },
+  "mcq-67980bd8060789a680d43cfb": {
+    "study-target": [
+      "54s",
+      "full",
+      "older women doing strength training plus"
+    ]
+  },
+  "mcq-5435ddf7ed1349907da90cee": {
+    "study-target": [
+      "54s",
+      "full",
+      "because the valsalva maneuver raises ocular and systemic pressure"
+    ]
+  },
+  "mcq-3b114eff8791138b72cc15e0": {
+    "study-target": [
+      "54s",
+      "full",
+      "judge intensity by perceived exertion borg scale not by the pulse"
+    ]
+  },
+  "mcq-eaf6ac4872ab5d076eb3fd29": {
+    "study-target": [
+      "54s",
+      "full",
+      "combined aerobic and strength training"
+    ]
+  },
+  "mcq-1bc8eeff963dba123317d678": {
+    "study-target": [
+      "71s",
+      "full",
+      "clarify understanding and preferences"
+    ]
+  },
+  "mcq-a8407f68b88325c137fe00c1": {
+    "study-target": [
+      "71s",
+      "full",
+      "hold a brief provider premeeting"
+    ]
+  },
+  "mcq-8966eba5741330455527e264": {
+    "study-target": [
+      "71s",
+      "full",
+      "what would she choose if she could tell us"
+    ]
+  },
+  "mcq-4229b89d104bb4ec48bfd9c6": {
+    "study-target": [
+      "71s",
+      "full",
+      "break information into short standalone sentences"
+    ]
+  },
+  "mcq-03cdb2c0087e37ebed0c89f4": {
+    "study-target": [
+      "91s",
+      "full",
+      "fitter patients are offered"
+    ]
+  },
+  "mcq-cf090a034453f097379132df": {
+    "study-target": [
+      "91s",
+      "full",
+      "now tarlatamab which gives longer survival than these drugs"
+    ]
+  },
+  "mcq-c90912c13aec4aa0e70bf2b9": {
+    "study-target": [
+      "91s",
+      "full",
+      "pre existing autoimmune disease are contraindications to icis"
+    ]
+  },
+  "mcq-7378d95bc424f7b5533c52cd": {
+    "study-target": [
+      "91s",
+      "full",
+      "standard ls sclc therapy uses early concurrent chemoradiation"
+    ]
+  },
+  "mcq-8940c3c4fa0b96a0958bc7df": {
+    "study-target": [
+      "91s",
+      "full",
+      "optimal geriatric care combines precise tissue staging and molecular profiling"
+    ]
+  },
+  "mcq-b11d068495c23dfb9f9ff913": {
+    "study-target": [
+      "91s",
+      "full",
+      "delivers ablative doses over 3 5 fractions"
+    ]
+  },
+  "mcq-e4d0af11f6ae8c1bc7f9e5a7": {
+    "study-target": [
+      "91s",
+      "full",
+      "integrates immunohistochemistry genetics and molecular profiling"
+    ]
+  },
+  "mcq-d8cbd37a9899a39fa75ac5a2": {
+    "study-target": [
+      "91s",
+      "full",
+      "chemotherapy in older adults maintenance and second line"
+    ]
+  },
+  "mcq-9d0d22c4ba04c04115a2fc4e": {
+    "study-target": [
+      "104s",
+      "full",
+      "needs an emergency ureteral stent or percutaneous nephrostomy"
+    ]
+  },
+  "mcq-b960d49ef257314d5628a3e8": {
+    "study-target": [
+      "33s",
+      "full",
+      "eye pain or headache ocular hyperemia dilated pupil"
+    ]
+  },
+  "mcq-b91e1a05da1623b28bf02b8f": {
+    "study-target": [
+      "59s",
+      "full",
+      "frontotemporal dementia no it can aggravate agitation"
+    ]
+  },
+  "mcq-bb7f050ae8f40fc1feb0d2ce": {
+    "study-target": [
+      "39s",
+      "full",
+      "cool water spray and fans with ice packs to neck axillae and groin"
+    ]
+  },
+  "mcq-f17c05d38f7853724068f77c": {
+    "study-target": [
+      "39s",
+      "full",
+      "heatstroke is a core temperature above 40 c with hot dry skin"
+    ]
+  },
+  "mcq-9397f494e81edef59d01df26": {
+    "study-target": [
+      "80s",
+      "full",
+      "vessels of the lung pulmonary hypertension emboli"
+    ]
+  },
+  "mcq-c6aa60ffa2ac1cc115f2f66a": {
+    "study-target": [
+      "96s",
+      "full",
+      "chronic thromboembolic pulmonary hypertension cteph follows"
+    ]
+  },
+  "mcq-10347b1b1c1b6a19575c4a15": {
+    "study-target": [
+      "81s",
+      "full",
+      "paco₂ still above 53 mm hg 2 to 4 weeks after discharge"
+    ]
+  },
+  "mcq-840d3f6e38ebf36f6a2823e1": {
+    "study-target": [
+      "98s",
+      "full",
+      "low or normal tsh low free t4"
+    ]
+  },
+  "mcq-57085c74c4f9a9c1bddbf0c2": {
+    "study-target": [
+      "98s",
+      "full",
+      "tsh normal or high consider molecular testing harrison 22e"
+    ]
+  },
+  "mcq-3b547de40b111ea49a210e7d": {
+    "study-target": [
+      "62s",
+      "full",
+      "do the lumbar puncture at least 12 hours after onset"
+    ]
+  },
+  "mcq-34ff75f3517ac7ad1aa32443": {
+    "study-target": [
+      "62s",
+      "full",
+      "hydrocephalus comes in the first day or two or days to weeks later"
+    ]
+  },
+  "mcq-43f1248e553bafbdcb96a17a": {
+    "study-target": [
+      "59s",
+      "full",
+      "anticholinergic and sedating drugs first"
+    ]
+  },
+  "mcq-b6ef8d2e4d3e5ccec75597d6": {
+    "study-target": [
+      "59s",
+      "full",
+      "may mean that alzheimer disease is present too or is the cause instead"
+    ]
+  },
+  "mcq-fd0f698d63d9d5c1a6762c50": {
+    "study-target": [
+      "59s",
+      "full",
+      "confirm a positive result by amyloid pet or csf"
+    ]
+  },
+  "mcq-708787ee93e26911d8177053": {
+    "study-target": [
+      "57s",
+      "full",
+      "falls wet and slow to think normal pressure hydrocephalus"
+    ]
+  },
+  "mcq-96a77bacd0cdf88dab58838a": {
+    "study-target": [
+      "59s",
+      "full",
+      "memantine is for moderate to severe alzheimer disease"
+    ]
+  },
+  "mcq-dbdbeb6d170cf17f228c5859": {
+    "study-target": [
+      "59s",
+      "full",
+      "two ε4 copies are a danger"
+    ]
+  },
+  "mcq-f5b2f38d1d5b907e5e068bc7": {
+    "study-target": [
+      "59s",
+      "full",
+      "consider eeg for suspected seizures or creutzfeldt jakob disease"
+    ]
+  },
+  "mcq-04344240502778868329cc84": {
+    "study-target": [
+      "59s",
+      "full",
+      "aria causes no symptoms in about 80"
+    ]
+  },
+  "mcq-bd2c96c6e5c711b7edccb43e": {
+    "study-target": [
+      "59s",
+      "full",
+      "apoe ε4 one copy increases ad risk fourfold two copies 12 fold"
+    ]
+  },
+  "mcq-19e4766fc6661fd34f9e98fe": {
+    "study-target": [
+      "59s",
+      "full",
+      "psen1 accounts for 78 of familial ad mutations"
+    ]
+  },
+  "mcq-c802383ac537a5b8e7e6e92b": {
+    "study-target": [
+      "57s",
+      "full",
+      "falls wet and slow to think normal pressure hydrocephalus"
+    ]
+  },
+  "mcq-20f6b33ca48a9b1e397a447f": {
+    "study-target": [
+      "61s",
+      "full",
+      "he cannot look down or his eyes move down slowly"
+    ]
+  },
+  "mcq-f15f8a046f36965174690df2": {
+    "study-target": [
+      "59s",
+      "full",
+      "progressive language loss with relatively preserved memory"
+    ]
+  },
+  "mcq-afe2625d3a06431d774d5deb": {
+    "study-target": [
+      "61s",
+      "full",
+      "a cholinesterase inhibitor comes first"
+    ]
+  },
+  "mcq-57eb8d7b20786a341d61f9a8": {
+    "study-target": [
+      "43s",
+      "full",
+      "do not stop a benzodiazepine abruptly in a patient"
+    ]
+  },
+  "mcq-c503b511fe6dbacf8bf6cf32": {
+    "study-target": [
+      "65s",
+      "full",
+      "in bipolar depression start no antidepressant and refer him"
+    ]
+  },
+  "mcq-325801696f2afabfbb8e7c07": {
+    "study-target": [
+      "65s",
+      "full",
+      "he longs to be reunited with the dead person his self worth is often preserved"
     ]
   }
 }

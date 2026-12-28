@@ -151,6 +151,8 @@ The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs t
 
 More than 20% die when the diagnosis is late or missed.
 
+**Groin pain with the hip held bent in a patient who bleeds easily:** if the hip still turns, think of blood in the iliopsoas muscle and not in the joint<span class="study-source-link"> (Harrison p. 2967)</span>.
+
 **The mixing study** tells who bleeds and who clots. His plasma is mixed with normal plasma, and the aPTT is measured at once and after incubation at 37 °C:
 
 - **It corrects and stays corrected:** a factor is missing, such as factor XI.

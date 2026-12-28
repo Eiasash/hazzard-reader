@@ -210,6 +210,8 @@ A year after an infarction you may reconsider the β-blocker, but not with an ej
 
 Hazzard's seven cautions: COPD, peripheral artery disease, heart block, glucose intolerance, type 2 diabetes, hyperlipidemia and depression.
 
+After a severe allergic reaction look for another drug, because a β-blocker can weaken the effect of epinephrine<span class="study-source-link"> (Harrison p. 2813)</span>.
+
 > Current practice (not the book): Exam: Hazzard lists peripheral artery disease as a caution. Now: studies found no harm to the legs, so a β-blocker he needs can stay. <span class="study-source-link">— ACC/AHA, 2024</span>
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1225">Hazzard pp. 1225–1226</a>, <a href="?chapter=74#p1143">Ch. 74 p. 1143</a>; Harrison 22e, pp. 2143–2145; AGS Beers Criteria, 2023; ALLHAT, JAMA 2000 (doxazosin versus chlorthalidone); Kamel, managing hyponatremia, 2026; Ishani et al., NEJM 2022;387:2401–2410 (Diuretic Comparison Project); Khorsandi et al., 2024 (2023 AHA/ACC chronic coronary disease guideline); ACC/AHA peripheral artery disease guideline, 2024</p>

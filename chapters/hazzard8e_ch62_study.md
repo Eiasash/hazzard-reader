@@ -593,6 +593,7 @@ In 15% to 20% there is more than one aneurysm. They are more common in autosomal
 | What happens | When, and how it shows | What you do |
 |---|---|---|
 | **Rerupture** | After aneurysmal SAH, **rerupture is most frequent in the first 72 hours**. | Early clipping or coiling prevents many reruptures. |
+| **Pulmonary embolism** | The treatment depends on the aneurysm and on the skull<span class="study-source-link"> (Harrison p. 3461)</span>. | Aneurysm closed from inside the artery: heparin. Skull opened in the last days: consider a vena cava filter. |
 | **Acute hydrocephalus** | It comes in the first day or two, with worsening stupor. | It requires ventricular drainage. |
 | **Vasospasm** | Vasospasm often develops on days **4–14** and may cause a new focal deficit. | Oral nimodipine, **60 mg every 4 hours**, lowers mortality and delayed ischemia. |
 | **Fever without infection** | A temperature of **38 °C or higher** is common. | Do not confuse it with meningitis. |

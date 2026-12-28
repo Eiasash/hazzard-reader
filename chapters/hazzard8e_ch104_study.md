@@ -105,6 +105,8 @@ Urinary infection without a catheter: see [Urinary Tract Infections](?chapter=10
 
 After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam. Meropenem covers susceptible Pseudomonas, but ertapenem has poor activity<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
+**To prove an anaphylaxis** take serum tryptase. It is highest 60 to 90 minutes after the onset and can be measured for up to 5 hours<span class="study-source-link"> (Harrison p. 2813)</span>.
+
 ### Tablets, treatment at home and comfort
 
 **More than twice-daily dosing** goes with worse adherence.

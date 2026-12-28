@@ -15,6 +15,8 @@ MG has an incidence of **6.3–29 per million** and a prevalence of **100–361 
 
 **Clinical pattern:** Weakness worsens with sustained use or late in the day and improves after rest or sleep (p. 3626). Ocular symptoms (**ptosis, diplopia**) frequently appear first; ~85% generalize to facial ("snarling" smile), masticatory (fatigue chewing tough foods like meat), palatal/tongue/laryngeal (nasal or "mushy" dysarthria, hoarseness, dysphagia, aspiration), neck extensor (head drop), and proximal (often asymmetric) limb muscles (p. 3626). If weakness stays purely ocular for **3 years**, generalization is unlikely. **Deep tendon reflexes are preserved, and sensory loss or pain is absent** (p. 3626).
 
+**Weakness that begins in intensive care** is mostly a critical illness polyneuropathy or myopathy, and not myasthenia. Creatine kinase is usually normal in the polyneuropathy, and a high value points to the myopathy<span class="study-source-link"> (p. 3606)</span>.
+
 **Myasthenic crisis** is defined as ventilatory weakness requiring intubation or noninvasive ventilation to avoid intubation; all other worsening is an exacerbation (pp. 3626, 3632).
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 459, pp. 3624–3627, 3632; Fig. 459-1.</p>

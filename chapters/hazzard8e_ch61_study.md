@@ -78,7 +78,17 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 
 ![Figure 61-1: Dopamine transporter SPECT scans, normal in essential tremor (A) and abnormal in primary parkinsonism (B) (p. 942)](hazzard8e_ch61_figure61-1.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=61#p939">Hazzard pp. 939–942</a>; <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>; Harrison 22e, p. 3509; atypical parkinsonism algorithm, 2024.</p>
+**Other movements that are not Parkinson disease**
+
+| What you see | What it is | What you do |
+|---|---|---|
+| **The neck turns or tilts by itself**, sometimes with pain | Cervical dystonia, the most frequent focal dystonia | Botulinum toxin. It can weaken the muscles for swallowing. |
+| **Both eyes are squeezed shut again and again** | Blepharospasm, a dystonia of the eyelids | Botulinum toxin |
+| **Mouth, lips and tongue keep moving** after months or years of an antipsychotic or metoclopramide | Tardive dyskinesia | Taper and stop the drug. If he cannot do without an antipsychotic, change to an atypical one such as clozapine. |
+| **Dance-like movements (chorea)** without levodopa | Huntington disease when it runs in the family. Low or high glucose or hyperthyroidism can cause it too. | A gene test, only with genetic counseling. Measure glucose and TSH. |
+| **Arm and leg are flung wildly on one side** | Hemiballism, mostly from a stroke in the subthalamic nucleus | It usually stops by itself after weeks or months. A drug that blocks dopamine helps until then. |
+
+<p class="section-sources">Sources: <a href="?chapter=61#p939">Hazzard pp. 939–942</a>; <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>; Harrison 22e, pp. 3509–3516; atypical parkinsonism algorithm, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a107f1d68006598cfe6fe356,mcq-c1a3dda929d99ddfdddc6b5c,mcq-592ed9671a2804086a3079b9">Asked 3x · 2025, 2024, 2021</a></p>
 
 ## Which other parkinsonism is it
