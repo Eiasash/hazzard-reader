@@ -270,7 +270,7 @@ def steps(page, url):
 
     go('?practice=1')
     yield ('Flashcards and medicines',
-           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines opens a drug on its dose, its kidney limit and what to watch for, then gives the Israeli brands and every page that speaks of it.',
+           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines opens a drug on its dose, its kidney limit and what to watch for, then gives the Israeli brands and every page that speaks of it. Tap the magnifying glass at the top to search for another medicine.',
            300, [control('#practicePane a[href*="tab=flashcards"],a[href*="tab=flashcards"]:visible')])
 
     go('?tab=settings&panel=backup')

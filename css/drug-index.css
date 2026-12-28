@@ -8,6 +8,7 @@
 .drug-entry>summary small{font-size:var(--type-small);grid-column:1/-1;color:var(--muted)}
 .drug-body{padding-block-end:12px;margin-block-end:10px}
 .drug-body ul{list-style:none;padding:0;margin:0}
+.drug-body blockquote.drug-excerpt {margin:4px 0 12px;padding:0}
 .drug-body li{padding:0;margin:0 0 8px}
 .drug-sources q{display:block;font-size:var(--type-label);overflow-wrap:anywhere}
 .drug-index summary:focus-visible,.drug-index a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -29,7 +30,6 @@
    display:flex;flex-wrap:wrap;column-gap:.55em;align-items:baseline;direction:ltr;
    & bdi {min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere}
  }
- #copy.drug-index .drug-resume-notice {margin-block:4px;color:var(--muted)}
  body #reader #copy.drug-index .drug-more-passages {display:block;width:100%;text-align:start;min-block-size:44px!important}
  #copy.drug-index #drugLetters {
     display:flex;flex-direction:column;height:100%;
@@ -48,7 +48,12 @@
  .drug-brand-match {color:var(--muted);font-size:var(--type-label)}
 #copy.drug-index .drug-letter-heading {font:700 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);background:var(--pale);border-block-end:1px solid var(--line);margin:10px 0 0;padding:6px 8px}
 #copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
-#copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;}
+#copy.drug-index #drugResults .drug-entry>summary {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px;align-content:center;
+  min-block-size:var(--tap-min);padding:10px 0 10px 20px;font-size:var(--type-body);
+  & > strong {grid-column:1;font:700 var(--row-title-size)/var(--row-title-line) var(--ui)}
+  & > .drug-class {grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
+}
 #copy.drug-index .drug-body a{align-items:center;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;box-sizing:border-box}
 #copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
 #copy.drug-index .drug-body .drug-loading,.drug-body .drug-loading{min-height:72px;display:flex;align-items:center;margin:0;padding:8px 0;color:var(--muted)}
@@ -75,9 +80,10 @@ body #reader #copy.drug-index .drug-batch>.drug-entry:last-child {margin-block-e
 
 /* The source stays with the instruction when an entry is opened. */
 #copy.drug-index .drug-study-line {
-  padding:6px 0;border-bottom:1px solid var(--rule);color:var(--ink);
+  padding:6px 0;color:var(--ink);
   font:400 var(--type-body)/1.45 var(--ui);
 }
+#copy.drug-index .drug-study-line + .drug-study-line {border-block-start:1px solid var(--rule)}
 #copy.drug-index .drug-study-line p {margin:1px 0 0;font:inherit;color:inherit;white-space:pre-line}
 #copy.drug-index .drug-study-line small {display:block;font:500 var(--type-small)/1.45 var(--ui);color:var(--muted);margin:2px 0 0}
 #copy.drug-index .drug-body .drug-study-line .drug-study-link {

@@ -1,6 +1,7 @@
 /* Bank and chapter browsing share the canonical question directory. */
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 20;
+  const questionCount=n=>n.toLocaleString('en-GB')+(n===1?' question':' questions');
   const NO_TOPICS = 'none';
   const tracks = [['Subspec','Subspecialty'],['Basic','Basic']];
   const trackOf = q => q.t.endsWith('-Basic') ? 'Basic' : 'Subspec';
@@ -467,7 +468,7 @@ window.HazzardPracticeDirectory = (() => {
         }
       }
       const n=topicRows(pool,state.topics,members,state.saved).length;
-      count.dataset.selection=n.toLocaleString('en-GB')+(n===1?' question chosen':' questions chosen');
+      count.dataset.selection=questionCount(n)+' chosen';
       findTopics();
     }
     function refresh(opening=false){
@@ -621,7 +622,7 @@ window.HazzardPracticeDirectory = (() => {
       input.oninput=()=>{state.term=input.value;onChange();};
       form.append(input);
     }
-    return {form,input,showPool:(pool,preview)=>{topicList?.showPool(pool,preview);describe();},count:n=>{done.textContent='Show '+n.toLocaleString('en-GB')+' questions';}};
+    return {form,input,showPool:(pool,preview)=>{topicList?.showPool(pool,preview);describe();},count:n=>{done.textContent='Show '+questionCount(n);}};
   }
   // One list of question rows, twenty at a time. The directory opens at the top and grows by its button.
   // A sheet passes the row it is on (around) and its scrolling box (scroller): the list opens on the rows
@@ -832,9 +833,9 @@ window.HazzardPracticeDirectory = (() => {
       }
       status.classList.toggle('sr-only',!searchLayout);
       const number=n=>n.toLocaleString('en-GB');
-      const countLabel=HazzardSearchTerms.countFor(number(shown.length)+(shown.length===1?' question':' questions'),searchLayout);
+      const countLabel=HazzardSearchTerms.countFor(questionCount(shown.length),searchLayout);
       start.href=setURL(chapter,selection);
-      start.hidden=false;start.textContent=shown.length>200?'Start questions':'Start '+number(shown.length)+' questions';
+      start.hidden=false;start.textContent=shown.length>200?'Start questions':'Start '+questionCount(shown.length);
       const fresh=selection.mode==='all'?HazzardMCQ.unanswered(shown,answers).length:0;
       status.textContent=line(selection.mode==='all'?countLabel+' · '+number(fresh)+' not answered yet':countLabel);
     }

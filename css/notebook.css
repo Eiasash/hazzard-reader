@@ -74,10 +74,6 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   & .nb-row-actions:is(:hover,:focus-visible) {background:var(--soft);color:var(--accent)}
   & .nb-loading {font-size:var(--type-control);color:var(--muted)}
 }
-body dialog.nb-menu.list-sheet[open] .sheet-row {
-  color:var(--mcq-wrong);gap:8px;min-block-size:44px;border-bottom:0
-}
-.nb-menu .ic {block-size:18px;inline-size:18px}
 body #panel .nb-undo-toast:not([hidden]) {
     position:static;inset:auto;transform:none;inline-size:auto;
     flex:none;display:flex;justify-content:space-between;align-items:center;gap:8px;

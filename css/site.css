@@ -41,7 +41,16 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
 #copy :is(p,li,dd,blockquote,td,th) :is(strong,em,b,i,span,a){font-family:inherit}
 /* Search boxes: while a box holds text its × is there, not only while the box is touched. Find has its own close button. */
+/* Keep one clear mark at the centre of a full thumb target on touch screens. */
 input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto;filter:grayscale(1)}
-#findText::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+@media (pointer:coarse) {
+  input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance:none;appearance:none;cursor:pointer;inline-size:44px;block-size:44px;
+    margin-block:-12px;margin-inline:0 -9px;
+    background:linear-gradient(45deg,transparent 44%,var(--muted) 44% 56%,transparent 56%) center/12px 12px no-repeat,
+               linear-gradient(-45deg,transparent 44%,var(--muted) 44% 56%,transparent 56%) center/12px 12px no-repeat;
+  }
+}
+#findText::-webkit-search-cancel-button{display:none}
 /* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
 #readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
