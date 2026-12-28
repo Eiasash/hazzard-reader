@@ -935557,12 +935557,6 @@
       "firstSix": "In CKD kidneys are usually smaller",
       "sha256": "7945cd0337db9a9255383678aee504efb148795446d09159de837da72dcf2f25"
     },
-    "question/mcq-800ebe5dd76f6ad34ff89cd8/option/1@2431ca6d28620b9b5e1fd4a3f07fae3f1fb990b31228c85397bbd726555f87ce": {
-      "source": "Harrison 22e",
-      "locator": "p. 2378",
-      "firstSix": "No set of tests however can",
-      "sha256": "32dcdaa1bd0ec398b3d63e18ab9e3e0c0d8da554578c3ee01e784329ca01e02e"
-    },
     "question/mcq-800ebe5dd76f6ad34ff89cd8/option/1@5fad7a57a99b7f8409668ff2add4accd022271e943742c05d5a1caa65a41bc77": {
       "source": "Harrison 22e",
       "locator": "p. 2381",
@@ -993697,7 +993691,13 @@
       "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
       "sha256": "a01bc934c3603b83b1dc181b80d8a0a6d70096ca2bcde2e8268ff9c83502c59a"
     },
-    "question/mcq-800ebe5dd76f6ad34ff89cd8/option/1@8643a29226303af718b6f220cfb470c2e08eab3944c69d41644e5f58963d4178": {
+    "question/mcq-800ebe5dd76f6ad34ff89cd8/option/1@81fd88b0d6f0fb660dc83b72bb5cfdca8c52e428f8b1b3d56041ff3a73f1c98f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-800ebe5dd76f6ad34ff89cd8/option/1@ec71962c9c808b4047b1683604d68320115629b4441fbddad50d9bd4514ffac5": {
       "source": "Harrison 22e",
       "locator": "p. 2378",
       "firstSix": "CKD is defined by an estimated",
@@ -1010379,7 +1010379,7 @@
     },
     "question/mcq-800ebe5dd76f6ad34ff89cd8": {
       "issue": "explback/mcq-800ebe5dd76f6ad34ff89cd8",
-      "change": "78618ee9a96246c76fd22d64c64648e1998f5c989e19614cd9033cf6aa70764a"
+      "change": "c1a0c46fae2bf1497c571cb395d46c242a28580458beb9bd7a922c076c15adab"
     },
     "question/mcq-8013034d57a4593069009153": {
       "issue": "parked-unchecked-16.12.2026",
