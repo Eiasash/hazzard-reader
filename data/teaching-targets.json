@@ -18913,14 +18913,16 @@
     "study-target": [
       "105s",
       "full",
-      "below 35 predictedcopd with more than 4 antibiotic courses"
+      "below 35 predicted",
+      "pseudomonas aeruginosa"
     ]
   },
   "mcq-0bb518af51e4c54d65f5c097": {
     "study-target": [
       "105s",
       "full",
-      "diabetescopdcancerheart liver or kidney diseaseremoved spleen"
+      "diabetes",
+      "chronic diseases"
     ]
   },
   "mcq-ffcc81375b777601f194e52e": {
@@ -26816,7 +26818,7 @@
     "study-target": [
       "101s",
       "full",
-      "negative 0up to and including 3 times the",
+      "up to and including 3 times the limit",
       "rf or anti"
     ]
   },
@@ -27527,7 +27529,7 @@
     "study-target": [
       "44s",
       "full",
-      "sleep apnea that mimics dreamsa sleep study shows",
+      "a sleep study shows that rem sleep keeps its normal paralysis",
       "he snores or"
     ]
   },
@@ -27968,7 +27970,7 @@
     "study-target": [
       "42s",
       "full",
-      "one point each no grip test fatiguecannot climb",
+      "cannot climb one flight of stairs",
       "only a telephone"
     ]
   },
@@ -34308,7 +34310,7 @@
     "study-target": [
       "39s",
       "full",
-      "aldosterone tends to be loweratrial natriuretic peptide higher"
+      "atrial natriuretic peptide higher"
     ]
   },
   "mcq-6dc37103e822b4d01d47ff3d": {
@@ -37066,7 +37068,7 @@
     "study-target": [
       "80s",
       "full",
-      "low ratio a large rise of fev"
+      "low ratio a large rise of fev1 after the bronchodilator"
     ]
   },
   "mcq-05c7aa437d98b3f95dab4db0": {
@@ -39110,7 +39112,8 @@
     "study-target": [
       "61s",
       "full",
-      "dopamine transporter scan reduced uptake normal"
+      "reduced uptake",
+      "dopamine transporter scan"
     ]
   },
   "mcq-786946bb4f99fad83d6d571c": {
@@ -39201,7 +39204,8 @@
     "study-target": [
       "51s",
       "full",
-      "primary hyperparathyroidism ionized calcium and pth"
+      "ionized calcium and pth",
+      "primary hyperparathyroidism"
     ]
   },
   "mcq-d82e28869794045b5f18c177": {
@@ -39285,7 +39289,7 @@
     "study-target": [
       "60s",
       "full",
-      "mild behavioral impairment new symptoms late in life"
+      "new symptoms late in life that last over 6 months"
     ]
   },
   "mcq-a8ad5c44b61ae88b222a573a": {
@@ -39460,7 +39464,8 @@
     "study-target": [
       "99s",
       "full",
-      "most older adults below 140 90 mm hg"
+      "below 130 80 mm hg",
+      "most older adults"
     ]
   },
   "mcq-c3f17e9e8c26e31e8968fce2": {
@@ -39803,7 +39808,7 @@
     "study-target": [
       "100s",
       "full",
-      "absence of rf or anti ccp 2"
+      "absence of rf or anti ccp"
     ]
   },
   "mcq-3392b5749ad68fa33976edee": {
