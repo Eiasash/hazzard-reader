@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1109",
+      "date": "2026-12-28",
+      "changes": [
+        "1231 more explanations are written in the new way, most on infections, cancer, blood, skin, lung, kidney, liver, the nervous system and official questions.",
+        "New Summary lines: when to drain the fluid beside a pneumonia, fever that lasts in pyelonephritis, ear discharge in diabetes, headache and infusions at home in endocarditis, a stent graft for the aorta, asthma that gets worse, silicosis and tuberculosis, and vaccines after a dog bite."
+      ]
+    },
+    {
       "version": "v1108",
       "date": "2026-12-28",
       "changes": [
