@@ -14,7 +14,7 @@
     ["H120s", "line", "", "Gp IIb/IIIa inhibitors (abciximab, eptifibatide,", "naturally occurring cross-reacting antibodies.", null]
   ],
   "abiraterone": [
-    ["90s", "row", "Abiraterone, always with prednisone. Also when he has epilepsy.", "Swollen legs, high pressure,", null, "@"]
+    ["90s", "row", "Abiraterone, always with prednisone. Also when he has epilepsy.", "Leg edema, hypertension,", null, "@"]
   ],
   "acalabrutinib": [
     ["95s", "line", "", "First-line options include oral Bruton", "inhibitors (ibrutinib or acalabrutinib)", "B-cell CLL"]
@@ -992,7 +992,7 @@
   ],
   "flecainide": [
     ["77s", "row", "Coronary disease", "Flecainide, propafenone", null, "+"],
-    ["77s", "row", "Heart failure or a weak ventricle", "Dronedarone, flecainide, propafenone", null, "+"],
+    ["77s", "row", "Heart failure or a reduced ejection fraction", "Dronedarone, flecainide, propafenone", null, "+"],
     ["77s", "row", "Healthy", "Flecainide, propafenone, sotalol, dofetilide,", null, "+"]
   ],
   "flibanserin": [
@@ -2043,7 +2043,7 @@
   ],
   "propafenone": [
     ["77s", "row", "Coronary disease", "Flecainide, propafenone", null, "+"],
-    ["77s", "row", "Heart failure or a weak ventricle", "Dronedarone, flecainide, propafenone", null, "+"],
+    ["77s", "row", "Heart failure or a reduced ejection fraction", "Dronedarone, flecainide, propafenone", null, "+"],
     ["77s", "row", "Healthy", "Flecainide, propafenone, sotalol, dofetilide,", null, "+"]
   ],
   "propofol": [
@@ -2152,7 +2152,7 @@
     ["99s", "row", "Meglitinides (repaglinide, nateglinide)", "Hypoglycemia; weight gain; frequent dosing schedule", null, "+"]
   ],
   "reserpine": [
-    ["65s", "line", "", "Blood pressure drugs: beta-blockers,", "can cause depression.", null],
+    ["65s", "line", "", "Antihypertensives: beta-blockers,", "can cause depression.", null],
     ["61s", "row", "Drugs", "Recent use of antipsychotics,", null, "Drug-induced parkinsonism"]
   ],
   "revefenacin": [
