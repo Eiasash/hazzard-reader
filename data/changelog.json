@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1105",
+      "date": "2026-12-28",
+      "changes": [
+        "719 more explanations are written in the new way: the decision and its reason first, when each wrong choice would be right, and a trap that names the detail that turns the answer.",
+        "Dementia, delirium, Parkinson disease, diabetes, heart failure, rehabilitation, pain, incontinence, depression and behavior in dementia: all the practice questions that had been shortened, and more of pressure injuries and other brain diseases.",
+        "Official past-exam questions: the first 114, on dementia, delirium, pressure injuries and incontinence.",
+        "Required articles: all 43 official questions and all the practice questions that had not been written yet, each with the article open.",
+        "Read the summary opens at the right line for more questions.",
+        "Delirium, Summary: it is the most common complication after surgery in older adults, and often the only sign of a life-threatening illness.",
+        "Benign prostate disorders, Summary: a flow rate that looks normal no longer excludes obstruction; the exam's rule stands beside it.",
+        "Israeli law, Summary: what pocket money, financial assets and rent mean in the payment for a nursing ward."
+      ]
+    },
+    {
       "version": "v1104",
       "date": "2026-12-28",
       "changes": [
