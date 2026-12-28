@@ -194,6 +194,7 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 - **Oxygen saturation below 92%:** look for chronic lung disease, heart disease or high altitude.
 - **Normal saturation in a smoker:** measure carboxyhemoglobin (COHb). Carbon monoxide displaces oxygen. High COHb supports smoker's polycythemia. Advise smoking cessation. Harrison describes phlebotomy if the patient cannot quit.
 - **Normal saturation in a nonsmoker:** consider high-affinity hemoglobin, renal artery stenosis, renal cysts and EPO-producing tumors.
+- **High hematocrit after a kidney transplant, other causes excluded:** an ACE inhibitor or an ARB such as losartan lowers it<span class="study-source-link"> (British Society for Haematology, 2018)</span>.
 
 **Where to look next**
 

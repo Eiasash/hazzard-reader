@@ -95,6 +95,8 @@ Squamous cell carcinoma causes humoral hypercalcemia via **parathyroid hormoneâ€
 
 Pretest malignancy probability reflects nodule size, morphology, interval growth, and smoking risk. Serial CT surveillance suits low or intermediate suspicion. High-suspicion early lesions in operable patients may proceed directly to **video-assisted thoracoscopic surgery (VATS)**.
 
+**A mass in the anterior mediastinum:** thymoma, teratoma (cystic, with fat and calcium), lymphoma or a goiter<span class="study-source-link"> (Harrison p. 2271)</span>.
+
 Surgeons perform either wedge resection or lobectomy. Otherwise, choose the least invasive biopsy with the highest yield first. Prefer core biopsy to preserve tissue for histology, programmed death-ligand 1 (PD-L1), and molecular testing:
 
 **Preferred biopsy approaches for suspected lung cancer**

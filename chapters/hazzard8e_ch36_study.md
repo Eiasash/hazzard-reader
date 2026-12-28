@@ -167,6 +167,8 @@ Herpes simplex virus (HSV) is the leading sexually transmitted cause of genital 
 
 Antiviral agents speed lesion healing. Also consider syphilis, autoimmune or blistering dermatoses, and ulcerated neoplasia in older women.
 
+**First episode of genital herpes:** valacyclovir 1 g twice a day, or acyclovir 400 mg three times a day, for 7 to 10 days<span class="study-source-link"> (CDC, 2021)</span>.
+
 ### Vulvar neoplasia
 
 Vulvar carcinoma represents under 5% of female genital tract cancers. It predominantly affects older women, with most diagnoses occurring after age 60. SCC accounts for **90%** of cases and commonly presents as vulvar burning or pruritus.

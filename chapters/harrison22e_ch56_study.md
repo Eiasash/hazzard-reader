@@ -109,6 +109,8 @@ Promptly give **desmopressin (DDAVP), IV D5W or both** to stabilize or lower sod
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not mistake <strong>low solute intake</strong> (cachectic older adult eating poorly, UNa &lt;10–20 mM, UOsm &lt;100–200 mOsm/kg) or <strong>primary polydipsia</strong> (UOsm &lt;100 mOsm/kg) for SIAD—and if saline triggers brisk dilute polyuria with a &gt;8 mM rise in chronic hyponatremia, <strong>stopping saline is not enough; give DDAVP + D5W to relower Na+</strong> (pp. 348–351).</p></div>
 
+**Low sodium in heart failure:** treat the heart better, for example with a higher dose of the ACE inhibitor, and restrict water<span class="study-source-link"> (p. 351)</span>.
+
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Chronic hyponatremia safety: 48 h · 6–8 · 18 · DDAVP + D5W</strong></summary><div class="memory-hook-body"><ul><li><strong>48 h:</strong> Brain organic osmolyte adaptation complete (defines chronic hyponatremia).</li><li><strong>&lt;6–8 mM/24 h</strong> (avoid &gt;8–10/24 h or <strong>&gt;18 mM/48 h</strong>) to prevent central pontine myelinolysis.</li><li><strong>Rescue:</strong> Overcorrection + brisk dilute urine → <strong>DDAVP + IV D5W</strong> immediately (pp. 349–352).</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 56, pp. 347–352; Tables 56-1, 56-2; Fig. 56-5.</p>
@@ -197,6 +199,7 @@ Ask whether potassium shifted into cells or was lost through the kidneys or gut.
 
 - **Estimate the deficit only after excluding redistribution.** A deficit of 100 mmol lowers serum potassium by about 0.27 mM. A fall of about 2 mM suggests a loss of 400 to 800 mmol. Replace gradually over 24 to 48 hours with frequent measurements.
 - **Oral KCl** is first choice. Consider potassium phosphate with hypophosphatemia, or potassium bicarbonate or citrate with metabolic acidosis. Correct magnesium deficiency. Phosphate below 1 mg/dL (0.32 mmol/L) is replaced into a vein.
+- **Which phosphate into the vein:** potassium phosphate as a rule; sodium phosphate when potassium is above 4 mmol/L or the kidneys are impaired<span class="study-source-link"> (Merck Manual)</span>.
 - **IV KCl** is for patients unable to take it enterally or with severe hypokalemia or complications such as paralysis or arrhythmia. **Use saline, never dextrose.**
 - **Peripheral line:** usually 20 to 40 mmol/L. More concentrated solutions can cause phlebitis.
 - **Severe hypokalemia below 2.5 mmol/L:** in intensive care Harrison describes 10 to 20 mmol/h through a central line with continuous cardiac monitoring. Limit the amount in each bag, for example 20 mmol in 100 mL of saline.

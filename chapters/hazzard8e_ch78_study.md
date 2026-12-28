@@ -181,7 +181,7 @@ In the exam answer by the book. In your clinic order by the Israeli column.
 
 The book says **above** 5.5 cm and above 5 cm, the newer American guideline **from** 5.5 cm and from 5.0 cm.
 
-**Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst.
+**Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst<span class="study-source-link"> (Harrison p. 2169)</span>.
 
 **How many burst in a year**
 

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1111",
+      "date": "2026-12-28",
+      "changes": [
+        "583 explanations say more: when a wrong choice would fit, how the right one is done, and the ward's word where a clumsy one stood.",
+        "About 280 more questions open the Summary at the line that answers them.",
+        "New Summary lines: the end of ketoacidosis, naloxone, lung abscess, ARDS grades, methemoglobinemia, syphilis tests, Candida in the blood, hoarseness, and the biopsy in liver cancer."
+      ]
+    },
+    {
       "version": "v1110",
       "date": "2026-12-28",
       "changes": [

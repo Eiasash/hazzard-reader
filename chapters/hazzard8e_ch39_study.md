@@ -216,6 +216,7 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 - **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
 - **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core safely.
+- **When to stop resuscitation in the cold:** a potassium above 12 mmol/L, a pH below 6.5 or clotted vessels with a fibrinogen below 50 mg/dL, above all when the heart stopped before he cooled<span class="study-source-link"> (Harrison p. 3769)</span>.
 - **When he has survived the first hours:** watch for pneumonia, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
 
 > Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>

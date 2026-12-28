@@ -119,6 +119,8 @@ Identify the cause even when the complications look similar. Specific treatment 
 
 Perform **diagnostic paracentesis within 12 hours of admission** and inoculate blood culture bottles at the bedside. Chapter 53 uses **≥250 neutrophils/µL**. Multiple organisms with an elevated count suggest a secondary source.
 
+**Bacterascites (culture positive, fewer than 250 neutrophils/µL):** tap again to decide. It may clear by itself; with symptoms it may be the first step of peritonitis<span class="study-source-link"> (British Society of Gastroenterology, 2021)</span>.
+
 Start antibiotics promptly for suspected SBP. A third-generation cephalosporin for five days is typical for a susceptible infection with clinical improvement. Consider local resistance in hospital-acquired infection. Intravenous albumin (1.5 g/kg on day 1 and 1 g/kg on day 3) reduces renal failure and improves survival.
 
 Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 2025 Q117 accepted a history of variceal bleeding, but the chapter ties this indication to the acute bleed. After recovery from SBP, give a quinolone to prevent recurrence.

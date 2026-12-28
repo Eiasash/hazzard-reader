@@ -117,6 +117,8 @@ Without a machine, measure the calf with a tape: a thin calf speaks for muscle l
 
 **How to train:** move against weights or elastic bands, arms and legs, **at least twice a week**. A physiotherapist starts it, and later he trains alone or in a group. Allow close to **3 months** before you judge the result.
 
+**Older adults recover more slowly than young ones,** so leave a day between sessions for the same muscles<span class="study-source-link"> (Hazzard p. 824)</span>.
+
 **How heavy:** 60% to 80% of the most he can lift once. Then raise the load step by step.
 
 **Strong enough but too slow?** Then train **power**. Check first for bad hips or knees, orthostatic hypotension and poor balance. He learns the movement slowly for about 2 weeks, then lifts as fast as he can and lowers under control<span class="study-source-link"> (ICFSR, 2025)</span>.

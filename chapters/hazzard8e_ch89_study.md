@@ -80,6 +80,8 @@ In women over 70, a yearly clinical breast exam finds about 15% of cancers misse
 
 **A new breast mass in a postmenopausal woman requires biopsy.** Most palpable masses at this age are malignant. Up to 15% of palpable breast cancers do not appear on diagnostic mammography. A normal mammogram therefore does not end the work-up.
 
+**Adenocarcinoma in an axillary node, no tumor in mammography or ultrasound:** MRI of the breasts. It is treated as breast cancer<span class="study-source-link"> (Harrison p. 734)</span>.
+
 Promptly evaluate suspicious findings regardless of screening intervals:
 
 - A new breast mass or suspicious axillary lymph node

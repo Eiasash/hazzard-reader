@@ -49,6 +49,8 @@
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Never choose <strong>ertapenem</strong> (no <em>Pseudomonas</em> activity), <strong>aztreonam</strong> (no gram-positive activity), an <strong>aminoglycoside alone</strong>, or <strong>routine vancomycin</strong> as first-line monotherapy for stable NF—and never switch antibiotics at 72 h solely for persistent fever in a hemodynamically stable patient without new findings (p. 580).</p></div>
 
+**Fever comes back when the neutrophils return, with abscesses in the liver:** Candida<span class="study-source-link"> (p. 1074)</span>.
+
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Six triggers to add empirical vancomycin in neutropenic fever</strong></summary><div class="memory-hook-body"><ul><li><strong>S</strong>epsis / hemodynamic instability, <strong>S</strong>oft-tissue infection, catheter exit <strong>S</strong>ite infection, pneumonia (lung), <strong>S</strong>evere mucositis (<strong>only on ceftazidime</strong>), and carrier <strong>S</strong>tatus for MRSA or penicillin-resistant pneumococcus (p. 580).</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 79, pp. 579–581; Fig. 79-1.</p>

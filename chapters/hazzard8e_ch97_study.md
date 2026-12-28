@@ -93,6 +93,10 @@ At **age 70 or over**, oral steroids for 3 months or more call for osteoporosis 
 
 Steroid treatment, not a pituitary or adrenal tumor, is the commonest cause of Cushing syndrome.
 
+**Pustules on the trunk, all at the same stage, after a high steroid dose:** think of folliculitis from the steroid<span class="study-source-link"> (Harrison p. 395)</span>.
+
+**A woman whose hair thins and whose voice becomes deep:** these are androgens. Look for a tumor of the ovary or the adrenal gland<span class="study-source-link"> (Harrison p. 394)</span>.
+
 **Cushing syndrome or only age**
 
 | What you see | Cushing syndrome | Only age |

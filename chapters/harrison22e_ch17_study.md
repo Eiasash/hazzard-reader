@@ -73,7 +73,9 @@ For medically intractable disabling primary headache, CGRP blockers and **noninv
 - **Outpatient withdrawal:** Use a **1–2 month medication diary**, then taper by **10% every 1–2 weeks** (or stop abruptly if no contraindication); a longer-half-life NSAID (**naproxen 500 mg bid**) helps bridge residual pain without typical overuse risk; initiate a preventive either concurrently or after reduction (pp. 115–116).
 - **Inpatient detoxification** (failed outpatient withdrawal or comorbidities such as diabetes/epilepsy): Withdraw overused analgesics on **day 1**; support with fluids, antiemetics, and **clonidine** for opioid withdrawal; use **IV aspirin 1 g** (daytime) or **IM chlorpromazine** (nighttime, hydrated) for intolerable acute pain. On **days 3–5**, give **IV dihydroergotamine (DHE) q8h for 5 consecutive days** (do not stop early if pain resolves; prevent nausea with ondansetron/granisetron, aprepitant, or domperidone). Alternatives include 7–10 days of IV lidocaine, IV divalproex sodium, or IV **eptinezumab** (p. 116).
 
-**One-sided pain with a red, tearing eye: take a watch.** The length of the attack gives the name and the drug.
+When the eye on the side of the pain is red and tearing, take a watch: the length of the attack gives the name and the drug.
+
+**One-sided pain with a red, tearing eye**
 
 | Headache | One attack | How often, and what sets it off | Treatment |
 |---|---|---|---|
