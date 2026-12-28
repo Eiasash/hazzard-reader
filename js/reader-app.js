@@ -783,7 +783,9 @@ let lastReadingAnchor=null,anchorFrame=0,anchorWidth=innerWidth,resizeGuardUntil
 function readingTopEdge(){
   const v=readerScroll.getBoundingClientRect();
   const hdrBottom=!chapterHeader.classList.contains('is-collapsed')?Math.max(chapterHeader.getBoundingClientRect().bottom,(window.visualViewport?.offsetTop||0)+chapterHeader.offsetHeight):0;
-  return Math.max(0,v.top,hdrBottom,!findBar.hidden?findBar.getBoundingClientRect().bottom:0);
+  // The offline line sits below the header and travels with it.
+  const edge=hdrBottom&&!readerConnection.hidden?hdrBottom+readerConnection.offsetHeight:hdrBottom;
+  return Math.max(0,v.top,edge,!findBar.hidden?findBar.getBoundingClientRect().bottom:0);
 }
 function visibleReadingAnchor(){
   if($('#reader').hidden||readerScroll.inert||!readerHasScrolled||readerScroll.scrollTop<1||document.querySelector('dialog:modal'))return null;

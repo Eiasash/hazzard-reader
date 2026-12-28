@@ -397,14 +397,13 @@ async function restoreChapterHighlights(stale){
 function teachingMatch(record,id,medicine=false){
   if(!record||record[0]!==host.copy.dataset.chapterId)return null;
   const [,mode,cue,rowName]=record;
-  const review=id?.startsWith('pq-');
   const root=mode.startsWith('ima-harrison-')?host.copy.querySelector('#law-card-'+CSS.escape(mode)):host.copy;
   if(!root)return null;
   const needle=cue.split(' ');
-  const tokens=/[\p{L}\p{Nd}]+/gu;
+  const tokens=/[\p{L}\p{N}]+/gu;
   for(const block of root.querySelectorAll('p,li,td,th,.cell-line,h2,h3,h4,figcaption,figure>.reading-table-title,.memory-aid-cue,.hook-heading strong,dt,dd')){
     if(HazzardRevisionFocus.hides(block)||block.closest('.study-test,.exam-links,.exam-count,.chapter-exam-membership,.chapter-sources,.reading-source-former,.study-question-row,.read-inline-question,.memory-aid-source')||
-        block.querySelector('p,li,td,th')&&!(review&&block.matches('li')))continue;
+        block.querySelector('p,li,td,th')&&!block.matches('li'))continue;
     const map=blockTextMap(block,block.matches("figure>.reading-table-title"));
     if(rowName){
       // A table that groups its rows moves the first column into a heading: a medicine then names its row from the next cell.
@@ -416,10 +415,12 @@ function teachingMatch(record,id,medicine=false){
       if(!needle.every((word,j)=>parts[i+j][0].toLowerCase()===word))continue;
       const at=parts[i].index,last=parts[i+needle.length-1];
       const hit=mappedRange(map,at,last.index+last[0].length-at);
-      if(!hit||review&&block.matches('li')&&hit.startContainer.parentElement.closest('li')!==block)continue;
+      // The lead of a list may carry its own teaching before its subpoints.
+      // A cue belongs to one item, never to words from a parent and a child.
+      if(!hit||block.matches('li')&&[hit.startContainer,hit.endContainer].some(node=>node.parentElement.closest('li')!==block))continue;
       const hidden=block.closest('[hidden]');
       if(hidden?._noteButton){
-        if(!(medicine||review)||!hidden.matches('details.content-note.reading-guide'))continue;
+        if(!hidden.matches('details.content-note.reading-guide'))continue;
         // Open this source in place so the quoted line can be marked.
         // Restore the normal note button once the reader closes it.
         hidden.hidden=false;

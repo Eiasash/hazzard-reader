@@ -26677,11 +26677,7 @@
     ]
   },
   "mcq-8aac14cd350b773a34114a49": {
-    "study-target": [
-      "65s",
-      "full",
-      "incidence similar persistence higher"
-    ]
+    "study-target": null
   },
   "mcq-8abd221d4504584009908109": {
     "study-target": [
@@ -27270,7 +27266,7 @@
     "study-target": [
       "99s",
       "full",
-      "keep it between 108 and 270 mg dl"
+      "keep glucose between 108 and 270 mg dl"
     ]
   },
   "mcq-b929b3d7a73967a0c1a1d05c": {
@@ -27890,7 +27886,7 @@
       "57s",
       "full",
       "lower the pressure gradually and monitor it",
-      "uncontrolled high blood"
+      "uncontrolled hypertension"
     ]
   },
   "mcq-ee932e717022b76574c5c475": {
@@ -35549,7 +35545,7 @@
     "study-target": [
       "105s",
       "full",
-      "systolic below 90 or diastolic 60 mmhg or less"
+      "diastolic blood pressure 60 mm hg or lower scores 1 point"
     ]
   },
   "mcq-2588538c8d24af7c28da4eb2": {
@@ -36270,7 +36266,7 @@
     "study-target": [
       "94s",
       "full",
-      "below an egfr of 30 ml min anemia from too little erythropoietin"
+      "renal epo deficiency anemia is almost always present once egfr falls below 30"
     ]
   },
   "mcq-a792bb8ad54498d29487046c": {
@@ -36375,7 +36371,7 @@
     "study-target": [
       "8s",
       "full",
-      "reevaluate and revise treatment plan if progress stalls or goals change"
+      "revise the plan whenever progress stalls"
     ]
   },
   "mcq-2e8fc0eac1e23a8f562d32b3": {
@@ -36739,7 +36735,7 @@
     "study-target": [
       "86s",
       "full",
-      "remove the gallbladder by laparoscopy early in the same admission"
+      "early same admission laparoscopic cholecystectomy outperforms delayed surgery"
     ]
   },
   "mcq-108710a411c075b8f3b7c054": {
@@ -37684,7 +37680,7 @@
     "study-target": [
       "12s",
       "full",
-      "review necessity affordability and beers or stopp start alerts"
+      "cost related medication nonadherence can lead older adults to skip or cut doses"
     ]
   },
   "mcq-e293d112f35979c17664478d": {
@@ -38216,7 +38212,7 @@
     "study-target": [
       "62s",
       "full",
-      "hydrocephalus comes in the first day or two or days to weeks later"
+      "it comes several days to weeks later with worsening stupor"
     ]
   },
   "mcq-43f1248e553bafbdcb96a17a": {
@@ -38622,7 +38618,7 @@
     "study-target": [
       "66s",
       "full",
-      "anxiety in mild dementia first drug"
+      "for persistent anxiety in mild dementia unresponsive to psychotherapy"
     ]
   },
   "mcq-90bbae3292be580263244c30": {
@@ -38636,7 +38632,7 @@
     "study-target": [
       "35s",
       "full",
-      "skin collagen after menopause"
+      "skin collagen declines by nearly one third in the first 5 years"
     ]
   },
   "mcq-23789e6a7328c5cff1a43570": {
@@ -39254,7 +39250,7 @@
     "study-target": [
       "12s",
       "full",
-      "screening was repeated 3 times a day"
+      "initial delirium screening with three times daily rescreening"
     ]
   },
   "mcq-dbd356b7a682d10a468ad8b3": {
@@ -39380,7 +39376,7 @@
     "study-target": [
       "61s",
       "full",
-      "melatonin first as in sleep disorders and the exam"
+      "melatonin first though it is weaker then clonazepam"
     ]
   },
   "mcq-7e402e62e766c4a7a7a59955": {
@@ -39612,7 +39608,7 @@
     "study-target": [
       "65s",
       "full",
-      "withdrawal despite a long taper consider fluoxetine 20 mg once"
+      "paroxetine and venlafaxine cause withdrawal more often"
     ]
   },
   "mcq-abf6c67a3b5f0df6e5f85c5b": {
@@ -39633,7 +39629,7 @@
     "study-target": [
       "36s",
       "full",
-      "prefer biopsy in older women or with recurrent bleeding"
+      "prefers biopsy in older women or with recurrent or persistent bleeding"
     ]
   },
   "mcq-ec07d3abbdc4161d031bd59e": {
@@ -39815,7 +39811,8 @@
     "study-target": [
       "106s",
       "full",
-      "avoid it as a first guess where resistance"
+      "bladder first line 160 800 mg twice a day for 3 days",
+      "trimethoprim sulfamethoxazole"
     ]
   },
   "mcq-98894d16a6f826d9c9c7b08f": {
@@ -40075,6 +40072,34 @@
       "106s",
       "full",
       "still febrile after 4 or 5 days of treatment"
+    ]
+  },
+  "mcq-bb695e619ece3aca8e71018c": {
+    "study-target": [
+      "105s",
+      "full",
+      "ampicillin sulbactam iv then amoxicillin clavulanate by mouth once he is stable"
+    ]
+  },
+  "mcq-dee128b9060be7df680cfb6d": {
+    "study-target": [
+      "H42s",
+      "full",
+      "methemoglobin of 40 to 60 with symptoms methylene blue iv"
+    ]
+  },
+  "mcq-179ce2885b23132ed7bdd65b": {
+    "study-target": [
+      "H136s",
+      "full",
+      "staphylococcus aureus in the blood of a patient with a prosthetic joint"
+    ]
+  },
+  "mcq-781e54e3c6ae92ebcb1c2599": {
+    "study-target": [
+      "107s",
+      "full",
+      "trimethoprim sulfamethoxazole not tolerated pentamidine iv"
     ]
   }
 }
