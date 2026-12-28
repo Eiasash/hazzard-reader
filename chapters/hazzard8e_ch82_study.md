@@ -45,7 +45,7 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 | **Potassium** | Normal at rest. As the filtration falls, he excretes a larger share of it, but less than a young person would. |
 | **Tubules** | He concentrates urine less and gets rid of acid more slowly. He takes back less glucose and amino acids, but only because there are fewer nephrons. |
 
-**Never normal: lasting protein in the urine.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise or heart failure (below 1 g a day), or only while standing, is harmless.
+**Never normal: lasting proteinuria.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise or heart failure (below 1 g a day), or only while standing, is harmless.
 
 About 5% to 10% lose filtration fast without another disease. Hypertension and diabetes speed the loss up.
 
@@ -60,9 +60,9 @@ About 5% to 10% lose filtration fast without another disease. Hypertension and d
 
 **How high?** The book counts from above 5.3, and today 5.5 mmol/L is the limit<span class="study-source-link"> (Harrison 22e, p. 358)</span>. It is **mild from 5.5, moderate from 6.0 and severe from 6.5 mmol/L**<span class="study-source-link"> (UKKA, 2026)</span>.
 
-He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. Peaked T waves, a long PR, a lost P wave and a wide QRS are typical, but seldom come in this order. **From 6.0 mmol/L take an ECG at once, but a normal one does not make it safe.**
+He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. Peaked T waves, a long PR, a lost P wave and a wide QRS are typical, but seldom come in this order. **From 6.0 mmol/L take an ECG at once, but a normal one does not make it safe.**
 
-**Severe, or a slow heart or a block on the ECG: three steps at once**
+**Severe, or bradycardia or a block on the ECG: three steps at once**
 
 | The step | What you give | What to know |
 |---|---|---|
@@ -147,13 +147,13 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 
 ## Chronic kidney disease: stage it, refer, protect
 
-**It is chronic** when damage (mostly protein in the urine) or a low filtration lasts **3 months or more**. So repeat a single low value. Small kidneys on an ultrasound prove it at once<span class="study-source-link"> (KDIGO, 2024)</span>.
+**It is chronic** when damage (mostly proteinuria) or a low filtration lasts **3 months or more**. So repeat a single low value. Small kidneys on an ultrasound prove it at once<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 **The stages**
 
 | The stage | Filtration, mL/min/1.73 m² | What it means |
 |---|---|---|
-| **1** | 90 or more | Only with damage, such as protein in the urine |
+| **1** | 90 or more | Only with damage, such as proteinuria |
 | **2** | 60 to 89 | Only with damage |
 | **3a and 3b** | 45 to 59, and 30 to 44 | Look for the complications. |
 | **4** | 15 to 29 | **Refer** to a nephrologist, and talk about dialysis. |
@@ -167,7 +167,7 @@ He may feel nothing, or be weak and tired, with a slow heart and weak reflexes. 
 - **The blood pressure** stays high on 4 drugs.
 - **The potassium** stays abnormal.
 - **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
-- **The albumin** stays high: above 700 mg/g, or from 300 mg/g with blood in the urine. The book names no number.
+- **The albumin** stays high: above 700 mg/g, or from 300 mg/g with hematuria. The book names no number.
 
 **Complications:** hypertension, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
 

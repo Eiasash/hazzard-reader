@@ -53,7 +53,7 @@ Test at the first symptoms, or from 5 days after the contact.
 
 | The patient | What to give |
 | --- | --- |
-| **Almost everybody, also in hospital** | **Oseltamivir**, less when the kidneys are weak |
+| **Almost everybody, also in hospital** | **Oseltamivir**, less in renal impairment |
 | **Asthma or COPD** | Oseltamivir. **Not zanamivir:** the inhaled powder can close the airways. |
 | **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir IV**. |
 | **A weak immune system, still very ill after 5 days, and the swab still positive** | Go on with oseltamivir. |

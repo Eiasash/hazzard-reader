@@ -247,7 +247,7 @@ After a stroke, stockings do not prevent clots<span class="study-source-link"> (
 
 A **deep vein thrombosis (DVT)** from the knee up (proximal), if occlusive, typically gives one swollen, tender, red leg. Up to 50% of leg DVTs are in the calf (distal) and may be silent.
 
-A **pulmonary embolism (PE)** may give no symptoms, breathlessness, pleuritic pain or sudden death. Look also for hemoptysis, syncope, hypoxemia, fast breathing and a fast pulse. More than 40% also have pain and swelling of a leg, and in up to 60% a leg clot is found.
+A **pulmonary embolism (PE)** may give no symptoms, breathlessness, pleuritic pain or sudden death. Look also for hemoptysis, syncope, hypoxemia, tachypnea and tachycardia. More than 40% also have pain and swelling of a leg, and in up to 60% a DVT is found.
 
 A tender, warm, red vein, often with a palpable cord, is superficial thrombosis. An arm DVT can give a swollen, painful, red arm.
 
@@ -269,7 +269,7 @@ From age 50, in outpatients in whom PE is **unlikely**, the D-dimer cutoff is **
 
 > Current practice (not the book): Exam: in suspected DVT, the age-adjusted D-dimer cutoff is still being validated and not yet in clinical use. Now: from age 50, the same cutoff may safely rule out DVT when the Wells score says DVT is unlikely. The study used a highly sensitive test. <span class="study-source-link">— JAMA, 2026</span>
 
-**Wells score for a leg clot: 1 point each**
+**Wells score for a DVT: 1 point each**
 
 - Active cancer (treatment ongoing or within 6 months, or palliative)
 - Leg paralysis, paresis, or recent plaster immobilization
@@ -325,7 +325,7 @@ In a pulmonary embolism (PE) with a systolic pressure **below 90 mm Hg**, or a f
 
 With a normal pressure and a strained right ventricle it brought more major bleeding and no fewer deaths. Age over 75 is a relative contraindication.
 
-Do not dissolve a leg clot through a catheter as a routine. In one trial it did not prevent the post-thrombotic syndrome and brought more major bleeding within 10 days (1.7% against 0.3%). The trials took nobody above 75.
+Do not dissolve a DVT through a catheter as a routine. In one trial it did not prevent the post-thrombotic syndrome and brought more major bleeding within 10 days (1.7% against 0.3%). The trials took nobody above 75.
 
 An uncomplicated leg clot, or a PE at low risk by the PE severity index (PESI), can usually be treated at home. Other diseases, bleeding risk or little support may require admission.
 
@@ -386,7 +386,7 @@ After stopping, under 3% a year recur if the trigger was major surgery or trauma
 
 > Current practice (not the book): Exam: provoked, 3 months; unprovoked, longer if the bleeding risk allows. Now: the words provoked and unprovoked are dropped. After a first PE, consider treatment without an end date also when the trigger was minor and passing, or persists. <span class="study-source-link">— Harrison 22e, p. 2163, 2025</span>
 
-**Post-thrombotic syndrome** affects 20% to 50%, 1 to 2 years after a leg clot. **Chronic thromboembolic pulmonary hypertension (CTEPH)** follows 0.4% to 6.2% of PEs and, untreated, can lead to right heart failure and death.
+**Post-thrombotic syndrome** affects 20% to 50%, 1 to 2 years after a DVT. **Chronic thromboembolic pulmonary hypertension (CTEPH)** follows 0.4% to 6.2% of PEs and, untreated, can lead to right heart failure and death.
 
 In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and its skin turns dark and hard. In 5% to 10%, the most severe cases, it breaks open (venous ulcer).
 
@@ -446,7 +446,7 @@ Aging itself adds bleeding risk, but the net effect seems to favor clots.
 
 Platelets hold on to VWF through glycoprotein (GP) Ib and to each other through fibrinogen (GP IIb/IIIa). Tissue factor with factor VIIa starts the cascade, thrombin amplifies it, and fibrin forms. Antithrombin and proteins C and S limit it, and plasmin splits fibrin into D-dimer.
 
-An injured vessel wall, slow flow and blood that clots too easily (Virchow's triad) favor clots in the veins: 2 to 3 per 1,000 people a year, about 7 per 1,000 over age 70.
+An injured vessel wall, slow flow and blood that clots too easily (Virchow's triad) favor venous thrombosis: 2 to 3 per 1,000 people a year, about 7 per 1,000 over age 70.
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1511</a>, <a href="?chapter=96#p1515">1515–1517</a>, <a href="?chapter=96#p1519">p. 1519</a></p>
 
@@ -465,7 +465,7 @@ An injured vessel wall, slow flow and blood that clots too easily (Virchow's tri
 | Platelet fall after a drug | Within 24 hours: antibody already there.<br>Day 3 to 10: immune recall, as with trimethoprim-sulfamethoxazole.<br>After 2 weeks: marrow, or a new antibody. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a></span> · <span class="exam-chip">2026</span> |
 | Antiphospholipid syndrome | An unexplained lowest platelet count of 20 to 130 G/L scores 2 points toward classification.<br>Repeat a positive antibody test after at least 12 weeks. | <span class="study-source-link">Harrison 22e, p. 2838, <a href="?chapter=96#p1516">p. 1516</a></span> · <span class="exam-chip">2026</span> |
 | Heparin-induced thrombocytopenia (HIT) | It typically starts 5 to 14 days after heparin, with clots rather than bleeding.<br>Stop all heparin at once and give another anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>, Harrison 22e, p. 948</span> · <span class="exam-chip">2022</span> |
-| Wells points for pulmonary embolism | 3 each: signs of a leg clot, embolism likeliest.<br>1.5 each: heart rate over 100, surgery or immobility within 4 weeks, earlier clot.<br>1 each: hemoptysis, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> · <span class="exam-chip">2021</span> |
+| Wells points for pulmonary embolism | 3 each: signs of a DVT, embolism likeliest.<br>1.5 each: heart rate over 100, surgery or immobility within 4 weeks, earlier clot.<br>1 each: hemoptysis, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> · <span class="exam-chip">2021</span> |
 | Padua score | 4 or more: high clot risk in medical inpatients.<br>3 each: earlier clot, active cancer, immobility 3 days or more, thrombophilia. 2: trauma or surgery in the last month. | <span class="study-source-link"><a href="?chapter=96#p1522">p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Wells score: likely or not | Deep vein thrombosis (DVT) is likely at 2 or more.<br>Pulmonary embolism (PE) is likely above 4. | <span class="study-source-link"><a href="?chapter=96#p1517">p. 1517</a>, <a href="?chapter=96#p1518">p. 1518</a></span> |
 | Age-adjusted D-dimer cutoff | Only when PE is unlikely by the Wells score, in outpatients from age 50: age × 10 µg/L, if the usual cutoff is 500. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> |

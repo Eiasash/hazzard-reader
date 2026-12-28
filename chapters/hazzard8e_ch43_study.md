@@ -65,7 +65,7 @@ When a patient has taken aspirin, valsartan, mirabegron and escitalopram for yea
 
 After a fall avoid opioids too, **except for severe acute pain**, such as a fresh fracture: then the lowest dose that works, for a short time.
 
-**Nerve pain after falls:** when it sits in one place, capsaicin cream avoids tablets that make him drowsy. Below a creatinine clearance of 30 mL/min avoid duloxetine.
+**Neuropathic pain after falls:** when it sits in one place, capsaicin cream avoids tablets that make him drowsy. Below a creatinine clearance of 30 mL/min avoid duloxetine.
 
 After a fall at night, think of urinary urgency and frequency, neuropathy and poor lighting. A fall shortly after standing up suggests orthostatic hypotension<span class="study-source-link"> (Ham's 8e, p. 270)</span>.
 

@@ -12,7 +12,7 @@ He gains from the proven treatments as much as a younger patient, or more, and h
 
 **Typical angina** has three signs:
 
-- pressure behind the breastbone, or in the neck, jaw, shoulder or arm
+- pressure behind the sternum, or in the neck, jaw, shoulder or arm
 - effort or emotion brings it on
 - rest or a nitrate takes it away within 5 minutes
 
@@ -97,7 +97,7 @@ The ECG of an old patient may show little: T waves turned down, or ST depression
 
 In a later trial in older adults with NSTEMI, a third of them frail, invasive care did not lower the combined rate of cardiovascular death or infarction over 4.1 years, although infarctions alone were fewer<span class="study-source-link"> (SENIOR-RITA, N Engl J Med, 2024)</span>.
 
-**In STEMI** primary PCI within 3 hours gave 40% fewer deaths, infarctions and strokes than fibrinolysis. In a stable patient with more narrow arteries open them all, now or within 45 days. In shock open only the artery of the infarction, and use no balloon pump as a routine<span class="study-source-link"> (ESC, 2023)</span>.
+**In STEMI** primary PCI within 3 hours gave 40% fewer deaths, infarctions and strokes than fibrinolysis. In a stable patient with more stenosed arteries open them all, now or within 45 days. In shock open only the artery of the infarction, and use no balloon pump as a routine<span class="study-source-link"> (ESC, 2023)</span>.
 
 **Fibrinolysis** still lowers deaths by 15% from age 75. The danger is intracranial hemorrhage: 0.7% to 2.1% above age 70 and nearly 3% above 85. It is higher with low weight, hypertension, a head injury or dementia. Above 75 give half the dose of tenecteplase<span class="study-source-link"> (ESC, 2023)</span>.
 
@@ -122,7 +122,7 @@ In a later trial in older adults with NSTEMI, a third of them frail, invasive ca
 |---|---|---|
 | **Aspirin** | 150 to 300 mg at once, then 81 mg a day | More than 150 mg a day only adds bleeding. |
 | **Clopidogrel** | 300 to 600 mg, then 75 mg a day | Bleeds less than ticagrelor. With fibrinolysis above age 75 start with 75 mg. |
-| **Ticagrelor** | 180 mg, then 90 mg twice a day | Seems safe from 75. **Never after a bleed in the brain.** |
+| **Ticagrelor** | 180 mg, then 90 mg twice a day | Seems safe from 75. **Never after an intracranial bleed.** |
 | **Prasugrel** | 60 mg, then 10 mg a day. Below 60 kg 5 mg. | **Not from 75, and never after a stroke or TIA.** If it must be from 75, 5 mg. |
 | **Enoxaparin** | 1 mg/kg every 12 hours | **Clearance below 30 mL/min: once a day.** Below 15: none.<br>At PCI, when the last dose was more than 8 hours ago: 0.3 mg/kg IV. |
 | **Heparin** | 70 to 100 U/kg, then by the aPTT, 60 to 80 seconds | He easily gets too much. |
@@ -154,8 +154,8 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 |---|---|---|
 | **Aspirin with clopidogrel or ticagrelor** | He takes no anticoagulant: 12 months, then aspirin alone | High bleeding risk: 1 month. No events and no high risk of a clot: 3 to 6 months. |
 | **High-dose statin** | Everybody who tolerates it, from the first days in hospital | LDL after 4 to 6 weeks |
-| **ACE inhibitor** | A weak ventricle, even mildly, heart failure, an anterior infarction, hypertension or diabetes | Potassium and creatinine. If he coughs, an ARB. |
-| **Beta-blocker** | An ejection fraction below 50%, angina or an arrhythmia | A slow pulse, low pressure |
+| **ACE inhibitor** | A reduced ejection fraction, even mildly, heart failure, an anterior infarction, hypertension or diabetes | Potassium and creatinine. If he coughs, an ARB. |
+| **Beta-blocker** | An ejection fraction below 50%, angina or an arrhythmia | Bradycardia, hypotension |
 
 **After a planned stent in stable disease** give aspirin with clopidogrel for up to 6 months, then one of them. With a high risk of bleeding and no high risk of a clot, 1 to 3 months are enough<span class="study-source-link"> (ESC, 2024)</span>.
 
@@ -272,9 +272,9 @@ Lipoprotein(a) is high from 50 mg/dL (125 nmol/L). It then raises the risk of a 
 | The patient | The drug |
 |---|---|
 | **Most patients** | A beta-blocker or a calcium channel blocker. Not enough: a beta-blocker with amlodipine. |
-| **A weak ventricle (40% or less)** | A beta-blocker. **No diltiazem and no verapamil.** |
-| **A slow pulse or low blood pressure** | Add ranolazine. **Not** with a creatinine clearance below 30 mL/min (EMA), a long QT, liver disease, diltiazem, verapamil or a macrolide. At 30 to 80 raise the dose with care. |
-| **Weak ventricle, sinus rhythm above 70, no beta-blocker possible** | Ivabradine, never with diltiazem or verapamil |
+| **A reduced ejection fraction (40% or less)** | A beta-blocker. **No diltiazem and no verapamil.** |
+| **Bradycardia or low blood pressure** | Add ranolazine. **Not** with a creatinine clearance below 30 mL/min (EMA), a long QT, liver disease, diltiazem, verapamil or a macrolide. At 30 to 80 raise the dose with care. |
+| **Reduced ejection fraction, sinus rhythm above 70, no beta-blocker possible** | Ivabradine, never with diltiazem or verapamil |
 
 For the attack itself a short-acting nitrate. A long-acting nitrate can be added, with some hours a day without it. **No nitrate beside sildenafil or a similar drug.**
 
@@ -283,10 +283,10 @@ For the attack itself a short-acting nitrate. A long-acting nitrate can be added
 **A stent or a bypass makes sense when**
 
 - angina stays in spite of all the drugs he tolerates
-- he cannot take the drugs: a slow pulse, low pressure, or he wants fewer tablets
+- he cannot take the drugs: bradycardia, hypotension, or he wants fewer tablets
 - **more than one artery is narrow and the ejection fraction is below 35%: here it lengthens life,** even when he has little pain. Now this is proven for a bypass, not for a stent<span class="study-source-link"> (ESC, 2024)</span>.
 
-**Bypass rather than a stent:** a narrow left main artery, an ejection fraction below 35% with living muscle, or diabetes with several narrow arteries. With several narrow arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
+**Bypass rather than a stent:** a narrow left main artery, an ejection fraction below 35% with living muscle, or diabetes with several stenosed arteries. With several stenosed arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
 
 **What a bypass costs from age 75:** a stroke in 3% to 6%, with a stent in fewer than 1%. The risk to die is two- to threefold higher than with a stent. It depends less on his age than on his illnesses: about 2% for a healthy man in his eighties, up to nearly 30% with many risk factors.
 
@@ -346,7 +346,7 @@ A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (
 | Exercise ECG as the first test | A normal resting ECG, able to exercise, and no earlier stent or bypass: exercise ECG first.<br>Now CT angiography or stress imaging first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a>, <a href="?chapter=74#p1139">p. 1139</a>, ESC 2024</span> · <span class="exam-chip">2023</span> |
 | When stress testing needs imaging | A paced rhythm, an abnormal resting ECG, or an earlier stent or bypass.<br>Unable to exercise: drug stress imaging. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Angioplasty for a myocardial infarction: the drugs | Aspirin, clopidogrel or ticagrelor, and one parenteral anticoagulant.<br>Enoxaparin with fondaparinux cannot replace clopidogrel or ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
-| Ramipril or beta-blocker after a myocardial infarction | Mildly reduced ejection fraction and a slow pulse: add ramipril, not a beta-blocker.<br>A beta-blocker helps most in the first year. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a></span> · <span class="exam-chip">2020</span> |
+| Ramipril or beta-blocker after a myocardial infarction | Mildly reduced ejection fraction and bradycardia: add ramipril, not a beta-blocker.<br>A beta-blocker helps most in the first year. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a></span> · <span class="exam-chip">2020</span> |
 | Clopidogrel with aspirin after NSTEMI | In non-ST-elevation myocardial infarction (NSTEMI), adding it cut cardiovascular death, infarction or stroke by 20%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
 | Antiplatelet choice in old age | Prasugrel: boxed warning from age 75, because of bleeding. If essential, give 5 mg daily.<br>From age 70, in non-ST-elevation acute coronary syndrome, clopidogrel bleeds less than ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a>, ESC, 2023, Lancet, 2020</span> · <span class="exam-chip">2024</span> |
 | Aspirin for primary prevention | After 70: no gain in disability-free survival, and more major hemorrhage.<br>In diabetes, 100 mg a day cut cardiovascular events. Major bleeding rose from 3.2% to 4.1%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |

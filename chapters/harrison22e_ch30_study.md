@@ -2,7 +2,7 @@
 
 # Coma
 
-**In older hospitalized patients, metabolic, toxic, and pharmacologic causes of coma are far more common than structural brain lesions—yet every unresponsive patient demands an immediate, structured brainstem-reflex exam to separate reversible bihemispheric suppression from herniation, posterior-circulation stroke, and awake coma mimics.** Always stabilize airway, breathing, and circulation first, protect the cervical spine if trauma is possible, and never delay empiric reversal (dextrose with thiamine, naloxone) or antibiotics for suspected meningitis while awaiting imaging (pp. 186–192).
+In older hospitalized patients, **metabolic, toxic, and pharmacologic causes of coma are far more common** than structural brain lesions—yet every unresponsive patient demands an **immediate, structured brainstem-reflex exam** to separate reversible bihemispheric suppression from herniation, posterior-circulation stroke, and awake coma mimics. Always stabilize airway, breathing, and circulation first, protect the cervical spine if trauma is possible, and never delay empiric reversal (dextrose with thiamine, naloxone) or antibiotics for suspected meningitis while awaiting imaging (pp. 186–192).
 
 ## States of reduced alertness and coma mimics
 

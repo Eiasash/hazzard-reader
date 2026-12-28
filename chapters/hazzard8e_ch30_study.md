@@ -201,7 +201,7 @@ After prolonged poor intake, carbohydrate given too rapidly releases insulin. Ph
 | **Potassium** | **Falls.** | High potassium from muscle breakdown is a separate process. |
 | **Magnesium** | **Falls** too. | Low magnesium does not go with high potassium. |
 | **Glucose** | **Rises.** | Low glucose follows a sudden stop of parenteral nutrition. |
-| **Calcium** | Can fall. | Lack of vitamin D lowers it only when long-standing. |
+| **Calcium** | Can fall. | Vitamin D deficiency lowers it only when long-standing. |
 | **Sodium** | Is retained with water. | High sodium means too little water.<br>Excess antidiuretic hormone lowers sodium. |
 
 **At risk of refeeding, thiamine comes before the first feed:** 200 to 300 mg a day, starting at least 30 minutes before it and for the first 10 days<span class="study-source-link"> (NICE; Reber et al., 2019)</span>. Without it, feeding or even a glucose infusion can cause thiamine deficiency encephalopathy<span class="study-source-link"> (Harrison 22e, p. 2626)</span>.

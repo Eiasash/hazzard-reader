@@ -2,7 +2,7 @@
 
 # Major Depression
 
-Late-life depression is **not normal aging**. The patient may deny low mood: **loss of pleasure**, **hopelessness** and bodily complaints are then the clues. **Electroconvulsive therapy (ECT)** is an early option in severe or psychotic depression.
+Late-life depression is **not normal aging**. With age new depression is not more frequent, but it **is more likely to stay**. The patient may deny low mood: **loss of pleasure**, **hopelessness** and bodily complaints are then the clues. **Electroconvulsive therapy (ECT)** is an early option in severe or psychotic depression.
 
 Often he does not say that he is sad. He **misses visits and tablets and neglects his home**, and blames his illness. Ask whether anything still gives him pleasure, and whether he has hope.
 
@@ -74,7 +74,7 @@ Prolonged grief is more likely in women, older or less educated people, after lo
 
 - **Cancer:** 17% to 25% have depression, strongly tied to **pain**: ask about both.
 - **Hip fracture:** depressive symptoms often clear within 2 months with little treatment.
-- **Blood pressure drugs:** beta-blockers, reserpine and clonidine can cause depression. **Exam:** not ACE inhibitors.
+- **Antihypertensives:** beta-blockers, reserpine and clonidine can cause depression. **Exam:** not ACE inhibitors.
 
 Before an antidepressant, ask about any past **mania**. In bipolar depression start no antidepressant, and refer him.
 
@@ -170,7 +170,7 @@ Start with an SSRI, but not **paroxetine**.
 
 | He has | Choice | Why |
 |---|---|---|
-| Confusion or large prostate | Avoid **paroxetine**<br>**Exam:** citalopram instead | Anticholinergic: delirium, urinary retention |
+| Confusion or enlarged prostate | Avoid **paroxetine**<br>**Exam:** citalopram instead | Anticholinergic: delirium, urinary retention |
 | Long QT | Avoid **citalopram** and escitalopram | QT lengthens with the dose: torsades de pointes. Its QRS complexes grow and shrink. |
 | Tramadol | Avoid SSRIs, **venlafaxine** and **mirtazapine** | Serotonin syndrome |
 | NSAID or anticoagulant | SSRIs with care | Can cause gastrointestinal bleeding |
@@ -244,7 +244,7 @@ Taper most SSRIs, SNRIs and mirtazapine over **2 to 4 weeks**, and tricyclics ov
 
 Withdrawal can also bring chills, flu-like signs, an upset stomach and numbness.
 
-**Paroxetine** and **venlafaxine** cause withdrawal more often. **Exam:** dry mouth and urinary retention were not withdrawal signs.
+**Paroxetine** and **venlafaxine** cause withdrawal more often. **Withdrawal even after a long taper:** consider one dose of fluoxetine 20 mg, which leaves the body slowly. **Exam:** dry mouth and urinary retention were not withdrawal signs.
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
 

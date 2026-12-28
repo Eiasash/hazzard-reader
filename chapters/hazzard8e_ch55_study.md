@@ -273,7 +273,7 @@ For a subluxed shoulder a sling or another positioning device is reasonable<span
 
 Taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can be added<span class="study-source-link"> (AHA/ASA, 2026)</span>. Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-When someone else moves the weak arm, stop at 90°, unless the shoulder blade turns upward and the upper arm turns outward<span class="study-source-link"> (Canadian Stroke Best Practice, 2025)</span>.
+When someone else moves the weak arm, stop at 90°, unless the scapula turns upward and the upper arm turns outward<span class="study-source-link"> (Canadian Stroke Best Practice, 2025)</span>.
 
 ### Spasticity and the Brunnstrom stages
 

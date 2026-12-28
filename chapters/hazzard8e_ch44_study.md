@@ -335,7 +335,7 @@ Other clues:
 | Look at | Obstructive (OSA) | Central |
 | --- | --- | --- |
 | Chest and abdomen | Effort goes on | No effort |
-| Who | Obesity, male sex, older age, menopause<br>Low thyroid function | Heart failure first (breathing waxes and wanes). Stroke, opioids, atrial fibrillation, chronic kidney disease |
+| Who | Obesity, male sex, older age, menopause<br>Hypothyroidism | Heart failure first (breathing waxes and wanes). Stroke, opioids, atrial fibrillation, chronic kidney disease |
 
 **Mixed** events have parts of both, and one patient can have both kinds.
 
@@ -484,7 +484,7 @@ Poor sleep is linked with cognitive decline, nursing home placement and death. I
 | Iron in restless legs syndrome (RLS) | Exam: a ferritin below 75 mcg/L, usually by mouth.<br>Now: also a transferrin saturation below 20%. Ferritin 75 to 100: IV only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
 | What hypnotics gain | Z-drugs only slightly shorten the time to fall asleep.<br>Benzodiazepines: about 10 minutes sooner, and 30 to 60 minutes more sleep. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>; Beers, 2023</span> · <span class="exam-chip">2020</span> |
 | Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
-| Blood pressure drug that disturbs sleep | Exam: with insomnia on enalapril, bisoprolol, valsartan and doxazosin, review bisoprolol, the beta-blocker, first. | <span class="study-source-link"><a href="?chapter=44#p658">p. 658</a></span> · <span class="exam-chip">2022</span> |
+| Antihypertensive drug that disturbs sleep | Exam: with insomnia on enalapril, bisoprolol, valsartan and doxazosin, review bisoprolol, the beta-blocker, first. | <span class="study-source-link"><a href="?chapter=44#p658">p. 658</a></span> · <span class="exam-chip">2022</span> |
 | Apnea-hypopnea index | Sleep-disordered breathing (SDB): above 15, or above 5 with significant symptoms or comorbidity.<br>Above 30 is severe. Each event lasts at least 10 seconds.<br>By grade: 5 to 14 is mild, 15 to 29 moderate. | <span class="study-source-link"><a href="?chapter=44#p644">p. 644</a>, <a href="?chapter=44#p645">p. 645</a></span> |
 | Insomnia drugs if CBT-I fails | For a short trial, these may be safer: doxepin 3 or 6 mg, ramelteon 8 mg, or an orexin antagonist. | <span class="study-source-link"><a href="?chapter=44#p660">p. 660</a>, <a href="?chapter=44#p661">p. 661</a></span> |
 | Continuous positive airway pressure (CPAP) | Well tolerated over 80 and in mild to moderate dementia. Cost effective over 65.<br>5 to 20 cm H2O. Only 50% to 70% still adhere at 1 year. | <span class="study-source-link"><a href="?chapter=44#p649">p. 649</a></span> |

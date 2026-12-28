@@ -72,7 +72,7 @@ Indacaterol, vilanterol and olodaterol are stopped 36 hours before.
 | Low ratio, a large rise of FEV1 after the bronchodilator, normal TLC and DLCO | **Asthma** |
 | Low ratio, high RV, FRC and TLC, low DLCO | **Severe emphysema** |
 | Low TLC, FRC and DLCO, normal ratio | **Fibrosis** |
-| Low TLC, normal DLCO, lost height or a round back | **A small, stiff chest** |
+| Low TLC, normal DLCO, lost height or kyphosis | **A small, stiff chest** |
 | FVC falls by 10% or more when he lies down | **A weak diaphragm** |
 | Low FVC, normal TLC, high RV | **Trapped air** |
 | Low FRC, normal TLC | **Obesity** |
@@ -194,7 +194,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 | **No smoke, no dirty air** | They damage the lung and speed up the loss. Who stops smoking slows it again, the earlier the better. |
 | **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent. |
 | **Less abdominal fat** | The diaphragm moves more easily. |
-| **A straight spine** | Broken vertebrae make the chest smaller. **Treat the osteoporosis,** also when the back does not hurt. |
+| **A straight spine** | Vertebral fractures make the chest smaller. **Treat the osteoporosis,** also when the back does not hurt. |
 | **A treated heart** | Lung and heart work together: treat heart failure. |
 | **Rehabilitation** | After an acute illness, for every old patient with a chronic heart or lung disease. He recovers slowly, and often not in full. |
 

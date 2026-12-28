@@ -348,7 +348,7 @@ In an outpatient, raise the dose every week or two. Check blood pressure, renal 
 - a creatinine rise of **1 mg/dL or more** that persists
 - potassium above **5.5 mEq/L**
 
-Low pressure without symptoms does not by itself call for a lower dose.
+Hypotension without symptoms does not by itself call for a lower dose.
 
 > Current practice (not the book): Exam: reduce or stop an ACE inhibitor when creatinine stays up by 1 mg/dL or more. Now: in heart failure, a creatinine rise of less than 50% is accepted as long as eGFR stays above 15 mL/min/1.73 m². In chronic kidney disease the limit is stricter: a rise of more than 30% within 4 weeks of starting it or raising the dose. <span class="study-source-link">— ESC, 2026; KDIGO, 2024</span>
 
@@ -356,7 +356,7 @@ High potassium can often be managed by lowering the potassium rather than cuttin
 
 A dry cough makes 5% to 10% of patients stop the ACE inhibitor. An ARB does not cause this cough. In patients who could not tolerate an ACE inhibitor, candesartan cut cardiovascular death or HF admission by 30% against placebo.
 
-An ARB can cause the same low pressure, renal insufficiency and high potassium. Combining an ACE inhibitor with an ARB is not recommended because dual blockade raises adverse events without benefit.
+An ARB can cause the same hypotension, renal insufficiency and high potassium. Combining an ACE inhibitor with an ARB is not recommended because dual blockade raises adverse events without benefit.
 
 ### Sacubitril/valsartan
 
@@ -591,7 +591,7 @@ Check the pulse during activity, not only at rest.
 |---|---|---|
 | **SGLT2 inhibitor** | **Exam:** The accepted answer credits empagliflozin with fewer admissions and lower mortality.<br>**Now:** It lowers cardiovascular death or heart failure admission combined, mainly through fewer admissions, with or without diabetes. | It is the only class with a clear major benefit in Hazzard. |
 | **Digoxin** | **Exam:** It lowers admissions but not mortality.<br>**Now:** The fall in heart failure admissions was only a trend, and admissions for unstable angina tended to rise. | Only as an add-on to control the heart rate in atrial fibrillation. |
-| **Beta blocker** | There was no benefit at an ejection fraction of 50% or more. | Give or continue it for another reason: angina, prior myocardial infarction or atrial fibrillation. Weigh a slow pulse and conduction disease. |
+| **Beta blocker** | There was no benefit at an ejection fraction of 50% or more. | Give or continue it for another reason: angina, prior myocardial infarction or atrial fibrillation. Weigh bradycardia and conduction disease. |
 | **ARB** | Candesartan left mortality unchanged. Hazzard's text counts fewer heart failure admissions, but its table shows no significant fall. | It is reasonable for preventing heart failure admissions. |
 | **MRA (spironolactone)** | Admissions for heart failure fell by 17%.<br>Total mortality and admissions for any cause did not change.<br>A later analysis of the patients from the Americas alone found fewer cardiovascular deaths. | It may help. |
 | **ACE inhibitor** | Perindopril lowered heart failure admissions and improved functional class and exercise tolerance in the first year.<br>Mortality did not fall significantly. | It may be reasonable, especially with hypertension or diabetes. |
@@ -726,7 +726,7 @@ Natriuretic peptide screening with targeted prevention can also reduce HF. So ca
 
 Chronic right-sided HF comes most often from the left heart. It is seldom isolated.
 
-The signs are distended neck veins, abdominojugular reflux, a right ventricular heave, a large liver, leg edema and sometimes ascites.
+The signs are distended neck veins, abdominojugular reflux, a right ventricular heave, hepatomegaly, leg edema and sometimes ascites.
 
 **What causes isolated right heart failure**
 

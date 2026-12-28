@@ -227,7 +227,7 @@ An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsc
 
 - **Postconcussive syndrome:** **irritability, anxiety, depression, even subtle personality change**, with headache, dizziness, poor sleep, fatigue and poor memory. Reassure, lighten his tasks for now, treat the headache. It usually settles, sometimes after many months, but may stay.
 - **Subdural hematoma:** confusion or drowsiness over days to weeks, even after a slight blow. Urgent [CT](?chapter=64s&focus=full) or MRI.
-- **Pituitary failure:** fatigue, weight loss, low pressure, low sodium, even after a mild injury. This suggests a lack of ACTH: measure morning cortisol. Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span>
+- **Pituitary failure:** fatigue, weight loss, hypotension, low sodium, even after a mild injury. This suggests a lack of ACTH: measure morning cortisol. Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
 **Exam:** Postconcussive syndrome is common (**30% to 80%**). Injury severity does not directly predict it, though the paper also accepted the opposite.
 

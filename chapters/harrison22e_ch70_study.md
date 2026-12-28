@@ -2,7 +2,7 @@
 
 # Enlargement of Lymph Nodes and Spleen
 
-**After age 50, the probability that enlarged lymph nodes reflect malignancy rises sharply while benign reactive causes decline, and in older adults with splenomegaly or prior splenectomy, recognizing hypersplenism versus functional or surgical hyposplenism prevents missed hematologic disease and fatal encapsulated sepsis** (pp. 476, 480, 482). Separating benign nodes from biopsy targets—and pairing peripheral smear clues with rapid post-splenectomy sepsis management—drives clinical decisions on the wards and on the exam.
+After age 50, **the probability that enlarged lymph nodes reflect malignancy rises sharply** while benign reactive causes decline, and in older adults with splenomegaly or prior splenectomy, recognizing hypersplenism versus functional or surgical hyposplenism prevents missed hematologic disease and **fatal encapsulated sepsis** (pp. 476, 480, 482). Separating benign nodes from biopsy targets—and pairing peripheral smear clues with rapid post-splenectomy sepsis management—drives clinical decisions on the wards and on the exam.
 
 ## Clinical evaluation of lymphadenopathy: age, site, size, and texture
 

@@ -2,7 +2,7 @@
 
 # Infections in Patients with Cancer
 
-**Older adults with cancer frequently accumulate overlapping host-defense defects—from tumor obstruction and marrow failure to cytotoxic chemotherapy, prolonged corticosteroids, and targeted B-cell or cellular therapies—while infectious and noninfectious syndromes (drug pneumonitis, Sweet syndrome, cancer fever) closely mimic one another.** Rapid antipseudomonal monotherapy within 1 hour for neutropenic fever, disciplined restraint against unwarranted escalation in stable persistent fever, and defect-tailored antimicrobial prophylaxis and vaccination—aligned with overall goals of care—prevent avoidable mortality (pp. 576–585).
+Older adults with cancer frequently accumulate **overlapping host-defense defects**—from tumor obstruction and marrow failure to cytotoxic chemotherapy, prolonged corticosteroids, and targeted B-cell or cellular therapies—while infectious and noninfectious syndromes (drug pneumonitis, Sweet syndrome, cancer fever) **closely mimic one another**. Rapid antipseudomonal monotherapy within 1 hour for neutropenic fever, disciplined restraint against unwarranted escalation in stable persistent fever, and defect-tailored antimicrobial prophylaxis and vaccination—aligned with overall goals of care—prevent avoidable mortality (pp. 576–585).
 
 ## Intrinsic cancer risks, immune defects, and therapy-specific infections
 

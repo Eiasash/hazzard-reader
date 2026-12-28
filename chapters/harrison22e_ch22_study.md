@@ -2,7 +2,7 @@
 
 # Fever of Unknown Origin
 
-**In older adults, fever of unknown origin (FUO) is most often an atypical presentation of a common disease—especially noninfectious inflammatory diseases such as giant cell arteritis (up to 17% of elderly FUO), occult infections, and malignant lymphoma—making a disciplined, clue-driven workup and withholding premature glucocorticoids before 18F-FDG-PET/CT or temporal artery biopsy essential** (pp. 149–150, 153–154). Understanding the modern obligatory baseline panel, the identical handling of inflammation of unknown origin (IUO), and the favorable prognosis of unexplained stable FUO directly addresses the highest-yield board questions.
+In older adults, fever of unknown origin (FUO) is most often **an atypical presentation of a common disease**—especially noninfectious inflammatory diseases such as **giant cell arteritis** (up to 17% of elderly FUO), occult infections, and malignant lymphoma—making a disciplined, clue-driven workup and **withholding premature glucocorticoids** before 18F-FDG-PET/CT or temporal artery biopsy essential (pp. 149–150, 153–154). Understanding the modern obligatory baseline panel, the identical handling of inflammation of unknown origin (IUO), and the favorable prognosis of unexplained stable FUO directly addresses the highest-yield board questions.
 
 ## Modern definition of FUO, IUO, and obligatory baseline investigations
 

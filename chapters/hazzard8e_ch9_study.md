@@ -48,7 +48,7 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 **He is too sleepy:** measure his glucose and his oxygen at once. Then look at the drugs on his list, and for infection, sodium, calcium, kidney or liver failure, a failing heart or lungs, meningitis, pressure in the skull, a head injury, a seizure and a stroke.
 
-**He is too awake,** shaking, sweating, with a fast pulse: measure his oxygen and glucose first. The most frequent cause is toxic or metabolic, such as withdrawal from alcohol, opioids or sedatives. Then think of encephalitis, a tumor or a stroke.
+**He is too awake,** shaking, sweating, with tachycardia: measure his oxygen and glucose first. The most frequent cause is toxic or metabolic, such as withdrawal from alcohol, opioids or sedatives. Then think of encephalitis, a tumor or a stroke.
 
 **Delirium or dementia? Ask when it began.** Delirium starts suddenly and goes up and down. He cannot pay attention, and it is often worse at night. In dementia he is clear and still cannot remember. More: <a href="?chapter=58s&amp;focus=full">Delirium</a>.
 
@@ -300,7 +300,7 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
 
-With asthma or a slow pulse she gets **primidone** instead. A mild tremor needs no drug.
+With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug.
 
 About half of the patients have relatives with it.
 

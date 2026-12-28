@@ -153,7 +153,7 @@ Hazzard prefers a **thiazide-type drug** for most older patients, because it low
 | Leaking urine | ARB: Hazzard lists no effect on continence | Thiazide-type drug |
 | Swollen ankles | Another class | Amlodipine |
 | Prostate symptoms | Doxazosin for the symptoms | Doxazosin in heart failure |
-| Slow pulse or heart block | Amlodipine: acts mainly on vessels | β-blocker<br>Verapamil<br>Diltiazem<br>Clonidine |
+| Bradycardia or heart block | Amlodipine: acts mainly on vessels | β-blocker<br>Verapamil<br>Diltiazem<br>Clonidine |
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1226</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>, <a href="?chapter=74#p1143">Ch. 74 p. 1143</a>; Harrison 22e, pp. 2143–2144; Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); AHA/ACC/HFSA heart failure guideline, 2022; ACC/AHA peripheral artery disease guideline, 2024; Khorsandi et al., 2024 (2023 AHA/ACC chronic coronary disease guideline); AGS Beers Criteria, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-58097bd742d304c155cd4494">Asked 1x · 2022</a></p>
@@ -162,7 +162,7 @@ Hazzard prefers a **thiazide-type drug** for most older patients, because it low
 
 ### Avoid in an older person
 
-Avoid **centrally acting agents** (clonidine, methyldopa) because they sedate. Clonidine can also cause a slow pulse and a fall in standing pressure, so avoid it as first-line treatment<span class="study-source-link"> (Beers, 2023)</span>. Stopped suddenly, it can bring on a hypertensive crisis<span class="study-source-link"> (Harrison 22e, p. 2145)</span>.
+Avoid **centrally acting agents** (clonidine, methyldopa) because they sedate. Clonidine can also cause bradycardia and a fall in standing pressure, so avoid it as first-line treatment<span class="study-source-link"> (Beers, 2023)</span>. Stopped suddenly, it can bring on a hypertensive crisis<span class="study-source-link"> (Harrison 22e, p. 2145)</span>.
 
 **Exam:** In a man dizzy and near fainting on lisinopril, hydrochlorothiazide and clonidine, the drug to avoid was clonidine.
 
@@ -363,7 +363,7 @@ The fourth choice, below 185 systolic, is the limit for stroke before thrombolys
 
 Nitroprusside may be considered as a second-line drug, but not when intracranial pressure is raised<span class="study-source-link"> (BIHS, 2023)</span>, and papilledema suggests that it is. It can also drop the pressure too far, so it needs careful monitoring<span class="study-source-link"> (Harrison 22e, p. 2148)</span>.
 
-Avoid intravenous nicardipine in severe aortic stenosis. Intravenous labetalol is contraindicated in obstructive airway disease, COPD, a slow pulse, and second- or third-degree heart block<span class="study-source-link"> (Harrison 22e, p. 2148)</span>.
+Avoid intravenous nicardipine in severe aortic stenosis. Intravenous labetalol is contraindicated in obstructive airway disease, COPD, bradycardia, and second- or third-degree heart block<span class="study-source-link"> (Harrison 22e, p. 2148)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard p. 1224</a>; Harrison 22e, pp. 228, 2148, 3440; Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); British and Irish Hypertension Society (BIHS) hypertensive crisis position document, J Hum Hypertens 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9a99d84c53c51ab5655c9e9f">Asked 1x · 2022</a></p>

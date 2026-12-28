@@ -313,14 +313,14 @@ The book gives blood above 8 g/dL too, when he is short of volume or has severe 
 
 **The most severe bleeding** can come from a large posterior duodenal ulcer, which erodes the gastroduodenal artery, or from an ulcer on the lesser curve of the stomach, over branches of the left gastric artery.
 
-**Can he go home?** The **Glasgow-Blatchford** score needs no endoscopy: urea, hemoglobin, pressure, pulse, black stool, a faint, liver disease and heart failure. It runs from 0 to 23.
+**Can he go home?** The **Glasgow-Blatchford** score needs no endoscopy: urea, hemoglobin, pressure, pulse, melena, a faint, liver disease and heart failure. It runs from 0 to 23.
 
 **He has 0 points when all of this is true**
 
 - blood urea nitrogen (BUN) below 18.2 mg/dL. BUN is not urea: a BUN of 20 is a urea of 44.
 - hemoglobin of 13 or more in a man, of 12 or more in a woman
 - systolic pressure above 109 mm Hg and pulse below 100
-- no black stool, no faint, no liver disease, no heart failure
+- no melena, no faint, no liver disease, no heart failure
 
 The most points, 6 each, come from a BUN of 70 or more and from a hemoglobin below 10.
 
