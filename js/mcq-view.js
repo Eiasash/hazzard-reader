@@ -1411,9 +1411,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        menu.className='sheet-list';dialog.append(menu);
        const indices=new Map(list.map((q,i)=>[q.id,i]));
        let serial=0;
+       // Not answered means in this set or test, not over the reader's whole history.
+       const openHere=q=>mockMode?stateFor(q)?.selected==null:!doneInSet(q);
        function showRows(){
          const turn=++serial;
-         const rows=pick('menu',{rows:list,unansweredOnly:filters.unansweredOnly});
+         const rows=filters.unansweredOnly?list.filter(openHere):list;
          dialog.querySelector('.sheet-head strong').textContent=filters.unansweredOnly?'Questions ('+rows.length.toLocaleString('en-GB')+')':'List';
          if(!rows.length){menu.textContent=HazzardMCQ.noMatches;return;}
          const at=rows.findIndex(q=>indices.get(q.id)===position);

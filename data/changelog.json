@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1118",
+      "date": "2026-12-28",
+      "changes": [
+        "In a timed test and in Today, List > Not answered shows the questions still open in that set. It used to show the ones you had never answered before.",
+        "When a Notebook search finds nothing, it says what was searched and in which tab."
+      ]
+    },
+    {
       "version": "v1117",
       "date": "2026-12-28",
       "changes": [
