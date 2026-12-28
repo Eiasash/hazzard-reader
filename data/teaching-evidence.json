@@ -956879,6 +956879,26 @@
       "locator": "p. 1045",
       "firstSix": "Pending the availability of diagnostic data",
       "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+    },
+    "question/mcq-0376e747a6acc4e87fb7d8ea/option/0@832d0c1457fcefe5aad143b20946dcadfb63f6deb41575f3c731263c6f51170c": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Guidance Onset is abrupt and cognitive",
+      "sha256": "763a3bf59893aea6cb6bcf73ac807ab6100896575ed610c28cac4ce61fbe173b",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Guidance Test performance typically falls 2",
+          "sha256": "a4bab5bd6f4211c02479e1e3bc6a3b1c84b7a2a749ee16cfb5a8b0a6da4f1f0a"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "B The cognitive deficits in isolation",
+          "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+        }
+      ]
     }
   },
   "corrections": {
