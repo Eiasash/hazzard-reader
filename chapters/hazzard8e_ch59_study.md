@@ -67,7 +67,7 @@ Interview the patient and an informant separately. Many patients with Alzheimer 
 
 In a specialty clinic, FDG-PET helps to tell frontotemporal dementia from Alzheimer disease. It can also help to tell Lewy body disease from it.
 
-After a sudden change, or with a carotid bruit, prefer MRI and add carotid ultrasound or MRA. Consider EEG for suspected seizures or Creutzfeldt-Jakob disease.
+After a sudden change, or with a carotid bruit, prefer MRI and add carotid ultrasound or MRA. Consider EEG for suspected seizures or Creutzfeldt-Jakob disease. A focal seizure early in the decline suggests a brain tumor or a metastasis<span class="study-source-link"> (Harrison p. 3476)</span>.
 
 ### At diagnosis, with the family
 

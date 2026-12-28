@@ -263,6 +263,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 | **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
 | **Torsades de pointes** | Magnesium 1 to 2 g into a vein. Stop the drug that prolongs the QT, and put the potassium right. |
 | **Extra beats, short runs without symptoms** | Look for coronary disease and a weak ventricle. In a healthy heart they are harmless. |
+| **Multifocal atrial tachycardia** | Irregular like AF, but with P waves of **at least three shapes** and a flat line between them. Treat the underlying disease and correct what is disturbed in the blood<span class="study-source-link"> (Harrison p. 1946)</span>. |
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1206">Hazzard p. 1206</a>; <a href="?chapter=77#book-table-77-10">Table 77-10</a>; Harrison 22e, p. 1969.</p>
 

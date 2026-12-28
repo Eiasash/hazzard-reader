@@ -59,6 +59,7 @@ Cytoplasmic markers enter the blood first. Proteins bound to myofilaments contin
 - **Oxygen:** give it only if saturation is below 90%.
 - **Persistent ischemic pain:** sublingual nitroglycerin 0.4 mg every 5 minutes, up to 3 doses. Venodilation reduces preload. Nitrates also dilate coronary arteries and collateral vessels.
 - **Avoid nitrates** if systolic BP is below 90 mm Hg, an RV infarct is suspected or the patient took a PDE-5 inhibitor within 24 hours.
+- **Pressure falls suddenly after a nitrate:** rapid intravenous atropine usually reverses it.
 - **Morphine:** Harrison describes 2 to 4 mg IV every 5 minutes if needed. Watch for vagal bradycardia or heart block, especially after inferior MI. The chapter describes 0.5 mg IV atropine for this morphine effect.
 - **Avoid glucocorticoids and NSAIDs other than aspirin.** They can impair healing, promote myocardial rupture, enlarge the scar and increase coronary vascular resistance.
 - **Calcium channel blockers** have no routine benefit. Short-acting dihydropyridines may increase mortality.

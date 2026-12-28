@@ -348,6 +348,8 @@ Glucose of 54–69 mg/dL is level 1 hypoglycemia, below 54 mg/dL is level 2, and
 
 After long-standing high glucose, he may feel a low at 80 to 100 mg/dL. A person without diabetes feels it at 50 to 60 mg/dL.
 
+**Low glucose without diabetes:** take insulin and C-peptide while glucose is low. C-peptide is high after a sulfonylurea and low after injected insulin<span class="study-source-link"> (Harrison p. 3236)</span>.
+
 Repeated lows take the warning signs away (**hypoglycemia unawareness**). Strictly avoiding lows generally brings them back.
 
 ### Treating a low

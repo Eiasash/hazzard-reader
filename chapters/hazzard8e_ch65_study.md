@@ -200,7 +200,7 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 4. If he cannot bear it, change to another class.
 5. If two adequate trials failed, adding aripiprazole helps more than switching to bupropion.
 
-**Lithium** can be added to the antidepressant too. From age 65 a level of 0.4 to 0.6 mmol/L is advised. Do not give it below a creatinine clearance of 30 mL/min. From 30 to 89 mL/min start with a lower dose.
+**Lithium** can be added to the antidepressant too. From age 65 a level of 0.4 to 0.6 mmol/L is advised. Do not give it below a creatinine clearance of 30 mL/min. From 30 to 89 mL/min start with a lower dose. In bipolar disorder it is the only mood stabilizer shown so far to lower the risk of suicide<span class="study-source-link"> (Harrison p. 3668)</span>.
 
 Measure the level 12 hours after a dose: 1 week after the start and after each change, then weekly until it is stable. In older people go on every 3 months. Check weight, kidneys, thyroid and calcium before the start and at least every 6 months.
 
