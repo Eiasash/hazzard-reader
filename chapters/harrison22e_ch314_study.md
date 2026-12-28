@@ -2,7 +2,7 @@
 
 # Approach to the Patient with Shock
 
-**In older adults, shock—organ dysfunction from an imbalance between cellular oxygen supply and demand—frequently masks itself behind chronic hypertension (hypoperfusion at "normal" blood pressures), nodal-blocking drugs or conduction disease that blunt reflex tachycardia, and occult hemorrhage (GI, retroperitoneal, or thigh after hip fracture), presenting first as new delirium or oliguria** (pp. 2309, 2312, 2315). Rapidly differentiating the four physiologic shock profiles by bedside exam and hemodynamics while initiating immediate crystalloid resuscitation and targeted lifesaving therapy prevents progression from reversible to irreversible multiorgan failure.
+In older adults, shock—organ dysfunction from an imbalance between cellular oxygen supply and demand—frequently masks itself behind chronic hypertension (**hypoperfusion at "normal" blood pressures**), nodal-blocking drugs or conduction disease that blunt reflex tachycardia, and occult hemorrhage (GI, retroperitoneal, or thigh after hip fracture), **presenting first as new delirium or oliguria** (pp. 2309, 2312, 2315). Rapidly differentiating the four physiologic shock profiles by bedside exam and hemodynamics while initiating immediate crystalloid resuscitation and targeted lifesaving therapy prevents progression from reversible to irreversible multiorgan failure.
 
 ## Pathophysiology, oxygen delivery (DO₂), and stages of shock
 

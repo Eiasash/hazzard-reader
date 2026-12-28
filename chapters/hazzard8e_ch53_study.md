@@ -181,7 +181,7 @@ Use drugs, physical means or both. If the risk of a clot outweighs the risk of b
 | **Breathless, with a new third heart sound** | <a href="?chapter=76s&amp;focus=full">Heart failure</a>. This sound is highly specific in old age. | Treat it. It often gets worse after discharge, so watch for it in rehabilitation. |
 | **Pain above the pubis, small voids** | Urinary retention, after the catheter is out | Scan the bladder after he voids. Drain with a single catheter from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (expert panel, 2024)</span>. If that drains under 500 mL, no indwelling catheter. Opioids can cause retention.<br><a href="?chapter=47s&amp;focus=full#pvr-purpose">Other residual limits</a> |
 | **One leg swollen and tender** | <a href="?chapter=96s&amp;focus=full">Deep vein thrombosis</a> | If a clot is likely, do an ultrasound. If it is normal but the D-dimer is raised, repeat it in a week. |
-| **Weak legs, or cannot urinate** | Spinal hematoma, after a spinal or epidural in a patient on an anticoagulant | An emergency: paralysis can be permanent. |
+| **Leg weakness, or cannot urinate** | Spinal hematoma, after a spinal or epidural in a patient on an anticoagulant | An emergency: paralysis can be permanent. |
 | **Groin or buttock pain, months later** | Osteonecrosis, after a fixed femoral neck fracture | X-ray: has the femoral head collapsed? |
 
 Over 75% had at least four chronic conditions before the fracture; keep managing them. Follow weight, nutrition, mood and cognition.

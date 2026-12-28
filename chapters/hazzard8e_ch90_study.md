@@ -35,7 +35,7 @@ It is the most common cancer in men apart from skin cancer. Half of the men are 
 
 "Today" is the European guideline. The American one (2023) tests every 2 to 4 years at 50 to 69, and from 40 to 45 with a high risk. **In Israel** PSA is no routine check: he decides it with his doctor.
 
-**He has a complaint? Then age does not count.** Bone pain, high calcium, swollen nodes in the pelvis or a hard prostate: take a PSA, because hormones help him much.
+**He has a complaint? Then age does not count.** Bone pain, high calcium, enlarged nodes in the pelvis or a hard prostate: take a PSA, because hormones help him much.
 
 Most men have no complaint when it is found. Urinary symptoms are rare, because most tumors arise in the posterior part of the prostate.
 
@@ -175,7 +175,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 **The steroid, exam:** as soon as you suspect it, before the scan, typically intravenous dexamethasone 10 mg, then 4 mg by mouth every 6 hours. **Stop it when the scan shows no compression.**
 
-**The steroid, now** (NICE, 2023): with weak legs or another neurologic sign at once. Without any sign only for severe pain.
+**The steroid, now** (NICE, 2023): with leg weakness or another neurologic sign at once. Without any sign only for severe pain.
 
 **Pain in the hip or thigh when he stands, and a bright spot there on the bone scan:** an X-ray at once. He does not put weight on it until the surgeon and the radiotherapist have seen him.
 
@@ -262,7 +262,7 @@ Stopping the antiandrogen helps for 5 months at most.
 
 | The drug, and for whom | Look out for |
 | --- | --- |
-| **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Swollen legs, high pressure, low potassium.** Liver, heart rhythm.<br>Edema in 31%, hypokalemia in 17%, hypertension in 10%. |
+| **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Leg edema, hypertension, low potassium.** Liver, heart rhythm.<br>Edema in 31%, hypokalemia in 17%, hypertension in 10%. |
 | **Enzalutamide,** without prednisone | Tired. **Falls in 12% against 6%, fractures in 13% against 6% with placebo.** Seizures in 1%: with epilepsy rather abiraterone. After a seizure stop it for good. |
 | **Docetaxel** for a fit man, then **cabazitaxel** | Too heavy for a man who needs help with washing and dressing |
 | **Olaparib,** when a gene for DNA repair is damaged and abiraterone or enzalutamide has failed | Anemia, nausea |

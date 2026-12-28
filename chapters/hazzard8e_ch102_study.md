@@ -31,7 +31,7 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 **What cannot wait**
 
 - **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain film. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
-- **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for weak legs<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
+- **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for leg weakness<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
 
 ## Fracture, tumor, infection or an aneurysm
 

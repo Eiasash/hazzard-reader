@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1115",
+      "date": "2026-12-28",
+      "changes": [
+        "The ward's word in 1,000 explanations and 45 Summary pages: hypotension, tachycardia, dysphagia, hematuria, vertebral fracture, reduced ejection fraction. They used to say low pressure, a fast pulse, trouble with swallowing.",
+        "Ketoacidosis: the potassium limit before insulin is corrected in one explanation.",
+        "Depression, Summary: what to do when withdrawal comes in spite of a long taper.",
+        "Headache, coma, shock and seven more Summaries opened with one long block in bold. Now only the deciding words are bold."
+      ]
+    },
+    {
       "version": "v1114",
       "date": "2026-12-28",
       "changes": [

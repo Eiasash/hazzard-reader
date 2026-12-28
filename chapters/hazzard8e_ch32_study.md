@@ -46,7 +46,7 @@ Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troc
 
 For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
 
-**Oral candidiasis with pain behind the breastbone on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>.
+**Oral candidiasis with pain behind the sternum on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 261–266 (management notes); Infectious Diseases Society of America candidiasis guideline, 2016</p>
 

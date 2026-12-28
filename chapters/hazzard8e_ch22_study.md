@@ -53,9 +53,9 @@ Stopping, lowering or switching the first drug is not a cascade. Neither are two
 
 | The patient has | Think of, and do |
 |---|---|
-| Fainting with a slow pulse | **A cholinesterase inhibitor**<br>Avoid it. |
+| Fainting with bradycardia | **A cholinesterase inhibitor**<br>Avoid it. |
 | Fainting on standing | **A nonselective alpha-1 blocker** such as doxazosin<br>**A tertiary tricyclic** such as amitriptyline<br>**Chlorpromazine or olanzapine**<br>Avoid them. |
-| Dizziness, drowsiness, slow pulse | **Clonidine**, which also lowers the pressure on standing<br>Avoid it as first-line treatment for hypertension (Beers list below). |
+| Dizziness, drowsiness, bradycardia | **Clonidine**, which also lowers the pressure on standing<br>Avoid it as first-line treatment for hypertension (Beers list below). |
 | Nausea with new heart block | **Digoxin**, above all after dehydration or falling kidney function<br>Check its level. Check potassium and kidney function. |
 
 **He is confused, bleeds or has a fever**
@@ -205,7 +205,7 @@ Prasugrel and ticagrelor need caution, above all from age **75**; then consider 
 
 ### Blood pressure and heart
 
-**Clonidine** is not first-line for hypertension: it acts on the brain and may bring sedation, a slow pulse and a fall in pressure on standing.
+**Clonidine** is not first-line for hypertension: it acts on the brain and may bring sedation, bradycardia and a fall in pressure on standing.
 
 For hypertension avoid other central alpha-agonists such as guanfacine, and nonselective alpha-1 blockers such as doxazosin. Avoid immediate-release nifedipine.
 
@@ -404,7 +404,7 @@ Avoid nitrofurantoin for long-term suppression at any clearance.
 | **TMP-SMX with methotrexate** | Rarely, bone marrow suppression: neutrophils or platelets fall<br>Check the blood count. Fever with very low neutrophils: evaluate at once. |
 | **TMP-SMX with phenytoin** | Phenytoin toxicity<br>Avoid. |
 | **Theophylline with cimetidine or ciprofloxacin** | Theophylline toxicity<br>Avoid. |
-| **SSRI that blocks CYP2D6** | Fluoxetine with timolol eye drops: slow pulse.<br>Paroxetine with nortriptyline: nortriptyline level rises.<br>Count eye drops as drugs.<br>Monitor nortriptyline levels. |
+| **SSRI that blocks CYP2D6** | Fluoxetine with timolol eye drops: bradycardia.<br>Paroxetine with nortriptyline: nortriptyline level rises.<br>Count eye drops as drugs.<br>Monitor nortriptyline levels. |
 
 ARNI is an angiotensin receptor–neprilysin inhibitor.
 
@@ -557,7 +557,7 @@ In this chapter the **zolpidem** dose for women is half the dose for men. In old
 | Proton pump inhibitor limits and harms | Beers: no scheduled use over 8 weeks without a high-risk indication.<br>Use for 1 year or more raises fracture risk.<br>Clostridioides difficile infection doubles. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=85#p1323">Ch. 85, p. 1323</a></span> · <span class="exam-chip">2022</span> |
 | Benzodiazepines in old age | Beers: avoid them.<br>They are lipid-soluble: with more body fat they spread more widely. | <span class="study-source-link"><a href="?chapter=22#p302">p. 302</a>, AGS Beers 2023</span> · <span class="exam-chip">2026, 2021</span> |
 | Digoxin in old age | Avoid doses above 0.125 mg/day, and as first line in atrial fibrillation or heart failure.<br>In stable sinus rhythm with a normal ejection fraction and no heart failure, consider stopping it. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
-| Clonidine | Not first-line for hypertension: it may bring sedation, a slow pulse and a fall in pressure on standing. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=79#p1225">Ch. 79, p. 1225</a></span> · <span class="exam-chip">2026</span> |
+| Clonidine | Not first-line for hypertension: it may bring sedation, bradycardia and a fall in pressure on standing. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=79#p1225">Ch. 79, p. 1225</a></span> · <span class="exam-chip">2026</span> |
 | Anticoagulants in the Beers list | Avoid starting warfarin for nonvalvular atrial fibrillation or venous thromboembolism, unless direct oral anticoagulants are contraindicated or out of reach.<br>Long-term warfarin may continue, above all with time in range over 70% and no adverse effects. | <span class="study-source-link">AGS Beers 2023</span> · <span class="exam-chip">2025</span> |
 | Hydralazine-induced lupus | Joint pain and a pericardial rub are the clue.<br>The risk is highest above 200 mg/day. | <span class="study-source-link"><a href="?chapter=101#p1625">Ch. 101, p. 1625</a>, Harrison 22e, p. 2835</span> · <span class="exam-chip">2022</span> |
 | Clozapine blood counts | Weekly counts in the first 6 months. Agranulocytosis in about 1% to 2%.<br>Neutrophils 1,000 to 1,499/µL: mild, continue.<br>500 to 999/µL: moderate, interrupt it.<br>Below 500/µL: severe, discontinue it. | <span class="study-source-link"><a href="?chapter=60#p928">Ch. 60, p. 928</a>, <a href="?chapter=61#p946">Ch. 61, p. 946</a>, Clozaril label, 2025</span> · <span class="exam-chip">2021</span> |

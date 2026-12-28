@@ -480,7 +480,7 @@ Lasting brain damage appears **9 months to 10 years** after radiation, not withi
 
 ## An enlarged lymph node: lymphoma
 
-A slow (indolent) lymphoma often presents with slowly growing nodes, a large spleen or low blood counts.
+A slow (indolent) lymphoma often presents with slowly growing nodes, splenomegaly or low blood counts.
 
 An aggressive one is more likely to bring a rapidly growing mass, B symptoms and high LDH, calcium and uric acid. Untreated, it threatens life within weeks to months.
 
@@ -631,7 +631,7 @@ Lymphoma is associated with:
 |---|---|---|
 | MGUS, not yet myeloma | Monoclonal gammopathy of undetermined significance: serum M-protein below 30 g/L and clonal plasma cells below 10%.<br>No CRAB damage: calcium, renal, anemia, bone. | <span class="study-source-link">p. 1502, p. 1503</span> · <span class="exam-chip">2023</span> |
 | Myeloma with light chains only | About 20% of cases. Serum protein electrophoresis may miss them.<br>Add serum free light chains and urine immunofixation. | <span class="study-source-link"><a href="?chapter=95#p1501">p. 1501</a></span> · <span class="exam-chip">2025</span> |
-| What scores risk in MDS | The revised score (IPSS-R) for myelodysplastic syndromes (MDS) uses cytogenetics, marrow blasts and blood counts.<br>A neutrophil count below 800/µL counts. A big spleen does not. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> · <span class="exam-chip">2026, 2024</span> |
+| What scores risk in MDS | The revised score (IPSS-R) for myelodysplastic syndromes (MDS) uses cytogenetics, marrow blasts and blood counts.<br>A neutrophil count below 800/µL counts. Splenomegaly does not. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Diagnosing CLL | Chronic lymphocytic leukemia (CLL) needs monoclonal B lymphocytes of 5 × 10⁹/L or more on flow cytometry. | <span class="study-source-link"><a href="?chapter=95#p1490">p. 1490</a></span> · <span class="exam-chip">2020</span> |
 | Poor outlook in older adults with AML | Unfavorable cytogenetics and acute myeloid leukemia (AML) after MDS are more frequent.<br>Untreated, median survival is under 2 months. | <span class="study-source-link"><a href="?chapter=95#p1487">p. 1487</a></span> · <span class="exam-chip">2025</span> |
 | Active multiple myeloma | Clonal cells 10% or more, plus CRAB damage or a defining biomarker.<br>Biomarkers: cells ≥60%, light-chain ratio ≥100.<br>Or over 1 MRI lesion ≥5 mm. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a>, IMWG 2014</span> |

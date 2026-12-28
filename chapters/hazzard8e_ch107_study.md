@@ -167,7 +167,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 **Without any sign:** at least once in life up to 65, by some up to 75. Every year with a risk: injected drugs, a partner with HIV or of unknown state, men who have sex with men.
 
-**Which test:** the fourth-generation test, for antibodies and the p24 antigen. **Contact some days or weeks ago, or fever with swollen nodes? Add the viral load today.** It turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
+**Which test:** the fourth-generation test, for antibodies and the p24 antigen. **Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** It turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
 
 **Positive?** A second test confirms it and tells HIV-1 from HIV-2. A quick test or a home kit sees only antibodies and misses more.
 
@@ -194,7 +194,7 @@ A severe rash and zoster of the eye also make it more likely.
 | **Who decides for him** | Often a partner or a friend, not the family. Write the name down early. |
 | What can be changed | Nearly 60% of old people with HIV are lonely, and hunger is up to six times more common. Ask also about safe sex. |
 
-**New tablets make him gain weight,** and with it come high pressure, diabetes and a fatty liver. Advise food and movement on the first day.
+**New tablets make him gain weight,** and with it come hypertension, diabetes and a fatty liver. Advise food and movement on the first day.
 
 **He is at risk but not infected:** tablets before contact (PrEP) protect him. They were hardly tested in old people, and harm may be greater.
 

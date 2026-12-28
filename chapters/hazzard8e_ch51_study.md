@@ -2,7 +2,7 @@
 
 # Osteoporosis
 
-**A hip or a vertebra that breaks in a fall from standing height is osteoporosis**, whatever the scan says. She needs a drug. As many as 50% of women with a broken hip leave the hospital without one.
+**A hip or a vertebra that breaks in a fall from standing height is osteoporosis**, whatever the scan says. She needs a drug. As many as 50% of women with a hip fracture leave the hospital without one.
 
 Then ask: is a disease behind it, which drug, for how long, and what happens when it stops? **Denosumab must never simply stop.**
 
@@ -15,8 +15,8 @@ Then ask: is a disease behind it, which drug, for how long, and what happens whe
 | **Broke a hip or a vertebra in a light fall** | **A drug at once.** She needs no scan first. A scan now helps you to judge the drug later. |
 | **T-score of −2.5 or lower** | A drug. |
 | **T-score between −1.0 and −2.5** | **Exam:** follow the bone loss, with exercise and without a drug. **Now:** a drug when the risk for 10 years (FRAX) is 20% for a major fracture or 3% for the hip. |
-| **Broke a wrist, an upper arm or the pelvis** | **Exam:** after a broken wrist a drug without a scan. **Now:** scan first. Give a drug when the density is low. Otherwise decide case by case. |
-| **A woman with a marked round back and risk factors** | A drug, without a density scan. X-ray the spine: it may show a broken vertebra. |
+| **Broke a wrist, an upper arm or the pelvis** | **Exam:** after a wrist fracture a drug without a scan. **Now:** scan first. Give a drug when the density is low. Otherwise decide case by case. |
+| **A woman with a marked kyphosis and risk factors** | A drug, without a density scan. X-ray the spine: it may show a vertebral fracture. |
 | **Takes prednisone for months** | From age 70, at 7.5 mg a day or more, or after a fragility fracture: a drug from the first day. In all others judge the risk first. |
 
 **Exam:** a woman of 84 falls in the shower and breaks ribs and a lumbar vertebra. A scan one year ago did not show osteoporosis. Give a **bisphosphonate**: calcium and vitamin D alone are not enough.
@@ -31,7 +31,7 @@ Then ask: is a disease behind it, which drug, for how long, and what happens whe
 
 Broken fingers, toes, face and skull do not count as fragility fractures.
 
-**Look for silent vertebral fractures:** height loss, a round back, and the distance from the back of the head to the wall. From 4 cm of height loss take a picture of the spine<span class="study-source-link"> (UK guideline, 2024)</span>.
+**Look for silent vertebral fractures:** height loss, kyphosis, and the distance from the back of the head to the wall. From 4 cm of height loss take a picture of the spine<span class="study-source-link"> (UK guideline, 2024)</span>.
 
 These fractures bring pain, kyphosis and loss of height. In time they limit washing, dressing and walking, and also the lungs and the bowel.
 
@@ -115,7 +115,7 @@ In Israel the health basket covers DXA every **5 years** over age 60, and every 
 
 **Drugs that take bone:** glucocorticoids, too much thyroxine, proton pump inhibitors, drugs against seizures, methotrexate, cyclosporine, long treatment with heparin. Injections that stop testosterone in prostate cancer (LHRH agonists) speed the loss three- to fourfold.
 
-Diabetes of both types goes with osteoporosis too. A mild lack of vitamin D gives osteoporosis rather than osteomalacia. Lying in bed takes bone and muscle, so get every patient in hospital up early.
+Diabetes of both types goes with osteoporosis too. A mild vitamin D deficiency gives osteoporosis rather than osteomalacia. Lying in bed takes bone and muscle, so get every patient in hospital up early.
 
 **More than 300 mg of calcium in the urine of 24 hours**, on a normal diet and a week without supplements, is hypercalciuria. A thiazide lowers it<span class="study-source-link"> (Harrison 22e, p. 3299)</span>.
 
@@ -153,7 +153,7 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 | **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
 | **Teriparatide** | 20 mcg subcutaneously every day. It builds bone. Vertebral fractures fall by 65%, others by 53%. At most 2 years. Not together with a bisphosphonate. |
 | **Romosozumab** | 210 mg subcutaneously once a month. It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows. At most 12 months. Not after an infarction or a stroke. |
-| **Raloxifene** | 60 mg by mouth every day. It protects only the vertebra (30% to 55% fewer fractures). It can cause clots in the leg. |
+| **Raloxifene** | 60 mg by mouth every day. It protects only the vertebra (30% to 55% fewer fractures). It can cause deep vein thrombosis. |
 | **Ibandronate** | 150 mg by mouth once a month, or 3 mg IV every 3 months. It protects only the vertebra, by about half. |
 
 **Abaloparatide** builds bone too: 80 mcg subcutaneously every day, at most 2 years. Vertebral fractures fall by 86%, others by 43%.
@@ -165,7 +165,7 @@ Other adverse effects of each drug:
 - **Teriparatide:** leg cramps, nausea and dizziness are common
 - **Raloxifene:** uncommonly leg cramps
 
-**Exam:** teriparatide stops after 2 years, because of the fear of osteosarcoma. Raloxifene is not proved for the hip, denosumab does not stay in the bone, and a dead jaw after zoledronic acid is rare.
+**Exam:** teriparatide stops after 2 years, because of the fear of osteosarcoma. Raloxifene is not proved for the hip, denosumab does not stay in the bone, and osteonecrosis of the jaw after zoledronic acid is rare.
 
 **Now:** in Israel up to 3 years in a lifetime, when the risk of a fracture stays high or becomes high again<span class="study-source-link"> (leaflet of the Ministry of Health, 2025)</span>.
 
@@ -200,7 +200,7 @@ Other adverse effects of each drug:
 
 **The book** thinks of a pause after 3 to 5 years, at a low or moderate risk. After 6 years, patients who went on broke bones as often as those who stopped.
 
-**Now:** only a bisphosphonate may pause, after 5 years of tablets or 3 years of infusions. **Go on** with a T-score of −2.5 or lower, or after a broken hip or vertebra, old or new: up to 10 years with tablets or 6 years with infusions<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. The UK guideline goes on for at least 10 years also when the tablets began at 70 or older<span class="study-source-link"> (2024)</span>.
+**Now:** only a bisphosphonate may pause, after 5 years of tablets or 3 years of infusions. **Go on** with a T-score of −2.5 or lower, or after a hip or vertebral fracture, old or new: up to 10 years with tablets or 6 years with infusions<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. The UK guideline goes on for at least 10 years also when the tablets began at 70 or older<span class="study-source-link"> (2024)</span>.
 
 **A pause is not the end:** judge the risk again every 1 to 2 years, and start again after a new fracture.
 
@@ -291,7 +291,7 @@ One cycle of bone remodeling, resorption and then formation, lasts 6 to 9 months
 | Alendronate | 70 mg by mouth weekly. It cuts hip and vertebral fractures about 50% over 3 years.<br>Avoid with an eGFR below 35 mL/min. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p775">p. 775</a></span> · <span class="exam-chip">2021, 2020</span> |
 | Denosumab and stopping it | 60 mg subcutaneously every 6 months.<br>Vertebral fractures can come 7 months after the last dose. The effect is gone by 12 months. Switch to another antiresorptive.<br>Below an eGFR of 30 it can drop the calcium severely: first PTH, calcium and vitamin D. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2026, 2022</span> |
 | Atypical femoral fracture (AFF) | Risk rises with use over 5 years and falls quickly after stopping.<br>Thigh pain: image both femurs.<br>3.2 to 50 per 100,000 person-years. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a>, <a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2026</span> |
-| Bisphosphonate drug holiday | May be considered after 3 to 5 years at low or moderate risk. Now: 5 years of tablets or 3 years of infusions.<br>Go on at −2.5 or lower, or after a broken hip or vertebra. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2021</span> |
+| Bisphosphonate drug holiday | May be considered after 3 to 5 years at low or moderate risk. Now: 5 years of tablets or 3 years of infusions.<br>Go on at −2.5 or lower, or after a hip or vertebral fracture. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2021</span> |
 | Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg IV or IM at once, also above 10 mg. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
 | Bone loss on glucocorticoids | Usually at 7.5 mg a day or more for over 3 months, mostly in the first 6 months.<br>Now: assess risk from 2.5 mg a day. | <span class="study-source-link"><a href="?chapter=51#p769">p. 769</a></span> · <span class="exam-chip">2026, 2025</span> |
 | Teriparatide | 20 mcg a day, at most 2 years (osteosarcoma in animals). Israel allows 3 years if risk stays high.<br>For a T-score below −3.5, or a fracture with a T-score below −2.5.<br>Then an antiresorptive. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2024</span> |

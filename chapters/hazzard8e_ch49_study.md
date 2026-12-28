@@ -41,7 +41,7 @@ Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing h
 | **Mass, second** | **DXA** or **bioimpedance (BIA)**: limb muscle below 7.0 kg/m² in men and 5.5 kg/m² in women | Sarcopenia is confirmed. |
 | **Performance, last** | **SPPB** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or 400 m in 6 min or more | Sarcopenia is severe. |
 
-**A normal grip, but he rises with difficulty?** Time five chair rises too, because weak legs can hide behind a good hand. A walk of 400 m that he cannot finish counts as low as well.
+**A normal grip, but he rises with difficulty?** Time five chair rises too, because leg weakness can hide behind a good hand. A walk of 400 m that he cannot finish counts as low as well.
 
 Without the correction for height, the limits of limb muscle are 20 kg in men and 15 kg in women.
 

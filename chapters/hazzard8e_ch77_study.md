@@ -4,7 +4,7 @@
 
 **Atrial fibrillation** (AF) is the arrhythmia you will meet most. Ask three things: does he need an anticoagulant, which one and how much, and is it enough to slow the heart?
 
-A **slow heart** gets a pacemaker when it gives symptoms or when the block lies below the node. A patient with a **low ejection fraction** (35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
+**Bradycardia** gets a pacemaker when it gives symptoms or when the block lies below the node. A patient with a **low ejection fraction** (35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
 
 ## Atrial fibrillation: does he need an anticoagulant
 
@@ -130,9 +130,9 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 | The drug | What to know |
 |---|---|
-| **Beta-blocker** | The first choice. Raise it slowly: low pressure and **AV block**. |
+| **Beta-blocker** | The first choice. Raise it slowly: hypotension and **AV block**. |
 | **Diltiazem, verapamil** | A first choice too. **Not below an ejection fraction of 40%.** |
-| **Digoxin** | The second choice, and weaker. Take care when the kidneys are weak. At most 0.125 mg a day. Keep a measured level below 1.2 ng/mL, and in heart failure at 0.5 to 0.9 ng/mL. |
+| **Digoxin** | The second choice, and weaker. Take care in renal impairment. At most 0.125 mg a day. Keep a measured level below 1.2 ng/mL, and in heart failure at 0.5 to 0.9 ng/mL. |
 
 **Amlodipine** (a dihydropyridine) lowers the pressure and does not slow AF.
 
@@ -142,13 +142,13 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 | His heart | Use | Never |
 |---|---|---|
-| **Heart failure or a weak ventricle** | **Amiodarone**, or **dofetilide** (not marketed in Israel) | **Dronedarone, flecainide, propafenone**<br>Dronedarone also not in permanent AF. |
+| **Heart failure or a reduced ejection fraction** | **Amiodarone**, or **dofetilide** (not marketed in Israel) | **Dronedarone, flecainide, propafenone**<br>Dronedarone also not in permanent AF. |
 | **Coronary disease** | Sotalol, dofetilide, dronedarone, amiodarone | **Flecainide, propafenone** |
 | **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. | Amiodarone only later: it harms thyroid, lung, liver and skin. |
 
 Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long and large U waves appear, stop it and check potassium at once.
 
-**Shock or lung edema from fast AF:** cardiovert at once, without waiting for anything. The electric shock works in 75% to 90%, drugs in 30% to 75%.
+**Shock or pulmonary edema from fast AF:** cardiovert at once, without waiting for anything. The electric shock works in 75% to 90%, drugs in 30% to 75%.
 
 **A stable patient, when AF has lasted more than 48 hours or nobody knows how long:** give an anticoagulant for 3 weeks before the cardioversion, or start it and look for a clot in the left atrium by an echo through the esophagus. Go on with the anticoagulant for at least 4 weeks after it<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
 
@@ -169,7 +169,7 @@ During a heart operation the surgeon can treat the AF too (Cox maze).
 
 **First take away the cause:** a drug, ischemia, a disturbed potassium. If he cannot live without the drug, he gets the pacemaker.
 
-Before you order it, lay the symptom beside the ECG strip: a slow pulse or a pause that comes **only in sleep**, with a normal rhythm during the dizziness, does not explain it.
+Before you order it, lay the symptom beside the ECG strip: bradycardia or a pause that comes **only in sleep**, with a normal rhythm during the dizziness, does not explain it.
 
 **Sinus node disease** is the most common reason for a pacemaker in old age. The node scars with age. Outside causes are ischemia, infiltrative and connective tissue disease, heart surgery, hormone and muscle disease. The ECG shows a pulse below 60, pauses, or P waves that drop out (sinoatrial exit block). He is dizzy, tired on effort or faints.
 
@@ -262,7 +262,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 | **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart.<br>Major complications of the ablation: below 2% to 3%. |
 | **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
 | **Torsades de pointes** | Magnesium 1 to 2 g IV. Stop the drug that prolongs the QT, and put the potassium right. |
-| **Extra beats, short runs without symptoms** | Look for coronary disease and a weak ventricle. In a healthy heart they are harmless. |
+| **Extra beats, short runs without symptoms** | Look for coronary disease and a reduced ejection fraction. In a healthy heart they are harmless. |
 | **Multifocal atrial tachycardia** | Irregular like AF, but with P waves of **at least three shapes** and a flat line between them. Treat the underlying disease and correct what is disturbed in the blood<span class="study-source-link"> (Harrison p. 1946)</span>. |
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1206">Hazzard p. 1206</a>; <a href="?chapter=77#book-table-77-10">Table 77-10</a>; Harrison 22e, p. 1969.</p>

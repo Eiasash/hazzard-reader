@@ -8,7 +8,7 @@
 
 ## Will he live long enough
 
-**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time: an antidepressant within half a year, a statin after an infarction or a blood pressure drug within 5 years.
+**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time: an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
 
 **How long it takes until it helps**
 
@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | **Statin after an infarction** | **Less than 3 months** | Muscle pain |
 | **Antidepressant** | 6 to 8 weeks | |
-| **Blood pressure drugs** | First seen after 1 year, full after 5. Strict control: 1 to 3 years | Hip fracture in the first 45 days, falls |
+| **Antihypertensives** | First seen after 1 year, full after 5. Strict control: 1 to 3 years | Hip fracture in the first 45 days, falls |
 | **Statin without a disease of the arteries** | 2.5 years | Muscle pain |
 | **CT of the lungs in a heavy smoker** | 6 years | False alarms |
 | **Stool test, mammography** | **10 to 11 years** | False alarms, needless treatment |
@@ -109,7 +109,7 @@ Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a 
 
 **Exam:** which vaccine is only for old people with a risk? **Meningococcus.** Influenza, pneumococcus and zoster are for all of them.
 
-**Exam:** her husband has shingles, she is healthy and in her sixties. Give her the zoster vaccine: **it also prevents the nerve pain that stays after it.** Chickenpox in childhood is no reason against it, and she does not wait until she is older. A weak immune system is a reason for it in Israel today, but she is healthy.
+**Exam:** her husband has shingles, she is healthy and in her sixties. Give her the zoster vaccine: **it also prevents the neuropathic pain that stays after it.** Chickenpox in childhood is no reason against it, and she does not wait until she is older. A weak immune system is a reason for it in Israel today, but she is healthy.
 
 > Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
@@ -226,7 +226,7 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 | Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p161">p. 161</a></span> |
 | Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a></span> |
 | Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
-| Time to benefit: pressure and statins | Blood pressure drugs: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent myocardial infarction: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
+| Time to benefit: pressure and statins | Antihypertensives: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent myocardial infarction: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
 | High-dose influenza vaccine | In a trial of people aged 65 or older it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
 | Tetanus boosters | One dose with pertussis (Tdap) if none since age 19.<br>Then a booster every 10 years. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |

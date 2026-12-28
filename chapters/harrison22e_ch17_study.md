@@ -2,7 +2,7 @@
 
 # Headache
 
-**In adults older than 55 years, any new-onset headache is a red flag that shifts the priority from primary headache syndromes to dangerous secondary causes—above all temporal (giant cell) arteritis (mean onset age 70, the leading cause of rapidly developing bilateral blindness in adults >60), intracranial hemorrhage, chronic subdural hematoma, mass lesions, meningitis, and acute glaucoma** (pp. 114–115, 117). Recognizing the exact Table 17-2 warning signs, the superficial/nocturnal/scalp-tender phenotype of giant cell arteritis, and the clinical profiles of posttraumatic and CSF-volume/pressure headaches directly covers the highest-yield board topics.
+In adults older than 55 years, **any new-onset headache is a red flag** that shifts the priority from primary headache syndromes to dangerous secondary causes—above all **temporal (giant cell) arteritis** (mean onset age 70, the leading cause of rapidly developing bilateral blindness in adults >60), intracranial hemorrhage, chronic subdural hematoma, mass lesions, meningitis, and acute glaucoma (pp. 114–115, 117). Recognizing the exact Table 17-2 warning signs, the superficial/nocturnal/scalp-tender phenotype of giant cell arteritis, and the clinical profiles of posttraumatic and CSF-volume/pressure headaches directly covers the highest-yield board topics.
 
 ## Anatomy, classification, and red flags for acute new-onset headache
 

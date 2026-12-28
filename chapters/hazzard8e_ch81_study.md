@@ -448,7 +448,7 @@ A pelvic fracture with a T-score between −1.0 and −2.5 is already a reason t
 
 ### Harms of the bronchodilators
 
-- **SABA and LABA:** tremor, fast pulse, arrhythmia, low potassium and high glucose. Beware most in heart disease, asthma and excessive dosing.
+- **SABA and LABA:** tremor, tachycardia, arrhythmia, low potassium and high glucose. Beware most in heart disease, asthma and excessive dosing.
 - **Ipratropium, and more mildly tiotropium and the other LAMAs:** dry mouth, constipation, urinary retention, narrow-angle glaucoma and arrhythmia.
 
 ### Alpha-1-antitrypsin deficiency

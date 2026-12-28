@@ -405,7 +405,7 @@ A very high ratio, aldosterone above 20 ng/dL, severe hypertension and a spontan
 
 This tumor releases catecholamines. It is very rare, under 5 in a million people a year, and more common after age 50.
 
-Think of it with new severe headaches or unexplained attacks of chest pain, sweating **or** a fast pulse.
+Think of it with new severe headaches or unexplained attacks of chest pain, sweating **or** tachycardia.
 
 Measure plasma free metanephrines when screening for pheochromocytoma, or catecholamine metabolites in 24-hour urine. Wait until he is well: acute illness, stress and some drugs give false positives. A low potassium does not exclude it, because catecholamines raise aldosterone too.
 

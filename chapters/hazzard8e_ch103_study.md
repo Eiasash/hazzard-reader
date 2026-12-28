@@ -164,7 +164,7 @@ In narrow-angle glaucoma avoid the SNRIs and the tricyclics. Below a creatinine 
 | **Cyclobenzaprine**<br>5 to 10 mg at night. | — | It is likely to sedate, and its side effects are similar to those of a tricyclic.<br>If an older patient clearly needs it, start with 5 mg.<br>Use beyond 2 or 3 weeks is not recommended<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>. |
 | **Tramadol**<br>50 to 100 mg every 6 hours as needed.<br>Over age 75, at most 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. | Below 30: the immediate-release form every 12 hours, at most 200 mg a day. The extended-release form is avoided<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in a patient with seizures.<br>It may cause sedation and confusion. |
 
-The gabapentin doses on the labels are for epilepsy and nerve pain. For fibromyalgia the authors suggest low doses, such as 100 to 600 mg a day.
+The gabapentin doses on the labels are for epilepsy and neuropathic pain. For fibromyalgia the authors suggest low doses, such as 100 to 600 mg a day.
 
 ### Duloxetine and the other SNRIs
 

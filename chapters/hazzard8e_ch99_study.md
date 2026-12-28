@@ -336,7 +336,7 @@ Low glucose is linked to falls and dementia and can be fatal.
 | **Poor vision, hearing, hand skill or mobility** | He may find it hard to test his glucose or act quickly. |
 | **Cognitive decline** | He may not recognize a low. |
 | **Poor or irregular meals** | Glycogen stores run low. |
-| **A beta-blocker** | It can weaken the response and hide the fast pulse<span class="study-source-link"> (FDA label)</span>.<br>If his heart needs it, avoid insulin and sulfonylureas if possible. |
+| **A beta-blocker** | It can weaken the response and hide the tachycardia<span class="study-source-link"> (FDA label)</span>.<br>If his heart needs it, avoid insulin and sulfonylureas if possible. |
 
 Severe liver failure, alcohol, sedatives and polypharmacy also raise the risk.
 
@@ -344,7 +344,7 @@ Severe liver failure, alcohol, sedatives and polypharmacy also raise the risk.
 
 ### Recognizing a low
 
-**Before he feels anything**, glucagon and epinephrine are released. A fast pulse and sweating come first, then confusion and coma.
+**Before he feels anything**, glucagon and epinephrine are released. Tachycardia and sweating come first, then confusion and coma.
 
 Glucose of 54–69 mg/dL is level 1 hypoglycemia, below 54 mg/dL is level 2, and any episode that needs another person's help is level 3<span class="study-source-link"> (ADA, 2027)</span>.
 

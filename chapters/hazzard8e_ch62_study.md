@@ -43,7 +43,7 @@ When the **stem** of the MCA is blocked, the whole opposite side may be paralyze
 
 **Abulia** is a lack of spontaneity: the patient starts little by himself, and he speaks and moves late and slowly.
 
-**Both legs are weak** when a single A1 segment, the first part of the artery, feeds both sides and is blocked. Such a patient has abulia, weak legs and urinary incontinence.
+**Both legs are weak** when a single A1 segment, the first part of the artery, feeds both sides and is blocked. Such a patient has abulia, leg weakness and urinary incontinence.
 
 In the deep branches of the ACA, an embolus is a more common cause than local atheroma.
 
@@ -432,7 +432,7 @@ With a mechanical heart valve, or with moderate to severe rheumatic mitral steno
 
 In nonvalvular atrial fibrillation, DOACs cause **less intracranial bleeding** than warfarin, but more major bleeding elsewhere, mainly gastrointestinal.
 
-If he may fall, weigh the benefit against the risk of bleeding in the head. In most cases **continue the anticoagulant**<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
+If he may fall, weigh the benefit against the risk of intracranial bleeding. In most cases **continue the anticoagulant**<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
 
 ### Carotid stenosis with symptoms
 

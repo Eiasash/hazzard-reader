@@ -188,7 +188,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 | Criteria | The stage | What helps |
 | --- | --- | --- |
-| **1 to 2** | Pre-frail. It shows only under stress. | Moving, strength, enough food, no lack of vitamin D, fewer drugs, treating depression |
+| **1 to 2** | Pre-frail. It shows only under stress. | Moving, strength, enough food, no vitamin D deficiency, fewer drugs, treating depression |
 | **3** | Frail: weak, slow, less active | **Strength training.** Supplements only together with it. Training before an operation. |
 | **4 to 5, with low albumin and low cholesterol** | End stage: many die within 6 to 12 months. | **Change the home and add help.** Hard rehabilitation may harm. |
 

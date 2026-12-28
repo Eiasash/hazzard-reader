@@ -2,7 +2,7 @@
 
 # Seizures and Epilepsy
 
-**Late adulthood is the second incidence peak for seizures—driven chiefly by stroke, tumors, dementia, metabolic derangements, and proconvulsant medications—so managing an older adult with a paroxysmal spell hinges on distinguishing seizure from syncope, checking for high-risk structural lesions, and choosing an antiseizure drug with minimal drug interactions.** Around 5–10% of people experience at least one seizure in their lifetime, whereas epilepsy (recurrent unprovoked seizures, or a single seizure with high recurrence risk) has an incidence of ~0.3–0.5% and prevalence of 5–30 per 1000 (pp. 3408–3409).
+**Late adulthood is the second incidence peak for seizures**—driven chiefly by stroke, tumors, dementia, metabolic derangements, and proconvulsant medications—so managing an older adult with a paroxysmal spell hinges on **distinguishing seizure from syncope**, checking for high-risk structural lesions, and choosing an antiseizure drug with **minimal drug interactions**. Around 5–10% of people experience at least one seizure in their lifetime, whereas epilepsy (recurrent unprovoked seizures, or a single seizure with high recurrence risk) has an incidence of ~0.3–0.5% and prevalence of 5–30 per 1000 (pp. 3408–3409).
 
 ## Seizure classification and major syndromes
 

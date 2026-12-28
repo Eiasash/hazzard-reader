@@ -147,7 +147,7 @@ If a drug is needed for cancer anorexia, olanzapine 2.5 mg at bedtime is the fir
 
 Before diagnosing depression, exclude medical mimics. Check TSH, vitamin B₁₂, calcium, and LFTs.
 
-**He sleeps and eats well.** Give an **SSRI**, such as sertraline, above all with ischemic heart disease, a conduction defect, a large prostate or uncontrolled glaucoma.
+**He sleeps and eats well.** Give an **SSRI**, such as sertraline, above all with ischemic heart disease, a conduction defect, an enlarged prostate or uncontrolled glaucoma.
 
 **He sleeps badly and eats little.** Consider **mirtazapine**. In depressed cancer patients, mirtazapine treats mood, appetite, and sleep with minimal side effects. **Exam:** reasonable for a depressed lung cancer patient who eats little. It is second-line, so change to it also when an SSRI fails.
 
@@ -157,7 +157,7 @@ Before diagnosing depression, exclude medical mimics. Check TSH, vitamin B₁₂
 | --- | --- | --- |
 | First-line | **SSRIs**: sertraline, citalopram | The book also lists fluoxetine and paroxetine.<br>Beers says to avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | Second-line | **Mirtazapine**, venlafaxine (SNRI), bupropion | Venlafaxine can take away the appetite.<br>Bupropion can cause insomnia. |
-| Third-line | Nortriptyline, desipramine<br>Monoamine oxidase inhibitors (MAOIs) | The tricyclics are also used for severe melancholic depression, but can be hard to tolerate. Avoid them: with a large prostate they may cause urinary retention.<br>MAOIs are limited by dietary and drug restrictions. |
+| Third-line | Nortriptyline, desipramine<br>Monoamine oxidase inhibitors (MAOIs) | The tricyclics are also used for severe melancholic depression, but can be hard to tolerate. Avoid them: with an enlarged prostate they may cause urinary retention.<br>MAOIs are limited by dietary and drug restrictions. |
 
 **Depression** affects 17% to 25% of cancer patients, above all with lung cancer, poor function, advanced disease or pain.
 

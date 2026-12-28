@@ -2,7 +2,7 @@
 
 # Acute Meningitis
 
-**In older adults (>55–60 years), acute bacterial meningitis carries substantially higher mortality (age >50 is an independent predictor of death), frequently lacks classic Kernig's or Brudzinski's signs while cervical spondylosis causes false-positive neck stiffness, and requires adding ampicillin to cover *Listeria monocytogenes* alongside immediate dexamethasone, vancomycin, ceftriaxone/cefepime, and acyclovir** (pp. 1119–1123). Mastering the exact emergency sequence (blood cultures -> dexamethasone + empirical antimicrobials -> imaging/LP), classic CSF thresholds, and dexamethasone's timing and vancomycin interaction directly answers the most frequently tested board questions.
+In older adults (>55–60 years), **acute bacterial meningitis carries substantially higher mortality** (age >50 is an independent predictor of death), **frequently lacks classic Kernig's or Brudzinski's signs** while cervical spondylosis causes false-positive neck stiffness, and requires **adding ampicillin to cover *Listeria monocytogenes*** alongside immediate dexamethasone, vancomycin, ceftriaxone/cefepime, and acyclovir (pp. 1119–1123). Mastering the exact emergency sequence (blood cultures -> dexamethasone + empirical antimicrobials -> imaging/LP), classic CSF thresholds, and dexamethasone's timing and vancomycin interaction directly answers the most frequently tested board questions.
 
 ## Bacterial meningitis: etiology, geriatric risk factors, and clinical presentation
 

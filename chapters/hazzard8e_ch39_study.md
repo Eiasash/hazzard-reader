@@ -67,7 +67,7 @@ Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with norm
 | Cause | What you find | What to do |
 |---|---|---|
 | Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself.<br>After beer or poor food it can rise **too fast** with saline or a normal diet: check the sodium often. |
-| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Low pressure, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
+| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Hypotension, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
 | SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Severe symptoms:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
 | Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
 
@@ -141,7 +141,7 @@ Two tests suggest depletion, but can mislead:
 
 ### Aldosterone or adrenal deficiency
 
-Suspect it when fatigue and low pressure keep returning and respond to saline, with a relatively high urine sodium. The potassium may be high, but is often normal.
+Suspect it when fatigue and hypotension keep returning and respond to saline, with a relatively high urine sodium. The potassium may be high, but is often normal.
 
 **In shock or collapse do not wait for the tests.** Give hydrocortisone 100 mg IV or IM at once, together with saline<span class="study-source-link"> (Endocrine Society, 2016; <a href="?chapter=97s&amp;focus=full">chapter 97</a>)</span>.
 
@@ -203,7 +203,7 @@ Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 - **Illness:** severe infection, hypoglycemia, malnutrition.
 - **Drugs:** alcohol, benzodiazepines, opioids, antidepressants, neuroleptics. Also barbiturates and anesthetics.
 - **Surroundings:** immobility in a cold or air-conditioned room.
-- **Brain:** damage to the hypothalamus by a stroke, an injury, a tumor or lack of oxygen.
+- **Brain:** damage to the hypothalamus by a stroke, an injury, a tumor or hypoxemia.
 
 Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroid disease or a neck scar may be the only clue. Neck irradiation can cause hypothyroidism. After pituitary surgery measure free T4 too.
 
@@ -228,7 +228,7 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 
 **Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C as the limit. Moist skin does not exclude it: after heat, a temperature this high with a disturbed brain is enough to start cooling<span class="study-source-link"> (Harrison 22e, pp. 3774–3775)</span>.
 
-**Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with a fast pulse and a pressure that falls on standing. The core temperature is generally below 40.5°C and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
+**Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with tachycardia and a pressure that falls on standing. The core temperature is generally below 40.5°C and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
 
 Rhabdomyolysis, DIC and acute renal failure are more common in the exertional heatstroke of the young.
 

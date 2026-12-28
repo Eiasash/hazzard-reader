@@ -27,7 +27,7 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 - **Diarrhea, vomiting or bleeding:** he loses fluid.
 - **Advanced liver disease:** albumin is low, so the vessels are underfilled, even with edema.
 - **Malnutrition or nephrotic syndrome:** albumin is low here too.
-- **Heart failure:** output is low, even with leg and lung edema.
+- **Heart failure:** output is low, even with leg and pulmonary edema.
 - **Septic shock:** fluid moves out of the effective circulation.
 - **Diuretics, loss of salt, or too little to drink:** he is volume-depleted.
 - **ACE inhibitors, NSAIDs and cyclosporine:** the kidney can no longer regulate its own blood flow.
@@ -90,7 +90,7 @@ A diuretic or CKD can hide the prerenal pattern. A bleeding stomach raises the B
 
 | You see | Think of |
 |---|---|
-| Dilated renal pelvis | **Ureteral or severe bladder outlet obstruction**<br>Relieve it. Early, or in a dry patient, a blocked kidney can look normal. |
+| Dilated renal pelvis | **Ureteral or severe bladder outlet obstruction**<br>Relieve it. Early, or in a dry patient, an obstructed kidney can look normal. |
 | Small kidneys | **Long-standing CKD**, or congenital disease<br>The damage is old, even without an earlier creatinine. |
 | Large kidneys | Polycystic disease, amyloidosis, infiltration, diabetic or HIV nephropathy<br>Large kidneys do not exclude chronic disease. |
 | Bright (echogenic) kidneys | CKD, infiltration or ATN<br>Brightness does not prove chronic disease. |
@@ -115,8 +115,8 @@ ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenou
 
 | He is | You see, then give |
 | :--- | :--- |
-| Dry | Low pressure, fast pulse, poor skin turgor, dry mouth.<br>Cold hands or a capillary refill over 2 seconds count even with normal pressure<span class="study-source-link"> (NICE CG174)</span>.<br>**Replete prerenal hypovolemia with isotonic fluid** while monitoring respiratory status. |
-| Swollen but dry inside | Edema with low albumin and low pressure.<br>**Isotonic fluid too.** The edema does not mean a full circulation. |
+| Dry | Hypotension, tachycardia, poor skin turgor, dry mouth.<br>Cold hands or a capillary refill over 2 seconds count even with normal pressure<span class="study-source-link"> (NICE CG174)</span>.<br>**Replete prerenal hypovolemia with isotonic fluid** while monitoring respiratory status. |
+| Swollen but dry inside | Edema with low albumin and hypotension.<br>**Isotonic fluid too.** The edema does not mean a full circulation. |
 | Congested | Lung and leg edema from heart failure.<br>**A diuretic, not saline,** although the creatinine rose. |
 | Blocked | A full bladder or a dilated renal pelvis.<br>**Drain promptly.**<br>Bladder outlet: a catheter.<br>Ureter: a stent or nephrostomy. |
 
@@ -371,7 +371,7 @@ Leg edema is the commonest symptom. Often only albuminuria is found. Renal vein 
 
 | Look at | Nephrotic | Nephritic |
 |---|---|---|
-| **Protein in the urine** | Above 3 g a day | 1 to 2 g a day |
+| **Proteinuria** | Above 3 g a day | 1 to 2 g a day |
 | **The urine** | Foamy<br>Blood, if any, only under the microscope | Blood, with red-cell casts |
 | **Blood tests** | Low albumin<br>High lipids | Rising creatinine |
 
@@ -435,7 +435,7 @@ Membranous nephropathy has the highest reported rate of venous thrombosis among 
 
 ## Blood in the urine and a rising creatinine: do not wait
 
-**Blood with protein in the urine should immediately make you think of glomerulonephritis**, even without fatigue, fever or weight loss.
+**Hematuria with proteinuria should immediately make you think of glomerulonephritis**, even without fatigue, fever or weight loss.
 
 When the creatinine also rises quickly, particularly over a few days, it is called **rapidly progressive glomerulonephritis**. Call nephrology promptly.
 
@@ -579,7 +579,7 @@ Ask about toxins and herbal remedies.
 Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or any of these findings:
 
 - Acute kidney injury (AKI) or progressive CKD
-- Severe albuminuria that persists (A3, above 300 mg/g). Now: above 700 mg/g, or from 300 with blood in the urine<span class="study-source-link"> (KDIGO, 2024)</span>
+- Severe albuminuria that persists (A3, above 300 mg/g). Now: above 700 mg/g, or from 300 with hematuria<span class="study-source-link"> (KDIGO, 2024)</span>
 - Urinary red-cell casts, even before 3 months prove CKD: acute glomerulonephritis may need treatment on another timeline<span class="study-source-link"> (KDIGO, 2024)</span>
 - Refractory hypertension or persistent potassium abnormalities
 - Recurrent stones or hereditary kidney disease

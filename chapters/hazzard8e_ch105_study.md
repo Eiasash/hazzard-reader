@@ -6,7 +6,7 @@ In older adults with pneumonia or tuberculosis, fever and cough are less common 
 
 ## Could this be pneumonia
 
-In an older patient with suspected infection, **fast breathing** and altered consciousness may be the only early signs of severe illness. Look for pneumonia. Fever, fast pulse and high white cells are less common than in the young.
+In an older patient with suspected infection, **tachypnea** and altered consciousness may be the only early signs of severe illness. Look for pneumonia. Fever, tachycardia and high white cells are less common than in the young.
 
 Common atypical signs:
 

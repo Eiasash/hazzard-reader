@@ -80,7 +80,7 @@ A mechanical aortic valve without other risks needs no bridge. Neither does atri
 
 **LMWH:** stop it 24 hours before. Book: think of it again 24 to 48 hours after, by the bleeding risk. Now: after an operation with a high bleeding risk a full dose waits 48 to 72 hours<span class="study-source-link"> (ASRA, 2026)</span>.
 
-**After a clot in the leg or lung** put off an elective operation for at least **3 months**.
+**After a DVT or pulmonary embolism** put off an elective operation for at least **3 months**.
 
 If his INR is usually above 3.0, it takes longer to fall. **The INR is still too high:** vitamin K, 1 mg IV or 2.5 mg by mouth, works within 24 hours. When it must be fast, the exam gives fresh frozen plasma. Now it is four-factor prothrombin complex with vitamin K.
 
@@ -111,7 +111,7 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 | **Lung** | Less recoil, a stiff chest, and **air and blood match less well** | **Respiratory failure**, above all after a sedative |
 | **Esophagus and stomach** | Weak waves, a loose sphincter, slow emptying, a **hiatal hernia** | **Aspiration** |
 | **Skin** | **Fewer vessels**, and new skin grows slowly | **Wounds heal slowly** |
-| **Heart** | A stiff ventricle and old conduction | Fluid in the lungs, a fall in pressure, a slow heart or a block |
+| **Heart** | A stiff ventricle and old conduction | Fluid in the lungs, a fall in pressure, bradycardia or a block |
 | **Kidney** | Fewer nephrons, less water and salt excreted | Too much fluid, and drugs that stay longer |
 | **Liver** | Less blood flow and oxidation | Drugs stay longer. |
 | **Insulin** | It works less, and there is less of it. | High glucose, which may bring infection |
@@ -123,7 +123,7 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 
 No routine spirometry or chest X-ray before surgery. They may help in COPD or asthma. A stroke makes aspiration more likely too.
 
-**Kidneys:** the creatinine can look normal in a man with little muscle. When a drug dose depends on it, estimate from creatinine and cystatin C together<span class="study-source-link"> (KDIGO, 2024)</span>. Low pressure, dehydration, contrast and toxic drugs lead to tubular necrosis, the most common kidney damage after surgery.
+**Kidneys:** the creatinine can look normal in a man with little muscle. When a drug dose depends on it, estimate from creatinine and cystatin C together<span class="study-source-link"> (KDIGO, 2024)</span>. Hypotension, dehydration, contrast and toxic drugs lead to tubular necrosis, the most common kidney damage after surgery.
 
 **Glucose:** aim for 100 to 180 mg/dL. Treat a higher value with short-acting insulin. A tighter aim only brings hypoglycemia.
 
@@ -220,11 +220,11 @@ The antipsychotics in the book are risperidone, haloperidol, olanzapine and quet
 **Infarction:** opioids can hide the pain, so an ST change counts.
 
 - **Exam:** without known coronary disease look for it only when there are signs. It is mostly a clot in a coronary artery, so consider opening it.
-- **Now:** after a big operation measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, low pressure and a fast heart. Angiography is for ST elevation, or when a plaque has probably torn.
+- **Now:** after a big operation measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, hypotension and tachycardia. Angiography is for ST elevation, or when a plaque has probably torn.
 
 Such myocardial injury is found after about 20% of noncardiac operations. About 10% of these patients die within 30 days.
 
-**Atrial fibrillation** comes in about 25%. First look for infection, low pressure, low oxygen, low potassium and low magnesium. No drug to prevent it as a routine, except the beta-blocker he already takes. For a sustained ventricular tachycardia call the cardiologist.
+**Atrial fibrillation** comes in about 25%. First look for infection, hypotension, low oxygen, low potassium and low magnesium. No drug to prevent it as a routine, except the beta-blocker he already takes. For a sustained ventricular tachycardia call the cardiologist.
 
 Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are common: more than one-third of high-risk patients have them.
 

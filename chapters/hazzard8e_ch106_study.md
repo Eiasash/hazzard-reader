@@ -285,7 +285,7 @@ Most of these studies left out catheters, severe sepsis, a weak immune system, a
 
 - **Nitrofurantoin for months:** breathlessness grows slowly, with a cough. **Exam:** low saturation, fine crackles on both sides (2021). It can also harm liver and nerves. Think of the drug and stop it. Prolonged use risks pulmonary fibrosis, so avoid it as long-term prevention.
 - **Fluoroquinolone and the QT interval:** she faints, and the ECG shows a long QT. Do not add it to amiodarone, an antipsychotic or another QT-prolonging drug.
-- **Fluoroquinolone, other harms:** tendon pain or a ruptured tendon; rupture or dissection of the aorta; low or high blood sugar; confusion, hallucinations or anxiety; peripheral neuropathy; colitis from *Clostridioides difficile*. In simple cystitis, use it only when nothing else fits.
+- **Fluoroquinolone, other harms:** tendon pain or a ruptured tendon; rupture or dissection of the aorta; low or high glucose; confusion, hallucinations or anxiety; peripheral neuropathy; colitis from *Clostridioides difficile*. In simple cystitis, use it only when nothing else fits.
 - **Ciprofloxacin with tizanidine:** her blood pressure falls and she is drowsy. The two are contraindicated together.
 
 **Trimethoprim-sulfamethoxazole (TMP-SMX) beside another drug**
@@ -386,7 +386,7 @@ At home almost 30% clear by themselves within 6 months.
 
 **An earlier infection** is the most common risk factor for a new one, and a catheter is a strong one. Among diseases diabetes is the strongest, at every age, with more pyelonephritis and with uncommon organisms such as *Pseudomonas* and *Proteus*.
 
-A large prostate or a cystocele keeps urine in the bladder. Stroke, Alzheimer disease and Parkinson disease go with more infections too.
+An enlarged prostate or a cystocele keeps urine in the bladder. Stroke, Alzheimer disease and Parkinson disease go with more infections too.
 
 Most healthy older people do well with antibiotics. In hospital, from age 65, a catheter infection carries 19% mortality, against 11% without a catheter. With bacteremia it is 14% to 33%, but bacteremia from another source is usually worse.
 

@@ -228,7 +228,7 @@ These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40
 
 The warm drink, relaxing music and back massage cut the use of sleeping medicines in hospital from 54% to 31%.
 
-**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as a fast pulse that fluids do not correct.
+**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as tachycardia that fluids do not correct.
 
 **Continuous pain** needs analgesia **around the clock** with rescue doses. He may be unable to report pain. **Exam:** for severe breakthrough pain, avoiding opioids was wrong.
 

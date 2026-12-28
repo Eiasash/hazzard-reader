@@ -120,7 +120,7 @@ Age alone does not forbid surgery, and mild dementia does not forbid a new valve
 
 The **STS score** and **EuroSCORE II** estimate the risk of dying from the operation, from the patient's diseases and the kind of surgery. The STS score looks at the first 30 days. Both come only from patients who were operated on, so do not decide by them alone. A heart valve team with a geriatrician improves the outcome.
 
-**Frailty** counts too. The **Essential Frailty Toolset** looks at four things: weak legs, cognitive impairment, anemia and low albumin. It predicts death within a year (odds ratio 3.72) and worse disability (2.13) better than other frailty scales.
+**Frailty** counts too. The **Essential Frailty Toolset** looks at four things: leg weakness, cognitive impairment, anemia and low albumin. It predicts death within a year (odds ratio 3.72) and worse disability (2.13) better than other frailty scales.
 
 **How high is the risk of surgery**
 
@@ -226,14 +226,14 @@ With sudden chest pain and a new diastolic murmur do CT angiography of the aorta
 
 | The patient | In one year |
 |---|---|
-| **No symptoms, normal ventricle** | 3.5% get symptoms, and 6% get symptoms or a weak ventricle. Sudden death is rare (0.2%). |
-| **40 to 50 mm at the end of systole** | 6% get a weak ventricle and symptoms, or die. |
-| **Above 50 mm** | 19% get a weak ventricle and symptoms, or die. |
-| **Weak ventricle, no symptoms yet** | More than 25% get symptoms. |
+| **No symptoms, normal ventricle** | 3.5% get symptoms, and 6% get symptoms or a reduced ejection fraction. Sudden death is rare (0.2%). |
+| **40 to 50 mm at the end of systole** | 6% get a reduced ejection fraction and symptoms, or die. |
+| **Above 50 mm** | 19% get a reduced ejection fraction and symptoms, or die. |
+| **Reduced ejection fraction, no symptoms yet** | More than 25% get symptoms. |
 | **NYHA II** | 6% die. |
 | **NYHA III or IV** | 25% die. |
 
-After age 75 all this comes earlier, and with a weak ventricle he does worse.
+After age 75 all this comes earlier, and with a reduced ejection fraction he does worse.
 
 **Chronic: operate when it is severe and**
 
@@ -416,7 +416,7 @@ After age 65, 90% of aortic stenosis comes from calcium on a normal valve with t
 | Exercise test in silent stenosis | Never with symptoms. It may bring them out in up to a third.<br>Stop it at a pressure fall, ST depression or arrhythmia.<br>After an abnormal test, 19% stay symptom-free for 2 years, against 85%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
 | Severe aortic regurgitation on echo | Jet 65% or more of the outflow tract, vena contracta 0.6 cm or more.<br>Regurgitant volume 60 mL or more, fraction 50% or more. | <span class="study-source-link"><a href="?chapter=75#p1154">p. 1154</a></span> |
 | Risk of surgery by the STS score | Below 4% low, 4% to 8% intermediate, above 8% high.<br>Above 50% for death or a major complication: no surgery. | <span class="study-source-link"><a href="?chapter=75#p1160">p. 1160</a></span> |
-| Chronic aortic regurgitation in one year | Normal ventricle: 3.5% get symptoms. Weak ventricle: more than 25%.<br>Above 50 mm at the end of systole: 19% get worse or die, at 40 to 50 mm 6%.<br>NYHA II: 6% die. NYHA III or IV: 25%. | <span class="study-source-link"><a href="?chapter=75#p1153">p. 1153</a></span> |
+| Chronic aortic regurgitation in one year | Normal ventricle: 3.5% get symptoms. Reduced ejection fraction: more than 25%.<br>Above 50 mm at the end of systole: 19% get worse or die, at 40 to 50 mm 6%.<br>NYHA II: 6% die. NYHA III or IV: 25%. | <span class="study-source-link"><a href="?chapter=75#p1153">p. 1153</a></span> |
 | Mitral regurgitation without an operation | Alive after 10 years: 70% if the ejection fraction was above 60%, 53% if 50% to 60%, 32% if below 50%. | <span class="study-source-link"><a href="?chapter=75#p1158">p. 1158</a></span> |
 | Mitral stenosis: alive after 10 years | No or few symptoms: 80%. With symptoms: 50% to 60%.<br>Surgery needed but not done: below 30%. | <span class="study-source-link"><a href="?chapter=75#p1156">p. 1156</a></span> |
 | How common valve disease is | Moderate or severe: below 1% at 18 to 44 years, 13% from 75.<br>Aortic stenosis: 2% to 9% of old people. | <span class="study-source-link"><a href="?chapter=75#p1149">p. 1149</a></span> |

@@ -76,7 +76,7 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
   - *Later than 6 hours:* It still works when CT or MR perfusion shows good collaterals. These patients can be treated within 24 hours. Harrison reports a good outcome in 47% versus 13% in **DAWN**. For **DEFUSE 3**, up to 16 hours, Harrison reports 45% versus 17%. <a href="?chapter=62s&amp;focus=full#thrombectomy-window">Thrombectomy windows and trial results in Hazzard</a>. For the basilar artery, nonrandomized data support it up to 24 hours.
 - **Aspirin in the acute stroke:** It is the **only antiplatelet drug proven to work in acute ischemic stroke**. Give it within 48 hours. One large trial gave 300 mg a day. The other gave 160 mg a day. Aspirin did not cause more hemorrhagic strokes. For every 1000 patients treated, it prevents about 9 early deaths or repeat strokes, and about 13 fewer are dead or dependent at 6 months.
 - **Anticoagulation in the acute stroke:** Do **not** give heparin routinely in atherothrombotic stroke. It brings no benefit and more bleeding. In arterial dissection it is probably no better than aspirin.
-- The **exception is venous sinus thrombosis**: IV heparin lowers illness and death there, **even when there is bleeding in the brain**.
+- The **exception is venous sinus thrombosis**: IV heparin lowers illness and death there, **even when there is intracranial bleeding**.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Age &gt;65, prior stroke 12 months ago, or GI bleeding / major surgery <strong>3 months</strong> ago are <em>not</em> contraindications to IV rtPA in Table 438-1—the strict windows are <strong>14 days</strong> for major surgery and <strong>21 days</strong> for GI bleeding.</p></div>
 

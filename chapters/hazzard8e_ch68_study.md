@@ -106,7 +106,7 @@ COX-1 protects the lining of the stomach. COX-2 appears with injury and inflamma
 
 **SNRIs** (duloxetine, and venlafaxine at 37.5 to 75 mg a day) sedate little and are hardly anticholinergic. An SSRI does far less for pain. Taper an SNRI over 4 weeks: shock-like sensations, irritability and insomnia after a sudden stop are withdrawal.
 
-**A gabapentinoid with an opioid** can stop his breathing, even with healthy kidneys. Combine them only to replace the opioid or to lower its dose. After hemodialysis he needs an extra dose of gabapentin.
+**A gabapentinoid with an opioid** can stop his breathing, even with normal renal function. Combine them only to replace the opioid or to lower its dose. After hemodialysis he needs an extra dose of gabapentin.
 
 **Exam:** the book calls gabapentin and pregabalin contraindicated in renal impairment.
 

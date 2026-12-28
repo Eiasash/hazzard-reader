@@ -130,7 +130,7 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 **Also possible:** yoga or radiofrequency ablation for the knee, and cognitive behavioral therapy when the pain rules his life. Brace, thumb splint and tai chi stay on the list today, but as weaker advice<span class="study-source-link"> (ACR, 2026)</span>.
 
-The book also gives a weaker yes to balance training, to kinesiotape, and to a brace for the kneecap.
+The book also gives a weaker yes to balance training, to kinesiotape, and to a brace for the patella.
 
 **It does not help:** TENS and wedged insoles. Acupuncture gives short relief at best, mostly in the knee. Today the British guideline (NICE, 2022) is against it, and the American one (ACR, 2026) gives a weak yes.
 

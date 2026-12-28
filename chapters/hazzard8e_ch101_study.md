@@ -185,7 +185,7 @@ Less often there are granulomas, mostly in the upper lobes, bronchiolitis oblite
 
 Pleuritis and pericarditis occur in 20% to 30%, usually without symptoms.
 
-**Blood.** **Felty syndrome** is long-standing erosive RA with a large spleen and low neutrophils. If neutropenia and splenomegaly appear early in RA with a persistent lymphocyte clone, consider T-cell large granular lymphocyte leukemia. Mild to moderate anemia is very common; first exclude an NSAID or methotrexate.
+**Blood.** **Felty syndrome** is long-standing erosive RA with splenomegaly and low neutrophils. If neutropenia and splenomegaly appear early in RA with a persistent lymphocyte clone, consider T-cell large granular lymphocyte leukemia. Mild to moderate anemia is very common; first exclude an NSAID or methotrexate.
 
 What he can still do gives the functional class:
 

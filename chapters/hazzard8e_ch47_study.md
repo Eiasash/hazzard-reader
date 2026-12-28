@@ -6,7 +6,7 @@ Leakage comes from a bladder that stores badly, empties badly, or both. First lo
 
 ## New or worse leakage: what can be removed?
 
-In every sudden leakage think of a **high residual**. Sudden retention may mean a stroke or spinal cord compression. Weak legs with a sensory level suggest the cord.
+In every sudden leakage think of a **high residual**. Sudden retention may mean a stroke or spinal cord compression. Leg weakness with a sensory level suggest the cord.
 
 <div hidden data-study-aid="Drugs worsening continence" data-reader-metadata="study-aid"></div>
 
@@ -18,7 +18,7 @@ In every sudden leakage think of a **high residual**. Sudden retention may mean 
 | **New sudden urge** | Cholinesterase inhibitor (donepezil).<br>**Exam:** not amiodarone or bisoprolol. | Weigh stopping or replacing it. |
 | **Weak stream, high residual** | Anticholinergic (oxybutynin)<br>Opioid<br>Antihistamine<br>Calcium channel blocker (amlodipine)<br>Alpha agonist (pseudoephedrine in cold medicines) | Stop or replace it. Then repeat the residual. |
 | **Urgency after the dose** | Loop diuretic (furosemide) | Try a morning dose<span class="study-source-link"> (NHS, 2026)</span>, another hour or a lower dose. |
-| **Night leakage, swollen legs** | Calcium channel blocker<br>Gabapentin, pregabalin<br>Glitazone | Replace it when feasible. |
+| **Night leakage, leg edema** | Calcium channel blocker<br>Gabapentin, pregabalin<br>Glitazone | Replace it when feasible. |
 | **Woman with any leakage** | Nonselective alpha blocker (doxazosin, prazosin, terazosin) relaxes the urethra. | Avoid it<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Woman starting oral estrogen** | Higher risk of new or worse leakage, also with a progestin. | Avoid it, patches too. |
 | **Sleepy patient** | Sedative-hypnotic (also relaxes the urethra)<br>Antidepressant, antipsychotic (also anticholinergic) | Stop or replace it when feasible. |
@@ -95,7 +95,7 @@ It counts only **within a few minutes** of a spontaneous void. A later scan is n
 
 **Acute retention** is a painful bladder that can be felt, and no urine passes. In **chronic retention** it does not hurt, and it can still be felt after he has voided. The hand finds only a large bladder, about 500 mL or more.
 
-**Much urine after the catheter:** replace less than he passes. With low pressure or disturbed electrolytes give more fluid<span class="study-source-link"> (Harrison p. 2457)</span>.
+**Much urine after the catheter:** replace less than he passes. With hypotension or disturbed electrolytes give more fluid<span class="study-source-link"> (Harrison p. 2457)</span>.
 
 <span id="pvr-purpose"></span>**What does the postvoid residual (PVR) decide?**
 
