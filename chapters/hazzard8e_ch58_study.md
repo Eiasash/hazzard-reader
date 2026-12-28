@@ -167,11 +167,11 @@ Look for these too:
 - dehydration, major surgery, or more than 10 days in the ICU
 - untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
 
-In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
+Delirium is often the **only sign of a life-threatening illness**, such as sepsis, pneumonia or myocardial infarction. In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
 
-Confusion from the anesthetic comes right after waking and resolves quickly. Postoperative delirium may appear a week after surgery.
+**After surgery, delirium is the most common complication** in older adults, in up to half of them. Confusion from the anesthetic comes right after waking and resolves quickly. Postoperative delirium may appear a week after surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216; <a href="?chapter=58#p889">Hazzard pp. 889</a>, <a href="?chapter=58#p890">890</a></p>
+<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=29#p402">Ch. 29 p. 402</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216; <a href="?chapter=58#p889">Hazzard pp. 889</a>, <a href="?chapter=58#p890">890</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2300745d4729a76c5c6eaf36,mcq-af7e2902ab0c68c1979a7e51,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 6x · 2023, 2021, 2020</a></p>
 
 ## Which tests

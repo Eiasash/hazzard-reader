@@ -96,6 +96,8 @@ Routine evaluation requires only urinalysis, mainly to detect microscopic hematu
 | Cystoscopy | Indicated for failed medical therapy, hematuria (especially in smokers), positive cytology, or pelvic pain; do not use to diagnose BOO |
 | Pressure-flow & renal ultrasound | Pressure-flow assesses outlet function during voiding; consider renal ultrasound for new renal impairment (hydronephrosis usually occurs only when PVR > 150 mL) |
 
+> Current practice (not the book): Exam: a normal peak flow excludes obstruction. Now: even a peak flow above 15 mL/s does not exclude it, because a strong bladder can compensate. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
+
 <p class="section-sources">Sources: <a href="?chapter=38#p558">Hazzard pp. 558–563</a>, <a href="?chapter=38#book-table-38-2">Tables 38-2–38-3</a>.</p>
 
 ## Nocturia and the frequency-volume chart
