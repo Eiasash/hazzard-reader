@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1113",
+      "date": "2026-12-28",
+      "changes": [
+        "Read the summary now reaches the teaching line in folded notes, lists and tables, including the pressure score in Pneumonia and treatment of dream enactment in Parkinson disease.",
+        "Four more questions open a Summary, including lung abscess after aspiration and severe Pneumocystis pneumonia.",
+        "Offline, Sections leaves the full heading below the connection notice."
+      ]
+    },
+    {
       "version": "v1112",
       "date": "2026-12-28",
       "changes": [
