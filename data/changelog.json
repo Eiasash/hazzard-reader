@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1106",
+      "date": "2026-12-28",
+      "changes": [
+        "369 more explanations are written in the new way: falls, COPD, valve disease, frailty, constipation, hip fractures, the last of the required articles, and official questions on Parkinson disease, diabetes, behavior in dementia, rehabilitation and Israeli law.",
+        "Five explanations carried a side remark that was wrong or too strict (antipsychotics in dementia, giant cell arteritis, calcium in hyperkalemia, febuxostat). They are corrected.",
+        "Rehabilitation, Summary: a new table says how single items of the FIM are scored.",
+        "Ten Summary pages have facts that a question asked and the page did not have."
+      ]
+    },
+    {
       "version": "v1105",
       "date": "2026-12-28",
       "changes": [
