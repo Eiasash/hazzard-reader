@@ -40,7 +40,7 @@ body.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])):not(:ha
   & #readerActions:has(>.exam-return) {
     display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:44px 1fr;row-gap:5px;
     block-size:calc(var(--tabs-height) + 44px);padding-block-start:0;
-    & .exam-return {grid-row:1;border-block-end:1px solid var(--rule)}
+    & .exam-return {grid-row:1;box-shadow:inset 0 -1px var(--rule)}
     & #edgeSections {grid-row:2;align-self:stretch}
   }
   @media (width < 900px) {

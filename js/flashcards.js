@@ -486,7 +486,7 @@ window.HazzardFlashcards = (() => {
       const undoRecord = navigator.locks?.request ? await navigator.locks.request(KEY, write) : write();
       if (active !== session || !isShowing()) return;
       lastUndo = undoRecord;
-      HazzardControls.offerUndo(()=>{if(isShowing()&&lastUndo===undoRecord&&!saving)pendingGrade=undoGrade();},'Grade saved');
+      HazzardControls.offerUndo(()=>{if(isShowing()&&lastUndo===undoRecord&&!saving)pendingGrade=undoGrade();},'Grade saved','card');
       active.position++;
       active.revealed = false;
       saveSession();

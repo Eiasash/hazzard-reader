@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1116",
+      "date": "2026-12-28",
+      "changes": [
+        "The study log distinguishes answers still waiting for a test score from blank questions. It also shows whether Undo restored a card grade, a note or a highlight.",
+        "A saved study log now helps locate missed taps, turns of the phone and zooms on a picture or table."
+      ]
+    },
+    {
       "version": "v1115",
       "date": "2026-12-28",
       "changes": [
