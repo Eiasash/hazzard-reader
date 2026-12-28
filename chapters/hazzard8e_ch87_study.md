@@ -246,6 +246,7 @@ Less levothyroxine was a wrong choice: hypothyroidism itself constipates. Kayexa
 - **Spinal cord disease, stroke and dementia.** In dementia the patient may ignore the urge. Constipation is more likely in the dementia of Parkinson disease, Lewy body and vascular dementia than in Alzheimer disease.
 - **Immobility, dialysis and hypothyroidism.**
 - **High calcium:** he may also be thirsty. If a repeat test confirms it, measure <a href="?chapter=97s&amp;focus=full">parathyroid hormone (PTH)</a> next.
+- **High calcium** slows the conduction in the nerves of the gut, both those from outside and those in the bowel wall.
 - **Low potassium:** see abdominal distension, above.
 - **A blockage,** such as a tumor or a rectocele.
 

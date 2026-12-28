@@ -4,6 +4,8 @@
 
 Late-life depression is **not normal aging**. The patient may deny low mood: **loss of pleasure**, **hopelessness** and bodily complaints are then the clues. **Electroconvulsive therapy (ECT)** is an early option in severe or psychotic depression.
 
+Often he does not say that he is sad. He **misses visits and tablets and neglects his home**, and blames his illness. Ask whether anything still gives him pleasure, and whether he has hope.
+
 ## How do I read his PHQ-9
 
 The **total** of the Patient Health Questionnaire-9 (PHQ-9) shows the severity, the **count of symptoms** the provisional diagnosis.
@@ -65,6 +67,8 @@ First rule out **delirium**, which starts over hours to days, fluctuates and dis
 New forgetfulness after a loss may be depression (**pseudodementia**), and can recover with treatment. **Exam:** an antidepressant. Still follow him: later dementia is more likely.
 
 Prolonged grief is more likely in women, older or less educated people, after losing a spouse or child, and after earlier anxiety or depression<span class="study-source-link"> (Kersting, 2011; Shear, 2013)</span>.
+
+**A lost role**, for example after retirement, makes him dissatisfied or feel inadequate. This is not depression while he still enjoys things and has a PHQ-9 of 0 to 4. Reassure him, look for a new role and ask again.
 
 **Depression with bodily illness**
 
