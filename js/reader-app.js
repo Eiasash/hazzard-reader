@@ -295,7 +295,7 @@ function syncLibraryHeader(){
   libraryHeader.hidden=!page;$('#chapterSearch').hidden=page!=='chapters';
   const findBtn=$('#findToggle');
   if(page==='chapters'){findBtn.setAttribute('aria-label','Search the reader');findBtn.title='Search the reader';}
-  else if(page==='drugs'){findBtn.setAttribute('aria-label','Search drugs');findBtn.title='Search drugs';}
+  else if(page==='drugs'){findBtn.setAttribute('aria-label','Search medicines');findBtn.title='Search medicines';}
 
 }
 const findBar=document.createElement('div');findBar.id='findBar';findBar.hidden=true;findBar.setAttribute('role','search');
@@ -359,12 +359,6 @@ let contentsTargets=[];
 const readerScroll=$('#readerScroll');
 const readerActions=document.createElement('div');
 readerActions.id='readerActions';readerScroll.after(readerActions);
-// Keep the node mounted. Inserting it during a swipe invalidates styles on
-// the whole chapter through document-level :has() rules.
-const readingResume=document.createElement('span');
-readingResume.id='resumeNotice';readingResume.setAttribute('role','status');
-readingResume.textContent='Back where you left off.';readerActions.append(readingResume);
-let clearResumeNotice=()=>{};
 const sizes=['small','medium','large'];
 const markColours=HazzardStorage.colours;
 
@@ -407,7 +401,7 @@ function loadReadingTools(){
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
-    readerActions, readingResume, markColours, chapterMarkUnits,
+    markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
     markReadingLanding, restoreReadingReturn, readHighlights, updateStorageNotice,
@@ -427,7 +421,6 @@ function loadReadingTools(){
     get scrollIntentUntil(){return scrollIntentUntil;}, set scrollIntentUntil(value){scrollIntentUntil=value;},
     get undoAction(){return undoAction;},
     get contentsTargets(){return contentsTargets;}, set contentsTargets(value){contentsTargets=value;},
-    get clearResumeNotice(){return clearResumeNotice;}, set clearResumeNotice(value){clearResumeNotice=value;},
     get colour(){return colour;}, set colour(value){colour=value;},
     get erasing(){return erasing;}, set erasing(value){erasing=value;},
     get currentView(){return currentView;},
@@ -674,7 +667,6 @@ let liveNotebookPlace=null;
 function renderScreen(state,snap=null){
   delete document.documentElement.dataset.initialHome;
   if(state?.hazzardPane==='notebook'&&currentView==='reader'&&!$('#reader').hidden&&readingPage&&!copy.dataset.notLoaded&&!mcq?.active)liveNotebookPlace=readingTools.currentPlace();
-  clearResumeNotice();
   scrollIntentUntil=0;
   if(state?.hazzardStats){hidePanel();return renderStatistics(state.hazzardPane,snap);}
   closeStatistics();
@@ -917,11 +909,7 @@ document.addEventListener('auxclick',e=>{
 document.addEventListener('keydown',e=>{
   if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey&&HazzardControls.letterKey(e)==='f'){
     if(!document.querySelector('dialog[open]:not(#panel)')&&!panel.open&&!document.querySelector('#mcqViewport[data-timed-exam]')){
-      if(currentView==='library'){e.preventDefault();openFind();return;}
-      if(currentView==='reader'&&cid==='drugs'){
-        const drugSearch=$('#drugSearch');
-        if(drugSearch&&!drugSearch.hidden){e.preventDefault();setHeaderHidden(false);drugSearch.focus({preventScroll:true});if(drugSearch.value)drugSearch.select();return;}
-      }
+      if(currentView==='library'||currentView==='reader'&&cid==='drugs'){e.preventDefault();openFind();return;}
       if(currentView==='reader'){
         if(mcq?.active){e.preventDefault();setHeaderHidden(false);mcq.search();return;}
         if(readingPage){
@@ -1376,12 +1364,14 @@ function rememberFind(){
 function closeFind(){clearTimeout(findTimer);if(!findBar.hidden){$('#findText').blur();focusAfterPanelClose=$('#findToggle');closePanel()}}
 function openFind(){
   if(document.querySelector('#mcqViewport[data-timed-exam]'))return;
-  if(currentView==='library'){
+  const medicines=currentView==='reader'&&cid==='drugs';
+  if(currentView==='library'||medicines){
     setHeaderHidden(false);
-    if(!$('#library').hasAttribute('data-searching'))chapterSearch.listY??=window.scrollY;
-    window.scrollTo(0,0);
-    scrollPositions.set(document.scrollingElement,{y:0,from:0});
-    const input=$('#chapterSearch');
+    const input=$(medicines?'#drugSearch':'#chapterSearch');
+    const scroll=medicines?readerScroll:document.scrollingElement;
+    if(!medicines&&!$('#library').hasAttribute('data-searching'))chapterSearch.listY??=window.scrollY;
+    scroll.scrollTo({top:0,behavior:'instant'});
+    scrollPositions.set(scroll,{y:0,from:0});
     if(input){input.focus({preventScroll:true});if(input.value)input.select();}
     return;
   }
@@ -2376,7 +2366,6 @@ async function resumeReadingPlace(place,reload=false){
         markReadingLanding();
         window.HazzardDebug?.expectScroll(readerScroll,landedScrollTop,'saved place');
       }
-      if(readerScroll.scrollTop>0)readingTools.showResumeNotice();
     }finally{delete article.dataset.restoringPlace;}
   }else{scrollReadingTo(0);landedScrollTop=0;}
 }

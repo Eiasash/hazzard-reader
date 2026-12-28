@@ -1640,8 +1640,10 @@ function mountFigure(figure){
 
   const label=title.replace(/^(Figure\s+\d+[-–.—]\s*\d+[a-z]?)(?:\s*[:.—-]\s*|\s+(?=\S))/i,'$1: ');
   const start=id?label.indexOf(': ')+2:0;
+  // A panel letter belongs to the legend with its description, not to the figure number.
+  const panels=!flowTitle&&id&&/^[A-Z]\.\s+/.test(label.slice(start));
   const split=flowTitle?-1:label.slice(start).search(/\.\s+(?=[A-Z(])/);
-  const heading=(split<0?label:label.slice(0,start+split+1)).replace(/\.$/,'');
+  const heading=panels?id:(split<0?label:label.slice(0,start+split+1)).replace(/\.$/,'');
   if(!flowTitle)hideMediaAnnouncement(figure,'Figure',diagramNumber(title));
   const bar=document.createElement('div');bar.className='table-actions';bar.dataset.readerMetadata='table';
   bar.append(visualAction('Full screen','open-table',()=>openZoom(image)));
@@ -1658,9 +1660,9 @@ function mountFigure(figure){
   if(caption){
     // Leave the registered caption intact for a mark or a direct arrival.
     caption.dataset.tableHeadingCopy='';
-    if(split>=0&&!caption.querySelector('[data-marked]')){
+    if((panels||split>=0)&&!caption.querySelector('[data-marked]')){
       const rest=document.createElement('figcaption');
-      rest.dataset.readerMetadata='legend';rest.dir='auto';rest.textContent=label.slice(start+split+1).trim();
+      rest.dataset.readerMetadata='legend';rest.dir='auto';rest.textContent=label.slice(panels?start:start+split+1).trim();
       figure.append(rest);
     }
   }

@@ -17,7 +17,7 @@ window.HazzardCreateNotebook=reader=>{
   const modeLabels={highlights:'Highlights',notes:'Notes',places:'Saved places',tables:'Tables'};
   const compact=s=>String(s||'').replace(/\s+/gu,' ').trim();
   const clean=s=>compact(s).replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+([.,;:])/gu,'$1');
-  let model=null,mode='highlights',revision=0,drawId=0,undoTimer,typing,menu=null,busy=0;
+  let model=null,mode='highlights',revision=0,drawId=0,undoTimer,typing,busy=0;
   const active=()=>panel.open&&panel.dataset.currentPane==='notebook';
   const channel=typeof BroadcastChannel==='function'?new BroadcastChannel('hazzard-nav-busy'):null;
   function working(start){
@@ -920,7 +920,7 @@ window.HazzardCreateNotebook=reader=>{
   }
   for(const name of ['hazzard-answer-highlights-change','hazzard-plan-change'])addEventListener(name,refresh);
   addEventListener('storage',e=>{if(!e.key||isDataKey(e.key))refresh();});
-  function close(){clearTimeout(typing);hideUndo();if(menu?.open)menu.close();}
+  function close(){clearTimeout(typing);hideUndo();}
   panel.addEventListener('close',close);
   panel.append(undo);
   return {restoreNotebookRow,renderNotebook,show:renderNotebook,close,invalidate,filters};

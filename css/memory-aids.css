@@ -1,4 +1,4 @@
-.memory-aids-body{padding:0 12px 12px}
+.memory-aids-body,.study-cram-body{padding:0 12px 12px}
 .reading-copy .memory-aid h3{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 6px}
 .reading-copy .memory-aid p{margin:6px 0}
 .reading-copy .memory-aid-cue{color:var(--ink)}
@@ -7,7 +7,6 @@
 .reading-copy .memory-aid li{margin:3px 0}
 .reading-copy .memory-aid-note{font:400 var(--type-label)/1.45 var(--ui)}
 .memory-aids button{min-height:44px}
-.study-cram-body{padding:0 12px 12px}
 .cram-chapter .memory-aids{margin:12px 0}
 #panel #cramBody a[data-standalone-link]{display:inline-flex;align-items:center;min-block-size:40px;padding-block:4px}
 .study-cram button{min-height:44px}

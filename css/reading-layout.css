@@ -11,17 +11,6 @@
     min-inline-size:0;overflow-wrap:anywhere;
   }
 }
-body :is(#mcqViewport,#panel) details.reader-long {
-  padding:0;margin-block:0;border:0;background:none;min-inline-size:0;
-}
-body :is(#mcqViewport,#panel) details.reader-long>summary {
-  display:flex;align-items:center;gap:.75em;min-block-size:44px;cursor:pointer;
-  font:600 var(--type-label)/1.35 var(--ui);color:var(--accent);white-space:nowrap;
-}
-details.reader-long>summary bdi {
-  min-inline-size:0;overflow:hidden;text-overflow:ellipsis;font-weight:400;color:var(--ink);
-}
-
 #copy[data-summary-mode=quick] [data-reading-full-only],
 #copy[data-summary-mode=full] [data-reading-quick-only],
 #copy .reading-past-list:not(.reading-revealed-target),
@@ -37,7 +26,7 @@ body #reader #copy[data-reading-book] :is(.exam-page-badge,.exam-missed) {displa
 body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-revealed-target)) {display:none}.reading-byline{color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
 #copy .reading-byline {margin:0 0 .85em}
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
-#reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
+#reader #copy :is(.memory-aids-body,.study-cram-body) {padding:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 
 html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.sheet-row,.primary,[role=button]) {
@@ -54,7 +43,7 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
 @media(min-width:1200px) {
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:0}
 }
-#reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
+#cramBody p:not(.meta,.reading-sources) {margin-block:0 var(--prose-gap)}
 
 #copy .study-memory[data-reader-metadata="memory-aid"]:not(:has([data-marked])):not(.reading-revealed-target) {display:none}
 
@@ -141,7 +130,6 @@ body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.
  body #reader #copy[data-chapter-id=law] :is(.chapter-sources,.law-source-directory) a[href]:not(.reading-source-former) {
    display:flex!important;align-items:center;min-block-size:44px!important;width:fit-content;max-inline-size:100%;white-space:normal!important;font-size:max(13px,var(--type-label))!important
  }
- #copy .revision-exams {margin-block:0 .45em}
  #copy .bidi-comparison,
 
 #copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}

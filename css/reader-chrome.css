@@ -18,7 +18,7 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader.is-collapsed {transform:translateY(-100%);pointer-events:none}
 #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) {--title-gutter:calc(2 * var(--header-control))}
 #chapterHeader:has(#markUndoToast:not([hidden])) {--title-gutter:calc(3 * var(--header-control))}
-#chapterHeader:is([data-library="home"],[data-library="drugs"]),body.flashcards-open #chapterHeader,body.nav-page-open #chapterHeader {--title-gutter:48px}
+#chapterHeader[data-library="home"],body.flashcards-open #chapterHeader,body.nav-page-open #chapterHeader {--title-gutter:48px}
 #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:relative;grid-area:1/1;min-inline-size:0;
   margin-block:0;margin-inline-start:calc(48px + var(--bar-edge));margin-inline-end:calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
@@ -173,14 +173,9 @@ body #reader .chapter-nav:not(.reading-finished) {
   margin-block:14px 8px;padding-block:8px 2px;border-block-start:1px solid var(--rule);
 }
  body #flashcardView [data-flash-grade] {white-space:nowrap;font-size:var(--type-label)}
- #flashcardView:has(#flashcardAnswer[hidden]) .flash-schedule-cue {display:none}
 
 body #reader #copy #drugResults .drug-entry {border-block-end:0}
 body #reader #copy #drugResults .drug-entry:first-of-type>summary {border-block-start:0}
-body #reader #copy #drugResults .drug-entry>summary {
-  padding-inline-start:20px;
-  justify-content:space-between;
-}
 
 /* Compact study lists share their row geometry and let the stem set direction. */
 body :is(#mcqViewport,#library,.question-search) .question-sitting {

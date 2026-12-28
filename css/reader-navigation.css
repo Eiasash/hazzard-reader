@@ -29,11 +29,10 @@ body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
 }
 body.reader-section-mode:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) #readerActions {margin-block-end:0}
 #readerActions .exam-return {flex:1 1 auto;margin-inline:4px}
-#readerActions.show-resume:has(.exam-return)>#resumeNotice {display:none}
 body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
 /* Share the tab row whenever Sections is the only reading action.
-   A question return, notice or editor retains its own space. */
-body.reader-section-mode:has(#readerActions:not(.show-resume)>#edgeSections:not([hidden])):not(:has(
+   A question return or editor retains its own space. */
+body.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])):not(:has(
   #readerActions .exam-return, dialog[open], :is(#highlightEditor,#markBar):not([hidden]))) {
   & #readerActions {
     box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0;
@@ -81,7 +80,7 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
  @media(width < 700px){
     body :is(#reader,#mcqViewport,#tableViewer,#panel) table:not(.visual-grid) {max-inline-size:100%;min-inline-size:0;table-layout:auto}
     body :is(#reader,#mcqViewport,#tableViewer,#panel) table:not(.visual-grid) :is(td,th) {min-inline-size:0;white-space:normal;overflow-wrap:normal;font-size:max(13px,.9em)}
-   body :is(#reader,#mcqViewport,#panel) :is(.table-wrap,.table-content-scroll,.mcq-lab-scroll):has(>table.phone-records) {overflow:visible;border:0}
+   body :is(#reader,#mcqViewport,#panel) :is(.table-wrap,.mcq-lab-scroll):has(>table.phone-records) {overflow:visible;border:0}
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records,
    body :is(#reader,#mcqViewport,#tableViewer,#panel) table.phone-records :is(tbody,tfoot,tr,td,th) {
      display:block;inline-size:100%!important;min-inline-size:0!important;max-inline-size:100%;box-sizing:border-box;
@@ -146,9 +145,7 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
 }
 #questions .question-modes .directory-count {flex:1 1 10em;margin:0;text-align:end;text-wrap:balance}
  .question-filters {display:grid;gap:2px;margin-block:var(--s1)}
- .directory-sitting,.test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
- .directory-sitting {justify-content:space-between;font:600 var(--filter-type)/1.3 var(--ui)}
- .directory-sitting select {min-inline-size:0;max-inline-size:70%}
+ .test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
  .test-length input {inline-size:5em}
  /* Inline references occupy their printed width. The hit area extends
     behind the text, so a nearby link's letters still win the tap. */

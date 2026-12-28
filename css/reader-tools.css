@@ -47,7 +47,6 @@ body:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])):not(:has(
 
 .table-actions { display:flex; align-items:center; justify-content:flex-end; gap:4px; }
 .table-wrap > .table-actions { position:sticky; inset-inline-start:0; }
-.table-content-scroll { max-inline-size:100%; overflow:auto; }
 body :is(.table-actions:not(.reading-table-title > .table-actions),#tableViewer header) :is(.open-table,.table-bookmark) {
   display:inline-flex; align-items:center; justify-content:center; flex:none; min-inline-size:44px!important; min-block-size:44px!important;
   margin:0; padding:4px 6px; border:0; border-radius:6px; background:transparent; color:var(--accent);
@@ -132,8 +131,8 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 :root::highlight(reader-purple){background-color:var(--hl-purple);color:var(--hl-ink)}
 :root::highlight(reader-green){text-decoration:underline 2px var(--underline-red)}#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
 
-#chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,.library-header,#headerNotebook){display:none!important}
-#chapterHeader[data-library="chapters"]>:not(#navBack,.library-header,#findToggle,#headerNotebook){display:none!important}
+#chapterHeader[data-library="home"]>:not(#navBack,.library-header,#headerNotebook){display:none!important}
+#chapterHeader:is([data-library="chapters"],[data-library="drugs"])>:not(#navBack,.library-header,#findToggle,#headerNotebook){display:none!important}
 #library>.eyebrow,#library>h1,.drug-index>h1{display:none}
 #library .library-search{position:static;}
 
@@ -146,7 +145,6 @@ body.flashcards-open #chapterHeader .flash-header{display:block}
 #flashcardView :is(#flashcardArticle,#flashcardCompletion){padding:var(--heading-gap)}
 #flashcardView .flashcard-actions button:disabled{opacity:.55}
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
-.study-page{display:flex;flex-direction:column}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
 #copy.study-page .study-flashcards{margin-block:4px 8px}
@@ -169,14 +167,6 @@ body.nav-page-open #chapterHeader>:not(#navBack,.nav-page-title,#headerNotebook,
 body.nav-page-open #chapterHeader>.nav-page-title{display:block}
 body.nav-page-open #bottomSlot{z-index:10}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}
-#resumeNotice{flex:1 1 auto;min-inline-size:0;padding-inline:8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;color:var(--muted);font:500 var(--type-small)/1.3 var(--ui)}
-/* With the desktop outline open, the reading bar appears only for this notice. */
-#readerActions:not(.show-resume)>#resumeNotice{display:none}
-#readerActions.show-resume{display:flex;align-items:center;min-block-size:36px;margin-block-end:var(--tabs-height)}
-@media(prefers-reduced-motion:no-preference){
-  #readerActions.show-resume>#resumeNotice{animation:resume-notice-fade .25s ease-out 2.75s forwards}
-  @keyframes resume-notice-fade{to{opacity:0}}
-}
 #readerViewport>#readerScroll{margin-block-start:0;padding-block-start:var(--reading-top-clearance,var(--active-header-height,var(--header-fallback-height,46px)));padding-block-end:var(--tabs-height,52px)}
 body.finding{--find-clearance:var(--find-bar-height,106px);--reading-top-clearance:calc(var(--active-header-height,48px) + var(--find-clearance,0px))}
 #readerScroll>#reader{padding-top:17px}

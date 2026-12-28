@@ -5,7 +5,7 @@ window.HazzardCreateReadingTools=host=>{
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
-    readerActions, readingResume, markColours, chapterMarkUnits,
+    markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
     markReadingLanding, restoreReadingReturn, readHighlights, updateStorageNotice,
@@ -1315,7 +1315,6 @@ function storedSheetFields(p){
   if(p&&typeof p==='object')for(const k of ['sheetOpen','sheetClosed','sheetTimes','sheetAt','summaryMode','summaryModeAt'])if(p[k]!==undefined)out[k]=p[k];
   return out;
 }
-function showResumeNotice(){}
 let notebookArrivalTimer,arrivalParts=[];
 function showNotebookArrival(parts,snippet=''){
   const alias=parts.find(node=>node?.isConnected&&node.hasAttribute('data-table-image-alias'));
@@ -1640,7 +1639,7 @@ async function landAtSource(url,state,back,snap,reload){
       await HazzardLoadScript('js/drug-index.js');
       if(p){
         await HazzardDrugs.restorePlace(host.copy,p.open||[]);
-        if(p.ratio>0){goToPlace(p,true);showResumeNotice();}
+        if(p.ratio>0)goToPlace(p,true);
         else{scrollReadingTo(0);host.landedScrollTop=0;}
       }else{scrollReadingTo(0);host.landedScrollTop=0;}
     }else if(p)await resumeReadingPlace(p);
@@ -1899,7 +1898,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     closeMark, paintFlashcardMarks, readEditableStore, clearEraseMode, readerInputState, bindInput,
     resyncHighlights, disclosureKeyMap, restoredFolds, setReadingFold, isRevisionFold, isStudyCheck,
     studyCheckScreen, restoreStudyChecks, restoreRevisionDisclosures, captureReadingDisclosures, restoreOpenDisclosures, currentPlace,
-    storedSheetFields, showResumeNotice, placeUnit, goToPlace, landAtRoute, revealSearch, bindChapterSections,
+    storedSheetFields, placeUnit, goToPlace, landAtRoute, revealSearch, bindChapterSections,
     openingBookTail, appendBookTail, differentLesson, loadArticle, get rangeMarks(){return rangeMarks;}, get unplacedRanges(){return unplacedRanges;},
     get activeMark(){return activeMark;}
   };

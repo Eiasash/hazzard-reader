@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1114",
+      "date": "2026-12-28",
+      "changes": [
+        "In Medicines, tap the magnifying glass to look up another drug from anywhere in the list.",
+        "Section headings stay close to their tables. The bookmark and full-screen buttons are easier to tap.",
+        "In figures with several panels, each letter stays with its description."
+      ]
+    },
+    {
       "version": "v1113",
       "date": "2026-12-28",
       "changes": [
