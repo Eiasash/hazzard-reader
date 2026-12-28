@@ -303,6 +303,8 @@ The Bates-Jensen total runs from **13 to 65**, and higher is worse.
 
 In general, add these only when the wound is clean and not infected, and the patient is well fed with his other illnesses under control.
 
+**Collagen dressings** lower the elastase level of a chronic wound and help fibroblasts to proliferate. Collagenase is something else: an enzyme that digests slough.
+
 **Added treatments**
 
 | Treatment | For which wound | The limit |

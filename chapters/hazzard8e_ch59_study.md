@@ -416,6 +416,8 @@ Hazzard puts about **a third** of Alzheimer cases worldwide down to risk factors
 
 **Exam:** *APOE* ε4 is a major risk factor that no outside intervention can lower.
 
+**Vascular risk factors in midlife add up**: the more of them, the higher the risk of dementia in late life. High cholesterol or blood pressure in midlife raises the risk of Alzheimer disease **two- to nearly threefold**.
+
 **Now:** The risk of dementia can be lowered whatever the *APOE* genotype<span class="study-source-link"> (Lancet, 2024)</span>.
 
 <span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In Alzheimer disease, more than 3 vascular risk factors went with faster decline than none (adjusted difference 1.16 MMSE points). This was significant **in ε4 carriers**, not in noncarriers<span class="study-source-link"> (Lee, 2020)</span>.
@@ -458,6 +460,8 @@ Worldwide, about **5% to 9%** of people older than 60 have dementia.
 Over half of those diagnosed with AD have mixed dementia.
 
 The hallmarks of AD are **amyloid plaques**, **neurofibrillary tangles** (tau) and neuritic plaques. **Loss of neurons and synapses** is constant and eventually the direct cause of the dementia. A cut at the **α-site** (α-secretase) prevents amyloid β.
+
+**A neuritic plaque** has a dense core of amyloid with damaged neurites, microglia and astrocytes around it. **A diffuse plaque** has none of these.
 
 **The neuropathologic ABC score** rates amyloid plaques (A), neurofibrillary tangles (B, Braak stage) and neuritic plaques (C, CERAD). The result is one of four levels: none, low, intermediate or high.
 

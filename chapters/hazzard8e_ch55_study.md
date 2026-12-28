@@ -171,6 +171,16 @@ Because FIM scores actual performance rather than capacity, four practical pitfa
 - **Two ways to score 5.** The patient can cover the full distance with supervision. Alternatively, the patient can manage a shorter household distance independently, with or without a device. For walking, the minimum is **15 m**. On stairs, use the FIM household exception in the IRF-PAI manual: **4 to 6 steps** up and down independently, with or without a device.
 - **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. Inconsistent training impairs cross-facility comparisons.
 
+**How single items are scored**
+
+| Item | What counts |
+|---|---|
+| **Eating** | Opening containers, cutting meat, buttering bread or pouring a drink for him is setup: **5**. Blenderized food or an adapted fork without a helper: **6**. |
+| **Bathing** | The body from the neck down, without the back, is divided into areas of **10% each**. A patient who does 75% or more himself scores **4**. |
+| **Bowel** | The lower of two scores counts, help and accidents. A regular laxative, suppository or enema gives **6 at most**, but prunes do not count. One accident in 7 days gives **5**. |
+| **Walking** | With a helper every score above 2 needs the full **50 m**. So a patient who walks a few meters with maximal help on admission, and most of the way with supervision at discharge, scores 2 both times. Write the distance beside the score. |
+| **Problem solving** | Routine problems: he solves 50% to 74% of them for **3**, 25% to 49% for **2**. Complex problems count only for **6 and 7**. |
+
 <p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch. 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a> · Cournan, Rehabil Nurs 2011, pp. 112–115 · Barthel Index scoring guidelines, Acta Medica Philippina 2024, Appendix A, PDF p. 10 · IRF-PAI training manual 2012, pp. III-9, III-25–28, III-41, III-45, H-2</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5323c51583402673a5d61738,mcq-cb821058a8ec2093841fd0cb,mcq-d77dd3b1ab1dbb492058f5df,mcq-610da062dae0a19d869b2ef7">Asked 4x · 2026, 2021, 2020</a></p>
 
@@ -217,6 +227,8 @@ The occupational therapist chooses the aids for dressing and eating. The speech 
 
 An ankle-foot orthosis (AFO) prevents foot drop when the muscles that lift the foot are weak or paretic. Shoe inserts relieve pain or protect an insensitive foot.
 
+A heel cushion is for a heel spur, a scaphoid pad for a flattened arch, and a **metatarsal pad** for pain under the ball of the foot, because it shifts the weight from the metatarsal heads to the shafts.
+
 <figure><img src="hams8e_ch15_figure-15-5_68da744a.webp" alt="Figure 15.5"><figcaption>Ankle-foot orthoses (AFOs) for poststroke foot drop and stance-phase knee stability (Ham's 8e, Fig. 15.5, p. 143)</figcaption></figure>
 
 <p class="section-sources">Sources: <a href="?chapter=55#p827">Hazzard p. 827–829</a>, <a href="?chapter=55#book-table-55-5">Table 55-5</a> · Ham's 8e, pp. 141, 143, 145</p>
@@ -240,6 +252,8 @@ Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, 
 Functional recovery is the return of tasks, often through learned compensating movements, and training should be task-specific: in a trial it gave a shorter stay than the Bobath approach. A hemiplegic gait costs 50% to 67% more energy than normal walking at the same speed.
 
 In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant. Constraint therapy is considered for a patient who can extend the wrist by 20° and the fingers by 10°<span class="study-source-link"> (NICE, 2023)</span>.
+
+When the hand is immobile **from weakness or high tone**, a wrist or hand splint can keep the palm open. A trained professional fits it, and the family learns to check the skin.
 
 Treadmill training, with or without body-weight support, helps most those who can already walk.
 
@@ -430,6 +444,8 @@ Exercise is the cornerstone of rehabilitation. Weakness is usually part disease 
 Heart failure and diabetes should be stable and optimally treated first, and the first sessions supervised. Check vital signs, and glucose in a patient with diabetes, before and after exercise. As insulin resistance improves, a patient with diabetes may need less medication. A patient on insulin, or on a drug that releases insulin such as a sulfonylurea, may need carbohydrate first when the glucose is below 90 mg/dL<span class="study-source-link"> (ADA, 2027)</span>.
 
 Minor muscle soreness is expected. Ask a patient who starts or steps up a program how he feels 24 hours later: severe muscle soreness and general fatigue mean that the load was too much. Allow older adults longer recovery within and between sessions.
+
+Do the strength training **before** the aerobic exercise of the same session. Cycling or walking first tires the muscles and blunts the gain in strength.
 
 **How much of each kind of exercise**
 

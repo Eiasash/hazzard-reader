@@ -63,6 +63,8 @@ When alcohol came before the fall, traumatic brain injury is twice as prevalent 
 
 When a patient has taken aspirin, valsartan, mirabegron and escitalopram for years, the **escitalopram** is the one that raises his risk of falls.
 
+After a fall avoid opioids too, **except for severe acute pain**, such as a fresh fracture: then the lowest dose that works, for a short time.
+
 After a fall at night, think of urinary urgency and frequency, neuropathy and poor lighting. A fall shortly after standing up suggests orthostatic hypotension<span class="study-source-link"> (Ham's 8e, p. 270)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=43#p634">Hazzard pp. 634–636</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Harrison 22e, p. 180; Kahlaee et al., antihypertensives and falls, 2018; Ham's 8e, p. 270</p>

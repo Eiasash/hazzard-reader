@@ -200,6 +200,7 @@ Start with supervised **pelvic floor (Kegel) exercises** for at least 3 months<s
 - An example is three sets of 15 a day, each squeeze building up from 3 to 10 seconds.
 - Squeeze just before a cough, or several times quickly to stop an urge.
 - Biofeedback helps a patient who bears down instead of squeezing.
+- Vaginal or rectal **electrical stimulation** helps a patient who cannot find the muscles at all.
 
 - **Exam:** bladder enlargement was a wrong choice.
 
@@ -356,6 +357,7 @@ Stroke and Parkinson disease can take away the brain's brake on voiding and caus
 - The functional capacity **falls**, perhaps because of involuntary contractions.
 - **Involuntary contractions** are found in **40% to 75%** of older patients with incontinence; the exam accepts "most". They are also found in 5% to 10% of older women without leaks and in up to one-third of older men with few or no symptoms.
 - In women, the closing pressure of the urethra falls.
+- In older women, **poor vaginal support** goes with obstructive symptoms more than with leakage or urgency.
 
 Earlier births, vaginal or cesarean, are linked to incontinence in women, less so after age 65. Obesity, weak muscles and hysterectomy also predispose to it.
 

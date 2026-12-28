@@ -314,6 +314,7 @@ Automated insulin delivery is an option if his cognition and support allow it<sp
 - **When to treat:** at 180 mg/dL or more in two tests within 24 hours. Outside intensive care aim for 100 to 180 mg/dL, if possible without significant lows<span class="study-source-link"> (ADA, 2027)</span>.
 - **He eats little or nothing:** give basal insulin, with correction doses if needed. A sliding scale alone is discouraged for most patients<span class="study-source-link"> (ADA, 2027)</span>.
 - **Type 1 diabetes:** basal insulin **never stops**, even when he takes nothing by mouth<span class="study-source-link"> (ADA, 2027)</span>.
+- **At discharge** compare the hospital list with the list from home: no chronic drug is lost, and no drug stands there twice under two brand names.
 - **On glucocorticoids:** fasting glucose above 200 mg/dL usually requires insulin<span class="study-source-link"> (Harrison 22e, p. 3220)</span>. With a morning steroid, NPH, short-acting insulin or both in the morning may be enough.
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1569</a>, <a href="?chapter=99#p1579">p. 1579</a>, <a href="?chapter=99#p1581">pp. 1581–1582</a> (<a href="?chapter=99#book-table-99-12">Table 99-12</a>); Harrison 22e, p. 3220; ADA Standards of Care 2027, sections 9, 13 and 16; ADA Standards of Care 2026, section 13; ADA Standards of Care 2022, section 13; Gloucestershire Hospitals NHS basal-bolus insulin leaflet, 2022</p>
@@ -337,11 +338,11 @@ Low glucose is linked to falls and dementia and can be fatal.
 
 Severe liver failure, alcohol, sedatives and polypharmacy also raise the risk.
 
-**Exam:** impaired autonomic reflexes raise the risk. Normal aging blunts beta-adrenergic receptor function and the glucagon and growth hormone responses.
+**Exam:** impaired autonomic reflexes raise the risk. Normal aging blunts beta-adrenergic receptor function and the glucagon and growth hormone responses. Even when the adrenergic system is blocked, glucose recovers quite well **as long as the glucagon response is adequate**.
 
 ### Recognizing a low
 
-A fast pulse and sweating come first, then confusion and coma.
+**Before he feels anything**, glucagon and epinephrine are released. A fast pulse and sweating come first, then confusion and coma.
 
 Glucose of 54–69 mg/dL is level 1 hypoglycemia, below 54 mg/dL is level 2, and any episode that needs another person's help is level 3<span class="study-source-link"> (ADA, 2027)</span>.
 
@@ -535,6 +536,8 @@ Measure it **lying and standing** before you add a drug or choose a lower goal.
 - **In general:** not below 120/70 mm Hg<span class="study-source-link"> (p. 8)</span>.
 
 Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular risk. A diastolic pressure below 70 mm Hg may itself raise the risk of death in older adults.
+
+**Exam:** in the ACCORD blood pressure trial a systolic goal below 120 instead of 140 mm Hg lowered **stroke**, but not major cardiovascular events together. The later BPROAD trial in patients at high risk did lower them.
 
 ### Aspirin
 

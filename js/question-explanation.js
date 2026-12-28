@@ -1197,6 +1197,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           // An LTR run can contain the bold tail of a Hebrew choice AND the start
           // of the English reason. Move only its leading bold fragments into the
           // heading. Leave the normal text and any later emphasis in the reason.
+          // A first sentence that ends in "?" was wrapped together with that tail.
+          const asked=lead.nextSibling;
+          if(asked?.classList?.contains('mcq-terminal-phrase')&&asked.firstChild?.firstChild?.nodeName==='STRONG')asked.replaceWith(...asked.childNodes);
           for(let part=lead.nextSibling;part;part=lead.nextSibling){
             if(part.nodeName==='STRONG'){
               lead.append(...part.childNodes);part.remove();continue;
@@ -1228,6 +1231,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           while(lead.nextSibling)reasoning.append(lead.nextSibling);
           if(reasoning.textContent.trim()){
             reasoning.dir=answerDirection(reasoning.textContent);
+            // An English question inside a Hebrew item keeps its mark at its own end.
+            if(reasoning.dir==='ltr')for(const end of reasoning.querySelectorAll('.mcq-terminal-phrase'))if(!/[\u05d0-\u05ea]/u.test(end.textContent))end.replaceWith(...end.childNodes);
             lead.after(reasoning);
           }
           lead.prepend(icon);
