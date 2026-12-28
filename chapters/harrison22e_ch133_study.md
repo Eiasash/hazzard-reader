@@ -150,6 +150,8 @@ The oral switch trial enrolled stable patients with left-sided IE due to strepto
 
 Decide with an infectious diseases specialist. In selected stable patients with negative cultures, options include outpatient parenteral treatment or dalbavancin. Evidence for dalbavancin is limited.
 
+**Infusions at home** are for a stable patient without fever or bacteremia who takes the treatment reliably. The examination and the echo must show no sign of a coming complication.
+
 **Should anticoagulation continue?**
 
 - **Native valve IE alone:** neither anticoagulation nor antiplatelet therapy prevents emboli. Do not start either drug for this reason.
@@ -200,8 +202,9 @@ Isolated tricuspid *S. aureus* IE rarely requires surgery, even with persistent 
 
 **Other infection sites and recurrence**
 
-- **Splenic abscess** occurs in 3% to 5% of cases. Drain it percutaneously under imaging guidance or perform splenectomy.
+- **Splenic abscess** occurs in 3% to 5% of cases. Drain it percutaneously under imaging guidance or perform splenectomy. A splenic infarct or abscess can hurt in the left upper abdomen, on breathing or in the left shoulder.
 - **Mycotic aneurysms** occur in 2% to 15% of cases. Half are cerebral. Monitor cerebral aneurysms by angiography. Repair those that leak, persist or enlarge if feasible. Extracerebral aneurysms require surgery.
+- **Unusual headache or any neurologic sign:** order an MRI of the brain with MR angiography. It looks for emboli, hemorrhage and mycotic aneurysms.
 - **Opioid use disorder:** start medication treatment during admission. This reduces return to injection drug use and recurrent IE.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 133, pp. 1045–1047; Tables 133-6, 133-7.</p>

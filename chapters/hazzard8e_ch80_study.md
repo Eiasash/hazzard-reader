@@ -315,6 +315,8 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 
 - **Wells PE probability bands:** **<2** = low probability; **2–6** = moderate probability; **>6** = high probability.
 
+**Asthma that gets worse:** read the drug list first. Beta-blockers can close the bronchi even as eye drops<span class="study-source-link"> (Harrison p. 2221)</span>. In asthma with nasal polyps that aspirin sets off, avoid aspirin and NSAIDs. Paracetamol and coxibs are generally tolerated<span class="study-source-link"> (Harrison p. 2227)</span>.
+
 **Medications for asthma treatment in older adults**
 
 | Therapy | Use | Effectiveness | Side effects | Examples |

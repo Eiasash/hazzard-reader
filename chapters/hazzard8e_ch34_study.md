@@ -101,6 +101,7 @@ Patients with mild loss often blame others for mumbling. As hearing worsens, spe
 
 Initial primary-care evaluation targets treatable conductive causes. Common examples are otitis media and complete cerumen impaction. Refer patients promptly to otolaryngology if any red flag is present:
 - Ear drainage or abnormal otoscopy
+  - In an older patient with diabetes think of **malignant otitis externa**, a *Pseudomonas* infection that is treated like osteomyelitis<span class="study-source-link"> (Harrison p. 1311)</span>.
 - Unremitting tinnitus or vertigo
 - Fluctuating, asymmetric, or sudden hearing loss
 

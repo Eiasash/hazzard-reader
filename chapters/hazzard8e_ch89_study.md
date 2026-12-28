@@ -236,7 +236,7 @@ If she has had thrombosis, cerebrovascular disease, osteoporosis or fractures, d
 
 **Surgery remains preferred when operable and life expectancy allows.** Primary endocrine therapy suits hormone receptor-positive locally advanced tumors (T3–T4) or patients unfit for anesthesia. It shrinks tumors in 40% to 70% of patients and controls disease for 18 to 24 months.
 
-Long-term survival appears similar when surgery is deferred until progression, yet complete regression is uncommon. Salvage radiation often gives only partial control for masses over 3 cm or skin involvement. Reassess response periodically and favor primary surgery unless severe frailty or short life expectancy precludes it.
+Long-term survival appears similar when surgery is deferred until progression, yet complete regression is uncommon. Salvage radiation often gives only partial control for masses over 3 cm or skin involvement. When surgery is not possible, consider radiation once the tumor has stopped shrinking on endocrine therapy. Reassess response periodically and favor primary surgery unless severe frailty or short life expectancy precludes it.
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1402">Hazzard p. 1402–1403</a></p>
 
