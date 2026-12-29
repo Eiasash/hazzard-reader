@@ -89,8 +89,8 @@ window.HazzardDrugs = (() => {
     return {key:kind.toLowerCase()+':'+num.toLowerCase(),label:kind+' '+num,rank};
   }
 
-  // Keep every quoted instruction intact. When text grows or the phone
-  // turns, drop whole lower-priority lines before the existing references.
+  // Every study line of a medicine shows, in every text size (Eias, 30.12.2026): a line is never left out because the
+  // card is longer than the screen.
   function studyLines(entry,body,titleOf){
     if(!entry.studyLines?.length)return;
     const list=el('section','','drug-study-lines');
@@ -111,23 +111,6 @@ window.HazzardDrugs = (() => {
       list.append(item);
     }
     body.prepend(list);
-    const summary=body.parentElement.querySelector(':scope>summary');
-    function fit(){
-      if(!list.clientWidth)return;
-      const header=document.getElementById('chapterHeader').getBoundingClientRect();
-      const bottom=document.getElementById('appTabs')?.getBoundingClientRect().top||innerHeight;
-      let room=Math.min(innerHeight,bottom)-header.bottom-summary.offsetHeight-28,shown=false;
-      for(const item of list.children){
-        item.hidden=false;
-        const need=item.offsetHeight;
-        item.hidden=need>room&&shown;
-        if(!item.hidden){room-=need;shown=true;}
-      }
-    }
-    fit();
-    const watch=new ResizeObserver(fit);
-    watch.observe(summary);
-    watch.observe(list);
   }
 
   function routeKey(params){return JSON.stringify(['drug','drugSearch','drugKind'].map(name=>params.get(name)||''));}
