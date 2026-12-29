@@ -462,6 +462,10 @@ def sentence_excerpt(text,hit):
     start,end=hit
     breaks=[0]
     for m in re.finditer(r'(?<=[.!?])\s+',text):
+        # The book prints a full stop inside a sentence ("denosumab treatment.
+        # lowers the risk"). A word in small letters goes on with it.
+        if re.match(r'[a-z]{2,}(?=[\s,;])',text[m.end():]):
+            continue
         prefix=text[max(0,m.start()-20):m.start()]
         if re.search(r'\b(?:p|pp|fig|eq|vol|vs|no|st|dr|mr|mrs|e\.g|i\.e|et al)\.$',prefix,re.I):
             continue
@@ -910,7 +914,8 @@ def selected_line(records, locator):
             end=body.find(last,start+len(first)) if last else start+len(first)
             if end<0:continue
             text=body[start:end+len(last)]
-        shown_text=shape[start:start+len(text)]
+        # The page shows its mark "Harrison [p. 2565]" as a citation; a study line shows its words.
+        shown_text=re.sub(r'\b(Harrison(?: 22e)?,?) \[(pp?\. [\d–, -]+)\]',r'\1 \2',shape[start:start+len(text)])
         name={None:heading,'@':context,'+':heading+' · '+context}.get(label,label)
         rev=kind in ('key','hook','cue') and re.fullmatch(r'\d+s',chapter)
         # A printed locator is not visible in the study line.
