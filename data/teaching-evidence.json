@@ -969503,12 +969503,6 @@
       "firstSix": "Pregabalin Lyrica 100 mg QHS up",
       "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
     },
-    "question/mcq-18867bf993ea02b59408115a/option/3@37aa15bda28b12c66398a5c6859bc297f7dea24642ac660a54dea3a9764c3e34": {
-      "source": "Harrison 22e",
-      "locator": "p. 277",
-      "firstSix": "Circulatory Hypoxia As in anemic hypoxia",
-      "sha256": "c025ceb6bc1457cf768f6124626b712fcc1383fb1eb0d60f46e2227f7036e908"
-    },
     "question/mcq-1915d224b1400984a2625d7a/opening@5ce10b5594728e1cf442bd08d28349e2ee330a1a3a64923067c27f44fbcf1431": {
       "source": "Harrison 22e",
       "locator": "p. 2418",
@@ -969682,12 +969676,6 @@
       "locator": "p. 1226",
       "firstSix": "Decrease proteinuria",
       "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
-    },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/option/3@1e1d26245a9cd523018aea10c9ef6b899e3d85997251dbfa2b332e90b325f81c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "1872 g ô a a o",
-      "sha256": "466b0572e9d5f67ddddbd73d5b16782130f87513e16636f46c8c3cba55e83e23"
     },
     "question/mcq-1fc227f992c13b01bc4d8405/option/1@c8aa00cafa1abdec166e26b910a514e76f8894c20f0ef301667678464041165a": {
       "source": "Harrison 22e",
@@ -970258,12 +970246,6 @@
       "locator": "p. 2355",
       "firstSix": "Synpharyngitic hematuria usually occurring simultaneously with",
       "sha256": "df5157f6bc08cd0054be10fe558a82eb56b5accfa1856e43476ed6710d2629ce"
-    },
-    "question/mcq-2eb5dbc56600e5bc5b0034ab/option/3@4cf6f585c7ae3825618d19a05237295f1d214d12ece8e6bb84babbec0a0b3b78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1169",
-      "firstSix": "A restrictive pattern indicates marked elevation",
-      "sha256": "be0acf666ada0d1c3f967bd62c3558dfe6b3c755747bab9b3f70776e94804e2a"
     },
     "question/mcq-2ecfc38db30e0e51531e741d/option/1@34c76b7d7965fbe7417596eff2944bf1cc26259b0c9ccb669903fa58b8a94a7b": {
       "source": "Harrison 22e",
@@ -971097,12 +971079,6 @@
       "firstSix": "Antiphospholipid syndrome is defined by persistent",
       "sha256": "32c38576d5ed7152b4f885779e3ebed4432616c335761e84c19ae6c4b064e199"
     },
-    "question/mcq-441d85d95d4bc133bc780392/option/2@4b3b4c57061c36dbfe24a7b65af7c82933f39814bf230339d97e3be0ca75465c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1636",
-      "firstSix": "Bicycle and treadmill tests help to",
-      "sha256": "9e1f19603406c5b88acdfae13f28dd7a629bf264d8dacdaa8f564e94f608412e"
-    },
     "question/mcq-44520210152cfaae8fb7d70f/option/0@3ab4601660b548fa2ff3f5e1b981f8311552a16ca9fa29a6847a30c89d33b430": {
       "source": "Hazzard 8e",
       "locator": "p. 671",
@@ -971262,12 +971238,6 @@
       "locator": "p. 1539",
       "sha256": "0a75b1c7575bc508ca37a54c227e7910e3658df3c642099e75b3119c79303cf4",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-47cb073e7ec63afa3fecf5b9/trap@31234e2f1dc5c0d3a4dee4bb3376e942418cfc14091cfeaecd7fc2bf2c41394e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 994",
-      "firstSix": "A common causes of hemorrhagic stroke",
-      "sha256": "98c3e9e45a2bd8d8cc7d747b21c7c2c993c16fc75aeee12e3273f6201616a708"
     },
     "question/mcq-4810ef5eef58ab84ed1ebf5f/option/2@d3c98a21f714aec4716356657cff60a9e48afe76e524d93b98286bde11c48ca1": {
       "source": "guidelines/NICE-NG128-2019-stroke-TIA-recommendations.html",
@@ -971945,12 +971915,6 @@
       "firstSix": "However in most cases RV ae",
       "sha256": "0abcb6bd7e82a05041e7363b33d279d268d28be640ea4d63770e8dd86f765f29"
     },
-    "question/mcq-55f92ba4964dc2db9ec06291/option/2@64f9d57b4e489df4e74abfc2ca31c0aa3639dee94d17f7f05e07c684549112b4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2164",
-      "firstSix": "Contraindications to fibrinolysis include intracranial disease",
-      "sha256": "794a033dbac89662d3792b14471d6c1c893eaf6f5eb8344eedcde366ce0561b0"
-    },
     "question/mcq-564293c8424f3e4a7d71d994/option/0@cd781d40a8cb3e90a020235a24389ed79528ab21f8b80b7a02714e829348fbb4": {
       "source": "Harrison 22e",
       "locator": "p. 1056",
@@ -972324,12 +972288,6 @@
       "locator": "p. 2382",
       "firstSix": "Kidney biopsy is associated with a",
       "sha256": "6d55cca1da5a750df6859e99053b321b1361a316a3456ad82b97305619f04cbb"
-    },
-    "question/mcq-5d2009af72355a953905f649/option/3@47c630e37a14ffe60edf90069ae259d18db1dc24abb545f06787e5c0f2ecea10": {
-      "source": "guidelines/NICE-NG156-abdominal-aortic-aneurysm-recommendations.html",
-      "locator": "section: 1.1.7",
-      "firstSix": "Think about the possibility of ruptured",
-      "sha256": "41baa292a6fdb3f64994e3013a10a559dcca4d9b96bd374c3b8db5be0dd2b813"
     },
     "question/mcq-5d20767208837ba0b373d271/trap@25d6c37b0a87d03f5201b008973ca087c15ed6926277c52e54dcb9a47f9a82d8": {
       "source": "Hazzard 8e",
@@ -973159,12 +973117,6 @@
       "firstSix": "Myocarditis can also develop",
       "sha256": "81ea715b92f90546d978249f2dea24851a6afc3d95533aca22420a1038ae0ebd"
     },
-    "question/mcq-724717a9ddc9e645d8281804/opening@71b5ebf09257244000a5685941de954c25e194cd7ba5ff74c43e2f1f70d351d3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2054",
-      "firstSix": "Mitral valve repair is strongly preferred",
-      "sha256": "f0d7f3a4a8f3580941b0e02d0e0b114bf2b4d7cf72eee4d1100736e5c22bddf6"
-    },
     "question/mcq-724717a9ddc9e645d8281804/option/2@88caeec05820e2e4d63c397f6604603ed068ed6b8aac5e371539a8f96bb543b7": {
       "source": "Harrison 22e",
       "locator": "p. 2052",
@@ -973849,12 +973801,6 @@
         }
       ]
     },
-    "question/mcq-82d4df7e4d93fbfb6cffce2a/trap@7c5e0fe97b9d0d130a41675cb5c507a8414e5184c475043a0f2d3f352af6a02d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1156",
-      "firstSix": "However increasing diastolic filling time by",
-      "sha256": "3e279660e5430a73b5aa823620bea3abd6235d91a5cbc978e5bd8383936822c1"
-    },
     "question/mcq-82d61e0e418769831b235e55/option/2@343785409c032133be0164ca7a0a0a8725fd808f0caba2f9a849fa298eaa647e": {
       "source": "Harrison 22e",
       "locator": "p. 3628",
@@ -973988,12 +973934,6 @@
       "locator": "p. 2161",
       "firstSix": "CHEST CT CT pulmonary angiography with",
       "sha256": "96bb90d30ba9ff586e2f3294994c7a0e5b45ecb71dc94eaecd7c36ff9580c15a"
-    },
-    "question/mcq-893fbf6412a4368d0ddb5607/opening@9c77fa4d9b578ee21cd08ada9f9bb73cfc2029fd1f32e799b4a7f596389fcd54": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
     },
     "question/mcq-893fbf6412a4368d0ddb5607/option/1@f41ae5e142bbe2d496fa792df8d59276f0cff59c088022ae867365e3d5c51d88": {
       "firstSix": "Malabsorptive states often compounded by vitamin",
@@ -975711,23 +975651,11 @@
       "sha256": "3a81fad1389508037fd57d88372fec46123ae841cb66cf3c944f121f9ce37904",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b9bb0f3cf7824f9f9f9d6a33/opening@05bae0a9e66ff3799f1c6de110ea785128299512a8382d7e52ad6b9982d0bcc1": {
-      "source": "Harrison 22e",
-      "locator": "p. 102",
-      "firstSix": "To guide therapeutic strategies a standardized",
-      "sha256": "c474e10dda38c55914ee887f2a82b37145804ec0a997eec7035f147a5f09c3fb"
-    },
     "question/mcq-b9bb0f3cf7824f9f9f9d6a33/option/2@a2bff68556b9c5f3bfce0bfc8805417f507da27481c2b436f4c88edbb1cb475f": {
       "source": "Harrison 22e",
       "locator": "p. 102",
       "firstSix": "Clinicians should be aware that unstable",
       "sha256": "ef568eda093589a10c4f29f856d570588b6805a6c55bb1c456105aaf1637dafd"
-    },
-    "question/mcq-b9bb0f3cf7824f9f9f9d6a33/option/3@484ce0bab1b0b002ed5aae1563635a100e8b638a1322f99008f56903cf584ee3": {
-      "source": "Harrison 22e",
-      "locator": "p. 102",
-      "firstSix": "Unstable ischemic heart disease is classified",
-      "sha256": "f955fdc254363541e19c3b001d2afac65e03ddbb56ae28e028d97cfd21e15ad9"
     },
     "question/mcq-b9cc15601fdf9af591edb682/option/0@f440045da3541e60f19425ee39555b38d99a6e434c888407c7b5de3433835fe1": {
       "source": "Harrison 22e",
@@ -976615,12 +976543,6 @@
       "firstSix": "Patients with aortic valve stenosis develop",
       "sha256": "b56111ae397889406b920789f9c682b2a491dd208292045bdf12f0a2ab96d8e7"
     },
-    "question/mcq-d2d9f54c1cce9c019ad61b9d/option/3@879b4d5be46b5ee16a998ad830e09eaf06d8aef716d9b3570e532752b690b0f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 898",
-      "firstSix": "Cerebral amyloid angiopathy CAA frequently co-occurs",
-      "sha256": "f609d36b73bb0af5c9118e9729a9072c61211d4b0d83131f385a645aef32a4c1"
-    },
     "question/mcq-d3202e3c5fff69a9225bbf7b/opening@436230fb8de13c6cbdee1719420d7fb00c1d3b6f162bd92878fca00eaf0d3314": {
       "source": "Hazzard 8e",
       "locator": "p. 1605",
@@ -977167,12 +977089,6 @@
       "firstSix": "Laboratory blood tests helpful for the",
       "sha256": "d0f52966db3d1dcd31fa849dcd2943e85173bb28a27eb4879073037897693791"
     },
-    "question/mcq-e64ba1eec07038fec6e17730/option/0@a61a26443b763b0e4c116005463559a19cf9f88dca4da8304db262da8f6deb47": {
-      "source": "Harrison 22e",
-      "locator": "p. 3453",
-      "firstSix": "Recent clinical trials infarction commonly in",
-      "sha256": "d271e74f6daf88e49f6742677619ec89142371658a88bf39b631af1c85273d91"
-    },
     "question/mcq-e65a7a774b1f022ae37b952a/option/0@631888ce0d429aa4284f71ccff2f369237f5c3b67816d2638aede8cc0da42e0f": {
       "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
       "locator": "PDF p. 12",
@@ -977565,20 +977481,6 @@
       "firstSix": "with secondary hyperparathyroidism may have cramps",
       "sha256": "858a6211126630992c239b6a8b43d67ad8ca872da14e9bd04008ca0304d30ebb"
     },
-    "question/mcq-f205bd52357a402645e95004/option/0@7d5eec0ca8aed302bc61e24dc2f0c95b80c54f5f041057dcd1084a33818ea845": {
-      "source": "Harrison 22e",
-      "locator": "p. 1044",
-      "firstSix": "Although it is U.S Food and",
-      "sha256": "2a0f6c3f68652080fd558b4e088e3be6ad4827b29458c47a135b3b2af3414a5d",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1044",
-          "firstSix": "Doses of gentamicin vancomycin and daptomycin",
-          "sha256": "ca6c0a061a36e043ad53d5bc585349d74b0ab46569d194650638cd50da9096d8"
-        }
-      ]
-    },
     "question/mcq-f2071d46927ab12d9f43632b/option/0@d123c98ccc38a0a6a37e0db006b47546426dcd9ca0f32a0ae677630464640de6": {
       "source": "Hazzard 8e",
       "locator": "p. 1183",
@@ -977662,12 +977564,6 @@
       "locator": "p. 1534",
       "firstSix": "Testosterone should be used with caution",
       "sha256": "1fdce0b9ed09bd382a9ef93854452dc0417ffdfec7b108fc4b72374edabe643f"
-    },
-    "question/mcq-f4c9bcb12ff09bad7bfed6bb/option/0@c22b80c712d12d553a2b90f050eeb27b8bc95229e729171d363dea588a282e28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "Such supportive care must include treatment",
-      "sha256": "a9446d79f67baefa13f9a3194ac639eaff30e2f020a8f642c0f634ddfd87f5c0"
     },
     "question/mcq-f4c9bcb12ff09bad7bfed6bb/option/3@7048209a4ee663df8b87cec67ea314027ea4ed0b270da749774f2bdbd8ae8171": {
       "source": "Hazzard 8e",
@@ -978522,12 +978418,6 @@
           "sha256": "9b1a106b089ed10ef1ecca1af97e23172e0a628947c5e1f1c39ce5bfba63a805"
         }
       ]
-    },
-    "study/39s/sentence/a389be0a3bce60c4fe25@a389be0a3bce60c4fe2586fa1f2408e5fde684b8e3743c0edb2e5735b582ced8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 583",
-      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
-      "sha256": "7b1931939ae4771e952882c3889c646404808ecb12ac309361fa4c28c5aa9f37"
     },
     "study/39s/sentence/d1c67c89a348efa3fdfe@d1c67c89a348efa3fdfe3287aad3f62268056cb1f743875a5cd3c3b70810aa04": {
       "source": "Hazzard 8e",
@@ -992910,6 +992800,116 @@
       "locator": "p. 324",
       "firstSix": "False-negative results occur in patients with",
       "sha256": "0c7f09df3d264315970251c27becda0b8a897e420f36359ad14f4fd2658df847"
+    },
+    "question/mcq-2eb5dbc56600e5bc5b0034ab/option/3@f76b64d3fece8b5befbd3e183d91cc115a8bae00c5cd5d0af9d0044ef22bdd9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "A restrictive pattern indicates marked elevation",
+      "sha256": "be0acf666ada0d1c3f967bd62c3558dfe6b3c755747bab9b3f70776e94804e2a"
+    },
+    "question/mcq-55f92ba4964dc2db9ec06291/option/2@d1f13ff36dc9fb92c73c591c2bad3bcab28ceed2ded03c0557e1fde2a299a408": {
+      "source": "Harrison 22e",
+      "locator": "p. 2164",
+      "firstSix": "Contraindications to fibrinolysis include intracranial disease",
+      "sha256": "794a033dbac89662d3792b14471d6c1c893eaf6f5eb8344eedcde366ce0561b0"
+    },
+    "question/mcq-441d85d95d4bc133bc780392/option/2@13a957fabb94a73032d532341a179d1031c732654ecdfd3f6b120785936c1eee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "With neurogenic claudication patients have worse",
+      "sha256": "157cfd1592c1d6745b19c7f161e5f454c79fce05a3f0e690a7799c196d70111e"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/opening@86cea58e10455189a3c7561fe8a5734c246e3a044375abe35e10b2ec4c11b652": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-e64ba1eec07038fec6e17730/option/0@8e409b09e893f55589f13900a7ea3e32d15099150b3d1203326f28fddc07f882": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "Recent clinical trials infarction commonly in",
+      "sha256": "d271e74f6daf88e49f6742677619ec89142371658a88bf39b631af1c85273d91"
+    },
+    "question/mcq-b9bb0f3cf7824f9f9f9d6a33/opening@fd4280f0488d95ea37bae491f4d4614a3cde392e80dd0a520161ca55d6e914bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 102",
+      "firstSix": "Clinicians should be aware that unstable",
+      "sha256": "ef568eda093589a10c4f29f856d570588b6805a6c55bb1c456105aaf1637dafd"
+    },
+    "question/mcq-b9bb0f3cf7824f9f9f9d6a33/option/3@445eccee8c0dc280f7991871833dc5c2e1efab4b7ce5eeec851e693ca7c08a4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 102",
+      "firstSix": "Unstable ischemic heart disease is classified",
+      "sha256": "f955fdc254363541e19c3b001d2afac65e03ddbb56ae28e028d97cfd21e15ad9"
+    },
+    "question/mcq-47cb073e7ec63afa3fecf5b9/trap@abd90507bdfbc359a4fa43292429da749f947d58e5fd5783282ca1a21997152a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "A common causes of hemorrhagic stroke",
+      "sha256": "98c3e9e45a2bd8d8cc7d747b21c7c2c993c16fc75aeee12e3273f6201616a708"
+    },
+    "question/mcq-d2d9f54c1cce9c019ad61b9d/option/3@243d7db7a5d78debc33e2ab49d60844f79be38ce36090a9e219400e5785d5186": {
+      "source": "Harrison 22e",
+      "locator": "p. 3454",
+      "firstSix": "Amyloid angiopathy causes both single and",
+      "sha256": "f270ada98c0dd3eb3144c50f459f7150937e11f1d23a682678e5ce8000de53e1"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/option/3@863bcb9bbccc2b63ef0e22458173ebd6e35f3eb8bf08bd1fb1bac85ab817bffc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "1872 PART 6 Disorders of the",
+      "sha256": "0e9e07060e0654b924ee7d49cb26e9c91c565387867fcce2e4b73d1647d40c7f"
+    },
+    "question/mcq-724717a9ddc9e645d8281804/opening@b9fb8176d20071813f16e1baf38ff30b4d4c81960fcd01201d6708897958d9b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2054",
+      "firstSix": "Mitral valve repair is strongly preferred",
+      "sha256": "f0d7f3a4a8f3580941b0e02d0e0b114bf2b4d7cf72eee4d1100736e5c22bddf6"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/3@1f1c4393035abb5d681d14e0c70fc6d5f821f6025589a5be6b0d1801cedae9dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Hypoxia Secondary to Right-to-Left Extrapulmonary Shunting",
+      "sha256": "3251308cbc88950f1f48fcd4b714c683b02ceca18b90a875b97788cb0d3ec289"
+    },
+    "question/mcq-82d4df7e4d93fbfb6cffce2a/trap@cd3d6870da514111b346e0cd8a7959fde98c1e5baa1d5aa7f0372187b6fecc1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "However increasing diastolic filling time by",
+      "sha256": "3e279660e5430a73b5aa823620bea3abd6235d91a5cbc978e5bd8383936822c1"
+    },
+    "question/mcq-5d2009af72355a953905f649/option/3@cc1e24d67e52b8a0373e82c6c41fd2e0eecdd4ee46436d70d36572f54c0c9696": {
+      "source": "guidelines/NICE-NG156-abdominal-aortic-aneurysm-recommendations.html",
+      "locator": "section: 1.1.7",
+      "firstSix": "Think about the possibility of ruptured",
+      "sha256": "41baa292a6fdb3f64994e3013a10a559dcca4d9b96bd374c3b8db5be0dd2b813"
+    },
+    "question/mcq-f4c9bcb12ff09bad7bfed6bb/option/0@0e021c4674f48dffd5cd61ce4984d7e0dce60b03eb9a742f63c00640bedfa99e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "Such supportive care must include treatment",
+      "sha256": "a9446d79f67baefa13f9a3194ac639eaff30e2f020a8f642c0f634ddfd87f5c0"
+    },
+    "question/mcq-f205bd52357a402645e95004/option/0@bb336b21bd57974e24780e1eb7986b384bb5b184c70c4a26bf75361c6eba936b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "Although it is U.S Food and",
+      "sha256": "2a0f6c3f68652080fd558b4e088e3be6ad4827b29458c47a135b3b2af3414a5d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1044",
+          "firstSix": "Doses of gentamicin vancomycin and daptomycin",
+          "sha256": "ca6c0a061a36e043ad53d5bc585349d74b0ab46569d194650638cd50da9096d8"
+        }
+      ]
+    },
+    "study/39s/sentence/1f21ee649a316304e658@1f21ee649a316304e6585df02fdf4d7de67434cf999e3da32b18dd937687fca6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
+      "sha256": "54559e54981e70bd42b8cfb9e704a278a9b8c0cdc494ab3b49ec0966d092afb8"
     }
   },
   "corrections": {
@@ -998235,7 +998235,7 @@
     },
     "question/mcq-18867bf993ea02b59408115a": {
       "issue": "explback/mcq-18867bf993ea02b59408115a",
-      "change": "32ad24d4bc22c32beb7d4871c6d4163c50b256dbf7b453cc08b304d1cffe491b"
+      "change": "4b343c4e67cc81edf4f70151234b8917f641e711df07aeb6fe0a41aa208ecce5"
     },
     "question/mcq-18886f370d65f0a16761b09f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -998991,7 +998991,7 @@
     },
     "question/mcq-1fa2e65681bf57c84a3c2db2": {
       "issue": "explback/mcq-1fa2e65681bf57c84a3c2db2",
-      "change": "6de65b10e05f76ae6b5d9fdbb1e053772daf575a3101a24470c60e1fd229f524"
+      "change": "207b6f104d9aba250894a2218433588585098553d4e25bf8e157df96ad56cce1"
     },
     "question/mcq-1fa7c4dd0a168c562be4121d": {
       "issue": "explback/mcq-1fa7c4dd0a168c562be4121d",
@@ -1000703,7 +1000703,7 @@
     },
     "question/mcq-2eb5dbc56600e5bc5b0034ab": {
       "issue": "explback/mcq-2eb5dbc56600e5bc5b0034ab",
-      "change": "2cf4f2cc3a99e3ccf76e5559a725140af74628c58840e2f9db92d7dd7a69eb4d"
+      "change": "e5fa5181f85b7f04528a0d291d7715c5d1c4ec39df21d4b394dfcfbb5ab7422f"
     },
     "question/mcq-2ebb28b0bc7afba02788ec7a": {
       "issue": "explback/mcq-2ebb28b0bc7afba02788ec7a",
@@ -1003015,7 +1003015,7 @@
     },
     "question/mcq-441d85d95d4bc133bc780392": {
       "issue": "explback/mcq-441d85d95d4bc133bc780392",
-      "change": "caad1a9882339511210a7324ba581c3d46f9f95445e585be922f435d67a58504"
+      "change": "afe130ce3043ab01fcd4816d9cab6f251c46eb586a5e196df4554f619d969d4a"
     },
     "question/mcq-441ff6c6aea9f3c3b5d0348a": {
       "issue": "explback/mcq-441ff6c6aea9f3c3b5d0348a",
@@ -1003431,7 +1003431,7 @@
     },
     "question/mcq-47cb073e7ec63afa3fecf5b9": {
       "issue": "explback/mcq-47cb073e7ec63afa3fecf5b9",
-      "change": "d8f927f416b9d41f984b59bdf1234d49e2eb0c70e7201eb801adb067858e21ae"
+      "change": "d8f42a1a1b5f8c148da45025094bd8e69b5f6939c02ce9a573d768fbb27fa926"
     },
     "question/mcq-47cdedc63539ff9d8d2a3bc2": {
       "issue": "weakfix-batch02-mcq-47cdedc63539ff9d8d2a3bc2",
@@ -1005031,7 +1005031,7 @@
     },
     "question/mcq-55f92ba4964dc2db9ec06291": {
       "issue": "explback/mcq-55f92ba4964dc2db9ec06291",
-      "change": "c097469f40aec699d0670194c3414254dbce6eb37aa8daae980b1b4569b315b1"
+      "change": "395d046386860317a6ba4402f13b81b5bc2e957dadb1675711aa20e8f6ad232a"
     },
     "question/mcq-560d8f97b1c72158c18b3f2c": {
       "issue": "explback/mcq-560d8f97b1c72158c18b3f2c",
@@ -1005827,7 +1005827,7 @@
     },
     "question/mcq-5d2009af72355a953905f649": {
       "issue": "explback/mcq-5d2009af72355a953905f649",
-      "change": "fa0b87e16b26f5da9aae2f279c9f25a6b9303ac8556ec051c2932a5bff526e9b"
+      "change": "bd19499b2e16ea955f3e0f98225a34e848e07f02127bcefa2f7fd05e84d53f63"
     },
     "question/mcq-5d20767208837ba0b373d271": {
       "issue": "explback/mcq-5d20767208837ba0b373d271",
@@ -1008103,7 +1008103,7 @@
     },
     "question/mcq-724717a9ddc9e645d8281804": {
       "issue": "explback/mcq-724717a9ddc9e645d8281804",
-      "change": "46b989af039bfbfd3c9c69fffdb39a8b436d09433a7591e4ea39095f27fcc653"
+      "change": "7029e844fdac590fba71a0f85added5ba176bfb45b6d438c7e2564c8b678491e"
     },
     "question/mcq-7253f4193a13a93ec62d783f": {
       "issue": "explback/mcq-7253f4193a13a93ec62d783f",
@@ -1009883,7 +1009883,7 @@
     },
     "question/mcq-82d4df7e4d93fbfb6cffce2a": {
       "issue": "explback/mcq-82d4df7e4d93fbfb6cffce2a",
-      "change": "391e86a983c7853bb560a8bb6b00bde2394fb499f6c1717d8d665b092298e9e6"
+      "change": "cd723197d1a346ddb7062d2a25ec67252ea5fb863f32a30e7cf78d13e0a97f6b"
     },
     "question/mcq-82d61e0e418769831b235e55": {
       "issue": "explback/mcq-82d61e0e418769831b235e55",
@@ -1010471,7 +1010471,7 @@
     },
     "question/mcq-893fbf6412a4368d0ddb5607": {
       "issue": "explback/mcq-893fbf6412a4368d0ddb5607",
-      "change": "fe307b384ec4feb000e7d9d7dd6047cf31c871bfcaeba89a052b196c8e3f0af2"
+      "change": "4221364e357516b21b5f2d9b35f6d485f2682e95fafb1cd2c56e8264dce542f6"
     },
     "question/mcq-8940c3c4fa0b96a0958bc7df": {
       "issue": "explback/mcq-8940c3c4fa0b96a0958bc7df",
@@ -1015679,7 +1015679,7 @@
     },
     "question/mcq-b9bb0f3cf7824f9f9f9d6a33": {
       "issue": "explback/mcq-b9bb0f3cf7824f9f9f9d6a33",
-      "change": "43e7c7ef535f2822cec54daf5a04528e2b6830a7f73f530dba2287cd6066157a"
+      "change": "70d34987a13d6f77b6b35e079b7785644c62c861261a3d572360c77fd7d6787e"
     },
     "question/mcq-b9bf601bf469680742ee46cb": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1018239,7 +1018239,7 @@
     },
     "question/mcq-d2d9f54c1cce9c019ad61b9d": {
       "issue": "explback/mcq-d2d9f54c1cce9c019ad61b9d",
-      "change": "602bb4a90334aeb4cd3089486d42f3eea2ffe56d3f01eb088af74ef8b8487c80"
+      "change": "fb50eaf96e87021ecad35134ee26f1a05de056510703770680722071db22339b"
     },
     "question/mcq-d2e1ad0ced0b10495d8fcb55": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1020351,7 +1020351,7 @@
     },
     "question/mcq-e64ba1eec07038fec6e17730": {
       "issue": "explback/mcq-e64ba1eec07038fec6e17730",
-      "change": "3a343788f89fb5080f361845d2a1ad94a8efaaa925432ff877e2e54513263061"
+      "change": "9e20819df6999031dd460251bed5d2fd463143d1e3edd5fd7dd5ad3ce624c620"
     },
     "question/mcq-e64bb2b5f9feacb8f79e2d8f": {
       "issue": "explback/mcq-e64bb2b5f9feacb8f79e2d8f",
@@ -1021699,7 +1021699,7 @@
     },
     "question/mcq-f205bd52357a402645e95004": {
       "issue": "explback/mcq-f205bd52357a402645e95004",
-      "change": "37fee0e0d68242f3c48062398879b578930de4a28a1b0cd64c93bbaf9aeb360c"
+      "change": "9d0ca2ebbc0d57f8e19a06b950783fc3f9255ce8187bc6ad73acda56be78d27a"
     },
     "question/mcq-f2071d46927ab12d9f43632b": {
       "issue": "explback/mcq-f2071d46927ab12d9f43632b",
@@ -1021967,7 +1021967,7 @@
     },
     "question/mcq-f4c9bcb12ff09bad7bfed6bb": {
       "issue": "explback/mcq-f4c9bcb12ff09bad7bfed6bb",
-      "change": "2491c970078d63383ba48ad0d8d378393be438b5dea77208a582b90c2bb37f2e"
+      "change": "887242a232e55ea951d202151efce3c3beab7643839259d6866205608a0ec1bc"
     },
     "question/mcq-f4e4911bec5767706d5b8a2f": {
       "issue": "explback/mcq-f4e4911bec5767706d5b8a2f",
@@ -1029283,7 +1029283,7 @@
     },
     "study/39s": {
       "issue": "t13-2712/s39/39s",
-      "change": "4badb150f253d8eb2947c9a6d175c227408263862ba3739d257cd4f585feb4fd"
+      "change": "76d8e3f7918316c9b856887da728a135450c97146c7244c29463e4d933257f24"
     },
     "study/3s": {
       "issue": "revision-2612/r10/3s",

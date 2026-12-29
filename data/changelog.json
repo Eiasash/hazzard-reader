@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1123",
+      "date": "2026-12-30",
+      "changes": [
+        "Fifteen explanations and one line on hypothermia have the exact word again, where an earlier update had made it looser. For example: before thrombolysis ask about a brain disease, a stiff heart means a high filling pressure and not hypertension, and in a drowsy patient with giant T waves the CT comes before any anticoagulant or antiplatelet drug."
+      ]
+    },
+    {
       "version": "v1122",
       "date": "2026-12-29",
       "changes": [
