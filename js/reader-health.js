@@ -52,8 +52,10 @@ self.HazzardDatabase = (name, create, blocked, disconnected) => {
   }
   // Chrome keeps a large record in a file of its own. When a phone dies while one is written, that file can be gone for
   // good. Every read that touches the record then fails and ends its whole transaction, the rows beside it too. Find such
-  // records by reading one at a time, twice each, and take them out, so that the others can be read and written again.
-  async function takeOut(store, range) {
+  // records by reading one at a time and take them out, so that the others can be read and written again. A record has to
+  // fail for the whole of patience: one good read in that time and it stays. replace() gives the row that has to stand first
+  // when the good keys left over are not enough. It goes in together with the deletion, never after it.
+  async function takeOut(store, range, {patience = 500, replace} = {}) {
     const read = work => run(store, 'readonly', tx => work(tx.objectStore(store)));
     async function unreadable(key) {
       try { await read(rows => rows.get(key)); return false; }
@@ -65,17 +67,23 @@ self.HazzardDatabase = (name, create, blocked, disconnected) => {
       }
     }
     const keys = await read(rows => rows.getAllKeys(range)), lost = [];
-    for (const key of keys) {
-      if (!await unreadable(key)) continue;
-      await new Promise(done => setTimeout(done, 500));
-      if (await unreadable(key)) lost.push(key);
+    for (const key of keys) if (await unreadable(key)) lost.push(key);
+    for (const until = Date.now() + patience; lost.length;) {
+      await new Promise(done => setTimeout(done, Math.min(5000, patience)));
+      for (const key of [...lost]) if (!await unreadable(key)) lost.splice(lost.indexOf(key), 1);
+      if (Date.now() >= until) break;
     }
     if (lost.length > 1 && lost.length === keys.length) throw new DOMException('Nothing could be read', 'NotReadableError');
-    if (lost.length) await run(store, 'readwrite', tx => { for (const key of lost) tx.objectStore(store).delete(key); }, {durability:'strict'});
+    const fresh = lost.length && await replace?.(keys.filter(key => !lost.includes(key)));
+    if (lost.length) await run(store, 'readwrite', tx => {
+      const rows = tx.objectStore(store);
+      if (fresh) rows.add(fresh);
+      for (const key of lost) rows.delete(key);
+    }, {durability:'strict'});
     return lost.length;
   }
   // One window at a time: the record another window has just written anew is not the one that failed here.
-  const mend = (store, range) => navigator.locks?.request ? navigator.locks.request(name + ':mend', () => takeOut(store, range)) : takeOut(store, range);
+  const mend = (...args) => navigator.locks?.request ? navigator.locks.request(name + ':mend', () => takeOut(...args)) : takeOut(...args);
   return {open, run, mend};
 };
 // The names under which browsers report a stored value that they can no longer read.
