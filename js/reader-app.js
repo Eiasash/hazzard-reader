@@ -1197,7 +1197,8 @@ function openTabVisit(visit){
 }
 // A mark, a note or a place saved after this moment.
 function notebookAddedSince(at){
-  return HazzardStorage.storageKeys().some(key=>(key.startsWith('stage-a-highlights-v1:')||[BOOKMARK_KEY,'hazzard-answer-highlights-v1',HazzardPlan.KEY].includes(key))&&
+  // The plan also keeps the clock of a test. Only its notes count here.
+  return HazzardPlan.errors().some(note=>note.at>at)||HazzardStorage.storageKeys().some(key=>(key.startsWith('stage-a-highlights-v1:')||[BOOKMARK_KEY,'hazzard-answer-highlights-v1'].includes(key))&&
     [...String(HazzardStorage.storedValue(key)).matchAll(/"at":(\d{13})/g)].some(m=>Number(m[1])>at));
 }
 function handleTab(button){
