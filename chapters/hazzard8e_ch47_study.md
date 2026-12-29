@@ -37,7 +37,7 @@ When a drug causes retention, **stop that drug first** if feasible. An alpha blo
 
 ### Impacted stool
 
-It can press on the bladder outlet and cause reflex bladder contractions: a high residual or urgency. Fluid leaks around it and looks like diarrhea. Examine the rectum. If it is empty or the abdomen is swollen, look for stool on a film.
+It can press on the bladder outlet and cause reflex bladder contractions: a high residual or urgency. Fluid leaks around it and looks like diarrhea. Examine the rectum. If it is empty or the abdomen is swollen, look for stool on an X-ray.
 
 **Give laxatives**, not loperamide<span class="study-source-link"> (NICE CG49)</span>. **Exam:** not antibiotics. A rectal tube is for a sigmoid volvulus (may show a gas-filled "coffee bean").
 

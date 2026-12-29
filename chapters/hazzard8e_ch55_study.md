@@ -25,7 +25,7 @@ Judge the potential for rehabilitation when the acute illness has resolved. A pa
 | Delirium or an altered level of consciousness | He cannot cooperate or learn. |
 | Hemodynamic instability | Some kinds of exercise may be unsafe. |
 | An occult fracture or a bony metastasis | Weight bearing or resistance exercise could cause a fracture or worsen it. |
-| An acute infection, such as a bladder infection or pneumonia | It may cause confusion, fatigue or hypotension. |
+| An acute infection, such as cystitis or pneumonia | It may cause confusion, fatigue or hypotension. |
 | An acute skin or joint infection | It may cause fatigue, pain or muscle splinting. |
 | An acute inflammatory disease, rheumatologic or neuromuscular | Resistive exercises may impair recovery. |
 | An acute orthopedic condition | An unstable joint may rule out some exercises and limit the goals. |
@@ -334,7 +334,7 @@ Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may 
 - **Thalamogeniculate occlusion** (thalamic syndrome) causes contralateral hemisensory loss, transient hemiparesis, mild involuntary movements, and intense, persistent burning pain, while <br>**bilateral PCA infarction** causes cortical blindness with intact pupillary reflexes and severe amnesia.
 
 - **Lacunar infarcts** are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]. They result from hypertensive lipohyalinosis occluding these small arteries. Because they lie below the cortex, they spare language, attention to both sides and the visual fields.
-- **The four classic lacunar syndromes** are <br>**pure motor hemiparesis** (posterior limb of the internal capsule or lower pons), <br>**pure sensory stroke** (thalamus), <br>**dysarthria–clumsy hand** (upper pons) and <br>**ataxic hemiparesis** (upper pons).
+- **The four classic lacunar syndromes** are **pure motor hemiparesis** (posterior limb of the internal capsule or lower pons), **pure sensory stroke** (thalamus), **dysarthria–clumsy hand** (upper pons) and **ataxic hemiparesis** (upper pons).
 
 ### Brainstem: the nerve gives the level
 

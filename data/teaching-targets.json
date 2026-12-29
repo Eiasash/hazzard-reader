@@ -157,7 +157,7 @@
     "study-target": [
       "81s",
       "full",
-      "no fever and a clear chest film do not rule"
+      "no fever and a clear chest x ray do not rule"
     ]
   },
   "mcq-084128e675755a60218e946b": {
@@ -1047,7 +1047,7 @@
     "study-target": [
       "52s",
       "full",
-      "a proton pump inhibitor helps to protect from bleeding in the gut"
+      "a proton pump inhibitor helps to protect from gastrointestinal bleeding"
     ]
   },
   "mcq-392a084da2a4b39dd0a1eaed": {
@@ -3081,7 +3081,7 @@
     "study-target": [
       "82s",
       "full",
-      "in weakness ileus much urine tiredness or an arrhythmia"
+      "in weakness ileus polyuria fatigue or an arrhythmia"
     ]
   },
   "mcq-a1c45e36244c0c0b6d7ad4e9": {
@@ -8936,7 +8936,7 @@
     "study-target": [
       "99s",
       "full",
-      "watch for lows as glucose falls because he then responds"
+      "watch for hypoglycemia as glucose falls because he then responds"
     ]
   },
   "mcq-acc28715733fa06a4dfd612c": {
@@ -10224,7 +10224,7 @@
     "study-target": [
       "H56s",
       "full",
-      "dry patient with little urine"
+      "dry patient with oliguria"
     ]
   },
   "mcq-3af2462f76a1b3f53613ef17": {
@@ -10679,7 +10679,7 @@
     "study-target": [
       "H49s",
       "full",
-      "air fluid levels on the abdominal film"
+      "air fluid levels on the abdominal x ray"
     ]
   },
   "mcq-ec5b6af393f9d441cebb2332": {
@@ -11386,7 +11386,7 @@
     "study-target": [
       "74s",
       "full",
-      "discomfort in the upper abdomen tiredness or confusion can stand for it"
+      "discomfort in the upper abdomen fatigue or confusion can stand for it"
     ]
   },
   "mcq-3ff11b4047e27d5dab0ff9b8": {
@@ -11435,7 +11435,7 @@
     "study-target": [
       "69s",
       "full",
-      "fatigability links tiredness to a defined task"
+      "fatigability links fatigue to a defined task"
     ]
   },
   "mcq-676912549721d62d5164a4ea": {
@@ -15334,7 +15334,7 @@
     "study-target": [
       "100s",
       "full",
-      "a yearly chest radiograph for aortic aneurysm then ct if the film is equivocal"
+      "a yearly chest radiograph for aortic aneurysm then ct if the x ray is equivocal"
     ]
   },
   "mcq-857530ac543b30fb633b500f": {
@@ -15579,7 +15579,7 @@
     "study-target": [
       "87s",
       "full",
-      "if you still suspect it take a plain abdominal film"
+      "if you still suspect it take a plain abdominal x ray"
     ]
   },
   "mcq-fbd2add4a2d6a88a84c05e5a": {
@@ -15873,7 +15873,7 @@
     "study-target": [
       "80s",
       "full",
-      "a plain film rarely names the disease"
+      "a plain x ray rarely names the disease"
     ]
   },
   "pq-10e5cafe28b49b48": {
@@ -17521,7 +17521,7 @@
     "study-target": [
       "52s",
       "full",
-      "heberden nodes at the end joints dip bouchard nodes at the middle joints pip"
+      "heberden nodes at the distal interphalangeal joints dip bouchard nodes at the proximal interphalangeal joints pip"
     ]
   },
   "mcq-7e61acc2eae85e7f74c86eca": {
@@ -18682,7 +18682,7 @@
     "study-target": [
       "87s",
       "full",
-      "rectal examination comes first before a film or stool tests"
+      "rectal examination comes first before an x ray or stool tests"
     ]
   },
   "mcq-a7ce378a3066d828eaecb394": {
@@ -20824,7 +20824,7 @@
     "study-target": [
       "78s",
       "full",
-      "the arteries are too stiff"
+      "the arteries are calcified and noncompressible"
     ]
   },
   "mcq-bc0d371199bfb320dbc9d7d5": {
@@ -23786,7 +23786,7 @@
     "study-target": [
       "80s",
       "full",
-      "a wide esophagus"
+      "a dilated esophagus"
     ]
   },
   "mcq-b9f28fdc801ab59fa7f7e5dc": {
@@ -24045,7 +24045,7 @@
     "study-target": [
       "74s",
       "full",
-      "more than one artery is narrow and the ejection fraction is below 35"
+      "more than one artery is stenosed and the ejection fraction is below 35"
     ]
   },
   "mcq-9e84d43066a430fd7f5a2266": {
@@ -25347,7 +25347,7 @@
     "study-target": [
       "101s",
       "full",
-      "fingers that drift toward the little finger at"
+      "ulnar deviation of the fingers with subluxed mcp joints"
     ]
   },
   "mcq-20b72cb4178057846b5ba029": {
@@ -25789,7 +25789,7 @@
     "study-target": [
       "102s",
       "full",
-      "first film the pelvis for a hip pelvic"
+      "first x ray the pelvis for a hip pelvic"
     ]
   },
   "mcq-426f4be5da0b79e0f434eeba": {
@@ -27522,7 +27522,7 @@
     "study-target": [
       "105s",
       "full",
-      "a complication on the film such as pleural"
+      "a complication on the x ray such as pleural"
     ]
   },
   "mcq-d0a312440bd4cd342915649b": {
@@ -29634,7 +29634,7 @@
     "study-target": [
       "99s",
       "full",
-      "repeated lows take the warning signs away"
+      "repeated hypoglycemia takes the warning signs away"
     ]
   },
   "mcq-6b43d5658bea520eb4aea880": {
@@ -30362,7 +30362,7 @@
     "study-target": [
       "87s",
       "full",
-      "wide and slack over 4 cm on the film"
+      "wide and slack over 4 cm on the x ray"
     ]
   },
   "mcq-87d91efed73fcfa3f8b69c5f": {
@@ -32224,7 +32224,7 @@
     "study-target": [
       "104s",
       "full",
-      "next comes the echo through the esophagus"
+      "next comes the transesophageal echo"
     ]
   },
   "mcq-cc94c98f5c894ccbc43b84f4": {
@@ -32602,7 +32602,7 @@
     "study-target": [
       "52s",
       "full",
-      "more than 2 knuckles at the base of the fingers"
+      "more than 2 metacarpophalangeal joints"
     ]
   },
   "mcq-efa6898fdcbbb85c6dce9abc": {
@@ -32735,14 +32735,14 @@
     "study-target": [
       "52s",
       "full",
-      "middle joints pip silicone but fuse the index finger"
+      "pip joints silicone but fuse the index finger"
     ]
   },
   "mcq-bb54107b4e39b2174e6d16df": {
     "study-target": [
       "52s",
       "full",
-      "a knock knee genu valgus and fluid in the joint"
+      "a knock knee genu valgus and a joint effusion"
     ]
   },
   "mcq-8b8bf725f6374c0ea4a140c9": {
@@ -33624,7 +33624,7 @@
     "study-target": [
       "82s",
       "full",
-      "he comes again and again with dehydration and tiredness and saline puts it right"
+      "he comes again and again with dehydration and fatigue and saline puts it right"
     ]
   },
   "mcq-865c81f15181c236ad510184": {
@@ -38965,7 +38965,7 @@
     "study-target": [
       "61s",
       "full",
-      "send him to a speech therapist when he swallows badly"
+      "send him to a speech therapist when he has dysphagia"
     ]
   },
   "mcq-74d6daf19b65312a43dd6422": {

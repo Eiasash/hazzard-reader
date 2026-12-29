@@ -109,7 +109,7 @@ Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a 
 
 **Exam:** which vaccine is only for old people with a risk? **Meningococcus.** Influenza, pneumococcus and zoster are for all of them.
 
-**Exam:** her husband has shingles, she is healthy and in her sixties. Give her the zoster vaccine: **it also prevents the neuropathic pain that stays after it.** Chickenpox in childhood is no reason against it, and she does not wait until she is older. A weak immune system is a reason for it in Israel today, but she is healthy.
+**Exam:** her husband has shingles, she is healthy and in her sixties. Give her the zoster vaccine: **it also prevents the neuropathic pain that stays after it.** Chickenpox in childhood is no reason against it, and she does not wait until she is older. Immunosuppression is a reason for it in Israel today, but she is healthy.
 
 > Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 

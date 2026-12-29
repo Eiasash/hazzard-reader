@@ -51,7 +51,7 @@ After a fracture 20% break a bone again within the first year. Half do so within
 - An earlier fracture, or one in a parent, a brother or a sister
 - **Menopause before 45**, or periods that stayed away for more than 1 year
 - Weight below 57.6 kg, smoking, more than 2 drinks a day, little calcium
-- Prednisone for more than 3 months, sedatives, drugs against seizures
+- Prednisone for more than 3 months, sedatives, antiseizure drugs
 - Falls, poor vision, dementia, frailty, little movement
 - She needs her arms to stand up from a chair
 
@@ -113,7 +113,7 @@ In Israel the health basket covers DXA every **5 years** over age 60, and every 
 | **Cushing syndrome** | Free cortisol in the urine |
 | **Paget disease, bone metastases** | Alkaline phosphatase for Paget disease. Calcium and a bone scan for metastases. |
 
-**Drugs that take bone:** glucocorticoids, too much thyroxine, proton pump inhibitors, drugs against seizures, methotrexate, cyclosporine, long treatment with heparin. Injections that stop testosterone in prostate cancer (LHRH agonists) speed the loss three- to fourfold.
+**Drugs that take bone:** glucocorticoids, too much thyroxine, proton pump inhibitors, antiseizure drugs, methotrexate, cyclosporine, long treatment with heparin. Injections that stop testosterone in prostate cancer (LHRH agonists) speed the loss three- to fourfold.
 
 Diabetes of both types goes with osteoporosis too. A mild vitamin D deficiency gives osteoporosis rather than osteomalacia. Lying in bed takes bone and muscle, so get every patient in hospital up early.
 
@@ -147,7 +147,7 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 | The drug | Dose, effect, trap |
 |---|---|
-| **Alendronate** | 70 mg by mouth once a week. She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with a narrow esophagus. |
+| **Alendronate** | 70 mg by mouth once a week. She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with an esophageal stricture. |
 | **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. |
 | **Zoledronic acid** | 5 mg IV once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
 | **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |

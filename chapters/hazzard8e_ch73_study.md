@@ -2,7 +2,7 @@
 
 # The Aging Cardiovascular System
 
-**The exam asks one thing here: is the finding age or disease?** Mild valve leaks, a stiffer left ventricle, a larger left atrium and a wider pulse pressure come with age. Atheroma in a coronary artery and a wall segment that does not move are disease at any age.
+**The exam asks one thing here: is the finding age or disease?** Mild valve regurgitation, a stiffer left ventricle, a larger left atrium and a wider pulse pressure come with age. Atheroma in a coronary artery and a wall segment that does not move are disease at any age.
 
 **Age itself does not cause disease.** It uses up the reserve, so the old heart fails sooner under stress, and a disease that has begun gets worse faster.
 
@@ -47,7 +47,7 @@ A is the heart of an 18-year-old. B is the heart of an 84-year-old man.
 
 **Calcific aortic stenosis** is disease, and statins do not slow it. **A severe aortic leak** is disease too. Age is its strongest risk factor. In patients who come to aortic valve surgery, the commonest cause of the leak is a wide aortic ring of unknown cause.
 
-**Heavy calcium in the mitral ring** is probably disease. Up to 40% of women over 90 have it, four women for each man. Look for AV block and bundle branch block beside it. The valve often leaks a little and is rarely narrow.
+**Heavy calcium in the mitral annulus** is probably disease. Up to 40% of women over 90 have it, four women for each man. Look for AV block and bundle branch block beside it. The valve often leaks a little and is rarely narrow.
 
 ### The septum between the atria, and a stroke
 
@@ -61,7 +61,7 @@ About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old
 
 **Fat in the atrial septum** (lipomatous hypertrophy) can look like a tumor. The dumbbell shape gives it away.
 
-**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific. Calcium in the aortic cusps, the mitral ring and the coronary arteries often comes together in old age.
+**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific. Calcium in the aortic cusps, the mitral annulus and the coronary arteries often comes together in old age.
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
@@ -90,7 +90,7 @@ The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute e
 
 **How the old ventricle fills:** early filling falls, and the atrium has to push in more at the end. Healthy old people without any heart disease have this pattern too.
 
-**When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral ring (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
+**When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral annulus (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
 
 The report compares two waves: **E** is the early filling, **A** the atrial contraction. From mild to severe the patterns are:
 
@@ -140,7 +140,7 @@ From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood 
 
 **Systolic hypertension is therefore common in old age**, but common is not harmless. When to treat: <a href="?chapter=79s&amp;focus=full">Hypertension</a>. A part of the rise is lifestyle: blood pressure rises with age in the Yekwana of Venezuela, who know the western way of life, but not in the isolated Yanomami.
 
-**What stiff arteries go with:** stroke, kidney disease, HFpEF, cognitive decline, frailty, sarcopenia and a slow walk. The young aorta stores half of the blood of each beat and lets it flow on evenly. The stiff one sends the full pulse into the small vessels.
+**What arterial stiffness goes with:** stroke, kidney disease, HFpEF, cognitive decline, frailty, sarcopenia and a slow walk. The young aorta stores half of the blood of each beat and lets it flow on evenly. The stiff one sends the full pulse into the small vessels.
 
 **What makes them stiff:** broken elastin, cross-linked collagen, and calcium in the middle layer. The aorta also gets wider and longer, so on the chest X-ray it winds and shifts to the right.
 

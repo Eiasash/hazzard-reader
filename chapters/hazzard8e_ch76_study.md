@@ -178,9 +178,9 @@ Other triggers:
 
 A stiff ventricle is often **volume sensitive**. Even a small volume, from a salty meal or an intravenous infusion, can raise its pressure abruptly and cause breathlessness.
 
-When the patient becomes breathless after fluids for an infection or after surgery, suspect pulmonary congestion. The chest film may show enlarged hila with blurred margins.
+When the patient becomes breathless after fluids for an infection or after surgery, suspect pulmonary congestion. The chest X-ray may show enlarged hila with blurred margins.
 
-A nearly normal film fits pulmonary embolism better. Acute respiratory distress syndrome (ARDS) is diagnosed only when heart failure or fluid is not the main cause.
+A nearly normal X-ray fits pulmonary embolism better. Acute respiratory distress syndrome (ARDS) is diagnosed only when heart failure or fluid is not the main cause.
 
 **Exam:** after fluids for an infection, the answer was congestion and furosemide, not broader antibiotics for pneumonia.
 

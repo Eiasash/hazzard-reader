@@ -181,7 +181,7 @@ Increasing **physical activity and exercise** is among the most effective treatm
 
 > Current practice (not the book): Exam: drugs for cancer fatigue include antidepressants, modafinil, corticosteroids and methylphenidate. Now: no antidepressant or modafinil for fatigue alone, no routine methylphenidate; corticosteroids may be offered at the end of life. <span class="study-source-link">— ASCO and Society for Integrative Oncology, 2024</span>
 
-**Pain** is easily undertreated in older patients, because staff underestimate it, expect them to bear it well, or wrongly doubt that opioids help (<a href="?chapter=68s&amp;focus=full">Pain</a>).
+**Pain** is easily undertreated in older patients, because staff underestimate it, expect them to tolerate it well, or wrongly doubt that opioids help (<a href="?chapter=68s&amp;focus=full">Pain</a>).
 
 ### Near the end of life
 
@@ -288,7 +288,7 @@ Tamoxifen increases thromboembolism and stroke risk. Use caution in patients wit
 
 The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the risk of osteoporosis and fractures. Assess her fracture risk, and recommend exercise, calcium and vitamin D.
 
-**Add a bone drug** for:
+**Add an osteoporosis drug** for:
 
 - a T-score below **−2.0**
 - a T-score below **−1.5** with one additional risk factor
@@ -355,7 +355,7 @@ Acute nausea and vomiting are **less** frequent in older patients, but can quick
 - Cardiotoxicity with doxorubicin.
 - Mucositis with 5-fluorouracil.
 
-**Fever with few neutrophils is an emergency.** Take blood cultures and give at once an intravenous antibiotic that covers Pseudomonas<span class="study-source-link"> (febrile neutropenia guideline, 2025)</span>.
+**Febrile neutropenia is an emergency.** Take blood cultures and give at once an intravenous antibiotic that covers Pseudomonas<span class="study-source-link"> (febrile neutropenia guideline, 2025)</span>.
 
 Admit him when the neutropenia will last more than 7 days, or when one of these is present: heart or kidney failure, poor performance status, first cycle of chemotherapy, low white cells before it, or high bilirubin and alkaline phosphatase.
 

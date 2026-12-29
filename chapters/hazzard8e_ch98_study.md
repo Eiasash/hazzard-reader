@@ -132,7 +132,7 @@ For severe thyrotoxic symptoms give a short course of propranolol, 20 to 40 mg t
 
 From age 80, TSH up to 7.5 mIU/L is normal without thyroid disease, although the book considers treatment from 7.0.
 
-In subclinical hypothyroidism, levothyroxine did not relieve tiredness or other symptoms in older patients. No randomized trial has tested clinical endpoints.
+In subclinical hypothyroidism, levothyroxine did not relieve fatigue or other symptoms in older patients. No randomized trial has tested clinical endpoints.
 
 When TSH is high, consider thyroid peroxidase (TPO) antibodies once, at any adult age. Raised antibodies suggest thyroid disease: weigh them before treating<span class="study-source-link"> (NICE, 2023)</span>.
 

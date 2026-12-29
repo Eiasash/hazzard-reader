@@ -25,7 +25,7 @@ Persistent deposits damage cartilage physically. Metalloproteinases, collagenase
 
 - **Send synovial fluid for Gram stain and culture** before empiric antibiotics when possible. Infection can trigger crystal shedding, so MSU or CPP crystals do not exclude septic arthritis. Palindromic rheumatism, psoriatic arthritis and other crystal diseases can also mimic gout.
 - **Between attacks:** aspiration of an asymptomatic first metatarsophalangeal joint or knee can still show MSU crystals.
-- **Early gout:** plain films may be normal. Look for a double contour on ultrasound or urate on dual-energy CT.<br>**Advanced tophaceous gout:** radiographs can show punched-out erosions with sclerotic margins and overhanging edges.
+- **Early gout:** plain X-rays may be normal. Look for a double contour on ultrasound or urate on dual-energy CT.<br>**Advanced tophaceous gout:** radiographs can show punched-out erosions with sclerotic margins and overhanging edges.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> A <strong>normal or low serum urate during an acute flare does not exclude gout</strong>—inflammatory cytokines such as IL-6 are uricosuric and drop serum urate by <strong>~2 mg/dL</strong> (seek historical or postflare values). Likewise, up to <strong>50% of acute CPPD flares</strong> have low-grade fever (occasionally up to 40°C), so synovial fluid analysis with microbial cultures is essential to rule out infection <span class="study-source-link">[p. 2961]</span>.</p></div>
 

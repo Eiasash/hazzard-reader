@@ -145,7 +145,7 @@ Rinsing at low pressure (4 to 15 psi), for example with a needle and syringe, li
 |---|---|---|
 | Dry, or little fluid | **Hydrogel** | Harrison: it moistens and absorbs nothing.<br>Hazzard: for low to moderate fluid.<br>It needs a second dressing or tape on top. |
 | Minimal fluid, shallow | Transparent film | The wound stays visible.<br>It absorbs nothing, so the edge can macerate. |
-| Low to moderate fluid | **Hydrocolloid** | It sticks by itself and suits stage 2.<br>Take care in diabetes, infection and weak immunity. |
+| Low to moderate fluid | **Hydrocolloid** | It sticks by itself and suits stage 2.<br>Take care in diabetes, infection and immunosuppression. |
 | Little fluid, yellow slough | Enzymatic alginogel (Flaminal Hydro)<br>Polymeric membrane foam (PolyMem) | Hydro is for slight to moderate fluid, Forte for heavier (maker's page). |
 | Moderate to heavy fluid | **Foam** | It absorbs without sticking to the wound. |
 | Moderate to heavy, with cavity | **Alginate** | It fills pockets and stops bleeding.<br>**Not on a wound with little fluid.**<br>It needs a second dressing on top. |
@@ -285,7 +285,7 @@ A patient who cannot shift his weight should at first sit out of bed for **at mo
 
 ## Is it healing, and what if it is not
 
-Track wounds weekly. A healing wound gets smaller and drier, with less dead tissue and more granulation, until new skin covers it completely.
+Track wounds weekly. A healing wound gets smaller and drier, with less necrotic tissue and more granulation, until new skin covers it completely.
 
 **Reconsider the plan if no healing signs appear within 2 weeks** (revise immediately if worsening). Within 60 days, **75%** of stage 2 injuries heal, but only **17%** of stage 3 or 4.
 

@@ -38,7 +38,7 @@ Hazzard uses these ACC/AHA categories (2017), not adjusted for age. The European
 
 Systolic pressure (SBP) predicts cardiovascular risk more strongly than diastolic pressure, especially after age 50. Isolated diastolic hypertension is rare in older adults, so geriatric hypertension is almost always classified by SBP alone.
 
-The risk is continuous and begins at 115/75 mm Hg. The **pulse pressure** is the systolic minus the diastolic pressure. A wide one shows stiff arteries, and warns of heart disease, stroke and cognitive decline.
+The risk is continuous and begins at 115/75 mm Hg. The **pulse pressure** is the systolic minus the diastolic pressure. A wide one shows arterial stiffness, and warns of heart disease, stroke and cognitive decline.
 
 ### When clinic and home disagree
 

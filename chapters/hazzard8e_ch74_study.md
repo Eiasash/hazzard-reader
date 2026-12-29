@@ -2,7 +2,7 @@
 
 # Coronary Heart Disease and Dyslipidemia
 
-**His heart may not tell him by pain.** Typical angina is still the most common symptom, but in old age breathlessness, discomfort in the upper abdomen, tiredness or confusion can stand for it.
+**His heart may not tell him by pain.** Typical angina is still the most common symptom, but in old age breathlessness, discomfort in the upper abdomen, fatigue or confusion can stand for it.
 
 He gains from the proven treatments as much as a younger patient, or more, and he bleeds more easily. What he wants and how frail he is decide how far to go.
 
@@ -284,9 +284,9 @@ For the attack itself a short-acting nitrate. A long-acting nitrate can be added
 
 - angina stays in spite of all the drugs he tolerates
 - he cannot take the drugs: bradycardia, hypotension, or he wants fewer tablets
-- **more than one artery is narrow and the ejection fraction is below 35%: here it lengthens life,** even when he has little pain. Now this is proven for a bypass, not for a stent<span class="study-source-link"> (ESC, 2024)</span>.
+- **more than one artery is stenosed and the ejection fraction is below 35%: here it lengthens life,** even when he has little pain. Now this is proven for a bypass, not for a stent<span class="study-source-link"> (ESC, 2024)</span>.
 
-**Bypass rather than a stent:** a narrow left main artery, an ejection fraction below 35% with living muscle, or diabetes with several stenosed arteries. With several stenosed arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
+**Bypass rather than a stent:** left main stenosis, an ejection fraction below 35% with viable myocardium, or diabetes with several stenosed arteries. With several stenosed arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
 
 **What a bypass costs from age 75:** a stroke in 3% to 6%, with a stent in fewer than 1%. The risk to die is two- to threefold higher than with a stent. It depends less on his age than on his illnesses: about 2% for a healthy man in his eighties, up to nearly 30% with many risk factors.
 
@@ -324,7 +324,7 @@ A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (
 
 **Deaths in hospital after an infarction** rise from under 1% below age 50 to about 4% in the seventies and 8% from age 80. In the sixties they are about 2.5%.
 
-**Risk factors:** lipids, blood pressure, diabetes, smoking, obesity, kidney disease and family. Ask also about an early menopause, a connective tissue disease and HIV. Stiff arteries and a stiff ventricle add to it, because less blood reaches the heart between beats.
+**Risk factors:** lipids, blood pressure, diabetes, smoking, obesity, kidney disease and family. Ask also about an early menopause, a connective tissue disease and HIV. Arterial stiffness and a stiff ventricle add to it, because less blood reaches the heart between beats.
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1135</a>.</p>
 

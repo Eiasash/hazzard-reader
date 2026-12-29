@@ -326,11 +326,11 @@ Aside from depression, antidepressants are also used to treat other NPS, includi
 | Fluoxetine | 10 | 80 | GI distress, sexual dysfunction, slight weight gain, abnormal dreams, hyponatremia, SIADH, insomnia, fatigue |
 | Sertraline | 25 | 200 | GI distress, sexual dysfunction, slight weight gain, hyponatremia, SIADH, headache |
 | Paroxetine | 10 | 40 | Anticholinergic effects may increase risk of delirium, may cause withdrawal effects due to short half life, GI distress, hyponatremia, SIADH |
-| Paroxetine CR | 12.5 | 50 | ″ |
+| Paroxetine CR | 12.5 | 50 | Anticholinergic effects may increase risk of delirium, may cause withdrawal effects due to short half life, GI distress, hyponatremia, SIADH |
 | **SEROTONIN NOREPINEPHRINE REUPTAKE INHIBITORS** |  |  |  |
 | Duloxetine | 30 | 120 | GI distress, dry mouth, urinary hesitancy, headaches, fatigue, sedation, hyponatremia, hepatitis |
 | Venlafaxine XR | 37.5 | 225 | GI distress, minimal sedation, headaches, sexual dysfunction, weight loss, withdrawal symptoms, anxiety, dose-dependent hypertension, hyponatremia, mild anticholinergic effects |
-| Venlafaxine IR | 25–50 | 375 | ″ |
+| Venlafaxine IR | 25–50 | 375 | GI distress, minimal sedation, headaches, sexual dysfunction, weight loss, withdrawal symptoms, anxiety, dose-dependent hypertension, hyponatremia, mild anticholinergic effects |
 | Desvenlafaxine | 50 | 100 | Dizziness, dry mouth, insomnia, decreased appetite, GI distress, dose-dependent hypertension, elevated cholesterol and triglycerides, hyponatremia |
 | **OTHER** |  |  |  |
 | Mirtazapine | 7.5 | 30–45 | Dry mouth, GI distress, dizziness, QT prolongation, elevated cholesterol and triglycerides, weight gain, increased appetite, sedation |

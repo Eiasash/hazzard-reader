@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | **Influenza** | Sudden fever, cough and muscle pain, November to April | 1 to 4 days, mostly 2 |
 | **RSV** | More wheeze and less fever, October to early spring, often before the influenza season | 3 to 5 days |
-| **COVID-19** | Loss of smell or taste, few lymphocytes, ground-glass opacities on the chest image | About 5 days, in old age mostly 7<br>Most who fall ill do so within 12 days |
+| **COVID-19** | Loss of smell or taste, lymphopenia, ground-glass opacities on the chest image | About 5 days, in old age mostly 7<br>Most who fall ill do so within 12 days |
 
 **In old age the picture is quieter.** Often there is only a cough and a temperature that differs from his usual one. Or his COPD or heart failure gets worse. He does less and eats less.
 
@@ -45,7 +45,7 @@ Test at the first symptoms, or from 5 days after the contact.
 
 ## He has influenza
 
-**Do not wait for the result.** From age 65, in a nursing home, or with heart or lung disease or a weak immune system, start oseltamivir as soon as you think of influenza.
+**Do not wait for the result.** From age 65, in a nursing home, or with heart or lung disease or immunosuppression, start oseltamivir as soon as you think of influenza.
 
 > Current practice (not the book): Exam: start influenza antivirals within 48 hours of symptom onset. Now: as early as possible, and still after 48 hours in anyone hospitalized, severely ill or getting worse. <span class="study-source-link">— IDSA, 2019; Harrison 22e, p. 1550, 2025</span>
 
@@ -56,7 +56,7 @@ Test at the first symptoms, or from 5 days after the contact.
 | **Almost everybody, also in hospital** | **Oseltamivir**, less in renal impairment |
 | **Asthma or COPD** | Oseltamivir. **Not zanamivir:** the inhaled powder can close the airways. |
 | **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir IV**. |
-| **A weak immune system, still very ill after 5 days, and the swab still positive** | Go on with oseltamivir. |
+| **Immunosuppression, still very ill after 5 days, and the swab still positive** | Go on with oseltamivir. |
 
 **Influenza antiviral dosing, cautions, and renal adjustments**
 

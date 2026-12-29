@@ -237,7 +237,7 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 
 ## Alzheimer markers and stages
 
-In Alzheimer disease, amyloid beta 42 **falls** in the spinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
+In Alzheimer disease, amyloid beta 42 **falls** in the cerebrospinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
 
 **Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
 
@@ -505,7 +505,7 @@ Table 59-2 (p. 896): the four criteria for mild cognitive impairment.
 
 ![Table 59-2: NIA-AA core clinical diagnostic criteria for mild cognitive impairment (p. 896)](hazzard8e_ch59_table59-2_p896.webp)
 
-Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of donepezil, galantamine, rivastigmine, memantine and the combination capsule; aducanumab, in the last row, was discontinued in 2024.
+Aducanumab, in the last row of Table 59-7, was discontinued in 2024.
 
 ![Table 59-7: FDA-approved medications for the treatment of Alzheimer disease (p. 912)](hazzard8e_ch59_table59-7_p912.webp)
 
@@ -730,7 +730,7 @@ This staging is for dementia already diagnosed. With independence kept, a MoCA o
 
 ## Israeli context
 
-<p dir="rtl"><strong>החלטות רפואיות:</strong> תומך החלטות שומר את ההחלטה בידי המטופל; <strong>ייפוי כוח מתמשך</strong> מופעל בהודעה לאפוטרופוס הכללי (ובמקרה דחוף חריג — בהצגת המסמך, התחייבות לאישור מיידי ותיעוד). <strong>מקבל החלטות זמני</strong> (תיקון 16): מומחה קובע דחיפות ואי־כשרות; סדר קדימויות בן/בת זוג → ילד → הורה → אח; תקף עד 6 חודשים. <strong>נהיגה:</strong> מדווחים למרב״ד בסיכון ממשי ומתעדים (אינו פוסל מיד); בני 45–64 הם כ־4% מחולי הדמנציה המאובחנים בני 45 ומעלה (3,799 מתוך 97,534; ברוקדייל, שנתון 2025, לוח 2.15, נתוני 2019).</p>
+<p dir="rtl"><strong>החלטות רפואיות:</strong> תומך החלטות שומר את ההחלטה בידי המטופל; <strong>ייפוי כוח מתמשך</strong> מופעל בהודעה לאפוטרופוס הכללי (ובמקרה דחוף חריג — בהצגת המסמך, התחייבות לאישור מיידי ותיעוד). <strong>מקבל החלטות זמני</strong> (תיקון 16): מומחה קובע דחיפות ואי־כשרות; סדר הקדימויות: בן או בת הזוג, אחר כך ילד, אחר כך הורה ולבסוף אח; תקף עד 6 חודשים. <strong>נהיגה:</strong> מדווחים למרב״ד בסיכון ממשי ומתעדים (אינו פוסל מיד); <strong>בני 45–64</strong> הם כ־4% מחולי הדמנציה המאובחנים בני 45 ומעלה (3,799 מתוך 97,534; ברוקדייל, שנתון 2025, לוח 2.15, נתוני 2019).</p>
 
 <p class="section-sources" dir="rtl">מקורות: <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/guardianship/">משרד הבריאות — אפוטרופסות</a>; <a href="https://www.gov.il/BlobFolder/generalpage/info_210823/he/medical%20directors.pdf">ייפוי כוח דחוף</a>; <a href="https://emda.org.il/wp-content/uploads/2024/04/%D7%9E%D7%A7%D7%91%D7%9C-%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D.pdf">מקבל החלטות זמני</a>; <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר 6/2023</a>; <a href="https://brookdale.jdc.org.il/publication/dealing-with-early-onset-dementia/">ברוקדייל, 2024</a>.</p>
 

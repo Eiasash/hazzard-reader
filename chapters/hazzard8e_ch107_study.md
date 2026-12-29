@@ -143,7 +143,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 > Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
-**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, tiredness or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second. The arm hurts in 78%, muscle pain and tiredness come in 45% each, headache in 38%, fever in 21%.
+**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, fatigue or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second. The arm hurts in 78%, muscle pain and fatigue come in 45% each, headache in 38%, fever in 21%.
 
 **It lasts:** in the years 6 to 11 after it the vaccine still prevented 80% of zoster in people vaccinated from 50, and 73% in those vaccinated from 70. The label warns of Guillain-Barré syndrome in the 42 days after vaccination; this is not a contraindication<span class="study-source-link"> (Shingrix label, 2026)</span>.
 
@@ -165,7 +165,7 @@ A severe rash and zoster of the eye also make it more likely.
 | **Tumors** | Lymphoma, Kaposi sarcoma, anal cancer |
 | **Every sexually transmitted disease** | Also in a long marriage |
 
-**Without any sign:** at least once in life up to 65, by some up to 75. Every year with a risk: injected drugs, a partner with HIV or of unknown state, men who have sex with men.
+**Without any sign:** at least once in life up to 65, by some up to 75. Every year with a risk: injection drug use, a partner with HIV or of unknown state, men who have sex with men.
 
 **Which test:** the fourth-generation test, for antibodies and the p24 antigen. **Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** It turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
 

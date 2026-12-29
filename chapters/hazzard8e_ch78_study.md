@@ -18,9 +18,9 @@
 
 **The strongest sign of the artery** is pain in the calf that goes away while he stands (likelihood ratio 20, Nadeau 2013).
 
-Fewer than half of the patients with narrow leg arteries tell this classic story, and often the three come together. So measure.
+Fewer than half of the patients with peripheral arterial disease tell this classic story, and often the three come together. So measure.
 
-**How often:** 15% to 20% of people above 70 have narrow leg arteries. Half of the patients feel nothing, 40% have claudication, and in 10% the leg is in danger.
+**How often:** 15% to 20% of people above 70 have peripheral arterial disease. Half of the patients feel nothing, 40% have claudication, and in 10% the leg is in danger.
 
 **The ankle-brachial index (ABI):** the higher pressure at the ankle divided by the higher pressure of the two arms.
 
@@ -31,7 +31,7 @@ Fewer than half of the patients with narrow leg arteries tell this classic story
 | **0.90 or less** | The arteries are narrow: peripheral arterial disease (PAD). |
 | **0.91 to 0.99** | Borderline. When he has symptoms, measure it after walking. |
 | **1.00 to 1.40** | Normal at rest. When his pain is typical, measure it after walking here too. |
-| **Above 1.40** | It cannot be read: the arteries are too stiff, as in diabetes and kidney failure. **Measure the toe:** 0.70 or less is PAD. |
+| **Above 1.40** | It cannot be read: the arteries are calcified and noncompressible, as in diabetes and kidney failure. **Measure the toe:** 0.70 or less is PAD. |
 
 An angiography comes only when somebody plans to open the artery.
 
@@ -91,11 +91,11 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1210">Hazzard pp. 1210–1212</a>, <a href="?chapter=78#p1216">1216</a>; 2024 American PAD guideline.</p>
 
-## A narrow carotid artery
+## Carotid stenosis
 
 **First ask: did it make symptoms?** Symptoms are a weak or numb arm or leg on the other side, trouble with speech, or a short blindness of the eye on the same side, in the last 6 months, with a narrowing of at least 50%.
 
-**How often:** 20% to 30% of the ischemic strokes come from a narrow carotid. From age 80 a moderate narrowing without symptoms is found in 7.5%, a severe one in 3.1%.
+**How often:** 20% to 30% of the ischemic strokes come from carotid stenosis. From age 80 a moderate narrowing without symptoms is found in 7.5%, a severe one in 3.1%.
 
 **Vertigo, double vision, unsteadiness, nausea and general weakness usually do not come from the carotid.**
 
@@ -181,11 +181,11 @@ In the exam answer by the book. In your clinic order by the Israeli column.
 
 The book says **above** 5.5 cm and above 5 cm, the newer American guideline **from** 5.5 cm and from 5.0 cm.
 
-**Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it burst<span class="study-source-link"> (Harrison p. 2169)</span>.
+**Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it ruptured<span class="study-source-link"> (Harrison p. 2169)</span>.
 
-**How many burst in a year**
+**How many rupture in a year**
 
-| Diameter | Burst |
+| Diameter | Rupture |
 |---|---|
 | Below 4 cm | 0% to 0.5% |
 | 4.0 to 4.9 cm | 0.5% to 1.5% |
@@ -193,15 +193,15 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | 6.0 to 6.9 cm | 11% to 22% |
 | Above 7 cm | 30% |
 
-**What makes an aneurysm form, grow and burst**
+**What makes an aneurysm form, grow and rupture**
 
 | It | More likely with |
 | --- | --- |
 | Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, high cholesterol, hypertension, Marfan or Ehlers-Danlos syndrome |
 | Grows | High age, severe heart disease, an earlier stroke, smoking |
-| Bursts | Female sex, a large size at the start, a low FEV1, smoking now, hypertension |
+| Ruptures | Female sex, a large size at the start, a low FEV1, smoking now, hypertension |
 
-**With a small aneurysm he goes on** walking, swimming and cycling: effort does not burst it. He stops smoking, and his blood pressure goes below 130/80. A beta-blocker or doxycycline does not slow it down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
+**With a small aneurysm he goes on** walking, swimming and cycling: effort does not rupture it. He stops smoking, and his blood pressure goes below 130/80. A beta-blocker or doxycycline does not slow it down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
 
 **The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit or renal arteries that are involved.
 

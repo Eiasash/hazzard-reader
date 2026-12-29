@@ -458,7 +458,7 @@
     ["105s", "row", "Cefepime", "2 g every 8", null, "Pneumonia, usual dose"],
     ["105s", "row", "Cefepime", "30–50: 2 g every", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["105s", "hook", "", "Cefepime and ceftazidime both cover Pseudomonas. Asked in 2026.", null, null],
-    ["105s", "hook", "", "Germs with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
+    ["105s", "hook", "", "Organisms with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
   ],
   "cefixime": [
     ["106s", "row", "Cefpodoxime or cefixime", "Bladder, second-line, for 5", null, "@"]
@@ -889,7 +889,7 @@
   "ertapenem": [
     ["106s", "key", "Pyelonephritis with vomiting", "Start IV ceftriaxone, and", "such as ertapenem.", null],
     ["106s", "line", "", "Before any other empiric", "ceftriaxone or ertapenem.", null],
-    ["105s", "hook", "", "Germs with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
+    ["105s", "hook", "", "Organisms with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
   ],
   "ertugliflozin": [
     ["27s", "row", "SGLT2 inhibitor", "Stop 3 days before,", null, null]
@@ -1246,22 +1246,22 @@
   "insulin-degludec": [
     ["99s", "row", "Degludec", "No peak", null, "@"],
     ["99s", "row", "Degludec", "More than 40 hours", null, "@"],
-    ["99s", "line", "", "Long-acting insulins cause fewer", null, null]
+    ["99s", "line", "", "Long-acting insulins cause less", null, null]
   ],
   "insulin-degludec-liraglutide": [
-    ["99s", "line", "", "Long-acting insulins cause fewer", null, "Ingredient · Degludec"],
+    ["99s", "line", "", "Long-acting insulins cause less", null, "Ingredient · Degludec"],
     ["99s", "line", "", "Liraglutide, semaglutide and dulaglutide", "in kidney disease.", "Ingredient · Liraglutide"]
   ],
   "insulin-detemir": [
-    ["99s", "line", "", "Long-acting insulins cause fewer", null, null]
+    ["99s", "line", "", "Long-acting insulins cause less", null, null]
   ],
   "insulin-glargine": [
-    ["99s", "line", "", "Long-acting insulins cause fewer", null, null],
+    ["99s", "line", "", "Long-acting insulins cause less", null, null],
     ["99s", "line", "", "In type 2 diabetes give", null, "In the last days of life, type 2 diabetes"]
   ],
   "insulin-glargine-lixisenatide": [
     ["99s", "line", "", "Avoid exenatide and lixisenatide", "eGFR of 30.", "Ingredient · Lixisenatide"],
-    ["99s", "line", "", "Long-acting insulins cause fewer", null, "Ingredient · Glargine"]
+    ["99s", "line", "", "Long-acting insulins cause less", null, "Ingredient · Glargine"]
   ],
   "insulin-glulisine": [
     ["99s", "row", "Rapid-acting (lispro, aspart, glulisine)", "45 to 75 minutes", null, "Rapid-acting, peak"],

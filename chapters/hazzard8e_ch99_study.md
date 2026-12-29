@@ -23,9 +23,9 @@ Ask what he does without help:
 | **Intermediate** | Any of these:<br>3 or more chronic illnesses besides diabetes<br>mild cognitive impairment or early dementia<br>2 or more impaired IADLs | Below 8.0%<br>On a drug that can cause hypoglycemia: 7.5% to below 8.0% |
 | **Poor** | Any one of these:<br>an end-stage illness<br>moderate to severe dementia<br>2 or more impaired ADLs<br>residence in a long-term nursing facility | Below 8.5%<br>On a drug that can cause hypoglycemia: 8.0% to below 8.5% |
 
-- **The chronic illnesses** you count include <br>osteoarthritis, <br>hypertension, <br>stroke and <br>chronic kidney disease (CKD) of stages 1 to 3.
+- **The chronic illnesses** you count include osteoarthritis, hypertension, stroke and chronic kidney disease (CKD) of stages 1 to 3.
 - **CKD stages** go by the eGFR: stage 3 is 30 to 59, stage 4 is 15 to 29, and stage 5 is below 15 or dialysis ([Aging of the Kidney](?chapter=82s&focus=full)).
-- **End-stage** illness includes <br>metastatic cancer, <br>lung disease that depends on oxygen, <br>kidney disease that requires dialysis, and <br>advanced heart failure.
+- **End-stage** illness includes metastatic cancer, lung disease that depends on oxygen, kidney disease that requires dialysis, and advanced heart failure.
 
 Decide with the patient: his own goal may be lower or higher.
 
@@ -123,8 +123,8 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 | **SGLT2 inhibitors**<br>empagliflozin, dapagliflozin, canagliflozin | The kidney lets more glucose out in the urine.<br>Weight and blood pressure fall. Lows are rare. |
 | **GLP-1 agonists**<br>semaglutide, liraglutide, dulaglutide | More insulin and less glucagon when glucose is high. The stomach empties slowly, and he eats less.<br>Weight and blood pressure fall. Lows are rare. |
 | **DPP-4 inhibitors**<br>sitagliptin, linagliptin | They make the body's own GLP-1 last longer.<br>No weight loss. Lows are rare. |
-| **Sulfonylureas**<br>glipizide, gliclazide, glimepiride, glyburide | The pancreas releases more insulin.<br>Weight gain. They cause lows. |
-| **Glinides**<br>repaglinide, nateglinide | The pancreas releases insulin quickly, at the meal.<br>They cause lows. |
+| **Sulfonylureas**<br>glipizide, gliclazide, glimepiride, glyburide | The pancreas releases more insulin.<br>Weight gain. They cause hypoglycemia. |
+| **Glinides**<br>repaglinide, nateglinide | The pancreas releases insulin quickly, at the meal.<br>They cause hypoglycemia. |
 | **Pioglitazone** | The tissues and the liver respond better to insulin.<br>Weight gain. |
 | **Acarbose** | The gut digests carbohydrates more slowly.<br>Lows are rare. |
 
@@ -256,7 +256,7 @@ A **sliding scale**, short-acting insulin by a table of readings, complicates tr
 1. Give **long-acting insulin once a day** (basal insulin).
 2. In most patients with type 2 diabetes, start low, at **0.1 to 0.2 units/kg a day**.
 3. Check glucose as you adjust the dose by **2 to 5 units**. For a long-acting insulin analog wait **7 days** between changes. For other insulin the interval is **3 to 5 days**.
-4. Watch for lows as glucose falls, because he then responds better to insulin.
+4. Watch for hypoglycemia as glucose falls, because he then responds better to insulin.
 
 In the end a thin patient with type 1 diabetes usually needs **0.5 to 1.0 units/kg** a day in all. With type 2 diabetes and insulin resistance it may reach 1.0 to 2.0 units/kg.
 
@@ -284,7 +284,7 @@ In the end a thin patient with type 1 diabetes usually needs **0.5 to 1.0 units/
 | **NPH, detemir, glargine U-100, degludec** | About 2 hours |
 | **Glargine U-300** | About 6 hours |
 
-Long-acting insulins cause fewer lows at night than NPH. Glargine U-300 and degludec cause even fewer than glargine U-100<span class="study-source-link"> (ADA, 2027)</span>.
+Long-acting insulins cause less hypoglycemia at night than NPH. Glargine U-300 and degludec cause even fewer than glargine U-100<span class="study-source-link"> (ADA, 2027)</span>.
 
 Give rapid-acting insulin just before the meal, or within 20 minutes after it starts.
 
@@ -300,7 +300,7 @@ Change the dose that was acting at the time of the reading<span class="study-sou
 
 If he cannot set the dose and inject safely, a caregiver injects.
 
-In type 2 diabetes, consider a simpler plan when he cannot manage his insulin, or has severe or repeated lows<span class="study-source-link"> (ADA, 2027)</span>:
+In type 2 diabetes, consider a simpler plan when he cannot manage his insulin, or has severe or repeated hypoglycemia<span class="study-source-link"> (ADA, 2027)</span>:
 
 1. **Basal insulin:** move it to the morning, with a fasting goal of 90 to 150 mg/dL or another that fits his health.
 2. **Mealtime insulin, 10 units or less per dose:** stop it and add a noninsulin drug.
@@ -313,7 +313,7 @@ Automated insulin delivery is an option if his cognition and support allow it<sp
 
 ### In hospital and on steroids
 
-- **When to treat:** at 180 mg/dL or more in two tests within 24 hours. Outside intensive care aim for 100 to 180 mg/dL, if possible without significant lows<span class="study-source-link"> (ADA, 2027)</span>.
+- **When to treat:** at 180 mg/dL or more in two tests within 24 hours. Outside intensive care aim for 100 to 180 mg/dL, if possible without significant hypoglycemia<span class="study-source-link"> (ADA, 2027)</span>.
 - **He eats little or nothing:** give basal insulin, with correction doses if needed. A sliding scale alone is discouraged for most patients<span class="study-source-link"> (ADA, 2027)</span>.
 - **Type 1 diabetes:** basal insulin **never stops**, even when he takes nothing by mouth<span class="study-source-link"> (ADA, 2027)</span>.
 - **At discharge** compare the hospital list with the list from home: no chronic drug is lost, and no drug stands there twice under two brand names.
@@ -334,7 +334,7 @@ Low glucose is linked to falls and dementia and can be fatal.
 | **Poor kidney function** | The kidney clears part of the insulin, so the dose must often be cut substantially. |
 | **Impaired autonomic reflexes** | Warning signs and catecholamine release are weaker. |
 | **Poor vision, hearing, hand skill or mobility** | He may find it hard to test his glucose or act quickly. |
-| **Cognitive decline** | He may not recognize a low. |
+| **Cognitive decline** | He may not recognize hypoglycemia. |
 | **Poor or irregular meals** | Glycogen stores run low. |
 | **A beta-blocker** | It can weaken the response and hide the tachycardia<span class="study-source-link"> (FDA label)</span>.<br>If his heart needs it, avoid insulin and sulfonylureas if possible. |
 
@@ -342,19 +342,19 @@ Severe liver failure, alcohol, sedatives and polypharmacy also raise the risk.
 
 **Exam:** impaired autonomic reflexes raise the risk. Normal aging blunts beta-adrenergic receptor function and the glucagon and growth hormone responses. Even when the adrenergic system is blocked, glucose recovers quite well **as long as the glucagon response is adequate**.
 
-### Recognizing a low
+### Recognizing hypoglycemia
 
 **Before he feels anything**, glucagon and epinephrine are released. Tachycardia and sweating come first, then confusion and coma.
 
 Glucose of 54–69 mg/dL is level 1 hypoglycemia, below 54 mg/dL is level 2, and any episode that needs another person's help is level 3<span class="study-source-link"> (ADA, 2027)</span>.
 
-After long-standing high glucose, he may feel a low at 80 to 100 mg/dL. A person without diabetes feels it at 50 to 60 mg/dL.
+After long-standing high glucose, he may feel hypoglycemic at 80 to 100 mg/dL. A person without diabetes feels it at 50 to 60 mg/dL.
 
 **Low glucose without diabetes:** take insulin and C-peptide while glucose is low. C-peptide is high after a sulfonylurea and low after injected insulin<span class="study-source-link"> (Harrison p. 3236)</span>.
 
-Repeated lows take the warning signs away (**hypoglycemia unawareness**). Strictly avoiding lows generally brings them back.
+Repeated hypoglycemia takes the warning signs away (**hypoglycemia unawareness**). Strictly avoiding hypoglycemia generally brings them back.
 
-### Treating a low
+### Treating hypoglycemia
 
 1. **Awake and swallowing safely:** below 70 mg/dL, give **15 g of fast-acting carbohydrate**.
 2. **After 15 minutes:** measure again, and repeat if still low.
@@ -695,7 +695,7 @@ At least 75 minutes a week of vigorous exercise may be enough only for fitter pe
 |---|---|
 | An open sore or injury of the foot | Only exercise without weight on the foot, for example seated. |
 | Peripheral neuropathy with intact skin | He may walk at moderate intensity in proper footwear. |
-| Insulin, a sulfonylurea or a glinide | Adjust the dose or the carbohydrate. A low after exercise may last for several hours. |
+| Insulin, a sulfonylurea or a glinide | Adjust the dose or the carbohydrate. Hypoglycemia after exercise may last for several hours. |
 
 ### Food and weight
 
@@ -725,7 +725,7 @@ When he eats poorly, look for:
 
 Measure HbA1c **at least twice a year** when the patient meets his goal, and more often when he does not or after a treatment change.
 
-Check routinely that he can measure his glucose and treat a low: hand arthritis, poor vision or cognitive impairment can hinder him. Continuous glucose monitoring (CGM) may help when someone else must follow his glucose<span class="study-source-link"> (ADA, 2027)</span>.
+Check routinely that he can measure his glucose and treat hypoglycemia: hand arthritis, poor vision or cognitive impairment can hinder him. Continuous glucose monitoring (CGM) may help when someone else must follow his glucose<span class="study-source-link"> (ADA, 2027)</span>.
 
 > Current practice (not the book): Exam: fingerstick self-monitoring, with CGM for selected patients. Now: CGM from diagnosis for every older adult on insulin or another drug that can cause hypoglycemia. <span class="study-source-link">— ADA, 2027</span>
 

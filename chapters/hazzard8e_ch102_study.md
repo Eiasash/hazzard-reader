@@ -30,7 +30,7 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
 **What cannot wait**
 
-- **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain film. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
+- **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain X-ray. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
 - **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for leg weakness<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
 
 ## Fracture, tumor, infection or an aneurysm
@@ -52,7 +52,7 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 **Infection**
 
 - Rest does not relieve it. It can begin suddenly, change with position and weaken L4 to S1, like a herniated disc.
-- Fever may be absent, so check for prosthetic valves, venous catheters, injected drugs or recent *Staphylococcus aureus* bacteremia. In endocarditis back pain is the most common complaint of the muscles and bones.
+- Fever may be absent, so check for prosthetic valves, venous catheters, injection drug use or recent *Staphylococcus aureus* bacteremia. In endocarditis back pain is the most common complaint of the muscles and bones.
 - **On suspicion, before any antibiotic:** two sets of blood cultures, ESR and CRP.
 
 **Aneurysm or another organ**
@@ -65,7 +65,7 @@ Tumor and infection are rare causes, but commoner with age. Look for them thorou
 
 Early tumor pain comes from stretched periosteum. After a fracture, it comes mainly from nerve compression and instability. Sudden pain without injury may be a pathological fracture.
 
-An infected disc or vertebra needs MRI of the whole spine, with and without contrast, for a second focus.
+Discitis or vertebral osteomyelitis needs MRI of the whole spine, with and without contrast, for a second focus.
 
 Give no antibiotic until the organism is known, except in sepsis, unstable circulation or a neurologic deficit. A deficit also needs immediate surgery. If *Staphylococcus aureus* grew in the blood within the past 3 months and the MRI fits, treat it: most patients need no biopsy<span class="study-source-link"> (IDSA, 2015)</span>. Drugs: <a href="?chapter=H136s">Osteomyelitis</a>.
 
@@ -149,19 +149,19 @@ In another study of people over 65 without back pain, all had disc degeneration,
 
 **Exam:** When MRI and bone scan are both clean, a tiny hidden fracture is the least likely cause. Disc changes and muscle strain stay possible (2021).
 
-In older patients a plain film may be reasonable. Red flags, or a serious or progressive deficit, call for imaging<span class="study-source-link"> (Harrison 22e, p. 122)</span>.
+In older patients a plain X-ray may be reasonable. Red flags, or a serious or progressive deficit, call for imaging<span class="study-source-link"> (Harrison 22e, p. 122)</span>.
 
 **Choosing the test**
 
 | Test | When, and what to know |
 |---|---|
-| **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first film can be normal: collapse may show days to weeks later. |
+| **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first X-ray can be normal: collapse may show days to weeks later. |
 | **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one. |
 | **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue.<br>A pars defect is a gap in the arch of a vertebra, which lets it slip forward. |
 | **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
 | **Nerve tests (EMG, NCV)** | Atypical story, such as numbness or weakness that posture does not change.<br>They tell old from active damage. |
 
-On a T2 MRI, a disc that blots out the bright spinal fluid is severe stenosis.
+On a T2 MRI, a disc that blots out the bright CSF is severe stenosis.
 
 ## Fracture of a vertebra or the sacrum: what to do
 
@@ -169,7 +169,7 @@ On a T2 MRI, a disc that blots out the bright spinal fluid is severe stenosis.
 
 Only **30% to 40%** of vertebral fractures are symptomatic, mostly lower thoracic and lumbar. Slow mid and upper thoracic fractures are often silent and show later as lost height and a rounded back. A vertebra is the most common place of an osteoporotic fracture.
 
-Consider a spine film after menopause, and in men from 50, when height is at least 4 cm below its peak or 2 cm is lost between measurements<span class="study-source-link"> (Harrison 22e, p. 3298)</span>.
+Consider a spine X-ray after menopause, and in men from 50, when height is at least 4 cm below its peak or 2 cm is lost between measurements<span class="study-source-link"> (Harrison 22e, p. 3298)</span>.
 
 ### Pain and movement
 
@@ -210,9 +210,9 @@ Do not use cement with:
 
 ### Sacrum
 
-Suspect a fracture in an older woman with osteoporosis, low weight or glucocorticoids, and sudden or persistent pain in the low back, buttock or groin. **Pressing on the sacrum is very painful**; leg strength is normal. About half had a fall. Most have an older fracture of the pelvis or a vertebra on the film.
+Suspect a fracture in an older woman with osteoporosis, low weight or glucocorticoids, and sudden or persistent pain in the low back, buttock or groin. **Pressing on the sacrum is very painful**; leg strength is normal. About half had a fall. Most have an older fracture of the pelvis or a vertebra on the X-ray.
 
-First film the pelvis, for a hip, pelvic or lumbosacral spine fracture. If it is clean but suspicion stays high, MRI or CT may show a small one. Some only treat and follow up, once other diagnoses are excluded.
+First X-ray the pelvis, for a hip, pelvic or lumbosacral spine fracture. If it is clean but suspicion stays high, MRI or CT may show a small one. Some only treat and follow up, once other diagnoses are excluded.
 
 A short leg, abnormal leg position, hip tenderness or limited leg motion suggests a pelvic injury.
 
@@ -271,7 +271,7 @@ NICE says not to use epidural injections for neurogenic claudication from centra
 
 In an observational study, decompression worked best in patients who rated their own health as good and had **little cardiovascular disease**.
 
-Before surgery, films in flexion and extension show an unstable spine, which decompression can destabilize further. Without instability, adding fusion generally brings more complications and no greater benefit<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>.
+Before surgery, X-rays in flexion and extension show an unstable spine, which decompression can destabilize further. Without instability, adding fusion generally brings more complications and no greater benefit<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>.
 
 **What to tell him**
 
@@ -352,7 +352,7 @@ In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in
 | Fracture with a new neurologic deficit | Abrupt back pain with sensory loss, weakness or clonus needs urgent MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1635">p. 1635</a></span> |
 | Spinal infection | Pain is not relieved by rest. Fever may be absent.<br>MRI with and without contrast of the entire neural axis. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
 | Course of a compression fracture | Pain typically resolves in 4 to 6 weeks.<br>Over 20% have another fracture within 5 years. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
-| Sacral insufficiency fracture | About 50% had a preceding fall.<br>If films are negative and suspicion is high: MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| Sacral insufficiency fracture | About 50% had a preceding fall.<br>If X-rays are negative and suspicion is high: MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
 | Normal passive hip motion, lying down | Abduction 40°, flexion over 100°.<br>External rotation 50° to 60°, internal rotation 20°. | <span class="study-source-link"><a href="?chapter=102#p1634">p. 1634</a></span> |
 | Surgery for spinal stenosis | In a large trial (SPORT), surgery was better from 3 months to 2 years.<br>Complications run from 1.8% to 18%. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
 | Calcitonin and vertebroplasty for a fracture | A 2 to 4 week course of calcitonin adds some acute pain relief.<br>Do not offer vertebroplasty routinely. Avoid it after stopping denosumab. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a>, Harrison 22e, p. 3310</span> |

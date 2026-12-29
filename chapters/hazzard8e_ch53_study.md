@@ -4,11 +4,11 @@
 
 Where the bone broke and whether it is **displaced** decide the operation, together with the patient's health, mind and walking. Operate early, and get him out of bed by the day after surgery. Care shared with a geriatrician goes with fewer deaths. Treat the bone, to prevent the next fracture.
 
-## The film is normal but the hip hurts: is it broken
+## The X-ray is normal but the hip hurts: is it broken
 
 A hip fracture typically follows a fall onto the affected hip. Classically the leg is painful, short and turned outward, and most patients cannot stand on it. With a nondisplaced fracture the patient may still walk, with pain. Walking does not exclude a hip fracture.
 
-If gently rolling the leg hurts after trauma, start with a plain film. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI finds more fractures than CT. If it is not available **within 24 hours**, or is contraindicated, consider CT<span class="study-source-link"> (NICE, 2023)</span>.
+If gently rolling the leg hurts after trauma, start with a plain X-ray. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI finds more fractures than CT. If it is not available **within 24 hours**, or is contraindicated, consider CT<span class="study-source-link"> (NICE, 2023)</span>.
 
 Treat nondisplaced fractures with non–weight bearing or in situ fixation to prevent displacement. For a nondisplaced neck fracture, fixation is preferred.
 
@@ -16,7 +16,7 @@ Treat nondisplaced fractures with non–weight bearing or in situ fixation to pr
 
 ## Where is the break, and which operation
 
-About half of hip fractures are in the femoral neck, inside the capsule. The other half are outside it. On the film before surgery:
+About half of hip fractures are in the femoral neck, inside the capsule. The other half are outside it. On the X-ray before surgery:
 
 - **Neck, very little gap:** not displaced
 - **Neck, wider gap:** displaced
@@ -33,9 +33,9 @@ In trials, after fixation of a displaced neck from age 65, 10.0% to 48.8% needed
 
 A break of the neck is graded by its **Garden type**. In types I and II the bone is not displaced, or its ends are pressed into each other (impacted). In types III and IV it is displaced.
 
-**The break, the operation, the film afterwards**
+**The break, the operation, the X-ray afterwards**
 
-| Where it broke | What is done | The film afterwards |
+| Where it broke | What is done | The X-ray afterwards |
 |---|---|---|
 | **Femoral neck, not displaced** | Garden I or II, also when impacted: several screws or a sliding hip screw.<br>At the base of the neck, or for a vertical line: the sliding hip screw. | Several screws, or one large screw with a side plate |
 | **Femoral neck, displaced** | Garden III or IV, over age 60: usually **replacement**, with a cemented stem<span class="study-source-link"> (AAOS, 2021)</span>.<br>At 60 or younger: usually fixation. | A metal head and stem |
@@ -43,7 +43,7 @@ A break of the neck is graded by its **Garden type**. In types I and II the bone
 | **Between the trochanters, unstable** | **Nail**, also for a reverse oblique line. In some trials patients walked better than with a sliding hip screw. | A nail in the shaft, with a screw into the head |
 | **Below the lesser trochanter** | **Nail**. Nonunion and repeat operations are fewer than with plates and screws. Deaths and function at 1 year are similar. | The same nail and screw |
 
-### Reading the film
+### Reading the X-ray
 
 After the operation, a displaced neck (inside the capsule) usually shows a metal head and stem.
 
@@ -314,7 +314,7 @@ Consider writing the distance he walks beside the score, because the FIM does no
 
 ## So that it does not break again
 
-### The bone drug
+### The osteoporosis drug
 
 After a hip fracture consider an osteoporosis drug in women and men alike.
 

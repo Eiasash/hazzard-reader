@@ -198,7 +198,7 @@ The history and examination decide the tests. Possible causes are:
 
 Mortality over 10 years was one and a half times to almost twice as high in patients who said yes to “Do you feel tired most of the time?”
 
-**Fatigue is a symptom, whereas fatigability links tiredness to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice. The Brief Fatigue Inventory scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
+**Fatigue is a symptom, whereas fatigability links fatigue to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice. The Brief Fatigue Inventory scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
 
 The Brief Fatigue Inventory has nine questions.
 

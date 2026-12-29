@@ -243,7 +243,7 @@ When one of these three fails, **pirtobrutinib** may still work, because it bind
 
 ### Which test
 
-Rouleaux are red cells stacked like coins on a blood film and suggest excess serum proteins.
+Rouleaux are red cells stacked like coins on a blood smear and suggest excess serum proteins.
 
 A serum protein electrophoresis without a **monoclonal protein (M-protein)** does not rule out myeloma. About 20% of patients make light chains only, so order **serum free light chains (FLC)**, kappa and lambda.
 
@@ -541,7 +541,7 @@ With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid a
 
 **Three threes or one seven:** 3 node sites of at least 3 cm each, or one of at least 7 cm, call for treatment. So does any one of these:
 
-- a symptomatic large spleen
+- symptomatic splenomegaly
 - pleural effusion or ascites
 - B symptoms or low blood counts
 - high LDH or a performance status of at least 1

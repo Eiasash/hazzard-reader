@@ -335,7 +335,7 @@ Function decides the strategy, never age alone.
 
 In endocarditis from age 65, fever occurs in **55% and leukocytosis in 25%**, against 80% and 60% in younger adults. Streptococci and staphylococci lead native-valve disease, though enterococci and gram-negative rods rise with age.
 
-Calcified valves and prosthetic shadows limit the echo through the chest. **If doubt remains, next comes the echo through the esophagus**, which increases the yield by 45%. With a prosthetic valve or a cardiac device, do it whenever endocarditis is suspected<span class="study-source-link"> (ESC, 2023)</span>. PET-CT can help with a prosthetic valve when blood cultures are positive and neither echo decides.
+Calcified valves and prosthetic shadows limit the transthoracic echo. **If doubt remains, next comes the transesophageal echo**, which increases the yield by 45%. With a prosthetic valve or a cardiac device, do it whenever endocarditis is suspected<span class="study-source-link"> (ESC, 2023)</span>. PET-CT can help with a prosthetic valve when blood cultures are positive and neither echo decides.
 
 **First antibiotics in endocarditis**
 
@@ -469,7 +469,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 | Albumin that weakens vaccines | Exam: below 3 g/dL.<br>The book: 3.0 to 3.5 g/dL already weakens the response. | <span class="study-source-link"><a href="?chapter=104#p1668">p. 1668</a></span> · <span class="exam-chip">2021</span> |
 | Sepsis: when to start antibiotics | Septic shock or probable sepsis: ideally within 1 hour.<br>Possible sepsis without shock: within 3 hours if concern persists. | <span class="study-source-link">Surviving Sepsis Campaign, 2026</span> |
 | First dose in a serious infection | Do not "start low, go slow". Give the full first dose promptly, then adjust the later doses. | <span class="study-source-link"><a href="?chapter=104#p1667">p. 1667</a></span> |
-| Endocarditis from age 65 | Fever in 55% and leukocytosis in 25%, against 80% and 60% in younger adults.<br>An echo through the esophagus finds 45% more than one through the chest. | <span class="study-source-link"><a href="?chapter=104#p1671">p. 1671</a></span> |
+| Endocarditis from age 65 | Fever in 55% and leukocytosis in 25%, against 80% and 60% in younger adults.<br>A transesophageal echo finds 45% more than a transthoracic one. | <span class="study-source-link"><a href="?chapter=104#p1671">p. 1671</a></span> |
 | Infected joint: the implant | Symptoms under 3 weeks, or within 30 days of surgery: debride, keep if stable.<br>Later: exchange in one or two steps.<br>No cure, or under 5 years to live: long-term antibiotics if stable.<br>If the patient will not walk again, the book does not ask for a stable implant. | <span class="study-source-link"><a href="?chapter=104#p1674">p. 1674</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1676</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · <a href="?chapter=105#p1693">Hazzard pp. 1693–1694</a></p>
