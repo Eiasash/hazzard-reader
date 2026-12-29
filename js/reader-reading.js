@@ -56,7 +56,8 @@ document.addEventListener('mousedown',event=>{
 function readingToggle(chapter){
    const label=document.createElement('label'),checkbox=document.createElement('input');
    label.className='reading-toggle';checkbox.type='checkbox';checkbox.dataset.readToggle=chapter;checkbox.checked=manualRead(chapter);
-   label.append(checkbox,'Mark as read');
+   for(const words of ['Mark as read','Read']){const span=document.createElement('span');span.textContent=words;label.append(span);}
+   label.prepend(checkbox);
    checkbox.onchange=()=>{
     const data=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
     const old=data.chapters[chapter]||{ratio:0,read:false};
@@ -71,6 +72,9 @@ function readingToggle(chapter){
       if(!writeJSON(READING_KEY,{...latest,chapters:{...latest.chapters,[chapter]:previous}}))throw Error(HazzardHealth.trouble.readingSave);
       refreshReadState(chapter);
     },next.read?'Marked as read':'Marked as unread');
+    // Undo stands above this row, never on Next chapter.
+    const undo=$('#markUndoToast'),over=undo.getBoundingClientRect().bottom+8-label.getBoundingClientRect().top;
+    if(over>0)undo.style.translate='0 '+-over+'px';
   };
    return label;
 }
@@ -1471,7 +1475,7 @@ function goToPlace(p,exact=false){
   for(let fold=parent?.closest('details');fold;fold=fold.parentElement?.closest('details'))setReadingFold(fold,true);
   if(exact&&Number.isFinite(p.readerY)&&p.readerY>=0){
     readerScroll.scrollTop=p.readerY;
-    window.HazzardDebug?.expectScroll(readerScroll,p.readerY,'saved place');
+    window.HazzardDebug?.expectScroll(readerScroll,p.readerY,'saved place',p.at);
     host.landedScrollTop=readerScroll.scrollTop;
     const here=anchorUnit();
     // On the original layout use the exact saved pixels if the same
@@ -1552,7 +1556,7 @@ async function landAtSource(url,state,back,snap,reload){
     else restoreStudyChecks(host.copy);
     if(savedReaderY>0&&typeof snap?.topBarHidden==='boolean')setHeaderHidden(snap.topBarHidden);
      if(host.readingPage&&snap?.width!==readerScroll.clientWidth&&restoreReadingReturn(snap?.readingAnchor||state?.hazzardReadingAnchor))return;
-     scrollReadingTo(savedReaderY);window.HazzardDebug?.expectScroll(readerScroll,savedReaderY,'back');markReadingLanding();return;
+     scrollReadingTo(savedReaderY);window.HazzardDebug?.expectScroll(readerScroll,savedReaderY,'back',snap?.capturedAt);markReadingLanding();return;
   }
   host.copy.querySelectorAll('[data-exam-destination]').forEach(n=>delete n.dataset.examDestination);
   if(done&&host.cid!=='drugs'){scrollReadingTo(0);host.landedScrollTop=0;}

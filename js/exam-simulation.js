@@ -321,7 +321,7 @@ window.HazzardSimulation = (() => {
         return (score?.blank?'<div class="sim-blank-row">'+row+removeButton(score.id,score)+'</div>':row)+
           (score&&!active&&!score.stored?'<div data-score-for="'+sitting+'" hidden><p>'+esc(date(score.at))+'</p><button type="button" data-exam-sitting="'+sitting+'" '+(session&&session.status!=='submitted'?'disabled':'')+'>Sit again</button></div>':'');
       }).join('');
-      const open=session&&session.status!=='submitted'?'<p class="meta sim-one-open">'+esc(label(session.sitting))+' is open. Finish it, or discard it under Pause, before you start another paper.</p>':'';
+      const open=session&&session.status!=='submitted'?'<button type="button" class="sim-one-open" data-sim="resume">'+esc(label(session.sitting))+' is open. Finish it, or discard it under Pause, before you start another paper.</button>':'';
       return open+'<section aria-label="Exam sittings">'+rows+'</section>'+historyHTML(v,olderBlanks,true);
     }
     function appealHTML(s){const byId=new Map(all.map(q=>[q.id,q]));return appealIds(s.sitting).map(id=>{const q=byId.get(id),note=appealNote(q,s.sitting);return note?'<p>Q'+q.examNumber+' · '+esc(note)+'</p>':'';}).join('');}
@@ -379,7 +379,7 @@ window.HazzardSimulation = (() => {
       return scoreHTML(r,s,(s===archive?'<p class="meta">'+esc(date(r.at))+'</p>':'')+detail+'<p class="meta">Time taken: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (appealHTML(s)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':''),
         [{label:(blankSubmission(s)?'Review questions':'Review answers')+' ('+s.ids.length+')',attrs:'data-sim="review"'},
-          practice.length?{label:'Practise what you missed ('+practice.length+')',attrs:'data-sim="practice-missed"'}:null,
+          practice.length?{label:'Practice what you missed ('+practice.length+')',attrs:'data-sim="practice-missed"'}:null,
           {label:'Sit again',attrs:'data-exam-sitting="'+r.sitting+'"'}])+chapterResults(s)+appealHTML(s)+historyHTML(v);
     }
     let listBehind=null;

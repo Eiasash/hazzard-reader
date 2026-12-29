@@ -88,7 +88,7 @@ function smoothPageMarkers(copy){
  const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
  // Clinical measurements, addresses and abbreviations must remain LTR
  // even when an abbreviation link or inline code splits the authored run.
- const clinicalRun=/(?:https?:\/\/[^\s<>()]+|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
+ const clinicalRun=/(?:https?:\/\/[^\s<>()]+|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
  function isolateClinicalRuns(root){
    const leaves=[root,...root.querySelectorAll('p,li,td,th,h1,h2,h3,h4,h5,h6')].filter(b=>
      !b.querySelector('p,li,td,th,h1,h2,h3,h4,h5,h6')&&(b.closest?.('[dir=rtl]')||textDir(b.textContent)==='rtl'));
@@ -581,6 +581,8 @@ function formatHebrewReferences(block,sourceLine=false){
   for(const node of secNodes){
     const frag=document.createDocumentFragment();let last=0;
     for(const m of node.data.matchAll(secPattern)){
+      // A plain decimal stays in the line with its own signs (13.3%, ≥6.5%), as a whole number does.
+      if(/^\d[\d,]*\.\d+(?:-\d[\d,]*\.\d+)?$/.test(m[0]))continue;
       const bdi=document.createElement('bdi');bdi.dir=m[0].startsWith('§')&&/[א-ת]/u.test(m[0])?'rtl':'ltr';bdi.textContent=m[0];
       frag.append(node.data.slice(last,m.index),bdi);last=m.index+m[0].length;
     }
@@ -742,7 +744,7 @@ function headingLabel(text,chapter){
     const lead=printNote[1];return headingLabel(lead,chapter)+text.slice(lead.length);
   }
   if(/[A-Z]{2}/.test(text)&&!/[a-z]/.test(text)){
-    const acronyms=new Set('AD ADL ADLs AIDS AKI ALS AMD ARDS BPH CAD CAM CGA CHF CKD CNS COPD CPR CRC CT DLB DNA DSM ECG ECT ED EHR FDA GFR GI HAART HIV HPV ICU IL IMA IOM LDL LTC MCI MRI MRSA NSAID NSAIDs OSA PAD PCR PD PDD PET PHQ PTSD RA RNA SNF SSRI TIA TNF TSH US USA UTI VEGF WHO PLISSIT LUTS CHD NGS FLIPI MIPI PIT IPS'.toUpperCase().split(' '));
+    const acronyms=new Set('AD ADL ADLs AIDS AKI ALS AMD ARDS BPH CAD CAM CGA CHF CKD CNS COPD CPR CRC CT DLB DNA DSM ECG ECT ED EHR FDA GFR GI HAART HIV HPV ICU IL IMA IOM LDL LTC MCI MRI MRSA NSAID NSAIDs OSA PAD PCR PD PDD PET PHQ PTSD RA RNA SNF SSRI TIA TNF TSH US USA UTI VEGF WHO PLISSIT LUTS CHD NGS FLIPI MIPI PIT IPS NMDA'.toUpperCase().split(' '));
     return text.replace(/[A-Z]+/g,(word,offset)=>{
       if(word==='WHO'&&/\b(?:ARE|HAVE|WERE|NEED|REQUIRE)\b/.test(text.slice(offset+word.length).trimStart().split(' ').slice(0,1).join(' ')))return 'who';
       if(['ALZHEIMER','HODGKIN','BAYES'].includes(word))return word[0]+word.slice(1).toLowerCase();

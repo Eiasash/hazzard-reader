@@ -283,7 +283,7 @@
     const index={chapters,topics:{},openMisses:null};
 
     try{
-      const [{stats,examShares}]=await Promise.all([HazzardStudyHome.libraryStats(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
+      const [{stats,examShares}]=await Promise.all([HazzardStudyHome.libraryStats(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js'),full||HazzardLoadScript('js/mistake-cards.js')]);
       for(const [key,name] of entries(stats.topics))index.topics[key]=HazzardMCQ.topicName(name);
       const m=HazzardStats.model(stats);
       if(m.ready&&m.s.log.ok){
@@ -297,7 +297,7 @@
         index.weak=(await HazzardStats.weakSpots(scope)).rows.map(row=>{
           const tries=row.list.filter(q=>index.firsts.has(q.id)),times=row.list.map(q=>index.seen.get(q.id)||0);
           const last=Math.max(0,...times,index.read.get(String(row.chapter||''))?.at(-1)||0);
-          return {topic:row.name,mistakes:row.misses.length,share:tenth(row.share),newRight:tries.filter(q=>index.firsts.get(q.id)).length,
+          return {...(full?{}:{href:HazzardMistakeCards.topicPractice(row)}),topic:row.name,mistakes:row.misses.length,share:tenth(row.share),newRight:tries.filter(q=>index.firsts.get(q.id)).length,
             newTries:tries.length,last:last?HazzardReview.day(last):null};
         });
         const weights=examShares||{},papers=m.questions.filter(q=>q.kind==='past'&&q.t.endsWith('-Subspec')).length;
@@ -349,7 +349,8 @@
       }
       for(const mark of row.marks||[]){
         if(!mark.ch)continue;
-        const change=(mark.add||0)-(mark.remove||0);
+        // The marks he made. One that he took away again was made all the same.
+        const change=mark.add||0;
         chapter(mark.ch).marks+=change;
         if(mark.h)section(mark.ch+'/'+mark.tab,mark.h).marks+=change;
       }
@@ -598,14 +599,14 @@
     report.usage={schema:1,unavailable:'Usage summary too large',omitted:usage.omitted};
     return JSON.stringify(report);
   }
-  function showWeek(table,usage){
+  function showWeek([weak,table,chapterTable],usage){
     const week=usage?.summary?.['7d'];
     const duration=n=>n<60?Math.max(1,Math.round(n))+' sec':Math.round(n/60)+' min';
     let body=document.createElement('tbody');
     const show=host=>{host.hidden=!body.rows.length;host.tBodies[0]?.remove();host.append(body);body=document.createElement('tbody');};
     function row(label,...items){
       const tr=body.insertRow(),th=document.createElement('th');
-      th.scope='row';th.dir='auto';th.textContent=label;tr.append(th);
+      th.scope='row';th.dir='auto';th.append(label);tr.append(th);
       for(const item of items){
         const td=tr.insertCell();
         if(items.length===1)td.colSpan=3;
@@ -619,22 +620,21 @@
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
     const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
     for(const item of usage?.weak?.slice(0,3)||[]){
-      row(item.topic,[item.mistakes+(item.mistakes===1?' mistake':' mistakes'),item.share+'% of the exam',
+      const link=document.createElement('a');link.href=item.href;link.textContent=item.topic;
+      row(link,[item.mistakes+(item.mistakes===1?' mistake':' mistakes'),item.share+'% of the exam',
         ...(item.newTries?['New: '+item.newRight+' of '+item.newTries+' right']:[]),
         ...(item.last?['Last studied '+item.last.split('-').reverse().join('.')]:[])]);
     }
-    show(table.previousElementSibling);
+    show(weak);
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
     row('Wrong twice or more, still open (all time)',result?.repeatedOpen??'Unknown');
     if(!week||!week.sittings)row('Study time',usage?.days?'No study time recorded on this device yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
-      // One total and its parts. The way between them, lists and menus, stands by itself.
       const m=usage.lastSeven.minutes;
-      row('Study time',duration((m.reading+m.questions)*60)+' in '+days+(days===1?' day':' days'));
-      if(m.reading&&m.questions)row('Of it',[m.reading+' min reading',m.questions+' min on questions']);
-      if(m.around)row('Lists, menus, search',m.around+' min');
+      row('Study time',[duration((m.reading+m.questions)*60)+' in '+days+(days===1?' day':' days'),
+        ...(m.reading&&m.questions?['Reading '+duration(m.reading*60)+', questions '+duration(m.questions*60)]:[])]);
       const count=week.sittings,typical=week.medianSittingSec;
       row('Study pattern',count+(count===1?' sitting':' sittings')+
         (typical==null?'':(count===1?' of ':', usually ')+duration(typical)));
@@ -646,7 +646,6 @@
       const searches=usage.lastSeven.searches?.length;
       if(searches)row('Searches that led nowhere',usage.lastSeven.searchesToCheck+' of '+searches);
     }
-    if(usage?.recordedSince)row('Recording began',usage.recordedSince.split('-').reverse().join('.'));
     const gone=usage?.logLost?.at(-1);
     if(gone)row('Earlier log lost',['This device removed the log up to '+gone.d.split('-').reverse().join('.')+': '+gone.days+(gone.days===1?' day, ':' days, ')+gone.steps+' steps.','A file you saved before then still holds it.']);
     if(result?.firstByHour){
@@ -656,18 +655,18 @@
         part.right+=x.right;part.tries+=x.right+x.wrong;
       }
       const used=parts.filter(p=>p.tries);
-      if(used.length)row('First tries by time of day',used.map(p=>p.name+' · '+p.right+' of '+p.tries+' right'));
+      if(used.length)row('First tries right, by time of day',used.map(p=>p.name+' · '+p.right+' of '+p.tries+(p.tries>=HazzardStats.MIN_FIRST_TRY?' · '+Math.round(100*p.right/p.tries)+'%':'')));
     }
-    if(result?.justRead)row('Past questions just read',result.justRead+(result.justRead===1?' first try':' first tries')+', not counted above');
+    show(table);
     if(studied.length){
       const header=body.insertRow();
       for(const title of ['Chapter','Min','Questions','Marks']){
         const th=document.createElement('th');
         th.scope='col';th.textContent=title;header.append(th);
       }
-      for(const [name,time,answers,marks] of studied.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
+      for(const [name,time,answers,marks] of studied.slice(0,3))row(name,time>0&&time<30?'<1':Math.round(time/60),answers,marks);
     }
-    show(table);
+    show(chapterTable);
   }
   HazzardDebug.exportReport=async()=>{
     const [report,usage]=await Promise.all([capture(),usageReport()]);
@@ -677,15 +676,16 @@
   function start(){
     const section=document.getElementById('readerDebug');if(!section)return;
     section.insertAdjacentHTML('beforeend',`
-      <div class="debug-actions"><button type="button" data-debug="clear">Clear log</button></div>
       <dialog id="clearDebugLog" aria-labelledby="clearDebugQuestion"><p id="clearDebugQuestion">What do you want to clear? Your notebook is kept.</p>
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
       <table hidden><caption>Weak topics, most asked first</caption></table>
       <table><caption>Last 7 days</caption></table>
+      <table hidden><caption>Chapters you studied most, last 7 days</caption></table>
       <p>Backup → Save file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order.</p>
-      <p role="status"></p>`);
-    const table=section.querySelector('table:last-of-type'),dialog=section.querySelector('dialog');
+      <p role="status"></p>
+      <div class="debug-actions"><button type="button" data-debug="clear">Clear log</button></div>`);
+    const tables=section.querySelectorAll('table'),dialog=section.querySelector('dialog');
     const status=section.querySelector('[role=status]');
     const summary=document.createElement('p');summary.className='meta';
     status.before(summary);
@@ -699,7 +699,7 @@
     HazzardDebug.show=async()=>{
       await H.release(window.HazzardRelease?.version);
       const [records,usage]=await Promise.all([safely(current),safely(()=>usageReport(false))]);
-      showWeek(table,usage);describe(records);
+      showWeek(tables,usage);describe(records);
     };
     let busy=false;
     section.addEventListener('click',async event=>{
@@ -714,7 +714,7 @@
             if(action==='all'&&await HazzardDebug.clearUsage()===false)throw Error();
             status.textContent=action==='all'?'Errors and usage cleared.':'Errors cleared.';
           }catch{status.textContent='The log could not be fully cleared. Try again.'}
-          describe(await safely(current));showWeek(table,await safely(()=>usageReport(false)));return;
+          describe(await safely(current));showWeek(tables,await safely(()=>usageReport(false)));return;
         }
       }catch{status.textContent=HazzardHealth.trouble.diagnostics}finally{busy=false}
     });

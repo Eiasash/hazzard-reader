@@ -1097,7 +1097,6 @@ body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){paddi
 #mcqViewport .sim-all-chapters>summary {display:flex;align-items:center;min-height:44px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){#statsViewport .stats-arc{animation:none}}
 
-.mcq-terminal-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline;unicode-bidi:isolate;overflow-wrap:anywhere}
 
 body #reader #copy[data-chapter-id=laws] details[data-reading-extra]>summary{direction:rtl;text-align:right}
 
@@ -1170,7 +1169,8 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 
 #library .search-table-row-name {display:block;font-weight:600;margin-block-end:4px}
 
-#library #harrisonGroupLabel {padding:11px 8px 6px;color:var(--title);font:700 var(--page-size)/1.35 var(--ui);border-block-end:1px solid var(--line)}
+#library .library-group-label[hidden] {display:none}
+#library .library-group-label {padding:11px 8px 6px;color:var(--title);font:700 var(--page-size)/1.35 var(--ui);border-block-end:1px solid var(--line)}
 #library [data-chapter-row^="H"] .chapter-row-context>span {font-size:11px}
 /* css/home-dashboard.css */
 /* Home and Progress share the same progress card. */
@@ -1496,6 +1496,10 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
 #mcqViewport .sitting-row {
   box-sizing:border-box;min-height:44px;gap:8px;margin-block:0 6px;padding:6px 10px;
   border:1px solid var(--rule);border-radius:8px;
+}
+#mcqViewport .sim-page .sim-one-open {
+  display:block;inline-size:100%;min-block-size:44px;margin:0 0 6px;padding:6px 0;text-align:start;
+  color:var(--accent);background:none;border:0;font:500 var(--type-label)/1.4 var(--ui);
 }
 #mcqViewport .sitting-row strong {font:600 var(--type-control)/1.35 var(--ui)}
 .sitting-row small {font:500 var(--type-small)/1.35 var(--ui);white-space:nowrap}
@@ -1912,6 +1916,7 @@ body #panel :is(#cramBody) .reading-section-footer>details.reading-sources {bord
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
 }
+body #reader #copy details.reading-extra.reading-guide>summary h2 {color:inherit}
 .memory-hook .memory-aid-label {display:block;color:var(--muted);font:400 max(13px,var(--type-small))/1.5 var(--reading)}
 .memory-hook .memory-aid-label[hidden] {display:none}
 .memory-hook-body {padding-block:.4em}
@@ -2045,7 +2050,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   font:700 13px/18px var(--ui);text-decoration:none;
 }
 #reader .reading-finished .reading-toggle {position:relative;background:var(--pale)}
-#reader .reading-finished .reading-toggle::after {content:'✓';order:-1}
+#reader .reading-finished .reading-toggle:has(input:checked)::after {content:'✓';order:-1}
+#reader .reading-toggle:has(input:checked)>span:nth-of-type(1),#reader .reading-toggle:not(:has(input:checked))>span:nth-of-type(2) {display:none}
 #reader .reading-finished .reading-toggle:has(input:checked) {background:var(--next)}
 #reader .reading-finished .reading-toggle input {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 #reader .reading-finished .reading-toggle:has(input:focus-visible) {outline:2px solid var(--blue)}
@@ -2305,6 +2311,8 @@ body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 
 body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-key-number-grid] tbody tr>[data-column]::before {content:none!important}
+/* "Value" says nothing above the only value of a card (Harrison, Key numbers). */
+:is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child))::before {content:none!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}

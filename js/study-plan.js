@@ -204,6 +204,7 @@ window.HazzardPlan = (() => {
     // A typed date is not saved yet: Save stands in the place of Clear until it is.
     input.addEventListener('input',()=>{
       input.dataset.draft='1';
+      if(input.hasAttribute('aria-invalid')){input.removeAttribute('aria-invalid');note.removeAttribute('role');note.textContent='';}
       document.getElementById('examDateSave').hidden=false;document.getElementById('examDateClear').hidden=true;
     });
     input.addEventListener('change',()=>{

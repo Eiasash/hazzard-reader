@@ -2,6 +2,21 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1120",
+      "date": "2026-12-29",
+      "changes": [
+        "Revision pages: the Memory hooks now follow the Key numbers, and the long tables come last, under Tables. In Dementia the hooks used to stand nine screens down.",
+        "Tables on Revision pages show their column names again in Small text, for example the first and largest antidepressant doses in Behavioral Symptoms of Dementia.",
+        "Hebrew questions that end in an English word have the question mark at the end of the line, as printed. In Hebrew lines a percentage reads 13.3% and no longer %13.3.",
+        "Back from a mistake on the result page returns to your list of mistakes, at the same line.",
+        "The Notebook opens at the top after a new highlight or note. Saved text from an earlier version stands together at the end of its chapter, closed until you touch it.",
+        "A swipe that starts on Back to question, on the highlight menu or on the numbering strip moves the page.",
+        "Remove from reviews says so where you touched it, with Undo beside it. A chapter you have marked as read now says Read.",
+        "Chapters: on the subspecialty track the ten Harrison chapters of the syllabus come first.",
+        "Diagnostics: touch a weak topic to open its mistakes."
+      ]
+    },
+    {
       "version": "v1119",
       "date": "2026-12-28",
       "changes": [

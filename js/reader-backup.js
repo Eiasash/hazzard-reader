@@ -184,7 +184,7 @@ function backupDate(at){
      if(kind!=='sent'){
        const records=[];
        if(restoredBackupFile)records.push('Backup restored from file dated '+backupDate(restoredBackupFile).label);
-       if(exportedBackupFile)records.push('Backup download started '+backupDate(exportedBackupFile).label+' - check your Downloads');
+       if(exportedBackupFile)records.push('Backup download started '+backupDate(exportedBackupFile).label+'. Check Downloads.');
        if(!records.length)records.push(kind?'Backup file dated '+backupDate(at).label:'No backup yet');
        node.textContent=records.join(' · ');return;
      }
@@ -323,7 +323,10 @@ async function notebookFile(notebook){
      }else{
        downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
        let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' '+HazzardHealth.trouble.backupDate;}
-       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Check Downloads.'+notice+kept+dateNote);
+       refreshBackupStatus();refreshSentStatus();
+       // The line above the buttons says it. From Home, where that line is not on the screen, the notice does.
+       const said=$('#backupSentStatus').getClientRects().length>0,more=(notice+kept+dateNote).trim();
+       notebookStatus([said?'':'Backup download requested. Check Downloads.',more].filter(Boolean).join(' '));
      }
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.backup))}
   finally{exportBusy=false;for(const button of buttons)button.disabled=false}
@@ -396,7 +399,7 @@ function readBackup(text){
 }
 async function restoreFile(event){
   const file=event.target.files?.[0];if(!file)return;
-  const restoreButton=$('#restoreNotebook');setButtonUnavailable(restoreButton,'Restoring the selected file…');
+  const restoreButton=$('#restoreNotebook');restoreButton.disabled=true;
   notebookStatus('Restoring the selected file…');
   try{
     const backup=readBackup(await file.text());

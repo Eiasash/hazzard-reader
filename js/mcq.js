@@ -565,25 +565,30 @@ window.HazzardMCQ = (() => {
       document.querySelectorAll('.mcq-revision-status').forEach(node=>node.remove());
     });
   }
-  // A review question offers Remove from reviews (HazzardReview.remove); Undo is the notice above.
-  let reviewCatalog=null;
+  // A review question offers Remove from reviews (HazzardReview.remove). The answer and Undo take the button's place until he leaves the question.
+  let reviewCatalog=null,reviewLeft=null;
   function reviewRemoveLine(q,all){
+    const id=currentId(q.id);
+    if(reviewLeft?.id!==id)reviewLeft=null;
     try{
+      if(reviewLeft)return '<p class="meta mcq-review-remove" role="status"><span>'+escape(reviewLeft.message)+'</span>'+(reviewLeft.undo?' <button type="button" data-revision="review-undo" data-revision-ids="'+id+'">Undo</button>':'')+'</p>';
       if(!HazzardReview.inReviews(q.id,all))return '';
       reviewCatalog=all;
-      return '<p class="meta mcq-review-remove"><button type="button" data-revision="review" data-revision-ids="'+currentId(q.id)+'">Remove from reviews</button></p>';
+      return '<p class="meta mcq-review-remove"><button type="button" data-revision="review" data-revision-ids="'+id+'">Remove from reviews</button></p>';
     }catch{return '';}
   }
   function revisionStatus(){return (revisionNotice?'<p class="meta mcq-revision-status" role="status">'+escape(revisionNotice)+(revisionUndo?' <button data-revision="undo">Undo</button>':'')+'</p>':'');}
   function changeRevision(button){
     const kind=button.dataset.revision;
-    if(kind==='undo'&&revisionUndo?.review){
-      if(!HazzardReview.restore(revisionUndo.review))throw Error(HazzardHealth.trouble.changedReviews);
-      revisionUndo=null;revisionMessage('Change undone.');
+    if(kind==='review-undo'){
+      if(!HazzardReview.restore(reviewLeft?.undo))throw Error(HazzardHealth.trouble.changedReviews);
+      window.HazzardDebug?.step?.('review kept',reviewLeft.id);
+      reviewLeft=null;
     }else if(kind==='review'){
       // Remove from reviews: the question leaves the reviews; its answers and marks stay.
-      const undo=HazzardReview.remove(button.dataset.revisionIds.split(','),reviewCatalog);
-      revisionUndo=undo&&{review:undo};revisionMessage(undo?'Removed from reviews.':'Not in your reviews.');
+      const id=button.dataset.revisionIds,undo=HazzardReview.remove([id],reviewCatalog);
+      reviewLeft={id,undo,message:undo?'Removed from reviews.':'Not in your reviews.'};
+      if(undo)window.HazzardDebug?.step?.('review removed',id);
     }else if(kind==='undo'){
       if(!revisionUndo)return;
       const value=readSaved(),{kind,previous,at}=revisionUndo;
@@ -599,10 +604,14 @@ window.HazzardMCQ = (() => {
     const button=event.target.closest('[data-revision]');if(!button||button.disabled)return;
     try{
       await HazzardStorage.withWriteLock(()=>changeRevision(button));
-    }catch(error){revisionUndo=null;revisionMessage(HazzardHealth.plain(error,HazzardHealth.trouble.saveQuestion));}
+    }catch(error){
+      const message=HazzardHealth.plain(error,HazzardHealth.trouble.saveQuestion);
+      if(button.dataset.revision.startsWith('review'))reviewLeft={id:button.dataset.revisionIds,message};
+      else{revisionUndo=null;revisionMessage(message);}
+    }
     const host=button.closest('.mcq-page')?.parentElement,kind=button.dataset.revision;
     dispatchEvent(new Event('hazzard-saved-change'));
-    host?.querySelector('[data-revision="'+kind+'"]')?.focus({preventScroll:true});
+    host?.querySelector(kind.startsWith('review')?'.mcq-review-remove button':'[data-revision="'+kind+'"]')?.focus({preventScroll:true});
   });
 
   const LOG_KEY='hazzard-mcq-log-v1',BAD_KEY='hazzard-mcq-bad-v1';
@@ -1888,7 +1897,7 @@ window.HazzardMCQ = (() => {
       const open=editing===q.id,id='question-note-'+q.id;
       return '<button type="button" data-question-note-toggle="'+q.id+'" aria-expanded="'+open+'" aria-controls="'+id+'" lang="'+lang+'"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg>'+label+'</button>'+
          '<div class="question-note'+(open?' note-sheet-open':'')+'" id="'+id+'" data-error-log="'+q.id+'" dir="'+dir+'" lang="'+lang+'"'+(!open&&!value?' hidden':'')+'>'+
-        '<p data-note-preview'+(open||!value?' hidden':'')+'><small>' +'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
+        '<p dir="'+questionScript({q:value}).dir+'" data-note-preview'+(open||!value?' hidden':'')+'><small>' +'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
          '<div data-note-editor role="group" aria-label="'+'Question note'+'"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>'+'Question note'+'</strong><small class="mcq-error-saved" role="status">'+(draft?HazzardHealth.trouble.noteFailure:'')+'</small><button type="button" data-note-done aria-label="'+'Close'+'">×</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
     }
     function flush(){
@@ -1901,6 +1910,7 @@ window.HazzardMCQ = (() => {
         if(input.value.trim()&&!box.querySelector('[data-note-text]')?.hasChildNodes())window.HazzardDebug?.study?.mark('note');
         clearFailedErrorNote(id);dirty=null;
         box.querySelector('[data-note-text]').textContent=input.value;
+        box.querySelector('[data-note-preview]').dir=questionScript({q:input.value}).dir;
         status.setAttribute('role','status');status.textContent='Saved';return true;
       }catch(error){
         const retained=failedNotes.get(id)||HazzardPlan.errorFor(id);

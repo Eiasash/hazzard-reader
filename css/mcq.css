@@ -97,6 +97,9 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 .mcq-short-bracket,.mcq-bracket-edge{white-space:nowrap}
 :is(.mcq-stem,.mcq-option) .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
+/* A bracket that ends the line stays with the closing mark after it. */
+:is(.mcq-stem,.mcq-option) .mcq-latin-run>.mcq-short-bracket:last-child{display:inline}
+.mcq-stem .mcq-latin-run>.mcq-short-bracket:last-child{white-space:nowrap}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */
 .mcq-explanation table{max-inline-size:100%}
@@ -402,7 +405,8 @@ body #mcqViewport .mcq-lab-table:has(th[scope=rowgroup]) :is(th,td){overflow-wra
 #mcqViewport .mcq-explanation-title .ic {margin-inline-end:6px}
 #mcqViewport .mcq-explanation:has(.mistake-trap) .answer-sources {margin-block-start:16px}
 #mcqViewport .mcq-explanation .explanation-flag {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-#mcqViewport .mcq-explanation .explanation-flag .mcq-review-remove {margin:0}
+#mcqViewport .mcq-explanation .explanation-flag .mcq-review-remove {display:flex;flex:1 1 8em;align-items:center;gap:6px;min-inline-size:0;margin:0;font:400 var(--chrome)/1.35 var(--ui)}
+#mcqViewport .mcq-explanation .explanation-flag .mcq-review-remove button {flex:none;white-space:nowrap}
 #mcqViewport .mcq-explanation .explanation-flag :is(button,.mcq-review-remove button) {font:500 var(--chrome)/1.4 var(--ui);color:var(--accent);text-decoration:none}
 
 #mcqViewport .sim-exam-header+.mcq-question,#mcqViewport .sim-page .mcq-question {padding-block-start:13px}

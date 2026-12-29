@@ -330,7 +330,7 @@ function offerMarkUndo(action,message,kind){
     return;
   }
   undoToast.dataset.undoFor=['card','entry','flag'].includes(kind)?kind:'mark';
-  undoAction=action;undoStays=false;undoToast.hidden=false;placeUndo();
+  undoAction=action;undoStays=false;undoToast.hidden=false;undoToast.style.translate='';placeUndo();
   undoToast.querySelector('[role=status]').textContent=message;
   if(chapterHeader.contains(undoToast))setHeaderHidden(false);
   HazzardTransient.arm('#markUndoToast',expireMarkUndo,chapterHeader.contains(undoToast)?7000:3000);
@@ -353,6 +353,35 @@ document.addEventListener('keydown',e=>{
 });
 const bottomSlot=$('#bottomSlot');
 bottomSlot.append(appTabs);document.body.append(bottomSlot,markBar);
+// The bars docked over or under the page lie outside its scrolling box: a finger that starts on one moves the page from here.
+// Sections keeps its own swipe up, and a field or a menu that scrolls by itself keeps its own.
+document.addEventListener('touchstart',event=>{
+  const bar=event.target.closest?.('#markBar,#numberHint,#readerActions,#bottomSlot'),touch=event.touches[0];
+  if(!bar||event.touches.length!==1||event.target.closest('#edgeSections,textarea,input,select'))return;
+  for(let el=event.target;el!==bar.parentElement;el=el.parentElement)if(el.scrollHeight>el.clientHeight+2&&/auto|scroll/.test(getComputedStyle(el).overflowY))return;
+  const page=currentPrimaryScroller(),end=new AbortController(),options={signal:end.signal,passive:true};
+  let y=touch.clientY,at=event.timeStamp,speed=0,moving=false;
+  bar.addEventListener('touchmove',move=>{
+    const next=move.touches[0].clientY,step=y-next;
+    if(!moving&&Math.abs(next-touch.clientY)<8)return;
+    if(moving){page.scrollTop+=step;speed=.6*step/Math.max(1,move.timeStamp-at)+.4*speed;}
+    moving=true;y=next;at=move.timeStamp;
+  },options);
+  for(const type of ['touchend','touchcancel'])bar.addEventListener(type,done=>{
+    end.abort();if(!moving)return;
+    const stop=new AbortController();
+    // The finger moved the page: its end is no tap on the button under it.
+    addEventListener('click',click=>{click.preventDefault();click.stopImmediatePropagation();},{capture:true,signal:stop.signal});
+    setTimeout(()=>stop.abort(),80);
+    if(done.timeStamp-at>60)return;
+    let last=performance.now(),halt=false;
+    addEventListener('touchstart',()=>{halt=true;},{once:true,capture:true,passive:true});
+    requestAnimationFrame(function glide(now){
+      if(halt||Math.abs(speed)<.03||!page.isConnected)return;
+      expectUserScroll();page.scrollTop+=speed*(now-last);speed*=Math.exp((last-now)/325);last=now;requestAnimationFrame(glide);
+    });
+  },options);
+},{passive:true});
 {let lastTabsH=0;new ResizeObserver(()=>{const zoomFactor=parseFloat(getComputedStyle(document.documentElement).zoom)||1;const height=Math.round(bottomSlot.getBoundingClientRect().height/zoomFactor);if(height&&height!==lastTabsH){lastTabsH=height;document.documentElement.style.setProperty('--tabs-height',height+'px');}}).observe(bottomSlot,{box:'border-box'});}
 const savedTick=document.createElement('div');savedTick.id='savedTick';savedTick.setAttribute('role','status');savedTick.hidden=true;document.body.append(savedTick);
 function showSaved(){savedTick.textContent='✓ Saved';savedTick.hidden=false;HazzardTransient.arm('#savedTick',()=>savedTick.hidden=true)}
@@ -1150,7 +1179,7 @@ function restoreTabViewport(visit,snapshot){
   }
   if(pane){
     HazzardScreenResume.restoreScroll(pane,visit.inner||0);
-    window.HazzardDebug?.expectScroll(pane,visit.inner,'tab');
+    window.HazzardDebug?.expectScroll(pane,visit.inner,'tab',snapshot?.capturedAt);
   }
   window.scrollTo(0,visit.y||0);
   // Resuming a saved position is navigation, not a downward swipe.
@@ -1166,6 +1195,12 @@ function openTabVisit(visit){
   router.go(target.href,{state:{...visit.state,hazzardSnapshot:visit.snapshot,hazzardTabReturn:{inner:visit.inner,y:visit.y,openGroups:visit.openGroups}}});
   return true;
 }
+// A mark, a note or a place saved after this moment.
+function notebookAddedSince(at){
+  // The plan also keeps the clock of a test. Only its notes count here.
+  return HazzardPlan.errors().some(note=>note.at>at)||HazzardStorage.storageKeys().some(key=>(key.startsWith('stage-a-highlights-v1:')||[BOOKMARK_KEY,'hazzard-answer-highlights-v1'].includes(key))&&
+    [...String(HazzardStorage.storedValue(key)).matchAll(/"at":(\d{13})/g)].some(m=>Number(m[1])>at));
+}
 function handleTab(button){
   const tab=button.dataset.tab;
   if(!Object.hasOwn(tabRoots,tab))return;
@@ -1174,6 +1209,8 @@ function handleTab(button){
   // Every tab returns to the last screen open in it (same chapter, view and scroll; same question set, question
   // and answer state; same Settings panel). The tab already open goes to its top level.
   if(tab==='practice'&&currentTab===tab&&router.finishedSet()){router.returnTo(tabRoots[tab]);return;}
+  // A panel opened from Settings or Practice: back to that screen, never one more step on top of the panel.
+  if(currentTab===tab&&new URLSearchParams(location.search).has('panel')){router.returnTo(tabRoots[tab],{replace:true});return;}
   if(currentTab===tab){
     // Already at the top level: start it afresh, from the top and without the search still open in it.
     const atRoot=location.search===tabRoots[tab];
@@ -1187,6 +1224,8 @@ function handleTab(button){
   const visit=HazzardScreenResume.tabVisit(tab),left=visit?.snapshot;
   // The tab does not bring back a Notebook search left half an hour ago; Back still returns to it.
   if(left?.notebookQuery&&Date.now()-left.capturedAt>=30*60000)visit.snapshot={...left,notebookQuery:''};
+  if(tab==='notebook'&&left&&notebookAddedSince(left.capturedAt))
+    Object.assign(visit,{inner:0,state:{...visit.state,notebookRow:null},snapshot:{...left,notebookQuery:'',notebookRow:null,surface:null,surfaceY:0}});
   if(openTabVisit(visit))return;
   // A tab not visited yet on this device: Chapters starts from the saved reading place, as Resume does.
   const last=readJSON(PLACE_KEY,{}).last?.chapter;
@@ -2153,8 +2192,8 @@ async function refreshPracticeRows(){
   try{
     const test=HazzardMCQ.stoppedTest(),paper=HazzardExamAttempts.paused();
     if(paper&&!(test?.at>paper.at)){
-      await HazzardLoadScript('js/exam-evidence.js');
-      paused={...paper,name:HazzardEvidence.sittingLabel(paper.sitting),href:'?chapter=mock&simulation=1'};
+      const [year,month]=paper.sitting.split('-');
+      paused={...paper,name:month+' '+year,href:'?chapter=mock&simulation=1'};
     }else if(test)paused={...test,name:'Timed test',href:'?chapter=mock&run=1'};
   }catch{/* An unreadable attempt explains itself on its own page. */}
   row.hidden=!paused;
@@ -2274,10 +2313,11 @@ function hideBackupNotice(){if(backupPopovers)backupNotice.hidePopover();else ba
 let backupNoticeTimer;
 function notebookStatus(message){
   const node=$('#backupStatus'),notice=$('#backupNotice');
-  node.textContent=message;node.hidden=false;
+  node.textContent=message;node.hidden=!message;
   // The study log keeps how a save, a restore or a step back ended, not only the tap.
-  if(!message.endsWith('…'))window.HazzardDebug?.step?.('backup result',message.split(/(?<=[.!?])\s/)[0].slice(0,90));
+  if(!message.endsWith('…'))window.HazzardDebug?.step?.('backup result',(message||'Backup download requested.').split(/(?<=[.!?])\s/)[0].slice(0,90));
   clearTimeout(backupNoticeTimer);hideBackupNotice();
+  if(!message)return;
   const rect=node.getBoundingClientRect(),x=rect.left+rect.width/2,y=rect.top+rect.height/2;
   if(!node.contains(document.elementFromPoint(x,y))){
     notice.textContent=message;
@@ -2519,6 +2559,8 @@ function nameHarrisonReferences(row,sitting=''){
 }
 window.HazzardChapterLabel=Object.assign(notebookTitle,{
   harrison:harrisonChapter,references:nameHarrisonReferences,
+  // The Harrison chapters of the syllabus for everyone; the others belong to the basic track only.
+  requiredHarrison:new Set([26,382,387,433,436,437,438,439,458,459].map(String)),
   syllabus:chapter=>excludedSyllabusChapters.has(baseChapterId(chapter))?syllabusLabel:''
 });
 function notebookQuestionGroup(q,articles,sources){
