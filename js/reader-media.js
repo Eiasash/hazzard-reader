@@ -458,7 +458,7 @@ tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
 tableCaptionNames.set('PYLORI','pylori');
-for(const word of 'AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF'.split(' '))tableCaptionInitials.add(word);
+for(const word of 'AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF NMDA SIG'.split(' '))tableCaptionInitials.add(word);
 for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke Bayes Hodgkin McKee'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
 for(const [old,display] of Object.entries({'APTT':'aPTT','HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
 
