@@ -19,7 +19,7 @@ Also consider causes unrelated to tumor growth. A catheter can occlude the super
 Symptoms worsen lying flat or bending forward. Obstruction above the azygos vein is usually milder. Cerebral or laryngeal edema signals a poor prognosis. Seizures more often reflect brain metastases, especially in small-cell lung cancer.
 
 - **Contrast CT** shows reduced central venous opacification and collateral vessels. The liver can show a hot quadrate sign.
-- **Chest x-ray:** look for right superior mediastinal widening. A pleural effusion occurs in 25%, usually on the right. A normal film does not exclude SVCS.
+- **Chest x-ray:** look for right superior mediastinal widening. A pleural effusion occurs in 25%, usually on the right. A normal X-ray does not exclude SVCS.
 - **MRI:** Harrison reports 100% sensitivity and specificity.
 
 **Is the airway threatened?** Tracheal obstruction is the immediate life-threatening complication. Avoid sedatives and general anesthesia when positioning compromises breathing or circulation.
@@ -71,7 +71,7 @@ Sphincter dysfunction is usually late and predicts a worse outcome. Saddle anest
 2. **Obtain urgent whole-spine MRI.** Multiple epidural sites occur in 25%, so imaging only the painful level can miss disease.
 3. Look for marrow replacement and extradural tumor on T1 images. T2 and gadolinium-enhanced images help detect intramedullary disease.
 
-Plain films are insensitive. Pedicle erosion, the winking owl sign, is an early finding. About 20% of vertebral collapse in older adults reflects osteoporosis rather than tumor.
+Plain X-rays are insensitive. Pedicle erosion, the winking owl sign, is an early finding. About 20% of vertebral collapse in older adults reflects osteoporosis rather than tumor.
 
 **Who needs surgery first?** Use NOMS to assess neurologic impairment, oncologic sensitivity to radiation, mechanical stability and systemic fitness. Most patients receive glucocorticoids and radiotherapy.
 
@@ -180,7 +180,7 @@ Risk is high with rapidly proliferating cancers such as Burkitt lymphoma, other 
 
 Consider neutropenic enterocolitis in acute leukemia and after high-dose chemotherapy, fluorouracil, taxanes, irinotecan, vinorelbine, platinum drugs or sacituzumab govitecan.
 
-- **CT** can show a thick edematous cecal wall, mesenteric stranding and ascites. Plain films help little. Pneumatosis suggests typhlitis or ischemia. Combined small and large bowel involvement favors typhlitis.
+- **CT** can show a thick edematous cecal wall, mesenteric stranding and ascites. Plain X-rays help little. Pneumatosis suggests typhlitis or ischemia. Combined small and large bowel involvement favors typhlitis.
 - **Ultrasound:** bowel wall thickness over 10 mm predicts higher mortality.
 - **Start medical treatment promptly:** broad-spectrum antibiotics, bowel rest and nasogastric suction. Myeloid growth factors may help. Cover *C. difficile* if pseudomembranous colitis cannot be excluded.
 - **Reserve surgery** for perforation, peritonitis, gangrene or uncontrolled gastrointestinal bleeding.

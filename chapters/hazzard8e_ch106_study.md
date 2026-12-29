@@ -277,7 +277,7 @@ When she is better and the culture is back, change to a fluoroquinolone or TMP-S
 
 **Now:** in a patient who improves, 5 to 7 days of a fluoroquinolone or 7 days of another drug. With gram-negative bacteremia, 7 days whatever the drug. Count the days from the first day of an effective drug<span class="study-source-link"> (IDSA, 2025)</span>.
 
-Most of these studies left out catheters, severe sepsis, a weak immune system, abscess, chronic kidney disease and complete obstruction.
+Most of these studies left out catheters, severe sepsis, immunosuppression, abscess, chronic kidney disease and complete obstruction.
 
 ## What the antibiotic can do to her
 
@@ -350,7 +350,7 @@ The best prevention is **no catheter**. If she needs one, take it out as soon as
 
 **Reasons to have one**<span class="study-source-link"> (CDC)</span>:
 
-- acute retention or a blocked bladder outlet
+- acute retention or bladder outlet obstruction
 - the need for exact urine output in a critically ill patient
 - an open sacral or perineal wound in an incontinent patient, only while the wound needs it
 - long immobilization, as with an unstable spine or pelvic fracture
@@ -424,7 +424,7 @@ In a study of 25 nursing homes, a program against needless antibiotics for cysti
 | Recurrent infection | Three or more symptomatic infections in 12 months, or two or more in 6 months, each after the one before has cleared. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> |
 | Pyuria | It means 10 or more white blood cells per high-power field. It may come with colonization as well as with infection. | <span class="study-source-link"><a href="?chapter=106#p1699">p. 1699</a></span> |
 
-Table 106-6 (p. 1709): oral antibiotics for urinary tract infection, with doses for simple cystitis and for complicated infection, side effects and limits; read trimethoprim-sulfamethoxazole as 160/800 mg.
+In Table 106-6 read trimethoprim-sulfamethoxazole as 160/800 mg.
 
 ![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
 

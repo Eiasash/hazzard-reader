@@ -17,9 +17,9 @@ Treat in this order: **exercise and less weight, then a gel** on the knee or the
 | What you find | Think of |
 |---|---|
 | **Stiff for more than an hour, better with use, a joint that stays swollen** | **Rheumatoid arthritis**, also when the fingers have hard nodes as well. Order its blood tests. |
-| **More than 2 knuckles at the base of the fingers (MCP)** | Another arthritis. In the second and third knuckle of both hands test ferritin and iron saturation for **hemochromatosis**. |
+| **More than 2 metacarpophalangeal joints (MCP)** | Another arthritis. In the second and third MCP joint of both hands test ferritin and iron saturation for **hemochromatosis**. |
 | **A hot joint that swelled suddenly** | Infection, gout or pseudogout. Take fluid now: cell count, Gram stain, culture and crystals. |
-| **Sudden calf pain after a fullness behind the knee** | A Baker cyst that burst. A clot looks the same, so look at the veins with ultrasound. |
+| **Sudden calf pain after a fullness behind the knee** | A ruptured Baker cyst. A clot looks the same, so look at the veins with ultrasound. |
 | **Pain at the wrist on the thumb side** | De Quervain tendon disease, when it hurts to close the fist over the thumb and bend it to the little finger |
 | **Pain just below the knee on the inner side, or at the side of the hip** | Bursitis: pes anserine or trochanteric |
 
@@ -29,7 +29,7 @@ Treat in this order: **exercise and less weight, then a gel** on the knee or the
 |---|---|---|
 | **Knee** | Pain on the stairs. The knee gives way and he falls. | It crackles and is tender. Cool fluid, Baker cyst. Late bow legs or knock knees. |
 | **Hip** | Pain in the groin, sometimes only in the knee. Shoes are hard to put on. | **Turning the hip inward** is limited early and hurts. He limps. |
-| **Hand** | Gripping, pinching and lifting hurt. | **Heberden nodes** at the end joints (DIP), **Bouchard nodes** at the middle joints (PIP), a square thumb base (CMC) |
+| **Hand** | Gripping, pinching and lifting hurt. | **Heberden nodes** at the distal interphalangeal joints (DIP), **Bouchard nodes** at the proximal interphalangeal joints (PIP), a square thumb base (CMC) |
 | **Foot** | Walking hurts, mostly at the base of the big toe. | The big toe bends up less. |
 
 **Which joint hurts?** Move each one. When the knee moves without pain and turning the hip inward brings the pain, the hip is ill, even if he points to the knee. The X-ray cannot tell you: many old people have the changes and no pain.
@@ -49,11 +49,11 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 
 These criteria serve studies: they classify, they do not make the diagnosis.
 
-![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and fluid in the joint](hazzard8e_ch52_figure52-1.webp)
+![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and a joint effusion](hazzard8e_ch52_figure52-1.webp)
 
-**Erosive osteoarthritis** is the inflamed form of the end and middle finger joints. The X-ray shows erosions in the center of the joint, like the wings of a gull.
+**Erosive osteoarthritis** is the inflamed form in the DIP and PIP joints. The X-ray shows erosions in the center of the joint, like the wings of a gull.
 
-![Figure 52-2: Hand X-ray with narrow end joints of the fingers and possible central erosions](hazzard8e_ch52_figure52-2.webp)
+![Figure 52-2: Hand X-ray with narrow DIP joints and possible central erosions](hazzard8e_ch52_figure52-2.webp)
 
 **Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
@@ -158,7 +158,7 @@ The book is also against modified shoes, manual therapy, iontophoresis and pulse
 | **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
 | **Diabetes that burns in the feet as well** | Duloxetine treats both. |
 
-**Exam:** a **proton pump inhibitor** helps to protect from bleeding in the gut. It does not protect the kidneys or the heart. NSAIDs hold back salt and water, so the blood pressure may rise and heart failure gets worse.
+**Exam:** a **proton pump inhibitor** helps to protect from gastrointestinal bleeding. It does not protect the kidneys or the heart. NSAIDs hold back salt and water, so the blood pressure may rise and heart failure gets worse.
 
 **After you start a tablet,** look at the creatinine, the blood pressure and the ankles. Creatinine that rises within days means less blood into the kidney, most of all beside an ACE inhibitor. Stop the NSAID.
 
@@ -237,7 +237,7 @@ The usual drugs are methylprednisolone and triamcinolone.
 | **Cutting the tibia (osteotomy)** | One bow-legged knee | It delays the new joint. 25% fail within 10 years. |
 | **Fusion** | Wrist, ankle, big toe, or a new knee that failed | It is stiff, but free of pain. |
 | **Thumb base** | Splint and drugs failed. | Take out the trapezium bone (trapeziectomy). Bigger operations are no better and do more harm. |
-| **Finger joints** | Splint and drugs failed. | Middle joints (PIP): silicone, but fuse the index finger. End joints (DIP): fuse. |
+| **Finger joints** | Splint and drugs failed. | PIP joints: silicone, but fuse the index finger. DIP joints: fuse. |
 
 **Will the pain go?** In almost all patients with a new hip, but only in about 80% with a new knee. About 1% of the joints fail each year, loose or infected.
 
@@ -275,7 +275,7 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 | Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a></span> · <span class="exam-chip">2024</span> |
 | Harm from tramadol | It is linked with higher mortality.<br>Avoid it with other serotonergic drugs or a history of seizures. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a>, <a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2024</span> |
 | Heat, ice or cold packs | They ease hand, knee and hip pain for a while.<br>Limit each use to 20 minutes. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> · <span class="exam-chip">2025</span> |
-| X-ray signs of osteoarthritis | Joint space narrowing, osteophytes, subchondral sclerosis and cysts.<br>The film is not needed for the diagnosis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> · <span class="exam-chip">2024</span> |
+| X-ray signs of osteoarthritis | Joint space narrowing, osteophytes, subchondral sclerosis and cysts.<br>The X-ray is not needed for the diagnosis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> · <span class="exam-chip">2024</span> |
 | Topical drugs | NSAID gel comes first for hand, knee and foot, not the hip.<br>Capsaicin 0.03% is better tolerated than 0.08%. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
 | Cane height and hand | In the hand opposite the painful limb.<br>At greater trochanter height, the elbow bends 15 to 20 degrees. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
 | Weight loss goal | More than 5% of body weight within 20 weeks, for knee or hip. | <span class="study-source-link"><a href="?chapter=52#p786">p. 786</a></span> |
@@ -283,7 +283,7 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 | Acetaminophen daily ceiling | 3 g a day for osteoarthritis (OA). The general adult limit is 4 g.<br>2000 to 3000 mg with liver disease or alcohol use. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a>, <a href="?chapter=68#p1062">Ch. 68, p. 1062</a></span> |
 | Oral NSAID against acetaminophen | About 30% more pain relief than high-dose acetaminophen. | <span class="study-source-link">Harrison 22e, p. 2955</span> |
 | Joint fluid in osteoarthritis | Under 2000 white cells/mm3, without crystals.<br>More suggests inflammation or infection. | <span class="study-source-link"><a href="?chapter=52#p783">p. 783</a></span> |
-| Finger-base knuckles involved | More than two metacarpophalangeal joints points to another arthritis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> |
+| MCP joints involved | More than two metacarpophalangeal joints points to another arthritis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> |
 | After a joint replacement | Most of the gain comes in 3 to 6 months. It levels off after 9 to 12.<br>The implant typically lasts 15 years or more. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a>; Harrison 22e p. 2955</p>

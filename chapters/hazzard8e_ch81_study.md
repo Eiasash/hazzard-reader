@@ -186,7 +186,7 @@ Delirium is more likely with more than 60 mg of prednisone a day, so lower such 
 
 If MRSA is a concern, also send a nasal swab and a sputum culture.
 
-**Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest film do not rule it out. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
+**Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest X-ray do not rule it out. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
 
 **Now:** give it for more purulent sputum with more dyspnea, more sputum or fever. A positive sputum culture in an earlier flare, or mechanical ventilation (also by mask), is a reason too<span class="study-source-link"> (GOLD, 2027)</span>.
 

@@ -145,7 +145,7 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 | Gait and bladder trouble | **Normal pressure hydrocephalus**<br>The ventricles are large. |
 | Changed behavior, wasted twitching muscles | **Frontotemporal dementia with motor neuron disease**<br>Reflexes may be abnormal. He may choke, or laugh and cry without control. Death typically comes 3 to 5 years after symptoms begin. |
 
-**Exam:** for nonfluent aphasia **tau** was credited, and on appeal also "14-3-3 protein deposits". In the book, 14-3-3 in spinal fluid helps to diagnose prion disease.
+**Exam:** for nonfluent aphasia **tau** was credited, and on appeal also "14-3-3 protein deposits". In the book, 14-3-3 in CSF helps to diagnose prion disease.
 
 In corticobasal syndrome memory usually holds early. In up to 30% of some series it is Alzheimer disease<span class="study-source-link"> (Harrison 22e, p. 3488)</span>.
 

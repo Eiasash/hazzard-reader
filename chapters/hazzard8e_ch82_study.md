@@ -98,7 +98,7 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 - **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis)
 - **Heparin**, which lowers the aldosterone
 - **Constipation** in chronic kidney disease<span class="study-source-link"> (UKKA, 2026)</span>
-- **Adrenal insufficiency:** he comes again and again with dehydration and tiredness, and saline puts it right.
+- **Adrenal insufficiency:** he comes again and again with dehydration and fatigue, and saline puts it right.
 
 **Exam:** a normal anion gap acidosis with a high potassium means **too little aldosterone**, that is type 4 renal tubular acidosis. The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L. When albumin is low, add 2.5 mmol/L for each g/dL below 4.5.
 
@@ -121,7 +121,7 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 
 ## The potassium is low
 
-**Think of it** (below 3.5 mmol/L) in **weakness, ileus, much urine**, tiredness or an arrhythmia, above all when he takes a diuretic such as **furosemide**.
+**Think of it** (below 3.5 mmol/L) in **weakness, ileus, polyuria**, fatigue or an arrhythmia, above all when he takes a diuretic such as **furosemide**.
 
 **On the ECG**, most clearly below 2.7 mmol/L: broad flat T waves, ST depression, **large U waves** and a long QT. Amiodarone can look the same.
 

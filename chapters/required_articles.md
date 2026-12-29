@@ -64,7 +64,7 @@ Very little: the gain in time to fall asleep and in sleep duration is minimal. A
 
 </details>
 
-<details class="reading-extra reading-guide"><summary>More on benzodiazepines, anticoagulants, blood pressure drugs and SSRIs</summary>
+<details class="reading-extra reading-guide"><summary>More on benzodiazepines, anticoagulants, antihypertensives and SSRIs</summary>
 
 Benzodiazepines may be appropriate for seizures, REM sleep behavior disorder, alcohol or benzodiazepine withdrawal, severe generalized anxiety disorder and periprocedural anesthesia.
 
@@ -240,7 +240,7 @@ Besides language and executive function, the domains are attention and processin
 
 **Major depression no longer excludes the diagnosis**; it can be recorded as a contribution.
 
-For Alzheimer disease, **phosphorylated** tau or amyloid in spinal fluid or plasma gives support at levels that fit brain amyloid; APOE ε4 does so only with **two copies**.
+For Alzheimer disease, **phosphorylated** tau or amyloid in CSF or plasma gives support at levels that fit brain amyloid; APOE ε4 does so only with **two copies**.
 
 Vascular lesions are common incidental findings in cognitively healthy older people, and their severity relates only modestly to impairment.
 
@@ -252,7 +252,7 @@ Vascular lesions are common incidental findings in cognitively healthy older peo
 - **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
 - Apathy, depressive symptoms, personality change and emotional lability are supportive, not essential.
 - **Alzheimer disease** may be the main or an added cause when onset is insidious and no vascular lesion or event matches it. Amyloid PET or an Alzheimer gene mutation can also support it.
-- **Lewy body disease:** dopamine transporter imaging or a spinal fluid test for misfolded alpha-synuclein can support it.
+- **Lewy body disease:** dopamine transporter imaging or a CSF test for misfolded alpha-synuclein can support it.
 - **Other causes** to look for: multiple sclerosis, encephalitis, toxic or metabolic disorders.
 - A positive marker does not exclude a second disease: several brain diseases together are common in older people.
 - **VCID** is the umbrella term for vaMCI and VaD.
@@ -269,7 +269,7 @@ In most people with normal cognition, a positive amyloid test is a **risk** for 
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-892f3ac99385c931f627310d"><span>June 2026 Q43</span> Who has presymptomatic disease?</a></p>
 
-A cognitively normal adult with Down syndrome meets the presymptomatic category: the lifetime risk of AD is almost certain. A cognitively normal person with positive tau in spinal fluid is only **at risk**: fluid tau is not neocortical tau on PET.
+A cognitively normal adult with Down syndrome meets the presymptomatic category: the lifetime risk of AD is almost certain. A cognitively normal person with positive tau in CSF is only **at risk**: fluid tau is not neocortical tau on PET.
 
 **Memory hook:** presymptomatic AD is **D-A-N**: **D**own syndrome, **A**utosomal dominant variant, **N**eocortical tau with amyloid.
 
@@ -353,7 +353,7 @@ Independence is preserved at both stages. The test result separates them: still 
 
 | Test | Question it answers | Caution |
 | --- | --- | --- |
-| **Core 1:** amyloid PET,<br>an amyloid beta (Aβ) ratio in spinal fluid (CSF): Aβ42/40, p-tau181/Aβ42 or total tau/Aβ42,<br>plasma p-tau217 if the assay is accurate | Does the patient have AD? | CSF p-tau alone is typically not used for diagnosis |
+| **Core 1:** amyloid PET,<br>an amyloid beta (Aβ) ratio in cerebrospinal fluid (CSF): Aβ42/40, p-tau181/Aβ42 or total tau/Aβ42,<br>plasma p-tau217 if the assay is accurate | Does the patient have AD? | CSF p-tau alone is typically not used for diagnosis |
 | **Core 2:** tau PET | How far has AD spread, and is it a main cause of the symptoms? | A normal scan does not rule out early AD |
 | **Not specific:** atrophy on MRI, FDG PET, neurofilament light chain (NfL) | How much damage is there? | Abnormal in many brain diseases |
 | **Other diseases:** infarcts on MRI or CT,<br>α-synuclein seed test in CSF | Is there also vascular or Lewy body disease? | AD may be present too |
@@ -366,7 +366,7 @@ Independence is preserved at both stages. The test result separates them: still 
 
 ### Which blood test is good enough?
 
-**The 2024 criteria** ask for at least 90% accuracy, against amyloid PET, spinal fluid or autopsy, in the kind of patient tested.
+**The 2024 criteria** ask for at least 90% accuracy, against amyloid PET, CSF or autopsy, in the kind of patient tested.
 
 **Now:** the Alzheimer's Association guideline (2025) asks for at least 90% sensitivity and 90% specificity to replace amyloid PET or CSF. With at least 90% sensitivity but only 75% specificity, a negative result makes AD unlikely and a positive one must be confirmed. This holds for objective impairment in specialized memory care, not for subjective complaints alone.
 
@@ -920,7 +920,7 @@ The site of the break, its displacement and the patient's condition choose the o
 
 **An intramedullary nail** suits reverse obliquity or a large posteromedial fragment. A sliding hip screw suits a stable intertrochanteric fracture.
 
-The exam film, subtrochanteric (below the lesser trochanter), also gets a nail: fewer reoperations than plates, similar 1-year mortality.
+The fracture on the exam's X-ray, subtrochanteric (below the lesser trochanter), also gets a nail: fewer reoperations than plates, similar 1-year mortality.
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b0c5d8693a2a6b69ff477c9"><span>June 2022 Q82</span> Does early surgery save lives?</a></p>
 
@@ -1201,7 +1201,7 @@ If severe regurgitation and symptoms persist in a stable patient, Europe recomme
 - A heart failure admission in the previous year, or BNP at least 300 pg/mL, or NT-proBNP at least 1000 pg/mL.
 - No severe right ventricular dysfunction, advanced heart failure, coronary disease needing revascularization, severe aortic or tricuspid disease, or hypertrophic, restrictive or infiltrative cardiomyopathy.
 
-If a criterion is missing, a clip may still be considered to relieve symptoms (IIb/B). During bypass surgery, operate on a severely leaking mitral valve too (I/B).
+If a criterion is missing, a clip may still be considered to relieve symptoms (IIb/B). During bypass surgery, operate on severe mitral regurgitation too (I/B).
 
 **Atrial type (long-standing atrial fibrillation, ejection fraction at least 50%).** Typical in old patients. Treat the atrial fibrillation and heart failure first. If symptoms persist, Europe says to consider surgery (IIa/B); a clip may be considered if surgery is not possible (IIb/B).
 

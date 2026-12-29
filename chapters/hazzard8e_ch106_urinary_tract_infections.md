@@ -284,7 +284,7 @@ It is important to consider prior culture data (if available) or local resistanc
 
 **Table 106-6 - Commonly used oral antibiotics for treatment of UTI**
 
-| ANTIBIOTIC | STANDARD DOSE FOR CRCL<sup>a</sup> > 60 mL/min | SIDE EFFECTS | COMMENTS |
+| ANTIBIOTIC | STANDARD DOSE FOR CrCl<sup>a</sup> > 60 mL/min | SIDE EFFECTS | COMMENTS |
 |---|---|---|---|
 | Trimethoprim + sulfamethoxazole | Acute simple cystitis: 800/160 mg orally twice daily for 3 d<br>Complicated UTI: 800/160 mg orally twice daily for up to 14 d | GI intolerance<br>Elevation in serum creatinine (~ 20%) | First-line treatment for acute simple cystitis, although avoid empiric use if local resistance rates to uropathogens exceed 20%<br>If used for empiric treatment of complicated UTI, then patient should at least receive an initial dose of long-standing parenteral agent and clinicians may consider waiting for the culture and susceptibility result before switching to oral trimethoprim + sulfamethoxazole<br>Significant interaction with warfarin (increases international normalized ratio) and sulfonylurea (increases risk of hypoglycemia) |
 | Nitrofurantoin monohydrate/macrocrystals | Acute simple cystitis: 100 mg orally twice daily for 5 d | GI intolerance<br>Pulmonary toxicity (rare) | First-line treatment for acute simple cystitis, *E coli* resistance remains low (< 10%)<br>Not appropriate for treatment of complicated UTI<br>Avoid if CrCl<sup>a</sup> < 30 |

@@ -125,7 +125,7 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 
 <span id="current-opioid-dose" data-reader-metadata="navigation"></span>**Dose:** give immediate release, at about **25% to 50%** of a younger adult's dose. In an old body opioids stay longer: there is more fat and less water, and liver and kidneys clear less.
 
-<span id="frail-oxycodone"></span>**A frail patient new to opioids** starts with oxycodone **2.5 mg** by mouth, every 6 to 8 hours at first<span class="study-source-link"> (Israeli Medical Association, 2025)</span>. A solution allows small steps and suits a patient who swallows badly.
+<span id="frail-oxycodone"></span>**A frail patient new to opioids** starts with oxycodone **2.5 mg** by mouth, every 6 to 8 hours at first<span class="study-source-link"> (Israeli Medical Association, 2025)</span>. A solution allows small steps and suits a patient who has dysphagia.
 
 **Opioids: dose and trap**
 

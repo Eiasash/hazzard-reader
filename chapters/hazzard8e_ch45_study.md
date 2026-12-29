@@ -21,7 +21,7 @@ Jerks do not exclude syncope. Hypoperfusion during syncope can trigger seizures,
 | What you ask about | Syncope | Generalized seizure |
 | --- | --- | --- |
 | Trigger | Emotion, straining, standing up | Usually none |
-| Warning before | Tiredness, nausea, sweating, **vision that narrows** | None, or an aura such as an odd smell |
+| Warning before | Fatigue, nausea, sweating, **vision that narrows** | None, or an aura such as an odd smell |
 | Length of the jerks | Often 1 to 10 seconds, never more than 15 | 30 to 60 seconds |
 | Start of the jerks | After he lost consciousness | Mostly as he lost consciousness |
 | Face | Pale | Cyanotic, frothing at the mouth |

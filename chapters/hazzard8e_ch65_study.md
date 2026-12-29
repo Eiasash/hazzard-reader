@@ -15,7 +15,7 @@ Each of the nine items asks about the last 2 weeks and gets 0 (not at all), 1 (s
 1. little interest or pleasure
 2. low mood or hopelessness
 3. trouble sleeping, or sleeping too much
-4. tiredness
+4. fatigue
 5. poor appetite or overeating
 6. feeling bad about himself, or a failure
 7. trouble concentrating

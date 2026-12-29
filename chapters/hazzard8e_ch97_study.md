@@ -215,7 +215,7 @@ Primary aldosteronism and low magnesium **lower** potassium. Low magnesium must 
 
 In Paget disease bone is broken down too fast and then rebuilt without order, in one bone or in several.
 
-Most patients have no symptoms: a film taken for another reason, or a high alkaline phosphatase (ALP) alone, reveals it. About 40% have a **constant ache** in bone or joint, **worse at night** and with weight bearing. The bone is thick but weak: it breaks with minimal trauma, and weight-bearing long bones bow.
+Most patients have no symptoms: an X-ray taken for another reason, or a high alkaline phosphatase (ALP) alone, reveals it. About 40% have a **constant ache** in bone or joint, **worse at night** and with weight bearing. The bone is thick but weak: it breaks with minimal trauma, and weight-bearing long bones bow.
 
 It affects the pelvis (about 70%), lumbar spine and proximal femur (50%), skull (40%), and proximal tibia and humerus (30%), not typically the forearm. Skull disease can cause hearing loss or cranial-nerve compression, spinal disease stenosis.
 
@@ -223,7 +223,7 @@ With many affected bones, immobility can raise **calcium**. Low calcium is mainl
 
 ### Diagnosis
 
-A plain film proves it: enlarged bone with sclerotic cortical thickening and coarse trabeculae. In the pelvis, look for the thick brim. There are also lytic areas, flame-shaped in long bones and punched out in the skull. Late in the disease only the dense bone remains.
+A plain X-ray proves it: enlarged bone with sclerotic cortical thickening and coarse trabeculae. In the pelvis, look for the thick brim. There are also lytic areas, flame-shaped in long bones and punched out in the skull. Late in the disease only the dense bone remains.
 
 ![Figure 97-2: Pelvis radiograph showing Paget disease involving the entire pelvis and marked right acetabular protrusion (p. 1541)](hazzard8e_ch97_figure97-2.webp)
 

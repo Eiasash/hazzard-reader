@@ -301,7 +301,7 @@ Oxygen saturation is not part of the score. The page [Respiratory System](?chapt
 
 Sinus tachycardia with an S wave in lead I and a Q wave and inverted T wave in lead III can suggest PE<span class="study-source-link"> (Harrison 22e, p. 2160)</span>.
 
-**CT pulmonary angiography** is the first imaging test for PE. It also shows a dilated right ventricle and other diagnoses. A chest film mainly excludes other causes. Rarely the film shows a dark area without vessels (Westermark sign) or a wedge on the pleura (Hampton hump).
+**CT pulmonary angiography** is the first imaging test for PE. It also shows a dilated right ventricle and other diagnoses. A chest X-ray mainly excludes other causes. Rarely the X-ray shows a dark area without vessels (Westermark sign) or a wedge on the pleura (Hampton hump).
 
 CT now finds more small clots, but deaths have not fallen. It is not sure that a clot in a small (subsegmental) branch matters.
 

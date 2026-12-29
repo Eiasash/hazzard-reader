@@ -150,7 +150,7 @@ Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long
 
 **Shock or pulmonary edema from fast AF:** cardiovert at once, without waiting for anything. The electric shock works in 75% to 90%, drugs in 30% to 75%.
 
-**A stable patient, when AF has lasted more than 48 hours or nobody knows how long:** give an anticoagulant for 3 weeks before the cardioversion, or start it and look for a clot in the left atrium by an echo through the esophagus. Go on with the anticoagulant for at least 4 weeks after it<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
+**A stable patient, when AF has lasted more than 48 hours or nobody knows how long:** give an anticoagulant for 3 weeks before the cardioversion, or start it and look for a clot in the left atrium by a transesophageal echo. Go on with the anticoagulant for at least 4 weeks after it<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
 
 **Catheter ablation** keeps the rhythm better than drugs and helps the symptoms. It is not proved to prevent strokes, so the anticoagulant stays. In heart failure with a low ejection fraction fewer patients died after it. Above age 75 no gain was seen. When nothing slows the heart, ablate the AV node and give a pacemaker: the AF and the anticoagulant stay.
 
@@ -221,7 +221,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 **After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of them lose it before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
 
-**Pace before discharge** when the block stays or makes him unstable. A right bundle branch block before the operation warns you. So do a wide left ventricle, a valve large for the outflow tract and a new left bundle branch block.
+**Pace before discharge** when the block stays or makes him unstable. A right bundle branch block before the operation warns you. So do a dilated left ventricle, a valve large for the outflow tract and a new left bundle branch block.
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930, 1982; ESC, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-80487577b314a49f9eb9ccb2,mcq-bbdf22cee53921218b095602">Asked 2x · 2023, 2022</a></p>

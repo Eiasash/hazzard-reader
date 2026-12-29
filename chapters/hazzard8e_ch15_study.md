@@ -294,7 +294,7 @@ When you find such a drug, start to **deprescribe** in the ED. Tell his usual do
 
 If withdrawal from a **benzodiazepine** stays intolerable although the taper was slowed and paused, consider going back to the last tolerated dose until he is stable. Going back up is otherwise generally avoided. Consider inpatient care for severe or complicated withdrawal<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
 
-A patient on **acarbose** with low glucose, awake and able to swallow, gets pure glucose, because acarbose slows the breakdown of table sugar<span class="study-source-link"> (ADA, 2027; <a href="?chapter=99s&amp;focus=full#treating-a-low">treating a low: Diabetes</a>)</span>.
+A patient on **acarbose** with low glucose, awake and able to swallow, gets pure glucose, because acarbose slows the breakdown of table sugar<span class="study-source-link"> (ADA, 2027; <a href="?chapter=99s&amp;focus=full#treating-hypoglycemia">treating hypoglycemia: Diabetes</a>)</span>.
 
 In four hospitals, **EQUiPPED** (education, personal feedback and computer decision support) lowered unsuitable prescribing, and the effect held at 1 year.
 

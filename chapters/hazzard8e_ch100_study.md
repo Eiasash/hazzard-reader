@@ -52,7 +52,7 @@ Giant cell arteritis inflames the whole wall of medium and large arteries, with 
 - **Fever:** 45%. It may be prolonged or the only sign: [fever that nobody explains](?chapter=104s&focus=full).
 - **Visual disturbance:** 30%, with loss of sight in 10% to 15%
 - **Fatigue:** 40%
-- **Arthritis without erosions:** about 25%, in the knuckles, wrists and knees
+- **Arthritis without erosions:** about 25%, in the metacarpophalangeal joints, wrists and knees
 - **Rare:** dysphagia (8%), claudication of the tongue (6%) or of an arm (4%), a stubborn cough or sore throat (4%)
 
 **At the bedside:** up to two-thirds have a sign at the arteries. In one study the temporal pulse was weak in 46% and the scalp artery tender in 27%. A swollen or nodular artery and a bruit over a large artery were found in 20% each.
@@ -177,7 +177,7 @@ Read the ESR together with the symptoms. A persistent rise without symptoms can 
 
 Aortic aneurysm is more frequent within 10 years of the diagnosis. In the chest it is 18 times as frequent as in other people. It may rupture, usually years after onset, when the disease seems inactive.
 
-> Current practice (not the book): Exam: a yearly chest radiograph for aortic aneurysm, then CT if the film is equivocal; now: no routine follow-up imaging, but MR or CT angiography or ultrasound may be used for damage, particularly where an artery was inflamed. <span class="study-source-link">— EULAR, 2023</span>
+> Current practice (not the book): Exam: a yearly chest radiograph for aortic aneurysm, then CT if the X-ray is equivocal; now: no routine follow-up imaging, but MR or CT angiography or ultrasound may be used for damage, particularly where an artery was inflamed. <span class="study-source-link">— EULAR, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603</a>, <a href="?chapter=100#p1605">1605–1606</a>; Harrison 22e, pp. 2902, 2903; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025</p>
 
@@ -293,7 +293,7 @@ Symptoms start after a median of 6 months, but can start as late as 4 years. Onc
 
 **With pain and a normal CK, or a CK below 10 times normal,** there is no agreed rule. First look for another cause, such as hypothyroidism or an interacting drug.
 
-> Current practice (not the book): Exam: lower the dose, give the statin on fewer days, change to a statin outside the CYP3A4 pathway or to a drug that is not a statin, or add coenzyme Q10. Now: in known cardiovascular disease keep the statin dose he can bear and add ezetimibe, bempedoic acid or a PCSK9 antibody; coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
+> Current practice (not the book): Exam: lower the dose, give the statin on fewer days, change to a statin outside the CYP3A4 pathway or to a drug that is not a statin, or add coenzyme Q10. Now: in known cardiovascular disease keep the statin dose he can tolerate and add ezetimibe, bempedoic acid or a PCSK9 antibody; coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
 
 What raises the risk of statin myopathy:
 

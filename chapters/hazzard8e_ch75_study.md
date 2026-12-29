@@ -333,7 +333,7 @@ A normal mitral valve opens 4 to 5 cm². In rheumatic disease it narrows by 0.09
 
 After 24 to 48 hours of atrial fibrillation look for a clot with a transesophageal echo before you cardiovert. If there is one, give 3 weeks of anticoagulant and look again.
 
-In sinus rhythm with symptoms on effort a **beta-blocker** helps: the ventricle gets more time to fill. For wet lungs give a diuretic and less salt. The atrial fibrillation comes in 30% to 40% of older patients.
+In sinus rhythm with symptoms on effort a **beta-blocker** helps: the ventricle gets more time to fill. For pulmonary congestion give a diuretic and less salt. The atrial fibrillation comes in 30% to 40% of older patients.
 
 **Balloon valvuloplasty** is first when he has symptoms or pulmonary hypertension and the valve scores low on the **Wilkins score**: mobility, thickness, thickening below the valve, and calcium. Not with a clot in the left atrium (look with a transesophageal echo), and not with moderate or severe regurgitation (30 mL a beat or more). After age 65 it succeeds less often, and the relief is shorter.
 

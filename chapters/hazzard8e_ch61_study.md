@@ -268,7 +268,7 @@ Midodrine, fludrocortisone and droxidopa can all raise the pressure when he lies
 
 **LSVT LOUD** trains his soft voice, which sounds normal to him. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
 
-**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. Send him to a speech therapist when he swallows badly. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
+**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. Send him to a speech therapist when he has dysphagia. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
 
 **The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down. Twelve seconds or more means a risk of falling.
 
@@ -325,7 +325,7 @@ It affects 1% to 2% of people over 60, and over 90% of cases are sporadic. Of th
 | Loss before the first motor sign | Over 60% to 80% of the dopaminergic terminals in the posterior putamen. | <span class="study-source-link"><a href="?chapter=61#p938">p. 938</a></span> |
 | How common the look-alikes are | Progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together: 5% to 10% of the prevalence of Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p938">p. 938</a></span> |
 
-Table 61-4 (p. 941): features for and against Parkinson disease and its atypical look-alikes; REM sleep behavior disorder is now a core feature of dementia with Lewy bodies.
+In Table 61-4 more plus signs, up to (+++), stand for a stronger link with the disease and a minus sign (–) for a feature that speaks against it; REM sleep behavior disorder, printed there as only supportive, is now a core feature of dementia with Lewy bodies.
 
 ![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
 

@@ -90,7 +90,7 @@ Fibromyalgia can also come on top of a joint disease: it may coexist in 17% of p
 
 | Think of | The patient has | What helps you decide |
 | --- | --- | --- |
-| Osteoarthritis | Pain in weight-bearing joints, the cervical and lumbar spine, the end and middle finger joints or the base of the thumb, with stiffness under 30 minutes | Synovitis is absent or mild.<br>Involvement of the knuckles (metacarpophalangeal joints) or wrists speaks against it.<br>X-rays rule out other disease. They do not diagnose osteoarthritis, which is very common in old age. |
+| Osteoarthritis | Pain in weight-bearing joints, the cervical and lumbar spine, the distal and proximal interphalangeal joints or the base of the thumb, with stiffness under 30 minutes | Synovitis is absent or mild.<br>Involvement of the metacarpophalangeal joints or wrists speaks against it.<br>X-rays rule out other disease. They do not diagnose osteoarthritis, which is very common in old age. |
 | Pseudogout | Intensely inflamed knees or wrists, often on both sides | Intracellular calcium pyrophosphate crystals give the definitive diagnosis in an acute flare.<br>Chondrocalcinosis may be asymptomatic. |
 | Gout | An intensely inflamed joint of the leg, above all of the big toe (first metatarsophalangeal), typically not symmetrical, sometimes with tophi | Intracellular monosodium urate crystals give the definitive diagnosis in an acute flare.<br>Serum uric acid cannot diagnose it, and a high level may be asymptomatic. |
 | RA | Synovitis in any synovial joint, with morning stiffness over 30 minutes | The lumbar spine is typically spared. |

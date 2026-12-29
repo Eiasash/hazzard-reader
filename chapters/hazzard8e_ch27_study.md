@@ -111,7 +111,7 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 | **Lung** | Less recoil, a stiff chest, and **air and blood match less well** | **Respiratory failure**, above all after a sedative |
 | **Esophagus and stomach** | Weak waves, a loose sphincter, slow emptying, a **hiatal hernia** | **Aspiration** |
 | **Skin** | **Fewer vessels**, and new skin grows slowly | **Wounds heal slowly** |
-| **Heart** | A stiff ventricle and old conduction | Fluid in the lungs, a fall in pressure, bradycardia or a block |
+| **Heart** | A stiff ventricle and old conduction | Pulmonary edema, a fall in pressure, bradycardia or a block |
 | **Kidney** | Fewer nephrons, less water and salt excreted | Too much fluid, and drugs that stay longer |
 | **Liver** | Less blood flow and oxidation | Drugs stay longer. |
 | **Insulin** | It works less, and there is less of it. | High glucose, which may bring infection |
@@ -262,9 +262,9 @@ This scoring has been compulsory for nonsurgical inpatients in Israel since 2014
 
 Old patients die most often after an **emergency** operation, because the disease shows late and looks unusual. So do not prepare him too long: while you do, a planned operation can become an emergency.
 
-**Acute cholecystitis:** fluids, antibiotics and pain relief, then take the gallbladder out early by laparoscopy, if he can bear the anesthesia. A very ill patient gets a **drain into the gallbladder** through the skin. Often nothing more is needed.
+**Acute cholecystitis:** fluids, antibiotics and pain relief, then take the gallbladder out early by laparoscopy, if he can tolerate the anesthesia. A very ill patient gets a **drain into the gallbladder** through the skin. Often nothing more is needed.
 
-**Exam:** a woman of 92 with advanced dementia, new atrial fibrillation and fluid in the lungs gets the drain.
+**Exam:** a woman of 92 with advanced dementia, new atrial fibrillation and pulmonary edema gets the drain.
 
 <p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard p. 376</a>; <a href="?chapter=86#p1346">Ch. 86, p. 1346</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-79233eb27b6824ea7b609f8d">Asked 1x · 2021</a></p>

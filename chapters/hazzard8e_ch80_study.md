@@ -59,7 +59,7 @@ Figure 80-1 (p. 1230): normal lung aging compared with a reduced peak and an acc
 2. **A ratio between 0.6 and 0.8 after the bronchodilator:** repeat it on another day before you call it COPD<span class="study-source-link"> (GOLD, 2027)</span>.
 3. **A low FVC alone does not prove restriction.** Trapped air lowers it too, and can even make the ratio look normal. Measure the total capacity in the body box (plethysmography), because spirometry cannot see the air that stays behind.
 4. **DLCO** when he is more breathless than his spirometry explains, or when the total capacity is low although his muscles are strong.
-5. **High-resolution CT** when crackles, a low total capacity or a low DLCO point to the lung tissue. A plain film rarely names the disease.
+5. **High-resolution CT** when crackles, a low total capacity or a low DLCO point to the lung tissue. A plain X-ray rarely names the disease.
 
 **Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden: salbutamol 4 to 6 hours, ipratropium 12, formoterol or salmeterol 24, tiotropium 36 to 48. Inhaled steroids go on. **Weigh the risk first** in the first 4 weeks after an operation on brain, chest or abdomen, in the first week after an infarction or an eye operation, and with a pneumothorax or an unstable heart<span class="study-source-link"> (ATS and ERS, 2019)</span>.
 
@@ -102,7 +102,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 | What you find | Think of |
 |---|---|
 | A three-density pattern on CT, with trapped air. Birds, feather bedding or hay, at home too. | **Hypersensitivity pneumonitis.** Take the source away. In severe or scarring disease prednisone may help. |
-| A wide esophagus. Raynaud, joints, skin, dry eyes and mouth. | **Connective tissue disease** |
+| A dilated esophagus. Raynaud, joints, skin, dry eyes and mouth. | **Connective tissue disease** |
 | Pleural plaques | **Asbestos** |
 | Amiodarone, nitrofurantoin, methotrexate, chemotherapy or radiation in his history | **A drug or radiation** |
 | Large hilar nodes, nodules in the middle and upper lung | **Sarcoidosis** |
@@ -143,7 +143,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 **Nintedanib,** 150 mg twice a day:
 
 - **The first exacerbation** came later with it in one of two trials.
-- **Diarrhea** in 62% of patients, against 18% with placebo. Give fluids and loperamide at the first sign and watch the weight. If it goes on, 100 mg twice a day. Stop when he does not bear that either, or when severe diarrhea goes on.
+- **Diarrhea** in 62% of patients, against 18% with placebo. Give fluids and loperamide at the first sign and watch the weight. If it goes on, 100 mg twice a day. Stop when he does not tolerate that either, or when severe diarrhea goes on.
 - **Bleeding:** watch him closely when he also takes a full anticoagulant, such as apixaban.
 - **Liver:** test it before the start, regularly in the first 3 months, and later from time to time. Stop the drug when ALT is above 3 times the upper limit with jaundice or other signs of liver injury, or above 5 times without them. Between 3 and 5 times without signs, pause it or give 100 mg twice a day.
 
@@ -179,7 +179,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 **Other scarring lung diseases** that get worse despite treatment get nintedanib too. Worse means two of three within a year, with no other cause: the symptoms, the CT, the lung function. For the lung function that is a loss of 5 points of predicted FVC or 10 points of predicted DLCO<span class="study-source-link"> (ATS, ERS, JRS and ALAT, 2022)</span>.
 
 - **Rheumatoid arthritis, mostly scars:** an antifibrotic, and no prednisone for the lung. The drugs for the joints go on.
-- **Systemic sclerosis:** mycophenolate works as well as cyclophosphamide and is easier to bear. More than 10 mg of prednisone a day can bring on a renal crisis in a patient at high risk of one. When he gets worse, repeat the CT at once.
+- **Systemic sclerosis:** mycophenolate works as well as cyclophosphamide and is better tolerated. More than 10 mg of prednisone a day can bring on a renal crisis in a patient at high risk of one. When he gets worse, repeat the CT at once.
 
 **Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>. The dose is 18 mg twice a day. It brought diarrhea in 41% (16% on placebo) and did not lower exacerbations, admissions or deaths.
 

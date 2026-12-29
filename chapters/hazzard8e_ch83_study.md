@@ -18,7 +18,7 @@ Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days
 
 Creatinine lags behind early renal injury. Even a creatinine rise under 50% is associated with a higher long-term risk of chronic kidney disease (CKD). Patients who already have CKD are less likely to recover their function.
 
-Outcomes are better when the urine is above 400 mL/day. Oliguria is 100 to 400 mL/day. Early anuria, below 100 mL/day, suggests complete obstruction, a blocked renal artery, septic shock, severe ischemia, or severe glomerulonephritis or vasculitis.
+Outcomes are better when the urine is above 400 mL/day. Oliguria is 100 to 400 mL/day. Early anuria, below 100 mL/day, suggests complete obstruction, an occluded renal artery, septic shock, severe ischemia, or severe glomerulonephritis or vasculitis.
 
 In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common. At home, obstruction and too many drugs are more likely than in hospital.
 
@@ -94,7 +94,7 @@ A diuretic or CKD can hide the prerenal pattern. A bleeding stomach raises the B
 | Small kidneys | **Long-standing CKD**, or congenital disease<br>The damage is old, even without an earlier creatinine. |
 | Large kidneys | Polycystic disease, amyloidosis, infiltration, diabetic or HIV nephropathy<br>Large kidneys do not exclude chronic disease. |
 | Bright (echogenic) kidneys | CKD, infiltration or ATN<br>Brightness does not prove chronic disease. |
-| Poor blood flow on Doppler | Blocked renal artery or vein, or long-standing CKD<br>Also after a renal infarct. |
+| Poor blood flow on Doppler | Occluded renal artery or vein, or long-standing CKD<br>Also after a renal infarct. |
 
 ### Drugs and toxins
 
@@ -638,9 +638,9 @@ At first the eGFR may be high, above 120 mL/min/1.73 m², with a little albumin 
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1290">Hazzard p. 1290</a>; <a href="?chapter=83#p1279">Hazzard pp. 1279–1280</a>, <a href="?chapter=83#p1286">1286</a>; <a href="?chapter=99#p1576">Ch. 99 p. 1576</a>, <a href="?chapter=99#p1580">1580</a>; KDIGO CKD guideline, 2024; ADA Standards of Care 2027, section 11; European Medicines Agency metformin review, 2016</p>
 
-## Is the renal artery narrow?
+## Is there renal artery stenosis?
 
-A narrow renal artery explains 2% to 3% of all hypertension, but perhaps 40% of hypertension that resists treatment. In old patients almost 90% of it is atherosclerosis.
+Renal artery stenosis explains 2% to 3% of all hypertension, but perhaps 40% of hypertension that resists treatment. In old patients almost 90% of it is atherosclerosis.
 
 Suspect renal artery stenosis with:
 
@@ -674,7 +674,7 @@ Reserve revascularization for failed medical therapy, drug intolerance, a GFR fa
 
 | He has | Open it? | What to expect |
 |---|---|---|
-| **One narrow side, stable** | No. | No benefit over drugs. A low GFR usually does not improve. |
+| **Unilateral stenosis, stable** | No. | No benefit over drugs. A low GFR usually does not improve. |
 | **Uncontrolled pressure or intolerable drugs** | Consider it. | Better pressure or fewer drugs. |
 | **Both sides or a solitary kidney** | Refer if function falls, even with controlled pressure. | Surgery improves function in 75% to 89%. |
 | **Creatinine above 4 mg/dL, no total occlusion** | Not to save function. | The kidney tissue is usually badly damaged. |

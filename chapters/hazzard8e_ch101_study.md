@@ -44,9 +44,9 @@ HLA-B27 helps in inflammatory back pain, not in swollen hands and knees. A red, 
 
 Send a blood count, liver and kidney tests, RF, anti-CCP, ESR and CRP. Follow the disease with **ESR or CRP**, not with either antibody. If RF is very high, think of cryoglobulinemia.
 
-Early films show soft-tissue swelling, thin bone around the joint and erosions where cartilage ends. Early in RA, bone marrow edema on MRI can predict later erosions even when plain films are normal. Do not repeat MRI routinely.
+Early X-rays show soft-tissue swelling, thin bone around the joint and erosions where cartilage ends. Early in RA, bone marrow edema on MRI can predict later erosions even when plain X-rays are normal. Do not repeat MRI routinely.
 
-Erosions only in the first and second knuckle joints (MCP) point elsewhere: calcium pyrophosphate crystals, hyperparathyroidism or hemochromatosis.
+Erosions only in the first and second metacarpophalangeal joints (MCP) point elsewhere: calcium pyrophosphate crystals, hyperparathyroidism or hemochromatosis.
 
 ## Is it rheumatoid arthritis: a swollen joint first, then the points
 
@@ -61,7 +61,7 @@ Entry requires **at least 1 joint** with definite clinical synovitis. No other d
 | **ESR or CRP** | Raised: 1 |
 | **Duration** | 6 weeks or longer: 1 |
 
-**6 or more** mean definite RA. Blood tests and duration alone reach only 5. Small joints are the wrists, the knuckles (MCP), the middle finger joints (PIP), the thumb's interphalangeal joint and the toe bases (MTP).
+**6 or more** mean definite RA. Blood tests and duration alone reach only 5. Small joints are the wrists, the metacarpophalangeal joints (MCP), the proximal interphalangeal joints (PIP), the thumb's interphalangeal joint and the toe bases (MTP).
 
 **Three patients**
 
@@ -120,7 +120,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **Disease activity** is measured with a score. The SDAI adds the tender and the swollen joints (28 are examined), the rating of the patient and of the doctor (0 to 10 each) and the CRP in mg/dL. Below 3.3 is remission. The CDAI and the DAS28 are used in the same way.
 
-The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor function or erosions on the film. An early biologic has helped these patients.
+The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor function or erosions on the X-ray. An early biologic has helped these patients.
 
 1. **First drug.** In moderate or high activity give methotrexate alone, 10 to 25 mg **once a week**, with daily folic acid, also with mild, stable lung disease, nodules, or a fatty liver without fibrosis or abnormal liver tests. **Exam:** no steroid, not even short term. **Now:** ideally with a short steroid course<span class="study-source-link"> (EULAR, 2025)</span>.<br>In low activity, prefer hydroxychloroquine, then sulfasalazine, methotrexate, leflunomide.
 2. **The tablets do too little, upset her stomach or are hard to swallow.** Give methotrexate subcutaneously.
@@ -168,9 +168,9 @@ For few swollen joints, intra-articular steroid injections may be safer than ora
 
 ![Figure 101-3: Radiographic atlantoaxial subluxation, bare-area erosions, and advanced hand rheumatoid arthritis (p. 1612)](hazzard8e_ch101_figure101-3.webp)
 
-A: neck bent forward, wide gap between atlas and dens. B: knuckle erosions. C: advanced hand disease.
+A: neck bent forward, wide gap between atlas and dens. B: MCP erosions. C: advanced hand disease.
 
-**Hands.** Fingers that drift toward the little finger at dislocated knuckles mean long-standing arthritis. Even now, refer her to rheumatology for a disease-modifying drug.
+**Hands.** Ulnar deviation of the fingers with subluxed MCP joints means long-standing arthritis. Even now, refer her to rheumatology for a disease-modifying drug.
 
 **Nodules** over elbows, heels and sacrum do not by themselves reflect joint activity. Look at the joints:
 

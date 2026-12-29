@@ -32,7 +32,7 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
 - No neuroprotective drug has been proven to help in humans. Hypothermia has not been studied enough in stroke, and it brings more pneumonia.
 - Start physical, occupational and speech therapy early. Constrained movement therapy can improve a weak side even years after the stroke. An SSRI may help to prevent depression after a stroke.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> The <strong>220/120 mmHg</strong> permissive hypertension ceiling applies <em>only</em> when thrombolysis is not planned. For an acute stroke within 4.5 h presenting at 206/114 mmHg, lower BP below <strong>185/110 mmHg</strong> with IV therapy and administer thrombolysis—do not withhold thrombolysis unless hypertension stays &gt;185/110 mmHg despite treatment.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> The ceiling of <strong>220/120 mmHg</strong> (permissive hypertension) holds <em>only</em> when thrombolysis is not planned. Within 4.5 hours of the onset, lower a pressure above <strong>185/110 mmHg</strong> with IV drugs first, then give thrombolysis, and withhold it only if the pressure stays above 185/110 mmHg in spite of treatment.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3439–3443; Figs. 438-1, 438-2.</p>
 
@@ -78,7 +78,7 @@ Without ATP the ion pumps stop, and sodium and calcium enter the cells. Glutamat
 - **Anticoagulation in the acute stroke:** Do **not** give heparin routinely in atherothrombotic stroke. It brings no benefit and more bleeding. In arterial dissection it is probably no better than aspirin.
 - The **exception is venous sinus thrombosis**: IV heparin lowers illness and death there, **even when there is intracranial bleeding**.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Age &gt;65, prior stroke 12 months ago, or GI bleeding / major surgery <strong>3 months</strong> ago are <em>not</em> contraindications to IV rtPA in Table 438-1—the strict windows are <strong>14 days</strong> for major surgery and <strong>21 days</strong> for GI bleeding.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> A high age, a stroke a year ago, or gastrointestinal bleeding or major surgery some months ago are <em>not</em> contraindications to IV rtPA in Table 438-1, because its strict windows are <strong>14 days</strong> after major surgery and <strong>21 days</strong> after gastrointestinal bleeding.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3440–3443, 3447, 3452; Figs. 438-2, 438-3; Table 438-1.</p>
 
@@ -149,7 +149,7 @@ Evaluate a TIA as urgently as a stroke. Harrison puts the risk of stroke at **10
 
 The Harrison authors continue **dual antiplatelet therapy for 21 to 30 days**, then aspirin alone at **81 mg daily**. Current American guidance gives both for **21 days** after a minor stroke (NIHSS 3 or less) or a high-risk TIA (ABCD² 4 or more).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Do not award the ABCD² blood pressure point for a medical history of hypertension alone—score <strong>+1</strong> only if the <strong>presenting BP</strong> exceeds 140/90 mmHg, as Harrison prints it. In the original score 140 or 90 already counts.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Give the blood pressure point of ABCD² <em>not</em> for a history of hypertension, but only if the <strong>pressure on arrival</strong> is above 140/90 mmHg, as Harrison prints it. In the original score 140 or 90 already counts.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3440, 3448–3450; Table 438-5.</p>
 
@@ -213,7 +213,7 @@ The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking,
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Secondary prevention numbers: 21d / 3m / Lifelong &amp; Carotid 70-2-6</strong></summary><div class="memory-hook-body"><ul><li><strong>DAPT duration:</strong> <strong>21–30 days</strong> for TIA/minor stroke (NIHSS &lt;5); <strong>3 months</strong> for symptomatic intracranial stenosis (&gt;50%); <strong>never lifelong</strong>.</li><li><strong>OAC duration:</strong> <strong>3 months</strong> post-anterior MI with LV thrombus/dysfunction; <strong>3–6 months</strong> for provoked venous sinus thrombosis; <strong>lifelong</strong> for NVAF (CHA₂DS₂-VASc ≥2), mechanical valves (VKA), or APS (VKA).</li><li><strong>Symptomatic ICA stenosis ≥70%.</strong> Aim for <strong>CEA within 2 weeks</strong>. The perioperative risk of stroke or death must be <strong>6% or less</strong>. Prefer <strong>CEA over stenting at age ≥70</strong>.</li></ul></div></details>
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In a healthy 77-year-old with a recent TIA and 80% symptomatic ICA stenosis, do <em>not</em> defer surgery 6 weeks (early recurrence clusters in the first days) and do <em>not</em> choose stenting (periprocedural morbidity is higher than CEA at age <strong>≥70</strong>)—perform <strong>CEA within 2 weeks</strong>.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> After a recent TIA from a high-grade stenosis of the internal carotid artery do the <strong>endarterectomy (CEA) within 2 weeks</strong> and do <em>not</em> wait longer, because most strokes after a TIA come in the first 2 days, and do <em>not</em> choose stenting in an older patient, because from age <strong>70</strong> it has more morbidity.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 438, pp. 3440, 3445–3446, 3448–3452; Tables 438-3, 438-4.; ACC/AHA dyslipidemia guideline, 2026</p>
 

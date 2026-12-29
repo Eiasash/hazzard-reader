@@ -8,16 +8,16 @@ Constipation in older adults is not primarily due to age: a primary cause is **d
 
 Frequent passive leakage of watery stool may be **overflow** around retained stool, although it looks like diarrhea. Every patient who reports constipation, soils or is incontinent needs a **rectal examination**.
 
-**Exam:** In dementia with a month of watery stool, not helped by loperamide, the **rectal examination** comes first, before a film or stool tests.
+**Exam:** In dementia with a month of watery stool, not helped by loperamide, the **rectal examination** comes first, before an X-ray or stool tests.
 
 Loperamide is not for hard or infrequent stool<span class="study-source-link"> (NICE CG49)</span>.
 
 ### What the finger tells
 
 - **The rectum is full.** The impacted stool may be soft, as in patients on laxatives who do not empty well.
-- **The rectum is empty.** An empty rectum does not exclude stool higher up. If you still suspect it, take a plain abdominal film.
+- **The rectum is empty.** An empty rectum does not exclude stool higher up. If you still suspect it, take a plain abdominal X-ray.
 - **It is empty, but loose stool leaks.** Consider too high a laxative dose (lower it), a side effect of another drug, or undiagnosed bowel disease.
-- **The patient cannot report.** Much stool in the rectum or a loaded colon on the film is enough for the diagnosis.
+- **The patient cannot report.** Much stool in the rectum or a loaded colon on the X-ray is enough for the diagnosis.
 
 **How often:** in a British survey, fecal impaction was a primary reason for 27% of the admissions to acute geriatric wards.
 
@@ -69,11 +69,11 @@ That study defined retention as a **postvoid residual (PVR) over 100 mL**. <a hr
 
 Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional colonic dilatation. Excessive sympathetic tone drives it in acutely ill or postoperative frail adults. It is most common after abdominal surgery or orthopedic procedures on the pelvis, hips or knees.
 
-Expect severe distension and failure to pass flatus or stool, though some have only mild distension. On the film the **cecum measures 10 cm or more**. Air in the rectum implies that nothing blocks the colon, but a plain film cannot always tell a blockage from Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>. Peritoneal signs mean a complication.
+Expect severe distension and failure to pass flatus or stool, though some have only mild distension. On the X-ray the **cecum measures 10 cm or more**. Air in the rectum implies that nothing blocks the colon, but a plain X-ray cannot always tell a blockage from Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>. Peritoneal signs mean a complication.
 
-Constipation, Parkinson disease, long-term neuroleptics and low potassium also go with sigmoid volvulus. So imaging decides. A plain film shows sigmoid volvulus in only 60% of patients: **CT** is preferred. Exclude a blockage before you call it Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>.
+Constipation, Parkinson disease, long-term neuroleptics and low potassium also go with sigmoid volvulus. So imaging decides. A plain X-ray shows sigmoid volvulus in only 60% of patients: **CT** is preferred. Exclude a blockage before you call it Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>.
 
-**Exam:** sudden severe pain and vomiting after a hip replacement, without peritoneal signs, was **Ogilvie syndrome**, not volvulus. The film showed a widely gassy colon, not one huge loop.
+**Exam:** sudden severe pain and vomiting after a hip replacement, without peritoneal signs, was **Ogilvie syndrome**, not volvulus. The X-ray showed a widely gassy colon, not one huge loop.
 
 **Which abdominal distension is it**
 
@@ -152,7 +152,7 @@ Long straining and incomplete emptying suggest **rectal outlet delay**.
 
 | Think of | What is wrong | What you find |
 | --- | --- | --- |
-| **Rectal dysmotility** (the commonest) | The rectum contracts weakly.<br>One postulated cause is **less parasympathetic outflow** from the sacral cord. Another is an urge that is repeatedly suppressed, as in dementia. | The rectum is wide and slack, over 4 cm on the film.<br>The urge is dull. He may not feel the hard or soft stool inside. It stretches the rectum, the internal sphincter relaxes, and he soils. |
+| **Rectal dysmotility** (the commonest) | The rectum contracts weakly.<br>One postulated cause is **less parasympathetic outflow** from the sacral cord. Another is an urge that is repeatedly suppressed, as in dementia. | The rectum is wide and slack, over 4 cm on the X-ray.<br>The urge is dull. He may not feel the hard or soft stool inside. It stretches the rectum, the internal sphincter relaxes, and he soils. |
 | **Pelvic floor dyssynergia** | The **abdominal, rectoanal and pelvic floor muscles do not work together**.<br>It is commoner in younger women, but can affect older people too. | Straining is severe and long-standing, or he has Parkinson disease.<br>On manometry the anal pressure rises on straining, or falls by less than 20%. |
 | **Weak push** | The abdominal muscles are weak, as often in old age or after a stroke. | The pressure in the abdomen rises only a little on straining, as in Parkinson disease.<br>This can be the only fault: the anus may relax well. |
 | **Sacral cord or cauda equina** | Nerve damage, for example by lumbar stenosis, weakens the rectum. The outlet delay may be severe. | The anal reflex is absent, or the skin around the anus is numb. |
@@ -415,9 +415,9 @@ It must not be irritable bowel syndrome (IBS), and loose stools are rare without
 
 Over 25% of stools are types 1 and 2, under 25% types 6 and 7. In older people, diagnose it only by exclusion and after many years of symptoms.
 
-### The film
+### The X-ray
 
-Take a plain film when:
+Take a plain X-ray when:
 
 - the rectum is empty but you suspect constipation
 - you suspect a fecal impaction
@@ -425,11 +425,11 @@ Take a plain film when:
 - complaints persist despite more laxatives
 - the abdomen is distended or painful (always)
 
-For volvulus CT is preferred, because a film can miss it<span class="study-source-link"> (ASGE, 2020)</span>.
+For volvulus CT is preferred, because an X-ray can miss it<span class="study-source-link"> (ASGE, 2020)</span>.
 
-**What the film shows**
+**What the X-ray shows**
 
-| On the film | It means | What to do |
+| On the X-ray | It means | What to do |
 | --- | --- | --- |
 | No stool | Nothing to clear. | Teach what is normal. Do not increase laxatives, perhaps reduce them. |
 | Loaded rectum, clear colon | Rectal outlet delay. | Give suppositories or enemas. Do not increase laxatives, perhaps reduce them. |

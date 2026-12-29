@@ -15,15 +15,15 @@ Common atypical signs:
 - Worsening chronic disease
 - Anorexia, dehydration, or incontinence
 
-### Chest film, ultrasound or CT
+### Chest X-ray, ultrasound or CT
 
-Examination alone is unreliable, so confirm with a chest film. Initial radiographs miss signs in up to 30% of patients, especially with dehydration or neutropenia. Repeat imaging in 24 to 48 hours if suspicion remains.
+Examination alone is unreliable, so confirm with a chest X-ray. Initial radiographs miss signs in up to 30% of patients, especially with dehydration or neutropenia. Repeat imaging in 24 to 48 hours if suspicion remains.
 
-Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest film<span class="study-source-link"> (ATS, 2025, conditional)</span>.
+Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest X-ray<span class="study-source-link"> (ATS, 2025, conditional)</span>.
 
 Tap the fluid beside a pneumonia. **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
 
-CT is usually kept for an atypical film or no response to treatment.
+CT is usually kept for an atypical X-ray or no response to treatment.
 
 A patient who aspirates stomach contents, for example after vomiting, has **aspiration pneumonitis**. Many patients recover within 24 to 48 hours with supportive treatment, without antibiotics<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
@@ -69,7 +69,7 @@ SCAP (Severity of Community-Acquired Pneumonia) predicts death in hospital and t
 | **11** | Systolic below 90 mm Hg |
 | **9** | More than 30 breaths/min |
 | **6** | PaO₂ below 54 mm Hg, or PaO₂/FiO₂ below 250 |
-| **5** each | Confusion<br>Blood urea nitrogen above 30 mg/dL<br>More than one lobe or both lungs on the film<br>Age 80 or more |
+| **5** each | Confusion<br>Blood urea nitrogen above 30 mg/dL<br>More than one lobe or both lungs on the X-ray<br>Age 80 or more |
 
 Below 10 points the risk is low, 10 to 19 intermediate.
 
@@ -147,7 +147,7 @@ Transfer him for:
 - severe pneumonia
 - immunosuppression
 - he cannot take treatment by mouth
-- a complication on the film, such as pleural effusion<span class="study-source-link"> (Harrison 22e, p. 1029)</span>
+- a complication on the X-ray, such as pleural effusion<span class="study-source-link"> (Harrison 22e, p. 1029)</span>
 - worsening of an underlying disease, such as heart failure
 - the home cannot complete the treatment
 - a need for isolation, or a high risk of death without an advance directive
@@ -367,7 +367,7 @@ Failure is no stability after 3 to 4 days, or deterioration, respiratory failure
 | Think of | The patient | What you do |
 |---|---|---|
 | Slow recovery | Improves slowly after severe pneumonia, or with severe COPD or untreated heart failure. | No failure: treat the other disease. |
-| Leftover signs | Is stable, but crackles or the shadow remain. | No failure: the film clears in 4 to 12 weeks. |
+| Leftover signs | Is stable, but crackles or the shadow remain. | No failure: the X-ray clears in 4 to 12 weeks. |
 | Treatment failure | Gets worse. | Change by the culture, treat his other diseases, consider new imaging.<br>Then broaden, and think of fungi, mycobacteria and *Nocardia*. |
 | Pulmonary embolism | Has unexplained breathlessness. | Image the pulmonary arteries. |
 | A hidden tumor | Stays febrile on the right drug, and has lost weight. | New imaging. |
@@ -437,9 +437,9 @@ A healthy infected adult has a **5% to 10%** lifetime risk of active disease. Of
 
 ### How it is proved
 
-- **Chest film** in every suspected patient.
-- **Sputum smear and culture** when he has lung symptoms or a suspicious film. If no sputum comes, consider induction or bronchoscopy, weighing its risk in a frail patient. A culture may take up to 6 weeks. A negative smear does not exclude it, because the smear needs many bacilli to turn positive.
-- **Biopsy**, for example of a lymph node. **Caseating granulomas** strongly support active tuberculosis, even with a clear chest film.
+- **Chest X-ray** in every suspected patient.
+- **Sputum smear and culture** when he has lung symptoms or a suspicious X-ray. If no sputum comes, consider induction or bronchoscopy, weighing its risk in a frail patient. A culture may take up to 6 weeks. A negative smear does not exclude it, because the smear needs many bacilli to turn positive.
+- **Biopsy**, for example of a lymph node. **Caseating granulomas** strongly support active tuberculosis, even with a clear chest X-ray.
 
 ### Skin test or IGRA
 
@@ -480,7 +480,7 @@ Isoniazid harms the liver in up to **4% to 5%** of patients over 65. Below 65 it
 **Who else is treated**
 
 - A skin test that turned positive in the last 2 years
-- Signs of old tuberculosis on the film, without active disease
+- Signs of old tuberculosis on the X-ray, without active disease
 - An infected patient with HIV or drug immunosuppression
 - A patient with silicosis. The risk of active tuberculosis is higher, so the treatment is longer<span class="study-source-link"> (Harrison p. 2238)</span>.
 - A close contact or other patient at high risk: consider it even with negative tests, unless contraindicated
@@ -492,7 +492,7 @@ Isoniazid harms the liver in up to **4% to 5%** of patients over 65. Below 65 it
 - 4 months of rifampin (for isoniazid intolerance or resistance)
 - 12 weeks of isoniazid plus rifapentine, once a week<span class="study-source-link"> (Harrison 22e, p. 1402)</span>
 
-He stops the drug if new symptoms appear, above all unexplained tiredness, poor appetite or nausea.
+He stops the drug if new symptoms appear, above all unexplained fatigue, poor appetite or nausea.
 
 ### Active tuberculosis
 
@@ -505,7 +505,7 @@ Give isoniazid, rifampin, pyrazinamide and ethambutol for **2 months**, then iso
 **When it takes 9 months**
 
 - Extend continuation to 7 months (9 months total) if pyrazinamide is omitted.
-- Do the same after a cavity on the first film **and** a positive culture at 2 months.
+- Do the same after a cavity on the first X-ray **and** a positive culture at 2 months.
 
 A sputum culture still positive after **4 to 5 months** means treatment failure.
 
@@ -554,7 +554,7 @@ Less often the organism is inhaled (tuberculosis, viruses, fungi), spreads from 
 
 With age the rib cage stiffens, the breathing muscles and the immune system weaken, and the brain responds less to low oxygen and high carbon dioxide. So an older patient feels less breathless, the infection advances faster, and respiratory failure comes more easily.
 
-Heart failure, vasculitis, pulmonary infarction, a drug reaction or atelectasis can also give a new shadow on the film.
+Heart failure, vasculitis, pulmonary infarction, a drug reaction or atelectasis can also give a new shadow on the X-ray.
 
 ### Tuberculosis
 
@@ -615,7 +615,7 @@ The scars have names. A **Ghon focus** is the small first lesion in the lung, wi
 | Treating latent tuberculosis (LTBI) | Older adults: generally only if the skin test grew by 15 mm or more after a negative one.<br>Isoniazid for 9 months. Rifampin for 4 months for isoniazid resistance or intolerance. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a></span> |
 | Tuberculosis drugs and the liver | Stop all but ethambutol at bilirubin 3 mg/dL or more, or transaminases over 5 times normal (3 times with symptoms).<br>Isoniazid is toxic in up to 4% to 5% after 65.<br>Below 65 it is less than 1%. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1696">p. 1696</a></span> |
 
-Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admission; one major or three minor are enough.
+In Table 105-7 one major or three minor criteria are enough for intensive care.
 
 ![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
 
