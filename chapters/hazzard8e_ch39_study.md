@@ -203,7 +203,7 @@ Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 - **Illness:** severe infection, hypoglycemia, malnutrition.
 - **Drugs:** alcohol, benzodiazepines, opioids, antidepressants, neuroleptics. Also barbiturates and anesthetics.
 - **Surroundings:** immobility in a cold or air-conditioned room.
-- **Brain:** damage to the hypothalamus by a stroke, an injury, a tumor or hypoxemia.
+- **Brain:** damage to the hypothalamus by a stroke, an injury, a tumor or anoxia.
 
 Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroid disease or a neck scar may be the only clue. Neck irradiation can cause hypothyroidism. After pituitary surgery measure free T4 too.
 
