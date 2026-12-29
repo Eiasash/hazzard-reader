@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1124",
+      "date": "2026-12-30",
+      "changes": [
+        "Medicines, six places. Zolpidem now shows its dose for old age. Tofacitinib says which tablet is meant: 5 mg twice daily, or 11 mg extended-release once daily, also in the drug table of Rheumatoid Arthritis. The book's line on romosozumab followed by denosumab no longer stops before its result. Ketoconazole and atazanavir now say that the loss of uptake is with a proton pump inhibitor, saxagliptin and alogliptin that the lower dose is for renal impairment."
+      ]
+    },
+    {
       "version": "v1123",
       "date": "2026-12-30",
       "changes": [
