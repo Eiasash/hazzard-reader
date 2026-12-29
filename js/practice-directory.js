@@ -342,7 +342,7 @@ window.HazzardPracticeDirectory = (() => {
     [73,'V · Organ Systems and Diseases']
   ];
   // The assignment is a chapter, independent of the broader Harrison topic tags.
-  const requiredHarrison=new Set([26,382,387,433,436,437,438,439,458,459].map(n=>'ima-harrison-22e-ch'+n));
+  const requiredHarrison=new Set([...HazzardChapterLabel.requiredHarrison].map(n=>'ima-harrison-22e-ch'+n));
   function topicOptions(toc,members){
     const row=(key,name,number='')=>({id:'ch:'+key,name,number});
     const book=parts.map(([,name])=>({name:'Hazzard '+name,rows:[]}));

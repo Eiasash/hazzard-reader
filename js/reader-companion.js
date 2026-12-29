@@ -36,7 +36,7 @@ let companionGeneration=0,companionRaf=0;
 const COMPANION_CACHE_LIMIT=12;
 const COMPANION_STRIP_SEL=HazzardChapterContent.nonProseSelector+', [data-reader-metadata]:not(.study-memory),.read-opening-page-label,a.pg,button,summary,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source';
 const STUDY_ITEM_SKIP_SEL='.chapter-nav,.section-practice,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source,.printed-mark-legend,[data-study-flashcards],[data-reader-metadata]:not([data-reader-metadata="cram-panel"]):not(.study-memory)';
-const STUDY_DOC_EXCLUDED_SEL='.study-current-practice,.note,.reader-guidance,.study-test,.study-numbers,[data-study-group="exams"],[data-study-group="israel"],[data-study-group="recall"],details.study-self-check,[data-reader-metadata],.chapter-nav';
+const STUDY_DOC_EXCLUDED_SEL='.study-current-practice,.note,.reader-guidance,.study-test,.study-numbers,.study-tables,[data-study-group="exams"],[data-study-group="israel"],[data-study-group="recall"],details.study-self-check,[data-reader-metadata],.chapter-nav';
 const STUDY_DOC_EXCLUDED_H2_RE=/^(?:israeli?\s+context|in\s+israel|test\s+yourself|key\s+numbers|recall|\u05ea\u05e8\u05d2\u05d5\u05dc|\u05e1\u05d9\u05db\u05d5\u05dd)\b/i;
 const READ_DOC_EXCLUDED_SEL='.note,blockquote,.read-editorial-notes,.read-references,.read-inline-question,.read-exam-source,.read-exam-key-reveal,.read-exam-options,figure,figcaption,.table-wrap,table,[data-reader-metadata]';
 const READ_COPY_SKIP_SEL='.read-opening-page-source,.read-editorial-notes,.read-references,.read-inline-question,.chapter-nav,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.printed-mark-legend,.note,figure,figcaption,[data-reader-metadata]';

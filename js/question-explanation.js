@@ -219,17 +219,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         // Leave it and the separator outside the preceding Latin isolate.
         if(/^[ \t\u00a0]+[\u05d0-\u05ea]/u.test(text.slice(start+matchText.length)))
           matchText=matchText.replace(/(?<=[\p{Script=Latin})\]])[.,;:][ \t\u00a0]+\d+$/u,'');
-        const following=start+matchText.length;
-        // Keep a Hebrew stem's final question mark with the last Latin word.
-        // The isolate can still wrap between words, and the Hebrew block stays RTL.
-        const tail=text.slice(following);
-        const terminalQuestion=stem&&/\p{Script=Latin}[\p{Script=Latin}\p{M}\d)]*$/u.test(matchText)
-          ? tail.match(/^[ \t]*\?(?=\s*$)/u)?.[0] : null;
-        if(terminalQuestion){
-          matchText+=terminalQuestion;
-        }else if(/\([^()]*[A-Za-z][^()]*\)$/.test(matchText)){
-          matchText+=tail.match(/^[ \t]*[?!.:;,…]+(?=\s*$)/u)?.[0]||'';
-        }
+        // A closing mark belongs to the Hebrew line and stays outside this run, at its left.
         for(const [from,to,isRun] of numberListParts(matchText)||[[0,matchText.length,true]]){
           const runStart=start+from,runEnd=start+to;
           if(!isRun){output.append(slice(runStart,runEnd));continue;}
@@ -281,11 +271,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       if(block.dir==='rtl')for(const bdi of block.querySelectorAll('bdi')){
         if(!isProseNode(bdi))continue;
         const next=bdi.nextSibling;
-        if(next?.nodeType===3&&/^\s*[?!]\s*$/.test(next.data)&&bdi.classList.contains('mcq-latin-run')){
-          const terminal=document.createElement('span');terminal.className='mcq-terminal-phrase';terminal.dir='rtl';
-          bdi.before(terminal);terminal.append(bdi);terminal.append(next.data.trim());next.remove();continue;
-        }
-        if(next?.nodeType===3&&/^[.,;:!?](?=\s*[א-ת]|\s*$)/u.test(next.data)){
+        // Printed with a space before it ("MCI ?"), the mark still never starts a line alone.
+        if(next?.nodeType===3&&/^\s+[?!]\s*$/.test(next.data))next.data=next.data.replace(/^\s+/,'\u00a0');
+        if(next?.nodeType===3&&/^\u00a0?[.,;:!?](?=\s*[א-ת]|\s*$)/u.test(next.data)){
           // Keep trailing RTL punctuation outside the LTR isolate so it sits to the left of the number/Latin term.
           if(!next.data.startsWith('\u2060')){
             if(/^[.,;:!?][א-ת]/u.test(next.data)){
@@ -1200,9 +1188,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           // An LTR run can contain the bold tail of a Hebrew choice AND the start
           // of the English reason. Move only its leading bold fragments into the
           // heading. Leave the normal text and any later emphasis in the reason.
-          // A first sentence that ends in "?" was wrapped together with that tail.
-          const asked=lead.nextSibling;
-          if(asked?.classList?.contains('mcq-terminal-phrase')&&asked.firstChild?.firstChild?.nodeName==='STRONG')asked.replaceWith(...asked.childNodes);
           for(let part=lead.nextSibling;part;part=lead.nextSibling){
             if(part.nodeName==='STRONG'){
               lead.append(...part.childNodes);part.remove();continue;
@@ -1234,8 +1219,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           while(lead.nextSibling)reasoning.append(lead.nextSibling);
           if(reasoning.textContent.trim()){
             reasoning.dir=answerDirection(reasoning.textContent);
-            // An English question inside a Hebrew item keeps its mark at its own end.
-            if(reasoning.dir==='ltr')for(const end of reasoning.querySelectorAll('.mcq-terminal-phrase'))if(!/[\u05d0-\u05ea]/u.test(end.textContent))end.replaceWith(...end.childNodes);
             lead.after(reasoning);
           }
           lead.prepend(icon);

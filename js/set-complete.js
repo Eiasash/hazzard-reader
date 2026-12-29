@@ -53,7 +53,7 @@ window.HazzardSetComplete=(()=>{
     }).join('');
     return '<section class="practice-result set-complete'+(kind?' '+kind:'')+'">'+(screen?'<h1 class="practice-sr-title">'+escape(screen)+'</h1>':'')+
       '<h2 tabindex="-1">'+escape(title)+'</h2>'+
-      (score?'<p class="mcq-score-value">'+escape(score)+'</p>':'')+notes+
+      (score?'<p class="mcq-score-value">'+escape(score).replace(/(\d+) \/ (\d+) right/,'$1\u00a0/\u00a0$2\u00a0right')+'</p>':'')+notes+
       (actions?'<div class="practice-result-actions finish-actions">'+actions+'</div>':'')+below+'</section>'+
       (bar?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Previous</button></div>':'');
   }

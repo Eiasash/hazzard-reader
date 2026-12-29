@@ -88,6 +88,7 @@ body #panel :is(#cramBody) .reading-section-footer>details.reading-sources {bord
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
 }
+body #reader #copy details.reading-extra.reading-guide>summary h2 {color:inherit}
 .memory-hook .memory-aid-label {display:block;color:var(--muted);font:400 max(13px,var(--type-small))/1.5 var(--reading)}
 .memory-hook .memory-aid-label[hidden] {display:none}
 .memory-hook-body {padding-block:.4em}
@@ -221,7 +222,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   font:700 13px/18px var(--ui);text-decoration:none;
 }
 #reader .reading-finished .reading-toggle {position:relative;background:var(--pale)}
-#reader .reading-finished .reading-toggle::after {content:'✓';order:-1}
+#reader .reading-finished .reading-toggle:has(input:checked)::after {content:'✓';order:-1}
+#reader .reading-toggle:has(input:checked)>span:nth-of-type(1),#reader .reading-toggle:not(:has(input:checked))>span:nth-of-type(2) {display:none}
 #reader .reading-finished .reading-toggle:has(input:checked) {background:var(--next)}
 #reader .reading-finished .reading-toggle input {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 #reader .reading-finished .reading-toggle:has(input:focus-visible) {outline:2px solid var(--blue)}
@@ -481,6 +483,8 @@ body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 
 body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-key-number-grid] tbody tr>[data-column]::before {content:none!important}
+/* "Value" says nothing above the only value of a card (Harrison, Key numbers). */
+:is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child))::before {content:none!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}

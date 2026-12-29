@@ -270,5 +270,5 @@ window.HazzardMistakeCards = (() => {
     });
   }
 
-  return { load, savedPractice, weakSession, updatePractice, afterTopic, renderList, renderCard };
+  return { load, savedPractice, weakSession, updatePractice, topicPractice, afterTopic, renderList, renderCard };
 })();

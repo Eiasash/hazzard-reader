@@ -322,7 +322,10 @@
       if(el.matches(selector)&&(!el.matches('summary')||!el.parentElement.open)){
         u.disclosure(revealKey(el),'opened');
         // Name only printed titles of a chapter page, never text from the notebook.
-        if(view.read&&el.closest('#copy'))u.step('reveal',view.read,el.textContent.trim().slice(0,80));
+        if(view.read&&el.closest('#copy')){
+          const name=el.closest('.drug-entry')?.querySelector(':scope>summary>strong')??el;
+          u.step('reveal',view.read,name.textContent.trim().slice(0,80));
+        }
       }
       // Capture pre-existing marks too, before the reader deletes or edits one.
       if(view.read&&el.id==='markDelete')markPlace(one('#highlightEditor select')?.value);
@@ -420,15 +423,15 @@
     ['[data-cross],.is-crossed > .mcq-option','cross out'],['[data-option],[data-choice]','answer'],
     ['[data-mcq=next],[data-sim=next]','next question'],['[data-mcq=prev],[data-sim=prev]','previous question'],
     ['[data-mcq=navigate],[data-sim=grid]','question list'],['[data-review-later]','save question'],
-    ['[data-question-note-toggle]','question note'],['[data-note-done]','finish note'],['.explanation-flag button','flag explanation'],
+    ['[data-question-note-toggle]','question note'],['[data-note-done]','finish note'],['.explanation-flag>button','flag explanation'],
     ['.answer-sources>summary','answer sources'],['[data-image]','question picture'],
     ['.mcq-question a:not(.set-complete *)[href*="chapter="]','chapter from answer'],['.mcq-question a:not(.set-complete *)[target=_blank]','outside reference'],
     ['.mcq-question a:not(.set-complete *)','answer link'],['#homeQuick','Quick 4'],['[data-review-link]','today'],['.today-overdue a','overdue reviews'],
     ['[data-overdue-spread]','spread overdue'],['[data-overdue-undo]','undo spread overdue'],
-    ['[data-revision=review]','remove from reviews'],['[data-revision=undo]','undo review removal'],
+    ['[data-revision=review]','remove from reviews'],['[data-revision=review-undo]','undo review removal'],['[data-revision=undo]','undo save'],
     ...byControl('mcq',{'try-again':'try again','next-unanswered':'next unanswered','today-reset':'start today again',
       'today-reset-confirm':'confirm restart','today-reset-cancel':'cancel restart','clear-filters':'clear filters',
-      'quick-more':'four more',language:'practice language','next-questions':'next questions','review-todays-mistakes':'review mistakes','practice-result-question':'missed question',
+      'quick-more':'four more',language:'practice language','next-questions':'next questions','review-todays-mistakes':'practice what you missed','practice-result-question':'missed question',
       'redo-set':'redo set',builder:'new test',start:'start test','end-paper':'submit test','finish-paper':'confirm test',
       'leave-ask':'pause test','leave-paper':'pause and leave test','keep-paper':'continue test','resume-timed':'resume test',
       'paper-score':'test result','retry-missed':'retry missed',review:'review test',resume:'previous test',
@@ -436,10 +439,10 @@
     ...byControl('sim',{submit:'finish exam',confirm:'confirm exam',cancel:'continue exam',flag:'mark for review',
       exit:'pause exam','discard-exit':'discard exam','keep-exit':'leave exam','leave-blank':'leave blank exam',
       resume:'resume exam',review:'review answers',papers:'back to papers',retry:'retry exam save',load:'reload exam',
-      'next-flagged':'next flagged','next-wrong':'next missed','practice-missed':'practise missed',result:'exam result',
+      'next-flagged':'next flagged','next-wrong':'next missed','practice-missed':'practice what you missed',result:'exam result',
       'remove-result':'remove result'}),
     ['[data-slot]','go to question'],['[data-result-slot]','exam answer'],['[data-sim-grid-filter]','filter exam list'],
-    ['.set-complete [data-exam-sitting]','sit again'],['[data-exam-sitting]','exam sitting'],['[data-open-result],[data-past-score]','past result'],
+    ['.set-complete [data-exam-sitting]','sit again'],['[data-exam-sitting]','exam sitting'],['.sim-page:has(.sim-one-open) [data-past-score]','past paper, held by the open one'],['[data-open-result],[data-past-score]','past result'],['.sim-one-open','the open paper'],
     ['[data-sim-start] button','start exam'],['[data-timed-test]','create test'],['.test-config-link[href*="simulation="]','full past papers'],
     ['.test-config-link[href*="stats="]','choose questions'],['.test-config-link','clear test search'],
     ['.show-all','show all'],['.saved-reading a','saved reading'],['[data-set-back]','return from result'],
@@ -447,7 +450,7 @@
     ['.finish-actions a[href*="view=questions"]','next chapter questions'],['.finish-actions a[href*="chapter="]','read summary'],
     ['.finish-actions a','result link'],['.result-details a,.sim-result-chapter a','review chapter'],
     ['.question-navigator .directory-question','select from list'],['.directory-question','open question'],
-    ['.directory-start','start questions'],['[data-directory-back]','return to questions'],['.directory-topic-line','topics'],
+    ['.directory-start','start questions'],['.directory-filter-done','show filtered list'],['[data-directory-back]','return to questions'],['.directory-topic-line','topics'],
     ['.directory-topic-actions [data-all]','all topics'],['.directory-topic-actions button:last-child','accept topics'],
     ['.directory-topic-actions button','no topics'],['.directory-topic-list input','select topic'],['.directory-control','sitting filter'],
     ['.topic-performance-row','topic performance'],['.all-topics','all topics list'],['[data-card-passage]','card passage'],
@@ -766,6 +769,10 @@
       if(studyTime-recentReturn.at<20000)inc(bucket(row(),'resumes',recentReturn.name),'lookedUp');
       recentReturn=null;
     }
+    // A set is done once: when an answer of its kind was graded since its last result. A result opened again,
+    // refreshed or come back to is a screen looked at.
+    const graded=new Set();
+    const firstFinish=kind=>graded.delete(kind)||kind==='cards';
     function screen(next,info={}){
       tick();
       returned(next,info);
@@ -792,7 +799,7 @@
         // An answer closes it: Try again starts from zero.
         if(info.phase==='explanation'&&info.token)frameTimes.delete(info.token);
       }
-      if(changed||next!==name)step(info.phase||'screen',next,info.q?.id||'',info.read||'');
+      if(changed||next!==name)step(info.phase==='finished'&&!firstFinish(info.kind)?'screen':info.phase||'screen',next,info.q?.id||'',info.read||'');
       if(next==='Chapters search'&&next!==name){
         const old=searches.get('Chapters');
         if(!old||old.done)step('kept search','Chapters',old?Math.round((Date.now()-old.key)/minute):'');
@@ -817,6 +824,7 @@
     function grades(kind,source,n,firstRight,firstWrong,right,wrong){
       tick();
       if(!kind||!n)return;
+      graded.add(kind);
       const q=questions(kind,source);
       firstStudy();if(part)part.i[2]+=n;
       inc(q,'n',n);
@@ -1244,13 +1252,15 @@
     // This records an interruption, not a diagnosis of its cause. A background
     // close or a normal update ends the visit before the next launch.
     const leftKey='hazzard-visit-left';
-    let firstLaunch=true;
+    const inGuide=location.pathname.endsWith('/guide.html');
+    let firstLaunch=true,fromGuide=false;
     try{
       // A refresh, an update and a link to another page say goodbye first.
-      const left=Number(sessionStorage.getItem(leftKey));sessionStorage.removeItem(leftKey);
+      const [at,page]=(sessionStorage.getItem(leftKey)||'').split(' '),left=Number(at);sessionStorage.removeItem(leftKey);
+      fromGuide=!inGuide&&page==='guide';
       if(left&&Date.now()-left<60000)firstLaunch=false;
     }catch{}
-    addEventListener('pagehide',()=>{try{sessionStorage.setItem(leftKey,String(Date.now()));}catch{}});
+    addEventListener('pagehide',()=>{try{sessionStorage.setItem(leftKey,Date.now()+(inGuide?' guide':''));}catch{}});
     const runId=crypto.randomUUID();
     function running(on){
       if(!matchMedia('(display-mode: standalone)').matches)return;
@@ -1389,13 +1399,13 @@
       'Practice set','Settings row','Flashcard','Medicine row','Reader notice','Chapter header','Bottom tabs',
       'Question area','Marking tools','Reading area','Side panel','Home','Chapter list'];
     // First of all what lies over a page.
-    names.unshift('Back to question','Answer strip','Question note','Highlight menu');
+    names.unshift('Back to question','Answer strip','Question note','Highlight menu','Numbering strip');
     const owners=['.mcq-choice','.mcq-stem','.mcq-explanation','.mcq-feedback','.mcq-question','.mcq-topic',
       '.mcq-toolbar','.mcq-page','.reading-table-title','.reading-table-frame','.reading-table','.study-block',
       '.memory-hook','.key-numbers','.chapter-switch','.notebook-row','.chapter-row','.card-actions',
       '.practice-card','.settings-row','.flashcard','.drug-row','#readerNotice','#chapterHeader','#appTabs',
       '#mcqViewport','#markBar','#readerScroll','#panel','#desk','#library'];
-    owners.unshift('.exam-return','.answer-strip','.note-sheet-open','#highlightEditor');
+    owners.unshift('.exam-return','.answer-strip','.note-sheet-open','#highlightEditor','#numberHint');
     const target=owners.join(',');
     const placeOf=node=>{const owner=node?.closest?.(target);return names[owners.findIndex(s=>owner?.matches(s))];};
     let closingAt=-Infinity,clicked,clickedAt=-Infinity,backAt=-Infinity,headerAt=-Infinity,tapAt,waiting;
@@ -1432,6 +1442,7 @@
       if(['jump to section','guide section'].includes(label))return el.textContent.replace(/\s+/g,' ').trim().slice(0,80);
       if(el.matches('summary'))return el.parentElement.open?'close':'open';
       if(el.matches('input[type=checkbox]'))return el.checked?'on':'off';
+      if(el.closest('#appTabs'))return;
       if(el.hasAttribute('aria-expanded'))return el.getAttribute('aria-expanded')==='true'?'close':'open';
       if(el.hasAttribute('aria-pressed')&&!el.closest('.choice-chips'))return el.getAttribute('aria-pressed')==='true'?'off':'on';
     }
@@ -1498,6 +1509,7 @@
         let notebook=0;
         for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);notebook+=key.length+localStorage.getItem(key).length;}
         roomDay=cal.d;
+        try{localStorage.setItem(markKey,JSON.stringify({...JSON.parse(localStorage.getItem(markKey)),room:roomDay}));}catch{}
         step('storage',Math.round(usage/1e6),Math.round(quota/1e6),Math.round(notebook/1024),kept?'kept':'can be cleared');
       }).catch(()=>{});
     }
@@ -1508,7 +1520,8 @@
     function settled(r){
       if(!active||!name||waiting?.r!==r)return;
       if(r.cold&&!began){began=true;
-        step('start',window.HazzardRelease?.version||'',performance.getEntriesByType('navigation')[0]?.type||'',
+        if(fromGuide)step('came back','from the guide');
+        else step('start',window.HazzardRelease?.version||'',performance.getEntriesByType('navigation')[0]?.type||'',
           document.wasDiscarded?'thrown away by the phone':'',network());
         (window.requestIdleCallback||setTimeout)(room);
       }
@@ -1627,8 +1640,11 @@
     usage.track.step('pinch',fingers.kind,delta>0?'enlarge':'reduce');fingers=null;
   },{passive:true,capture:true});
   const remember=type=>keep(events,{at:stamp(),type,...context()});
+  let pressed;
   document.addEventListener('click',e=>{
-    const [el,label]=controlFor(e.target);
+    let [el,label]=controlFor(e.target);
+    if(pressed?.[0]&&pressed[0]!==el&&!pressed[0].getClientRects().length&&performance.now()-pressed.at<1500)[el,label]=pressed;
+    pressed=null;
     if(e.isTrusted){
       usage.tap(el,label,e.target,[Math.round(e.clientX),Math.round(e.clientY)]);
       window.HazzardDebug?.study?.tap(el,label);
@@ -1638,7 +1654,10 @@
     remember('tap');
   },true);
   for(const type of ['pointerdown','wheel','keydown'])addEventListener(type,e=>{
-    if(type==='pointerdown')wasMoving=performance.now()-movedAt<120;
+    if(type==='pointerdown'){
+      wasMoving=performance.now()-movedAt<120;
+      pressed=Object.assign(controlFor(e.target),{at:performance.now()});
+    }
     input++;if(e.isTrusted)usage.activity();
   },{capture:true,passive:true});
   addEventListener('scroll',()=>{
@@ -1673,14 +1692,17 @@
     }
   });
   const pending=new WeakMap();
-  function expectScroll(el,wanted,place){
-    if(!el||!Number.isFinite(wanted))return;
+  let sizedAt=0;
+  new MutationObserver(()=>{sizedAt=Date.now();}).observe(document.documentElement,{attributeFilter:['data-text-size']});
+  function expectScroll(el,wanted,place,kept){
+    if(!el||!Number.isFinite(wanted)||kept<sizedAt)return;
     const row=current,before=input;
     clearTimeout(pending.get(el));
     pending.set(el,setTimeout(()=>{
       if(row!==current||before!==input||!el.isConnected)return;
       const landed=round(el.scrollTop);
-      if(Math.abs(landed-wanted)>3){
+      // Shorter than it was when the place was kept: the end of the page is as near as it gets.
+      if(Math.abs(landed-wanted)>3&&wanted<=el.scrollHeight-el.clientHeight){
         usage.fault('scroll did not land',[round(wanted),landed]);
         keep(restores,{at:stamp(),...where,place,wanted:round(wanted),landed},12);
       }

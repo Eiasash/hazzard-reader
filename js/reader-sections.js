@@ -180,7 +180,7 @@ window.HazzardSections = (() => {
        if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
       const owner=node.parentElement.closest('summary');
       if(owner?.matches(cardTitles))return false;
-      return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
+      return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#chapter-cram,.study-tables,.chapter-exam-membership[data-exam-list-standalone]');
     });
   }
 

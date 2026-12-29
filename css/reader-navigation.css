@@ -207,6 +207,10 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
   box-sizing:border-box;min-height:44px;gap:8px;margin-block:0 6px;padding:6px 10px;
   border:1px solid var(--rule);border-radius:8px;
 }
+#mcqViewport .sim-page .sim-one-open {
+  display:block;inline-size:100%;min-block-size:44px;margin:0 0 6px;padding:6px 0;text-align:start;
+  color:var(--accent);background:none;border:0;font:500 var(--type-label)/1.4 var(--ui);
+}
 #mcqViewport .sitting-row strong {font:600 var(--type-control)/1.35 var(--ui)}
 .sitting-row small {font:500 var(--type-small)/1.35 var(--ui);white-space:nowrap}
 @media(max-width:380px) {

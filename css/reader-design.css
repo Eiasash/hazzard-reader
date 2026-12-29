@@ -162,7 +162,6 @@ body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){paddi
 #mcqViewport .sim-all-chapters>summary {display:flex;align-items:center;min-height:44px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){#statsViewport .stats-arc{animation:none}}
 
-.mcq-terminal-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline;unicode-bidi:isolate;overflow-wrap:anywhere}
 
 body #reader #copy[data-chapter-id=laws] details[data-reading-extra]>summary{direction:rtl;text-align:right}
 
@@ -235,5 +234,6 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 
 #library .search-table-row-name {display:block;font-weight:600;margin-block-end:4px}
 
-#library #harrisonGroupLabel {padding:11px 8px 6px;color:var(--title);font:700 var(--page-size)/1.35 var(--ui);border-block-end:1px solid var(--line)}
+#library .library-group-label[hidden] {display:none}
+#library .library-group-label {padding:11px 8px 6px;color:var(--title);font:700 var(--page-size)/1.35 var(--ui);border-block-end:1px solid var(--line)}
 #library [data-chapter-row^="H"] .chapter-row-context>span {font-size:11px}

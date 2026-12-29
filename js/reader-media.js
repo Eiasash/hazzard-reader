@@ -1318,7 +1318,7 @@ function layoutGrid(table){
     table.classList.add('reading-definition-grid');
   const keyNumbers=table.closest('.study-numbers'),keyNumberGrid=columns===2&&keyNumbers;
   if(keyNumberGrid)table.dataset.keyNumberGrid='';
-  if(keyNumbers||fields.every(x=>!x))table.dataset.omitHead='';
+  if(keyNumberGrid||fields.every(x=>!x))table.dataset.omitHead='';
   let carry='',span=0;
   const namedFields=new Set();
   const hebrew=/[\u05D0-\u05EA]/.test(table.rows[0]?.textContent||'');

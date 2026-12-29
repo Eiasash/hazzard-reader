@@ -14,6 +14,7 @@
 #panel #readerDebug table { table-layout:auto; margin-block-end:var(--s2); }
 #readerDebug table :is(th,td) { padding:4px 6px; overflow-wrap:anywhere; }
 #readerDebug table tr > :first-child { inline-size:46%; }
+#panel #readerDebug table th a { display:block; min-block-size:44px; padding:0; }
 #readerDebug table :is(th[scope="col"]:not(:first-child),td:not([colspan])) { white-space:nowrap; }
 #readerDebug button:focus-visible { outline:2px solid var(--focus,#8a511c); outline-offset:2px; }
 #readerUpdateProgress[role="status"]{cursor:default;pointer-events:none}
@@ -406,6 +407,8 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
 :is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}
+/* js/reader-app.js moves the page for a finger that starts on one of these bars. */
+:is(#markBar,#numberHint,#readerActions,#bottomSlot),:is(#markBar,#numberHint,#readerActions,#bottomSlot) :is(button,a) {touch-action:none}
 
 #tableViewer .table-versions:not([hidden]) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 

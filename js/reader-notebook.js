@@ -664,18 +664,18 @@ window.HazzardCreateNotebook=reader=>{
   // Keep each row inside its chapter for navigation and recovery. In Recent,
   // the chapter wrappers have no box and the rows share one reading order.
   function recentRows(box,records,ranks){
-    const {groups,older}=chapterSections(records),list=el('ul','nb-list');
+    const {groups,older}=chapterSections(records),list=el('ul','nb-list'),folds=new Map();
+    function fold(records,position,chapterHeading,title){
+      const li=el('li'),archive=el('details','nb-originals');
+      li.style.order=position;folds.set(archive,records);
+      if(chapterHeading){const heading=el('h3','nb-recent-source',title);heading.dir='auto';li.append(heading);}
+      li.append(archive);list.append(li);
+    }
     const display=sentenceGroups(records.slice().sort((a,b)=>ranks.get(a).position-ranks.get(b).position));
     const append=r=>{
       const li=row(r,display.get(r));
       const {position,chapterHeading}=ranks.get(r);
       li.style.order=position;
-      if(r.unplaced){
-        const archive=el('details','nb-originals');
-        archive.open=true;
-        archive.append(groupHeading(HazzardAnswerHighlights.EARLIER_TEXT,1),li.firstElementChild);
-        li.append(archive);
-      }
       if(chapterHeading){
         const heading=el('h3','nb-recent-source',r.group.title);
         heading.dir='auto';li.prepend(heading);
@@ -683,7 +683,13 @@ window.HazzardCreateNotebook=reader=>{
       list.append(li);
     };
     for(const {sections} of groups)for(const s of sections)s.items.forEach(append);
-    older.forEach(append);
+    let run,end;
+    for(const r of older.sort((a,b)=>ranks.get(a).position-ranks.get(b).position)){
+      const {position,chapterHeading}=ranks.get(r);
+      if(position!==end){run=[];fold(run,position,chapterHeading,r.group.title);}
+      run.push(r);end=position+1;
+    }
+    for(const [archive,records] of folds){archive.append(groupHeading(HazzardAnswerHighlights.EARLIER_TEXT,records.length));appendRows(archive,records);archive.open=!!search.value.trim();}
     box.replaceChildren(box.firstElementChild,list);
   }
   function inView(record){
@@ -782,8 +788,12 @@ window.HazzardCreateNotebook=reader=>{
       if(!run)records.push(r);
       else if(!placed.has(run)){placed.add(run);records.push(...run);}
     }
-    return new Map(records.map((record,position)=>[record,{
-      position,chapterHeading:position===0||record.group!==records[position-1].group
+    // The words of an earlier version stand at the end of their chapter's run, in one fold.
+    const runs=[];
+    for(const r of records)if(runs.at(-1)?.[0].group===r.group)runs.at(-1).push(r);else runs.push([r]);
+    const ordered=runs.flatMap(run=>[...run.filter(r=>!r.unplaced),...run.filter(r=>r.unplaced)]);
+    return new Map(ordered.map((record,position)=>[record,{
+      position,chapterHeading:position===0||record.group!==ordered[position-1].group
     }]));
   }
   async function draw(snap=null){

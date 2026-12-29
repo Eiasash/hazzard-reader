@@ -32,16 +32,23 @@ function ensureChapterRows(){
   }
   $('#chapterRows').append(frag);
   const harrison=notebookElement('li','library-group-label','Harrison');harrison.id='harrisonGroupLabel';$('#chapterRows').append(harrison);
+  const basic=notebookElement('li','library-group-label','Harrison, basic track only');basic.id='harrisonBasicLabel';$('#chapterRows').append(basic);
   const group=document.createElement('li'),fold=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
   group.id='offSyllabusGroup';summary.textContent=syllabusLabel;list.className='rows';list.id='offSyllabusRows';
   fold.append(summary,list);group.append(fold);$('#chapterRows').append(group);
   placeChapterRows($$('#chapterRows [data-chapter-row]'));
 }
+const chosenTrack=()=>HazzardScreenResume.get('questions:bank')?.track||'Subspec';
 function placeChapterRows(rows){
-   const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup'),harrison=$('#harrisonGroupLabel');
+   const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup'),harrison=$('#harrisonGroupLabel'),basic=$('#harrisonBasicLabel');
+   // On the subspecialty track the Harrison chapters of the syllabus come first.
+   basic.hidden=chosenTrack()!=='Subspec';
    for(const row of rows){
      if(excludedSyllabusChapters.has(row.dataset.chapterRow))off.append(row);
-     else normal.insertBefore(row,/^H\d+$/.test(row.dataset.chapterRow)?group:harrison);
+     else{
+       const number=/^H(\d+)$/.exec(row.dataset.chapterRow)?.[1];
+       normal.insertBefore(row,!number?harrison:basic.hidden||HazzardChapterLabel.requiredHarrison.has(number)?basic:group);
+     }
    }
 }
 function routeChapterSort(){
@@ -73,7 +80,8 @@ async function refreshLibraryMarks(){
       HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats()
     ]);
     if(reader.currentView!=='library')return;
-    const model=HazzardStats.model(stats),choice={...HazzardStats.poolChoice(),kind:'past',track:HazzardScreenResume.get('questions:bank')?.track||'Subspec'};
+    const model=HazzardStats.model(stats),choice={...HazzardStats.poolChoice(),kind:'past',track:chosenTrack()};
+    if($('#harrisonBasicLabel').hidden!==(choice.track!=='Subspec'))await sortChapterRows();
     $('#chapterPool')?.remove();
 
     const counted=[];

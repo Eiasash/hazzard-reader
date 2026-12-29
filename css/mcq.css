@@ -97,6 +97,9 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 .mcq-short-bracket,.mcq-bracket-edge{white-space:nowrap}
 :is(.mcq-stem,.mcq-option) .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
+/* A bracket that ends the line stays with the closing mark after it. */
+:is(.mcq-stem,.mcq-option) .mcq-latin-run>.mcq-short-bracket:last-child{display:inline}
+.mcq-stem .mcq-latin-run>.mcq-short-bracket:last-child{white-space:nowrap}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */
 .mcq-explanation table{max-inline-size:100%}

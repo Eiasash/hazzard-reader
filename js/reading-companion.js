@@ -234,9 +234,9 @@ window.HazzardRouter=(()=>{
     if(index<0)go(fallback,{replace:true});else stepTo(index);
   }
   // A Back to button: the nearest earlier visit to that screen, where it was left; opened anew when there is none.
-  function returnTo(href){
+  function returnTo(href,options){
     const target=canonical(new URL(href,location.href)).href,index=entryBefore(trail.cursor,url=>url.href===target);
-    if(index<0)go(target);else stepTo(index);
+    if(index<0)go(target,options);else stepTo(index);
   }
   // Native Back can first land on an intermediate visit or a Weak spots question.
   function passFinishedSet(){
@@ -253,7 +253,7 @@ window.HazzardRouter=(()=>{
   }
   // Header and browser Back step to the previous question and keep the set's own entry;
   // from a question opened from a list row it returns to the list (HazzardMCQ.openedFromList), and from the answers of a
-  // finished test to its result.
+  // finished test or a question of the Missed list to its result.
   function stepBackInsideSet(url){
     // Android Back can traverse history before a non-modal sheet gets a close request.
     const topics=document.querySelector('.directory-topic-sheet[open]');
@@ -264,8 +264,9 @@ window.HazzardRouter=(()=>{
     const outgoing=trail.entries[trail.cursor],host=document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden],[data-paper-answers])');
     if(!host||finishedSet()||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic')||window.HazzardMCQ?.openedFromList(outgoing.url))return false;
     const prev=host.querySelector('.mcq-actions [data-mcq=prev]:not(:disabled)');
-    if(!prev)return false;
-    if(url)keepSetEntry(url,()=>{if(prev.isConnected)prev.click();});else prev.click();
+    const step=host.toResult?.()||prev&&(()=>{if(prev.isConnected)prev.click();});
+    if(!step)return false;
+    if(url)keepSetEntry(url,step);else step();
     return true;
   }
   function isTransientSheetUrl(href){

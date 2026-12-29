@@ -54,8 +54,9 @@
       const target=document.getElementById(link.hash.slice(1));
       if(target){showPictures(target);target.focus({preventScroll:true});}
     });
-    const saved=HazzardScreenResume.get('guide');
-    const target=steps.find(section=>section.id===(location.hash?location.hash.slice(1):saved));
+    // Left on its last step it was read to its end: it opens at the top again.
+    const end=steps.at(-1).id,saved=HazzardScreenResume.get('guide');
+    const target=steps.find(section=>section.id===(location.hash?location.hash.slice(1):saved===end?'':saved));
     showPictures(target||steps[0]);
     const picture=(target||steps[0])?.querySelector('.guide-'+root.dataset.theme);
     if(picture){
