@@ -992910,6 +992910,12 @@
       "locator": "p. 583",
       "firstSix": "TABLE 39-2 POTENTIALLY REVERSIBLE FACTORS CONTRIBUTING",
       "sha256": "54559e54981e70bd42b8cfb9e704a278a9b8c0cdc494ab3b49ec0966d092afb8"
+    },
+    "study/101s/row/b146370fab7abf569006@b146370fab7abf569006ebf9a465a23b1f5f7e47c08b4cb33de87f3d44d6746f": {
+      "source": "guidelines/FDA-label-Xeljanz-tofacitinib-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage Adult Patients with",
+      "sha256": "deb284ac5007e1d8eb56726162f9680ac14bf3c57dff8fbda51b179983b750ff"
     }
   },
   "corrections": {
@@ -1029127,7 +1029133,7 @@
     },
     "study/101s": {
       "issue": "t8-2712/s101/101s",
-      "change": "46f202624f8efea3c9238d4c512c506bcfccfadb3d3f5c647b773cde670608ff"
+      "change": "f7b9df782757640245bdb7dad5b464d1ccc592146df3fa4f670e53f032562f39"
     },
     "study/102s": {
       "issue": "back2-2712/j/102s",
