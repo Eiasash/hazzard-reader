@@ -2735,7 +2735,7 @@
     ["90s", "key", "Bone drugs for metastases", "Zoledronic acid is the only", "in severe renal impairment.", "Advanced prostate cancer · Bone metastases"]
   ],
   "zolpidem": [
-    ["44s", "line", "", "Zolpidem: 5 mg, or 6.25 mg", null, "For sleep: dose in old age"],
+    ["44s", "line", "", "5 mg, or 6.25 mg", "extended-release", "For sleep: dose in old age"],
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null],
     ["44s", "line", "", "After even one complex", "or eszopiclone again.", null]
   ],
