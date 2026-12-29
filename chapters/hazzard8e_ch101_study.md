@@ -488,12 +488,12 @@ Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most
 | **Abatacept** | T-cell costimulation blocker | 500–1,000 mg IV at weeks 0, 2, 4, then every 4 weeks; or single IV load then 125 mg SC weekly | Increased infection risk, injection-site or infusion reaction, COPD exacerbation |
 | **Tocilizumab** | IL-6 blocker | 4–8 mg/kg IV every 4 weeks; or 162 mg SC every other week or weekly | Increased infection risk, myelosuppression, hepatotoxicity, hyperlipidemia |
 | **Rituximab** | B-cell depletion | 1,000 mg IV at weeks 0 and 2, repeated when arthritis becomes active (average every 6 months) | Increased infection risk, progressive multifocal leukoencephalopathy (PML), tumor lysis syndrome |
-| **Tofacitinib** | JAK inhibitor | 11 mg PO daily | Increased risk of MACE, VTE, infections, and overall mortality |
+| **Tofacitinib** | JAK inhibitor | 5 mg PO twice daily, or 11 mg extended-release PO once daily | Increased risk of MACE, VTE, infections, and overall mortality |
 | **Baricitinib** | JAK inhibitor | 2 mg PO daily | Increased risk of MACE, VTE, infections, and overall mortality |
 | **Upadacitinib** | JAK inhibitor | 15 mg PO once daily | Increased risk of MACE, VTE, infections, and overall mortality |
 | **Anakinra** | IL-1 blocker | 100 mg SC daily (100 mg SC every other day in severe kidney disease) | Increased infection risk, injection-site reaction |
 
-<p class="section-sources">Sources: Ham's 8e, pp. 425–427; Hazzard p. 1618; ACR 2022 glucocorticoid-induced osteoporosis guideline</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 425–427; Hazzard p. 1618; Xeljanz (tofacitinib) label (FDA), 2026; ACR 2022 glucocorticoid-induced osteoporosis guideline</p>
 
 ### Systemic lupus erythematosus and late-onset lupus
 

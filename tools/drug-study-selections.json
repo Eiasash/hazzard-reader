@@ -104,7 +104,7 @@
     ["H384s", "key", "Allopurinol starting dose (standard vs eGFR <30 mL/min)", "≤100 mg/d vs 50 mg/d", null, null]
   ],
   "alogliptin": [
-    ["99s", "line", "", "Saxagliptin and alogliptin also", null, null],
+    ["99s", "line", "", "Saxagliptin and alogliptin also", null, "In renal impairment"],
     ["99s", "row", "DPP-4 inhibitors (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin)", "Urticaria / angioedema; possible", null, "+"]
   ],
   "alprazolam": [
@@ -215,7 +215,7 @@
     ["12s", "key", "Drugs Beers says not to start", "Aspirin for primary prevention. A", null, null]
   ],
   "atazanavir": [
-    ["85s", "line", "", "Ketoconazole and atazanavir: half", "more is lost.", null]
+    ["85s", "line", "", "Ketoconazole and atazanavir: half", "more is lost.", "With a proton pump inhibitor"]
   ],
   "atenolol": [
     ["76s", "hook", "", "Atenolol is not a proven", null, null]
@@ -1332,7 +1332,7 @@
     ["28s", "row", "Ketamine", "Dissociative anesthesia, hallucinations (cut by", null, "@"]
   ],
   "ketoconazole": [
-    ["85s", "line", "", "Ketoconazole and atazanavir: half", "more is lost.", null]
+    ["85s", "line", "", "Ketoconazole and atazanavir: half", "more is lost.", "With a proton pump inhibitor"]
   ],
   "ketorolac": [
     ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "Avoid indomethacin and ketorolac.", "", null],
@@ -2263,7 +2263,7 @@
     ["38s", "line", "", "Trials of saw palmetto show", "avoid sexual side effects.", "Lower urinary tract symptoms"]
   ],
   "saxagliptin": [
-    ["99s", "line", "", "Saxagliptin and alogliptin also", null, null],
+    ["99s", "line", "", "Saxagliptin and alogliptin also", null, "In renal impairment"],
     ["99s", "row", "DPP-4 inhibitors (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin)", "Urticaria / angioedema; possible", null, "+"]
   ],
   "scopolamine": [
@@ -2530,7 +2530,7 @@
     ["100s", "hook", "", "With a high risk of", null, "Giant cell arteritis"]
   ],
   "tofacitinib": [
-    ["101s", "row", "Tofacitinib", "11 mg PO daily", null, "Rheumatoid arthritis: usual dose"],
+    ["101s", "row", "Tofacitinib", "5 mg PO twice daily, or", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
   ],
   "tolazamide": [
@@ -2735,9 +2735,9 @@
     ["90s", "key", "Bone drugs for metastases", "Zoledronic acid is the only", "in severe renal impairment.", "Advanced prostate cancer · Bone metastases"]
   ],
   "zolpidem": [
+    ["44s", "line", "", "Zolpidem: 5 mg, or 6.25 mg", null, "For sleep: dose in old age"],
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null],
-    ["44s", "line", "", "After even one complex", "or eszopiclone again.", null],
-    ["44s", "line", "", "If he stays on", null, null]
+    ["44s", "line", "", "After even one complex", "or eszopiclone again.", null]
   ],
   "zopiclone": [
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null]
