@@ -442,7 +442,7 @@ def snippet(text,hit,limit=210):
                     right+=1
         return text[left:right].strip()
     sentences=list(re.finditer(r'(?<=[.!?])\s+(?=[A-Zא-ת0-9])',text))
-    boundaries=[0]+[m.end() for m in sentences if not re.search(r'\b(?:p|pp|fig|table|e\.g|i\.e)\.$',text[:m.start()],re.I)]+[len(text)]
+    boundaries=[0]+[m.end() for m in sentences if not re.search(r'\b(?:p|pp|fig|table|st|e\.g|i\.e)\.$',text[:m.start()],re.I)]+[len(text)]
     index=max(0,bisect_right(boundaries,start)-1)
     a,b=boundaries[index],boundaries[min(index+1,len(boundaries)-1)]
     if b-a<=limit and end<=b:
@@ -463,7 +463,7 @@ def sentence_excerpt(text,hit):
     breaks=[0]
     for m in re.finditer(r'(?<=[.!?])\s+',text):
         prefix=text[max(0,m.start()-20):m.start()]
-        if re.search(r'\b(?:p|pp|fig|eq|vol|vs|no|dr|mr|mrs|e\.g|i\.e|et al)\.$',prefix,re.I):
+        if re.search(r'\b(?:p|pp|fig|eq|vol|vs|no|st|dr|mr|mrs|e\.g|i\.e|et al)\.$',prefix,re.I):
             continue
         breaks.append(m.end())
     left=breaks[bisect_right(breaks,start)-1]
