@@ -2,6 +2,24 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1122",
+      "date": "2026-12-29",
+      "changes": [
+        "Home: when the day’s questions are done, the Today button says Done. The card in Practice then shows the same score as the day’s result, and the result also tells how many of the new questions you got right first time.",
+        "A swipe down that starts on Back to question or on the title no longer loads the page anew in the middle of your reading.",
+        "Pull down at the top of a page: if you already have the newest version, it says so.",
+        "Hold the app’s icon and open Today or Next questions: Back now goes to the question before and no longer closes the app.",
+        "Weak: a topic shows the same percentage as in Chapters, your first tries on its exam questions.",
+        "In a set you have started, List says how many of its questions are done, for example 4 of 12.",
+        "Revision: Sections numbers Key numbers, Memory hooks and Tables in the order of the page. One printed table each in Dementia, Urinary Tract Infections and Hematologic Malignancies shows its column names in words, as in the Book.",
+        "Backup: the name of a new file begins with the day and the time, so that you can tell your files apart when you restore one.",
+        "When a phone switches off in the middle of saving, one damaged safety copy no longer stops all the later ones. A damaged study log starts again and says how much was lost.",
+        "Medicines, warfarin and ginkgo: the passage on St. John’s wort is no longer cut off in the middle.",
+        "Ischemic Stroke (Harrison), Summary: the four Exam traps stand again word for word as before the last update, with every number.",
+        "Nine explanations corrected where the last update had put a wrong or less exact word, for example the old blood smear in the question on Pelger-Huet cells, and the low glucose before supper in the question on insulin during dialysis."
+      ]
+    },
+    {
       "version": "v1121",
       "date": "2026-12-29",
       "changes": [
