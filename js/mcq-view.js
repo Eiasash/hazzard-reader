@@ -1185,6 +1185,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             nextNote='<p class="meta">Next scheduled review: '+label+'.</p>';
           }
         }
+        // The card of the day gives this score. The day's first tries, from every set, stand here once.
+        const firstTries=todayMode&&!bonusMode?HazzardMCQ.dailyScore():'';
+        if(firstTries)nextNote='<p class="meta">'+firstTries+'</p>'+nextNote;
         // A directory list can be long and partly answered: its result counts the questions answered.
         const scored=directoryPick?list.filter(doneInSet):list;
         const result=setScore(scored);
@@ -1315,7 +1318,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const resultMessage=shown?resultText():'';
        const fixedSession=mockMode||directoryRun||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
        const numerator=(position+1).toLocaleString('en-GB'),denominator=list.length.toLocaleString('en-GB');
-       const navigatorLabel=HazzardIcon('list')+'List'+(fixedSession?' · '+numerator+' / '+denominator:'');
+       // A set answered from blank counts what is done, as Today does. Elsewhere the place in the list is what matters.
+       const countsDone=freshSitting()&&!savedOnly;
+       const listText=()=>countsDone?questionListLabel(list.filter(doneInSet).length,list.length):'List'+(fixedSession?' · '+numerator+' / '+denominator:'');
+       const navigatorLabel=HazzardIcon('list')+'<span>'+listText()+'</span>';
        const meter=savedOnly?'<progress class="question-position" max="'+list.length+'" value="'+(position+1)+'" aria-label="Question position"></progress>':'';
         const navigator=todayMode||timedRun()?'':meter+listButton(navigatorLabel);
         const topicLabel=timedRun()?'':questionTopic(q)||chapterLabel(q,chapterTitles);
@@ -1334,6 +1340,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+lastLine+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the '+(mockMode?'test':'paper')+' ends.</p>':'')+(showExplanation?explanationSection(q,order)+citationHTML(q):'');
       if(keepQuestion){
         if(todayMode)refreshTodayHeader(list);
+        else if(countsDone)content.querySelector('.question-counter span').textContent=listText();
         if(mockMode){
           const count=host.querySelector('.paper-progress > span:not([data-mock-clock])');
           if(count)count.textContent=HazzardMCQ.measure(list,stateFor).done+' answered';

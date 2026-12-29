@@ -56,6 +56,9 @@
   // Read before the router starts; the marker is removed at once so a later reload does not repeat it.
   const updateFellBack=!!history.state?.hazzardUpdateFallback;
   if(updateFellBack)try{const {hazzardUpdateFallback,...state}=history.state;history.replaceState(state,'');}catch{}
+  // A pull that found nothing newer says so after its reload.
+  const nothingNewer=history.state?.hazzardNewest===VERSION;
+  if(history.state?.hazzardNewest)try{const {hazzardNewest,...state}=history.state;history.replaceState(state,'');}catch{}
   const FALLBACK_NOTICE='Updated. Offline copy still downloading; stay online until it says Available offline.';
   function start() {
     const updateButton = document.createElement('button');
@@ -77,6 +80,12 @@
     let metrics=null, rebuilding=false, retryRebuild=false, downloadSize=null, packSizeRequest;
     // Set when an update had to activate online before its offline copy was complete (kept across the reload in history.state).
     let fallbackNotice=updateFellBack;
+    let newest=false;
+    const pill=nothingNewer&&document.getElementById('pullRefresh');
+    if(pill){
+      pill.textContent='Newest version · '+VERSION;pill.dataset.said='';pill.hidden=false;
+      setTimeout(()=>{if('said' in pill.dataset)pill.hidden=true;},3000);
+    }
     // Snapshot on navigation so the manual download itself never reads notebook storage.
     let recent=[];
     function rememberPriorities(){
@@ -420,7 +429,7 @@
       if(!reg.installing){
         let timer;
         try{
-          await Promise.race([reg.update(),new Promise(resolve=>{timer=setTimeout(resolve,4000);})]);
+          newest=await Promise.race([reg.update().then(()=>!reg.installing&&!reg.waiting&&!reloadOnly()),new Promise(resolve=>{timer=setTimeout(resolve,4000);})])===true;
         }finally{clearTimeout(timer);}
       }
       // Installation includes pack verification. Keep serving the current
@@ -456,6 +465,7 @@
       const cancel=()=>request.abort();
       for(const type of ['pointerdown','keydown','pagehide','visibilitychange'])
         addEventListener(type,cancel,{signal,capture:true});
+      newest=false;
       try{await checkNow(signal);}catch{retryWhenVisible();}
       const interrupted=signal.aborted||location.href!==page||document.hidden;
       request.abort();
@@ -549,6 +559,7 @@
           return;
         }
         if (fellBack) try { HazzardScreenResume.keep({hazzardUpdateFallback: true}); } catch {}
+        else if (pull && newest) try { HazzardScreenResume.keep({hazzardNewest: VERSION}); } catch {}
         location.reload();
       } catch (error) {
         HazzardHealth.error('update activation',error);

@@ -483,8 +483,13 @@ function columnFootnote(cell){
 }
 // Study pages are typed in mixed case, so a word in capitals there is an
 // abbreviation, also when it is the whole column name (DKA beside Check). Only the headings of the printed book need the lowercase form.
+// The letter of a footnote, a unit and CrCl are small there as well.
+const smallInCapitals=/(?<![\p{L}\p{N}])(?:CrCl|eGFR|(?:mc|[mcdkµμ])?[gL]|min|hr?|mm|cm|mmol|mEq|mmHg)(?![\p{L}\p{N}])/gu;
 function typedHeading(cell,text){
-  return /s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&/\p{Ll}/u.test(text+(cell.parentElement?.textContent||''));
+  if(!/s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||''))return false;
+  const row=(cell.parentElement?.matches('tr')?cell.parentElement:cell).cloneNode(true);
+  for(const letter of row.querySelectorAll('sup'))letter.remove();
+  return /\p{Ll}/u.test((row.textContent||text).replace(smallInCapitals,''));
 }
 const printLocator=/\s*(?:\bon\s+)?(?:\bpp?\.\s*\d+(?:\s*[–-]\s*\d+)?(?:,\s*\d{2,4}(?:\s*[–-]\s*\d+)?)*|\b(?:Harrison\s+)?(?:Tables?|Figs?\.|Figures?)\s*\d+-\d+[A-Z]?(?:\s*(?:,|to|and|&|–)\s*\d+-\d+[A-Z]?)*)/g;
 function columnLabel(cell){
@@ -498,7 +503,9 @@ function columnLabel(cell){
   return typedHeading(cell,text)?text:sentenceCaseHeading(text);
 }
 function renderColumnCase(cell){
-  const text=tableText(cell);
+  const bare=cell.cloneNode(true);
+  for(const letter of bare.querySelectorAll('sup'))letter.remove();
+  const text=tableText(bare);
   if(typedHeading(cell,text)||sentenceCaseHeading(text)===text||cell.querySelector('.table-case-word'))return;
   const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT),parts=[];
   while(walker.nextNode())parts.push(walker.currentNode);

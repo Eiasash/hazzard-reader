@@ -442,7 +442,7 @@
       'next-flagged':'next flagged','next-wrong':'next missed','practice-missed':'practice what you missed',result:'exam result',
       'remove-result':'remove result'}),
     ['[data-slot]','go to question'],['[data-result-slot]','exam answer'],['[data-sim-grid-filter]','filter exam list'],
-    ['.set-complete [data-exam-sitting]','sit again'],['[data-exam-sitting]','exam sitting'],['.sim-page:has(.sim-one-open) [data-past-score]','past paper, held by the open one'],['[data-open-result],[data-past-score]','past result'],['.sim-one-open','the open paper'],
+    ['.sim-page:has(.sim-one-open) :is([data-past-score],:disabled)','past paper, held by the open one'],['.set-complete [data-exam-sitting]','sit again'],['[data-exam-sitting]','exam sitting'],['[data-open-result],[data-past-score]','past result'],['.sim-one-open','the open paper'],
     ['[data-sim-start] button','start exam'],['[data-timed-test]','create test'],['.test-config-link[href*="simulation="]','full past papers'],
     ['.test-config-link[href*="stats="]','choose questions'],['.test-config-link','clear test search'],
     ['.show-all','show all'],['.saved-reading a','saved reading'],['[data-set-back]','return from result'],
@@ -506,7 +506,7 @@
     ['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
     ['#examDatePick','calendar'],['#examDateClear','clear exam date'],['#examDateSave','save exam date'],
     ['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
-    ['#settingsAdvanced a','diagnostics'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
+    ['#settingsAdvanced a','diagnostics'],['#readerDebug table a','weak topic'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
     ['#backupNotebook','save backup'],['#sendNotebook','send backup'],['#confirmBackupSent','confirm backup'],
     ['#backupNoteProceed','continue backup'],['#backupNoteWarning button','cancel backup'],['#restoreNotebook','restore backup'],
     ['#backupKeptItems summary','backup details'],['[data-panel=backup]','backup settings'],['[data-storage-fresh]','start fresh'],
@@ -523,10 +523,10 @@
     ['#notebook button','notebook action'],['dialog button','dialog action'],
     ['button,[role=button]','reader control']
   ];
+  const nameOf=el=>controls.find(([selector])=>el.matches(selector))?.[1]||'reader control';
   function controlFor(target){
     const el=target?.closest?.('button,a[href],summary,[role=button],[role=link],select,input,textarea,[data-mark-key],[data-answer-highlight],[data-range],[data-marked],#fastScrollTrack');
-    if(!el||el.disabled)return [];
-    return [el,controls.find(([selector])=>el.matches(selector))?.[1]||'reader control'];
+    return !el||el.disabled?[]:[el,nameOf(el)];
   }
   // The clock is monotonic. Only the calendar and the gap across a restart use wall time.
   // A running visit needs no timer. On the next event, charge at most the first idle minute.
@@ -636,6 +636,14 @@
       if(!s.checked){inc(bucket(row(),'x',s.box),'check');s.checked=true;}
     }
     function heading(){return focus.reduce((a,b)=>!a||b.share>a.share?b:a,null)?.title}
+    // Medicines has no printed sections: the medicine that is open, else the letter the list stands at.
+    function medicine(){
+      if(meta.read!=='Medicines/Book')return;
+      const open=[...document.querySelectorAll('#copy .drug-entry[open]')].at(-1);
+      if(open)return open.querySelector(':scope>summary>strong')?.textContent.trim().slice(0,80);
+      const top=document.getElementById('readerScroll').getBoundingClientRect().top;
+      return [...document.querySelectorAll('#copy [id^="drug-letter-"]')].findLast(h=>h.getBoundingClientRect().top<=top+80)?.textContent.trim().slice(0,3);
+    }
 
     const row=(d=cal.d)=>data.days[d]||={d};
     const screenRow=()=>bucket(row(),'s',name);
@@ -708,7 +716,7 @@
       if(meta.read&&!meta.read.endsWith('/Questions')){
         if(!visit.studied&&visit.ms+ms>=readyToRead){
           readNow(meta.read.split('/')[0]);
-          step('read',meta.read,heading());visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
+          step('read',meta.read,heading()||medicine());visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
           part.i[7]+=visit.ms;
         }
         if(visit.studied)part.i[7]+=ms;
@@ -1081,8 +1089,9 @@
         // A page that vanished before commit can return through this tab
         // after another window has already folded its pending counters.
         if(db.receipts?.includes(batch.receipt))return db;
-        db.receipts=[...(db.receipts||[]).slice(-31),batch.receipt];
+        db.receipts=[...(db.receipts||[]).slice(-63),batch.receipt];
       }
+      if(batch.left&&db.foreground===batch.left)delete db.foreground;
       updateCutoffs(db,batch);
       const get=d=>db.days[d]||={d};
       for(const r of Object.values(batch.days))merge(get(r.d),r);
@@ -1152,49 +1161,89 @@
       for(const batch of rows)if(batch.sits)saved=add(saved,batch,cal.d);
       return saved;
     }
-    // WebKit may cancel an IndexedDB transaction when replacing the
-    // document. Keep a tab-local copy of just the uncommitted counts until
-    // that transaction (or its replay in this tab) completes.
-    const pendingKey='hazzard-usage-pending';
-    function forgetPending(receipt){
+    // A transaction can die with its page: WebKit cancels it when the document is replaced, and Android when Back closes
+    // the installed app. Keep the counts that are not in the log yet in localStorage, which outlives both, a few batches
+    // of each window at most, until their transaction (or their replay at a later start) is through.
+    const pendingKey='hazzard-usage-pending',ownPending=pendingKey+':'+crypto.randomUUID(),unsettled=new Map();
+    function savePending(){
       try{
-        const raw=sessionStorage.getItem(pendingKey);
-        if(!receipt||raw&&JSON.parse(raw).receipt===receipt)sessionStorage.removeItem(pendingKey);
+        const raw=unsettled.size?JSON.stringify([...unsettled.values()]):'';
+        if(raw&&raw.length<60000)localStorage.setItem(ownPending,raw);else localStorage.removeItem(ownPending);
+      }catch{} // The notebook comes first.
+    }
+    function keepPending(batch){
+      unsettled.set(batch.receipt,batch);
+      while(unsettled.size>6)unsettled.delete(unsettled.keys().next().value);
+      savePending();
+    }
+    function forgetPending(receipt){if(unsettled.delete(receipt))savePending();}
+    // What earlier windows left behind: [where it stands, its text, its batches].
+    function leftPending(){
+      const found=[];
+      for(const box of [localStorage,sessionStorage])try{
+        for(const key of Object.keys(box)){
+          if(!key.startsWith(pendingKey)||key===ownPending)continue;
+          const raw=box.getItem(key);let list=[];
+          try{list=[JSON.parse(raw)].flat().filter(b=>b?.receipt&&Array.isArray(b.sits)&&b.days);}catch{}
+          for(const batch of list)restrict(batch);
+          found.push([box,key,raw,list]);
+        }
       }catch{}
+      return found;
+    }
+    function dropPending(found){
+      // A window that is still open may have written its next batch in the meantime.
+      for(const [box,key,raw] of found)try{if(box.getItem(key)===raw)box.removeItem(key);}catch{}
     }
     // A full phone can throw this database away and leave the notebook. A small marker beside the notebook knows how much
     // log there was, so the next save says that it is gone instead of going on from nothing in silence.
     const markKey='hazzard-usage-mark-v1';
-    let roomDay;
-    try{roomDay=JSON.parse(localStorage.getItem(markKey))?.room;}catch{}
+    const readMark=()=>{try{return JSON.parse(localStorage.getItem(markKey))||{};}catch{return {};}};
+    const writeMark=mark=>{try{localStorage.setItem(markKey,JSON.stringify(mark));}catch{}};
+    let roomDay=readMark().room;
+    // A phone that dies in the middle of a write can leave the joined log unreadable for good. Nothing could be added to it
+    // then, and nobody would know. Once that has gone on for a minute the record is given up: the rows beside it go on, and
+    // the marker says how much is lost. A passing trouble never costs the log.
+    async function join(work){
+      try{return await H.usage('merge',work);}
+      catch(error){
+        if(!HazzardUnreadable(error))throw error;
+        const mark=readMark(),now=Date.now();
+        if(!(mark.unreadable<=now)){writeMark({...mark,unreadable:now});throw error;}
+        if(now-mark.unreadable<60000)throw error;
+        await H.usage('mend');
+        return H.usage('merge',work);
+      }
+    }
+    // When the screen got its present width and height, also across starts.
+    function sizedAt(){
+      const mark=readMark(),size=innerWidth+' '+innerHeight;
+      if(mark.size!==size){Object.assign(mark,{size,sizedAt:Date.now()});writeMark(mark);}
+      return mark.sizedAt||0;
+    }
     function merged(work){
       let mark,gone;
-      return H.usage('merge',rows=>{
+      return join(rows=>{
         const db=work(rows);gone=null;
         if(!db.id){
           db.id=crypto.randomUUID();
-          try{gone=JSON.parse(localStorage.getItem(markKey));}catch{}
+          gone=readMark();
           if(gone?.steps||gone?.days)db.gone=[...(db.gone||[]),{d:gone.d,days:gone.days,steps:gone.steps,found:cal.d}].slice(-5);else gone=null;
         }
         const parts=Object.values(db.days).flatMap(r=>[r,...r.from||[]]);
         mark={d:cal.d,days:Object.keys(db.days).length,steps:parts.reduce((n,r)=>n+(r.path?.length||0)+(r.omittedSteps||0),0),room:roomDay};
         return db;
       }).then(()=>{
-        try{localStorage.setItem(markKey,JSON.stringify(mark));}catch{}
+        const {size,sizedAt}=readMark();
+        writeMark({...mark,size,sizedAt});
         if(gone)step('log lost',gone.days,gone.steps,gone.d);
       });
     }
-    let pending;
-    try{pending=JSON.parse(sessionStorage.getItem(pendingKey))}catch{forgetPending()}
-    if(!pending?.receipt||!Array.isArray(pending.sits)||!pending.days)pending=null;
-    if(pending){
-      restrict(pending);
-      try{sessionStorage.setItem(pendingKey,JSON.stringify(pending));}catch{}
-    }
+    const pending=leftPending();
     merged(rows=>{
       const db=fold(rows)||{days:{},omitted:0};
-      if(pending)add(db,pending,cal.d);
-      else updateCutoffs(db);
+      for(const [,,,list] of pending)for(const batch of list)add(db,batch,cal.d);
+      updateCutoffs(db);
       for(const [ch,until] of Object.entries(db.recentStudy||{})){
         if(!studied.has(ch))studied.set(ch,until);
       }
@@ -1203,18 +1252,17 @@
         if(reading.studied&&!studied.has(ch))studied.set(ch,0);
       }
       return db;
-    }).then(()=>{if(pending)forgetPending(pending.receipt);}).catch(()=>{});
+    }).then(()=>dropPending(pending)).catch(()=>{});
 
-    function flush(){
+    function flush(leaving=false){
       if(!data.sits.length&&!Object.keys(data.days).length)return;
-      const batch=data;
+      const batch=data,append=()=>H.usage('append',batch);
+      batch.receipt=crypto.randomUUID();
+      // Said goodbye: the next start is no restart after a crash.
+      if(leaving)batch.left=runId;
       data=local();part=null;writeAt=at;
-      if(active)merged(rows=>add(fold(rows),batch,cal.d)).catch(()=>{});
-      else{
-        batch.receipt=crypto.randomUUID();
-        try{sessionStorage.setItem(pendingKey,JSON.stringify(batch));}catch{}
-        H.usage('append',batch).then(()=>forgetPending(batch.receipt)).catch(()=>{});
-      }
+      keepPending(batch);
+      (active?merged(rows=>add(fold(rows),batch,cal.d)).catch(append):append()).then(()=>forgetPending(batch.receipt)).catch(()=>{});
       if(active)start();
     }
     function activity(scroll=false){
@@ -1237,16 +1285,15 @@
     }
     let away=false,began=false;
     function hide(event){
-      running(false);
       pause();leave();saveExposure();watching=false;
       // A refresh, an update or the guide ends this page while it is still in front of him.
       if(!away){away=true;step(event?.type==='pagehide'&&!document.hidden?'left page':'left app');}
-      flush();
+      flush(true);
     }
     function resume(){
       if(document.hidden||active||!document.hasFocus())return;
       tick(true);active=true;if(away){away=false;step('came back');}
-      running(true);start();schedule();channel?.postMessage('active');
+      running();start();schedule();channel?.postMessage('active');
       requestAnimationFrame(()=>{window.HazzardDebug?.study?.refresh();window.HazzardDebug?.study?.scroll();});
     }
     // This records an interruption, not a diagnosis of its cause. A background
@@ -1262,15 +1309,14 @@
     }catch{}
     addEventListener('pagehide',()=>{try{sessionStorage.setItem(leftKey,Date.now()+(inGuide?' guide':''));}catch{}});
     const runId=crypto.randomUUID();
-    function running(on){
+    function running(){
       if(!matchMedia('(display-mode: standalone)').matches)return;
       const start=firstLaunch;firstLaunch=false;
       let interrupted=false;
       merged(rows=>{
         const db=fold(rows)||{days:{},omitted:0};
         interrupted=start&&!!db.foreground;
-        if(on)db.foreground=runId;
-        else if(db.foreground===runId)delete db.foreground;
+        db.foreground=runId;
         return db;
       }).then(async()=>{
         if(!interrupted)return;
@@ -1281,14 +1327,14 @@
         step('restart',recovered);
       }).catch(()=>{});
     }
-    if(!document.hidden)running(true);
+    if(!document.hidden)running();
     addEventListener('blur',pause);
     addEventListener('focus',resume);
     addEventListener('pagehide',hide);
     addEventListener('pageshow',resume);
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
-      forgetPending();studied.clear();previousSearch=null;
+      unsettled.clear();savePending();dropPending(leftPending());studied.clear();previousSearch=null;
       frameAttempts=new WeakMap();frameTimes=new WeakMap();attempt=arrival=returnTo=recentReturn=null;started=watching=false;sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
@@ -1439,7 +1485,8 @@
     }
     // What a press does to a fold, a switch or a tick, and which printed section a jump goes to.
     function stateOf(el,label){
-      if(['jump to section','guide section'].includes(label))return el.textContent.replace(/\s+/g,' ').trim().slice(0,80);
+      // The name alone: the number of the section and its exam questions stand in the same row.
+      if(['jump to section','guide section','weak topic'].includes(label))return (el.querySelector('bdi')||el).textContent.replace(/\s+/g,' ').trim().slice(0,80);
       if(el.matches('summary'))return el.parentElement.open?'close':'open';
       if(el.matches('input[type=checkbox]'))return el.checked?'on':'off';
       if(el.closest('#appTabs'))return;
@@ -1509,7 +1556,7 @@
         let notebook=0;
         for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);notebook+=key.length+localStorage.getItem(key).length;}
         roomDay=cal.d;
-        try{localStorage.setItem(markKey,JSON.stringify({...JSON.parse(localStorage.getItem(markKey)),room:roomDay}));}catch{}
+        writeMark({...readMark(),room:roomDay});
         step('storage',Math.round(usage/1e6),Math.round(quota/1e6),Math.round(notebook/1024),kept?'kept':'can be cleared');
       }).catch(()=>{});
     }
@@ -1567,7 +1614,7 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered,placeOf};
+    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered,placeOf,sizedAt};
   }
   // When the page last moved, and whether it still did as the finger came down.
   let movedAt=-Infinity,wasMoving=false;
@@ -1614,6 +1661,9 @@
     const from=finger;finger=null;
     if(!from||!e.isTrusted||e.changedTouches.length!==1)return;
     const t=e.changedTouches[0],dx=t.clientX-from.x,dy=t.clientY-from.y,ms=performance.now()-from.at;
+    // A control that is switched off gets no click: say that he touched it.
+    const off=from.node.closest?.('button:disabled');
+    if(off&&ms<700&&Math.hypot(dx,dy)<12){usage.track.step('tap',nameOf(off),'grey');return;}
     const swiped=Math.abs(dy)>=60&&Math.abs(dy)>2*Math.abs(dx)&&ms<1500&&movedAt<from.at&&blockedSwipe(from.node,dy<0);
     const text=from.node.closest?.('#copy,#cramBody,.mcq-explanation'),gap=ms>=450&&text?beside(from.x,from.y):0;
     const held=ms>=500&&Math.hypot(dx,dy)<12&&text&&!from.node.closest('a,button,summary,img,svg,input,[role=button]');
@@ -1695,7 +1745,8 @@
   let sizedAt=0;
   new MutationObserver(()=>{sizedAt=Date.now();}).observe(document.documentElement,{attributeFilter:['data-text-size']});
   function expectScroll(el,wanted,place,kept){
-    if(!el||!Number.isFinite(wanted)||kept<sizedAt)return;
+    // A place kept at another text size, or on a screen of another height, lands elsewhere by right.
+    if(!el||!Number.isFinite(wanted)||kept<Math.max(sizedAt,usage.sizedAt()))return;
     const row=current,before=input;
     clearTimeout(pending.get(el));
     pending.set(el,setTimeout(()=>{

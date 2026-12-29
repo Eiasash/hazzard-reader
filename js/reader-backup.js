@@ -304,7 +304,8 @@ async function notebookFile(notebook){
     const notebook=downloadableNotebook(),at=Date.parse(notebook.exportedAt);
     const kept=(notebook.unsaved?' Some recent practice changes are not saved on this phone yet; the file keeps a separate copy of them.':'')+(notebook.pendingNotes?' '+(notebook.pendingNotes.length===1?'An unsaved note is':notebook.pendingNotes.length+' unsaved notes are')+' kept separately in the file.':'');
     notebook.storage[LAST_BACKUP_KEY]=String(at);
-    const stem='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID().slice(0,6);
+    // The phone's file window cuts a name after about 23 letters: the day and the time come first.
+    const stem=backupDate(at).filename+'-hazzard-notebook-'+crypto.randomUUID().slice(0,6);
     const {json,notice}=await notebookFile(notebook);
      if(send){
        // Android Chrome accepts plain text attachments; the notebook payload is still JSON.

@@ -550,7 +550,7 @@ settingsBackup.className='settings-appearance';settingsBackup.id='settingsBackup
 settingsBackup.innerHTML='<h2 id="backupHeading">Backup</h2>';
 backupPart.hidden=false;settingsBackup.append(backupPart);settingsPage.append(settingsBackup);
 settingsParts.set('backup',settingsBackup);
-$('#backupSentStatus').insertAdjacentHTML('afterend',HazzardTip('tipBackup','About backups','Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.'));
+$('#backupSentStatus').insertAdjacentHTML('afterend',HazzardTip('tipBackup','About backups','Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones.'));
  // Exam links stay on and printed-book highlighting stays off.
 document.documentElement.classList.add('hide-printed-marks');
 
@@ -1983,8 +1983,11 @@ if(matchMedia('(pointer: coarse)').matches){
   const threshold=70;
   let pull=null,blockedAtContact=false,refreshing=false,swallowClick=false;
   const blocked=()=>refreshing||HazzardBusyReading();
-  // The screen's own scroller: the nearest ancestor that scrolls vertically, then the page itself.
+  // The screen's own scroller: the nearest ancestor that scrolls vertically, then the page itself. A bar docked over a page
+  // (its title, Back to question, the marking tools) belongs to that page: it stands at the top only when the page does.
   function atTop(target){
+    const page=currentPrimaryScroller();
+    if(page?.scrollTop>0&&!page.contains(target)&&!target.closest('#panel:not([data-primary=true])'))return false;
     for(let element=target;element&&element!==document.body;element=element.parentElement){
       const style=getComputedStyle(element);
       if(element.scrollWidth>element.clientWidth+1&&/auto|scroll/.test(style.overflowX))return false;
@@ -2051,6 +2054,7 @@ if(matchMedia('(pointer: coarse)').matches){
     pull.ready=dy>=threshold;
     if(pull.ready&&indicator.hidden){
       indicator.textContent='Release to refresh';
+      delete indicator.dataset.said;
       indicator.hidden=false;
     }else if(!pull.ready&&!indicator.hidden)indicator.hidden=true;
   },{capture:true,passive:false});
@@ -2154,11 +2158,16 @@ const TODAY_LINE_KEY='hazzard-today-line-v1';
 let cacheTodayLine=false;
 // A restored backup changes the count: the old line is not shown again.
 addEventListener('hazzard-notebook-restored',()=>{cacheTodayLine=true;try{localStorage.removeItem(TODAY_LINE_KEY);}catch{}});
+// Home does not count the day. It reads the line the last study action of the day left.
+function paintHomeToday(){
+  const line=readJSON(TODAY_LINE_KEY,null);
+  $('#homeTodayDone').hidden=!(line?.day===HazzardReview.day()&&/^Done/.test(line.label));
+}
 function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
-   const firstTries=HazzardMCQ.dailyScore(daily);
-   const label=left===null?HazzardHealth.trouble.openQuestions:done&&daily.total?'Done'+(firstTries?' · '+firstTries:''):left+' of '+daily.total+' left';
+   // The finished card gives the score that its result gives.
+   const label=left===null?HazzardHealth.trouble.openQuestions:done&&daily.total?'Done · '+daily.right+' / '+daily.total+' right':left+' of '+daily.total+' left';
   const overdue=window.HazzardMCQ?.overdueLine?.(daily?.overdue||0)||'';
   // Update and offline reload are reads. Only a study action changes the cold-start hint.
   if(daily&&cacheTodayLine){
@@ -2166,6 +2175,7 @@ function paintTodayProgress(daily){
     const line=JSON.stringify({day:HazzardReview.day(),label,done});
     if(localStorage.getItem(TODAY_LINE_KEY)!==line)try{localStorage.setItem(TODAY_LINE_KEY,line);}catch{}
   }
+  paintHomeToday();
   const link=$('.practice-today [data-review-link]');
   if(link){
     const count=link.querySelector('[data-practice-due]');
@@ -2183,7 +2193,8 @@ addEventListener('hazzard-today-progress',event=>paintTodayProgress(event.detail
 // The test or past paper stopped last opens where it was left, and its clock goes on from there.
 const timeLeftLabel=seconds=>{
   const minutes=Math.floor(seconds/60),hours=Math.floor(minutes/60);
-  return (hours?hours+' h'+(minutes%60?' '+minutes%60+' min':''):minutes?minutes+' min':'Under 1 min')+' left';
+  // One piece: a phone line never leaves "left" alone below it.
+  return ((hours?hours+' h'+(minutes%60?' '+minutes%60+' min':''):minutes?minutes+' min':'Under 1 min')+' left').replaceAll(' ','\u00a0');
 };
 async function refreshPracticeRows(){
   // Once a day: gone when today's ten are done.
@@ -2234,6 +2245,7 @@ addEventListener('storage',event=>{
 
 function refreshResume(){
   if($('#desk').hidden||panel.open||document.body.classList.contains('flashcards-open'))return;
+  paintHomeToday();
   const readingPlace=readJSON(PLACE_KEY,{}),last=readingPlace.last;
   const chapterExists=id=>readingChapterId(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id));
   const places=Object.values(readingPlace.chapters||{}).filter(p=>p?.chapter&&chapterExists(String(p.chapter))).sort((a,b)=>(b.at||0)-(a.at||0));
@@ -3032,7 +3044,10 @@ document.addEventListener('reader-route-error',event=>{
 });
 
 wideReader.addEventListener('change',()=>{if(wideReader.matches&&(readingPage||mcq?.active))Promise.resolve(loadCompanion()).then(value=>value.scheduleCompanion()).catch(()=>{});});
-await router.start(renderRoute,leaveRoute,captureRouteSnapshot,launchScreen&&parentDestination(launchParams),manifestChapters);
+// The icon's own menu opens Today or Next questions with nothing behind them: Back has to find Practice there, or it would
+// close the app instead of going to the question before.
+const fromIcon=launchParams.get('chapter')==='bank'&&launchParams.get('today')==='1'&&[...launchParams.keys()].every(key=>['chapter','review','today','bonus'].includes(key));
+await router.start(renderRoute,leaveRoute,captureRouteSnapshot,(launchScreen||fromIcon)&&parentDestination(launchParams),manifestChapters);
 window.HazzardPrepareUpdate=prepareReaderUpdate;
 delete document.documentElement.dataset.resolvingRoot;
  dispatchEvent(new Event('hazzard-reader-ready'));
