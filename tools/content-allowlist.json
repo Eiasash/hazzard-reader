@@ -34140,5 +34140,19 @@
       "locator": "PDF p. 9",
       "record": "50843595a63f71fb3db076b2240928bcb433c6d33a5a27bfa7c9f1c5a3fd1900"
     }
+  },
+  "restored": {
+    "study/H438s/sentence/360ac096380c7b9779b0@360ac096380c7b9779b07dc9e2402a54590b820e642739bb4107d2505a244288": {
+      "receipt": "1ee4dbd7306e9feeac2879edb4299f48c7bc3378199e9ecfb68f83f5cd996a30",
+      "caseNumbers": [
+        "114"
+      ]
+    },
+    "study/H438s/sentence/3f262341aad2537f53fa@3f262341aad2537f53fac8d893fb229e5863374057f3ca3d90cd82398d403815": {
+      "receipt": "d0178e680abe3cedc3eb72f0d6eeb02fd081d4675dc911413c7a31190d6cfd33",
+      "caseNumbers": [
+        "77"
+      ]
+    }
   }
 }

@@ -369,7 +369,8 @@ def _one_step(number, unit, inputs):
     return False
 
 
-def verify_claim(claim, evidence, lookup, question_inputs=()):
+def verify_claim(claim, evidence, lookup, question_inputs=(), case_numbers=()):
+    """case_numbers: numbers of an invented case, in a sentence restored on Eias's order. Every other number still needs its source."""
     fields = {"source", "locator", "firstSix", "sha256"}
     if not isinstance(evidence, dict) or not fields <= evidence.keys() <= fields | {"continues", "conversions", "also", "steps"}:
         raise ValueError("use source, locator, firstSix, sha256 and optional continues, conversions, steps or also only")
@@ -402,6 +403,8 @@ def verify_claim(claim, evidence, lookup, question_inputs=()):
     results = worked(evidence["steps"], inputs) if "steps" in evidence else {}
     printed = normalized("\n".join((*quoted, *question_inputs))).casefold()
     for number, unit in demanded(claim):
+        if str(number) in case_numbers:
+            continue
         units = results.get(number, ())
         # A result stands with the unit of its working. A third unit (mL/min from age, weight and creatinine) is printed there.
         if unit in units or unit and {"", "?"} & set(units) and unit in printed:
@@ -489,6 +492,9 @@ def check(root, base, reader):
     previous = read_object(base / LEDGER, {"claims": {}, "corrections": {}})
     data = read_object(root / LEDGER)
     allowed = read_object(base / APPROVALS, {"additions": {}, "unreadable": {}})
+    # A sentence that stood word for word in an earlier release and that Eias named to be put back (29.12.2026). The key holds
+    # the hash of the whole sentence, the entry its receipt and the case numbers that no source prints. Approved on main first.
+    restored = allowed.get("restored", {})
     if set(data) != {"claims", "corrections"} or not all(isinstance(x, dict) for x in data.values()):
         return ["Invalid teaching-evidence.json structure"]
     issues = []
@@ -528,7 +534,8 @@ def check(root, base, reader):
         row = current[key]
         try:
             inputs = question_inputs[key.split("/", 2)[1]] if key.startswith("question/") else ()
-            verify_claim(text, row, lookup, inputs)
+            back = restored.get(key, {})
+            verify_claim(text, row, lookup, inputs, back.get("caseNumbers", ()) if back.get("receipt") == digest(row) else ())
         except reader.NoText:
             manual = {"source": row["source"], "locator": row["locator"], "record": digest(row)}
             if allowed["unreadable"].get(key) != manual:
