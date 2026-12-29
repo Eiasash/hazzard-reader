@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1121",
+      "date": "2026-12-29",
+      "changes": [
+        "The ward's word in 980 more explanations and 52 Summary pages: X-ray and blood smear (they used to say film), hypoglycemia (lows), CSF, polyuria, oliguria, neutropenia, antiseizure drugs, transesophageal echo.",
+        "Osteoarthritis and Rheumatoid Arthritis: the joints of the hand have their names, DIP, PIP and MCP, on the pages and in the explanations.",
+        "Dementia, Israeli context: who decides for a patient who cannot, spouse, then child, then parent, then brother or sister, now stands in words and not in arrows.",
+        "Parkinson Disease, Dementia, Pneumonia and Urinary Tract Infections, Revision: the notes on a printed table now stand above it, for example what its plus and minus signs mean, and that aducanumab was discontinued in 2024.",
+        "Ischemic Stroke (Harrison): four Exam traps in whole sentences, on thrombolysis, the ABCD² score and early carotid surgery."
+      ]
+    },
+    {
       "version": "v1120",
       "date": "2026-12-29",
       "changes": [
