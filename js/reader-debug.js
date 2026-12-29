@@ -1089,7 +1089,9 @@
         // A page that vanished before commit can return through this tab
         // after another window has already folded its pending counters.
         if(db.receipts?.includes(batch.receipt))return db;
-        db.receipts=[...(db.receipts||[]).slice(-63),batch.receipt];
+        // A closed window's copy can wait on the phone longer than 63 further batches: its receipt stays as long as it waits.
+        const old=db.receipts||[],waits=old.length>63?waitingText():'';
+        db.receipts=[...old.filter((id,i)=>i>=old.length-63||waits.includes(id)),batch.receipt];
       }
       if(batch.left&&db.foreground===batch.left)delete db.foreground;
       updateCutoffs(db,batch);
@@ -1165,6 +1167,9 @@
     // the installed app. Keep the counts that are not in the log yet in localStorage, which outlives both, a few batches
     // of each window at most, until their transaction (or their replay at a later start) is through.
     const pendingKey='hazzard-usage-pending',ownPending=pendingKey+':'+crypto.randomUUID(),unsettled=new Map();
+    function waitingText(){
+      try{return Object.keys(localStorage).filter(key=>key.startsWith(pendingKey)).map(key=>localStorage.getItem(key)).join('');}catch{return '';}
+    }
     function savePending(){
       try{
         const raw=unsettled.size?JSON.stringify([...unsettled.values()]):'';
