@@ -191,8 +191,8 @@ window.HazzardStats=(()=>{
   function topicRows(data,m,pool=rankingPool(m),exam=rankingPool(m,{kind:'past',track:'Subspec'})){
     const rows=[],chapters=topicChapters(data);
     const add=row=>{
-      const asked=(row.chapter?homeQuestions(exam,row.chapter,data.articleIds):topicQuestions(data,m,exam,row)).map(q=>q.id);
-      rows.push({...rowMeasure(m,topicQuestions(data,m,pool,row),row,asked.length),asked:asked.join(','),share:100*asked.length/(exam.length||1)});
+      const questions=row.chapter?homeQuestions(exam,row.chapter,data.articleIds):topicQuestions(data,m,exam,row),asked=questions.map(q=>q.id);
+      rows.push({...rowMeasure(m,topicQuestions(data,m,pool,row),row,asked.length),asked:asked.join(','),share:100*asked.length/(exam.length||1),exam:m.measure(questions)});
     };
     for(const[id,name]of Object.entries(data.topics))add({id,name:M().topicName(name),chapter:chapters.get(id)||null});
     for(const[id,name]of [['law','Israeli law'],['articles','Required articles']])add({id,name,collection:true,chapter:id});
@@ -317,8 +317,9 @@ window.HazzardStats=(()=>{
     return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
   }
   function topicRow(r,href){
-    const rate=firstTry(r),n=r.misses.length,share=r.share>=.05?Number(r.share.toFixed(1))+'% of the exam':'Not on a past exam';
-    const note=[share,n+(n===1?' mistake':' mistakes'),rate.enough?rate.label:''].filter(Boolean).join(' · ');
+    // The share and the percentage are the exam's own, the same as in Chapters, whatever the filters leave of the mistakes.
+    const rate=firstTry(r.exam),n=r.misses.length,share=r.share>=.05?Number(r.share.toFixed(1))+'% of the exam':'Not on a past exam';
+    const note=[share,rate.enough?rate.label:'',n+(n===1?'\u00a0mistake':'\u00a0mistakes')].filter(Boolean).join(' · ');
     const body='<span dir="auto">'+esc(r.name)+'</span><small>'+esc(note)+'</small>';
     return href?'<a class="topic-performance-row" href="'+esc(href)+'">'+body+'</a>':
       '<div class="topic-performance-row">'+body+'</div>';

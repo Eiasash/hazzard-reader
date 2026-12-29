@@ -981943,12 +981943,6 @@
       "firstSix": "When such erythrocyte abnormalities appear in",
       "sha256": "c86815e9fc66f65e2b790002d820d2d478cd0dbfc260f05f105e3cf896d8006e"
     },
-    "question/mcq-29294cf1d591b478ae025224/option/3@23c55f2ab61f7d9f48c9217bce56fac511bd459529ef4f6da6918a45d79fcb2b": {
-      "source": "Harrison 22e",
-      "locator": "p. 481",
-      "firstSix": "A large number of hematologic immunologic",
-      "sha256": "0c9c390e7807d131da52fed0c2915268023b7c9e869a56835623488ac598e798"
-    },
     "question/mcq-2991933007833ce0da74037c/option/1@c3c0060470961949a4de3bf62d9cbbdfee4fce644e3afe4498dfd14fdf2783da": {
       "source": "Hazzard 8e",
       "locator": "p. 1049",
@@ -984237,12 +984231,6 @@
       "firstSix": "Right ventricular hypertrophy due to a",
       "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
     },
-    "question/mcq-6033fad9ef85318fa4ff4446/trap@57292f36f019a2ce7b05f3c1419a610dc7a04fcaea45e8d65f4062fd7517b711": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
     "question/mcq-609453854245bc8fc6cd3a5a/option/0@4ffbec4273c4334d78e42f65d538d459623bf5b6dd4a5a4619180f3a2275e6f2": {
       "source": "Harrison 22e",
       "locator": "p. 482",
@@ -984278,12 +984266,6 @@
       "locator": "p. 455",
       "firstSix": "In the acquired form which is",
       "sha256": "87aaf3d15e82b3d3717a8c3652a5cdc799036fd23f1a89a397f958f31d825ca4"
-    },
-    "question/mcq-6168d6309cf5c05e8b6a870c/trap@058f8bf805e15ac95742340a7d530500b3d57e332f0656bf0b1732b7ee2a6e93": {
-      "source": "Harrison 22e",
-      "locator": "p. 455",
-      "firstSix": "In the benign genetic form due",
-      "sha256": "d21db90f752605458155845c654d8f3c408c05c1b7371e330c3ae637813837ba"
     },
     "question/mcq-6181b25e41a19c6177ae6d39/option/2@4df2e3fa170928889fe42be99167e69578b0404a0549645a657f7b8d9adf89e8": {
       "source": "Hazzard 8e",
@@ -985773,12 +985755,6 @@
       "firstSix": "A bone marrow biopsy should be",
       "sha256": "f38e991e54a37d08fdb705409ef989fcc3b4f6d97dd374f166241bedb473f811"
     },
-    "question/mcq-8234a5aebe0c2d4e6cf0bbf9/opening@c2a136d54a157b6c04ccc3a7e67d5226f5782c5fbf417810112f68fa5f194060": {
-      "source": "Harrison 22e",
-      "locator": "p. 3627",
-      "firstSix": "However in myasthenic patients there is",
-      "sha256": "5548fc00f5a5e13dfdf0ba5f7a4387fbe0b5192847aa1f77278c1be2eed5644e"
-    },
     "question/mcq-82a8b9629027ac2af839ee0d/option/0@dd1982050653aafd1c53e90a6e8d3d5e36d2818c7aa28ca482b8ae2adf18691f": {
       "source": "Hazzard 8e",
       "locator": "p. 1215",
@@ -985936,18 +985912,6 @@
       "locator": "p. 1233",
       "firstSix": "Cardiac and pulmonary rehabilitation is vital",
       "sha256": "178ba6fe1238b45895732ec8648f417afb347ffdee51213ea3f5e7ebc9e4fca2"
-    },
-    "question/mcq-87b4f76102ace0369cebc738/option/0@56cd9f461cdcacf4f5ca421ceb5d51ff6594d5ca23595de30d6b4d15827c81d2": {
-      "firstSix": "In these instances blood glucose monitoring",
-      "locator": "PDF p. 7",
-      "sha256": "4601704526e7367855532a21b71f76e9f21379ffd3d0abb7f20b8402661b0bbc",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-87b4f76102ace0369cebc738/option/1@a1ac0c92d02a4cde94142337bd8066c250b9934929f9e97fd765caa805993203": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1574",
-      "firstSix": "Periodic measurement of glucose levels throughout",
-      "sha256": "321ea1b11bb526f5cfaed8f1a6ae38bc994c47856f7a02cfaab65ba09e95df2c"
     },
     "question/mcq-87fb631be95446589ff2889f/opening@686719e8ec8c53afdab9177c750472f9d963d16b4fe399610a34a4d80d5ccb43": {
       "source": "Harrison 22e",
@@ -986504,12 +986468,6 @@
       "locator": "p. 2557",
       "firstSix": "Both fecal lactoferrin and calprotectin are",
       "sha256": "fa09646b6f7ff0aeb2a6cf88db98835284f2f758273fbd91b0c02917c978e469"
-    },
-    "question/mcq-9535d460a5ffd9655e15f444/option/1@78eda8099452881d2248161180958bccd5058d017b39194af437a99fc11bbcd4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1047",
-      "firstSix": "In a small randomized trial in",
-      "sha256": "ec38963e23edb5e1f0e9f775c48ffec38de95e86b453a9ec7259588b674c42fb"
     },
     "question/mcq-9569f2b9b5070fcbd3eb7175/option/0@fe6baf7442d5ce2eeb34d09decbf002513eddfb8eceb55bb826c2d1c54be09a9": {
       "source": "Hazzard 8e",
@@ -987818,12 +987776,6 @@
       "locator": "p. 325",
       "firstSix": "Primary biliary cholangitis is an autoimmune",
       "sha256": "b2f55d756e53d216fe9af99802425da7807b1d141c4cfd00b96d703689e27a1e"
-    },
-    "question/mcq-b6950a5f71af67c0f5e2c664/option/2@7ef6d6117760923640bf9e8ddd5dfac45b292ad4089d6bc869c7f05df1e15061": {
-      "source": "Harrison 22e",
-      "locator": "p. 324",
-      "firstSix": "False-negative results occur in patients with",
-      "sha256": "0c7f09df3d264315970251c27becda0b8a897e420f36359ad14f4fd2658df847"
     },
     "question/mcq-b6950a5f71af67c0f5e2c664/option/3@d64039893783c25b46df4622cb8aa980495a6ed86b6b1e57ceddf0e89cb24d13": {
       "source": "Harrison 22e",
@@ -989643,12 +989595,6 @@
       "firstSix": "Percutaneous tube placement gastrostomy gastrojejunostomy jejunostomy",
       "sha256": "d559c9280f2b301c0ba282e4ddf6358af8ac0f43baef8080e5272970ba3c53d6"
     },
-    "question/mcq-e51432c255a076febf59b20f/opening@8bf06f4bdfdd064419089ce0193a67835edc4eea47714e09f8fe4756a27ac25a": {
-      "source": "Harrison 22e",
-      "locator": "p. 364",
-      "firstSix": "The very useful mnemonic VITAMINS TRAP",
-      "sha256": "2cf8025ee4a2c12949bd385ac71d5fc1f6392e2f1e5092aecb46f51b59f8e47e"
-    },
     "question/mcq-e517e776c3d6898170d48802/trap@ca0b026426d5c8f2697d3db55300e2e853828aeb9bc75caabf73199397e27370": {
       "source": "Harrison 22e",
       "locator": "p. 1875",
@@ -990434,12 +990380,6 @@
       "locator": "p. 273",
       "firstSix": "Cough due to asthma in the",
       "sha256": "872b59567b1ac42393e92f4fb7005c1233efc10223afca962cb38e6ba941771a"
-    },
-    "question/mcq-f9e892b5075dd7e34fcffd08/trap@234969bc9771aa90c4e341b57782ff137218f84b7a3234a4ffc0deb622fd4740": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Those who are unwilling or unable",
-      "sha256": "eb3f5990c892be4abee8dd938550e0683d13888b818b1bea7e6552607c6b5e1a"
     },
     "question/mcq-fa543b51c6508ed6e31669ab/option/0@f833b6822d215d4096d10c60b22fba71a1d811898571553d42be9c1983c49aaf": {
       "source": "Harrison 22e",
@@ -992687,66 +992627,6 @@
       "firstSix": "Radiographic Features Musculoskeletal ultrasound can timely",
       "sha256": "484ea2e73118607c07d8db319883e426c37a85bf0537b4dfbebca3cdf248bbe7"
     },
-    "study/H438s/sentence/4580be23c6ded2be6c45@4580be23c6ded2be6c45a63288f6e40916b26bfb8b3f8f7d93de7a07bb26ab3c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "f55cd38efdc71f85d38fe89c451a8577be7ab492830b45a471b2c39ab80f5d08"
-    },
-    "study/H438s/sentence/4dc243b12ada5d59654f@4dc243b12ada5d59654f5a331f3bd0fab07d5d474ed2ba896548f7a156ce5840": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "A recent meta-analysis of the NASCET",
-      "sha256": "70bb83bf3f83ad6013853a057c082ca18df03a318110e7c1517dd5afc8315230",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3448",
-          "firstSix": "The risk of stroke after a",
-          "sha256": "0157572de417202afa52fb589f428c986a3bfe55035f6edffd91bde75a6ecc65"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3452",
-          "firstSix": "In meta-analysis carotid endarterectomy CEA is",
-          "sha256": "c34f19ed2e4561c797eae62de25b146113a2791facee5ac1bdb34b299ed6863f"
-        }
-      ]
-    },
-    "study/H438s/sentence/a974689bc35d1ba35242@a974689bc35d1ba35242df25dd50b5386180bfc30f6ac32e5265a9b81cbff5fb": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Blood pressure should be reduced if",
-      "sha256": "e71bfe9c2f0a0bd5038dd04062c28a0d65c0108c797625e5ed00539ca1e74782"
-    },
-    "study/H438s/sentence/bca77135ee5d79e1bf97@100f9e87f9382bc98ca39dd95a9021552961fe87edd3d36103069d5672a5a3c9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3448",
-      "firstSix": "B SBP 140 mmHg or DBP",
-      "sha256": "7fdef77659b75eee3eaef70626f5195bfae86268bf3d060cf3df0ad1f2a53831",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3448",
-          "firstSix": "This risk can be directly estimated",
-          "sha256": "9d67abe3cc524a79d65542ea1b0fbb0403d2379ee008ca5b415b0c919d883c33"
-        }
-      ]
-    },
-    "study/H438s/sentence/fc9e8635a447e47de979@fc9e8635a447e47de979eb139a7c9dc9b193a53cf8f927d5a56620172fc5389e": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "288 or concomitant myocardial ischemia or",
-      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3441",
-          "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-          "sha256": "f55cd38efdc71f85d38fe89c451a8577be7ab492830b45a471b2c39ab80f5d08"
-        }
-      ]
-    },
     "study/H48s/sentence/40960a997fdc942a7025@40960a997fdc942a7025414851e90b53527ec6f4e38315f683838ab0bedba19a": {
       "source": "Harrison 22e",
       "locator": "p. 298",
@@ -992918,6 +992798,118 @@
           "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
         }
       ]
+    },
+    "study/H438s/sentence/4271bec75c427788412a@d04536f5cd6dc9b4816e5fcac407cbe05115042aa0d52f0d89da852c3df40089": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TABLE 438-5 Risk of Stroke Following",
+      "sha256": "02f4d0aa4d758c7d67d681311985e54147005c4100120672f8c49fcff5de59d2"
+    },
+    "study/H438s/sentence/360ac096380c7b9779b0@360ac096380c7b9779b07dc9e2402a54590b820e642739bb4107d2505a244288": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "288 or concomitant myocardial ischemia or",
+      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+          "sha256": "f55cd38efdc71f85d38fe89c451a8577be7ab492830b45a471b2c39ab80f5d08"
+        }
+      ]
+    },
+    "study/H438s/sentence/aa1bcc61b1dd1e7fbbfa@aa1bcc61b1dd1e7fbbfa2a0527301f7d310d22223465fcbbbbaf85980b571f2e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Blood pressure should be reduced if",
+      "sha256": "e71bfe9c2f0a0bd5038dd04062c28a0d65c0108c797625e5ed00539ca1e74782"
+    },
+    "study/H438s/sentence/0ba2c58ff7e65d6a43f4@0ba2c58ff7e65d6a43f460abf008740fb66555b66902b3966d26918c6bd85cfb": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "f55cd38efdc71f85d38fe89c451a8577be7ab492830b45a471b2c39ab80f5d08"
+    },
+    "study/H438s/sentence/3f262341aad2537f53fa@3f262341aad2537f53fac8d893fb229e5863374057f3ca3d90cd82398d403815": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "A recent meta-analysis of the NASCET",
+      "sha256": "70bb83bf3f83ad6013853a057c082ca18df03a318110e7c1517dd5afc8315230",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3448",
+          "firstSix": "The risk of stroke after a",
+          "sha256": "0157572de417202afa52fb589f428c986a3bfe55035f6edffd91bde75a6ecc65"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3452",
+          "firstSix": "In meta-analysis carotid endarterectomy CEA is",
+          "sha256": "c34f19ed2e4561c797eae62de25b146113a2791facee5ac1bdb34b299ed6863f"
+        }
+      ]
+    },
+    "question/mcq-6168d6309cf5c05e8b6a870c/trap@1fcd04e49f5fd88d8a8615305d8f17540e5571adeeec711e3b399a84ad2b306e": {
+      "source": "Harrison 22e",
+      "locator": "p. 455",
+      "firstSix": "In the benign genetic form due",
+      "sha256": "d21db90f752605458155845c654d8f3c408c05c1b7371e330c3ae637813837ba"
+    },
+    "question/mcq-87b4f76102ace0369cebc738/option/0@adb71610b1d883834ea66e23dbbe6da1df67f79d9fa53450387e6b28a7a2425b": {
+      "firstSix": "In these instances blood glucose monitoring",
+      "locator": "PDF p. 7",
+      "sha256": "4601704526e7367855532a21b71f76e9f21379ffd3d0abb7f20b8402661b0bbc",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-87b4f76102ace0369cebc738/option/1@0a6cadae6f785538f684d6866fd30947c0945837c1b503d436c1c3bc579154d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "Periodic measurement of glucose levels throughout",
+      "sha256": "321ea1b11bb526f5cfaed8f1a6ae38bc994c47856f7a02cfaab65ba09e95df2c"
+    },
+    "question/mcq-e51432c255a076febf59b20f/opening@f22215e7d4bdb25932a8c6b2828303e8d1e4f672fba8dfcb0ed67ce61f6cd7d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "The very useful mnemonic VITAMINS TRAP",
+      "sha256": "2cf8025ee4a2c12949bd385ac71d5fc1f6392e2f1e5092aecb46f51b59f8e47e"
+    },
+    "question/mcq-9535d460a5ffd9655e15f444/option/1@74d5939bee0db7e7b43338daa9c4054ccdca49cd7032649a24fd98d6774434c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "In a small randomized trial in",
+      "sha256": "ec38963e23edb5e1f0e9f775c48ffec38de95e86b453a9ec7259588b674c42fb"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/trap@3427e2d5bc9eb0a93396ee1edd695e945c7ff5656ce43f37ba41b3630f9928b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-29294cf1d591b478ae025224/option/3@cd24a36902b228c355fee1e26c21e4f84abf9ca671f7ca6a8ebc41a4a987cc48": {
+      "source": "Harrison 22e",
+      "locator": "p. 481",
+      "firstSix": "A large number of hematologic immunologic",
+      "sha256": "0c9c390e7807d131da52fed0c2915268023b7c9e869a56835623488ac598e798"
+    },
+    "question/mcq-f9e892b5075dd7e34fcffd08/trap@0aa2e46e4c7f7928f892c31f7c1f5e77521e65938a772fce6910880d6b779c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Those who are unwilling or unable",
+      "sha256": "eb3f5990c892be4abee8dd938550e0683d13888b818b1bea7e6552607c6b5e1a"
+    },
+    "question/mcq-8234a5aebe0c2d4e6cf0bbf9/opening@1db0f360af91358aa7ece3dafd611f721210adc56574a35d53f54845fd27dece": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "However in myasthenic patients there is",
+      "sha256": "5548fc00f5a5e13dfdf0ba5f7a4387fbe0b5192847aa1f77278c1be2eed5644e"
+    },
+    "question/mcq-b6950a5f71af67c0f5e2c664/option/2@99e2197e8bb6575313659b863d9f9f592512fe2acd8fb41a168134a071244c8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 324",
+      "firstSix": "False-negative results occur in patients with",
+      "sha256": "0c7f09df3d264315970251c27becda0b8a897e420f36359ad14f4fd2658df847"
     }
   },
   "corrections": {
@@ -1000035,7 +1000027,7 @@
     },
     "question/mcq-29294cf1d591b478ae025224": {
       "issue": "explback/mcq-29294cf1d591b478ae025224",
-      "change": "39671fe618b182f1807ca38be2c08643acbc84a1fedb22605ff49fbde2c198a0"
+      "change": "6ac580cf5e4f60f2a3075c08caa33b452e89db48d9f4f753f1379f9e6b4b736d"
     },
     "question/mcq-292b3f8dcfa78994f0f027c3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1006263,7 +1006255,7 @@
     },
     "question/mcq-6168d6309cf5c05e8b6a870c": {
       "issue": "explback/mcq-6168d6309cf5c05e8b6a870c",
-      "change": "9c62503f185391d5182267586c012d552816aabfd3c01d9e157ae3f62da63cd6"
+      "change": "e6edd20af1a9ec67eedd4f8a9f36b909c89dd54e357fe9a9caa47bfb0064a25d"
     },
     "question/mcq-616924f78920339a5d333846": {
       "issue": "explback/mcq-616924f78920339a5d333846",
@@ -1009835,7 +1009827,7 @@
     },
     "question/mcq-8234a5aebe0c2d4e6cf0bbf9": {
       "issue": "explback/mcq-8234a5aebe0c2d4e6cf0bbf9",
-      "change": "2775611c49b31b920fce895438ff423f74028764e25770e0b764b15b0ed8a798"
+      "change": "7d42b383955eb04e6fc4160b13678f44e1d19385e8e9ec1ce7f64591ac2162b5"
     },
     "question/mcq-825df84a1ac736a4d39649d1": {
       "issue": "explback/mcq-825df84a1ac736a4d39649d1",
@@ -1010319,7 +1010311,7 @@
     },
     "question/mcq-87b4f76102ace0369cebc738": {
       "issue": "explback/mcq-87b4f76102ace0369cebc738",
-      "change": "a93131ce1680e810292b4c57b6b8424aaf02404bf9e7d423babd6f648a829ea0"
+      "change": "23d7c0ce190d9ffb621a2faf6d0d0c66771bd1fb423fae87c205eb3b5f02b348"
     },
     "question/mcq-87b97b76ddf672b1c00f86d4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1011855,7 +1011847,7 @@
     },
     "question/mcq-9535d460a5ffd9655e15f444": {
       "issue": "explback/mcq-9535d460a5ffd9655e15f444",
-      "change": "cf332a3f695c4cbe5893989b0d1f241a62e1bb0ce2421a958b5933d3a9b740af"
+      "change": "744921775efd08d5db48b78aa65b2e476f87a0625daa540914d5276c397634f3"
     },
     "question/mcq-9546678e9343e409ac44eb3d": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1015327,7 +1015319,7 @@
     },
     "question/mcq-b6950a5f71af67c0f5e2c664": {
       "issue": "explback/mcq-b6950a5f71af67c0f5e2c664",
-      "change": "be9d409d2b02b5f7ce7abb10e0040d4e32bdd3523f9290410dca441307b5a086"
+      "change": "65a600cff392e5214a9a7139b4d2c80ff22299aab7949524f2f7f362a09f0517"
     },
     "question/mcq-b695ec0358bd4b7d6e3ff301": {
       "issue": "explback/mcq-b695ec0358bd4b7d6e3ff301",
@@ -1020211,7 +1020203,7 @@
     },
     "question/mcq-e51432c255a076febf59b20f": {
       "issue": "explback/mcq-e51432c255a076febf59b20f",
-      "change": "fc508ab24ef34664b83202af6cb5c0afb403eb5fd6637af1e281c83e13b682f4"
+      "change": "37da3c7a334bdaa0e8150d608ba77fb1137caf32e53e81c45e4e72ffc1a0a597"
     },
     "question/mcq-e517e776c3d6898170d48802": {
       "issue": "explback/mcq-e517e776c3d6898170d48802",
@@ -1022515,7 +1022507,7 @@
     },
     "question/mcq-f9e892b5075dd7e34fcffd08": {
       "issue": "explback/mcq-f9e892b5075dd7e34fcffd08",
-      "change": "20656bc634e34ad42ed16911a77cc5c3bfcd77e7d6698ad5972168f0c2ec6c6d"
+      "change": "df93c6fefe1a6707a0b08260a646704b03c317b612622ecb84da8510501bdc50"
     },
     "question/mcq-f9e9b8fc1da8581521eb0168": {
       "issue": "explback/mcq-f9e9b8fc1da8581521eb0168",
@@ -1029751,7 +1029743,7 @@
     },
     "study/H438s": {
       "issue": "summary2-2612/sH438/H438s",
-      "change": "62a563b4083cf1810b8fa154f559ccab587fc5f01a35c52de5ea59f40c240ced"
+      "change": "e101885a1cb4e683cfdf682660cb086a3e19426a8146ce254fd35a32a0d2132c"
     },
     "study/H439s": {
       "issue": "t18-2712/s2/H439s",
@@ -1030283,7 +1030275,7 @@
     },
     "question/mcq-6033fad9ef85318fa4ff4446": {
       "issue": "explback/mcq-6033fad9ef85318fa4ff4446",
-      "change": "62efd31ad4e4c053842387dc50c5abed3a3fb76d3533da0b65585601324d1c60"
+      "change": "882f5aaf9febed42e1dc0862edd71fcbd80bbdbaa2d686328f7d6d5b3c8afb4f"
     },
     "question/mcq-6b51837d32257067ac1fd0ea": {
       "issue": "explback/mcq-6b51837d32257067ac1fd0ea",

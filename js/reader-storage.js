@@ -718,8 +718,21 @@ window.HazzardStorage = (() => {
     const locked=async()=>{await synchronize();return work();};
     return navigator.locks?.request?navigator.locks.request('hazzard-notebook-write',locked):locked();
   }
-  function transaction(mode,work){
-    return notebook.run(STORE,mode,tx=>work(tx.objectStore(STORE)),{durability:'strict'});
+  async function transaction(mode,work){
+    const go=()=>notebook.run(STORE,mode,tx=>work(tx.objectStore(STORE)),{durability:'strict'});
+    try{return await go();}
+    catch(error){
+      if(!HazzardUnreadable(error))throw error;
+      // A copy that a dying phone left unreadable must not hide the others, nor stop every later copy and with it the update.
+      try{HazzardHealth.error('storage copy',error);}catch{}
+      // It gets a minute to become readable, as the study log does. The only copy goes only when a new one takes its place.
+      await notebook.mend(STORE,undefined,{patience:60000,replace:async left=>{
+        if(left.some(id=>typeof id==='number'||String(id).startsWith(dayId(''))))return null;
+        const storage=capture(false,new Set(blockedKeys()));
+        return {version:1,at:Date.now(),storage,hash:await hash(storage)};
+      }});
+      return go();
+    }
   }
   // Local storage is small, and a single log or a year's chapter marks can
   // exhaust it. Leave older readers their original values. Once the growing

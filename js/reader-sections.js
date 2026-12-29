@@ -266,7 +266,7 @@ window.HazzardSections = (() => {
     return !!parent.scope&&parent.heading.parentElement===parent.scope&&
       (parent.heading.matches('summary')||parent.scope.firstElementChild===parent.heading)&&parent.scope.contains(child.heading);
   }
-  function makeList(rows, copyLang, numbered=false) {
+  function makeList(rows, copyLang, numbered=false, revision=false) {
     const flat = document.createDocumentFragment();
     const items = [];
     for (const row of rows) {
@@ -340,7 +340,9 @@ window.HazzardSections = (() => {
       let index=0,extras=false;
       for(const item of flat.children){
         const button=item.querySelector(':scope > .reader-section-link,:scope > .section-group-head > .reader-section-link');
-        const extra=/^(Test yourself|Ham.s|Israeli context|Book quirks|Misprints|Sources|References|Memory hooks|Flashcards)/i.test(button?.textContent||'');
+        // On Revision the Memory hooks are the second of its three parts, on a Summary they are an addition.
+        const title=button?.textContent||'';
+        const extra=/^(Test yourself|Ham.s|Israeli context|Book quirks|Misprints|Sources|References|Memory hooks|Flashcards)/i.test(title)&&!(revision&&/^Memory hooks/i.test(title));
         if(extra&&!extras)item.classList.add('section-extra-start');
         if(extra){extras=true;item.classList.add('section-extra');}
         const number=document.createElement('span');number.className='section-number';number.setAttribute('aria-hidden','true');
@@ -502,7 +504,7 @@ window.HazzardSections = (() => {
     picker.className = 'section-picker-list';
     const copyLang=/^laws?$/.test(chapter)?'he':copy.lang;
     picker.dir=copyLang==='he'?'rtl':'ltr';
-    picker.append(makeList(rows,copyLang,true));
+    picker.append(makeList(rows,copyLang,true,copy.dataset.summaryMode==='quick'));
     picker.addEventListener('click', toggleGroup);
     list.before(picker);
 

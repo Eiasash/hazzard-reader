@@ -647,7 +647,7 @@
       if(searches)row('Searches that led nowhere',usage.lastSeven.searchesToCheck+' of '+searches);
     }
     const gone=usage?.logLost?.at(-1);
-    if(gone)row('Earlier log lost',['This device removed the log up to '+gone.d.split('-').reverse().join('.')+': '+gone.days+(gone.days===1?' day, ':' days, ')+gone.steps+' steps.','A file you saved before then still holds it.']);
+    if(gone)row('Earlier log lost',['The log up to '+gone.d.split('-').reverse().join('.')+' is gone from this device: '+gone.days+(gone.days===1?' day, ':' days, ')+gone.steps.toLocaleString('en-GB')+' steps.','A file you saved before then still holds it. Restore brings it back.']);
     if(result?.firstByHour){
       const parts=['Night','Morning','Afternoon','Evening'].map(name=>({name,right:0,tries:0}));
       for(const [hour,x]of entries(result.firstByHour)){

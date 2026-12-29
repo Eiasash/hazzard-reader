@@ -50,8 +50,44 @@ self.HazzardDatabase = (name, create, blocked, disconnected) => {
       }
     }
   }
-  return {open, run};
+  // Chrome keeps a large record in a file of its own. When a phone dies while one is written, that file can be gone for
+  // good. Every read that touches the record then fails and ends its whole transaction, the rows beside it too. Find such
+  // records by reading one at a time and take them out, so that the others can be read and written again. A record has to
+  // fail for the whole of patience: one good read in that time and it stays. replace() gives the row that has to stand first
+  // when the good keys left over are not enough. It goes in together with the deletion, never after it.
+  async function takeOut(store, range, {patience = 500, replace} = {}) {
+    const read = work => run(store, 'readonly', tx => work(tx.objectStore(store)));
+    async function unreadable(key) {
+      try { await read(rows => rows.get(key)); return false; }
+      catch (error) {
+        if (!HazzardUnreadable(error)) throw error;
+        // A lost connection fails here as well, and nothing is taken out for that.
+        await read(rows => rows.count());
+        return true;
+      }
+    }
+    const keys = await read(rows => rows.getAllKeys(range)), lost = [];
+    for (const key of keys) if (await unreadable(key)) lost.push(key);
+    for (const until = Date.now() + patience; lost.length;) {
+      await new Promise(done => setTimeout(done, Math.min(5000, patience)));
+      for (const key of [...lost]) if (!await unreadable(key)) lost.splice(lost.indexOf(key), 1);
+      if (Date.now() >= until) break;
+    }
+    if (lost.length > 1 && lost.length === keys.length) throw new DOMException('Nothing could be read', 'NotReadableError');
+    const fresh = lost.length && await replace?.(keys.filter(key => !lost.includes(key)));
+    if (lost.length) await run(store, 'readwrite', tx => {
+      const rows = tx.objectStore(store);
+      if (fresh) rows.add(fresh);
+      for (const key of lost) rows.delete(key);
+    }, {durability:'strict'});
+    return lost.length;
+  }
+  // One window at a time: the record another window has just written anew is not the one that failed here.
+  const mend = (...args) => navigator.locks?.request ? navigator.locks.request(name + ':mend', () => takeOut(...args)) : takeOut(...args);
+  return {open, run, mend};
 };
+// The names under which browsers report a stored value that they can no longer read.
+self.HazzardUnreadable = error => ['UnknownError', 'DataError', 'NotReadableError'].includes(error?.name);
 
 /* Content-free diagnostics shared by the page and service worker. */
 self.HazzardHealth = (() => {
@@ -63,7 +99,7 @@ self.HazzardHealth = (() => {
   });
   function errorType(e) {
     const name=e?.name;
-    return ['TypeError','ReferenceError','SyntaxError','RangeError','AbortError','QuotaExceededError','NotFoundError','InvalidStateError','NetworkError','SecurityError','DataError','TimeoutError'].includes(name)?name:'Error';
+    return ['TypeError','ReferenceError','SyntaxError','RangeError','AbortError','QuotaExceededError','NotFoundError','InvalidStateError','NetworkError','SecurityError','DataError','TimeoutError','UnknownError','NotReadableError'].includes(name)?name:'Error';
   }
   function pathOnly(raw){
     try {
@@ -539,9 +575,13 @@ self.HazzardHealth = (() => {
   // At pagehide Chrome can discard the document before even one read callback.
   // Enqueue the complete delta synchronously on the warm connection and commit it.
   // Fold pending deltas under one transaction on reopen, including both windows.
+  // The joined log is one large record, written anew at every merge: only a strict commit leaves the old or the new one
+  // whole when the phone dies.
   function usage(mode,work){
+    const range=IDBKeyRange.bound('usage','usage~');
+    if(mode==='mend')return database.mend('last',range);
     return database.run('last',mode==='read'?'readonly':'readwrite',tx=>{
-      const store=tx.objectStore('last'),range=IDBKeyRange.bound('usage','usage~');
+      const store=tx.objectStore('last');
       if(mode==='clear')return store.delete(range);
       if(mode==='append'){
         store.put(work,'usage-'+Date.now()+'-'+crypto.randomUUID());
@@ -556,7 +596,7 @@ self.HazzardHealth = (() => {
         }catch{tx.abort()}
       };
       return get;
-    });
+    },mode==='merge'?{durability:'strict'}:undefined);
   }
   return {usage,errorType,pathOnly,frames,error,release,totals,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
     isQuota,isNetwork,plain,recovery,repaired,offlineFailure,trouble,NOTEBOOK_FULL:trouble.quota,clear:()=>Promise.all([write('errors',s=>s.clear()),write('last',s=>s.delete('updateError'))])};
