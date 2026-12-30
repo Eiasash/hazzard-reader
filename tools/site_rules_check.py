@@ -268,7 +268,10 @@ _INSPECT = r"""([view, retiredLabels]) => {
       const box = item.closest('.reading-table-frame');
       const title = box?.querySelector(':scope > .reading-table-title');
       const subject = title?.querySelector('.reading-table-subject');
-      check(subject && visible(subject) && text(subject) &&
+      // A table without a title of its own does not repeat the section title that stands right above it (Eias, 31.12.2026).
+      const above = subject?.hidden && all('#copy :is(h2,h3,h4)').filter(h => visible(h) && !title.contains(h) &&
+        h.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
+      check(subject && text(subject) && (visible(subject) || above && text(above) === text(subject)) &&
             (title.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING) &&
             title.querySelector('.open-table[aria-label],.open-printed-table[aria-label]'),
             'MEDIA visible title before content and full-screen action');
@@ -277,12 +280,19 @@ _INSPECT = r"""([view, retiredLabels]) => {
       const rows = [...item.tBodies].flatMap(body => [...body.rows]).filter(row => !row.hasAttribute('data-group-band'));
       const more = box.querySelector('.reading-more-rows');
       const expanded = box.hasAttribute('data-expanded');
+      // Summary and Revision may show up to twelve rows whole; a longer table there then names the rows that it hides
+      // (Eias, 31.12.2026: he took six rows for the whole table). The Book pages keep eight and six.
+      const study = /\ds$/.test(document.querySelector('#copy')?.dataset.chapterId || '');
+      const shown = rows.filter(row => visible(row)).length;
+      const hides = rows.length - shown;
       check(rows.length > 0 && !item.closest('details.reading-table') &&
             parseFloat(getComputedStyle(item).borderTopWidth) >= 1 &&
-            (rows.length <= 8 || more && (expanded || text(more).includes(String(rows.length)))),
+            (rows.length <= 8 || study && rows.length <= 12 && !hides || more && (expanded || text(more).includes(String(rows.length)) ||
+             study && text(more).includes(String(hides)) && /:\s*\S/.test(text(more)))),
             'TABLES open bordered grid with full count on longer tables');
-      check(rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)),
-            'TABLES show all through eight rows, otherwise six until opened');
+      check(rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)) ||
+            study && rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 12 || i < 8)),
+            'TABLES show all through eight rows, otherwise six until opened (Summary and Revision: twelve, otherwise eight)');
     }
   }
   if (['Questions','Directory','Filter'].includes(view)) {
