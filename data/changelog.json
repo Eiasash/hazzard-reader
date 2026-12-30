@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1126",
+      "date": "2026-12-30",
+      "changes": [
+        "Medicines: thirteen medicines whose card had no dose show it now, word for word from their own page. Denosumab first: 60 mg every 6 months, never miss a dose, and what happens when it stops. Paxlovid (nirmatrelvir with ritonavir) was missing from the list. It stands there now, with its doses in renal impairment.",
+        "Full past papers and timed tests: when the phone closes the app in the middle, your last answers and the clock are there again when you open it.",
+        "A wide picture, such as four scans side by side in a question, opens large now. Move it sideways with your finger. Fit shows it whole.",
+        "Israeli law, Summary, whose wish counts: a line now says that the order is different for an attorney. His patient’s present wish counts even when he does not understand the decision.",
+        "Pressure Injuries: the exam line on osteomyelitis now names what decided the case, the bone destroyed on CT. In one question on myasthenia after a checkpoint inhibitor, ten days is how long he has had his symptoms.",
+        "Israeli law, Book: section numbers such as §32ו(ג) read from right to left. The list of full past papers follows your text size. A saved place in Notebook ends at a whole word."
+      ]
+    },
+    {
       "version": "v1125",
       "date": "2026-12-30",
       "changes": [
