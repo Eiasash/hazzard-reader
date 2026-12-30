@@ -75,7 +75,7 @@ Debridement brings bacteria into the blood for a short time in as many as **50%*
 
 ### Bone
 
-**Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is palpable or visible bone. **Exam:** pain, warmth and 6 weeks without healing called for a bone culture. There was no fever or leukocytosis.
+**Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is palpable or visible bone. **Exam:** pain, warmth, 6 weeks without healing and bone destroyed on CT called for a bone culture. There was no fever or leukocytosis.
 
 An X-ray can suggest it. MRI and **bone biopsy** confirm it. Most infections have several organisms: *S. aureus*, Enterobacteriaceae and anaerobes.
 
