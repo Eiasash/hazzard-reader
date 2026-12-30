@@ -2208,7 +2208,7 @@ async function refreshPracticeRows(){
     }else if(test)paused={...test,name:'Timed test',href:'?chapter=mock&run=1'};
   }catch{/* An unreadable attempt explains itself on its own page. */}
   row.hidden=!paused;
-  if(paused){row.href=paused.href;row.dataset.pausedAt=paused.at;row.querySelector('strong>span').textContent='Paused: '+paused.name+' · '+timeLeftLabel(paused.left);}
+  if(paused){row.href=paused.href;row.dataset.pausedAt=paused.at;row.querySelector('strong>span').textContent=HazzardMCQ.dotted('Paused: '+paused.name+' · '+timeLeftLabel(paused.left));}
 }
 $('#practicePaused').onclick=event=>{
   if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
@@ -2252,7 +2252,7 @@ function refreshResume(){
   const progress=Object.entries(readJSON(READING_KEY,{}).chapters||{}).find(([id,p])=>chapterExists(id)&&(p?.read||p?.ratio>0));
   const saved=last&&chapterExists(last.chapter)?last:places[0]||(progress?{chapter:progress[0]}:null);
   const base=saved?baseChapterId(saved.chapter):chapterExists(lastChapterContext)?baseChapterId(lastChapterContext):null;
-  const homeChapterTitle=(chapter,key,fallback)=>harrisonLesson(chapter)?notebookTitle(chapter):
+  const homeChapterTitle=(chapter,key,fallback,numbered=true)=>harrisonLesson(chapter)?notebookTitle(chapter,'',numbered):
     key==='law'?'Israeli law':manifestChapters.find(c=>String(c.number)===key)?.title||fallback||notebookTitle(key);
   const resume=$('#resume'),card=$('.dashboard-resume');card.hidden=!saved;
   if(saved){
@@ -2278,8 +2278,8 @@ function refreshResume(){
     const key=baseChapterId(String(chapter));if(seen.has(key))continue;seen.add(key);
     const li=document.createElement('li'),a=document.createElement('a');
     a.href='?chapter='+encodeURIComponent(chapter)+(saved?'&resume=1':'&focus=full');
-    const label=document.createElement('small');label.textContent=/^\d+$/.test(key)?'Ch. '+key:key==='law'?'Law':key==='articles'?'Art.':'';
-    a.append(label,document.createTextNode(' '+homeChapterTitle(chapter,key,title)));
+    const label=document.createElement('small');label.textContent=/^\d+$/.test(key)?'Ch. '+key:key==='law'?'Law':key==='articles'?'Art.':harrisonLesson(chapter)?'Harrison '+harrisonLesson(chapter):'';
+    a.append(label,document.createTextNode(' '+homeChapterTitle(chapter,key,title,false)));
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
   list.replaceChildren(...rows);shelf.hidden=!rows.length;

@@ -1,7 +1,7 @@
 /* Source-cited study metadata; deliberately outside saved highlight/drill units. */
 window.HazzardLawCards = (() => {
   let promise;
-  // Keep parentheses, section signs, suffixes and subclauses in one LTR run.
+  // Keep parentheses, section signs, suffixes and subclauses in one run.
   const subclause=/\((?:\d+|[\u05d0-\u05ea]{1,3})\)/.source;
   const section=/\d+(?:\.\d+)*[\u05d0-\u05ea]{0,3}/.source+'(?:'+subclause+')*';
   const letRange=/(?<=[\u05d0-\u05ea])[ \t]*[–—−-][ \t]*[\u05d0-\u05ea]{1,2}(?![\u05d0-\u05ea])/.source;
@@ -17,6 +17,8 @@ window.HazzardLawCards = (() => {
     }
     bdi.append(text.slice(at));
   }
+  // A section number runs the way its line is read: from the right in a Hebrew line, §32ו(ג)(1)(ב), from the left in an English one.
+  const lineDir=node=>node.parentElement?.closest('[dir]:not([data-bidi-edge])')?.dir==='rtl'?'rtl':'ltr';
   function isolateLocators(root,pattern=locators){
     // Only a section sign can start a legal locator. Most bullet and
     // source fragments have none and already received their bidi runs.
@@ -26,7 +28,7 @@ window.HazzardLawCards = (() => {
       if(!HazzardChapterContent.isProseNode(run))continue;
       const value=run.textContent.trim();
       if(/^[([]?§{1,2}\s*\d/.test(value)){
-        run.classList.add('legal-citation');run.dir='ltr';
+        run.classList.add('legal-citation');run.dir=lineDir(run);
       }
     }
     const walker=HazzardChapterContent.proseWalker(root),nodes=[],subNodes=[];
@@ -43,8 +45,8 @@ window.HazzardLawCards = (() => {
     for(const node of nodes){
       const fragment=document.createDocumentFragment();let offset=0;
       for(const match of node.data.matchAll(pattern)){
-        const bdi=document.createElement('bdi');bdi.dir='ltr';
-        // Hebrew sub-letters (14א(ב)) keep their place inside the left-to-right citation.
+        const bdi=document.createElement('bdi');bdi.dir=lineDir(node);
+        // Hebrew sub-letters (14א(ב)) keep their place inside the citation.
         appendLtrRun(bdi,match[0]);
         fragment.append(node.data.slice(offset,match.index),bdi);offset=match.index+match[0].length;
       }

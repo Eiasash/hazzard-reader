@@ -223,7 +223,7 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
 #mcqViewport .sitting-row strong {font:600 var(--type-control)/1.35 var(--ui)}
 .sitting-row small {font:500 var(--type-small)/1.35 var(--ui);white-space:nowrap}
 @media(max-width:380px) {
-  #mcqViewport .sitting-row strong {font-size:var(--type-label)}
+  #mcqViewport .sitting-row strong {font-size:calc(var(--page-size) * .8667)}
 }
 #mcqViewport .sim-leave-actions button {
   width:100%;min-height:44px;box-sizing:border-box;margin:0;padding:8px 12px;

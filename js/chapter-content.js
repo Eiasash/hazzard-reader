@@ -554,8 +554,8 @@ function formatHebrewReferences(block,sourceLine=false){
       (node.nodeType===3?node.parentElement:node).closest('a[href]')))continue;
     if(!isProseRange(range))continue;
     const group=document.createElement('bdi'),parenthesis=hit[0].startsWith('(');
-    // In a Hebrew list, a legal section number still reads from the section sign onward.
-    group.dir=/^\(\s*\u00a7/u.test(hit[0])?'ltr':textDir(hit[0]);
+    // A legal section number reads from the right, as its Hebrew list does.
+    group.dir=/^\(\s*\u00a7/u.test(hit[0])&&block.closest('[dir]')?.dir==='rtl'?'rtl':textDir(hit[0]);
     if(group.dir==='rtl')group.lang='he';
     group.className=parenthesis?'source-aside':'he-locator';
     group.append(range.extractContents());range.insertNode(group);

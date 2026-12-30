@@ -1352,7 +1352,8 @@ def build(destination=None, audit=None, book=None):
         for source in old['sources']:
             if source not in current['sources']:current['sources'].append(source)
         records.remove(old)
-    medicines={e['id']:e for e in records if e['kind']=='drug' and (e['passages'] or e['questions'])}
+    # A study line chosen by hand shows also on a card that has neither a book passage nor a question.
+    medicines={e['id']:e for e in records if e['kind']=='drug'}
     add_study_lines(study, medicines)
     if audit is not None:
         Path(audit).write_text(json.dumps({'omittedStudy':omissions,'sourceErrors':evidence_errors,'checkedPdfEntryBlocks':print_report['checkedPdfEntryBlocks'],'coveredPdfEntryBlocks':print_report['coveredPdfEntryBlocks']},ensure_ascii=False),encoding='utf-8')

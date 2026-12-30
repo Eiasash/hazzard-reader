@@ -21,7 +21,7 @@ window.HazzardDrugs = (() => {
   const byName=(a,b)=>compareNames.compare(a.displayName,b.displayName);
   function load() {
     return pending ||= HazzardSearchTerms.medicines().then(data=>({
-      entries:data.filter(entry=>entry.passages>0||entry.questions>0).sort(byName),
+      entries:data.filter(entry=>entry.passages>0||entry.questions>0||entry.studyLines>0).sort(byName),
       // An unlisted class can still contribute search names to its members.
       classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
     })).catch(error => { pending = null; throw error; });

@@ -383,7 +383,7 @@ window.HazzardSearchTerms = (() => {
         row.displayName=row.name.replace(/\bacetaminophen\b/gi,(_,at)=>at?'paracetamol':'Paracetamol');
         return row;
       });
-      shown=rows.filter(entry=>entry.kind==='drug'&&(entry.passages>0||entry.questions>0));
+      shown=rows.filter(entry=>entry.kind==='drug'&&(entry.passages>0||entry.questions>0||entry.studyLines>0));
       names=shown.map(entry=>normalize(entry.name));
       own=new Set(names);
       // The names the texts print for a medicine: its own and its other generic names (paracetamol), each also with a dash,

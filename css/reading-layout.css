@@ -103,7 +103,8 @@ body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;bac
 :is(.study-diagram,#imageZoom) .diagram-track{fill:var(--soft)}
 :is(.study-diagram,#imageZoom) .diagram-bar{fill:var(--accent)}
 :is(.study-diagram,#imageZoom) :is(.diagram-branch,.diagram-index){font-size:14px;font-weight:600;fill:var(--ink)}
-#copy .legal-citation, #copy .legal-citation [data-unit]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+#copy .legal-citation, #copy .legal-citation [data-unit]{direction:inherit;unicode-bidi:isolate;white-space:nowrap}
+.legal-citation[dir=rtl]{direction:rtl}
 #copy .book-table-footnote{margin:.4em 0 0;font:400 var(--type-small)/1.4 var(--ui)}
 
 #imageZoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}

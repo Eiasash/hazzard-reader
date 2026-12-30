@@ -1,7 +1,7 @@
 /* The one end-of-set screen: question sets, tests, exam results and flashcard decks all finish here, each with its next steps. */
 window.HazzardSetComplete=(()=>{
   const MAX_STEPS=4;
-  const {escape}=HazzardMCQ;
+  const {escape,dotted}=HazzardMCQ;
   const WEAK='?stats=1#weak-spots',TODAY='?chapter=bank&review=1&today=1',EXAMS='?chapter=mock&simulation=1';
   // A named way back: the router returns to that screen where it was left, or opens it when it is no longer behind.
   const back=(name,href)=>({label:'Back to '+name,href,back:true});
@@ -52,8 +52,8 @@ window.HazzardSetComplete=(()=>{
         (step.hidden?' hidden':'')+(step.ready?' role="link" aria-busy="true" data-step="'+steps.indexOf(step)+'"':'')+'>'+escape(step.label||'')+'</'+tag+'>';
     }).join('');
     return '<section class="practice-result set-complete'+(kind?' '+kind:'')+'">'+(screen?'<h1 class="practice-sr-title">'+escape(screen)+'</h1>':'')+
-      '<h2 tabindex="-1">'+escape(title)+'</h2>'+
-      (score?'<p class="mcq-score-value">'+escape(score).replace(/(\d+) \/ (\d+) right/,'$1\u00a0/\u00a0$2\u00a0right')+'</p>':'')+notes+
+      '<h2 tabindex="-1">'+escape(dotted(title))+'</h2>'+
+      (score?'<p class="mcq-score-value">'+escape(dotted(score)).replace(/(\d+) \/ (\d+) right/,'$1\u00a0/\u00a0$2\u00a0right')+'</p>':'')+notes+
       (actions?'<div class="practice-result-actions finish-actions">'+actions+'</div>':'')+below+'</section>'+
       (bar?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Previous</button></div>':'');
   }
