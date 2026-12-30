@@ -12,6 +12,9 @@ const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_K
 const homeReadingKeys={reading:READING_KEY,place:PLACE_KEY,bookmarks:BOOKMARK_KEY};
 const manifestData=await manifestRequest;
 const examYieldRank=new Map(manifestData.shareOrder.map((chapter,index)=>[chapter,index]));
+// A page of the app's own, without a chapter in the book: it stands right after the chapter that `beside` names and shows no number.
+const pageBeside=new Map(manifestData.chapters.filter(entry=>entry.beside).map(entry=>[String(entry.number).replace(/s$/,''),String(entry.beside)]));
+for(const [id,beside] of pageBeside)if(examYieldRank.has(beside))examYieldRank.set(id,examYieldRank.get(beside)+.5);
 const tabDestinations={chapters:['library',null],notebook:['desk','notebook'],settings:['desk','tools'],flashcards:['desk','flashcards']};
 let requestedChapter=launchParams.get('chapter'),currentMode='read',opensOnHome=false;
 const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
@@ -207,7 +210,8 @@ function chapterNumberOrder(x,y){
   if(syllabus)return syllabus;
   const numeric=id=>/^\d+$/.test(id);
   if(!numeric(x)||!numeric(y))return numeric(x)?-1:numeric(y)?1:nonNumericRank(x)-nonNumericRank(y)||x.localeCompare(y,'en',{numeric:true});
-  return Number(x)-Number(y);
+  const place=id=>pageBeside.has(id)?Number(pageBeside.get(id))+.5:Number(id);
+  return place(x)-place(y);
 }
 let copy=$('#copy'),chapterTitle='Home',cid='home';
 const panel=$('#panel'),fab=$('#readerTools');
@@ -2260,7 +2264,7 @@ function refreshResume(){
     const title=homeChapterTitle(saved.chapter,base,saved.title);
     const mode=base==='articles'||harrisonLesson(saved.chapter)?'Summary':String(saved.chapter)===base?'Book':
       HazzardRevisionFocus.requested(new URL(resume.href),saved.chapter)?'Revision':'Summary';
-    const label=card.querySelector('.eyebrow');label.hidden=!/^\d+$/.test(base);
+    const label=card.querySelector('.eyebrow');label.hidden=!/^\d+$/.test(base)||pageBeside.has(base);
     label.textContent=label.hidden?'':'Ch. '+base+' · '+mode;
     $('#resumeTitle').textContent=title;$('#resumeTitle').hidden=false;
      resume.querySelector('.resume-actions').innerHTML=HazzardIcon('play')+'<span>Resume</span>';
@@ -2278,7 +2282,7 @@ function refreshResume(){
     const key=baseChapterId(String(chapter));if(seen.has(key))continue;seen.add(key);
     const li=document.createElement('li'),a=document.createElement('a');
     a.href='?chapter='+encodeURIComponent(chapter)+(saved?'&resume=1':'&focus=full');
-    const label=document.createElement('small');label.textContent=/^\d+$/.test(key)?'Ch. '+key:key==='law'?'Law':key==='articles'?'Art.':harrisonLesson(chapter)?'Harrison '+harrisonLesson(chapter):'';
+    const label=document.createElement('small');label.textContent=pageBeside.has(key)?'':/^\d+$/.test(key)?'Ch. '+key:key==='law'?'Law':key==='articles'?'Art.':harrisonLesson(chapter)?'Harrison '+harrisonLesson(chapter):'';
     a.append(label,document.createTextNode(' '+homeChapterTitle(chapter,key,title,false)));
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
@@ -2530,7 +2534,7 @@ function notebookTitle(ch,title='',includeNumber=true){
     return (h.edition==='22'?'Harrison':'Harrison '+h.edition+'e')+' ch. '+h.number+(h.name?' · '+h.name:'');
   }
   const chapter=orderedChapters.find(c=>String(c.number)===ch);
-  return chapter?'Ch. '+ch+' · '+chapter.title:title||ch;
+  return chapter?(pageBeside.has(ch)?'':'Ch. '+ch+' · ')+chapter.title:title||ch;
 }
 // Add names only to the displayed source, after citation deduplication.
 // Positions in the stored reference, the mark index and links stay intact.

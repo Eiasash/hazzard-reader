@@ -298,6 +298,10 @@ window.HazzardSections = (() => {
     for (let i = 0; i < items.length; i++) {
       const {row, item, button} = items[i];
       const kids = [];
+      if(row.part){
+        const label=document.createElement('li'),name=document.createElement('span');
+        label.className='section-part';name.textContent=row.part;label.append(name);flat.append(label);
+      }
       while (i + 1 < items.length && items[i + 1].row.level > row.level && ownsSubsection(row,items[i+1].row)) kids.push(items[++i]);
       if (!kids.length) { flat.append(item); continue; }
       const key = groupKey(row), cram = key === 'cram';
@@ -339,6 +343,7 @@ window.HazzardSections = (() => {
     if(numbered){
       let index=0,extras=false;
       for(const item of flat.children){
+        if(item.matches('.section-part'))continue;
         const button=item.querySelector(':scope > .reader-section-link,:scope > .section-group-head > .reader-section-link');
         // On Revision the Memory hooks are the second of its three parts, on a Summary they are an addition.
         const title=button?.textContent||'';
@@ -481,7 +486,8 @@ window.HazzardSections = (() => {
         if(printed&&at>=0)title=title.slice(0,at)+correction.dataset.shown+title.slice(at+printed.length);
       }
       title=title.replace(/\s*\[sic\b[^\]]*\]/gi,'').trim();
-      return {heading,level,title,scope:heading.closest('details,section')};
+      const part=level===2&&heading.closest('.law-lesson')?.previousElementSibling;
+      return {heading,level,title,scope:heading.closest('details,section'),part:part?.matches?.('.law-lessons-part')?part.textContent:''};
     });
     const list = pane.querySelector('.rows');
     // Count each linked paper question once per heading. A collapsed

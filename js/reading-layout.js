@@ -1727,7 +1727,8 @@ window.HazzardReading = (() => {
     }
     for(const node of [...copy.children]){
       if(node.matches('[data-reading-quick-only]'))continue;
-      if(node.matches('h2,[data-reading-extra],.chapter-sources,.chapter-misprints'))flush();
+      // A section can open with a table that carries its title.
+      if(node.matches('h2,[data-reading-extra],.chapter-sources,.chapter-misprints')||node.matches('.reading-table-frame')&&node.querySelector('h2'))flush();
       if(node.matches('[hidden],.reading-source-former,.reading-tested-former,.read-inline-question,.reading-past-list'))continue;
       pending.push(...node.querySelectorAll('a.reading-asked'));
       last=node;

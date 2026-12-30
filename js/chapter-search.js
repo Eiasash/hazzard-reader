@@ -22,12 +22,13 @@ function ensureChapterRows(){
     const name=document.createElement('a'),context=document.createElement('span'),label=document.createElement('strong'),info=document.createElement('span');
     name.className='chapter-name';name.dataset.chapter=hasSummary?studyId:id;name.href='?chapter='+encodeURIComponent(name.dataset.chapter);
     context.className='chapter-row-context';context.innerHTML='<svg class="chapter-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="mini-track" cx="20" cy="20" r="17.5"/><circle class="mini-value" cx="20" cy="20" r="17.5" pathLength="100"/></svg>';
-    const number=document.createElement('span');if(id==='law'||id==='articles')number.innerHTML=HazzardIcon(id==='law'?'book':'page');else number.textContent=id;
+    const number=document.createElement('span');if(id==='law'||id==='articles'||entry.beside)number.innerHTML=HazzardIcon(id==='law'?'book':'page');else number.textContent=id;
     context.append(number);
     label.className='chapter-row-title';label.textContent=id==='law'?'Israeli law':harrisonLesson(studyId)?notebookTitle(id,entry.title,false):entry.title;
     info.className='chapter-row-body';info.append(label);
     const status=document.createElement('small');status.className='library-status';info.append(status);
     name.append(context,info);li.append(name);
+    if(entry.beside)li.dataset.beside=entry.beside;
     li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;frag.append(li);
   }
   $('#chapterRows').append(frag);
@@ -101,6 +102,8 @@ async function refreshLibraryMarks(){
       row.toggleAttribute('data-weak',weakHere);
       row.querySelector('.chapter-name').ariaDescription=weakHere?'Below 80% right first time':null;
     }
+    // A page without questions keeps its place after the chapter it belongs to.
+    for(const item of counted)if(item.row.dataset.beside)item.past=counted.find(other=>other.id===item.row.dataset.beside)?.past||0;
     const examPlace=id=>choice.track==='Subspec'?examYieldRank.get(id.replace(/^(\d+|law)s$/,'$1'))??9999:0;
     if(chapterSort==='yield')placeChapterRows(counted.sort((a,b)=>b.past-a.past||examPlace(a.id)-examPlace(b.id)||chapterNumberOrder(a.id,b.id)).map(x=>x.row));
   }catch{for(const row of rows)row.querySelector('.library-status').textContent=HazzardHealth.trouble.history;}

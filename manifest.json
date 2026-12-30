@@ -177,6 +177,16 @@
       "textLayout": "data/chapter-layout/55s.json"
     },
     {
+      "number": "155s",
+      "title": "Function and daily activities — Study",
+      "file": "hazzard8e_ch155_study.md",
+      "kind": "study",
+      "studyOnly": true,
+      "beside": "55",
+      "description": "Which action, which step of it, and what kind of help.",
+      "hasQuestions": false
+    },
+    {
       "number": "58s",
       "title": "Delirium — Study",
       "file": "hazzard8e_ch58_study.md",

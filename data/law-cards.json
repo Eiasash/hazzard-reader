@@ -10206,134 +10206,6 @@
     "note": "Required journal articles and cited clinical guidelines for the geriatrics board exam.",
     "cards": [
       {
-        "id": "ima-article-iwg-2024",
-        "articleItem": 3,
-        "title": "IWG 2024: AD is a clinical-biological construct",
-        "direction": "ltr",
-        "bullets": [
-          "Counseling about future risk and risk reduction can be useful even when a diagnostic workup is inappropriate."
-        ],
-        "sources": [
-          {
-            "document": "Alzheimer Disease as a Clinical-Biological Construct (IWG Recommendation, JAMA Neurology), 2024"
-          },
-          {
-            "document": "Lumipulse K242706, recall 217941 and Elecsys K261686 · FDA"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-892f3ac99385c931f627310d",
-            "sitting": "2026-Jun",
-            "number": 43,
-            "reference": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)"
-          }
-        ]
-      },
-      {
-        "id": "ima-article-vascog-2-wso-2025",
-        "articleItem": 2,
-        "title": "VASCOG-2-WSO 2025: vascular cognitive impairment and dementia",
-        "direction": "ltr",
-        "bullets": [
-          "Gait problems can accompany vascular cognitive impairment but are too nonspecific to diagnose it. Major depression no longer automatically excludes the diagnosis."
-        ],
-        "sources": [
-          {
-            "document": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia — VasCog-2-WSO (JAMA Neurology), 2025"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-5df16a1d0d61c7ad67f08df6",
-            "sitting": "2026-Jun",
-            "number": 56,
-            "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)"
-          },
-          {
-            "id": "mcq-a27bfbe9359d6d1da40dbdc6",
-            "sitting": "2026-Jun",
-            "number": 65,
-            "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)"
-          }
-        ]
-      },
-      {
-        "id": "ima-article-aa-2024",
-        "articleItem": 4,
-        "title": "AA 2024: biological diagnosis and staging of AD",
-        "direction": "ltr",
-        "bullets": [
-          "A positive result does not exclude another contributor to cognitive decline. Look for a second cause when symptoms are worse than the scans suggest."
-        ],
-        "sources": [
-          {
-            "document": "Revised Criteria for Diagnosis and Staging of Alzheimer's Disease (Alzheimer's Association Workgroup, Alzheimer's & Dementia), 2024"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-50913261c9d08f2875dc46ce",
-            "sitting": "2026-Jun",
-            "number": 23,
-            "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)"
-          },
-          {
-            "id": "mcq-a1dae018a6c6f55cc5b317e8",
-            "sitting": "2026-Jun",
-            "number": 73,
-            "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)"
-          }
-        ]
-      },
-      {
-        "id": "ima-article-dementia-prevention-treatment-2024",
-        "articleItem": 5,
-        "title": "Dementia Prevention and Treatment · JAMA Intern Med 2024",
-        "direction": "ltr",
-        "bullets": [
-          "For persistent distress or danger, define a target symptom and a time limit for any drug trial."
-        ],
-        "sources": [
-          {
-            "document": "Dementia Prevention and Treatment: A Narrative Review (Reuben et al., JAMA Internal Medicine), 2024"
-          },
-          {
-            "document": "Kisunla prescribing information §§2.2–2.3 · FDA withdrawn accelerated approvals, Aduhelm, 1 November 2024"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-26ba0a6e4969ec4edfbd0987",
-            "sitting": "2026-Jun",
-            "number": 16,
-            "reference": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)"
-          }
-        ]
-      },
-      {
-        "id": "ima-article-hearing-loss-2024",
-        "articleItem": 6,
-        "title": "Age-Related Hearing Loss · NEJM 2024",
-        "direction": "ltr",
-        "bullets": [
-          "The implant stimulates the cochlear nerve directly. Surgery takes about two hours and adaptation takes six to twelve months. Results vary."
-        ],
-        "sources": [
-          {
-            "document": "Age-Related Hearing Loss (Lin, New England Journal of Medicine), 2024"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-4c92ab23f4ca6e471480cf69",
-            "sitting": "2026-Jun",
-            "number": 39,
-            "reference": "Supplied hearing-loss article; title not specified in IMA list or question paper"
-          }
-        ]
-      },
-      {
         "id": "ima-article-beers-2023",
         "title": "AGS Beers Criteria 2023: medication risks and alternatives",
         "direction": "ltr",
@@ -10405,6 +10277,225 @@
         "studyTitle": "AGS Beers Criteria 2023: key exam points"
       },
       {
+        "id": "ima-article-hearing-loss-2024",
+        "articleItem": 6,
+        "title": "Age-Related Hearing Loss · NEJM 2024",
+        "direction": "ltr",
+        "bullets": [
+          "The implant stimulates the cochlear nerve directly. Surgery takes about two hours and adaptation takes six to twelve months. Results vary."
+        ],
+        "sources": [
+          {
+            "document": "Age-Related Hearing Loss (Lin, New England Journal of Medicine), 2024"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-4c92ab23f4ca6e471480cf69",
+            "sitting": "2026-Jun",
+            "number": 39,
+            "reference": "Supplied hearing-loss article; title not specified in IMA list or question paper"
+          }
+        ]
+      },
+      {
+        "id": "ima-article-vascog-2-wso-2025",
+        "articleItem": 2,
+        "title": "VASCOG-2-WSO 2025: vascular cognitive impairment and dementia",
+        "direction": "ltr",
+        "bullets": [
+          "Gait problems can accompany vascular cognitive impairment but are too nonspecific to diagnose it. Major depression no longer automatically excludes the diagnosis."
+        ],
+        "sources": [
+          {
+            "document": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia — VasCog-2-WSO (JAMA Neurology), 2025"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-5df16a1d0d61c7ad67f08df6",
+            "sitting": "2026-Jun",
+            "number": 56,
+            "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)"
+          },
+          {
+            "id": "mcq-a27bfbe9359d6d1da40dbdc6",
+            "sitting": "2026-Jun",
+            "number": 65,
+            "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)"
+          }
+        ]
+      },
+      {
+        "id": "ima-article-iwg-2024",
+        "articleItem": 3,
+        "title": "IWG 2024: AD is a clinical-biological construct",
+        "direction": "ltr",
+        "bullets": [
+          "Counseling about future risk and risk reduction can be useful even when a diagnostic workup is inappropriate."
+        ],
+        "sources": [
+          {
+            "document": "Alzheimer Disease as a Clinical-Biological Construct (IWG Recommendation, JAMA Neurology), 2024"
+          },
+          {
+            "document": "Lumipulse K242706, recall 217941 and Elecsys K261686 · FDA"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-892f3ac99385c931f627310d",
+            "sitting": "2026-Jun",
+            "number": 43,
+            "reference": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)"
+          }
+        ]
+      },
+      {
+        "id": "ima-article-aa-2024",
+        "articleItem": 4,
+        "title": "AA 2024: biological diagnosis and staging of AD",
+        "direction": "ltr",
+        "bullets": [
+          "A positive result does not exclude another contributor to cognitive decline. Look for a second cause when symptoms are worse than the scans suggest."
+        ],
+        "sources": [
+          {
+            "document": "Revised Criteria for Diagnosis and Staging of Alzheimer's Disease (Alzheimer's Association Workgroup, Alzheimer's & Dementia), 2024"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-50913261c9d08f2875dc46ce",
+            "sitting": "2026-Jun",
+            "number": 23,
+            "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)"
+          },
+          {
+            "id": "mcq-a1dae018a6c6f55cc5b317e8",
+            "sitting": "2026-Jun",
+            "number": 73,
+            "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)"
+          }
+        ]
+      },
+      {
+        "id": "ima-article-dementia-prevention-treatment-2024",
+        "articleItem": 5,
+        "title": "Dementia Prevention and Treatment · JAMA Intern Med 2024",
+        "direction": "ltr",
+        "bullets": [
+          "For persistent distress or danger, define a target symptom and a time limit for any drug trial."
+        ],
+        "sources": [
+          {
+            "document": "Dementia Prevention and Treatment: A Narrative Review (Reuben et al., JAMA Internal Medicine), 2024"
+          },
+          {
+            "document": "Kisunla prescribing information §§2.2–2.3 · FDA withdrawn accelerated approvals, Aduhelm, 1 November 2024"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-26ba0a6e4969ec4edfbd0987",
+            "sitting": "2026-Jun",
+            "number": 16,
+            "reference": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)"
+          }
+        ]
+      },
+      {
+        "id": "cited-lancet-dementia-2024",
+        "title": "Lancet Commission 2024: dementia prevention, intervention and care",
+        "direction": "ltr",
+        "bullets": [
+          "Address several risk factors together in people with either high or low genetic risk."
+        ],
+        "sources": [
+          {
+            "document": "Dementia Prevention, Intervention, and Care: Report of the Lancet Standing Commission (Livingston et al., The Lancet), 2024"
+          },
+          {
+            "document": "Livingston et al., Lancet Commission 2020, corrected report, pp. 414 and 428, Figure 7"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-7c85e40d5ccc8aaa1481c211",
+            "sitting": "2021-Dec",
+            "number": 24,
+            "reference": "Dementia prevention, intervention, and care"
+          },
+          {
+            "id": "mcq-cae00a287bb5d67f443b04bb",
+            "sitting": "2022-Jun",
+            "number": 49,
+            "reference": "Dementia prevention, intervention, and care: 2020 report"
+          },
+          {
+            "id": "mcq-d174954cc165e4a4bf4cb9e3",
+            "sitting": "2023-Jun",
+            "number": 54,
+            "reference": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission"
+          },
+          {
+            "id": "mcq-2a6291bad9a3b4e07c81b32e",
+            "sitting": "2023-Jun",
+            "number": 56,
+            "reference": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission"
+          },
+          {
+            "id": "mcq-4bec111cf773419535c13cb7",
+            "sitting": "2025-Jun",
+            "number": 61,
+            "reference": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573"
+          }
+        ],
+        "citedInPastPapers": true,
+        "studyTitle": "Lancet dementia risk · 2020 and 2024"
+      },
+      {
+        "id": "cited-mitchell-advanced-dementia-2015",
+        "title": "Advanced Dementia · Mitchell, NEJM 2015",
+        "direction": "ltr",
+        "bullets": [
+          "These criteria do not reliably predict survival over the next six months."
+        ],
+        "sources": [
+          {
+            "document": "Advanced Dementia (Mitchell, New England Journal of Medicine), 2015"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-14495b2b993ed80a455dcf47",
+            "sitting": "2020",
+            "number": 16,
+            "reference": "Advanced Dementia"
+          },
+          {
+            "id": "mcq-afc59f4904977cff5ceae519",
+            "sitting": "2021-Dec",
+            "number": 68,
+            "reference": "Advanced Dementia"
+          },
+          {
+            "id": "mcq-22ad374d60860dc3b36fced5",
+            "sitting": "2022-Jun",
+            "number": 46,
+            "reference": "Mitchell SL. Advanced dementia. N Engl J Med."
+          },
+          {
+            "id": "mcq-7f8661f001992e760b345025",
+            "sitting": "2024-Sep",
+            "number": 57,
+            "reference": "Advanced Dementia"
+          }
+        ],
+        "citedInPastPapers": true,
+        "studyTitle": "Advanced dementia · Mitchell 2015"
+      },
+      {
         "id": "cited-ebrsr-2020-ch1",
         "title": "Stroke Rehabilitation Clinician Handbook 2020: clinical consequences",
         "direction": "ltr",
@@ -10464,56 +10555,6 @@
         "studyTitle": "Stroke rehabilitation · 2020 handbook"
       },
       {
-        "id": "cited-lancet-dementia-2024",
-        "title": "Lancet Commission 2024: dementia prevention, intervention and care",
-        "direction": "ltr",
-        "bullets": [
-          "Address several risk factors together in people with either high or low genetic risk."
-        ],
-        "sources": [
-          {
-            "document": "Dementia Prevention, Intervention, and Care: Report of the Lancet Standing Commission (Livingston et al., The Lancet), 2024"
-          },
-          {
-            "document": "Livingston et al., Lancet Commission 2020, corrected report, pp. 414 and 428, Figure 7"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-7c85e40d5ccc8aaa1481c211",
-            "sitting": "2021-Dec",
-            "number": 24,
-            "reference": "Dementia prevention, intervention, and care"
-          },
-          {
-            "id": "mcq-cae00a287bb5d67f443b04bb",
-            "sitting": "2022-Jun",
-            "number": 49,
-            "reference": "Dementia prevention, intervention, and care: 2020 report"
-          },
-          {
-            "id": "mcq-d174954cc165e4a4bf4cb9e3",
-            "sitting": "2023-Jun",
-            "number": 54,
-            "reference": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission"
-          },
-          {
-            "id": "mcq-2a6291bad9a3b4e07c81b32e",
-            "sitting": "2023-Jun",
-            "number": 56,
-            "reference": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission"
-          },
-          {
-            "id": "mcq-4bec111cf773419535c13cb7",
-            "sitting": "2025-Jun",
-            "number": 61,
-            "reference": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573"
-          }
-        ],
-        "citedInPastPapers": true,
-        "studyTitle": "Lancet dementia risk · 2020 and 2024"
-      },
-      {
         "id": "cited-ada-older-adults-2026",
         "title": "ADA Standards of Care 2026: Older Adults",
         "direction": "ltr",
@@ -10565,47 +10606,6 @@
         ],
         "citedInPastPapers": true,
         "studyTitle": "Diabetes · 2020 Q62 compared with ADA 2026"
-      },
-      {
-        "id": "cited-mitchell-advanced-dementia-2015",
-        "title": "Advanced Dementia · Mitchell, NEJM 2015",
-        "direction": "ltr",
-        "bullets": [
-          "These criteria do not reliably predict survival over the next six months."
-        ],
-        "sources": [
-          {
-            "document": "Advanced Dementia (Mitchell, New England Journal of Medicine), 2015"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-14495b2b993ed80a455dcf47",
-            "sitting": "2020",
-            "number": 16,
-            "reference": "Advanced Dementia"
-          },
-          {
-            "id": "mcq-afc59f4904977cff5ceae519",
-            "sitting": "2021-Dec",
-            "number": 68,
-            "reference": "Advanced Dementia"
-          },
-          {
-            "id": "mcq-22ad374d60860dc3b36fced5",
-            "sitting": "2022-Jun",
-            "number": 46,
-            "reference": "Mitchell SL. Advanced dementia. N Engl J Med."
-          },
-          {
-            "id": "mcq-7f8661f001992e760b345025",
-            "sitting": "2024-Sep",
-            "number": 57,
-            "reference": "Advanced Dementia"
-          }
-        ],
-        "citedInPastPapers": true,
-        "studyTitle": "Advanced dementia · Mitchell 2015"
       },
       {
         "id": "cited-acute-hip-fracture-2017",
