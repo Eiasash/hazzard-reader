@@ -268,7 +268,10 @@ _INSPECT = r"""([view, retiredLabels]) => {
       const box = item.closest('.reading-table-frame');
       const title = box?.querySelector(':scope > .reading-table-title');
       const subject = title?.querySelector('.reading-table-subject');
-      check(subject && visible(subject) && text(subject) &&
+      // A table without a title of its own does not repeat the section title that stands right above it (Eias, 31.12.2026).
+      const above = subject?.hidden && all('#copy :is(h2,h3,h4)').filter(h => visible(h) && !title.contains(h) &&
+        h.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
+      check(subject && text(subject) && (visible(subject) || above && text(above) === text(subject)) &&
             (title.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING) &&
             title.querySelector('.open-table[aria-label],.open-printed-table[aria-label]'),
             'MEDIA visible title before content and full-screen action');
