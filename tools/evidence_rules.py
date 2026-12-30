@@ -105,7 +105,8 @@ def receipt(source, locator, sentence, continues=False):
 
 # Numeric tokens are compared as exact values. Never accept a substring of
 # another magnitude, an arbitrary multiplier, or a new unit without its value.
-NUMBER = re.compile(r"(?<![\d.])(?:(?<!\w)[−-])?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|(?<!\d)\.\d+")
+# A dash after a percent or degree sign is a range (35°-40°), not a minus.
+NUMBER = re.compile(r"(?<![\d.])(?:(?<![\w%°])[−-])?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|(?<!\d)\.\d+")
 SCALES = {
     "kg": ("mass", 10**9), "g": ("mass", 10**6), "mg": ("mass", 1000),
     "mcg": ("mass", 1), "μg": ("mass", 1), "ng": ("mass", Decimal("0.001")),
@@ -281,6 +282,35 @@ def cells(pair, claim, text, source):
     return {(b, "")} | ({(Decimal(109), "")} if wanted == PER_LITER else set())
 
 
+RATIO = re.compile(r"\b(?:RR|HR|OR|relative risks?|(?:risk|hazard|odds|rate) ratios?)\b")
+BOUNDED = re.compile(r"(?:[<>≤≥=]|\b(?:over|under|above|below))\s*$", re.I)
+MEASURED = re.compile(r"a1c|satur|spo2|ejection|\bL?VEF\b|fev1|hematocrit|transferrin", re.I)
+
+
+def rounded(pair, claim, text, source):
+    """A result of a study as a whole number: 86.3% is 86%, about 45° is 46°, a hazard ratio of 5.1 is 5 times, a relative
+    risk of 1.23 is 23% more. Only a declared percentage, angle or ratio. A cut-off, a dose and a laboratory value stay as printed."""
+    if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
+        return None
+    sides = [re.fullmatch(r"(\d+(?:\.\d+)?)\s*(%|°|ratio|times)", normalized(str(pair[name])).casefold()) for name in ("from", "to")]
+    if not all(sides) or sides[0][2] == "times" or sides[1][2] == "ratio":
+        return None
+    amount, given, result, wanted = value(sides[0][1]), sides[0][2], value(sides[1][1]), sides[1][2]
+    text, source = normalized(text), normalized(source)
+    places = [match for match in NUMBER.finditer(text) if value(match[0]) == result]
+    whole = amount.quantize(Decimal(1), rounding=ROUND_HALF_UP)
+    if given == "ratio":
+        near = bool(RATIO.search(source)) and (whole == result if wanted == "times" else wanted == "%" and (amount - 1) * 100 == result)
+    else:
+        near = wanted == given and (amount != result == whole or given == "°" and result % 5 == 0 and abs(amount - result) <= 1
+                                    and all(re.search(r"\babout\s*$", text[:match.start()], re.I) for match in places))
+    limit = any(BOUND.search(text[:match.start()]) or BOUNDED.search(text[:match.start()]) or OPEN_END.match(re.sub(r"^\s*[%°]", "", text[match.end():]))
+                for match in places)
+    if "." in sides[1][1] or not near or limit or MEASURED.search(text) or (amount, "") not in set(quantities(source)) or (result, "") not in set(claim):
+        raise ValueError("invalid rounding")
+    return {(result, "")}
+
+
 STEP = re.compile(r"([\d.,]+)\s*([+*/×÷−-])\s*([\d.,]+)\s*=\s*([\d.,]+)")
 
 
@@ -397,7 +427,8 @@ def verify_claim(claim, evidence, lookup, question_inputs=(), case_numbers=()):
     # Keep each printed precision. Decimal("1.5") and Decimal("1.50") compare equal.
     facts = list(quantities(claim))
     supplied = {token for pair in evidence.get("conversions", []) for token in
-                acuity(pair, facts, cited) or cells(pair, facts, claim, "\n".join(quoted)) or metric(pair, facts, claim, "\n".join(quoted)) or {converted(pair, facts, cited)}}
+                acuity(pair, facts, cited) or cells(pair, facts, claim, "\n".join(quoted)) or metric(pair, facts, claim, "\n".join(quoted))
+                or rounded(pair, facts, claim, "\n".join(quoted)) or {converted(pair, facts, cited)}}
     # Only direct inputs may be operands. Never feed a result back into the pool.
     inputs = cited.union(*(quantities(text) for text in question_inputs))
     results = worked(evidence["steps"], inputs) if "steps" in evidence else {}
