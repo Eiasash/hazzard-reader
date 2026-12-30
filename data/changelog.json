@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1128",
+      "date": "2026-12-31",
+      "changes": [
+        "Bottom bar: Home stands first on every screen, also inside a topic. Sections stands second."
+      ]
+    },
+    {
       "version": "v1127",
       "date": "2026-12-30",
       "changes": [
