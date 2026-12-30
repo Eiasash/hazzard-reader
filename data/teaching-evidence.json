@@ -54123,26 +54123,6 @@
         }
       ]
     },
-    "study/46s/sentence/5d1724c1c6566e3f0af4@5d1724c1c6566e3f0af4f32a915a0fc8dd58e36fd4248c2252263d8c96928a56": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "בן 78 עם פצע לחץ בעקב",
-      "sha256": "321fbb78f80302039b07e32a729b27ba5eca589e066cfbd96dc2f15a06b04019",
-      "also": [
-        {
-          "source": "subspecialty/2024a_paper.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "בבדיקה סביב הפצע אודם וחום מקומי",
-          "sha256": "a573b137b8e6025142d1ef65d19a8356f30f7007dca35fb5cb71e8e958217bc5"
-        },
-        {
-          "source": "subspecialty/2024a_paper.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "לקחת דגימת עצם לתרבית להתחיל טיפול",
-          "sha256": "8c1c67338eaa6996f23a0ac89c4ff3e0eaa4ceef7d421d648764432c8519c52e"
-        }
-      ]
-    },
     "study/46s/sentence/5d79ef11c43f6b9b0a17@5d79ef11c43f6b9b0a17136b3d324a001c384aa87664408e322a7c09b721b9f2": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 24",
@@ -962783,12 +962763,6 @@
       "firstSix": "Crystalloids are in general favored over",
       "sha256": "b9201cd3321748c634f98d8f727d3656a81ec259cac8b680aa1d48f2da33691c"
     },
-    "question/mcq-011f525d845dacae533a07eb/opening@78750120419e0fba5e77b1000fe5997d4108a33e0fa449d380e921d5cbe080c4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3627",
-      "firstSix": "Symptoms typically begin after the first",
-      "sha256": "7f3cfd7d566b70f71cb767ccddb41a371dce90c003f7697e2cbfe9fdc61f1394"
-    },
     "question/mcq-011f525d845dacae533a07eb/option/1@61b493134494e410fecf62dcecc53bba83bb458b6d96f5b4ba60bef2dc6d0890": {
       "source": "Harrison 22e",
       "locator": "p. 3627",
@@ -992916,6 +992890,66 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "2.2 Recommended Dosage Adult Patients with",
       "sha256": "deb284ac5007e1d8eb56726162f9680ac14bf3c57dff8fbda51b179983b750ff"
+    },
+    "question/mcq-011f525d845dacae533a07eb/opening@855e6415446980a35a391b949ec7bad023651fa139174bb516df0dd07467b14e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "Symptoms typically begin after the first",
+      "sha256": "7f3cfd7d566b70f71cb767ccddb41a371dce90c003f7697e2cbfe9fdc61f1394"
+    },
+    "study/46s/sentence/7952dd29d85c24aa91b8@7952dd29d85c24aa91b87f1ff62b888c058ddc75e21612498403934c7fcbb644": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בן 78 עם פצע לחץ בעקב",
+      "sha256": "321fbb78f80302039b07e32a729b27ba5eca589e066cfbd96dc2f15a06b04019",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בבדיקה סביב הפצע אודם וחום מקומי",
+          "sha256": "a573b137b8e6025142d1ef65d19a8356f30f7007dca35fb5cb71e8e958217bc5"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "לקחת דגימת עצם לתרבית להתחיל טיפול",
+          "sha256": "8c1c67338eaa6996f23a0ac89c4ff3e0eaa4ceef7d421d648764432c8519c52e"
+        }
+      ]
+    },
+    "study/laws/sentence/0ec128a437cfcb0b5453@0ec128a437cfcb0b54536d381ea6485f5bfdedc7e9b4cabfc93e926ae1f55dbc": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "א32 בכל עניין והחלטה הנוגעים אליו",
+      "sha256": "e392e257c6b6d6e16cb052aebfa834de1c2b15b37bdc4268ecd67ae858c2094f",
+      "also": [
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "ממנה רשאי לקבוע בייפוי הכוח במפורש",
+          "sha256": "eb65239875f8e42a605035258199ea078330fc0e88991f02c5e3ee5673a8a6e7"
+        }
+      ]
+    },
+    "study/laws/sentence/3f97f7f5f920e5cca088@3f97f7f5f920e5cca0885d3ed695e3281d8941e0aeea65a5647ca605edde7344": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "ממנה רשאי לקבוע בייפוי הכוח במפורש",
+      "sha256": "eb65239875f8e42a605035258199ea078330fc0e88991f02c5e3ee5673a8a6e7",
+      "also": [
+        {
+          "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "א32 בכל עניין והחלטה הנוגעים אליו",
+          "sha256": "e392e257c6b6d6e16cb052aebfa834de1c2b15b37bdc4268ecd67ae858c2094f"
+        }
+      ]
+    },
+    "study/laws/sentence/cf136053e09cc684edee@cf136053e09cc684edee8a3961a594f5b01e2cf32e42190292eefc701aa2911a": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "א32 בכל עניין והחלטה הנוגעים אליו",
+      "sha256": "e392e257c6b6d6e16cb052aebfa834de1c2b15b37bdc4268ecd67ae858c2094f"
     }
   },
   "corrections": {
@@ -995689,7 +995723,7 @@
     },
     "question/mcq-011f525d845dacae533a07eb": {
       "issue": "explback/mcq-011f525d845dacae533a07eb",
-      "change": "3b3c1fd55a1c788af04f01268013629dd04580642fff592a60d5d48d7912f93f"
+      "change": "16f64e6d2f5cda5fe9f75bbdfa48eff2691c71b46e093d83a425149229ebd8d3"
     },
     "question/mcq-0122d91a2660bd30819dca8b": {
       "issue": "explback/mcq-0122d91a2660bd30819dca8b",
@@ -1029321,7 +1029355,7 @@
     },
     "study/46s": {
       "issue": "back1-2712/b1a/46s",
-      "change": "ca988db2524ebbd53e19e283f5e7fb7161f3cdbfddc956c86222c09c22506cc0"
+      "change": "963e6ec3744d18b873032b07ae338a5fe5fad2fe2e834e6e31003b6a6ca5b06c"
     },
     "study/47s": {
       "issue": "back2-2712/g/47s",
