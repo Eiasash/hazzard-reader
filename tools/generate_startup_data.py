@@ -283,7 +283,7 @@ def generate(out, paths, typed_chapter_plates=None):
         dedup_aliases = list(dict.fromkeys(a for a in aliases if a))
         lookup.append({**({"previousId": drug["previousId"]} if "previousId" in drug else {}), "detailFile": part, "bankOnly": drug.get("bankOnly", False), "id": drug["id"], "name": drug["name"], "class": drug.get("class", ""),
                        "kind": drug["kind"], "aliases": dedup_aliases,
-                       "bookPages": len({(p["chapter"], p["page"]) for p in drug["passages"] if p["kind"] == "chapter" and p.get("page")}), "passages": len(drug["passages"]), "questions": len(drug["questions"])})
+                       "bookPages": len({(p["chapter"], p["page"]) for p in drug["passages"] if p["kind"] == "chapter" and p.get("page")}), "passages": len(drug["passages"]), "questions": len(drug["questions"]), "studyLines": len(drug.get("studyLines", []))})
     for name, entries in buckets.items():
         write(name, entries)
     # Parallel columns put repeated classes and field values next to each
