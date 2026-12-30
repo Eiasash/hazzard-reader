@@ -19,15 +19,15 @@ This page goes action by action, then through the scales, then the recovery time
 5. walking
 6. eating
 
-When people living at home were followed for years, walking went first and bathing second. Eating was still last.
+Among people living at home the order changes with age. Before 75, trouble with dressing is the most common to appear, then transfers. From 75 to 84 it is dressing, then bathing and walking. From 85, bathing and dressing lead. Eating is the least common at every age.
 
-**New trouble with bathing is an alarm.** In 86% of episodes no trouble with dressing, transfers or walking came in the month before. In the month after it, the risk of losing one of these is **five times** higher. So this is the time to act, before the next action goes.
+**A new need for help with bathing is an alarm.** In 86% of episodes he needed no help with dressing, transfers or walking the month before. In about half, he starts to need help with one of these in the same month. After it, the risk of losing one of them the next month is **five times** higher. So act at once.
 
 **Function returns roughly the way a child gains it.** Movement begins with turning in bed, then sitting up, standing, walking, and stairs at the end.
 
 <span data-exam-ids="mcq-9f480bcc831187d54db7aa64" data-reader-metadata="exam"></span>**Exam:** help with housework and shopping alone is level 5 on the [Clinical Frailty Scale](?chapter=42s&focus=full). Once he needs help with **bathing**, it is level **6**.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p741">Hazzard p. 741</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3840685/">Morris, BMC Geriatrics 2013 (interRAI scales)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7657937/">Cohen-Mansfield, J Am Geriatr Soc 1995 (nursing home order)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9096537/">Dunlop, Am J Public Health 1997 (order at home)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill, J Am Geriatr Soc 2006 (bathing)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/14044222/">Katz, JAMA 1963 (return)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=50#p741">Hazzard p. 741</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3840685/">Morris, BMC Geriatrics 2013 (interRAI scales)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7657937/">Cohen-Mansfield, J Am Geriatr Soc 1995 (nursing home order)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9373945/">Brown, J Gerontol A 2022 (order at home)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill, J Am Geriatr Soc 2006 (bathing)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/14044222/">Katz, JAMA 1963 (return)</a></p>
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9f480bcc831187d54db7aa64">Asked 1x · 2026</a></p>
 
@@ -77,11 +77,11 @@ The authors set **110°** as a fair goal in rehabilitation. It covers most of da
 
 **Upper and lower body are two different tasks.** The FIM scores them apart, and you should too.
 
-**The upper body** needs the shoulder and the fingers. Lifting the arm to about **120°** is enough for daily tasks. Combing the hair takes about 120° too. Fastening a bra and tucking in a shirt need the arm to **turn inward** behind the back.
+**The upper body** needs the shoulder and the fingers. Healthy people lift the arm to about **130°** for daily tasks, and combing the hair is among the highest. A high shelf takes about 140°. Fastening a bra and tucking in a shirt need the arm to **turn inward** behind the back.
 
-**The lower body** needs a hip that bends and turns out, and balance. After a hip replacement, patients were content with socks and toenails when the hip bent to **110°** and turned out **35° to 40°**.
+**The lower body** needs a hip that bends and turns out, and balance. After a hip replacement through an **anterior** approach, patients were most content with socks and toenails when the hip, still **under anesthesia**, bent to **110°** and turned out **35° to 40°**.
 
-This clashes with the 90° limit that some surgeons still set after a posterior approach. Until the limit is lifted he needs a sock aid, a dressing hook and a reacher.
+After a posterior approach some surgeons still set a limit of 90°. Until the limit is lifted he needs a sock aid, a dressing hook and a reacher.
 
 **What replaces it:**
 
@@ -96,7 +96,7 @@ This clashes with the 90° limit that some surgeons still set after a posterior 
 - <span data-exam-ids="mcq-de35ec8f8613614fad033467" data-reader-metadata="exam"></span>A woman after a left parietal stroke has full strength and can describe each step, but cannot dress or comb her hair. This is **apraxia**.
 - <span data-exam-ids="mcq-e494106a09620abcbc2a7e06" data-reader-metadata="exam"></span>After a hip fracture, a woman who walks only in her room and goes on to a nursing ward still gains from occupational therapy: **eating, upper-body dressing, grooming**.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p473">Hazzard p. 473</a>, <a href="?chapter=55#p829">829</a>, <a href="?chapter=55#p832">832</a>; Ham's p. 141 (hip kit); <a href="https://pubmed.ncbi.nlm.nih.gov/22047785/">Namdari, J Shoulder Elbow Surg 2012 (shoulder)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19620827/">Rundquist, Am J Phys Med Rehabil 2009 (shoulder)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11514081/">Sheth, JSES Rev Rep Tech 2024 (behind the back)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34246529/">Tanaka, J Orthop Sci 2022 (hip)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3479683/">Walker (DRESS trial), Clin Rehabil 2012 (stroke)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p473">Hazzard p. 473</a>, <a href="?chapter=55#p829">829</a>, <a href="?chapter=55#p832">832</a>; Ham's p. 141 (hip kit); <a href="https://pubmed.ncbi.nlm.nih.gov/29377745/">Oosterwijk, Physiother Theory Pract 2018 (shoulder)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11514081/">Sheth, JSES Rev Rep Tech 2024 (behind the back)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34246529/">Tanaka, J Orthop Sci 2022 (hip)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3479683/">Walker (DRESS trial), Clin Rehabil 2012 (stroke)</a></p>
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de35ec8f8613614fad033467,mcq-e494106a09620abcbc2a7e06">Asked 2x · 2025, 2024</a></p>
 
@@ -145,7 +145,7 @@ So a stiff shoulder alone rarely explains why he is fed. Look at the elbow, the 
 
 **The wiping step is forgotten.** It needs the arm to turn inward. After a reverse shoulder replacement **25% to 39%** of patients report trouble with it. Ask before surgery what the other arm can do.
 
-**Urgency also changes the walk.** With a full bladder and urgency, older people slowed from 1.1 to 1.0 m/s, as they do when they carry out a second task.
+**Urgency also changes the walk.** With a full bladder and urgency, older people **with an overactive bladder** slowed from 1.1 to 1.0 m/s, as they do when they carry out a second task.
 
 **What replaces it:** a commode or urinal by the bed, grab bars and a raised seat. In dementia take him to the toilet at set times, or prompt him every 2 hours by day. The rest is in [Incontinence](?chapter=47s&focus=full).
 
@@ -161,9 +161,9 @@ So a stiff shoulder alone rarely explains why he is fed. Look at the elbow, the 
 |---|---|
 | **Stroke** | He rises more slowly, with his weight on the good leg, and falls more easily in that moment. |
 | **Parkinson disease** | Walking first, then housework, dressing, getting out of bed. The turning point is Hoehn and Yahr stage 3, when gait and **balance** fail. |
-| **Parkinson, stage 4** | More than half need help with most actions. **Eating and bowel control** hold longest. |
+| **Parkinson, stage 4** | More than half need help with most actions, except **eating and bowel control**. In stage 5 **eating and grooming** hold best. |
 | **Alzheimer disease** | Judgment and complex tasks, then choosing clothes, then dressing, bathing and the toilet. |
-| **Frontotemporal dementia, behavioral** | More loss of function than in Alzheimer disease, already at diagnosis. |
+| **Frontotemporal dementia, behavioral** | More loss of function than in Alzheimer disease, already at the first assessment. They had also been ill for longer, 4.4 against 3.2 years. |
 | **Hip fracture** | The legs: trousers, toilet, stairs. The arms recover first. |
 | **Reverse shoulder replacement** | What is done behind the back: wiping, bra, shirt. |
 | **Rheumatoid arthritis** | Leisure first, then work, and self-care only in class IV. |
@@ -191,9 +191,9 @@ So a stiff shoulder alone rarely explains why he is fed. Look at the elbow, the 
 
 **Doing it for him is the common mistake.** When an older person does something alone, the people around answer by helping about twice as often as by encouraging him to go on alone. This was seen at home, with families and nurses.
 
-**Prompting works even late.** In nursing home residents with a mean MMSE of only 6, helpers looked for what each could still do and gave the least help needed. Within **5 days** they dressed more by themselves and resisted less.
+**Prompting works even late.** In nursing home residents with a mean MMSE of only 6, helpers looked for what each could still do and gave the least help needed. Within **5 days** they dressed more by themselves and resisted less. But this care took **considerably more time** than usual care.
 
-In another study 75% of residents gained at least one step in dressing. It cost the helper less than a minute more.
+Studies differ on the time. In another study 75% of residents gained at least one step in dressing, and there it cost the helper less than a minute more.
 
 **A reminder of the goal** ("we are making tea") helps in Alzheimer disease more than in Parkinson dementia.
 
@@ -258,9 +258,9 @@ In another study 75% of residents gained at least one step in dressing. It cost 
 
 | After | What to expect |
 |---|---|
-| **New disability at home** | **81%** are independent again within 12 months. Just over half of them stay so for 6 months. |
+| **New disability at home** | **81%** are independent again within 12 months, but most of these episodes last only a month or two. Just over half of those who recover stay so for 6 months. Frailty lowers the chance: in another study almost two thirds of non-frail people recovered within a year, and under two fifths of frail people. |
 | **3 months of disability or more** | **60%** still recover, and only a third of them hold it for 6 months. |
-| **An acute medical admission** | **35%** go home worse than they were 2 weeks before it. From age 90 it is 63%. |
+| **An acute medical admission** | **35%** go home worse than they were 2 weeks before it. From age 90 it is 63%. Of those who bathed alone before, about 3 in 10 need help with it a month later. Two thirds of these bathe alone again by 6 months. |
 | **Stroke** | **80%** reach their best daily function within 6 weeks, 95% within 3 months. The most severe take up to 5 months. Slow gains can go on for a year. |
 | **Hip or knee replacement** | Most of the gain in pain and function comes in the first **3 months**. |
 | **Hip fracture** | See below. |
@@ -272,13 +272,13 @@ Item by item:
 - **mainly in the first 6 months:** eating, grooming, bladder, toilet, transfers, walking
 - **up to 12 months:** bathing, dressing, stairs
 
-After two years 86% to 95% had regained eating, grooming and continence. Only **68% to 76%** had regained stairs, transfers, walking, dressing, bathing and the toilet.
+After two years 86% to 95% were back to their earlier level in eating, grooming and continence. Only **68% to 76%** were back to it in stairs, transfers, walking, dressing, bathing and the toilet.
 
 **Tell the family early what often stays.** Of those who managed alone before, a year later 20% need help with trousers. With help or equipment counted together, it is 40% to cross a room, 66% for the toilet and **90% for five stairs**.
 
 **Studies disagree on the late gain.** In 726 Norwegian patients no group improved between 4 and 12 months. So put the effort into the first months, and if he stops early look for delirium, depression, drugs or poor nutrition.
 
-<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–801</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/15069047/">Hardy and Gill, JAMA 2004 (new disability)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/12657063/">Covinsky, J Am Geriatr Soc 2003 (admission)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7741609/">Jørgensen, Arch Phys Med Rehabil 1995 (stroke)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26871909/">Lenguerrand, PLoS One 2016 (joint replacement)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20521027/">Alarcón, Osteoporos Int 2011 (hip fracture)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10057789/">Dakhil, PLoS One 2023 (hip fracture)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–801</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/15069047/">Hardy and Gill, JAMA 2004 (new disability)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6601525/">Wu, J Gerontol A 2019 (new disability)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/12657063/">Covinsky, J Am Geriatr Soc 2003 (admission)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7735402/">Dharmarajan, J Am Geriatr Soc 2020 (admission)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7741609/">Jørgensen, Arch Phys Med Rehabil 1995 (stroke)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26871909/">Lenguerrand, PLoS One 2016 (joint replacement)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20521027/">Alarcón, Osteoporos Int 2011 (hip fracture)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10057789/">Dakhil, PLoS One 2023 (hip fracture)</a></p>
 
 ## Key numbers
 
@@ -287,10 +287,10 @@ After two years 86% to 95% had regained eating, grooming and continence. Only **
 | Barthel walking | 0 immobile, 5 wheelchair, 10 with one person, 15 alone | <span class="study-source-link"><a href="?chapter=55s&amp;focus=full">Barthel form</a></span> |
 | Katz | 6 is independent. Supervision is 0. | <span class="study-source-link">Katz form</span> |
 | Bathing on the Clinical Frailty Scale | Help with it means level 6 | <span class="study-source-link"><a href="?chapter=42s&amp;focus=full">Clinical Frailty Scale</a></span> · <span class="exam-chip">2026</span> |
-| New bathing trouble | Five times the risk of losing another action in the next month | <span class="study-source-link"><a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill 2006</a></span> |
+| New need for help with bathing | Five times the risk of losing another action in the next month | <span class="study-source-link"><a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill 2006</a></span> |
 | Knee bend | Stairs and chair 90° to 120°, bathtub 135°, goal 110° | <span class="study-source-link"><a href="https://pubmed.ncbi.nlm.nih.gov/10998612/">Rowe 2000</a></span> |
-| Shoulder | About 120° is enough for daily tasks | <span class="study-source-link"><a href="https://pubmed.ncbi.nlm.nih.gov/22047785/">Namdari 2012</a></span> |
-| Hip fracture | Arms 4 months, gait 9 months, legs and household 12 months | <span class="study-source-link"><a href="?chapter=53#p800">Ch. 53, p. 800</a></span> |
+| Shoulder | About 130° is enough for most daily tasks | <span class="study-source-link"><a href="https://pubmed.ncbi.nlm.nih.gov/29377745/">Oosterwijk 2018</a></span> |
+| Hip fracture | Arms 4 months, gait 9 months, legs and household 12 months. One newer study: no gain after 4 months | <span class="study-source-link"><a href="?chapter=53#p800">Ch. 53, p. 800</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10057789/">Dakhil 2023</a></span> |
 | Stroke | 80% at their best by 6 weeks | <span class="study-source-link"><a href="https://pubmed.ncbi.nlm.nih.gov/7741609/">Jørgensen 1995</a></span> |
 
-<p class="section-sources">Sources: <a href="?chapter=53#p800">Hazzard p. 800</a>; Barthel and Katz forms; <a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill 2006</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10998612/">Rowe 2000</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/22047785/">Namdari 2012</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7741609/">Jørgensen 1995</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p800">Hazzard p. 800</a>; Barthel and Katz forms; <a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill 2006</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10998612/">Rowe 2000</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29377745/">Oosterwijk 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7741609/">Jørgensen 1995</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10057789/">Dakhil 2023</a></p>
