@@ -20,7 +20,8 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.redeploy.outputs.page_url || steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    # Named, not "latest": on 30.12.2026 GitHub gave this repository no machine under that label for an hour.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
