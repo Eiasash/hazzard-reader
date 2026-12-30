@@ -3,7 +3,7 @@ window.HazzardCreateMedia=reader=>{
 // ---------- images: tap or double-tap to open a zoomable view ----------
  const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar action-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls action-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
 // zoomEntry: the URL of the same-URL history entry the viewer pushed (Back closes it); zoomEntryClosing: Close took it off.
-let zs={scale:1,x:0,y:0,base:1},zEl=null,zoomPlace=null,zoomEntry=null,zoomEntryClosing=false;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
+let zs={scale:1,x:0,y:0,base:1,opened:0},zEl=null,zoomPlace=null,zoomEntry=null,zoomEntryClosing=false;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
 function zApply(){
   if(!zEl)return;
   const stage=zoom.querySelector('.zoom-stage'),caption=zoom.querySelector('.zoom-caption'),space=stage.clientHeight-caption.offsetHeight;
@@ -13,13 +13,23 @@ function zApply(){
   zEl.style.transform='translate('+zs.x+'px,'+zs.y+'px) scale('+zs.scale+')';
   caption.style.top=(stage.offsetTop+Math.min(space,Math.max(0,zs.y+h)))+'px';
 }
-function zFit(preserveZoom=false){
+// A picture at least twice as wide as high (four scans side by side) would open no larger than it stood in the text.
+// On an upright phone it opens as high as the phone is wide, so that one square part of it fills the screen, and the
+// finger moves it sideways. Fit shows it whole.
+function openingScale(base,stage,available){
+  if(zEl._w<2*zEl._h||stage.clientHeight<=stage.clientWidth)return base;
+  return Math.max(base,Math.min(available/zEl._h,stage.clientWidth/zEl._h,4*base));
+}
+function zFit(preserveZoom=false,opening=false){
   if(!zEl)return;
   const stage=zoom.querySelector('.zoom-stage'),available=Math.max(1,stage.clientHeight-zoom.querySelector('.zoom-caption').offsetHeight);
   const base=Math.min(stage.clientWidth/Math.max(1,zEl._w),available/Math.max(1,zEl._h));
-  if(preserveZoom&&zs.scale>zs.base*1.01){
+  if(preserveZoom&&zs.scale!==zs.opened&&zs.scale>zs.base*1.01){
     zs.base=base;zs.scale=Math.max(base,zs.scale);
-  }else zs={scale:base,base,x:0,y:0};
+  }else{
+    const scale=opening||preserveZoom&&zs.scale===zs.opened?openingScale(base,stage,available):base;
+    zs={scale,base,x:0,y:0,opened:scale>base?scale:0};
+  }
   zApply();
 }
 function zAbout(px,py,factor){
@@ -92,7 +102,7 @@ function openZoom(src,fromNotebook=false){
   zLastTap.t=0;zEl.setAttribute('class','zoom-img');zEl.removeAttribute('tabindex');zEl.removeAttribute('role');zEl.removeAttribute('data-unit');zEl.removeAttribute('data-marked');zEl.style.width=zEl._w+'px';zEl.style.height=zEl._h+'px';stage.append(zEl);
   zoom.style.setProperty('--fit-height',100*zEl._h/zEl._w+'vw');
   HazzardControls.viewer(zoom);
-  zFit();
+  zFit(false,true);
   try{
     if(!fromNotebook){HazzardScreenResume.push({hazzardZoom:1});zoomEntry=location.href;}
   }catch{}
@@ -161,7 +171,8 @@ zStage.addEventListener('pointermove',e=>{if(!zPtr.has(e.pointerId))return;const
   else if(canPan){zs.x+=e.clientX-old.x;zs.y+=e.clientY-old.y;zApply()}});
 zStage.addEventListener('pointerup',e=>{const info=zPtr.get(e.pointerId);zPtr.delete(e.pointerId);zPrev=null;if(!info||zMulti)return;
   const dy=e.clientY-info.sy,dx=e.clientX-info.sx;
-  if(e.pointerType==='touch'&&zs.scale<=zs.base*1.01&&dy>72&&dy>1.5*Math.abs(dx))closeZoom(false);});
+  // As it opened, a wide picture moves only sideways: a pull down closes it like any other.
+  if(e.pointerType==='touch'&&(zs.scale<=zs.base*1.01||zs.scale===zs.opened)&&dy>72&&dy>1.5*Math.abs(dx))closeZoom(false);});
 zStage.addEventListener('pointercancel',e=>{zPtr.delete(e.pointerId);zPrev=null});
 zStage.addEventListener('dblclick',e=>{if(e.target===zStage||e.sourceCapabilities?.firesTouchEvents)return;if(zs.scale>zs.base*1.05)zFit();else zAbout(e.clientX,e.clientY,2.5);});
 zStage.addEventListener('wheel',e=>{e.preventDefault();zAbout(e.clientX,e.clientY,e.deltaY<0?1.2:1/1.2)},{passive:false});

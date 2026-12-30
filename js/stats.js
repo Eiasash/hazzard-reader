@@ -319,7 +319,7 @@ window.HazzardStats=(()=>{
   function topicRow(r,href){
     // The share and the percentage are the exam's own, the same as in Chapters, whatever the filters leave of the mistakes.
     const rate=firstTry(r.exam),n=r.misses.length,share=r.share>=.05?Number(r.share.toFixed(1))+'% of the exam':'Not on a past exam';
-    const note=[share,rate.enough?rate.label:'',n+(n===1?'\u00a0mistake':'\u00a0mistakes')].filter(Boolean).join(' · ');
+    const note=[share,rate.enough?rate.label:'',n+(n===1?'\u00a0mistake':'\u00a0mistakes')].filter(Boolean).join(' ·\u00a0');
     const body='<span dir="auto">'+esc(r.name)+'</span><small>'+esc(note)+'</small>';
     return href?'<a class="topic-performance-row" href="'+esc(href)+'">'+body+'</a>':
       '<div class="topic-performance-row">'+body+'</div>';

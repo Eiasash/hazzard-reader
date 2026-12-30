@@ -265,7 +265,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1125" integrity="sha256-mFOln8HqxclNc4AxcUBBvz6plygfJTE8Q+3z6+fefBU= sha256-mZE8JzhpYAyxJMXBF0F57s5ORj76Zo2j2zBQ7q1KsLw="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1125" integrity="sha256-TDdWtjc2/SdOx2qlwFBH0t8ZWP8MCySkzjQSCWiEwb0= sha256-e56U0l58IENNeQr564w29BTWHIjSpzOrTJ9N6fQa/2A="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -805,7 +805,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   const done=homeToday.querySelector('[data-practice-due]');
   done.previousElementSibling.remove();
   done.removeAttribute('data-practice-due');
-  done.id='homeTodayDone';done.textContent=' · Done';done.hidden=true;
+  done.id='homeTodayDone';done.textContent=' ·\u00a0Done';done.hidden=true;
   document.getElementById('homeQuick').before(homeToday);
 }
 if(window.HazzardTodayHint){

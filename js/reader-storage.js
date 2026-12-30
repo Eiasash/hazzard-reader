@@ -1242,6 +1242,26 @@ window.HazzardStorage = (() => {
     const count=raw=>Object.values(JSON.parse(raw).items).reduce((n,list)=>n+list.filter(e=>e[4]==='answer'&&!e[5]).length,0);
     status.answersRecovered=Math.max(0,count(after[1])-count(local[1]));
   }
+  // A choice in a past paper or a timed test is no grade until it is handed in, so no grade row holds it.
+  // The safety copy does: it is taken at every save. A paper, a test and its clock each carry the time of
+  // their last save, so what the copy holds of them wins only when it is later than what the phone kept.
+  function recoverInterruptedTests(storage){
+    if(!installed||!storage)return;
+    function later(key,at){
+      const raw=rawValue(key),copy=storage[key];
+      if(raw===null||typeof copy!=='string'||copy===raw||!validRaw(key,raw)||!validRaw(key,copy))return null;
+      const local=JSON.parse(raw),saved=JSON.parse(copy);
+      return at(saved)>at(local)?{local,saved,copy}:null;
+    }
+    const restore=(key,raw)=>{putRaw(key,raw);invalidateStudyValues(key);status.restored++;};
+    for(const key of [HazzardExamAttempts.KEY,HazzardMCQ.PAPER_KEY]){
+      const found=later(key,value=>value.at);
+      if(found)restore(key,found.copy);
+    }
+    // The clock shares its record with the notes and the exam date: only the clock is taken.
+    const plan=later(HazzardPlan.KEY,value=>value.timer?.at||0);
+    if(plan)restore(HazzardPlan.KEY,JSON.stringify({...plan.local,timer:plan.saved.timer}));
+  }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row
   // and the latest verified snapshot. Never replace a cleared notebook.
@@ -1505,7 +1525,7 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
-      try{await recoverInterruptedGrades();await recoverNotes();}
+      try{await recoverInterruptedGrades();await recoverNotes();recoverInterruptedTests(latest?.storage);}
       catch(error){setError('recovery',HazzardHealth.trouble.gradeRecovery,error);}
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){

@@ -24,6 +24,7 @@
     ["23s", "row", "Acamprosate", "Avoid it if CrCl is", "a day challenges adherence.", null]
   ],
   "acarbose": [
+    ["99s", "row", "Acarbose", "Taken with meals, it", null, "Effect and dose"],
     ["99s", "row", "α-Glucosidase inhibitors (acarbose, miglitol)", "Modest A1C reduction; flatulence and", null, "+"]
   ],
   "acebutolol": [
@@ -133,6 +134,8 @@
     ["60s", "line", "", "The drugs for Parkinson disease", "can make hallucinations worse.", "Psychosis"]
   ],
   "amikacin": [
+    ["105s", "row", "Amikacin", "15–20 mg/kg every 24", null, "Pneumonia, usual dose"],
+    ["105s", "row", "Amikacin", "60–80: 9", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["H136s", "line", "", "May 2024 Q134 accepted both", "and piperacillin–tazobactam with amikacin.", "Vertebral osteomyelitis"],
     ["H321s", "row", "Aminoglycosides", "The kidney filters these", null, null],
     ["H321s", "row", "Aminoglycosides", "Nonoliguric AKI (over 400", null, null]
@@ -684,6 +687,8 @@
     ["95s", "line", "", "Decitabine reduces transfusions and symptoms", "definitive randomized survival benefit.", null]
   ],
   "denosumab": [
+    ["51s", "row", "Denosumab", "60 mg subcutaneously every", null, "Osteoporosis: dose, effect, trap"],
+    ["51s", "key", "Denosumab and stopping it", "Vertebral fractures can come", "calcium and vitamin D.", null],
     ["95s", "line", "", "Denosumab can cause severe hypocalcemia,", null, null],
     ["51s", "hook", "", "Osteonecrosis of the jaw (ONJ)", null, null]
   ],
@@ -752,6 +757,7 @@
     ["23s", "row", "Disulfiram", "250 mg orally daily (range 125–500 mg).", null, "@"]
   ],
   "dobutamine": [
+    ["H316s", "key", "Norepinephrine starting dose", "Dobutamine low dose 2.5 μg/kg/min (minimal chronotropic effect).", "", "Cardiogenic shock: low dose"],
     ["H314s", "row", "Dobutamine", "β₂-mediated vasodilation can worsen hypotension if preload/SVR are low", null, "Dobutamine · Key caveats"],
     ["74s", "line", "", "Dobutamine can exacerbate atrial fibrillation with rapid ventricular response", "", "Pharmacologic stress cautions"]
   ],
@@ -1080,6 +1086,7 @@
     ["59s", "row", "Galantamine ER (preferred)", "24 mg daily", null, "Extended release, recommended dose"]
   ],
   "ganciclovir": [
+    ["H142s", "row", "Ganciclovir + Foscarnet (CMV CNS infection)", "Ganciclovir: 5 mg/kg IV", "indefinite maintenance.", null],
     ["H142s", "row", "Ganciclovir + Foscarnet (CMV CNS infection)", "Ganciclovir: CSF 25–70%; granulocytopenia/thrombocytopenia 20–25%, GI ~20%.", "", null]
   ],
   "gefitinib": [
@@ -1217,6 +1224,8 @@
     ["95s", "hook", "", "Imatinib has the longest safety", null, null]
   ],
   "imipenem": [
+    ["105s", "row", "Imipenem", "1 g every 6", null, "Pneumonia, usual dose"],
+    ["105s", "row", "Imipenem", "30–50: 250", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["104s", "line", "", "For septic shock without a", null, null]
   ],
   "imipramine": [
@@ -1743,7 +1752,14 @@
     ["80s", "line", "", "Diarrhea in 62% of", null, null]
   ],
   "nirmatrelvir": [
-    ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with", null, null]
+    ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with", null, null],
+    ["108s", "row", "30 to 59", "150 mg and 100 mg,", null, "eGFR 30 to 59 mL/min, for 5 days"],
+    ["108s", "row", "Below 30, also on dialysis", "On day 1 300 mg", null, "eGFR below 30 mL/min, also on dialysis"]
+  ],
+  "nirmatrelvir-ritonavir": [
+    ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with", null, null],
+    ["108s", "row", "30 to 59", "150 mg and 100 mg,", null, "eGFR 30 to 59 mL/min, for 5 days"],
+    ["108s", "row", "Below 30, also on dialysis", "On day 1 300 mg", null, "eGFR below 30 mL/min, also on dialysis"]
   ],
   "nitrofurantoin": [
     ["106s", "key", "Nitrofurantoin for simple cystitis", "A first-line choice: 100 mg", null, null],
@@ -1767,6 +1783,7 @@
     ["22s", "row", "Below 50", "Cimetidine, famotidine, nizatidine", null, "Creatinine clearance below 50: lower the dose"]
   ],
   "norepinephrine": [
+    ["H316s", "key", "Norepinephrine starting dose", "Norepinephrine start 2–4 μg/min.", "", "Cardiogenic shock: starting dose"],
     ["H315s", "line", "", "For persistent hypotension after adequate", "least 65 mm Hg.", "Sepsis and Septic Shock"]
   ],
   "nortriptyline": [
@@ -1858,6 +1875,9 @@
     ["68s", "key", "Carbamazepine and oxcarbazepine", "Both can lower the sodium.", null, "Pain management · Carbamazepine and oxcarbazepine"]
   ],
   "oxybutynin": [
+    ["47s", "row", "Oxybutynin, immediate-release", "2.5 to 5 mg", null, "+"],
+    ["47s", "row", "Oxybutynin, immediate-release", "Not for frail older", null, "+"],
+    ["47s", "row", "Oxybutynin patch", "3.9 mg a day,", null, "+"],
     ["47s", "hook", "", "A residual of 300 mL", null, null]
   ],
   "oxycodone": [
@@ -1960,6 +1980,8 @@
     ["45s", "line", "", "Diuretics, beta-blockers, nitrates, and alpha-1 blockers", null, "Class · Orthostatic hypotension and offending drugs"]
   ],
   "pioglitazone": [
+    ["99s", "row", "Pioglitazone", "It rarely causes low", null, "Effect and dose"],
+    ["99s", "row", "Pioglitazone", "It causes edema and", null, "Side effects and when to avoid it"],
     ["99s", "row", "TZDs (pioglitazone, rosiglitazone)", "Weight gain; edema / heart failure; bone fractures", "", "Pioglitazone · Cons"]
   ],
   "piperacillin-tazobactam": [
@@ -2149,6 +2171,8 @@
     ["28s", "hook", "", "In kidney failure, morphine-6-glucuronide", null, null]
   ],
   "repaglinide": [
+    ["99s", "row", "Repaglinide", "Repaglinide just before meals", null, "Effect and dose"],
+    ["99s", "row", "Repaglinide", "It can cause low", null, "Side effects and cautions"],
     ["99s", "row", "Meglitinides (repaglinide, nateglinide)", "Hypoglycemia; weight gain; frequent dosing schedule", null, "+"]
   ],
   "reserpine": [
@@ -2522,6 +2546,8 @@
     ["68s", "line", "", "tizanidine (often better tolerated, but risks orthostatic hypotension)", "", "Muscle relaxants"]
   ],
   "tobramycin": [
+    ["105s", "row", "Tobramycin", "4–7 mg/kg every 24", null, "Pneumonia, usual dose"],
+    ["105s", "row", "Tobramycin", "60–80: 4", null, "Pneumonia: dose by creatinine clearance in mL/min"],
     ["H321s", "row", "Aminoglycosides", "The kidney filters these", null, null],
     ["H321s", "row", "Aminoglycosides", "Nonoliguric AKI (over 400", null, null]
   ],
@@ -2540,6 +2566,8 @@
     ["61s", "row", "COMT inhibitor", "More dyskinesia. Diarrhea, and", null, "+"]
   ],
   "tolterodine": [
+    ["47s", "row", "Tolterodine", "1 to 2 mg twice", null, "Bladder: dose"],
+    ["47s", "row", "Tolterodine", "Lower dose in severe", null, "@"],
     ["47s", "row", "Antimuscarinic", "Immediate- and long-acting; CYP450 interactions", null, "Tolterodine"]
   ],
   "topiramate": [
@@ -2694,6 +2722,9 @@
     ["93s", "key", "Hedgehog pills for basal cell cancer", "For metastatic or inoperable locally", null, null]
   ],
   "vitamin-b12": [
+    ["30s", "line", "", "No symptoms, found by", "the patient absorbs it.", null],
+    ["30s", "line", "", "Possible symptoms, such as", "monthly for life.", null],
+    ["11s", "row", "Vitamin B12", "2.4 mcg", "", "Daily need of men and women"],
     ["104s", "hook", "", "An albumin below 3 g/dL", null, null],
     ["88s", "key", "How common depression is with cancer", "17% to 25% have it,", null, null],
     ["63s", "hook", "", "Screen treatable causes: liver and", null, "Neurodegenerative clinical approach"]

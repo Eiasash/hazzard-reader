@@ -110,5 +110,5 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #desk #homeRecent li+li {border-block-start:1px solid var(--line)}
 #desk #homeStudy .practice-due strong {font-weight:600}
 #desk #homeStudy .practice-due strong .ic {display:none}
- #desk #homeRecent li a {display:grid;grid-template-columns:46px 1fr;gap:8px;font:400 var(--page-size)/1.4 var(--ui);color:var(--ink)}
+ #desk #homeRecent li a {display:grid;grid-template-columns:54px 1fr;gap:8px;font:400 var(--page-size)/1.4 var(--ui);color:var(--ink)}
  #desk #homeRecent li a small {color:var(--muted);font:400 13px/1.4 var(--ui)}

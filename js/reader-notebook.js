@@ -285,7 +285,9 @@ window.HazzardCreateNotebook=reader=>{
         let ch=item.chapter;
         if(ch==='laws'&&item.snippet&&await HazzardLawCards.matchesClinicalText(item.snippet))ch='articles';
         const table=item.kind==='table';
-        add(ch,{kind:table?'table':'place',ch,item,id:String(item.at),title:table?tableDisplayTitle(item):item.snippet||item.title||'Saved place'});
+        // The saved words end at 100 letters, often inside a word: show them up to the last whole one.
+        const words=item.snippet?.length>=100?item.snippet.replace(/\s+\S*$/,'')+'…':item.snippet;
+        add(ch,{kind:table?'table':'place',ch,item,id:String(item.at),title:table?tableDisplayTitle(item):words||item.title||'Saved place'});
       }
     }catch{problem(data,HazzardHealth.trouble.readBookmarks);}
     const answers=HazzardAnswerHighlights.items(),notes=HazzardPlan.errors();

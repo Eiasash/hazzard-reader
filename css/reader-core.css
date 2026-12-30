@@ -834,7 +834,8 @@ body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;bac
 :is(.study-diagram,#imageZoom) .diagram-track{fill:var(--soft)}
 :is(.study-diagram,#imageZoom) .diagram-bar{fill:var(--accent)}
 :is(.study-diagram,#imageZoom) :is(.diagram-branch,.diagram-index){font-size:14px;font-weight:600;fill:var(--ink)}
-#copy .legal-citation, #copy .legal-citation [data-unit]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+#copy .legal-citation, #copy .legal-citation [data-unit]{direction:inherit;unicode-bidi:isolate;white-space:nowrap}
+.legal-citation[dir=rtl]{direction:rtl}
 #copy .book-table-footnote{margin:.4em 0 0;font:400 var(--type-small)/1.4 var(--ui)}
 
 #imageZoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
@@ -1285,7 +1286,7 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #desk #homeRecent li+li {border-block-start:1px solid var(--line)}
 #desk #homeStudy .practice-due strong {font-weight:600}
 #desk #homeStudy .practice-due strong .ic {display:none}
- #desk #homeRecent li a {display:grid;grid-template-columns:46px 1fr;gap:8px;font:400 var(--page-size)/1.4 var(--ui);color:var(--ink)}
+ #desk #homeRecent li a {display:grid;grid-template-columns:54px 1fr;gap:8px;font:400 var(--page-size)/1.4 var(--ui);color:var(--ink)}
  #desk #homeRecent li a small {color:var(--muted);font:400 13px/1.4 var(--ui)}
 /* css/reader-navigation.css */
 #reader #copy .reading-sources>summary .ic,#reader #copy details>summary>.ic,.settings-label>.ic {width:1em;height:1em;margin-inline-end:.3em;vertical-align:-.12em;color:var(--accent)}
@@ -1513,7 +1514,7 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
 #mcqViewport .sitting-row strong {font:600 var(--type-control)/1.35 var(--ui)}
 .sitting-row small {font:500 var(--type-small)/1.35 var(--ui);white-space:nowrap}
 @media(max-width:380px) {
-  #mcqViewport .sitting-row strong {font-size:var(--type-label)}
+  #mcqViewport .sitting-row strong {font-size:calc(var(--page-size) * .8667)}
 }
 #mcqViewport .sim-leave-actions button {
   width:100%;min-height:44px;box-sizing:border-box;margin:0;padding:8px 12px;
