@@ -496,7 +496,8 @@ def explanation_rules(q, reference=None, *, revision=True, correction=False):
     lines = text.splitlines()
     he = source_language(q, reference) == "he"
     opening = re.match(r"^\*\*(.+?)\*\*", text)
-    if not opening or not 1 <= sentence_count(opening[1]) <= 2 or len(opening[1].split()) > 40:
+    # The same holds for the Key point: only a new question is held to its length.
+    if not opening or sentence_count(opening[1]) < 1 or not correction and (sentence_count(opening[1]) > 2 or len(opening[1].split()) > 40):
         bad.add("opening")
     if text.count("**") % 2:
         bad.add("bold")
