@@ -840,7 +840,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if((directoryPick||bankMode&&params.has('q'))&&!specialScope()){
         return storageAlertHTML()+(chapter==='law'?'<p class="meta mcq-law-note">Israeli law: past-exam items and Israeli-law practice are the target; Hazzard practice items use US law.</p>':'')+statusBanners();
       }
-      if(bankMode||!mockMode)return storageAlertHTML()+statusBanners();
+      // The first question of a "Related questions" set says what related means.
+      const relatedNote=askedSet&&params.get('askedRelated')==='1'&&position===0?'<p class="meta">Related: asked about other passages on the same subject.</p>':'';
+      if(bankMode||!mockMode)return storageAlertHTML()+statusBanners()+relatedNote;
       let html=storageAlertHTML();
       html+=statusBanners();
       return html;

@@ -268,6 +268,9 @@ function stepLeads(root){
     // A complete phrase, never a word count or the width of the screen.
     const lead=node.data.match(/^\s*((?:[A-Z][^.!?:,\n]{2,68}?)(?:[.!?:](?=\s|$)|(?=,\s|\s+because\s)))/u);
     if(!lead||lead[1].trim().split(/\s+/).length<2)continue;
+    // A comma inside a bracket, or between things of one list, does not end the action: "Stop anticholinergics, opioids and ...".
+    if(!/[.!?:]\s*$/.test(lead[0])&&/^,/.test(node.data.slice(lead[0].length))&&
+       ((lead[1].match(/\(/g)||[]).length>(lead[1].match(/\)/g)||[]).length||/^,\s+(?:[^,.;:()]{1,40},\s+)*(?:and|or)\s/.test(node.data.slice(lead[0].length))))continue;
     // Leave a pure inventory of short findings at normal weight.
     if(lead[0].length===node.length&&!node.nextSibling&&
        ![...item.parentElement.children].some(li=>li.querySelector('ul,ol,strong:not(.step-lead)')||

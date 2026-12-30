@@ -627,6 +627,14 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   if(subject!==source&&previous?.matches('.reading-guide > summary')&&sameTitle(previous)&&!subject.matches('[data-marked],:has([data-marked])')){
     subject.hidden=true;title.removeAttribute('role');title.removeAttribute('aria-level');
   }
+  // A table without a title of its own took the title of its section. The heading above already says it: not a second time.
+  if(!source&&item.matches('table')&&subject.parentElement===title){
+    const above=[...wrap.closest('#copy')?.querySelectorAll('h2,h3,h4')||[]].filter(node=>!node.closest('[hidden],details:not([open]),.reading-table-title')&&
+      node.compareDocumentPosition(wrap)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
+    if(sameTitle(above)&&!subject.matches('[data-marked],:has([data-marked])')){
+      subject.hidden=true;title.removeAttribute('role');title.removeAttribute('aria-level');title.dataset.saidAbove='';
+    }
+  }
   wrap.prepend(title);
   if(source&&subject!==source){
     source.dataset.tableHeadingCopy='';
@@ -1331,6 +1339,14 @@ function layoutGrid(table){
     const lengths=rows.filter(row=>row.cells.length===2).map(row=>[...row.cells].map(cell=>tableText(cell).length));
     const [names,details]=lengths.reduce(([a,b],[name,detail])=>[a+name,b+detail],[0,0]);
     if(lengths.length&&names<details/2&&lengths.every(([name])=>name<=75))table.dataset.shortLabelColumn='';
+    // Short row names in two columns stay a table on the phone too: a narrow first column, one head row and no label
+    // repeated under each name (Eias, 31.12.2026). Longer names keep the row-title form when the table is tight.
+    const labels=rows.filter(row=>row.cells.length===2).map(row=>tableText(row.cells[0]));
+    if(labels.length>1&&names<details&&labels.every(text=>text&&text.length<=22)){
+      const words=[...labels,fields[0]||''].flatMap(text=>text.split(/\s+/)).map(word=>word.length);
+      table.dataset.shortNames='';
+      table.style.setProperty('--name-ch',String(Math.max(...words,Math.min(11,Math.max(...labels.map(text=>text.length))))));
+    }
   }
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
@@ -1523,7 +1539,7 @@ function fitReadingGrid(table){
   const limit=box.clientWidth-parseFloat(style.marginLeft)-parseFloat(style.marginRight);
   const line=parseFloat(style.lineHeight);
   const rows=[...table.rows].filter(row=>row.offsetWidth);
-  const rowTooTall=rows.some(row=>row.offsetHeight-17>(table.dataset.columns==='1'?25:9)*line+2);
+  const rowTooTall=rows.some(row=>row.offsetHeight-17>(table.dataset.columns==='1'?25:table.hasAttribute('data-short-names')?22:9)*line+2);
   const needsRows=table.offsetWidth>limit+1||rowTooTall||
     rows.some(row=>[...row.cells].some(cell=>cell.scrollWidth>cell.clientWidth+1))||
     table.classList.contains('reading-definition-grid')&&document.documentElement.dataset.textSize==='large'&&box.clientWidth<390;
@@ -1538,13 +1554,21 @@ function previewRows(box,grid){
   const rows=[...grid.tBodies].flatMap(body=>[...body.rows]);
   const entries=rows.filter(row=>!row.hidden&&!row.hasAttribute('data-group-band')&&(!row.hasAttribute('data-table-heading-copy')||
     row.matches('[data-mark-key],[data-marked],.reading-revealed-target')||row.querySelector('[data-mark-key],[data-marked]')));
-  if(entries.length<=8)return;
+  // On Summary and Revision up to twelve rows stand whole, and a longer table names what it hides: he took the first
+  // six rows for the whole table (Eias, 31.12.2026). A Book table keeps its count.
+  const study=/\ds$/.test(box.closest('#copy')?.dataset.chapterId||'');
+  if(entries.length<=(study?12:8))return;
+  const kept=study?8:6;
   const he=box.dir==='rtl';
-  const all=he?'הצגת כל '+entries.length+' השורות':'Show all '+entries.length+' rows';
+  const hidden=[...new Set(entries.slice(kept).map(row=>tableText(row.cells[0]).replace(/\s+/g,' ').trim()).filter(Boolean))];
+  let names='';
+  for(const name of hidden){if(names&&names.length+name.length>110){names+=' …';break;}names+=(names?', ':'')+name;}
+  const all=study&&names?he?'עוד '+(entries.length-kept)+' שורות: '+names:'Show '+(entries.length-kept)+' more: '+names:
+    he?'הצגת כל '+entries.length+' השורות':'Show all '+entries.length+' rows';
   const less=he?'הצגת פחות שורות':'Show fewer rows';
   const more=visualAction(all,'reading-more-rows',()=>expand(!box.hasAttribute('data-expanded')));
   more.dataset.readerMetadata='table';
-  for(const row of entries.slice(6))row.dataset.extraRow='';
+  for(const row of entries.slice(kept))row.dataset.extraRow='';
   for(const row of rows.filter(row=>row.hasAttribute('data-group-band'))){
     const next=rows.slice(rows.indexOf(row)+1).find(candidate=>entries.includes(candidate));
     if(next?.hasAttribute('data-extra-row'))row.dataset.extraRow='';
