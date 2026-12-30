@@ -384,7 +384,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 :is(#copy,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
 :is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards,[data-key-number-grid]) tr > :first-child {inline-size:33.333%}
-:is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-names]:not(.visual-cards) tr > :first-child {inline-size:calc(var(--name-ch) * 1.12ch + 20px)}
+:is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-names]:not(.visual-cards) tr > :first-child {inline-size:calc(var(--name-em) * 1em + 13px);padding-inline-end:4px}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-value>.row-band {display:block}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-image-alias {display:inline-block;inline-size:0;overflow:hidden}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}

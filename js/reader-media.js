@@ -1266,6 +1266,12 @@ function tableHeadingMatchesLaw(table){
   const labels=[...table.tHead?.rows?.[0]?.cells||[]].map(tableText);
   return labels[0]==='סיווג'&&labels[1]==='ההגדרה בנוהל'&&labels[2]==='מה מכריע'&&labels[3]==='סמכות ומימון';
 }
+let boldRuler;
+// The width of a bold text in em, measured in the reading font.
+function boldWidth(text){
+  if(!boldRuler){boldRuler=document.createElement('canvas').getContext('2d');boldRuler.font='700 100px '+getComputedStyle(document.body).fontFamily;}
+  return boldRuler.measureText(text).width/100;
+}
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
@@ -1343,9 +1349,10 @@ function layoutGrid(table){
     // repeated under each name (Eias, 31.12.2026). Longer names keep the row-title form when the table is tight.
     const labels=rows.filter(row=>row.cells.length===2).map(row=>tableText(row.cells[0]));
     if(labels.length>1&&names<details&&labels.every(text=>text&&text.length<=22)){
-      const words=[...labels,fields[0]||''].flatMap(text=>text.split(/\s+/)).map(word=>word.length);
+      // As wide as its longest word, and no wider: a name of two words may break between them.
+      const words=[...labels,fields[0]||''].flatMap(text=>text.split(/\s+/)).map(boldWidth);
       table.dataset.shortNames='';
-      table.style.setProperty('--name-ch',String(Math.max(...words,Math.min(11,Math.max(...labels.map(text=>text.length))))));
+      table.style.setProperty('--name-em',Math.max(...words,Math.min(4.8,Math.max(...labels.map(boldWidth)))).toFixed(2));
     }
   }
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
