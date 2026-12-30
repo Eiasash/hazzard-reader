@@ -406,8 +406,7 @@ window.HazzardLawCards = (() => {
         appendLesson(card,false);
       }
     }else{
-      // The order of the page: the required list first, then the papers past questions cite; the dementia papers stand together.
-      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c));
+      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c)).sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
       const harrison=[...byId.values()].filter(c=>teaches(c)&&isHarrisonCard(c));
       const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
       for(const card of [...orderedArticles,...harrison]){

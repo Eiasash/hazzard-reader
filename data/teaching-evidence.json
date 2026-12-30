@@ -158628,24 +158628,6 @@
       "firstSix": "Appropriate use recommendationshavebeenpublishedforthesemedicationsandprovide guidanceonadministrationandmanagementoftheirroutineuseand commonadverseeffects.76 77Theprocesstodetermineapatient'sappropriatenesstoreceiveamyloidimmunotherapyissubstantialandincludescognitivetestingtoruleoutmoderateorseveredementia",
       "sha256": "276ded01952e1a8366bb676802210ab0c140ed189cac896573e8c28e4e4c7113"
     },
-    "study/articles/sentence/6e8db125a036cb1d167a@6e8db125a036cb1d167ad44c5e4b91eaa8ccd32579851359e0ba1b5b65ecfbcc": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Consensus Evidence for Predominantly Vascular Etiology",
-      "sha256": "94d5958096799e24a2e3d84c41fe8eb8fefcad7b7342e23b92dd84989739530d"
-    },
-    "study/articles/sentence/718d0c89637a6f9a1dc1@718d0c89637a6f9a1dc1a758416c98d0a507cdfe3f74de62a57057204ce09b3d": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid except in FDA-approved indications such",
-      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
-    },
-    "study/articles/sentence/74d5f813999052479d77@74d5f813999052479d77b9feb6ece235ea8d138690f4557f0bfc5ee6f675cf9c": {
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
-    },
     "study/articles/sentence/775273848deddcef84ea@775273848deddcef84eacf47fc9200e196666f32390847eb0b29c1c668764ab2": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
       "locator": "PDF p. 37",
@@ -158802,12 +158784,6 @@
       "firstSix": "LA dilatation LAVI 60 mL/m2 or",
       "sha256": "85be71c45697d4f0e7ded2cf9af66447e5e01129194b93e6b369899255c7a482"
     },
-    "study/articles/sentence/c37e93947550541a330d@c37e93947550541a330d5d36f6e93d9805d0db731f2088eb7077f9e6f55b2117": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "There is a considerableevidencebasesupportingnonpharmacologicalinterventionstoaddressBPSDinpersonslivingwithdementiaandassociated caregiverdistress.96-98Caregiver-focusedinterventionshavethemost consistentevidencebase",
-      "sha256": "79b6bd6a5cc53b32eb53106c352b316700e698ebf32a1e68bb448644dc193d64"
-    },
     "study/articles/sentence/c6769f2088c2a029f251@c6769f2088c2a029f2512f2a2cf3cf164a7ed783d851cdf6391411b80e4d6db5": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 4",
@@ -158844,23 +158820,11 @@
       "firstSix": "Prices for a pair of hearing",
       "sha256": "3fad5fd69fb1ee73d51fd77522ac6c73e83459bfe5e264081369750b35deea39"
     },
-    "study/articles/sentence/da409db774861dc730ef@da409db774861dc730efd4ee0c1e0bebc50960cc2411e3a73ae5333811bc271f": {
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Refers to cognitively normal individuals with",
-      "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8"
-    },
     "study/articles/sentence/e16ddce0f92df968de97@e16ddce0f92df968de9778ff6987026bdc81e5ea8192fb93c0f71eb67c8e4d50": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
       "locator": "PDF p. 1",
       "firstSix": "Use of these drugs should be",
       "sha256": "3f2772da32be37d90c33eb4f7a07d672d8719dd101b428339078a7016d501a38"
-    },
-    "study/articles/sentence/e355fcdf662b91e24c1f@e355fcdf662b91e24c1f13c27d9f928afc07e11a75dcff537d18394938ee15ec": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Femoral-neck fracture 60 yr of age",
-      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
     },
     "study/articles/sentence/e5c7b14f1e9febd74922@e5c7b14f1e9febd749224dc937ac459503682400695ad5c5a6fe67bdafaef076": {
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
@@ -158897,12 +158861,6 @@
       "locator": "PDF p. 64",
       "firstSix": "Endocarditis Antibiotic prophylaxis is recommended in",
       "sha256": "9a2261c33e76c3af3be317774976fcbdfae7bf7e5dfc38c2ebf7ab0f8d79dd51"
-    },
-    "study/articles/sentence/f2c876eb510829176a5e@f2c876eb510829176a5e673da14dc67137c584793492d7336f4f2174f36980a2": {
-      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "B The cognitive deficits in isolation",
-      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
     },
     "study/articles/sentence/f9ad54dd600a8cf95747@f9ad54dd600a8cf95747755532058aa7b0d23229fb0a6c9d9cb5ae7671885995": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
@@ -193214,12 +193172,6 @@
         }
       ]
     },
-    "study/articles/sentence/bff2c2c72b795c37707e@bff2c2c72b795c37707e4a7736aa0917af9485bd45cf712a6df8d3b9e16651ab": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "US Food and Drug Administration FDA",
-      "sha256": "a28fc936eef590599b4775a6d419e1138556bf44dca6a985e44e60630ce4970c"
-    },
     "study/articles/sentence/2e66f98a0d40a684a5c9@2e66f98a0d40a684a5c906d03734db4d729f3292336749db86c63487f8a2ce04": {
       "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
       "locator": "PDF p. 39",
@@ -193253,12 +193205,6 @@
           "sha256": "92fad728391e42e452fd04d717c3b0e110b75df3705cc2050c5362967db5088f"
         }
       ]
-    },
-    "study/articles/sentence/200f334a43bf7180e4e1@200f334a43bf7180e4e17c40c01db95f729d54fd5b26b764e1740350cc16d6e7": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: INTEGRATED BIOLOGICAL AND CLINICAL STAGING",
-      "firstSix": "As shown in Table 7 we",
-      "sha256": "609574a12bd8da689417d0d2841836aecff198a64ef1502f965fd1dca1e6fa7c"
     },
     "study/articles/sentence/08a15447847245888f48@08a15447847245888f48c0a0618e6168f2a2a0b711b147c39d3d69c8a451b635": {
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
@@ -194536,26 +194482,6 @@
         }
       ]
     },
-    "study/articles/sentence/c611bb819048562ff921@c611bb819048562ff92139eb812e59f608aac199235ff033a9ef6fb13af5c199": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "Table 13.2 Framework for considering treatment",
-          "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
-        },
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "S318 Older Adults Diabetes Care Volume",
-          "sha256": "973f706b49141577c0796a48231baa23a4f6c321c7c51181a73aef0f4f5a26dd"
-        }
-      ]
-    },
     "study/articles/sentence/6989d37c5aa6e9f7cd7c@6989d37c5aa6e9f7cd7c9d75ea231af4888a307a012e5cad52795a1775b9cd1f": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -194619,26 +194545,6 @@
           "locator": "PDF p. 7",
           "firstSix": "In these instances blood glucose monitoring",
           "sha256": "68dec8f5c99935248571c99143779741ab4ab6fa74e412b15b561696f29b24d6"
-        }
-      ]
-    },
-    "study/articles/sentence/694040e9d03bc091c0de@694040e9d03bc091c0de2d2a1a2163e7ee75bfdbb1c50ef808392142b46af5a0": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Avoid using medications other than metformin",
-      "sha256": "db5b493e8de4d2c5629c92668179d4c38738b26a3596a7b92984b6217503cdf2",
-      "also": [
-        {
-          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Don't prescribe cholinesterase inhibitors for dementia",
-          "sha256": "b151163483090fab510a9efc78bd4f7f633c3104701c164d02e24e0a54fbf07b"
-        },
-        {
-          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "For breast and colorectal cancer 1",
-          "sha256": "be741e8671505bec1d07f83b78219bfc01a3a88fcd59fb2f50da4fd26d6c9b1d"
         }
       ]
     },
@@ -195061,20 +194967,6 @@
           "locator": "PDF p. 10",
           "firstSix": "The explanation of the large effect",
           "sha256": "f8257b1789970d41bde86ef118650411b97d773763ade9eea87769a2a4d5d179"
-        }
-      ]
-    },
-    "study/articles/sentence/6d33030100bad2936a1c@6d33030100bad2936a1c384ec89cfdb73f2f8a37545a3844fa1e633be89de1f9": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "Psychosis agitation and delirium Psychosis can",
-      "sha256": "904d58b223a88561a9651b064ba5abda6ff924f41376ae98665a6c40e8ae2185",
-      "also": [
-        {
-          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-          "locator": "PDF p. 35",
-          "firstSix": "People with dementia are individuals whose",
-          "sha256": "5855574186c3443b179b3664e9bc957fd22036e84d23acc4cb8d515e66a4f22e"
         }
       ]
     },
@@ -196542,12 +196434,6 @@
         }
       ]
     },
-    "study/articles/sentence/33ef8ca9b75a6e401e29@33ef8ca9b75a6e401e29ea4978a164c94f65d2460428f2a293d5037824e86620": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "n engl j med 390 16",
-      "sha256": "895d9112a86ab16b68ef4222293df4b7f1c85699879c4f3361abeb1070c1e61b"
-    },
     "study/articles/sentence/f1c94ca3b4fbd835e949@f1c94ca3b4fbd835e94944ebebd140295e7f8c900a9f26c8861b768d078f2b25": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 2",
@@ -196849,20 +196735,6 @@
           "locator": "PDF p. 5",
           "firstSix": "Screening for cognitive impairment should also",
           "sha256": "d5d902e1aedec3684aa688e77af77632cbdc14ba2be77b3d0acfb3114cac955b"
-        }
-      ]
-    },
-    "study/articles/sentence/33ebb6cef9e9af9df02f@33ebb6cef9e9af9df02fcd6e89cc47a1661c42577ad75687e6f32fd0dad1bfd2": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "For breast and colorectal cancer 1",
-      "sha256": "be741e8671505bec1d07f83b78219bfc01a3a88fcd59fb2f50da4fd26d6c9b1d",
-      "also": [
-        {
-          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "For prostate cancer 1 055 older",
-          "sha256": "71efd44e22e0e2a6823f57909c4d3e3c871984ef18914ea81088434aa66bbc8e"
         }
       ]
     },
@@ -198000,12 +197872,6 @@
         }
       ]
     },
-    "study/articles/sentence/0f31032750bb67acd229@0f31032750bb67acd229390ac9e717af4b162856aff39a8a9223cfc08213c978": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "n engl j med 390 16",
-      "sha256": "f6088452242c98cd6dfcf33fd30437d53f29386d7879d9ae2510b8276b5df68d"
-    },
     "study/articles/sentence/a71ef782ce4865f89b57@a71ef782ce4865f89b5792c335e717740bd39c01515e376594b36cc539024af9": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
       "locator": "PDF p. 31",
@@ -199136,31 +199002,11 @@
       "firstSix": "High Strong Warfarin for the treatment",
       "sha256": "542310a729aaf71c98fa34d967bd9f0cfd92a4e949c22a423c09e312e8584263"
     },
-    "study/articles/sentence/515b4dfdfc3f94e76e7d@515b4dfdfc3f94e76e7d2449198868e0054869b2e39e88b97eb59581c6a4cb57": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Biological staging with amyloid PET and tau PET",
-      "firstSix": "35 40 In individuals with abnormal",
-      "sha256": "143929207def4b65db0992b4aed35cfca1ebe3e1e01179e883cd044017ec4b70"
-    },
     "study/articles/sentence/0e5df2e9b91c5e12abbd@0e5df2e9b91c5e12abbdc627b808cda8700c77a91afa15770a861a0e7d9cae36": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 2",
       "firstSix": "Symptoms and signs accompanying hearing loss",
       "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
-    },
-    "study/articles/sentence/a3f7d520c72429d1dfd5@a3f7d520c72429d1dfd5d2b990a5505ec4b6b0334e59391228edb8cba164c814": {
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
-      "locator": "section: HOSPITALIZATION",
-      "firstSix": "Of persons in the United States",
-      "sha256": "60499ac2a62529c6287e92279afa02c7879cbea8034c7c15ca1ff50e9a46dcd6",
-      "also": [
-        {
-          "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
-          "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
-          "firstSix": "If there are clear comfort-focused goals",
-          "sha256": "7cdd93a841f005ed478748b22a23f062d80f41ef661cb0ce273af0fc8cfe2e7d"
-        }
-      ]
     },
     "study/articles/sentence/5731c9d4d833db529055@5731c9d4d833db5290554285244f877017799edd3c903e09c9b3dd6ace3e8029": {
       "source": "guidelines/FDA-label-clonidine-hydrochloride-tablets-DailyMed-Unichem-2026.pdf",
@@ -199187,12 +199033,6 @@
           "sha256": "09f9ab1dcf780acf04ffcd42bd6143c6386de177a7b2d7fd14bf7c1741c14963"
         }
       ]
-    },
-    "study/articles/sentence/4e29821a39011ae07e9c@4e29821a39011ae07e9c51991f454bf87557b5f7025eb6eecf24e06153bf03b3": {
-      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Biomarker investigations in cognitively normal individuals",
-      "sha256": "b0cdf7eafbd65364d118a99f27e7da92dbb970195f3d4c946b04f3512826c077"
     },
     "study/articles/row/c6e32047ed43ddeb0238@9f81d7eb8766b56a4bd43ef8902c67f853407be607bbddd10d9b744fa56e4cb6": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
@@ -199248,12 +199088,6 @@
         }
       ]
     },
-    "study/articles/sentence/ebd83f825aa7d5a3ccc2@ebd83f825aa7d5a3ccc2700fff6bb6ce4a6fa35df076a99514e4054e6dd9c0ad": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "People should not curtail their sleep",
-      "sha256": "a99f3c2bd7b69965ee1ea178d13c2f192db5e8ed52e822f51c4c107f469d47c5"
-    },
     "study/articles/sentence/a3a8ed96adc12b051d9e@a3a8ed96adc12b051d9e940c3164eff1d42434f278af897d9ff17ca2eedcb756": {
       "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
       "locator": "section: Recommendations and remarks",
@@ -199265,12 +199099,6 @@
       "locator": "section: TABLE 4",
       "firstSix": "2023 American Geriatrics Society Beers Criteria",
       "sha256": "b42521cf760d1344b215f5b1199e04c33a7dc1fa4cbe716fa7007d23544e6aec"
-    },
-    "study/articles/sentence/c4937e4c38bd9878eac5@c4937e4c38bd9878eac5cc31fd008ec18309b1f04e87b3ae992ab9ea1f8ee0df": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "For 95 of the patients best",
-      "sha256": "ee65546dd4ca5bc58c06d36934a8b9cfcc48cac25b561c4b839b7595f4a37600"
     },
     "study/articles/sentence/22d4b751adf5ad6192db@22d4b751adf5ad6192dbfb9382104f22a072071afe6cd6e323513c2c6c084c25": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -199303,26 +199131,6 @@
           "locator": "PDF p. 20",
           "firstSix": "Stages of AS Stage Definition Valve",
           "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
-        }
-      ]
-    },
-    "study/articles/sentence/5726203785a239b6d36b@5726203785a239b6d36be3294ad1b4d1a7ec4e1421ce0b65ef0af61d7f0fec9e": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "A1C results may be inaccurate in",
-      "sha256": "9e427a37b825c523f6df55b8f59aafac54583eb2898c7106fec328c3dc4ce390",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 7",
-          "firstSix": "Conditions affecting red blood cell turn",
-          "sha256": "785495c57bd898bfa251cdde0f6220b98b1e43ed7c5ca0209b927b0baf01e921"
-        },
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 7",
-          "firstSix": "In these instances blood glucose monitoring",
-          "sha256": "68dec8f5c99935248571c99143779741ab4ab6fa74e412b15b561696f29b24d6"
         }
       ]
     },
@@ -992649,20 +992457,6 @@
       "firstSix": "The presence of biomarkers of dementia",
       "sha256": "bace0687dea8ccb47cbd11219e8524516f12733a5decf64c817491074d2cdd7e"
     },
-    "study/articles/sentence/d40f984aadb5ccac4101@d40f984aadb5ccac410115cb2dff35f948681cf9af3c63263916d3642945c613": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "2023 American Geriatrics Society Beers Criteria",
-      "sha256": "6df11263cf9c155d06711c4d61caac418c787bded647cf1b14b930471f0e425a",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 5",
-          "firstSix": "2023 American Geriatrics Society Beers Criteria",
-          "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e"
-        }
-      ]
-    },
     "study/H438s/sentence/4271bec75c427788412a@d04536f5cd6dc9b4816e5fcac407cbe05115042aa0d52f0d89da852c3df40089": {
       "source": "Harrison 22e",
       "locator": "p. 3448",
@@ -992950,6 +992744,1862 @@
       "locator": "PDF p. 23",
       "firstSix": "א32 בכל עניין והחלטה הנוגעים אליו",
       "sha256": "e392e257c6b6d6e16cb052aebfa834de1c2b15b37bdc4268ecd67ae858c2094f"
+    },
+    "study/155s/row/01b0931ae5a52b3a6a46@01b0931ae5a52b3a6a46f005a4de6fa1de459c0b433fdb3a48138faca8fee40d": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/0ad0a679f35a56ecf35c@06ea6e6ec04b6034c8acddb83d36b47ae35ff34544845ceae8a34702c6675cd5": {
+      "source": "guidelines/PubMed-12657063-Covinsky-2003-ADL-loss-in-hospital.md",
+      "locator": "section: Abstract",
+      "firstSix": "The frequency of ADL decline between",
+      "sha256": "500dc74006622f08e999447f8f0c903b488d071c2536a8045432e3f10036f7ed"
+    },
+    "study/155s/row/0ad0a679f35a56ecf35c@1006f50b1b424c3ba6dbaaea05a489b64865fdd9470259e6877ac41f5e03be37": {
+      "source": "guidelines/PubMed-12657063-Covinsky-2003-ADL-loss-in-hospital.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results Thirty-five percent of patients declined",
+      "sha256": "eb047eb0ce5b1645455e51829060b27ea5caf5d98489e20e3c8ae3a1ea1fb48b",
+      "also": [
+        {
+          "source": "guidelines/PubMed-12657063-Covinsky-2003-ADL-loss-in-hospital.md",
+          "locator": "section: Abstract",
+          "firstSix": "Measurements At the time of hospital",
+          "sha256": "4e565b59369dccd83ffbf11059ddc0f8cc39fc04a3310724c2119751801ac923"
+        }
+      ]
+    },
+    "study/155s/row/0ad0a679f35a56ecf35c@2116ae5696a337eed00862ce84685cf9b0d0f43b9b69272091b3a1b4479849f9": {
+      "source": "guidelines/FULL-Dharmarajan-2020-disability-after-hospitalization.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For example 30.6 of participants had",
+      "sha256": "4dae23d789daacf958c46462d665b2228b81211647845757984d9d65840a10b8",
+      "conversions": [
+        {
+          "from": "30.6%",
+          "to": "3 in 10"
+        }
+      ]
+    },
+    "study/155s/row/0ad0a679f35a56ecf35c@493c704b4272684a6d53c474cc3444febfe07d30e0916d2a257e6f38ad4a5cde": {
+      "source": "guidelines/FULL-Dharmarajan-2020-disability-after-hospitalization.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For example the proportion nondisabled at",
+      "sha256": "36a202398a440b939d799011c31c906fd98a588671d7957154f457c24f0acb4e",
+      "conversions": [
+        {
+          "from": "65.4%",
+          "to": "2 in 3"
+        }
+      ]
+    },
+    "study/155s/row/0bf82590f6f6a901d4b7@0bf82590f6f6a901d4b7b5134763f5776d7d40fee7d0068c61b13f07f1ce6fe6": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The results indicate gait and slopes",
+      "sha256": "2c4138c831e23f8d34c79fcf0d7bdaeaadb263ca76038565aa5bd86b2df7a681"
+    },
+    "study/155s/row/0edf69350ad1308d2d7c@0edf69350ad1308d2d7ce526de557b18df7649cf3f8c18f7d514fe7a92d8d516": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "TOTAL POINTS SCORING 6 High patient",
+      "sha256": "197f57392e38fe6561f32b79aaa643b1b38cd2f666e75c85c7cdc87f3893592c",
+      "also": [
+        {
+          "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Clients are scored yes/no for independence",
+          "sha256": "78372768e41fde805a6b0c24370946e31821da9efdae0fb4cdca427a6df88d60"
+        }
+      ]
+    },
+    "study/155s/row/11165d8ddccd963e55e6@11165d8ddccd963e55e604d7d148fc8d2a85de93fb8ebe70266e0c20f7cac840": {
+      "source": "guidelines/PMC13059391-Wang-2026-ADL-limitations-dementia.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Partial execution deficits and inability with",
+      "sha256": "1a96c7ba396ac2f74c63784a58e5c238a6292e8c6aff7b7e9c2cf201011befab"
+    },
+    "study/155s/row/115f272a4502b7a38bab@115f272a4502b7a38bab774a122e3bcb7fceb0e381d068f29a04591146d87e5e": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "HELPER 5 Supervision or Setup The",
+      "sha256": "d8c7752de99300b74b3dc96f5ae3fa7c7dd87c67e7dd9a88427f3d7744929b5c",
+      "also": [
+        {
+          "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "0 POINTS Need help with bathing",
+          "sha256": "1839cd0b1e8d8be08dda4ad593f1c16087452d0170540bd74fab2ee5322dc655"
+        },
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "AppendiCES Appendix A The Barthel Index",
+          "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9"
+        }
+      ]
+    },
+    "study/155s/row/127df97a95e2cf751829@9ca7b20f63a007b4b2c276c7736cfbee795ee65d99c2a3773f94105146b318ae": {
+      "source": "guidelines/PMC11785307-Rahmati-2025-vision-and-ADL.xml",
+      "locator": "section: 3.3. Association of vision impairment and difficulties with activities of daily living",
+      "firstSix": "Finally subgroup analysis based on different",
+      "sha256": "eeb8ed247f98ef8a2fa3d84d11e2f09b8af4a740d6969e4ab25fca20c5d6fee4"
+    },
+    "study/155s/row/127df97a95e2cf751829@a0a105fd844d36d45537e29250d583b52aa2c05affba640478a87b0f8ee0df1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 471",
+      "firstSix": "Older people need higher contrast and",
+      "sha256": "2cc249c218ca94b49268d348bf5c36eeae38918c3644f43149386965c3fbb311"
+    },
+    "study/155s/row/133cb494f7b09190a2e5@133cb494f7b09190a2e56d70d72f5cdfaa6585c67d687cf4ddbff71a76b8b2da": {
+      "source": "guidelines/PubMed-26871909-Lenguerrand-2016-after-joint-replacement.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results Hip Most improvement occurred within",
+      "sha256": "ef88c82f8e67703799e0c34bb1e69507f48e2e0337b63b28bdd22ab5d43882ec"
+    },
+    "study/155s/row/1809506ee0bfbd7930c7@1809506ee0bfbd7930c7dd80fd99f6f70d64cc788e61b788b7f80c03a41efd2a": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 91",
+          "firstSix": "6 Modified Independence In most situations",
+          "sha256": "d2cf0f2ff3d9e815285b950a68c6bf000cf76648a855426f15a147a700a3e9a4"
+        }
+      ]
+    },
+    "study/155s/row/19832b572c984f60eded@19832b572c984f60eded3a1484a675368ecad7998bed789c09092c5c086b2fb0": {
+      "source": "guidelines/PubMed-26004813-Boukadida-2015-rising-after-stroke.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results and conclusion During STS most",
+      "sha256": "dd3dff4a3802c2b31254d465dca226b533ac5b78dbbe0496698a2430418878c9",
+      "also": [
+        {
+          "source": "guidelines/PubMed-26004813-Boukadida-2015-rising-after-stroke.md",
+          "locator": "section: Abstract",
+          "firstSix": "Among other interesting results the time",
+          "sha256": "1e646a579387a7c8c831c71ac507d3824aebf551a77f748c73cf498cce0edc8c"
+        },
+        {
+          "source": "guidelines/PubMed-26004813-Boukadida-2015-rising-after-stroke.md",
+          "locator": "section: Abstract",
+          "firstSix": "A greater risk of falling was",
+          "sha256": "73ca7a819e765aae2ef3b760f61b734f459458747b4c1fc3d34a976e32cded3e"
+        }
+      ]
+    },
+    "study/155s/row/252c55b293428bfaf2a6@2d47d13b4fe8ffe796f6b786bfb9cf3e0faaadc4ccdf073ec915ee95efd94c7f": {
+      "source": "guidelines/PubMed-7741609-Jorgensen-1995-time-course-stroke.md",
+      "locator": "section: Abstract",
+      "firstSix": "However 80 of the patients had",
+      "sha256": "46b3fa9ac844981c0f1afde5e842328d477bfe7fc3538c70b309c3a025dde9d1",
+      "also": [
+        {
+          "source": "guidelines/PubMed-7741609-Jorgensen-1995-time-course-stroke.md",
+          "locator": "section: Abstract",
+          "firstSix": "Results Functional recovery was completed within",
+          "sha256": "8a08905b2e067813f66139d2cf7417f223a57babf5ebe2c1342d4b0257740d33"
+        }
+      ]
+    },
+    "study/155s/row/252c55b293428bfaf2a6@84555142d645e4ed6a82f2f3ced4e58de92b3c76a602fe004ef73054945fad97": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Afterwards recovery may occur much more",
+      "sha256": "916af697def4cd5feb23a4d06bd22afb581b91a8a4d5820b7a09e4fafe7265f1"
+    },
+    "study/155s/row/252c55b293428bfaf2a6@8a9c083ad84f792a53bcd5051fe2ce8652fc4b63e108e9455797f5147d1f75b1": {
+      "source": "guidelines/PubMed-7741609-Jorgensen-1995-time-course-stroke.md",
+      "locator": "section: Abstract",
+      "firstSix": "Even in patients with severe and",
+      "sha256": "259e722f34a36aac364ab2af43288c478e17229b62cd714fe589aa11433dc034"
+    },
+    "study/155s/row/296de25633122c626931@296de25633122c626931874575a75de247baefe83733cba340f6265446c33f83": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Appendix B Filipino Interview Guide for",
+      "sha256": "e1310bd75dbae399ff7dc04c575345795b0e33bf66ee48a808c3586030660577"
+    },
+    "study/155s/row/2a29dcc7d67b2541da33@2a29dcc7d67b2541da3323891d7f4de82d3859a27d5c6e90b9aa109ff8dfb89c": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "The rate of being able to",
+      "sha256": "52bcf9511297ba93cbc58706050147cc1532e8b3c87f2ec1d6f31bf1f37d6e98"
+    },
+    "study/155s/row/2d08cdebdea7465e1750@2d08cdebdea7465e17509852ef8abe9900e6d087acd83846e8f3ee5da832873b": {
+      "source": "guidelines/PubMed-1504288-Sclan-1992-FAST.md",
+      "locator": "section: Abstract",
+      "firstSix": "Moreover the results suggest that the",
+      "sha256": "246553ba657f0b502f3414cd4f56d50774410f2efd4d009001d27bfcb57f2448"
+    },
+    "study/155s/row/301d91445516586ce99d@301d91445516586ce99df26814a77a068b0d3890f7d6be2b6d24b6e5c125fded": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Inside they often have problems with",
+      "sha256": "b505812696e969fb4375a548be3e099eb21292c3c012277bd86e242366969e96",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "6 Moderately Frail People need help",
+          "sha256": "46f45b7f333d1dec4a90a723d29bb3ec5e52efde379392aa612c264fefcdf5f9"
+        }
+      ]
+    },
+    "study/155s/row/343de89b0ae05dce30c3@343de89b0ae05dce30c338dc109a147df8275ca73fd48c2ddc1294c3a6bd2e1f": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/155s/row/35772b2a5c9e2498fdd4@1effe99403493260a35e6144fc40827e00f431f07e0b2375c776ed4b0c6b3968": {
+      "source": "guidelines/FULL-Hardy-2004-recovery-from-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Of these participants 399 81 recovered",
+      "sha256": "5e8df442227a1e2c72dfc3e2ab6c3b41ddb3730a29e475c99871b45295e2111b"
+    },
+    "study/155s/row/35772b2a5c9e2498fdd4@535e60a1445a988620cce7687cffdcfb3b3290122d24297d8a057314266eda40": {
+      "source": "guidelines/FULL-Hardy-2004-recovery-from-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Of these participants 399 81 recovered",
+      "sha256": "5e8df442227a1e2c72dfc3e2ab6c3b41ddb3730a29e475c99871b45295e2111b",
+      "also": [
+        {
+          "source": "guidelines/FULL-Hardy-2004-recovery-from-disability.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "The majority of disability episodes were",
+          "sha256": "97a693cceadf7fe09666a9dc0ef83fd1eb483bcd4b1ab3e5d6165493fd2b1959"
+        }
+      ]
+    },
+    "study/155s/row/35772b2a5c9e2498fdd4@957bcc1a803d1a28b4fa42c75c6ab125bb7390b894c33dd3704c757f42818e18": {
+      "source": "guidelines/FULL-Wu-2019-frailty-and-recovery-from-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Almost two-thirds of nonfrail persons recovered",
+      "sha256": "6fa95c08d9270b09d0fc53b1e24fe253554f55778a066ad6b5fbef6761c5609c"
+    },
+    "study/155s/row/3b6b790744b17f0d63cd@4ee3ddbd74e5b8d68f474bd21efe57232f4f4ebdfd7110c6e2907f86ff345dab": {
+      "source": "guidelines/PubMed-40162911-Yokoi-2025-ADL-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "In the H-Y Stage 4 group",
+      "sha256": "e79fdd27b0ab4f2e0d2801a36e16a2d998164763847350b3b5bf49d28660ee15"
+    },
+    "study/155s/row/3b6b790744b17f0d63cd@908a7c6c3c42012dccba80e92b7d910e20594ee915367f07bf27d8972cf50442": {
+      "source": "guidelines/PubMed-40162911-Yokoi-2025-ADL-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "In the H-Y Stage 5 group",
+      "sha256": "8fd217bfa730c5dc953d08ed2d662621ba91e52615edf71375cac51b225b39f1"
+    },
+    "study/155s/row/3f506bdcbf1a7c8392ea@02788cfc0d9dbfd3b5d90e8f7dbe174540a97655d399de8bb24128591f959e00": {
+      "source": "guidelines/PMC11567831-Foxe-2024-function-dementia-syndromes.xml",
+      "locator": "section: Highlights",
+      "firstSix": "bvFTD shows severe functional impairment at",
+      "sha256": "34f384a34b5f5497771cd6e8ac14a8268564424a1c6f646166ccd60df102869b"
+    },
+    "study/155s/row/3f506bdcbf1a7c8392ea@ef3d50ab776686b6bfd04c460842526646fec7a3874a2f6bba38aaddbc2f9ca5": {
+      "source": "guidelines/PMC11567831-Foxe-2024-function-dementia-syndromes.xml",
+      "locator": "section: Patients",
+      "firstSix": "TABLE 1Demographic cognitive functional capacity and",
+      "sha256": "767c4453baf44ba923cd92796d2f132bd0ff83528697788a059ce7fa4a4ad6da"
+    },
+    "study/155s/row/4b95298322ce8dfa647f@4b95298322ce8dfa647f796d891c18b80c69ae3bc6ce73aee04a1085565136d2": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9"
+    },
+    "study/155s/row/4dfd07f9a1ab2d9d5837@4dfd07f9a1ab2d9d58375e7658bd5e54981a532170f0ef7f683230aaf06370ed": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/50b3cd9ce8bc867c703f@7e8bcb942f05bda8f2c77bc9a6e583d813ce2e5f366fc8c5e3edfe51cbf3957d": {
+      "source": "guidelines/FULL-Gill-2006-bathing-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "In a multivariable model that included",
+      "sha256": "d25317a5f42b3d3db9817cf01dd8b58c49ef762dcd4c51cfe340e099a394adf7",
+      "conversions": [
+        {
+          "from": "5.1 ratio",
+          "to": "5 times"
+        }
+      ]
+    },
+    "study/155s/row/52f2b34b239976576354@ba026ce84f1d21039c7f710109af0e87daaf2f83a056a8d55970539946e8d5e6": {
+      "source": "guidelines/PubMed-7741609-Jorgensen-1995-time-course-stroke.md",
+      "locator": "section: Abstract",
+      "firstSix": "However 80 of the patients had",
+      "sha256": "46b3fa9ac844981c0f1afde5e842328d477bfe7fc3538c70b309c3a025dde9d1"
+    },
+    "study/155s/row/537f7d4b79c27e0a3970@537f7d4b79c27e0a3970815d4047142df6effb79c4b4cfd47d285ea0db932cae": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The results indicate gait and slopes",
+      "sha256": "2c4138c831e23f8d34c79fcf0d7bdaeaadb263ca76038565aa5bd86b2df7a681"
+    },
+    "study/155s/row/56e249666e1cf77d67aa@90828221306ba9f38625feee3785742608b5a279c71bfc65ad100a415323e7c1": {
+      "source": "guidelines/PubMed-18361474-Shulman-2008-disability-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "Difficulty with walking is initially reported",
+      "sha256": "0381d1ac4281b2b8f9e628a0578f19c625121f518688e23cd3b5eaa0df5fc60b"
+    },
+    "study/155s/row/56e249666e1cf77d67aa@e53c44402c244205bdc6eed8a47d30926149663e9041c053d70a8add8d0d96a2": {
+      "source": "guidelines/PubMed-40162911-Yokoi-2025-ADL-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "In the H-Y Stage 3 group",
+      "sha256": "f1c6881710f80060a0d94e7aacb2a316c2c80f6667dd9373f3481c803dea44b6",
+      "also": [
+        {
+          "source": "guidelines/PubMed-18361474-Shulman-2008-disability-Parkinson.md",
+          "locator": "section: Abstract",
+          "firstSix": "The transition from HY stage II",
+          "sha256": "b29f3f2ada9d0ab3f06d145569af02741386249140169beec356c8ec8cf85898"
+        }
+      ]
+    },
+    "study/155s/row/5fd716dbaa3dbc7eb78d@5fd716dbaa3dbc7eb78dd55ef4fb0f3e03907008d7d97c2861898a75ddb79a94": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/60bd8ba7dff4bbd4ed6a@60bd8ba7dff4bbd4ed6abe154327f8f5c67584703cd31bb3b65c54f39fb5023c": {
+      "source": "guidelines/FULL-Hardy-2004-recovery-from-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Among participants who experienced 3 or",
+      "sha256": "a8d2dcc3c90d6f934ddac28ef238e5fbb2d4bd0a63923e15493ad52c1258d1f4"
+    },
+    "study/155s/row/6af746597a0fee8cb857@6af746597a0fee8cb8570dc09751e112b4ba64f7322fd05adb55dc434b793e6e": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The results indicate gait and slopes",
+      "sha256": "2c4138c831e23f8d34c79fcf0d7bdaeaadb263ca76038565aa5bd86b2df7a681"
+    },
+    "study/155s/row/76ecb309d0b693182f11@76ecb309d0b693182f110738dc0310045f5fa7bc7ab0ec063935a0f24f246833": {
+      "source": "guidelines/Knight-ADRC-CDR-Table.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Subject Initials CDRTM Scoring Table CLINICAL",
+      "sha256": "10b9c6f55cb01a51be86069341ad259c73099781fa7ceffceb1d22fe312a51d6"
+    },
+    "study/155s/row/77f7a3034ea4029852ae@77f7a3034ea4029852aed54c51cffb1b5ee4fad7ed8407a0002cd24a0de7706f": {
+      "source": "guidelines/Hartford-Try-This-23-Lawton-IADL-2019.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Historically women were scored on all",
+      "sha256": "39b50c1f36b72859e66c2ac09d6abfbd195483e8fdf64462759ba90a8415cd60"
+    },
+    "study/155s/row/858887bdb5dfc6df4a3e@858887bdb5dfc6df4a3ecb1f70cd4a31052739ef840bd7bcc98b9e31bbf1c9a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "battery 5 7 min Combines quadriceps",
+      "sha256": "9132dc3695f7930afabce888313e4b86da9b12e5921510e933d838c42b316e16",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "18 Functional Independence Measure Items Motor",
+          "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+        }
+      ]
+    },
+    "study/155s/row/8827e8528d08728617b0@7ae01882b995b36cef91066a6c3dcaff9bd3898774665d4c636c4696df87e1bb": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/89639f9bec8366b91b6c@046d3dd1bd9ae8953f7307f571a0ecbc6ae245442512b72a985ece74be0e25cf": {
+      "source": "guidelines/FULL-Oosterwijk-2018-shoulder-elbow-motion-ADL.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For shoulder flexion and abduction approximately",
+      "sha256": "deeb49be98ad25944d7991006ace0c1e0c7420c74ceaa9b4eb2eb23f52c0ee89"
+    },
+    "study/155s/row/902d4fb418c0ebd6db72@902d4fb418c0ebd6db72e7081ed3d66ac68417e8657a6eff631a3bf491d1efce": {
+      "source": "guidelines/PMC13059391-Wang-2026-ADL-limitations-dementia.xml",
+      "locator": "section: Abstract",
+      "firstSix": "IRT location parameters revealed that deficits",
+      "sha256": "ef4a6c1473540cf813321113226787083f5a287e5e418077ea36cc9faee024bd"
+    },
+    "study/155s/row/9cdda21b24e4ad604a32@9cdda21b24e4ad604a327e7997e62dced21a89509d7913ca4b16cfccf016743e": {
+      "source": "guidelines/PMC13059391-Wang-2026-ADL-limitations-dementia.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Partial execution deficits and inability with",
+      "sha256": "1a96c7ba396ac2f74c63784a58e5c238a6292e8c6aff7b7e9c2cf201011befab"
+    },
+    "study/155s/row/a4076a00a88098d4a933@a4076a00a88098d4a93301d5786877019bd669501c361e59d6c4b0258249b74b": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/b5219cd9166d93d7510e@b5219cd9166d93d7510ee6cb7fa9e34a6a7912f26e098093812f1c1739be72e3": {
+      "source": "guidelines/PMC10057789-Dakhil-2023-ADL-after-hip-fracture.xml",
+      "locator": "section: Conclusions",
+      "firstSix": "No groups regained their pre-fracture ADL",
+      "sha256": "f6f6329ac28c3957028700f10abdcd90bc5cbe011da6234a7ab9249af33962ce"
+    },
+    "study/155s/row/b568a23fc074c32c2b04@4474d2cd05bad17559c39dc68109e6f2dc5223cd96c4870832a9622bd2a0e704": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439"
+    },
+    "study/155s/row/b568a23fc074c32c2b04@d0ace836d0c21bc05f3d01cbccdbc45d1a4ca9889f54c1d544a2fbbac41fb288": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "More striking is the proportion of",
+      "sha256": "87e87c7140130bc653b4ff0c58441239c8a1f3c98dc44890a117b5aed61233aa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "Twenty percent of those who could",
+          "sha256": "72ac9553be057bb0f396ccdb7dea568f3f8c5a7e4005eb9490db5be530adc832"
+        }
+      ]
+    },
+    "study/155s/row/b626095dc630fdb6cda5@5c43fc139f41edc2bc73a4767f6bb902b7bd63fa7b79d82162f93eec38a0454a": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Dependence 0 Points WITH supervision direction",
+      "sha256": "e3ae5be5c9ed6fc093174b58e4a6c2cac947c36ad5c2635938b6ecc8e8e0a67e"
+    },
+    "study/155s/row/b626095dc630fdb6cda5@5cc8391ca9e7eddfe3af07552126a545f9f831b3bb1f749cd86a0ce8805d930b": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "TOTAL POINTS SCORING 6 High patient",
+      "sha256": "197f57392e38fe6561f32b79aaa643b1b38cd2f666e75c85c7cdc87f3893592c"
+    },
+    "study/155s/row/be44255bd3e8569cffc1@be44255bd3e8569cffc160344c54550255b9748a8d05ce4ab4b1baac6ac9c635": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/c664f178742054e37b07@c664f178742054e37b07876ddb4c6180ee683fed1c0500b61557d22f1fa4b363": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "BATHING Points 1 POINT Bathes self",
+      "sha256": "8673b4510b4faa26b869b35f6338d84db6a667df18304f4bb24ef0410b4f8f5c",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "AppendiCES Appendix A The Barthel Index",
+          "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9"
+        },
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 53",
+          "firstSix": "III 15 BATHING Bathing includes washing",
+          "sha256": "348e4a1282a97223975f6b25e37ea177d86e0354a0994fa85e29d9fa9f03485e"
+        }
+      ]
+    },
+    "study/155s/row/c9f2063f7d5886c5dc47@c9f2063f7d5886c5dc472bdd9e8f6ad44b5d976a758fd37a90bc912281beab87": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/row/ca8b08156c6ae214e587@9dcd629333a1b80cd46c3d85df3e1d7023860f51819b77765770bffe88fefe7a": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The results indicate gait and slopes",
+      "sha256": "2c4138c831e23f8d34c79fcf0d7bdaeaadb263ca76038565aa5bd86b2df7a681",
+      "also": [
+        {
+          "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+          "locator": "section: Abstract",
+          "firstSix": "The data suggests that 110 degrees",
+          "sha256": "2192b04dc2a336ced095d0eeb5bd89d3f416570b2cc4a1ef592613a37030e910"
+        }
+      ]
+    },
+    "study/155s/row/ccc938a0dbba35f30de7@ccc938a0dbba35f30de7d513595be50e1a514311c75dc7df166fe763940e8e02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "TABLE 101-3 AMERICAN COLLEGE OF RHEUMATOLOGY",
+      "sha256": "f44293fd69532c74d464a528f327a3e0995050383eb7a079e6c2f1be41db2079"
+    },
+    "study/155s/row/d19767ed9e0d3ea5dce2@5430b5b5b13aafed2e4e051b9a329fde651f903535fc54b0575c5ed14346fdd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "For example many patients with COPD",
+      "sha256": "e2c75e1686da9ac640272881b5253bd25a860a73fdf79b1d9fd5b9d4c053950e"
+    },
+    "study/155s/row/d19767ed9e0d3ea5dce2@c7112d074094908b76a3413d26c11062aaeef8186d6847fd20281c793e13797a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "An exercise program that targets strengthening",
+      "sha256": "51ef0ad81fe77d9da20d72fe607549a4c2c83cbf77795960590d8f387437354e"
+    },
+    "study/155s/row/d2915bfec8179829c9b0@d2915bfec8179829c9b0df50b2a06be8fe199ba627c649cbcb4885bd464182b3": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "AppendiCES Appendix A The Barthel Index",
+      "sha256": "62a63540e89ed8d6bab7048c1cc03ae52d3730655a80135c61f0667036f9c2c9"
+    },
+    "study/155s/row/db3d14599fcc88ec911d@9c5911a1c6c0d595d07430b88a23a96351c1576a28ac1a4c16b5c3ccb206cd85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/155s/row/db3d14599fcc88ec911d@a58d76d2fe247601ad14927f37f49d51dd463bde9e06183ca253980ecb12053b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+      "sha256": "b54e217185ed9f77c0ae57cf0d7882870d2e878f95a674cfe5986debe2b7c60b"
+    },
+    "study/155s/row/ddb04d3845b75bc9ea13@a26e5d816a78b963f6ea717ef7b38875812c60c8421dd14b9ef16d002d8ef137": {
+      "source": "guidelines/FULL-Dakhil-2023-ADL-after-hip-fracture.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "For one of the groups identified",
+      "sha256": "ff80816cc42545fbad9182b97d6431bb1e1987933343eb262ef4eea08afe3a25"
+    },
+    "study/155s/row/ddb04d3845b75bc9ea13@f495acebed8c50fe3a57092914a391d4c31b0565c9e7ddc473ae56c461eb17c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "0 Depression Upper extremity ADL Cognition",
+          "sha256": "4af80330c4fe5e9977969638a6eb10fcc5ca0c5c2c73138469c9b4b856e88d0e"
+        }
+      ]
+    },
+    "study/155s/row/e0b4282513f0bb5a6d75@e0b4282513f0bb5a6d75a20fae9840933a2ed145ea08a301aa7d13755fdb7737": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/sentence/01a768f7b97b8044a63b@01a768f7b97b8044a63b01506be11c133357c71e73a07a4bb79e9c0de7bb843f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Orthoses typically are used to either",
+      "sha256": "6e8a789ca9a2e94e3f48443a36b64c057a80a4e9f35e9795f04c2b0ac3d4d5ac"
+    },
+    "study/155s/sentence/02b5a3efbb8120adae80@02b5a3efbb8120adae805c1870d52aeb215e76312d1749579456de7ba115753d": {
+      "source": "guidelines/PubMed-35931411-Braun-2022-mobility-and-disability.md",
+      "locator": "section: Abstract",
+      "firstSix": "For usual and fast gait speed",
+      "sha256": "9d1252460c0ccbcf9c5e342924b1eba6a3a39e7e078490d8dbd09857f18b8d00",
+      "conversions": [
+        {
+          "from": "1.23 ratio",
+          "to": "23%"
+        }
+      ]
+    },
+    "study/155s/sentence/0408fe6dbb6400cf42c0@0408fe6dbb6400cf42c05965127db948e314652b11717413c9153b5d15d7d6b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "A raised toilet seat can be",
+      "sha256": "251615437b35b2ae4b47a20a50b64f3e9d680c1090db5550a4b7797665af9c49"
+    },
+    "study/155s/sentence/07033ffd8f8f7b114542@07033ffd8f8f7b114542d1b8fcf2ae08985b6d667000cddf68149a8b516631cf": {
+      "source": "guidelines/PMC5397360-Batchelor-Murphy-2017-hand-feeding.xml",
+      "locator": "section: Efficacy Outcomes",
+      "firstSix": "Handfeeding technique had a significant effect",
+      "sha256": "97db0bf9a31c32d9307ab913e3e3c6c0a1f93fb4eaf210d1c1f245c7779a37c9"
+    },
+    "study/155s/sentence/080051c782ff64c41408@080051c782ff64c41408ca188daed8c64afa81aec2035fce544b232dc2874e32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/0839d517b6e94489dc47@0839d517b6e94489dc47c8a67491d886ccc33495e5e72d51b9bd4e471e28d66a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "PROCEDURE DEFINITION TYPES OF INCONTINENCE COMMENTS",
+      "sha256": "ad1aba16cd1e8158101e9f2d731c7cb5e7fb23b2f48a466292751a1fe5ce7687"
+    },
+    "study/155s/sentence/08d9ae104cd17ecef1e7@08d9ae104cd17ecef1e7b51851b80d3d3a2f0406ab5c086cbf147caa52c0ea5f": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The index should be used as",
+      "sha256": "3b43b6aa2f40e44047b0b3f5d1c8661049add1efa6802e7235976d01d1195e0e"
+    },
+    "study/155s/sentence/0924a381cf296ab0a382@0924a381cf296ab0a382d1c5cd4ea03e5791fbdf6a98ff2da7111e7f638497e8": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/sentence/0b4e3b257ead6ee48da9@0b4e3b257ead6ee48da918a0224b6d84ecbd1ac5140480fe5c600a5776565dcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/0cabab02b007cd210b69@0cabab02b007cd210b69baebde976a80d6ef36fc4237de6642b43d021347de72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/0e5093222ba884d042e7@0e5093222ba884d042e72ebe77e06e97525fedf1a2a09b55b7e43b26f6e1dac7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Dementia Medications",
+      "sha256": "bc49bb9ddd54c0671210cb1b5670ae4aae086859ba64afa55d87f4fa14cd3b7d"
+    },
+    "study/155s/sentence/0f7b56c3747f18003a49@0f7b56c3747f18003a49af58fc54da47a08479853f67bd8b6b908267e6367b97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "For eating enlarged handles on utensils",
+      "sha256": "ee95e671954e4cbc046667cad09d319a7513141ae4a887a9958df7c8c430be11"
+    },
+    "study/155s/sentence/10597b5ed33a014ac64c@10597b5ed33a014ac64c9799091341324d361cf8385849043723505c1630bd14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "In demented patients low nighttime doses",
+      "sha256": "f9e7cdda454870846459891d3a79ba3b400b3a4f7a98086650f3739c2c2019ea"
+    },
+    "study/155s/sentence/1070eb1b2e29c956de59@1070eb1b2e29c956de59957dadaa865e4b86c8d2ee73fe998b2b0f5e7f497d4f": {
+      "source": "guidelines/PMC13059391-Wang-2026-ADL-limitations-dementia.xml",
+      "locator": "section: Abstract",
+      "firstSix": "IRT location parameters revealed that deficits",
+      "sha256": "ef4a6c1473540cf813321113226787083f5a287e5e418077ea36cc9faee024bd"
+    },
+    "study/155s/sentence/11f60d121ba31bd6578c@11f60d121ba31bd6578c6e4dd297d3fc0d8778806818ecbd3d289729f42ab83e": {
+      "source": "guidelines/PubMed-15450056-Mazza-2004-seat-height.md",
+      "locator": "section: Abstract",
+      "firstSix": "Across the three least functional groups",
+      "sha256": "9265528b976f6e342d4b809c620321aa1e7f871ae69a11eab009019e5bdfbe67"
+    },
+    "study/155s/sentence/126fab9de852e7b714bc@126fab9de852e7b714bc90dc3b38f1e61c579000c6ec63efe29c30a42aa43910": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/134009194d6d7765c48c@134009194d6d7765c48cd5e6fe466717abca55675c052efe342cc750a4bd6923": {
+      "source": "guidelines/PMC3479683-Walker-2012-DRESS-trial.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Dressing is a daily activity which",
+      "sha256": "de12b8ccaa80bbd6a43bba5b05d4e2d83482133726d4d4ff826ae37196405e7e"
+    },
+    "study/155s/sentence/1654efe1e21f74b1ebd1@1654efe1e21f74b1ebd1015c80569b75e671f04d56755d03b759f1aee258bc84": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/155s/sentence/1834553511fbc79f5316@1834553511fbc79f5316310763cfba97896a17dd7c6aeabbbec6568ae9ba2fa1": {
+      "source": "guidelines/PubMed-25810035-Sakakibara-2016-bladder-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "The post-void residual PVR volume is",
+      "sha256": "988bf65f0e2d127c5eb5da0317c136b4c7520a54596041e9a1d1cb2ff6699543"
+    },
+    "study/155s/sentence/1cef98d6f7146a9e8ff4@1cef98d6f7146a9e8ff4e324e948f48bfdf41320e6dddb36471f3420e2b63ea6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Patients who recover more slowly than",
+      "sha256": "f08eca464865dec7590b30a787db1a4ff378e63d7e74c182410d3caca83b7d82"
+    },
+    "study/155s/sentence/1d973b21d1219fe689f3@1d973b21d1219fe689f3256333f67a2b3cdf8538373a8662bf9964e1e2a678da": {
+      "source": "guidelines/PubMed-2350221-Safaee-Rad-1990-arm-motion-eating.md",
+      "locator": "section: Abstract",
+      "firstSix": "It was found that the required",
+      "sha256": "860be64db02c17269c30af2c926ec23654c7b010d2fda3fc86defeb745e1c2a3"
+    },
+    "study/155s/sentence/1ef09a11b294781dc9fa@1ef09a11b294781dc9fa93a806cc46c512eadaf100c1c11a2aa70b768e60bb03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "For example many patients with COPD",
+      "sha256": "e2c75e1686da9ac640272881b5253bd25a860a73fdf79b1d9fd5b9d4c053950e"
+    },
+    "study/155s/sentence/1f870e3a7442e54a7cf4@1f870e3a7442e54a7cf4a03cce94c75ea40e22b4a39f607507817de3eaa161c0": {
+      "source": "guidelines/PubMed-7657937-Cohen-Mansfield-1995-order-of-ADL-loss.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results The results regarding ADLs confirm",
+      "sha256": "da0b008d41bda9146959ed5c870e0538ef3738b09b3a1d586121d32200705a47"
+    },
+    "study/155s/sentence/203e57432c5820ca3fa9@203e57432c5820ca3fa92ffa4124331b6473d2b8410561e217a5948ba5ec58f0": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The index should be used as",
+      "sha256": "3b43b6aa2f40e44047b0b3f5d1c8661049add1efa6802e7235976d01d1195e0e",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "BOWELS 0 incontinent or needs to",
+          "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+        }
+      ]
+    },
+    "study/155s/sentence/205410dd1b956e810668@205410dd1b956e810668eebb15e40aac7498b3dc4a6a16c2f19541e632989340": {
+      "source": "guidelines/FULL-Tanaka-2022-hip-motion-socks-toenails.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The optimum cutoff range for high",
+      "sha256": "78491bf5ef6f39a493bff1182ccc3ffa3fecfa6dfaceb6739c7b4e52a674758a",
+      "also": [
+        {
+          "source": "guidelines/FULL-Tanaka-2022-hip-motion-socks-toenails.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Methods The study was performed as",
+          "sha256": "37c8e968c750512eb9fae1065bef8b6b6dd7d5db3c218a8316c0baebda5e68f1"
+        }
+      ]
+    },
+    "study/155s/sentence/27e45a2441a5bbdc0db2@27e45a2441a5bbdc0db2dccd74e30e8baf93df73477fdfb4061ea371d0660999": {
+      "source": "guidelines/PubMed-25495833-Giovannetti-2015-goal-cues.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results AD participants showed a significantly",
+      "sha256": "3276f24bc317c7c51e96c50acbe3e68b1f6c9960bbb5a6125b9712ce5fd8639d"
+    },
+    "study/155s/sentence/28e21fcd0097e5f5080a@28e21fcd0097e5f5080afe75940640dd56d833b22671417b1477cadf588e32d6": {
+      "source": "guidelines/FULL-Oosterwijk-2018-shoulder-elbow-motion-ADL.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For shoulder flexion and abduction approximately",
+      "sha256": "deeb49be98ad25944d7991006ace0c1e0c7420c74ceaa9b4eb2eb23f52c0ee89",
+      "also": [
+        {
+          "source": "guidelines/FULL-Oosterwijk-2018-shoulder-elbow-motion-ADL.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "The greatest abduction angles of approximately",
+          "sha256": "a367777a6e630ef06fa130737a69b59bd4a08b2d8f0c14e483d227118c99b01c"
+        }
+      ]
+    },
+    "study/155s/sentence/29a0dfaa17e59fa6eecc@29a0dfaa17e59fa6eecc03b7d3fdf4d7cc9c4fdd4c8c10b792f5c859a2763d40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 741",
+      "firstSix": "Mobility also includes a wide range",
+      "sha256": "74be0727d765c925308ce427313315601334f8e0e60abddcbfa461138413d981"
+    },
+    "study/155s/sentence/2a30394789becdba0c37@2a30394789becdba0c377f461e241e3ee6eec62bde0659d03a63f592f089a737": {
+      "source": "guidelines/PMC3840685-Morris-2013-interRAI-IADL-ADL-hierarchy.xml",
+      "locator": "section: Background",
+      "firstSix": "In this paper two new functional",
+      "sha256": "061e6eabdf91872988a4fda880bb37b8af9eb17d54a9309588aec75d504d3152"
+    },
+    "study/155s/sentence/2aa5f3e955df371fe325@2aa5f3e955df371fe325380a90158d9f984a9058a4d3579695200322c9a38c55": {
+      "source": "guidelines/PubMed-7657937-Cohen-Mansfield-1995-order-of-ADL-loss.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results The results regarding ADLs confirm",
+      "sha256": "da0b008d41bda9146959ed5c870e0538ef3738b09b3a1d586121d32200705a47"
+    },
+    "study/155s/sentence/32129993f04b8e9ef8d4@32129993f04b8e9ef8d41097b6316f3ad68a87e05c972850dce049f218307643": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/32e7d2187c8530dfbd4c@32e7d2187c8530dfbd4c841993edb6823d6a9fe91708727e8155f712ad88c88e": {
+      "source": "guidelines/PMC3840685-Morris-2013-interRAI-IADL-ADL-hierarchy.xml",
+      "locator": "section: Background",
+      "firstSix": "Typically the first areas requiring outside",
+      "sha256": "f7839dd4b2823f73335639ab76cfe8bed98a9074ae36632a977f48438ae2d880"
+    },
+    "study/155s/sentence/339247f54b9af28ffcbd@339247f54b9af28ffcbdc93d6794f3fa3c59b4849328089f4ae2748b63618377": {
+      "source": "guidelines/PubMed-14558049-Rogers-2003-function-at-home.md",
+      "locator": "section: Abstract",
+      "firstSix": "Conclusion Disability estimates based on self",
+      "sha256": "26d0494575b29da096ada87f412371024b5779e1d99911828e032d67a3b57d07"
+    },
+    "study/155s/sentence/36fae16d7b38783577eb@36fae16d7b38783577ebba3579ab2f9100f7fe355875a74e5ba2b2b281616150": {
+      "source": "guidelines/PMC3479683-Walker-2012-DRESS-trial.xml",
+      "locator": "section: Methods",
+      "firstSix": "This approach is commonly used by",
+      "sha256": "e81e8914704e7ed1d62f74af0e0206b5d7aadc90c3327aaa90c5280fa453f701"
+    },
+    "study/155s/sentence/37ff20583960759de8bb@37ff20583960759de8bb0200d21522ae79d687f6abe680e82b486bdfe490e98a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 750",
+      "firstSix": "MPH 6-MIN WALK",
+      "sha256": "992a46ce8cf1b199a5e8d285f3ad72f8ac8963dcf89c8f2f331ed97ed87a834a"
+    },
+    "study/155s/sentence/394ccb6be791a6bc0f81@394ccb6be791a6bc0f819d3c0f937940aa6faa8550c741e0c80fb4c7b91f4905": {
+      "source": "guidelines/PubMed-35931411-Braun-2022-mobility-and-disability.md",
+      "locator": "section: Abstract",
+      "firstSix": "Each point decrease in Short Physical",
+      "sha256": "f2490960092f77e99c96d87fb9546e612dfe1dc2446093d763dfc4d7db729254"
+    },
+    "study/155s/sentence/3a086cb754cde8b8e987@3a086cb754cde8b8e98757e30e7a82a39ccb53b870e233c17a93896417030c2c": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/sentence/3aa5e6b463192a34dc56@3aa5e6b463192a34dc565240ecc2314a88102f9630158d59460d934d93192ddd": {
+      "source": "guidelines/PubMed-14044222-Katz-1963-index-of-ADL.md",
+      "locator": "section: Abstract",
+      "firstSix": "Of theoretical interest is the observation",
+      "sha256": "b3b5b6ec394ed312ba196c1f4fbd411e8e057c1f54b6e8c68e6fd880b69b71b7"
+    },
+    "study/155s/sentence/3d17be32dace3406e02c@3d17be32dace3406e02c17db05bbcf10ab3c57c79e78b1aa22ea32e139b7d18a": {
+      "source": "guidelines/PubMed-12201801-Janssen-2002-sit-to-stand-review.md",
+      "locator": "section: Abstract",
+      "firstSix": "Repositioning of feet influenced the strategy",
+      "sha256": "27fee818e3314bd1bb0d5b64aa5f8143dc36900a579aa6d08b2854712d379511"
+    },
+    "study/155s/sentence/3e65d7c4fa5ec872d9d7@3e65d7c4fa5ec872d9d795233953559a13db50bd36fac531d411472fc09bcc0c": {
+      "source": "guidelines/PMC5397360-Batchelor-Murphy-2017-hand-feeding.xml",
+      "locator": "section: Intervention Description",
+      "firstSix": "In the UH technique residents may",
+      "sha256": "35d181a91c0718e3ac78d2619aac866fa022a6f3dc1f45453e9680df9691b24d"
+    },
+    "study/155s/sentence/3e6de82f839b4f01bc65@3e6de82f839b4f01bc65dec1cfc28bee2fe0edbb23e9daecefc0f4f7878d2b38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "For example many patients with COPD",
+      "sha256": "e2c75e1686da9ac640272881b5253bd25a860a73fdf79b1d9fd5b9d4c053950e"
+    },
+    "study/155s/sentence/441a38c6b80ff30a9e66@441a38c6b80ff30a9e66ca38a797d23ffbe007a36997720eadc5a0aa53000960": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Prompted voiding is a behavioral protocol",
+      "sha256": "0967aeb6d0ef8e610633e0a580a0370fb1b42c124477bc87c4c8e2e368fcf229"
+    },
+    "study/155s/sentence/447e27752c6394744330@447e27752c63947443302a43520a7a16bc616a6c10d718e7829b5315fe625344": {
+      "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "Participants The participants were 58 women",
+      "sha256": "147ca7e3242dfe8906c31851661aaa0017dbe76eab9fdc2ffaa5ad2cc071eac4",
+      "also": [
+        {
+          "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+          "locator": "section: Abstract",
+          "firstSix": "Condition 2 Skill Elicitation consisted of",
+          "sha256": "a313236d24a9e60bea11590514696aa3924956f02b8dfc2a68d01af8f8fa8b09"
+        }
+      ]
+    },
+    "study/155s/sentence/48ee72a2748c2a982db3@48ee72a2748c2a982db36ae5a26d411b15f64c0e1477713cff4522f2525e9c7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Tub benches are available for individuals",
+      "sha256": "6af359eb659a203c2522d997f4db5c9ca065d748941d134fb59f9d013cd177dc"
+    },
+    "study/155s/sentence/4c64e8ca57f278fd8e28@4c64e8ca57f278fd8e2822f9f4c0aa757000b300cc4553bc0cf8bd1051240e0b": {
+      "source": "guidelines/PubMed-1504288-Sclan-1992-FAST.md",
+      "locator": "section: Abstract",
+      "firstSix": "Because the elements of functional capacity",
+      "sha256": "0a1677f3c7844d79a04fb9641de3ed8c7396f778d188c80a44bd90756813cf19"
+    },
+    "study/155s/sentence/4d3e7e3e548a016092b7@4d3e7e3e548a016092b7743b1135f6ac496f3b2579fdf7c53fd1b14063ad9e1a": {
+      "source": "guidelines/PubMed-1388862-Baltes-1992-dependency-support-script.md",
+      "locator": "section: Abstract",
+      "firstSix": "A comparative study with 22 community-dwelling",
+      "sha256": "1c7bb13729fd8993ab61d6b9482982c17b1803bdc75f7e76ab6a1537a57d8d41"
+    },
+    "study/155s/sentence/4d5cddbdf6e04ddb4a70@4d5cddbdf6e04ddb4a7029818067293afee24a6c1c6071c0e2d74507b092061e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "study/155s/sentence/4eb3a0f3ccfbe7d30030@4eb3a0f3ccfbe7d3003096e02de2d182ff213729556e4a62aa67f39f6f70e346": {
+      "source": "guidelines/PubMed-12201801-Janssen-2002-sit-to-stand-review.md",
+      "locator": "section: Abstract",
+      "firstSix": "Using the armrests lowered the moments",
+      "sha256": "d6f43575a7b10a2487311ea6def3ad99d0b75a18d1b6f140386194b5572acc12"
+    },
+    "study/155s/sentence/4fb20cd39764bc5b0133@4fb20cd39764bc5b0133b7f3a5c657f5b547bc31184a3e63b25f0e58f824eaca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "Functional incontinence results when an older",
+      "sha256": "71a7807fbae8aa2b9f2528aff6acc679ea8429f65dd8afe1a749162497fdd9c3"
+    },
+    "study/155s/sentence/50a6aafa1f5bce0303a7@50a6aafa1f5bce0303a733ddc3edaeeda87506ba797dec7e5dba67f15481e421": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The results indicate gait and slopes",
+      "sha256": "2c4138c831e23f8d34c79fcf0d7bdaeaadb263ca76038565aa5bd86b2df7a681"
+    },
+    "study/155s/sentence/53245910c3920dea4e1e@53245910c3920dea4e1ed3d27b92b1184b277ecc36f68ff304be9b0b2108a87e": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Dependence 0 Points WITH supervision direction",
+      "sha256": "e3ae5be5c9ed6fc093174b58e4a6c2cac947c36ad5c2635938b6ecc8e8e0a67e",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "The need for supervision renders the",
+          "sha256": "8457c7fb3c7feca33dd437a628e9b878ab30b99b6bceca62b2b515000c545699"
+        }
+      ]
+    },
+    "study/155s/sentence/53a5d5c0ddc535a4ff3f@53a5d5c0ddc535a4ff3f8fa83fb2237acd89036a097e9cc7b7ccbba7e0075800": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Up to 50 of older adults",
+      "sha256": "71be56b4cae18a239fd6d4b3dbfc540ffdef3bc5676ae7e31b4b4368497618d0"
+    },
+    "study/155s/sentence/54128923639007a6a851@54128923639007a6a851ba2918bd0b99c1dbb90579b3f2e587bc19801c451ea5": {
+      "source": "guidelines/PubMed-25810035-Sakakibara-2016-bladder-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "Overactive bladder OAB is the most",
+      "sha256": "26c37a90821a3a47b12aaa9cfa849f7f839b8b2e72d13eaca59c7a0f91960af0"
+    },
+    "study/155s/sentence/570db2178586d0668b94@570db2178586d0668b9404a60edbe9c1bbe3d7f9ed6d93f8bd4033709785fd6f": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The opposite is true for items",
+      "sha256": "1f7adfc1f27c3d1c70622580d871cc08bcd08505d8c5e012b1fbadcb5916084f"
+    },
+    "study/155s/sentence/57f521af46cd6889a1b4@57f521af46cd6889a1b4937fda54f761448b01ff946aa914fdb26e99d5f3a987": {
+      "source": "guidelines/PubMed-20521027-Alarcon-2011-ADL-after-hip-fracture.md",
+      "locator": "section: Abstract",
+      "firstSix": "Recovery of previous performance level for",
+      "sha256": "f6fc70687b3eced1d5371addac55d0b522dfa9509b838025e7ef33f9c11e1f7f"
+    },
+    "study/155s/sentence/58fee34908989aeccd01@58fee34908989aeccd019f2ab93948a852720cecd82bb11a831c53796cac27fb": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "That is why it requires talking",
+      "sha256": "f3a20d4a6c8f29d841975771d0edc9d759c4b8e63b4b9274271f974f40672b4b"
+    },
+    "study/155s/sentence/5cd8de3795bcc338e7f0@5cd8de3795bcc338e7f08a7c36927b39b38c7507b1fb3e75cbba54ff25c6c184": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/5f5f6c5096c9effaa4e4@5f5f6c5096c9effaa4e4c44d76acbd53bc9f44cba84d5c0249dea334c2380cb9": {
+      "source": "guidelines/PubMed-2350221-Safaee-Rad-1990-arm-motion-eating.md",
+      "locator": "section: Abstract",
+      "firstSix": "It was found that the required",
+      "sha256": "860be64db02c17269c30af2c926ec23654c7b010d2fda3fc86defeb745e1c2a3"
+    },
+    "study/155s/sentence/602b604cbef99bce72d0@602b604cbef99bce72d08a2b7fa99b7583c0543991542d61ce05a06e02b15041": {
+      "source": "guidelines/PMC8489708-Gibson-2021-urgency-and-gait.xml",
+      "locator": "section: Abstract",
+      "firstSix": "ResultsGait velocity decreased from 1.1ms-1 in",
+      "sha256": "8fa2048b399eadd6d63322c95979c5354b5c7a509179245cab3a1d91add0cfc1"
+    },
+    "study/155s/sentence/61395bc35c65f3947815@61395bc35c65f39478151811656e2fd2529d931febc79bc3fea18a0b0bb9ba9e": {
+      "source": "guidelines/PubMed-14558049-Rogers-2003-function-at-home.md",
+      "locator": "section: Abstract",
+      "firstSix": "Nonetheless even for these methods depending",
+      "sha256": "b7e1b18c15459770b439ce53f90a12e2a235c7221f5043f60b4b53c72aa4a720"
+    },
+    "study/155s/sentence/62959c841e24534db8f5@62959c841e24534db8f51b12f7dc34437f6309767539ea9d47b32257c41058da": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The index should be used as",
+      "sha256": "3b43b6aa2f40e44047b0b3f5d1c8661049add1efa6802e7235976d01d1195e0e"
+    },
+    "study/155s/sentence/64ec0854a38daaf2b2b9@64ec0854a38daaf2b2b9a14fffc37e67abb5a46a59ba099636fa4d410714a9a9": {
+      "source": "guidelines/Hartford-Try-This-23-Lawton-IADL-2019.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The instrument is not useful for",
+      "sha256": "dd5a6e617bbdb51b028db203cd45dfdf271c8d87d39d720304220225edf4fd20",
+      "also": [
+        {
+          "source": "guidelines/Hartford-Try-This-23-Lawton-IADL-2019.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "A limitation of the instrument includes",
+          "sha256": "55655c9788a7694b8ad4293ccc0afdc045888659d83b7e66bf0659c086f028a0"
+        }
+      ]
+    },
+    "study/155s/sentence/64ee4aed37261f22de61@fb74b1b85b27c490b143bcffdf5bc45d1f9affd4392d235470d9c88f42a0dfd3": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although the Katz ADL Index is",
+      "sha256": "a37909b1850278476286b91cbac9c579dd06858472844d5cc6c81bf2c094abe6"
+    },
+    "study/155s/sentence/6654b3a4d03e61d29fac@6654b3a4d03e61d29fac096d3ccccd42c8fb54beb332a3cc62b9d4b1e0e5ba6e": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "Triplet et al compared the ability",
+      "sha256": "a5cc971e11434d53636fb69a974c280c5d9f29cc513790cf4ae25fff60d87236"
+    },
+    "study/155s/sentence/66b2ac24a7f7fd2f851c@66b2ac24a7f7fd2f851c9969dc643fdc8d7dadb484ed4342d68771595f60b1d8": {
+      "source": "guidelines/PubMed-1504288-Sclan-1992-FAST.md",
+      "locator": "section: Abstract",
+      "firstSix": "Moreover the results suggest that the",
+      "sha256": "246553ba657f0b502f3414cd4f56d50774410f2efd4d009001d27bfcb57f2448"
+    },
+    "study/155s/sentence/68261eadee5ca2e70198@68261eadee5ca2e70198934f280c252df83cc08d53a012532692ef181eaa9b1d": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "study/155s/sentence/68d3ffc5763f1ca4587e@68d3ffc5763f1ca4587e1b328f24257a7205d6b8863338cbdea07bc21bb7eb5e": {
+      "source": "guidelines/FULL-Gill-2006-bathing-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Most episodes of bathing disability 86.1",
+      "sha256": "5dce33dad04a3f531a7448a30503d37c1a0f5c53ebe4c938463e325ecae4ea57"
+    },
+    "study/155s/sentence/6ad85ebdd4d7fd83c0fe@6ad85ebdd4d7fd83c0fee3e308fa704b765090bf2ba185b9a5970e134163f081": {
+      "source": "guidelines/PMC5397360-Batchelor-Murphy-2017-hand-feeding.xml",
+      "locator": "section: Abstract",
+      "firstSix": "CONCLUSIONAll three techniques are time neutral",
+      "sha256": "2717eb412d0e3342728c450cba4c60e12ef50f0f2922ca042a50c5b4f6d6a7df"
+    },
+    "study/155s/sentence/6cd1f306553cbeeb9f9c@6cd1f306553cbeeb9f9ca22be47f5843c225b6276805a39c6096ae4349cb8887": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "Fixed foot rests are not recommended",
+      "sha256": "8086217c2c8f4543e5f1f5b293c7ae988adac0b72d7081e4f8d0eeea4464e478"
+    },
+    "study/155s/sentence/6de830a070c76c279f7f@6de830a070c76c279f7fc0f14ec92f248106fe4688edb100d30b3fe9d5093698": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "When appropriate based on the pathology",
+      "sha256": "fa1545e01da483d18fedd328459160ea3a76b48c9aadfb4a79ef8094a16e1040"
+    },
+    "study/155s/sentence/6f267777739c3dbdc7e4@6f267777739c3dbdc7e44cab66c82ccd15d486db404ab0cb89badf4ec45ef162": {
+      "source": "guidelines/PubMed-7657937-Cohen-Mansfield-1995-order-of-ADL-loss.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results The results regarding ADLs confirm",
+      "sha256": "da0b008d41bda9146959ed5c870e0538ef3738b09b3a1d586121d32200705a47"
+    },
+    "study/155s/sentence/702ba71e7495b3800887@702ba71e7495b380088794f7a512ce15130cd9fef730b6bab93b6392a76a5df4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/710b6dabc629a9b2d25b@710b6dabc629a9b2d25bafecee47b47d2a326fd01b37dcc9185c6e89d7583583": {
+      "source": "guidelines/FULL-Dakhil-2023-ADL-after-hip-fracture.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "For one of the groups identified",
+      "sha256": "ff80816cc42545fbad9182b97d6431bb1e1987933343eb262ef4eea08afe3a25"
+    },
+    "study/155s/sentence/72283ecdd2457df30b28@72283ecdd2457df30b28225b8d7f32650a7893aadef4a94c64aba42b5f6df80c": {
+      "source": "guidelines/PubMed-9176501-Beck-1997-dressing-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "Seventy-five percent of the subjects improved",
+      "sha256": "a224f115196f2da16c3bb36b2a0b0b600d633351b858426b55c6091c54882dee",
+      "also": [
+        {
+          "source": "guidelines/PubMed-9176501-Beck-1997-dressing-dementia.md",
+          "locator": "section: Abstract",
+          "firstSix": "This significant improvement in dressing independence",
+          "sha256": "be75dbd02f297e2c11f90b398a8e01e95862da6e3f00a42beb14b5d34cc09d7f"
+        }
+      ]
+    },
+    "study/155s/sentence/73f1ff6584364531c388@73f1ff6584364531c3888d697b2618dea2801bdbab3147653b189656a5f9b37c": {
+      "source": "guidelines/FULL-Alarcon-2011-ADL-after-hip-fracture.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The activities with higher probability of",
+      "sha256": "5032d089840520a75dd9c623617391965eb61e31f7b5c0dc82141ab109b0b8ec",
+      "also": [
+        {
+          "source": "guidelines/FULL-Alarcon-2011-ADL-after-hip-fracture.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "The activities with lower probability of",
+          "sha256": "1ca3504ccf824cdcd9a832e22d5dbaac4161e134c51b1ef2b4e90e1912a4f605"
+        },
+        {
+          "source": "guidelines/FULL-Alarcon-2011-ADL-after-hip-fracture.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Recovery of previous performance level for",
+          "sha256": "f6fc70687b3eced1d5371addac55d0b522dfa9509b838025e7ef33f9c11e1f7f"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "86.3%",
+          "to": "86%"
+        },
+        {
+          "from": "95.4%",
+          "to": "95%"
+        }
+      ]
+    },
+    "study/155s/sentence/74f5955c7d7eb8c92270@74f5955c7d7eb8c92270ba0cee05e8d4c5322b2a912f4b748666443f065b53f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1094",
+      "firstSix": "Tube Feeding in Advanced Dementia Outcomes",
+      "sha256": "0b114d858857ef2d66afc8f3b55d1c1076d4f61808120918522551cf34ecd80d"
+    },
+    "study/155s/sentence/74f7fd1cf08b145c5859@74f7fd1cf08b145c5859b9f402422440c0ddd4a459b584f23e51f2dbfe17380f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Initiate a toileting schedule",
+      "sha256": "091721200ef3fa3bd64cabfaaa12f3856a51c45192a116c8b25ea85a28e331f2"
+    },
+    "study/155s/sentence/75be1d2d40800711ef8b@75be1d2d40800711ef8bbfabdc1cc34c659ca4c9739d3cfe96f191e506d08fe7": {
+      "source": "guidelines/FULL-Gill-2006-bathing-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Most episodes of bathing disability 86.1",
+      "sha256": "5dce33dad04a3f531a7448a30503d37c1a0f5c53ebe4c938463e325ecae4ea57"
+    },
+    "study/155s/sentence/76a340364d3cf91e1a28@76a340364d3cf91e1a28bf3e7663786bd85038b0c4fda0cdf0e326a990d6f1ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Grab bars located close to the",
+      "sha256": "0bcd07719e2366c3473f0a8702941d37b5715fb38b651a4e3ee391abc173dd90"
+    },
+    "study/155s/sentence/77eb8833cc3650d7ba90@77eb8833cc3650d7ba90e76bb712984c80a3b1e6fefa1889e9bf73a6f7b3193c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Some examples for dressing include aids",
+      "sha256": "fd4b759d9bbb2491a2868a2a3cb767cdbeef084fbc74092dc39b89912523ca69"
+    },
+    "study/155s/sentence/7b331e8745042f69cc12@7b331e8745042f69cc12a68ac48ba2a3da25249e568a34994d62357b2d3e122c": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The results indicate gait and slopes",
+      "sha256": "2c4138c831e23f8d34c79fcf0d7bdaeaadb263ca76038565aa5bd86b2df7a681"
+    },
+    "study/155s/sentence/7c11a22f5fbc5e154426@7c11a22f5fbc5e154426252a62c5629bdc761ee5637c0d4b5519b17ccbd6f253": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/7c1b6d62eef869b8e189@7c1b6d62eef869b8e189d56e7acaae9d2280f18173c27f192c032bdc599f08b7": {
+      "source": "guidelines/PubMed-12201801-Janssen-2002-sit-to-stand-review.md",
+      "locator": "section: Abstract",
+      "firstSix": "Using a higher chair seat resulted",
+      "sha256": "b30d84e74069f0de075c37d4a6cfe8d25e37a436196e928c4b30c56c2db23aa3"
+    },
+    "study/155s/sentence/7dc9e5bbd1ee7daa085d@7dc9e5bbd1ee7daa085d1c9d6e0d35e0dd7b3a8ddfa30f6612c15ad92a2f0d65": {
+      "source": "guidelines/PubMed-19620827-Rundquist-2009-shoulder-motion-ADL.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results The mean internal rotation to",
+      "sha256": "81ee67c5ca9c2c88b42644987827234758a0a2d46c2aca4d979a3d731ce91fc2"
+    },
+    "study/155s/sentence/812d1dd5b07fccb16974@812d1dd5b07fccb1697410f531cdf3c3ce0f2d1ec26229ed34bde93751a449f9": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The index should be used as",
+      "sha256": "3b43b6aa2f40e44047b0b3f5d1c8661049add1efa6802e7235976d01d1195e0e"
+    },
+    "study/155s/sentence/818db28594444ce60a26@818db28594444ce60a26a6e5181c9c6cb18d79e1f9ec6ad6bfafcc5ac5eff627": {
+      "source": "guidelines/PubMed-19620827-Rundquist-2009-shoulder-motion-ADL.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results The mean internal rotation to",
+      "sha256": "81ee67c5ca9c2c88b42644987827234758a0a2d46c2aca4d979a3d731ce91fc2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-19620827-Rundquist-2009-shoulder-motion-ADL.md",
+          "locator": "section: Abstract",
+          "firstSix": "The mean humerothoracic elevation ranged between",
+          "sha256": "1bcef4643ef973374a28410555c90cd8ed04662a8851bd3753848b9429ad9afd"
+        }
+      ]
+    },
+    "study/155s/sentence/81b3c48b25a7c4a26b11@81b3c48b25a7c4a26b1179dab609f0ddce74e672bc4dd49faa2eb25f9fe21211": {
+      "source": "Hazzard 8e",
+      "locator": "p. 752",
+      "firstSix": "For nonambulatory patients assessments should focus",
+      "sha256": "d77e4eaa6a9ddf00bfec7f9ee9a1921a43af54a91833172ca1e7112a2374e909"
+    },
+    "study/155s/sentence/81d6aefe46d468868d4c@81d6aefe46d468868d4c46745e44c4160dd8dce4c38f693e7ff6a174e2d4f053": {
+      "source": "guidelines/PMC3479683-Walker-2012-DRESS-trial.xml",
+      "locator": "section: Methods",
+      "firstSix": "This approach is commonly used by",
+      "sha256": "e81e8914704e7ed1d62f74af0e0206b5d7aadc90c3327aaa90c5280fa453f701"
+    },
+    "study/155s/sentence/8261733462127574478b@8261733462127574478bb7385365634c377ea694f974f9fd224f7bec59690a04": {
+      "source": "guidelines/Knight-ADRC-CDR-Table.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Subject Initials CDRTM Scoring Table CLINICAL",
+      "sha256": "10b9c6f55cb01a51be86069341ad259c73099781fa7ceffceb1d22fe312a51d6"
+    },
+    "study/155s/sentence/847f830ee1c4192fdd56@847f830ee1c4192fdd56fb0725d45c51903cdb0d1be5744cf7834a6134c4bb6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439"
+    },
+    "study/155s/sentence/8493e85f01faff87283e@8493e85f01faff87283e41291f9701b2342e9dfe70ffd54eec64d27541e2f6a3": {
+      "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "However behavioral rehabilitative care takes considerably",
+      "sha256": "f4da0a919f073c76370aaad1003f808896dda09e1ec6d308f836201f8d245055"
+    },
+    "study/155s/sentence/84c29860853809cf4bb7@84c29860853809cf4bb74da681d62ec1f0edcadc1b56536a8a3227bb1d34ab30": {
+      "source": "guidelines/PMC5397360-Batchelor-Murphy-2017-hand-feeding.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Feeding behaviors were more frequent with",
+      "sha256": "f6f8da93bc5a8c744cdcbfe4e666d594c8dc381c667d49bb41cf855cb1e03a44"
+    },
+    "study/155s/sentence/878f618a62a332aeb799@878f618a62a332aeb799e6ee5edd59ef87e41dc841f32f4c231e69993a91af1c": {
+      "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "These functional gains were demonstrated within",
+      "sha256": "e21b3e6a54042519c27bcb4fb7aecb90781f3ab65e854c98ba715bab18875b10"
+    },
+    "study/155s/sentence/89ad0e3adf9a78c7dc0b@89ad0e3adf9a78c7dc0b42d8f4becd8d05d5e4b92024fd4d661cc7933bc21901": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Tub benches are available for individuals",
+      "sha256": "6af359eb659a203c2522d997f4db5c9ca065d748941d134fb59f9d013cd177dc"
+    },
+    "study/155s/sentence/89f5d9c87bb06cde728b@89f5d9c87bb06cde728b1b03a9dea1da8e404e36eabe4ee965e96245ce0dca23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "For example many patients with COPD",
+      "sha256": "e2c75e1686da9ac640272881b5253bd25a860a73fdf79b1d9fd5b9d4c053950e"
+    },
+    "study/155s/sentence/8b67566e12a73616ec60@8b67566e12a73616ec6029698206e7de77ec78816b829480c1360d6f48827b55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "An exercise program that targets strengthening",
+      "sha256": "51ef0ad81fe77d9da20d72fe607549a4c2c83cbf77795960590d8f387437354e"
+    },
+    "study/155s/sentence/90a7ecff18c96fca758a@90a7ecff18c96fca758ab163fc9f833d3516f0f323f11e49af5c56f9ae66859f": {
+      "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "However behavioral rehabilitative care takes considerably",
+      "sha256": "f4da0a919f073c76370aaad1003f808896dda09e1ec6d308f836201f8d245055"
+    },
+    "study/155s/sentence/91da0817f10e70c11637@91da0817f10e70c1163760ed3172b4308e33a81315c427958c160e8cc6f5b332": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "More striking is the proportion of",
+      "sha256": "87e87c7140130bc653b4ff0c58441239c8a1f3c98dc44890a117b5aed61233aa"
+    },
+    "study/155s/sentence/91f8f0963bf9b6a87760@91f8f0963bf9b6a87760a82338e449c568d17658e9b1ae81a24fb58b3d8b468f": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The need for supervision renders the",
+      "sha256": "8457c7fb3c7feca33dd437a628e9b878ab30b99b6bceca62b2b515000c545699"
+    },
+    "study/155s/sentence/936b02a957d71fa991d4@936b02a957d71fa991d4919c7c4eb28dfc7681f3ac0374e9dc76eae1fac74cae": {
+      "source": "guidelines/FULL-Gill-2006-bathing-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "In a multivariable model that included",
+      "sha256": "d25317a5f42b3d3db9817cf01dd8b58c49ef762dcd4c51cfe340e099a394adf7",
+      "conversions": [
+        {
+          "from": "5.1 ratio",
+          "to": "5 times"
+        }
+      ]
+    },
+    "study/155s/sentence/938000136f2e96f02234@938000136f2e96f02234fe915a02d0a2ac95e3a1b2b2a36474966ea396c559d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "A raised toilet seat can be",
+      "sha256": "251615437b35b2ae4b47a20a50b64f3e9d680c1090db5550a4b7797665af9c49"
+    },
+    "study/155s/sentence/94b7d6f78218fe8d5736@94b7d6f78218fe8d5736eea2172318158e18d3e718794e0637234a3439dbfb8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "For example when a patient achieves",
+      "sha256": "e6d93daa107d9c6c8790e47a9f41e79900c54e459a9365e7c48d49a4b6520812"
+    },
+    "study/155s/sentence/95c606cf092489ec1f27@95c606cf092489ec1f27e9029d56b0db82616a89fc9500c167b681a5e6c88c11": {
+      "source": "guidelines/PubMed-31373420-Whitehead-2019-level-shower.md",
+      "locator": "section: Abstract",
+      "firstSix": "A bathing adaptation usually involves the",
+      "sha256": "77a9fa885edc3eb7c736bdc51983345500bec3b13e461a4529b34b6867736449"
+    },
+    "study/155s/sentence/961f45555248c9f8b0dc@961f45555248c9f8b0dc6d254bda86c3b565a664ac36d94d2a05d1f8bfda958d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "More striking is the proportion of",
+      "sha256": "87e87c7140130bc653b4ff0c58441239c8a1f3c98dc44890a117b5aed61233aa"
+    },
+    "study/155s/sentence/98a4e61e49656acf7075@98a4e61e49656acf7075c3b112dc3bd1dbe2659f7ac5b76a899225319c165ccb": {
+      "source": "guidelines/PubMed-2350221-Safaee-Rad-1990-arm-motion-eating.md",
+      "locator": "section: Abstract",
+      "firstSix": "It was found that the required",
+      "sha256": "860be64db02c17269c30af2c926ec23654c7b010d2fda3fc86defeb745e1c2a3"
+    },
+    "study/155s/sentence/98dc9f76b6ed4fb52c4a@98dc9f76b6ed4fb52c4ab19f8edbc101aa2843b4f0ff73014a30f16bda9c6567": {
+      "source": "guidelines/PubMed-14558049-Rogers-2003-function-at-home.md",
+      "locator": "section: Abstract",
+      "firstSix": "Nonetheless even for these methods depending",
+      "sha256": "b7e1b18c15459770b439ce53f90a12e2a235c7221f5043f60b4b53c72aa4a720"
+    },
+    "study/155s/sentence/9a1df7384e78ff4fb620@9a1df7384e78ff4fb620271326da976027bc277d3edfdf2484eca7ce6913d831": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Some examples for dressing include aids",
+      "sha256": "fd4b759d9bbb2491a2868a2a3cb767cdbeef084fbc74092dc39b89912523ca69"
+    },
+    "study/155s/sentence/9b35d73ba3924accbd20@9b35d73ba3924accbd208a6f322d9192e44796279b209b7634ccfb7d4256f4ab": {
+      "source": "guidelines/Knight-ADRC-CDR-Table.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Subject Initials CDRTM Scoring Table CLINICAL",
+      "sha256": "10b9c6f55cb01a51be86069341ad259c73099781fa7ceffceb1d22fe312a51d6"
+    },
+    "study/155s/sentence/9c1dd4a4ec8f840fb09b@9c1dd4a4ec8f840fb09bea1398f25151507da6ed82d4c45b6af8df05f82d00d6": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although the Katz ADL Index is",
+      "sha256": "a37909b1850278476286b91cbac9c579dd06858472844d5cc6c81bf2c094abe6"
+    },
+    "study/155s/sentence/9d8f7d359bdade7d13a1@9d8f7d359bdade7d13a12315c59884f3868da094d4404f0bc0c5acaef39022e7": {
+      "source": "guidelines/PubMed-7741609-Jorgensen-1995-time-course-stroke.md",
+      "locator": "section: Abstract",
+      "firstSix": "The time course of functional recovery",
+      "sha256": "4481045aa0a34910e33109f53209741eeb299af49fc22bcc074165edb697b8ca"
+    },
+    "study/155s/sentence/9f65de80ae2012b535e4@9f65de80ae2012b535e41168f9064d5540ae65c25322abbaab90c85428d06508": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "The rate of being able to",
+      "sha256": "52bcf9511297ba93cbc58706050147cc1532e8b3c87f2ec1d6f31bf1f37d6e98"
+    },
+    "study/155s/sentence/9fdea18beb29c148dcce@9fdea18beb29c148dcce5b2ff93cd349abff8b29d90feb00540f55a6b59b14a0": {
+      "source": "guidelines/PubMed-15450056-Mazza-2004-seat-height.md",
+      "locator": "section: Abstract",
+      "firstSix": "Across the three least functional groups",
+      "sha256": "9265528b976f6e342d4b809c620321aa1e7f871ae69a11eab009019e5bdfbe67",
+      "conversions": [
+        {
+          "from": "83.3%",
+          "to": "83%"
+        }
+      ]
+    },
+    "study/155s/sentence/a06956d0e02e0500c448@a06956d0e02e0500c44815d199500e05b1d933c502f7ab76880fcef8b7184e44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439"
+    },
+    "study/155s/sentence/a21b18c10830d82d5b68@a21b18c10830d82d5b685c60766045197046a81850d79ad9bf449c420f340da1": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/155s/sentence/a581ac6b9b7c2111fe49@a581ac6b9b7c2111fe49bb3916ec28f50da6cc298f1298891de8627b8cd1e1e9": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "People with dementia often exhibit aggression",
+      "sha256": "e2acb937fc5dad3a24c2a708ad0974bdbbd10ed3193581cfc6370810a069e2e2"
+    },
+    "study/155s/sentence/a5dae173dbc445d34b94@a5dae173dbc445d34b942b6bcee430bd921a621a6e4801572a9f1c943a804d1b": {
+      "source": "guidelines/PubMed-34107507-Alcazar-2021-power-to-rise-from-a-chair.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results For the average older man",
+      "sha256": "26d1800b14419804509b796d7802fd8430a34e8574fd65e82c972a735ac38dfb"
+    },
+    "study/155s/sentence/a69855b0fcada2688557@a69855b0fcada268855764b776356f69a9a5cd4738f67a439ecd74f4b5f71e08": {
+      "source": "guidelines/PubMed-7657937-Cohen-Mansfield-1995-order-of-ADL-loss.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results The results regarding ADLs confirm",
+      "sha256": "da0b008d41bda9146959ed5c870e0538ef3738b09b3a1d586121d32200705a47"
+    },
+    "study/155s/sentence/a6d070d5d867fafe65d6@a6d070d5d867fafe65d666b8418b826009de31f3225d5ff592945a0adc898cbf": {
+      "source": "guidelines/PubMed-25810035-Sakakibara-2016-bladder-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "The post-void residual PVR volume is",
+      "sha256": "988bf65f0e2d127c5eb5da0317c136b4c7520a54596041e9a1d1cb2ff6699543"
+    },
+    "study/155s/sentence/a71f26820970c941e8d2@a71f26820970c941e8d2c8d501946b69afda8fddedd890da9b9334ec0cb43cc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "Removable arm rests and foot rests",
+      "sha256": "23b624e177b4473f82414e8ec15b591b7e6f4155534f8283f9a0f1d37998a8ad"
+    },
+    "study/155s/sentence/a779b48a53f235ee7ab4@a779b48a53f235ee7ab4c09b4854b0a29eb350a9facb3f0243a4ff2aab683329": {
+      "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Among individuals ages 50 64 and",
+      "sha256": "9220047b8db734962e1344320a2d7818f196f105d3e2990db88647a1b69ecd15",
+      "also": [
+        {
+          "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "In individuals ages 75 84 and",
+          "sha256": "00022986265a6f4badda7d1a4f4edb2ff55bba0d3b0c70d255a832fd86661a23"
+        }
+      ]
+    },
+    "study/155s/sentence/a784c9e84ee2f2246b18@a784c9e84ee2f2246b1846d8dd32a3f3f345984034333ca1ddb98300a1e9ce81": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "Triplet et al compared the ability",
+      "sha256": "a5cc971e11434d53636fb69a974c280c5d9f29cc513790cf4ae25fff60d87236"
+    },
+    "study/155s/sentence/a89dc55720299bbebdc0@a89dc55720299bbebdc038d5cbd5464d6e60a94fa230fca674098278f36c6a71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "There was no significant difference",
+      "sha256": "1904bc3879413aee4b1b534478d579683b451102b0f0c3cb5385e6cedff2c9ae"
+    },
+    "study/155s/sentence/a8e5cde32d54b779e051@a8e5cde32d54b779e0518a465052bdc3341b8411a853d294cf2b8fda3ccc6951": {
+      "source": "guidelines/Knight-ADRC-CDR-Table.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Subject Initials CDRTM Scoring Table CLINICAL",
+      "sha256": "10b9c6f55cb01a51be86069341ad259c73099781fa7ceffceb1d22fe312a51d6"
+    },
+    "study/155s/sentence/ad4d8c5b4606a8580ecb@ad4d8c5b4606a8580ecb2e863a0b1d885fec3c2fce7dfe0b04bcffe1db9e9f16": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Don't use antipsychotics as first choice",
+      "sha256": "b2a1be6cf94722f8b3d68ee6fbc55dc72c4e80545f00ef840b8b9f93d6e245b2"
+    },
+    "study/155s/sentence/b16506e0de520a7fd5f7@b16506e0de520a7fd5f787f4d47ecd8a9619e0f91f03f429c0721d8cccc2238d": {
+      "source": "guidelines/PubMed-34914976-Lee-2022-frailty-COPD.md",
+      "locator": "section: Abstract",
+      "firstSix": "Does physical frailty singly and in",
+      "sha256": "7db9d1d13646edf3b547b187ba7d8d5325b2ede581017f9d031da607d2b0a730"
+    },
+    "study/155s/sentence/b26498f47483bc95af9c@b26498f47483bc95af9ca7eda57c6e2d03614500e02ff22414d8a2e007fa3794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 750",
+      "firstSix": "Alternatively inappropriate simplification of environments reinforces",
+      "sha256": "8fa924c26dfb71a279ccee3cd092e1594c74cdd9dbd8db6df127b642a08818c7"
+    },
+    "study/155s/sentence/b2f977521076ed793e87@b2f977521076ed793e87cbe85e8562f459bb8cfd3e1ee70e9caa42c715717ca6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "What to Tell the Patient and",
+      "sha256": "38ba40c4fc9d33b7ff2f48856b6d9143d65317c843b69170dce725b8737a6c18"
+    },
+    "study/155s/sentence/b68ca237ab26afd8f207@b68ca237ab26afd8f207c014a5d0b0f34b309d2bc183e51414f96b11f39564f5": {
+      "source": "guidelines/FULL-Alarcon-2011-ADL-after-hip-fracture.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The activities with lower probability of",
+      "sha256": "1ca3504ccf824cdcd9a832e22d5dbaac4161e134c51b1ef2b4e90e1912a4f605",
+      "conversions": [
+        {
+          "from": "67.5%",
+          "to": "68%"
+        }
+      ]
+    },
+    "study/155s/sentence/b728d5afab4ff7193165@b728d5afab4ff7193165d7029e961e98868df29bdf72a148c7a00e9bac6a111c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "For example in the early stages",
+      "sha256": "225d7c518a5be5efc2bb885e1a725d95786e1a785f18abb7dfbd472ec444b925"
+    },
+    "study/155s/sentence/b7760548d582724b0cfd@b7760548d582724b0cfde1f85b9da69cb957ab503b814cbedeadb00e2ba2b762": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/b7f63966ca8c3299ae62@b7f63966ca8c3299ae62b19bdcc71bb4539d61f205a5fe666782e196ba202e1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "In the following discussion we will",
+      "sha256": "718eaa861d4bba468786514d87ee859aa6f94b1b6c9a3fa6a7fea600cb30c396"
+    },
+    "study/155s/sentence/b8262e86e0bcadfc8e03@b8262e86e0bcadfc8e03ef6d51999137d78774cdae980fe12d78bdc9943d75a6": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "Does Patient perform half or more",
+      "sha256": "e8842c6de7d51ff3b92e40d0a76e3ec1df67e0066b94bd47d03eb7eb10de190d"
+    },
+    "study/155s/sentence/b8307b41ad24770747b7@b8307b41ad24770747b75379643973daa64e47ba7bb0107c5bcdf34894c3fe91": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "The rate of being able to",
+      "sha256": "52bcf9511297ba93cbc58706050147cc1532e8b3c87f2ec1d6f31bf1f37d6e98"
+    },
+    "study/155s/sentence/b8386bb0cefd23752cd5@b8386bb0cefd23752cd5ac4977f31d43df2aadabb229afb1d89dc9fed06992be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "An exercise program that targets strengthening",
+      "sha256": "51ef0ad81fe77d9da20d72fe607549a4c2c83cbf77795960590d8f387437354e"
+    },
+    "study/155s/sentence/b8ea38257aba78df1601@b8ea38257aba78df1601fdf47ea71dfdf841fbf9bd504d0694b103ad26fdf1a7": {
+      "source": "guidelines/PubMed-12201801-Janssen-2002-sit-to-stand-review.md",
+      "locator": "section: Abstract",
+      "firstSix": "Using a higher chair seat resulted",
+      "sha256": "b30d84e74069f0de075c37d4a6cfe8d25e37a436196e928c4b30c56c2db23aa3"
+    },
+    "study/155s/sentence/b9763c097928160b21bc@b9763c097928160b21bc2373162a1b0433c1adb3128e94e4b19f131281989e96": {
+      "source": "guidelines/PubMed-34107507-Alcazar-2021-power-to-rise-from-a-chair.md",
+      "locator": "section: Abstract",
+      "firstSix": "Results For the average older man",
+      "sha256": "26d1800b14419804509b796d7802fd8430a34e8574fd65e82c972a735ac38dfb"
+    },
+    "study/155s/sentence/bb6097026781ceafe42e@bb6097026781ceafe42eab9b5c074c0091e64fe49cff948047bee7f3c0233a43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 741",
+      "firstSix": "The simplest and first mobility task",
+      "sha256": "37d929bdaa3908fcbd4e45215407d5fe1c8ca29cc8f673cdfd3d5ba1effedebc"
+    },
+    "study/155s/sentence/bbd151bfd0446e4404a0@bbd151bfd0446e4404a0a33b9264be65a24c81c5cef5d8b10235625f33cedf2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/bf2aeecbfe33f74c6646@bf2aeecbfe33f74c66465c25e490132f18f3e34445a34d6e939817ddcc94122b": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The data suggests that 110 degrees",
+      "sha256": "2192b04dc2a336ced095d0eeb5bd89d3f416570b2cc4a1ef592613a37030e910"
+    },
+    "study/155s/sentence/bf4af3353bc8f0abb032@bf4af3353bc8f0abb0324c7b7f2212b21021470c4d55baeb5a1cdc2664e7c926": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "In demented patients low nighttime doses",
+      "sha256": "f9e7cdda454870846459891d3a79ba3b400b3a4f7a98086650f3739c2c2019ea"
+    },
+    "study/155s/sentence/c25438235f610f642d57@c25438235f610f642d572e91c261d13073e7432f3bbe5519e305dc726e091d2f": {
+      "source": "guidelines/FULL-Oosterwijk-2018-shoulder-elbow-motion-ADL.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The only reported exception was a",
+      "sha256": "d7fea00669e0dc62c4d48ccd8be39aee2238d40464bf4c733b19dfe8eeea480a",
+      "conversions": [
+        {
+          "from": "142°",
+          "to": "140°"
+        }
+      ]
+    },
+    "study/155s/sentence/c26d3480b52c0db9095b@c26d3480b52c0db9095b859bf487646b59e54642698c4d6f59bee35238f7fc82": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "Triplet et al compared the ability",
+      "sha256": "a5cc971e11434d53636fb69a974c280c5d9f29cc513790cf4ae25fff60d87236"
+    },
+    "study/155s/sentence/c2da103c07e06627392b@c2da103c07e06627392b87689da14d7cd05a17c6ae38d72a97cf841cc51360df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "Other symptoms of ACA infarcts include",
+      "sha256": "e02b7e76037e263df0f0498dbaa604b1561f14ff3c7e7b61443819b69aeff556"
+    },
+    "study/155s/sentence/c2e200bbf38bde7722eb@c2e200bbf38bde7722eb50c4e8063a2ff51084a93225cf2e0a485493831a5e1d": {
+      "source": "guidelines/PubMed-19620827-Rundquist-2009-shoulder-motion-ADL.md",
+      "locator": "section: Abstract",
+      "firstSix": "The mean humerothoracic elevation ranged between",
+      "sha256": "1bcef4643ef973374a28410555c90cd8ed04662a8851bd3753848b9429ad9afd",
+      "conversions": [
+        {
+          "from": "46°",
+          "to": "45°"
+        }
+      ]
+    },
+    "study/155s/sentence/c71217186c5c84eb03c5@c71217186c5c84eb03c5bb6c51d8f606f6ab7bc2af6ddf39743be1d54a109d8a": {
+      "source": "guidelines/PMC5397360-Batchelor-Murphy-2017-hand-feeding.xml",
+      "locator": "section: Intervention Description",
+      "firstSix": "In the UH technique residents may",
+      "sha256": "35d181a91c0718e3ac78d2619aac866fa022a6f3dc1f45453e9680df9691b24d"
+    },
+    "study/155s/sentence/cca0151aa5e3da95848b@cca0151aa5e3da95848b714a753db0dc9f4f5b2aec7d47724811afd986677961": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "2 Maximal Assistance The patient performs",
+      "sha256": "f5e8b2c19895076c239f0b2536b8684fc93d25bf1b93f8ff525b76a39c639944"
+    },
+    "study/155s/sentence/cd5c7a6157ff6c8b432e@cd5c7a6157ff6c8b432e857f5d29c2150a24c738d3e67e179c37d26de3582b9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "For stairs patients are taught to",
+      "sha256": "ab5683bc67509c0fa8ec30ed8bb54672d7050d488fa52a78e45efdee68cef6b3"
+    },
+    "study/155s/sentence/cdd82cbe527b0fdeead3@cdd82cbe527b0fdeead332cd6dd8b9edbfad9c12c0ac69dbc5f771f5283ce434": {
+      "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Results The pattern of incident ADL",
+      "sha256": "d450e88a3cd83d74f27e69072010d2cc347caccbbc2e9f997b4851264ceab7a0"
+    },
+    "study/155s/sentence/cfc4210d335bd2767637@cfc4210d335bd2767637c87a1d8c6374694bac33333ae050d31a649b60a78426": {
+      "source": "Hazzard 8e",
+      "locator": "p. 750",
+      "firstSix": "Alternatively inappropriate simplification of environments reinforces",
+      "sha256": "8fa924c26dfb71a279ccee3cd092e1594c74cdd9dbd8db6df127b642a08818c7"
+    },
+    "study/155s/sentence/d022678a74e341c01f75@d022678a74e341c01f75d82319a833f9a9a012cec2a7ea83ac5db35241093b80": {
+      "source": "guidelines/PubMed-1388862-Baltes-1992-dependency-support-script.md",
+      "locator": "section: Abstract",
+      "firstSix": "Independent behaviors were followed about twice",
+      "sha256": "2f2de6626804ad695f413e85a8c5b7c24a1d93844790e6d117d3b41c1f336b32"
+    },
+    "study/155s/sentence/d09b2d8a35ba7327e57c@d09b2d8a35ba7327e57c6f50cbc679d3237f6becaffdfd5b9c88ae3c64328aa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 741",
+      "firstSix": "The simplest and first mobility task",
+      "sha256": "37d929bdaa3908fcbd4e45215407d5fe1c8ca29cc8f673cdfd3d5ba1effedebc"
+    },
+    "study/155s/sentence/d4b3e5f4a32addce1e64@d4b3e5f4a32addce1e64c2366a3dd8cfc14f2157bf0e3613219098b72ca8c42c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "Twenty percent of those who could",
+      "sha256": "72ac9553be057bb0f396ccdb7dea568f3f8c5a7e4005eb9490db5be530adc832"
+    },
+    "study/155s/sentence/d4d045dfc98cb5136060@d4d045dfc98cb51360605ac48794d32bddd3357fd4b3d8a51f1b79c23ccda3ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "Accidental Leaks Did you feel a",
+      "sha256": "43951bb8c60d56b531d61190e922d1506eab32e700c4fca9f722b15d23ce8088"
+    },
+    "study/155s/sentence/d90471b5061e40d4869b@d90471b5061e40d4869bf97c8226d587554adbd8cfd18596ae4dd6ba2d689b8c": {
+      "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "For participants ages 85 or older",
+      "sha256": "230f119b4fb3e023200aad04e0c53e9ddce2c0953c2f09c393ef639f2c29d7d3"
+    },
+    "study/155s/sentence/d935cae932b2789e4282@d935cae932b2789e42827609d39f37a53716cdd5476613d8257173ac0b118df6": {
+      "source": "guidelines/FULL-Gill-2006-bathing-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "CONCLUSION Disability in bathing may serve",
+      "sha256": "7a62fdd0a99f1288b8fb82fdf8849833a19fd86d7e4ef768224817e359ba6169"
+    },
+    "study/155s/sentence/d9cb4e4eab6c6e4cd7f0@d9cb4e4eab6c6e4cd7f0de524fe3867c5723ca0dd1bec9e7e17392482c5d790d": {
+      "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "Residents with dementia benefit from behavioral",
+      "sha256": "a8744800435037571f07791e34596c5a49353a10b495bc65de2fbf8f9076152c"
+    },
+    "study/155s/sentence/d9fa23d8a37cf8345ddf@d9fa23d8a37cf8345ddfb0d7e3a75c26545c14cff3ccf82fb00d1142633946d9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
+      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
+    },
+    "study/155s/sentence/dbfe616e65c34c4facb4@dbfe616e65c34c4facb4d0eb8a8e2f18247d8b07204a66ef650fdee2725c9000": {
+      "source": "guidelines/Knight-ADRC-CDR-Table.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Subject Initials CDRTM Scoring Table CLINICAL",
+      "sha256": "10b9c6f55cb01a51be86069341ad259c73099781fa7ceffceb1d22fe312a51d6"
+    },
+    "study/155s/sentence/dd32cf8ee1c0dcbd131d@dd32cf8ee1c0dcbd131dbdb9cfae06235a013024a7136dc713c2893991fcd11a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
+      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
+    },
+    "study/155s/sentence/dd742513b98062c970cc@dd742513b98062c970cc52d81fc41b9c650f0987a0a1534fe41e97471131f62b": {
+      "source": "guidelines/PubMed-14558049-Rogers-2003-function-at-home.md",
+      "locator": "section: Abstract",
+      "firstSix": "Conclusion Disability estimates based on self",
+      "sha256": "26d0494575b29da096ada87f412371024b5779e1d99911828e032d67a3b57d07"
+    },
+    "study/155s/sentence/dd90bfc662d0a80ac000@dd90bfc662d0a80ac000803b56c811dfbc1df10134100895a137664a21f19b1d": {
+      "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Difficulty eating developed least commonly 11.0",
+      "sha256": "af974b4173461e715a651fb2c96cbbccb327dfe560287aaa8f7e03c4bfebf70d",
+      "also": [
+        {
+          "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "For participants ages 85 or older",
+          "sha256": "230f119b4fb3e023200aad04e0c53e9ddce2c0953c2f09c393ef639f2c29d7d3"
+        }
+      ]
+    },
+    "study/155s/sentence/dec76cf58011d600991d@dec76cf58011d600991d632f7ffa413745a8e428c15086d6ef3b505fe322b1d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Incontinence",
+      "sha256": "4125f72a57361a8f6b5c1f0b48e628e6c5b16c3dde0b95f8819442af99eca4ee"
+    },
+    "study/155s/sentence/df7ae9805f38d7544f6d@df7ae9805f38d7544f6de0adc3699f1703b5c5ffbb87b5929f6221ba9489aa29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "In demented patients low nighttime doses",
+      "sha256": "f9e7cdda454870846459891d3a79ba3b400b3a4f7a98086650f3739c2c2019ea"
+    },
+    "study/155s/sentence/dfc2875070c878432b60@dfc2875070c878432b6048d881b51d532e7ea0874f43cb4d7c3f52774db4c17c": {
+      "source": "guidelines/PMC11514081-Sheth-2024-internal-rotation-reverse-shoulder.xml",
+      "locator": "section: Frequency and extent of IR loss after RSA",
+      "firstSix": "Triplet et al compared the ability",
+      "sha256": "a5cc971e11434d53636fb69a974c280c5d9f29cc513790cf4ae25fff60d87236"
+    },
+    "study/155s/sentence/e13e94565b8a842f429d@e13e94565b8a842f429d442316e0a09ebb51bde74bb95df1078ab974e248dd23": {
+      "source": "guidelines/PubMed-20521027-Alarcon-2011-ADL-after-hip-fracture.md",
+      "locator": "section: Abstract",
+      "firstSix": "Recovery of previous performance level for",
+      "sha256": "f6fc70687b3eced1d5371addac55d0b522dfa9509b838025e7ef33f9c11e1f7f"
+    },
+    "study/155s/sentence/e5642d6642b208815b62@e5642d6642b208815b62e0214601955321b19be3ab2c6a302eb99f196c714673": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Inside they often have problems with",
+      "sha256": "b505812696e969fb4375a548be3e099eb21292c3c012277bd86e242366969e96",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "6 Moderately Frail People need help",
+          "sha256": "46f45b7f333d1dec4a90a723d29bb3ec5e52efde379392aa612c264fefcdf5f9"
+        }
+      ]
+    },
+    "study/155s/sentence/e63b6bde9c25a605f3fd@e63b6bde9c25a605f3fd74f3546bc045e6037a518c5e56077a879e91aca0047e": {
+      "source": "guidelines/PMC8489708-Gibson-2021-urgency-and-gait.xml",
+      "locator": "section: Abstract",
+      "firstSix": "ResultsGait velocity decreased from 1.1ms-1 in",
+      "sha256": "8fa2048b399eadd6d63322c95979c5354b5c7a509179245cab3a1d91add0cfc1",
+      "also": [
+        {
+          "source": "guidelines/PMC8489708-Gibson-2021-urgency-and-gait.xml",
+          "locator": "section: Abstract",
+          "firstSix": "This study aimed to assess whether",
+          "sha256": "0b995e404027bc63ad04cdd1bfa9be4461d993b67a73e64f10b1e74b4303ad51"
+        }
+      ]
+    },
+    "study/155s/sentence/e82908ae1418fbde3dd7@e82908ae1418fbde3dd7e2be5ece4345bd183c8a36eb73e9cbaac655a98d2037": {
+      "source": "guidelines/FULL-Gill-2006-bathing-disability.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "CONCLUSION Disability in bathing may serve",
+      "sha256": "7a62fdd0a99f1288b8fb82fdf8849833a19fd86d7e4ef768224817e359ba6169"
+    },
+    "study/155s/sentence/ea0f6c3e6be1619603d1@ea0f6c3e6be1619603d14e2b4d9e9c7f741be1b8747fc5b243c446f61ae72ebc": {
+      "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "While diffi culty dressing still developed",
+      "sha256": "ca9862a064787af49af0a012eae2b31c70bbbb390b37b93874c63c783eba138f",
+      "also": [
+        {
+          "source": "guidelines/FULL-Brown-2022-order-of-ADL-loss-by-age.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "For participants ages 75 84 the",
+          "sha256": "8a96afd00a2ae1632ea35422503bcc581c2f49b27e8d6bb403069aca40d6b667"
+        }
+      ]
+    },
+    "study/155s/sentence/eab8b95047a9c20ca0fa@eab8b95047a9c20ca0fad2c063de7d76cfd89b9fcb1b9753e5d6e7e309980d90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 823",
+      "firstSix": "Assessment of swallowing disorders",
+      "sha256": "6322eaa11bd04358e17601bef5a5ba08caf0b9410a3ce7aca253c9023fc12f42"
+    },
+    "study/155s/sentence/eb774c0cb58b6acfea73@eb774c0cb58b6acfea73e4ee7c49b78fe2e9037a11c2987d9c33e2a717944484": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Tub benches are available for individuals",
+      "sha256": "6af359eb659a203c2522d997f4db5c9ca065d748941d134fb59f9d013cd177dc"
+    },
+    "study/155s/sentence/ec90ee8b2a547cd93cf3@ec90ee8b2a547cd93cf3082e54af30595144da7aa6a97ebe13b6c6365019bbf1": {
+      "source": "guidelines/PubMed-10484245-Rogers-1999-morning-care-dementia.md",
+      "locator": "section: Abstract",
+      "firstSix": "These functional gains were demonstrated within",
+      "sha256": "e21b3e6a54042519c27bcb4fb7aecb90781f3ab65e854c98ba715bab18875b10"
+    },
+    "study/155s/sentence/ee63d9f040afd28ce470@ee63d9f040afd28ce4704700e6150ee25abd7d0a5b1e9a896d7a3a59594c2e05": {
+      "source": "guidelines/PubMed-35931411-Braun-2022-mobility-and-disability.md",
+      "locator": "section: Abstract",
+      "firstSix": "For usual and fast gait speed",
+      "sha256": "9d1252460c0ccbcf9c5e342924b1eba6a3a39e7e078490d8dbd09857f18b8d00"
+    },
+    "study/155s/sentence/eefabacfcc1b07726c9d@eefabacfcc1b07726c9da98e2de916e5f00c1da4c150d95cccaa20adc7fd3a88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 829",
+      "firstSix": "Some examples for dressing include aids",
+      "sha256": "fd4b759d9bbb2491a2868a2a3cb767cdbeef084fbc74092dc39b89912523ca69"
+    },
+    "study/155s/sentence/f393752ab3da8f60daea@f393752ab3da8f60daead100c3933677b8e1436429ba12d6ed7f2c00ce5ac9de": {
+      "source": "guidelines/PMC3479683-Walker-2012-DRESS-trial.xml",
+      "locator": "section: Introduction",
+      "firstSix": "This method is referred to as",
+      "sha256": "5bb9710a22b66b9b145a743529ecf586c8d4038bab02307f0980d9cb4caca1d8"
+    },
+    "study/155s/sentence/f3ea697c7c4bf04f4b34@f3ea697c7c4bf04f4b34a643b57857f8bebea19c8a73eafc1c91a82c7503ab7a": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "study/155s/sentence/f4161ac74db3e4528576@f4161ac74db3e4528576ec4396d2dc0b04eb9a399affdbf54bcde9ad155a4655": {
+      "source": "guidelines/PubMed-40162911-Yokoi-2025-ADL-Parkinson.md",
+      "locator": "section: Abstract",
+      "firstSix": "In the H-Y Stage 5 group",
+      "sha256": "8fd217bfa730c5dc953d08ed2d662621ba91e52615edf71375cac51b225b39f1"
+    },
+    "study/155s/sentence/f42686f1dd52a9a6eafc@6e104c3bcca91aa6b045d5934f4d40d79d827682f56837c738235d2531aa5570": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/155s/sentence/f4a6005046bd5efbe48f@f4a6005046bd5efbe48f1f23dba088fc6f02e6c13ad7780861cfd8839b7d373a": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "BOWELS 0 incontinent or needs to",
+      "sha256": "cec217964290113a8fb6232a5e283b703bef3bd91f805ed9375c16142c59e17d"
+    },
+    "study/155s/sentence/f5fc8e76a04e7a176418@f5fc8e76a04e7a176418da03d9027fc883e66203660070f7ec69ab22efb2f721": {
+      "source": "guidelines/PubMed-1388862-Baltes-1992-dependency-support-script.md",
+      "locator": "section: Abstract",
+      "firstSix": "Independent behaviors were followed about twice",
+      "sha256": "2f2de6626804ad695f413e85a8c5b7c24a1d93844790e6d117d3b41c1f336b32"
+    },
+    "study/155s/sentence/f63bb28ff28cc343a61b@f63bb28ff28cc343a61b42645707f3dd33ecf223f85c15b79e73fcea9a30724a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "feb357d383acbda7dbbb2049d1c72f666365be7920a8700950ff33303e5f850b"
+    },
+    "study/155s/sentence/f6a485f9a1d747e6e18c@f6a485f9a1d747e6e18c1a577a1cde77f5984ed1fcd50091f5379febf162065e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "What were you doing at the",
+      "sha256": "a3d49e325def002ce220557652f526a33dd9162a11a4163ca1da3d43743b70f9"
+    },
+    "study/155s/sentence/f6a485f9a1d747e6e18c~2@f6a485f9a1d747e6e18c1a577a1cde77f5984ed1fcd50091f5379febf162065e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "What were you doing at the",
+      "sha256": "a3d49e325def002ce220557652f526a33dd9162a11a4163ca1da3d43743b70f9"
+    },
+    "study/155s/sentence/f89a97fd9fad93d4ba2c@f89a97fd9fad93d4ba2c8a2de402967e1f31d4ec1076825ce37de46951fc11bf": {
+      "source": "guidelines/FULL-Dakhil-2023-ADL-after-hip-fracture.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "For one of the groups identified",
+      "sha256": "ff80816cc42545fbad9182b97d6431bb1e1987933343eb262ef4eea08afe3a25",
+      "also": [
+        {
+          "source": "guidelines/FULL-Dakhil-2023-ADL-after-hip-fracture.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Results Among 726 participants mean age",
+          "sha256": "fb8d18a82f39b6969aed657216acc489ebf0a4adf1fab15e948aefcd1351a1be"
+        }
+      ]
+    },
+    "study/155s/sentence/fa75a84752c759b36e7d@fa75a84752c759b36e7d1f50266bb4a9976e36a69d4caf2f0e8719e310bbde8b": {
+      "source": "guidelines/PMC3479683-Walker-2012-DRESS-trial.xml",
+      "locator": "section: Methods",
+      "firstSix": "This approach is commonly used by",
+      "sha256": "e81e8914704e7ed1d62f74af0e0206b5d7aadc90c3327aaa90c5280fa453f701"
+    },
+    "study/155s/sentence/fabf57a5d63c5a9bda18@fabf57a5d63c5a9bda18e3e884e0b381377ad2fd1fc69468b102d70605248690": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "Does Patient need only supervision cuing",
+      "sha256": "09043b9c8819992d86e58e257d4fb40ec46e780659f5dc38c40961128912fe34"
+    },
+    "study/155s/sentence/faf20f4a0de051d1507b@faf20f4a0de051d1507ba8e0168a52d4cb2c863d16521db3cb317683996b9c90": {
+      "source": "guidelines/PubMed-10998612-Rowe-2000-knee-motion-daily-life.md",
+      "locator": "section: Abstract",
+      "firstSix": "The data suggests that 110 degrees",
+      "sha256": "2192b04dc2a336ced095d0eeb5bd89d3f416570b2cc4a1ef592613a37030e910"
+    },
+    "study/155s/sentence/fafb8d73c299086ec837@fafb8d73c299086ec837741eb2092c80ac58a918951de589050e45797c68a872": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/155s/sentence/ffc46580faa622cf8c0c@ffc46580faa622cf8c0c45c4e513c27ed33dbc98ba3226c808d61384d1ec9ecb": {
+      "source": "guidelines/PMC3840685-Morris-2013-interRAI-IADL-ADL-hierarchy.xml",
+      "locator": "section: Results",
+      "firstSix": "The earliest loss IADLs are shopping",
+      "sha256": "ac6784176e58b47f5bab284e12652ff2de8d668be50b3b029c6e9faa20279951"
+    },
+    "study/articles/sentence/68611027a80adf790910@68611027a80adf790910c24d56fc5a57abbded9ae1510aeec110c77b368252fe": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "All of these may cause or",
+      "sha256": "b3361d380e0fc20f317bb82a7141333c4d05e0ac818d78410fd97a3708f4fa70"
+    },
+    "study/articles/sentence/f4ac1512d3b3396c9fd9@f4ac1512d3b3396c9fd9242e3595aefa80bda51c3d76cd72cd06bc8cb812814a": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Don't use benzodiazepines or other sedative-hypnotics",
+      "sha256": "43fa5151289a09d5b716ddc6748a7235b339ba89d58f9bb982379870128498f0"
     }
   },
   "corrections": {
@@ -1029867,7 +1031517,7 @@
     },
     "study/articles": {
       "issue": "past-2612/starticlesb/articles",
-      "change": "7a7a28fc0e158f701e0a0de6e3d6aa774d70f2dc2e2d5f84b32e395fdf47cf90"
+      "change": "3cc9b1de81ea82704e8479a09e243fd49e71298bee00f03a50b99bdaff1b1927"
     },
     "study/law": {
       "issue": "law-2612/slaw/law",

@@ -626,7 +626,7 @@ window.HazzardSections = (() => {
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
         if(openNow!==wasContentsOpen){
-          (openNow?tabs:actions).prepend(edge);
+          if(openNow)tabs.querySelector('[data-tab=home]').after(edge);else actions.prepend(edge);
           edge.setAttribute('aria-expanded',String(openNow));
           if(openNow)edge.hidden=false;
         }

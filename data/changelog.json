@@ -2,6 +2,24 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1128",
+      "date": "2026-12-31",
+      "changes": [
+        "Bottom bar: Home stands first on every screen, also inside a topic. Sections stands second."
+      ]
+    },
+    {
+      "version": "v1127",
+      "date": "2026-12-30",
+      "changes": [
+        "Required articles is laid out by topic: each article has its own headings, and its teaching stands open under them. No sentence was changed or removed. In Sections the articles stand in two groups: on the required list, and behind past exam questions.",
+        "New page: Function and daily activities, right after Rehabilitation. Which action fails, which step of it, and what replaces it.",
+        "Diagnostics: 'Wrong twice or more, still open' opens these questions. New lines show answers changed in tests, the slowest subjects, pages not read to the end and medicines looked up again.",
+        "The study log writes only what is useful from now on. Nothing already in it is deleted.",
+        "A timed test handed in at the moment the phone goes off no longer counts its answers twice."
+      ]
+    },
+    {
       "version": "v1126",
       "date": "2026-12-30",
       "changes": [

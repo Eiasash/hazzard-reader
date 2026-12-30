@@ -1322,7 +1322,7 @@ body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
 body.reader-section-mode:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) #readerActions {margin-block-end:0}
 #readerActions .exam-return button {inline-size:100%}
 body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
-/* Sections stays beside the tabs when a question adds its return row. */
+/* Sections stays between the tabs when a question adds its return row. */
 body.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])):not(:has(
   dialog[open], :is(#highlightEditor,#markBar):not([hidden]))) {
   & #readerActions {
@@ -1344,20 +1344,18 @@ body.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])):not(:ha
       block-size:calc(var(--tabs-height) + 44px + var(--update-gap,0px));
     }
   }
-  @media (width < 900px) {
-    --sections-column:calc((100% - 2 * var(--safe-side)) / 5);
-    & #readerActions {padding-inline:var(--safe-side)}
-    & #edgeSections {inline-size:20%}
-    & #bottomSlot {inset-inline-start:calc(var(--safe-side) + var(--sections-column))}
-    & #bottomSlot #appTabs {padding-inline:0 var(--safe-side)}
-  }
-  @media (width >= 900px) {
-    --section-inset:max(16px,calc((var(--vv-width,100vw) - var(--app-column))/2 + 16px));
-    & #readerActions {padding-inline:var(--section-inset)}
-    & #edgeSections {inline-size:108px}
-    & #bottomSlot {inset-inline:calc(var(--section-inset) + 108px)}
-    & #bottomSlot #appTabs {padding-inline:0}
-  }
+  /* Home keeps the first place on every screen; Sections stands second (Eias, 31.12.2026). The tabs lie over the
+     strip that carries Sections, leave its column free and let the touch through to it. */
+  --section-inset:max(2px,var(--safe-side),calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter)));
+  & #readerActions {padding-inline:var(--section-inset)}
+  & #edgeSections {inline-size:20%;margin-inline-start:20%;align-self:stretch}
+  & #bottomSlot {inset-inline:0;background:none;border-color:transparent;box-shadow:none;pointer-events:none}
+  & #bottomSlot #appTabs {grid-template-columns:repeat(5,minmax(0,1fr));padding-inline:var(--section-inset);background:none;border-block-start-color:transparent}
+  & #bottomSlot #appTabs > * {pointer-events:auto}
+  & #bottomSlot #appTabs > [data-tab=chapters] {grid-column:3}
+  & #bottomSlot #appTabs > [data-tab=practice] {grid-column:4}
+  & #bottomSlot #appTabs > [data-tab=tools] {grid-column:5}
+  & #bottomSlot #appTabs > .exam-return {grid-column:6}
 }
 #readerSectionOutline header {display:flex;align-items:center;justify-content:space-between}
 #readerSectionOutline .reader-section-link bdi {flex:1 1 auto;min-width:0}
