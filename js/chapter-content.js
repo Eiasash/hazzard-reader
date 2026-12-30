@@ -1032,7 +1032,7 @@ function sizePageMarks(root,{book=false}={}){
 }
 function wrapInlineCitations(root,opts={}){
   if(!root)return;
-  const skipBlock='nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.memory-aid-source';
+  const skipBlock='nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.law-lessons-part,.drug-index,.memory-aid-source';
   const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,details.study-self-check,.mcq-option-rationale,#flashcardBack,h2,h3,h4';
   const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?|companion|pdf|rec|recs|items?|review|correspondence|compare|correction)\b/giu;
   const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;

@@ -331,7 +331,7 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
     """Walk source order. A page break inside a paragraph changes only later words."""
     ch = entry['number']
     study = ch.endswith('s')
-    start, end = bounds[ch.rstrip('s')]
+    start, end = bounds.get(ch.rstrip('s'), (None, None))   # a page of the app's own has no pages in the book
     page = None if study else start
     heading, anchor = entry['title'], 'copy'
     stopped = bibliography = 0
