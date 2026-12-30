@@ -489,14 +489,15 @@ def multiple_credit(q, note, he):
     return valid and teaches(evidence) and not NOTE_SCORING.match(evidence)
 
 
-def explanation_rules(q, reference=None, *, revision=True):
+def explanation_rules(q, reference=None, *, revision=True, correction=False):
     """Run every teaching test for every live item, official papers included."""
     bad = set()
     text, opts = q.get("explanation", ""), q["o"]
     lines = text.splitlines()
     he = source_language(q, reference) == "he"
     opening = re.match(r"^\*\*(.+?)\*\*", text)
-    if not opening or not 1 <= sentence_count(opening[1]) <= 2 or len(opening[1].split()) > 40:
+    # The same holds for the Key point: only a new question is held to its length.
+    if not opening or sentence_count(opening[1]) < 1 or not correction and (sentence_count(opening[1]) > 2 or len(opening[1].split()) > 40):
         bad.add("opening")
     if text.count("**") % 2:
         bad.add("bold")
@@ -577,8 +578,10 @@ def explanation_rules(q, reference=None, *, revision=True):
         if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
             bad.add("capital")
         # Three or four short sentences read more easily than two glued into one.
+        # A correction inside an existing explanation is not held to the length: a fact that comes back
+        # must not push another one out (Eias, 30.12.2026).
         count = sentence_count(reason)
-        if not (1 <= count <= 2 or 3 <= count <= 4 and len(reason.split()) <= 60) or not re.search(r"""[.!?]['"’”)]*$""", reason):
+        if not (1 <= count <= 2 or count > 2 and correction or 3 <= count <= 4 and len(reason.split()) <= 60) or not re.search(r"""[.!?]['"’”)]*$""", reason):
             bad.add("sentences")
     if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
         bad.add("block-spacing")
@@ -643,14 +646,14 @@ def harrison_review(q):
     return q.get("kind") == "practice" and q.get("source") == "harrison-rq"
 
 
-def item_rules(q, reference=None, *, revision=True):
+def item_rules(q, reference=None, *, revision=True, correction=False):
     if q.get("retired"):
         return set()
     # A printed review carries its own key and prose. compare() binds every
     # imported field to the exact record approved on the trusted base.
     if harrison_review(q) and q.get("reviewLayout"):
         return set()
-    rules = explanation_rules(q, reference, revision=revision)
+    rules = explanation_rules(q, reference, revision=revision, correction=correction)
     if q["kind"] == "practice":
         material = "\n".join([q["q"], *q["o"]])
         key = q["o"][q["c"]]
@@ -861,7 +864,7 @@ def scan(bank, refs, *, previous=()):
     for q in bank:
         before = prior.get(q["id"])
         revision = before is None or any(before.get(k) != q.get(k) for k in EXPLANATION)
-        for rule in item_rules(q, refs.get(q["id"]), revision=revision):
+        for rule in item_rules(q, refs.get(q["id"]), revision=revision, correction=before is not None):
             by_rule[rule].add(q["id"])
     return {rule: sorted(ids) for rule, ids in sorted(by_rule.items())}
 
