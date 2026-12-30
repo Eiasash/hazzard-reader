@@ -343,8 +343,10 @@ window.HazzardStudyPage = (() => {
     // copies have only the numbered IMA papers before the self-test.
     const tagged=headings.some(h=>h.dataset.articleCard);
     if(!tagged&&!test)return;
-    for(const card of cards.querySelectorAll(':scope > .law-lesson')){
-      const i=tagged?headings.findIndex(h=>card.id==='law-card-'+h.dataset.articleCard):Number(card.dataset.articleItem)-1;
+    // Taken in the order of the page: each article ends where the next heading still stands.
+    const place=card=>tagged?headings.findIndex(h=>card.id==='law-card-'+h.dataset.articleCard):Number(card.dataset.articleItem)-1;
+    for(const card of [...cards.querySelectorAll(':scope > .law-lesson')].sort((a,b)=>place(a)-place(b))){
+      const i=place(card);
       const heading=headings[i],end=headings[i+1]||(tagged?cards:null);
       const extra=card.querySelector(':scope > h2');
       if(!heading||!end||!extra||heading===test)continue;
@@ -362,16 +364,16 @@ window.HazzardStudyPage = (() => {
       // Keep the clinical takeaway with the visible teaching. The longer
       // reference sections and exam links end the article.
       const firstFold=body.querySelector('details.reading-extra');
-      const takeaway=card.querySelector(':scope > ul'),place=body.querySelector('[data-article-note]');
-      if(place&&takeaway){
+      const takeaway=card.querySelector(':scope > ul'),note=body.querySelector('[data-article-note]');
+      if(note&&takeaway){
         // The page names the topic this line belongs to. It joins the list it stands in.
-        const before=place.previousElementSibling,after=place.nextElementSibling;
+        const before=note.previousElementSibling,after=note.nextElementSibling;
         if(before?.matches('ul')){
           before.append(...takeaway.children);
           if(after?.matches('ul')){before.append(...after.children);after.remove();}
-          takeaway.remove();place.remove();
-        }else if(after?.matches('ul')){after.prepend(...takeaway.children);takeaway.remove();place.remove();}
-        else place.replaceWith(takeaway);
+          takeaway.remove();note.remove();
+        }else if(after?.matches('ul')){after.prepend(...takeaway.children);takeaway.remove();note.remove();}
+        else note.replaceWith(takeaway);
       }else if(tagged&&firstFold&&takeaway){
         const previous=firstFold.previousElementSibling;
         const endOfTeaching=/^Memory hook:/i.test(previous?.textContent.trim())?previous:firstFold;
