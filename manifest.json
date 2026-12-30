@@ -183,7 +183,8 @@
       "kind": "study",
       "studyOnly": true,
       "beside": "55",
-      "description": "Which action, which step of it, and what kind of help."
+      "description": "Which action, which step of it, and what kind of help.",
+      "hasQuestions": false
     },
     {
       "number": "58s",
