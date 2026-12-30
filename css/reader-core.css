@@ -353,6 +353,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
 #statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
 #statsViewport .directory-weak .topic-performance-row {gap:1px;padding:6px 0;min-height:44px}
+.topic-performance-row small>span {white-space:nowrap}
 #statsViewport .directory-weak .weak-concepts summary {min-height:44px}
 :is(#desk,#statsViewport) .home-progress-card {padding:var(--s1)}
 #mcqViewport .test-config {display:grid;gap:var(--s1);margin-block-end:var(--s2)}
