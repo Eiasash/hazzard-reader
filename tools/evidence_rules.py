@@ -282,16 +282,41 @@ def cells(pair, claim, text, source):
     return {(b, "")} | ({(Decimal(109), "")} if wanted == PER_LITER else set())
 
 
-RATIO = re.compile(r"\b(?:RR|HR|OR|relative risks?|(?:risk|hazard|odds|rate) ratios?)\b")
+RATIO = re.compile(r"\b(?:RR|HR|OR|(?i:relative risks?|(?:risk|hazard|odds|rate) ratios?))\b")
 BOUNDED = re.compile(r"(?:[<>≤≥=]|\b(?:over|under|above|below))\s*$", re.I)
 MEASURED = re.compile(r"a1c|satur|spo2|ejection|\bL?VEF\b|fev1|hematocrit|transferrin", re.I)
+# A cut-off is often written without a sign: "the diagnostic threshold is 86.3%". Such words forbid rounding, in the claim and in its source.
+CUTOFF = re.compile(r"threshold|cut[- ]?(?:off|point)|\b(?:limits?|targets?|goals?|criteri(?:on|a)|diagnos\w*|normal|reference (?:range|value))\b"
+                    r"|\b(?:treat|start|stop|avoid|give|refer|operate)\b[^.;]{0,40}\b(?:when|if|at|from)\b|סף|יעד|גבול|אבחנ", re.I)
+SIGN = {"%": r"\s*(?:%|percent\b)", "°": r"\s*(?:°|degrees?\b)"}
+
+
+def carries(text, number, unit):
+    """Does this number stand in the text with this very unit? A deviation in brackets may stand between: 46 (SD 12) degrees."""
+    return any(value(match[0]) == number and re.match(r"(?:\s*\([^)]*\))?" + SIGN[unit], text[match.end():], re.I)
+               for match in NUMBER.finditer(text))
+
+
+def is_ratio(source, number):
+    """Does this number stand in the source as a ratio: the name of the ratio shortly before it, and no percent or degree sign after it?"""
+    return any(value(match[0]) == number and RATIO.search(source[max(0, match.start() - 60):match.start()])
+               and not re.match(SIGN["%"] + "|" + SIGN["°"], source[match.end():], re.I) for match in NUMBER.finditer(source))
 
 
 def rounded(pair, claim, text, source):
     """A result of a study as a whole number: 86.3% is 86%, about 45° is 46°, a hazard ratio of 5.1 is 5 times, a relative
-    risk of 1.23 is 23% more. Only a declared percentage, angle or ratio. A cut-off, a dose and a laboratory value stay as printed."""
+    risk of 1.23 is 23% more, 30.6% is about 3 in 10. Only a declared percentage, angle or ratio. A cut-off, a dose and a laboratory value stay as printed."""
     if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
         return None
+    part = re.fullmatch(r"(\d) in (\d+)", normalized(str(pair["to"])))
+    if part:   # 65.4% as two thirds, 30.6% as 3 in 10: within two points
+        share = re.fullmatch(r"(\d+(?:\.\d+)?)%", normalized(str(pair["from"])))
+        a, b = Decimal(part[1]), Decimal(part[2])
+        words = normalized(text).casefold()
+        if (not share or not b or abs(value(share[1]) - 100 * a / b) > 2 or not carries(normalized(source), value(share[1]), "%") or CUTOFF.search(normalized(text + " " + source))
+                or not (f"{a} in {b}" in words or b == 3 and a == 2 and "two thirds" in words)):
+            raise ValueError("invalid rounding")
+        return {(a, ""), (b, "")}
     sides = [re.fullmatch(r"(\d+(?:\.\d+)?)\s*(%|°|ratio|times)", normalized(str(pair[name])).casefold()) for name in ("from", "to")]
     if not all(sides) or sides[0][2] == "times" or sides[1][2] == "ratio":
         return None
@@ -300,13 +325,18 @@ def rounded(pair, claim, text, source):
     places = [match for match in NUMBER.finditer(text) if value(match[0]) == result]
     whole = amount.quantize(Decimal(1), rounding=ROUND_HALF_UP)
     if given == "ratio":
-        near = bool(RATIO.search(source)) and (whole == result if wanted == "times" else wanted == "%" and (amount - 1) * 100 == result)
+        printed = is_ratio(source, amount)
+        near = whole == result if wanted == "times" else wanted == "%" and (amount - 1) * 100 == result
     else:
-        near = wanted == given and (amount != result == whole or given == "°" and result % 5 == 0 and abs(amount - result) <= 1
+        printed = carries(source, amount, given)
+        near = wanted == given and (amount != result == whole or given == "°" and result % 5 == 0 and abs(amount - result) <= 2
                                     and all(re.search(r"\babout\s*$", text[:match.start()], re.I) for match in places))
     limit = any(BOUND.search(text[:match.start()]) or BOUNDED.search(text[:match.start()]) or OPEN_END.match(re.sub(r"^\s*[%°]", "", text[match.end():]))
                 for match in places)
-    if "." in sides[1][1] or not near or limit or MEASURED.search(text) or (amount, "") not in set(quantities(source)) or (result, "") not in set(claim):
+    names = [str(result)] + [word for word, number in CARDINAL.items() if number == result]
+    stated = carries(text, result, wanted) if wanted in SIGN else re.search(r"\b(?:" + "|".join(names) + r")[ -]?(?:times|fold)\b", text, re.I)
+    if ("." in sides[1][1] or not near or not printed or not stated or limit or MEASURED.search(text) or CUTOFF.search(text + " " + source)
+            or (result, "") not in set(claim)):
         raise ValueError("invalid rounding")
     return {(result, "")}
 
