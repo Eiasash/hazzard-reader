@@ -155,6 +155,11 @@ window.HazzardReading = (() => {
   }
   function collectSourceLine(line,sources){
     const remaining=line.cloneNode(true),links=[...remaining.querySelectorAll('a[href]:not(.study-abbr)')];
+    // A hook writes "1209–1211" as two links. The pages between them are sources as well.
+    for(const token of remaining.querySelectorAll('.cite-token')){
+      const range=clean(token.textContent).match(/(\d+)\s*[–—-]\s*(\d+)/),from=token.querySelector('a[href]');
+      if(range&&from)addSource(sources,'pp. '+range[1]+'–'+range[2],from.getAttribute('href'));
+    }
     for(const a of links){
       if(!a.href.includes('chapter=bank'))addSource(sources,sourceLabel(a),a.getAttribute('href'));
       a.replaceWith(' · ');
