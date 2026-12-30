@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1125",
+      "date": "2026-12-30",
+      "changes": [
+        "Medicines shows every study line of a medicine now, in every text size. Until now a line that did not fit on the first screen was left out without a sign, for example the one on haloperidol after the first doses. Words, order and look are the same, the card is longer."
+      ]
+    },
+    {
       "version": "v1124",
       "date": "2026-12-30",
       "changes": [
