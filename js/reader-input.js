@@ -109,7 +109,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     }
     else if(!s.moved&&s.hit&&!event.target.closest?.('a[href]:not(.study-abbr),[role="link"]')){
       if(event.cancelable)event.preventDefault();
-      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2]);
+      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2]);window.HazzardDebug?.study?.highlight();
     }
   }
   // Dismissal owns the whole contact, including the compatibility click.

@@ -1046,7 +1046,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(tools)tools.append(...previous.querySelectorAll('.mcq-question-tools'));
       previous.replaceWith(next);
     }
-    const answerActions=(nextDisabled,paperReview,last,first=position===0)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(first?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'><span>'+(last?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next question')+'</span>'+HazzardIcon('arrow-right')+'</button></div>';
+    const answerActions=(nextDisabled,paperReview,last,first=position===0)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(first?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button class="mcq-pill" data-mcq="next" '+(last&&!paperReview?'data-finish ':'')+(nextDisabled?'disabled':'')+'><span>'+(last?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next question')+'</span>'+HazzardIcon('arrow-right')+'</button></div>';
     const listButton=label=>'<button type="button" class="question-counter" data-mcq="navigate">'+label+'</button>';
     // The direct link exposes the same buttons, notes and stem before the index arrives.
     function questionBody(q,script,navigator,topicLabel,options,actions,feedback='',topicWaits=false){

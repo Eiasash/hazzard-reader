@@ -311,6 +311,12 @@
         u.count('table');
         if(!inChapter&&!node.closest('.mistake-rule'))title=null;
       }
+      if(!inChapter&&view.q){
+        // A question's picture belongs to the question, not to the page he read last.
+        u.opened(u.chapter(view.q),type,printed(title));
+        if(type==='figure')u.step('picture',view.q.id);
+        return;
+      }
       opened(chapterId,type,title);
     }
     function card(id,page,personal){
@@ -360,7 +366,7 @@
         if(name==='flag explanation'&&view.q)u.step('flag',view.q.id,el.getAttribute('aria-pressed')==='true'?'off':'on');
         if(name==='answer'&&view.q&&(view.kind==='paper'||view.kind==='test')){
           const choice=Number(el.dataset.choice??el.dataset.option);
-          if(Number.isInteger(choice))u.step('choose',view.q.id,choice);
+          if(Number.isInteger(choice))u.step('choose',view.q.id,choice,Number((view.q.accepted||[view.q.c]).includes(choice)));
         }
         if(name==='answer sources'&&!el.parentElement.open)u.count('sources');
         else if(Object.hasOwn(counter,name))u.count(counter[name]);
@@ -389,7 +395,8 @@
     addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
     return {refresh,answerClock:safe(u.answerClock),trackAttempt:safe(u.trackAttempt),tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
       note:safe(note),changed:safe(changed),bookChanges:safe(bookChanges),removed:safe(removed),bookmark:safe(bookmark),
-      opened:safe(opened),media:safe(media),card:safe(card),strip:safe(u.strip)};
+      // The finger opens a highlight without a click, so the click's own line never comes.
+      highlight:safe(()=>u.step('tap','highlight')),opened:safe(opened),media:safe(media),card:safe(card),strip:safe(u.strip)};
   }
   function destination(url){
     const p=url.searchParams,id=p.get('chapter'),panel=p.get('panel'),tab=p.get('tab');
@@ -421,7 +428,7 @@
   const byControl=(field,choices)=>Object.entries(choices).map(([value,name])=>['[data-'+field+'="'+value+'"]',name]);
   const controls=[
     ['[data-cross],.is-crossed > .mcq-option','cross out'],['[data-option],[data-choice]','answer'],
-    ['[data-mcq=next],[data-sim=next]','next question'],['[data-mcq=prev],[data-sim=prev]','previous question'],
+    ['[data-mcq=next][data-finish]','finish set'],['[data-mcq=next],[data-sim=next]','next question'],['[data-mcq=prev],[data-sim=prev]','previous question'],
     ['[data-mcq=navigate],[data-sim=grid]','question list'],['[data-review-later]','save question'],
     ['[data-question-note-toggle]','question note'],['[data-note-done]','finish note'],['.explanation-flag>button','flag explanation'],
     ['.answer-sources>summary','answer sources'],['[data-image]','question picture'],
@@ -506,7 +513,7 @@
     ['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
     ['#examDatePick','calendar'],['#examDateClear','clear exam date'],['#examDateSave','save exam date'],
     ['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
-    ['#settingsAdvanced a','diagnostics'],['#readerDebug table a','weak topic'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
+    ['#settingsAdvanced a','diagnostics'],['#readerDebug a[data-twice]','practice wrong twice'],['#readerDebug table a','weak topic'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
     ['#backupNotebook','save backup'],['#sendNotebook','send backup'],['#confirmBackupSent','confirm backup'],
     ['#backupNoteProceed','continue backup'],['#backupNoteWarning button','cancel backup'],['#restoreNotebook','restore backup'],
     ['#backupKeptItems summary','backup details'],['[data-panel=backup]','backup settings'],['[data-storage-fresh]','start fresh'],
@@ -578,7 +585,7 @@
       if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
-    const kept=new Set(['answer','mark','note','flag','exam result','backup result']);
+    const kept=new Set(['answer','choose','mark','note','flag','exam result','backup result']);
     // Only changes are useful. The export's device snapshot describes the end, not the earlier screen.
     let lastDisplay;
     function display(){
@@ -598,7 +605,7 @@
       if(event==='reason'&&path.at(-1)?.[1]==='reason'&&path.at(-1)[3]===fields[1])path.pop();
       path.push([Date.now(),event,...fields]);
       if(path.length>DAY_STEPS){path.shift();inc(row(),'omittedSteps');}
-      // An answer, a mark or a flag is written within a second. The ten-second write would lose it when the app closes hard.
+      // An answer, a choice in a paper or test, a mark or a flag is written within a second. The ten-second write would lose it when the app closes hard.
       if(kept.has(event)&&!soon)soon=setTimeout(()=>{soon=0;if(active&&!document.hidden){tick();saveExposure();flush();}},800);
     };
     addEventListener('resize',()=>{if(active&&lastDisplay&&
@@ -628,10 +635,12 @@
       if(!arrival)return;
       const elapsed=studyTime-arrival.at,totals=bucket(row(),'landings',arrival.kind);
       inc(totals,elapsed<10000?'leftEarly':'stayed');
-      if(elapsed<10000&&arrival.search)checkSearch(arrival.search);
+      if(elapsed<10000&&arrival.search&&!found(arrival.search))checkSearch(arrival.search);
       arrival=null;
     }
     function arrive(kind,search){closeArrival();arrival={kind,at:studyTime,name,search};}
+    // A dose is read in five seconds: a medicine whose card was opened has answered its search.
+    const found=s=>s.box==='Medicines'&&s.hit;
     function checkSearch(s){
       if(!s.checked){inc(bucket(row(),'x',s.box),'check');s.checked=true;}
     }
@@ -807,7 +816,9 @@
         // An answer closes it: Try again starts from zero.
         if(info.phase==='explanation'&&info.token)frameTimes.delete(info.token);
       }
-      if(changed||next!==name)step(info.phase==='finished'&&!firstFinish(info.kind)?'screen':info.phase||'screen',next,info.q?.id||'',info.read||'');
+      // The reason opens in the same second as its answer: the answer's line says it.
+      const answered=info.phase==='explanation'&&row().path?.findLast(entry=>entry[1]!=='reason'&&entry[1]!=='display');
+      if((changed||next!==name)&&!(answered?.[1]==='answer'&&answered[2]===info.q?.id&&Date.now()-answered[0]<3000))step(info.phase==='finished'&&!firstFinish(info.kind)?'screen':info.phase||'screen',next,info.q?.id||'',info.read||'');
       if(next==='Chapters search'&&next!==name){
         const old=searches.get('Chapters');
         if(!old||old.done)step('kept search','Chapters',old?Math.round((Date.now()-old.key)/minute):'');
@@ -1012,7 +1023,7 @@
         const prev=searches.get(box);
         const continuation=prev?.text&&!prev.hit&&studyTime-prev.start<minute&&text.trim().startsWith(prev.text);
         // A page that was opened and read answered its search.
-        if(!continuation&&previousSearch&&studyTime-previousSearch.start<minute&&!(studyTime-previousSearch.hitAt>=10000))checkSearch(previousSearch);
+        if(!continuation&&previousSearch&&studyTime-previousSearch.start<minute&&!found(previousSearch)&&!(studyTime-previousSearch.hitAt>=10000))checkSearch(previousSearch);
         searches.set(box,continuation?{...prev,done:false}:{box,start:studyTime,key:Date.now()});
       },
       search(box,letters,empty,text,none){
@@ -1581,7 +1592,9 @@
       if(waiting.start==null)return;
       const ms=r.start+r.settledMs-waiting.start;
       if(!waiting.sample&&ms>=0&&ms<minute){
-        waiting.sample=true;step('open',name,Math.round(ms));
+        waiting.sample=true;
+        // Only a wait he can feel is a line of the log.
+        if(ms>1000)step('open',name,Math.round(ms));
         const o=screenRow();o.slowestMs=Math.max(o.slowestMs||0,Math.round(ms));
       }
       if(ms<=1000||ms>=minute)return;
@@ -1619,7 +1632,7 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered,placeOf,sizedAt};
+    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered,placeOf,sizedAt,screenName:()=>name};
   }
   // When the page last moved, and whether it still did as the finger came down.
   let movedAt=-Infinity,wasMoving=false;
@@ -1686,7 +1699,10 @@
   observe('event',e=>{
     if(!e.interactionId||e.duration<300||e.interactionId===slowTouch)return;
     slowTouch=e.interactionId;
-    usage.track.step('slow touch',/^(?:key|input)/.test(e.name)?'typing':controlFor(e.target)[1]||usage.placeOf(e.target)||'',round(e.duration));
+    // Typing is slow by the letter and says nothing. A touch without a name counts from half a second on.
+    if(/^(?:key|input|beforeinput|composition)/.test(e.name))return;
+    const at=controlFor(e.target)[1]||usage.placeOf(e.target);
+    if(at||e.duration>=500)usage.track.step('slow touch',at||usage.screenName()||'',round(e.duration));
   });
   document.addEventListener('touchmove',e=>{
     if(!fingers||!e.isTrusted||e.touches.length!==2)return;

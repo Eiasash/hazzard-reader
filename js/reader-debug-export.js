@@ -219,7 +219,7 @@
       const topic=answer.byTopic[key]||={firstRight:0,firstWrong:0,repeatedOpen:0,afterMiss:{},slowRight:0};
       if(valid.at(-1)[1]==='w'&&!HazzardReview.resolved(m.s.review.value[q.id],m.s.answers.value[q.id])){
         add(index.openMisses,key,1);chapter.open++;
-        if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;}
+        if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;(index.twice||=[]).push(q.id);}
       }
       for(const [i,e] of valid.entries()){
         const ms=e[0]*60000,d=Date.parse(HazzardReview.day(ms));
@@ -424,7 +424,10 @@
     const reasonTimes={},disclosures={},repeat={},newest=new Map(),numbered=new Map(),interruptions=[];
     let latestSearch,link,opened,page='';
     let searchesToCheck=0,uncleanExits=0,recoveredAnswers=0,crossedRight=0;
+    const changedAnswers={wrongToRight:0,rightToWrong:0},graded=new Set(),medicines=new Map();
     const detailed=HazzardDebug.includeStudyDetails;
+    // A dose is read in five seconds: a medicine whose card was opened has answered its search.
+    const found=s=>s.box==='Medicines'&&!!s.opened;
     for(const r of recent){
       for(const [name,view]of entries(r.f))for(const [key,n]of entries(view))
         if(key==='back twice'||key.startsWith('repeat '))add(repeat,name,n);
@@ -455,7 +458,8 @@
       if(kind==='open')slowest.push({at,screen:a,ms:b});
       if(kind==='list')numbered.set(a+'|'+b+'|'+first,{page:a,section:b,unit:first,count:c});
       if(kind==='restart')interruptions.push({at,endedWithoutClosing:true,recoveredAnswers:a});
-      if(kind==='question'&&b&&!newest.has(b)){
+      // A paused paper opens again at a question that may have its choice already.
+      if((kind==='question'||kind==='chosen')&&b&&!newest.has(b)){
         const pending={at,id:b,outcome:'unanswered'};
         questions.push(pending);newest.set(b,pending);
       }
@@ -463,7 +467,11 @@
         const attempt=index.log?.[a]?.find(e=>e[3]===b&&!e[5]);
         const item=newest.get(a)||{at,id:a};
         if(item.outcome!=='unanswered'||!newest.has(a))questions.push(item);
-        newest.delete(a);
+        newest.delete(a);graded.add(a+'|'+b);
+        // First choice against last choice in a paper or a test. Older lines do not say whether a choice was right.
+        const rights=item.rights?.filter(Number.isInteger)||[];
+        if(rights.length>1&&rights[0]!==rights.at(-1))changedAnswers[rights[0]?'rightToWrong':'wrongToRight']++;
+        delete item.rights;
         const ch=String(index.chapterOf?.get(a)||'');
         const last=index.read?.get(ch)?.findLast(t=>t<=at);
         const justRead=index.past?.has(a)&&last!=null&&at-last<3600000;
@@ -477,11 +485,20 @@
       }
       if(kind==='search'){
         // A page that was opened and read answered its search.
-        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000&&!(a-latestSearch.hitAt>=10000))latestSearch.failed||='searched again';
+        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000&&!(a-latestSearch.hitAt>=10000)&&!found(latestSearch))latestSearch.failed||='searched again';
         latestSearch={key:a,at,box:b,words:c,...(first?{failed:'no exact match'}:{})};
         searches.set(a,latestSearch);
       }
-      if(kind==='choose'&&newest.has(a))(newest.get(a).choices||=[]).push(b);
+      if(kind==='choose'&&newest.has(a)){
+        const item=newest.get(a);
+        (item.choices||=[]).push(b);(item.rights||=[]).push(c);
+      }
+      if(kind==='reveal'&&a==='Medicines/Book'&&b){
+        const seen=medicines.get(b)||{times:0,at:-Infinity};
+        // Opened, closed and opened again in one minute is one look.
+        if(at-seen.at>60000)seen.times++;
+        seen.at=at;medicines.set(b,seen);
+      }
       if(kind==='cross'&&newest.has(a)){
         const item=newest.get(a),out=new Set(item.crossed);
         if(c)out.add(b);else out.delete(b);
@@ -496,17 +513,24 @@
       if(kind==='destination'&&link)link.page=a;
       if(kind==='read'&&link&&a===link.page)link.section=b;
       if(['back','screen','question','explanation'].includes(kind)){
-        if(opened&&at-opened.hitAt<10000&&kind==='back')opened.failed='back within 10 seconds';
+        if(opened&&at-opened.hitAt<10000&&kind==='back'&&!found(opened))opened.failed='back within 10 seconds';
         if(link&&at-link.at<10000&&(kind==='back'||kind==='question'||kind==='explanation')&&link.page)link.leftEarly=true;
         if(kind==='screen'&&c){
-          if(opened&&opened.page&&opened.page.split('/')[0]!==c.split('/')[0]&&at-opened.hitAt<10000)opened.failed='changed chapter';
+          if(opened&&opened.page&&opened.page.split('/')[0]!==c.split('/')[0]&&at-opened.hitAt<10000&&!found(opened))opened.failed='changed chapter';
           if(opened&&!opened.page)opened.page=c;
           page=c;
         }
       }
     }
-    // A selection in an unfinished paper is ungraded, but the slot is no longer blank.
-    for(const item of newest.values())if(item.choices?.length)item.outcome='pending';
+    for(const item of newest.values()){
+      delete item.rights;
+      // The notebook brought an answer back after the app was ended hard. Its line is lost, its grade is not.
+      const saved=item.outcome==='unanswered'&&index.log?.[item.id]?.find(e=>e[4]==='answer'&&!e[5]&&!graded.has(item.id+'|'+e[3])&&
+        e[0]*60000>=item.at-60000&&e[0]*60000<item.at+30*60000);
+      if(saved)Object.assign(item,{answeredAt:saved[0]*60000,outcome:saved[1]==='c'?'right':saved[1]==='w'?'wrong':'unknown',answerSec:saved[6],reasonSec:saved[7],broughtBack:true});
+      // A selection in an unfinished paper is ungraded, but the slot is no longer blank.
+      else if(item.choices?.length)item.outcome='pending';
+    }
     if(!detailed){
       for(const [sec,n] of entries(index.reasonTimes)){
         add(reasonTimes,sec,n);
@@ -522,7 +546,26 @@
     if(!detailed)papers.sort((a,b)=>String(a.paper).localeCompare(String(b.paper)));
     const extra=detailed?{interruptions,questions,searches:[...searches.values()],landings,searchesToCheck:[...searches.values()].filter(v=>v.failed).length}:
       {uncleanExits,recoveredAnswers,searchesToCheck};
-    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,...extra,crossedRight,numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
+    // Pages of the week that were read for a minute or more and never to their end.
+    const pages=new Map(),finished=new Set();
+    for(const d of days)for(const [place,v] of entries(d.r))if(!place.endsWith('/Questions')&&(v.p===4||v.read))finished.add(place);
+    for(const d of recent)for(const [place,v] of entries(d.r)){
+      if(!/\/(?:Summary|Revision|Book)$/.test(place)||place.startsWith('Medicines/')||finished.has(place))continue;
+      const page=pages.get(place)||{page:place,seconds:0,quarter:0};
+      page.seconds+=(v.t||0)/1000;page.quarter=Math.max(page.quarter,v.p||0);page.last=d.d;pages.set(place,page);
+    }
+    const notFinished=[...pages.values()].filter(p=>p.seconds>=60&&p.quarter).map(p=>({...p,seconds:Math.round(p.seconds)}))
+      .sort((a,b)=>b.last.localeCompare(a.last)||b.seconds-a.seconds);
+    // The usual time on a question by subject, from five answers of the week on.
+    const spent={};
+    for(const [id,list] of entries(index.log))for(const e of list){
+      const at=e[0]*60000,key=index.chapterOf?.get(id);
+      if(key&&e[4]==='answer'&&!e[5]&&e[6]!=null&&Date.parse(HazzardReview.day(at))>=windowStart)add(spent[key]||={},e[6],1);
+    }
+    const slowSubjects=entries(spent).map(([id,times])=>({subject:id,answers:sum(times),seconds:median(times)})).filter(r=>r.answers>=5)
+      .sort((a,b)=>b.seconds-a.seconds);
+    const medicinesAgain=[...medicines].filter(([,m])=>m.times>1).map(([name,m])=>({name,times:m.times})).sort((a,b)=>b.times-a.times||a.name.localeCompare(b.name));
+    return {lastSeven:{from:recent[0]?.d,minutes,byTopic,...extra,crossedRight,changedAnswers,notFinished,slowSubjects:slowSubjects.slice(0,10),medicinesAgain:medicinesAgain.slice(0,20),numberedParagraphs:[...numbered.values()].filter(v=>v.count>=3),wrongReasonsUnder5s:missed,medianWrongReasonSec:median(reasonTimes),repeatedTapsOrBack:ranked(repeat,10),
       slowest:slowest.sort((a,b)=>b.ms-a.ms).slice(0,5),disclosures,papers}};
   }
   async function usageReport(full=true){
@@ -560,8 +603,8 @@
     }
     const controls={};
     for(const day of span)merge(controls,day.c);
-    const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
-    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
+    const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,twice,...results}=index;
+    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...(full?{}:{twice}),...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
       omitted:{localRows:source.omitted||0,days:0,weeks:0,joinedSearchSteps:joined},limitBytes:limit,days};
   }
   function serialize(out,usage){
@@ -614,7 +657,7 @@
           for(const text of item){
             const line=document.createElement('div');line.textContent=text;td.append(line);
           }
-        }else td.textContent=item;
+        }else td.append(item);
       }
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
@@ -628,7 +671,13 @@
     show(weak);
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
-    row('Wrong twice or more, still open (all time)',result?.repeatedOpen??'Unknown');
+    let twice=result?.repeatedOpen??'Unknown';
+    if(usage?.twice?.length){
+      const open=document.createElement('a');open.dataset.twice='';open.textContent=twice+' · Practice';
+      open.href=HazzardMistakeCards.topicPractice({id:'twice',name:'Wrong twice or more',misses:usage.twice});
+      twice=open;
+    }
+    row('Wrong twice or more, still open (all time)',twice);
     if(!week||!week.sittings)row('Study time',usage?.days?'No study time recorded on this device yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
@@ -643,6 +692,15 @@
           .filter(([n])=>n!=null).map(([n,what])=>n+' s '+what));
       if(week.medianAfterWrongSec!=null)row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
       if(usage.lastSeven.crossedRight>0)row('Crossed out the right answer',usage.lastSeven.crossedRight);
+      const {changedAnswers:changed,slowSubjects:slow,notFinished:left,medicinesAgain:again}=usage.lastSeven,label=id=>usage.chapters?.[id]||id;
+      if(changed.wrongToRight||changed.rightToWrong)
+        row('Answers changed in papers and tests',['Wrong to right: '+changed.wrongToRight,'Right to wrong: '+changed.rightToWrong]);
+      if(slow.length)row('Slowest subjects, usual time on a question',slow.slice(0,3).map(r=>label(r.subject)+' · '+r.seconds+' s'));
+      if(left.length)row('Pages not read to the end',left.slice(0,3).map(p=>{
+        const [id,view]=p.page.split('/');
+        return label(id)+' · '+view+', '+['a quarter','half','three quarters'][Math.min(p.quarter,3)-1];
+      }));
+      if(again.length)row('Medicines looked up again',again.slice(0,3).map(m=>m.name+' · '+m.times+' times'));
       const searches=usage.lastSeven.searches?.length;
       if(searches)row('Searches that led nowhere',usage.lastSeven.searchesToCheck+' of '+searches);
     }
