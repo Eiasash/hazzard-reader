@@ -1254,13 +1254,26 @@ window.HazzardStorage = (() => {
       return at(saved)>at(local)?{local,saved,copy}:null;
     }
     const restore=(key,raw)=>{putRaw(key,raw);invalidateStudyValues(key);status.restored++;};
+    // One that was handed in comes back only when everything the copy holds of its answers, of the study record
+    // and of the review dates stands on the phone too: else it would be closed and ungraded. Without them it
+    // stays open, as the phone kept it, and can be handed in again.
+    const holds=(key,field,reached)=>{
+      const items=raw=>JSON.parse(raw||'{}')[field]||{},kept=items(rawValue(key));
+      return Object.entries(items(storage[key])).every(([id,value])=>kept[id]&&reached(kept[id],value));
+    };
+    const graded=holds(HazzardMCQ.KEY,'answers',(a,b)=>!(a.at<b.at))&&holds(HazzardMCQ.LOG_KEY,'items',(a,b)=>a.length>=b.length)&&
+      holds(HazzardReview.KEY,'items',(a,b)=>!(a.at<b.at));
     for(const key of [HazzardExamAttempts.KEY,HazzardMCQ.PAPER_KEY]){
       const found=later(key,value=>value.at);
-      if(found)restore(key,found.copy);
+      if(!found)continue;
+      const {saved,local}=found,running=saved.paper?!saved.paper.finished:
+        saved.session?.status==='running'&&Object.keys(saved.history).every(id=>Object.hasOwn(local.history,id));
+      if(graded||running)restore(key,found.copy);
     }
-    // The clock shares its record with the notes and the exam date: only the clock is taken.
-    const plan=later(HazzardPlan.KEY,value=>value.timer?.at||0);
-    if(plan)restore(HazzardPlan.KEY,JSON.stringify({...plan.local,timer:plan.saved.timer}));
+    // The clock shares its record with the notes and the exam date: only the clock is taken. A clock already
+    // stopped does not go to a test that stayed open: it would be handed in as an untimed one, without grades.
+    const plan=later(HazzardPlan.KEY,value=>value.timer?.at||0),test=JSON.parse(rawValue(HazzardMCQ.PAPER_KEY)||'{}').paper;
+    if(plan&&!(plan.saved.timer.done&&test&&!test.finished))restore(HazzardPlan.KEY,JSON.stringify({...plan.local,timer:plan.saved.timer}));
   }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row
