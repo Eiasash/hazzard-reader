@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1129",
+      "date": "2026-12-31",
+      "changes": [
+        "Summary and Revision: a table with two columns and short names in the first, such as the FAST stages or the NYHA classes, stays a table on the phone. Before, each row became a block of its own.",
+        "Tables with up to twelve rows are shown whole. A longer one shows eight, and its button names the rows that are left. A table that has the same title as its section shows the title once.",
+        "Memory hooks name every page of a printed range as a source. If the phone stops while you hand in a test, an answer that you gave to the same question elsewhere is no longer taken for one of the test."
+      ]
+    },
+    {
       "version": "v1128",
       "date": "2026-12-31",
       "changes": [
