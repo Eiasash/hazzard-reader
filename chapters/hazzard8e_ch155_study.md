@@ -258,9 +258,9 @@ Studies differ on the time. In another study 75% of residents gained at least on
 
 | After | What to expect |
 |---|---|
-| **New disability at home** | **81%** are independent again within 12 months, but most of these episodes last only a month or two. Just over half of those who recover stay so for 6 months. Frailty lowers the chance: in another study almost two thirds of non-frail people recovered within a year, and under two fifths of frail people. |
+| **New disability at home** | **81%** are independent again within 12 months, but most of these episodes last only a month or two.<br>Just over half of those who recover stay so for 6 months.<br>Frailty lowers the chance: in another study almost two thirds of non-frail people recovered within a year, and under two fifths of frail people. |
 | **3 months of disability or more** | **60%** still recover, and only a third of them hold it for 6 months. |
-| **An acute medical admission** | **35%** go home worse than they were 2 weeks before it. From age 90 it is 63%. Of those who bathed alone before, about 3 in 10 need help with it a month later. Two thirds of these bathe alone again by 6 months. |
+| **An acute medical admission** | **35%** go home worse than they were 2 weeks before it. From age 90 it is 63%.<br>Of those who bathed alone before, about 3 in 10 need help with it a month later. Two thirds of these bathe alone again by 6 months. |
 | **Stroke** | **80%** reach their best daily function within 6 weeks, 95% within 3 months. The most severe take up to 5 months. Slow gains can go on for a year. |
 | **Hip or knee replacement** | Most of the gain in pain and function comes in the first **3 months**. |
 | **Hip fracture** | See below. |

@@ -485,6 +485,7 @@ body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-key-number-grid] tbody tr>[data-column]::before {content:none!important}
 /* "Value" says nothing above the only value of a card (Harrison, Key numbers). */
 :is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child))::before {content:none!important}
+#copy[data-chapter-id="155s"] table.visual-grid.visual-cards tbody tr>[data-column="What to expect"]::before {content:none!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}
