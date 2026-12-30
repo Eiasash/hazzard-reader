@@ -362,8 +362,17 @@ window.HazzardStudyPage = (() => {
       // Keep the clinical takeaway with the visible teaching. The longer
       // reference sections and exam links end the article.
       const firstFold=body.querySelector('details.reading-extra');
-      const takeaway=card.querySelector(':scope > ul');
-      if(tagged&&firstFold&&takeaway){
+      const takeaway=card.querySelector(':scope > ul'),place=body.querySelector('[data-article-note]');
+      if(place&&takeaway){
+        // The page names the topic this line belongs to. It joins the list it stands in.
+        const before=place.previousElementSibling,after=place.nextElementSibling;
+        if(before?.matches('ul')){
+          before.append(...takeaway.children);
+          if(after?.matches('ul')){before.append(...after.children);after.remove();}
+          takeaway.remove();place.remove();
+        }else if(after?.matches('ul')){after.prepend(...takeaway.children);takeaway.remove();place.remove();}
+        else place.replaceWith(takeaway);
+      }else if(tagged&&firstFold&&takeaway){
         const previous=firstFold.previousElementSibling;
         const endOfTeaching=/^Memory hook:/i.test(previous?.textContent.trim())?previous:firstFold;
         const list=endOfTeaching.previousElementSibling;

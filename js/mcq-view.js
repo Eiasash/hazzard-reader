@@ -936,7 +936,15 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const baseStore=readStore(false),previousAnswers=currentAnswers(baseStore.answers),review=HazzardReview.read();
           const history=rawValue(LOG_KEY,validLog,emptyLog),attempts=emptyLog(),grades={};
           const byId=new Map(items.map(q=>[q.id,q]));
-          for(const [rawId,state] of Object.entries(draft.answers)){
+          // The phone can end after the grades are written and before the test is closed. Such a test is only
+          // closed now: the study record already holds every one of its answers, and they count once.
+          const chosen=Object.entries(draft.answers).filter(([rawId,state])=>state.checked&&byId.has(currentId(rawId)))
+            .map(([rawId,state])=>({rawId,state,saved:previousAnswers[currentId(rawId)],event:history.items[currentId(rawId)]?.at(-1),
+              scored:isScoredMockQuestion(byId.get(currentId(rawId)))}));
+          const counted=chosen.length>0&&chosen.every(({state,saved,event,scored})=>saved?.checked&&saved.at>state.at&&saved.selected===state.selected&&
+            (!scored||event?.[4]==='answer'&&event[0]*60000>=state.at-60000));
+          if(counted)for(const {rawId,saved,event,scored} of chosen)draft.answers[rawId]={...saved,...(scored?{timedEvent:event[3]}:{})};
+          for(const [rawId,state] of counted?[]:Object.entries(draft.answers)){
             const id=currentId(rawId),q=byId.get(id);
             if(!q||!state.checked)continue;
             const prior=HazzardChanged.priorAnswer(q,state);

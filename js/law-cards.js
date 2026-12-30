@@ -406,7 +406,8 @@ window.HazzardLawCards = (() => {
         appendLesson(card,false);
       }
     }else{
-      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c)).sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
+      // The order of the page: the required list first, then the papers past questions cite; the dementia papers stand together.
+      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c));
       const harrison=[...byId.values()].filter(c=>teaches(c)&&isHarrisonCard(c));
       const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
       for(const card of [...orderedArticles,...harrison]){
@@ -414,12 +415,18 @@ window.HazzardLawCards = (() => {
         const isH=isHarrisonCard(card);
         const show=focus?card.id===focus.id:!isH;
         if(!show&&!quotes.some(q=>containsQuote(card,q)))continue;
+        const part=isH||focus?'':card.articleItem?'On the required list (IMA 2026)':'Behind past exam questions';
+        if(part&&wrap.dataset.part!==part){
+          const label=document.createElement('p');label.className='law-lessons-part';label.dataset.readerMetadata='part';label.textContent=wrap.dataset.part=part;
+          wrap.append(label);
+        }
         appendLesson(card,true,show);
       }
       if(focus){
         copy.dataset.citationLesson='';
         const back=document.createElement('a');back.href=articleIndexURL();back.textContent='Required articles';back.dataset.readerMetadata='source';wrap.prepend(back);
       }else if(assignedHarrison.length)wrap.append(sourceIndex(assignedHarrison));
+      delete wrap.dataset.part;
     }
     const nav=copy.querySelector('.chapter-nav');if(nav)nav.before(wrap);else copy.append(wrap);
     isolateLocators(copy);

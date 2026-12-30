@@ -817,8 +817,8 @@
         if(info.phase==='explanation'&&info.token)frameTimes.delete(info.token);
       }
       // The reason opens in the same second as its answer: the answer's line says it.
-      const answered=info.phase==='explanation'&&row().path?.findLast(entry=>entry[1]!=='reason'&&entry[1]!=='display');
-      if((changed||next!==name)&&!(answered?.[1]==='answer'&&answered[2]===info.q?.id&&Date.now()-answered[0]<3000))step(info.phase==='finished'&&!firstFinish(info.kind)?'screen':info.phase||'screen',next,info.q?.id||'',info.read||'');
+      const grading=info.phase==='explanation'&&row().path?.findLast(entry=>entry[1]!=='reason'&&entry[1]!=='display');
+      if((changed||next!==name)&&!(grading?.[1]==='answer'&&grading[2]===info.q?.id&&Date.now()-grading[0]<3000))step(info.phase==='finished'&&!firstFinish(info.kind)?'screen':info.phase||'screen',next,info.q?.id||'',info.read||'');
       if(next==='Chapters search'&&next!==name){
         const old=searches.get('Chapters');
         if(!old||old.done)step('kept search','Chapters',old?Math.round((Date.now()-old.key)/minute):'');
