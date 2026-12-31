@@ -281,16 +281,16 @@ _INSPECT = r"""([view, retiredLabels]) => {
       const more = box.querySelector('.reading-more-rows');
       const expanded = box.hasAttribute('data-expanded');
       // Summary and Revision may show up to twelve rows whole; a longer table there then names the rows that it hides
-      // (Eias, 31.12.2026: he took six rows for the whole table). The Book pages keep eight and six.
+      // (Eias, 31.12.2026: he took six rows for the whole table). A table of the Book page stands whole (Eias, 31.12.2026).
       const study = /\ds$/.test(document.querySelector('#copy')?.dataset.chapterId || '');
       const shown = rows.filter(row => visible(row)).length;
       const hides = rows.length - shown;
       check(rows.length > 0 && !item.closest('details.reading-table') &&
             parseFloat(getComputedStyle(item).borderTopWidth) >= 1 &&
-            (rows.length <= 8 || study && rows.length <= 12 && !hides || more && (expanded || text(more).includes(String(rows.length)) ||
+            (view === 'Book' && !hides || rows.length <= 8 || study && rows.length <= 12 && !hides || more && (expanded || text(more).includes(String(rows.length)) ||
              study && text(more).includes(String(hides)) && /:\s*\S/.test(text(more)))),
             'TABLES open bordered grid with full count on longer tables');
-      check(rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)) ||
+      check(view === 'Book' && !hides || rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)) ||
             study && rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 12 || i < 8)),
             'TABLES show all through eight rows, otherwise six until opened (Summary and Revision: twelve, otherwise eight)');
     }
