@@ -142,20 +142,26 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 #copy.reading-copy :is(p,li,dd,blockquote) {font:inherit}
 #copy.reading-copy:not(.drug-index) :is(h2,h3,h4,h5,h6):not(summary *, .sr-only) {
-  padding:0;margin:24px 0 var(--heading-gap);color:var(--title);background:none;border:0;
-  font:700 var(--small-size)/var(--small-line) var(--reading);
+  padding:0;margin:22px 0 6px;color:var(--title);background:none;border:0;
+  font:700 var(--sub-size)/var(--sub-line) var(--reading);
   text-align:start;text-wrap:wrap;
 }
 #copy.reading-copy:not(.drug-index) :is(h2,h3[data-section-heading]):not(summary *, .sr-only) {
-  font-size:var(--section-size);line-height:var(--section-line);
+  font-size:var(--section-size);line-height:var(--section-line);margin-block:32px 10px;
 }
-#copy.reading-copy:not(.drug-index) > :is(h2,h3):first-of-type,
+/* A subtitle that stands right under its section title. */
+#copy.reading-copy:not(.drug-index) > :is(h2,h3[data-section-heading]) + :is(h3:not([data-section-heading]),h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:0}
+#copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:22px 6px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
+#copy.reading-copy p.reading-subtitle:not(.reading-table-subject) :is(strong,b) {font:inherit}
+#copy.reading-copy:not(.drug-index) > h1 + :is(h2,h3):not(summary *, .sr-only),
 #copy.reading-copy:not(.drug-index) .law-lessons > .law-lesson:first-child > h2:first-child {margin-block-start:0}
 /* Keep a section heading with the first list, table or figure it introduces. */
 #copy.reading-copy :is(h2,h3,h4) + .reading-table-frame:not([hidden]) {margin-block-start:0}
-#copy > h1.chapter-canonical-title:not(:has([data-marked])) {
-  position:absolute;inline-size:1px;block-size:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);
+/* The chapter's name stands over its first paragraph. The bar above takes it over when it has scrolled away. */
+body #reader #copy h1.chapter-canonical-title {
+  margin:2px 0 12px;padding:0;color:var(--title);font:700 var(--name-size)/var(--name-line) var(--reading);text-align:start;text-wrap:wrap;
 }
+#chapterHeader.name-on-page #chapterHeaderTitle {opacity:0}
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
 #copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
   margin-block:12px var(--prose-gap);padding-inline-start:22px;list-style-position:outside;
@@ -164,17 +170,17 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy.reading-copy li::marker {color:var(--blue)}
 #copy.reading-copy ol > li::marker {font-weight:700}
 #copy.reading-copy .book-bullets > li > p:not([hidden]) {margin-block:0}
-#copy .book-lead {display:block;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading);margin-block:0 var(--heading-gap)}
+#copy .book-lead {display:block;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading);margin-block:0 6px}
 .reading-paragraph-break {display:block;height:var(--prose-gap)}
 .reading-paragraph-break[data-reading-break=line] {height:0}
 #copy :is(.study-numbers,.study-cram,.memory-aid,.memory-hook,.memory-hook-body) {
   background:none;border:0;padding:0;margin:0;
 }
 #copy .memory-hook {margin-block:24px}
-#copy .memory-hook :is(.memory-aid-label,strong.hook-heading) {display:block;font:700 var(--small-size)/var(--small-line) var(--reading);color:var(--title)}
-#copy .memory-hook .hook-heading {margin-block:var(--heading-gap) 0;padding:0;border:0;background:transparent}
+#copy .memory-hook :is(.memory-aid-label,strong.hook-heading) {display:block;font:700 var(--sub-size)/var(--sub-line) var(--reading);color:var(--title)}
+#copy .memory-hook .hook-heading {margin-block:6px 0;padding:0;border:0;background:transparent}
 #copy .memory-hook .hook-heading strong {display:block;margin-block-start:var(--heading-gap);font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
-#copy .reading-section-footer {margin:0 0 var(--prose-gap);padding:0;border:0}
+#copy .reading-section-footer {margin:2px 0 0;padding:0;border:0}
 #copy a.reading-asked {
   position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:4px;min-height:44px;
   margin-top:2px;padding:5px 9px;color:var(--blue);background:none;
@@ -236,6 +242,9 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   display:flex;align-items:center;gap:7px;margin:0 0 8px;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading);
 }
 #copy.reading-copy p + .study-current-practice:not([hidden]) {margin-top:10px}
+/* What the exam wants, in the colour of the exam button. */
+#copy.reading-copy p.exam-line:not([hidden]) {margin-block:0 var(--prose-gap);padding:9px 13px;border-radius:10px;background:color-mix(in srgb,var(--blue) 14%,transparent)}
+#copy p.exam-line .exam-word {color:var(--blue)}
 #copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
 #copy .study-current-practice .hook-heading .ic {color:var(--amber)}
 :is(#copy,#mcqViewport,#flashcardView) .mistake-trap .trap-label {color:var(--wrong)}
@@ -245,10 +254,10 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-frame:not([hidden]) {
   display:block;min-inline-size:0;max-inline-size:none;width:auto;
   margin:24px 0 var(--heading-gap);padding:0;border:0;overflow:visible;background:transparent;box-shadow:none;
-  & > .reading-table-title {display:flow-root;margin:0 0 10px;text-align:start}
+  & > .reading-table-title {display:flow-root;margin:0 0 8px;text-align:start}
   & > .reading-table-title .reading-table-subject {
-    display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
-    font:700 var(--small-size)/var(--small-line) var(--reading);
+    display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--text);
+    font:700 var(--small-size)/var(--small-line) var(--table-name);
     & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
   & > :is(img,svg):not([hidden]) {display:block;max-width:100%;height:auto;margin:0 auto;border-radius:var(--radius)}
@@ -331,6 +340,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr > :is([colspan]:not([colspan='1']),[data-wide-detail],.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
   & tr > :is(td,th) {border-block-end:0}
   & tr > :has(> .cell-value) {border-block-start:1px solid var(--grid-line)}
+  & tr > :is(td,th) {grid-column:1/-1;border-inline-start:0}
   & [data-field-break] {padding-block-start:8px;margin-block-start:8px;border-block-start:1px solid var(--grid-line)}
   & span[data-field-break] {display:block;margin-block:8px;padding:0;block-size:0}
   & tr > [data-empty-detail] {display:none}
@@ -351,8 +361,13 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   }
   &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
-    display:block;content:attr(data-column);margin-bottom:6px;
-    color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:normal;
+    display:block;content:attr(data-column);grid-column:1;
+    color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:normal;
+  }
+  /* A quiet name at the side, its text beside it. */
+  &:not([data-key-number-grid],[data-omit-head]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
+    display:grid;grid-template-columns:var(--field-width,78px) minmax(0,1fr);column-gap:10px;align-items:baseline;
+    & > * {grid-column:2;min-inline-size:0}
   }
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .reading-row-locator {
@@ -451,7 +466,7 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 #copy .reading-empty-anchor {font-size:0!important;line-height:0!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-lower-name {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards td:has(.table-upper-name)::before {content:none}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .table-lower-name {display:block;color:var(--title);font-weight:700;margin-block-end:6px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .table-lower-name {display:block;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);margin-block-end:3px}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards [data-field-break] {border-block-start:0}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-subhead td {background:var(--table-head);font-weight:700;color:var(--title)}
@@ -480,12 +495,14 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .reading-more-row td {padding-block:0}
 
-body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 9px;border-inline-start:2px solid var(--amber);color:var(--ink);background:var(--amber-bg);font:400 13px/1.45 var(--ui)!important}
+body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 9px;border-radius:var(--radius);color:var(--ink);background:var(--amber-bg);font:400 13px/1.45 var(--ui)!important}
 body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-key-number-grid] tbody tr>[data-column]::before {content:none!important}
 /* "Value" says nothing above the only value of a card (Harrison, Key numbers). */
 :is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child))::before {content:none!important}
+:is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child)),
+#copy[data-chapter-id="155s"] table.visual-grid.visual-cards tbody tr>[data-column="What to expect"] {display:block!important}
 #copy[data-chapter-id="155s"] table.visual-grid.visual-cards tbody tr>[data-column="What to expect"]::before {content:none!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
@@ -507,7 +524,7 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .row-band .table-case-word[data-case=exact]::before {font-size:var(--row-title-size)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .table-field-note-label {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name))::before {content:none}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);margin-block-end:6px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;grid-column:1;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
 
 .bidi-clinical [data-bidi-edge],.bidi-clinical bdi[dir=ltr] {unicode-bidi:normal}
 .bidi-clinical [data-bidi-edge=start]::before,.bidi-clinical [data-bidi-edge=end]::after {content:none}
@@ -564,7 +581,8 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 .reader-section-link .section-exam-count {margin-inline-start:auto;padding-inline:5px;color:var(--accent);font-size:var(--type-label);font-weight:600}
 #copy .study-question-row:has(+.study-question-row){margin-block-end:0}
 #copy .study-question-row + .study-question-row {margin-block-start:0;border-block-start:0}
-#copy .related-article-questions {border-inline-start:2px solid var(--line);padding-inline-start:10px;margin-block-end:var(--prose-gap)}
+#copy.reading-copy p.article-question:not([hidden]) {margin-block-end:4px;font-weight:600}
+#copy .related-article-questions {margin-block-end:var(--prose-gap)}
 #copy .related-article-questions > p {margin-block:0}
 
 #copy .wound-detail:not(:has([data-marked],[data-mark-key])):not(.reading-revealed-target) {display:none}

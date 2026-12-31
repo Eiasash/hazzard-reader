@@ -12,6 +12,16 @@ window.HazzardReading = (() => {
   function sourceLabel(node){
     return clean(node.getAttribute('aria-label')||node.textContent);
   }
+  // "June 2026 Q10 Which drug is cut first?": the date and the link leave the text.
+  function askedLine(row){
+    row.classList.replace('study-question-row','article-question');
+    for(const link of row.querySelectorAll('a[href*="chapter=bank"]')){
+      const words=document.createElement('span');words.dataset.question=new URL(link.href).searchParams.get('q')||'';
+      words.append(...link.childNodes);link.replaceWith(words);
+      const date=words.querySelector(':scope > span');
+      if(date&&/\bQ\d+$/.test(clean(date.textContent)))date.hidden=true;
+    }
+  }
   function questionIds(node){
     const map=new Map();
     for(const a of node.querySelectorAll('a[href*="chapter=bank"]')){
@@ -28,39 +38,36 @@ window.HazzardReading = (() => {
       .catch(()=>HazzardEvidence.references().then(data=>new Map(Object.entries(data.questions).map(([id,e])=>[id,e.sitting.slice(0,4)]))))
       .catch(error=>{pastSittings=null;throw error;});
   }
-  function labelAsked(link,ids,byId,scope){
+  function labelAsked(link,ids,byId){
     const years=[...new Set(ids.map(id=>byId.get(id)?.slice(0,4)).filter(Boolean))].sort().reverse().join(', ');
-    const related=ids.some(id=>scope&&!scope.has(id)||byId.size&&!byId.has(id));
-    // Keep this distinction when a chapter opens a set from another source.
-    const url=new URL(link.href);
-    if(related)url.searchParams.set('askedRelated','1');
-    else url.searchParams.delete('askedRelated');
-    if(url.href!==link.href)link.href=url;
-    link.textContent=ids.length+(related?' related':' exam')+(ids.length===1?' question':' questions');
+    // A question of another chapter is an exam question like the others. Only a set with a question of our own is not.
+    const exam=!byId.size||ids.every(id=>byId.has(id));
+    const one=ids.length===1;
+    link.textContent=link.lang==='he'?(one?'שאלת בחינה אחת':ids.length+' שאלות בחינה'):ids.length+(exam?' exam':'')+(one?' question':' questions');
     link.insertAdjacentHTML('beforeend',HazzardIcon('forward'));
     link.title=years;
-    link.setAttribute('aria-label',[HazzardEvidence.askedDescription(ids.length,related),years].filter(Boolean).join(' \u00b7 '));
+    link.setAttribute('aria-label',[exam&&link.lang!=='he'?HazzardEvidence.askedDescription(ids.length):link.textContent,years].filter(Boolean).join(' \u00b7 '));
   }
   function readingIds(ids){
     const eligible=HazzardMCQ.servable();
     return [...new Set([...ids].map(HazzardMCQ.currentId))].filter(id=>eligible({id}));
   }
-  function asked(map,years,scope){
+  function asked(map,years,he){
     const ids=readingIds(map.keys());
-    const a=makeLink('Exam questions',HazzardMCQ.setURL(ids)+'&asked=1','reading-asked');a.dir='ltr';a.lang='en';
-    if(ids.length)labelAsked(a,ids,new Map(),scope);
+    const a=makeLink('Exam questions',HazzardMCQ.setURL(ids)+'&asked=1','reading-asked');a.dir=he?'rtl':'ltr';a.lang=he?'he':'en';
+    if(ids.length)labelAsked(a,ids,new Map());
     sittings().then(byId=>{
       const session=years?.size?ids.filter(id=>years.has(byId.get(id))):ids;
       if(!session.length){a.remove();return;}
       const url=new URL(a.href);
       url.searchParams.set('session',session.join(','));
       a.href=url;
-      labelAsked(a,session,byId,scope);
+      labelAsked(a,session,byId);
     }).catch(()=>{if(years?.size)a.remove();});
     return a;
   }
   let nextSourcePopup=0;
-  function sourceFooter(sources,exam,he,scope){
+  function sourceFooter(sources,exam,he){
     const footer=meta('div','reading-section-footer');footer.dir=he?'rtl':'ltr';
     if(sources.size){
       const line=disclosure('Sources','reading-sources');line.firstElementChild.insertAdjacentHTML('afterbegin',HazzardIcon('link'));line.dataset.readerMetadata='reading-layout';line.dir=he?'rtl':'ltr';
@@ -121,7 +128,7 @@ window.HazzardReading = (() => {
         footer.append(line);
       }
     }
-    if(exam.size)footer.prepend(asked(exam,undefined,scope));
+    if(exam.size)footer.prepend(asked(exam,undefined,he));
     return footer;
   }
   const sourcesSelect='.inline-cite-group,.study-source-cite,cite.study-locator,.study-source-link,a.cite-line,a.pg-cite,a[href^="http"]';
@@ -244,7 +251,7 @@ window.HazzardReading = (() => {
         if(!refsLinks.length&&/[\p{L}\p{N}]/u.test(refs)&&!/^(?:20\d{2}|not asked|asked\b|none|no)/i.test(refs))addSource(sources,refs);
         cell.classList.add('reading-source-former');
         if(linked.size||combined&&!legal&&years.size&&exams.size){
-          const mark=asked(linked.size?linked:exams,linked.size?null:years,scope);
+          const mark=asked(linked.size?linked:exams,linked.size?null:years);
           mark.classList.add('reading-row-asked');
           value.append(' ',mark);
         }else if(years.size){
@@ -266,6 +273,9 @@ window.HazzardReading = (() => {
     const lesson=container.matches('.law-lesson');
     const article=lesson&&container.closest('[data-chapter-id=articles]');
     const insideHook=container.matches('.memory-hook-body');
+    const articles=!!container.closest('[data-chapter-id=articles]');
+    // Israeli law and Required articles print their questions as links in the text.
+    const listed=articles||!!container.closest('[data-chapter-id=laws]');
     for(const node of nodes){
       for(const block of [node,...node.querySelectorAll('li,p')]){
         if(!proseOnly(block)||block.closest('.law-sources,.clinical-sources,.reading-sources'))continue;
@@ -288,10 +298,13 @@ window.HazzardReading = (() => {
           }
           const parts=block.querySelectorAll('a.exam-chip');
           const badgeOnly=parts.length&&clean([...parts].map(a=>a.textContent).join(' '))===text;
-          if(tested.test(text)||badgeOnly||block.matches('.memory-aid-source')){
+          const row=listed&&block.matches('.study-question-row');
+          if(tested.test(text)||badgeOnly||row||block.matches('.memory-aid-source')){
             const ids=questionIds(block);
             if(ids.size){
               for(const entry of ids)exams.set(...entry);
+              // The button of the section opens the question. In Required articles the text below answers it, so its words stay.
+              if(row&&articles){askedLine(block);continue;}
               if(block.matches('.memory-aid-source'))collectSourceLine(block,sources);
               block.classList.add('reading-tested-former');continue;
             }
@@ -330,7 +343,7 @@ window.HazzardReading = (() => {
     }
     const last=nodes.at(-1);
     if(!last||!(sources.size||exams.size||folds.length))return;
-    const footer=sourceFooter(sources,exams,rtl(last),HazzardEvidence.chapterExams(container));
+    const footer=sourceFooter(sources,exams,rtl(last));
     const generated=footer.querySelector('.reading-sources'),first=folds.shift();
     last.after(footer);
     if(first){
@@ -428,7 +441,7 @@ window.HazzardReading = (() => {
   }
   function legalSources(copy,register){
     for(const p of copy.querySelectorAll('p,li')){
-      if(p.closest('[data-reader-metadata],.law-sources,.study-question-row')||p.querySelector('li,p,table,details'))continue;
+      if(p.closest('[data-reader-metadata],.law-sources,.study-question-row,.article-question')||p.querySelector('li,p,table,details'))continue;
        const text=p.textContent;if(!/(?:סעיף|סעיפי|עמ[׳'״]|נוהל|חוזר|§)/u.test(text)||!proseOnly(p))continue;
       const stack=[],matches=[];
       for(let i=0;i<text.length;i++){
@@ -731,7 +744,7 @@ window.HazzardReading = (() => {
     let entries=new Map(),last=null,section=0;
     function finishExams(){
       if(last&&entries.size){
-        const footer=sourceFooter(new Map(),entries,false,HazzardEvidence.chapterExams(copy));
+        const footer=sourceFooter(new Map(),entries,false);
         footer.id='book-asked-'+(++section);
         last.after(footer);
       }
@@ -938,13 +951,6 @@ window.HazzardReading = (() => {
       else footers.push(node);
     }
     sittings().then(byId=>{
-      // Memory hooks render before the chapter map arrives. Resolve their links
-      // against the same scope once they are in the finished reading column.
-      const scope=HazzardEvidence.chapterExams(copy);
-      if(scope)for(const link of copy.querySelectorAll('.memory-hook a.reading-asked')){
-        const ids=new URL(link.href).searchParams.get('session')?.split(',');
-        if(ids?.length)labelAsked(link,ids,byId,scope);
-      }
       // The chapter and section may list the same questions in a different order.
       const session=link=>(new URL(link.href).searchParams.get('session')||'').split(',').sort().join(',');
       let seen=new Set(),previous,last;
@@ -1703,13 +1709,12 @@ window.HazzardReading = (() => {
     for(const old of copy.querySelectorAll('.book-section-notes'))old.remove();
     readingBoxes(copy);
     const years=await sittings();
-    const chapter=HazzardEvidence.chapterExams(copy);
     function group(links,host,small=false){
       const ids=readingIds(links.flatMap(link=>(new URL(link.href).searchParams.get('session')||'').split(',').filter(Boolean)));
       if(!ids.length)return;
       const link=links[0],url=new URL(link.href);
       url.searchParams.set('session',ids.join(','));link.href=url;
-      labelAsked(link,ids,years,chapter);
+      labelAsked(link,ids,years);
       link.classList.toggle('hook-exams',small);
 
       for(const extra of links.slice(1))extra.remove();
@@ -1727,6 +1732,7 @@ window.HazzardReading = (() => {
       const footer=pending.at(-1).closest('.reading-section-footer')||meta('div','reading-section-footer');
       group(pending,footer);
       footer.hidden=false;
+      if(last.hasAttribute('data-reading-full-only'))footer.dataset.readingFullOnly='1';
       last.after(footer);
       pending=[];
     }
@@ -1739,7 +1745,7 @@ window.HazzardReading = (() => {
       last=node;
     }
     flush();
-    const pastIds=[...chapter?.keys()||[]];
+    const pastIds=[...HazzardEvidence.chapterExams(copy)?.keys()||[]];
     // A chapter with no past question shows the button only if it has questions of its own.
     if(pastIds.length)placePractice(copy,ch,pastIds,pastIds);
     else chapterPractice(ch).then(ids=>placePractice(copy,ch,[],ids)).catch(()=>{});

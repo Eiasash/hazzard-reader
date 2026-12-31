@@ -29,7 +29,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let track=dependencies.activeTrack;
      const params=new URL(location.href).searchParams;
      const attemptParams=new URLSearchParams(params);
-     for(const name of ['q','practiceResume','askedTitle','askedRelated','findText','quick4'])attemptParams.delete(name);
+     for(const name of ['q','practiceResume','askedTitle','findText','quick4'])attemptParams.delete(name);
      attemptParams.sort();
      // A Notebook note or highlight identifies the landing, not another attempt. Keep old routes readable.
      const notebookLink=bankMode&&!todayMode&&(params.has('errorNote')||params.has('answerHighlight'));
@@ -792,8 +792,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(savedOnly)return 'Saved questions';
        if(weakTopic)return params.get('weakTopics')||'Weak spots practice';
        if(askedSet){
-         const label=params.get('askedRelated')==='1'?'Related questions':'Asked in exams';
-         return askedTitle?label+' · '+askedTitle:label;
+         return 'Asked in exams'+(askedTitle?' · '+askedTitle:'');
        }
       if(practiceSetRun&&params.get('setTitle'))return params.get('setTitle').slice(0,120);
       if(retrySession&&params.get('from')==='tutor')return 'Untimed test';

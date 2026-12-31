@@ -606,7 +606,7 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   // A short introduction may separate a section title from the first
   // table. Keep both original nodes in order, once, with their jump IDs.
   const intro=item.matches('table')&&!source&&
-    previous?.matches('p:not([hidden],.section-sources,.study-question-row)')&&
+    previous?.matches('p:not([hidden],.section-sources,.study-question-row,.article-question)')&&
     !previous.querySelector('img,svg,button,.exam-chip')&&previous.previousElementSibling?.matches(heading)&&
     sameTitle(previous.previousElementSibling)?previous:null;
   const shared=intro?.previousElementSibling||previous;
@@ -1341,6 +1341,9 @@ function layoutGrid(table){
   if(number==='20-3')table.dataset.sharedOverview='';
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
+  // In the card form the column names stand small at the side, in a column as wide as their longest word.
+  const field=Math.max(0,...fields.flatMap(text=>text.split(/\s+/)).map(boldWidth));
+  if(field>5.8)table.style.setProperty('--field-width','calc('+Math.min(field,8.6).toFixed(2)+' * var(--field-size) + 2px)');
   if(columns===2){
     const lengths=rows.filter(row=>row.cells.length===2).map(row=>[...row.cells].map(cell=>tableText(cell).length));
     const [names,details]=lengths.reduce(([a,b],[name,detail])=>[a+name,b+detail],[0,0]);
@@ -1927,7 +1930,7 @@ function mountReadingTable(parts,order){
   const grid=projection||(!scan&&table);
   if(projection)wrap.prepend(projection);
   if(grid){
-    bar.append(visualAction('Full screen','open-table',()=>showTable(grid)),tableBookmarkButton(record,he,null));
+    bar.append(visualAction('Full screen','open-table',()=>showTable(grid)));
   }else{
     const unavailable=document.createElement('p');
     unavailable.textContent=he?'הטבלה אינה זמינה':'This table is unavailable';
@@ -2088,7 +2091,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
    if(table.caption){table.caption.dataset.tableHeadingCopy='';table.caption.hidden=true;}
    const bar=document.createElement('div');
    bar.className='table-actions';bar.dataset.readerMetadata='table';
-   bar.append(visualAction('Full screen','open-table',()=>showTable(table)),tableBookmarkButton(record,he));
+   bar.append(visualAction('Full screen','open-table',()=>showTable(table)));
    readingTableFrame(table,frame,bar,displayCaption,above?.matches('.review-printed-table-title')?above:null,he);
    installGrid(frame,table);
 }

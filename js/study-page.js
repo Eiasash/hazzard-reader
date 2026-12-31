@@ -1093,7 +1093,7 @@ window.HazzardStudyPage = (() => {
       const mode=copy.dataset.summaryMode,hiddenHere=mode==='quick'?'[data-reading-full-only]':mode==='full'?'[data-reading-quick-only]':null;
       // Shown: on screen, or inside a fold that reveal opens.
       const here=el=>el&&!(hiddenHere&&el.closest(hiddenHere));
-      const shown=el=>!el.closest('[hidden],.reading-source-former,.reading-tested-former,.reading-page-choice,.study-question-row,.study-test,.chapter-exam-membership')&&
+      const shown=el=>!el.closest('[hidden],.reading-source-former,.reading-tested-former,.reading-page-choice,.study-question-row,.article-question,.study-test,.chapter-exam-membership')&&
         (el.getBoundingClientRect().height>0||el.closest('details:not([open])'));
       return found.find(el=>here(el)&&shown(el))||null;
     }
