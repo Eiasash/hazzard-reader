@@ -112,9 +112,7 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more at 
 
 **Two old helpers that can harm**
 
-- **Metoclopramide:** tardive dyskinesia, confusion and drowsiness, more in old age. **Not** in Parkinson disease, beside levodopa, in epilepsy or with gastrointestinal bleeding.<br>**Its dose:** at most 10 mg three times a day, and never above 0.5 mg/kg in a day.
-
-  Half of it when the creatinine clearance is 15 to 60 mL/min, a quarter at 15 or below. Usually for no longer than 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
+- **Metoclopramide:** tardive dyskinesia, confusion and drowsiness, more in old age. **Not** in Parkinson disease, beside levodopa, in epilepsy or with gastrointestinal bleeding.<br>**Its dose:** at most 10 mg three times a day, and never above 0.5 mg/kg in a day.<br><br>Half of it when the creatinine clearance is 15 to 60 mL/min, a quarter at 15 or below. Usually for no longer than 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
 - **Antacids:** salt, constipation, high calcium. They block the uptake of quinolones, tetracycline and azithromycin. Careful in kidney or liver disease.
 
 **Surgery** is for reflux that drugs do not control, a stricture that cannot be opened by endoscopy, or a large hernia with aspiration, severe dysphagia or atypical symptoms. It belongs in a center that does it often.

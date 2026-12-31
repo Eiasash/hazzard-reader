@@ -38,9 +38,7 @@ Because micronutrient needs drop less than energy needs, meals must be nutrient 
 
 - **Adult allowance:** 0.8 g/kg/day. For older adults, some experts want 1.0 to 1.25 g/kg/day. ESPEN advises at least 1.0 g/kg/day<span class="study-source-link"> (2022)</span>.
 - **Muscle health:** the sarcopenia chapter gives 1.0 to 1.2 g/kg/day for healthy older adults and up to 1.5 g/kg/day in disease.
-- **In hospital: acute illness, major surgery or trauma:** at least 1.5 g/kg. The book’s table gives estimates: 1.0 g/kg for minimal stress, 1.2 to 1.4 for injury or illness, 1.4 to 1.8 for severe stress or sepsis.
-
-  For the acutely ill inpatient, **at least 1.5 g/kg stands**. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less<span class="study-source-link"> (Harrison 22e, p. 2717, 2025)</span>.
+- **In hospital: acute illness, major surgery or trauma:** at least 1.5 g/kg. The book’s table gives estimates: 1.0 g/kg for minimal stress, 1.2 to 1.4 for injury or illness, 1.4 to 1.8 for severe stress or sepsis.<br><br>For the acutely ill inpatient, **at least 1.5 g/kg stands**. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less<span class="study-source-link"> (Harrison 22e, p. 2717, 2025)</span>.
 - **Pressure injury healing:** the exam chapter gives 1.3 to 1.5 g/kg/day. <a href="?chapter=46s&amp;focus=full">The energy that goes with it</a>.
 - **Chronic kidney disease:** KDIGO suggests 0.8 g/kg/day in stages G3 to G5. In older adults who are frail or sarcopenic, consider more. <a href="?chapter=83s&amp;focus=full#renal-protein">When to individualize protein intake in CKD</a>.
 
