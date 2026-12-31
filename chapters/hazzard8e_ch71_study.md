@@ -180,7 +180,7 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 
 | Israeli statute | Key thresholds | Clinical decision rules |
 | --- | --- | --- |
-| Patient's Rights Law (1996). | Temporary medical decision-maker valid **6 months** for urgent care (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
+| Patient's Rights Law (1996) | Temporary medical decision-maker valid **6 months** for urgent care (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
 | Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** (§32יז(ב)) | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
 | Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a));<br>final stage **≤2 weeks** (§8(b));<br>capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment;<br>allows withholding or non-renewal of cyclic treatment (§§19–21).<br>Without capacity: food may be withheld only in the final stage;<br>fluids only if they cause suffering or harm (§§16–17). |
 

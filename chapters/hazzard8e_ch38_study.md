@@ -226,9 +226,9 @@ All α1-blockers, especially tamsulosin, can cause **intraoperative floppy iris 
 
 > Current practice (not the book): Exam: before planned cataract surgery, warn a man starting an α-blocker about floppy iris and send him to discuss it with the ophthalmologist; now: do not start the α-blocker before the surgery. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
 
-**סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם.
+**Dizziness when terazosin is started.** The Israeli leaflet warns that the blood pressure can fall after the first dose, after a dose increase, and when the drug is taken again after a break of more than a couple of days. The patient gets up slowly, and the blood pressure is followed.
 
-לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
+After such a break he starts again with 1 mg in the evening and goes up step by step, as the doctor directs. Before cataract surgery he tells the eye doctor also about terazosin in the past. [Terazosin Aristo 2 mg leaflet (Hebrew), section 2, pp. 1–2, and section 3, pp. 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
 
 ### 5α-Reductase inhibitors for enlarged prostates
 

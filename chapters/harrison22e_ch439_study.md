@@ -99,7 +99,7 @@ Focal neurologic deficits typically worsen over **30–90 min** with declining a
 
 <details class="study-self-check" data-check-key="h439:recall-2"><summary>How do you reverse warfarin, dabigatran, factor Xa inhibitors, and antiplatelet-associated ICH?</summary>
 
-<strong>Warfarin: PCC + IV vitamin K</strong> (preferred over FFP); <strong>dabigatran: idarucizumab</strong>; <strong>apixaban/rivaroxaban: andexanet alfa</strong> (or PCC if unavailable; US sales ended while EU Ondexxya authorization continues); <strong>thrombocytopenia &lt;50,000/µL: platelets</strong>—but <strong>do not transfuse platelets</strong> for antiplatelet use with a normal platelet count (no benefit, possible harm). <span class="study-source-link">(Harrison 22e, pp. 3455–3456)</span>
+<strong>Warfarin: PCC + IV vitamin K</strong> (preferred over FFP); <strong>dabigatran: idarucizumab</strong>; <strong>apixaban/rivaroxaban: four-factor PCC</strong> (Harrison: andexanet alfa, or PCC if unavailable; US sales ended while EU Ondexxya authorization continues); <strong>thrombocytopenia &lt;50,000/µL: platelets</strong>—but <strong>do not transfuse platelets</strong> for antiplatelet use with a normal platelet count (no benefit, possible harm). <span class="study-source-link">(Harrison 22e, pp. 3455–3456)</span>
 
 </details>
 
