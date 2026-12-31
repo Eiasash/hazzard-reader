@@ -4,6 +4,8 @@
 
 > P005-2026 excludes Chapter 34 and separately assigns the New England Journal of Medicine (NEJM) review on age-related hearing loss.
 
+The sections marked "(required article)" come from the NEJM review. All the others summarize Chapter 34 of Hazzard (not in the 2026 syllabus); the book and the full chapter are the reference.
+
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## How common, risk factors, speech perception (required article)
@@ -32,10 +34,6 @@ The Lancet Commission on Dementia <span class="study-source-link">(2020)</span> 
 Patients with mild loss often blame others for mumbling. As hearing worsens, speech clarity drops even in quiet settings. Noisy conversations become exhausting because decoding a degraded signal requires intense cognitive effort.
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
-
-## From the Hazzard chapter (not in the 2026 syllabus)
-
-The sections marked "(required article)" come from the NEJM review. All the others summarize Chapter 34 of Hazzard; the book and the full chapter are the reference.
 
 ## How the healthy ear hears
 

@@ -265,7 +265,7 @@ CAPABLE improves ADLs and quality of life while reducing hospitalizations and fa
 
 ### UCLA Dementia Care Program
 
-Both programs, this one and Gerofit, are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>).
+This program and Gerofit are both community-based models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>).
 
 **University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care (ADC) Program** pairs a dementia-specialist-supervised NP with primary and specialty clinicians. It serves patients with Alzheimer disease and related dementias (ADRD). Core elements span needs assessments, care plans, caregiver training, and support groups.
 

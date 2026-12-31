@@ -270,7 +270,7 @@ Nations also adopt standardized assessment tools and legislative reforms. These 
 | Costa Rica | Integrated-care laws | Legal mandates |
 | Mexico | National Institute of Geriatrics | Nationwide Departments of Geriatrics |
 | Serbia | National older-adult health program | Coordinated national aging strategies |
-| Luxembourg | National plan | Coordinated national aging strategies |
+| Luxembourg | National plan, still being developed | Coordinated national aging strategies |
 
 Across reforms, passing laws, funding programs, assigning teams, and achieving patient access remain distinct milestones. Overall, geriatrics remains a **small field almost everywhere**. It is more developed in high-income than developing nations. Still, training programs and clinical oversight continue expanding worldwide.
 

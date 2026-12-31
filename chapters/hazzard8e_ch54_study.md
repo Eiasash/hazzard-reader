@@ -77,7 +77,7 @@ Many older adults cannot reach 150 minutes/week of activity. When this target is
 - Judge effort relative to personal fitness level.
 - Account for how chronic conditions alter safe physical activity.
 
-In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They also improve adherence after stroke, in heart failure (HF), or in chronic lung disease.
+In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They may be needed after stroke, in heart failure (HF), or in chronic lung disease, where harder exercise is not tolerated.
 
 Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism (giving up the exercise program):
 

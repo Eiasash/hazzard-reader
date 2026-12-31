@@ -175,7 +175,7 @@ Many homebound older adults with serious illness have intensive symptom and ACP 
 The ideal model mirrors hospice using a **six-discipline interdisciplinary team (IDT)**: physician, nurse, social worker, chaplain, aide, and pharmacist. Integrating it with longitudinal home-based primary or geriatric care especially helps families facing long, unpredictable trajectories with frequent exacerbations, as in frailty and dementia. Core home-based services span seven domains:
 
 - Symptom control
-- Medication simplification
+- Medication management
 - Goals-of-care support
 - Hospice transition
 - Caregiver respite

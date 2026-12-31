@@ -136,7 +136,7 @@ Under Israeli law, informed consent requires disclosing five items before treatm
 - Treatment nature and expected benefit
 - Risks and pain
 - Alternatives, including no treatment
-- Whether care is experimental
+- Whether the treatment is new (innovative)
 
 Six First-Schedule procedures require **written consent** under Israeli law. If the patient cannot sign, two witnesses plus chart documentation are required:
 
@@ -248,7 +248,7 @@ Any guardianship order must minimize scope and duration. Courts must respect adv
 | Israeli mechanism | Eligibility & execution | Scope, activation & limits |
 | :--- | :--- | :--- |
 | Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and a pre-filing Administrator General info session, held within 45 days of the request | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
-| Enduring POA (full vs medical-only): who signs and who may be a proxy | Principal ≥18 with capacity;<br>full POA signed before trained lawyer without proxy present;<br>medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives) |
+| Enduring POA (full vs medical-only): who signs and who may be a proxy | Principal ≥18 with capacity, who gets the explanation without the proxy in the room;<br>full POA signed before a trained lawyer;<br>medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives) |
 | Enduring POA: when it is valid | deposit with Administrator General is a precondition for entry into force (§32יז(א));<br>an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)) | routine approval ~3 business days;<br>inactive reminder every 3 years;<br>barred under Dying Patient Act: it does not give the proxy power there, that needs its own document;<br>2024 Amendment 21 sets 60-day review for restricted property/fees;<br>2026 Amendment 24 affirms payment-account authority |
 | Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection);<br>specialist documents urgency and incapacity → social worker verifies the papers and the consent → hospital director (or health plan district physician) signs;<br>valid 6 months with re-verification before care and discharge;<br>24-hour stay on court notice (if someone gives notice of going to court, the approval is suspended for 24 hours);<br>expires immediately on guardianship filing or POA activation |
 

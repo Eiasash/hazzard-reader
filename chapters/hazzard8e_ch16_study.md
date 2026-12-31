@@ -10,7 +10,7 @@ Moving from goals of care and resident trajectories to interdisciplinary assessm
 
 ## Goals of nursing home care and resident subgroups
 
-Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>), grouped here in six rows:
+Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Beside the traditional goals of medical care stand **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>), grouped here in six rows:
 
 **Core clinical goal domains in nursing home care**
 
