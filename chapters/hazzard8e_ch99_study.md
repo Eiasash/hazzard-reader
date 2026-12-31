@@ -8,7 +8,7 @@ Many adults older than 75 with diabetes remain healthy enough for preventive car
 
 ## Diabetes in older adults: how common, how dangerous
 
-**How common diabetes is:** about 27% of Americans from age 65 have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
+**How common diabetes is:** in Israel it is 1 in 3 people from age 65 (33.6%)<span class="study-source-link"> (national registry, 2024)</span>. Of Americans from age 65 about 27% have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
 
 **What diabetes adds in older patients**
 

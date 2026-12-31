@@ -232,7 +232,7 @@ Many patients are asymptomatic with isolated alkaline phosphatase elevation. Oth
 
 Because antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, liver biopsy is rarely needed in typical cholestatic cases. Treatment pairs pruritus control, fat-soluble vitamin repletion, and **ursodeoxycholic acid (UDCA)** to arrest progression. Liver transplantation remains the ultimate option.
 
-> Current practice (not the book): Exam: a small minority may benefit from adding obeticholic acid, which worsens pruritus and is contraindicated in decompensated liver failure. Now: its approval for primary biliary cholangitis was withdrawn (FDA, November 2025).<br><br>When UDCA is not enough, elafibranor or seladelpar, but not in cirrhosis with portal hypertension or decompensation. <span class="study-source-link">— FDA, 2025; Harrison 22e, p. 2711, 2025</span>
+> Current practice (not the book): Exam: a small minority may benefit from adding obeticholic acid, which worsens pruritus and is contraindicated in decompensated liver failure. Now: its approval for primary biliary cholangitis was withdrawn by the FDA (November 2025) and in Europe (EMA, 2024).<br><br>When UDCA is not enough, elafibranor or seladelpar, but not in cirrhosis with portal hypertension or decompensation. <span class="study-source-link">— FDA, 2025; EMA, 2024; Harrison 22e, p. 2711, 2025</span>
 
 ### Autoimmune hepatitis
 
@@ -586,7 +586,7 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 
 <details class="study-self-check" data-check-key="86s:3"><summary>Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?</summary>
 
-<strong>AMA-M2 antibody. Give UDCA, treat pruritus, and replace fat-soluble vitamins to prevent osteoporosis</strong> (obeticholic acid may be added in a small minority, though it exacerbates pruritus and is contraindicated in decompensated liver failure). [<a href="?chapter=86#p1342">p. 1342</a>]
+<strong>AMA-M2 antibody. Give UDCA, treat pruritus, and replace fat-soluble vitamins to prevent osteoporosis</strong> (the book adds obeticholic acid in a small minority, though it exacerbates pruritus and is contraindicated in decompensated liver failure; now the FDA and Europe have withdrawn its approval). [<a href="?chapter=86#p1342">p. 1342</a>]
 
 </details>
 

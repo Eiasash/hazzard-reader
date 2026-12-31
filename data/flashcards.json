@@ -16205,7 +16205,7 @@
     "id": "ch77-study-recall-13",
     "chapter": "77",
     "front": "Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?",
-    "back": "Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding. US commercial sales of Andexxa ended December 22, 2025 for thromboembolic risk (Ondexxya remains EU-authorized). Use andexanet alfa where available or four-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. 1202, 1205]",
+    "back": "Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding. US commercial sales of Andexxa ended December 22, 2025 for thromboembolic risk (Ondexxya remains EU-authorized). For a severe bleed on a factor Xa inhibitor use four-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC, no longer the book's andexanet alfa. [pp. 1202, 1205]",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-13"
@@ -24587,7 +24587,7 @@
     "id": "ch86-study-3",
     "chapter": "86",
     "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?",
-    "back": "AMA-M2 antibody. Give UDCA, treat pruritus, and replace fat-soluble vitamins to prevent osteoporosis (obeticholic acid may be added in a small minority, though it exacerbates pruritus and is contraindicated in decompensated liver failure). [p. 1342]",
+    "back": "AMA-M2 antibody. Give UDCA, treat pruritus, and replace fat-soluble vitamins to prevent osteoporosis (the book adds obeticholic acid in a small minority, though it exacerbates pruritus and is contraindicated in decompensated liver failure; now the FDA and Europe have withdrawn its approval). [p. 1342]",
     "questionIds": [],
     "recallKeys": [
       "86s:3"

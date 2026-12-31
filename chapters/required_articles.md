@@ -513,8 +513,6 @@ Before treating, ask the proxy what the patient would want. Over 90% choose comf
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-14495b2b993ed80a455dcf47"><span>2020 Q16</span> How much function must have been lost?</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7f8661f001992e760b345025"><span>September 2024 Q57</span> Where does albumin count?</a></p>
-
 Hospice criteria (survival under 6 months) need **both**:
 
 - **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a).
@@ -522,13 +520,15 @@ Hospice criteria (survival under 6 months) need **both**:
   The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
 - **A complication in the past year:** aspiration pneumonia, upper urinary infection, septicemia, recurrent fever after antibiotics, multiple stage 3–4 pressure ulcers, or intake too low to sustain life.
 
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7f8661f001992e760b345025"><span>September 2024 Q57</span> Where does albumin count?</a></p>
+
 **In tube-fed patients**, that means albumin below 2.5 g/dL or weight loss over 10% in 6 months.
 
 **Exam:** weight loss over 10% and an albumin of 2.2 g/dL were credited although no feeding tube was mentioned.
 
 <div data-article-note></div>
 
-These criteria do not reliably predict survival over the next six months; offer palliative care when comfort is wanted.
+Offer palliative care when comfort is wanted, not by the six-month estimate.
 
 ### Eating problems and infections: the commonest complications
 
@@ -542,7 +542,7 @@ Feed by hand for comfort and contact with caregivers. Tube feeding is not recomm
 
 ### Antibiotics for pneumonia
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc59f4904977cff5ceae519"><span>December 2021 Q68</span> Antibiotics for pneumonia?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc59f4904977cff5ceae519"><span>December 2021 Q68</span> Longer life, or more comfort?</a></p>
 
 Antibiotic use was associated with longer survival but more discomfort. Survival averaged **273 days** longer, by any route. No randomized trials.
 
@@ -1375,22 +1375,22 @@ On day 2, ask the patient to straighten his fingers and lift his arm sideways (f
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Halting speech, good comprehension</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> And he repeats poorly?</a></p>
-
 - Halting speech, good comprehension: **Broca** if he cannot repeat, **transcortical motor** if he can.
 - Halting, poor comprehension, cannot repeat: **global**.
 - Fluent, good comprehension: **conduction** if he cannot repeat, **anomic** if he can but cannot find words.
 - Fluent, poor comprehension, cannot repeat: **Wernicke**. Invented words suggest it, but comprehension decides.
 
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> And he repeats poorly?</a></p>
+
 **Exam:** a man who understood, could not express himself, invented words and repeated poorly had Broca aphasia.
 
 ### Middle cerebral artery stroke
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> Left middle cerebral artery stroke</a></p>
-
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2bf17228f99344b4887b156b"><span>June 2025 Q72</span> Right middle cerebral artery stroke</a></p>
 
 **Exam:** in some patients neglect, after a right middle cerebral artery stroke.
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> Left middle cerebral artery stroke</a></p>
 
 **Either side:** weakness (mostly face and arm), sensory loss and loss of half the visual field, all opposite the lesion. Double vision suggests brainstem.
 
