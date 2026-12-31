@@ -441,7 +441,7 @@ A pharmacist reviews his drugs and inhalers, the need for oxygen or ventilation 
 | When he is low | The limit | What to know |
 |---|---|---|
 | At rest | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | At least **16 hours a day** |
-| With a complication: at rest, on effort or asleep | PaO₂ at most 59 mm Hg or SpO₂ at most 89% with heart failure, pulmonary hypertension or hematocrit above 55% | At least **16 hours a day**<br>Cor pulmonale counts too. |
+| At rest, with a complication | PaO₂ at most 59 mm Hg or SpO₂ at most 89% with heart failure, pulmonary hypertension or hematocrit above 55% | At least **16 hours a day**<br>Cor pulmonale counts too. |
 | On exertion | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | Not for 16 hours a day, only for the effort<br>Only if oxygen improves his saturation and his breathlessness or exercise capacity |
 | Asleep | PaO₂ at most 55 mm Hg or SpO₂ at most 88% for more than 5 minutes<br>Or a fall of more than 10 mm Hg or 5% with symptoms | Only for the night<br>Symptoms: disrupted sleep, morning headache, impaired cognition |
 
