@@ -164,7 +164,9 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 Both can lower the blood pressure on standing.
 
-**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal. If the agonist was only left out, give it back; after a longer gap build the dose up again<span class="study-source-link"> (pramipexole label, 2026)</span>. If it was stopped for gambling, shopping or another harm, give the lowest dose that helps: these can return even at a low dose, so watch him closely.
+**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal.
+
+If the agonist was only left out, give it back; after a longer gap build the dose up again<span class="study-source-link"> (pramipexole label, 2026)</span>. If it was stopped for gambling, shopping or another harm, give the lowest dose that helps: these can return even at a low dose, so watch him closely.
 
 The rotigotine **patch** suits a patient who cannot swallow well or is stiff at night. Ergot agonists such as cabergoline and bromocriptine are not recommended, because they can cause fibrosis of the heart valves, lungs and retroperitoneum.
 
