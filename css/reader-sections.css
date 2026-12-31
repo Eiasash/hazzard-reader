@@ -69,6 +69,7 @@
   #readerSectionOutline .section-nested button { font-weight: 400; }
   #readerSectionOutline .section-number { flex: none; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
   #readerSectionOutline .reader-section-link { flex-wrap:wrap; column-gap:8px; row-gap:2px; }
+  #readerSectionOutline .reader-section-link:has(> .section-number) { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:baseline; & > :nth-child(n+3) { grid-column:2; justify-self:start; margin-inline-start:0; } }
   #readerSectionOutline .reader-section-link bdi { min-inline-size:0; overflow-wrap:normal; word-break:normal; }
   /* Only the section being read is filled; hover underlines, so two items never look current. */
   #readerSectionOutline button:hover:not(.is-active) { background: none; text-decoration: underline; text-underline-offset: .16em; }

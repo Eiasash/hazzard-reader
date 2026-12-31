@@ -1500,15 +1500,6 @@ function fitCardFields(table){
   const line=parseFloat(getComputedStyle(table).lineHeight);
   for(const value of fields)if(value.offsetWidth)separateCardField(value,line);
 }
-function placeLongTableNotes(table,box,line){
-  const notes=[...table.querySelectorAll('tfoot .printed-notes:not([hidden])')];
-  if(!notes.some(note=>note.offsetHeight-17>25*line))return;
-  if(box.querySelector('[data-table-notes]'))return;
-  const label=box.dir==='rtl'?'הערות לטבלה':'Table notes';
-  const button=visualAction(label,'visual-help',()=>HazzardStudyPage.showReadingNote(button,notes));button.dataset.tableNotes='';
-  readingMediaFooter(box).append(button);
-  for(const note of notes){note.hidden=true;note._noteButton=button;}
-}
 // The form of a table (Eias, 31.12.2026). Key numbers are cards. Any other table stays a table while each of its cells
 // fits into six lines of the phone; with a longer cell, or one too wide, it becomes cards. A table of short cells may
 // first draw its columns closer together.
@@ -1527,13 +1518,12 @@ function shortCells(table){
   return Number(table.dataset.columns)>2&&!table.hasAttribute('data-grouped-head')&&[...table.tBodies].every(body=>[...body.rows].every(row=>
     [...row.cells].every(cell=>cell.colSpan>1||tableText(cell).length<=34)));
 }
-function wearForm(table,box,cards){
+function wearForm(table,cards){
   if(table.classList.contains('visual-cards')===cards)return;
   table.classList.toggle('visual-cards',cards);
   if(!cards)return;
   for(const row of table.rows)if(!row.closest('thead')&&row.dataset.rowName)row.classList.add('reading-row-continuation');
   fitCardFields(table);
-  placeLongTableNotes(table,box,parseFloat(getComputedStyle(table).lineHeight));
 }
 function fitReadingGrid(table){
   if(!table||table.hasAttribute('data-blank-grid'))return;
@@ -1555,7 +1545,7 @@ function fitReadingGrid(table){
   // Two tables of one section with the same column names take the same form.
   const together=(table._peers||[table]).filter(peer=>peer===table||peer.offsetWidth);
   const form=together.some(peer=>peer._ownCards);
-  for(const peer of together)wearForm(peer,peer.closest('.reading-table-frame'),form);
+  for(const peer of together)wearForm(peer,form);
 }
 function pairTables(copy){
   const sections=new Map();let section=null;
@@ -2046,7 +2036,7 @@ function isTableHeading(text){
 function keyNumberTable(table){
   const box=document.createElement('div');box.className='reading-table-frame';
   table.before(box);box.append(table);
-  layoutGrid(table);wearForm(table,box,true);
+  layoutGrid(table);wearForm(table,true);
 }
 function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,groups){
   if(tableRecords.has(table))return;
@@ -2315,7 +2305,6 @@ function showTable(table,markId,switching=false){
    for(const cell of enlarged.querySelectorAll('tbody :is(td,th)'))if(!tableText(cell)&&!cell.querySelector('img,svg,button,a'))cell.dataset.emptyDetail='';
    for(const control of enlarged.querySelectorAll('.reading-more-row'))control.remove();
    for(const row of enlarged.querySelectorAll('[data-extra-row]'))delete row.dataset.extraRow;
-   for(const note of enlarged.querySelectorAll('tfoot .printed-notes[hidden]'))note.hidden=false;
    // Notes printed under three columns must not hold two empty ones open beside a list.
    const columns=Number(enlarged.dataset.columns)||0;
    for(const cell of columns?enlarged.querySelectorAll('[colspan]'):[])if(cell.colSpan>columns)cell.colSpan=columns;
