@@ -294,9 +294,13 @@ Long-term warfarin may continue, above all with time in range over **70%** and n
 - **Dabigatran** bleeds more than apixaban: give it with caution.
 - **Rivaroxaban** does too: avoid it long term, unless, for example, he needs once-daily dosing.
 
-**Aspirin** for primary prevention: do not start it; consider stopping. Keep it after a vascular event. If he takes an anticoagulant for atrial fibrillation, a year after a stent the anticoagulant alone is enough, unless a stent of his once closed with a clot<span class="study-source-link"> (ACC/AHA, 2023)</span>.
+**Aspirin** for primary prevention: do not start it; consider stopping. **Now:** above age 70 its routine use is harmful. In one who already takes it the studies disagree: after stopping, one found more vascular events, another found only fewer major bleeds. Stop it when he bleeds easily<span class="study-source-link"> (ACC/AHA, 2026)</span>.
+
+Keep aspirin after a vascular event. If he takes an anticoagulant for atrial fibrillation, a year after a stent the anticoagulant alone is enough, unless a stent of his once closed with a clot<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 Ticagrelor needs caution, above all from age **75**. Prasugrel is generally not given from **75** (if he must have it, 5 mg), and never after a stroke or TIA.
+
+**Primary prevention with a short time to live:** it is reasonable to stop these drugs when life expectancy is limited or when he prefers it, and not to begin them when other diseases outweigh the gain<span class="study-source-link"> (ACC/AHA, 2026)</span>.
 
 ### Blood pressure and heart
 
