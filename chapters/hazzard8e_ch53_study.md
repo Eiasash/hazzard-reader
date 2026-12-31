@@ -12,7 +12,17 @@ The average age is 82, and 25% to 30% of the fractures occur in men. The main ri
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard pp. 793–794</a>, <a href="?chapter=53#p796">796</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a></p>
 
-<div hidden data-reader-metadata="part" data-part="Types"></div>
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Suspected hip fracture: signs, X-ray, MRI
+
+A hip fracture typically follows a fall onto the affected hip. Classically the leg is painful, short and turned outward, and most patients cannot stand on it. With a nondisplaced fracture the patient may still walk, with pain. Walking does not exclude a hip fracture.
+
+If gently rolling the leg hurts after trauma, start with a plain X-ray. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI finds more fractures than CT. If it is not available **within 24 hours**, or is contraindicated, consider CT<span class="study-source-link"> (NICE, 2023)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; NICE CG124 hip fracture guideline, 2023</p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Types of hip fracture, and the operation for each
 
@@ -74,18 +84,6 @@ After a replacement, precautions against dislocation may be needed (<a href="?ch
 
 <p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>, <a href="?chapter=55#p832">Ch. 55 p. 832</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; AAOS hip fracture guideline 2021; NICE CG124 hip fracture guideline, 2023; <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a>; Ham's 8e, p. 141</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d59bcda0cc381a35cc3134db,mcq-78b3359272a717f584c23b2c,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-75d3bab7b0cbdfbc7293b06a">Asked 5x · 2024, 2023, 2021, 2020</a></p>
-
-<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
-
-## Suspected hip fracture: signs, X-ray, MRI
-
-A hip fracture typically follows a fall onto the affected hip. Classically the leg is painful, short and turned outward, and most patients cannot stand on it. With a nondisplaced fracture the patient may still walk, with pain. Walking does not exclude a hip fracture.
-
-If gently rolling the leg hurts after trauma, start with a plain X-ray. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI finds more fractures than CT. If it is not available **within 24 hours**, or is contraindicated, consider CT<span class="study-source-link"> (NICE, 2023)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; NICE CG124 hip fracture guideline, 2023</p>
-
-<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Operate or not, and how soon
 

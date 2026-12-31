@@ -5495,7 +5495,7 @@
             "questionId": "mcq-79233eb27b6824ea7b609f8d"
           }
         ],
-        "revisionGroup": "Emergency surgery"
+        "revisionGroup": "Before surgery"
       }
     ],
     "28s": [
@@ -7202,7 +7202,7 @@
           }
         ],
         "source": "Hazzard 8e, p513",
-        "revisionGroup": "Signs"
+        "revisionGroup": "Diagnosis"
       },
       {
         "title": "PLISSIT counseling, personal distress, and what to treat first",
@@ -9315,7 +9315,7 @@
           }
         ],
         "source": "Hazzard 8e, p655–657",
-        "revisionGroup": "Body clock"
+        "revisionGroup": "Basics"
       }
     ],
     "45s": [
@@ -11711,7 +11711,7 @@
             "questionId": "mcq-e494106a09620abcbc2a7e06"
           }
         ],
-        "revisionGroup": "Basics"
+        "revisionGroup": "Who and where"
       },
       {
         "title": "Barthel and FIM scales",
@@ -13382,7 +13382,7 @@
             "questionId": "mcq-825df84a1ac736a4d39649d1"
           }
         ],
-        "revisionGroup": "Follow-up"
+        "revisionGroup": "Treatment"
       },
       {
         "title": "FAST ladder (Reisberg)",
@@ -14729,7 +14729,7 @@
             ]
           }
         ],
-        "revisionGroup": "Seizures",
+        "revisionGroup": "Basics",
         "source": "Hazzard 8e, p993–994",
         "page": "993–994"
       }
@@ -15502,7 +15502,7 @@
           }
         ],
         "source": "Hazzard 8e, ch69, pp. 1073–1075; Harrison 22e, pp. 82–83, 91, 2256; Abernethy 2010; Nava 2013; NICE NG31 (2015); Hazzard 8e, ch81, pp. 1256, 1264",
-        "revisionGroup": "Last days"
+        "revisionGroup": "Symptoms"
       },
       {
         "title": "FICA: spiritual needs, total pain",
@@ -15516,7 +15516,7 @@
           }
         ],
         "source": "Hazzard 8e, p1053",
-        "revisionGroup": "Last days",
+        "revisionGroup": "Symptoms",
         "page": "1053"
       }
     ],
@@ -17583,7 +17583,7 @@
           }
         ],
         "source": "Hazzard 8e, p1189–1191",
-        "revisionGroup": "Prevention"
+        "revisionGroup": "Basics"
       },
       {
         "title": "Nonpharmacologic HF care",
@@ -19397,7 +19397,7 @@
             "questionId": "mcq-ed04f987b65bb44e392ebaeb"
           }
         ],
-        "revisionGroup": "Basics"
+        "revisionGroup": "Chronic kidney disease"
       },
       {
         "title": "AKI: prerenal, intrinsic or postrenal",
@@ -19713,7 +19713,7 @@
         ],
         "source": "Hazzard 8e, Table 83-3, pp. 1287–1289",
         "tested": [],
-        "revisionGroup": "Renal artery stenosis"
+        "revisionGroup": "Chronic kidney disease"
       }
     ],
     "84s": [
@@ -20944,7 +20944,7 @@
           }
         ],
         "source": "Hazzard 8e, Chapter 88, p1392; Harrison 22e, p. 91",
-        "revisionGroup": "Prognosis"
+        "revisionGroup": "Follow-up"
       }
     ],
     "89s": [
