@@ -3584,11 +3584,6 @@
           "chapter": "60",
           "page": 923,
           "quote": "Antipsychotics"
-        },
-        {
-          "chapter": "60",
-          "page": 923,
-          "quote": "• Risperidone (0.25–0.5 mg oral or intravenous every 6 hours as needed for agitation)"
         }
       ],
       "israeliBrands": [
@@ -30183,11 +30178,6 @@
           "chapter": "76",
           "page": 1183,
           "quote": "The third-generation calcium channel blockers amlodipine and felodipine have been studied in prospective randomized trials involving"
-        },
-        {
-          "chapter": "76",
-          "page": 1183,
-          "quote": "Calcium channel blockers Non-dihydropyridine calcium channel blockers, including nifedipine, diltiazem, and verapamil, are c"
         }
       ],
       "questionExclusions": [
@@ -30550,11 +30540,6 @@
           "chapter": "76",
           "page": 1183,
           "quote": "calcium channel blockers amlodipine and felodipine have been studied in prospective randomized trials involving patients with"
-        },
-        {
-          "chapter": "76",
-          "page": 1183,
-          "quote": "Calcium channel blockers Non-dihydropyridine calcium channel blockers, including nifedipine, diltiazem, and verapamil, are c"
         }
       ]
     },
@@ -30564,9 +30549,9 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "76",
-          "page": 1183,
-          "quote": "calcium channel blockers, including nifedipine, diltiazem, and verapamil, are contraindicated in patients with HFREF because"
+          "chapter": "87",
+          "page": 1359,
+          "quote": "Severe constipation has been reported in older patients taking calcium channel antagonists, with nifedipine and verapamil being the most potent inhibitors of gut motility"
         }
       ],
       "israeliBrands": [
@@ -56044,7 +56029,7 @@
         {
           "chapter": "61",
           "page": 946,
-          "quote": "Start with a dose of 100 mg BID and increase up to 200 mg BID if necessary. Buspirone in dose up to 20 mg/day may also of benefit in treating dyskinesias in some patients."
+          "quote": "Buspirone in dose up to 20 mg/day may also of benefit in treating dyskinesias in some patients."
         }
       ],
       "israeliBrands": [

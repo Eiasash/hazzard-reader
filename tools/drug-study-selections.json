@@ -67,6 +67,9 @@
     ["74s", "line", "", "Pharmacologic stress cautions: Dobutamine can", null, null],
     ["77s", "row", "Regular and narrow (supraventricular tachycardia, SVT), stable", "Vagal maneuver, then adenosine, then", null, null]
   ],
+  "aducanumab": [
+    ["59s", "line", "", "Aducanumab, in the last row", "was discontinued in 2024.", null]
+  ],
   "afatinib": [
     ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
   ],
@@ -176,7 +179,7 @@
     ["89s", "line", "", "Letrozole, anastrozole, and exemestane (aromatase", "with falls or osteoporosis.", "Endocrine therapy toxicities"]
   ],
   "andexanet-alfa": [
-    ["H439s", "line", "", "Dabigatran: Idarucizumab (2 doses). Apixaban", null, null]
+    ["H439s", "line", "", "Dabigatran: Idarucizumab 5 g IV (2 vials of 2.5 g). Apixaban", null, null]
   ],
   "apixaban": [
     ["77s", "key", "Apixaban dose if nonvalvular", "5 mg twice daily. 2.5", null, null],
@@ -250,7 +253,7 @@
     ["101s", "row", "Azathioprine", "Myelosuppression, hepatotoxicity, lymphoproliferative disorders, nausea,", null, "@"]
   ],
   "azithromycin": [
-    ["75s", "key", "Penicillin allergy, current practice", "Give cephalexin 2 g,", "60 minutes before.", "Before dental work, allergic to penicillin"],
+    ["75s", "row", "Allergic to penicillin", "Azithromycin or clarithromycin 500", null, "Before dental work, allergic to penicillin"],
     ["105s", "hook", "", "A fit older man treated", null, "Empiric CAP regimens"],
     ["81s", "hook", "", "Before azithromycin, check hearing, rhythm and mycobacteria.", null, "COPD add-on therapies"]
   ],
@@ -458,7 +461,7 @@
     ["H133s", "row", "MRSA NVE", "Salvage for persistent bacteremia (≥4", "+ nafcillin or ceftaroline", "Combination · MRSA NVE"]
   ],
   "ceftriaxone": [
-    ["104s", "line", "", "Without risk factors, ceftriaxone", "an initial option.", "Native joint infection"],
+    ["104s", "line", "", "If native joint fluid shows", "an initial option.", "Native joint infection"],
     ["106s", "hook", "", "Fever, vomiting and dysuria with", null, null]
   ],
   "cefuroxime": [
@@ -589,7 +592,8 @@
     ["H49s", "line", "", "cholestyramine/colestipol/colesevelam for BAD", "", "Bile acid diarrhea"]
   ],
   "collagenase": [
-    ["46s", "row", "Enzymatic", "Collagenase, for slough.", null, null]
+    ["46s", "row", "Enzymatic", "Collagenase, for slough.", null, null],
+    ["46s", "row", "Enzymatic", "It is too slow in acute infection.", null, "What inhibits it"]
   ],
   "cosyntropin": [
     ["97s", "line", "", "Definitive testing uses intramuscular", "on the assay.", null],
@@ -717,7 +721,7 @@
     ["77s", "key", "Heart rate in atrial fibrillation", "Few symptoms: aim for 80", null, null]
   ],
   "diphenhydramine": [
-    ["44s", "row", "Antihistamine", "12.5–25 mg", null, "For sleep: dose in old age", "Diphenhydramine"],
+    ["44s", "row", "Antihistamine", "12.5–25 mg", null, "For sleep: avoid in old age (Beers). Printed dose", "Diphenhydramine"],
     ["83s", "key", "Uremic itch on hemodialysis", "Low-dose gabapentin. Watch for sedation", null, null]
   ],
   "dipyridamole": [
@@ -775,7 +779,7 @@
     ["75s", "row", "Allergic to penicillin", "Azithromycin or clarithromycin 500", null, "Before dental work, allergic to penicillin"]
   ],
   "doxylamine": [
-    ["44s", "row", "Antihistamine", "25 mg", null, "For sleep: dose in old age", "Doxylamine"],
+    ["44s", "row", "Antihistamine", "25 mg", null, "For sleep: avoid in old age (Beers). Printed dose", "Doxylamine"],
     ["93s", "line", "", "Avoid first-generation sedating antihistamines", "the least sedating.", null]
   ],
   "dronabinol": [
@@ -1388,7 +1392,7 @@
   ],
   "lidocaine": [
     ["H14s", "row", "Topical / systemic antiarrhythmics: 5% lidocaine patch", "Immediate relief for postherpetic neuralgia with prominent allodynia", null, "Topical lidocaine patch"],
-    ["107s", "row", "Topical", "Lidocaine 5% patch (up to 3 patches/day)", null, "+"]
+    ["107s", "row", "Topical", "Lidocaine 5% patch (up to 3 patches at once, 12 h on, 12 h off)", null, "+"]
   ],
   "linaclotide": [
     ["87s", "row", "Linaclotide and plecanatide", "Linaclotide lacks trials in older people.", "", "@"],
@@ -1735,7 +1739,7 @@
   ],
   "norepinephrine": [
     ["H316s", "key", "Norepinephrine starting dose", "Norepinephrine start 2–4 μg/min.", "", "Cardiogenic shock: starting dose"],
-    ["H315s", "line", "", "For persistent hypotension after adequate", "least 65 mm Hg.", "Sepsis and Septic Shock"]
+    ["H315s", "line", "", "For persistent hypotension after adequate", "60 to 65 mm Hg (Surviving Sepsis Campaign, 2026).", "Sepsis and Septic Shock"]
   ],
   "nortriptyline": [
     ["68s", "key", "Amitriptyline and nortriptyline", "Avoid them: high anticholinergic activity.", null, null]
@@ -1812,7 +1816,8 @@
     ["92s", "hook", "", "Adjuvant fluorouracil keeps its benefit", null, "Adjuvant colorectal therapy"]
   ],
   "oxandrolone": [
-    ["30s", "hook", "", "Growth hormone raised deaths in", null, null]
+    ["30s", "row", "Oxandrolone", "Some benefit in weight loss", null, null],
+    ["30s", "row", "Oxandrolone", "It can cause hepatitis, hirsutism", null, "@"]
   ],
   "oxazepam": [
     ["66s", "row", "Acute alcohol withdrawal", "Supportive care (electrolytes, thiamine, hydration,", null, null]
@@ -2611,7 +2616,8 @@
   "verapamil": [
     ["87s", "hook", "", "Black coffee can move the", null, null],
     ["79s", "hook", "", "Dihydropyridines cause ankle edema. Verapamil", null, null],
-    ["79s", "row", "CCBs — non-dihydropyridines (diltiazem, verapamil)", "Sinus bradycardia, heart block, heart", null, "+"]
+    ["79s", "row", "CCBs — non-dihydropyridines (diltiazem, verapamil)", "Sinus bradycardia, heart block, heart", null, "+"],
+    ["77s", "key", "Heart rate in atrial fibrillation", "Few symptoms: aim for 80", null, null]
   ],
   "vericiguat": [
     ["76s", "line", "", "Vericiguat—an oral soluble guanylyl cyclase", "in 2022 AHA/ACC/HFSA guidelines).", "Heart failure with reduced ejection fraction"]
