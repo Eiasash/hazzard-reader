@@ -37,7 +37,7 @@ Of 100 people aged 60 or older on strict control, 1 is spared a major event of t
 
 **A statin above 75 without a disease of the arteries:** the benefit is not proven, so weigh his risk with him. When he becomes frail or has little time left, you may stop it. For primary prevention after age 75, Israel also accepts a low-intensity statin when cardiovascular risk is high and function is good<span class="study-source-link"> (Israeli dyslipidemia guideline, 2021)</span>.
 
-**He is depressed and cannot wait 6 weeks,** in rehabilitation or at the end of life? A stimulant such as methylphenidate works within days. Ask about his heart first.
+**He is depressed and cannot wait 6 weeks,** in rehabilitation or at the end of life? A stimulant such as methylphenidate works within days. Not with known heart disease or arrhythmia.
 
 **The harm nobody sees is overdiagnosis:** a cancer is found and treated that would never have hurt him. Fewer than 25 of 100 cases of ductal carcinoma in situ become invasive in 5 to 10 years, but many of these women are operated on.
 
@@ -132,7 +132,7 @@ Unlike those age-based vaccines, **meningococcal vaccination** in adults depends
 - Human immunodeficiency virus (HIV) infection
 - Laboratory work with *Neisseria meningitidis*, contact with a case or an outbreak, or travel to epidemic areas
 
-**COVID-19, twice a year** means again after 6 months: from 75, and from 65 in a nursing home, an old-age home or sheltered housing. In autumn it goes together with the influenza vaccine.
+**COVID-19, twice a year** means again after 6 months: from 75, and from 65 in a nursing home, an old-age home or sheltered housing, and at any age with severe immunosuppression. In autumn it goes together with the influenza vaccine.
 
 **How well they work**
 
@@ -155,7 +155,7 @@ The vaccine adds 1 to 2 cases of Guillain-Barré syndrome per 1 million people.
 
 **Exam:** a very old woman with a clear head takes venlafaxine, mirtazapine, quetiapine and clonazepam every day. The exam puts **clonazepam first** to reduce or stop. That she is alert today does not protect her: it brings falls, fractures and delirium. After weeks of use take it down slowly.
 
-The Beers criteria say avoid for clonazepam and for quetiapine, without an order between them. So ask also why she gets quetiapine.
+The Beers criteria say avoid for clonazepam and for quetiapine, without an order between them. Both have exceptions: for quetiapine schizophrenia, bipolar disorder, Parkinson psychosis and add-on in major depression, for clonazepam seizures and REM sleep disorder. So ask also why she gets quetiapine.
 
 If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
 
@@ -218,20 +218,20 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 |---|---|---|
 | Life expectancy and cancer screening | Consider screening mainly when life expectancy exceeds 10 years.<br>Below 10 years, colorectal screening brings no benefit. | <span class="study-source-link"><a href="?chapter=11#p157">p. 157</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Benzodiazepine on a long drug list | The exam put clonazepam first to reduce or stop. The Beers Criteria say avoid, without an order.<br>Taper it slowly after more than 30 days of daily use. | <span class="study-source-link"><a href="?chapter=68#p1065">Ch. 68, p. 1065</a>, AGS Beers Criteria, 2023</span> · <span class="exam-chip">2026</span> |
-| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a></span> · <span class="exam-chip">2024, 2020</span> |
+| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2020</span> |
 | Hearing screen in the office | Handheld audioscope set at 40 decibels (dB).<br>A positive screen is referred to an audiologist. | <span class="study-source-link"><a href="?chapter=8#p119">Ch. 8, p. 119</a></span> · <span class="exam-chip">2024</span> |
 | Pneumococcal vaccine at 65 and over | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=3#p61">p. 61</a></span> · <span class="exam-chip">2020</span> |
+| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1729">Ch. 107, p. 1729</a></span> · <span class="exam-chip">2020</span> |
 | Diabetes screening after 65 | Fasting glucose or hemoglobin A1c, every 2 to 3 years after a normal test. | <span class="study-source-link"><a href="?chapter=99#p1561">Ch. 99, p. 1561</a>, Endocrine Society, 2019</span> · <span class="exam-chip">2024</span> |
-| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p161">p. 161</a></span> |
-| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a></span> |
+| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a>, <a href="?chapter=11#p163">p. 163</a></span> |
+| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a></span> |
 | Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: pressure and statins | Antihypertensives: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent myocardial infarction: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
-| Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
-| High-dose influenza vaccine | In a trial of people aged 65 or older it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
+| Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a>, <a href="?chapter=65#p1014">Ch. 65, p. 1014</a></span> |
+| High-dose influenza vaccine | In a trial of people aged 65 or older it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> |
 | Tetanus boosters | One dose with pertussis (Tdap) if none since age 19.<br>Then a booster every 10 years. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
 | Weight loss to work up | Unintended loss of 5% or more in 6 to 12 months needs evaluation. | <span class="study-source-link"><a href="?chapter=30#p406">Ch. 30, p. 406</a></span> |
-| Underweight after 70 | A body mass index (BMI) below 19 goes with higher mortality than one above 35. | <span class="study-source-link"><a href="?chapter=11#p168">p. 168</a></span> |
+| Underweight after 70 | A body mass index (BMI) below 19 goes with higher mortality than one above 35. | <span class="study-source-link"><a href="?chapter=11#p169">p. 169</a></span> |
 | Drinking above moderate | More than 7 drinks a week, or binge drinking. | <span class="study-source-link"><a href="?chapter=11#p168">p. 168</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a>; <a href="?chapter=3#p61">pp. 61</a>, <a href="?chapter=8#p119">119</a>, <a href="?chapter=30#p406">406</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=81#p1256">1256</a>, <a href="?chapter=99#p1561">1561</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1729">1729</a></p>
@@ -290,6 +290,7 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 | **Breast cancer mammography** | Cites USPSTF biennial mammography at ages 50–74 with insufficient evidence ≥75. Cites ACS annual screening at ages **45–54** and biennial ≥55 while life expectancy >10 yr. Authors advise against screening if life expectancy <10 yr. | Cites **USPSTF** biennial mammography for ages **40–74** (grade B).<br>Insufficient evidence over age **75**.<br>AGS considers screening reasonable if life expectancy >10 yr |
 | **Lung cancer low-dose CT** | Annual LDCT starting at age **55** (to 74–80) with **≥30 pack-years** (current smoker or quit ≤15 yr) | Cites **USPSTF** annual LDCT for ages **50–80** with **≥20 pack-years** (current smoker or quit ≤15 yr) |
 | **Prostate cancer PSA** | Authors advise against routine PSA screening. Cites USPSTF/ACS: individualized decision at ages 55–69 if life expectancy >10–15 yr, no screening over 70 [pp. 162, 164]. | Cites USPSTF/ACP individualized discussion at ages **50–69**.<br>USPSTF recommends **against** screening at age **≥70** even for higher-risk men.<br>Screening is discouraged if life expectancy <10 yr |
+| **Colorectal cancer** | Cites USPSTF: ages 45–75. Authors advise against screening if life expectancy <10 yr | USPSTF ages **50–74**; no colonoscopy with a prognosis <5 yr |
 
 - **Colorectal cancer progression and additional modalities:** Adenomatous polyps typically evolve to cancer over **5–10 years**, so screening colonoscopy is not beneficial when expected survival is under **5 years**. Alongside annual FOBT/FIT, flexible sigmoidoscopy every 5 years, and colonoscopy every 10 years, USPSTF lists **FIT-DNA every 1–3 years** and **CT colonography every 5 years** for ages 50–74.
 - **Cervical cancer exceptions past age 65:** Continue screening beyond age 65 in women who were **never screened**, have an **unknown** screening history, or carry high risk (prior precancerous lesions, immunosuppression, HIV, or known HPV infection); women after **total hysterectomy** with cervix removal do not need cervical screening.
@@ -347,7 +348,7 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 | **Vitamin B6 (pyridoxine)** | 1.7 mg | 1.5 mg |
 | **Vitamin B1 (thiamine)** | 1.2 mg | 1.1 mg |
 | **Vitamin D** | 600 IU (age ≤70; 800 IU at >70) | 600 IU (age ≤70; 800 IU at >70) |
-| **Calcium** | 1,000–1,200 mg | 1,200 mg. Osteoporosis: 1,200–1,500 mg/day<span class="study-source-link"> [Ch. 51]</span> |
+| **Calcium** | 1,000–1,200 mg | 1,200 mg. Osteoporosis: 1,200–1,500 mg/day<span class="study-source-link"> [Hazzard Ch. 51, p. 772]</span> |
 | **Iron** | 8 mg | 8 mg |
 
 - **Unintended weight loss prevalence:** Involuntary weight loss affects ~**15%** of community-dwelling older adults and up to **50%** of hospitalized older adults; emphasize root-cause nonpharmacologic interventions.

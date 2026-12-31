@@ -353,6 +353,8 @@ Important interactions may involve the primary care physician, specialist physic
 
 > Current practice (not the book): Exam: antibiotics are often considered for endocarditis risk, heart murmurs, joint replacement, autoimmune disease, or chemotherapy. Now: only for the highest-risk hearts, such as a prosthetic valve or previous endocarditis; not for murmurs or prosthetic joints. <span class="study-source-link">— ESC, 2023; Rademacher et al., Acta Orthop, 2017</span>
 
+After complications of a joint replacement antibiotics may be considered before the dentist <span class="study-source-link">(Harrison 22e, p. 266)</span>.
+
 <a id="p465"></a>**[p. 465]**
 
 Another goal is to establish appropriate antianxiety premedication regimes for patients with psychiatric, social, and medical conditions to ensure that optimal dental treatment can be rendered efficiently.

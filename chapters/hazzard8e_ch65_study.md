@@ -33,6 +33,7 @@ A last question asks how much these problems disturb his daily life.
 | Symptoms that count | What it is | What to do |
 |---|---|---|
 | **None, or only on several days** | No depressive disorder | **Exam:** look for another cause and follow. |
+| **One to four, without item 1 or 2**, and daily life suffers | "Other" in the book | Reassure, support him, and tell him to call if it gets worse. |
 | **Two to four, with item 1 or 2** | Minor depression | Watch, and give supportive counseling. No drug. After one or more months without improvement: brief psychotherapy (the book's table also allows a drug). |
 | **Three to four with low mood, for 2 years** | Probable dysthymia | An antidepressant, psychotherapy or both. |
 | **Five or more, with item 1 or 2** | Major depression | If moderate, he chooses psychotherapy, an antidepressant or both. If severe, include the antidepressant. |
@@ -105,6 +106,9 @@ Before an antidepressant, ask about any past **mania**. In bipolar depression st
 - suicide in the family, or abuse in the past
 - recent discharge from a psychiatric hospital
 - agitation, anxiety, impulsivity, or feeling a burden to others
+- aggression or thoughts of killing others
+- acute medical problems, money worries, unemployment
+- he will not agree on a safety plan, or seems to play down his thoughts
 
 What protects him:
 
@@ -113,6 +117,7 @@ What protects him:
 - good support: its quality decides whether others can help
 - fear of dying, or a belief that suicide is wrong
 - the ability to solve problems and decide
+- cultural or spiritual beliefs, and being engaged in work
 
 **Exam:** Insomnia and caring for a dependent husband were both accepted. Diabetes was not.
 
@@ -155,7 +160,7 @@ Cognitive behavioral therapy (CBT), interpersonal therapy and group reminiscence
 
 **Exam:** Exercise does not appear to treat depression, but people who exercise more get depressed less often.
 
-**Now:** Group exercise is a first-line option below a PHQ-9 of 16, after guided self-help<span class="study-source-link"> (NICE, 2022)</span>.
+**Now:** Group exercise is a first-line option below a PHQ-9 of 16, after guided self-help, and one of the options from 16 on<span class="study-source-link"> (NICE, 2022)</span>.
 
 How much: supervised exercise of low to moderate intensity, 30 to 40 minutes, 3 to 4 times a week, for at least 9 weeks<span class="study-source-link"> (CANMAT, 2024)</span>.
 
@@ -301,7 +306,7 @@ Erikson: midlife sets generativity against stagnation (care). Later life sets eg
 | Citalopram and the QT interval | Start with 5 to 10 mg a day. Over age 60, at most 20 mg: more prolongs it.<br>UK and Israeli labels now: over 65, escitalopram too. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>; MHRA 2011; Israeli leaflets 2021</span> · <span class="exam-chip">2022</span> |
 | Response to ECT | With electroconvulsive therapy (ECT), over 80% respond and over 60% reach remission, in most studies.<br>ECT is safe, with few side effects. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Paroxetine in an older patient | Avoid it. It is anticholinergic and may cause delirium.<br>In the exam, citalopram was preferred over it. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>, <a href="?chapter=60#p930">Ch. 60, p. 930</a></span> · <span class="exam-chip">2024, 2022</span> |
-| When an antidepressant works | Most take 6 to 8 weeks to show a measurable effect.<br>The placebo response is large, especially in less severe depression. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2026, 2025</span> |
+| When an antidepressant works | Most take 6 to 8 weeks to show a measurable effect.<br>No improvement at all by 4 weeks: raise the dose or switch<span class="study-source-link"> (CANMAT, 2024)</span>.<br>The placebo response is large, especially in less severe depression. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2026, 2025</span> |
 | Antidepressants in dementia | Their usefulness is questionable.<br>Continue one only if the benefit is measurable. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
 | Stopping an SSRI suddenly | Insomnia, vivid dreams, dizziness, sweating, chills and shock-like sensations. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
 | Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
@@ -361,7 +366,7 @@ no: Unipolar depression; rule out medical causes before treatment</code></pre>
 
 - **Normal vs complicated grief:** Normal bereavement usually causes minimal functional impairment, involves passive thoughts of "joining" the deceased rather than active suicidal intent, and may include brief sensory illusions (glimpsing or hearing the deceased)—whereas florid prolonged hallucinations or delusions signal another psychiatric disorder. Recovery generally begins within 1 year (culturally variable). <br><br>Complicated grief affects **7%–20%** of bereaved people and up to **25%** of bereaved older adults (higher after sudden pandemic-related deaths), responds inconsistently to standard MDD drugs or psychotherapy, and responds better to **complicated grief therapy (CGT)** (combining CBT and IPT) than to standard IPT in older adults.
 - **Depression, dementia, and cognitive clues:** One cohort linked midlife depression to a **20%** higher dementia risk, late-life-only symptoms to **70%** (and **2× AD risk**, often an AD prodrome), and both midlife + late-life symptoms to **80%** (**>3× vascular dementia risk**), though a 28-year cohort (>10,000 adults) linked only late-life symptoms to dementia. First-episode LLD showed **entorhinal** (rather than hippocampal) volume loss in one study, while an autopsy study (n = 145) found no excess AD or vascular pathology. <br><br>On exam, depressed patients often show poor effort, inconsistent memory scores, intact **recognition memory**, and strong response to **semantic prompts** during recall; refer unclear cases for neuropsychological testing and refer depressed older adults with new cognitive changes for cognitive evaluation. After a loss, new forgetfulness may be depression, and memory can recover with an antidepressant.
-- **Poststroke depression, vascular depression, delirium, and drugs:** Meta-analysis of 61 studies (>25,000 patients) found **31%** pooled **poststroke depression (PSD)** prevalence (**25%** at 1–5 years), tied to larger infarcts, worse ADL/cognitive recovery, and higher mortality; preventive **escitalopram** reduced 1-year PSD vs placebo (5× risk) and PST (2× risk), though depression rose 6 months after stopping escitalopram. <br><br>**Vascular depression** features psychomotor retardation, apathy, disability, MRI white-matter hyperintensities/lacunes, poor drug response, unstable remission, and higher dementia risk. <br><br>**Hypoactive delirium is misdiagnosed as depression up to 40% of the time** (often in inpatients refusing care); antidepressants have no role. <br><br>**Medication-induced depression** (benzodiazepines, opioids, steroids; **beta-blocker link is inconsistent**) should be suspected whenever mood symptoms start **within 1 month** of a new drug, especially without prior depression history.
+- **Poststroke depression, vascular depression, delirium, and drugs:** Meta-analysis of 61 studies (>25,000 patients) found **31%** pooled **poststroke depression (PSD)** prevalence (**25%** at 1–5 years), tied to larger infarcts, worse ADL/cognitive recovery, and higher mortality; preventive **escitalopram** reduced 1-year PSD vs placebo (5× risk) and PST (2× risk), though depression rose 6 months after stopping escitalopram.<br><br>Now: antidepressants are not for routine prevention after a stroke (AHA/ASA, 2026). <br><br>**Vascular depression** features psychomotor retardation, apathy, disability, MRI white-matter hyperintensities/lacunes, poor drug response, unstable remission, and higher dementia risk. <br><br>**Hypoactive delirium is misdiagnosed as depression up to 40% of the time** (often in inpatients refusing care); antidepressants have no role. <br><br>**Medication-induced depression** (benzodiazepines, opioids, steroids; **beta-blocker link is inconsistent**) should be suspected whenever mood symptoms start **within 1 month** of a new drug, especially without prior depression history.
 - **Screening tools, telecare, labs (Table 22.1), and neuroimaging:** **GDS-15 ≥5** flags need for further evaluation; **PHQ-2** has **83% sensitivity and 92% specificity**; **Mini-Cog** matches MMSE screening utility. A meta-analysis of 12 RCTs (1,663 older adults) showed **telecare** significantly reduced LLD symptoms vs usual care, peaking within **3 months** (especially in chronic illness). Per APA guidance, neuroimaging is **not routine** but is recommended **pre-ECT** and may be considered for late-onset first episodes without an obvious psychosocial stressor, focal neurologic signs, or treatment-resistant depression.
 
 **Medical conditions mimicking depression and corresponding lab tests**

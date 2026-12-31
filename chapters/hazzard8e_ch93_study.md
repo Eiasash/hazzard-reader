@@ -118,10 +118,10 @@ Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk B
 **How to read skin cancer anatomic risk zones**
 
 - **High-risk size cutoffs by zone:** **>5 mm** on mask areas/special sites (eyelid, nose, lip, ear, temple, chin/mandible, genitalia, hands, feet); **>9 mm** on cheeks, forehead, scalp, or neck; **>19 mm** on trunk/extremities (excluding pretibial/hands/feet/ankles).
-- **Non-size high-risk overrides:** recurrent lesions, ill-defined borders, perineural/vascular invasion, immunosuppression, aggressive histology, or SCC depth **≥2 mm** (Clark IV–V) make any lesion high risk regardless of size.
+- **Non-size high-risk overrides:** recurrent lesions, ill-defined borders, perineural/vascular invasion, immunosuppression, aggressive histology, a site of earlier radiation, scar or chronic inflammation, or in SCC rapid growth, neurologic symptoms or a depth **≥2 mm** (Clark IV–V) make any lesion high risk regardless of size.
 
 Several features signal high risk for recurrence or invasion in both BCC and SCC. Aggressive histology also differs by tumor type:
-- Shared BCC and SCC risks: recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
+- Shared BCC and SCC risks: a high-risk location (mask area of the face, genitalia, hands, feet) whatever the size, recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
 - Aggressive BCC histology: morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
 - **SCC-specific high-risk features:** poor differentiation, depth at least 2 mm or Clark level IV–V, rapid growth, and neurologic symptoms. Aggressive SCC subtypes include adenoid, adenosquamous, and desmoplastic.
 
@@ -132,7 +132,7 @@ Suspicious skin lesion: obtain mandatory biopsy to confirm BCC or SCC (p. 1460)
 High-risk clinical or histologic features (p. 1460)?
 yes: Mohs micrographic surgery or surgical excision with comprehensive margin control (p. 1460)
 no: Low-risk therapy, standard excision, electrodesiccation and curettage (ED&C), cryosurgery, topical 5-fluorouracil (5-FU) or imiquimod, photodynamic therapy (PDT), or radiation therapy (RT) (p. 1460)
-Regular skin exams, sun protection, and monthly self-checks; close node checks first 2 years for SCC (p. 1463)
+Regular skin exams, sun protection, and monthly self-checks; close checks of the scar and the nodes in the first 2 years for SCC [p. 1463]
 ```
 
 **Actinic keratosis and superficial carcinoma treatment options**
@@ -140,8 +140,8 @@ Regular skin exams, sun protection, and monthly self-checks; close node checks f
 | Modality | Regimen or technique | Cure rate and geriatric notes |
 | --- | --- | --- |
 | Cryotherapy | At –196°C, liquid nitrogen is sprayed straight onto the lesion.<br>Spray for about 10 seconds.<br>Let it thaw, and repeat the freeze. | The gold standard for isolated AKs. For selected BCC or SCC, time it under local anesthesia or use thermocouples. |
-| Topical 5-fluorouracil (5-FU) 5% | Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>].<br>FDA label for AK: apply twice daily.<br>Usual AK duration is 2–4 weeks.<br>Superficial BCC (FDA label): at least 3–6 weeks.<br>Up to 10–12 weeks may be required. | It inhibits thymidylate synthetase.<br>It is thought to work better than imiquimod for AKs.<br>Efficacy and safety are similar in older adults. |
-| Topical imiquimod 5% | Besides AKs, it can treat select low-risk superficial BCCs.<br>For AKs of the face or scalp, use it twice a week for 16 weeks.<br>For a superficial BCC of 2.0 cm or less on the trunk, neck or limbs, use it 5 times a week for 6 weeks. | A toll-like receptor-7 (TLR-7) agonist. It can cause significant local irritation. Safety is similar in older adults. |
+| Topical 5-fluorouracil (5-FU) 5% | Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>].<br>FDA label for AK: apply twice daily.<br>Usual AK duration is 2–4 weeks.<br>Superficial BCC (FDA label): twice daily for at least 3–6 weeks, when surgery is impractical.<br>Up to 10–12 weeks may be required. | It inhibits thymidylate synthetase.<br>It is thought to work better than imiquimod for AKs.<br>Efficacy and safety are similar in older adults. |
+| Topical imiquimod 5% | Besides AKs, it can treat select low-risk superficial BCCs.<br>For AKs of the face or scalp, use it twice a week for 16 weeks.<br>For a superficial BCC of 2.0 cm or less on the trunk, neck or limbs (not hands, feet or genital skin), when surgery is less suitable and he is not immunosuppressed, use it 5 times a week for 6 weeks. | A toll-like receptor-7 (TLR-7) agonist. It can cause significant local irritation. Safety is similar in older adults. |
 | Photodynamic therapy (PDT) | 5-aminolevulinic acid (ALA) is a traditional photosensitizer.<br>It is converted into porphyrins.<br>Visible light then activates them in the presence of oxygen. | It can give a better cosmetic result than surgery.<br>It suits older adults who are not surgical candidates.<br>Pain often makes older patients stop, so offer analgesia or cold air, especially on the head. |
 | Electrodesiccation & curettage (ED&C) | Curettage plus electrodesiccation, for two to four cycles. | It suits thick AKs and low-risk tumors in low-risk areas.<br>For low-risk BCC and SCC the 5-year cure rate is 91% to 97%.<br>It can also treat SCC in situ. |
 | Fractionated radiation therapy (RT) | A typical schedule for older adults is 3 to 4 Gy in each session, given again and again over 2 to 3 weeks. With fewer visits (hypofractionated), each session gives 5 to 7 Gy, for 5 to 6 sessions in all. | The 5-year cure rate is 90% to 96%. It is not ideal if life expectancy is over 15 years, because of secondary skin cancers. |
@@ -170,7 +170,7 @@ Check baseline and periodic **creatine kinase (CK)** and creatinine on sonidegib
 
 Before any checkpoint inhibitor, including cemiplimab for BCC that progresses on a Hedgehog inhibitor<span class="study-source-link"> (Harrison 22e, p. 608, 2025)</span>, screen carefully for autoimmune disease and solid-organ transplant rejection risk. Within 5 years, 30% to 50% of patients develop another keratinocyte carcinoma. They also face higher melanoma risk.
 
-Regular clinician skin exams, sun protection, and monthly self-checks are essential. For SCC, follow-up prioritizes regional lymph nodes during the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
+Regular clinician skin exams, sun protection, and monthly self-checks are essential. For SCC, check the scar for recurrence and the regional lymph nodes, closely in the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1456">Hazzard p. 1456–1463</a>; dosing for topical 5-fluorouracil 5% cream, imiquimod 5% cream (superficial BCC), vismodegib (Erivedge), and sonidegib (Odomzo): FDA labels.</p>
 
@@ -278,7 +278,7 @@ In older adults, MCC typically arises on sun-exposed head and neck skin (versus 
 
 Under AJCC 8th edition, **stage I** is local disease with a primary ≤2 cm. Stage II is local disease with a larger tumor. Stage III is regional nodal disease, and stage IV is distant spread.
 
-Even small primaries have at least a 15% to 20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and nodes, and a sentinel node biopsy at excision if the nodes are clinically negative<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>. Nonsurgical patients receive RT alone. Distant metastases can be treated with chemotherapy or a checkpoint inhibitor; start with the checkpoint inhibitor, such as avelumab or pembrolizumab<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>.
+Even small primaries have at least a 15% to 20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and involved nodes, and a sentinel node biopsy at excision if the nodes are clinically negative<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>. Nonsurgical patients receive RT alone. Distant metastases can be treated with chemotherapy or a checkpoint inhibitor; start with the checkpoint inhibitor, such as avelumab or pembrolizumab<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a>; Harrison 22e, pp. 607, 609.</p>
 
@@ -309,8 +309,8 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Suspicious skin lesion | Any lesion suspicious for carcinoma, such as a pearly papule below the eyelid, is biopsied before treatment. | <span class="study-source-link"><a href="?chapter=93#p1457">p. 1457</a></span> · <span class="exam-chip">2024</span> |
 | Hedgehog pills for basal cell cancer | For metastatic or inoperable locally advanced basal cell carcinoma only.<br>Vismodegib 150 mg daily. Sonidegib 200 mg daily, fasting, with creatine kinase checks.<br>Now sonidegib only without metastases. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> · <span class="exam-chip">2023</span> |
 | Melanoma: biopsy and excision | Biopsy: full thickness, 2 mm margin, no superficial shave.<br>Excision margin in situ: 0.5 to 1.0 cm. Up to 1 mm thick: 1 cm.<br>Over 1.0 to 2.0 mm: 1 to 2 cm. Over 2.0 mm: 2 cm. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, Harrison 22e, p. 603</span> |
-| Sentinel node biopsy in melanoma | Consider over 1 mm, or 0.76 to 1.0 mm with a high-risk feature.<br>Today, discuss it also at 0.8 to 1.0 mm, and thinner if ulcerated. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, ESMO 2025</span> |
-| High-risk size of keratinocyte cancer | Over 5 mm: mask areas, genitals, hands and feet.<br>Over 9 mm: cheek, neck and scalp. Over 19 mm: trunk and limbs. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
+| Sentinel node biopsy in melanoma | Consider over 1 mm, or 0.76 to 1.0 mm with a high-risk feature.<br>Today it is recommended above 1 mm. Discuss it also at 0.8 to 1.0 mm, and thinner if ulcerated. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, ESMO 2025</span> |
+| High-risk size of keratinocyte cancer | Over 5 mm: mask areas, genitals, hands and feet.<br>Over 9 mm: cheek, forehead, neck and scalp. Over 19 mm: trunk and limbs, not shin or ankle. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
 | Excision margin of keratinocyte cancer | Standard excision: 4 to 10 mm. A Mohs stage takes a 1 to 3 mm margin. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> |
 | Actinic keratosis treatment | Isolated lesions: liquid nitrogen. Large areas: imiquimod twice a week for 16 weeks.<br>Or 5-fluorouracil once a day for up to 4 weeks. Its label says twice a day for 2 to 4 weeks. | <span class="study-source-link">p. 1460, p. 1461</span> |
 | Radiation and life expectancy | Not ideal for keratinocyte cancer if life expectancy is over 15 years, because of second skin cancers. | <span class="study-source-link"><a href="?chapter=93#p1461">p. 1461</a></span> |
@@ -370,7 +370,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <figure><img src="hams8e_ch46_figure-46-17_7e5137e0.webp" alt="Figure 46.17"><figcaption>Actinic keratoses presenting as pink, gritty, scaly papules on sun-exposed skin (Ham's 8e, Fig. 46.17, p. 497)</figcaption></figure>
 
-- **cSCC drug triggers, mimics, and staging:** Beyond UV and immunosuppression, Ham's notes cSCC associations with long-term **voriconazole** in transplant recipients, **vemurafenib**, **TNF antagonists**, **hydrochlorothiazide**, and chronic inflammatory dermatoses (**lichen planus, lichen sclerosus**). <br><br>Key mimics include **chondrodermatitis nodularis helicis** (tender pressure-related nodule/ulcer on sun-damaged helical/antihelical ear rim), pyoderma gangrenosum, nummular eczema, lichen planus, and benign lichenoid keratosis. <br><br>Among cSCC staging systems, the **Brigham and Women's Hospital (BWH)** system outperformed AJCC (whose 2018 update applies only to head and neck cSCC) and UICC in predicting nodal metastasis and disease-specific death while limiting overstaging of low-risk tumors.
+- **cSCC drug triggers, mimics, and staging:** Beyond UV and immunosuppression, Ham's notes cSCC associations with long-term **voriconazole** in transplant recipients, **vemurafenib**, **TNF antagonists**, **hydrochlorothiazide**, and chronic inflammatory dermatoses (**lichen planus, lichen sclerosus**). <br><br>Key mimics include **chondrodermatitis nodularis helicis** (tender pressure-related nodule/ulcer on sun-damaged helical/antihelical ear rim), pyoderma gangrenosum, nummular eczema, lichen planus, and benign lichenoid keratosis. <br><br>Among cSCC staging systems, the **Brigham and Women's Hospital (BWH)** system outperformed AJCC (whose 2018 update applies only to head and neck cSCC) in predicting nodal metastasis and disease-specific death while limiting overstaging of low-risk tumors.
 
 <figure><img src="hams8e_ch46_figure-46-20_88422662.webp" alt="Figure 46.20"><figcaption>Chondrodermatitis nodularis helicis: tender nodule/ulcer on the helical rim of the ear mimicking squamous cell carcinoma (Ham's 8e, Fig. 46.20, p. 500)</figcaption></figure>
 
@@ -701,7 +701,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 **הגנה מהשמש בגיל השלישי.** בהנחיות משרד הבריאות לגיל השלישי, ביציאה החוצה יש להקפיד על כובע רחב שוליים, משקפי שמש, בגדים בהירים, קלים ונוחים, וקרם הגנה מפני השמש עם מקדם הגנה של **SPF 50 לפחות**, וכן להימנע מחשיפה ישירה ומאמץ בשעות שיא החום ולהעדיף שהייה במקום מוצל או ממוזג. [משרד הבריאות, הגיל השלישי — הגנה מפני נזקי החום](https://me.health.gov.il/older-adult/specialist-advice/managing-extreme-weather/heat-protection/).
 
-**גילוי מוקדם ומעקב עורי בישראל.** האגודה למלחמה בסרטן מדגישה ביצוע בדיקה עצמית של כל שטח העור בחדר מואר היטב (כולל הקרקפת, בין השערות וקפלי הגוף, בסיוע מראת יד), לצד מעקב תקופתי אצל רופא עור לאנשים בקבוצות סיכון — ובהם בעלי רקע משפחתי של מלנומה (במיוחד שני קרובי משפחה או יותר), ריבוי שומות או עור בהיר. [האגודה למלחמה בסרטן — מלנומה של העור](https://www.cancer.org.il/articles/5942/).
+**גילוי מוקדם ומעקב עורי בישראל.** האגודה למלחמה בסרטן מדגישה ביצוע בדיקה עצמית של כל שטח העור בחדר מואר היטב (כולל הקרקפת, בין השערות וקפלי הגוף, בסיוע מראת יד), לצד מעקב תקופתי אצל רופא עור לאנשים בקבוצות סיכון — ובהם בעלי רקע משפחתי של מלנומה (במיוחד שני קרובי משפחה או יותר), ריבוי שומות או עור בהיר. לכל אחד מומלצת בדיקת רופא עור פעם בשנה. [האגודה למלחמה בסרטן — מלנומה של העור](https://www.cancer.org.il/articles/5942/).
 
 ## Test yourself
 
