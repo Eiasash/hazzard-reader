@@ -44330,13 +44330,7 @@
       "name": "Rifabutin",
       "class": "Antimycobacterials",
       "aliases": [],
-      "sources": [
-        {
-          "chapter": "105",
-          "page": 1695,
-          "quote": "If the patient receives protease inhibitors, substitute rifampicin for rifabutin 150–300 mg/day."
-        }
-      ],
+      "sources": [],
       "israeliBrands": [
         {
           "name": "MYCOBUTIN",
@@ -44476,13 +44470,7 @@
       "name": "Capreomycin",
       "class": "Antimycobacterials",
       "aliases": [],
-      "sources": [
-        {
-          "chapter": "105",
-          "page": 1695,
-          "quote": "moxifloxacin 400 mg/day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide ["
-        }
-      ],
+      "sources": [],
       "classSource": {
         "label": "ATC · J04AB30",
         "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J04AB30"
