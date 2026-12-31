@@ -284,6 +284,29 @@ function joinsWithBookMedia(node,frame){
 }
 const bookPageBreak=node=>node.matches?.('p')&&/^(?:[.\s]*|\(Continued\)\s*)$/i.test(paragraphText(node).text.trim())&&
   !node.matches('.read-opening-page-source');
+function takeInto(p,part,empty){
+  const span=document.createElement('span');
+  for(const attr of part.attributes)span.setAttribute(attr.name,attr.value);
+  span.append(...part.childNodes);if(empty)span.classList.add('reading-empty-anchor');part.remove();
+  p.append(' ',span);
+}
+// The second half of a sentence can stand behind an aid, a note, a table or a list. It begins with a small letter:
+// it goes back to the last unfinished sentence of the same section.
+function joinSplitSentences(root){
+  for(const next of [...root.querySelectorAll(':scope > p:not([hidden],[data-unit],[data-marked],[data-mark-key])')]){
+    if(next.matches(bookMediaAccessory)||next.querySelector('img,svg')||!/^(?:\p{Script=Latin}{2}|\p{Ll}\s)/u.test(shownStart(next))||!/^\p{Ll}/u.test(shownStart(next)))continue;
+    let node=next.previousElementSibling;
+    for(let steps=0;node&&steps<24;steps++,node=node.previousElementSibling){
+      if(node.matches('h1,h2,h3')&&!node.hidden)break;
+      if(node.hidden||!node.matches('p,ul,ol')||node.matches(bookMediaAccessory+',.reading-subtitle'))continue;
+      const p=node.matches('p')?node:[...node.querySelectorAll('li')].at(-1),text=p?paragraphText(p).text.trim():'';
+      if(text.length<=60&&!/;$/.test(text)||/[.!?:]["”’)\]]*$/.test(text)||/=/.test(text))continue;
+      if(!p.querySelector('img,svg'))takeInto(p,next);
+      break;
+    }
+  }
+}
+const shownStart=p=>paragraphText(p).text.trimStart();
 function mergeBookContinuations(root){
   const transcripts=bookTableTranscripts(root);
   for(const p of root.querySelectorAll(':scope > '+bookParagraph)){
@@ -315,16 +338,11 @@ function mergeBookContinuations(root){
       // A frame and its labels can be moved whole. Do not replace a paragraph
       // element that owns a highlight unit directly.
       if([...inline,next].some(node=>node.matches('[data-unit],[data-marked],[data-mark-key]')))break;
-      for(const part of [...inline,next]){
-        p.append(' ');
-        const span=document.createElement('span');
-        for(const attr of part.attributes)span.setAttribute(attr.name,attr.value);
-        span.append(...part.childNodes);if(part!==next&&bookPageBreak(part))span.classList.add('reading-empty-anchor');part.remove();
-        p.append(span);
-      }
+      for(const part of [...inline,next])takeInto(p,part,part!==next&&bookPageBreak(part));
       if(media.length){tail.after(...media);tail=media.at(-1);}
     }
   }
+  joinSplitSentences(root);
   for(const p of root.querySelectorAll(':scope > '+bookParagraph)){
     const strong=p.querySelector(':scope > strong,:scope > span[data-unit] > strong');
     if(!strong||strong.closest('[hidden],[data-reader-metadata]'))continue;

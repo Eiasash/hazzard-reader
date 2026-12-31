@@ -237,7 +237,7 @@ function readableCuts(text,lines,limit,book,safe=readableBoundaries(text)){
       candidates=[...part.matchAll(/;\s+(?=\S)/gu)].map(m=>m.index+m[0].length).filter(at=>safe(offset+at));
     }
     candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2&&
-      (!book||words(part.slice(0,at))>=12&&words(part.slice(at))>=12&&!pointsBack.test(part.slice(at))));
+      words(part.slice(0,at))>=12&&words(part.slice(at))>=12&&!pointsBack.test(part.slice(at)));
     if(!candidates.length)return;
     const at=candidates.reduce((best,n)=>Math.abs(lines(part.slice(0,n))-total/2)<Math.abs(lines(part.slice(0,best))-total/2)?n:best);
     cuts.push(offset+at);split(part.slice(0,at),offset);split(part.slice(at),offset+at);
