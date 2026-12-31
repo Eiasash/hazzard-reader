@@ -99,7 +99,7 @@ When pressure regulation is impaired, acute dosing of an antihypertensive may ad
 
 ### When it is orthostatic hypotension
 
-**Orthostatic hypotension (OH)** is a fall of at least 20 mm Hg systolic or at least 10 mm Hg diastolic when the patient stands up from lying or sitting. **Either one alone is enough.**
+**Orthostatic hypotension (OH)** is a fall of at least 20 mm Hg systolic or at least 10 mm Hg diastolic when the patient stands up from lying or sitting. **Either one alone is enough.** Orthostatic hypotension can show as falls, dizziness, weakness, nausea, palpitations, tremulousness, headache, presyncope or fatigue.
 
 - **Classic OH:** the fall appears within 3 minutes of standing and is sustained.
 - **Initial OH:** the pressure drops at least 40 mm Hg systolic or 20 mm Hg diastolic within 15 seconds of standing, and recovers. A cuff misses it, but the history is often enough: symptoms within the first few steps.
@@ -127,7 +127,7 @@ The weak baroreflex leaves an older adult already partly beta-blocked. Adding an
 
 Other non-neurogenic causes include deconditioning, adrenal insufficiency and aortic stenosis. So are fever, hypertension, hemodialysis, large varicose veins, constrictive pericarditis and atrial myxoma.
 
-Autonomic failure comes with Parkinson disease, Lewy body dementia, multiple system atrophy (MSA), diabetes and amyloidosis.
+Autonomic failure comes with Parkinson disease, Lewy body dementia, multiple system atrophy (MSA), multiple strokes, myelopathy, brain stem lesions, diabetes and amyloidosis.
 
 Other causes damage the peripheral autonomic nerves:
 
@@ -138,7 +138,7 @@ Other causes damage the peripheral autonomic nerves:
 
 In Parkinson disease with OH, attention and executive function are more often impaired.
 
-**MSA** can look like Parkinson disease or Lewy body dementia, but without hallucinations or cognitive defects. Levodopa helps poorly, briefly or not at all. It can cause life-threatening laryngeal stridor. Norepinephrine is usually normal at rest but fails to rise on standing.
+**MSA** can look like Parkinson disease or Lewy body dementia, but without hallucinations or cognitive defects. Levodopa helps poorly, briefly or not at all. MSA can cause life-threatening laryngeal stridor. Norepinephrine is usually normal at rest but fails to rise on standing.
 
 ### Treatment: first the drugs
 
@@ -185,7 +185,7 @@ In a geriatric hospital it was found in 23% of patients admitted with syncope or
 
 It is found in 50% of older adults with unexplained syncope and in 24% to 36% of nursing home residents, with or without OH. It is associated with:
 
-- hypertension, diabetes, renal failure and cerebrovascular disease
+- hypertension, diabetes, renal failure, angina and cerebrovascular disease
 - Parkinson disease, autonomic failure, alcohol use disorder and polypharmacy
 
 ### Treatment
@@ -277,7 +277,7 @@ Counterpressure maneuvers need a warning, which many older adults do not have<sp
 
 Turning the head, a tight collar or scarring after neck radiotherapy may set off syncope. Many patients have no trigger.
 
-To diagnose it, massage one side of the neck and then the other, each for **5 to 10 seconds**, while blood pressure and heart rate are monitored. Avoid massage with carotid bruits, occlusion or heart block. Also avoid it after a transient ischemic attack, stroke or myocardial infarction in the past 3 months.
+To diagnose it, massage one side of the neck and then the other, each for **5 to 10 seconds**, while blood pressure and heart rate are monitored. Avoid massage with carotid bruits, occlusion or heart block. Also avoid it after a transient ischemic attack or stroke in the past 3 months, or a recent myocardial infarction.
 
 CSH is an abnormal response with or without symptoms. It becomes **carotid sinus syndrome (CSS)** when massage reproduces his syncope and the story fits a reflex cause<span class="study-source-link"> (ESC, 2018)</span>.
 
@@ -287,7 +287,7 @@ CSH is an abnormal response with or without symptoms. It becomes **carotid sinus
 | --- | --- | --- |
 | Cardioinhibitory | Asystole of 3 seconds or longer | Dual-chamber pacing is the treatment of choice. |
 | Vasodepressor | A systolic fall of more than 50 mm Hg | Midodrine helped in one small trial. |
-| Mixed | Both | Pacing alone may not be enough. Reduce the drugs that lower the pressure. |
+| Mixed | Both | Pacing alone may not be enough. Reduce the drugs that lower the pressure. Surgical denervation of the carotid sinus is an option when nothing else helps. |
 
 With appropriate pacing, syncope disappears in 85% to 90% of cardioinhibitory cases. In cardioinhibitory CSS, consider pacing over age 40 when syncope is recurrent, frequent and unpredictable<span class="study-source-link"> (ESC, 2018)</span>.
 
@@ -440,7 +440,9 @@ One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic a
 
 ### Suppressants: only briefly
 
-Antihistamines (meclizine), anticholinergics (scopolamine) and benzodiazepines (diazepam) are dangerous in older adults and often cause falls and confusion. If one is needed, give a low dose for an acute episode only. Prolonged use **may compromise central and peripheral adaptation** and so prolong the dizziness.
+Antihistamines (meclizine), anticholinergics (scopolamine) and benzodiazepines (diazepam) are dangerous in older adults and often cause falls and confusion. If one is needed, give a low dose for an acute episode only.
+
+The book's one exception is a long-term benzodiazepine for a severe one-sided lesion when surgery is not possible. Prolonged use **may compromise central and peripheral adaptation** and so prolong the dizziness.
 
 ### Glasses, drugs and other things to correct
 
@@ -513,7 +515,7 @@ Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it i
 | --- | --- | --- |
 | **Dizziness prevalence (≥65 y)** | **4%–30%**, more common in women | **20%–30%** at some time, more common in women; likelihood rises **10% per 5 years** of age, and it is the **most common presenting complaint** in primary care at age **≥85** |
 | **Older-adult syncope cause distribution** | Cardiac causes approximately **one-third**; up to **40%** unexplained | Orthostatic hypotension **30%**, carotid sinus hypersensitivity **20%**, other neurally mediated **20%**, cardiogenic **16%–20%**, multifactorial/unexplained **10%** |
-| **Acute vs chronic dizziness cutoff** | Groups vertigo/presyncope as acute/episodic and disequilibrium/nonspecific as chronic/sustained [<a href="?chapter=45#p670">p. 670</a>]. PPPD lasts ≥3 months (Harrison [p. 165]). | Defines **acute dizziness** as **≤2 months** and **chronic dizziness** as **>2 months** |
+| **Acute vs chronic dizziness cutoff** | Groups vertigo/presyncope as acute/episodic and disequilibrium/nonspecific as chronic/sustained [<a href="?chapter=45#p665">p. 665</a>]. PPPD lasts ≥3 months (Harrison [p. 165]). | Defines **acute dizziness** as **≤2 months** and **chronic dizziness** as **>2 months** |
 
 - **Framingham 10-year cumulative syncope incidence:** **11%** in adults aged **70–79**, rising to **17%** in men and **19%** in women aged **>80**.
 - **Unwitnessed falls and amnesia:** Up to **one-fourth** of syncopal events in older adults present as unexplained falls, and up to **two-thirds** of older patients with syncope may not recall losing consciousness—so multiple unwitnessed or unexplained falls should be evaluated as syncope.

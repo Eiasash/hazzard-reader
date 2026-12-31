@@ -24,14 +24,14 @@ By contrast, wolves keep clear lenses for a decade. In ancestral humans, surviva
 
 ### Evidence that aging rate is modifiable
 
-**Two lines of mammalian evidence** show that aging is a coordinated, modifiable process. They prove aging is not merely unrelated diseases.
+**Two lines of mammalian evidence** show that aging is a coordinated, modifiable process. They support the view that aging is not merely unrelated diseases.
 
 **Longevity models, survival effects, and delayed pathologies**
 
 | Model | Survival Effect | Pathologies Delayed |
 |---|---|---|
 | Caloric restriction (CR; 60% of voluntary intake) | ~40% longer rodent lifespan; repeated in >12 species | Neoplasia, immune senescence, cartilage loss, and cognitive/endocrine decline across gut, lymphocytes, neurons, lens, and collagen |
-| Ames and Snell dwarf mice (growth hormone [GH] deficiency) | >40% longer mean and maximal lifespan | Kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts, and cognitive decline |
+| Ames and Snell dwarf mice (growth hormone [GH] deficiency) | Mean and maximal lifespan longer: Ames >40%, Snell about 40% | Kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts, and cognitive decline |
 
 Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolactin. This tissue synchrony reflects shared damage-slowing mechanisms across organs, not a developmental "clock." Three core tenets follow:
 
@@ -53,7 +53,7 @@ In mice (median lifespan about 28 months), restriction works when started at wea
 
 ### Primates and human evidence
 
-In rhesus monkeys, reduced food intake delays many aging and disease indices. However, monkey lifespan results differed between studies. Disagreements may have stemmed from diet composition, overly rich control diets, and veterinary care differences.
+In rhesus monkeys, reduced food intake delays many aging and disease indices. However, monkey lifespan results differed between studies. Disagreements may have stemmed from diet composition, how much the control animals ate, and veterinary care differences.
 
 In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Current data do not justify prescribing food or protein restriction** to older patients for longevity.
 
@@ -190,7 +190,7 @@ yes: The cell stops dividing for good (senescence), and its mitochondria fail. T
 no: The bare chromosome ends fuse with each other. The genome becomes unstable, and the cell can turn malignant
 ```
 
-Rodent telomere biology diverges from humans. Mice carry much longer telomeres that shorten faster across shorter lives. Telomerase-deficient mice develop skin ulcers, infertility, and lethal gut lesions rather than normal aging. Telomere attrition is unlikely to drive normal aging in rodents.
+Rodent telomere biology diverges from humans. Mice carry much longer telomeres that shorten faster across shorter lives. Telomerase-deficient mice develop skin ulcers, infertility, more of certain tumors, and lethal gut lesions rather than normal aging. Apart from its major role in cancer, telomere attrition is unlikely to drive normal aging in rodents.
 
 ### Senescent cells and senolytics
 
@@ -212,7 +212,7 @@ Because single-strain findings can reflect strain-specific tumors, independent r
 
 Within a species, **smaller body size** predicts longer life. Small dog breeds (<a href="?chapter=1#book-figure-1-8">Figure 1-8</a>), ponies, and slow-growing mice outlive larger counterparts. In humans, socioeconomic status confounds height and longevity because wealthier people are taller and live longer.
 
-Tall stature tracks lower cardiovascular mortality (<a href="?chapter=1#book-table-1-1">Table 1-1</a>). By contrast, short stature associates with lower mortality from six cancers:
+Tall stature tracks lower cardiovascular mortality (<a href="?chapter=1#book-table-1-1">Table 1-1</a>). In two of the populations tall people also had lower all-cause mortality, and in one, fewer strokes. By contrast, short stature associates with lower mortality from six cancers:
 
 - Colorectal, esophageal, and hematopoietic cancers
 - Breast, ovarian, and prostate cancers
@@ -276,7 +276,7 @@ Centenarians carry fewer risk alleles for heart disease, Alzheimer disease, stro
 
 Rare "accelerated aging" disorders mimic selected aging traits early while sparing or diverging from others. The main examples are **Hutchinson-Gilford progeria syndrome (HGPS) and Werner syndrome (WS)**. HGPS usually results from mutations in lamin A, a nuclear-membrane structural protein. WS usually results from mutations in WRN, a DNA helicase and endonuclease.
 
-In **Werner syndrome**, rare mesenchymal tumors occur about 100-fold more often, while typical epithelial and blood cancers are rarer. Patients avoid Alzheimer disease, hypertension, and immune failure, yet develop distinct features:
+In **Werner syndrome**, rare mesenchymal tumors occur about 100-fold more often, while typical epithelial and blood cancers are rarer. Patients avoid Alzheimer disease and other amyloidoses, hypertension, and immune failure, yet develop distinct features:
 
 - Cataracts and graying, plus early-thirties osteoporosis, diabetes, and atherosclerosis
 - Subcutaneous calcifications, altered fat distribution, and vocal changes
@@ -341,12 +341,12 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 | Pancreas, skin and immunity in normal aging | The weight of the pancreas and its exocrine function fall.<br>After menopause, collagen loss is marked in the first 5 years.<br>Neutrophil chemotaxis falls. Naïve T cells decline. | <span class="study-source-link">2022 exam key, 2021 exam key, <a href="?chapter=3#p50">Ch. 3, p. 50</a>, <a href="?chapter=3#p56">p. 56</a></span> · <span class="exam-chip">2022, 2021</span> |
 | Drugs in the aging body | Absorption stays largely unchanged.<br>Lipid-soluble drugs have a larger volume of distribution. | <span class="study-source-link"><a href="?chapter=22#p302">Ch. 22, p. 302</a></span> · <span class="exam-chip">2020</span> |
 | Protecting the aging brain | Physical exercise preserves brain volume and neurogenesis. | <span class="study-source-link">2020 exam key</span> · <span class="exam-chip">2020</span> |
-| Diet and long life in animals | Rodents on 60% of usual intake live about 40% longer. The effect in humans is unknown.<br>In flies and mice, a diet relatively low in protein commonly gives the longest life. | <span class="study-source-link"><a href="?chapter=1#p3">p. 3</a>, <a href="?chapter=1#p4">p. 4</a>, <a href="?chapter=1#p5">p. 5</a></span> · <span class="exam-chip">2022</span> |
-| Genes and human lifespan | Genetics explains 15% to 20% of the variation.<br>Of the genes linked to long life, only APOE was found again in several studies. | <span class="study-source-link"><a href="?chapter=1#p11">p. 11</a></span> · <span class="exam-chip">2022</span> |
-| What slowing aging could bring | Slowing aging as in rodents would add 10-fold more mean life expectancy than ending cancer or myocardial infarction. | <span class="study-source-link"><a href="?chapter=1#p15">p. 15</a></span> |
+| Diet and long life in animals | Rodents on 60% of usual intake live about 40% longer. The effect in humans is unknown.<br>In flies and mice, a diet relatively low in protein commonly gives the longest life. | <span class="study-source-link"><a href="?chapter=1#p3">p. 3</a>, <a href="?chapter=1#p4">p. 4</a>, <a href="?chapter=1#p5">p. 5</a>, <a href="?chapter=1#p6">p. 6</a></span> · <span class="exam-chip">2022</span> |
+| Genes and human lifespan | Genetics explains 15% to 20% of the variation.<br>Of the genes linked to long life, only APOE was found again in several studies. | <span class="study-source-link"><a href="?chapter=1#p17">p. 17</a>, <a href="?chapter=1#p19">p. 19</a></span> · <span class="exam-chip">2022</span> |
+| What slowing aging could bring | Slowing aging as in rodents would add 10-fold more mean life expectancy than ending cancer or myocardial infarction. | <span class="study-source-link"><a href="?chapter=1#p20">p. 20</a></span> |
 | Delay of late-life diseases | Evolved human alleles postpone major late-life diseases by roughly 50 to 60 years. | <span class="study-source-link"><a href="?chapter=1#p4">p. 4</a></span> |
-| Werner syndrome tumors | Mesenchymal tumors are about 100-fold more frequent. | <span class="study-source-link"><a href="?chapter=1#p12">p. 12</a></span> |
-| Telomerase in cancer | It is turned on in about 90% of human malignant tumors. | <span class="study-source-link"><a href="?chapter=1#p8">p. 8</a></span> |
+| Werner syndrome tumors | Mesenchymal tumors are about 100-fold more frequent. | <span class="study-source-link"><a href="?chapter=1#p20">p. 20</a></span> |
+| Telomerase in cancer | It is turned on in about 90% of human malignant tumors. | <span class="study-source-link"><a href="?chapter=1#p13">p. 13</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–21</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f365a90a91b0e154885b1034,mcq-b50ef7b89d34aea2228e11f4">Asked 2x · 2022</a></p>

@@ -60,7 +60,7 @@ The two small 2s in the name mark what counts double: **A**ge 75 and **S**troke.
 | **B** | An earlier bleed |
 | **L** | Labile, an unstable INR |
 | **E** | Elderly, above 65 |
-| **D** | Drugs: aspirin or an NSAID<br>Alcohol |
+| **D** | Drugs: an antiplatelet drug or an NSAID<br>Alcohol |
 
 From **3** the risk is high. Heart failure and diverticulosis are not in it.
 
@@ -103,13 +103,15 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 **Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory. Without bleeding, hold it at an INR of 3.5 to 10 until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
-**A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, and no longer the book's andexanet, whose risk of thrombosis is now judged greater than its benefit<span class="study-source-link"> (FDA, 2025)</span>. A long aPTT without anti-Xa activity means dabigatran.
+**A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, and no longer the book's andexanet, whose risk of thrombosis is now judged greater than its benefit<span class="study-source-link"> (FDA, 2025)</span>.
+
+A long aPTT without anti-Xa activity points to dabigatran; a normal aPTT does not exclude it.
 
 **After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 
 **A pacemaker is put in or changed while he takes warfarin:** at a stroke risk of 5% a year or more go on with warfarin. Stopping it for a heparin bridge brings more bleeding into the pocket.
 
-**He cannot take an anticoagulant for long:** close the left atrial appendage (**Watchman**). Then warfarin for 45 days, aspirin with clopidogrel for 6 months, and aspirin for life. A surgeon can close it during a heart operation.
+**He cannot take an anticoagulant for long:** close the left atrial appendage (**Watchman**). Then warfarin for 45 days, until an echo shows it closed, aspirin with clopidogrel for 6 months, and aspirin for life. With a high bleeding risk: no warfarin, but clopidogrel for 6 months with aspirin. A surgeon can close it during a heart operation.
 
 **The pacemaker reports fast atrial episodes:** first look at the recording. The book considers an anticoagulant after more than 6 minutes with a score above 2, or more than 24 hours with a score above 1.
 
@@ -195,7 +197,7 @@ A block that gets worse on exercise lies below the node.
 
 - **Atrial (AAI):** the sinus node is ill and the AV node healthy.
 - **Dual-chamber (DDD):** the AV node is ill too.
-- **Ventricular (VVI), or without leads:** only for rare symptoms, a bedridden patient or less than 1 year to live. Otherwise it brings more AF and the pacemaker syndrome. In this syndrome atria and ventricles beat out of step, so valves leak and he feels heart failure.
+- **Ventricular (VVI), or without leads:** only when he will rarely need pacing, or for a bedridden patient or less than 1 year to live. Otherwise it brings more AF and the pacemaker syndrome. In this syndrome atria and ventricles beat out of step, so valves leak and he feels heart failure.
 - **Resynchronization (CRT):** he will be paced more than 40% of the time and the ejection fraction is below 50%, because pacing the right ventricle weakens the heart. On the X-ray it has three leads: right atrium, right ventricle and coronary sinus.
 
 **Now:** resynchronization also in every AV block that needs pacing when the ejection fraction is 40% or less.
@@ -212,7 +214,7 @@ In sinus node disease a pacemaker relieves the symptoms and improves the quality
 
 - another block with a QRS of 150 ms or more, in NYHA II to IV (walking)
 - another block with a QRS of 120 to 149 ms, in NYHA III or IV (walking)
-- AF, when the ventricle has to be paced
+- AF with the usual criteria for resynchronization, or when the ventricle has to be paced
 - an old pacemaker that is changed and paces the right ventricle more than 40% of the time
 
 In ischemic heart disease it may help even in NYHA I, with an ejection fraction below 30%, left bundle branch block and a QRS of 150 ms or more.
@@ -241,7 +243,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 **Now, as long as nothing has happened:** first give 3 months of the best drugs<span class="study-source-link"> (ESC, 2026)</span>.
 
-**After an event** the ejection fraction does not matter: a survived cardiac arrest without a cause that can be removed, a sustained ventricular tachycardia in a diseased heart, or a faint with a tachycardia that can be started in the laboratory.
+**After an event** the ejection fraction does not matter: a survived cardiac arrest without a cause that can be removed, a sustained ventricular tachycardia in a diseased heart, or an unexplained faint with a tachycardia that can be started in the laboratory.
 
 **Before or after an event** he should be likely to live more than 1 year in good function<span class="study-source-link"> (ESC, 2026)</span>. Age alone does not forbid it. It prevents more deaths than rhythm drugs do.
 
@@ -305,7 +307,7 @@ The massage is positive in up to 30% of older people with unexplained falls. Wit
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| When to anticoagulate in atrial fibrillation | CHA₂DS₂-VASc score of 2 or more in men, 3 or more in women. Now sex does not count: 2 or more.<br>A score of 4 means about 4.0% stroke risk a year.<br>Ablation of the AV node does not end the need. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1203">p. 1203</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
+| When to anticoagulate in atrial fibrillation | CHA₂DS₂-VASc score of 2 or more in men, 3 or more in women. Now sex does not count: 2 or more.<br>A score of 4 means about 4.0% stroke risk a year.<br>Ablation of the AV node does not end the need. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a>, <a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1203">p. 1203</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
 | CHA₂DS₂-VASc points | 1 point each: heart failure, hypertension, diabetes, age 65 to 74, female, vascular disease.<br>2: age 75 or more, prior stroke or transient ischemic attack.<br>Stroke risk a year: 0% at 0 points, 2.2% at 2, 4.0% at 4, 9.8% at 6, 15.2% at 9. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2024</span> |
 | Apixaban dose if nonvalvular | 5 mg twice daily.<br>2.5 mg with 2 of: age 80 or more, weight 60 kg or less, creatinine 1.5 mg/dL or more.<br>Israel: 2.5 mg also at a clearance of 15 to 29 mL/min alone. | <span class="study-source-link"><a href="?chapter=77#p1205">p. 1205</a>, Israeli apixaban guide, 2026</span> · <span class="exam-chip">2025, 2023, 2020</span> |
 | Valvular atrial fibrillation | Warfarin, whatever the score.<br>Moderate to severe mitral stenosis: INR 2 to 3.<br>Mechanical mitral valve, or mechanical aortic valve with fibrillation: INR 2.5 to 3.5. | <span class="study-source-link"><a href="?chapter=77#p1203">[p. 1203</a>], <a href="?chapter=75#p1161">[p. 1161</a>]</span> · <span class="exam-chip">2024, 2023</span> |
@@ -313,7 +315,7 @@ The massage is positive in up to 30% of older people with unexplained falls. Wit
 | HAS-BLED bleeding score | 1 each: hypertension, abnormal liver, abnormal kidneys, stroke, bleeding, labile INR, over 65, antiplatelet or NSAID, alcohol.<br>0 to 2 is low risk, 3 to 9 high. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2025</span> |
 | Apixaban below a clearance of 15 | The book allows it below a creatinine clearance (CrCl) of 15 mL/min.<br>Now in Israel: not recommended below 15 or on dialysis. | <span class="study-source-link"><a href="?chapter=77#p1203">p. 1203</a>, Israeli apixaban guide, 2026</span> · <span class="exam-chip">2024</span> |
 | Heart rate in atrial fibrillation | Few symptoms: aim for 80 to 110 bpm at rest.<br>Ejection fraction below 40%: no diltiazem or verapamil. Mortality is higher. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a></span> · <span class="exam-chip">2024</span> |
-| Defibrillator after infarction | Wait over 40 days, or 90 after revascularization.<br>Then ejection fraction 35% or less in NYHA class II to III, or below 30% in class I. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> · <span class="exam-chip">2023</span> |
+| Defibrillator after infarction | Wait over 40 days, or 90 after revascularization.<br>Then ejection fraction 35% or less in NYHA class II to III, or below 30% in class I, on full drug treatment. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> · <span class="exam-chip">2023</span> |
 | AV block: when to pace | Acquired Mobitz II, high-grade or third-degree block, not reversible or physiologic.<br>Book: if symptomatic. Now: even without symptoms. | <span class="study-source-link"><a href="?chapter=77#p1195">p. 1195</a>, <a href="?chapter=77#p1198">p. 1198</a>, <a href="?chapter=77#p1199">p. 1199</a></span> |
 | Heart failure: who gains from CRT | Cardiac resynchronization therapy (CRT) works best with: ejection fraction 35% or less, sinus rhythm, left bundle branch block, QRS 150 ms or more, and NYHA class II, III or ambulatory IV.<br>Less sure: another block with a QRS of 150 ms or more, or of 120 to 149 ms in NYHA III or IV. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
 | Heavy right ventricular pacing | Pacing 40% of the time or more raised heart failure admissions 2.6-fold.<br>Resynchronize in AV block with ejection fraction below 50% and expected pacing above 40%. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |

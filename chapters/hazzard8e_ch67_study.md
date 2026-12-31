@@ -20,7 +20,7 @@
 
 | | Palliative care | Hospice |
 | --- | --- | --- |
-| **When** | At any stage of a serious illness | When life is short |
+| **When** | At any stage of a serious illness | When life is short: less than 6 months |
 | **The aim** | A better life, also beside treatment that can cure | Comfort. It does not aim to shorten life or to prolong it. |
 | **Who** | **Every doctor.** Specialists when the symptoms or the decisions are hard. | A team that also helps the family, before and after the death |
 
@@ -35,7 +35,7 @@ In Israel, the statutory health basket funds palliative and hospice care through
 
 **Exam:** how does palliative care in dementia differ from that in cancer? **Not in the burden: the physical symptoms are as heavy.** In their last year 64% of these patients had pain, 59% constipation and 57% no appetite. Confusion came in 83%, urinary incontinence in 72% and low mood in 61%.
 
-It is not only for the last stage, and a specialist helps here as well. What differs is that he can no longer tell you what hurts.
+It is not only for the last stage, and a specialist helps here as well. What differs is the long, slow course, and that he can no longer tell you what hurts.
 
 ### He eats less and less
 
@@ -58,7 +58,7 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 | **Dying:** at most 6 months to live (section 16) | **He gets food and fluids,** also by another way than the mouth, and also against his earlier wish. Not when it is shown to harm him or to make him suffer. |
 | **In the final stage:** several organs failed, at most 2 weeks to live (section 17) | He suffers much and had not wanted his life prolonged: **no food, but fluids go on,** unless they harm him or make him suffer. |
 
-A dying patient **who can decide** may refuse food and fluids. First try to persuade him. Pain and suffering are always treated, also when the drug carries a reasonable risk to his life (section 23).
+A dying patient **who can decide** may refuse food and fluids. First try to persuade him. Pain and suffering are always treated, as he wishes, also when the drug carries a reasonable risk to his life (section 23).
 
 **What the Ministry of Health says about the dying patient with dementia**
 
@@ -66,8 +66,8 @@ Alternative hydration or nutrition is indicated when oral feeding cannot meet ne
 
 - Negligible oral intake, or no caregiver able to feed patiently
 - Recurrent aspiration despite careful feeding
-- Recurrent infections
-- Missed essential drugs
+- Recurrent infections that prevent feeding by mouth
+- Essential regular drugs that cannot be given by mouth
 
 The doctor does not decide this alone, but with the nurse, the speech therapist, the dietitian and the rest of the team.
 
@@ -111,7 +111,7 @@ The five parts of PAINAD together give 0 to 10 points. The more points, the more
 4. Try what is not a drug.
 5. Only then a drug, when he or those who care for him are in danger.
 
-**An antipsychotic is the last step,** only when he is in danger or suffers badly: the lowest dose, for the shortest time, looked at again at least every 6 weeks<span class="study-source-link"> (NICE, 2018)</span>.
+**An antipsychotic is the last step,** only when he is in danger, puts others in danger or suffers badly: the lowest dose, for the shortest time, looked at again at least every 6 weeks<span class="study-source-link"> (NICE, 2018)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp. 1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, p. 1058</a>; Husebo 2011; McCarthy 1997; Mitchell 2015; Givens 2010; NICE NG97, 2018; Israeli Dying Patient Act, 2005; National Committee on PEG, 2016.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-a7281baa9e47a1ae8a80819e,mcq-e30d5b23a9f65b0c495739e2">Asked 5x · 2025, 2023, 2021, 2020</a></p>
@@ -145,9 +145,9 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 | Document function (<a href="?chapter=67#book-table-67-4">Table 67-4</a>) | Role and clinical limits |
 | --- | --- |
-| **Surrogate designation** | Names a trusted adult to decide if capacity is lost; vital when estranged from family or choosing outside default hierarchies |
-| **Future-care directives** | Records wishes for hypothetical loss of capacity, though it cannot anticipate every future clinical scenario |
-| **Portable clinician orders** | Translates preferences on resuscitation, artificial nutrition, and life support into actionable orders across home, hospital, and long-term care |
+| **Surrogate designation** (durable power of attorney for health care, or health care proxy) | Names a trusted adult to decide if capacity is lost, but does not specify wishes; vital when estranged from family or choosing outside default hierarchies |
+| **Future-care directives** (living will) | Records wishes for hypothetical loss of capacity, though it cannot anticipate every future clinical scenario |
+| **Portable clinician orders** (POLST), for current care | Translates preferences on resuscitation, artificial nutrition, and life support into actionable orders across home, hospital, and long-term care |
 
 **The Israeli laws behind these papers:**
 
@@ -188,8 +188,8 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 | Criteria | The stage | What helps |
 | --- | --- | --- |
-| **1 to 2** | Pre-frail. It shows only under stress. | Moving, strength, enough food, no vitamin D deficiency, fewer drugs, treating depression |
-| **3** | Frail: weak, slow, less active | **Strength training.** Supplements only together with it. Training before an operation. |
+| **1 to 2** | Pre-frail. It shows only under stress. | Treating what sets it off, moving, strength, enough food, no vitamin D deficiency, fewer drugs, treating depression |
+| **3** | Frail: weak, slow, less active | All of the row above, and **strength training.** Stretching, Tai chi and aerobic exercise help too. Supplements only together with it. Training before an operation. |
 | **4 to 5, with low albumin and low cholesterol** | End stage: many die within 6 to 12 months. | **Change the home and add help.** Hard rehabilitation may harm. |
 
 **Not sure whether he can still get better?** Try to improve his function for a set time. If it fails, talk again about goals and prognosis.
@@ -235,7 +235,7 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 
 He is not choking, and it probably does not trouble him. Tell this to the family, and turn him on his side. **Do not suction:** it seldom helps and it is unpleasant.
 
-**A drug only when it troubles him:** scopolamine, glycopyrronium or atropine. Look again within 12 hours. If he gets too sleepy, confused or cannot pass urine, change the drug earlier.
+**A drug only when it troubles him:** scopolamine, hyoscine butylbromide, glycopyrronium or atropine. Look again preferably every 4 hours, at the latest within 12 hours. If he gets too sleepy, confused or cannot pass urine, change the drug earlier.
 
 ### Nothing helps any more
 
@@ -261,7 +261,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 | Long-term oxygen in COPD | Resting saturation at most 88% or oxygen pressure at most 55 mmHg.<br>With heart failure, cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%): 89% or 59 mmHg. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
 | Feeding a dying patient in Israel | A capable patient may refuse food and fluids.<br>**Not capable, dying** (at most 6 months to live): food and fluids are given unless medically contraindicated.<br>**Not capable, final stage** (at most 2 weeks): if the patient suffers significantly and did not want life prolonged, food is withheld. Fluids go on unless they cause suffering or harm. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
 | Constipation with opioids | It occurs in 41% to 94% of users.<br>Start a laxative with every opioid, and ask about constipation routinely. | <span class="study-source-link"><a href="?chapter=87#p1377">Ch. 87, p. 1377</a>, <a href="?chapter=69#p1075">Ch. 69, p. 1075</a>, <a href="?chapter=87#p1355">Ch. 87, p. 1355</a></span> · <span class="exam-chip">2021</span> |
-| End-stage frailty | With 4 or 5 criteria and low albumin and low cholesterol, mortality is high over 6 to 12 months. | <span class="study-source-link"><a href="?chapter=67#p1048">p. 1048</a></span> |
+| End-stage frailty | With 4 or 5 criteria and low albumin and low cholesterol, mortality is high over 6 to 12 months. | <span class="study-source-link"><a href="?chapter=67#p1049">p. 1049</a></span> |
 | Resuscitation in hospital after 65 | 17% survive to discharge, and 7% are discharged home. | <span class="study-source-link"><a href="?chapter=67#p1053">p. 1053</a></span> |
 | Best time in hospice | The highest-quality outcomes tend to occur after more than 30 days. | <span class="study-source-link"><a href="?chapter=67#p1047">p. 1047</a></span> |
 | Survival estimates by clinicians | They tend to overestimate survival 3 to 5 times. Prognostic indices may do better. | <span class="study-source-link"><a href="?chapter=67#p1051">p. 1051</a></span> |
@@ -387,6 +387,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 
 - In Israel in 2025, people aged 65 or older accounted for **83.3%** of deaths. At age 65, mean remaining life expectancy was **20.2 years for men** and **23.0 years for women**. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=10)
 - **Israeli law & Ministry of Health (MoH) policy:** Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)); MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service; National Committee (11.8.2016) — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage; age **80** noted as literature confounder.
+- The PEG rule is for a dying patient with dementia.
 
 ### הפעלת שירות פליאטיבי והוספיס בישראל
 

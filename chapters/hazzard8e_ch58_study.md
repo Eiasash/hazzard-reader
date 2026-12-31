@@ -137,6 +137,7 @@ The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with s
 - poor vision or hearing
 - an earlier delirium
 - stroke or TIA
+- hypertension or carotid artery disease
 - alcohol abuse
 
 ### What the hospital adds (precipitating)
@@ -164,7 +165,8 @@ Look for these too:
 - hypercalcemia, thyroid or adrenal disease
 - vomiting or low blood pressure in a patient on steroids: suspect **adrenal crisis**, and give hydrocortisone by injection and fluids
 - carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
-- dehydration, major surgery, or more than 10 days in the ICU
+- renal or hepatic failure
+- dehydration, major surgery, trauma, an urgent admission, coma, or more than 10 days in the ICU
 - untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
 
 Delirium is often the **only sign of a life-threatening illness**, such as sepsis, pneumonia or myocardial infarction. In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
@@ -234,9 +236,11 @@ The warm drink, relaxing music and back massage cut the use of sleeping medicine
 
 **Avoid physical restraints.** They increase agitation, injury and delirium.
 
-**In Israel**, restraint is a last resort, never against a competent adult's will<span class="study-source-link"> (Circular 15/2009)</span>. An order lasts up to **8 hours** and can be renewed. Beyond **24 hours** in a row, the department head must approve. A nurse assesses him **every other hour**. Staff visit at least every half hour.
+**In Israel**, restraint is a last resort, never against a competent adult's will<span class="study-source-link"> (Circular 15/2009)</span>. An order lasts up to **8 hours** and can be renewed. Beyond **24 hours** in a row, the department head must approve.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p884">Hazzard pp. 884</a>, <a href="?chapter=58#p886">886–889</a>, <a href="?chapter=53#p797">Ch. 53 p. 797</a>, <a href="?chapter=68#p1057">Ch. 68 p. 1057</a>; Harrison 22e, pp. 81, 186; FOCUS Cognitive Ancillary Study (transfusion after hip fracture), 2013; <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Physical Restraint Circular 15/2009</a></p>
+A nurse assesses him **every other hour**. Staff visit at least every half hour, or every hour if he is fully conscious and can call them. In a geriatric institution, after more than a week of restraint in a row, the order is renewed every 48 hours.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p884">Hazzard pp. 884</a>, <a href="?chapter=58#p886">886–889</a>, <a href="?chapter=53#p795">Ch. 53 pp. 795</a>, <a href="?chapter=53#p797">797</a>, <a href="?chapter=68#p1057">Ch. 68 p. 1057</a>; Harrison 22e, pp. 81, 186; FOCUS Cognitive Ancillary Study (transfusion after hip fracture), 2013; <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Physical Restraint Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-194c7693fedb20234ecb92da,mcq-44875ac01536e75940855557,mcq-598f048abb98dabbd6c59fd5,mcq-ac16b91fc581bb67ba82ac50">Asked 4x · 2023, 2021, 2020</a></p>
 
 ## Dangerous agitation: which drug
@@ -253,7 +257,7 @@ The warm drink, relaxing music and back massage cut the use of sleeping medicine
 
 **Before the first dose of haloperidol,** take an ECG and correct the electrolytes. **A long QTc rules it out**<span class="study-source-link"> (MHRA, 2021)</span>. With a long QTc or low potassium avoid quetiapine too. If palpitations come just before a faint, put him on a heart monitor, even after a normal ECG<span class="study-source-link"> (ESC, 2018)</span>.
 
-A QTc is long above **440 ms** in a man or **470 ms** in a woman. Above 500 ms, stop the drug<span class="study-source-link"> (British Heart Rhythm Society, 2019)</span>.
+A QTc is long above **440 ms** in a man or **470 ms** in a woman. Above 500 ms, stop the drug and call the cardiologist at once<span class="study-source-link"> (British Heart Rhythm Society, 2019)</span>.
 
 **Haloperidol, step by step**
 
@@ -365,8 +369,8 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change that began in the past 2 weeks and is still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 | What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
