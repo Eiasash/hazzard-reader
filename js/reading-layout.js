@@ -1808,7 +1808,7 @@ window.HazzardReading = (() => {
       for(const extra of links.slice(1))extra.remove();
       host.append(link);
     }
-    for(const badge of copy.querySelectorAll('a.reading-row-asked,.reading-row-year'))badge.remove();
+    for(const badge of copy.querySelectorAll('a.reading-row-asked,table .reading-row-year'))badge.remove();
     for(const hook of copy.querySelectorAll('.memory-hook')){
       group([...hook.querySelectorAll('a.reading-asked')],hook.querySelector('.memory-hook-body')||hook,true);
     }

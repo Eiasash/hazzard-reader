@@ -164,13 +164,14 @@ body #reader #copy .law-lessons-part {
 body #reader #copy .law-lessons-part {margin-block-end:18px}
 #copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before {content:attr(data-part);margin-block:0 18px}
 /* A subtitle that stands right under its section title. */
-#copy.reading-copy:not(.drug-index) h2 + :is(h3,h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:14px}
+#copy.reading-copy:not(.drug-index) h2:not(.sr-only) + :is(h3,h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:14px}
 #copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:24px 5px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
 #copy.reading-copy p.reading-subtitle:not(.reading-table-subject) :is(strong,b) {font:inherit}
 #copy.reading-copy:not(.drug-index) > h1 + :is(h2,h3):not(summary *, .sr-only),
 #copy.reading-copy:not(.drug-index) .law-lessons > :is(.law-lesson:first-child,.law-lessons-part + .law-lesson) > h2:first-child {margin-block-start:0}
 /* Keep a section heading with the first list, table or figure it introduces. */
-#copy.reading-copy :is(h2,h3,h4) + .reading-table-frame:not([hidden]) {margin-block-start:0}
+#copy.reading-copy :is(h2,h3,h4,p.reading-subtitle) + .reading-table-frame:not([hidden]) {margin-block-start:12px}
+#copy.reading-copy .study-numbers > h3[data-part] + .reading-table-frame:not([hidden]) {margin-block-start:0}
 /* The chapter's name stands over its first paragraph. The bar above takes it over when it has scrolled away. */
 body #reader #copy h1.chapter-canonical-title {
   margin:2px 0 14px;padding:0;border-block-end:1px solid var(--line);color:var(--title);font:700 var(--name-size)/var(--name-line) var(--title-font);text-align:start;text-wrap:wrap;
@@ -200,6 +201,7 @@ body #reader #copy h1.chapter-canonical-title {
 #copy .memory-hook {margin-block:24px}
 #copy .memory-hook :is(.memory-aid-label,strong.hook-heading) {display:block;font:700 var(--sub-size)/var(--sub-line) var(--reading);color:var(--title)}
 #copy .memory-hook .hook-heading {margin-block:6px 0;padding:0;border:0;background:transparent}
+#copy .memory-hook-body > :is(ul,ol):first-child {margin-block-start:8px}
 #copy .memory-hook .hook-heading strong {display:block;margin-block-start:var(--heading-gap);font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
 #copy .reading-section-footer {margin:2px 0 0;padding:0;border:0}
 #copy a.reading-asked {
@@ -311,7 +313,6 @@ body #reader #copy h1.chapter-canonical-title {
   & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
   & :is(td,th) img {max-inline-size:100%;height:auto}
   & :is(td,th) :is(ul,ol) {padding-inline-start:18px;margin:0}
-  & :is(td,th) li+li {margin-block-start:5px}
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
 }
 /* The table that opens a fold of the same name stands right under that name. */
@@ -320,6 +321,9 @@ body #reader #copy h1.chapter-canonical-title {
   & > .reading-table-title {margin-block-end:4px}
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-columns="1"] {table-layout:fixed}
+/* Short cells in three columns or more: the columns stand closer before the table gives up its form. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.close-columns :is(td,th) {padding-inline:5px;letter-spacing:-.01em}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.close-columns thead th {font-size:var(--table-size)}
 /* A raised letter or number does not push its line apart. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(thead th,.row-band,.cell-value) sup {line-height:0}
 /* A printed number is the mark of its line. No bullet stands before it. */
@@ -353,7 +357,7 @@ body #reader #copy h1.chapter-canonical-title {
   & :is(tbody,tfoot,thead):not([hidden]) {display:block}
   & tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   &[data-columns="1"] tr {grid-template-columns:minmax(0,1fr)}
-  & tr > :is([colspan]:not([colspan='1']),[data-wide-detail],.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
+  & tr[data-row-name]::before {grid-column:1/-1}
   & tr > :is(td,th) {border-block-end:0}
   & tr > :has(> .cell-value) {border-block-start:1px solid var(--grid-line)}
   & tr > :is(td,th) {grid-column:1/-1;border-inline-start:0}
@@ -362,26 +366,21 @@ body #reader #copy h1.chapter-canonical-title {
   & tr > [data-empty-detail] {display:none}
   & :is(.row-name,.row-band),& tr[data-row-name]::before {
     border-inline:0;border-block-end:0;padding:7px 8px;
-    background:var(--table-head);color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--reading);
+    background:var(--table-head);color:var(--title);font:700 var(--card-size)/1.35 var(--reading);
   }
+  /* The name of a group of cards stands on the ground of a part, the name of a card on its own. */
+  &:has(tbody .row-name) tr[data-group-band] > .row-band {background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink)}
   & :is(.row-name,.row-band) + :is(td,th),& .reading-row-continuation > :first-child {border-inline-start:0}
   & tr[data-row-name]::before {content:attr(data-row-name)}
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
   & :is(colgroup,thead):not([hidden]) {display:none}
-  &[data-columns="2"] > thead:not([hidden]) {
-    display:block;
-    & > tr {display:flex;flex-wrap:wrap}
-    & > tr > :is(th,td) {flex:1 1 0;min-inline-size:min-content}
-    & > tr > [colspan]:not([colspan="1"]) {flex-basis:100%}
-  }
-  &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);grid-column:1;
     color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:anywhere;
   }
   /* A quiet name at the side, its text beside it. */
-  &:not([data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
+  &:not([data-columns="2"],[data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
     display:grid;grid-template-columns:var(--field-width,78px) minmax(0,1fr);column-gap:10px;align-items:baseline;
     & > * {grid-column:2;min-inline-size:0}
   }
@@ -404,7 +403,7 @@ body #reader #copy h1.chapter-canonical-title {
   }
   & tbody tr > :first-child {
     padding:7px 8px;border-block-end:0;background:var(--table-head);color:var(--title);
-    font:700 var(--row-title-size)/var(--row-title-line) var(--reading);
+    font:700 var(--card-size)/1.35 var(--reading);
   }
   & tbody tr > [data-empty-detail] {display:none}
   & tbody tr > [data-column]::before {content:none}
@@ -413,8 +412,7 @@ body #reader #copy h1.chapter-canonical-title {
     margin-block-start:5px;color:var(--muted);font:400 var(--type-small)/19px var(--reading);
   }
 }
-:is(#copy,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
-:is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards,[data-key-number-grid]) tr > :first-child {inline-size:33.333%}
+:is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards) tr > :first-child {inline-size:33.333%}
 :is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-names]:not(.visual-cards) tr > :first-child {inline-size:calc(var(--name-em) * 1em + 13px);padding-inline-end:4px}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-value>.row-band {display:block}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-image-alias {display:inline-block;inline-size:0;overflow:hidden}
@@ -451,7 +449,20 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 #copy .reading-empty-anchor {margin:0!important;padding:0!important;line-height:0!important;min-block-size:0}
 #copy .reading-empty-anchor>.pg {position:absolute}
 
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-line {padding-inline-start:8px;text-indent:-8px;margin-block:0 5px}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid {
+  /* Several lines in one cell are points: a small dot and a straight edge. A single line has none. */
+  & .cell-line {margin-block:0 var(--point-gap)}
+  & :is(td,th) ul:not(:has(> li > ol:first-child)) {
+    padding:0;list-style:none;
+    & > li + li {margin-block-start:var(--point-gap)}
+    & ul {margin-block-start:var(--point-gap)}
+  }
+  & :is(.cell-line:not(:only-child,.row-band,.cell-lead,.parallel-line-title,.table-hierarchy-parent,.row-name *),:is(td,th) ul > li:not(:has(> ol:first-child))) {
+    position:relative;padding-inline-start:12px;
+    &::before {content:"•";position:absolute;inset-inline-start:0;color:var(--blue);font-weight:400}
+  }
+  & :is(td,th) ul ul > li::before {content:"–"}
+}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-line:last-child {margin-block-end:0}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .cell-value > .cell-line.row-band {margin:-8px -8px 7px}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=lower] {text-transform:lowercase}
@@ -487,7 +498,15 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-subhead td {background:var(--table-head);font-weight:700;color:var(--title)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards > thead {display:none!important}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-columns="2"] tbody tr>[data-column]::before {content:attr(data-column)}
+/* One value column: the two names stand once, over the cards, and the value has the whole width. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-columns="2"]:not([data-key-number-grid],[data-omit-head],[data-wound-figure],[data-parallel-prefix],[data-shared-head]) {
+  & > thead:not([hidden]) {display:block!important}
+  & > thead > tr:last-child {display:block;padding:6px 8px;border:0}
+  & > thead > tr:not(:last-child) {display:none}
+  & > thead > tr:last-child > :is(th,td):not([hidden]) {display:inline;padding:0;border:0;background:none;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
+  & > thead > tr:last-child > :is(th,td):not([hidden]) ~ :is(th,td):not([hidden])::before {content:" · "}
+  & tbody tr > [data-column]::before {content:none}
+}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards tr>[data-row-title-detail] {grid-column:1/-1}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid tr[data-group-band]>td {background:var(--table-head);font-weight:700}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .drug-dose-pair {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding-block:6px;border-block-end:1px solid var(--grid-line)}
@@ -515,11 +534,6 @@ body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 
 body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-key-number-grid] tbody tr>[data-column]::before {content:none!important}
-/* "Value" says nothing above the only value of a card (Harrison, Key numbers). */
-:is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child))::before {content:none!important}
-:is(#copy,#tableViewer) table.visual-grid.visual-cards tbody tr>[data-column="Value"]:nth-child(2):is(:last-child,:has(+.reading-source-former:last-child)),
-#copy[data-chapter-id="155s"] table.visual-grid.visual-cards tbody tr>[data-column="What to expect"] {display:block!important}
-#copy[data-chapter-id="155s"] table.visual-grid.visual-cards tbody tr>[data-column="What to expect"]::before {content:none!important}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}
@@ -537,7 +551,7 @@ body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-
 :is(#copy,#tableViewer) table.visual-grid .table-shared-text.row-band,
 :is(#copy,#tableViewer) table.visual-grid[data-shared-overview] tr[data-group-band] > :is(td,th).row-band {font:400 var(--table-size)/var(--table-line) var(--reading)!important;background:var(--surface);color:var(--text)}
 .reading-paragraph-break[data-reading-break=point] {height:5px}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .row-band .table-case-word[data-case=exact]::before {font-size:var(--row-title-size)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .row-band .table-case-word[data-case=exact]::before {font-size:var(--card-size)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .table-field-note-label {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name))::before {content:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;grid-column:1;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
