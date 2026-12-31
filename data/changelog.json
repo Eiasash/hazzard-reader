@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1129",
+      "date": "2026-12-31",
+      "changes": [
+        "Titles now have three steps that look different. The chapter's name stands over its first paragraph, sections and subtitles follow in two sizes, and a table's name has a font of its own.",
+        "Tables: the names of the columns stand small at the side, beside their text. A table with two columns and short names stays a table on the phone. Tables with up to twelve rows are shown whole, and a longer one names the rows that are left on its button.",
+        "What the exam wants stands in a pale blue box. Every button to past questions says exam questions, also when they come from another chapter. The dated links inside Israeli law and Required articles are gone. The button of the section holds their questions.",
+        "No line runs down the side of a text any more. Beside a table stands one icon, for the full screen, and the bookmark is there."
+      ]
+    },
+    {
       "version": "v1128",
       "date": "2026-12-31",
       "changes": [
