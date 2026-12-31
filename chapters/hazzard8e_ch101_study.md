@@ -30,7 +30,7 @@ The incidence of RA rises with age and peaks in the sixth to eighth decade.
 
 | Test | What it tells you |
 |---|---|
-| **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Low titers are common in healthy older people (up to 15%). |
+| **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Low titers are common in healthy older people (up to 15% in Harrison, 30% by age 90 in Hazzard). |
 | **Anti-CCP** | It is as sensitive but **more specific** (88% to 96%), and stable with normal aging.<br>It also marks erosive disease and may precede clinical onset by years. |
 | **ESR** | It rises with age, above all in women, so it does not prove active joint disease. |
 
@@ -96,7 +96,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **Hepatitis.** Before an anti-TNF drug send a hepatitis panel and fungal serology, again every 1 to 2 years. Before rituximab test for hepatitis B. If she has it, give antiviral prophylaxis; watching is not enough. Chronic hepatitis B rules out anti-TNF drugs.
 
-**The patient herself.** Assess cognition, function, social support, falls, continence, hearing and sight. Poor memory can mean missed or doubled doses. Cancer, an unhealed pressure ulcer, chronic lung disease, frequent urinary infections and diverticulitis make complications likelier. Infection may show only as confusion, without fever or raised white cells.
+**The patient herself.** Assess cognition, function, social support, falls, continence, hearing and sight. Poor memory can mean missed or doubled doses. Cancer, an unhealed pressure ulcer, chronic lung disease, frequent urinary infections, high cholesterol and diverticulitis make complications likelier. Infection may show only as confusion, without fever or raised white cells.
 
 **Influenza vaccine on methotrexate.** Never miss it. If the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response<span class="study-source-link"> (ACR, 2022)</span>.
 
@@ -108,11 +108,17 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **Now, in Israel:** PCV20 at least 2 weeks before the drug, or as soon as possible if missed. Recombinant [zoster vaccine](?chapter=107s&focus=full) from age 18, at least 1 month before<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
-**On prednisone 20 mg a day or more** give the influenza vaccine now, other nonlive vaccines once below 20 mg.
+**On prednisone 20 mg a day or more** give the influenza vaccine now, other nonlive vaccines once below 20 mg<span class="study-source-link"> (ACR, 2022)</span>. In Israel PCV20 is given as soon as possible, on 20 mg or more too, and his doctor may give the zoster vaccine during the treatment<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
 **On rituximab** give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>.
 
-**COVID-19 vaccine, in the book.** Hydroxychloroquine goes on unchanged. If the disease allows, hold methotrexate, mycophenolate, JAK inhibitors, belimumab and subcutaneous abatacept for 1 to 2 weeks after each dose. Give the vaccine 2 to 4 weeks before the next rituximab.
+**COVID-19 vaccine, in the book.**
+
+- Hydroxychloroquine goes on unchanged.
+- If the disease allows, hold methotrexate, mycophenolate, JAK inhibitors, belimumab and subcutaneous abatacept for 1 to 2 weeks after each dose.
+- Give the vaccine 2 to 4 weeks before the next rituximab, and 1 week before the next abatacept infusion.
+- Give cyclophosphamide 1 week after the vaccine, and no paracetamol or NSAID in the 24 hours before it.
+- On anti-TNF and other cytokine blockers the experts did not agree.
 
 **A dirty wound after rituximab.** Within 24 weeks give tetanus immunoglobulin. Later, a [booster](?chapter=16s&focus=full) if the last was 5 or more years ago<span class="study-source-link"> (CDC, 2026)</span>.
 
@@ -124,7 +130,9 @@ The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor funct
 
 1. **First drug.** In moderate or high activity give methotrexate alone, 10 to 25 mg **once a week**, with daily folic acid, also with mild, stable lung disease, nodules, or a fatty liver without fibrosis or abnormal liver tests. **Exam:** no steroid, not even short term. **Now:** ideally with a short steroid course<span class="study-source-link"> (EULAR, 2025)</span>.<br>In low activity, prefer hydroxychloroquine, then sulfasalazine, methotrexate, leflunomide.
 2. **The tablets do too little, upset her stomach or are hard to swallow.** Give methotrexate subcutaneously.
-3. **Not enough after 3 to 6 months at the highest tolerated dose.** **Exam:** add a biologic or a JAK inhibitor, not conventional triple therapy. **Now:** add a biologic; a JAK inhibitor only after weighing heart, cancer and clot risks, highest from age 65 and in smokers, even past ones.<br>If the first biologic fails: **Exam:** change the class. **Now:** another biologic of any class.
+3. **Not enough after 3 to 6 months at the highest tolerated dose.** **Exam:** add a biologic or a JAK inhibitor, not conventional triple therapy.
+   - **Now:** add a biologic; a JAK inhibitor only after weighing heart, cancer and clot risks. From age 65, in smokers, even past ones, and with heart or cancer risk: only when no other drug suits.
+   - If the first biologic fails: **Exam:** change the class. **Now:** another biologic of any class.
 4. **At target (remission or low activity) for at least 6 months.** **Exam:** keep all doses; second best, lower them; stop last, gradually. **Now:** in lasting remission reduce with caution: stopping often brings a flare.
 
 **Her other disease decides**
@@ -134,7 +142,7 @@ The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor funct
 | Heart failure, class III or IV | No anti-TNF drug. If failure begins on one, switch class. |
 | A clot in the past | No JAK inhibitor: tofacitinib carries a higher risk of thrombosis than TNF inhibitors. If on it, change to an anti-TNF drug and keep methotrexate. |
 | Both of these | When methotrexate alone fails, adding abatacept is a non-TNF option. |
-| Serious infection within 12 months | If not at target, add a conventional drug; with sulfa allergy, hydroxychloroquine. No biologic, JAK inhibitor, or new or higher steroid dose. |
+| Serious infection within 12 months | If not at target, add a conventional drug; with sulfa allergy, hydroxychloroquine, rather than a biologic or JAK inhibitor. No new or higher steroid dose. |
 | Nontuberculous mycobacteria in the lung | If not at target, add a conventional drug; if a biologic is needed, prefer abatacept. Lowest possible steroid dose. |
 | Lymphoma, even treated | In lymphoproliferative disorders, prefer rituximab. |
 | Rheumatoid vasculitis or interstitial lung disease | Rituximab may help, also after another biologic has failed. |
@@ -143,12 +151,13 @@ The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor funct
 
 - **Methotrexate:** low blood counts, liver, lung, mouth ulcers, infection. Lower the dose as the kidney weakens; none below eGFR 30<span class="study-source-link"> (STOPP, 2023)</span>.
 - **Hydroxychloroquine:** up to 5 mg/kg a day. May prolong QT. **Exam:** eyes every year. **Now:** first check at the start; yearly ones may wait 5 years only without risk factors<span class="study-source-link"> (AAO, 2025)</span>. Starting at an older age is such a risk factor, like kidney disease and tamoxifen, so she keeps the yearly check. Not with macular degeneration or an inoperable dense cataract.
+  - It can harm the retina, and leave reversible deposits in the cornea.
 - **Sulfasalazine:** low white cells, stomach, rash. Not in sulfa allergy.
 - **Leflunomide:** diarrhea, liver, low white cells. Half-life 14 days: in severe toxicity stop it and give cholestyramine. Leucovorin is for methotrexate.
-- **Anti-TNF drugs:** infection, tuberculosis, fungi, rarely demyelination.
+- **Anti-TNF drugs:** infection, tuberculosis, fungi, more cancer in one analysis; rarely demyelination, aplastic anemia, lupus-like illness or depression.
 - **Tocilizumab** (blocks the IL-6 receptor): infection, low white cells and platelets, lipids, liver, bowel perforation. Avoid if possible after diverticulitis.
-- **Rituximab** (against CD20): infection, hepatitis B, weak vaccine response, rarely a brain infection (PML). Consider *Pneumocystis* prophylaxis.
-- **JAK inhibitors:** infection, zoster, perforation; more clots, heart disease and cancer than with TNF inhibitors.
+- **Rituximab** (against CD20): give it with another drug such as methotrexate. Infection, hepatitis B, weak vaccine response, rarely a brain infection (PML). Consider *Pneumocystis* prophylaxis.
+- **JAK inhibitors:** infection, zoster, perforation, higher cholesterol; more clots, heart disease and cancer than with TNF inhibitors.
 - **Abatacept:** infection. Some glucose meters read falsely high.
 - **Anakinra** (blocks the IL-1 receptor), injected daily: the skin often reacts where it is injected.
 
@@ -160,7 +169,7 @@ For few swollen joints, intra-articular steroid injections may be safer than ora
 
 **Near the end of life** oral prednisone for relief may be a good option; a biologic only if it fails.
 
-**NSAIDs** harm the kidney and cause gastrointestinal bleeding, more with age and anticoagulants.
+**NSAIDs** harm the kidney and cause gastrointestinal bleeding, more with age and anticoagulants. COX-2 inhibitors bring more cardiac events.
 
 ## She has had it for years: neck, hands, lungs, blood
 
@@ -231,10 +240,11 @@ In late-onset lupus 28% have Raynaud phenomenon and 24% glomerulonephritis. The 
 
 - **Hydralazine:** under 20% of patients. The risk is highest above **200 mg/day** or **100 g in all**, but it may start within weeks.
 - **Procainamide:** one-third of patients after more than a year. After 2 years almost all have a positive ANA.
-- **Interferon-α:** up to 19% get some autoimmune disease.
 - **Heart, blood pressure:** procainamide, quinidine, methyldopa. Atenolol's link is weaker.
 - **Epilepsy, psychosis:** carbamazepine, phenytoin, chlorpromazine.
 - **Infection, joints:** isoniazid, minocycline, sulfasalazine, penicillamine.
+
+**Interferon-α** is not one of these: up to 19% get some autoimmune disease, but only 0.15% to 0.7% a lupus-like illness.
 
 **Infliximab.** A new ANA appears in 33%; without symptoms it is not lupus. Antibodies against infliximab, rarer with methotrexate or azathioprine, raise the risk of an infusion reaction.
 
@@ -250,7 +260,7 @@ The classification criteria need an ANA of at least 1:80 and **10 points** (only
 | **Blood** | Hemolytic anemia, leukopenia or thrombocytopenia |
 | **Brain** | Seizures or psychosis |
 | **Skin, mouth** | Acute, subacute or discoid lupus. Ulcers in the mouth or nose, often painless. |
-| **Pleura, pericardium** | Effusion, or acute pericarditis |
+| **Pleura, pericardium** | Pleuritis, peritonitis, effusion, or acute pericarditis |
 | **Joints** | Arthritis of small joints without erosions |
 | **Kidney** | Proteinuria above 0.5 g/day, or lupus nephritis on biopsy |
 | **Antibodies** | Anti-double-stranded DNA, anti-Smith or antiphospholipid. Low C3 or C4 counts too. |
@@ -287,7 +297,7 @@ Pilocarpine or cevimeline **by mouth** may help eyes and mouth if the glands sti
 
 ### Diagnosis
 
-Test **anti-Ro** if dryness began before the anticholinergic drug, or the parotids swell. The diagnosis needs symptoms, antibodies, and abnormal tests of eyes and mouth together.
+Test **anti-Ro** if dryness began before the anticholinergic drug, or the parotids swell. In the book the diagnosis needs symptoms, antibodies, and abnormal tests of eyes and mouth together. Now 4 points are enough, also without antibodies when the biopsy is positive.
 
 - Typical autoantibodies include ANA (>75%), RF (>66%), anti-Ro (70%), and anti-La (40%).
 - **Schirmer test:** less than 5 mm wet after 5 minutes.
@@ -309,7 +319,7 @@ About 60% are affected, most often in the joints, **without erosions**. Lungs, n
 | Where | What |
 |---|---|
 | **Skin** | Dry skin, nose and vagina. Raynaud phenomenon, vasculitis. |
-| **Lungs** | Dry airways, interstitial pneumonitis, pleuritis, pulmonary hypertension |
+| **Lungs** | Dry airways, interstitial pneumonitis, pleuritis, pulmonary hypertension<br>An unexplained nodule: suspect lymphoma or pseudolymphoma |
 | **Gut, liver** | Dysphagia, atrophic gastritis, malabsorption, pancreatitis, hepatitis, primary biliary cholangitis |
 | **Kidneys** | Interstitial nephritis, glomerulonephritis, distal renal tubular acidosis, stones |
 | **Blood** | Anemia, cryoglobulinemia |
@@ -336,7 +346,7 @@ A new monoclonal IgM band is already a warning; so are lymph nodes that stay enl
 
 Diffuse large B-cell lymphoma is the most common lymphoma in rheumatoid arthritis. In Sjögren syndrome it is **marginal zone (MALT) lymphoma**.
 
-Rheumatoid arthritis raises the risk 2 to 4 times, more with high disease activity or Felty syndrome<span class="study-source-link"> (Harrison 22e)</span>. Lymphoma on methotrexate usually disappears when the drug is stopped.
+Rheumatoid arthritis raises the risk 2 to 5 times in Hazzard, for Hodgkin and non-Hodgkin lymphoma and other blood cancers, and still more with Sjögren syndrome or a paraprotein. In Harrison it is 2 to 4 times, more with high disease activity or Felty syndrome<span class="study-source-link"> (Harrison 22e)</span>. Lymphoma on methotrexate usually disappears when the drug is stopped.
 
 About 50% of the lymphomas on methotrexate carry the Epstein-Barr virus. Azathioprine and cyclosporine double the risk of lymphoma in RA. In lupus, cyclophosphamide raises the risk of bladder cancer and lymphoma.
 
@@ -394,15 +404,15 @@ Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most
 - Inflammatory synovial fluid leukocytosis is misprinted as 2,000 to 20,000 cells/mL instead of cells/µL (p. 1608).
 - Table 101-1 misprints the 1-point joint category as '1–3 large joints' instead of 2 to 10 large joints and prints the classification threshold as '> 6' instead of ≥6 (p. 1608).
 - Table 101-2 lists 'often negative rheumatoid factor' for late-onset rheumatoid arthritis, contradicting the accompanying text stating newer studies did not confirm lower seropositivity (p. 1610).
-- Table 101-4 misspells certolizumab pegol as 'Certolizuman pegol', lists tocilizumab's target as 'IL-6' instead of the IL-6 receptor, and leaves tocilizumab's adverse-effects cell blank (p. 1614).
+- Table 101-4 misspells certolizumab pegol as 'Certolizuman pegol', lists tocilizumab's target as 'IL-6' instead of the IL-6 receptor, and leaves tocilizumab's adverse-effects cell blank [<a href="?chapter=101#p1615">p. 1615</a>].
 - Text misspells hydroxychloroquine as 'hydroxylchloroquine' on p. 1614 and 'hydroxycholoroquine' on p. 1619 (p. 1619).
-- Text mislabels natalizumab as chimeric rather than humanized, misprints hepatitis C virus as 'HVC', and misspells baricitinib as 'baracitinib' (p. 1617).
+- Text mislabels natalizumab as chimeric rather than humanized, misprints hepatitis C virus as 'HVC', and misspells baricitinib as 'baracitinib' [<a href="?chapter=101#p1615">p. 1615</a>].
 - Text misreports crude hospitalized-infection rates per 100 person-years (12.8, 20.0, 32.0, and 46.8) as percentage risk increases of 13%, 20%, 32%, and 47% (p. 1618).
 - Text uses the older name Pneumocystis carinii instead of Pneumocystis jirovecii (p. 1619).
 - Figure 101-4's caption misprints the 2007 United Kingdom General Practice Research Database source citation (p. 1620).
 - Text misspells voclosporin as 'Vovlosporin'.
 - Text uses the outdated term 'primary biliary cirrhosis' for primary biliary cholangitis, misspells silicone as 'silicon', and reverses drug class by printing 'cholinergic side effects' instead of anticholinergic side effects (p. 1623).
-- Text misspells creatine kinase as 'creatinine kinase' and misprints CTLA-4 as 'CRLA-4' (p. 1626).
+- Text misspells creatine kinase as 'creatinine kinase' and misprints CTLA-4 as 'CRLA-4' [<a href="?chapter=101#p1627">p. 1627</a>].
 - Table 101-11's footnote misspells risankizumab as 'rizankizumab' (p. 1628).
 
 ## Key numbers
@@ -419,12 +429,12 @@ Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most
 | Positive rheumatoid factor: outlook | Worse disease at any age of onset: more erosions, poorer function, higher mortality. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2024</span> |
 | Before an anti-TNF drug | Test for latent tuberculosis: Mantoux or interferon-gamma release assay, and a chest x-ray.<br>If positive, rule out active disease, then treat for at least 1 month first.<br>Screen for hepatitis B. | <span class="study-source-link"><a href="?chapter=101#p1617">p. 1617</a></span> · <span class="exam-chip">2024</span> |
 | Late-onset lupus | It starts after age 55. Women outnumber men by about 4 to 1.<br>Cytopenias 45%, interstitial pneumonitis 41%.<br>Serositis 32%. Skin and kidneys are less involved. | <span class="study-source-link"><a href="?chapter=101#p1619">p. 1619</a>, <a href="?chapter=101#p1621">p. 1621</a></span> · <span class="exam-chip">2023</span> |
-| Dry eyes in Sjögren syndrome | Artificial tears and low-dose cyclosporine eye drops.<br>Block the tear ducts.<br>Anti-tumor necrosis factor (TNF) drugs are not recommended. | <span class="study-source-link"><a href="?chapter=101#p1623">p. 1623</a>, <a href="?chapter=101#p1626">p. 1626</a></span> · <span class="exam-chip">2026</span> |
+| Dry eyes in Sjögren syndrome | Artificial tears and low-dose cyclosporine eye drops.<br>Block the tear ducts.<br>Anti-tumor necrosis factor (TNF) drugs are not recommended. | <span class="study-source-link"><a href="?chapter=101#p1623">p. 1623</a></span> · <span class="exam-chip">2026</span> |
 | Atlantoaxial instability | Older patients with rheumatoid arthritis for over 10 years are at particular risk.<br>Before intubation tell the anesthetist: overextending the neck may harm the cord or brainstem. | <span class="study-source-link"><a href="?chapter=101#p1612">p. 1612</a></span> |
-| Antirheumatic drugs at target | At target 6 months or more: keep all doses. Second best, lower them. Stop last, and gradually.<br>Now: in lasting remission reduce with caution, because stopping often brings a flare.<br>Serious infection in the past year: no biologic, add a conventional drug.<br>No anti-TNF in heart failure class III to IV. | <span class="study-source-link"><a href="?chapter=101#p1616">p. 1616</a></span> |
+| Antirheumatic drugs at target | At target 6 months or more: keep all doses. Second best, lower them. Stop last, and gradually.<br>Now: in lasting remission reduce with caution, because stopping often brings a flare.<br>Serious infection in the past year: add a conventional drug rather than a biologic.<br>No anti-TNF in heart failure class III to IV. | <span class="study-source-link"><a href="?chapter=101#p1616">p. 1616</a></span> |
 | Prednisolone and infection | Keep it short, under 3 months.<br>5 mg a day goes with 30% more serious infection after 3 months and 100% more after 3 years. | <span class="study-source-link"><a href="?chapter=101#p1618">p. 1618</a></span> |
 | Antimalarial and leflunomide | Hydroxychloroquine: 5 mg/kg a day, eyes checked every year.<br>Now: first eye check at the start. Yearly ones may wait 5 years only without risk factors, and starting at an older age is one.<br>Leflunomide: half-life 14 days. Cholestyramine washes it out. | <span class="study-source-link"><a href="?chapter=101#p1614">p. 1614</a></span> |
-| ANA and lupus | Entry: antinuclear antibody (ANA) of 1:80 or more at least once.<br>Then 10 points or more, with at least one clinical criterion.<br>Low titers in up to one-third of older adults. | <span class="study-source-link"><a href="?chapter=101#p1620">p. 1620</a></span> |
+| ANA and lupus | Entry: antinuclear antibody (ANA) of 1:80 or more at least once.<br>Then 10 points or more, with at least one clinical criterion.<br>Low titers in up to one-third of older adults. | <span class="study-source-link"><a href="?chapter=101#p1620">p. 1620</a>, EULAR/ACR, 2019</span> |
 | Sjögren tests | Schirmer: less than 5 mm wet after 5 minutes.<br>Lip biopsy: more than one focus of 50 lymphocytes per 4 mm². | <span class="study-source-link"><a href="?chapter=101#p1622">p. 1622</a></span> |
 | Drug-induced lupus | All are ANA-positive. Over 90% have antihistone antibodies with procainamide or hydralazine.<br>Hydralazine risk is highest above 200 mg/day or 100 g in all. | <span class="study-source-link"><a href="?chapter=101#p1625">p. 1625</a></span> |
 

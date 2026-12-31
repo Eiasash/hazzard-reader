@@ -506,7 +506,7 @@ Endoscopy performed within 24 to 48 hours from the bleeding episode reveals an a
 
 **General management** Hemodynamic status should be assessed immediately upon presentation and resuscitative measures begun as needed. Blood transfusions should always be carried out with hemoglobin levels less than or equal to 8 g/dL. In older patients with higher hemoglobin levels, blood transfusions should be performed when clinical evidence of intravascular volume depletion or severe comorbidities, such as coronary artery disease, pulmonary diseases, and renal insufficiency, are present. Risk assessment should be performed to stratify patients into higher and lower risk categories, which may assist in initial decisions such as timing of endoscopy, time of discharge, and level of care.
 
-> Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: below 7 g/dL — ACG, 2021; Harrison 22e, p. 318, 2025.
+> Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: in stable patients without cardiovascular disease below 7 g/dL — ACG, 2021; Harrison 22e, p. 318, 2025.
 
 **Peptic ulcer bleeding** The best management of acute bleeding ulcer includes a combination treatment with endoscopy (eg, bipolar electrocoagulation, heater probe, clips, and/or injection of sclerosant or vasoactive drugs) and intravenous PPI with a bolus followed by continuous infusion. These treatments reduce the rates of rebleeding and surgical interventions, but short- and long-term mortality rates are not reduced (Table 85-8). Endoscopic therapy for peptic ulcer hemorrhage seems to be well tolerated in older adults.
 

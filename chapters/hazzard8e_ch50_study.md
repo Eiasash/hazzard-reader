@@ -54,7 +54,7 @@ Mobility can be assessed by self-report, professional observation or performance
 
 Clinician-rated and self-report instruments span from nonambulatory care to vigorous community function. Each tool differs in scoring range, target tier, and sensitivity to change.
 
-**Self-report mobility instruments, scoring, and clinical notes**
+**Self-report and clinician-rated mobility instruments, scoring, and clinical notes**
 
 | Instrument | Scope and scoring | Key clinical note |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ Clinician-rated and self-report instruments span from nonambulatory care to vigo
 - **Early preclinical detection:** asking about **mobility modifications** (changing how one walks 800 m or climbs stairs) and **Avlund Mob-T** catch fatigue/decline before overt dependence.
 - **Israeli rehab threshold:** Israeli Ministry of Health (MoH) Circular 4/2009 mandates inpatient neuro/stroke rehab for **FIM <75** or **Barthel <16/20**.
 
-Always check metric units and score direction across tools. Longer time is worse on timed tasks, whereas greater distance is better on timed walks. Higher scores mean better function or confidence, except on fear-of-falling scales.
+Always check metric units and score direction across tools. Longer time is worse on timed tasks, whereas greater distance is better on timed walks. Higher scores mean better function or confidence, except on fear-of-falling scales and the Rosow-Breslau scale.
 
 ### Core performance-based mobility tests
 
@@ -96,7 +96,7 @@ The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: 
 
 - **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial; today's sarcopenia cutoffs stand above the table).
 - **TUG bands:** **<10 s** normal, **<20 s** community mobility, **20–30 s** warrants evaluation (does not prove dependence), **>30 s** needs help (World Falls flags >15 s).
-- **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 severe sarcopenia; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
+- **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 low performance, severe if sarcopenia is confirmed; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
 - **Memory hook:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help. **SPPB:** Stand, Pace, Poise, Balance. A score under 10 of 12 flags disability risk.
 
 <span id="walking-cutoffs"></span>**What does the walking test decide?**
@@ -121,9 +121,10 @@ Use caution in orthostatic hypotension, and avoid testing in three situations:
 - A prescribed assistive device is absent
 - Acute coronary syndrome is suspected
 
-1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s. A low count means a risk of falls: fewer than 12 stands in men and 11 in women at 65–69, 11 and 10 at 75–79, and 8 in both at 85–89.
+1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s.
+   - A low count means a risk of falls: fewer than 12 stands in men and 11 in women at 65–69, 11 and 10 at 75–79, and 8 in both at 85–89.
 2. **Four-Stage Balance Test:** Hold side-by-side, semi-tandem, tandem, and single-leg stances for 10 s each. Stop if a stage fails. Failing the tandem stance or any stage indicates increased fall risk.
-3. **4-m Usual Gait Speed:** Walk uninterrupted across a 2-m acceleration zone, 4-m timed zone, and 2-m deceleration zone. A speed under 0.8 m/s is considered slow.
+3. **4-m Usual Gait Speed:** Walk uninterrupted across a 2-m acceleration zone, 4-m timed zone, and 2-m deceleration zone. A speed under 0.8 m/s is considered slow by this article (Hazzard: under 0.6).
 
 Detecting mobility impairment is only the first step in an age-friendly health system. Responding with targeted diagnostic evaluation and evidence-based treatment is **equally important**.
 
@@ -146,7 +147,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 - **Clinical role:** fear of falling and reduced attention independently worsen mobility disability even when strength is preserved.
 - **Memory hook:** "**Fear** scores **F**all (FES: higher is worse), **Confidence** scores **C**limb (ABC, gait efficacy: higher is better)".
 
-To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form when time is short<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. 
+To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form, preferably in hospital and long-term care<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. 
 
 **What the points mean**<span class="study-source-link"> (Delbaere et al., 2010)</span>
 
@@ -316,7 +317,7 @@ Start every encounter by sorting the patient into **nonambulatory, ambulatory, o
 Sort the patient: nonambulatory, ambulatory or vigorous -> If nonambulatory, screen standing and assisted walking. If ambulatory, look for a walking aid, a speed below 1.0 m/s, a step shorter than 2 foot lengths, or asymmetry
 Is the gait normal?
 yes: Challenge the reserve with a 30-second one-leg stand, a tandem walk, or more than 450 to 500 m in 6 minutes. Then offer exercise for well elders, or look for the cause of a recent decline
-no: Look for barriers to improvement: severe dementia, an irreversible loss, a long course, or other goals. With barriers, compensate with caregiver training, equipment and home adaptation. Without them, screen the organ systems and start rehabilitation
+no: Look for barriers to improvement: severe dementia, an irreversible loss, a long course, or other goals. With severe barriers, compensate with caregiver training, equipment and home adaptation. Without severe barriers, screen the organ systems and start rehabilitation
 ```
 
 A **primary-care quick screen** targets three organ systems. Refer to a multidisciplinary mobility team when causes are unclear or multifactorial.
@@ -373,7 +374,7 @@ Treat benign paroxysmal positional vertigo (BPPV) with **Epley** canalith reposi
 
 Central evaluation examines cerebral perfusion and cognitive processing. Screen perfusion for orthostasis, arrhythmias, postprandial hypotension, and dehydration. Assess processing speed with attention testing, DSST, and Trail Making B Test, guiding medication, exercise, and blood pressure control. Note that **Parkinson balance** often fails to respond to dopaminergic medication alone.
 
-Effector evaluation tests muscle strength via manual testing, chair rise, and squat, alongside ROM and contractures. Evaluate cardiopulmonary, anemia, or sarcopenia dyspnea. Distinguish exertional leg pain from PVD versus lumbar spinal stenosis. Also examine for osteoarthritis, fractures, foot disorders, and neuropathic pain.
+Effector evaluation tests muscle strength via manual testing, chair rise, and squat, alongside ROM and contractures. Evaluate dyspnea (heart, lung, anemia) and leg fatigue on exertion (sarcopenia). Distinguish exertional leg pain from PVD versus lumbar spinal stenosis. Also examine for osteoarthritis, fractures, foot disorders, and neuropathic pain.
 
 Screen for depression, fear, low self-efficacy, apathy, and social or financial barriers. Assess home hazards directly through a **home visit**. The Life-Space Mobility Questionnaire quantifies movement frequency from the bedroom to the neighborhood and beyond. Wearables and smartphones also track real-world activity and gait metrics.
 
@@ -391,7 +392,7 @@ In sedentary adults with physical limitations, a structured moderate-intensity a
 
 Minimal, non-weight-bearing light touch (**haptic feedback**) on a cane, wall, or table markedly reduces sway with eyes closed. This helps patients with sensory or vestibular loss. Split-belt treadmill training may improve post-stroke step symmetry. Body-weight-supported treadmill training offers benefits comparable to robust conventional physical therapy.
 
-Always pair pharmacotherapy with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone.
+Most drug treatments for mobility work best together with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone.
 
 ### Psychosocial, environmental, and Israeli health-system care
 
@@ -399,9 +400,9 @@ Treat depression and foster group support to reduce avoidance. Balance, strength
 
 Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6).
 
-Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2).
+Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). A shorter stay needs a written reason in the record and in the discharge letter.
 
-Discharge requires community assessment within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
+A patient referred to rehabilitation in the community needs an assessment there within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
 
 ### Care for the immobile person
 
@@ -429,7 +430,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | Short Physical Performance Battery (SPPB) | A 4-m walk, 5 chair rises and 3 stances, scored 0 to 12.<br>Under 10 means a risk of disability.<br>8 or less is low performance, a mark of severe sarcopenia. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a>, EWGSOP2</span> · <span class="exam-chip">2024</span> |
 | Usual gait speed | Under 1.0 m/s predicts disability and death. Over 1.2 is desired.<br>Under 0.6 m/s is slow, under 0.4 very slow.<br>Now under 0.8 m/s marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> |
 | Three quick bedside tests | A 30-second chair stand, a 4-stage balance test and gait speed over 4 m.<br>Each takes under 2 minutes. | <span class="study-source-link">NEJM mobility assessment, 2021</span> · <span class="exam-chip">2023</span> |
-| Enforced bed rest | Muscle strength can drop 1% to 5% a day. | <span class="study-source-link"><a href="?chapter=50#p747">p. 747</a></span> |
+| Enforced bed rest | Muscle strength can drop 1% to 5% a day. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
 | What a change in gait speed means | A decline of 0.1 m/s in 1 year doubles 5-year mortality.<br>A gain of the same size cuts 8-year mortality by 40%. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
 | Six-minute walk | 300 m or more means walking in the community.<br>A change of 20 m is small, 50 m is substantial. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a></span> |
 | Time to walk 400 m | Each extra minute goes with a 52% higher rate of mobility disability. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a></span> |
@@ -451,7 +452,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 **ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
 
-נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2).
+נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2). הכלי האחיד עצמו מומלץ, לא חובה.
 
 מטופל המופנה מבית חולים לשיקום בקהילה זכאי להערכה תוך **2 ימי עבודה** מהשחרור ולהתאמת תכנית ומסגרת שיקומית לא יאוחר מ-**5 ימי עבודה** ממועד ההפניה (סעיף 10.3).
 

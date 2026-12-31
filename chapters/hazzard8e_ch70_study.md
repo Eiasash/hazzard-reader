@@ -47,7 +47,7 @@ Geriatrics and palliative care share core clinical territory while contributing 
 | Domain | Core clinical focus |
 | :--- | :--- |
 | **Shared overlap** | Functional outcomes, ACP, medication management, decisional capacity, interprofessional teamwork, and caregiver inclusion |
-| **Palliative care strengths** | Intensive pain and symptom control, spiritual care, serious-illness communication, QOL optimization, hospice eligibility, bereavement, and ethics |
+| **Palliative care strengths** | Intensive pain and symptom control, prognostication, spiritual care, serious-illness communication, QOL optimization, hospice eligibility, bereavement, and ethics |
 | **Geriatrics strengths** | **Comprehensive geriatric assessment (CGA)**, frailty, geriatric syndromes, care transitions, elder mistreatment, driving safety, and physiological reserve |
 
 ### The care-continuum gap, frailty, and deprescribing
@@ -215,7 +215,7 @@ Residents who receive palliative consultation have fewer end-of-life hospitaliza
 Several systemic barriers impede palliative delivery in nursing homes. Four factors commonly block timely comfort-focused care:
 
 - Noncancer prognostic uncertainty
-- Unclarified preferences for acute hospital transfers
+- Unknown values and treatment preferences, with frequent acute hospital transfers
 - High facility staff turnover
 - A restorative focus favoring intravenous hydration or feeding tubes over comfort care
 
@@ -263,8 +263,8 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Palliative consult on admission | Repeat admission for the same reason within recent months.<br>A complex home or transition, or failure to thrive. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
-| Palliative consult on any day | Pain that needs opioids, or delirium.<br>A death within 12 months that would not surprise you.<br>Later: 7 days or more in intensive care, or unclear goals. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
+| Palliative consult on admission | Repeat admission for the same reason within recent months.<br>A complex home or transition, or failure to thrive. | <span class="study-source-link"><a href="?chapter=70#p1082">p. 1082</a></span> · <span class="exam-chip">2024</span> |
+| Palliative consult on any day | Pain or other symptoms hard to control. (The 2024 key also took pain that needs opioids, and delirium.)<br>A death within 12 months that would not surprise you.<br>Later: more than 7 days in intensive care, or unclear goals. | <span class="study-source-link"><a href="?chapter=70#p1082">p. 1082</a></span> · <span class="exam-chip">2024</span> |
 | Dying patient in Israeli law | Life expectancy of at most 6 months despite treatment.<br>Final stage: several vital systems failing, at most 2 weeks. | <span class="study-source-link">Dying Patient Act 2005</span> |
 | Advance directive and proxy | Advance directives and proxy appointment are valid for 5 years, and renewable. | <span class="study-source-link">Dying Patient Act 2005</span> |
 | Israel: home palliative care | Health funds must run it 24 hours a day.<br>For cancer and end-stage organ failure.<br>Also severe stroke, advanced neurodegeneration and unconsciousness. | <span class="study-source-link">Ministry of Health circular 30/2009</span> |
@@ -324,7 +324,9 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה.
 
-בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי. ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
+בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי.
+
+ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** שאין להם עניין כלכלי או אחר ושאינם מיופה הכוח (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
 
 **חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות.
 

@@ -45,7 +45,7 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 | **Potassium** | Normal at rest. As the filtration falls, he excretes a larger share of it, but less than a young person would. |
 | **Tubules** | He concentrates urine less and gets rid of acid more slowly. He takes back less glucose and amino acids, but only because there are fewer nephrons. |
 
-**Never normal: lasting proteinuria.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise or heart failure (below 1 g a day), or only while standing, is harmless.
+**Never normal: lasting proteinuria.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise, emotional stress or heart failure, or with obesity or sleep apnea (below 1 g a day), or only while standing, is harmless.
 
 About 5% to 10% lose filtration fast without another disease. Hypertension and diabetes speed the loss up.
 
@@ -87,7 +87,7 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 
 **Now:** it has no place in the acute treatment, because it needs hours<span class="study-source-link"> (Harrison 22e, p. 361)</span>.
 
-**Mild and without symptoms:** stop what raises it, give fluids, and treat what harms the kidney.
+**Mild and without symptoms:** stop what raises it, give fluids if he is dry, and treat what harms the kidney.
 
 **What raises it**
 
@@ -113,6 +113,7 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 - 5.5 to 5.9 mmol/L: within 3 days, or within 14 days when the patient is well.
 - 6.0 to 6.4 mmol/L: within 24 hours, or on the next working day when he is well.
 - From 6.5 mmol/L: to the hospital at once.
+- Unwell or with acute kidney injury: to the hospital from 6.0, and from 5.5 think of it.
 
 **A high potassium that lasts, outside the hospital:** start SZC from 5.5 mmol/L and patiromer from 6.0 mmol/L, when it is confirmed<span class="study-source-link"> (UKKA, 2026)</span>. Both are for heart failure, or CKD stage 3b to 5 not on dialysis, when the ACE inhibitor or ARB cannot reach its full dose<span class="study-source-link"> (UKKA, 2026)</span>. They replace the resin (SPS), which can kill the bowel wall.
 
@@ -169,7 +170,7 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 - **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
 - **The albumin** stays high: above 700 mg/g, or from 300 mg/g with hematuria. The book names no number.
 
-**Complications:** hypertension, anemia, heart disease, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy and depression.
+**Complications:** hypertension, anemia, more cardiovascular disease and death, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy, depression, and impaired function and well-being.
 
 **Protect what is left**
 
@@ -199,7 +200,7 @@ Treat blood lipids, glucose and overweight too.
 
 He is born with about 1 million nephrons in each kidney and makes no new ones. The **podocytes** that cover the filter cannot divide. When they are lost, the bare membrane scars, and in the end the whole glomerulus is gone.
 
-**Hyperfiltration**, too much pressure in the glomeruli that are left, is only a hypothesis and not a part of normal aging. An ACE inhibitor widens the vessel after the glomerulus and so lowers this pressure. It slows a kidney disease, but nobody knows whether it slows normal aging.
+**Hyperfiltration** is too much pressure in the glomeruli that are left. That it harms them is only a hypothesis, and it is not a part of normal aging. An ACE inhibitor widens the vessel after the glomerulus and so lowers this pressure. It slows a kidney disease, but nobody knows whether it slows normal aging.
 
 **In rats it is different:** the kidney grows for life and protein in the urine is normal. Eating a third less stops the aging of their kidney. In people neither fewer calories nor less protein is proved to do that.
 
@@ -294,7 +295,7 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
   - **Finerenone** (nonsteroidal MRA) demonstrated renal protection in diabetic kidney disease (**FIDELIO-DKD**) with higher receptor affinity and less fibrosis in animal models than spironolactone (monitor potassium with RAAS blockers).
   - **GLP-1 receptor agonists:** In the 2024 **FLOW** trial, **semaglutide** significantly reduced CKD progression in diabetic CKD (consistent with post hoc renal reductions in LEADER, AWARD-7, REWIND, and AMPLITUDE-O). In a 2024 cohort study of older adults (aged ≥70, CKD stage 3A), **stopping SGLT2i or GLP-1 RA therapy for ≥180 days** was associated with higher mortality, heart failure hospitalizations, and cardiovascular events—supporting continuation unless a compelling reason warrants stopping.
 - **Blood-pressure target caveats:** Although KDIGO 2021 recommends **SBP <120 mm Hg** when tolerated (SPRINT benefits including potential cognitive protection), evidence is **uncertain** in diabetes, CKD stages 4–5, significant proteinuria, baseline SBP 120–129 mm Hg, and **age >90 years**—personalize gradually when orthostatic hypotension or fall risk limits tolerability.
-- **Prognosis tools, dialysis vs conservative kidney management (CKM), and transplant:** Estimate 2- and 5-year kidney failure risk with the online **Kidney Failure Risk Equation** (using eGFR and albuminuria). After starting dialysis over **age 85**, **30-day mortality approaches 30%**; a 2024 target-trial emulation (mean age 78) showed similar 3-year mortality (**~44%**) between dialysis and CKM (though dialysis extended survival in those closest to overt failure). <br><br>**CKM** provides symptom-directed medical care without dialysis—such as diuretics, alkali therapy targeting **bicarbonate 18 mmol/L**, and EPO for symptomatic anemia (start Hb <10, target 10–12, stop >12 g/dL)—often preserving stable quality of life for years without foreclosing a later switch to dialysis. <br><br>Kidney transplantation carries no strict upper age cutoff, though atherosclerosis, heart failure, and poor functional status commonly limit candidacy.
+- **Prognosis tools, dialysis vs conservative kidney management (CKM), and transplant:** Estimate 2- and 5-year kidney failure risk with the online **Kidney Failure Risk Equation** (using eGFR and albuminuria).<br><br>After starting dialysis over **age 85**, **30-day mortality approaches 30%**; a 2024 target-trial emulation (mean age 78) showed similar 3-year mortality (**~44%**) between dialysis and CKM (though dialysis extended survival in those closest to overt failure). About half of the group without dialysis (49%) started it in the end, and without it the average life may be shorter. <br><br>**CKM** provides symptom-directed medical care without dialysis—such as diuretics, alkali therapy targeting **bicarbonate 18 mmol/L**, and EPO for symptomatic anemia (start Hb <10, target 10–12, stop >12 g/dL)—often preserving stable quality of life for years without foreclosing a later switch to dialysis. <br><br>Kidney transplantation carries no strict upper age cutoff, though atherosclerosis, heart failure, and poor functional status commonly limit candidacy.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 555, 558–562</p>
 

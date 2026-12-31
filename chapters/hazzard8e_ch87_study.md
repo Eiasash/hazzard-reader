@@ -23,7 +23,9 @@ Loperamide is not for hard or infrequent stool<span class="study-source-link"> (
 
 In the frail, an impaction may show as:
 
+- A decline without specific signs
 - Anorexia, vomiting or abdominal pain
+- Abdominal distension, reduced bowel sounds
 - Delirium
 - Fever and leukocytosis, thought to come from microscopic stercoral ulcers
 - Arrhythmias or tachypnea
@@ -118,7 +120,7 @@ With partial or no response a second dose may be tried.
 | Contraindication | The patient has |
 | --- | --- |
 | **Absolute** | Mechanical obstruction of the bowel or urinary tract<br>Hypersensitivity to neostigmine |
-| **Relative** | Recent myocardial infarction<br>Acidosis<br>Asthma<br>Bradycardia<br>Peptic ulcer disease<br>Treatment with beta-blockers |
+| **Relative** | Recent myocardial infarction<br>Acidosis<br>Asthma<br>Bradycardia<br>Peptic ulcer disease<br>Treatment with beta-blockers<br>Renal insufficiency (ASGE, 2020) |
 
 **Exam:** beside electrolytes and a rectal tube, the credited drug was printed "Neostigmine (Mestinon)". Polyethylene glycol and bisacodyl, tablets or suppositories, were wrong. Mestinon is in fact oral pyridostigmine, for myasthenia gravis.
 
@@ -228,7 +230,7 @@ Level 1 means consistent results from good studies. Level 2 means benefit or ris
 | Anticholinergic drugs | **The only drug class with Level 1 evidence**: tricyclics such as amitriptyline (Elatrol), antipsychotics, antihistamines, antiemetics and bladder drugs.<br>Avoid strongly anticholinergic antidepressants such as amitriptyline, and first-generation antihistamines such as promethazine. Avoid combining anticholinergic drugs<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | Quetiapine | Its metabolite norquetiapine blocks muscarinic receptors. The constipation is a risk factor for intestinal obstruction<span class="study-source-link"> (Seroquel label, 2025)</span>. |
 | Opioids | All sustained-release oral opioids carry the same risk.<br>Patches such as fentanyl carry a lower risk than oral opioids. |
-| Verapamil and nifedipine | The two calcium channel blockers that slow the gut most.<br>Verapamil also slows the pulse and lengthens the PR interval<span class="study-source-link"> (ACC/AHA, 2023)</span>. |
+| Verapamil and nifedipine | The two calcium channel blockers that slow the gut most.<br>Verapamil also slows the pulse and lengthens the PR interval<span class="study-source-link"> (Harrison 22e, p. 3472)</span>. |
 | Calcium supplements | In older women 13% were constipated, against 9.1% on placebo. |
 | Aluminum antacids | They too are linked to constipation. |
 | Oral iron | More than 325 mg of iron sulfate a day hardly improves absorption and may add side effects.<br>**Intravenous iron does not constipate** and may be an alternative in chronic anemia when oral iron constipates. |
@@ -283,7 +285,7 @@ Treatment still starts with the cheaper laxatives.
 
 | The laxative | How it works, dose and onset | Typical harm |
 |---|---|---|
-| **Psyllium** | Adds bulk; the only fiber supplement that appears effective<span class="study-source-link"> (AGA/ACG, 2023)</span>.<br>1 teaspoon up to 3 times a day, at least 2 hours apart from other drugs<span class="study-source-link"> (Metamucil label)</span>. | Bloating and gas.<br>Impaction if he drinks little. |
+| **Psyllium** | Adds bulk; of the fibers the guideline looked at, the only one that appears effective<span class="study-source-link"> (AGA/ACG, 2023)</span>.<br>1 teaspoon up to 3 times a day, at least 2 hours apart from other drugs<span class="study-source-link"> (Metamucil label)</span>. | Bloating and gas.<br>Impaction if he drinks little. |
 | **Other bulk fibers** | Calcium polycarbophil: 2 to 4 tablets once a day.<br>Methylcellulose: 1 teaspoon up to 3 times a day, with less bloating. | Bran tablets may reduce the absorption of iron and calcium.<br>Impaction with any bulk laxative if he drinks little. |
 | **Lactulose or sorbitol** | Lactulose is a sugar (disaccharide) that is not absorbed. Colonic bacteria ferment it, and the products draw water.<br>Sorbitol is equally effective and cheaper.<br>15 to 30 mL once or twice a day, acting in 24 to 48 hours. | Sweet taste, gas, cramps that pass. |
 | **Polyethylene glycol** | Osmotic, not a fiber: it draws water into the bowel. | Leakage, because it is potent. |
@@ -334,7 +336,7 @@ Clear an impacted rectum first. If he strains and soft stool does not come out, 
 **How to adjust**
 
 - Stool still hard on senna: add lactulose or sorbitol.
-- Stool too rare: raise the senna.
+- Stool too rare: raise the senna (up to 3 tablets), then add lactulose or sorbitol.
 - Goal reached but cramps: lower the senna.
 - Cramps on the first day of lactulose: wait, it needs 24 to 48 hours.
 
@@ -659,10 +661,10 @@ In long-term care, 50% to 74% of residents take daily laxatives. In residents wi
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Bulk-fiber contraindication and PEG dosing flow (From Ham's 8e, pp. 204–205)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Screen for high-dose opioids, dysphagia, major colectomy, suspected rectal mass/obstruction, limited mobility, or inadequate fluid intake?
-yes: Bulk fiber may not be first-line; consider osmotic agents (such as low-dose PEG 17 g/day) when bulking agents or softeners are unsuitable or ineffective
+yes: Bulk fiber may not be first-line. Suspected mass or obstruction: exclude it first, no laxative by mouth. Otherwise consider osmotic agents (such as low-dose PEG 17 g/day) when bulking agents or softeners are unsuitable or ineffective
 no: Trial bulk fiber (titrate weekly, drink 30 mL/kg/day, and space 1 h before or 2 h after other medications)</code></pre>
 
-- **Bulk fiber, softeners, and osmotics:** Fiber may impair drug absorption and should be separated **1 hour before or 2 hours after** other medications. Stool softeners are well tolerated without drug interactions, but neither bulking agents nor stool softeners alone are effective for **opioid-induced constipation**. Low-dose **PEG 17 g/day** is well tolerated and more effective than lactulose, whereas **34 g/day** increases bloating, cramping, and flatulence. Use PEG or **magnesium hydroxide** with extreme caution in **heart failure or CKD** due to diarrhea, hypokalemia, and fluid/electrolyte shifts.
+- **Bulk fiber, softeners, and osmotics:** Fiber may impair drug absorption and should be separated **1 hour before or 2 hours after** other medications (the psyllium label: 2 hours both before and after). Stool softeners are well tolerated without drug interactions, but neither bulking agents nor stool softeners alone are effective for **opioid-induced constipation**. Low-dose **PEG 17 g/day** is well tolerated and more effective than lactulose, whereas **34 g/day** increases bloating, cramping, and flatulence. Use PEG or **magnesium hydroxide** with extreme caution in **heart failure or CKD** due to diarrhea, hypokalemia, and fluid/electrolyte shifts.
 - **Secretagogues and prokinetics:** Pooled retrospective data (**n = 57**) in healthier older adults showed **lubiprostone** improved frequency, consistency, and straining without altering serum electrolytes. In two large phase 3 trials of **linaclotide**, treated patients had significantly higher rates of ≥3 CSBMs/week and ≥1 CSBM/week above baseline during 9 of 12 weeks (**4%** discontinued for diarrhea; long-term older-adult risks/benefits remain unknown). **Prucalopride** has subgroup efficacy data in adults ≥65 years.
 - **Fecal impaction escalation:** After digital disimpaction, a **warm-water enema with mineral oil** may help soften and evacuate remaining stool. If digital disimpaction and enemas fail, **local anesthesia** to relax the anal canal plus abdominal massage may help; rarely, **colonoscopy with a snare** is required to fragment distal colonic fecalomas.
 

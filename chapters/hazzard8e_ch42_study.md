@@ -57,7 +57,7 @@ Fried **misses cognition**, often impaired in frailty. Its weight-loss criterion
 
 For levels 5 to 7, the help he needs decides.
 
-**Exam:** A patient confined to a wheelchair is level 7.
+**Exam:** A patient confined to a wheelchair and dependent on others for his personal care is level 7.
 
 **Now:** The scale is not validated for a stable one-system disability<span class="study-source-link"> (Dalhousie University, 2020)</span>.
 
@@ -76,7 +76,7 @@ In dementia, mild is generally 5, moderate 6 (personal care with prompting) and 
 | **What counts** | Not disease, disability or cognition. | Diseases, symptoms, signs, laboratory abnormalities, daily activities and cognition, with **equal weight**: how many, not which. |
 | **What you need** | A grip meter and timed walk, not by telephone. | Many variables, unwieldy in the clinic. Shorter versions can come from the record. |
 
-<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>The **Frailty Index** can be scored after a comprehensive geriatric assessment. **Exam:** This is the answer before a transcatheter aortic valve (TAVI)<span class="study-source-link"> (<a href="?chapter=75#p1160">Ch. 75</a>)</span>. It is higher in women and predicts dementia and death. It has a **universal ceiling** of about **0.7**. Review advance care planning when frailty is found.
+<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>The **Frailty Index** can be scored after a comprehensive geriatric assessment. **Exam:** That is the right statement before a transcatheter aortic valve (TAVI). It is higher in women and predicts dementia and death. It has a **universal ceiling** of about **0.7**. Review advance care planning when frailty is found.
 
 The **Clinical Frailty Scale** is the clinician’s overall impression.
 
@@ -88,7 +88,7 @@ The **Clinical Frailty Scale** is the clinician’s overall impression.
 | Little time, no geriatric training | **Edmonton Frail Scale** | 0 to 17, higher is more frail. Nine domains include cognition (clock drawing), mobility (Timed Up and Go) and mood<span class="study-source-link"> (Rolfson, 2006)</span>. |
 | Only a questionnaire about age, health and function | **VES-13** (Vulnerable Elders Survey) | 0 to 10: age, self-rated health, physical function and daily activities.<br>**3 or more** is frail. |
 | A chair and a corridor | **Gill measure** | He walks 3 m and back quickly, and stands up from a chair.<br>Over 10 seconds, or he cannot stand up: moderately frail.<br>Both: severely frail. |
-| Only his daily function | **Brief Frailty Instrument** | Four levels, 0 to 3, by help with walking and daily activities, continence and cognition.<br>3 is the frailest: two or more of total dependence, incontinence of bowel and bladder, and dementia. |
+| Only his daily function | **Brief Frailty Instrument** | Four levels, 0 to 3, by help with walking and daily activities, continence and cognition.<br>3 is the frailest: two or more (three if incontinent) of total dependence, incontinence of bowel and bladder, and dementia. |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p619">Hazzard pp. 619–623</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>, <a href="?chapter=8#p125">125</a>; Searle et al., BMC Geriatrics, 2008 (30–40 deficits); Morley et al., FRAIL scale, 2012; Rolfson et al., Edmonton Frail Scale, 2006; Goldstein et al., frailty tools in emergency care, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-427dd5d1617e80e5e1500067">Asked 1x · 2025</a></p>
@@ -140,7 +140,7 @@ Then offer multicomponent exercise with **progressive resistance training**, als
 
 Consider protein or calories for weight loss or undernutrition, or with exercise. Give no drug or hormone for frailty, and vitamin D only if deficient.
 
-**In cirrhosis** he needs at least 35 kcal/kg a day, less in obesity. If food without salt keeps him from it, relax the salt restriction.
+**In cirrhosis** he needs at least 35 kcal/kg a day, less in obesity. If food without salt keeps him from it, consider relaxing the salt restriction (AASLD, 2021).
 
 Prevention lacks strong evidence. Observational studies link physical activity and a Mediterranean-style diet to lower risk.
 

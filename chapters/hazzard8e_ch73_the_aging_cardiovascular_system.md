@@ -322,7 +322,7 @@ Irregularities in size and shape of endothelial cells are seen at areas of turbu
 
 ACE, angiotensin-converting enzyme; AMPK, AMP-activated protein kinase; AT-II, angiotensin-II; FOXO, forkhead box O; MMP, matrix metalloproteinases; mTOR, mammalian target of rapamycin; NO, nitric oxide; NOS, nitric oxide synthase; ROS, reactive oxygen species; SMC, smooth muscle cell; SOD, superoxide dismutase; TGF-β, transcription growth factor beta.
 
-*[sic — three table print errors: Endothelium Dynamic prints "Sheer stress" for shear stress; footnote expands TGF-β as "transcription growth factor beta" instead of transforming growth factor beta; and Endothelium Molecular groups mTOR under ↓, whereas mTOR signaling is classically upregulated/hyperactive with aging (Harrison 22e, pp. 3873–3875)]*
+*[sic — three table print errors: Endothelium Dynamic prints "Sheer stress" for shear stress; footnote expands TGF-β as "transcription growth factor beta" instead of transforming growth factor beta; and Endothelium Molecular groups mTOR under ↓, whereas the opening chapter suggests that mTOR signaling may increase in older individuals (p. 17)]*
 
 <a id="p1130"></a>**[p. 1130]**
 

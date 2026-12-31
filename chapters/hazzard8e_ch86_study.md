@@ -51,7 +51,7 @@ Patients usually present like younger adults, with incidental steatosis on imagi
 
 Treatment targets patients with NASH fibrosis. **Weight loss exceeding 10%** improves insulin sensitivity and liver tests, and may reverse fibrosis (not yet shown unequivocally). Bariatric surgery suits selected patients. In frail older adults, balance weight loss carefully against sarcopenia and nutritional reserve.
 
-Simple NAFLD usually stays benign, whereas NASH can progress to cirrhosis, portal hypertension, liver failure, and **hepatocellular carcinoma (HCC)**. HCC occasionally arises even in noncirrhotic NASH, and NASH cirrhosis has become a major liver-transplant indication.
+Simple NAFLD usually stays benign, whereas NASH can progress to cirrhosis, portal hypertension, liver failure, and **hepatocellular carcinoma (HCC)**. HCC occasionally arises even in noncirrhotic NASH, and NASH cirrhosis has become the second most common liver-transplant indication, and the first in women.
 
 The new names are metabolic dysfunction-associated steatotic liver disease (MASLD) for NAFLD, steatohepatitis (MASH) for NASH, and MetALD when alcohol intake is also raised<span class="study-source-link"> (Harrison 22e, p. 2700, 2025)</span>. Statins are safe in all of them short of decompensated cirrhosis, so do not withhold them for a fatty liver<span class="study-source-link"> (Harrison 22e, p. 2707, 2025)</span>.
 
@@ -83,7 +83,9 @@ Treatment is supportive, focusing on hydration and symptom control. Screen and v
 
 ### Hepatitis B
 
-Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA) virus chronically infecting over 350 million people worldwide. Acute HBV is uncommon in older adults. However, **chronicity risk increases with older age** at acquisition, possibly from declining cellular immunity. Chronic HBV progressively elevates HCC risk with advancing age, while serology guides diagnosis (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
+Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA) virus chronically infecting over 350 million people worldwide. Acute HBV is uncommon in older adults. However, **chronicity risk increases with older age** at acquisition, possibly from declining cellular immunity; it is still under 5% in adults.
+
+Chronic HBV progressively elevates HCC risk with advancing age, while serology guides diagnosis (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
 
 **Hepatitis B serologic markers and their clinical interpretation**
 
@@ -106,7 +108,9 @@ Because vaccine seroconversion declines with age, older adults may require an **
 
 Older patients suffer faster fibrosis progression, higher viral loads, and substantially higher HCC risk than younger adults.
 
-Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high despite negative antibody (<a href="?chapter=86#book-table-86-4">Table 86-4</a>). Oral **direct-acting antivirals (DAAs)** eradicate HCV in over 90% of patients, often in 8 weeks. Cirrhosis blunts this response, and drug interactions require careful review. Crucially, HCV cure in established cirrhosis lowers but does not eliminate HCC risk, so surveillance must continue.
+Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high despite negative antibody; a positive antibody also needs RNA, because it stays after a cure (Harrison) (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
+
+Oral **direct-acting antivirals (DAAs)** eradicate HCV in over 90% of patients, often in 8 weeks. Cirrhosis blunts this response, and drug interactions require careful review. Crucially, HCV cure in established cirrhosis lowers but does not eliminate HCC risk, so surveillance must continue.
 
 ### Hepatitis D and hepatitis E
 
@@ -129,7 +133,7 @@ Presentation is typically nonspecific or subclinical, showing only abnormal live
 | Methotrexate | Macrovesicular steatosis, periportal fibrosis (Figure 86-1A) | Requires regular LFT monitoring and alcohol avoidance |
 | Amiodarone | Phospholipidosis | Abnormal LFTs in **15%–80%**; injury can progress even after stopping |
 | Valproate, tetracyclines | Microvesicular steatosis (Figure 86-1B); tetracyclines also necrosis | Reflects mitochondrial injury; tetracycline toxicity rare with newer oral forms |
-| Tamoxifen | Mixed cholestasis, peliosis hepatis, steatosis | Steatosis develops in **30%** of women |
+| Tamoxifen | Mixed; cholestasis, peliosis hepatis, necrosis, steatosis | Steatosis develops in **30%** of women |
 | Amoxicillin–clavulanate | Cholestatic | Low per-user risk, yet frequent cause from heavy prescribing |
 | Trimethoprim–sulfamethoxazole (TMP-sulfa), antifungals | Cholestatic | Griseofulvin, terbinafine, ketoconazole toxicity worsened by alcohol |
 | Phenytoin | Granulomas, cholestasis, multifocal necrosis | Sinusoidal lymphocyte beading mimics infectious mononucleosis |
@@ -159,9 +163,9 @@ Because antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific,
 
 **Primary sclerosing cholangitis (PSC)** inflames and scars medium- and large-sized bile ducts. Up to 70% of large-duct PSC patients have inflammatory bowel disease (IBD), usually ulcerative colitis. Conversely, 10% of colonic IBD patients develop PSC.
 
-Exclude secondary biliary sclerosis, immunoglobulin G4 (IgG4) cholangiopathy, AIH cross-over syndromes, and small-duct PSC. Small-duct PSC lacks IBD and resembles antimitochondrial antibody (AMA)-negative PBC.
+Exclude secondary biliary sclerosis. Variants of PSC are immunoglobulin G4 (IgG4) cholangiopathy, AIH cross-over syndromes, and small-duct PSC. Small-duct PSC lacks IBD and resembles antimitochondrial antibody (AMA)-negative PBC.
 
-Older patients present with pruritus, high alkaline phosphatase, and later hyperbilirubinemia, while autoantibodies offer little diagnostic utility. **Magnetic resonance cholangiopancreatography (MRCP)** provides initial diagnosis, with endoscopic retrograde cholangiopancreatography (ERCP) enabling both diagnosis and therapy. Liver biopsy showing peribiliary "onion skinning" is often nonspecific and rarely needed.
+PSC typically begins in younger persons, but it occurs in old age. Older patients present with pruritus, high alkaline phosphatase, and later hyperbilirubinemia, while autoantibodies offer little diagnostic utility. **Magnetic resonance cholangiopancreatography (MRCP)** provides initial diagnosis, with endoscopic retrograde cholangiopancreatography (ERCP) enabling both diagnosis and therapy. Liver biopsy showing peribiliary "onion skinning" is often nonspecific and rarely needed.
 
 **No approved medical therapy exists** for PSC. Management rests on four pillars, with liver transplantation reserved for selected patients:
 1. Control symptoms, particularly cholestatic pruritus.
@@ -227,7 +231,7 @@ Remember that CBD dilatation alone does not prove obstruction because normal agi
 
 ### Acute and chronic cholecystitis
 
-Older adults account for **50% to 70%** of acute cholecystitis cases. Prolonged cystic-duct obstruction causes gallbladder ischemia, inflammation, gangrene, or perforation. Acalculous cholecystitis causes 5% to 10% of cases in debilitated or vasculopathic patients. Absence of stones makes diagnosis easy to miss.
+Older adults account for **50% to 70%** of acute cholecystitis cases. Prolonged cystic-duct obstruction causes gallbladder ischemia, inflammation, gangrene, or perforation. Acalculous cholecystitis causes 5% to 10% of all cases. It tends to occur in debilitated or vasculopathic patients. Absence of stones makes diagnosis easy to miss.
 
 Classic disease produces continuous RUQ or epigastric pain with fever, chills, nausea, and vomiting. **More than 50% of older patients lack fever, nausea, or vomiting.** Even with gangrene or perforation, 33% lack these symptoms, and severe pain may also be absent. Chronic cholecystitis stems from recurrent stone irritation, and elective cholecystectomy is the treatment of choice.
 
@@ -244,7 +248,7 @@ For acute cholecystitis, **transabdominal ultrasound** is first-line, detecting 
 | MRCP | **57%–100%** / **93%–97%** | High-accuracy noninvasive imaging; limited by cost and claustrophobia |
 | EUS | **94%** / **95%** | Confirms uncertain CBD stones; requires upper-endoscopy sedation |
 | ERCP | **57%–100%** / **73%–100%** | Therapeutic sphincterotomy, stone extraction, and stenting; pancreatitis risk (<a href="?chapter=86#book-figure-86-2">Figure 86-2</a>) |
-| Percutaneous transhepatic cholangiography (PTC) | N/A | Therapeutic alternative; bleeding and pain risks without dilated ducts |
+| Percutaneous transhepatic cholangiography (PTC) | N/A | Therapeutic alternative; bleeding and pain risks, especially without dilated ducts |
 
 **ERCP is safe at advanced age.** In one study, therapeutic ERCP complications were 6.8% above age 80 and 5.1% below 80. In another, they were 6.3% above age 90 and 8.4% at ages 70 to 89.
 
@@ -265,7 +269,7 @@ For patients declining surgery, ursodiol dissolves cholesterol stones only, with
 ```flow
 Think of an acute biliary disease even without typical signs. More than half have no fever, nausea or vomiting, and 33% have none even with gangrene or perforation
 Give IV fluids and pain relief, and antibiotics if you suspect infection -> Do an ultrasound of the abdomen. It is 90% accurate for gallstones. It finds only 20% to 38% of stones in the common bile duct
-Do you still suspect a stone in the duct or ascending cholangitis, although the ultrasound is negative?
+Do you still suspect a stone in the duct, although the ultrasound is negative? (Ascending cholangitis: ERCP at once)
 yes: Confirm it with MRCP or EUS (EUS is 94% sensitive and 95% specific). Then do an ERCP with sphincterotomy and take the stones out, before you deal with the gallbladder
 no: Consider a HIDA scan if you are still unsure whether the cystic duct is blocked
 If acute cholecystitis needs source control, is the patient fit for general anesthesia and surgery?
@@ -311,7 +315,7 @@ AP presents clinically with epigastric pain radiating to the back, nausea, and v
 
 Harrison's textbook establishes the diagnosis by two of three criteria: typical epigastric pain that may radiate to the back, lipase or amylase at least 3 times ULN, and confirmatory findings on cross-sectional imaging. Lipase is more sensitive and stays elevated longer. Imaging confirms etiology or complications rather than uncomplicated disease.
 
-Severity ranges from mild (no organ failure) to moderate (transient failure) and severe (persistent organ failure). Roughly **20%** develop severe necrotizing pancreatitis, and overall mortality is 5%, worsened by cardiopulmonary comorbidity. Ranson, Acute Physiology and Chronic Health Evaluation (APACHE), Glasgow, and Balthazar CT scores stratify risk.
+Severity ranges from mild (no organ failure and no local complication) to moderate (transient failure) and severe (persistent organ failure). Roughly **20%** develop severe necrotizing pancreatitis, and overall mortality is 5%, worsened by cardiopulmonary comorbidity. Ranson, Acute Physiology and Chronic Health Evaluation (APACHE), Glasgow, and Balthazar CT scores stratify risk.
 
 ### Management of acute pancreatitis
 
@@ -372,7 +376,7 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 | Pseudocyst | Inflammatory cells; amylase **above 250 U/L**, CEA **below 192 ng/mL** | None; post-pancreatitis, drain only if symptomatic |
 | Serous cystadenoma (SCN) | Glycogen-rich cells; amylase **below 250 U/L**, CEA **below 10 ng/mL** | The risk is extremely low.<br>It is nearly 30% of cystic neoplasms and is commonest in women over 70.<br>It has a central scar. |
 | Mucinous cystic neoplasm (MCN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | The malignancy risk is **up to 20%**. It has peripheral calcification and no duct link. **Resect** it if the patient is fit. |
-| Intraductal papillary mucinous neoplasm (IPMN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | Main-duct risk is **50%**, so **resect**. Branch-duct risk is **10%**, so resect or monitor. It communicates with the duct. |
+| Intraductal papillary mucinous neoplasm (IPMN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | Main-duct risk is **50%**, so **resect** if he is fit. Branch-duct risk is **10%**, so resect or monitor. It communicates with the duct. |
 
 **How to read pancreatic cyst fluid analysis**
 
@@ -400,15 +404,15 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Frail or unstable: a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> · <span class="exam-chip">2021</span> |
+| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Frail or unstable: a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> · <span class="exam-chip">2021</span> |
 | The aging pancreas | Fat, fibrosis and reduced weight after the seventh decade.<br>Bicarbonate decreases steadily after the fourth decade. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
-| Drugs and the old liver | Liver blood flow falls about 35% to 40%. Phase I metabolism falls by up to 50%.<br>Drugs cleared mainly by the liver: start 30% to 40% lower. | <span class="study-source-link"><a href="?chapter=86#p1338">p. 1338</a></span> |
+| Drugs and the old liver | Liver blood flow falls about 35% to 40%. Phase I metabolism falls by up to 50%.<br>Drugs cleared mainly by the liver: start 30% to 40% lower. | <span class="study-source-link"><a href="?chapter=86#p1337">p. 1337</a>, <a href="?chapter=86#p1338">p. 1338</a>, <a href="?chapter=86#p1342">p. 1342</a></span> |
 | Acetaminophen overdose | The fatal dose is 15 to 25 g.<br>The antidote is acetylcysteine. Given within 12 hours, it often prevents serious toxicity. | <span class="study-source-link"><a href="?chapter=86#p1339">p. 1339</a></span> |
 | Tests for bile duct stones | Ultrasound sensitivity for common bile duct stones is 20% to 38%.<br>Endoscopic ultrasound has 94%.<br>Magnetic resonance duct imaging (MRCP) has 57% to 100%. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
-| Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1347">p. 1347</a></span> |
+| Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
 | Cancer watch in liver disease | Cirrhosis: ultrasound and alpha-fetoprotein every 6 months, although the interval is controversial.<br>Primary sclerosing cholangitis: yearly magnetic resonance imaging is a good option. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a>, <a href="?chapter=86#p1343">p. 1343</a></span> |
-| Liver transplant and shunt after 70 | Other diseases often preclude a transplant.<br>A transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a></span> |
-| Bile duct endoscopy after 80 | ERCP complications were 6.8%, against 5.1% below 80, in one study.<br>Symptomatic duct stones recurred in 20%, against 4% at age 50 or younger. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
+| Liver transplant and shunt after 70 | Other diseases often preclude a transplant.<br>A transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | <span class="study-source-link"><a href="?chapter=86#p1343">p. 1343</a></span> |
+| Bile duct endoscopy after 80 | ERCP complications were 6.8%, against 5.1% below 80, in one study.<br>Symptomatic duct stones recurred in 20%, against 4% at age 50 or younger. | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> |
 | Pancreatic cyst fluid | Amylase above 250 U/L: pseudocyst.<br>Carcinoembryonic antigen (CEA) under 10 ng/mL: serous.<br>CEA above 192 ng/mL: mucinous. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 | Cancer risk in pancreatic cysts | Up to 20% for a mucinous cystic neoplasm.<br>Up to 50% for a main-duct papillary mucinous neoplasm, and 10% for a branch-duct one. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 
@@ -426,7 +430,7 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Weight-loss target** | **>10%** weight loss improves insulin sensitivity, normalizes liver tests, and may reverse fibrosis | Even **5%** weight loss targeting visceral adiposity can significantly reverse liver stress |
+| **Weight-loss target** | **>10%** weight loss improves insulin sensitivity and liver tests, and may reverse fibrosis | Even **5%** weight loss targeting visceral adiposity can significantly reverse liver stress |
 | **Pharmacotherapy for steatohepatitis** | Focuses on lifestyle weight loss and bariatric surgery in selected patients | Recommends considering **GLP-1 receptor agonists** or **pioglitazone** in type 2 diabetes with liver inflammation, and hepatology referral for **resmetirom** in advanced fibrosis |
 
 - **Global burden and progression:** Metabolic dysfunction-associated steatotic liver disease (**MASLD**) affects **25%–30%** of the global general population, with even higher rates at age **≥65**. Steatohepatitis (**MASH**), marked by inflammation and fibrosis, develops in **20%–30%** of patients with MASLD.

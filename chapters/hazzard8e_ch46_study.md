@@ -100,7 +100,7 @@ It re-forms, so repeat the debridement and slow it with cadexomer iodine, honey,
 
 **Wet, boggy eschar** needs surgical debridement, even on a heel.
 
-Compression is usually contraindicated below an ABI of 0.8. The ABI (ankle-brachial index) is the highest systolic pressure at the ankle divided by the highest in the arm.
+Compression is usually contraindicated below an ABI of 0.8<span class="study-source-link"> (Ham's 8e)</span>. The ABI (ankle-brachial index) is the highest systolic pressure at the ankle divided by the highest in the arm.
 
 **Methods of debridement**
 
@@ -108,7 +108,7 @@ Compression is usually contraindicated below an ABI of 0.8. The ABI (ankle-brach
 |---|---|---|
 | **Surgical** | Extensive necrosis, sepsis, spreading cellulitis<br>Active infection with pus<br>Infected bone<br>Undermining or tunnels of unknown extent | It is the fastest.<br>Relative contraindications: anticoagulants and bleeding disorders. |
 | **Autolytic** | A moist occlusive dressing, for limited necrosis. | The patient's own macrophages and enzymes do the work. It is the slowest.<br>**Contraindicated in untreated infection**, extensive necrosis, large wounds with undermining or sinus tracts, compromised immunity and severe malnutrition. |
-| **Enzymatic** | Collagenase, for slough. | It is too slow in acute infection. Iodine inhibits it.<br>Nanocrystalline silver can be inhibited in combination with it. |
+| **Enzymatic** | Collagenase, for slough. | It is too slow in acute infection. Iodine and silver inhibit it<span class="study-source-link"> (collagenase label)</span>. Hazzard prints the silver sentence the other way round. |
 | **Mechanical** | A monofilament pad, for slough. | **Avoid wet-to-dry gauze**, which hurts and strips viable tissue. |
 | **Maggot therapy** | Disinfected larvae. | They completely debride more wounds than standard debridement.<br>In controlled studies 80% against 48%. |
 
@@ -359,7 +359,7 @@ In whole muscle, **2 hours** of strong deformation (strain above 50%) did irreve
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Protein and energy for pressure injury healing | 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein a day. Now estimate 25 to 30 kcal/kg.<br>A formula with arginine, zinc and antioxidants helps when given for more than 4 weeks. | <span class="study-source-link"><a href="?chapter=46#p692">p. 692</a></span> · <span class="exam-chip">2025, 2024, 2022, 2020</span> |
+| Protein and energy for pressure injury healing | 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein a day. Now 25 to 30 kcal/kg, only as a rough estimate when calorimetry is not available.<br>A formula with arginine, zinc and antioxidants helps when given for more than 4 weeks. | <span class="study-source-link"><a href="?chapter=46#p692">p. 692</a></span> · <span class="exam-chip">2025, 2024, 2022, 2020</span> |
 | Dressing by the fluid of the wound | Dry or little: hydrogel. It eases the pain.<br>Low to moderate: hydrocolloid (Hazzard: also hydrogel).<br>Moderate to heavy: foam, hydrofiber; alginate for a cavity. In the exam foam also for little. | <span class="study-source-link"><a href="?chapter=46#p693">p. 693</a>, <a href="?chapter=46#p694">p. 694</a></span> · <span class="exam-chip">2026, 2025, 2024, 2022</span> |
 | Turning in bed | Every 2 to 3 hours. Tilt 30° to the side.<br>Keep the head of the bed as low as is safe. | <span class="study-source-link"><a href="?chapter=46#p683">p. 683</a>, <a href="?chapter=46#p684">p. 684</a>, <a href="?chapter=46#p685">p. 685</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Sitting in a chair | Reposition every hour. Shift weight every 15 minutes.<br>Keep the hips at 90°. | <span class="study-source-link"><a href="?chapter=46#p684">p. 684</a>, <a href="?chapter=46#p685">p. 685</a></span> |
@@ -406,6 +406,8 @@ Table 46-2: which dressing for which wound<span class="study-source-link"> (pp. 
 
 <figure><img src="hams8e_ch33_figure-33-1_a2fe92f7.webp" alt="Figure 33.1"><figcaption>Common pressure-injury and shear sites by recumbent posture (Ham's 8e, Fig. 33.1, p. 336)</figcaption></figure>
 
+Drawing B of this figure shows a patient lying flat, not sitting as its printed text says.
+
 <p class="section-sources">Sources: Ham's 8e, pp. 330–332, 336, 338, 351</p>
 
 ### Risk assessment and prevention
@@ -416,7 +418,7 @@ Table 46-2: which dressing for which wound<span class="study-source-link"> (pp. 
 - **Risk tools and AI:** The Braden Scale (6 highest risk to 23 lowest) does not capture every clinical risk domain and must be paired with clinical judgment. Machine-learning risk models currently lack sufficient specificity for definitive risk prediction.
 - **Prevention additions:** Baseline high-specification foam mattresses are typically about **13 cm** thick.
 - Begin range-of-motion mobilization in critically ill patients while still on bed rest.
-- **Never place an indwelling urinary catheter** simply to keep skin dry (high CAUTI risk); use external collection devices, or intermittent self-catheterization every **4–6 hours** in neurogenic bladder (spinal cord injury or multiple sclerosis).
+- **Never place an indwelling urinary catheter** simply to keep skin dry (high CAUTI risk). Hazzard accepts one for a wound that urine keeps from healing<span class="study-source-link"> (p. 715)</span>. Otherwise use external collection devices, or intermittent self-catheterization every **4–6 hours** in neurogenic bladder (spinal cord injury or multiple sclerosis).
 - Prophylactic multilayered foam dressings are now used in the **emergency department, operating room, and prolonged cardiac catheterization** procedures in addition to the ICU.
 - About **25%** of older adults have protein-calorie malnutrition; formal dietitian screening is recommended.
 
@@ -439,7 +441,7 @@ Table 46-2: which dressing for which wound<span class="study-source-link"> (pp. 
 
 | Stage | Key features and staging nuances |
 | --- | --- |
-| **Stage 1** | Intact skin with localized nonblanchable erythema; in dark skin tones, blanchable erythema or changes in sensation, temperature, or firmness may precede visible color change (excludes maroon/purple DTPI) |
+| **Stage 1** | Intact skin with localized nonblanchable erythema, which may look different in dark skin tones; in any skin, blanchable erythema or changes in sensation, temperature, or firmness may precede visible color change (excludes maroon/purple DTPI) |
 | **Stage 2** | Partial-thickness dermis exposure or intact/ruptured serum-filled blister without fat, granulation tissue, slough, or eschar; commonly caused by adverse microclimate and shear over the pelvis or shear at the heel |
 | **Stage 3** | Full-thickness loss with visible adipose, granulation tissue, and often epibole (rolled edges);<br>depth varies by anatomical adiposity;<br>undermining/tunneling may occur;<br>no exposed fascia, muscle, tendon, ligament, cartilage, or bone |
 | **Stage 4** | Full-thickness loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone;<br>epibole, undermining, and tunneling are common;<br>slough/eschar obscuring depth makes it unstageable |
@@ -600,7 +602,7 @@ Table 46-2: which dressing for which wound<span class="study-source-link"> (pp. 
 
 ## Israeli context
 
-**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**.
+**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. הדיווח חל על בית חולים גריאטרי (נוהל 2.3.13).
 
 **סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span> הוא מטופל שמוגדר באופן קבוע סיעודי או תשוש נפש, ויש לו **לפחות אחד משבעה מצבים**. שניים מהם הם מצב רפואי לא יציב ו**פצע לחץ בדרגה 3–4**. האחרים הם טיפול ממושך דרך הווריד, בעיה נשימתית מורכבת, דיאליזה קבועה, ממאירות בטיפול פעיל ועירויי דם יותר מפעם בחודש.
 

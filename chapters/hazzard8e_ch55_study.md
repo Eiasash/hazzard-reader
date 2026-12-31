@@ -263,7 +263,7 @@ Treadmill training, with or without body-weight support, helps most those who ca
 
 Dysphagia puts the patient at risk of aspiration, and the aspiration can be silent in up to a third of the patients with dysphagia. A patient who does not cough has therefore not been shown to swallow safely.
 
-A patient admitted to rehabilitation with an indwelling urinary catheter should have it removed within 24 hours<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+A patient admitted to rehabilitation with an indwelling urinary catheter should have it removed within 24 hours after it was placed<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 Hemiplegic shoulder pain affects 34% to 84% of patients after a stroke. The American guideline counts 22% to 47%<span class="study-source-link"> (AHA/ASA, 2026)</span>. The main risks are advanced age and the change in muscle tone. Treat it with positioning that keeps the joint from subluxing, and with early range-of-motion exercises against contracture and spasticity. Electrical stimulation may ease the pain for up to 6 months after the treatment.
 
@@ -293,6 +293,7 @@ Treatment goes in steps.
 
 1. Stretching, orthoses, serial casting and transcutaneous electrical nerve stimulation (TENS).
 2. An injection of botulinum toxin A, which cleaves synaptosomal-associated protein 25 (SNAP-25), or of phenol. The toxin starts to work within 3 to 7 days. The effect may last up to 6 months. The dose should be no larger than 600 U, to prevent side effects and antibodies. Ham's gives the effect only 12 weeks and says that the injections are repeated.
+   - Units are not the same between the products: for the arm NICE allows up to 1,000 units of Dysport and 400 of Xeomin.
 3. Oral baclofen, tizanidine or dantrolene, which sedate. Then baclofen into the spinal canal, or tendon surgery.
 
 ### Depression after a stroke
@@ -310,7 +311,7 @@ Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may 
 | **GDS-30** (Geriatric Depression Scale-30) | Verbal patients | >11 |
 | **PHQ-9** (Patient Health Questionnaire) | Verbal patients | ≥10 (Stroke Handbook prints >10 for PSD) |
 | **HADS** (Hospital Anxiety and Depression Scale) | Verbal patients | Depression subscale 8/9 (high sensitivity) or 10/11 (high specificity) |
-| **SAD-Q** (Stroke Aphasic Depression Questionnaire) | Patients with aphasia | >15 |
+| **SAD-Q** (Stroke Aphasic Depression Questionnaire) | Patients with aphasia | >15 (AHA/ASA, 2026: 15 or more) |
 | **ADRS** (Aphasic Depression Rating Scale) | Patients with aphasia | >9 |
 
 <p class="section-sources">Sources: <a href="?chapter=55#p825">Hazzard p. 825</a>, <a href="?chapter=55#p831">p. 831</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 2, pp. 2, 46–47, ch. 3, pp. 2–3, 52–54, ch. 7, pp. 11, 14–15, 21–22 · AHA/ASA stroke rehabilitation guideline (Richards et al., 2026) · Ham's 8e, pp. 144–145</p>
@@ -562,7 +563,7 @@ Consider an older woman with knee osteoarthritis and a hip fracture living alone
 | Barthel Index | It has 10 items, each scored 0, 5, 10 or 15.<br>Full points: transfers and walking 15 each, bathing and grooming 5 each, the other six 10 each.<br>The total runs from 0 to 100, and 100 means independent in every task. | <span class="study-source-link"><a href="?chapter=50#p743">Ch. 50, p. 743</a></span> |
 | Length of inpatient rehabilitation | At least 14 days in orthopedic rehabilitation.<br>At least 25 days after a neurological injury. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 | Deadlines for the rehabilitation referral | The hospital tells the health fund and the family at least 2 working days before discharge.<br>The fund answers within 2 working days at the latest. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
-| Checks around exercise | Check vital signs, and glucose in diabetes, before and after exercise.<br>Ask how the patient feels 24 hours later. | <span class="study-source-link"><a href="?chapter=55#p821">p. 821</a>, <a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a></span> |
+| Checks around exercise | Check vital signs, and glucose in diabetes, before and after exercise.<br>Ask how the patient feels 24 hours later. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a></span> |
 | Load for strength training | Load the muscle at 60% to 80% of one-repetition maximum, two to three times a week.<br>Beginners start at about 40% to 50%.<br>Check the bones first. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a>, <a href="?chapter=55#p832">p. 832</a></span> |
 
 Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
@@ -763,7 +764,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 במימון אשפוז סיעודי כרוני בקוד משלם משרד הבריאות למוסד וגובה **השתתפות עצמית** לפי יכולת כלכלית.
 
-הביטוח הלאומי קובע זכאות לסיוע מקדמי באשפוז ומסייע בגמלת סיעוד בקהילה, ואילו השיקום הרפואי מתנהל במסלול בית החולים וקופת החולים.
+הביטוח הלאומי מסייע בגמלת סיעוד בקהילה, ואפשר להגיש את התביעה לפני אשפוז מתוכנן או במהלך האשפוז, ואילו השיקום הרפואי מתנהל במסלול בית החולים וקופת החולים.
 
 במחלקות סיעודיות ותשושי נפש הפיזיותרפיסט מתאים אביזרי ניידות וישיבה ומדריך דייר וצוות, וקלינאי התקשורת מתעד הערכת בליעה ומדריך לגבי מרקמי מזון ואכילה בטוחה. בהערכת פיזיותרפיה מתעדים ניידות, תפקוד, השתתפות ומטרות משותפות. בביקור בית בודקים **נגישות, מדרגות, מעברים, אביזרים ויכולת מטפלים עיקריים**.
 

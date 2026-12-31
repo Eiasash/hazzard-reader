@@ -189,7 +189,7 @@ Referral to an **experienced parathyroid surgeon** is the single most important 
 
 Maintain hydration and avoid thiazides and immobilization. Keep calcium intake normal and replace a low vitamin D, because deficiency drives PTH up.
 
-Check calcium, creatinine and eGFR yearly and DXA at three sites every 1 to 2 years.
+Check calcium, creatinine and eGFR yearly and DXA at three sites every 1 to 2 years. Image the abdomen for a silent kidney stone.
 
 Cinacalcet lowers calcium, though tolerance is often poor. It is for selected patients with symptoms who cannot have surgery, or a trial of whether surgery may help. It does not raise bone density; a **bisphosphonate** does. Neither has been shown to prevent fractures here.
 
@@ -292,7 +292,7 @@ Consider treating these before or with testosterone. Stop a drug he no longer ne
 
 ### Benefit and harm
 
-Sexual function and anemia improve moderately. Walking, mood and bone density improve slightly; **cognition does not**. Testosterone, growth hormone and DHEA do not reverse aging. Sexual function, mood and hemoglobin improve within 3 months. Muscle strength and bone density take up to 12 months.
+Sexual function and anemia improve moderately. Walking, mood and bone density improve slightly; **cognition does not**. Coronary plaque grew slightly, of unclear meaning, and the PSA rose. Testosterone, growth hormone and DHEA do not reverse aging. Sexual function, mood and hemoglobin improve within 3 months. Muscle strength and bone density take up to 12 months.
 
 From age 65, do not treat a low level routinely. Offer it for symptoms with clearly low mornings, after discussing risks<span class="study-source-link"> (Endocrine Society, 2018)</span>.
 
@@ -387,7 +387,7 @@ Cortisol above **1.8 µg/dL** is abnormal<span class="study-source-link"> (ESE/E
 
 ### Primary aldosteronism
 
-Here the adrenal makes aldosterone by itself. He keeps salt and water, so the pressure rises, and he loses potassium. It is the cause in **5% to 10%** of patients with hypertension.
+In primary aldosteronism the adrenal makes aldosterone by itself. He keeps salt and water, so the pressure rises, and he loses potassium. It is the cause in **5% to 10%** of patients with hypertension, less often in older people.
 
 **Exam:** test when hypertension persists although he takes three or more drugs, or comes with a spontaneous low potassium.
 
@@ -422,8 +422,9 @@ Measure 25-hydroxyvitamin D. The active 1,25 form is often normal even in severe
 **At risk**
 
 - **Age:** the skin makes less, the kidney activates less, the gut responds less.
-- **Little sun:** home-bound and nursing-home patients. Also dark skin and a sunscreen above SPF 8.
-- **Disease:** obesity, malabsorption, cirrhosis, nephrotic syndrome, kidney disease stage 4 to 5.
+- **Little sun:** home-bound and nursing-home patients. Also dark skin, a sunscreen above SPF 8, and life north of 40 degrees.
+- **Food:** too little vitamin D in it.
+- **Disease:** obesity, malabsorption, bariatric surgery or gastrectomy, pancreatic insufficiency, hypoparathyroidism, cirrhosis, nephrotic syndrome, kidney disease stage 4 to 5.
 - **Drugs:** anticonvulsants, glucocorticoids.
 
 Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
@@ -442,7 +443,7 @@ Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
 
 When severe deficiency is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls. Of older people at home 40% to 50% have a deficiency.
 
-**After menopause** bone is lost fastest in the first 3 to 5 years. Ask a woman of 65 or older about a low-trauma fracture, her own or in the family, and about a height loss of 10 cm or more.
+**After menopause** bone is lost fastest in the first 3 to 5 years. Ask a woman of 65 or older about a low-trauma fracture, her own or in the family, and about a height loss of 10 cm or more (exam). Now: image the spine from 4 cm (BHOF, 2022).
 
 Calcium should total **1,000 to 1,200 mg daily** with food (about 250 per dairy serving). <a href="?chapter=51s&amp;focus=full">Osteoporosis</a> has its own targets and warns against high single doses.
 
@@ -481,7 +482,7 @@ Thyroid hormone, hydrocortisone and testosterone are cleared more slowly: start 
 | Paget disease bone pain | It develops in 40%: a constant ache, worse under load and at night. | <span class="study-source-link"><a href="?chapter=97#p1541">p. 1541</a></span> · <span class="exam-chip">2024</span> |
 | Water balance in old age | Antidiuretic hormone (ADH) rises with age.<br>The kidney's response to it may be impaired.<br>Thirst is weaker. | <span class="study-source-link">p. 1529, p. 1530</span> · <span class="exam-chip">2020</span> |
 | High prolactin levels | 20 to 50 ng/mL: repeat, check TSH and drugs.<br>50 to 250: refer.<br>Above 250: nearly always a large prolactinoma. | <span class="study-source-link"><a href="?chapter=97#p1528">p. 1528</a></span> · <span class="exam-chip">2023</span> |
-| Primary aldosteronism: when to test | Three or more drugs, or spontaneous hypokalemia.<br>Stop spironolactone 4 weeks before.<br>Now: screen every adult with hypertension. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a>, Endocrine Society, 2025</span> |
+| Primary aldosteronism: when to test | Three or more drugs, or spontaneous hypokalemia.<br>Stop spironolactone 4 weeks before.<br>Now: screen every adult with hypertension. | <span class="study-source-link"><a href="?chapter=97#p1532">pp. 1532</a>, <a href="?chapter=97#p1533">1533</a>, Endocrine Society, 2025</span> |
 | Adrenal incidentaloma on CT | Below 10 Hounsfield units excludes malignancy and pheochromocytoma.<br>Above 4 cm, malignancy is more likely.<br>**Now:** a homogeneous mass of 10 units or less on CT without contrast needs no further imaging, whatever its size. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a>, ESE/ENSAT, 2023</span> |
 | Diagnosing male hypogonadism | Symptoms plus a low morning testosterone on at least two occasions. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
 | TSH limit in old age | From age 80 it is higher, for example 7 to 8 mIU/L. | <span class="study-source-link"><a href="?chapter=97#p1526">p. 1526</a></span> |
