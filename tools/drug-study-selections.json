@@ -2722,7 +2722,8 @@
     ["22s", "hook", "", "Clonidine is the antihypertensive drug", null, null]
   ],
   "desmopressin": [
-    ["38s", "line", "", "European urologists: Desmopressin for nocturnal", null, null]
+    ["38s", "line", "", "European urologists: Desmopressin for nocturnal", null, null],
+    ["H121s", "line", "", "DDAVP (0.3 μg/kg IV over", null, "Hemophilia A: dose"]
   ],
   "disopyramide": [
     ["76s", "row", "Class Ia and Ic antiarrhythmics Ia: quinidine, procainamide, disopyramide Ic: flecainide, propafenone", "Depress the heart muscle", null, "@"]

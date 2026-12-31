@@ -1381,6 +1381,16 @@ window.HazzardReading = (() => {
       const [first,...others]=word._notes,place=document.createElement('span');word.replaceWith(place);
       sentenceNote(place,first);place.remove();if(others.length)giveNotes(first._noteButton,others);
     }
+    // Two words side by side are nearer than a finger: one word opens both notes.
+    const words=[...copy.querySelectorAll('.print-note')];
+    for(let i=words.length-1;i>0;i--){
+      const word=words[i],before=words[i-1],part=node=>{while(node.parentElement!==copy)node=node.parentElement;return node;};
+      if(part(word)!==part(before))continue;
+      const range=document.createRange();range.setStartAfter(before);range.setEndBefore(word);
+      const between=range.cloneContents();for(const node of between.querySelectorAll('[hidden],[data-reader-metadata],.reading-source-former'))node.remove();
+      if(between.textContent.trim())continue;
+      giveNotes(before,word._notes);word.remove();
+    }
   }
   function moveNote(word,target){
     const notes=word._notes;word.remove();
