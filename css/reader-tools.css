@@ -62,7 +62,7 @@ body :is(.table-actions:not(.reading-table-title > .table-actions),#tableViewer 
 #tableViewer[open] { display:flex; flex-direction:column; }
 #tableViewer header { display:grid; gap:3px; padding:6px 8px; background:var(--surface); }
 #tableViewer header strong {
-  min-inline-size:0;overflow-wrap:anywhere;font:700 var(--small-size)/var(--small-line) var(--table-name);
+  min-inline-size:0;overflow-wrap:anywhere;font:700 var(--table-name-size)/var(--small-line) var(--reading);
   display:block;white-space:normal;overflow:visible
 }
 #tableViewer button { min-width:44px; min-height:44px; }
@@ -149,8 +149,6 @@ body.flashcards-open #chapterHeader .flash-header{display:block}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
 #copy.study-page .study-flashcards{margin-block:4px 8px}
-#copy.study-page>.study-group{margin-block:0;border:0;border-block-end:1px solid var(--rule);border-radius:0}
-#copy.study-page>.study-group>summary{padding-block:6px}
 
 #panel[open][data-primary=true]{
   position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height));margin:0;
@@ -305,11 +303,11 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   #fastScroll {right:env(safe-area-inset-right,0px);gap:2px}
   #fastScroll.is-visible:not(:has(:active)) {opacity:.72}
   #fastScroll button {
-    position:relative;padding-inline-end:2px;color:var(--ink);font-size:var(--type-small);
+    position:relative;padding-inline-end:1px;color:var(--ink);font-size:11px;
     text-align:right;isolation:isolate;
   }
   #fastScroll button::before {
-    content:"";position:absolute;z-index:-1;inset:6px 0 6px auto;inline-size:14px;
+    content:"";position:absolute;z-index:-1;inset:6px 0 6px auto;inline-size:11px;
     border:1px solid var(--control);border-radius:7px;background:var(--surface);
   }
   #fastScrollTrack::before {right:5px;width:3px}
@@ -406,7 +404,7 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept{margin-block:8px;padding:8px 10px;border:1px solid var(--rule);border-radius:12px}
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
-:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}
+:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status){touch-action:pan-y pinch-zoom}
 /* js/reader-app.js moves the page for a finger that starts on one of these bars. */
 :is(#markBar,#numberHint,#readerActions,#bottomSlot),:is(#markBar,#numberHint,#readerActions,#bottomSlot) :is(button,a) {touch-action:none}
 

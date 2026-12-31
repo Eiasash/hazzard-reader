@@ -176,7 +176,7 @@ window.HazzardSections = (() => {
 
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
-    return [...copy.querySelectorAll(headings + ',' + cardTitles + ',section.study-numbers:has(> h2.sr-only):not(:has(> h3[data-part]))')].filter(node => {
+    return [...copy.querySelectorAll(headings + ',p.reading-subtitle:not(.reading-table-subject,.memory-hook *,li *),' + cardTitles + ',section.study-numbers:has(> h2.sr-only):not(:has(> h3[data-part]))')].filter(node => {
        if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
       const owner=node.parentElement.closest('summary');
       if(owner?.matches(cardTitles))return false;
@@ -266,7 +266,7 @@ window.HazzardSections = (() => {
     return !!parent.scope&&parent.heading.parentElement===parent.scope&&
       (parent.heading.matches('summary')||parent.scope.firstElementChild===parent.heading)&&parent.scope.contains(child.heading);
   }
-  function makeList(rows, copyLang, numbered=false, revision=false) {
+  function makeList(rows, copyLang) {
     const flat = document.createDocumentFragment();
     const items = [];
     for (const row of rows) {
@@ -283,6 +283,10 @@ window.HazzardSections = (() => {
        button.className = 'reader-section-link';
        button.setAttribute('aria-label','Jump to '+row.title);
       button.replaceChildren(name);
+      if(row.number){
+        const number=document.createElement('span');number.className='section-number';number.setAttribute('aria-hidden','true');
+        number.textContent=row.number;button.prepend(number);
+      }
       if(row.exams?.size){
         const count=document.createElement('small');
         count.className='section-exam-count';count.dir='ltr';
@@ -298,7 +302,9 @@ window.HazzardSections = (() => {
     for (let i = 0; i < items.length; i++) {
       const {row, item, button} = items[i];
       const kids = [];
-      if(row.part){
+      // Israeli context is a part and its only section: one grey row that opens it.
+      if(row.part===row.title)item.classList.add('section-part-row');
+      else if(row.part){
         const label=document.createElement('li'),name=document.createElement('span');
         label.className='section-part';name.textContent=row.part;label.append(name);flat.append(label);
       }
@@ -334,28 +340,34 @@ window.HazzardSections = (() => {
         parents.push(kid);
       }
       head.append(button, toggle);
-      item.className = 'section-group';
+      item.classList.add('section-group');item.classList.remove('section-nested');
       item.dataset.groupKey = key;
       item.replaceChildren(head, nested);
       flat.append(item);
       setGroupOpen(item, false);
     }
-    if(numbered){
-      let index=0,extras=false;
-      for(const item of flat.children){
-        if(item.matches('.section-part'))continue;
-        const button=item.querySelector(':scope > .reader-section-link,:scope > .section-group-head > .reader-section-link');
-        // On Revision the Memory hooks are the second of its three parts, on a Summary they are an addition.
-        const title=button?.textContent||'';
-        const extra=/^(Test yourself|Ham.s|Israeli context|Book quirks|Misprints|Sources|References|Memory hooks|Flashcards)/i.test(title)&&!(revision&&/^Memory hooks/i.test(title));
-        if(extra&&!extras)item.classList.add('section-extra-start');
-        if(extra){extras=true;item.classList.add('section-extra');}
-        const number=document.createElement('span');number.className='section-number';number.setAttribute('aria-hidden','true');
-        number.textContent=extra?'':String(++index);
-        button?.prepend(number);
-      }
-    }
+    // What stands behind the chapter is parted from it by a line.
+    [...flat.children].find(item=>!item.matches('.section-part,.section-part-row')&&EXTRA.test(item.querySelector('bdi')?.textContent||''))?.classList.add('section-extra-start');
     return flat;
+  }
+
+  const EXTRA = /^(Test yourself|Ham.s|Israeli context|Book quirks|Misprints|Sources|References|Memory hooks|Flashcards)/i;
+  // Sections 1, 2, 3 and their subtitles 1.1, 1.2, on the page and in the list alike. Revision and what stands behind
+  // the chapter have none. The page draws the number beside the title's first words (css/content-blocks.css).
+  function numberRows(rows, copy) {
+    for (const old of copy.querySelectorAll('[data-number]')) delete old.dataset.number;
+    if (copy.dataset.summaryMode === 'quick') return;
+    let section = 0, sub = 0, inSection = false;
+    for (const row of rows) {
+      const title = row.heading.matches('h2,h3,p') && !row.heading.closest('summary,details');
+      if (row.level === 2) {
+        inSection = title && !EXTRA.test(row.title);
+        if (inSection) { row.number = String(++section); sub = 0; }
+      } else if (row.level === 3 && inSection && title && !row.heading.closest('.reading-table-title')) row.number = section + '.' + (++sub);
+      if (!row.number) continue;
+      const words = [...row.heading.children].find(node => node.textContent.trim() && !node.matches('[hidden],.sr-only,.pg,.book-heading-prefix,.book-heading-prior,.print-note'));
+      (row.heading.dataset.part ? words : row.heading)?.setAttribute('data-number', row.number);
+    }
   }
 
   const baseId = id => id === 'laws' ? 'law' : id === 'articles' ? 'articles' : String(id || '').replace(/s$/, '');
@@ -479,7 +491,7 @@ window.HazzardSections = (() => {
       const numbers = heading.matches('section.study-numbers');
       const name = (numbers ? heading.querySelector('h2') : heading).cloneNode(true);
       name.querySelectorAll('[data-reader-metadata]').forEach(node => node.remove());
-      const level = numbers || heading.matches('.study-numbers > h3[data-part]') ? 2 : heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
+      const level = numbers || heading.matches('.study-numbers > h3[data-part]') ? 2 : heading.tagName === 'P' ? 3 : heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
       let title = numbers ? 'Key numbers' : heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
       for(const correction of heading.querySelectorAll('.sic-replacement')){
         const printed=correction.dataset.printed||'',at=title.toLowerCase().indexOf(printed.toLowerCase());
@@ -487,8 +499,9 @@ window.HazzardSections = (() => {
       }
       title=title.replace(/\s*\[sic\b[^\]]*\]/gi,'').trim();
       const part=level===2&&heading.closest('.law-lesson')?.previousElementSibling;
-      return {heading,level,title,scope:heading.closest('details,section'),part:heading.matches('h2')&&heading.dataset.part||(part?.matches?.('.law-lessons-part')?part.textContent:'')};
+      return {heading,level,title,scope:heading.closest('details,section'),part:heading.matches('h2.part-title')?title:heading.matches('h2')&&heading.dataset.part||(part?.matches?.('.law-lessons-part')?part.textContent:'')};
     });
+    numberRows(rows, copy);
     const list = pane.querySelector('.rows');
     // Count each linked paper question once per heading. A collapsed
     // chapter section includes the questions in its subsections.
@@ -510,7 +523,7 @@ window.HazzardSections = (() => {
     picker.className = 'section-picker-list';
     const copyLang=/^laws?$/.test(chapter)?'he':copy.lang;
     picker.dir=copyLang==='he'?'rtl':'ltr';
-    picker.append(makeList(rows,copyLang,true,copy.dataset.summaryMode==='quick'));
+    picker.append(makeList(rows,copyLang));
     picker.addEventListener('click', toggleGroup);
     list.before(picker);
 

@@ -256,7 +256,7 @@ function insertParagraphBreak(p,pieces,offset,kind){
 }
 const bookParagraph='p:not([hidden],.eyebrow,.reading-source-former,.reading-tested-former,.section-sources,.study-sources,.read-opening-page-source,[data-reader-metadata])';
 const bookMediaFrame='figure,.reading-table-frame,table,.table-wrap:has(>table)';
-const bookMediaAccessory='.dose-note-open,.study-current-practice,.note.reader-guidance[hidden],.reading-empty-anchor,.reading-guidance-link,.reading-source-former,.book-section-notes,p:has(>a[data-standalone-link]:only-child),.reading-section-footer,.reading-asked,.book-table-footnote,.reading-tested-former,.reading-media-footer,.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.caption-in-image,.book-media-caption,[data-table-heading-copy]';
+const bookMediaAccessory='.dose-note-open,.study-current-practice,.note.reader-guidance[hidden],.reading-empty-anchor,.reading-guidance-link,.reading-source-former,.book-section-notes,p:has(>a[data-standalone-link]:only-child),.reading-section-footer,.reading-asked,.book-table-footnote,.reading-tested-former,.reading-media-footer,.book-reference-target,[data-printed-object],.exam-missed[data-reader-metadata=exam],.book-media-caption,[data-table-heading-copy]';
 function bookTableTranscripts(root){
   const members=new Set();
   let group=null;
@@ -284,6 +284,29 @@ function joinsWithBookMedia(node,frame){
 }
 const bookPageBreak=node=>node.matches?.('p')&&/^(?:[.\s]*|\(Continued\)\s*)$/i.test(paragraphText(node).text.trim())&&
   !node.matches('.read-opening-page-source');
+function takeInto(p,part,empty){
+  const span=document.createElement('span');
+  for(const attr of part.attributes)span.setAttribute(attr.name,attr.value);
+  span.append(...part.childNodes);if(empty)span.classList.add('reading-empty-anchor');part.remove();
+  p.append(' ',span);
+}
+// The second half of a sentence can stand behind an aid, a note, a table or a list. It begins with a small letter:
+// it goes back to the last unfinished sentence of the same section.
+function joinSplitSentences(root){
+  for(const next of [...root.querySelectorAll(':scope > p:not([hidden],[data-unit],[data-marked],[data-mark-key])')]){
+    if(next.matches(bookMediaAccessory)||next.querySelector('img,svg')||!/^(?:\p{Script=Latin}{2}|\p{Ll}\s)/u.test(shownStart(next))||!/^\p{Ll}/u.test(shownStart(next)))continue;
+    let node=next.previousElementSibling;
+    for(let steps=0;node&&steps<24;steps++,node=node.previousElementSibling){
+      if(node.matches('h1,h2,h3')&&!node.hidden)break;
+      if(node.hidden||!node.matches('p,ul,ol')||node.matches(bookMediaAccessory+',.reading-subtitle'))continue;
+      const p=node.matches('p')?node:[...node.querySelectorAll('li')].at(-1),text=p?paragraphText(p).text.trim():'';
+      if(text.length<=60&&!/;$/.test(text)||/[.!?:]["”’)\]]*$/.test(text)||/=/.test(text))continue;
+      if(!p.querySelector('img,svg'))takeInto(p,next);
+      break;
+    }
+  }
+}
+const shownStart=p=>paragraphText(p).text.trimStart();
 function mergeBookContinuations(root){
   const transcripts=bookTableTranscripts(root);
   for(const p of root.querySelectorAll(':scope > '+bookParagraph)){
@@ -315,16 +338,11 @@ function mergeBookContinuations(root){
       // A frame and its labels can be moved whole. Do not replace a paragraph
       // element that owns a highlight unit directly.
       if([...inline,next].some(node=>node.matches('[data-unit],[data-marked],[data-mark-key]')))break;
-      for(const part of [...inline,next]){
-        p.append(' ');
-        const span=document.createElement('span');
-        for(const attr of part.attributes)span.setAttribute(attr.name,attr.value);
-        span.append(...part.childNodes);if(part!==next&&bookPageBreak(part))span.classList.add('reading-empty-anchor');part.remove();
-        p.append(span);
-      }
+      for(const part of [...inline,next])takeInto(p,part,part!==next&&bookPageBreak(part));
       if(media.length){tail.after(...media);tail=media.at(-1);}
     }
   }
+  joinSplitSentences(root);
   for(const p of root.querySelectorAll(':scope > '+bookParagraph)){
     const strong=p.querySelector(':scope > strong,:scope > span[data-unit] > strong');
     if(!strong||strong.closest('[hidden],[data-reader-metadata]'))continue;
@@ -392,13 +410,9 @@ function layOutParagraphs(root){
 
 
 async function decorateArticle(stale){
-// Units are registered by now; show the topic order before the Cram, evidence and practice decorations.
-if(/^\d+s$/.test(reader.cid))HazzardStudyPage.applyTopicOrder(reader.copy,reader.cid);
+// Units are registered by now.
 HazzardChapterContent.formatReadEndMatter(reader.copy,reader.cid);
-if(/^(?:\d+s?|laws|articles|H\d+s)$/.test(reader.cid))HazzardChapterContent.foldPractice(reader.copy,part=>{
-  const unit=reader.unitMap.get(part.dataset.unit);
-  if(unit&&!unit.parts.includes(part))unit.parts.push(part);
-});
+if(/^(?:\d+s?|laws|articles|H\d+s)$/.test(reader.cid))HazzardChapterContent.foldPractice(reader.copy);
 layOutOrdinalPoints(reader.copy);
 await restoreChapterHighlights(stale);
 if(stale())return;
@@ -486,40 +500,6 @@ function presentFigure(figure,caption,legend,label){
     note.append(next,next.nextElementSibling);figure.append(note);
   }
 }
-function hidePrintedCaption(node,id,sourceLinks,insideFigure=false){
-  if(!node||figureId(node)!==id)return false;
-  const value=node.textContent.trim();
-  // Notes and sources can explain the original image or add a nonprinted qualification.
-  if(/\[sic|current practice|reader note|footnote\b|not present in the crop|as printed\s*\([^)]*\)\.\s+\S/i.test(value))return false;
-  if(node.querySelector('button,input,select,textarea'))return false;
-  const links=[...node.querySelectorAll('a[href]')];
-  if(links.some(link=>!/^https?:$/.test(link.protocol)||link.origin===location.origin))return false;
-  const styled=node.matches('em,strong,figcaption,h2,h3,h4,h5,h6');
-  if(!insideFigure&&!styled&&!/^(?:fig(?:ure)?\.?|table)\s+\d+[-–]\d+[a-z]?(?:\s*[,.:—■]|\s*\(continued\)|\s+as printed\b|\s*$)/i.test(value))return false;
-  for(const link of links){
-    if(!sourceLinks.has(link.href))sourceLinks.set(link.href,link.textContent.trim()||link.hostname);
-    link.tabIndex=-1;
-  }
-  node.classList.add('caption-in-image');return true;
-}
-function trimMediaNeighbor(element,id,sourceLinks){
-  if(!element)return false;
-  if(element.matches('[data-reader-metadata],:is(p,span):has(>a.pg:only-child)'))return true;
-  if(element.matches('figure,table,.table-wrap'))return false;
-  const body=element.matches('p,h2,h3,h4,h5,h6')?element:element.querySelector(':scope>p:first-child');
-  if(!body||figureId(body)!==id)return false;
-  const lead=body.querySelector(':scope>em,:scope>strong');
-  if(lead&&figureId(lead)===id){
-    const rest=body.cloneNode(true);rest.querySelector(':scope>em,:scope>strong')?.remove();
-    // A bold “Table 55-5” can be the subject of a full teaching sentence.
-    if(rest.textContent.trim()&&/^(?:fig(?:ure)?\.?|table)\s+\d+[-–]\d+[a-z]?$/i.test(lead.textContent.trim()))return false;
-    if(!hidePrintedCaption(lead,id,sourceLinks))return false;
-    if(rest.textContent.trim()||rest.querySelector('button,a[href],input,select'))return false;
-    body.classList.add('caption-in-image');
-  }else if(!hidePrintedCaption(body,id,sourceLinks))return false;
-  if(element!==body&&element.children.length===1)element.classList.add('caption-in-image');
-  return element===body||element.children.length===1;
-}
 for(const figure of reader.copy.querySelectorAll('figure:has(img)')){
   if(!HazzardChapterContent.isProseNode(figure))continue;
   const caption=figure.querySelector('figcaption'),img=figure.querySelector('img');
@@ -535,49 +515,7 @@ for(const figure of reader.copy.querySelectorAll('figure:has(img)')){
     presentFigure(figure,caption,flowingLegend(caption,next,text),'Figure '+number);
     continue;
   }
-  if(printed){
-    const id=figureId({textContent:img.alt})||figureId(caption),sourceLinks=new Map();
-    if(!id)continue;
-    if(caption){
-      const inner=caption.querySelector(':scope>p,:scope>blockquote>p');
-      if(inner){
-        if(trimMediaNeighbor(inner,id,sourceLinks)&&!caption.querySelector('button,input'))caption.classList.add('caption-in-image');
-      }else hidePrintedCaption(caption,id,sourceLinks,true);
-    }
-    // A first-page/continued pair can have separate adjacent headings. Respect
-    // each image boundary and preserve narrative that merely mentions the table.
-    for(const side of ['nextElementSibling','previousElementSibling']){
-      let skippedComment=false;
-      for(let line=figure[side];line;line=line[side]){
-        if(trimMediaNeighbor(line,id,sourceLinks))continue;
-        // A short note about this plate may precede its separately printed title.
-        if(side==='nextElementSibling'&&!skippedComment&&!line.matches('figure,table,h1,h2,h3,h4')&&
-           (line.matches('.reader-guidance')||/^\s*\[sic\b/i.test(line.textContent)||figureId(line)===id)){
-          skippedComment=true;continue;
-        }
-        break;
-      }
-    }
-    // Use the authored full title as the flowing caption of a printed plate.
-    const title=[caption,text].find(node=>node?.matches('.caption-in-image')&&
-      figureId(node)===id&&/^(?:figure|table)\s+\d+[-\u2013]\d+[a-z]?\s*[:\u2014\u2013-]\s*\S/i.test(node.textContent.trim()));
-    if(title){
-      title.classList.replace('caption-in-image','book-media-caption');
-      for(const child of title.querySelectorAll('.caption-in-image'))child.classList.remove('caption-in-image');
-    }
-    if(sourceLinks.size){
-      const sources=document.createElement('details'),summary=document.createElement('summary');
-      sources.className='clinical-sources';sources.dataset.readerMetadata='figure-sources';
-      summary.textContent='Sources';sources.append(summary);
-      for(const [href,label] of sourceLinks){
-        const link=document.createElement('a');link.href=href;link.textContent=label;
-        sources.append(link);
-      }
-      figure.append(sources);
-    }
-    continue;
-  }
-  if(caption)flowingLegend(caption,next,text);
+  if(caption&&!printed)flowingLegend(caption,next,text);
 }
 // A page break between a figure and a heading belongs to the following section.
 for(const line of reader.copy.querySelectorAll('p:has(>a.pg:only-child)')){
@@ -588,7 +526,7 @@ for(const line of reader.copy.querySelectorAll('p:has(>a.pg:only-child)')){
 HazzardStudyPage.indexBookObjects(reader.copy,reader.cid);
 for(const fig of reader.copy.querySelectorAll('figure[id^="book-table-"]')){
   let foot=fig.nextElementSibling;
-  while(foot?.matches('[hidden],.exam-count,.caption-in-image'))foot=foot.nextElementSibling;
+  while(foot?.matches('[hidden],.exam-count'))foot=foot.nextElementSibling;
   if(foot?.matches('p')&&/^(?:[*†‡]+|Note:|Footnote:|Source:)/i.test(foot.textContent.trim())){
     foot.classList.add('book-table-footnote');fig.append(foot);
   }

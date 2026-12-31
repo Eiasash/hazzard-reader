@@ -215,7 +215,11 @@ window.HazzardReading = (() => {
     }
   }
   const sourceLine=/^(?:Sources?|References?|מקור(?:ות)?)\s*:/iu;
-  const tested=/^(?:Tested|Asked|נשאל(?:ו)?)\s*:/i;
+  const tested=/^(?:Tested|Asked|נשאל(?:ו)?|שאלות בחינה(?: מקושרות)?)\s*:/i;
+  // The question button stands at the end of the subsection that answers it (Eias, 31.12.2026), never under an opening or
+  // closing section, which answers none. What belongs to no subsection waits in the chapter's Questions.
+  const subsection='h1,h2,h3,h4,p.reading-subtitle:not(.reading-table-subject)';
+  const teachesNothing=/^(?:Learning Objectives|Key Clinical Points|Introduction|Conclusions?|Summary|Acknowledge?ments?|Further Reading|Selected Websites)$/i;
   function askedYears(text){
     const years=new Set();
     for(const [,a,b=a] of text.matchAll(/(20\d{2})(?:\s*[-–—]\s*(20\d{2}))?/g)){
@@ -260,10 +264,7 @@ window.HazzardReading = (() => {
           const permitted=scope&&new Set([...scope.values()].map(e=>e.sitting.slice(0,4)));
           const display=[...years].filter(y=>!permitted||permitted.has(y));
           if(!display.length)continue;
-          const date=meta('small','reading-row-year',legal?'נשאל: ':'Asked in ');
-          date.dir=legal?'rtl':'ltr';date.lang=legal?'he':'en';
-          const digits=meta('bdi','',yearLabel(display));digits.dir='ltr';
-          date.append(digits);value.append(date);
+          value.append(yearMark(display,legal));
         }
       }
     }
@@ -316,7 +317,8 @@ window.HazzardReading = (() => {
       }
       for(const badge of [node,...node.querySelectorAll('.exam-evidence')]){
         const ids=HazzardEvidence.badgeEntries(badge);
-        if(!ids?.length||lesson&&!article)continue;
+        // The Book has already given its questions to their subsections (prepareBook).
+        if(!ids?.length||lesson&&!article||container.closest('[data-reading-book]'))continue;
         for(const [id] of ids)exams.set(id,'');
         badge.classList.add('reading-tested-former');
       }
@@ -325,6 +327,7 @@ window.HazzardReading = (() => {
       if(node.matches('.reading-source-former,.reading-tested-former'))continue;
       if(node.matches('.law-sources,.clinical-sources')){folds.push(node);continue;}
       for(const fold of node.querySelectorAll('.clinical-sources'))folds.push(fold);
+      for(const drawing of [node,...node.querySelectorAll('[data-printed-page]')])if(drawing.dataset.printedPage)addSource(sources,drawing.dataset.printedPage);
       tableSources(node,sources,exams);
       collectSources(node,sources);
       for(const code of node.querySelectorAll('code:is(.language-flow,.language-chart)')){
@@ -363,7 +366,7 @@ window.HazzardReading = (() => {
     for(const node of [...container.children]){
       if(!node.matches('pre:has(>code:is(.language-flow,.language-chart))')&&!HazzardChapterContent.isProseNode(node))continue;
       if(node.matches('.law-lessons')){flush();continue;}
-      if(node.matches('h1,h2,h3,h4')&&(!nodes.length||node.matches('h1,h2')||container.matches('.hams-notes'))){flush();nodes.push(node);continue;}
+      if(node.matches(subsection)){flush();nodes.push(node);continue;}
       if(node.matches('summary,[hidden],nav,.reading-section-footer,.reading-past-list'))continue;
       if(node.matches('details')&&!node.matches('.clinical-sources,.law-sources')){
         if(node.matches('.study-self-check'))sourceSections(node);
@@ -381,7 +384,7 @@ window.HazzardReading = (() => {
     const d=disclosure('',cls);
     delete d.firstElementChild.dataset.readerMetadata;
     heading.before(d);d.firstElementChild.append(heading);
-    while(d.nextSibling&&!d.nextSibling.matches?.('h2,details.study-numbers,details.study-test,details.study-group,details.study-cram,details.reading-extra,.study-flashcards,.chapter-nav,.chapter-exam-membership'))
+    while(d.nextSibling&&!d.nextSibling.matches?.('h2,details.study-numbers,details.study-test,details.study-cram,details.reading-extra,.study-flashcards,.chapter-nav,.chapter-exam-membership'))
       d.append(d.nextSibling);
     return d;
   }
@@ -528,9 +531,6 @@ window.HazzardReading = (() => {
     const originals=[...copy.children];
     const late=[];
     for(const el of originals){
-      if(!he&&el.parentElement===copy&&el.matches('details.study-group[data-study-group="israel"]')){
-        el.dataset.readingExtra='israel';late.push(el);continue;
-      }
       if(el.parentElement!==copy||!el.matches('h2'))continue;
       const text=clean(el.textContent);
       if(/^(past[- ](?:exam|paper) questions?|exam questions|מה (?:נשאל|שאלו))/i.test(text)){
@@ -553,7 +553,7 @@ window.HazzardReading = (() => {
       }
     }
     const numbers=copy.querySelector(':scope > #study-key-numbers');
-    const test=copy.querySelector(':scope > details.study-test,:scope > details[data-study-group="recall"]');
+    const test=copy.querySelector(':scope > details.study-test');
     if(test)test.dataset.readingExtra='test';
     let hooks=copy.querySelector(':scope > #chapter-cram');
     if(numbers&&!he)hooks=placeHooks(numbers,hooks);
@@ -594,11 +594,10 @@ window.HazzardReading = (() => {
       }
     }
     for(const group of copy.querySelectorAll('.chapter-exam-membership'))group.classList.add('reading-past-list');
-    for(const group of copy.querySelectorAll('details.study-group[data-study-group="exams"]'))group.classList.add('reading-past-list');
     const syllabus=window.HazzardElectiveChapters?.has(ch.slice(0,-1))&&
       [...copy.querySelectorAll(':scope > :is(.note,blockquote)')].find(note=>/\bP005-2026\b/.test(note.textContent));
     sourceSections(copy);
-    for(const part of copy.querySelectorAll('details.study-group,details.study-numbers,details.study-current-practice,details.reading-extra,.law-lesson'))sourceSections(part);
+    for(const part of copy.querySelectorAll('details.study-numbers,details.study-current-practice,details.reading-extra,.law-lesson'))sourceSections(part);
     const revision=[numbers,hooks,...quickExtras].filter(Boolean);
     for(const el of copy.children){
        if(el!==title&&el!==syllabus&&!revision.includes(el))el.dataset.readingFullOnly='1';
@@ -624,7 +623,7 @@ window.HazzardReading = (() => {
   }
   function finish(copy,{next,nextId,readButton}){
     const nav=document.createElement('nav');nav.className='chapter-nav endcap reading-finished';nav.setAttribute('aria-label','Chapter actions');
-    const box=copy.querySelector(':scope > .study-test,:scope > details[data-study-group=recall]');
+    const box=copy.querySelector(':scope > .study-test');
     if(box){
       const selfChecks=box.querySelector('details.study-self-check,[data-marked]');
       if(!selfChecks)box.classList.add('reading-past-list');
@@ -635,9 +634,7 @@ window.HazzardReading = (() => {
       const link=makeLink('Next chapter','?chapter='+encodeURIComponent(nextId),'reading-end-link');
       link.insertAdjacentHTML('beforeend',HazzardIcon('forward'));
       link.title=next.title;
-      // The required-articles index builds its links only on first expansion.
-      const indexed=copy.querySelector('.law-source-index')?.dataset.chapters?.split(' ').includes(nextId);
-      if(!indexed&&![...copy.querySelectorAll('a[href]')].some(a=>a.href===link.href&&!a.closest('details:not([open])')))nav.append(link);
+      nav.append(link);
     }
     copy.after(nav);
   }
@@ -747,8 +744,12 @@ window.HazzardReading = (() => {
       }
       entries=new Map();
     }
+    let teaches=false;
     for(const block of [...copy.children]){
-      if(block.matches('h1,h2'))finishExams();
+      if(block.matches(subsection)){
+        finishExams();
+        if(block.matches('h1,h2'))teaches=block.matches('h2')&&!teachesNothing.test(clean(block.textContent));
+      }
       for(const marker of [block,...block.querySelectorAll('.exam-evidence,.section-practice')]){
         if(marker.matches('.exam-evidence')){
           for(const [id] of HazzardEvidence.badgeEntries(marker)||[])entries.set(id,'');
@@ -759,6 +760,7 @@ window.HazzardReading = (() => {
           marker.classList.add('reading-tested-former');
         }
       }
+      if(!teaches)entries=new Map();
       if(!block.matches('[hidden],[data-reader-metadata],.reading-tested-former,.chapter-nav'))last=block;
     }
     finishExams();
@@ -775,8 +777,7 @@ window.HazzardReading = (() => {
   function arrangeSources(fold){
     const {textDir,formatSourceItem}=HazzardChapterContent;
     const direction=node=>textDir(clean(node.textContent));
-    fold.dir=direction(fold);
-    fold.firstElementChild.dir=fold.dir;
+    fold.dir=fold.firstElementChild.dir=direction(fold.firstElementChild);
     for(const row of fold.querySelectorAll(':scope > div:not([popover])'))row.dir=direction(row);
     for(const item of fold.querySelectorAll('.source-item'))formatSourceItem(item);
   }
@@ -892,6 +893,11 @@ window.HazzardReading = (() => {
     }
     for(const cite of copy.querySelectorAll('.study-source-cite,cite.study-locator,.pg-cite,.cite-line,.study-source-link')){
       if(!cite.closest('thead th,[hidden],.reading-source-former,.reading-sources,.law-sources,.clinical-sources,.read-references'))collectSources(cite,pages);
+    }
+    // The source behind a table's name stands after the table, with its notes.
+    for(const cite of copy.querySelectorAll('.reading-table-subject .reading-source-former')){
+      const table=cite.closest('.reading-table-frame').querySelector('table'),text=!cite.parentElement.closest('.reading-source-former')&&clean(cite.textContent).replace(/^\(|\)$/g,'');
+      if(table&&/^\p{Lu}.*\b(?:19|20)\d\d\b/u.test(text)&&!/^(?:Ham|Hazzard|Harrison)/.test(text))HazzardTables.noteCell(table).append(meta('div','table-source',text));
     }
     for(const page of copy.querySelectorAll('a.pg[data-page][id]')){
       const href='?chapter='+ch+'#'+page.id;
@@ -1033,45 +1039,82 @@ window.HazzardReading = (() => {
     const old=document.createElement('span');old.hidden=true;old.append(...head.childNodes);
     head.append(old,meta('span','end-label',label));
   }
+  // What a note of the app gives him (Eias, 31.12.2026). One that changes what he learns opens from the word "note" after
+  // its sentence, or under its table. A mere misprint stands only in the list at the end of the chapter, and a line on
+  // how the page was made is not shown.
+  const misprint=/spell|\bis printed here for\b|word omitted|standard (?:abbreviation|symbol)|already listed|ditto|^omit\b|should read|^Printed\b|generic name|^Wording as printed/i;
+  const noteText=note=>clean(note.querySelector('[data-reader-metadata=print-note]')?.textContent||note.textContent).replace(/^\[?(?:sic|Note)\b\]?\s*[-—–:]*\s*/i,'').replace(/\]$/,'');
+  function noteKind(text){
+    if(/^Notes on this chapter/.test(text))return 'made';
+    const words=text.split(/\s+/).length;
+    return !text||words<=30&&misprint.test(text)||words<7&&!/\b(?:not|per|gives?|allows|rather|own|cf|says|range)\b/.test(text)?'misprint':'teach';
+  }
+  function noteWord(){
+    const word=meta('button','print-note','note');word.type='button';word._notes=[];
+    word.setAttribute('aria-label','Note');word.onclick=()=>HazzardStudyPage.showReadingNote(word,word._notes);
+    return word;
+  }
+  // The words that show, without the app's own and what is folded away. A page is composed before it is shown.
+  function shownText(node){
+    const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);let text='';
+    for(let n;n=walker.nextNode();)if(!n.parentElement.closest('[hidden],[data-reader-metadata],.reading-source-former,.sic-printed-original'))text+=n.data;
+    return text.trim();
+  }
+  function giveNotes(word,notes){
+    for(const note of notes){note.hidden=true;note._noteButton=word;if(!word._notes.includes(note))word._notes.push(note);}
+    return word;
+  }
+  function frameNotes(frame,notes){
+    const footer=HazzardTables.footer(frame);
+    giveNotes(footer.querySelector('.print-note')||footer.appendChild(noteWord()),notes);
+  }
+  // Behind the full stop of the sentence that holds the place, never inside it.
+  function sentenceNote(place,note){
+    const block=place.closest('p,li,dd,figcaption,h2,h3,h4,h5,h6')||place.parentElement;
+    const walker=HazzardChapterContent.proseWalker(block),parts=[];let text='',at=null;
+    for(let node;node=walker.nextNode();){
+      if(at===null&&place.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING)at=text.length;
+      if(node.parentElement.closest('[hidden],[data-reader-metadata],.sic-note,.sic-printed-original,.reading-source-former'))continue;
+      parts.push([node,text.length]);text+=node.data;
+    }
+    at??=text.length;
+    const sentence=/[.!?]["”’)\]]*\s*$/.test(text.slice(0,at))?null:HazzardHighlighter.sentences(text).find(s=>s.start<=at&&s.end>at);
+    const end=text.slice(0,sentence?.end??at).trimEnd().length,part=parts.findLast(([,start])=>start<end);
+    const word=giveNotes(noteWord(),[note]);
+    if(!part){block.append(word);return;}
+    const [node,start]=part;if(end-start<node.length)node.splitText(end-start);
+    let edge=node;while(edge.parentNode!==block&&!edge.nextSibling)edge=edge.parentNode;
+    let next=edge.nextSibling;while(next&&!next.textContent.trim())next=next.nextSibling;
+    if(next?.matches?.('.print-note')){giveNotes(next,[note]);return;}
+    edge.after(word);
+  }
   function noteAt(note,target,force=false){
+    const copy=note.closest('[data-chapter-id]'),text=noteText(note),kind=noteKind(text);
+    if(!force&&(note.matches('[data-marked]')||note.querySelector('[data-marked]')))return;
+    if(kind!=='teach'){
+      note.hidden=true;
+      if(kind==='misprint'&&copy)(copy._misprints||=[]).push({note,text});
+      return;
+    }
     if(target!==note&&target?.matches('p,li')&&!clean(HazzardChapterContent.sourceText(target))){
       let previous=target.previousElementSibling;
       while(previous&&(!clean(HazzardChapterContent.sourceText(previous))||previous.matches('[hidden],[data-reader-metadata]')))previous=previous.previousElementSibling;
       if(previous)target=previous;
     }
-    const tableTitle=target?.matches('.reading-table-frame')?
-      target.querySelector(':scope > .reading-table-title .reading-table-subject'):null;
-    if(tableTitle)target=tableTitle;
-    if(target?.matches('ul,ol')){
+    if(!target)return;
+    const frame=target.closest('.reading-table-frame');
+    if(frame){frameNotes(frame,[note]);return;}
+    if(target.matches('h2,h3,h4,h5,h6')&&target.nextElementSibling?.matches('p'))target=target.nextElementSibling;
+    if(target.matches('ul,ol')){
       target=target.lastElementChild;
       while(target?.lastElementChild?.matches('p,ul,ol')){
         target=target.lastElementChild;
         if(target.matches('ul,ol'))target=target.lastElementChild;
       }
     }
-    if(!target||!force&&(note.matches('[data-marked]')||note.querySelector('[data-marked]')))return;
-    const mark=meta('button','print-note','●');mark.type='button';
-    mark.setAttribute('aria-label','Note about the print');
-    mark.onclick=()=>HazzardStudyPage.showReadingNote(mark,[note]);
-    note.hidden=true;note._noteButton=mark;
-    if(target===note){
-      if(/\s$/u.test(note.previousSibling?.textContent||''))mark.classList.add('print-note-inline');
-      note.before(mark);
-    }else if(tableTitle){
-      // Keep the dot beside the last visible title word, including when the
-      // title wraps. Move the registered text node rather than copying it.
-      const walker=document.createTreeWalker(tableTitle,NodeFilter.SHOW_TEXT);
-      let tail;
-      while(walker.nextNode()){
-        const node=walker.currentNode;
-        if(/\S/u.test(node.data)&&!node.parentElement.closest('[hidden],.sr-only'))tail=node;
-      }
-      if(tail){
-        const word=tail.splitText(tail.data.search(/\S+\s*$/u));
-        const ending=document.createElement('span');ending.className='print-note-tail';
-        word.before(ending);ending.append(word,mark);
-      }else tableTitle.append(mark);
-    }else target.append(mark);
+    if(target===note||!target.matches('p,li,dd,h2,h3,h4,h5,h6,.note')){sentenceNote(target,note);return;}
+    const word=target.lastElementChild?.matches('.print-note')?target.lastElementChild:target.appendChild(noteWord());
+    giveNotes(word,[note]);
   }
   const doseText=txt=>String(txt||'').normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.join(' ')||'';
   function doseRecord(copy,block,body){
@@ -1080,9 +1123,10 @@ window.HazzardReading = (() => {
     return records.find(record=>record.prefix&&text.includes(record.prefix))||
       records.find(record=>record.prefix&&doseText(block.textContent).includes(record.prefix));
   }
+  const misread=(printed,shown)=>'Printed “'+printed+'”. Read “'+shown+'”.';
   function applyDoseCorrections(copy){
     const records=copy._readingMaterial?.doseNotes?.[copy.dataset.chapterId]||[];
-    copy._doseControls=new Map();copy._doseTargets=new Map();
+    copy._doseTargets=new Map();
     for(const record of records)for(const rule of record.corrections){
       const candidates=[...copy.querySelectorAll('p,li,td,th')].filter(el=>
         !el.querySelector('p,li,td,th')&&!el.closest('[hidden],[data-reader-metadata],.note,.sic-note')&&
@@ -1102,12 +1146,8 @@ window.HazzardReading = (() => {
         const replacement=document.createElement('span');replacement.className='sic-replacement';
         replacement.dataset.printed=rule.printed;replacement.dataset.shown=rule.shown;replacement.dataset.doseLine=record.line;
         const original=document.createElement('span');original.className='sic-printed-original';original.append(range.extractContents());replacement.append(original);range.insertNode(replacement);
-        const mark=meta('button','print-note','●');mark.type='button';mark.setAttribute('aria-label','Correction');
-        const printed=document.createElement('span');printed.textContent='Printed: “'+rule.printed+'”.';
-        const notes=[printed];mark.onclick=()=>HazzardStudyPage.showReadingNote(mark,notes);replacement.after(mark);
-        if(!copy._doseControls.has(record.line))copy._doseControls.set(record.line,[]);
+        (copy._misprints||=[]).push({text:misread(rule.printed,rule.shown)});
         if(!copy._doseTargets.has(record.line))copy._doseTargets.set(record.line,block);
-        copy._doseControls.get(record.line).push(notes);
         break;
       }
     }
@@ -1196,7 +1236,7 @@ window.HazzardReading = (() => {
         const noteRange=rangeFor(hit.index,hit.index+hit[0].length);
         if(!noteRange)continue;
         const body=(hit[1]||'').trim(),note=document.createElement('span');note.className='sic-note book-sic';
-        const dose=doseRecord(copy,block,body),corrected=dose&&copy._doseControls?.has(dose.line);
+        const dose=doseRecord(copy,block,body),corrected=dose&&copy._doseTargets.has(dose.line);
         const clinicalNote=!dose&&body.length>20&&/\b(?:dose|dosage|cut[- ]?off|threshold|contraindicat|mg|mL\/min|µg|micrograms)\b/i.test(body);
         const explanation=document.createElement('span');explanation.dataset.readerMetadata='print-note';
         let printed='',shown='',wordRange=null;
@@ -1248,7 +1288,7 @@ window.HazzardReading = (() => {
           replacement.dataset.printed=printed;replacement.dataset.shown=shown;
           const content=document.createElement('span');content.className='sic-printed-original';
           content.append(wordRange.extractContents());replacement.append(content);wordRange.insertNode(replacement);
-          explanation.textContent='Printed: “'+printed+'”.';
+          explanation.textContent=misread(printed,shown);
         }else explanation.textContent=body||'Wording as printed.';
         if(dose||clinicalNote){
           if(dose)note.dataset.doseLine=dose.line;
@@ -1256,11 +1296,11 @@ window.HazzardReading = (() => {
           if(detailed){
             const panel=block.closest('.note')||block;
             if(!body){
-              explanation.textContent='Correction. ';
+              explanation.textContent='';
               panel.classList.add('dose-note-open');if(dose)panel.dataset.doseLine=dose.line;
             }else{
               note.classList.add('dose-note-open');note.classList.remove('book-sic');
-              revealDoseNote(original);explanation.remove();
+              revealDoseNote(original);explanation.remove();HazzardChapterContent.capitalizeBoxStart(note);
               const named=body.match(/\bTable\s+(\d+[-–.]\d+[a-z]?)/i)?.[1]?.replace(/[–.]/g,'-');
               const frame=block.closest('.reading-table-frame')||(named&&copy.querySelector('[data-printed-object="table '+CSS.escape(named)+'"]'));
               const owner=dose&&copy._doseTargets?.get(dose.line);
@@ -1274,7 +1314,6 @@ window.HazzardReading = (() => {
             }
             continue;
           }
-          for(const notes of copy._doseControls.get(dose?.line)||[])notes.push(explanation);
           note.hidden=true;continue;
         }
         if(!body&&!text.slice(0,hit.index).trim()&&block.closest('.note')){
@@ -1296,7 +1335,7 @@ window.HazzardReading = (() => {
             copy.dataset.chapterId==='34'&&/National Institute on Deafness/i.test(body)?['Deadness','Deafness']:null;
           const replacement=correction&&replacePrintWord(target,...correction);
           if(replacement){
-            noteAt(note,replacement,true);const mark=replacement.querySelector('.print-note');if(mark)replacement.after(mark);
+            noteAt(note,replacement,true);
             if(!container.querySelector('[data-marked]'))container.hidden=true;
             continue;
           }
@@ -1314,7 +1353,7 @@ window.HazzardReading = (() => {
       const box=line.closest('.note')||line;box.classList.add('study-current-practice');
       box.prepend(meta('strong','hook-heading','Correction'));
     }
-    for(const box of copy.querySelectorAll('.note:not([hidden],.caption-in-image,.reader-guidance,.study-current-practice,.mistake-trap)')){
+    for(const box of copy.querySelectorAll('.note:not([hidden],.reader-guidance,.study-current-practice,.mistake-trap)')){
       if(box.closest('table,figure,.read-editorial-notes,.edition-note,.book-section-notes,[data-reader-metadata]')||box.matches('.dose-note-open,:has(.dose-note-open)'))continue;
       const text=clean(box.textContent);
       if(/^Route correction\b/i.test(text)){
@@ -1325,6 +1364,21 @@ window.HazzardReading = (() => {
       while(target?.matches('[hidden],[data-reader-metadata],.reading-section-footer,.note'))target=target.previousElementSibling;
       noteAt(box,target||box);
     }
+  }
+  // A paragraph cut by a printed page is joined after the notes have found their place: the word goes on to the end of its sentence.
+  function settleNotes(copy){
+    for(const word of copy.querySelectorAll('p > .print-note,li > .print-note,p :not(p,li) > .print-note')){
+      const block=word.closest('p,li'),range=document.createRange();range.selectNodeContents(block);range.setEndBefore(word);
+      const before=range.cloneContents();for(const node of before.querySelectorAll('[hidden],[data-reader-metadata],.reading-source-former'))node.remove();
+      if(/[.!?:;]["”’)\]]*\s*$/.test(before.textContent))continue;
+      const [first,...others]=word._notes,place=document.createElement('span');word.replaceWith(place);
+      sentenceNote(place,first);place.remove();if(others.length)giveNotes(first._noteButton,others);
+    }
+  }
+  function moveNote(word,target){
+    const notes=word._notes;word.remove();
+    const frame=target.closest('.reading-table-frame');
+    if(frame)frameNotes(frame,notes);else giveNotes([...target.children].findLast(node=>node.matches('.print-note'))||target.appendChild(noteWord()),notes);
   }
   function bookNotes(copy){
     const intro=copy.querySelector('.read-editorial-notes');
@@ -1343,16 +1397,20 @@ window.HazzardReading = (() => {
       while(target?.matches('.book-section-notes,.edition-note,[hidden]'))target=target.previousElementSibling;
       noteAt(note,target);
     }
-    const text=copy._readingMaterial?.quirks;
-    const inline=[...copy.querySelectorAll('.sic-note')].map(note=>clean(note.querySelector('[data-reader-metadata=print-note]')?.textContent||note.textContent)).filter(Boolean);
-    if(text||inline.length){
+    const text=copy._readingMaterial?.quirks,bare=words=>words.toLowerCase().replace(/[^\p{L}\p{N}%<>≥≤]+/gu,' ').trim();
+    const body=document.createElement('div');if(text)body.innerHTML=marked.parse(text);
+    const listed=bare(body.textContent),more=new Set((copy._misprints||[]).map(({text})=>text).filter(line=>{
+      const words=[...line.matchAll(/“([^”]+)”|"([^"]+)"/g)].map(m=>bare(m[1]||m[2])).filter(Boolean);
+      return line&&!/^Wording as printed/.test(line)&&!(words.length?words:[bare(line)]).some(word=>listed.includes(word));
+    }));
+    if(text||more.size){
       const fold=disclosure('Misprints in this chapter','chapter-misprints');
-      const body=document.createElement('div');
-      if(text)body.innerHTML=marked.parse(text);
-      else{
-        const list=document.createElement('ul');for(const wording of new Set(inline)){const li=document.createElement('li');li.textContent=wording;list.append(li);}body.append(list);
+      if(more.size){
+        const list=body.lastElementChild?.matches('ul')?body.lastElementChild:body.appendChild(document.createElement('ul'));
+        for(const wording of more){const li=document.createElement('li');li.textContent=wording;list.append(li);}
       }
       fold.append(body);copy.append(fold);
+      for(const {note} of copy._misprints||[])if(note)note._pairedControl=fold;
     }
     const normalize=node=>clean(HazzardChapterContent.sourceText(node)).replace(/[^\p{L}\d]+/gu,'').toLowerCase();
     for(const box of copy.querySelectorAll(':scope > .reading-table-frame:has(table)')){
@@ -1368,15 +1426,16 @@ window.HazzardReading = (() => {
     for(const p of copy.querySelectorAll('p')){
       if(!/^\s*\(Continued\)\s*$/i.test(clean(HazzardChapterContent.sourceText(p)))||p.querySelector('[data-marked]'))continue;
       const previous=p.previousElementSibling;
-      if(previous)for(const dot of p.querySelectorAll('.print-note'))previous.append(dot);
+      if(previous)for(const word of p.querySelectorAll('.print-note'))moveNote(word,previous);
       p.hidden=true;
     }
-    for(const dot of copy.querySelectorAll('.print-note')){
-      const parent=dot.closest('p,li');
-      if(!parent?.isConnected||!parent.innerText||parent.innerText.replace(/[●\s]/g,''))continue;
+    // The word never stands alone on a line of its own.
+    for(const word of copy.querySelectorAll('.print-note')){
+      const parent=word.closest('p,li');
+      if(!parent||shownText(parent)||parent.querySelector('.sic-replacement'))continue;
       let previous=parent.previousElementSibling;
-      while(previous&&(!previous.innerText?.replace(/[●\s]/g,'')||previous.matches('[hidden]')))previous=previous.previousElementSibling;
-      if(previous)(previous.querySelector(':scope > .reading-table-title .reading-table-subject')||previous).append(dot);
+      while(previous&&(!shownText(previous)||previous.matches('[hidden]')))previous=previous.previousElementSibling;
+      if(previous){moveNote(word,previous);if(!parent.querySelector('[data-marked]'))parent.hidden=true;}
     }
     const words=HazzardChapterContent.proseWalker(copy);
     const tagged=[],excluded='[data-marked],[data-reader-metadata],tfoot,.printed-notes,.book-table-footnote';
@@ -1415,6 +1474,45 @@ window.HazzardReading = (() => {
       if(intro?.matches('p:not([hidden],.reading-source-former,.reading-tested-former)'))media.before(intro);
     }
   }
+  // An Exam paragraph with the Now paragraph behind it stands in the yellow box, like the pairs that a page writes in one
+  // note. A line that ends with a colon takes the list it opens into its box. The nodes move whole, with their marks.
+  function examBoxes(copy){
+    const text=node=>clean(HazzardChapterContent.sourceText(node));
+    const beyond=node=>{do node=node.nextElementSibling;while(node?.matches('[hidden],.reading-source-former,.reading-tested-former,[data-reader-metadata]'));return node;};
+    const listOf=node=>{const list=/:$/.test(text(node))&&beyond(node);return list&&list.matches('ul,ol')?[list]:[];};
+    for(const exam of copy.querySelectorAll('p')){
+      if(!exam.isConnected&&!copy.contains(exam)||!/^(?:Exam|בבחינה):/.test(text(exam))||
+        exam.closest('li,table,details:not(.study-current-practice),.note,.study-current-practice,.mistake-trap,.memory-hook,[hidden],[data-reader-metadata]'))continue;
+      const parts=[exam,...listOf(exam)],now=beyond(parts.at(-1)),pair=now?.matches('p')&&/^(?:Now|היום|כיום):/.test(text(now));
+      if(pair)parts.push(now,...listOf(now));
+      if(parts.length<2)continue;
+      const box=document.createElement('div'),he=rtl(exam);
+      box.className=pair?'study-current-practice':'exam-line';box.dir=he?'rtl':'ltr';
+      for(const key of ['readingFullOnly','readingQuickOnly'])if(exam.dataset[key]!==undefined)box.dataset[key]=exam.dataset[key];
+      exam.classList.remove('exam-line');exam.before(box);
+      if(pair){
+        const head=meta('div','hook-heading',he?'נוהג עדכני':'Current practice');head.dir=box.dir;
+        head.insertAdjacentHTML('afterbegin',HazzardIcon('warning'));box.append(head);
+      }else exam.querySelector('strong,b')?.classList.add('exam-word');
+      box.append(...parts);
+    }
+  }
+  // "Asked in 2024. Again in 2026." at the end of a hook's line is its year mark. The words stay in the text for saved marks.
+  function hookYears(root){
+    for(const line of root.querySelectorAll('li,.memory-aid-note,.memory-hook > summary strong')){
+      if(line.querySelector('li,.reading-row-year'))continue;
+      const hit=/(?:\s*(?:(?:Asked|Again) in \d{4}|נשאל בשנת \d{4})\.)+\s*$/u.exec(line.textContent);
+      if(!hit)continue;
+      const range=sliceContents(line,hit.index,hit.index+hit[0].length);
+      if(!range||!HazzardChapterContent.isProseRange(range))continue;
+      const words=document.createElement('span');words.hidden=true;words.append(range.extractContents());range.insertNode(words);
+      line.append(yearMark(hit[0].match(/\d{4}/g),/נשאל/u.test(hit[0])));
+    }
+  }
+  function yearMark(years,he){
+    const mark=meta('small','reading-row-year',he?'נשאל: ':'Asked in ');mark.dir=he?'rtl':'ltr';mark.lang=he?'he':'en';
+    const digits=meta('bdi','',yearLabel([...years]));digits.dir='ltr';mark.append(digits);return mark;
+  }
   function readingBoxes(root){
     for(const fold of root.querySelectorAll('details.study-current-practice')){
       const block=openBlock(fold,'div');
@@ -1432,7 +1530,16 @@ window.HazzardReading = (() => {
           const part=at?node.splitText(at):node;
           if(remaining<part.length)part.splitText(remaining);
           const bold=document.createElement('strong');bold.className='practice-inline-label'+(/ and now/i.test(match[0])?' practice-both':'');
-          if(remaining===match[0].length&&/^now:/i.test(match[0]))part.before(document.createElement('br'));
+          if(remaining===match[0].length&&/^now:/i.test(match[0])){
+            const stop=nodes.slice(0,nodes.indexOf(node)+(at?1:0)).findLast(n=>n.data.trim()),end=stop?.data.match(/[;,](?=\s*$)/);
+            if(end){
+              const sign=end.index?stop.splitText(end.index):stop;if(sign.length>1)sign.splitText(1);
+              const shown=document.createElement('span'),printed=document.createElement('span');
+              shown.className='reader-symbol';shown.dataset.shown='.';printed.className='reader-symbol-original';
+              sign.before(shown);printed.append(sign);shown.append(printed);
+            }
+            part.before(document.createElement('br'));
+          }
           part.before(bold);bold.append(part);remaining-=part.length;
           if(!remaining)break;
           at=0;
@@ -1517,6 +1624,30 @@ window.HazzardReading = (() => {
       }
     }
   }
+  // What goes with a table or figure when it moves: its notes, caption and guide right behind it.
+  function mediaCompany(frame,label){
+    const company=[];
+    for(let node=frame.nextElementSibling;node;node=node.nextElementSibling){
+      const accessory=node.matches('.book-table-footnote,.book-media-caption,.reading-guidance-link,details.content-note.reading-guide')||
+        node._readingNoteOwner===frame||node._noteButton&&frame.contains(node._noteButton);
+      const named=node.matches('.note,.reader-guidance,details.content-note')&&node.textContent.toLowerCase().includes(label);
+      if(!accessory&&!named)break;
+      company.push(node);
+    }
+    return company;
+  }
+  // He looks for Figure 1 first: a neighbour with a smaller number stands before the larger one, as in the print.
+  function orderMedia(copy){
+    for(const kind of ['table','figure'])for(let moved=0;moved<12;moved++){
+      const frames=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-printed-object^="'+kind+'"]')]
+        .map(frame=>[frame,Number(/-(\d+)/.exec(frame.dataset.printedObject)?.[1])]).filter(([frame,n])=>n&&frame.parentElement===copy);
+      const at=frames.findIndex(([,n],i)=>i&&frames[i-1][1]>n&&frames[i-1][1]-n<=2);
+      if(at<0)break;
+      const [frame,n]=frames[at];let first=at-1;while(first>0&&frames[first-1][1]>n&&frames[first-1][1]-n<=2)first--;
+      const company=mediaCompany(frame,frame.dataset.printedObject);
+      frames[first][0].before(frame,...company);
+    }
+  }
   function placeBookMedia(copy,ch){
     if(!/^\d+$/.test(ch))return;
     for(const note of copy.querySelectorAll('.note.reader-guidance,.book-table-footnote,.book-media-caption')){
@@ -1527,10 +1658,7 @@ window.HazzardReading = (() => {
       const frame=copy.querySelector('[data-printed-object="'+CSS.escape(label)+'"]');
       if(!frame||frame.contains(note))continue;
       frame.after(note);note._readingNoteOwner=frame;
-      if(note._noteButton&&!frame.contains(note._noteButton)){
-        const title=frame.querySelector('.reading-table-subject');
-        if(title)title.append(note._noteButton);
-      }
+      if(note._noteButton&&!frame.contains(note._noteButton))moveNote(note._noteButton,frame);
     }
     const placements=copy._readingMaterial?.placements||{};
     const normalize=text=>String(text||'').normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.join(' ')||'';
@@ -1584,19 +1712,71 @@ window.HazzardReading = (() => {
       let after=target;
       for(const {frame,label} of group){
         if(frame===after||frame.contains(after))continue;
-        const siblings=[];
-        const previous=frame.previousElementSibling;
-        for(let node=frame.nextElementSibling;node;node=node.nextElementSibling){
-          const accessory=node.matches('.book-table-footnote,.book-media-caption,.caption-in-image,.reading-guidance-link,details.content-note.reading-guide')||
-            node._readingNoteOwner===frame||node._noteButton&&frame.contains(node._noteButton);
-          const named=node.matches('.note,.reader-guidance,details.content-note')&&node.textContent.toLowerCase().includes(label);
-          if(!accessory&&!named)break;
-          siblings.push(node);
-        }
+        const previous=frame.previousElementSibling,siblings=mediaCompany(frame,label);
         const next=(siblings.at(-1)||frame).nextElementSibling;
         if(previous?.matches('p')&&next?.matches('p'))previous._mediaContinuation=next;
         after.after(frame,...siblings);after=siblings.at(-1)||frame;
       }
+    }
+  }
+  // The notes of a printed table can stand on the next page of the print, in the middle of the text. They belong into the
+  // frame of the table whose letters and abbreviations they explain, once.
+  const noteWords=/^(?:\+\/[–-](?: denotes|,)|Level \[\d\] indicates|(?:Adapted|Reproduced|Modified) (?:with permission )?from\b|Reproduced with permission|Data from (?:[A-Z][\p{L}-]+ [A-Z]{1,3}\b|DHHS)|Note: (?:This|Printed) table)/u;
+  function noteKeys(p){
+    const text=shownText(p).replace(/\s+/g,' '),sup=p.querySelector('sup'),letter=sup&&clean(sup.textContent);
+    if(letter&&/^[a-z*†‡§]$/.test(letter)&&text.startsWith(letter))return {letters:[...p.querySelectorAll('sup')].map(s=>clean(s.textContent)).filter(s=>/^[a-z*†‡§]$/.test(s)),names:[]};
+    const names=text.split(/;\s*/).map(part=>/^([A-Z][\w/α-ω+-]*\+?|[a-z][A-Z]\w*), [a-z]/.exec(part)?.[1]).filter(Boolean);
+    if(names.length>1&&names.length>=text.split(/;\s*/).length/2)return {letters:[],names};
+    return noteWords.test(text)?{letters:[],names:[],words:/^Level \[/.test(text)?'[1]':/^\+/.test(text)?'+':''}:null;
+  }
+  function placeTableNotes(copy){
+    const tables=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-printed-object^="table"] table.visual-grid')];
+    const seen=new Map(tables.map(table=>[table,{text:' '+shownText(table).replace(/[^\w/α-ω+-]+/g,' ')+' ',raw:table.textContent,letters:new Set([...table.querySelectorAll('tbody sup,thead sup')].flatMap(s=>clean(s.textContent).split(/[\s,]+/))),title:table.closest('.reading-table-frame').querySelector('.reading-table-subject')?.textContent||''}]));
+    const paragraphs=[...copy.querySelectorAll(':scope > p:not([hidden])')];
+    for(let i=0;i<paragraphs.length;i++){
+      const group=[],keys=[];
+      while(paragraphs[i]&&(!group.length||group.at(-1).nextElementSibling===paragraphs[i])){
+        const key=noteKeys(paragraphs[i]);if(!key)break;
+        group.push(paragraphs[i]);keys.push(key);i++;
+      }
+      if(!group.length||group.some(p=>p.querySelector('img,svg,details')))continue;
+      i--;
+      const before=tables.filter(t=>t.compareDocumentPosition(group[0])&Node.DOCUMENT_POSITION_FOLLOWING).reverse(),after=tables.filter(t=>!before.includes(t));
+      const letters=[...new Set(keys.flatMap(k=>k.letters))],names=[...new Set(keys.flatMap(k=>k.names))],words=keys.map(k=>k.words).find(Boolean);
+      const near=[...before.slice(0,3).map((t,n)=>[t,n*2]),...after.slice(0,2).map((t,n)=>[t,n*2+1])].sort((a,b)=>a[1]-b[1]).map(([t])=>t);
+      const fits=table=>{const s=seen.get(table);return (!letters.length||letters.every(l=>s.letters.has(l)||s.title.endsWith(l)))&&
+        (!names.length||names.filter(n=>s.text.includes(' '+n+' ')||s.title.includes(n)).length>=names.length/2)&&(!words||s.raw.includes(words));};
+      const owner=letters.length||names.length||words?near.find(fits)||(names.length&&!letters.length?before.slice(0,1).find(t=>names.some(n=>seen.get(t).text.includes(' '+n+' '))):null):before[0];
+      if(!owner)continue;
+      const cell=HazzardTables.noteCell(owner),known=clean(cell.textContent);
+      for(const p of group){if(known.includes(clean(p.textContent))&&!p.querySelector('[data-marked]'))p.hidden=true;else cell.append(p);}
+    }
+    // Each note letter begins its line.
+    for(const sup of copy.querySelectorAll('.printed-notes sup')){
+      const before=sup.previousSibling;
+      if(/^[a-z*†‡§]$/.test(clean(sup.textContent))&&before?.nodeType===Node.TEXT_NODE&&/[.;)]\s*$/.test(before.data)&&/^\s*[A-Z<>≥≤(“]/.test(sup.nextSibling?.textContent||''))sup.before(document.createElement('br'));
+    }
+  }
+  // The words of the app inside the printed text wear one form (Eias, 31.12.2026): the yellow box that says
+  // so. A line that only names the page he is reading says nothing and is not drawn.
+  function appWords(copy){
+    let own=false;
+    for(const node of [...copy.children]){
+      if(node.matches('h1,h2')){own=/not from Hazzard/i.test(node.textContent);continue;}
+      if(own||node.hidden||!node.matches('p,.note')||node.matches('.study-current-practice,.mistake-trap,.dose-note-open,.book-media-caption')||node.querySelector('.dose-note-open,img,table'))continue;
+      const text=shownText(node).replace(/\s+/g,' ');
+      if(/^(?:Hazzard Ch\.?\s*\d+,?\s*(?:pp?\.?\s*\d+[\d–-]*|Tables?\s[\d\s,and-]+)\.?)$/i.test(text)){if(!node.querySelector('[data-marked]'))node.hidden=true;continue;}
+      const line=node.matches('p')?node:node.querySelector(':scope > p'),lead=line&&[...line.querySelectorAll('strong,b')].find(bold=>!bold.closest('[hidden],[data-reader-metadata]'));
+      // A printed run-in title has no full stop of its own ("Cognitive Impairment A Mini-Mental ..."). The app's opening has.
+      const opens=!!lead&&text.startsWith(clean(lead.textContent))&&!/^(?:Table|Figure)\s+\d/i.test(text);
+      const written=!!text&&(node.matches('.note')?opens:!!line.querySelector('.study-source-link')||
+        opens&&/[.:]$/.test(clean(lead.textContent))&&!!line.querySelector('[data-reader-metadata=exam][id^=ch],a[href^="http"]'));
+      if(!written)continue;
+      const box=document.createElement('div'),he=rtl(node),head=meta('div','hook-heading');
+      box.className='study-current-practice';box.dir=head.dir=he?'rtl':'ltr';box.lang=he?'he':'en';
+      head.append(he?'לא מן הספר':'Not in the book');
+      head.insertAdjacentHTML('afterbegin',HazzardIcon('warning'));
+      node.before(box);box.append(head,node);
     }
   }
   function placeOpenCorrections(copy,ch){
@@ -1659,10 +1839,27 @@ window.HazzardReading = (() => {
     if(end)end.before(practice);
     else copy.append(practice);
   }
+  // "(1) ... (6) maladaptive behavior (p. 1068).": the points have a line each and the source is hidden, so its full stop
+  // would stand alone, or open the next line. It is not drawn.
+  function looseStops(copy){
+    for(const block of new Set([...copy.querySelectorAll('.reading-ordinal-point')].map(point=>point.closest('p,li,td')))){
+      if(!block)continue;
+      const walker=HazzardChapterContent.proseWalker(block),nodes=[];
+      while(walker.nextNode())if(walker.currentNode.data.trim()&&!walker.currentNode.parentElement.closest('[hidden],[data-reader-metadata],.reading-source-former'))nodes.push(walker.currentNode);
+      for(let i=1;i<nodes.length;i++){
+        const stop=/^\s*[.,;]\s*/.exec(nodes[i].data);
+        if(!stop||!nodes[i-1].parentElement.closest('.reading-ordinal-point')||nodes[i].parentElement.closest('.reading-ordinal-point')===nodes[i-1].parentElement.closest('.reading-ordinal-point'))continue;
+        if(stop[0].length<nodes[i].length)nodes[i].splitText(stop[0].length);
+        const gap=document.createElement('span');gap.className='reading-cite-gap';gap.hidden=true;nodes[i].before(gap);gap.append(nodes[i]);
+      }
+    }
+  }
   async function compose(copy,ch){
+    looseStops(copy);
     openReadingSections(copy);
     applyDoseCorrections(copy);
     sicNotes(copy);
+    HazzardChapterContent.cleanSourceGaps(copy);
     editorialNotes(copy,copy.hasAttribute('data-reading-book'));
     for(const item of copy.querySelectorAll('li')){
       // "H. pylori" and "C. difficile" begin with a name, not with a printed letter.
@@ -1675,6 +1872,7 @@ window.HazzardReading = (() => {
         hidden.hidden=true;part.before(hidden);hidden.append(part);
       }
     }
+    examBoxes(copy);
     if(!copy.matches('[data-reading-arranged],[data-reading-book]')){
       readingBoxes(copy);
       // The page never waits for the list of questions, and opens without it when that list cannot be loaded.
@@ -1686,13 +1884,7 @@ window.HazzardReading = (() => {
     }
     const book=copy.hasAttribute('data-reading-book');
     const source=copy.querySelector(':scope > .chapter-sources');
-    if(book){bookNotes(copy);placeBookMedia(copy,ch);placeOpenCorrections(copy,ch);}
-    for(const grid of copy.querySelectorAll('.reading-definition-grid')){
-      const block=grid.closest('.reading-table-frame');
-      let head=block.previousElementSibling;
-      while(head&&!head.matches('h2,h3'))head=head.previousElementSibling;
-      if(head?.matches('h3'))head.dataset.sectionHeading='';
-    }
+    if(book){bookNotes(copy);placeBookMedia(copy,ch);orderMedia(copy);placeTableNotes(copy);placeOpenCorrections(copy,ch);appWords(copy);}
     const hams=copy.querySelector(':scope > [data-reading-extra=hams]');
     if(hams){
       labelEnd(hams,'More on this from Ham’s Geriatrics');
@@ -1703,7 +1895,8 @@ window.HazzardReading = (() => {
     if(source){delete source.dataset.readingFullOnly;copy.append(source);}
     const quirks=copy.querySelector(':scope > [data-reading-extra=quirks]');
     if(quirks&&!quirks.querySelector('[data-marked]'))quirks.hidden=true;
-    for(const fold of copy.querySelectorAll('details[data-reading-extra=israel]'))openBlock(fold,'h2');
+    for(const fold of copy.querySelectorAll('details[data-reading-extra=israel]'))
+      openBlock(fold,'h2').firstElementChild.classList.add('part-title');
     for(const old of copy.querySelectorAll('.book-section-notes'))old.remove();
     readingBoxes(copy);
     const years=await sittings();
@@ -1718,10 +1911,12 @@ window.HazzardReading = (() => {
       for(const extra of links.slice(1))extra.remove();
       host.append(link);
     }
-    for(const badge of copy.querySelectorAll('a.reading-row-asked,.reading-row-year'))badge.remove();
+    for(const badge of copy.querySelectorAll('a.reading-row-asked,table .reading-row-year'))badge.remove();
     for(const hook of copy.querySelectorAll('.memory-hook')){
       group([...hook.querySelectorAll('a.reading-asked')],hook.querySelector('.memory-hook-body')||hook,true);
     }
+    // At the end of Revision one button is enough: each hook has the button of its own questions.
+    for(const link of copy.querySelectorAll('.study-numbers a.reading-asked'))if(!link.closest('.memory-hook'))link.remove();
     // A section owns every citation in its paragraphs and tables. Keep
     // the original landmarks in place for old addresses and notebook marks.
     let pending=[],last;
@@ -1737,7 +1932,7 @@ window.HazzardReading = (() => {
     for(const node of [...copy.children]){
       if(node.matches('[data-reading-quick-only]'))continue;
       // A section can open with a table that carries its title.
-      if(node.matches('h2,[data-reading-extra],.chapter-sources,.chapter-misprints')||node.matches('.reading-table-frame')&&node.querySelector('h2'))flush();
+      if(node.matches(subsection+',[data-reading-extra],.chapter-sources,.chapter-misprints')||node.matches('.reading-table-frame')&&node.querySelector(':scope > .reading-table-title > :is(h2,h3,h4)'))flush();
       if(node.matches('[hidden],.reading-source-former,.reading-tested-former,.read-inline-question,.reading-past-list'))continue;
       pending.push(...node.querySelectorAll('a.reading-asked'));
       last=node;
@@ -1752,5 +1947,5 @@ window.HazzardReading = (() => {
     }
   }
 
-  return {compose,readingBoxes,arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,disclosure};
+  return {compose,settleNotes,readingBoxes,hookYears,arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,disclosure};
 })();

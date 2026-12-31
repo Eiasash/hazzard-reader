@@ -14,15 +14,10 @@
 .law-question-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .law-question-links a{min-height:44px;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
 
-.law-lessons .law-lesson { margin-block-end:1.25rem; }
-/* The topics stand on the same ground as the parts of a Summary (css/content-blocks.css); the required list is a small line. */
-body #reader #copy .law-lessons-part { margin:40px calc(var(--app-gutter) * -1) 18px; padding:10px var(--app-gutter); background:color-mix(in srgb,var(--blue) 20%,transparent); color:var(--ink); font:700 var(--part-size)/var(--part-line) var(--reading); }
+/* The required list is a small line under the title. */
 #copy .law-lesson[data-article-item] > h2::after { content:"On the required list (IMA 2026)"; display:block; margin-block-start:4px; color:var(--muted); font:500 13px/18px var(--ui); }
-body #reader #copy .law-lessons-part + .law-lesson > h2 { border-top:0; padding-top:0; }
-.law-lesson > h2 { margin:0 0 .4em; border-top:1px solid var(--rule); padding-top:.6em; }
 .law-sources > summary,.law-source-index > summary { color:var(--accent); min-height:44px; align-content:center; cursor:pointer; font:600 var(--type-control)/1.5 var(--ui); }
 .law-sources p,.law-source-index li { margin:.3em 0; text-align:start; unicode-bidi:plaintext; }
 .law-sources p[dir="rtl"] { direction:rtl; text-align:right; }
 /* Block link (not inline-flex) so the list bullet sits on the first line of a wrapped title. */
 #copy .law-source-index li a[href] { display:block;width:fit-content;max-width:100%;box-sizing:border-box;min-height:44px;padding-block:.45em;padding-block:max(0px,calc((44px - 1lh) / 2)); }
-.law-source-index > .law-source-list { margin-block:0 .4em; }

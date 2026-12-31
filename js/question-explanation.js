@@ -582,7 +582,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const fold=document.createElement('details'),label=document.createElement('summary');
     fold.className='answer-sources';fold.dataset.readerMetadata='answer-sources';fold.dir=he?'rtl':'ltr';
     fold.append(label);
-    const rows=new Map(),works=new Map(),books=new Map();
+    const rows=new Map(),books=new Map();
     const bookOf=key=>key.match(/^(?:hazzard|harrison|ham(?:[’']s)?)\s+\d+e\b/u)?.[0];
     function covers(citation,detail){
       if((' '+citation+' ').includes(' '+detail+' '))return true;
@@ -659,11 +659,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       for(const title of titles){
         const key=citationKey(title),book=bookOf(key);
         if(!key)continue;
-        // A grouped Ministry citation may name multiple numbered circulars.
-        const circulars=/^חוזרי (?:מינהל|מנהל) רפואה/u.test(key)?key.match(/\b\d+\/\d{4}\b/g):null;
-        if(!works.has(row))works.set(row,new Set());
-        if(circulars)for(const id of circulars)works.get(row).add('חוזר מינהל רפואה '+id);
-        else works.get(row).add(book||key);
         if(book&&!books.has(book))books.set(book,row);
         if(!rows.has(key))rows.set(key,row);
       }
@@ -730,8 +725,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const ownLink=[...el.querySelectorAll('a[href]')].some(a=>![...fold.querySelectorAll('a[href]')].some(b=>!el.contains(b)&&b.href===a.href));
       if(longer&&!ownLink)el.hidden=true;
     }
-    // The count is the works named by the lines still shown: a merged or hidden duplicate line adds none.
-    const shownWorks=new Set([...works].filter(([row])=>fold.contains(row)&&!row.closest('[hidden]')).flatMap(([,set])=>[...set]));
     label.textContent=he?'מקורות':'Sources';
     // Even a single wrapped lesson link can cover the page number above it.
     // Keep page numbers inline and give each named destination its own row.
@@ -1051,6 +1044,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       title.innerHTML=HazzardIcon('bulb')+(he?'נקודה מרכזית':'Key point');
       concept.before(point);
       point.append(title,concept,...conceptFragments);
+      // Every paragraph of the opening, up to the first choice.
+      if(body.querySelector('.mcq-option-explanation'))for(let next;(next=point.nextElementSibling)?.matches(BRIEF+',ul,ol');){
+        next.classList.add('answer-brief');next.classList.toggle('with-reasons',concept.classList.contains('with-reasons'));point.append(next);
+      }
     }
     // The option he picked, when wrong, is marked in its explanation block as on the option rows above.
     const owner=section.closest('.mcq-question,.mcq-page');

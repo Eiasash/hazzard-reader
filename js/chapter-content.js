@@ -88,7 +88,7 @@ function smoothPageMarkers(copy){
  const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
  // Clinical measurements, addresses and abbreviations must remain LTR
  // even when an abbreviation link or inline code splits the authored run.
- const clinicalRun=/(?:https?:\/\/[^\s<>()]+|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
+ const clinicalRun=/(?:https?:\/\/[^\s<>()]*[^\s<>().,;:]|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
  function isolateClinicalRuns(root){
    const leaves=[root,...root.querySelectorAll('p,li,td,th,h1,h2,h3,h4,h5,h6')].filter(b=>
      !b.querySelector('p,li,td,th,h1,h2,h3,h4,h5,h6')&&(b.closest?.('[dir=rtl]')||textDir(b.textContent)==='rtl'));
@@ -221,6 +221,9 @@ function readableBoundaries(text){
 function readableCuts(text,lines,limit,book,safe=readableBoundaries(text)){
   const cuts=[];
   const sentences=window.HazzardHighlighter?.sentences;
+  // A new paragraph names its subject: it never opens with a word that points back.
+  const pointsBack=/^["“(\s]*(?:It|Its|This|These|Those|They|Their|Them|Such|However|Therefore|Thus|Then|Also|Similarly|Likewise|In (?:addition|fact|contrast|turn|this|these|such|either)|The (?:majority|former|latter|same)|Both|Each of|Neither|Moreover|Furthermore|Nevertheless|Nonetheless|Additionally|Consequently|For (?:example|instance))\b/u;
+  const words=part=>part.trim().split(/\s+/u).length;
   function split(part,offset){
     const total=lines(part);if(total<=limit)return;
     const ranges=sentences?.(part)||[...new Intl.Segmenter(undefined,{granularity:'sentence'}).segment(part)].map(s=>({text:s.segment,start:s.index}));
@@ -233,7 +236,8 @@ function readableCuts(text,lines,limit,book,safe=readableBoundaries(text)){
     if(book&&!candidates.some(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2)){
       candidates=[...part.matchAll(/;\s+(?=\S)/gu)].map(m=>m.index+m[0].length).filter(at=>safe(offset+at));
     }
-    candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2);
+    candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2&&
+      words(part.slice(0,at))>=12&&words(part.slice(at))>=12&&!pointsBack.test(part.slice(at)));
     if(!candidates.length)return;
     const at=candidates.reduce((best,n)=>Math.abs(lines(part.slice(0,n))-total/2)<Math.abs(lines(part.slice(0,best))-total/2)?n:best);
     cuts.push(offset+at);split(part.slice(0,at),offset);split(part.slice(at),offset+at);
@@ -302,7 +306,11 @@ function layOutReadableBlocks(root,{book=false}={}){
     const points=[...text.matchAll(/(?:^|\s)\(([1-9]\d?)\)\s*(?=\S)/g)];
     const cuts=new Map(),safe=readableBoundaries(text);
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
-      for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
+      const scores=!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
+      for(const m of points){
+        const at=m.index+(scores?m[0].length:m[0].indexOf('('));
+        if(at&&at<text.length&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}
+      }
     }
     if(!book&&block.dir==='rtl'&&block.matches('.study-page p')&&text.length>240){
       for(const {node,start} of pieces){
@@ -490,7 +498,8 @@ function prepareChapterText(article,id,layout){
   const walker=proseWalker(article),nodes=[];
   while(walker.nextNode())if(!walker.currentNode.parentElement.closest('[dir=rtl],bdi,[data-reader-metadata]'))nodes.push(walker.currentNode);
   for(const node of nodes){
-    const matches=[...node.data.matchAll(/\([^()\n]*[\u0590-\u05ff][^()\n]*\)/gu)];
+    const section='\u00a7{1,2}\\s*\\d+[\u05d0-\u05ea]{0,3}(?:\\((?:\\d+|[\u05d0-\u05ea]{1,3})\\))*';
+    const matches=[...node.data.matchAll(new RegExp(section+'|\\([^()\\n\u00a7]*[\u0590-\u05ff][^()\\n\u00a7]*\\)','gu'))].filter(m=>/[\u0590-\u05ff]/u.test(m[0]));
     for(const m of matches.reverse()){
       let tail=node;
       if(m.index+m[0].length<node.length)node.splitText(m.index+m[0].length);
@@ -740,17 +749,41 @@ const printedHeadingCase=new Map([
   ['101|Covid-19 And Rheumatic Diseases','COVID-19 and Rheumatic Diseases'],
   ['105|Treatment Of Latent Tb','Treatment of Latent TB']
 ]);
+// Titles printed in capitals are shown in small letters. The chapter's own sentences say which words are abbreviations or
+// names (TB, SARC-F, European): written so in a sentence, and never in small letters.
+let written=new Map();
+const wordOf=/[\p{L}][\p{L}\d]*(?:-[\p{L}\d]+)*/gu;
+function learnWords(root){
+  const small=new Set(),forms=new Map();
+  for(const block of root.querySelectorAll('p,li')){
+    if(block.querySelector('p,li')||block.closest('table,figcaption,[data-reader-metadata]'))continue;
+    const text=block.textContent;if(!/\p{Ll}{3}/u.test(text))continue;
+    for(const match of text.matchAll(wordOf)){
+      const word=match[0];
+      if(word===word.toLowerCase()){small.add(word);continue;}
+      if(word.length<2)continue;
+      // One capital letter makes a name only when it stands alone among small words: "in European patients", not "Global Initiative for".
+      if(!/\p{Lu}.*\p{Lu}|\p{Ll}\p{Lu}/u.test(word)&&(/\d/.test(word)||!/(?:^|\s)(?!of |the )\p{Ll}+ $/u.test(text.slice(Math.max(0,match.index-14),match.index))||!/^ \p{Ll}/u.test(text.slice(match.index+word.length))))continue;
+      if(!forms.has(word.toUpperCase()))forms.set(word.toUpperCase(),word);
+    }
+  }
+  written=new Map([...forms].filter(([word])=>!small.has(word.toLowerCase())));
+}
+const writtenWord=word=>written.get(word.toUpperCase());
 function headingLabel(text,chapter){
   if(!/^\d+$/.test(chapter))return text;
   const printNote=text.match(/^(.*?)\s*\[sic\b/i);
   if(printNote?.[1]&&!/[a-z]/.test(printNote[1])){
     const lead=printNote[1];return headingLabel(lead,chapter)+text.slice(lead.length);
   }
+  // An abbreviation that the print or its copy wrote like a word: "Tb", "Covid-19".
+  if(/[a-z]/.test(text))text=text.replace(wordOf,word=>{const form=writtenWord(word);return form&&form!==word&&/\p{Lu}.*\p{Lu}/u.test(form)&&/^\p{Lu}[\p{Ll}\d-]*$/u.test(word)?form:word;});
   if(/[A-Z]{2}/.test(text)&&!/[a-z]/.test(text)){
     const acronyms=new Set('AD ADL ADLs AIDS AKI ALS AMD ARDS BPH CAD CAM CGA CHF CKD CNS COPD CPR CRC CT DLB DNA DSM ECG ECT ED EHR FDA GFR GI HAART HIV HPV ICU IL IMA IOM LDL LTC MCI MRI MRSA NSAID NSAIDs OSA PAD PCR PD PDD PET PHQ PTSD RA RNA SNF SSRI TIA TNF TSH US USA UTI VEGF WHO PLISSIT LUTS CHD NGS FLIPI MIPI PIT IPS NMDA'.toUpperCase().split(' '));
     return text.replace(/[A-Z]+/g,(word,offset)=>{
       if(word==='WHO'&&/\b(?:ARE|HAVE|WERE|NEED|REQUIRE)\b/.test(text.slice(offset+word.length).trimStart().split(' ').slice(0,1).join(' ')))return 'who';
       if(['ALZHEIMER','HODGKIN','BAYES'].includes(word))return word[0]+word.slice(1).toLowerCase();
+      const form=writtenWord(word);if(form&&form.length===word.length)return form;
       if(acronyms.has(word)||/^(?:I|II|III|IV|V|VI|VII|VIII|IX|X)$/.test(word))return word;
       const lower=word.toLowerCase();
       return !text.slice(0,offset).trim()||/:\s*$/.test(text.slice(0,offset))?word[0]+lower.slice(1):lower;
@@ -837,7 +870,7 @@ function presentChapter(copy,chapter,title,options={}){
     }
     sources.append(line);
   }
-  copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
+  copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;learnWords(copy);presentHeadingCase(copy,chapter);
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';
   const original=h1.textContent.trim(),prefix=original.match(/^.*?\bChapter\s+\d+(?:\s+Study)?\s*[:–—-]\s*/i)?.[0]||'';
   if(prefix){
@@ -856,6 +889,11 @@ function presentChapter(copy,chapter,title,options={}){
      h1.append(display,subtitle);
    }
   h1.classList.add('chapter-canonical-title');
+  // A long pair of words parts after its slash, never before the bracket behind it.
+  for(const heading of copy.querySelectorAll(':scope > :is(h1,h2,h3)')){
+    const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    for(const node of nodes)for(const hit of [...node.data.matchAll(/\p{L}\/(?=\p{L}{4})/gu)].reverse())node.splitText(hit.index+2).before(document.createElement('wbr'));
+  }
   let prevHeadingLevel=1;
   for(const heading of copy.querySelectorAll('h1,h2,h3,h4,h5,h6')){
     if(heading.closest('[data-reader-metadata]'))continue;
@@ -961,11 +999,13 @@ function isCitationAside(text){
   return wholeCitation.test(text)&&!/\u0000/.test(text);
 }
 function withoutCitationAsides(text,add){
-  return text.replace(citationAsides,(match,index)=>{
+  let left=false;
+  const shown=text.replace(citationAsides,(match,index)=>{
     if(!isCitationAside(match))return match;
-    add?.(match.slice(1,-1));
+    add?.(match.slice(1,-1));left=true;
     return /[ \t]/.test(text[index-1]||'')&&/[\p{L}\p{N}]/u.test(text[index+match.length]||'')?' ':'';
   }).split('\n').map(line=>line.trimEnd()).join('\n');
+  return left?shown.replace(/[ \t]+(?=[.,;:)\]](?:\s|$))/g,''):shown;
 }
 const sourceInText=new RegExp(String.raw`\b(?:${editionSource}(?:(?:,\s*|\s+)${printedLocator})*|(?:Harrison(?:['’]s)?|Ham['’]s)(?:\s*[,.:]\s*|\s+)${printedPage}|${etAlSource})`,'gu');
 function sizeStudyCitations(block,inNested,skip){
@@ -1170,7 +1210,7 @@ function layoutElement(tag,cls,text){
 function cleanSourceGaps(root){
   const selector='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.study-current-practice,.reader-guidance';
   const blocks=new Set();
-  for(const source of root.querySelectorAll('.reading-source-former')){
+  for(const source of root.querySelectorAll('.reading-source-former,.sic-note')){
     if(!isProseNode(source))continue;
     const block=source.closest(selector);
     if(block&&(block===root||root.contains(block)))blocks.add(block);
@@ -1317,6 +1357,20 @@ function practiceFold(he=false){
   return d;
 }
 const generatedSelector='[data-reader-metadata]';
+// "**Angina: drugs first** (ESC, 2024)": a paragraph that is a name, with its source behind it. Returns the name's node.
+const nameSource=/^\s*[([][^()[\]]*(?:\b(?:19|20)\d{2}\b|\bpp?\.\s*\d|\b\d+e\b|\bTable\s+\d)[^()[\]]*[)\]]\.?$/u;
+function nameLead(node){
+  const lead=node?.matches?.('p')&&node.querySelector(':scope > strong,:scope > em,:scope > span > strong');
+  if(!lead||node.querySelector('img,svg'))return null;
+  let rest='';
+  const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+  for(let text;text=walker.nextNode();){
+    if(lead.contains(text)||text.parentElement.closest(generatedSelector+',.reading-source-former,[hidden]'))continue;
+    if(text.data.trim()&&lead.compareDocumentPosition(text)&Node.DOCUMENT_POSITION_PRECEDING)return null;
+    rest+=text.data;
+  }
+  return !rest.trim()||nameSource.test(rest.trim())?lead:null;
+}
 function sourceText(node){
   const walker=proseWalker(node,{acceptNode(text){return text.parentElement.closest(generatedSelector)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
   let text='',part;
@@ -1366,29 +1420,9 @@ function hideGenericLabel(container,text){
   const lead=blockLead(text);
   if(lead?.kind==='practice'&&genericPractice.test(lead.label))hideLeadingLabel(container);
 }
-// Some older notes place the printed rule and the labelled update in one
-// list item, occasionally split by the user's highlight markup. Keep every
-// fragment in its original mark unit, including the first piece of text.
-function foldInline(paragraph,register){
-  const walker=document.createTreeWalker(paragraph,NodeFilter.SHOW_TEXT);
-  const start=paragraph.textContent.search(practiceInline);
-  let offset=0,node;
-  while(node=walker.nextNode()){
-    if(offset+node.length<=start){offset+=node.length;continue;}
-    const range=document.createRange();
-    range.setStart(node,start-offset);range.setEnd(paragraph,paragraph.childNodes.length);
-    if(!isProseRange(range))return;
-    const suffix=range.extractContents(),details=practiceFold();
-    details.append(suffix);paragraph.append(details);
-    // extractContents clones an inline ancestor only when the cut divides it.
-    // Both halves continue to belong to the same saved sentence.
-    for(const part of details.querySelectorAll('span[data-unit]'))register(part);
-    return;
-  }
-}
 // Pages with saved-highlight units (Book, Summary, law, articles): fold each current-practice
 // note without changing its text, and set traps apart.
-function foldPractice(copy,register=()=>{}){
+function foldPractice(copy){
   const mention=/current (?:practice|guidance|clinical distinction)|נוהג עדכני|פרקטיקה עדכנית/i;
   if(copy.querySelector('[data-study-template="2"]')){
     for(const note of copy.querySelectorAll('.note')){
@@ -1412,8 +1446,7 @@ function foldPractice(copy,register=()=>{}){
     if(paragraph.closest(generatedSelector+',summary,.study-current-practice')||paragraph.querySelector('p,li'))continue;
     const text=sourceText(paragraph),parent=paragraph.parentElement,inCallout=parent.matches('.note,blockquote');
     const at=inCallout&&blockLead(text)?.kind==='practice'?0:text.search(practiceInline);
-    if(at<0)continue;
-    if(at>0){foldInline(paragraph,register);continue;}
+    if(at)continue;
     // The whole callout belongs to the update when the label opens it.
     const note=inCallout&&parent.firstElementChild===paragraph?parent:paragraph;
     const details=practiceFold();
@@ -1441,7 +1474,7 @@ function markLines(copy){
     if(!bold||!text.startsWith(plain(bold)))continue;
     if(/^(?:Exam|בבחינה):/.test(text)){
       const next=p.nextElementSibling;
-      if(/(?:^|\s)(?:Now|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue;
+      if(/(?:^|\s)(?:Now|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue; // examBoxes in js/reading-layout.js
       p.classList.add('exam-line');bold.classList.add('exam-word');
     }else if(text===plain(bold)&&!/(?:[.:]|\b(?:and|or|when|if|with|has|about))$/.test(text)&&text.split(' ').length<=9&&!p.previousElementSibling?.matches('h3,h4'))p.classList.add('reading-subtitle');
   }
@@ -1452,7 +1485,7 @@ function markTraps(root){
     if(blockLead(el.textContent)?.kind!=='trap')continue;
     const box=el.parentElement?.matches('blockquote,.note')&&el.parentElement.childElementCount===1?el.parentElement:el;
     // A trap inside a note box is already set apart (a How-to-read list: css/content-blocks.css).
-    if(box.parentElement?.closest('.note,blockquote,.reader-guidance,.mistake-trap,[data-content-block="how-to-read"],[data-study-group="traps"]'))continue;
+    if(box.parentElement?.closest('.note,blockquote,.reader-guidance,.mistake-trap,[data-content-block="how-to-read"]'))continue;
     box.classList.add('mistake-trap');
     if(!box.hasAttribute('dir'))box.dir=textDir(el.textContent);
   }
@@ -1482,6 +1515,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nameLead,learnWords,writtenWord,layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     capitalizeBoxStart,BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

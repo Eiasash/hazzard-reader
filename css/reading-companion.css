@@ -34,7 +34,6 @@
      measure, the passage takes the rest. Hidden, the passage leaves the whole area to the question and its
      Related passage tab stands in the end gutter. */
   #mcqViewport {
-    --question-measure:640px;
     --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),calc((100vw - var(--app-column))/2 - 12px));
     --column-inset:max(0px,calc((100% - var(--app-column)) / 2));
     /* Room at the end for the 44 px tab, the same before and after answering, so the question never changes width. */

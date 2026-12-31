@@ -185,8 +185,11 @@ window.HazzardDiagrams=(()=>{
       const result=isFlow?flow(svg,raw,width,rtl):chart(svg,raw,width,rtl);
       if(!result){pre.classList.add('diagram-fallback');continue;}
       const previous=(existing||pre).previousElementSibling;
-       const heading=previous?.matches('p')?previous.querySelector(':scope>strong:only-child')?.innerText.trim():'';
-       const authoredTitle=heading&&heading===previous.innerText.trim()&&(isFlow||heading===result.title)?heading:'';
+       const heading=HazzardChapterContent.nameLead(previous)?.textContent.replace(/\s+/g,' ').trim();
+       // The drawing carries its own name: not the word for what it is, and its page stands with the sources of the section.
+       const page=/\s*\((pp?\.\s*[\d\s,;p.–—-]+)\)\s*$/.exec(heading||'');
+       const name0=(page?heading.slice(0,page.index):heading||'').replace(/^(?:Algorithm|Workflow|Pathway|Timeline|Flowchart)\s+—\s+/,'');
+       const authoredTitle=heading&&(isFlow||heading===result.title)?name0[0].toUpperCase()+name0.slice(1):'';
       const title=authoredTitle||result.title;
       const name=isFlow&&!authoredTitle?title+' · '+result.firstStep:title;
       svg.setAttribute('viewBox','0 0 '+width+' '+result.height);
@@ -200,7 +203,7 @@ window.HazzardDiagrams=(()=>{
       });
       const fig=document.createElement('figure');fig.className='study-diagram';layouts.set(fig,layout);
       const caption=document.createElement('figcaption');caption.textContent=title;caption.dir=rtl?'rtl':'ltr';
-      if(authoredTitle)caption.className='sr-only';
+      if(authoredTitle){caption.className='sr-only';fig._nameLine=previous;if(page)fig.dataset.printedPage='Hazzard '+page[1];}
       for(const key of ['readingFullOnly','readingQuickOnly','readingPoint'])if(key in pre.dataset)fig.dataset[key]=pre.dataset[key];
       pre.before(fig);fig.append(caption,svg);
        if(!hideSources&&result.pages.length){const cite=document.createElement('small');cite.textContent=result.pages.join(' · ');fig.append(cite);}

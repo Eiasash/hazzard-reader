@@ -3,7 +3,7 @@ window.HazzardCreateReadingTools=host=>{
   const {
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
-    readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
+    readingChapterId, baseChapterId, orderedChapters, chapterPlace, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
     markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
@@ -159,7 +159,9 @@ function chapterNavigation(mcq){
     modes.append(questions);
   }
   if(harrison)return;
-  const sequence=isStudy?summaryChapters():orderedChapters;
+  // The electives stand last in the list of chapters. In the chain they keep the place of their number.
+  const place=c=>chapterPlace(String(c.number))||Infinity;
+  const sequence=[...isStudy?summaryChapters():orderedChapters].sort((a,b)=>place(a)-place(b)||0);
   if(currentMode==='questions'||copy.dataset.notLoaded)return;
   const next=sequence[sequence.indexOf(chapter)+1];
    HazzardReading.finish(copy,{next,readButton:readingToggle(cid),
@@ -1169,7 +1171,6 @@ function disclosureBaseKey(d){
   if(!d||d.tagName!=='DETAILS')return null;
   if(d.dataset.longKey)return 'long:'+d.dataset.longKey;
   if(d.id)return '#'+d.id;
-  if(d.dataset.studyGroup)return 'sg:'+d.dataset.studyGroup;
   if(d.dataset.cramChapter)return 'cram:'+d.dataset.cramChapter;
   const drugRow=d.closest?.('details.drug-entry');
   if(drugRow&&drugRow!==d&&drugRow.dataset.drugId){
@@ -1216,7 +1217,7 @@ function markDefaultDisclosures(root=host.copy){
   }
 }
 const isRevisionFold=fold=>Boolean(fold.closest('[data-reading-quick-only]'));
-const isStudyCheck=fold=>Boolean(fold.closest('details:is(.study-test,[data-study-group=recall],.study-self-check)'));
+const isStudyCheck=fold=>Boolean(fold.closest('details:is(.study-test,.study-self-check)'));
 const studyCheckScreen=root=>'study-checks:'+root.dataset.chapterId;
 function restoreStudyChecks(root,keys=disclosureKeyMap(root)){
   const state=HazzardScreenResume.get(studyCheckScreen(root));
@@ -1412,9 +1413,7 @@ function openNotebookBookmark(place){
 function placePart(unit){
   const typed=unit?.parts.map(part=>window.HazzardTables?.replacementFor(part)).find(Boolean);
   if(typed)return typed;
-  const el=unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
-  // For printed plates the caption is now part of the image.
-  return el?.closest('figcaption.caption-in-image')?.closest('figure')||el;
+  return unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
 }
 function placeUnit(p,bookmark=false,acrossViews=false){
   if(!p?.snippet)return null;
@@ -1839,7 +1838,7 @@ async function loadArticle(id,force,isCurrent,superseded){
          HazzardReading.finishSources(host.copy,host.cid,chEntry?.title);
          await HazzardReading.compose(host.copy,host.cid);
          if(stale())return;
-         if(/^\d+$/.test(host.cid))host.chapterReader.mergeBookContinuations(host.copy);
+         if(/^\d+$/.test(host.cid)){host.chapterReader.mergeBookContinuations(host.copy);HazzardReading.settleNotes(host.copy);}
          host.chapterReader.layOutParagraphs(host.copy);
         disableTextDrag(host.copy);
        }else if(id==='drugs'){await HazzardLoadScript('js/drug-index.js');if(stale())return;await HazzardDrugs.mount(host.copy);if(stale())return;}

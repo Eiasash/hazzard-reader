@@ -453,7 +453,6 @@ window.HazzardSimulation = (() => {
           const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+({unscored:'not scored',wrong:'missed'}[status]||status)+(marked?', marked for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
           const legend=(done?[['correct','Correct'],['wrong','Missed'],['unanswered','Unanswered'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Unanswered']])
             .map(([state,text])=>'<span><i class="sim-'+state+'" aria-hidden="true"></i>'+text+'</span>').join('')+'<span>'+HazzardIcon('flag')+'Marked</span>';
-          const nextFlagged=jumpButton(slots,s.position,'next-flagged','Next marked',slot=>slot.marked);
           const nextWrong=done?jumpButton(slots,s.position,'next-wrong','Next missed',slot=>slot.status==='wrong'):'';
           html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Full past papers')+'</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+
             (done?'':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><div class="sim-tools">'+

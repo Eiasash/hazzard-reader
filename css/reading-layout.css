@@ -4,10 +4,10 @@
 #readerScroll,#mcqViewport.is-directory {touch-action:pan-y pinch-zoom}
 @media(width < 700px){
   /* A single long clinical term must not widen the entire inline grid. */
-  body :is(#mcqViewport,#panel) table:not(.phone-records,.visual-grid) {
+  body :is(#mcqViewport,#panel) table:not(.visual-grid) {
     table-layout:fixed;inline-size:100%;
   }
-  body :is(#mcqViewport,#panel) table:not(.phone-records,.visual-grid) :is(td,th) {
+  body :is(#mcqViewport,#panel) table:not(.visual-grid) :is(td,th) {
     min-inline-size:0;overflow-wrap:anywhere;
   }
 }
@@ -73,9 +73,6 @@ body #reader #copy :is(.reader-plate,.figure-words)>p:first-child {margin:0}
 body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;background:transparent;font:inherit;color:inherit}
 #copy figcaption>p>em:only-child {font-style:normal}
 #copy figure>.figure-words {margin-block:.5em 0}
-
-/* Allow room for outside list markers at every Hebrew reading size. */
-#copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
 #copy figure.study-diagram {max-inline-size:100%;box-sizing:border-box;margin-inline:auto}
 .study-diagram svg {
