@@ -106,7 +106,7 @@ He may exercise. Treat hypertension as in others, and an ACE inhibitor is allowe
 |---|---|---|
 | **Surgery (SAVR)** | He has more years to live and little frailty. **Coronary disease that needs a bypass**, or another valve to repair. An anatomy that does not suit a catheter. | Fewer pacemakers, vascular injuries and repeat procedures, but a longer stay |
 | **Catheter (TAVR, TAVI)** | He has fewer years to live, severe lung, liver or kidney disease, or moves badly. **Earlier radiation to the chest.** | As good as surgery at low, intermediate and high risk, and he recovers faster. **More pacemakers**, leaks around the valve and vascular injuries. Less stroke, major bleeding and atrial fibrillation. |
-| **Palliative care** | Less than 1 year to live, **severe dementia**, severe frailty, or several failing organs | It relieves for a while and does not prolong life. |
+| **Palliative care** | Less than 1 year to live, **severe dementia**, severe frailty, several failing organs, anatomy or vessels that do not allow the catheter, or his own goals | It relieves for a while and does not prolong life. |
 
 The book does not know how a catheter valve lasts beyond 5 years. **Now:** after 10 years 65.5% had died or had a stroke or an infarction, after the catheter as after surgery. Severe structural deterioration of the valve was rarer after the catheter: 1.5% against 10%<span class="study-source-link"> (NOTION, patients at lower risk, 2024)</span>.
 
@@ -149,7 +149,7 @@ A **mechanical valve needs warfarin for life**. No direct oral anticoagulant suc
 | **Mechanical, mitral** | INR 2.5 to 3.5, with aspirin 75 to 325 mg | INR 3.0, or 3.5 with a risk factor. No routine aspirin. |
 | **Mechanical, aortic** | INR 2 to 3, with a risk factor 2.5 to 3.5, with aspirin | INR 2.5, or 3.0 with a risk factor. No routine aspirin. If he bleeds easily, 2.0 is allowed. |
 | **On-X, aortic** | INR 1.5 to 2.0 after 3 months, with aspirin | The low INR only without a risk factor |
-| **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one |
+| **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg<br>With a risk factor no 3-month limit: aortic INR 2 to 3, mitral 2.5 to 3.5 | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one |
 | **Catheter valve (TAVR)** | Not in the table | Aspirin alone, 75 to 100 mg a day, for 12 months, and often longer. If he needs an anticoagulant, only that. |
 
 **Risk factors** in the book are atrial fibrillation, an earlier embolus, a clotting disorder, and an ejection fraction below 30%. **Now** a clotting disorder still counts, and so does an ejection fraction below 35%. A clot or embolus counts only within the last 12 months, and atrial fibrillation only together with a significant mitral stenosis<span class="study-source-link"> (European guideline, 2025)</span>.
@@ -242,7 +242,7 @@ After age 75 all this comes earlier, and with a reduced ejection fraction he doe
 - he has another heart operation
 - the left ventricle measures more than 50 mm at the end of systole: consider it, after two studies that agree. **Now** that is a clear reason, and so is more than 25 mm/m² in a small patient.
 - **now, at low surgical risk, already** above 22 mm/m² at the end of systole, or an end-systolic volume above 45 mL/m²<span class="study-source-link"> (European guideline, 2025)</span>
-- the ventricle keeps growing above 65 mm, at low surgical risk: a possible reason
+- the ventricle keeps growing above 65 mm at the end of diastole, at low surgical risk: a possible reason
 
 A moderate leak counts only when he has another heart operation.
 
@@ -278,7 +278,7 @@ Without symptoms he may exercise, but not lift or press hard. For hypertension g
 |---|---|---|
 | **What is ill** | The leaflet or its cords: prolapse, a flail leaflet, endocarditis, rheumatic disease | The left ventricle: it is wide and pulls on normal leaflets |
 | **What comes first** | **Surgery**, a repair rather than a new valve | **Full heart failure treatment**, with an SGLT2 inhibitor. The leak itself can shrink with it. |
-| **When to intervene** | Symptoms, with an ejection fraction above 30%. Without symptoms: an ejection fraction below 60%, or a left ventricle of 40 mm or more at the end of systole. | Symptoms that stay in spite of it. **Now** a catheter clip (edge-to-edge repair) is advised for selected patients. |
+| **When to intervene** | Symptoms, with an ejection fraction above 30%. Without symptoms: an ejection fraction below 60% (now 60% or less), or a left ventricle of 40 mm or more at the end of systole. | Symptoms that stay in spite of it. **Now** a catheter clip (edge-to-edge repair) is advised for selected patients. |
 
 At another heart operation a severe leak is repaired too, and a moderate one may be. With symptoms and an ejection fraction of 30% or less surgery is only a possibility. New atrial fibrillation or pulmonary hypertension is a reason to consider surgery. With none of these, operate early only if a lasting repair is almost certain. A clip in primary disease is for a patient at high surgical risk.
 
@@ -298,7 +298,7 @@ In a severe leak the murmur can become softer, when the pressures in the atrium 
 
 **Without an operation** the ejection fraction decides how long he lives. After 10 years 70% are alive if it was above 60%, 53% if it was 50% to 60%, and 32% if it was below 50%. A severe leak, above all with a flail leaflet, costs 7% a year.
 
-**Follow-up without symptoms:** severe every 6 to 12 months after an exercise test, moderate every 1 to 2 years, mild every 3 to 5 years. With a normal ventricle and normal blood pressure he needs no drug and may exercise freely.
+**Follow-up without symptoms:** severe every 6 to 12 months after an exercise test, moderate every 1 to 2 years, mild every 3 to 5 years. With a normal ventricle, normal blood pressure and no pulmonary hypertension he needs no drug and may exercise freely.
 
 **Repair or replacement:** 1% to 2% die with a repair, and 5.4% to 6.4% with a new valve. In a study of people over 70 it was 0.7% with a repair and 14% with a new valve. A repair also spares him warfarin.
 
@@ -356,7 +356,11 @@ It often doubles the valve area, and 90% feel better. After 7 years 50% to 65% a
 
 It is also considered in a milder stenosis that becomes significant during exercise.
 
-**Surgery** is for severe symptoms (NYHA III or IV) when the balloon is not possible and the risk is not high. During another heart operation a severe stenosis is treated too, and a moderate one may be. New emboli in spite of anticoagulation are a possible reason. In calcific stenosis wait until drugs no longer hold the symptoms: work on the calcified ring is dangerous, and above all in old age the heart can tear at the groove between atrium and ventricle.
+**Surgery** is for severe symptoms (NYHA III or IV) when the balloon is not possible and the risk is not high. It is considered with mild symptoms too, when pulmonary hypertension is severe and the balloon is not possible.
+
+During another heart operation a severe stenosis is treated too, and a moderate one may be. New emboli in spite of anticoagulation are a possible reason.
+
+In calcific stenosis wait until drugs no longer hold the symptoms: work on the calcified ring is dangerous, and above all in old age the heart can tear at the groove between atrium and ventricle.
 
 If the symptoms are worse than the valve looks at rest, do an echo during exercise.
 
@@ -408,7 +412,7 @@ After age 65, 90% of aortic stenosis comes from calcium on a normal valve with t
 | Echo in silent aortic stenosis | Severe: once or twice a year.<br>Moderate: every 1 to 2 years. Mild: every 3 to 5 years. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
 | Angina with aortic stenosis | Angina occurs in two-thirds. Coronary artery disease may be the cause, though 40% have none that is significant. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a>, <a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2023</span> |
 | Bleeding in severe aortic stenosis | Platelet function is impaired, and 20% may have nosebleeds or bruises.<br>Heyde syndrome is bowel bleeding from angiodysplasia of the colon. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
-| Severe aortic regurgitation: operate | For symptoms, or an ejection fraction below 50%. Now 55% or less.<br>Consider it at an end-systolic size over 50 mm. Confirm in two studies. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
+| Severe aortic regurgitation: operate | For symptoms, or an ejection fraction below 50%. Now 55% or less, at low surgical risk.<br>Consider it at an end-systolic size over 50 mm. Confirm in two studies. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
 | Mitral stenosis: severity | Severe: area under 1.0 cm², mean gradient over 10 mmHg. Now 1.5 cm² or less is severe.<br>Symptoms usually start at an area of 2.5 to 1.5 cm². | <span class="study-source-link"><a href="?chapter=75#p1156">p. 1156</a></span> |
 | Silent severe stenosis: replace early | At low surgical risk: poor exercise tolerance, pressure falls on exercise, or velocity 5 m/s or more.<br>Or rapid progression, or natriuretic peptide over 3 times normal. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Untreated symptomatic aortic stenosis | With angina, 50% survive 5 years.<br>With syncope, 3-year mortality is 50%. With heart failure, 2-year mortality is 50%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |

@@ -58,7 +58,7 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 **Aneurysm or another organ**
 
 - It usually gets steadily worse, whatever the position. Spine and hips are normal.
-- Aortic aneurysm, pancreatitis or pancreatic cancer, cholecystitis, a penetrating ulcer, a kidney stone or infection, prostatitis.
+- Aortic aneurysm, pancreatitis or pancreatic cancer, cholecystitis, a penetrating ulcer, a kidney stone or infection, a perinephric abscess, prostatitis.
 - Fainting or low blood pressure suggests a ruptured aneurysm: bedside **ultrasound of the aorta** at once<span class="study-source-link"> (NICE NG156)</span>.
 
 Tumor and infection are rare causes, but commoner with age. Look for them thoroughly when severe pain persists and the back, sacrum, hips and strength are normal.
@@ -189,7 +189,7 @@ If he needs opioids, use them cautiously: they can cause confusion, sedation, co
 
 **Calcitonin** for 2 to 4 weeks adds some relief, in the acute stage only. In hospital it is injected, within 10 days of the fracture<span class="study-source-link"> (NOGG, 2024)</span>: an option when opioids caused delirium.
 
-**Avoid complete bed rest.** He resumes activity as soon as pain permits, with gait, core and water exercise. A brace is not usually needed; worn long, it may weaken muscle and bone.
+**Avoid complete bed rest.** He resumes activity as soon as pain permits, with gait, core and water exercise. A brace is not usually needed; worn long, it may weaken muscle and bone. It can help early after a traumatic fracture.
 
 ### Cement
 
@@ -248,7 +248,7 @@ The book finds weakness in almost every sciatica, Harrison<span class="study-sou
 **Spinal stenosis**
 
 - **First:** physical therapy aims to strengthen the abdominal muscles and reduce the lumbar lordosis, with stretching and aerobic exercise. Analgesics are often added.
-- **Then:** when moderate to severe leg pain persists despite full conservative care, consider **surgical decompression**. The operation is a laminectomy, with or without fusion, or a laminotomy, and he usually goes home the same day.
+- **Then:** when moderate to severe leg pain persists despite full conservative care, consider **surgical decompression**. The operation is a laminectomy, with or without fusion, a laminotomy, or an interspinous device, and he usually goes home the same day.
 
 **Disc with sciatica**
 
@@ -287,7 +287,7 @@ This is about **chronic** back pain, not a fresh fracture (see above).
 
 Begin with exercise for strength, flexibility, balance and endurance (also yoga or tai chi), with cautious [analgesics](?chapter=68s). Education, cognitive behavioral therapy (CBT), operant therapy, acupuncture and massage may be offered<span class="study-source-link"> (WHO, 2023)</span>. Nearly all trials of these lasted under 6 months. Choose what he likes, can reach and can afford.
 
-Manipulation is best supported in acute pain without radiculopathy, which does well anyway. Most studies left out patients with stenosis, a marked slip, scoliosis of 20° or more, osteoporosis or an earlier vertebral fracture, so there its safety is not known.
+Manipulation is best supported in acute pain without radiculopathy, which does well anyway. Most studies left out patients with stenosis, a marked slip, scoliosis of more than 20°, osteoporosis or an earlier vertebral fracture, a systemic cause of the pain, or psychiatric or cognitive illness, so there its safety is not known.
 
 ### Fear, mood, family
 

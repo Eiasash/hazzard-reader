@@ -158,9 +158,9 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 Consider thrombolysis when the deficit disables him, the drug can start within **4.5 hours**, and CT shows no hemorrhage and no large infarct, unless the table below bars it.
 
-In the first large trial 12% more patients had a good outcome with the drug. But 6% had a symptomatic intracranial hemorrhage, and more than half of these died. The earlier it is given, the better the result.
+In the first large trial, within 3 hours, 12% more patients had a good outcome with the drug. Between 3 and 4.5 hours it was 7.2%. But 6% had a symptomatic intracranial hemorrhage, and more than half of these died. The earlier it is given, the better the result.
 
-**The NIHSS** (National Institutes of Health Stroke Scale) measures how severe the stroke is. It has 11 items, and the points run from 0 to 42: higher is worse. It asks about consciousness, eyes and face, neglect, language, the strength of arms and legs, and sensation.
+**The NIHSS** (National Institutes of Health Stroke Scale) measures how severe the stroke is. It has 11 items, and the points run from 0 to 42: higher is worse. It asks about consciousness, eyes and face, neglect, language, the strength of arms and legs, limb coordination, and sensation.
 
 It takes 6 to 7 minutes. It underestimates a posterior circulation stroke.
 
@@ -193,7 +193,12 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 | Infective endocarditis, aortic arch dissection, or a tumor within the brain tissue | Always |
 | Blood pressure above **185/110 mm Hg** | Only if it stays there despite intravenous labetalol or nicardipine |
 
-**Now** gastrointestinal bleeding in the last 21 days is a relative contraindication: weigh it for each patient, together with a gastroenterologist<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+**Now** some of these are relative contraindications, weighed for each patient<span class="study-source-link"> (AHA/ASA, 2026)</span>. Among others:
+
+- gastrointestinal bleeding in the last 21 days, together with a gastroenterologist
+- an earlier intracranial hemorrhage, with more risk after amyloid angiopathy
+- an ischemic stroke within 3 months
+- a direct oral anticoagulant within 48 hours
 
 **Age above 80 does not bar it**, nor does an earlier stroke with diabetes. Between 3 and 4.5 hours, weigh risk and benefit.
 
@@ -221,11 +226,16 @@ In the late window, with tissue that can still be saved, 49% against 13% were in
 
 > Current practice (not the book): Exam: beyond 6 hours, thrombectomy needs salvageable tissue on perfusion imaging. Now: up to 24 hours, choose by CT with CTA (or MRI with MRA); add perfusion imaging only if immediately available. <span class="study-source-link">— Gonzalez et al., 2026</span>
 
-In this late window the American guideline recommends thrombectomy with an ASPECTS of at least 6, a National Institutes of Health Stroke Scale (NIHSS) score of at least 6 and no significant disability before the stroke<span class="study-source-link"> (AHA/ASA, 2026)</span>. ASPECTS is a CT score: 10, minus 1 for each affected area of the middle cerebral territory.
+ASPECTS is a CT score: 10, minus 1 for each affected area of the middle cerebral territory. In this late window the American guideline recommends thrombectomy with a National Institutes of Health Stroke Scale (NIHSS) score of at least 6 and no significant disability before the stroke<span class="study-source-link"> (AHA/ASA, 2026)</span>, in two groups:
+
+- an ASPECTS of at least 6
+- an ASPECTS of 3 to 5, when he is under 80 and has no significant mass effect
 
 Do not delay, even when perfusion imaging looks favorable.
 
 **Basilar artery occlusion**, within 24 hours and without extensive infarction: at an NIHSS of 10 or more, consider adding thrombectomy, on very weak evidence. Below 10, medical treatment alone appeared safer<span class="study-source-link"> (ESO/ESMINT, 2024)</span>.
+
+The American guideline now recommends it within 24 hours at an NIHSS of 10 or more, with little or no disability before and a PC-ASPECTS of at least 6 (the same CT score for the territory of the basilar artery). At an NIHSS of 6 to 9 it is not well established<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 ### After the treatment
 
@@ -410,7 +420,7 @@ Give **aspirin 50 to 325 mg/day** as soon as possible after the stroke or TIA, u
 
 After a **minor stroke** (NIHSS 3 or less) or a **high-risk TIA** (ABCD2 score 4 or more), start aspirin and clopidogrel within 24 hours, provided he had no thrombolysis.
 
-Give both for **21 days**, then continue with one<span class="study-source-link"> (AHA/ASA, 2026)</span>. Do not give both for longer, because the risk of bleeding builds up after the first week.
+Give both for **21 days**, then continue with one<span class="study-source-link"> (AHA/ASA, 2026)</span>. Do not give both for longer, because the risk of bleeding builds up after the first week. The exception is a symptomatic severe stenosis (70% to 99%) inside the skull: 90 days.
 
 **Where a stronger drug does not help**
 
@@ -446,7 +456,7 @@ Every patient with carotid stenosis, with or without symptoms, gets **medical tr
 | Stenosis on the side of the stroke or TIA | What you do |
 |---|---|
 | **70% to 99%** | Add endarterectomy in most patients. |
-| **50% to 69%** | Decide for each patient, because the benefit is small. Do not operate when life expectancy is under **5 years**. |
+| **50% to 69%** | Decide for each patient, because the benefit is small. Do not operate when life expectancy is under **5 years**, and only in a center with few complications of this surgery. |
 | **Below 50%** | Generally give medical treatment only. |
 
 After a **small stroke**, operate early, within **2 weeks**. After a more extensive stroke, wait: opening the artery too soon can injure the brain by reperfusion.
@@ -493,7 +503,7 @@ In a frail patient with a life expectancy of less than 5 years the benefit is un
 | **Smoking** | None, or stopped more than 12 months ago |
 | **Weight** | BMI below 25 kg/m² |
 | **Exercise** | At least 150 minutes a week moderate, or 75 minutes vigorous |
-| **Food** | Fruit and vegetables every day, whole grains, fish at least twice a week, few sugary drinks.<br>Sodium 1500 mg/day. |
+| **Food** | Fruit and vegetables, more than 4.5 cups a day. Whole grains, more than 3 servings a day. Fish, more than 2 servings a week. Sugary drinks, no more than about a liter a week.<br>Sodium 1500 mg/day. |
 | **Tests** | Blood pressure below 120/80 mm Hg, total cholesterol below 200 mg/dL, fasting glucose below 100 mg/dL |
 
 ### Cerebral venous sinus thrombosis
@@ -795,7 +805,7 @@ Microbleeds, cortical superficial siderosis and signs of cerebral amyloid angiop
 
 **Exam:** Attention problems with several lacunes were credited as vascular dementia, although the question gave no functional history. A single lacune with preserved daily function was a wrong choice.
 
-**Gait disturbance and urinary frequency** left the criteria because they are too nonspecific. **Major depression** no longer excludes the diagnosis, because the symptoms overlap.
+**Gait disturbance and urinary frequency** no longer count toward the diagnosis because they are too nonspecific; gait trouble is still common. **Major depression** no longer excludes the diagnosis, because the symptoms overlap.
 
 ### Mixed dementia and other causes
 
@@ -838,14 +848,14 @@ The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the
 
 - Hazzard prints the ABCD² thresholds as age above 60 years and blood pressure above 140/90 mm Hg rather than ≥60 years and ≥140/90 mm Hg (p. 957).
 - Hazzard reports cryptogenic ischemic stroke prevalence as 25% (p. 954) and up to 30% (p. 962).
-- In 20% of people, one or both P1 segments are atretic and the internal carotid supplies P2 via the posterior communicating artery [p. 960].
+- In 20% of people (up to 30% on another page), one or both P1 segments are atretic and the internal carotid supplies P2 via the posterior communicating artery [p. 960].
 - For warfarin-associated intracerebral hemorrhage, Hazzard includes cryoprecipitate among printed reversal options, although cryoprecipitate alone does not replace vitamin K–dependent clotting factors (p. 977).
 
 ## Key numbers
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Alteplase: window and dose | Within 4.5 hours of onset, for a disabling stroke.<br>0.9 mg/kg, at most 90 mg: 10% as a bolus, the rest over 1 hour.<br>Now tenecteplase 0.25 mg/kg, at most 25 mg, as a single bolus is an equal choice. | <span class="study-source-link"><a href="?chapter=62#p967">p. 967</a>, <a href="?chapter=62#p954">p. 954</a></span> |
+| Alteplase: window and dose | Within 4.5 hours of onset, for a disabling stroke.<br>0.9 mg/kg, at most 90 mg: 10% as a bolus, the rest over 1 hour.<br>Now tenecteplase 0.25 mg/kg, at most 25 mg, as a single bolus is an equal choice. | <span class="study-source-link"><a href="?chapter=62#p966">p. 966</a>, <a href="?chapter=62#p967">p. 967</a>, <a href="?chapter=62#p954">p. 954</a></span> |
 | Mechanical thrombectomy | **Harrison:** early treatment within 6 hours for eligible anterior circulation occlusions.<br>**Hazzard:** early trials included patients up to 8 hours.<br>**Imaging selection:** DAWN 6 to 24 hours and DEFUSE 3 6 to 16 hours from last known well. | <span class="study-source-link"><a href="?chapter=62#p968">p. 968</a>, <a href="?chapter=62#p969">p. 969</a></span> |
 | Blood pressure in ischemic stroke | After thrombolysis, keep it below 180/105 mmHg for at least 24 hours.<br>Without reperfusion, allow up to 220 mmHg systolic for the first 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=62#p969">p. 969</a>, <a href="?chapter=62#p970">p. 970</a></span> |
 | Blood pressure in a brain hemorrhage | From a presenting systolic pressure of 150 to 220 mmHg, lowering it to 140 mmHg is likely safe. From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
@@ -925,7 +935,7 @@ The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Alteplase dose cap and NINDS outcome** | Prints **0.9 mg/kg** (90 mg cap noted in current-practice callout); cites **12%** absolute good-outcome gain within 3 hours and **6%** symptomatic ICH | Caps at **90 mg** (10% bolus over 1 min, remainder over 60 min); cites **30%** increase in probable minimal/no symptoms at 90 days and **6.4%** symptomatic ICH |
+| **Alteplase dose cap and NINDS outcome** | Prints **0.9 mg/kg** (90 mg cap: see the dose above); cites **12%** absolute good-outcome gain within 3 hours and **6%** symptomatic ICH | Caps at **90 mg** (10% bolus over 1 min, remainder over 60 min); cites **30%** increase in probable minimal/no symptoms at 90 days and **6.4%** symptomatic ICH |
 
 - **Emergency workflow, NIHSS, and labs:** Guidelines target **brain imaging within 20 minutes** and complete evaluation and treatment within **60 minutes** of ER arrival—every untreated minute loses ~**1.9 million neurons**, 14 billion synapses, and 12 km of myelinated fibers. **Only finger-stick glucose** is required before IV alteplase (plus **INR** in warfarin users); CBC, electrolytes, renal function, troponins, and MRI must not delay treatment. The **NIHSS** (11 items, 0–42 points, 6–7 minutes) is weighted toward dominant-hemisphere strokes and **underestimates posterior-circulation severity**.
 - **Cerebral microhemorrhages:** Prevalence is **4.7%–6.4%** in healthy adults (~age 60) and up to **56%** in hypertension; in older adults they associate with CAA. An individual-patient-data meta-analysis linked microhemorrhages independently to post-thrombolysis ICH and worse 3- and 6-month outcomes, with highest risk when **>10 microhemorrhages** appear on pretreatment MRI.
@@ -974,14 +984,14 @@ The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the
 
 - **Antiplatelet timing nuance (INSPIRES):** Across CHANCE and POINT, DAPT started within 12–24 h reduced recurrence by **28%–33%** (do not extend beyond **3 months**). The **INSPIRES** trial (21-day DAPT vs aspirin started within **72 hours** in atherosclerotic stroke) showed DAPT benefit is **most pronounced during week 1** and diminishes over subsequent weeks.
 - **Statins in frail older adults:** When starting a moderate-intensity statin due to side-effect or polypharmacy concerns, consider **uptitrating to high-intensity within 3 months** if tolerated. In frail older adults with **life expectancy <5 years**, stroke-prevention benefit is uncertain and calls for shared decision-making. **Fibrates and diet** alone do not significantly reduce stroke incidence.
-- **AF alternatives, LAA occlusion, bridging, and falls:** For AF patients unable to take oral anticoagulants, guidelines advise **aspirin 325 mg/day** (or aspirin plus clopidogrel), although **ACTIVE W** stopped early because warfarin was clearly superior with *lower* bleeding than aspirin plus clopidogrel. <br><br>**Left atrial appendage (LAA) occlusion** (**Watchman** and **Amplatzer Amulet**) matched warfarin for stroke, systemic embolism, and cardiovascular death in a PROTECT AF/PREVAIL meta-analysis (with less non-periprocedural bleeding), and **Amulet IDE** showed noninferiority of Amulet vs Watchman. <br><br>For temporary anticoagulation interruption in high-risk AF (**CHADS₂ 5–6**, stroke/TIA within **3 months**, or **rheumatic valve disease**), subcutaneous **LMWH bridging** is reasonable. Despite fall-related subdural/ICH risk, Ham's recommends **continuing oral anticoagulation in most older AF patients at risk of falling** after individualized risk-benefit review.
+- **AF alternatives, LAA occlusion, bridging, and falls:** For AF patients unable to take oral anticoagulants, guidelines advise **aspirin 325 mg/day** (or aspirin plus clopidogrel), although **ACTIVE W** stopped early because warfarin was clearly superior with *lower* bleeding than aspirin plus clopidogrel. In a patient who can take an anticoagulant, aspirin does not replace it<span class="study-source-link"> (ACC/AHA, 2023)</span>. <br><br>**Left atrial appendage (LAA) occlusion** (**Watchman** and **Amplatzer Amulet**) matched warfarin for stroke, systemic embolism, and cardiovascular death in a PROTECT AF/PREVAIL meta-analysis (with less non-periprocedural bleeding), and **Amulet IDE** showed noninferiority of Amulet vs Watchman. <br><br>For temporary anticoagulation interruption in high-risk AF (**CHADS₂ 5–6**, stroke/TIA within **3 months**, or **rheumatic valve disease**), subcutaneous **LMWH bridging** is reasonable. Despite fall-related subdural/ICH risk, Ham's recommends **continuing oral anticoagulation in most older AF patients at risk of falling** after individualized risk-benefit review.
 - **Smoking cessation timeline:** Observational studies show stroke risk declines steadily after quitting and reaches **nonsmoker levels 5 years after cessation**.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 621–622</p>
 
 ### Intracranial hemorrhage and complications
 
-- **Acute ICH blood pressure stability:** Ham's lowers SBP to **140 mm Hg** and keeps it close to that; the target is now **130–140 mm Hg** for a presenting SBP up to **220 mm Hg**, and **avoiding large BP fluctuations** can improve outcomes.
+- **Acute ICH blood pressure stability:** Ham's lowers SBP to **140 mm Hg** and keeps it between **130 and 150 mm Hg**; the target is now **130–140 mm Hg** for a presenting SBP up to **220 mm Hg**, and **avoiding large BP fluctuations** can improve outcomes.
 - **Post-stroke seizures — timing and AED choice:** About **45%** of epilepsy above age 65 occurs in patients with prior stroke. Ham's distinguishes **early seizures (≤2 weeks)** (acute excitotoxicity and blood-brain barrier disruption) from **late seizures (>2 weeks)** (chronic hyperexcitability and synaptic plasticity). Routine AED prophylaxis is not recommended, but documented post-stroke seizures carry high recurrence risk and require treatment: limited RCTs show similar efficacy for **lamotrigine, levetiracetam, and gabapentin**, with **fewer side effects on lamotrigine** and **~80% seizure control** in two small **levetiracetam** trials.
 
 <p class="section-sources">Sources: Ham's 8e, p. 623</p>

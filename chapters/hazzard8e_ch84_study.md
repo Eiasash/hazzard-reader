@@ -28,7 +28,7 @@ Physiologic aging alters several GI functions (<a href="?chapter=84#book-figure-
 | Small-bowel feature | Age-related change |
 |---|---|
 | Epithelial regeneration and crypt proliferation | Increased (clinical implication uncertain) |
-| Brush-border enzyme maturation | Decreased; may slow recovery after infection |
+| Brush-border enzyme maturation | Decreased; may reduce absorption during recovery from infection or inflammation |
 | Disaccharidase and aminopeptidase | Unchanged; lactose, mannitol, and lipid uptake spared after age 60 |
 | Rapidly absorbed proteins (whey) | Increased uptake |
 | Micronutrients and lipids | Decreased uptake of vitamins D and B12, folate, calcium, copper, zinc, fatty acids, cholesterol, and iron (dietary iron usually suffices) |
@@ -44,7 +44,7 @@ Key mucosal defenses fall with aging, while antigen presentation and Peyer patch
 - Mucosal T-cell and B-cell immunity.
 - Rectal T-lymphocyte counts.
 - Interleukin-2 (IL-2) release.
-- Small-bowel immunoglobulin A (IgA) recruitment.
+- Recruitment of immunoglobulin A (IgA)-producing B lymphocytes in the small bowel, and IgA production.
 
 **Cytochrome P450 3A (CYP3A)** is expressed in both the gut and liver. Although CYP3A activity drops by 25% to 50% with aging, polypharmacy still drives most drug interactions. Gut and liver CYP3A metabolize:
 - Calcium channel antagonists and cholesterol-lowering agents.
@@ -98,7 +98,7 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 ### Diagnosis, treatment, and surgery
 
-**Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves, at least 6 to 8 weeks<span class="study-source-link"> (AGA, 2021)</span>, to avoid perforation.
+**Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves, at least 6 to 8 weeks<span class="study-source-link"> (AGA, 2021)</span>, to avoid perforation. With alarm symptoms it should come sooner.
 
 > Current practice (not the book): Exam: colonoscopy in older patients after diverticulitis, once inflammation has improved. Now: after complicated disease; after uncomplicated disease only with alarm symptoms or overdue colorectal cancer screening. <span class="study-source-link">— ACG, 2026</span>
 
@@ -173,7 +173,7 @@ For a second relapse, Hazzard uses a vancomycin taper (<a href="?chapter=84#book
 
 Fecal microbiota transplantation works well after a failed **6- to 8-week** vancomycin taper. It also treats selected severe refractory cases (<a href="?chapter=84#book-table-84-7">Table 84-7</a>). Hazzard lists four indications:
 - Three or more mild-to-moderate episodes after failed tapering.
-- Two or more hospitalizations.
+- Two or more episodes that led to hospitalization, with significant morbidity.
 - Moderate disease unresponsive after 1 week.
 - Possibly severe, or even fulminant, disease that has not responded to 48 hours of standard therapy; use only conventional transplantation here<span class="study-source-link"> (AGA, 2024)</span>.
 
@@ -225,7 +225,7 @@ Ulcerative colitis (UC) and Crohn disease peak bimodally in young adulthood and 
 | Feature | Crohn disease | Ulcerative colitis (UC) |
 |---|---|---|
 | Distribution | Any gastrointestinal segment; skip lesions; often spares rectum | Continuous from rectum; confined to colon |
-| Depth and endoscopy | Transmural; aphthous ulcers, cobblestoning | Mucosal; micro-ulcers, linear ulcers |
+| Depth and endoscopy | Transmural; aphthous ulcers, cobblestoning | Mucosal; micro-ulcers, linear ulcers (in the text: Crohn disease) |
 | Clinical hallmarks | Fistulas common; rectal bleeding uncommon | Rectal bleeding common; no fistulas |
 
 ### Crohn disease
@@ -256,14 +256,14 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 |---|---|---|
 | Sulfasalazine | **4 to 6 g/day** | Nausea, folate deficiency, hemolysis in glucose-6-phosphate dehydrogenase (G6PD) deficiency |
 | Mesalamine | Up to **4.8 g/day** | Headaches; generally well tolerated |
-| Prednisone | Up to **60 mg/day** | Short-term induction only; osteoporosis, hyperglycemia, hypertension, cataracts, myopathy |
+| Prednisone | Up to **60 mg/day** | Short-term induction only; osteoporosis, avascular necrosis, hyperglycemia, hypertension, cataracts, glaucoma, myopathy, Cushingoid appearance, irritability |
 | Azathioprine / 6-mercaptopurine | **3 mg/kg** / **1.5 mg/kg**. Usual 2–3 and 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset (6 to 12 weeks in Hazzard).<br>Up to 4 to 6 months (Harrison [p. 2565]);<br>pancreatitis, pancytopenia, hepatitis, skin cancer |
-| Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy |
-| Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; irreversible neuropathy (metronidazole), tendon rupture and diarrhea (ciprofloxacin) |
+| Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy, headache, nausea, vomiting |
+| Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; metronidazole: irreversible neuropathy, anorexia, nausea, vomiting, disulfiram-like effect; ciprofloxacin: tendon rupture, diarrhea, nausea, vomiting, rash, hepatitis |
 
-Before azathioprine or 6-mercaptopurine, check thiopurine methyltransferase activity, because low activity raises toxicity<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>. Then monitor the complete blood count regularly, since marrow suppression is often delayed<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>.
+Before azathioprine or 6-mercaptopurine, check thiopurine methyltransferase activity, because low activity raises toxicity<span class="study-source-link"> (Harrison 22e, pp. 2408, 2565, 2025)</span>. Then monitor the complete blood count regularly, since marrow suppression is often delayed<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>.
 
-Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>.
+Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>. Never combine allopurinol with azathioprine: the result may be severe bone marrow suppression<span class="study-source-link"> (Harrison 22e, p. 3631)</span>.
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 
@@ -315,9 +315,9 @@ Abrupt severe pain after months of cramps following meals and weight loss sugges
 Colon ischemia (CI) is the commonest intestinal vascular disorder in older adults. It spans transient ischemic colitis, gangrene, and fulminant pancolitis. SMA and inferior mesenteric artery collaterals include the marginal artery of Drummond, central anastomotic artery, and arc of Riolan. Prolonged low flow induces persistent vasoconstriction.
 
 About **90%** of patients are older than 60 and have widespread atherosclerosis. Up to 10% have colon cancer, stricture, or diverticulitis. Most cases lack identifiable vascular occlusion (<a href="?chapter=84#book-table-84-11">Table 84-11</a>). Recognized precipitants include (<a href="?chapter=84#book-table-84-12">Table 84-12</a>):
-- Cardiac arrhythmia, shock, and thromboembolism.
-- Vasculitis, hypercoagulability, and volvulus.
-- Drugs: digitalis, estrogens, vasopressin, pseudoephedrine, cocaine, NSAIDs, saline laxatives, and psychotropic agents.
+- Cardiac arrhythmia, shock, thromboembolism, and cholesterol emboli.
+- Vasculitis, hypercoagulability, volvulus, and strangulated hernia.
+- Drugs: digitalis, gold, sumatriptan, methamphetamine, imipramine, estrogens, vasopressin, pseudoephedrine, cocaine, NSAIDs, saline laxatives, and psychotropic agents.
 
 Patients typically develop mild crampy left lower quadrant pain. Bloody diarrhea or hematochezia with minimal blood loss follows within 24 hours. Severe pain is unusual and may indicate transmural necrosis, whereas major bleeding points to another source.
 
@@ -327,7 +327,7 @@ The sigmoid colon is affected in 50% to 60% of cases and the rectum in under 10%
 
 For sudden pain and bloody diarrhea, obtain abdominal and pelvic CT with oral and intravenous contrast per the American College of Gastroenterology (ACG) 2015 guidelines. Look for wall thickening, thumbprinting, or pneumatosis. Obtain urgent multiphasic CT angiography and surgical advice if severe wall changes, laboratory inflammation, renal impairment, or instability suggest acute mesenteric ischemia.
 
-Defer colonoscopy acutely to avoid perforation. Perform gentle examination with minimal insufflation at **24 to 48 hours**, when mucosal blebs and ulceration are visible.
+Defer colonoscopy acutely to avoid perforation, and leave it out with signs of peritonitis, gangrene or pneumatosis. If it is safe, perform gentle examination with minimal insufflation at **24 to 48 hours**, when mucosal blebs and ulceration are visible.
 
 ### Severity and management
 
@@ -415,7 +415,9 @@ Tagged red cell scintigraphy detects bleeding above **0.1 mL/min** and is positi
 
 Vascular ectasias are age-related degenerated submucosal veins, probably caused by repeated low-grade obstruction from tension in the colonic wall<span class="study-source-link"> (<a href="?chapter=84#book-figure-84-5">Figure 84-5</a>)</span>. They occur typically in the cecum and proximal ascending colon. They are found in up to **25%** of people over 60 without symptoms, and are typically multiple and under 5 mm, so finding one does not prove it bled.
 
-Bleeding is painless and typically chronic or only occasionally hemodynamically significant <span class="study-source-link">(Harrison 22e, p. 318)</span>. Endoscopic options include electrocoagulation, injection, heater probe, and argon plasma coagulation. Patients with bleeding ectasias and aortic stenosis (**Heyde syndrome**) appear to benefit from aortic valve replacement <span class="study-source-link">(Harrison 22e, p. 318)</span>.
+With diverticular bleeding, ectasias cause most significant lower GI bleeds in older adults, and the two can look alike (Hazzard). Harrison: bleeding is painless, typically chronic, and only occasionally hemodynamically significant <span class="study-source-link">(Harrison 22e, p. 318)</span>.
+
+Endoscopic options include electrocoagulation, injection, heater probe, and argon plasma coagulation. Patients with bleeding ectasias and aortic stenosis (**Heyde syndrome**) appear to benefit from aortic valve replacement <span class="study-source-link">(Harrison 22e, p. 318)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1311">Hazzard p. 1311–1313</a>; Harrison 22e, p. 318 (vascular ectasias), p. 319 (nonbloody nasogastric aspirate)</p>
 
@@ -424,6 +426,7 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 - Segmental colitis associated with diverticulosis (SCAD) is expanded as "associated with diverticulitis" on p. 1303, whereas its cited source uses "diverticulosis".
 - The vancomycin retention enema is printed as "500 mg in 100 mg normal saline" instead of milliliters for the saline volume (the 500 mg dose is correct) [p. 1305].
 - Table 84-10 misprints glucose-6-phosphate dehydrogenase (G6PD) as "glucose-6-phosphatase dehydrogenase" (p. 1307).
+- Table 84-9 lists linear ulcers under ulcerative colitis, whereas the text gives them to Crohn disease [pp. 1306, 1307].
 - Table 84-9 states that ulcerative colitis depth is mucosal (p. 1306), whereas the text describes it as involving the mucosa and submucosa (p. 1308).
 - Table 84-8 lists "sulfadiazine" among other anti-inflammatory drugs for microscopic colitis (p. 1306); the aminosalicylate meant is presumably sulfasalazine, which this Summary names.
 - Table 84-13 for moderate colon ischemia misprints serum sodium as "> 136 mEq/L" (should be < 136 mmol/L), omits a comparison sign on the white blood cell row ("15 cells/mm³"), and misspells pneumatosis (p. 1311).
@@ -432,7 +435,7 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg. | <span class="study-source-link"><a href="?chapter=84#p1311">p. 1311</a></span> · <span class="exam-chip">2023</span> |
+| Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg. | <span class="study-source-link"><a href="?chapter=84#p1310">p. 1310</a>, <a href="?chapter=84#p1311">p. 1311</a>, <a href="?chapter=87#p1361">p. 1361</a>, <a href="?chapter=87#p1362">p. 1362</a></span> · <span class="exam-chip">2023</span> |
 | Cancer surveillance in colitis | First colonoscopy 8 to 10 years after onset, then every 1 to 3 years.<br>Ulcerative colitis: cancer risk 2% at 10 years, 18% at 30.<br>Stop when life expectancy is below 10 years. | <span class="exam-chip">2024</span> |
 | First C. difficile infection | Oral vancomycin 125 mg four times a day for 10 days, or fidaxomicin 200 mg twice daily.<br>Now fidaxomicin first. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a>, AGA 2026</span> |
 | Fulminant C. difficile (shock, ileus, megacolon) | Oral vancomycin 500 mg four times a day.<br>Plus intravenous metronidazole 500 mg every 8 hours. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a></span> |

@@ -14,7 +14,9 @@ Deficits begin subtly in the late 30s to early 40s in men, and women match men i
 
 Ask whether speech becomes unintelligible in groups and whether the patient avoids social gatherings. The short Hearing Handicap Inventory for the Elderly (HHIE-S) measures perceived everyday difficulty. A gradual bilateral history supports a presumptive diagnosis once other causes are excluded.
 
-Bedside screening uses a whispered-voice test or audioscope, and otoscopy checks for obstructing cerumen. Pure-tone audiometry measures thresholds across frequencies up to **8000 hertz (Hz)** to separate sensorineural from conductive loss. A clinic screen alone cannot define the degree or type of impairment.
+Bedside screening uses a whispered-voice test or audioscope, and otoscopy checks for obstructing cerumen. Pure-tone audiometry measures thresholds across frequencies up to **8000 hertz (Hz)**, by air and by bone, to separate sensorineural from conductive loss.
+
+A screening test in a geriatric clinic can establish the diagnosis (credited in 2024), but alone it cannot define the degree or type of impairment.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493, 495</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a></p>
 
@@ -36,7 +38,7 @@ Words rich in 3000–8000 Hz consonants are lost first. Examples include **ספ�
 
 ### Audiograms and speech in noise
 
-Audiograms plot frequency from 250 to 8000 Hz horizontally and decibel intensity downward. Normal thresholds sit at 0–25 dB, and mild loss sits at 25–30 dB. Thresholds of **70 dB or higher** render average speech inaudible without amplification or an implant.
+Audiograms plot frequency from 250 to 8000 Hz horizontally and decibel intensity downward. Normal thresholds sit at 0–25 dB, and mild loss sits at 25–30 dB (Hazzard; the WHO average counts as mild from 20 dB). Thresholds of **70 dB or higher** render average speech inaudible without amplification or an implant.
 
 Figure 34-5 contrasts three classic audiogram patterns. Panel A shows bilateral sloping high-frequency loss, and panel B shows a flat loss. Panel C shows a unilateral notch from noise exposure.
 
@@ -48,7 +50,7 @@ Two listeners with identical pure-tone thresholds can differ sharply in noisy ro
 
 Permanent hair-cell loss limits spontaneous recovery. In mice, seemingly transient noise exposure can leave lasting synaptic injury, and strains lose hearing at different ages. Candidate mechanisms include oxidative stress, mitochondrial injury, and microvascular change, though animal models differ from human aging.
 
-Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care.
+Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Regular exercise and a healthy diet may help too. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p491">Hazzard pp. 490–491, 497–501</a></p>
 
@@ -65,7 +67,7 @@ Post-implant understanding requires practice and depends on neural function and 
 **Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
 
 ```flow
-The patient has trouble hearing speech in noise. Screen with the HHIE-S -> Do pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex and word recognition. -> Fit a digital hearing aid, which improves hearing up to about 3000 Hz. -> Is the four-frequency pure-tone average at least 60 dB in one or both ears, with poor speech understanding despite hearing aids?
+The patient has trouble hearing speech in noise. Screen with the HHIE-S -> Do pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex and word recognition. -> Fit a digital hearing aid, which improves hearing up to about 3000 Hz. -> Is the four-frequency pure-tone average at least 60 dB in one or both ears, with poor speech understanding despite hearing aids, or the sentence score below 60% in the poorer ear?
 yes: Refer for a cochlear implant evaluation. An implant stimulates the auditory nerve directly.
 no: Improve the fit of the aid and its use. Test with QuickSIN, speak slowly and reduce background noise
 ```
@@ -120,8 +122,8 @@ The World Health Organization (WHO) grades hearing by the **four-frequency pure-
 | 35 to under 50 dB | Moderate | May struggle in quiet; difficulty in background noise |
 | 50 to under 65 dB | Moderately severe | Hears raised voices; struggles with conversation |
 | 65 to under 80 dB | Severe | Does not hear most conversational speech |
-| 80 to under 95 dB | Profound | Conversational speech cannot be heard |
-| 95 dB or more | Complete | Complete loss of conversational speech |
+| 80 to under 95 dB | Profound | In quiet, extreme difficulty even with raised voices; in noise, conversational speech cannot be heard |
+| 95 dB or more | Complete | Cannot hear speech or most sounds around him |
 
 **How to read WHO PTA4 hearing loss grades**
 
@@ -223,7 +225,7 @@ Hearing deficit at exposures <1 s | 140 | p. 494
 
 **Speech frequency bands and clinical effects when lost**
 
-| Speech component (Table 34-2) | Frequency band | Clinical consequence when lost |
+| Speech component (Table 34-2) | Frequency band | What it means |
 |---|---|---|
 | Spoken vowels | 500–750 Hz | Carries loudness and syllable timing |
 | /c/, /p/, /ch/, /g/, /h/, /sh/ | 1000–2000 Hz | Preserves quiet conversation (e.g. *shalom*) |
@@ -285,11 +287,11 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Speech sounds by frequency | 3000 to 8000 Hz: f, k, s, t, th. These are lost first.<br>1000 to 2000 Hz: sh. Quiet conversation relies here.<br>Vowels, 500 to 750 Hz, last longer. | <span class="study-source-link"><a href="?chapter=34#p495">p. 495</a></span> · <span class="exam-chip">2025</span> |
+| Speech sounds by frequency | 3000 to 8000 Hz: f, k, s, t, th. These are lost first.<br>1000 to 2000 Hz: c, p, ch, g, h, sh. Quiet conversation relies here.<br>Vowels, 500 to 750 Hz, last longer. | <span class="study-source-link"><a href="?chapter=34#p494">p. 494</a></span> · <span class="exam-chip">2025</span> |
 | Cochlear implant evaluation | Speech stays unclear despite fitted hearing aids, and the four-frequency average (PTA4) is 60 dB or higher.<br>Hazzard: sentence score below 60% in the poorer ear. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a>, Lin, NEJM 2024</span> · <span class="exam-chip">2026</span> |
-| Heredity in age-related hearing loss | About 55% of it can be attributed to heredity.<br>Many genes share it. | <span class="study-source-link"><a href="?chapter=34#p489">p. 489</a></span> · <span class="exam-chip">2024</span> |
-| When to refer hearing loss | Sudden sensorineural loss: ideally within 3 days, for early glucocorticoids.<br>Also ear drainage, vertigo, unremitting tinnitus, or asymmetric loss. | <span class="study-source-link">Lin, NEJM 2024</span> |
-| Hearing number (PTA4) grades | Better-ear average at 500, 1000, 2000 and 4000 Hz.<br>Normal under 20 dB, mild from 20, moderate from 35, moderately severe from 50, severe from 65, profound from 80. | <span class="study-source-link">Lin, NEJM 2024</span> · <span class="exam-chip">2026</span> |
+| Heredity in age-related hearing loss | About 55% of it can be attributed to heredity.<br>Many genes share it. | <span class="study-source-link"><a href="?chapter=34#p489">p. 489</a>, <a href="?chapter=34#p490">p. 490</a></span> · <span class="exam-chip">2024</span> |
+| When to refer hearing loss | Sudden sensorineural loss: ideally within 3 days, for early glucocorticoids.<br>Also ear drainage, abnormal otoscopy, vertigo, unremitting tinnitus, or fluctuating or asymmetric loss. | <span class="study-source-link">Lin, NEJM 2024</span> |
+| Hearing number (PTA4) grades | Better-ear average at 500, 1000, 2000 and 4000 Hz.<br>Normal under 20 dB, mild from 20, moderate from 35, moderately severe from 50, severe from 65, profound from 80, complete from 95. | <span class="study-source-link">Lin, NEJM 2024</span> · <span class="exam-chip">2026</span> |
 | Which hearing aid | Over the counter: generally up to about 60 dB.<br>Prescription: about 20 to 90 dB. | <span class="study-source-link">Lin, NEJM 2024</span> |
 | Audiogram levels in Hazzard | Normal is about 0 to 25 dB. 25 to 30 dB suggests mild loss.<br>At 70 dB or more, average speech is inaudible without aids or an implant. | <span class="study-source-link"><a href="?chapter=34#p496">p. 496</a></span> |
 | Hearing loss and aid use in old age | About 44% in the 60s, 66% at 70 to 79, and 90% after age 80.<br>Only 10% to 30% of eligible older adults keep wearing an aid. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a>, <a href="?chapter=34#p490">p. 490</a></span> |

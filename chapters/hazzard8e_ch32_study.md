@@ -54,7 +54,7 @@ For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 
 
 Older adults lose teeth from dental caries and periodontal disease, **not aging itself**. Recent cohorts keep more natural teeth into late life. Consequently, more teeth stay at risk for recurrent coronal decay, root surface caries, and periodontitis.
 
-The periodontal ligament and alveolar bone anchor each tooth around central nonmineralized dental pulp. This pulp contains vessels, nerves, lymphatics, and stem cells. Three mineralized layers surround the pulp and decline in hardness from the crown inward.
+The periodontal ligament and alveolar bone anchor each tooth around central nonmineralized dental pulp. This pulp contains vessels, nerves, lymphatics, and stem cells. Dentin surrounds the pulp. Enamel covers it on the crown, and cementum on the root. The hardest is enamel, then dentin, then cementum.
 
 **Tooth layer mineralization and caries vulnerability comparison**
 
@@ -74,7 +74,7 @@ Root cementum (approximately) | 50% | p. 455
 
 ### Caries types, risk factors, and prevention
 
-**Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings. Root caries develop when gum recession exposes vulnerable cementum. *Streptococcus mutans*, other oral streptococci, *Actinomyces*, and lactobacilli form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
+**Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings. Root caries develop when gum recession exposes vulnerable cementum. Mainly *Streptococcus mutans*, but also other oral streptococci, *Actinomyces*, and lactobacilli, form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
 
 Untreated lesions appear orange to dark brown. They cause pain, chewing difficulty, poor nutrition, head-and-neck space infections, and septicemia. Root caries risk rises with these factors:
 - Advancing age and low fluoride exposure
@@ -103,14 +103,14 @@ Untreated periodontitis has been reported to interfere with glycemic control in 
 
 Oropharyngeal colonization from periodontitis raises **aspiration pneumonia** risk. Risk rises sharply in vulnerable patients with these factors:
 - Older age, immunocompromise, or deteriorating health
-- Mechanical ventilation or feeding tubes
+- Mechanical ventilation, feeding problems or feeding tubes
 - Poor oral hygiene or wearing dentures during sleep
 
 Debilitated older patients without adequate oral hygiene care are highly susceptible to aspiration pneumonia (<a href="?chapter=32#p456">p. 456</a>), so daily oral hygiene remains essential.
 
 ### Plaque control and periodontal medications
 
-**Mechanical plaque control** is foundational for periodontal care. Brush for 2 minutes twice daily and floss daily. Offer electric toothbrushes to patients with arthritis or cognitive impairment. Follow daily hygiene with professional scaling, root planing, local debridement, pharmacologic adjuncts, or surgery.
+**Mechanical plaque control** is foundational for periodontal care. Brush for 2 minutes twice daily and floss daily. Offer electric toothbrushes to patients with arthritis, motor disorders or cognitive impairment. Follow daily hygiene with professional scaling, root planing, local debridement, pharmacologic adjuncts, or surgery.
 
 Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatments, below.
 
@@ -168,11 +168,13 @@ Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 3
 Feel the major salivary glands, press them to see whether saliva comes out of the ducts, and test with mild citric acid or lemon juice -> Stop or switch the drugs that dry the mouth, or lower or split their doses
 Does the salivary gland still work?
 yes: First try sugar-free mints or candies, or sugar-free gum. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID
-no: Give saliva substitutes, rinses and moisturizing gels, and frequent sugar-free drinks without gas
+no: Give saliva substitutes, rinses and moisturizing gels, and frequent drinks without sugar, caffeine and gas
 Protect the teeth and the mucosa: topical fluoride, brushing at least twice daily, a balm for the lips, and dentures out overnight
 ```
 
-Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower in hepatic impairment<span class="study-source-link"> (US label, 2024)</span>. In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
+Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment, and do not give it in severe impairment<span class="study-source-link"> (US label, 2024)</span>.
+
+In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Shiboski et al., Arthritis Rheumatol 2017; Carsons et al., 2016</p>
 
@@ -239,9 +241,9 @@ Reserve immunomodulators for confirmed immunologic disease rather than unexplain
 
 | Formulation | Agents and dosing | Administration notes |
 | :--- | :--- | :--- |
-| Topical corticosteroid gels | Fluocinonide 0.05%, triamcinolone acetonide 0.1%, or clobetasol propionate 0.05% | Apply 3 times daily and at bedtime; custom tray for gingiva; can mix 1:1 with orabase |
-| Oral rinses | Dexamethasone elixir 0.5 mg/5 mL or diphenhydramine elixir 12.5 mg/5 mL | Rinse and spit 10 mL 4 times daily for 5 minutes; can mix 1:1 with sucralfate, Kaopectate, or Maalox |
-| Systemic therapy | Prednisone 5-mg tablets and azathioprine 50 mg twice daily | Individualize taper and steroid-sparing dose to severity and comorbidities |
+| Topical corticosteroid gels | Fluocinonide 0.05%, triamcinolone acetonide 0.1%, or clobetasol propionate 0.05% | Apply 3 times daily and at bedtime; custom tray for gingiva; can mix 1:1 with orabase; taper by clinical response |
+| Oral rinses | Dexamethasone elixir 0.5 mg/5 mL or diphenhydramine elixir 12.5 mg/5 mL | Rinse and spit 10 mL 4 times daily for 5 minutes; can mix 1:1 with sucralfate, Kaopectate, or Maalox; taper by clinical response |
+| Systemic therapy | Prednisone 5-mg tablets: 12 every other day, reduced by 2 tablets every other day. Azathioprine 50 mg twice daily | Individualize taper and steroid-sparing dose to severity and comorbidities |
 
 ### Oral and pharyngeal cancer
 
@@ -308,11 +310,13 @@ Hazzard notes that antibiotic premedication is often considered for endocarditis
 
 > Current practice (not the book): Exam: antibiotics are often considered for endocarditis risk, heart murmurs, joint replacement, autoimmune disease, or chemotherapy. Now: only for the highest-risk hearts, such as a prosthetic valve or previous endocarditis; not for murmurs or prosthetic joints. <span class="study-source-link">— ESC, 2023; Rademacher et al., Acta Orthop, 2017</span>
 
+After complications of a joint replacement antibiotics may be considered before the dentist <span class="study-source-link">(Harrison 22e, p. 266)</span>.
+
 **Endocarditis antibiotic prophylaxis criteria and dental regimens**
 
 | Prophylaxis element | Specific criteria or regimen |
 | :--- | :--- |
-| Highest-risk cardiac conditions | Prior infective endocarditis;<br>prosthetic valves (surgical or transcatheter) or prosthetic valve repair material;<br>untreated cyanotic congenital heart disease, or repair with shunts, conduits, or residual defects;<br>ventricular assist devices.<br>Consider it after transcatheter mitral or tricuspid repair;<br>it may be considered after heart transplant |
+| Highest-risk cardiac conditions | Prior infective endocarditis;<br>prosthetic valves (surgical or transcatheter) or prosthetic valve repair material;<br>untreated cyanotic congenital heart disease, or repair with shunts, conduits, or residual defects;<br>the first 6 months after a complete repair or a closure device (septal defect, left atrial appendage);<br>ventricular assist devices.<br>Consider it after transcatheter mitral or tricuspid repair;<br>it may be considered after heart transplant |
 | Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies;<br>scaling and root canal treatment.<br>Other situations do not need it |
 | Standard adult oral regimen (30–60 min prior) | Amoxicillin 2 g orally |
 | Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
@@ -326,7 +330,7 @@ Many frail older adults already need dental care upon nursing-home entry. Commun
 
 A Delphi consensus defines the top oral-health priorities in long-term care. Staff and clinicians should focus on these core goals:
 - Freedom from oral pain, preventing mouth infections, and emergency dental access
-- Preventing aspiration of teeth or appliances and preventing eating problems
+- Preventing aspiration of teeth or appliances, eating problems, and discomfort from loose teeth or sore gums
 - Daily mouth care, thorough daily brushing, staff capability, and early recognition
 
 Ideal oral hygiene occurs on waking, after meals, and at bedtime. When assistance is available, perform mouth care **at least twice daily**. For arthritis or weak grip, offer an electric toothbrush. You can also enlarge handles with taped sponge, a slit tennis or racquet ball, or a bicycle grip.
@@ -351,7 +355,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 | Dental antibiotic against endocarditis | Amoxicillin 2 g, 30 to 60 minutes before, only for the highest-risk heart conditions.<br>Clindamycin is no longer recommended. | <span class="study-source-link">ESC 2023, AHA 2026</span> |
 | Prophylaxis with penicillin allergy | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC 2023</span> |
 | Drug treatment of a dry mouth | If gland function remains: pilocarpine 5 mg thrice daily and at bedtime.<br>Or cevimeline 30 mg thrice daily. | <span class="study-source-link"><a href="?chapter=32#p458">p. 458</a></span> |
-| Mouth care every day | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p466">p. 466</a></span> |
+| Mouth care every day | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p458">p. 458</a>, <a href="?chapter=32#p466">p. 466</a></span> |
 | Jaw osteonecrosis | From drugs: jawbone that stays exposed for more than 8 weeks. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
 | Working dentition | At least 20 teeth are needed for a functional dentition. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
 | Narrow mouth opening with pain | Under 40 mm between the incisors suggests a temporomandibular disorder. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
@@ -376,7 +380,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 ## Test yourself
 
-No past exam questions are mapped to Chapter 32 in the 2020–2026 official reference list.
+No past exam questions are mapped to Chapter 32 in the 2020–2026 official reference list. One official question (June 2022) stands here; the list gives another book for it.
 
 <details class="study-self-check" data-check-key="32s:1"><summary>Which oral functions can influence health beyond the appearance of the teeth?</summary>
 

@@ -32,7 +32,7 @@ With two of the three the pain is called atypical, with one or none non-cardiac.
 
 | The patient | The test |
 |---|---|
-| **Can exercise, normal resting ECG, no stent or bypass** | Exercise ECG. If he is unfit, a slower protocol, or a drug with imaging. |
+| **Can exercise, normal resting ECG, no stent or bypass** | Exercise ECG, when the likelihood is low to intermediate; when it is higher, exercise or a drug with imaging. If he is unfit, a slower protocol, or a drug with imaging. |
 | **Can exercise, but the resting ECG is abnormal:** a pacemaker rhythm, left bundle branch block, ST depression, a thick ventricle with strain, preexcitation | Exercise **with imaging:** echocardiography or nuclear perfusion |
 | **Can exercise, had a stent or a bypass** | Exercise **with imaging** |
 | **Cannot exercise** | **A drug with imaging:** dobutamine, adenosine or dipyridamole |
@@ -73,7 +73,7 @@ Before an operation the same choice of test holds: <a href="?chapter=27s&amp;foc
 **Memory hook:** "**Stable** is **chronic**, **moving** is **acute**, **moving plus ischemia** is **infarction**."
 
 - **Type 1:** a plaque tears and a clot forms on it. Give drugs against the clot and send him to catheterization.
-- **Type 2:** too little oxygen for the demand, as in sepsis, bleeding or anemia, a fall or a jump in blood pressure, a fast arrhythmia, lung disease or heart failure. A spasm or an embolus in the artery belongs here too. **Treat the cause.**
+- **Type 2:** too little oxygen for the demand, as in sepsis, bleeding or anemia, a fall or a jump in blood pressure, a fast arrhythmia, lung disease or heart failure. A spasm, an embolus, a dissection or a fixed narrowing of the artery belongs here too. **Treat the cause.**
 
 About 30% of patients with an infarction come with another acute illness.
 
@@ -81,7 +81,7 @@ About 30% of patients with an infarction come with another acute illness.
 
 The ECG of an old patient may show little: T waves turned down, or ST depression.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1136">Hazzard p. 1136</a>, <a href="?chapter=74#p1139">p. 1139</a>; <a href="?chapter=74#book-figure-74-3">Figure 74-3</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1136">Hazzard p. 1136</a>, <a href="?chapter=74#p1138">p. 1138</a>, <a href="?chapter=74#p1139">p. 1139</a>; <a href="?chapter=74#book-figure-74-3">Figure 74-3</a>.</p>
 
 ## An acute infarction: the artery, and the drugs of the first day
 
@@ -163,7 +163,7 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 
 **He bleeds easily:** ticagrelor can be changed to clopidogrel after the first month<span class="study-source-link"> (ESC, 2023)</span>.
 
-**Two such drugs together in old age:** add a proton pump inhibitor<span class="study-source-link"> (ESC, 2024)</span>. Beside clopidogrel **not omeprazole or esomeprazole,** which block it. Pantoprazole can be used<span class="study-source-link"> (Hazzard p. 1324)</span>.
+**Two such drugs together in old age:** add a proton pump inhibitor<span class="study-source-link"> (ESC, 2024)</span>. Beside clopidogrel **not omeprazole or esomeprazole,** which block it. Pantoprazole is not forbidden, but its safety is not proven<span class="study-source-link"> (Hazzard p. 1324)</span>.
 
 **Ramipril 10 mg a day** lowered coronary death by 26% in 5 years, and helped more from age 65.
 
@@ -190,7 +190,7 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 
 ## Aspirin and statins: who needs them?
 
-**With vascular disease he needs both, at any age.** One exception: when he takes an anticoagulant for good, aspirin stops 12 months after the infarction. Without vascular disease, above age 75, neither is proven.
+**With vascular disease he needs both, at any age.** One exception: when he takes an anticoagulant for good, aspirin stops after a week, at most a month, and clopidogrel 12 months after the infarction. Without vascular disease, above age 75, neither is proven.
 
 **Exam:** four independent patients have an LDL of 160. A woman of 89 with a stent, a man of 75 with diabetes and a woman of 79 with leg artery disease need a statin. **The man of 86 with hypertension who smokes does not.**
 
@@ -209,7 +209,7 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 | **An infarction, a stent, an ischemic stroke or leg artery disease** | **Yes, at any age.** A moderate dose helps after 75 too. A high dose goes on if he tolerates it. |
 | **Diabetes, age 40 to 75** | Yes, at least a moderate dose<span class="study-source-link"> (ADA, 2027)</span> |
 | **Above 75 without vascular disease** | **Exam:** no proven benefit. **Now:** a moderate dose may be reasonable if he is likely to live 2.5 years or more<span class="study-source-link"> (ACC/AHA, 2026)</span>. |
-| **Losing function, frail, or with a short time to live** | Stopping is reasonable. |
+| **Losing function, frail, or with a short time to live** | Stopping may be reasonable. |
 
 **It takes time to help:** at 50 to 75 without vascular disease, 100 people take a statin for at least 2.5 years to spare one of them an event. So stop it when he has only months to live.
 
@@ -236,9 +236,9 @@ The Israel Medical Association also advises against it as a routine<span class="
 
 - **From age 70** a healthy person's risk is read from SCORE2-OP. It takes his age, smoking, systolic pressure and cholesterol. The result is his risk of a fatal or nonfatal cardiovascular event in 10 years, the percent in the table.
 - **His kidneys can put him higher:** an eGFR of 30 to 59 is high risk, below 30 very high.
-- **Diabetes too:** 10 years or more is high risk. With damage to kidneys, eyes or nerves it is very high.
+- **Diabetes too:** 10 years or more, or one more risk factor, is high risk. With damage to kidneys, eyes or nerves, or with three major risk factors, it is very high.
 - **Above 75 without vascular disease** first decide whether he should take a statin at all. Only then use this table.
-- **After a second event within 2 years** aim below 40 mg/dL<span class="study-source-link"> (ESC, 2023)</span>.
+- **After a second event within 2 years** on the highest statin dose he tolerates, a goal below 40 mg/dL may be considered<span class="study-source-link"> (ESC, 2023)</span>.
 
 **Step by step, with vascular disease**
 
@@ -252,7 +252,7 @@ The Israel Medical Association also advises against it as a routine<span class="
 |---|---|---|
 | **Bempedoic acid** 180 mg a day | He cannot take any statin: 13% fewer events. | Gout and gallstones. Not with simvastatin above 20 mg. |
 | **Icosapent ethyl** 2 g twice a day | Triglycerides of 135 to 499 mg/dL in spite of a statin | It treats triglycerides, not LDL. |
-| **Inclisiran** | Injected every 3 to 6 months, lowers LDL by about 50% | Not yet proved to prevent events |
+| **Inclisiran** | Injected at the start, after 3 months, then every 6 months; lowers LDL by about 50% | Not yet proved to prevent events |
 
 > Current practice (not the book): Exam: only statins, alone or with ezetimibe or a PCSK9 inhibitor, are proven for secondary prevention; now: also bempedoic acid if statins are not tolerated, and icosapent ethyl if triglycerides stay high on a statin. <span class="study-source-link">— ESC/EAS, 2025; Harrison 22e, pp. 3250–3251, 2025</span>
 
@@ -300,7 +300,7 @@ A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (
 
 ## The frail patient and his wishes
 
-**Frailty doubles the risk** of death, bleeding, stroke and readmission in the year after an infarction. PCI still helps a frail patient with an infarction to live longer, and in recent studies he had no more complications from it than others.
+**Frailty doubles the risk** of death, bleeding, stroke, dialysis and readmission in the year after an infarction. PCI still helps a frail patient with an infarction to live longer, and in recent studies he had no more complications from it than others.
 
 **Four things tell who may die within 6 months** after an infarction from age 75: poor hearing, poor walking, weight loss, and his own word that his health is bad.
 
@@ -355,7 +355,7 @@ A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (
 | When to choose bypass surgery | Ejection fraction under 35% with viable muscle.<br>Left main disease, or diabetes with multivessel disease. | <span class="study-source-link"><a href="?chapter=74#p1144">p. 1144</a></span> |
 | Early invasive care in NSTEMI | Death or MI at 30 days fell by 44% from age 65, and by 56% after 75. | <span class="study-source-link"><a href="?chapter=74#p1144">p. 1144</a></span> |
 | Statin above age 75 | With vascular disease: yes, at any age. Without it: no proven benefit.<br>Now a moderate dose may be reasonable without it too, if he is likely to live 2.5 years or more.<br>A moderate dose: atorvastatin 10 to 20 mg or rosuvastatin 5 to 10 mg a day. A high one: atorvastatin 40 to 80 mg or rosuvastatin 20 to 40 mg. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a>, <a href="?chapter=74#p1142">p. 1142</a>, ACC/AHA 2026</span> · <span class="exam-chip">2022</span> |
-| LDL goal with vascular disease | Below 55 mg/dL, and at least half of where it began.<br>After a second event within 2 years: below 40 mg/dL. | <span class="study-source-link">ESC 2023, ESC/EAS 2025</span> |
+| LDL goal with vascular disease | Below 55 mg/dL, and at least half of where it began.<br>After a second event within 2 years on the highest statin dose: below 40 mg/dL may be considered. | <span class="study-source-link">ESC 2023, ESC/EAS 2025</span> |
 | Aspirin dose for secondary prevention | 81 mg daily. Above 150 mg/day bleeding rises without added efficacy. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> |
 | Creatinine clearance in acute coronary syndrome | Calculate it in every patient from age 75.<br>A fall of 10 mL/min raises in-hospital mortality as much as 10 more years of age. | <span class="study-source-link"><a href="?chapter=74#p1147">p. 1147</a></span> |
 | Pretest probability and testing | Above 20% to 70%: stress testing helps most.<br>Higher: catheterization can come first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a></span> |

@@ -69,7 +69,9 @@ FRAX counts prednisone as 2.5 to 7.5 mg a day. Above 7.5 mg raise the risk of a 
 
 FRAX uses only the hip. When the **spine** is worse, raise the risk of a major fracture by 10% for each point between the two T-scores, rounded<span class="study-source-link"> (UK guideline, 2024)</span>.
 
-**Watch her walk**, because most of these bones break in a fall. She falls easily when she walks slower than 0.8 m/s, needs more than 14 seconds for Timed Up and Go, or cannot hold a semi-tandem stand for 10 seconds. The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">walking tests by purpose</a>.
+**Watch her walk**, because most of these bones break in a fall. She falls easily when she walks slower than 0.8 m/s, needs more than 14 seconds for Timed Up and Go, or cannot hold a semi-tandem stand for 10 seconds or stand on one leg for 5, or has fewer than 19 points in the performance-oriented mobility assessment.
+
+The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">walking tests by purpose</a>.
 
 The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, walking across a room, getting up from a chair, climbing 10 steps, and falls in the last year.
 
@@ -85,7 +87,9 @@ The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, w
 
 Wait about 2 years between two scans. A change below 3% to 6% at the hip or 2% to 4% at the spine may be only the error of the scan<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>.
 
-In Israel the health basket covers DXA every **5 years** over age 60, and every 2 years over age 50 with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or treatment with alendronate, risedronate, or raloxifene (in men, alendronate)<span class="study-source-link"> (National Health Insurance Law, second schedule, 2026)</span>.
+In Israel the health basket covers DXA every **5 years** over age 60, and every 2 years over age 50 with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or treatment with alendronate, risedronate, or raloxifene (in men, alendronate).
+
+DXA is covered at any age, as often as needed, after 3 months or more of a glucocorticoid or with a disease that raises the risk of osteoporosis<span class="study-source-link"> (National Health Insurance Law, second schedule, 2026)</span>.
 
 **Turnover markers in the blood** do not find osteoporosis. They tell you from 6 weeks on whether she takes her drug. With an antiresorptive they fall, the resorption markers first and the formation markers months later. With teriparatide they rise.
 
@@ -115,9 +119,9 @@ In Israel the health basket covers DXA every **5 years** over age 60, and every 
 
 **Drugs that take bone:** glucocorticoids, too much thyroxine, proton pump inhibitors, antiseizure drugs, methotrexate, cyclosporine, long treatment with heparin. Injections that stop testosterone in prostate cancer (LHRH agonists) speed the loss three- to fourfold.
 
-Diabetes of both types goes with osteoporosis too. A mild vitamin D deficiency gives osteoporosis rather than osteomalacia. Lying in bed takes bone and muscle, so get every patient in hospital up early.
+Diabetes of both types goes with osteoporosis too. A mild to moderate vitamin D deficiency may give osteoporosis rather than osteomalacia. Lying in bed takes bone and muscle, so get every patient in hospital up early.
 
-**More than 300 mg of calcium in the urine of 24 hours**, on a normal diet and a week without supplements, is hypercalciuria. A thiazide lowers it<span class="study-source-link"> (Harrison 22e, p. 3299)</span>.
+**More than 300 mg of calcium in the urine of 24 hours**, on a normal diet and a week without supplements, is hypercalciuria. When the kidney leaks calcium, a thiazide lowers it<span class="study-source-link"> (Harrison 22e, p. 3299)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–769</a>; <a href="?chapter=51#book-table-51-3">Table 51-3</a>; Harrison 22e, pp. 3296, 3299.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4b4661426332a286351b76b3">Asked 1x · 2025</a></p>
@@ -160,8 +164,8 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 Other adverse effects of each drug:
 
-- **Bisphosphonate:** uncommonly ocular inflammation
-- **Denosumab:** uncommonly hypocalcemia, cellulitis or a rash
+- **Bisphosphonate:** commonly stomach and bowel complaints from the tablets, uncommonly ocular inflammation
+- **Denosumab:** uncommonly hypocalcemia, cellulitis or a rash, rarely bacterial infections
 - **Teriparatide:** leg cramps, nausea and dizziness are common
 - **Raloxifene:** uncommonly leg cramps
 
@@ -200,7 +204,7 @@ Other adverse effects of each drug:
 
 **The book** thinks of a pause after 3 to 5 years, at a low or moderate risk. After 6 years, patients who went on broke bones as often as those who stopped.
 
-**Now:** only a bisphosphonate may pause, after 5 years of tablets or 3 years of infusions. **Go on** with a T-score of −2.5 or lower, or after a hip or vertebral fracture, old or new: up to 10 years with tablets or 6 years with infusions<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. The UK guideline goes on for at least 10 years also when the tablets began at 70 or older<span class="study-source-link"> (2024)</span>.
+**Now:** only a bisphosphonate may pause, after 5 years of tablets or 3 years of infusions. **Go on** with a T-score of −2.5 or lower, or after a recent hip or vertebral fracture (for the UK guideline an old one too): up to 10 years with tablets or 6 years with infusions<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. The UK guideline goes on for at least 10 years also when the tablets began at 70 or older<span class="study-source-link"> (2024)</span>.
 
 **A pause is not the end:** judge the risk again every 1 to 2 years, and start again after a new fracture.
 
@@ -230,7 +234,7 @@ Other adverse effects of each drug:
 |---|---|
 | **30 nmol/L (12 ng/mL) or less** | 50,000 units once. Then 3,000 to 4,000 units a day in a nursing home. **Or** 50,000 units once a week for 8 to 12 weeks, then 800 to 1,000 units a day. |
 | **50 nmol/L or less, in a nursing home** | 2,000 units a day. |
-| **Higher** | 1,000 to 4,000 units a day. |
+| **Higher** | 1,000 to 4,000 units a day; in a nursing home above 50 nmol/L at least 800. |
 
 **Aim for 75 nmol/L (30 ng/mL) or more.** On another page the book asks for more than 80. Below 35 nmol/L falls rise by 30%. From age 75 a healthy person can take vitamin D without a blood test<span class="study-source-link"> (Endocrine Society, 2024)</span>.
 
@@ -299,7 +303,7 @@ One cycle of bone remodeling, resorption and then formation, lasts 6 to 9 months
 | Osteonecrosis of the jaw | Exposed bone not healed at 8 weeks.<br>At osteoporosis doses: 0.001% to 0.01%.<br>On oral drugs: 0.02% to 0.06%.<br>A dental checkup should not delay therapy. | <span class="study-source-link"><a href="?chapter=51#p776">p. 776</a>, <a href="?chapter=51#p777">p. 777</a></span> · <span class="exam-chip">2022</span> |
 | Risk of the next fracture | 20% within the first year. A recent fracture counts like 10 more years of age.<br>At the same T-score, age 80 carries over twice the risk of age 50. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a>, <a href="?chapter=51#p770">p. 770</a>, <a href="?chapter=51#p759">p. 759</a>, <a href="?chapter=51#p771">p. 771</a></span> · <span class="exam-chip">2022</span> |
 | Calcium and vitamin D doses | Calcium 1,200 to 1,500 mg/day for postmenopausal women and men over 65.<br>Vitamin D at least 800 IU/day. | <span class="study-source-link"><a href="?chapter=51#p772">p. 772</a>, <a href="?chapter=30#p420">Ch. 30, p. 420</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Vitamin D level and boluses | Below 35 nmol/L, falls rise 30%. Aim for 75 or more; on another page the book asks for more than 80.<br>At 30 nmol/L or less, 50,000 IU once, or once a week for 8 to 12 weeks.<br>Avoid 500,000 IU a year or 60,000 IU a month. | <span class="study-source-link"><a href="?chapter=51#p767">p. 767</a>, <a href="?chapter=51#p773">p. 773</a></span> |
+| Vitamin D level and boluses | Below 35 nmol/L, falls rise 30%. Aim for 75 or more; on another page the book asks for more than 80.<br>At 30 nmol/L or less, 50,000 IU once, or once a week for 8 to 12 weeks.<br>Avoid 500,000 IU a year or 60,000 IU a month. | <span class="study-source-link"><a href="?chapter=51#p767">p. 767</a>, <a href="?chapter=51#p773">p. 773</a>, <a href="?chapter=97#p1540">Ch. 97, p. 1540</a></span> |
 | Zoledronic acid | 5 mg intravenously once a year. Vertebral fractures fall 70%, hip 41%.<br>After hip fracture, deaths were 9.6% versus 13% on placebo. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> |
 | Romosozumab | 210 mg subcutaneously once a month, at most 12 months.<br>Do not start within a year of a myocardial infarction or stroke.<br>Against alendronate, hip fractures were 38% lower. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> |
 | Risedronate and ibandronate | Risedronate cuts vertebral and nonvertebral fractures. It is approved with glucocorticoids.<br>Ibandronate: no proven hip or nonvertebral benefit. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p775">p. 775</a>, <a href="?chapter=51#p774">p. 774</a></span> |

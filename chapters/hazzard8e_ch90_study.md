@@ -114,7 +114,7 @@ PSA density is the PSA divided by the volume of the prostate.
 | **Active surveillance** | Low risk, and he wants a cure if it grows. **Today the first choice there.** | **Exam:** PSA every 3 months, rectal exam every 6, biopsy up to every year |
 | **Operation** | More than 10 years to live, and fit | He may lose urine. |
 | **Radiation from outside** | None of the three things above | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
-| **Seeds (brachytherapy)** | Low risk and a prostate below 60 g | Once, under anesthesia. More trouble when he had a TURP before. |
+| **Seeds (brachytherapy)** | Alone: low risk and a prostate below 60 g. Intermediate risk: together with radiation from outside. High risk: a poor candidate | Once, under anesthesia. More trouble when he had a TURP before. |
 
 **Waiting until it hurts has a price:** more bone pain, fractures, spinal cord compression and blocked ureters.
 
@@ -124,9 +124,9 @@ PSA density is the PSA divided by the volume of the prostate.
 
 > Current practice (not the book): Exam: watchful waiting with at least 5 years to live in low or intermediate risk, 5 years or less in asymptomatic high risk. Now: with under 10 years to live and no complaints, whatever the risk group. <span class="study-source-link">— EAU, 2026</span>
 
-**When does surveillance end?** When the first Gleason number becomes 4 or 5, more cores have cancer, or the PSA doubles in less than 3 years. A quiet PSA does not outweigh a worse biopsy.
+**When does surveillance end?** When the first Gleason number becomes 4 or 5, more cores or more of a core have cancer, or the PSA doubles in less than 3 years. A quiet PSA does not outweigh a worse biopsy.
 
-> Current practice (not the book): Exam: PSA every 3 months, DRE every 6 months, repeat biopsy up to yearly. Now: PSA at least every 6 months, DRE at least yearly, repeat biopsies commonly at years 1, 4 and 7. <span class="study-source-link">— EAU, 2026; AUA/ASTRO, 2022</span>
+> Current practice (not the book): Exam: PSA every 3 months, DRE every 6 months, repeat biopsy up to yearly. Now: PSA at least every 6 months, DRE at least yearly, repeat biopsies commonly at years 1, 4 and 7. <span class="study-source-link">— EAU, 2026</span>
 
 **Hormones beside the radiation:** 4 to 6 months in intermediate risk, 2 to 3 years in high risk (today 18 to 36 months).
 
@@ -187,7 +187,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 | The group | The drugs |
 |---|---|
-| **LHRH agonist** | Leuprolide, goserelin: an injection every 3 to 4 months |
+| **LHRH agonist** | Leuprolide, goserelin, triptorelin: an injection every 3 to 4 months |
 | **LHRH antagonist** | Degarelix (injection), relugolix (tablet).<br>No rise of testosterone at the start. |
 | **First antiandrogens** | Bicalutamide, nilutamide, flutamide: a tablet every day |
 | **Newer antiandrogens** | Enzalutamide, apalutamide, darolutamide |
@@ -207,11 +207,11 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 | What happens | What you do |
 | --- | --- |
-| **Bone gets thin, 2% to 3% a year** | Measure it. Osteopenia or osteoporosis: consider a bisphosphonate by mouth, such as alendronate. High risk of fracture: also denosumab **60 mg every 6 months.** |
+| **Bone gets thin, 2% to 3% a year** | Measure it. Osteopenia or osteoporosis: consider a bisphosphonate by mouth, such as alendronate. High risk of fracture: also denosumab **60 mg every 6 months** when there are no metastases. |
 | **Sugar, weight, heart** | Watch glucose, blood pressure and weight |
-| **Hot flashes, no desire, weak muscles, low mood** | Ask, he will not tell you by himself |
+| **Hot flashes, insomnia, no desire, erectile dysfunction, fluid retention, weak muscles, low mood** | Ask, he will not tell you by himself |
 | **Breasts grow or hurt** | A few radiation treatments stop the growth, but do not undo it |
-| **Liver, with an antiandrogen** | Liver tests after 1 month, then every 3 months |
+| **Liver, with an antiandrogen** | Liver tests after 1 month, then every 3 months. It can also cause nausea, diarrhea or constipation |
 
 > Current practice (not the book): Exam: during androgen deprivation, supplement with 500 mg of calcium and 400 IU of vitamin D daily. Now: total calcium intake 1,000 mg (1,200 mg from age 71) and vitamin D 800 to 1,000 IU daily. <span class="study-source-link">— BHOF, 2022</span>
 
@@ -229,7 +229,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 | **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks |
 | **Renal impairment** | 3.5 to 3.0 mg from a clearance of 60 down, **none below 30** | Allowed, but **below 30 the calcium can fall dangerously** |
 | **Before the first dose** | Dentist | Dentist. Correct a low calcium. |
-| **With every dose** | Creatinine: **no dose when it rose by 0.5 mg/dL.** Calcium 500 mg and vitamin D 400 IU a day. | Calcium and vitamin D. Measure the calcium, above all in the first weeks. |
+| **With every dose** | Creatinine: **no dose when it rose by 0.5 mg/dL,** or by 1.0 if it was 1.4 or more at the start; go on when it is back within 10%. Calcium 500 mg and vitamin D 400 IU a day. | Calcium and vitamin D. Measure the calcium, above all in the first weeks. |
 
 **Both put off fractures and other harm of the bone,** denosumab a little longer than zoledronic acid (about 21 against 17 months). The jaw bone dies in 2% against 1%. Neither drug makes him live longer.
 
@@ -240,7 +240,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 **The pain**
 
 - An anti-inflammatory drug or an opioid. Begin low and give a laxative from the first day.
-- **No anti-inflammatory drug** in renal impairment or beside zoledronic acid, and care with an anticoagulant or a past ulcer.
+- **No anti-inflammatory drug** in renal impairment, and care beside zoledronic acid, an anticoagulant or a past ulcer.
 - **In renal impairment an opioid, but not morphine:** its metabolites accumulate and bring myoclonus and more pain.
 - **One or two bad places:** radiation there. In 80% to 90% the pain gets less, in some after 48 hours. The full effect can take until 2 weeks after the end.
 - **Many places, and opioids are not enough:** radium-223. It eases pain and he lives longer. In one trial by 3.6 months. Only when hormones have failed and there are no metastases in other organs. **Never together with abiraterone and prednisone:** more fractures and deaths.
@@ -263,9 +263,9 @@ Stopping the antiandrogen helps for 5 months at most.
 | The drug, and for whom | Look out for |
 | --- | --- |
 | **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Leg edema, hypertension, low potassium.** Liver, heart rhythm.<br>Edema in 31%, hypokalemia in 17%, hypertension in 10%. |
-| **Enzalutamide,** without prednisone | Tired. **Falls in 12% against 6%, fractures in 13% against 6% with placebo.** Seizures in 1%: with epilepsy rather abiraterone. After a seizure stop it for good. |
+| **Enzalutamide,** without prednisone | Tired, headaches, hot flashes. **Falls in 12% against 6%, fractures in 13% against 6% with placebo.** Seizures in 1%: with epilepsy rather abiraterone. After a seizure stop it for good. |
 | **Docetaxel** for a fit man, then **cabazitaxel** | Too heavy for a man who needs help with washing and dressing |
-| **Olaparib,** when a gene for DNA repair is damaged and abiraterone or enzalutamide has failed | Anemia, nausea |
+| **Olaparib,** when a gene for DNA repair is damaged and abiraterone or enzalutamide has failed | Anemia, nausea, poor appetite, fatigue |
 | **Sipuleucel-T,** when he has few or no complaints | The PSA does not fall, but he lives longer<br>By 4.1 months in one trial |
 
 **They ease pain but do not prolong life:** mitoxantrone, which comes only after cabazitaxel, and samarium-153 or strontium-89, which also press the blood count down.
@@ -296,17 +296,17 @@ Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival i
 |---|---|---|
 | PSA screening | With under 10 to 15 years to live, testing prostate-specific antigen (PSA) may give no benefit.<br>The usual cutoff is 4 ng/mL. 15% of men with a normal PSA have cancer, and 2% have high-grade cancer. | <span class="study-source-link"><a href="?chapter=90#p1411">p. 1411</a>, <a href="?chapter=90#p1412">p. 1412</a></span> |
 | First treatment for painful metastases | Androgen deprivation therapy (ADT), usually with a luteinizing hormone-releasing hormone (LHRH) agonist.<br>Start an antiandrogen 7 to 10 days before it, against the flare. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a>, <a href="?chapter=90#p1417">p. 1417</a></span> · <span class="exam-chip">2023</span> |
-| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate. It is not recommended in severe renal impairment.<br>Denosumab is noninferior to it. Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
+| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate. Exam: renal insufficiency rules it out. Label: not in severe renal impairment.<br>Denosumab is noninferior to it. Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
 | Castration-resistant cancer | PSA rises or imaging progresses although testosterone is castrate.<br>Castrate means below 50 ng/dL (1.7 nmol/L). | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
 | Gleason 7: two grades | 3 + 4 is grade group 2. 4 + 3 is grade group 3 and does worse.<br>The first pattern carries the prognosis. | <span class="study-source-link"><a href="?chapter=90#p1412">p. 1412</a></span> |
 | High risk | PSA above 20 ng/mL, or T3a, or grade group 4 or 5. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
 | Very low risk | T1c, grade group 1, PSA under 10, fewer than 3 cores, at most 50% in each.<br>PSA density below 0.15 ng/mL per cc. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
 | Active surveillance schedule | PSA every 3 months, rectal exam every 6 months.<br>Now: PSA at least every 6 months, rectal exam at least yearly. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, EAU, 2026</span> |
-| Biochemical recurrence | After prostatectomy: PSA 0.2 ng/mL or more, rising on 2 or more tests.<br>After external radiation: 2 ng/mL or more above the nadir. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a>, <a href="?chapter=90#p1416">p. 1416</a></span> |
+| Biochemical recurrence | After prostatectomy: PSA 0.2 ng/mL or more, rising on 2 or more tests.<br>After external radiation: 2 ng/mL or more above the nadir. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a></span> |
 | Fast PSA doubling after recurrence | A doubling time of 3 months or less predicts death from prostate cancer. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a></span> |
-| Hormone therapy with radiation | Intermediate risk: 4 to 6 months. High risk: 2 to 3 years.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a>, AUA/ASTRO, 2022</span> |
+| Hormone therapy with radiation | Intermediate risk: 4 to 6 months. High risk: 2 to 3 years.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, AUA/ASTRO, 2022</span> |
 | Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>**Exam supplement:** calcium 500 mg and vitamin D 400 IU a day.<br>**Current total intake:** calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU a day. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
-| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a></span> |
+| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1419">p. 1419</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a> · EAU prostate cancer guideline 2026 (active surveillance follow-up)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e1679665a965ea90eade835b,mcq-ac3eccdcd0b272b7e74ac6e3,mcq-44ec5232c3b70be5ec3546a8,mcq-b6010174acb8db2434926ba0">Asked 4x · 2024, 2023, 2021, 2020</a></p>
