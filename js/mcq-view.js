@@ -794,8 +794,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(todayMode)return overdueMode?'Overdue reviews':bonusMode?'Next questions':'Today';
        if(savedOnly)return 'Saved questions';
        if(weakTopic)return params.get('weakTopics')||'Weak spots practice';
+       // Only a set of printed exam questions was asked in exams.
        if(askedSet){
-         return 'Asked in exams'+(askedTitle?' · '+askedTitle:'');
+         const asked=new Set(sessionIds.map(currentId));
+         return (items.some(q=>q.kind==='practice'&&asked.has(q.id))?'Questions':'Asked in exams')+(askedTitle?' · '+askedTitle:'');
        }
       if(practiceSetRun&&params.get('setTitle'))return params.get('setTitle').slice(0,120);
       if(retrySession&&params.get('from')==='tutor')return 'Untimed test';
@@ -990,10 +992,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             write(PAPER_KEY,{version:1,settings,paper:draft,at:draft.at});
           });
           for(const [id,state] of Object.entries(grades))answers.set(id,state);
-          if(Object.keys(grades).length)HazzardMCQ.gradesSaved(grades,()=>({kind:'test',grades:Object.entries(attempts.items).map(([id,[entry]])=>{
-            const q=byId.get(id);
-            return [q,entry,grades[id]?.selected];
-          })}));
+          const graded=Object.keys(grades).length,detail=()=>({kind:'test',about:['',paper.ids.length,paper.ids.length-graded,expiredTimedPaper()?'time ran out':'handed in'],
+            grades:Object.entries(attempts.items).map(([id,[entry]])=>[byId.get(id),entry,grades[id]?.selected])});
+          if(graded)HazzardMCQ.gradesSaved(grades,detail);else window.HazzardDebug?.study?.batch(detail);
           dispatchEvent(new Event('hazzard-review-change'));
         }
         paper=draft;paperPending=false;finishError='';storageError='';
@@ -1868,14 +1869,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          if(retrySession&&!weakTopic&&visible().every(doneInSet)&&!sessionViewState?.id)position=visible().length;
          if(mockMode&&!building&&paper&&params.get('run')==='1'&&!reviewingPaper)position=paper.position;
         if(directoryPick&&target&&!directoryRows.some(q=>q.id===currentId(target))){
-          // Preserve a saved link to a case that moved since the last
-          // visit without putting it back in the unrelated chapter.
-          const priorQuestion=context?.catalog.find(q=>q.id===currentId(target)&&!q.retired);
-          const {topics}=HazzardPracticeDirectory.restoreFilters(chapter,params);
-          if(priorQuestion&&!HazzardPracticeDirectory.selected([priorQuestion],{topics},directoryMembers).length){
+          // A case that has left the list since the link was made opens by itself, never as a dead end.
+          if(context?.catalog.some(q=>q.id===currentId(target)&&!q.retired)){
             HazzardRouter.go('?chapter=bank&q='+encodeURIComponent(currentId(target)),{replace:true});
             return;
           }
+          window.HazzardDebug?.failure?.('question not opened',{source:currentId(target)});
           host.innerHTML='<div class="mcq-page"><p>This question no longer matches the list.</p><a data-directory-back href="'+escape(directoryURL())+'">Return to questions</a></div>';return;
         }
         const first=target?items.find(q=>q.id===currentId(target)):visible()[position];

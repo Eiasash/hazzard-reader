@@ -207,9 +207,11 @@ window.HazzardRouter=(()=>{
   const weakRun=href=>new URL(href,location.href).searchParams.get('weakRun');
   function entryBefore(index,accepts=()=>true){
     const entry=trail.entries[trail.cursor],run=weakRun(entry?.url||location.href);
+    // The browser keeps fewer entries than the trail (Chrome 50). A step to one that it dropped does nothing at all.
+    const first=Math.max(0,trail.entries.length-history.length);
     const parent=trailIndex(entry?.mistakesParent);
-    if(parent>=0&&parent<index&&accepts(new URL(trail.entries[parent].url,location.href)))return parent;
-    for(let i=index-1;i>=0;i--){
+    if(parent>=first&&parent<index&&accepts(new URL(trail.entries[parent].url,location.href)))return parent;
+    for(let i=index-1;i>=first;i--){
       const url=new URL(trail.entries[i].url,location.href);
       if((!run||weakRun(url)!==run)&&accepts(url))return i;
     }

@@ -601,11 +601,11 @@
       for(const q of values(r.q))delete q.p;
       for(const [control,n]of entries(r.c))if(!n)delete r.c[control];
     }
-    const controls={};
+    const controls={},shortened=days.filter(d=>d.omittedSteps).map(d=>({day:d.d,earlierStepsLeftOut:d.omittedSteps,keptFrom:d.path?.[0]?.[0]}));
     for(const day of span)merge(controls,day.c);
     const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
     return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
-      omitted:{localRows:source.omitted||0,days:0,weeks:0,joinedSearchSteps:joined},limitBytes:limit,days};
+      omitted:{localRows:source.omitted||0,days:0,weeks:0,joinedSearchSteps:joined,...(shortened.length?{shortenedDays:shortened}:{})},limitBytes:limit,days};
   }
   function serialize(out,usage){
     // Keep the original technical limits, then fill the remaining bytes
@@ -697,6 +697,8 @@
       const searches=usage.lastSeven.searches?.length;
       if(searches)row('Searches that led nowhere',usage.lastSeven.searchesToCheck+' of '+searches);
     }
+    const cut=usage?.omitted?.shortenedDays?.at(-1);
+    if(cut)row('Busy day shortened',['On '+cut.day.split('-').reverse().join('.')+' the first '+cut.earlierStepsLeftOut.toLocaleString('en-GB')+' steps left the log'+(cut.keptFrom?'; it begins at '+new Date(cut.keptFrom).toLocaleTimeString('en-GB',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'}):'')+'.','The answers and their grades are all kept.']);
     const gone=usage?.logLost?.at(-1);
     if(gone)row('Earlier log lost',['The log up to '+gone.d.split('-').reverse().join('.')+' is gone from this device: '+gone.days+(gone.days===1?' day, ':' days, ')+gone.steps.toLocaleString('en-GB')+' steps.','A file you saved before then still holds it. Restore brings it back.']);
     if(result?.firstByHour){

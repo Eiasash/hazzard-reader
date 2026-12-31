@@ -180,7 +180,7 @@
         }
         for(const [key,t] of totals)u.grades(detail.kind,key,...t);
         const sums=[...totals.values()].reduce((a,t)=>[a[0]+t[0],a[1]+t[3]],[0,0]);
-        u.step('exam result',detail.kind,...sums);
+        u.step('exam result',detail.kind,...sums,...detail.about||[]);
       }
     }
 
@@ -198,12 +198,21 @@
       u.search(search.box,search.length,empty,search.text,search.none===true);
       search=null;
     }
+    // What the open search shows now.
+    function outcome(){
+      const {input,box}=search;search.waited=true;
+      if(box==='Topics')matches(input,input.closest('dialog')?.querySelector('.directory-topic-list .topic-row:not([hidden])')?1:0);
+      else if(box==='Harrison')matches(input,input.closest('dialog')?.querySelector('.review-chapter')?1:0);
+      else if(box==='Medicines')matches(input,one('.drug-entry')?1:0);
+      else if(box==='Page')matches(input,window.CSS?.highlights?.get('page-find')?.size??null);
+      else if(search.empty!==undefined)commit();
+    }
     function hit(el){
       const box=boxes.find(b=>el.matches(b[2]))?.[1];
       if(!box)return;
       if(search?.box===box)commit(search.empty===true);
       const url=el.href?new URL(el.href,location.href):null;
-      const chapter=url?.searchParams.get('chapter')||el.closest('.drug-entry')?.id;
+      const chapter=url?.searchParams.get('q')||url?.searchParams.get('chapter')||el.closest('.drug-entry')?.id;
       u.hit(box,chapter||box);
     }
     function matches(input,count,partial=false){
@@ -217,19 +226,16 @@
       const box=boxes.find(b=>input.matches(b[0]))?.[1];
       if(!box)return;
       if(search&&search.input!==input)commit();
+      // Another word over one whose result already stood on the screen: that search is finished, also when it found nothing.
+      // Letters taken away one by one are one step of that.
+      const old=search?.text.trim()||'',now=input.value.trim(),erasing=!!old&&old.startsWith(now)&&old!==now;
+      if(search&&performance.now()-search.at>=250&&!now.startsWith(old)&&!(erasing&&search.erasing)){outcome();commit();}
       if(search)clearTimeout(search.timer);
       const length=input.value.length;
       if(!length){if(search)commit();refresh();return;}
       if(!search){u.startSearch(box,input.value);refresh();}
-      search={input,box,length,text:input.value};
-      search.timer=setTimeout(safe(()=>{
-        search.waited=true;
-        if(box==='Topics')matches(input,input.closest('dialog')?.querySelector('.directory-topic-list .topic-row:not([hidden])')?1:0);
-        else if(box==='Harrison')matches(input,input.closest('dialog')?.querySelector('.review-chapter')?1:0);
-        else if(box==='Medicines')matches(input,one('.drug-entry')?1:0);
-        else if(box==='Page')matches(input,window.CSS?.highlights?.get('page-find')?.size??null);
-        else if(search.empty!==undefined)commit();
-      }),500);
+      search={input,box,length,text:input.value,at:performance.now(),erasing};
+      search.timer=setTimeout(safe(outcome),500);
     }
     // Only printed titles supplied by the rendering owners and counts of words
     // may be retained. Never use a question, personal card front or selected text as a title.
@@ -439,7 +445,7 @@
     ...byControl('mcq',{'try-again':'try again','next-unanswered':'next unanswered','today-reset':'start today again',
       'today-reset-confirm':'confirm restart','today-reset-cancel':'cancel restart','clear-filters':'clear filters',
       'quick-more':'four more',language:'practice language','next-questions':'next questions','review-todays-mistakes':'practice what you missed','practice-result-question':'missed question',
-      'redo-set':'redo set',builder:'new test',start:'start test','end-paper':'submit test','finish-paper':'confirm test',
+      'redo-set':'redo set',builder:'new test','mark-test':'mark for review',start:'start test','end-paper':'submit test','finish-paper':'confirm test',
       'leave-ask':'pause test','leave-paper':'pause and leave test','keep-paper':'continue test','resume-timed':'resume test',
       'paper-score':'test result','retry-missed':'retry missed',review:'review test',resume:'previous test',
       load:'reload questions','retry-body':'reload question','retry-finish':'retry submission',save:'retry save'}),
@@ -1544,6 +1550,13 @@
       clicked=el;clickedAt=tapAt=at;
       if(el.id==='navBack')back(headerAt=at);
     }
+    // The tap that led to a question which he answered with Cancel did nothing.
+    function declined(){
+      const last=row().path?.at(-1),counts=row().c;
+      if(last?.[1]!=='tap'){step('declined');return;}
+      last.push('declined');
+      if(counts?.[last[2]]>0)counts[last[2]]--;
+    }
     const network=()=>navigator.connection?.type||navigator.connection?.effectiveType||'';
     navigator.connection?.addEventListener?.('change',()=>{const now=network();if(now!==net){net=now;step('network',now);}});
     let net=network();
@@ -1594,10 +1607,13 @@
     }
     // Count visible trouble panels by role only. A hidden placeholder is not a failure.
     const alerts='[role=alert],#readerNotice,#highlightStorageStatus',shown=new WeakSet();
+    let warnedAt=-Infinity;
     function notice(el){
       if(!el.isConnected||el.closest('[hidden]')||!el.hasChildNodes()){shown.delete(el);return}
       if(shown.has(el))return;
       shown.add(el);
+      // The clock of a paper is no trouble, and each question draws its warning anew.
+      if(el.matches('[data-sim-warning]')){if(performance.now()-warnedAt>gap)step('five minutes left');warnedAt=performance.now();return;}
       fault(el.matches('.mcq-recovery')?'recovery':el.matches('#readerNotice')?'notice':el.matches('#highlightStorageStatus')?'storage':'alert');
     }
     new MutationObserver(changes=>{
@@ -1609,7 +1625,7 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,adopt,clear,tap,activity,fault,route,settled,placeOf,sizedAt,screenName:()=>name};
+    return {track,report,adopt,clear,tap,declined,activity,fault,route,settled,placeOf,sizedAt,screenName:()=>name};
   }
   // When the page last moved, and whether it still did as the finger came down.
   let movedAt=-Infinity,wasMoving=false;
@@ -1687,13 +1703,20 @@
     if(Math.abs(delta)<12)return;
     usage.track.step('pinch',fingers.kind,delta>0?'enlarge':'reduce');fingers=null;
   },{passive:true,capture:true});
+  const ask=window.confirm;
+  window.confirm=function(...args){
+    const yes=ask.apply(this,args);
+    if(!yes)try{usage.declined();}catch{}
+    return yes;
+  };
   const remember=type=>keep(events,{at:stamp(),type,...context()});
-  let pressed;
+  let pressed,bubble=false;
   document.addEventListener('click',e=>{
     let [el,label]=controlFor(e.target);
     if(pressed?.[0]&&pressed[0]!==el&&!pressed[0].getClientRects().length&&performance.now()-pressed.at<1500)[el,label]=pressed;
     pressed=null;
-    if(e.isTrusted){
+    if(e.isTrusted&&!el&&bubble)usage.track.step('tap','close help');
+    else if(e.isTrusted){
       usage.tap(el,label,e.target,[Math.round(e.clientX),Math.round(e.clientY)]);
       window.HazzardDebug?.study?.tap(el,label);
     }
@@ -1704,6 +1727,7 @@
   for(const type of ['pointerdown','wheel','keydown'])addEventListener(type,e=>{
     if(type==='pointerdown'){
       wasMoving=performance.now()-movedAt<120;
+      bubble=!!document.querySelector('.tip-text:popover-open,#abbrTip:not([hidden])');
       pressed=Object.assign(controlFor(e.target),{at:performance.now()});
     }
     input++;if(e.isTrusted)usage.activity();
