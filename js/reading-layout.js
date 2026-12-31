@@ -327,6 +327,7 @@ window.HazzardReading = (() => {
       if(node.matches('.reading-source-former,.reading-tested-former'))continue;
       if(node.matches('.law-sources,.clinical-sources')){folds.push(node);continue;}
       for(const fold of node.querySelectorAll('.clinical-sources'))folds.push(fold);
+      for(const drawing of [node,...node.querySelectorAll('[data-printed-page]')])if(drawing.dataset.printedPage)addSource(sources,drawing.dataset.printedPage);
       tableSources(node,sources,exams);
       collectSources(node,sources);
       for(const code of node.querySelectorAll('code:is(.language-flow,.language-chart)')){

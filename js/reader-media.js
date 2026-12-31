@@ -1709,12 +1709,6 @@ function mountFigure(figure){
   let title=titleOf(caption||image)||image.alt||image.getAttribute('aria-label')||'Figure';
   title=title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2');
   const before=figure.previousElementSibling;
-  const lead=titleOf(HazzardChapterContent.nameLead(before));
-  // Use an explicit diagram label immediately before the vector as its heading.
-  // Move the authored node so its bookmarks and highlights stay on the same words.
-  const flowTitle=figure.matches('.study-diagram')&&image.matches('svg')&&/^(?:Flowchart|תרשים זרימה)$/u.test(title)&&
-    !!lead;
-  if(flowTitle)title=lead;
   const bare=title.match(/^figure\s+\d+[-–.]\s*\d+[a-z]?\.?$/i)?.[0];
   if(bare&&image.matches('img')){
     const file=(image.dataset.src||image.getAttribute('src')||'').split('/').pop();
@@ -1732,10 +1726,10 @@ function mountFigure(figure){
   const label=title.replace(/^(Figure\s+\d+[-–.—]\s*\d+[a-z]?)(?:\s*[:.—-]\s*|\s+(?=\S))/i,'$1: ');
   const start=id?label.indexOf(': ')+2:0;
   // A panel letter belongs to the legend with its description, not to the figure number.
-  const panels=!flowTitle&&id&&/^[A-Z]\.\s+/.test(label.slice(start));
-  const split=flowTitle?-1:label.slice(start).search(/\.\s+(?=[A-Z(])/);
+  const panels=id&&/^[A-Z]\.\s+/.test(label.slice(start));
+  const split=label.slice(start).search(/\.\s+(?=[A-Z(])/);
   const heading=panels?id:(split<0?label:label.slice(0,start+split+1)).replace(/\.$/,'');
-  if(!flowTitle)hideMediaAnnouncement(figure,'Figure',diagramNumber(title));
+  hideMediaAnnouncement(figure,'Figure',diagramNumber(title));
   const bar=document.createElement('div');bar.className='table-actions';bar.dataset.readerMetadata='table';
   bar.append(visualAction('Full screen','open-table',()=>openZoom(image)));
   const chapter=figure.closest('[data-chapter-id]')?.dataset.chapterId;
@@ -1745,8 +1739,8 @@ function mountFigure(figure){
     tableRecords.set(image,record);tableRoots.set(record,reader.copy);
     image.dataset.savedFigure='';
   }
-  const head=readingTableFrame(image,figure,bar,heading,flowTitle?before:null,false);
-  if(!flowTitle)head.dataset.readerMetadata='figure';
+  const head=readingTableFrame(image,figure,bar,heading,null,false);
+  head.dataset.readerMetadata='figure';
   if(caption){
     // Leave the registered caption intact for a mark or a direct arrival.
     caption.dataset.tableHeadingCopy='';
@@ -1764,7 +1758,7 @@ function mountFigure(figure){
       note.dataset.readerMetadata='figure-words';figure.append(note);words.push(note);
     }
   }
-  if(!flowTitle&&before?.matches('p')&&image.matches('svg')&&tableText(before)===heading&&!before.querySelector('[data-marked]')){
+  if(before?.matches('p')&&(figure._nameLine===before||image.matches('svg')&&tableText(before)===heading)&&!before.querySelector('[data-marked]')){
     before.dataset.tableHeadingCopy='';
   }
   attachGuidance(figure,words);
