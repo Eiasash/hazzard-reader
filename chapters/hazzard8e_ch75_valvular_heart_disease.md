@@ -633,7 +633,7 @@ Of note, it is often harder to manage anticoagulation in the older patient as a 
 
 Temporary cessation of anticoagulation in patients with mechanical valves is sometimes medically necessary. Patients with mechanical aortic valves (without risk factors) can have warfarin held 48 to 72 hours preoperatively and restarted within 24 hours following surgery without the need for bridging heparin anticoagulation. However, patients with mechanical mitral or mechanical aortic valves and high-risk factors should be bridged with heparin when the INR falls below 2. The heparin may be held 4 to 6 hours before surgery and restarted as soon as possible when the immediate postoperative risk of bleeding allows. For emergency procedures, it is preferable to administer fresh frozen plasma to reverse the effects of warfarin, since the administration of vitamin K will make reanticoagulation difficult and increases the risk of a hypercoagulable state.
 
-> Current practice (not the book): Exam: hold warfarin 48–72 hours before surgery. Now: stop it at least 4 days before major surgery, and not at all for dental extraction or cataract surgery — Harrison 22e, p. 952, 2025; ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: hold warfarin 48–72 hours before surgery. Now: stop it at least 4 days before major surgery, and not at all for dental extraction or cataract surgery. Before an emergency operation: four-factor prothrombin complex with intravenous vitamin K, plasma only without it — Harrison 22e, p. 952, 2025; ESC/EACTS valvular heart disease guideline, 2025.
 
 ### Prosthetic Valve Choices
 

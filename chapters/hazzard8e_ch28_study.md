@@ -340,7 +340,7 @@ Reassure the patient and family that an AND order does not mean "do not treat": 
 | Opioids | At 80 years and older, cut the dose by 50%.<br>Fentanyl is 100 times as potent as morphine. | <span class="study-source-link"><a href="?chapter=28#p386">p. 386</a></span> |
 | Muscle relaxants | Before extubation the train-of-four ratio is above 0.9 on quantitative monitoring.<br>In kidney disease use cisatracurium, not pancuronium. |  |
 | Pain drugs to watch | Gabapentin: lower the dose when the glomerular filtration rate is under 60 mL/min.<br>Anti-inflammatory drugs: the bleeding risk rises over age 75. | <span class="study-source-link"><a href="?chapter=28#p392">p. 392</a></span> |
-| Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG. Never in Parkinson disease or dementia with Lewy bodies.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
+| Nausea after surgery | Ondansetron 4 mg IV every 6 hours, never beside apomorphine.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG. Never in Parkinson disease or dementia with Lewy bodies.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
 
 ### Regional and sedation
 

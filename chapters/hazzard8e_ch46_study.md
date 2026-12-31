@@ -30,7 +30,7 @@ When blood returns, oxygen free radicals injure the endothelium.
 
 ## Who is at risk: Braden and Norton
 
-**Severely restricted mobility** is the most important risk factor, and a necessary condition.
+**Severely restricted mobility** is the most important risk factor, and for the book a necessary condition. A mask or a splint can injure a patient who moves too.
 
 **What adds risk**
 
@@ -275,7 +275,7 @@ If you suspect bacteremia, **start broad** while cultures are pending, against g
 |---|---|
 | **Streptococci, or staphylococci sensitive to methicillin** | By mouth: cephalexin, cefadroxil, dicloxacillin or clindamycin |
 | **MRSA** | By mouth: clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin together with doxycycline.<br>Vancomycin may be needed. |
-| **Anaerobes** | Metronidazole, a carbapenem or a β-lactamase inhibitor |
+| **Anaerobes** | Metronidazole, a carbapenem, or a β-lactam together with a β-lactamase inhibitor |
 | **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above.<br>**Exam:** for fever, redness and more drainage from a stage 4 injury, cefazolin alone was wrong (too narrow). Broad cover was right, and also for cellulitis without fever. |
 
 **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
@@ -332,7 +332,7 @@ Consider a flap when a full-thickness wound does not heal despite good nutrition
 
 Keep the wound moist and covered to reduce pain. **Hydrogel** also cools it and does not stick. Charcoal is for odor. **Exam:** charcoal was wrong for pain.
 
-For severe pain, give opioids or NSAIDs **30 minutes before** a procedure and again after it (Hazzard). Ham's counts NSAIDs among the drugs that delay wound healing. EMLA cream, tested in venous ulcers, goes on before debridement. Topical morphine (diamorphine) in a hydrogel is another option.
+For severe pain, give opioids or NSAIDs **30 minutes before** a procedure and again after it (Hazzard). Ham's counts NSAIDs among the drugs that delay wound healing. EMLA cream, tested in venous ulcers, goes on before debridement. Topical morphine or diamorphine in a hydrogel is another option.
 
 ### Odor
 
@@ -659,7 +659,7 @@ Drawing B of this figure shows a patient lying flat, not sitting as its printed 
 
 **אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. הדיווח חל על בית חולים גריאטרי (נוהל 2.3.13).
 
-**סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span> הוא מטופל שמוגדר באופן קבוע סיעודי או תשוש נפש, ויש לו **לפחות אחד משבעה מצבים**. שניים מהם הם מצב רפואי לא יציב ו**פצע לחץ בדרגה 3–4**. האחרים הם טיפול ממושך דרך הווריד, בעיה נשימתית מורכבת, דיאליזה קבועה, ממאירות בטיפול פעיל ועירויי דם יותר מפעם בחודש.
+**סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span> הוא מטופל שמוגדר באופן קבוע סיעודי או תשוש נפש, ויש לו **לפחות אחד משבעה מצבים**. שניים מהם הם מצב רפואי לא יציב שאינו מצריך בית חולים כללי ו**פצע לחץ בדרגה 3–4**. האחרים הם טיפול ממושך דרך הווריד, בעיה נשימתית מורכבת, דיאליזה קבועה, ממאירות בטיפול פעיל ועירויי דם יותר מפעם בחודש.
 
 בעיה נשימתית מורכבת היא טרכאוסטומיה, BiPAP, אינהלציות או סקשן יותר מפעם ביום, או ניטור חמצון בכל משמרת.
 

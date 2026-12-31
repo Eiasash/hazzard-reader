@@ -480,6 +480,8 @@ DPI, dry powder inhaler; HFA, hydrofluoroalkane; LABA, long-acting β2-selective
 
 <sup>d</sup>Ellipta allows triple-inhaler therapy to be administered using the same device platform.
 
+> *[sic — Combivent Respimat: one inhalation 4 times daily, at most 6 in 24 hours. Serevent Diskus: no capsule to pierce; a lever opens a blister. Tudorza Pressair: the control window, not the button, turns green, then red after a full dose. Spiriva HandiHaler: always two inhalations from the one capsule.]* <span class="study-source-link">— FDA labels, 2022–2025</span>
+
 <a id="p1253"></a>**[p. 1253]**
 
 albuterol as a nebulized solution, particularly in long-term care and hospital settings. Combined ipratropium and albuterol is also available as a soft-mist inhaler (SMI). Common side effects of short-acting anticholinergics are listed in **Table 81-10** , with concerns especially raised in COPD patients with cardiovascular disease (especially bradyarrhythmias), narrow-angle glaucoma, benign prostatic hyperplasia with urinary retention, and severe constipation.

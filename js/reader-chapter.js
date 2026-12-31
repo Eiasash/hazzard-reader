@@ -273,8 +273,14 @@ function bookTableTranscripts(root){
   }
   return members;
 }
+// The lines under a printed table: a footnote sign, or the abbreviations of the table one by one.
+function looseTableNote(p){
+  const {text:raw,pieces}=paragraphText(p),text=raw.trim();
+  return !!pieces.find(({node})=>node.data.trim())?.node.parentElement.closest('sup')||/^(?=\S*\p{Lu}\S*\p{Lu})[\p{L}\p{N}/+–-]+, \p{L}[^;]{2,160}(?:;|\.$)/u.test(text);
+}
 function joinsWithBookMedia(node,frame){
   if(!frame)return false;
+  if(node.matches('details.edition-note')||node.matches('p')&&looseTableNote(node))return true;
   if(node.matches('details.content-note.reading-guide:has(>summary [data-content-block="how-to-read"])'))return true;
   if(!node.matches('.note,blockquote,.reader-guidance'))return false;
   const printedObject=/\b(?:figure|table)\s+\d+[-–—.]\d+[a-z]?\b/i;
@@ -294,7 +300,7 @@ function takeInto(p,part,empty){
 // it goes back to the last unfinished sentence of the same section.
 function joinSplitSentences(root){
   for(const next of [...root.querySelectorAll(':scope > p:not([hidden],[data-unit],[data-marked],[data-mark-key])')]){
-    if(next.matches(bookMediaAccessory)||next.querySelector('img,svg')||!/^(?:\p{Script=Latin}{2}|\p{Ll}\s)/u.test(shownStart(next))||!/^\p{Ll}/u.test(shownStart(next)))continue;
+    if(next.matches(bookMediaAccessory)||looseTableNote(next)||next.querySelector('img,svg')||!/^(?:\p{Script=Latin}{2}|\p{Ll}\s)/u.test(shownStart(next))||!/^\p{Ll}/u.test(shownStart(next)))continue;
     let node=next.previousElementSibling;
     for(let steps=0;node&&steps<24;steps++,node=node.previousElementSibling){
       if(node.matches('h1,h2,h3')&&!node.hidden)break;
@@ -332,7 +338,7 @@ function mergeBookContinuations(root){
       const moved=p._mediaContinuation===next;
       const incomplete=before&&!/[.!?]["”’)\]]*$/.test(before);
       const continuation=/^\p{Ll}/u.test(after)||
-        (moved||frame||atPage)&&(/\b(?:among|about|to|the|that|of|in|with|and|or)\s*$/i.test(before)&&/^[\p{Lu}\d]/u.test(after));
+        (moved||frame||atPage)&&(/\b(?:among|about|to|the|that|of|in|with|and|or|for|by|from|on|at|as|than|is|are|an?)\s*$/i.test(before)&&/^[\p{Lu}\d]/u.test(after));
       if(!continuation||!incomplete||!moved&&!frame&&mediaEnd<0&&!atPage&&(before.length<24||after.length<8)||!atPage&&/[;:]$/.test(before))break;
       const media=between.slice(0,mediaEnd+1),inline=between.slice(mediaEnd+1);
       // A frame and its labels can be moved whole. Do not replace a paragraph
@@ -369,7 +375,8 @@ function layOutOrdinalPoints(root){
       const lead=sentences.find(sentence=>sentence.end>first);
       const hasLead=lead&&lead.start>(groups[g-1]?.at(-1)??-1);
       const leadStart=hasLead?lead.start+lead.text.search(/\S/):first;
-      const sentenceEnd=sentences.find(sentence=>sentence.end>last)?.end??text.length;
+      // A printed page (p. 102) is no end of a sentence.
+      const sentenceEnd=sentences.find(sentence=>sentence.end>last&&!/\(pp?\.\s*$/.test(text.slice(0,sentence.end)))?.end??text.length;
       const next=groups[g+1]?.[0],end=Math.min(sentenceEnd,next??text.length);
       if(end<text.length&&end!==next)gaps.add(end);
       for(let i=points.length-1;i>=0;i--){

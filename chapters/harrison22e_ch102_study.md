@@ -65,8 +65,8 @@ Both anemic patients and those with **symptomatic isolated iron deficiency** sho
 | **Oral: Gluconate / Fumarate** | 27–38 mg / 29–105 mg | 1–2 doses/d | GI side effects (nausea, burning, constipation/diarrhea) in **30–60%** of oral salt users |
 | **Oral: Sucrosomial / Ferric maltol / Polysaccharide** | 30 mg / 30 mg / 50–200 mg | 30 mg/d / 30 mg bid / 50–200 mg/d | Alternative oral preparations with distinct formulations |
 | **Oral: Ferric citrate** | 45–210 mg | 3 doses/d | Dual iron source + intestinal phosphate binder for **CKD with hyperphosphatemia** |
-| **IV: Iron sucrose / Iron gluconate** | 20 mg/mL / 12.5 mg/mL | **200–300 mg** / **125 mg** slow | Older stable IV preparations requiring multiple smaller doses |
-| **IV: Ferric carboxymaltose** | 50 mg/mL | **750–1000 mg** over 15 min | Single/two-dose repletion; **highest risk of FGF23-mediated hypophosphatemia** |
+| **IV: Iron sucrose / Iron gluconate** | 20 mg/mL / 12.5 mg/mL | **200–300 mg** / **125 mg** slow; iron sucrose as an injection at most 200 mg | Older stable IV preparations requiring multiple smaller doses |
+| **IV: Ferric carboxymaltose** | 50 mg/mL | **750–1000 mg** over 15 min, never more than 20 mg/kg | Single/two-dose repletion; **highest risk of FGF23-mediated hypophosphatemia** |
 | **IV: Iron derisomaltose / LMW dextran / Ferumoxytol** | 100 / 50 / 30 mg/mL | **Up to 20 mg/kg** rapid / **1000 mg** over 1 h / **510 mg** rapid | High-stability nanodrugs; **no test dose required** |
 
 - **Oral response & failure rules (p. 766):** Unabsorbed oral iron injures mucosa and shifts gut flora toward pathogenic enterobacteria. Pairing iron salts with **80 mL orange juice** (not pharmacologic ascorbic acid) maximizes fractional absorption. **Inadequate response** is defined by **no reticulocytosis at 1 week** or **<1 g/dL Hb increase at 2 weeks** → evaluate nonadherence, ongoing blood loss, or malabsorption (or *TMPRSS6*/IRIDA).

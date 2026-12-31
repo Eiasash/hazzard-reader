@@ -286,7 +286,7 @@ When he eats poorly, look for:
 | eGFR (mL/min/1.73 m²) | Metformin | SGLT2 inhibitor |
 |---|---|---|
 | **30 to below 45** | Do not start it<span class="study-source-link"> (ADA, 2027)</span>.<br>If he already takes it, at most 1000 mg a day<span class="study-source-link"> (EMA, 2016)</span>. | Give it for heart or kidney disease. |
-| **20 to below 30** | Stop it, even when HbA1c is at goal. | **Exam:** it is contraindicated below 30.<br>**Now:** it is started from 20<span class="study-source-link"> (ADA, 2027; KDIGO, 2024)</span>. |
+| **20 to below 30** | Stop it, even when HbA1c is at goal. | **Exam:** it is contraindicated below 30.<br>**Now:** empagliflozin, dapagliflozin and canagliflozin are started from 20<span class="study-source-link"> (ADA, 2027; KDIGO, 2024)</span>. |
 | **Below 20** | Stop it. | Do not start it.<br>If he already takes it and tolerates it, continue until dialysis or transplant<span class="study-source-link"> (ADA, 2027; KDIGO, 2024)</span>. |
 
 **Exam:** with coronary and kidney disease, an SGLT2 inhibitor was the answer at an eGFR of 40 and 45.
@@ -380,9 +380,9 @@ They can cause hyponatremia, so avoid a thiazide when that is a concern.
 
 | The drug | When it helps | What it costs: side effects and limits |
 |---|---|---|
-| **Repaglinide** | Repaglinide just before meals can limit postmeal glucose rises.<br>Dose: 0.5 to 4 mg before each meal. | It can cause low glucose and weight gain.<br>Never combine it with gemfibrozil, which raises its level.<br>Use it cautiously in CKD<span class="study-source-link"> (Harrison 22e, p. 3213)</span>. |
+| **Repaglinide** | Repaglinide just before meals can limit postmeal glucose rises.<br>Dose: 0.5 to 4 mg before each meal. | It can cause low glucose and weight gain.<br>Never combine it with gemfibrozil, which raises its level. Avoid it beside clopidogrel for the same reason.<br>Use it cautiously in CKD<span class="study-source-link"> (Harrison 22e, p. 3213)</span>. |
 | **Pioglitazone** | It rarely causes low glucose.<br>Dose: 15 to 45 mg once a day. | It causes edema and weight gain.<br>Avoid it with a risk of osteoporosis, falls, fractures or macular edema, and in renal impairment. |
-| **Acarbose** | Taken with meals, it limits postmeal glucose rises. HbA1c falls by about 0.5%.<br>Dose: 25 to 100 mg with each main meal. | Flatulence, diarrhea and abdominal discomfort. |
+| **Acarbose** | Taken with meals, it limits postmeal glucose rises. HbA1c falls by about 0.5%.<br>Dose: 25 to 100 mg with each main meal. | Flatulence, diarrhea and abdominal discomfort.<br>Treat a low glucose with pure glucose, not with table sugar. |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard p. 1571</a>, <a href="?chapter=99#p1576">pp. 1576–1581</a>, <a href="?chapter=99#p1583">1583–1584</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>), <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>; Harrison 22e, pp. 3211–3215; ADA Standards of Care 2027, sections 9, 10, 11, 13 and 16; KDIGO CKD guideline, 2024; ESC heart failure guideline, 2026; American Geriatrics Society Beers Criteria, 2023; Israeli position paper on iodinated contrast and kidney disease, 2023; European Medicines Agency metformin review, 2016; Marso et al., SUSTAIN-6 semaglutide trial, 2016; Jardiance (empagliflozin) label (FDA), 2026; Januvia (sitagliptin) label (FDA), 2026; ADA Standards of Care 2027, section 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37b56e13ad45cb6e9d57eec9,mcq-538cb2dab0c6ea72540a81e9,mcq-2d266bac558345e208370988,mcq-e3682940da67f696841ee7d2,mcq-01c8254e450aebaf3421ecef,mcq-5b24a87b943acb8c2ca491fa,mcq-04182e576b08982e7e75a1af">Asked 7x · 2026, 2024, 2023, 2022, 2020</a></p>
@@ -510,6 +510,7 @@ Measure it **lying and standing** before you add a drug or choose a lower goal.
 - **In general:** not below 120/70 mm Hg. If the diastolic is low and the systolic still high, a diastolic around 60 may be allowed with caution, once coronary ischemia is excluded<span class="study-source-link"> (p. 8)</span>.
 - **Age 65 to 79:** below 130/80 mm Hg if tolerated, but not below 120/60<span class="study-source-link"> (p. 3)</span>.
 - **Age 80 or older:** systolic **around 140 mm Hg**. If tolerated, 130 to 139 is allowed, with caution when the diastolic is below 60<span class="study-source-link"> (p. 8)</span>.
+- **Frailty, dementia or daily help, at any age:** systolic **140 to 150 mm Hg**, and check the standing pressure<span class="study-source-link"> (p. 5)</span>.
 
 Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular risk. A diastolic pressure below 70 mm Hg may itself raise the risk of death in older adults.
 
@@ -617,7 +618,7 @@ After one level 2 or 3 episode, review the treatment and lower or change the dru
 
 | Check | DKA | HHS |
 | --- | --- | --- |
-| Dehydration | Volume depletion | **Severe volume depletion**, with renal insufficiency |
+| Dehydration (not a criterion) | Volume depletion | **Severe volume depletion**, often with renal insufficiency |
 | Glucose | At least 200 mg/dL, or known diabetes | At least 600 mg/dL |
 | Ketones | β-hydroxybutyrate at least 3.0 mmol/L | Below 3.0 mmol/L |
 | Acidosis | pH below 7.3 or bicarbonate below 18 mmol/L | pH at least 7.3 and bicarbonate at least 15 mmol/L |
@@ -625,17 +626,17 @@ After one level 2 or 3 episode, review the treatment and lower or change the dru
 
 Confirm **significant ketonemia** before calling it DKA, because poor tissue perfusion in severe illness may cause lactic acidosis.
 
-In HHS, **intravenous volume and sodium replacement** is the focus of treatment. In DKA it is immediate insulin, with vigorous fluids and salt.
+In HHS, **intravenous volume and sodium replacement** is the focus of treatment. In DKA it is immediate insulin, once potassium is above 3.5 mmol/L, with vigorous fluids and salt.
 
 ### The first hours (ADA/EASD consensus, 2024)
 
 1. **Fluid.** Start with 0.9% saline. In older adults, and in heart failure or dialysis, give smaller boluses, such as 250 mL, with frequent hemodynamic checks.
 2. **Sodium.** In HHS a normal measured sodium can hide a large lack of water. Add 1.6 mmol/L to it for each 100 mg/dL rise in glucose. Change to 0.45% saline only if the osmolality does not fall although he got enough fluid and insulin. An early rise in sodium is expected and is no reason to change. Harrison changes when serum sodium is above 150 mmol/L<span class="study-source-link"> (Harrison 22e, p. 3219)</span>.
-3. **Potassium.** It falls during treatment. Below 3.5 mmol/L on admission, replace it first and delay the insulin. Otherwise, once he passes enough urine, replace it below 5.0 mmol/L.
+3. **Potassium.** It falls during treatment. Below 3.5 mmol/L on admission, replace it first and delay the insulin until it is above 3.5. Otherwise, once he passes enough urine, replace it below 5.0 mmol/L.
 4. **Insulin.**
-   - In DKA, and in HHS with significant ketonemia, infuse 0.1 units/kg/h intravenously.
-   - In HHS without acidosis and with at most mild or moderate ketonemia, start at 0.05 units/kg/h without a routine bolus.
-5. **Dextrose.** In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL. Continue insulin because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
+   - In DKA, and in HHS with significant ketonemia or bicarbonate below 18 mmol/L, infuse 0.1 units/kg/h intravenously.
+   - In HHS without acidosis (here pH at least 7.3 and bicarbonate at least 18 mmol/L) and with at most mild or moderate ketonemia, start at 0.05 units/kg/h without a routine bolus.
+5. **Dextrose.** In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL, or from the start if it is nearly normal. Then lower the insulin to 0.05 units/kg/h, but continue it, because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
 6. **Bicarbonate.** Consider it only below pH 7.0.
 7. **The trigger.** In HHS, look for infection (mostly urinary or pneumonia), stroke and corticosteroids.
 8. **The end of DKA.** Ketones in the blood are below 0.6 mmol/L, and the venous pH is at least 7.3 or bicarbonate at least 18 mmol/L. The anion gap misleads after much saline. Give long-acting insulin before the infusion stops: 1 to 2 hours<span class="study-source-link"> (ADA/EASD consensus, 2024)</span> or 2 to 4 hours <span class="study-source-link"> (Harrison p. 3218)</span>.
@@ -817,7 +818,7 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 | A year or more, stable | If he eats less or loses weight, consider lower doses of glucose-lowering drugs. | By time to benefit, consider reducing or stopping the ACE inhibitor or ARB, aspirin and statin. |
 | **Months** | Simplify antiglycemic regimens, relax dietary restrictions, especially if he eats poorly. | He may still need drugs and glucose checks to stay comfortable. |
 | Weeks | Discuss looser glucose targets with him and his caregivers. | Avoid long-acting sulfonylureas. |
-| Days, type 2 diabetes | On diet or metformin: stop glucose monitoring.<br>On other drugs: stop the tablets and the GLP-1 agonist. | Consider stopping insulin too, depending on the dose. |
+| Days, type 2 diabetes | On diet or metformin: stop glucose monitoring.<br>On other drugs: stop the tablets and the GLP-1 agonist. | Consider stopping insulin too, if the dose is small and glucose stays below 180 mg/dL<span class="study-source-link"> (Diabetes UK, 2024)</span>. |
 | Days, type 1 diabetes | Continue insulin at a reduced dose. | Never stop it. |
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
@@ -853,7 +854,7 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 | HbA1c in intermediate health | **Exam:** below 8.0%, fasting glucose 90 to 150 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.5% to below 8.0%, fasting 100 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> |
 | HbA1c in poor health | **Exam:** below 8.5%, fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 8.0% to below 8.5%.<br>**Now:** avoid relying on HbA1c. Prevent hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
 | Exercise each week | At least 150 minutes of moderate aerobic activity, on at least 3 days.<br>No more than 2 days off in a row. Resistance training at least twice. | <span class="study-source-link"><a href="?chapter=99#p1574">p. 1574</a></span> · <span class="exam-chip">2026</span> |
-| Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m². Now do not start it below 45.<br>SGLT2 inhibitors: the same limit in the book, below 30. Now they are started from 20. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
+| Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m². Now do not start it below 45.<br>SGLT2 inhibitors: the same limit in the book, below 30. Now empagliflozin, dapagliflozin and canagliflozin are started from 20. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Chronic kidney disease by eGFR | Stage 3 is 30 to 59, stage 4 is 15 to 29, stage 5 is below 15. | <span class="study-source-link"><a href="?chapter=82#p1269">Ch. 82 p. 1269</a></span> |
 | Ketoacidosis on SGLT2 inhibitors, and what is not a side effect | They can cause it, but rarely in type 2 diabetes. Surgery can trigger it.<br>**Exam:** low magnesium is not a side effect of SGLT2 inhibitors. It belongs to diuretics. | <span class="study-source-link"><a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, FDA empagliflozin (Jardiance) label, 2026</span> · <span class="exam-chip">2026, 2020</span> |
 | Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.<br>All insulin in a day, in the end: 0.5 to 1.0 units/kg in a thin patient with type 1, sometimes up to 1.0 to 2.0 with insulin resistance. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
@@ -889,7 +890,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Low glucose: risk factors and first step | The main risk factor is insulin or a sulfonylurea. Then poor kidney function, impaired autonomic reflexes, poor vision, hearing, hand skill or mobility, cognitive decline, poor or irregular meals, a beta-blocker.<br>Severe liver failure, alcohol, sedatives and polypharmacy also raise the risk.<br>Awake and swallowing safely, below 70 mg/dL: give 15 g of fast-acting carbohydrate, and measure again after 15 minutes. | <span class="study-source-link"><a href="?chapter=99#p1584">p. 1584</a>, ADA, 2027</span> · <span class="exam-chip">2025, 2023, 2021</span> |
-| Hyperosmolar hyperglycemic state (HHS), beside ketoacidosis (DKA) | HHS: **severe volume depletion**, with renal insufficiency. Glucose at least 600 mg/dL, β-hydroxybutyrate below 3.0 mmol/L, pH at least 7.3 and bicarbonate at least 15 mmol/L, osmolality effective above 300 or total above 320 mOsm/kg. All must be met.<br>In HHS, **intravenous volume and sodium replacement** is the focus of treatment. In DKA it is immediate insulin, with vigorous fluids and salt. | <span class="study-source-link"><a href="?chapter=99#p1585">p. 1585</a>, ADA/EASD consensus, 2024</span> · <span class="exam-chip">2026, 2023, 2022</span> |
+| Hyperosmolar hyperglycemic state (HHS), beside ketoacidosis (DKA) | HHS: **severe volume depletion**, often with renal insufficiency. The four criteria: glucose at least 600 mg/dL, β-hydroxybutyrate below 3.0 mmol/L, pH at least 7.3 and bicarbonate at least 15 mmol/L, osmolality effective above 300 or total above 320 mOsm/kg. All four must be met.<br>In HHS, **intravenous volume and sodium replacement** is the focus of treatment. In DKA it is immediate insulin, once potassium is above 3.5 mmol/L, with vigorous fluids and salt. | <span class="study-source-link"><a href="?chapter=99#p1585">p. 1585</a>, ADA/EASD consensus, 2024</span> · <span class="exam-chip">2026, 2023, 2022</span> |
 | Albumin-to-creatinine ratio, in mg/g | Below 30 is normal, 30 to 300 was called microalbuminuria, above 300 macroalbuminuria.<br>Confirm it on 2 of 3 samples over 3 to 6 months. It predicts cardiovascular and renal prognosis and shows the response to treatment. | <span class="study-source-link"><a href="?chapter=99#p1567">p. 1567</a></span> · <span class="exam-chip">2024</span> |
 | Retinopathy | It may begin as early as 7 years before diabetes is diagnosed. | <span class="study-source-link"><a href="?chapter=99#p1563">p. 1563</a></span> |
 | Cognitive screening | **Exam:** at diagnosis, then every 2 to 3 years if normal, every year if borderline.<br>**Now:** every year from age 65.<br>Dementia is about twice as likely with diabetes. So is depression. | <span class="study-source-link"><a href="?chapter=99#p1568">p. 1568</a></span> · <span class="exam-chip">2026</span> |
@@ -1019,7 +1020,7 @@ no: Ham's does not ask to hold it</code></pre>
 | **Biguanide** (metformin) | ↓Hepatic glucose production; ↑insulin-mediated glucose uptake in muscles | No weight gain; minimal hypoglycemia; likely ↓micro- and macrovascular events | GI side effects (diarrhea, abdominal discomfort); lactic acidosis; contraindicated in renal insufficiency and liver failure |
 | **GLP-1 receptor agonists** (liraglutide, dulaglutide, albiglutide, lixisenatide) | ↑Glucose-dependent insulin secretion; ↓glucagon slowing gastric emptying; ↑satiety | Minimal hypoglycemia; weight reduction; ↓postprandial glucose excursions | GI adverse effects (nausea, vomiting);<br>↑heart rate; acute pancreatitis;<br>C-cell hyperplasia / medullary thyroid tumors in animals |
 | **SGLT-2 inhibitors** (canagliflozin, empagliflozin, dapagliflozin) | ↓Renal glucose reabsorption; ↑urinary glucose excretion | Minimal hypoglycemia; weight reduction;<br>↓BP; effective at all T2D stages;<br>once-daily dosing; improved HF outcomes;<br>slower DKD progression. | Caution in renal insufficiency;<br>genitourinary and genital yeast infections;<br>polyuria; hyperkalemia (Ham’s; by KDIGO and the ADA they lower its risk)<span class="study-source-link"> (KDIGO, 2024; ADA, 2027)</span>; orthostatic hypotension;<br>pancreatitis; euglycemic DKA |
-| **DPP-4 inhibitors** (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin) | ↑Glucose-dependent insulin secretion; ↓glucose-dependent glucagon secretion | Minimal hypoglycemia; well tolerated; once-daily dosing | Urticaria / angioedema; possible ↑pancreatitis risk; ↑HF hospitalization; high cost |
+| **DPP-4 inhibitors** (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin) | ↑Glucose-dependent insulin secretion; ↓glucose-dependent glucagon secretion | Minimal hypoglycemia; well tolerated; once-daily dosing | Urticaria / angioedema; possible ↑pancreatitis risk; ↑HF hospitalization with saxagliptin, not shown with sitagliptin; high cost |
 | **TZDs** (pioglitazone, rosiglitazone) | ↑Insulin sensitivity | Minimal hypoglycemia; ↑HDL-C; ↓triglycerides (pioglitazone) | Weight gain; edema / heart failure; bone fractures; ↑LDL-C (rosiglitazone); possible ↑MI |
 | **Sulfonylureas** (glipizide, glimepiride, glyburide) | ↑Insulin secretion from pancreatic β-cells | ↓Microvascular events | Hypoglycemia (especially longer half-life: glyburide); weight gain; skin rash (including photosensitivity) |
 | **Meglitinides** (repaglinide, nateglinide) | ↑Insulin secretion from pancreatic β-cells | ↓Postprandial glucose excursions; dosing flexibility before meals | Hypoglycemia; weight gain; frequent dosing schedule |
@@ -1027,7 +1028,7 @@ no: Ham's does not ask to hold it</code></pre>
 
 - **Biguanides and α-glucosidase inhibitors:** Avoid metformin during **hypoxemic stress** (cardiovascular collapse, respiratory failure, acute MI, septicemia) or hepatic impairment. Acarbose and miglitol also raise GLP-1, are **not recommended in CKD**, and are contraindicated in DKA, cirrhosis, and many intestinal diseases.
 - **GLP-1 agonists and DPP-4 inhibitors:** GLP-1 receptor agonists lower CV events. They were linked to a **lower dementia risk**, but two large trials in early Alzheimer disease showed no clinical benefit<span class="study-source-link"> (ADA, 2027)</span>. Their **once-weekly** injections suit patients requiring intermittent medication help.<br><br>**Never combine a DPP-4 inhibitor with a GLP-1 agonist**; DPP-4 inhibitors can cause severe skin rash and **angioedema with ACE inhibitors**, and **saxagliptin** should be avoided because of increased heart failure incidence.
-- **SGLT-2 inhibitors:** Ensure consistent, adequate carbohydrate intake to prevent **euglycemic DKA**, and counsel patients to **hold SGLT-2 inhibitors for 3 days** before surgery or during acute illness.
+- **SGLT-2 inhibitors:** Ensure consistent, adequate carbohydrate intake to prevent **euglycemic DKA**, and counsel patients to **hold SGLT-2 inhibitors for 3 days** (ertugliflozin 4 days) before surgery or during acute illness.
 - **Insulin transitions:** When moving from a **sulfonylurea to insulin**, establish a clear plan to taper and stop the sulfonylurea, and actively assess for **nocturnal hypoglycemia**—particularly with larger basal insulin doses.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 455–457</p>

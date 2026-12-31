@@ -49,7 +49,7 @@ Familial AD makes up **1%–5%** of cases and typically begins in the late 40s o
 | **PSEN2** (presenilin 2) | 1 | About 4% of familial cases |
 | **APOE** (apolipoprotein E) | 19 | Only established gene for late-onset AD<br>ε4 raises risk, ε2 protects |
 
-APOE ε4: one copy increases AD risk fourfold, two copies 12-fold. By age 85, **27%** of people with one copy had AD, and 55% with two. ε4 is neither necessary nor sufficient, so do not test routinely.
+APOE ε4: one copy increases AD risk fourfold, two copies 12-fold. In one cohort **27%** of people with one copy had AD by age 85, and 55% with two copies by age 80. ε4 is neither necessary nor sufficient, so do not test routinely.
 
 *MAPT* mutations cause a familial frontotemporal dementia with parkinsonism.
 
@@ -65,7 +65,7 @@ APOE ε4: one copy increases AD risk fourfold, two copies 12-fold. By age 85, **
 | The patient has | Think of | Course and clues |
 |---|---|---|
 | Progressive loss of memory for recent events | **Alzheimer disease** | Insidious onset over months to years, then gradual worsening.<br>Behavior and thinking are often worse in the evening. |
-| An abrupt or stepwise change | **Vascular dementia** | One event: acute loss, then some stabilization.<br>Several infarcts: stepwise decline.<br>Without a stroke or TIA: it may be gradual, with slowed processing and poor attention. |
+| An abrupt or stepwise change | **Vascular dementia** | One event: acute loss, then some stabilization, with loss still there after 3 months.<br>Several infarcts: stepwise decline.<br>Without a stroke or TIA: it may be gradual, with slowed processing and poor attention. |
 | Fluctuating attention and alertness | **Dementia with Lewy bodies** | Core features: this fluctuation, recurrent visual hallucinations, spontaneous parkinsonism and REM sleep behavior disorder.<br>Neuroleptic sensitivity, repeated falls and syncope support it. |
 | Early change in behavior or language | **Frontotemporal dementia** | Insidious onset, with relative sparing of memory and visuospatial skills.<br>The behavioral form may bring disinhibition, apathy, loss of empathy, perseveration and hyperorality. |
 
@@ -85,7 +85,7 @@ Nonamnestic presentations (language, visuospatial, executive dysfunction) are of
 
 By the VasCog-2-WSO criteria<span class="study-source-link"> (2025)</span>, vascular dementia needs the course in the table above (abrupt or stepwise; without a stroke or TIA it may be gradual, with slowed processing and poor attention), and:
 
-- **Lost independence.** Because of his cognition, not a physical deficit, he needs help at least with money or medicines.
+- **Lost independence.** Because of his cognition, not a physical deficit, he needs help with complex daily tasks, such as money or medicines.
 - **Vascular disease on imaging**, such as:
   - **at least 2 lacunes outside the brainstem**
   - several infarcts
@@ -180,7 +180,7 @@ Then look for what can be treated:
 
 **Blood tests:** B12, folate, TSH, 25-OH vitamin D, CBC, metabolic panel and liver enzymes. After more than 4 years of metformin, check B12 every year. Consider HIV and syphilis tests for atypical symptoms or risk factors, and check thiamine in heavy alcohol use.
 
-**Syphilis tests:** the treponemal test often stays positive after treatment and does not show whether the infection is active. The RPR falls or becomes negative after treatment. A positive treponemal test with a negative RPR in someone treated long ago is an old scar<span class="study-source-link"> (Harrison p. 1433)</span>.
+**Syphilis tests:** the treponemal test often stays positive after treatment and does not show whether the infection is active. The RPR falls or becomes negative after treatment. A positive treponemal test with a negative RPR in someone treated long ago is usually an old scar, unless he was exposed again<span class="study-source-link"> (Harrison p. 1433)</span>.
 
 **Imaging:** noncontrast head CT or MRI for all documented impairment. MRI shows lacunes better. In most cases a scan from before the symptoms does not count: image again.
 
@@ -317,7 +317,7 @@ In moderate-to-severe Alzheimer disease, memantine may be the first drug when ga
 | Complaint | Drug | What to do |
 |---|---|---|
 | **Gut upset** | Cholinesterase inhibitors: nausea, anorexia, diarrhea.<br>Oral rivastigmine: also dyspepsia. | Give it with food. |
-| **Disturbed sleep** | Cholinesterase inhibitors | A morning dose may help. |
+| **Disturbed sleep** | Cholinesterase inhibitors | A morning dose of donepezil may help. |
 | **Urinary urgency** | Cholinesterase inhibitors | If urgency began on the drug, consider reducing or stopping it.<br>A bladder antimuscarinic can cause retention and counter the benefit to cognition. |
 
 **Side effects of memantine:** Headache is among the adverse effects listed for memantine, with dizziness, confusion and constipation.
@@ -327,9 +327,9 @@ In moderate-to-severe Alzheimer disease, memantine may be the first drug when ga
 
 ## When and how to stop the dementia drugs
 
-**Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose.
+**Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose. Restart if he clearly worsens and the stopping seems to be the cause.
 
-Do not stop a cholinesterase inhibitor while psychosis, agitation or aggression is active, unless the drug made it worse<span class="study-source-link"> (Canadian consensus, 2022)</span>.
+Do not stop a cholinesterase inhibitor while psychosis, agitation or aggression is active, unless the drug made it worse. Syncope, bradycardia or AV block on the drug is a reason to stop at once<span class="study-source-link"> (Canadian consensus, 2022)</span>.
 
 ## Antibodies against amyloid: lecanemab and donanemab
 
@@ -341,9 +341,9 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 
 - Two *APOE* ε4 copies
 - An anticoagulant
-- A previous intracranial hemorrhage, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
+- A previous intracranial hemorrhage, more than 4 microbleeds, superficial siderosis, vasogenic edema or another sign of cerebral amyloid angiopathy on MRI
 - A bleeding disorder that is not controlled
-- For donanemab also severe white matter disease or poorly controlled hypertension
+- For donanemab also severe white matter disease, poorly controlled hypertension, or anything that rules out MRI, such as a pacemaker or claustrophobia
 
 On lecanemab he still declines, only a little more slowly: **0.45 points** less on the Clinical Dementia Rating–Sum of Boxes (CDR-SB) at 18 months. The 0.45 points mean 27% less decline than on placebo.
 
@@ -368,12 +368,14 @@ ARIA causes no symptoms in about 80%. The others have headache, dizziness, visua
 **Severity of ARIA-E on MRI:**
 
 - **Mild:** one site, less than 5 cm
-- **Moderate:** 5 to 10 cm, or more than one site
+- **Moderate:** 5 to 10 cm, or more than one site, each under 10 cm
 - **Severe:** more than 10 cm, with gyral swelling and sulcal effacement
 
 ### When to suspend the infusions
 
-Suspend the infusions with moderate or severe ARIA-E, or with any symptom, until it has resolved on MRI and the symptoms are gone. After a second such episode stop for good. In Europe severe ARIA-E ends donanemab at once<span class="study-source-link"> (European Medicines Agency, 2026)</span>.
+Suspend the infusions with moderate or severe ARIA-E, or with any symptom, until it has resolved on MRI and the symptoms are gone. After a second such episode stop for good.
+
+In Europe donanemab ends for good after any severe or clinically serious ARIA, edema or bleeding. It also ends when ARIA with symptoms, or moderate or severe ARIA, comes back<span class="study-source-link"> (European Medicines Agency, 2026)</span>.
 
 Suspend them also, until MRI shows that it is stable and the symptoms are gone, for:
 
@@ -383,7 +385,7 @@ Suspend them also, until MRI shows that it is stable and the symptoms are gone, 
 
 Most ARIA-E occurs early, within the first 7 doses. By 17 weeks 81% has resolved on MRI.
 
-Repeat the MRI before infusions 3, 5, 7 and 14 of lecanemab, and before infusions 2, 3, 4 and 7 of donanemab<span class="study-source-link"> (European Medicines Agency, 2026)</span>.
+Repeat the MRI before infusions 3, 5, 7 and 14 of lecanemab, and before infusions 2, 3, 4 and 7 of donanemab. With one ε4 copy or an earlier ARIA repeat it also before infusion 12 of donanemab<span class="study-source-link"> (European Medicines Agency, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>; lecanemab trial (Clarity AD), NEJM 2023; Kisunla (donanemab) label (FDA), 2026; European Medicines Agency overviews of Leqembi (lecanemab) and Kisunla (donanemab), 2026; Rabinovici et al., donanemab appropriate use recommendations, 2025; Leqembi (lecanemab) label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-be30faa89f4f223edef3ac59">Asked 1x · 2025</a></p>
@@ -478,7 +480,9 @@ At home he may need, for example, a stove timer and help with bathing. If he mak
 
 ### Driving
 
-**In Israel**, you must report a driver to the Medical Institute for Road Safety (Marvad) when his function or cognition is **actually impaired** and you doubt his fitness to drive. This duty overrides confidentiality. An early diagnosis alone is not necessarily a reason.
+**In Israel**, you must report a driver to the Medical Institute for Road Safety (Marvad) when his function or cognition is **actually impaired** and you doubt his fitness to drive. The same holds for a real risk of a sudden event at the wheel, such as fainting or a seizure. This duty overrides confidentiality.
+
+An early diagnosis alone is not necessarily a reason.
 
 When you report, advise him to stop driving until the Institute examines him, and document it<span class="study-source-link"> (MoH circular 6/2023)</span>.
 
@@ -550,7 +554,7 @@ When comfort is the goal, treat only the symptoms and agree on a do-not-hospital
 
 - He must still get routine treatment of intercurrent illnesses, antibiotics included, even against an earlier wish.
 - The law does not name pneumonia; an Israeli study reads it as included (Harpaz, 2024).
-- Antibiotics may be withheld only in the terminal stage (at most two weeks to live), if he both suffers significantly and did not want life prolonged.
+- Antibiotics may be withheld only in the terminal stage (several vital systems have failed, at most two weeks to live, even with treatment), if he both suffers significantly and did not want life prolonged.
 
 ### Eating and drinking
 
@@ -558,7 +562,7 @@ As swallowing becomes difficult, he may need a modified diet and **one-on-one fe
 
 **In Israel**, a **dying patient** with dementia (at most six months to live, even with treatment) must be given food and fluids, even by artificial means, unless a clear, specific medical contraindication is documented. Until the terminal stage, the earlier wish of a patient who is no longer competent does not cancel this.
 
-In the **terminal stage** (several vital systems have failed, at most two weeks to live, even with treatment) he must still be given fluids, unless they cause suffering or harm.
+In the **terminal stage** (several vital systems have failed, at most two weeks to live, even with treatment) he must still be given fluids, unless the responsible doctor finds that they cause suffering or harm.
 
 When a dying patient cannot eat enough by mouth, PEG is preferred to a nasogastric tube for comfort, when medically possible. It is **prohibited during an acute illness and in the terminal stage**, because it endangers his life<span class="study-source-link"> (Dying Patient Law and its national committee)</span>.
 
@@ -577,7 +581,7 @@ When a dying patient cannot eat enough by mouth, PEG is preferred to a nasogastr
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Side effects of cholinesterase inhibitors | Bradycardia, AV block, syncope and unintentional weight loss: stop the drug.<br>Nausea, anorexia, diarrhea: give it with food.<br>Disturbed sleep: a morning dose may help. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
+| Side effects of cholinesterase inhibitors | Bradycardia, AV block, syncope and unintentional weight loss: stop the drug.<br>Nausea, anorexia, diarrhea: give it with food.<br>Disturbed sleep: a morning dose of donepezil may help. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
 | Donepezil dose | 5 mg once daily, and 10 mg after 4 to 6 weeks.<br>The 23 mg tablet is for moderate to severe Alzheimer disease (AD), after 3 months on 10 mg and only if strongly indicated. It must not be split, crushed or chewed. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a>, <a href="?chapter=59#p912">p. 912</a></span> |
 | Galantamine dose | 4, 8, 12 mg twice daily, at least 4 weeks per step.<br>Extended release: 8, 16, 24 mg every morning.<br>At most 16 mg a day at creatinine clearance 9 to 59 mL/min, and in moderate liver impairment. Avoid it below 9 and in severe liver impairment. | <span class="study-source-link"><a href="?chapter=59#p912">p. 912</a></span> |
 | Rivastigmine dose | Capsules: 1.5, 3, 4.5, 6 mg twice daily, at least 2 weeks per step, in Parkinson disease dementia at least 4.<br>Patch: 4.6, 9.5, 13.3 mg/24 h, at least 4 weeks per step (4 to 6 before the 9.5 patch in mild to moderate disease). | <span class="study-source-link"><a href="?chapter=59#p912">p. 912</a>, <a href="?chapter=59#p913">p. 913</a></span> |
@@ -604,7 +608,7 @@ Aducanumab, in the last row of Table 59-7, was discontinued in 2024.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Imaging for vascular dementia | At least 2 lacunes outside the brainstem, several infarcts, or extensive white matter changes (Fazekas 2 to 3).<br>One lacune may be enough if strategic or with such changes. One infarct may be enough if extensive or strategic. | <span class="exam-chip">2026</span> |
+| Imaging for vascular dementia | At least 2 lacunes outside the brainstem, several infarcts, a large or lobar hemorrhage, two hemorrhages, or extensive white matter changes (Fazekas 2 to 3).<br>One lacune may be enough if strategic or with such changes. One infarct may be enough if extensive or strategic. | <span class="exam-chip">2026</span> |
 | Vascular mild cognitive impairment (MCI) or vascular dementia | MCI: typically 1 to 2 standard deviations below the norm, independence kept.<br>Dementia: typically at least 2 below, independence lost. |  |
 
 ### Diagnosis
@@ -806,7 +810,7 @@ This staging is for dementia already diagnosed. With independence kept, a MoCA o
 | --- | --- | --- | --- | --- | --- |
 | **Donepezil** | 5 mg daily | 10 mg daily | 5 mg daily | 5, 10, 23 mg tablet, ODT, patch | Bradycardia, cardiac conduction disease |
 | **Galantamine IR** | 4 mg BID | 12 mg BID | 8 mg BID | 4, 8, 12 mg tablet, oral solution | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh 10–15). At most 16 mg a day with Child-Pugh 7–9<span class="study-source-link"> (label, 2025)</span> |
-| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 16, 24 mg capsule | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh 10–15). At most 16 mg a day with Child-Pugh 7–9<span class="study-source-link"> (label, 2025)</span> |
+| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily, after at least 4 weeks on 8 mg and 4 on 16 mg | 16 mg daily | 8, 16, 24 mg capsule | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh 10–15). At most 16 mg a day with Child-Pugh 7–9<span class="study-source-link"> (label, 2025)</span> |
 | **Rivastigmine oral** | 1.5 mg BID | 6 mg BID | 3 mg BID | 1.5, 3, 4.5, 6 mg tablet | Bradycardia, cardiac conduction disease |
 | **Rivastigmine patch** (preferred) | 4.6 mg daily | 9.5 mg daily, in severe Alzheimer disease 13.3 mg<span class="study-source-link"> (label, 2024)</span> | 9.5 mg daily, in severe disease 13.3 mg | 4.6, 9.5, 13.3 mg patch | Bradycardia, cardiac conduction disease; adjust for hepatic impairment and low body weight |
 
@@ -823,7 +827,7 @@ This staging is for dementia already diagnosed. With independence kept, a MoCA o
 | **Olanzapine** | 2.5 mg / no target / max 10 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
 | **Risperidone** | 0.25–0.5 mg / no target / max 1 mg daily | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD/related dementias and renal or hepatic disease; NMS risk |
 | **Quetiapine** | 12.5–25 mg / no target / max 200 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, lower EPS risk, QT prolongation | NMS risk |
-| **Pimavanserin** | 34 mg / 34 mg / max 34 mg daily | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | Approved for Parkinson's disease psychosis |
+| **Pimavanserin** | 34 mg / 34 mg / max 34 mg daily, in one dose; 10 mg with a strong CYP3A4 inhibitor<span class="study-source-link"> (label, 2026)</span> | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | Approved for Parkinson's disease psychosis |
 
 **Illustrative DICE approach for post-fall sitting-triggered mealtime agitation**
 

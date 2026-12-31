@@ -56,11 +56,13 @@ window.HazzardSimulation = (() => {
     });
     s.status='submitted';s.at=Math.max(Date.now(),s.at+1);v.at=s.at;
     write(v);
-    if(attempted.size)HazzardMCQ.gradesSaved(answers,()=>{
-      const byId=new Map(list?.map(q=>[q.id,q]));
-      return {kind:'paper',grades:(s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id)))
+    // For the study log: which paper, how many slots, how many of them blank, and whether the clock handed it in.
+    const detail=()=>{
+      const byId=new Map(list?.map(q=>[q.id,q])),result=v.history[s.id];
+      return {kind:'paper',about:[s.sitting,s.ids.length,s.ids.length-(result?.answered||0),result?.automatic?'time ran out':'handed in'],grades:(s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id)))
         .map(({id,entry})=>[byId.get(HazzardMCQ.currentId(id)),entry,s.answers[id]])};
-    });
+    };
+    if(attempted.size)HazzardMCQ.gradesSaved(answers,detail);else window.HazzardDebug?.study?.batch(detail);
     return v;
   }
   async function submit(automatic=false,expectedAttempt=null){

@@ -683,7 +683,7 @@ window.HazzardPracticeDirectory = (() => {
     if(saved)url.searchParams.set('onlySaved','1');
     if(mode==='weak')url.searchParams.set('onlyWeak','1');
     url.searchParams.set('kind',kind);
-    if(track&&track!=='all')url.searchParams.set('track',track);else url.searchParams.delete('track');
+    url.searchParams.set('track',track||'all');
     url.searchParams.set('topics',topics.join(','));
     url.searchParams.set('examSitting',sitting);
     url.searchParams.set('term',term);

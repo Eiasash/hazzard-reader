@@ -326,7 +326,7 @@ A low or improving score changes nothing as long as what remains disables him. I
 
 #### Drug and dose: alteplase or tenecteplase
 
-Before the drug you need only a fingerstick glucose, and the INR if he takes warfarin<span class="study-source-link"> (Ham's 8e, p. 619)</span>.
+Before the drug you need only a fingerstick glucose, and the INR if he takes warfarin, unless you suspect low platelets or a clotting disorder<span class="study-source-link"> (Ham's 8e, p. 619)</span>.
 
 The dose of alteplase is **0.9 mg/kg** intravenously, up to **90 mg**<span class="study-source-link"> (ESO, 2023)</span>. The first 10% is an immediate bolus, and the rest runs over 1 hour.
 
@@ -371,7 +371,9 @@ Do not delay, even when perfusion imaging looks favorable.
 
 **Basilar artery occlusion**, within 24 hours and without extensive infarction: at an NIHSS of 10 or more, consider adding thrombectomy, on very weak evidence. Below 10, medical treatment alone appeared safer<span class="study-source-link"> (ESO/ESMINT, 2024)</span>.
 
-The American guideline now recommends thrombectomy within 24 hours at an NIHSS of 10 or more, with little or no disability before and a PC-ASPECTS of at least 6 (the same CT score for the territory of the basilar artery). At an NIHSS of 6 to 9 it is not well established<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+The American guideline now recommends thrombectomy within 24 hours at an NIHSS of 10 or more, with little or no disability before and a PC-ASPECTS of at least 6 (a similar CT score for the territory of the basilar artery, in which the pons and the midbrain cost 2 points each).
+
+At an NIHSS of 6 to 9 it is not well established<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 ### After thrombolysis: bleeding
 
@@ -380,7 +382,7 @@ Repeat the CT or MRI at **24 hours** after thrombolysis. Until it has ruled out 
 Suspect a hemorrhage when he develops severe headache, a sudden rise in blood pressure, nausea or vomiting, or gets worse neurologically<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 1. Stop any running infusion at once and reimage the brain (Harrison 22e, p. 3441).
-2. For a symptomatic hemorrhage give cryoprecipitate, prothrombin complex concentrate (PCC) or tranexamic acid, alone or in combination.
+2. For a symptomatic hemorrhage give cryoprecipitate, prothrombin complex concentrate (PCC) or tranexamic acid, alone or in combination. **Now** cryoprecipitate comes first, to a fibrinogen of at least 150 mg/dL<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 3. Call neurosurgery and hematology.
 
 ### With or without thrombolysis: swallowing, glucose, blood pressure
@@ -447,7 +449,9 @@ Weakness on one side for 60 minutes or more already gives 4 points, before age, 
 
 Give **aspirin 50 to 325 mg/day** as soon as possible after the stroke or TIA, unless it is contraindicated or the risk of bleeding is too high. After thrombolysis avoid it until the CT or MRI at **24 hours** has ruled out a hemorrhage, unless strongly indicated. Clopidogrel is also a first-line drug.
 
-After a **minor stroke** (NIHSS 3 or less) or a **high-risk TIA** (ABCD2 score 4 or more), start aspirin and clopidogrel within 24 hours, provided he had no thrombolysis. **Now**, when atherosclerosis is the likely cause, it is also reasonable up to **72 hours** and up to an NIHSS of **5**<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+After a **minor stroke** (NIHSS 3 or less) or a **high-risk TIA** (ABCD2 score 4 or more), start aspirin and clopidogrel within 24 hours, provided he had no thrombolysis.
+
+The first dose of clopidogrel is 300 or 600 mg. **Now**, when atherosclerosis is the likely cause, it is also reasonable up to **72 hours** and up to an NIHSS of **5**<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 Give both for **21 days**, then continue with one<span class="study-source-link"> (AHA/ASA, 2026)</span>. Do not give both for longer, because the risk of bleeding builds up after the first week. The exception is a symptomatic severe stenosis (70% to 99%) inside the skull: 90 days.
 
@@ -606,7 +610,7 @@ Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologi
 
 **Now:** any one of these signs, or a cerebellar volume of 15 mL or more even without them, is reason enough for urgent surgery, because it lowers mortality<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-The Glasgow Coma Scale (GCS) runs from 3 to 15, and high is good. At 8 or less, or with herniation, hydrocephalus or a significant intraventricular hemorrhage, the intracranial pressure should be monitored and treated.
+The Glasgow Coma Scale (GCS) runs from 3 to 15, and high is good. At 8 or less, or with herniation, hydrocephalus or a significant intraventricular hemorrhage, the intracranial pressure should be monitored and treated. When hydrocephalus lowers his consciousness, drain the ventricle<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 > Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, and a large trial found no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL with a moderate to severe deficit, GCS 5 to 14, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours of onset. <span class="study-source-link">— AHA/ASA, 2026</span>
 
@@ -640,7 +644,7 @@ Do the lumbar puncture at least 12 hours after onset, and look for bilirubin (xa
 | **Rerupture** | After aneurysmal SAH, **rerupture is most frequent in the first 72 hours**. | Early clipping or coiling prevents many reruptures. |
 | **Pulmonary embolism** | It can come in the first days after the skull was opened<span class="study-source-link"> (Harrison p. 3461)</span>. | Aneurysm closed from inside the artery: heparin. Skull opened in the last days: consider a vena cava filter. |
 | **Acute hydrocephalus** | It comes in the first day or two, with worsening stupor. | It requires ventricular drainage. |
-| **Vasospasm** | Vasospasm often develops on days **4–14** and may cause a new focal deficit. | Oral nimodipine, **60 mg every 4 hours**, lowers mortality and delayed ischemia. |
+| **Vasospasm** | Vasospasm often develops on days **4–14** and may cause a new focal deficit. | Oral nimodipine, **60 mg every 4 hours**, lowers mortality and delayed ischemia. Begin it early, before any spasm. |
 | **Fever without infection** | A temperature of **38 °C or higher** is common. | Do not confuse it with meningitis. |
 | **Delayed hydrocephalus** | It comes several days to weeks later, with worsening stupor or with the triad described below. | He may need a ventriculoperitoneal shunt. |
 
@@ -777,7 +781,7 @@ The average risk is 10% within 9 to 10 years, but prospective studies found 11.5
 
 Treat a documented seizure. Routine primary antiseizure prophylaxis is not recommended after a stroke of any type. It has no proven benefit, and the side effects of the drugs can worsen the outcome.
 
-A poststroke seizure has a high risk of coming back. In the few trials lamotrigine, levetiracetam and gabapentin worked about equally well, and lamotrigine had fewer side effects<span class="study-source-link"> (Ham's 8e, p. 623)</span>.
+A late seizure has a high risk of coming back. After one in the first week, lasting treatment is not established. In the few trials lamotrigine, levetiracetam and gabapentin worked about equally well, and lamotrigine had fewer side effects<span class="study-source-link"> (Ham's 8e, p. 623)</span>.
 
 Before he drives again, the Handbook asks for at least 6 months without a seizure, stable treatment, and an assessment by a neurologist with an EEG. Rules differ between countries.
 
@@ -916,10 +920,10 @@ The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Size of a brain hemorrhage | Cerebellar, larger than 3 cm, with worsening, brainstem compression or hydrocephalus: evacuate early.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
+| Size of a brain hemorrhage | Cerebellar, larger than 3 cm, with worsening, brainstem compression or hydrocephalus: evacuate early.<br>Now any one of these signs, or a volume of 15 mL, is enough.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
 | Blood pressure in a brain hemorrhage | From a presenting systolic pressure of 150 to 220 mmHg, lowering it to 140 mmHg is likely safe.<br>From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
 | After a subarachnoid hemorrhage (SAH) | Rebleeding is most frequent in the first 72 hours.<br>Vasospasm usually develops on days 4 to 14.<br>Hydrocephalus comes in the first day or two, or days to weeks later. | <span class="exam-chip">2023</span> |
-| Nimodipine | After a subarachnoid hemorrhage, 60 mg by mouth every 4 hours.<br>It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
+| Nimodipine | After a subarachnoid hemorrhage, 60 mg by mouth every 4 hours, begun within 4 days and given for 21 days.<br>It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
 
 ### After a stroke
 
@@ -1053,7 +1057,7 @@ The criteria were agreed by 49 to 54 experts (75% threshold) and endorsed by the
 ### Intracranial hemorrhage and complications
 
 - **Acute ICH blood pressure stability:** Ham's lowers SBP to **140 mm Hg** and keeps it between **130 and 150 mm Hg**; the target is now **130–140 mm Hg** for a presenting SBP up to **220 mm Hg**, and **avoiding large BP fluctuations** can improve outcomes.
-- **Post-stroke seizures — timing and AED choice:** About **45%** of epilepsy above age 65 occurs in patients with prior stroke. Ham's distinguishes **early seizures (≤2 weeks)** (acute excitotoxicity and blood-brain barrier disruption) from **late seizures (>2 weeks)** (chronic hyperexcitability and synaptic plasticity). Routine AED prophylaxis is not recommended, but documented post-stroke seizures carry high recurrence risk and require treatment: limited RCTs show similar efficacy for **lamotrigine, levetiracetam, and gabapentin**, with **fewer side effects on lamotrigine** and **~80% seizure control** in two small **levetiracetam** trials.
+- **Post-stroke seizures — timing and AED choice:** About **45%** of epilepsy above age 65 occurs in patients with prior stroke. Ham's distinguishes **early seizures (≤2 weeks)** (acute excitotoxicity and blood-brain barrier disruption) from **late seizures (>2 weeks)** (chronic hyperexcitability and synaptic plasticity). Routine AED prophylaxis is not recommended, but documented late post-stroke seizures carry high recurrence risk and require treatment: limited RCTs show similar efficacy for **lamotrigine, levetiracetam, and gabapentin**, with **fewer side effects on lamotrigine** and **~80% seizure control** in two small **levetiracetam** trials.
 
 <p class="section-sources">Sources: Ham's 8e, p. 623</p>
 
@@ -1160,7 +1164,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN III midbrain); Wallenbe
 
 <details class="study-self-check" data-check-key="62s:recall-7"><summary>How is symptomatic intracranial hemorrhage (sICH) after IV thrombolysis managed urgently?</summary>
 
-<strong>Stop thrombolytic immediately</strong>, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (<a href="?chapter=62#p966">pp. 966–970</a>; stopping the infusion: Harrison 22e, p. 3441)
+<strong>Stop thrombolytic immediately</strong>, confirm on CT, give procoagulant reversal (now cryoprecipitate first; the book also lists prothrombin complex concentrate or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (<a href="?chapter=62#p966">pp. 966–970</a>; stopping the infusion: Harrison 22e, p. 3441)
 
 </details>
 

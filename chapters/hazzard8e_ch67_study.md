@@ -132,7 +132,7 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 | He is | What the law says |
 | --- | --- |
 | **Dying:** at most 6 months to live (section 16) | **He gets food and fluids,** also by another way than the mouth, and also against his earlier wish. Not when it is shown to harm him or to make him suffer. |
-| **In the final stage:** several organs failed, at most 2 weeks to live (section 17) | If he suffers much and had not wanted his life prolonged: **no food, but fluids go on,** unless they harm him or make him suffer. |
+| **In the final stage:** several organs failed, at most 2 weeks to live (section 17) | If he suffers much and had not wanted his life prolonged: **no food, but fluids go on,** unless the responsible doctor finds that they harm him or make him suffer. |
 
 **Dementia alone does not make him a dying patient.** The responsible doctor writes the decision about food and fluids and its medical reasons in the record<span class="study-source-link"> (National Committee, 11.8.2016, pp. 1–2, 5)</span>.
 
@@ -313,7 +313,7 @@ On p1047, Hazzard prints "metastatic lung cell cancer" for metastatic non-small-
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Feeding a dying patient in Israel | A capable patient may refuse food and fluids.<br>**Not capable, dying** (at most 6 months to live): food and fluids are given unless medically contraindicated.<br>**Not capable, final stage** (at most 2 weeks): if the patient suffers significantly and did not want life prolonged, food is withheld. Fluids go on unless they cause suffering or harm. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
+| Feeding a dying patient in Israel | A capable patient may refuse food and fluids.<br>**Not capable, dying** (at most 6 months to live): food and fluids are given unless medically contraindicated.<br>**Not capable, final stage** (several vital systems have failed, at most 2 weeks to live, even with treatment): if the patient suffers significantly and did not want life prolonged, food is withheld. Fluids go on unless the responsible doctor finds that they cause suffering or harm. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
 | Pain when self-report fails | Pain Assessment in Advanced Dementia (PAINAD): 5 observed items, scored 0 to 10.<br>Breathing, sounds, face, body, and whether he can be comforted. | <span class="study-source-link">Warden 2003</span> · <span class="exam-chip">2023</span> |
 | Pain treatment for agitation | In one nursing-home dementia trial, stepwise analgesia cut agitation by 17% on average. | <span class="study-source-link">Husebo, BMJ, 2011</span> |
 

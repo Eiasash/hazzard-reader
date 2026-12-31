@@ -88,7 +88,7 @@ window.HazzardSearchTerms = (() => {
     ['לפני ניתוח|טרום ניתוח','27','preoperative'],['הרדמה','28','anesthesia'],['תזונה','30','nutrition'],['תת תזונה','30','malnutrition'],['השמנה','30','obesity'],
     ['peg|פג|גסטרוסטומיה','30','gastrostomy'],['בליעה|הפרעות בליעה|הפרעת בליעה|דיספגיה','31','dysphagia'],['בריאות הפה','32','oral health'],['ראייה|לקות ראייה','33','low vision'],
     ['גלוקומה|גלאוקומה','33','glaucoma'],['קטרקט|cataracts','33','cataract*'],['שמיעה|ירידה בשמיעה|לקות שמיעה|ליקוי שמיעה','34','hearing'],['bph|ערמונית מוגדלת|הגדלת ערמונית','38','benign prostatic'],
-    ['היפונתרמיה','39','hyponatremia'],['aredia',null,'pamidronate'],['חוק|ישראל|ברוקדייל|אפוטרופוס|אפוטרופסות|ייפוי כוח|ייפוי כוח מתמשך|הנחיות מקדימות','law'],
+    ['היפונתרמיה','39','hyponatremia'],['aredia',null,'pamidronate'],['folate|vitamin b9',null,'folic acid'],['חוק|ישראל|ברוקדייל|אפוטרופוס|אפוטרופסות|ייפוי כוח|ייפוי כוח מתמשך|הנחיות מקדימות','law'],
     ['מאמרים|p005|beers|aa iwg|vascog','articles'],
     ['ניטרוס',null,'nitrous oxide'],
     ['וורפרין|וורפארין|וארפרין|קומדין',null,'warfarin'],

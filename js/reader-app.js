@@ -292,6 +292,7 @@ skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||c
 chapterHeader.prepend(skipLink,navBack,libraryHeader,flashHeader);
 const readerConnection=document.createElement('div');readerConnection.id='readerConnection';readerConnection.hidden=true;readerConnection.setAttribute('role','status');
  chapterHeader.append(fab,readerConnection);document.body.prepend(chapterHeader);
+function nameSearch(label){const button=$('#findToggle');button.setAttribute('aria-label',label);button.title=label;}
 function syncLibraryHeader(){
   const page=currentView==='desk'?'home':currentView==='library'?'chapters':currentView==='reader'&&copy.dataset.chapterId==='drugs'&&!statisticsTitle?'drugs':'';
   const titleTag=page==='chapters'||page==='drugs'?'h1':'strong';
@@ -299,10 +300,8 @@ function syncLibraryHeader(){
   chapterHeader.dataset.library=page;libraryTitle.textContent=page==='home'?'Home':page==='chapters'?'Chapters':'Medicines';
   if(page)delete chapterHeader.dataset.questionSearch;
   libraryHeader.hidden=!page;$('#chapterSearch').hidden=page!=='chapters';
-  const findBtn=$('#findToggle');
-  if(page==='chapters'){findBtn.setAttribute('aria-label','Search the reader');findBtn.title='Search the reader';}
-  else if(page==='drugs'){findBtn.setAttribute('aria-label','Search medicines');findBtn.title='Search medicines';}
-
+  if(page==='chapters')nameSearch('Search the reader');
+  else if(page==='drugs')nameSearch('Search medicines');
 }
 const findBar=document.createElement('div');findBar.id='findBar';findBar.hidden=true;findBar.setAttribute('role','search');
 findBar.innerHTML='<input id="findText" type="search" aria-label="Find on this page" placeholder="Find on this page"><button id="findClose" aria-label="Close find">✕</button><div class="find-actions"><span id="findCount" role="status" hidden></span><button id="findPrevious" aria-label="Previous match" hidden>↑</button><button id="findNext" aria-label="Next match" hidden>↓</button></div>';
@@ -690,6 +689,7 @@ async function renderStatistics(pane=null,snap=null){
   statisticsTitle||={text:title.textContent,title:title.title,label:title.getAttribute('aria-label')||'',disabled:title.disabled,panel:title.dataset.panel,controls:[...document.querySelectorAll('#findToggle')].map(n=>[n,n.hidden])};
    title.textContent=title.title=screen;title.setAttribute('aria-label',screen);title.disabled=true;title.removeAttribute('data-panel');title.removeAttribute('aria-expanded');
   for(const [node]of statisticsTitle.controls)node.hidden=false;
+  nameSearch('Search questions');
   document.body.classList.add('statistics-open');delete chapterHeader.dataset.questionSearch;delete chapterHeader.dataset.library;libraryHeader.hidden=true;setHeaderHidden(false);
   if(mcq)disposeQuestions();
   currentView='reader';
@@ -1412,7 +1412,7 @@ function rememberFind(){
 function closeFind(){clearTimeout(findTimer);if(!findBar.hidden){$('#findText').blur();focusAfterPanelClose=$('#findToggle');closePanel()}}
 function openFind(){
   if(document.querySelector('#mcqViewport[data-timed-exam]'))return;
-  const medicines=currentView==='reader'&&cid==='drugs';
+  const medicines=currentView==='reader'&&cid==='drugs'&&!statisticsTitle;
   if(currentView==='library'||medicines){
     setHeaderHidden(false);
     const input=$(medicines?'#drugSearch':'#chapterSearch');
@@ -2345,7 +2345,7 @@ async function resumeReadingPlace(place,reload=false){
 function setQuestionHeader(name,searchable){
   if(statisticsTitle||currentView!=='reader'||panel.open)return;
   chapterHeader.dataset.questionSearch=searchable?'available':'hidden';
-  if(searchable)$('#findToggle').title='Find questions';
+  if(searchable)nameSearch('Find questions');
   if(!name)return;
   const title=$('#chapterHeaderTitle');
   title.textContent=title.title=name;title.setAttribute('aria-label',name);
@@ -2859,9 +2859,9 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
             HazzardScreenResume.restoreSurface(host,saved);
           }
       }
-      $('#findToggle').setAttribute('aria-label','Find questions');
+      nameSearch('Find questions');
     }else{
-      if(!medicines)$('#findToggle').setAttribute('aria-label','Find on this page');
+      if(!medicines)nameSearch('Find on this page');
       if(!state?.hazzardTabReturn){
           await readingTools.landAtRoute(url,state,back||(revisionFocus&&activeSnap?.summaryMode==='quick'),activeSnap,reload);
       }

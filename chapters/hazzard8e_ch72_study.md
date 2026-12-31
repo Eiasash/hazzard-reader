@@ -153,7 +153,7 @@ Avoid calling care "futile" in family talks. Survival estimates are imprecise, a
 | **Feeding tubes** | The American Geriatrics Society (AGS) and Choosing Wisely advise against feeding tubes in **advanced dementia** (no benefit in survival, comfort, aspiration, or pressure ulcers).<br>**In Israel**, a dying patient with dementia who cannot get enough by mouth still gets food and fluids, even by a tube, unless this harms him; in the final stage he gets fluids<span class="study-source-link"> (National Committee, 2016)</span> |
 | **Antibiotics** | Weigh burden, multidrug-resistant organisms, and *Clostridioides difficile* risk.<br>One prospective study linked antimicrobials in advanced dementia pneumonia to longer life (273 days on average) but more discomfort<span class="study-source-link"> (NEJM, 2015)</span>, whereas opioids and antipyretics relieve symptoms.<br>**In Israel**, when he is dying and can no longer decide, antibiotics may be left out only in the final stage, if he suffers significantly and did not want his life prolonged<span class="study-source-link"> (Dying Patient Act, 2005)</span> |
 | **Dialysis initiation** | Starting dialysis over **age 85 years** with poor function and multimorbidity may not extend life.<br>54% 1-year survival in octogenarians/nonagenarians.<br>87% of nursing-home starters die or decline within 1 year. |
-| **Dialysis withdrawal** | Before honoring a capacitated patient's request to stop:<br>screen for **depression** and remediable burdens,<br>document capacity,<br>and involve family and friends.<br>Then document his wishes on resuscitation and artificial nutrition, and think of hospice |
+| **Dialysis withdrawal** | Before honoring a capacitated patient's request to stop:<br>screen for **depression** and remediable burdens,<br>document capacity,<br>and, if he agrees, involve family and friends.<br>Then document his wishes on resuscitation and artificial nutrition, and think of hospice |
 | **Withholding versus withdrawing** | Secular bioethics views both as **ethically equivalent**, though withdrawing feels psychologically harder |
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a>; Dying Patient Act 2005; IMA 2020</p>
@@ -194,7 +194,7 @@ For an incapable dying patient with significant suffering who is not yet in the 
 - Food and fluids, even artificially
 
 
-For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering.
+For an incapable final-stage patient forgoing treatment, fluids continue unless the responsible physician finds that they cause harm or suffering.
 
 For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
@@ -209,7 +209,7 @@ Severe, intolerable symptoms sometimes persist near the end of life despite skil
 | End-of-life option | Key definition and ethical or legal rule |
 | --- | --- |
 | **Palliative sedation** | Last-resort intentional lowering of consciousness to relieve intractable symptoms (agitated delirium, dyspnea, pain, nausea, vomiting, urinary retention from clots, gastrointestinal pain, uncontrolled bleeding, or myoclonus) in comfort-focused terminal patients |
-| **Voluntary stopping of eating and drinking (VSED)** | Voluntarily initiated by a capacitated person near the end of life; stopping eating and drinking by advance directive (SED by AD) in advanced dementia is contested.<br>In Israel a dying patient without capacity gets food and fluids even against his earlier wish. In the final stage food may be left out, if he suffers significantly and did not want his life prolonged, but fluids go on unless they harm him<span class="study-source-link"> (Dying Patient Act, 2005, sections 16–17)</span> |
+| **Voluntary stopping of eating and drinking (VSED)** | Voluntarily initiated by a capacitated person near the end of life; stopping eating and drinking by advance directive (SED by AD) in advanced dementia is contested.<br>In Israel a dying patient without capacity gets food and fluids even against his earlier wish. In the final stage food may be left out, if he suffers significantly and did not want his life prolonged. Fluids go on unless the responsible physician finds that they cause suffering or harm<span class="study-source-link"> (Dying Patient Act, 2005, sections 16–17)</span> |
 | **Physician aid in dying (PAD)** | Clinician supplies means or information and a capacitated patient self-administers lethal medication (also termed physician-assisted suicide [PAS]).<br>In Israel the law forbids it, even at the patient's request<span class="study-source-link"> (Dying Patient Act, 2005, sections 19–20)</span> |
 | **Euthanasia** | Another person, such as a clinician, intentionally administers a lethal agent to end life.<br>In Israel the law forbids it, even at the patient's request<span class="study-source-link"> (Dying Patient Act, 2005, sections 19–20)</span> |
 
@@ -624,7 +624,7 @@ On p. 1106, the chapter prose omits Luxembourg when listing countries where volu
 
 <details class="study-self-check" data-check-key="72s:recall-10"><summary>What must a clinician check before honoring a capacitated older adult's request to stop maintenance dialysis?</summary>
 
-<strong>Screen for depression and remediable burdens, confirm/document capacity</strong>, involve family and friends, and arrange multidisciplinary palliative or hospice care. (<a href="?chapter=83#p1296">Ch. 83, pp. 1296–1297</a>)
+<strong>Screen for depression and remediable burdens, confirm/document capacity</strong>, involve family and friends if he agrees, and arrange multidisciplinary palliative or hospice care. (<a href="?chapter=83#p1296">Ch. 83, pp. 1296–1297</a>)
 
 </details>
 

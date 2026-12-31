@@ -43,7 +43,7 @@ window.HazzardReading = (() => {
     // A question of another chapter is an exam question like the others. Only a set with a question of our own is not.
     const exam=!byId.size||ids.every(id=>byId.has(id));
     const one=ids.length===1;
-    link.textContent=link.lang==='he'?(one?'שאלת בחינה אחת':ids.length+' שאלות בחינה'):ids.length+(exam?' exam':'')+(one?' question':' questions');
+    link.textContent=link.lang==='he'?(one?(exam?'שאלת בחינה':'שאלה')+' אחת':ids.length+' שאלות'+(exam?' בחינה':'')):ids.length+(exam?' exam':'')+(one?' question':' questions');
     link.insertAdjacentHTML('beforeend',HazzardIcon('forward'));
     link.title=years;
     link.setAttribute('aria-label',[exam&&link.lang!=='he'?HazzardEvidence.askedDescription(ids.length):link.textContent,years].filter(Boolean).join(' \u00b7 '));
@@ -194,6 +194,8 @@ window.HazzardReading = (() => {
         !/(?:source|guidelin|circular|label|trial|study|review|MoH|Harrison|Hazzard|et al|20\d{2}|עמ[׳״']|ברוקדייל|למ[״״\u0022]ס|משרד הבריאות|חוזר|נוהל|תקנות|חוק)/i.test(sourceLabel(cite))){
         const after=document.createRange();after.selectNodeContents(node);after.setStartAfter(cite);
         if(/[\p{L}\p{N}]/u.test(after.toString()))continue;
+        // The last of several linked names belongs to its sentence.
+        if(/\b(?:and|or)\s*$/i.test(cite.previousSibling?.textContent||''))continue;
       }
       if(links.some(a=>a.href.includes('chapter=bank')))continue;
       if(links.length){
@@ -646,6 +648,11 @@ window.HazzardReading = (() => {
       opening.push(heading);
       for(let next=heading.nextElementSibling;next;next=next.nextElementSibling){
         if(next.matches('ul,ol')){opening.push(next);continue;}
+        // A point cut by a printed page goes on behind the page number.
+        if(next.matches('p')&&opening.at(-1).matches('ul,ol,p')&&!/[.!?:]$/.test(clean(opening.findLast(el=>el.matches('ul,ol'))?.lastElementChild?.textContent||'.'))&&
+           (next.matches(':has(>a.pg:only-child)')||/^\p{Ll}/u.test(clean(next.textContent)))){
+          opening.push(next);continue;
+        }
         if(next.matches('.note,blockquote')&&next.nextElementSibling?.matches('ol,ul')&&
            opening.at(-1)?.matches('ol,ul')&&/^\s*\[sic\b/i.test(clean(next.textContent))){
           opening.push(next);continue;
@@ -1042,7 +1049,7 @@ window.HazzardReading = (() => {
   // What a note of the app gives him (Eias, 31.12.2026). One that changes what he learns opens from the word "note" after
   // its sentence, or under its table. A mere misprint stands only in the list at the end of the chapter, and a line on
   // how the page was made is not shown.
-  const misprint=/spell|\bis printed here for\b|word omitted|standard (?:abbreviation|symbol)|already listed|ditto|^omit\b|should read|^Printed\b|generic name|^Wording as printed/i;
+  const misprint=/spell|\bmisprints?\b|\bis printed here for\b|word omitted|standard (?:abbreviation|symbol)|already listed|ditto|^omit\b|should read|^Printed\b|generic name|^Wording as printed/i;
   const noteText=note=>clean(note.querySelector('[data-reader-metadata=print-note]')?.textContent||note.textContent).replace(/^\[?(?:sic|Note)\b\]?\s*[-—–:]*\s*/i,'').replace(/\]$/,'');
   function noteKind(text){
     if(/^Notes on this chapter/.test(text))return 'made';
@@ -1232,10 +1239,10 @@ window.HazzardReading = (() => {
         if(!a||!b||a[1]>a[0].length||b[1]>b[0].length)return null;
         const range=document.createRange();range.setStart(...a);range.setEnd(...b);return range;
       };
-      for(const hit of [...text.matchAll(/\[sic(?:\s*[-–—:;]\s*([^\]]*))?\]/giu)].reverse()){
+      for(const hit of [...text.matchAll(/\[sic(?:\s*[-–—:;]\s*((?:[^[\]]|\[[^[\]]*\])*))?\]/giu)].reverse()){
         const noteRange=rangeFor(hit.index,hit.index+hit[0].length);
         if(!noteRange)continue;
-        const body=(hit[1]||'').trim(),note=document.createElement('span');note.className='sic-note book-sic';
+        const body=(hit[1]||'').replace(/\s*\[sic\]/gi,'').replace(/\[sic\s*[-–—:;]\s*([^\]]*)\]/gi,'(read $1)').trim(),note=document.createElement('span');note.className='sic-note book-sic';
         const dose=doseRecord(copy,block,body),corrected=dose&&copy._doseTargets.has(dose.line);
         const clinicalNote=!dose&&body.length>20&&/\b(?:dose|dosage|cut[- ]?off|threshold|contraindicat|mg|mL\/min|µg|micrograms)\b/i.test(body);
         const explanation=document.createElement('span');explanation.dataset.readerMetadata='print-note';
@@ -1373,6 +1380,16 @@ window.HazzardReading = (() => {
       if(/[.!?:;]["”’)\]]*\s*$/.test(before.textContent))continue;
       const [first,...others]=word._notes,place=document.createElement('span');word.replaceWith(place);
       sentenceNote(place,first);place.remove();if(others.length)giveNotes(first._noteButton,others);
+    }
+    // Two words side by side are nearer than a finger: one word opens both notes.
+    const words=[...copy.querySelectorAll('.print-note')];
+    for(let i=words.length-1;i>0;i--){
+      const word=words[i],before=words[i-1],part=node=>{while(node.parentElement!==copy)node=node.parentElement;return node;};
+      if(part(word)!==part(before))continue;
+      const range=document.createRange();range.setStartAfter(before);range.setEndBefore(word);
+      const between=range.cloneContents();for(const node of between.querySelectorAll('[hidden],[data-reader-metadata],.reading-source-former'))node.remove();
+      if(between.textContent.trim())continue;
+      giveNotes(before,word._notes);word.remove();
     }
   }
   function moveNote(word,target){
@@ -1933,7 +1950,7 @@ window.HazzardReading = (() => {
       if(node.matches('[data-reading-quick-only]'))continue;
       // A section can open with a table that carries its title.
       if(node.matches(subsection+',[data-reading-extra],.chapter-sources,.chapter-misprints')||node.matches('.reading-table-frame')&&node.querySelector(':scope > .reading-table-title > :is(h2,h3,h4)'))flush();
-      if(node.matches('[hidden],.reading-source-former,.reading-tested-former,.read-inline-question,.reading-past-list'))continue;
+      if(node.matches('[hidden],.reading-source-former,.reading-tested-former,.read-inline-question,.reading-past-list,.study-test'))continue;
       pending.push(...node.querySelectorAll('a.reading-asked'));
       last=node;
     }

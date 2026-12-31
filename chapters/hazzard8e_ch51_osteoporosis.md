@@ -49,7 +49,7 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 - **What it is for:** the World Health Organization (WHO) classification of bone mineral density (BMD) by T-score, the number of standard deviations from the young-adult peak.
 - **Categories:** normal, above −1; osteopenia (low bone mass), below −1 and above −2.5; osteoporosis, −2.5 or lower; severe osteoporosis, −2.5 or lower with a fragility fracture.
 - **Reading the number:** each 1-unit fall in T-score roughly doubles a woman's fracture risk; osteopenia still needs follow-up for further bone loss.
-- **Exam trap:** a fragility fracture (from standing height or less) defines osteoporosis without any BMD value, and more than half of hip fractures occur with a T-score better than −2.5, so the T-score alone misses many people at risk.
+- **Exam trap:** a fragility fracture of the hip or a vertebra (from standing height or less) defines osteoporosis without any BMD value, and more than half of hip fractures occur with a T-score better than −2.5, so the T-score alone misses many people at risk.
 - **Memory hook:** **One** below is **O**steopenia, **two and a half** below is **P**orosis: "**minus one, pen; minus two-point-five, pores**".
 
 ## Epidemiology

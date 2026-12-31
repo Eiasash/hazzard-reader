@@ -14,7 +14,7 @@ To tell these diseases apart, ask for the **earliest symptom**, whether in think
 |---|---|
 | Visual hallucinations, swings in alertness, or acting out dreams | **Dementia with Lewy bodies (DLB)**<br>Parkinsonism is rarely the only early sign. |
 | Disinhibition, apathy, loss of empathy, or craving for sweets | **Behavioral variant frontotemporal dementia (bvFTD)**<br>Memory is relatively kept, but memory loss does not exclude it. |
-| Trouble with language alone | **Primary progressive aphasia**<br>Memory and behavior are intact at first. |
+| Trouble with language alone | **Primary progressive aphasia**<br>Memory and behavior are at first intact or much less affected. |
 | Loss of short-term memory | **Alzheimer disease**<br>Rudeness or craving for sweets years later does not by itself change the diagnosis. |
 | Often a stroke or sudden start, then stepwise decline | **Vascular dementia**<br>Many patients have no steps, so <a href="?chapter=59s&amp;focus=full">look for infarcts and white matter disease</a>. |
 | Vague trouble with memory, concentration and mood, worse within months. | **Creutzfeldt-Jakob disease**<br>Later come stiffness and jerks (myoclonus), often set off by a startle. DLB swings from day to day over years. |
@@ -166,7 +166,7 @@ In **Parkinson disease** the tremor is at rest, the start is often one-sided, an
 |---|---|
 | Early, severe autonomic failure. | **Multiple system atrophy (MSA)**<br>[Orthostatic hypotension](?chapter=45s&focus=full), [urinary incontinence or retention](?chapter=38s&focus=full), erectile dysfunction, constipation. Parkinsonism (80%) or ataxia with slurred speech (about 20%) usually comes later. |
 | Falls, often backward. Vertical saccades slow or incomplete. | **Progressive supranuclear palsy (PSP)**<br>Falls are the first sign in 60%. Abnormal eye movements are the **hallmark**. Failing to look **down** is more specific than up. |
-| A stiff, dystonic arm, often on one side. | **Corticobasal degeneration (CBD)**<br>Finger jerks on tapping, cortical sensory loss, sometimes an **alien limb**. Saccades start late but run at normal speed, often horizontal. |
+| A stiff, dystonic arm, often on one side. | **Corticobasal degeneration (CBD)**<br>Finger jerks on tapping, cortical sensory loss, sometimes an **alien limb**. Saccades start late but run at normal speed, often horizontal. Alzheimer disease or PSP can cause the same picture<span class="study-source-link"> (Harrison 22e, p. 3488)</span>. |
 
 **Levodopa** helps about **one-third** in MSA, only early on. In PSP it helps some, for a time, and in CBD a minority.
 
@@ -217,7 +217,7 @@ In CBD clonazepam may help myoclonus, and botulinum toxin occasionally a dystoni
 
 **Behavioral variant frontotemporal dementia (bvFTD)** begins with a change in personality and is the **most common dementia before age 60**.
 
-**Possible bvFTD** requires **3 of 6** features, the first five early:
+**Possible bvFTD** requires a progressive decline and **3 of 6** features, the first five early:
 
 - Disinhibition
 - Apathy
@@ -246,7 +246,7 @@ Depression is uncommon. Delusions can be grandiose.
 
 ## Primary progressive aphasias
 
-Three **primary progressive aphasias** begin with trouble with language alone; memory and behavior are intact at first:
+Three **primary progressive aphasias** begin with trouble with language; memory and behavior are at first intact or much less affected:
 
 - **Nonfluent aphasia:** halting speech with distorted sounds and agrammatism, spared single-word comprehension. Left inferior frontal atrophy. Watch for supranuclear palsy or corticobasal degeneration.
 - **Semantic aphasia:** speech is fluent, and he repeats well, but words and objects lose their meaning. He mispronounces irregularly spelled words. Anterior temporal atrophy, usually left. A right-sided start brings lost empathy or failure to recognize familiar people.
@@ -283,7 +283,9 @@ An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsc
 
 **The GCS** adds up eye opening (1 to 4), speech (1 to 5) and movement (1 to 6). A total of 9 to 12 is a moderate injury, below 9 a severe one.
 
-Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs urgent reassessment. If confirmed, consider immediate CT. With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
+Vomiting more than once after the injury: CT within 1 hour. Later, under observation, persistent vomiting or a GCS 1 point lower for at least **30 minutes** needs urgent reassessment. If confirmed, consider immediate CT.
+
+With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
 **Three causes of complaints weeks later**
 
@@ -302,8 +304,8 @@ Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs u
 
 Causes include tumors (mostly metastases), infection and these:
 
-- **A stroke, old or new:** the leading cause after 65, perhaps in half. A seizure at onset usually means hemorrhage.
-- **Autoimmune or paraneoplastic encephalitis:** thinking or behavior worse for weeks. Test for antibodies even with a normal MRI. Add immunosuppression and look for a tumor.
+- **A stroke, old or new:** the leading cause after 65, perhaps in half. In the book a seizure at onset usually means hemorrhage. An infarct can begin with one too.
+- **Autoimmune or paraneoplastic encephalitis:** thinking or behavior worse for weeks. Test for antibodies even with a normal MRI. Give IV aciclovir until herpes is excluded, then immunosuppression. Look for a tumor.
 - **A cortical hemorrhage:** cerebral amyloid angiopathy. Hypertension usually bleeds deep.
 - **Alzheimer disease:** epilepsy in 10% to 22%, more than in other dementias. It can start in mild disease, with faster decline. In a seizure he may be awake but unresponsive.
 - **Brain metastases** come most often from lung, breast, kidney or colorectal cancer, or from melanoma.
@@ -317,7 +319,7 @@ Choose a drug with few interactions, not phenytoin, phenobarbital, carbamazepine
 - **Lamotrigine:** raise it slowly because of rash.
 - **Levetiracetam:** dose by kidney function, plus 250 to 500 mg after each hemodialysis. Watch for irritability.
 - **Oxcarbazepine** is on the book's list too, but it still induces enzymes<span class="study-source-link"> (Harrison 22e, p. 3427)</span>. Watch for low sodium.
-- **Lacosamide** also suits, but it prolongs the PR interval<span class="study-source-link"> (Harrison 22e, p. 3422)</span>, so check for a heart conduction problem before you choose it.
+- **Lacosamide** also suits, but it prolongs the PR interval<span class="study-source-link"> (Harrison 22e, p. 3422)</span>, so take an ECG before you choose it. Never with a second or third degree AV block.
 
 Side effects to weigh: dizziness, falls, poor thinking and bone loss.
 
@@ -364,7 +366,7 @@ Side effects to weigh: dizziness, falls, poor thinking and bone loss.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Behavioral variant frontotemporal dementia | Possible with 3 of 6 features (the first five early): disinhibition, apathy, loss of sympathy or empathy, repetitive or compulsive behavior, hyperorality such as craving for sweets, and poor executive function with fairly good memory and visuospatial skills.<br>The most common dementia before age 60 in this chapter. The dementia chapter puts the frontotemporal group second under age 65, and Harrison<span class="study-source-link"> (22e, p. 3485)</span> nearly level with Alzheimer disease in the fifth to seventh decades. | <span class="study-source-link"><a href="?chapter=63#p982">p. 982</a>, <a href="?chapter=63#p987">p. 987</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
+| Behavioral variant frontotemporal dementia | Possible in a progressive decline with 3 of 6 features (the first five early): disinhibition, apathy, loss of sympathy or empathy, repetitive or compulsive behavior, hyperorality such as craving for sweets, and poor executive function with fairly good memory and visuospatial skills.<br>The most common dementia before age 60 in this chapter. The dementia chapter puts the frontotemporal group second under age 65, and Harrison<span class="study-source-link"> (22e, p. 3485)</span> nearly level with Alzheimer disease in the fifth to seventh decades. | <span class="study-source-link"><a href="?chapter=63#p982">p. 982</a>, <a href="?chapter=63#p987">p. 987</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
 | Drugs in frontotemporal dementia | A selective serotonin reuptake inhibitor may ease craving and compulsions.<br>No cholinesterase inhibitor, unless logopenic aphasia (he searches for words and loses parts of long phrases when repeating) is proven to be Alzheimer disease. | <span class="study-source-link"><a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p991">p. 991</a></span> · <span class="exam-chip">2023, 2020</span> |
 
 ### Amyotrophic lateral sclerosis
@@ -516,7 +518,7 @@ Side effects to weigh: dizziness, falls, poor thinking and bone loss.
 
 <details class="study-self-check" data-check-key="63s:recall-14"><summary>How do acute versus chronic post-stroke seizures differ, what is epilepsy prevalence in AD, and which AEDs does the chapter favor (with what current caution)?</summary>
 
-<strong>Acute seizures are hemorrhagic</strong> (lobar CAA vs deep HTN), chronic both; 10–22% AD epilepsy; use lamotrigine, levetiracetam, lacosamide, or oxcarbazepine (monitor sodium/SIADH). (<a href="?chapter=63#p993">pp. 993–994</a>)
+<strong>Acute seizures: in the book mostly hemorrhagic</strong> (lobar CAA vs deep HTN), chronic both; 10–22% AD epilepsy; use lamotrigine, levetiracetam, lacosamide, or oxcarbazepine (monitor sodium/SIADH). (<a href="?chapter=63#p993">pp. 993–994</a>)
 
 </details>
 

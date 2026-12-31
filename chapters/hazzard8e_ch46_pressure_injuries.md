@@ -371,8 +371,8 @@ The BWAT evaluates 13 wound characteristics using a five-point numerical rating 
 
 - **What it is for:** a fuller wound-status and healing score than PUSH, used for ongoing standardized assessment.
 - **How it is built (13–65):** 13 wound characteristics (size, depth, edges, undermining, necrotic tissue type and amount, exudate type and amount, surrounding skin color, edema, induration, granulation, epithelialization), each rated from 1 (best) to 5 (worst), then summed.
-- **Reading it:** the higher the total, the worse the wound; 13 is the best possible score; follow the trend over weekly assessments.
-- **Exam trap:** the lowest possible total is 13, not 0 (every item scores at least 1), unlike PUSH, where a closed wound scores 0.
+- **Reading it:** the higher the total, the worse the wound; 13 is the best score of an open wound; follow the trend over weekly assessments.
+- **Exam trap:** the lowest possible total of an open wound is 13, not 0 (every item scores at least 1). Once it has healed, items 1 to 4 score 0 on the form, and 9 is left. In PUSH a closed wound scores 0.
 - **Memory hook:** **Bates** has a **baker's dozen**: 13 items, 1–5 each.
 
 ### Redistribution of Pressure and Reduction in Shear

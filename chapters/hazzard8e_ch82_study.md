@@ -117,9 +117,9 @@ Confirm 30 mg/g or more in the first urine of the morning<span class="study-sour
 
 | What | The target | Take care |
 |---|---|---|
-| **Blood pressure** | Systolic below 120 mm Hg<span class="study-source-link"> (KDIGO, 2024)</span>, with an ACE inhibitor or an ARB.<br>**In Israel** not below 120/60: at 65 to 79 below 130/80, from 80 around 140<span class="study-source-link"> (Israeli position paper, 2026)</span>. | Never an ACE inhibitor and an ARB together. Less strict in frailty, falls, orthostatic hypotension or a very short life ahead. |
-| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more.<br>With less albumin, at an eGFR of 20 to 45, the advice is weaker<span class="study-source-link"> (KDIGO, 2024)</span>. | Go on with it below 20, until dialysis.<br>**Pause the SGLT2 inhibitor** when he vomits, eats almost nothing or has an operation: danger of ketoacidosis. |
-| **Finerenone** | Type 2 diabetes, eGFR above 25, and albumin above 30 mg/g in spite of the full ACE inhibitor or ARB | Only with a normal potassium |
+| **Blood pressure** | Systolic below 120 mm Hg<span class="study-source-link"> (KDIGO, 2024)</span>, with an ACE inhibitor or an ARB.<br>**In Israel** at 65 to 79 below 130/80, but not below 120/60; from 80 around 140. As a rule not below 120/70<span class="study-source-link"> (Israeli position paper, 2026)</span>. | Never an ACE inhibitor and an ARB together. Less strict in frailty, falls, orthostatic hypotension or a very short life ahead. |
+| **SGLT2 inhibitor** | From an eGFR of 20: with type 2 diabetes, heart failure, or albumin of 200 mg/g or more.<br>With less albumin, at an eGFR of 20 to 45, the advice is weaker<span class="study-source-link"> (KDIGO, 2024)</span>. | Go on with it below 20, until dialysis.<br>**Pause the SGLT2 inhibitor** when he vomits, eats almost nothing or has an operation: danger of ketoacidosis. |
+| **Finerenone** | Type 2 diabetes, eGFR above 25, and albumin above 30 mg/g in spite of the highest tolerated dose of an ACE inhibitor or ARB | Only with a normal potassium |
 | **Protein** | 0.8 g/kg a day in stages 3 to 5. | More in frailty or sarcopenia. Not above 1.3 g/kg if the disease may progress. |
 | **Poisons:** drugs that harm the kidney | No NSAID by mouth, no aminoglycoside.<br>For a painful knee diclofenac gel is safer than tablets, but take care in severe kidney disease. | Fit the dose and the interval of every drug to the kidney. |
 
@@ -147,7 +147,7 @@ A transplant, even from an old donor, is better than dialysis, and healthy patie
 
 ## High potassium (hyperkalemia): signs, causes and treatment
 
-**First: is it real?** In a patient who looks well think of a false value: hemolysis in the tube, **very many platelets**, very many white cells, or a disease of the red cells. Measure the potassium in **plasma**.
+**First: is it real?** In a patient who looks well think of a false value: hemolysis in the tube, **very many platelets**, very many white cells, or a disease of the red cells. Measure the potassium in **plasma** and in serum from the same puncture<span class="study-source-link"> (UKKA, 2026)</span>.
 
 **How high?** The book counts from above 5.3, and today 5.5 mmol/L is the limit<span class="study-source-link"> (Harrison 22e, p. 358)</span>. It is **mild from 5.5, moderate from 6.0 and severe from 6.5 mmol/L**<span class="study-source-link"> (UKKA, 2026)</span>.
 
@@ -164,7 +164,7 @@ A transplant, even from an old donor, is better than dialysis, and healthy patie
 - **Too little aldosterone**, above all in an old patient with diabetes and kidney disease (type 4 renal tubular acidosis).
 - **Heparin**, which lowers the aldosterone.
 - **Constipation** in chronic kidney disease<span class="study-source-link"> (UKKA, 2026)</span>.
-- **Adrenal insufficiency:** he comes again and again with dehydration and fatigue, and saline puts it right.
+- **Adrenal insufficiency:** he comes again and again with dehydration and fatigue, and saline corrects the values. In a suspected adrenal crisis give hydrocortisone IV at once.
 
 **Exam:** a normal anion gap acidosis with a high potassium means **too little aldosterone**, that is type 4 renal tubular acidosis.
 
@@ -178,7 +178,7 @@ The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L
 |---|---|---|
 | **First: protect the heart** | Calcium gluconate IV, when the ECG has changed | It works at once, but not for long. It starts in 1 to 3 minutes and lasts 30 to 60.<br>The potassium stays as high as it was, so do not wait with the other two steps. |
 | **Push it into the cells** | **Insulin**, 10 units with 25 g of glucose. Add nebulized salbutamol, 10 to 20 mg, never alone. | Insulin works within 15 minutes, salbutamol longer. In heart disease give 10 mg of salbutamol, on a monitor. |
-| **Take it out of the body** | A loop diuretic, the binder **SZC** (sodium zirconium cyclosilicate, 10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once.<br>SZC works within 1 hour, and the potassium is normal after a median of 2.2 hours. |
+| **Take it out of the body** | A loop diuretic, the binder **SZC** (sodium zirconium cyclosilicate, 10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once.<br>SZC works within 1 hour, and in stable outpatients the potassium was normal after a median of 2.2 hours. |
 
 **How much calcium gluconate 10%?**
 
@@ -186,7 +186,7 @@ The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L
 - **Now:** 30 mL over 10 minutes, because the repeats are easily left out<span class="study-source-link"> (UKKA, 2026)</span>.
 - **On digoxin,** only if he really needs it: 10 mL in 100 mL of 5% glucose, over 20 to 30 minutes.
 
-**Measure the glucose before the insulin,** and check it for at least 6 hours after.
+**Measure the glucose before the insulin,** and check it for at least 6 hours after, in the first 2 hours every 30 minutes. Measure the potassium again after 1, 2, 4, 6 and 24 hours<span class="study-source-link"> (UKKA, 2026)</span>.
 
 - **Below 126 mg/dL:** add 10% glucose, 50 mL an hour for 5 hours<span class="study-source-link"> (UKKA, 2026)</span>.
 - **At 200 to 250 mg/dL or higher:** give the insulin without glucose<span class="study-source-link"> (Harrison 22e, p. 361)</span>.
@@ -197,7 +197,7 @@ The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L
 
 **Exam:** a push of bicarbonate is not part of the acute treatment. The book gives bicarbonate only when he is also acidotic.
 
-**Now, bicarbonate:** it has no place in the acute treatment, because it needs hours<span class="study-source-link"> (Harrison 22e, p. 361)</span>.
+**Now, bicarbonate:** it has no place in the acute treatment, because it needs hours<span class="study-source-link"> (Harrison 22e, p. 361)</span>. Only in a cardiac arrest from high potassium is it given<span class="study-source-link"> (UKKA, 2026)</span>.
 
 ### The drug behind a high potassium: stop it or keep it
 
@@ -211,8 +211,8 @@ The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L
 
 **Repeat a high value from the community laboratory:**
 
-- 5.5 to 5.9 mmol/L: within 3 days, or within 14 days when the patient is well.
-- 6.0 to 6.4 mmol/L: within 24 hours, or on the next working day when he is well.
+- 5.5 to 5.9 mmol/L: within 3 days when it is unexpected, within 14 days when it was expected and the patient is well.
+- 6.0 to 6.4 mmol/L: within 24 hours when it is unexpected, on the next working day when it was expected and he is well.
 - From 6.5 mmol/L: to the hospital at once.
 - Unwell or with acute kidney injury: to the hospital from 6.0, and from 5.5 think of it.
 
@@ -244,7 +244,7 @@ The anion gap is sodium minus chloride and bicarbonate, normally about 10 mmol/L
 
 **Treat it by mouth**, that is the safest.
 
-IV only when it is severe or he has an arrhythmia: **10 or 20 mmol at a time**, and measure again and again. Always in saline, never in glucose, because insulin pushes potassium into the cells<span class="study-source-link"> (Harrison 22e, p. 357)</span>.
+IV only when it is severe, when the gut cannot take it (ileus), or in an arrhythmia: **10 or 20 mmol at a time**, and measure again and again. Always in saline, never in glucose, because insulin pushes potassium into the cells<span class="study-source-link"> (Harrison 22e, p. 357)</span>.
 
 **IV potassium: It is an infusion, and this is how fast:** 10 to 20 mmol an hour through a central vein, with cardiac monitoring in intensive care. A higher rate is only for acutely life-threatening complications. Through a peripheral vein the usual strength is 20 to 40 mmol per liter of saline<span class="study-source-link"> (Harrison 22e, p. 357)</span>.
 
@@ -291,7 +291,7 @@ IV only when it is severe or he has an arrhythmia: **10 or 20 mmol at a time**, 
 | Stages that need referral: 4 and 5 | Stage 4, 15 to 29 mL/min/1.73 m²: refer to a nephrologist.<br>Stage 5: below 15, or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1269">p. 1269</a></span> |
 | Albuminuria categories | A1: ratio to creatinine below 30 mg/g.<br>A2: 30 to 300.<br>A3: above 300 mg/g. | <span class="study-source-link">KDIGO 2024</span> |
 | Protecting the kidney in chronic kidney disease | Systolic below 120 mmHg. The chapter on kidney diseases says systolic 120 to 130, diastolic below 90<span class="study-source-link"> (<a href="?chapter=83#p1279">Ch. 83, p. 1279</a>)</span>.<br>Use an ACE inhibitor or an angiotensin receptor blocker.<br>Avoid aminoglycosides, NSAIDs and contrast. | <span class="study-source-link"><a href="?chapter=82#p1275">p. 1275</a>, <a href="?chapter=82#p1276">p. 1276</a>, <a href="?chapter=83#p1279">Ch. 83, p. 1279</a></span> |
-| Contrast in renal impairment | Exam: take great care to avoid it.<br>Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
+| Contrast in renal impairment | Exam: take great care to avoid it.<br>Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first, but not in severe heart failure, congestion or dialysis. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
 
 ### High potassium
 
@@ -366,7 +366,7 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
   - **Finerenone** (nonsteroidal MRA) demonstrated renal protection in diabetic kidney disease (**FIDELIO-DKD**) with higher receptor affinity and less fibrosis in animal models than spironolactone (monitor potassium with RAAS blockers).
   - **GLP-1 receptor agonists:** In the 2024 **FLOW** trial, **semaglutide** significantly reduced CKD progression in diabetic CKD (consistent with post hoc renal reductions in LEADER, AWARD-7, REWIND, and AMPLITUDE-O). In a 2024 cohort study of older adults (aged ≥70, CKD stage 3A), **stopping SGLT2i or GLP-1 RA therapy for ≥180 days** was associated with higher mortality, heart failure hospitalizations, and cardiovascular events—supporting continuation unless a compelling reason warrants stopping.
 - **Blood-pressure target caveats:** Although KDIGO 2021 recommends **SBP <120 mm Hg** when tolerated (SPRINT benefits including potential cognitive protection), evidence is **uncertain** in diabetes, CKD stages 4–5, significant proteinuria, baseline SBP 120–129 mm Hg, and **age >90 years**—personalize gradually when orthostatic hypotension or fall risk limits tolerability.
-- **Prognosis tools, dialysis vs conservative kidney management (CKM), and transplant:** Estimate 2- and 5-year kidney failure risk with the online **Kidney Failure Risk Equation** (using eGFR and albuminuria).<br><br>After starting dialysis over **age 85**, **30-day mortality approaches 30%**; a 2024 target-trial emulation (mean age 78) showed similar 3-year mortality (**~44%**) between dialysis and CKM (though dialysis extended survival in those closest to overt failure). About half of the group without dialysis (49%) started it in the end, and without it the average life may be shorter.<br><br>**CKM** provides symptom-directed medical care without dialysis, such as diuretics, alkali therapy targeting **bicarbonate 18 mmol/L**, and EPO for symptomatic anemia. EPO: start at Hb <10, target 10–12, stop >12 g/dL; **now:** keep Hb below 11.5 g/dL<span class="study-source-link"> (KDIGO, 2026)</span>. People often live for several years with a stable quality of life after deciding against dialysis, and a later switch to dialysis stays open.<br><br>Kidney transplantation carries no strict upper age cutoff, though atherosclerosis, heart failure, and poor functional status commonly limit candidacy.
+- **Prognosis tools, dialysis vs conservative kidney management (CKM), and transplant:** Estimate 2- and 5-year kidney failure risk with the online **Kidney Failure Risk Equation** (using eGFR and albuminuria).<br><br>After starting dialysis over **age 85**, **30-day mortality approaches 30%**; a 2024 target-trial emulation (mean age 78) showed similar 3-year mortality (**~44%**) between dialysis and CKM (though dialysis extended survival in those closest to overt failure). About half of the group without dialysis (49%) started it in the end, and without it the average life may be shorter.<br><br>**CKM** provides symptom-directed medical care without dialysis, such as diuretics, alkali therapy to keep the **bicarbonate at 18 mmol/L** or above, and EPO for symptomatic anemia.<br><br>EPO: start at Hb <10, target 10–12, stop >12 g/dL; **now:** keep Hb below 11.5 g/dL<span class="study-source-link"> (KDIGO, 2026)</span>. People often live for several years with a stable quality of life after deciding against dialysis, and a later switch to dialysis stays open.<br><br>Kidney transplantation carries no strict upper age cutoff, though atherosclerosis, heart failure, and poor functional status commonly limit candidacy.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 555, 558–562</p>
 

@@ -516,7 +516,7 @@ Pre-endoscopic PPI (80 mg omeprazole or pantoprazole bolus followed by 8 mg/h in
 
 Recurrent bleeding after endoscopic therapy is treated with a second endoscopic treatment; if bleeding persists or recurs, treatment with surgery or interventional radiology is undertaken. In case of NOAC-related UGIB, initial management includes withholding the anticoagulant, followed by delayed endoscopic treatment. In severe bleeding, additional measures include the use of specific reversal agents such as idarucizumab for dabigatran and andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban), and urgent endoscopic management.
 
-> Current practice (not the book): Exam: reverse severe bleeding with idarucizumab (dabigatran) or andexanet alfa (factor Xa inhibitors). Now: no routine reversal; consider it only in life-threatening bleeding within 24 hours of the last dose — ACG–CAG, 2022.
+> Current practice (not the book): Exam: reverse severe bleeding with idarucizumab (dabigatran) or andexanet alfa (factor Xa inhibitors). Now: no routine reversal; consider it only in life-threatening bleeding within 24 hours of the last dose — ACG–CAG, 2022. For apixaban, rivaroxaban or edoxaban then prothrombin complex, no longer andexanet alfa — FDA, 2025.
 
 **Variceal bleeding** Endoscopic variceal band ligation has supplanted injection sclerotherapy under endoscopy, due to a lower rate of complications. The use of nonselective β-blockers seems to be effective for primary prophylaxis of variceal hemorrhage; however, older patients should be monitored closely for adverse effects, which include
 

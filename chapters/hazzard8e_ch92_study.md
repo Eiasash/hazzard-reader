@@ -206,7 +206,7 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 
 **Before bevacizumab** ask about a recent operation and a bleed. It can cause bleeding, bowel perforation, hypertension and poor wound healing.
 
-**Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less; below 30 no dose is established. With warfarin check the INR more often, because patients have bled to death.
+**Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less; below 30 no dose is established, and the Israeli leaflet forbids it. With warfarin check the INR more often, because patients have bled to death.
 
 In frail and older patients one trial (FOCUS2) started every drug at 80% of the usual dose. Median survival was 10 to 12 months.
 
@@ -416,7 +416,7 @@ Cisplatin with fluorouracil is for advanced disease. Metastatic disease may resp
 ## Emergencies during cancer treatment
 
 - **Fever with low neutrophils:** antibiotics within 1 hour.
-- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool. Harrison stops at 16 mg in 24 hours<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first loose stool, then 2 mg every 2 hours until 12 hours without a loose stool. Harrison stops at 16 mg in 24 hours<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
 
   The irinotecan label does not recommend these doses for more than 48 hours in a row, because of the risk of paralytic ileus<span class="study-source-link"> (irinotecan label, 2022)</span>. If this does not stop it, consider octreotide<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
 - **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.

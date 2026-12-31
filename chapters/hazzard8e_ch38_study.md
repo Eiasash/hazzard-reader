@@ -198,7 +198,7 @@ Match medical therapy to the patient's primary goal. Choose between rapid sympto
 
 | Drug class and daily dose | Speed and primary effect | Key caveats and harms |
 | :--- | :--- | :--- |
-| α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment), alfuzosin 10 mg with meal | 2–4 weeks; relaxes smooth muscle without shrinking gland or preventing AUR | Hypotension, dizziness, ejaculatory effects, intraoperative floppy iris syndrome (IFIS); not very effective for nocturia |
+| α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment, none below 30 mL/min), alfuzosin 10 mg with meal | 2–4 weeks; relaxes smooth muscle without shrinking gland or preventing AUR | Hypotension, dizziness, ejaculatory effects, intraoperative floppy iris syndrome (IFIS); not very effective for nocturia |
 | 5α-reductase inhibitors (5-ARIs: finasteride 5 mg, dutasteride 0.5 mg). | Works in 6 to 10 months. It shrinks the gland by at most 30% over 6 months. It cuts AUR and surgery. | Lifetime use needed; lowers PSA 40%–60%; sexual dysfunction, gynecomastia |
 | Combination: α-blocker + 5-ARI | Slows clinical BPH progression over several years more than monotherapy.<br>Most effective for large prostates (>40 g). Men with baseline prostate volume greater than 40 mL and/or PSA greater than 4 ng/mL benefited the most<span class="study-source-link"> (Ham's 8e, p. 284; Hazzard p. 567)</span>. | Higher adverse-effect rate than monotherapy |
 | Daily tadalafil 5 mg | Modest IPSS fall; treats concurrent erectile dysfunction (ED) | No peak-flow gain; nitrates contraindicated; additive hypotension with α-blockers |

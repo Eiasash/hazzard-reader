@@ -34,7 +34,9 @@ Back pain returns more often in women and with depressive symptoms, arthritis, o
 
 ### Calcified ligaments and stiff spines (DISH)
 
-In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in a band that flows along the front and side of at least 4 adjacent vertebrae. Disc height remains relatively preserved, without apophyseal ankylosis. The spine may be stiff, but most studies find no link with back pain. It needs no treatment.
+In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in a band that flows along the front and side of at least 4 adjacent vertebrae. Disc height remains relatively preserved, without apophyseal ankylosis.
+
+The spine may be stiff, but most studies find no link with back pain. It needs no treatment. After any injury get a CT or MRI of the whole spine: it breaks easily.
 
 <div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
@@ -89,7 +91,7 @@ Consider a spine X-ray after menopause, and in men from 50, when height is at le
 - It begins slowly and worsens for over 4 weeks. It is usually worse at night, often the same in every position.
 - Past cancer or weight loss. He often blames a recent small injury.
 - Think of a metastasis, multiple myeloma or lymphoma, more rarely a tumor of the spinal cord or behind the peritoneum.
-- **Blood tests and an MRI of the whole spine**, even with a normal examination. The MRI is done within 24 hours with new weakness, numbness or bladder trouble, otherwise within a week.
+- **Blood tests and an MRI of the whole spine**, even with a normal examination. The MRI is done within 24 hours with new weakness, numbness, trouble walking, pain along a root, or bladder or bowel trouble, otherwise within a week. With such signs give dexamethasone 16 mg at once, before the MRI.
 
   In a man with prostate cancer new back pain alone is enough to suspect cord compression, so he too gets the MRI within 24 hours [p. 1416]. An X-ray does not rule a metastasis out (NICE NG234).
 
@@ -199,7 +201,7 @@ In another study of people over 65 without back pain, all had disc degeneration,
 
 | Test | When, and what to know |
 |---|---|
-| **X-ray** | Fracture, slipped vertebra, diffuse idiopathic skeletal hyperostosis (DISH), spondylosis. Views: front, side, flexion, extension.<br>The first X-ray can be normal: collapse may show days to weeks later. |
+| **X-ray** | Fracture, slipped vertebra, diffuse idiopathic skeletal hyperostosis (DISH), spondylosis. Views: front and side. Flexion and extension show an unstable spine; never bend a spine that may be freshly broken.<br>The first X-ray can be normal: collapse may show days to weeks later. |
 | **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one.<br>On a T2 MRI, a disc that blots out the bright CSF is severe stenosis. |
 | **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue.<br>A pars defect is a gap in the arch of a vertebra, which lets it slip forward. |
 | **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
@@ -232,7 +234,7 @@ Help him find and change the painful movements. Agree on realistic goals and be 
 - **Acetaminophen:** WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain (WHO speaks of back pain without a fracture or another known cause). It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease.
 - **NSAIDs:** short or intermittent use. Little evidence that they beat simple analgesics, and complications are frequent in older people. WHO's recommendation leaves older people out. Avoid in symptomatic heart failure or creatinine clearance below 30 mL/min (Beers). STOPP<span class="study-source-link"> (version 3, 2023)</span> avoids them already below an eGFR of 50. Watch for ulcers and bleeding.
 - **Tramadol, other opioids:** not routine. Check sodium when starting or changing tramadol (SIADH). Avoid with a benzodiazepine. Avoid with a gabapentinoid, except to switch to it or lower the opioid dose.
-- **Adjuvant drugs** (tricyclics, SNRIs, anticonvulsants, muscle relaxants): not routine. Avoid tricyclics, including nortriptyline and desipramine, and muscle relaxants: they are anticholinergic. After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists. **Exam:** duloxetine 30 mg a day for low back pain with low mood, when paracetamol, dipyrone and physiotherapy had not helped<span class="study-source-link"> (2024)</span>.
+- **Adjuvant drugs** (tricyclics, SNRIs, anticonvulsants, muscle relaxants): not routine. Avoid tricyclics, including nortriptyline and desipramine: they are anticholinergic. Avoid muscle relaxants: they sedate, raise the risk of fractures, and many are anticholinergic.<br><br>After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists. **Exam:** duloxetine 30 mg a day for low back pain with low mood, when paracetamol, dipyrone and physiotherapy had not helped<span class="study-source-link"> (2024)</span>.
 
 The cautions on all but acetaminophen are from Beers<span class="study-source-link"> (2023)</span>.
 
@@ -286,11 +288,11 @@ The pain typically resolves in **4 to 6 weeks**, but tell him it can take severa
 For acute pain, choose by severity and comorbidities:
 
 - Acetaminophen
-- An NSAID, not in symptomatic heart failure or with a creatinine clearance below 30 mL/min<span class="study-source-link"> (Beers, 2023)</span>; STOPP<span class="study-source-link"> (version 3, 2023)</span> says not below an eGFR of 50
+- An NSAID with a proton pump inhibitor, not in symptomatic heart failure or with a creatinine clearance below 30 mL/min<span class="study-source-link"> (Beers, 2023)</span>; STOPP<span class="study-source-link"> (version 3, 2023)</span> says not below an eGFR of 50
 - A weak opioid with acetaminophen, or tramadol
 - A drug that blocks serotonin or norepinephrine reuptake; after a fall or fracture only if nothing safer exists<span class="study-source-link"> (Beers, 2023)</span>
 
-If he needs opioids, use them cautiously: they can cause confusion, sedation, constipation and nausea. Use muscle relaxants cautiously, if at all. Severe pain may need admission.
+If he needs opioids, use them cautiously and always with a laxative: they can cause confusion, sedation, constipation and nausea. Use muscle relaxants cautiously, if at all. Severe pain may need admission.
 
 **Calcitonin** for 2 to 4 weeks adds some relief, in the acute stage only. In hospital it is injected, within 10 days of the fracture<span class="study-source-link"> (NOGG, 2024)</span>: an option when opioids caused delirium.
 
@@ -342,7 +344,7 @@ After either fracture, start <a href="?chapter=51s&amp;focus=full">a bone drug</
 - Hazzard writes "> 20 degrees or more" redundantly for the lumbar scoliosis exclusion cutoff in spinal manipulation trials (pp. 1637–1638).
 - Hazzard prints "trabelate" instead of "trabeculae" when describing kyphoplasty balloon inflation (p. 1638).
 - Hazzard misstates the Spine Patient Outcomes Research Trial (SPORT) spinal stenosis cohort baseline age as in the 40s (the separate disc herniation trial's mean age of 42 years), whereas the stenosis cohorts averaged 65.5 years (randomized) and 63.9 years (observational) (p. 1639).
-- Hazzard prints "disimpramine" instead of "desipramine" when listing low-anticholinergic tricyclic antidepressants (p. 1640).
+- Hazzard prints "disimpramine" instead of "desipramine", and gives it and nortriptyline limited anticholinergic side effects. Beers (2023) lists both as strongly anticholinergic (p. 1640).
 
 ## Key numbers
 

@@ -763,6 +763,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     row.classList.toggle('answer-source-link-row',!row.matches('.mcq-source-row,.answer-reference,.mcq-ref-bar')&&links.length===1&&row.textContent.trim()===links[0].textContent.trim());
   }
 
+  // The chapter a Hazzard page stands in. Behind a citation of another book its number needs the book's name.
+  const ownChapter=(id,before)=>(/^(?:Harrison|Ham)/i.test([...before.matchAll(/\b(?:Hazzard|Harrison|Ham[’']s)\b/giu)].at(-1)?.[0]||'')?'Hazzard ':'')+'ch. '+id;
   const PAGE_LIST=new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu');
   // Label the visible citation, after merging its sources. A question's filing
   // chapter need not be the one named by the preceding page or range.
@@ -783,7 +785,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const tag=document.createElement('bdi');
       // Keep the leading space between the citation and its label in either direction.
       tag.dataset.readerMetadata='page-owner';tag.dir=link.closest('[dir]')?.dir==='rtl'?'rtl':'ltr';
-      tag.textContent=' (ch. '+id+')';link.append(tag);
+      tag.textContent=' ('+ownChapter(id,cited.toString())+')';link.append(tag);
     }
   }
   // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
@@ -811,9 +813,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     // was absent from the original citation. Preserve the saved citation text.
     const pageChapter=href=>new URL(href,location.href).searchParams.get('chapter');
     const owner=String(targets.sourceChapter||targets.readChapter||'');
-    const chapterPrefix=href=>{
+    const chapterPrefix=(href,before)=>{
       const chapter=pageChapter(href);
-      return /^\d+$/.test(chapter)&&chapter!==owner?'ch. '+chapter+', ':'';
+      return /^\d+$/.test(chapter)&&chapter!==owner?ownChapter(chapter,before)+', ':'';
     };
     if(pages.length&&targets.supportOnly){
       // Supporting book pages belong to a separate work. Register one line, so both the
@@ -824,7 +826,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       for(const {href,page} of pages){
         if(shown.has(same(href)))continue;
         if(support.childElementCount)support.append(', ');
-        const link=document.createElement('a');link.href=href;link.textContent=chapterPrefix(href)+'p. '+page;
+        const link=document.createElement('a');link.href=href;link.textContent=chapterPrefix(href,support.textContent)+'p. '+page;
         link.className='mcq-ref-page';link.dataset.standaloneLink='';
         support.append(link);shown.add(same(link.href));
       }
@@ -873,7 +875,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const link=document.createElement('a');
       const pageLabel=page&&!/^(?:#book-(?:table|figure)|#table-|#figure-)/i.test(new URL(href,location.href).hash);
       if(pageLabel&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
-      link.href=href;link.textContent=pageLabel?chapterPrefix(href)+'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
+      link.href=href;link.textContent=pageLabel?chapterPrefix(href,line.textContent+extra.textContent)+'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
       if(pageLabel){link.dir='ltr';link.lang='en';}
       link.setAttribute('data-standalone-link','');
       extra.append(' · ',link);

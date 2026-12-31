@@ -75,8 +75,8 @@ A healthy adrenal makes as much cortisol a day as **15 to 20 mg** of hydrocortis
 | **Every day** | 15 to 20 mg in all: 15 mg on waking and 5 mg at lunch. The book also allows 20 mg once; Harrison and the Endocrine Society<span class="study-source-link"> (2016)</span> divide it into 2 or 3 doses.<br>A later dose may keep him awake. A higher dose may bring signs of Cushing syndrome, such as weak thighs. |
 | **Fever, or another minor illness in a stable patient** | **Exam:** from 38.6 °C, triple it (60 mg a day) for 3 days, then see a doctor if not better<span class="study-source-link"> (2023)</span>.<br>**Now:** double (40 mg a day) is usually enough. Above 39 °C the Endocrine Society<span class="study-source-link"> (2016)</span> still triples it. |
 | **Local anesthesia** | 40 mg in all. |
-| **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once. |
-| **Operation, or admission with infection** | Under general or regional anesthesia, surgery needs stress-dose hydrocortisone: 100 mg IV at induction, then 200 mg over 24 hours.<br>On admission, the same at once. |
+| **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once. If the vomiting goes on or his pressure falls, he goes to the hospital. |
+| **Operation, or admission with infection** | Under general or regional anesthesia, surgery needs stress-dose hydrocortisone: 100 mg IV at induction, then 200 mg over 24 hours, every day as long as he takes nothing by mouth.<br>When he eats again: 40 mg a day by mouth for 48 hours, then his usual dose.<br>On admission, the same at once. |
 
 **Exam:** add fludrocortisone only in primary disease, if hypotension or high potassium persists on enough hydrocortisone.
 
@@ -88,7 +88,7 @@ A healthy adrenal makes as much cortisol a day as **15 to 20 mg** of hydrocortis
 |---|---|
 | **Fever, or another minor illness** | **Exam:** More than usual (2026). In the book by the same rule as hydrocortisone, triple it for 3 days, unless he exceeds 10 mg a day, or dexamethasone 1 mg.<br>**Now:** Below 10 mg: 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course.<br>From 10 mg (dexamethasone 1 mg): usually no increase. |
 | **Local anesthesia** | Below 10 mg: 10 mg in all, one hour before. |
-| **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once, whatever his dose. |
+| **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once, whatever his dose. If the vomiting goes on or his pressure falls, he goes to the hospital. |
 | **Operation, or admission with infection** | The same hydrocortisone as above, 100 mg IV at induction, then 200 mg over 24 hours, and on admission the same at once, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
 
 <span class="study-source-link">(ESE/Endocrine Society, 2024)</span>
@@ -103,7 +103,7 @@ At **age 70 or over**, oral steroids for 3 months or more call for osteoporosis 
 
 - A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
 - After more than 1 month, taper over days to months to avoid adrenal crisis. Replace a hidden steroid with daily hydrocortisone and taper it.
-- Disabling aches, fatigue and poor sleep during a taper, without a flare, are withdrawal. Return to the last tolerated dose, then go slower.
+- Disabling aches, fatigue and poor sleep during a taper, without a flare, are withdrawal. Return to the last tolerated dose, then go slower. Near prednisone 5 mg it can also be adrenal insufficiency.
 - Near prednisone 4 to 6 mg a day, measure morning cortisol at least 24 hours after the last dose.<br>Above 10 µg/dL, stop.<br>Up to 10 (from 5), keep the dose and repeat in weeks to months.<br>If below 5, keep the dose and repeat after a few months.
 
 ### Cushing syndrome
@@ -177,7 +177,7 @@ In primary aldosteronism the adrenal makes aldosterone by itself. He keeps salt 
 
 Typical is aldosterone above **10 ng/dL** with renin activity below **1 ng/mL per hour**. Renin falls with age, so a high ratio of aldosterone to renin (ARR) is less specific.
 
-Older patients are less likely to gain from surgery, so you may start **spironolactone or eplerenone**. Raise the dose if pressure stays high and renin low<span class="study-source-link"> (Endocrine Society, 2025)</span>.
+Older patients are less likely to gain from surgery, so you may start **spironolactone or eplerenone**. Raise the dose if pressure stays high and renin low<span class="study-source-link"> (Endocrine Society, 2025)</span>. Check potassium and creatinine before, and 1 and 4 weeks after the start and each change of dose<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
 
 A very high ratio, aldosterone above 20 ng/dL, severe hypertension and a spontaneous low potassium together: ask the endocrinologist about surgery, if it fits his goals.
 
@@ -350,7 +350,7 @@ Mild, low-risk disease without symptoms needs no treatment.
 - **Before:** correct a low vitamin D or calcium.
 - **Contraindicated:** low calcium, acute kidney injury, or creatinine clearance below 35 mL/min<span class="study-source-link"> (US Reclast label, 2026)</span>. Below 35, refer to a metabolic bone specialist.
 - **After:** at least 500 mg elemental calcium twice a day for at least 10 days<span class="study-source-link"> (European Aclasta label, 2026)</span>. Acetaminophen before and a few days after may reduce flu-like symptoms. Osteonecrosis of the jaw is rare.
-- **Relapse:** pain returns and ALP rises: treat again. If only ALP rises, check vitamin D first: deficiency can raise it.
+- **Relapse:** pain returns and ALP rises: treat again, but not within a year of the last infusion. If only ALP rises, check vitamin D first: deficiency can raise it.
 - **Teriparatide** is contraindicated in Paget disease ([Osteoporosis](?chapter=51s&focus=full)).
 
 <div hidden data-reader-metadata="part" data-part="Low testosterone"></div>
@@ -496,13 +496,13 @@ ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Imm
 
 **Low sodium** is the most common electrolyte disorder in older people, and SIADH is its most common cause. Age predisposes, but most of it comes from other diseases and drugs, such as SSRIs, SNRIs, tricyclics, phenothiazines and carbamazepine.
 
-In **SIADH** there is too much ADH without a reason, so the kidney keeps water. The diseases behind it are of the brain or the lung, cancer and hypothyroidism.
+In **SIADH** there is too much ADH without a reason, so the kidney keeps water. The diseases behind it are of the brain or the lung, and cancer. First exclude hypothyroidism and adrenal insufficiency, which lower sodium in the same way.
 
 A sodium as low as 130 mmol/L usually gives no complaint, yet goes with falls, fractures, cognitive impairment, admission and death. Too much water also lowers sodium ([work-up](?chapter=39s&focus=full)).
 
 ### Much urine
 
-**More urine at night than by day** is nocturnal polyuria: although ADH as a whole rises with age, at night it falls short, above all in dementia. The Beers list<span class="study-source-link"> (2023)</span> avoids desmopressin for it. On desmopressin, follow the sodium ([who may get it](?chapter=38s&focus=full)).
+**More than a third of the 24-hour urine at night** is nocturnal polyuria: although ADH as a whole rises with age, at night it falls short, above all in dementia. The Beers list<span class="study-source-link"> (2023)</span> avoids desmopressin for it. On desmopressin, follow the sodium ([who may get it](?chapter=38s&focus=full)).
 
 **Large volumes by day as well** suggest diabetes insipidus. Its central form is now called arginine vasopressin deficiency. In the other form, arginine vasopressin resistance (nephrogenic), the kidney does not answer the hormone.
 
@@ -536,9 +536,9 @@ Primary aldosteronism and low magnesium **lower** potassium. Low magnesium must 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Adrenal crisis in a steroid user | Unexplained shock: hydrocortisone 100 mg IV or IM at once, then 200 mg over 24 hours. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a>, Harrison 22e, p. 3069</span> · <span class="exam-chip">2022</span> |
-| Corticotropin (ACTH) stimulation test | A peak below 500 nmol/L (18.1 µg/dL) at 30 or 60 minutes indicates adrenal insufficiency. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Corticotropin (ACTH) stimulation test | A peak below 500 nmol/L (18.1 µg/dL) at 30 or 60 minutes indicates adrenal insufficiency. The exact limit depends on the assay. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Daily hydrocortisone replacement | 15 to 20 mg a day: 20 mg once, or 15 mg in the morning and 5 mg at lunch.<br>Harrison and the Endocrine Society<span class="study-source-link"> (2016)</span>: always 2 or 3 doses.<br>Avoid late afternoon and evening. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023</span> |
-| Fever on hydrocortisone replacement | **Exam:** triple the daily dose (60 mg) for 3 days.<br>**Now:** double (40 mg a day) is usually enough. Above 39 °C the Endocrine Society<span class="study-source-link"> (2016)</span> still triples it.<br>Vomiting or no oral intake: 100 mg intramuscularly. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a>, <a href="?chapter=97#p1532">p. 1532</a>, ESE/Endocrine Society, 2024</span> · <span class="exam-chip">2023</span> |
+| Fever on hydrocortisone replacement | **Exam:** triple the daily dose (60 mg) for 3 days.<br>**Now:** double (40 mg a day) is usually enough. Above 39 °C the Endocrine Society<span class="study-source-link"> (2016)</span> still triples it.<br>Vomiting or no oral intake: 100 mg intramuscularly, and to the hospital if it goes on. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a>, <a href="?chapter=97#p1532">p. 1532</a>, ESE/Endocrine Society, 2024</span> · <span class="exam-chip">2023</span> |
 | Sick days on long-term steroids | **Exam:** more during a fever, but no routine increase above prednisone 10 mg daily or dexamethasone 1 mg daily.<br>**Now, minor illness:** if the patient takes less than 10 mg of prednisone daily, raise the daily total to 10 mg.<br>**Major stress:** admission for infection or surgery under general or regional anesthesia calls for parenteral cover. At prednisone 50 mg daily or hydrocortisone 200 mg daily or more, a further increase is usually unnecessary. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a>, ESE/Endocrine Society, 2024</span> · <span class="exam-chip">2026</span> |
 | Steroid dose above the normal, and how to stop it | Prednisone of only 5 mg a day is already too much for many older patients.<br>After more than 1 month, taper over days to months. | <span class="study-source-link">p. 1530, p. 1532</span> · <span class="exam-chip">2026, 2025</span> |
 | Adrenal incidentaloma on CT | Below 10 Hounsfield units excludes malignancy and pheochromocytoma.<br>Above 4 cm, malignancy is more likely.<br>**Now:** a homogeneous mass of 10 units or less on CT without contrast needs no further imaging, whatever its size. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a>, ESE/ENSAT, 2023</span> |
@@ -548,7 +548,7 @@ Primary aldosteronism and low magnesium **lower** potassium. Low magnesium must 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| High calcium: read the PTH | Low parathyroid hormone (PTH): look for malignancy, such as multiple myeloma.<br>High PTH with renal failure: tertiary hyperparathyroidism. | <span class="study-source-link"><a href="?chapter=97#p1538">p. 1538</a></span> · <span class="exam-chip">2024, 2023</span> |
+| High calcium: read the PTH | Low parathyroid hormone (PTH): look for malignancy, such as multiple myeloma.<br>High PTH: usually primary hyperparathyroidism. After long, severe renal failure: tertiary hyperparathyroidism. | <span class="study-source-link"><a href="?chapter=97#p1538">p. 1538</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Parathyroid surgery: kidney, urine and stones | A creatinine clearance below 60 mL/min.<br>Any kidney stones.<br>Urine calcium above 400 mg in 24 hours. Now: above 300 mg in men or 250 mg in women. | <span class="study-source-link"><a href="?chapter=97#p1539">p. 1539</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Parathyroid surgery: bone and blood | T-score below −2.5 or a vertebral fracture. Osteopenia does not count.<br>Calcium over 1 mg/dL above normal. | <span class="study-source-link"><a href="?chapter=97#p1539">p. 1539</a></span> · <span class="exam-chip">2024</span> |
 
@@ -598,7 +598,7 @@ Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormo
 <div lang="he" dir="rtl">
 <p><strong>אי־ספיקה אדרנלית בבית ובחדר המיון.</strong> המכון האנדוקריני באיכילוב מדגיש שצריך לתרגל עם המטופל העלאה זמנית של מינון הסטרואיד במחלה חריפה. בדרך כלל מדובר בהכפלה או בשילוש של המנה הקבועה לפי התוכנית האישית.
 
-בהקאות חוזרות או באובדן הכרה מזריקים מיד 100 מ"ג הידרוקורטיזון, לשריר או לווריד<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>. בניתוח נדרש כיסוי דרך הווריד. כרטיס סטרואידים או צמיד זיהוי מאפשרים לצוות המטפל לזהות את הצורך גם כשהמטופל מתקשה למסור את ההיסטוריה.</p>
+בהקאות חוזרות או באובדן הכרה מזריקים מיד 100 מ"ג הידרוקורטיזון, לשריר או לווריד, ופונים מיד לחדר מיון<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>. בניתוח נדרש כיסוי דרך הווריד. כרטיס סטרואידים או צמיד זיהוי מאפשרים לצוות המטפל לזהות את הצורך גם כשהמטופל מתקשה למסור את ההיסטוריה.</p>
 <p><strong>לאחר כריתת יותרת התריס.</strong> בדף ההדרכה של מחלקת אף־אוזן־גרון בוולפסון מוסבר שנימול עלול להצביע על ירידת סידן לאחר הניתוח. הצוות עשוי להורות על טיפול בסידן. בבית מבצעים בדיקת דם למעקב אחר רמת הסידן בקופת החולים ומביאים את התוצאה לביקורת. נפיחות בצוואר או דימום לאחר הניתוח מצריכים פנייה לחדר מיון.</p>
 <p class="section-sources">מקורות: <a href="https://www.tasmc.org.il/health/endocrinology/adrenal-insufficiency/">איכילוב, אי ספיקה אדרנלית, 1.1.2025</a> · <a href="https://www.gov.il/BlobFolder/generalpage/explanatory-pages/he/%D7%9C%D7%A7%D7%A8%D7%90%D7%AA%20%D7%95%D7%90%D7%97%D7%A8%D7%99%20%D7%A0%D7%99%D7%AA%D7%95%D7%97%20%D7%A9%D7%9C%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1%20%D7%90%D7%95%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%99%D7%95%D7%AA%D7%A8%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1.pdf">המרכז הרפואי וולפסון, לקראת ואחרי ניתוח של בלוטת התריס או בלוטת יותרת התריס</a>.</p>
 </div>

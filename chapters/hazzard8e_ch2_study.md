@@ -164,7 +164,7 @@ Cognitive screening tools differ by domain and sensitivity. Brief cognitive scre
 
 Figure 2-17 pools European dementia prevalence by age and sex. Older sample age structures raise overall prevalence even when age-specific rates match. Cross-sectional sex differences also reflect survival after diagnosis. Population prevalence therefore never replaces direct clinical assessment of an individual patient.
 
-New cases, not how many have it.
+The chart shows the new cases in a year (incidence), not how many have dementia (prevalence).
 
 ```chart
 type: bar

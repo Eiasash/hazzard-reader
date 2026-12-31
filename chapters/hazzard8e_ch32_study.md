@@ -447,7 +447,7 @@ Near the end of life, dental goals shift toward **comfort, safety, dignity, and 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bullous pemphigoid and the mucosa | The mucosa of the mouth and eyes can be affected.<br>In an Israeli cohort of 328, 17.1% had mucosal lesions. | <span class="study-source-link">Kridin, JAMA Dermatology, 2019</span> · <span class="exam-chip">2024, 2022</span> |
-| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or miconazole 50 mg once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days.<br>Harrison lists fluconazole first for thrush. | <span class="study-source-link">IDSA 2016, Harrison 22e, p. 1710</span> |
+| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or a miconazole 50 mg buccal tablet once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days.<br>Harrison lists fluconazole first for thrush. | <span class="study-source-link">IDSA 2016, Harrison 22e, p. 1710</span> |
 | Jaw osteonecrosis | From drugs: jawbone that stays exposed or probeable for more than 8 weeks, without jaw radiation or metastasis. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
 | Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
 

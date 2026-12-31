@@ -64,7 +64,7 @@ Order an echocardiogram for a systolic murmur that is early, late, holosystolic,
 
 Angina with only moderate stenosis: look for coronary disease before you blame the valve.
 
-**Bleeding:** severe stenosis harms the platelets and lowers von Willebrand factor. About 20% have nosebleeds or bruises, and some bleed from angiodysplasia of the colon (**Heyde syndrome**). All this goes away with a new valve.
+**Bleeding:** severe stenosis harms the platelets and lowers von Willebrand factor. About 20% have nosebleeds or bruises, and some bleed from angiodysplasia of the colon (**Heyde syndrome**). With a new valve the clotting recovers, and the bleeding usually stops.
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard pp. 1150–1151</a>; Harrison 22e, pp. 2037–2038.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-451247c9890caf3f339aeb4d,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92">Asked 3x · 2024, 2023</a></p>
@@ -136,7 +136,7 @@ No drug slows the stenosis, so a statin is only for coronary disease or high ris
 |---|---|---|
 | **Surgery (SAVR)** | He has more years to live and little frailty. **Coronary disease that needs a bypass**, or another valve to repair. An anatomy that does not suit a catheter. | Fewer pacemakers, vascular injuries and repeat procedures, but a longer stay |
 | **Catheter (TAVR, TAVI)** | He has fewer years to live, severe lung, liver or kidney disease, or moves badly. **Earlier radiation to the chest.** | As good as surgery at low, intermediate and high risk, and he recovers faster. **More pacemakers**, leaks around the valve and vascular injuries. Less stroke, major bleeding and atrial fibrillation. |
-| **Palliative care** | Less than 1 year to live, **severe dementia**, severe frailty, several failing organs, anatomy or vessels that do not allow the catheter, or his own goals | It relieves for a while and does not prolong life. |
+| **Palliative care** | Less than 1 year to live, **severe dementia**, severe frailty, several failing organs, anatomy or vessels that do not allow the catheter when surgery is impossible too, or his own goals | It relieves for a while and does not prolong life. |
 
 The book does not know how a catheter valve lasts beyond 5 years. **Now:** after 10 years 65.5% had died or had a stroke or an infarction, after the catheter as after surgery. Severe structural deterioration of the valve was rarer after the catheter: 1.5% against 10%<span class="study-source-link"> (NOTION, patients at lower risk, 2024)</span>.
 
@@ -182,7 +182,7 @@ The **STS score** and **EuroSCORE II** estimate the risk of dying from the opera
 
 **Acute is a surgical emergency.** He is in shock or his lungs fill within hours, from endocarditis or an aortic dissection. The murmur is soft and short, and the pulse may not bound. Do not wait for the end of the antibiotics.
 
-With sudden chest pain and a new diastolic murmur do CT angiography of the aorta first. **Never** use an intra-aortic balloon pump. No cardiac catheter in a dissection or with a large mobile vegetation.
+With sudden chest pain and a new diastolic murmur do CT angiography of the aorta first, or a transesophageal echo at the bedside if he is too unstable to move. **Never** use an intra-aortic balloon pump. No cardiac catheter in a dissection or with a large mobile vegetation.
 
 **The signs of chronic aortic regurgitation that carry a name**
 
@@ -283,7 +283,7 @@ At another heart operation a severe leak is repaired too, and a moderate one may
 - With none of these, operate early only if a lasting repair is almost certain.
 - A clip in primary disease is for a patient at high surgical risk.
 
-**Repair or replacement:** 1% to 2% die with a repair, and 5.4% to 6.4% with a new valve. In a study of people over 70 it was 0.7% with a repair and 14% with a new valve. A repair also spares him warfarin.
+**Repair or replacement:** 1% to 2% die with a repair, and 5.4% to 6.4% with a new valve. In a study of people over 70 it was 0.7% with a repair and 14% with a new valve. A repair also spares him lifelong warfarin, unless he needs it for another reason.
 
 Surgery gives an old patient back his expected years as it does a young one. In secondary regurgitation a repair added to a bypass may ease symptoms but does not prolong life.
 
@@ -396,7 +396,7 @@ A **mechanical valve needs warfarin for life**. No direct oral anticoagulant suc
 | The valve | The book and the exam | Now |
 |---|---|---|
 | **Mechanical, mitral** | INR 2.5 to 3.5, with aspirin 75 to 325 mg | INR 3.0, or 3.5 with a risk factor. No routine aspirin. |
-| **Mechanical, aortic** | INR 2 to 3, with a risk factor 2.5 to 3.5, with aspirin | INR 2.5, or 3.0 with a risk factor. No routine aspirin. If he bleeds easily, 2.0 is allowed. |
+| **Mechanical, aortic** | INR 2 to 3, with a risk factor 2.5 to 3.5, with aspirin | INR 2.5, or 3.0 with a risk factor. No routine aspirin. If he bleeds easily and has no risk factor, 2.0 is allowed. |
 | **On-X, aortic** | INR 1.5 to 2.0 after 3 months, with aspirin | The low INR only without a risk factor |
 | **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg<br>With a risk factor no 3-month limit: aortic INR 2 to 3, mitral 2.5 to 3.5 | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one<br>With atrial fibrillation an anticoagulant for life, after 3 months rather a direct one (DOAC) than warfarin |
 | **Catheter valve (TAVR)** | Not in the table | Aspirin alone, 75 to 100 mg a day, for 12 months, and often longer. If he needs an anticoagulant, only that. |
@@ -410,9 +410,11 @@ A **mechanical valve needs warfarin for life**. No direct oral anticoagulant suc
 
 ### Warfarin before an operation
 
-**Before an operation, exam:** stop warfarin 48 to 72 hours before and start it again within 24 hours after. A mechanical mitral valve, or an aortic one with a risk factor, gets **heparin** in between: from an INR below 2 until 4 to 6 hours before surgery. The others need none.
+**Before an operation, exam:** stop warfarin 48 to 72 hours before and start it again within 24 hours after.
 
-**Now:** stop warfarin at least 4 days before major surgery<span class="study-source-link"> (European valve guideline, 2025)</span>, 5 days before a spinal or epidural (ASRA), so that the INR is below 1.5, and start it again within 24 hours.
+A mechanical mitral valve, or an aortic one with a risk factor, gets **heparin** in between: by infusion from an INR below 2 until 4 to 6 hours before surgery, or enoxaparin with the last full dose 24 hours before. The others need none.
+
+**Now:** stop warfarin at least 4 days before major surgery, so that the INR is below 1.5<span class="study-source-link"> (European valve guideline, 2025)</span>. Before a spinal or epidural stop it 5 days before, and the INR must be normal (ASRA). After the operation start warfarin again within 24 hours.
 
 Heparin in between is still for a mitral valve and for risk factors. Do not stop warfarin for a tooth extraction or a cataract.
 
@@ -431,7 +433,7 @@ Endocarditis prophylaxis needs **both**: a high-risk heart, and a dental procedu
 
 - **High risk:** any prosthetic valve, also by catheter, a valve repaired with prosthetic material, earlier endocarditis, complex congenital heart disease, a transplanted heart with a diseased valve, and a ventricular assist device.
 - **Not high risk:** a native valve, even with severe rheumatic mitral stenosis, a bicuspid valve or prolapse. Nor aortic sclerosis with a jet below 2 m/s, or the physiologic leak of a normal mitral, tricuspid or pulmonary valve.
-- **No prophylaxis** for bronchoscopy, gastroscopy, colonoscopy or cystoscopy without active infection.
+- **No prophylaxis** for bronchoscopy, gastroscopy, colonoscopy or cystoscopy without active infection. In Europe it may be considered in a high-risk heart before an invasive procedure there<span class="study-source-link"> (ESC, 2023)</span>.
 
 **An old rule:** the book's Table 75-13 still recommends it for a bicuspid valve and for prolapse with regurgitation. This is no longer done.
 
@@ -478,7 +480,7 @@ Endocarditis prophylaxis needs **both**: a high-risk heart, and a dental procedu
 | Bleeding in severe aortic stenosis | Platelet function is impaired, and 20% may have nosebleeds or bruises.<br>Heyde syndrome is bowel bleeding from angiodysplasia of the colon. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
 | Untreated symptomatic aortic stenosis | With angina, 50% survive 5 years (Harrison: death comes on average after 3 years).<br>With syncope, 3-year mortality is 50%.<br>With heart failure, 2-year mortality is 50%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
 | Aortic stenosis: severity | Severe: valve area under 1.0 cm², jet velocity over 4 m/s, mean gradient over 40 mmHg.<br>Moderate: 1.0 to 1.5 cm², 3 to 4 m/s, 25 to 40 mmHg.<br>Mild: over 1.5 cm², under 3 m/s, under 25 mmHg. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Aortic stenosis: when to replace | Severe with symptoms. Without them: ejection fraction below 50%, or another heart operation.<br>Exam: without symptoms, with an ejection fraction of 50% or more and no other operation, follow-up, not surgery.<br>Also a low gradient with ejection fraction above 50%, if it fits the symptoms. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Aortic stenosis: when to replace | Severe with symptoms. Without them: ejection fraction below 50%, or another heart operation.<br>Exam: without symptoms, with an ejection fraction of 50% or more and no other operation, follow-up, not surgery.<br>Also a severe stenosis with low flow, a low gradient and an ejection fraction above 50%, if it fits the symptoms. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Silent severe stenosis: replace early | At low surgical risk: poor exercise tolerance, pressure falls on exercise, or velocity 5 m/s or more.<br>Or rapid progression, or natriuretic peptide over 3 times normal. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Balloon aortic valvuloplasty | A bridge or palliation only. Valve area rarely exceeds 1.0 cm².<br>Restenosis follows within 6 months to a year. One-year mortality is 35% to 50%. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Exercise test in silent stenosis | Never with symptoms. It may bring them out in up to a third.<br>Stop it at a pressure fall, ST depression or arrhythmia.<br>After an abnormal test, 19% stay symptom-free for 2 years, against 85%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |

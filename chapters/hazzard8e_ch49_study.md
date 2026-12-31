@@ -115,7 +115,7 @@ The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabil
 
 Without the correction for height, the limits of limb muscle are 20 kg in men and 15 kg in women.
 
-Without a machine, measure the calf with a tape: a thin calf speaks for muscle loss. The European limit is 31 cm<span class="study-source-link"> (EWGSOP2, 2019)</span>, the newer one 33 cm in men and 32 cm in women<span class="study-source-link"> (GLIM, 2025)</span>.
+Without a machine, measure the calf with a tape: a thin calf speaks for muscle loss. The European limit is 31 cm<span class="study-source-link"> (EWGSOP2, 2019)</span>, the newer one, for malnutrition, 33 cm in men and 32 cm in women<span class="study-source-link"> (GLIM, 2025)</span>. Obesity or edema can hide a thin calf.
 
 **Gait speed** over 4 to 6 m is a vital sign in old age: a loss of 0.1 m/s already predicts a worse course. Other purposes have other limits: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 

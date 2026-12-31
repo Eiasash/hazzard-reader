@@ -47,7 +47,7 @@ Hypertension and coronary heart disease cause **more than 70%** of cases. In old
 - **Nonischemic dilated cardiomyopathy** is mostly idiopathic or genetic, or comes from chronic alcohol abuse or cancer drugs (anthracyclines, trastuzumab).
 - **Pericardial disease:** an effusion occasionally looks like heart failure. Constrictive pericarditis, for example after tuberculosis or radiation, is a rare cause.
 - **Takotsubo cardiomyopathy** is acute heart failure, usually after physical or psychological stress and mostly in women.
-    - In takotsubo cardiomyopathy no treatment is proven, but nitrates are reasonable for pulmonary edema, and magnesium for arrhythmias related to a prolonged QT interval<span class="study-source-link"> (Harrison 22e, p. 2019)</span>.
+    - In takotsubo cardiomyopathy no treatment is proven. Nitrates are reasonable for pulmonary edema when the echo shows no outflow obstruction, and magnesium for arrhythmias related to a prolonged QT interval<span class="study-source-link"> (Harrison 22e, p. 2019)</span>.
 
 ### High-output heart failure
 
@@ -373,7 +373,7 @@ In an older patient, weigh each drug against frailty, cognitive impairment, life
 | Candesartan | 4 to 8 mg daily | 32 mg daily |
 | Losartan | 25 to 50 mg daily | Up to 150 mg daily |
 
-Targets of other ACE inhibitors: quinapril 40 mg twice daily, fosinopril 40 mg daily, trandolapril 4 mg daily.
+Targets of other ACE inhibitors: quinapril 20 mg twice daily<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>, where the book prints 40 mg, fosinopril 40 mg daily, trandolapril 4 mg daily.
 
 ### Beta blockers
 
@@ -446,11 +446,11 @@ A patient who has **ever had angioedema** gets neither sacubitril/valsartan nor 
 
 ### Spironolactone and eplerenone
 
-Spironolactone and eplerenone benefit NYHA class II to IV HF with an ejection fraction of **35% or less**. After a myocardial infarction with HF, the limit is **40% or less**. The dose is spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg once daily.
+Spironolactone and eplerenone benefit NYHA class II to IV HF with an ejection fraction of **35% or less**. After a myocardial infarction with HF, the limit is **40% or less**. The dose is spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg once daily. Now: half the dose at an eGFR of 31 to 49<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
 
 > Current practice (not the book): Exam: no MRA at creatinine 2.5 mg/dL or more or with preexisting hyperkalemia. Now: start one only if eGFR is above 30 mL/min/1.73 m² and potassium is below 5.0 mEq/L. <span class="study-source-link">— AHA/ACC/HFSA, 2022; Israeli eplerenone label, 2025</span>
 
-Recheck renal function and potassium within 3 to 14 days after starting therapy or increasing the dose.
+Recheck renal function and potassium within 3 to 14 days after starting therapy or increasing the dose. Now: after about 1 week, after 4 weeks, then every 6 months<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
 
 - **Potassium that cannot be kept below 5.5 mEq/L:** stop the drug<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. Eplerenone has the same limit.
 - **Diarrhea with dehydration, or the loop diuretic was stopped:** consider holding the MRA for a time<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
@@ -588,7 +588,7 @@ Check the pulse during activity, not only at rest.
 - **It hardly rises:** this is chronotropic incompetence. It is common in HFpEF, and a beta blocker may make it worse.
 - **It races in atrial fibrillation:** the heart rate must be controlled on exertion as well as at rest.
 - **The rate is controlled in atrial fibrillation, and he is still breathless:** consider bringing back sinus rhythm, for example by cardioversion, because a stiff ventricle depends on the atrial kick<span class="study-source-link"> (Chapter 77)</span>.
-    - When the fibrillation has lasted 48 hours or more, an elective cardioversion needs 3 weeks of uninterrupted anticoagulation first, or imaging that shows no clot in the heart<span class="study-source-link"> (ACC/AHA, 2023)</span>.
+    - When the fibrillation has lasted 48 hours or more, an elective cardioversion needs 3 weeks of uninterrupted anticoagulation first, or imaging that shows no clot in the heart. Then he takes the anticoagulant for at least 4 more weeks<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 ### Drugs and what the trials showed
 
@@ -621,7 +621,7 @@ Calcium channel blockers have no large trials in HFpEF. They may help in atrial 
 | Think of | The patient has | Because |
 | --- | --- | --- |
 | Cardiac resynchronization therapy (CRT) | **QRS of 150 ms or more**, ejection fraction of 35% or less, NYHA class II to IV | It improves symptoms, exercise tolerance, quality of life and survival. |
-| Implantable cardioverter-defibrillator (ICD) | **Ejection fraction of 35% or less**, NYHA class II to III<br>Or a survived cardiac arrest from a ventricular tachyarrhythmia | It lowers sudden cardiac death, but does not improve quality of life. |
+| Implantable cardioverter-defibrillator (ICD) | **Ejection fraction of 35% or less**, NYHA class II to III<br>Or a survived cardiac arrest from a ventricular tachyarrhythmia, without a reversible cause and not within 48 hours of an infarction | It lowers sudden cardiac death, but does not improve quality of life. |
 | Transcatheter mitral valve repair (MitraClip) | **Moderate-to-severe or severe secondary mitral regurgitation**, with symptoms despite maximal drug doses | It lowers heart failure admissions and deaths, compared with drugs alone. |
 | Left ventricular assist device (LVAD) | **Refractory heart failure**, a narrow QRS and only mild mitral regurgitation | CRT needs a wide QRS, and the clip needs a moderate-to-severe or severe leak. |
 
@@ -823,17 +823,17 @@ As the end nears, ask where the patient wants to spend his last days:
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg (50 mg only above 85 kg)<span class="study-source-link"> (ESC, 2026)</span>.<br>Metoprolol succinate 12.5 to 25 mg a day. Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
+| Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg (50 mg only above 85 kg)<span class="study-source-link"> (ESC, 2026)</span>.<br>Metoprolol succinate 12.5 to 25 mg a day (slow release; Neobloc is the tartrate and does not replace it). Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
 | When a beta blocker must wait | Severe decompensated HF (but if he already takes it, continue unless he is poorly perfused)<span class="study-source-link"> (ESC, 2026)</span>, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease (asthma, not COPD)<span class="study-source-link"> (ESC, 2026)</span>, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
-| ACE (angiotensin-converting enzyme) inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: enalapril 10 to 20 mg twice a day, or captopril 50 mg three times a day.<br>Other targets: quinapril 40 mg twice a day, fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
+| ACE (angiotensin-converting enzyme) inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: enalapril 10 to 20 mg twice a day, or captopril 50 mg three times a day.<br>Other targets: quinapril 20 mg twice a day (the book prints 40), fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms.<br>Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | Angiotensin receptor blockers (ARB): start and target | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
 | Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an ACE inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
 | Aldosterone blockers (MRA: spironolactone, eplerenone): for whom | Class II to IV with an ejection fraction of 35% or less.<br>After an infarction with HF, 40% or less.<br>Now only with a filtration rate (eGFR) above 30 and potassium below 5.0. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
-| Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
+| Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day. Now half of it at an eGFR of 31 to 49.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. Now after 1 week and 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
 | Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check the level after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |
 | Heart failure (HF) with preserved ejection fraction (HFpEF): drugs | Empagliflozin lowered cardiovascular death or HF admission (hazard ratio 0.79), mainly the admissions.<br>No drug trial significantly cut all-cause mortality alone, except tafamidis in transthyretin amyloidosis. | <span class="study-source-link"><a href="?chapter=76#p1186">p. 1186</a>, <a href="?chapter=76#p1188">p. 1188</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Cardiac resynchronization therapy (CRT) | Biventricular pacing: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
+| Cardiac resynchronization therapy (CRT) | Biventricular pacing: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block, where it is now considered from 130 ms. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
 | Assist device or transplant: the age limit | A left ventricular assist device (LVAD) helps selected patients even in their 70s and early 80s.<br>Most centers do not transplant above age 70 to 75. | <span class="study-source-link"><a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2025, 2020</span> |
 
 ### Basics
@@ -969,7 +969,7 @@ As the end nears, ask where the patient wants to spend his last days:
 | **Hypertension** | Most HF drugs lower BP; target **<130/80 mm Hg**; avoid actively lowering below **120/70 mm Hg**, though lower values from tolerated GDMT should be continued |
 | **Hypotension** | Poor prognostic sign that frequently limits pharmacologic titration |
 | **Anemia** | Often linked to iron deficiency, hemodilution, or renal dysfunction/impaired erythropoiesis; consider IV iron for symptoms and transfusion in severe cases |
-| **Diabetes mellitus** | Worsens prognosis; general HbA1c goal **<7%** (individualized);<br>use SGLT2i in all HF with T2DM (contraindicated if eGFR <30 mL/min/m²; now below 20, ESC 2026);<br>**TZDs contraindicated in NYHA class III–IV HF** (now in any HF, ESC 2026) |
+| **Diabetes mellitus** | Worsens prognosis; general HbA1c goal **<7%** (individualized);<br>use SGLT2i in all HF with T2DM (contraindicated if eGFR <30 mL/min/m²; now no start below 20, ESC 2026);<br>**TZDs contraindicated in NYHA class III–IV HF** (now in any HF, ESC 2026) |
 | **Chronic kidney disease** | Exacerbated by hypotension and low renal perfusion;<br>limits drug doses and clearance and increases dehydration/electrolyte adverse effects;<br>optimize RAAS inhibitor therapy |
 | **Stroke** | Primarily related to preexisting hypertension, atherosclerosis, and AF |
 | **Dementia** | Impairs self-care and medication/lifestyle adherence; worsening HF can further impair cognition |
@@ -996,8 +996,8 @@ As the end nears, ask where the patient wants to spend his last days:
 
 | Domain | Major criterion (2 points) | Minor criterion (1 point) |
 | --- | --- | --- |
-| **Functional** (echo) | Septal e' <7 cm/s, lateral e' <10 cm/s, average E/e' ≥15, or TR velocity >2.8 m/s (PASP >35 mm Hg) | Average E/e' 9–14 or global longitudinal strain (GLS) <16% |
-| **Morphological** (echo) | LAVi >34 mL/m², or LVMi ≥149/122 g/m² (M/F) with RWT >0.42 | LAVi 29–34 mL/m², LVMi ≥115/95 g/m² (M/F), RWT >0.42, or LV wall thickness ≥12 mm |
+| **Functional** (echo) | Septal e' <7 cm/s, lateral e' <10 cm/s (from age 75: <5 and <7 cm/s), average E/e' ≥15, or TR velocity >2.8 m/s (PASP >35 mm Hg) | Average E/e' 9–14 or global longitudinal strain (GLS) <16% |
+| **Morphological** (echo) | LAVi >34 mL/m² (in atrial fibrillation >40), or LVMi ≥149/122 g/m² (M/F) with RWT >0.42 | LAVi 29–34 mL/m² (in atrial fibrillation 34–40), LVMi ≥115/95 g/m² (M/F), RWT >0.42, or LV wall thickness ≥12 mm |
 | **Biomarker — sinus rhythm** | NT-proBNP >220 pg/mL or BNP >80 pg/mL | NT-proBNP 125–220 pg/mL or BNP 35–80 pg/mL |
 | **Biomarker — atrial fibrillation** | NT-proBNP >660 pg/mL or BNP >240 pg/mL | NT-proBNP 365–660 pg/mL or BNP 105–240 pg/mL |
 

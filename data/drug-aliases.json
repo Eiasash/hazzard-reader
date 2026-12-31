@@ -3584,11 +3584,6 @@
           "chapter": "60",
           "page": 923,
           "quote": "Antipsychotics"
-        },
-        {
-          "chapter": "60",
-          "page": 923,
-          "quote": "• Risperidone (0.25–0.5 mg oral or intravenous every 6 hours as needed for agitation)"
         }
       ],
       "israeliBrands": [
@@ -5596,7 +5591,10 @@
     {
       "name": "Zolpidem",
       "class": "Nonbenzodiazepine hypnotics",
-      "aliases": [],
+      "aliases": [
+        "Edluar",
+        "Zolpimist"
+      ],
       "sources": [
         {
           "chapter": "44",
@@ -7527,7 +7525,9 @@
     {
       "name": "Aducanumab",
       "class": "Monoclonal antibodies directed against amyloid",
-      "aliases": [],
+      "aliases": [
+        "Aduhelm"
+      ],
       "sources": [
         {
           "chapter": "59",
@@ -14507,7 +14507,9 @@
     {
       "name": "Glyburide",
       "class": "Sulfonylureas",
-      "aliases": [],
+      "aliases": [
+        "glibenclamide"
+      ],
       "sources": [
         {
           "chapter": "99",
@@ -17735,7 +17737,8 @@
       "name": "Insulin detemir",
       "class": "Insulin",
       "aliases": [
-        "detemir"
+        "detemir",
+        "Levemir"
       ],
       "sources": [
         {
@@ -17869,7 +17872,8 @@
       "name": "Insulin aspart",
       "class": "Insulin",
       "aliases": [
-        "aspart"
+        "aspart",
+        "NovoLog"
       ],
       "sources": [
         {
@@ -18124,7 +18128,8 @@
       "class": "Bisphosphonates",
       "aliases": [
         "Actonel",
-        "אקטונל"
+        "אקטונל",
+        "risedronic acid"
       ],
       "sources": [
         {
@@ -18189,7 +18194,9 @@
     {
       "name": "Zoledronic acid",
       "class": "Bisphosphonates",
-      "aliases": [],
+      "aliases": [
+        "zoledronate"
+      ],
       "sources": [
         {
           "chapter": "51",
@@ -22205,7 +22212,8 @@
       "name": "Furosemide",
       "class": "Loop diuretics",
       "aliases": [
-        "Lasix"
+        "Lasix",
+        "frusemide"
       ],
       "sources": [
         {
@@ -23380,7 +23388,8 @@
       "name": "Glycopyrrolate",
       "class": "Long-acting muscarinic antagonists",
       "aliases": [
-        "Lonhala"
+        "Lonhala",
+        "glycopyrronium"
       ],
       "sources": [
         {
@@ -23782,7 +23791,9 @@
     {
       "name": "Senna",
       "class": "Stimulant laxatives",
-      "aliases": [],
+      "aliases": [
+        "sennosides"
+      ],
       "sources": [
         {
           "chapter": "87",
@@ -23838,7 +23849,9 @@
     {
       "name": "Psyllium",
       "class": "Bulk laxatives",
-      "aliases": [],
+      "aliases": [
+        "ispaghula"
+      ],
       "sources": [
         {
           "chapter": "87",
@@ -23977,7 +23990,8 @@
       "name": "Polyethylene glycol",
       "class": "Osmotic laxatives",
       "aliases": [
-        "polyethylene glycol 3350"
+        "polyethylene glycol 3350",
+        "macrogol"
       ],
       "sources": [
         {
@@ -24337,7 +24351,8 @@
       "class": "Antithyroid drugs",
       "aliases": [
         "Mercaptizol",
-        "מרקפטיזול"
+        "מרקפטיזול",
+        "thiamazole"
       ],
       "sources": [
         {
@@ -24372,7 +24387,9 @@
     {
       "name": "Propylthiouracil",
       "class": "Antithyroid drugs",
-      "aliases": [],
+      "aliases": [
+        "PTU"
+      ],
       "sources": [
         {
           "chapter": "98",
@@ -24753,7 +24770,9 @@
     {
       "name": "Sulfasalazine",
       "class": "Disease-modifying antirheumatic drugs",
-      "aliases": [],
+      "aliases": [
+        "sulphasalazine"
+      ],
       "sources": [
         {
           "chapter": "101",
@@ -24873,7 +24892,8 @@
       "name": "Hydroxychloroquine",
       "class": "Antimalarials",
       "aliases": [
-        "hydroxylchloroquine"
+        "hydroxylchloroquine",
+        "HCQ"
       ],
       "sources": [
         {
@@ -26103,7 +26123,9 @@
     {
       "name": "Rifampin",
       "class": "Antimycobacterials",
-      "aliases": [],
+      "aliases": [
+        "rifampicin"
+      ],
       "sources": [
         {
           "chapter": "105",
@@ -26491,7 +26513,8 @@
       "name": "Levalbuterol",
       "class": "Short-acting β2-agonist",
       "aliases": [
-        "Xopenex"
+        "Xopenex",
+        "levosalbutamol"
       ],
       "sources": [
         {
@@ -27869,7 +27892,9 @@
     {
       "name": "Amoxicillin/clavulanate",
       "class": "Penicillins",
-      "aliases": [],
+      "aliases": [
+        "co-amoxiclav"
+      ],
       "sources": [
         {
           "chapter": "105",
@@ -29899,7 +29924,9 @@
     {
       "name": "Meperidine",
       "class": "Opioids",
-      "aliases": [],
+      "aliases": [
+        "pethidine"
+      ],
       "sources": [
         {
           "chapter": "84",
@@ -30151,11 +30178,6 @@
           "chapter": "76",
           "page": 1183,
           "quote": "The third-generation calcium channel blockers amlodipine and felodipine have been studied in prospective randomized trials involving"
-        },
-        {
-          "chapter": "76",
-          "page": 1183,
-          "quote": "Calcium channel blockers Non-dihydropyridine calcium channel blockers, including nifedipine, diltiazem, and verapamil, are c"
         }
       ],
       "questionExclusions": [
@@ -30518,11 +30540,6 @@
           "chapter": "76",
           "page": 1183,
           "quote": "calcium channel blockers amlodipine and felodipine have been studied in prospective randomized trials involving patients with"
-        },
-        {
-          "chapter": "76",
-          "page": 1183,
-          "quote": "Calcium channel blockers Non-dihydropyridine calcium channel blockers, including nifedipine, diltiazem, and verapamil, are c"
         }
       ]
     },
@@ -30532,9 +30549,9 @@
       "aliases": [],
       "sources": [
         {
-          "chapter": "76",
-          "page": 1183,
-          "quote": "calcium channel blockers, including nifedipine, diltiazem, and verapamil, are contraindicated in patients with HFREF because"
+          "chapter": "87",
+          "page": 1359,
+          "quote": "Severe constipation has been reported in older patients taking calcium channel antagonists, with nifedipine and verapamil being the most potent inhibitors of gut motility"
         }
       ],
       "israeliBrands": [
@@ -32207,7 +32224,9 @@
     {
       "name": "Lidocaine",
       "class": "Local anesthetic",
-      "aliases": [],
+      "aliases": [
+        "lignocaine"
+      ],
       "sources": [
         {
           "chapter": "68",
@@ -33599,7 +33618,8 @@
       "name": "Valproic acid",
       "class": "Antiepileptic drugs",
       "aliases": [
-        "Valproate"
+        "Valproate",
+        "divalproex"
       ],
       "sources": [
         {
@@ -35395,7 +35415,8 @@
         "TMP-SMX",
         "trimethoprim/sulfamethoxazole",
         "Resprim",
-        "רספרים"
+        "רספרים",
+        "co-trimoxazole"
       ],
       "sources": [
         {
@@ -35886,7 +35907,9 @@
     {
       "name": "Penicillin",
       "class": "Penicillins",
-      "aliases": [],
+      "aliases": [
+        "benzylpenicillin"
+      ],
       "sources": [
         {
           "chapter": "75",
@@ -39733,7 +39756,10 @@
     {
       "name": "Heparin",
       "class": "Anticoagulants",
-      "aliases": [],
+      "aliases": [
+        "unfractionated heparin",
+        "UFH"
+      ],
       "sources": [
         {
           "chapter": "75",
@@ -39902,7 +39928,11 @@
     {
       "name": "Alteplase",
       "class": "Thrombolytics",
-      "aliases": [],
+      "aliases": [
+        "tPA",
+        "rt-PA",
+        "rtPA"
+      ],
       "sources": [
         {
           "chapter": "62",
@@ -39954,7 +39984,9 @@
     {
       "name": "Tenecteplase",
       "class": "Thrombolytics",
-      "aliases": [],
+      "aliases": [
+        "TNK"
+      ],
       "sources": [
         {
           "chapter": "62",
@@ -42029,7 +42061,9 @@
     {
       "name": "Mineral oil",
       "class": "Stool softeners",
-      "aliases": [],
+      "aliases": [
+        "liquid paraffin"
+      ],
       "sources": [
         {
           "chapter": "24",
@@ -43020,7 +43054,9 @@
     {
       "name": "Cefazolin",
       "class": "Cephalosporin",
-      "aliases": [],
+      "aliases": [
+        "cephazolin"
+      ],
       "sources": [
         {
           "chapter": "46",
@@ -43341,7 +43377,9 @@
     {
       "name": "Cephalexin",
       "class": "Cephalosporin",
-      "aliases": [],
+      "aliases": [
+        "cefalexin"
+      ],
       "sources": [
         {
           "chapter": "46",
@@ -44292,13 +44330,7 @@
       "name": "Rifabutin",
       "class": "Antimycobacterials",
       "aliases": [],
-      "sources": [
-        {
-          "chapter": "105",
-          "page": 1695,
-          "quote": "If the patient receives protease inhibitors, substitute rifampicin for rifabutin 150–300 mg/day."
-        }
-      ],
+      "sources": [],
       "israeliBrands": [
         {
           "name": "MYCOBUTIN",
@@ -44438,13 +44470,7 @@
       "name": "Capreomycin",
       "class": "Antimycobacterials",
       "aliases": [],
-      "sources": [
-        {
-          "chapter": "105",
-          "page": 1695,
-          "quote": "moxifloxacin 400 mg/day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide ["
-        }
-      ],
+      "sources": [],
       "classSource": {
         "label": "ATC · J04AB30",
         "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J04AB30"
@@ -47920,7 +47946,9 @@
     {
       "name": "Cyclosporine",
       "class": "Calcineurin inhibitors",
-      "aliases": [],
+      "aliases": [
+        "ciclosporin"
+      ],
       "sources": [
         {
           "chapter": "51",
@@ -48140,7 +48168,9 @@
     {
       "name": "Mycophenolate mofetil",
       "class": "Immunosuppressants",
-      "aliases": [],
+      "aliases": [
+        "mycophenolic acid"
+      ],
       "sources": [
         {
           "chapter": "101",
@@ -49136,7 +49166,8 @@
       "class": "Bisphosphonates",
       "aliases": [
         "Aredia",
-        "ארדיה"
+        "ארדיה",
+        "pamidronic acid"
       ],
       "sources": [
         {
@@ -49449,7 +49480,9 @@
     {
       "name": "Ergocalciferol",
       "class": "Vitamin D supplements",
-      "aliases": [],
+      "aliases": [
+        "vitamin D2"
+      ],
       "sources": [
         {
           "chapter": "51",
@@ -49507,7 +49540,9 @@
     {
       "name": "Ferrous sulfate",
       "class": "Iron supplements",
-      "aliases": [],
+      "aliases": [
+        "ferrous sulphate"
+      ],
       "sources": [
         {
           "chapter": "98",
@@ -49688,7 +49723,10 @@
     {
       "name": "Sodium polystyrene sulfonate",
       "class": "Potassium binders",
-      "aliases": [],
+      "aliases": [
+        "Kayexalate",
+        "sodium polystyrene sulphonate"
+      ],
       "sources": [
         {
           "chapter": "82",
@@ -50021,7 +50059,9 @@
     {
       "name": "Thiamine",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "vitamin B1"
+      ],
       "sources": [
         {
           "chapter": "30",
@@ -50033,7 +50073,10 @@
     {
       "name": "Vitamin B12",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "cobalamin",
+        "cyanocobalamin"
+      ],
       "sources": [
         {
           "chapter": "30",
@@ -50045,7 +50088,10 @@
     {
       "name": "Vitamin K",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "phytonadione",
+        "phytomenadione"
+      ],
       "sources": [
         {
           "chapter": "75",
@@ -50294,7 +50340,9 @@
     {
       "name": "Pyridoxine",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "vitamin B6"
+      ],
       "sources": [
         {
           "chapter": "30",
@@ -51285,7 +51333,10 @@
     {
       "name": "Desmopressin",
       "class": "Vasopressin and analogues",
-      "aliases": [],
+      "aliases": [
+        "DDAVP",
+        "diamino-D-arginine vasopressin"
+      ],
       "sources": [
         {
           "chapter": "97",
@@ -51842,7 +51893,9 @@
     {
       "name": "Scopolamine",
       "class": "Antimuscarinic",
-      "aliases": [],
+      "aliases": [
+        "hyoscine"
+      ],
       "sources": [
         {
           "chapter": "45",
@@ -51870,7 +51923,9 @@
     {
       "name": "Trihexyphenidyl",
       "class": "Antimuscarinics for parkinsonism",
-      "aliases": [],
+      "aliases": [
+        "benzhexol"
+      ],
       "sources": [
         {
           "chapter": "61",
@@ -55962,7 +56017,7 @@
         {
           "chapter": "61",
           "page": 946,
-          "quote": "Start with a dose of 100 mg BID and increase up to 200 mg BID if necessary. Buspirone in dose up to 20 mg/day may also of benefit in treating dyskinesias in some patients."
+          "quote": "Buspirone in dose up to 20 mg/day may also of benefit in treating dyskinesias in some patients."
         }
       ],
       "israeliBrands": [
@@ -57105,7 +57160,9 @@
     {
       "name": "Fluorouracil",
       "class": "Antineoplastic antimetabolites",
-      "aliases": [],
+      "aliases": [
+        "5-FU"
+      ],
       "sources": [
         {
           "chapter": "93",
@@ -57680,7 +57737,8 @@
       "class": "Microtubule-targeting antineoplastic agents",
       "aliases": [
         "Taxol",
-        "טקסול"
+        "טקסול",
+        "nab-paclitaxel"
       ],
       "sources": [
         {
@@ -58147,7 +58205,9 @@
     {
       "name": "Vincristine",
       "class": "Microtubule-targeting antineoplastic agents",
-      "aliases": [],
+      "aliases": [
+        "Oncovin"
+      ],
       "sources": [
         {
           "chapter": "88",
@@ -58903,7 +58963,9 @@
     {
       "name": "Leucovorin",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "folinic acid"
+      ],
       "sources": [
         {
           "chapter": "92",
@@ -64930,7 +64992,9 @@
     {
       "name": "Amphetamine",
       "class": "Stimulants",
-      "aliases": [],
+      "aliases": [
+        "amfetamine"
+      ],
       "sources": [
         {
           "chapter": "61",
@@ -65682,7 +65746,9 @@
     {
       "name": "Cosyntropin",
       "class": "Diagnostic agents",
-      "aliases": [],
+      "aliases": [
+        "tetracosactide"
+      ],
       "sources": [
         {
           "chapter": "97",
@@ -66624,7 +66690,9 @@
     {
       "name": "Niacin",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "nicotinic acid"
+      ],
       "sources": [
         {
           "chapter": "74",
@@ -67528,7 +67596,8 @@
       "class": "Dopamine precursor",
       "aliases": [
         "carbidopa/levodopa",
-        "levodopa/carbidopa"
+        "levodopa/carbidopa",
+        "co-careldopa"
       ],
       "sources": [
         {
@@ -69205,7 +69274,9 @@
     {
       "name": "Nitroglycerin",
       "class": "Antianginal vasodilators",
-      "aliases": [],
+      "aliases": [
+        "glyceryl trinitrate"
+      ],
       "sources": [],
       "bankOnly": true,
       "bankSources": [
@@ -69359,7 +69430,9 @@
     {
       "name": "Isoproterenol",
       "class": "beta-Adrenergic Agonist",
-      "aliases": [],
+      "aliases": [
+        "isoprenaline"
+      ],
       "sources": [],
       "bankOnly": true,
       "bankSources": [
@@ -69912,7 +69985,9 @@
     {
       "name": "Leuprolide",
       "class": "Gonadotropin regulators",
-      "aliases": [],
+      "aliases": [
+        "leuprorelin"
+      ],
       "sources": [
         {
           "chapter": "101",
@@ -72730,7 +72805,9 @@
     {
       "name": "Ibandronate",
       "class": "Bisphosphonates",
-      "aliases": [],
+      "aliases": [
+        "ibandronic acid"
+      ],
       "sources": [
         {
           "chapter": "51",
@@ -72764,7 +72841,9 @@
     {
       "name": "Inamrinone",
       "class": "Phosphodiesterase inhibitors",
-      "aliases": [],
+      "aliases": [
+        "amrinone"
+      ],
       "sources": [
         {
           "chapter": "96",
@@ -74255,7 +74334,9 @@
     {
       "name": "Riboflavin",
       "class": "Vitamins and minerals",
-      "aliases": [],
+      "aliases": [
+        "vitamin B2"
+      ],
       "sources": [
         {
           "chapter": "30",
@@ -75407,7 +75488,9 @@
     {
       "name": "Thiopental",
       "class": "General anesthetics",
-      "aliases": [],
+      "aliases": [
+        "thiopentone"
+      ],
       "sources": [
         {
           "chapter": "28",

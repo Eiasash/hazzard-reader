@@ -120,8 +120,8 @@ Total Score (a + b + c): ____________
 - **What it is for:** a brief self-report screen and severity measure for major depression in older adults, built on the nine Diagnostic and Statistical Manual (DSM)-5 criteria over the past 2 weeks; item 10 asks how much the problems impair function.
 - **How it is built:** each of the 9 items scores 0 (not at all), 1 (several days), 2 (more than half the days) or 3 (nearly every day); the total runs 0–27; item 9 (thoughts of death or self-harm) counts as a symptom at any frequency.
 - **Bands:** the chapter text: 5–9 mild, usually subsyndromal (watchful waiting, supportive care); 10 or more correlates with major depression and needs further assessment and treatment (antidepressant or psychotherapy); the developers' bands are 5 mild, 10 moderate, 15 moderately severe, 20 severe (Kroenke, Spitzer and Williams, Journal of General Internal Medicine 2001).
-- **Exam trap:** the figure labels 15–19 "moderate" and 20 "severe"; use 10 or more for major depression; any positive item 9 needs a direct suicide risk assessment whatever the total.
-- **Memory hook:** **PHQ-9** = **9** DSM symptoms, **0–3** each, **27** top; the bands climb in **fives**: 5 mild, **10 makes it major**, 15, 20.
+- **Exam trap:** the figure labels 15–19 "moderate" and 20 "severe"; 10 or more only raises the suspicion of major depression; any positive item 9 needs a direct suicide risk assessment whatever the total.
+- **Memory hook:** **PHQ-9** = **9** DSM symptoms, **0–3** each, **27** top; the bands climb in **fives**: 5 mild, **10 moderate: examine him for major depression**, 15, 20.
 
 <a id="p1012"></a>**[p. 1012]**
 

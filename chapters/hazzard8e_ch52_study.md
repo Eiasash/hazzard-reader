@@ -86,7 +86,7 @@ The joint may lock or give way. The examination can be completely normal.
 
 **The neck and the back:**
 
-- In the neck it gives pain, clumsy hands and pain down the arm. Large bony spurs there may press on the cord, rarely: stiff legs and a bad gait.
+- In the neck it gives pain, clumsy hands and pain down the arm. Large bony spurs there may press on the cord, rarely: stiff legs and a bad gait. New clumsy hands can be the first sign: then MRI of the neck.
 - In the low back it narrows the canal: his legs hurt in walking and feel better when he bends forward. More: [Back Pain and Spinal Stenosis](?chapter=102s).
 
 **When it is something else than osteoarthritis**
@@ -190,11 +190,11 @@ Brace, thumb splint and tai chi stay on the list today, but as weaker advice<spa
 
 | The patient | What to give or avoid |
 |---|---|
-| **Knee, hand or foot** | **Diclofenac gel first.** 4 times a day, every day. It needs up to 7 days. The hip lies too deep for it.<br>Each time 4 g for a knee or foot and 2 g for a hand. |
+| **Knee, hand or foot** | **Diclofenac gel first.** The 1% gel 4 times a day, every day. It needs up to 7 days. The hip lies too deep for it.<br>Each time 4 g for a knee or foot and 2 g for a hand. |
 | **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
 | **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**.<br>After a bleed, or with several of these risks, but without cardiovascular risk: **both together: celecoxib, with caution, and a high-dose proton pump inhibitor**<span class="study-source-link"> (Harrison 22e, p. 2531)</span>. |
 | **Chronic kidney disease (eGFR below 60), or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The book forbids it below an eGFR of 30, Beers below a creatinine clearance of 30, STOPP below an eGFR of 50. Harrison forbids it by mouth in stage 3 to 5 (below 60)<span class="study-source-link"> (22e, p. 2955)</span>, the Israeli pain paper<span class="study-source-link"> (2025)</span> in every chronic kidney disease.<br>The gel can stay, with care. For one bad knee or hip a steroid injection. |
-| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **for the heart** naproxen, or celecoxib up to 200 mg a day<span class="study-source-link"> (Harrison 22e, p. 2955)</span>, is the safer choice, but not in heart failure.<br>Naproxen harms the stomach. **Beside aspirin give a proton pump inhibitor, with celecoxib too**<span class="study-source-link"> (Harrison 22e, p. 2531)</span>. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
+| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **for the heart** naproxen is the safer choice, but not in heart failure. Harrison calls celecoxib up to 200 mg a day safe for the heart too<span class="study-source-link"> (Harrison 22e, p. 2955)</span>, but the Israeli leaflet forbids it after an infarction or a stroke.<br>Naproxen harms the stomach. **Beside aspirin give a proton pump inhibitor, with celecoxib too**<span class="study-source-link"> (Harrison 22e, p. 2531)</span>. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
 | **Allergic to aspirin or an NSAID** | Also no diclofenac gel. For the knee capsaicin 0.03%. |
 | **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
 | **Diabetes that burns in the feet as well** | Duloxetine treats both. |
@@ -223,7 +223,7 @@ Brace, thumb splint and tai chi stay on the list today, but as weaker advice<spa
 
 **Harrison: at most 2 g a day with liver disease,** and in chronic alcoholism even 2 g can be toxic<span class="study-source-link"> (Harrison 22e, pp. 2670, 2710)</span>.
 
-**Count every product:** cold remedies and combination tablets hold it too. Nausea and very high liver enzymes then mean an overdose. Stop all of it and call the poison center at once.
+**Count every product:** cold remedies and combination tablets hold it too. If it is too much, stop all of it and call the poison center at once, also when he feels well. Nausea and very high liver enzymes come later.
 
 ### Duloxetine: dose, and who must not get it
 
@@ -290,7 +290,7 @@ Tramadol is a weak opioid that also blocks the reuptake of serotonin and norepin
 | **New knee or hip** | The whole joint is worn. | Best after 3 to 6 months. Lasts 15 years or more.<br>**Satisfied with the result, knee or hip:** 20% to 30% are not satisfied.<br>**Will the pain go?** In almost all patients with a new hip, but only in about 80% with a new knee. |
 | **Half a knee** | Only the inner side is worn. | Faster recovery, fewer clots and infections, but **more second operations**, and harder ones |
 | **Cutting the tibia (osteotomy)** | One bow-legged knee | It delays the new joint. 25% fail within 10 years. |
-| **Fusion** | Wrist, ankle, big toe, or a new knee that failed | It is stiff, but free of pain. |
+| **Fusion** | Wrist, ankle, big toe, or a new knee that failed | It is stiff, but often free of pain. |
 | **Thumb base: trapeziectomy** | Splint and drugs failed. | Take out the trapezium bone (trapeziectomy). Bigger operations are no better and do more harm. |
 | **Finger joints: silicone or fuse** | Splint and drugs failed. | PIP joints: silicone, but fuse the index finger. DIP joints: fuse. |
 
@@ -400,7 +400,7 @@ About 1% of the joints fail each year, loose or infected. A second operation is 
 | **Late-onset SLE (>50 years)** | Female-to-male **6.9:1**; more common in White persons vs younger-onset; 5-year survival comparable to younger-onset SLE | Genetic, nongenetic, environmental, and lifestyle factors | Milder: weight loss, myalgias, cognitive/affective disturbances, hand/wrist arthritis or arthralgias, rash, Raynaud phenomenon, vague CNS symptoms | Weakly (+) ANA (**36%** of healthy older adults have nonspecific low-titer ANA), anti-dsDNA, anti-Sm, anti-Ro/SSA (+), low C3/C4, high ESR/CRP | Same as younger-onset SLE | Same as younger-onset SLE; monitor closely for side effects |
 | **Polymyalgia rheumatica (PMR)** | **600 per 100,000**; **90%** are >60 years, mostly White persons; life expectancy essentially identical to general population | Unknown; advancing chronological age is the strongest risk factor | ≥1 month of aching and morning stiffness in ≥2 of 3 areas: shoulders/upper arms, hips/thighs, neck/torso | High ESR/CRP; RF (−), anti-CCP (−) | Plain radiograph negative; US/MRI shows bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis | Steroids; IL-6 blocker **sarilumab** for relapsing disease or if unsuitable for steroids |
 | **Giant-cell arteritis (GCA, temporal arteritis)** | **15%–20%** with PMR also have GCA; **15%** with GCA develop visual loss | Related to PMR | Headache, jaw claudication, vision change, scalp tenderness, fever, weight loss, fatigue | High ESR/CRP; positive temporal artery biopsy (may be negative due to skip lesions) | US of temporal/axillary arteries ("halo sign", compression sign); large-vessel vasculitis on CT/MRA and FDG-PET-CT | Steroids and IL-6 blocker **tocilizumab** |
-| **Idiopathic inflammatory myopathy (IIM: PM, DM, S-IBM)** | Unknown prevalence; **S-IBM** most common after age 50;<br>onset >50 linked to higher mortality;<br>malignancy frequency in PM/DM rises with age | Exclude hypo-/hyperthyroidism, osteomalacia, amyloid myopathy, and drug causes (corticosteroids, alcohol, colchicine, lipid-lowering agents) | Progressive limb-girdle and anterior neck flexor weakness over weeks to months | High ESR/CRP, CK, aldolase, AST/ALT, LDH; anti-Jo (+) in PM/DM; EMG/NCS often positive; muscle biopsy gold standard | None | Steroids/DMARDs; S-IBM often unresponsive; older PM/DM response < younger adults |
+| **Idiopathic inflammatory myopathy (IIM: PM, DM, S-IBM)** | Unknown prevalence; **S-IBM** most common after age 50;<br>onset >50 linked to higher mortality;<br>malignancy frequency in PM/DM rises with age | Exclude hypo-/hyperthyroidism, osteomalacia, amyloid myopathy, and drug causes (corticosteroids, alcohol, colchicine, lipid-lowering agents) | PM and DM: progressive limb-girdle and anterior neck flexor weakness over weeks to months.<br>S-IBM: slow, first the wrist and finger flexors and the quadriceps | High ESR/CRP, CK, aldolase, AST/ALT, LDH; anti-Jo (+) in PM/DM; EMG/NCS often positive; muscle biopsy gold standard | None | Steroids/DMARDs; S-IBM often unresponsive; older PM/DM response < younger adults |
 
 - **Crystal arthritis mimics (gout and CPPD):**
   - **Synovial crystal microscopy:** Monosodium urate (MSU) crystals are needle-shaped and bright yellow parallel to the axis (**negatively birefringent**), often inside neutrophils during active gout; calcium pyrophosphate (CPP) crystals are rod- or rhomboid-shaped and blue parallel to the axis (**positively birefringent**).

@@ -188,7 +188,7 @@ Before stress surgery in a woman, do urodynamics for an unclear type, mixed leak
 
 ## First steps for every patient, before drugs
 
-For everyone, cut back on caffeine and alcohol, and treat constipation. In women, losing **5% to 10%** of body weight reduces the leaks.
+For everyone, cut back on caffeine and alcohol, and treat constipation. In women with obesity, losing **5% to 10%** of body weight reduces the leaks.
 
 ## Stress incontinence: pelvic floor exercises first
 
@@ -207,7 +207,7 @@ After prostatectomy, leakage often resolves in the first year. Until it is clear
 
 **When exercises are not enough**
 
-- Pseudoephedrine, 30 to 60 mg TID, tightens the urethra, but is contraindicated in hypertension and cardiovascular disease.
+- Pseudoephedrine, 30 to 60 mg TID, tightens the urethra, but is contraindicated in hypertension, cardiovascular disease and severe renal impairment<span class="study-source-link"> (EMA, 2024)</span>.
 - Duloxetine, 30 to 60 mg a day, is only second-line, for those who prefer a drug to surgery.
 - In women the synthetic mid-urethral sling gives the best subjective results.
 - A fascial sling and the Burch operation also have high rates of early success. Collagen injected beside the urethra is an outpatient alternative.
@@ -242,20 +242,20 @@ Take care with an antimuscarinic also in severe gastroesophageal reflux.
 
 | Drug | Dose | What to watch |
 |---|---|---|
-| **Mirabegron** | 25 to 50 mg a day.<br>At most **25 mg** in Child-Pugh B or at an eGFR of 15 to 29.<br>Not in Child-Pugh C or at an eGFR below 15. | Mirabegron can raise blood pressure and heart rate.<br>Not at or above 180 mm Hg systolic or 110 diastolic: **either one is enough**.<br>It raises digoxin levels: start digoxin low and measure it.<br>Mirabegron also slows the breakdown of drugs that need CYP2D6. Take care with flecainide, propafenone and tricyclics such as imipramine<span class="study-source-link"> (label of the European Medicines Agency, EMA)</span>. |
+| **Mirabegron** | 25 to 50 mg a day.<br>At most **25 mg** in Child-Pugh B or at an eGFR of 15 to 29, and then not together with a strong CYP3A inhibitor (clarithromycin).<br>Not in Child-Pugh C or at an eGFR below 15. | Mirabegron can raise blood pressure and heart rate.<br>Not at or above 180 mm Hg systolic or 110 diastolic: **either one is enough**.<br>It raises digoxin levels: start digoxin low and measure it.<br>Mirabegron also slows the breakdown of drugs that need CYP2D6. Take care with flecainide, propafenone and tricyclics such as imipramine<span class="study-source-link"> (label of the European Medicines Agency, EMA)</span>. |
 | **Vibegron** | 75 mg a day. | No significant change of blood pressure<span class="study-source-link"> (label, 2025)</span>.<br>Hazzard: not in severe kidney or liver disease. The label (2025): not below an eGFR of 15, not in Child-Pugh C.<br>It raises digoxin too: measure it. |
 | **Oxybutynin, immediate-release** | 2.5 to 5 mg three times a day. | Not for frail older women<span class="study-source-link"> (NICE, 2019)</span>. |
 | **Oxybutynin patch** | 3.9 mg **a day**, changed twice a week. | Less dry mouth. |
 | **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime.<br>Label: for age alone, only if it is poorly tolerated. | Empty stomach, more than 1 hour before a meal. |
-| **Solifenacin** | 5 to 10 mg a day. | At most **5 mg** in severe kidney disease (creatinine clearance 30 or below) or in Child-Pugh B. **Not in Child-Pugh C**<span class="study-source-link"> (European label)</span>. |
+| **Solifenacin** | 5 to 10 mg a day. | At most **5 mg** in severe kidney disease (creatinine clearance 30 or below) or in Child-Pugh B, and then not with a strong CYP3A4 inhibitor (ketoconazole). **Not in Child-Pugh C or on hemodialysis**<span class="study-source-link"> (European label)</span>. |
 | **Tolterodine** | 1 to 2 mg twice a day.<br>Extended release: 4 mg a day. | Lower dose in severe kidney disease or reduced liver function.<br>Extended release: less dry mouth. |
-| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day, at most **4 mg** at a creatinine clearance below 30 (Ham's 8e).<br>Darifenacin 7.5 to 15 mg a day. | The same side effects as all antimuscarinics (above).<br>Darifenacin: lower dose in reduced liver function, and not in severe liver impairment (Ham's 8e). |
+| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day, at most **4 mg** at a creatinine clearance below 30 (Ham's 8e).<br>Darifenacin 7.5 to 15 mg a day. | The same side effects as all antimuscarinics (above).<br>Fesoterodine: not with a strong CYP3A4 inhibitor in renal or hepatic impairment.<br>Darifenacin: not with a strong CYP3A4 inhibitor (itraconazole); lower dose in reduced liver function, and not in severe liver impairment (Ham's 8e). |
 
 Any bladder relaxant can, rarely, cause retention, above all in an obstructed man, in diabetes or with a weak bladder. Measure the residual in these patients, and watch for retention.
 
 **Vaginal estrogen** may help urgency and irritative symptoms in atrophic vaginitis. Give 0.5 to 1 g of cream nightly for 1 to 2 weeks, then two or three times a week, or a ring every 3 months. It often needs several months, and no form has proved better than another.
 
-Vaginal estrogen is contraindicated after gynecologic cancer. After breast cancer, start without hormones. If that fails, decide on a low dose <a href="?chapter=36s&amp;focus=full#vaginal-symptoms-after-breast-cancer-and-alternatives-to-estrogen">with her oncologist</a>, above all if she takes an aromatase inhibitor<span class="study-source-link"> (NICE NG23, 2024)</span>.
+The book's drug table contraindicates vaginal estrogen after gynecologic cancer; its infection chapter lets her oncologist decide<span class="study-source-link"> (<a href="?chapter=106#p1713">p. 1713</a>)</span>. After breast cancer, start without hormones. If that fails, decide on a low dose <a href="?chapter=36s&amp;focus=full#vaginal-symptoms-after-breast-cancer-and-alternatives-to-estrogen">with her oncologist</a>, above all if she takes an aromatase inhibitor<span class="study-source-link"> (NICE NG23, 2024)</span>.
 
 **When drugs fail**
 
@@ -286,7 +286,7 @@ For an overactive bladder in an older man, an alpha blocker **may be the better 
 |---|---|---|
 | **Finasteride** | It blocks type II 5-alpha reductase, which turns testosterone **into dihydrotestosterone**, not the reverse.<br>**Exam:** blocking estradiol was a wrong choice.<br>The prostate shrinks by up to 30% in 6 months.<br>5 mg a day. | **Sexual dysfunction and breast growth**.<br>Sexual dysfunction: 8 percentage points more than with placebo.<br>Finasteride and dutasteride lowered overall prostate cancer risk in trials. They may raise the risk of more serious cancers.<br>Suicidal thoughts, mostly at 1 mg for hair loss<span class="study-source-link"> (EMA, 2025)</span>. |
 | **Dutasteride** | It blocks types I and II.<br>0.5 mg a day. | Sexual dysfunction.<br>Breast growth too: 1% to 2% on this drug class<span class="study-source-link"> (EAU, 2026)</span>. |
-| **Alpha blockers** | Tamsulosin: 0.4 to 0.8 mg a day.<br>Alfuzosin: 10 mg a day, within an hour of a meal<span class="study-source-link"> (Hazzard p. 566)</span>; the drug table says at bedtime<span class="study-source-link"> (p. 713)</span>.<br>Silodosin: 4 to 8 mg a day, or 4 mg if creatinine clearance is 30 to 50.<br>Nonselective: doxazosin, terazosin, prazosin. | Postural hypotension, less with the first three (selective), but more with tamsulosin 0.8 mg. Avoid them all if he falls often<span class="study-source-link"> (<a href="?chapter=47#p706">p. 706</a>)</span>; STOPP (2023) still allows silodosin.<br><a href="?chapter=38s&amp;focus=full#1-blockers-for-rapid-relief">Floppy iris</a> in cataract surgery. |
+| **Alpha blockers** | Tamsulosin: 0.4 to 0.8 mg a day.<br>Alfuzosin: 10 mg a day, within an hour of a meal<span class="study-source-link"> (Hazzard p. 566)</span>; the drug table says at bedtime<span class="study-source-link"> (p. 713)</span>.<br>Silodosin: 4 to 8 mg a day, or 4 mg if creatinine clearance is 30 to 50, and none below 30.<br>Nonselective: doxazosin, terazosin, prazosin. | Postural hypotension, less with the first three (selective), but more with tamsulosin 0.8 mg. Avoid them all if he falls often<span class="study-source-link"> (<a href="?chapter=47#p706">p. 706</a>)</span>; STOPP (2023) still allows silodosin.<br><a href="?chapter=38s&amp;focus=full#1-blockers-for-rapid-relief">Floppy iris</a> in cataract surgery. |
 | **Tadalafil** | It inhibits phosphodiesterase type 5.<br>5 mg daily.<br>Start with 2.5 mg at creatinine clearance 30 to 50. Avoid it below 30. | Postural hypotension, **flushing and headache**.<br>Never with nitrates.<br>With an alpha blocker for the prostate the blood pressure may fall: the FDA label (2026) advises against it, European urologists allow it<span class="study-source-link"> (EAU, 2026)</span>. |
 
 ### When to operate
@@ -606,8 +606,8 @@ Continue step-ups toward a maximum 4-hour daytime voiding interval</code></pre>
 - **Continence devices:** Over-the-counter pessary-like SUI devices (**Uresta**, **Impressa**) have some evidence of benefit—Uresta reduced exercise-related SUI for up to **12 months** with high satisfaction; conventional pessaries have limited evidence, though some experts still recommend a trial.
 - **Refractory UUI / OAB procedures:**
   - **Intradetrusor botulinum toxin A** (strong recommendation): lasts **6–12 months** (repeat injections often needed); most common complication is **UTI**, and urinary retention may require clean intermittent catheterization.
-  - **Sacral neuromodulation:** requires **lifelong surveillance** for lead displacement, malfunction, and battery wear.
-  - **PTNS:** minimal adverse effects; requires a trial period before any permanent implant.
+  - **Sacral neuromodulation:** requires a trial period before the permanent implant, and **lifelong surveillance** for lead displacement, malfunction, and battery wear.
+  - **PTNS:** minimal adverse effects; no implant.
 - **Stress and mixed UI procedures:**
   - **Midurethral sling, colposuspension, and autologous fascial sling** are the surgical options of choice in women; slings are most common (**83%** satisfied at 5 years). Age is an independent risk factor for surgical complications (**mesh erosion**, **groin pain**), and older women report lower improvement and higher retreatment; obesity and treating only the stress component of mixed UI also lower success.
   - **Urethral bulking agents:** low-risk option for women accepting lower efficacy, likely repeat injections, and unestablished long-term durability/safety (though recent data are promising). **Not recommended** for male postprostatectomy UI (low, inconsistent success).

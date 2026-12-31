@@ -156,7 +156,7 @@ A wedge pressure of **25 mm Hg or more on effort**, with a ventricle that contra
 
 **Think of amyloid** in heart failure with thick walls when a red flag is there too, above all after age 65<span class="study-source-link"> (ESC, 2026)</span>. Thick means a wall of 12 mm or more<span class="study-source-link"> (ESC, 2021)</span>. Red flags are, for example, small voltages on the ECG, carpal tunnel syndrome in both hands, and a low-normal pressure after years of hypertension.
 
-**Amyloid: the tests.** When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a positive bone scan make the diagnosis<span class="study-source-link"> (Harrison 22e, p. 2023, 2025)</span>.
+**Amyloid: the tests.** When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a strongly positive bone scan (grade 2 or 3) make the diagnosis; a weak one needs a biopsy<span class="study-source-link"> (Harrison 22e, p. 2023, 2025; ESC, 2021)</span>.
 
 **Amyloid: the drugs.** Tafamidis or acoramidis slows the disease, and vutrisiran is another option<span class="study-source-link"> (Harrison 22e, p. 2027, 2025; ESC, 2026)</span>. More: <a href="?chapter=76s&amp;focus=full#transthyretin-cardiac-amyloidosis">Transthyretin cardiac amyloidosis</a>.
 

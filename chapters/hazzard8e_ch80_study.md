@@ -147,7 +147,7 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 **The abnormality is a disease** in each of these cases:
 
 - when he coughs or is breathless from it
-- when FVC, TLC or DLCO is below normal
+- when FVC, TLC or DLCO is below normal and nothing else explains it
 - when it grows
 - when scars fill 5% of the lungs or more
 - or when the CT shows the pattern of IPF, however small.
@@ -177,7 +177,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years. Thin
 
 **Exam:** diarrhea and nausea are side effects of these drugs (nintedanib and pirfenidone), and not rarely a reason to stop them (2025). The drugs slow the disease, they do not halt it. In the trials 21% stopped nintedanib because of side effects (15% on placebo) and 14.6% pirfenidone (9.6% on placebo).
 
-**Nintedanib,** 150 mg twice a day. **The first exacerbation** came later with it in one of two trials.
+**Nintedanib,** 150 mg twice a day; in mild liver disease (Child-Pugh A) 100 mg twice a day. **The first exacerbation** came later with it in one of two trials.
 
 **What to watch with nintedanib:**
 
@@ -193,7 +193,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years. Thin
 - **14 days or more without it:** begin again with the 2 weeks of rising doses. After a shorter gap he goes on with his dose.
 - **Ciprofloxacin 750 mg twice a day** raises its level: 534 mg three times a day.
 - **Liver:** test it before the start, monthly for 6 months, then every 3 months.
-  - Stop the drug for good when ALT is above 5 times the upper limit, or above 3 times with symptoms or a high bilirubin.
+  - Stop the drug for good when ALT or AST is above 5 times the upper limit, or above 3 times with symptoms or a high bilirubin.
 
 **Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>. The dose is 18 mg twice a day. It brought diarrhea in 41% (16% on placebo) and did not lower exacerbations, admissions or deaths.
 
@@ -356,7 +356,7 @@ Other scarring lung diseases that get worse despite treatment **get nintedanib t
 ### Pulmonary function tests, airflow, lung volumes and gas transfer
 
 - **PFT feasibility, timing, and interpretation:** Valid spirometry requires a tight mouthpiece seal and blowing until no more air comes. Ham's asks for at least **6 seconds**, ATS and ERS set no minimum time<span class="study-source-link"> (ATS and ERS, 2019)</span>. **10%–20%** of older adults cannot complete valid maneuvers due to cognitive or physical limits.<br><br>Standard PFTs take **15–30 minutes**, and Ham's recommends repeating them at least **annually** in chronic pulmonary disease (though cost-effectiveness data are lacking).<br><br>Interpret results using **age-specific z-scores** rather than fixed percentage cutoffs; a significant bronchodilator response is defined as a rise of FEV₁ or FVC after the bronchodilator by **≥10%** of the predicted value, not of his own first value: from 60% to 70% of predicted<span class="study-source-link"> (Harrison 22e, p. 2222)</span>.<br><br>Respiratory muscle strength can be assessed via **maximal voluntary ventilation (MVV)**, **maximal inspiratory pressure (MIP)**, and **maximal expiratory pressure (MEP)**.
-- **6-minute walk test (6MWT) and aging chest radiograph:** Use a measured straight corridor (comfortable shoes; walk—not run—as far as possible in 6 minutes while continuously monitoring heart rate and SpO₂, plus end-test SpO₂, dyspnea, fatigue, and distance) to evaluate treatment response and exertional oxygen needs. Because of respiratory muscle weakness and lower lung compliance, chest radiographs in normal older adults without COPD commonly show **increased lucency and diaphragmatic flattening**.
+- **6-minute walk test (6MWT) and aging chest radiograph:** Use a measured straight corridor (comfortable shoes; walk—not run—as far as possible in 6 minutes while continuously monitoring heart rate and SpO₂, plus end-test SpO₂, dyspnea, fatigue, and distance) to evaluate treatment response and exertional oxygen needs. Because of respiratory muscle weakness and lower chest wall compliance (Ham's prints lung compliance), chest radiographs in normal older adults without COPD commonly show **increased lucency and diaphragmatic flattening**.
 
 <figure><img src="hams8e_ch55_figure-55-3_4d0bd3a7.webp" alt="Figure 55.3"><figcaption>Pulmonary function test interpretation algorithm using lower limits of normal (LLN; each decision box tests whether the index exceeds LLN) and hemoglobin-adjusted DLCO (Ham's 8e, Fig. 55.3, p. 603)</figcaption></figure>
 
@@ -384,7 +384,7 @@ Other scarring lung diseases that get worse despite treatment **get nintedanib t
 | --- | --- | --- | --- | --- |
 | **Short-acting β-adrenergic agonist (SABA)** | Rescue medication. Now: in asthma not alone, but together with an ICS; preferred is ICS/formoterol as the reliever, by GINA<span class="study-source-link"> (Harrison 22e, pp. 2224, 2226)</span> | Bronchodilator; effect may be reduced in older adults | Tachycardia, hypokalemia | Albuterol |
 | **Inhaled corticosteroid (ICS)** | Maintenance / controller cornerstone | Reduces hospitalizations and mortality; may not be effective in neutrophilic-driven asthma | Candidiasis, hoarseness; osteoporosis and cataracts after many years of use | Beclometasone, budesonide, ciclesonide, fluticasone, mometasone, triamcinolone |
-| **Long-acting β-adrenergic agonist (LABA)** | Long-acting bronchodilator; should not be used alone without ICS | — | Tachycardia, muscle tremors; usually well tolerated | Formoterol, olodaterol |
+| **Long-acting β-adrenergic agonist (LABA)** | Long-acting bronchodilator; should not be used alone without ICS in asthma | — | Tachycardia, muscle tremors; usually well tolerated | Formoterol, olodaterol |
 | **Long-acting muscarinic antagonist (LAMA)** | Add-on therapy to ICS/LABA | Effective bronchodilator useful in asthma–COPD overlap syndrome | Well tolerated in older adults | Tiotropium |
 | **Leukotriene receptor antagonist (LRA)** | Controller medication; not as effective as ICS | Improves symptoms, though less than in younger patients | Well tolerated, but linked to suicidal thoughts<span class="study-source-link"> (Harrison 22e, p. 2225)</span> | Montelukast |
 | **Anti-IgE** | Atopic asthma unresponsive to ICS/LABA and/or LAMA | Reduces exacerbations and ED visits; may be effective at advanced age | Adrenal insufficiency, increased risk of parasitic infections | Omalizumab |

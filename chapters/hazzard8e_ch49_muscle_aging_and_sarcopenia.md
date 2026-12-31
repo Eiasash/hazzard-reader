@@ -57,7 +57,7 @@ The basic functional unit of skeletal muscles is the motor unit. Each motor unit
 
 fibers (slow-twitch) are well adapted to perform aerobic exercise and are highly resistant to fatigue, having high oxidative capacity and a low capacity to generate adenosine triphosphate (ATP). Type IIx fibers (fast-twitch) contract several times faster but fatigue rapidly, adapted to brief, intense contractions (as in weight lifting) and have a high ATP-generating capacity and low glycolytic capacity. Type IIa fibers (also fast-twitch) are also fast but are fatigue-resistant (Table 49-1). Muscle myofibrils are made of two main contractile proteins actin and myosin, with a double helix structure, regulated by troponin and tropomyosin.
 
-> *[sic — Type IIx fibers are fast and fatigable, with high glycolytic capacity and relatively low oxidative capacity. Table 49-1 on this page describes their energy supply as anaerobic and prints "Slow" [sic] for their fatigue resistance.]* [Human muscle metabolic and fiber-type study, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4967754/).
+> *[sic — Type IIx fibers are fast and fatigable, with high glycolytic capacity and relatively low oxidative capacity. Table 49-1 on this page describes their energy supply as anaerobic and prints "Slow" for their fatigue resistance.]* [Human muscle metabolic and fiber-type study, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4967754/).
 
 The nervous system regulates recruitment of motor units to carry out movements by generating action potentials in the motor cortex of the brain, that propagate down to the neuromuscular junction, triggering contraction of muscle fibers in a highly energy dependent process. The motor cortex is regulated by many other brain regions.
 

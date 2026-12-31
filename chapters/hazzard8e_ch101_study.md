@@ -43,7 +43,7 @@ Send a blood count, liver and kidney tests, RF, anti-cyclic citrullinated peptid
 
 | Test | What it tells you |
 |---|---|
-| **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Tuberculosis and hepatitis give low titers, not high ones.<br>Low titers are common in healthy older people, and become more common after 60 (up to 15% in Harrison, 30% by age 90 in Hazzard). |
+| **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Tuberculosis and hepatitis give low titers, not high ones, except hepatitis C with cryoglobulinemia.<br>Low titers are common in healthy older people, and become more common after 60 (up to 15% in Harrison, 30% by age 90 in Hazzard). |
 | **Anti-CCP** | It is as sensitive but **more specific** (88% to 96%), and stable with normal aging.<br>It also marks erosive disease and may precede clinical onset by years. |
 | **ESR** | It rises with age, above all in women, so it does not prove active joint disease. |
 
@@ -67,7 +67,7 @@ Erosions only in the first and second metacarpophalangeal joints (MCP) point els
 
 Entry requires **at least 1 joint** with definite clinical synovitis. No other disease, such as lupus, psoriasis or crystals, may explain it better. Bony finger nodes are not synovitis.
 
-Small joints are the wrists, the metacarpophalangeal joints (MCP), the proximal interphalangeal joints (PIP), the thumb's interphalangeal joint and the toe bases (MTP).
+Small joints are the wrists, the metacarpophalangeal joints (MCP), the proximal interphalangeal joints (PIP), the thumb's interphalangeal joint and the second to fifth toe bases (MTP). The big toe base, the thumb base and the DIP joints never count.
 
 **The points for rheumatoid arthritis**
 
@@ -295,7 +295,7 @@ In late-onset lupus 28% have Raynaud phenomenon and 24% glomerulonephritis. The 
 
 **A positive ANA.** Up to one-third of older adults have a low titer. Alone it proves nothing; do not repeat it. With pleuritis and low platelets, send **anti-double-stranded DNA** next: highly specific, and found more often than anti-Smith.
 
-The classification criteria need an ANA of at least 1:80 and **10 points** (only the highest item per domain). They were not tested in late-onset lupus.
+The classification criteria need an ANA of at least 1:80 and **10 points** (only the highest item per domain), with at least one clinical item, not only blood tests. They were not tested in late-onset lupus.
 
 An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the most: with a positive ANA it is enough alone.
 
@@ -306,7 +306,7 @@ An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the m
 | **Fever** | Above 38.3 °C |
 | **Blood** | Hemolytic anemia, leukopenia or thrombocytopenia |
 | **Brain** | Seizures or psychosis |
-| **Skin, mouth** | Acute, subacute or discoid lupus. Ulcers in the mouth or nose, often painless. |
+| **Skin, mouth** | Acute, subacute or discoid lupus. Ulcers in the mouth, often painless; the book adds the nose, which gives no points. |
 | **Pleura, pericardium** | Effusion, or acute pericarditis |
 | **Joints** | 2 or more swollen joints, or 2 or more tender ones with at least 30 minutes of morning stiffness<span class="study-source-link"> (EULAR/ACR, 2019)</span>. The book: arthritis of small joints without erosions |
 | **Kidney** | Proteinuria above 0.5 g/day, or lupus nephritis on biopsy |
@@ -438,7 +438,7 @@ Older age, vasculitis of the fingers and a **normal creatine kinase** are possib
 
 ### Joint disease from cancer drugs
 
-**Immune checkpoint inhibitors** can cause **new** arthritis, polymyalgia, myositis, lupus or Sjögren syndrome, and may worsen an old disease. Give a steroid first, with the oncologist. If it fails: hydroxychloroquine, methotrexate, anti-TNF or anti-IL-6 drugs.
+**Immune checkpoint inhibitors** can cause **new** arthritis, polymyalgia, myositis, lupus or Sjögren syndrome, and may worsen an old disease. Give a steroid first, with the oncologist. If it fails in arthritis: hydroxychloroquine, methotrexate, anti-TNF or anti-IL-6 drugs. **In myositis** look at once for myocarditis and myasthenia.
 
 Aromatase inhibitors cause joint pain in up to half of women. Chemotherapy without adequate prophylaxis can bring on gout.
 
@@ -453,7 +453,7 @@ Taxanes can cause muscle and joint pain and a rash like cutaneous lupus. Bleomyc
 - Table 101-2 lists 'often negative rheumatoid factor' for late-onset rheumatoid arthritis, contradicting the accompanying text stating newer studies did not confirm lower seropositivity (p. 1610).
 - Table 101-4 misspells certolizumab pegol as 'Certolizuman pegol', lists tocilizumab's target as 'IL-6' instead of the IL-6 receptor, and leaves tocilizumab's adverse-effects cell blank [<a href="?chapter=101#p1615">p. 1615</a>].
 - Text misspells hydroxychloroquine as 'hydroxylchloroquine' on p. 1614 and 'hydroxycholoroquine' on p. 1619 (p. 1619).
-- Text mislabels natalizumab as chimeric rather than humanized, misprints hepatitis C virus as 'HVC', and misspells baricitinib as 'baracitinib' [<a href="?chapter=101#p1615">p. 1615</a>].
+- Text mislabels natalizumab as chimeric rather than humanized, misprints hepatitis C virus as 'HVC' [<a href="?chapter=101#p1617">p. 1617</a>], and misspells baricitinib as 'baracitinib' [<a href="?chapter=101#p1615">p. 1615</a>].
 - Text misreports crude hospitalized-infection rates per 100 person-years (12.8, 20.0, 32.0, and 46.8) as percentage risk increases of 13%, 20%, 32%, and 47% (p. 1618).
 - Text uses the older name Pneumocystis carinii instead of Pneumocystis jirovecii (p. 1619).
 - Figure 101-4's caption misprints the 2007 United Kingdom General Practice Research Database source citation (p. 1620).
@@ -544,7 +544,7 @@ Taxanes can cause muscle and joint pain and a rash like cutaneous lupus. Bleomyc
 | **Steroid osteoporosis prophylaxis** | Advises assessment and prophylaxis with no dose threshold. ACR guideline assesses fracture risk at **≥2.5 mg daily** for **>3 months**. | Consider osteoporosis prophylaxis at prednisone **≥7.5 mg daily** for **≥3 months** |
 | **Oral triple therapy** | Methotrexate + hydroxychloroquine + sulfasalazine | Methotrexate **(or leflunomide)** + hydroxychloroquine + sulfasalazine |
 
-- **Titration, escalation, and toxicity labs:** Start methotrexate low and increase by **5 mg every 1–2 months** (up to 7.5–25 mg once weekly) with daily folic acid; escalate or add agents if adequate response is not achieved within **3 months**. Check toxicity labs every **8–12 weeks** for methotrexate, sulfasalazine, and leflunomide, and check **TPMT** before starting azathioprine.
+- **Titration, escalation, and toxicity labs:** Start methotrexate low and increase by **5 mg every 1–2 months** (up to 7.5–25 mg once weekly) with daily folic acid; escalate or add agents if adequate response is not achieved within **3 months**.<br><br>Check toxicity labs every **8–12 weeks** for methotrexate, sulfasalazine, and leflunomide (sulfasalazine: a blood count every 2–4 weeks in the first 3 months), and check **TPMT** before starting azathioprine.
 - **JAK inhibitor cardiovascular risk:** Because JAK inhibitors raise major adverse cardiovascular events (MACE), venous thromboembolism (VTE), infections, and overall mortality, use shared decision-making in patients with CVD risk factors—specifically **age >65 years**, **smokers**, or those with a **family history of CVD**.
 - **Disease control and cardiovascular benefit:** Beyond treating traditional cardiovascular risk factors, achieving **lower RA disease activity** is itself associated with fewer cardiovascular events.
 
@@ -557,13 +557,13 @@ Taxanes can cause muscle and joint pain and a rash like cutaneous lupus. Bleomyc
 | **Hydroxychloroquine sulfate** | csDMARD | 200–400 mg/day PO in 2 divided doses (max **5 mg/kg** actual body weight; Ham's still says 6.5)<span class="study-source-link"> (Hazzard; Harrison 22e; AAO, 2025)</span> | Retinal toxicity, rash |
 | **Leflunomide** | csDMARD | 10–20 mg/day PO as a single dose | Myelosuppression, hepatotoxicity, cirrhosis, diarrhea, hair loss |
 | **Azathioprine** | csDMARD | 50–150 mg/day PO in 1–3 divided doses | Myelosuppression, hepatotoxicity, lymphoproliferative disorders, nausea, hair loss; check TPMT before initiation |
-| **Adalimumab** | TNF blocker | 40 mg SC once weekly or every 2 weeks | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Adalimumab** | TNF blocker | 40 mg SC once weekly or every 2 weeks (start with every 2 weeks) | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
 | **Etanercept** | TNF blocker | 25 mg SC twice weekly or 50 mg SC once weekly | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
-| **Infliximab** | TNF blocker | 3–10 mg/kg IV at weeks 0, 2, 6, then every 8 weeks (usually with methotrexate) | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
+| **Infliximab** | TNF blocker | 3–10 mg/kg IV at weeks 0, 2, 6, then every 8 weeks (start with 3 mg/kg; usually with methotrexate) | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
 | **Golimumab** | TNF blocker | 50 mg SC once monthly | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
 | **Certolizumab** | TNF blocker | 400 mg SC loading at weeks 0, 2, 4, then 200 mg every 2 weeks or 400 mg every 4 weeks | Infections (TB, histoplasmosis, others), injection-site or infusion reaction, congestive heart failure |
-| **Abatacept** | T-cell costimulation blocker | 500–1,000 mg IV at weeks 0, 2, 4, then every 4 weeks; or single IV load then 125 mg SC weekly | Increased infection risk, injection-site or infusion reaction, COPD exacerbation |
-| **Tocilizumab** | IL-6 blocker | 4–8 mg/kg IV every 4 weeks; or 162 mg SC every other week or weekly | Increased infection risk, myelosuppression, hepatotoxicity, hyperlipidemia |
+| **Abatacept** | T-cell costimulation blocker | 500–1,000 mg IV at weeks 0, 2, 4, then every 4 weeks (below 60 kg 500 mg, up to 100 kg 750 mg, above it 1,000 mg); or single IV load then 125 mg SC weekly | Increased infection risk, injection-site or infusion reaction, COPD exacerbation |
+| **Tocilizumab** | IL-6 blocker | 4–8 mg/kg IV every 4 weeks, at most 800 mg; or 162 mg SC every other week or weekly (weekly from 100 kg) | Increased infection risk, myelosuppression, hepatotoxicity, hyperlipidemia |
 | **Rituximab** | B-cell depletion | 1,000 mg IV at weeks 0 and 2, repeated when arthritis becomes active (average every 6 months) | Increased infection risk, progressive multifocal leukoencephalopathy (PML), tumor lysis syndrome |
 | **Tofacitinib** | JAK inhibitor | 5 mg PO twice daily, or 11 mg extended-release PO once daily. With a creatinine clearance of 50 mL/min or less: only 5 mg once daily<span class="study-source-link"> (US label)</span>. | Increased risk of MACE, VTE, infections, and overall mortality |
 | **Baricitinib** | JAK inhibitor | 2 mg PO daily | Increased risk of MACE, VTE, infections, and overall mortality |

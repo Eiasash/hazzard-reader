@@ -89,7 +89,7 @@ The **rhythm recorded during syncope** is the gold standard for cardiac syncope.
 | The patient has | Test | What to know |
 | --- | --- | --- |
 | Known heart disease or a suspicious murmur | **Echocardiography** | It helps most in aortic stenosis and mitral regurgitation. |
-| Syncope during or just after exertion | **Exercise stress test** | If he cannot exercise, a pharmacologic stress test or angiography may be needed. |
+| Syncope during or just after exertion | **Exercise stress test** | First an echocardiogram: no stress test in severe aortic stenosis.<br>If he cannot exercise, a pharmacologic stress test or angiography may be needed. |
 | Syncope almost every day | **Holter** | In unselected patients 24 hours yield only 1% to 2%. |
 | Unexplained syncope that comes less often | **Loop recorder** | External if it comes more than once a month, implanted if less.<br>Hazzard advises implanting early. The ESC does so in recurrent syncope likely to return, without high-risk features. With high-risk features it implants one when a full workup found no cause and he needs no ICD or pacemaker. |
 | Suspected arrhythmia that prolonged monitoring missed | **Electrophysiologic study** | It helps most with sinus bradycardia of 50 or less, bifascicular block, a previous infarction, or palpitations. |
@@ -393,7 +393,7 @@ Check orthostatic vitals, near and distant vision, otoscopy, whisper or audiosco
 
 ### The Dix-Hallpike test
 
-For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge and neck extended about 20 degrees<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
+For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge and neck extended about 20 degrees<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>. If it is negative, test the other ear. Never do it with an unstable neck.
 
 ![Figure 45-1: The Dix-Hallpike maneuver for posterior-canal BPPV (p. 674)](hazzard8e_ch45_figure45-1.webp)
 
@@ -407,7 +407,7 @@ Non-suppressible vertical nystagmus points to central lesions. Order an **MRI** 
 
 In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>.
 
-- **Head impulse:** he looks at a target while you turn his head quickly by about 20 degrees. If the eyes slip and jump back to the target, there is a peripheral vestibular lesion on the side of the turn. A normal test in continuous vertigo speaks for a central cause.
+- **Head impulse:** he looks at a target while you turn his head quickly by about 20 degrees. If the eyes slip and jump back to the target, this speaks for a peripheral vestibular lesion on the side of the turn, but it does not exclude a stroke. A normal test in continuous vertigo speaks for a central cause.
 - **Nystagmus:** unidirectional horizontal nystagmus speaks for a peripheral lesion. Pure vertical, pure rotatory (torsional) or direction-changing nystagmus speaks for a central lesion.
 - **Test of skew:** cover one eye and then the other. An eye that jumps up or down shows that the two are not aligned (skew deviation). Vertical skew deviation speaks for a central lesion.
 - **Finger-rub hearing test:** it further helps to exclude a stroke. Acute hearing loss with vertigo can come from a labyrinthine infarction of the posterior circulation, and can herald a basilar artery infarction<span class="study-source-link"> (GRACE-3, 2023; Harrison 22e, p. 247)</span>.
@@ -544,7 +544,7 @@ Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids,
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Pressure around a meal or drug, and what to ask | Ask about the 1 to 2 hours before the event.<br>Measure before the meal or drug, and 30 and 60 minutes after it. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
-| Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole over 3 seconds while awake is diagnostic, with a possible exception in rate-controlled atrial fibrillation<span class="study-source-link"> (ESC, 2018)</span>.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |
+| Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole over 3 seconds while awake is the likely cause, proven only when he faints with it, with a possible exception in rate-controlled atrial fibrillation<span class="study-source-link"> (ESC, 2018)</span>.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |
 | When to admit after syncope | Syncope during exertion, while supine or sitting without a reflex trigger, or with palpitations.<br>Long QT, Brugada pattern, ventricular arrhythmia or a lasting rate below 40 a minute.<br>An acute hematocrit fall to below 30%. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
 | Syncope: whom to observe in the hospital | At least 24 hours if it recurs, nobody can watch the patient, or the patient cannot call for help. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
 

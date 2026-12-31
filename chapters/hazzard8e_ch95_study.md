@@ -143,7 +143,7 @@ Alemtuzumab, an anti-CD52 antibody, works mainly under age 60 with a favorable s
 
 In a hospitalized, hemodynamically stable patient with a blood disease, consider red cell transfusion below **7 g/dL**, or below **8 g/dL** with known heart or vessel disease. A patient with MDS who lives on transfusions may need a higher limit for his symptoms<span class="study-source-link"> (AABB, 2023)</span>.
 
-On chemotherapy without bleeding, give platelets below **10,000/µL**<span class="study-source-link"> (AABB, in a 2026 review)</span>.
+On chemotherapy without bleeding, give platelets below **10,000/µL**<span class="study-source-link"> (AABB, in a 2026 review)</span>. With fever or DIC, as in promyelocytic leukemia, keep them higher<span class="study-source-link"> (Harrison 22e, p. 832)</span>.
 
 On lenalidomide 10 mg, with at least 100,000 platelets/µL at the start, stop it if they fall below **50,000/µL** in the first 4 weeks. Restart at 5 mg once they are back at 50,000/µL<span class="study-source-link"> (lenalidomide label)</span>.
 
@@ -208,7 +208,7 @@ Give ATRA (tretinoin) with arsenic trioxide when the white cell count is 10,000/
 
 After induction and consolidation about 90% are in remission and stay free of the disease.
 
-In the first 3 weeks watch for **APL differentiation syndrome**: fever, fluid retention, dyspnea, lung infiltrates, pleural or pericardial effusions and low oxygen. Glucocorticoids, cytoreductive chemotherapy or supportive care can control it. In severe cases stop ATRA for a time.
+In the first 3 weeks watch for **APL differentiation syndrome**: fever, fluid retention, dyspnea, lung infiltrates, pleural or pericardial effusions and low oxygen. Give a glucocorticoid (dexamethasone) as soon as you suspect it, and add cytoreductive chemotherapy or supportive care. In severe cases stop ATRA for a time.
 
 Treat APL aggressively in older adults too, because a response is likely. Regimens without chemotherapy are possible even in the very old and frail.
 
@@ -513,7 +513,7 @@ Selected fit adults, generally under age 75, may have an autologous stem cell tr
 
 | Drug | Use and kidneys | Harm and prevention |
 |---|---|---|
-| Lenalidomide | Given continuously with dexamethasone, a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | Venous thromboembolism, VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
+| Lenalidomide | Given continuously with dexamethasone, 21 days of every 28: a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | Venous thromboembolism, VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
 | Bortezomib | Once-weekly subcutaneous better tolerated than twice-weekly intravenous; **no renal adjustment** | Peripheral neuropathy, cytopenias, and herpes zoster (give acyclovir/valacyclovir) |
 | Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis: acyclovir/valacyclovir) |
 | Dexamethasone | Low dose: 40 mg once a week, **20 mg above age 75**<span class="study-source-link"> (EMA, 2026)</span> | High doses shortened life, by more clots and infections. |
