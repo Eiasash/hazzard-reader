@@ -132,6 +132,8 @@ Wait about 2 years between two scans. A change below 3% to 6% at the hip or 2% t
 
 **In Israel:** what the health basket pays, and from what age: see [the scan in Israel](#dxa-in-israel).
 
+**In Britain** the scan comes first after a hip or vertebral fracture, after another major fracture in the last 2 years, or after two fragility fractures. In the others FRAX or QFracture comes first, and a scan is considered from a 10-year risk of 10%. **A frail old patient may be treated without a scan**<span class="study-source-link"> (NICE, 2026)</span>.
+
 **Turnover markers in the blood** do not find osteoporosis. They tell you from 6 weeks on whether she takes her drug. With an antiresorptive (a bisphosphonate or denosumab) they fall, the resorption markers first and the formation markers months later. With teriparatide they rise.
 
 ## Diseases and drugs that cause osteoporosis
