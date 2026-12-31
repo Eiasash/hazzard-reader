@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1135",
+      "date": "2026-12-31",
+      "changes": [
+        "The reading pages have the look you chose: the chapter's name, the grey bands and the section titles in a book font, with numbered sections.",
+        "Book tables stand whole, with their notes and source in the same frame. Several facts in one cell are points.",
+        "What the exam wants and what is done now stand together in one yellow box. Israeli context has its own band and its own place in Sections.",
+        "The blue dots are gone: where a note teaches something, the small word \"note\" stands after the sentence. No word of a page was changed or removed."
+      ]
+    },
+    {
       "version": "v1134",
       "date": "2026-12-31",
       "changes": [
