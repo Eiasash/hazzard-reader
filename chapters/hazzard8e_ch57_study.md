@@ -50,7 +50,7 @@ First ask him, and someone who sees him regularly, whether he still **manages al
 | **Normal aging** | He is slower but independent, and tests fit his age and education. | Explain and reassure him<span class="study-source-link"> (Ham's 8e, p. 164)</span>.<br>If suspicion remains, consider retesting in 6 to 12 months. |
 | **Subjective cognitive decline** | He feels a decline, but tests are normal. | Retest yearly. |
 | **Mild cognitive impairment (MCI)** | He, a relative or doctor noticed a change.<br>Tests are low for his age and education in **one or more** domains. Low typically means 1 to 1.5 SD below the norm, without a formal cutoff. Memory may be spared.<br>He is independent, but may need some help with complex tasks (finances, unfamiliar places). | Rule out head injury, cerebrovascular disease, and medical or metabolic illness as the **main** cause. They may still play a smaller part. |
-| **Dementia** | **At least two** domains declined, not better explained by delirium or psychiatric illness.<br>He cannot manage medicines, money, driving or cooking alone.<br>Early Alzheimer disease spares washing and feeding.<br>Alzheimer dementia also starts slowly and worsens. "Probable" excludes other causes, "possible" allows an atypical or unclear history or mixed picture. | Ask which dementia. |
+| **Dementia** | **At least two** domains declined (in vascular dementia one is enough), not better explained by delirium or psychiatric illness.<br>He cannot manage medicines, money, driving or cooking alone.<br>Early Alzheimer disease spares washing and feeding.<br>Alzheimer dementia also starts slowly and worsens. "Probable" excludes other causes, "possible" allows an atypical or unclear history or mixed picture. | Ask which dementia. |
 
 **Exam:** he is independent but slower to find words, learn and react, and no test result is given. **Normal aging** and **MCI** were both accepted, not dementia or primary progressive aphasia.
 
@@ -147,7 +147,7 @@ In the behavioral variant the MMSE and even detailed tests can be normal early, 
 - Craving sweets or putting things in the mouth
 - Executive loss with memory and visuospatial function spared
 
-Functional decline with frontal or temporal atrophy makes it **probable**.
+Functional decline with frontal or anterior temporal atrophy makes it **probable**.
 
 **Speech or movement first**
 
@@ -245,7 +245,7 @@ There is little evidence that vitamin E protects memory or other thinking. In a 
 
 ## Vascular or mixed dementia
 
-**Vascular cognitive impairment** means that the scan shows vascular disease and thinking fails in **at least one domain**. In mild impairment he is independent and typically scores 1 to 2 SD below the norm. In dementia he typically scores at least 2 SD below<span class="study-source-link"> (VasCog-2-WSO, 2025)</span>, and his **thinking**, not weakness or sensory loss from the stroke, takes his independence (<a href="?chapter=62s&amp;focus=full">criteria</a>).
+**Vascular cognitive impairment** means that vascular disease, shown on the scan, explains why thinking fails in **at least one domain**. In mild impairment he is independent and typically scores 1 to 2 SD below the norm. In dementia he typically scores at least 2 SD below<span class="study-source-link"> (VasCog-2-WSO, 2025)</span>, and his **thinking**, not weakness or sensory loss from the stroke, takes his independence (<a href="?chapter=62s&amp;focus=full">criteria</a>).
 
 Vascular dementia may worsen in steps or, from small-vessel damage, slowly like AD. Only poststroke dementia needs a clear link in **time** to the stroke. Memory may fail late, so the diagnosis may come late.
 
@@ -266,9 +266,9 @@ Dementia before the motor signs or within 1 year of them is **dementia with Lewy
 **Probable** dementia with Lewy bodies is dementia plus at least two of these:
 
 - Fluctuation
-- Well-formed visual hallucinations
+- Recurrent, well-formed visual hallucinations
 - Acting out dreams (REM sleep behavior disorder)
-- Parkinsonism
+- Parkinsonism not caused by a drug or a stroke
 
 One is enough with an indicative biomarker (for example reduced dopamine uptake on SPECT or PET scan, or REM sleep disorder diagnosed by polysomnography). Biomarkers alone are not enough. A normal dopamine transporter scan does not exclude it<span class="study-source-link"> (NICE NG97)</span>.
 
@@ -278,7 +278,7 @@ Start palliative care early: nonmotor symptoms, adjusting to changes in thinking
 
 At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairment. Mild cognitive impairment affects about 30% to 40%. Of those who live with Parkinson disease for 20 years or more, over 80% are expected to get dementia.
 
-Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. Now: not in mild cognitive impairment (Parkinson guideline, 2024). The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
+Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. Now: not in mild cognitive impairment (Parkinson guideline, 2024). The rivastigmine patch is FDA-approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
 
 Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations.
 
@@ -317,7 +317,7 @@ Consider HIV and neurosyphilis testing when dementia is of unclear etiology or a
 |---|---|---|
 | **Syphilitic dementia** | He may have hallucinations, delusions, personality or mood change, ataxia or strokes.<br>Neurosyphilis can occur at any time, but the **dementia comes late**, generally 5 to 25 years after infection. | Penicillin G IV, 18 to 24 million units daily for 10 to 14 days.<br>Evidence that thinking improves is limited. Afterwards consider occupational therapy or cognitive rehabilitation. |
 | **HIV** | Slowing, inattention, poor planning and learning, hard to tell from early Alzheimer disease. | On antiretroviral therapy, 2% to 3% get dementia, 50% to 60% milder deficits. |
-| **Wernicke encephalopathy** | Acute confusion, nystagmus, ataxia. Only one in three has all three. | **Thiamine at once**, it is an emergency: 500 mg IV three times a day for 2 to 3 days, begun before any IV glucose, which can worsen it rapidly. Then 250 mg a day IV or IM for 5 days, then 100 mg a day by mouth<span class="study-source-link"> (Harrison 22e, p. 2349)</span>. |
+| **Wernicke encephalopathy** | Acute confusion, nystagmus, ataxia. Only one in three has all three. | **Thiamine at once**, it is an emergency: 500 mg IV three times a day for 2 to 3 days, begun before any IV glucose, which can worsen it rapidly (in hypoglycemia give both at once). Then 250 mg a day IV or IM for 5 days, then 100 mg a day by mouth<span class="study-source-link"> (Harrison 22e, p. 2349)</span>. |
 | **Korsakoff syndrome** | Afterwards (after Wernicke encephalopathy), old and new memories are lost far beyond other abilities, often with confabulation.<br>Word meaning is kept, recognition fails.<br>Older events are recalled best. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
 | **Persistent alcohol dementia** | Poor planning, visuospatial skills and attention, even when abstinent.<br>Memory is no worse than the rest, language is kept. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
 
@@ -343,7 +343,7 @@ Autoimmune encephalitis, also over weeks and often with seizures, is **treatable
 
 > Current practice (not the book): Exam: diagnose with EEG, MRI hyperintensities, and CSF 14-3-3 protein. Now: with CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI; 14-3-3 is less accurate. <span class="study-source-link">— Harrison 22e, pp. 3530–3531, 2025</span>
 
-Diffusion MRI shows a **bright cortex and striatum**, the EEG periodic sharp wave complexes in about 60%. A negative RT-QuIC does not exclude CJD (sensitivity 90% to 95%, specificity 98% to 99%).
+Diffusion MRI shows a **bright cortex, striatum or both**, the EEG periodic sharp wave complexes in about 60%. A negative RT-QuIC does not exclude CJD (sensitivity 90% to 95%, specificity 98% to 99%).
 
 No treatment changes the course, so care centers on **hospice**, relief of symptoms, help with disability, end-of-life decisions and bereavement. **Exam:** a man of 67, within months hyperreflexia, abnormal eye movements, incontinence and MRI hyperintensities. **Supportive palliative care** was credited. Donanemab, antipsychotics and electroconvulsive therapy were wrong.
 
@@ -405,8 +405,8 @@ No treatment changes the course, so care centers on **hospice**, relief of sympt
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Parkinson or Lewy body dementia | Parkinson disease dementia (PDD): dementia comes over 1 year after the motor signs.<br>Dementia with Lewy bodies (DLB): dementia comes before them, or within 1 year. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a></span> · <span class="exam-chip">2025</span> |
-| Probable dementia with Lewy bodies | Dementia with two or more core features, or one with an indicative biomarker.<br>The core features: fluctuation, well-formed visual hallucinations, acting out dreams (REM sleep behavior disorder), parkinsonism.<br>Visual hallucinations with an MMSE above 20 favor it over Alzheimer disease. | <span class="study-source-link"><a href="?chapter=57#p871">p. 871</a></span> |
-| Drug for Parkinson disease dementia | A cholinesterase inhibitor. The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease.<br>Dopaminergic and anticholinergic drugs may provoke hallucinations. | <span class="study-source-link"><a href="?chapter=61#p948">Ch. 61, p. 948</a>, Exelon label, 2024</span> · <span class="exam-chip">2025</span> |
+| Probable dementia with Lewy bodies | Dementia with two or more core features, or one with an indicative biomarker.<br>The core features: fluctuation, recurrent well-formed visual hallucinations, acting out dreams (REM sleep behavior disorder), parkinsonism not caused by a drug or a stroke.<br>Visual hallucinations with an MMSE above 20 favor it over Alzheimer disease. | <span class="study-source-link"><a href="?chapter=57#p871">p. 871</a></span> |
+| Drug for Parkinson disease dementia | A cholinesterase inhibitor. The rivastigmine patch is FDA-approved for mild to moderate dementia with Parkinson disease.<br>Dopaminergic and anticholinergic drugs may provoke hallucinations. | <span class="study-source-link"><a href="?chapter=61#p948">Ch. 61, p. 948</a>, Exelon label, 2024</span> · <span class="exam-chip">2025</span> |
 
 ### Other dementias
 

@@ -82,8 +82,8 @@ Lost smell, constipation, acting out dreams or depression can come years before 
 
 **Red flags.** Most stand in the table above:
 
-- A wheelchair within 5 years
-- Early trouble with speech or swallowing
+- Regular use of a wheelchair within 5 years
+- Severe trouble with speech or swallowing within 5 years
 - Severe autonomic failure within 5 years
 - More than one fall a year within 3 years
 - Both sides alike
@@ -168,9 +168,9 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 **After age 70, or with cognitive impairment, start with levodopa**, given with carbidopa or benserazide. It is the strongest drug. At this age an agonist more often causes hallucinations and confusion.
 
-**How to start:** gradually (½ tablet once or twice daily), and raise in ½-tablet increments to at least 1 tablet three times a day (Ham's). The tablet the Sinemet label starts with holds 25 mg carbidopa and 100 mg levodopa.
+**How to start:** gradually (½ tablet of 25/100 mg once or twice daily), and raise in ½-tablet increments to at least 1 tablet three times a day (Ham's). The tablet the Sinemet label starts with holds 25 mg carbidopa and 100 mg levodopa.
 
-**Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone for a short time. Domperidone can prolong the QT interval.
+**Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone for a short time. Domperidone can prolong the QT interval: not in heart failure or beside another drug that does so.
 
 **Meals:** protein competes with levodopa for absorption, so he takes it before a meal rich in protein, not with it. Calcium and iron tablets hinder it too: give them at another time (Ham's).
 
@@ -190,7 +190,7 @@ Levodopa and an agonist can both lower the blood pressure on standing.
 **After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal.
 
 - If the agonist was only left out, give it back; after a longer gap build the dose up again<span class="study-source-link"> (pramipexole label, 2026)</span>.
-- If it was stopped for gambling, shopping or another harm, give the lowest dose that helps: these can return even at a low dose, so watch him closely.
+- If it was stopped for gambling, shopping or another harm, give it back only if the withdrawal is severe and lasting, in the lowest dose that helps. These harms can return even at a low dose, so watch him closely.
 
 The rotigotine **patch** suits a patient who cannot swallow well or is stiff at night.
 
@@ -201,7 +201,7 @@ Ergot agonists such as cabergoline and bromocriptine are not recommended, becaus
 | The drug | When | Watch for |
 |---|---|---|
 | **COMT inhibitor** | For wearing-off, only with levodopa: entacapone 200 mg with each dose, or only with the dose before a fixed off time. Opicapone once a day. | More dyskinesia. Diarrhea, and orange urine that does no harm. Tolcapone can damage the liver, so check the liver tests. |
-| **MAO-B inhibitor** | A mild effect. Rasagiline or selegiline can be the first drug. Beside levodopa all of them, also safinamide, ease wearing-off. | More dyskinesia beside levodopa. With an SSRI or SNRI there is a theoretical, rarely seen risk of serotonin syndrome. No dextromethorphan with rasagiline (Ham's). Selegiline is broken down to amphetamines. |
+| **MAO-B inhibitor** | A mild effect. Rasagiline or selegiline can be the first drug. Beside levodopa all of them, also safinamide, ease wearing-off. | More dyskinesia beside levodopa. With an SSRI or SNRI there is a rarely seen risk of serotonin syndrome: do not combine selegiline with them. No dextromethorphan with rasagiline (Ham's). Selegiline is broken down to amphetamines. |
 | **Amantadine** | For dyskinesia: it blocks glutamate (NMDA) receptors | Confusion, hallucinations, ankle edema, livedo reticularis. Lower the dose from age 65 and in poor kidney function, and never stop it at once. |
 | **Anticholinergic** | Trihexyphenidyl or benztropine, for tremor in a younger patient, with limited effect. By the German guideline (2024) only for tremor that nothing else controls. | **Avoid it after 70.** It brings confusion, hallucinations, urinary retention and glaucoma, and is linked to freezing. |
 
@@ -231,7 +231,7 @@ If the morning dose starts too slowly, add immediate-release levodopa: the exten
 
 - At a creatinine clearance of 30 to 50 mL/min it is 200 mg on the first day, then 100 mg a day.
 - At 15 to 29 it is 200 mg on the first day, then 100 mg every other day.
-- Below 15 it is 200 mg every 7 days<span class="study-source-link"> (tablet label)</span>.
+- Below 15 it is 200 mg every 7 days<span class="study-source-link"> (FDA label, hydrochloride tablets)</span>.
 
 **If he is still slow on six or more doses a day**, his stomach may be emptying too slowly. A pump that gives levodopa into the intestine or subcutaneously keeps the level steady, so he has less "off" time without more dyskinesia. The other way is deep brain stimulation.
 
@@ -453,7 +453,7 @@ Levodopa | 2%
 MAO-B inhibitor | 23%
 Dopamine agonist | 28%</code></pre>
 
-- **Starting and titrating levodopa:** In a large pragmatic comparative trial, a levodopa-first strategy gave small, sustained mobility gains with far lower discontinuation (**2%**) than MAO-B inhibitors (**23%**) or dopamine agonists (**28%**), and nearly all PD patients require levodopa **within 2 years** of diagnosis regardless of initial drug. <br><br>Provide at least **25 mg carbidopa per 100 mg levodopa** (lower ratios trigger nausea), start gradually (**½ tablet once or twice daily**), and titrate in ½-tablet increments to at least **1 tablet TID**; early doses last **6–8 hours**.
+- **Starting and titrating levodopa:** In a large pragmatic comparative trial, a levodopa-first strategy gave small, sustained mobility gains with far lower discontinuation (**2%**) than MAO-B inhibitors (**23%**) or dopamine agonists (**28%**), and nearly all PD patients require levodopa **within 2 years** of diagnosis regardless of initial drug. <br><br>Provide at least **25 mg carbidopa per 100 mg levodopa** (lower ratios trigger nausea), start gradually (**½ tablet of 25/100 mg once or twice daily**, not of 25/250 mg and not extended-release), and titrate in ½-tablet increments to at least **1 tablet TID**; early doses last **6–8 hours**.
 - Taking levodopa with a non-protein meal eases nausea, but avoid **protein, calcium, and iron** around doses because all three impair absorption.
 - Motor brittleness depends on **disease duration and body weight**, not duration of levodopa therapy—do not delay levodopa out of fear of fluctuations. Here Ham's differs from the part above, where an agonist can come first in a younger patient (Hazzard; German Society of Neurology, 2024).
 - **Adjuncts and on-demand rescue:** **Rasagiline** cannot be combined with **dextromethorphan** (in addition to theoretical SSRI/SNRI serotonin-syndrome caution with MAO-B inhibitors).
@@ -461,7 +461,7 @@ Dopamine agonist | 28%</code></pre>
 - **On-demand rescue** options for off periods include subcutaneous or sublingual apomorphine (injection-site reactions) and **inhaled levodopa** (respiratory side effects; self-administration can be difficult). The inhaled form holds no carbidopa, so he stays on his levodopa tablets<span class="study-source-link"> (German Society of Neurology, 2024)</span>.
 - **Withdrawal emergencies (PHS and DAWS):** Abruptly stopping or altering levodopa, dopamine agonists, or amantadine can precipitate **parkinsonism-hyperpyrexia syndrome (PHS)**—severe rigidity, hyperthermia, delirium, and dysautonomia requiring urgent (often ICU) care, with coma and death reported.
 - Stopping dopamine agonists specifically risks **Dopamine Agonist Withdrawal Syndrome (DAWS)**, mimicking cocaine withdrawal (anxiety, panic, dysphoria, diaphoresis, drug craving).
-- **Hyperpyrexia syndrome (PHS):** give the earlier Parkinson drugs back at once. **Agonist withdrawal (DAWS):** Ham's gives the earlier dose back too.<br><br>If the agonist was stopped for gambling, shopping or another harm, give only the lowest dose that helps, and watch him closely<span class="study-source-link"> (German Society of Neurology, 2024)</span>. When dysphagia precludes pills, use **orally disintegrating or liquid levodopa** (oral or NG tube), **transdermal rotigotine**, or **subcutaneous apomorphine**.
+- **Hyperpyrexia syndrome (PHS):** give the earlier Parkinson drugs back at once. **Agonist withdrawal (DAWS):** Ham's gives the earlier dose back too.<br><br>If the agonist was stopped for gambling, shopping or another harm, give it back only in severe, lasting withdrawal, in the lowest dose that helps, and watch him closely<span class="study-source-link"> (German Society of Neurology, 2024)</span>. When dysphagia precludes pills, use **orally disintegrating or liquid levodopa** (oral or NG tube), **transdermal rotigotine**, or **subcutaneous apomorphine**.
 - **DBS, HIFU, and infusion therapies:**
   - **Deep brain stimulation (DBS):** Candidate off/on levodopa testing: Ham's calls **>50% improvement on UPDRS-Part III** the gold standard; the German guideline<span class="study-source-link"> (2024)</span> asks for at least **33%**. Awake and asleep surgeries achieve comparable outcomes. Electrodes target STN, GPi, or the **ventral intermediate nucleus (VIM) of the thalamus**, with medication reduction greatest after **STN** stimulation.
   - **High-intensity focused ultrasound (HIFU):** Single-session thalamic thermoablation providing immediate relief for tremor-dominant PD without implanted hardware (unlike DBS, which allows ongoing programming as disease progresses); side effects (gait/limb ataxia, dysarthria, paresthesias) are usually transient.
@@ -496,7 +496,7 @@ Dopamine agonist | 28%</code></pre>
 
 <p><strong>גמלת סיעוד ותנודות מוטוריות:</strong> רעד או ברדיקינזיה אינם מזכים כשלעצמם — נבדקת תלות באדם אחר בפעולות היום־יום (ADL) או צורך בהשגחה צמודה עקב סכנה מיידית. בתנודות מוטוריות (on/off) תעדו שעות ופעולות שבהן נדרשת עזרה וצרפו רשימת תרופות עדכנית; בבדיקה ביתית עם ירידה קוגניטיבית נדרשת נוכחות בן משפחה או אפוטרופוס.</p>
 
-<p><strong>שיקום גריאטרי (חוזר 4/2009):</strong> משווים למצב שלפני האירוע החריף; קופת החולים אחראית לשיקום (בית/מכון/יום/אשפוז). אשפוז שיקומי מיועד כשנדרשת השגחה רפואית־סיעודית ממושכת או כשאין מענה מתאים בקהילה, וההמלצה נרשמת במכתב השחרור.</p>
+<p><strong>שיקום גריאטרי (חוזר 4/2009):</strong> משווים למצב שלפני האירוע החריף; קופת החולים אחראית לשיקום (בית/מכון/יום/אשפוז). אשפוז שיקומי מיועד כשנדרשת השגחה רפואית־סיעודית ממושכת או כשאין מענה מתאים בקהילה, ואחרי אירוע מוחי או בעיה נוירולוגית אחרת גם ב־FIM מתחת ל־75 או בברתל מתחת ל־16. ההמלצה נרשמת במכתב השחרור.</p>
 
 <p class="section-sources">מקורות: <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/zakaut.aspx">הביטוח הלאומי — גמלת סיעוד</a>; <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/adltest.aspx">בדיקת יכולת תפקוד</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf">חוזר מינהל רפואה 4/2009</a>; <a href="?chapter=61#p944">Hazzard עמ׳ 944–945</a>.</p>
 

@@ -194,7 +194,7 @@ A CURB-65 of 2 is not among the reasons for transfer.
 
 In advanced dementia with a limited prognosis, IV antibiotics have no proven clear benefit. For some, it may be right to withhold antibiotics and give palliative care only, without a transfer if the nursing home can give it.
 
-In Israel, when he is dying and can no longer decide, routine antibiotics may be left out only in the final stage (at most 2 weeks to live), if he suffers significantly and did not want his life prolonged (Dying Patient Act, 2005).
+In Israel, when he is dying and can no longer decide, routine antibiotics may be left out only in the final stage (several vital systems have failed, at most 2 weeks to live, even with treatment), if he suffers significantly and did not want his life prolonged (Dying Patient Act, 2005).
 
 In these patients, antibiotics for aspiration pneumonia went with longer life but not with more comfort: see [Palliative Care](?chapter=67s&focus=full).
 
@@ -381,15 +381,15 @@ Is the pneumonia severe, or an unusual organism likely? Is he frail? If neither,
 |---|---|---|
 | Cefepime | 2 g every 8 h | 30–60: 2 g every 12 h<span class="study-source-link"> (the label, 2023; Hazzard: 30–50)</span><br>10–30: 2 g every 24 h<br>Below 10: 1 g every 24 h |
 | Levofloxacin | 500 mg every 12–24 h | 20–50: 250 mg every 12–24 h<br>10–20: 125 mg every 12–24 h<br>Below 10: 125 mg every 24 h |
-| Meropenem | 1 g every 8 h | 30–50: 1 g every 12 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
-| Imipenem | 1 g every 6–8 h (Hazzard). Now 500 mg every 6 h or 1 g every 8 h; 1 g every 6 h only from a clearance of 90<span class="study-source-link"> (IDSA, 2026)</span> | 30–50: 250–500 mg every 6–8 h<br>Below 30: 250–500 mg every 12 h |
+| Meropenem | 1 g every 8 h | 30–50: 1 g every 12 h<br>10–30: 500 mg every 12 h<span class="study-source-link"> (the label, 2024: at 26–50 still 1 g every 12 h)</span><br>Below 10: 500 mg every 24 h |
+| Imipenem | 1 g every 6–8 h (Hazzard). Now 500 mg every 6 h or 1 g every 8 h; 1 g every 6 h only from a clearance of 90<span class="study-source-link"> (IDSA, 2026)</span> | 30–50: 250–500 mg every 6–8 h<br>Below 30: 250–500 mg every 12 h<br>Below 15: only if hemodialysis starts within 48 hours<span class="study-source-link"> (the label, 2022)</span> |
 | Piperacillin-tazobactam | 4/0.5 g every 6–8 h | 20–50: 2/0.25 g every 6 h<br>Below 20: 2/0.25 g every 8 h<br>Hospital-acquired pneumonia, by the label<span class="study-source-link"> (2023)</span>: above 40 the full 4/0.5 g every 6 h; 20–40: 3/0.375 g every 6 h; below 20: 2/0.25 g every 6 h |
 | Amoxicillin-clavulanate IV | 2 g every 6–8 h | 30–50: 1 g every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
 | Amoxicillin-clavulanate by mouth | 2/0.125 g every 12 h | 30–50: 500 mg every 8 h<br>10–30: 500 mg every 12 h<br>Below 10: 500 mg every 24 h |
 | Ciprofloxacin by vein | 400 mg every 12 h; for *Pseudomonas* or hospital-acquired pneumonia every 8 h<span class="study-source-link"> (Harrison 22e, p. 1032)</span> | Below 30: 200 mg every 12 h |
 | Ciprofloxacin by mouth | 500 mg every 12 h; 750 mg for resistant gram-negative bacilli<span class="study-source-link"> (IDSA, 2026)</span> | Below 30: 250 mg every 12 h |
 | Amikacin | 15–20 mg/kg every 24 h | 60–80: 9–12 mg/kg every 24 h<br>40–60: 6–9 mg/kg<br>30–40: 4.5–6 mg/kg<br>20–30: 3–4.5 mg/kg<br>10–20: 1.5–3 mg/kg<br>Below 10: 1–1.5 mg/kg |
-| Tobramycin | 4–7 mg/kg every 24 h | 60–80: 4 mg/kg every 24 h<br>40–60: 3.5 mg/kg<br>30–40: 2.5 mg/kg<br>20–30: 2 mg/kg<br>10–20: 1.5 mg/kg |
+| Tobramycin | 4–7 mg/kg every 24 h by vein | 60–80: 4 mg/kg every 24 h<br>40–60: 3.5 mg/kg<br>30–40: 2.5 mg/kg<br>20–30: 2 mg/kg<br>10–20: 1.5 mg/kg |
 
 **Drugs that are not in the table, by creatinine clearance (mL/min)**
 
@@ -423,7 +423,7 @@ Most patients stabilize in 3 to 4 days, or up to 7 days if frail. He may go home
 
 ### Tablets and length of treatment
 
-Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment, but it argues against the short course of less than 5 days (below).
+Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment, but it argues against the short course of less than 5 days (below). *S. aureus* in the blood is the exception: its treatment generally takes 4 to 6 weeks<span class="study-source-link"> (Harrison 22e, p. 1202)</span>.
 
 Once the organism is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
 
@@ -634,7 +634,7 @@ With a protease inhibitor, rifabutin replaces rifampin.
 
 - **Before treatment:** bilirubin, alkaline phosphatase and transaminases.
 - **A transaminase rise without symptoms** occurs in about 20% and usually settles by itself.
-- **Stop isoniazid, rifampin and pyrazinamide** if bilirubin reaches 3 mg/dL or higher. Also stop if transaminases exceed **5 times** the upper limit, or **3 times** with symptoms such as nausea. Ethambutol may stay.
+- **Stop isoniazid, rifampin and pyrazinamide** if bilirubin reaches 3 mg/dL or higher. Also stop if transaminases exceed **5 times** the upper limit, or **3 times** with symptoms such as nausea. Ethambutol may stay, but not alone: ask the tuberculosis center the same day what to add.
 - **Restart** one by one once liver tests are back to baseline or below twice normal, with tests between drugs.
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1694">Hazzard pp. 1694–1696</a> (<a href="?chapter=105#book-table-105-12">Table 105-12</a>); Harrison 22e, pp. 1395, 1397, 1402; ATS/CDC/ERS/IDSA tuberculosis treatment guideline, 2025; <a href="https://www.gov.il/he/pages/epid-495640526">Israel Ministry of Health, latent tuberculosis tests</a></p>
@@ -700,7 +700,7 @@ In Table 105-7 one major or three minor criteria are enough for intensive care.
 | Treating latent tuberculosis (LTBI) | Older adults: generally only if the skin test grew by 15 mm or more after a negative one.<br>Harrison: by risk, from 5 mm in a contact or immunosuppression, 10 mm in a nursing home<span class="study-source-link"> (22e, p. 1401)</span>.<br>Isoniazid for 9 months. Rifampin for 4 months for isoniazid resistance or intolerance.<br>Now first choice: rifampin for 4 months, or isoniazid with rifapentine weekly or with rifampin daily for 3<span class="study-source-link"> (CDC, 2020)</span>. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a></span> |
 | Treating active tuberculosis | Four drugs (isoniazid, rifampin, pyrazinamide and ethambutol) for 2 months, then isoniazid and rifampin for at least 4 more months.<br>Pyridoxine 10 to 50 mg/day if at risk of neuropathy. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
 | When tuberculosis needs 9 months | A cavity with a culture still positive after 2 months. Test again for resistance at once<span class="study-source-link"> (Harrison 22e, p. 1395)</span>.<br>Or no pyrazinamide in the first phase. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
-| Tuberculosis drugs and the liver | Stop all but ethambutol at bilirubin 3 mg/dL or more, or transaminases over 5 times normal (3 times with symptoms).<br>Isoniazid is toxic in up to 4% to 5% after 65. Below 65 it is less than 1%. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1696">p. 1696</a></span> |
+| Tuberculosis drugs and the liver | Stop all but ethambutol (and do not leave it alone) at bilirubin 3 mg/dL or more, or transaminases over 5 times normal (3 times with symptoms).<br>Isoniazid is toxic in up to 4% to 5% after 65. Below 65 it is less than 1%. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1696">p. 1696</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -806,7 +806,7 @@ Dyspnea alone | 40% | Nursing-home residents</code></pre>
 | **Healthy outpatient CAP regimen and macrolide cutoff** | Non-frail outpatient CAP receives **amoxicillin-clavulanate or 2nd-gen cephalosporin plus azithromycin or fluoroquinolone** | Stable older outpatients without comorbidities or severe-pneumonia risks may receive **single-agent oral therapy** (amoxicillin, doxycycline, or a macrolide if local macrolide resistance is **<20%**) |
 
 - **Nursing-home transfer and MRSA/Pseudomonas stewardship:** For comorbid outpatients needing closer monitoring who do not meet hospital admission criteria, consider **nursing-home transfer** with oral or IV coverage against gram-negative bacilli and atypical bacteria. For non-ICU inpatients, add empiric MRSA or *Pseudomonas* coverage **only** with a prior respiratory isolate; if hospitalized with IV antibiotics within 90 days plus local risk factors, collect nasal **MRSA PCR** and respiratory cultures first and **withhold** broad coverage until organisms are confirmed.
-- **Respiratory viral outbreaks (influenza and COVID-19):** Add **oseltamivir** to antibacterials as soon as you suspect influenza with pneumonia, without waiting for the test<span class="study-source-link"> (IDSA, 2018)</span> (Ham's: once a rapid test confirms it), and offer post-exposure prophylaxis to high-risk older contacts.<br><br>For year-round **COVID-19**, rapid antigen or molecular tests **48 hours apart** confirm most cases; give **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir drug interactions) within **5 days** of symptom onset (molnupiravir may only shorten time to recovery).<br><br>**IV remdesivir** over 3 days within **7 days** of diagnosis (minimal or no oxygen requirement) may be considered in nursing-home residents. In COVID-19 **no routine antibacterials** (little added benefit, drives resistance)<span class="study-source-link"> (Ham's; Harrison 22e, p. 996)</span>.
+- **Respiratory viral outbreaks (influenza and COVID-19):** Add **oseltamivir** to antibacterials as soon as you suspect influenza with pneumonia, without waiting for the test<span class="study-source-link"> (IDSA, 2018)</span> (Ham's: once a rapid test confirms it), and offer post-exposure prophylaxis to high-risk older contacts.<br><br>For year-round **COVID-19**, rapid antigen or molecular tests **48 hours apart** confirm most cases; give **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir drug interactions) within **5 days** of symptom onset (molnupiravir may only shorten time to recovery).<br><br>**IV remdesivir** over 3 days within **7 days** of diagnosis (the label: of the first symptom) and with minimal or no oxygen requirement may be considered in nursing-home residents. In COVID-19 **no routine antibacterials** (little added benefit, drives resistance)<span class="study-source-link"> (Ham's; Harrison 22e, p. 996)</span>.
 
 Pneumonia on imaging with a positive virus test is different: the ATS suggests starting them in every inpatient, severe or not, and in outpatients with other diseases<span class="study-source-link"> (ATS, 2025)</span>. Review them every day. They can stop when no bacterium is found, but not in severe illness<span class="study-source-link"> (ATS, 2025; Harrison 22e, p. 1028)</span>.<br><br>Consider single-dose IV **pemivibart** every 3 months for pre-exposure prophylaxis in moderate-to-severe immunocompromise.
 

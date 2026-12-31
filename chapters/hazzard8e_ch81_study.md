@@ -161,7 +161,7 @@ In an autopsy study of 43 older patients hospitalized for a flare, the causes of
 | The test | Do it? | Why |
 |---|---|---|
 | Arterial blood gas | At once for new drowsiness or confusion. Also in advanced COPD, past CO₂ retention or marked distress<span class="study-source-link"> (Harrison 22e, p. 2258, 2025)</span>. | It shows whether he retains CO₂. |
-| Influenza test (antigen or PCR) | Yes, in influenza season. | A positive result starts antiviral treatment. |
+| Influenza test (antigen or PCR) | Yes, in influenza season. | A positive result starts antiviral treatment. In hospital, when you suspect influenza, start it without waiting. |
 | PCR for other viruses | It must not decide about the antibiotic. | It does not prove the cause. Stable patients can be positive too. Only influenza and SARS-CoV-2 always count as the cause and are treated. |
 | Sputum culture | Not routinely. It may help after failed outpatient treatment or with *Pseudomonas* risk.<br>*Pseudomonas* risk in a flare means any of these: admission in the past 3 months, at least 4 antibiotic courses in the past year, or severe obstruction. | It often cannot tell colonizing bacteria from the true cause. |
 | C-reactive protein (CRP) | It may help. | It may show who benefits from an antibiotic. |
@@ -703,7 +703,7 @@ Ask what matters most to him in an unhurried visit with a doctor he trusts, not 
 | **Age-related annual lung function decline** | Healthy FEV₁ falls approximately **30 mL/year** | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
 
 - **Blunted hypercapnic response:** Aging alters airway reactivity and reduces **sensitivity to hypercapnia**, impairing exercise tolerance and delaying patient recognition of obstructive exacerbations.
-- **Normal chest x-ray pitfall:** Because of respiratory muscle weakness and reduced lung compliance, normal older adults without COPD often show **increased lucency and diaphragmatic flattening** on chest radiography—do not overcall emphysema from plain films alone.
+- **Normal chest x-ray pitfall:** Because of respiratory muscle weakness and reduced chest wall compliance (Ham's prints lung compliance), normal older adults without COPD often show **increased lucency and diaphragmatic flattening** on chest radiography—do not overcall emphysema from plain films alone.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 599–600, 602</p>
 

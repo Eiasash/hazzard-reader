@@ -185,9 +185,11 @@ Interdisciplinary care on a geriatric ward improved mobility, daily activities a
 
 ### Preventing clots
 
-After this surgery give a drug. Hazzard<span class="study-source-link"> (p. 1522)</span> adds pneumatic compression or stockings to it; NICE<span class="study-source-link"> (2018)</span> uses compression only when a drug is contraindicated. If the risk of a clot outweighs the risk of bleeding, start low-molecular-weight heparin 6 to 12 hours after surgery.
+After this surgery give a drug. Hazzard<span class="study-source-link"> (p. 1522)</span> adds pneumatic compression or stockings to it; NICE<span class="study-source-link"> (2018)</span> uses compression only when a drug is contraindicated.
 
-Fondaparinux from 6 hours is the other choice, if the bleeding risk is low<span class="study-source-link"> (NICE, 2018)</span>, but **never below 50 kg or below a creatinine clearance of 30 mL/min** (Arixtra label).
+If the risk of a clot outweighs the risk of bleeding, start low-molecular-weight heparin 6 to 12 hours after surgery. After a spinal or epidural, wait at least 12 hours from the needle or catheter as well.
+
+Fondaparinux from 6 hours is the other choice, if the bleeding risk is low<span class="study-source-link"> (NICE, 2018)</span>, but **never below 50 kg or below a creatinine clearance of 30 mL/min** (Arixtra label). Below 50 mL/min use it with caution<span class="study-source-link"> (Harrison 22e, p. 949)</span>.
 
 Continue for **21 to 31 days after the operation**, not for the whole rehabilitation and not until he walks freely.
 
@@ -256,7 +258,7 @@ Hip protectors gave little or no benefit in trials and do not replace fall preve
 | **New confusion, even slight** | Pulmonary embolism, urinary tract infection or pneumonia, for example | Look for the cause. |
 | **Breathless, with a new third heart sound** | <a href="?chapter=76s&amp;focus=full">Heart failure</a>. This sound is highly specific in old age. | Treat it. It often gets worse after discharge, so watch for it in rehabilitation. |
 | **Pain above the pubis, small voids** | Urinary retention, after the catheter is out<br>Opioids can cause retention. | Scan the bladder after he voids. Drain with a single catheter from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (expert panel, 2024)</span>. If that drains under 500 mL, no indwelling catheter.<br>With leg weakness, see spinal hematoma below.<br><a href="?chapter=47s&amp;focus=full#pvr-purpose">Other residual limits</a> |
-| **One leg swollen and tender** | <a href="?chapter=96s&amp;focus=full">Deep vein thrombosis</a> | If a clot is likely, do an ultrasound. If it is normal but the D-dimer is raised, repeat it in a week. |
+| **One leg swollen and tender** | <a href="?chapter=96s&amp;focus=full">Deep vein thrombosis</a> | If a clot is likely, do an ultrasound. If it must wait over 4 hours, consider full anticoagulation until then<span class="study-source-link"> (NICE NG158)</span>. If it is normal but the D-dimer is raised, repeat it in a week. |
 | **Leg weakness, or cannot urinate** | Spinal hematoma, after a spinal or epidural in a patient on an anticoagulant | An emergency: paralysis can be permanent. **Urgent MRI**<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>, prompt reversal of any clotting disorder, and surgical decompression<span class="study-source-link"> (Harrison 22e, p. 3564)</span>. The damage tended to be reversible when the laminectomy came within 8 hours of the first signs<span class="study-source-link"> (ASRA, 2018)</span>. |
 | **Groin or buttock pain, months later** | Osteonecrosis, after a fixed femoral neck fracture | X-ray: has the femoral head collapsed?<br>A normal X-ray does not exclude it: MRI shows early changes that an X-ray can miss<span class="study-source-link"> (AAOS; Harrison 22e, p. 2947)</span>. |
 

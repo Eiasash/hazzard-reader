@@ -211,7 +211,7 @@ Some GN conditions have a second peak in the geriatric population such as small-
 |---|
 | **Primary diffuse crescentic glomerulonephritis** |
 | Type I: anti–GBM-mediated disease without pulmonary hemorrhage (with anti-GBM) |
-| Type II: immune complex–associated disease (without anti-GMB or ANCA) |
+| Type II: immune complex–associated disease (without anti-GMB or ANCA) *[sic — anti-GBM, glomerular basement membrane]* |
 | Type III: pauci-immune (with ANCA) |
 | Type IV: mixed pattern (with anti-GBM and ANCA) |
 | Type V: pauci-immune (without ANCA or anti-GBM) |
@@ -366,7 +366,7 @@ The main goals in patients with DN are optimization of blood glucose levels, blo
 
 **Pharmacologic** The development of agents to protect kidney function among those with DN has been a dramatic success in the prevention of ESKD. Blockade of the RAS and tight glycemic control have been shown to improve outcomes in patients with DN. The medications used to achieve these goals should be tailored specifically toward an individual patient’s comorbidities. ACEI, ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists delay progression of CKD to ESKD and should be started in all patients with diabetes mellitus and any stage of CKD and/or hypertension if tolerated. If sodium retention and edema are present, diuretics may be used. The blood pressure goal for patient with diabetes and CKD is generally agreed by various organizations to be kept below 130/80 mm Hg.
 
-> Current practice (not the book): Exam: in diabetes, start an SGLT2 inhibitor at any stage of CKD if tolerated. Now: start at eGFR 20 mL/min/1.73 m² or more, then continue until dialysis or transplant — ADA Standards of Care (Chronic Kidney Disease), 2027 (recommendations 11.11, 11.16).
+> Current practice (not the book): Exam: in diabetes, start an SGLT2 inhibitor at any stage of CKD if tolerated. Now: start at eGFR 20 mL/min/1.73 m² or more, then continue until dialysis or transplant; an ACE inhibitor or an ARB, never both — ADA Standards of Care (Chronic Kidney Disease), 2027 (recommendations 11.11, 11.16); KDIGO CKD guideline, 2024 (recommendation 3.6.4).
 
 ### Special Issues
 

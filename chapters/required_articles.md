@@ -158,7 +158,7 @@ One `APOE ε4` allele raises the risk but is not a presymptomatic profile.
 
 ### Normal cognition, positive amyloid PET: two labels
 
-- **Alzheimer's Association (AA) 2024:** AD, because one abnormal Core 1 biomarker, such as amyloid PET, is enough. By this definition he can be told that he has AD.
+- **Alzheimer's Association (AA) 2024:** AD, because one abnormal Core 1 biomarker, such as amyloid PET, is enough. By this definition he has AD, even though he is well.
 - **IWG 2024:** at risk, because AD needs objective cognitive deficits and biomarkers together. He can be told that he is at risk.
 - In the clinic the advice is the same: the AA also advises against diagnosing AD in people without symptoms at this time.
 
@@ -368,7 +368,7 @@ An amyloid PET result below about **30 centiloids** was negative in the trial.
 
 - Mild cognitive impairment or mild Alzheimer dementia, amyloid confirmed.
 - The patient's own apolipoprotein E genotype: two ε4 copies exclude, one does not.
-- MRI within 6 months. Any earlier intracerebral hemorrhage, more than 4 microhemorrhages, superficial siderosis or edema excludes.
+- MRI within 6 months. Any earlier intracerebral hemorrhage, more than 4 microhemorrhages, superficial siderosis, vasogenic edema or another sign of cerebral amyloid angiopathy excludes.
 - No ongoing anticoagulant.
 
 ### Lecanemab and donanemab: During treatment
@@ -538,7 +538,9 @@ Offer palliative care when comfort is wanted, not by the six-month estimate.
 
 Feed by hand for comfort and contact with caregivers. Tube feeding is not recommended: no proven benefit, more pressure ulcers.
 
-**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. In the terminal stage (at most two weeks to live) the rule differs: see The law in Israel, below.
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated.
+
+In the terminal stage (several vital systems have failed, at most two weeks to live, even with treatment) the rule differs: see The law in Israel, below.
 
 ### Antibiotics for pneumonia
 
@@ -550,7 +552,7 @@ Antibiotic use was associated with longer survival but more discomfort. Survival
 
 **In Israel**, a dying patient by law (at most six months to live) who is no longer competent must still get routine treatment of intercurrent illnesses, antibiotics included. The law does not name pneumonia. An Israeli study reads pneumonia in advanced dementia as included<span class="study-source-link"> (Harpaz, 2024)</span>. He must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. His earlier wish does not cancel this.
 
-In the terminal stage (at most two weeks to live), if he suffers significantly and did not want his life prolonged, only fluids are still owed, unless they cause suffering or harm.
+In the terminal stage (several vital systems have failed, at most two weeks to live, even with treatment), if he suffers significantly and did not want his life prolonged, only fluids are still owed. They go on unless the responsible doctor finds that they cause suffering or harm.
 
 ### When should a resident go to hospital?
 
@@ -626,7 +628,7 @@ Consider insulin for symptoms of hyperglycemia, HbA1c above 10% or glucose of at
 
 - **With trimethoprim–sulfamethoxazole or a fluoroquinolone,** reduce or temporarily hold the sulfonylurea to prevent hypoglycemia.
 - **Rehabilitation after hospital:** resume the earlier regimen if admission made it more complex.
-- **Long-term care:** glucose below 70 mg/dL, treat and call immediately. Call promptly when glucose stays above 250 mg/dL through 24 hours, or for a significant clinical change with at least two readings above 250 mg/dL within 24 hours.
+- **Long-term care:** glucose below 70 mg/dL, treat and call immediately. Call promptly when glucose is 70 to 100 mg/dL, stays above 250 mg/dL through 24 hours or above 300 mg/dL over 2 days, or is too high for the meter.<br><br>Call also when he is ill with symptoms of high glucose, vomiting, fever, lethargy or poor intake. A significant clinical change with at least two readings above 250 mg/dL within 24 hours is a reason too.
 
 **Type 1 diabetes, eating little:** reduce basal insulin, never stop it.
 
@@ -680,7 +682,7 @@ In mild cognitive impairment, hearing aids did not significantly reduce dementia
 | Finding | What to do |
 | --- | --- |
 | **Red flags requiring ENT referral**<br>Ear drainage or abnormal otoscopy<br>Unremitting tinnitus or vertigo<br>Fluctuating or asymmetric hearing | Ear, nose and throat (ENT) specialist, before hearing aids |
-| **Sudden loss without a conductive cause**<br>Often painless, one ear, near-complete.<br>About 1 person in 10,000 a year, mostly from age 40. | ENT specialist urgently, ideally **within 3 days after onset**<br>Early glucocorticoids may improve the chance of recovery.<br>NICE NG98 is stricter: refer at once, seen within 24 hours, if it began in the past 30 days |
+| **Sudden loss without a conductive cause**<br>Often painless, one ear, near-complete.<br>About 1 person in 10,000 a year, mostly from age 40. | ENT specialist urgently, ideally **within 3 days after onset**<br>Early glucocorticoids may improve the chance of recovery.<br>NICE NG98 is stricter: refer at once, seen within 24 hours, if it came within 3 days and began in the past 30 days. Seen within 2 weeks if it began earlier, or worsened over 4 to 90 days |
 | **Sensorineural loss, one ear worse by at least 15 dB**<br>At any 2 adjacent test frequencies<br>No localizing signs | Consider **MRI of the internal auditory canals**<span class="study-source-link"> (NICE NG98)</span><br>An equal PTA4 can hide this: it stops at 4000 Hz, the audiogram at 8000 Hz |
 | **Wax blocking the whole canal, or otitis media** | Treat it in primary care |
 | **Normal whispered-voice or finger-rub test**<br>Older patient with symptoms, no other findings | Presume age-related loss anyway<br>Refer to an audiologist to confirm |
@@ -836,7 +838,7 @@ Surgical scores tend to overestimate the risk of a catheter valve.
 
 **Risk of open surgery in America, any one is enough:**
 
-- **High:** predicted death above 8%, 1 frailty index, or 1 to 2 organ systems that surgery will not improve.
+- **High:** predicted death above 8%, 1 frailty index, 1 to 2 organ systems that surgery will not improve, or a possible obstacle to the procedure.
 - **Prohibitive:** predicted death or major morbidity above 50% at 30 days, 2 or more frailty indices, 3 or more organ systems, or a severe obstacle to the procedure such as a calcified aorta.
 
 The seven frailty indices are feeding, bathing, dressing, transferring, toileting, urinary continence and walking without help; only moderate to severe loss counts. Dementia counts as one damaged organ system. The book (chapter 75) is milder: 1 index is intermediate risk, 2 or more is high.
@@ -921,7 +923,7 @@ If severe regurgitation and symptoms persist in a stable patient, Europe recomme
 - A heart failure admission in the previous year, or BNP at least 300 pg/mL, or NT-proBNP at least 1000 pg/mL.
 - No severe right ventricular dysfunction, advanced heart failure, coronary disease needing revascularization, severe aortic or tricuspid disease, or hypertrophic, restrictive or infiltrative cardiomyopathy.
 
-If a criterion is missing, a clip may still be considered to relieve symptoms (IIb/B). During bypass surgery, operate on severe mitral regurgitation too (I/B).
+If a criterion is missing, a clip may still be considered to relieve symptoms, after an assist device or a heart transplant has been weighed (IIb/B). During bypass surgery, operate on severe mitral regurgitation too (I/B).
 
 **Atrial type (long-standing atrial fibrillation, ejection fraction at least 50%).** Typical in old patients. Treat the atrial fibrillation and heart failure first. If symptoms persist, Europe says to consider surgery (IIa/B); a clip may be considered if surgery is not possible (IIb/B).
 
@@ -1046,7 +1048,7 @@ In regurgitation America uses the same echo intervals as in aortic stenosis.
 - Both add certain congenital lesions. Europe also recommends it with a ventricular assist device and considers it after catheter repair of a mitral or tricuspid valve; America counts clips as prosthetic material<span class="study-source-link"> (2026)</span>. After a heart transplant with valve disease: America yes, Europe may consider it.
 - Disease of the patient's own valve alone is not on the list.
 - Amoxicillin 2 g by mouth once, 30–60 minutes before. Penicillin allergy: cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg. No cephalosporin after anaphylaxis, angioedema or urticaria.
-- No prophylaxis for transesophageal echo, gastroscopy, colonoscopy or cystoscopy without active infection.
+- America: no prophylaxis for transesophageal echo, gastroscopy, colonoscopy or cystoscopy without active infection. Europe: it may be considered in these high-risk patients before an invasive procedure on airways, gut, urinary or genital tract, skin, muscle or bone (IIb/C).
 - All these patients also need good dental and skin hygiene, and strict asepsis in every invasive procedure (Europe).
 
 <p class="section-sources">Sources: ESC/EACTS 2025 PDF p. 64 · ACC/AHA 2020 PDF p. 11 · AHA wallet card 2026</p>
@@ -1159,7 +1161,7 @@ For behavioral problems of dementia or delirium, consider an antipsychotic only 
 
 Avoid paroxetine: it is strongly anticholinergic and can bring on or worsen delirium. Serotonin syndrome is a risk of SSRIs as a group, and an MAO inhibitor with an SSRI is contraindicated for this reason<span class="study-source-link"> (Harrison)</span>.
 
-Citalopram prolongs the QT interval at doses above 20 mg, whereas venlafaxine raises blood pressure as the dose rises<span class="study-source-link"> (Hazzard)</span>.
+Citalopram prolongs the QT interval, above all at doses above 20 mg, whereas venlafaxine raises blood pressure as the dose rises<span class="study-source-link"> (Hazzard)</span>.
 
 ### Anticoagulants
 
@@ -1192,6 +1194,8 @@ When stopping clonidine, lower the dose gradually over 2 to 4 days to avoid with
 A thiazide-type diuretic, an ACE inhibitor or an angiotensin receptor blocker (ARB) is a suitable first drug<span class="study-source-link"> (Hazzard)</span>. **Now:** so is a long-acting dihydropyridine calcium channel blocker such as amlodipine<span class="study-source-link"> (AHA/ACC, 2025)</span>.
 
 Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) are also to be avoided as antihypertensives, because the risk of orthostatic hypotension is high. Guanfacine is avoided for hypertension too. Avoid immediate-release nifedipine: it may cause hypotension and precipitate myocardial ischemia.
+
+**Exam (2023):** from age 60, intensive treatment spares 1 patient in 100 a major cardiovascular event in about 3 years, 34.4 months: [Hypertension](?chapter=79s&focus=full).
 
 ### Acid suppression
 
@@ -1308,7 +1312,9 @@ The lists associate it with more restraint, agitation and worsening pressure inj
 
 In advanced dementia, feed by hand; do not recommend a feeding tube.
 
-**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. In the terminal stage (at most two weeks to live) the rule differs: see The law in Israel, under Advanced dementia · Mitchell 2015.
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated.
+
+In the terminal stage (several vital systems have failed, at most two weeks to live, even with treatment) the rule differs: see The law in Israel, under Advanced dementia · Mitchell 2015.
 
 ### Appetite
 
@@ -1423,7 +1429,7 @@ On day 2, ask the patient to straighten his fingers and lift his arm sideways (f
 
 ### Functional Independence Measure (FIM) · 2012 scoring manual
 
-**Functional Independence Measure (FIM):** 18 items, 13 motor and 5 cognitive. Each is scored from 1 (dependent) to 7 (independent), so the total runs from 18 to 126. What each level means: [Rehabilitation](?chapter=55).
+**Functional Independence Measure (FIM):** 18 items, 13 motor and 5 cognitive. Each is scored from 1 (dependent) to 7 (independent), so the total runs from 18 to 126. **Exam (2020):** the Barthel Index measures what he can do, the FIM the burden of care. What each level means: [Rehabilitation](?chapter=55).
 
 - If performance varies, **record the lowest, most dependent level**, unless only the ward limits him.
 - **Eating** scores 1 if the patient relies even partly on gastrostomy feeds and someone else gives them.
@@ -1441,5 +1447,6 @@ On day 2, ask the patient to straighten his fingers and lift his arm sideways (f
 - **Berg Balance Scale** below 45 of 56 suggests impaired balance or fall risk. It is too easy for active older people.
 - **Now (AHA/ASA 2026):** resistance training of both legs, not the better leg alone, can improve walking endurance and balance. The 2020 handbook credited only balance.
 - **Trunk restraint during reaching practice** reduces leaning forward and improves arm function (Canada 2025).
+- **Exam (2023), a picture:** arms crossed on the chest, full stands counted in 30 seconds: the chair stand test. See [Mobility](?chapter=50s&focus=full).
 
 <p class="section-sources">Sources: Teasell et al., Stroke Rehabilitation Clinician Handbook 2020 · Hazzard 8e · Harrison 22e · AHA/ASA 2026 · Canadian Stroke Best Practices 2025 · IRF-PAI Training Manual 2012</p>

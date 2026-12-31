@@ -71,13 +71,13 @@ A score below 10 points signals a risk of disability. A total of 8 or less is po
 
 Both scales score daily life item by item, and in both a high score is good.
 
-**The Barthel Index** has 10 items, all of them physical. He gets fewer points when he needs help and 0 when he cannot do it. 100 points mean that he needs nobody. The scale is also scored 0–20. The smallest change that matters to a patient is 9.8 points.
+**The Barthel Index** has 10 items, all of them physical. He gets fewer points when he needs help and 0 when he cannot do it. 100 points mean that he needs nobody. The smallest change that matters to a patient is 9.8 of these 100 points. The scale is also scored 0–20.
 
 **The 10 items of the Barthel Index**
 
 | Full points | The items |
 |---|---|
-| **15 each** | Transfers from bed to chair and back. Walking on the level, also with a stick or another aid. |
+| **15 each** | Transfers from bed to chair and back. Walking on the level for more than 46 m (50 yards), also with a stick or another aid. |
 | **10 each** | Feeding, dressing, toilet use, stairs, continent bowels, continent bladder |
 | **5 each** | Bathing. Grooming: face, hair, teeth, shaving. |
 
@@ -118,7 +118,7 @@ Always inspect **individual FIM items** rather than relying solely on the total 
 | **6** | Modified independence. No helper, but a device, more time, or a safety risk |
 | **5** | Supervision or setup. A helper who stands by, cues or sets things up, without touching him |
 | **4** | Only a touch: he does 75% or more himself |
-| **3** | More than a touch: he does 50% to 74% |
+| **3** | More than a touch, or he does only 50% to 74% |
 | **2** | He does 25% to 49% |
 | **1** | He does less than 25%, or needs two helpers |
 
@@ -146,7 +146,7 @@ Because FIM scores actual performance rather than capacity, four practical pitfa
 | Item | What counts |
 |---|---|
 | **Eating** | Opening containers, cutting meat, buttering bread or pouring a drink for him is setup: **5**. Blenderized food or an adapted fork without a helper: **6**. |
-| **Bathing** | The body from the neck down, without the back, is divided into areas of **10% each**. A patient who does 75% or more himself scores **4**. |
+| **Bathing** | The body from the neck down, without the back, is divided into areas of **10% each**. Supervision or setup alone scores **5**. With a helper's touch, a patient who does 75% or more himself scores **4**. |
 | **Bladder management** | It uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. |
 | **Bowel** | The lower of two scores counts, help and accidents. A regular laxative, suppository or enema gives **6 at most**, but prunes do not count. One accident in 7 days gives **5**. |
 | **Walking** | With a helper every score above 2 needs the full **50 m**. So a patient who walks 15 m or more with maximal help on admission, and most of the way with supervision at discharge, scores 2 both times. Less than 15 m scores 1<span class="study-source-link"> (FIM manual, 2012)</span>. Write the distance beside the score. |
@@ -171,7 +171,7 @@ Set the goals together with the patient and the family, around the tasks he valu
 
 Judge the potential for rehabilitation when the acute illness has resolved. A patient with a hip fracture and delirium may do poorly at the first assessment and progress well once the delirium clears. Orthostatic hypotension after a long stay in intensive care is treated alongside: it resolves as he regains the upright position.
 
-**What delays rehabilitation until it has resolved**
+**What may delay rehabilitation until it has resolved**
 
 | The patient has | Why you wait |
 |---|---|
@@ -514,7 +514,7 @@ The Stroke Rehabilitation Clinician Handbook describes **seven Brunnstrom stages
 
 ### Treating spasticity: whom and how
 
-Spasticity of the leg is generally not treated unless it impairs function and causes significant pain, because it may help the patient bear weight on the leg while standing. The main reason to treat is an equinovarus foot.
+Spasticity of the leg is generally not treated unless it impairs function and causes significant pain, because it may help the patient bear weight on the leg while standing. The main reason to treat is an equinovarus foot. Now: treat spasticity that disturbs the gait, also without pain<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 Treatment goes in steps.
 
@@ -619,8 +619,8 @@ The level of walking he is likely to reach decides the parts: walking at home ne
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Inpatient rehabilitation after a stroke or neurological injury | The rule in Israel is a FIM below 75, or a Barthel below 16. That Barthel is the version scored 0 to 20. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
-| Inpatient rehabilitation for other reasons | An inpatient ward, and not the community, when at least one of these holds.<br>The leg may not bear weight (he is not allowed to), unless the patient or proxy chooses community care.<br>There is no support at home. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> · <span class="exam-chip">2025, 2022</span> |
-| Deadlines for the rehabilitation referral | The hospital tells the health fund and the family at least 2 working days before discharge.<br>The fund answers within 2 working days at the latest. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
+| Inpatient rehabilitation for other reasons | An inpatient ward, and not the community, when at least one of these holds.<br>The leg may not bear weight (he is not allowed to), unless he or his proxy agreed to the community and its services give the best answer.<br>There is no support at home. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> · <span class="exam-chip">2025, 2022</span> |
+| Deadlines for the rehabilitation referral | The hospital tells the health fund, the patient and the family at least 2 working days before discharge.<br>The fund answers within 2 working days at the latest. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 | Length of inpatient rehabilitation | At least 14 days in orthopedic rehabilitation.<br>At least 25 days after a neurological injury. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 
 ### Treatment methods
@@ -771,7 +771,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ### Stroke rehabilitation
 
-- **Blood pressure, antidepressants, and the oldest patients:** During the acute hospital stay for an ischemic stroke the blood-pressure goal is still debated (in the long term: below 130/80 mm Hg), but a **systolic pressure above 200 mmHg** can keep the patient from therapy, and lowering it cautiously is reasonable.
+- **Blood pressure, antidepressants, and the oldest patients:** During the acute hospital stay for an ischemic stroke the blood-pressure goal is still debated (in the long term: below 130/80 mm Hg), but a **systolic pressure above 200 mmHg** can keep the patient from therapy, and lowering it cautiously is reasonable.<br><br>In the first 48 to 72 hours do it only for an urgent reason.
 - In a meta-analysis, selective serotonin reuptake inhibitors (SSRIs) improved poststroke depression, anxiety, motor function, cognition and dependence. This held for **citalopram** but not for **fluoxetine**. The AHA/ASA guideline <span class="study-source-link">(Richards et al., 2026)</span> differs: it does not recommend antidepressants to prevent poststroke depression, and it notes that the trials with a low risk of bias found no gain in recovery.
 - In patients **over 85**, earlier dependence, hemiplegia and cognitive impairment predict dependence in daily activities. For them a longer, less intense program in a subacute unit often fits better.
 - **Unilateral gait progression, tone patterns, and orthotics:**
@@ -791,8 +791,8 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | --- | --- |
 | **0** | No increase in tone |
 | **1** | Slight increase in muscle tone, manifested by a catch and release at the end of range of motion (ROM) |
-| **1+** | Slight increase in muscle tone, manifested by a catch, followed by minimal resistance throughout the remainder of the ROM |
-| **2** | More marked increase in tone, but affected limb is easily flexed |
+| **1+** | Slight increase in muscle tone, manifested by a catch, followed by minimal resistance throughout the remainder (less than half) of the ROM |
+| **2** | More marked increase in tone through most of the ROM, but affected limb is easily flexed |
 | **3** | Considerable increase in tone; passive movement is difficult |
 | **4** | Affected part rigid |
 
@@ -818,11 +818,11 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 **לוח הזמנים**
 
-- **לפני השחרור:** ההחלטה מועברת לקופה ולמשפחה לפחות 2 ימי עבודה לפני השחרור.
+- **לפני השחרור:** ההחלטה, גם כשהיא שלילית, מועברת לקופה, למטופל ולמשפחתו לפחות 2 ימי עבודה לפני השחרור.
 - **תשובת הקופה:** מומחה הקופה משיב מיידית ולא יאוחר מ־2 ימי עבודה.
 - **שיקום אורתופדי:** משך האשפוז המזערי הוא לפחות 14 יום.
 - **שיקום נוירולוגי:** משך האשפוז המזערי הוא לפחות 25 יום.
-- **בקהילה:** הערכה בתוך 2 ימי עבודה מהשחרור, והתאמת תוכנית עד 5 ימי עבודה.
+- **בקהילה:** הערכה בתוך 2 ימי עבודה מהשחרור, והתאמת תוכנית ומסגרת עד 5 ימי עבודה ממועד הפניה.
 - **בחירה כתובה בקהילה חרף התוויה לאשפוז:** מעקב שבועי לפחות.
 - **לאחר 6 חודשים:** רופא המשפחה מעריך את התפקוד עם הצוות השיקומי.
 
@@ -848,7 +848,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 האשפוז מתקיים במחלקות שיקום כללי או גריאטריה שיקומית עם מדידה השוואתית בקבלה ובשחרור (כגון FIM). משך האשפוז המזערי הוא **לפחות 14 יום** בשיקום אורתופדי ולפחות 25 יום בשיקום נוירולוגי, וקיצורו מחייב נימוק תפקודי מתועד.
 
-בקהילה פועלים שיקום יום רב־מקצועי, מכון בתחום אחד ושיקום בית, עם הערכה בתוך 2 ימי עבודה מהשחרור והתאמת תוכנית עד 5 ימי עבודה.
+בקהילה פועלים שיקום יום רב־מקצועי, מכון בתחום אחד ושיקום בית, עם הערכה בתוך 2 ימי עבודה מהשחרור והתאמת תוכנית ומסגרת עד 5 ימי עבודה ממועד הפניה.
 
 בחירה כתובה בקהילה חרף התוויה לאשפוז מחייבת מעקב שבועי לפחות. בסיום השיקום נמסרים סיכום רפואי־תפקודי והמלצות למניעה שניונית ושירותי קהילה, ולאחר 6 חודשים מעריך רופא המשפחה את התפקוד עם הצוות השיקומי.
 

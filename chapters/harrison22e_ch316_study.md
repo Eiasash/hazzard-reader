@@ -95,7 +95,7 @@ Initial resuscitation targets **MAP 60–65 mmHg** (or SBP ~90 mmHg), **fluid ch
 | **IV Nitroprusside** | **0.1–5 μg/kg/min**; potent arterial + venous vasodilator | **No** *(afterload + preload ↓)* | For **hypertensive** PE; requires arterial line; **avoid in reduced coronary perfusion** |
 | **ACE inhibitors (e.g., enalapril)** | Low-dose short-acting → uptitrate; **reduces both afterload and preload** | **No** *(afterload + preload ↓)* | Recommended in hypertensive PE; lowers short-/long-term mortality in MI with HF |
 | **Morphine** | **2–4 mg IV** boluses; transient venodilator, relieves dyspnea/sympathetic surge | **No** *(preload/stress ↓)* | Useful in hypertensive PE, **but registry trials showed higher mortality** |
-| **Milrinone** *(PDE-3 inodilator)* | **50 μg/kg load → 0.25–0.75 μg/kg/min**; **stimulates myocardial contractility** + peripheral/pulmonary vasodilation | **Yes** *(direct inotrope)* | For selected cardiogenic PE with severe LV dysfunction (limited clinical data); also dobutamine/dopamine |
+| **Milrinone** *(PDE-3 inodilator)* | **50 μg/kg load → 0.25–0.75 μg/kg/min** (the load over 10 minutes; a lower rate in renal impairment); **stimulates myocardial contractility** + peripheral/pulmonary vasodilation | **Yes** *(direct inotrope)* | For selected cardiogenic PE with severe LV dysfunction (limited clinical data); also dobutamine/dopamine |
 | **Digitalis glycosides** | AV nodal slowing without negative inotropy | *(Rarely used as inotrope)* | Useful for **rapid AF/flutter rate control** in LV dysfunction + PE |
 
 - **Physical & other agents (p. 2331):** Sitting with **legs dangling** reduces venous return in nonhypotensive patients. **Nesiritide** (IV BNP) is reserved for refractory PE and **not recommended in ischemia/MI**. No clinical therapy reliably reduces pulmonary capillary permeability or proves clinical benefit by stimulating alveolar fluid clearance.
@@ -139,7 +139,7 @@ Initial resuscitation targets **MAP 60–65 mmHg** (or SBP ~90 mmHg), **fluid ch
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-125cbe852f9fa44d57dadc49"><span>June 2025 Basic Q128</span> Pulmonary edema medication with direct positive inotropic (contractility) effect (p. 2331)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9c45c2dfe9afcd77d15bccc5"><span>September 2024 Basic Q109</span> Characteristic ECG, biomarker, and angiographic findings of Takotsubo syndrome (pp. 2325, 2331)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-87501c1baf743b01"><span>Harrison Review</span> Urgent echocardiography for papillary muscle rupture after inferior myocardial infarction (pp. 2326, 2330)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-87501c1baf743b01"><span>Harrison Review</span> Pulmonary artery catheter findings in cardiogenic shock after a viral illness</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-801818eab30bbc1eb3808f93"><span>Practice</span> Mortality-reducing revascularization strategy in anterior STEMI with cardiogenic shock (pp. 2327–2329)</a></p>
 
 <details class="study-self-check" data-check-key="h316:recall-1"><summary>Which pulmonary edema agents reduce preload/afterload versus directly increase myocardial contractility?</summary>

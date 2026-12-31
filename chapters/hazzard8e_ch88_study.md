@@ -327,7 +327,7 @@ In metastatic colorectal cancer with deficient DNA mismatch repair, pembrolizuma
 
 Checkpoint inhibitors can harm almost any organ. Severe events are no more frequent in older adults, but survival after them is worse. Some severe events need high-dose glucocorticoids and admission.
 
-Thyroid disease generally does not: replace the hormone. New diabetes needs insulin, not glucocorticoids: look for ketoacidosis at once. With ketoacidosis or very high glucose, admit him and hold the checkpoint inhibitor<span class="study-source-link"> (SITC, 2021; ADA, 2027)</span>.
+Thyroid disease generally does not: when the thyroid fails, test morning cortisol, then replace the hormone. New diabetes needs insulin, not glucocorticoids: look for ketoacidosis at once. With ketoacidosis or very high glucose, admit him and hold the checkpoint inhibitor<span class="study-source-link"> (SITC, 2021; ADA, 2027)</span>.
 
 **What they inflame:** bowel, lung, liver, skin, thyroid, joints, heart muscle and pituitary.
 
@@ -405,13 +405,13 @@ Increasing **physical activity and exercise** is among the most effective treatm
 
 ## Nausea, constipation and poor appetite in cancer
 
-**Exam:** advanced cancer, no constipation, nausea despite ondansetron and metoclopramide. Answer: **haloperidol**, in place of the metoclopramide.
+**Exam:** advanced cancer, no constipation, nausea despite ondansetron and metoclopramide. Answer: **haloperidol**, in place of both, because ondansetron prolongs the QT too.
 
 For nausea of advanced cancer, give metoclopramide or **haloperidol** first, then olanzapine or methotrimeprazine<span class="study-source-link"> (MASCC, 2021)</span>. Harrison finds low-dose olanzapine very effective here, and the older drugs less so<span class="study-source-link"> (22e, p. 509)</span>.
 
 **Look for constipation.** It can cause nausea<span class="study-source-link"> (Harrison 22e, p. 82)</span>, and ondansetron can constipate<span class="study-source-link"> (ondansetron label)</span>. If you find it, give a laxative.
 
-Always prevent and treat **constipation** and severe obstipation with laxatives. Hazzard adds stool softeners [p. 1392], but docusate does little [p. 1376]. Vincristine, vinblastine, thalidomide and opioids can cause it.
+Always prevent and treat **constipation** and severe obstipation with laxatives, but exclude an obstructed bowel first. Hazzard adds stool softeners [p. 1392], but docusate does little [p. 1376]. Vincristine, vinblastine, thalidomide and opioids can cause it.
 
 Antiemetics are given routinely **before** chemotherapy to prevent nausea, not only to treat it. For highly emetogenic chemotherapy, some guidelines combine four drugs: a 5-HT₃ antagonist, dexamethasone, an NK₁ antagonist and olanzapine<span class="study-source-link"> (Harrison 22e, pp. 509, 575)</span>.
 
@@ -457,7 +457,7 @@ Mirtazapine is second-line, so change to it also when an SSRI fails.
 
 | Line | Agents | Older-adult considerations |
 | --- | --- | --- |
-| First-line | **SSRIs**: sertraline, citalopram | The book also lists fluoxetine and paroxetine.<br>Beers says to avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
+| First-line | **SSRIs**: sertraline, citalopram | The book also lists fluoxetine and paroxetine. Not with tamoxifen: these two and bupropion weaken it<span class="study-source-link"> (Harrison 22e, p. 492)</span>.<br>Beers says to avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | Second-line | **Mirtazapine**, venlafaxine (SNRI), bupropion | Venlafaxine can take away the appetite.<br>Bupropion can cause insomnia. |
 | Third-line | Nortriptyline, desipramine<br>Monoamine oxidase inhibitors (MAOIs) | The tricyclics are also used for severe melancholic depression, but can be hard to tolerate. Avoid them: with an enlarged prostate they may cause urinary retention.<br>MAOIs are limited by dietary and drug restrictions. |
 
@@ -478,7 +478,7 @@ Frailty and heart disease are described in some survivors, mostly of childhood c
 
 Tell the family in advance: near death, neither food nor fluids are needed for comfort. **Intravenous fluids, total parenteral nutrition, and tube feedings do not prolong life** in dying patients, and may even increase discomfort and hasten death. Their adverse effects can include pulmonary congestion, pneumonia, edema, and inflammatory pain.
 
-**In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity, unless they are medically contraindicated. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless they cause suffering or harm.
+**In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity, unless they are medically contraindicated. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless the responsible doctor finds that they cause suffering or harm.
 
 Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91)</span>. If swallowing hurts, nystatin is not enough.
 

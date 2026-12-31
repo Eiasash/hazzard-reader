@@ -362,7 +362,7 @@ Before an anticoagulant, and from time to time on it, check kidney and liver fun
 | Apixaban | 10 mg twice daily for 7 days, then 5 mg twice daily. | **Exam:** no dose adjustment for the kidneys.<br>**Now, in Israel:** caution at a creatinine clearance (CrCl) of 15 to 29, not below 15 or on dialysis. |
 | Rivaroxaban | 15 mg twice daily for 21 days, then 20 mg once daily, both with food. | **Exam:** avoid if CrCl is below 30 mL/min.<br>**Now:** below 15 mL/min. Between 15 and 30 the proof is thin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | Dabigatran | 150 mg twice daily, after 5 days of parenteral therapy.<br>**Now, in Israel:** 110 mg twice daily from age 80 or with verapamil. Consider it from age 75, at a CrCl of 30 to 50 or when he bleeds easily<span class="study-source-link"> (Israeli leaflet, 2022)</span>. | Avoid if CrCl is below 30 mL/min. |
-| Edoxaban | 60 mg daily, after 5 days of parenteral therapy. | 30 mg daily if CrCl is 15 to 50 mL/min, weight is 60 kg or less, or with certain P-glycoprotein inhibitors.<br>Avoid below 15 mL/min. |
+| Edoxaban | 60 mg daily, after 5 days of parenteral therapy.<br>30 mg daily if CrCl is 15 to 50 mL/min, weight is 60 kg or less, or with certain P-glycoprotein inhibitors. | Avoid below 15 mL/min. |
 
 Only apixaban and rivaroxaban can treat a new clot **from the first day without injections**.
 

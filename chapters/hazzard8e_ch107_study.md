@@ -383,7 +383,7 @@ Harrison checks the CD4 cells every 3 to 6 months for the first 2 years<span cla
 | **Oral** | **NSAIDs** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |
 | **Oral** | **Antiviral therapy** | X | — | Not indicated for established PHN |
 | **Topical** | **Capsaicin** | A | Second line | Side effects: erythema, pain on application, rash;<br>avoid eyes and mucous membranes;<br>**8% patch** applied by trained clinicians **every 3 months**;<br>OTC strengths (**0.025%–0.25%**) are unreviewed/unapproved |
-| **Topical** | **Lidocaine 5% patch** (up to 3 patches/day) | A | First line (low AE profile) or second line | Side effects: blisters, local erythema, rash; avoid in patients allergic to amide local anesthetics |
+| **Topical** | **Lidocaine 5% patch** (up to 3 patches at once, 12 h on, 12 h off) | A | First line (low AE profile) or second line | Side effects: blisters, local erythema, rash; avoid in patients allergic to amide local anesthetics |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 504–505</p>
 

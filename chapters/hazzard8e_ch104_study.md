@@ -60,7 +60,7 @@ When a resident is drowsy after his diuretic was raised, and only the dipstick i
 
 ### Sepsis or septic shock
 
-- **Sepsis:** an infection that damages the organs, 2 points or more on the SOFA score of organ failure.
+- **Sepsis:** an infection that damages the organs: the SOFA score of organ failure rises by 2 points or more.
 - **Septic shock:** sepsis that needs a vasopressor to keep the mean pressure above 65 mm Hg, with a lactate above 2 mmol/L in spite of fluids.
 - **qSOFA**, a quick look at the bedside: 22 breaths a minute or more, a clouded mind, systolic of 100 mm Hg or less. Two of the three warn of a bad outcome. Fewer do not exclude sepsis: to screen, use NEWS, MEWS or SIRS instead<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>.
 
@@ -131,7 +131,7 @@ Intravenous vancomycin treats methicillin-resistant *Staphylococcus aureus* (MRS
 
 After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
-**To prove an anaphylaxis** take serum tryptase. It is highest 60 to 90 minutes after the onset and can be measured for up to 5 hours<span class="study-source-link"> (Harrison p. 2813)</span>.
+**To support the diagnosis of an anaphylaxis** take serum tryptase. A normal value does not exclude it, and treatment never waits for it. It is highest 60 to 90 minutes after the onset and can be measured for up to 5 hours<span class="study-source-link"> (Harrison p. 2813)</span>.
 
 Meropenem covers susceptible Pseudomonas, but ertapenem has poor activity<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
@@ -300,7 +300,7 @@ Corticosteroids given beyond a few days can sharply lower the sensitivity of bot
 | Folliculitis | *Staphylococcus aureus* is the usual cause of localized folliculitis. | After a hot tub: *Pseudomonas aeruginosa*. |
 | Erysipelas | *Streptococcus pyogenes* | In erysipelas, swelling may spread despite penicillin even as fever, pain and redness improve. Flaccid blisters may appear on the second or third day. |
 | Cellulitis after fish or swine | **Erysipelothrix rhusiopathiae**, mainly in fishmongers and bone processors | It is sensitive to penicillin but resistant to vancomycin and sulfonamides. |
-| Necrotizing fasciitis | Group A streptococci, MRSA, clostridia, or mixed aerobes and anaerobes. Not *Pseudomonas*. | Fever and severe deep pain after a minor bruise can signal streptococcal necrotizing fasciitis before the skin shows anything.<br>Kidney injury can precede shock.<br>Seek urgent surgical exploration even if imaging shows no gas. |
+| Necrotizing fasciitis | Group A streptococci, MRSA, clostridia, or mixed aerobes and anaerobes. *Pseudomonas* is not a usual cause. | Fever and severe deep pain after a minor bruise can signal streptococcal necrotizing fasciitis before the skin shows anything.<br>Kidney injury can precede shock.<br>Seek urgent surgical exploration even if imaging shows no gas. |
 | Gas gangrene | Gas gangrene without a penetrating wound suggests **Clostridium septicum** above all. After a penetrating dirty wound: *Clostridium perfringens*, among others. | Without a wound, look for neutropenia, gastrointestinal cancer, diverticulosis or recent abdominal radiation. |
 | Hand-foot-and-mouth disease | Coxsackievirus A16 | **Exam:** the pair with parapoxvirus was a wrong choice. |
 | Orf | Parapoxvirus causes orf. | It is another disease than hand-foot-and-mouth disease. |
@@ -385,7 +385,7 @@ PET-CT can help with a prosthetic valve when blood cultures are positive and nei
 | Endocarditis setting | Empiric regimen | Key clinical note |
 |---|---|---|
 | Native valve | Vancomycin + ceftriaxone | Severe penicillin allergy: vancomycin + gentamicin, or daptomycin alone (book).<br>ESC, 2023: daptomycin never alone, but 10 mg/kg a day with a second antibiotic, in allergy fosfomycin. |
-| Prosthetic valve or cardiac device | Vancomycin + gentamicin | Rifampin may be added once the pathogen is identified and bacteremia is reduced |
+| Prosthetic valve or cardiac device | Vancomycin + gentamicin | Rifampin may be added once the pathogen is identified and bacteremia is reduced (book).<br>**Now:** after 3 to 5 days of treatment, when the blood cultures are clear<span class="study-source-link"> (ESC, 2023)</span>.<br>An infected device must come out completely, without delay<span class="study-source-link"> (ESC, 2023)</span>. |
 
 > Current practice (not the book): Exam: vancomycin plus gentamicin for a prosthetic valve; a past basic question keys vancomycin and ceftriaxone after the first year. Now: vancomycin, gentamicin and cefepime in the valve's first year; after that vancomycin with ceftriaxone or ampicillin-sulbactam, plus doxycycline. <span class="study-source-link">— Harrison 22e, p. 1045, 2025</span>
 
@@ -610,7 +610,7 @@ Inflammation also lowers serum albumin, so a low value alone does not diagnose m
 
 - **Bloodstream infections (BSI) and endocarditis:**
   - **Primary BSIs** (without an obvious focus) seen predominantly in older adults include ***Listeria monocytogenes***, **miliary TB**, and **extraintestinal nontyphoidal salmonellosis** (associated with vascular disease, gallstones, malignancy, and cirrhosis). Survival is best for catheter, GU, and GI sources and **poorest for pneumonia complicated by BSI**.
-  - Older adults are nearly **5-fold** more likely to acquire **infective endocarditis** (mostly on degenerative valves) and **twice as likely to die** (**25%** overall mortality). In adults ≥65 years, leading pathogens are **MRSA (36%)**, ***S. aureus* (28%)**, **enterococci (17%)**, **coagulase-negative staphylococci (14%)**, **viridans streptococci (14%)**, and ***Streptococcus bovis* (8%)** (enterococci and *S. bovis* reflect GU/GI disease including neoplasms); splenomegaly is present in only **20%**.
+  - Older adults are nearly **5-fold** more likely to acquire **infective endocarditis** (mostly on degenerative valves) and **twice as likely to die** (**25%** overall mortality). In adults ≥65 years, leading pathogens are ***S. aureus* (28%)** (**MRSA**, printed as **36%**, can only be a share of these), **enterococci (17%)**, **coagulase-negative staphylococci (14%)**, **viridans streptococci (14%)**, and ***Streptococcus bovis* (8%)** (enterococci and *S. bovis* reflect GU/GI disease including neoplasms); splenomegaly is present in only **20%**.
   - **Prosthetic joint infections** complicate **1%–2%** of hip and knee arthroplasties; **>60%** of prosthetic hip infections in older adults are staphylococcal, with an estimated **8%** mortality.
 - **Skin and soft tissue infections (SSTIs) and infected ulcers:**
   - SSTIs are the third most common infection in older adults; roughly **20%** of nursing-home residents develop a pressure ulcer within 2 years and **6%** develop a secondary wound infection.
@@ -620,7 +620,7 @@ Inflammation also lowers serum albumin, so a low value alone does not diagnose m
   - **Atypical scabies in LTC:** Debilitated older adults may lack pruritus and burrows and present with hyperkeratosis (**crusted/Norwegian scabies**), often diagnosed when staff or visitors develop typical pruritic rashes. Prefer **permethrin 5% cream** neck-to-toes for up to **12 hours** with trimmed nails (avoiding lindane CNS toxicity), and consider **oral ivermectin** for crusted scabies (Ham's).<br><br>By Harrison<span class="study-source-link"> (22e, p. 3729)</span> crusted scabies needs both: permethrin again and again on the whole skin with scalp, face and ears, and 3 to 7 doses of ivermectin over 8 to 30 days.
 - **Intraabdominal emergencies, COVID-19 antivirals, and HIV:**
   - **Diverticular abscess** complicates **10%–20%** of diverticulitis cases; appendicitis is uncommon in older adults (5%–10% of all cases), yet mortality exceeds **50%** for both appendicitis and diverticular abscess.
-  - For mild-to-moderate **COVID-19**, consider **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir interactions), or **molnupiravir** (may only speed recovery), within **5 days** of onset. Empiric antibacterials can stop once COVID-19 is confirmed.
+  - For mild-to-moderate **COVID-19**, consider **nirmatrelvir/ritonavir** (reduces hospitalization and death; check ritonavir interactions), or **molnupiravir** (may only speed recovery), within **5 days** of onset. Empiric antibacterials can stop once COVID-19 is confirmed and nothing points to a bacterial infection as well.
   - **50%** of people living with **HIV** are aged ≥50 years; delayed diagnosis leads to higher progression to AIDS or death (**53% vs 39%** in younger adults). Exclude HIV in older adults with unexplained **wasting syndrome or encephalopathy/dementia**, offer PrEP to high-risk individuals, and consult HIV specialists before medication changes to avoid polypharmacy interactions.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 540–541, 544–549, 551–553</p>
@@ -644,8 +644,8 @@ Inflammation also lowers serum albumin, so a low value alone does not diagnose m
 | **Initial episode, mild or moderate** | WBC <15,000/µL (printed /mL) and Cr <1.5 mg/dL | Fidaxomicin 200 mg BID × 10 days (preferred) or oral vancomycin 125 mg QID × 10 days (if cost is an issue); metronidazole not recommended for older adults |
 | **Severe episode** | WBC ≥15,000/µL (printed /mL) or Cr >1.5 mg/dL | Consider transfer to monitored setting; fidaxomicin 200 mg BID × 10 days (preferred) or oral vancomycin 125 mg QID × 10 days (if cost is an issue) |
 | **Severe episode, complicated** | Hypotension, shock, ileus, or megacolon | Transfer to hospital immediately for ICU care and surgical consultation |
-| **First recurrence** | — | Consider subspecialty consult;<br>preferred: fidaxomicin 200 mg BID × 10 days or 20-day fidaxomicin pulse;<br>alternative: 20-day vancomycin pulse/taper;<br>consider bezlotoxumab 10 mg/kg IV × 1 (Ham's; now no longer sold)<span class="study-source-link"> (AGA, 2026)</span> |
-| **Second recurrence** | — | Subspecialty consult recommended;<br>preferred: fidaxomicin 200 mg BID × 10 days, 20-day fidaxomicin pulse, or 20-day vancomycin pulse/taper;<br>consider fecal microbiota transplantation;<br>alternative: consider bezlotoxumab 10 mg/kg IV × 1 (Ham's; now no longer sold)<span class="study-source-link"> (AGA, 2026)</span> |
+| **First recurrence** | — | Consider subspecialty consult;<br>preferred: fidaxomicin 200 mg BID × 10 days or a fidaxomicin pulse (200 mg BID on days 1–5, then once every other day on days 7–25)<span class="study-source-link"> (AGA, 2026)</span>;<br>alternative: 20-day vancomycin pulse/taper;<br>consider bezlotoxumab 10 mg/kg IV × 1 (Ham's; now no longer sold)<span class="study-source-link"> (AGA, 2026)</span> |
+| **Second recurrence** | — | Subspecialty consult recommended;<br>preferred: fidaxomicin 200 mg BID × 10 days, a fidaxomicin pulse over 25 days as above, or 20-day vancomycin pulse/taper;<br>consider fecal microbiota transplantation;<br>alternative: consider bezlotoxumab 10 mg/kg IV × 1 (Ham's; now no longer sold)<span class="study-source-link"> (AGA, 2026)</span> |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 549–551</p>
 

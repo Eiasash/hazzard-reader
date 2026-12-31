@@ -122,7 +122,7 @@ Stopping, lowering or switching the first drug is not a cascade. Neither are lev
 **Clozapine:** count neutrophils weekly for the first 6 months. At 38.5 °C or more, interrupt it and check the count<span class="study-source-link"> (Clozaril label, 2025)</span>.
 
 - **Mild, 1,000 to 1,499/µL:** continue, and repeat the count within 24 hours. Then count three times a week until 1,500.
-- **Moderate, 500 to 999/µL:** interrupt it, count daily, and call the hematologist.
+- **Moderate, 500 to 999/µL:** interrupt it, count daily, and call the hematologist. With known benign ethnic neutropenia continue it, and count three times a week.
 - **Severe, below 500/µL:** discontinue it.
 
 Clozapine can also cause sialorrhea, seizures, sustained tachycardia and anticholinergic effects.
@@ -349,7 +349,7 @@ Avoid indomethacin, ketorolac, meperidine and the laxative mineral oil. Lactulos
 | Drug | Avoid, and what instead |
 |---|---|
 | Sulfonylureas | **Avoid all**, as first or second line, unless safer drugs are out of reach.<br>If needed, glipizide: glimepiride and glyburide bring long hypoglycemia. |
-| Sliding-scale insulin | **Avoid** it without basal insulin: add basal insulin. |
+| Sliding-scale insulin | **Avoid** it without basal insulin: add basal insulin.<br>If the scale called for no insulin in 24 to 48 hours, just stop it. |
 | Systemic estrogen | **Do not start** it; consider stopping.<br>Vaginal, low-dose: first-line to prevent recurrent urinary infection. |
 | Nonselective oral NSAIDs | **Avoid** long use, or short use with a corticosteroid, anticoagulant or antiplatelet, unless nothing else works and he can take gastroprotection. |
 
@@ -380,8 +380,8 @@ With an NSAID he cannot do without, a proton pump inhibitor or misoprostol makes
 | **Below 60** | Gabapentin, pregabalin |
 | **20 to 59** | Dofetilide |
 | **Below 50** | Cimetidine, famotidine, nizatidine |
-| **15 to 50** | Rivaroxaban, edoxaban |
-| **Below 30** | Enoxaparin, ciprofloxacin, colchicine, immediate-release tramadol |
+| **15 to 50** | Rivaroxaban in atrial fibrillation (not in acute thrombosis), edoxaban |
+| **Below 30** | Enoxaparin (not below 15), ciprofloxacin, colchicine, immediate-release tramadol<br>Below an eGFR of 10: neither colchicine nor tramadol |
 | **15 to 29** | TMP-SMX |
 
 **Levetiracetam** and **gabapentin** can build up on an unchanged dose, when an acute illness such as diarrhea lowers his clearance. He may become sleepy and unsteady.
@@ -461,7 +461,7 @@ Prescribe the lowest dose that works. A low thiazide dose often lowers pressure 
 - **Osteoarthritis:** gentle exercise, and weight loss if overweight. First a topical NSAID for the knee and hand, not the hip. Next, this chapter tries acetaminophen, while the [osteoarthritis chapter](?chapter=52s&focus=full)<span class="study-source-link"> (p. 787)</span> and ACR<span class="study-source-link"> (2026)</span> prefer an oral NSAID. Give the NSAID with caution: other illness can make it more toxic.
 - **Regular acetaminophen:** check liver enzymes, above all at 3 g a day.
 - **Neuropathic pain:** instead of a tricyclic, consider an SNRI, a gabapentinoid (not with an opioid), or topical lidocaine or capsaicin<span class="study-source-link"> (AGS, 2025)</span>.
-- **Bacteriuria without specific urinary symptoms:** do not treat. Screen for it and treat it before a urologic procedure with expected mucosal bleeding ([Urinary Tract Infections](?chapter=106s&focus=full)).
+- **Bacteriuria without specific urinary symptoms, fever or unstable circulation:** do not treat. Screen for it and treat it before a urologic procedure with expected mucosal bleeding ([Urinary Tract Infections](?chapter=106s&focus=full)).
 
 <p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard pp. 302–304</a>, <a href="?chapter=22#p311">311–315</a>; <a href="?chapter=52#p787">Ch. 52 p. 787</a>; <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>; <a href="?chapter=79#p1225">Ch. 79 p. 1225</a>; AGS Beers Criteria, 2023 (Intent of Criteria, Tables 2, 3); AGS Beers Alternatives, 2025; AGS Choosing Wisely, revised 2015; O'Mahony et al., Eur Geriatr Med, 2023 (STOPP/START v3); O'Mahony et al., Age Ageing, 2015 (STOPP/START v2); ACR osteoarthritis guideline summary, 2026; ACR and Arthritis Foundation osteoarthritis guideline, 2019; ESC heart failure guideline, 2026; <a href="?chapter=22#p307">Hazzard p. 307</a></p>
 
@@ -608,7 +608,7 @@ A tube is linked to agitation, physical and chemical restraint, and worse pressu
 |---|---|---|
 | Prescribing cascade | A side effect is misread as a new disease and gets its own drug.<br>Consider another drug, a lower dose or stopping the culprit. | <span class="study-source-link"><a href="?chapter=22#p304">p. 304</a>, <a href="?chapter=22#p306">p. 306</a></span> · <span class="exam-chip">2023, 2022</span> |
 | Hydralazine-induced lupus | Joint pain and a pericardial rub are the clue.<br>The risk is highest above 200 mg/day. | <span class="study-source-link"><a href="?chapter=101#p1625">Ch. 101, p. 1625</a>, Harrison 22e, p. 2835</span> · <span class="exam-chip">2022</span> |
-| Clozapine blood counts | Weekly counts in the first 6 months. Agranulocytosis in about 1% to 2%.<br>Neutrophils 1,000 to 1,499/µL: mild, continue.<br>500 to 999/µL: moderate, interrupt it.<br>Below 500/µL: severe, discontinue it. | <span class="study-source-link"><a href="?chapter=60#p928">Ch. 60, p. 928</a>, <a href="?chapter=61#p946">Ch. 61, p. 946</a>, Clozaril label, 2025</span> · <span class="exam-chip">2021</span> |
+| Clozapine blood counts | Weekly counts in the first 6 months. Agranulocytosis in about 1% to 2%.<br>Neutrophils 1,000 to 1,499/µL: mild, continue.<br>500 to 999/µL: moderate, interrupt it, but continue with known benign ethnic neutropenia.<br>Below 500/µL: severe, discontinue it. | <span class="study-source-link"><a href="?chapter=60#p928">Ch. 60, p. 928</a>, <a href="?chapter=61#p946">Ch. 61, p. 946</a>, Clozaril label, 2025</span> · <span class="exam-chip">2021</span> |
 
 ### Drugs to avoid
 

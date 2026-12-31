@@ -309,7 +309,7 @@ Clinical diagnosis of neurodegenerative disorders can be difficult and requires 
 | **Nonfluent variant primary progressive aphasia** | Apraxic speech, agrammatism | Tau | Left inferior frontal gyrus atrophy |
 | **Semantic variant primary progressive aphasia** | Loss of word meaning, multimodal agnosia, surface dyslexia | TDP-43 | Left anterior temporal lobe atrophy |
 | **Logogenic variant primary progressive aphasia** | Impaired word retrieval and repetition, phonologic errors, poor comprehension | Amyloid β and tau | Atrophy of left posterior superior temporal gyrus, middle temporal gyrus, inferior parietal lobule |
-| **Corticobasal syndrome (CBD)** | Asymmetric parkinsonism, rigidity and dystonia, alien limb | Tau (CBD and PSP) | Perirolandic atrophy |
+| **Corticobasal syndrome (CBD)** *[sic — the syndrome is CBS; corticobasal degeneration, CBD, is one of its causes, Alzheimer disease another (Harrison 22e, p. 3488)]* | Asymmetric parkinsonism, rigidity and dystonia, alien limb | Tau (CBD and PSP) | Perirolandic atrophy |
 | **Progressive supranuclear palsy (PSP)** | Early falls, impaired vertical gaze, axial rigidity | Tau (PSP and CBD) | Dorsal midbrain atrophy with dilated third ventricle—“hummingbird sign” |
 
 > *[Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" — see text, p. 987.] [Row "Logogenic variant": the book's own text, p987, gives logopenic.] [lvPPA "poor comprehension": the book's own text, p987, specifies impaired syntactic comprehension.] [MSA "T2 pontomedullary hyperintensity": the book's own text, p986, and Harrison 22e, p3549, place the hot cross bun sign in the pons.]*

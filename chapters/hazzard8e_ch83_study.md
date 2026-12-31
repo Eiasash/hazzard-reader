@@ -421,7 +421,7 @@ Cognitively intact patients have the right to stop dialysis. Before stopping:
 
 1. Make sure that it does not come from **depression** or a burden that can be eased.
 2. Document that he can decide.
-3. Involve his family and friends.
+3. If he agrees, involve his family and friends.
 4. Arrange palliative or hospice care.
 
 **In Israel**, a patient who can decide may refuse dialysis even if he is not a dying patient, and no proxy decides in his place (<a href="#israeli-context">Israeli context</a>).
@@ -481,7 +481,7 @@ Monitor phosphate, 25-hydroxyvitamin D and PTH. If phosphate is high, start with
 | High phosphate and high calcium | A binder **without calcium**: sevelamer or lanthanum.<br>Calcium acetate and calcitriol can raise calcium further. |
 | Low 25-hydroxyvitamin D | **Cholecalciferol or ergocalciferol.**<br>If PTH does not respond, consider tertiary hyperparathyroidism. |
 | Severe, progressive PTH rise<br>stage 4 or 5, not on dialysis | **Calcitriol** may be used, with great care, if vitamin D supplements fail.<br>Watch for high calcium **and** high phosphate.<br>In milder disease before dialysis, calcitriol is not routine<span class="study-source-link"> (KDIGO, 2017)</span>. |
-| PTH still high on dialysis<br>phosphate controlled | A **calcimimetic** or parathyroidectomy.<br>A calcimimetic can lower calcium. More active vitamin D can raise it. |
+| PTH still high on dialysis<br>phosphate controlled | A **calcimimetic**, or parathyroidectomy when drugs fail.<br>A calcimimetic can lower calcium. More active vitamin D can raise it. |
 
 **Alendronate is contraindicated below an eGFR of 35 mL/min.**
 
@@ -768,7 +768,7 @@ Angioplasty at the origin needs a **stent**. Reserve surgery for complex anatomy
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Starting or trying chronic dialysis | An early start, at a GFR of 10 to 15, is no better than waiting until 7.<br>A trial usually lasts 4 to 6 weeks.<br>Uremic symptoms may take as long as 3 to 4 weeks to clear. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1293">p. 1293</a></span> |
-| A patient who asks to stop dialysis | Rule out depression and burdens that can be eased.<br>Document that he can decide; involve family and friends.<br>Cognitively intact patients have the right to stop. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a>, <a href="?chapter=83#p1297">p. 1297</a></span> · <span class="exam-chip">2023</span> |
+| A patient who asks to stop dialysis | Rule out depression and burdens that can be eased.<br>Document that he can decide; if he agrees, involve family and friends.<br>Cognitively intact patients have the right to stop. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a>, <a href="?chapter=83#p1297">p. 1297</a></span> · <span class="exam-chip">2023</span> |
 | Survival on dialysis in advanced age | Octogenarians and nonagenarians: 54% are alive after 1 year.<br>Nursing home residents: 87% die or lose function within 1 year. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> |
 | Bones and crystals on dialysis | Older patients have more bone pain, fractures and calcification.<br>Vitamin C is metabolized to oxalate, which dialysis clears poorly. Crystal arthritis can follow. | <span class="study-source-link"><a href="?chapter=83#p1295">p. 1295</a>, Harrison 22e, p. 2962</span> · <span class="exam-chip">2026, 2024</span> |
 | Anemia of chronic kidney disease | Anemia often develops at a GFR around 35 mL/min.<br>**Exam:** hemoglobin target near 11.5 g/dL.<br>**Now (KDIGO):** on an erythropoiesis-stimulating agent (ESA), below 11.5 g/dL. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a>, KDIGO 2026</span> |
@@ -816,7 +816,7 @@ Angioplasty at the origin needs a **stent**. Reserve surgery for complex anatomy
 
 - **Blood pressure, diuretics, polypharmacy, and lifestyle:** **Hypertension** affects **80%–85%** of CKD patients. Titrate ACEIs or ARBs to the **highest tolerated dose** in proteinuric CKD without causing hypotension; refractory edema in advanced CKD often requires higher loop-diuretic doses or adding a **thiazide diuretic**. **Polypharmacy** raises all-cause mortality and cardiovascular events—deprescribe unnecessary drugs and adjust renal doses recognizing creatinine-based eGFR overestimation. **Moderate-intensity exercise** may slow eGFR decline in sedentary older adults (note muscle-mass changes shift creatinine without changing true GFR), and **smoking cessation** slows progression.
 - **Kidney-protective pharmacotherapy (SGLT2 inhibitors, MRAs, GLP-1 RAs):**
-  - **SGLT2 inhibitors** (empagliflozin, dapagliflozin): Recommended at **eGFR ≥20 mL/min/1.73 m²** (typically on background RAAS blockade) and continued until kidney replacement therapy, transplant, or recurrent side effects (yeast vaginitis, UTIs, **euglycemic ketoacidosis**). Expect an **initial hemodynamic eGFR dip of 3–6 mL/min** in the first weeks; added benefits include **HbA1c reduction 0.5%–1%** (at higher eGFR), **BP drop 3–4 / 1–2 mm Hg**, **weight loss 3–4 kg**, lower **hyperkalemia** risk on RAAS blockers, slight hemoglobin rise, higher plasma magnesium, and lower **uric acid** (reduced gout risk).
+  - **SGLT2 inhibitors** (empagliflozin, dapagliflozin): Recommended at **eGFR ≥20 mL/min/1.73 m²** (typically on background RAAS blockade) and continued until kidney replacement therapy, transplant, or recurrent side effects (yeast vaginitis, UTIs). Stop at the first suspicion of **euglycemic ketoacidosis**, whatever the glucose. Expect an **initial hemodynamic eGFR dip of 3–6 mL/min** in the first weeks; added benefits include **HbA1c reduction 0.5%–1%** (at higher eGFR), **BP drop 3–4 / 1–2 mm Hg**, **weight loss 3–4 kg**, lower **hyperkalemia** risk on RAAS blockers, slight hemoglobin rise, higher plasma magnesium, and lower **uric acid** (reduced gout risk).
   - **Mineralocorticoid receptor antagonists (MRAs):** Counteract aldosterone escape on RAAS blockade to cut hyperfiltration, proteinuria, and fibrosis (monitor potassium). **Finerenone** (nonsteroidal MRA) has RCT support in diabetic kidney disease (**FIDELIO-DKD**), whereas spironolactone CKD data are mainly observational.
   - **GLP-1 receptor agonists:** Lower albuminuria, stabilize eGFR, reduce blood pressure and weight (preventing adaptive FSGS), and cut cardiovascular risk; the **2024 FLOW trial** showed **semaglutide** significantly reduced CKD progression in diabetes with CKD (echoing post hoc renal benefits in LEADER, AWARD-7, REWIND, and AMPLITUDE-O).
   - **Risk of stopping therapy:** A 2024 cohort study (mostly adults aged **≥70** with stage 3a CKD) found that stopping SGLT2 inhibitors or GLP-1 RAs for **≥180 days** was associated with higher mortality, heart-failure hospitalization, and cardiovascular events—continue unless a compelling reason requires stopping.
@@ -897,7 +897,7 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 אדם כשיר רשאי להשאיר **הנחיות רפואיות מקדימות** או למנות מיופה כוח בכתב בפני 2 עדים חסרי אינטרס (הנחיות: לאחר מידע רפואי לפי סעיף 32). תוקף המסמכים הוא 5 שנים וניתן להאריכו לתקופות נוספות של עד 5 שנים (סעיפים 30–39).
 
-במחלוקת הפונה לוועדה מוסדית (סעיפים 45–47), שומרים על חיי המטופל באמצעי לא רציף ככל הניתן (סעיף 22), ומטפל המתנגד מטעמי מצפון או שיקול דעת מעביר את הטיפול לאחר (סעיף 56).
+במחלוקת שהובאה לוועדה מוסדית, או שידוע שמישהו מתכוון להביא אותה לשם (סעיפים 45–47), שומרים על חיי המטופל באמצעי לא רציף ככל הניתן (סעיף 22), ומטפל המתנגד מטעמי מצפון או שיקול דעת מעביר את הטיפול לאחר (סעיף 56).
 
 *מקור מחוץ להזארד: חוק החולה הנוטה למות, תשס״ו–2005 (נוסח עדכני 21.01.2024), והנחיות הוועדה הארצית (11.08.2016).*
 

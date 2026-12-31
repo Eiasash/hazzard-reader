@@ -75,7 +75,7 @@ When TBG or its binding changes, a healthy gland keeps free T4 normal. So measur
 | The gland itself | Lithium<br>Interferon-α, interleukin-2<br>Thalidomide: less. | It releases more hormone or less. |
 | More TBG | Estrogens, tamoxifen, acute hepatitis<br>Also raloxifene, methadone, heroin, clofibrate, fluorouracil, capecitabine, mitotane | Total T4 is high, free T4 and TSH normal. |
 | Less TBG | Androgens, anabolic steroids (danazol), glucocorticoids, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
-| Looser binding to TBG | High-dose furosemide or aspirin, heparin<br>Also phenytoin, carbamazepine, sulfonylureas, fenclofenac, meclofenamate | Free T4 stays normal. |
+| Looser binding to TBG | High-dose furosemide or aspirin, heparin<br>Also phenytoin, carbamazepine, sulfonylureas, fenclofenac, meclofenamate | Free T4 stays normal. Under heparin it can read falsely high: repeat it later. |
 | Less T4 becomes T3 | Amiodarone, propylthiouracil, corticosteroids | T3 is lower. |
 | False result | High-dose biotin | Tests read falsely high or low. If they do not fit the patient, repeat with a test biotin does not disturb, if available. |
 
@@ -157,7 +157,7 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 | **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis, so less is absorbed. | **Exam:** Asked which added drug may call for more levothyroxine because less is absorbed, the paper credited calcium carbonate. It also credited iron and esomeprazole. Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>. |
 | **Faster liver breakdown: TSH rises** | Phenobarbital, rifampin, phenytoin, carbamazepine, sertraline | He may need a higher dose. |
 | **More binding globulin (TBG): TSH rises** | Estrogens, tamoxifen, hepatitis | Without a working gland he may need a higher dose. |
-| **Less TBG: TSH falls** | Androgens, chronic liver disease, nephrotic syndrome, severe systemic illness | The same dose is now too much: atrial fibrillation. |
+| **Less TBG: TSH falls** | Androgens, chronic liver disease, nephrotic syndrome, severe systemic illness | The same dose is now too much: atrial fibrillation.<br>In nephrotic syndrome TSH can also rise, because the hormone is lost in the urine: test it<span class="study-source-link"> (ATA, 2014)</span>. |
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1546">Hazzard p. 1546</a>; <a href="?chapter=98#p1547">Hazzard pp. 1547–1548</a>, <a href="?chapter=98#p1551">1551–1553</a>; <a href="?chapter=85#p1335">Ch. 85 p. 1335</a>; Harrison 22e, p. 3032; ATA hypothyroidism guideline, 2014; Eltroxin (levothyroxine) label (New Zealand), 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a9564119e3f03b2dcc342926,mcq-73208d3bcb5312abed0b44aa">Asked 2x · 2025, 2024</a></p>
@@ -293,7 +293,7 @@ A normal gland pauses and recovers (**Wolff-Chaikoff effect**). With Hashimoto t
 
 Checkpoint inhibitors (pembrolizumab, nivolumab) and tyrosine kinase inhibitors (sunitinib) can cause a painless, destructive thyroiditis. He is thyrotoxic for weeks, then often hypothyroid. Of those who become thyrotoxic on a checkpoint inhibitor about **90%** do not recover full thyroid function. Repeat the tests every 4 to 6 weeks. Before levothyroxine, test **morning cortisol**: his adrenal may fail too<span class="study-source-link"> (SITC, 2021)</span>.
 
-For severe thyrotoxic symptoms give a short course of propranolol, 20 to 40 mg three or four times daily<span class="study-source-link"> (Harrison 22e)</span>, not methimazole.
+For severe thyrotoxic symptoms of a thyroiditis give a short course of propranolol, 20 to 40 mg three or four times daily<span class="study-source-link"> (Harrison 22e)</span>, not methimazole.
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1547">1547–1552</a>; Harrison 22e, pp. 3039–3040; ETA amiodarone thyroid dysfunction guideline (Bartalena et al.), 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9a15ea73b528886155ee992,mcq-9bddccff96cb66a3829e208c,mcq-02bd4d5ac321fb03ca1d5e62,mcq-614440aa6ac525d6d42ed6f2,mcq-0a415167188590e1dbe27db6">Asked 5x · 2026, 2025, 2024, 2022, 2021</a></p>
@@ -325,7 +325,7 @@ The ultrasound report should list all these signs. The table decides on the need
 | Abnormal neck nodes | Yes |
 | Solid hypoechoic ≥1 cm | Yes<br>Now: if only mildly hypoechoic, with no other risk sign, over 1.5 cm<span class="study-source-link"> (ETA, 2023)</span> |
 | Solid isoechoic or hyperechoic ≥1.5 cm | Yes<br>Now: with no risk sign, over 2 cm<span class="study-source-link"> (ETA, 2023)</span> |
-| Mixed cystic-solid or spongiform ≥2 cm | FNA or observation<br>Now: entirely spongiform, no FNA<span class="study-source-link"> (ETA, 2023)</span> |
+| Mixed cystic-solid or spongiform ≥2 cm | FNA or observation<br>High-risk signs in the solid part: FNA from 1 cm<span class="study-source-link"> (ATA, 2015)</span><br>Now: entirely spongiform, no FNA<span class="study-source-link"> (ETA, 2023)</span> |
 | Purely cystic | No |
 | Under 1 cm | No, if the neck nodes are normal |
 
@@ -385,7 +385,7 @@ Most thyroid cancers are papillary. The incidence rises with age and peaks at 65
 | Type | How you recognize it | Treatment |
 |---|---|---|
 | Papillary or follicular | Most take up radioactive iodine. | Surgery at any age, by an experienced surgeon. |
-| Medullary | It comes from C-cells. They lack the sodium-iodide symporter, so radioactive iodine has no effect.<br>Calcitonin and carcinoembryonic antigen (CEA) follow residual disease. | Total thyroidectomy, and *RET* germline testing for every patient.<br>With a *RET* mutation, exclude pheochromocytoma before the surgery (Harrison).<br>External radiation can be considered for extensive nodal or local disease in the neck.<br>Tyrosine kinase inhibitors are for progressive systemic disease. |
+| Medullary | It comes from C-cells. They lack the sodium-iodide symporter, so radioactive iodine has no effect.<br>Calcitonin and carcinoembryonic antigen (CEA) follow residual disease. | Total thyroidectomy, and *RET* germline testing for every patient.<br>With a *RET* mutation, or while the result is still open, exclude pheochromocytoma before the surgery (Harrison; ATA, 2015).<br>External radiation can be considered for extensive nodal or local disease in the neck.<br>Tyrosine kinase inhibitors are for progressive systemic disease. |
 | Anaplastic | A neck mass that grows fast, at a mean age of 65.<br>Often there is a multinodular goiter or a past papillary cancer. | Surgery, radiation and chemotherapy have limited benefit. Median survival is 5 months.<br>Palliative care joins the team. |
 | Lymphoma | It also grows fast, usually in Hashimoto thyroiditis.<br>Ultrasound shows an asymmetrical pseudocystic pattern.<br>Diagnose by large-needle (core needle) or surgical biopsy, not FNA. | Radiation and chemotherapy work better than in anaplastic cancer.<br>No thyroidectomy. |
 
@@ -460,7 +460,7 @@ Some patients need radioactive iodine for residual disease in the neck or spread
 |---|---|---|
 | Ultrasound signs of a risky nodule | Low echogenicity, irregular margins, taller than wide, microcalcifications, or vessels inside. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2025</span> |
 | Thyroid nodule: aspiration indicated | Abnormal neck nodes, or a solid hypoechoic nodule of 1 cm or more: fine-needle aspiration (FNA).<br>Solid isoechoic or hyperechoic: 1.5 cm or more. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
-| Thyroid nodule: aspiration optional | Mixed cystic-solid or spongiform, 2 cm or more: FNA or observation. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
+| Thyroid nodule: aspiration optional | Mixed cystic-solid or spongiform, 2 cm or more, without high-risk signs: FNA or observation. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
 | Thyroid nodule: aspiration not needed | Purely cystic, or under 1 cm with normal neck nodes: not required. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
 
 Figure 98-5 (p. 1555): what to do after each fine-needle aspiration result of a thyroid nodule.

@@ -91,7 +91,7 @@ If the culture taken before the first dose grows nothing and there are no pus ce
 
 Dysuria without bacteriuria in a sexually active woman: think of a sexually transmitted infection, without pus cells (Hazzard) and above all with them<span class="study-source-link"> (Harrison 22e, p. 1100)</span>. If the history fits, test for chlamydia, gonorrhea, trichomonas, herpes and HIV.
 
-After treatment, send no urinalysis or culture: her symptoms show whether it worked.
+After treatment, send no urinalysis or culture: her symptoms show whether it worked. Only if there was blood, test the urine once more to see that it is gone.
 
 ## No symptoms: who still gets a urine culture
 
@@ -192,7 +192,7 @@ She fell, eats less, functions worse or behaves differently, without warning or 
 2. **Active monitoring:** fluids, vital signs and complaints at set times, and a rule for calling the doctor. If possible, consider holding diuretics or antipsychotics.
 3. If symptoms persist without another cause, perform a urine dipstick. Leukocyte esterase stands for white cells, nitrite for bacteria.
 4. If leukocyte esterase and nitrite are both negative, stop. If either is positive, send urinalysis and culture and **wait for the result**.
-5. If both come back positive, consider a short course only if she is no better. If the antibiotic changes nothing, UTI is unlikely.
+5. If both come back positive, the book considers a short course only if she is no better. If the antibiotic changes nothing, UTI is unlikely. **Now:** without fever or a urinary sign, no antibiotic: observe her and look for another cause<span class="study-source-link"> (IDSA, 2019)</span>.
 
 A positive dipstick proves nothing: nitrite can be positive in harmless colonization, and is negative with organisms other than Enterobacterales.
 
@@ -328,7 +328,7 @@ At home you may start with a fluoroquinolone tablet alone. Before any other empi
 
 **After an earlier resistant culture**, avoid the drug that the organism resisted.
 
-Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier culture that resisted these drugs<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four equal choices, beside these three.
+Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier culture that resisted these drugs<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four choices, beside these three. In septic shock take one that covers at least 90% of the local bacteria.
 
 **Aminoglycosides** are usually avoided, above all in kidney disease or hearing loss, because they can harm both. The risk is very low when they are given for only 48 to 72 hours.
 
@@ -360,7 +360,7 @@ Most of these studies left out catheters, severe sepsis, immunosuppression, absc
 **Harm from nitrofurantoin and fluoroquinolones**
 
 - **Nitrofurantoin for months:** breathlessness grows slowly, with a cough. **Exam:** low saturation, fine crackles on both sides (2021). It can also harm liver and nerves. Think of the drug and stop it. Prolonged use risks pulmonary fibrosis, so avoid it as long-term prevention.
-- **Brown urine** from nitrofurantoin itself is harmless. Continue if she improves and has no bloody urine, no signs of liver disease and no hemolysis. With G6PD deficiency the drug can cause hemolysis, which also darkens the urine: then stop it at once<span class="study-source-link"> (nitrofurantoin label, 2024; Harrison 22e, pp. 801, 1178)</span>.
+- **Brown urine** from nitrofurantoin itself is harmless. Continue if she improves and has no bloody urine, no signs of liver disease and no hemolysis. With G6PD deficiency the drug can cause hemolysis, which also darkens the urine. Do not start it in known deficiency; with hemolysis stop it at once<span class="study-source-link"> (nitrofurantoin label, 2024; Harrison 22e, pp. 801, 1178)</span>.
 - **Fluoroquinolone and the QT interval:** she faints, and the ECG shows a long QT. Do not add it to amiodarone, an antipsychotic or another QT-prolonging drug.
 - **Fluoroquinolone, other harms:** tendon pain or a ruptured tendon; rupture or dissection of the aorta; low or high glucose; confusion, hallucinations or anxiety; peripheral neuropathy; colitis from *Clostridioides difficile*. In simple cystitis, use it only when nothing else fits.
 - **Ciprofloxacin with tizanidine:** her blood pressure falls and she is drowsy. The two are contraindicated together.
@@ -373,7 +373,7 @@ Most of these studies left out catheters, severe sepsis, immunosuppression, absc
 | She also takes | What happens, and what to do |
 |---|---|
 | **A sulfonylurea** | She is confused and sweating from hypoglycemia. Measure glucose at once.<br>Measure glucose more often during the course, and consider stopping the sulfonylurea. Metformin may continue with normal kidney function. |
-| **Warfarin** | The INR rises and she may bleed. Avoid the pair when possible, otherwise monitor INR closely<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>Usually cut warfarin by at least 50% for the whole course. |
+| **Warfarin** | The INR rises and she may bleed. Avoid the pair when possible, otherwise monitor INR closely<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>The book usually cuts warfarin by at least 50% for the whole course. Now: the INR decides each dose, during the course and after it. |
 | **An ACE inhibitor or ARB** | Potassium rises when creatinine clearance is low, also with sacubitril-valsartan.<br>Use with caution and check potassium<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Phenytoin** | Phenytoin toxicity becomes more likely. Avoid TMP-SMX with phenytoin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 
@@ -458,7 +458,7 @@ Antimicrobial-coated catheters delay colonization, but in a trial two types did 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
+| Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days (monohydrate/macrocrystals). Macrocrystals alone need 3 or 4 doses a day. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
 | Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
 | Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
 | Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
@@ -573,14 +573,14 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 | **Simple cystitis — women (first-line)** | Nitrofurantoin 100 mg BID | 5 days | Avoid if early pyelonephritis suspected |
 | **Simple cystitis — women (first-line)** | TMP-SMX DS BID | 3 days | Avoid if prior UTI within 3 months or ≥20% local sulfa resistance |
 | **Simple cystitis — women (first-line)** | Fosfomycin 3 g | Single dose | Lower efficacy; avoid if early pyelonephritis suspected |
-| **Simple cystitis — women (first-line)** | Pivmecillinam 400 mg BID | 5 days | Lower efficacy; avoid if early pyelonephritis suspected |
+| **Simple cystitis — women (first-line)** | Pivmecillinam 400 mg BID; against ESBL bacteria three times a day<span class="study-source-link"> (IDSA, 2026)</span> | 5 days | Lower efficacy; avoid if early pyelonephritis suspected |
 | **Simple cystitis — women (second-line)** | Fluoroquinolones | Per agent | Reserve as second-line option in women |
 | **Simple cystitis — men (first-line)** | Nitrofurantoin 100 mg BID | 7 days | Afebrile bladder-confined cystitis only |
 | **Simple cystitis — men (first-line)** | TMP-SMX 160/800 mg BID | 7 days | First-line option in afebrile men |
 | **Simple cystitis — men (first-line)** | Fluoroquinolones | 5–7 days | Listed among first-line male cystitis options |
 | **Simple cystitis — men (first-line)** | β-lactams (amoxicillin-clavulanate, cefaclor, or cefpodoxime) | 7 days | Listed among first-line male cystitis options |
 | **Pyelonephritis / febrile male cystitis / complicated UTI** | Ciprofloxacin 500 mg BID | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
-| **Pyelonephritis / febrile male cystitis / complicated UTI** | Levofloxacin 750 mg daily | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | Levofloxacin 750 mg daily; every 48 hours at CrCl 40 to 49 | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
 | **Pyelonephritis / febrile male cystitis / complicated UTI** | TMP-SMX DS BID | 14 days; now 7 if she improves<span class="study-source-link"> (IDSA, 2025)</span> | Obtain urine culture and check renal function.<br>Hospitalize if unable to take oral drugs. |
 | **Pyelonephritis / febrile male cystitis / complicated UTI** | β-lactam + initial IV or IM ceftriaxone dose | 10–14 days; now 7 if she improves, with less evidence for oral β-lactams<span class="study-source-link"> (IDSA, 2025)</span> | Less efficacious than fluoroquinolones or TMP-SMX |
 
@@ -704,7 +704,7 @@ Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated
 
 <details class="study-self-check" data-check-key="106s:recall-11"><summary>Which important TMP/SMX interactions should be recognized?</summary>
 
-<strong>Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs:</strong> TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [<a href="?chapter=106#p1709">p. 1709</a>]. Monitor INR closely and in most cases cut warfarin by at least 50% for the entire course [<a href="?chapter=106#p1711">p. 1711</a>]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).
+<strong>Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs:</strong> TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [<a href="?chapter=106#p1709">p. 1709</a>]. Monitor INR closely and let it decide the warfarin dose. The book in most cases cuts it by at least 50% for the entire course [<a href="?chapter=106#p1711">p. 1711</a>]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).
 
 </details>
 

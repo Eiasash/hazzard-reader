@@ -131,7 +131,7 @@ Ask community-dwelling adults about falls in the **past 12 months**. Also check 
 |---|---|---|
 | One mild fall, with normal gait and balance | Low | Education about falls and exercise<br>Reassessment every year |
 | One mild fall, with a gait speed **below 0.8 m/s** or another problem of gait or balance | Intermediate | **Strength and balance exercise** |
-| A fall with any one of these:<br>an injury that needed medical treatment<br>2 or more falls in the past 12 months<br>known frailty<br>unable to get up without help for at least an hour<br>suspected loss of consciousness | High | **Full multifactorial assessment**, even when he walks normally |
+| A fall with any one of these:<br>an injury that needed medical treatment<br>2 or more falls in the past 12 months<br>known frailty<br>unable to get up without help for at least an hour (NICE: for any time)<br>suspected loss of consciousness | High | **Full multifactorial assessment**, even when he walks normally |
 
 <p class="section-sources">Sources: World Falls Guidelines, Age Ageing 2022; NICE guideline NG249 (falls, 2025, rec 1.1.4)</p>
 
@@ -219,7 +219,7 @@ A patient with recurrent falls and no obvious problem of balance or mobility can
 
 One cause is cardioinhibitory **carotid sinus hypersensitivity**: carotid sinus massage stops the heart for 3 seconds or longer.
 
-When the patient also has unexplained dizziness, syncope or falls, a **pacemaker** reduces drop attacks, syncope and falls. A positive carotid sinus massage without symptoms does not call for a pacemaker.
+When the patient also has unexplained dizziness, syncope or falls, a **pacemaker** reduces drop attacks, syncope and falls. A positive carotid sinus massage without symptoms does not call for a pacemaker. **Now:** pacing is considered for frequent fainting that comes without warning<span class="study-source-link"> (ESC, 2018)</span>.
 
 A **carotid bruit** is something else. It does not make this diagnosis, and it forbids the test. Carotid sinus massage is also not done with carotid occlusion or heart block, or after a recent stroke or myocardial infarction.
 
@@ -281,7 +281,7 @@ Walking alone, or strength training without balance exercises, is of uncertain v
 
 Give frail patients closer supervision or a smaller group<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Early in a program they are likely to overestimate their balance.
 
-Exercise alone also works in Parkinson disease and in cognitive impairment. It does not lower falls in two groups:
+Exercise alone also works in Parkinson disease and in cognitive impairment. In advanced Parkinson disease, or with marked cognitive impairment, it needs specialist supervision, or falls may rise<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Exercise alone does not lower falls in two groups:
 
 - Long-term stroke survivors. **Now:** after a stroke, balance exercises or tai chi are advised to lower falls<span class="study-source-link"> (AHA/ASA, 2026)</span>
 - Patients recently discharged from hospital, in whom one home program **raised falls by 43%**; they may need education or other measures added to the exercise
@@ -435,7 +435,7 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 
 ### Risk factors for falls
 
-- **How balance works:** Position sense travels by fast Ia and Ib fibers in the dorsal columns to the cerebellum. The vestibular system senses the position and acceleration of the head through cranial nerve VIII. Vision is the third sense that keeps us upright.
+- **How balance works:** Position sense travels by fast Ia and Ib fibers in the dorsal columns to the thalamus and the cortex; other tracts inform the cerebellum. The vestibular system senses the position and acceleration of the head through cranial nerve VIII. Vision is the third sense that keeps us upright.
   - In the brain, the frontal cortex plans, starts and carries out movement. The basal ganglia help to start and suppress it, the cerebellum corrects errors, and the brainstem helps to hold posture.
   - The corticospinal and vestibulospinal tracts carry the messages to the muscles.
 - **Additional drug and metabolic culprits:** Review **anticonvulsants**, **opioids**, **over-the-counter older antihistamines**, and orthostasis-provoking agents (**alpha-blockers**, **nitrates**, **diuretics**). In diabetic patients taking **metformin**, remember **vitamin B12 deficiency** as a reversible cause of peripheral neuropathy.
@@ -459,7 +459,7 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
   - **Visual field confrontation** is insensitive; refer to ophthalmology for suspected field defects or corrected visual acuity **worse than 20/40**.
 - **Targeted ancillary testing and specialist referrals:**
   - *Peripheral neuropathy:* Check vitamin B12, fasting glucose or HbA1c, and SPEP with serum free light chains or UPEP (plus thiamine if suspected).
-  - *Neuroimaging and syncope workup:* Image the brain for acute/subacute gait change, vascular Parkinsonism, or suspected **normal-pressure hydrocephalus (NPH)**—noting NPH often presents without the full classic triad, with gait impairment as the most common feature (confirm with pre-/post-lumbar puncture gait assessment).
+  - *Neuroimaging and syncope workup:* Image the brain for acute/subacute gait change, vascular Parkinsonism, or suspected **normal-pressure hydrocephalus (NPH)**—noting NPH often presents without the full classic triad, with gait impairment as the most common feature (watch the gait before and after a lumbar puncture; no improvement does not exclude NPH).
   - Order spinal imaging for suspected cervical myelopathy (lower-extremity spasticity plus bowel/bladder, sensory, or upper-limb deficits), ECG/ambulatory monitoring/echocardiography for syncope, EEG for suspected seizures, and tilt-table testing or monitored carotid sinus massage for unclear reflex syncope.
   - *Referrals:* Refer to **neurology/movement disorders** for Parkinsonism—especially "Parkinson plus" signs (early severe postural instability, autonomic failure, or ataxia suggesting **multiple system atrophy**; impaired vertical gaze initiation suggesting **progressive supranuclear palsy**)—or significant Parkinsonism with cognitive impairment (except late-stage Alzheimer disease). Refer to **ENT** for persistent vertigo/nystagmus, **orthopedics** for severe joint deformity, and **podiatry** for foot deformities or footwear issues.
 
@@ -527,7 +527,7 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 | **History** | Obtain witnesses' reports and describe the area where the patient was found |
 | **History** | Check whether an assistive device or human assistance was being used |
 | **History** | Review all prescription and OTC medications taken in the past 24 hours and any recent illnesses |
-| **History (CT indicated)** | Check for anticoagulant, NSAID, aspirin, antiplatelet use, or known coagulopathy (head CT recommended; NICE does not count aspirin alone) |
+| **History (CT indicated)** | Check for anticoagulant, NSAID, aspirin, antiplatelet use, or known coagulopathy (Ham's: head CT recommended. NICE: consider it after a head injury, but not for an NSAID or aspirin alone) |
 | **History (CT indicated)** | Check for acute behavioral change, increasing confusion, lethargy, vomiting, or headache (head CT recommended) |
 | **Notification / verification** | Notify healthcare proxy if patient desires or lacks decision-making capacity |
 | **Notification / verification** | Verify advance directive: act per expressed wishes if present; otherwise transfer to ED, evaluate in clinic, or observe per provider recommendation |

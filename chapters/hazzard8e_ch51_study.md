@@ -200,15 +200,15 @@ From age 75 a healthy person can take vitamin D without a blood test<span class=
 
 | The drug | Dose, effect, trap |
 |---|---|
-| **Alendronate** | 70 mg by mouth once a week.<br>She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. After the tablet she must sit or stand for 30 minutes.<br>It halves fractures of hip and vertebra.<br>Not below an eGFR of 35 mL/min, and not with an esophageal stricture. Also not with dysphagia, esophagitis, gastritis, duodenitis, a peptic ulcer or upper gastrointestinal bleeding, now or recently<span class="study-source-link"> (STOPP, 2023)</span>. |
+| **Alendronate** | 70 mg by mouth once a week.<br>She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. After the tablet she must sit or stand for 30 minutes and until she has eaten.<br>It halves fractures of hip and vertebra.<br>Not below an eGFR of 35 mL/min, and not with an esophageal stricture. Also not with dysphagia, esophagitis, gastritis, duodenitis, a peptic ulcer or upper gastrointestinal bleeding, now or recently<span class="study-source-link"> (STOPP, 2023)</span>. |
 | **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth.<br>Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone.<br>Not at 30 mL/min or below. |
-| **Zoledronic acid** | 5 mg IV once a year.<br>Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%).<br>Fever and aches may follow. Not below 35 mL/min. |
+| **Zoledronic acid** | 5 mg IV once a year.<br>Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%).<br>Fever and aches may follow. Not below 35 mL/min: before each infusion calculate the creatinine clearance with her weight (Cockcroft-Gault). |
 | **Denosumab** | 60 mg subcutaneously every 6 months. **Never miss a dose.**<br>Vertebral fractures fall by 68%, hip fractures by 40%.<br>Below 30 mL/min or on dialysis denosumab can drop the calcium severely. |
 | **Teriparatide** | 20 mcg subcutaneously every day. At most 2 years.<br>It builds bone. Vertebral fractures fall by 65%, others by 53%.<br>Not together with a bisphosphonate. |
 | **Abaloparatide** | 80 mcg subcutaneously every day, at most 2 years.<br>It builds bone too. Vertebral fractures fall by 86%, others by 43%. |
 | **Romosozumab** | 210 mg subcutaneously once a month. At most 12 months.<br>It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows.<br>Not after an infarction or a stroke. |
 | **Raloxifene** | 60 mg by mouth every day.<br>It protects only the vertebra (30% to 55% fewer fractures).<br>It can cause deep vein thrombosis: not after an earlier clot<span class="study-source-link"> (UK guideline, 2024)</span>. Usually not over age 70, because more may die of stroke<span class="study-source-link"> (Harrison 22e, p. 3303)</span>. |
-| **Ibandronate** | 150 mg by mouth once a month, or 3 mg IV every 3 months.<br>It protects only the vertebra, by about half. |
+| **Ibandronate** | 150 mg by mouth once a month, fasting and upright for 60 minutes, or 3 mg IV every 3 months.<br>It protects only the vertebra, by about half. |
 
 Other adverse effects of each drug:
 
@@ -229,7 +229,7 @@ Other adverse effects of each drug:
 
 **After the bone builder** an antiresorptive must follow, or the gain is lost.
 
-**No teriparatide** in Paget disease, after radiation, with bone metastases, prostate cancer or lymphoma, with a high calcium, with an alkaline phosphatase that you cannot explain, or in severe kidney failure. She must be able to inject herself every day.
+**No teriparatide** in Paget disease, after radiation, with bone metastases, prostate cancer or lymphoma, with a high calcium, with an alkaline phosphatase that you cannot explain, or in severe kidney failure. She, or a trained caregiver, must be able to give the injection every day.
 
 **Romosozumab** beats alendronate: hip fractures are 38% fewer. The American label forbids it within a year after an infarction or a stroke, the UK guideline after any earlier one.
 
@@ -237,7 +237,7 @@ Other adverse effects of each drug:
 
 ### Renal impairment, a short life, and estrogen
 
-**Renal impairment:** no alendronate or zoledronic acid below 35 mL/min, and no risedronate at 30 or below. Below 30 mL/min or on dialysis denosumab can drop the calcium severely. Measure PTH, calcium and 25(OH)D first, and calcium often afterwards. Correct a low calcium before any of these drugs.
+**Renal impairment:** no alendronate or zoledronic acid below 35 mL/min, and no risedronate at 30 or below. Below 30 mL/min or on dialysis denosumab can drop the calcium severely. Measure PTH, calcium and 25(OH)D first, and calcium every week for the first month, then every month. Correct a low calcium before any of these drugs.
 
 **A short life is no reason to wait:** above age 70 alendronate protects after 8 months.
 
@@ -270,7 +270,7 @@ In all others judge the risk first, with FRAX and a scan. On prednisone a T-scor
 
 **Now:** below 10 mg of prednisone she takes 10 mg a day in all, until she is well.
 
-In a severe illness, or when the patient vomits, even a patient above 10 mg needs more: hydrocortisone 100 mg IV or IM, at once<span class="study-source-link"> (European and American endocrine societies, 2024)</span>.
+In a severe illness, or when the patient vomits, even a patient above 10 mg needs more: hydrocortisone 100 mg IV or IM, at once. She goes to the hospital if the vomiting goes on or the pressure falls<span class="study-source-link"> (European and American endocrine societies, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p769">Hazzard p. 769</a>; <a href="?chapter=97#p1532">Ch. 97, p. 1532</a>; ACR, 2022; ECTS, 2024; ESE and Endocrine Society, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0dd3353be9d7e981544cb1cf">Asked 1x · 2026</a></p>
@@ -348,7 +348,7 @@ First ask what she can still do and how long she may live. But a hip fracture ta
 | Teriparatide | 20 mcg a day, at most 2 years (osteosarcoma in animals). Israel allows 3 years if risk stays high.<br>For a T-score below −3.5, or a fracture with a T-score below −2.5.<br>Then an antiresorptive. | <span class="study-source-link"><a href="?chapter=51#p774">p. 774</a>, <a href="?chapter=51#p776">p. 776</a></span> · <span class="exam-chip">2024</span> |
 | Romosozumab | 210 mg subcutaneously once a month, at most 12 months.<br>Do not start within a year of a myocardial infarction or stroke.<br>Against alendronate, hip fractures were 38% lower. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> |
 | Bone loss on glucocorticoids | Usually at 7.5 mg a day or more for over 3 months, mostly in the first 6 months.<br>Now: assess risk from 2.5 mg a day. | <span class="study-source-link"><a href="?chapter=51#p769">p. 769</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg IV or IM at once, also above 10 mg. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
+| Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg IV or IM at once, also above 10 mg. To the hospital if it goes on or the pressure falls. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
 
 ### Basics
 
@@ -474,8 +474,8 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 | **Anabolic lifetime duration** | Lists 2-year limits separately for teriparatide and abaloparatide. | Specifies a **2-year combined lifetime cap** inclusive of both teriparatide and abaloparatide. It notes that post-marketing surveillance found **no** increased human osteosarcoma and that the boxed warning was removed (still use caution after external beam radiation). **Now:** the FDA dropped the 2-year limit for teriparatide<span class="study-source-link"> (Harrison 22e, p. 3308)</span>; Israel allows up to 3 years at high risk |
 
 - **Bisphosphonate trial evidence and administration:**
-  - In FIT (2,027 postmenopausal women), weekly alendronate reduced clinical vertebral fractures by **55%** (ARR **2.7%**), hip fractures **51%**, and wrist fractures **48%**. In VERT (2,458 women), risedronate cut new vertebral fractures **59%** and nonvertebral **39%**. In HORIZON-PFT, yearly zoledronic acid 5 mg cut clinical vertebral fractures **77%**, hip **41%**, and nonvertebral **25%**; in HORIZON-RFT (men and women after hip fracture), it cut vertebral fractures **55%**, nonvertebral **29%**, and mortality **28%**.
-  - Take oral bisphosphonates on an empty stomach with a full glass of water (about **240 mL**), remaining upright and fasting **30–60 minutes**; avoid oral bisphosphonates in uncontrolled GERD (use IV zoledronic acid or denosumab). Common AEs include gastritis, abdominal pain, myalgias/arthralgias, and hypocalcemia.
+  - In FIT (2,027 postmenopausal women), daily alendronate (equal to 70 mg weekly) reduced clinical vertebral fractures by **55%** (ARR **2.7%**), hip fractures **51%**, and wrist fractures **48%**. In VERT (2,458 women), risedronate cut new vertebral fractures **41%** (Ham's prints 59%) and nonvertebral **39%**. In HORIZON-PFT, yearly zoledronic acid 5 mg cut clinical vertebral fractures **77%**, hip **41%**, and nonvertebral **25%**; in HORIZON-RFT (men and women after hip fracture), it cut vertebral fractures **55%**, nonvertebral **29%**, and mortality **28%**.
+  - Take oral bisphosphonates on an empty stomach with a full glass of water (about **240 mL**), remaining upright and fasting **30–60 minutes** (ibandronate always 60); avoid oral bisphosphonates in uncontrolled GERD (use IV zoledronic acid or denosumab). Common AEs include gastritis, abdominal pain, myalgias/arthralgias, and hypocalcemia.
 - **Bisphosphonate extensions and drug holidays:** Continue oral bisphosphonates up to **5 years** and IV up to **3 years**, then reassess risk.<br><br>In **FLEX** (10 vs 5 years alendronate), continued therapy cut clinical vertebral fractures (**RR 0.45**, 95% CI 0.24–0.85) with less bone loss. In the **HORIZON extension** (6 vs 3 years zoledronic acid), placebo BMD fell slightly (staying above pretreatment baseline) with no other significant fracture differences (Ham's). The UK guideline<span class="study-source-link"> (2024)</span> counts fewer vertebral fractures on X-ray in the HORIZON women who went on for 3 years after the first 3.<br><br>A drug holiday may last **up to 5 years** with monitoring every **2–4 years** (DXA, fracture risk, or BTMs); restart empirically by 5 years or earlier for a new fragility fracture, rising risk/BTMs, or significant BMD loss (or extend >5 years if risk and BMD stay stable).
 - **Denosumab duration, CKD, and rebound:** The **FREEDOM extension** supports up to **10 years** of continuous denosumab, and denosumab is approved for men at high fracture risk on **androgen deprivation therapy**. Common AEs include myalgias/arthralgias, eczema, cellulitis, and UTIs. Though not contraindicated by CrCl, use cautiously in severe CKD (renal osteodystrophy; monitor serum calcium closely at **CrCl <30 mL/min**). In an open-label trial (Sølling et al.), **zoledronic acid after long-term denosumab did not fully prevent** rebound bone turnover and bone loss—supporting continuous therapy (indefinitely when CKD precludes bisphosphonates) or careful transition rather than any drug holiday.
 - **Anabolic comparisons and sequencing:** In **ACTIVE**, **abaloparatide** (~60% homology to PTHrP/PTH) cut vertebral fractures **86%** and nonvertebral **43%** with **fewer hypercalcemia events** than teriparatide (80% vertebral, 28% nonvertebral); in older men, abaloparatide increased lumbar spine BMD **8.5%** and total hip **2.1%**. In **FRAME**, 12 months of **romosozumab** followed by denosumab cut vertebral fractures **75%** (nonvertebral 25%, nonsignificant); in **ARCH** vs alendronate, it cut vertebral fractures **48%** and nonvertebral **19%** but showed an imbalance in serious CV events (MI, stroke, CV death). Follow-on denosumab after 24 months of teriparatide produced continued BMD gains at all sites over 24 months.

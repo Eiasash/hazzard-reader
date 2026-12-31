@@ -161,7 +161,7 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 |---|---|
 | Cannot fall asleep | **Ramelteon 8 mg**<br>Dizziness, but no significant withdrawal.<br>An option in America<span class="study-source-link"> (AGS, 2025)</span>, not recommended in Europe<span class="study-source-link"> (European guideline, 2023)</span>. |
 | Wakes and lies awake | **Low-dose doxepin 3 mg, at most 6 mg**<br>Not within 3 hours of a meal.<br>Above 6 mg/day, strongly anticholinergic.<br>**No doxepin** with severe urinary retention, untreated narrow-angle glaucoma, or an MAO inhibitor in the past two weeks. |
-| Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>.<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions. |
+| Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>.<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions: no lemborexant with a moderate or strong inhibitor; daridorexant only 25 mg with a moderate one, none with a strong one. |
 | Depression | **Trazodone from 25 mg after food**<br>Standing pressure falls.<br>Priapism.<br>Low sodium: new confusion, weakness, falls. |
 | Depression, weight gain welcome | **Mirtazapine from 7.5 mg**<br>More appetite and weight.<br>Half-life 31 to 39 hours: drowsy by day. |
 
@@ -169,7 +169,7 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 
 **Suvorexant: narcolepsy, driving, Alzheimer dementia**
 
-Suvorexant is contraindicated in narcolepsy and can impair driving<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
+Suvorexant is contraindicated in narcolepsy and can impair driving<span class="study-source-link"> (Belsomra label, 2025)</span>. Lemborexant and daridorexant are contraindicated in narcolepsy too<span class="study-source-link"> (Brazilian guideline, 2023)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
 
 In mild-to-moderate Alzheimer dementia, suvorexant added about half an hour of sleep and shortened the time awake, but patients woke just as often<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
@@ -301,7 +301,7 @@ CPAP (continuous positive airway pressure) is the first treatment. It improves s
 
 CPAP modestly lowers blood pressure in hypertensive patients and supports sinus rhythm after atrial fibrillation cardioversion. Large trials have not shown fewer cardiovascular events, but adherence was poor.
 
-**After a year only 50% to 70% still use it.** An early visit, clear expectations, humidified air and a comfortable mask each help a little. An automatic machine (APAP) finds the right pressure without a night in the laboratory.
+**After a year only 50% to 70% still use it.** An early visit, clear expectations, humidified air and a comfortable mask each help a little. In many patients an automatic machine (APAP) finds the right pressure without a night in the laboratory.
 
 **What goes wrong on CPAP**
 
@@ -339,13 +339,13 @@ If he cannot tolerate CPAP, modest treatments together may be enough.
 
 **Exam:** No drug is approved for sleep apnea.
 
-**Now:** Tirzepatide 10 or 15 mg once a week, with diet and exercise, is approved for moderate-to-severe OSA in adults with obesity<span class="study-source-link"> (Zepbound label, 2026)</span>.
+**Now:** Tirzepatide 10 or 15 mg once a week, reached in steps from 2.5 mg, with diet and exercise, is approved for moderate-to-severe OSA in adults with obesity<span class="study-source-link"> (Zepbound label, 2026)</span>.
 
 ### Central apnea in heart failure, and obesity-hypoventilation
 
 First improve the treatment of the heart failure itself<span class="study-source-link"> (Harrison 22e, p. 2282)</span>. Then start with CPAP. If central events go on, oxygen at night may be added. Many patients need a machine with two pressures and a back-up rate (bilevel).
 
-**Exam:** no adaptive servo-ventilation when the ejection fraction is below 45%, because mortality rose. With a preserved ejection fraction it can ease symptoms.
+**Exam:** no adaptive servo-ventilation when the ejection fraction is below 45%, because mortality rose (the trial took 45% or less). With a preserved ejection fraction it can ease symptoms.
 
 **Now:** with a reduced ejection fraction, the American guideline allows adaptive servo-ventilation only in experienced centers with close follow-up<span class="study-source-link"> (AASM, 2025)</span>. The European one advises against it when central apnea predominates<span class="study-source-link"> (ESC, 2026)</span>.
 
@@ -453,7 +453,7 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 | Drug group | Dose, and when |
 |---|---|
 | **Alpha-2-delta (α2δ) ligands: first** | Gabapentin enacarbil 600–1,200 mg<br>Gabapentin 100–1,800 mg<br>Pregabalin: start with 50–75 mg<span class="study-source-link"> (DGN, 2024)</span>, up to 300 mg<br>Lower the dose in kidney disease. |
-| **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> |
+| **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg, immediate-release<br>Rotigotine patch<br>Pramipexole (immediate-release tablets only) from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> |
 | **Levodopa: only as needed** | Carbidopa/levodopa 25/100 to 25/200 mg, for infrequent symptoms. The German guideline keeps to 100 mg of levodopa<span class="study-source-link"> (DGN, 2024)</span>. |
 | **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg in Hazzard; the German guideline says not to use it, because it can bring augmentation<span class="study-source-link"> (DGN, 2024)</span><br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg; start with 2.5–5 mg in the evening<span class="study-source-link"> (Ham's 8e, p. 364)</span> |
 | **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>.<br>Doses: clonazepam 0.25–2 mg, temazepam 15–30 mg. |
@@ -556,7 +556,7 @@ Melatonin at the right hour can be added to light or replace it, with less evide
 | Iron in restless legs syndrome (RLS) | Exam: give iron at a ferritin below 75 mcg/L, usually by mouth.<br>Now: also at a transferrin saturation below 20%.<br>Ferritin above 75 to 100: IV only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
 | First drugs for restless legs | Alpha-2-delta ligands such as gabapentin are favored.<br>Magnesium is not a treatment for restless legs. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a>; DGN, 2024</span> · <span class="exam-chip">2024</span> |
 | Gabapentinoids for restless legs | Gabapentin enacarbil 600 to 1,200 mg a day (Harrison: 300 to 600 mg).<br>Gabapentin 100 to 1,800 mg a day.<br>Pregabalin 300 mg a day (Harrison: 150 to 450 mg). Start with 50 to 75 mg<span class="study-source-link"> (DGN, 2024)</span>. | <span class="study-source-link"><a href="?chapter=44#p653">p. 653</a></span> |
-| Dopamine agonists in restless legs | Ropinirole 0.25 to 4 mg, 2 hours before bed.<br>Pramipexole 0.125 to 0.5 mg, 2–3 hours before bed.<br>Augmentation (symptoms come earlier in the day, grow stronger, or spread to the arms and trunk): 2% to 15% a year on long-acting agents. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> |
+| Dopamine agonists in restless legs | Ropinirole 0.25 to 4 mg, immediate-release, 2 hours before bed.<br>Pramipexole (immediate-release tablets only) 0.125 to 0.5 mg, 2–3 hours before bed.<br>Augmentation (symptoms come earlier in the day, grow stronger, or spread to the arms and trunk): 2% to 15% a year on long-acting agents. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> |
 | Periodic limb movement disorder (PLMD) | At least 15 movements an hour on polysomnography, with disturbed sleep or daytime sleepiness. Exclude RLS, RBD, narcolepsy and untreated sleep apnea.<br>Up to 45% of older adults have the movements, often without symptoms. | <span class="study-source-link"><a href="?chapter=44#p651">p. 651</a>, <a href="?chapter=44#p652">p. 652</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–663</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Tables 44-6</a>–<a href="?chapter=44#book-table-44-9">44-9</a>; <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>.; Harrison 22e, p. 2280</p>
@@ -633,9 +633,9 @@ Melatonin at the right hour can be added to light or replace it, with less evide
 **Iron testing and supplementation protocol:** Obtain an **early morning fasting iron panel** (ferritin, iron, TIBC, % transferrin saturation) and hold oral iron **24–48 hours** before testing or retesting so results reflect baseline stores. <br><br>For oral therapy, give **ferrous sulfate 325 mg once daily** with **vitamin C 100–200 mg** on an empty stomach (twice-daily dosing raises **hepcidin**, reducing absorption and worsening constipation); recheck ferritin in **3–4 months** targeting **100 ng/mL**. Because iron effects take **1–3 months**, bridge with another agent if needed. <br><br>For IV iron (preferred at ferritin **75–100 ng/mL**), choose slower-releasing formulations (**ferric carboxymaltose**, **LMW iron dextran**, **ferumoxytol**) over IV iron sucrose or gluconate.
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>RLS iron replacement protocol (From Ham's 8e, p. 364)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Ferritin 75 to 100 ng/mL: IV iron only. Otherwise: oral iron absorbed (ferritin ≤75 ng/mL or TSAT <20%)?
-yes: Ferrous sulfate 325 mg once daily with fasting vitamin C 100–200 mg
-no: Slower-releasing IV iron (for ferritin 75–100 ng/mL, where oral iron is poorly absorbed)
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Ferritin above 75 and up to 100 ng/mL: slower-releasing IV iron only, because oral iron is poorly absorbed. Otherwise: ferritin ≤75 ng/mL or TSAT <20%?
+yes: Ferrous sulfate 325 mg once daily with fasting vitamin C 100–200 mg, or IV iron
+no: No iron
 Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect takes 1–3 months)</code></pre>
 
 - **Managing augmentation, opioids, and TOMAC:**
@@ -647,7 +647,7 @@ Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect tak
 
 | Class / modality | Examples | Indications | Benefits | Risks / considerations |
 | --- | --- | --- | --- | --- |
-| **Alpha-2-delta ligands** | Gabapentin, gabapentin enacarbil, pregabalin | First-line for chronic persistent RLS | Effective symptom relief; no augmentation risk | Dizziness, sedation; dose adjustment in renal impairment |
+| **Alpha-2-delta ligands** | Gabapentin, gabapentin enacarbil, pregabalin | First-line for chronic persistent RLS | Effective symptom relief; lower augmentation risk | Dizziness, sedation; dose adjustment in renal impairment |
 | **Dopamine agonists** | Pramipexole, ropinirole, rotigotine patch | Not recommended; conditional for short-term use | Rapid symptom relief | Augmentation and impulse control disorders with long-term use |
 | **Iron supplementation** | Oral ferrous sulfate, IV ferric carboxymaltose | Oral or IV if ferritin <75 ng/mL or transferrin sat <20%; IV if ferritin 75–100 ng/mL | Addresses brain iron deficiency | IV preferred for ferritin 75–100 ng/mL; monitor iron indices to avoid overload |
 | **Opioids (low-dose)** | Methadone, extended-release oxycodone | Refractory RLS | Effective in severe cases | Dependence, sedation; careful monitoring; check QTc interval for methadone |
@@ -731,7 +731,7 @@ Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect tak
 ### Narcolepsy
 
 - **Types and geriatric recognition:** **Type 1** (with cataplexy, usually within 4–5 years of sleepiness onset, occasionally decades later) shows **reduced CSF hypocretin**, whereas **Type 2** (no cataplexy) has normal CSF hypocretin. Diagnosis lags **5–15 years**, and up to **50%** of cases go undiagnosed. Although primary symptoms often soften with age, **secondary narcolepsy** in older adults can result from neurodegenerative disease, brain tumors, head trauma, or autoimmune disease.
-- **MSLT interpretation with aging:** Preceded by overnight PSG (to confirm adequate sleep and exclude OSA), stopping wake-promoting, sedating, and REM-altering drugs (most antidepressants) **2 weeks** beforehand. **Mean sleep latency ≤8 min** with **≥2 sleep-onset REM periods (SOREMPs)** supports narcolepsy, though older age naturally **increases sleep latency** and **decreases SOREMPs**.
+- **MSLT interpretation with aging:** Preceded by overnight PSG (to confirm adequate sleep and exclude OSA), and by stopping wake-promoting, sedating, and REM-altering drugs (most antidepressants) **2 weeks** beforehand, tapered and only when that is safe. **Mean sleep latency ≤8 min** with **≥2 sleep-onset REM periods (SOREMPs)** supports narcolepsy, though older age naturally **increases sleep latency** and **decreases SOREMPs**.
 - **Pharmacotherapy cautions:**
   - **Modafinil (100–400 mg/day, once or twice daily)** and **armodafinil (150–250 mg once daily):** Older adults have higher plasma concentrations, and adults **>45 years** may develop tachycardia, palpitations, and elevated blood pressure.
   - **Methylphenidate and amphetamines:** In one study, initiation carried a **40% increased risk of cardiovascular events** (highest for ventricular arrhythmia and stroke/TIA) during the **first 30 days**, with no elevated risk at 180 or 365 days.

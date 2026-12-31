@@ -212,7 +212,9 @@ It must not be irritable bowel syndrome (IBS), and loose stools are rare without
 
 ### Irritable bowel syndrome (IBS) with constipation
 
-**IBS with constipation needs pain** at least 1 day a week for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome V criteria, 2026</span>), with two or more of these: a link to defecation, rarer stools, harder stools. Over 25% of stools are types 1 and 2, under 25% types 6 and 7.
+**IBS with constipation needs pain** at least 1 day a week for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome V criteria, 2026</span>), with two or more of these: a link to defecation, a change in how often, a change in stool form.
+
+On the days with an abnormal stool over 25% of stools are types 1 and 2, under 25% types 6 and 7.
 
 In older people, diagnose IBS only by exclusion and after many years of symptoms.
 
@@ -337,7 +339,7 @@ Do not give an older patient phenolphthalein, castor oil, soapsuds enemas or mag
 | **Psyllium** | Adds bulk; of the fibers the guideline looked at, the only one that appears effective<span class="study-source-link"> (AGA/ACG, 2023)</span>.<br>1 teaspoon up to 3 times a day, at least 2 hours apart from other drugs<span class="study-source-link"> (Metamucil label)</span>. | Bloating and gas.<br>Impaction if he drinks little. |
 | **Other bulk fibers** | Calcium polycarbophil: 2 to 4 tablets once a day.<br>Methylcellulose: 1 teaspoon up to 3 times a day, with less bloating. | Bran tablets may reduce the absorption of iron and calcium.<br>Impaction with any bulk laxative if he drinks little. |
 | **Lactulose or sorbitol** | Lactulose is a sugar (disaccharide) that is not absorbed. Colonic bacteria ferment it, and the products draw water.<br>Sorbitol is equally effective and cheaper.<br>15 to 30 mL once or twice a day, acting in 24 to 48 hours. | Sweet taste, gas, cramps that pass. |
-| **Polyethylene glycol** | Osmotic, not a fiber: it draws water into the bowel.<br>Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets a day. | Leakage, because it is potent. |
+| **Polyethylene glycol** | Osmotic, not a fiber: it draws water into the bowel.<br>Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets of Movicol a day. | Leakage, because it is potent. |
 | **Senna** | Stimulates the nerve plexus of the bowel wall (myenteric plexus).<br>At bedtime, acting in 8 to 12 hours. | **Melanosis coli**, cramps. |
 | **Bisacodyl** | A stimulant activated by brush border enzymes, not through cholecystokinin. Bacteria activate its relative, sodium picosulfate.<br>The tablet acts overnight, in 6 to 12 hours<span class="study-source-link"> (Dulcolax label)</span>.<br>The book gives bisacodyl 5 to 10 mg by mouth up to 3 times a week.<br>The guideline gives bisacodyl or picosulfate daily for 4 weeks or less, or as rescue<span class="study-source-link"> (AGA/ACG, 2023)</span>. | Cramps, leakage.<br>Rectal burning with daily suppositories. |
 | **Glycerin suppository** | Stimulates the rectum locally, in 5 to 45 minutes. | Rectal irritation. |
@@ -402,7 +404,7 @@ Naldemedine belongs to the same group.
 | --- | --- | --- |
 | Lubiprostone | Opens type-2 chloride channels | 24 micrograms twice daily.<br>Nausea and diarrhea.<br>**Chest tightness** within 30 to 60 minutes of the first dose, which may recur with the next<span class="study-source-link"> (Amitiza label, 2026)</span>. |
 | Linaclotide and plecanatide | Activate guanylate cyclase C | Diarrhea.<br>Plecanatide: 3 mg by mouth once daily<span class="study-source-link"> (Trulance label, §2.1)</span>.<br>Linaclotide lacks trials in older people. |
-| Prucalopride | Stimulates 5-HT4 receptors | **Stop at once if mood or behavior changes.**<br>Creatinine clearance below 30 mL/min: 1 mg once daily<span class="study-source-link"> (Motegrity label, 2025)</span>. |
+| Prucalopride | Stimulates 5-HT4 receptors | **Stop at once if mood or behavior changes.**<br>Creatinine clearance below 30 mL/min: 1 mg once daily; on dialysis avoid it<span class="study-source-link"> (Motegrity label, 2025)</span>. |
 | Tenapanor | Blocks the sodium-hydrogen exchanger NHE3 | Its effect in older people is unknown.<br>Tenapanor was tested in IBS with constipation. |
 
 For opioid constipation the American guideline makes no recommendation on lubiprostone or prucalopride<span class="study-source-link"> (AGA, 2019)</span>.
@@ -419,7 +421,7 @@ Emptying the bowel can set off a vasovagal reaction, with fainting, vomiting and
 | --- | --- | --- |
 | **Large, firm mass in the rectum** | Clear it **by hand**, with local anesthetic gel if needed. | Enema<br>**The book:** A phosphate enema after clearing by hand. In renal impairment use tap water, not regular phosphate enemas.<br>**Now:** No sodium phosphate enemas in older adults<span class="study-source-link"> (Ham's 8e, 2027)</span>. |
 | **Loaded colon with obstruction** | Daily **oil retention enemas**, such as arachis oil. No laxative by mouth yet. | Obstruction gone: tap-water enemas, as below. |
-| **Loaded colon, toilet in reach** | No obstruction: daily tap-water enemas until no more stool comes, **together with** polyethylene glycol, 0.5 to 2 L or 2 to 3 sachets a day.<br>Use it with caution if he may aspirate<span class="study-source-link"> (GoLYTELY label)</span>. | Maintenance laxative |
+| **Loaded colon, toilet in reach** | No obstruction: daily tap-water enemas until no more stool comes, **together with** polyethylene glycol, 0.5 to 2 L or 2 to 3 sachets of Movicol a day.<br>Use it with caution if he may aspirate<span class="study-source-link"> (GoLYTELY label)</span>. | Maintenance laxative |
 | **Loaded colon, stairs to toilet** | No obstruction: slowly, with higher-dose senna plus lactulose or sorbitol. | Maintenance laxative |
 
 ## After an impaction: keep the bowel clear
@@ -499,7 +501,7 @@ For an uncomplicated case: no ischemia, peritonitis or significant pain, and a c
 
 **The book:** 1 to 2 mg intravenously or subcutaneously.
 
-**Now:** 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>.
+**Now:** 2 mg intravenously over 3 to 5 minutes, with heart and breathing monitored and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>.
 
 With partial or no response a second dose may be tried.
 
@@ -560,7 +562,7 @@ After deflation alone a volvulus comes back in **45% to 71%** of patients<span c
 | Laxative with the best evidence | Polyethylene glycol (PEG) is Level 1 in adults.<br>Lactulose and psyllium are Level 2.<br>The evidence for senna and bisacodyl is poor. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a></span> · <span class="exam-chip">2024</span> |
 | Lactulose and sorbitol | Sugars that are not absorbed. Colonic bacteria split lactulose.<br>15 to 30 mL once or twice daily. They act in 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> · <span class="exam-chip">2021</span> |
 | Senna and bisacodyl dose | Senna 20 mg daily was safe over age 80. It acts in 8 to 12 hours.<br>Bisacodyl: 5 to 10 mg by mouth up to 3 times a week.<br>Now: bisacodyl daily for 4 weeks or less, or as rescue. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a>, <a href="?chapter=87#p1373">p. 1373</a></span> |
-| Polyethylene glycol dose | Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets a day.<br>In one trial 1 L (8 sachets) a day for 3 days resolved the impaction in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
+| Polyethylene glycol dose | Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets of Movicol a day.<br>In one trial 1 L (8 sachets) a day for 3 days resolved the impaction in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
 | Laxative side effects | Senna: melanosis coli.<br>Oral mineral oil: lipoid pneumonia.<br>Phosphate enema: high phosphate in renal impairment. Now: no sodium phosphate enema in older adults.<br>Magnesium hydroxide: high magnesium. | <span class="study-source-link"><a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, Ham's 8e, 2027</span> · <span class="exam-chip">2024, 2023</span> |
 | Suppositories and enemas | Suppository: push it in far enough to stay. The right depth for a suppository is about 2.5 cm. It acts in 5 to 45 minutes.<br>Tap water, 500 mL, is the safest regular enema. No soapsuds. | <span class="study-source-link"><a href="?chapter=87#p1367">p. 1367</a>, <a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
 | Biofeedback for dyssynergia | In a single trial, 80% improved, versus 22% on laxatives.<br>It is not feasible in significant cognitive impairment. | <span class="study-source-link"><a href="?chapter=87#p1371">p. 1371</a></span> |
@@ -597,7 +599,7 @@ After deflation alone a volvulus comes back in **45% to 71%** of patients<span c
 |---|---|---|
 | Ogilvie syndrome on x-ray | Cecum of 10 cm or more. Air in the rectum suggests it.<br>Imaging, usually CT, must still exclude a blockage.<br>Ischemia and perforation risk rises beyond 10 to 12 cm or 6 days. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2024</span> |
 | Ogilvie syndrome: order of steps | First nothing by mouth, a flatus tube (rectal tube), and potassium and magnesium.<br>Then neostigmine, then endoscopic decompression.<br>Polyethylene glycol only after the dilatation has resolved, against recurrence. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2023, 2022</span> |
-| Neostigmine dose | 1 to 2 mg intravenously or subcutaneously, once mechanical obstruction is excluded.<br>Now after at most 72 hours of failed care: 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
+| Neostigmine dose | 1 to 2 mg intravenously or subcutaneously, once mechanical obstruction is excluded.<br>Now after at most 72 hours of failed care: 2 mg intravenously over 3 to 5 minutes, with heart and breathing monitored and atropine ready. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
 | When to hold neostigmine (not give it) | Absolute: mechanical obstruction of the bowel or urinary tract, or hypersensitivity to it.<br>Relative: recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer or beta-blockers; renal insufficiency (ASGE, 2020). | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a> · ASGE 2020 (neostigmine dosing in the Test yourself card on Ogilvie syndrome).</p>
@@ -845,7 +847,7 @@ no: Trial bulk fiber (titrate weekly, drink 30 mL/kg/day, and space 1 h before o
 
 <details class="study-self-check" data-check-key="87s:recall-10"><summary>How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?</summary>
 
-<strong>Diagnose at cecal ≥10 cm</strong> [<a href="?chapter=87#p1362">p. 1362</a>]. Megacolon in mechanical obstruction is ≥12 cm [<a href="?chapter=84#p1310">p. 1310</a>]. Chronic dilatation is >6.5 cm [<a href="?chapter=87#p1365">p. 1365</a>]. Treat with NPO/flatus/K+/Mg2+, <strong>neostigmine 1–2 mg IV or SC</strong> [<a href="?chapter=84#p1311">p. 1311</a>], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with cardiovascular monitoring. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.
+<strong>Diagnose at cecal ≥10 cm</strong> [<a href="?chapter=87#p1362">p. 1362</a>]. Megacolon in mechanical obstruction is ≥12 cm [<a href="?chapter=84#p1310">p. 1310</a>]. Chronic dilatation is >6.5 cm [<a href="?chapter=87#p1365">p. 1365</a>]. Treat with NPO/flatus/K+/Mg2+, <strong>neostigmine 1–2 mg IV or SC</strong> [<a href="?chapter=84#p1311">p. 1311</a>], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with monitoring of heart and breathing. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.
 
 </details>
 

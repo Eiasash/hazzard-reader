@@ -1030,7 +1030,7 @@
       },
       {
         "title": "Israeli Dying Patient Act",
-        "mnemonic": "Six months makes 'dying', two weeks makes 'final': never pull the plug, but you may skip the next cycle.",
+        "mnemonic": "Six months makes 'dying', failed systems and two weeks make 'final': never pull the plug, but you may skip the next cycle.",
         "groups": [
           {
             "title": "",
@@ -8946,7 +8946,7 @@
             "title": "",
             "items": [
               "The visual loss that matters most is reduced contrast sensitivity. Asked in 2023.",
-              "A wide base with the eyes on the feet means diabetic neuropathy. Asked in 2021.",
+              "A wide base with the eyes on the feet means lost position sense, as in diabetic neuropathy or vitamin B12 deficiency. Asked in 2021.",
               "Trap: it is easy to check only the knees. Weak knee extension matters in the community. In a care home, check ankle dorsiflexion too."
             ]
           }
@@ -9771,7 +9771,7 @@
             "title": "",
             "items": [
               "A paraplegic patient with an unstageable sacral injury fits complex nursing. Asked in 2022.",
-              "An unstable medical state or a stage 3 or 4 pressure injury qualifies.",
+              "An unstable medical state that needs no general hospital qualifies, and so does a stage 3 or 4 pressure injury.",
               "So do prolonged intravenous treatment, complex respiratory care, permanent dialysis, actively treated cancer, and transfusions more than once a month.",
               "A gastrostomy (PEG) or a catheter is not on the list.",
               "A patient with rehabilitation potential does not fit this ward. A patient on prolonged ventilation does not fit it either."
@@ -11759,7 +11759,7 @@
           {
             "title": "",
             "items": [
-              "A cooperative stroke patient with cognitive impairment starts now. Acute infection, delirium, unstable circulation or a hidden fracture waits. Asked in 2022."
+              "A cooperative stroke patient with cognitive impairment starts now. A severe acute infection, delirium, unstable circulation or a hidden fracture waits. Asked in 2022."
             ]
           }
         ],
@@ -11999,7 +11999,7 @@
             "items": [
               "A painful hemiplegic shoulder needs good positioning and early exercise against contractures. A sling is for a subluxed shoulder. Avoid overhead pulleys. Asked in 2020.",
               "Aspiration can be silent. No cough does not mean a safe swallow. Asked in 2020.",
-              "Trap: do not treat spasticity in the leg unless it disturbs function and hurts. The stiff leg helps the patient stand."
+              "Trap: do not treat spasticity in the leg unless it disturbs walking or hurts. The stiff leg helps the patient stand."
             ]
           }
         ],
@@ -13914,7 +13914,7 @@
           {
             "title": "",
             "items": [
-              "A wide base with the eyes on the feet is diabetic neuropathy, not Parkinson disease. Asked in 2021."
+              "A wide base with the eyes on the feet is lost position sense, as in diabetic neuropathy, not Parkinson disease. Asked in 2021."
             ]
           }
         ],
@@ -14217,7 +14217,7 @@
       },
       {
         "title": "Acute stroke reperfusion",
-        "mnemonic": "Lyse early, pull late: alteplase within 4.5 hours. Later, pull the clot if tissue can still be saved.",
+        "mnemonic": "Lyse early, pull early: alteplase within 4.5 hours, and the clot out without waiting. After 6 hours, pull it if tissue can still be saved.",
         "page": "966–970",
         "groups": [
           {
@@ -14328,7 +14328,7 @@
             "title": "",
             "items": [
               "Thunderclap headache gets a CT first. If it is negative and suspicion stays high, do a lumbar puncture. Now: not routinely after a negative CT done within 6 hours of onset and reported by a radiologist.",
-              "Weeks later, unsteady gait, incontinence and poor memory suggest hydrocephalus. The next step is a lumbar puncture. Asked in 2023.",
+              "Weeks later, unsteady gait, incontinence and poor memory suggest hydrocephalus. When the CT shows no new blood, the next step is a lumbar puncture. Asked in 2023.",
               "Trap: pain behind the eye can be the early warning of a posterior communicating aneurysm."
             ]
           }
@@ -14685,7 +14685,7 @@
             "title": "",
             "items": [
               "In an older patient, slurred speech and choking suggest ALS that starts in the bulbar muscles.",
-              "Electromyography confirms the diagnosis.",
+              "Electromyography supports the diagnosis. A normal one does not exclude it.",
               "Riluzole extends survival and delays the need for ventilation.",
               "Look both ways: about 50% of patients with ALS develop frontotemporal symptoms. About 15% with frontotemporal degeneration develop ALS."
             ]
@@ -14867,7 +14867,7 @@
             "title": "",
             "items": [
               "The Patient Health Questionnaire-9 (PHQ-9) asks about depressed mood (item 2) plus SIG E CAPS: Sleep, Interest (item 1), Guilt, Energy, Concentration, Appetite, Psychomotor change, Suicide thoughts (item 9).",
-              "Symptoms on only several days do not count toward minor depression. Watch the patient and give no drug. Asked in 2024. Again in 2025.",
+              "Symptoms on only several days do not count toward minor depression, except item 9 (self-harm). Watch the patient and give no drug. Asked in 2024. Again in 2025.",
               "A score of 10 or more suggests major depression. Asked in 2020."
             ]
           }
@@ -16424,7 +16424,7 @@
             "items": [
               "Tube feeding does not lower death or aspiration pneumonia. It adds restraints and pressure ulcers.",
               "Talk about feeding early, and ask what the family hopes a feeding tube would do.",
-              "Israel trap: a dying patient without capacity gets food and fluids, even against a directive. In the final stage only fluids must go on, unless they cause suffering or harm."
+              "Israel trap: a dying patient without capacity gets food and fluids, even against a directive. In the final stage only fluids must go on, unless the responsible doctor finds that they cause suffering or harm."
             ]
           }
         ],
@@ -17089,7 +17089,7 @@
             "title": "",
             "items": [
               "Angina usually means coronary disease. The electrocardiogram often shows left ventricular hypertrophy. Asked in 2023.",
-              "A new valve ends the bleeding of severe stenosis."
+              "A new valve usually ends the bleeding of severe stenosis."
             ]
           }
         ],
@@ -18817,7 +18817,7 @@
           {
             "title": "",
             "items": [
-              "In a winter flare, take an influenza swab to decide on antiviral treatment. Asked in 2025.",
+              "In a winter flare, take an influenza swab. If you strongly suspect influenza, start the antiviral while you wait. Asked in 2025.",
               "Treat a positive test for influenza or SARS-CoV-2 as the cause.",
               "Culture sputum only after outpatient failure or with Pseudomonas risk."
             ]
@@ -19342,7 +19342,7 @@
       },
       {
         "title": "Low potassium: signs, ECG and work-up",
-        "mnemonic": "Urine potassium above 40 means renal loss. In severe hypokalemia, think twice about dextrose. Harrison: IV potassium always in saline.",
+        "mnemonic": "Urine potassium above 40 points to renal loss. In severe hypokalemia, think twice about dextrose. Harrison: IV potassium always in saline.",
         "page": "1270",
         "groups": [
           {
@@ -19533,7 +19533,7 @@
             "title": "",
             "items": [
               "A competent patient asks to stop: first make sure depression is not driving it. Asked in 2023.",
-              "Then document capacity, involve family and friends, and arrange palliative or hospice care."
+              "Then document capacity, involve family and friends if he agrees, and arrange palliative or hospice care."
             ]
           }
         ],
@@ -20907,7 +20907,7 @@
             "items": [
               "In a worn-out patient with lung cancer who eats little, mirtazapine is reasonable if there is depression. Asked in 2025.",
               "Depression with normal sleep and appetite in a patient with cancer: start an SSRI first. Asked in 2024.",
-              "Nausea not helped by ondansetron or metoclopramide: stop the metoclopramide and give haloperidol. Asked in 2024."
+              "Nausea not helped by ondansetron or metoclopramide: stop both, do an ECG for the QT and give haloperidol. Asked in 2024."
             ]
           }
         ],
@@ -21512,7 +21512,7 @@
           {
             "title": "",
             "items": [
-              "Zoledronic acid is proven more effective than other bisphosphonates against bone metastases. Asked in 2024.",
+              "Zoledronic acid is proven to help against bone metastases of prostate cancer, alone among the bisphosphonates. Asked in 2024.",
               "In the trial, denosumab delayed the first skeletal event longer than zoledronic acid. Neither prolongs survival."
             ]
           }
@@ -22587,7 +22587,7 @@
             "title": "",
             "items": [
               "Frequent preceding MDS worsens the prognosis of AML in older adults. Asked in 2025.",
-              "Unfit adults get venetoclax plus azacitidine. Fit older adults get intensive induction."
+              "Unfit adults get venetoclax plus azacitidine by injection, not the tablets. Fit older adults get intensive induction."
             ]
           }
         ],
@@ -22680,7 +22680,7 @@
             "items": [
               "First-line R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine and prednisone) gives 60% to 70% overall survival in diffuse large B-cell lymphoma (DLBCL). Consider a reduced dose from age 80.",
               "Watching asymptomatic, low-burden follicular lymphoma does not cost survival.",
-              "Keep lifetime doxorubicin at 400 mg per square meter or less."
+              "Keep lifetime doxorubicin at 400 mg per square meter or less, and count earlier daunorubicin and other anthracyclines in."
             ]
           }
         ],
@@ -23779,7 +23779,7 @@
       },
       {
         "title": "Low glucose: causes and treatment",
-        "mnemonic": "Fifteen grams of sugar, then test again after fifteen minutes.",
+        "mnemonic": "Fifteen grams of glucose, then test again after fifteen minutes.",
         "groups": [
           {
             "title": "",
@@ -25043,7 +25043,7 @@
       },
       {
         "title": "Fever of unknown origin",
-        "mnemonic": "Fever that nobody explains in old age: think of giant cell arteritis. Steroids for more than a few days weaken the biopsy and the scan. Start them anyway, and take the biopsy within 1 week.",
+        "mnemonic": "Fever that nobody explains in old age: think of giant cell arteritis. Steroids for more than a few days weaken the biopsy and the scan. When arteritis is really suspected start them anyway, and take the biopsy within 1 week.",
         "page": "1668, 1675–1676",
         "groups": [
           {
@@ -25761,7 +25761,7 @@
       },
       {
         "title": "Trimethoprim-sulfamethoxazole with warfarin",
-        "mnemonic": "Sulfa with warfarin: follow the INR closely, and usually cut warfarin at least 50%.",
+        "mnemonic": "Sulfa with warfarin: follow the INR closely, it decides the dose. The book usually cuts warfarin at least 50%.",
         "page": "1711–1712",
         "groups": [
           {

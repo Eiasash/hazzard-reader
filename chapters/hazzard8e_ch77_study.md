@@ -118,7 +118,7 @@ Below 50,000 platelets decide case by case. With full-dose dabigatran or rivarox
 
 Severe cirrhosis (Child-Pugh C) forbids every DOAC. **Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
 
-**Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory.
+**Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR with every antibiotic, also with azithromycin, and in the same laboratory.
 
 ### Bleeding on an anticoagulant, or a high INR
 
@@ -132,7 +132,7 @@ A long aPTT without anti-Xa activity points to dabigatran; a normal aPTT does no
 
 **After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 
-Without bleeding, hold warfarin at an INR of 3.5 to 10, until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
+Without bleeding, hold warfarin at an INR of 3.5 to 10 that is above his own target, until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
 ### Pacemaker procedure on warfarin, and the heparin bridge
 
@@ -220,13 +220,13 @@ During a heart operation the surgeon can treat the AF too (Cox maze).
 
 | The rhythm | What to do |
 |---|---|
-| **Regular and narrow (supraventricular tachycardia, SVT), stable** | Vagal maneuver, then **adenosine**, then an IV beta-blocker or IV diltiazem.<br>In old age it is mostly AV nodal reentry. Atrial tachycardia and a circuit through an extra pathway come next. |
-| **SVT, unstable, or adenosine fails** | Cardiovert at once. |
+| **Regular and narrow (supraventricular tachycardia, SVT), stable** | Vagal maneuver, then **adenosine**, then an IV beta-blocker (not in decompensated heart failure) or IV diltiazem (not below an ejection fraction of 40%).<br>In old age it is mostly AV nodal reentry. Atrial tachycardia and a circuit through an extra pathway come next. |
+| **SVT, unstable, or adenosine fails** | Unstable: cardiovert at once. Stable: cardiovert when the drugs fail. |
 | **With pre-excitation (delta wave)** | Ibutilide or procainamide IV. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone, and no adenosine in atrial fibrillation with a delta wave<span class="study-source-link"> (Harrison 22e, p. 1941)</span>. |
 | **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart.<br>Major complications of the ablation: below 2% to 3%. |
 | **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
 | **Multifocal atrial tachycardia** | Irregular like AF, but with P waves of **at least three shapes** and a flat line between them. Treat the underlying disease and correct what is disturbed in the blood<span class="study-source-link"> (Harrison p. 1946)</span>. |
-| **Torsades de pointes** | Magnesium 1 to 2 g IV. Stop the drug that prolongs the QT, and put the potassium right. |
+| **Torsades de pointes** | If it does not stop by itself, defibrillate at once. Magnesium 1 to 2 g IV. Stop the drug that prolongs the QT, and put the potassium right. |
 | **Extra ventricular beats, short runs of ventricular tachycardia, without symptoms** | Look for coronary disease and a reduced ejection fraction. In a healthy heart they are harmless, unless they make up at least 10% to 20% of all beats in 24 hours: then they can weaken it<span class="study-source-link"> (Harrison 22e, p. 1961)</span>. |
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1206">Hazzard p. 1206</a>; <a href="?chapter=77#book-table-77-10">Table 77-10</a>; Harrison 22e, p. 1969.</p>
@@ -325,7 +325,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 - a survived cardiac arrest without a cause that can be removed
 - a sustained ventricular tachycardia in a diseased heart
-- or an unexplained faint with a tachycardia that can be started in the laboratory.
+- or an unexplained faint with a sustained ventricular tachycardia that can be started in the laboratory.
 
 **Before or after an event** he should be likely to live more than 1 year in good function<span class="study-source-link"> (ESC, 2026)</span>. Age alone does not forbid it. It prevents more deaths than rhythm drugs do.
 
@@ -399,7 +399,7 @@ Everything else about fainting: <a href="?chapter=45s&amp;focus=full">Syncope an
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Supraventricular tachycardia (SVT) | Stable: vagal maneuver, then adenosine, then an IV beta-blocker or IV diltiazem.<br>Unstable, or adenosine fails: cardiovert at once. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> |
+| Supraventricular tachycardia (SVT) | Stable: vagal maneuver, then adenosine, then an IV beta-blocker (not in decompensated heart failure) or IV diltiazem (not below an ejection fraction of 40%).<br>Unstable: cardiovert at once. Stable, and the drugs fail: cardiovert too. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> |
 | Ablation | Atrial flutter: works in more than 90%.<br>SVT that comes back: works in 85% to 95%. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> |
 
 
