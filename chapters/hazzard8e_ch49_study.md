@@ -108,7 +108,7 @@ The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabil
 
 **Which test for the mass?** DXA has the most evidence and shows the bone density too. BIA works at the bedside, but every device and every population needs its own equation. If he already has a CT or MRI, for example for cancer, the psoas or thigh muscle can be measured on it. Low mass alone predicts little.
 
-Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speaks for muscle loss.
+Without a machine, measure the calf with a tape: a thin calf speaks for muscle loss. The European limit is 31 cm<span class="study-source-link"> (EWGSOP2, 2019)</span>, the newer one 33 cm in men and 32 cm in women<span class="study-source-link"> (GLIM, 2025)</span>.
 
 **Gait speed** over 4 to 6 m is a vital sign in old age: a loss of 0.1 m/s already predicts a worse course. Other purposes have other limits: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 

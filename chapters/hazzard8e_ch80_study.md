@@ -244,7 +244,7 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. So do slow breathlessness and fine crackles on both sides. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
+| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. Slow breathlessness and fine crackles on both sides fit it, but heart failure has crackles too<span class="study-source-link"> (Harrison 22e, p. 2326)</span>. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
 | Diarrhea with nintedanib | About 62%, against 18% with placebo.<br>Side effects made 21% stop it, against 15% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
 
 ### Prevention

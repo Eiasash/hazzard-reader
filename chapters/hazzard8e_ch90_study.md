@@ -119,7 +119,7 @@ PSA density is the PSA divided by the volume of the prostate.
 | **Active surveillance** | Low risk, and he wants a cure if it grows. **Today the first choice there.** | **Exam:** PSA every 3 months, rectal exam every 6, biopsy up to every year |
 | **Operation** | More than 10 years to live, and fit | He may lose urine. |
 | **Radiation from outside** | None of the three things above: no Crohn disease or ulcerative colitis, no active connective tissue disease, no small vessels damaged by hypertension or diabetes. All three are relative: weigh them. | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
-| **Seeds (brachytherapy)** | Alone: low risk and a prostate below 60 g. Intermediate risk: together with radiation from outside. High risk: a poor candidate | Once, under anesthesia. More trouble when he had a TURP before. |
+| **Seeds (brachytherapy)** | Alone: low risk and a prostate below 60 g. Intermediate risk: together with radiation from outside. High risk: a poor candidate in Hazzard. Now it may be added to radiation from outside and hormones<span class="study-source-link"> (EAU, 2026)</span>. | Once, under anesthesia. More trouble when he had a TURP before. |
 
 **Waiting until it hurts has a price:** more bone pain, fractures, spinal cord compression and blocked ureters.
 

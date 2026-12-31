@@ -283,7 +283,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 **Now, as long as nothing has happened:** first give 3 months of the best drugs<span class="study-source-link"> (ESC, 2026)</span>.
 
-**After an event** the ejection fraction does not matter: a survived cardiac arrest without a cause that can be removed, a sustained ventricular tachycardia in a diseased heart, or an unexplained faint with a tachycardia that can be started in the laboratory, when drugs do not help or are not wanted.
+**After an event** the ejection fraction does not matter: a survived cardiac arrest without a cause that can be removed, a sustained ventricular tachycardia in a diseased heart, or an unexplained faint with a tachycardia that can be started in the laboratory.
 
 **Before or after an event** he should be likely to live more than 1 year in good function<span class="study-source-link"> (ESC, 2026)</span>. Age alone does not forbid it. It prevents more deaths than rhythm drugs do.
 

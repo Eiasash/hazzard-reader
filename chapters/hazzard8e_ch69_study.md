@@ -136,7 +136,7 @@ Those with high carbon dioxide gained the most relief. With the mask, 11% stoppe
 **Advanced COPD does not rule out the mask.** In selected patients, BiPAP can improve quality of life and prolong life.
 
 - In stable COPD with high carbon dioxide, any gain in survival is very slight.
-- But when PaCO₂ is still above about 52 mm Hg 2 to 4 weeks after a flare, BiPAP at home lowers deaths within a year<span class="study-source-link"> (<a href="?chapter=81#p1257">Ch. 81, p. 1257</a>; Harrison 22e, p. 2276)</span>.
+- But when PaCO₂ is still above about 52 mm Hg 2 to 4 weeks after a flare, fewer patients with BiPAP at home are readmitted or die within a year<span class="study-source-link"> (<a href="?chapter=81#p1257">Ch. 81, p. 1257</a>; Harrison 22e, p. 2276)</span>.
 
 CPAP is for obstructive sleep apnea, when he has it. It gives one constant pressure that holds the airway open. BiPAP pushes harder when he breathes in, to bring the carbon dioxide down.
 

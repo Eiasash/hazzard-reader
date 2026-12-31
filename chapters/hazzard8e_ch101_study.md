@@ -274,7 +274,7 @@ An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the m
 | **Blood** | Hemolytic anemia, leukopenia or thrombocytopenia |
 | **Brain** | Seizures or psychosis |
 | **Skin, mouth** | Acute, subacute or discoid lupus. Ulcers in the mouth or nose, often painless. |
-| **Pleura, pericardium** | Pleuritis, peritonitis, effusion, or acute pericarditis |
+| **Pleura, pericardium** | Effusion, or acute pericarditis |
 | **Joints** | Arthritis of small joints without erosions |
 | **Kidney** | Proteinuria above 0.5 g/day, or lupus nephritis on biopsy |
 | **Antibodies** | Anti-double-stranded DNA, anti-Smith or antiphospholipid. Low C3 or C4 counts too. |

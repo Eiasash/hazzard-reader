@@ -164,7 +164,7 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 Both can lower the blood pressure on standing.
 
-**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal. If the agonist was only left out, give back the earlier dose. If it was stopped for gambling, shopping or another harm, give the lowest dose that helps: these can return even at a low dose, so watch him closely.
+**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal. If the agonist was only left out, give it back; after a longer gap build the dose up again<span class="study-source-link"> (pramipexole label, 2026)</span>. If it was stopped for gambling, shopping or another harm, give the lowest dose that helps: these can return even at a low dose, so watch him closely.
 
 The rotigotine **patch** suits a patient who cannot swallow well or is stiff at night. Ergot agonists such as cabergoline and bromocriptine are not recommended, because they can cause fibrosis of the heart valves, lungs and retroperitoneum.
 
@@ -277,7 +277,7 @@ Hallucinations from the drugs are mostly visual, mild and not frightening. Go st
 | **Constipation** | Anticholinergics make it worse. | Fiber, dried fruit, macrogol or lubiprostone |
 | **Drooling** | It can lead to aspiration. | Botulinum toxin into the salivary glands |
 | **Tired all day** | Fatigue is not sleepiness: look for depression and poor sleep. | Treat these. If he falls asleep by day, look at his Parkinson drugs. |
-| **Restless legs** | About twice as common in PD, but they do not predict it. Check his iron. | A long-acting agonist or levodopa, in a low dose. If these fail: gabapentin, clonazepam or a low-dose opioid. On a few evenings a month: an extra dose of levodopa. |
+| **Restless legs** | About twice as common in PD, but they do not predict it. Check his iron. | A long-acting agonist or levodopa, in a low dose. If these fail: gabapentin or a low-dose opioid. Hazzard also names clonazepam; the sleep guidelines advise against it<span class="study-source-link"> (AASM, 2025; DGN, 2024)</span>. On a few evenings a month: an extra dose of levodopa. |
 
 **Now, for restless legs:** gabapentin or pregabalin first, and no regular agonist or levodopa, because the symptoms can get worse with time<span class="study-source-link"> (American Academy of Sleep Medicine, 2025)</span>. Whether this also happens in PD is not known.
 

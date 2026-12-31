@@ -262,7 +262,7 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 | **One is large, does not react,** and the lid hangs | **Pressure on the third nerve,** for example from an aneurysm. Image him now. |
 | **Light in one eye moves no pupil, light in the other moves both** | The optic nerve of the first eye |
 | **Small, they answer to near but not to light** | Syphilis (Argyll Robertson) |
-| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also hypothermia, barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
+| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also hypothermia (below 28 °C they are large and fixed), barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
 | **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines (the book lists them in both), antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
 
 **Exam:** the book lists meperidine (pethidine) with the drugs that make the pupils large. **Now:** its label says small. Large pupils in an overdose may mean that he lacks oxygen<span class="study-source-link"> (Demerol label)</span>.

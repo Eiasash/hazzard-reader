@@ -217,7 +217,7 @@ The echo measures how much of each beat leaks back.
 **Chronic: operate when it is severe and**
 
 - he has symptoms, whatever the ejection fraction
-- the ejection fraction is below 50% (now 55% or less, at low surgical risk)
+- the ejection fraction is below 50% (now 55% or less; the European guideline of 2025 only at low surgical risk)
 - he has another heart operation
 - the left ventricle measures more than 50 mm at the end of systole: consider it, after two studies that agree. **Now** that is a clear reason, and so is more than 25 mm/m² in a small patient.
 - **now, at low surgical risk, already** above 22 mm/m² at the end of systole, or an end-systolic volume above 45 mL/m²<span class="study-source-link"> (European guideline, 2025)</span>
@@ -455,7 +455,7 @@ No cephalosporin after anaphylaxis, angioedema or urticaria from penicillin. Bef
 |---|---|---|
 | Severe aortic regurgitation on echo | Jet 65% or more of the outflow tract, vena contracta 0.6 cm or more.<br>Regurgitant volume 60 mL or more, fraction 50% or more. | <span class="study-source-link"><a href="?chapter=75#p1154">p. 1154</a></span> |
 | Chronic aortic regurgitation in one year | Normal ventricle: 3.5% get symptoms. Reduced ejection fraction: more than 25%.<br>Above 50 mm at the end of systole: 19% get worse or die, at 40 to 50 mm 6%.<br>NYHA II: 6% die. NYHA III or IV: 25%. | <span class="study-source-link"><a href="?chapter=75#p1153">p. 1153</a></span> |
-| Severe aortic regurgitation: operate | For symptoms, or an ejection fraction below 50%. Now 55% or less, at low surgical risk.<br>Consider it at an end-systolic size over 50 mm. Confirm in two studies. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
+| Severe aortic regurgitation: operate | For symptoms, or an ejection fraction below 50%. Now 55% or less; the European guideline (2025) only at low surgical risk.<br>Consider it at an end-systolic size over 50 mm. Confirm in two studies. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
 
 ### Mitral regurgitation
 
