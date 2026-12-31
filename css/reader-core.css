@@ -2409,6 +2409,8 @@ body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-
 #copy .related-article-questions > p {margin-block:0}
 
 #copy .table-name {color:var(--accent);cursor:pointer}
+/* On a marker colour the light blue of the dark theme cannot be read: one deep blue for all four, in both themes. */
+#copy :is([data-marked]:not([data-marked=green]) .table-name,.table-name [data-marked]:not([data-marked=green])) {color:#0b4467}
 #copy .wound-detail:not(:has([data-marked],[data-mark-key])):not(.reading-revealed-target) {display:none}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
