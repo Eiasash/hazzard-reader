@@ -56,7 +56,7 @@ In younger adults, care typically targets a discrete disease to achieve survival
 
 ### Patient priorities, capacity, and family roles
 
-**4.** Older adults show **variable patient priorities** across competing outcome domains. In certain instances, some may opt for comfort or function over survival. Optimal decision making integrates three core clinical steps:
+Older adults show **variable patient priorities** across competing outcome domains. In certain instances, some may opt for comfort or function over survival. Optimal decision making integrates three core clinical steps:
 
 - Articulate the patient's specific goals.
 - Estimate prognosis using both disease and non-disease factors.
@@ -282,9 +282,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 <span class="study-source-link"> (בחלק זה: סעיפים 3, 5(א), 15, 19–21, 23)</span>
 
-<span data-exam-ids="mcq-7fbd59a824fc038d8fdb2a37" data-reader-metadata="exam"></span>**חולה שאינו בעל כשרות וסובל סבל משמעותי: ההבדל בין סעיף 16 לסעיף 17 ומצבי חירום.**
-
-כאשר נקבע כדין שהחולה אינו רוצה בהארכת חייו — על פי הנחיות מקדימות, מיופה כוח או ועדה מוסדית/ארצית (סעיף 5(ב)), ובהיעדרם בהחלטת רופא אחראי המתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב (סעיף 5(ג)):
+<span data-exam-ids="mcq-7fbd59a824fc038d8fdb2a37" data-reader-metadata="exam"></span>**חולה שאינו בעל כשרות וסובל סבל משמעותי: ההבדל בין סעיף 16 לסעיף 17 ומצבי חירום (סעיפים 5, 16–18).** כאשר נקבע כדין שהחולה אינו רוצה בהארכת חייו — על פי הנחיות מקדימות, מיופה כוח או ועדה מוסדית/ארצית (סעיף 5(ב)), ובהיעדרם בהחלטת רופא אחראי המתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב (סעיף 5(ג)):
 
 | סוג הטיפול | חולה נוטה למות, עד 6 חודשים (סעיף 16) | חולה בשלב סופי: כשל מערכות, עד שבועיים (סעיף 17) |
 | :--- | :--- | :--- |
@@ -296,8 +294,6 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | **מצבי חירום (סעיף 18)** | פועלים לפי סעיף 15(3) לחוק זכויות החולה אלא אם נודע שסירב (סעיף 18(א)) | **מותר להימנע** מטיפול מציל חיים אלא אם נודע שהוא רוצה בו (סעיף 18(ב)) |
 
 דוגמה לנוזלים: במטופל מעורפל הכרה עם דמנציה מתקדמת, דלקת ריאות עמידה ואי־ספיקת כליות בשלב סופי אין להימנע ממתן נוזלים, אלא אם כן הם גורמים לו סבל או נזק.
-
-<span class="study-source-link"> (בחלק זה: סעיפים 5, 16–18)</span>
 
 <span data-practice-ids="mcq-a5af01dd00d786e51c85ce5b mcq-09467962fb342d44fd6b55fc" data-reader-metadata="exam"></span>**מי הוא ״אדם קרוב״? החרגת אפוטרופוס ומסמך שפג תוקפו**
 
